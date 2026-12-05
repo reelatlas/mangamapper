@@ -212,7 +212,7 @@ All belong to the *phase-2* (bookmark/track/update) feature set. They work but a
 - **Catalog data goes through `src/data/catalog/`:** the `CatalogSource` interface ([source.ts](src/data/catalog/source.ts)) is the swap point — today `mockCatalogSource` (15 series wrapping mockAnime.ts + full-run filler spans), later AniList + a filler feed. UI consumes it only via the React Query hooks in [useCatalog.ts](src/hooks/useCatalog.ts) (`useCatalogList/Search/Series/Mapping`). Mock latency is 150ms so loading states are real. Phase-2 library components still read mockAnime directly — migrate them during the phase-2 rework.
 - **Supabase (live, project `ysjnqbnbtftjdepovpkt`):** `profiles` (trigger-populated), `anime_progress` (user progress, `UNIQUE(user_id, anime_id)`, soft-delete via `in_library`), `manga_reader_sites` (denormalized: one row per reader×series, re-grouped client-side by lowercased name). All RLS user-scoped. `anime_id` is a free-text slug with no FK.
 - **TanStack Query now powers the catalog** (list/search/series/mapping, 5-min staleTime). Supabase library data (`useLibraryData`) is still manual `useEffect` — migrate during phase 2.
-- Test account: `test@mangamapper.com` / `test123456` (email-confirmed manually; prefilled in Auth.tsx — remove before deploy).
+- Test account: its home is `docs/architecture.md` §5 ("The test account"); the password is no longer in this file, and nothing is prefilled in `Auth.tsx`.
 
 ---
 

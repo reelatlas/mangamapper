@@ -139,6 +139,13 @@ Three lanes carry airing shows, all on the crons (`docs/runbook.md`):
 - **Supabase management access** (as of 2026-08-18, sean-m1): the Supabase
   CLI's management token is held in the macOS keychain, service "Supabase
   CLI" (go-keyring-base64); never in the repo.
+- **The test account** (one, for trying the signed-in app before launch):
+  `test@mangamapper.com`, email-confirmed by hand. Its password is in `.env` as
+  `TEST_ACCOUNT_PASSWORD` (ignored by git; `.env.example` names it); on
+  another machine I add the line by hand. This repo is public and the
+  password stood in `DESIGN_SYSTEM.md` until 2026-12-05, so it is in the
+  history: my call, since the site holds nothing of value before launch.
+  At launch the account is removed or given a strong password (`RM37`).
 
 Rules: `P3` lib → four edges · `P4` edge bundles carry the lib hash
 (planned) · `P27` gates before commit.
