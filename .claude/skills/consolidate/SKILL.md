@@ -1,3 +1,9 @@
+---
+name: consolidate
+description: "Step 6 of the data cycle (P1), the systematic pass after a batch: writer sweep, healers, census, docs, save point. Use after a batch is applied, or when Sean says consolidate; `deep` adds a full-catalog rescan against current rules and is required when a ledger record's enforcement site changed since the last save point. Not for applying verdicts (apply-batch), not for adding a rule (add-rule), and not the kit's code tidy."
+argument-hint: '[empty | deep]'
+---
+
 # /consolidate — step 6 of the data cycle (`P1`), systematized
 
 Rewritten 2026-08-26 (restructure T3.3) around the cycle and the mechanical

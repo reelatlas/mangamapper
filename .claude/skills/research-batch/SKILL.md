@@ -1,3 +1,9 @@
+---
+name: research-batch
+description: "Step 2 of the data cycle (P1), the wave protocol: research runs as waves of agents whose verdict files are the handoff, so a usage limit costs one wave at most and any model on any account can resume (P11, P12). Use when a batch of series needs research, or a stopped batch is picked up. Not for applying verdicts (apply-batch); the vocabulary lives in the research-agent definition, not here."
+argument-hint: '[the batch]'
+---
+
 # /research-batch — the wave protocol (step 2 of the cycle, `P1`)
 
 Research is the dominant token cost in this project. This skill exists so a

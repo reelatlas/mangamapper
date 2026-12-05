@@ -1,3 +1,9 @@
+---
+name: discover
+description: "Run the discovery sitting: Sean rules on the series and seasons the halo and the seed engines found, and a series or a component is minted from those rulings only after the dry-run recap has been seen (I42, I43, I44, P39). Use when a discovery sitting is due or Sean says discover. Not for research on series the catalog already holds (research-batch), and never a mint by any other path."
+argument-hint: '[empty]'
+---
+
 # /discover — the discovery sitting (I42 / I43 / I44 / P39; built 2026-09-05)
 
 The catalog no longer waits for AFL or AFG to say a season or a series

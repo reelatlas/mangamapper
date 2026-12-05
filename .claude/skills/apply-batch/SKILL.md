@@ -1,3 +1,9 @@
+---
+name: apply-batch
+description: "Step 5 of the data cycle (P1): turn curated research verdicts into stored data through the typed ruling maps and the mechanical gates, the dry run read first as the proposal. Use when a research batch's verdicts are ready to apply, or when Sean says apply the batch. Not for running the research (research-batch), not for the pass after a batch (consolidate), and not for a new rule's mechanism (add-rule)."
+argument-hint: '[the batch]'
+---
+
 # /apply-batch — verdicts into data (step 5 of the cycle, `P1`)
 
 Research produces claims. This skill is where claims become stored data,

@@ -1,3 +1,9 @@
+---
+name: add-rule
+description: "Turn a new rule's mechanism into a writer gate, its edges, an outcome audit class, a healer and a ledger record, ending at a committed ruling record (rule P31). Use when a new predicate, or a ruling Sean has already made, needs a mechanism that does not exist yet; invoke it with the rule's one-line statement and the evidence. Not for a ruling on one series: that is a RulingEntry with its reason in the right map under scripts/ingest/lib/rulings/, read by the existing rule's gate."
+argument-hint: '<the rule in one line> <the evidence>'
+---
+
 # /add-rule — a rule lands as gate → edges → audit → heal → ledger, never as prose
 
 The most important repeatable sequence in the project (rule `P31`). A rule
