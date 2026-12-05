@@ -90,4 +90,4 @@ Measured on 2026-09-05, 2026-09-06 and 2026-09-07; until today these figures sto
   - design system reference (stale): `6a683f9c`
   - the other labs are named with their rulings in `DESIGN_SYSTEM.md` and `docs/components/`
 
-**Promoted:** the live Theme Lab and where the theming work sits: `docs/PLAN.md` ▸ "Parked" (RM35); the lab ids: nothing: history only; the three artifact lessons (retry a listing, the blocked clipboard, lab sources kept where a cleanup cannot reach): nothing in this repo, they are true of any project; kit: pending
+**Promoted:** the live Theme Lab and where the theming work sits: `docs/PLAN.md` ▸ "Parked" (RM35); the lab ids: nothing: history only; the three artifact lessons (retry a listing, the blocked clipboard, lab sources kept where a cleanup cannot reach): nothing in this repo, they are true of any project and stand in the kit's `practices/pitfalls.md` ▸ claude-artifacts
