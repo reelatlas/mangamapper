@@ -35,6 +35,10 @@ Wanted, not shaped yet.
 - **RM15 Queued `/add-rule` work**: the AFL non-episode-row audit class (project-arms 53), the continua chart cross-check gate, the chapter-count ceiling map, the day-of-week audit class; the 79 live rules with no audit class shrink one `/add-rule` at a time, when a wave produces a witness. Done when: each queued rule has its record, gate and audit class.
 - **RM16 Engineering sidecars**: a shared `writeCuratedAnchor` in lib (P2), the rest of chain.ts#aggregate's duplication, the 8 unrecorded reasons in `docs/rulings.md`, the four SOURCE_CHAINS works with no AniList id, the AFG-expansion typing sweep, heal-anchor-volumes' 1385 and the volumes-backfill event script. Done when: each is landed with the census clean.
 - **RM17 UI-phase skills**: the design system, motion and component conventions the homepage and series-card rework sets. Done when: one page is done and its repeating parts are a skill.
+- **RM36 Two app to-dos the theming labs found** (noted 2026-09-05; they are app work, not theming work):
+  - the zone-owns-texture rule has no ledger id (`P29` and `P30` say it should have one)
+  - `MappingStrip`'s 6px hatch period hides the `source_only` marker on tails under about 12px, so the honest-gap marker vanishes exactly when the gap is smallest; not yet verified against real data
+  - Done when: the rule has its record by `/add-rule`, and the marker is checked on real data and fixed or dismissed.
 
 ## Parked
 
@@ -47,6 +51,12 @@ Set aside, each with what would bring it back.
 - **RM23 The coverage-segment model**: designed with me 2026-08-24, not built. Trigger: my go.
 - **RM24 watch_order_entries keyed by identity**: the primary key moves from (series, position) to the AniList id. Trigger: none named yet ("the eventual schema fix, not now").
 - **RM25 MangaBaka's four ideas**: title traits for search, an identity marker, nested third-party fields, never ingesting an untyped relation dump; peek only, never a source. Trigger: the IA and search pass.
+- **RM35 The theming branch**: the aesthetic and theming exploration, parked on branch `theming` (state as of 2026-09-05). Trigger: my say to merge; I asked for a check on it on 2026-09-04 and did not authorize a merge.
+  - where: checked out at `.claude/worktrees/theming`, a gitignored path, so a normal checkout shows nothing of it; ask git for the branch by name
+  - pushed to `origin/theming` on 2026-09-04; on that day it merged clean into main, purely additive, every gate green
+  - the merge decision: `docs/labs/MERGE.md` on the branch (three tiers, plus the findings meant to outlive the files)
+  - the lab artifact URLs: `docs/labs/README.md` on the branch; they are live; the live Theme Lab is `1dc4f456-f554-4b63-b0e0-3684a6c63d44`
+  - same horizon as the UI pass and the lock pass (RM12, RM13); its two app to-dos are RM36
 
 ## Done
 

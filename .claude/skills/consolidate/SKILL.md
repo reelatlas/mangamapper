@@ -31,6 +31,9 @@ Two modes:
   ADDED ruling entries trips the file-name check — entries are rulings, not a
   gate change (P21 is about gate code invalidating prior decisions). Deep when
   gate CODE moved; standard when only entries did — and say which.
+- When a deep is owed, run it before the next wave, not after three (2026-09-06,
+  §12.147): a deep after a week of gate changes took one evening of script
+  work and no research tokens.
 
 ## 1. Writer-consistency sweep — mechanical
 

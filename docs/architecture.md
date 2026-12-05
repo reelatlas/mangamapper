@@ -136,6 +136,9 @@ Three lanes carry airing shows, all on the crons (`docs/runbook.md`):
   `set_vault_secret` RPC — never in the repo.
 - **Secrets for scripts**: `SUPABASE_URL` + `SUPABASE_SECRET_KEY` from the
   gitignored `.env.ingest`; no AniList/AFL/AFG credentials exist at all.
+- **Supabase management access** (as of 2026-08-18, sean-m1): the Supabase
+  CLI's management token is held in the macOS keychain, service "Supabase
+  CLI" (go-keyring-base64); never in the repo.
 
 Rules: `P3` lib → four edges · `P4` edge bundles carry the lib hash
 (planned) · `P27` gates before commit.
