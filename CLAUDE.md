@@ -156,6 +156,7 @@ deploy: push main deploys (Vercel); edge functions deploy by hand, every bundle 
 branch: main, no PRs
 commits: conventional prefix (feat, fix, docs, chore, test, data), subject under 72 characters, ledger ids cited
 practices: docs-and-hygiene, testing-gates-and-shipping, frontend-and-design-system, backend-and-data
+own-skills: add-rule
 homes:
   state: docs/STATE.md
   learnings: docs/LEARNINGS.md
