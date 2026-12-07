@@ -20,8 +20,8 @@ Motion · Supabase (`ysjnqbnbtftjdepovpkt`) · Vercel deploys from `main`.
   the repo root.
 - Gates before any commit (`P27`): `npx tsc -b --noEmit` (never `-p .`; the
   `scripts/` project is in the graph since 2026-08-26), `npm run lint`,
-  `npm test`, `npm run build`, and `npx tsx scripts/restructure/ledger-check.ts`
-  (red = blocking).
+  `npm test`, `npm run build`, `npx tsx scripts/restructure/ledger-check.ts`,
+  and `node scripts/kit-shape.mjs`, the kit's shape check (red = blocking).
 
 ## Commits
 
@@ -151,7 +151,7 @@ github.com/reelatlas/claude-kit): `orchestrate`, `tidy`, `ship`, `save`,
 `discover`, `research-batch`, `add-rule`) and the two agents stay here.
 
 ```
-gate: npx tsc -b --noEmit && npm run lint && npm test && npm run build && npm run ledger:check
+gate: npx tsc -b --noEmit && npm run lint && npm test && npm run build && npm run ledger:check && node scripts/kit-shape.mjs
 deploy: push main deploys (Vercel); edge functions deploy by hand, every bundle after any lib change (P3)
 branch: main, no PRs
 commits: conventional prefix (feat, fix, docs, chore, test, data), subject under 72 characters, ledger ids cited
@@ -164,5 +164,6 @@ homes:
   architecture: docs/architecture.md
   design: DESIGN_SYSTEM.md
   research: docs/restructure/
+  rules: CLAUDE.md "Hard invariants" (the ledger of record is docs/rules.md, generated from scripts/ingest/lib/ledger/ and held by ledger:check)
 tokens: src/index.css
 ```

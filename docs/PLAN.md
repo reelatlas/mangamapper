@@ -23,7 +23,7 @@ Ready to start, in order.
 - **RM8 My sign-off queues**: the Tennis annotation (asterisk_unreviewed 181), the two sliver sign-offs, the five fractionals, the Berserk count_mismatch flag, soul-eater-not's N22 anchor, the open-flag backlog (359). Done when: each is signed or dismissed by me.
 - **RM9 Edge and database security**: the refresh functions refuse a call when `CRON_SECRET` is unset; the Lovable-era definer's `search_path` is set empty (kit decisions of 2026-10-28). Done when: both are shipped and every edge bundle is redeployed (P3).
 - **RM10 Gate and CI**: the system census named as the gate in `CLAUDE.md` and CI, a named check script, a format check in the gate, runner pins (kit decisions of 2026-10-28). Done when: one command runs the whole gate and the Profile names it.
-- **RM11 Docs and upkeep**: "four edges" cited as P3, skill frontmatter, scripts strictness as written policy, a migrations section in the runbook, dependabot off and its branches cleared (kit decisions of 2026-10-28). Done when: each is in.
+- **RM11 Docs and upkeep**: "four edges" cited as P3 (two places left, both in `docs/architecture.md`; read 2026-12-07), scripts strictness as written policy (the README's "Scripts are not strict TypeScript" paragraph may be it: mine to say), a migrations section in the runbook, dependabot off and its branches cleared (kit decisions of 2026-10-28; skill frontmatter, once on this list, was done on 2026-12-05, `f12caae6`). Done when: each is in.
 
 ## Later
 
