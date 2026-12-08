@@ -1174,6 +1174,11 @@
     something that we do use. But yeah, until I go back on the project, I think as is fine." Nothing changes now. RM43 new: the deploy
     moves to a route he uses, a push is proven to deploy by it, and only then Lovable's access is removed (removing it first would stop
     the deploys). CLAUDE.md's `deploy:` line waits on his word in this repo's session (the record's call 14, now three edits).
+    **ADDED 2026-12-08, later still: CALL 14 ANSWERED IN THIS SESSION, "Yes, all three".** Call 7: CLAUDE.md gains "Where this project
+    differs from the kit", three rows (ebf7ba9e). Call 9: docs/system-evolution.md and docs/restructure-plan.md retired to
+    docs/restructure/ with a head note each, the router row dropped, nine ledger enforcement paths re-pointed, rules.md regenerated
+    (7dbf9f23). The Profile's deploy line says a push deploys the functions, most likely by Lovable, until RM43 (73bac352). No lib file
+    outside the ledger and no bundle changed. Open for Sean from the R30 calls: 13 and 15.
 163. ✅ **FIVE KIT RULES COME HOME: P42 NEW, FOUR RECORDS NOTED (2026-12-08; Sean ruled on the kit's 89 one-project principles that
     day, "I agree with your recommended": keep 83, move 6 — five of the six are this repo's machinery).** Each was read whole in the kit
     (`rules.py show`) and set beside the ledger. FOUR WERE ALREADY HERE, and each record now says it stood in the kit until 2026-12-08

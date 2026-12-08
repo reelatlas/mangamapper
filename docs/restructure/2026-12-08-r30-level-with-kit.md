@@ -182,6 +182,7 @@ of it from production itself. The one line that is this session's own is marked.
    - **Recommendation:** yes: a section "Where this project differs from the kit" with these three rows (kit W26);
      each stays as it is. `CLAUDE.md` has room (79% of its number).
    - **Answered 2026-12-08:** Go with the recommendation. **Not done, and it waits on one word from me in this repo's session.** The answer reached the session through the kit's session, and a session does not edit `CLAUDE.md` on another session's relay (Claude Code's own rule for messages between sessions). The section is written out under call 14; on my yes typed here it is one commit.
+   - **Done 2026-12-08, on my yes typed in this repo's session ("Yes, all three"):** the section is in `CLAUDE.md`, after "Model policy", in `ebf7ba9e`.
 
 8. **Quieter text by opacity (kit frontend F20).** The tone scale is `muted-foreground/60` and a type color at 0.45;
    the kit's sweep counted 119 classes with an opacity modifier (not counted again tonight). The kit says a muted token that passes contrast, never opacity.
@@ -196,6 +197,7 @@ of it from production itself. The one line that is this session's own is marked.
    - **Recommendation:** retire both to `docs/restructure/` as history and drop the router row; their open items
      are already RM15, RM17, RM21 and RM25.
    - **Answered 2026-12-08:** Go with the recommendation. **Not done, stopped whole, for the same reason as call 7:** its last step drops `CLAUDE.md`'s router row, and moving the two files without that leaves the router pointing at nothing. What the move takes, read today so it is one pass on my yes: `git mv` of both into `docs/restructure/`; nine enforcement paths in the ledger (`t.ts` three, `p.ts` four, `r.ts` two) and `docs/rules.md` regenerated; `docs/data-pipeline.md:13`; the phase row of `docs/STATE.md`; the router row. One cite string in a ruling map (`lib/rulings/episode-types.ts:69`) names `docs/system-evolution.md` and is inside the built bundles: it stays as it is, a citation of where the ruling was written, so no bundle changes.
+   - **Done 2026-12-08, on the same yes:** `7dbf9f23`. Both files are in `docs/restructure/`, each with a head note that it is history; the router row is gone; the nine enforcement paths, `docs/data-pipeline.md` and the phase row of `docs/STATE.md` follow; `docs/rules.md` regenerated; lib-hash unchanged, system census green.
 
 10. **Dependabot and its four branches (RM11, my call of 2026-10-28: "dependabot off and its branches cleared").**
     Deleting a remote branch is a delete, so here is the list as it stands:
@@ -276,6 +278,7 @@ of it from production itself. The one line that is this session's own is marked.
       removed; removing it first would stop the deploys. Until then a change that must wait for my go stays off
       `main` (kit testing T107). The Profile's `deploy:` line in `CLAUDE.md` is not changed by this session: its
       before and after are the two lines above, for my word here.
+    - **Done 2026-12-08, on my yes typed in this repo's session:** the Profile's line is changed in `73bac352`, to the wording under call 14 (`most likely by Lovable, until RM43`).
 
 12. **The 24 rows of `ingest_runs` left at `running`** (the last on 2026-12-05).
     - **What:** a run whose invocation died before it closed its row stays at `running`.
@@ -328,6 +331,7 @@ of it from production itself. The one line that is this session's own is marked.
       after: `deploy: push main deploys (Vercel, and the edge functions: most likely by Lovable, until RM43); every bundle rebuilt after any lib change (P3)`
     - **Recommendation:** yes to all three; the first two are what calls 7 and 9 already said, and the third makes
       the Profile say what a push does.
+    - **Answered 2026-12-08, typed in this repo's session:** "Yes, all three". Done: `ebf7ba9e` (call 7), `7dbf9f23` (call 9), `73bac352` (the Profile's line). `CLAUDE.md` is 10,157 bytes.
 
 15. **The cron gate's test timed out once, under load: give its first import room, at the next lib change.**
     (new 2026-12-08)
