@@ -137,7 +137,7 @@ Measured on 2026-09-05, 2026-09-06 and 2026-09-07; until today these figures sto
 - A proof kept as a script beside the record can be run again from any checkout, and each was run once with a character removed to see it fail.
 - What the count cannot prove is that a rule's short form says what its paragraph said: the log's head says the doc is the rule and the log's detail still stands.
 
-**Promoted:** the proofs: `docs/restructure/2026-12-08-r30-design-doc-proof.py`, `docs/restructure/2026-12-08-r30-state-queue-proof.py`, `DESIGN_LOG.md` (its head); the method (the template and the script that wrote the log were one night's scratch files and are not kept) stands only in this entry until the kit takes it; true of any project: proposed as a refinement of kit frontend F108's "How" and the `tidy` skill's `checklist.md` line on a design doc's history (generate the log from the lines not kept; prove from the commit). in the kit: kit frontend F108 and kit docs D8 (carried 2026-12-08, claude-kit R30)
+**Promoted:** the proofs: `docs/restructure/2026-12-08-r30-design-doc-proof.py`, `docs/restructure/2026-12-08-r30-state-queue-proof.py`, `DESIGN_LOG.md` (its head); the method (the template and the script that wrote the log were one night's scratch files and are not kept) stands only in this entry until the kit takes it; true of any project: proposed as a refinement of kit frontend F108's "How" and the `tidy` skill's `checklist.md` line on a design doc's history (generate the log from the lines not kept; prove from the commit). in the kit: kit frontend F108 (carried 2026-12-08, claude-kit R30)
 
 ### 2026-12-08: A commit of part of the tree is gated on the whole tree
 
