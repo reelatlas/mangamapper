@@ -145,10 +145,13 @@ Three lanes carry airing shows, all on the crons (`docs/runbook.md`):
   carries a rebuilt bundle: on 2026-12-08 the push of `6a1f2742` (12:26:41
   UTC) was followed by all five functions updated at 12:26:59 UTC with no
   deploy command run, each deployed `index.ts` byte for byte the repo's
-  bundle. WHAT DOES (2) IS NOT CONFIRMED: most likely Supabase's GitHub
-  integration (the dashboard, Project Settings ▸ Integrations);
-  `.github/workflows` holds `ci.yml` only, which deploys nothing. Until I
-  confirm it, a commit that changes a built bundle is treated as a deploy
+  bundle. WHAT DOES (2) IS NOT CONFIRMED. It is not Supabase's GitHub
+  integration (the dashboard, read 2026-12-08: GitHub not connected) and
+  not a workflow (`.github/workflows` holds `ci.yml` only, which deploys
+  nothing). Most likely Lovable, inferred and not observed: its GitHub App
+  is still installed and it is the one OAuth app authorized on the
+  Supabase organization (the R30 record ▸ My calls 11). Until I rule on
+  it, a commit that changes a built bundle is treated as a deploy
   the moment it is pushed to `main`: what the new code requires of
   production is read before the push, the push stays off the cron minutes,
   and `supabase functions list` is read after it. The evidence:

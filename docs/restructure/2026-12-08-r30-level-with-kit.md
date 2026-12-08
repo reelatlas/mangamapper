@@ -66,6 +66,9 @@ of it from production itself. The one line that is this session's own is marked.
   row is three days older. That reads as "no redeploy", and it is a reading, not a proof: a redeploy of
   identical code might not move the time.
 - **What left the 24 `running` rows.** My calls 12.
+- **Added later that day (about 22:05 UTC):** it is not Supabase's GitHub integration, which the first bullet
+  above calls most likely: the dashboard shows GitHub not connected. Most likely Lovable (inferred, not observed).
+  What was read is under My calls 11.
 
 **What it changes.**
 
@@ -233,6 +236,35 @@ of it from production itself. The one line that is this session's own is marked.
     - **Recommendation:** keep it on, and say so in the Profile. It closed the gap between built and deployed
       that `P3` and `P4` exist to hold, and one route is less to remember.
     - **Answered 2026-12-08:** "i need more help understanding what you mean by thi". **Open.** Nothing was done here. The kit's session is explaining it to me and went to read the Supabase dashboard in my Chrome; it met the sign-in page and waits for my sign-in. `CLAUDE.md`'s Profile line stays as it is until the cause is read.
+    - **Read 2026-12-08, about 22:05 UTC, by the kit's session in my Chrome after I signed in** (each from its
+      own page; this session read none of it but the last line):
+      - Supabase, project `ysjnqbnbtftjdepovpkt` ▸ Project Settings ▸ Integrations: GitHub is NOT connected
+        ("Connect GitHub"), the Vercel integration is not installed, no connections. **So it is not Supabase's
+        GitHub integration**, which this call and the section above named as most likely.
+      - Supabase ▸ Edge Functions: all five updated "10 hours ago"; 203 to 210 deployments each
+        (`refresh-discovery` 43).
+      - Supabase ▸ organization `srux` ▸ OAuth Apps ▸ Authorized apps: one app, Lovable, access "Organization".
+      - GitHub ▸ Settings ▸ Installed GitHub Apps: lovable.dev is installed (with ChatGPT Codex Connector,
+        Claude, Claude Design Import, Cursor, Vercel).
+      - Not it, read from this machine: no git hook and no `core.hooksPath`, no deploy in `package.json` or
+        `vercel.json`, no webhook on the repo (`gh api repos/reelatlas/mangamapper/hooks` is empty), no workflow
+        run on the push, no deploy command in any of that day's transcripts for this repo.
+      - Could not be read: Supabase's organization audit log (Team plan only; the account's audit log shows
+        dashboard actions only). Lovable's own project page was not opened.
+      - This session's own read: `git log --all --author=gpt-engineer-app` counts 2,053 commits by Lovable's
+        bot in this repo, the last on 2026-04-18 (1,594 of them on `main`).
+    - **The likely cause, inferred and not observed:** Lovable still holds both ends, the repo through its
+      GitHub App and the Supabase organization through OAuth, and deploys the functions when `main` changes.
+      What would confirm it: the Lovable project's own activity at 12:26 UTC on 2026-12-08, or revoking one
+      side and seeing a push deploy nothing.
+    - **What this does to the recommendation above:** it was written for Supabase's own integration, a route I
+      would have chosen. If it is Lovable, the deployer is a tool whose bot last committed here in April, holding access
+      to the whole Supabase organization. The choice is now: keep Lovable as the deployer, or replace it with a route I
+      choose (Supabase's GitHub integration, or the command by hand) and then revoke Lovable. The kit's session
+      is putting that to me. Mine to rule; nothing was acted on, and nothing was revoked.
+    - **Until I rule, the Profile's line, if it is changed at all:** `deploy: push main deploys (Vercel, and
+      the edge functions: by what is not confirmed, most likely Lovable); every bundle rebuilt after any lib
+      change (P3)`. Not the line written above for the integration.
 
 12. **The 24 rows of `ingest_runs` left at `running`** (the last on 2026-12-05).
     - **What:** a run whose invocation died before it closed its row stays at `running`.

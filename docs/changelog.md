@@ -1222,6 +1222,12 @@
     .github/workflows does it. The thirteen later pushes that day changed no bundle and the updated time stayed at 12:26:59. Sean on the
     deploy that morning: "I'm down to do what you recommended". Nothing is left to deploy; the record's My calls 1 is closed, calls 11
     (confirm the cause) and 12 (the 24 runs left at `running`, G58's run_stuck) are new. RM9's second half is still open.
+    **ADDED 2026-12-08, about 22:05 UTC (the dashboards read by the kit's session after Sean signed in): IT IS NOT SUPABASE'S GITHUB
+    INTEGRATION** — Project Settings ▸ Integrations shows GitHub not connected. Read: the five functions at 203 to 210 deployments each
+    (refresh-discovery 43); one OAuth app authorized on the Supabase organization, Lovable; lovable.dev among GitHub's installed apps;
+    no hook, webhook, workflow run or deploy command on this machine or the repo. LIKELY, INFERRED AND NOT OBSERVED: Lovable still
+    holds both ends and deploys the functions when main changes (its bot's last commit here is 2026-04-18). Whether it stays the
+    deployer is Sean's call (the record's My calls 11); nothing was revoked or changed.
 160. ✅ **BATCH 23 WAVE 1 APPLIED + THE CURATED CONTINUE QUEUE CONVERTED UNDER THE WALK (2026-09-08 ~00:30 UTC; Sean ruled
     2026-09-07 with Cursor: 'No to ruling 1 as one yes — split them. Ruling 2 is yes.').** THE APPLY (batch23/apply-w1.ts —
     file-driven + overlay on the batch-24 pattern, idempotent): 31 anchors, the repairs included — record-of-ragnarok 12 START 1 →
