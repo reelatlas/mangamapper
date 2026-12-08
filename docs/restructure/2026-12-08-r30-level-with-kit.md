@@ -231,8 +231,10 @@ as they stand tonight.
 
 **Checked, by number:**
 
-- The gate, last run before this file was committed: `ok   the repo has the kit's shape: profile, learnings, roadmap`
-  (its last line; `tsc -b`, lint at 456 warnings and 0 errors, 378 tests in 36 files, the build, `ledger:check`, the
+- The gate, at the pass's last commit (`b9844d14`), exit 0. Its last two lines:
+  `ok   the repo has the kit's shape: profile, learnings, roadmap` and
+  ``DUE  7 lessons in the log wait to go to the kit (`kit: pending` on the Promoted line; the `lessons` skill, §2, carries them and takes the mark off)``
+  (a `DUE` fails no gate, kit testing T103; before them `tsc -b`, lint at 456 warnings and 0 errors, 378 tests in 36 files, the build, `ledger:check`, the
   shape step, all exit 0). `npm run system:census`: OK, nine lines, the edge bundles at lib-hash `fa5227d01019`.
 - The cron gate: 31 tests. With the old check put back in one runner at a time, that runner's three unset and empty
   cases failed and the other 28 passed, for each of the five.
@@ -255,8 +257,10 @@ as they stand tonight.
   is net; the skill's read-before now names Vault and says the read-back starts a real run; two proposed kit homes
   are better neighbors (vite, the tidy checklist); the doc-cut's method is in the lesson only. It reran the five
   put-the-old-check-back cases and both proofs, and confirmed that `c370c827` fails alone.
-- `python3 -I ~/Projects/claude-kit/tooling/project-shape.py .`: `ok` for the shape, and one `DUE`: the seven lessons
-  marked `kit: pending`, which the brief keeps out of the kit tonight. `upkeep.py .`: the same `DUE`, and `ok` for the tidy.
+- `python3 -I ~/Projects/claude-kit/tooling/project-shape.py .`: `ok   the repo has the kit's shape: profile, learnings, roadmap`,
+  and one `DUE`: the seven lessons marked `kit: pending`, which the brief keeps out of the kit tonight; that is
+  all that is left, and it is the kit session's to carry. `upkeep.py .`: `ok` for the tidy (0 pieces since the
+  tidy of 2026-12-08), `ok` for the lessons (0 since the audit of 2026-12-08), and the same `DUE`.
 
 **Not read back:**
 
