@@ -106,7 +106,7 @@ MangaDex · `I36` source-scope — see docs/rules.md.
 
 ## 4. Refresh model
 
-The live cadence (four edge crons, windows, batch sizes, event triggers) is
+The live cadence (five edge crons, windows, batch sizes, event triggers) is
 in `docs/runbook.md`. The design constraints it runs under are ledger
 records: `G47` freshness map · `G15` conditional GETs · `G9` hash gate ·
 `G16` etiquette · `G29` validation tier is event-driven.
@@ -155,7 +155,7 @@ Three lanes carry airing shows, all on the crons (`docs/runbook.md`):
 Rules: `P3` lib → every edge · `P4` edge bundles carry the lib hash ·
 `P41` the cron gate · `P27` gates before commit.
 
-## 6. Schema (migrations `catalog_pipeline` → `continue_metadata`, `supabase/migrations/`)
+## 6. Schema (migrations `catalog_pipeline` → `anilist_resolved_hash`, 59 files, `supabase/migrations/`)
 
 Staging (service-role only; RLS enabled, no anon policies unless noted):
 
@@ -165,10 +165,12 @@ Staging (service-role only; RLS enabled, no anon policies unless noted):
 - `ingest_mangaupdates` — full MU series payloads keyed by MU id, hash of the acted-on fields, fetch times.
 - `ingest_wikipedia_chapters` — Wikipedia chapter-list wikitext per manga (the volume-boundary source).
 - `ingest_fractionals` — Wikipedia episode-list in-between entries (fractional positions) awaiting disposition; public read.
+- `ingest_anilist_rankings` — the weekly ranked-list snapshots (`G60`), kept as history; the census reads the latest into `seed_candidate`. Staging only.
 
 Identity:
 
 - `series_external_ids` — THE registry: pk (source, external_id) + unique (series_id, source); every external identifier maps into our canonical id here.
+- `related_work_external_ids` — the identity registry for RELATED WORKS (`I46`): an external id maps into (series_id, anilist_id) once; a collision is refused and listed, never overwritten.
 - `source_map` — AFL-specific matching ledger (afl_slug pk, anilist_id, mal_id, disposition, match_method, confidence, verified).
 
 Canonical (anon `SELECT` via RLS):
@@ -177,7 +179,7 @@ Canonical (anon `SELECT` via RLS):
 - `series_components` — every AniList entry a series is built from: season order, episode ranges in the series' continuous numbering, `kind` (season/movie/ova/special), `watch_position`, `air_date`.
 - `series_relations` — typed links between canonical series (sequel/prequel/side_story/spin_off/alternative/remake).
 - `series_scopes` — the range of the source manga an entry owns (chapter/volume start–end) when several series share one manga.
-- `episodes` — pk (series_id, number); `type` check-constrained to the four tokens; title/air date.
+- `episodes` — pk (series_id, number); `type` check-constrained to the three tokens (canon / mixed / filler, `three_standings`); title/air date.
 - `chapter_anchors` — per-episode ep↔chapter record with `source` provenance (afg / afg-continua / mu / wiki / manual / research): `chapter` (END), `start_chapter`, `chapters_adapted`, `volume`, `note`, and the continue-read fields `continue_chapter` / `continue_kind` / `continue_note`.
 - `episode_annotations` — first-class non-linear facts per episode (rearranged, graft, partial, divergence, …) with their evidence.
 - `series.source_relation` — I40 (2026-08-28): `adaptation` | `parallel` | NULL (no source). HOW the anime stands to its linked work; derived by the resolver / heal-source-kinds from `lib/rulings/source-relations.ts` (a parallel series' manga link is part of the ruling — AniList has no ADAPTATION edge for it).
@@ -190,6 +192,7 @@ Ops:
 
 - `ingest_runs` — per-run counters (fetched/unchanged/changed/flagged) + status.
 - `ingest_flags` — kind, detail jsonb, status (open/confirmed/dismissed) — the confirm queue.
+- `series_ledger` — the tombstone ledger (`P40`): every series row's creation and deletion, written by triggers the application cannot skip; service-role only.
 
 Application (pre-pipeline, user-scoped):
 
@@ -198,6 +201,7 @@ Application (pre-pipeline, user-scoped):
 - `manga_reader_sites` — per-user reader-site bookmarks.
 
 Functions: `invoke_edge_refresh`, `set_vault_secret` (see §5),
+`series_ledger_on_insert`, `series_ledger_on_delete` (`P40`),
 `handle_new_user`, `update_updated_at_column`.
 
 Rules: `I2` identity registry · `T1` episode-type vocabulary · `A24` anchor
@@ -267,7 +271,7 @@ A canonical series is an aggregate we own, with explicit provenance:
   standalone — that never writes; Sean rules at a sitting whose recap is
   generated (`research/discovery/recap.ts`). Promotion reuses the machine:
   a component is an `OVERRIDE_CHAINS` ruled extension, a series is the seed
-  writer (planned, `PROPOSAL.md` §4), an extra is `I39` / `N7`. The design:
+  writer (`lib/seed.ts`, below; designed in `PROPOSAL.md` §4), an extra is `I39` / `N7`. The design:
   `scripts/ingest/research/discovery/PROPOSAL.md`.
 - `series_scopes` records which range of a shared manga each series owns;
   an adjoining sibling scope is a continuation handoff.

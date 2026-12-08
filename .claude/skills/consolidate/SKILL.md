@@ -27,7 +27,7 @@ Two modes:
   is not.
 - `npm run system:census` — ledger + citations, unpaged selects (`P32`),
   one-hop cases, rosters, rulings index, generated docs fresh, edge
-  lib-hash (`P4`). **Red is blocking** during the restructure phase. A red
+  lib-hash (`P4`). **Red is blocking.** A red
   here is a broken link in the reference system, not a data problem — fix
   the link (or the record), never work around it.
 - Deep trigger: `git diff <last-save-point>..HEAD -- scripts/ingest/lib/`
@@ -81,8 +81,8 @@ oldest-first puller: check `changed_at` vs `fetched_at` by day when a source
 - **An EVENT roster script runs only on its trigger, after you have READ it, with `--dry-run` first where it has one — and a script with no dry-run is never assumed to have one** (INCIDENT-2026-09-05, `P40`): `audit-titles.ts` was run to apply one exclusion and deleted six series through a cascade against a stale fixture index; `afg-expansion.ts` has no dry-run and created a series when the flag was passed. `wiki-episodes-backfill.ts` HAS one since 2026-09-07 (`--dry-run`): its first catalog run refused a wrong +14 lock on re-zero that a live run would have written — use it before every event run. Never run a script for its side effect; find the ruling map its job belongs to.
 
 Runs the HEAL roster's standard entries in order (`P20`): scopes, continua,
-coverage (self-healing), volume boundaries, the coverage walk's continues (`C2` amended 2026-09-07 — heal-coverage-continues),
-assert-overrides (`T6`/`G53`), watch order, relations, flag cleanup. Event
+coverage (self-healing), volume boundaries, assert-overrides (`T6`/`G53`),
+the coverage walk's continues (`C2` amended 2026-09-07 — heal-coverage-continues), watch order, relations, flag cleanup. Event
 healers are listed by `npm run heal -- --list`; run one only on its trigger.
 If numbering/type rulings changed: re-run `resolveSeries` for the affected
 series (stale-zone healing).
@@ -90,7 +90,7 @@ series (stale-zone healing).
 ## 5. Census — `npm run census`, then triage by rule
 
 `audit-ui-truth.ts` (every class), `verify-series-display.ts --all`,
-`audit-afg-structure.ts`. Then:
+`audit-afg-structure.ts`, `audit-discovery.ts`. Then:
 
 - **`ruling_violation` MUST be 0** (`P18`) — a writer bypassed a gate or a
   healer has not run; fix the writer, never the data alone.

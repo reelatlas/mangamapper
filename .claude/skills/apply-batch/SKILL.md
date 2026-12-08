@@ -71,7 +71,7 @@ line after it. Never point Sean at the file for the baseline.**
    from `hole | open | walk | post_series` and the walk's own note prepended
    — a curated value that merely restates the walk is dead weight, and one
    that disagrees with it lands in `continue_offwalk_curated` for Sean.
-3. **Dry run** — `apply-research-batch-N.ts --dry-run`. Read the output as
+3. **Dry run** — the batch's own apply script, `research/batchNN/apply-*.ts --dry-run` (the runbook: there is no `apply-research-batch-N.ts` any more; those are in `history/`). Read the output as
    a proposal. Every line is a change you are authorising.
 4. **Apply.** The script is idempotent and file-driven; re-running as later
    verdicts arrive is expected — UNLESS a verdict was written against a
@@ -103,8 +103,8 @@ ruled), add it to `lib/rulings/index.ts`, move the script to
 - **The healer owns continues; the apply writes facts** (`C2` amended 2026-09-07 — supersedes the T24-landing line 'a continue equal to the END is derived'): an open END (kind open) IS stored, by the healer, from the span's page split and the next row's START; a value equal to END + 1 is never stored. The apply never restates what the walk derives — dry-run the healer on the series after the anchors land and read its lines as the continue proposal.
 - **Repairs on derivation-tier rows get wiped** (`P8`): a repaired value on
   `mu` / `afg` / `afg-continua` is deleted by that source's next re-derive.
-  Flip the row to `manual`. Batches 15/16 forgot — 14 rows carry a
-  `retiresWhen: 'P8 check…'` in `docs/rulings.md`.
+  Flip the row to `manual`. Batches 15/16 forgot — 14 rows once carried a
+  `retiresWhen: 'P8 check…'`; `docs/rulings.md` holds none today (read 2026-12-08).
 - **Regime maps launder bad data** (`R29`): `REORDER_REGIMES` is a WAIVER of
   the order guard; it once turned a corrupted verdict into a "ruled"
   annotation. List a series only for verdict-documented pervasive reorder,

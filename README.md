@@ -54,7 +54,7 @@ deliberately not here").
 - `scripts/ingest/lib/ledger/` — the rules as typed records; rendered to
   `docs/rules.md` by `npm run ledger:docs`.
 - `scripts/restructure/` — `ledger-check`, `system-census`, doc generators.
-- `supabase/migrations/` — 56 migrations: schema, RLS, cron, vault.
+- `supabase/migrations/` — 59 migrations: schema, RLS, cron, vault.
 
 Docs: `CLAUDE.md` routes to everything; `docs/STATE.md` is where the
 project stands; `docs/rules.md` the ledger; `docs/architecture.md`,
@@ -74,7 +74,7 @@ trigger:
   `ErrorBoundary`; a failed fetch shows `FetchError`; both log to the
   console. Trigger: real traffic.
 - **Scripts are not strict TypeScript.** `src/` is; `scripts/` (51k lines,
-  heavy `any` at the HTTP boundaries) is typed per module behind its 300
+  heavy `any` at the HTTP boundaries) is typed per module behind its 335
   tests as modules are touched. Trigger: a module's next change.
 - **Research transcripts are tracked** (`scripts/ingest/research/`, 15 MB):
   they are the provenance the ledger cites. Trigger for LFS: the clone
