@@ -148,11 +148,13 @@ Three lanes carry airing shows, all on the crons (`docs/runbook.md`):
   bundle. WHAT DOES (2) IS NOT CONFIRMED. It is not Supabase's GitHub
   integration (the dashboard, read 2026-12-08: GitHub not connected) and
   not a workflow (`.github/workflows` holds `ci.yml` only, which deploys
-  nothing). Most likely Lovable, inferred and not observed: its GitHub App
-  is still installed and it is the one OAuth app authorized on the
-  Supabase organization (the R30 record ▸ My calls 11). Until I rule on
-  it, a commit that changes a built bundle is treated as a deploy
-  the moment it is pushed to `main`: what the new code requires of
+  nothing). Most likely Lovable: it is seen receiving every push (its
+  project lists each one), its GitHub App is installed and it is the one
+  OAuth app authorized on the Supabase organization; the deploy itself is
+  not seen. It stays the deployer until I am back on the project (my
+  ruling of 2026-12-08, `docs/PLAN.md` RM43). Until the deploy moves, a
+  commit that changes a built bundle is treated as a deploy the moment it
+  is pushed to `main`: what the new code requires of
   production is read before the push, the push stays off the cron minutes,
   and `supabase functions list` is read after it. The evidence:
   changelog §12.161's added line.

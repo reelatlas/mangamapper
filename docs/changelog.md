@@ -1168,6 +1168,12 @@
     FAILED AND WAS READ: cron-auth.test.ts timed out at 5 s under a load average of 242 (the R30 sessions gating at once; suite 45 s
     against 5 s); the next run passed with nothing changed; its fix sits in a file inside the lib hash, so it waits for the next lib
     change (call 15). No lib file, no bundle, no data touched; system census green. Two lessons logged, `kit: pending`.
+    **ADDED 2026-12-08, later: CALL 11 RULED.** Sean, after the dashboards were read (§12.161's second added line; and his Lovable project
+    lists every push of the day as "Pushed from GitHub", so Lovable receiving each push is seen, the deploy itself still inferred):
+    "Lovable as a deployer, yeah, we'll keep it until we work on it, and then we can address it and make sure we get it mapped to
+    something that we do use. But yeah, until I go back on the project, I think as is fine." Nothing changes now. RM43 new: the deploy
+    moves to a route he uses, a push is proven to deploy by it, and only then Lovable's access is removed (removing it first would stop
+    the deploys). CLAUDE.md's `deploy:` line waits on his word in this repo's session (the record's call 14, now three edits).
 163. ✅ **FIVE KIT RULES COME HOME: P42 NEW, FOUR RECORDS NOTED (2026-12-08; Sean ruled on the kit's 89 one-project principles that
     day, "I agree with your recommended": keep 83, move 6 — five of the six are this repo's machinery).** Each was read whole in the kit
     (`rules.py show`) and set beside the ledger. FOUR WERE ALREADY HERE, and each record now says it stood in the kit until 2026-12-08

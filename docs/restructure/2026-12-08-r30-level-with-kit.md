@@ -265,6 +265,17 @@ of it from production itself. The one line that is this session's own is marked.
     - **Until I rule, the Profile's line, if it is changed at all:** `deploy: push main deploys (Vercel, and
       the edge functions: by what is not confirmed, most likely Lovable); every bundle rebuilt after any lib
       change (P3)`. Not the line written above for the integration.
+    - **One more read, by the kit's session:** my Lovable project "mangaMapper" lists every push of 2026-12-08
+      as "Pushed from GitHub", by its commit subject, each "Build unsuccessful". So Lovable receiving every push
+      is seen; that its sync is what deploys the functions is still inferred.
+    - **Answered 2026-12-08** (in the kit's session, after reading the above): "Lovable as a deployer, yeah,
+      we'll keep it until we work on it, and then we can address it and make sure we get it mapped to something
+      that we do use. But yeah, until I go back on the project, I think as is fine." **Nothing changes now.**
+      Lovable stays the deployer and keeps its access. When I am back on the project the deploy moves to a route
+      I use, in the order RM43 gives: the new route first, proven by a push, and only then Lovable's access
+      removed; removing it first would stop the deploys. Until then a change that must wait for my go stays off
+      `main` (kit testing T107). The Profile's `deploy:` line in `CLAUDE.md` is not changed by this session: its
+      before and after are the two lines above, for my word here.
 
 12. **The 24 rows of `ingest_runs` left at `running`** (the last on 2026-12-05).
     - **What:** a run whose invocation died before it closed its row stays at `running`.
@@ -312,7 +323,11 @@ of it from production itself. The one line that is this session's own is marked.
     - **Call 9, the router row that goes** (with the move described under call 9):
       before: ``| Restructure-phase board and T4.0 agenda | `docs/restructure-plan.md` |``
       after: the row is gone.
-    - **Recommendation:** yes to both; they are what calls 7 and 9 already said.
+    - **A third, added after my ruling on call 11: the Profile's `deploy:` line.**
+      before: `deploy: push main deploys (Vercel); edge functions deploy by hand, every bundle after any lib change (P3)`
+      after: `deploy: push main deploys (Vercel, and the edge functions: most likely by Lovable, until RM43); every bundle rebuilt after any lib change (P3)`
+    - **Recommendation:** yes to all three; the first two are what calls 7 and 9 already said, and the third makes
+      the Profile say what a push does.
 
 15. **The cron gate's test timed out once, under load: give its first import room, at the next lib change.**
     (new 2026-12-08)
