@@ -66,7 +66,10 @@ deploy is your step.
 - **Before a deploy that tightens what a function requires, read that the deployed project holds it** (`P41`,
   2026-12-08): a function with no `CRON_SECRET` refuses EVERY call, and a refused call writes no `ingest_runs` row,
   so a stopped refresh is silent there. `supabase secrets list --remote=ysjnqbnbtftjdepovpkt` must name
-  `CRON_SECRET`. After the deploy, read one cron call back: `select public.invoke_edge_refresh('refresh-mu');`, then
+  `CRON_SECRET`, and Vault must hold the caller's copy (`select name from vault.decrypted_secrets where name =
+  'edge_cron_secret';` is one row). The list shows a digest, never the value, so that the two are EQUAL is proven
+  only by the read-back. After the deploy, read one cron call back: `select public.invoke_edge_refresh('refresh-mu');`
+  (a real refresh run, off its schedule: its batch is at most 20 stale rows and most runs change nothing), then
   the newest row of `net._http_response` is 200 (401: Vault's `edge_cron_secret` is not the function's secret;
   503: the function has none).
 

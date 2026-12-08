@@ -79,7 +79,7 @@ Wanted, not shaped yet.
   - eight `eslint-disable-next-line react-hooks/exhaustive-deps` in `CatalogField.tsx` give no reason
   - the library toolbar's ToggleGroupItem class string stands ten times, the reader-picker Select block three times, `interface ReaderOption` three times (with RM39's duplication)
   - `.env.example` names only the test account; the README names the two `VITE_` variables
-  - eslint's `no-unused-vars` is off; `noUnusedLocals` now holds locals and imports, and nothing holds an unused export or parameter
+  - eslint's `no-unused-vars` is off; `noUnusedLocals` holds locals and imports in `src/` only (`tsconfig.scripts.json` and `tsconfig.node.json` leave it off: 30 in 16 files under `scripts/ingest`, counted 2026-12-08), and nothing holds an unused export or parameter
   - the gate the README names ends in `npm run system:census` and the Profile's does not (RM10)
   - Done when: each is fixed, has its own item, or is dismissed by me.
 

@@ -16,10 +16,10 @@ deployed, no production endpoint was called, nothing was deleted that git does n
 | The design doc under its number: 56,801 to 23,581 bytes; every other line moved word for word to `DESIGN_LOG.md` by script; the Profile's `parts:` line; RM39 and RM40 | `44c95c04` |
 | Tidy, code: 14 unused imports and locals, two dead files, the dialog and tooltip primitives, four unused exports, two packages, four stale comments; `noUnusedLocals` on | `c370c827` |
 | Tidy, code: one footer part for three pages; the inventory written again (92 parts) | `930a7255` |
-| Tidy, docs: 21 stale facts in the README, `CLAUDE.md`'s router, architecture, the runbook, three skills and the research agent | `1d230409` |
+| Tidy, docs: 15 of the docs reviewer's 24 rows of stale fact fixed, and four more met on the way, in the README, `CLAUDE.md`'s router, architecture, the runbook, two skills and the research agent (of the other nine rows, seven are My calls 9, one is My calls 10, one is RM10) | `1d230409` |
 | The state file's queue moved to the roadmap word for word (98% to 48% of its number); RM41 | `b953b021` |
 | The explored-index's pointers follow the design doc's lines; one vocabulary line | `974003a6` |
-| Seven lessons logged, each `kit: pending`; the edge deploy's command, read-before and read-back written into the consolidate skill | the commit after this file's |
+| Seven lessons logged, each `kit: pending`; the edge deploy's command, read-before and read-back written into the consolidate skill | `44ce6a9e` |
 | This record, the marks (`Audited:`, `Tidied:`) and the state row | the last commits of the pass |
 
 Two things I decided by rule and say here:
@@ -58,7 +58,8 @@ Two things I decided by rule and say here:
      `supabase functions deploy --remote=ysjnqbnbtftjdepovpkt refresh-afl refresh-afg refresh-anilist refresh-mu refresh-discovery`
      Off the cron minutes: :40 every hour; 08:10, 09:20, 09:50 UTC; Sunday 10:30 (a deploy in a run's minute kills
      the run, §12.155).
-   - **Read back:** `select public.invoke_edge_refresh('refresh-mu');` then
+   - **Read back** (this starts a real `refresh-mu` run off its schedule: at most 20 stale rows, and most runs
+     change nothing): `select public.invoke_edge_refresh('refresh-mu');` then
      `select status_code, left(content, 200) from net._http_response order by created desc limit 1;` is 200.
      401: Vault's secret is not the function's. 503: the function has none.
    - **Keeping it as is:** if the secret is set today, the old check already refuses a wrong caller and only the
@@ -146,11 +147,11 @@ Each is a dated entry of 2026-12-08 in `docs/LEARNINGS.md`, its Promoted line en
 |---|---|---|---|
 | A check on a value that may be unset fails closed, in one shared function, and its test imports each real caller and is run once with the old check put back. | `if (secret && header !== secret)` in five functions, open when `CRON_SECRET` is unset | kit backend B28, which names this risk and says the fix waits | refines B28 (beside T15, T18) |
 | Before a deploy that tightens what the far end must hold, read that it holds it, and write down what a refusal looks like there. | `P41` deployed to a project with no `CRON_SECRET` would stop every refresh with no run row | kit `practices/testing-gates-and-shipping.md` ▸ "Deploys" | new, beside T66 |
-| Tailwind 4 reads every text file in the project, not the import graph: dead components ship their classes, and a doc that names a token changes the built CSS. | 3,358 bytes left with three dead files; `docs/DESIGN-INVENTORY.md` made the build emit `--font-serif` | kit `practices/pitfalls.md` ▸ tailwind | new pitfall |
+| Tailwind 4 reads every text file in the project, not the import graph: dead components ship their classes, and a doc that names a token changes the built CSS. | 3,358 bytes net left with three dead files; `docs/DESIGN-INVENTORY.md` made the build emit `--font-serif` | kit `practices/pitfalls.md` ▸ tailwind | new pitfall |
 | Where the linter's unused-variable rule is off, the compiler's `noUnusedLocals` is the gate. | 14 unused imports and locals passed a gate that prints 456 warnings | kit testing T55 | refines T55 |
-| A dynamic import in a Vitest test keeps a literal folder: Vite resolves one variable, in the file name only. | an import whose folder was a variable failed with "Unknown variable dynamic import"; a literal prefix works | kit `practices/pitfalls.md` ▸ vitest | new pitfall |
+| A dynamic import in a Vitest test keeps a literal folder: Vite resolves one variable, in the file name only. | an import whose folder was a variable failed with "Unknown variable dynamic import"; a literal prefix works | kit `practices/pitfalls.md` ▸ vite (the limit is Vite's, in app code too) | new pitfall |
 | A commit of part of the tree is gated on the whole tree: `gate && git commit` proves what the gate read, not what the commit holds. | `c370c827` turned `noUnusedLocals` on while one unused import it meant to remove sat in a file left for the next commit | kit testing T52 | refines T52 |
-| A doc cut to its number is built from the old file's own lines, its log is generated from the lines not kept, and the proof reads the old doc from its commit. | `DESIGN_SYSTEM.md`, 231 lines, 0 lost; `docs/STATE.md`'s two cells | kit frontend F108's "How" and the `tidy` skill's step 3.5 | refines F108 |
+| A doc cut to its number is built from the old file's own lines, its log is generated from the lines not kept, and the proof reads the old doc from its commit. | `DESIGN_SYSTEM.md`, 231 lines, 0 lost; `docs/STATE.md`'s two cells | kit frontend F108's "How" and the `tidy` skill's `checklist.md` line on a design doc's history | refines F108 |
 
 ## The kit's rules this pass leaned on
 
@@ -233,9 +234,10 @@ as they stand tonight.
   shape step, all exit 0). `npm run system:census`: OK, nine lines, the edge bundles at lib-hash `fa5227d01019`.
 - The cron gate: 31 tests. With the old check put back in one runner at a time, that runner's three unset and empty
   cases failed and the other 28 passed, for each of the five.
-- The text styles: the built CSS before and after is byte-identical once the three declarations are taken out
-  (71,809 bytes each side).
-- The dead-code commit: built CSS 71,962 to 68,604 bytes; every piece of the new file stands in the old one in the
+- The text styles: the built CSS before and after is identical once the three declarations are taken out
+  (71,811 bytes each side).
+- The dead-code commit: built CSS 71,964 to 68,606 bytes (the commit messages give 71,962, 68,604 and 71,809:
+  those are character counts, two under the bytes); every piece of the new file stands in the old one in the
   same order, bar the theme block, which lost three variables nothing reads (`--color-black`, `--container-lg`,
   `--tw-space-x-reverse`) and gained `--font-serif` (the inventory doc names it: lesson 3).
 - The design doc: `python3 docs/restructure/2026-12-08-r30-design-doc-proof.py` reads the doc at `6a1f2742`: 231
@@ -244,8 +246,13 @@ as they stand tonight.
   with a character removed and failed.
 - **One commit does not pass alone.** `c370c827` (dead code) fails `tsc -b` if checked out by itself: it turned `noUnusedLocals` on, and the removal of `AnimeDetail.tsx`'s unused `Tv` import landed in the commit after it (`930a7255`), because I staged by path and the gate read the whole tree. Both were pushed together and every commit from `930a7255` on passes. Its message also says the unused imports were in seven files; they were in six.
 - The two reviewers' findings were candidates: each fix was checked by the compiler, a grep or a `diff` before it
-  was made. The learnings log's homes were read by a blind checker (its count is in the commit that carries the
-  lessons).
+  was made.
+- The learnings log was read by a blind checker, every home and every claim of today's entries: 40 rows, 33 hold,
+  7 held in part, 0 failed. The seven are filled in the commit that moves the `Audited:` line: `noUnusedLocals`
+  holds `src/` only (30 unused imports and locals in 16 files under `scripts/ingest` pass today: RM41); 3,358 bytes
+  is net; the skill's read-before now names Vault and says the read-back starts a real run; two proposed kit homes
+  are better neighbors (vite, the tidy checklist); the doc-cut's method is in the lesson only. It reran the five
+  put-the-old-check-back cases and both proofs, and confirmed that `c370c827` fails alone.
 - `python3 -I ~/Projects/claude-kit/tooling/project-shape.py .`: `ok` for the shape, and one `DUE`: the seven lessons
   marked `kit: pending`, which the brief keeps out of the kit tonight. `upkeep.py .`: the same `DUE`, and `ok` for the tidy.
 

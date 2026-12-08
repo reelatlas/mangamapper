@@ -1160,7 +1160,7 @@
     gate's shape step; DESIGN_SYSTEM.md cut from 56,801 to 23,581 bytes (rules and reasons; values live in src/index.css), every other
     line moved word for word to DESIGN_LOG.md by script (231 lines, 0 lost — the proof is a script beside the record). TIDY, CODE: 14
     unused imports / locals, src/lib/urls.ts, the dialog + tooltip primitives, four unused exports, two packages out; noUnusedLocals on
-    for the app; one SiteFooter for three pages. TIDY, DOCS: 21 stale facts corrected (the runbook's broken freshness-map row, the
+    for the app; one SiteFooter for three pages. TIDY, DOCS: 19 stale facts corrected (the runbook's broken freshness-map row, the
     architecture schema's three missing tables, the research-agent's retired continue kinds, the apply-batch skill's retired script name,
     the consolidate skill's heal order + census list). PROCESS FIXES (the skills are their home): consolidate §2 now carries the edge
     deploy COMMAND, the read BEFORE a deploy that tightens a requirement (P41) and the read-back after it. STATE's next-action queue and

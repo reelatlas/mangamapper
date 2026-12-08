@@ -110,7 +110,7 @@ Measured on 2026-09-05, 2026-09-06 and 2026-09-07; until today these figures sto
 
 ### 2026-12-08: Tailwind reads every text file in the project, not what the app imports
 
-- Deleting a component nothing imported (`CommandDialog`, `ui/dialog.tsx`, `ui/tooltip.tsx`) took 3,358 bytes out of the built CSS: their class strings had shipped all along.
+- Deleting a component nothing imported (`CommandDialog`, `ui/dialog.tsx`, `ui/tooltip.tsx`) took the built CSS from 71,964 to 68,606 bytes, 3,358 net (about 3,410 out, and 52 in for the variable in the next line): their class strings had shipped all along.
 - Writing `docs/DESIGN-INVENTORY.md`, which names `--font-serif`, made the build emit that variable where it had not before: a doc changed the stylesheet.
 - So a before-and-after compare of built CSS holds the docs still, or accounts for each difference by name; and dead component files cost bytes until they are deleted.
 
@@ -119,7 +119,7 @@ Measured on 2026-09-05, 2026-09-06 and 2026-09-07; until today these figures sto
 ### 2026-12-08: With the linter's unused-variable rule off, the compiler's is the gate
 
 - `eslint.config.js` turns `@typescript-eslint/no-unused-vars` off, so 14 unused imports and locals in six files passed a gate that prints 456 warnings.
-- `noUnusedLocals: true` in `tsconfig.app.json` holds them now: `tsc -b` fails on one. Unused exports and parameters are held by nothing (RM41).
+- `noUnusedLocals: true` in `tsconfig.app.json` holds them now, in `src/` only: `tsc -b` fails on one there. `tsconfig.scripts.json` and `tsconfig.node.json` leave it off (a blind checker counted 30 unused imports and locals in 16 files under `scripts/ingest` the same day), and unused exports and parameters are held by nothing (RM41).
 
 **Promoted:** `tsconfig.app.json` (`noUnusedLocals`), `docs/PLAN.md` RM41 for what is left; true of any TypeScript project: proposed as a refinement of kit testing T55 (strict includes unused locals where the linter does not hold them). kit: pending
 
@@ -128,7 +128,7 @@ Measured on 2026-09-05, 2026-09-06 and 2026-09-07; until today these figures sto
 - ``await import(`../../../${SRC}/${name}.ts`)`` failed with "Unknown variable dynamic import": Vite resolves a dynamic import with one variable in the file name only, after a literal path.
 - ``await import(`../../../supabase/functions/_src/${name}.ts`)`` works.
 
-**Promoted:** the comment at the import in `scripts/ingest/lib/cron-auth.test.ts`; a fact about Vite and Vitest, true of any project: proposed as a new pitfall in kit `practices/pitfalls.md` ▸ vitest. kit: pending
+**Promoted:** the comment at the import in `scripts/ingest/lib/cron-auth.test.ts` (the rule; the error's words are in this entry); a fact about Vite, in app code as in a test, true of any project: proposed as a new pitfall in kit `practices/pitfalls.md` ▸ vite. kit: pending
 
 ### 2026-12-08: A doc cut to its number: the log is written by the script, and the proof reads the old doc from git
 
@@ -137,7 +137,7 @@ Measured on 2026-09-05, 2026-09-06 and 2026-09-07; until today these figures sto
 - A proof kept as a script beside the record can be run again from any checkout, and each was run once with a character removed to see it fail.
 - What the count cannot prove is that a rule's short form says what its paragraph said: the log's head says the doc is the rule and the log's detail still stands.
 
-**Promoted:** `docs/restructure/2026-12-08-r30-design-doc-proof.py`, `docs/restructure/2026-12-08-r30-state-queue-proof.py`, `DESIGN_LOG.md` (its head); true of any project: proposed as a refinement of kit frontend F108's "How" and the `tidy` skill's step 3.5 (generate the log from the lines not kept; prove from the commit). kit: pending
+**Promoted:** the proofs: `docs/restructure/2026-12-08-r30-design-doc-proof.py`, `docs/restructure/2026-12-08-r30-state-queue-proof.py`, `DESIGN_LOG.md` (its head); the method (the template and the script that wrote the log were one night's scratch files and are not kept) stands only in this entry until the kit takes it; true of any project: proposed as a refinement of kit frontend F108's "How" and the `tidy` skill's `checklist.md` line on a design doc's history (generate the log from the lines not kept; prove from the commit). kit: pending
 
 ### 2026-12-08: A commit of part of the tree is gated on the whole tree
 
