@@ -20,7 +20,9 @@ deployed, no production endpoint was called, nothing was deleted that git does n
 | The state file's queue moved to the roadmap word for word (98% to 48% of its number); RM41 | `b953b021` |
 | The explored-index's pointers follow the design doc's lines; one vocabulary line | `974003a6` |
 | Seven lessons logged, each `kit: pending`; the edge deploy's command, read-before and read-back written into the consolidate skill | `44ce6a9e` |
-| This record, the marks (`Audited:`, `Tidied:`) and the state row | the last commits of the pass |
+| This record and my ten calls; changelog §12.162 | `a1775899` |
+| The blind check of the learnings log (40 rows) and its seven gaps filled | `52f71aaa` |
+| The marks at the bottom of `docs/LEARNINGS.md`: `Audited:` (the log's first audit), then `Tidied:` (the repo's first full tidy: fixed 52, for me 10, logged 3) | the last two commits of the pass |
 
 Two things I decided by rule and say here:
 

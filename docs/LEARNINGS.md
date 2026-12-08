@@ -146,3 +146,4 @@ Measured on 2026-09-05, 2026-09-06 and 2026-09-07; until today these figures sto
 
 **Promoted:** `docs/restructure/2026-12-08-r30-level-with-kit.md` ▸ "What stands behind it" (the one commit that does not pass alone); true of any project: proposed as a refinement of kit testing T52. kit: pending
 
+Audited: 2026-12-08 at 52f71aaa, through "2026-12-08: A commit of part of the tree is gated on the whole tree" (ten entries, the first audit: every home and every claim of the 2026-12-08 entries read by a blind checker, 40 rows, 33 held, 7 in part and filled in 52f71aaa, 0 failed; seven lessons still `kit: pending`)
