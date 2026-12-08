@@ -204,5 +204,6 @@ The list of parts is the inventory; a part's status is a roadmap item. Here, the
 - **First-class empty states**: most series have no filler and some have no manga source. `// no_source` / no-filler must look intentional, not broken.
 - **The source-scope rule** (a series entry adapts a *range* of the source, never "the whole franchise") is a data rule: the ledger's I family ([docs/rules.md](docs/rules.md)). Lookup math, stepping bounds, and the `manga_only` tail are scope-aware.
 - **Tone scale**: `foreground` (values) → `muted-foreground` (labels/keys) → `muted-foreground/60` (disabled: `—` nulls, `// title_pending`) → type-color at 0.45 (the `#` prefix in list rows). `—` is the universal null, always disabled tone.
+- **Vocabulary**: "sections" never "arcs". The hatch's key in code is `source_only` and the screen prints `{noun} only` (manga only, novel only); `manga_only` in a line written before that is the same thing.
 - **Focus scope**: width-lock and derived-dimming exist ONLY while a field is focused; blurred = data mode.
 - **Disclosure**: chevrons rotate in fixed square boxes; hover-appended commands are literal inline text (real mono spaces), never flex-positioned.
