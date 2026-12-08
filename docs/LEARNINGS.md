@@ -53,7 +53,7 @@ Newest at the bottom.
 - A process fix stands in its skill under `.claude/skills/` and its numbered entry in `docs/changelog.md` (through §12.160); how the system is built in `docs/architecture.md`; how it is run in `docs/runbook.md`; planned changes to how I work in `docs/system-evolution.md`.
 - From now on a lesson is a dated entry here, in the same commit as its home (a ledger record by `/add-rule`, a map entry, a skill or agent line), and ends in a Promoted line naming that home; one true of any project also goes to the kit (`practices/README.md` ▸ "How a lesson gets in").
 
-**Promoted:** nothing: this entry points at the homes above and holds no lesson of its own
+**Promoted:** nothing: this entry points at the homes above and holds no lesson of its own Kit rules, by the origins sweep of 2026-12-07: kit docs D16, D51.
 
 ### 2026-12-05: What research and verification cost, carried from Claude Code's memory
 
@@ -75,7 +75,7 @@ Measured on 2026-09-05, 2026-09-06 and 2026-09-07; until today these figures sto
 - Batch 24 wave 2 (2026-09-07): a lane-A2 volume-space work is about 380k of research, and its verifier about 380k regardless of scope.
 - A consolidate deep after a week of gate changes took one evening of script work and no research tokens (2026-09-06): run it before the next wave, not after three.
 
-**Promoted:** the cost figures, the lever and my ruling on the models: `.claude/skills/research-batch/SKILL.md` ▸ "Traps this protocol has actually hit" (the verifier-floor bullet); the timing of a deep: `.claude/skills/consolidate/SKILL.md`, the "Deep trigger" bullets under the pass's opening checks
+**Promoted:** the cost figures, the lever and my ruling on the models: `.claude/skills/research-batch/SKILL.md` ▸ "Traps this protocol has actually hit" (the verifier-floor bullet); the timing of a deep: `.claude/skills/consolidate/SKILL.md`, the "Deep trigger" bullets under the pass's opening checks Kit rules, by the origins sweep of 2026-12-07: kit backend B38.
 
 ### 2026-12-05: The lab artifacts of August and September, carried from Claude Code's memory
 
@@ -90,4 +90,4 @@ Measured on 2026-09-05, 2026-09-06 and 2026-09-07; until today these figures sto
   - design system reference (stale): `6a683f9c`
   - the other labs are named with their rulings in `DESIGN_SYSTEM.md` and `docs/components/`
 
-**Promoted:** the live Theme Lab and where the theming work sits: `docs/PLAN.md` ▸ "Parked" (RM35); the lab ids: nothing: history only; the three artifact lessons (retry a listing, the blocked clipboard, lab sources kept where a cleanup cannot reach): nothing in this repo, they are true of any project and stand in the kit's `practices/pitfalls.md` ▸ claude-artifacts
+**Promoted:** the live Theme Lab and where the theming work sits: `docs/PLAN.md` ▸ "Parked" (RM35); the lab ids: nothing: history only; the three artifact lessons (retry a listing, the blocked clipboard, lab sources kept where a cleanup cannot reach): nothing in this repo, they are true of any project and stand in the kit's `practices/pitfalls.md` ▸ claude-artifacts Kit rules, by the origins sweep of 2026-12-07: kit testing T27.
