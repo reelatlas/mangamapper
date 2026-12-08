@@ -99,17 +99,17 @@ date: `python3 -I ~/Projects/claude-kit/tooling/inventory.py --write`.
 | NotFound | page | | src/pages/NotFound.tsx |
 
 92 parts: 67 atoms, 10 molecules, 9 organisms, 0 templates, 6 pages, 0 unsure.
-Tokens: src/index.css (111 named values).
+Tokens: src/index.css (81 named values).
 
 ## Foundations
 
 | role | tokens | names |
 |---|---|---|
-| color | 81 | --accent, --accent-foreground, --background, --border, --border-strong, --card, --card-foreground, --chart-1, --chart-2, --chart-3, --chart-4, --chart-5, ... and 69 more |
-| type | 7 | --font-mono, --font-sans, --font-serif, --tracking-normal, --tx-label, --tx-title, --tx-value |
+| color | 58 | --accent, --accent-foreground, --background, --border, --border-strong, --card, --card-foreground, --color-accent, --color-accent-foreground, --color-background, --color-border, --color-border-strong, ... and 46 more |
+| type | 5 | --font-mono, --font-sans, --tx-label, --tx-title, --tx-value |
 | spacing | 11 | --space-label, --space-label-block, --space-loose, --space-region, --space-tight, --spacing, --spacing-label, --spacing-label-block, --spacing-loose, --spacing-region, --spacing-tight |
 | radius | 4 | --radius, --radius-lg, --radius-md, --radius-sm |
-| shadow | 8 | --shadow, --shadow-2xl, --shadow-2xs, --shadow-lg, --shadow-md, --shadow-sm, --shadow-xl, --shadow-xs |
+| shadow | 3 | --shadow-lg, --shadow-md, --shadow-sm |
 
 | text style | set as | file |
 |---|---|---|

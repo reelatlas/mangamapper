@@ -63,7 +63,7 @@ Dedicated `--type-*` tokens; `manga_only` keeps its OWN (`--type-manga`: hatch, 
 - **One family for everything:** `IBM Plex Mono` → `JetBrains Mono` → system mono. `sans`, `serif`, and `mono` in `@theme` all resolve to this stack — the monospace look is total and intentional.
 - Weights loaded: 400 / 500 / 600 / 700.
 - Scale in practice: `text-xs` for chrome (labels, hints, badges, terminal headers), `text-sm` for body/controls, `text-base`–`text-lg` for titles, larger only on the detail page hero.
-- Tracking: `0em` (`--tracking-normal`).
+- Tracking: `0em`, the default; no token.
 - **Named text styles** (named 2026-12-08): `--tx-label` (= `text-xs`), `--tx-value` (= `text-sm`), `--tx-title` (the card title), each a `font` shorthand in the token file at the values these rules already set. No part wears one yet: type is still set by Tailwind classes. Wearing them, and a gate that refuses any other size, is `RM40`.
 
 **Card type scale (2026-08-19):** inside a card, *labels* (`anime`, `manga`, `ep`/`vol`/`ch`, `episode_list`, the expanded/collapsed controls) are `text-xs tracking-wider`; *values/body* (`ep:1122/—`, `vol:108 · ch:1092`, lookup readout, every episode-list row and section-header line) are `text-sm tabular-nums`. One size per row — hierarchy by color, never size (the meta-row rule, generalized). Badges carry their own component scale.

@@ -69,13 +69,12 @@ const PULSE_COLOR: Record<EpisodeType, string> = {
   filler: 'hsl(var(--type-filler) / 0.18)',
 };
 
-// interior_v1 banded section headers (index.css); source_only wears its own
-// purple band (2026-08-21, reverses the earlier shares-canon ruling)
+// interior_v1 banded section headers (index.css). A section is canon, mixed
+// or filler; source_only is never a section's type, so it has no band.
 const SECTION_BAND: Record<string, string> = {
   canon: 'section-band-canon',
   mixed: 'section-band-mixed',
   filler: 'section-band-filler',
-  source_only: 'section-band-manga',
 };
 
 type ListItem =
