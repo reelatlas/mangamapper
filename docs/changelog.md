@@ -1164,7 +1164,7 @@
     architecture schema's three missing tables, the research-agent's retired continue kinds, the apply-batch skill's retired script name,
     the consolidate skill's heal order + census list). PROCESS FIXES (the skills are their home): consolidate §2 now carries the edge
     deploy COMMAND, the read BEFORE a deploy that tightens a requirement (P41) and the read-back after it. STATE's next-action queue and
-    open sidecars moved word for word into PLAN (RM7, RM16; STATE 98% → 48% of its number); RM39 / RM40 / RM41 new. Six lessons logged,
+    open sidecars moved word for word into PLAN (RM7, RM16; STATE 98% → 48% of its number); RM39 / RM40 / RM41 new. Seven lessons logged,
     each `kit: pending`. Gates: tsc, lint 456 (0 errors), 378 tests, build, ledger-check, the kit's shape step, system census green.
 161. ✅ **P41 — THE CRON GATE: A REFRESH FUNCTION REFUSES EVERY CALL WITHOUT ITS SECRET (2026-12-08; RM9's first half, Sean's call of
     2026-10-28 from the kit's backend survey, built in claude-kit R30 while Sean slept). BUILT IN SOURCE, NOT DEPLOYED.** THE HOLE: all five

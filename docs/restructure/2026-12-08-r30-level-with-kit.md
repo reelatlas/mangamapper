@@ -19,7 +19,7 @@ deployed, no production endpoint was called, nothing was deleted that git does n
 | Tidy, docs: 21 stale facts in the README, `CLAUDE.md`'s router, architecture, the runbook, three skills and the research agent | `1d230409` |
 | The state file's queue moved to the roadmap word for word (98% to 48% of its number); RM41 | `b953b021` |
 | The explored-index's pointers follow the design doc's lines; one vocabulary line | `974003a6` |
-| Six lessons logged, each `kit: pending`; the edge deploy's command, read-before and read-back written into the consolidate skill | the commit after this file's |
+| Seven lessons logged, each `kit: pending`; the edge deploy's command, read-before and read-back written into the consolidate skill | the commit after this file's |
 | This record, the marks (`Audited:`, `Tidied:`) and the state row | the last commits of the pass |
 
 Two things I decided by rule and say here:
@@ -68,9 +68,10 @@ Two things I decided by rule and say here:
 
 2. **Wear the named text styles, and rule on the odd sizes (RM40).**
    - **What:** `--tx-label`, `--tx-value`, `--tx-title` are named in `src/index.css` and no part wears one. Type is
-     set by classes in about 270 places: `text-xs` 146, `text-sm` 98, and 26 in fifteen other sizes (`text-[10px]`
-     5, `text-[13px]` 3, `text-xl` 3, `text-[9px]` 2, `text-[11px]` 2, `text-lg` 2, `text-base` 2, and one each of
-     `[5px]`, `[6px]`, `[12px]`, `[15px]`, `[18px]`, `[0.64rem]`, `[0.68rem]`, `text-2xl`).
+     set by classes in 266 places (a grep of `src/**/*.tsx` at the close): `text-xs` 144, `text-sm` 96, and 26 in
+     fifteen other sizes (`text-[10px]` 5, `text-[13px]` 3, `text-xl` 3, `text-[9px]` 2, `text-[11px]` 2,
+     `text-base` 2, and one each of `[5px]`, `[6px]`, `[12px]`, `[15px]`, `[18px]`, `[0.64rem]`, `[0.68rem]`,
+     `text-lg`, `text-2xl`).
    - **Keeping:** nothing looks different; kit frontend F4 stays unfinished (named, not worn, no gate).
    - **Changing:** each part's size classes become `font: var(--tx-…)`. The shorthand resets weight and variant, so
      each swap needs a render before and after; the fifteen odd sizes each become a named style or fold into the scale.
@@ -86,7 +87,7 @@ Two things I decided by rule and say here:
    - `section-band-manga`, reached only by `SECTION_BAND.source_only` in `EpisodeList.tsx`, which no section can be
      (a section's type is canon, mixed or filler, by the type and by the database's check)
    - `@custom-variant dark` (no `dark:` class anywhere) and the `.light` block (never applied)
-   - **Keeping:** no effect on the page; the inventory counts 108 named values where about 70 are in use.
+   - **Keeping:** no effect on the page; the inventory counts 108 named values, and about 30 of them are these.
    - **Recommendation:** remove all but `.light` and the `dark` variant, which are the theme question (RM35); no pixel moves.
 
 4. **Toasts follow the operating system's theme.** `src/components/ui/sonner.tsx` asks `next-themes` for the theme
@@ -114,11 +115,11 @@ Two things I decided by rule and say here:
      each stays as it is. `CLAUDE.md` has room (79% of its number).
 
 8. **Quieter text by opacity (kit frontend F20).** The tone scale is `muted-foreground/60` and a type color at 0.45;
-   119 classes take an opacity modifier. The kit says a muted token that passes contrast, never opacity.
+   the kit's sweep counted 119 classes with an opacity modifier (not counted again tonight). The kit says a muted token that passes contrast, never opacity.
    - **Keeping:** as now. **Changing:** new tokens at measured values, which is a look and a contrast reading.
    - **Recommendation:** measure the pairs first (S27), at the next tidy's guard step; keep until then.
 
-9. **`docs/system-evolution.md` and `docs/restructure-plan.md` describe as planned what is done** (fifteen lines:
+9. **`docs/system-evolution.md` and `docs/restructure-plan.md` describe as planned what is done** (about fifteen places, by the docs reviewer's read:
    the air-date pass "deferred", the restructure charter "NOT started", T3.2 and T3.5 "planned", "eight hard
    invariants", "four edges", "88 of 258").
    - **Keeping:** a cold session reads them as live; `CLAUDE.md`'s router still points at the board.
@@ -148,6 +149,7 @@ Each is a dated entry of 2026-12-08 in `docs/LEARNINGS.md`, its Promoted line en
 | Tailwind 4 reads every text file in the project, not the import graph: dead components ship their classes, and a doc that names a token changes the built CSS. | 3,358 bytes left with three dead files; `docs/DESIGN-INVENTORY.md` made the build emit `--font-serif` | kit `practices/pitfalls.md` ▸ tailwind | new pitfall |
 | Where the linter's unused-variable rule is off, the compiler's `noUnusedLocals` is the gate. | 14 unused imports and locals passed a gate that prints 456 warnings | kit testing T55 | refines T55 |
 | A dynamic import in a Vitest test keeps a literal folder: Vite resolves one variable, in the file name only. | an import whose folder was a variable failed with "Unknown variable dynamic import"; a literal prefix works | kit `practices/pitfalls.md` ▸ vitest | new pitfall |
+| A commit of part of the tree is gated on the whole tree: `gate && git commit` proves what the gate read, not what the commit holds. | `c370c827` turned `noUnusedLocals` on while one unused import it meant to remove sat in a file left for the next commit | kit testing T52 | refines T52 |
 | A doc cut to its number is built from the old file's own lines, its log is generated from the lines not kept, and the proof reads the old doc from its commit. | `DESIGN_SYSTEM.md`, 231 lines, 0 lost; `docs/STATE.md`'s two cells | kit frontend F108's "How" and the `tidy` skill's step 3.5 | refines F108 |
 
 ## The kit's rules this pass leaned on
@@ -177,8 +179,8 @@ Applied, or visibly followed by this repo's code and docs:
   timing"; F108 says the doc restates no value the code holds. I kept each pattern's name, rule and reduced-motion
   behavior and moved the timings to the log; the stylesheet and the contracts hold them.
 - **`inventory.py` counts each export of a shadcn file as a part** (`DropdownMenuSub`, `SelectScrollUpButton`): 92
-  parts where the sweep's reader counted 35. Right by its rule (one row a part), but the table's first 66 rows are
-  vendored primitives; a `parts:` glob cannot say "one row a file". It also reads no part from the stylesheet's
+  parts where the sweep's reader counted 35. Right by its rule (one row a part), but 54 of the table's rows are
+  the exports of 13 vendored primitive files; a `parts:` glob cannot say "one row a file". It also reads no part from the stylesheet's
   `@utility` blocks (the shared class lists here), since the `parts:` line names component files only.
 - **The lessons skill's step 1a asks that the register card's `state` path be read:** the card
   (`idea-pad/ideas/mangamapper.md`) has `repo`, `url` and `stage: live`, all true, and no `state` field.
@@ -240,10 +242,11 @@ as they stand tonight.
   lines of content, 0 in neither file. The state file:
   `python3 docs/restructure/2026-12-08-r30-state-queue-proof.py`: both cells word for word. Each proof was run once
   with a character removed and failed.
+- **One commit does not pass alone.** `c370c827` (dead code) fails `tsc -b` if checked out by itself: it turned `noUnusedLocals` on, and the removal of `AnimeDetail.tsx`'s unused `Tv` import landed in the commit after it (`930a7255`), because I staged by path and the gate read the whole tree. Both were pushed together and every commit from `930a7255` on passes. Its message also says the unused imports were in seven files; they were in six.
 - The two reviewers' findings were candidates: each fix was checked by the compiler, a grep or a `diff` before it
   was made. The learnings log's homes were read by a blind checker (its count is in the commit that carries the
   lessons).
-- `python3 -I ~/Projects/claude-kit/tooling/project-shape.py .`: `ok` for the shape, and one `DUE`: the six lessons
+- `python3 -I ~/Projects/claude-kit/tooling/project-shape.py .`: `ok` for the shape, and one `DUE`: the seven lessons
   marked `kit: pending`, which the brief keeps out of the kit tonight. `upkeep.py .`: the same `DUE`, and `ok` for the tidy.
 
 **Not read back:**

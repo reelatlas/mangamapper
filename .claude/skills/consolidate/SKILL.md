@@ -59,6 +59,17 @@ changed: `npx tsx scripts/ingest/build-functions.ts`, deploy EVERY bundle
 (refresh-afl/afg/anilist/mu/discovery — every file under `_src`). The hash proves the bundles are current; the
 deploy is your step.
 
+- **The command** (Supabase CLI 3, from the repo root; its help read 2026-12-08, the command not run that day):
+  `supabase functions deploy --remote=ysjnqbnbtftjdepovpkt refresh-afl refresh-afg refresh-anilist refresh-mu refresh-discovery`.
+  Off the cron minutes (:40 every hour; 08:10, 09:20, 09:50 UTC; Sunday 10:30): a deploy landing in a run's minute
+  kills the run (§12.155).
+- **Before a deploy that tightens what a function requires, read that the deployed project holds it** (`P41`,
+  2026-12-08): a function with no `CRON_SECRET` refuses EVERY call, and a refused call writes no `ingest_runs` row,
+  so a stopped refresh is silent there. `supabase secrets list --remote=ysjnqbnbtftjdepovpkt` must name
+  `CRON_SECRET`. After the deploy, read one cron call back: `select public.invoke_edge_refresh('refresh-mu');`, then
+  the newest row of `net._http_response` is 200 (401: Vault's `edge_cron_secret` is not the function's secret;
+  503: the function has none).
+
 ## 3. Staging freshness
 
 Parser changed (`lib/afg.ts`, `lib/wikipedia.ts`, `lib/afl.ts`)? Run the
