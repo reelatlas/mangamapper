@@ -18,7 +18,7 @@ const SectionHeader = ({ icon: Icon, hoverIcon: HoverIcon, label, isOpen }: { ic
       <HoverIcon className="w-3 h-3 text-syntax-purple" />
       <HoverIcon className="w-3 h-3 text-syntax-pink" />
     </div>
-    <TripleArrow collapsed={!isOpen} compact className="ml-auto" />
+    <TripleArrow collapsed={!isOpen} className="ml-auto" />
   </div>
 );
 
@@ -251,7 +251,7 @@ const About = () => {
                   <CollapsibleTrigger onClick={(e) => e.stopPropagation()} className="flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors duration-200 cursor-pointer select-none">
                     <span className="text-muted-foreground">{'>'}</span>
                     <span className="text-syntax-cyan">crypto_wallets</span>
-                    <TripleArrow collapsed={!cryptoOpen} compact />
+                    <TripleArrow collapsed={!cryptoOpen} />
                   </CollapsibleTrigger>
                   <CollapsibleContent className="mt-2 ml-4 space-y-1.5">
                     {CRYPTO_WALLETS.map(({ ticker, address }) => (

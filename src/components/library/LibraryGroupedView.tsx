@@ -433,7 +433,7 @@ export const LibraryGroupedView = ({ userId, readerSites, progress, fetchReaderS
                     </div>
                     <div className="absolute right-3 flex items-center gap-1 font-mono text-xs text-foreground">
                       {collapsedGroups.has(group.name.toLowerCase()) ? 'expand' : 'collapse'}
-                      <TripleArrow collapsed={collapsedGroups.has(group.name.toLowerCase())} compact />
+                      <TripleArrow collapsed={collapsedGroups.has(group.name.toLowerCase())} />
                     </div>
                   </div>
                 )}
@@ -494,7 +494,7 @@ export const LibraryGroupedView = ({ userId, readerSites, progress, fetchReaderS
               <div className="absolute inset-0 bg-background/90 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-3 z-10">
                 <div className="absolute right-3 flex items-center gap-1 font-mono text-xs text-foreground">
                   {collapsedGroups.has('unassigned') ? 'expand' : 'collapse'}
-                  <TripleArrow collapsed={collapsedGroups.has('unassigned')} compact />
+                  <TripleArrow collapsed={collapsedGroups.has('unassigned')} />
                 </div>
               </div>
             </div>
