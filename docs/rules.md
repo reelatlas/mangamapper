@@ -288,7 +288,7 @@
 - `R30` Verdicts cite the rule ids they applied (planned) *(planned)* — aka `rules_applied`, `rules_applied[]`, `verdict cites rule ids`
 - `R31` The PROTOCOL is pinned for an in-flight batch (planned) *(planned)* — aka `PROTOCOL pin`, `protocol pinned`, `pinned protocol`
 
-**P — Process & pipeline** (36)
+**P — Process & pipeline** (37)
 - `P1` The data cycle, seven steps run in order — aka `the data cycle`, `data cycle`, `the cycle`
 - `P2` Rules live in shared lib code, never inline at a call site — aka `invariant 1`, `hard invariant 1`, `rules live in lib`, `every-writer rule`
 - `P3` Any lib/ change → rebuild and deploy every edge bundle — aka `invariant 2`, `hard invariant 2`, `lib → four edges`, `lib → edges`, `missed edge deploy`, `every bundle`, `lib → five edges`, `all four edges`
@@ -325,6 +325,7 @@
 - `P38` Retired wording is a ledger field the gate greps — aka `retired phrases`, `retiredPhrases`, `retired wording`, `retired-phrase register`, `stale clause check`, `note-vs-row check`
 - `P39` Visibility: list only series with classified types — aka `visibility`, `series visibility`, `staged`, `staged series`, `series_staged`, `PUBLISHED`, `deriveVisibility`, `assertVisibility`, `hidden until classified`, `staged on seed`, `public by classifier`
 - `P40` No script deletes a series; a deletion is a ledger entry — aka `no script deletes a series`, `series deletion`, `the tombstone ledger`, `series_ledger`, `series_deleted_unruled`, `RULED_DELETIONS`, `the fixture index is not an authority`, `audit-titles retired`, `assertDispositions`, `the event-script trap`, `read it, dry-run it, or do not run it`, `INCIDENT-2026-09-05`, `the audit-titles incident`
+- `P41` No cron secret, no run: refresh functions fail closed — aka `the cron gate`, `cron secret`, `CRON_SECRET`, `x-cron-secret`, `cronHandler`, `checkCronSecret`, `the edge functions fail closed`, `RM9`
 
 ## A — Anchors & position
 
@@ -4349,6 +4350,20 @@ A `series` row is deleted by exactly one path — rebuild.ts, a canonical-shape 
 - aliases: no script deletes a series, series deletion, the tombstone ledger, series_ledger, series_deleted_unruled, RULED_DELETIONS, the fixture index is not an authority, audit-titles retired, assertDispositions, the event-script trap, read it, dry-run it, or do not run it, INCIDENT-2026-09-05, the audit-titles incident
 - see: G57, I11, I1, G8, G44, G51, P5, P9, P20, P34
 
+### P41 · No cron secret, no run: refresh functions fail closed
+
+An edge refresh function runs its work only for a caller whose `x-cron-secret` header equals the function's `CRON_SECRET`. A `CRON_SECRET` that is unset, empty or blank refuses EVERY call with 503 and names the cause; a missing or different header is 401. The decision is one lib function (lib/cron-auth.ts#checkCronSecret) and every runner under supabase/functions/_src wraps its handler in cronHandler — no runner reads the secret itself (P2). The test imports each runner under _src and fails for a runner that is not behind the gate, and for a new runner with no case.
+
+*Why:* Until 2026-12-08 all five runners carried `if (secret && header !== secret) return 401`, which is OPEN when the secret is missing: a function deployed without `CRON_SECRET` would run a whole refresh — source fetches under our User-Agent, staging and canonical writes with the service key — for any caller holding the public anon key. Found by the kit's backend survey of 2026-10-28 (Open 2); the fix waited on the roadmap as RM9. An unset value is refused and named, never defaulted (kit testing T15); each runner's case was run with the old check put back and went red (kit testing T18).
+
+- ruled Sean 2026-10-28 (claude-kit docs/runs/2026-10-28-backend-survey.md Open 2 (Sean's ten calls of 2026-10-28, kit practices/backend-and-data.md); docs/PLAN.md RM9; built 2026-12-08 (claude-kit R30), changelog §12.161)
+- layer **process**
+- enforced: [lib/cron-auth.ts#checkCronSecret](../scripts/ingest/lib/cron-auth.ts) · [lib/cron-auth.ts#cronHandler](../scripts/ingest/lib/cron-auth.ts) · [supabase/functions/_src/refresh-afl.ts#cronHandler](../supabase/functions/_src/refresh-afl.ts) · [supabase/functions/_src/refresh-afg.ts#cronHandler](../supabase/functions/_src/refresh-afg.ts) · [supabase/functions/_src/refresh-anilist.ts#cronHandler](../supabase/functions/_src/refresh-anilist.ts) · [supabase/functions/_src/refresh-mu.ts#cronHandler](../supabase/functions/_src/refresh-mu.ts) · [supabase/functions/_src/refresh-discovery.ts#cronHandler](../supabase/functions/_src/refresh-discovery.ts) · [lib/cron-auth.test.ts#every edge runner is behind the gate](../scripts/ingest/lib/cron-auth.test.ts)
+- **audit: none — automation backlog**
+- witnesses: cron-auth.test.ts: every edge runner is behind the gate (P41)
+- aliases: the cron gate, cron secret, CRON_SECRET, x-cron-secret, cronHandler, checkCronSecret, the edge functions fail closed, RM9
+- see: P2, P3, P4, P9
+
 ## Alias index
 
 - * Filler marker → `T16`
@@ -4623,6 +4638,7 @@ A `series` row is deleted by exactly one path — rebuild.ts, a canonical-shape 
 - chapters_adapted → `A30`
 - chart lane suppression → `G26`
 - check the gates are real → `P30`
+- checkCronSecret → `P41`
 - checkpoint after every wave → `P13`
 - checkpoint lattice → `R14`
 - checkpoint steps → `P13`
@@ -4701,6 +4717,9 @@ A `series` row is deleted by exactly one path — rebuild.ts, a canonical-shape 
 - covered pin → `G56`
 - covered-or-not test → `C5`
 - crawl-delay → `G16`
+- cron secret → `P41`
+- CRON_SECRET → `P41`
+- cronHandler → `P41`
 - cross-check only → `R4`
 - cross-check tier → `G41`
 - cross-model check the frames → `P36`
@@ -5335,6 +5354,7 @@ A `series` row is deleted by exactly one path — rebuild.ts, a canonical-shape 
 - retiredPhrases → `P38`
 - retype stays research-tier → `T6`
 - REVIEWED_NUMBERED_SPECIALS → `N7`
+- RM9 → `P41`
 - routine deep skips locked → `P25`
 - row presence → `A42`
 - row provenance → `G57`
@@ -5559,11 +5579,13 @@ A `series` row is deleted by exactly one path — rebuild.ts, a canonical-shape 
 - the chain → `T26`
 - the confirm queue → `G1`
 - the coverage walk → `C2`
+- the cron gate → `P41`
 - the curated map decides → `P10`
 - the cycle → `P1`
 - the data cycle → `P1`
 - the DBS relation → `I40`
 - the discover sitting → `I42`
+- the edge functions fail closed → `P41`
 - the event-script trap → `P40`
 - the fifth bundle → `G60`
 - the finder searches every variant → `G59`
@@ -5717,6 +5739,7 @@ A `series` row is deleted by exactly one path — rebuild.ts, a canonical-shape 
 - wrong chapter space by volume → `V11`
 - X 21-24 class → `T10`
 - X only-ending → `T10`
+- x-cron-secret → `P41`
 - YYH class → `N20`
 - zatch-bell lesson → `T7`
 - zone_level_only → `R13`
@@ -5726,6 +5749,6 @@ A `series` row is deleted by exactly one path — rebuild.ts, a canonical-shape 
 
 ## Scoreboard
 
-- rules: 292 (live 278, planned 7, superseded 7)
+- rules: 293 (live 279, planned 7, superseded 7)
 - live data rules with no audit class (the automation backlog): 79
-- by layer: writer 150 · display 23 · both 35 · process 84
+- by layer: writer 150 · display 23 · both 35 · process 85

@@ -758,4 +758,31 @@ export const RULES: Rule[] = [
     status: 'live',
     see: ['G57', 'I11', 'I1', 'G8', 'G44', 'G51', 'P5', 'P9', 'P20', 'P34'],
   },
+  {
+    id: 'P41',
+    aliases: ['the cron gate', 'cron secret', 'CRON_SECRET', 'x-cron-secret', 'cronHandler', 'checkCronSecret', 'the edge functions fail closed', 'RM9'],
+    family: 'P',
+    title: 'No cron secret, no run: refresh functions fail closed',
+    statement:
+      "An edge refresh function runs its work only for a caller whose `x-cron-secret` header equals the function's `CRON_SECRET`. A `CRON_SECRET` that is unset, empty or blank refuses EVERY call with 503 and names the cause; a missing or different header is 401. The decision is one lib function (lib/cron-auth.ts#checkCronSecret) and every runner under supabase/functions/_src wraps its handler in cronHandler — no runner reads the secret itself (P2). The test imports each runner under _src and fails for a runner that is not behind the gate, and for a new runner with no case.",
+    why:
+      "Until 2026-12-08 all five runners carried `if (secret && header !== secret) return 401`, which is OPEN when the secret is missing: a function deployed without `CRON_SECRET` would run a whole refresh — source fetches under our User-Agent, staging and canonical writes with the service key — for any caller holding the public anon key. Found by the kit's backend survey of 2026-10-28 (Open 2); the fix waited on the roadmap as RM9. An unset value is refused and named, never defaulted (kit testing T15); each runner's case was run with the old check put back and went red (kit testing T18).",
+    ruledBy: 'Sean',
+    ruledOn: '2026-10-28',
+    origin: "claude-kit docs/runs/2026-10-28-backend-survey.md Open 2 (Sean's ten calls of 2026-10-28, kit practices/backend-and-data.md); docs/PLAN.md RM9; built 2026-12-08 (claude-kit R30), changelog §12.161",
+    enforcement: [
+      { path: 'scripts/ingest/lib/cron-auth.ts', symbol: 'checkCronSecret' },
+      { path: 'scripts/ingest/lib/cron-auth.ts', symbol: 'cronHandler' },
+      { path: 'supabase/functions/_src/refresh-afl.ts', symbol: 'cronHandler' },
+      { path: 'supabase/functions/_src/refresh-afg.ts', symbol: 'cronHandler' },
+      { path: 'supabase/functions/_src/refresh-anilist.ts', symbol: 'cronHandler' },
+      { path: 'supabase/functions/_src/refresh-mu.ts', symbol: 'cronHandler' },
+      { path: 'supabase/functions/_src/refresh-discovery.ts', symbol: 'cronHandler' },
+      { path: 'scripts/ingest/lib/cron-auth.test.ts', symbol: 'every edge runner is behind the gate' },
+    ],
+    layer: 'process',
+    witnesses: ['cron-auth.test.ts: every edge runner is behind the gate (P41)'],
+    status: 'live',
+    see: ['P2', 'P3', 'P4', 'P9'],
+  },
 ];

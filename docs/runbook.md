@@ -52,7 +52,7 @@ only).
 
 Operating constraints: `G16` etiquette (delay, UA, credit; fixed intervals,
 never randomized) · `G15` conditional GETs · `G29` validation tier is
-event-driven · `G28` restage from raw after a parser change · `P3` lib → four
+event-driven · `G28` restage from raw after a parser change · `P3` lib →
 edges.
 
 ## 3. The research tier (ruled 2026-08-23, amended 2026-08-24/25)

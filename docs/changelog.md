@@ -1154,6 +1154,20 @@
    19-23 / 39 (chain_source) and 18 / 93-95 (AFL's loose Mixed bucket),
    beelzebub 15 / 26-28 / 51, rurouni TV ep 95 (identity). Batch 22 opens on
    the boruto follow-up (lanes I + C) with the batch-21 tooling copied.
+161. ✅ **P41 — THE CRON GATE: A REFRESH FUNCTION REFUSES EVERY CALL WITHOUT ITS SECRET (2026-12-08; RM9's first half, Sean's call of
+    2026-10-28 from the kit's backend survey, built in claude-kit R30 while Sean slept). BUILT IN SOURCE, NOT DEPLOYED.** THE HOLE: all five
+    runners carried `if (secret && req.headers.get('x-cron-secret') !== secret) return 401` — open when `CRON_SECRET` is unset: any caller
+    holding the public anon key could run a whole refresh. THE FIX (/add-rule): the decision is one lib function,
+    lib/cron-auth.ts#checkCronSecret (unset / empty / blank secret → 503 for every call, naming the cause; missing or different header → 401;
+    the comparison has no early exit), and every runner under supabase/functions/_src wraps its handler in cronHandler — no runner reads the
+    secret itself (P2). TESTS: lib/cron-auth.test.ts imports each runner for real under a stubbed Deno with its work mocked — 5 cases a
+    runner + a roster case (a new runner with no case fails) + 5 on the pure decision = 31 (378 tests in all). PROVEN ABLE TO FAIL (kit T18):
+    the old check put back in each runner in turn → that runner's three unset / empty cases red, the other 28 green, five times. Ledger
+    record P41 (293 rules); rules.md regenerated; the five bundles rebuilt (lib-hash fa5227d01019…), system census green. **BUILT AND
+    DEPLOYED DIFFER ON PURPOSE**: the bundles in the repo carry the gate, the deployed functions still run the old check until Sean deploys
+    all five (P3) — after reading that `CRON_SECRET` is set on the functions and equals Vault's `edge_cron_secret`, since a deploy without
+    it turns every cron call into a 503 and the refreshes stop without a run row (docs/restructure/2026-12-08-r30-level-with-kit.md ▸ My
+    calls 1). No data written, no endpoint called. RM9's second half (the Lovable-era definer's `search_path`) is untouched.
 160. ✅ **BATCH 23 WAVE 1 APPLIED + THE CURATED CONTINUE QUEUE CONVERTED UNDER THE WALK (2026-09-08 ~00:30 UTC; Sean ruled
     2026-09-07 with Cursor: 'No to ruling 1 as one yes — split them. Ruling 2 is yes.').** THE APPLY (batch23/apply-w1.ts —
     file-driven + overlay on the batch-24 pattern, idempotent): 31 anchors, the repairs included — record-of-ragnarok 12 START 1 →

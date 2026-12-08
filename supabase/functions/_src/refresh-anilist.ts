@@ -14,6 +14,7 @@
 //   a manual call may pass { "resolveBudget": N } (the time budget never exceeds the wall clock)
 
 import { refreshAniList } from '../../../scripts/ingest/lib/anilist-refresh';
+import { cronHandler } from '../../../scripts/ingest/lib/cron-auth';
 
 declare const Deno: {
   env: { get(k: string): string | undefined };
@@ -23,11 +24,8 @@ declare const Deno: {
 const RESOLVE_BUDGET = 40; // series re-resolved per invocation (a normal day changes a handful; a mass edit on AniList is spread over days)
 const TIME_BUDGET_MS = 110_000; // resolves stop here so staging + the run close inside the edge wall clock
 
-Deno.serve(async (req: Request) => {
-  const secret = Deno.env.get('CRON_SECRET');
-  if (secret && req.headers.get('x-cron-secret') !== secret) {
-    return new Response(JSON.stringify({ error: 'unauthorized' }), { status: 401 });
-  }
+// P41: the gate is lib/cron-auth.ts — an unset or empty CRON_SECRET refuses every call.
+Deno.serve(cronHandler((k) => Deno.env.get(k), async (req: Request) => {
   const body: { resolveBudget?: number; timeBudgetMs?: number } = await req.json().catch(() => ({}));
   const resolveBudget = Number(body?.resolveBudget) > 0 ? Number(body.resolveBudget) : RESOLVE_BUDGET;
   const timeBudgetMs = Math.min(Number(body?.timeBudgetMs) > 0 ? Number(body.timeBudgetMs) : TIME_BUDGET_MS, TIME_BUDGET_MS);
@@ -37,4 +35,4 @@ Deno.serve(async (req: Request) => {
   } catch (err) {
     return new Response(JSON.stringify({ ok: false, error: String(err).slice(0, 300) }), { headers: { 'Content-Type': 'application/json' } });
   }
-});
+}));

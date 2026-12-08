@@ -11,6 +11,7 @@
 import { startRun, finishRun } from '../../../scripts/ingest/lib/db';
 import { snapshotRankings } from '../../../scripts/ingest/lib/rankings';
 import { stageHalo } from '../../../scripts/ingest/lib/discovery';
+import { cronHandler } from '../../../scripts/ingest/lib/cron-auth';
 declare const Deno: {
   env: { get(k: string): string | undefined };
   serve(handler: (req: Request) => Promise<Response>): void;
@@ -35,11 +36,8 @@ async function run() {
     return { ok: false, error: String(err).slice(0, 300), ...counters };
   }
 }
-Deno.serve(async (req: Request) => {
-  const secret = Deno.env.get('CRON_SECRET');
-  if (secret && req.headers.get('x-cron-secret') !== secret) {
-    return new Response(JSON.stringify({ error: 'unauthorized' }), { status: 401 });
-  }
+// P41: the gate is lib/cron-auth.ts — an unset or empty CRON_SECRET refuses every call.
+Deno.serve(cronHandler((k) => Deno.env.get(k), async () => {
   const result = await run();
   return new Response(JSON.stringify(result), { headers: { 'Content-Type': 'application/json' } });
-});
+}));

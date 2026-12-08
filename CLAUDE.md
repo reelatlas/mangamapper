@@ -66,7 +66,7 @@ Each is a ledger record — cite the id.
 
 | what | where |
 |---|---|
-| **The rules ledger** — 258 rules, ids + aliases, family strip, alias index | `docs/rules.md` (GENERATED — edit the records in `scripts/ingest/lib/ledger/`, run `ledger-check`, then `gen-docs`) |
+| **The rules ledger** — 293 rules, ids + aliases, family strip, alias index | `docs/rules.md` (GENERATED — edit the records in `scripts/ingest/lib/ledger/`, run `ledger-check`, then `gen-docs`) |
 | Per-series rulings (overrides, caps, suppressions, regimes) | today: the maps in `scripts/ingest/lib/resolve.ts` + `apply-*.ts`; after T2: `scripts/ingest/lib/rulings/` → `docs/rulings.md` |
 | Franchise / identity instances | `docs/franchise-rulings.md` (the principles are I-family rules) |
 | How the system is built | `docs/architecture.md` |

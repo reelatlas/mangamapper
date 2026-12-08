@@ -86,7 +86,7 @@ vocabulary · `T4` typing precedence · `I7` naming authority · `N24`
 effective total · `N23` same-edition band · `I38` manga link selection ·
 `I36` source-scope · `G1` flag rule · `G3` flag once · `G4` permanent
 conditions · `T26` a licence is not adoption · `I41` the label gate · `A18`
-the reorder regime + START clause · `P2` rules live in lib · `P3` lib → four
+the reorder regime + START clause · `P2` rules live in lib · `P3` lib →
 edges — see docs/rules.md.
 
 ## 3. Identity & matching
@@ -124,16 +124,21 @@ Three lanes carry airing shows, all on the crons (`docs/runbook.md`):
 - **Backfill + development**: local `tsx` scripts under `scripts/ingest/`
   (paced batches, 429/`retry-after` handling). A full AFL backfill ≈ 376
   pages × 10 s ≈ 65 min, run once, resumable.
-- **Steady state**: four Supabase Edge Functions on Supabase Cron —
-  `refresh-afl`, `refresh-anilist`, `refresh-afg`, `refresh-mu`. Their
+- **Steady state**: five Supabase Edge Functions on Supabase Cron —
+  `refresh-afl`, `refresh-anilist`, `refresh-afg`, `refresh-mu`,
+  `refresh-discovery`. Their
   bundles are **generated** from `scripts/ingest/lib` by
   `build-functions.ts`; `supabase/functions/*/index.ts` is never edited by
   hand, so crons run the same code as scripts.
 - **Cron mechanics**: pg_cron → `invoke_edge_refresh(fn)` (SECURITY DEFINER,
   reads Vault: `edge_base_url` / `edge_anon_key` / `edge_cron_secret`) →
   pg_net POST with the shared-secret header; functions verify
-  `x-cron-secret`. Secrets are set via the service-role-only
-  `set_vault_secret` RPC — never in the repo.
+  `x-cron-secret` against their own `CRON_SECRET` through
+  `lib/cron-auth.ts` and fail closed (`P41`): an unset or empty
+  `CRON_SECRET` refuses every call with 503, a wrong header is 401.
+  Secrets are set via the service-role-only `set_vault_secret` RPC (the
+  Vault side) and `supabase secrets set` (the function side) — never in
+  the repo.
 - **Secrets for scripts**: `SUPABASE_URL` + `SUPABASE_SECRET_KEY` from the
   gitignored `.env.ingest`; no AniList/AFL/AFG credentials exist at all.
 - **Supabase management access** (as of 2026-08-18, sean-m1): the Supabase
@@ -147,8 +152,8 @@ Three lanes carry airing shows, all on the crons (`docs/runbook.md`):
   history: my call, since the site holds nothing of value before launch.
   At launch the account is removed or given a strong password (`RM37`).
 
-Rules: `P3` lib → four edges · `P4` edge bundles carry the lib hash
-(planned) · `P27` gates before commit.
+Rules: `P3` lib → every edge · `P4` edge bundles carry the lib hash ·
+`P41` the cron gate · `P27` gates before commit.
 
 ## 6. Schema (migrations `catalog_pipeline` → `continue_metadata`, `supabase/migrations/`)
 
