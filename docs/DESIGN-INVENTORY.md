@@ -99,7 +99,7 @@ date: `python3 -I ~/Projects/claude-kit/tooling/inventory.py --write`.
 | NotFound | page | | src/pages/NotFound.tsx |
 
 92 parts: 67 atoms, 10 molecules, 9 organisms, 0 templates, 6 pages, 0 unsure.
-Tokens: src/index.css (81 named values).
+Tokens: src/index.css (83 named values).
 
 ## Foundations
 
@@ -109,7 +109,7 @@ Tokens: src/index.css (81 named values).
 | type | 5 | --font-mono, --font-sans, --tx-label, --tx-title, --tx-value |
 | spacing | 11 | --space-label, --space-label-block, --space-loose, --space-region, --space-tight, --spacing, --spacing-label, --spacing-label-block, --spacing-loose, --spacing-region, --spacing-tight |
 | radius | 4 | --radius, --radius-lg, --radius-md, --radius-sm |
-| shadow | 3 | --shadow-lg, --shadow-md, --shadow-sm |
+| shadow | 5 | --shadow-2xs, --shadow-lg, --shadow-md, --shadow-sm, --shadow-xs |
 
 | text style | set as | file |
 |---|---|---|
