@@ -323,6 +323,31 @@ as they stand tonight.
 | what it does that the practice does not say (four) | the kit's to weigh, not mine: seam-spacing tokens, the CVD-checked palette, the `meta-row` strut, copy as code |
 | what it explored: 17 batches in no index | closed before this pass (`93a809f8`, `docs/restructure/EXPERIMENTS.md`); its pointers repointed in `974003a6` |
 
+## Five kit rules moved into this repo's rules (2026-12-08, after the pass)
+
+I ruled on the kit's 89 one-project principles ("I agree with your recommended": keep 83, move 6). Five of the
+six are this repo's own machinery. Each was read whole in the kit and set beside the ledger; changelog §12.163.
+
+| kit id | the rule, in the kit's words | this repo's id | added or already there |
+|---|---|---|---|
+| backend B23 | Every script is on a roster: standard, which runs in order, or event, which runs by hand on a named trigger. | `P33` (an unlisted script is refused), with `P20` (healers run from the roster), `P40` (an event script is read and dry-run first) and `P42` | already there; noted in `P33` and `P40` |
+| backend B24 | No script deletes a canonical identity row: a deletion is a ledger entry made by a trigger. | `P40` | already there; noted |
+| backend B25 | A new source enters through one checklist or not at all. | `G50`, its steps in `docs/runbook.md` §7 | already there; noted |
+| backend B48 | A roster run stops at the first failure. | `P42` | **added**: the runner did it, no record said it |
+| backend B54 | An approved repair moves to the manual tier. | `P8` | already there; noted |
+
+- "Noted" is two things on the record: its origin says it stood in the kit as that id until 2026-12-08, and the
+  kit id is an alias, so `kit backend B24` resolves in `docs/rules.md`'s alias index.
+- `P42` was added by this repo's add-rule route, the three steps of it that apply (is it ruled already, the
+  predicate, the record): the mechanism existed, there is no stored outcome to audit, no lib file changed, no
+  bundle was rebuilt. `scripts/ingest/run-roster.ts` now cites `P42` where it cited `P32`.
+- **What stands behind `P42`:** `ledger:check` fails if the stopping line leaves the runner. No test runs the
+  runner against a failing step; that would take pulling its loop out of the script's top level. Worth adding? It
+  is small, and the stop has held since 2026-08-26.
+- **Noticed, not changed:** `G50`'s statement says "the same five steps" and `docs/runbook.md` §7 lists six (the
+  edge rebuild and the docs are steps of their own there); the kit's B25 listed six. Rewording a statement I
+  ruled is an amendment, so it is left as it is.
+
 ## What stands behind it
 
 **Checked, by number:**

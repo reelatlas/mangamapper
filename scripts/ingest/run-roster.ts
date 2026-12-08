@@ -2,7 +2,7 @@
 // entries are listed, never run here.
 //   npx tsx --env-file=.env.ingest scripts/ingest/run-roster.ts heal|census|pull [--dry-run] [--list]
 // Every step must exit 0; the first failure stops the run (a healer that
-// half-ran is worse than one that did not run — P32).
+// half-ran is worse than one that did not run — P42).
 import { spawnSync } from 'node:child_process';
 import { join } from 'node:path';
 import { PULL, HEAL, CENSUS, type RosterEntry } from './rosters';
@@ -20,6 +20,6 @@ for (const e of roster[which]) {
   console.log(`\n== ${which}: ${e.file} ${args.join(' ')}  — ${e.note}`);
   if (list) continue;
   const r = spawnSync('npx', ['tsx', '--env-file=.env.ingest', join('scripts/ingest', e.file), ...args], { stdio: 'inherit' });
-  if (r.status !== 0) { console.error(`\n[run-roster] ${e.file} exited ${r.status} — stopping (P32)`); process.exit(r.status ?? 1); }
+  if (r.status !== 0) { console.error(`\n[run-roster] ${e.file} exited ${r.status} — stopping (P42)`); process.exit(r.status ?? 1); }
 }
 console.log(`\n[run-roster] ${which}: done`);

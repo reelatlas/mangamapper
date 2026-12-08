@@ -231,7 +231,7 @@
 - `G46` Fractional rows are staged, then ruled, never dropped — aka `fractional staging`, `fractional staging + disposition`, `ingest_fractionals`
 - `G47` Freshness map: one scheduled path per source, windowed — aka `freshness map`, `refresh cadence`, `the four crons`
 - `G49` Inline upkeep: derived writes ride the puller — aka `inline upkeep`
-- `G50` New-source checklist: repeatable mechanism or not at all — aka `new-source checklist`, `no one-offs (sources)`
+- `G50` New-source checklist: repeatable mechanism or not at all — aka `new-source checklist`, `no one-offs (sources)`, `kit backend B25`
 - `G51` Staging keeps everything, raw HTML included — aka `staging is greedy`, `greedy staging`, `AFG re-fetch lesson`
 - `G52` Canon-tier creation: chartless manga shows still enter — aka `canon-tier creation`, `canon-tier`, `A-9`
 - `G53` Ruled air dates: AIR_DATE_OVERRIDES, applied at every write — aka `AIR_DATE_OVERRIDES`, `air-date overrides`, `air date override pass`, `ruled air dates`, `EPISODE_TITLE_OVERRIDES`, `ruled titles`, `row-content transposition`, `ruled NULL air date`
@@ -288,14 +288,14 @@
 - `R30` Verdicts cite the rule ids they applied (planned) *(planned)* — aka `rules_applied`, `rules_applied[]`, `verdict cites rule ids`
 - `R31` The PROTOCOL is pinned for an in-flight batch (planned) *(planned)* — aka `PROTOCOL pin`, `protocol pinned`, `pinned protocol`
 
-**P — Process & pipeline** (37)
+**P — Process & pipeline** (38)
 - `P1` The data cycle, seven steps run in order — aka `the data cycle`, `data cycle`, `the cycle`
 - `P2` Rules live in shared lib code, never inline at a call site — aka `invariant 1`, `hard invariant 1`, `rules live in lib`, `every-writer rule`
 - `P3` Any lib/ change → rebuild and deploy every edge bundle — aka `invariant 2`, `hard invariant 2`, `lib → four edges`, `lib → edges`, `missed edge deploy`, `every bundle`, `lib → five edges`, `all four edges`
 - `P4` Edge bundles carry the lib content hash — aka `edge hash`, `lib-hash stamp`, `T2.6`
 - `P5` Audits verify OUTCOMES; mechanical checks are mandatory — aka `invariant 3`, `hard invariant 3`, `audits verify outcomes`, `outcome-check pattern`, `script before model`
 - `P6` Incomplete data degrades gracefully — never NaN — aka `invariant 4`, `hard invariant 4`, `graceful degradation`
-- `P8` Repairs live at the manual tier — aka `invariant 7`, `hard invariant 7`, `repairs live at the manual tier`, `hikaru ep-75 wipe`, `hikaru lesson`
+- `P8` Repairs live at the manual tier — aka `invariant 7`, `hard invariant 7`, `repairs live at the manual tier`, `hikaru ep-75 wipe`, `hikaru lesson`, `kit backend B54`
 - `P9` No one-offs, no hacks, no permanent escape hatches — aka `invariant 8`, `hard invariant 8`, `no one-offs`, `no one-offs, ever`
 - `P10` Sean rules: the curated map decides, not the agent — aka `Sean rules`, `the curated map decides`, `curation principle`, `curated-first apply`, `report, don't apply uncurated`
 - `P11` Artifacts are the handoff; batch state lives on disk — aka `artifacts are the handoff`, `the governing rule`, `work-list from disk`
@@ -318,14 +318,15 @@
 - `P30` Judgment → gate → audit; an empty audit cell is the backlog — aka `judgment → gate → audit`, `judgment to gate to audit`, `the standing goal`, `direction of travel`, `check the gates are real`
 - `P31` /add-rule: gate → edges → audit → heal → deltas → record *(planned)* — aka `/add-rule`, `add-rule`, `add-rule sequence`, `T3.1`
 - `P32` Completeness is an outcome: walks prove processed = total — aka `completeness as an outcome`, `completeness sidecar`, `T2.3`, `healer-pagination trap`
-- `P33` System census checks the reference structure mechanically — aka `system census`, `T2.7`, `three rosters`, `T2.4`
+- `P33` System census checks the reference structure mechanically — aka `system census`, `T2.7`, `three rosters`, `T2.4`, `kit backend B23`
 - `P34` Historical apply scripts are kept as records, non-runnable — aka `history/`, `historical apply scripts non-runnable`, `history non-runnable`, `T2.5`, `D-5`
 - `P36` Cross-model check the frames, not just the data — aka `cross-model check the frames`, `frame check after T4.0`, `principle 8`
 - `P37` Episode-level display reads only the hydrated series — aka `metadata contract`, `card-hydration rule`, `hydration contract`, `hydrated series only`
 - `P38` Retired wording is a ledger field the gate greps — aka `retired phrases`, `retiredPhrases`, `retired wording`, `retired-phrase register`, `stale clause check`, `note-vs-row check`
 - `P39` Visibility: list only series with classified types — aka `visibility`, `series visibility`, `staged`, `staged series`, `series_staged`, `PUBLISHED`, `deriveVisibility`, `assertVisibility`, `hidden until classified`, `staged on seed`, `public by classifier`
-- `P40` No script deletes a series; a deletion is a ledger entry — aka `no script deletes a series`, `series deletion`, `the tombstone ledger`, `series_ledger`, `series_deleted_unruled`, `RULED_DELETIONS`, `the fixture index is not an authority`, `audit-titles retired`, `assertDispositions`, `the event-script trap`, `read it, dry-run it, or do not run it`, `INCIDENT-2026-09-05`, `the audit-titles incident`
+- `P40` No script deletes a series; a deletion is a ledger entry — aka `no script deletes a series`, `series deletion`, `the tombstone ledger`, `series_ledger`, `series_deleted_unruled`, `RULED_DELETIONS`, `the fixture index is not an authority`, `audit-titles retired`, `assertDispositions`, `the event-script trap`, `read it, dry-run it, or do not run it`, `INCIDENT-2026-09-05`, `the audit-titles incident`, `kit backend B24`
 - `P41` No cron secret, no run: refresh functions fail closed — aka `the cron gate`, `cron secret`, `CRON_SECRET`, `x-cron-secret`, `cronHandler`, `checkCronSecret`, `the edge functions fail closed`, `RM9`
+- `P42` A roster run stops at the first failure — aka `a roster run stops at the first failure`, `first failure stops the run`, `a healer that half-ran`, `kit backend B48`
 
 ## A — Anchors & position
 
@@ -3156,11 +3157,11 @@ A new data source enters only through the same five steps: (1) a staging table i
 
 *Why:* MangaUpdates and Wikipedia both entered this way; step 3's old "§10 table gets a row" is now a ledger record.
 
-- ruled Sean 2026-08-22 (data-pipeline §11 "New-source checklist (Sean's ruling 2026-08-22: no one-offs, ever)")
+- ruled Sean 2026-08-22 (data-pipeline §11 "New-source checklist (Sean's ruling 2026-08-22: no one-offs, ever)"; the steps as they are run: docs/runbook.md §7. Also stood in the kit as backend B25 ("a new source enters through one checklist or not at all") from 2026-10-28 until 2026-12-08, when Sean ruled the kit's one-project principles back to their repos (claude-kit R30); this record is its one home now)
 - layer **process**
 - enforced: [docs/data-pipeline.md](../docs/data-pipeline.md)
 - **audit: none — automation backlog**
-- aliases: new-source checklist, no one-offs (sources)
+- aliases: new-source checklist, no one-offs (sources), kit backend B25
 - see: G49, G51, G47, G5, identity registry, invariant 8
 
 ### G51 · Staging keeps everything, raw HTML included
@@ -3954,12 +3955,12 @@ A repaired value is a RESEARCHED value. Derivation-tier rows (source mu, afg, af
 
 *Why:* hikaru-no-go ep 75's 166→148 repair sat on a mu row and the first gated frontier pass wiped it back to 166 (2026-08-24). Batches 15/16 never promoted repaired rows — DRIFT-LIST §E.6 asks the census whether any still stand.
 
-- ruled Sean 2026-08-24 (data-pipeline §10 "Curated repairs live at the MANUAL tier (2026-08-24, the hikaru ep-75 wipe)"; §12.43)
+- ruled Sean 2026-08-24 (data-pipeline §10 "Curated repairs live at the MANUAL tier (2026-08-24, the hikaru ep-75 wipe)"; §12.43. Also stood in the kit as backend B54 ("an approved repair moves to the manual tier") from 2026-10-28 until 2026-12-08, when Sean ruled the kit's one-project principles back to their repos (claude-kit R30); this record is its one home now)
 - layer **writer**
 - enforced: [history/apply-research-batch-17.ts#REPAIRS_APPROVED](../scripts/ingest/history/apply-research-batch-17.ts) · [.claude/skills/apply-batch/SKILL.md#Repairs on derivation-tier rows get wiped](../.claude/skills/apply-batch/SKILL.md) · [.claude/skills/consolidate/SKILL.md#derivation-tier rows](../.claude/skills/consolidate/SKILL.md)
 - audit: `repair_on_derivation_tier`
 - witnesses: hikaru-no-go, mashle-magic-and-muscles
-- aliases: invariant 7, hard invariant 7, repairs live at the manual tier, hikaru ep-75 wipe, hikaru lesson
+- aliases: invariant 7, hard invariant 7, repairs live at the manual tier, hikaru ep-75 wipe, hikaru lesson, kit backend B54
 - see: P10, P31
 
 ### P9 · No one-offs, no hacks, no permanent escape hatches
@@ -4261,11 +4262,11 @@ Every catalog walk reads through a paged selectAll with an exact count, reports 
 
 *Why:* Files existing is not a metric — broken citations, unrostered healers and stale generated docs are all invisible until something asserts them.
 
-- ruled Sean 2026-08-26 (docs/restructure-plan.md §3 T2.4, T2.7; ledger-check.ts is the first piece)
+- ruled Sean 2026-08-26 (docs/restructure-plan.md §3 T2.4, T2.7; ledger-check.ts is the first piece. Its roster clause also stood in the kit as backend B23 ("every script is on a roster: standard, which runs in order, or event, which runs by hand on a named trigger") from 2026-10-28 until 2026-12-08, when Sean ruled the kit's one-project principles back to their repos (claude-kit R30); its homes now are this record (an unlisted script is refused), P20 (healers run from the roster), P40 (an event script is read and dry-run first) and P42 (the run stops at the first failure))
 - layer **process**
 - enforced: [scripts/restructure/system-census.ts](../scripts/restructure/system-census.ts) · [package.json#system:census](../package.json)
 - **audit: none — automation backlog**
-- aliases: system census, T2.7, three rosters, T2.4
+- aliases: system census, T2.7, three rosters, T2.4, kit backend B23
 - see: P4, P20, P22, P30, P32
 
 ### P34 · Historical apply scripts are kept as records, non-runnable
@@ -4342,12 +4343,12 @@ A `series` row is deleted by exactly one path — rebuild.ts, a canonical-shape 
 
 *Why:* INCIDENT-2026-09-05 (scripts/ingest/research/discovery/INCIDENT-2026-09-05.md): to apply one slug exclusion the session ran audit-titles.ts without reading it; its exclude() judged 27 staged pages corrupt against a STALE fixture index (every verdict false) and deleted the `series` row whose id equalled each slug — six series gone through every cascade (chrono-crusade, kinnikuman, orient, kakegurui, city-hunter, elemental-gelade), four living series' pages excluded and unstaged, 31 source_map rows flipped, 24 flags dismissed, and the cascades erased the evidence with the data. No point-in-time recovery existed. Recovered the same day through the existing writers (option A, Sean's decision), with residues only where a value lived in a DB column no map records (mapping_mode, asterisk_review). Cursor's fix list (2026-09-05): audit-titles must not delete canonical; the fixture index is not an authority; tombstone + census class; event scripts are read, dry-run, or not run; move the script off the live roster — all five landed here.
 
-- ruled Sean 2026-09-05 (scripts/ingest/research/discovery/INCIDENT-2026-09-05.md §The durable fix; Sean 2026-09-05 ('lets start the recovery' with Cursor's fix list); changelog §12.126)
+- ruled Sean 2026-09-05 (scripts/ingest/research/discovery/INCIDENT-2026-09-05.md §The durable fix; Sean 2026-09-05 ('lets start the recovery' with Cursor's fix list); changelog §12.126. Also stood in the kit as backend B24 ('no script deletes a canonical identity row: a deletion is a ledger entry made by a trigger') from 2026-10-28 until 2026-12-08, when Sean ruled the kit's one-project principles back to their repos (claude-kit R30); this record is its one home now, and it holds the event-script clause of kit backend B23 too)
 - layer **both**
 - enforced: [supabase/migrations/20260905150000_series_ledger.sql](../supabase/migrations/20260905150000_series_ledger.sql) · [lib/rulings/deleted-series.ts#RULED_DELETIONS](../scripts/ingest/lib/rulings/deleted-series.ts) · [audit-ui-truth.ts#series_deleted_unruled](../scripts/ingest/audit-ui-truth.ts) · [assert-overrides.ts#assertDispositions](../scripts/ingest/assert-overrides.ts) · [lib/rulings/title-exclusions.ts#MANUAL_EXCLUDE](../scripts/ingest/lib/rulings/title-exclusions.ts) · [history/audit-titles-RETIRED-2026-09-05.ts](../scripts/ingest/history/audit-titles-RETIRED-2026-09-05.ts) · [rebuild.ts](../scripts/ingest/rebuild.ts) · [.claude/skills/apply-batch/SKILL.md](../.claude/skills/apply-batch/SKILL.md) · [.claude/skills/discover/SKILL.md](../.claude/skills/discover/SKILL.md) · [.claude/skills/consolidate/SKILL.md](../.claude/skills/consolidate/SKILL.md)
 - audit: `series_deleted_unruled`
 - witnesses: chrono-crusade, kinnikuman, orient, kakegurui, city-hunter, elemental-gelade
-- aliases: no script deletes a series, series deletion, the tombstone ledger, series_ledger, series_deleted_unruled, RULED_DELETIONS, the fixture index is not an authority, audit-titles retired, assertDispositions, the event-script trap, read it, dry-run it, or do not run it, INCIDENT-2026-09-05, the audit-titles incident
+- aliases: no script deletes a series, series deletion, the tombstone ledger, series_ledger, series_deleted_unruled, RULED_DELETIONS, the fixture index is not an authority, audit-titles retired, assertDispositions, the event-script trap, read it, dry-run it, or do not run it, INCIDENT-2026-09-05, the audit-titles incident, kit backend B24
 - see: G57, I11, I1, G8, G44, G51, P5, P9, P20, P34
 
 ### P41 · No cron secret, no run: refresh functions fail closed
@@ -4364,6 +4365,19 @@ An edge refresh function runs its work only for a caller whose `x-cron-secret` h
 - aliases: the cron gate, cron secret, CRON_SECRET, x-cron-secret, cronHandler, checkCronSecret, the edge functions fail closed, RM9
 - see: P2, P3, P4, P9
 
+### P42 · A roster run stops at the first failure
+
+run-roster.ts runs a roster's standard entries in the listed order, and every step must exit 0: the first step that does not ends the run with that step's status, and no later entry runs. A healer that half-ran is worse than one that did not run, and the entries after it would work on a state the failed one left unfinished. Event entries are listed, never run by the runner (P40).
+
+*Why:* The runner has stopped this way since it was built (restructure T2.4, 2026-08-26), and its comment cited P32, whose statement is about a catalog walk proving processed = total, not about the runner: the behavior was held by one line of code and by no record. The kit carried it as backend B48 from 2026-10-28 (its backend survey of this repo) until 2026-12-08, when Sean ruled the kit's one-project principles back to their repos; this record is where it stands now. No test holds it yet: ledger-check fails if the stopping line leaves the file, and nothing runs the runner against a failing step.
+
+- ruled session 2026-08-26 (scripts/ingest/run-roster.ts header (commit 38ea3f49, restructure T2.4); kit practices/backend-and-data.md B48 from 2026-10-28 until 2026-12-08 (Sean's ruling on the kit's one-project principles, claude-kit R30: 'I agree with your recommended'); changelog §12.163)
+- layer **process**
+- enforced: [run-roster.ts#process.exit(r.status ?? 1)](../scripts/ingest/run-roster.ts)
+- **audit: none — automation backlog**
+- aliases: a roster run stops at the first failure, first failure stops the run, a healer that half-ran, kit backend B48
+- see: P20, P32, P33, P40
+
 ## Alias index
 
 - * Filler marker → `T16`
@@ -4379,8 +4393,10 @@ An edge refresh function runs its work only for a caller whose `x-cron-secret` h
 - 365-day rule → `G54`
 - 40-chapter band → `C8`
 - 6–8 wave cap → `P12`
+- a healer that half-ran → `P42`
 - a licence is not adoption → `T26`
 - a page adopts a series → `I44`
+- a roster run stops at the first failure → `P42`
 - a shorts spin-off is an extra → `I48`
 - a tag routes, research asserts → `I47`
 - a wave is the unit of loss → `P12`
@@ -4879,6 +4895,7 @@ An edge refresh function runs its work only for a caller whose `x-cron-secret` h
 - finale anchors to what it adapts → `A8`
 - finalize gate → `I25`
 - finished-total trim → `V6`
+- first failure stops the run → `P42`
 - first FULL chapter rule → `A11`
 - first unfinished chapter → `C2`
 - first-chapter display → `A13`
@@ -5034,6 +5051,11 @@ An edge refresh function runs its work only for a caller whose `x-cron-secret` h
 - Kenshin rule → `A34`
 - Kingdom S6 lesson → `G44`
 - Kingdom/Beastars/Black Butler class → `I27`
+- kit backend B23 → `P33`
+- kit backend B24 → `P40`
+- kit backend B25 → `G50`
+- kit backend B48 → `P42`
+- kit backend B54 → `P8`
 - labelled segments → `G32`
 - lag rule → `I26`
 - land and checkpoint → `P13`
@@ -5749,6 +5771,6 @@ An edge refresh function runs its work only for a caller whose `x-cron-secret` h
 
 ## Scoreboard
 
-- rules: 293 (live 279, planned 7, superseded 7)
+- rules: 294 (live 280, planned 7, superseded 7)
 - live data rules with no audit class (the automation backlog): 79
-- by layer: writer 150 · display 23 · both 35 · process 85
+- by layer: writer 150 · display 23 · both 35 · process 86

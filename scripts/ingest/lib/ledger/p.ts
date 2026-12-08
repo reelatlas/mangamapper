@@ -140,7 +140,7 @@ export const RULES: Rule[] = [
   },
   {
     id: 'P8',
-    aliases: ['invariant 7', 'hard invariant 7', 'repairs live at the manual tier', 'hikaru ep-75 wipe', 'hikaru lesson'],
+    aliases: ['invariant 7', 'hard invariant 7', 'repairs live at the manual tier', 'hikaru ep-75 wipe', 'hikaru lesson', 'kit backend B54'],
     family: 'P',
     title: 'Repairs live at the manual tier',
     statement:
@@ -148,7 +148,7 @@ export const RULES: Rule[] = [
     why: 'hikaru-no-go ep 75\'s 166→148 repair sat on a mu row and the first gated frontier pass wiped it back to 166 (2026-08-24). Batches 15/16 never promoted repaired rows — DRIFT-LIST §E.6 asks the census whether any still stand.',
     ruledBy: 'Sean',
     ruledOn: '2026-08-24',
-    origin: 'data-pipeline §10 "Curated repairs live at the MANUAL tier (2026-08-24, the hikaru ep-75 wipe)"; §12.43',
+    origin: 'data-pipeline §10 "Curated repairs live at the MANUAL tier (2026-08-24, the hikaru ep-75 wipe)"; §12.43. Also stood in the kit as backend B54 ("an approved repair moves to the manual tier") from 2026-10-28 until 2026-12-08, when Sean ruled the kit\'s one-project principles back to their repos (claude-kit R30); this record is its one home now',
     enforcement: [
       { path: 'scripts/ingest/history/apply-research-batch-17.ts', symbol: 'REPAIRS_APPROVED' },
       { path: '.claude/skills/apply-batch/SKILL.md', symbol: 'Repairs on derivation-tier rows get wiped' },
@@ -610,7 +610,7 @@ export const RULES: Rule[] = [
   },
   {
     id: 'P33',
-    aliases: ['system census', 'T2.7', 'three rosters', 'T2.4'],
+    aliases: ['system census', 'T2.7', 'three rosters', 'T2.4', 'kit backend B23'],
     family: 'P',
     title: 'System census checks the reference structure mechanically',
     statement:
@@ -618,7 +618,7 @@ export const RULES: Rule[] = [
     why: 'Files existing is not a metric — broken citations, unrostered healers and stale generated docs are all invisible until something asserts them.',
     ruledBy: 'Sean',
     ruledOn: '2026-08-26',
-    origin: 'docs/restructure-plan.md §3 T2.4, T2.7; ledger-check.ts is the first piece',
+    origin: 'docs/restructure-plan.md §3 T2.4, T2.7; ledger-check.ts is the first piece. Its roster clause also stood in the kit as backend B23 ("every script is on a roster: standard, which runs in order, or event, which runs by hand on a named trigger") from 2026-10-28 until 2026-12-08, when Sean ruled the kit\'s one-project principles back to their repos (claude-kit R30); its homes now are this record (an unlisted script is refused), P20 (healers run from the roster), P40 (an event script is read and dry-run first) and P42 (the run stops at the first failure)',
     enforcement: [{ path: 'scripts/restructure/system-census.ts' }, { path: 'package.json', symbol: 'system:census' }],
     layer: 'process',
     status: 'live',
@@ -730,7 +730,7 @@ export const RULES: Rule[] = [
   },
   {
     id: 'P40',
-    aliases: ['no script deletes a series', 'series deletion', 'the tombstone ledger', 'series_ledger', 'series_deleted_unruled', 'RULED_DELETIONS', 'the fixture index is not an authority', 'audit-titles retired', 'assertDispositions', 'the event-script trap', 'read it, dry-run it, or do not run it', 'INCIDENT-2026-09-05', 'the audit-titles incident'],
+    aliases: ['no script deletes a series', 'series deletion', 'the tombstone ledger', 'series_ledger', 'series_deleted_unruled', 'RULED_DELETIONS', 'the fixture index is not an authority', 'audit-titles retired', 'assertDispositions', 'the event-script trap', 'read it, dry-run it, or do not run it', 'INCIDENT-2026-09-05', 'the audit-titles incident', 'kit backend B24'],
     family: 'P',
     title: 'No script deletes a series; a deletion is a ledger entry',
     statement:
@@ -739,7 +739,7 @@ export const RULES: Rule[] = [
       "INCIDENT-2026-09-05 (scripts/ingest/research/discovery/INCIDENT-2026-09-05.md): to apply one slug exclusion the session ran audit-titles.ts without reading it; its exclude() judged 27 staged pages corrupt against a STALE fixture index (every verdict false) and deleted the `series` row whose id equalled each slug — six series gone through every cascade (chrono-crusade, kinnikuman, orient, kakegurui, city-hunter, elemental-gelade), four living series' pages excluded and unstaged, 31 source_map rows flipped, 24 flags dismissed, and the cascades erased the evidence with the data. No point-in-time recovery existed. Recovered the same day through the existing writers (option A, Sean's decision), with residues only where a value lived in a DB column no map records (mapping_mode, asterisk_review). Cursor's fix list (2026-09-05): audit-titles must not delete canonical; the fixture index is not an authority; tombstone + census class; event scripts are read, dry-run, or not run; move the script off the live roster — all five landed here.",
     ruledBy: 'Sean',
     ruledOn: '2026-09-05',
-    origin: "scripts/ingest/research/discovery/INCIDENT-2026-09-05.md §The durable fix; Sean 2026-09-05 ('lets start the recovery' with Cursor's fix list); changelog §12.126",
+    origin: "scripts/ingest/research/discovery/INCIDENT-2026-09-05.md §The durable fix; Sean 2026-09-05 ('lets start the recovery' with Cursor's fix list); changelog §12.126. Also stood in the kit as backend B24 ('no script deletes a canonical identity row: a deletion is a ledger entry made by a trigger') from 2026-10-28 until 2026-12-08, when Sean ruled the kit's one-project principles back to their repos (claude-kit R30); this record is its one home now, and it holds the event-script clause of kit backend B23 too",
     enforcement: [
       { path: 'supabase/migrations/20260905150000_series_ledger.sql' },
       { path: 'scripts/ingest/lib/rulings/deleted-series.ts', symbol: 'RULED_DELETIONS' },
@@ -784,5 +784,23 @@ export const RULES: Rule[] = [
     witnesses: ['cron-auth.test.ts: every edge runner is behind the gate (P41)'],
     status: 'live',
     see: ['P2', 'P3', 'P4', 'P9'],
+  },
+  {
+    id: 'P42',
+    aliases: ['a roster run stops at the first failure', 'first failure stops the run', 'a healer that half-ran', 'kit backend B48'],
+    family: 'P',
+    title: 'A roster run stops at the first failure',
+    statement:
+      "run-roster.ts runs a roster's standard entries in the listed order, and every step must exit 0: the first step that does not ends the run with that step's status, and no later entry runs. A healer that half-ran is worse than one that did not run, and the entries after it would work on a state the failed one left unfinished. Event entries are listed, never run by the runner (P40).",
+    why:
+      "The runner has stopped this way since it was built (restructure T2.4, 2026-08-26), and its comment cited P32, whose statement is about a catalog walk proving processed = total, not about the runner: the behavior was held by one line of code and by no record. The kit carried it as backend B48 from 2026-10-28 (its backend survey of this repo) until 2026-12-08, when Sean ruled the kit's one-project principles back to their repos; this record is where it stands now. No test holds it yet: ledger-check fails if the stopping line leaves the file, and nothing runs the runner against a failing step.",
+    ruledBy: 'session',
+    ruledOn: '2026-08-26',
+    origin: "scripts/ingest/run-roster.ts header (commit 38ea3f49, restructure T2.4); kit practices/backend-and-data.md B48 from 2026-10-28 until 2026-12-08 (Sean's ruling on the kit's one-project principles, claude-kit R30: 'I agree with your recommended'); changelog §12.163",
+    enforcement: [{ path: 'scripts/ingest/run-roster.ts', symbol: 'process.exit(r.status ?? 1)' }],
+    layer: 'process',
+    witnesses: [],
+    status: 'live',
+    see: ['P20', 'P32', 'P33', 'P40'],
   },
 ];

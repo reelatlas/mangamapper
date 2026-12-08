@@ -817,7 +817,7 @@ export const RULES: Rule[] = [
   },
   {
     id: 'G50',
-    aliases: ['new-source checklist', 'no one-offs (sources)'],
+    aliases: ['new-source checklist', 'no one-offs (sources)', 'kit backend B25'],
     family: 'G',
     title: 'New-source checklist: repeatable mechanism or not at all',
     statement:
@@ -825,7 +825,7 @@ export const RULES: Rule[] = [
     why: 'MangaUpdates and Wikipedia both entered this way; step 3\'s old "§10 table gets a row" is now a ledger record.',
     ruledBy: 'Sean',
     ruledOn: '2026-08-22',
-    origin: 'data-pipeline §11 "New-source checklist (Sean\'s ruling 2026-08-22: no one-offs, ever)"',
+    origin: 'data-pipeline §11 "New-source checklist (Sean\'s ruling 2026-08-22: no one-offs, ever)"; the steps as they are run: docs/runbook.md §7. Also stood in the kit as backend B25 ("a new source enters through one checklist or not at all") from 2026-10-28 until 2026-12-08, when Sean ruled the kit\'s one-project principles back to their repos (claude-kit R30); this record is its one home now',
     enforcement: [{ path: 'docs/data-pipeline.md' }],
     layer: 'process',
     auditClass: [],

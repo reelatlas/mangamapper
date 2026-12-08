@@ -1154,6 +1154,18 @@
    19-23 / 39 (chain_source) and 18 / 93-95 (AFL's loose Mixed bucket),
    beelzebub 15 / 26-28 / 51, rurouni TV ep 95 (identity). Batch 22 opens on
    the boruto follow-up (lanes I + C) with the batch-21 tooling copied.
+163. ✅ **FIVE KIT RULES COME HOME: P42 NEW, FOUR RECORDS NOTED (2026-12-08; Sean ruled on the kit's 89 one-project principles that
+    day, "I agree with your recommended": keep 83, move 6 — five of the six are this repo's machinery).** Each was read whole in the kit
+    (`rules.py show`) and set beside the ledger. FOUR WERE ALREADY HERE, and each record now says it stood in the kit until 2026-12-08
+    (its origin, and an alias so the old name resolves): kit backend B23 (every script on a roster, standard or event) = P33, with P20,
+    P40's event clause and P42; B24 (no script deletes a canonical identity row) = P40; B25 (a new source enters through one checklist) =
+    G50, the steps in runbook §7; B54 (an approved repair moves to the manual tier) = P8. ONE HAD NO RECORD: B48, a roster run stops at
+    the first failure. run-roster.ts has done it since T2.4 (2026-08-26) and its comment cited P32, whose statement is about a walk
+    proving completeness, not about the runner. NEW RECORD P42 (/add-rule, steps 0, 1, 7: the mechanism existed; no lib gate, no stored
+    outcome, so no audit class and no edge rebuild); the runner's comment and its stop message cite P42; runbook §5 names it. No test
+    runs the runner against a failing step: ledger-check fails if the stopping line leaves the file, and that is all that holds it
+    (said in the record's why). 294 rules; rules.md regenerated; lib-hash unchanged (the ledger is outside it), no bundle rebuilt, so
+    this push carries nothing a function runs. Gates and system census green.
 162. ✅ **THE R30 PASS — THE REPO LEVEL WITH THE KIT, ITS FIRST FULL TIDY (2026-12-08; claude-kit R30, run while Sean slept; the record:
     docs/restructure/2026-12-08-r30-level-with-kit.md). NO DATA, NO DEPLOY.** DESIGN: three named text styles as tokens (--tx-label /
     -value / -title, no part wears one — RM40); docs/DESIGN-INVENTORY.md written from the code by the kit's inventory.py and read by the

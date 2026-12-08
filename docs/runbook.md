@@ -109,7 +109,8 @@ script under `scripts/ingest/` is on the PULL, HEAL or CENSUS roster (with
 `history/` (`P34` — one-shots whose rulings were extracted to
 `lib/rulings/applied/`, never run again). The system census refuses an
 unlisted script. `npm run pull` / `npm run heal` / `npm run census` run the
-standard entries in roster order; `npm run heal -- --list` prints the
+standard entries in roster order and stop at the first step that does not
+exit 0 (`P42`); `npm run heal -- --list` prints the
 event healers and their triggers.
 
 Healers added in the restructure phase (2026-08-26), all standard:
