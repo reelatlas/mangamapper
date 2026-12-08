@@ -98,7 +98,7 @@ Measured on 2026-09-05, 2026-09-06 and 2026-09-07; until today these figures sto
 - The fix is one lib function (`lib/cron-auth.ts#checkCronSecret`): unset, empty or blank refuses every call and names the cause (503); a wrong header is 401. No function reads the secret itself.
 - The proof is per function, on the real file: the test imports each runner under a stubbed `Deno` with its work mocked, and a runner with no case fails the roster case. Each was run with the old check put back: its three unset and empty cases went red, the other 28 stayed green, five times.
 
-**Promoted:** the rule: ledger `P41` (`scripts/ingest/lib/ledger/p.ts`, read in `docs/rules.md`), its gate `scripts/ingest/lib/cron-auth.ts`, its test `scripts/ingest/lib/cron-auth.test.ts`, `docs/architecture.md` §5 "Cron mechanics"; true of any project (a check on a value that may be unset fails closed, and its test is run with the old check put back): proposed for kit backend B28, which names this risk and has no fix yet, beside kit testing T15 and T18. kit: pending
+**Promoted:** the rule: ledger `P41` (`scripts/ingest/lib/ledger/p.ts`, read in `docs/rules.md`), its gate `scripts/ingest/lib/cron-auth.ts`, its test `scripts/ingest/lib/cron-auth.test.ts`, `docs/architecture.md` §5 "Cron mechanics"; true of any project (a check on a value that may be unset fails closed, and its test is run with the old check put back): proposed for kit backend B28, which names this risk and has no fix yet, beside kit testing T15 and T18. in the kit: kit backend B28 (carried 2026-12-08, claude-kit R30)
 
 ### 2026-12-08: A check that fails closed is deployed only after reading that production holds what it now requires
 
@@ -106,7 +106,7 @@ Measured on 2026-09-05, 2026-09-06 and 2026-09-07; until today these figures sto
 - So the deploy is not the session's to make blind: what is read first (the function's secrets list, the caller's Vault secret) and what is read back after (one cron call's status in `net._http_response`) is written beside the deploy command.
 - Until I deploy, built and deployed differ on purpose, and the changelog says so.
 
-**Promoted:** `.claude/skills/consolidate/SKILL.md` ▸ "2. Lib → edges" (the command, the read before, the read back); `docs/changelog.md` §12.161; true of any project (before a deploy that tightens a requirement, read that the far end meets it, and say what a refusal looks like there): proposed as a new principle in kit `practices/testing-gates-and-shipping.md` ▸ "Deploys", beside T66. kit: pending
+**Promoted:** `.claude/skills/consolidate/SKILL.md` ▸ "2. Lib → edges" (the command, the read before, the read back); `docs/changelog.md` §12.161; true of any project (before a deploy that tightens a requirement, read that the far end meets it, and say what a refusal looks like there): proposed as a new principle in kit `practices/testing-gates-and-shipping.md` ▸ "Deploys", beside T66. in the kit: kit testing T107 (carried 2026-12-08, claude-kit R30)
 
 ### 2026-12-08: Tailwind reads every text file in the project, not what the app imports
 
@@ -114,21 +114,21 @@ Measured on 2026-09-05, 2026-09-06 and 2026-09-07; until today these figures sto
 - Writing `docs/DESIGN-INVENTORY.md`, which names `--font-serif`, made the build emit that variable where it had not before: a doc changed the stylesheet.
 - So a before-and-after compare of built CSS holds the docs still, or accounts for each difference by name; and dead component files cost bytes until they are deleted.
 
-**Promoted:** nothing in this repo beyond the compare's record (`docs/restructure/2026-12-08-r30-level-with-kit.md` ▸ "What stands behind it"); it is a fact about Tailwind 4, true of any project: proposed as a new pitfall in kit `practices/pitfalls.md` ▸ tailwind. kit: pending
+**Promoted:** nothing in this repo beyond the compare's record (`docs/restructure/2026-12-08-r30-level-with-kit.md` ▸ "What stands behind it"); it is a fact about Tailwind 4, true of any project: proposed as a new pitfall in kit `practices/pitfalls.md` ▸ tailwind. in the kit: kit pitfalls K150 (carried 2026-12-08, claude-kit R30)
 
 ### 2026-12-08: With the linter's unused-variable rule off, the compiler's is the gate
 
 - `eslint.config.js` turns `@typescript-eslint/no-unused-vars` off, so 14 unused imports and locals in six files passed a gate that prints 456 warnings.
 - `noUnusedLocals: true` in `tsconfig.app.json` holds them now, in `src/` only: `tsc -b` fails on one there. `tsconfig.scripts.json` and `tsconfig.node.json` leave it off (a blind checker counted 30 unused imports and locals in 16 files under `scripts/ingest` the same day), and unused exports and parameters are held by nothing (RM41).
 
-**Promoted:** `tsconfig.app.json` (`noUnusedLocals`), `docs/PLAN.md` RM41 for what is left; true of any TypeScript project: proposed as a refinement of kit testing T55 (strict includes unused locals where the linter does not hold them). kit: pending
+**Promoted:** `tsconfig.app.json` (`noUnusedLocals`), `docs/PLAN.md` RM41 for what is left; true of any TypeScript project: proposed as a refinement of kit testing T55 (strict includes unused locals where the linter does not hold them). in the kit: kit testing T55 (carried 2026-12-08, claude-kit R30)
 
 ### 2026-12-08: A dynamic import in a Vitest test keeps a literal folder
 
 - ``await import(`../../../${SRC}/${name}.ts`)`` failed with "Unknown variable dynamic import": Vite resolves a dynamic import with one variable in the file name only, after a literal path.
 - ``await import(`../../../supabase/functions/_src/${name}.ts`)`` works.
 
-**Promoted:** the comment at the import in `scripts/ingest/lib/cron-auth.test.ts` (the rule; the error's words are in this entry); a fact about Vite, in app code as in a test, true of any project: proposed as a new pitfall in kit `practices/pitfalls.md` ▸ vite. kit: pending
+**Promoted:** the comment at the import in `scripts/ingest/lib/cron-auth.test.ts` (the rule; the error's words are in this entry); a fact about Vite, in app code as in a test, true of any project: proposed as a new pitfall in kit `practices/pitfalls.md` ▸ vite. in the kit: kit pitfalls K151 (carried 2026-12-08, claude-kit R30)
 
 ### 2026-12-08: A doc cut to its number: the log is written by the script, and the proof reads the old doc from git
 
@@ -137,14 +137,14 @@ Measured on 2026-09-05, 2026-09-06 and 2026-09-07; until today these figures sto
 - A proof kept as a script beside the record can be run again from any checkout, and each was run once with a character removed to see it fail.
 - What the count cannot prove is that a rule's short form says what its paragraph said: the log's head says the doc is the rule and the log's detail still stands.
 
-**Promoted:** the proofs: `docs/restructure/2026-12-08-r30-design-doc-proof.py`, `docs/restructure/2026-12-08-r30-state-queue-proof.py`, `DESIGN_LOG.md` (its head); the method (the template and the script that wrote the log were one night's scratch files and are not kept) stands only in this entry until the kit takes it; true of any project: proposed as a refinement of kit frontend F108's "How" and the `tidy` skill's `checklist.md` line on a design doc's history (generate the log from the lines not kept; prove from the commit). kit: pending
+**Promoted:** the proofs: `docs/restructure/2026-12-08-r30-design-doc-proof.py`, `docs/restructure/2026-12-08-r30-state-queue-proof.py`, `DESIGN_LOG.md` (its head); the method (the template and the script that wrote the log were one night's scratch files and are not kept) stands only in this entry until the kit takes it; true of any project: proposed as a refinement of kit frontend F108's "How" and the `tidy` skill's `checklist.md` line on a design doc's history (generate the log from the lines not kept; prove from the commit). in the kit: kit frontend F108 and kit docs D8 (carried 2026-12-08, claude-kit R30)
 
 ### 2026-12-08: A commit of part of the tree is gated on the whole tree
 
 - The dead-code commit (`c370c827`) was staged by path, leaving three pages for the footer commit after it, and the gate ran green on the working tree. One of those pages (`AnimeDetail.tsx`) held an unused import the commit meant to remove, and the commit turned `noUnusedLocals` on: checked out alone, `c370c827` fails `tsc -b`. The next commit (`930a7255`) holds the removal, both were pushed together, and the head passes.
 - `gate && git commit` proves the tree the gate read, not the commit: when a commit leaves files out, either nothing it holds leans on them, or the commit is not split.
 
-**Promoted:** `docs/restructure/2026-12-08-r30-level-with-kit.md` ▸ "What stands behind it" (the one commit that does not pass alone); true of any project: proposed as a refinement of kit testing T52. kit: pending
+**Promoted:** `docs/restructure/2026-12-08-r30-level-with-kit.md` ▸ "What stands behind it" (the one commit that does not pass alone); true of any project: proposed as a refinement of kit testing T52. in the kit: kit testing T52 (carried 2026-12-08, claude-kit R30)
 
 Audited: 2026-12-08 at 52f71aaa, through "2026-12-08: A commit of part of the tree is gated on the whole tree" (ten entries, the first audit: every home and every claim of the 2026-12-08 entries read by a blind checker, 40 rows, 33 held, 7 in part and filled in 52f71aaa, 0 failed; seven lessons still `kit: pending`)
 Tidied: 2026-12-08 at 5aab47d8, full (fixed 52, for Sean 10, logged 3)
