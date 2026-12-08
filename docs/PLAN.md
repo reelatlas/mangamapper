@@ -40,6 +40,7 @@ Wanted, not shaped yet.
   - the zone-owns-texture rule has no ledger id (`P29` and `P30` say it should have one)
   - `MappingStrip`'s 6px hatch period hides the `source_only` marker on tails under about 12px, so the honest-gap marker vanishes exactly when the gap is smallest; not yet verified against real data
   - Done when: the rule has its record by `/add-rule`, and the marker is checked on real data and fixed or dismissed.
+- **RM38 the design system against the kit's read** (claude-kit R19, 2026-12-07): the kit read this repo's tokens, text styles, parts, inventory and guard against its frontend practice, a checker read every row again, and the list is `~/Projects/claude-kit/docs/runs/2026-12-07-milestone-6/sweep/mangamapper/gaps.md`: 18 rules it follows, 31 rows it lacks or does another way, 4 it does that the practice does not say. At the next tidy the list is read against the files as they then stand, and each row is fixed, kept as a row of "Where this project differs from the kit", or left with its reason. Done when: every row has one of the three.
 
 ## Parked
 
