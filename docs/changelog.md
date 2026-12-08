@@ -1154,6 +1154,18 @@
    19-23 / 39 (chain_source) and 18 / 93-95 (AFL's loose Mixed bucket),
    beelzebub 15 / 26-28 / 51, rurouni TV ep 95 (identity). Batch 22 opens on
    the boruto follow-up (lanes I + C) with the batch-21 tooling copied.
+162. ✅ **THE R30 PASS — THE REPO LEVEL WITH THE KIT, ITS FIRST FULL TIDY (2026-12-08; claude-kit R30, run while Sean slept; the record:
+    docs/restructure/2026-12-08-r30-level-with-kit.md). NO DATA, NO DEPLOY.** DESIGN: three named text styles as tokens (--tx-label /
+    -value / -title, no part wears one — RM40); docs/DESIGN-INVENTORY.md written from the code by the kit's inventory.py and read by the
+    gate's shape step; DESIGN_SYSTEM.md cut from 56,801 to 23,581 bytes (rules and reasons; values live in src/index.css), every other
+    line moved word for word to DESIGN_LOG.md by script (231 lines, 0 lost — the proof is a script beside the record). TIDY, CODE: 14
+    unused imports / locals, src/lib/urls.ts, the dialog + tooltip primitives, four unused exports, two packages out; noUnusedLocals on
+    for the app; one SiteFooter for three pages. TIDY, DOCS: 21 stale facts corrected (the runbook's broken freshness-map row, the
+    architecture schema's three missing tables, the research-agent's retired continue kinds, the apply-batch skill's retired script name,
+    the consolidate skill's heal order + census list). PROCESS FIXES (the skills are their home): consolidate §2 now carries the edge
+    deploy COMMAND, the read BEFORE a deploy that tightens a requirement (P41) and the read-back after it. STATE's next-action queue and
+    open sidecars moved word for word into PLAN (RM7, RM16; STATE 98% → 48% of its number); RM39 / RM40 / RM41 new. Six lessons logged,
+    each `kit: pending`. Gates: tsc, lint 456 (0 errors), 378 tests, build, ledger-check, the kit's shape step, system census green.
 161. ✅ **P41 — THE CRON GATE: A REFRESH FUNCTION REFUSES EVERY CALL WITHOUT ITS SECRET (2026-12-08; RM9's first half, Sean's call of
     2026-10-28 from the kit's backend survey, built in claude-kit R30 while Sean slept). BUILT IN SOURCE, NOT DEPLOYED.** THE HOLE: all five
     runners carried `if (secret && req.headers.get('x-cron-secret') !== secret) return 401` — open when `CRON_SECRET` is unset: any caller
