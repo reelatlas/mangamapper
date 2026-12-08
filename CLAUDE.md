@@ -161,7 +161,7 @@ github.com/reelatlas/claude-kit): `orchestrate`, `tidy`, `ship`, `save`,
 
 ```
 gate: npx tsc -b --noEmit && npm run lint && npm test && npm run build && npm run ledger:check && node scripts/kit-shape.mjs
-deploy: push main deploys (Vercel); edge functions deploy by hand, every bundle after any lib change (P3)
+deploy: push main deploys (Vercel, and the edge functions: most likely by Lovable, until RM43); every bundle rebuilt after any lib change (P3)
 branch: main, no PRs
 commits: conventional prefix (feat, fix, docs, chore, test, data), subject under 72 characters, ledger ids cited
 practices: docs-and-hygiene, testing-gates-and-shipping, frontend-and-design-system, backend-and-data
