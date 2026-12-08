@@ -32,7 +32,8 @@ Ready to start, in order.
 - **RM8 My sign-off queues**: the Tennis annotation (asterisk_unreviewed 181), the two sliver sign-offs, the five fractionals, the Berserk count_mismatch flag, soul-eater-not's N22 anchor, the open-flag backlog (359). Done when: each is signed or dismissed by me.
 - **RM9 Edge and database security**: the refresh functions refuse a call when `CRON_SECRET` is unset (ledger rule `P41`, tests and bundles with it, §12.161; **live since 2026-12-08 12:26:59 UTC**: the push of `6a1f2742` deployed all five, and the hourly cron calls since read 200, so the secret is set and equals Vault's; what deploys on a push is not confirmed, `docs/restructure/2026-12-08-r30-level-with-kit.md` ▸ My calls 11); the Lovable-era definer's `search_path` is set empty, not started (kit decisions of 2026-10-28). Done when: the second half is shipped too.
 - **RM10 Gate and CI**: the system census named as the gate in `CLAUDE.md` and CI, a named check script, a format check in the gate, runner pins (kit decisions of 2026-10-28). Done when: one command runs the whole gate and the Profile names it.
-- **RM11 Docs and upkeep**: scripts strictness as written policy (the README's "Scripts are not strict TypeScript" paragraph may be it: mine to say), a migrations section in the runbook, dependabot off and its branches cleared (kit decisions of 2026-10-28; skill frontmatter, once on this list, was done on 2026-12-05, `f12caae6`). Done when: each is in.
+- **RM11 Docs and upkeep**: scripts strictness as written policy (the README's "Scripts are not strict TypeScript" paragraph may be it: mine to say), a migrations section in the runbook, dependabot off and its branches cleared (**done 2026-12-08**: the config deleted in `01e0cb9c`, the four dependabot branches deleted on GitHub, their last commit ids in the R30 record ▸ My calls 10) (kit decisions of 2026-10-28; skill frontmatter, once on this list, was done on 2026-12-05, `f12caae6`). Done when: each is in.
+- **RM42 Stuck runs read by source** (`G58`): 24 rows of `ingest_runs` stood at `running` on 2026-12-08 (the last from 2026-12-05). At the next consolidate, `run_stuck` is read by source before the heal marks the rows; if one function owns most of them, its budget is the fix (my answer of 2026-12-08, the R30 record ▸ My calls 12). Done when: the rows are read by source and marked, and a function that owns most of them has a piece of its own.
 
 ## Later
 
@@ -70,6 +71,7 @@ Wanted, not shaped yet.
   - the expanded card's known open items (old §7: the 4 anchor-shadowed estimated rows, `AnimeDetail`'s pre-merge patterns)
   - Done when: each is done with the UI pass (RM12) or phase 2, or dismissed by me.
 - **RM40 Named text styles worn, and a gate on them** (kit frontend F4): `--tx-label`, `--tx-value` and `--tx-title` are named in `src/index.css` at the values the rules set, and no part wears one; type is set by classes in 266 places (144 `text-xs`, 96 `text-sm`, 26 in 15 other sizes). Each swap to `font: var(--tx-…)` is checked by a render before and after, since the shorthand resets weight and variant; the odd sizes (5px to 15px and two in rem, 18 places) are mine to rule on: a named style each, or folded into the scale. Done when: every size is a named style and the gate refuses any other.
+  - My answer, 2026-12-08: with the UI chip pass (RM12), which renders every part anyway; not before.
 - **RM41 What the first full tidy found and left** (2026-12-08, claude-kit R30; each row's evidence is in `docs/restructure/2026-12-08-r30-level-with-kit.md`):
   - `chapterForEpisode` (`src/lib/mapping.ts`) is called by nothing, while `docs/components/episode-list.md` §10 describes it as what a strip click does: wire it or correct the contract
   - `useCatalogSearch` and `catalog.search` have no caller (the field's grep is its own filter)
@@ -79,6 +81,9 @@ Wanted, not shaped yet.
   - eight `eslint-disable-next-line react-hooks/exhaustive-deps` in `CatalogField.tsx` give no reason
   - the library toolbar's ToggleGroupItem class string stands ten times, the reader-picker Select block three times, `interface ReaderOption` three times (with RM39's duplication)
   - `.env.example` names only the test account; the README names the two `VITE_` variables
+  - quieter text by opacity (kit frontend F20): the pairs are measured first, at the next tidy's guard step, and kept until then (my answer of 2026-12-08, the R30 record ▸ My calls 8)
+  - `getTopAiringAnime`, `getAllAnime` and the `DEV_FILLER` block in `src/data/mockAnime.ts` have no caller (met 2026-12-08, deleting the mock source)
+  - `cron-auth.test.ts`'s first runner import gets its own allowance, and test files leave the lib hash, with the next lib change (the R30 record ▸ My calls 15)
   - eslint's `no-unused-vars` is off; `noUnusedLocals` holds locals and imports in `src/` only (`tsconfig.scripts.json` and `tsconfig.node.json` leave it off: 30 in 16 files under `scripts/ingest`, counted 2026-12-08), and nothing holds an unused export or parameter
   - the gate the README names ends in `npm run system:census` and the Profile's does not (RM10)
   - Done when: each is fixed, has its own item, or is dismissed by me.

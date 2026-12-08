@@ -155,5 +155,21 @@ Measured on 2026-09-05, 2026-09-06 and 2026-09-07; until today these figures sto
 
 **Promoted:** `docs/architecture.md` §5 "How a bundle reaches production"; `.claude/skills/consolidate/SKILL.md` ▸ "2. Lib → edges" (a pushed bundle is treated as deployed; the read before the push and after it); `.claude/skills/add-rule/SKILL.md` §3; `docs/runbook.md` §7 step 5; `docs/changelog.md` §12.161 and §12.162 (an added line each); true of any project (where a push deploys, the commit is the deploy, and a doc's "manual step" is checked against the far end before a hold rests on it): proposed as a new principle in kit `practices/testing-gates-and-shipping.md` ▸ "Deploys", beside T66 and T107. in the kit: kit testing T107 (carried 2026-12-08, claude-kit R30)
 
+### 2026-12-08: A token nothing reads can still be holding a default off
+
+- Call 3 of the R30 record removed 27 named values no rule read. Two of them were `--shadow-2xs: none` and `--shadow-xs: none`. No rule read those either, and they were not dead: the design doc's shadow rule says "`2xs`/`xs` are literally `none`", and that is their job. With them gone, a part that wears `shadow-xs` (shadcn's default on several primitives) draws Tailwind's default shadow.
+- It was found only because the next call edited the same line of the design doc. Both went back in `1c1a23e6`, before anything was pushed; no part wears either, so no pixel moved in between.
+- "No rule reads it" shows a token is unread today, not that taking it out changes nothing. A token that overrides a framework's default is read against what its name resolves to once it is gone, and the design doc is searched for the token's name before it is listed as dead.
+
+**Promoted:** `DESIGN_SYSTEM.md` ▸ "Shadows are nearly banned" (it already says what the two are for); `docs/restructure/2026-12-08-r30-level-with-kit.md` ▸ My calls 3 and 13; true of any project (before an unread token is removed, read what its name falls back to, and search the design doc for it): proposed for kit `practices/frontend-and-design-system.md`, beside F16, and the `tidy` skill's line on unused tokens. kit: pending
+
+### 2026-12-08: A test timeout on a loaded machine is read as load before it is read as a flaky test
+
+- One gate run of the answers pass failed: `scripts/ingest/lib/cron-auth.test.ts`, the first case that imports a runner, took 6.4 s against Vitest's 5 s default. `uptime` read a load average of 242: the R30 sessions were each running their gate on this machine. The suite took 45 s; an hour earlier it took 5 s, four runs in a row.
+- The first failure was read, not rerun blind: the suite's duration in each of the day's gate logs, beside the load. The next run passed at load 170 (suite 22 s) with nothing changed, and the record says so.
+- The thin margin is real: that first import carries a runner's whole graph. Its fix (a warm-up import with its own allowance) is in a test file inside the lib hash, so it rebuilds the bundles and a pushed bundle is a deploy: it waits for the next lib change.
+
+**Promoted:** `docs/restructure/2026-12-08-r30-level-with-kit.md` ▸ My calls 15; `docs/PLAN.md` RM41; true of any project (several sessions gating at once on one machine turn timeouts into failures; the suite's duration against its usual, with the load, is the reading that tells load from a flaky test): proposed for kit `practices/testing-gates-and-shipping.md`, beside T30, and the `orchestrate` skill where it starts a session a repo on one machine. kit: pending
+
 Audited: 2026-12-08 at 52f71aaa, through "2026-12-08: A commit of part of the tree is gated on the whole tree" (ten entries, the first audit: every home and every claim of the 2026-12-08 entries read by a blind checker, 40 rows, 33 held, 7 in part and filled in 52f71aaa, 0 failed; seven lessons still `kit: pending`)
 Tidied: 2026-12-08 at 5aab47d8, full (fixed 52, for Sean 10, logged 3)

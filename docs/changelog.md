@@ -1154,6 +1154,20 @@
    19-23 / 39 (chain_source) and 18 / 93-95 (AFL's loose Mixed bucket),
    beelzebub 15 / 26-28 / 51, rurouni TV ep 95 (identity). Batch 22 opens on
    the boruto follow-up (lanes I + C) with the batch-21 tooling copied.
+164. ✅ **SEAN'S ANSWERS TO THE R30 CALLS, DONE (2026-12-08; "go with the recommendation" on calls 2 to 10 and 12; call 11 open in his
+    words: "i need more help understanding what you mean by thi").** DONE, one commit a call, no pixel moved (each read on the built
+    stylesheet, unit by unit): call 3, 27 unread named values and the two unused band utilities out of src/index.css (bd05f210; 108 → 81
+    named values), then --shadow-2xs / --shadow-xs PUT BACK at none before any push (1c1a23e6; 83): unread is not dead — the design doc's
+    shadow rule rests on them, and their removal is a new call; call 5, TripleArrow's unread `compact` prop and its four attributes
+    (73ca7113); call 6, SearchBar.tsx and the mock catalog source with its two functions (b0018bb1; 91 parts); call 4, toasts pinned to
+    dark and next-themes uninstalled, a (trial) commit of its own (5c7bfb39); call 10, .github/dependabot.yml deleted (01e0cb9c) and the
+    four dependabot branches deleted on GitHub, each one's last commit id written in the record first, read back with ls-remote. WAITING
+    FOR A NAMED PIECE: call 2 (RM12, on RM40), call 8 (the next tidy, on RM41), call 12 (the next consolidate, RM42 new). NOT DONE: calls 7
+    and 9 both end in an edit to CLAUDE.md, and the answer reached this session through the kit's session; a session does not edit
+    CLAUDE.md on another session's relay, so both wait on Sean's yes typed here (the record's call 14 holds the exact text). ONE GATE RUN
+    FAILED AND WAS READ: cron-auth.test.ts timed out at 5 s under a load average of 242 (the R30 sessions gating at once; suite 45 s
+    against 5 s); the next run passed with nothing changed; its fix sits in a file inside the lib hash, so it waits for the next lib
+    change (call 15). No lib file, no bundle, no data touched; system census green. Two lessons logged, `kit: pending`.
 163. ✅ **FIVE KIT RULES COME HOME: P42 NEW, FOUR RECORDS NOTED (2026-12-08; Sean ruled on the kit's 89 one-project principles that
     day, "I agree with your recommended": keep 83, move 6 — five of the six are this repo's machinery).** Each was read whole in the kit
     (`rules.py show`) and set beside the ledger. FOUR WERE ALREADY HERE, and each record now says it stood in the kit until 2026-12-08

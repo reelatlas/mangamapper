@@ -136,6 +136,7 @@ of it from production itself. The one line that is this session's own is marked.
    - **Changing:** each part's size classes become `font: var(--tx-…)`. The shorthand resets weight and variant, so
      each swap needs a render before and after; the fifteen odd sizes each become a named style or fold into the scale.
    - **Recommendation:** with the UI chip pass (RM12), which renders every part anyway; not before.
+   - **Answered 2026-12-08:** Go with the recommendation. Nothing built: the styles are worn with the UI chip pass (RM12), not before; RM40 says so.
 
 3. **Unused tokens and variants in `src/index.css`** (the token set is mine). Nothing reads any of these
    (a grep per name across `src/`):
@@ -149,23 +150,27 @@ of it from production itself. The one line that is this session's own is marked.
    - `@custom-variant dark` (no `dark:` class anywhere) and the `.light` block (never applied)
    - **Keeping:** no effect on the page; the inventory counts 108 named values, and about 30 of them are these.
    - **Recommendation:** remove all but `.light` and the `dark` variant, which are the theme question (RM35); no pixel moves.
+   - **Answered 2026-12-08:** Go with the recommendation. Done in `bd05f210`: 27 named values and the two band utilities removed (the inventory counts 108 to 81), `.light` and the `dark` variant kept. No pixel moved: in the built stylesheet no rule read any of them before but the theme's own self-references and the two removed utilities, and none does after (68,944 to 67,516 bytes). **Two went back in `1c1a23e6`, before anything was pushed: `--shadow-2xs` and `--shadow-xs`.** The design doc's shadow rule says "`2xs`/`xs` are literally `none`", and that is what they are for: without them a part that wears `shadow-xs` (shadcn's default on several primitives) draws Tailwind's default shadow. My record listed them as dead; they are unread, not dead. Whether they go is call 13.
 
 4. **Toasts follow the operating system's theme.** `src/components/ui/sonner.tsx` asks `next-themes` for the theme
    and the app has no `ThemeProvider`, so it gets "system": on a Mac in light mode a toast is light in a dark-only app.
    - **Before:** `theme={theme}` from `useTheme()` (system). **After:** `theme="dark"`, and `next-themes` can go.
    - **Recommendation:** pin dark, in a commit of its own (it is visible on a light-mode machine).
+   - **Answered 2026-12-08:** Go with the recommendation. Done in `5c7bfb39`, a `(trial)` commit of its own (one revert undoes it): `theme="dark"`, `next-themes` uninstalled. Not rendered by the session. To look: a Mac in Light appearance, `https://mangamapper.vercel.app/auth`, sign in with a wrong password; the "Invalid email or password" toast is dark where it was light. In Dark appearance nothing changes.
 
 5. **`TripleArrow`'s `compact` prop does nothing**, and four call sites pass it (two in `LibraryGroupedView.tsx`,
    two in `About.tsx`); its spacing branch left in the commits of 2026-03-07.
    - **Keeping:** as now. **Changing:** drop the prop and the four attributes (no pixel moves), or bring compact
      spacing back (a look).
    - **Recommendation:** drop it.
+   - **Answered 2026-12-08:** Go with the recommendation. Done in `73ca7113`: the prop and the four attributes are gone; the built stylesheet is byte for byte the commit before it.
 
 6. **Parts kept on purpose that nothing uses.** `src/components/SearchBar.tsx` (no importer; the old design doc
    kept it "for other surfaces"), `src/data/catalog/mockSource.ts` and its two functions in `mockAnime.ts` ("stays
    in-tree for offline reference"), `Kbd`'s `lg` and `sm` tiers, `StepperInput`'s `box` skin.
    - **Recommendation:** delete `SearchBar` and `mockSource` (git holds them; the field's grep replaced one, Supabase
      the other); keep the keycap tiers and the box skin, which are ruled vocabulary and small.
+   - **Answered 2026-12-08:** Go with the recommendation. Done in `b0018bb1`: `SearchBar.tsx` and `mockSource.ts` deleted, with `getFilteredAnime` and `searchAnime` in `mockAnime.ts` and the two types only they used; the keycap tiers and the box skin kept. The built stylesheet lost 18 units, all classes only `SearchBar` wore, and gained none. The design doc's shadow rule no longer names the focused SearchBar. Left, for RM41: `getTopAiringAnime`, `getAllAnime` and the `DEV_FILLER` block in `mockAnime.ts` have no caller either.
 
 7. **Three places this repo differs from the kit's frontend practice on purpose: write them into `CLAUDE.md`?**
    - F14: the brand tokens carry hue names (`syntax-cyan`); the role is in the doc's table. The brand is a syntax theme.
@@ -173,11 +178,13 @@ of it from production itself. The one line that is this session's own is marked.
    - F16: `GoogleIcon`'s four hex fills are a brand mark's own colors.
    - **Recommendation:** yes: a section "Where this project differs from the kit" with these three rows (kit W26);
      each stays as it is. `CLAUDE.md` has room (79% of its number).
+   - **Answered 2026-12-08:** Go with the recommendation. **Not done, and it waits on one word from me in this repo's session.** The answer reached the session through the kit's session, and a session does not edit `CLAUDE.md` on another session's relay (Claude Code's own rule for messages between sessions). The section is written out under call 14; on my yes typed here it is one commit.
 
 8. **Quieter text by opacity (kit frontend F20).** The tone scale is `muted-foreground/60` and a type color at 0.45;
    the kit's sweep counted 119 classes with an opacity modifier (not counted again tonight). The kit says a muted token that passes contrast, never opacity.
    - **Keeping:** as now. **Changing:** new tokens at measured values, which is a look and a contrast reading.
    - **Recommendation:** measure the pairs first (S27), at the next tidy's guard step; keep until then.
+   - **Answered 2026-12-08:** Go with the recommendation. Nothing built: the pairs are measured at the next tidy's guard step; a line in RM41 holds it.
 
 9. **`docs/system-evolution.md` and `docs/restructure-plan.md` describe as planned what is done** (about fifteen places, by the docs reviewer's read:
    the air-date pass "deferred", the restructure charter "NOT started", T3.2 and T3.5 "planned", "eight hard
@@ -185,6 +192,7 @@ of it from production itself. The one line that is this session's own is marked.
    - **Keeping:** a cold session reads them as live; `CLAUDE.md`'s router still points at the board.
    - **Recommendation:** retire both to `docs/restructure/` as history and drop the router row; their open items
      are already RM15, RM17, RM21 and RM25.
+   - **Answered 2026-12-08:** Go with the recommendation. **Not done, stopped whole, for the same reason as call 7:** its last step drops `CLAUDE.md`'s router row, and moving the two files without that leaves the router pointing at nothing. What the move takes, read today so it is one pass on my yes: `git mv` of both into `docs/restructure/`; nine enforcement paths in the ledger (`t.ts` three, `p.ts` four, `r.ts` two) and `docs/rules.md` regenerated; `docs/data-pipeline.md:13`; the phase row of `docs/STATE.md`; the router row. One cite string in a ruling map (`lib/rulings/episode-types.ts:69`) names `docs/system-evolution.md` and is inside the built bundles: it stays as it is, a citation of where the ruling was written, so no bundle changes.
 
 10. **Dependabot and its four branches (RM11, my call of 2026-10-28: "dependabot off and its branches cleared").**
     Deleting a remote branch is a delete, so here is the list as it stands:
@@ -205,6 +213,7 @@ of it from production itself. The one line that is this session's own is marked.
       - `dependabot/npm_and_yarn/dev-minor-patch-af1e868381`: `2dd2651910b396d30562ca7e6014843709cbb481`
       - `dependabot/npm_and_yarn/production-minor-patch-ca695e6467`: `ed22a06f70f9f47721e0f90f09f025f62c46765c`
       - `.github/dependabot.yml` comes back with `git revert` of the commit that deletes it.
+    - **Answered 2026-12-08:** Go with the recommendation. Done: `.github/dependabot.yml` deleted in `01e0cb9c`, which also holds the four ids above; the four branches deleted on GitHub with `git push origin --delete` after that commit was pushed, and read back: `git ls-remote --heads origin` lists `chore/modernize-toolchain`, `chore/tailwind-4`, `fix/pre-publish`, `lovable-legacy`, `main`, `theming`, `wip-2026-12`, and no `dependabot/` branch. The four other stale branches are not in this call.
 
 11. **Confirm what deploys the edge functions on a push, then let the Profile say it** (added 2026-12-08, after
     the deploy was found).
@@ -223,6 +232,7 @@ of it from production itself. The one line that is this session's own is marked.
       after, if it is the integration: `deploy: push main deploys (Vercel, and the edge functions: a pushed bundle is live); every bundle rebuilt after any lib change (P3)`
     - **Recommendation:** keep it on, and say so in the Profile. It closed the gap between built and deployed
       that `P3` and `P4` exist to hold, and one route is less to remember.
+    - **Answered 2026-12-08:** "i need more help understanding what you mean by thi". **Open.** Nothing was done here. The kit's session is explaining it to me and went to read the Supabase dashboard in my Chrome; it met the sign-in page and waits for my sign-in. `CLAUDE.md`'s Profile line stays as it is until the cause is read.
 
 12. **The 24 rows of `ingest_runs` left at `running`** (the last on 2026-12-05).
     - **What:** a run whose invocation died before it closed its row stays at `running`.
@@ -243,6 +253,47 @@ of it from production itself. The one line that is this session's own is marked.
       start.
     - **Recommendation:** at the next consolidate, read `run_stuck` by source before the heal marks the rows; if
       one function owns most of them, its budget is the fix (`G58`), as a piece on the roadmap.
+    - **Answered 2026-12-08:** Go with the recommendation. Nothing built: `run_stuck` is read by source at the next consolidate, before the heal marks the rows; RM42 holds it.
+
+13. **`--shadow-2xs` and `--shadow-xs`: keep them at `none`, or remove them?** (new 2026-12-08, from doing call 3)
+    - **What:** two tokens no rule reads, each set to `none`. With them, a part that wears `shadow-xs` or
+      `shadow-2xs` draws nothing; without them it draws Tailwind's default shadow. No part wears either today.
+    - **Where:** `src/index.css` (the `@theme` block and `:root`); the rule in `DESIGN_SYSTEM.md` ▸ "Shadows are
+      nearly banned".
+    - **Recommendation:** keep them. They are the mechanism of a rule I wrote, and a shadcn primitive added later
+      arrives wearing `shadow-xs`.
+
+14. **The two `CLAUDE.md` edits that calls 7 and 9 need: yes, typed in this repo's session.** (new 2026-12-08)
+    - **Why it is asked again:** my "go with the recommendation" came to the session through the kit's session,
+      and a session does not change `CLAUDE.md` on another session's word.
+    - **Call 7, a new section after "Model policy":**
+
+      ```
+      ## Where this project differs from the kit
+
+      | kit rule | what this repo does | why |
+      |---|---|---|
+      | frontend F14: a token names a role, never a hue | the brand tokens carry hue names (`syntax-cyan`); each one's role is in `DESIGN_SYSTEM.md`'s table | the brand is a syntax theme |
+      | frontend F35: a class list two files build is a recipe, written once | shared class lists are `@utility` blocks in `src/index.css`, not a TS recipes module | Tailwind 4's own mechanism |
+      | frontend F16: no one-off values inside components | `GoogleIcon`'s four hex fills | a brand mark's own colors |
+      ```
+    - **Call 9, the router row that goes** (with the move described under call 9):
+      before: ``| Restructure-phase board and T4.0 agenda | `docs/restructure-plan.md` |``
+      after: the row is gone.
+    - **Recommendation:** yes to both; they are what calls 7 and 9 already said.
+
+15. **The cron gate's test timed out once, under load: give its first import room, at the next lib change.**
+    (new 2026-12-08)
+    - **What:** one gate run of this pass failed: `cron-auth.test.ts`, the first case that imports a runner, took
+      6.4 s against the 5 s default. The machine's load average was 242 (the R30 sessions gating at once) and the
+      whole suite took 45 s where it takes 5. The next run passed (load 170, suite 22 s). Nothing was changed to
+      make it pass.
+    - **Why it is not fixed now:** the test file is inside the lib hash (`scripts/ingest/lib-hash.ts` hashes test
+      files too), so a change to it rebuilds the five bundles, and a pushed bundle is a deploy.
+    - **Changing:** a warm-up import in a `beforeAll` with its own allowance, and test files taken out of the lib
+      hash (they are not in a bundle), in one piece, with its bundles rebuilt and pushed off the cron minutes.
+    - **Recommendation:** do both with the next lib change; until then a timeout in that test on a loaded
+      machine is read as load first.
 
 ## Lessons, `kit: pending`
 
