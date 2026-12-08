@@ -313,8 +313,10 @@ export const chToEp = (anime: AnimeSeries, m: MappingSummary, ch: number): numbe
   return canonIdxToEp(m, Math.max(1, Math.min(ct, prev.idx)));
 };
 
-// A chapter guaranteed to resolve back to this canon/mixed episode — used by
-// strip clicks so the needle lands exactly where the user clicked. Prefers the
+// A chapter guaranteed to resolve back to this canon/mixed episode. NOT CALLED
+// TODAY (read 2026-12-08): strip clicks go through unitToChapter
+// (usePositionLookup#stripClick), and docs/components/episode-list.md §10
+// still describes this function as what happens — docs/PLAN.md RM41. Prefers the
 // episode's confirmed chapter range; otherwise corrects the estimate's ±1
 // roundtrip drift.
 export const chapterForEpisode = (

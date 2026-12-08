@@ -158,7 +158,7 @@ export const EpisodeList = ({
   // recenter the list the user is already looking at
   const interactionRef = useRef<{ ep: number; kind: 'click' | 'key'; dir?: number } | null>(null);
   // jump placement: 'jump' = lookup/strip-driven → row lands at the TOP of
-  // the frame, directly under the sticky header (via scrollPaddingStart) —
+  // the frame, directly under the sticky header (component-owned scroll: applyScroll) —
   // maximum forward context ("continue from here"). 'auto' = j/k walking →
   // minimal scroll only. (Trialing top; a scrolloff-style 3rd-position
   // variant is the fallback if top feels abrupt.)

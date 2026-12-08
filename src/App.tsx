@@ -1,5 +1,4 @@
 import { Toaster as Sonner } from "@/components/ui/sonner";
-import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { MotionConfig } from "motion/react";
@@ -34,7 +33,6 @@ const App = () => (
   <QueryClientProvider client={queryClient}>
     <AuthProvider>
       <MotionConfig reducedMotion="user">
-      <TooltipProvider>
         <Sonner />
         <BrowserRouter>
           <ErrorBoundary>
@@ -54,7 +52,6 @@ const App = () => (
           </Suspense>
           </ErrorBoundary>
         </BrowserRouter>
-      </TooltipProvider>
       </MotionConfig>
     </AuthProvider>
   </QueryClientProvider>

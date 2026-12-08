@@ -1,28 +1,15 @@
 import { supabase } from '@/integrations/supabase/client';
-import type {
-  AnimeSeries,
-  AnimeStatus,
-  Episode,
-  EpisodeSpan,
-  EpisodeType,
-  MangaStatus,
-  MappingSummary,
-  SourceType,
-  StreamingService,
-} from '@/types/anime';
-import { lastChapterNumber } from '@/lib/mapping';
 import {
   SERIES_COLS,
   toAnimeSeries,
   toEpisodes,
-  volumeFor,
   type AnchorRow,
   type Boundary,
   type EpisodeRow,
   type SeriesRow,
   type WatchOrderRow,
   buildMapping,
-  buildSpans, type AnnotationRow } from './assemble';
+  type AnnotationRow } from './assemble';
 import type { CatalogSource, ListOptions } from './source';
 
 // The real catalog: canonical tables filled by scripts/ingest/ (AFL episode

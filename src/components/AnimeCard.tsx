@@ -50,7 +50,7 @@ export const AnimeCard = ({ anime: listItem, onClose }: AnimeCardProps) => {
   const { data: hydrated } = useCatalogSeries(listItem.id);
   const anime = hydrated ?? listItem;
   const { data: mapping } = useCatalogMapping(anime.id);
-  // Lookup state lives here so MapLookup (inputs) and MappingStrip (needle +
+  // Lookup state lives here so InlinePositionRow (inputs) and MappingStrip (needle +
   // click-to-set) operate as one instrument.
   const lookup = usePositionLookup(anime, mapping);
 

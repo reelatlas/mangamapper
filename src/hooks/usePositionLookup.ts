@@ -20,8 +20,10 @@ import {
 // values (dimmed). There are no channels (all three fields are always
 // visible — the driver is simply the last field touched) and no pins (a
 // filler position is ep + vol/ch —; a manga_only position is ch + ep —).
-// reset() (or Esc) restores the present position. One-way fill survives:
-// ch fills vol, vol never fills ch.
+// reset() (or Esc) restores the present position. Full derivation: every
+// non-driver field derives — ch fills vol, and vol fills ch with the volume's
+// first chapter (docs/components/position-row.md; "vol never fills ch" retired
+// with the two-box model, 2026-08-19).
 // ─────────────────────────────────────────────────────────────────────────────
 
 export interface InlineField {
@@ -62,8 +64,6 @@ export interface PositionLookup {
   // activeElement sniffing.
   jumpSerial: number;
 }
-
-const FIELDS: PositionField[] = ['ep', 'vol', 'ch'];
 
 const firstNumber = (s: string): number | null => {
   const n = parseInt(s.split(/[-,]/)[0], 10);
@@ -239,5 +239,3 @@ export const usePositionLookup = (
     jumpSerial,
   };
 };
-
-export { FIELDS as POSITION_FIELDS };

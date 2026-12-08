@@ -5,10 +5,9 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Card, CardContent } from '@/components/ui/card';
 import { Label } from '@/components/ui/label';
-import { Terminal, Mail, Lock, Eye, EyeClosed } from 'lucide-react';
+import { Mail, Lock, Eye, EyeClosed } from 'lucide-react';
 import { toast } from 'sonner';
 import { z } from 'zod';
-import { Link } from 'react-router-dom';
 import GoogleIcon from '@/components/GoogleIcon';
 
 const authSchema = z.object({

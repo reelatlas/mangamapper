@@ -1,11 +1,10 @@
 import { useState, useMemo } from 'react';
-import { Link } from 'react-router-dom';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
-import { ArrowUpDown, ExternalLink, Pencil, X, Check, Trash2, Plus, EyeClosed, Eye, Glasses } from 'lucide-react';
+import { ArrowUpDown, Pencil, X, Check, Trash2, Plus, EyeClosed, Eye, Glasses } from 'lucide-react';
 
 import { TripleArrow } from '@/components/TripleArrow';
 import { mockAnimeData } from '@/data/mockAnime';
@@ -16,8 +15,6 @@ import { toast } from 'sonner';
 import type { SortOption, SeriesAssignment, ReaderSite, AnimeProgress } from '@/types/library';
 import { ViewModeToggle, type ViewMode } from './ViewModeToggle';
 
-import { formatTimestamp } from '@/lib/format';
-import { isSeriesUrlDefined } from '@/lib/urls';
 
 interface LibraryGroupedViewProps {
   userId: string;

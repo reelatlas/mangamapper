@@ -54,21 +54,6 @@ export type MangaStatus = 'publishing' | 'finished' | 'hiatus' | 'none'; // 'non
 export type TrackingSite = 'mal' | 'anilist';
 export type StreamingService = 'all' | 'crunchyroll' | 'netflix' | 'amazon' | 'disney-hulu' | 'bilibili' | 'hidive';
 
-export const TRACKING_SITES: { value: TrackingSite; label: string }[] = [
-  { value: 'mal', label: 'MAL' },
-  { value: 'anilist', label: 'AniList' },
-];
-
-export const STREAMING_SERVICES: { value: StreamingService; label: string }[] = [
-  { value: 'all', label: 'all' },
-  { value: 'crunchyroll', label: 'crunchyroll' },
-  { value: 'netflix', label: 'netflix' },
-  { value: 'amazon', label: 'prime video' },
-  { value: 'disney-hulu', label: 'disney+/hulu' },
-  { value: 'bilibili', label: 'bilibili' },
-  { value: 'hidive', label: 'hidive' },
-];
-
 export interface MangaMapping {
   // null when the source knows the chapter but not the volume (AFG anchors);
   // display sites render the vol: segment conditionally.

@@ -6,7 +6,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
-import { Glasses, ExternalLink, Pencil, Check, X, Plus, Trash2, RotateCcw } from 'lucide-react';
+import { Glasses, Pencil, Check, X, Plus, Trash2, RotateCcw } from 'lucide-react';
 import { TvIcon as Tv, BookOpenIcon as BookOpen } from '@/components/icons';
 import { toast } from 'sonner';
 import { AnimeSeries } from '@/types/anime';

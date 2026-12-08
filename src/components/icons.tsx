@@ -56,15 +56,6 @@ export const ChevronRightIcon = forwardRef<SVGSVGElement, SVGProps<SVGSVGElement
 );
 ChevronRightIcon.displayName = 'ChevronRightIcon';
 
-export const ChevronDownIcon = forwardRef<SVGSVGElement, SVGProps<SVGSVGElement>>(
-  (props, ref) => (
-    <svg ref={ref} {...svgProps} strokeWidth={2.5} {...props}>
-      <polyline points="6 9 12 15 18 9" />
-    </svg>
-  ),
-);
-ChevronDownIcon.displayName = 'ChevronDownIcon';
-
 // List glyph for the episode_list label — lucide `list` with the rows
 // STRETCHED from stock y6-18 to y4-20: the stock ink fills only half the
 // frame's height and read optically smaller than TvIcon (ink ~1-20) and

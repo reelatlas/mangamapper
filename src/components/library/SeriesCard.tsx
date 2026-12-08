@@ -4,7 +4,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
-import { Trash2, ExternalLink, Glasses, X, Check, Pencil, Plus } from 'lucide-react';
+import { Trash2, Glasses, X, Check, Pencil, Plus } from 'lucide-react';
 import { TvIcon as Tv, BookOpenIcon as BookOpen } from '@/components/icons';
 import { getAnimeById } from '@/data/mockAnime';
 import { supabase } from '@/integrations/supabase/client';
@@ -133,7 +133,6 @@ export const SeriesCard = ({ item, animeId, readerSites, onRemove, userId, onSav
     setShowInlineNewReader(false);
     // Auto-select in the last empty row or add a new one
     const emptyIndex = editReaderAssignments.findIndex(a => !a.readerName);
-    const key = `${readerName.toLowerCase()}|${readerUrl}`;
     const baseUrl = readerUrl ? (readerUrl.endsWith('/') ? readerUrl : readerUrl + '/') : '';
     const newAssignment: ReaderAssignment = {
       readerName,
