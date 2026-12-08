@@ -104,7 +104,7 @@ Measured on 2026-09-05, 2026-09-06 and 2026-09-07; until today these figures sto
 
 - The gate above, deployed to a project whose functions have no `CRON_SECRET`, turns every cron call into a 503, and a refused call writes no `ingest_runs` row: the refreshes would stop with nothing in the run table to say so.
 - So the deploy is not the session's to make blind: what is read first (the function's secrets list, the caller's Vault secret) and what is read back after (one cron call's status in `net._http_response`) is written beside the deploy command.
-- Until I deploy, built and deployed differ on purpose, and the changelog says so.
+- Until I deploy, built and deployed differ on purpose, and the changelog says so. (They did not differ: the push had deployed the gate eleven minutes before this was written. The entry "A push to the deploying branch deployed what the docs called a step by hand", below.)
 
 **Promoted:** `.claude/skills/consolidate/SKILL.md` ▸ "2. Lib → edges" (the command, the read before, the read back); `docs/changelog.md` §12.161; true of any project (before a deploy that tightens a requirement, read that the far end meets it, and say what a refusal looks like there): proposed as a new principle in kit `practices/testing-gates-and-shipping.md` ▸ "Deploys", beside T66. in the kit: kit testing T107 (carried 2026-12-08, claude-kit R30)
 
@@ -145,6 +145,15 @@ Measured on 2026-09-05, 2026-09-06 and 2026-09-07; until today these figures sto
 - `gate && git commit` proves the tree the gate read, not the commit: when a commit leaves files out, either nothing it holds leans on them, or the commit is not split.
 
 **Promoted:** `docs/restructure/2026-12-08-r30-level-with-kit.md` ▸ "What stands behind it" (the one commit that does not pass alone); true of any project: proposed as a refinement of kit testing T52. in the kit: kit testing T52 (carried 2026-12-08, claude-kit R30)
+
+### 2026-12-08: A push to the deploying branch deployed what the docs called a step by hand
+
+- The cron gate (`P41`) was committed with its rebuilt bundles and pushed to `main` at 12:26:41 UTC. All five refresh functions show an updated time of 12:26:59 UTC, each deployed file is byte for byte the repo's bundle, and no session ran `supabase functions deploy`. `CLAUDE.md`, the skills, the changelog and that night's record all said the functions deploy by hand, and the task said nothing was to be deployed.
+- So the hold on the deploy did not hold: the session kept to "no deploy command" and the push was the deploy. Whether `CRON_SECRET` was set was read only afterward (it was, and the hourly cron calls read 200). Had it not been, every refresh would have stopped at 12:40 UTC with no run row.
+- What deploys on a push is not confirmed (most likely Supabase's GitHub integration; no workflow in the repo does it). The reads are the kit session's, in `docs/restructure/2026-12-08-r30-level-with-kit.md` ▸ "The push deployed the gate".
+- What I do now: a commit that changes what a deploying branch ships is the deploy, so a hold is a branch that does not deploy, and what the new code requires of production is read before the push. "By hand" in a doc is a claim about the far end: it is read there (the functions' updated time against the last push that changed them) before a task leans on it.
+
+**Promoted:** `docs/architecture.md` §5 "How a bundle reaches production"; `.claude/skills/consolidate/SKILL.md` ▸ "2. Lib → edges" (a pushed bundle is treated as deployed; the read before the push and after it); `.claude/skills/add-rule/SKILL.md` §3; `docs/runbook.md` §7 step 5; `docs/changelog.md` §12.161 and §12.162 (an added line each); true of any project (where a push deploys, the commit is the deploy, and a doc's "manual step" is checked against the far end before a hold rests on it): proposed as a new principle in kit `practices/testing-gates-and-shipping.md` ▸ "Deploys", beside T66 and T107. kit: pending
 
 Audited: 2026-12-08 at 52f71aaa, through "2026-12-08: A commit of part of the tree is gated on the whole tree" (ten entries, the first audit: every home and every claim of the 2026-12-08 entries read by a blind checker, 40 rows, 33 held, 7 in part and filled in 52f71aaa, 0 failed; seven lessons still `kit: pending`)
 Tidied: 2026-12-08 at 5aab47d8, full (fixed 52, for Sean 10, logged 3)

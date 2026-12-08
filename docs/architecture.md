@@ -139,6 +139,20 @@ Three lanes carry airing shows, all on the crons (`docs/runbook.md`):
   Secrets are set via the service-role-only `set_vault_secret` RPC (the
   Vault side) and `supabase secrets set` (the function side) — never in
   the repo.
+- **How a bundle reaches production**: two routes, one of them found, not
+  built. (1) `supabase functions deploy`, by hand (the command is in the
+  consolidate skill ▸ "2. Lib → edges"). (2) A push to `main` that
+  carries a rebuilt bundle: on 2026-12-08 the push of `6a1f2742` (12:26:41
+  UTC) was followed by all five functions updated at 12:26:59 UTC with no
+  deploy command run, each deployed `index.ts` byte for byte the repo's
+  bundle. WHAT DOES (2) IS NOT CONFIRMED: most likely Supabase's GitHub
+  integration (the dashboard, Project Settings ▸ Integrations);
+  `.github/workflows` holds `ci.yml` only, which deploys nothing. Until I
+  confirm it, a commit that changes a built bundle is treated as a deploy
+  the moment it is pushed to `main`: what the new code requires of
+  production is read before the push, the push stays off the cron minutes,
+  and `supabase functions list` is read after it. The evidence:
+  changelog §12.161's added line.
 - **Secrets for scripts**: `SUPABASE_URL` + `SUPABASE_SECRET_KEY` from the
   gitignored `.env.ingest`; no AniList/AFL/AFG credentials exist at all.
 - **Supabase management access** (as of 2026-08-18, sean-m1): the Supabase

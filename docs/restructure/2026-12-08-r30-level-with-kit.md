@@ -2,16 +2,19 @@
 
 One of the six sessions of claude-kit R30, run on sean-m1 while I slept, by the kit's brief
 (`~/Projects/claude-kit/docs/runs/2026-12-08-r30/brief.md`). Depth: standard (code every session runs, W3; a full tidy,
-the repo's first, with two read-only reviewers and one blind checker). No data was written, no edge function was
-deployed, no production endpoint was called, nothing was deleted that git does not hold.
+the repo's first, with two read-only reviewers and one blind checker). No data was written, no deploy command was
+run, no production endpoint was called, nothing was deleted that git does not hold.
 
-**The one thing that cannot wait for a reading of the rest: My calls 1.** The cron gate is built and not deployed.
+**Corrected the same day, after 20:40 UTC: the cron gate IS deployed.** This record said it was built and not
+deployed, and that the deploy was my step by hand. The push of `6a1f2742` deployed it. The section "The push
+deployed the gate" below has what was read, what is not confirmed, and what it changes. My calls 1 is closed;
+calls 11 and 12 are new.
 
 ## What was done
 
 | piece | commit |
 |---|---|
-| RM9, first half: the five refresh functions refuse every call when `CRON_SECRET` is unset, empty or blank (503, the cause named); a wrong header is 401. One lib function (`scripts/ingest/lib/cron-auth.ts`), every runner wrapped in it, 31 tests, each runner's cases run with the old check put back (red, five times). Ledger rule `P41`, changelog §12.161, the five bundles rebuilt | `6a1f2742` |
+| RM9, first half: the five refresh functions refuse every call when `CRON_SECRET` is unset, empty or blank (503, the cause named); a wrong header is 401. One lib function (`scripts/ingest/lib/cron-auth.ts`), every runner wrapped in it, 31 tests, each runner's cases run with the old check put back (red, five times). Ledger rule `P41`, changelog §12.161, the five bundles rebuilt. **Its push deployed all five** (found later that day; the section below) | `6a1f2742` |
 | The design system's step (kit frontend F107): three named text styles as tokens at the values the rules already set; the design inventory written from the code | `1c78a33d` |
 | The design doc under its number: 56,801 to 23,581 bytes; every other line moved word for word to `DESIGN_LOG.md` by script; the Profile's `parts:` line; RM39 and RM40 | `44c95c04` |
 | Tidy, code: 14 unused imports and locals, two dead files, the dialog and tooltip primitives, four unused exports, two packages, four stale comments; `noUnusedLocals` on | `c370c827` |
@@ -31,10 +34,64 @@ Two things I decided by rule and say here:
   named: the body says `CRON_SECRET is not set on this function: every call is refused`. A wrong header is still 401.
 - **The named text styles are named, not worn.** Naming them moves no pixel; wearing them can (My calls 2).
 
+## The push deployed the gate (found 2026-12-08, after 20:40 UTC)
+
+**What is true.** The cron gate is live on all five refresh functions since 12:26:59 UTC on 2026-12-08, and the
+cron passes it.
+
+**The evidence.** Read by the kit's session that day, read-only, and given to this one; this session read none
+of it from production itself. The one line that is this session's own is marked.
+
+- `supabase functions list --remote=ysjnqbnbtftjdepovpkt`: all five functions updated at 2026-12-08 12:26:59 UTC.
+- This machine's reflog (this session's read): `6a1f2742` was committed at 12:26:39 UTC and pushed to `main` at
+  12:26:41 UTC, 18 seconds before that time.
+- `supabase functions download <name> --use-api` into a scratch folder, for each of the five: the deployed
+  `index.ts` is byte for byte the repo's bundle at HEAD (`cmp`), and differs from the bundle at `6a1f2742^`.
+- No session ran `supabase functions deploy`: this session's transcript has no such command.
+- `supabase secrets list`: names `CRON_SECRET` (updated 2026-08-22). Vault holds `edge_anon_key`, `edge_base_url`,
+  `edge_cron_secret`. `cron.job` has the five jobs, all active, at the migrations' schedules.
+- `net._http_response`: the hourly calls at 15:40 through 20:40 UTC are all 200. So Vault's secret equals the
+  function's, and the gate passes the cron.
+- `ingest_runs`: 3,881 `ok` since 2026-08-22, 61 `error` (the last 2026-09-12), 24 left at `running` (the last
+  2026-12-05).
+
+**What is not confirmed.**
+
+- **What deploys the functions on a push.** Most likely Supabase's GitHub integration (the dashboard shows it
+  under Project Settings ▸ Integrations). It is not a workflow in this repo: `.github/workflows` holds `ci.yml`
+  only, which runs on a manual dispatch and deploys nothing. My calls 11.
+- **Whether a push that changes no bundle redeploys.** The thirteen pushes after `6a1f2742` that day (12:37 to
+  14:02 UTC, this machine's reflog) changed no bundle, and the functions' updated time stayed at 12:26:59. Three
+  of them landed between 12:37 and 12:44 UTC, around the hourly run at :40, and the run table's last `running`
+  row is three days older. That reads as "no redeploy", and it is a reading, not a proof: a redeploy of
+  identical code might not move the time.
+- **What left the 24 `running` rows.** My calls 12.
+
+**What it changes.**
+
+- The hold did not hold. The task said nothing was to be deployed that night, and the session kept to it as it
+  understood it (no deploy command). The push was the deploy. The gate went live before anyone had read that
+  `CRON_SECRET` was set; it was set, so the cron went on. Had it not been, every cron call would have been a 503
+  from 12:40 UTC, with no run row to say so, until I woke.
+- A commit that changes a built bundle is a deploy the moment it is pushed to `main`. A hold on a deploy is a
+  hold on that push: the commit waits on a branch that does not deploy.
+- The docs that called the deploy a step by hand are corrected in the commit that adds this section: `docs/STATE.md`,
+  `docs/PLAN.md` RM9, `docs/architecture.md` §5, `docs/runbook.md` §7, the consolidate skill ▸ "2. Lib → edges",
+  and an added line under changelog §12.161 and §12.162. The lesson is in `docs/LEARNINGS.md`.
+- **Not changed, and why:** `CLAUDE.md`'s Profile still says `edge functions deploy by hand`. The correction was
+  asked by the kit's session, and a session does not edit `CLAUDE.md` on another session's ask; the cause is
+  also not confirmed. The line I would write is in My calls 11.
+
 ## My calls
 
-1. **Deploy the cron gate to the five edge functions.** Until I do, the deployed functions run the old check, and
-   the hole (any caller with the public anon key can run a whole refresh) is open if `CRON_SECRET` is unset there.
+1. **Deploy the cron gate to the five edge functions.** **CLOSED 2026-12-08: deployed by the push of `6a1f2742`
+   (all five functions updated at 12:26:59 UTC), read back by the hourly cron calls of 15:40 through 20:40 UTC,
+   all 200.** `CRON_SECRET` is set on the functions and equals Vault's `edge_cron_secret` (a 200 proves both).
+   My words on it that morning: "I'm down to do what you recommended". Nothing is left to deploy. RM9's second
+   half, the definer's `search_path`, stays open. The rest of this call is as it was written before the deploy
+   was found, kept as the record of what the session believed: none of it is to do.
+   - *As written:* Until I do, the deployed functions run the old check, and the hole (any caller with the public
+     anon key can run a whole refresh) is open if `CRON_SECRET` is unset there.
    - **Where:** the built bundles `supabase/functions/refresh-*/index.ts` at `6a1f2742`; the rule `P41` in
      `docs/rules.md`; the route in `.claude/skills/consolidate/SKILL.md` ▸ "2. Lib → edges".
    - **Read first, (a) the secret is set on the functions:**
@@ -141,6 +198,44 @@ Two things I decided by rule and say here:
     - **Recommendation:** delete `.github/dependabot.yml` and the four dependabot branches; the other four when I
       next tidy branches.
 
+11. **Confirm what deploys the edge functions on a push, then let the Profile say it** (added 2026-12-08, after
+    the deploy was found).
+    - **What:** a push to `main` deployed five functions with no command (the section "The push deployed the
+      gate"). The cause is unconfirmed.
+    - **Where to see it:** the Supabase dashboard, project `ysjnqbnbtftjdepovpkt`, Project Settings ▸
+      Integrations: whether the GitHub integration is on for `reelatlas/mangamapper`, on which branch, and
+      whether it deploys functions, migrations, or both. If it applies migrations too, a migration pushed to
+      `main` runs against production the same way.
+    - **Keeping it on:** a rebuilt bundle is live when it is pushed, and `P3` ("deploy every bundle") is met by
+      the push. A hold is kept by keeping the commit off `main`.
+    - **Turning it off:** the deploy is the command in the consolidate skill again, and nothing reaches the
+      functions by a push.
+    - **Then, `CLAUDE.md`'s Profile, before and after** (not changed by this session):
+      before: `deploy: push main deploys (Vercel); edge functions deploy by hand, every bundle after any lib change (P3)`
+      after, if it is the integration: `deploy: push main deploys (Vercel, and the edge functions: a pushed bundle is live); every bundle rebuilt after any lib change (P3)`
+    - **Recommendation:** keep it on, and say so in the Profile. It closed the gap between built and deployed
+      that `P3` and `P4` exist to hold, and one route is less to remember.
+
+12. **The 24 rows of `ingest_runs` left at `running`** (the last on 2026-12-05).
+    - **What:** a run whose invocation died before it closed its row stays at `running`.
+    - **Already ruled: `G58`.** A run still `running` six hours after it started was killed (the edge wall clock);
+      the census class `run_stuck` lists it, and the standard healer `scripts/ingest/heal-stuck-runs.ts` marks it
+      `error` with a note that says so. No heal has run since the last data save point (2026-09-08), so the rows
+      have stood since they were left. The next `npm run heal` marks them; nothing new needs a ruling to do that.
+    - **What is worth my look:** `G58`'s budgets were built so that no run is killed. 24 since then (if they are
+      all since then) is about eight a month, so some function still runs past its allowance, or something else
+      kills it.
+    - **What the repo's history says about a push as the cause:** no commit changed a built bundle between
+      2026-09-08 00:30 UTC and 2026-12-08 12:26 UTC (`git log -- 'supabase/functions/refresh-*/index.ts'`). A row
+      dated in that stretch, the one of 2026-12-05 among them, was not left by a push that changed a bundle. One
+      was left that way before: afl #1391, by a deploy by hand in the run's minute (changelog §12.156).
+    - **What was not read:** the rows themselves, so not which function they belong to. This session's one read
+      was refused by Claude Code's permission check (a production read with the service key), and it did not try
+      another way. The read is the census's own: `npm run census` prints `run_stuck` with each row's source and
+      start.
+    - **Recommendation:** at the next consolidate, read `run_stuck` by source before the heal marks the rows; if
+      one function owns most of them, its budget is the fix (`G58`), as a piece on the roadmap.
+
 ## Lessons, `kit: pending`
 
 Each is a dated entry of 2026-12-08 in `docs/LEARNINGS.md`, its Promoted line ending `kit: pending`.
@@ -154,6 +249,7 @@ Each is a dated entry of 2026-12-08 in `docs/LEARNINGS.md`, its Promoted line en
 | A dynamic import in a Vitest test keeps a literal folder: Vite resolves one variable, in the file name only. | an import whose folder was a variable failed with "Unknown variable dynamic import"; a literal prefix works | kit `practices/pitfalls.md` ▸ vite (the limit is Vite's, in app code too) | new pitfall |
 | A commit of part of the tree is gated on the whole tree: `gate && git commit` proves what the gate read, not what the commit holds. | `c370c827` turned `noUnusedLocals` on while one unused import it meant to remove sat in a file left for the next commit | kit testing T52 | refines T52 |
 | A doc cut to its number is built from the old file's own lines, its log is generated from the lines not kept, and the proof reads the old doc from its commit. | `DESIGN_SYSTEM.md`, 231 lines, 0 lost; `docs/STATE.md`'s two cells | kit frontend F108's "How" and the `tidy` skill's `checklist.md` line on a design doc's history | refines F108 |
+| Where a push to the deploying branch deploys, a commit that changes what is deployed is the deploy: a hold is kept on a branch, and "by hand" in a doc is read against the far end before it is leaned on. | the push of `6a1f2742` put the cron gate live while the docs, the task and the record all said the deploy was a step by hand; the secret was read only afterward | kit `practices/testing-gates-and-shipping.md` ▸ "Deploys", beside T66 and T107 | new (added after the pass, `kit: pending`) |
 
 ## The kit's rules this pass leaned on
 
@@ -264,8 +360,11 @@ as they stand tonight.
 
 **Not read back:**
 
-- Nothing in production: not the functions' secrets, not Vault, not `cron.job`, not a function's response.
-- The deploy command was written from the CLI's help, not run.
+- Nothing in production, by this session: not the functions' secrets, not Vault, not `cron.job`, not a function's
+  response. The kit's session read them later that day (the section "The push deployed the gate"); what this
+  record says of production rests on its reads, not on mine.
+- The deploy command was written from the CLI's help, not run. It was never needed: the push deployed.
+- The 24 `running` rows: this session's read was refused (My calls 12).
 - The app was not rendered. No pixel claim here rests on a render: each rests on the built CSS or on the compiler.
 - The reviewers did not check database counts, the 820 kB chunk, near-duplicate class lists, or props caller by caller.
 - The kit's sweep rows were read against the files for the rows I closed; the rows left were not re-measured.

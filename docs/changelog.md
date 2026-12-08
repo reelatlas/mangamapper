@@ -1166,6 +1166,11 @@
     deploy COMMAND, the read BEFORE a deploy that tightens a requirement (P41) and the read-back after it. STATE's next-action queue and
     open sidecars moved word for word into PLAN (RM7, RM16; STATE 98% → 48% of its number); RM39 / RM40 / RM41 new. Seven lessons logged,
     each `kit: pending`. Gates: tsc, lint 456 (0 errors), 378 tests, build, ledger-check, the kit's shape step, system census green.
+    **ADDED 2026-12-08, after 20:40 UTC:** the deploy this entry calls a step by hand had already happened by the push (§12.161's added
+    line). Corrected in the same commit as this line: STATE, PLAN RM9, architecture §5 ("How a bundle reaches production"), runbook §7
+    step 5, the consolidate skill §2 and the add-rule skill §3 (a pushed bundle is treated as deployed; the read happens before the push),
+    the R30 record. An eighth lesson logged, `kit: pending`. CLAUDE.md's Profile line ("edge functions deploy by hand") is left for Sean
+    with its before and after (the record's My calls 11): the cause is not confirmed.
 161. ✅ **P41 — THE CRON GATE: A REFRESH FUNCTION REFUSES EVERY CALL WITHOUT ITS SECRET (2026-12-08; RM9's first half, Sean's call of
     2026-10-28 from the kit's backend survey, built in claude-kit R30 while Sean slept). BUILT IN SOURCE, NOT DEPLOYED.** THE HOLE: all five
     runners carried `if (secret && req.headers.get('x-cron-secret') !== secret) return 401` — open when `CRON_SECRET` is unset: any caller
@@ -1180,6 +1185,17 @@
     all five (P3) — after reading that `CRON_SECRET` is set on the functions and equals Vault's `edge_cron_secret`, since a deploy without
     it turns every cron call into a 503 and the refreshes stop without a run row (docs/restructure/2026-12-08-r30-level-with-kit.md ▸ My
     calls 1). No data written, no endpoint called. RM9's second half (the Lovable-era definer's `search_path`) is untouched.
+    **ADDED 2026-12-08, after 20:40 UTC (the entry above stands as it was written; this line corrects it): "NOT DEPLOYED" WAS WRONG WITHIN
+    THE MINUTE. THE GATE IS LIVE.** The push of 6a1f2742 to main (12:26:41 UTC) deployed it: all five functions show an updated time of
+    12:26:59 UTC; each deployed index.ts, downloaded with `supabase functions download <name> --use-api`, is byte for byte the repo's
+    bundle at HEAD and differs from the bundle at 6a1f2742^; no session ran `functions deploy`. `supabase secrets list` names CRON_SECRET
+    (updated 2026-08-22); Vault holds edge_anon_key, edge_base_url, edge_cron_secret; cron.job has the five jobs, active, at the migrations'
+    schedules; the hourly calls of 15:40 through 20:40 UTC are all 200 in net._http_response, so Vault's secret equals the function's and
+    the gate passes the cron. Those reads are the kit session's (read-only, that evening), not this session's. NOT CONFIRMED: what deploys
+    the functions on a push — most likely Supabase's GitHub integration (the dashboard, Project Settings ▸ Integrations); no workflow in
+    .github/workflows does it. The thirteen later pushes that day changed no bundle and the updated time stayed at 12:26:59. Sean on the
+    deploy that morning: "I'm down to do what you recommended". Nothing is left to deploy; the record's My calls 1 is closed, calls 11
+    (confirm the cause) and 12 (the 24 runs left at `running`, G58's run_stuck) are new. RM9's second half is still open.
 160. ✅ **BATCH 23 WAVE 1 APPLIED + THE CURATED CONTINUE QUEUE CONVERTED UNDER THE WALK (2026-09-08 ~00:30 UTC; Sean ruled
     2026-09-07 with Cursor: 'No to ruling 1 as one yes — split them. Ruling 2 is yes.').** THE APPLY (batch23/apply-w1.ts —
     file-driven + overlay on the batch-24 pattern, idempotent): 31 anchors, the repairs included — record-of-ragnarok 12 START 1 →

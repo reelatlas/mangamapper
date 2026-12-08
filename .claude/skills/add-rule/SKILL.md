@@ -46,7 +46,10 @@ If you cannot name a witness, the rule is a hunch — go research first
 `npx tsx scripts/ingest/build-functions.ts`, then deploy every function under
 `supabase/functions/_src` (refresh-afl / afg / anilist / mu / discovery). `npm run system:census` proves
 the bundles carry the current lib-hash (`P4`); it cannot prove they were
-deployed — that is your step, do it now, not later.
+deployed — that is your step, do it now, not later. A push to `main` that
+carries the rebuilt bundles has deployed them (2026-12-08; cause not
+confirmed): the consolidate skill ▸ "2. Lib → edges" has what is read before
+the push and after it.
 
 ## 4. The outcome audit class (`P5`)
 

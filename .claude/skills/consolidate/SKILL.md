@@ -56,10 +56,18 @@ Two modes:
 
 If step 0's edge-hash line was red or any `scripts/ingest/lib/` file
 changed: `npx tsx scripts/ingest/build-functions.ts`, deploy EVERY bundle
-(refresh-afl/afg/anilist/mu/discovery — every file under `_src`). The hash proves the bundles are current; the
-deploy is your step.
+(refresh-afl/afg/anilist/mu/discovery — every file under `_src`). The hash proves the bundles are current; that
+they are DEPLOYED is read, never assumed.
 
-- **The command** (Supabase CLI 3, from the repo root; its help read 2026-12-08, the command not run that day):
+- **A push to `main` that carries a rebuilt bundle has deployed it** (2026-12-08: the push of `6a1f2742` at
+  12:26:41 UTC, all five functions updated at 12:26:59 UTC, no deploy command run; what does it is not
+  confirmed, `docs/architecture.md` §5 "How a bundle reaches production"). So the commit that holds a rebuilt
+  bundle is treated as the deploy: the read-before below happens BEFORE THE PUSH, the push stays off the cron
+  minutes, and a bundle that must not go live yet stays off `main`. After the push, read
+  `supabase functions list --remote=ysjnqbnbtftjdepovpkt`: the five show an updated time after the push. If
+  they do not, the command below deploys them.
+
+- **The command, where the push did not deploy** (Supabase CLI 3, from the repo root; its help read 2026-12-08, the command not run that day):
   `supabase functions deploy --remote=ysjnqbnbtftjdepovpkt refresh-afl refresh-afg refresh-anilist refresh-mu refresh-discovery`.
   Off the cron minutes (:40 every hour; 08:10, 09:20, 09:50 UTC; Sunday 10:30): a deploy landing in a run's minute
   kills the run (§12.155).
@@ -68,7 +76,7 @@ deploy is your step.
   so a stopped refresh is silent there. `supabase secrets list --remote=ysjnqbnbtftjdepovpkt` must name
   `CRON_SECRET`, and Vault must hold the caller's copy (`select name from vault.decrypted_secrets where name =
   'edge_cron_secret';` is one row). The list shows a digest, never the value, so that the two are EQUAL is proven
-  only by the read-back. After the deploy, read one cron call back: `select public.invoke_edge_refresh('refresh-mu');`
+  only by the read-back. After the deploy, read one cron call back (or wait for the hourly call at :40 and read its row): `select public.invoke_edge_refresh('refresh-mu');`
   (a real refresh run, off its schedule: its batch is at most 20 stale rows and most runs change nothing), then
   the newest row of `net._http_response` is 200 (401: Vault's `edge_cron_secret` is not the function's secret;
   503: the function has none).
