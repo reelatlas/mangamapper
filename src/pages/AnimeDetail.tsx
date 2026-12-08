@@ -2,6 +2,7 @@ import { useState, useCallback } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { EpisodeType } from '@/types/anime';
 import { Header } from '@/components/Header';
+import { SiteFooter } from '@/components/SiteFooter';
 import { MangaMappingDisplay } from '@/components/MangaMappingDisplay';
 import { TypeBadge } from '@/components/TypeBadge';
 import { StatusChip } from '@/components/StatusChip';
@@ -14,7 +15,7 @@ import { MappingStrip } from '@/components/MappingStrip';
 import { FetchError } from '@/components/FetchError';
 import { motion } from 'motion/react';
 import { Play, ArrowLeft, SkipForward } from 'lucide-react';
-import { TvIcon as Tv, BookOpenIcon as BookOpen } from '@/components/icons';
+import { BookOpenIcon as BookOpen } from '@/components/icons';
 
 const AnimeDetail = () => {
   const { id } = useParams<{ id: string }>();
@@ -327,14 +328,7 @@ const AnimeDetail = () => {
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-dashed mt-16">
-        <div className="container py-6 text-center text-xs text-muted-foreground">
-          <p>
-            <span className="text-foreground/40">mangaMapper</span>{' '}
-            <span>// your journey continues</span>
-          </p>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   );
 };

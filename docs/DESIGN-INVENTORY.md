@@ -13,7 +13,6 @@ date: `python3 -I ~/Projects/claude-kit/tooling/inventory.py --write`.
 | CardFooter | atom | | src/components/ui/card.tsx |
 | CardHeader | atom | | src/components/ui/card.tsx |
 | CardTitle | atom | | src/components/ui/card.tsx |
-| ChevronDownIcon | atom | | src/components/icons.tsx |
 | ChevronRightIcon | atom | | src/components/icons.tsx |
 | Collapsible | atom | | src/components/ui/collapsible.tsx |
 | CollapsibleContent | atom | | src/components/ui/collapsible.tsx |
@@ -26,16 +25,6 @@ date: `python3 -I ~/Projects/claude-kit/tooling/inventory.py --write`.
 | CommandList | atom | | src/components/ui/command.tsx |
 | CommandSeparator | atom | | src/components/ui/command.tsx |
 | CommandShortcut | atom | | src/components/ui/command.tsx |
-| Dialog | atom | | src/components/ui/dialog.tsx |
-| DialogClose | atom | | src/components/ui/dialog.tsx |
-| DialogContent | atom | | src/components/ui/dialog.tsx |
-| DialogDescription | atom | | src/components/ui/dialog.tsx |
-| DialogFooter | atom | | src/components/ui/dialog.tsx |
-| DialogHeader | atom | | src/components/ui/dialog.tsx |
-| DialogOverlay | atom | | src/components/ui/dialog.tsx |
-| DialogPortal | atom | | src/components/ui/dialog.tsx |
-| DialogTitle | atom | | src/components/ui/dialog.tsx |
-| DialogTrigger | atom | | src/components/ui/dialog.tsx |
 | DropdownMenu | atom | | src/components/ui/dropdown-menu.tsx |
 | DropdownMenuCheckboxItem | atom | | src/components/ui/dropdown-menu.tsx |
 | DropdownMenuContent | atom | | src/components/ui/dropdown-menu.tsx |
@@ -74,18 +63,15 @@ date: `python3 -I ~/Projects/claude-kit/tooling/inventory.py --write`.
 | SelectSeparator | atom | | src/components/ui/select.tsx |
 | SelectTrigger | atom | | src/components/ui/select.tsx |
 | SelectValue | atom | | src/components/ui/select.tsx |
+| SiteFooter | atom | | src/components/SiteFooter.tsx |
 | StatusChip | atom | | src/components/StatusChip.tsx |
 | Toaster | atom | | src/components/ui/sonner.tsx |
 | Toggle | atom | | src/components/ui/toggle.tsx |
 | ToggleGroup | atom | | src/components/ui/toggle-group.tsx |
 | ToggleGroupItem | atom | | src/components/ui/toggle-group.tsx |
-| Tooltip | atom | | src/components/ui/tooltip.tsx |
-| TooltipContent | atom | | src/components/ui/tooltip.tsx |
-| TooltipTrigger | atom | | src/components/ui/tooltip.tsx |
 | TripleArrow | atom | | src/components/TripleArrow.tsx |
 | TvIcon | atom | | src/components/icons.tsx |
 | TypeBadge | atom | | src/components/TypeBadge.tsx |
-| CommandDialog | molecule | Dialog, DialogContent | src/components/ui/command.tsx |
 | EpisodeList | molecule | ChevronRightIcon, ListIcon | src/components/EpisodeList.tsx |
 | ErrorBoundary | molecule | Button | src/components/ErrorBoundary.tsx |
 | FetchError | molecule | Button | src/components/FetchError.tsx |
@@ -105,14 +91,14 @@ date: `python3 -I ~/Projects/claude-kit/tooling/inventory.py --write`.
 | NewReaderForm | organism | Button, Card, CardContent, Input, Label, SeriesCombobox | src/components/library/NewReaderForm.tsx |
 | NewSeriesForm | organism | Button, Card, CardContent, InlineNewReaderForm, Input, Label, Select, SelectItem, SelectScrollDownButton, SelectScrollUpButton, SelectTrigger, SelectValue, SeriesCombobox | src/components/library/NewSeriesForm.tsx |
 | SeriesCard | organism | BookOpenIcon, Button, Card, CardContent, InlineNewReaderForm, Input, Label, Select, SelectItem, SelectScrollDownButton, SelectScrollUpButton, SelectTrigger, SelectValue, TvIcon | src/components/library/SeriesCard.tsx |
-| About | page | Collapsible, CollapsibleContent, CollapsibleTrigger, Header, TripleArrow | src/pages/About.tsx |
-| AnimeDetail | page | BookOpenIcon, Button, Card, CardContent, CollectionSection, FetchError, Header, MangaMappingDisplay, MappingStrip, ScrollArea, StatusChip, TypeBadge | src/pages/AnimeDetail.tsx |
+| About | page | Collapsible, CollapsibleContent, CollapsibleTrigger, Header, SiteFooter, TripleArrow | src/pages/About.tsx |
+| AnimeDetail | page | BookOpenIcon, Button, Card, CardContent, CollectionSection, FetchError, Header, MangaMappingDisplay, MappingStrip, ScrollArea, SiteFooter, StatusChip, TypeBadge | src/pages/AnimeDetail.tsx |
 | Auth | page | Button, Card, CardContent, GoogleIcon, Input, Label | src/pages/Auth.tsx |
 | Index | page | CatalogField, FetchError, Header, Kbd | src/pages/Index.tsx |
-| Library | page | Button, Header, LibraryFlatView, LibraryGroupedView, NewReaderForm, NewSeriesForm | src/pages/Library.tsx |
+| Library | page | Button, Header, LibraryFlatView, LibraryGroupedView, NewReaderForm, NewSeriesForm, SiteFooter | src/pages/Library.tsx |
 | NotFound | page | | src/pages/NotFound.tsx |
 
-106 parts: 80 atoms, 11 molecules, 9 organisms, 0 templates, 6 pages, 0 unsure.
+92 parts: 67 atoms, 10 molecules, 9 organisms, 0 templates, 6 pages, 0 unsure.
 Tokens: src/index.css (111 named values).
 
 ## Foundations

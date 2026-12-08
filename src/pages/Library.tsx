@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { Header } from '@/components/Header';
+import { SiteFooter } from '@/components/SiteFooter';
 import { useLibraryData } from '@/hooks/useLibraryData';
 import { Button } from '@/components/ui/button';
 import { Library as LibraryIcon } from 'lucide-react';
@@ -153,14 +154,7 @@ const Library = () => {
         </div>
       </main>
 
-      <footer className="border-t border-dashed mt-16">
-        <div className="container py-6 text-center text-xs text-muted-foreground">
-          <p>
-            <span className="text-foreground/40">mangaMapper</span>{' '}
-            <span>// your journey continues</span>
-          </p>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   );
 };
