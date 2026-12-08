@@ -197,6 +197,14 @@ of it from production itself. The one line that is this session's own is marked.
       `fix/pre-publish`, `wip-2026-12`. `lovable-legacy` and `theming` (RM35) were not compared.
     - **Recommendation:** delete `.github/dependabot.yml` and the four dependabot branches; the other four when I
       next tidy branches.
+    - **Before the delete, each branch's last commit, so each can be put back** (read 2026-12-08 from
+      `git for-each-ref refs/remotes/origin`; `git push origin <id>:refs/heads/<branch>` restores one while this
+      machine's clone or GitHub still holds the commit):
+      - `dependabot/github_actions/actions/checkout-7`: `5b125439e61c075bb8d3bae2c7e38e8c6581c169`
+      - `dependabot/github_actions/actions/setup-node-7`: `be960701b7a2e016528a945dca8347cf4733396d`
+      - `dependabot/npm_and_yarn/dev-minor-patch-af1e868381`: `2dd2651910b396d30562ca7e6014843709cbb481`
+      - `dependabot/npm_and_yarn/production-minor-patch-ca695e6467`: `ed22a06f70f9f47721e0f90f09f025f62c46765c`
+      - `.github/dependabot.yml` comes back with `git revert` of the commit that deletes it.
 
 11. **Confirm what deploys the edge functions on a push, then let the Profile say it** (added 2026-12-08, after
     the deploy was found).
