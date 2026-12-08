@@ -71,7 +71,7 @@ Dedicated `--type-*` tokens; `manga_only` keeps its OWN (`--type-manga`: hatch, 
 ### 1.3 Radius & elevation
 
 - `--radius` — near-sharp corners everywhere. This is a signature choice; do not round further.
-- **Shadows are nearly banned.** `2xs`/`xs` are literally `none`; the only sanctioned uses are the focused SearchBar (`shadow-md`) and floating Radix content. Depth comes from surface lightness steps (bg → card → popover) and borders, not shadows.
+- **Shadows are nearly banned.** `2xs`/`xs` are literally `none`; the only sanctioned use is floating Radix content. Depth comes from surface lightness steps (bg → card → popover) and borders, not shadows.
 
 ### 1.4 Borders — the strongest motif
 

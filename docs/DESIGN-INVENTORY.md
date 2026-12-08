@@ -78,7 +78,6 @@ date: `python3 -I ~/Projects/claude-kit/tooling/inventory.py --write`.
 | Header | molecule | Button, DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuSeparator, DropdownMenuTrigger | src/components/Header.tsx |
 | InlineNewReaderForm | molecule | Button, Input, Label | src/components/library/InlineNewReaderForm.tsx |
 | MangaMappingDisplay | molecule | TypeBadge | src/components/MangaMappingDisplay.tsx |
-| SearchBar | molecule | Button, Input | src/components/SearchBar.tsx |
 | SeriesCombobox | molecule | Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList, Popover, PopoverContent, PopoverTrigger | src/components/SeriesCombobox.tsx |
 | StepperInput | molecule | Input | src/components/StepperInput.tsx |
 | ViewModeToggle | molecule | ToggleGroup, ToggleGroupItem | src/components/library/ViewModeToggle.tsx |
@@ -98,7 +97,7 @@ date: `python3 -I ~/Projects/claude-kit/tooling/inventory.py --write`.
 | Library | page | Button, Header, LibraryFlatView, LibraryGroupedView, NewReaderForm, NewSeriesForm, SiteFooter | src/pages/Library.tsx |
 | NotFound | page | | src/pages/NotFound.tsx |
 
-92 parts: 67 atoms, 10 molecules, 9 organisms, 0 templates, 6 pages, 0 unsure.
+91 parts: 67 atoms, 9 molecules, 9 organisms, 0 templates, 6 pages, 0 unsure.
 Tokens: src/index.css (83 named values).
 
 ## Foundations
