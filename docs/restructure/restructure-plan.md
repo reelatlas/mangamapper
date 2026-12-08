@@ -1,5 +1,9 @@
 # Restructure phase — the plan (v2, agreed 2026-08-25)
 
+> **HISTORY since 2026-12-08** (retired here from `docs/restructure-plan.md`; my call 9 of the R30 record). The phase
+> closed on 2026-08-26; what the board describes as planned is done or lives on the roadmap: the open items are
+> `docs/PLAN.md` RM15, RM17, RM21 and RM25. Nothing below was reworded.
+
 Status: **RESTRUCTURE PHASE CLOSED 2026-08-26 — P36 frame check passed (Sean + Cursor: the frame holds). T0–T4 + batch 18 done; ledger 267 rules; census all rule classes 0. Next phase = Sean's three calls: permanence add-rule, batch 19, the UI chip pass.** v1 was drafted from a disk survey, cross-checked
 by a second model (Cursor/Grok), re-checked against the tree, and folded.
 This file is the phase's tracked board: every piece has an id, a track, a

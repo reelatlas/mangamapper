@@ -1254,7 +1254,7 @@ When an alternative canon ending exists (a film that replaces or follows the bro
 
 - ruled Sean 2026-08-25 (system-evolution "Episode-type taxonomy v2"; §12.50)
 - layer **process**
-- enforced: [docs/system-evolution.md](../docs/system-evolution.md)
+- enforced: [docs/restructure/system-evolution.md](../docs/restructure/system-evolution.md)
 - **audit: none — automation backlog**
 - witnesses: neon-genesis-evangelion
 - aliases: contested canonical ending, contested-ending class, Evangelion ending class
@@ -1268,7 +1268,7 @@ ANY debate about a series' final episodes — a contested, studio-original, padd
 
 - ruled Sean 2026-08-25 (system-evolution "Episode-type taxonomy v2" → "Standing sub-rule effective now")
 - layer **process**
-- enforced: [docs/system-evolution.md](../docs/system-evolution.md)
+- enforced: [docs/restructure/system-evolution.md](../docs/restructure/system-evolution.md)
 - **audit: none — automation backlog**
 - witnesses: x, detective-school-q, neon-genesis-evangelion
 - aliases: final-episode debate annotation, ending-debate annotation, ANY debate about final episodes
@@ -1405,7 +1405,7 @@ Format (tv / ova / special / movie / recap) is orthogonal to canon standing: epi
 
 - ruled Sean 2026-08-25 (system-evolution "Type taxonomy — target state (Sean, 2026-08-25)")
 - layer **writer**
-- enforced: [supabase/migrations/20260822000000_catalog_pipeline.sql](../supabase/migrations/20260822000000_catalog_pipeline.sql) · [lib/format.ts#deriveFormat](../scripts/ingest/lib/format.ts) · [docs/system-evolution.md](../docs/system-evolution.md)
+- enforced: [supabase/migrations/20260822000000_catalog_pipeline.sql](../supabase/migrations/20260822000000_catalog_pipeline.sql) · [lib/format.ts#deriveFormat](../scripts/ingest/lib/format.ts) · [docs/restructure/system-evolution.md](../docs/restructure/system-evolution.md)
 - audit: `format_missing`
 - witnesses: rurouni-kenshin, kenichi-the-mightiest-disciple
 - aliases: format ⟂ canon standing, format-is-orthogonal, format is orthogonal to standing, never overload episodes.type
@@ -3850,7 +3850,7 @@ Every verdict carries `rules_applied[]`: the ledger ids applied in its decidable
 
 - ruled Sean 2026-08-25 (restructure-plan §3 T3.2)
 - layer **process**
-- enforced: [docs/restructure-plan.md#T3.2](../docs/restructure-plan.md) · [.claude/agents/research-agent.md](../.claude/agents/research-agent.md)
+- enforced: [docs/restructure/restructure-plan.md#T3.2](../docs/restructure/restructure-plan.md) · [.claude/agents/research-agent.md](../.claude/agents/research-agent.md)
 - **audit: none — automation backlog**
 - aliases: rules_applied, rules_applied[], verdict cites rule ids
 - see: R21, R31, A1, C1, C2, C3
@@ -3863,7 +3863,7 @@ An in-flight batch runs against ONE protocol version, pinned by hash at dispatch
 
 - ruled Sean 2026-08-25 (restructure-plan §3 T3.2)
 - layer **process**
-- enforced: [docs/restructure-plan.md#T3.2](../docs/restructure-plan.md) · [.claude/skills/research-batch/SKILL.md](../.claude/skills/research-batch/SKILL.md)
+- enforced: [docs/restructure/restructure-plan.md#T3.2](../docs/restructure/restructure-plan.md) · [.claude/skills/research-batch/SKILL.md](../.claude/skills/research-batch/SKILL.md)
 - **audit: none — automation backlog**
 - aliases: PROTOCOL pin, protocol pinned, pinned protocol
 - see: R30, R21, artifacts are the handoff
@@ -4158,7 +4158,7 @@ Logic, rulings, staging rows, flags and scripts are removed only when the invent
 
 - ruled Sean 2026-08-23 (consolidate skill §9 "Stale cleanup"; docs/restructure-plan.md §2 principle 7)
 - layer **process**
-- enforced: [.claude/skills/consolidate/SKILL.md#Stale cleanup](../.claude/skills/consolidate/SKILL.md) · [docs/restructure-plan.md#Delete with evidence](../docs/restructure-plan.md)
+- enforced: [.claude/skills/consolidate/SKILL.md#Stale cleanup](../.claude/skills/consolidate/SKILL.md) · [docs/restructure/restructure-plan.md#Delete with evidence](../docs/restructure/restructure-plan.md)
 - **audit: none — automation backlog**
 - aliases: delete with evidence, stale cleanup, every deletion listed
 - see: P23, P34
@@ -4237,7 +4237,7 @@ A new rule enters in one sequence: (1) the gate in scripts/ingest/lib/, never in
 
 - ruled session 2026-08-24 (docs/system-evolution.md §3 "Build /add-rule"; docs/restructure-plan.md §3 T3.1)
 - layer **process**
-- enforced: [docs/system-evolution.md#Build `/add-rule`](../docs/system-evolution.md) · [docs/restructure-plan.md#T3.1](../docs/restructure-plan.md)
+- enforced: [docs/restructure/system-evolution.md#Build `/add-rule`](../docs/restructure/system-evolution.md) · [docs/restructure/restructure-plan.md#T3.1](../docs/restructure/restructure-plan.md)
 - **audit: none — automation backlog**
 - aliases: /add-rule, add-rule, add-rule sequence, T3.1
 - see: P2, P3, P5, P17, P30
@@ -4291,7 +4291,7 @@ The spec-writer cannot see their own bad frame: a pass by a different model over
 
 - ruled Sean 2026-08-25 (docs/restructure-plan.md §2 principle 8)
 - layer **process**
-- enforced: [docs/restructure-plan.md#Cross-model check the frames](../docs/restructure-plan.md) · [CLAUDE.md#Model policy](../CLAUDE.md)
+- enforced: [docs/restructure/restructure-plan.md#Cross-model check the frames](../docs/restructure/restructure-plan.md) · [CLAUDE.md#Model policy](../CLAUDE.md)
 - **audit: none — automation backlog**
 - aliases: cross-model check the frames, frame check after T4.0, principle 8
 - see: R23, R24, P1

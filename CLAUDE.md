@@ -73,7 +73,6 @@ Each is a ledger record — cite the id.
 | Operating it — freshness map, cadence, rosters, new-source checklist | `docs/runbook.md` |
 | Numbered change log (append-only) | `docs/changelog.md` (§12.N numbering continues) |
 | **Where we are right now** — phase, cycle step, next action, open decisions | `docs/STATE.md` (consolidate reads it first, writes it last) |
-| Restructure-phase board and T4.0 agenda | `docs/restructure-plan.md` |
 | Position math (pure, unit-tested) | `src/lib/mapping.ts` |
 | Shared ingest rules and gates | `scripts/ingest/lib/` |
 

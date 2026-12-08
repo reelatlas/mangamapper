@@ -1,5 +1,9 @@
 # System evolution — planned changes to how we work
 
+> **HISTORY since 2026-12-08** (retired here from `docs/system-evolution.md`; my call 9 of the R30 record). What it
+> describes as planned is done or lives on the roadmap: the open items are `docs/PLAN.md` RM15, RM17, RM21 and RM25.
+> The live homes are `CLAUDE.md`'s router, `docs/rules.md` and `docs/STATE.md`. Nothing below was reworded.
+
 Changes to the *working system itself* (docs, skills, agents), as distinct
 from changes to the data or the app. Written 2026-08-24, before batch 17's
 second pass.

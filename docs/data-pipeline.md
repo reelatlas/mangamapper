@@ -10,4 +10,4 @@ citation into the old sections resolves as follows:
 | §11 operations (freshness map, cadence, scripts, new-source checklist) | `docs/runbook.md`; the prose RULES that lived in §11 are ledger records too |
 | §12 the numbered log | `docs/changelog.md` (verbatim; §12.N numbering continues) |
 
-Where we are right now: `docs/STATE.md`. The board: `docs/restructure-plan.md`.
+Where we are right now: `docs/STATE.md`. The restructure phase's board, now history: `docs/restructure/restructure-plan.md`.

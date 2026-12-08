@@ -451,7 +451,7 @@ export const RULES: Rule[] = [
     origin: 'consolidate skill §9 "Stale cleanup"; docs/restructure-plan.md §2 principle 7',
     enforcement: [
       { path: '.claude/skills/consolidate/SKILL.md', symbol: 'Stale cleanup' },
-      { path: 'docs/restructure-plan.md', symbol: 'Delete with evidence' },
+      { path: 'docs/restructure/restructure-plan.md', symbol: 'Delete with evidence' },
     ],
     layer: 'process',
     status: 'live',
@@ -582,8 +582,8 @@ export const RULES: Rule[] = [
     ruledOn: '2026-08-24',
     origin: 'docs/system-evolution.md §3 "Build /add-rule"; docs/restructure-plan.md §3 T3.1',
     enforcement: [
-      { path: 'docs/system-evolution.md', symbol: 'Build `/add-rule`' },
-      { path: 'docs/restructure-plan.md', symbol: 'T3.1' },
+      { path: 'docs/restructure/system-evolution.md', symbol: 'Build `/add-rule`' },
+      { path: 'docs/restructure/restructure-plan.md', symbol: 'T3.1' },
     ],
     layer: 'process',
     status: 'planned',
@@ -653,7 +653,7 @@ export const RULES: Rule[] = [
     ruledOn: '2026-08-25',
     origin: 'docs/restructure-plan.md §2 principle 8',
     enforcement: [
-      { path: 'docs/restructure-plan.md', symbol: 'Cross-model check the frames' },
+      { path: 'docs/restructure/restructure-plan.md', symbol: 'Cross-model check the frames' },
       { path: 'CLAUDE.md', symbol: 'Model policy' },
     ],
     layer: 'process',

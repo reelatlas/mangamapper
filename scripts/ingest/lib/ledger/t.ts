@@ -3,7 +3,7 @@ import type { Rule } from './types';
 // Drafted by T1.2 — family T (typing & taxonomy). See docs/restructure/T1-BRIEF.md.
 //
 // Records state the rules AS THEY STAND on 2026-08-25. The taxonomy itself is
-// being redesigned in T4.0 (docs/restructure-plan.md §5): where a rule is parked
+// being redesigned in T4.0 (docs/restructure/restructure-plan.md §5): where a rule is parked
 // there, `why` says so. DRIFT-LIST §A bindings honoured: A-5 (rehash with
 // nothing new = filler; mixed needs new canon), A-7 (studio-original-ending
 // classes recorded per class, NOT unified). §B: X 21-24 is FILLER.
@@ -250,7 +250,7 @@ export const RULES: Rule[] = [
     ruledBy: 'Sean',
     ruledOn: '2026-08-25',
     origin: 'system-evolution "Episode-type taxonomy v2"; §12.50',
-    enforcement: [{ path: 'docs/system-evolution.md' }],
+    enforcement: [{ path: 'docs/restructure/system-evolution.md' }],
     layer: 'process',
     auditClass: [],
     witnesses: ['neon-genesis-evangelion'],
@@ -269,7 +269,7 @@ export const RULES: Rule[] = [
     ruledBy: 'Sean',
     ruledOn: '2026-08-25',
     origin: 'system-evolution "Episode-type taxonomy v2" → "Standing sub-rule effective now"',
-    enforcement: [{ path: 'docs/system-evolution.md' }],
+    enforcement: [{ path: 'docs/restructure/system-evolution.md' }],
     layer: 'process',
     auditClass: [],
     witnesses: ['x', 'detective-school-q', 'neon-genesis-evangelion'],
@@ -499,7 +499,7 @@ export const RULES: Rule[] = [
     enforcement: [
       { path: 'supabase/migrations/20260822000000_catalog_pipeline.sql' },
       { path: 'scripts/ingest/lib/format.ts', symbol: 'deriveFormat' },
-      { path: 'docs/system-evolution.md' },
+      { path: 'docs/restructure/system-evolution.md' },
     ],
     layer: 'writer',
     auditClass: ['format_missing'],
