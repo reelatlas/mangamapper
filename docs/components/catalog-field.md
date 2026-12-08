@@ -214,7 +214,7 @@ opacity/weight by position) remains — it's layout, not motion.
   state-invariant. The clear `x` sits at the line's right end while text
   exists. Keycap recipe = **kbd_v4**
   ([src/components/Kbd.tsx](../../src/components/Kbd.tsx) — tonal @ md,
-  `gap-1` chord gap; the recipe lives in the component + DESIGN_SYSTEM §3.1,
+  `gap-1` chord gap; the recipe lives in the component + DESIGN_SYSTEM §5,
   never restated here). Esc in search: text → clear + stay active; empty → blur;
   consumed via stopPropagation (layering rule). **Esc from anywhere
   (2026-08-21, the ladder's blurred rung — one press = one rung):** search

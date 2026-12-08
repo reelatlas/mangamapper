@@ -33,7 +33,7 @@ practice stands. The form is the kit's, the same in every project
 | a source trap (a source that lies) | `.claude/agents/research-agent.md` |
 | a pipeline trap | `.claude/skills/apply-batch/SKILL.md` ▸ "Traps this pipeline has actually hit" |
 | a choice between options, with its reasons | the ledger record's ruled by and on, and its `docs/changelog.md` entry (no `docs/decisions/` here) |
-| a look, a token, a component | `DESIGN_SYSTEM.md` |
+| a look, a token, a component | the rule in `DESIGN_SYSTEM.md` (held to 24,000 bytes), how it was reached as a dated entry in `DESIGN_LOG.md`; a value only in `src/index.css`; the list of parts is `docs/DESIGN-INVENTORY.md`, written by the kit's `inventory.py` |
 | a way into an account (Supabase, Vercel, a source's API), what getting in took | `docs/architecture.md` ▸ "5. Where things run" (no "Access" section yet) |
 | where the work stands, what awaits me | `docs/STATE.md` |
 | this machine: a path, a permission, what breaks | the kit's `docs/MACHINES.md` |

@@ -41,6 +41,13 @@ Wanted, not shaped yet.
   - `MappingStrip`'s 6px hatch period hides the `source_only` marker on tails under about 12px, so the honest-gap marker vanishes exactly when the gap is smallest; not yet verified against real data
   - Done when: the rule has its record by `/add-rule`, and the marker is checked on real data and fixed or dismissed.
 - **RM38 the design system against the kit's read** (claude-kit R19, 2026-12-07): the kit read this repo's tokens, text styles, parts, inventory and guard against its frontend practice, a checker read every row again, and the list is `~/Projects/claude-kit/docs/runs/2026-12-07-milestone-6/sweep/mangamapper/gaps.md`: 18 rules it follows, 31 rows it lacks or does another way, 4 it does that the practice does not say. At the next tidy the list is read against the files as they then stand, and each row is fixed, kept as a row of "Where this project differs from the kit", or left with its reason. Done when: every row has one of the three.
+- **RM39 What the design doc held that is work to do** (moved out of `DESIGN_SYSTEM.md` on 2026-12-08, when it was cut to its number; each stands word for word in `DESIGN_LOG.md` under the old section named):
+  - the phase-2 parts' rework notes (old §3.1 to §3.3: `CollectionSection`, `SeriesCombobox`, the library views and forms, `SeriesCard`, `AnimeDetail`'s full layout rework, `Auth`, `Library`)
+  - the duplication still open (old §5: the reader-URL rewriting, the `readerOptions` memo, the assignment diff-and-save, the Radix Select class string in three files)
+  - the device and responsive pass (old §6, logged 2026-08-21: touch devices, hover-only affordances, pointer coarseness on the strip, the field's ramps on mobile)
+  - the expanded card's known open items (old §7: the 4 anchor-shadowed estimated rows, `AnimeDetail`'s pre-merge patterns)
+  - Done when: each is done with the UI pass (RM12) or phase 2, or dismissed by me.
+- **RM40 Named text styles worn, and a gate on them** (kit frontend F4): `--tx-label`, `--tx-value` and `--tx-title` are named in `src/index.css` at the values the rules set, and no part wears one; type is set by classes in about 270 places (146 `text-xs`, 98 `text-sm`, the rest in 15 other sizes). Each swap to `font: var(--tx-…)` is checked by a render before and after, since the shorthand resets weight and variant; the odd sizes (5px to 15px, about 20 places) are mine to rule on: a named style each, or folded into the scale. Done when: every size is a named style and the gate refuses any other.
 
 ## Parked
 

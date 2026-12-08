@@ -162,8 +162,9 @@ homes:
   learnings: docs/LEARNINGS.md
   plan: docs/PLAN.md (its ids are RM<n>: R<n> is a ledger family here)
   architecture: docs/architecture.md
-  design: DESIGN_SYSTEM.md
+  design: DESIGN_SYSTEM.md (rules; its history: DESIGN_LOG.md)
   research: docs/restructure/
   rules: CLAUDE.md "Hard invariants" (the ledger of record is docs/rules.md, generated from scripts/ingest/lib/ledger/ and held by ledger:check)
 tokens: src/index.css
+parts: src/components/**/*.tsx; src/pages/*.tsx
 ```
