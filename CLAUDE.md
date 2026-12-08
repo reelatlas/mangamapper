@@ -143,6 +143,16 @@ Artifacts are the handoff (`P11`). A verdict JSON, a context file, a ledger
 record — these survive model switches and account switches; conversation
 context does not.
 
+## Where this project differs from the kit
+
+On purpose; each stays as it is (kit process W26).
+
+| kit rule | what this repo does | why |
+|---|---|---|
+| frontend F14: a token names a role, never a hue | the brand tokens carry hue names (`syntax-cyan`); each one's role is in `DESIGN_SYSTEM.md`'s table | the brand is a syntax theme |
+| frontend F35: a class list two files build is a recipe, written once | shared class lists are `@utility` blocks in `src/index.css`, not a TS recipes module | Tailwind 4's own mechanism |
+| frontend F16: no one-off values inside components | `GoogleIcon`'s four hex fills | a brand mark's own colors |
+
 ## Profile (read by the global skills)
 
 Global skills come from the kit (`~/Projects/claude-kit`,
