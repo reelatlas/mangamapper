@@ -75,7 +75,7 @@ Measured on 2026-09-05, 2026-09-06 and 2026-09-07; until today these figures sto
 - Batch 24 wave 2 (2026-09-07): a lane-A2 volume-space work is about 380k of research, and its verifier about 380k regardless of scope.
 - A consolidate deep after a week of gate changes took one evening of script work and no research tokens (2026-09-06): run it before the next wave, not after three.
 
-**Promoted:** the cost figures, the lever and my ruling on the models: `.claude/skills/research-batch/SKILL.md` ▸ "Traps this protocol has actually hit" (the verifier-floor bullet); the timing of a deep: `.claude/skills/consolidate/SKILL.md`, the "Deep trigger" bullets under the pass's opening checks Kit rules, by the origins sweep of 2026-12-07: kit backend B38.
+**Promoted:** the cost figures, the lever and my ruling on the models: `.claude/skills/research-batch/SKILL.md` ▸ "Traps this protocol has actually hit" (the verifier-floor bullet); the timing of a deep: `.claude/skills/consolidate/SKILL.md`, the "Deep trigger" bullets under the pass's opening checks Kit rules, by the origins sweep of 2026-12-07: kit backend B38; kit docs D11, D15.
 
 ### 2026-12-05: The lab artifacts of August and September, carried from Claude Code's memory
 
