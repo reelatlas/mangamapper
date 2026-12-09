@@ -361,6 +361,8 @@ Each is a dated entry of 2026-12-08 in `docs/LEARNINGS.md`, its Promoted line en
 | A doc cut to its number is built from the old file's own lines, its log is generated from the lines not kept, and the proof reads the old doc from its commit. | `DESIGN_SYSTEM.md`, 231 lines, 0 lost; `docs/STATE.md`'s two cells | kit frontend F108's "How" and the `tidy` skill's `checklist.md` line on a design doc's history | refines F108 |
 | Where a push to the deploying branch deploys, a commit that changes what is deployed is the deploy: a hold is kept on a branch, and "by hand" in a doc is read against the far end before it is leaned on. | the push of `6a1f2742` put the cron gate live while the docs, the task and the record all said the deploy was a step by hand; the secret was read only afterward | kit `practices/testing-gates-and-shipping.md` ▸ "Deploys", beside T66 and T107 | new (added after the pass, `kit: pending`) |
 
+Carried 2026-12-08: the eight above are in the kit (claude-kit R30), each entry's Promoted line saying where. The two lessons of the answers pass (a token nothing reads can hold a default off; a timeout on a loaded machine is read as load first) are in the kit too: kit frontend F125 with a line in the `tidy` skill's checklist, and kit testing T30 with a bullet in the `orchestrate` skill's §5 (claude-kit `64afab4`, R31; each read in the kit before the mark came off). No entry of the log is `kit: pending` now. The log's `Audited:` line went back to stand after the entry it reads through, so the three entries written after that audit sit below it (kit docs D50).
+
 ## The kit's rules this pass leaned on
 
 Applied, or visibly followed by this repo's code and docs:
