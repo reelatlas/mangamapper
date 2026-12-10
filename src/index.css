@@ -2,7 +2,12 @@
 layer(base);
 @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap')
 layer(base);
-@import 'tailwindcss';
+/* Tailwind reads classes only from the app's own source (kit pitfalls K150):
+   by default it scans every file git does not ignore, so words in the docs,
+   the ingest scripts and their scraped HTML fixtures became built CSS. */
+@import 'tailwindcss' source(none);
+@source '../src';
+@source '../index.html';
 
 @import 'tw-animate-css';
 
