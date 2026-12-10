@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interface switcher prototype</title>
+<meta name="claude:search" content="A working prototype of one anime and manga catalog shown five ways: a centered scroll field, a plain sortable table, a dense terminal list, a depth column whose colors shift as you descend, and a two-page manga spread. One search, one keyboard and one selection drive all five; switching interface, palette or density keeps your place. A live panel lists what is shared and what each interface owns.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  work: a working prototype of the app itself, judged by hand
+   IDEA   the real mangaMapper frame, its header and search line, with the stage swapping interfaces underneath
+   PICTURE the live interface over 341 real series, filling the frame
+   COLOUR every color is a palette role on #app (data-theme), so the page is whichever palette is picked
+   TYPE   IBM Plex Mono, the app's one face; tankobon adds Plex Sans Condensed
+   LAYOUT bar, search line and state line on top; stage below; the system panel to the right past 1100px, under it on a phone */
+html,body{height:100%;margin:0}
+*{box-sizing:border-box;min-width:0}
+#app{--spacing:4px;--text-factor:1;height:100%;display:grid;grid-template-rows:auto auto auto minmax(0,1fr);background:var(--background);color:var(--foreground);font:calc(14px*var(--text-factor))/1.5 'IBM Plex Mono',ui-monospace,Menlo,monospace;overflow:hidden}
+#app[data-density=compact]{--spacing:3px;--text-factor:.875}
+#app[data-density=roomy]{--spacing:5px;--text-factor:1.125}
+@media(min-width:1100px){#app{grid-template-columns:minmax(0,1fr) 360px}#sys{grid-row:1/5;grid-column:2}}
+@media(max-width:1099px){#app{overflow:auto;display:block}#stage{height:70vh}}
+button,select,input{font:inherit;color:inherit}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:calc(var(--spacing)*2) calc(var(--spacing)*4);padding:calc(var(--spacing)*2) max(16px,calc(var(--spacing)*4));border-bottom:1px dashed var(--border)}
+.brand{font-weight:600;color:var(--syntax-string);margin-right:auto;white-space:nowrap}
+.brand b{color:var(--syntax-key);font-weight:600}
+.pick{display:flex;align-items:center;gap:calc(var(--spacing)*2);font-size:12px;color:var(--muted-foreground)}
+.pick select{height:32px;padding:0 calc(var(--spacing)*2);background:var(--card);border:1px dashed var(--border);border-radius:2px;font-size:13px}
+.pick input{accent-color:var(--primary)}
+select:focus-visible,input:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--primary);outline-offset:1px}
+.search{display:flex;align-items:center;gap:calc(var(--spacing)*2);padding:calc(var(--spacing)*3) max(16px,calc(var(--spacing)*4)) calc(var(--spacing)*1)}
+.search .mag{width:2ch;color:var(--muted-foreground);cursor:pointer;background:none;border:0;padding:0}
+#app.searching .search .mag{color:var(--primary)}
+.search input{flex:0 1 32ch;height:32px;background:transparent;border:0;border-bottom:1px dashed var(--border);font-size:16px;padding:0;outline:none}
+.kbd{font-size:11px;color:var(--muted-foreground);border:1px solid var(--border);border-radius:3px;padding:0 4px;white-space:nowrap}
+.state{padding:calc(var(--spacing)*1) max(16px,calc(var(--spacing)*4)) calc(var(--spacing)*2);font-size:12px;color:var(--muted-foreground);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.state .k{color:var(--syntax-key)}.state .s{color:var(--syntax-string)}.state .n{color:var(--syntax-number)}
+#stage{position:relative;overflow:hidden;border-top:1px dashed var(--border)}
+#sys{border-left:1px dashed var(--border);background:var(--card);overflow:auto;padding:calc(var(--spacing)*4);font-size:12px;line-height:1.55}
+@media(max-width:1099px){#sys{border-left:0;border-top:1px dashed var(--border)}}
+#sys h2{font-size:13px;margin:calc(var(--spacing)*4) 0 calc(var(--spacing)*2);color:var(--syntax-key);font-weight:600}
+#sys h2:first-child{margin-top:0}
+#sys p{margin:0 0 calc(var(--spacing)*2);color:var(--muted-foreground)}
+#sys table{width:100%;border-collapse:collapse}
+#sys td{padding:3px 0;vertical-align:top;border-bottom:1px dashed var(--border)}
+#sys td:first-child{white-space:nowrap;padding-right:8px;color:var(--syntax-number)}
+#sys .own{color:var(--syntax-string)}
+.sw{display:inline-block;width:14px;height:14px;border:1px solid var(--border);vertical-align:-2px;margin-right:4px}
+.mark{color:var(--primary)}
+.empty{padding:calc(var(--spacing)*8);color:var(--muted-foreground)}
+/* the series card: shared content, each interface places it */
+.card{background:var(--card);border:1px solid var(--border-strong,var(--border));padding:calc(var(--spacing)*4);font-size:13px}
+.card h3{margin:0 0 2px;font-size:18px;line-height:1.25;font-weight:600;color:var(--syntax-string)}
+.card .jp{color:var(--muted-foreground);font-size:12px;margin-bottom:calc(var(--spacing)*3)}
+.card dl{display:grid;grid-template-columns:max-content 1fr;gap:2px calc(var(--spacing)*3);margin:0}
+.card dt{color:var(--syntax-key)}.card dd{margin:0}
+.card .num{color:var(--syntax-number)}
+.card .ans{margin-top:calc(var(--spacing)*3);padding-top:calc(var(--spacing)*2);border-top:1px dashed var(--border);color:var(--muted-foreground)}
+.card .legend{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:calc(var(--spacing)*2);font-size:11px}
+.card .close{float:right;background:none;border:0;color:var(--muted-foreground);cursor:pointer}
+.dim{opacity:.15;pointer-events:none}
+.dlg{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(40rem,calc(100% - 32px));max-height:calc(100% - 32px);overflow:auto;z-index:5;outline:none}
+/* FIELD — the homepage's scroll (its rulings: ROW_H 36, TEXT_PX 18, FOCUS_LOCK .36, OP_MIN .08) */
+.f-scroll{position:absolute;inset:0;overflow-y:auto;scrollbar-width:none;mask-image:linear-gradient(transparent,#000 var(--ft,0px),#000 calc(100% - var(--fb,0px)),transparent)}
+.f-col{width:min(52ch,82%);margin:0 auto;font-size:18px}
+.f-row{height:36px;display:flex;align-items:center;white-space:nowrap;cursor:pointer;overflow:hidden}
+.f-row .c{width:2ch;flex:none;color:var(--primary);opacity:0}
+.f-row.on .c{opacity:1}.f-row.on .t{color:var(--primary)}
+.f-row .t{overflow:hidden;text-overflow:ellipsis}
+.f-row .m{margin-left:auto;padding-left:16px;font-size:12px;color:var(--muted-foreground)}
+.f-row .m.airing{color:var(--accent,var(--syntax-string))}
+/* PLAIN — a table and nothing else; no motion by construction */
+[data-interface=plain] *{transition:none!important;animation:none!important}
+.p-wrap{position:absolute;inset:0;overflow:auto}
+.p-tab{width:100%;border-collapse:collapse;font-size:13px}
+.p-tab th{position:sticky;top:0;background:var(--card);text-align:left;font-weight:600;padding:0;border-bottom:1px solid var(--border)}
+.p-tab th button{all:unset;display:block;padding:calc(var(--spacing)*2) calc(var(--spacing)*3);cursor:pointer;white-space:nowrap}
+.p-tab th[aria-sort] button{color:var(--primary)}
+.p-tab td{padding:calc(var(--spacing)*2) calc(var(--spacing)*3);border-bottom:1px solid var(--border);white-space:nowrap}
+.p-tab td.r,.p-tab th.r button{text-align:right;font-variant-numeric:tabular-nums}
+.p-tab tr.row{cursor:pointer}
+.p-tab tr.row.on{background:color-mix(in srgb,var(--primary) 14%,transparent)}
+.p-tab td.t{white-space:normal;min-width:16ch}
+.p-tab tr.x td{padding:0 0 calc(var(--spacing)*3)}
+.p-tab tr.x .card{border-width:0 0 0 3px;border-color:var(--primary)}
+.p-ans{color:var(--muted-foreground)}
+/* TERMINAL — a dense buffer; the open series is a pane under it */
+.t-wrap{position:absolute;inset:0;display:grid;grid-template-rows:auto minmax(0,1fr)}
+.t-head{display:flex;justify-content:space-between;padding:calc(var(--spacing)*2) max(16px,calc(var(--spacing)*4));color:var(--muted-foreground);font-size:12px;border-bottom:1px dashed var(--border)}
+.t-list{overflow:auto;padding:calc(var(--spacing)*1) 0}
+.t-row{display:grid;grid-template-columns:5ch minmax(0,1fr) auto;gap:2ch;padding:0 max(16px,calc(var(--spacing)*4));font-size:13px;line-height:calc(var(--spacing)*6);cursor:pointer;white-space:nowrap}
+.t-row .ix{color:var(--muted-foreground);text-align:right}
+.t-row .nm{overflow:hidden;text-overflow:ellipsis}
+.t-row .num{color:var(--syntax-number)}
+.t-row.on{background:var(--primary);color:var(--background)}.t-row.on *{color:inherit!important}
+.t-pane{position:absolute;left:0;right:0;bottom:0;max-height:62%;overflow:auto;background:var(--card);border-top:1px solid var(--primary);padding:calc(var(--spacing)*3) max(16px,calc(var(--spacing)*4));font-size:13px;outline:none}
+.t-pane .k{color:var(--syntax-key)}.t-pane .s{color:var(--syntax-string)}.t-pane .n{color:var(--syntax-number)}.t-pane .p{color:var(--syntax-keyword)}
+/* ABYSS — one column; the palette is worked out from the depth the focus has reached */
+.a-scroll{position:absolute;inset:0;overflow-y:auto;scrollbar-width:none}
+.a-col{width:min(46ch,78%);margin:0 auto;font-size:16px;text-align:center}
+.a-row{height:44px;display:flex;align-items:center;justify-content:center;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted-foreground)}
+.a-row.on{color:var(--syntax-string);font-weight:600;letter-spacing:.06em}
+.a-gauge{position:absolute;left:max(16px,calc(var(--spacing)*4));top:50%;transform:translateY(-50%);font-size:11px;color:var(--muted-foreground);line-height:1.9;z-index:2}
+.a-gauge .on{color:var(--syntax-string)}
+.a-fog{position:absolute;inset:0;pointer-events:none;background:linear-gradient(var(--background),transparent 30%,transparent 70%,var(--background))}
+/* TANKOBON — a spread of two pages, read right to left */
+[data-interface=tankobon] #stage{font-family:'IBM Plex Sans Condensed',sans-serif}
+.k-spread{position:absolute;inset:calc(var(--spacing)*4);display:grid;grid-template-columns:1fr 1fr;gap:0;direction:rtl}
+@media(max-width:600px){.k-spread{grid-template-columns:1fr}.k-spread .pg:nth-child(2){display:none}}
+.pg{direction:ltr;background:var(--card);border:2px solid var(--border);padding:calc(var(--spacing)*4);display:flex;flex-direction:column;overflow:hidden;background-image:radial-gradient(var(--tone) 1px,transparent 1.2px);background-size:var(--tone-pitch,4px) var(--tone-pitch,4px)}
+.pg:first-child{border-left-width:1px}.pg:last-child{border-right-width:1px}
+.pg ol{list-style:none;margin:0;padding:0;flex:1}
+.pg li{display:flex;gap:8px;align-items:baseline;padding:2px 6px;cursor:pointer;background:var(--card);font-size:calc(15px*var(--text-factor));line-height:1.5;white-space:nowrap;overflow:hidden}
+.pg li .t{overflow:hidden;text-overflow:ellipsis}
+.pg li .no{color:var(--muted-foreground);font-size:12px;width:3ch;text-align:right;flex:none}
+.pg li.on{background:var(--foreground);color:var(--card)}.pg li.on .no{color:var(--card)}
+.pg .folio{font-size:12px;color:var(--muted-foreground);text-align:center;background:var(--card)}
+.k-panel{border:3px solid var(--foreground)}
+</style>
+</head>
+<body>
+<div id="app" data-interface="field" data-theme="syntax" data-density="default">
+  <div class="bar">
+    <span class="brand">manga<b>Mapper</b> · interfaces</span>
+    <label class="pick">interface <select id="pi"></select></label>
+    <label class="pick">palette <select id="pp"></select></label>
+    <label class="pick"><input type="checkbox" id="pa"> any palette</label>
+    <label class="pick">density <select id="pd"><option>compact</option><option selected>default</option><option>roomy</option></select></label>
+  </div>
+  <div class="search"><button class="mag" id="mag" aria-label="search" title="search (⌘K)">⌕</button><input id="q" placeholder="grep the catalog" autocomplete="off" aria-label="grep the catalog"><span class="kbd" id="hint">⌘ K</span></div>
+  <div class="state" id="st" aria-live="polite">loading the catalog…</div>
+  <div id="stage"></div>
+  <aside id="sys"></aside>
+</div>
+<script>
+{
+// ── palettes: every one fills the same roles (the app's own words; the five syntax words are RM45's proposal) ──
+const ROLES=['background','card','border','foreground','muted-foreground','primary','syntax-key','syntax-string','syntax-number','syntax-keyword','syntax-mark','type-canon','type-mixed','type-filler','type-anime','type-manga'];
+const hsl=(s)=>`hsl(${s.split(' ').join(',')})`;
+const lab=(g,c,l,i,d,t,a,c1,c2,c3,c4,c5)=>({background:g,card:c,border:l,foreground:i,'muted-foreground':d,primary:a,'syntax-key':c1,'syntax-string':t,'syntax-number':c2,'syntax-keyword':c4,'syntax-mark':c3,'type-canon':c1,'type-mixed':c2,'type-filler':c3,'type-anime':c4,'type-manga':c5});
+const PAL={
+  syntax:{label:'syntax (today)',src:'src/index.css',t:{background:hsl('220 13% 8%'),card:hsl('220 13% 10%'),border:hsl('220 9% 25%'),foreground:hsl('210 17% 82%'),'muted-foreground':hsl('210 10% 55%'),primary:hsl('199 89% 70%'),'syntax-key':hsl('185 80% 60%'),'syntax-string':hsl('142 70% 60%'),'syntax-number':hsl('36 90% 65%'),'syntax-keyword':hsl('270 70% 70%'),'syntax-mark':hsl('330 80% 70%'),'type-canon':hsl('199 72% 62%'),'type-mixed':hsl('38 80% 62%'),'type-filler':hsl('330 62% 64%'),'type-anime':hsl('270 70% 70%'),'type-manga':hsl('147 55% 36%')}},
+  phosphor:{label:'phosphor',src:'lab terminal',t:lab('#0B0A07','#100D08','#2B2110','#FFCE73','#8A6A22','#FFB000','#FFB000','#FFBE3D','#EB9C14','#A36E1F','#E5D29E','#6B4F1F')},
+  duotone:{label:'duotone',src:'lab terminal',t:lab('#0B0A07','#100D08','#2B2110','#FFCE73','#8A6A22','#FFB000','#FFB000','#FFC247','#C38418','#B9CCD5','#EBE0C2','#527B98')},
+  blueprint:{label:'blueprint',src:'lab terminal',t:lab('#0A2740','#0C2E4A','#21587C','#CDE7F5','#5E8FAD','#89E8F0','#89E8F0','#89E8F0','#E6D94C','#E64F37','#8D68C0','#50A589')},
+  daylight:{label:'daylight',src:'lab terminal',t:lab('#F6F1E4','#FBF8F0','#CFC5AC','#3A3527','#8A8069','#244260','#244260','#244260','#906713','#8E153F','#7523C7','#0D7D6E')},
+  light:{label:'light',src:'lab plain',t:lab('#F4F5F7','#FFFFFF','#D8DCE1','#15181C','#5C646E','#15181C','#1B4F91','#223A59','#A16C17','#841531','#7E16DF','#188177')},
+  dark:{label:'dark',src:'lab plain',t:lab('#0F1114','#16181C','#2C3138','#E7EAEE','#98A1AC','#FFFFFF','#78B4F5','#3982EF','#F4AF2F','#E44469','#C6B4E4','#7CDEBC')},
+  contrast:{label:'contrast',src:'lab plain',t:lab('#FFFFFF','#FFFFFF','#000000','#000000','#2E2E2E','#000000','#00308F','#091649','#6F5706','#5F1125','#5F00B8','#006661')},
+  shonen:{label:'shōnen',src:'lab tankōbon',t:lab('#F7F5F0','#F7F5F0','#1A1A1A','#1A1A1A','#6E6E6E','#1A1A1A','#E03A3A','#1A1A1A','#6E6E6E','#B0B0B0','#E03A3A','#2B4FA8'),mat:{tone:'#B0B0B0','tone-pitch':'4px'}},
+  seinen:{label:'seinen',src:'lab tankōbon',t:lab('#F1F0ED','#F1F0ED','#16181A','#16181A','#5A5F63','#16181A','#8C3A3A','#16181A','#5A5F63','#A9AEB2','#8C3A3A','#3A5566'),mat:{tone:'#A9AEB2','tone-pitch':'2.6px'}},
+  scan:{label:'scan',src:'lab tankōbon',t:lab('#EFE9DA','#EFE9DA','#3A3229','#262019','#6B6154','#262019','#C4564A','#262019','#6B6154','#A99E8C','#C4564A','#4A5F73'),mat:{tone:'#A99E8C','tone-pitch':'3.3px'}},
+};
+// abyss's palettes are worked out from depth: five strata of [ground, fog, card, ink, dim, line, title]
+const DEPTH={
+  abyss:{label:'abyss',c:['#4FE0C4','#E0C86A','#E86A9C','#9B7BE8','#3E9E7A'],names:['surface','forest','fault','goblets','sea of corpses'],stops:[['#9FC2A6','#C3DCC2','#8FB69B','#16241C','#3D5648','#7BA189','#12301F'],['#4E8A7C','#6BA592','#437A6E','#0E1F1C','#1E4038','#3B7266','#0B2620'],['#1B4A50','#28626A','#173F45','#CBE7E2','#5E9A96','#2A5F64','#8FE0D2'],['#0A2830','#123A44','#0A2029','#BFE6DE','#4E8A87','#164554','#4FE0C4'],['#05121A','#08202C','#071A22','#BFE6DE','#3F726F','#123845','#4FE0C4']]},
+  sounding:{label:'sounding',c:['#17607F','#9A6A12','#B2445C','#5B4BA0','#1E7A5E'],names:['0 m','shelf','slope','rise','abyssal plain'],stops:[['#F4F8FA','#FFFFFF','#EAF2F6','#17303D','#5C7E92','#C3D6E0','#17607F'],['#E3EEF3','#F2F8FA','#D8E7EE','#16303E','#557A8E','#B3CADA','#155A78'],['#CFE2EB','#E0EDF3','#C2DAE6','#142D3A','#4C7286','#9FBDD0','#12526E'],['#B6D2E0','#C9E0EA','#A9C9DA','#122733','#446A7E','#8AAFC6','#0F4862'],['#9CC0D4','#B0CFDF','#8FB6CC','#10222D','#3C6276','#79A2BC','#0C3E56']]},
+  core:{label:'core',c:['#C9A227','#B5651D','#8C4A3F','#6E7B8B','#4E6B4A'],names:['topsoil','subsoil','weathered','bedrock','basement'],stops:[['#CFC3AC','#E0D6C2','#C2B49A','#241C12','#5A4A34','#A8977C','#2E2314'],['#8A7358','#A08A6C','#7C6549','#1E1710','#43341F','#6E5A42','#241A0E'],['#4E3F30','#61503C','#453728','#D8C9AE','#9A8264','#5E4C39','#E0B93A'],['#2A2119','#3A2E22','#241C15','#D8C9AE','#8A755A','#463726','#C9A227'],['#14100D','#1F1811','#1A1512','#D8C9AE','#7A664E','#3E3226','#C9A227']]},
+};
+const hx=(h)=>[1,3,5].map((i)=>parseInt(h.slice(i,i+2),16));
+const mix=(a,b,t)=>{const A=hx(a),B=hx(b);return 'rgb('+A.map((v,i)=>Math.round(v+(B[i]-v)*t)).join(',')+')';};
+const depthTokens=(id,d)=>{const P=DEPTH[id],x=Math.max(0,Math.min(1,d))*(P.stops.length-1),k=Math.min(P.stops.length-2,Math.floor(x)),t=x-k,s=(j)=>mix(P.stops[k][j],P.stops[k+1][j],t);
+  return {background:s(0),card:s(2),border:s(5),foreground:s(3),'muted-foreground':s(4),primary:s(6),'syntax-key':P.c[0],'syntax-string':s(6),'syntax-number':P.c[1],'syntax-keyword':P.c[3],'syntax-mark':P.c[2],'type-canon':P.c[0],'type-mixed':P.c[1],'type-filler':P.c[2],'type-anime':P.c[3],'type-manga':P.c[4]};};
+for(const id in DEPTH)PAL[id]={label:DEPTH[id].label,src:'lab abyss',depth:true,t:depthTokens(id,.5)};
+
+// ── the registry: an interface, the palettes it allows, the keys it declares ──
+const REG={
+  field:{label:'field (today)',status:'shipped',palettes:['syntax'],keys:{},density:'keeps its ruled 36px rows',opens:'a dialog over the dimmed field',owns:'the centered scroll, the focus lock at 36%, the opacity ramp, the status word revealed at focus'},
+  plain:{label:'plain',status:'prototype',palettes:['light','dark','contrast'],keys:{'1–5':'sort by that column (adds)'},density:'rows and padding follow it',opens:'the row expands in place: no dialog',owns:'a real table, sortable headers, no motion at all'},
+  terminal:{label:'terminal',status:'prototype',palettes:['syntax','phosphor','duotone','blueprint','daylight'],keys:{'PageUp / PageDown':'a page of the buffer (adds)'},density:'line height follows it',opens:'a pane under the buffer (a dialog)',owns:'numbered dense rows, the inverted focus bar, the key/value pane'},
+  abyss:{label:'abyss',status:'prototype',palettes:['abyss','sounding','core'],keys:{},density:'keeps its 44px rows',opens:'a dialog in the column',owns:'one column; the palette is worked out from how deep the focus is; the strata gauge'},
+  tankobon:{label:'tankōbon',status:'prototype',palettes:['shonen','seinen','scan'],keys:{'← / →':'turn to the next or the last spread, right to left (claims)'},density:'a page holds as many titles as fit its height',opens:'a panel over the spread (a dialog)',owns:'a two-page spread read right to left, screen tone, folios'},
+};
+const KEYMAP=[['⌘K','activate search','never'],['Esc','the ladder: close, clear, blur','never'],['Enter','open the focused series','never'],['↑ / ↓','move the focus one series','may add'],['← / →','step the search caret','may claim'],['others','none','may add']];
+
+// ── the catalog browser: the one shared logic (state by series id, never by index) ──
+const B={rows:[],q:'',active:false,focus:null,open:null,sort:{key:'t',dir:1},subs:[]};
+const esc=(s)=>String(s??'').replace(/[&<>"']/g,(c)=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+B.items=()=>{const q=B.q.trim().toLowerCase();let L=q?B.rows.filter((r)=>r.t.toLowerCase().includes(q)||r.s.includes(q)):B.rows.slice();
+  const {key,dir}=B.sort;L.sort((a,b)=>{const x=a[key],y=b[key];if(x==null&&y==null)return a.t.localeCompare(b.t);if(x==null)return 1;if(y==null)return -1;return (typeof x==='string'?x.localeCompare(y):x-y)*dir||a.t.localeCompare(b.t);});return L;};
+B.hl=(t)=>{const q=B.q.trim().toLowerCase();if(!q)return esc(t);const i=t.toLowerCase().indexOf(q);return i<0?esc(t):esc(t.slice(0,i))+'<span class="mark">'+esc(t.slice(i,i+q.length))+'</span>'+esc(t.slice(i+q.length));};
+B.set=(p)=>{Object.assign(B,p);const L=B.items();if(!L.some((r)=>r.id===B.focus))B.focus=L[0]?.id??null;B.subs.forEach((f)=>f());};
+B.move=(n)=>{const L=B.items();if(!L.length)return;const i=Math.max(0,L.findIndex((r)=>r.id===B.focus));B.set({focus:L[Math.max(0,Math.min(L.length-1,i+n))].id});};
+B.openFocused=()=>{if(B.focus)B.set({open:B.focus});};
+B.close=()=>B.set({open:null});
+B.ans=(r)=>r.ms==='none'?'— no manga source':'chapter: worked out in the card';
+
+// ── the series card: shared content, placed by each interface ──
+const card=(r)=>`<div class="card"><button class="close" data-close aria-label="close">[x]</button><h3>${esc(r.t)}</h3><div class="jp">${esc(r.n)} · ${esc(r.f)} ${r.y??''}</div>
+<dl><dt>status</dt><dd>${esc(r.st)}</dd><dt>episodes</dt><dd class="num">${r.ea??'—'} / ${r.ep??'—'}</dd><dt>source</dt><dd>${esc(r.src.replace('_',' '))}</dd>
+<dt>manga</dt><dd>${esc(r.ms)}</dd><dt>chapters</dt><dd class="num">${r.ch??'—'}</dd><dt>volumes</dt><dd class="num">${r.vo??'—'}</dd></dl>
+<div class="legend">${['canon','mixed','filler','anime','manga'].map((k)=>`<span><span class="sw" style="background:var(--type-${k})"></span>${k}</span>`).join('')}</div>
+<div class="ans">${B.ans(r)}. The real card draws the strip and the position lookup here, from the shared hooks.</div></div>`;
+
+// ── the five interfaces: each mounts on the stage and renders the browser's state ──
+const $=(s,el=document)=>el.querySelector(s);
+const stage=$('#stage'),app=$('#app');
+const row=(id)=>B.rows.find((r)=>r.id===id);
+const I={};
+I.field={mount(){stage.innerHTML='<div class="f-scroll"><div class="f-col"></div></div><div class="dlg" role="dialog" aria-modal="true" tabindex="-1" hidden></div>';
+  const sc=$('.f-scroll'),col=$('.f-col');let own=false,L=[];
+  sc.addEventListener('scroll',()=>{if(own){own=false;return;}const lock=sc.clientHeight*.36,i=Math.max(0,Math.min(L.length-1,Math.round((sc.scrollTop+lock-18)/36)));if(L[i]&&L[i].id!==B.focus){this.skip=true;B.set({focus:L[i].id});}});
+  col.addEventListener('click',(e)=>{const r=e.target.closest('.f-row');if(r){B.set({focus:r.dataset.id});B.openFocused();}});
+  this.render=()=>{L=B.items();const fi=L.findIndex((r)=>r.id===B.focus),lock=sc.clientHeight*.36;
+    col.innerHTML=L.length?L.map((r,i)=>{const d=Math.abs(i-fi),op=Math.max(.08,(1-Math.min(d,8)/8)**1.5),w=d<.5?600:d<2?500:400;return `<div class="f-row${i===fi?' on':''}" data-id="${esc(r.id)}" style="opacity:${op};font-weight:${w}"><span class="c">&gt; </span><span class="t">${B.hl(r.t)}</span><span class="m ${esc(r.st)}" style="opacity:${(op*op).toFixed(2)}">${esc(r.st)}</span></div>`;}).join('')+`<div style="height:${Math.max(0,sc.clientHeight-lock-18)}px"></div>`:'<div class="empty">no series match</div>';
+    if(!this.skip){own=true;sc.scrollTop=Math.max(0,fi*36+18-lock);}this.skip=false;
+    const H=sc.clientHeight,top=fi*36-sc.scrollTop;sc.style.setProperty('--ft',Math.max(0,Math.min(H*.12,top-4,sc.scrollTop))+'px');sc.style.setProperty('--fb',Math.max(0,Math.min(H*.12,H-top-40,sc.scrollHeight-H-sc.scrollTop))+'px');
+    const dl=$('.dlg');sc.classList.toggle('dim',!!B.open);sc.inert=!!B.open;if(B.open){dl.hidden=false;dl.innerHTML=card(row(B.open));dl.focus({preventScroll:true});}else dl.hidden=true;};}};
+I.plain={cols:[['t','title'],['st','status'],['ea','episodes'],['ch','chapters'],['ms','manga']],
+  mount(){stage.innerHTML='<div class="p-wrap"><table class="p-tab"><thead><tr></tr></thead><tbody></tbody></table></div>';
+  const th=$('thead tr'),tb=$('tbody');
+  th.addEventListener('click',(e)=>{const b=e.target.closest('button');if(b)this.sortBy(b.dataset.k);});
+  tb.addEventListener('click',(e)=>{const r=e.target.closest('tr.row');if(r){if(B.open===r.dataset.id)B.close();else B.set({focus:r.dataset.id,open:r.dataset.id});}});
+  this.render=()=>{const L=B.items(),s=B.sort;
+    th.innerHTML=this.cols.map(([k,l],i)=>`<th class="${k==='t'||k==='st'||k==='ms'?'':'r'}"${s.key===k?` aria-sort="${s.dir>0?'ascending':'descending'}"`:''} scope="col"><button data-k="${k}">${l}${s.key===k?(s.dir>0?' ↑':' ↓'):''} <span class="kbd">${i+1}</span></button></th>`).join('')+'<th scope="col"><span style="padding:8px 12px;display:block">answer</span></th>';
+    tb.innerHTML=L.length?L.map((r)=>`<tr class="row${r.id===B.focus?' on':''}" data-id="${esc(r.id)}" aria-selected="${r.id===B.focus}"><td class="t">${B.hl(r.t)}</td><td>${esc(r.st)}</td><td class="r">${r.ea??'—'} / ${r.ep??'—'}</td><td class="r">${r.ch??'—'}</td><td>${esc(r.ms)}</td><td class="p-ans">${r.ms==='none'?'— no manga source':'in the card'}</td></tr>`+(r.id===B.open?`<tr class="x"><td colspan="6">${card(r)}</td></tr>`:'')).join(''):'<tr><td class="empty" colspan="6">no series match</td></tr>';
+    tb.querySelector('tr.on')?.scrollIntoView({block:'nearest'});};},
+  sortBy(k){B.set({sort:{key:k,dir:B.sort.key===k?-B.sort.dir:1}});},
+  keys:{1:()=>I.plain.sortBy('t'),2:()=>I.plain.sortBy('st'),3:()=>I.plain.sortBy('ea'),4:()=>I.plain.sortBy('ch'),5:()=>I.plain.sortBy('ms')},
+  noDialog:true};
+I.terminal={mount(){stage.innerHTML='<div class="t-wrap"><div class="t-head"><span>~/catalog</span><span></span></div><div class="t-list" role="listbox" aria-label="catalog"></div></div><div class="t-pane" role="dialog" aria-modal="true" tabindex="-1" hidden></div>';
+  const ls=$('.t-list');ls.addEventListener('click',(e)=>{const r=e.target.closest('.t-row');if(r){B.set({focus:r.dataset.id});B.openFocused();}});
+  this.render=()=>{const L=B.items();$('.t-head span:last-child').textContent=L.length+' series';
+    ls.innerHTML=L.map((r,i)=>`<div class="t-row${r.id===B.focus?' on':''}" role="option" aria-selected="${r.id===B.focus}" data-id="${esc(r.id)}"><span class="ix">${String(i+1).padStart(3,'0')}</span><span class="nm">${B.hl(r.t)}</span><span><span class="num">ep:${r.ea??'—'}</span> · <span class="num">ch:${r.ch??'—'}</span></span></div>`).join('')||'<div class="empty">grep: no match</div>';
+    ls.querySelector('.on')?.scrollIntoView({block:'nearest'});
+    const p=$('.t-pane');ls.inert=!!B.open;if(B.open){const r=row(B.open),kv=(k,v,c)=>`  <span class="k">"${k}"</span>: <span class="${c}">${c==='s'?'"'+esc(v)+'"':v??'null'}</span>`;
+      p.hidden=false;p.innerHTML=`<pre style="margin:0;white-space:pre-wrap"><span class="p">$</span> cat ${esc(r.id)}.json   <button class="close" data-close style="background:none;border:0;color:inherit;cursor:pointer">[q]</button>\n<span class="p">{</span>\n${[kv('title',r.t,'s'),kv('status',r.st,'s'),kv('episodes',r.ep,'n'),kv('aired',r.ea,'n'),kv('manga',r.ms,'s'),kv('chapters',r.ch,'n'),kv('volumes',r.vo,'n'),kv('answer',B.ans(r),'s')].join(',\n')}\n<span class="p">}</span></pre>`;p.focus({preventScroll:true});}else p.hidden=true;};},
+  keys:{PageDown:()=>B.move(Math.floor($('.t-list').clientHeight/24)),PageUp:()=>B.move(-Math.floor($('.t-list').clientHeight/24))}};
+I.abyss={mount(){stage.innerHTML='<div class="a-scroll"><div class="a-col"></div></div><div class="a-fog"></div><div class="a-gauge" aria-hidden="true"></div><div class="dlg" role="dialog" aria-modal="true" tabindex="-1" hidden></div>';
+  const sc=$('.a-scroll'),col=$('.a-col');col.addEventListener('click',(e)=>{const r=e.target.closest('.a-row');if(r){B.set({focus:r.dataset.id});B.openFocused();}});
+  this.render=()=>{const L=B.items(),fi=Math.max(0,L.findIndex((r)=>r.id===B.focus)),d=L.length>1?fi/(L.length-1):0,pid=app.dataset.theme;
+    if(DEPTH[pid]){applyTokens(depthTokens(pid,d));const n=DEPTH[pid].names,k=Math.min(n.length-1,Math.floor(d*n.length));$('.a-gauge').innerHTML=n.map((s,i)=>`<div class="${i===k?'on':''}">${i===k?'▸ ':'  '}${esc(s)}</div>`).join('')+`<div>${Math.round(d*1000*(n.length))} m</div>`;}else $('.a-gauge').innerHTML='';
+    const half=sc.clientHeight/2;col.innerHTML=`<div style="height:${half-22}px"></div>`+L.map((r,i)=>`<div class="a-row${i===fi?' on':''}" data-id="${esc(r.id)}">${B.hl(r.t)}</div>`).join('')+`<div style="height:${half-22}px"></div>`;
+    sc.scrollTop=fi*44;const dl=$('.dlg');sc.inert=!!B.open;sc.classList.toggle('dim',!!B.open);if(B.open){dl.hidden=false;dl.innerHTML=card(row(B.open));dl.focus({preventScroll:true});}else dl.hidden=true;};}};
+I.tankobon={per:12,mount(){stage.innerHTML='<div class="k-spread"><section class="pg"></section><section class="pg"></section></div><div class="dlg k-panel" role="dialog" aria-modal="true" tabindex="-1" hidden></div>';
+  const sp=$('.k-spread');sp.addEventListener('click',(e)=>{const r=e.target.closest('li');if(r){B.set({focus:r.dataset.id});B.openFocused();}});
+  this.render=()=>{const L=B.items(),pg0=sp.firstElementChild,li=parseFloat(getComputedStyle(app).getPropertyValue('--text-factor'))*15*1.5+4,dens=Math.max(4,Math.floor((pg0.clientHeight-64)/li)),fi=Math.max(0,L.findIndex((r)=>r.id===B.focus)),spread=Math.floor(fi/(dens*2));I.tankobon.per=dens;
+    [...sp.children].forEach((pg,j)=>{const start=(spread*2+j)*dens,part=L.slice(start,start+dens);pg.innerHTML=`<ol>${part.map((r,i)=>`<li class="${r.id===B.focus?'on':''}" data-id="${esc(r.id)}"><span class="no">${start+i+1}</span><span class="t">${B.hl(r.t)}</span></li>`).join('')}</ol><div class="folio">${part.length?'— '+(spread*2+j+1)+' —':''}</div>`;});
+    const dl=$('.dlg');sp.inert=!!B.open;sp.classList.toggle('dim',!!B.open);if(B.open){dl.hidden=false;dl.innerHTML=card(row(B.open));dl.focus({preventScroll:true});}else dl.hidden=true;};},
+  keys:{ArrowLeft:()=>B.move(I.tankobon.per*($('.k-spread .pg:nth-child(2)')?.offsetParent?2:1)),ArrowRight:()=>B.move(-I.tankobon.per*($('.k-spread .pg:nth-child(2)')?.offsetParent?2:1))}};
+
+// ── applying a palette and the system panel ──
+const applyTokens=(t)=>{for(const k of ROLES)app.style.setProperty('--'+k,t[k]);};
+const applyPalette=()=>{const p=PAL[app.dataset.theme];applyTokens(p.t);for(const [k,v] of Object.entries(p.mat||{tone:'transparent','tone-pitch':'4px'}))app.style.setProperty('--'+k,v);document.body.style.background=p.t.background;};
+const sys=()=>{const id=app.dataset.interface,R=REG[id],p=PAL[app.dataset.theme];
+  $('#sys').innerHTML=`<h2>shared by every interface</h2><table>
+<tr><td>data</td><td>the catalog, its hooks, the position math</td></tr><tr><td>browser</td><td>the query, the focus and the open series, by id: switch and your place stays</td></tr>
+<tr><td>answer</td><td>three honest states; <span class="own">no number made up</span></td></tr><tr><td>card</td><td>the series card's content</td></tr></table>
+<h2>the keyboard</h2><table>${KEYMAP.map(([k,m,c])=>`<tr><td>${k}</td><td>${m} <span style="opacity:.7">(${c})</span></td></tr>`).join('')}${Object.entries(R.keys).map(([k,m])=>`<tr><td>${esc(k)}</td><td class="own">${esc(id)}: ${esc(m)}</td></tr>`).join('')}</table>
+<h2>${esc(R.label)} owns</h2><table><tr><td>status</td><td>${R.status}</td></tr><tr><td>view</td><td class="own">${esc(R.owns)}</td></tr><tr><td>opens</td><td class="own">${esc(R.opens)}</td></tr><tr><td>density</td><td>${esc(R.density)}</td></tr><tr><td>palettes</td><td>${R.palettes.map((x)=>PAL[x].label).join(', ')}</td></tr></table>
+<h2>palette: ${esc(p.label)}</h2><p>From ${esc(p.src)}. Every palette fills the same ${ROLES.length} roles${p.depth?'; this one is worked out from the depth of the focus':''}.</p>
+<table>${ROLES.map((k)=>`<tr><td><span class="sw" style="background:var(--${k})"></span></td><td>${k}${k.startsWith('syntax-')?' <span style="opacity:.7">(proposed name)</span>':''}</td></tr>`).join('')}</table>
+<p style="margin-top:12px">Data: the 341 public series, read from the live catalog on 2026-12-10. Prototype: each interface's motion and look are first drafts (RM51).</p>`;};
+let cur=null;
+const use=()=>{const id=app.dataset.interface;applyPalette();cur=I[id];cur.mount();sys();cur.render();};
+B.subs.push(()=>{cur?.render();state();});
+const state=()=>{const L=B.items(),f=row(B.focus),o=row(B.open);$('#st').innerHTML=`<span class="k">query</span> <span class="s">"${esc(B.q)}"</span> · <span class="n">${L.length}</span> of <span class="n">${B.rows.length}</span> · <span class="k">focus</span> <span class="s">${esc(f?.t??'—')}</span> · <span class="k">open</span> <span class="s">${esc(o?.t??'—')}</span>`;
+  app.classList.toggle('searching',B.active);$('#hint').hidden=!!(B.q||B.active);};
+const pi=$('#pi'),pp=$('#pp'),pa=$('#pa'),pd=$('#pd');
+pi.innerHTML=Object.entries(REG).map(([k,v])=>`<option value="${k}">${esc(v.label)}</option>`).join('');
+const fillPal=()=>{const allowed=pa.checked?Object.keys(PAL):REG[app.dataset.interface].palettes;pp.innerHTML=allowed.map((k)=>`<option value="${k}">${esc(PAL[k].label)}</option>`).join('');if(!allowed.includes(app.dataset.theme))app.dataset.theme=allowed[0];pp.value=app.dataset.theme;};
+pi.addEventListener('change',()=>{app.dataset.interface=pi.value;if(!pa.checked)app.dataset.theme=REG[pi.value].palettes[0];fillPal();use();});
+pp.addEventListener('change',()=>{app.dataset.theme=pp.value;use();});
+pa.addEventListener('change',()=>{fillPal();use();});
+pd.addEventListener('change',()=>{app.dataset.density=pd.value;use();});
+const q=$('#q');
+q.addEventListener('input',()=>B.set({q:q.value}));
+q.addEventListener('focus',()=>B.set({active:true}));q.addEventListener('blur',()=>B.set({active:false}));
+$('#mag').addEventListener('click',()=>q.focus());
+stage.addEventListener('click',(e)=>{if(e.target.closest('[data-close]'))B.close();});
+document.addEventListener('pointerdown',(e)=>{if(B.open&&!cur.noDialog&&!e.target.closest('[role=dialog]'))B.close();});
+// ── the shared keymap; an interface's declared keys come first, the never-keys cannot be declared ──
+document.addEventListener('keydown',(e)=>{const t=e.target,editable=t!==q&&(t.matches('input,select,textarea')||t.isContentEditable);
+  if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();q.focus();q.select();return;}
+  if(e.key==='Escape'){e.preventDefault();if(B.open){B.close();(cur.noDialog?null:q.matches(':focus')?q:document.body);return;}if(document.activeElement===q){if(q.value){q.value='';B.set({q:''});}else q.blur();return;}if(B.q){q.value='';B.set({q:''});q.focus();}return;}
+  if(editable)return;
+  const own=cur.keys&&cur.keys[e.key];if(own&&!B.open&&!(t===q&&e.key.startsWith('Arrow')&&B.q)){e.preventDefault();own();return;}
+  if(B.open&&!cur.noDialog){if(e.key==='Tab'){const d=stage.querySelector('[role=dialog]:not([hidden])'),f=[...d.querySelectorAll('button')];if(f.length){e.preventDefault();f[0].focus();}}return;}
+  if(e.key==='ArrowDown'){e.preventDefault();B.move(1);}else if(e.key==='ArrowUp'){e.preventDefault();B.move(-1);}
+  else if(e.key==='Enter'){e.preventDefault();if(B.open&&cur.noDialog)B.close();else B.openFocused();}
+  else if((e.key==='ArrowLeft'||e.key==='ArrowRight')&&B.q&&t!==q){e.preventDefault();q.focus();}});
+addEventListener('resize',()=>cur?.render());
+fetch('series.json').then((r)=>{if(!r.ok)throw new Error(r.status);return r.json();}).then((rows)=>{B.rows=rows;fillPal();use();B.set({focus:rows[0]?.id});})
+  .catch((err)=>{$('#st').textContent='the catalog did not load ('+err.message+')';});
+}
+</script>
+</body>
+</html>

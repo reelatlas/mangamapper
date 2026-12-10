@@ -1,7 +1,7 @@
 # Interfaces — one catalog, several ways to show it
 
 Status: designed 2026-12-10, nothing built in `src/` yet. The path is `docs/PLAN.md` RM44 to RM50; the working
-prototype is linked in RM44. This file is the contract every interface is built to; a rule here that a test
+prototype: https://claude.ai/artifact/DjvsHBnS1KaikDvSBZHJwc (`docs/interfaces-prototype/`, its check `check.mjs`). This file is the contract every interface is built to; a rule here that a test
 can hold is held by one (`P5`).
 
 My words, 2026-12-10: "all the code and data is the same, just how we present it may vary by theme", and "the main
@@ -111,6 +111,9 @@ One suite, run against every registry entry at status built or shipped, on the s
   renamed for their jobs before a second palette exists (RM45), since under phosphor "green" is amber.
 - Abyss's palette changes with depth (seven colors across five strata): its tokens are worked out from one
   custom property the interface sets (`--depth`), not a palette per stratum.
+- **Abyss's fixed colors fail on its pale surface.** Its five type colors and its key color stay the same at
+  every depth while the ground moves from pale green to near black, so near the surface they fall under 3:1 (seen in
+  the prototype, 2026-12-10). A depth palette's contrast test runs at every stratum, not at one.
 - Materials (grain, tone dots, glow, a raised edge) take names this project owns, written down as differences
   with their reason (F119), when the first interface that draws one is built.
 - The strip's hatch may show fewer than two stripes on a gap of one or two chapters (the lab's open item):
