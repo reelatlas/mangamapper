@@ -22,7 +22,8 @@ Motion · Supabase (`ysjnqbnbtftjdepovpkt`) · Vercel deploys from `main`.
   `scripts/` project is in the graph since 2026-08-26), `npm run lint`,
   `npm test`, `npm run build`, `npx tsx scripts/restructure/ledger-check.ts`,
   `npm run palette:check` (the episode-type colors told apart under every color vision,
-  RM46), and `node scripts/kit-shape.mjs`, the kit's shape check (red = blocking).
+  RM46), `npm run fields:check` (every field 16 px on a touch screen, so iOS never zooms;
+  reads the build), and `node scripts/kit-shape.mjs`, the kit's shape check (red = blocking).
 
 ## Commits
 
@@ -160,7 +161,7 @@ github.com/reelatlas/claude-kit): `orchestrate`, `tidy`, `ship`, `save`,
 `discover`, `research-batch`, `add-rule`) and the two agents stay here.
 
 ```
-gate: npx tsc -b --noEmit && npm run lint && npm test && npm run build && npm run ledger:check && npm run palette:check && node scripts/kit-shape.mjs
+gate: npx tsc -b --noEmit && npm run lint && npm test && npm run build && npm run ledger:check && npm run palette:check && npm run fields:check && node scripts/kit-shape.mjs
 deploy: push main deploys (Vercel, and the edge functions: most likely by Lovable, until RM43); every bundle rebuilt after any lib change (P3)
 branch: main, no PRs
 commits: conventional prefix (feat, fix, docs, chore, test, data), subject under 72 characters, ledger ids cited
@@ -169,6 +170,7 @@ own-skills: add-rule
 homes:
   state: docs/STATE.md
   learnings: docs/LEARNINGS.md
+  findings: docs/FINDINGS.md
   plan: docs/PLAN.md (its ids are RM<n>: R<n> is a ledger family here)
   architecture: docs/architecture.md
   design: DESIGN_SYSTEM.md (rules; its history: DESIGN_LOG.md)

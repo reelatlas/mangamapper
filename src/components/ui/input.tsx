@@ -10,6 +10,9 @@ const Input = React.forwardRef<HTMLInputElement, React.ComponentProps<"input">>(
         className={cn(
           "flex h-10 w-full rounded-lg border border-input bg-background px-3 py-2 text-base text-foreground ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm",
           className,
+          // a touch screen never zooms into a field: its text is 16px there whatever a call site sets (kit K100;
+          // Sean, 2026-12-10: "the Zoom interaction, let's just not have it for now on the iPhone")
+          "pointer-coarse:text-base",
         )}
         ref={ref}
         {...props}

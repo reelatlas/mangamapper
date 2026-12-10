@@ -167,7 +167,7 @@ const Index = () => {
                   }}
                   autoComplete="off"
                   spellCheck={false}
-                  className="w-full border-0 bg-transparent p-0 pr-[2ch] font-mono text-sm text-foreground caret-[currentColor] focus:outline-hidden"
+                  className="w-full border-0 bg-transparent p-0 pr-[2ch] font-mono text-sm text-foreground caret-[currentColor] focus:outline-hidden pointer-coarse:text-base pointer-coarse:leading-5"
                 />
                 {input && (
                   <button

@@ -30,6 +30,7 @@ const CommandInput = React.forwardRef<
       className={cn(
         "flex h-11 w-full rounded-md bg-transparent py-3 text-sm outline-hidden placeholder:text-muted-foreground disabled:cursor-not-allowed disabled:opacity-50",
         className,
+        "pointer-coarse:text-base", // no zoom on a touch screen (kit K100)
       )}
       {...props}
     />

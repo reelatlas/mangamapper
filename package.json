@@ -19,6 +19,7 @@
     "pull": "tsx --env-file=.env.ingest scripts/ingest/run-roster.ts pull",
     "ledger:check": "tsx scripts/restructure/ledger-check.ts --citations",
     "palette:check": "tsx scripts/design/check-palette.ts",
+    "fields:check": "node scripts/design/touch-fields.mjs",
     "ledger:docs": "tsx scripts/restructure/gen-docs.ts && tsx scripts/restructure/gen-rulings.ts",
     "system:census": "tsx scripts/restructure/system-census.ts"
   },
