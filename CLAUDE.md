@@ -148,7 +148,7 @@ context does not.
 
 ## Where this project differs from the kit
 
-On purpose; each stays as it is (kit process W26).
+On purpose; each stays as it is (kit:W26).
 
 | kit rule | what this repo does | why |
 |---|---|---|

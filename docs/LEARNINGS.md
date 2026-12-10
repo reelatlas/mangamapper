@@ -53,7 +53,7 @@ Newest at the bottom.
 - A process fix stands in its skill under `.claude/skills/` and its numbered entry in `docs/changelog.md` (through §12.160); how the system is built in `docs/architecture.md`; how it is run in `docs/runbook.md`; planned changes to how I work in `docs/system-evolution.md`.
 - From now on a lesson is a dated entry here, in the same commit as its home (a ledger record by `/add-rule`, a map entry, a skill or agent line), and ends in a Promoted line naming that home; one true of any project also goes to the kit (`practices/README.md` ▸ "How a lesson gets in").
 
-**Promoted:** nothing: this entry points at the homes above and holds no lesson of its own Kit rules, by the origins sweep of 2026-12-07: kit docs D16, D51.
+**Promoted:** nothing: this entry points at the homes above and holds no lesson of its own Kit rules, by the origins sweep of 2026-12-07: kit:D16, kit:D51.
 
 ### 2026-12-05: What research and verification cost, carried from Claude Code's memory
 
@@ -75,7 +75,7 @@ Measured on 2026-09-05, 2026-09-06 and 2026-09-07; until today these figures sto
 - Batch 24 wave 2 (2026-09-07): a lane-A2 volume-space work is about 380k of research, and its verifier about 380k regardless of scope.
 - A consolidate deep after a week of gate changes took one evening of script work and no research tokens (2026-09-06): run it before the next wave, not after three.
 
-**Promoted:** the cost figures, the lever and my ruling on the models: `.claude/skills/research-batch/SKILL.md` ▸ "Traps this protocol has actually hit" (the verifier-floor bullet); the timing of a deep: `.claude/skills/consolidate/SKILL.md`, the "Deep trigger" bullets under the pass's opening checks Kit rules, by the origins sweep of 2026-12-07: kit backend B38; kit docs D11, D15.
+**Promoted:** the cost figures, the lever and my ruling on the models: `.claude/skills/research-batch/SKILL.md` ▸ "Traps this protocol has actually hit" (the verifier-floor bullet); the timing of a deep: `.claude/skills/consolidate/SKILL.md`, the "Deep trigger" bullets under the pass's opening checks Kit rules, by the origins sweep of 2026-12-07: kit:B38; kit:D11, kit:D15.
 
 ### 2026-12-05: The lab artifacts of August and September, carried from Claude Code's memory
 
@@ -90,7 +90,7 @@ Measured on 2026-09-05, 2026-09-06 and 2026-09-07; until today these figures sto
   - design system reference (stale): `6a683f9c`
   - the other labs are named with their rulings in `DESIGN_SYSTEM.md` and `docs/components/`
 
-**Promoted:** the live Theme Lab and where the theming work sits: `docs/PLAN.md` ▸ "Parked" (RM35); the lab ids: nothing: history only; the three artifact lessons (retry a listing, the blocked clipboard, lab sources kept where a cleanup cannot reach): nothing in this repo, they are true of any project and stand in the kit's `practices/pitfalls.md` ▸ claude-artifacts Kit rules, by the origins sweep of 2026-12-07: kit testing T27.
+**Promoted:** the live Theme Lab and where the theming work sits: `docs/PLAN.md` ▸ "Parked" (RM35); the lab ids: nothing: history only; the three artifact lessons (retry a listing, the blocked clipboard, lab sources kept where a cleanup cannot reach): nothing in this repo, they are true of any project and stand in the kit's `practices/pitfalls.md` ▸ claude-artifacts Kit rules, by the origins sweep of 2026-12-07: kit:T27.
 
 ### 2026-12-08: A secret check that passes when the secret is missing is no check (the cron gate, `P41`)
 
@@ -98,7 +98,7 @@ Measured on 2026-09-05, 2026-09-06 and 2026-09-07; until today these figures sto
 - The fix is one lib function (`lib/cron-auth.ts#checkCronSecret`): unset, empty or blank refuses every call and names the cause (503); a wrong header is 401. No function reads the secret itself.
 - The proof is per function, on the real file: the test imports each runner under a stubbed `Deno` with its work mocked, and a runner with no case fails the roster case. Each was run with the old check put back: its three unset and empty cases went red, the other 28 stayed green, five times.
 
-**Promoted:** the rule: ledger `P41` (`scripts/ingest/lib/ledger/p.ts`, read in `docs/rules.md`), its gate `scripts/ingest/lib/cron-auth.ts`, its test `scripts/ingest/lib/cron-auth.test.ts`, `docs/architecture.md` §5 "Cron mechanics"; true of any project (a check on a value that may be unset fails closed, and its test is run with the old check put back): proposed for kit backend B28, which names this risk and has no fix yet, beside kit testing T15 and T18. in the kit: kit backend B28 (carried 2026-12-08, claude-kit R30)
+**Promoted:** the rule: ledger `P41` (`scripts/ingest/lib/ledger/p.ts`, read in `docs/rules.md`), its gate `scripts/ingest/lib/cron-auth.ts`, its test `scripts/ingest/lib/cron-auth.test.ts`, `docs/architecture.md` §5 "Cron mechanics"; true of any project (a check on a value that may be unset fails closed, and its test is run with the old check put back): proposed for kit:B28, which names this risk and has no fix yet, beside kit:T15 and kit:T18. in the kit: kit:B28 (carried 2026-12-08, kit:R30)
 
 ### 2026-12-08: A check that fails closed is deployed only after reading that production holds what it now requires
 
@@ -106,7 +106,7 @@ Measured on 2026-09-05, 2026-09-06 and 2026-09-07; until today these figures sto
 - So the deploy is not the session's to make blind: what is read first (the function's secrets list, the caller's Vault secret) and what is read back after (one cron call's status in `net._http_response`) is written beside the deploy command.
 - Until I deploy, built and deployed differ on purpose, and the changelog says so. (They did not differ: the push had deployed the gate eleven minutes before this was written. The entry "A push to the deploying branch deployed what the docs called a step by hand", below.)
 
-**Promoted:** `.claude/skills/consolidate/SKILL.md` ▸ "2. Lib → edges" (the command, the read before, the read back); `docs/changelog.md` §12.161; true of any project (before a deploy that tightens a requirement, read that the far end meets it, and say what a refusal looks like there): proposed as a new principle in kit `practices/testing-gates-and-shipping.md` ▸ "Deploys", beside T66. in the kit: kit testing T107 (carried 2026-12-08, claude-kit R30)
+**Promoted:** `.claude/skills/consolidate/SKILL.md` ▸ "2. Lib → edges" (the command, the read before, the read back); `docs/changelog.md` §12.161; true of any project (before a deploy that tightens a requirement, read that the far end meets it, and say what a refusal looks like there): proposed as a new principle in kit `practices/testing-gates-and-shipping.md` ▸ "Deploys", beside T66. in the kit: kit:T107 (carried 2026-12-08, kit:R30)
 
 ### 2026-12-08: Tailwind reads every text file in the project, not what the app imports
 
@@ -114,21 +114,21 @@ Measured on 2026-09-05, 2026-09-06 and 2026-09-07; until today these figures sto
 - Writing `docs/DESIGN-INVENTORY.md`, which names `--font-serif`, made the build emit that variable where it had not before: a doc changed the stylesheet.
 - So a before-and-after compare of built CSS holds the docs still, or accounts for each difference by name; and dead component files cost bytes until they are deleted.
 
-**Promoted:** nothing in this repo beyond the compare's record (`docs/restructure/2026-12-08-r30-level-with-kit.md` ▸ "What stands behind it"); it is a fact about Tailwind 4, true of any project: proposed as a new pitfall in kit `practices/pitfalls.md` ▸ tailwind. in the kit: kit pitfalls K150 (carried 2026-12-08, claude-kit R30)
+**Promoted:** nothing in this repo beyond the compare's record (`docs/restructure/2026-12-08-r30-level-with-kit.md` ▸ "What stands behind it"); it is a fact about Tailwind 4, true of any project: proposed as a new pitfall in kit `practices/pitfalls.md` ▸ tailwind. in the kit: kit:K150 (carried 2026-12-08, kit:R30)
 
 ### 2026-12-08: With the linter's unused-variable rule off, the compiler's is the gate
 
 - `eslint.config.js` turns `@typescript-eslint/no-unused-vars` off, so 14 unused imports and locals in six files passed a gate that prints 456 warnings.
 - `noUnusedLocals: true` in `tsconfig.app.json` holds them now, in `src/` only: `tsc -b` fails on one there. `tsconfig.scripts.json` and `tsconfig.node.json` leave it off (a blind checker counted 30 unused imports and locals in 16 files under `scripts/ingest` the same day), and unused exports and parameters are held by nothing (RM41).
 
-**Promoted:** `tsconfig.app.json` (`noUnusedLocals`), `docs/PLAN.md` RM41 for what is left; true of any TypeScript project: proposed as a refinement of kit testing T55 (strict includes unused locals where the linter does not hold them). in the kit: kit testing T55 (carried 2026-12-08, claude-kit R30)
+**Promoted:** `tsconfig.app.json` (`noUnusedLocals`), `docs/PLAN.md` RM41 for what is left; true of any TypeScript project: proposed as a refinement of kit:T55 (strict includes unused locals where the linter does not hold them). in the kit: kit:T55 (carried 2026-12-08, kit:R30)
 
 ### 2026-12-08: A dynamic import in a Vitest test keeps a literal folder
 
 - ``await import(`../../../${SRC}/${name}.ts`)`` failed with "Unknown variable dynamic import": Vite resolves a dynamic import with one variable in the file name only, after a literal path.
 - ``await import(`../../../supabase/functions/_src/${name}.ts`)`` works.
 
-**Promoted:** the comment at the import in `scripts/ingest/lib/cron-auth.test.ts` (the rule; the error's words are in this entry); a fact about Vite, in app code as in a test, true of any project: proposed as a new pitfall in kit `practices/pitfalls.md` ▸ vite. in the kit: kit pitfalls K151 (carried 2026-12-08, claude-kit R30)
+**Promoted:** the comment at the import in `scripts/ingest/lib/cron-auth.test.ts` (the rule; the error's words are in this entry); a fact about Vite, in app code as in a test, true of any project: proposed as a new pitfall in kit `practices/pitfalls.md` ▸ vite. in the kit: kit:K151 (carried 2026-12-08, kit:R30)
 
 ### 2026-12-08: A doc cut to its number: the log is written by the script, and the proof reads the old doc from git
 
@@ -137,16 +137,16 @@ Measured on 2026-09-05, 2026-09-06 and 2026-09-07; until today these figures sto
 - A proof kept as a script beside the record can be run again from any checkout, and each was run once with a character removed to see it fail.
 - What the count cannot prove is that a rule's short form says what its paragraph said: the log's head says the doc is the rule and the log's detail still stands.
 
-**Promoted:** the proofs: `docs/restructure/2026-12-08-r30-design-doc-proof.py`, `docs/restructure/2026-12-08-r30-state-queue-proof.py`, `DESIGN_LOG.md` (its head); the method (the template and the script that wrote the log were one night's scratch files and are not kept) stands only in this entry until the kit takes it; true of any project: proposed as a refinement of kit frontend F108's "How" and the `tidy` skill's `checklist.md` line on a design doc's history (generate the log from the lines not kept; prove from the commit). in the kit: kit frontend F108 (carried 2026-12-08, claude-kit R30)
+**Promoted:** the proofs: `docs/restructure/2026-12-08-r30-design-doc-proof.py`, `docs/restructure/2026-12-08-r30-state-queue-proof.py`, `DESIGN_LOG.md` (its head); the method (the template and the script that wrote the log were one night's scratch files and are not kept) stands only in this entry until the kit takes it; true of any project: proposed as a refinement of kit:F108's "How" and the `tidy` skill's `checklist.md` line on a design doc's history (generate the log from the lines not kept; prove from the commit). in the kit: kit:F108 (carried 2026-12-08, kit:R30)
 
 ### 2026-12-08: A commit of part of the tree is gated on the whole tree
 
 - The dead-code commit (`c370c827`) was staged by path, leaving three pages for the footer commit after it, and the gate ran green on the working tree. One of those pages (`AnimeDetail.tsx`) held an unused import the commit meant to remove, and the commit turned `noUnusedLocals` on: checked out alone, `c370c827` fails `tsc -b`. The next commit (`930a7255`) holds the removal, both were pushed together, and the head passes.
 - `gate && git commit` proves the tree the gate read, not the commit: when a commit leaves files out, either nothing it holds leans on them, or the commit is not split.
 
-**Promoted:** `docs/restructure/2026-12-08-r30-level-with-kit.md` ▸ "What stands behind it" (the one commit that does not pass alone); true of any project: proposed as a refinement of kit testing T52. in the kit: kit testing T52 (carried 2026-12-08, claude-kit R30)
+**Promoted:** `docs/restructure/2026-12-08-r30-level-with-kit.md` ▸ "What stands behind it" (the one commit that does not pass alone); true of any project: proposed as a refinement of kit:T52. in the kit: kit:T52 (carried 2026-12-08, kit:R30)
 
-Audited: 2026-12-08 at 52f71aaa, through "2026-12-08: A commit of part of the tree is gated on the whole tree" (ten entries, the first audit: every home and every claim of the 2026-12-08 entries read by a blind checker, 40 rows, 33 held, 7 in part and filled in 52f71aaa, 0 failed; seven lessons still `kit: pending`; all seven carried since, claude-kit R30; the mark moved here 2026-12-08 from the foot of the log, where three later entries stood above it, kit docs D50)
+Audited: 2026-12-08 at 52f71aaa, through "2026-12-08: A commit of part of the tree is gated on the whole tree" (ten entries, the first audit: every home and every claim of the 2026-12-08 entries read by a blind checker, 40 rows, 33 held, 7 in part and filled in 52f71aaa, 0 failed; seven lessons still `kit: pending`; all seven carried since, kit:R30; the mark moved here 2026-12-08 from the foot of the log, where three later entries stood above it, kit:D50)
 
 ### 2026-12-08: A push to the deploying branch deployed what the docs called a step by hand
 
@@ -155,7 +155,7 @@ Audited: 2026-12-08 at 52f71aaa, through "2026-12-08: A commit of part of the tr
 - What deploys on a push is not confirmed (most likely Supabase's GitHub integration; no workflow in the repo does it). (Read that evening: it is not that integration, which is not connected; most likely Lovable, still authorized on the repo and the Supabase organization. Inferred, not observed.) The reads are the kit session's, in `docs/restructure/2026-12-08-r30-level-with-kit.md` ▸ "The push deployed the gate".
 - What I do now: a commit that changes what a deploying branch ships is the deploy, so a hold is a branch that does not deploy, and what the new code requires of production is read before the push. "By hand" in a doc is a claim about the far end: it is read there (the functions' updated time against the last push that changed them) before a task leans on it.
 
-**Promoted:** `docs/architecture.md` §5 "How a bundle reaches production"; `.claude/skills/consolidate/SKILL.md` ▸ "2. Lib → edges" (a pushed bundle is treated as deployed; the read before the push and after it); `.claude/skills/add-rule/SKILL.md` §3; `docs/runbook.md` §7 step 5; `docs/changelog.md` §12.161 and §12.162 (an added line each); true of any project (where a push deploys, the commit is the deploy, and a doc's "manual step" is checked against the far end before a hold rests on it): proposed as a new principle in kit `practices/testing-gates-and-shipping.md` ▸ "Deploys", beside T66 and T107. in the kit: kit testing T107 (carried 2026-12-08, claude-kit R30)
+**Promoted:** `docs/architecture.md` §5 "How a bundle reaches production"; `.claude/skills/consolidate/SKILL.md` ▸ "2. Lib → edges" (a pushed bundle is treated as deployed; the read before the push and after it); `.claude/skills/add-rule/SKILL.md` §3; `docs/runbook.md` §7 step 5; `docs/changelog.md` §12.161 and §12.162 (an added line each); true of any project (where a push deploys, the commit is the deploy, and a doc's "manual step" is checked against the far end before a hold rests on it): proposed as a new principle in kit `practices/testing-gates-and-shipping.md` ▸ "Deploys", beside T66 and T107. in the kit: kit:T107 (carried 2026-12-08, kit:R30)
 
 ### 2026-12-08: A token nothing reads can still be holding a default off
 
@@ -163,7 +163,7 @@ Audited: 2026-12-08 at 52f71aaa, through "2026-12-08: A commit of part of the tr
 - It was found only because the next call edited the same line of the design doc. Both went back in `1c1a23e6`, before anything was pushed; no part wears either, so no pixel moved in between.
 - "No rule reads it" shows a token is unread today, not that taking it out changes nothing. A token that overrides a framework's default is read against what its name resolves to once it is gone, and the design doc is searched for the token's name before it is listed as dead.
 
-**Promoted:** `DESIGN_SYSTEM/foundations.md` ▸ "Shadows are nearly banned" (it already says what the two are for); `src/index.css`, the comment at `--shadow-2xs` (that nothing reads them and why they stay, added at the audit of 2026-12-10); `docs/restructure/2026-12-08-r30-level-with-kit.md` ▸ My calls 3 and 13; true of any project (before an unread token is removed, read what its name falls back to, and search the design doc for it): proposed for kit `practices/frontend-and-design-system.md`, beside F16, and the `tidy` skill's line on unused tokens. in the kit: kit frontend F125, and the `tidy` skill's checklist ▸ "Tokens and values" (carried 2026-12-08, claude-kit R31)
+**Promoted:** `DESIGN_SYSTEM/foundations.md` ▸ "Shadows are nearly banned" (it already says what the two are for); `src/index.css`, the comment at `--shadow-2xs` (that nothing reads them and why they stay, added at the audit of 2026-12-10); `docs/restructure/2026-12-08-r30-level-with-kit.md` ▸ My calls 3 and 13; true of any project (before an unread token is removed, read what its name falls back to, and search the design doc for it): proposed for kit `practices/frontend-and-design-system.md`, beside F16, and the `tidy` skill's line on unused tokens. in the kit: kit:F125, and the `tidy` skill's checklist ▸ "Tokens and values" (carried 2026-12-08, kit:R31)
 
 ### 2026-12-08: A test timeout on a loaded machine is read as load before it is read as a flaky test
 
@@ -171,7 +171,7 @@ Audited: 2026-12-08 at 52f71aaa, through "2026-12-08: A commit of part of the tr
 - The first failure was read, not rerun blind: the suite's duration in each of the day's gate logs, beside the load. The next run passed at load 170 (suite 22 s) with nothing changed, and the record says so.
 - The thin margin is real: that first import carries a runner's whole graph. Its fix (a warm-up import with its own allowance) is in a test file inside the lib hash, so it rebuilds the bundles and a pushed bundle is a deploy: it waits for the next lib change.
 
-**Promoted:** `docs/restructure/2026-12-08-r30-level-with-kit.md` ▸ My calls 15; `docs/PLAN.md` RM41; true of any project (several sessions gating at once on one machine turn timeouts into failures; the suite's duration against its usual, with the load, is the reading that tells load from a flaky test): proposed for kit `practices/testing-gates-and-shipping.md`, beside T30, and the `orchestrate` skill where it starts a session a repo on one machine. in the kit: kit testing T30, and the `orchestrate` skill §5 (carried 2026-12-08, claude-kit R31)
+**Promoted:** `docs/restructure/2026-12-08-r30-level-with-kit.md` ▸ My calls 15; `docs/PLAN.md` RM41; true of any project (several sessions gating at once on one machine turn timeouts into failures; the suite's duration against its usual, with the load, is the reading that tells load from a flaky test): proposed for kit `practices/testing-gates-and-shipping.md`, beside T30, and the `orchestrate` skill where it starts a session a repo on one machine. in the kit: kit:T30, and the `orchestrate` skill §5 (carried 2026-12-08, kit:R31)
 
 ### 2026-12-10: Tailwind builds CSS from the names a doc writes down
 
@@ -179,7 +179,7 @@ Audited: 2026-12-08 at 52f71aaa, through "2026-12-08: A commit of part of the tr
 - No element wore either, so nothing on screen moved, but the build the proof read was not the build the gate committed. The record's own sentence about the two classes generated them again until it stopped spelling them.
 - What I do now: a rename's proof is read against the build the gate makes with every doc of the commit in the tree, and that build's CSS is compared with the proven one before the push (`docs/restructure/2026-12-10-r31-level-with-kit.md` ▸ "What stands behind it"). Tailwind's own mechanism for this is `@source not` on the docs; adding it changes the built CSS, so it is an offer, not part of this pass.
 
-**Promoted:** `docs/restructure/2026-12-10-r31-level-with-kit.md` ▸ "What stands behind it"; `src/index.css`, its head (`source(none)` and the two `@source` lines, with the reason); true of any project on Tailwind 4 (a doc's words are build input; a proof reads the build with the docs in the tree, or the docs are kept out with `@source not`): proposed for kit `practices/pitfalls.md` ▸ tailwind, beside K137, and F126's way of proving a rename. in the kit: kit pitfalls K150, refined (carried 2026-12-10, claude-kit 83cb994)
+**Promoted:** `docs/restructure/2026-12-10-r31-level-with-kit.md` ▸ "What stands behind it"; `src/index.css`, its head (`source(none)` and the two `@source` lines, with the reason); true of any project on Tailwind 4 (a doc's words are build input; a proof reads the build with the docs in the tree, or the docs are kept out with `@source not`): proposed for kit `practices/pitfalls.md` ▸ tailwind, beside K137, and F126's way of proving a rename. in the kit: kit:K150, refined (carried 2026-12-10, claude-kit 83cb994)
 
 ### 2026-12-10: The kit's proof reads a single-page app only once it holds still
 
@@ -188,7 +188,7 @@ Audited: 2026-12-08 at 52f71aaa, through "2026-12-08: A commit of part of the tr
 - One Piece's detail page closed headless Chrome's connection twice before any reading; a shorter series stood in.
 - What I do now: the control read comes first and each of its differences is given a cause before the rename is run, never an allowance.
 
-**Promoted:** `docs/restructure/2026-12-10-r31-level-with-kit.md` ▸ "The harness, and what it holds still", and its scripts in `docs/restructure/2026-12-10-r31/`; true of any project with a built, routed or data-fed page: proposed for kit `tooling/proof.mjs` and F126 as a question for the kit's session (whether the tool should hold transitions in its forced states, take a theme by class, and wait for the network), not a fix from here. in the kit: kit frontend F126, refined; the tool holding such an app still by itself is on the kit's roadmap under R32 (carried 2026-12-10, claude-kit 83cb994)
+**Promoted:** `docs/restructure/2026-12-10-r31-level-with-kit.md` ▸ "The harness, and what it holds still", and its scripts in `docs/restructure/2026-12-10-r31/`; true of any project with a built, routed or data-fed page: proposed for kit `tooling/proof.mjs` and F126 as a question for the kit's session (whether the tool should hold transitions in its forced states, take a theme by class, and wait for the network), not a fix from here. in the kit: kit:F126, refined; the tool holding such an app still by itself is on the kit's roadmap under R32 (carried 2026-12-10, claude-kit 83cb994)
 
 ### 2026-12-10: A list keeps your place through a sort too, and one open row at a time cannot
 
@@ -197,7 +197,7 @@ Audited: 2026-12-08 at 52f71aaa, through "2026-12-08: A commit of part of the tr
 - One case no scroll can hold: with one open row at a time, clicking a row below an open one folds the first and pulls the clicked row up 291 px; near the top of the list there is no scroll to give back. Each row opening and folding on its own keeps the row under the pointer (619.5 to 619.5 px).
 - What I do now: a list holds the focused item's place through a sort and a filter as through an open; a list that opens rows in place lets each open on its own; and the check measures the clicked row's place, not the focused one only.
 
-**Promoted:** `docs/interfaces.md` §3 and §4 (your place is kept; plain's rows open on their own), and its check in `docs/interfaces-prototype/check.mjs`; true of any project: proposed for kit frontend F79 (a sort and a filter keep the focused item's place; one open row at a time breaks F79 near the top of a list). in the kit: the kit's log of 2026-12-10, ruled a refinement of kit frontend F79; F79 is my standing rule, so the words added to it wait for my call (carried 2026-12-10, claude-kit b9f7add)
+**Promoted:** `docs/interfaces.md` §3 and §4 (your place is kept; plain's rows open on their own), and its check in `docs/interfaces-prototype/check.mjs`; true of any project: proposed for kit:F79 (a sort and a filter keep the focused item's place; one open row at a time breaks F79 near the top of a list). in the kit: the kit's log of 2026-12-10, ruled a refinement of kit:F79; F79 is my standing rule, so the words added to it wait for my call (carried 2026-12-10, claude-kit b9f7add)
 
 Tidied: 2026-12-08 at 5aab47d8, full (fixed 52, for Sean 10, logged 3)
 

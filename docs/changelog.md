@@ -1182,7 +1182,7 @@
 163. ✅ **FIVE KIT RULES COME HOME: P42 NEW, FOUR RECORDS NOTED (2026-12-08; Sean ruled on the kit's 89 one-project principles that
     day, "I agree with your recommended": keep 83, move 6 — five of the six are this repo's machinery).** Each was read whole in the kit
     (`rules.py show`) and set beside the ledger. FOUR WERE ALREADY HERE, and each record now says it stood in the kit until 2026-12-08
-    (its origin, and an alias so the old name resolves): kit backend B23 (every script on a roster, standard or event) = P33, with P20,
+    (its origin, and an alias so the old name resolves): kit:B23 (every script on a roster, standard or event) = P33, with P20,
     P40's event clause and P42; B24 (no script deletes a canonical identity row) = P40; B25 (a new source enters through one checklist) =
     G50, the steps in runbook §7; B54 (an approved repair moves to the manual tier) = P8. ONE HAD NO RECORD: B48, a roster run stops at
     the first failure. run-roster.ts has done it since T2.4 (2026-08-26) and its comment cited P32, whose statement is about a walk
@@ -1191,7 +1191,7 @@
     runs the runner against a failing step: ledger-check fails if the stopping line leaves the file, and that is all that holds it
     (said in the record's why). 294 rules; rules.md regenerated; lib-hash unchanged (the ledger is outside it), no bundle rebuilt, so
     this push carries nothing a function runs. Gates and system census green.
-162. ✅ **THE R30 PASS — THE REPO LEVEL WITH THE KIT, ITS FIRST FULL TIDY (2026-12-08; claude-kit R30, run while Sean slept; the record:
+162. ✅ **THE R30 PASS — THE REPO LEVEL WITH THE KIT, ITS FIRST FULL TIDY (2026-12-08; kit:R30, run while Sean slept; the record:
     docs/restructure/2026-12-08-r30-level-with-kit.md). NO DATA, NO DEPLOY.** DESIGN: three named text styles as tokens (--tx-label /
     -value / -title, no part wears one — RM40); docs/DESIGN-INVENTORY.md written from the code by the kit's inventory.py and read by the
     gate's shape step; DESIGN_SYSTEM.md cut from 56,801 to 23,581 bytes (rules and reasons; values live in src/index.css), every other
@@ -1209,7 +1209,7 @@
     the R30 record. An eighth lesson logged, `kit: pending`. CLAUDE.md's Profile line ("edge functions deploy by hand") is left for Sean
     with its before and after (the record's My calls 11): the cause is not confirmed.
 161. ✅ **P41 — THE CRON GATE: A REFRESH FUNCTION REFUSES EVERY CALL WITHOUT ITS SECRET (2026-12-08; RM9's first half, Sean's call of
-    2026-10-28 from the kit's backend survey, built in claude-kit R30 while Sean slept). BUILT IN SOURCE, NOT DEPLOYED.** THE HOLE: all five
+    2026-10-28 from the kit's backend survey, built in kit:R30 while Sean slept). BUILT IN SOURCE, NOT DEPLOYED.** THE HOLE: all five
     runners carried `if (secret && req.headers.get('x-cron-secret') !== secret) return 401` — open when `CRON_SECRET` is unset: any caller
     holding the public anon key could run a whole refresh. THE FIX (/add-rule): the decision is one lib function,
     lib/cron-auth.ts#checkCronSecret (unset / empty / blank secret → 503 for every call, naming the cause; missing or different header → 401;

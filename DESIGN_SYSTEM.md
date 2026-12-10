@@ -3,7 +3,7 @@
 > The visual language of the app: a terminal / code-editor aesthetic.
 > Everything is monospace, near-sharp-cornered, dash-bordered, and syntax-highlighted.
 
-This doc holds the rules and their reasons. It restates no value the code holds (kit frontend F108, F30):
+This doc holds the rules and their reasons. It restates no value the code holds (kit:F108, kit:F30):
 
 - **every value** (a color, a size, a spacing, a duration, a text style): [src/index.css](src/index.css), the source of truth for values
 - **every part**, its level and what it is built from: [docs/DESIGN-INVENTORY.md](docs/DESIGN-INVENTORY.md), written from the code by the kit's `tooling/inventory.py --write`, never by hand
@@ -18,7 +18,7 @@ When a component or a new layout drifts from a rule here, either fix the compone
 ## Where each part is
 
 This file is the index. The rules stand in its parts, each moved whole with its section number, so a citation
-by section (`DESIGN_SYSTEM §6`) still finds its rule. Each part is held to 24,000 bytes on its own (kit docs D71).
+by section (`DESIGN_SYSTEM §6`) still finds its rule. Each part is held to 24,000 bytes on its own (kit:D71).
 
 Ids: a design rule is `DS<n>` in whichever part holds it, its part saying what it is about; a pattern of the motion
 vocabulary is `MO<n>` and a law of the interaction grammar `IX<n>`, each with the number it had (motion №13 is `MO13`).
