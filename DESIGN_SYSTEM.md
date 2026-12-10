@@ -20,12 +20,15 @@ When a component or a new layout drifts from a rule here, either fix the compone
 This file is the index. The rules stand in its parts, each moved whole with its section number, so a citation
 by section (`DESIGN_SYSTEM §6`) still finds its rule. Each part is held to 24,000 bytes on its own (kit docs D71).
 
+Ids: a design rule is `DS<n>` in whichever part holds it, its part saying what it is about; a pattern of the motion
+vocabulary is `MO<n>` and a law of the interaction grammar `IX<n>`, each with the number it had (motion №13 is `MO13`).
+
 | part | holds | read for |
 |---|---|---|
 | [Foundations](DESIGN_SYSTEM/foundations.md) | §1 and §1.1 to §1.4, §1.6: color, type, radius and elevation, borders and the card rhythm, utilities | a token, a color, type, a border, a spacing, a utility class |
 | [Copy](DESIGN_SYSTEM/copy.md) | §1.5: copy and microcopy | any words the app shows |
-| [Motion](DESIGN_SYSTEM/motion.md) | §2: motion and animation, the motion vocabulary №1 to №15 | anything that moves |
-| [Interaction](DESIGN_SYSTEM/interaction.md) | §3: the interaction grammar, laws 1 to 6 | a key, focus, a dialog |
+| [Motion](DESIGN_SYSTEM/motion.md) | §2: motion and animation, the motion vocabulary MO1 to MO15 | anything that moves |
+| [Interaction](DESIGN_SYSTEM/interaction.md) | §3: the interaction grammar, laws IX1 to IX6 | a key, focus, a dialog |
 | [The card](DESIGN_SYSTEM/card.md) | §4: the card interior | the card's interior regions |
 | [Parts](DESIGN_SYSTEM/parts.md) | §5: the rule each part carries | a change to a named part |
 | [Layout](DESIGN_SYSTEM/layout.md) | §6: layout and content | a layout, a row, an empty state |

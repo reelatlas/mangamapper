@@ -89,6 +89,8 @@ id or alias BEFORE proposing one — most questions are already ruled on.
 N numbering, counts & chapter spaces · I identity, franchise & structure ·
 G gates & freshness (sources — not "S": season shorthand) · V volumes &
 boundaries · R research protocol · P process & pipeline.
+Design (`DESIGN_SYSTEM.md`, its index says which part holds what): DS design rule · MO motion pattern ·
+IX interaction law; `python3 -I ~/Projects/claude-kit/tooling/ids.py show mm:MO13` reads any of them.
 
 ## The data cycle (`P1`) — the standard process for all data work
 

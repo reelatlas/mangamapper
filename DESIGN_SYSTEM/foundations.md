@@ -37,7 +37,7 @@ The five-color "syntax highlighting" scale is what makes the app feel like code.
 | `syntax-keyword` | **Special words** — keys of their own (About's), the ticker, brackets |
 | `syntax-mark` | **Rare accent** — use sparingly (TripleArrow) |
 
-**Rule:** when writing any key/value UI text, color the key `syntax-key` or `muted-foreground`, string values `syntax-string`, numeric values `syntax-number`. Never invent a new token name.
+- **DS1. Rule: when writing any key/value UI text, color the key `syntax-key` or `muted-foreground`, string values `syntax-string`, numeric values `syntax-number`.** Never invent a new token name.
 
 #### The episode-type palette (SYNTAX_V1, 2026-08-21)
 
@@ -45,24 +45,24 @@ Dedicated `--type-*` tokens; `manga_only` keeps its OWN (`--type-manga`: hatch, 
 
 ### 1.2 Typography
 
-- **One family for everything:** `IBM Plex Mono` → `JetBrains Mono` → system mono. `sans`, `serif`, and `mono` in `@theme` all resolve to this stack — the monospace look is total and intentional.
+- **DS2. One family for everything:** `IBM Plex Mono` → `JetBrains Mono` → system mono. `sans`, `serif`, and `mono` in `@theme` all resolve to this stack — the monospace look is total and intentional.
 - Weights loaded: 400 / 500 / 600 / 700.
 - Scale in practice: `text-xs` for chrome (labels, hints, badges, terminal headers), `text-sm` for body/controls, `text-base`–`text-lg` for titles, larger only on the detail page hero.
 - Tracking: `0em`, the default; no token.
-- **Named text styles** (named 2026-12-08, the kit's names since 2026-12-10, kit frontend F119, F130): `--text-label` (= `text-xs`), `--text-body` (= `text-sm`, values and body), `--text-heading-3` (the card title, 18px semibold on 1.25), each `--text-<role>` with its attributes in `@theme` and `--text-<role>--font`, the whole style in one value, at the values these rules already set. No part wears one yet: type is still set by Tailwind classes. Wearing them, and a gate that refuses any other size, is `RM40`.
+- **DS3. Named text styles** (named 2026-12-08, the kit's names since 2026-12-10, kit frontend F119, F130): `--text-label` (= `text-xs`), `--text-body` (= `text-sm`, values and body), `--text-heading-3` (the card title, 18px semibold on 1.25), each `--text-<role>` with its attributes in `@theme` and `--text-<role>--font`, the whole style in one value, at the values these rules already set. No part wears one yet: type is still set by Tailwind classes. Wearing them, and a gate that refuses any other size, is `RM40`.
 
-**Card type scale (2026-08-19):** inside a card, *labels* (`anime`, `manga`, `ep`/`vol`/`ch`, `episode_list`, the expanded/collapsed controls) are `text-xs tracking-wider`; *values/body* (`ep:1122/—`, `vol:108 · ch:1092`, lookup readout, every episode-list row and section-header line) are `text-sm tabular-nums`. One size per row — hierarchy by color, never size (the meta-row rule, generalized). Badges carry their own component scale.
+- **DS4. Card type scale (2026-08-19):** inside a card, *labels* (`anime`, `manga`, `ep`/`vol`/`ch`, `episode_list`, the expanded/collapsed controls) are `text-xs tracking-wider`; *values/body* (`ep:1122/—`, `vol:108 · ch:1092`, lookup readout, every episode-list row and section-header line) are `text-sm tabular-nums`. One size per row — hierarchy by color, never size (the meta-row rule, generalized). Badges carry their own component scale.
 
 ### 1.3 Radius & elevation
 
 - `--radius` — near-sharp corners everywhere. This is a signature choice; do not round further.
-- **Shadows are nearly banned.** `2xs`/`xs` are literally `none`; the only sanctioned use is floating Radix content. Depth comes from surface lightness steps (bg → card → popover) and borders, not shadows.
+- **DS5. Shadows are nearly banned.** `2xs`/`xs` are literally `none`; the only sanctioned use is floating Radix content. Depth comes from surface lightness steps (bg → card → popover) and borders, not shadows.
 
 ### 1.4 Borders — the strongest motif
 
 `border-dashed` + `border-border` is the single most identifiable visual signature. Cards, buttons, inputs, headers, footers, empty states — all dashed. Hover/active states may switch `border-dashed → border-solid` (`.cmd-button` pattern) or recolor to `primary`/`accent`.
 
-**Interior dividers ruling (2026-08-19):** dashed borders frame *containers and controls* — they are **not** used as horizontal dividers between data regions inside a card. Separation inside a card is **spacing only**, via the **card rhythm tokens** (`--spacing-<where>`, each a number of the base unit), applied as **per-seam `mt-*` utilities** (`mt-region`, `mt-tight`), not a uniform column gap. Never raw spacing numbers between card regions.
+- **DS6. Interior dividers ruling (2026-08-19):** dashed borders frame *containers and controls* — they are **not** used as horizontal dividers between data regions inside a card. Separation inside a card is **spacing only**, via the **card rhythm tokens** (`--spacing-<where>`, each a number of the base unit), applied as **per-seam `mt-*` utilities** (`mt-region`, `mt-tight`), not a uniform column gap. Never raw spacing numbers between card regions.
 
 | Rhythm token | The seam it sets |
 |---|---|
@@ -82,11 +82,11 @@ Shared class lists are `@utility` blocks in the stylesheet. Use the utility, nev
 |---|---|
 | `terminal-header` | Dashed bottom border + xs muted mono text — the standard card header |
 | `meta-row` | The meta-row contract (§6): one baseline, gap-only spacing, the baseline strut |
-| `card-print` / `card-in` | The card print entrance (motion №15) |
+| `card-print` / `card-in` | The card print entrance (MO15) |
 | `title-glow` | The card title's phosphor accent — the card's ONE |
 | `no-spinner` | Native number spinners off where steppers are component-owned (`StepperInput`) |
 | `animate-row-pulse` | EpisodeList row flash after a lookup/strip-driven jump: an opacity-only overlay in the row's OWN type color (amber only as the no-context fallback); off under reduced motion |
 | `section-band-*` | Section headers: the type color washed over the OPAQUE card surface (sticky headers must occlude scrolling rows — the tint is composited, never transparent) |
-| `animate-glyph-push` | The catalog watermark letter's re-entry (motion №13) |
+| `animate-glyph-push` | The catalog watermark letter's re-entry (MO13) |
 
 ---
