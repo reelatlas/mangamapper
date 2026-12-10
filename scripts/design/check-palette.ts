@@ -24,7 +24,7 @@ import {
 const HERE = dirname(fileURLToPath(import.meta.url));
 const CSS = resolve(HERE, '../../src/index.css');
 
-/** Pull the five `--type-*` tokens out of the stylesheet's `:root` block. */
+/** Pull the four `--type-*` tokens out of the stylesheet's `:root` block. */
 function readShippingPalette(): Rgb[] {
   const css = readFileSync(CSS, 'utf8');
   return TYPE_ROLES.map((role) => {
@@ -52,7 +52,7 @@ interface Candidate {
 const CANDIDATES: Candidate[] = [
   {
     name: 'terminal / phosphor',
-    note: 'strict monochrome — one hue, five intensities',
+    note: 'strict monochrome — one hue, four intensities',
     deviation:
       'RULED 2026-09-02: ships as a deliberate monochrome aesthetic. canon/mixed is ' +
       'not separable in one hue and texture cannot substitute — that channel encodes ' +
@@ -61,7 +61,6 @@ const CANDIDATES: Candidate[] = [
       hslToRgb(40, 100, 62),
       hslToRgb(38, 84, 50),
       hslToRgb(36, 68, 38),
-      hslToRgb(44, 58, 76),
       hslToRgb(38, 55, 27),
     ],
   },
@@ -74,7 +73,6 @@ const CANDIDATES: Candidate[] = [
       hslToRgb(40, 100, 64),
       hslToRgb(38, 78, 43),
       hslToRgb(200, 25, 78),
-      hslToRgb(44, 50, 84),
       hslToRgb(205, 30, 46),
     ],
   },
@@ -85,7 +83,6 @@ const CANDIDATES: Candidate[] = [
       hslToRgb(185, 78, 74),
       hslToRgb(55, 75, 60),
       hslToRgb(8, 78, 56),
-      hslToRgb(265, 41, 58),
       hslToRgb(160, 35, 48),
     ],
   },
@@ -103,7 +100,6 @@ const CANDIDATES: Candidate[] = [
       hslToRgb(213, 45, 24),
       hslToRgb(37, 75, 36),
       hslToRgb(345, 73, 30),
-      hslToRgb(271, 82, 48),
       hslToRgb(174, 69, 30),
     ],
   },
@@ -114,21 +110,19 @@ const CANDIDATES: Candidate[] = [
       hslToRgb(216, 85, 58),
       hslToRgb(39, 90, 57),
       hslToRgb(346, 75, 58),
-      hslToRgb(262, 47, 80),
       hslToRgb(159, 60, 68),
     ],
   },
   {
     name: 'plain / contrast',
     note:
-      'AAA on white — a 7:1 floor on all five. This is the accessibility ' +
+      'AAA on white — a 7:1 floor on all four. This is the accessibility ' +
       'ceiling variant, not a style: it exists to prove the theme survives ' +
       'the strictest legibility constraint without dropping to monochrome.',
     colors: [
       hslToRgb(228, 78, 16),
       hslToRgb(46, 90, 23),
       hslToRgb(345, 69, 22),
-      hslToRgb(271, 100, 36),
       hslToRgb(177, 100, 20),
     ],
   },
@@ -139,7 +133,6 @@ const CANDIDATES: Candidate[] = [
       hslToRgb(210, 45, 26),
       hslToRgb(40, 77, 32),
       hslToRgb(339, 74, 32),
-      hslToRgb(270, 70, 46),
       hslToRgb(172, 81, 27),
     ],
   },
@@ -187,7 +180,7 @@ function report(c: Candidate): Judgement {
 }
 
 const shipping = readShippingPalette();
-console.log('Strip test — five episode types, normal vision + three dichromacies.');
+console.log('Strip test — three episode types and the manga zone, normal vision + three dichromacies.');
 console.log(`Bar = the shipping palette's own worst pair (ΔE2000 ${judgePalette(shipping).bar.toFixed(1)}).`);
 
 const live = report({

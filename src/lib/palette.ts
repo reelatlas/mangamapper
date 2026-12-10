@@ -22,8 +22,9 @@ export type Vision = 'normal' | 'protan' | 'deutan' | 'tritan';
 
 export const VISIONS: readonly Vision[] = ['normal', 'protan', 'deutan', 'tritan'];
 
-/** The five episode types the strip encodes, in token order. */
-export const TYPE_ROLES = ['canon', 'mixed', 'filler', 'anime', 'manga'] as const;
+/** The four colours the strip encodes, in token order: three episode types and the manga zone (anime-original
+ *  was retired as a type, and its --type-anime token on 2026-12-08: the checker followed on 2026-12-10). */
+export const TYPE_ROLES = ['canon', 'mixed', 'filler', 'manga'] as const;
 export type TypeRole = (typeof TYPE_ROLES)[number];
 
 // ── conversion ────────────────────────────────────────────────────────────
@@ -223,7 +224,7 @@ export function deltaE2000(a: Rgb, b: Rgb): number {
 
 export interface VisionResult {
   vision: Vision;
-  /** Smallest separation found between any two of the five types. */
+  /** Smallest separation found between any two of the four colours. */
   deltaE: number;
   /** The two roles that were closest, e.g. `['canon', 'mixed']`. */
   pair: readonly [TypeRole, TypeRole];
@@ -238,7 +239,7 @@ export interface PaletteReport {
 export type Metric = (a: Rgb, b: Rgb) => number;
 
 /**
- * Score a five-colour type palette by its WORST pair separation across normal
+ * Score a four-colour type palette by its WORST pair separation across normal
  * vision and all three dichromacies. Worst-case is the right objective: a
  * palette is only as honest as its most confusable pair.
  */
@@ -274,7 +275,6 @@ export const SYNTAX_V1: readonly Rgb[] = [
   hslToRgb(199, 72, 62), // canon
   hslToRgb(38, 80, 62), // mixed
   hslToRgb(330, 62, 64), // filler
-  hslToRgb(256, 62, 64), // anime
   hslToRgb(147, 55, 36), // manga
 ];
 

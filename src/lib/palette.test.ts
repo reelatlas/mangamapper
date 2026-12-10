@@ -118,9 +118,9 @@ describe('perceptual difference', () => {
 });
 
 describe('scorePalette', () => {
-  it('requires exactly five colours — one per episode type', () => {
+  it('requires exactly four colours — the three episode types and the manga zone', () => {
     expect(() => scorePalette([BLACK, WHITE])).toThrow();
-    expect(TYPE_ROLES).toHaveLength(5);
+    expect(TYPE_ROLES).toHaveLength(4);
   });
 
   it('reports a result for every vision type', () => {
@@ -144,7 +144,6 @@ describe('scorePalette', () => {
       hslToRgb(199, 72, 62),
       hslToRgb(199, 72, 62), // duplicate — two types would be indistinguishable
       hslToRgb(330, 62, 64),
-      hslToRgb(256, 62, 64),
       hslToRgb(147, 55, 36),
     ];
     const report = scorePalette(collapsed);
@@ -163,18 +162,18 @@ describe('judging against the shipping palette', () => {
   it('locks the control bar so a token edit cannot silently move it', () => {
     // If this fails, someone changed --type-* in index.css. That may be
     // correct — but it re-bases every candidate, so it must be deliberate.
-    expect(controlBar(deltaE2000)).toBeCloseTo(13.8, 1);
-    expect(controlBar(deltaE76)).toBeCloseTo(19.9, 1);
+    // Re-based 2026-12-10 when the checker followed the app to four colours (was 13.8 and 19.9 with five).
+    expect(controlBar(deltaE2000)).toBeCloseTo(14.1, 1);
+    expect(controlBar(deltaE76)).toBeCloseTo(20.7, 1);
   });
 
-  it('fails a one-hue palette — five intensities cannot carry five types', () => {
+  it('fails a one-hue palette — four intensities cannot carry four colours', () => {
     // This is the phosphor finding: colour alone tops out near half the
     // control, so that variant needs pattern as a real encoding channel.
     const phosphor = [
       hslToRgb(40, 100, 62),
       hslToRgb(38, 84, 50),
       hslToRgb(36, 68, 38),
-      hslToRgb(44, 58, 76),
       hslToRgb(38, 55, 27),
     ];
     const j = judgePalette(phosphor);
@@ -187,7 +186,6 @@ describe('judging against the shipping palette', () => {
       hslToRgb(185, 78, 74),
       hslToRgb(55, 75, 60),
       hslToRgb(8, 78, 56),
-      hslToRgb(265, 41, 58),
       hslToRgb(160, 35, 48),
     ];
     expect(judgePalette(blueprint).verdict).toBe('pass');
@@ -198,7 +196,6 @@ describe('judging against the shipping palette', () => {
       hslToRgb(210, 45, 26),
       hslToRgb(40, 77, 32),
       hslToRgb(339, 74, 32),
-      hslToRgb(270, 70, 46),
       hslToRgb(172, 81, 27),
     ];
     expect(judgePalette(daylight).verdict).toBe('pass');
