@@ -81,6 +81,8 @@ for (const [bname, btype] of [['chromium', chromium], ['webkit', webkit]]) {
     ok(await page.evaluate(() => document.querySelector('th[aria-sort] button')?.dataset.k === 'ea'), `${bname}: plain's 3 sorts by episodes`);
     await page.keyboard.press('Enter');
     ok(await page.locator('tr.x .card').count() === 1 && await page.locator('[role=dialog]:not([hidden])').count() === 0, `${bname}: plain opens the series in place, no dialog`);
+    await page.keyboard.press('4');
+    ok(await page.evaluate(() => document.querySelector('th[aria-sort] button')?.dataset.k === 'ch') && await page.locator('tr.x .card').count() === 1, `${bname}: plain's column keys work while a row is open`);
     await page.keyboard.press('Escape');
     await page.keyboard.press('1');
     // place-keeping (docs/interfaces.md §3, §6; kit F79, F118): the focused row holds its place within a pixel

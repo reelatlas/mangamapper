@@ -312,7 +312,7 @@ document.addEventListener('keydown',(e)=>{const t=e.target,editable=t!==q&&(t.ma
   if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();q.focus();q.select();return;}
   if(e.key==='Escape'){e.preventDefault();if(B.open){B.close();(cur.noDialog?null:q.matches(':focus')?q:document.body);return;}if(document.activeElement===q){if(q.value){q.value='';B.set({q:''});}else q.blur();return;}if(B.q){q.value='';B.set({q:''});q.focus();}return;}
   if(editable)return;
-  const own=cur.keys&&cur.keys[e.key];if(own&&!B.open&&t!==q){e.preventDefault();own();return;}
+  const own=cur.keys&&cur.keys[e.key];if(own&&t!==q&&!(B.open&&!cur.noDialog)){e.preventDefault();own();return;}
   if(B.open&&!cur.noDialog){if(e.key==='Tab'){const d=stage.querySelector('[role=dialog]:not([hidden])'),f=[...d.querySelectorAll('button')];if(f.length){e.preventDefault();f[0].focus();}}return;}
   if(e.key==='ArrowDown'){e.preventDefault();B.move(1);}else if(e.key==='ArrowUp'){e.preventDefault();B.move(-1);}
   else if(e.key==='Enter'){e.preventDefault();if(cur.noDialog&&cur.isOpen?.(B.focus))cur.toggle(B.focus);else B.openFocused();}

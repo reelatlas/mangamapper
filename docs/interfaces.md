@@ -94,6 +94,7 @@ The field's suite (`docs/components/catalog-field.md` §7) becomes the default k
   opens and folds on its own, and the shared open series is the last one opened. One open row at a time cannot keep
   the clicked row under the pointer near the top of a list: folding the row above pulls it up with no scroll room to
   give back (291 px, measured in the prototype, 2026-12-10).
+- An interface's own keys run while a series is open in place (plain's row); only a dialog over the list holds them.
 - Every key yields to an editable field, as today, and an interface's own keys never fire from the search field:
   a digit typed into a search is a digit (the prototype's first round sorted the table instead).
 - Single keys an interface adds (plain's column sorts) work only while focus is out of a text field, as GitHub's
