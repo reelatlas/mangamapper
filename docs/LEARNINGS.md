@@ -200,3 +200,5 @@ Audited: 2026-12-08 at 52f71aaa, through "2026-12-08: A commit of part of the tr
 **Promoted:** `docs/interfaces.md` §3 and §4 (your place is kept; plain's rows open on their own), and its check in `docs/interfaces-prototype/check.mjs`; true of any project: proposed for kit frontend F79 (a sort and a filter keep the focused item's place; one open row at a time breaks F79 near the top of a list). in the kit: the kit's log of 2026-12-10, ruled a refinement of kit frontend F79; F79 is my standing rule, so the words added to it wait for my call (carried 2026-12-10, claude-kit b9f7add)
 
 Tidied: 2026-12-08 at 5aab47d8, full (fixed 52, for Sean 10, logged 3)
+
+Tidied: 2026-12-10 at 944184bb, since the last (fixed 4, for Sean 2, logged 1)
