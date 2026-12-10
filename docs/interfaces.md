@@ -15,7 +15,7 @@ What a person picks as a "theme" is one entry of the registry: an interface and 
 
 | setting | what it changes | on the page | the kit's rule |
 |---|---|---|---|
-| **interface** | how the catalog is laid out, moved through and opened: its own components | `data-interface` on `<html>` | this file (the kit has no word for it yet: §8) |
+| **interface** | how the catalog is laid out, moved through and opened: its own components | `data-interface` on `<html>` | kit frontend F149 (this file is its worked example) |
 | **palette** | colors and materials only: every color role, a texture, a glow | `data-theme` on `<html>` | kit frontend F23 to F28, F111, F140 |
 | **density** | tight or roomy, the same for every interface | `data-density` on `<html>` | kit frontend F133 |
 
@@ -105,8 +105,9 @@ One suite, run against every registry entry at status built or shipped, on the s
 
 ## 8. Open, and where each goes
 
-- The kit says parts never know the theme (F27) and has no word for an interface a person picks: a question for
-  the kit's session, asked 2026-12-10. This project calls it an interface.
+- The interface is the kit's word since 2026-12-10 (kit frontend F149, claude-kit 7f61541): shared parts never
+  branch on it, never import an interface, and interfaces never import each other; an interface passes a shared
+  part what it needs, the part never asks. The two import boundaries are held by the linter in RM48.
 - The five hue-named colors are named for their jobs since 2026-12-10 (RM45, done): `syntax-key`, `syntax-string`,
   `syntax-number`, `syntax-keyword`, `syntax-mark`, so a palette can give each any hue.
 - Abyss's palette changes with depth (seven colors across five strata): its tokens are worked out from one
