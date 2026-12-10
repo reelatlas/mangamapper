@@ -244,7 +244,5 @@ opacity/weight by position) remains — it's layout, not motion.
 - Status filters (airing/finished) as field-level controls — the old homepage
   toggles were removed with the grid; re-introduce inside the field's idiom
   when needed.
-- `DEV_FILLER` (~185 placeholder series in mockAnime.ts) comes out when
-  AniList lands.
 - Page-rhythm tokens for the 96/64 composition spacing, if a second page
   adopts the pattern.

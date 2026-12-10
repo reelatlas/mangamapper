@@ -41,7 +41,7 @@ export const INTERFACES = {
 } as const satisfies Record<string, Interface>;
 export type InterfaceId = keyof typeof INTERFACES;
 
-export const DEFAULT_INTERFACE: InterfaceId = 'field';
+const DEFAULT_INTERFACE: InterfaceId = 'field';
 export const DEFAULT_PALETTE: PaletteId = INTERFACES[DEFAULT_INTERFACE].palettes[0];
 
 /** The key a palette picked for testing is kept under; no control on the live site sets it yet (Sean, 2026-12-10). */

@@ -93,7 +93,6 @@ Wanted, not shaped yet.
   - the library toolbar's ToggleGroupItem class string stands ten times, the reader-picker Select block three times, `interface ReaderOption` three times (with RM39's duplication)
   - `.env.example` names only the test account; the README names the two `VITE_` variables
   - quieter text by opacity (kit frontend F20): the pairs are measured first, at the next tidy's guard step, and kept until then (my answer of 2026-12-08, the R30 record ▸ My calls 8)
-  - `getTopAiringAnime`, `getAllAnime` and the `DEV_FILLER` block in `src/data/mockAnime.ts` have no caller (met 2026-12-08, deleting the mock source)
   - `cron-auth.test.ts`'s first runner import gets its own allowance, and test files leave the lib hash, with the next lib change (the R30 record ▸ My calls 15)
   - eslint's `no-unused-vars` is off; `noUnusedLocals` holds locals and imports in `src/` only (`tsconfig.scripts.json` and `tsconfig.node.json` leave it off: 30 in 16 files under `scripts/ingest`, counted 2026-12-08), and nothing holds an unused export or parameter
   - the gate the README names ends in `npm run system:census` and the Profile's does not (RM10)

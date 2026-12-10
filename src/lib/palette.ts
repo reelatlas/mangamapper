@@ -20,7 +20,7 @@ export type Lab = readonly [number, number, number];
 /** Normal vision plus the three dichromacies. */
 export type Vision = 'normal' | 'protan' | 'deutan' | 'tritan';
 
-export const VISIONS: readonly Vision[] = ['normal', 'protan', 'deutan', 'tritan'];
+const VISIONS: readonly Vision[] = ['normal', 'protan', 'deutan', 'tritan'];
 
 /** The four colours the strip encodes, in token order: three episode types and the manga zone (anime-original
  *  was retired as a type, and its --type-anime token on 2026-12-08: the checker followed on 2026-12-10). */
@@ -76,7 +76,7 @@ const fromLinear = (c: number): number =>
 
 // ── contrast (WCAG) ───────────────────────────────────────────────────────
 
-export function relativeLuminance(rgb: Rgb): number {
+function relativeLuminance(rgb: Rgb): number {
   return 0.2126 * toLinear(rgb[0]) + 0.7152 * toLinear(rgb[1]) + 0.0722 * toLinear(rgb[2]);
 }
 
@@ -137,7 +137,7 @@ export function simulateVision(rgb: Rgb, vision: Vision): Rgb {
 // ── perceptual difference ─────────────────────────────────────────────────
 
 /** sRGB → CIE L*a*b* (D65). */
-export function rgbToLab(rgb: Rgb): Lab {
+function rgbToLab(rgb: Rgb): Lab {
   const r = toLinear(rgb[0]);
   const g = toLinear(rgb[1]);
   const b = toLinear(rgb[2]);
