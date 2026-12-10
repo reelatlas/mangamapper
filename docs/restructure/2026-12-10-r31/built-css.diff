@@ -1,0 +1,36 @@
+172,176c172,191
+< --spacing-loose:var(--space-loose)
+< --spacing-region:var(--space-region)
+< --spacing-tight:var(--space-tight)
+< --spacing-label:var(--space-label)
+< --spacing-label-block:var(--space-label-block)
+---
+> --spacing-loose:calc(var(--spacing) * 6)
+> --spacing-region:calc(var(--spacing) * 4)
+> --spacing-tight:calc(var(--spacing) * 3)
+> --spacing-label:calc(var(--spacing) * 1)
+> --spacing-label-block:calc(var(--spacing) * 2)
+> --text-label:var(--text-xs)
+> --text-label--line-height:var(--text-xs--line-height)
+> --text-label--font-weight:400
+> --text-label--font-family:var(--font-mono)
+> --text-label--font:var(--text-label--font-weight) var(--text-label)/var(--text-label--line-height) var(--text-label--font-family)
+> --text-body:var(--text-sm)
+> --text-body--line-height:var(--text-sm--line-height)
+> --text-body--font-weight:400
+> --text-body--font-family:var(--font-mono)
+> --text-body--font:var(--text-body--font-weight) var(--text-body)/var(--text-body--line-height) var(--text-body--font-family)
+> --text-heading-3:18px
+> --text-heading-3--line-height:1.25
+> --text-heading-3--font-weight:600
+> --text-heading-3--font-family:var(--font-mono)
+> --text-heading-3--font:var(--text-heading-3--font-weight) var(--text-heading-3)/var(--text-heading-3--line-height) var(--text-heading-3--font-family)
+366,373d380
+< --tx-label:400 .75rem/calc(1 / .75) var(--font-mono)
+< --tx-value:400 .875rem/calc(1.25 / .875) var(--font-mono)
+< --tx-title:600 18px/1.25 var(--font-mono)
+< --space-loose:1.5rem
+< --space-region:1rem
+< --space-tight:.75rem
+< --space-label:.25rem
+< --space-label-block:.5rem

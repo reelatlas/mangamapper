@@ -64,7 +64,7 @@ Dedicated `--type-*` tokens; `manga_only` keeps its OWN (`--type-manga`: hatch, 
 - Weights loaded: 400 / 500 / 600 / 700.
 - Scale in practice: `text-xs` for chrome (labels, hints, badges, terminal headers), `text-sm` for body/controls, `text-base`–`text-lg` for titles, larger only on the detail page hero.
 - Tracking: `0em`, the default; no token.
-- **Named text styles** (named 2026-12-08): `--tx-label` (= `text-xs`), `--tx-value` (= `text-sm`), `--tx-title` (the card title), each a `font` shorthand in the token file at the values these rules already set. No part wears one yet: type is still set by Tailwind classes. Wearing them, and a gate that refuses any other size, is `RM40`.
+- **Named text styles** (named 2026-12-08, the kit's names since 2026-12-10, kit frontend F119, F130): `--text-label` (= `text-xs`), `--text-body` (= `text-sm`, values and body), `--text-heading-3` (the card title, 18px semibold on 1.25), each `--text-<role>` with its attributes in `@theme` and `--text-<role>--font`, the whole style in one value, at the values these rules already set. No part wears one yet: type is still set by Tailwind classes. Wearing them, and a gate that refuses any other size, is `RM40`.
 
 **Card type scale (2026-08-19):** inside a card, *labels* (`anime`, `manga`, `ep`/`vol`/`ch`, `episode_list`, the expanded/collapsed controls) are `text-xs tracking-wider`; *values/body* (`ep:1122/—`, `vol:108 · ch:1092`, lookup readout, every episode-list row and section-header line) are `text-sm tabular-nums`. One size per row — hierarchy by color, never size (the meta-row rule, generalized). Badges carry their own component scale.
 
@@ -77,15 +77,15 @@ Dedicated `--type-*` tokens; `manga_only` keeps its OWN (`--type-manga`: hatch, 
 
 `border-dashed` + `border-border` is the single most identifiable visual signature. Cards, buttons, inputs, headers, footers, empty states — all dashed. Hover/active states may switch `border-dashed → border-solid` (`.cmd-button` pattern) or recolor to `primary`/`accent`.
 
-**Interior dividers ruling (2026-08-19):** dashed borders frame *containers and controls* — they are **not** used as horizontal dividers between data regions inside a card. Separation inside a card is **spacing only**, via the **card rhythm tokens**, applied as **per-seam `mt-*` utilities** (`mt-region`, `mt-tight`), not a uniform column gap. Never raw spacing numbers between card regions.
+**Interior dividers ruling (2026-08-19):** dashed borders frame *containers and controls* — they are **not** used as horizontal dividers between data regions inside a card. Separation inside a card is **spacing only**, via the **card rhythm tokens** (`--spacing-<where>`, each a number of the base unit; `--space-*` until 2026-12-10), applied as **per-seam `mt-*` utilities** (`mt-region`, `mt-tight`), not a uniform column gap. Never raw spacing numbers between card regions.
 
 | Rhythm token | The seam it sets |
 |---|---|
-| `--space-loose` | the card header/title block → its content |
-| `--space-region` | between content regions: legend → episode list |
-| `--space-tight` | pairs that read as one unit: positions → strip, strip → its legend |
-| `--space-label` (`mb-label`) | an icon+label caption → the single line it labels (anime/manga → their values) |
-| `--space-label-block` (`pb-label-block`) | a block label → the frame it captions (`episode_list` → the list); a label over a whole frame earns 2× |
+| `--spacing-loose` (`mt-loose`, 24px) | the card header/title block → its content |
+| `--spacing-region` (`mt-region`, 16px) | between content regions: legend → episode list |
+| `--spacing-tight` (`mt-tight`, 12px) | pairs that read as one unit: positions → strip, strip → its legend |
+| `--spacing-label` (`mb-label`, 4px) | an icon+label caption → the single line it labels (anime/manga → their values) |
+| `--spacing-label-block` (`pb-label-block`, 8px) | a block label → the frame it captions (`episode_list` → the list); a label over a whole frame earns 2× |
 
 Labels always sit closer to their content than any region seam (proximity), but never tighter than 4px.
 

@@ -54,36 +54,23 @@ date: `python3 -I ~/Projects/claude-kit/tooling/inventory.py --write`.
 | NotFound | page | | src/pages/NotFound.tsx |
 
 47 parts: 23 atoms, 9 molecules, 9 organisms, 0 templates, 6 pages, 0 unsure.
-Tokens: src/index.css (83 named values).
+Tokens: src/index.css (90 named values).
 
 ## Foundations
 
 | role | tokens | names |
 |---|---|---|
 | color | 58 | --accent, --accent-foreground, --background, --border, --border-strong, --card, --card-foreground, --color-accent, --color-accent-foreground, --color-background, --color-border, --color-border-strong, ... and 46 more |
-| type | 5 | --font-mono, --font-sans, --tx-label, --tx-title, --tx-value |
-| spacing | 11 | --space-label, --space-label-block, --space-loose, --space-region, --space-tight, --spacing, --spacing-label, --spacing-label-block, --spacing-loose, --spacing-region, --spacing-tight |
+| type | 17 | --font-mono, --font-sans, --text-body, --text-body--font, --text-body--font-family, --text-body--font-weight, --text-body--line-height, --text-heading-3--font, --text-heading-3--font-family, --text-heading-3--font-weight, --text-heading-3--line-height, --text-heading-3, ... and 5 more |
+| spacing | 6 | --spacing, --spacing-label, --spacing-label-block, --spacing-loose, --spacing-region, --spacing-tight |
 | radius | 4 | --radius, --radius-lg, --radius-md, --radius-sm |
 | shadow | 5 | --shadow-2xs, --shadow-lg, --shadow-md, --shadow-sm, --shadow-xs |
 
-| outside the vocabulary | reads as | the vocabulary's name |
-|---|---|---|
-| --space-label | spacing | `--spacing-*` |
-| --space-label-block | spacing | `--spacing-*` |
-| --space-loose | spacing | `--spacing-*` |
-| --space-region | spacing | `--spacing-*` |
-| --space-tight | spacing | `--spacing-*` |
-| --tx-label | text | `--text-*` |
-| --tx-title | text | `--text-*` |
-| --tx-value | text | `--text-*` |
-
-8 names are outside the kit's vocabulary (kit frontend F119): each is renamed, or written down in the design doc as the project's own. A size that is one part's own is not among them.
-
 | text style | set as | file |
 |---|---|---|
-| --tx-label | 400 0.75rem/calc(1 / 0.75) var(--font-mono) | src/index.css |
-| --tx-title | 600 18px/1.25 var(--font-mono) | src/index.css |
-| --tx-value | 400 0.875rem/calc(1.25 / 0.875) var(--font-mono) | src/index.css |
+| --text-body | 400 var(--text-sm)/var(--text-sm--line-height) var(--font-mono) | src/index.css |
+| --text-heading-3 | 600 18px/1.25 var(--font-mono) | src/index.css |
+| --text-label | 400 var(--text-xs)/var(--text-xs--line-height) var(--font-mono) | src/index.css |
 | .text-2xl | Tailwind's default `--text-2xl`; worn 1 time in 1 file | Tailwind's default theme |
 | .text-base | Tailwind's default `--text-base`; worn 1 time in 1 file | Tailwind's default theme |
 | .text-lg | Tailwind's default `--text-lg`; worn 1 time in 1 file | Tailwind's default theme |

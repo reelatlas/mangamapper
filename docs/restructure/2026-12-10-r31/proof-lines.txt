@@ -1,0 +1,92 @@
+[null2-a] ok    index.html 1280px light: 1813 elements before, 1813 after; fonts loaded/loaded, 4 faces loaded after
+[null2-a] ok    index.html 1280px dark: 1813 elements before, 1813 after; fonts loaded/loaded, 4 faces loaded after
+[null2-a] ok    index.html 390px light: 1813 elements before, 1813 after; fonts loaded/loaded, 4 faces loaded after
+[null2-a] ok    index.html 390px dark: 1813 elements before, 1813 after; fonts loaded/loaded, 4 faces loaded after
+[null2-a] ok    about.html 1280px light: 316 elements before, 316 after; fonts loaded/loaded, 2 faces loaded after
+[null2-a] ok    about.html 1280px dark: 316 elements before, 316 after; fonts loaded/loaded, 2 faces loaded after
+[null2-a] ok    about.html 390px light: 316 elements before, 316 after; fonts loaded/loaded, 2 faces loaded after
+[null2-a] ok    about.html 390px dark: 316 elements before, 316 after; fonts loaded/loaded, 2 faces loaded after
+[null2-a] ok    auth.html 1280px light: 80 elements before, 80 after; fonts loaded/loaded, 2 faces loaded after
+[null2-a] ok    auth.html 1280px dark: 80 elements before, 80 after; fonts loaded/loaded, 2 faces loaded after
+[null2-a] ok    auth.html 390px light: 80 elements before, 80 after; fonts loaded/loaded, 2 faces loaded after
+[null2-a] ok    auth.html 390px dark: 80 elements before, 80 after; fonts loaded/loaded, 2 faces loaded after
+[null2-a] ok    library.html 1280px light: 84 elements before, 84 after; fonts loaded/loaded, 2 faces loaded after
+[null2-a] ok    library.html 1280px dark: 84 elements before, 84 after; fonts loaded/loaded, 2 faces loaded after
+[null2-a] ok    library.html 390px light: 84 elements before, 84 after; fonts loaded/loaded, 2 faces loaded after
+[null2-a] ok    library.html 390px dark: 84 elements before, 84 after; fonts loaded/loaded, 2 faces loaded after
+[null2-a] ok    notfound.html 1280px light: 36 elements before, 36 after; fonts loaded/loaded, 1 faces loaded after
+[null2-a] ok    notfound.html 1280px dark: 36 elements before, 36 after; fonts loaded/loaded, 1 faces loaded after
+[null2-a] ok    notfound.html 390px light: 36 elements before, 36 after; fonts loaded/loaded, 1 faces loaded after
+[null2-a] ok    notfound.html 390px dark: 36 elements before, 36 after; fonts loaded/loaded, 1 faces loaded after
+[null2-a] ok    index.html 1280px light: 32 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[null2-a] ok    index.html 1280px dark: 32 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[null2-a] ok    about.html 1280px light: 4 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[null2-a] ok    about.html 1280px dark: 4 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[null2-a] ok    auth.html 1280px light: 9 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[null2-a] ok    auth.html 1280px dark: 9 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[null2-a] ok    library.html 1280px light: 9 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[null2-a] ok    library.html 1280px dark: 9 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[null2-a] ok    notfound.html 1280px light: 1 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[null2-a] ok    notfound.html 1280px dark: 1 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[null2-a] ok: 20 readings a side (before HEAD, after HEAD (--null)), 9316 elements before (each with its ::before and ::after, a list item's ::marker, a field's ::placeholder), 13424640 computed values compared; 440 forced states of a control read a side; 0 unnamed differences
+[null2-b] ok    card.html 1280px light: 1891 elements before, 1891 after; fonts loaded/loaded, 4 faces loaded after
+[null2-b] ok    card.html 1280px dark: 1891 elements before, 1891 after; fonts loaded/loaded, 4 faces loaded after
+[null2-b] ok    card.html 390px light: 1891 elements before, 1891 after; fonts loaded/loaded, 4 faces loaded after
+[null2-b] ok    card.html 390px dark: 1891 elements before, 1891 after; fonts loaded/loaded, 4 faces loaded after
+[null2-b] ok    card.html 1280px light: 21 controls (and 26 in the part set apart), each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[null2-b] ok    card.html 1280px dark: 21 controls (and 26 in the part set apart), each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[null2-b] ok: 4 readings a side (before HEAD, after HEAD (--null)), 7564 elements before (each with its ::before and ::after, a list item's ::marker, a field's ::placeholder), 10899840 computed values compared; 168 forced states of a control read a side; 0 unnamed differences
+[null2-c] ok    detail.html 1280px light: 1609 elements before, 1609 after; fonts loaded/loaded, 4 faces loaded after
+[null2-c] ok    detail.html 1280px dark: 1609 elements before, 1609 after; fonts loaded/loaded, 4 faces loaded after
+[null2-c] ok    detail.html 390px light: 1609 elements before, 1609 after; fonts loaded/loaded, 4 faces loaded after
+[null2-c] ok    detail.html 390px dark: 1609 elements before, 1609 after; fonts loaded/loaded, 4 faces loaded after
+[null2-c] ok    detail.html 1280px light: 8 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[null2-c] ok    detail.html 1280px dark: 8 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[null2-c] ok: 4 readings a side (before HEAD, after HEAD (--null)), 6436 elements before (each with its ::before and ::after, a list item's ::marker, a field's ::placeholder), 9267840 computed values compared; 64 forced states of a control read a side; 0 unnamed differences
+[proof-a] ok    index.html 1280px light: 1813 elements before, 1813 after; fonts loaded/loaded, 4 faces loaded after
+[proof-a] ok    index.html 1280px dark: 1813 elements before, 1813 after; fonts loaded/loaded, 4 faces loaded after
+[proof-a] ok    index.html 390px light: 1813 elements before, 1813 after; fonts loaded/loaded, 4 faces loaded after
+[proof-a] ok    index.html 390px dark: 1813 elements before, 1813 after; fonts loaded/loaded, 4 faces loaded after
+[proof-a] ok    about.html 1280px light: 316 elements before, 316 after; fonts loaded/loaded, 2 faces loaded after
+[proof-a] ok    about.html 1280px dark: 316 elements before, 316 after; fonts loaded/loaded, 2 faces loaded after
+[proof-a] ok    about.html 390px light: 316 elements before, 316 after; fonts loaded/loaded, 2 faces loaded after
+[proof-a] ok    about.html 390px dark: 316 elements before, 316 after; fonts loaded/loaded, 2 faces loaded after
+[proof-a] ok    auth.html 1280px light: 80 elements before, 80 after; fonts loaded/loaded, 2 faces loaded after
+[proof-a] ok    auth.html 1280px dark: 80 elements before, 80 after; fonts loaded/loaded, 2 faces loaded after
+[proof-a] ok    auth.html 390px light: 80 elements before, 80 after; fonts loaded/loaded, 2 faces loaded after
+[proof-a] ok    auth.html 390px dark: 80 elements before, 80 after; fonts loaded/loaded, 2 faces loaded after
+[proof-a] ok    library.html 1280px light: 84 elements before, 84 after; fonts loaded/loaded, 2 faces loaded after
+[proof-a] ok    library.html 1280px dark: 84 elements before, 84 after; fonts loaded/loaded, 2 faces loaded after
+[proof-a] ok    library.html 390px light: 84 elements before, 84 after; fonts loaded/loaded, 2 faces loaded after
+[proof-a] ok    library.html 390px dark: 84 elements before, 84 after; fonts loaded/loaded, 2 faces loaded after
+[proof-a] ok    notfound.html 1280px light: 36 elements before, 36 after; fonts loaded/loaded, 1 faces loaded after
+[proof-a] ok    notfound.html 1280px dark: 36 elements before, 36 after; fonts loaded/loaded, 1 faces loaded after
+[proof-a] ok    notfound.html 390px light: 36 elements before, 36 after; fonts loaded/loaded, 1 faces loaded after
+[proof-a] ok    notfound.html 390px dark: 36 elements before, 36 after; fonts loaded/loaded, 1 faces loaded after
+[proof-a] ok    index.html 1280px light: 32 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[proof-a] ok    index.html 1280px dark: 32 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[proof-a] ok    about.html 1280px light: 4 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[proof-a] ok    about.html 1280px dark: 4 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[proof-a] ok    auth.html 1280px light: 9 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[proof-a] ok    auth.html 1280px dark: 9 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[proof-a] ok    library.html 1280px light: 9 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[proof-a] ok    library.html 1280px dark: 9 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[proof-a] ok    notfound.html 1280px light: 1 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[proof-a] ok    notfound.html 1280px dark: 1 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[proof-a] ok: 20 readings a side (before HEAD, after the working tree), 9316 elements before (each with its ::before and ::after, a list item's ::marker, a field's ::placeholder), 13424640 computed values compared; 440 forced states of a control read a side; 0 unnamed differences
+[proof-b] ok    card.html 1280px light: 1891 elements before, 1891 after; fonts loaded/loaded, 4 faces loaded after
+[proof-b] ok    card.html 1280px dark: 1891 elements before, 1891 after; fonts loaded/loaded, 4 faces loaded after
+[proof-b] ok    card.html 390px light: 1891 elements before, 1891 after; fonts loaded/loaded, 4 faces loaded after
+[proof-b] ok    card.html 390px dark: 1891 elements before, 1891 after; fonts loaded/loaded, 4 faces loaded after
+[proof-b] ok    card.html 1280px light: 21 controls (and 26 in the part set apart), each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[proof-b] ok    card.html 1280px dark: 21 controls (and 26 in the part set apart), each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[proof-b] ok: 4 readings a side (before HEAD, after the working tree), 7564 elements before (each with its ::before and ::after, a list item's ::marker, a field's ::placeholder), 10899840 computed values compared; 168 forced states of a control read a side; 0 unnamed differences
+[proof-c] ok    detail.html 1280px light: 1609 elements before, 1609 after; fonts loaded/loaded, 4 faces loaded after
+[proof-c] ok    detail.html 1280px dark: 1609 elements before, 1609 after; fonts loaded/loaded, 4 faces loaded after
+[proof-c] ok    detail.html 390px light: 1609 elements before, 1609 after; fonts loaded/loaded, 4 faces loaded after
+[proof-c] ok    detail.html 390px dark: 1609 elements before, 1609 after; fonts loaded/loaded, 4 faces loaded after
+[proof-c] ok    detail.html 1280px light: 8 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[proof-c] ok    detail.html 1280px dark: 8 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+[proof-c] ok: 4 readings a side (before HEAD, after the working tree), 6436 elements before (each with its ::before and ::after, a list item's ::marker, a field's ::placeholder), 9267840 computed values compared; 64 forced states of a control read a side; 0 unnamed differences
+[plant] FAIL  card.html 1280px dark: 1891 elements before, 1891 after; fonts loaded/loaded, 4 faces loaded after
+[plant] FAIL: 1 readings a side (before HEAD, after the working tree), 1891 elements before (each with its ::before and ::after, a list item's ::marker, a field's ::placeholder), 2724960 computed values compared; 24 unnamed differences

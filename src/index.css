@@ -59,11 +59,53 @@ layer(base);
   --color-syntax-green: hsl(var(--syntax-green));
   --color-syntax-pink: hsl(var(--syntax-pink));
 
-  --spacing-loose: var(--space-loose);
-  --spacing-region: var(--space-region);
-  --spacing-tight: var(--space-tight);
-  --spacing-label: var(--space-label);
-  --spacing-label-block: var(--space-label-block);
+  /* Card vertical rhythm (2026-08-19) — the ONLY spacings allowed between
+     a card's major regions, each a number of the base unit (kit frontend
+     F119; named --space-* until 2026-12-10). Worn as the utilities
+     gap-region / mt-region / mt-tight / mb-label / pb-label-block.
+       loose:  the card header (title block) → its content
+       region: between content regions (legend→list, …)
+       tight:  pairs that read as one unit (positions→strip, strip→legend)
+     Label seams (2026-08-21): the rhythm scale's bottom step — a caption
+     sits 4px above the single line it labels, 8px above a whole frame. */
+  --spacing-loose: calc(var(--spacing) * 6);
+  --spacing-region: calc(var(--spacing) * 4);
+  --spacing-tight: calc(var(--spacing) * 3);
+  --spacing-label: calc(var(--spacing) * 1);
+  --spacing-label-block: calc(var(--spacing) * 2);
+
+  /* Named text styles (kit frontend F4, F119, F130; named 2026-12-08 as
+     --tx-label / --tx-value / --tx-title, renamed 2026-12-10). Each is
+     `--text-<role>` with its attributes and `--text-<role>--font`, the
+     whole style in one value, at the values the rules in DESIGN_SYSTEM.md
+     §1.2 already set through Tailwind classes, so naming them moves no
+     pixel. NO PART WEARS ONE YET: type is still set by classes in each
+     part (text-xs, text-sm, text-[18px] font-semibold leading-tight).
+     Wearing them (`font: var(--text-label--font)` or the class
+     `text-label`), and a gate that refuses any other size, is RM40 and is
+     Sean's call: the shorthand resets weight and variant, so each swap is
+     checked by a render before and after.
+       label:     the card's labels and all chrome (= text-xs); labels add
+                  tracking-wider beside it
+       body:      the card's values and body (= text-sm); numbers add
+                  tabular-nums after it
+       heading-3: the card's title, the field's TEXT_PX (the kit's
+                  heading 3 is lg semibold; this one is 18px on 1.25) */
+  --text-label: var(--text-xs);
+  --text-label--line-height: var(--text-xs--line-height);
+  --text-label--font-weight: 400;
+  --text-label--font-family: var(--font-mono);
+  --text-label--font: var(--text-label--font-weight) var(--text-label)/var(--text-label--line-height) var(--text-label--font-family);
+  --text-body: var(--text-sm);
+  --text-body--line-height: var(--text-sm--line-height);
+  --text-body--font-weight: 400;
+  --text-body--font-family: var(--font-mono);
+  --text-body--font: var(--text-body--font-weight) var(--text-body)/var(--text-body--line-height) var(--text-body--font-family);
+  --text-heading-3: 18px;
+  --text-heading-3--line-height: 1.25;
+  --text-heading-3--font-weight: 600;
+  --text-heading-3--font-family: var(--font-mono);
+  --text-heading-3--font: var(--text-heading-3--font-weight) var(--text-heading-3)/var(--text-heading-3--line-height) var(--text-heading-3--font-family);
 
   --radius-lg: var(--radius);
   --radius-md: calc(var(--radius) - 1px);
@@ -349,38 +391,6 @@ layer(base);
     --font-mono: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     
     --spacing: 0.25rem;
-
-    /* Named text styles (kit frontend F4; named 2026-12-08). Each is
-       `weight size/line face`, at the values the rules in DESIGN_SYSTEM.md
-       §1.2 already set through Tailwind classes, so naming them moves no
-       pixel. NO PART WEARS ONE YET: type is still set by classes in each
-       part (text-xs, text-sm, text-[18px] font-semibold leading-tight).
-       Wearing them (`font: var(--tx-label)`), and a gate that refuses any
-       other size, is the step after this one and is Sean's call: the
-       shorthand resets weight and variant, so each swap is checked by a
-       render before and after.
-         label: the card's labels and all chrome (= text-xs); labels add
-                tracking-wider beside it
-         value: the card's values and body (= text-sm); numbers add
-                tabular-nums after it
-         title: the card's title, the field's TEXT_PX */
-    --tx-label: 400 0.75rem/calc(1 / 0.75) var(--font-mono);
-    --tx-value: 400 0.875rem/calc(1.25 / 0.875) var(--font-mono);
-    --tx-title: 600 18px/1.25 var(--font-mono);
-
-    /* Card vertical rhythm tokens (2026-08-19) — the ONLY spacings allowed
-       between a card's major regions. Use via the semantic utilities
-       gap-region / mt-region / mt-tight etc. (tailwind.config spacing).
-       loose:  the card header (title block) → its content
-       region: between content regions (legend→list, …)
-       tight:  pairs that read as one unit (positions→strip, strip→legend) */
-    --space-loose: 1.5rem;
-    --space-region: 1rem;
-    --space-tight: 0.75rem;
-    /* label seams (2026-08-21): the rhythm scale's bottom step — a caption
-       sits 4px above the single line it labels, 8px above a whole frame */
-    --space-label: 0.25rem;
-    --space-label-block: 0.5rem;
   }
 
   /* Light mode - inverted terminal */
