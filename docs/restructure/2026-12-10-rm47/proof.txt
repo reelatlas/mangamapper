@@ -1,0 +1,10 @@
+ok    index.html 1280px dark: 1814 elements before, 1814 after; fonts loaded/loaded, 4 faces loaded after
+ok    index.html 390px dark: 1814 elements before, 1814 after; fonts loaded/loaded, 4 faces loaded after
+ok    card.html 1280px dark: 1919 elements before, 1919 after; fonts loaded/loaded, 4 faces loaded after
+ok    card.html 390px dark: 1919 elements before, 1919 after; fonts loaded/loaded, 4 faces loaded after
+
+ok    index.html 1280px dark: 32 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+ok    card.html 1280px dark: 47 controls, each forced into hover, focus, focus-visible, active; its parent and everything inside the parent read on both sides
+
+ok: 4 readings a side (before HEAD, after the working tree), 7466 elements before (each with its ::before and ::after, a list item's ::marker, a field's ::placeholder), 10755840 computed values compared; 316 forced states of a control read a side; 0 unnamed differences
+exit 0

@@ -1,9 +1,9 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useImperativeHandle, useLayoutEffect, useMemo, useRef, useState, type Ref } from 'react';
 import { animate } from 'motion/react';
 import { AnimeSeries } from '@/types/anime';
 import { AnimeCard } from './AnimeCard';
 import { StatusChip } from './StatusChip';
-import { HOLD_DELAY, holdInterval } from '@/lib/hold';
+import { matchRange, type CatalogBrowser, type CatalogView } from '@/hooks/useCatalogBrowser';
 
 // ─── lab-tuned constants — rulings, not suggestions ─────────────────────────
 // flat_basis_v1 (Rolodex Lab aac0a3db) · takeover_v1 (Expand Lab 1a9ff4ed) ·
@@ -53,35 +53,21 @@ interface Anim {
 const easeOut = (t: number) => 1 - Math.pow(1 - t, 3);
 
 interface CatalogFieldProps {
-  series: AnimeSeries[];
-  query: string;
+  // the catalog browser (src/hooks/useCatalogBrowser.ts): the list, the query,
+  // the open series and the place; the field draws them and owns the motion
+  browser: CatalogBrowser;
   loading?: boolean;
-  // lets the page scope its own hotkeys (⌘K, ←/→ caret recall) to the
-  // field state — true while a takeover card is open
-  onOpenChange?: (open: boolean) => void;
+  // the field's moves, handed to the browser, which runs the keys
+  ref?: Ref<CatalogView>;
 }
 
-export const CatalogField = ({ series, query, loading, onOpenChange }: CatalogFieldProps) => {
-  const q = query.trim().toLowerCase();
+export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
+  const { q, list: vis, openId, setOpenId, focusedIdRef } = browser;
   const reducedMotion = useMemo(
     () => window.matchMedia('(prefers-reduced-motion: reduce)').matches,
     [],
   );
 
-  const sorted = useMemo(
-    () =>
-      [...series].sort((a, b) =>
-        a.title.localeCompare(b.title, 'en', { numeric: true, sensitivity: 'base' }),
-      ),
-    [series],
-  );
-  const vis = useMemo(
-    // grep sweeps every name a series answers to — "higurashi" (romaji),
-    // "when they cry" (english), "ひぐらしのなく頃に" (native) all land; the
-    // decode-highlight still marks only the display title's own matches
-    () => (q ? sorted.filter((s) => s.title.toLowerCase().includes(q) || s.searchText?.includes(q)) : sorted),
-    [sorted, q],
-  );
   const letters = useMemo(() => {
     const first: Record<string, number> = {};
     const order: string[] = [];
@@ -113,8 +99,12 @@ export const CatalogField = ({ series, query, loading, onOpenChange }: CatalogFi
     h: number;
   } | null>(null);
 
-  // takeover state — `open` renders the overlay; busyRef guards choreography
-  const [open, setOpen] = useState<{ idx: number; y: number } | null>(null);
+  // takeover state — `open` renders the overlay; busyRef guards choreography.
+  // Which series is open is the browser's, by id; where its row sat when it
+  // opened (the overlay's anchor) is the field's
+  const [anchorY, setAnchorY] = useState(0);
+  const openIdx = openId ? vis.findIndex((s) => s.id === openId) : -1;
+  const open = useMemo(() => (openIdx >= 0 ? { idx: openIdx, y: anchorY } : null), [openIdx, anchorY]);
   const [closing, setClosing] = useState(false);
   const openRef = useRef(open);
   openRef.current = open;
@@ -244,6 +234,7 @@ export const CatalogField = ({ series, query, loading, onOpenChange }: CatalogFi
     }
     const centerY = focusAbs(top);
     const ci = Math.max(0, Math.min(n - 1, Math.round((centerY - ROW_H / 2) / ROW_H)));
+    focusedIdRef.current = vis[ci].id;
     const L = letterOf(vis[ci].title);
     if (L !== eng.letter) {
       eng.letter = L;
@@ -327,10 +318,8 @@ export const CatalogField = ({ series, query, loading, onOpenChange }: CatalogFi
     // queue. Reset ALL of it or busyRef wedges and openRow goes dead.
     clearTimeout(settleTimer.current);
     busyRef.current = false;
-    if (openRef.current) {
-      setOpen(null);
-      setClosing(false);
-    }
+    setOpenId(null);
+    setClosing(false);
     const measure = () => {
       // the traveling law's geometry: no top pad (the list anchors to the
       // frame's top edge), and a bottom runway sized so the LAST row rests at
@@ -481,7 +470,10 @@ export const CatalogField = ({ series, query, loading, onOpenChange }: CatalogFi
         // The overlay anchors on the row's actual screen line (near the list
         // ends the focus line means the row rests off-center).
         settleTimer.current = window.setTimeout(
-          () => setOpen({ idx, y: rowY(idx) + ROW_H / 2 - sc.scrollTop }),
+          () => {
+            setAnchorY(rowY(idx) + ROW_H / 2 - sc.scrollTop);
+            setOpenId(vis[idx].id);
+          },
           dur === 0 || reducedMotion ? 0 : SETTLE_MS,
         );
       },
@@ -513,7 +505,7 @@ export const CatalogField = ({ series, query, loading, onOpenChange }: CatalogFi
   }, [open]);
   const finishClose = () => {
     // the field uncovers already positioned on the opened title (focus ruling)
-    setOpen(null);
+    setOpenId(null);
     setClosing(false);
     busyRef.current = false;
     eng.prevLo = 0;
@@ -521,91 +513,33 @@ export const CatalogField = ({ series, query, loading, onOpenChange }: CatalogFi
     wake();
   };
 
-  useEffect(() => {
-    if (!open) return;
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') requestClose();
-    };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [open, closing]);
-
-  useEffect(() => {
-    onOpenChange?.(open !== null);
-  }, [open, onOpenChange]);
-
-  // ── keyboard walking (2026-08-21): ↑/↓ step the catalog through the focus
-  // line with the stepper's hold pacing (one app-wide acceleration
-  // vocabulary — imported, never forked); Enter opens the focused row. The
-  // search input is the page's one editable and ↑/↓ have no vertical meaning
-  // in it, so walking works while typing; other editables win. Hold pacing
-  // is ours (e.repeat ignored) so keyboard and pointer holds feel identical.
+  // ── the field's moves (2026-08-21), run by the browser's keymap: ↑/↓ step
+  // the catalog through the focus line (the browser paces a held key); Enter
+  // opens the focused row; Esc closes the open one. The keys themselves are
+  // the browser's (src/hooks/useCatalogBrowser.ts, docs/interfaces.md §4).
   const focusedIndex = () => {
     const sc = scrollerRef.current;
     if (!sc || !vis.length) return -1;
     const centerY = focusAbs(sc.scrollTop);
     return Math.max(0, Math.min(vis.length - 1, Math.round((centerY - ROW_H / 2) / ROW_H)));
   };
-  useEffect(() => {
-    let timer = 0;
-    let held: string | null = null;
-    const end = () => {
-      if (timer) window.clearTimeout(timer);
-      timer = 0;
-      held = null;
-    };
-    const stepRow = (dir: number) => {
+  useImperativeHandle(ref, () => ({
+    moveFocus: (dir) => {
       const sc = scrollerRef.current;
       if (!sc || openRef.current || busyRef.current) return;
       const ci = focusedIndex();
       if (ci < 0) return;
       sc.scrollTop = scrollForRow(Math.max(0, Math.min(vis.length - 1, ci + dir)));
       wake();
-    };
-    const onKey = (e: KeyboardEvent) => {
-      if (openRef.current || e.metaKey || e.ctrlKey || e.altKey) return;
-      const t = e.target instanceof HTMLElement ? e.target : null;
-      if (t?.closest('textarea, select, [contenteditable]')) return;
-      if (e.key === 'Enter') {
-        // rows/buttons own their native Enter; anywhere else (incl. the
-        // search input) Enter opens the focused row
-        if (t?.closest('button, a, [role="button"]')) return;
-        const ci = focusedIndex();
-        if (ci < 0) return;
-        e.preventDefault();
-        openRow(ci);
-        return;
-      }
-      if (e.key !== 'ArrowUp' && e.key !== 'ArrowDown') return;
-      e.preventDefault();
-      if (e.repeat) return;
-      end();
-      held = e.key;
-      const dir = e.key === 'ArrowUp' ? -1 : 1;
-      stepRow(dir);
-      let ticks = 0;
-      const tick = () => {
-        ticks++;
-        stepRow(dir);
-        timer = window.setTimeout(tick, holdInterval(ticks));
-      };
-      timer = window.setTimeout(tick, HOLD_DELAY);
-    };
-    const onUp = (e: KeyboardEvent) => {
-      if (e.key === held) end();
-    };
-    window.addEventListener('keydown', onKey);
-    window.addEventListener('keyup', onUp);
-    window.addEventListener('blur', end);
-    return () => {
-      end();
-      window.removeEventListener('keydown', onKey);
-      window.removeEventListener('keyup', onUp);
-      window.removeEventListener('blur-sm', end);
-    };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [vis]);
+    },
+    openFocused: () => {
+      const ci = focusedIndex();
+      if (ci < 0) return false;
+      openRow(ci);
+      return true;
+    },
+    close: requestClose,
+  }));
 
   // Titles render as ONE opaque HTML string (dangerouslySetInnerHTML), never
   // as React children: the decode churn rewrites these nodes directly, and
@@ -613,16 +547,10 @@ export const CatalogField = ({ series, query, loading, onOpenChange }: CatalogFi
   // removeChild errors (the search-clear black screen, 2026-08-19).
   const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
   const highlightHTML = (title: string) => {
-    if (!q) return esc(title);
-    const idx = title.toLowerCase().indexOf(q);
-    if (idx < 0) return esc(title);
-    return (
-      esc(title.slice(0, idx)) +
-      '<span class="text-primary">' +
-      esc(title.slice(idx, idx + q.length)) +
-      '</span>' +
-      esc(title.slice(idx + q.length))
-    );
+    const m = matchRange(title, q);
+    if (!m) return esc(title);
+    const [a, b] = m;
+    return esc(title.slice(0, a)) + '<span class="text-primary">' + esc(title.slice(a, b)) + '</span>' + esc(title.slice(b));
   };
   // status renders through StatusChip, unstyled (one-register ruling
   // 2026-08-21: 12px untracked everywhere — this row meta IS the reference;

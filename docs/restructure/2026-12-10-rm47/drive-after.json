@@ -1,0 +1,226 @@
+[
+ {
+  "step": "loaded",
+  "rows": 341,
+  "focused": "07-Ghost",
+  "marks": [
+   "> ",
+   "> ",
+   "> "
+  ],
+  "dialog": null,
+  "active": "body",
+  "search": "",
+  "caret": 0
+ },
+ {
+  "step": "⌘K",
+  "rows": 341,
+  "focused": "07-Ghost",
+  "marks": [
+   "> ",
+   "> ",
+   "> "
+  ],
+  "dialog": null,
+  "active": "search",
+  "search": "",
+  "caret": 0
+ },
+ {
+  "step": "typed to",
+  "rows": 83,
+  "focused": "A Certain Magical Index",
+  "marks": [
+   "> ",
+   "> ",
+   "> "
+  ],
+  "dialog": null,
+  "active": "search",
+  "search": "to",
+  "caret": 2
+ },
+ {
+  "step": "↓↓",
+  "rows": 83,
+  "focused": "A Sign of Affection",
+  "marks": [
+   "> ",
+   "> ",
+   "> "
+  ],
+  "dialog": null,
+  "active": "search",
+  "search": "to",
+  "caret": 2
+ },
+ {
+  "step": "Enter",
+  "rows": 83,
+  "focused": "A Sign of Affection",
+  "marks": [
+   "> ",
+   "> ",
+   "> "
+  ],
+  "dialog": "A Sign of Affection — series map",
+  "active": "dialog",
+  "search": "to",
+  "caret": 2
+ },
+ {
+  "step": "Esc (closes)",
+  "rows": 83,
+  "focused": "A Sign of Affection",
+  "marks": [
+   "> ",
+   "> ",
+   "> "
+  ],
+  "dialog": null,
+  "active": "search",
+  "search": "to",
+  "caret": 2
+ },
+ {
+  "step": "Esc (clears, stays)",
+  "rows": 341,
+  "focused": "07-Ghost",
+  "marks": [
+   "> ",
+   "> ",
+   "> "
+  ],
+  "dialog": null,
+  "active": "search",
+  "search": "",
+  "caret": 0
+ },
+ {
+  "step": "Esc (blurs)",
+  "rows": 341,
+  "focused": "07-Ghost",
+  "marks": [
+   "> ",
+   "> ",
+   "> "
+  ],
+  "dialog": null,
+  "active": "body",
+  "search": "",
+  "caret": 0
+ },
+ {
+  "step": "Esc (blurred, empty: nothing)",
+  "rows": 341,
+  "focused": "07-Ghost",
+  "marks": [
+   "> ",
+   "> ",
+   "> "
+  ],
+  "dialog": null,
+  "active": "body",
+  "search": "",
+  "caret": 0
+ },
+ {
+  "step": "ctrl K, typed ra",
+  "rows": 94,
+  "focused": "A Certain Magical Index",
+  "marks": [
+   "> ",
+   "> ",
+   "Ra"
+  ],
+  "dialog": null,
+  "active": "search",
+  "search": "ra",
+  "caret": 2
+ },
+ {
+  "step": "← recalls the caret",
+  "rows": 94,
+  "focused": "A Certain Magical Index",
+  "marks": [
+   "> ",
+   "> ",
+   "Ra"
+  ],
+  "dialog": null,
+  "active": "search",
+  "search": "ra",
+  "caret": 1
+ },
+ {
+  "step": "Esc blurred with text: clears, activates",
+  "rows": 341,
+  "focused": "07-Ghost",
+  "marks": [
+   "> ",
+   "> ",
+   "> "
+  ],
+  "dialog": null,
+  "active": "search",
+  "search": "",
+  "caret": 0
+ },
+ {
+  "step": "↓ held 1.6 s",
+  "rows": 341,
+  "focused": "Akame ga Kill!",
+  "marks": [
+   "> ",
+   "> ",
+   "> "
+  ],
+  "dialog": null,
+  "active": "body",
+  "search": "",
+  "caret": 0
+ },
+ {
+  "step": "↑",
+  "rows": 341,
+  "focused": "AJIN: Demi-Human",
+  "marks": [
+   "> ",
+   "> ",
+   "> "
+  ],
+  "dialog": null,
+  "active": "body",
+  "search": "",
+  "caret": 0
+ },
+ {
+  "step": "click a row",
+  "rows": 341,
+  "focused": null,
+  "marks": [
+   "> ",
+   "> ",
+   "> "
+  ],
+  "dialog": "A Certain Scientific Railgun — series map",
+  "active": "dialog",
+  "search": "",
+  "caret": 0
+ },
+ {
+  "step": "click away closes",
+  "rows": 341,
+  "focused": "A Certain Scientific Railgun",
+  "marks": [
+   "> ",
+   "> ",
+   "> "
+  ],
+  "dialog": null,
+  "active": "body",
+  "search": "",
+  "caret": 0
+ }
+]

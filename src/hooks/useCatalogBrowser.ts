@@ -1,0 +1,209 @@
+import {
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState,
+  type KeyboardEvent as ReactKeyboardEvent,
+  type RefObject,
+} from 'react';
+import type { AnimeSeries } from '@/types/anime';
+import { HOLD_DELAY, holdInterval } from '@/lib/hold';
+
+// The catalog browser (docs/interfaces.md §3 and §4; RM47): the search, the place and the keys every interface
+// shares, lifted out of the homepage. An interface draws the list and owns how a move looks (the field's glide,
+// its takeover); it hands its moves to the browser through `view` (`useImperativeHandle`), and the browser decides
+// when each runs. The open series and the focused series are kept by id, never by index, so a filter or a switch of
+// interface can find them again.
+
+/** What an interface's view does when the browser asks. */
+export interface CatalogView {
+  /** Move the focus one series up (-1) or down (1). */
+  moveFocus: (dir: -1 | 1) => void;
+  /** Open the series in focus; false when there was none to open. */
+  openFocused: () => boolean;
+  /** Ask the open series to close; the view calls `setOpenId(null)` once it has. */
+  close: () => void;
+}
+
+/** The query follows the typing this long after the last key (the field's walk, 2026-08-19). */
+export const QUERY_DEBOUNCE_MS = 200;
+
+/** The default order: A to Z by the display title, numbers by value ("2" before "10"). */
+export const byTitle = (a: AnimeSeries, b: AnimeSeries) =>
+  a.title.localeCompare(b.title, 'en', { numeric: true, sensitivity: 'base' });
+
+/** The query as the filter reads it: trimmed, lower case. */
+export const normalizeQuery = (query: string) => query.trim().toLowerCase();
+
+/**
+ * The series a query keeps: a substring of the display title or of any other name the series answers to
+ * (`searchText`: romaji, English, native), so "higurashi", "when they cry" and "ひぐらしのなく頃に" all land.
+ */
+export const filterCatalog = (series: AnimeSeries[], q: string) =>
+  q ? series.filter((s) => s.title.toLowerCase().includes(q) || s.searchText?.includes(q)) : series;
+
+/** Where the query falls in the display title, [start, end), or null; only the title's own match is marked. */
+export const matchRange = (title: string, q: string): [number, number] | null => {
+  if (!q) return null;
+  const i = title.toLowerCase().indexOf(q);
+  return i < 0 ? null : [i, i + q.length];
+};
+
+const EDITABLE = 'input, textarea, select, [contenteditable]';
+const NO_SERIES: AnimeSeries[] = [];
+
+export interface CatalogBrowserOptions {
+  series: AnimeSeries[] | undefined;
+  /** The interface's view, filled by its `useImperativeHandle`. */
+  view: RefObject<CatalogView | null>;
+  /** The order the interface asks for; A to Z by default. Keep it stable (a module constant). */
+  sort?: (a: AnimeSeries, b: AnimeSeries) => number;
+}
+
+export function useCatalogBrowser({ series = NO_SERIES, view, sort = byTitle }: CatalogBrowserOptions) {
+  const [input, setInput] = useState('');
+  const [query, setQuery] = useState('');
+  const [openId, setOpenId] = useState<string | null>(null);
+  const searchRef = useRef<HTMLInputElement>(null);
+  // the place: written by the view as its focus moves (every frame of a scroll), read when an interface mounts; a
+  // ref, so a scroll never re-renders the page
+  const focusedIdRef = useRef<string | null>(null);
+  // the keymap's listener reads the open series through a ref, so it is installed once
+  const openRef = useRef(openId);
+  useLayoutEffect(() => {
+    openRef.current = openId;
+  }, [openId]);
+
+  useEffect(() => {
+    const t = setTimeout(() => setQuery(input), QUERY_DEBOUNCE_MS);
+    return () => clearTimeout(t);
+  }, [input]);
+
+  const q = normalizeQuery(query);
+  const sorted = useMemo(() => [...series].sort(sort), [series, sort]);
+  const list = useMemo(() => filterCatalog(sorted, q), [sorted, q]);
+
+  const clearSearch = useCallback(() => {
+    setInput('');
+    setQuery('');
+  }, []);
+  const activateSearch = useCallback(() => searchRef.current?.focus(), []);
+
+  // The search field's own rungs of the Esc ladder (§4): text → clear and stay; empty → blur (as a click out). While
+  // a series is open the press is the series' to close it, so it is left to bubble to the window. Consumed otherwise,
+  // so the window's rungs below never see it.
+  const onSearchKeyDown = (e: ReactKeyboardEvent<HTMLInputElement>) => {
+    if (e.key !== 'Escape' || openRef.current) return;
+    e.stopPropagation();
+    if (e.currentTarget.value) clearSearch();
+    else e.currentTarget.blur();
+  };
+
+  // The keymap (§4), one listener: ⌘K / ctrl K; Esc's window rungs; ←/→ recall the search caret; Enter opens the
+  // focused series; ↑/↓ walk the list with the app's hold pacing (one acceleration vocabulary, imported, never
+  // forked; e.repeat ignored, so a held key and a held pointer feel the same). The search field is the page's one
+  // editable and ↑/↓ have no vertical meaning in it, so walking works while typing; other editables win.
+  useEffect(() => {
+    let timer = 0;
+    let held: string | null = null;
+    const end = () => {
+      if (timer) window.clearTimeout(timer);
+      timer = 0;
+      held = null;
+    };
+    const onKey = (e: KeyboardEvent) => {
+      const t = e.target instanceof HTMLElement ? e.target : null;
+      const search = searchRef.current;
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault(); // browsers own ⌘K otherwise
+        search?.focus();
+        return;
+      }
+      if (e.key === 'Escape') {
+        // an open series owns Esc first, wherever focus is
+        if (openRef.current) {
+          view.current?.close();
+          return;
+        }
+        // the blurred rung (Sean, 2026-08-21): a query held while search is not active is cleared and search
+        // activated, focused and blank, so the next Esc blurs it; blurred and empty, Esc stays free; other
+        // editables keep their native Esc; a focused search ran its own rungs above
+        if (!search || document.activeElement === search) return;
+        if (t?.closest(EDITABLE)) return;
+        if (search.value) {
+          clearSearch();
+          search.focus();
+        }
+        return;
+      }
+      if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+        if (e.metaKey || e.ctrlKey || e.altKey || openRef.current) return;
+        if (!search || !search.value || document.activeElement === search) return;
+        if (t?.closest(EDITABLE)) return;
+        e.preventDefault();
+        search.focus(); // browsers restore the caret it had before the blur; step it one glyph
+        const pos = search.selectionStart ?? search.value.length;
+        const next = Math.max(0, Math.min(search.value.length, pos + (e.key === 'ArrowRight' ? 1 : -1)));
+        search.setSelectionRange(next, next);
+        return;
+      }
+      if (openRef.current || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (t?.closest('textarea, select, [contenteditable]')) return;
+      if (e.key === 'Enter') {
+        // rows and buttons own their native Enter; anywhere else (the search field too) Enter opens the focus
+        if (t?.closest('button, a, [role="button"]')) return;
+        if (view.current?.openFocused()) e.preventDefault();
+        return;
+      }
+      if (e.key !== 'ArrowUp' && e.key !== 'ArrowDown') return;
+      e.preventDefault();
+      if (e.repeat) return;
+      end();
+      held = e.key;
+      const dir = e.key === 'ArrowUp' ? -1 : 1;
+      view.current?.moveFocus(dir);
+      let ticks = 0;
+      const tick = () => {
+        ticks++;
+        view.current?.moveFocus(dir);
+        timer = window.setTimeout(tick, holdInterval(ticks));
+      };
+      timer = window.setTimeout(tick, HOLD_DELAY);
+    };
+    const onUp = (e: KeyboardEvent) => {
+      if (e.key === held) end();
+    };
+    window.addEventListener('keydown', onKey);
+    window.addEventListener('keyup', onUp);
+    window.addEventListener('blur', end);
+    return () => {
+      end();
+      window.removeEventListener('keydown', onKey);
+      window.removeEventListener('keyup', onUp);
+      window.removeEventListener('blur', end);
+    };
+  }, [view, clearSearch]);
+
+  return {
+    /** What the search field holds, as typed. */
+    input,
+    setInput,
+    /** The query the list is filtered by (the typing, settled), normalized. */
+    q,
+    /** The catalog in the interface's order, filtered by the query. */
+    list,
+    searchRef,
+    activateSearch,
+    clearSearch,
+    onSearchKeyDown,
+    /** The open series' id; set by the view when it has opened one and cleared when it has closed. */
+    openId,
+    setOpenId,
+    /** The focused series' id: the place an interface keeps and a new one starts from. */
+    focusedIdRef,
+  };
+}
+
+export type CatalogBrowser = ReturnType<typeof useCatalogBrowser>;

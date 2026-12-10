@@ -42,12 +42,14 @@ What a person picks as a "theme" is one entry of the registry: an interface and 
 
 - **The data**: `src/data/catalog` (the source and its assembly), `src/hooks/useCatalog.ts`, `usePositionLookup`,
   `src/lib/mapping.ts`. An interface never fetches and never computes a position.
-- **The catalog browser**, one hook (`useCatalogBrowser`, RM47), lifted out of `Index.tsx` and `CatalogField.tsx`.
+- **The catalog browser**, one hook (`useCatalogBrowser`, `src/hooks/useCatalogBrowser.ts`; built at RM47, 2026-12-10), lifted out of `Index.tsx` and `CatalogField.tsx`.
   Its state: the query, whether search is active, the focused series and the open series, each **by series id,
   never by index**, so a switch of interface keeps your place. Its derived list: the catalog filtered by the query
   (substring on every name the series answers to), each title's matched ranges, the sort the interface asks for.
   Its commands: set the query, activate and leave search, move the focus by n, focus a series, open, close, and
-  the Esc ladder (below).
+  the Esc ladder (below). An interface hands the browser its moves (`CatalogView`: move the focus one series, open
+  the focused one, close) and the browser runs the keys; built at RM47, all but focusing a series by id, which
+  comes with the first interface that needs it (RM49).
 - **The honest answer** (`P6`): a series shows one of three states, a chapter to read from, fully adapted, or no
   manga source; never a number made up to fill a cell.
 - **The strip**: hue is the episode type, texture and position are the zone (`run`, `hatch`, `out`); each segment

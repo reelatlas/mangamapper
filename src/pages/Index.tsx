@@ -1,10 +1,11 @@
-import { useEffect, useRef, useState } from 'react';
+import { useRef } from 'react';
 import { Search } from 'lucide-react';
 import { Header } from '@/components/Header';
 import { Kbd } from '@/components/Kbd';
 import { FetchError } from '@/components/FetchError';
 import { CatalogField, META_RESERVE } from '@/components/CatalogField';
 import { useCatalogList } from '@/hooks/useCatalog';
+import { useCatalogBrowser, type CatalogView } from '@/hooks/useCatalogBrowser';
 
 // ⌘K on mac, ctrl K elsewhere — display only; the handler accepts both
 const IS_MAC = /mac/i.test(navigator.platform || navigator.userAgent);
@@ -16,68 +17,15 @@ const LINE_FRACTION = 0.5;
 // The homepage IS the catalog field: every series as a title row, grep to
 // narrow, click to expand in place (docs/components/catalog-field.md).
 const Index = () => {
-  const [input, setInput] = useState('');
-  const [query, setQuery] = useState('');
-  const [cardOpen, setCardOpen] = useState(false);
-  const searchRef = useRef<HTMLInputElement>(null);
-  useEffect(() => {
-    const t = setTimeout(() => setQuery(input), 200);
-    return () => clearTimeout(t);
-  }, [input]);
-
-  // page hotkeys (2026-08-21): ⌘K activates search from anywhere; ←/→ with a
-  // query but focus elsewhere recall the search caret (walking the list with
-  // ↑/↓ keeps the search text one arrow away). All defer to an open card.
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
-        e.preventDefault(); // browsers own ⌘K otherwise
-        searchRef.current?.focus();
-        return;
-      }
-      // Esc from ANYWHERE with a standing query (Sean, 2026-08-21 — the
-      // ladder's blurred rung, one press = one rung): blurred + text →
-      // CLEAR AND ACTIVATE (the search re-enters the ladder focused and
-      // blank; the next Esc blurs it via the input's own ladder). Blurred
-      // + empty → Esc stays free (no-op). The layering law holds: an open
-      // card owns Esc first; a focused search runs its own ladder (text →
-      // clear + stay active; empty → blur); other editables keep their
-      // native Esc.
-      if (e.key === 'Escape') {
-        if (cardOpen) return; // the card's window handler owns this press
-        const el = searchRef.current;
-        if (!el || document.activeElement === el) return; // input's own ladder
-        const t = e.target instanceof HTMLElement ? e.target : null;
-        if (t?.closest('input, textarea, select, [contenteditable]')) return;
-        if (el.value) {
-          setInput('');
-          setQuery('');
-          el.focus(); // re-enter at focused+empty — one more Esc → inactive
-        }
-        return;
-      }
-      if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
-      if (e.metaKey || e.ctrlKey || e.altKey || cardOpen) return;
-      const el = searchRef.current;
-      if (!el || !el.value || document.activeElement === el) return;
-      const t = e.target instanceof HTMLElement ? e.target : null;
-      if (t?.closest('input, textarea, select, [contenteditable]')) return;
-      e.preventDefault();
-      el.focus(); // browsers restore the pre-blur caret; step it one glyph
-      const pos = el.selectionStart ?? el.value.length;
-      const next = Math.max(
-        0,
-        Math.min(el.value.length, pos + (e.key === 'ArrowRight' ? 1 : -1)),
-      );
-      el.setSelectionRange(next, next);
-    };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [cardOpen]);
-
-  // whole catalog, sorted A–Z by the field — grep narrows client-side while
+  // whole catalog, sorted A–Z by the browser — grep narrows client-side while
   // the catalog is mock-scale (see contract §3 for the AniList swap)
   const listQuery = useCatalogList({ status: 'all', limit: 500, sortBy: 'popularity' });
+  // the search, the place and the keys (⌘K, the Esc ladder, ←/→ caret recall,
+  // Enter, ↑/↓) are the catalog browser's (docs/interfaces.md §3 and §4); the
+  // field hands it its moves through `view`
+  const view = useRef<CatalogView>(null);
+  const browser = useCatalogBrowser({ series: listQuery.data, view });
+  const { input, setInput, searchRef, activateSearch, clearSearch, onSearchKeyDown } = browser;
 
   return (
     <div className="flex h-screen flex-col overflow-hidden bg-background font-mono">
@@ -119,7 +67,7 @@ const Index = () => {
               <button
                 type="button"
                 aria-label="activate search"
-                onClick={() => searchRef.current?.focus()}
+                onClick={activateSearch}
                 className="absolute left-[-2ch] top-[calc(50%-2px)] -translate-y-1/2 cursor-pointer text-muted-foreground/60 transition-colors hover:text-foreground group-focus-within/search:text-primary"
               >
                 <Search className="h-3.5 w-3.5" />
@@ -133,7 +81,7 @@ const Index = () => {
               {!input && (
                 <span
                   aria-hidden
-                  onClick={() => searchRef.current?.focus()}
+                  onClick={activateSearch}
                   className="flex shrink-0 cursor-pointer select-none items-center gap-1 group-focus-within/search:hidden"
                 >
                   {(IS_MAC ? ['⌘', 'K'] : ['ctrl', 'K']).map((key) => (
@@ -148,23 +96,7 @@ const Index = () => {
                   aria-label="search series"
                   value={input}
                   onChange={(e) => setInput(e.target.value)}
-                  onKeyDown={(e) => {
-                    if (e.key !== 'Escape') return;
-                    // While a card is open, Esc belongs to the CARD (close
-                    // it, keep the query) — decline it here and let it
-                    // bubble to the window close handler. The search's own
-                    // ladder only runs with no card: text → clear but stay
-                    // active; empty → blur (= clicking out). Consumed then
-                    // — layering rule.
-                    if (cardOpen) return;
-                    e.stopPropagation();
-                    if (input) {
-                      setInput('');
-                      setQuery('');
-                    } else {
-                      e.currentTarget.blur();
-                    }
-                  }}
+                  onKeyDown={onSearchKeyDown}
                   autoComplete="off"
                   spellCheck={false}
                   className="w-full border-0 bg-transparent p-0 pr-[2ch] font-mono text-sm text-foreground caret-[currentColor] focus:outline-hidden pointer-coarse:text-base pointer-coarse:leading-5"
@@ -172,10 +104,7 @@ const Index = () => {
                 {input && (
                   <button
                     aria-label="clear search"
-                    onClick={() => {
-                      setInput('');
-                      setQuery('');
-                    }}
+                    onClick={clearSearch}
                     className="absolute right-0 text-muted-foreground hover:text-primary"
                   >
                     x
@@ -200,12 +129,7 @@ const Index = () => {
             // empty catalog that reads as "no series".
             <FetchError code="catalog_unavailable" onRetry={() => void listQuery.refetch()} />
           ) : (
-            <CatalogField
-              series={listQuery.data ?? []}
-              query={query}
-              loading={listQuery.isLoading}
-              onOpenChange={setCardOpen}
-            />
+            <CatalogField ref={view} browser={browser} loading={listQuery.isLoading} />
           )}
         </div>
       </main>

@@ -127,7 +127,9 @@ reports. Progress/full variants were explored and rejected for v1.
   through terminal glyphs for **DECODE_MS = 240ms** (12ms/row cascade), and
   the highlight ignites as each title resolves. Event-scoped — never a
   continuous effect. Also runs on first data load.
-- Filtering is client-side substring-on-title while the catalog is mock-scale;
+- Filtering is client-side substring-on-title (and on every other name a
+  series answers to) in the catalog browser (`filterCatalog`,
+  [src/hooks/useCatalogBrowser.ts](../../src/hooks/useCatalogBrowser.ts));
   swap to `catalog.search` when AniList lands (the decode is agnostic to where
   the rows came from).
 
@@ -178,6 +180,19 @@ opacity/weight by position) remains — it's layout, not motion.
 
 ## 6. Architecture notes
 
+- **The catalog browser** (RM47, 2026-12-10; [docs/interfaces.md](../interfaces.md)
+  §3 and §4): the query and its 200 ms settle, the A–Z order, the filter and
+  its match range, the open series (by id), the focused series (by id, a ref
+  the engine writes as the focus moves) and every key (⌘K, the Esc ladder,
+  ←/→ caret recall, Enter, ↑/↓ with the hold pacing) live in
+  `useCatalogBrowser`, called by `Index.tsx`. The field draws the list and
+  hands the browser its moves through `useImperativeHandle` (`moveFocus`,
+  `openFocused`, `close`); which row is open is the browser's, where it sat
+  when it opened (the overlay's anchor) is the field's. Proven unmoved: the
+  kit's proof read 0 differences over the list and the open card at 1280 and
+  390 px, and a drive of 17 key and pointer steps left the same state on both
+  builds (`docs/restructure/2026-12-10-rm47.md`).
+
 - **Virtualization path**: geometry is index-based (`rowY = i·ROW_H`, top pad
   is zero under the law) and styling is one real-viewport windowed pass, so
   swapping the row farm to `@tanstack/react-virtual` (as EpisodeList does) is
@@ -224,8 +239,9 @@ opacity/weight by position) remains — it's layout, not motion.
   free. An open card still owns Esc first; other editables keep their
   native Esc. ←/→ with a query but focus
   elsewhere recall the search caret and step it one glyph (walking keeps the
-  text one arrow away). All page hotkeys defer to an open card
-  (`onOpenChange` prop).
+  text one arrow away). All page hotkeys defer to an open card (the
+  browser's `openId`). Since RM47 (2026-12-10) every key here is the catalog
+  browser's (see §6).
 - ~~Focus management for the overlay~~ **SHIPPED 2026-08-21, all three
   pieces (WAI-ARIA dialog pattern):** (1) the overlay takes DOM focus on
   open (`tabIndex -1`, programmatic, no ring) — Sean's repro: with the
