@@ -74,9 +74,9 @@ const AnimeDetail = () => {
         <main className="container py-16 text-center">
           <div className="border border-dashed p-8 max-w-md mx-auto">
             <p className="text-destructive text-sm mb-4">
-              <span className="text-syntax-cyan">error</span>
+              <span className="text-syntax-key">error</span>
               <span className="text-muted-foreground">: </span>
-              <span className="text-syntax-green">anime_not_found</span>
+              <span className="text-syntax-string">anime_not_found</span>
             </p>
             <Button asChild className="border-dashed text-xs">
               <Link to="/" className="flex items-center gap-1.5">
@@ -141,27 +141,27 @@ const AnimeDetail = () => {
               </div>
               <CardContent className="p-4 space-y-3 text-sm flex-1">
                 <div>
-                  <span className="text-syntax-cyan">title</span>
+                  <span className="text-syntax-key">title</span>
                   <span className="text-muted-foreground">: </span>
-                  <span className="text-syntax-green text-lg">{anime.title}</span>
+                  <span className="text-syntax-string text-lg">{anime.title}</span>
                 </div>
                 <div>
-                  <span className="text-syntax-cyan">title_jp</span>
+                  <span className="text-syntax-key">title_jp</span>
                   <span className="text-muted-foreground">: </span>
-                  <span className="text-syntax-green">{anime.japaneseTitle}</span>
+                  <span className="text-syntax-string">{anime.japaneseTitle}</span>
                 </div>
                 <div>
-                  <span className="text-syntax-cyan">genres</span>
+                  <span className="text-syntax-key">genres</span>
                   <span className="text-muted-foreground">: </span>
                   {anime.genres.map((genre, i) => (
                     <span key={genre}>
-                      <span className="text-syntax-amber">{genre.toLowerCase()}</span>
+                      <span className="text-syntax-number">{genre.toLowerCase()}</span>
                       {i < anime.genres.length - 1 && <span className="text-muted-foreground">, </span>}
                     </span>
                   ))}
                 </div>
                 <div className="pt-2 border-t border-dashed">
-                  <span className="text-syntax-cyan">synopsis</span>
+                  <span className="text-syntax-key">synopsis</span>
                   <span className="text-muted-foreground">: </span>
                   <p className="text-muted-foreground text-xs mt-1 leading-relaxed">
                     {anime.synopsis}
@@ -174,13 +174,13 @@ const AnimeDetail = () => {
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
               <Card className="border-dashed">
                 <CardContent className="p-3 text-center">
-                  <Play className="w-4 h-4 mx-auto mb-1 text-syntax-amber" />
-                  <div className="text-xl font-bold text-syntax-amber">{anime.currentEpisode}</div>
+                  <Play className="w-4 h-4 mx-auto mb-1 text-syntax-number" />
+                  <div className="text-xl font-bold text-syntax-number">{anime.currentEpisode}</div>
                   <div className="text-[10px] text-muted-foreground">episodes</div>
                 </CardContent>
               </Card>
               {/* type-encoded stats wear the syntax_v1 TYPE tokens (drift
-                  fix 2026-08-21 — accent/destructive/syntax-purple were the
+                  fix 2026-08-21 — accent/destructive/syntax-keyword were the
                   pre-syntax_v1 colors; episode-type encodings use ONLY
                   --type-*) */}
               <Card className="border-dashed">
@@ -246,9 +246,9 @@ const AnimeDetail = () => {
               className="group cursor-pointer flex items-center gap-1 text-xs text-muted-foreground"
               onClick={() => setShowAll(!showAll)}
             >
-              <span className="text-syntax-cyan">{'//'}</span>
+              <span className="text-syntax-key">{'//'}</span>
               {' '}show {'>'} {showAll ? anime.currentEpisode : anime.episodes.length} of {anime.currentEpisode}
-              <span className="opacity-0 group-hover:opacity-100 ml-2 text-syntax-cyan transition-opacity">
+              <span className="opacity-0 group-hover:opacity-100 ml-2 text-syntax-key transition-opacity">
                 {'>'} {showAll ? 'show_episodes(less)' : 'show_episodes(all)'}
               </span>
             </div>
@@ -307,7 +307,7 @@ const AnimeDetail = () => {
                           key={epNum}
                           className="flex items-center gap-3 p-2.5 bg-muted/30 border border-dashed font-mono text-sm rounded-lg text-muted-foreground"
                         >
-                          <span className="text-syntax-amber shrink-0">#{epNum}</span>
+                          <span className="text-syntax-number shrink-0">#{epNum}</span>
                           <span className="text-xs">// data_pending</span>
                         </div>
                       );

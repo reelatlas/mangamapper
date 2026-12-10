@@ -12,16 +12,16 @@ const NotFound = () => {
     <div className="flex min-h-screen items-center justify-center bg-background">
       <div className="border border-dashed border-border bg-card max-w-md w-full mx-4">
         <div className="terminal-header">
-          <span className="text-syntax-cyan">&gt; resolve_route()</span>
+          <span className="text-syntax-key">&gt; resolve_route()</span>
         </div>
         <div className="p-6 space-y-3 font-mono text-sm">
           <p>
-            <span className="text-syntax-cyan">status:</span>{" "}
-            <span className="text-syntax-amber">404</span>
+            <span className="text-syntax-key">status:</span>{" "}
+            <span className="text-syntax-number">404</span>
           </p>
           <p>
-            <span className="text-syntax-cyan">path:</span>{" "}
-            <span className="text-syntax-green">"{location.pathname}"</span>
+            <span className="text-syntax-key">path:</span>{" "}
+            <span className="text-syntax-string">"{location.pathname}"</span>
           </p>
           <p className="text-muted-foreground">// route_not_found</p>
           <Link

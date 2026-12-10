@@ -123,20 +123,20 @@ export const NewReaderForm = ({ userId, readerSites, onSuccess, onCancel, preSel
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div className="space-y-1.5">
               <Label htmlFor="siteName" className="text-xs">
-                <span className="text-syntax-cyan">reader_name</span>
+                <span className="text-syntax-key">reader_name</span>
               </Label>
               <Input id="siteName" placeholder="LINE マンガ" value={newSiteName} onChange={e => setNewSiteName(e.target.value)} className="font-mono text-sm border-dashed bg-muted/30" />
             </div>
             <div className="space-y-1.5">
               <Label htmlFor="siteUrl" className="text-xs">
-                <span className="text-syntax-cyan">reader_url</span>
+                <span className="text-syntax-key">reader_url</span>
               </Label>
               <Input id="siteUrl" type="text" placeholder="manga.line.me" value={newSiteUrl} onChange={e => handleReaderUrlChange(e.target.value)} className="font-mono text-sm border-dashed bg-muted/30" />
             </div>
           </div>
           <div className="space-y-1.5">
             <Label htmlFor="siteNotes" className="text-xs">
-              <span className="text-syntax-cyan">notes</span>
+              <span className="text-syntax-key">notes</span>
             </Label>
             <Input id="siteNotes" placeholder="top-tier fan subs" value={newSiteNotes} onChange={e => setNewSiteNotes(e.target.value)} className="font-mono text-sm border-dashed bg-muted/30" />
           </div>
@@ -147,16 +147,16 @@ export const NewReaderForm = ({ userId, readerSites, onSuccess, onCancel, preSel
               {seriesAssignments.map((assignment, index) => (
                 <div key={index} className="space-y-1.5">
                   <Label className="text-xs sm:hidden">
-                    <span className="text-syntax-cyan">series</span>
+                    <span className="text-syntax-key">series</span>
                     <span className="text-muted-foreground">{'{'}name,url{'}'}</span>
                   </Label>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <div className="min-w-0">
-                      {index === 0 && <Label className="text-xs hidden sm:block mb-1.5"><span className="text-syntax-cyan">series</span></Label>}
+                      {index === 0 && <Label className="text-xs hidden sm:block mb-1.5"><span className="text-syntax-key">series</span></Label>}
                       <SeriesCombobox value={assignment.animeId} onValueChange={val => updateSeriesAssignment(index, 'animeId', val)} excludeIds={seriesAssignments.filter((_, i) => i !== index).map(a => a.animeId).filter(Boolean)} />
                     </div>
                     <div className="min-w-0">
-                      {index === 0 && <Label className="text-xs hidden sm:block mb-1.5"><span className="text-syntax-cyan">series_url</span></Label>}
+                      {index === 0 && <Label className="text-xs hidden sm:block mb-1.5"><span className="text-syntax-key">series_url</span></Label>}
                       <div className="flex items-center gap-2">
                         <Input type="text" placeholder="manga.line.me/title/..." value={assignment.seriesUrl} onChange={e => updateSeriesAssignment(index, 'seriesUrl', e.target.value)} className="font-mono text-sm border-dashed bg-muted/30 flex-1 min-w-0" />
                         {(seriesAssignments.length > 1 || assignment.userModified) && (

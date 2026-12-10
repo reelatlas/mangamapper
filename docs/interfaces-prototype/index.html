@@ -135,7 +135,7 @@ select:focus-visible,input:focus-visible,button:focus-visible,[tabindex]:focus-v
 </div>
 <script>
 {
-// ── palettes: every one fills the same roles (the app's own words; the five syntax words are RM45's proposal) ──
+// ── palettes: every one fills the same roles (the app's own words; the five syntax words since RM45, 2026-12-10) ──
 const ROLES=['background','card','border','foreground','muted-foreground','primary','syntax-key','syntax-string','syntax-number','syntax-keyword','syntax-mark','type-canon','type-mixed','type-filler','type-anime','type-manga'];
 const hsl=(s)=>`hsl(${s.split(' ').join(',')})`;
 const lab=(g,c,l,i,d,t,a,c1,c2,c3,c4,c5)=>({background:g,card:c,border:l,foreground:i,'muted-foreground':d,primary:a,'syntax-key':c1,'syntax-string':t,'syntax-number':c2,'syntax-keyword':c4,'syntax-mark':c3,'type-canon':c1,'type-mixed':c2,'type-filler':c3,'type-anime':c4,'type-manga':c5});
@@ -250,7 +250,7 @@ const sys=()=>{const id=app.dataset.interface,R=REG[id],p=PAL[app.dataset.theme]
 <h2>the keyboard</h2><table>${KEYMAP.map(([k,m,c])=>`<tr><td>${k}</td><td>${m} <span style="opacity:.7">(${c})</span></td></tr>`).join('')}${Object.entries(R.keys).map(([k,m])=>`<tr><td>${esc(k)}</td><td class="own">${esc(id)}: ${esc(m)}</td></tr>`).join('')}</table>
 <h2>${esc(R.label)} owns</h2><table><tr><td>status</td><td>${R.status}</td></tr><tr><td>view</td><td class="own">${esc(R.owns)}</td></tr><tr><td>opens</td><td class="own">${esc(R.opens)}</td></tr><tr><td>density</td><td>${esc(R.density)}</td></tr><tr><td>palettes</td><td>${R.palettes.map((x)=>PAL[x].label).join(', ')}</td></tr></table>
 <h2>palette: ${esc(p.label)}</h2><p>From ${esc(p.src)}. Every palette fills the same ${ROLES.length} roles${p.depth?'; this one is worked out from the depth of the focus':''}.</p>
-<table>${ROLES.map((k)=>`<tr><td><span class="sw" style="background:var(--${k})"></span></td><td>${k}${k.startsWith('syntax-')?' <span style="opacity:.7">(proposed name)</span>':''}</td></tr>`).join('')}</table>
+<table>${ROLES.map((k)=>`<tr><td><span class="sw" style="background:var(--${k})"></span></td><td>${k}</td></tr>`).join('')}</table>
 <p style="margin-top:12px">Data: the 341 public series, read from the live catalog on 2026-12-10. Prototype: each interface's motion and look are first drafts (RM51).</p>`;};
 let cur=null;
 const use=()=>{const id=app.dataset.interface;applyPalette();cur=I[id];cur.mount();sys();cur.render();};

@@ -22,7 +22,7 @@ export const StatusChip = ({
     className={cn(
       'text-xs',
       status === 'airing' && 'text-accent',
-      status === 'hiatus' && 'text-syntax-amber',
+      status === 'hiatus' && 'text-syntax-number',
       (status === 'finished' || status === 'upcoming') && 'text-muted-foreground',
       className,
     )}

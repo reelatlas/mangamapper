@@ -299,17 +299,17 @@ export const LibraryGroupedView = ({ userId, readerSites, progress, fetchReaderS
                   <div className="space-y-2">
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                       <div className="space-y-1.5">
-                        <Label className="text-xs"><span className="text-syntax-cyan">reader_name</span></Label>
+                        <Label className="text-xs"><span className="text-syntax-key">reader_name</span></Label>
                         <Input placeholder="LINE マンガ" value={editSiteName} onChange={e => setEditSiteName(e.target.value)} className="font-mono text-sm border-dashed bg-muted/30" />
                       </div>
                       <div className="space-y-1.5">
-                        <Label className="text-xs"><span className="text-syntax-cyan">reader_url</span></Label>
+                        <Label className="text-xs"><span className="text-syntax-key">reader_url</span></Label>
                         <Input type="text" placeholder="manga.line.me" value={editSiteUrl} onChange={e => handleEditReaderUrlChange(e.target.value)} className="font-mono text-sm border-dashed bg-muted/30" />
                       </div>
                     </div>
                     <div className="space-y-1.5">
                       <Label className="text-xs">
-                        <span className="text-syntax-cyan">notes</span>
+                        <span className="text-syntax-key">notes</span>
                       </Label>
                       <Input placeholder="top-tier fan subs" value={editSiteNotes} onChange={e => setEditSiteNotes(e.target.value)} className="font-mono text-sm border-dashed bg-muted/30" />
                     </div>
@@ -319,16 +319,16 @@ export const LibraryGroupedView = ({ userId, readerSites, progress, fetchReaderS
                         {editSeriesAssignments.map((assignment, index) => (
                           <div key={index} className="space-y-1.5">
                             <Label className="text-xs sm:hidden">
-                              <span className="text-syntax-cyan">series</span>
+                              <span className="text-syntax-key">series</span>
                               <span className="text-muted-foreground">{'{'}name,url{'}'}</span>
                             </Label>
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                               <div className="min-w-0">
-                                {index === 0 && <Label className="text-xs hidden sm:block mb-1.5"><span className="text-syntax-cyan">series</span></Label>}
+                                {index === 0 && <Label className="text-xs hidden sm:block mb-1.5"><span className="text-syntax-key">series</span></Label>}
                                 <SeriesCombobox value={assignment.animeId} onValueChange={val => updateEditSeriesAssignment(index, 'animeId', val)} excludeIds={editSeriesAssignments.filter((_, i) => i !== index).map(a => a.animeId).filter(Boolean)} />
                               </div>
                               <div className="min-w-0">
-                                {index === 0 && <Label className="text-xs hidden sm:block mb-1.5"><span className="text-syntax-cyan">series_url</span></Label>}
+                                {index === 0 && <Label className="text-xs hidden sm:block mb-1.5"><span className="text-syntax-key">series_url</span></Label>}
                                 <div className="flex items-center gap-2">
                                   <Input type="text" placeholder="manga.line.me/title/..." value={assignment.seriesUrl} onChange={e => updateEditSeriesAssignment(index, 'seriesUrl', e.target.value)} className="font-mono text-sm border-dashed bg-muted/30 flex-1 min-w-0" />
                                   {(editSeriesAssignments.length > 1 || assignment.userModified) && (
@@ -386,7 +386,7 @@ export const LibraryGroupedView = ({ userId, readerSites, progress, fetchReaderS
                 <div className="space-y-1">
                   <div className="flex items-center justify-between gap-2">
                     <div className="overflow-hidden min-w-0 text-sm flex items-center gap-1.5">
-                      <span className="text-syntax-green break-all">{group.name}</span>
+                      <span className="text-syntax-string break-all">{group.name}</span>
                     </div>
                     <div className="flex items-center gap-2 shrink-0">
                       <span className="text-muted-foreground text-sm">({seriesEntries.length})</span>
@@ -395,7 +395,7 @@ export const LibraryGroupedView = ({ userId, readerSites, progress, fetchReaderS
                   </div>
                   {group.notes && (
                     <div className="text-xs overflow-hidden">
-                      <span className="text-syntax-cyan">notes</span>
+                      <span className="text-syntax-key">notes</span>
                       <span className="text-muted-foreground">: </span>
                       <span className="text-muted-foreground break-all">{group.notes}</span>
                     </div>
@@ -484,7 +484,7 @@ export const LibraryGroupedView = ({ userId, readerSites, progress, fetchReaderS
               <div className="flex items-center justify-between gap-2">
                 <div className="text-sm text-muted-foreground">
                   <span className="text-muted-foreground/60">// </span>
-                  <span className="text-syntax-green">unassigned_series</span>
+                  <span className="text-syntax-string">unassigned_series</span>
                 </div>
                 <div className="flex items-center gap-2 shrink-0">
                   <span className="text-muted-foreground text-sm">({unassignedProgress.length})</span>

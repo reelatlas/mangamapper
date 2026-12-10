@@ -64,7 +64,7 @@ export const InlineNewReaderForm = ({ userId, existingReaders, onCreated, onCanc
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
         <div className="space-y-1.5">
           <Label className="text-xs">
-            <span className="text-syntax-cyan">reader_name</span>
+            <span className="text-syntax-key">reader_name</span>
           </Label>
           <Input
             placeholder="LINE マンガ"
@@ -75,7 +75,7 @@ export const InlineNewReaderForm = ({ userId, existingReaders, onCreated, onCanc
         </div>
         <div className="space-y-1.5">
           <Label className="text-xs">
-            <span className="text-syntax-cyan">reader_url</span>
+            <span className="text-syntax-key">reader_url</span>
           </Label>
           <Input
             type="text"
@@ -88,7 +88,7 @@ export const InlineNewReaderForm = ({ userId, existingReaders, onCreated, onCanc
       </div>
       <div className="space-y-1.5">
         <Label className="text-xs">
-          <span className="text-syntax-cyan">notes</span>
+          <span className="text-syntax-key">notes</span>
           
         </Label>
         <Input

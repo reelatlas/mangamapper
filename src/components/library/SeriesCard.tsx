@@ -240,7 +240,7 @@ export const SeriesCard = ({ item, animeId, readerSites, onRemove, userId, onSav
       <Card className="border-dashed border-primary/50 overflow-hidden">
         <div className="terminal-header flex items-center gap-2">
           <span className="text-muted-foreground">edit_series</span>
-          <span className="text-syntax-green">{'>'} <span className="truncate">{anime.title}</span></span>
+          <span className="text-syntax-string">{'>'} <span className="truncate">{anime.title}</span></span>
         </div>
         <CardContent className="p-4">
           <div className="space-y-2">
@@ -250,7 +250,7 @@ export const SeriesCard = ({ item, animeId, readerSites, onRemove, userId, onSav
               <div className="space-y-2">
                 <div className="flex items-center gap-1.5 text-xs">
                   <Tv className="w-3.5 h-3.5 text-primary" />
-                  <span className="text-syntax-cyan">last_watched</span>
+                  <span className="text-syntax-key">last_watched</span>
                 </div>
                 <div>
                   <span className="text-muted-foreground text-xs block mb-1">episode</span>
@@ -274,7 +274,7 @@ export const SeriesCard = ({ item, animeId, readerSites, onRemove, userId, onSav
                 <div className="space-y-2">
                   <div className="flex items-center gap-1.5 text-xs">
                     <BookOpen className="w-3.5 h-3.5 text-primary" />
-                    <span className="text-syntax-cyan">last_read</span>
+                    <span className="text-syntax-key">last_read</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <div>
@@ -316,12 +316,12 @@ export const SeriesCard = ({ item, animeId, readerSites, onRemove, userId, onSav
                     return (
                       <div key={index} className="space-y-1.5">
                         <Label className="text-xs sm:hidden">
-                          <span className="text-syntax-cyan">reader</span>
+                          <span className="text-syntax-key">reader</span>
                           <span className="text-muted-foreground">{'{'}name,url{'}'}</span>
                         </Label>
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                           <div className="min-w-0">
-                            {index === 0 && <Label className="text-xs hidden sm:block mb-1.5"><span className="text-syntax-cyan">reader</span></Label>}
+                            {index === 0 && <Label className="text-xs hidden sm:block mb-1.5"><span className="text-syntax-key">reader</span></Label>}
                             <Select value={currentKey} onValueChange={val => handleReaderSelect(index, val)}>
                               <SelectTrigger className="font-mono text-sm border-dashed bg-muted/30 data-placeholder:text-muted-foreground">
                                 <SelectValue placeholder="select reader" />
@@ -348,7 +348,7 @@ export const SeriesCard = ({ item, animeId, readerSites, onRemove, userId, onSav
                             </Select>
                           </div>
                           <div className="min-w-0">
-                            {index === 0 && <Label className="text-xs hidden sm:block mb-1.5"><span className="text-syntax-cyan">series_url</span></Label>}
+                            {index === 0 && <Label className="text-xs hidden sm:block mb-1.5"><span className="text-syntax-key">series_url</span></Label>}
                             <div className="flex items-center gap-2">
                               <Input
                                 type="text"
@@ -440,7 +440,7 @@ export const SeriesCard = ({ item, animeId, readerSites, onRemove, userId, onSav
               <img src={anime.coverImage} alt={anime.title} className="w-16 object-contain opacity-90 shrink-0" onError={() => setImgError(true)} />
             )}
             <div className="flex-1 min-w-0 overflow-hidden">
-              <span className="text-sm text-syntax-green line-clamp-2">{anime.title}</span>
+              <span className="text-sm text-syntax-string line-clamp-2">{anime.title}</span>
               <div className="flex flex-col gap-1.5 mt-2 text-xs">
                 <div className="flex items-center gap-1.5 flex-wrap">
                   <Tv className={`w-3.5 h-3.5 shrink-0 ${item?.last_watched_episode != null ? "text-primary" : "text-muted-foreground"}`} />
@@ -483,7 +483,7 @@ export const SeriesCard = ({ item, animeId, readerSites, onRemove, userId, onSav
                     ) : (
                       <div className="flex items-center gap-1.5 text-muted-foreground min-h-5 flex-wrap">
                         <Glasses className="w-3.5 h-3.5 shrink-0 text-muted-foreground" />
-                        <span><span className="text-syntax-cyan">//</span> reader(null)</span>
+                        <span><span className="text-syntax-key">//</span> reader(null)</span>
                       </div>
                     )}
                   </>

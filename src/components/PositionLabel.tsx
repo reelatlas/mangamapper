@@ -22,7 +22,7 @@ export const PositionLabel = ({ icon: Icon, label, active, iconActive, className
   <div
     className={cn(
       'flex items-center gap-1.5 text-xs leading-3 tracking-wider',
-      active ? 'text-syntax-cyan' : 'text-muted-foreground',
+      active ? 'text-syntax-key' : 'text-muted-foreground',
       className,
     )}
   >

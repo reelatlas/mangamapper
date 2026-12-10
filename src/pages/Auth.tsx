@@ -80,7 +80,7 @@ const Auth = () => {
       <div className="w-full max-w-md flex flex-col">
         <Card className="w-full border-dashed">
           <div className="terminal-header flex items-center gap-2">
-            <span className="text-syntax-amber">■</span>
+            <span className="text-syntax-number">■</span>
             <span className="text-muted-foreground">auth_terminal</span>
           </div>
           <CardContent className="p-6">
@@ -93,8 +93,8 @@ const Auth = () => {
             <form onSubmit={handleSubmit} className="space-y-4">
               <div className="space-y-2">
                 <Label htmlFor="email" className="text-xs flex items-center gap-1.5">
-                  <Mail className="w-3.5 h-3.5 text-syntax-cyan" />
-                  <span className="text-syntax-cyan">email</span>
+                  <Mail className="w-3.5 h-3.5 text-syntax-key" />
+                  <span className="text-syntax-key">email</span>
                 </Label>
                 <Input
                   id="email"
@@ -108,8 +108,8 @@ const Auth = () => {
               </div>
               <div className="space-y-2">
                 <Label htmlFor="password" className="text-xs flex items-center gap-1.5">
-                  <Lock className="w-3.5 h-3.5 text-syntax-cyan" />
-                  <span className="text-syntax-cyan">password</span>
+                  <Lock className="w-3.5 h-3.5 text-syntax-key" />
+                  <span className="text-syntax-key">password</span>
                 </Label>
                 <div className="relative">
                   <Input
@@ -191,7 +191,7 @@ const Auth = () => {
             {"← re_wind".split('').map((letter, index, arr) => (
               <span
                 key={index}
-                className="inline-block text-muted-foreground transition-colors duration-150 group-hover:text-syntax-green"
+                className="inline-block text-muted-foreground transition-colors duration-150 group-hover:text-syntax-string"
                 style={{
                   transitionDelay: `${(arr.length - 1 - index) * 50}ms`,
                 }}

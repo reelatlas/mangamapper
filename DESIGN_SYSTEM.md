@@ -19,7 +19,7 @@ When a component or a new layout drifts from a rule here, either fix the compone
 
 ### 1.1 Color tokens
 
-All colors are HSL CSS custom properties in [src/index.css](src/index.css), consumed via Tailwind (`bg-background`, `text-syntax-cyan`, …). `:root` **is the dark theme** — dark is the default and only active theme. A `.light` class exists but nothing ever applies it (no theme toggle); treat light mode as unsupported until we decide otherwise.
+All colors are HSL CSS custom properties in [src/index.css](src/index.css), consumed via Tailwind (`bg-background`, `text-syntax-key`, …). `:root` **is the dark theme** — dark is the default and only active theme. A `.light` class exists but nothing ever applies it (no theme toggle); treat light mode as unsupported until we decide otherwise.
 
 #### Core palette (roles)
 
@@ -42,17 +42,17 @@ All colors are HSL CSS custom properties in [src/index.css](src/index.css), cons
 
 #### Syntax scale (the brand palette)
 
-The five-color "syntax highlighting" scale is what makes the app feel like code. Defined in [src/index.css](src/index.css) (`--syntax-*`, bridged in `@theme`). The names are hues; the role is what a part picks by:
+The five-color "syntax highlighting" scale is what makes the app feel like code. Defined in [src/index.css](src/index.css) (`--syntax-*`, bridged in `@theme`). Each is named for its role, which is what a part picks by:
 
 | Token | Semantic role (JSON metaphor) |
 |---|---|
-| `syntax-cyan` | **Keys / labels** — `title:`, `status:`, section headers (dominant) |
-| `syntax-green` | **String values** — titles, names, timestamps |
-| `syntax-amber` | **Numbers** — ranks, counts, episode numbers |
-| `syntax-purple` | **Brackets / special** — punctuation accents |
-| `syntax-pink` | **Rare accent** — use sparingly (TripleArrow) |
+| `syntax-key` | **Keys / labels** — `title:`, `status:`, section headers (dominant) |
+| `syntax-string` | **String values** — titles, names, timestamps |
+| `syntax-number` | **Numbers** — ranks, counts, episode numbers |
+| `syntax-keyword` | **Special words** — keys of their own (About's), the ticker, brackets |
+| `syntax-mark` | **Rare accent** — use sparingly (TripleArrow) |
 
-**Rule:** when writing any key/value UI text, color the key `syntax-cyan` or `muted-foreground`, string values `syntax-green`, numeric values `syntax-amber`. Never invent a new token name (`text-syntax-string` was a bug — fixed).
+**Rule:** when writing any key/value UI text, color the key `syntax-key` or `muted-foreground`, string values `syntax-string`, numeric values `syntax-number`. Never invent a new token name (named for hues until 2026-12-10, RM45).
 
 #### The episode-type palette (SYNTAX_V1, 2026-08-21)
 

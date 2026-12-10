@@ -107,8 +107,8 @@ One suite, run against every registry entry at status built or shipped, on the s
 
 - The kit says parts never know the theme (F27) and has no word for an interface a person picks: a question for
   the kit's session, asked 2026-12-10. This project calls it an interface.
-- The five hue-named colors (`syntax-cyan`, `syntax-green`, `syntax-amber`, `syntax-purple`, `syntax-pink`) are
-  renamed for their jobs before a second palette exists (RM45), since under phosphor "green" is amber.
+- The five hue-named colors are named for their jobs since 2026-12-10 (RM45, done): `syntax-key`, `syntax-string`,
+  `syntax-number`, `syntax-keyword`, `syntax-mark`, so a palette can give each any hue.
 - Abyss's palette changes with depth (seven colors across five strata): its tokens are worked out from one
   custom property the interface sets (`--depth`), not a palette per stratum.
 - **Abyss's fixed colors fail on its pale surface.** Its five type colors and its key color stay the same at

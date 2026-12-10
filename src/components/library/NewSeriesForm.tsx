@@ -145,7 +145,7 @@ export const NewSeriesForm = ({ userId, readerSites, progress, onSuccess, onCanc
         <form onSubmit={handleSubmit} className="space-y-2">
           <div className="space-y-1.5">
             <Label className="text-xs">
-              <span className="text-syntax-cyan">series</span>
+              <span className="text-syntax-key">series</span>
             </Label>
             <div className="flex gap-2 items-center">
               <div className="flex-1 min-w-0">
@@ -168,7 +168,7 @@ export const NewSeriesForm = ({ userId, readerSites, progress, onSuccess, onCanc
 
           <div className="space-y-1.5">
             <Label className="text-xs">
-              <span className="text-syntax-cyan">reader</span>
+              <span className="text-syntax-key">reader</span>
             </Label>
             <div className="flex gap-2 items-center">
               <div className="flex-1 min-w-0">
@@ -221,7 +221,7 @@ export const NewSeriesForm = ({ userId, readerSites, progress, onSuccess, onCanc
           {selectedReaderName && !showNewReader && (
             <div className="space-y-1.5">
               <Label className="text-xs">
-                <span className="text-syntax-cyan">series_url</span>
+                <span className="text-syntax-key">series_url</span>
                 <span className="text-muted-foreground/60"> // optional</span>
               </Label>
               <Input
@@ -236,7 +236,7 @@ export const NewSeriesForm = ({ userId, readerSites, progress, onSuccess, onCanc
 
           <div className="space-y-1.5">
             <Label className="text-xs">
-              <span className="text-syntax-cyan">notes</span>
+              <span className="text-syntax-key">notes</span>
             </Label>
             <Input
               placeholder="best Berserk scans for golden age arc"

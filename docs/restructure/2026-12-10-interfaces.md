@@ -1,0 +1,64 @@
+# The interface system: designed, prototyped, and its first two steps (RM44, RM45)
+
+2026-12-10 · sean-m1. Started in the session that ran R31 here (`2026-12-10-r31-level-with-kit.md`), on my questions
+about the theme labs of 2026-09-02 (`theming` branch, never merged).
+
+## What I asked, in my words
+
+- "all the code and data is the same, just how we present it may vary by theme"; "for theme i want plain, terminal,
+  abyss, tankobon, and then also the default page we have now"
+- "the main page has good logic around the keyboard funcitonality/interactions/etc so that is a core part of the
+  page just the search and keyboard logic"
+- "part of the theme was to give flexibility in how we handled different animations/motions/really aestehtic ideas
+  ... a much later roadmap item"
+- My go: "yes okay to proceed with recommended". On Playwright: "Yes, install it". On the five color names: "yea
+  names look good".
+
+## What was decided, and where it stands
+
+- **The design** (`docs/interfaces.md`): a person picks an interface and a palette from one registry; density apart.
+  The data, the browser hook (search, focus, open, by series id), the keymap and the honest answer are shared; each
+  interface owns its view, how it opens a series, its motion and atmosphere. One suite every interface passes.
+- **The roadmap** (`docs/PLAN.md`): RM44 to RM50 in Next, RM51 (each interface's look and motion) in Later.
+
+## Step 1: Tailwind reads the app's source only (`bb6912b8`)
+
+- Tailwind 4 scanned every file git does not ignore: the docs, the ingest scripts and their scraped HTML fixtures
+  made 35 utilities and 10 theme variables no element wore. `source(none)` with `@source` on `src` and `index.html`.
+- The CSS: 68,082 to 65,639 bytes. The proof (the kit's `proof.mjs`, the harness of the R31 record): seven routes,
+  1280 and 390 px, light and dark, forced states; 23,316 elements, 672 forced states, 0 differences.
+
+## The prototype (`4de82c04`)
+
+- https://claude.ai/artifact/DjvsHBnS1KaikDvSBZHJwc, its source `docs/interfaces-prototype/`: the five interfaces
+  over the 341 public series (read from the live catalog that day), one search, keymap and selection under all of
+  them, the palettes of the labs mapped onto the app's color roles, density, and a panel that says what is shared
+  and what the interface owns.
+- Its check, `check.mjs`, on Playwright 1.65.2 (installed that day as a dev dependency): 36 checks in Chromium and
+  36 in WebKit, at 1280 and 390 px, all passing. Among them: a switch of interface keeps the query, the focus and
+  the open series; every interface shows the same series for a query; the Esc ladder; plain opens in place.
+- What the check and the shots caught and fixed before the publish: tankōbon's ← moved one page, the other page of
+  the same spread, so nothing turned (it now moves a spread); the field's edge fade dimmed the focused row (it now
+  stops short of the focus, as the field's law says); tankōbon's pages held a fixed 12 titles (now as many as fit).
+- What it found, in `docs/interfaces.md` §8: the list carries no chapter answer (plain's main column needs it at
+  list time); abyss's fixed colors fall under 3:1 on its pale surface.
+- Not read: my iPhone; WebKit stands in at 390 px.
+
+## RM45: the five colors named for their jobs
+
+| before | after |
+|---|---|
+| `syntax-cyan` | `syntax-key` |
+| `syntax-green` | `syntax-string` |
+| `syntax-amber` | `syntax-number` |
+| `syntax-purple` | `syntax-keyword` |
+| `syntax-pink` | `syntax-mark` |
+
+- 136 names in 20 files, by `2026-12-10-rm45/rename.py`; nothing reads the names by a pattern (kit F127).
+- The map run backward gives the files of HEAD byte for byte but one line: the design doc's "`text-syntax-string`
+  was a bug", a note about a name that did not exist then and is the real name now. That sentence was rewritten by
+  hand, with the doc's "the names are hues" and the keyword row's role.
+- The built CSS differs in the names only (with them masked, the two sort the same). The proof: 23,316 elements,
+  672 forced states, 0 differences. The signed-in library's forms are not rendered by the proof; the CSS reading
+  covers them, and no old name is left in `src/`.
+- `CLAUDE.md` ▸ "Where this project differs from the kit" loses its F14 row: no color token names a hue.

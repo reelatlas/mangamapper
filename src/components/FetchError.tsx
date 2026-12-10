@@ -14,9 +14,9 @@ interface FetchErrorProps {
 export const FetchError = ({ code, detail, onRetry }: FetchErrorProps) => (
   <div className="border border-dashed p-8 max-w-md mx-auto text-center" role="alert">
     <p className="text-destructive text-sm mb-4">
-      <span className="text-syntax-cyan">error</span>
+      <span className="text-syntax-key">error</span>
       <span className="text-muted-foreground">: </span>
-      <span className="text-syntax-green">{code}</span>
+      <span className="text-syntax-string">{code}</span>
     </p>
     {detail && <p className="text-muted-foreground text-xs mb-4">{detail}</p>}
     {onRetry && (

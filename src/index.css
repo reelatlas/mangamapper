@@ -58,11 +58,11 @@ layer(base);
   --color-type-filler: hsl(var(--type-filler));
   --color-type-manga: hsl(var(--type-manga));
 
-  --color-syntax-purple: hsl(var(--syntax-purple));
-  --color-syntax-amber: hsl(var(--syntax-amber));
-  --color-syntax-cyan: hsl(var(--syntax-cyan));
-  --color-syntax-green: hsl(var(--syntax-green));
-  --color-syntax-pink: hsl(var(--syntax-pink));
+  --color-syntax-keyword: hsl(var(--syntax-keyword));
+  --color-syntax-number: hsl(var(--syntax-number));
+  --color-syntax-key: hsl(var(--syntax-key));
+  --color-syntax-string: hsl(var(--syntax-string));
+  --color-syntax-mark: hsl(var(--syntax-mark));
 
   /* Card vertical rhythm (2026-08-19) — the ONLY spacings allowed between
      a card's major regions, each a number of the base unit (kit frontend
@@ -204,7 +204,7 @@ layer(base);
 }
 
 @utility title-glow {
-  text-shadow: 0 0 2px hsl(var(--syntax-green) / 0.18);
+  text-shadow: 0 0 2px hsl(var(--syntax-string) / 0.18);
 }
 
 @utility no-spinner {
@@ -235,7 +235,7 @@ layer(base);
     position: absolute;
     inset: 0;
     pointer-events: none;
-    background: var(--pulse-color, hsl(var(--syntax-amber) / 0.18));
+    background: var(--pulse-color, hsl(var(--syntax-number) / 0.18));
     animation: row-pulse-fade 0.9s ease-out forwards;
   }
   @media (prefers-reduced-motion: reduce) {
@@ -367,11 +367,11 @@ layer(base);
     --type-manga: 147 55% 36%;
 
     /* Syntax highlighting colors */
-    --syntax-purple: 270 70% 70%;
-    --syntax-amber: 36 90% 65%;
-    --syntax-cyan: 185 80% 60%;
-    --syntax-green: 142 70% 60%;
-    --syntax-pink: 330 80% 70%;
+    --syntax-keyword: 270 70% 70%;
+    --syntax-number: 36 90% 65%;
+    --syntax-key: 185 80% 60%;
+    --syntax-string: 142 70% 60%;
+    --syntax-mark: 330 80% 70%;
 
     /* Borders - dashed style */
     --border: 220 9% 25%;

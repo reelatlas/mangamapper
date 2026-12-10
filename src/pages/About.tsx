@@ -14,9 +14,9 @@ const SectionHeader = ({ icon: Icon, hoverIcon: HoverIcon, label, isOpen }: { ic
     <span>{label}</span>
     <div className="flex items-center gap-1.5 overflow-hidden max-w-0 opacity-0 group-hover/card:max-w-[120px] group-hover/card:opacity-100 transition-all duration-500 ease-out">
       <span className="text-muted-foreground/60">{'>'}</span>
-      <HoverIcon className="w-3 h-3 text-syntax-cyan" />
-      <HoverIcon className="w-3 h-3 text-syntax-purple" />
-      <HoverIcon className="w-3 h-3 text-syntax-pink" />
+      <HoverIcon className="w-3 h-3 text-syntax-key" />
+      <HoverIcon className="w-3 h-3 text-syntax-keyword" />
+      <HoverIcon className="w-3 h-3 text-syntax-mark" />
     </div>
     <TripleArrow collapsed={!isOpen} className="ml-auto" />
   </div>
@@ -58,7 +58,7 @@ const About = () => {
         <div className="flex items-center gap-2 mb-8 text-sm">
           <Fingerprint className="w-4 h-4 text-primary" />
           <span className="text-muted-foreground">{'>'}</span>
-          <span className="text-syntax-cyan">about</span>
+          <span className="text-syntax-key">about</span>
         </div>
 
         <div className="grid gap-0">
@@ -68,7 +68,7 @@ const About = () => {
             {openSection === 'welcome' && (
               <div className="mt-3">
                 <p className="text-sm text-foreground/80 leading-relaxed mb-4">
-                  welcome <span className="text-syntax-purple">traveler</span>, your anime ended
+                  welcome <span className="text-syntax-keyword">traveler</span>, your anime ended
                 </p>
                 <ul className="space-y-1.5 text-sm text-foreground/70 mb-5">
                   <li className="flex gap-2">
@@ -85,12 +85,12 @@ const About = () => {
                   </li>
                 </ul>
                 <p className="text-sm text-foreground/80 leading-relaxed mb-3">
-                  still yourself, consult your <span className="text-syntax-cyan">mapper</span>
+                  still yourself, consult your <span className="text-syntax-key">mapper</span>
                 </p>
                 <ul className="space-y-1.5 text-sm text-foreground/70">
                   <li className="flex gap-2">
                     <span className="text-muted-foreground">→</span>
-                    <span>find where the <span className="text-syntax-amber">anime leaves</span> and the <span className="text-syntax-green">manga enters</span></span>
+                    <span>find where the <span className="text-syntax-number">anime leaves</span> and the <span className="text-syntax-string">manga enters</span></span>
                   </li>
                   <li className="flex gap-2">
                     <span className="text-muted-foreground">→</span>
@@ -179,23 +179,23 @@ const About = () => {
               <ul className="mt-3 space-y-1.5 text-xs text-muted-foreground">
                 <li className="flex gap-2">
                   <span className="text-muted-foreground">→</span>
-                  <span><span className="text-syntax-purple">frontend</span>: <span className="text-syntax-green">"react, typescript, tailwind css"</span></span>
+                  <span><span className="text-syntax-keyword">frontend</span>: <span className="text-syntax-string">"react, typescript, tailwind css"</span></span>
                 </li>
                 <li className="flex gap-2">
                   <span className="text-muted-foreground">→</span>
-                  <span><span className="text-syntax-purple">backend</span>: <span className="text-syntax-green">"supabase, aniDB api"</span></span>
+                  <span><span className="text-syntax-keyword">backend</span>: <span className="text-syntax-string">"supabase, aniDB api"</span></span>
                 </li>
                 <li className="flex gap-2">
                   <span className="text-muted-foreground">→</span>
-                  <span><span className="text-syntax-purple">deployment</span>: <span className="text-syntax-green">"vercel"</span></span>
+                  <span><span className="text-syntax-keyword">deployment</span>: <span className="text-syntax-string">"vercel"</span></span>
                 </li>
                 <li className="flex gap-2">
                   <span className="text-muted-foreground">→</span>
-                  <span><span className="text-syntax-purple">dev_flow</span>: <span className="text-syntax-green">"VSCode, github"</span></span>
+                  <span><span className="text-syntax-keyword">dev_flow</span>: <span className="text-syntax-string">"VSCode, github"</span></span>
                 </li>
                 <li className="flex gap-2">
                   <span className="text-muted-foreground">→</span>
-                  <span><span className="text-syntax-purple">ai_flow</span>: <span className="text-syntax-green">"lovable, claude"</span></span>
+                  <span><span className="text-syntax-keyword">ai_flow</span>: <span className="text-syntax-string">"lovable, claude"</span></span>
                 </li>
               </ul>
             )}
@@ -218,15 +218,15 @@ const About = () => {
                     className="group/copy inline-flex items-center gap-1.5 cursor-pointer"
                   >
                     <span className="text-muted-foreground">{'>'}</span>
-                    <span><span className="text-syntax-amber">send_to</span><span className="text-muted-foreground">(</span><span className="text-syntax-green">"newestArc@gmail.com"</span><span className="text-muted-foreground">)</span></span>
+                    <span><span className="text-syntax-number">send_to</span><span className="text-muted-foreground">(</span><span className="text-syntax-string">"newestArc@gmail.com"</span><span className="text-muted-foreground">)</span></span>
                     <span className="ml-1 inline-flex items-center gap-1 text-muted-foreground group-hover/copy:text-foreground transition-colors duration-200">
                       {copiedKey === 'email' ? (
-                        <Check className="w-3 h-3 text-syntax-green" />
+                        <Check className="w-3 h-3 text-syntax-string" />
                       ) : (
                         <>
                           <Copy className="w-3 h-3" />
                           <span className="max-w-0 opacity-0 group-hover/copy:max-w-[100px] group-hover/copy:opacity-100 transition-all duration-300 overflow-hidden whitespace-nowrap text-muted-foreground">
-                            copy(<span className="text-syntax-amber">email</span>)
+                            copy(<span className="text-syntax-number">email</span>)
                           </span>
                         </>
                       )}
@@ -243,14 +243,14 @@ const About = () => {
             {openSection === 'support' && (
               <div className="mt-3">
                 <p className="text-sm text-foreground/70 mb-4">
-                  $$$ for <span className="text-syntax-amber">sushi</span>, <span className="text-syntax-amber">gundams</span>, <span className="text-syntax-amber">s-tier relics</span>, <span className="text-syntax-amber">ai tokens</span>, <span className="text-syntax-amber">api credits</span>, <span className="text-syntax-amber">hosting</span>
+                  $$$ for <span className="text-syntax-number">sushi</span>, <span className="text-syntax-number">gundams</span>, <span className="text-syntax-number">s-tier relics</span>, <span className="text-syntax-number">ai tokens</span>, <span className="text-syntax-number">api credits</span>, <span className="text-syntax-number">hosting</span>
                 </p>
 
                 {/* Crypto wallets */}
                 <Collapsible open={cryptoOpen} onOpenChange={setCryptoOpen} className="mb-4">
                   <CollapsibleTrigger onClick={(e) => e.stopPropagation()} className="flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors duration-200 cursor-pointer select-none">
                     <span className="text-muted-foreground">{'>'}</span>
-                    <span className="text-syntax-cyan">crypto_wallets</span>
+                    <span className="text-syntax-key">crypto_wallets</span>
                     <TripleArrow collapsed={!cryptoOpen} />
                   </CollapsibleTrigger>
                   <CollapsibleContent className="mt-2 ml-4 space-y-1.5">
@@ -264,16 +264,16 @@ const About = () => {
                           className="group/copy inline-flex items-center gap-2 cursor-pointer"
                         >
                           <span className="text-muted-foreground">→</span>
-                          <span className="text-syntax-purple w-10">{ticker}</span>
-                          <span className="text-syntax-green font-mono">{truncateAddress(address)}</span>
+                          <span className="text-syntax-keyword w-10">{ticker}</span>
+                          <span className="text-syntax-string font-mono">{truncateAddress(address)}</span>
                           <span className="ml-1 inline-flex items-center gap-1 text-muted-foreground group-hover/copy:text-foreground transition-colors duration-200">
                             {copiedKey === ticker ? (
-                              <Check className="w-3 h-3 text-syntax-green" />
+                              <Check className="w-3 h-3 text-syntax-string" />
                             ) : (
                               <>
                                 <Copy className="w-3 h-3" />
                                 <span className="max-w-0 opacity-0 group-hover/copy:max-w-[150px] group-hover/copy:opacity-100 transition-all duration-300 overflow-hidden whitespace-nowrap text-muted-foreground">
-                                  copy(<span className="text-syntax-amber">{ticker}_address</span>)
+                                  copy(<span className="text-syntax-number">{ticker}_address</span>)
                                 </span>
                               </>
                             )}
@@ -287,7 +287,7 @@ const About = () => {
                 {/* Stripe placeholder */}
                 <p className="text-xs text-muted-foreground">
                   <span>{'>'} </span>
-                  <span className="text-syntax-cyan">stripe_donate</span>: <span className="text-syntax-amber">coming_soon</span>
+                  <span className="text-syntax-key">stripe_donate</span>: <span className="text-syntax-number">coming_soon</span>
                   <span className="text-foreground/30"> // payment link TBD</span>
                 </p>
               </div>

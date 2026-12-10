@@ -316,7 +316,7 @@ export const CollectionSection = ({ anime }: CollectionSectionProps) => {
       <Card className="border-dashed border-primary/50">
         <div className="terminal-header flex items-center gap-2">
           <span className="text-muted-foreground">edit_readers</span>
-          <span className="text-syntax-green">{'>'} <span className="truncate">{anime.title}</span></span>
+          <span className="text-syntax-string">{'>'} <span className="truncate">{anime.title}</span></span>
         </div>
         <CardContent className="p-4">
           <div className="space-y-2">
@@ -331,12 +331,12 @@ export const CollectionSection = ({ anime }: CollectionSectionProps) => {
                   return (
                     <div key={index} className="space-y-1.5">
                       <Label className="text-xs sm:hidden">
-                        <span className="text-syntax-cyan">reader</span>
+                        <span className="text-syntax-key">reader</span>
                         <span className="text-muted-foreground">{'{'}name,url{'}'}</span>
                       </Label>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                         <div className="min-w-0">
-                          {index === 0 && <Label className="text-xs hidden sm:block mb-1.5"><span className="text-syntax-cyan">reader</span></Label>}
+                          {index === 0 && <Label className="text-xs hidden sm:block mb-1.5"><span className="text-syntax-key">reader</span></Label>}
                           <Select value={currentKey} onValueChange={val => handleReaderSelect(index, val)}>
                             <SelectTrigger className="font-mono text-sm border-dashed bg-muted/30 data-placeholder:text-muted-foreground">
                               <SelectValue placeholder="select reader" />
@@ -359,7 +359,7 @@ export const CollectionSection = ({ anime }: CollectionSectionProps) => {
                           </Select>
                         </div>
                         <div className="min-w-0">
-                          {index === 0 && <Label className="text-xs hidden sm:block mb-1.5"><span className="text-syntax-cyan">series_url</span></Label>}
+                          {index === 0 && <Label className="text-xs hidden sm:block mb-1.5"><span className="text-syntax-key">series_url</span></Label>}
                           <div className="flex items-center gap-2">
                             <Input type="text" placeholder="manga.line.me/title/..." value={assignment.seriesUrl} onChange={e => handleSeriesUrlChange(index, e.target.value)} className="font-mono text-sm border-dashed bg-muted/30 flex-1 min-w-0" />
                             {(editReaderAssignments.length > 1 || assignment.readerName) && (
@@ -508,7 +508,7 @@ export const CollectionSection = ({ anime }: CollectionSectionProps) => {
           <div className="space-y-2">
             <div className="flex items-center gap-1.5 text-xs">
               <Glasses className={`w-3.5 h-3.5 transition-colors ${linkedReaders.length > 0 ? 'text-primary' : 'text-muted-foreground'}`} />
-              <span className={`transition-colors ${linkedReaders.length > 0 ? 'text-syntax-cyan' : 'text-muted-foreground'}`}>readers</span>
+              <span className={`transition-colors ${linkedReaders.length > 0 ? 'text-syntax-key' : 'text-muted-foreground'}`}>readers</span>
             </div>
             <div className="flex flex-wrap items-center gap-2">
               {linkedReaders.map((reader) => (
@@ -529,7 +529,7 @@ export const CollectionSection = ({ anime }: CollectionSectionProps) => {
                   onMouseLeave={() => setIsReaderHovered(false)}
                   onClick={startEditing}
                 >
-                  <span className="text-syntax-cyan">//</span> reader(null)
+                  <span className="text-syntax-key">//</span> reader(null)
                   <span className={`${isReaderHovered ? 'inline' : 'hidden'} text-primary ml-2`}>{'>'} add_reader</span>
                 </span>
               ) : (
@@ -544,7 +544,7 @@ export const CollectionSection = ({ anime }: CollectionSectionProps) => {
         {/* Section 4: Last saved */}
         {progress?.updated_at && (
           <span className="text-muted-foreground text-xs block">
-            last_updated: <span className="text-syntax-green">{formatTimestamp(progress.updated_at)}</span>
+            last_updated: <span className="text-syntax-string">{formatTimestamp(progress.updated_at)}</span>
           </span>
         )}
       </CardContent>
