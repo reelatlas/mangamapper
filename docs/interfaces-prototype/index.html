@@ -29,11 +29,26 @@ button,select,input{font:inherit;color:inherit}
 .pick select{height:32px;padding:0 calc(var(--spacing)*2);background:var(--card);border:1px dashed var(--border);border-radius:2px;font-size:13px}
 .pick input{accent-color:var(--primary)}
 select:focus-visible,input:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--primary);outline-offset:1px}
-.search{display:flex;align-items:center;gap:calc(var(--spacing)*2);padding:calc(var(--spacing)*3) max(16px,calc(var(--spacing)*4)) calc(var(--spacing)*1)}
-.search .mag{width:2ch;color:var(--muted-foreground);cursor:pointer;background:none;border:0;padding:0}
-#app.searching .search .mag{color:var(--primary)}
-.search input{flex:0 1 32ch;height:32px;background:transparent;border:0;border-bottom:1px dashed var(--border);font-size:16px;padding:0;outline:none}
-.kbd{font-size:11px;color:var(--muted-foreground);border:1px solid var(--border);border-radius:3px;padding:0 4px;white-space:nowrap}
+.search{padding:calc(var(--spacing)*6) max(16px,calc(var(--spacing)*4)) calc(var(--spacing)*3)}
+/* the live homepage's search line (catalog-field.md §1, §7): the column is the interface's to pass */
+.s-col{width:min(52ch,82%);margin:0 auto;padding-left:2ch;font-size:18px}
+.search[data-col=left] .s-col{margin:0;width:min(52ch,100%)}
+.s-line{position:relative;display:flex;align-items:center;border-bottom:1px dashed var(--border);padding-bottom:4px;width:calc((100% - 73.6px) * .5);min-width:12ch}
+.s-mag{position:absolute;left:-2ch;top:calc(50% - 2px);transform:translateY(-50%);display:grid;background:none;border:0;padding:0;cursor:pointer;color:color-mix(in srgb,var(--muted-foreground) 60%,transparent)}
+.s-mag:hover{color:var(--foreground)}#app.searching .s-mag{color:var(--primary)}
+.s-mag svg{width:14px;height:14px}
+.s-caps{display:flex;gap:4px;flex:none;cursor:pointer}
+.cap{height:18px;min-width:18px;padding:0 3px;display:grid;place-items:center;border-radius:4px;background:color-mix(in srgb,var(--muted-foreground) 16%,transparent);color:var(--muted-foreground);line-height:1}
+.cap span{transform:translateY(1px)}.cap.sym{font-size:13px}.cap.chr{font-size:11px}
+.s-line input{flex:1;width:100%;background:transparent;border:0;padding:0 2ch 0 0;font:inherit;font-size:14px;color:var(--foreground);caret-color:currentColor;outline:none}
+@media(pointer:coarse){.s-line input{font-size:16px}}
+/* terminal's own search look: a grep line, the same logic */
+.search[data-look=grep] .s-col{padding-left:0;font-size:14px}
+.search[data-look=grep] .s-line{width:min(40ch,100%);gap:8px;border-bottom-color:var(--border)}
+.search[data-look=grep] .s-mag{position:static;transform:none}.search[data-look=grep] .s-mag svg{width:16px;height:16px}
+.search[data-look=grep] .s-caps{order:3}.search[data-look=grep] input{font-size:16px;order:2}
+.search[data-look=grep] input::placeholder{color:var(--muted-foreground)}
+.kbd{font-size:11px;color:var(--muted-foreground);border-radius:4px;background:color-mix(in srgb,var(--muted-foreground) 16%,transparent);padding:1px 4px;white-space:nowrap}
 .state{padding:calc(var(--spacing)*1) max(16px,calc(var(--spacing)*4)) calc(var(--spacing)*2);font-size:12px;color:var(--muted-foreground);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .state .k{color:var(--syntax-key)}.state .s{color:var(--syntax-string)}.state .n{color:var(--syntax-number)}
 #stage{position:relative;overflow:hidden;border-top:1px dashed var(--border)}
@@ -72,12 +87,12 @@ select:focus-visible,input:focus-visible,button:focus-visible,[tabindex]:focus-v
 .f-row .m.airing{color:var(--accent,var(--syntax-string))}
 /* PLAIN — a table and nothing else; no motion by construction */
 [data-interface=plain] *{transition:none!important;animation:none!important}
-.p-wrap{position:absolute;inset:0;overflow:auto}
-.p-tab{width:100%;border-collapse:collapse;font-size:13px}
+.p-wrap{position:absolute;inset:0;overflow:auto;overflow-anchor:none}
+.p-tab{width:100%;min-width:760px;table-layout:fixed;border-collapse:collapse;font-size:13px}
 .p-tab th{position:sticky;top:0;background:var(--card);text-align:left;font-weight:600;padding:0;border-bottom:1px solid var(--border)}
 .p-tab th button{all:unset;display:block;padding:calc(var(--spacing)*2) calc(var(--spacing)*3);cursor:pointer;white-space:nowrap}
 .p-tab th[aria-sort] button{color:var(--primary)}
-.p-tab td{padding:calc(var(--spacing)*2) calc(var(--spacing)*3);border-bottom:1px solid var(--border);white-space:nowrap}
+.p-tab td{padding:calc(var(--spacing)*2) calc(var(--spacing)*3);border-bottom:1px solid var(--border);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .p-tab td.r,.p-tab th.r button{text-align:right;font-variant-numeric:tabular-nums}
 .p-tab tr.row{cursor:pointer}
 .p-tab tr.row.on{background:color-mix(in srgb,var(--primary) 14%,transparent)}
@@ -128,7 +143,7 @@ select:focus-visible,input:focus-visible,button:focus-visible,[tabindex]:focus-v
     <label class="pick"><input type="checkbox" id="pa"> any palette</label>
     <label class="pick">density <select id="pd"><option>compact</option><option selected>default</option><option>roomy</option></select></label>
   </div>
-  <div class="search"><button class="mag" id="mag" aria-label="search" title="search (⌘K)">⌕</button><input id="q" placeholder="grep the catalog" autocomplete="off" aria-label="grep the catalog"><span class="kbd" id="hint">⌘ K</span></div>
+  <div class="search" id="search"><div class="s-col"><span class="s-line"><button class="s-mag" id="mag" type="button" aria-label="activate search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button><span class="s-caps" id="hint" aria-hidden="true"><span class="cap sym"><span>⌘</span></span><span class="cap chr"><span>K</span></span></span><input id="q" autocomplete="off" spellcheck="false" aria-label="search series"></span></div></div>
   <div class="state" id="st" aria-live="polite">loading the catalog…</div>
   <div id="stage"></div>
   <aside id="sys"></aside>
@@ -180,8 +195,8 @@ const esc=(s)=>String(s??'').replace(/[&<>"']/g,(c)=>({'&':'&amp;','<':'&lt;','>
 B.items=()=>{const q=B.q.trim().toLowerCase();let L=q?B.rows.filter((r)=>r.t.toLowerCase().includes(q)||r.s.includes(q)):B.rows.slice();
   const {key,dir}=B.sort;L.sort((a,b)=>{const x=a[key],y=b[key];if(x==null&&y==null)return a.t.localeCompare(b.t);if(x==null)return 1;if(y==null)return -1;return (typeof x==='string'?x.localeCompare(y):x-y)*dir||a.t.localeCompare(b.t);});return L;};
 B.hl=(t)=>{const q=B.q.trim().toLowerCase();if(!q)return esc(t);const i=t.toLowerCase().indexOf(q);return i<0?esc(t):esc(t.slice(0,i))+'<span class="mark">'+esc(t.slice(i,i+q.length))+'</span>'+esc(t.slice(i+q.length));};
-B.set=(p)=>{Object.assign(B,p);const L=B.items();if(!L.some((r)=>r.id===B.focus))B.focus=L[0]?.id??null;B.subs.forEach((f)=>f());};
-B.move=(n)=>{const L=B.items();if(!L.length)return;const i=Math.max(0,L.findIndex((r)=>r.id===B.focus));B.set({focus:L[Math.max(0,Math.min(L.length-1,i+n))].id});};
+B.via='';B.set=(p)=>{Object.assign(B,p);const L=B.items();if(!L.some((r)=>r.id===B.focus))B.focus=L[0]?.id??null;B.subs.forEach((f)=>f(p));B.via='';};
+B.move=(n)=>{const L=B.items();if(!L.length)return;const i=Math.max(0,L.findIndex((r)=>r.id===B.focus));B.via='key';B.set({focus:L[Math.max(0,Math.min(L.length-1,i+n))].id});};
 B.openFocused=()=>{if(B.focus)B.set({open:B.focus});};
 B.close=()=>B.set({open:null});
 B.ans=(r)=>r.ms==='none'?'— no manga source':'chapter: worked out in the card';
@@ -207,25 +222,46 @@ I.field={mount(){stage.innerHTML='<div class="f-scroll"><div class="f-col"></div
     if(!this.skip){own=true;sc.scrollTop=Math.max(0,fi*36+18-lock);}this.skip=false;
     const H=sc.clientHeight,top=fi*36-sc.scrollTop;sc.style.setProperty('--ft',Math.max(0,Math.min(H*.12,top-4,sc.scrollTop))+'px');sc.style.setProperty('--fb',Math.max(0,Math.min(H*.12,H-top-40,sc.scrollHeight-H-sc.scrollTop))+'px');
     const dl=$('.dlg');sc.classList.toggle('dim',!!B.open);sc.inert=!!B.open;if(B.open){dl.hidden=false;dl.innerHTML=card(row(B.open));dl.focus({preventScroll:true});}else dl.hidden=true;};}};
-I.plain={cols:[['t','title'],['st','status'],['ea','episodes'],['ch','chapters'],['ms','manga']],
-  mount(){stage.innerHTML='<div class="p-wrap"><table class="p-tab"><thead><tr></tr></thead><tbody></tbody></table></div>';
-  const th=$('thead tr'),tb=$('tbody');
+I.plain={searchCol:'left',cols:[['t','title','auto'],['st','status','12ch'],['ea','episodes','12ch'],['ch','chapters','11ch'],['ms','manga','13ch']],
+  // place-keeping (docs/interfaces.md §3; kit F79, F89, K14, F118): a focus move toggles a class, an open inserts one
+  // row, a sort or a filter rebuilds the rows with the focused row held at the same distance from the top
+  mount(){stage.innerHTML='<div class="p-wrap"><table class="p-tab"><colgroup></colgroup><thead><tr></tr></thead><tbody></tbody></table></div>';
+  const wrap=$('.p-wrap'),th=$('thead tr'),tb=$('tbody');this.wrap=wrap;this.tb=tb;
+  $('colgroup').innerHTML=this.cols.map(([,,w])=>`<col style="width:${w==='auto'?'auto':w}">`).join('')+'<col style="width:19ch">';
   th.addEventListener('click',(e)=>{const b=e.target.closest('button');if(b)this.sortBy(b.dataset.k);});
-  tb.addEventListener('click',(e)=>{const r=e.target.closest('tr.row');if(r){if(B.open===r.dataset.id)B.close();else B.set({focus:r.dataset.id,open:r.dataset.id});}});
-  this.render=()=>{const L=B.items(),s=B.sort;
-    th.innerHTML=this.cols.map(([k,l],i)=>`<th class="${k==='t'||k==='st'||k==='ms'?'':'r'}"${s.key===k?` aria-sort="${s.dir>0?'ascending':'descending'}"`:''} scope="col"><button data-k="${k}">${l}${s.key===k?(s.dir>0?' ↑':' ↓'):''} <span class="kbd">${i+1}</span></button></th>`).join('')+'<th scope="col"><span style="padding:8px 12px;display:block">answer</span></th>';
-    tb.innerHTML=L.length?L.map((r)=>`<tr class="row${r.id===B.focus?' on':''}" data-id="${esc(r.id)}" aria-selected="${r.id===B.focus}"><td class="t">${B.hl(r.t)}</td><td>${esc(r.st)}</td><td class="r">${r.ea??'—'} / ${r.ep??'—'}</td><td class="r">${r.ch??'—'}</td><td>${esc(r.ms)}</td><td class="p-ans">${r.ms==='none'?'— no manga source':'in the card'}</td></tr>`+(r.id===B.open?`<tr class="x"><td colspan="6">${card(r)}</td></tr>`:'')).join(''):'<tr><td class="empty" colspan="6">no series match</td></tr>';
-    tb.querySelector('tr.on')?.scrollIntoView({block:'nearest'});};},
+  // plain's own state: every row opens and folds on its own, so opening one never folds another above the pointer
+  // (F79); the shared open series is the last one opened, which is what a switch of interface carries
+  this.ex=new Set(B.open?[B.open]:[]);this.last=B.open;
+  tb.addEventListener('click',(e)=>{const r=e.target.closest('tr.row');if(r){B.via='pointer';this.toggle(r.dataset.id);}});
+  this.render=(p)=>{
+    const tr=(id)=>tb.querySelector(`tr.row[data-id="${CSS.escape(id||'')}"]`);
+    const top=(id)=>{const r=tr(id);return r?r.getBoundingClientRect().top-wrap.getBoundingClientRect().top:null;};
+    const hold=(id,fn)=>{const a=top(id);fn();const b=top(id);if(a!=null&&b!=null)wrap.scrollTop+=b-a;};
+    const rebuild=!tb.firstChild||'q' in p||'sort' in p||p.density||p.resize;
+    if(rebuild)hold(B.focus,()=>this.build());
+    if('focus' in p||rebuild){tb.querySelectorAll('tr.row.on').forEach((r)=>{r.classList.remove('on');r.setAttribute('aria-selected','false');});const r=tr(B.focus);if(r){r.classList.add('on');r.setAttribute('aria-selected','true');if(B.via==='key')this.nearest(r);}}
+    if('open' in p){if(B.open)this.ex.add(B.open);else if(this.last)this.ex.delete(this.last);this.last=B.open;}
+    if('open' in p||rebuild){hold(B.focus,()=>{tb.querySelectorAll('tr.x').forEach((x)=>{if(!this.ex.has(x.dataset.for))x.remove();});
+      for(const id of this.ex){const r=tr(id);if(r&&!(r.nextElementSibling?.classList.contains('x')&&r.nextElementSibling.dataset.for===id))r.insertAdjacentHTML('afterend',`<tr class="x" data-for="${esc(id)}"><td colspan="6">${card(row(id))}</td></tr>`);}});}};},
+  toggle(id){if(this.ex.has(id)){this.ex.delete(id);if(B.open===id){this.last=null;B.close();}else this.render({open:true,_:1});}else B.set({focus:id,open:id});},
+  isOpen(id){return this.ex?.has(id);},
+  build(){const L=B.items(),s=B.sort;
+    $('thead tr').innerHTML=this.cols.map(([k,l],i)=>`<th class="${k==='t'||k==='st'||k==='ms'?'':'r'}"${s.key===k?` aria-sort="${s.dir>0?'ascending':'descending'}"`:''} scope="col"><button data-k="${k}" title="sort by ${l} (key ${i+1})">${l}${s.key===k?(s.dir>0?' ↑':' ↓'):''} <span class="kbd">${i+1}</span></button></th>`).join('')+'<th scope="col" title="where to pick up the manga; worked out in the card today (RM52)"><span style="padding:8px 12px;display:block">read from</span></th>';
+    this.tb.innerHTML=L.length?L.map((r)=>`<tr class="row" data-id="${esc(r.id)}" aria-selected="false"><td class="t">${B.hl(r.t)}</td><td>${esc(r.st)}</td><td class="r">${r.ea??'—'} / ${r.ep??'—'}</td><td class="r">${r.ch??'—'}</td><td>${esc(r.ms)}</td><td class="p-ans">${r.ms==='none'?'— no manga source':'opens in the card'}</td></tr>`).join(''):'<tr><td class="empty" colspan="6">no series match</td></tr>';},
+  nearest(r){const w=this.wrap,head=w.querySelector('thead').offsetHeight,a=r.offsetTop-head,b=r.offsetTop+r.offsetHeight-w.clientHeight;if(w.scrollTop>a)w.scrollTop=a;else if(w.scrollTop<b)w.scrollTop=b;},
   sortBy(k){B.set({sort:{key:k,dir:B.sort.key===k?-B.sort.dir:1}});},
   keys:{1:()=>I.plain.sortBy('t'),2:()=>I.plain.sortBy('st'),3:()=>I.plain.sortBy('ea'),4:()=>I.plain.sortBy('ch'),5:()=>I.plain.sortBy('ms')},
   noDialog:true};
-I.terminal={mount(){stage.innerHTML='<div class="t-wrap"><div class="t-head"><span>~/catalog</span><span></span></div><div class="t-list" role="listbox" aria-label="catalog"></div></div><div class="t-pane" role="dialog" aria-modal="true" tabindex="-1" hidden></div>';
-  const ls=$('.t-list');ls.addEventListener('click',(e)=>{const r=e.target.closest('.t-row');if(r){B.set({focus:r.dataset.id});B.openFocused();}});
-  this.render=()=>{const L=B.items();$('.t-head span:last-child').textContent=L.length+' series';
-    ls.innerHTML=L.map((r,i)=>`<div class="t-row${r.id===B.focus?' on':''}" role="option" aria-selected="${r.id===B.focus}" data-id="${esc(r.id)}"><span class="ix">${String(i+1).padStart(3,'0')}</span><span class="nm">${B.hl(r.t)}</span><span><span class="num">ep:${r.ea??'—'}</span> · <span class="num">ch:${r.ch??'—'}</span></span></div>`).join('')||'<div class="empty">grep: no match</div>';
-    ls.querySelector('.on')?.scrollIntoView({block:'nearest'});
-    const p=$('.t-pane');ls.inert=!!B.open;if(B.open){const r=row(B.open),kv=(k,v,c)=>`  <span class="k">"${k}"</span>: <span class="${c}">${c==='s'?'"'+esc(v)+'"':v??'null'}</span>`;
-      p.hidden=false;p.innerHTML=`<pre style="margin:0;white-space:pre-wrap"><span class="p">$</span> cat ${esc(r.id)}.json   <button class="close" data-close style="background:none;border:0;color:inherit;cursor:pointer">[q]</button>\n<span class="p">{</span>\n${[kv('title',r.t,'s'),kv('status',r.st,'s'),kv('episodes',r.ep,'n'),kv('aired',r.ea,'n'),kv('manga',r.ms,'s'),kv('chapters',r.ch,'n'),kv('volumes',r.vo,'n'),kv('answer',B.ans(r),'s')].join(',\n')}\n<span class="p">}</span></pre>`;p.focus({preventScroll:true});}else p.hidden=true;};},
+I.terminal={searchCol:'left',searchLook:'grep',mount(){stage.innerHTML='<div class="t-wrap"><div class="t-head"><span>~/catalog</span><span></span></div><div class="t-list" role="listbox" aria-label="catalog"></div></div><div class="t-pane" role="dialog" aria-modal="true" tabindex="-1" hidden></div>';
+  const ls=$('.t-list');ls.style.overflowAnchor='none';ls.addEventListener('click',(e)=>{const r=e.target.closest('.t-row');if(r){B.via='pointer';B.set({focus:r.dataset.id});B.openFocused();}});
+  this.render=(p)=>{const L=B.items(),rowEl=(id)=>ls.querySelector(`.t-row[data-id="${CSS.escape(id||'')}"]`),top=(id)=>{const r=rowEl(id);return r?r.getBoundingClientRect().top-ls.getBoundingClientRect().top:null;};
+    if(!ls.firstChild||'q' in p||'sort' in p||p.density||p.resize){const a=top(B.focus);$('.t-head span:last-child').textContent=L.length+' series';
+      ls.innerHTML=L.map((r,i)=>`<div class="t-row" role="option" aria-selected="false" data-id="${esc(r.id)}"><span class="ix">${String(i+1).padStart(3,'0')}</span><span class="nm">${B.hl(r.t)}</span><span><span class="num">ep:${r.ea??'—'}</span> · <span class="num">ch:${r.ch??'—'}</span></span></div>`).join('')||'<div class="empty">grep: no match</div>';
+      const b=top(B.focus);if(a!=null&&b!=null)ls.scrollTop+=b-a;}
+    ls.querySelectorAll('.t-row.on').forEach((r)=>{r.classList.remove('on');r.setAttribute('aria-selected','false');});
+    const f=rowEl(B.focus);if(f){f.classList.add('on');f.setAttribute('aria-selected','true');if(B.via==='key'){const a=f.offsetTop,b=a+f.offsetHeight-ls.clientHeight;if(ls.scrollTop>a)ls.scrollTop=a;else if(ls.scrollTop<b)ls.scrollTop=b;}}
+    const pn=$('.t-pane');ls.inert=!!B.open;if(B.open){const r=row(B.open),kv=(k,v,c)=>`  <span class="k">"${k}"</span>: <span class="${c}">${c==='s'?'"'+esc(v)+'"':v??'null'}</span>`;
+      pn.hidden=false;pn.innerHTML=`<pre style="margin:0;white-space:pre-wrap"><span class="p">$</span> cat ${esc(r.id)}.json   <button class="close" data-close style="background:none;border:0;color:inherit;cursor:pointer">[q]</button>\n<span class="p">{</span>\n${[kv('title',r.t,'s'),kv('status',r.st,'s'),kv('episodes',r.ep,'n'),kv('aired',r.ea,'n'),kv('manga',r.ms,'s'),kv('chapters',r.ch,'n'),kv('volumes',r.vo,'n'),kv('read_from',B.ans(r),'s')].join(',\n')}\n<span class="p">}</span></pre>`;pn.focus({preventScroll:true});}else pn.hidden=true;};},
   keys:{PageDown:()=>B.move(Math.floor($('.t-list').clientHeight/24)),PageUp:()=>B.move(-Math.floor($('.t-list').clientHeight/24))}};
 I.abyss={mount(){stage.innerHTML='<div class="a-scroll"><div class="a-col"></div></div><div class="a-fog"></div><div class="a-gauge" aria-hidden="true"></div><div class="dlg" role="dialog" aria-modal="true" tabindex="-1" hidden></div>';
   const sc=$('.a-scroll'),col=$('.a-col');col.addEventListener('click',(e)=>{const r=e.target.closest('.a-row');if(r){B.set({focus:r.dataset.id});B.openFocused();}});
@@ -233,7 +269,7 @@ I.abyss={mount(){stage.innerHTML='<div class="a-scroll"><div class="a-col"></div
     if(DEPTH[pid]){applyTokens(depthTokens(pid,d));const n=DEPTH[pid].names,k=Math.min(n.length-1,Math.floor(d*n.length));$('.a-gauge').innerHTML=n.map((s,i)=>`<div class="${i===k?'on':''}">${i===k?'▸ ':'  '}${esc(s)}</div>`).join('')+`<div>${Math.round(d*1000*(n.length))} m</div>`;}else $('.a-gauge').innerHTML='';
     const half=sc.clientHeight/2;col.innerHTML=`<div style="height:${half-22}px"></div>`+L.map((r,i)=>`<div class="a-row${i===fi?' on':''}" data-id="${esc(r.id)}">${B.hl(r.t)}</div>`).join('')+`<div style="height:${half-22}px"></div>`;
     sc.scrollTop=fi*44;const dl=$('.dlg');sc.inert=!!B.open;sc.classList.toggle('dim',!!B.open);if(B.open){dl.hidden=false;dl.innerHTML=card(row(B.open));dl.focus({preventScroll:true});}else dl.hidden=true;};}};
-I.tankobon={per:12,mount(){stage.innerHTML='<div class="k-spread"><section class="pg"></section><section class="pg"></section></div><div class="dlg k-panel" role="dialog" aria-modal="true" tabindex="-1" hidden></div>';
+I.tankobon={per:12,searchCol:'left',mount(){stage.innerHTML='<div class="k-spread"><section class="pg"></section><section class="pg"></section></div><div class="dlg k-panel" role="dialog" aria-modal="true" tabindex="-1" hidden></div>';
   const sp=$('.k-spread');sp.addEventListener('click',(e)=>{const r=e.target.closest('li');if(r){B.set({focus:r.dataset.id});B.openFocused();}});
   this.render=()=>{const L=B.items(),pg0=sp.firstElementChild,li=parseFloat(getComputedStyle(app).getPropertyValue('--text-factor'))*15*1.5+4,dens=Math.max(4,Math.floor((pg0.clientHeight-64)/li)),fi=Math.max(0,L.findIndex((r)=>r.id===B.focus)),spread=Math.floor(fi/(dens*2));I.tankobon.per=dens;
     [...sp.children].forEach((pg,j)=>{const start=(spread*2+j)*dens,part=L.slice(start,start+dens);pg.innerHTML=`<ol>${part.map((r,i)=>`<li class="${r.id===B.focus?'on':''}" data-id="${esc(r.id)}"><span class="no">${start+i+1}</span><span class="t">${B.hl(r.t)}</span></li>`).join('')}</ol><div class="folio">${part.length?'— '+(spread*2+j+1)+' —':''}</div>`;});
@@ -253,17 +289,18 @@ const sys=()=>{const id=app.dataset.interface,R=REG[id],p=PAL[app.dataset.theme]
 <table>${ROLES.map((k)=>`<tr><td><span class="sw" style="background:var(--${k})"></span></td><td>${k}</td></tr>`).join('')}</table>
 <p style="margin-top:12px">Data: the 341 public series, read from the live catalog on 2026-12-10. Prototype: each interface's motion and look are first drafts (RM51).</p>`;};
 let cur=null;
-const use=()=>{const id=app.dataset.interface;applyPalette();cur=I[id];cur.mount();sys();cur.render();};
-B.subs.push(()=>{cur?.render();state();});
+const use=()=>{const id=app.dataset.interface;applyPalette();cur=I[id];$('#search').dataset.col=cur.searchCol||'center';$('#search').dataset.look=cur.searchLook||'live';q.placeholder=cur.searchLook==='grep'?'grep the catalog':'';stage.innerHTML='';cur.mount();sys();cur.render({});};
+B.subs.push((p)=>{cur?.render(p);state();});
 const state=()=>{const L=B.items(),f=row(B.focus),o=row(B.open);$('#st').innerHTML=`<span class="k">query</span> <span class="s">"${esc(B.q)}"</span> · <span class="n">${L.length}</span> of <span class="n">${B.rows.length}</span> · <span class="k">focus</span> <span class="s">${esc(f?.t??'—')}</span> · <span class="k">open</span> <span class="s">${esc(o?.t??'—')}</span>`;
-  app.classList.toggle('searching',B.active);$('#hint').hidden=!!(B.q||B.active);};
+  app.classList.toggle('searching',B.active);$('#hint').style.display=(B.q||B.active)?'none':'';};
+$('#hint').addEventListener('click',()=>q.focus());
 const pi=$('#pi'),pp=$('#pp'),pa=$('#pa'),pd=$('#pd');
 pi.innerHTML=Object.entries(REG).map(([k,v])=>`<option value="${k}">${esc(v.label)}</option>`).join('');
 const fillPal=()=>{const allowed=pa.checked?Object.keys(PAL):REG[app.dataset.interface].palettes;pp.innerHTML=allowed.map((k)=>`<option value="${k}">${esc(PAL[k].label)}</option>`).join('');if(!allowed.includes(app.dataset.theme))app.dataset.theme=allowed[0];pp.value=app.dataset.theme;};
 pi.addEventListener('change',()=>{app.dataset.interface=pi.value;if(!pa.checked)app.dataset.theme=REG[pi.value].palettes[0];fillPal();use();});
 pp.addEventListener('change',()=>{app.dataset.theme=pp.value;use();});
 pa.addEventListener('change',()=>{fillPal();use();});
-pd.addEventListener('change',()=>{app.dataset.density=pd.value;use();});
+pd.addEventListener('change',()=>{app.dataset.density=pd.value;cur.render({density:true});sys();});
 const q=$('#q');
 q.addEventListener('input',()=>B.set({q:q.value}));
 q.addEventListener('focus',()=>B.set({active:true}));q.addEventListener('blur',()=>B.set({active:false}));
@@ -275,12 +312,12 @@ document.addEventListener('keydown',(e)=>{const t=e.target,editable=t!==q&&(t.ma
   if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();q.focus();q.select();return;}
   if(e.key==='Escape'){e.preventDefault();if(B.open){B.close();(cur.noDialog?null:q.matches(':focus')?q:document.body);return;}if(document.activeElement===q){if(q.value){q.value='';B.set({q:''});}else q.blur();return;}if(B.q){q.value='';B.set({q:''});q.focus();}return;}
   if(editable)return;
-  const own=cur.keys&&cur.keys[e.key];if(own&&!B.open&&!(t===q&&e.key.startsWith('Arrow')&&B.q)){e.preventDefault();own();return;}
+  const own=cur.keys&&cur.keys[e.key];if(own&&!B.open&&t!==q){e.preventDefault();own();return;}
   if(B.open&&!cur.noDialog){if(e.key==='Tab'){const d=stage.querySelector('[role=dialog]:not([hidden])'),f=[...d.querySelectorAll('button')];if(f.length){e.preventDefault();f[0].focus();}}return;}
   if(e.key==='ArrowDown'){e.preventDefault();B.move(1);}else if(e.key==='ArrowUp'){e.preventDefault();B.move(-1);}
-  else if(e.key==='Enter'){e.preventDefault();if(B.open&&cur.noDialog)B.close();else B.openFocused();}
+  else if(e.key==='Enter'){e.preventDefault();if(cur.noDialog&&cur.isOpen?.(B.focus))cur.toggle(B.focus);else B.openFocused();}
   else if((e.key==='ArrowLeft'||e.key==='ArrowRight')&&B.q&&t!==q){e.preventDefault();q.focus();}});
-addEventListener('resize',()=>cur?.render());
+addEventListener('resize',()=>cur?.render({resize:true}));
 fetch('series.json').then((r)=>{if(!r.ok)throw new Error(r.status);return r.json();}).then((rows)=>{B.rows=rows;fillPal();use();B.set({focus:rows[0]?.id});})
   .catch((err)=>{$('#st').textContent='the catalog did not load ('+err.message+')';});
 }

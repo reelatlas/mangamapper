@@ -62,3 +62,24 @@ about the theme labs of 2026-09-02 (`theming` branch, never merged).
   672 forced states, 0 differences. The signed-in library's forms are not rendered by the proof; the CSS reading
   covers them, and no old name is left in `src/`.
 - `CLAUDE.md` ▸ "Where this project differs from the kit" loses its F14 row: no color token names a hue.
+
+## My notes on the prototype, and round 2
+
+My notes, 2026-12-10, in full in the transcript and by interface under `docs/PLAN.md` RM49 (look notes under RM51).
+What they changed in the contract (`docs/interfaces.md`): the search is shared logic with a look each interface
+owns, the field's the live homepage's and terminal's the grep line ("in terms of like, the logic and interaction, it
+should be the same"); your place is kept through an open, a fold, a sort, a filter and a switch ("we don't want the
+user to lose their position unless ... that's like the intention"); an interface's views and how it opens a series
+are its own, tankōbon's a manga page; each interface is built from its lab; the field is today's homepage whole;
+the series summary at list time (RM52).
+
+Round 2 of the prototype (same link): the field's search line as the live homepage draws it, terminal's as a grep
+line; plain and terminal change rows in place and hold the focused row through a change; plain's columns fixed by
+kind; each plain row opens and folds on its own; the answer column named "read from"; a digit typed in search
+stays a digit. The check grew to 42 a browser, all passing in Chromium and WebKit; the readings: the focused row
+moved 0 to 0.5 px through an open, a close and a sort; a sort moved no column; a row clicked under an open row stayed
+put (619.5 to 619.5), where the first build moved it 291 px.
+
+Found, not changed: the live search's text is 14 px, and iOS Safari zooms into a field under 16 px (kit K100), so on
+my iPhone the live search zooms when tapped. The prototype uses 16 px on a touch screen; the live fix is a look of
+mine to rule.

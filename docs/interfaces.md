@@ -56,6 +56,22 @@ What a person picks as a "theme" is one entry of the registry: an interface and 
   unless an interface declares its own for one of them.
 - **Shared parts** (the strip, the position label, the legend, the status chip, the keycaps) never ask which
   interface or palette is on (F27). Only an interface's own components know they are that interface.
+- **The search** is shared logic with a look each interface owns. The query, ⌘K, the Esc ladder, the keys that
+  walk the list from the search field, and what is filtered are the same in every interface; how the line is drawn
+  is the interface's. The field's is the live homepage's (`docs/components/catalog-field.md` §1 and §7): the
+  magnifier in the cursor gutter at its live size, no placeholder words, the ⌘K keycaps resting on the line where
+  the caret lands, gone once search is active or holds text. Terminal's is the prototype's grep line. The others'
+  are mine to settle. My notes of 2026-12-10: the field's search "closer to" the live one; "the way you designed it
+  could be really cool for like terminal"; "in terms of like, the logic and interaction, it should be the same".
+- **Your place is kept.** An open, a fold, a sort, a filter or a switch of interface never moves what the person is
+  looking at, unless moving them is the point: the hook keeps the focused series' distance from the top of its
+  scroller across every change, and each interface restores it after it draws. A row that opens or folds is
+  changed in place, never by redrawing the list (kit F79); focus moves with `preventScroll` (F89); a fold's
+  target place is worked out before it shuts (K14); a table's columns are as wide as their kind, so a sort or a
+  filter moves no column (F118). A key that moves the focus scrolls only enough to keep it in view. My note of
+  2026-12-10: "we don't want the user to lose their position unless, you know, that's like the intention".
+- **The series summary** every collapsed row can show without opening it: the honest answer and the strip in
+  little (the lab's plain and terminal both draw it). Today the list carries neither (§8, RM52).
 
 ## 4. The keyboard, shared and per interface
 
@@ -74,14 +90,34 @@ The field's suite (`docs/components/catalog-field.md` §7) becomes the default k
   default meaning. A test reads each declaration against the table above (never, may add, may claim).
 - An open series is a dialog in every interface that opens one over the list: it takes focus, traps Tab, makes
   the list behind it inert, and gives focus back on close (the field's three pieces, WAI-ARIA dialog). An
-  interface that opens a series in place (plain) keeps focus on the row and needs none of that.
-- Every key yields to an editable field, as today.
+  interface that opens a series in place (plain) keeps focus on the row and needs none of that; there each row
+  opens and folds on its own, and the shared open series is the last one opened. One open row at a time cannot keep
+  the clicked row under the pointer near the top of a list: folding the row above pulls it up with no scroll room to
+  give back (291 px, measured in the prototype, 2026-12-10).
+- Every key yields to an editable field, as today, and an interface's own keys never fire from the search field:
+  a digit typed into a search is a digit (the prototype's first round sorted the table instead).
+- Single keys an interface adds (plain's column sorts) work only while focus is out of a text field, as GitHub's
+  and Gmail's do; ⌘ with a digit is the browser's own tab switch and is not offered.
 
 ## 5. What an interface owns
 
 Its catalog view, how a series opens (a takeover, a row that expands, a page turned to), its motion and its own
 constants (the field's `ROW_H`, `FOCUS_LOCK`: rulings, not tokens), and its atmosphere. Its files live together
 (`src/interfaces/<id>/`). Motion is the interface's, carries no information, and stops under reduced motion.
+
+- **Its views.** An interface may have more than one way to show the catalog, declared in its registry entry and
+  kept in the browser's state: tankōbon's index and its visual reading through panels; plain's comfortable and
+  compact rows. A view is the interface's own; density stays the shared setting.
+- **How a series opens is its own, and can be a whole page.** The shared card is the series' content (the facts,
+  the strip, the position lookup), never its frame: the field opens it in a takeover, plain in its row, terminal in
+  a pane under the buffer, tankōbon as a manga page, never a pop-up card.
+- **Each interface is built from its lab, not from the prototype.** The labs (`theming` branch, `docs/labs/` once
+  merged in RM46) hold every value and motion law: abyss's strata colors and its scroll, ascent eased slower than
+  descent, and its atmosphere a palette; tankōbon's tone, gutter, skew and grain. The prototype of RM44 tested the
+  shared logic only and simplified every look.
+- **The field is today's homepage, whole**: its A–Z rail on the right, the watermark letter on the left, the
+  decode, the glide and takeover, the focus lock. RM47 lifts out its logic only, proven unmoved, so all of it stays
+  as it is live.
 
 ## 6. The tests every interface passes
 
@@ -92,6 +128,9 @@ One suite, run against every registry entry at status built or shipped, on the s
 - every strip segment states its type and zone
 - the keymap: ⌘K, Esc's ladder, Enter, ↑ and ↓ do what §4 says
 - a switch of interface keeps the query, the focused series and the open series
+- an open, a fold, a sort and a filter keep the focused series within a pixel of where it was on screen, and a
+  sort or a filter moves no column; measured in a browser, not reasoned (F79, F118)
+- a digit typed in the search field reaches the field, whatever keys the interface adds
 - each palette it allows fills every color role and passes its contrast pairs and the episode types'
   color-vision check (F23; the `theming` branch's `check-palette`)
 - the computed style of every shared page is unmoved by adding an interface (the kit's `proof.mjs`)
@@ -119,9 +158,10 @@ One suite, run against every registry entry at status built or shipped, on the s
   with their reason (F119), when the first interface that draws one is built.
 - The strip's hatch may show fewer than two stripes on a gap of one or two chapters (the lab's open item):
   measured on real data before the first interface that redraws the strip.
-- **The answer is not in the list.** The chapter to read from is worked out per series, from its mapping, only
-  when a card opens; the catalog list carries no answer (`series.continue_from_chapter` is reading guidance the UI
+- **The answer is not in the list, nor the strip.** The chapter to read from is worked out per series, from its mapping, only
+  when a card opens; the catalog list carries no answer and no episode types (`series.continue_from_chapter` is reading guidance the UI
   does not read, set on 85 of 341). An interface whose main column is the answer (plain) needs it for every row at
-  list time: a stored or batch-derived answer per series, written by the same code the card uses (`P2`). Found
-  building the prototype, 2026-12-10; it goes with RM12's derived continue line.
+  list time: a stored or batch-derived answer per series, written by the same code the card uses (`P2`); and
+  plain's and terminal's collapsed rows draw the strip in little, which needs each series' episode types at list
+  time too. Found building the prototype, 2026-12-10: RM52.
 - Tankōbon's direction (pages right to left, text left to right) is my call when it is built.

@@ -40,13 +40,21 @@ Ready to start, in order.
 - **RM47 The catalog browser lifted out**: the search, focus, open and keyboard logic of `Index.tsx` and `CatalogField.tsx` into one hook (`useCatalogBrowser`), the field's look and motion left in the field; proven unmoved. Done when: the field renders from the hook and the proof reads 0.
 - **RM48 The interface registry and its suite**: `data-interface`, components loaded only when picked, and the tests every interface passes (`docs/interfaces.md` §6). Done when: the field passes the suite as the first registered interface.
 - **RM49 The interfaces built, one at a time**: plain first (a sortable table, the control the others must beat), then terminal, tankōbon, abyss; each from its lab onto the browser hook, its palettes checked. Done when: each is built and I have used it; each is offered when I say.
+  - My notes on the prototype, 2026-12-10, by interface (the contract's rules are in `docs/interfaces.md` §3 to §6):
+    - plain: the strip in little on every collapsed row, as the lab has it ("so you can just understand a lot even in the collapse state"); the answer column named for what it is; the columns themselves still mine to settle; the opened series as the lab's horizontal key and value groups or as the field's card, mine to pick; sorts by key; nothing jolts on an open, a fold, a sort or a scroll.
+    - terminal: the strip in little on each row; the pane under the buffer kept ("a cool interaction"); how its close key reads, later.
+    - abyss: its motion and the surface-to-depth changes carried over from the lab and improved ("intentional ideas to kind of match Made in Abyss").
+    - tankōbon: its visual view, reading through panels, and its index view; an opened series as a manga page, never a pop-up card ("missing the cool parts").
+    - field: today's homepage whole, rail, watermark letter and motion included.
 - **RM50 The strip's zone rule gets a ledger id**: "texture belongs to zone, never to type", with the `data-zone` and `data-type` check, by `/add-rule`; and the hatch on a gap of one or two chapters measured on real data. Done when: the rule has an id and an audit, and the hatch reading is recorded.
+- **RM52 The series summary at list time**: the honest answer (the chapter to read from, fully adapted, or no manga source) and the strip in little for every series, written by the same code the card uses (`P2`), so plain and terminal can show them on a collapsed row; goes with RM12's derived continue line (`docs/interfaces.md` §8). Done when: the catalog list carries both and an audit holds them equal to what the card shows.
 
 ## Later
 
 Wanted, not shaped yet.
 
 - **RM51 Each interface's look and motion explored** (my words of 2026-12-10: "flexibility in how we handled different animations/motions/really aesthetic ideas ... as a much later roadmap item"): a sandbox an interface for its motion, atmosphere and materials, on the contract of `docs/interfaces.md`. Done when: each interface's look is my pick from its sandbox.
+  - My look notes of 2026-12-10, parked here: give each interface "its own life and its own character, so it just feels really unique"; abyss's motion and depth improved from the lab; tankōbon's manga-page feel; the search line's look is settled (the live homepage's) and is not reopened here.
 - **RM12 The UI chip pass**: first the assemble lift into a shared module so `audit-ui-truth.ts` stops hand-mirroring buildMapping; then the derived continue line and its three-part note, the T24 volume label, the upcoming-schedule note, the release and watch-order sort, the React-hooks findings, the 820 kB chunk, listbox semantics. Done when: the pass ships and the UI-truth duplication is gone.
 - **RM13 The permanence lock pass and the full re-evaluation**: finished series I sign are locked (permanence_candidate 53), after the UI pass shows the data is complete; old rulings are re-checked from a worklist of rulings whose ruled-on date predates their rule's last amendment. Done when: the candidates are locked or set aside and the worklist is empty.
 - **RM14 The extras programme**: the related-works ledger (733 rows, 518 standing pending), in my ruled order: research prep, films first, films as entries on my picks, owner triage, step 3. Done when: no row stands pending without a ruling.

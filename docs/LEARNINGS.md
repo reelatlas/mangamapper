@@ -190,4 +190,13 @@ Audited: 2026-12-08 at 52f71aaa, through "2026-12-08: A commit of part of the tr
 
 **Promoted:** `docs/restructure/2026-12-10-r31-level-with-kit.md` ▸ "The harness, and what it holds still", and its scripts in `docs/restructure/2026-12-10-r31/`; true of any project with a built, routed or data-fed page: proposed for kit `tooling/proof.mjs` and F126 as a question for the kit's session (whether the tool should hold transitions in its forced states, take a theme by class, and wait for the network), not a fix from here. in the kit: kit frontend F126, refined; the tool holding such an app still by itself is on the kit's roadmap under R32 (carried 2026-12-10, claude-kit 83cb994)
 
+### 2026-12-10: A list keeps your place through a sort too, and one open row at a time cannot
+
+- The interface prototype's plain table jolted on every open, fold and sort: it redrew the whole list on each change, scrolled the focused row into view each time, and let its columns size to their rows. The kit already forbids all three (F79, F89, F118); the build had not read them.
+- Rebuilt by those rules, a check measured each case: through an open, a fold and a sort the focused row moved 0 to 0.5 px, and a sort moved no column. A sort is not in F79's words: the place kept there is the focused row's distance from the top of its scroller, held across the rebuild.
+- One case no scroll can hold: with one open row at a time, clicking a row below an open one folds the first and pulls the clicked row up 291 px; near the top of the list there is no scroll to give back. Each row opening and folding on its own keeps the row under the pointer (619.5 to 619.5 px).
+- What I do now: a list holds the focused item's place through a sort and a filter as through an open; a list that opens rows in place lets each open on its own; and the check measures the clicked row's place, not the focused one only.
+
+**Promoted:** `docs/interfaces.md` §3 and §4 (your place is kept; plain's rows open on their own), and its check in `docs/interfaces-prototype/check.mjs`; true of any project: proposed for kit frontend F79 (a sort and a filter keep the focused item's place; one open row at a time breaks F79 near the top of a list). kit: pending
+
 Tidied: 2026-12-08 at 5aab47d8, full (fixed 52, for Sean 10, logged 3)
