@@ -72,7 +72,7 @@ Tokens: src/index.css (90 named values).
 | --text-heading-3 | 600 18px/1.25 var(--font-mono) | src/index.css |
 | --text-label | 400 var(--text-xs)/var(--text-xs--line-height) var(--font-mono) | src/index.css |
 | .text-2xl | Tailwind's default `--text-2xl`; worn 1 time in 1 file | Tailwind's default theme |
-| .text-base | Tailwind's default `--text-base`; worn 1 time in 1 file | Tailwind's default theme |
+| .text-base | Tailwind's default `--text-base`; worn 4 times in 3 files | Tailwind's default theme |
 | .text-lg | Tailwind's default `--text-lg`; worn 1 time in 1 file | Tailwind's default theme |
 | .text-sm | Tailwind's default `--text-sm`; worn 96 times in 30 files | Tailwind's default theme |
 | .text-xl | Tailwind's default `--text-xl`; worn 3 times in 1 file | Tailwind's default theme |
