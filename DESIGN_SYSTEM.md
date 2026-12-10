@@ -19,7 +19,7 @@ When a component or a new layout drifts from a rule here, either fix the compone
 
 ### 1.1 Color tokens
 
-All colors are HSL CSS custom properties in [src/index.css](src/index.css), consumed via Tailwind (`bg-background`, `text-syntax-key`, …). `:root` **is the dark theme** — dark is the default and only active theme. A `.light` class exists but nothing ever applies it (no theme toggle); treat light mode as unsupported until we decide otherwise.
+All colors are HSL CSS custom properties in [src/index.css](src/index.css), consumed via Tailwind (`bg-background`, `text-syntax-key`, …). A palette fills every color role on `:root` and `[data-theme='<id>']`; the palettes are registered in [src/interfaces/registry.ts](src/interfaces/registry.ts) and set before the first paint ([docs/interfaces.md](docs/interfaces.md)). One palette ships, `syntax`, and it is dark; there is no light palette.
 
 #### Core palette (roles)
 
@@ -52,7 +52,7 @@ The five-color "syntax highlighting" scale is what makes the app feel like code.
 | `syntax-keyword` | **Special words** — keys of their own (About's), the ticker, brackets |
 | `syntax-mark` | **Rare accent** — use sparingly (TripleArrow) |
 
-**Rule:** when writing any key/value UI text, color the key `syntax-key` or `muted-foreground`, string values `syntax-string`, numeric values `syntax-number`. Never invent a new token name (named for hues until 2026-12-10, RM45).
+**Rule:** when writing any key/value UI text, color the key `syntax-key` or `muted-foreground`, string values `syntax-string`, numeric values `syntax-number`. Never invent a new token name.
 
 #### The episode-type palette (SYNTAX_V1, 2026-08-21)
 
@@ -77,7 +77,7 @@ Dedicated `--type-*` tokens; `manga_only` keeps its OWN (`--type-manga`: hatch, 
 
 `border-dashed` + `border-border` is the single most identifiable visual signature. Cards, buttons, inputs, headers, footers, empty states — all dashed. Hover/active states may switch `border-dashed → border-solid` (`.cmd-button` pattern) or recolor to `primary`/`accent`.
 
-**Interior dividers ruling (2026-08-19):** dashed borders frame *containers and controls* — they are **not** used as horizontal dividers between data regions inside a card. Separation inside a card is **spacing only**, via the **card rhythm tokens** (`--spacing-<where>`, each a number of the base unit; `--space-*` until 2026-12-10), applied as **per-seam `mt-*` utilities** (`mt-region`, `mt-tight`), not a uniform column gap. Never raw spacing numbers between card regions.
+**Interior dividers ruling (2026-08-19):** dashed borders frame *containers and controls* — they are **not** used as horizontal dividers between data regions inside a card. Separation inside a card is **spacing only**, via the **card rhythm tokens** (`--spacing-<where>`, each a number of the base unit), applied as **per-seam `mt-*` utilities** (`mt-region`, `mt-tight`), not a uniform column gap. Never raw spacing numbers between card regions.
 
 | Rhythm token | The seam it sets |
 |---|---|

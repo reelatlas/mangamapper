@@ -282,3 +282,11 @@ Aesthetic/UI exploration is still to come — behavior below is settled.
 - AnimeDetail page still uses pre-merge patterns (own totals/inputs, text legend) — reconcile with the card system in the polish pass.
 - Strip double-height (`h-3`) is a trial; needle overhang & zone tint may want tuning with it.
 - Aesthetic/UI exploration pass for the whole expanded card: NOT started (deliberately).
+
+## 2026-12-10: the tidy brings three lines up to date (one palette, set by the registry since RM46; two names' history)
+
+All colors are HSL CSS custom properties in [src/index.css](src/index.css), consumed via Tailwind (`bg-background`, `text-syntax-key`, …). `:root` **is the dark theme** — dark is the default and only active theme. A `.light` class exists but nothing ever applies it (no theme toggle); treat light mode as unsupported until we decide otherwise.
+
+**Rule:** when writing any key/value UI text, color the key `syntax-key` or `muted-foreground`, string values `syntax-string`, numeric values `syntax-number`. Never invent a new token name (named for hues until 2026-12-10, RM45).
+
+**Interior dividers ruling (2026-08-19):** dashed borders frame *containers and controls* — they are **not** used as horizontal dividers between data regions inside a card. Separation inside a card is **spacing only**, via the **card rhythm tokens** (`--spacing-<where>`, each a number of the base unit; `--space-*` until 2026-12-10), applied as **per-seam `mt-*` utilities** (`mt-region`, `mt-tight`), not a uniform column gap. Never raw spacing numbers between card regions.
