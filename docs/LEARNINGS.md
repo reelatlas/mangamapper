@@ -179,7 +179,7 @@ Audited: 2026-12-08 at 52f71aaa, through "2026-12-08: A commit of part of the tr
 - No element wore either, so nothing on screen moved, but the build the proof read was not the build the gate committed. The record's own sentence about the two classes generated them again until it stopped spelling them.
 - What I do now: a rename's proof is read against the build the gate makes with every doc of the commit in the tree, and that build's CSS is compared with the proven one before the push (`docs/restructure/2026-12-10-r31-level-with-kit.md` ▸ "What stands behind it"). Tailwind's own mechanism for this is `@source not` on the docs; adding it changes the built CSS, so it is an offer, not part of this pass.
 
-**Promoted:** `docs/restructure/2026-12-10-r31-level-with-kit.md` ▸ "What stands behind it"; true of any project on Tailwind 4 (a doc's words are build input; a proof reads the build with the docs in the tree, or the docs are kept out with `@source not`): proposed for kit `practices/pitfalls.md` ▸ tailwind, beside K137, and F126's way of proving a rename. kit: pending
+**Promoted:** `docs/restructure/2026-12-10-r31-level-with-kit.md` ▸ "What stands behind it"; true of any project on Tailwind 4 (a doc's words are build input; a proof reads the build with the docs in the tree, or the docs are kept out with `@source not`): proposed for kit `practices/pitfalls.md` ▸ tailwind, beside K137, and F126's way of proving a rename. in the kit: kit pitfalls K150, refined (carried 2026-12-10, claude-kit 83cb994)
 
 ### 2026-12-10: The kit's proof reads a single-page app only once it holds still
 
@@ -188,6 +188,6 @@ Audited: 2026-12-08 at 52f71aaa, through "2026-12-08: A commit of part of the tr
 - One Piece's detail page closed headless Chrome's connection twice before any reading; a shorter series stood in.
 - What I do now: the control read comes first and each of its differences is given a cause before the rename is run, never an allowance.
 
-**Promoted:** `docs/restructure/2026-12-10-r31-level-with-kit.md` ▸ "The harness, and what it holds still", and its scripts in `docs/restructure/2026-12-10-r31/`; true of any project with a built, routed or data-fed page: proposed for kit `tooling/proof.mjs` and F126 as a question for the kit's session (whether the tool should hold transitions in its forced states, take a theme by class, and wait for the network), not a fix from here. kit: pending
+**Promoted:** `docs/restructure/2026-12-10-r31-level-with-kit.md` ▸ "The harness, and what it holds still", and its scripts in `docs/restructure/2026-12-10-r31/`; true of any project with a built, routed or data-fed page: proposed for kit `tooling/proof.mjs` and F126 as a question for the kit's session (whether the tool should hold transitions in its forced states, take a theme by class, and wait for the network), not a fix from here. in the kit: kit frontend F126, refined; the tool holding such an app still by itself is on the kit's roadmap under R32 (carried 2026-12-10, claude-kit 83cb994)
 
 Tidied: 2026-12-08 at 5aab47d8, full (fixed 52, for Sean 10, logged 3)
