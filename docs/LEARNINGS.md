@@ -173,4 +173,21 @@ Audited: 2026-12-08 at 52f71aaa, through "2026-12-08: A commit of part of the tr
 
 **Promoted:** `docs/restructure/2026-12-08-r30-level-with-kit.md` ▸ My calls 15; `docs/PLAN.md` RM41; true of any project (several sessions gating at once on one machine turn timeouts into failures; the suite's duration against its usual, with the load, is the reading that tells load from a flaky test): proposed for kit `practices/testing-gates-and-shipping.md`, beside T30, and the `orchestrate` skill where it starts a session a repo on one machine. in the kit: kit testing T30, and the `orchestrate` skill §5 (carried 2026-12-08, claude-kit R31)
 
+### 2026-12-10: Tailwind builds CSS from the names a doc writes down
+
+- The R31 rename was proven on a build, then its docs were written, and the next build differed: Tailwind 4 scans every file the repo does not ignore, the design doc and the run's record too. A utility's name in backticks in a doc became a utility rule in the built CSS (two, while the design doc spelled out the region spacing's gap class and the label style's class), and a theme variable named in a doc became a declaration on the root (`--text-body--font`, `--text-heading-3--font`, once the record named them).
+- No element wore either, so nothing on screen moved, but the build the proof read was not the build the gate committed. The record's own sentence about the two classes generated them again until it stopped spelling them.
+- What I do now: a rename's proof is read against the build the gate makes with every doc of the commit in the tree, and that build's CSS is compared with the proven one before the push (`docs/restructure/2026-12-10-r31-level-with-kit.md` ▸ "What stands behind it"). Tailwind's own mechanism for this is `@source not` on the docs; adding it changes the built CSS, so it is an offer, not part of this pass.
+
+**Promoted:** `docs/restructure/2026-12-10-r31-level-with-kit.md` ▸ "What stands behind it"; true of any project on Tailwind 4 (a doc's words are build input; a proof reads the build with the docs in the tree, or the docs are kept out with `@source not`): proposed for kit `practices/pitfalls.md` ▸ tailwind, beside K137, and F126's way of proving a rename. kit: pending
+
+### 2026-12-10: The kit's proof reads a single-page app only once it holds still
+
+- `tooling/proof.mjs` serves files from git and reads two frames after load. This app is built, routed in the browser and fed from Supabase after load, so the proof read nothing useful until the harness gave it: the built app as files, one page a route (the route set by `history.replaceState` before the app starts), and a load held until the network had been quiet 1.5 s.
+- The control read (`--null`) then failed in 7 of 28 readings and most forced states, all of it the harness: the light theme (a class here, not `data-theme`) and every forced hover and focus were read mid-fade, the scramble used `Math.random`, the jump rail's lit letter came from a scroll engine, and the 404 page logs a console error by design. Held on both sides alike (transitions off, a seeded random, the rail set apart, that one log line dropped), the control read 0 and the rename read 0.
+- One Piece's detail page closed headless Chrome's connection twice before any reading; a shorter series stood in.
+- What I do now: the control read comes first and each of its differences is given a cause before the rename is run, never an allowance.
+
+**Promoted:** `docs/restructure/2026-12-10-r31-level-with-kit.md` ▸ "The harness, and what it holds still", and its scripts in `docs/restructure/2026-12-10-r31/`; true of any project with a built, routed or data-fed page: proposed for kit `tooling/proof.mjs` and F126 as a question for the kit's session (whether the tool should hold transitions in its forced states, take a theme by class, and wait for the network), not a fix from here. kit: pending
+
 Tidied: 2026-12-08 at 5aab47d8, full (fixed 52, for Sean 10, logged 3)

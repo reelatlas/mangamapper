@@ -70,4 +70,6 @@ session's scratch folder). Each held thing is held on both sides alike:
 ## Commits
 
 - `755e35c7` docs: the design inventory written again by the kit's tool
-- the rename, its docs and this record (the commit after it)
+- `d7b2649d` chore: design tokens renamed onto the kit's vocabulary (the rename, its docs, this record)
+- pushed together at 10:16:04 UTC, Thursday: clear of `refresh-afl` at :40 and the daily 08:10, 09:20 and 09:50 runs (`docs/runbook.md` §2); neither commit touches `supabase/` or `scripts/`, so no function bundle changed. https://mangamapper.vercel.app then served `index-Ba82z09l.css`, the gate's build.
+- the two lessons and this line (the commit after it)
