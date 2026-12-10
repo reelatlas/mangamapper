@@ -95,7 +95,6 @@ Wanted, not shaped yet.
   - `cron-auth.test.ts`'s first runner import gets its own allowance, and test files leave the lib hash, with the next lib change (the R30 record ▸ My calls 15)
   - eslint's `no-unused-vars` is off; `noUnusedLocals` holds locals and imports in `src/` only (`tsconfig.scripts.json` and `tsconfig.node.json` leave it off: 30 in 16 files under `scripts/ingest`, counted 2026-12-08), and nothing holds an unused export or parameter
   - the gate the README names ends in `npm run system:census` and the Profile's does not (RM10)
-  - `DESIGN_SYSTEM.md` stands at 99% of its number (23,936 of 24,000 bytes, the tidy of 2026-12-10): pruned before its next rule lands, what is history moved word for word to `DESIGN_LOG.md` and proven as a partition (kit docs D8, frontend F108)
   - Done when: each is fixed, has its own item, or is dismissed by me.
 
 ## Parked

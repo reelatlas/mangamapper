@@ -33,7 +33,7 @@ practice stands. The form is the kit's, the same in every project
 | a source trap (a source that lies) | `.claude/agents/research-agent.md` |
 | a pipeline trap | `.claude/skills/apply-batch/SKILL.md` ▸ "Traps this pipeline has actually hit" |
 | a choice between options, with its reasons | the ledger record's ruled by and on, and its `docs/changelog.md` entry (no `docs/decisions/` here) |
-| a look, a token, a component | the rule in `DESIGN_SYSTEM.md` (held to 24,000 bytes), how it was reached as a dated entry in `DESIGN_LOG.md`; a value only in `src/index.css`; the list of parts is `docs/DESIGN-INVENTORY.md`, written by the kit's `inventory.py` |
+| a look, a token, a component | the rule in its part of `DESIGN_SYSTEM/` (the index `DESIGN_SYSTEM.md` says which; each part held to 24,000 bytes), how it was reached as a dated entry in `DESIGN_LOG.md`; a value only in `src/index.css`; the list of parts is `docs/DESIGN-INVENTORY.md`, written by the kit's `inventory.py` |
 | a way into an account (Supabase, Vercel, a source's API), what getting in took | `docs/architecture.md` ▸ "5. Where things run" (no "Access" section yet) |
 | where the work stands, what awaits me | `docs/STATE.md` |
 | this machine: a path, a permission, what breaks | the kit's `docs/MACHINES.md` |
@@ -163,7 +163,7 @@ Audited: 2026-12-08 at 52f71aaa, through "2026-12-08: A commit of part of the tr
 - It was found only because the next call edited the same line of the design doc. Both went back in `1c1a23e6`, before anything was pushed; no part wears either, so no pixel moved in between.
 - "No rule reads it" shows a token is unread today, not that taking it out changes nothing. A token that overrides a framework's default is read against what its name resolves to once it is gone, and the design doc is searched for the token's name before it is listed as dead.
 
-**Promoted:** `DESIGN_SYSTEM.md` ▸ "Shadows are nearly banned" (it already says what the two are for); `src/index.css`, the comment at `--shadow-2xs` (that nothing reads them and why they stay, added at the audit of 2026-12-10); `docs/restructure/2026-12-08-r30-level-with-kit.md` ▸ My calls 3 and 13; true of any project (before an unread token is removed, read what its name falls back to, and search the design doc for it): proposed for kit `practices/frontend-and-design-system.md`, beside F16, and the `tidy` skill's line on unused tokens. in the kit: kit frontend F125, and the `tidy` skill's checklist ▸ "Tokens and values" (carried 2026-12-08, claude-kit R31)
+**Promoted:** `DESIGN_SYSTEM/foundations.md` ▸ "Shadows are nearly banned" (it already says what the two are for); `src/index.css`, the comment at `--shadow-2xs` (that nothing reads them and why they stay, added at the audit of 2026-12-10); `docs/restructure/2026-12-08-r30-level-with-kit.md` ▸ My calls 3 and 13; true of any project (before an unread token is removed, read what its name falls back to, and search the design doc for it): proposed for kit `practices/frontend-and-design-system.md`, beside F16, and the `tidy` skill's line on unused tokens. in the kit: kit frontend F125, and the `tidy` skill's checklist ▸ "Tokens and values" (carried 2026-12-08, claude-kit R31)
 
 ### 2026-12-08: A test timeout on a loaded machine is read as load before it is read as a flaky test
 

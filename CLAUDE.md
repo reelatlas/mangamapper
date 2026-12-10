@@ -173,7 +173,7 @@ homes:
   findings: docs/FINDINGS.md
   plan: docs/PLAN.md (its ids are RM<n>: R<n> is a ledger family here)
   architecture: docs/architecture.md
-  design: DESIGN_SYSTEM.md (rules; its history: DESIGN_LOG.md)
+  design: DESIGN_SYSTEM.md (the index; its rules in DESIGN_SYSTEM/, a part for each kind of work; its history: DESIGN_LOG.md)
   research: docs/restructure/
   rules: CLAUDE.md "Hard invariants" (the ledger of record is docs/rules.md, generated from scripts/ingest/lib/ledger/ and held by ledger:check)
 tokens: src/index.css

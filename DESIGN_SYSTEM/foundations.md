@@ -1,0 +1,92 @@
+Part of [DESIGN_SYSTEM.md](../DESIGN_SYSTEM.md), the index; holds §1 and §1.1 to §1.4, §1.6: color, type, radius and elevation, borders and the card rhythm, utilities. Read for a token, a color, type, a border, a spacing, a utility class.
+
+## 1. Foundations
+
+### 1.1 Color tokens
+
+All colors are HSL CSS custom properties in [src/index.css](../src/index.css), consumed via Tailwind (`bg-background`, `text-syntax-key`, …). A palette fills every color role on `:root` and `[data-theme='<id>']`; the palettes are registered in [src/interfaces/registry.ts](../src/interfaces/registry.ts) and set before the first paint ([docs/interfaces.md](../docs/interfaces.md)). One palette ships, `syntax`, and it is dark; there is no light palette.
+
+#### Core palette (roles)
+
+| Token | Usage rule |
+|---|---|
+| `background` | Page ground. Warm-dark charcoal. |
+| `foreground` | Default body text. |
+| `card` | Card surfaces — one step lighter than bg. |
+| `popover` | Floating surfaces — two steps lighter. |
+| `primary` | Terminal cyan-blue. Interactive emphasis, focus ring. |
+| `accent` | Terminal green. Success, "active", hover-reveal color. |
+| `secondary` | Muted gray fills. |
+| `muted` | Subtle backgrounds (scrollbar track, wells). |
+| `muted-foreground` | De-emphasized text: labels, hints, timestamps, `//` comments. |
+| `destructive` | Terminal red. Delete actions, errors. |
+| `border` | All borders (always paired with `border-dashed` — see 1.4). |
+| `border-strong` | The focused instrument's solid border (the expanded card). |
+| `input` | Input borders/fills. |
+| `ring` | Focus ring = primary. |
+
+#### Syntax scale (the brand palette)
+
+The five-color "syntax highlighting" scale is what makes the app feel like code. Defined in [src/index.css](../src/index.css) (`--syntax-*`, bridged in `@theme`). Each is named for its role, which is what a part picks by:
+
+| Token | Semantic role (JSON metaphor) |
+|---|---|
+| `syntax-key` | **Keys / labels** — `title:`, `status:`, section headers (dominant) |
+| `syntax-string` | **String values** — titles, names, timestamps |
+| `syntax-number` | **Numbers** — ranks, counts, episode numbers |
+| `syntax-keyword` | **Special words** — keys of their own (About's), the ticker, brackets |
+| `syntax-mark` | **Rare accent** — use sparingly (TripleArrow) |
+
+**Rule:** when writing any key/value UI text, color the key `syntax-key` or `muted-foreground`, string values `syntax-string`, numeric values `syntax-number`. Never invent a new token name.
+
+#### The episode-type palette (SYNTAX_V1, 2026-08-21)
+
+Dedicated `--type-*` tokens; `manga_only` keeps its OWN (`--type-manga`: hatch, band and chip). **Ruling: episode-type encodings use ONLY `--type-*` / `bg-type-*` / `text-type-*` — never the semantic colors** (accent = airing, amber = jump-flash fallback, destructive = error; the old palette borrowed all three and failed protanopia). All 10 pairs are machine-validated for color-vision deficiency; the result stands in the token file's comment. Documented deviation: brighter than the dataviz lightness band (punchy strip fills are the point — standing ruling).
+
+### 1.2 Typography
+
+- **One family for everything:** `IBM Plex Mono` → `JetBrains Mono` → system mono. `sans`, `serif`, and `mono` in `@theme` all resolve to this stack — the monospace look is total and intentional.
+- Weights loaded: 400 / 500 / 600 / 700.
+- Scale in practice: `text-xs` for chrome (labels, hints, badges, terminal headers), `text-sm` for body/controls, `text-base`–`text-lg` for titles, larger only on the detail page hero.
+- Tracking: `0em`, the default; no token.
+- **Named text styles** (named 2026-12-08, the kit's names since 2026-12-10, kit frontend F119, F130): `--text-label` (= `text-xs`), `--text-body` (= `text-sm`, values and body), `--text-heading-3` (the card title, 18px semibold on 1.25), each `--text-<role>` with its attributes in `@theme` and `--text-<role>--font`, the whole style in one value, at the values these rules already set. No part wears one yet: type is still set by Tailwind classes. Wearing them, and a gate that refuses any other size, is `RM40`.
+
+**Card type scale (2026-08-19):** inside a card, *labels* (`anime`, `manga`, `ep`/`vol`/`ch`, `episode_list`, the expanded/collapsed controls) are `text-xs tracking-wider`; *values/body* (`ep:1122/—`, `vol:108 · ch:1092`, lookup readout, every episode-list row and section-header line) are `text-sm tabular-nums`. One size per row — hierarchy by color, never size (the meta-row rule, generalized). Badges carry their own component scale.
+
+### 1.3 Radius & elevation
+
+- `--radius` — near-sharp corners everywhere. This is a signature choice; do not round further.
+- **Shadows are nearly banned.** `2xs`/`xs` are literally `none`; the only sanctioned use is floating Radix content. Depth comes from surface lightness steps (bg → card → popover) and borders, not shadows.
+
+### 1.4 Borders — the strongest motif
+
+`border-dashed` + `border-border` is the single most identifiable visual signature. Cards, buttons, inputs, headers, footers, empty states — all dashed. Hover/active states may switch `border-dashed → border-solid` (`.cmd-button` pattern) or recolor to `primary`/`accent`.
+
+**Interior dividers ruling (2026-08-19):** dashed borders frame *containers and controls* — they are **not** used as horizontal dividers between data regions inside a card. Separation inside a card is **spacing only**, via the **card rhythm tokens** (`--spacing-<where>`, each a number of the base unit), applied as **per-seam `mt-*` utilities** (`mt-region`, `mt-tight`), not a uniform column gap. Never raw spacing numbers between card regions.
+
+| Rhythm token | The seam it sets |
+|---|---|
+| `--spacing-loose` (`mt-loose`, 24px) | the card header/title block → its content |
+| `--spacing-region` (`mt-region`, 16px) | between content regions: legend → episode list |
+| `--spacing-tight` (`mt-tight`, 12px) | pairs that read as one unit: positions → strip, strip → its legend |
+| `--spacing-label` (`mb-label`, 4px) | an icon+label caption → the single line it labels (anime/manga → their values) |
+| `--spacing-label-block` (`pb-label-block`, 8px) | a block label → the frame it captions (`episode_list` → the list); a label over a whole frame earns 2× |
+
+Labels always sit closer to their content than any region seam (proximity), but never tighter than 4px.
+
+### 1.6 Custom utility classes ([src/index.css](../src/index.css))
+
+Shared class lists are `@utility` blocks in the stylesheet. Use the utility, never re-implement it at a call site.
+
+| Class | What it does |
+|---|---|
+| `terminal-header` | Dashed bottom border + xs muted mono text — the standard card header |
+| `meta-row` | The meta-row contract (§6): one baseline, gap-only spacing, the baseline strut |
+| `card-print` / `card-in` | The card print entrance (motion №15) |
+| `title-glow` | The card title's phosphor accent — the card's ONE |
+| `no-spinner` | Native number spinners off where steppers are component-owned (`StepperInput`) |
+| `animate-row-pulse` | EpisodeList row flash after a lookup/strip-driven jump: an opacity-only overlay in the row's OWN type color (amber only as the no-context fallback); off under reduced motion |
+| `section-band-*` | Section headers: the type color washed over the OPAQUE card surface (sticky headers must occlude scrolling rows — the tint is composited, never transparent) |
+| `animate-glyph-push` | The catalog watermark letter's re-entry (motion №13) |
+
+---
