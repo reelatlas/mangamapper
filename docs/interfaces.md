@@ -154,6 +154,12 @@ One suite, run against every registry entry at status built or shipped, on the s
 - **Abyss's fixed colors fail on its pale surface.** Its five type colors and its key color stay the same at
   every depth while the ground moves from pale green to near black, so near the surface they fall under 3:1 (seen in
   the prototype, 2026-12-10). A depth palette's contrast test runs at every stratum, not at one.
+- **Today's palette and the kit's floors** (read by `src/interfaces/palettes.test.ts`, 2026-12-10): four pairs sit
+  under their floor, each a look of the live site and mine to rule: destructive text on the popover 4.16 and the
+  destructive button's own text 3.66 (text, 4.5:1); the dashed border on the page 1.72 and the focused card's
+  border 1.71 (a part of the interface, 3:1). The test names them and fails on any new one.
+- **No palette declares `color-scheme` yet** (kit F26): declaring `dark` turns the browser's own scrollbars and
+  menus dark too, a change of look, mine to rule.
 - Materials (grain, tone dots, glow, a raised edge) take names this project owns, written down as differences
   with their reason (F119), when the first interface that draws one is built.
 - The strip's hatch may show fewer than two stripes on a gap of one or two chapters (the lab's open item):

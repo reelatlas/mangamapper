@@ -3,6 +3,7 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import path from "path";
+import { prepaintScript } from "./src/interfaces/registry.ts";
 
 // https://vite.dev/config/
 export default defineConfig({
@@ -10,7 +11,15 @@ export default defineConfig({
     host: "::",
     port: 8080,
   },
-  plugins: [tailwindcss(), react()],
+  plugins: [
+    tailwindcss(),
+    react(),
+    // the palette is set before the first paint, by a script made from the registry (kit F24, F25)
+    {
+      name: "palette-prepaint",
+      transformIndexHtml: (html) => html.replace("<!-- palette-prepaint -->", `<script>${prepaintScript()}</script>`),
+    },
+  ],
   resolve: {
     alias: {
       "@": path.resolve(import.meta.dirname, "./src"),

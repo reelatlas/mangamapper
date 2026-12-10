@@ -315,7 +315,10 @@ layer(base);
 */
 
 @layer base {
-  :root {
+  /* The palette syntax, the default (kit F26: a default targets :root); every palette fills every role in
+     src/interfaces/registry.ts COLOR_ROLES, checked by src/interfaces/palettes.test.ts (F23). */
+  :root,
+  [data-theme='syntax'] {
     /* Terminal dark theme - slightly warm dark */
     --background: 220 13% 8%;
     --foreground: 210 17% 82%;
@@ -396,39 +399,6 @@ layer(base);
     --font-mono: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     
     --spacing: 0.25rem;
-  }
-
-  /* Light mode - inverted terminal */
-  .light {
-    --background: 60 5% 96%;
-    --foreground: 220 13% 15%;
-
-    --card: 0 0% 100%;
-    --card-foreground: 220 13% 15%;
-
-    --popover: 0 0% 100%;
-    --popover-foreground: 220 13% 15%;
-
-    --primary: 199 89% 40%;
-    --primary-foreground: 0 0% 100%;
-
-    --secondary: 220 9% 90%;
-    --secondary-foreground: 220 13% 25%;
-
-    --muted: 220 9% 92%;
-    --muted-foreground: 220 9% 45%;
-
-    --accent: 142 70% 35%;
-    --accent-foreground: 0 0% 100%;
-
-    --destructive: 0 72% 50%;
-    --destructive-foreground: 0 0% 100%;
-
-    --border: 220 9% 80%;
-    --border-strong: 220 9% 76%;
-    --input: 220 9% 85%;
-    --ring: 199 89% 40%;
-
   }
 }
 

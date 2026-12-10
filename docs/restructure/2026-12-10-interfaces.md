@@ -83,3 +83,20 @@ put (619.5 to 619.5), where the first build moved it 291 px.
 Found, not changed: the live search's text is 14 px, and iOS Safari zooms into a field under 16 px (kit K100), so on
 my iPhone the live search zooms when tapped. The prototype uses 16 px on a touch screen; the live fix is a look of
 mine to rule.
+
+## RM46: the palette switch
+
+- `1664b73c`: the `theming` branch merged (26 files added, nothing deleted; the built CSS and JS byte for byte the
+  shipped ones). Its checker read `--type-anime`, gone since 2026-12-08 when anime-original stopped being a type:
+  `2375e8d6` brings it to the four colors the app has, re-bases its bar (ΔE2000 13.8 to 14.1, ΔE76 19.9 to 20.7)
+  and puts it in the gate (`npm run palette:check`). Every lab candidate passes against the new bar but phosphor,
+  the ruled exception (49%).
+- The registry (`src/interfaces/registry.ts`): the color roles, the palette `syntax`, the interface `field`, the
+  storage key; the pre-paint script is made from it at build time (`vite.config.ts`), so no id is written twice.
+- The palette test (`src/interfaces/palettes.test.ts`): every role filled, the contrast pairs, the default on
+  `:root`, the script's choice of id. Four pairs under their floor are named for me (`docs/interfaces.md` §8).
+- The proof, the shipped theme only (the removed `.light` block was never applied): 14 readings, 11,604 elements,
+  232 forced states, 0 differences; the one element added, the pre-paint script, named as new; the A–Z rail set
+  apart on the home and card pages, its lit letter differing between loads of the same build (seen in the control
+  read).
+- Not done, by my answer: a palette picker on the live site.
