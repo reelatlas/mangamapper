@@ -67,6 +67,9 @@ session's scratch folder). Each held thing is held on both sides alike:
   differed between two loads of the same build.
 - The 404 page's own `console.error` line is dropped, since the proof fails on any console error.
 
+The rule it taught: the control read comes first, and each difference in it is given a cause before the rename
+runs, never an allowance (7 of 28 readings here, all the harness; kit frontend F126).
+
 ## Commits
 
 - `755e35c7` docs: the design inventory written again by the kit's tool

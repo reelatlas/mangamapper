@@ -388,7 +388,8 @@ layer(base);
     /* Sharp corners for terminal look */
     --radius: 0.125rem;
 
-    /* Shadows - minimal for terminal look */
+    /* Shadows - minimal for terminal look. 2xs and xs are read by no part and are not dead:
+       they hold Tailwind's own default shadows off (kept, my call 13 of the R30 record; kit F125). */
     --shadow-2xs: none;
     --shadow-xs: none;
     --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.3);
