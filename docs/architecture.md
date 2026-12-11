@@ -21,8 +21,9 @@ The homepage draws the catalog through an **interface** the page carries
 (`data-interface`; the contract is `docs/interfaces.md`, built at RM48):
 `src/interfaces/registry.ts` holds every interface and palette id, the
 pre-paint script and each interface's keys and views; each interface lives in
-`src/interfaces/<id>/` (today only `field/`, the homepage's scroll), a chunk
-of its own loaded by `src/main.tsx` before the first render. `src/pages/Index.tsx`
+`src/interfaces/<id>/` (today only `field/`, the homepage's scroll). The
+default interface is bundled with the page; any other is a chunk of its own,
+loaded when picked. `src/pages/Index.tsx`
 owns the data (`useCatalogList`) and the catalog browser
 (`src/hooks/useCatalogBrowser.ts`) and hands both to the picked interface.
 Two import boundaries hold it, a lint rule

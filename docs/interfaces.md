@@ -25,18 +25,21 @@ What a person picks as a "theme" is one entry of the registry: an interface and 
 - The registry is one module (`src/interfaces/registry.ts`), the only place an id is written (F25). Each entry:
   `id`, `label`, `status` (concept, prototype, built, shipped: F111), the palettes it allows and its default, its
   key additions (§4), its views (§5), and its component, loaded only when picked. Built at RM48: the component is
-  the folder's `index.tsx`, found by Vite's glob, a chunk of its own that `src/main.tsx` loads before the first
-  render (`loadInterface`), so the page draws whole as it did when the field was in the main bundle; `React.lazy`
-  is the way in when it was not loaded first. `src/pages/Index.tsx` keeps the data and the browser and hands them
-  to the interface (`InterfaceProps`). The field is the first entry: status shipped, palette syntax, no keys of
+  the folder's `index.tsx`. The default interface is bundled with the page (an eager Vite glob, a static import in
+  the build), as the field was before RM48, so every visitor's first render waits on nothing new; any other is a
+  chunk of its own, loaded when picked through `React.lazy`. `src/pages/Index.tsx` keeps the data and the browser
+  and hands them to the interface (`InterfaceProps`) in a slot: a Suspense under the header, and a boundary that
+  shows `interface_unavailable` when a chunk fails to load, logged with its id, its retry loading it again (the
+  registry forgets a failed load). The field is the first entry: status shipped, palette syntax, no keys of
   its own, one view (`scroll`).
 - A palette is named for itself (`syntax`, `phosphor`, `duotone`, `blueprint`, `daylight`, `light`, `dark`,
   `contrast`, `shonen`, `seinen`, `scan`, `abyss`), never for an interface, so one palette can serve
   two interfaces. A material only one interface draws is scoped `[data-interface=x][data-theme=y]`.
 - The setting is applied before the first paint, from storage, then the default (F24): field with syntax. Built
   at RM48: the pre-paint script sets `data-interface` beside `data-theme`, each from its own key
-  (`mangamapper:interface` beside `mangamapper:palette`), an id the build does not know falling to the default.
-  No control on the live site sets either yet.
+  (`mangamapper:interface` beside `mangamapper:palette`): the stored interface when the build knows it, else the
+  default; then the stored palette only when that interface allows it, else that interface's own default. Storage
+  that throws leaves both defaults. No control on the live site sets either yet.
 
 ## 2. The layers, and who owns each
 
@@ -137,7 +140,9 @@ One suite, run against every registry entry at status built or shipped, on the s
 in the gate: the unit cases beside the registry (`src/interfaces/registry.test.ts`, `palettes.test.ts`,
 `boundaries.test.ts`) and the browser cases in `e2e/interfaces.spec.ts` (Playwright in the installed Chrome against
 `vite preview` of the build, `npm run e2e`; every Supabase read answered by `page.route` from `e2e/fixtures/`, five
-public series, one for each answer state, a filler episode, a title with a digit, one staged). Where each line
+public series, one for each answer state, a filler episode, a title with a digit, one staged; the font stylesheets
+answered with an empty sheet, and any other request off the preview server refused, failing the case; a place is
+read after `document.fonts.ready` and two frames). Where each line
 stands today, for the field:
 
 - every public series is reachable; the query filters to the same series in every interface (held: each series
@@ -151,9 +156,10 @@ stands today, for the field:
   interface; RM49)
 - an open, a fold, a sort and a filter keep the focused series within a pixel of where it was on screen, and a
   sort or a filter moves no column; measured in a browser, not reasoned (F79, F118) (the open held, by
-  `getBoundingClientRect`; the field has no fold; the sort skipped, no interface sorts yet; the filter is held as a
-  known failure: the field restarts a filtered list from its first series, so the focus leaves the series it was
-  on, until focusing a series by id lands in RM49, when the mark comes off)
+  `getBoundingClientRect`; the field has no fold; the sort skipped, no interface sorts yet; the filter's steps pass
+  as a case of their own, and its place check alone is held as a known failure: the field restarts a filtered list
+  from its first series, so the focus leaves the series it was on, until focusing a series by id lands in RM49,
+  when the mark comes off)
 - a digit typed in the search field reaches the field, whatever keys the interface adds (held)
 - each palette it allows fills every color role and passes its contrast pairs and the episode types'
   color-vision check (F23; `palettes.test.ts` and `npm run palette:check`)
@@ -177,8 +183,10 @@ stands today, for the field:
   part what it needs, the part never asks. The two import boundaries are held by the linter since RM48: a rule of
   this repo (`scripts/design/interface-boundaries.ts`, wired in `eslint.config.js`) resolves each import to its
   file, so outside `src/interfaces/` only the registry is imported and an interface's folder never imports
-  another's, whatever form the import takes; its cases, and the same imports read through the lint config, are
-  `src/interfaces/boundaries.test.ts`.
+  another's. It reads an import, an export from, a dynamic `import()` (a template's expressions read as `*`),
+  `import.meta.glob` (the registry's own excepted), and TypeScript's `typeof import()` and `import x = require()`;
+  a file beside the registry at `src/interfaces/`'s top level is named as a file and imports no interface. Its
+  cases, and the same imports read through the lint config, are `src/interfaces/boundaries.test.ts`.
 - The five hue-named colors are named for their jobs since 2026-12-10 (RM45, done): `syntax-key`, `syntax-string`,
   `syntax-number`, `syntax-keyword`, `syntax-mark`, so a palette can give each any hue.
 - Abyss's palette changes with depth (seven colors across five strata): its tokens are worked out from one
