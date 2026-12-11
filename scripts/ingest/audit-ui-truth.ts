@@ -9,7 +9,7 @@
 //   npx tsx --env-file=.env.ingest scripts/ingest/audit-ui-truth.ts
 
 import { db, selectAll } from './lib/db';
-import { namesAndOrigins } from './lib/names';
+import { namesAndOrigins, shortNamesOf } from './lib/names';
 import { c3Ahead, hasSkipLanguage } from './lib/c3';
 import { COMMUNITY_COUNT_OVERRIDES, CONTINUA_SUPPRESSED, EPISODE_TYPE_OVERRIDES, SOURCE_NUMBERING_SHIFTS, translateEpisodeNumber } from './lib/resolve';
 import { AIRDATE_REGRESSION_THRESHOLD_DAYS, airdateOrderWalk } from './lib/airdate-order';
@@ -50,7 +50,7 @@ import { RULED_DELETIONS } from './lib/rulings/deleted-series';
 import { mappingModeFor } from './lib/rulings/mapping-modes';
 
 async function main() {
-  const series = await selectAll<any>('series', 'id, afl_slug, anilist_id, source_type, source_relation, manga_status, status, start_date, end_date, aired_episodes, total_episodes, total_chapters, total_volumes, latest_known_chapters, manga_anilist_id, manga_start_chapter, mapping_mode, asterisk_review, franchise_id, visibility, mal_id, title_romanized, origin_country, source_origin_country');
+  const series = await selectAll<any>('series', 'id, afl_slug, anilist_id, source_type, source_relation, manga_status, status, start_date, end_date, aired_episodes, total_episodes, total_chapters, total_volumes, latest_known_chapters, manga_anilist_id, manga_start_chapter, mapping_mode, asterisk_review, franchise_id, visibility, mal_id, title_romanized, origin_country, source_origin_country, synonyms, short_names');
   const episodes = await selectAll<any>('episodes', 'series_id, number, type, title, air_date, format, minted_by');
   const anchors = await selectAll<any>('chapter_anchors', 'series_id, episode, chapter, start_chapter, chapters_adapted, continue_chapter, continue_kind, continue_note, continue_source, volume, source');
   const comps = await selectAll<any>('series_components', 'series_id, episode_end, episode_start, anilist_id, kind, label');
@@ -369,7 +369,8 @@ async function main() {
         const media = rawBy.get(row.anilist_id);
         if (media) {
           const want = namesAndOrigins(media, row.manga_anilist_id);
-          const off = (['title_romanized', 'origin_country', 'source_origin_country'] as const).filter((f) => (row[f] ?? null) !== want[f]);
+          const off: string[] = (['title_romanized', 'origin_country', 'source_origin_country'] as const).filter((f) => (row[f] ?? null) !== want[f]);
+          if ((row.short_names ?? []).join('|') !== shortNamesOf(row.synonyms).join('|')) off.push('short_names');
           if (off.length) classes.names_origins_drift.push(`${row.id}: ${off.map((f) => `${f} '${row[f]}' ≠ derived '${want[f]}'`).join(', ')} — run heal-names-origins`);
         }
       }

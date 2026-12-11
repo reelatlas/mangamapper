@@ -9,7 +9,7 @@
 // construction, whatever any source's continuous numbering suggests.
 
 import { windowedEnd } from './window';
-import { namesAndOrigins } from './names';
+import { namesAndOrigins, shortNamesOf } from './names';
 import { db, selectAll } from './db';
 import { mediaByIds, type AniListMedia } from './anilist';
 import { stageAniList, searchTextFor } from './resolve';
@@ -193,6 +193,7 @@ export function aggregate(chain: AniListMedia[], aflSlug: string | null, fallbac
     title_native: head.title.native,
     ...namesAndOrigins(head, manga?.id ?? null), // RM59: the romanized title and both origins
     synonyms: dedupBy(chain.flatMap((m) => m.synonyms), (s) => s),
+    short_names: shortNamesOf(chain.flatMap((m) => m.synonyms)), // RM60
     cover_url: head.coverImage.extraLarge,
     cover_color: head.coverImage.color,
     banner_url: head.bannerImage,

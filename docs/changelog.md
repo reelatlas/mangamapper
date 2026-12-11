@@ -1154,6 +1154,11 @@
    19-23 / 39 (chain_source) and 18 / 93-95 (AFL's loose Mixed bucket),
    beelzebub 15 / 26-28 / 51, rurouni TV ep 95 (identity). Batch 22 opens on
    the boruto follow-up (lanes I + C) with the batch-21 tooling copied.
+166. ✅ **RM60 — SHORT NAMES STORED, ABBREVIATIONS SEARCHED (2026-12-10; Sean's yes)**: migration `20261211010000_series_short_names`
+    adds `series.short_names text[]`, derived by `lib/names.ts#shortNamesOf` (2 tests) from the row's synonyms (two to six letters or
+    digits), written by both resolvers, re-applied by `heal-names-origins.ts` (57 changed, then 0) and held by `names_origins_drift`; the
+    app reads it instead of every synonym (21 KB gzip less a visit). Edges rebuilt (P3), deployed with the push.
+
 165. ✅ **RM59 — EVERY SERIES CARRIES ITS ROMANIZED TITLE AND BOTH ORIGINS (2026-12-10; Sean's yes, "Yes, write them"; the dry run
     `docs/restructure/2026-12-10-rm59/`)**: migration `20261211000000_series_names_origins` adds `series.title_romanized`, `origin_country`,
     `source_origin_country` (ISO 3166-1 alpha-2, checked), source-neutral names per Sean's RM58 note; one derivation,

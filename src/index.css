@@ -219,6 +219,15 @@ layer(base);
   text-shadow: 0 0 2px hsl(var(--syntax-string) / 0.18);
 }
 
+/* text etched into a surface: the muted ink sunk toward the card, with a hairline of light under it, as letters cut
+   into a plate catch a little light on their lower edge; for a line that should read as part of the card more than as
+   text on it (the card's years and origin, RM59; my note, 2026-12-10: "an even more muted/faded color so it feels like
+   it's etched into card"). Below the 4.5 text floor on purpose (S68): 2.8 : 1 on the card, measured 2026-12-10. */
+@utility text-etched {
+  color: color-mix(in srgb, hsl(var(--muted-foreground)) 62%, hsl(var(--card)));
+  text-shadow: 0 1px 0 hsl(0 0% 100% / 0.06);
+}
+
 /* a status that is news (airing, upcoming, hiatus) glows in its own color in the list, so it is spotted while scrolling
    (RM56, my note of 2026-12-10: "maybe adding a slight glow or luminescence ... to give a little more pop"; S68) */
 @utility status-glow {

@@ -177,7 +177,7 @@ export const AnimeCard = ({ anime: listItem, onClose }: AnimeCardProps) => {
                       </div>
                     )}
                     {(years || originLine(anime, mapping?.sourceType)) && (
-                      <div className="text-xs text-muted-foreground mt-0.5 whitespace-nowrap">
+                      <div className="text-xs text-etched mt-1 whitespace-nowrap">
                         {[years, originLine(anime, mapping?.sourceType)].filter(Boolean).join(' · ')}
                       </div>
                     )}

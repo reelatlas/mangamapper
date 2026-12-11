@@ -3,7 +3,7 @@
 // Resolution rules live in docs/data-pipeline.md §2.
 
 import { db, fileFlag, fileFlagOnce, selectAll } from './db';
-import { namesAndOrigins } from './names';
+import { namesAndOrigins, shortNamesOf } from './names';
 import { adoptByIdentity } from './adoption';
 import { contentHash } from './hash';
 import { aniListStructural } from './anilist';
@@ -655,6 +655,7 @@ export async function resolveSeries(runId: number, slug: string): Promise<{ epis
     title_native: media.title.native,
     ...namesAndOrigins(media, manga?.id ?? null), // RM59: the romanized title and both origins
     synonyms: media.synonyms,
+    short_names: shortNamesOf(media.synonyms), // RM60
     cover_url: media.coverImage.extraLarge,
     cover_color: media.coverImage.color,
     banner_url: media.bannerImage,

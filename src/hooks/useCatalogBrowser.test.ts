@@ -106,12 +106,18 @@ describe('the filter and the order', () => {
     expect(subtextOf({ title: 'Bravo', nativeTitle: null })).toBeNull();
   });
 
-  it('matches an abbreviation by the initials of consecutive words, three letters or more (RM60)', () => {
+  it('matches an abbreviation by the initials of consecutive words, two letters only as the first words (RM60)', () => {
     expect(initialsRanges('Dragon Ball Z', 'dbz')).toEqual([[0, 1], [7, 8], [12, 13]]);
     expect(initialsRanges('Hunter x Hunter (2011)', 'hxh')).toEqual([[0, 1], [7, 8], [9, 10]]);
     expect(initialsRanges('Demon Slayer: Kimetsu no Yaiba', 'kny')).toEqual([[14, 15], [22, 23], [25, 26]]);
-    expect(initialsRanges('Attack on Titan', 'at')).toBeNull(); // two letters match too much
+    expect(initialsRanges('Dragon Ball Super', 'db')).toEqual([[0, 1], [7, 8]]); // two letters: the first two words
+    expect(initialsRanges('Attack on Titan', 'ot')).toBeNull(); // two letters, not the first words
     expect(initialsRanges('Attack on Titan', 'att')).toBeNull(); // not consecutive initials
+    // leeway: single letters apart read as the abbreviation they spell; words stay words
+    expect(initialsRanges('Hunter x Hunter', 'h x h')).toEqual([[0, 1], [7, 8], [9, 10]]);
+    expect(initialsRanges('Dragon Ball Z', 'd.b.z')).toEqual([[0, 1], [7, 8], [12, 13]]);
+    expect(initialsRanges('Dragon Ball Z', 'd-b-z')).toEqual([[0, 1], [7, 8], [12, 13]]);
+    expect(initialsRanges('Dragon Ball Z', 'dragon ball')).toBeNull();
   });
 
   it('ranks an abbreviation after "starts with" and lights its letters, a short form too (RM60)', () => {

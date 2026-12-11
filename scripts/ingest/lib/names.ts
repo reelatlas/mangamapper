@@ -33,3 +33,21 @@ export function namesAndOrigins(
     source_origin_country: country(node?.countryOfOrigin),
   };
 }
+
+/**
+ * The short forms fans use for a series (RM60, my yes of 2026-12-10): the synonyms that are two to six letters or
+ * digits and nothing else ("JJK", "HxH", "SnK", "OPM2"), in their order, once each, case aside. The one formula every
+ * source's synonyms pass through, so a source added later feeds the same field the same way (RM58). The search reads
+ * them as abbreviations; the initials of a title's words need no list and match as typed.
+ */
+export function shortNamesOf(synonyms: readonly (string | null | undefined)[] | null | undefined): string[] {
+  const out: string[] = [];
+  const seen = new Set<string>();
+  for (const raw of synonyms ?? []) {
+    const n = raw?.trim();
+    if (!n || !/^[A-Za-z0-9]{2,6}$/.test(n) || seen.has(n.toLowerCase())) continue;
+    seen.add(n.toLowerCase());
+    out.push(n);
+  }
+  return out;
+}

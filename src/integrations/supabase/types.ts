@@ -694,6 +694,7 @@ export type Database = {
           title_native: string | null
           origin_country: string | null
           source_origin_country: string | null
+          short_names: string[]
           title_romanized: string | null
           total_chapters: number | null
           total_episodes: number | null
@@ -749,6 +750,7 @@ export type Database = {
           title_native?: string | null
           origin_country?: string | null
           source_origin_country?: string | null
+          short_names?: string[]
           title_romanized?: string | null
           total_chapters?: number | null
           total_episodes?: number | null
@@ -804,6 +806,7 @@ export type Database = {
           title_native?: string | null
           origin_country?: string | null
           source_origin_country?: string | null
+          short_names?: string[]
           title_romanized?: string | null
           total_chapters?: number | null
           total_episodes?: number | null

@@ -75,17 +75,30 @@ export const subtextOf = (s: Pick<AnimeSeries, 'title' | 'nativeTitle' | 'romani
 
 /** A run of letters or digits in a name, with where it starts. */
 const wordsOf = (name: string) => [...name.matchAll(/[\p{L}\p{N}]+/gu)].map((m) => ({ at: m.index ?? 0, w: m[0] }));
-/** A query an abbreviation can be: three to eight letters or digits, no space (fewer matches too much). */
-const ABBREVIATION = /^[\p{L}\p{N}]{3,8}$/u;
+/** A query an abbreviation can be: two to eight letters or digits, no space (two only as a title's first words). */
+const ABBREVIATION = /^[\p{L}\p{N}]{2,8}$/u;
+
+/**
+ * A query typed as single letters apart ("h x h", "d.b.z", "d-b-z") read as the abbreviation it spells ("hxh"); any
+ * other query as it is, so words stay words (my note, 2026-12-10: "some leeway with how the abbreviations are typed").
+ */
+export const abbreviationOf = (q: string) => {
+  const parts = q.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  return parts.length > 1 && parts.every((p) => [...p].length === 1) ? parts.join('') : q;
+};
 
 /**
  * Where a query matches a name by its initials (RM60, my yes of 2026-12-10: "dbz" lights the D, B and Z of Dragon
  * Ball Z): each character the first of one word, the words one after another, anywhere in the name; null otherwise.
  */
-export const initialsRanges = (name: string, q: string): [number, number][] | null => {
+export const initialsRanges = (name: string, typed: string): [number, number][] | null => {
+  const q = abbreviationOf(typed);
   if (!ABBREVIATION.test(q)) return null;
   const words = wordsOf(name);
-  for (let s = 0; s + q.length <= words.length; s++) {
+  // two letters match only the name's first two words ("db": Dragon Ball), so they do not fish initials out of the
+  // middle of unrelated titles (my note, 2026-12-10: "shouldn't db trigger dragon ball series too")
+  const last = q.length === 2 ? 0 : words.length - q.length;
+  for (let s = 0; s <= last && s + q.length <= words.length; s++) {
     let ok = true;
     for (let k = 0; k < q.length && ok; k++) ok = words[s + k].w[0].toLowerCase() === q[k];
     if (ok) return Array.from({ length: q.length }, (_, k) => [words[s + k].at, words[s + k].at + 1] as [number, number]);
@@ -111,8 +124,10 @@ const lettersRanges = (name: string, q: string): [number, number][] | null => {
 };
 
 /** A series' short forms the query is (AniList's short synonyms, "JJK", "HxH"), case aside; the digits may follow. */
-const isShortForm = (s: Pick<AnimeSeries, 'shortNames'>, q: string) =>
-  ABBREVIATION.test(q) && !!s.shortNames?.some((n) => n.toLowerCase() === q);
+const isShortForm = (s: Pick<AnimeSeries, 'shortNames'>, typed: string) => {
+  const q = abbreviationOf(typed);
+  return ABBREVIATION.test(q) && !!s.shortNames?.some((n) => n.toLowerCase() === q);
+};
 
 /** How a query matches one name, as the ranges to light: its run of letters, else its initials. */
 export const nameRanges = (name: string | null | undefined, q: string): [number, number][] | null => {
@@ -130,8 +145,9 @@ export const matchesOf = (s: AnimeSeries, q: string, names: Names = 'all') => {
   if (!q) return { title: null, sub: null };
   const sub = names === 'english' ? null : subtextOf(s);
   const short = names === 'all' && isShortForm(s, q);
-  const title = nameRanges(s.title, q) ?? (short ? lettersRanges(s.title, q) : null);
-  const subR = sub ? (nameRanges(sub, q) ?? (short && !title ? lettersRanges(sub, q) : null)) : null;
+  const a = abbreviationOf(q);
+  const title = nameRanges(s.title, q) ?? (short ? lettersRanges(s.title, a) : null);
+  const subR = sub ? (nameRanges(sub, q) ?? (short && !title ? lettersRanges(sub, a) : null)) : null;
   return { title, sub: subR };
 };
 

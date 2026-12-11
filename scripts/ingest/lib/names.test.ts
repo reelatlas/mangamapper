@@ -1,6 +1,6 @@
 // RM59 — namesAndOrigins, pure
 import { describe, expect, it } from 'vitest';
-import { namesAndOrigins } from './names';
+import { namesAndOrigins, shortNamesOf } from './names';
 
 const media = (over: Record<string, unknown> = {}) =>
   ({
@@ -22,5 +22,13 @@ describe('namesAndOrigins (RM59)', () => {
   it('stores no country that is not an ISO code, and no blank romanized title (P6)', () => {
     const odd = namesAndOrigins(media({ countryOfOrigin: 'Japan', title: { romaji: '  ', english: null, native: null } }), null);
     expect(odd).toEqual({ title_romanized: null, origin_country: null, source_origin_country: null });
+  });
+});
+
+describe('shortNamesOf (RM60)', () => {
+  it('keeps the synonyms of two to six letters or digits, once each, in order', () => {
+    expect(shortNamesOf(['Jujutsu Kaisen Season 2', 'JJK', 'jjk', 'JJK2', '呪術廻戦', 'J', 'Re:Zero', 'TooLongName'])).toEqual(['JJK', 'JJK2']);
+    expect(shortNamesOf(['HxH', 'SnK', 'AoT'])).toEqual(['HxH', 'SnK', 'AoT']);
+    expect(shortNamesOf(null)).toEqual([]);
   });
 });
