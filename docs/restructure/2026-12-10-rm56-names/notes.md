@@ -43,4 +43,4 @@ catalog: one interactive page, two switches, the search ranked as I ruled in eve
 
 | version | date | what changed | my words | ruled out | shot | open |
 |---|---|---|---|---|---|---|
-| v1 | 2026-12-10 | nine takes, row A/B/C by lead 1/2/3, on the real catalog | awaiting me | nothing yet | none kept | the published page |
+| v1 | 2026-12-10 | nine takes, row A/B/C by lead 1/2/3, on the real catalog | "we stick with 1 english only and any subtitles that also match we surface"; B, "a more subtle subtext line under the title"; the native title in its own script, then the romaji | leads 2 and 3 (a lead that swaps order), rows A and C | none kept | the published page |
