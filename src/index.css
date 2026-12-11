@@ -486,8 +486,36 @@ layer(base);
 
 /* A native title in Chinese draws its characters in Chinese forms, not the Japanese font's (RM59): the element carries
    its language (lib/origins.ts#langOf, from the anime's country), and these name IBM Plex Sans SC and TC, the family's
-   Chinese, first. They are not on Google Fonts (refused, 2026-12-10), so until the app hosts them the device's own
-   Chinese font draws; no title in the catalog is Chinese today. */
+   Chinese, first, hosted with the app (public/fonts/ibm-plex/, IBM's files and license; not on Google Fonts); a file
+   loads only when Chinese text is drawn. No title in the catalog is Chinese today. */
+@font-face {
+  font-family: 'IBM Plex Sans SC';
+  src: url('/fonts/ibm-plex/IBMPlexSansSC-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IBM Plex Sans SC';
+  src: url('/fonts/ibm-plex/IBMPlexSansSC-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IBM Plex Sans TC';
+  src: url('/fonts/ibm-plex/IBMPlexSansTC-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IBM Plex Sans TC';
+  src: url('/fonts/ibm-plex/IBMPlexSansTC-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
 :lang(zh-Hans) {
   font-family: 'IBM Plex Mono', 'IBM Plex Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
 }
