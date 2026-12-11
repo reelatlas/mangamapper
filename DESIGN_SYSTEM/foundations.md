@@ -78,6 +78,8 @@ Dedicated `--type-*` tokens; `manga_only` keeps its OWN (`--type-manga`: hatch, 
 
 Labels always sit closer to their content than any region seam (proximity), but never tighter than 4px.
 
+The ladder every spacing and height steps on is Tailwind's: one base unit (`--spacing`), 4 px, at every size; the controls are shadcn's on it (`h-10 px-4`, `h-9 px-3`), and the field's rows are whole units (`ROW_H`, `TITLE_LINE`, `LABEL_LINE` in `CatalogField.tsx`). It is the kit's standard ladder too (kit:R42, my ruling of 2026-12-10), so this project departs from nothing there.
+
 ### 1.6 Custom utility classes ([src/index.css](../src/index.css))
 
 Shared class lists are `@utility` blocks in the stylesheet. Use the utility, never re-implement it at a call site.

@@ -77,6 +77,6 @@ Tokens: src/index.css (96 named values).
 | .text-lg | Tailwind's default `--text-lg`; worn 1 time in 1 file | Tailwind's default theme |
 | .text-sm | Tailwind's default `--text-sm`; worn 96 times in 30 files | Tailwind's default theme |
 | .text-xl | Tailwind's default `--text-xl`; worn 3 times in 1 file | Tailwind's default theme |
-| .text-xs | Tailwind's default `--text-xs`; worn 141 times in 24 files | Tailwind's default theme |
+| .text-xs | Tailwind's default `--text-xs`; worn 142 times in 24 files | Tailwind's default theme |
 
 9 named text styles.
