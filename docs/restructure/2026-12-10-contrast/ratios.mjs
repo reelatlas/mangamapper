@@ -58,7 +58,7 @@ function smallest(move, grounds, floor, dir) {
 }
 
 const T = Object.fromEntries(
-  ['background', 'card', 'popover', 'destructive', 'destructive-foreground', 'border', 'border-strong'].map((n) => [n, token(n)]),
+  ['background', 'card', 'popover', 'destructive', 'destructive-foreground', 'border', 'border-strong', 'primary', 'syntax-key'].map((n) => [n, token(n)]),
 );
 
 const out = [];
@@ -103,9 +103,29 @@ row('d', 'today, on the page around the card', T['border-strong'], T.background,
 row('d', `--border-strong ${d.whole.l}% (threshold ${d.exact}%), on the card`, d.whole, T.card, 3);
 row('d', `--border-strong ${d.whole.l}%, on the page around the card`, d.whole, T.background, 3);
 
+// Round 2 (Sean, 2026-12-10): one --destructive for sign_out, the cancel button and an error's first word; (c) and
+// (d) kept as today. Each part at today's red and at 63%.
+const reds = [T.destructive, { ...T.destructive, l: 63 }];
+// the darkest-change dark text that passes on both reds, written and painted: the lightest gray that does
+let darkBoth = null;
+for (let l = T['destructive-foreground'].l; l >= 0; l--) {
+  const c = { ...T['destructive-foreground'], l };
+  if (reds.every((r) => { const x = both(c, r); return x.written >= 4.5 && x.painted >= 4.5; })) { darkBoth = c; break; }
+}
+for (const red of reds) {
+  const at = `the red ${red.l}%`;
+  row('one-red', `sign_out on the popover, ${at}`, red, T.popover, 4.5);
+  row('one-red', `cancel, white text, ${at}`, T['destructive-foreground'], red, 4.5);
+  row('one-red', `cancel, dark text ${darkBoth.l}%, ${at}`, darkBoth, red, 4.5);
+  row('one-red', `cancel, dark text 13%, ${at}`, { ...T['destructive-foreground'], l: 13 }, red, 4.5);
+  row('one-red', `error's first word on the page, ${at}`, red, T.background, 4.5);
+}
+row('red-or-blue', "error's first word in --primary, the app's blue, on the page", T.primary, T.background, 4.5);
+row('red-or-blue', "error's first word in --syntax-key, its color today, on the page", T['syntax-key'], T.background, 4.5);
+
 if (process.argv.includes('--json')) {
   console.log(JSON.stringify({ tokens: Object.fromEntries(Object.entries(T).map(([k, v]) => [k, { hsl: hsl(v), hex: hex(v) }])),
-    proposals: { a: a.whole, bRed, dark: dark.whole, darkA: darkA.whole, c: c.whole, d: d.whole }, rows: out }, null, 2));
+    proposals: { darkBoth, a: a.whole, bRed, dark: dark.whole, darkA: darkA.whole, c: c.whole, d: d.whole }, rows: out }, null, 2));
 } else {
   console.log('pair | reading | text or line | ground | ratio as written | ratio as painted (8 bit) | floor | passes');
   for (const r of out) console.log(`${r.pair} | ${r.label} | ${r.fg.hsl} ${r.fg.hex} | ${r.bg.hsl} ${r.bg.hex} | ${r.written.toFixed(2)} | ${r.painted.toFixed(2)} | ${r.floor} | ${r.passes ? 'yes' : 'no'}`);

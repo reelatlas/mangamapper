@@ -27,9 +27,22 @@
     "border-strong": {
       "hsl": "220 9% 26%",
       "hex": "#3c4048"
+    },
+    "primary": {
+      "hsl": "199 89% 70%",
+      "hex": "#6ecbf7"
+    },
+    "syntax-key": {
+      "hsl": "185 80% 60%",
+      "hex": "#47ddeb"
     }
   },
   "proposals": {
+    "darkBoth": {
+      "h": 0,
+      "s": 0,
+      "l": 10
+    },
     "a": {
       "h": 0,
       "s": 72,
@@ -331,6 +344,210 @@
       "written": 3.18,
       "painted": 3.16,
       "floor": 3,
+      "passes": true,
+      "note": ""
+    },
+    {
+      "pair": "one-red",
+      "label": "sign_out on the popover, the red 60%",
+      "fg": {
+        "hsl": "0 72% 60%",
+        "hex": "#e25050"
+      },
+      "bg": {
+        "hsl": "220 13% 14%",
+        "hex": "#1f2228"
+      },
+      "written": 4.16,
+      "painted": 4.17,
+      "floor": 4.5,
+      "passes": false,
+      "note": ""
+    },
+    {
+      "pair": "one-red",
+      "label": "cancel, white text, the red 60%",
+      "fg": {
+        "hsl": "0 0% 98%",
+        "hex": "#fafafa"
+      },
+      "bg": {
+        "hsl": "0 72% 60%",
+        "hex": "#e25050"
+      },
+      "written": 3.66,
+      "painted": 3.66,
+      "floor": 4.5,
+      "passes": false,
+      "note": ""
+    },
+    {
+      "pair": "one-red",
+      "label": "cancel, dark text 10%, the red 60%",
+      "fg": {
+        "hsl": "0 0% 10%",
+        "hex": "#1a1a1a"
+      },
+      "bg": {
+        "hsl": "0 72% 60%",
+        "hex": "#e25050"
+      },
+      "written": 4.58,
+      "painted": 4.56,
+      "floor": 4.5,
+      "passes": true,
+      "note": ""
+    },
+    {
+      "pair": "one-red",
+      "label": "cancel, dark text 13%, the red 60%",
+      "fg": {
+        "hsl": "0 0% 13%",
+        "hex": "#212121"
+      },
+      "bg": {
+        "hsl": "0 72% 60%",
+        "hex": "#e25050"
+      },
+      "written": 4.21,
+      "painted": 4.21,
+      "floor": 4.5,
+      "passes": false,
+      "note": ""
+    },
+    {
+      "pair": "one-red",
+      "label": "error's first word on the page, the red 60%",
+      "fg": {
+        "hsl": "0 72% 60%",
+        "hex": "#e25050"
+      },
+      "bg": {
+        "hsl": "220 13% 8%",
+        "hex": "#121417"
+      },
+      "written": 4.85,
+      "painted": 4.83,
+      "floor": 4.5,
+      "passes": true,
+      "note": ""
+    },
+    {
+      "pair": "one-red",
+      "label": "sign_out on the popover, the red 63%",
+      "fg": {
+        "hsl": "0 72% 63%",
+        "hex": "#e55d5d"
+      },
+      "bg": {
+        "hsl": "220 13% 14%",
+        "hex": "#1f2228"
+      },
+      "written": 4.57,
+      "painted": 4.6,
+      "floor": 4.5,
+      "passes": true,
+      "note": ""
+    },
+    {
+      "pair": "one-red",
+      "label": "cancel, white text, the red 63%",
+      "fg": {
+        "hsl": "0 0% 98%",
+        "hex": "#fafafa"
+      },
+      "bg": {
+        "hsl": "0 72% 63%",
+        "hex": "#e55d5d"
+      },
+      "written": 3.33,
+      "painted": 3.32,
+      "floor": 4.5,
+      "passes": false,
+      "note": ""
+    },
+    {
+      "pair": "one-red",
+      "label": "cancel, dark text 10%, the red 63%",
+      "fg": {
+        "hsl": "0 0% 10%",
+        "hex": "#1a1a1a"
+      },
+      "bg": {
+        "hsl": "0 72% 63%",
+        "hex": "#e55d5d"
+      },
+      "written": 5.02,
+      "painted": 5.02,
+      "floor": 4.5,
+      "passes": true,
+      "note": ""
+    },
+    {
+      "pair": "one-red",
+      "label": "cancel, dark text 13%, the red 63%",
+      "fg": {
+        "hsl": "0 0% 13%",
+        "hex": "#212121"
+      },
+      "bg": {
+        "hsl": "0 72% 63%",
+        "hex": "#e55d5d"
+      },
+      "written": 4.62,
+      "painted": 4.64,
+      "floor": 4.5,
+      "passes": true,
+      "note": ""
+    },
+    {
+      "pair": "one-red",
+      "label": "error's first word on the page, the red 63%",
+      "fg": {
+        "hsl": "0 72% 63%",
+        "hex": "#e55d5d"
+      },
+      "bg": {
+        "hsl": "220 13% 8%",
+        "hex": "#121417"
+      },
+      "written": 5.32,
+      "painted": 5.32,
+      "floor": 4.5,
+      "passes": true,
+      "note": ""
+    },
+    {
+      "pair": "red-or-blue",
+      "label": "error's first word in --primary, the app's blue, on the page",
+      "fg": {
+        "hsl": "199 89% 70%",
+        "hex": "#6ecbf7"
+      },
+      "bg": {
+        "hsl": "220 13% 8%",
+        "hex": "#121417"
+      },
+      "written": 10.22,
+      "painted": 10.15,
+      "floor": 4.5,
+      "passes": true,
+      "note": ""
+    },
+    {
+      "pair": "red-or-blue",
+      "label": "error's first word in --syntax-key, its color today, on the page",
+      "fg": {
+        "hsl": "185 80% 60%",
+        "hex": "#47ddeb"
+      },
+      "bg": {
+        "hsl": "220 13% 8%",
+        "hex": "#121417"
+      },
+      "written": 11.29,
+      "painted": 11.26,
+      "floor": 4.5,
       "passes": true,
       "note": ""
     }
