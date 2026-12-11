@@ -1,6 +1,6 @@
 // part: new — page, composed of Header, MappingStrip, MangaMappingDisplay and CollectionSection
 import { useState, useCallback } from 'react';
-import { useParams, Link } from 'react-router-dom';
+import { useParams } from 'react-router-dom';
 import { EpisodeType } from '@/types/anime';
 import { Header } from '@/components/Header';
 import { SiteFooter } from '@/components/SiteFooter';
@@ -8,14 +8,13 @@ import { MangaMappingDisplay } from '@/components/MangaMappingDisplay';
 import { TypeBadge } from '@/components/TypeBadge';
 import { StatusChip } from '@/components/StatusChip';
 import { CollectionSection } from '@/components/CollectionSection';
-import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { useCatalogSeries, useCatalogMapping } from '@/hooks/useCatalog';
 import { MappingStrip } from '@/components/MappingStrip';
-import { FetchError } from '@/components/FetchError';
+import { ErrorPage, ErrorState } from '@/components/ErrorState';
 import { motion } from 'motion/react';
-import { Play, ArrowLeft, SkipForward } from 'lucide-react';
+import { Play, SkipForward } from 'lucide-react';
 import { BookOpenIcon as BookOpen } from '@/components/icons';
 
 const AnimeDetail = () => {
@@ -59,34 +58,13 @@ const AnimeDetail = () => {
   // A fetch that failed is not "not found": say so, and offer the retry.
   if (seriesQuery.isError) {
     return (
-      <div className="min-h-screen bg-background font-mono">
-        <Header />
-        <main className="container py-16">
-          <FetchError code="fetch_failed" detail={`fetch_series(${id}) did not return`} onRetry={() => void seriesQuery.refetch()} />
-        </main>
-      </div>
+      <ErrorPage code="series_unavailable" call={`fetch_series("${id}")`} line="This series didn't load. Retry in a moment." onRetry={() => void seriesQuery.refetch()} home />
     );
   }
 
   if (!anime) {
     return (
-      <div className="min-h-screen bg-background font-mono">
-        <Header />
-        <main className="container py-16 text-center">
-          <div className="border border-dashed p-8 max-w-md mx-auto">
-            <p className="text-destructive text-sm mb-4">
-              <span className="text-syntax-key">error</span>
-              <span className="text-muted-foreground">: </span>
-              <span className="text-syntax-string">anime_not_found</span>
-            </p>
-            <Button asChild className="border-dashed text-xs">
-              <Link to="/" className="flex items-center gap-1.5">
-                <ArrowLeft className="w-3.5 h-3.5" /> back_to_home
-              </Link>
-            </Button>
-          </div>
-        </main>
-      </div>
+      <ErrorPage code="series_not_found" call={`fetch_series("${id}")`} line="No series lives at this address." home />
     );
   }
 
@@ -105,7 +83,7 @@ const AnimeDetail = () => {
           // The series loaded but its mapping did not: the page stays usable
           // (counts fall back to the episode sample) and the gap is named.
           <div className="mb-8">
-            <FetchError code="mapping_unavailable" onRetry={() => void mappingQuery.refetch()} />
+            <ErrorState code="mapping_unavailable" call={`fetch_mapping("${id}")`} line="The chapter map didn't load. The rest of the page is here." onRetry={() => void mappingQuery.refetch()} />
           </div>
         )}
         {/* Hero section */}

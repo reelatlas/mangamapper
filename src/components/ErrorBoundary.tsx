@@ -1,8 +1,6 @@
 // part: new — the render-failure page, composed of Button
 import { Component, type ErrorInfo, type ReactNode } from "react";
-import { Link } from "react-router-dom";
-import { ArrowLeft } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { ErrorPage } from "@/components/ErrorState";
 
 // The one React error boundary in the app, mounted around the routes in
 // App.tsx (inside BrowserRouter so the recovery link works). Catches render
@@ -39,30 +37,14 @@ export class ErrorBoundary extends Component<Props, State> {
   render() {
     if (!this.state.error) return this.props.children;
     return (
-      <div className="min-h-screen bg-background font-mono">
-        <main className="container py-16 text-center">
-          <div className="border border-dashed p-8 max-w-md mx-auto">
-            <p className="text-destructive text-sm mb-4">
-              <span className="text-primary">error</span>
-              <span className="text-muted-foreground">: </span>
-              <span className="text-syntax-string">render_failed</span>
-            </p>
-            <p className="text-muted-foreground text-xs mb-6">
-              Something in this view threw. Reloading usually clears it; if it keeps happening, the console has the stack.
-            </p>
-            <div className="flex items-center justify-center gap-3">
-              <Button className="border-dashed text-xs" onClick={this.reset}>
-                retry
-              </Button>
-              <Button asChild className="border-dashed text-xs">
-                <Link to="/" onClick={this.reset} className="flex items-center gap-1.5">
-                  <ArrowLeft className="w-3.5 h-3.5" /> back_to_home
-                </Link>
-              </Button>
-            </div>
-          </div>
-        </main>
-      </div>
+      <ErrorPage
+        code="render_failed"
+        call="draw_page()"
+        line="This page hit a bug. Retry, or go back home."
+        onRetry={this.reset}
+        home
+        onHome={this.reset}
+      />
     );
   }
 }

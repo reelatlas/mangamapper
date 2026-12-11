@@ -1,7 +1,8 @@
 // part: new — the field interface's view (docs/interfaces.md §5), composed of CatalogField, Kbd and FetchError — was the homepage's body
 import { Search } from 'lucide-react';
 import { Kbd } from '@/components/Kbd';
-import { FetchError } from '@/components/FetchError';
+import { ErrorState } from '@/components/ErrorState';
+import { useOnline } from '@/hooks/useOnline';
 import type { InterfaceProps } from '../registry';
 import { CatalogField } from './CatalogField';
 
@@ -18,6 +19,7 @@ const LINE_FRACTION = 0.5;
 // browser's (docs/interfaces.md §3 and §4); the field draws its search line
 // and hands the browser its moves through `view`.
 const Field = ({ browser, view, loading, failed, retry }: InterfaceProps) => {
+  const online = useOnline(failed ? retry : undefined);
   const { input, setInput, searchRef, activateSearch, clearSearch, onSearchKeyDown, names, setNames, q, list, total } = browser;
 
   return (
@@ -149,7 +151,11 @@ const Field = ({ browser, view, loading, failed, retry }: InterfaceProps) => {
           {failed ? (
             // P5 on the UI side: a failed fetch is a failure state, never an
             // empty catalog that reads as "no series".
-            <FetchError code="catalog_unavailable" onRetry={retry} />
+            online ? (
+              <ErrorState code="catalog_unavailable" call="fetch_series()" line="The catalog didn't load. Retry in a moment." onRetry={retry} />
+            ) : (
+              <ErrorState code="offline" call="fetch_series()" line="You're offline. The catalog loads when you're back." onRetry={retry} />
+            )
           ) : (
             // remounted when the names setting changes, so every row is styled afresh for it; the place is kept by
             // the browser's focused id
