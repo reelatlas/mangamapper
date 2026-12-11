@@ -35,6 +35,9 @@ const TRACK_MAX = 2;
 // (airing, upcoming, hiatus) brighter, "so it stands out a little more when scrolling" (my note, the same night)
 const STATUS_ALPHA = 0.5;
 const STATUS_ALPHA_NEWS = 1;
+// how faint the news goes far from the focus: findable, never jarring (my note, 2026-12-10: "as it gets out of focus
+// the brightness kind of fades down, its okay if still can kind of see it")
+const STATUS_NEWS_FLOOR = 0.25;
 const LAG = 0.4;
 const LABEL_PX = 12; // --text-label's size (text-xs): the status and the subtext
 // the status column (RM56: hung left of the titles on a wide screen): the widest status word ("finished",
@@ -254,10 +257,15 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
       // the status: every row's, quieter than the title (RM56, my note of 2026-12-10: "a little more faded/transparent
       // so they really dont stick out as much"), revealed toward the center as before
       const status = el.children[2] as HTMLElement;
-      // the news at full brightness wherever its row stands, crisp as the focused title (my note, 2026-12-10: "the
-      // same brightness that comes through as the highlighted title"); finished fades with its row, at half
+      // the news at the focused title's brightness as it nears the focus, fading toward STATUS_NEWS_FLOOR as it leaves
+      // (my notes, 2026-12-10: "the same brightness that comes through as the highlighted title", then "more faint
+      // when not in the focus"); finished fades with its row, at half
       // `data-news` is present-or-absent: its value is "", which reads as false (the boost never ran before this)
-      status.style.opacity = status.dataset.news !== undefined ? String(STATUS_ALPHA_NEWS) : (fade * f * f * STATUS_ALPHA).toFixed(3);
+      status.style.opacity = (
+        status.dataset.news !== undefined
+          ? STATUS_NEWS_FLOOR + (STATUS_ALPHA_NEWS - STATUS_NEWS_FLOOR) * f * f
+          : fade * f * f * STATUS_ALPHA
+      ).toFixed(3);
       // the native title under the focused title only (RM56): it fades in as a row reaches the focus line and out as it
       // leaves, so a scroll crossfades it from row to row; a row whose native title matched the search keeps it
       (el.children[3] as HTMLElement).style.opacity = (openOf(i, u) * fade).toFixed(3);
