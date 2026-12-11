@@ -394,10 +394,12 @@ layer(base);
 
     /* A series' status as news (RM56, my notes of 2026-12-10: "turn up the brightness now for upcoming and airing ...
        upcoming can we make it a yellow"): airing a brighter green than --accent, upcoming a yellow of its own, hiatus
-       the amber it had (--syntax-number); finished stays --muted-foreground. Each glows in the list (status-glow). */
+       violet (the hue of --syntax-keyword), so running, coming and paused are three hues apart, where amber sat beside
+       the yellow (my yes to the session's pick, the same night); finished stays --muted-foreground. Each glows in the
+       list (status-glow). */
     --status-airing: 142 72% 58%;
     --status-upcoming: 50 95% 60%;
-    --status-hiatus: 36 90% 65%;
+    --status-hiatus: 270 70% 70%;
     --syntax-number: 36 90% 65%;
     --syntax-key: 185 80% 60%;
     --syntax-string: 142 70% 60%;

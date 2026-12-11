@@ -41,7 +41,7 @@ The five-color "syntax highlighting" scale is what makes the app feel like code.
 
 #### The status colors (RM56, 2026-12-10)
 
-`--status-airing` (a brighter green than `--accent`), `--status-upcoming` (a yellow of its own), `--status-hiatus` (the amber of `--syntax-number`); finished is `--muted-foreground`. `StatusChip` reads them everywhere; in the field's list a status that is news glows (`status-glow`) and stands at full opacity, finished at half. Each is a contrast pair on the background and the card (`palettes.test.ts`). My words: "turn up the brightness now for upcoming and airing ... upcoming can we make it a yellow".
+`--status-airing` (a brighter green than `--accent`), `--status-upcoming` (a yellow of its own), `--status-hiatus` (violet, the hue of `--syntax-keyword`, three hues apart from the green and the yellow); finished is `--muted-foreground`. `StatusChip` reads them everywhere; in the field's list a status that is news glows (`status-glow`) and stands at full opacity, finished at half. Each is a contrast pair on the background and the card (`palettes.test.ts`). My words: "turn up the brightness now for upcoming and airing ... upcoming can we make it a yellow".
 
 #### The episode-type palette (SYNTAX_V1, 2026-08-21)
 
