@@ -56,7 +56,7 @@ Dedicated `--type-*` tokens; `manga_only` keeps its OWN (`--type-manga`: hatch, 
 ### 1.3 Radius & elevation
 
 - `--radius` — near-sharp corners everywhere. This is a signature choice; do not round further.
-- **DS5. Shadows are nearly banned.** `2xs`/`xs` are literally `none`; the only sanctioned use is floating Radix content. Depth comes from surface lightness steps (bg → card → popover) and borders, not shadows.
+- **DS5. A shadow is used where it serves the design, and the field's look is flat.** The card was ruled flat in the Card Skin Lab (2026-08-20: separation by surface, border and the dimmed field), so today depth comes from surface lightness steps (bg → card → popover) and borders; `2xs`/`xs` are `none` so a shadcn part that arrives wearing one draws flat, and floating Radix content keeps its own. An interface or palette that wants shadows names them as its own tokens in the palette work (RM49, RM51). Was "Shadows are nearly banned" until my ruling of 2026-12-10: "shadows are banned seems like too extreme of a posture rather than we use shadows when it will best serve the design".
 
 ### 1.4 Borders — the strongest motif
 
