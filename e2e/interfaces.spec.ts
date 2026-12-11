@@ -1,6 +1,8 @@
 // The tests every interface passes (docs/interfaces.md §6), run against each registry entry at status built or
-// shipped, on the fixture catalog (e2e/fixtures/): every Supabase read is answered by `page.route`, so nothing here
-// reaches the network and the product has no test-only branch. Today one interface, the field, passes them.
+// shipped, on the fixture catalog (e2e/fixtures/): every Supabase read is answered by `page.route`, the font
+// stylesheets with an empty sheet, and any other request off the preview server is refused and fails the test, so
+// nothing here reaches the network and the product has no test-only branch. Today one interface, the field, passes
+// them.
 import { expect, test, type Page } from '@playwright/test';
 import { ANSWERS, SERIES } from './fixtures/catalog';
 import { answer } from './fixtures/postgrest';
@@ -15,15 +17,23 @@ const kept = (q: string) =>
 
 const TESTED = INTERFACE_IDS.filter((id) => ['built', 'shipped'].includes(INTERFACES[id].status));
 
-/** Answers every Supabase request from the fixture; anything it cannot answer is kept, and fails the test. */
-async function openCatalog(page: Page, id: string) {
+/**
+ * Holds the page to the preview server and the fixture: a Supabase read is answered from the fixture, a font
+ * stylesheet with an empty sheet (the system fallback, the same on every read), and anything else off the server, or
+ * a read the fixture cannot answer, is refused and kept, and fails the test.
+ */
+async function openCatalog(page: Page, id: string, baseURL: string) {
   const unanswered: string[] = [];
-  await page.route(/\.supabase\.co\//, async (route) => {
+  await page.route('**/*', async (route) => {
     const req = route.request();
-    const a = answer(req.url(), req.method(), req.headers()['accept'] ?? '');
+    const url = req.url();
+    if (url.startsWith(baseURL)) return route.continue();
+    if (/^https:\/\/fonts\.googleapis\.com\//.test(url))
+      return route.fulfill({ status: 200, contentType: 'text/css', body: '' });
+    const a = /\.supabase\.co\//.test(url) ? answer(url, req.method(), req.headers()['accept'] ?? '') : null;
     if (!a) {
-      unanswered.push(`${req.method()} ${req.url()}`);
-      return route.fulfill({ status: 404, body: '{}' });
+      unanswered.push(`${req.method()} ${url}`);
+      return route.abort('blockedbyclient');
     }
     return route.fulfill({ status: a.status, headers: a.headers, body: a.body });
   });
@@ -47,6 +57,12 @@ const focused = (page: Page) =>
     const i = lit.indexOf(Math.max(...lit));
     return { title: els[i].children[1].textContent ?? '', top: els[i].getBoundingClientRect().top };
   });
+/** Waits for the fonts and two frames, so a read of a place is not taken before the page has settled. */
+const settled = (page: Page) =>
+  page.evaluate(async () => {
+    await document.fonts.ready;
+    await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+  });
 const rowTop = (page: Page, title: string) =>
   rows(page).filter({ hasText: title }).evaluate((e) => e.getBoundingClientRect().top);
 /** Walks the focus from the first series to the one at `index`, a key a step. */
@@ -59,8 +75,8 @@ async function focusAt(page: Page, index: number) {
 for (const id of TESTED) {
   test.describe(`the interface ${id}`, () => {
     let unanswered: string[] = [];
-    test.beforeEach(async ({ page }) => {
-      unanswered = await openCatalog(page, id);
+    test.beforeEach(async ({ page, baseURL }) => {
+      unanswered = await openCatalog(page, id, baseURL!);
     });
     test.afterEach(() => {
       expect(unanswered, 'every request answered by the fixture').toEqual([]);
@@ -167,6 +183,7 @@ for (const id of TESTED) {
     test.describe('your place is kept (§3; kit F79)', () => {
       test('an open and its close keep the focused series within a pixel of its place', async ({ page }) => {
         await focusAt(page, 2);
+        await settled(page);
         const before = await rowTop(page, TITLES[2]);
         await page.keyboard.press('Enter');
         await expect(dialog(page)).toHaveCount(1);
@@ -176,18 +193,29 @@ for (const id of TESTED) {
         expect(Math.abs((await rowTop(page, TITLES[2])) - before)).toBeLessThanOrEqual(1);
       });
 
-      test('a filter keeps the focused series within a pixel of its place', async ({ page }) => {
-        // Held as a known failure, never as a pass: the field today starts a filtered list from its first series
-        // (CatalogField sets the scroll to 0 when the list changes), so the focus leaves the series it was on.
-        // Focusing a series by id comes with the first interface that needs it (§3, RM49); when the field keeps its
-        // place this case passes, Playwright reports the expected failure as unexpected, and the mark is removed.
-        test.fail(id === 'field', 'the field restarts a filtered list from its first series (§3, RM49)');
+      test('a filter that keeps the focused series draws the series it keeps', async ({ page }) => {
         await focusAt(page, 2);
-        const { title, top } = await focused(page);
         await search(page).fill('i'); // keeps the focused series and drops one above it
         await expect.poll(() => titles(page)).toEqual(kept('i'));
-        await expect.poll(async () => (await focused(page)).title).toBe(title);
-        expect(Math.abs((await rowTop(page, title)) - top)).toBeLessThanOrEqual(1);
+        expect(kept('i')).toContain(TITLES[2]);
+      });
+
+      test('a filter keeps the focused series within a pixel of its place', async ({ page }) => {
+        // Held as a known failure, never as a pass, and only for this check (the steps before it are the case above):
+        // the field today starts a filtered list from its first series (CatalogField sets the scroll to 0 when the
+        // list changes), so the focus leaves the series it was on. Focusing a series by id comes with the first
+        // interface that needs it (§3, RM49); when the field keeps its place this case passes, Playwright reports the
+        // expected failure as unexpected, and the mark is removed.
+        test.fail(id === 'field', 'the field restarts a filtered list from its first series (§3, RM49)');
+        await focusAt(page, 2);
+        await settled(page);
+        const { title, top } = await focused(page);
+        await search(page).fill('i');
+        await expect.poll(() => titles(page)).toEqual(kept('i'));
+        await settled(page);
+        const after = await focused(page); // read once, no poll: the list has settled
+        expect(after.title).toBe(title);
+        expect(Math.abs(after.top - top)).toBeLessThanOrEqual(1);
       });
 
       test('a sort keeps the focused series within a pixel, and moves no column', () => {
