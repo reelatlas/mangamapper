@@ -11,6 +11,7 @@ date: `python3 -I ~/Projects/claude-kit/tooling/inventory.py --write`.
 | Command | atom | | new | src/components/ui/command.tsx |
 | DropdownMenu | atom | | new | src/components/ui/dropdown-menu.tsx |
 | EmptyState | atom | | new | src/components/ErrorState.tsx |
+| ErrorState | atom | | new | src/components/ErrorState.tsx |
 | GoogleIcon | atom | | new | src/components/GoogleIcon.tsx |
 | icons | atom | | new | src/components/icons.tsx |
 | Input | atom | | new | src/components/ui/input.tsx |
@@ -30,7 +31,6 @@ date: `python3 -I ~/Projects/claude-kit/tooling/inventory.py --write`.
 | TripleArrow | atom | | new | src/components/TripleArrow.tsx |
 | TypeBadge | atom | | new | src/components/TypeBadge.tsx |
 | EpisodeList | molecule | icons | new | src/components/EpisodeList.tsx |
-| ErrorState | molecule | Button | new | src/components/ErrorState.tsx |
 | FetchError | molecule | Button | new | src/components/FetchError.tsx |
 | Header | molecule | Button, DropdownMenu | new | src/components/Header.tsx |
 | InlineNewReaderForm | molecule | Button, Input, Label | new | src/components/library/InlineNewReaderForm.tsx |
@@ -57,7 +57,7 @@ date: `python3 -I ~/Projects/claude-kit/tooling/inventory.py --write`.
 | Library | page | Button, Header, LibraryFlatView, LibraryGroupedView, NewReaderForm, NewSeriesForm, SiteFooter | new | src/pages/Library.tsx |
 | NotFound | page | ErrorPage | new | src/pages/NotFound.tsx |
 
-51 parts: 24 atoms, 9 molecules, 12 organisms, 0 templates, 6 pages, 0 unsure.
+51 parts: 25 atoms, 8 molecules, 12 organisms, 0 templates, 6 pages, 0 unsure.
 Tokens: src/index.css (96 named values).
 
 ## Foundations
@@ -78,8 +78,8 @@ Tokens: src/index.css (96 named values).
 | .text-2xl | Tailwind's default `--text-2xl`; worn 1 time in 1 file | Tailwind's default theme |
 | .text-base | Tailwind's default `--text-base`; worn 4 times in 3 files | Tailwind's default theme |
 | .text-lg | Tailwind's default `--text-lg`; worn 1 time in 1 file | Tailwind's default theme |
-| .text-sm | Tailwind's default `--text-sm`; worn 95 times in 29 files | Tailwind's default theme |
+| .text-sm | Tailwind's default `--text-sm`; worn 94 times in 29 files | Tailwind's default theme |
 | .text-xl | Tailwind's default `--text-xl`; worn 3 times in 1 file | Tailwind's default theme |
-| .text-xs | Tailwind's default `--text-xs`; worn 142 times in 24 files | Tailwind's default theme |
+| .text-xs | Tailwind's default `--text-xs`; worn 139 times in 24 files | Tailwind's default theme |
 
 9 named text styles.
