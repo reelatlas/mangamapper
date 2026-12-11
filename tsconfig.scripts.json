@@ -34,6 +34,6 @@
     "src/lib/palette.ts",
     "src/data/catalog/assemble.ts"
   ],
-  /* the browser measures read the e2e fixture; tsconfig.node.json checks them with it */
-  "exclude": ["scripts/measure"]
+  /* the browser measures and the shots of every state read the e2e fixture; tsconfig.node.json checks them with it */
+  "exclude": ["scripts/measure", "scripts/design/v1-states.spec.ts", "scripts/design/v1-states.config.ts"]
 }

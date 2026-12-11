@@ -20,5 +20,5 @@
     "noUnusedParameters": false,
     "noFallthroughCasesInSwitch": true
   },
-  "include": ["vite.config.ts", "playwright.config.ts", "e2e", "scripts/measure"]
+  "include": ["vite.config.ts", "playwright.config.ts", "e2e", "scripts/measure", "scripts/design/v1-states.spec.ts", "scripts/design/v1-states.config.ts"]
 }
