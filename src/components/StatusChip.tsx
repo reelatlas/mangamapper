@@ -22,9 +22,10 @@ export const StatusChip = ({
   <span
     className={cn(
       'text-xs',
-      status === 'airing' && 'text-accent',
-      status === 'hiatus' && 'text-syntax-number',
-      (status === 'finished' || status === 'upcoming') && 'text-muted-foreground',
+      status === 'airing' && 'text-status-airing',
+      status === 'hiatus' && 'text-status-hiatus',
+      status === 'upcoming' && 'text-status-upcoming',
+      status === 'finished' && 'text-muted-foreground',
       className,
     )}
   >

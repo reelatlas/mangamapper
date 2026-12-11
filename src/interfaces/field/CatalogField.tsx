@@ -224,7 +224,10 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
     // (lockY), so rows finish dimming BEFORE the frame edge clips them —
     // identical to the tuned 8 rows whenever 8 rows fit (any lock ≥ ~0.35)
     const falloffAbove = Math.min(FALLOFF, Math.max(1.5, eng.lockY / ROW_H));
-    const u = (centerY - ROW_H / 2) / ROW_H;
+    // the rows' opening reads the scroll as it is, never the lagged emphasis: read from the lag, the rows moved with
+    // the scroll and then back as the lag caught up, about 0.85 px a frame and 250 reversals in 150 frames of a steady
+    // scroll (measured 2026-12-10, my note: "it feels a little jittery ... it glitches around")
+    const u = (focusAbs(eng.lastTop) - ROW_H / 2) / ROW_H;
     for (let i = lo; i <= hi; i++) {
       const el = rowRefs.current[i];
       if (!el) continue;
@@ -240,7 +243,8 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
       // the status: every row's, quieter than the title (RM56, my note of 2026-12-10: "a little more faded/transparent
       // so they really dont stick out as much"), revealed toward the center as before
       const status = el.children[2] as HTMLElement;
-      status.style.opacity = (f * f * (status.dataset.news ? STATUS_ALPHA_NEWS : STATUS_ALPHA)).toFixed(2);
+      // the news is never dimmed toward the edges beyond its row's own fade, so it is spotted while scrolling
+      status.style.opacity = status.dataset.news ? String(STATUS_ALPHA_NEWS) : (f * f * STATUS_ALPHA).toFixed(2);
       // the native title under the focused title only (RM56): it fades in as a row reaches the focus line and out as it
       // leaves, so a scroll crossfades it from row to row; a row whose native title matched the search keeps it
       (el.children[3] as HTMLElement).style.opacity = openOf(i, u).toFixed(2);
@@ -576,11 +580,7 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
   // status renders through StatusChip, unstyled (one-register ruling
   // 2026-08-21: 12px untracked everywhere — this row meta IS the reference;
   // the wrapper's text-label = text-xs, so wrapper and chip agree)
-  // upcoming is muted on the card; in the list it takes the bright text, so its glow reads as light and not a smudge
-  // (RM56, my note of 2026-12-10: airing and upcoming "still look flat")
-  const statusMeta = (s: AnimeSeries) => (
-    <StatusChip status={s.status} className={s.status === 'upcoming' ? 'text-foreground' : undefined} />
-  );
+  const statusMeta = (s: AnimeSeries) => <StatusChip status={s.status} />;
 
   // MODAL BACKGROUND (2026-08-21): while the takeover is open, the field
   // scroller + rail are `inert` — unfocusable, unclickable, hidden from

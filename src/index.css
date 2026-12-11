@@ -68,6 +68,9 @@ layer(base);
   --color-syntax-key: hsl(var(--syntax-key));
   --color-syntax-string: hsl(var(--syntax-string));
   --color-syntax-mark: hsl(var(--syntax-mark));
+  --color-status-airing: hsl(var(--status-airing));
+  --color-status-upcoming: hsl(var(--status-upcoming));
+  --color-status-hiatus: hsl(var(--status-hiatus));
 
   /* Card vertical rhythm (2026-08-19) — the ONLY spacings allowed between
      a card's major regions, each a number of the base unit (kit frontend
@@ -216,8 +219,8 @@ layer(base);
    (RM56, my note of 2026-12-10: "maybe adding a slight glow or luminescence ... to give a little more pop"; S68) */
 @utility status-glow {
   text-shadow:
-    0 0 3px color-mix(in srgb, currentColor 45%, transparent),
-    0 0 9px color-mix(in srgb, currentColor 25%, transparent);
+    0 0 3px color-mix(in srgb, currentColor 60%, transparent),
+    0 0 10px color-mix(in srgb, currentColor 35%, transparent);
 }
 
 @utility no-spinner {
@@ -388,6 +391,13 @@ layer(base);
 
     /* Syntax highlighting colors */
     --syntax-keyword: 270 70% 70%;
+
+    /* A series' status as news (RM56, my notes of 2026-12-10: "turn up the brightness now for upcoming and airing ...
+       upcoming can we make it a yellow"): airing a brighter green than --accent, upcoming a yellow of its own, hiatus
+       the amber it had (--syntax-number); finished stays --muted-foreground. Each glows in the list (status-glow). */
+    --status-airing: 142 72% 58%;
+    --status-upcoming: 50 95% 60%;
+    --status-hiatus: 36 90% 65%;
     --syntax-number: 36 90% 65%;
     --syntax-key: 185 80% 60%;
     --syntax-string: 142 70% 60%;

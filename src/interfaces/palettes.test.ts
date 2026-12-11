@@ -39,7 +39,7 @@ const TEXT: [string, string][] = [
   ['primary', 'background'], ['primary-foreground', 'primary'], ['accent', 'background'],
   ['accent-foreground', 'accent'], ['destructive', 'background'], ['destructive', 'popover'],
   ['destructive-foreground', 'destructive'], ['secondary-foreground', 'secondary'],
-  ...(['syntax-key', 'syntax-string', 'syntax-number', 'syntax-keyword', 'syntax-mark'] as const).flatMap(
+  ...(['syntax-key', 'syntax-string', 'syntax-number', 'syntax-keyword', 'syntax-mark', 'status-airing', 'status-upcoming', 'status-hiatus'] as const).flatMap(
     (k): [string, string][] => [[k, 'background'], [k, 'card']],
   ),
 ];
