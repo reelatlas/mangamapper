@@ -500,12 +500,14 @@ button.chip[aria-pressed="true"] .chip-n { color: inherit; }
 .facts { margin: 0; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: var(--spacing-gap-tight) var(--spacing-gap-part); }
 .facts dt { color: var(--soft); }
 .facts dd { margin: 0; }
-.take { display: flex; gap: var(--spacing-gap-tight); flex-wrap: wrap; align-items: center; }
 .lang { width: 100%; border-collapse: collapse; font: var(--text-small--font); }
 .lang th, .lang td { text-align: left; vertical-align: top; padding: calc(var(--spacing) * 2) calc(var(--spacing) * 3) calc(var(--spacing) * 2) 0; border-bottom: var(--border-hairline); }
 .lang th { color: var(--soft); font-weight: inherit; }
 .lang code { font-family: var(--font-mono); font-size: var(--text-xs); white-space: nowrap; }
-.lang .was { color: var(--soft); text-decoration: line-through; }
+.shots.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.shots.four img { aspect-ratio: 390 / 340; object-fit: cover; object-position: top; }
+.shots.four figcaption code { font-family: var(--font-mono); font-size: var(--text-xs); overflow-wrap: anywhere; }
+@media (max-width: 600px) { .shots.four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .lang-wrap { overflow-x: auto; }
 @media (max-width: 600px) {
   .lang thead { display: none; }
@@ -527,14 +529,14 @@ details.now .shots { margin-top: var(--spacing-gap-tight); opacity: 0.85; }
   <header class="head">
     <div class="head-text">
       <h1>Every V1 state</h1>
-      <p class="sub">Every error and empty state in one proposed language, then every state as built. Each forced on the app and shot at 1280 and 390 px. RM57, 2026-12-11; the rounds are in the folder's README.</p>
+      <p class="sub">Every error and empty state in the one card, redrawn to your notes, then every state as built. Each forced on the app and shot at 1280 and 390 px. RM57, 2026-12-11; the rounds are in the folder's README.</p>
     </div>
   </header>
 
   <section class="panel" aria-labelledby="err-calls-h">
     <div class="head-text">
-      <h2 id="err-calls-h">Your calls on the error language</h2>
-      <p class="note">My recommendation first in each. Reply by number.</p>
+      <h2 id="err-calls-h">What to look at</h2>
+      <p class="note">Your notes, drawn. Nothing here is ruled yet; my recommendation first where I have one. Reply by number.</p>
     </div>
     <ol class="calls" id="err-calls"></ol>
   </section>
@@ -542,20 +544,17 @@ details.now .shots { margin-top: var(--spacing-gap-tight); opacity: 0.85; }
   <section class="panel" aria-labelledby="lang-h" style="margin-top: var(--spacing-gap-panel)">
     <div class="head-text">
       <h2 id="lang-h">One language</h2>
-      <p class="note">Every state the app can fail or come up empty in. A failure: error, its word, one line on what to try, the actions. Nothing to show: the word as a comment and one quiet line.</p>
+      <p class="note">A failure: the call that failed, its word in the parentheses, one lowercase line, the actions. Nothing to show: the word as a comment and one quiet line.</p>
     </div>
     <div class="lang-wrap"><table class="lang" id="lang"></table></div>
   </section>
 
-  <section class="panel" aria-labelledby="take-h" style="margin-top: var(--spacing-gap-panel)">
+  <section class="panel" aria-labelledby="nf-h" style="margin-top: var(--spacing-gap-panel)">
     <div class="head-text">
-      <h2 id="take-h">The frame</h2>
-      <p class="note">Two looks for the same words. Switch to see every failure below in either.</p>
+      <h2 id="nf-h">The 404's first line, four ways</h2>
+      <p class="note">The path and page_not_found on one line. The same card and line under each; only the first line changes.</p>
     </div>
-    <div class="take" role="group" aria-label="the frame">
-      <button class="chip" type="button" data-take="terminal" aria-pressed="true">Terminal card</button>
-      <button class="chip" type="button" data-take="block" aria-pressed="false">Dashed block</button>
-    </div>
+    <div class="shots four" id="nf"></div>
   </section>
 
   <div id="errs"></div>
@@ -620,32 +619,29 @@ const NOTES = [
   ['The series page, /anime/:id', 'Parked (RM55), not part of V1.'],
 ];
 const ERR_CALLS = [
-  { t: 'The frame: the terminal card or the dashed block.',
-    d: 'I recommend the terminal card. It is the open series card\'s frame (its header line names where you are), so a failure reads as one of the app\'s own windows; its header names the call that failed, and its actions read as the app\'s commands, like > sign_in. The block is today\'s catalog error, kept quieter. Both keep the header above.' },
-  { t: 'The words: one per state, the screen\'s noun, snake_case.',
-    d: 'Four change. I recommend the series page say series, as the screen does, and the 404 say page. The rest keep the words they had, or take the ones you answered yes to.',
-    b: 'route_not_found\nfetch_failed\nanime_not_found\nback_to_home', a: 'page_not_found\nseries_unavailable\nseries_not_found\nreturn_home' },
-  { t: 'The lines: one plain sentence under each word.',
-    d: 'Copy is your call. Each says what happened and what to try, in your voice for a reader: no stack, no console. The table under these calls has every line.' },
-  { t: 'Nothing to show is not a failure: the word as a comment, and one quiet line under it.',
-    d: 'I recommend the two empty states of the list (no match, no series) keep the comment look and gain a line, so a search that finds nothing says what to try (kit F73: an empty state says what to try). no_manga stays a single comment in the card, as // mapping_pending does beside it.' },
-  { t: 'A crash in the header would take the header down with it, so the page\'s error draws the header inside a guard.',
-    d: 'If the header itself throws, the error stands alone with no header, as today\'s crash screen does. Nothing to judge by eye; said so you know the one case where the header goes.' },
+  { t: 'The 404\'s first line: four ways to write it, shot side by side below the table.',
+    d: 'I recommend open(page_not_found), the same shape as every other error, with the path left to the line under it. The three that put the path in the first line read well, but then the line says the path again; with one of those, the line would be better as "nothing lives here."' },
+  { t: 'The line under the first line: keep it, or drop it.',
+    d: 'Your call by eye. I recommend keeping it: the first line is in the app\'s code voice, and the line is the one place a reader who does not read code is told what happened. Where it adds least is offline and the crashes.' },
+  { t: 'The chapter map\'s word: mapping_unavailable.',
+    d: 'You said fetch_mapping and unavailable. I drew fetch_mapping(mapping_unavailable), the call(word) shape the rest have. The shorter fetch_mapping(unavailable) reads less twice, but would be the one word without its noun.' },
+  { t: 'A search with no match drops what to try.',
+    d: 'Drawn as you said: nothing matches "zzzz". The kit\'s rule is that an empty state says what to try (kit F73); the count above it, 0 of 5 series, and the x in the search already show the way out, so I recommend your line as it is.' },
 ];
 const LANG = [
-  // [where, when, word now, word proposed, line, actions]
-  ['Home', 'The database answers with an error', 'catalog_unavailable', 'catalog_unavailable', 'The catalog didn\'t load. Retry in a moment.', 'retry'],
-  ['Home', 'The browser has no network', 'catalog_unavailable', 'offline', 'You\'re offline. The catalog loads when you\'re back.', 'retry, and on its own when the network returns'],
-  ['Home', 'The list\'s view fails to load (not in V1)', 'interface_unavailable', 'interface_unavailable', 'This view didn\'t load. Retry to fetch it again.', 'retry'],
-  ['Home', 'The list throws while it draws', 'interface_unavailable', 'render_failed', 'The list hit a bug. Retry to draw it again.', 'retry'],
-  ['Any page', 'The page throws while it draws', 'render_failed', 'render_failed', 'This page hit a bug. Retry, or go back home.', 'retry, return_home'],
-  ['Any address', 'No page lives there', 'route_not_found', 'page_not_found', 'Nothing lives at /no-such-page.', 'return_home'],
-  ['Series page', 'The series fails to load', 'fetch_failed', 'series_unavailable', 'This series didn\'t load. Retry in a moment.', 'retry, return_home'],
-  ['Series page', 'No series has that id', 'anime_not_found', 'series_not_found', 'No series lives at this address.', 'return_home'],
-  ['Series page', 'The series loads, its chapter map fails', 'mapping_unavailable', 'mapping_unavailable', 'The chapter map didn\'t load. The rest of the page is here.', 'retry'],
-  ['Home', 'The catalog answers with no series', '// no_matches', '// no_series', 'The catalog is empty right now.', ''],
-  ['Home', 'A search no series answers to', '// no_matches', '// no_matches', 'Nothing matches "zzzz". Try another name, or press Esc to clear.', ''],
-  ['Open card', 'A series with no manga (an anime original)', '—', '// no_manga', '', ''],
+  // [where, when, first line, line, actions]
+  ['Home', 'The database answers with an error', 'fetch_series(catalog_unavailable)', 'the catalog didn\'t load.', 'retry'],
+  ['Home', 'The browser has no network', 'fetch_series(offline)', 'the catalog loads when you\'re back.', 'retry, and on its own when the network returns'],
+  ['Home', 'The list throws while it draws', 'draw_list(render_failed)', 'the list hit a bug.', 'retry'],
+  ['Home', 'The list\'s view fails to load (not in V1)', 'load_view(interface_unavailable)', 'the view didn\'t load.', 'retry'],
+  ['Any page', 'The page throws while it draws', 'draw_page(render_failed)', 'this page hit a bug.', 'retry, return_home'],
+  ['Any address', 'No page lives there', 'open(page_not_found)', 'nothing lives at /no-such-page.', 'return_home'],
+  ['Series page', 'The series fails to load', 'fetch_series(series_unavailable)', 'the series didn\'t load.', 'retry, return_home'],
+  ['Series page', 'No series has that id', 'fetch_series(series_not_found)', 'no series lives here.', 'return_home'],
+  ['Series page', 'The series loads, its chapter map fails', 'fetch_mapping(mapping_unavailable)', 'no chapter map here.', 'retry'],
+  ['Home', 'The catalog answers with no series', '// no_series', 'the catalog is empty.', ''],
+  ['Home', 'A search no series answers to', '// no_matches', 'nothing matches "zzzz".', ''],
+  ['Open card', 'A series with no manga (an anime original)', '// no_manga', '', ''],
 ];
 const ERRS = [
   { id: 'catalog-unavailable', now: 'failed', name: 'The catalog failed to load', when: 'The database answers with an error. Shown after 7.6 s (measured), down from 35 s, with one retry layer.' },
@@ -653,31 +649,32 @@ const ERRS = [
   { id: 'list-render-failed', name: 'The list crashed', when: 'Code throws while the list draws (forced here). The header stands; the search goes with the list, as both are the list\'s view.' },
   { id: 'view-unavailable', name: 'The list\'s view failed to load', when: 'Only once a second interface ships as its own file (forced here).' },
   { id: 'page-render-failed', now: 'render-failed', name: 'The page crashed', when: 'Code throws while the page draws (forced here). The header now stands above it.' },
-  { id: 'page-not-found', now: 'not-found', name: 'A page that does not exist', when: 'Any address the app has no page for.' },
+  { id: 'page-not-found-plain', now: 'not-found', name: 'A page that does not exist', when: 'Any address the app has no page for. Drawn with the first line I recommend; the other three are above.' },
   { id: 'series-unavailable', name: 'A series failed to load', when: 'The series page, parked as RM55: shown because it takes the same part.' },
   { id: 'series-not-found', name: 'A series that does not exist', when: 'The series page with an id no series has.' },
   { id: 'mapping-unavailable', name: 'A series\' chapter map failed', when: 'The series loads, its map does not; the page stays usable under it.' },
-  { id: 'no-series', now: 'empty', name: 'An empty catalog', when: 'The catalog answers with no series. The same in both frames.' },
-  { id: 'no-matches', now: 'no-match', name: 'A search with no match', when: 'A search no series answers to ("zzzz"). The same in both frames.' },
-  { id: 'no-manga', now: 'no-manga', name: 'A series with no manga', when: 'An anime original opened (the fixture Charlie Original). The same in both frames.' },
+  { id: 'no-series', now: 'empty', name: 'An empty catalog', when: 'The catalog answers with no series.' },
+  { id: 'no-matches', now: 'no-match', name: 'A search with no match', when: 'A search no series answers to ("zzzz").' },
+  { id: 'no-manga', now: 'no-manga', name: 'A series with no manga', when: 'An anime original opened (the fixture Charlie Original).' },
+];
+const NF = [
+  ['plain', 'open(page_not_found)'],
+  ['named', 'open(page_not_found: "/no-such-page")'],
+  ['arrow', 'open("/no-such-page") → page_not_found'],
+  ['comment', 'open("/no-such-page") // page_not_found'],
 ];
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const callsHtml = (list) => list.map((c) => `<li><div><p><strong>${esc(c.t)}</strong></p><p class="note">${esc(c.d)}</p>${c.b ? `<div class="ba"><div><span>now</span><code>${esc(c.b)}</code></div><div><span>recommended</span><code>${esc(c.a)}</code></div></div>` : ''}</div></li>`).join('');
 document.getElementById('err-calls').innerHTML = callsHtml(ERR_CALLS);
-document.getElementById('lang').innerHTML = `<thead><tr><th>Where</th><th>When</th><th>Word</th><th>Line</th><th>Actions</th></tr></thead><tbody>${LANG.map(([w, when, was, word, line, act]) => `<tr><td data-label="Where"><span>${esc(w)}</span></td><td data-label="When"><span>${esc(when)}</span></td><td data-label="Word"><span>${was !== word ? `<code class="was">${esc(was)}</code><br>` : ''}<code>${esc(word)}</code></span></td>${line ? `<td data-label="Line"><span>${esc(line)}</span></td>` : '<td></td>'}${act ? `<td data-label="Actions"><span>${esc(act)}</span></td>` : '<td></td>'}</tr>`).join('')}</tbody>`;
+document.getElementById('lang').innerHTML = `<thead><tr><th>Where</th><th>When</th><th>First line</th><th>Line</th><th>Actions</th></tr></thead><tbody>${LANG.map(([w, when, word, line, act]) => `<tr><td data-label="Where"><span>${esc(w)}</span></td><td data-label="When"><span>${esc(when)}</span></td><td data-label="First line"><span><code>${esc(word)}</code></span></td>${line ? `<td data-label="Line"><span>${esc(line)}</span></td>` : '<td></td>'}${act ? `<td data-label="Actions"><span>${esc(act)}</span></td>` : '<td></td>'}</tr>`).join('')}</tbody>`;
 const shot = (dir, id, name, w, h) => `<figure><img data-id="${id}" data-w="${w}" src="${dir}/${id}-${w}.jpg" alt="${esc(name)} at ${w} px" width="${w}" height="${h}" loading="lazy"><figcaption>${w} px</figcaption></figure>`;
 document.getElementById('errs').innerHTML = ERRS.map((s) => `
   <section class="panel" aria-labelledby="h-e-${s.id}" style="margin-top: var(--spacing-gap-panel)">
     <div class="head"><div class="head-text"><h2 id="h-e-${s.id}">${esc(s.name)}</h2><p class="note">${esc(s.when)}</p></div></div>
-    <div class="shots proposed">${shot('shots-r2/terminal', s.id, s.name, 1280, 800)}${shot('shots-r2/terminal', s.id, s.name, 390, 844)}</div>
-    ${s.now ? `<details class="now"><summary>As built now</summary><div class="shots">${shot('shots', s.now, s.name + ', as built', 1280, 800)}${shot('shots', s.now, s.name + ', as built', 390, 844)}</div></details>` : ''}
+    <div class="shots proposed">${shot('shots-r3', s.id, s.name, 1280, 800)}${shot('shots-r3', s.id, s.name, 390, 844)}</div>
+    ${s.now ? `<details class="now"><summary>Live today, which this replaces</summary><div class="shots">${shot('shots', s.now, s.name + ', as built', 1280, 800)}${shot('shots', s.now, s.name + ', as built', 390, 844)}</div></details>` : ''}
   </section>`).join('');
-const takeButtons = [...document.querySelectorAll('[data-take]')];
-takeButtons.forEach((b) => b.addEventListener('click', () => {
-  const take = b.dataset.take;
-  takeButtons.forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
-  document.querySelectorAll('.proposed img').forEach((img) => { img.src = `shots-r2/${take}/${img.dataset.id}-${img.dataset.w}.jpg`; });
-}));
+document.getElementById('nf').innerHTML = NF.map(([k, head], i) => `<figure><img src="shots-r3/page-not-found-${k}-390.jpg" alt="The 404 written ${esc(head)}, at 390 px" width="390" height="844" loading="lazy"><figcaption>${i + 1}. <code>${esc(head)}</code></figcaption></figure>`).join('');
 document.getElementById('calls').innerHTML = CALLS.map((c) => `<li><div><p><strong>${esc(c.t)}</strong></p><p class="note">${esc(c.d)}</p>${c.b ? `<div class="ba"><div><span>now</span><code>${esc(c.b)}</code></div><div><span>recommended</span><code>${esc(c.a)}</code></div></div>` : ''}</div></li>`).join('');
 document.getElementById('states').innerHTML = STATES.map((s) => `
   <section class="panel" aria-labelledby="h-${s.id}" id="${s.id}" style="margin-top: var(--spacing-gap-panel)">

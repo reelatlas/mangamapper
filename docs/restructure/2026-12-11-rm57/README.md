@@ -43,3 +43,26 @@ header's guard (nothing to judge; the one case where the header goes).
 
 Resume: my calls by number; then the side branch becomes the fixes, one commit each with a browser test, its
 `?take=` and `?force=` switches taken out.
+
+**Round 3, no header, call(word), one lowercase line** (2026-12-11, the page). My notes on round 2: the terminal card,
+but without its header ("it just creates an extra layer of reading"); in place of `error:`, the call that failed with
+its word in the parentheses ("it's already implied that it's an error"), `fetch_series(catalog_unavailable)`; one
+sentence under it, all lowercase, the repeats cut ("the catalog didn't load.", "the catalog loads when you're back.",
+"the list hit a bug.", "the view didn't load.", "this page hit a bug.", "the series didn't load.", "no series lives
+here.", "no chapter map here.", "the catalog is empty.", "nothing matches "zzzz"."); the retry as it was; for the 404,
+the path and `page_not_found` combined in one line of code, examples asked for; the subtext kept for now, to be judged
+on this render. Changed on the branch `try-error-states`: `ErrorState` has one frame (the block take and `?take=` are
+gone), its first line built from `call` and `code`, a `head` prop for the 404's takes (`?syntax=plain|named|arrow|comment`,
+try branch only); the long first lines wrap at the parenthesis (`<wbr>`, `wrap-break-word`), never inside a word.
+Shot: fifteen states × two widths in `shots-r3/`, 30 of 30 passing. The page drops round 2's frame switch, its table
+reads first line, line, actions, the four 404s stand side by side, and the live app's shots sit in a fold named
+"Live today, which this replaces" (I had read them as the new design). Checks: `node --check`, the smoke probe (12
+rows, 4 calls, 4 takes, 24 proposed shots, all from `shots-r3/`), a render at 1280 and 390 in both schemes (0 errors,
+no sideways scroll, no broken image), the publish read back by sha256 (index.html da1c1e24…, two shots).
+
+Four calls put to me: the 404's first line (`open(page_not_found)` recommended), the line kept or dropped (kept
+recommended), `fetch_mapping(mapping_unavailable)` as drawn, and `nothing matches "zzzz".` without what to try
+(kit F73; the count and the x already show the way out).
+
+Resume: my calls by number; then the branch becomes the fixes, one commit each with a browser test, `?syntax=` and
+`?force=` taken out.
