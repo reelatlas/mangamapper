@@ -269,3 +269,5 @@ Tidied: 2026-12-10 at b76fa997, since the last (fixed 3, for Sean 2, logged 1)
 Audited: 2026-12-11 at 5ce33cde, through "2026-12-11: A stored value takes a name that says what it is, never its source" (eight entries, read by a blind checker against every home their Promoted lines name: 17 of 25 held, 4 in part, 1 missing, 3 wrong, all filled in 5ce33cde and claude-kit 301c7e8; every piece since the last audit ruled from `upkeep.py --pieces`)
 
 Tidied: 2026-12-11 at 65a1d77b, since the last (fixed 8, for Sean 2, logged 1)
+
+Tidied: 2026-12-11 at 721debc0, since the last (fixed 0, for Sean 0, logged 0; RM56, RM59 and RM60 reached Done after the mark at 65a1d77b, whose tidy covered their work, and the one piece since, the :lang() rules, was its call 2)
