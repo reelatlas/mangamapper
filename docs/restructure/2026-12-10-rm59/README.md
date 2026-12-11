@@ -13,3 +13,5 @@ records the import already keeps (`ingest_anilist_media.raw`: `title.romaji`, `c
   pinyin for Chinese), `series.origin_country` and `series.source_origin_country` (ISO 3166-1 alpha-2 codes).
 - The way in: the Supabase CLI, signed in and linked to `ysjnqbnbtftjdepovpkt`, every migration applied (read
   with `supabase migration list --remote`, 2026-12-10); the functions deploy with the push to main (runbook).
+
+The way to the values: AniList refused a fresh read (HTTP 403, 2026-12-10) and the step stopped there; every value was already in the staged `ingest_anilist_media.raw`, so the dry run and the fill (375 rows, `heal-names-origins.ts`, §12.165) read no new source. Before a way into a source is asked for, the staged raw is searched for the value, and the dry run is read from it (kit B18).

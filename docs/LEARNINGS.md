@@ -248,7 +248,7 @@ Tidied: 2026-12-10 at b76fa997, since the last (fixed 3, for Sean 2, logged 1)
 ### 2026-12-11: Each native script takes its face by its language, and Chinese is two
 
 - RM59 marked each native title with `lang` from the anime's country (`src/lib/origins.ts#langOf`), since Chinese and Japanese draw some shared characters differently; IBM Plex Sans JP and KR come from Google Fonts in slices, and Sans SC and TC, which Google Fonts does not serve, are hosted in `public/fonts/ibm-plex/` with the OFL and their hashes. None loads until its text shows (measured).
-- What I do now: a script's face is chosen by `:lang()`, never by the characters alone.
+- What I do now: a script's face is chosen by `:lang()`, never by the characters alone. Today that holds for Chinese only: Japanese and Korean take their faces by their order in the font stacks, so a hanja in a Korean title draws from Sans JP; a `:lang(ja)` and a `:lang(ko)` rule are my call (the tidy of 2026-12-11).
 
 **Promoted:** `src/index.css` (the imports, the `@font-face` blocks, the `:lang()` rules), `public/fonts/ibm-plex/README.md`, `docs/PLAN.md` RM59; in the kit: F154 (frontend ▸ Type and legibility; claude-kit b7a70cd).
 

@@ -209,7 +209,7 @@ Identity:
 
 Canonical (anon `SELECT` via RLS):
 
-- `series` — one row per canonical series: its names (`title`, `title_english`, `title_native`, `title_romanized`) and origins (`origin_country`, `source_origin_country`, ISO codes; RM59, §12.165), `short_names` (the 2–6 character abbreviations among AniList's synonyms, `lib/names.ts#shortNamesOf`; RM60, §12.166), AniList tier-1/2 metadata, cover + `cover_color`, manga link + totals, `latest_known_chapters`, `mapping_mode`, `asterisk_review`, `search_text` (every name the series answers to).
+- `series` — one row per canonical series: its names (`title`, `title_english`, `title_native`, `title_romanized`) and origins (`origin_country`, `source_origin_country`, ISO codes; RM59, §12.165; each named for the value, never its source, not AniList's `romaji` or `countryOfOrigin`, the countries ISO 3166-1 alpha-2 held by check constraints, so the next source fills the same column: RM58, kit B56), `short_names` (the 2–6 character abbreviations among AniList's synonyms, `lib/names.ts#shortNamesOf`; RM60, §12.166), AniList tier-1/2 metadata, cover + `cover_color`, manga link + totals, `latest_known_chapters`, `mapping_mode`, `asterisk_review`, `search_text` (every name the series answers to).
 - `series_components` — every AniList entry a series is built from: season order, episode ranges in the series' continuous numbering, `kind` (season/movie/ova/special), `watch_position`, `air_date`.
 - `series_relations` — typed links between canonical series (sequel/prequel/side_story/spin_off/alternative/remake).
 - `series_scopes` — the range of the source manga an entry owns (chapter/volume start–end) when several series share one manga.

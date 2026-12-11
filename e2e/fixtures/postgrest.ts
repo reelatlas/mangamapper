@@ -1,7 +1,8 @@
 // Answers the app's Supabase reads (src/data/catalog/supabaseSource.ts) from the fixture catalog, as PostgREST would:
 // the `col=op.value` filters the app sends (eq, neq, gt, is, not.is), `order`, `limit`, a single object when asked
 // for one, and a count in `content-range` for a HEAD. Used by the browser suite (`page.route`) and by the proof's
-// fixture server, so both read the same data; nothing in the product knows it exists.
+// fixture server (both builds made with `VITE_SUPABASE_URL` at a local server that answers each request through
+// `answer()`), so both read the same data; nothing in the product knows it exists.
 import { TABLES } from './catalog';
 
 export interface Answer {

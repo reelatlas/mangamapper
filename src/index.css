@@ -4,7 +4,9 @@ layer(base);
 layer(base);
 /* the native titles' Japanese (RM56, 2026-12-10): IBM Plex Sans JP, the Japanese of the app's own Plex family, so a
    title reads the same on every device; Google serves it in slices by character, so a page downloads only the
-   glyphs it shows, and `swap` never holds the first paint. Chinese and Korean fall to the device's own font. */
+   glyphs it shows, and `swap` never holds the first paint. Korean: IBM Plex Sans KR, the import below; Japanese and
+   Korean are picked by their order in the font stacks (`--font-sans`, `--font-mono`). Chinese: IBM Plex Sans SC and TC,
+   hosted, named by the :lang() rules at the end of this file. */
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;600&display=swap')
 layer(base);
 /* Korean (RM59): IBM Plex Sans KR, the same family, ready for a native title in hangul; sliced like the Japanese, so

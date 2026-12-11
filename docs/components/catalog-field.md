@@ -23,7 +23,7 @@ No per-row observers, no React state per frame, no scroll-snap.
 
 | constant | value | meaning |
 | --- | --- | --- |
-| ROW_H | 36px | fixed row height in both names settings (geometry is index math, never measured). In all names (RM56, my note of 2026-12-10) the focused row opens a second line, `--text-label`'s 16 px, for its native title, and a row whose native title matched the search keeps it open; the opening is drawn as a shift of the rows (`styleRows`), the rows above the focus pulled up and below pushed down, the focus's own opening a tent over the two rows around it, so the room it adds is always one line and a scroll never jumps |
+| ROW_H | 36px | fixed row height in both names settings (geometry is index math, never measured). In all names (RM56, my note of 2026-12-10) the focused row opens a second line, `--text-label`'s 16 px, for its native title, and a row whose native title matched the search keeps it open; the opening is drawn as a shift of the rows (`styleRows`), the rows above the focus pulled up and below pushed down, the focus's own opening a tent over the two rows around it, so the room it adds is always one line and a scroll never jumps. The opening reads the scroll as it is, never the lagged focus the emphasis uses (flat_basis_v1's LAG): read from the lag, the rows went forward with the scroll and back as the lag caught up, 250 reversals in 150 frames of a steady scroll (measured 2026-12-10). Where a row is drawn follows the real scroll; only its look (opacity, weight, color) trails it (kit F153) |
 | TEXT_PX | 18px | row title size |
 | FADE_PCT | 24% | top/bottom `mask-image` fade — fades the glyphs themselves |
 | FALLOFF | 8 rows | distance at which the ramp reaches minimum |
