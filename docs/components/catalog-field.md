@@ -11,7 +11,7 @@ takeover. Converged 2026-08-19 across three artifact labs:
 - **Focus Law Lab** `c6afc733` — the traveling focus line → **the focus lock**
 
 The lab-tuned numbers are named constants at the top of
-`src/components/CatalogField.tsx`. They are **rulings, not suggestions** — a
+`src/interfaces/field/CatalogField.tsx`. They are **rulings, not suggestions** — a
 change means a new lab round, not an inline tweak.
 
 ## 1. The field (flat_basis_v1)

@@ -14,7 +14,7 @@ export default defineConfig({
   plugins: [
     tailwindcss(),
     react(),
-    // the palette is set before the first paint, by a script made from the registry (kit F24, F25)
+    // the palette and the interface are set before the first paint, by a script made from the registry (kit F24, F25)
     {
       name: "palette-prepaint",
       transformIndexHtml: (html) => html.replace("<!-- palette-prepaint -->", `<script>${prepaintScript()}</script>`),

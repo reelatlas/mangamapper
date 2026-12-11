@@ -3,6 +3,7 @@ import globals from "globals";
 import reactHooks from "eslint-plugin-react-hooks";
 import reactRefresh from "eslint-plugin-react-refresh";
 import tseslint from "typescript-eslint";
+import interfaceBoundaries from "./scripts/design/interface-boundaries.ts";
 
 export default tseslint.config(
   {
@@ -45,6 +46,14 @@ export default tseslint.config(
       // error, so CI stays meaningful without 50 false alarms.
       "@typescript-eslint/no-explicit-any": "warn",
     },
+  },
+  {
+    // The interfaces' two import boundaries (docs/interfaces.md §8; kit F149):
+    // outside src/interfaces/ only the registry is imported, and an interface
+    // never imports another. Cases: src/interfaces/boundaries.test.ts.
+    files: ["**/*.{ts,tsx}"],
+    plugins: { interfaces: { rules: { boundaries: interfaceBoundaries } } },
+    rules: { "interfaces/boundaries": "error" },
   },
   {
     // TRACKED BACKLOG (2026-08-24): eslint-plugin-react-hooks@7 ships the

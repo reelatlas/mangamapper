@@ -179,5 +179,5 @@ homes:
   research: docs/restructure/
   rules: CLAUDE.md "Hard invariants" (the ledger of record is docs/rules.md, generated from scripts/ingest/lib/ledger/ and held by ledger:check)
 tokens: src/index.css
-parts: src/components/**/*.tsx; src/pages/*.tsx
+parts: src/components/**/*.tsx; src/interfaces/*/*.tsx; src/pages/*.tsx
 ```
