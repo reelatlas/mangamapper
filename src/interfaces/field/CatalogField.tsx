@@ -678,6 +678,9 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
                 if (it.label !== '·') railRefs.current[it.label] = el;
               }}
               aria-label={'jump to ' + it.jump}
+              // a click leaves the focus where it was, so ↓ after a jump walks the list and lights no ring on the
+              // letter (the names switch's fault, 2026-12-10, found here too)
+              onMouseDown={(e) => e.preventDefault()}
               className="px-1 hover:text-foreground"
               onClick={(e) => {
                 e.stopPropagation();
