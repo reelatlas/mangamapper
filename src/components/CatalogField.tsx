@@ -1,3 +1,4 @@
+// part: new — DS25, composed of AnimeCard and StatusChip
 import { useEffect, useImperativeHandle, useLayoutEffect, useMemo, useRef, useState, type Ref } from 'react';
 import { animate } from 'motion/react';
 import { AnimeSeries } from '@/types/anime';

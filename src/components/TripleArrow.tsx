@@ -1,3 +1,4 @@
+// part: new — the three-chevron disclosure mark
 import { ChevronRight, ChevronDown } from 'lucide-react';
 
 export const TripleArrow = ({ collapsed, className = '' }: { collapsed: boolean; className?: string }) => {

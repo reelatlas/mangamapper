@@ -1,3 +1,4 @@
+// part: new — DS23, composed of StepperInput and PositionLabel
 import { useRef, useState } from 'react';
 import type { AnimeSeries, MappingSummary } from '@/types/anime';
 import type { PositionField } from '@/lib/mapping';

@@ -1,3 +1,4 @@
+// part: new — the failed-fetch block, composed of Button
 import { Button } from "@/components/ui/button";
 
 // The failed-fetch state for a page whose query errored (P5/P6 on the UI

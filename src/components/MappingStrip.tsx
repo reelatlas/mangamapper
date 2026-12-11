@@ -1,3 +1,4 @@
+// part: new — DS21
 import { useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { motion } from 'motion/react';
 import type { EpisodeSpan, EpisodeType } from '@/types/anime';

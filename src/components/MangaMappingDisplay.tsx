@@ -1,3 +1,4 @@
+// part: new — DS27, composed of TypeBadge
 import { Episode, EpisodeType } from '@/types/anime';
 import { TypeBadge, type TypeBadgeKind } from './TypeBadge';
 

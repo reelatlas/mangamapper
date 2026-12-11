@@ -3,55 +3,55 @@
 Written from the code by the kit's `tooling/inventory.py`; never edited by hand. To bring it up to
 date: `python3 -I ~/Projects/claude-kit/tooling/inventory.py --write`.
 
-| part | level | built from | file |
-|---|---|---|---|
-| Button | atom | | src/components/ui/button.tsx |
-| Card | atom | | src/components/ui/card.tsx |
-| Collapsible | atom | | src/components/ui/collapsible.tsx |
-| Command | atom | | src/components/ui/command.tsx |
-| DropdownMenu | atom | | src/components/ui/dropdown-menu.tsx |
-| GoogleIcon | atom | | src/components/GoogleIcon.tsx |
-| icons | atom | | src/components/icons.tsx |
-| Input | atom | | src/components/ui/input.tsx |
-| Kbd | atom | | src/components/Kbd.tsx |
-| Label | atom | | src/components/ui/label.tsx |
-| MappingStrip | atom | | src/components/MappingStrip.tsx |
-| MinimapToggle | atom | | src/components/MinimapToggle.tsx |
-| Popover | atom | | src/components/ui/popover.tsx |
-| PositionLabel | atom | | src/components/PositionLabel.tsx |
-| ScrollArea | atom | | src/components/ui/scroll-area.tsx |
-| Select | atom | | src/components/ui/select.tsx |
-| SiteFooter | atom | | src/components/SiteFooter.tsx |
-| sonner | atom | | src/components/ui/sonner.tsx |
-| StatusChip | atom | | src/components/StatusChip.tsx |
-| Toggle | atom | | src/components/ui/toggle.tsx |
-| ToggleGroup | atom | | src/components/ui/toggle-group.tsx |
-| TripleArrow | atom | | src/components/TripleArrow.tsx |
-| TypeBadge | atom | | src/components/TypeBadge.tsx |
-| EpisodeList | molecule | icons | src/components/EpisodeList.tsx |
-| ErrorBoundary | molecule | Button | src/components/ErrorBoundary.tsx |
-| FetchError | molecule | Button | src/components/FetchError.tsx |
-| Header | molecule | Button, DropdownMenu | src/components/Header.tsx |
-| InlineNewReaderForm | molecule | Button, Input, Label | src/components/library/InlineNewReaderForm.tsx |
-| MangaMappingDisplay | molecule | TypeBadge | src/components/MangaMappingDisplay.tsx |
-| SeriesCombobox | molecule | Command, Popover | src/components/SeriesCombobox.tsx |
-| StepperInput | molecule | Input | src/components/StepperInput.tsx |
-| ViewModeToggle | molecule | ToggleGroup | src/components/library/ViewModeToggle.tsx |
-| AnimeCard | organism | Card, EpisodeList, InlinePositionRow, MappingStrip, MinimapToggle, StatusChip, TypeBadge | src/components/AnimeCard.tsx |
-| CatalogField | organism | AnimeCard, StatusChip | src/components/CatalogField.tsx |
-| CollectionSection | organism | Button, Card, icons, InlineNewReaderForm, Input, Label, PositionLabel, Select | src/components/CollectionSection.tsx |
-| InlinePositionRow | organism | PositionLabel, StepperInput | src/components/InlinePositionRow.tsx |
-| LibraryFlatView | organism | SeriesCard, ToggleGroup, ViewModeToggle | src/components/library/LibraryFlatView.tsx |
-| LibraryGroupedView | organism | Button, Card, Input, Label, SeriesCard, SeriesCombobox, ToggleGroup, TripleArrow, ViewModeToggle | src/components/library/LibraryGroupedView.tsx |
-| NewReaderForm | organism | Button, Card, Input, Label, SeriesCombobox | src/components/library/NewReaderForm.tsx |
-| NewSeriesForm | organism | Button, Card, InlineNewReaderForm, Input, Label, Select, SeriesCombobox | src/components/library/NewSeriesForm.tsx |
-| SeriesCard | organism | Button, Card, icons, InlineNewReaderForm, Input, Label, Select | src/components/library/SeriesCard.tsx |
-| About | page | Collapsible, Header, SiteFooter, TripleArrow | src/pages/About.tsx |
-| AnimeDetail | page | Button, Card, CollectionSection, FetchError, Header, icons, MangaMappingDisplay, MappingStrip, ScrollArea, SiteFooter, StatusChip, TypeBadge | src/pages/AnimeDetail.tsx |
-| Auth | page | Button, Card, GoogleIcon, Input, Label | src/pages/Auth.tsx |
-| Index | page | CatalogField, FetchError, Header, Kbd | src/pages/Index.tsx |
-| Library | page | Button, Header, LibraryFlatView, LibraryGroupedView, NewReaderForm, NewSeriesForm, SiteFooter | src/pages/Library.tsx |
-| NotFound | page | | src/pages/NotFound.tsx |
+| part | level | built from | relation | file |
+|---|---|---|---|---|
+| Button | atom | | new | src/components/ui/button.tsx |
+| Card | atom | | new | src/components/ui/card.tsx |
+| Collapsible | atom | | new | src/components/ui/collapsible.tsx |
+| Command | atom | | new | src/components/ui/command.tsx |
+| DropdownMenu | atom | | new | src/components/ui/dropdown-menu.tsx |
+| GoogleIcon | atom | | new | src/components/GoogleIcon.tsx |
+| icons | atom | | new | src/components/icons.tsx |
+| Input | atom | | new | src/components/ui/input.tsx |
+| Kbd | atom | | new | src/components/Kbd.tsx |
+| Label | atom | | new | src/components/ui/label.tsx |
+| MappingStrip | atom | | new | src/components/MappingStrip.tsx |
+| MinimapToggle | atom | | new | src/components/MinimapToggle.tsx |
+| Popover | atom | | new | src/components/ui/popover.tsx |
+| PositionLabel | atom | | new | src/components/PositionLabel.tsx |
+| ScrollArea | atom | | new | src/components/ui/scroll-area.tsx |
+| Select | atom | | new | src/components/ui/select.tsx |
+| SiteFooter | atom | | new | src/components/SiteFooter.tsx |
+| sonner | atom | | new | src/components/ui/sonner.tsx |
+| StatusChip | atom | | new | src/components/StatusChip.tsx |
+| Toggle | atom | | new | src/components/ui/toggle.tsx |
+| ToggleGroup | atom | | new | src/components/ui/toggle-group.tsx |
+| TripleArrow | atom | | new | src/components/TripleArrow.tsx |
+| TypeBadge | atom | | new | src/components/TypeBadge.tsx |
+| EpisodeList | molecule | icons | new | src/components/EpisodeList.tsx |
+| ErrorBoundary | molecule | Button | new | src/components/ErrorBoundary.tsx |
+| FetchError | molecule | Button | new | src/components/FetchError.tsx |
+| Header | molecule | Button, DropdownMenu | new | src/components/Header.tsx |
+| InlineNewReaderForm | molecule | Button, Input, Label | new | src/components/library/InlineNewReaderForm.tsx |
+| MangaMappingDisplay | molecule | TypeBadge | new | src/components/MangaMappingDisplay.tsx |
+| SeriesCombobox | molecule | Command, Popover | new | src/components/SeriesCombobox.tsx |
+| StepperInput | molecule | Input | new | src/components/StepperInput.tsx |
+| ViewModeToggle | molecule | ToggleGroup | extends ToggleGroup | src/components/library/ViewModeToggle.tsx |
+| AnimeCard | organism | Card, EpisodeList, InlinePositionRow, MappingStrip, MinimapToggle, StatusChip, TypeBadge | extends Card | src/components/AnimeCard.tsx |
+| CatalogField | organism | AnimeCard, StatusChip | new | src/components/CatalogField.tsx |
+| CollectionSection | organism | Button, Card, icons, InlineNewReaderForm, Input, Label, PositionLabel, Select | extends Card | src/components/CollectionSection.tsx |
+| InlinePositionRow | organism | PositionLabel, StepperInput | new | src/components/InlinePositionRow.tsx |
+| LibraryFlatView | organism | SeriesCard, ToggleGroup, ViewModeToggle | new | src/components/library/LibraryFlatView.tsx |
+| LibraryGroupedView | organism | Button, Card, Input, Label, SeriesCard, SeriesCombobox, ToggleGroup, TripleArrow, ViewModeToggle | new | src/components/library/LibraryGroupedView.tsx |
+| NewReaderForm | organism | Button, Card, Input, Label, SeriesCombobox | extends Card | src/components/library/NewReaderForm.tsx |
+| NewSeriesForm | organism | Button, Card, InlineNewReaderForm, Input, Label, Select, SeriesCombobox | extends Card | src/components/library/NewSeriesForm.tsx |
+| SeriesCard | organism | Button, Card, icons, InlineNewReaderForm, Input, Label, Select | new | src/components/library/SeriesCard.tsx |
+| About | page | Collapsible, Header, SiteFooter, TripleArrow | new | src/pages/About.tsx |
+| AnimeDetail | page | Button, Card, CollectionSection, FetchError, Header, icons, MangaMappingDisplay, MappingStrip, ScrollArea, SiteFooter, StatusChip, TypeBadge | new | src/pages/AnimeDetail.tsx |
+| Auth | page | Button, Card, GoogleIcon, Input, Label | new | src/pages/Auth.tsx |
+| Index | page | CatalogField, FetchError, Header, Kbd | new | src/pages/Index.tsx |
+| Library | page | Button, Header, LibraryFlatView, LibraryGroupedView, NewReaderForm, NewSeriesForm, SiteFooter | new | src/pages/Library.tsx |
+| NotFound | page | | new | src/pages/NotFound.tsx |
 
 47 parts: 23 atoms, 9 molecules, 9 organisms, 0 templates, 6 pages, 0 unsure.
 Tokens: src/index.css (90 named values).

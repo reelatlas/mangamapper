@@ -1,3 +1,4 @@
+// part: new — composed of ViewModeToggle, SeriesCombobox and SeriesCard
 import { useState, useMemo } from 'react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';

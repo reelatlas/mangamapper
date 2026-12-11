@@ -1,3 +1,4 @@
+// part: new — page, composed of Header, CatalogField and Kbd
 import { useRef } from 'react';
 import { Search } from 'lucide-react';
 import { Header } from '@/components/Header';

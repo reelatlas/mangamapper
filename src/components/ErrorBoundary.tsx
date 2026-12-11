@@ -1,3 +1,4 @@
+// part: new — the render-failure page, composed of Button
 import { Component, type ErrorInfo, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";

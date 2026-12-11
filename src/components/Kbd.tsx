@@ -1,3 +1,4 @@
+// part: new — DS17, the keycap
 import { cn } from '@/lib/utils';
 
 // Kbd — THE keycap (used for hotkey hints wherever they appear).

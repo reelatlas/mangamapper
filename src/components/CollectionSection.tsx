@@ -1,3 +1,4 @@
+// part: extends Card — the library block on a series page
 import { useState, useEffect, useCallback, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { useAuth } from '@/hooks/useAuth';
