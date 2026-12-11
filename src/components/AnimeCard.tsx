@@ -170,15 +170,17 @@ export const AnimeCard = ({ anime: listItem, onClose }: AnimeCardProps) => {
                     <div className="title-glow text-[18px] font-semibold text-syntax-string leading-tight wrap-break-word">
                       {anime.title}
                     </div>
-                    <div className="text-xs text-muted-foreground mt-0.5 wrap-break-word">
-                      <span lang={langOf(anime.originCountry)}>{subtextOf(anime)}</span>
-                      {[years, originLine(anime, mapping?.sourceType)].filter(Boolean).map((part, i) => (
-                        <span key={i} className="whitespace-nowrap">
-                          {subtextOf(anime) || i > 0 ? ' · ' : ''}
-                          {part}
-                        </span>
-                      ))}
-                    </div>
+                    {/* two lines under the title (my note, 2026-12-10): the names, then the years and the origin */}
+                    {subtextOf(anime) && (
+                      <div className="text-xs text-muted-foreground mt-0.5 wrap-break-word" lang={langOf(anime.originCountry)}>
+                        {subtextOf(anime)}
+                      </div>
+                    )}
+                    {(years || originLine(anime, mapping?.sourceType)) && (
+                      <div className="text-xs text-muted-foreground mt-0.5 whitespace-nowrap">
+                        {[years, originLine(anime, mapping?.sourceType)].filter(Boolean).join(' · ')}
+                      </div>
+                    )}
                   </div>
                 </div>
                 <StatusChip status={anime.status} className="mt-0.5 shrink-0" />

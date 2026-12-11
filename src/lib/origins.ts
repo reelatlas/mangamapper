@@ -24,16 +24,17 @@ const SOURCE_WORD: Record<string, string> = {
 };
 
 /**
- * The card's origin line: "from Japan", and the source's country where it differs ("from Japan · its manhwa from
- * South Korea", my words of 2026-12-10: "so when they differ its known"); null with no country stored (P6).
+ * The card's origin: the anime's country as its code in lower case ("jp"), and the source's where it differs ("jp ·
+ * kr manhwa"); my words of 2026-12-10: "so when they differ its known", then "do the abbreviation ... so jp ... kr ...
+ * cn ... us", lower case; null with no country stored (P6).
  */
 export const originLine = (
   s: Pick<AnimeSeries, 'originCountry' | 'sourceOriginCountry'>,
   sourceType: string | null | undefined,
 ) => {
-  const anime = countryName(s.originCountry);
+  const anime = s.originCountry?.toLowerCase();
   if (!anime) return null;
-  const source = countryName(s.sourceOriginCountry);
-  if (!source || s.sourceOriginCountry === s.originCountry) return `from ${anime}`;
-  return `from ${anime} · its ${(sourceType && SOURCE_WORD[sourceType]) || 'source'} from ${source}`;
+  const source = s.sourceOriginCountry?.toLowerCase();
+  if (!source || source === anime) return anime;
+  return `${anime} · ${source} ${(sourceType && SOURCE_WORD[sourceType]) || 'source'}`;
 };

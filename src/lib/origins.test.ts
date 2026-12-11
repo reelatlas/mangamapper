@@ -8,9 +8,9 @@ describe('origins (RM59)', () => {
     expect(countryName(null)).toBeNull();
   });
   it('says the source country only where it differs', () => {
-    expect(originLine({ originCountry: 'JP', sourceOriginCountry: 'JP' }, 'manga')).toBe('from Japan');
-    expect(originLine({ originCountry: 'JP', sourceOriginCountry: 'KR' }, 'manhwa')).toBe('from Japan · its manhwa from South Korea');
-    expect(originLine({ originCountry: 'JP', sourceOriginCountry: null }, 'light_novel')).toBe('from Japan');
+    expect(originLine({ originCountry: 'JP', sourceOriginCountry: 'JP' }, 'manga')).toBe('jp');
+    expect(originLine({ originCountry: 'JP', sourceOriginCountry: 'KR' }, 'manhwa')).toBe('jp · kr manhwa');
+    expect(originLine({ originCountry: 'JP', sourceOriginCountry: null }, 'light_novel')).toBe('jp');
     expect(originLine({ originCountry: null, sourceOriginCountry: null }, null)).toBeNull();
   });
   it('marks the native title\'s language from the anime\'s country', () => {
