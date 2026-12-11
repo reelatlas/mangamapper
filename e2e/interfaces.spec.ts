@@ -165,6 +165,13 @@ for (const id of TESTED) {
       await expect(names('english')).toHaveAttribute('aria-pressed', 'true');
     });
 
+    test('the count under the search: every series, or how many the search keeps (RM56)', async ({ page }) => {
+      const count = page.getByText(/^\d+( of \d+)? series$/);
+      await expect(count).toHaveText(`${PUBLIC.length} series`);
+      await search(page).fill('bravo');
+      await expect(count).toHaveText(`1 of ${PUBLIC.length} series`);
+    });
+
     test('a row\'s title and its status share one baseline (RM56)', async ({ page }) => {
       await settled(page);
       const gap = await rows(page).first().evaluate((row) => {

@@ -279,6 +279,8 @@ export function useCatalogBrowser({ series = NO_SERIES, view, sort = byTitle }: 
     setNames,
     /** The catalog in the interface's order, filtered by the query. */
     list,
+    /** How many series the catalog holds, before any query. */
+    total: series.length,
     searchRef,
     activateSearch,
     clearSearch,

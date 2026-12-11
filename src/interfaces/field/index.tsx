@@ -18,7 +18,7 @@ const LINE_FRACTION = 0.5;
 // browser's (docs/interfaces.md §3 and §4); the field draws its search line
 // and hands the browser its moves through `view`.
 const Field = ({ browser, view, loading, failed, retry }: InterfaceProps) => {
-  const { input, setInput, searchRef, activateSearch, clearSearch, onSearchKeyDown, names, setNames } = browser;
+  const { input, setInput, searchRef, activateSearch, clearSearch, onSearchKeyDown, names, setNames, q, list, total } = browser;
 
   return (
     <>
@@ -26,7 +26,8 @@ const Field = ({ browser, view, loading, failed, retry }: InterfaceProps) => {
           (spacing ruling, 2026-08-19). Left-aligned with the series title
           column: same width formula as the field's column, plus the 2ch
           cursor gutter so the label sits flush with the title glyphs. */}
-      <div className="container pb-16 pt-24 text-sm">
+      {/* the count's line takes 24 px of the 64 below the search (8 + 16), so the field stands where it did */}
+      <div className="container pb-10 pt-24 text-sm">
         {/* fontSize 18 = the field's TEXT_PX, so 52ch/2ch resolve identically
             to the title column's; the children size themselves in rem */}
         <div className="mx-auto w-[min(52ch,82%)] pl-[2ch]" style={{ fontSize: 18 }}>
@@ -121,6 +122,11 @@ const Field = ({ browser, view, loading, failed, retry }: InterfaceProps) => {
                 </button>
               ))}
             </div>
+          </div>
+          {/* the count (RM56, my pick of 2026-12-10): every series, or how many the search keeps; its line holds its
+              height while the catalog loads, so nothing under it moves (F150) */}
+          <div className="mt-2 h-4 text-label tabular-nums text-muted-foreground" aria-live="polite">
+            {total > 0 && (q ? `${list.length} of ${total} series` : `${total} series`)}
           </div>
         </div>
       </div>

@@ -30,6 +30,8 @@ const FALLOFF = 8;
 const OP_MIN = 0.08;
 const OP_EXP = 1.5;
 const TRACK_MAX = 2;
+// the status's share of its row's opacity: quieter than the title (RM56, my note of 2026-12-10; S68)
+const STATUS_ALPHA = 0.5;
 const LAG = 0.4;
 const LABEL_PX = 12; // --text-label's size (text-xs): the status and the subtext
 // the status column (RM56: hung left of the titles on a wide screen): the widest status word ("finished",
@@ -171,6 +173,7 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
     el.style.color = '';
     (el.children[0] as HTMLElement).style.opacity = '';
     (el.children[2] as HTMLElement).style.opacity = '';
+    (el.children[3] as HTMLElement).style.opacity = '';
   };
 
   const styleRows = () => {
@@ -204,7 +207,13 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
       const centered = Math.abs(d) < 0.5 && !openRef.current;
       el.style.color = centered ? 'hsl(var(--primary))' : '';
       (el.children[0] as HTMLElement).style.opacity = centered ? '1' : '0';
-      (el.children[2] as HTMLElement).style.opacity = (f * f).toFixed(2); // meta reveal: center
+      // the status: every row's, quieter than the title (RM56, my note of 2026-12-10: "a little more faded/transparent
+      // so they really dont stick out as much"), revealed toward the center as before
+      (el.children[2] as HTMLElement).style.opacity = (f * f * STATUS_ALPHA).toFixed(2);
+      // the native title under the focused title only (RM56): it fades in as a row reaches the focus line and out as it
+      // leaves, so a scroll crossfades it from row to row; a row whose native title matched the search keeps it
+      const sub = el.children[3] as HTMLElement;
+      sub.style.opacity = sub.dataset.matched ? '1' : Math.max(0, 1 - Math.abs(d) * 2).toFixed(2);
     }
   };
 
@@ -598,7 +607,8 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
               }}
             >
               <span className="col-start-1 row-start-1 w-[2ch] shrink-0 whitespace-pre text-primary opacity-0 lg:col-start-2">
-                {'> '}
+                {/* the focus is its color alone (RM56, my pick of 2026-12-10); the 2ch gutter stays, where the
+                    search's magnifier sits, so the titles keep their line with the search's text */}
               </span>
               <span
                 className="col-start-2 row-start-1 min-w-0 shrink overflow-hidden text-ellipsis lg:col-start-3"
@@ -611,7 +621,8 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
               {/* the subtext (RM56): the native title, smaller and quieter, never the English twice; its own weight,
                   tracking and color, so the focus's emphasis on the row stays on the title */}
               <span
-                className="col-start-2 row-start-2 min-w-0 overflow-hidden text-ellipsis text-label font-normal tracking-normal text-muted-foreground lg:col-start-3"
+                className="col-start-2 row-start-2 min-w-0 overflow-hidden text-ellipsis text-label font-normal tracking-normal text-muted-foreground opacity-0 lg:col-start-3"
+                data-matched={q && subtextOf(s)?.toLowerCase().includes(q) ? '' : undefined}
                 dangerouslySetInnerHTML={{ __html: subHTML(s) }}
               />
             </div>
