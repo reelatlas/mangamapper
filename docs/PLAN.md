@@ -2,6 +2,8 @@
 
 Owner: Sean. Started 2026-08-19 (the first session counted); this file 2026-12-05. Goal: an anime to manga chapter-mapping catalog where every position shown is true.
 
+**V1, the launch (my words, 2026-12-10):** the home page (the index of series with their episodes; a series opened shows its details in a dialog, as the field does, or however each interface opens one), the home page's interfaces and palettes, and About. No sign-in at launch. Later, past V1: features that need a sign-in (bookmarks; mapping what a person watches and reads to the right reader and a link to it, the first concept's reader logic; one day a reader of our own). The series page at `/anime/:id` is the first concept's and is not maintained: parked (RM55), kept in case it is needed.
+
 The order work is taken in. An item keeps its id for good (`RM1`, `RM2`, ...; `RM`, not the kit's `R`, since the ledger has an R family of rules and `R7` here is always a ledger rule); a ledger record, a changelog entry, a research batch, or a commit that comes from it names the id, so each can be found from the other. No dates ahead. Where the work stands day to day is `docs/STATE.md`; the data cycle each item runs through is `CLAUDE.md` ▸ "The data cycle".
 
 ## Now
@@ -102,6 +104,7 @@ Wanted, not shaped yet.
 
 Set aside, each with what would bring it back.
 
+- **RM55 The first concept's series page (`/anime/:id`) and its episode jump**: parked on my word (2026-12-10): "this page here is when i had my first concept so lets park it for now ... for the main mvp and v1 launch, it'll just be an index with episodes, you click into a series and get the details whether in a pop up like the main theme, or however we design it across all our other themes". Kept, not removed, in case it is needed. Its episode jump, built by kit:R41's trial on the branch `trial-episode-jump` (ba9b7a10, not on `main`), had my notes: the jump is too instant; the jump and the table's header should be sticky; typing a number shoots me down the table, losing the headers and the jump field; the episode table should be a fixed height so the page does not scroll endlessly. Trigger: I come back to this page. The trial chose this page without reading which surfaces are the product: a trial is set on the home page from now on.
 - **RM19 The AniList lanes**: the catch-up (refresh-anilist dry run, then all, heal, census), the first OTHER snapshot, the restage, re-zero's resolve debt, then B's first new-IP sitting. Trigger: the AniList API answers (403 at last check).
 - **RM20 The public API**: a versioned view of canonical under our own ids, with per-row provenance on episodes.type first. Trigger: the catalog is trusted enough to sell.
 - **RM21 The arc model**: source arcs and anime arcs in their own tables. Trigger: the franchise-above-series design pass.
