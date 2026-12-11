@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Error wording, four ways</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<!--PAGE-KIT: build.py puts the page kit's marker here-->
+<style>
+[hidden] { display: none !important; }
+:root {
+/*APP-TOKENS*/
+}
+.controls { display: grid; gap: var(--spacing-gap-part); }
+.control { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: var(--spacing-gap-row); align-items: center; }
+.control > span { color: var(--soft); font: var(--text-small--font); }
+@media (max-width: 600px) { .control { grid-template-columns: minmax(0, 1fr); } }
+.why { min-height: 1lh; }
+.screen { background: var(--app-background); border-radius: var(--radius-panel); padding: 24px 16px; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 20px; color-scheme: dark; }
+.slot { display: grid; gap: 8px; align-content: start; }
+.slot > p { margin: 0; color: var(--app-muted-foreground); font: 12px/1.4 var(--font-body); }
+.err { border: 1px dashed var(--app-border); background: var(--app-card); padding: 24px; font: 14px/20px 'IBM Plex Mono', ui-monospace, Menlo, monospace; color: var(--app-foreground); overflow-wrap: break-word; display: grid; gap: 12px; }
+.err p { margin: 0; }
+.err .ln { color: var(--app-muted-foreground); }
+.err .acts { display: flex; flex-wrap: wrap; gap: 0 24px; margin-bottom: -8px; }
+.err .acts span { color: var(--app-primary); min-height: 44px; display: inline-flex; align-items: center; }
+.c-call { color: var(--app-foreground); }
+.c-p { color: var(--app-muted-foreground); }
+.c-path { color: var(--app-muted-foreground); }
+.c-st { color: var(--st); }
+.c-st.bold { font-weight: 600; }
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="head">
+    <div class="head-text">
+      <h1>Error wording, four ways</h1>
+      <p class="sub">A lo-fi of the nine errors in the app's own colors and font, to choose a wording, a status color and a retry before anything is redrawn. RM57 round 4, 2026-12-11.</p>
+    </div>
+  </header>
+
+  <section class="panel" aria-labelledby="pick-h">
+    <div class="head-text">
+      <h2 id="pick-h">Switches</h2>
+      <p class="note">Set to my recommendation. Every card below follows the switches.</p>
+    </div>
+    <div class="controls">
+      <div class="control"><span id="l-grammar">Wording</span><div class="chips" role="group" aria-labelledby="l-grammar" data-k="grammar"></div></div>
+      <div class="control"><span id="l-color">Status color</span><div class="chips" role="group" aria-labelledby="l-color" data-k="color"></div></div>
+      <div class="control"><span id="l-act">Retry</span><div class="chips" role="group" aria-labelledby="l-act" data-k="act"></div></div>
+      <div class="control"><span id="l-line">Line under it</span><div class="chips" role="group" aria-labelledby="l-line" data-k="line"></div></div>
+    </div>
+    <p class="note why" id="why"></p>
+  </section>
+
+  <section class="panel" aria-labelledby="cards-h">
+    <div class="head-text">
+      <h2 id="cards-h">The nine errors</h2>
+      <p class="note">The card alone, on the app's ground; the header above it and the page around it are as they were.</p>
+    </div>
+    <div class="screen" id="screen"></div>
+  </section>
+</main>
+<script>
+{
+const STATES = [
+  { name: 'The catalog failed', call: 'fetch_series', st: 'failed', line: "the catalog didn't load", acts: ['retry'] },
+  { name: 'Offline', call: 'fetch_series', st: 'offline', line: "the catalog loads when you're back", acts: ['retry'] },
+  { name: 'The list crashed', call: 'draw_list', st: 'failed', line: 'the list hit a bug', acts: ['retry'] },
+  { name: "The list's view failed to load", call: 'load_view', st: 'failed', line: "the view didn't load", acts: ['retry'] },
+  { name: 'The page crashed', call: 'draw_page', st: 'failed', line: 'this page hit a bug', acts: ['retry', 'home'] },
+  { name: 'A page that does not exist', call: 'open', st: 'not_found', what: 'page', path: '/no-such-page', line: '', acts: ['home'] },
+  { name: 'A series failed', call: 'fetch_series', st: 'failed', line: "the series didn't load", acts: ['retry', 'home'] },
+  { name: 'A series that does not exist', call: 'fetch_series', st: 'not_found', what: 'series', line: 'no series lives here', acts: ['home'] },
+  { name: "A series' chapter map failed", call: 'fetch_mapping', st: 'failed', line: "the chapter map didn't load", acts: ['retry'] },
+];
+const e = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const r = (cls, t) => `<span class="${cls}">${e(t)}</span>`;
+const words = (st) => st.replace('_', ' ');
+const GRAMMARS = {
+  shell: { label: 'call: status', why: 'How a terminal reports a failed command (cd: no such file or directory: x). No parentheses; the 404 and the missing series say it in the same idiom.',
+    head: (s) => s.st === 'not_found'
+      ? r('c-call', s.call) + r('c-p', ': ') + r('c-st', `no such ${s.what}`) + (s.path ? r('c-p', ': ') + r('c-path', s.path) : '')
+      : r('c-call', s.call) + r('c-p', ': ') + r('c-st', words(s.st)) },
+  arrow: { label: 'call() → status', why: 'The call and what it returned. The arrow says "and then"; the status reads as a value.',
+    head: (s) => r('c-call', s.call) + r('c-p', s.path ? `("` : '()') + (s.path ? r('c-path', s.path) + r('c-p', '")') : '') + r('c-p', ' → ') + r('c-st', s.st) },
+  mark: { label: '✗ call status', why: 'A test runner\'s line: the mark says it failed, so the status can be one plain word.',
+    head: (s) => r('c-st', '✗ ') + r('c-call', s.call) + (s.path ? ' ' + r('c-path', s.path) : '') + ' ' + r('c-st', words(s.st)) },
+  comment: { label: 'call() // status', why: 'The status as a comment, the same // the empty states use (// no_series).',
+    head: (s) => r('c-call', s.call) + r('c-p', s.path ? `("` : '()') + (s.path ? r('c-path', s.path) + r('c-p', '")') : '') + ' ' + r('c-st', `// ${words(s.st)}`) },
+};
+const COLORS = {
+  amber: { label: 'amber', v: 'var(--app-syntax-number)', why: 'The app\'s number color: reads as a warning, calmer than red, and far from the blue of the actions.' },
+  red: { label: 'red', v: 'var(--app-destructive)', why: 'The app\'s one red (sign_out, cancel): the plainest "this failed", and the loudest.' },
+  pink: { label: 'pink', v: 'var(--app-syntax-mark)', why: 'The app\'s mark color: code-like and distinct, but it does not say "failed" by itself.' },
+  plain: { label: 'no color', v: 'var(--app-foreground)', bold: true, why: 'Gray and white only, the status in semibold; the actions are the one color on the card.' },
+};
+const ACTS = {
+  prompt: { label: '> retry', f: (a) => `> ${a === 'home' ? 'return_home' : 'retry'}`, why: 'The app\'s own commands are written this way: > sign_in in the header.' },
+  call: { label: 'retry()', f: (a) => `${a === 'home' ? 'return_home' : 'retry'}()`, why: 'A function you call; drops the caret.' },
+  glyph: { label: '↻ retry', f: (a) => (a === 'home' ? '← return_home' : '↻ retry'), why: 'A glyph for each action instead of a prompt.' },
+  bracket: { label: '[retry]', f: (a) => `[${a === 'home' ? 'return_home' : 'retry'}]`, why: 'A terminal menu\'s keys, the brackets saying "press this".' },
+};
+const LINES = { on: { label: 'on', why: 'One lowercase phrase, no period, for a reader who does not read code.' }, off: { label: 'off', why: 'The first line alone.' } };
+const SETS = { grammar: GRAMMARS, color: COLORS, act: ACTS, line: LINES };
+const pick = { grammar: 'shell', color: 'amber', act: 'prompt', line: 'on' };
+let last = 'grammar';
+for (const [k, set] of Object.entries(SETS)) {
+  const box = document.querySelector(`[data-k="${k}"]`);
+  box.innerHTML = Object.entries(set).map(([id, o]) => `<button class="chip" type="button" data-id="${id}" aria-pressed="${pick[k] === id}">${e(o.label)}</button>`).join('');
+  box.addEventListener('click', (ev) => {
+    const b = ev.target.closest('button'); if (!b) return;
+    pick[k] = b.dataset.id; last = k;
+    box.querySelectorAll('button').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+    draw();
+  });
+}
+function draw() {
+  const g = GRAMMARS[pick.grammar], c = COLORS[pick.color], a = ACTS[pick.act];
+  const screen = document.getElementById('screen');
+  screen.style.setProperty('--st', c.v);
+  screen.innerHTML = STATES.map((s) => `<div class="slot"><p>${e(s.name)}</p><div class="err" role="img" aria-label="${e(s.name)}">
+    <p>${c.bold ? g.head(s).replaceAll('class="c-st"', 'class="c-st bold"') : g.head(s)}</p>
+    ${pick.line === 'on' && s.line ? `<p class="ln">${e(s.line)}</p>` : ''}
+    <div class="acts">${s.acts.map((x) => `<span>${e(a.f(x))}</span>`).join('')}</div></div></div>`).join('');
+  document.getElementById('why').textContent = SETS[last][pick[last]].why;
+}
+draw();
+}
+</script>
+</body>
+</html>

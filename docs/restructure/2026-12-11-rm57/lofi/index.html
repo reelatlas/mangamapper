@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Error wording, four ways</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style data-from="page-kit" data-hash="e60c138b344b">
+/* from page-kit: put here by claude-kit tooling/page-kit.py, never edited in the page */
+/* The page kit's foundations (claude-kit R29; kit frontend F14, F15, F4, F109): every value a working page
+   wears, named by its role in the kit's vocabulary (F119; renamed into it by claude-kit R31). A color is written once, its light value then its dark one. The parts read
+   these names and no value of their own; a project that wants its working pages in its own look sets
+   these names again in a file of its own, put in after this one.
+   Two switches set a page's or a section's density and corners (kit frontend F133, F134): `data-density` (compact,
+   default, roomy) and `data-shape` (square, soft, default, round, pill), on the root or any element. Each sets a factor;
+   every size is made from the factors in the second block, which is declared on every element that carries a switch. */
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap");
+
+:root {
+  color-scheme: light dark;
+
+  /* Color: one metal, steel, from its light to its dark: the page, what sits on it, what is written on it */
+  --paper: light-dark(#e6ebf0, #12161b);        /* the page's ground, and a well inside a panel */
+  --panel: light-dark(#f7f9fb, #1b2027);        /* a panel's ground */
+  --ink: light-dark(#1a212b, #e7ebf0);          /* text */
+  --soft: light-dark(#566273, #9ba7b5);         /* text that stands back: a note, a column's head */
+  --line: light-dark(#cdd5de, #313a45);         /* a border, a rule between rows */
+  --accent: light-dark(#384a60, #c6d1de);       /* the one thing picked, a link, the focus ring */
+  --accent-ink: light-dark(#f5f8fb, #12161b);   /* text on the accent */
+  --wash: light-dark(#dce4ed, #29323d);         /* the accent's quiet ground */
+  --hover: color-mix(in srgb, var(--ink) 7%, var(--paper));   /* a control under the pointer: the well, a step toward the ink */
+  --link: var(--accent);                        /* a link */
+  --ring: var(--accent);                        /* the focus line and a selected control's edge */
+  --disabled: color-mix(in oklab, var(--soft) 50%, var(--line));   /* a control that cannot be used: halfway from a line to the text that stands back (Sean, 2026-12-10) */
+
+  /* Color: a state said by its tone, each a text color and its ground, each a metal: patina, brass, copper, cobalt */
+  --good: light-dark(#2c6a5c, #8fd0bd);
+  --good-wash: light-dark(#d9eae4, #1b2f2a);
+  --warn: light-dark(#76580f, #dcc37c);
+  --warn-wash: light-dark(#efe7cf, #322b17);
+  --miss: light-dark(#97472f, #e8a790);
+  --miss-wash: light-dark(#f2e1da, #37221b);
+  --info: light-dark(#2d5c88, #9dc4ea);
+  --info-wash: light-dark(#d9e6f2, #1b2a39);
+
+  /* Color: how the metal takes the light */
+  --paper-sheen: linear-gradient(180deg, light-dark(#eaeef2, #151a20), light-dark(#e3e8ee, #10141a));   /* the page's ground, lit from above, barely */
+  --sheen: linear-gradient(180deg, light-dark(#41546b, #cdd7e2), light-dark(#35475c, #bcc8d6));         /* the accent as a surface: what is pressed */
+  --glint: light-dark(rgb(255 255 255 / 0.5), rgb(255 255 255 / 0.04));                                 /* the lit top edge of a panel */
+  --shadow-low: 0 1px 2px light-dark(rgb(26 33 43 / 0.05), rgb(0 0 0 / 0.3)), 0 4px 6px -1px light-dark(rgb(26 33 43 / 0.04), rgb(0 0 0 / 0.18));   /* a panel's shadow */
+
+  /* Switch: the factors the two switches set, each 1 at the default; a page or a section sets them by its density and shape attributes, never by hand */
+  --spacing-factor: 1;                          /* the base unit's: compact 0.75, roomy 1.25 (F133) */
+  --text-factor: 1;                             /* the text steps': compact 0.875, roomy 1.125 (F133) */
+  --radius-factor: 1;                           /* every corner role's: square 0, soft 0.5, round and pill 1.5 (F134) */
+  --radius-full: 0px;                           /* the least corner a control takes: 999px at pill alone, so a control is round (F134) */
+}
+
+/* The switches: density sets the base unit and the text steps, shape the corners (kit frontend F133, F134) */
+[data-density="compact"] { --spacing-factor: 0.75; --text-factor: 0.875; }
+[data-density="default"] { --spacing-factor: 1; --text-factor: 1; }
+[data-density="roomy"] { --spacing-factor: 1.25; --text-factor: 1.125; }
+[data-shape="square"] { --radius-factor: 0; --radius-full: 0px; }
+[data-shape="soft"] { --radius-factor: 0.5; --radius-full: 0px; }
+[data-shape="default"] { --radius-factor: 1; --radius-full: 0px; }
+[data-shape="round"] { --radius-factor: 1.5; --radius-full: 0px; }
+[data-shape="pill"] { --radius-factor: 1.5; --radius-full: 999px; }
+
+/* Every size, made from the switches' factors. Declared on every element that carries a switch as well as the root:
+   a custom property is worked out where it is declared and inherited as a value, so a size made at the root alone
+   would keep the root's density inside a section set to another (F133). At the default, the values of before. */
+:root, [data-density], [data-shape] {
+
+  /* Space: one base unit, and each distance named as a number of it */
+  --spacing: round(nearest, calc(4px * var(--spacing-factor)), 1px);   /* the base unit: every distance is a whole number of it */
+  --spacing-pad-page: calc(var(--spacing) * 4); /* the gutter at the page's sides */
+  --spacing-pad-panel: calc(var(--spacing) * 6); /* inside a panel */
+  --spacing-gap-panel: calc(var(--spacing) * 6); /* between panels */
+  --spacing-gap-part: calc(var(--spacing) * 4); /* between a panel's regions */
+  --spacing-gap-row: calc(var(--spacing) * 2);  /* between lines that belong together */
+  --spacing-gap-tight: calc(var(--spacing) * 1); /* between things that read as one */
+
+  /* Type: three faces */
+  --font-display: "Bricolage Grotesque", "IBM Plex Sans", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* Type: the ladder, Tailwind's steps at a 16 px base, each a size and its line, the line a whole number of the base unit */
+  --text-xs: round(nearest, calc(12px * var(--text-factor)), 1px);
+  --text-xs--line-height: calc(var(--spacing) * 4);
+  --text-sm: round(nearest, calc(14px * var(--text-factor)), 1px);
+  --text-sm--line-height: calc(var(--spacing) * 5);
+  --text-base: round(nearest, calc(16px * var(--text-factor)), 1px);
+  --text-base--line-height: calc(var(--spacing) * 6);
+  --text-lg: round(nearest, calc(18px * var(--text-factor)), 1px);
+  --text-lg--line-height: calc(var(--spacing) * 7);
+  --text-xl: round(nearest, calc(20px * var(--text-factor)), 1px);
+  --text-xl--line-height: calc(var(--spacing) * 7);
+  --text-2xl: round(nearest, calc(24px * var(--text-factor)), 1px);
+  --text-2xl--line-height: calc(var(--spacing) * 8);
+  --text-3xl: round(nearest, calc(30px * var(--text-factor)), 1px);
+  --text-3xl--line-height: calc(var(--spacing) * 9);
+  --text-4xl: round(nearest, calc(36px * var(--text-factor)), 1px);
+  --text-4xl--line-height: calc(var(--spacing) * 10);
+
+  /* Type: the weights, by their hundred */
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Type: the roles a page wears, each a step of the ladder and a weight; heading 1 to 4 are what h1 to h4 wear, and at a phone's width heading 1 takes 3xl and heading 2 xl */
+  --text-heading-1: var(--text-4xl);            /* the page's title, what h1 wears */
+  --text-heading-1--line-height: var(--text-4xl--line-height);
+  --text-heading-1--font-weight: var(--font-weight-bold);
+  --text-heading-1--font-family: var(--font-display);
+  --text-heading-1--font: var(--text-heading-1--font-weight) var(--text-heading-1)/var(--text-heading-1--line-height) var(--text-heading-1--font-family);
+  --text-heading-2: var(--text-2xl);            /* a panel's title, what h2 wears */
+  --text-heading-2--line-height: var(--text-2xl--line-height);
+  --text-heading-2--font-weight: var(--font-weight-bold);
+  --text-heading-2--font-family: var(--font-display);
+  --text-heading-2--font: var(--text-heading-2--font-weight) var(--text-heading-2)/var(--text-heading-2--line-height) var(--text-heading-2--font-family);
+  --text-heading-3: var(--text-lg);             /* a group's heading, a card's title, what h3 wears */
+  --text-heading-3--line-height: var(--text-lg--line-height);
+  --text-heading-3--font-weight: var(--font-weight-semibold);
+  --text-heading-3--font-family: var(--font-body);
+  --text-heading-3--font: var(--text-heading-3--font-weight) var(--text-heading-3)/var(--text-heading-3--line-height) var(--text-heading-3--font-family);
+  --text-heading-4: var(--text-base);           /* a heading inside a group, what h4 wears */
+  --text-heading-4--line-height: var(--text-base--line-height);
+  --text-heading-4--font-weight: var(--font-weight-semibold);
+  --text-heading-4--font-family: var(--font-body);
+  --text-heading-4--font: var(--text-heading-4--font-weight) var(--text-heading-4)/var(--text-heading-4--line-height) var(--text-heading-4--font-family);
+  --text-lead: var(--text-lg);                  /* the line under a title */
+  --text-lead--line-height: var(--text-lg--line-height);
+  --text-lead--font-weight: var(--font-weight-normal);
+  --text-lead--font-family: var(--font-body);
+  --text-lead--font: var(--text-lead--font-weight) var(--text-lead)/var(--text-lead--line-height) var(--text-lead--font-family);
+  --text-body: var(--text-base);
+  --text-body--line-height: var(--text-base--line-height);
+  --text-body--font-weight: var(--font-weight-normal);
+  --text-body--font-family: var(--font-body);
+  --text-body--font: var(--text-body--font-weight) var(--text-body)/var(--text-body--line-height) var(--text-body--font-family);
+  --text-small: var(--text-sm);                 /* a note, a table's text */
+  --text-small--line-height: var(--text-sm--line-height);
+  --text-small--font-weight: var(--font-weight-normal);
+  --text-small--font-family: var(--font-body);
+  --text-small--font: var(--text-small--font-weight) var(--text-small)/var(--text-small--line-height) var(--text-small--font-family);
+  --text-hint: var(--text-xs);                  /* the least text */
+  --text-hint--line-height: var(--text-xs--line-height);
+  --text-hint--font-weight: var(--font-weight-normal);
+  --text-hint--font-family: var(--font-body);
+  --text-hint--font: var(--text-hint--font-weight) var(--text-hint)/var(--text-hint--line-height) var(--text-hint--font-family);
+  --text-control: var(--text-sm);               /* the words in a control: a field's and its placeholder, a select's, a button's, a switch's; regular, as body text is (Sean, 2026-12-09) */
+  --text-control--line-height: var(--text-sm--line-height);
+  --text-control--font-weight: var(--font-weight-normal);
+  --text-control--font-family: var(--font-body);
+  --text-control--font: var(--text-control--font-weight) var(--text-control)/var(--text-control--line-height) var(--text-control--font-family);
+  --text-label: var(--text-sm);                 /* a column's head, a table row's name: a word that names, at medium */
+  --text-label--line-height: var(--text-sm--line-height);
+  --text-label--font-weight: var(--font-weight-medium);
+  --text-label--font-family: var(--font-body);
+  --text-label--font: var(--text-label--font-weight) var(--text-label)/var(--text-label--line-height) var(--text-label--font-family);
+  --text-name: var(--text-sm);                  /* the name of a thing in the code */
+  --text-name--line-height: var(--text-sm--line-height);
+  --text-name--font-weight: var(--font-weight-medium);
+  --text-name--font-family: var(--font-mono);
+  --text-name--font: var(--text-name--font-weight) var(--text-name)/var(--text-name--line-height) var(--text-name--font-family);
+  --text-code: var(--text-sm);                  /* a path, a value */
+  --text-code--line-height: var(--text-sm--line-height);
+  --text-code--font-weight: var(--font-weight-normal);
+  --text-code--font-family: var(--font-mono);
+  --text-code--font: var(--text-code--font-weight) var(--text-code)/var(--text-code--line-height) var(--text-code--font-family);
+
+  /* Size: the sizes of things */
+  --page-max-width: 1080px;                     /* the page's column */
+  --size-measure: 65ch;                         /* a line of running text (Sean, 2026-12-10: the template's, the common measure) */
+  --border-hairline: 1px;                       /* a border's width */
+  --border-ring: var(--border-hairline);        /* the focus line: a control's own stroke, recolored, its width unchanged (Sean, 2026-12-09) */
+  --size-line: var(--text-control--line-height);  /* the line of the kit's parts: the sm step's, 20 */
+  --size-line-room: calc(var(--size-line) + var(--spacing));   /* a line that holds a part as tall as itself, a chip: the line and a unit, 24 */
+  --spacing-pad-control: calc(var(--spacing) * 1.5);   /* a control's padding above and below, twice it at its sides: 6 */
+  --spacing-pad-row: calc(var(--spacing) * 2);  /* a row's padding above and below, a row of a list or a table's: 8 */
+  --size-control: calc(var(--size-line) + var(--spacing-pad-control) * 2);   /* a control's height: its line and its padding above and below, 32 */
+  --size-row: calc(var(--size-line-room) + var(--spacing-pad-row) * 2);      /* a row of a list or a table: its line with room and its padding, 40, its rule apart */
+  --size-target: calc(var(--spacing) * 11);     /* a count's cell, and the least a finger needs */
+  --table-name-width: 160px;                    /* a table's column that names a row */
+  --table-num-width: 88px;                      /* a table's column of numbers */
+  --table-chip-width: 144px;                    /* a table's column of chips */
+  --table-text-width: 280px;                    /* a table's column of words; with room to spare, every column grows by the same share */
+  --input-width: var(--table-text-width);       /* an input's width: a table's column of words wide, 280 */
+  --input-font-size: var(--text-control);       /* an input's words: a control's, as every control's */
+
+  /* Control: the layer every control reads, its states by the kit's words (F137, F138); a part's own token only where it differs */
+  --control-height: var(--size-control);        /* the set's height, and a finger's on a touch screen */
+  --control-padding-inline: calc((var(--size-line) + var(--spacing-pad-control) * 2) * 3 / 8);   /* its sides: the set's height times 3/8, 12 (F135); a finger's taller control keeps them */
+  --control-background: var(--panel);           /* at rest, where a control has a ground of its own */
+  --control-background-hovered: var(--hover);
+  --control-background-selected: var(--sheen);  /* the one that is on: pressed, checked, selected */
+  --control-border: var(--line);
+  --control-border-selected: var(--ring);
+  --control-ring: var(--ring);               /* focused: its own edge in this color, at its own width, nothing outside its box (Sean, 2026-12-09) */
+  --control-ring-selected: var(--control-ink-selected);   /* a filled control focused: the line in its own ink, a hairline inside its edge, where the accent would vanish in the fill */
+  --control-ink: var(--ink);
+  --control-ink-selected: var(--accent-ink);
+  --control-background-pressed: color-mix(in srgb, var(--ink) 12%, var(--paper));   /* a control pressed: a step past the hover's 7% (Sean, 2026-12-09) */
+  --control-veil-hovered: color-mix(in srgb, var(--control-ink-selected) 12%, transparent);   /* a filled control hovered: a veil of its own ink over its fill, whatever the fill */
+  --control-veil-pressed: color-mix(in srgb, var(--control-ink-selected) 22%, transparent);   /* and pressed */
+  --control-ink-disabled: var(--disabled);      /* a control that cannot be used: its ground and its border gone */
+
+  /* Radius */
+  --radius-xl: 12px;                            /* a step of the ladder */
+  --radius-2xl: 16px;                           /* a step of the ladder */
+  --radius-panel: calc(var(--radius-2xl) * var(--radius-factor));   /* a panel, a group of controls */
+  --radius-control: max(calc(var(--radius-xl) * var(--radius-factor)), var(--radius-full));   /* a control that stands alone */
+  --radius-nested: max(calc(var(--radius-panel) - var(--spacing)), var(--radius-full));   /* a control inside a padded group, one unit in: the group's 16 less that inset of 4 (F64) */
+  --radius-inset: max(calc(var(--radius-control) - var(--spacing-gap-tight)), var(--radius-full));   /* a part inside a control, one unit in: a switch's choice, the control's corner less that inset (F64; Sean, 2026-12-10) */
+  --radius-pill: calc(999px * var(--radius-factor));   /* a chip */
+}
+
+/* The viewer's choice of theme, where the page is given one */
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+/* The page's own theme switch (a switch of three radios named `theme`): what is checked there wins */
+:root:has(input[name="theme"][value="light"]:checked) { color-scheme: light; }
+:root:has(input[name="theme"][value="dark"]:checked) { color-scheme: dark; }
+
+/* A finger: a control is as tall as a finger needs */
+@media (pointer: coarse) {
+  :root, [data-density], [data-shape] { --size-control: var(--size-target); }
+  :root, [data-density], [data-shape] { --input-font-size: max(var(--text-control), 16px); }   /* the least iOS types in without zooming (kit pitfalls K100) */
+}
+
+/* A phone's width: the page's own sizes step down */
+@media (max-width: 640px) {
+  :root, [data-density], [data-shape] {
+    --text-heading-1: var(--text-3xl);
+    --text-heading-1--line-height: var(--text-3xl--line-height);
+    --text-heading-2: var(--text-xl);
+    --text-heading-2--line-height: var(--text-xl--line-height);
+    --spacing-pad-panel: calc(var(--spacing) * 4);
+    --spacing-gap-panel: calc(var(--spacing) * 4);
+  }
+}
+/* The page kit's parts (claude-kit R29): what a working page is built from. Every rule reads the
+   foundations' names and sets no value of its own. A part sets no margin on its outer edge (kit frontend
+   F38), the page's own centering aside: what holds it sets the gap. A page's own rules name its own classes only. */
+
+/* Base: the page's ground, and the text styles its elements wear */
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }   /* read by a screen reader, not drawn: Tailwind's name */
+html { scrollbar-gutter: stable; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }   /* text drawn thinner on a Mac, which alone honors it: light words on a dark ground read lighter, Tailwind's `antialiased` (Sean's pick on the real page, 2026-12-09) */
+html, body { margin: 0; }
+body { min-height: 100vh; background: var(--paper) var(--paper-sheen) fixed; color: var(--ink); font: var(--text-body--font); }
+h1, h2, h3, h4, p, ul, ol { margin: 0; }
+h1 { font: var(--text-heading-1--font); text-wrap: balance; }
+h2 { font: var(--text-heading-2--font); text-wrap: balance; }
+h3 { font: var(--text-heading-3--font); text-wrap: balance; }
+h4 { font: var(--text-heading-4--font); text-wrap: balance; }
+a { color: var(--accent); text-underline-offset: calc(var(--spacing) / 2); }
+button { font: inherit; color: inherit; }
+code { font: var(--text-code--font); overflow-wrap: anywhere; }
+/* Focus: the element's own edge in the focus color, at its stroke's width, on its stroke's place: an outline drawn
+   over the border (an offset of minus its width), so it follows the corner, takes no room, moves nothing, is never
+   clipped and still shows in forced colors. An element with no border of its own gets the same hairline at its edge.
+   A filled control (the accent, a pressed one) takes the line in its own ink, a hairline inside its edge, since the
+   accent would vanish in its fill. Never a ring outside the box, never a thicker line (Sean, 2026-12-09; F65). */
+:focus-visible { outline: var(--border-ring) solid var(--control-ring); outline-offset: calc(var(--border-ring) * -1); }
+.button.accent:focus-visible, .switch button[aria-pressed="true"]:focus-visible, button.chip[aria-pressed="true"]:focus-visible, .cell[aria-pressed="true"]:focus-visible { outline-color: var(--control-ring-selected); outline-offset: calc(var(--border-ring) * -2); }
+.button:disabled:focus-visible, .button[aria-disabled="true"]:focus-visible { outline-color: var(--control-ring); outline-offset: calc(var(--border-ring) * -1); }   /* a disabled filled button has lost its fill, so its line is the plain one, never its own pale ink on the panel (the blind read of 2026-12-09) */
+
+/* A control's states: one word, one meaning, on every part (kit frontend F138), read from the element's own state
+   first and a `data-*` word only where the platform has none. hovered `:hover`; pressed `:active`; focused `:focus`;
+   focus-visible `:focus-visible` (a label, `:has(:focus-visible)`); selected, the one word for on, `[aria-pressed="true"]`,
+   `[aria-selected="true"]`, `[aria-checked="true"]`, `:checked` (a label, `:has(:checked)`); disabled `:disabled`,
+   `[aria-disabled="true"]`; invalid `[aria-invalid="true"]`, `:user-invalid`; open `[aria-expanded="true"]`, `[open]`,
+   `:popover-open`. When two meet, hovered gives way to focused, focused to pressed, and disabled cancels them: a hover
+   is written `:hover:where(:enabled)`, which weighs no more than `:hover`, and the states after it. Each state has one
+   look, from the control layer (F137): a control reads `--control-*` for its height, its sides, and its ground, border
+   and ink at rest, hovered, selected and disabled, and a part's own value stands only where it differs. */
+
+/* The page: one column, its panels a gap apart */
+.page { display: flex; flex-direction: column; gap: var(--spacing-gap-panel); max-width: var(--page-max-width); margin: 0 auto; padding: calc(var(--spacing) * 10) var(--spacing-pad-page); }
+
+/* A heading block: a title, the line under it, and a control at its side where there is one */
+.head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--spacing-gap-row) var(--spacing-gap-part); min-width: 0; }
+.head-text { display: flex; flex-direction: column; gap: var(--spacing-gap-tight); min-width: 0; }
+.sub { max-width: var(--size-measure); color: var(--soft); font: var(--text-lead--font); }
+.note { color: var(--soft); font: var(--text-small--font); }
+
+/* A panel: one job on the page; a group: a heading and what stands under it */
+.panel { display: flex; flex-direction: column; gap: var(--spacing-gap-part); min-width: 0; padding: var(--spacing-pad-panel); border: var(--border-hairline) solid var(--line); border-radius: var(--radius-panel); background: var(--panel); box-shadow: inset 0 var(--border-hairline) 0 var(--glint), var(--shadow-low); }
+.group { display: flex; flex-direction: column; gap: var(--spacing-gap-row); min-width: 0; }
+
+/* A button: an action. Quiet at rest, and `.accent` on the one main action of a place. One size per density: its
+   height, its sides and its words are the control layer's, so every button in a row stands as tall as the next and
+   only its words set its width (Sean, 2026-12-09: a size class, sm or lg, joins the kit the first time a page needs a
+   second size). Pressed is a step past hovered; a filled button wears a veil of its own ink for both. An icon
+   (`.button-icon`) goes before a button's words, centered on their capitals: the main action's, and an action beside
+   it that an icon helps a row of buttons read as one (Sean, 2026-12-09: Rescan's refresh beside Copy list). A copy button holds two
+   faces in `.button-swap`, its words and `.button-done` (a check and "Copied"): the page's script sets `data-copied`
+   on the button for two seconds, the button keeps its width, and the page's status line says it to a screen reader
+   (Sean's pick of four takes, 2026-12-09, claude-kit R36). */
+.button { display: inline-flex; align-items: center; height: var(--control-height); padding: 0 var(--control-padding-inline); border: var(--border-hairline) solid var(--control-border); border-radius: var(--radius-control); background: var(--control-background); color: var(--control-ink); font: var(--text-control--font); white-space: nowrap; cursor: pointer; }
+.button:hover:where(:enabled) { background: var(--control-background-hovered); }
+.button:active:where(:enabled) { background: var(--control-background-pressed); }
+/* A filled button has no border: its fill is its edge, at rest, hovered and pressed (a transparent border let the fill's
+   gradient repeat into it, a seam of the gradient's ends at its top and bottom, and kept the hover's veil a pixel short
+   of the edge: Sean's look, 2026-12-09). Its sides take the border's width, so it stands the plain button's size. */
+.button.accent { border: 0; padding: 0 calc(var(--control-padding-inline) + var(--border-hairline)); background: var(--control-background-selected); color: var(--control-ink-selected); }
+@media (forced-colors: active) { .button.accent { border: var(--border-hairline) solid; padding: 0 var(--control-padding-inline); } }   /* forced colors draw no fill, so the edge comes back in the system's color (the blind read of 2026-12-09) */
+.button.accent:hover:where(:enabled) { box-shadow: inset 0 0 0 100vmax var(--control-veil-hovered); }
+.button.accent:active:where(:enabled) { box-shadow: inset 0 0 0 100vmax var(--control-veil-pressed); }
+.button:disabled, .button[aria-disabled="true"] { border-color: transparent; background: transparent; box-shadow: none; color: var(--control-ink-disabled); cursor: default; }
+.button-icon { flex: none; width: calc(var(--spacing) * 4); height: calc(var(--spacing) * 4); margin-right: var(--spacing-gap-row); vertical-align: calc((1cap - var(--spacing) * 4) / 2); fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.button-swap { display: inline-grid; }
+.button-swap > * { grid-area: 1 / 1; }
+.button-swap > .button-done, .button[data-copied] .button-swap > :not(.button-done) { visibility: hidden; }
+.button[data-copied] .button-swap > .button-done { visibility: visible; }
+
+/* An input: a field to type in (kit frontend F142's name), a control like the button beside it: its height, its
+   sides, its ground, border and ink are the control layer's, and its words are a control's, so a field in a row of
+   buttons stands as tall as they do and its words on their line (claude-kit R35, 2026-12-09: a fresh session's
+   field sat 1 px low beside the button, in a body text a step larger). Its words, and every control's, are regular,
+   as body text is: medium is for a word that names, a column's head (Sean, 2026-12-09). Where a finger types (`pointer: coarse`) its
+   words are at least 16 px, since iOS zooms into a field whose text is smaller (kit pitfalls K100). Its width is
+   `--input-width`, and it grows into a row's room where the row lets it. A search field's clear button shows it is
+   pressed with the pointer the kit's buttons show. */
+.input { box-sizing: border-box; flex: 1 1 auto; width: var(--input-width); min-width: 0; max-width: 100%; height: var(--control-height); margin: 0; padding: 0 var(--control-padding-inline); border: var(--border-hairline) solid var(--control-border); border-radius: var(--radius-control); background: var(--control-background); color: var(--control-ink); font: var(--text-control--font); font-size: var(--input-font-size); }
+.input::placeholder { color: var(--soft); opacity: 1; }
+.input:hover:where(:enabled) { background: var(--control-background-hovered); }   /* a hover has one look, a fill, on every control (Sean, 2026-12-09) */
+.input:disabled, .input[aria-disabled="true"] { border-color: transparent; background: transparent; color: var(--control-ink-disabled); }
+.input::-webkit-search-cancel-button { cursor: pointer; }
+
+/* A select: the platform's own <select>, a control like the input and the buttons beside it (kit frontend F40, F137).
+   The root `.select` stacks the select and its chevron in one grid cell; the chevron is drawn in the select's ink and
+   lets the pointer through. Its words are the input's (16 px at least where a finger picks, kit pitfalls K100). The
+   select opens with `<button><selectedcontent></selectedcontent></button>`, the customizable select's own button,
+   so its chosen words stand in the page; a browser without it drops the button and keeps its own select.
+   Where the browser draws a select of the page's own (`appearance: base-select`), its menu drops below it, a menu
+   of its own one unit under it, flipped above where the window has no room under it: corners, padding and rows as a
+   panel's group of choices (the panel's corner, its rows one unit in, each a control's height), the panel's ground and shadow, at least
+   as wide as the select. Elsewhere the platform's own menu stands: a Mac's centers the chosen line over the control,
+   a phone's is its own sheet. A menu that drops below with a gap is what the design systems draw; one that merges
+   with its control into one box squares the corners it shares (Sean, 2026-12-09). */
+.select { display: inline-grid; align-items: center; flex: none; color: var(--control-ink); }
+.select > * { grid-area: 1 / 1; }
+.select select { box-sizing: border-box; height: var(--control-height); margin: 0; padding: 0 calc(var(--control-padding-inline) + var(--spacing) * 4 + var(--spacing-gap-row)) 0 var(--control-padding-inline); appearance: none; border: var(--border-hairline) solid var(--control-border); border-radius: var(--radius-control); background: var(--control-background); color: inherit; font: var(--text-control--font); font-size: var(--input-font-size); cursor: pointer; }
+.select select:hover:where(:enabled) { background: var(--control-background-hovered); }
+.select select:disabled, .select select[aria-disabled="true"] { border-color: transparent; background: transparent; color: var(--control-ink-disabled); cursor: default; }
+.select:has(select:disabled, select[aria-disabled="true"]) { color: var(--control-ink-disabled); }   /* its chevron too; a rule of its own: a browser with no `:has()` drops a whole list that holds it */
+.select-icon { justify-self: end; width: calc(var(--spacing) * 4); height: calc(var(--spacing) * 4); margin-right: var(--control-padding-inline); pointer-events: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+@supports (appearance: base-select) {
+  .select select, .select select::picker(select) { appearance: base-select; }
+  .select select { display: flex; align-items: center; }
+  .select select > button { display: contents; }   /* the page's own button, `<button><selectedcontent></selectedcontent></button>`: the chosen words are the page's, where a check reads them, and its box is the select's */
+  @supports (text-box: trim-both cap alphabetic) { .select select { display: block; align-content: center; text-box: trim-both cap alphabetic; } }   /* its chosen words centered on their capitals, F147's recipe: measured 0 to 0.03 px off at every density; the trim alone on the row does nothing (read 2026-12-10) */
+  .select select::picker-icon { display: none; }   /* the part's own chevron stands */
+  .select select::picker(select) { box-sizing: border-box; min-width: anchor-size(width); margin: var(--spacing) 0; padding: calc(var(--spacing-gap-tight) - var(--border-hairline)); border: var(--border-hairline) solid var(--line); border-radius: var(--radius-panel); background: var(--panel); box-shadow: var(--shadow-low); color: var(--control-ink); }
+  .select option { box-sizing: border-box; display: flex; align-items: center; gap: var(--spacing-gap-row); height: var(--control-height); padding: 0 var(--control-padding-inline); border-radius: var(--radius-nested); font: var(--text-control--font); font-size: var(--input-font-size); white-space: nowrap; cursor: pointer; }
+  .select option:hover { background: var(--control-background-hovered); }   /* hovered, a fill; focused by the keyboard, the kit's line alone, one indicator (F65) */
+  .select option::checkmark { order: 1; margin-left: auto; }   /* the chosen line's mark at its end, so every choice's words start at one edge */
+}
+
+/* A switch: a few views of one thing, one of them pressed. Its choices are buttons a script presses, or
+   radios the page reads with no script, as the theme switch is (three radios named `theme`, valued `system`,
+   `light` and `dark`, in a heading block's side: the foundations read which is checked). It is one control, as
+   a segmented control is in the design systems: its frame a control's height, so it stands level with a field and
+   buttons beside it, and its choices one unit inside it, their corners the control's less that inset (Sean's pick on
+   the real toolbar, 2026-12-10, kit frontend F129; it stood 8 px taller, a frame one unit off 32 px choices). */
+.switch { display: inline-flex; flex-wrap: wrap; box-sizing: border-box; min-height: var(--control-height); align-self: flex-start; gap: var(--spacing-gap-tight); padding: calc(var(--spacing-gap-tight) - var(--border-hairline)); border: var(--border-hairline) solid var(--line); border-radius: var(--radius-control); background: var(--paper); }
+.switch button, .switch label { display: inline-flex; align-items: center; position: relative; height: calc(var(--control-height) - var(--spacing-gap-tight) * 2); padding: 0 var(--control-padding-inline); border: 0; border-radius: var(--radius-inset); background: transparent; font: var(--text-control--font); white-space: nowrap; cursor: pointer; }
+.switch button:hover:where(:enabled) { background: var(--control-background-hovered); }
+.switch label:hover:where(:not(:has(:disabled))) { background: var(--control-background-hovered); }   /* a rule of its own: a browser with no `:has()` drops a whole list that holds it */
+.switch button[aria-pressed="true"] { background: var(--control-background-selected); color: var(--control-ink-selected); }
+.switch label:has(:checked) { background: var(--control-background-selected); color: var(--control-ink-selected); }   /* a rule of its own: a browser with no `:has()` drops a whole list that holds it */
+.switch label:has(:focus-visible) { outline: var(--border-ring) solid var(--control-ring); outline-offset: calc(var(--border-ring) * -1); }
+.switch label:has(:checked:focus-visible) { outline-color: var(--control-ring-selected); outline-offset: calc(var(--border-ring) * -2); }   /* a rule of its own: a browser with no `:has()` drops a whole list that holds it */
+.switch input { position: absolute; inset: 0; margin: 0; appearance: none; outline: 0; cursor: pointer; }   /* the radio itself: under its label's words, drawn by the label, its focus ring the label's */
+
+/* A tone: one rule sets it, and the part that wears it reads it (kit frontend F110) */
+[data-tone="accent"] { --tone: var(--accent); --tone-wash: var(--wash); }
+[data-tone="good"] { --tone: var(--good); --tone-wash: var(--good-wash); }
+[data-tone="warn"] { --tone: var(--warn); --tone-wash: var(--warn-wash); }
+[data-tone="miss"] { --tone: var(--miss); --tone-wash: var(--miss-wash); }
+[data-tone="info"] { --tone: var(--info); --tone-wash: var(--info-wash); }
+
+/* A chip: a word that says a state or a kind, inside a line that has a unit of room. Its words are one step of the
+   ladder under its line's at weight medium (12 beside 14), on a line of their own two units under the line it sits
+   in, in a pill that line and one unit tall (20 in a line of 24), and it sits on its line's baseline. The pill is
+   shorter than the line, so it stays inside it: its words share the baseline of the words beside it and nothing
+   pushes the row. A place that holds chips gives its line that unit of room. As a button it filters, and is a
+   control: a control's height and text */
+.chips { display: flex; flex-wrap: wrap; gap: var(--spacing-gap-row); font: var(--text-small--font); line-height: var(--size-line-room); }
+.chip { display: inline-flex; align-items: center; gap: var(--spacing-gap-row); height: calc(1lh + var(--spacing)); padding: 0 calc(var(--spacing) * 2); border: var(--border-hairline) solid var(--tone-wash, var(--line)); border-radius: var(--radius-pill); background: var(--tone-wash, transparent); color: var(--tone, var(--soft)); font-family: var(--font-body); font-size: calc(1em - var(--spacing) / 2); font-weight: var(--font-weight-medium); line-height: calc(1lh - var(--spacing) * 2); white-space: nowrap; }
+button.chip { height: var(--control-height); padding: 0 var(--control-padding-inline); background: var(--control-background); color: var(--control-ink); font: var(--text-control--font); cursor: pointer; }
+button.chip:hover:where(:enabled) { background: var(--control-background-hovered); }
+button.chip[aria-pressed="true"] { border-color: var(--control-border-selected); background: var(--control-background-selected); color: var(--control-ink-selected); }   /* pressed has one look: the switch's, the cell's, the chip's */
+.chip-n { color: var(--soft); font-variant-numeric: tabular-nums; }
+button.chip[aria-pressed="true"] .chip-n { color: inherit; }
+
+/* A table: a cell's line has a unit of room, for a chip in it, so a row is 41, its rule counted in (`--size-row` and
+   the rule). A column is as wide as its kind says, whatever rows are shown, so a filter moves nothing; it
+   scrolls sideways in its own box, never the page; its numbers line up; what names a row stays. The page
+   says each column's kind in a <colgroup>: a <col> with no class, and a column with no <col>, is a column of words. */
+.scroll { overflow-x: auto; }
+.table { width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 0; font: var(--text-small--font); font-variant-numeric: tabular-nums; }
+.table col { width: var(--table-text-width); }
+.table col.table-name { width: var(--table-name-width); }
+.table col.table-num { width: var(--table-num-width); }
+.table col.table-chip { width: var(--table-chip-width); }
+.table th, .table td { width: var(--table-text-width); padding: var(--spacing-pad-row) calc(var(--spacing) * 3); line-height: var(--size-line-room); border-bottom: var(--border-hairline) solid var(--line); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.table thead th { color: var(--soft); font: var(--text-label--font); line-height: var(--size-line-room); vertical-align: bottom; }
+.table tbody th { position: sticky; left: 0; background: var(--panel); font: var(--text-label--font); line-height: var(--size-line-room); }
+.table tr > :first-child { padding-left: 0; }
+.table tr > :last-child { padding-right: 0; }
+.table tbody tr:last-child > * { border-bottom: 0; }
+.table .table-num { text-align: right; }
+
+/* A grid of counts: a row a thing, a column a kind; a cell is pressed to list what it counts. Every column of counts
+   is one width, a column of numbers' (kit frontend F118), its title wrapping inside it, so every cell is the same size
+   whatever its title says (Sean, 2026-12-10: "I want same button shape"); the column that names a row is a name's */
+.counts { border-collapse: separate; border-spacing: var(--spacing-gap-tight); font-variant-numeric: tabular-nums; }
+.counts th, .counts td { width: var(--table-num-width); min-width: var(--table-num-width); max-width: var(--table-num-width); }
+.counts th { padding: 0 var(--spacing-gap-tight) var(--spacing-gap-tight); color: var(--soft); font: var(--text-label--font); text-align: center; overflow-wrap: anywhere; }
+.counts thead th { vertical-align: bottom; }   /* a column's title sits on its cells; a row's name stays centered on its row */
+.counts tbody th, .counts thead th:first-child { width: var(--table-name-width); min-width: var(--table-name-width); max-width: var(--table-name-width); }
+.counts tbody th { position: sticky; left: 0; padding: 0 calc(var(--spacing) * 3) 0 0; background: var(--panel); color: var(--ink); font: var(--text-body--font); text-align: left; overflow-wrap: anywhere; }
+.counts td { padding: 0; }
+.cell { width: 100%; min-width: var(--size-target); height: var(--size-target); border: var(--border-hairline) solid var(--control-border); border-radius: var(--radius-control); background: var(--control-background); font: var(--text-control--font); font-variant-numeric: tabular-nums; cursor: pointer; }
+.cell[data-sum] { background: var(--paper); }
+.cell:hover:where(:enabled) { background: var(--control-background-hovered); }   /* a hover has one look, a fill, on every control (Sean, 2026-12-09) */
+.cell[aria-pressed="true"] { border-color: var(--control-border-selected); background: var(--control-background-selected); color: var(--control-ink-selected); }
+.cell:disabled { border-color: transparent; background: transparent; color: var(--control-ink-disabled); cursor: default; }
+
+/* A list's rows: a name, its chips, and what is said of it; narrow, what is said goes under. A row is one text step,
+   the small one (kit frontend F56); its name and its tags stand on a line with a unit of room, for a chip, and what
+   is said of it on the step's own line: a row's first line is 24 with a chip or without, the row 40 and its rule */
+.rows { display: flex; flex-direction: column; padding: 0; list-style: none; container-type: inline-size; }
+.row { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 3fr) minmax(0, 8fr); align-items: baseline; gap: var(--spacing-gap-tight) calc(var(--spacing) * 3); padding: var(--spacing-pad-row) 0; border-top: var(--border-hairline) solid var(--line); font: var(--text-small--font); }
+.row-name { font: var(--text-name--font); line-height: var(--size-line-room); overflow-wrap: anywhere; }
+.row-tags { display: flex; flex-wrap: wrap; gap: var(--spacing-gap-tight); line-height: var(--size-line-room); }
+.row-detail { display: flex; flex-direction: column; min-width: 0; line-height: var(--size-line); overflow-wrap: anywhere; }   /* the row's text, on its own line */
+@container (max-width: 560px) {
+  .row { grid-template-columns: minmax(0, 1fr) auto; }
+  .row-tags { justify-content: flex-end; }
+  .row-detail { grid-column: 1 / -1; }
+}
+
+/* A sample: a text style shown as a line that wears it, its name over it and how it is set under */
+.samples { display: flex; flex-direction: column; padding: 0; list-style: none; }
+.sample { display: flex; flex-direction: column; gap: var(--spacing-gap-tight); min-width: 0; padding: calc(var(--spacing) * 3) 0; border-top: var(--border-hairline) solid var(--line); }
+.sample-name { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--spacing-gap-row); }
+.sample-text { max-width: 100%; overflow-wrap: anywhere; }
+
+/* A box of words: its words centered on their capitals, not on their line (kit frontend F147; Sean, 2026-12-09,
+   measured: the face's ascent and descent are each rounded to a whole pixel and an odd leading leaves its extra pixel
+   under the line, so capitals sat up to 2 px off center by step and density). The recipe, the platform's own: a block
+   whose height is a token, its line trimmed to the capitals and the alphabetic baseline (`text-box`), centered in
+   the block (`align-content`), with no number worked out from a font. A switch's button and a chip that filters are
+   blocks here, as tall as before, since the trim reaches a block's words, never a flex item's. Where the platform
+   has no `text-box`, the line centers the words as before. */
+@supports (text-box: trim-both cap alphabetic) {
+  .button, .switch button, .switch label, .chip, .cell { display: inline-block; align-content: center; text-box: trim-both cap alphabetic; }
+  .chip .chip-n { margin-left: var(--spacing-gap-row); }   /* the gap the chip's flex gave its count */
+  /* a table's cell: its line trimmed, the rest of the row's height above and below it, half each, so a row is
+     `--size-row` and its rule, every cell of a row on one baseline (the cell's own face sets the capitals, so words of
+     another face inside it, a path in code, stand on the same baseline), and a cell that wraps grows by a line */
+  .table th, .table td { height: calc(var(--size-row) + var(--border-hairline)); padding-block: calc((var(--size-row) - 1cap) / 2); text-box: trim-both cap alphabetic; }   /* the height, a least one in a table, holds the row to the pixel: the trimmed line is the capitals rounded to the layout's 1/64 px */
+  .table tbody tr:last-child > * { height: var(--size-row); }   /* the last row has no rule under it */
+  .counts tbody th { text-box: trim-both cap alphabetic; }   /* a row's name beside its cells */
+}
+</style>
+<style>
+[hidden] { display: none !important; }
+:root {
+/* from src/index.css, the syntax palette, by build.py */
+  --app-background: hsl(220 13% 8%);
+  --app-foreground: hsl(210 17% 82%);
+  --app-card: hsl(220 13% 10%);
+  --app-border: hsl(220 9% 25%);
+  --app-primary: hsl(199 89% 70%);
+  --app-muted-foreground: hsl(210 10% 55%);
+  --app-destructive: hsl(0 72% 60%);
+  --app-syntax-key: hsl(185 80% 60%);
+  --app-syntax-string: hsl(142 70% 60%);
+  --app-syntax-number: hsl(36 90% 65%);
+  --app-syntax-mark: hsl(330 80% 70%);
+  --app-syntax-keyword: hsl(270 70% 70%);
+}
+.controls { display: grid; gap: var(--spacing-gap-part); }
+.control { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: var(--spacing-gap-row); align-items: center; }
+.control > span { color: var(--soft); font: var(--text-small--font); }
+@media (max-width: 600px) { .control { grid-template-columns: minmax(0, 1fr); } }
+.why { min-height: 1lh; }
+.screen { background: var(--app-background); border-radius: var(--radius-panel); padding: 24px 16px; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 20px; color-scheme: dark; }
+.slot { display: grid; gap: 8px; align-content: start; }
+.slot > p { margin: 0; color: var(--app-muted-foreground); font: 12px/1.4 var(--font-body); }
+.err { border: 1px dashed var(--app-border); background: var(--app-card); padding: 24px; font: 14px/20px 'IBM Plex Mono', ui-monospace, Menlo, monospace; color: var(--app-foreground); overflow-wrap: break-word; display: grid; gap: 12px; }
+.err p { margin: 0; }
+.err .ln { color: var(--app-muted-foreground); }
+.err .acts { display: flex; flex-wrap: wrap; gap: 0 24px; margin-bottom: -8px; }
+.err .acts span { color: var(--app-primary); min-height: 44px; display: inline-flex; align-items: center; }
+.c-call { color: var(--app-foreground); }
+.c-p { color: var(--app-muted-foreground); }
+.c-path { color: var(--app-muted-foreground); }
+.c-st { color: var(--st); }
+.c-st.bold { font-weight: 600; }
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="head">
+    <div class="head-text">
+      <h1>Error wording, four ways</h1>
+      <p class="sub">A lo-fi of the nine errors in the app's own colors and font, to choose a wording, a status color and a retry before anything is redrawn. RM57 round 4, 2026-12-11.</p>
+    </div>
+  </header>
+
+  <section class="panel" aria-labelledby="pick-h">
+    <div class="head-text">
+      <h2 id="pick-h">Switches</h2>
+      <p class="note">Set to my recommendation. Every card below follows the switches.</p>
+    </div>
+    <div class="controls">
+      <div class="control"><span id="l-grammar">Wording</span><div class="chips" role="group" aria-labelledby="l-grammar" data-k="grammar"></div></div>
+      <div class="control"><span id="l-color">Status color</span><div class="chips" role="group" aria-labelledby="l-color" data-k="color"></div></div>
+      <div class="control"><span id="l-act">Retry</span><div class="chips" role="group" aria-labelledby="l-act" data-k="act"></div></div>
+      <div class="control"><span id="l-line">Line under it</span><div class="chips" role="group" aria-labelledby="l-line" data-k="line"></div></div>
+    </div>
+    <p class="note why" id="why"></p>
+  </section>
+
+  <section class="panel" aria-labelledby="cards-h">
+    <div class="head-text">
+      <h2 id="cards-h">The nine errors</h2>
+      <p class="note">The card alone, on the app's ground; the header above it and the page around it are as they were.</p>
+    </div>
+    <div class="screen" id="screen"></div>
+  </section>
+</main>
+<script>
+{
+const STATES = [
+  { name: 'The catalog failed', call: 'fetch_series', st: 'failed', line: "the catalog didn't load", acts: ['retry'] },
+  { name: 'Offline', call: 'fetch_series', st: 'offline', line: "the catalog loads when you're back", acts: ['retry'] },
+  { name: 'The list crashed', call: 'draw_list', st: 'failed', line: 'the list hit a bug', acts: ['retry'] },
+  { name: "The list's view failed to load", call: 'load_view', st: 'failed', line: "the view didn't load", acts: ['retry'] },
+  { name: 'The page crashed', call: 'draw_page', st: 'failed', line: 'this page hit a bug', acts: ['retry', 'home'] },
+  { name: 'A page that does not exist', call: 'open', st: 'not_found', what: 'page', path: '/no-such-page', line: '', acts: ['home'] },
+  { name: 'A series failed', call: 'fetch_series', st: 'failed', line: "the series didn't load", acts: ['retry', 'home'] },
+  { name: 'A series that does not exist', call: 'fetch_series', st: 'not_found', what: 'series', line: 'no series lives here', acts: ['home'] },
+  { name: "A series' chapter map failed", call: 'fetch_mapping', st: 'failed', line: "the chapter map didn't load", acts: ['retry'] },
+];
+const e = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const r = (cls, t) => `<span class="${cls}">${e(t)}</span>`;
+const words = (st) => st.replace('_', ' ');
+const GRAMMARS = {
+  shell: { label: 'call: status', why: 'How a terminal reports a failed command (cd: no such file or directory: x). No parentheses; the 404 and the missing series say it in the same idiom.',
+    head: (s) => s.st === 'not_found'
+      ? r('c-call', s.call) + r('c-p', ': ') + r('c-st', `no such ${s.what}`) + (s.path ? r('c-p', ': ') + r('c-path', s.path) : '')
+      : r('c-call', s.call) + r('c-p', ': ') + r('c-st', words(s.st)) },
+  arrow: { label: 'call() → status', why: 'The call and what it returned. The arrow says "and then"; the status reads as a value.',
+    head: (s) => r('c-call', s.call) + r('c-p', s.path ? `("` : '()') + (s.path ? r('c-path', s.path) + r('c-p', '")') : '') + r('c-p', ' → ') + r('c-st', s.st) },
+  mark: { label: '✗ call status', why: 'A test runner\'s line: the mark says it failed, so the status can be one plain word.',
+    head: (s) => r('c-st', '✗ ') + r('c-call', s.call) + (s.path ? ' ' + r('c-path', s.path) : '') + ' ' + r('c-st', words(s.st)) },
+  comment: { label: 'call() // status', why: 'The status as a comment, the same // the empty states use (// no_series).',
+    head: (s) => r('c-call', s.call) + r('c-p', s.path ? `("` : '()') + (s.path ? r('c-path', s.path) + r('c-p', '")') : '') + ' ' + r('c-st', `// ${words(s.st)}`) },
+};
+const COLORS = {
+  amber: { label: 'amber', v: 'var(--app-syntax-number)', why: 'The app\'s number color: reads as a warning, calmer than red, and far from the blue of the actions.' },
+  red: { label: 'red', v: 'var(--app-destructive)', why: 'The app\'s one red (sign_out, cancel): the plainest "this failed", and the loudest.' },
+  pink: { label: 'pink', v: 'var(--app-syntax-mark)', why: 'The app\'s mark color: code-like and distinct, but it does not say "failed" by itself.' },
+  plain: { label: 'no color', v: 'var(--app-foreground)', bold: true, why: 'Gray and white only, the status in semibold; the actions are the one color on the card.' },
+};
+const ACTS = {
+  prompt: { label: '> retry', f: (a) => `> ${a === 'home' ? 'return_home' : 'retry'}`, why: 'The app\'s own commands are written this way: > sign_in in the header.' },
+  call: { label: 'retry()', f: (a) => `${a === 'home' ? 'return_home' : 'retry'}()`, why: 'A function you call; drops the caret.' },
+  glyph: { label: '↻ retry', f: (a) => (a === 'home' ? '← return_home' : '↻ retry'), why: 'A glyph for each action instead of a prompt.' },
+  bracket: { label: '[retry]', f: (a) => `[${a === 'home' ? 'return_home' : 'retry'}]`, why: 'A terminal menu\'s keys, the brackets saying "press this".' },
+};
+const LINES = { on: { label: 'on', why: 'One lowercase phrase, no period, for a reader who does not read code.' }, off: { label: 'off', why: 'The first line alone.' } };
+const SETS = { grammar: GRAMMARS, color: COLORS, act: ACTS, line: LINES };
+const pick = { grammar: 'shell', color: 'amber', act: 'prompt', line: 'on' };
+let last = 'grammar';
+for (const [k, set] of Object.entries(SETS)) {
+  const box = document.querySelector(`[data-k="${k}"]`);
+  box.innerHTML = Object.entries(set).map(([id, o]) => `<button class="chip" type="button" data-id="${id}" aria-pressed="${pick[k] === id}">${e(o.label)}</button>`).join('');
+  box.addEventListener('click', (ev) => {
+    const b = ev.target.closest('button'); if (!b) return;
+    pick[k] = b.dataset.id; last = k;
+    box.querySelectorAll('button').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+    draw();
+  });
+}
+function draw() {
+  const g = GRAMMARS[pick.grammar], c = COLORS[pick.color], a = ACTS[pick.act];
+  const screen = document.getElementById('screen');
+  screen.style.setProperty('--st', c.v);
+  screen.innerHTML = STATES.map((s) => `<div class="slot"><p>${e(s.name)}</p><div class="err" role="img" aria-label="${e(s.name)}">
+    <p>${c.bold ? g.head(s).replaceAll('class="c-st"', 'class="c-st bold"') : g.head(s)}</p>
+    ${pick.line === 'on' && s.line ? `<p class="ln">${e(s.line)}</p>` : ''}
+    <div class="acts">${s.acts.map((x) => `<span>${e(a.f(x))}</span>`).join('')}</div></div></div>`).join('');
+  document.getElementById('why').textContent = SETS[last][pick[last]].why;
+}
+draw();
+}
+</script>
+</body>
+</html>

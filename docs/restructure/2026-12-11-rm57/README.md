@@ -66,3 +66,17 @@ recommended), `fetch_mapping(mapping_unavailable)` as drawn, and `nothing matche
 
 Resume: my calls by number; then the branch becomes the fixes, one commit each with a browser test, `?syntax=` and
 `?force=` taken out.
+
+**Round 4, the wording lo-fi** (2026-12-11, a page of its own: https://claude.ai/artifact/12t59QjyHxAcFmWhqpBSzT,
+`lofi/`). My notes on round 3: too verbose; "fetch series offline or fetch series unavailable", not
+catalog_unavailable; "draw list failed", not render_failed; mapping said twice; not a fan of the parentheses; the green
+beside the blue is confusing; the line a phrase with no period, none on the 404; the caret before retry in doubt. Asked
+for examples to choose from, not a redraw. The page draws the nine errors' cards alone, on the app's ground in its own
+colors (read from `src/index.css` by `lofi/build.py`) with four switches: the wording (`call: status`, the shell's own
+form, recommended; `call() → status`; `✗ call status`; `call() // status`), the status color (amber recommended, red,
+pink, none), the retry (`> retry`, as `> sign_in` in the header, recommended; `retry()`; `↻ retry`; `[retry]`), the
+line on or off. The statuses are three words: failed, offline, not found. Checks: `node --check`, the smoke probe
+(every switch, nine cards each time), the page kit's check, a render at 1280 and 390 in both schemes (0 errors, no
+sideways scroll).
+
+Resume: my pick on the four switches; then the branch takes it and only the changed states are shot again.
