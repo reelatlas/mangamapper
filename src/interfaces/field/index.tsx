@@ -144,8 +144,8 @@ const Field = ({ browser, view, loading, failed, retry }: InterfaceProps) => {
             // empty catalog that reads as "no series".
             <FetchError code="catalog_unavailable" onRetry={retry} />
           ) : (
-            // remounted when the names setting changes: one row height for the life of a mount; the place is kept
-            // by the browser's focused id
+            // remounted when the names setting changes, so every row is styled afresh for it; the place is kept by
+            // the browser's focused id
             <CatalogField key={names} ref={view} browser={browser} loading={loading} />
           )}
         </div>

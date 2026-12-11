@@ -23,7 +23,7 @@ No per-row observers, no React state per frame, no scroll-snap.
 
 | constant | value | meaning |
 | --- | --- | --- |
-| ROW_H | 44px / 36px | fixed row height (geometry is index math, never measured), one for the life of a mount (the view remounts when the names setting changes). All names: 44, the title's 24 px line + the subtext's 16 px (`--text-label`) + a 4 px gap, on the 4 px ladder (RM56, 2026-12-10). English: 36, one line, the row as ruled 2026-08-19 |
+| ROW_H | 36px | fixed row height in both names settings (geometry is index math, never measured). In all names (RM56, my note of 2026-12-10) the focused row opens a second line, `--text-label`'s 16 px, for its native title, and a row whose native title matched the search keeps it open; the opening is drawn as a shift of the rows (`styleRows`), the rows above the focus pulled up and below pushed down, the focus's own opening a tent over the two rows around it, so the room it adds is always one line and a scroll never jumps |
 | TEXT_PX | 18px | row title size |
 | FADE_PCT | 24% | top/bottom `mask-image` fade — fades the glyphs themselves |
 | FALLOFF | 8 rows | distance at which the ramp reaches minimum |

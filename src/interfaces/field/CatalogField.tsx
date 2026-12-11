@@ -14,10 +14,11 @@ import { matchRange, subtextOf, type CatalogBrowser, type CatalogView } from '@/
 // line (its text `--text-heading-3`, 18 px), the subtext's (`--text-label`, 12 on 16) and the gap between rows. Every
 // name: two lines; English only: one line, the row as ruled 2026-08-19.
 const TITLE_LINE = 24;
-const LABEL_LINE = 16; // --text-label's line height (text-xs)
-const ROW_GAP = 4;
-const ROW_H_ALL = TITLE_LINE + LABEL_LINE + ROW_GAP; // 44
-const ROW_H_ENGLISH = 36;
+const LABEL_LINE = 16; // --text-label's line height (text-xs): the room a row opens for its native title
+// one line a row in both settings (my note, 2026-12-10: "can we actually match the spacing we have in english, except
+// for the selected titles"): the focused row opens a second line as the focus reaches it, and a row whose native title
+// matched the search keeps it open; geometry stays index math on ROW_H, the opening is drawn as a shift (styleRows)
+const ROW_H = 36; // the row as ruled 2026-08-19: TITLE_LINE + 12
 const FADE_PCT = 24;
 // THE FOCUS LOCK (Focus Law Lab c6afc733, locked 2026-08-19): the focus line
 // starts AT the first row, migrates down 1:1 as rows accumulate above, and
@@ -68,8 +69,29 @@ interface CatalogFieldProps {
 
 export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
   const { q, list: vis, openId, setOpenId, focusedIdRef, names } = browser;
-  // one row height for the life of a mount: the view remounts when the names setting changes (field/index.tsx)
-  const ROW_H = names === 'english' ? ROW_H_ENGLISH : ROW_H_ALL;
+  // which rows can open a second line (a native title to show) and which stay open (it matched the search), and the
+  // count of open rows before each index, so a row's shift is one lookup
+  const lines = useMemo(() => {
+    const has = vis.map((s) => names === 'all' && !!subtextOf(s));
+    const held = vis.map((s) => names === 'all' && !!q && !!subtextOf(s)?.toLowerCase().includes(q));
+    const before = [0];
+    held.forEach((h, i) => before.push(before[i] + (h ? 1 : 0)));
+    return { has, held, before };
+  }, [vis, names, q]);
+  // how far row i is drawn from its index place, for the focus at u (a row index, fractional while it moves): each open
+  // row adds LABEL_LINE under its title; the rows are moved so the focus stays on the focus line, the room above it
+  // pulled up and below it pushed down. The focus's opening is a tent over the two rows around u, so the room it adds
+  // is always one line and a scroll never jumps.
+  const openOf = (j: number, u: number) =>
+    lines.held[j] ? 1 : lines.has[j] ? Math.max(0, 1 - Math.abs(u - j)) : 0;
+  const shiftAt = (i: number, u: number) => {
+    const n = vis.length;
+    const j0 = Math.max(0, Math.min(n - 1, Math.floor(u)));
+    const above = lines.before[j0] + openOf(j0, u) * Math.max(0, Math.min(1, u - j0));
+    let mine = lines.before[Math.min(i, n)];
+    for (const j of [j0, j0 + 1]) if (j < i && j < n && !lines.held[j]) mine += openOf(j, u);
+    return (mine - above) * LABEL_LINE;
+  };
   const reducedMotion = useMemo(
     () => window.matchMedia('(prefers-reduced-motion: reduce)').matches,
     [],
@@ -174,6 +196,7 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
     (el.children[0] as HTMLElement).style.opacity = '';
     (el.children[2] as HTMLElement).style.opacity = '';
     (el.children[3] as HTMLElement).style.opacity = '';
+    el.style.transform = '';
   };
 
   const styleRows = () => {
@@ -195,6 +218,7 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
     // (lockY), so rows finish dimming BEFORE the frame edge clips them —
     // identical to the tuned 8 rows whenever 8 rows fit (any lock ≥ ~0.35)
     const falloffAbove = Math.min(FALLOFF, Math.max(1.5, eng.lockY / ROW_H));
+    const u = (centerY - ROW_H / 2) / ROW_H;
     for (let i = lo; i <= hi; i++) {
       const el = rowRefs.current[i];
       if (!el) continue;
@@ -212,8 +236,9 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
       (el.children[2] as HTMLElement).style.opacity = (f * f * STATUS_ALPHA).toFixed(2);
       // the native title under the focused title only (RM56): it fades in as a row reaches the focus line and out as it
       // leaves, so a scroll crossfades it from row to row; a row whose native title matched the search keeps it
-      const sub = el.children[3] as HTMLElement;
-      sub.style.opacity = sub.dataset.matched ? '1' : Math.max(0, 1 - Math.abs(d) * 2).toFixed(2);
+      (el.children[3] as HTMLElement).style.opacity = openOf(i, u).toFixed(2);
+      const shift = shiftAt(i, u);
+      el.style.transform = shift ? `translateY(${shift.toFixed(1)}px)` : '';
     }
   };
 
@@ -454,7 +479,7 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
     // the text before opening the dialog, shouldnt the text just stay still and allow the dialog to open?"; measured:
     // after a scroll the focused row sat 16 px off the focus line, and the open slid it there over 150 ms, paused
     // 320 ms, then grew). Was takeover_v1's glide, then settle, then grow.
-    setAnchorY(rowY(idx) + ROW_H / 2 - sc.scrollTop);
+    setAnchorY(rowY(idx) + ROW_H / 2 - sc.scrollTop + shiftAt(idx, (focusAbs(eng.smoothTop) - ROW_H / 2) / ROW_H));
     setOpenId(vis[idx].id);
   };
   const requestClose = () => {
@@ -587,10 +612,13 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
               // the status hangs left of the title column on a wide screen, right-aligned against the `>` (RM56):
               // the row reaches left by the status's width, so the titles keep the whole column; the title, the
               // `>` and the status share one baseline (they sat 2.5 px apart, centered, measured 2026-12-10)
-              className="grid cursor-pointer grid-cols-[2ch_minmax(0,1fr)] content-center items-baseline whitespace-nowrap lg:-ml-(--status-w) lg:grid-cols-[var(--status-w)_2ch_minmax(0,1fr)]"
+              // the title's line stands 6 px down the 36 px row, and the native title's line under it overflows the
+              // row into the room the rows below are moved to open (styleRows)
+              className="grid cursor-pointer grid-cols-[2ch_minmax(0,1fr)] content-start items-baseline whitespace-nowrap lg:-ml-(--status-w) lg:grid-cols-[var(--status-w)_2ch_minmax(0,1fr)]"
               style={{
                 height: ROW_H,
-                gridTemplateRows: names === 'english' ? `${TITLE_LINE}px` : `${TITLE_LINE}px ${LABEL_LINE}px`,
+                paddingTop: (ROW_H - TITLE_LINE) / 2,
+                gridTemplateRows: `${TITLE_LINE}px ${LABEL_LINE}px`,
                 ['--status-w' as string]: `${META_RESERVE}px`,
                 opacity: OP_MIN,
                 visibility: open && open.idx === i ? 'hidden' : undefined,
@@ -622,7 +650,6 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
                   tracking and color, so the focus's emphasis on the row stays on the title */}
               <span
                 className="col-start-2 row-start-2 min-w-0 overflow-hidden text-ellipsis text-label font-normal tracking-normal text-muted-foreground opacity-0 lg:col-start-3"
-                data-matched={q && subtextOf(s)?.toLowerCase().includes(q) ? '' : undefined}
                 dangerouslySetInnerHTML={{ __html: subHTML(s) }}
               />
             </div>
