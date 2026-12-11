@@ -152,9 +152,9 @@ const Field = ({ browser, view, loading, failed, retry }: InterfaceProps) => {
             // P5 on the UI side: a failed fetch is a failure state, never an
             // empty catalog that reads as "no series".
             online ? (
-              <ErrorState code="catalog_unavailable" call="fetch_series()" line="The catalog didn't load. Retry in a moment." onRetry={retry} />
+              <ErrorState code="catalog_unavailable" call="fetch_series" line="the catalog didn't load." onRetry={retry} />
             ) : (
-              <ErrorState code="offline" call="fetch_series()" line="You're offline. The catalog loads when you're back." onRetry={retry} />
+              <ErrorState code="offline" call="fetch_series" line="the catalog loads when you're back." onRetry={retry} />
             )
           ) : (
             // remounted when the names setting changes, so every row is styled afresh for it; the place is kept by

@@ -1,12 +1,11 @@
-// TRY BRANCH ONLY (RM57 round 2): every failure and empty state shot in one look, ?take=block or ?take=terminal.
-//   npm run build && TAKE=terminal npx playwright test -c scripts/design/error-states.config.ts
+// TRY BRANCH ONLY (RM57 round 3): every failure and empty state shot in the one frame, and the 404's four first lines.
+//   npm run build && npx playwright test -c scripts/design/error-states.config.ts
 import { mkdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { expect, test, type Page, type Route } from '@playwright/test';
 import { answer } from '../../e2e/fixtures/postgrest';
 
-const TAKE = process.env.TAKE ?? 'block';
-const OUT = resolve(import.meta.dirname, '../../shots-r2');
+const OUT = resolve(import.meta.dirname, '../../shots-r3');
 mkdirSync(OUT, { recursive: true });
 
 type Supabase = 'fixture' | 'fail' | 'offline' | 'empty' | 'fail-map';
@@ -51,7 +50,7 @@ const STATES: { state: string; supabase: Supabase; path: string; before?: (p: Pa
     state: 'page-render-failed', supabase: 'fixture', path: '/', then: alert,
     before: async (p) => { await p.addInitScript(() => { String.prototype.localeCompare = () => { throw new Error('forced'); }; }); },
   },
-  { state: 'page-not-found', supabase: 'fixture', path: '/no-such-page', then: alert },
+  ...['plain', 'named', 'arrow', 'comment'].map((s) => ({ state: `page-not-found-${s}`, supabase: 'fixture' as Supabase, path: `/no-such-page?syntax=${s}`, then: alert })),
   { state: 'series-unavailable', supabase: 'fail', path: '/anime/alpha', then: alert },
   { state: 'series-not-found', supabase: 'fixture', path: '/anime/no-such-series', then: alert },
   { state: 'mapping-unavailable', supabase: 'fail-map', path: '/anime/alpha', then: alert },
@@ -82,13 +81,13 @@ for (const { state, supabase, path, before, then } of STATES) {
       await serve(page, supabase, baseURL!);
       if (before) await before(page);
       const t0 = Date.now();
-      await page.goto(path + (path.includes('?') ? '&' : '?') + `take=${TAKE}`);
+      await page.goto(path);
       await then(page);
       const waited = Date.now() - t0;
       await page.waitForTimeout(400);
-      await page.screenshot({ path: `${OUT}/${TAKE}/${state}-${w}.jpg`, type: 'jpeg', quality: 82 });
+      await page.screenshot({ path: `${OUT}/${state}-${w}.jpg`, type: 'jpeg', quality: 82 });
       const said = (await page.locator('body').innerText()).replace(/\s+/g, ' ').trim().slice(0, 200);
-      console.log(`STATE ${TAKE} ${state} ${w} ${waited}ms ${said}`);
+      console.log(`STATE ${state} ${w} ${waited}ms ${said}`);
     });
   }
 }

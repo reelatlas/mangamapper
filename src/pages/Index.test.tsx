@@ -30,7 +30,7 @@ describe('the interface slot', () => {
     expect(await screen.findByText('interface_unavailable')).toBeTruthy();
     expect(errors.mock.calls.some((c) => String(c[0]).includes('probe'))).toBe(true);
 
-    fireEvent.click(screen.getByRole('button', { name: 'retry' }));
+    fireEvent.click(screen.getByRole('button', { name: '> retry()' }));
     expect(await screen.findByText('probe drawn')).toBeTruthy();
     expect(load).toHaveBeenCalledTimes(2);
   });

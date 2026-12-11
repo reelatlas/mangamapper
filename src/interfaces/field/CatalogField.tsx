@@ -756,9 +756,9 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
       {!loading && vis.length === 0 && (
         <div className="absolute inset-0 flex items-center justify-center">
           {q ? (
-            <EmptyState code="no_matches" line={<>Nothing matches <span className="text-syntax-string">"{q}"</span>. Try another name, or press Esc to clear.</>} />
+            <EmptyState code="no_matches" line={<>nothing matches <span className="text-syntax-string">"{q}"</span>.</>} />
           ) : (
-            <EmptyState code="no_series" line="The catalog is empty right now." />
+            <EmptyState code="no_series" line="the catalog is empty." />
           )}
         </div>
       )}

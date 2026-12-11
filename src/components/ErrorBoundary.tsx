@@ -39,8 +39,8 @@ export class ErrorBoundary extends Component<Props, State> {
     return (
       <ErrorPage
         code="render_failed"
-        call="draw_page()"
-        line="This page hit a bug. Retry, or go back home."
+        call="draw_page"
+        line="this page hit a bug."
         onRetry={this.reset}
         home
         onHome={this.reset}
