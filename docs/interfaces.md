@@ -161,8 +161,8 @@ stands today, for the field:
   from its first series, so the focus leaves the series it was on, until focusing a series by id lands in RM49,
   when the mark comes off)
 - a digit typed in the search field reaches the field, whatever keys the interface adds (held)
-- each palette it allows fills every color role and passes its contrast pairs and the episode types'
-  color-vision check (F23; `palettes.test.ts` and `npm run palette:check`)
+- each palette it allows fills every color role, declares its registry's color scheme, and passes its contrast
+  pairs and the episode types' color-vision check (F23, F26; `palettes.test.ts` and `npm run palette:check`)
 - the computed style of every shared page is unmoved by adding an interface (the kit's `proof.mjs`) (run by hand at
   RM48 on the homepage, before and after the field moved: unmoved, `docs/PLAN.md` RM48)
 - every entry's id, status word, palettes, views and declared keys are read against §4's table, a key marked never
@@ -198,8 +198,10 @@ stands today, for the field:
   under their floor, each a look of the live site and mine to rule: destructive text on the popover 4.16 and the
   destructive button's own text 3.66 (text, 4.5:1); the dashed border on the page 1.72 and the focused card's
   border 1.71 (a part of the interface, 3:1). The test names them and fails on any new one.
-- **No palette declares `color-scheme` yet** (kit F26): declaring `dark` turns the browser's own scrollbars and
-  menus dark too, a change of look, mine to rule.
+- **Each palette declares `color-scheme`** (kit F26; my yes, 2026-12-10, shipped as a trial): its block in
+  `src/index.css` sets the registry's `scheme` where its tokens are, `dark` for syntax, so the browser draws its own
+  scrollbars and a native control's menu dark; `palettes.test.ts` fails a block that does not declare its
+  registry's scheme.
 - Materials (grain, tone dots, glow, a raised edge) take names this project owns, written down as differences
   with their reason (F119), when the first interface that draws one is built.
 - The strip's hatch may show fewer than two stripes on a gap of one or two chapters (the lab's open item):

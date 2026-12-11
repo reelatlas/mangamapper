@@ -1,0 +1,17 @@
+pair | reading | text or line | ground | ratio as written | ratio as painted (8 bit) | floor | passes
+a | today | 0 72% 60% #e25050 | 220 13% 14% #1f2228 | 4.16 | 4.17 | 4.5 | no
+a | --destructive 63% (threshold 62.6%) | 0 72% 63% #e55d5d | 220 13% 14% #1f2228 | 4.57 | 4.60 | 4.5 | yes
+a | its effect: the lighter red under the button's white text | 0 0% 98% #fafafa | 0 72% 63% #e55d5d | 3.33 | 3.32 | 4.5 | no
+b | today | 0 0% 98% #fafafa | 0 72% 60% #e25050 | 3.66 | 3.66 | 4.5 | no
+b | white kept, --destructive 51% (threshold 51.9%) | 0 0% 98% #fafafa | 0 72% 51% #dc2828 | 4.59 | 4.60 | 4.5 | yes
+b | its effect: the darker red as error text on the popover | 0 72% 51% #dc2828 | 220 13% 14% #1f2228 | 3.32 | 3.32 | 4.5 | no
+b | dark text, --destructive-foreground 10% (threshold 10.6%) on today's red | 0 0% 10% #1a1a1a | 0 72% 60% #e25050 | 4.58 | 4.56 | 4.5 | yes
+b | dark text, --destructive-foreground 13% on (a)'s red | 0 0% 13% #212121 | 0 72% 63% #e55d5d | 4.62 | 4.64 | 4.5 | yes
+b | for scale: the page's own --background as the text | 220 13% 8% #121417 | 0 72% 60% #e25050 | 4.85 | 4.83 | 4.5 | yes
+c | today | 220 9% 25% #3a3e45 | 220 13% 8% #121417 | 1.72 | 1.72 | 3 | no
+c | --border 40% (threshold 39.5%) | 220 9% 40% #5d636f | 220 13% 8% #121417 | 3.06 | 3.06 | 3 | yes
+c | the same line on the popover, where the menu's frame is | 220 9% 40% #5d636f | 220 13% 14% #1f2228 | 2.63 | 2.64 | 3 | no
+d | today, on the card | 220 9% 26% #3c4048 | 220 13% 10% #16181d | 1.71 | 1.71 | 3 | no
+d | today, on the page around the card | 220 9% 26% #3c4048 | 220 13% 8% #121417 | 1.79 | 1.77 | 3 | no
+d | --border-strong 41% (threshold 40.7%), on the card | 220 9% 41% #5f6572 | 220 13% 10% #16181d | 3.04 | 3.04 | 3 | yes
+d | --border-strong 41%, on the page around the card | 220 9% 41% #5f6572 | 220 13% 8% #121417 | 3.18 | 3.16 | 3 | yes

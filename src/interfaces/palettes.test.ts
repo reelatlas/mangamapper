@@ -17,8 +17,8 @@ import {
 
 const CSS = readFileSync(resolve(__dirname, '../index.css'), 'utf8');
 
-/** The declarations of the block whose selector names `[data-theme='<id>']`, and that selector. */
-function block(id: string): { selector: string; tokens: Map<string, Rgb> } {
+/** The declarations of the block whose selector names `[data-theme='<id>']`, that selector, and its color scheme. */
+function block(id: string): { selector: string; tokens: Map<string, Rgb>; scheme: string | null } {
   const at = CSS.indexOf(`[data-theme='${id}']`);
   if (at < 0) throw new Error(`no block for the palette ${id}`);
   const open = CSS.indexOf('{', at);
@@ -28,7 +28,8 @@ function block(id: string): { selector: string; tokens: Map<string, Rgb> } {
   for (const m of body.matchAll(/--([a-z0-9-]+):\s*([\d.]+)\s+([\d.]+)%\s+([\d.]+)%/g)) {
     tokens.set(m[1], hslToRgb(Number(m[2]), Number(m[3]), Number(m[4])));
   }
-  return { selector: CSS.slice(start, open).replace(/\/\*[\s\S]*?\*\//g, '').trim(), tokens };
+  const scheme = body.replace(/\/\*[\s\S]*?\*\//g, '').match(/(?:^|[;{\s])color-scheme:\s*([a-z ]+?)\s*;/);
+  return { selector: CSS.slice(start, open).replace(/\/\*[\s\S]*?\*\//g, '').trim(), tokens, scheme: scheme?.[1] ?? null };
 }
 
 // text on its ground: 4.5:1; a part of the interface against its ground: 3:1 (WCAG 1.4.3, 1.4.11)
@@ -59,10 +60,14 @@ const OPEN: Record<string, string[]> = {
 };
 
 describe.each(PALETTE_IDS)('the palette %s', (id) => {
-  const { selector, tokens } = block(id);
+  const { selector, tokens, scheme } = block(id);
 
   it('fills every color role', () => {
     expect(COLOR_ROLES.filter((r) => !tokens.has(r))).toEqual([]);
+  });
+
+  it('declares the color scheme the registry gives it, where its tokens are set (kit F26)', () => {
+    expect(scheme).toBe(PALETTES[id].scheme);
   });
 
   it('holds its contrast pairs, but for the ones named in the open', () => {

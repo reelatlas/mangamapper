@@ -24,7 +24,7 @@ export type Status = (typeof STATUSES)[number];
 export interface Palette {
   label: string;
   status: Status;
-  /** The color scheme native controls follow (kit F26); not yet declared in the CSS: see docs/interfaces.md §8. */
+  /** The color scheme native controls follow (kit F26): its block in `src/index.css` declares it, held by `palettes.test.ts`. */
   scheme: 'dark' | 'light';
 }
 

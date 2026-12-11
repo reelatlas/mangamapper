@@ -319,6 +319,10 @@ layer(base);
      src/interfaces/registry.ts COLOR_ROLES, checked by src/interfaces/palettes.test.ts (F23). */
   :root,
   [data-theme='syntax'] {
+    /* The scheme the browser draws its own parts in (scrollbars, a native control's menu), the registry's `scheme`
+       for this palette, set where its tokens are (kit F26; held by palettes.test.ts; Sean's yes, 2026-12-10) */
+    color-scheme: dark;
+
     /* Terminal dark theme - slightly warm dark */
     --background: 220 13% 8%;
     --foreground: 210 17% 82%;

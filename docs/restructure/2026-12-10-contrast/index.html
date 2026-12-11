@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four color pairs under the floor, before and after</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap');
+[hidden] { display: none !important; }
+
+/* The live site's syntax palette, today (src/index.css). A panel below sets one token again, to the value it shows. */
+:root {
+  color-scheme: dark;
+  --background: 220 13% 8%;
+  --foreground: 210 17% 82%;
+  --card: 220 13% 10%;
+  --popover: 220 13% 14%;
+  --primary: 199 89% 70%;
+  --primary-foreground: 220 13% 8%;
+  --muted: 220 9% 15%;
+  --muted-foreground: 210 10% 55%;
+  --destructive: 0 72% 60%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 220 9% 25%;
+  --border-strong: 220 9% 26%;
+  --syntax-key: 185 80% 60%;
+  --syntax-string: 142 70% 60%;
+  --font-mono: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+* { box-sizing: border-box; margin: 0; border: 0 solid hsl(var(--border)); }
+body { background: hsl(var(--background)); color: hsl(var(--foreground)); font-family: var(--font-mono); font-size: 14px; line-height: 20px; padding: 40px 24px 64px; }
+main { max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px; }
+
+/* The page's own frame: what is under review is named in words beside each drawing */
+.intro h1 { font-size: 22px; line-height: 28px; font-weight: 600; }
+.intro .sub { margin-top: 4px; color: hsl(var(--muted-foreground)); }
+.intro p { margin-top: 12px; max-width: 70ch; }
+section > h2 { font-size: 16px; line-height: 24px; font-weight: 600; }
+section > .what { margin-top: 4px; color: hsl(var(--muted-foreground)); max-width: 80ch; }
+.takes { margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.take { display: flex; flex-direction: column; gap: 12px; }
+.stage { min-height: 150px; display: flex; align-items: center; justify-content: center; padding: 24px 16px; background: hsl(var(--background)); }
+.stage.on-card { background: hsl(var(--card)); }
+.reading { font-size: 12px; line-height: 16px; display: flex; flex-direction: column; gap: 2px; }
+.reading .name { font-size: 13px; line-height: 18px; font-weight: 600; }
+.reading .ratio { font-size: 18px; line-height: 24px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.reading .ratio small { display: block; line-height: 16px; font-size: 12px; font-weight: 400; color: hsl(var(--muted-foreground)); }
+.reading code { color: hsl(var(--muted-foreground)); }
+.notes { margin-top: 12px; padding-left: 18px; color: hsl(var(--muted-foreground)); max-width: 90ch; }
+.notes li + li { margin-top: 4px; }
+.legend ul { margin-top: 8px; padding-left: 18px; max-width: 90ch; }
+.legend li + li { margin-top: 6px; }
+.legend h2 { font-size: 16px; line-height: 24px; font-weight: 600; }
+.legend h3 { margin-top: 16px; font-size: 14px; font-weight: 600; }
+
+/* ----- The live site's parts, their classes copied as values (Tailwind 4 at --spacing 0.25rem) ----- */
+.lucide { width: 14px; height: 14px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* (a) the account menu: DropdownMenuContent + Header.tsx's classes */
+.menu { min-width: 128px; padding: 4px; border: 1px dashed hsl(var(--border)); border-radius: 1px; background: hsl(var(--popover)); color: hsl(var(--foreground)); box-shadow: 0 2px 4px 0 hsl(0 0% 0% / 0.3); }
+.menu-domain { display: flex; align-items: center; gap: 8px; padding: 6px 8px; font-size: 12px; line-height: 16px; color: hsl(var(--muted-foreground)); }
+.menu-sep { height: 1px; margin: 4px -4px; background: hsl(var(--muted)); }
+.menu-item { display: flex; align-items: center; gap: 8px; padding: 6px 8px; font-size: 12px; line-height: 16px; color: hsl(var(--destructive)); cursor: pointer; }
+
+/* (b) the library's cancel button under the pointer: Button outline + hover:bg-destructive hover:text-destructive-foreground */
+.btn-cancel { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 8px 16px; font: 500 12px/16px var(--font-mono); white-space: nowrap; border: 1px dashed hsl(var(--destructive)); background: hsl(var(--destructive)); color: hsl(var(--destructive-foreground)); }
+.btn-cancel .lucide { margin-right: 4px; }
+
+/* (c) the header's dashed rule, and the failed-fetch block: Header.tsx, FetchError.tsx */
+.c-stage { flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 24px; padding: 0 0 24px; }
+.site-header { border-bottom: 1px dashed hsl(var(--border)); background: hsl(var(--background) / 0.95); }
+.site-header .row { height: 56px; display: flex; align-items: center; justify-content: space-between; padding: 0 16px; }
+.logo { display: flex; align-items: center; gap: 6px; color: hsl(var(--muted-foreground)); }
+.logo .lucide { width: 16px; height: 16px; }
+.logo span { font-size: 14px; line-height: 20px; letter-spacing: -0.025em; color: hsl(var(--foreground) / 0.4); }
+.nav { display: flex; align-items: center; gap: 4px; }
+.nav-ghost { display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 12px; font: 500 12px/16px var(--font-mono); color: hsl(var(--foreground)); }
+.nav-primary { display: inline-flex; align-items: center; height: 36px; padding: 0 12px; font: 500 12px/16px var(--font-mono); background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); white-space: nowrap; }
+.fetch-error { margin: 0 16px; border: 1px dashed hsl(var(--border)); padding: 32px; text-align: center; }
+.fetch-error p { font-size: 14px; line-height: 20px; margin-bottom: 16px; }
+.k { color: hsl(var(--syntax-key)); } .s { color: hsl(var(--syntax-string)); } .m { color: hsl(var(--muted-foreground)); }
+.fetch-error .retry { display: inline-flex; align-items: center; height: 40px; padding: 8px 16px; font: 500 12px/16px var(--font-mono); background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); }
+
+/* (d) the open series card's top: AnimeCard.tsx */
+.d-stage { align-items: flex-start; }
+.card { width: 100%; max-width: 420px; overflow: hidden; border: 1px solid hsl(var(--border-strong)); border-radius: 2px; background: hsl(var(--card)); color: hsl(var(--foreground)); box-shadow: 0 1px 2px 0 hsl(0 0% 0% / 0.3); }
+.path-bar { display: flex; align-items: center; justify-content: space-between; padding: 8px 12px; border-bottom: 1px solid hsl(var(--border-strong)); font-size: 11px; line-height: 1; color: hsl(var(--muted-foreground)); }
+.path-bar .x { font-size: 13px; line-height: 1; }
+.readout { padding: 16px; display: flex; gap: 16px; align-items: flex-start; }
+.stamp { position: relative; width: 104px; aspect-ratio: 2 / 3; flex: none; overflow: hidden; border: 1px solid hsl(var(--border-strong)); background: hsl(var(--muted)); }
+.stamp img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.title { padding-top: 2px; font-size: 18px; line-height: 1.25; font-weight: 600; color: hsl(var(--syntax-string)); text-shadow: 0 0 2px hsl(var(--syntax-string) / 0.18); }
+.native { margin-top: 2px; font-size: 12px; line-height: 16px; color: hsl(var(--muted-foreground)); }
+</style>
+</head>
+<body>
+<main>
+  <header class="intro">
+    <h1>Four color pairs under the floor</h1>
+    <div class="sub">The syntax palette, today and with the smallest change that meets each floor</div>
+    <p>Each part is drawn as the live site draws it; only the one token named under it changes from today's.</p>
+  </header>
+
+  <!-- (a) -->
+  <section id="pair-a" data-pair="a">
+    <h2>(a) Error text on a popover: the account menu's sign_out</h2>
+    <div class="what">--destructive on --popover · text, floor 4.5:1 · what to look at: the red word sign_out</div>
+    <div class="takes">
+      <div class="take">
+        <div class="stage" data-measure="a" data-fg=".menu-item" data-fg-prop="color" data-bg=".menu" data-bg-prop="background-color">
+          <div class="menu">
+            <div class="menu-domain"><svg class="lucide" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/></svg>email.com</div>
+            <div class="menu-sep"></div>
+            <div class="menu-item"><svg class="lucide" viewBox="0 0 24 24"><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/></svg>sign_out</div>
+          </div>
+        </div>
+        <div class="reading"><span class="name">Today</span><span class="ratio" data-ratio="4.16">4.16 : 1 <small>under 4.5</small></span><code>--destructive: 0 72% 60%; /* #e25050 */</code></div>
+      </div>
+      <div class="take">
+        <div class="stage" style="--destructive: 0 72% 63%" data-measure="a" data-fg=".menu-item" data-fg-prop="color" data-bg=".menu" data-bg-prop="background-color">
+          <div class="menu">
+            <div class="menu-domain"><svg class="lucide" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/></svg>email.com</div>
+            <div class="menu-sep"></div>
+            <div class="menu-item"><svg class="lucide" viewBox="0 0 24 24"><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/></svg>sign_out</div>
+          </div>
+        </div>
+        <div class="reading"><span class="name">Proposed: the red 3 points lighter</span><span class="ratio" data-ratio="4.57">4.57 : 1 <small>meets 4.5</small></span><code>--destructive: 0 72% 63%; /* #e55d5d */</code></div>
+      </div>
+    </div>
+    <ul class="notes">
+      <li>The threshold is 62.6%; 63% is the nearest whole percent, as the tokens are written.</li>
+      <li>The same lighter red drops (b), the button's white text on it, from 3.66 to 3.33.</li>
+    </ul>
+  </section>
+
+  <!-- (b) -->
+  <section id="pair-b" data-pair="b">
+    <h2>(b) Text on the red button: the library's cancel, under the pointer</h2>
+    <div class="what">--destructive-foreground on --destructive · text, floor 4.5:1 · what to look at: the word cancel on the red</div>
+    <div class="takes">
+      <div class="take">
+        <div class="stage on-card" data-measure="b" data-fg=".btn-cancel" data-fg-prop="color" data-bg=".btn-cancel" data-bg-prop="background-color">
+          <span class="btn-cancel"><svg class="lucide" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>cancel</span>
+        </div>
+        <div class="reading"><span class="name">Today</span><span class="ratio" data-ratio="3.66">3.66 : 1 <small>under 4.5</small></span><code>--destructive-foreground: 0 0% 98%; /* #fafafa */</code><code>--destructive: 0 72% 60%; /* #e25050 */</code></div>
+      </div>
+      <div class="take">
+        <div class="stage on-card" style="--destructive: 0 72% 51%" data-measure="b" data-fg=".btn-cancel" data-fg-prop="color" data-bg=".btn-cancel" data-bg-prop="background-color">
+          <span class="btn-cancel"><svg class="lucide" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>cancel</span>
+        </div>
+        <div class="reading"><span class="name">Proposed: white kept, the red 9 points darker</span><span class="ratio" data-ratio="4.59">4.59 : 1 <small>meets 4.5</small></span><code>--destructive: 0 72% 51%; /* #dc2828 */</code></div>
+      </div>
+      <div class="take">
+        <div class="stage on-card" style="--destructive-foreground: 0 0% 10%" data-measure="b" data-fg=".btn-cancel" data-fg-prop="color" data-bg=".btn-cancel" data-bg-prop="background-color">
+          <span class="btn-cancel"><svg class="lucide" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>cancel</span>
+        </div>
+        <div class="reading"><span class="name">Alternative: dark text, today's red kept</span><span class="ratio" data-ratio="4.58">4.58 : 1 <small>meets 4.5</small></span><code>--destructive-foreground: 0 0% 10%; /* #1a1a1a */</code></div>
+      </div>
+      <div class="take">
+        <div class="stage on-card" style="--destructive: 0 72% 63%; --destructive-foreground: 0 0% 13%" data-measure="b" data-fg=".btn-cancel" data-fg-prop="color" data-bg=".btn-cancel" data-bg-prop="background-color">
+          <span class="btn-cancel"><svg class="lucide" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>cancel</span>
+        </div>
+        <div class="reading"><span class="name">Alternative: dark text on (a)'s lighter red</span><span class="ratio" data-ratio="4.62">4.62 : 1 <small>meets 4.5</small></span><code>--destructive: 0 72% 63%;</code><code>--destructive-foreground: 0 0% 13%; /* #212121 */</code></div>
+      </div>
+    </div>
+    <ul class="notes">
+      <li>(a) and (b) pull the one red opposite ways: the darker red here drops (a) to 3.32, the lighter red of (a) drops white text here to 3.33.</li>
+      <li>Dark text is the one change that keeps the red where (a) needs it: both pairs pass with the last take.</li>
+      <li>Thresholds: the red 51.9% with white text; dark text 10.6% on today's red. Whole percents shown, each passing as painted too.</li>
+    </ul>
+  </section>
+
+  <!-- (c) -->
+  <section id="pair-c" data-pair="c">
+    <h2>(c) The dashed line on the page: the header's rule, an error block's frame</h2>
+    <div class="what">--border on --background · a part of the interface, floor 3:1 · what to look at: the dashed lines</div>
+    <div class="takes">
+      <div class="take">
+        <div class="stage c-stage" data-measure="c" data-fg=".site-header" data-fg-prop="border-bottom-color" data-bg="body" data-bg-prop="background-color">
+          <div class="site-header"><div class="row">
+            <span class="logo"><svg class="lucide" viewBox="0 0 24 24"><path d="M12 19h8"/><path d="m4 17 6-6-6-6"/></svg><span>mangaMapper</span></span>
+            <span class="nav"><span class="nav-ghost"><svg class="lucide" viewBox="0 0 24 24"><path d="M12 10a2 2 0 0 0-2 2c0 1.020-.1 2.51-.26 4"/><path d="M14 13.12c0 2.38 0 6.38-1 8.88"/><path d="M17.29 21.02c.12-.6.43-2.3.5-3.02"/><path d="M2 12a10 10 0 0 1 18-6"/><path d="M2 16h.01"/><path d="M21.8 16c.2-2 .131-5.354 0-6"/><path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2"/><path d="M8.65 22c.21-.66.45-1.32.57-2"/><path d="M9 6.8a6 6 0 0 1 9 5.2v2"/></svg>about</span><span class="nav-primary">&gt; sign_in</span></span>
+          </div></div>
+          <div class="fetch-error"><p><span class="k">error</span><span class="m">: </span><span class="s">interface_unavailable</span></p><span class="retry">retry</span></div>
+        </div>
+        <div class="reading"><span class="name">Today</span><span class="ratio" data-ratio="1.72">1.72 : 1 <small>under 3</small></span><code>--border: 220 9% 25%; /* #3a3e45 */</code></div>
+      </div>
+      <div class="take">
+        <div class="stage c-stage" style="--border: 220 9% 40%" data-measure="c" data-fg=".site-header" data-fg-prop="border-bottom-color" data-bg="body" data-bg-prop="background-color">
+          <div class="site-header"><div class="row">
+            <span class="logo"><svg class="lucide" viewBox="0 0 24 24"><path d="M12 19h8"/><path d="m4 17 6-6-6-6"/></svg><span>mangaMapper</span></span>
+            <span class="nav"><span class="nav-ghost"><svg class="lucide" viewBox="0 0 24 24"><path d="M12 10a2 2 0 0 0-2 2c0 1.020-.1 2.51-.26 4"/><path d="M14 13.12c0 2.38 0 6.38-1 8.88"/><path d="M17.29 21.02c.12-.6.43-2.3.5-3.02"/><path d="M2 12a10 10 0 0 1 18-6"/><path d="M2 16h.01"/><path d="M21.8 16c.2-2 .131-5.354 0-6"/><path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2"/><path d="M8.65 22c.21-.66.45-1.32.57-2"/><path d="M9 6.8a6 6 0 0 1 9 5.2v2"/></svg>about</span><span class="nav-primary">&gt; sign_in</span></span>
+          </div></div>
+          <div class="fetch-error"><p><span class="k">error</span><span class="m">: </span><span class="s">interface_unavailable</span></p><span class="retry">retry</span></div>
+        </div>
+        <div class="reading"><span class="name">The 3:1 value: the line 15 points lighter</span><span class="ratio" data-ratio="3.06">3.06 : 1 <small>meets 3</small></span><code>--border: 220 9% 40%; /* #5d636f */</code></div>
+      </div>
+    </div>
+    <ul class="notes">
+      <li>May be exempt: WCAG 1.4.11 covers what is needed to identify a control or its state; a divider or a frame around a region is not a control.</li>
+      <li>Every place --border shows as a line today frames a region or divides one: the header, the footer, an error block, a library card, the account menu. No control draws it: a button's dashed class sets a style on a width of 0, and fields use --input.</li>
+      <li>Threshold 39.5%. At 40% the account menu's frame, on the popover, reads 2.63.</li>
+    </ul>
+  </section>
+
+  <!-- (d) -->
+  <section id="pair-d" data-pair="d">
+    <h2>(d) The open series card's solid edge</h2>
+    <div class="what">--border-strong on --card inside, --background outside · a part of the interface, floor 3:1 · what to look at: the card's edge, the path bar's rule, the cover's frame</div>
+    <div class="takes">
+      <div class="take">
+        <div class="stage d-stage" data-measure="d" data-fg=".card" data-fg-prop="border-top-color" data-bg=".card" data-bg-prop="background-color">
+          <div class="card">
+            <div class="path-bar"><span>~/catalog/one-piece</span><span class="x">x</span></div>
+            <div class="readout"><div class="stamp"></div><div><div class="title">ONE PIECE</div><div class="native">ONE PIECE<span> · 1999–</span></div></div></div>
+          </div>
+        </div>
+        <div class="reading"><span class="name">Today</span><span class="ratio" data-ratio="1.71">1.71 : 1 <small>on the card; 1.79 on the page</small></span><code>--border-strong: 220 9% 26%; /* #3c4048 */</code></div>
+      </div>
+      <div class="take">
+        <div class="stage d-stage" style="--border-strong: 220 9% 41%" data-measure="d" data-fg=".card" data-fg-prop="border-top-color" data-bg=".card" data-bg-prop="background-color">
+          <div class="card">
+            <div class="path-bar"><span>~/catalog/one-piece</span><span class="x">x</span></div>
+            <div class="readout"><div class="stamp"></div><div><div class="title">ONE PIECE</div><div class="native">ONE PIECE<span> · 1999–</span></div></div></div>
+          </div>
+        </div>
+        <div class="reading"><span class="name">Proposed: the edge 15 points lighter</span><span class="ratio" data-ratio="3.04">3.04 : 1 <small>on the card; 3.18 on the page</small></span><code>--border-strong: 220 9% 41%; /* #5f6572 */</code></div>
+      </div>
+    </div>
+    <ul class="notes">
+      <li>Threshold 40.7%, set by the card's own ground, the lighter of the two.</li>
+      <li>With (c) at 40%, the strong edge stays one point brighter than the dashed line, as DS26 has it today (26% over 25%).</li>
+    </ul>
+  </section>
+
+  <section class="legend">
+    <h2>What each pair is, and where it shows</h2>
+    <h3>(a) --destructive on --popover</h3>
+    <ul>
+      <li>The account menu's sign_out, signed in only (Header.tsx).</li>
+      <li>The error blocks (render_failed, anime_not_found, a failed fetch) set the red on their line, but each word in it wears its own color, so no red shows there.</li>
+    </ul>
+    <h3>(b) --destructive-foreground on --destructive</h3>
+    <ul>
+      <li>The cancel button of the library's edit forms, under the pointer (SeriesCard, LibraryGroupedView, NewReaderForm, NewSeriesForm, InlineNewReaderForm, CollectionSection).</li>
+      <li>No part uses the red button variant itself; the delete buttons are quiet ones, red text on a 10% red ground, another pair.</li>
+    </ul>
+    <h3>(c) --border on --background</h3>
+    <ul>
+      <li>The header's bottom rule, on every page, the homepage included; the footer's top rule.</li>
+      <li>The dashed frame of an error block, on the page.</li>
+      <li>The homepage's list rows draw no line.</li>
+    </ul>
+    <h3>(d) --border-strong on --card</h3>
+    <ul>
+      <li>The cover is left out here (the viewer blocks images from other sites); its slot shows the muted ground the app draws before a cover loads. The open series card on the homepage: its edge, the path bar's rule, the cover's frame (AnimeCard.tsx; DS26: solid border-strong marks the focused instrument).</li>
+    </ul>
+    <h3>The floors</h3>
+    <ul>
+      <li>Text, 4.5:1: WCAG 2.2, 1.4.3 Contrast (Minimum).</li>
+      <li>A part of the interface, 3:1: WCAG 2.2, 1.4.11 Non-text Contrast, for what identifies a control or its state.</li>
+      <li>Held in this repo by src/interfaces/palettes.test.ts, which names these four as open.</li>
+      <li>Each ratio is WCAG 2's relative luminance, from the token as written; ratios.mjs beside this page computes them, and as painted at 8 bits each is within 0.03.</li>
+      <li>Every proposal moves lightness only, hue and saturation kept. The call is Sean's.</li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,338 @@
+{
+  "tokens": {
+    "background": {
+      "hsl": "220 13% 8%",
+      "hex": "#121417"
+    },
+    "card": {
+      "hsl": "220 13% 10%",
+      "hex": "#16181d"
+    },
+    "popover": {
+      "hsl": "220 13% 14%",
+      "hex": "#1f2228"
+    },
+    "destructive": {
+      "hsl": "0 72% 60%",
+      "hex": "#e25050"
+    },
+    "destructive-foreground": {
+      "hsl": "0 0% 98%",
+      "hex": "#fafafa"
+    },
+    "border": {
+      "hsl": "220 9% 25%",
+      "hex": "#3a3e45"
+    },
+    "border-strong": {
+      "hsl": "220 9% 26%",
+      "hex": "#3c4048"
+    }
+  },
+  "proposals": {
+    "a": {
+      "h": 0,
+      "s": 72,
+      "l": 63
+    },
+    "bRed": {
+      "h": 0,
+      "s": 72,
+      "l": 51
+    },
+    "dark": {
+      "h": 0,
+      "s": 0,
+      "l": 10
+    },
+    "darkA": {
+      "h": 0,
+      "s": 0,
+      "l": 13
+    },
+    "c": {
+      "h": 220,
+      "s": 9,
+      "l": 40
+    },
+    "d": {
+      "h": 220,
+      "s": 9,
+      "l": 41
+    }
+  },
+  "rows": [
+    {
+      "pair": "a",
+      "label": "today",
+      "fg": {
+        "hsl": "0 72% 60%",
+        "hex": "#e25050"
+      },
+      "bg": {
+        "hsl": "220 13% 14%",
+        "hex": "#1f2228"
+      },
+      "written": 4.16,
+      "painted": 4.17,
+      "floor": 4.5,
+      "passes": false,
+      "note": ""
+    },
+    {
+      "pair": "a",
+      "label": "--destructive 63% (threshold 62.6%)",
+      "fg": {
+        "hsl": "0 72% 63%",
+        "hex": "#e55d5d"
+      },
+      "bg": {
+        "hsl": "220 13% 14%",
+        "hex": "#1f2228"
+      },
+      "written": 4.57,
+      "painted": 4.6,
+      "floor": 4.5,
+      "passes": true,
+      "note": ""
+    },
+    {
+      "pair": "a",
+      "label": "its effect: the lighter red under the button's white text",
+      "fg": {
+        "hsl": "0 0% 98%",
+        "hex": "#fafafa"
+      },
+      "bg": {
+        "hsl": "0 72% 63%",
+        "hex": "#e55d5d"
+      },
+      "written": 3.33,
+      "painted": 3.32,
+      "floor": 4.5,
+      "passes": false,
+      "note": ""
+    },
+    {
+      "pair": "b",
+      "label": "today",
+      "fg": {
+        "hsl": "0 0% 98%",
+        "hex": "#fafafa"
+      },
+      "bg": {
+        "hsl": "0 72% 60%",
+        "hex": "#e25050"
+      },
+      "written": 3.66,
+      "painted": 3.66,
+      "floor": 4.5,
+      "passes": false,
+      "note": ""
+    },
+    {
+      "pair": "b",
+      "label": "white kept, --destructive 51% (threshold 51.9%)",
+      "fg": {
+        "hsl": "0 0% 98%",
+        "hex": "#fafafa"
+      },
+      "bg": {
+        "hsl": "0 72% 51%",
+        "hex": "#dc2828"
+      },
+      "written": 4.59,
+      "painted": 4.6,
+      "floor": 4.5,
+      "passes": true,
+      "note": ""
+    },
+    {
+      "pair": "b",
+      "label": "its effect: the darker red as error text on the popover",
+      "fg": {
+        "hsl": "0 72% 51%",
+        "hex": "#dc2828"
+      },
+      "bg": {
+        "hsl": "220 13% 14%",
+        "hex": "#1f2228"
+      },
+      "written": 3.32,
+      "painted": 3.32,
+      "floor": 4.5,
+      "passes": false,
+      "note": ""
+    },
+    {
+      "pair": "b",
+      "label": "dark text, --destructive-foreground 10% (threshold 10.6%) on today's red",
+      "fg": {
+        "hsl": "0 0% 10%",
+        "hex": "#1a1a1a"
+      },
+      "bg": {
+        "hsl": "0 72% 60%",
+        "hex": "#e25050"
+      },
+      "written": 4.58,
+      "painted": 4.56,
+      "floor": 4.5,
+      "passes": true,
+      "note": ""
+    },
+    {
+      "pair": "b",
+      "label": "dark text, --destructive-foreground 13% on (a)'s red",
+      "fg": {
+        "hsl": "0 0% 13%",
+        "hex": "#212121"
+      },
+      "bg": {
+        "hsl": "0 72% 63%",
+        "hex": "#e55d5d"
+      },
+      "written": 4.62,
+      "painted": 4.64,
+      "floor": 4.5,
+      "passes": true,
+      "note": ""
+    },
+    {
+      "pair": "b",
+      "label": "for scale: the page's own --background as the text",
+      "fg": {
+        "hsl": "220 13% 8%",
+        "hex": "#121417"
+      },
+      "bg": {
+        "hsl": "0 72% 60%",
+        "hex": "#e25050"
+      },
+      "written": 4.85,
+      "painted": 4.83,
+      "floor": 4.5,
+      "passes": true,
+      "note": ""
+    },
+    {
+      "pair": "c",
+      "label": "today",
+      "fg": {
+        "hsl": "220 9% 25%",
+        "hex": "#3a3e45"
+      },
+      "bg": {
+        "hsl": "220 13% 8%",
+        "hex": "#121417"
+      },
+      "written": 1.72,
+      "painted": 1.72,
+      "floor": 3,
+      "passes": false,
+      "note": ""
+    },
+    {
+      "pair": "c",
+      "label": "--border 40% (threshold 39.5%)",
+      "fg": {
+        "hsl": "220 9% 40%",
+        "hex": "#5d636f"
+      },
+      "bg": {
+        "hsl": "220 13% 8%",
+        "hex": "#121417"
+      },
+      "written": 3.06,
+      "painted": 3.06,
+      "floor": 3,
+      "passes": true,
+      "note": ""
+    },
+    {
+      "pair": "c",
+      "label": "the same line on the popover, where the menu's frame is",
+      "fg": {
+        "hsl": "220 9% 40%",
+        "hex": "#5d636f"
+      },
+      "bg": {
+        "hsl": "220 13% 14%",
+        "hex": "#1f2228"
+      },
+      "written": 2.63,
+      "painted": 2.64,
+      "floor": 3,
+      "passes": false,
+      "note": ""
+    },
+    {
+      "pair": "d",
+      "label": "today, on the card",
+      "fg": {
+        "hsl": "220 9% 26%",
+        "hex": "#3c4048"
+      },
+      "bg": {
+        "hsl": "220 13% 10%",
+        "hex": "#16181d"
+      },
+      "written": 1.71,
+      "painted": 1.71,
+      "floor": 3,
+      "passes": false,
+      "note": ""
+    },
+    {
+      "pair": "d",
+      "label": "today, on the page around the card",
+      "fg": {
+        "hsl": "220 9% 26%",
+        "hex": "#3c4048"
+      },
+      "bg": {
+        "hsl": "220 13% 8%",
+        "hex": "#121417"
+      },
+      "written": 1.79,
+      "painted": 1.77,
+      "floor": 3,
+      "passes": false,
+      "note": ""
+    },
+    {
+      "pair": "d",
+      "label": "--border-strong 41% (threshold 40.7%), on the card",
+      "fg": {
+        "hsl": "220 9% 41%",
+        "hex": "#5f6572"
+      },
+      "bg": {
+        "hsl": "220 13% 10%",
+        "hex": "#16181d"
+      },
+      "written": 3.04,
+      "painted": 3.04,
+      "floor": 3,
+      "passes": true,
+      "note": ""
+    },
+    {
+      "pair": "d",
+      "label": "--border-strong 41%, on the page around the card",
+      "fg": {
+        "hsl": "220 9% 41%",
+        "hex": "#5f6572"
+      },
+      "bg": {
+        "hsl": "220 13% 8%",
+        "hex": "#121417"
+      },
+      "written": 3.18,
+      "painted": 3.16,
+      "floor": 3,
+      "passes": true,
+      "note": ""
+    }
+  ]
+}
