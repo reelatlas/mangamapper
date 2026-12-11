@@ -267,3 +267,5 @@ Tidied: 2026-12-10 at b76fa997, since the last (fixed 3, for Sean 2, logged 1)
 **Promoted:** `docs/architecture.md` §6 (the `series` row), the migration `20261211000000_series_names_origins.sql`; in the kit: B56 (backend ▸ Schema and migrations; claude-kit b7a70cd).
 
 Audited: 2026-12-11 at 5ce33cde, through "2026-12-11: A stored value takes a name that says what it is, never its source" (eight entries, read by a blind checker against every home their Promoted lines name: 17 of 25 held, 4 in part, 1 missing, 3 wrong, all filled in 5ce33cde and claude-kit 301c7e8; every piece since the last audit ruled from `upkeep.py --pieces`)
+
+Tidied: 2026-12-11 at 65a1d77b, since the last (fixed 8, for Sean 2, logged 1)
