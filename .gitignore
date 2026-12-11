@@ -36,3 +36,7 @@ supabase/.temp/
 .claude/*
 !.claude/skills/
 !.claude/agents/
+
+# the browser suite output (npm run e2e): never committed; its cases are e2e/
+test-results/
+playwright-report/

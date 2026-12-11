@@ -1,6 +1,7 @@
 # Interfaces — one catalog, several ways to show it
 
-Status: designed 2026-12-10, nothing built in `src/` yet. The path is `docs/PLAN.md` RM44 to RM50; the working
+Status: designed 2026-12-10; RM46 to RM48 built the same day (the palette switch, the catalog browser, the registry
+with the field as its first interface and the suite of §6); RM49, the other interfaces, is next. The path is `docs/PLAN.md` RM44 to RM50; the working
 prototype: https://claude.ai/artifact/DjvsHBnS1KaikDvSBZHJwc (`docs/interfaces-prototype/`, its check `check.mjs`). This file is the contract every interface is built to; a rule here that a test
 can hold is held by one (`P5`).
 
@@ -23,11 +24,22 @@ What a person picks as a "theme" is one entry of the registry: an interface and 
   **abyss**, **tankōbon**. Their first forms are the theme labs of 2026-09-02 (`theming` branch, `docs/labs/`).
 - The registry is one module (`src/interfaces/registry.ts`), the only place an id is written (F25). Each entry:
   `id`, `label`, `status` (concept, prototype, built, shipped: F111), the palettes it allows and its default, its
-  key additions (§4), and its component, loaded only when picked.
+  key additions (§4), its views (§5), and its component, loaded only when picked. Built at RM48: the component is
+  the folder's `index.tsx`. The default interface is bundled with the page (an eager Vite glob, a static import in
+  the build), as the field was before RM48, so every visitor's first render waits on nothing new; any other is a
+  chunk of its own, loaded when picked through `React.lazy`. `src/pages/Index.tsx` keeps the data and the browser
+  and hands them to the interface (`InterfaceProps`) in a slot: a Suspense under the header, and a boundary that
+  shows `interface_unavailable` when a chunk fails to load, logged with its id, its retry loading it again (the
+  registry forgets a failed load). The field is the first entry: status shipped, palette syntax, no keys of
+  its own, one view (`scroll`).
 - A palette is named for itself (`syntax`, `phosphor`, `duotone`, `blueprint`, `daylight`, `light`, `dark`,
   `contrast`, `shonen`, `seinen`, `scan`, `abyss`), never for an interface, so one palette can serve
   two interfaces. A material only one interface draws is scoped `[data-interface=x][data-theme=y]`.
-- The setting is applied before the first paint, from storage, then the default (F24): field with syntax.
+- The setting is applied before the first paint, from storage, then the default (F24): field with syntax. Built
+  at RM48: the pre-paint script sets `data-interface` beside `data-theme`, each from its own key
+  (`mangamapper:interface` beside `mangamapper:palette`): the stored interface when the build knows it, else the
+  default; then the stored palette only when that interface allows it, else that interface's own default. Storage
+  that throws leaves both defaults. No control on the live site sets either yet.
 
 ## 2. The layers, and who owns each
 
@@ -124,24 +136,43 @@ constants (the field's `ROW_H`, `FOCUS_LOCK`: rulings, not tokens), and its atmo
 
 ## 6. The tests every interface passes
 
-One suite, run against every registry entry at status built or shipped, on the same fixture catalog:
+One suite, run against every registry entry at status built or shipped, on the same fixture catalog. Built at RM48,
+in the gate: the unit cases beside the registry (`src/interfaces/registry.test.ts`, `palettes.test.ts`,
+`boundaries.test.ts`) and the browser cases in `e2e/interfaces.spec.ts` (Playwright in the installed Chrome against
+`vite preview` of the build, `npm run e2e`; every Supabase read answered by `page.route` from `e2e/fixtures/`, five
+public series, one for each answer state, a filler episode, a title with a digit, one staged; the font stylesheets
+answered with an empty sheet, and any other request off the preview server refused, failing the case; a place is
+read after `document.fonts.ready` and two frames). Where each line
+stands today, for the field:
 
-- every public series is reachable; the query filters to the same series in every interface
-- each series shows one of the three honest answer states
-- every strip segment states its type and zone
-- the keymap: ⌘K, Esc's ladder, Enter, ↑ and ↓ do what §4 says
-- a switch of interface keeps the query, the focused series and the open series
+- every public series is reachable; the query filters to the same series in every interface (held: each series
+  is reached by ↓ and opened by Enter; five queries, a native title among them, filter as the browser's filter does;
+  a staged series never lists)
+- each series shows one of the three honest answer states (held on the open card: a chapter field under its total,
+  a chapter field at its total for fully adapted, the dash and no field for no manga source; never NaN)
+- every strip segment states its type and zone (not yet: the strip states neither, RM50)
+- the keymap: ⌘K, Esc's ladder, Enter, ↑ and ↓ do what §4 says (held, each rung of the ladder)
+- a switch of interface keeps the query, the focused series and the open series (skipped with its reason: one
+  interface; RM49)
 - an open, a fold, a sort and a filter keep the focused series within a pixel of where it was on screen, and a
-  sort or a filter moves no column; measured in a browser, not reasoned (F79, F118)
-- a digit typed in the search field reaches the field, whatever keys the interface adds
+  sort or a filter moves no column; measured in a browser, not reasoned (F79, F118) (the open held, by
+  `getBoundingClientRect`; the field has no fold; the sort skipped, no interface sorts yet; the filter's steps pass
+  as a case of their own, and its place check alone is held as a known failure: the field restarts a filtered list
+  from its first series, so the focus leaves the series it was on, until focusing a series by id lands in RM49,
+  when the mark comes off)
+- a digit typed in the search field reaches the field, whatever keys the interface adds (held)
 - each palette it allows fills every color role and passes its contrast pairs and the episode types'
-  color-vision check (F23; the `theming` branch's `check-palette`)
-- the computed style of every shared page is unmoved by adding an interface (the kit's `proof.mjs`)
+  color-vision check (F23; `palettes.test.ts` and `npm run palette:check`)
+- the computed style of every shared page is unmoved by adding an interface (the kit's `proof.mjs`) (run by hand at
+  RM48 on the homepage, before and after the field moved: unmoved, `docs/PLAN.md` RM48)
+- every entry's id, status word, palettes, views and declared keys are read against §4's table, a key marked never
+  refused (held, `registry.test.ts`)
 
 ## 7. How a new interface or palette is added
 
-1. A registry entry at status concept, with its palettes and keys.
-2. Its components on the browser hook, in `src/interfaces/<id>/`.
+1. A registry entry at status concept, with its palettes, keys and views (`src/interfaces/registry.ts`).
+2. Its components on the browser hook, in `src/interfaces/<id>/`, its view the folder's `index.tsx`, whose default
+   export takes `InterfaceProps`; a folder with no entry fails `registry.test.ts`.
 3. Its palettes as token blocks, each role filled, checked by the palette test.
 4. The suite of §6 passes; status prototype, then built once I have used it; shipped once it is offered.
 
@@ -149,7 +180,13 @@ One suite, run against every registry entry at status built or shipped, on the s
 
 - The interface is the kit's word since 2026-12-10 (kit:F149, claude-kit 7f61541): shared parts never
   branch on it, never import an interface, and interfaces never import each other; an interface passes a shared
-  part what it needs, the part never asks. The two import boundaries are held by the linter in RM48.
+  part what it needs, the part never asks. The two import boundaries are held by the linter since RM48: a rule of
+  this repo (`scripts/design/interface-boundaries.ts`, wired in `eslint.config.js`) resolves each import to its
+  file, so outside `src/interfaces/` only the registry is imported and an interface's folder never imports
+  another's. It reads an import, an export from, a dynamic `import()` (a template's expressions read as `*`),
+  `import.meta.glob` (the registry's own excepted), and TypeScript's `typeof import()` and `import x = require()`;
+  a file beside the registry at `src/interfaces/`'s top level is named as a file and imports no interface. Its
+  cases, and the same imports read through the lint config, are `src/interfaces/boundaries.test.ts`.
 - The five hue-named colors are named for their jobs since 2026-12-10 (RM45, done): `syntax-key`, `syntax-string`,
   `syntax-number`, `syntax-keyword`, `syntax-mark`, so a palette can give each any hue.
 - Abyss's palette changes with depth (seven colors across five strata): its tokens are worked out from one

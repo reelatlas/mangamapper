@@ -23,7 +23,9 @@ Motion · Supabase (`ysjnqbnbtftjdepovpkt`) · Vercel deploys from `main`.
   `npm test`, `npm run build`, `npx tsx scripts/restructure/ledger-check.ts`,
   `npm run palette:check` (the episode-type colors told apart under every color vision,
   RM46), `npm run fields:check` (every field 16 px on a touch screen, so iOS never zooms;
-  reads the build), and `node scripts/kit-shape.mjs`, the kit's shape check (red = blocking).
+  reads the build), `npm run e2e` (the suite every interface passes, docs/interfaces.md §6: Playwright
+  in the installed Chrome against the build, Supabase answered from `e2e/fixtures/`), and
+  `node scripts/kit-shape.mjs`, the kit's shape check (red = blocking).
 
 ## Commits
 
@@ -163,7 +165,7 @@ github.com/reelatlas/claude-kit): `orchestrate`, `tidy`, `ship`, `save`,
 `discover`, `research-batch`, `add-rule`) and the two agents stay here.
 
 ```
-gate: npx tsc -b --noEmit && npm run lint && npm test && npm run build && npm run ledger:check && npm run palette:check && npm run fields:check && node scripts/kit-shape.mjs
+gate: npx tsc -b --noEmit && npm run lint && npm test && npm run build && npm run ledger:check && npm run palette:check && npm run fields:check && npm run e2e && node scripts/kit-shape.mjs
 deploy: push main deploys (Vercel, and the edge functions: most likely by Lovable, until RM43); every bundle rebuilt after any lib change (P3)
 branch: main, no PRs
 commits: conventional prefix (feat, fix, docs, chore, test, data), subject under 72 characters, ledger ids cited
@@ -179,5 +181,5 @@ homes:
   research: docs/restructure/
   rules: CLAUDE.md "Hard invariants" (the ledger of record is docs/rules.md, generated from scripts/ingest/lib/ledger/ and held by ledger:check)
 tokens: src/index.css
-parts: src/components/**/*.tsx; src/pages/*.tsx
+parts: src/components/**/*.tsx; src/interfaces/*/*.tsx; src/pages/*.tsx
 ```

@@ -1,7 +1,9 @@
 {
   "compilerOptions": {
     "target": "ES2022",
-    "lib": ["ES2023"],
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    /* vite.config.ts reads the interface registry (src/interfaces/registry.ts), which names the app's types */
+    "paths": { "@/*": ["./src/*"] },
     "module": "ESNext",
     "skipLibCheck": true,
 
@@ -18,5 +20,5 @@
     "noUnusedParameters": false,
     "noFallthroughCasesInSwitch": true
   },
-  "include": ["vite.config.ts"]
+  "include": ["vite.config.ts", "playwright.config.ts", "e2e", "scripts/measure"]
 }

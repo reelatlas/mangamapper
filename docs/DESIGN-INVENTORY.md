@@ -38,8 +38,9 @@ date: `python3 -I ~/Projects/claude-kit/tooling/inventory.py --write`.
 | StepperInput | molecule | Input | new | src/components/StepperInput.tsx |
 | ViewModeToggle | molecule | ToggleGroup | extends ToggleGroup | src/components/library/ViewModeToggle.tsx |
 | AnimeCard | organism | Card, EpisodeList, InlinePositionRow, MappingStrip, MinimapToggle, StatusChip, TypeBadge | extends Card | src/components/AnimeCard.tsx |
-| CatalogField | organism | AnimeCard, StatusChip | new | src/components/CatalogField.tsx |
+| CatalogField | organism | AnimeCard, StatusChip | new | src/interfaces/field/CatalogField.tsx |
 | CollectionSection | organism | Button, Card, icons, InlineNewReaderForm, Input, Label, PositionLabel, Select | extends Card | src/components/CollectionSection.tsx |
+| Field | organism | CatalogField, FetchError, Kbd | new | src/interfaces/field/index.tsx |
 | InlinePositionRow | organism | PositionLabel, StepperInput | new | src/components/InlinePositionRow.tsx |
 | LibraryFlatView | organism | SeriesCard, ToggleGroup, ViewModeToggle | new | src/components/library/LibraryFlatView.tsx |
 | LibraryGroupedView | organism | Button, Card, Input, Label, SeriesCard, SeriesCombobox, ToggleGroup, TripleArrow, ViewModeToggle | new | src/components/library/LibraryGroupedView.tsx |
@@ -49,11 +50,11 @@ date: `python3 -I ~/Projects/claude-kit/tooling/inventory.py --write`.
 | About | page | Collapsible, Header, SiteFooter, TripleArrow | new | src/pages/About.tsx |
 | AnimeDetail | page | Button, Card, CollectionSection, FetchError, Header, icons, MangaMappingDisplay, MappingStrip, ScrollArea, SiteFooter, StatusChip, TypeBadge | new | src/pages/AnimeDetail.tsx |
 | Auth | page | Button, Card, GoogleIcon, Input, Label | new | src/pages/Auth.tsx |
-| Index | page | CatalogField, FetchError, Header, Kbd | new | src/pages/Index.tsx |
+| Index | page | Header | new | src/pages/Index.tsx |
 | Library | page | Button, Header, LibraryFlatView, LibraryGroupedView, NewReaderForm, NewSeriesForm, SiteFooter | new | src/pages/Library.tsx |
 | NotFound | page | | new | src/pages/NotFound.tsx |
 
-47 parts: 23 atoms, 9 molecules, 9 organisms, 0 templates, 6 pages, 0 unsure.
+48 parts: 23 atoms, 9 molecules, 10 organisms, 0 templates, 6 pages, 0 unsure.
 Tokens: src/index.css (90 named values).
 
 ## Foundations

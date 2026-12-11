@@ -17,6 +17,21 @@ assembly step is [src/data/catalog/assemble.ts](../src/data/catalog/assemble.ts)
 so scripts can render exactly what the app renders. Ingestion is a separate,
 periodic concern.
 
+The homepage draws the catalog through an **interface** the page carries
+(`data-interface`; the contract is `docs/interfaces.md`, built at RM48):
+`src/interfaces/registry.ts` holds every interface and palette id, the
+pre-paint script and each interface's keys and views; each interface lives in
+`src/interfaces/<id>/` (today only `field/`, the homepage's scroll). The
+default interface is bundled with the page; any other is a chunk of its own,
+loaded when picked. `src/pages/Index.tsx`
+owns the data (`useCatalogList`) and the catalog browser
+(`src/hooks/useCatalogBrowser.ts`) and hands both to the picked interface.
+Two import boundaries hold it, a lint rule
+(`scripts/design/interface-boundaries.ts`): outside `src/interfaces/` only the
+registry is imported, and no interface imports another. The suite every
+interface passes is `e2e/` (Playwright, `npm run e2e`; Supabase answered from
+`e2e/fixtures/`).
+
 ---
 
 ## 1. Source roster (census verdicts 2026-08-22; roles as of 2026-08-25)

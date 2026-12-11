@@ -2,8 +2,8 @@
 import { useEffect, useImperativeHandle, useLayoutEffect, useMemo, useRef, useState, type Ref } from 'react';
 import { animate } from 'motion/react';
 import { AnimeSeries } from '@/types/anime';
-import { AnimeCard } from './AnimeCard';
-import { StatusChip } from './StatusChip';
+import { AnimeCard } from '@/components/AnimeCard';
+import { StatusChip } from '@/components/StatusChip';
 import { matchRange, type CatalogBrowser, type CatalogView } from '@/hooks/useCatalogBrowser';
 
 // ─── lab-tuned constants — rulings, not suggestions ─────────────────────────

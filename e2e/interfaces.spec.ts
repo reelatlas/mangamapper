@@ -1,0 +1,230 @@
+// The tests every interface passes (docs/interfaces.md §6), run against each registry entry at status built or
+// shipped, on the fixture catalog (e2e/fixtures/): every Supabase read is answered by `page.route`, the font
+// stylesheets with an empty sheet, and any other request off the preview server is refused and fails the test, so
+// nothing here reaches the network and the product has no test-only branch. Today one interface, the field, passes
+// them.
+import { expect, test, type Page } from '@playwright/test';
+import { ANSWERS, SERIES } from './fixtures/catalog';
+import { answer } from './fixtures/postgrest';
+import { INTERFACES, INTERFACE_IDS, INTERFACE_STORAGE_KEY } from '../src/interfaces/registry';
+
+const PUBLIC = SERIES.filter((s) => s.visibility === 'public');
+const TITLES = PUBLIC.map((s) => String(s.title)).sort((a, b) => a.localeCompare(b, 'en', { numeric: true }));
+const idOf = (title: string) => String(PUBLIC.find((s) => s.title === title)!.id);
+/** The series a query keeps, as the catalog browser's filter reads it (src/hooks/useCatalogBrowser.ts). */
+const kept = (q: string) =>
+  TITLES.filter((t) => t.toLowerCase().includes(q) || String(PUBLIC.find((s) => s.title === t)!.search_text).includes(q));
+
+const TESTED = INTERFACE_IDS.filter((id) => ['built', 'shipped'].includes(INTERFACES[id].status));
+
+/**
+ * Holds the page to the preview server and the fixture: a Supabase read is answered from the fixture, a font
+ * stylesheet with an empty sheet (the system fallback, the same on every read), and anything else off the server, or
+ * a read the fixture cannot answer, is refused and kept, and fails the test.
+ */
+async function openCatalog(page: Page, id: string, baseURL: string) {
+  const unanswered: string[] = [];
+  await page.route('**/*', async (route) => {
+    const req = route.request();
+    const url = req.url();
+    if (url.startsWith(baseURL)) return route.continue();
+    if (/^https:\/\/fonts\.googleapis\.com\//.test(url))
+      return route.fulfill({ status: 200, contentType: 'text/css', body: '' });
+    const a = /\.supabase\.co\//.test(url) ? answer(url, req.method(), req.headers()['accept'] ?? '') : null;
+    if (!a) {
+      unanswered.push(`${req.method()} ${url}`);
+      return route.abort('blockedbyclient');
+    }
+    return route.fulfill({ status: a.status, headers: a.headers, body: a.body });
+  });
+  await page.addInitScript(([key, value]) => localStorage.setItem(key, value), [INTERFACE_STORAGE_KEY, id]);
+  await page.goto('/');
+  await expect(page.locator('html')).toHaveAttribute('data-interface', id);
+  await expect(rows(page)).toHaveCount(PUBLIC.length);
+  return unanswered;
+}
+
+// What the suite reads of an interface's page. The field's own words for each, until a second interface asks for a
+// shared mark (a `data-*` the parts state, as the strip's segments will at RM50).
+const rows = (page: Page) => page.locator('div[role="button"][tabindex="0"]');
+const search = (page: Page) => page.getByRole('textbox', { name: 'search series' });
+const dialog = (page: Page) => page.getByRole('dialog');
+const titles = (page: Page) => rows(page).evaluateAll((els) => els.map((e) => e.children[1].textContent ?? ''));
+/** The focused series: the row whose cursor mark (`> `) is lit. */
+const focused = (page: Page) =>
+  rows(page).evaluateAll((els) => {
+    const lit = els.map((e) => Number(getComputedStyle(e.children[0]).opacity));
+    const i = lit.indexOf(Math.max(...lit));
+    return { title: els[i].children[1].textContent ?? '', top: els[i].getBoundingClientRect().top };
+  });
+/** Waits for the fonts and two frames, so a read of a place is not taken before the page has settled. */
+const settled = (page: Page) =>
+  page.evaluate(async () => {
+    await document.fonts.ready;
+    await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+  });
+const rowTop = (page: Page, title: string) =>
+  rows(page).filter({ hasText: title }).evaluate((e) => e.getBoundingClientRect().top);
+/** Walks the focus from the first series to the one at `index`, a key a step. */
+async function focusAt(page: Page, index: number) {
+  await expect.poll(async () => (await focused(page)).title).toBe(TITLES[0]);
+  for (let i = 0; i < index; i++) await page.keyboard.press('ArrowDown');
+  await expect.poll(async () => (await focused(page)).title).toBe(TITLES[index]);
+}
+
+for (const id of TESTED) {
+  test.describe(`the interface ${id}`, () => {
+    let unanswered: string[] = [];
+    test.beforeEach(async ({ page, baseURL }) => {
+      unanswered = await openCatalog(page, id, baseURL!);
+    });
+    test.afterEach(() => {
+      expect(unanswered, 'every request answered by the fixture').toEqual([]);
+    });
+
+    test('lists every public series, A to Z, and never a staged one', async ({ page }) => {
+      expect(await titles(page)).toEqual(TITLES);
+      await expect(page.getByText('Zulu Staged')).toHaveCount(0);
+    });
+
+    test('reaches every series by the keys, each showing one of the three honest answer states', async ({ page }) => {
+      for (const [i, title] of TITLES.entries()) {
+        await focusAt(page, i);
+        await page.keyboard.press('Enter');
+        const card = dialog(page);
+        await expect(card).toHaveAttribute('aria-label', `${title} — series map`);
+        const ch = card.getByRole('textbox', { name: `map ch for ${title}` });
+        const state = ANSWERS[idOf(title) as keyof typeof ANSWERS];
+        if (state === 'no manga source') {
+          await expect(ch).toHaveCount(0);
+          await expect(card.getByText('—', { exact: true }).first()).toBeVisible();
+        } else {
+          const total = Number(PUBLIC.find((s) => s.title === title)!.total_chapters);
+          await expect(ch).toHaveValue(/^\d+$/);
+          const at = Number(await ch.inputValue());
+          await expect(card.getByText(`/${total}`, { exact: true })).toBeVisible();
+          if (state === 'fully adapted') expect(at).toBe(total);
+          else expect(at).toBeLessThan(total);
+        }
+        await expect(card).not.toContainText(/NaN|undefined/);
+        await page.keyboard.press('Escape');
+        await expect(dialog(page)).toHaveCount(0);
+        await page.keyboard.press('ControlOrMeta+k');
+        await page.keyboard.press('Escape'); // back to the top: the search's empty rung blurs it
+        await page.reload();
+        await expect(rows(page)).toHaveCount(PUBLIC.length);
+      }
+    });
+
+    test('filters by the query to the same series as the browser does', async ({ page }) => {
+      for (const q of ['echo', 'ri', 'アルファ', 'when they cry', 'zulu']) {
+        await search(page).fill(q);
+        await expect.poll(() => titles(page)).toEqual(kept(q.toLowerCase()));
+      }
+      await search(page).fill('');
+      await expect.poll(() => titles(page)).toEqual(TITLES);
+    });
+
+    test('takes a digit typed in the search as a digit of the query', async ({ page }) => {
+      await page.keyboard.press('ControlOrMeta+k');
+      await page.keyboard.type('2');
+      await expect(search(page)).toHaveValue('2');
+      await expect.poll(() => titles(page)).toEqual(kept('2'));
+    });
+
+    test.describe('the keymap of §4', () => {
+      test('⌘K or ctrl K activates search from anywhere', async ({ page }) => {
+        await page.locator('body').click({ position: { x: 5, y: 400 } });
+        await page.keyboard.press('ControlOrMeta+k');
+        await expect(search(page)).toBeFocused();
+      });
+
+      test('↑ and ↓ move the focus one series', async ({ page }) => {
+        await focusAt(page, 2);
+        await page.keyboard.press('ArrowUp');
+        await expect.poll(async () => (await focused(page)).title).toBe(TITLES[1]);
+      });
+
+      test('Enter opens the focused series, from the list or from the search', async ({ page }) => {
+        await focusAt(page, 3);
+        await page.keyboard.press('Enter');
+        await expect(dialog(page)).toHaveAttribute('aria-label', `${TITLES[3]} — series map`);
+        await page.keyboard.press('Escape');
+        await expect(dialog(page)).toHaveCount(0);
+        await search(page).fill('bravo');
+        await expect.poll(() => titles(page)).toEqual(['Bravo Complete']);
+        await search(page).press('Enter');
+        await expect(dialog(page)).toHaveAttribute('aria-label', 'Bravo Complete — series map');
+      });
+
+      test("Esc's ladder: open closes; text clears and stays; empty blurs; a held query clears and activates", async ({ page }) => {
+        await focusAt(page, 1);
+        await page.keyboard.press('Enter');
+        await expect(dialog(page)).toHaveCount(1);
+        await page.keyboard.press('Escape');
+        await expect(dialog(page)).toHaveCount(0);
+
+        await page.keyboard.press('ControlOrMeta+k');
+        await page.keyboard.type('alp');
+        await page.keyboard.press('Escape');
+        await expect(search(page)).toHaveValue('');
+        await expect(search(page)).toBeFocused();
+        await page.keyboard.press('Escape');
+        await expect(search(page)).not.toBeFocused();
+
+        await search(page).fill('bra');
+        await search(page).blur();
+        await page.keyboard.press('Escape');
+        await expect(search(page)).toHaveValue('');
+        await expect(search(page)).toBeFocused();
+      });
+    });
+
+    test.describe('your place is kept (§3; kit F79)', () => {
+      test('an open and its close keep the focused series within a pixel of its place', async ({ page }) => {
+        await focusAt(page, 2);
+        await settled(page);
+        const before = await rowTop(page, TITLES[2]);
+        await page.keyboard.press('Enter');
+        await expect(dialog(page)).toHaveCount(1);
+        expect(Math.abs((await rowTop(page, TITLES[2])) - before)).toBeLessThanOrEqual(1);
+        await page.keyboard.press('Escape');
+        await expect(dialog(page)).toHaveCount(0);
+        expect(Math.abs((await rowTop(page, TITLES[2])) - before)).toBeLessThanOrEqual(1);
+      });
+
+      test('a filter that keeps the focused series draws the series it keeps', async ({ page }) => {
+        await focusAt(page, 2);
+        await search(page).fill('i'); // keeps the focused series and drops one above it
+        await expect.poll(() => titles(page)).toEqual(kept('i'));
+        expect(kept('i')).toContain(TITLES[2]);
+      });
+
+      test('a filter keeps the focused series within a pixel of its place', async ({ page }) => {
+        // Held as a known failure, never as a pass, and only for this check (the steps before it are the case above):
+        // the field today starts a filtered list from its first series (CatalogField sets the scroll to 0 when the
+        // list changes), so the focus leaves the series it was on. Focusing a series by id comes with the first
+        // interface that needs it (§3, RM49); when the field keeps its place this case passes, Playwright reports the
+        // expected failure as unexpected, and the mark is removed.
+        test.fail(id === 'field', 'the field restarts a filtered list from its first series (§3, RM49)');
+        await focusAt(page, 2);
+        await settled(page);
+        const { title, top } = await focused(page);
+        await search(page).fill('i');
+        await expect.poll(() => titles(page)).toEqual(kept('i'));
+        await settled(page);
+        const after = await focused(page); // read once, no poll: the list has settled
+        expect(after.title).toBe(title);
+        expect(Math.abs(after.top - top)).toBeLessThanOrEqual(1);
+      });
+
+      test('a sort keeps the focused series within a pixel, and moves no column', () => {
+        test.skip(true, 'no interface sorts yet: the first sort comes with plain (RM49)');
+      });
+    });
+
+    test('a switch of interface keeps the query, the focused series and the open series', () => {
+      test.skip(true, 'one interface is registered: the switch is tested once a second is built (RM49)');
+    });
+  });
+}
