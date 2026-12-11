@@ -34,7 +34,7 @@ const TRACK_MAX = 2;
 // the status's share of its row's opacity: quieter than the title (RM56, my note of 2026-12-10; S68); the news
 // (airing, upcoming, hiatus) brighter, "so it stands out a little more when scrolling" (my note, the same night)
 const STATUS_ALPHA = 0.5;
-const STATUS_ALPHA_NEWS = 0.9;
+const STATUS_ALPHA_NEWS = 1;
 const LAG = 0.4;
 const LABEL_PX = 12; // --text-label's size (text-xs): the status and the subtext
 // the status column (RM56: hung left of the titles on a wide screen): the widest status word ("finished",
@@ -576,7 +576,11 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
   // status renders through StatusChip, unstyled (one-register ruling
   // 2026-08-21: 12px untracked everywhere — this row meta IS the reference;
   // the wrapper's text-label = text-xs, so wrapper and chip agree)
-  const statusMeta = (s: AnimeSeries) => <StatusChip status={s.status} />;
+  // upcoming is muted on the card; in the list it takes the bright text, so its glow reads as light and not a smudge
+  // (RM56, my note of 2026-12-10: airing and upcoming "still look flat")
+  const statusMeta = (s: AnimeSeries) => (
+    <StatusChip status={s.status} className={s.status === 'upcoming' ? 'text-foreground' : undefined} />
+  );
 
   // MODAL BACKGROUND (2026-08-21): while the takeover is open, the field
   // scroller + rail are `inert` — unfocusable, unclickable, hidden from
@@ -657,11 +661,11 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
                 dangerouslySetInnerHTML={{ __html: highlightHTML(s.title) }}
               />
               {/* the status: on a phone or a narrow window, none for now (RM56; a phone's treatment is RM61) */}
-              {/* it spans the empty focus gutter too, so it stands 12 px from the title (my note, 2026-12-10: less
-                  space between the status and the title) */}
+              {/* it spans the empty focus gutter, 24 px from the title, the switch's distance from the search line
+                  (my notes, 2026-12-10: 16 + 2ch was too far, 12 too tight); a news status glows (status-glow) */}
               <span
                 data-news={s.status === 'finished' ? undefined : ''}
-                className="hidden text-right tabular-nums text-label tracking-normal text-muted-foreground opacity-0 lg:col-span-2 lg:col-start-1 lg:row-start-1 lg:block lg:pr-3"
+                className={`hidden text-right tabular-nums text-label tracking-normal text-muted-foreground opacity-0 lg:col-span-2 lg:col-start-1 lg:row-start-1 lg:block lg:pr-6 ${s.status === 'finished' ? '' : 'status-glow'}`}
               >
                 {statusMeta(s)}
               </span>
@@ -697,7 +701,7 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
               // a click leaves the focus where it was, so ↓ after a jump walks the list and lights no ring on the
               // letter (the names switch's fault, 2026-12-10, found here too)
               onMouseDown={(e) => e.preventDefault()}
-              className="px-1 hover:text-foreground"
+              className="cursor-pointer px-1 hover:text-foreground"
               onClick={(e) => {
                 e.stopPropagation();
                 if (openRef.current) return;

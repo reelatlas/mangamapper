@@ -212,6 +212,14 @@ layer(base);
   text-shadow: 0 0 2px hsl(var(--syntax-string) / 0.18);
 }
 
+/* a status that is news (airing, upcoming, hiatus) glows in its own color in the list, so it is spotted while scrolling
+   (RM56, my note of 2026-12-10: "maybe adding a slight glow or luminescence ... to give a little more pop"; S68) */
+@utility status-glow {
+  text-shadow:
+    0 0 3px color-mix(in srgb, currentColor 45%, transparent),
+    0 0 9px color-mix(in srgb, currentColor 25%, transparent);
+}
+
 @utility no-spinner {
   /* Inputs whose steppers are component-owned (StepperInput) — native
      spinners off so stepping always routes through the seeding logic. */

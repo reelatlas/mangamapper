@@ -84,6 +84,7 @@ Shared class lists are `@utility` blocks in the stylesheet. Use the utility, nev
 | `meta-row` | The meta-row contract (§6): one baseline, gap-only spacing, the baseline strut |
 | `card-print` / `card-in` | The card print entrance (MO15) |
 | `title-glow` | The card title's phosphor accent — the card's ONE |
+| `status-glow` | A news status in the field's list (airing, upcoming, hiatus): a soft glow in its own color, two shadows from `currentColor`, so the few that are news are spotted while scrolling (RM56, 2026-12-10) |
 | `no-spinner` | Native number spinners off where steppers are component-owned (`StepperInput`) |
 | `animate-row-pulse` | EpisodeList row flash after a lookup/strip-driven jump: an opacity-only overlay in the row's OWN type color (amber only as the no-context fallback); off under reduced motion |
 | `section-band-*` | Section headers: the type color washed over the OPAQUE card surface (sticky headers must occlude scrolling rows — the tint is composited, never transparent) |
