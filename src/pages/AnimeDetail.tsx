@@ -1,12 +1,16 @@
-import { useState, useCallback } from 'react';
+import { useState, useCallback, useEffect, useMemo, useRef } from 'react';
+import type { CSSProperties, ReactNode } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { EpisodeType } from '@/types/anime';
+import { cn } from '@/lib/utils';
+import { PULSE_COLOR } from '@/lib/jump';
 import { Header } from '@/components/Header';
 import { SiteFooter } from '@/components/SiteFooter';
 import { MangaMappingDisplay } from '@/components/MangaMappingDisplay';
 import { TypeBadge } from '@/components/TypeBadge';
 import { StatusChip } from '@/components/StatusChip';
 import { CollectionSection } from '@/components/CollectionSection';
+import { EpisodeJump } from '@/components/EpisodeJump';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { ScrollArea } from '@/components/ui/scroll-area';
@@ -34,6 +38,35 @@ const AnimeDetail = () => {
       return next;
     });
   }, []);
+
+  // ── the episode jump: make the row visible, scroll to it, flash it ────────
+  const listRef = useRef<HTMLDivElement>(null);
+  const [jump, setJump] = useState<{ ep: number; n: number } | null>(null);
+  const episodeByNumber = useMemo(
+    () => new Map((anime?.episodes ?? []).map((ep) => [ep.number, ep])),
+    [anime],
+  );
+  const typeOf = useCallback((ep: number) => episodeByNumber.get(ep)?.type ?? null, [episodeByNumber]);
+  const jumpTo = useCallback(
+    (ep: number) => {
+      const episode = episodeByNumber.get(ep);
+      // a row with no data yet renders only in the full run (`// data_pending`);
+      // a row whose type the legend has hidden is shown again — the jump names
+      // a row, so the row must be there to land on
+      if (!episode) setShowAll(true);
+      else if (!activeFilters.has(episode.type)) toggleFilter(episode.type);
+      setJump((prev) => ({ ep, n: (prev?.n ?? 0) + 1 }));
+    },
+    [episodeByNumber, activeFilters, toggleFilter],
+  );
+  useEffect(() => {
+    if (!jump) return;
+    const row = listRef.current?.querySelector<HTMLElement>(`[data-ep="${jump.ep}"]`);
+    // a list opening on a row centers it (kit:F114); smooth unless the
+    // reader asked for reduced motion
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    row?.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' });
+  }, [jump]);
 
   if (isLoading) {
     return (
@@ -94,6 +127,22 @@ const AnimeDetail = () => {
   const canonCount = mapping?.canonCount ?? anime.episodes.filter(ep => ep.type === 'canon').length;
   const mixedCount = mapping?.mixedCount ?? anime.episodes.filter(ep => ep.type === 'mixed').length;
   const fillerCount = mapping?.fillerCount ?? anime.episodes.filter(ep => ep.type === 'filler').length;
+
+  // Every list row stands in a frame that carries its number (the jump's
+  // target) and, after a jump, the flash in the row's own type color (DS16).
+  const listRow = (ep: number, type: EpisodeType | null, content: ReactNode) => {
+    const pulsing = jump !== null && jump.ep === ep;
+    return (
+      <div
+        key={pulsing ? `${ep}-p${jump.n}` : ep}
+        data-ep={ep}
+        className={cn('relative overflow-hidden rounded-lg', pulsing && 'animate-row-pulse')}
+        style={pulsing && type ? ({ '--pulse-color': PULSE_COLOR[type] } as CSSProperties) : undefined}
+      >
+        {content}
+      </div>
+    );
+  };
 
   return (
     <div className="min-h-screen bg-background font-mono">
@@ -242,15 +291,20 @@ const AnimeDetail = () => {
             <span className="text-muted-foreground">episode_list</span>
           </div>
           <div className="px-4 pt-3 pb-0 flex items-end justify-between flex-wrap gap-2">
-            <div
-              className="group cursor-pointer flex items-center gap-1 text-xs text-muted-foreground"
-              onClick={() => setShowAll(!showAll)}
-            >
-              <span className="text-syntax-key">{'//'}</span>
-              {' '}show {'>'} {showAll ? anime.currentEpisode : anime.episodes.length} of {anime.currentEpisode}
-              <span className="opacity-0 group-hover:opacity-100 ml-2 text-syntax-key transition-opacity">
-                {'>'} {showAll ? 'show_episodes(less)' : 'show_episodes(all)'}
-              </span>
+            <div className="flex items-center flex-wrap gap-x-6 gap-y-2">
+              <div
+                className="group cursor-pointer flex items-center gap-1 text-xs text-muted-foreground"
+                onClick={() => setShowAll(!showAll)}
+              >
+                <span className="text-syntax-key">{'//'}</span>
+                {' '}show {'>'} {showAll ? anime.currentEpisode : anime.episodes.length} of {anime.currentEpisode}
+                <span className="opacity-0 group-hover:opacity-100 ml-2 text-syntax-key transition-opacity">
+                  {'>'} {showAll ? 'show_episodes(less)' : 'show_episodes(all)'}
+                </span>
+              </div>
+              {anime.currentEpisode > 0 && (
+                <EpisodeJump max={anime.currentEpisode} typeOf={typeOf} onJump={jumpTo} />
+              )}
             </div>
             {/* legend = TypeBadges with counts inside, click-to-hide (the
                 card's legend grammar; EpisodeBadge + "= explainer" text
@@ -287,40 +341,37 @@ const AnimeDetail = () => {
           </div>
           <CardContent className="p-4">
             <ScrollArea className={showAll ? 'max-h-[500px]' : ''}>
-              <div className="space-y-2">
+              <div ref={listRef} className="space-y-2">
                 {showAll
                   ? Array.from({ length: anime.currentEpisode }, (_, i) => {
                       const epNum = i + 1;
                       const episode = anime.episodes.find(ep => ep.number === epNum);
                       if (episode) {
                         if (!activeFilters.has(episode.type)) return null;
-                        return (
-                          <MangaMappingDisplay
-                            key={episode.number}
-                            episode={episode}
-                            showEpisodeNumber={true}
-                          />
+                        return listRow(
+                          epNum,
+                          episode.type,
+                          <MangaMappingDisplay episode={episode} showEpisodeNumber={true} />,
                         );
                       }
-                      return (
-                        <div
-                          key={epNum}
-                          className="flex items-center gap-3 p-2.5 bg-muted/30 border border-dashed font-mono text-sm rounded-lg text-muted-foreground"
-                        >
+                      return listRow(
+                        epNum,
+                        null,
+                        <div className="flex items-center gap-3 p-2.5 bg-muted/30 border border-dashed font-mono text-sm rounded-lg text-muted-foreground">
                           <span className="text-syntax-number shrink-0">#{epNum}</span>
                           <span className="text-xs">// data_pending</span>
-                        </div>
+                        </div>,
                       );
                     })
                   : anime.episodes
                       .filter(ep => activeFilters.has(ep.type))
-                      .map((episode) => (
-                        <MangaMappingDisplay
-                          key={episode.number}
-                          episode={episode}
-                          showEpisodeNumber={true}
-                        />
-                      ))}
+                      .map((episode) =>
+                        listRow(
+                          episode.number,
+                          episode.type,
+                          <MangaMappingDisplay episode={episode} showEpisodeNumber={true} />,
+                        ),
+                      )}
               </div>
             </ScrollArea>
           </CardContent>

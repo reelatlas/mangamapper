@@ -6,6 +6,7 @@ import {
 } from '@tanstack/react-virtual';
 import { ChevronRightIcon, ListIcon } from '@/components/icons';
 import { cn } from '@/lib/utils';
+import { PULSE_COLOR } from '@/lib/jump';
 import type { EpisodeType, WatchOrderEntry } from '@/types/anime';
 import type { EpisodeRow, EpisodeSection } from '@/lib/mapping';
 
@@ -62,12 +63,8 @@ const RAIL_COLOR: Record<EpisodeType, string> = {
   filler: 'shadow-[inset_2px_0_0_hsl(var(--type-filler))]',
 };
 // …and so does the jump flash (same ruling): the pulse washes the row in its
-// own type color (--pulse-color feeds .animate-row-pulse in index.css)
-const PULSE_COLOR: Record<EpisodeType, string> = {
-  canon: 'hsl(var(--type-canon) / 0.18)',
-  mixed: 'hsl(var(--type-mixed) / 0.18)',
-  filler: 'hsl(var(--type-filler) / 0.18)',
-};
+// own type color — PULSE_COLOR (lib/jump.ts), shared with the detail page's
+// episode jump
 
 // interior_v1 banded section headers (index.css). A section is canon, mixed
 // or filler; source_only is never a section's type, so it has no band.
