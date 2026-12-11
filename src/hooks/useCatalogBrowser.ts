@@ -79,12 +79,13 @@ const wordsOf = (name: string) => [...name.matchAll(/[\p{L}\p{N}]+/gu)].map((m) 
 const ABBREVIATION = /^[\p{L}\p{N}]{2,8}$/u;
 
 /**
- * A query typed as single letters apart ("h x h", "d.b.z", "d-b-z") read as the abbreviation it spells ("hxh"); any
- * other query as it is, so words stay words (my note, 2026-12-10: "some leeway with how the abbreviations are typed").
+ * A query typed as short pieces apart ("h x h", "hx h", "h xh", "d.b.z", "d-b-z": every piece three letters or fewer)
+ * read as the abbreviation it spells ("hxh"); any other query as it is, so words stay words ("one piece", "my hero")
+ * (my notes, 2026-12-10: "some leeway with how the abbreviations are typed", then "what about stuff like hx h or h xh").
  */
 export const abbreviationOf = (q: string) => {
   const parts = q.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
-  return parts.length > 1 && parts.every((p) => [...p].length === 1) ? parts.join('') : q;
+  return parts.length > 1 && parts.every((p) => [...p].length <= 3) && parts.join('').length <= 8 ? parts.join('') : q;
 };
 
 /**

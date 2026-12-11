@@ -6,6 +6,7 @@ import { HOLD_DELAY } from '@/lib/hold';
 import {
   byTitle,
   filterCatalog,
+  abbreviationOf,
   initialsRanges,
   matchesOf,
   matchRange,
@@ -118,6 +119,10 @@ describe('the filter and the order', () => {
     expect(initialsRanges('Dragon Ball Z', 'd.b.z')).toEqual([[0, 1], [7, 8], [12, 13]]);
     expect(initialsRanges('Dragon Ball Z', 'd-b-z')).toEqual([[0, 1], [7, 8], [12, 13]]);
     expect(initialsRanges('Dragon Ball Z', 'dragon ball')).toBeNull();
+    expect(initialsRanges('Hunter x Hunter', 'hx h')).toEqual([[0, 1], [7, 8], [9, 10]]);
+    expect(initialsRanges('Hunter x Hunter', 'h xh')).toEqual([[0, 1], [7, 8], [9, 10]]);
+    expect(abbreviationOf('one piece')).toBe('one piece');
+    expect(abbreviationOf('my hero')).toBe('my hero');
   });
 
   it('ranks an abbreviation after "starts with" and lights its letters, a short form too (RM60)', () => {
