@@ -42,7 +42,7 @@ export const normalizeQuery = (query: string) => query.trim().toLowerCase();
  * `all`, the native title and the romaji too. Kept in the browser between visits; signing in may carry it later.
  */
 export type Names = 'english' | 'all';
-export const NAMES_STORAGE_KEY = 'mangamapper:names';
+const NAMES_STORAGE_KEY = 'mangamapper:names';
 const readNames = (): Names => {
   try {
     return localStorage.getItem(NAMES_STORAGE_KEY) === 'english' ? 'english' : 'all';
@@ -131,7 +131,7 @@ const isShortForm = (s: Pick<AnimeSeries, 'shortNames'>, typed: string) => {
 };
 
 /** How a query matches one name, as the ranges to light: its run of letters, else its initials. */
-export const nameRanges = (name: string | null | undefined, q: string): [number, number][] | null => {
+const nameRanges = (name: string | null | undefined, q: string): [number, number][] | null => {
   if (!name || !q) return null;
   const r = matchRange(name, q);
   return r ? [r] : initialsRanges(name, q);
@@ -207,7 +207,7 @@ export const matchRange = (title: string, q: string): [number, number] | null =>
 const EDITABLE = 'input, textarea, select, [contenteditable]';
 const NO_SERIES: AnimeSeries[] = [];
 
-export interface CatalogBrowserOptions {
+interface CatalogBrowserOptions {
   series: AnimeSeries[] | undefined;
   /** The interface's view, filled by its `useImperativeHandle`. */
   view: RefObject<CatalogView | null>;

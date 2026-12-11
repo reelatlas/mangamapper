@@ -509,7 +509,7 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [vis]);
 
-  // ── takeover choreography: glide → settle → grow ──────────────────────────
+  // ── the open: the card grows from the row in place ───────────────────────
   const openRow = (idx: number) => {
     const sc = scrollerRef.current;
     if (!sc || busyRef.current || openRef.current || closing) return;

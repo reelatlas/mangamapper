@@ -57,7 +57,7 @@ stops migrating. The law, asymmetric by ruling:
   capped to complete before the focused row begins, whatever `FOCUS_LOCK` is
   (discovered at lock 0.1, where the 24% band swallowed the focused title).
 - **Targeting:** `focusAbs(t) = t + focusY(t)` is monotonic; clicks, rail
-  jumps, and the takeover glide invert it by bisection.
+  jumps, and a move's glide invert it by bisection.
 - **The chrome anchors to the lock:** watermark letter + 14px A–Z rail sit at
   `lockY`, container-aligned (the Header's content frame). Shifting the focus
   and its chrome up/down is the ONE token `FOCUS_LOCK`.
