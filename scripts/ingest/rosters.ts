@@ -34,6 +34,7 @@ export const PULL: RosterEntry[] = [
 
 export const HEAL: RosterEntry[] = [
   { file: 'heal-source-kinds.ts', when: 'standard', note: 'series.source_type re-derived from staging through SOURCE_KINDS + SOURCE_TYPE_OVERRIDES; unregistered → NULL + flag (T25)' },
+  { file: 'heal-names-origins.ts', when: 'standard', note: 'series.title_romanized, origin_country, source_origin_country re-derived from staging through lib/names.ts (RM59)' },
   { file: 'scopes-apply.ts', when: 'standard', note: 'curated series_scopes → canonical; flags unscoped shared-manga siblings (I36)' },
   { file: 'afg-continua-apply.ts', when: 'standard', note: 'applyContinua over every staged page (G22–G26)' },
   { file: 'audit-manga-coverage.ts', when: 'standard', note: 'SELF-HEALING despite the name: MU frontier pins, latest_known, status cross-check (G31–G38); classes are a census by-product' },

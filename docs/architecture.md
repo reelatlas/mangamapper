@@ -189,7 +189,7 @@ Three lanes carry airing shows, all on the crons (`docs/runbook.md`):
 Rules: `P3` lib → every edge · `P4` edge bundles carry the lib hash ·
 `P41` the cron gate · `P27` gates before commit.
 
-## 6. Schema (migrations `catalog_pipeline` → `anilist_resolved_hash`, 59 files, `supabase/migrations/`)
+## 6. Schema (migrations `catalog_pipeline` → `series_names_origins`, 60 files, `supabase/migrations/`)
 
 Staging (service-role only; RLS enabled, no anon policies unless noted):
 
@@ -209,7 +209,7 @@ Identity:
 
 Canonical (anon `SELECT` via RLS):
 
-- `series` — one row per canonical series: AniList tier-1/2 metadata, cover + `cover_color`, manga link + totals, `latest_known_chapters`, `mapping_mode`, `asterisk_review`, `search_text` (every name the series answers to).
+- `series` — one row per canonical series: its names (`title`, `title_english`, `title_native`, `title_romanized`) and origins (`origin_country`, `source_origin_country`, ISO codes; RM59, §12.165), AniList tier-1/2 metadata, cover + `cover_color`, manga link + totals, `latest_known_chapters`, `mapping_mode`, `asterisk_review`, `search_text` (every name the series answers to).
 - `series_components` — every AniList entry a series is built from: season order, episode ranges in the series' continuous numbering, `kind` (season/movie/ova/special), `watch_position`, `air_date`.
 - `series_relations` — typed links between canonical series (sequel/prequel/side_story/spin_off/alternative/remake).
 - `series_scopes` — the range of the source manga an entry owns (chapter/volume start–end) when several series share one manga.

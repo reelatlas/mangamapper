@@ -114,7 +114,7 @@ exit 0 (`P42`); `npm run heal -- --list` prints the
 event healers and their triggers.
 
 Healers added in the restructure phase (2026-08-26), all standard:
-`heal-source-kinds.ts` (`T25` — source_type re-derived from staging),
+`heal-source-kinds.ts` (`T25` — source_type re-derived from staging), `heal-names-origins.ts` (RM59 — the romanized title and both origins re-derived from staging),
 `assert-overrides.ts` (`T6` types, `T26` annotations with `origin`
 reconciliation, `A44` anchor suppression, `G53` dates, `G54` order gate,
 `T27` standings), `heal-format.ts` (`T29` — episodes.format), plus the event

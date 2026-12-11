@@ -1154,6 +1154,14 @@
    19-23 / 39 (chain_source) and 18 / 93-95 (AFL's loose Mixed bucket),
    beelzebub 15 / 26-28 / 51, rurouni TV ep 95 (identity). Batch 22 opens on
    the boruto follow-up (lanes I + C) with the batch-21 tooling copied.
+165. ✅ **RM59 — EVERY SERIES CARRIES ITS ROMANIZED TITLE AND BOTH ORIGINS (2026-12-10; Sean's yes, "Yes, write them"; the dry run
+    `docs/restructure/2026-12-10-rm59/`)**: migration `20261211000000_series_names_origins` adds `series.title_romanized`, `origin_country`,
+    `source_origin_country` (ISO 3166-1 alpha-2, checked), source-neutral names per Sean's RM58 note; one derivation,
+    `lib/names.ts#namesAndOrigins` (3 tests), written by both resolvers (`resolve.ts`, `chain.ts`) and re-applied from staging by
+    `heal-names-origins.ts` (HEAL roster, standard), which filled 375 rows (JP 375 anime; sources JP 278, KR 2, null 95) and then
+    changed 0 on a second run; the audit's `names_origins_drift` lists a row that differs (P5). No source was read: the values come from
+    the AniList media already staged. Every edge bundle rebuilt (P3), deployed with the push.
+
 164. ✅ **SEAN'S ANSWERS TO THE R30 CALLS, DONE (2026-12-08; "go with the recommendation" on calls 2 to 10 and 12; call 11 open in his
     words: "i need more help understanding what you mean by thi").** DONE, one commit a call, no pixel moved (each read on the built
     stylesheet, unit by unit): call 3, 27 unread named values and the two unused band utilities out of src/index.css (bd05f210; 108 → 81
