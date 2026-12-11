@@ -1,3 +1,4 @@
+// part: new — Google's brand mark in its own colors
 import { cn } from "@/lib/utils";
 
 interface GoogleIconProps {

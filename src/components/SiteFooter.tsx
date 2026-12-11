@@ -1,3 +1,4 @@
+// part: new
 // The page footer — one part, three pages (About, AnimeDetail, Library).
 // Extracted unchanged from the three identical copies (tidy, 2026-12-08).
 export const SiteFooter = () => (

@@ -1,3 +1,4 @@
+// part: new — composed of ViewModeToggle, ToggleGroup and SeriesCard
 import { useMemo, useState } from 'react';
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
 import { ArrowUpDown, BookDashed, BookOpenText } from 'lucide-react';

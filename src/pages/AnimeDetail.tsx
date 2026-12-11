@@ -1,3 +1,4 @@
+// part: new — page, composed of Header, MappingStrip, MangaMappingDisplay and CollectionSection
 import { useState, useCallback } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { EpisodeType } from '@/types/anime';

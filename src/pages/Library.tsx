@@ -1,3 +1,4 @@
+// part: new — page, composed of Header, the library views and the new forms
 import { useState, useEffect } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { Header } from '@/components/Header';

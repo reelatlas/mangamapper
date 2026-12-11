@@ -1,3 +1,4 @@
+// part: new — DS28, the watch and read glyphs
 import { forwardRef, type SVGProps } from 'react';
 
 // mangaMapper's canonical watch/read glyphs (see DESIGN_SYSTEM.md).

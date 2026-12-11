@@ -1,3 +1,4 @@
+// part: new — the site header, composed of Button
 import { Link } from 'react-router-dom';
 import { Home, Library, User, LogOut, Terminal, AtSign, Fingerprint } from 'lucide-react';
 import { Button } from '@/components/ui/button';

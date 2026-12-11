@@ -1,3 +1,4 @@
+// part: new — page, composed of Header, Collapsible and SiteFooter
 import { useState } from 'react';
 import { Header } from '@/components/Header';
 import { SiteFooter } from '@/components/SiteFooter';

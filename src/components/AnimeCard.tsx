@@ -1,3 +1,4 @@
+// part: extends Card — DS26, holds InlinePositionRow, MappingStrip and EpisodeList
 import { useMemo, useState } from 'react';
 import { AnimeSeries, EpisodeType } from '@/types/anime';
 import { Card, CardContent } from '@/components/ui/card';

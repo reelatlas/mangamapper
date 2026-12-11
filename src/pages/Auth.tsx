@@ -1,3 +1,4 @@
+// part: new — page, composed of Card, Input and GoogleIcon
 import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useAuth } from '@/hooks/useAuth';
