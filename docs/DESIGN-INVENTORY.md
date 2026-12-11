@@ -55,13 +55,13 @@ date: `python3 -I ~/Projects/claude-kit/tooling/inventory.py --write`.
 | NotFound | page | | new | src/pages/NotFound.tsx |
 
 48 parts: 23 atoms, 9 molecules, 10 organisms, 0 templates, 6 pages, 0 unsure.
-Tokens: src/index.css (90 named values).
+Tokens: src/index.css (96 named values).
 
 ## Foundations
 
 | role | tokens | names |
 |---|---|---|
-| color | 58 | --accent, --accent-foreground, --background, --border, --border-strong, --card, --card-foreground, --color-accent, --color-accent-foreground, --color-background, --color-border, --color-border-strong, ... and 46 more |
+| color | 64 | --accent, --accent-foreground, --background, --border, --border-strong, --card, --card-foreground, --color-accent, --color-accent-foreground, --color-background, --color-border, --color-border-strong, ... and 52 more |
 | type | 17 | --font-mono, --font-sans, --text-body, --text-body--font, --text-body--font-family, --text-body--font-weight, --text-body--line-height, --text-heading-3--font, --text-heading-3--font-family, --text-heading-3--font-weight, --text-heading-3--line-height, --text-heading-3, ... and 5 more |
 | spacing | 6 | --spacing, --spacing-label, --spacing-label-block, --spacing-loose, --spacing-region, --spacing-tight |
 | radius | 4 | --radius, --radius-lg, --radius-md, --radius-sm |

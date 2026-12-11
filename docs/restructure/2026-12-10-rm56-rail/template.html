@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The rail while searching</title>
+<style>
+/* the product's own colors, read from src/index.css ([data-theme='syntax']) by build.py when the page is built (kit F115) */
+:root {
+/*TOKENS*/
+  --font-mono: "IBM Plex Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, "Hiragino Sans", monospace;
+}
+[hidden] { display: none !important; }
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: hsl(var(--background)); color: hsl(var(--foreground)); font: 400 14px/20px var(--font-mono); }
+.wrap { max-width: 1000px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { font-size: 18px; line-height: 24px; font-weight: 600; margin: 0 0 4px; }
+.sub { color: hsl(var(--muted-foreground)); margin: 0 0 16px; }
+.dial { display: grid; grid-template-columns: 9ch 1fr; gap: 8px; align-items: baseline; margin-bottom: 8px; }
+.dial .label { font-size: 12px; color: hsl(var(--muted-foreground)); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button, .tries button { font: inherit; font-size: 12px; line-height: 16px; color: hsl(var(--muted-foreground)); background: transparent; border: 1px solid hsl(var(--border)); border-radius: var(--radius); padding: 4px 8px; cursor: pointer; }
+.seg button[aria-pressed="true"] { color: hsl(var(--primary)); border-color: hsl(var(--primary)); }
+.tries { display: flex; flex-wrap: wrap; gap: 4px; align-items: baseline; font-size: 12px; color: hsl(var(--muted-foreground)); margin: 4px 0 16px; }
+.tries button { color: hsl(var(--foreground)); background: hsl(var(--muted)); border: 0; }
+.stage { border: 1px dashed hsl(var(--border)); border-radius: var(--radius); position: relative; height: 560px; overflow: hidden; }
+.top { width: min(52ch, 78%); margin: 28px auto 0; font-size: 18px; }
+.line { width: 50%; border-bottom: 1px dashed hsl(var(--border)); padding-bottom: 4px; }
+.line input { width: 100%; font: inherit; font-size: 16px; color: hsl(var(--foreground)); background: transparent; border: 0; outline: 0; padding: 0; }
+.count { font-size: 12px; line-height: 16px; color: hsl(var(--muted-foreground)); margin-top: 8px; }
+.count b { color: hsl(var(--foreground)); font-weight: 400; }
+.list { position: absolute; left: 0; right: 48px; top: 120px; bottom: 0; overflow-y: auto; scrollbar-width: none; }
+.col { width: min(52ch, 82%); margin: 0 auto; font-size: 18px; padding-bottom: 300px; }
+.row { line-height: 24px; padding: 6px 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: hsl(var(--muted-foreground)); cursor: pointer; }
+.row.f { color: hsl(var(--primary)); font-weight: 600; }
+.row mark { background: transparent; color: hsl(var(--primary)); }
+.why { font-size: 12px; color: hsl(var(--muted-foreground)); margin-left: 1.5ch; opacity: 0.7; }
+.sec { font-size: 12px; line-height: 16px; color: hsl(var(--muted-foreground)); opacity: 0.7; padding: 14px 0 4px; letter-spacing: 0; }
+.sec::before { content: "── "; }
+.rail { position: absolute; right: 14px; top: 120px; display: flex; flex-direction: column; align-items: center; font-size: 14px; line-height: 18px; color: hsl(var(--muted-foreground) / 0.7); }
+.rail button { font: inherit; color: inherit; background: none; border: 0; padding: 0 4px; cursor: pointer; }
+.rail button:hover { color: hsl(var(--foreground)); }
+.rail button.on { color: hsl(var(--primary)); }
+.rail .gap { height: 12px; }
+.rail .word { font-size: 12px; }
+.notes { margin-top: 24px; display: grid; gap: 12px; }
+.notes h2 { font-size: 14px; margin: 0 0 4px; }
+.notes ul { margin: 0; padding-left: 18px; color: hsl(var(--muted-foreground)); }
+.notes li b { color: hsl(var(--foreground)); font-weight: 500; }
+.notes .rec { border-left: 2px solid hsl(var(--primary)); padding-left: 12px; }
+@media (max-width: 600px) { .dial { grid-template-columns: 1fr; gap: 4px; } .top { width: 82%; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>The rail while searching</h1>
+  <p class="sub">RM56 · three ways the A–Z rail can follow a ranked search, on the real catalog</p>
+  <div class="dial"><span class="label">rail</span><div class="seg" data-dial="rail">
+    <button data-v="sections">1 · sections, each A to Z</button>
+    <button data-v="typed">2 · the typed letter, then A to Z</button>
+    <button data-v="words">3 · section names</button>
+  </div></div>
+  <div class="dial"><span class="label">labels</span><div class="seg" data-dial="labels">
+    <button data-v="on">section labels in the list</button>
+    <button data-v="off">none</button>
+  </div></div>
+  <div class="tries" id="tries"><span>try</span></div>
+
+  <div class="stage">
+    <div class="top">
+      <div class="line"><input id="q" type="search" autocomplete="off" spellcheck="false" aria-label="search series"></div>
+      <div class="count" id="count"></div>
+    </div>
+    <div class="list" id="list"><div class="col" id="rows"></div></div>
+    <div class="rail" id="rail"></div>
+  </div>
+
+  <div class="notes">
+    <section>
+      <h2>What each option does</h2>
+      <ul>
+        <li><b>1</b> the list comes in sections, each A to Z: titles that start with what you typed, then titles that contain it, then titles found by another name. "A word starts with it" and "anywhere in it" become one section. The rail shows each section's letters, a gap between.</li>
+        <li><b>2</b> the list as it ranks today (four ranks); the rail shows the typed letter on top, a gap, then every letter in the results A to Z. A letter below the gap goes to its first row, in whichever rank it falls.</li>
+        <li><b>3</b> the list as it ranks today; while searching the rail shows the sections' names, each going to its first row; letters come back when the search clears.</li>
+        <li><b>labels</b> a quiet line where each section starts.</li>
+      </ul>
+    </section>
+    <section class="rec">
+      <h2>My recommendation</h2>
+      <ul><li>1 with labels: every part of the list is A to Z, and the rail and the list say the same thing.</li></ul>
+    </section>
+    <section>
+      <h2>What this page is not</h2>
+      <ul>
+        <li>The titles and the hidden names are the catalog's own (341 series, 2026-12-10). "Another name" here is today's hidden names, extra titles and arcs among them (Greed Island finds Hunter x Hunter for "land"); after RM59 it is the native title and the romaji alone.</li>
+        <li>No glide, fade or card: rows, a focus, the rail. Click a row or a rail mark; type to search.</li>
+      </ul>
+    </section>
+  </div>
+</div>
+<script>
+const DATA = /*DATA*/;
+</script>
+<script>
+(function () {
+  'use strict';
+  const S = { rail: 'sections', labels: 'on', q: '', focus: 0 };
+  const $ = (id) => document.getElementById(id);
+  const ARTICLE = /^(a|an|the)\s+/;
+  const EDGE = /[\s\-:;.,!?'"()[\]/☆×]/;
+  const byEn = (a, b) => a.en.localeCompare(b.en, 'en', { numeric: true, sensitivity: 'base' });
+  const SORTED = DATA.slice().sort(byEn);
+  const letterOf = (t) => { const m = t.match(/[a-z0-9]/i); return !m || /[0-9]/.test(m[0]) ? '#' : m[0].toUpperCase(); };
+  const tier = (title, q) => {
+    const t = title.toLowerCase(), at = t.indexOf(q);
+    if (at < 0) return null;
+    if (at === 0 || t.replace(ARTICLE, '').startsWith(q)) return 0;
+    for (let i = at; i >= 0; i = t.indexOf(q, i + 1)) if (EDGE.test(t[i - 1])) return 1;
+    return 2;
+  };
+  // the sections: [name, rows]
+  function sections() {
+    const q = S.q.trim().toLowerCase();
+    if (!q) return [['', SORTED]];
+    const ranks = [[], [], [], []];
+    for (const s of SORTED) {
+      const t = tier(s.en, q);
+      const r = t ?? ((s.native || '').toLowerCase().includes(q) || s.search.includes(q) ? 3 : -1);
+      if (r >= 0) ranks[r].push(s);
+    }
+    const lq = `"${S.q.trim()}"`;
+    if (S.rail === 'sections') return [[`starts with ${lq}`, ranks[0]], [`contains ${lq}`, ranks[1].concat(ranks[2]).sort(byEn)], ['another name', ranks[3]]].filter((x) => x[1].length);
+    return [[`starts with ${lq}`, ranks[0]], [`a word starts with ${lq}`, ranks[1]], [`contains ${lq}`, ranks[2]], ['another name', ranks[3]]].filter((x) => x[1].length);
+  }
+  const esc = (t) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+  const hl = (t) => { const q = S.q.trim().toLowerCase(); const i = q ? t.toLowerCase().indexOf(q) : -1; return i < 0 ? esc(t) : esc(t.slice(0, i)) + '<mark>' + esc(t.slice(i, i + q.length)) + '</mark>' + esc(t.slice(i + q.length)); };
+  let flat = [], secStart = [];
+  function render() {
+    const secs = sections();
+    flat = []; secStart = [];
+    let html = '';
+    secs.forEach(([name, rows]) => {
+      secStart.push([name, flat.length]);
+      if (S.q && S.labels === 'on' && name) html += `<div class="sec">${esc(name)} · ${rows.length}</div>`;
+      rows.forEach((s) => {
+        const i = flat.length; flat.push(s);
+        const why = name === 'another name' ? `<span class="why">${hl((s.native && s.native.toLowerCase().includes(S.q.trim().toLowerCase())) ? s.native : snippet(s.search))}</span>` : '';
+        html += `<div class="row${i === S.focus ? ' f' : ''}" data-i="${i}">${hl(s.en)}${why}</div>`;
+      });
+    });
+    $('rows').innerHTML = html || '<div class="sec">no series match</div>';
+    const q = S.q.trim();
+    $('count').innerHTML = q ? `<b>${flat.length}</b> of ${DATA.length} series` : `<b>${DATA.length}</b> series`;
+    rail(secs);
+    const f = $('rows').querySelector('.row.f');
+    if (f && f.scrollIntoView) f.scrollIntoView({ block: 'nearest' }); // jsdom has none (kit K53)
+  }
+  function snippet(t) { const q = S.q.trim().toLowerCase(); const i = t.indexOf(q); if (i < 0) return ''; return '…' + t.slice(Math.max(0, t.lastIndexOf(' ', Math.max(0, i - 12)) + 1), Math.min(t.length, i + q.length + 14)) + '…'; }
+  function letterFirsts(rows, base) { const m = new Map(); rows.forEach((s, k) => { const L = letterOf(s.en); if (!m.has(L)) m.set(L, base + k); }); return m; }
+  const sortL = (a, b) => (a === '#' ? -1 : b === '#' ? 1 : a.localeCompare(b));
+  function rail(secs) {
+    const el = $('rail'); const cur = flat[S.focus];
+    const focusL = cur ? letterOf(cur.en) : '';
+    const items = []; // [label, index] or 'gap'
+    const q = S.q.trim();
+    if (!q) {
+      const m = letterFirsts(flat, 0); [...m.keys()].sort(sortL).forEach((L) => items.push([L, m.get(L)]));
+    } else if (S.rail === 'sections') {
+      let base = 0;
+      secs.forEach(([, rows], k) => { if (k) items.push('gap'); const m = letterFirsts(rows, base); [...m.keys()].sort(sortL).forEach((L) => items.push([L, m.get(L)])); base += rows.length; });
+    } else if (S.rail === 'typed') {
+      const T = letterOf(q); const m = letterFirsts(flat, 0);
+      if (m.has(T)) { items.push([T, m.get(T)]); items.push('gap'); }
+      [...m.keys()].sort(sortL).filter((L) => L !== T).forEach((L) => items.push([L, m.get(L)]));
+    } else {
+      const short = { 'starts with': 'starts', 'a word starts with': 'word', 'contains': 'contains', 'another name': 'other' };
+      secStart.forEach(([name, i]) => { const key = Object.keys(short).find((k) => name.startsWith(k)); items.push([short[key], i, 'word']); });
+    }
+    // the lit mark: the section or letter the focus is in
+    let litIdx = -1;
+    items.forEach((it, k) => { if (it !== 'gap' && it[1] <= S.focus) litIdx = k; });
+    if (S.rail !== 'words' || !q) { // letters: light the focus's own letter, in the section holding the focus
+      litIdx = -1; items.forEach((it, k) => { if (it !== 'gap' && it[0] === focusL && it[1] <= S.focus) litIdx = k; });
+    }
+    el.innerHTML = items.map((it, k) => it === 'gap' ? '<div class="gap"></div>' : `<button data-i="${it[1]}" class="${k === litIdx ? 'on' : ''} ${it[2] === 'word' ? 'word' : ''}">${it[0]}</button>`).join('');
+  }
+  function setDial(name, v) { S[name] = v; document.querySelectorAll(`[data-dial="${name}"] button`).forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.v === v))); }
+  document.querySelectorAll('[data-dial]').forEach((seg) => {
+    seg.addEventListener('mousedown', (e) => e.preventDefault());
+    seg.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { setDial(seg.dataset.dial, b.dataset.v); S.focus = 0; render(); } });
+  });
+  $('rail').addEventListener('mousedown', (e) => e.preventDefault());
+  $('rail').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { S.focus = +b.dataset.i; render(); } });
+  $('rows').addEventListener('click', (e) => { const r = e.target.closest('.row'); if (r) { S.focus = +r.dataset.i; render(); } });
+  let tmr = 0;
+  $('q').addEventListener('input', () => { clearTimeout(tmr); tmr = setTimeout(() => { S.q = $('q').value; S.focus = 0; render(); }, 120); });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); S.focus = Math.max(0, Math.min(flat.length - 1, S.focus + (e.key === 'ArrowDown' ? 1 : -1))); render(); }
+    else if (e.key === 'Escape') { const id = flat[S.focus] && flat[S.focus].id; $('q').value = ''; S.q = ''; render(); S.focus = Math.max(0, flat.findIndex((s) => s.id === id)); render(); }
+    else if (e.key.length === 1 && !e.metaKey && !e.ctrlKey && document.activeElement !== $('q')) $('q').focus();
+  });
+  ['l', 'land', 'h', 'kai', 'one', 'de', 'の'].forEach((q) => {
+    const b = document.createElement('button'); b.textContent = q;
+    b.addEventListener('mousedown', (e) => e.preventDefault());
+    b.addEventListener('click', () => { $('q').value = q; S.q = q; S.focus = 0; render(); });
+    $('tries').appendChild(b);
+  });
+  const h = new URLSearchParams(location.hash.slice(1));
+  setDial('rail', h.get('rail') || 'sections'); setDial('labels', h.get('labels') || 'on');
+  if (h.get('q')) { $('q').value = h.get('q'); S.q = h.get('q'); }
+  render();
+  window.__rail = { S, render, setDial, flat: () => flat };
+})();
+</script>
+</body>
+</html>
