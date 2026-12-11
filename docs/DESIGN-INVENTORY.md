@@ -50,7 +50,7 @@ date: `python3 -I ~/Projects/claude-kit/tooling/inventory.py --write`.
 | About | page | Collapsible, Header, SiteFooter, TripleArrow | new | src/pages/About.tsx |
 | AnimeDetail | page | Button, Card, CollectionSection, FetchError, Header, icons, MangaMappingDisplay, MappingStrip, ScrollArea, SiteFooter, StatusChip, TypeBadge | new | src/pages/AnimeDetail.tsx |
 | Auth | page | Button, Card, GoogleIcon, Input, Label | new | src/pages/Auth.tsx |
-| Index | page | Header | new | src/pages/Index.tsx |
+| Index | page | FetchError, Header | new | src/pages/Index.tsx |
 | Library | page | Button, Header, LibraryFlatView, LibraryGroupedView, NewReaderForm, NewSeriesForm, SiteFooter | new | src/pages/Library.tsx |
 | NotFound | page | | new | src/pages/NotFound.tsx |
 

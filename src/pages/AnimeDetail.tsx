@@ -149,7 +149,7 @@ const AnimeDetail = () => {
                 <div>
                   <span className="text-syntax-key">title_jp</span>
                   <span className="text-muted-foreground">: </span>
-                  <span className="text-syntax-string">{anime.japaneseTitle}</span>
+                  <span className="text-syntax-string">{anime.nativeTitle ?? '—'}</span>
                 </div>
                 <div>
                   <span className="text-syntax-key">genres</span>

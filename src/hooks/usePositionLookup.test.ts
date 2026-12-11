@@ -18,7 +18,7 @@ const episodes: Episode[] = [1, 2, 3, 4].map((n) => ({
 const anime: AnimeSeries = {
   id: 'test',
   title: 'Test',
-  japaneseTitle: 'テスト',
+  nativeTitle: 'テスト',
   coverImage: '',
   currentEpisode: 4,
   totalEpisodes: 4,

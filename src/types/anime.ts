@@ -101,7 +101,9 @@ export interface TrackingRanking {
 export interface AnimeSeries {
   id: string;
   title: string;
-  japaneseTitle: string;
+  // the anime's title in its own language and script (Japanese, Chinese, Korean: AniList's `native`); null when
+  // the catalog has none (RM56: "native", not Japanese only, my ruling of 2026-12-10)
+  nativeTitle: string | null;
   coverImage: string;
   currentEpisode: number;
   totalEpisodes: number | null;

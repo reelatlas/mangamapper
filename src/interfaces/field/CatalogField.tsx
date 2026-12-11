@@ -4,13 +4,17 @@ import { animate } from 'motion/react';
 import { AnimeSeries } from '@/types/anime';
 import { AnimeCard } from '@/components/AnimeCard';
 import { StatusChip } from '@/components/StatusChip';
-import { matchRange, type CatalogBrowser, type CatalogView } from '@/hooks/useCatalogBrowser';
+import { matchRange, subtextOf, type CatalogBrowser, type CatalogView } from '@/hooks/useCatalogBrowser';
 
 // ─── lab-tuned constants — rulings, not suggestions ─────────────────────────
 // flat_basis_v1 (Rolodex Lab aac0a3db) · takeover_v1 (Expand Lab 1a9ff4ed) ·
 // meta/grep (Row Meta & Grep Lab 9cb009f7). Contract:
 // docs/components/catalog-field.md — a change here means a new lab round.
-const ROW_H = 36;
+// two lines since RM56 (my ruling of 2026-12-10): the title's line, then the subtext's, on the 4 px ladder;
+// was 36 for one line
+const ROW_H = 44;
+const TITLE_LINE = 24;
+const SUB_LINE = 16;
 const TEXT_PX = 18;
 const FADE_PCT = 24;
 // THE FOCUS LOCK (Focus Law Lab c6afc733, locked 2026-08-19): the focus line
@@ -363,9 +367,13 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
     // remap or a reused button keeps a stale highlight (the "G" bug)
     Object.values(railRefs.current).forEach((b) => b?.classList.remove('text-primary'));
     eng.anims.length = 0;
-    sc.scrollTop = 0;
-    eng.smoothTop = 0;
-    eng.lastTop = 0;
+    // where the list starts: a typed filter moves the focus to its first match, by design; a cleared search (Esc,
+    // or the field emptied) keeps the series that was in focus where the focus is (RM56, my rulings of 2026-12-10)
+    const keepIdx = q ? -1 : vis.findIndex((s) => s.id === focusedIdRef.current);
+    const start = keepIdx > 0 ? scrollForRow(keepIdx) : 0;
+    sc.scrollTop = start;
+    eng.smoothTop = start;
+    eng.lastTop = start;
     wake();
 
     let scrollOff = 0;
@@ -547,6 +555,10 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
   // React reconciling child elements it no longer owns crashes with
   // removeChild errors (the search-clear black screen, 2026-08-19).
   const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  const subHTML = (s: AnimeSeries) => {
+    const sub = subtextOf(s);
+    return sub ? highlightHTML(sub) : '';
+  };
   const highlightHTML = (title: string) => {
     const m = matchRange(title, q);
     if (!m) return esc(title);
@@ -603,9 +615,10 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
               }}
               role="button"
               tabIndex={0}
-              className="flex cursor-pointer items-center overflow-hidden whitespace-nowrap"
+              className="grid cursor-pointer grid-cols-[2ch_minmax(0,1fr)_auto] content-center items-center overflow-hidden whitespace-nowrap"
               style={{
                 height: ROW_H,
+                gridTemplateRows: `${TITLE_LINE}px ${SUB_LINE}px`,
                 opacity: OP_MIN,
                 visibility: open && open.idx === i ? 'hidden' : undefined,
               }}
@@ -614,7 +627,10 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
                 openRow(i);
               }}
               onKeyDown={(e) => {
-                if (e.key === 'Enter') openRow(i);
+                if (e.key === 'Enter' || e.key === ' ') {
+                  e.preventDefault(); // Space scrolls the page otherwise
+                  openRow(i);
+                }
               }}
             >
               <span className="w-[2ch] shrink-0 whitespace-pre text-primary opacity-0">
@@ -625,11 +641,18 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
                 dangerouslySetInnerHTML={{ __html: highlightHTML(s.title) }}
               />
               <span
-                className="ml-auto shrink-0 pl-4 tabular-nums text-muted-foreground opacity-0"
+                className="shrink-0 pl-4 tabular-nums text-muted-foreground opacity-0"
                 style={{ fontSize: META_PX }}
               >
                 {statusMeta(s)}
               </span>
+              {/* the subtext (RM56): the native title, smaller and quieter, never the English twice; its own weight,
+                  tracking and color, so the focus's emphasis on the row stays on the title */}
+              <span
+                className="col-start-2 min-w-0 overflow-hidden text-ellipsis font-normal tracking-normal text-muted-foreground"
+                style={{ fontSize: META_PX, lineHeight: `${SUB_LINE}px` }}
+                dangerouslySetInnerHTML={{ __html: subHTML(s) }}
+              />
             </div>
           ))}
           <div ref={padBotRef} aria-hidden />

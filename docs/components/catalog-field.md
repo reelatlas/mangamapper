@@ -23,7 +23,7 @@ No per-row observers, no React state per frame, no scroll-snap.
 
 | constant | value | meaning |
 | --- | --- | --- |
-| ROW_H | 36px | fixed row height (geometry is index math, never measured) |
+| ROW_H | 44px | fixed row height (geometry is index math, never measured); two lines since RM56 (2026-12-10): the title's 24 px line and the subtext's 16 px line (the native title, 12 px, muted), on the 4 px ladder; was 36 for one line |
 | TEXT_PX | 18px | row title size |
 | FADE_PCT | 24% | top/bottom `mask-image` fade — fades the glyphs themselves |
 | FALLOFF | 8 rows | distance at which the ramp reaches minimum |

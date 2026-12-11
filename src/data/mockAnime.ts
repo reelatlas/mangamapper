@@ -4,7 +4,7 @@ export const mockAnimeData: AnimeSeries[] = [
   {
     id: 'one-piece',
     title: 'One Piece',
-    japaneseTitle: 'ワンピース',
+    nativeTitle: 'ワンピース',
     coverImage: 'https://cdn.myanimelist.net/images/anime/1244/138851.jpg',
     currentEpisode: 1122,
     totalEpisodes: null,
@@ -30,7 +30,7 @@ export const mockAnimeData: AnimeSeries[] = [
   {
     id: 'jujutsu-kaisen',
     title: 'Jujutsu Kaisen',
-    japaneseTitle: '呪術廻戦',
+    nativeTitle: '呪術廻戦',
     coverImage: 'https://cdn.myanimelist.net/images/anime/1792/138022.jpg',
     currentEpisode: 47,
     totalEpisodes: null,
@@ -56,7 +56,7 @@ export const mockAnimeData: AnimeSeries[] = [
   {
     id: 'dandadan',
     title: 'DAN DA DAN',
-    japaneseTitle: 'ダンダダン',
+    nativeTitle: 'ダンダダン',
     coverImage: 'https://cdn.myanimelist.net/images/anime/1150/141957.jpg',
     currentEpisode: 11,
     totalEpisodes: 12,
@@ -82,7 +82,7 @@ export const mockAnimeData: AnimeSeries[] = [
   {
     id: 'dragon-ball-daima',
     title: 'Dragon Ball DAIMA',
-    japaneseTitle: 'ドラゴンボールダイマ',
+    nativeTitle: 'ドラゴンボールダイマ',
     coverImage: 'https://cdn.myanimelist.net/images/anime/1075/143876.jpg',
     currentEpisode: 8,
     totalEpisodes: 20,
@@ -108,7 +108,7 @@ export const mockAnimeData: AnimeSeries[] = [
   {
     id: 'blue-lock',
     title: 'Blue Lock',
-    japaneseTitle: 'ブルーロック',
+    nativeTitle: 'ブルーロック',
     coverImage: 'https://cdn.myanimelist.net/images/anime/1258/126929.jpg',
     currentEpisode: 35,
     totalEpisodes: null,
@@ -134,7 +134,7 @@ export const mockAnimeData: AnimeSeries[] = [
   {
     id: 'my-hero-academia',
     title: 'My Hero Academia',
-    japaneseTitle: '僕のヒーローアカデミア',
+    nativeTitle: '僕のヒーローアカデミア',
     coverImage: 'https://cdn.myanimelist.net/images/anime/1908/135431.jpg',
     currentEpisode: 153,
     totalEpisodes: null,
@@ -160,7 +160,7 @@ export const mockAnimeData: AnimeSeries[] = [
   {
     id: 'spy-x-family',
     title: 'SPY×FAMILY',
-    japaneseTitle: 'SPY×FAMILY',
+    nativeTitle: 'SPY×FAMILY',
     coverImage: 'https://cdn.myanimelist.net/images/anime/1441/122795.jpg',
     currentEpisode: 37,
     totalEpisodes: null,
@@ -186,7 +186,7 @@ export const mockAnimeData: AnimeSeries[] = [
   {
     id: 'demon-slayer',
     title: 'Demon Slayer: Kimetsu no Yaiba',
-    japaneseTitle: '鬼滅の刃',
+    nativeTitle: '鬼滅の刃',
     coverImage: 'https://cdn.myanimelist.net/images/anime/1286/99889.jpg',
     currentEpisode: 55,
     totalEpisodes: null,
@@ -212,7 +212,7 @@ export const mockAnimeData: AnimeSeries[] = [
   {
     id: 'bleach-tybw',
     title: 'Bleach: Thousand-Year Blood War',
-    japaneseTitle: 'BLEACH 千年血戦篇',
+    nativeTitle: 'BLEACH 千年血戦篇',
     coverImage: 'https://cdn.myanimelist.net/images/anime/1908/135431.jpg',
     currentEpisode: 39,
     totalEpisodes: null,
@@ -238,7 +238,7 @@ export const mockAnimeData: AnimeSeries[] = [
   {
     id: 're-zero',
     title: 'Re:ZERO -Starting Life in Another World-',
-    japaneseTitle: 'Re:ゼロから始める異世界生活',
+    nativeTitle: 'Re:ゼロから始める異世界生活',
     coverImage: 'https://cdn.myanimelist.net/images/anime/1286/117120.jpg',
     currentEpisode: 50,
     totalEpisodes: null,
@@ -265,7 +265,7 @@ export const mockAnimeData: AnimeSeries[] = [
   {
     id: 'black-clover',
     title: 'Black Clover',
-    japaneseTitle: 'ブラッククローバー',
+    nativeTitle: 'ブラッククローバー',
     coverImage: 'https://cdn.myanimelist.net/images/anime/2/88336.jpg',
     currentEpisode: 170,
     totalEpisodes: 170,
@@ -291,7 +291,7 @@ export const mockAnimeData: AnimeSeries[] = [
   {
     id: 'chainsaw-man',
     title: 'Chainsaw Man',
-    japaneseTitle: 'チェンソーマン',
+    nativeTitle: 'チェンソーマン',
     coverImage: 'https://cdn.myanimelist.net/images/anime/1806/126216.jpg',
     currentEpisode: 12,
     totalEpisodes: 12,
@@ -317,7 +317,7 @@ export const mockAnimeData: AnimeSeries[] = [
   {
     id: 'naruto',
     title: 'Naruto',
-    japaneseTitle: 'ナルト',
+    nativeTitle: 'ナルト',
     coverImage: 'https://cdn.myanimelist.net/images/anime/1141/142503.jpg',
     currentEpisode: 220,
     totalEpisodes: 220,
@@ -343,7 +343,7 @@ export const mockAnimeData: AnimeSeries[] = [
   {
     id: 'solo-leveling',
     title: 'Solo Leveling',
-    japaneseTitle: '俺だけレベルアップな件',
+    nativeTitle: '俺だけレベルアップな件',
     coverImage: 'https://cdn.myanimelist.net/images/anime/1301/142478.jpg',
     currentEpisode: 12,
     totalEpisodes: 12,
@@ -369,7 +369,7 @@ export const mockAnimeData: AnimeSeries[] = [
   {
     id: 'frieren',
     title: "Frieren: Beyond Journey's End",
-    japaneseTitle: '葬送のフリーレン',
+    nativeTitle: '葬送のフリーレン',
     coverImage: 'https://cdn.myanimelist.net/images/anime/1015/138006.jpg',
     currentEpisode: 28,
     totalEpisodes: 28,

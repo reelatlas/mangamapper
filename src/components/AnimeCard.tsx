@@ -10,6 +10,7 @@ import { InlinePositionRow } from './InlinePositionRow';
 import { EpisodeList } from './EpisodeList';
 import { TypeBadge, type TypeBadgeKind } from './TypeBadge';
 import { StatusChip } from './StatusChip';
+import { subtextOf } from '@/hooks/useCatalogBrowser';
 import { MinimapToggle, useMinimapPref } from './MinimapToggle';
 
 interface AnimeCardProps {
@@ -169,8 +170,8 @@ export const AnimeCard = ({ anime: listItem, onClose }: AnimeCardProps) => {
                       {anime.title}
                     </div>
                     <div className="text-xs text-muted-foreground mt-0.5 wrap-break-word">
-                      {anime.japaneseTitle}
-                      {years && <span className="whitespace-nowrap"> · {years}</span>}
+                      {subtextOf(anime)}
+                      {years && <span className="whitespace-nowrap">{subtextOf(anime) ? ' · ' : ''}{years}</span>}
                     </div>
                   </div>
                 </div>

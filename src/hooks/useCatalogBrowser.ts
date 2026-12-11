@@ -37,12 +37,55 @@ export const byTitle = (a: AnimeSeries, b: AnimeSeries) =>
 /** The query as the filter reads it: trimmed, lower case. */
 export const normalizeQuery = (query: string) => query.trim().toLowerCase();
 
+/** A name as two names are compared: lower case, letters and digits of any script only. */
+const nameKey = (name: string) => name.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+
 /**
- * The series a query keeps: a substring of the display title or of any other name the series answers to
- * (`searchText`: romaji, English, native), so "higurashi", "when they cry" and "ひぐらしのなく頃に" all land.
+ * Two names are the same name when only capitals, spaces and punctuation differ ("One Punch Man" and "One-Punch
+ * Man", "BLEACH" and "Bleach"), so the row never shows one name twice (RM56, my ruling of 2026-12-10).
  */
-export const filterCatalog = (series: AnimeSeries[], q: string) =>
-  q ? series.filter((s) => s.title.toLowerCase().includes(q) || s.searchText?.includes(q)) : series;
+export const sameName = (a: string, b: string) => nameKey(a) === nameKey(b);
+
+/**
+ * The row's second line (RM56): the anime's native title in its own script, left out when it is the English title
+ * again. The romaji joins it after ` · ` once the catalog stores it (RM59).
+ */
+export const subtextOf = (s: Pick<AnimeSeries, 'title' | 'nativeTitle'>) =>
+  s.nativeTitle && !sameName(s.nativeTitle, s.title) ? s.nativeTitle : null;
+
+const ARTICLE = /^(a|an|the)\s+/;
+const WORD_START = /[\s\-:;.,!?'"()[\]/☆×]/;
+
+/**
+ * How well a query matches the display title (RM56, my ruling of 2026-12-10): 0 the title starts with it (a leading
+ * "A", "An" or "The" skipped), 1 a word of it starts with it, 2 it stands anywhere in it; null when it is not there.
+ */
+export const titleTier = (title: string, q: string): 0 | 1 | 2 | null => {
+  const t = title.toLowerCase();
+  const at = t.indexOf(q);
+  if (at < 0) return null;
+  if (at === 0 || t.replace(ARTICLE, '').startsWith(q)) return 0;
+  for (let i = at; i >= 0; i = t.indexOf(q, i + 1)) if (WORD_START.test(t[i - 1])) return 1;
+  return 2;
+};
+
+/**
+ * The series a query keeps, best match first (RM56): the title starting with the query, then a word of it, then
+ * anywhere in it, then a match in another name the series answers to (its native title, then `searchText`: romaji,
+ * English and native names), so "higurashi", "when they cry" and "ひぐらしのなく頃に" all land. Within a rank the
+ * order given is kept (A to Z by default), so ranking never reorders equals.
+ */
+export const filterCatalog = (series: AnimeSeries[], q: string) => {
+  if (!q) return series;
+  const ranked: { s: AnimeSeries; rank: number }[] = [];
+  for (const s of series) {
+    const tier = titleTier(s.title, q);
+    const rank =
+      tier ?? (s.nativeTitle?.toLowerCase().includes(q) ? 3 : s.searchText?.includes(q) ? 4 : -1);
+    if (rank >= 0) ranked.push({ s, rank });
+  }
+  return ranked.sort((a, b) => a.rank - b.rank).map((r) => r.s); // Array.prototype.sort is stable
+};
 
 /** Where the query falls in the display title, [start, end), or null; only the title's own match is marked. */
 export const matchRange = (title: string, q: string): [number, number] | null => {
@@ -101,8 +144,8 @@ export function useCatalogBrowser({ series = NO_SERIES, view, sort = byTitle }: 
     else e.currentTarget.blur();
   };
 
-  // The keymap (§4), one listener: ⌘K / ctrl K; Esc's window rungs; ←/→ recall the search caret; Enter opens the
-  // focused series; ↑/↓ walk the list with the app's hold pacing (one acceleration vocabulary, imported, never
+  // The keymap (§4), one listener: ⌘K / ctrl K; Esc's window rungs; ←/→ recall the search caret; Enter and Space open
+  // the focused series; a character typed anywhere opens the search with it (RM56); ↑/↓ walk the list with the app's hold pacing (one acceleration vocabulary, imported, never
   // forked; e.repeat ignored, so a held key and a held pointer feel the same). The search field is the page's one
   // editable and ↑/↓ have no vertical meaning in it, so walking works while typing; other editables win.
   useEffect(() => {
@@ -157,6 +200,21 @@ export function useCatalogBrowser({ series = NO_SERIES, view, sort = byTitle }: 
         if (view.current?.openFocused()) e.preventDefault();
         return;
       }
+      if (e.key === ' ') {
+        // Space opens the focused series as Enter does while the search is not active, and types a space inside it
+        // (RM56, my ruling of 2026-12-10); rows and buttons own their native Space
+        if (t === search || t?.closest('button, a, [role="button"], input')) return;
+        if (view.current?.openFocused()) e.preventDefault();
+        return;
+      }
+      if (e.key.length === 1 && search && t !== search && !t?.closest('input')) {
+        // typing anywhere opens the search with that character (RM56): no modifier (above), no other field in
+        // focus, Space excepted (above); an IME's first key arrives as "Process", so composing starts in the field
+        e.preventDefault();
+        search.focus();
+        setInput((v) => v + e.key);
+        return;
+      }
       if (e.key !== 'ArrowUp' && e.key !== 'ArrowDown') return;
       e.preventDefault();
       if (e.repeat) return;
@@ -184,7 +242,7 @@ export function useCatalogBrowser({ series = NO_SERIES, view, sort = byTitle }: 
       window.removeEventListener('keyup', onUp);
       window.removeEventListener('blur', end);
     };
-  }, [view, clearSearch]);
+  }, [view, clearSearch]); // setInput is React's own setter, stable
 
   return {
     /** What the search field holds, as typed. */

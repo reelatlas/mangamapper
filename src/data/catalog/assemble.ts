@@ -191,7 +191,7 @@ export const toAnimeSeries = (
   })),
   id: row.id,
   title: row.title,
-  japaneseTitle: row.title_native ?? row.title,
+  nativeTitle: row.title_native,
   coverImage: row.cover_url ?? '',
   currentEpisode: row.aired_episodes,
   totalEpisodes: row.total_episodes,

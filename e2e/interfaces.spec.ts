@@ -11,9 +11,26 @@ import { INTERFACES, INTERFACE_IDS, INTERFACE_STORAGE_KEY } from '../src/interfa
 const PUBLIC = SERIES.filter((s) => s.visibility === 'public');
 const TITLES = PUBLIC.map((s) => String(s.title)).sort((a, b) => a.localeCompare(b, 'en', { numeric: true }));
 const idOf = (title: string) => String(PUBLIC.find((s) => s.title === title)!.id);
-/** The series a query keeps, as the catalog browser's filter reads it (src/hooks/useCatalogBrowser.ts). */
-const kept = (q: string) =>
-  TITLES.filter((t) => t.toLowerCase().includes(q) || String(PUBLIC.find((s) => s.title === t)!.search_text).includes(q));
+/**
+ * The series a query keeps, in the order the catalog browser ranks them (src/hooks/useCatalogBrowser.ts, RM56): the
+ * title starting with the query (an article skipped), then a word of it, then anywhere in it, then another name;
+ * written again here, so the suite checks the browser's order and does not borrow it.
+ */
+const kept = (q: string) => {
+  const rank = (title: string) => {
+    const t = title.toLowerCase();
+    if (t.startsWith(q) || t.replace(/^(a|an|the)\s+/, '').startsWith(q)) return 0;
+    if (t.split(/[\s\-:;.,!?'"()[\]/☆×]/).some((w) => w.startsWith(q) && w)) return 1;
+    if (t.includes(q)) return 2;
+    const row = PUBLIC.find((s) => s.title === title)!;
+    if (String(row.title_native ?? '').toLowerCase().includes(q)) return 3;
+    return String(row.search_text).includes(q) ? 4 : -1;
+  };
+  return TITLES.map((t) => ({ t, r: rank(t) }))
+    .filter((x) => x.r >= 0)
+    .sort((a, b) => a.r - b.r)
+    .map((x) => x.t);
+};
 
 const TESTED = INTERFACE_IDS.filter((id) => ['built', 'shipped'].includes(INTERFACES[id].status));
 
@@ -200,22 +217,32 @@ for (const id of TESTED) {
         expect(kept('i')).toContain(TITLES[2]);
       });
 
-      test('a filter keeps the focused series within a pixel of its place', async ({ page }) => {
-        // Held as a known failure, never as a pass, and only for this check (the steps before it are the case above):
-        // the field today starts a filtered list from its first series (CatalogField sets the scroll to 0 when the
-        // list changes), so the focus leaves the series it was on. Focusing a series by id comes with the first
-        // interface that needs it (§3, RM49); when the field keeps its place this case passes, Playwright reports the
-        // expected failure as unexpected, and the mark is removed.
-        test.fail(id === 'field', 'the field restarts a filtered list from its first series (§3, RM49)');
+      test('a typed filter moves the focus to its first match, by design (RM56; kit F79)', async ({ page }) => {
+        // was this suite's one known failure, "a filter keeps the focused series within a pixel of its place": my
+        // ruling of 2026-12-10 made a typed filter move me ("as you type, it should match you to what you're typing")
         await focusAt(page, 2);
-        await settled(page);
-        const { title, top } = await focused(page);
         await search(page).fill('i');
         await expect.poll(() => titles(page)).toEqual(kept('i'));
         await settled(page);
-        const after = await focused(page); // read once, no poll: the list has settled
-        expect(after.title).toBe(title);
-        expect(Math.abs(after.top - top)).toBeLessThanOrEqual(1);
+        await expect.poll(async () => (await focused(page)).title).toBe(kept('i')[0]);
+      });
+
+      test('Esc after a filter keeps the series found in focus, the whole list back around it (RM56)', async ({ page }) => {
+        await search(page).fill('fox');
+        await expect.poll(() => titles(page)).toEqual(['Foxtrot Rising']);
+        await page.keyboard.press('Escape');
+        await expect(search(page)).toHaveValue('');
+        await expect(rows(page)).toHaveCount(PUBLIC.length);
+        await settled(page);
+        await expect.poll(async () => (await focused(page)).title).toBe('Foxtrot Rising');
+      });
+
+      test('a character typed anywhere opens the search with it (RM56)', async ({ page }) => {
+        await settled(page);
+        await page.keyboard.press('b');
+        await expect(search(page)).toBeFocused();
+        await expect(search(page)).toHaveValue('b');
+        await expect.poll(() => titles(page)).toEqual(kept('b'));
       });
 
       test('a sort keeps the focused series within a pixel, and moves no column', () => {

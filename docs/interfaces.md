@@ -57,7 +57,8 @@ What a person picks as a "theme" is one entry of the registry: an interface and 
 - **The catalog browser**, one hook (`useCatalogBrowser`, `src/hooks/useCatalogBrowser.ts`; built at RM47, 2026-12-10), lifted out of `Index.tsx` and `CatalogField.tsx`.
   Its state: the query, whether search is active, the focused series and the open series, each **by series id,
   never by index**, so a switch of interface keeps your place. Its derived list: the catalog filtered by the query
-  (substring on every name the series answers to), each title's matched ranges, the sort the interface asks for.
+  (every name the series answers to, ranked: the title starting with the query, an article skipped, then a word of it,
+  then anywhere in it, then another name; RM56), each title's matched ranges, the sort the interface asks for.
   Its commands: set the query, activate and leave search, move the focus by n, focus a series, open, close, and
   the Esc ladder (below). An interface hands the browser its moves (`CatalogView`: move the focus one series, open
   the focused one, close) and the browser runs the keys; built at RM47, all but focusing a series by id, which
@@ -78,7 +79,9 @@ What a person picks as a "theme" is one entry of the registry: an interface and 
   are mine to settle. My notes of 2026-12-10: the field's search "closer to" the live one; "the way you designed it
   could be really cool for like terminal"; "in terms of like, the logic and interaction, it should be the same".
 - **Your place is kept.** An open, a fold, a sort, a filter or a switch of interface never moves what the person is
-  looking at, unless moving them is the point: the hook keeps the focused series' distance from the top of its
+  looking at, unless moving them is the point: a typed search is (it moves the focus to its first match), and a
+  cleared search keeps the series that was found in focus, the whole list back around it (RM56, my rulings of
+  2026-12-10); the hook keeps the focused series' distance from the top of its
   scroller across every change, and each interface restores it after it draws. A row that opens or folds is
   changed in place, never by redrawing the list (kit F79); focus moves with `preventScroll` (F89); a fold's
   target place is worked out before it shuts (K14); a table's columns are as wide as their kind, so a sort or a
@@ -96,6 +99,8 @@ The field's suite (`docs/components/catalog-field.md` §7) becomes the default k
 | ⌘K / ctrl K | activate search, from anywhere | never |
 | Esc | one rung of the ladder: an open series closes; search with text clears and stays; empty search blurs; a query held while search is not active is cleared and search activated | never |
 | Enter | open the focused series | never |
+| Space | open the focused series while search is not active; inside search, a space | never |
+| a character | typed with no modifier and no other field in focus: opens search with it (RM56) | never |
 | ↑ / ↓ | move the focus one series, with the app's hold pacing (`src/lib/hold.ts`) | may add a meaning (a grid moves by a row) |
 | ← / → | with a query and focus elsewhere: recall the search caret and step it | may claim them (tankōbon turns a page) |
 | others | none by default | may add (plain sorts a column) |
@@ -151,15 +156,15 @@ stands today, for the field:
 - each series shows one of the three honest answer states (held on the open card: a chapter field under its total,
   a chapter field at its total for fully adapted, the dash and no field for no manga source; never NaN)
 - every strip segment states its type and zone (not yet: the strip states neither, RM50)
-- the keymap: ⌘K, Esc's ladder, Enter, ↑ and ↓ do what §4 says (held, each rung of the ladder)
+- the keymap: ⌘K, Esc's ladder, Enter, Space, a character typed anywhere, ↑ and ↓ do what §4 says (held, each rung
+  of the ladder; Space in the unit cases)
 - a switch of interface keeps the query, the focused series and the open series (skipped with its reason: one
   interface; RM49)
 - an open, a fold, a sort and a filter keep the focused series within a pixel of where it was on screen, and a
   sort or a filter moves no column; measured in a browser, not reasoned (F79, F118) (the open held, by
-  `getBoundingClientRect`; the field has no fold; the sort skipped, no interface sorts yet; the filter's steps pass
-  as a case of their own, and its place check alone is held as a known failure: the field restarts a filtered list
-  from its first series, so the focus leaves the series it was on, until focusing a series by id lands in RM49,
-  when the mark comes off)
+  `getBoundingClientRect`; the field has no fold; the sort skipped, no interface sorts yet; a typed filter moves the
+  focus to its first match, by design, and Esc after a filter keeps the series found in focus: both held, RM56;
+  the known failure they replace is gone)
 - a digit typed in the search field reaches the field, whatever keys the interface adds (held)
 - each palette it allows fills every color role, declares its registry's color scheme, and passes its contrast
   pairs and the episode types' color-vision check (F23, F26; `palettes.test.ts` and `npm run palette:check`)

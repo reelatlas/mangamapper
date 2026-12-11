@@ -28,7 +28,7 @@ const episode = (
 const series = (episodes: Episode[], over: Partial<AnimeSeries> = {}): AnimeSeries => ({
   id: "test",
   title: "Test",
-  japaneseTitle: "Test",
+  nativeTitle: "Test",
   coverImage: "",
   currentEpisode: episodes.length,
   totalEpisodes: episodes.length,
