@@ -205,3 +205,13 @@ Tidied: 2026-12-10 at 944184bb, since the last (fixed 4, for Sean 2, logged 1)
 
 Audited: 2026-12-10 at 130793dc, through "2026-12-10: A list keeps your place through a sort too, and one open row at a time cannot" (six entries, read by a blind checker against every home their Promoted lines name: 17 held, 2 in part and 1 with no repo home, all three filled in the commit before this one; kit F79 holds it only once my call on its added words is made)
 Tidied: 2026-12-10 at b76fa997, since the last (fixed 3, for Sean 2, logged 1)
+
+### 2026-12-10: An interface loaded only when picked is loaded before the first render
+
+- `vite.config.ts` reads the registry to make the pre-paint script, and the config is bundled, never transformed by Vite: an `import.meta.glob` at the registry's top level stopped the build (`(intermediate value).glob is not a function`). Written inside the function that loads an interface, the config never calls it and the app's build still sees it.
+- The kit's proof read the after side of RM48 with the header only (59 elements against 111) in its 390 px reading (an iframe) and in its forced-states tab, while its 1280 px reading and a Playwright run drew the field whole: the field behind `React.lazy` and `Suspense` was never revealed there. The cause is likely a reveal that waits on a frame a hidden frame never gets; not proven, an open row.
+- Loading the picked interface's chunk before the first render (`loadInterface` in `src/main.tsx`) made both sides read alike, and it is what the homepage did before: the field was in the main bundle, so nothing waits that did not wait then, and no fallback ever shows.
+- The proof of a built page fed from Supabase took a fixture server: both builds made with `VITE_SUPABASE_URL` at a local server answering from `e2e/fixtures/`, so both read the same data, as the browser suite does through `page.route`.
+- What I do now: an interface's chunk is loaded before the app renders; a lazily drawn part is proven in a foreground reading before its narrower readings are trusted.
+
+**Promoted:** `docs/interfaces.md` §1 (the component loaded before the first render) and the comments in `src/interfaces/registry.ts`; the fixture in `e2e/fixtures/postgrest.ts`. kit: pending (whether `tooling/proof.mjs` should say that it cannot read a part revealed by a frame in its iframe and states readings, a question for the kit's session)
