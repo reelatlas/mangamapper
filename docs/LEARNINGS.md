@@ -204,3 +204,4 @@ Tidied: 2026-12-08 at 5aab47d8, full (fixed 52, for Sean 10, logged 3)
 Tidied: 2026-12-10 at 944184bb, since the last (fixed 4, for Sean 2, logged 1)
 
 Audited: 2026-12-10 at 130793dc, through "2026-12-10: A list keeps your place through a sort too, and one open row at a time cannot" (six entries, read by a blind checker against every home their Promoted lines name: 17 held, 2 in part and 1 with no repo home, all three filled in the commit before this one; kit F79 holds it only once my call on its added words is made)
+Tidied: 2026-12-10 at b76fa997, since the last (fixed 3, for Sean 2, logged 1)
