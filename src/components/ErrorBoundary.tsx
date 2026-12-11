@@ -43,7 +43,7 @@ export class ErrorBoundary extends Component<Props, State> {
         <main className="container py-16 text-center">
           <div className="border border-dashed p-8 max-w-md mx-auto">
             <p className="text-destructive text-sm mb-4">
-              <span className="text-syntax-key">error</span>
+              <span className="text-primary">error</span>
               <span className="text-muted-foreground">: </span>
               <span className="text-syntax-string">render_failed</span>
             </p>
