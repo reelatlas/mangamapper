@@ -3,7 +3,7 @@ import { Search } from 'lucide-react';
 import { Kbd } from '@/components/Kbd';
 import { FetchError } from '@/components/FetchError';
 import type { InterfaceProps } from '../registry';
-import { CatalogField, META_RESERVE } from './CatalogField';
+import { CatalogField } from './CatalogField';
 
 // ⌘K on mac, ctrl K elsewhere — display only; the handler accepts both
 const IS_MAC = /mac/i.test(navigator.platform || navigator.userAgent);
@@ -18,7 +18,7 @@ const LINE_FRACTION = 0.5;
 // browser's (docs/interfaces.md §3 and §4); the field draws its search line
 // and hands the browser its moves through `view`.
 const Field = ({ browser, view, loading, failed, retry }: InterfaceProps) => {
-  const { input, setInput, searchRef, activateSearch, clearSearch, onSearchKeyDown } = browser;
+  const { input, setInput, searchRef, activateSearch, clearSearch, onSearchKeyDown, names, setNames } = browser;
 
   return (
     <>
@@ -32,9 +32,8 @@ const Field = ({ browser, view, loading, failed, retry }: InterfaceProps) => {
         <div className="mx-auto w-[min(52ch,82%)] pl-[2ch]" style={{ fontSize: 18 }}>
           {/* THE UNDERLINE: one fixed dashed rule from the title-glyph
               start (the 2ch gutter, via the wrapper's padding), width =
-              (title area) × LINE_FRACTION. Title area = column minus
-              META_RESERVE — the rows' status zone, imported from
-              CatalogField so line and rows share ONE derivation. The
+              (title area) × LINE_FRACTION. Title area = the whole
+              column since RM56 hung the status left of it. The
               width is a formula, so the line's geometry is
               state-invariant by construction; the keycap hint hangs right
               of the line's end (empty+inactive only), and the input
@@ -49,7 +48,7 @@ const Field = ({ browser, view, loading, failed, retry }: InterfaceProps) => {
           <div className="group/search flex items-center">
             <span
               className="relative flex items-center border-b border-dashed border-border pb-1"
-              style={{ width: `calc((100% - ${META_RESERVE}px) * ${LINE_FRACTION})` }}
+              style={{ width: `calc(100% * ${LINE_FRACTION})` }}
             >
               {/* the magnifier is a real control (2026-08-21): click =
                   activate search, same target as ⌘K. Hover steps muted →
@@ -103,6 +102,22 @@ const Field = ({ browser, view, loading, failed, retry }: InterfaceProps) => {
                 )}
               </span>
             </span>
+            {/* the names switch (RM56, my ruling of 2026-12-10): English alone, or every name (the native title and
+                the romaji as subtext, every name searched); kept in the browser; the browser owns it, the field
+                draws it at the column's right end, the rows' own size and quiet */}
+            <div role="group" aria-label="names" className="ml-auto flex shrink-0 items-baseline gap-3 pl-4 text-label">
+              {(['english', 'all'] as const).map((v) => (
+                <button
+                  key={v}
+                  type="button"
+                  aria-pressed={names === v}
+                  onClick={() => setNames(v)}
+                  className="-my-3 cursor-pointer py-3 text-muted-foreground hover:text-foreground aria-pressed:text-primary"
+                >
+                  {v === 'english' ? 'english' : 'all names'}
+                </button>
+              ))}
+            </div>
           </div>
         </div>
       </div>
@@ -120,7 +135,9 @@ const Field = ({ browser, view, loading, failed, retry }: InterfaceProps) => {
             // empty catalog that reads as "no series".
             <FetchError code="catalog_unavailable" onRetry={retry} />
           ) : (
-            <CatalogField ref={view} browser={browser} loading={loading} />
+            // remounted when the names setting changes: one row height for the life of a mount; the place is kept
+            // by the browser's focused id
+            <CatalogField key={names} ref={view} browser={browser} loading={loading} />
           )}
         </div>
       </main>

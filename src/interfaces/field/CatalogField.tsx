@@ -10,12 +10,14 @@ import { matchRange, subtextOf, type CatalogBrowser, type CatalogView } from '@/
 // flat_basis_v1 (Rolodex Lab aac0a3db) · takeover_v1 (Expand Lab 1a9ff4ed) ·
 // meta/grep (Row Meta & Grep Lab 9cb009f7). Contract:
 // docs/components/catalog-field.md — a change here means a new lab round.
-// two lines since RM56 (my ruling of 2026-12-10): the title's line, then the subtext's, on the 4 px ladder;
-// was 36 for one line
-const ROW_H = 44;
+// The row's lines (RM56, my rulings of 2026-12-10), each a size of the system's, on the 4 px ladder: the title's
+// line (its text `--text-heading-3`, 18 px), the subtext's (`--text-label`, 12 on 16) and the gap between rows. Every
+// name: two lines; English only: one line, the row as ruled 2026-08-19.
 const TITLE_LINE = 24;
-const SUB_LINE = 16;
-const TEXT_PX = 18;
+const LABEL_LINE = 16; // --text-label's line height (text-xs)
+const ROW_GAP = 4;
+const ROW_H_ALL = TITLE_LINE + LABEL_LINE + ROW_GAP; // 44
+const ROW_H_ENGLISH = 36;
 const FADE_PCT = 24;
 // THE FOCUS LOCK (Focus Law Lab c6afc733, locked 2026-08-19): the focus line
 // starts AT the first row, migrates down 1:1 as rows accumulate above, and
@@ -29,12 +31,11 @@ const OP_MIN = 0.08;
 const OP_EXP = 1.5;
 const TRACK_MAX = 2;
 const LAG = 0.4;
-const META_PX = 12;
-// the rows' status zone: widest status word ("finished"/"upcoming" = 8ch)
-// at META_PX × Plex Mono's 0.6em advance, + the rows' pl-4 gap (16px).
-// EXPORTED: the search line's underline formula subtracts it (Index.tsx),
-// so the line and the rows stay coupled through this ONE derivation.
-export const META_RESERVE = 8 * META_PX * 0.6 + 16; // 73.6px
+const LABEL_PX = 12; // --text-label's size (text-xs): the status and the subtext
+// the status column (RM56: hung left of the titles on a wide screen): the widest status word ("finished",
+// "upcoming" = 8ch) at LABEL_PX × Plex Mono's 0.6em advance, + the 16 px gap to the `>` (pr-4). The search line
+// no longer subtracts it: the titles have the whole column.
+const META_RESERVE = 8 * LABEL_PX * 0.6 + 16; // 73.6px
 const GLIDE_MAX = 600;
 const SETTLE_MS = 320;
 const OPEN_MS = 360;
@@ -67,7 +68,9 @@ interface CatalogFieldProps {
 }
 
 export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
-  const { q, list: vis, openId, setOpenId, focusedIdRef } = browser;
+  const { q, list: vis, openId, setOpenId, focusedIdRef, names } = browser;
+  // one row height for the life of a mount: the view remounts when the names setting changes (field/index.tsx)
+  const ROW_H = names === 'english' ? ROW_H_ENGLISH : ROW_H_ALL;
   const reducedMotion = useMemo(
     () => window.matchMedia('(prefers-reduced-motion: reduce)').matches,
     [],
@@ -556,7 +559,7 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
   // removeChild errors (the search-clear black screen, 2026-08-19).
   const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
   const subHTML = (s: AnimeSeries) => {
-    const sub = subtextOf(s);
+    const sub = names === 'english' ? null : subtextOf(s);
     return sub ? highlightHTML(sub) : '';
   };
   const highlightHTML = (title: string) => {
@@ -567,7 +570,7 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
   };
   // status renders through StatusChip, unstyled (one-register ruling
   // 2026-08-21: 12px untracked everywhere — this row meta IS the reference;
-  // META_PX = text-xs by definition, so wrapper and chip agree)
+  // the wrapper's text-label = text-xs, so wrapper and chip agree)
   const statusMeta = (s: AnimeSeries) => <StatusChip status={s.status} />;
 
   // MODAL BACKGROUND (2026-08-21): while the takeover is open, the field
@@ -601,7 +604,7 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
         <div
           className="mx-auto w-[min(52ch,82%)] transition-opacity duration-200"
           style={{
-            fontSize: TEXT_PX,
+            fontSize: 'var(--text-heading-3)',
             opacity: open ? DIM : undefined,
             pointerEvents: open ? 'none' : undefined,
           }}
@@ -615,10 +618,14 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
               }}
               role="button"
               tabIndex={0}
-              className="grid cursor-pointer grid-cols-[2ch_minmax(0,1fr)_auto] content-center items-center overflow-hidden whitespace-nowrap"
+              // the status hangs left of the title column on a wide screen, right-aligned against the `>` (RM56):
+              // the row reaches left by the status's width, so the titles keep the whole column; the title, the
+              // `>` and the status share one baseline (they sat 2.5 px apart, centered, measured 2026-12-10)
+              className="grid cursor-pointer grid-cols-[2ch_minmax(0,1fr)] content-center items-baseline whitespace-nowrap lg:-ml-(--status-w) lg:grid-cols-[var(--status-w)_2ch_minmax(0,1fr)]"
               style={{
                 height: ROW_H,
-                gridTemplateRows: `${TITLE_LINE}px ${SUB_LINE}px`,
+                gridTemplateRows: names === 'english' ? `${TITLE_LINE}px` : `${TITLE_LINE}px ${LABEL_LINE}px`,
+                ['--status-w' as string]: `${META_RESERVE}px`,
                 opacity: OP_MIN,
                 visibility: open && open.idx === i ? 'hidden' : undefined,
               }}
@@ -633,24 +640,21 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
                 }
               }}
             >
-              <span className="w-[2ch] shrink-0 whitespace-pre text-primary opacity-0">
+              <span className="col-start-1 row-start-1 w-[2ch] shrink-0 whitespace-pre text-primary opacity-0 lg:col-start-2">
                 {'> '}
               </span>
               <span
-                className="min-w-0 shrink overflow-hidden text-ellipsis"
+                className="col-start-2 row-start-1 min-w-0 shrink overflow-hidden text-ellipsis lg:col-start-3"
                 dangerouslySetInnerHTML={{ __html: highlightHTML(s.title) }}
               />
-              <span
-                className="shrink-0 pl-4 tabular-nums text-muted-foreground opacity-0"
-                style={{ fontSize: META_PX }}
-              >
+              {/* the status: on a phone or a narrow window, none for now (RM56; a phone's treatment is RM61) */}
+              <span className="hidden text-right tabular-nums text-label tracking-normal text-muted-foreground opacity-0 lg:col-start-1 lg:row-start-1 lg:block lg:pr-4">
                 {statusMeta(s)}
               </span>
               {/* the subtext (RM56): the native title, smaller and quieter, never the English twice; its own weight,
                   tracking and color, so the focus's emphasis on the row stays on the title */}
               <span
-                className="col-start-2 min-w-0 overflow-hidden text-ellipsis font-normal tracking-normal text-muted-foreground"
-                style={{ fontSize: META_PX, lineHeight: `${SUB_LINE}px` }}
+                className="col-start-2 row-start-2 min-w-0 overflow-hidden text-ellipsis text-label font-normal tracking-normal text-muted-foreground lg:col-start-3"
                 dangerouslySetInnerHTML={{ __html: subHTML(s) }}
               />
             </div>
@@ -708,6 +712,7 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
           key={vis[open.idx].id}
           anime={vis[open.idx]}
           anchorY={open.y}
+          rowH={ROW_H}
           stageRef={stageRef}
           closing={closing}
           reducedMotion={reducedMotion}
@@ -726,6 +731,8 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
 interface TakeoverOverlayProps {
   anime: AnimeSeries;
   anchorY: number;
+  /** the row's height the overlay grows from and shrinks back to */
+  rowH: number;
   stageRef: React.RefObject<HTMLDivElement | null>;
   closing: boolean;
   reducedMotion: boolean;
@@ -737,6 +744,7 @@ interface TakeoverOverlayProps {
 const TakeoverOverlay = ({
   anime,
   anchorY,
+  rowH: ROW_H,
   stageRef,
   closing,
   reducedMotion,

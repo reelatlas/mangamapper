@@ -37,6 +37,20 @@ export const byTitle = (a: AnimeSeries, b: AnimeSeries) =>
 /** The query as the filter reads it: trimmed, lower case. */
 export const normalizeQuery = (query: string) => query.trim().toLowerCase();
 
+/**
+ * Which names a row shows and the search reads (RM56, my ruling of 2026-12-10): `english`, the English title alone;
+ * `all`, the native title and the romaji too. Kept in the browser between visits; signing in may carry it later.
+ */
+export type Names = 'english' | 'all';
+export const NAMES_STORAGE_KEY = 'mangamapper:names';
+const readNames = (): Names => {
+  try {
+    return localStorage.getItem(NAMES_STORAGE_KEY) === 'english' ? 'english' : 'all';
+  } catch {
+    return 'all'; // storage refused (a private window's quota): the default
+  }
+};
+
 /** A name as two names are compared: lower case, letters and digits of any script only. */
 const nameKey = (name: string) => name.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
 
@@ -75,13 +89,14 @@ export const titleTier = (title: string, q: string): 0 | 1 | 2 | null => {
  * English and native names), so "higurashi", "when they cry" and "ひぐらしのなく頃に" all land. Within a rank the
  * order given is kept (A to Z by default), so ranking never reorders equals.
  */
-export const filterCatalog = (series: AnimeSeries[], q: string) => {
+export const filterCatalog = (series: AnimeSeries[], q: string, names: Names = 'all') => {
   if (!q) return series;
   const ranked: { s: AnimeSeries; rank: number }[] = [];
   for (const s of series) {
     const tier = titleTier(s.title, q);
-    const rank =
-      tier ?? (s.nativeTitle?.toLowerCase().includes(q) ? 3 : s.searchText?.includes(q) ? 4 : -1);
+    // English only: the English title alone is searched (RM56, my ruling of 2026-12-10)
+    const other = names === 'english' ? -1 : s.nativeTitle?.toLowerCase().includes(q) ? 3 : s.searchText?.includes(q) ? 4 : -1;
+    const rank = tier ?? other;
     if (rank >= 0) ranked.push({ s, rank });
   }
   return ranked.sort((a, b) => a.rank - b.rank).map((r) => r.s); // Array.prototype.sort is stable
@@ -109,6 +124,15 @@ export function useCatalogBrowser({ series = NO_SERIES, view, sort = byTitle }: 
   const [input, setInput] = useState('');
   const [query, setQuery] = useState('');
   const [openId, setOpenId] = useState<string | null>(null);
+  const [names, setNamesState] = useState<Names>(readNames);
+  const setNames = useCallback((next: Names) => {
+    setNamesState(next);
+    try {
+      localStorage.setItem(NAMES_STORAGE_KEY, next);
+    } catch {
+      // kept for this visit only
+    }
+  }, []);
   const searchRef = useRef<HTMLInputElement>(null);
   // the place: written by the view as its focus moves (every frame of a scroll), read when an interface mounts; a
   // ref, so a scroll never re-renders the page
@@ -126,7 +150,7 @@ export function useCatalogBrowser({ series = NO_SERIES, view, sort = byTitle }: 
 
   const q = normalizeQuery(query);
   const sorted = useMemo(() => [...series].sort(sort), [series, sort]);
-  const list = useMemo(() => filterCatalog(sorted, q), [sorted, q]);
+  const list = useMemo(() => filterCatalog(sorted, q, names), [sorted, q, names]);
 
   const clearSearch = useCallback(() => {
     setInput('');
@@ -250,6 +274,9 @@ export function useCatalogBrowser({ series = NO_SERIES, view, sort = byTitle }: 
     setInput,
     /** The query the list is filtered by (the typing, settled), normalized. */
     q,
+    /** Which names the rows show and the search reads, and its setter (kept in the browser). */
+    names,
+    setNames,
     /** The catalog in the interface's order, filtered by the query. */
     list,
     searchRef,

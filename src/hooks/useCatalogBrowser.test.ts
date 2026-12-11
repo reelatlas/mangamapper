@@ -76,6 +76,14 @@ describe('the filter and the order', () => {
     expect(ids('kimetsu')).toEqual(['demon']);
   });
 
+  it('English only searches the English title alone', () => {
+    const en = (q: string) => filterCatalog(REAL, normalizeQuery(q), 'english').map((s) => s.id);
+    expect(en('進撃')).toEqual([]);
+    expect(en('kimetsu')).toEqual(['demon']); // in the English title itself
+    expect(en('higurashi')).toEqual([]);
+    expect(en('d')).toEqual(ids('d').filter((id) => en('d').includes(id)));
+  });
+
   it('calls two names the same when only capitals, spaces and punctuation differ', () => {
     expect(sameName('One-Punch Man', 'One Punch Man')).toBe(true);
     expect(sameName('BLEACH', 'Bleach')).toBe(true);

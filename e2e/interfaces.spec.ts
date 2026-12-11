@@ -149,6 +149,37 @@ for (const id of TESTED) {
       await expect.poll(() => titles(page)).toEqual(kept('2'));
     });
 
+    test('the names switch: English alone shows and searches the English title, kept on a reload (RM56)', async ({ page }) => {
+      const names = (label: string) => page.getByRole('group', { name: 'names' }).getByRole('button', { name: label, exact: true });
+      await expect(names('all names')).toHaveAttribute('aria-pressed', 'true');
+      await expect(rows(page).filter({ hasText: 'Alpha Chronicle' })).toContainText('アルファ年代記');
+      await names('english').click();
+      await expect(names('english')).toHaveAttribute('aria-pressed', 'true');
+      await expect(rows(page).filter({ hasText: 'Alpha Chronicle' })).not.toContainText('アルファ年代記');
+      await search(page).fill('アルファ');
+      await expect.poll(() => titles(page)).toEqual([]);
+      await search(page).fill('');
+      await page.reload();
+      await expect(rows(page)).toHaveCount(PUBLIC.length);
+      await expect(names('english')).toHaveAttribute('aria-pressed', 'true');
+    });
+
+    test('a row\'s title and its status share one baseline (RM56)', async ({ page }) => {
+      await settled(page);
+      const gap = await rows(page).first().evaluate((row) => {
+        const base = (el: Element) => {
+          const m = document.createElement('span');
+          m.style.cssText = 'display:inline-block;width:0;height:0;vertical-align:baseline';
+          el.appendChild(m);
+          const y = m.getBoundingClientRect().top;
+          m.remove();
+          return y;
+        };
+        return Math.abs(base(row.children[1]) - base(row.children[2].firstElementChild ?? row.children[2]));
+      });
+      expect(gap).toBeLessThanOrEqual(0.5);
+    });
+
     test.describe('the keymap of §4', () => {
       test('⌘K or ctrl K activates search from anywhere', async ({ page }) => {
         await page.locator('body').click({ position: { x: 5, y: 400 } });
