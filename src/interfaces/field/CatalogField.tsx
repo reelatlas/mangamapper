@@ -194,8 +194,10 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
 
   const clearRow = (el: HTMLDivElement) => {
     // restore the BASE state — never browser defaults: removing the inline
-    // opacity means opacity 1, and a cleared row must present dim (OP_MIN)
-    el.style.opacity = String(OP_MIN);
+    // opacity means opacity 1, and a cleared row's title must present dim
+    // (OP_MIN). The fade is the title's and the native title's, never the
+    // row's, so a news status keeps its own full brightness (RM56)
+    (el.children[1] as HTMLElement).style.opacity = String(OP_MIN);
     el.style.letterSpacing = '';
     el.style.fontWeight = '';
     el.style.color = '';
@@ -234,7 +236,8 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
       const d = (rowY(i) + ROW_H / 2 - centerY) / ROW_H;
       const a = Math.abs(d) / (d < 0 ? falloffAbove : FALLOFF);
       const f = Math.max(0, 1 - Math.pow(Math.min(1, a), OP_EXP));
-      el.style.opacity = (OP_MIN + (1 - OP_MIN) * f).toFixed(3);
+      const fade = OP_MIN + (1 - OP_MIN) * f;
+      (el.children[1] as HTMLElement).style.opacity = fade.toFixed(3);
       el.style.letterSpacing = (TRACK_MAX * f).toFixed(2) + 'px';
       el.style.fontWeight = Math.abs(d) < 0.5 ? '600' : Math.abs(d) < 2 ? '500' : '400';
       const centered = Math.abs(d) < 0.5 && !openRef.current;
@@ -243,11 +246,13 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
       // the status: every row's, quieter than the title (RM56, my note of 2026-12-10: "a little more faded/transparent
       // so they really dont stick out as much"), revealed toward the center as before
       const status = el.children[2] as HTMLElement;
-      // the news is never dimmed toward the edges beyond its row's own fade, so it is spotted while scrolling
-      status.style.opacity = status.dataset.news ? String(STATUS_ALPHA_NEWS) : (f * f * STATUS_ALPHA).toFixed(2);
+      // the news at full brightness wherever its row stands, crisp as the focused title (my note, 2026-12-10: "the
+      // same brightness that comes through as the highlighted title"); finished fades with its row, at half
+      // `data-news` is present-or-absent: its value is "", which reads as false (the boost never ran before this)
+      status.style.opacity = status.dataset.news !== undefined ? String(STATUS_ALPHA_NEWS) : (fade * f * f * STATUS_ALPHA).toFixed(3);
       // the native title under the focused title only (RM56): it fades in as a row reaches the focus line and out as it
       // leaves, so a scroll crossfades it from row to row; a row whose native title matched the search keeps it
-      (el.children[3] as HTMLElement).style.opacity = openOf(i, u).toFixed(2);
+      (el.children[3] as HTMLElement).style.opacity = (openOf(i, u) * fade).toFixed(3);
       const shift = shiftAt(i, u);
       el.style.transform = shift ? `translateY(${shift.toFixed(1)}px)` : '';
     }
@@ -638,7 +643,6 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
                 paddingTop: (ROW_H - TITLE_LINE) / 2,
                 gridTemplateRows: `${TITLE_LINE}px ${LABEL_LINE}px`,
                 ['--status-w' as string]: `${META_RESERVE}px`,
-                opacity: OP_MIN,
                 visibility: open && open.idx === i ? 'hidden' : undefined,
               }}
               onClick={(e) => {
@@ -658,6 +662,7 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
               </span>
               <span
                 className="col-start-2 row-start-1 min-w-0 shrink overflow-hidden text-ellipsis lg:col-start-3"
+                style={{ opacity: OP_MIN }}
                 dangerouslySetInnerHTML={{ __html: highlightHTML(s.title) }}
               />
               {/* the status: on a phone or a narrow window, none for now (RM56; a phone's treatment is RM61) */}
