@@ -354,7 +354,7 @@ layer(base);
     --accent-foreground: 220 13% 8%;
 
     /* Destructive - Terminal red */
-    --destructive: 0 72% 63%;   /* Sean's ruling 2026-12-10: one red for sign_out, cancel and the like, 3 points lighter so sign_out passes 4.5 on the popover */
+    --destructive: 0 72% 60%;   /* Sean's ruling 2026-12-10: one red for sign_out's text and cancel's ground, today's red kept, white on it; both under 4.5, kept on purpose */
     --destructive-foreground: 0 0% 98%;
 
     /* syntax_v1 TYPE palette (2026-08-21, supersedes forest_v1 — Sean's

@@ -47,14 +47,15 @@ const UI: [string, string][] = [['border', 'background'], ['border-strong', 'car
 
 /**
  * Pairs below their floor that Sean kept by ruling (2026-12-10, docs/interfaces.md §8; the page
- * docs/restructure/2026-12-10-contrast/): white on the one red is the contrast he prefers, to evaluate again later;
+ * docs/restructure/2026-12-10-contrast/): today's red is the one destructive color, sign_out's text and white on it both kept under the floor on purpose, to evaluate again later;
  * the dashed line and the open card's edge are not 1.4.11 failures (they frame regions; the card is told by its
  * surface, the dimmed field and its content). A new pair below its floor fails; one of these rising above it fails
  * too, so the list is brought up to date when a ruling lands.
  */
 const OPEN: Record<string, string[]> = {
   syntax: [
-    'destructive-foreground on destructive 3.33',
+    'destructive on popover 4.16',
+    'destructive-foreground on destructive 3.66',
     'border on background 1.72',
     'border-strong on card 1.71',
   ],
