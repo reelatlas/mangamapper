@@ -21,7 +21,8 @@
     "palette:check": "tsx scripts/design/check-palette.ts",
     "fields:check": "node scripts/design/touch-fields.mjs",
     "ledger:docs": "tsx scripts/restructure/gen-docs.ts && tsx scripts/restructure/gen-rulings.ts",
-    "system:census": "tsx scripts/restructure/system-census.ts"
+    "system:census": "tsx scripts/restructure/system-census.ts",
+    "e2e": "playwright test"
   },
   "dependencies": {
     "@radix-ui/react-collapsible": "^1.1.11",
