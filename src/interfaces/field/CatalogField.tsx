@@ -36,8 +36,6 @@ const LABEL_PX = 12; // --text-label's size (text-xs): the status and the subtex
 // "upcoming" = 8ch) at LABEL_PX × Plex Mono's 0.6em advance, + the 16 px gap to the `>` (pr-4). The search line
 // no longer subtracts it: the titles have the whole column.
 const META_RESERVE = 8 * LABEL_PX * 0.6 + 16; // 73.6px
-const GLIDE_MAX = 600;
-const SETTLE_MS = 320;
 const OPEN_MS = 360;
 const CLOSE_MS = 220;
 const DIM = 0.15;
@@ -56,7 +54,6 @@ const letterOf = (t: string) => {
 interface Anim {
   step: (now: number) => boolean; // true = finished
 }
-const easeOut = (t: number) => 1 - Math.pow(1 - t, 3);
 
 interface CatalogFieldProps {
   // the catalog browser (src/hooks/useCatalogBrowser.ts): the list, the query,
@@ -117,7 +114,6 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
   const openRef = useRef(open);
   openRef.current = open;
   const busyRef = useRef(false);
-  const settleTimer = useRef(0);
 
   // mutable engine state — never React state, the rAF pass owns it
   const eng = useRef({
@@ -164,26 +160,6 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
       eng.lastT = performance.now();
       eng.raf = requestAnimationFrame(frame);
     }
-  };
-  const tween = (dur: number, step: (e: number) => void, done?: () => void) => {
-    if (reducedMotion || dur <= 0) {
-      step(1);
-      done?.();
-      return;
-    }
-    const t0 = performance.now();
-    eng.anims.push({
-      step(now) {
-        const t = Math.min(1, (now - t0) / dur);
-        step(easeOut(t));
-        if (t >= 1) {
-          done?.();
-          return true;
-        }
-        return false;
-      },
-    });
-    wake();
   };
 
   const clearRow = (el: HTMLDivElement) => {
@@ -321,10 +297,8 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
   useEffect(() => {
     const sc = scrollerRef.current;
     if (!sc) return;
-    // a list remap invalidates everything in flight: a live overlay, a
-    // pending settle timer, a glide whose done-callback died with the anims
-    // queue. Reset ALL of it or busyRef wedges and openRow goes dead.
-    clearTimeout(settleTimer.current);
+    // a list remap invalidates everything in flight: a live overlay and
+    // the anims queue. Reset ALL of it or busyRef wedges and openRow goes dead.
     busyRef.current = false;
     setOpenId(null);
     setClosing(false);
@@ -404,7 +378,6 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
       sc.removeEventListener('scroll', onScroll);
       window.removeEventListener('resize', onResize);
       clearTimeout(scrollOff);
-      clearTimeout(settleTimer.current);
       if (eng.raf) cancelAnimationFrame(eng.raf);
       eng.raf = 0;
     };
@@ -468,28 +441,12 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
     const sc = scrollerRef.current;
     if (!sc || busyRef.current || openRef.current || closing) return;
     busyRef.current = true;
-    const target = scrollForRow(idx);
-    const dist = Math.abs(target - sc.scrollTop);
-    const dur = reducedMotion || dist < 2 ? 0 : Math.min(GLIDE_MAX, 120 + dist * 0.8);
-    const from = sc.scrollTop;
-    tween(
-      dur,
-      (e) => {
-        sc.scrollTop = from + (target - from) * e;
-      },
-      () => {
-        // the card never opens while the list is moving; arrive, then pause.
-        // The overlay anchors on the row's actual screen line (near the list
-        // ends the focus line means the row rests off-center).
-        settleTimer.current = window.setTimeout(
-          () => {
-            setAnchorY(rowY(idx) + ROW_H / 2 - sc.scrollTop);
-            setOpenId(vis[idx].id);
-          },
-          dur === 0 || reducedMotion ? 0 : SETTLE_MS,
-        );
-      },
-    );
+    // the card grows from the row where it stands: the list never moves first (my note, 2026-12-10: "it repositions
+    // the text before opening the dialog, shouldnt the text just stay still and allow the dialog to open?"; measured:
+    // after a scroll the focused row sat 16 px off the focus line, and the open slid it there over 150 ms, paused
+    // 320 ms, then grew). Was takeover_v1's glide, then settle, then grow.
+    setAnchorY(rowY(idx) + ROW_H / 2 - sc.scrollTop);
+    setOpenId(vis[idx].id);
   };
   const requestClose = () => {
     if (openRef.current && !closing) setClosing(true);

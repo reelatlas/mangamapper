@@ -137,20 +137,18 @@ reports. Progress/full variants were explored and rejected for v1.
 
 Click a row (or Enter when focused) →
 
-1. **glide** — scrollTop tweens the row under the focus lock (target found by
-   inverting `focusAbs` — bisection, like all targeting); duration is
-   distance-proportional `min(GLIDE_MAX=600, 120 + dist·0.8)ms`, eased. The
-   card NEVER opens while the list is moving.
-2. **settle** — SETTLE_MS = **320ms** pause at center. (Clicking the
-   already-centered row skips glide AND settle — instant open.)
-3. **grow** — the field dims to DIM = **0.15** (its scroll locks, edge mask
+1. **No glide, no settle** (RM56, my note of 2026-12-10: "shouldnt the text just stay still and allow the dialog
+   to open?"): the card grows from the row where it stands, at once. takeover_v1's glide (the row tweened under the
+   focus lock, `min(600, 120 + dist·0.8)ms`) and its 320 ms settle are retired: after a scroll the focused row
+   rested 16 px off the lock, and the open slid it there first (measured).
+2. **grow** — the field dims to DIM = **0.15** (its scroll locks, edge mask
    lifts), the clicked row ghosts, and the overlay grows from the row's OWN
    screen line (near the list ends the focus line means the row rests
    off-center; the overlay anchors where the row actually is, final position
    clamped inside the stage) — height ROW_H → card height over OPEN_MS =
    **360ms**, card fading 0.25 → 1. Overlay width `min(48rem, stage−2rem)`,
    height capped to the stage; the overlay hosts the REAL `AnimeCard`.
-4. **close** (esc / `[x]` / click-away — **and NOTHING else**: a window
+3. **close** (esc / `[x]` / click-away — **and NOTHING else**: a window
    resize never dismisses the card (Sean's ruling 2026-08-21 — the old
    handler closed on resize as a geometry shortcut; the overlay now
    re-solves against the fresh stage and snaps in place, covering desktop
