@@ -126,7 +126,13 @@ const Field = ({ browser, view, loading, failed, retry }: InterfaceProps) => {
           {/* the count (RM56, my pick of 2026-12-10): every series, or how many the search keeps; its line holds its
               height while the catalog loads, so nothing under it moves (F150) */}
           <div className="mt-2 h-4 text-label tabular-nums text-muted-foreground" aria-live="polite">
-            {total > 0 && (q ? `${list.length} of ${total} series` : `${total} series`)}
+            {/* the number in the bright text, the words quiet (the round-2 page's look, my pick of 2026-12-10) */}
+            {total > 0 && (
+              <>
+                <span className="text-foreground">{q ? list.length : total}</span>
+                {q ? ` of ${total} series` : ' series'}
+              </>
+            )}
           </div>
         </div>
       </div>
