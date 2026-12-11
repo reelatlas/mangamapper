@@ -26,3 +26,20 @@ Checked before publishing: rendered headless at 1280 (both themes) and 390, no p
 published files' SHA-256 matched the files here.
 
 Resume: my calls by number, then one commit per fix, each with a browser test.
+
+**Round 2, every error and empty state in one language** (2026-12-11, the page). My words: "yes to all but for all
+potential error states can i see a mock up of each to better rule on the way its presented and make sure we have a
+consistent language and feel". The mocks are the app itself: the proposed part (`ErrorState`, `ErrorPage`,
+`EmptyState`) built on the side branch `try-error-states`, every state forced on its build and shot by
+`scripts/design/error-states.spec.ts` there, in two frames picked by `?take=` (the terminal card, the dashed block),
+twelve states × two widths × two frames in `shots-r2/`. One language: a failure is `error: <word>`, one line on what to
+try, the actions `retry` and `return_home`; nothing to show is `// <word>` and one quiet line. Four words change
+(`route_not_found` → `page_not_found`, `fetch_failed` → `series_unavailable`, `anime_not_found` → `series_not_found`,
+`back_to_home` → `return_home`); the series page's three states are shown, parked as RM55 but taking the same part.
+With one retry layer the catalog error shows after 7.5 s (measured on each failing state), down from 35.2 s.
+
+Five calls put to me: the frame (terminal card recommended), the words, the lines, the empties' second line, and the
+header's guard (nothing to judge; the one case where the header goes).
+
+Resume: my calls by number; then the side branch becomes the fixes, one commit each with a browser test, its
+`?take=` and `?force=` switches taken out.
