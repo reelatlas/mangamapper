@@ -215,26 +215,53 @@ Tidied: 2026-12-10 at b76fa997, since the last (fixed 3, for Sean 2, logged 1)
 - The proof of a built page fed from Supabase took a fixture server: both builds made with `VITE_SUPABASE_URL` at a local server answering from `e2e/fixtures/`, so both read the same data, as the browser suite does through `page.route`.
 - What I do now: what every visitor draws stays in the main bundle; a split is measured on a throttled link, before and after, before it is said to cost nothing; a lazily drawn part is proven in a foreground reading before its narrower readings are trusted.
 
-**Promoted:** `docs/interfaces.md` §1 (the default bundled, another loaded when picked, the slot's failure state) and the comments in `src/interfaces/registry.ts`; the measure in `scripts/measure/`; the fixture in `e2e/fixtures/postgrest.ts`. kit: pending (whether `tooling/proof.mjs` should say that it cannot read a part revealed by a frame in its iframe and states readings, a question for the kit's session)
+**Promoted:** `docs/interfaces.md` §1 (the default bundled, another loaded when picked, the slot's failure state) and the comments in `src/interfaces/registry.ts`; the measure in `scripts/measure/`; the fixture in `e2e/fixtures/postgrest.ts`. in the kit: F152, refined 2026-12-11 with the proof's blind spot (a lazily drawn part is proven in a foreground reading first; claude-kit b7a70cd)
 
 ### 2026-12-11: A present-or-absent attribute reads "" through `dataset`, which is false
 
 - The field marked a news status with `data-news` (present, value ""), and the paint read `status.dataset.news ? … : …`. An empty string is false, so the brighter treatment never ran for two rounds while the reply described it as live; it was found only when the brightness was measured (0.012 where 1 was meant).
 - What I do now: a flag attribute is read with `el.dataset.x !== undefined` (or `'x' in el.dataset`, or `hasAttribute`), never by its truth; a look a round claims is measured on the built page before the reply says it.
 
-**Promoted:** the comment at the check in `src/interfaces/field/CatalogField.tsx`; true of any project: kit: pending (pitfalls ▸ html).
+**Promoted:** the comment at the check in `src/interfaces/field/CatalogField.tsx`; in the kit: K163 (pitfalls ▸ html; claude-kit b7a70cd).
 
 ### 2026-12-11: A row's place follows the scroll as it is; only its emphasis may lag
 
 - RM56's rows opened a second line for the focus, and the opening read the lagged focus the emphasis uses (flat_basis_v1's LAG) while the rows moved with the real scroll: the titles moved forward with the scroll and back as the lag caught up, 250 reversals in 150 frames of a steady scroll, felt as a jitter. Read from the real scroll, 0.
 - What I do now: geometry (where a row is drawn) reads the scroll as it is, and only a look (opacity, weight, color) may trail it; a motion note is measured by frame-to-frame positions and their reversals, before and after.
 
-**Promoted:** the comment at `u` in `styleRows` (`src/interfaces/field/CatalogField.tsx`) and `docs/components/catalog-field.md` ▸ ROW_H; true of any project: kit: pending (frontend ▸ motion).
+**Promoted:** the comment at `u` in `styleRows` (`src/interfaces/field/CatalogField.tsx`) and `docs/components/catalog-field.md` ▸ ROW_H; in the kit: F153 (frontend ▸ Motion; claude-kit b7a70cd).
 
 ### 2026-12-11: What a source refused may already be in our own staging
 
 - AniList refused a read for the romaji (HTTP 403) and the step stopped there, as it should. RM59 then found every value it needed (the romaji, the anime's country, the source's country in its related works) in the AniList records the import already stages whole (`ingest_anilist_media.raw`): 375 rows filled with no new read. Keeping raw wide (kit B18) paid off.
 - What I do now: before asking for a way into a source, the staged raw is searched for the value; the dry run is read from it.
 
-**Promoted:** `docs/restructure/2026-12-10-rm59/README.md`; true of any project: kit: pending (backend ▸ refines B18).
+**Promoted:** `docs/restructure/2026-12-10-rm59/README.md`; in the kit: B18, refined (backend ▸ Pipeline shape; claude-kit b7a70cd).
 
+### 2026-12-11: A click beside the search must not take its focus
+
+- The names switch and the A–Z rail took the search's focus on a click, so the arrow keys after it moved nothing (my note of 2026-12-10: "click english/all names then down arrow"). `onMouseDown={(e) => e.preventDefault()}` on both leaves the caret in the search; each still acts on its click.
+- What I do now: a control beside a text field that should leave the typing where it is stops the press's default.
+
+**Promoted:** the two handlers in `src/interfaces/field/index.tsx` and `CatalogField.tsx`, and the names switch's case in `e2e/interfaces.spec.ts`; in the kit: K165 (pitfalls ▸ html; claude-kit b7a70cd).
+
+### 2026-12-11: Each native script takes its face by its language, and Chinese is two
+
+- RM59 marked each native title with `lang` from the anime's country (`src/lib/origins.ts#langOf`), since Chinese and Japanese draw some shared characters differently; IBM Plex Sans JP and KR come from Google Fonts in slices, and Sans SC and TC, which Google Fonts does not serve, are hosted in `public/fonts/ibm-plex/` with the OFL and their hashes. None loads until its text shows (measured).
+- What I do now: a script's face is chosen by `:lang()`, never by the characters alone.
+
+**Promoted:** `src/index.css` (the imports, the `@font-face` blocks, the `:lang()` rules), `public/fonts/ibm-plex/README.md`, `docs/PLAN.md` RM59; in the kit: F154 (frontend ▸ Type and legibility; claude-kit b7a70cd).
+
+### 2026-12-11: The size named in an ask to download is read first
+
+- I asked to download the Chinese fonts at 10–20 MB, a size I had estimated; IBM's releases held only archives of 523 MB (SC) and 367 MB (TC). I took the four woff2 files from the repository at the same release tags, 12.97 MB, each hash checked, inside what I had approved.
+- What I do now: a size put to me in an ask is read from the source before it is named.
+
+**Promoted:** `public/fonts/ibm-plex/README.md` (where each file came from); in the kit: K164 (pitfalls ▸ github; claude-kit b7a70cd).
+
+### 2026-12-11: A stored value takes a name that says what it is, never its source
+
+- RM59's three fields were named `title_romanized`, `origin_country` and `source_origin_country`, not AniList's `romaji` or `countryOfOrigin`, and the countries are ISO 3166-1 alpha-2 under a check constraint, on my note that every source should land in one shape (`docs/PLAN.md` RM58). One derivation (`scripts/ingest/lib/names.ts`) is shared by the writers, the healer and the audit.
+- What I do now: a column for a value an outside source supplies is named for the value, in a standard's code where one exists.
+
+**Promoted:** `docs/architecture.md` §6 (the `series` row), the migration `20261211000000_series_names_origins.sql`; in the kit: B56 (backend ▸ Schema and migrations; claude-kit b7a70cd).
