@@ -31,8 +31,10 @@ const FALLOFF = 8;
 const OP_MIN = 0.08;
 const OP_EXP = 1.5;
 const TRACK_MAX = 2;
-// the status's share of its row's opacity: quieter than the title (RM56, my note of 2026-12-10; S68)
+// the status's share of its row's opacity: quieter than the title (RM56, my note of 2026-12-10; S68); the news
+// (airing, upcoming, hiatus) brighter, "so it stands out a little more when scrolling" (my note, the same night)
 const STATUS_ALPHA = 0.5;
+const STATUS_ALPHA_NEWS = 0.9;
 const LAG = 0.4;
 const LABEL_PX = 12; // --text-label's size (text-xs): the status and the subtext
 // the status column (RM56: hung left of the titles on a wide screen): the widest status word ("finished",
@@ -237,7 +239,8 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
       (el.children[0] as HTMLElement).style.opacity = centered ? '1' : '0';
       // the status: every row's, quieter than the title (RM56, my note of 2026-12-10: "a little more faded/transparent
       // so they really dont stick out as much"), revealed toward the center as before
-      (el.children[2] as HTMLElement).style.opacity = (f * f * STATUS_ALPHA).toFixed(2);
+      const status = el.children[2] as HTMLElement;
+      status.style.opacity = (f * f * (status.dataset.news ? STATUS_ALPHA_NEWS : STATUS_ALPHA)).toFixed(2);
       // the native title under the focused title only (RM56): it fades in as a row reaches the focus line and out as it
       // leaves, so a scroll crossfades it from row to row; a row whose native title matched the search keeps it
       (el.children[3] as HTMLElement).style.opacity = openOf(i, u).toFixed(2);
@@ -654,7 +657,12 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
                 dangerouslySetInnerHTML={{ __html: highlightHTML(s.title) }}
               />
               {/* the status: on a phone or a narrow window, none for now (RM56; a phone's treatment is RM61) */}
-              <span className="hidden text-right tabular-nums text-label tracking-normal text-muted-foreground opacity-0 lg:col-start-1 lg:row-start-1 lg:block lg:pr-4">
+              {/* it spans the empty focus gutter too, so it stands 12 px from the title (my note, 2026-12-10: less
+                  space between the status and the title) */}
+              <span
+                data-news={s.status === 'finished' ? undefined : ''}
+                className="hidden text-right tabular-nums text-label tracking-normal text-muted-foreground opacity-0 lg:col-span-2 lg:col-start-1 lg:row-start-1 lg:block lg:pr-3"
+              >
                 {statusMeta(s)}
               </span>
               {/* the subtext (RM56): the native title, smaller and quieter, never the English twice; its own weight,

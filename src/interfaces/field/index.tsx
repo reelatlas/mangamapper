@@ -105,8 +105,9 @@ const Field = ({ browser, view, loading, failed, retry }: InterfaceProps) => {
             </span>
             {/* the names switch (RM56, my ruling of 2026-12-10): English alone, or every name (the native title and
                 the romaji as subtext, every name searched); kept in the browser; the browser owns it, the field
-                draws it at the column's right end, the rows' own size and quiet */}
-            <div role="group" aria-label="names" className="ml-auto flex shrink-0 items-baseline gap-3 pl-4 text-label">
+                draws it beside the search line, the rows' own size and quiet */}
+            {/* beside the search line, a standard 24 px after it (my note, 2026-12-10: "not so far to the right") */}
+            <div role="group" aria-label="names" className="ml-6 flex shrink-0 items-baseline gap-3 text-label">
               {(['english', 'all'] as const).map((v) => (
                 <button
                   key={v}
