@@ -109,10 +109,9 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
         order.push(L);
       }
     });
-    // the rail reads A to Z (# first) whatever the list's order: a search ranks its matches (RM56), so the letters'
-    // first rows come in rank order, and the rail drew "HTAIMORSUY#…" for "h" (my note, 2026-12-10); a letter
-    // jumps to its first row in the list as it stands
-    order.sort((a, b) => (a === '#' ? -1 : b === '#' ? 1 : a.localeCompare(b)));
+    // the rail follows the list: A to Z when nothing is typed, the order the letters first appear in a ranked search
+    // (RM56, my ruling of 2026-12-10: "its okay if the rail bar adjusts to the order of however the titles are listed
+    // ... as long as it works as expected"); each letter jumps to its first row
     return { first, order };
   }, [vis]);
 

@@ -172,19 +172,22 @@ for (const id of TESTED) {
       await expect(count).toHaveText(`1 of ${PUBLIC.length} series`);
     });
 
-    test('the rail reads A to Z during a search too, and lights the focused series\' letter alone (RM56)', async ({ page }) => {
+    test('the rail follows the list: rank order while searching, A to Z when cleared, one letter lit (RM56)', async ({ page }) => {
       const rail = () =>
         page.locator('button[aria-label^="jump to"]').evaluateAll((els) => ({
           order: els.map((e) => e.textContent).join(''),
           lit: els.filter((e) => e.classList.contains('text-primary')).map((e) => e.textContent).join(''),
         }));
-      await search(page).fill('o'); // ranks Foxtrot Rising and Echo 2 after the titles that start with or hold an o
+      const firsts = (list: string[]) => [...new Set(list.map((t) => (/[0-9]/.test(t[0]) ? '#' : t[0].toUpperCase())))].join('');
+      await search(page).fill('o');
       await expect.poll(() => titles(page)).toEqual(kept('o'));
-      const { order } = await rail();
-      expect(order).toBe([...order].sort().join(''));
+      await expect.poll(async () => (await rail()).order).toBe(firsts(kept('o')));
       await settled(page);
-      const first = kept('o')[0];
-      await expect.poll(async () => (await rail()).lit).toBe(first[0].toUpperCase());
+      await expect.poll(async () => (await rail()).lit).toBe(kept('o')[0][0].toUpperCase());
+      await page.keyboard.press('Escape');
+      await expect.poll(async () => (await rail()).order).toBe(firsts(TITLES));
+      await settled(page);
+      await expect.poll(async () => (await rail()).lit.length).toBe(1);
     });
 
     test('a row\'s title and its status share one baseline (RM56)', async ({ page }) => {

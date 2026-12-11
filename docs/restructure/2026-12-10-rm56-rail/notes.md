@@ -24,4 +24,4 @@ stuff if we dont have to"; "can we see a quick lo fi artifact of the options".
 
 | version | date | what changed | my words | ruled out | shot | open |
 |---|---|---|---|---|---|---|
-| v1 | 2026-12-10 | three rail options and section labels on the real catalog | awaiting me | nothing yet | none kept | the published page |
+| v1 | 2026-12-10 | three rail options and section labels on the real catalog | "its okay if the rail bar adjusts to the order of however the titles are listed it makes it kind of weird and unique" | all three: the ranked list kept, the rail in the list's order | none kept | the published page |
