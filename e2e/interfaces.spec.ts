@@ -155,6 +155,7 @@ for (const id of TESTED) {
       await expect(rows(page).filter({ hasText: 'Alpha Chronicle' })).toContainText('アルファ年代記');
       await names('english').click();
       await expect(names('english')).toHaveAttribute('aria-pressed', 'true');
+      await expect(names('english')).not.toBeFocused(); // a click leaves the focus where it was
       await expect(rows(page).filter({ hasText: 'Alpha Chronicle' })).not.toContainText('アルファ年代記');
       await search(page).fill('アルファ');
       await expect.poll(() => titles(page)).toEqual([]);

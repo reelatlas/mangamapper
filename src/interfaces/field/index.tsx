@@ -111,6 +111,9 @@ const Field = ({ browser, view, loading, failed, retry }: InterfaceProps) => {
                   key={v}
                   type="button"
                   aria-pressed={names === v}
+                  // a click leaves the focus where it was (my note, 2026-12-10: after a click, ↓ lit a ring on the
+                  // button and Space would press it again); Tab still reaches it, and Enter and Space press it
+                  onMouseDown={(e) => e.preventDefault()}
                   onClick={() => setNames(v)}
                   className="-my-3 cursor-pointer py-3 text-muted-foreground hover:text-foreground aria-pressed:text-primary"
                 >
