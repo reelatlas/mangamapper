@@ -99,21 +99,32 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
     [],
   );
 
-  const letters = useMemo(() => {
-    const first: Record<string, number> = {};
-    const order: string[] = [];
+  // the rail's marks: one a run of rows that share a first letter, in the list's order (RM56, my note of 2026-12-10: a
+  // ranked search lists C, D, C, D, and the rail should too, "so when i scroll through the list it has the right
+  // anchor points"); A to Z with nothing typed, one run a letter. Each mark jumps to its run's first row, and the
+  // focus lights the run it stands in.
+  const runs = useMemo(() => {
+    const out: { label: string; start: number; key: string; again: boolean }[] = [];
+    const seen = new Set<string>();
     vis.forEach((s, i) => {
       const L = letterOf(s.title);
-      if (!(L in first)) {
-        first[L] = i;
-        order.push(L);
-      }
+      if (out.length && out[out.length - 1].label === L) return;
+      out.push({ label: L, start: i, key: `${L}@${i}`, again: seen.has(L) });
+      seen.add(L);
     });
-    // the rail follows the list: A to Z when nothing is typed, the order the letters first appear in a ranked search
-    // (RM56, my ruling of 2026-12-10: "its okay if the rail bar adjusts to the order of however the titles are listed
-    // ... as long as it works as expected"); each letter jumps to its first row
-    return { first, order };
+    return out;
   }, [vis]);
+  /** The run the row at index i stands in (the last run starting at or before i). */
+  const runAt = (i: number) => {
+    let lo = 0;
+    let hi = runs.length - 1;
+    while (lo < hi) {
+      const mid = (lo + hi + 1) >> 1;
+      if (runs[mid].start <= i) lo = mid;
+      else hi = mid - 1;
+    }
+    return runs[lo];
+  };
 
   const stageRef = useRef<HTMLDivElement>(null);
   const scrollerRef = useRef<HTMLDivElement>(null);
@@ -122,13 +133,11 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
   const glyphRef = useRef<HTMLDivElement>(null);
   const rowRefs = useRef<(HTMLDivElement | null)[]>([]);
   const railRefs = useRef<Record<string, HTMLButtonElement | null>>({});
-  const railMapRef = useRef<Record<string, string>>({});
 
-  // rail plan: single column always (the rail is a 1D map of the scroll
-  // axis); when the alphabet outgrows the frame it ABBREVIATES iOS-style —
-  // evenly sampled letters with clickable · dots covering the skipped ranges
+  // rail plan: a 1D map of the scroll axis, one mark a run of letters; when the
+  // marks outgrow the frame they spill into further columns (measure, below)
   const [railUi, setRailUi] = useState<{
-    items: { label: string; jump: string }[];
+    items: { label: string; start: number; key: string; again: boolean }[];
     top: number;
     h: number;
   } | null>(null);
@@ -277,13 +286,13 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
         void g.offsetWidth;
         g.classList.add('animate-glyph-push');
       }
-      // an abbreviated rail may not show L itself — light its nearest letter
-      const key = railMapRef.current[L] ?? L;
-      if (key !== eng.litKey) {
-        if (eng.litKey) railRefs.current[eng.litKey]?.classList.remove('text-primary');
-        eng.litKey = key;
-        railRefs.current[key]?.classList.add('text-primary');
-      }
+    }
+    // the rail lights the run the focus stands in, which changes within one letter when a ranked list repeats it
+    const key = runs.length ? runAt(ci).key : '';
+    if (key !== eng.litKey) {
+      if (eng.litKey) railRefs.current[eng.litKey]?.classList.remove('text-primary');
+      eng.litKey = key;
+      railRefs.current[key]?.classList.add('text-primary');
     }
   };
 
@@ -373,13 +382,11 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
       // which was tried and rejected). When the alphabet outgrows the frame,
       // it overflows into additional columns — first column filled to what
       // fits, the remainder spilling over (20/7, not balanced halves).
-      const order = letters.order;
-      const n = order.length;
-      railMapRef.current = {};
+      const n = runs.length;
       const fit = Math.max(3, Math.floor(Math.max(RAIL_LINE, eng.stageH - 24) / RAIL_LINE));
       const railH = Math.min(n, fit) * RAIL_LINE;
       setRailUi({
-        items: order.map((L) => ({ label: L, jump: L })),
+        items: runs,
         h: railH,
         top: Math.min(Math.max(eng.lockY, railH / 2 + 8), eng.stageH - railH / 2 - 8),
       });
@@ -695,13 +702,14 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
         >
           {railUi.items.map((it) => (
             <button
-              // keyed by its letter, never its place: a button kept across a redraw by place took another letter and
-              // kept the engine's highlight, so the rail lit the wrong letter, or several (my note, 2026-12-10)
-              key={it.label}
+              // keyed by its run (its letter and its first row), never its place: a button kept across a redraw by
+              // place took another letter and kept the engine's highlight, so the rail lit the wrong letter, or
+              // several (my note, 2026-12-10)
+              key={it.key}
               ref={(el) => {
-                if (it.label !== '·') railRefs.current[it.label] = el;
+                railRefs.current[it.key] = el;
               }}
-              aria-label={'jump to ' + it.jump}
+              aria-label={`jump to ${it.label}${it.again ? ', further down' : ''}`}
               // a click leaves the focus where it was, so ↓ after a jump walks the list and lights no ring on the
               // letter (the names switch's fault, 2026-12-10, found here too)
               onMouseDown={(e) => e.preventDefault()}
@@ -710,7 +718,7 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
                 e.stopPropagation();
                 if (openRef.current) return;
                 scrollerRef.current?.scrollTo({
-                  top: scrollForRow(letters.first[it.jump]),
+                  top: scrollForRow(it.start),
                   behavior: reducedMotion ? 'auto' : 'smooth',
                 });
                 wake();

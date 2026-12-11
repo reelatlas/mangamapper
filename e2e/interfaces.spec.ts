@@ -172,13 +172,18 @@ for (const id of TESTED) {
       await expect(count).toHaveText(`1 of ${PUBLIC.length} series`);
     });
 
-    test('the rail follows the list: rank order while searching, A to Z when cleared, one letter lit (RM56)', async ({ page }) => {
+    test('the rail follows the list: a mark a run of letters while searching, A to Z when cleared, one lit (RM56)', async ({ page }) => {
       const rail = () =>
         page.locator('button[aria-label^="jump to"]').evaluateAll((els) => ({
           order: els.map((e) => e.textContent).join(''),
           lit: els.filter((e) => e.classList.contains('text-primary')).map((e) => e.textContent).join(''),
         }));
-      const firsts = (list: string[]) => [...new Set(list.map((t) => (/[0-9]/.test(t[0]) ? '#' : t[0].toUpperCase())))].join('');
+      // one mark a run of rows that share a first letter, in the list's order (a ranked list may repeat a letter)
+      const firsts = (list: string[]) =>
+        list
+          .map((t) => (/[0-9]/.test(t[0]) ? '#' : t[0].toUpperCase()))
+          .filter((L, i, all) => i === 0 || all[i - 1] !== L)
+          .join('');
       await search(page).fill('o');
       await expect.poll(() => titles(page)).toEqual(kept('o'));
       await expect.poll(async () => (await rail()).order).toBe(firsts(kept('o')));
