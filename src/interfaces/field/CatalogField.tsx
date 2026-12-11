@@ -107,6 +107,10 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
         order.push(L);
       }
     });
+    // the rail reads A to Z (# first) whatever the list's order: a search ranks its matches (RM56), so the letters'
+    // first rows come in rank order, and the rail drew "HTAIMORSUY#…" for "h" (my note, 2026-12-10); a letter
+    // jumps to its first row in the list as it stands
+    order.sort((a, b) => (a === '#' ? -1 : b === '#' ? 1 : a.localeCompare(b)));
     return { first, order };
   }, [vis]);
 
@@ -418,6 +422,13 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [vis]);
 
+  // the rail's highlight after the rail redraws (a new set of letters, a resize): the engine lit a letter before React
+  // drew its button, so it is lit again here, and only it (the first frame drew no letter lit at all, 2026-12-10)
+  useLayoutEffect(() => {
+    Object.entries(railRefs.current).forEach(([k, b]) => b?.classList.toggle('text-primary', k === eng.litKey));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [railUi]);
+
   // mask ownership: the rAF pass paints it; an open overlay lifts it (spelled
   // here so React and the engine never fight over the same style property)
   useEffect(() => {
@@ -666,9 +677,11 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
           className="absolute right-0 z-10 flex -translate-y-1/2 flex-col flex-wrap items-center gap-x-0.5 text-sm text-muted-foreground/60"
           style={{ top: railUi.top, height: railUi.h, lineHeight: RAIL_LINE + 'px' }}
         >
-          {railUi.items.map((it, k) => (
+          {railUi.items.map((it) => (
             <button
-              key={k}
+              // keyed by its letter, never its place: a button kept across a redraw by place took another letter and
+              // kept the engine's highlight, so the rail lit the wrong letter, or several (my note, 2026-12-10)
+              key={it.label}
               ref={(el) => {
                 if (it.label !== '·') railRefs.current[it.label] = el;
               }}
