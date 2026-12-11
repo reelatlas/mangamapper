@@ -4,7 +4,7 @@ import { animate } from 'motion/react';
 import { AnimeSeries } from '@/types/anime';
 import { AnimeCard } from '@/components/AnimeCard';
 import { StatusChip } from '@/components/StatusChip';
-import { matchRange, subtextOf, type CatalogBrowser, type CatalogView } from '@/hooks/useCatalogBrowser';
+import { matchesOf, subtextOf, type CatalogBrowser, type CatalogView } from '@/hooks/useCatalogBrowser';
 import { langOf } from '@/lib/origins';
 
 // ─── lab-tuned constants — rulings, not suggestions ─────────────────────────
@@ -79,7 +79,8 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
   // count of open rows before each index, so a row's shift is one lookup
   const lines = useMemo(() => {
     const has = vis.map((s) => names === 'all' && !!subtextOf(s));
-    const held = vis.map((s) => names === 'all' && !!q && !!subtextOf(s)?.toLowerCase().includes(q));
+    // a row whose subtext matched keeps it open: a run of letters, the romaji's initials, a short form's letters (RM60)
+    const held = vis.map((s) => names === 'all' && !!q && !!matchesOf(s, q, names).sub);
     const before = [0];
     held.forEach((h, i) => before.push(before[i] + (h ? 1 : 0)));
     return { has, held, before };
@@ -589,13 +590,18 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
   const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
   const subHTML = (s: AnimeSeries) => {
     const sub = names === 'english' ? null : subtextOf(s);
-    return sub ? highlightHTML(sub) : '';
+    return sub ? highlightHTML(sub, matchesOf(s, q, names).sub) : '';
   };
-  const highlightHTML = (title: string) => {
-    const m = matchRange(title, q);
-    if (!m) return esc(title);
-    const [a, b] = m;
-    return esc(title.slice(0, a)) + '<span class="text-primary">' + esc(title.slice(a, b)) + '</span>' + esc(title.slice(b));
+  // every matched letter lit: one run for a match in the letters, one a letter for initials or a short form (RM60)
+  const highlightHTML = (text: string, ranges: [number, number][] | null) => {
+    if (!ranges?.length) return esc(text);
+    let out = '';
+    let at = 0;
+    for (const [a, b] of ranges) {
+      out += esc(text.slice(at, a)) + '<span class="text-primary">' + esc(text.slice(a, b)) + '</span>';
+      at = b;
+    }
+    return out + esc(text.slice(at));
   };
   // status renders through StatusChip, unstyled (one-register ruling
   // 2026-08-21: 12px untracked everywhere — this row meta IS the reference;
@@ -678,7 +684,7 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
               <span
                 className="col-start-2 row-start-1 min-w-0 shrink overflow-hidden text-ellipsis lg:col-start-3"
                 style={{ opacity: OP_MIN }}
-                dangerouslySetInnerHTML={{ __html: highlightHTML(s.title) }}
+                dangerouslySetInnerHTML={{ __html: highlightHTML(s.title, matchesOf(s, q, names).title) }}
               />
               {/* the status: on a phone or a narrow window, none for now (RM56; a phone's treatment is RM61) */}
               {/* it spans the empty focus gutter, 24 px from the title, the switch's distance from the search line

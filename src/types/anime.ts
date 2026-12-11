@@ -109,6 +109,8 @@ export interface AnimeSeries {
   romanizedTitle?: string | null;
   originCountry?: string | null;
   sourceOriginCountry?: string | null;
+  // RM60: the short forms fans use (AniList's short synonyms: "JJK", "HxH"), searched as abbreviations
+  shortNames?: string[];
   coverImage: string;
   currentEpisode: number;
   totalEpisodes: number | null;

@@ -6,6 +6,8 @@ import { HOLD_DELAY } from '@/lib/hold';
 import {
   byTitle,
   filterCatalog,
+  initialsRanges,
+  matchesOf,
   matchRange,
   normalizeQuery,
   sameName,
@@ -49,7 +51,7 @@ describe('the filter and the order', () => {
     series('aot', 'Attack on Titan', 'attack on titan shingeki no kyojin 進撃の巨人', '進撃の巨人'),
     series('dandadan', 'DAN DA DAN', 'dan da dan dandadan ダンダダン', 'ダンダダン'),
     series('dungeon', 'Delicious in Dungeon', 'delicious in dungeon dungeon meshi ダンジョン飯', 'ダンジョン飯'),
-    series('demon', 'Demon Slayer: Kimetsu no Yaiba', 'demon slayer: kimetsu no yaiba 鬼滅の刃 kny', '鬼滅の刃'),
+    series('demon', 'Demon Slayer: Kimetsu no Yaiba', 'demon slayer: kimetsu no yaiba 鬼滅の刃 kny kimetsu no yaiba: kyoudai no kizuna', '鬼滅の刃'),
     series('dnote', 'Death Note', 'death note デスノート', 'DEATH NOTE'),
     series('onepiece', 'ONE PIECE', 'one piece ワンピース', 'ONE PIECE'),
     series('opm', 'One-Punch Man', 'one-punch man ワンパンマン one punch man', 'ワンパンマン'),
@@ -90,17 +92,42 @@ describe('the filter and the order', () => {
     expect(sameName('Haikyuu!!', 'HAIKYU!!')).toBe(false);
   });
 
-  it('reads no synonym: a name only in searchText finds nothing (RM59)', () => {
-    expect(ids('kny')).toEqual([]);
+  it('reads no long synonym: a name only in searchText finds nothing (RM59); "kny" finds by initials (RM60)', () => {
+    expect(ids('kyoudai')).toEqual([]);
+    expect(ids('kny')).toEqual(['demon']);
   });
 
   it("shows the native title, then the romanized, each unless it is the English again", () => {
-    expect(subtextOf({ title: 'Attack on Titan', nativeTitle: '進撃の巨人', romanizedTitle: 'Shingeki no Kyojin' })).toBe('進撃の巨人 · Shingeki no Kyojin');
+    expect(subtextOf({ title: 'Attack on Titan', nativeTitle: '進撃の巨人', romanizedTitle: 'Shingeki no Kyojin' })).toBe('Shingeki no Kyojin · 進撃の巨人');
     expect(subtextOf({ title: 'Naruto', nativeTitle: 'NARUTO -ナルト-', romanizedTitle: 'NARUTO' })).toBe('NARUTO -ナルト-');
     expect(subtextOf({ title: 'One-Punch Man', nativeTitle: 'ワンパンマン', romanizedTitle: 'One Punch Man' })).toBe('ワンパンマン');
     expect(subtextOf({ title: 'Attack on Titan', nativeTitle: '進撃の巨人' })).toBe('進撃の巨人');
     expect(subtextOf({ title: 'Death Note', nativeTitle: 'DEATH NOTE' })).toBeNull();
     expect(subtextOf({ title: 'Bravo', nativeTitle: null })).toBeNull();
+  });
+
+  it('matches an abbreviation by the initials of consecutive words, three letters or more (RM60)', () => {
+    expect(initialsRanges('Dragon Ball Z', 'dbz')).toEqual([[0, 1], [7, 8], [12, 13]]);
+    expect(initialsRanges('Hunter x Hunter (2011)', 'hxh')).toEqual([[0, 1], [7, 8], [9, 10]]);
+    expect(initialsRanges('Demon Slayer: Kimetsu no Yaiba', 'kny')).toEqual([[14, 15], [22, 23], [25, 26]]);
+    expect(initialsRanges('Attack on Titan', 'at')).toBeNull(); // two letters match too much
+    expect(initialsRanges('Attack on Titan', 'att')).toBeNull(); // not consecutive initials
+  });
+
+  it('ranks an abbreviation after "starts with" and lights its letters, a short form too (RM60)', () => {
+    const dbz = series('dbz', 'Dragon Ball Z');
+    const dbzRow = series('dbzrow', 'Dbz Fan Club'); // starts with "dbz": first
+    const jjk = { ...series('jjk', 'JUJUTSU KAISEN', undefined, '呪術廻戦', 'Jujutsu Kaisen'), shortNames: ['JJK'] } as AnimeSeries;
+    expect(filterCatalog([dbz, dbzRow].sort(byTitle), 'dbz').map((s) => s.id)).toEqual(['dbzrow', 'dbz']);
+    expect(filterCatalog([jjk], 'jjk').map((s) => s.id)).toEqual(['jjk']);
+    const aot = { ...series('aot', 'Attack on Titan'), shortNames: ['AoT'] } as AnimeSeries;
+    const ace = series('ace', 'Ace of the Diamond'); // its initials happen to be a-o-t
+    expect(filterCatalog([ace, aot], 'aot').map((s) => s.id)).toEqual(['aot', 'ace']);
+    expect(matchesOf(jjk, 'jjk').title).toEqual([[0, 1], [2, 3], [8, 9]]);
+    expect(filterCatalog([jjk], 'jjk', 'english')).toEqual([]); // English only reads no short form
+    const kny = series('kny', 'Demon Slayer', undefined, '鬼滅の刃', 'Kimetsu no Yaiba');
+    expect(filterCatalog([kny], 'kny').map((s) => s.id)).toEqual(['kny']); // the romaji's initials
+    expect(matchesOf(kny, 'kny').sub).toEqual([[0, 1], [8, 9], [11, 12]]);
   });
 
   it('marks only the display title’s own match', () => {

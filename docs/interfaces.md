@@ -58,8 +58,9 @@ What a person picks as a "theme" is one entry of the registry: an interface and 
   Its state: the query, whether search is active, the names setting (`english` or `all names`, kept in the browser;
   RM56), the focused series and the open series, each **by series id,
   never by index**, so a switch of interface keeps your place. Its derived list: the catalog filtered by the query
-  (every name the series answers to, ranked: the title starting with the query, an article skipped, then a word of it,
-  then anywhere in it, then another name; RM56), each title's matched ranges, the sort the interface asks for.
+  (the English, romanized and native titles, ranked: the title starting with the query, an article skipped, then an
+  abbreviation (a short form, then the initials of consecutive words; RM60), then a word of it, then anywhere in it,
+  then the other names; RM56, RM59), each title's matched ranges, the sort the interface asks for.
   Its commands: set the query, activate and leave search, move the focus by n, focus a series, open, close, and
   the Esc ladder (below). An interface hands the browser its moves (`CatalogView`: move the focus one series, open
   the focused one, close) and the browser runs the keys; built at RM47, all but focusing a series by id, which

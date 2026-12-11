@@ -61,15 +61,78 @@ const nameKey = (name: string) => name.toLowerCase().replace(/[^\p{L}\p{N}]/gu, 
 export const sameName = (a: string, b: string) => nameKey(a) === nameKey(b);
 
 /**
- * The row's second line (RM56, RM59): the anime's native title in its own script, then ` · ` and its romanized title,
- * each left out when it is the English title again (or, for the romanized, the native one); null when neither shows.
+ * The row's second line (RM56, RM59): the romanized title, then ` · ` and the native title in its own script (romaji
+ * first, my yes of 2026-12-10: the name most can read and type leads), each left out when it is the English title
+ * again (or, for the native, the romanized one); null when neither shows.
  */
 export const subtextOf = (s: Pick<AnimeSeries, 'title' | 'nativeTitle' | 'romanizedTitle'>) => {
   const parts: string[] = [];
-  if (s.nativeTitle && !sameName(s.nativeTitle, s.title)) parts.push(s.nativeTitle);
   const r = s.romanizedTitle;
-  if (r && !sameName(r, s.title) && !(s.nativeTitle && sameName(r, s.nativeTitle))) parts.push(r);
+  if (r && !sameName(r, s.title)) parts.push(r);
+  if (s.nativeTitle && !sameName(s.nativeTitle, s.title) && !(r && sameName(r, s.nativeTitle))) parts.push(s.nativeTitle);
   return parts.length ? parts.join(' · ') : null;
+};
+
+/** A run of letters or digits in a name, with where it starts. */
+const wordsOf = (name: string) => [...name.matchAll(/[\p{L}\p{N}]+/gu)].map((m) => ({ at: m.index ?? 0, w: m[0] }));
+/** A query an abbreviation can be: three to eight letters or digits, no space (fewer matches too much). */
+const ABBREVIATION = /^[\p{L}\p{N}]{3,8}$/u;
+
+/**
+ * Where a query matches a name by its initials (RM60, my yes of 2026-12-10: "dbz" lights the D, B and Z of Dragon
+ * Ball Z): each character the first of one word, the words one after another, anywhere in the name; null otherwise.
+ */
+export const initialsRanges = (name: string, q: string): [number, number][] | null => {
+  if (!ABBREVIATION.test(q)) return null;
+  const words = wordsOf(name);
+  for (let s = 0; s + q.length <= words.length; s++) {
+    let ok = true;
+    for (let k = 0; k < q.length && ok; k++) ok = words[s + k].w[0].toLowerCase() === q[k];
+    if (ok) return Array.from({ length: q.length }, (_, k) => [words[s + k].at, words[s + k].at + 1] as [number, number]);
+  }
+  return null;
+};
+
+/**
+ * Where a short form's letters stand in a name, in order (a short form the initials cannot explain: "jjk" in
+ * JUJUTSU KAISEN lights J, J, K), the first occurrence of each after the last; null when they are not all there.
+ */
+const lettersRanges = (name: string, q: string): [number, number][] | null => {
+  const t = name.toLowerCase();
+  const out: [number, number][] = [];
+  let from = 0;
+  for (const c of q) {
+    const i = t.indexOf(c, from);
+    if (i < 0) return null;
+    out.push([i, i + 1]);
+    from = i + 1;
+  }
+  return out;
+};
+
+/** A series' short forms the query is (AniList's short synonyms, "JJK", "HxH"), case aside; the digits may follow. */
+const isShortForm = (s: Pick<AnimeSeries, 'shortNames'>, q: string) =>
+  ABBREVIATION.test(q) && !!s.shortNames?.some((n) => n.toLowerCase() === q);
+
+/** How a query matches one name, as the ranges to light: its run of letters, else its initials. */
+export const nameRanges = (name: string | null | undefined, q: string): [number, number][] | null => {
+  if (!name || !q) return null;
+  const r = matchRange(name, q);
+  return r ? [r] : initialsRanges(name, q);
+};
+
+/**
+ * What a query lights on a series (RM60): on the title, its run of letters, its initials, or the letters of a short
+ * form the series is known by; on the subtext (all names only), the same, so a romaji match (kny: Kimetsu no Yaiba)
+ * shows where it matched.
+ */
+export const matchesOf = (s: AnimeSeries, q: string, names: Names = 'all') => {
+  if (!q) return { title: null, sub: null };
+  const sub = names === 'english' ? null : subtextOf(s);
+  const short = names === 'all' && isShortForm(s, q);
+  const title = nameRanges(s.title, q) ?? (short ? lettersRanges(s.title, q) : null);
+  const subR = sub ? (nameRanges(sub, q) ?? (short && !title ? lettersRanges(sub, q) : null)) : null;
+  return { title, sub: subR };
 };
 
 const ARTICLE = /^(a|an|the)\s+/;
@@ -98,16 +161,20 @@ export const filterCatalog = (series: AnimeSeries[], q: string, names: Names = '
   if (!q) return series;
   const ranked: { s: AnimeSeries; rank: number }[] = [];
   for (const s of series) {
+    // the title: starts with (0), an abbreviation (1: its initials, or a short form the series is known by; RM60), a
+    // word starts with it (2), anywhere (3); English only searches the English title alone (RM56, my ruling of
+    // 2026-12-10); every name: the native and the romanized titles too (4), and a short form; no other synonym (RM59)
     const tier = titleTier(s.title, q);
-    // English only: the English title alone is searched (RM56, my ruling of 2026-12-10); every name: the native and
-    // the romanized titles too, and no other name (RM59: the synonyms in searchText stay stored, unread; RM60)
+    // a short form fans use ranks above initials that happen to fit ("aot": Attack on Titan, then Ace of the Diamond)
+    const short = names === 'all' && isShortForm(s, q);
+    const initials = initialsRanges(s.title, q) || (names === 'all' && initialsRanges(s.romanizedTitle ?? '', q));
     const other =
       names === 'english'
         ? -1
         : s.nativeTitle?.toLowerCase().includes(q) || s.romanizedTitle?.toLowerCase().includes(q)
-          ? 3
+          ? 4
           : -1;
-    const rank = tier ?? other;
+    const rank = tier === 0 ? 0 : short ? 1 : initials ? 1.5 : tier != null ? tier + 1 : other;
     if (rank >= 0) ranked.push({ s, rank });
   }
   return ranked.sort((a, b) => a.rank - b.rank).map((r) => r.s); // Array.prototype.sort is stable
