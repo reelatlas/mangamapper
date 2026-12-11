@@ -19,11 +19,11 @@ import {
 // The catalog browser's shared logic (docs/interfaces.md §3 and §4; RM47): the filter, the order, the Esc ladder
 // and the keys, read through a stand-in view that records what the browser asked of it.
 
-const series = (id: string, title: string, searchText?: string, nativeTitle: string | null = null): AnimeSeries =>
-  ({ id, title, searchText, nativeTitle, status: 'finished', episodes: [] }) as unknown as AnimeSeries;
+const series = (id: string, title: string, searchText?: string, nativeTitle: string | null = null, romanizedTitle: string | null = null): AnimeSeries =>
+  ({ id, title, searchText, nativeTitle, romanizedTitle, status: 'finished', episodes: [] }) as unknown as AnimeSeries;
 
 const CATALOG = [
-  series('h', 'Higurashi: When They Cry', 'higurashi no naku koro ni ひぐらしのなく頃に'),
+  series('h', 'Higurashi: When They Cry', 'higurashi no naku koro ni ひぐらしのなく頃に', 'ひぐらしのなく頃に', 'Higurashi no Naku Koro ni'),
   series('t10', 'Toriko 10'),
   series('t2', 'Toriko 2'),
   series('a', 'akira'),
@@ -53,7 +53,7 @@ describe('the filter and the order', () => {
     series('dnote', 'Death Note', 'death note デスノート', 'DEATH NOTE'),
     series('onepiece', 'ONE PIECE', 'one piece ワンピース', 'ONE PIECE'),
     series('opm', 'One-Punch Man', 'one-punch man ワンパンマン one punch man', 'ワンパンマン'),
-    series('higurashi', 'When They Cry', 'when they cry higurashi no naku koro ni ひぐらしのなく頃に', 'ひぐらしのなく頃に'),
+    series('higurashi', 'When They Cry', 'when they cry higurashi no naku koro ni ひぐらしのなく頃に', 'ひぐらしのなく頃に', 'Higurashi no Naku Koro ni'),
   ].sort(byTitle);
   const ids = (q: string) => filterCatalog(REAL, normalizeQuery(q)).map((s) => s.id);
 
@@ -90,7 +90,14 @@ describe('the filter and the order', () => {
     expect(sameName('Haikyuu!!', 'HAIKYU!!')).toBe(false);
   });
 
-  it("shows the native title under the row unless it is the English again", () => {
+  it('reads no synonym: a name only in searchText finds nothing (RM59)', () => {
+    expect(ids('kny')).toEqual([]);
+  });
+
+  it("shows the native title, then the romanized, each unless it is the English again", () => {
+    expect(subtextOf({ title: 'Attack on Titan', nativeTitle: '進撃の巨人', romanizedTitle: 'Shingeki no Kyojin' })).toBe('進撃の巨人 · Shingeki no Kyojin');
+    expect(subtextOf({ title: 'Naruto', nativeTitle: 'NARUTO -ナルト-', romanizedTitle: 'NARUTO' })).toBe('NARUTO -ナルト-');
+    expect(subtextOf({ title: 'One-Punch Man', nativeTitle: 'ワンパンマン', romanizedTitle: 'One Punch Man' })).toBe('ワンパンマン');
     expect(subtextOf({ title: 'Attack on Titan', nativeTitle: '進撃の巨人' })).toBe('進撃の巨人');
     expect(subtextOf({ title: 'Death Note', nativeTitle: 'DEATH NOTE' })).toBeNull();
     expect(subtextOf({ title: 'Bravo', nativeTitle: null })).toBeNull();

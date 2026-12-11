@@ -23,8 +23,8 @@ const kept = (q: string) => {
     if (t.split(/[\s\-:;.,!?'"()[\]/☆×]/).some((w) => w.startsWith(q) && w)) return 1;
     if (t.includes(q)) return 2;
     const row = PUBLIC.find((s) => s.title === title)!;
-    if (String(row.title_native ?? '').toLowerCase().includes(q)) return 3;
-    return String(row.search_text).includes(q) ? 4 : -1;
+    // the native and the romanized titles, never the synonyms (RM59)
+    return String(row.title_native ?? '').toLowerCase().includes(q) || String(row.title_romanized ?? '').toLowerCase().includes(q) ? 3 : -1;
   };
   return TITLES.map((t) => ({ t, r: rank(t) }))
     .filter((x) => x.r >= 0)

@@ -11,6 +11,7 @@ import { EpisodeList } from './EpisodeList';
 import { TypeBadge, type TypeBadgeKind } from './TypeBadge';
 import { StatusChip } from './StatusChip';
 import { subtextOf } from '@/hooks/useCatalogBrowser';
+import { langOf, originLine } from '@/lib/origins';
 import { MinimapToggle, useMinimapPref } from './MinimapToggle';
 
 interface AnimeCardProps {
@@ -170,8 +171,13 @@ export const AnimeCard = ({ anime: listItem, onClose }: AnimeCardProps) => {
                       {anime.title}
                     </div>
                     <div className="text-xs text-muted-foreground mt-0.5 wrap-break-word">
-                      {subtextOf(anime)}
-                      {years && <span className="whitespace-nowrap">{subtextOf(anime) ? ' · ' : ''}{years}</span>}
+                      <span lang={langOf(anime.originCountry)}>{subtextOf(anime)}</span>
+                      {[years, originLine(anime, mapping?.sourceType)].filter(Boolean).map((part, i) => (
+                        <span key={i} className="whitespace-nowrap">
+                          {subtextOf(anime) || i > 0 ? ' · ' : ''}
+                          {part}
+                        </span>
+                      ))}
                     </div>
                   </div>
                 </div>

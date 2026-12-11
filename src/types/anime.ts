@@ -104,6 +104,11 @@ export interface AnimeSeries {
   // the anime's title in its own language and script (Japanese, Chinese, Korean: AniList's `native`); null when
   // the catalog has none (RM56: "native", not Japanese only, my ruling of 2026-12-10)
   nativeTitle: string | null;
+  // RM59: the title in Latin letters (romaji, pinyin), and the anime's and its source work's countries (ISO 3166-1
+  // alpha-2); null when the catalog has none
+  romanizedTitle?: string | null;
+  originCountry?: string | null;
+  sourceOriginCountry?: string | null;
   coverImage: string;
   currentEpisode: number;
   totalEpisodes: number | null;

@@ -7,6 +7,10 @@ layer(base);
    glyphs it shows, and `swap` never holds the first paint. Chinese and Korean fall to the device's own font. */
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;600&display=swap')
 layer(base);
+/* Korean (RM59): IBM Plex Sans KR, the same family, ready for a native title in hangul; sliced like the Japanese, so
+   no byte loads until a hangul character shows. Chinese: :lang() rules at the end of this file. */
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600&display=swap')
+layer(base);
 /* Tailwind reads classes only from the app's own source (kit pitfalls K150):
    by default it scans every file git does not ignore, so words in the docs,
    the ingest scripts and their scraped HTML fixtures became built CSS. */
@@ -132,10 +136,10 @@ layer(base);
 
   --font-sans:
     IBM Plex Mono, JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco,
-    Consolas, 'IBM Plex Sans JP', monospace;
+    Consolas, 'IBM Plex Sans JP', 'IBM Plex Sans KR', monospace;
   --font-mono:
     IBM Plex Mono, JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco,
-    Consolas, Liberation Mono, Courier New, 'IBM Plex Sans JP', monospace;
+    Consolas, Liberation Mono, Courier New, 'IBM Plex Sans JP', 'IBM Plex Sans KR', monospace;
 }
 
 /*
@@ -478,4 +482,15 @@ layer(base);
   to {
     opacity: 0;
   }
+}
+
+/* A native title in Chinese draws its characters in Chinese forms, not the Japanese font's (RM59): the element carries
+   its language (lib/origins.ts#langOf, from the anime's country), and these name IBM Plex Sans SC and TC, the family's
+   Chinese, first. They are not on Google Fonts (refused, 2026-12-10), so until the app hosts them the device's own
+   Chinese font draws; no title in the catalog is Chinese today. */
+:lang(zh-Hans) {
+  font-family: 'IBM Plex Mono', 'IBM Plex Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+}
+:lang(zh-Hant) {
+  font-family: 'IBM Plex Mono', 'IBM Plex Sans TC', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', sans-serif;
 }

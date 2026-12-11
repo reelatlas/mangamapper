@@ -5,6 +5,7 @@ import { AnimeSeries } from '@/types/anime';
 import { AnimeCard } from '@/components/AnimeCard';
 import { StatusChip } from '@/components/StatusChip';
 import { matchRange, subtextOf, type CatalogBrowser, type CatalogView } from '@/hooks/useCatalogBrowser';
+import { langOf } from '@/lib/origins';
 
 // ─── lab-tuned constants — rulings, not suggestions ─────────────────────────
 // flat_basis_v1 (Rolodex Lab aac0a3db) · takeover_v1 (Expand Lab 1a9ff4ed) ·
@@ -692,6 +693,7 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
                   tracking and color, so the focus's emphasis on the row stays on the title */}
               <span
                 className="col-start-2 row-start-2 min-w-0 overflow-hidden text-ellipsis text-label font-normal tracking-normal text-muted-foreground opacity-0 lg:col-start-3"
+                lang={langOf(s.originCountry)}
                 dangerouslySetInnerHTML={{ __html: subHTML(s) }}
               />
             </div>

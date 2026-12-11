@@ -22,6 +22,10 @@ export type SeriesRow = {
   id: string;
   title: string;
   title_native: string | null;
+  /** RM59: the title in Latin letters, and the anime's and its source's countries (ISO 3166-1 alpha-2) */
+  title_romanized: string | null;
+  origin_country: string | null;
+  source_origin_country: string | null;
   cover_url: string | null;
   status: string;
   source_type: string | null;
@@ -49,7 +53,7 @@ export type SeriesRow = {
 };
 
 export const SERIES_COLS =
-  'id, title, title_native, cover_url, status, source_type, source_relation, manga_status, manga_anilist_id, aired_episodes, total_episodes, total_volumes, total_chapters, manga_start_volume, manga_start_chapter, popularity, genres, synopsis_html, external_links, search_text, latest_known_chapters, mapping_mode, franchise_id, visibility';
+  'id, title, title_native, title_romanized, origin_country, source_origin_country, cover_url, status, source_type, source_relation, manga_status, manga_anilist_id, aired_episodes, total_episodes, total_volumes, total_chapters, manga_start_volume, manga_start_chapter, popularity, genres, synopsis_html, external_links, search_text, latest_known_chapters, mapping_mode, franchise_id, visibility';
 
 export type EpisodeRow = { number: number; title: string; type: string; air_date: string | null; format?: string | null };
 export type AnchorRow = { episode: number; volume: number | null; chapter: number; start_chapter: number | null };
@@ -192,6 +196,9 @@ export const toAnimeSeries = (
   id: row.id,
   title: row.title,
   nativeTitle: row.title_native,
+  romanizedTitle: row.title_romanized ?? null,
+  originCountry: row.origin_country ?? null,
+  sourceOriginCountry: row.source_origin_country ?? null,
   coverImage: row.cover_url ?? '',
   currentEpisode: row.aired_episodes,
   totalEpisodes: row.total_episodes,

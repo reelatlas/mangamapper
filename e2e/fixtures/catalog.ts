@@ -8,6 +8,9 @@ const series = (id: string, title: string, over: Row): Row => ({
   id,
   title,
   title_native: null,
+  title_romanized: null,
+  origin_country: 'JP',
+  source_origin_country: 'JP',
   cover_url: '/favicon.png',
   status: 'finished',
   source_type: 'manga',
@@ -46,7 +49,7 @@ export const ANSWERS = {
 
 export const SERIES: Row[] = [
   series('alpha', 'Alpha Chronicle', {
-    title_native: 'アルファ年代記', manga_anilist_id: 9001, total_volumes: 12, total_chapters: 120,
+    title_native: 'アルファ年代記', title_romanized: 'Arufa Nendaiki', manga_anilist_id: 9001, total_volumes: 12, total_chapters: 120,
     latest_known_chapters: 120, popularity: 900, search_text: 'alpha chronicle アルファ年代記',
   }),
   series('bravo', 'Bravo Complete', {

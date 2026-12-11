@@ -61,11 +61,16 @@ const nameKey = (name: string) => name.toLowerCase().replace(/[^\p{L}\p{N}]/gu, 
 export const sameName = (a: string, b: string) => nameKey(a) === nameKey(b);
 
 /**
- * The row's second line (RM56): the anime's native title in its own script, left out when it is the English title
- * again. The romaji joins it after ` · ` once the catalog stores it (RM59).
+ * The row's second line (RM56, RM59): the anime's native title in its own script, then ` · ` and its romanized title,
+ * each left out when it is the English title again (or, for the romanized, the native one); null when neither shows.
  */
-export const subtextOf = (s: Pick<AnimeSeries, 'title' | 'nativeTitle'>) =>
-  s.nativeTitle && !sameName(s.nativeTitle, s.title) ? s.nativeTitle : null;
+export const subtextOf = (s: Pick<AnimeSeries, 'title' | 'nativeTitle' | 'romanizedTitle'>) => {
+  const parts: string[] = [];
+  if (s.nativeTitle && !sameName(s.nativeTitle, s.title)) parts.push(s.nativeTitle);
+  const r = s.romanizedTitle;
+  if (r && !sameName(r, s.title) && !(s.nativeTitle && sameName(r, s.nativeTitle))) parts.push(r);
+  return parts.length ? parts.join(' · ') : null;
+};
 
 const ARTICLE = /^(a|an|the)\s+/;
 const WORD_START = /[\s\-:;.,!?'"()[\]/☆×]/;
@@ -85,8 +90,8 @@ export const titleTier = (title: string, q: string): 0 | 1 | 2 | null => {
 
 /**
  * The series a query keeps, best match first (RM56): the title starting with the query, then a word of it, then
- * anywhere in it, then a match in another name the series answers to (its native title, then `searchText`: romaji,
- * English and native names), so "higurashi", "when they cry" and "ひぐらしのなく頃に" all land. Within a rank the
+ * anywhere in it, then a match in its native or its romanized title (RM59), so "higurashi", "when they cry" and
+ * "ひぐらしのなく頃に" all land. Within a rank the
  * order given is kept (A to Z by default), so ranking never reorders equals.
  */
 export const filterCatalog = (series: AnimeSeries[], q: string, names: Names = 'all') => {
@@ -94,8 +99,14 @@ export const filterCatalog = (series: AnimeSeries[], q: string, names: Names = '
   const ranked: { s: AnimeSeries; rank: number }[] = [];
   for (const s of series) {
     const tier = titleTier(s.title, q);
-    // English only: the English title alone is searched (RM56, my ruling of 2026-12-10)
-    const other = names === 'english' ? -1 : s.nativeTitle?.toLowerCase().includes(q) ? 3 : s.searchText?.includes(q) ? 4 : -1;
+    // English only: the English title alone is searched (RM56, my ruling of 2026-12-10); every name: the native and
+    // the romanized titles too, and no other name (RM59: the synonyms in searchText stay stored, unread; RM60)
+    const other =
+      names === 'english'
+        ? -1
+        : s.nativeTitle?.toLowerCase().includes(q) || s.romanizedTitle?.toLowerCase().includes(q)
+          ? 3
+          : -1;
     const rank = tier ?? other;
     if (rank >= 0) ranked.push({ s, rank });
   }
