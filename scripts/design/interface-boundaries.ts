@@ -12,12 +12,32 @@ const ROOT = resolve(import.meta.dirname, '../..');
 const INTERFACES = resolve(ROOT, 'src/interfaces');
 const REGISTRY = /^registry(\.ts)?$/;
 
-/** Where a path sits under src/interfaces/: outside, the registry, or an interface folder's id. */
-function placeOf(path: string): { outside: boolean; folder: string | null } {
+type Place =
+  | { kind: 'outside' } // shared code, anywhere outside src/interfaces/
+  | { kind: 'registry' } // src/interfaces/registry.ts
+  | { kind: 'file'; name: string } // any other file at src/interfaces/'s top level (a test, a stray module)
+  | { kind: 'folder'; name: string }; // an interface's folder, src/interfaces/<id>/
+
+/** Where a path sits under src/interfaces/. */
+function placeOf(path: string): Place {
   const rel = relative(INTERFACES, path);
-  if (rel === '' || rel.startsWith('..') || rel.startsWith(sep)) return { outside: true, folder: null };
+  if (rel === '' || rel.startsWith('..') || rel.startsWith(sep)) return { kind: 'outside' };
   const [first, ...rest] = rel.split(sep);
-  return { outside: false, folder: rest.length ? first : REGISTRY.test(first) ? null : first };
+  if (rest.length) return { kind: 'folder', name: first };
+  return REGISTRY.test(first) ? { kind: 'registry' } : { kind: 'file', name: first };
+}
+
+// The forms an import takes, each read to the path it names: a string; a template (`@/interfaces/${id}/x`), its
+// expressions read as `*`; a glob pattern (`import.meta.glob`), a `!` exclusion skipped.
+type Node = Rule.Node & Record<string, unknown>;
+function pathsOf(node: unknown): string[] {
+  const n = node as { type?: string; value?: unknown; quasis?: { value: { cooked: string } }[]; elements?: unknown[]; literal?: unknown };
+  if (!n || typeof n !== 'object') return [];
+  if (n.type === 'Literal' && typeof n.value === 'string') return [n.value];
+  if (n.type === 'TemplateLiteral' && n.quasis) return [n.quasis.map((q) => q.value.cooked).join('*')];
+  if (n.type === 'ArrayExpression' && n.elements) return n.elements.flatMap(pathsOf).filter((p) => !p.startsWith('!'));
+  if (n.type === 'TSLiteralType') return pathsOf(n.literal);
+  return [];
 }
 
 const rule: Rule.RuleModule = {
@@ -28,27 +48,46 @@ const rule: Rule.RuleModule = {
     messages: {
       outside: 'Outside src/interfaces/ only the registry is imported (src/interfaces/registry.ts), not {{target}}.',
       sibling: 'The interface {{from}} never imports another interface ({{to}}): shared code lives outside both.',
+      topLevel:
+        'src/interfaces/{{from}} is a file beside the registry, not an interface: it never imports an interface ' +
+        '({{to}}). Only the registry and the interfaces\' folders live in src/interfaces/; shared code lives outside it.',
     },
   },
   create(context) {
-    const from = placeOf(resolve(context.filename));
-    const check = (node: Rule.Node, source: unknown) => {
-      if (typeof source !== 'string') return;
-      let target: string;
-      if (source.startsWith('@/')) target = resolve(ROOT, 'src', source.slice(2));
-      else if (source.startsWith('.')) target = resolve(dirname(resolve(context.filename)), source);
-      else return;
-      const to = placeOf(target);
-      if (to.outside || to.folder === null) return; // shared code, or the registry: open to all
-      if (from.outside) context.report({ node, messageId: 'outside', data: { target: source } });
-      else if (from.folder !== null && from.folder !== to.folder)
-        context.report({ node, messageId: 'sibling', data: { from: from.folder, to: to.folder } });
+    const filename = resolve(context.filename);
+    const from = placeOf(filename);
+    const check = (node: Node, source: unknown) => {
+      for (const path of pathsOf(source)) {
+        let target: string;
+        if (path.startsWith('@/')) target = resolve(ROOT, 'src', path.slice(2));
+        else if (path.startsWith('.')) target = resolve(dirname(filename), path);
+        else continue;
+        const to = placeOf(target);
+        if (to.kind === 'outside' || to.kind === 'registry') continue; // shared code, or the registry: open to all
+        const name = to.name;
+        if (from.kind === 'outside') context.report({ node, messageId: 'outside', data: { target: path } });
+        else if (from.kind === 'file' && to.kind === 'folder')
+          context.report({ node, messageId: 'topLevel', data: { from: from.name, to: name } });
+        else if (from.kind === 'folder' && from.name !== name)
+          context.report({ node, messageId: 'sibling', data: { from: from.name, to: name } });
+      }
+    };
+    const isGlob = (callee: unknown) => {
+      const c = callee as { type?: string; object?: { type?: string }; property?: { name?: string } };
+      return c?.type === 'MemberExpression' && c.object?.type === 'MetaProperty' && c.property?.name === 'glob';
     };
     return {
-      ImportDeclaration: (node) => check(node, node.source.value),
-      ExportNamedDeclaration: (node) => node.source && check(node, node.source.value),
-      ExportAllDeclaration: (node) => check(node, node.source.value),
-      ImportExpression: (node) => node.source.type === 'Literal' && check(node, node.source.value),
+      ImportDeclaration: (node) => check(node as Node, node.source),
+      ExportNamedDeclaration: (node) => node.source && check(node as Node, node.source),
+      ExportAllDeclaration: (node) => check(node as Node, node.source),
+      ImportExpression: (node) => check(node as Node, node.source),
+      // Vite's glob, the registry's own way to its interfaces: the registry's use is open (it is the registry)
+      CallExpression: (node) => isGlob(node.callee) && check(node as Node, node.arguments[0]),
+      // TypeScript's forms, met only when the TypeScript parser reads the file
+      ...({
+        TSImportType: (node: Node) => check(node, node.argument ?? node.source),
+        TSExternalModuleReference: (node: Node) => check(node, node.expression),
+      } as unknown as Rule.RuleListener),
     };
   },
 };

@@ -101,28 +101,45 @@ export const INTERFACE_IDS = Object.keys(INTERFACES) as InterfaceId[];
 export const DEFAULT_INTERFACE: InterfaceId = 'field';
 export const DEFAULT_PALETTE: PaletteId = INTERFACES[DEFAULT_INTERFACE].palettes[0];
 
-// Each interface's component is its folder's `index.tsx` (§5), found by a glob so no interface is imported until it
-// is picked: a chunk of its own, loaded by `loadInterface` before the app first renders (src/main.tsx), as the
-// homepage was when the field was in the main bundle, so no fallback ever shows; React.lazy is the way in when it
-// was not loaded first. The glob is Vite's, written inside a function: the config that reads this file at build time
-// (vite.config.ts) is not transformed by Vite and never calls it.
-const importInterface = (id: InterfaceId) =>
-  import.meta.glob<{ default: ComponentType<InterfaceProps> }>('./*/index.tsx')[`./${id}/index.tsx`]();
-const loaded = new Map<InterfaceId, ComponentType<InterfaceProps>>();
-const lazies = new Map<InterfaceId, LazyExoticComponent<ComponentType<InterfaceProps>>>();
+// Each interface's component is its folder's `index.tsx` (§5). The default is bundled with the page, a static import
+// as the field was before RM48, so every visitor's first render waits on nothing new; any other loads when picked, a
+// chunk of its own (React.lazy, inside the homepage's Suspense). Vite needs a glob's folder written out, so the
+// default's is named here once more, and registry.test.ts holds it to DEFAULT_INTERFACE. The globs sit inside
+// functions: the config that reads this file at build time (vite.config.ts) is not transformed by Vite and never
+// calls them; in the app's build an eager glob is a static import whichever function it is written in.
+const bundled = () =>
+  import.meta.glob<ComponentType<InterfaceProps>>('./field/index.tsx', { eager: true, import: 'default' });
+const loaders = () =>
+  import.meta.glob<{ default: ComponentType<InterfaceProps> }>(['./*/index.tsx', '!./field/index.tsx']);
 
-/** Loads an interface's chunk; once it is in, `interfaceComponent` hands back the component itself. */
-export async function loadInterface(id: InterfaceId): Promise<void> {
-  if (!loaded.has(id)) loaded.set(id, (await importInterface(id)).default);
+/** The folders bundled with the page: the default's alone. */
+export const BUNDLED_FOLDERS = () => Object.keys(bundled());
+
+const lazies = new Map<string, LazyExoticComponent<ComponentType<InterfaceProps>>>();
+
+/**
+ * A lazily loaded interface, one per id while it loads or has loaded. A load that fails is logged with the id and
+ * forgotten, so the next draw (the slot's retry) loads it again instead of failing from a cache.
+ */
+export function lazyInterface(id: string, load: () => Promise<{ default: ComponentType<InterfaceProps> }>) {
+  let c = lazies.get(id);
+  if (!c) {
+    c = lazy(() =>
+      load().catch((error: unknown) => {
+        lazies.delete(id);
+        console.error(`interface ${id} failed to load`, error);
+        throw error;
+      }),
+    );
+    lazies.set(id, c);
+  }
+  return c;
 }
 
-/** An interface's component: the loaded one, else one React.lazy loads on first draw (inside a Suspense). */
+/** An interface's component: the default itself, bundled; any other a lazy one, drawn inside a Suspense. */
 export function interfaceComponent(id: InterfaceId): ComponentType<InterfaceProps> {
-  const done = loaded.get(id);
-  if (done) return done;
-  let c = lazies.get(id);
-  if (!c) lazies.set(id, (c = lazy(() => importInterface(id))));
-  return c;
+  if (id === DEFAULT_INTERFACE) return bundled()[`./${id}/index.tsx`];
+  return lazyInterface(id, () => loaders()[`./${id}/index.tsx`]());
 }
 
 /** The interface the page carries (`data-interface`, set before the first paint), else the default. */
@@ -137,17 +154,21 @@ export const PALETTE_STORAGE_KEY = 'mangamapper:palette';
 export const INTERFACE_STORAGE_KEY = 'mangamapper:interface';
 
 /**
- * The script that sets the palette and the interface before the first paint (kit F24): for each, the stored id when
- * it is one this build knows, else the default. Storage may throw (a private window, a blocked site); the defaults
- * stand then.
+ * The script that sets the interface and the palette before the first paint (kit F24): the stored interface when it
+ * is one this build knows, else the default; then the stored palette when the picked interface allows it, else that
+ * interface's own default palette (§1: a pick is an interface and one of its palettes). Storage may throw (a private
+ * window, a blocked site); the defaults stand then. `interfaces` is the registry's unless a test gives its own.
  */
-export function prepaintScript(): string {
-  const pick = (attr: string, ids: readonly string[], fallback: string, key: string) =>
-    `(function(){var ids=${JSON.stringify(ids)},t=${JSON.stringify(fallback)};` +
-    `try{var s=localStorage.getItem(${JSON.stringify(key)});if(s&&ids.indexOf(s)>=0)t=s;}catch(e){}` +
-    `document.documentElement.setAttribute(${JSON.stringify(attr)},t);})();`;
+export function prepaintScript(
+  interfaces: Record<string, { palettes: readonly string[] }> = INTERFACES,
+  fallback: string = DEFAULT_INTERFACE,
+): string {
+  const allowed = Object.fromEntries(Object.entries(interfaces).map(([id, i]) => [id, i.palettes]));
+  const read = (key: string) => `(function(){try{return localStorage.getItem(${JSON.stringify(key)})}catch(e){return null}})()`;
   return (
-    pick('data-theme', PALETTE_IDS, DEFAULT_PALETTE, PALETTE_STORAGE_KEY) +
-    pick('data-interface', INTERFACE_IDS, DEFAULT_INTERFACE, INTERFACE_STORAGE_KEY)
+    `(function(){var a=${JSON.stringify(allowed)},i=${JSON.stringify(fallback)},` +
+    `s=${read(INTERFACE_STORAGE_KEY)};if(s&&Object.prototype.hasOwnProperty.call(a,s))i=s;` +
+    `var p=a[i][0],t=${read(PALETTE_STORAGE_KEY)};if(t&&a[i].indexOf(t)>=0)p=t;` +
+    `var r=document.documentElement;r.setAttribute('data-interface',i);r.setAttribute('data-theme',p);})();`
   );
 }

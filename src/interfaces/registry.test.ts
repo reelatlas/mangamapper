@@ -2,7 +2,7 @@
 // The palettes are `palettes.test.ts`'s; the browser cases are e2e/interfaces.spec.ts's.
 import { readdirSync, statSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { beforeEach, describe, expect, it } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import {
   DEFAULT_INTERFACE,
   INTERFACES,
@@ -12,9 +12,9 @@ import {
   PALETTES,
   PALETTE_STORAGE_KEY,
   STATUSES,
+  BUNDLED_FOLDERS,
   interfaceComponent,
   keyRefusal,
-  loadInterface,
   pickedInterface,
   prepaintScript,
   type Interface,
@@ -44,11 +44,16 @@ describe.each(INTERFACE_IDS)('the interface %s', (id) => {
     expect(entry.keys.map((k) => keyRefusal(k)).filter(Boolean)).toEqual([]);
   });
 
-  it('has its folder, whose index draws it', async () => {
+  it('has its folder, whose index draws it', () => {
     expect(statSync(resolve(__dirname, id, 'index.tsx')).isFile()).toBe(true);
-    await loadInterface(id);
-    expect(typeof interfaceComponent(id)).toBe('function');
   });
+
+  if (id === DEFAULT_INTERFACE) {
+    it('is bundled with the page, the component itself, never a lazy one', () => {
+      expect(BUNDLED_FOLDERS()).toEqual([`./${id}/index.tsx`]);
+      expect(typeof interfaceComponent(id)).toBe('function');
+    });
+  }
 });
 
 describe("the keymap's table (§4)", () => {
@@ -83,30 +88,67 @@ describe('the interfaces on disk', () => {
 });
 
 describe('the pre-paint script and the picked interface', () => {
-  const run = () => new Function(prepaintScript())();
+  // a registry of two, test-only, so a stored id that is not the default can be told from the default
+  const TWO = {
+    field: { palettes: ['syntax'] },
+    plain: { palettes: ['light', 'syntax'] },
+  } as const;
+  const run = (interfaces?: typeof TWO) => new Function(prepaintScript(interfaces))();
+  const root = document.documentElement;
   beforeEach(() => {
     localStorage.clear();
-    document.documentElement.removeAttribute('data-interface');
+    root.removeAttribute('data-interface');
+    root.removeAttribute('data-theme');
   });
+  afterEach(() => vi.restoreAllMocks());
 
-  it('sets the default interface when nothing is stored, and the page picks it', () => {
+  it('sets the default interface and its default palette when nothing is stored, and the page picks it', () => {
     run();
-    expect(document.documentElement.dataset.interface).toBe(DEFAULT_INTERFACE);
+    expect(root.dataset.interface).toBe(DEFAULT_INTERFACE);
+    expect(root.dataset.theme).toBe(INTERFACES[DEFAULT_INTERFACE].palettes[0]);
     expect(pickedInterface()).toBe(DEFAULT_INTERFACE);
   });
 
-  it('sets a stored interface this build knows', () => {
-    localStorage.setItem(INTERFACE_STORAGE_KEY, INTERFACE_IDS[INTERFACE_IDS.length - 1]);
-    run();
-    expect(document.documentElement.dataset.interface).toBe(INTERFACE_IDS[INTERFACE_IDS.length - 1]);
+  it('sets a stored interface that is not the default, with its own default palette', () => {
+    localStorage.setItem(INTERFACE_STORAGE_KEY, 'plain');
+    run(TWO);
+    expect(root.dataset.interface).toBe('plain');
+    expect(root.dataset.theme).toBe('light');
+  });
+
+  it("keeps a stored palette the picked interface allows, and refuses one it does not", () => {
+    localStorage.setItem(INTERFACE_STORAGE_KEY, 'plain');
+    localStorage.setItem(PALETTE_STORAGE_KEY, 'syntax');
+    run(TWO);
+    expect(root.dataset.theme).toBe('syntax');
+    localStorage.setItem(INTERFACE_STORAGE_KEY, 'field');
+    localStorage.setItem(PALETTE_STORAGE_KEY, 'light');
+    run(TWO);
+    expect([root.dataset.interface, root.dataset.theme]).toEqual(['field', 'syntax']);
+    localStorage.setItem(INTERFACE_STORAGE_KEY, 'plain');
+    localStorage.setItem(PALETTE_STORAGE_KEY, 'no-such-palette');
+    run(TWO);
+    expect([root.dataset.interface, root.dataset.theme]).toEqual(['plain', 'light']);
   });
 
   it('refuses an id it does not know, and so does the page', () => {
+    localStorage.setItem(INTERFACE_STORAGE_KEY, 'toString');
+    run(TWO);
+    expect(root.dataset.interface).toBe(DEFAULT_INTERFACE);
     localStorage.setItem(INTERFACE_STORAGE_KEY, 'no-such-interface');
     run();
-    expect(document.documentElement.dataset.interface).toBe(DEFAULT_INTERFACE);
-    document.documentElement.setAttribute('data-interface', 'toString');
+    expect(root.dataset.interface).toBe(DEFAULT_INTERFACE);
+    root.setAttribute('data-interface', 'toString');
     expect(pickedInterface()).toBe(DEFAULT_INTERFACE);
+  });
+
+  it('sets both defaults when storage throws (a private window, a blocked site)', () => {
+    localStorage.setItem(INTERFACE_STORAGE_KEY, 'plain');
+    vi.spyOn(Storage.prototype, 'getItem').mockImplementation(() => {
+      throw new DOMException('denied', 'SecurityError');
+    });
+    expect(() => run(TWO)).not.toThrow();
+    expect([root.dataset.interface, root.dataset.theme]).toEqual([DEFAULT_INTERFACE, 'syntax']);
   });
 
   it("keeps the interface's key beside the palette's, never the same one", () => {
