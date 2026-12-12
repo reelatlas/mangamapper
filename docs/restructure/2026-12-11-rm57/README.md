@@ -3,7 +3,7 @@
 The page: https://claude.ai/artifact/J14jfBxQKvJHKP1tRD63x4 (local: `index.html`, built with the kit's page kit by
 `python3 -I ~/Projects/claude-kit/tooling/page-kit.py build docs/restructure/2026-12-11-rm57/index.html`).
 
-The shots: `npm run build`, then `npx playwright test -c scripts/design/v1-states.config.ts`, which forces each state
+The shots (the script retired at the tidy of 2026-12-12, its answer shipped; read it at 18ef9a26): `npm run build`, then `npx playwright test -c scripts/design/v1-states.config.ts`, which forces each state
 on the build (Supabase answered from `e2e/fixtures/`; a down database is a 503, offline a refused request, an empty
 catalog an empty table, the crash a text function made to throw) and writes `shots/<state>-<width>.jpg`.
 
