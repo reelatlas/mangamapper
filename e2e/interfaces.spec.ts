@@ -299,6 +299,17 @@ for (const id of TESTED) {
         await expect.poll(async () => (await focused(page)).title).toBe('Foxtrot Rising');
       });
 
+      test('a series opened before the search has filtered stays open as the filter lands (RM57 call 8)', async ({ page }) => {
+        // the search filters 200 ms after the last key (QUERY_DEBOUNCE_MS): a click inside that wait opened the card,
+        // and the late filter, a change of the list, closed it; the open series is kept by id through a filter (§3)
+        await search(page).fill('alpha');
+        await rows(page).filter({ hasText: 'Alpha Chronicle' }).click();
+        await expect(dialog(page)).toBeVisible();
+        await expect.poll(() => titles(page)).toEqual(kept('alpha'));
+        await page.waitForTimeout(400);
+        await expect(dialog(page)).toHaveAttribute('aria-label', 'Alpha Chronicle — series map');
+      });
+
       test('a character typed anywhere opens the search with it (RM56)', async ({ page }) => {
         await settled(page);
         await page.keyboard.press('b');

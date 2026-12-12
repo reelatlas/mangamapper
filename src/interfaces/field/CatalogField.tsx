@@ -366,10 +366,13 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
   useEffect(() => {
     const sc = scrollerRef.current;
     if (!sc) return;
-    // a list remap invalidates everything in flight: a live overlay and
-    // the anims queue. Reset ALL of it or busyRef wedges and openRow goes dead.
+    // a list remap invalidates everything in flight: the anims queue, and an
+    // open series the new list no longer holds. Reset ALL of it or busyRef
+    // wedges and openRow goes dead. An open series the list still holds stays
+    // open, kept by id through a filter (docs/interfaces.md §3): the search's
+    // late filter closed a card clicked inside its 200 ms wait (RM57 call 8).
     busyRef.current = false;
-    setOpenId(null);
+    if (!openRef.current) setOpenId(null);
     setClosing(false);
     const measure = () => {
       // the traveling law's geometry: no top pad (the list anchors to the
