@@ -29,8 +29,8 @@ What a person picks as a "theme" is one entry of the registry: an interface and 
   the build), as the field was before RM48, so every visitor's first render waits on nothing new; any other is a
   chunk of its own, loaded when picked through `React.lazy`. `src/pages/Index.tsx` keeps the data and the browser
   and hands them to the interface (`InterfaceProps`) in a slot: a Suspense under the header, and a boundary that
-  shows `interface_unavailable` when a chunk fails to load, logged with its id, its retry loading it again (the
-  registry forgets a failed load). The field is the first entry: status shipped, palette syntax, no keys of
+  shows `load_view: failed` when a chunk fails to load, logged with its id, its retry loading it again (the
+  registry forgets a failed load), and `draw_list: failed` when the view throws (DS37). The field is the first entry: status shipped, palette syntax, no keys of
   its own, one view (`scroll`).
 - A palette is named for itself (`syntax`, `phosphor`, `duotone`, `blueprint`, `daylight`, `light`, `dark`,
   `contrast`, `shonen`, `seinen`, `scan`, `abyss`), never for an interface, so one palette can serve

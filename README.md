@@ -71,7 +71,7 @@ trigger:
   dispatch-only. The account's shared Actions minutes do not stretch to a
   job per push for a solo repo. Trigger: a second contributor.
 - **No error reporting service.** A render failure hits the app's one
-  `ErrorBoundary`; a failed fetch shows `FetchError`; both log to the
+  `ErrorBoundary`; a failed fetch shows the error card (`ErrorState`); both log to the
   console. Trigger: real traffic.
 - **Scripts are not strict TypeScript.** `src/` is; `scripts/` (51k lines,
   heavy `any` at the HTTP boundaries) is typed per module behind its 335

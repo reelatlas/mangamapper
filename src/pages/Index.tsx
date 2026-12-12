@@ -6,8 +6,9 @@ import { useCatalogList } from '@/hooks/useCatalog';
 import { useCatalogBrowser, type CatalogView } from '@/hooks/useCatalogBrowser';
 import { interfaceComponent, pickedInterface, type InterfaceProps } from '@/interfaces/registry';
 
-// An interface that failed to load (a chunk lost to the network): its own failure state under the header, never the
-// whole page's render_failed; retry draws the slot again, which loads it again (the registry forgets a failed load).
+// An interface that failed to load (a chunk lost to the network, load_view: failed) or threw while drawing (draw_list:
+// failed): its own failure state under the header, never the whole page's draw_page: failed; retry draws the slot
+// again, which loads it again (the registry forgets a failed load).
 class InterfaceBoundary extends Component<{ children: ReactNode; onRetry: () => void }, { failed: boolean; load: boolean }> {
   state = { failed: false, load: false };
   static getDerivedStateFromError(error: unknown) {

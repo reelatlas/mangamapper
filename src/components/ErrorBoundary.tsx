@@ -1,4 +1,4 @@
-// part: new — the render-failure page, composed of Button
+// part: new — the render-failure page, composed of ErrorPage
 import { Component, type ErrorInfo, type ReactNode } from "react";
 import { ErrorPage } from "@/components/ErrorState";
 
@@ -6,8 +6,8 @@ import { ErrorPage } from "@/components/ErrorState";
 // App.tsx (inside BrowserRouter so the recovery link works). Catches render
 // and lifecycle throws from any page; data-fetch failures are NOT throws —
 // those are handled where the query lives (Index, AnimeDetail) through
-// `isError`. Styled like the pages' own `anime_not_found` block so a crash
-// reads as one of the app's states, not a browser default.
+// `isError`. Drawn as the one error card (ErrorPage, draw_page: failed;
+// DS37) so a crash reads as one of the app's states, not a browser default.
 //
 // A class because React still has no hook for componentDidCatch.
 
