@@ -3,7 +3,7 @@
 import { expect, test, type Page } from '@playwright/test';
 import { answer } from './fixtures/postgrest';
 
-type Supabase = 'fixture' | 'down' | 'map-down' | 'offline';
+type Supabase = 'fixture' | 'down' | 'map-down' | 'offline' | 'empty';
 
 /**
  * Serves the page with Supabase answered from the fixture, down (every read a 503), or with only the series page's
@@ -25,6 +25,8 @@ async function serve(page: Page, supabase: Supabase, baseURL: string) {
     if (mode === 'map-down' && /\/rest\/v1\/series\?.*id=eq\./.test(url) && ++rowReads > 1) return route.fulfill(down);
     const a = answer(url, req.method(), req.headers()['accept'] ?? '');
     if (!a) return route.abort('blockedbyclient');
+    if (mode === 'empty' && /\/rest\/v1\/series\b/.test(url))
+      return route.fulfill({ status: 200, headers: { ...a.headers, 'content-range': '*/0' }, body: '[]' });
     return route.fulfill({ status: a.status, headers: a.headers, body: a.body });
   });
   return (next: Supabase) => {
@@ -124,5 +126,23 @@ test.describe('the error card on every page', () => {
     await expect(card(page)).toContainText('fetch_mapping: failed', { timeout: 15_000 });
     await expect(card(page)).toContainText("the chapter map didn't load");
     await expect(page.getByText('Alpha Chronicle').first()).toBeVisible();
+  });
+});
+
+test.describe('nothing to show', () => {
+  test('a search no series answers to says // no_matches and the query (RM57)', async ({ page, baseURL }) => {
+    await serve(page, 'fixture', baseURL!);
+    await page.goto('/');
+    await page.getByRole('textbox', { name: 'search series' }).fill('zzzz');
+    await expect(page.getByText('// no_matches')).toBeVisible();
+    await expect(page.getByText('no results for "zzzz"')).toBeVisible();
+  });
+
+  test('a catalog with no series says // no_series, never no_matches (RM57 call 3)', async ({ page, baseURL }) => {
+    await serve(page, 'empty', baseURL!);
+    await page.goto('/');
+    await expect(page.getByText('// no_series')).toBeVisible();
+    await expect(page.getByText('the catalog is empty')).toBeVisible();
+    await expect(page.getByText('// no_matches')).toHaveCount(0);
   });
 });

@@ -38,7 +38,7 @@ date: `python3 -I ~/Projects/claude-kit/tooling/inventory.py --write`.
 | StepperInput | molecule | Input | new | src/components/StepperInput.tsx |
 | ViewModeToggle | molecule | ToggleGroup | extends ToggleGroup | src/components/library/ViewModeToggle.tsx |
 | AnimeCard | organism | Card, EpisodeList, InlinePositionRow, MappingStrip, MinimapToggle, StatusChip, TypeBadge | extends Card | src/components/AnimeCard.tsx |
-| CatalogField | organism | AnimeCard, StatusChip | new | src/interfaces/field/CatalogField.tsx |
+| CatalogField | organism | AnimeCard, EmptyState, StatusChip | new | src/interfaces/field/CatalogField.tsx |
 | CollectionSection | organism | Button, Card, icons, InlineNewReaderForm, Input, Label, PositionLabel, Select | extends Card | src/components/CollectionSection.tsx |
 | ErrorBoundary | organism | ErrorPage | new | src/components/ErrorBoundary.tsx |
 | ErrorPage | organism | Header | new | src/components/ErrorState.tsx |
@@ -77,7 +77,7 @@ Tokens: src/index.css (98 named values).
 | .text-2xl | Tailwind's default `--text-2xl`; worn 1 time in 1 file | Tailwind's default theme |
 | .text-base | Tailwind's default `--text-base`; worn 4 times in 3 files | Tailwind's default theme |
 | .text-lg | Tailwind's default `--text-lg`; worn 1 time in 1 file | Tailwind's default theme |
-| .text-sm | Tailwind's default `--text-sm`; worn 94 times in 28 files | Tailwind's default theme |
+| .text-sm | Tailwind's default `--text-sm`; worn 93 times in 28 files | Tailwind's default theme |
 | .text-xl | Tailwind's default `--text-xl`; worn 3 times in 1 file | Tailwind's default theme |
 | .text-xs | Tailwind's default `--text-xs`; worn 137 times in 23 files | Tailwind's default theme |
 

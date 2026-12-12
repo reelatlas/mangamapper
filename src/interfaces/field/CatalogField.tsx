@@ -1,4 +1,5 @@
 // part: new — DS25, composed of AnimeCard and StatusChip
+import { EmptyState } from '@/components/ErrorState';
 import { useEffect, useImperativeHandle, useLayoutEffect, useMemo, useRef, useState, type Ref } from 'react';
 import { animate } from 'motion/react';
 import { AnimeSeries } from '@/types/anime';
@@ -753,8 +754,12 @@ export const CatalogField = ({ browser, loading, ref }: CatalogFieldProps) => {
         </div>
       )}
       {!loading && vis.length === 0 && (
-        <div className="absolute inset-0 flex items-center justify-center text-sm text-muted-foreground">
-          // no_matches
+        <div className="absolute inset-0 flex items-center justify-center">
+          {q ? (
+            <EmptyState code="no_matches" line={<>no results for <span className="text-syntax-string">"{q}"</span></>} />
+          ) : (
+            <EmptyState code="no_series" line="the catalog is empty" />
+          )}
         </div>
       )}
 
