@@ -17,7 +17,7 @@
 .control > span { color: var(--soft); font: var(--text-small--font); }
 @media (max-width: 600px) { .control { grid-template-columns: minmax(0, 1fr); } }
 .why { min-height: 1lh; }
-.screen { background: var(--app-background); border-radius: var(--radius-panel); padding: 24px 16px; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 20px; color-scheme: dark; }
+.screen { background: var(--app-background); border-radius: var(--radius-panel); padding: 24px 16px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 28px 20px; color-scheme: dark; }
 .slot { display: grid; gap: 8px; align-content: start; }
 .slot > p { margin: 0; color: var(--app-muted-foreground); font: 12px/1.4 var(--font-body); }
 .err { border: 1px dashed var(--app-border); background: var(--app-card); padding: 24px; font: 14px/20px 'IBM Plex Mono', ui-monospace, Menlo, monospace; color: var(--app-foreground); overflow-wrap: break-word; display: grid; gap: 12px; }
@@ -37,19 +37,20 @@
   <header class="head">
     <div class="head-text">
       <h1>Error wording, four ways</h1>
-      <p class="sub">A lo-fi of the nine errors in the app's own colors and font, to choose a wording, a status color and a retry before anything is redrawn. RM57 round 4, 2026-12-11.</p>
+      <p class="sub">A lo-fi of the nine errors in the app's own colors and font, to choose a wording, a status color and a retry before anything is redrawn. RM57 rounds 4 and 5, 2026-12-11 and 12.</p>
     </div>
   </header>
 
   <section class="panel" aria-labelledby="pick-h">
     <div class="head-text">
       <h2 id="pick-h">Switches</h2>
-      <p class="note">Set to my recommendation. Every card below follows the switches.</p>
+      <p class="note">Set to your picks of 2026-12-12 (call: status, amber, &gt; retry, the line on); the one open is the 404. Every card below follows the switches.</p>
     </div>
     <div class="controls">
       <div class="control"><span id="l-grammar">Wording</span><div class="chips" role="group" aria-labelledby="l-grammar" data-k="grammar"></div></div>
       <div class="control"><span id="l-color">Status color</span><div class="chips" role="group" aria-labelledby="l-color" data-k="color"></div></div>
       <div class="control"><span id="l-act">Retry</span><div class="chips" role="group" aria-labelledby="l-act" data-k="act"></div></div>
+      <div class="control"><span id="l-nf">The 404</span><div class="chips" role="group" aria-labelledby="l-nf" data-k="nf"></div></div>
       <div class="control"><span id="l-line">Line under it</span><div class="chips" role="group" aria-labelledby="l-line" data-k="line"></div></div>
     </div>
     <p class="note why" id="why"></p>
@@ -71,7 +72,7 @@ const STATES = [
   { name: 'The list crashed', call: 'draw_list', st: 'failed', line: 'the list hit a bug', acts: ['retry'] },
   { name: "The list's view failed to load", call: 'load_view', st: 'failed', line: "the view didn't load", acts: ['retry'] },
   { name: 'The page crashed', call: 'draw_page', st: 'failed', line: 'this page hit a bug', acts: ['retry', 'home'] },
-  { name: 'A page that does not exist', call: 'open', st: 'not_found', what: 'page', path: '/no-such-page', line: '', acts: ['home'] },
+  { name: 'A page that does not exist', call: 'open', st: 'not_found', what: 'page', path: '/no-such-page', line: '/no-such-page', acts: ['home'] },
   { name: 'A series failed', call: 'fetch_series', st: 'failed', line: "the series didn't load", acts: ['retry', 'home'] },
   { name: 'A series that does not exist', call: 'fetch_series', st: 'not_found', what: 'series', line: 'no series lives here', acts: ['home'] },
   { name: "A series' chapter map failed", call: 'fetch_mapping', st: 'failed', line: "the chapter map didn't load", acts: ['retry'] },
@@ -82,7 +83,7 @@ const words = (st) => st.replace('_', ' ');
 const GRAMMARS = {
   shell: { label: 'call: status', why: 'How a terminal reports a failed command (cd: no such file or directory: x). No parentheses; the 404 and the missing series say it in the same idiom.',
     head: (s) => s.st === 'not_found'
-      ? r('c-call', s.call) + r('c-p', ': ') + r('c-st', `no such ${s.what}`) + (s.path ? r('c-p', ': ') + r('c-path', s.path) : '')
+      ? r('c-call', s.call) + r('c-p', ': ') + r('c-st', s.what === 'page' ? NF[pick.nf].st : 'none')
       : r('c-call', s.call) + r('c-p', ': ') + r('c-st', words(s.st)) },
   arrow: { label: 'call() → status', why: 'The call and what it returned. The arrow says "and then"; the status reads as a value.',
     head: (s) => r('c-call', s.call) + r('c-p', s.path ? `("` : '()') + (s.path ? r('c-path', s.path) + r('c-p', '")') : '') + r('c-p', ' → ') + r('c-st', s.st) },
@@ -103,10 +104,14 @@ const ACTS = {
   glyph: { label: '↻ retry', f: (a) => (a === 'home' ? '← return_home' : '↻ retry'), why: 'A glyph for each action instead of a prompt.' },
   bracket: { label: '[retry]', f: (a) => `[${a === 'home' ? 'return_home' : 'retry'}]`, why: 'A terminal menu\'s keys, the brackets saying "press this".' },
 };
+const NF = {
+  such: { label: 'no such page', st: 'no such page', why: 'The shell\'s own words for a path that is not there; the path the person typed stands on the line under it, as they typed it.' },
+  none: { label: 'none', st: 'none', why: 'The same word as the missing series, fetch_series: none; the path on the line under it says what was looked for.' },
+};
 const LINES = { on: { label: 'on', why: 'One lowercase phrase, no period, for a reader who does not read code.' }, off: { label: 'off', why: 'The first line alone.' } };
-const SETS = { grammar: GRAMMARS, color: COLORS, act: ACTS, line: LINES };
-const pick = { grammar: 'shell', color: 'amber', act: 'prompt', line: 'on' };
-let last = 'grammar';
+const SETS = { grammar: GRAMMARS, color: COLORS, act: ACTS, line: LINES, nf: NF };
+const pick = { grammar: 'shell', color: 'amber', act: 'prompt', line: 'on', nf: 'such' };
+let last = 'nf';
 for (const [k, set] of Object.entries(SETS)) {
   const box = document.querySelector(`[data-k="${k}"]`);
   box.innerHTML = Object.entries(set).map(([id, o]) => `<button class="chip" type="button" data-id="${id}" aria-pressed="${pick[k] === id}">${e(o.label)}</button>`).join('');
@@ -123,7 +128,7 @@ function draw() {
   screen.style.setProperty('--st', c.v);
   screen.innerHTML = STATES.map((s) => `<div class="slot"><p>${e(s.name)}</p><div class="err" role="img" aria-label="${e(s.name)}">
     <p>${c.bold ? g.head(s).replaceAll('class="c-st"', 'class="c-st bold"') : g.head(s)}</p>
-    ${pick.line === 'on' && s.line ? `<p class="ln">${e(s.line)}</p>` : ''}
+    ${(pick.line === 'on' || s.path) && s.line ? `<p class="ln">${e(s.line)}</p>` : ''}
     <div class="acts">${s.acts.map((x) => `<span>${e(a.f(x))}</span>`).join('')}</div></div></div>`).join('');
   document.getElementById('why').textContent = SETS[last][pick[last]].why;
 }

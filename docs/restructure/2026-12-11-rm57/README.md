@@ -80,3 +80,18 @@ line on or off. The statuses are three words: failed, offline, not found. Checks
 sideways scroll).
 
 Resume: my pick on the four switches; then the branch takes it and only the changed states are shot again.
+
+**Round 5, my picks, the 404 two ways** (2026-12-12, the lo-fi page). My picks on round 4: "call: status", amber,
+"retry w the caret", the line under it on, its messages all good; for the series that does not exist, `fetch_series:
+none` in place of no such series; for the 404, the colon after the status taken off and the path on its own line ("wil
+lit literall read as /no-such-page"). The idea, answered: the path is what the person typed, shown as typed, so
+`/anime/one-pice` reads `/anime/one-pice`. The page sets my picks as its switches and adds one for the 404's status, `no
+such page` (recommended) or `none`; the path stands on the 404's line whether the line is on or off. The cards no longer
+run past their panel at 390 px (`minmax(min(300px, 100%), 1fr)`; measured, the last card's right edge 326 px in a ground
+ending at 342). Checks: the smoke probe over every switch (nine cards each time, the path shown with the line off), the
+page kit's check, a render at 1280 and 390 in both schemes (0 errors), the publish read back by sha256 (8abe48a6…).
+
+Still to rule, said in the reply: the loading line's parentheses (`> fetch_series() ...`); the empty states' lines
+without periods; the sign-in and library errors, which are toasts in sentence case and outside this pass.
+
+Resume: the 404's word; then the branch takes the picks and only the changed states are shot again.
