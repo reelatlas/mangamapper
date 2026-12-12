@@ -300,3 +300,5 @@ Tidied: 2026-12-11 at 721debc0, since the last (fixed 0, for Sean 0, logged 0; R
 
 **Promoted:** `docs/restructure/2026-12-11-rm57/lofi/build.py` and its `template.html`; in the kit: F116 refined (claude-kit 079ee34).
 
+
+Tidied: 2026-12-12 at 64359d6e, since the last (fixed 4, for Sean 0, logged 0; RM57 reached Done: its stale names in four files, DS37 and DS31, the round-1 shot script retired, four lessons with their homes, three carried to the kit at 079ee34)
