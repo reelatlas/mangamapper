@@ -3,7 +3,7 @@
 import { expect, test, type Page } from '@playwright/test';
 import { answer } from './fixtures/postgrest';
 
-type Supabase = 'fixture' | 'down' | 'map-down';
+type Supabase = 'fixture' | 'down' | 'map-down' | 'offline';
 
 /**
  * Serves the page with Supabase answered from the fixture, down (every read a 503), or with only the series page's
@@ -21,6 +21,7 @@ async function serve(page: Page, supabase: Supabase, baseURL: string) {
     if (!/\.supabase\.co\//.test(url)) return route.abort('blockedbyclient');
     const down = { status: 503, contentType: 'application/json', body: '{"message":"unavailable"}' };
     if (mode === 'down') return route.fulfill(down);
+    if (mode === 'offline') return route.abort('internetdisconnected');
     if (mode === 'map-down' && /\/rest\/v1\/series\?.*id=eq\./.test(url) && ++rowReads > 1) return route.fulfill(down);
     const a = answer(url, req.method(), req.headers()['accept'] ?? '');
     if (!a) return route.abort('blockedbyclient');
@@ -51,6 +52,27 @@ test.describe('a catalog that fails', () => {
     await expect(page.getByRole('banner')).toBeVisible();
     set('fixture');
     await card(page).getByRole('button', { name: '> retry' }).click();
+    await expect(card(page)).toHaveCount(0);
+    await expect(page.getByRole('textbox', { name: 'search series' })).toBeVisible();
+  });
+});
+
+test.describe('a visitor offline', () => {
+  test('says fetch_series: offline, and loads the catalog by itself when the network returns (RM57 call 2)', async ({ page, baseURL }) => {
+    const set = await serve(page, 'offline', baseURL!);
+    // the browser's own word on the network, which a test flips: false, then true with an online event
+    await page.addInitScript(() => {
+      (window as unknown as { __online: boolean }).__online = false;
+      Object.defineProperty(Navigator.prototype, 'onLine', { get: () => (window as unknown as { __online: boolean }).__online });
+    });
+    await page.goto('/');
+    await expect(card(page)).toContainText('fetch_series: offline', { timeout: 15_000 });
+    await expect(card(page)).toContainText("the catalog loads when you're back");
+    set('fixture');
+    await page.evaluate(() => {
+      (window as unknown as { __online: boolean }).__online = true;
+      window.dispatchEvent(new Event('online'));
+    });
     await expect(card(page)).toHaveCount(0);
     await expect(page.getByRole('textbox', { name: 'search series' })).toBeVisible();
   });
