@@ -20,6 +20,8 @@ const queryClient = new QueryClient({
   defaultOptions: {
     queries: {
       staleTime: 5 * 60 * 1000,
+      // one retry layer (RM57 call 1): the Supabase client already retries a failed request
+      retry: false,
     },
   },
 });
