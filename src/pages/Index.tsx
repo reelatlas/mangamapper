@@ -1,24 +1,31 @@
-// part: new — page, composed of Header, FetchError and the picked interface
+// part: new — page, composed of Header, ErrorState and the picked interface
 import { Component, Suspense, useRef, useState, type ComponentType, type ReactNode } from 'react';
 import { Header } from '@/components/Header';
-import { FetchError } from '@/components/FetchError';
+import { ErrorState } from '@/components/ErrorState';
 import { useCatalogList } from '@/hooks/useCatalog';
 import { useCatalogBrowser, type CatalogView } from '@/hooks/useCatalogBrowser';
 import { interfaceComponent, pickedInterface, type InterfaceProps } from '@/interfaces/registry';
 
 // An interface that failed to load (a chunk lost to the network): its own failure state under the header, never the
 // whole page's render_failed; retry draws the slot again, which loads it again (the registry forgets a failed load).
-class InterfaceBoundary extends Component<{ children: ReactNode; onRetry: () => void }, { failed: boolean }> {
-  state = { failed: false };
-  static getDerivedStateFromError() {
-    return { failed: true };
+class InterfaceBoundary extends Component<{ children: ReactNode; onRetry: () => void }, { failed: boolean; load: boolean }> {
+  state = { failed: false, load: false };
+  static getDerivedStateFromError(error: unknown) {
+    // a lost chunk is a failed load; any other throw is a bug in the view
+    const load = error instanceof Error && /dynamically imported module|Importing a module script failed|ChunkLoadError/.test(`${error.name} ${error.message}`);
+    return { failed: true, load };
   }
   render() {
     if (!this.state.failed) return this.props.children;
     return (
       <main className="min-h-0 flex-1">
-        <div className="container h-full">
-          <FetchError code="interface_unavailable" onRetry={this.props.onRetry} />
+        {/* the page errors' place: under the header where content starts (ErrorPage's py-16) */}
+        <div className="container py-16">
+          {this.state.load ? (
+            <ErrorState call="load_view" status="failed" line="the view didn't load" onRetry={this.props.onRetry} />
+          ) : (
+            <ErrorState call="draw_list" status="failed" line="the list hit a bug" onRetry={this.props.onRetry} />
+          )}
         </div>
       </main>
     );

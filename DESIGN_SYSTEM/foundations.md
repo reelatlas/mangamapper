@@ -43,6 +43,14 @@ The five-color "syntax highlighting" scale is what makes the app feel like code.
 
 `--status-airing` (a brighter green than `--accent`), `--status-upcoming` (a yellow of its own), `--status-hiatus` (violet, the hue of `--syntax-keyword`, three hues apart from the green and the yellow); finished is `--muted-foreground`. `StatusChip` reads them everywhere; in the field's list a status that is news glows (`status-glow`) and stands at full opacity, finished at half. Each is a contrast pair on the background and the card (`palettes.test.ts`). My words: "turn up the brightness now for upcoming and airing ... upcoming can we make it a yellow".
 
+#### The call status (RM57, 2026-12-12)
+
+`--call-status` is what a failed call came back with, in the error card: `fetch_series: failed`, `fetch_series:
+offline`, `open_page: none`. The amber of `syntax-number`, held as a role of its own so the two can part later; the call
+itself is the foreground, the colon and the phrase under it `muted-foreground`, the actions `primary`. A contrast pair on
+the background and the card (`palettes.test.ts`; 9.9 to 1 on the card). A token DS1 did not have, made on my word: "yes
+give the status its own color".
+
 #### The episode-type palette (SYNTAX_V1, 2026-08-21)
 
 Dedicated `--type-*` tokens; `manga_only` keeps its OWN (`--type-manga`: hatch, band and chip). **Ruling: episode-type encodings use ONLY `--type-*` / `bg-type-*` / `text-type-*` — never the semantic colors** (accent = airing, amber = jump-flash fallback, destructive = error; the old palette borrowed all three and failed protanopia). All 10 pairs are machine-validated for color-vision deficiency; the result stands in the token file's comment. Documented deviation: brighter than the dataviz lightness band (punchy strip fills are the point — standing ruling).

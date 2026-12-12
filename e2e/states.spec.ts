@@ -3,29 +3,104 @@
 import { expect, test, type Page } from '@playwright/test';
 import { answer } from './fixtures/postgrest';
 
-type Supabase = 'fixture' | 'down';
+type Supabase = 'fixture' | 'down' | 'map-down';
 
-/** Serves the page with Supabase answered from the fixture, or down (every read a 503). */
+/**
+ * Serves the page with Supabase answered from the fixture, down (every read a 503), or with only the series page's
+ * chapter map down (its own read of the series row, the page's second, and every read after it). Returns a setter, so
+ * a test can bring the database back before it retries.
+ */
 async function serve(page: Page, supabase: Supabase, baseURL: string) {
+  let mode = supabase;
+  let rowReads = 0;
   await page.route('**/*', async (route) => {
     const req = route.request();
     const url = req.url();
     if (url.startsWith(baseURL)) return route.continue();
     if (/^https:\/\/fonts\.googleapis\.com\//.test(url)) return route.fulfill({ status: 200, contentType: 'text/css', body: '' });
     if (!/\.supabase\.co\//.test(url)) return route.abort('blockedbyclient');
-    if (supabase === 'down') return route.fulfill({ status: 503, contentType: 'application/json', body: '{"message":"unavailable"}' });
+    const down = { status: 503, contentType: 'application/json', body: '{"message":"unavailable"}' };
+    if (mode === 'down') return route.fulfill(down);
+    if (mode === 'map-down' && /\/rest\/v1\/series\?.*id=eq\./.test(url) && ++rowReads > 1) return route.fulfill(down);
     const a = answer(url, req.method(), req.headers()['accept'] ?? '');
     if (!a) return route.abort('blockedbyclient');
     return route.fulfill({ status: a.status, headers: a.headers, body: a.body });
   });
+  return (next: Supabase) => {
+    mode = next;
+  };
 }
+
+const card = (page: Page) => page.getByRole('alert');
 
 test.describe('a catalog that fails', () => {
   test('shows its failure within 15 s, one retry layer (RM57 call 1: was 35 s)', async ({ page, baseURL }) => {
     await serve(page, 'down', baseURL!);
     const t0 = Date.now();
     await page.goto('/');
-    await expect(page.getByRole('alert')).toBeVisible({ timeout: 15_000 });
+    await expect(card(page)).toBeVisible({ timeout: 15_000 });
     expect(Date.now() - t0).toBeLessThan(15_000);
+  });
+
+  test('says fetch_series: failed under the header, and retry loads the catalog once it is back', async ({ page, baseURL }) => {
+    const set = await serve(page, 'down', baseURL!);
+    await page.goto('/');
+    await expect(card(page)).toBeVisible({ timeout: 15_000 });
+    await expect(card(page)).toContainText('fetch_series: failed');
+    await expect(card(page)).toContainText("the catalog didn't load");
+    await expect(page.getByRole('banner')).toBeVisible();
+    set('fixture');
+    await card(page).getByRole('button', { name: '> retry' }).click();
+    await expect(card(page)).toHaveCount(0);
+    await expect(page.getByRole('textbox', { name: 'search series' })).toBeVisible();
+  });
+});
+
+test.describe('the error card on every page', () => {
+  test('an address with no page says open_page: none and the address as typed', async ({ page, baseURL }) => {
+    await serve(page, 'fixture', baseURL!);
+    await page.goto('/animes/one-pice');
+    await expect(card(page)).toContainText('open_page: none');
+    await expect(card(page)).toContainText('/animes/one-pice does not exist');
+    await expect(card(page).getByRole('link', { name: '> return_home' })).toHaveAttribute('href', '/');
+    await expect(page.getByRole('banner')).toBeVisible();
+  });
+
+  test('a page that throws says draw_page: failed, the header kept, with retry and return_home', async ({ page, baseURL }) => {
+    await serve(page, 'fixture', baseURL!);
+    await page.addInitScript(() => {
+      String.prototype.localeCompare = () => {
+        throw new Error('forced');
+      };
+    });
+    await page.goto('/');
+    await expect(card(page)).toContainText('draw_page: failed');
+    await expect(card(page)).toContainText('this page hit a bug');
+    await expect(page.getByRole('banner')).toBeVisible();
+    await expect(card(page).getByRole('button', { name: '> retry' })).toBeVisible();
+    await expect(card(page).getByRole('link', { name: '> return_home' })).toBeVisible();
+  });
+
+  test('a series no id matches says fetch_series: none', async ({ page, baseURL }) => {
+    await serve(page, 'fixture', baseURL!);
+    await page.goto('/anime/no-such-series');
+    await expect(card(page)).toContainText('fetch_series: none');
+    await expect(card(page)).toContainText('no series lives here');
+  });
+
+  test('a series that fails says fetch_series: failed, with retry and return_home', async ({ page, baseURL }) => {
+    await serve(page, 'down', baseURL!);
+    await page.goto('/anime/alpha');
+    await expect(card(page)).toContainText('fetch_series: failed', { timeout: 15_000 });
+    await expect(card(page)).toContainText("the series didn't load");
+    await expect(card(page).getByRole('link', { name: '> return_home' })).toBeVisible();
+  });
+
+  test('a chapter map that fails says fetch_mapping: failed, and the rest of the page stands', async ({ page, baseURL }) => {
+    await serve(page, 'map-down', baseURL!);
+    await page.goto('/anime/alpha');
+    await expect(card(page)).toContainText('fetch_mapping: failed', { timeout: 15_000 });
+    await expect(card(page)).toContainText("the chapter map didn't load");
+    await expect(page.getByText('Alpha Chronicle').first()).toBeVisible();
   });
 });

@@ -1,7 +1,7 @@
-// part: new — the field interface's view (docs/interfaces.md §5), composed of CatalogField, Kbd and FetchError — was the homepage's body
+// part: new — the field interface's view (docs/interfaces.md §5), composed of CatalogField, Kbd and ErrorState — was the homepage's body
 import { Search } from 'lucide-react';
 import { Kbd } from '@/components/Kbd';
-import { FetchError } from '@/components/FetchError';
+import { ErrorState } from '@/components/ErrorState';
 import type { InterfaceProps } from '../registry';
 import { CatalogField } from './CatalogField';
 
@@ -149,7 +149,7 @@ const Field = ({ browser, view, loading, failed, retry }: InterfaceProps) => {
           {failed ? (
             // P5 on the UI side: a failed fetch is a failure state, never an
             // empty catalog that reads as "no series".
-            <FetchError code="catalog_unavailable" onRetry={retry} />
+            <ErrorState call="fetch_series" status="failed" line="the catalog didn't load" onRetry={retry} />
           ) : (
             // remounted when the names setting changes, so every row is styled afresh for it; the place is kept by
             // the browser's focused id

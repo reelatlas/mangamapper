@@ -15,6 +15,7 @@ export const COLOR_ROLES = [
   'type-canon', 'type-mixed', 'type-filler', 'type-manga',
   'syntax-key', 'syntax-string', 'syntax-number', 'syntax-keyword', 'syntax-mark',
   'status-airing', 'status-upcoming', 'status-hiatus',
+  'call-status',
 ] as const;
 export type ColorRole = (typeof COLOR_ROLES)[number];
 
