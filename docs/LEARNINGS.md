@@ -284,14 +284,14 @@ Tidied: 2026-12-11 at 721debc0, since the last (fixed 0, for Sean 0, logged 0; R
 - The search filters 200 ms after the last key; a row clicked inside that wait opened its card, then the filter changed the list, and the field's reset on any list change closed it (RM57 call 8). The reset now keeps an open series the new list still holds, by id (docs/interfaces.md §3).
 - What I do now: a reset on a list change keeps what the new list still holds, and a test clicks inside the wait.
 
-**Promoted:** the effect's comment in `src/interfaces/field/CatalogField.tsx`, the test in `e2e/interfaces.spec.ts` ("stays open as the filter lands"), which failed before the fix; the kit's F79 and docs/interfaces.md §3 already say a place is kept by id, so nothing new there.
+**Promoted:** the effect's comment in `src/interfaces/field/CatalogField.tsx`, the test in `e2e/interfaces.spec.ts` ("stays open as the filter lands"), which failed before the fix; docs/interfaces.md §3 (the open series kept by id through a change of the list, written at the check-in of 2026-12-12); project-only: the kit's F79 keeps a place through a change, and this is its case in one hook.
 
 ### 2026-12-12: Words and colors were settled on switches, not redraws
 
 - Three rounds redrew twelve error states in the app and the wording still moved (my note: "you don't need to redraw everything ... I just need some examples to choose from"); one lo-fi page of the cards, in the app's tokens, with a switch for the wording, the color, the retry and the line, settled it in a round, and the app was drawn once more for the pick.
 - What I do now: a question of words or color goes to a switch page first.
 
-**Promoted:** DS37 (`DESIGN_SYSTEM/parts.md`), the rounds' record `docs/restructure/2026-12-11-rm57/` (`lofi/`); in the kit: sandbox-ux ▸ Medium (claude-kit 079ee34).
+**Promoted:** in the kit: sandbox-ux ▸ Medium (claude-kit 079ee34), the practice's one home; the run's record `docs/restructure/2026-12-11-rm57/` (`lofi/`), and the outcome DS37 (`DESIGN_SYSTEM/parts.md`).
 
 ### 2026-12-12: A template's empty page-kit marker read as a page never built
 
@@ -302,3 +302,10 @@ Tidied: 2026-12-11 at 721debc0, since the last (fixed 0, for Sean 0, logged 0; R
 
 
 Tidied: 2026-12-12 at 64359d6e, since the last (fixed 4, for Sean 0, logged 0; RM57 reached Done: its stale names in four files, DS37 and DS31, the round-1 shot script retired, four lessons with their homes, three carried to the kit at 079ee34)
+
+### 2026-12-12: Offline is its own state, and loads by itself when back
+
+- A visitor offline saw `catalog_unavailable`, the words of a database that is down, and had to press retry once the network came back (RM57 call 2). The field now reads the browser's own word (`navigator.onLine`, `src/hooks/useOnline.ts`): offline says `fetch_series: offline`, "the catalog loads when you're back", and the catalog loads again on the window's `online` event.
+- What I do now: a failed fetch asks the browser whether it is offline before it picks its words.
+
+**Promoted:** `src/hooks/useOnline.ts`, `src/interfaces/field/index.tsx`, the offline test in `e2e/states.spec.ts`, DS37; in the kit: F156 (frontend ▸ Errors and failure states; claude-kit 668d58d).

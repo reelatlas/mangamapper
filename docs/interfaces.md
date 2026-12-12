@@ -57,7 +57,8 @@ What a person picks as a "theme" is one entry of the registry: an interface and 
 - **The catalog browser**, one hook (`useCatalogBrowser`, `src/hooks/useCatalogBrowser.ts`; built at RM47, 2026-12-10), lifted out of `Index.tsx` and `CatalogField.tsx`.
   Its state: the query, whether search is active, the names setting (`english` or `all names`, kept in the browser;
   RM56), the focused series and the open series, each **by series id,
-  never by index**, so a switch of interface keeps your place. Its derived list: the catalog filtered by the query
+  never by index**, so a switch of interface keeps your place, and a change of the list (a filter landing) keeps an
+  open series the new list still holds (RM57 call 8). Its derived list: the catalog filtered by the query
   (the English, romanized and native titles, ranked: the title starting with the query, an article skipped, then an
   abbreviation (a short form, then the initials of consecutive words; RM60), then a word of it, then anywhere in it,
   then the other names; RM56, RM59), each title's matched ranges, the sort the interface asks for.
