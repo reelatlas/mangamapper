@@ -145,4 +145,13 @@ test.describe('nothing to show', () => {
     await expect(page.getByText('the catalog is empty')).toBeVisible();
     await expect(page.getByText('// no_matches')).toHaveCount(0);
   });
+
+  test('a series with no manga says // no_manga in its card, where it showed a dash (RM57 call 7)', async ({ page, baseURL }) => {
+    await serve(page, 'fixture', baseURL!);
+    await page.goto('/');
+    await page.locator('div[role="button"][tabindex="0"]', { hasText: 'Charlie Original' }).click();
+    const dialog = page.getByRole('dialog');
+    await expect(dialog).toHaveAttribute('aria-label', 'Charlie Original — series map');
+    await expect(dialog.getByText('// no_manga')).toBeVisible();
+  });
 });

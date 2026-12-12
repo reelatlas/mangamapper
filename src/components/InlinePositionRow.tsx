@@ -139,8 +139,8 @@ export const InlinePositionRow = ({ anime, mapping, lookup, hasSource }: InlineP
         ) : hasSource ? (
           <span className="text-muted-foreground">// mapping_pending</span>
         ) : (
-          // no source material: the universal null, disabled tone
-          <span className={NULL_TONE}>—</span>
+          // no source material: an anime original, said as a verdict (DS31), never the universal null
+          <span className="text-muted-foreground">// no_manga</span>
         )}
       </div>
       {/* metadata column: baseline-aligned with the values via a hidden label */}
