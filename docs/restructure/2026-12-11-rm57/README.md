@@ -109,3 +109,13 @@ in both schemes (0 errors), the publish read back by sha256 (index.html 58b85d89
 
 Resume: my look on the twelve and the token; then the fixes from the branch, one commit each with a browser test,
 `?force=` taken out.
+
+**Round 7, the fixes** (2026-12-12, main). My words on round 6: the 404's line is whatever wrong address was typed
+("it will just match whatever the wrong url is then say does not exist", yes); no_matches reads `no results for "zzz"`;
+"everything else looks good and ready to go"; "yes give the status its own color and everything else as you
+recommend". Landed on main from `try-error-states`, the `?force=` and `?syntax=` switches left out, one commit each with
+its browser test in `e2e/states.spec.ts` (and the last in `e2e/interfaces.spec.ts`): one retry layer (3bea4705); one
+error card with `--call-status`, FetchError removed (c8cf1056); offline and its own retry (f686dbcc); `// no_series` and
+`// no_matches` (96b5b05c); `// no_manga` (d0346bee); the card kept open through the search's late filter (c7cc8ace;
+its test failed before the fix). RM57 Done; RM64 takes the sign-in and library toasts. The branch `try-error-states`
+is the record of the rounds and is not merged.
