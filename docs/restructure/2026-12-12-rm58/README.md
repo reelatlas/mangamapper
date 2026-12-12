@@ -19,6 +19,7 @@ and stays blind to its own answers until the workers report.
 | wave | who | what | budget |
 |---|---|---|---|
 | 1 gather | 6 workers, Opus 5.5, read-only | one question each, from the code and the live data: (a) the model: every table and column, what kind of fact each holds, what carries its source and state; (b) sources: each one's terms, limits, cadence, what it is trusted for, where two disagree today; (c) the pulls and crons: what runs when, what each may overwrite or delete, with RM68 traced to its cause; (d) validation: every census class, what is mechanical, what is a queue, what nothing checks; (e) finished series: what "pristine" would be as a checklist, tried on five finished series, and the 52 permanence candidates; (f) konomi read beside this repo: shapes, pulls, checks, what each does that the other lacks | 60 tool calls each |
+| 1 gather, the seventh | 1 worker, Opus 5.5, read-only | (g) Lovable: every trace of it in the repo, its config and git history (commits it authored, files it owns, what a push triggers), and the list of what only my dashboards can show; question 11 | 40 tool calls |
 | 1b practice | 2 workers, Opus 5.5 | what the field does: how reference databases hold provenance, confidence and locks (MusicBrainz, Wikidata, OpenStreetMap, AniDB, TheTVDB), and polite-crawl practice (rate limits, conditional requests, terms); by `research-practice` | 50 tool calls each |
 | 2 verify | 3 checkers, a different model than wrote each report | every load-bearing claim re-read at its source: a file and line, a query run again, a page fetched | 40 tool calls each |
 | 3 decide | the session, then me | the answers to the ten questions, numbered calls with a recommendation each; a mock where a call is a shape I judge by eye (the fact model, the lock) | the session |
@@ -27,6 +28,10 @@ and stays blind to its own answers until the workers report.
 
 Estimate for waves 1 to 3: about 2 hours, 1.2 to 1.6 million tokens across agents. A wave that would pass its
 estimate by half stops and reports.
+
+My go, 2026-12-12: "yes ... like your plan so lets keep proceeding as recommended". Wave 1 starts in the next session, from this file.
+
+How the waves are run is the kit's `orchestrate` skill as it stands (six to eight agents a wave, checkers apart from gatherers, files as handoffs). Whether a larger or better form of orchestration would serve (my words: "if we need to create a swarm an even more efficient orchestration ... make sure not to overextend and create mismatches we want to maintain integrity and quality") is the kit's question, claude-kit R44, researched on its own; this run's cost and misses are its first evidence (`docs/runs/depth-log.md` in the kit).
 
 ## Ways in, proven 2026-12-12
 
