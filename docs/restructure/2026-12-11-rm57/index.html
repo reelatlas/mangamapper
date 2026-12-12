@@ -504,10 +504,6 @@ button.chip[aria-pressed="true"] .chip-n { color: inherit; }
 .lang th, .lang td { text-align: left; vertical-align: top; padding: calc(var(--spacing) * 2) calc(var(--spacing) * 3) calc(var(--spacing) * 2) 0; border-bottom: var(--border-hairline); }
 .lang th { color: var(--soft); font-weight: inherit; }
 .lang code { font-family: var(--font-mono); font-size: var(--text-xs); white-space: nowrap; }
-.shots.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.shots.four img { aspect-ratio: 390 / 340; object-fit: cover; object-position: top; }
-.shots.four figcaption code { font-family: var(--font-mono); font-size: var(--text-xs); overflow-wrap: anywhere; }
-@media (max-width: 600px) { .shots.four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .lang-wrap { overflow-x: auto; }
 @media (max-width: 600px) {
   .lang thead { display: none; }
@@ -529,14 +525,14 @@ details.now .shots { margin-top: var(--spacing-gap-tight); opacity: 0.85; }
   <header class="head">
     <div class="head-text">
       <h1>Every V1 state</h1>
-      <p class="sub">Every error and empty state in the one card, redrawn to your notes, then every state as built. Each forced on the app and shot at 1280 and 390 px. RM57, 2026-12-11; the rounds are in the folder's README.</p>
+      <p class="sub">Every error and empty state in the one card, as you picked it, then every state as built. Each forced on the app and shot at 1280 and 390 px. RM57, 2026-12-11; the rounds are in the folder's README.</p>
     </div>
   </header>
 
   <section class="panel" aria-labelledby="err-calls-h">
     <div class="head-text">
       <h2 id="err-calls-h">What to look at</h2>
-      <p class="note">Your notes, drawn. Nothing here is ruled yet; my recommendation first where I have one. Reply by number.</p>
+      <p class="note">Your picks of 2026-12-12, drawn in the app. Only these are left; reply by number.</p>
     </div>
     <ol class="calls" id="err-calls"></ol>
   </section>
@@ -544,17 +540,9 @@ details.now .shots { margin-top: var(--spacing-gap-tight); opacity: 0.85; }
   <section class="panel" aria-labelledby="lang-h" style="margin-top: var(--spacing-gap-panel)">
     <div class="head-text">
       <h2 id="lang-h">One language</h2>
-      <p class="note">A failure: the call that failed, its word in the parentheses, one lowercase line, the actions. Nothing to show: the word as a comment and one quiet line.</p>
+      <p class="note">A failure: the call, a colon, what it came back with (failed, offline, none), one lowercase phrase with no period, the actions. Nothing to show: the word as a comment and one quiet phrase.</p>
     </div>
     <div class="lang-wrap"><table class="lang" id="lang"></table></div>
-  </section>
-
-  <section class="panel" aria-labelledby="nf-h" style="margin-top: var(--spacing-gap-panel)">
-    <div class="head-text">
-      <h2 id="nf-h">The 404's first line, four ways</h2>
-      <p class="note">The path and page_not_found on one line. The same card and line under each; only the first line changes.</p>
-    </div>
-    <div class="shots four" id="nf"></div>
   </section>
 
   <div id="errs"></div>
@@ -619,28 +607,24 @@ const NOTES = [
   ['The series page, /anime/:id', 'Parked (RM55), not part of V1.'],
 ];
 const ERR_CALLS = [
-  { t: 'The 404\'s first line: four ways to write it, shot side by side below the table.',
-    d: 'I recommend open(page_not_found), the same shape as every other error, with the path left to the line under it. The three that put the path in the first line read well, but then the line says the path again; with one of those, the line would be better as "nothing lives here."' },
-  { t: 'The line under the first line: keep it, or drop it.',
-    d: 'Your call by eye. I recommend keeping it: the first line is in the app\'s code voice, and the line is the one place a reader who does not read code is told what happened. Where it adds least is offline and the crashes.' },
-  { t: 'The chapter map\'s word: mapping_unavailable.',
-    d: 'You said fetch_mapping and unavailable. I drew fetch_mapping(mapping_unavailable), the call(word) shape the rest have. The shorter fetch_mapping(unavailable) reads less twice, but would be the one word without its noun.' },
-  { t: 'A search with no match drops what to try.',
-    d: 'Drawn as you said: nothing matches "zzzz". The kit\'s rule is that an empty state says what to try (kit F73); the count above it, 0 of 5 series, and the x in the search already show the way out, so I recommend your line as it is.' },
+  { t: 'Every card as picked, in the app, at both widths.',
+    d: 'Your eye on the twelve below. call: status with the status in amber, > retry and > return_home, the phrase under it with no period; open_page: none with the address under it as it was typed; the loading line kept, > fetch_series() ..., since it reads as running.' },
+  { t: 'The amber borrows the number color.',
+    d: 'The status takes the app\'s syntax-number token, a color named for numbers. I recommend a token of its own for the status of a failed call, set to the same amber, so the two can part later without one dragging the other. Its contrast on the card: 9.9 to 1 (the phrase under it 5.2, the actions 9.8).' },
 ];
 const LANG = [
   // [where, when, first line, line, actions]
-  ['Home', 'The database answers with an error', 'fetch_series(catalog_unavailable)', 'the catalog didn\'t load.', 'retry'],
-  ['Home', 'The browser has no network', 'fetch_series(offline)', 'the catalog loads when you\'re back.', 'retry, and on its own when the network returns'],
-  ['Home', 'The list throws while it draws', 'draw_list(render_failed)', 'the list hit a bug.', 'retry'],
-  ['Home', 'The list\'s view fails to load (not in V1)', 'load_view(interface_unavailable)', 'the view didn\'t load.', 'retry'],
-  ['Any page', 'The page throws while it draws', 'draw_page(render_failed)', 'this page hit a bug.', 'retry, return_home'],
-  ['Any address', 'No page lives there', 'open(page_not_found)', 'nothing lives at /no-such-page.', 'return_home'],
-  ['Series page', 'The series fails to load', 'fetch_series(series_unavailable)', 'the series didn\'t load.', 'retry, return_home'],
-  ['Series page', 'No series has that id', 'fetch_series(series_not_found)', 'no series lives here.', 'return_home'],
-  ['Series page', 'The series loads, its chapter map fails', 'fetch_mapping(mapping_unavailable)', 'no chapter map here.', 'retry'],
-  ['Home', 'The catalog answers with no series', '// no_series', 'the catalog is empty.', ''],
-  ['Home', 'A search no series answers to', '// no_matches', 'nothing matches "zzzz".', ''],
+  ['Home', 'The database answers with an error', 'fetch_series: failed', 'the catalog didn\'t load', 'retry'],
+  ['Home', 'The browser has no network', 'fetch_series: offline', 'the catalog loads when you\'re back', 'retry, and on its own when the network returns'],
+  ['Home', 'The list throws while it draws', 'draw_list: failed', 'the list hit a bug', 'retry'],
+  ['Home', 'The list\'s view fails to load (not in V1)', 'load_view: failed', 'the view didn\'t load', 'retry'],
+  ['Any page', 'The page throws while it draws', 'draw_page: failed', 'this page hit a bug', 'retry, return_home'],
+  ['Any address', 'No page lives there', 'open_page: none', '/animes/one-pice does not exist', 'return_home'],
+  ['Series page', 'The series fails to load', 'fetch_series: failed', 'the series didn\'t load', 'retry, return_home'],
+  ['Series page', 'No series has that id', 'fetch_series: none', 'no series lives here', 'return_home'],
+  ['Series page', 'The series loads, its chapter map fails', 'fetch_mapping: failed', 'the chapter map didn\'t load', 'retry'],
+  ['Home', 'The catalog answers with no series', '// no_series', 'the catalog is empty', ''],
+  ['Home', 'A search no series answers to', '// no_matches', 'nothing matches "zzzz"', ''],
   ['Open card', 'A series with no manga (an anime original)', '// no_manga', '', ''],
 ];
 const ERRS = [
@@ -649,19 +633,13 @@ const ERRS = [
   { id: 'list-render-failed', name: 'The list crashed', when: 'Code throws while the list draws (forced here). The header stands; the search goes with the list, as both are the list\'s view.' },
   { id: 'view-unavailable', name: 'The list\'s view failed to load', when: 'Only once a second interface ships as its own file (forced here).' },
   { id: 'page-render-failed', now: 'render-failed', name: 'The page crashed', when: 'Code throws while the page draws (forced here). The header now stands above it.' },
-  { id: 'page-not-found-plain', now: 'not-found', name: 'A page that does not exist', when: 'Any address the app has no page for. Drawn with the first line I recommend; the other three are above.' },
+  { id: 'page-not-found', now: 'not-found', name: 'A page that does not exist', when: 'Any address the app has no page for, here a typo: /animes/one-pice.' },
   { id: 'series-unavailable', name: 'A series failed to load', when: 'The series page, parked as RM55: shown because it takes the same part.' },
   { id: 'series-not-found', name: 'A series that does not exist', when: 'The series page with an id no series has.' },
   { id: 'mapping-unavailable', name: 'A series\' chapter map failed', when: 'The series loads, its map does not; the page stays usable under it.' },
   { id: 'no-series', now: 'empty', name: 'An empty catalog', when: 'The catalog answers with no series.' },
   { id: 'no-matches', now: 'no-match', name: 'A search with no match', when: 'A search no series answers to ("zzzz").' },
   { id: 'no-manga', now: 'no-manga', name: 'A series with no manga', when: 'An anime original opened (the fixture Charlie Original).' },
-];
-const NF = [
-  ['plain', 'open(page_not_found)'],
-  ['named', 'open(page_not_found: "/no-such-page")'],
-  ['arrow', 'open("/no-such-page") → page_not_found'],
-  ['comment', 'open("/no-such-page") // page_not_found'],
 ];
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const callsHtml = (list) => list.map((c) => `<li><div><p><strong>${esc(c.t)}</strong></p><p class="note">${esc(c.d)}</p>${c.b ? `<div class="ba"><div><span>now</span><code>${esc(c.b)}</code></div><div><span>recommended</span><code>${esc(c.a)}</code></div></div>` : ''}</div></li>`).join('');
@@ -671,10 +649,9 @@ const shot = (dir, id, name, w, h) => `<figure><img data-id="${id}" data-w="${w}
 document.getElementById('errs').innerHTML = ERRS.map((s) => `
   <section class="panel" aria-labelledby="h-e-${s.id}" style="margin-top: var(--spacing-gap-panel)">
     <div class="head"><div class="head-text"><h2 id="h-e-${s.id}">${esc(s.name)}</h2><p class="note">${esc(s.when)}</p></div></div>
-    <div class="shots proposed">${shot('shots-r3', s.id, s.name, 1280, 800)}${shot('shots-r3', s.id, s.name, 390, 844)}</div>
+    <div class="shots proposed">${shot('shots-r6', s.id, s.name, 1280, 800)}${shot('shots-r6', s.id, s.name, 390, 844)}</div>
     ${s.now ? `<details class="now"><summary>Live today, which this replaces</summary><div class="shots">${shot('shots', s.now, s.name + ', as built', 1280, 800)}${shot('shots', s.now, s.name + ', as built', 390, 844)}</div></details>` : ''}
   </section>`).join('');
-document.getElementById('nf').innerHTML = NF.map(([k, head], i) => `<figure><img src="shots-r3/page-not-found-${k}-390.jpg" alt="The 404 written ${esc(head)}, at 390 px" width="390" height="844" loading="lazy"><figcaption>${i + 1}. <code>${esc(head)}</code></figcaption></figure>`).join('');
 document.getElementById('calls').innerHTML = CALLS.map((c) => `<li><div><p><strong>${esc(c.t)}</strong></p><p class="note">${esc(c.d)}</p>${c.b ? `<div class="ba"><div><span>now</span><code>${esc(c.b)}</code></div><div><span>recommended</span><code>${esc(c.a)}</code></div></div>` : ''}</div></li>`).join('');
 document.getElementById('states').innerHTML = STATES.map((s) => `
   <section class="panel" aria-labelledby="h-${s.id}" id="${s.id}" style="margin-top: var(--spacing-gap-panel)">

@@ -95,3 +95,17 @@ Still to rule, said in the reply: the loading line's parentheses (`> fetch_serie
 without periods; the sign-in and library errors, which are toasts in sentence case and outside this pass.
 
 Resume: the 404's word; then the branch takes the picks and only the changed states are shot again.
+
+**Round 6, the picks in the app** (2026-12-12, the page). My calls on round 5: the 404 reads `open_page: none` with
+the address under it ("/anime/on-pcaie does not exist"); the loading line kept as `> fetch_series() ...` ("the fluidity
+of how the text looks like it's actually executing"); the empty states lowercase with no period; the sign-in and library
+toasts their own round later. Built on `try-error-states`: `ErrorState` takes `call` and `status` (failed, offline,
+none), the status in the number color, `> retry` and `> return_home`; every line a lowercase phrase with no period; the
+404's syntax takes gone. Shot: twelve states × two widths in `shots-r6/`, 24 of 24, the 404 at a typo, `/animes/one-pice`.
+Contrast on the card, by the tokens: the status 9.9 to 1, the phrase 5.2, the actions 9.8. The page drops round 3's
+four 404s and puts two things to me: the twelve as built, and a role token for the status color (flagged, S5).
+Checks: `node --check`, the smoke probe (12 rows, 2 calls, 24 shots, all from `shots-r6/`), a render at 1280 and 390
+in both schemes (0 errors), the publish read back by sha256 (index.html 58b85d89…, the 404 at 390 7caf3ff4…).
+
+Resume: my look on the twelve and the token; then the fixes from the branch, one commit each with a browser test,
+`?force=` taken out.
