@@ -311,3 +311,5 @@ Tidied: 2026-12-12 at 64359d6e, since the last (fixed 4, for Sean 0, logged 0; R
 **Promoted:** `src/hooks/useOnline.ts`, `src/interfaces/field/index.tsx`, the offline test in `e2e/states.spec.ts`, DS37; in the kit: F156 (frontend ▸ Errors and failure states; claude-kit 668d58d).
 
 Audited: 2026-12-12 at 1be9b45f, through "2026-12-12: Offline is its own state, and loads by itself when back" (five entries, read by a blind checker against all 17 homes their Promoted lines name: 15 held, 2 in part, filled in 1be9b45f; the seven pieces since the last audit ruled from `upkeep.py --pieces`: four lessons, three rules followed, kit F71, F73 and F145, and F154)
+
+Tidied: 2026-12-12 at 840f5041, since the last (fixed 0, for Sean 0, logged 1; RM63 reached Done, a data pass with no code change: the five docs it wrote read, RM67 logged)
