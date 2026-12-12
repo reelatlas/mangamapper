@@ -271,3 +271,32 @@ Audited: 2026-12-11 at 5ce33cde, through "2026-12-11: A stored value takes a nam
 Tidied: 2026-12-11 at 65a1d77b, since the last (fixed 8, for Sean 2, logged 1)
 
 Tidied: 2026-12-11 at 721debc0, since the last (fixed 0, for Sean 0, logged 0; RM56, RM59 and RM60 reached Done after the mark at 65a1d77b, whose tidy covered their work, and the one piece since, the :lang() rules, was its call 2)
+
+### 2026-12-12: Two retry layers held the catalog's error back 35 s
+
+- A database that was down showed `catalog_unavailable` after 35.2 s (measured, RM57 round 1): React Query retried three times around a Supabase client that retries three times itself. With React Query's retries off, 7.5 s.
+- What I do now: one layer retries, the client's, and a browser test with Supabase answering 503 holds the error under 15 s.
+
+**Promoted:** `src/App.tsx` (`retry: false`, its comment), `e2e/states.spec.ts` ("shows its failure within 15 s"); in the kit: F155 (frontend ▸ Errors and failure states; claude-kit 079ee34).
+
+### 2026-12-12: A card opened inside the search's wait was closed by its late filter
+
+- The search filters 200 ms after the last key; a row clicked inside that wait opened its card, then the filter changed the list, and the field's reset on any list change closed it (RM57 call 8). The reset now keeps an open series the new list still holds, by id (docs/interfaces.md §3).
+- What I do now: a reset on a list change keeps what the new list still holds, and a test clicks inside the wait.
+
+**Promoted:** the effect's comment in `src/interfaces/field/CatalogField.tsx`, the test in `e2e/interfaces.spec.ts` ("stays open as the filter lands"), which failed before the fix; the kit's F79 and docs/interfaces.md §3 already say a place is kept by id, so nothing new there.
+
+### 2026-12-12: Words and colors were settled on switches, not redraws
+
+- Three rounds redrew twelve error states in the app and the wording still moved (my note: "you don't need to redraw everything ... I just need some examples to choose from"); one lo-fi page of the cards, in the app's tokens, with a switch for the wording, the color, the retry and the line, settled it in a round, and the app was drawn once more for the pick.
+- What I do now: a question of words or color goes to a switch page first.
+
+**Promoted:** DS37 (`DESIGN_SYSTEM/parts.md`), the rounds' record `docs/restructure/2026-12-11-rm57/` (`lofi/`); in the kit: sandbox-ux ▸ Medium (claude-kit 079ee34).
+
+### 2026-12-12: A template's empty page-kit marker read as a page never built
+
+- The lo-fi's template held `<style data-from="page-kit"></style>`, and the gate's shape check read it as a working page never built. The template now holds a comment that `lofi/build.py` swaps for the marker before the page kit fills it.
+- What I do now: a page written from a template keeps the marker out of the template.
+
+**Promoted:** `docs/restructure/2026-12-11-rm57/lofi/build.py` and its `template.html`; in the kit: F116 refined (claude-kit 079ee34).
+
