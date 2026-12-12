@@ -18,7 +18,7 @@ const props: InterfaceProps = {
 describe('the interface slot', () => {
   afterEach(() => vi.restoreAllMocks());
 
-  it('shows interface_unavailable when the load fails, logs it with the id, and loads again on retry', async () => {
+  it('shows load_view: failed when the load fails, logs it with the id, and loads again on retry', async () => {
     const errors = vi.spyOn(console, 'error').mockImplementation(() => {});
     const Drawn = () => <p>probe drawn</p>;
     const load = vi
@@ -27,10 +27,11 @@ describe('the interface slot', () => {
       .mockResolvedValue({ default: Drawn });
 
     render(<InterfaceSlot pick={() => lazyInterface('probe', load)} {...props} />);
-    expect(await screen.findByText('interface_unavailable')).toBeTruthy();
+    expect(await screen.findByText('load_view')).toBeTruthy();
+    expect(screen.getByText("the view didn't load")).toBeTruthy();
     expect(errors.mock.calls.some((c) => String(c[0]).includes('probe'))).toBe(true);
 
-    fireEvent.click(screen.getByRole('button', { name: '> retry()' }));
+    fireEvent.click(screen.getByRole('button', { name: '> retry' }));
     expect(await screen.findByText('probe drawn')).toBeTruthy();
     expect(load).toHaveBeenCalledTimes(2);
   });

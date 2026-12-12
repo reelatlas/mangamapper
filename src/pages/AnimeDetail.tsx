@@ -58,13 +58,13 @@ const AnimeDetail = () => {
   // A fetch that failed is not "not found": say so, and offer the retry.
   if (seriesQuery.isError) {
     return (
-      <ErrorPage code="series_unavailable" call="fetch_series" line="the series didn't load." onRetry={() => void seriesQuery.refetch()} home />
+      <ErrorPage call="fetch_series" status="failed" line="the series didn't load" onRetry={() => void seriesQuery.refetch()} home />
     );
   }
 
   if (!anime) {
     return (
-      <ErrorPage code="series_not_found" call="fetch_series" line="no series lives here." home />
+      <ErrorPage call="fetch_series" status="none" line="no series lives here" home />
     );
   }
 
@@ -83,7 +83,7 @@ const AnimeDetail = () => {
           // The series loaded but its mapping did not: the page stays usable
           // (counts fall back to the episode sample) and the gap is named.
           <div className="mb-8">
-            <ErrorState code="mapping_unavailable" call="fetch_mapping" line="no chapter map here." onRetry={() => void mappingQuery.refetch()} />
+            <ErrorState call="fetch_mapping" status="failed" line="the chapter map didn't load" onRetry={() => void mappingQuery.refetch()} />
           </div>
         )}
         {/* Hero section */}

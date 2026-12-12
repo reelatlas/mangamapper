@@ -22,9 +22,9 @@ class InterfaceBoundary extends Component<{ children: ReactNode; onRetry: () => 
         {/* the page errors' place: under the header where content starts (ErrorPage's py-16) */}
         <div className="container py-16">
           {this.state.load ? (
-            <ErrorState code="interface_unavailable" call="load_view" line="the view didn't load." onRetry={this.props.onRetry} />
+            <ErrorState call="load_view" status="failed" line="the view didn't load" onRetry={this.props.onRetry} />
           ) : (
-            <ErrorState code="render_failed" call="draw_list" line="the list hit a bug." onRetry={this.props.onRetry} />
+            <ErrorState call="draw_list" status="failed" line="the list hit a bug" onRetry={this.props.onRetry} />
           )}
         </div>
       </main>

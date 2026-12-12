@@ -14,7 +14,7 @@ describe("NotFound", () => {
         <NotFound />
       </MemoryRouter>,
     );
-    expect(screen.getByText("page_not_found")).toBeInTheDocument();
+    expect(screen.getByText("/definitely-not-a-route does not exist")).toBeInTheDocument();
   });
 
   it("offers a link back into the app", () => {

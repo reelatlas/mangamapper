@@ -1,11 +1,11 @@
-// TRY BRANCH ONLY (RM57 round 3): every failure and empty state shot in the one frame, and the 404's four first lines.
+// TRY BRANCH ONLY (RM57 round 6): every failure and empty state shot in the one frame, my picks of 2026-12-12.
 //   npm run build && npx playwright test -c scripts/design/error-states.config.ts
 import { mkdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { expect, test, type Page, type Route } from '@playwright/test';
 import { answer } from '../../e2e/fixtures/postgrest';
 
-const OUT = resolve(import.meta.dirname, '../../shots-r3');
+const OUT = resolve(import.meta.dirname, '../../shots-r6');
 mkdirSync(OUT, { recursive: true });
 
 type Supabase = 'fixture' | 'fail' | 'offline' | 'empty' | 'fail-map';
@@ -50,7 +50,7 @@ const STATES: { state: string; supabase: Supabase; path: string; before?: (p: Pa
     state: 'page-render-failed', supabase: 'fixture', path: '/', then: alert,
     before: async (p) => { await p.addInitScript(() => { String.prototype.localeCompare = () => { throw new Error('forced'); }; }); },
   },
-  ...['plain', 'named', 'arrow', 'comment'].map((s) => ({ state: `page-not-found-${s}`, supabase: 'fixture' as Supabase, path: `/no-such-page?syntax=${s}`, then: alert })),
+  { state: 'page-not-found', supabase: 'fixture', path: '/animes/one-pice', then: alert },
   { state: 'series-unavailable', supabase: 'fail', path: '/anime/alpha', then: alert },
   { state: 'series-not-found', supabase: 'fixture', path: '/anime/no-such-series', then: alert },
   { state: 'mapping-unavailable', supabase: 'fail-map', path: '/anime/alpha', then: alert },
