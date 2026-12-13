@@ -41,6 +41,12 @@ What `ANSWERS12.md` and `ANSWERS.md` left for "wave 4b and 4c" rides in the stag
 answers (source, certainty, confidence, adjusted, look again) in stage 3; the source register, the validator
 and the lock with its monthly look after stage 3, as wave 4c with its own card.
 
+**Carried into stage 3 from my words of 2026-12-13** (on Paranoia Agent: "make sure the data has a note as to why, so if we
+ever want to surface in the UI a reason fans wont get upset and will understand why we did as such"): a ruled value,
+and above all a Type that departs from what the lists say, stores a reason written for a visitor, beside its
+citation. It is a field of the fact's own answers, next to "Differs from its source". The series itself is
+`docs/PLAN.md` RM72; how series like it get in at all is RM73.
+
 ## Stage 1: one home for the words, and the checks
 
 **Why first.** Every later stage generates from it: the database's allowed words, the app's types, the docs,

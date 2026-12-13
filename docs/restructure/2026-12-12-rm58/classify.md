@@ -575,7 +575,7 @@ in call 9's list.
 | 5 | A: Mixed when the changed outcome is a Turning point; otherwise Canon with Different events noted |
 | 6 | Filler with Story weight: Main story |
 | 7 | the stored Type stays; Look again is a queue of ours |
-| 8 | A: on an anime-first series Type is read against the story its creators tell, and a Filler there says who placed it outside (new answer: the creator, the studio, the fans). Paranoia Agent 8, 9, 10: Filler, my ruling, for the day the series is added; episode 5 is not one of them |
+| 8 | A: on an anime-first series Type is read against the story its creators tell, and a Filler there says who placed it outside (new answer: the creator, the studio, the fans). Paranoia Agent 8, 9, 10: Filler, my ruling, for the day the series is added; episode 5 is not one of them. My third message the same day: the data carries a note as to why, written so a visitor understands the ruling (`docs/PLAN.md` RM72, with the draft reason); the series is brought in by a targeted sitting, since no cron reaches it; how we gather is read again after wave 4b (RM73) |
 | 9 | A, and wider: every ruling of mine is read against the new shape and labels; what the logic cannot decide comes back to me |
 | 10 | the session's pick on my word: no word for a frame; counted by the census (16 of 295 ruled groups today) and put to me again if it grows |
 | 11 | "Between episodes" |
