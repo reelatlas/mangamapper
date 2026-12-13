@@ -33,6 +33,64 @@ My go, 2026-12-12: "yes ... like your plan so lets keep proceeding as recommende
 
 How the waves are run is the kit's `orchestrate` skill as it stands (six to eight agents a wave, checkers apart from gatherers, files as handoffs). Whether a larger or better form of orchestration would serve (my words: "if we need to create a swarm an even more efficient orchestration ... make sure not to overextend and create mismatches we want to maintain integrity and quality") is the kit's question, claude-kit R44, researched on its own; this run's cost and misses are its first evidence (`docs/runs/depth-log.md` in the kit).
 
+## Wave 0, as it runs (2026-12-12, the second session, on Fable 5.2)
+
+The kit's R44 first stage ran the same day (`claude-kit/docs/runs/2026-12-12-r44-stage1.md` ▸ "What RM58's waves
+change, now"), and my go for this run followed it ("yes we can start and build as you recommend"). What it
+changes in the table above:
+
+- **Wave 1 is fourteen workers at once**, not six, then one, then two: a read-only wave starts at 12 to 16
+  (the kit's `orchestrate` §3, a trial through this run). The nine planned, with three split so each holds one
+  question (the sources: their terms against our code, and trust and disagreement; the pulls: what may write
+  what, and RM68 traced; finished series: the checklist on five, and permanence as it stands), and two
+  questions that had no worker: 6 (what the app reads) and 7 (every kind of named thing).
+- **A reply is ten lines over rows a script has proven**: every worker's rows pass `tools/rowcheck.py` before
+  it replies (a quote stands in its file, its saved query output or its saved page), so a checker judges a
+  row and does not search for its words.
+- **The live data is read through `tools/q.mjs` alone**, GET only, so a worker's read cannot write. No worker
+  runs a script of the repo's: the census itself writes one column.
+- **Checkers (wave 2) are Opus 5.5**, three, over the load-bearing rows; the read by a different model than
+  wrote a report (`R24`) is the session's, on every corrected row and every row a call of mine will rest on.
+- **The estimate**, revised: wave 1 about 2.1 million tokens (fourteen at about 150k) and 25 minutes; wave 2
+  about 0.4 million; the session's window from 15% to about 35% at the end of wave 3. Waves 1 to 3 about 2.5
+  million, where 1.2 to 1.6 was written above for nine workers.
+- **The briefs**: `briefs.md` beside this file. **The tools**: `tools/`, each tried on a known answer before
+  the wave (375 series, 9,415 anchors, 20,365 episodes read back; seven test rows, the three wrong ones
+  refused).
+
+| letter | question | the worker's one question | live data | web | calls |
+|---|---|---|---|---|---|
+| A | 1 | every column: the kind of fact, and what records its source, standing and confidence | yes | | 60 |
+| B | 2 | each source's own terms against what our code does | | yes | 60 |
+| C | 2 | which source is trusted for what, and where two disagree today | yes | | 60 |
+| D | 3 | every job and writer: what it may insert, update or delete | yes | | 70 |
+| E | 3 | RM68 traced to its cause, and the same signature elsewhere | yes | | 60 |
+| F | 4 | every census class: what settles it, what reopens a value, what nothing checks | yes | | 60 |
+| G | 5 | a finished series against everything that could be open, tried on five | yes | | 60 |
+| H | 5 | permanence as it stands: the rule, the column, the code, the candidates | yes | | 45 |
+| I | 6 | what the app reads, and where a source shows through | schema | | 50 |
+| J | 7 | every kind of named thing, and where a name clashes | yes | | 60 |
+| K | 10 | konomi read beside this repo | schema | | 60 |
+| L | 11 | Lovable: what it does and holds, and what holding each part takes | | yes | 45 |
+| M | 1, 5, 9 | practice: how reference databases record a source, a standing and a lock | | yes | 60 |
+| N | 2 | practice: what a well-behaved automated reader does | | yes | 50 |
+
+Questions 8 (the full scan) and 9 (tiers of care) have no worker: 9 is decided from A, C, F and M in wave 3,
+and 8 is wave 5, run against the answers.
+
+**The deciding questions for the two practices (M, N), written before either worker ran** (the kit's
+`research-practice` §1, so what comes back cannot shape them): what stands behind the idea (measured, reasoned
+or asserted); whether it pays for one builder; whether it moves a step from memory to a check (`P30`); whether
+its failure would be seen as data (`P5`); whether it uses the platform's own mechanism (Postgres, HTTP) before
+one of ours; whether it fits what stands (the tiers of `P8`, the gates); what it costs to try and to undo. And
+this project's own: does it keep a shown position true, an honest gap before a plausible guess.
+
+**Could not reach, said before the wave:** `wiki.anidb.net` answered a script with 403 on 2026-12-12 (the page
+before it: `https://thetvdb.com/api-information`, which answered; the pages that refused:
+`https://wiki.anidb.net/HTTP_API_Definition` and `https://wiki.anidb.net/Content:Locks`). It is one of M's
+five databases and is left out, not read another way. Getting in would take my go for the fetcher or a read in
+my own browser. Every other page a brief names answered a plain request the same hour.
+
 ## Ways in, proven 2026-12-12
 
 - Supabase, read and write: `.env.ingest` (the census and the heal ran through it today)
