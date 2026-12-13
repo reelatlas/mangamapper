@@ -70,6 +70,12 @@ describe('refresh-mu', () => {
     expect(out.refused).toBe(true);
     expect(state.finished[0]).toContain('REFUSED by MangaUpdates, 2 rows left for the next run');
   });
+  it('latest_known is derived in the series\' ruled chapter space: the series id reaches bestLatestKnown (N35, d-58)', async () => {
+    mu.fetchMuSeries.mockResolvedValueOnce(payload).mockResolvedValueOnce(payload);
+    await runRunner('refresh-mu');
+    expect(mu.bestLatestKnown).toHaveBeenCalled();
+    for (const args of mu.bestLatestKnown.mock.calls as unknown[][]) expect(args[3]).toBe('series-a');
+  });
   it('an answer goes on to the next row', async () => {
     mu.fetchMuSeries.mockResolvedValue(payload);
     const out = await runRunner('refresh-mu');

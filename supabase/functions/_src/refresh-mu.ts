@@ -65,10 +65,12 @@ async function run() {
         for (const s of linked) {
           const { data: epTop } = await db.from('chapter_anchors').select('episode').eq('series_id', s.id).neq('source', 'mu').order('episode', { ascending: false }).limit(1);
           const { data: chTop } = await db.from('chapter_anchors').select('chapter').eq('series_id', s.id).neq('source', 'mu').order('chapter', { ascending: false }).limit(1);
+          // N35 (d-58): the series id puts the value in my ruled chapter space (the MU shift, the cap), the
+          // same value mu-backfill and the coverage healer write, so assert-overrides has nothing to re-clamp
           await db
             .from('series')
             .update({
-              latest_known_chapters: bestLatestKnown(mu, s.total_chapters, chTop?.[0]?.chapter ?? 0),
+              latest_known_chapters: bestLatestKnown(mu, s.total_chapters, chTop?.[0]?.chapter ?? 0, s.id),
               updated_at: new Date().toISOString(),
             })
             .eq('id', s.id);
