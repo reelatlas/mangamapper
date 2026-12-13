@@ -23,6 +23,12 @@ describe('asteriskPendingTargets (call 12: the healer, not the census, writes pe
   });
 });
 
+describe('the class that could never fire (RM58 fix 6b)', () => {
+  it('pending_other is gone from the census, its record and its permanence list', () => {
+    expect(AUDIT).not.toMatch(/classes\.pending_other|pending_other: \[\]|'pending_other'/);
+  });
+});
+
 describe('the census only reads (RM58 call 12)', () => {
   it('writes nothing: no update, insert, upsert or delete', () => {
     expect(AUDIT).not.toMatch(/\.(update|insert|upsert|delete)\(/);
