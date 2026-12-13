@@ -228,5 +228,29 @@ the code hold it, and the case that would break it. Budget: 50 calls, 150k token
 
 ## As it ran
 
-Written by the session after each merge: the lane, its commits, the gate, the seams closed, tokens and
-minutes against the estimate, what its check found, and any rework after the merge.
+Launched 2026-12-12 22:16 (local) from `0e6d5851`, five builders at once on Opus 5.5, high; all five reported
+green within 24 minutes.
+
+| lane | builder's commits | merged as | tokens, calls, minutes | checks it had | rework after its first reply |
+|---|---|---|---|---|---|
+| E app | `2537a1c4`, `32007839` | `d356c6f6`, pushed, live | 115k, 70, 17 | the gate, its cases, the session's read | one follow-up: the brief fenced all of `scripts/`, and the app's own gate script needed a line (the brief's fault) |
+| D roster | `ab2def46`, `671b0bab`, `88697bdd` | `055f37a1` | 146k, 66, 16 | the same | none; an empty-list refusal added to its migration at the merge, from its own note |
+| A fetch | `e5196170`, `39288473`, `5cd44484`, then `f5fb735b` | `a1372c2e`, `86d5cdb4` | 157k, 101, 32 | the same | one follow-up from its own note: no waiting on a refusal inside an edge function; `lib/db.ts` merged by hand with lane D's |
+| C census | `d9c78c7b`, `f6b4fa11`, `8ada7de1`, `16a2e72b`, `ded0707e` | `2c4b883f` | 177k, 71, 24 | the same | none; its healer's roster line added at the merge |
+| B anchors | `98ad4cf2`, `002e4071` | not merged | 167k, 71, 20 | the same, and a blind read | a second round: the blind read (Fable 5.2, 129k, 19 calls, 8 minutes) found the main path sound and ten gaps around it (`checks/wave4-B/`) |
+
+- **Call 9 is held**, not built: the About page has no part that carries a link in a line, and a link style is a
+  design call of mine. The page's list of features still names the library.
+- **Not pushed:** the merges of D, A and C sit on `main` locally and on the branch `wip-2026-12` on GitHub. They
+  change `scripts/ingest/lib/`, so they reach `main` with the bundles rebuilt once and three migrations applied
+  first (`ingest_runs` source names, `replace_series_relations`, and lane B's flag status), deployed by our own
+  command (call 11).
+- **The gate's log, 21:45 to 23:10:** 34 gates, 27 green. Of 7 red, 4 were a builder's first run in a worktree
+  with no `.env` (the unit tests under `src/` need the two public values), 1 was lane E's check of a route it
+  had just removed. The slot queue held two at a time: 13 gates waited, 142 s at most, 746 s in all; none failed
+  under load.
+- **What the briefs got wrong:** a fresh worktree has none of the ignored files (the kit's `orchestrate` §4 says
+  so, and the brief did not act on it); `scripts/` was fenced whole for lane E; `lib/db.ts` was in no lane's
+  table and two lanes needed it; a file tracked for the first time passed the gate untracked (`27175f73`).
+- **Estimate against actual, so far:** 70 minutes and 1.2 million agent tokens were set; five builders and one
+  blind read took 24 minutes and 0.89 million, before lane B's second round.
