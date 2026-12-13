@@ -11,19 +11,53 @@
 // `npm run census` / `npm run pull`; `when: 'event'` runs only on its named
 // trigger, by hand, and is listed so it cannot be forgotten.
 
-export type RosterEntry = {
+import { DRY_RUN_ENV } from './lib/dry-run';
+
+// RM67 / RM58 fix 4: every STANDARD entry says whether it has a dry run.
+//   'reads-flag' — the script reads --dry-run: it reads everything, writes
+//                  nothing, prints what it would write
+//   'read-only'  — the entry, in its rostered form, writes nothing at all
+//   'none'       — no dry run: a roster dry run REFUSES it, by name, in its
+//                  output ("a script with no dry-run is never assumed to have one", P40)
+// Whatever an entry says, a dry run's writes are refused again at the client
+// (lib/db.ts#readOnlyFetch, under INGEST_DRY_RUN=1, which run-roster sets).
+export type DryRun = 'reads-flag' | 'read-only' | 'none';
+
+type EntryBase = {
   file: string; // relative to scripts/ingest/
-  when: 'standard' | 'event';
-  trigger?: string; // for event entries: when a human runs it
   note: string;
   args?: string[];
 };
+export type RosterEntry =
+  | (EntryBase & { when: 'standard'; dryRun: DryRun; trigger?: undefined })
+  | (EntryBase & { when: 'event'; trigger: string; dryRun?: DryRun }); // trigger: when a human runs it
+
+export type RosterStep = { entry: RosterEntry; args: string[]; refused: string | null };
+
+// The standard entries of a roster, in order, as run-roster runs them. On a
+// dry run each gets --dry-run, and an entry with no dry run is refused with
+// the reason run-roster prints; nothing is skipped silently.
+export function planRoster(entries: readonly RosterEntry[], dry: boolean): RosterStep[] {
+  return entries
+    .filter((e) => e.when === 'standard')
+    .map((e) => ({
+      entry: e,
+      args: [...(e.args ?? []), ...(dry && !e.args?.includes('--dry-run') ? ['--dry-run'] : [])],
+      refused: dry && e.dryRun === 'none' ? `${e.file} has no dry run, refused on a dry run (RM67)` : null,
+    }));
+}
+
+// The environment each entry is spawned with: on a dry run INGEST_DRY_RUN=1,
+// which lib/db.ts reads to build its read-only client.
+export function stepEnv(dry: boolean, base: Record<string, string | undefined>): Record<string, string | undefined> {
+  return dry ? { ...base, [DRY_RUN_ENV]: '1' } : base;
+}
 
 export const PULL: RosterEntry[] = [
-  { file: 'backfill.ts', when: 'standard', note: 'AFL sweep honoring source_map dispositions; 24h resume window; integrity/large-diff holds (G5–G9)' },
-  { file: 'afg-backfill.ts', when: 'standard', note: 'AFG sitemap sweep, hash-gated staging (G19 alignment gate at apply)' },
-  { file: 'afg-continua-backfill.ts', when: 'standard', note: 'continua tables for staged AFG pages missing a parse' },
-  { file: 'mu-backfill.ts', when: 'standard', note: 'MangaUpdates, universal targets, MangaDex-bridge identity (I6), frontier gate stack (G32)' },
+  { file: 'backfill.ts', when: 'standard', dryRun: 'none', note: 'AFL sweep honoring source_map dispositions; 24h resume window; integrity/large-diff holds (G5–G9)' },
+  { file: 'afg-backfill.ts', when: 'standard', dryRun: 'none', note: 'AFG sitemap sweep, hash-gated staging (G19 alignment gate at apply)' },
+  { file: 'afg-continua-backfill.ts', when: 'standard', dryRun: 'none', note: 'continua tables for staged AFG pages missing a parse' },
+  { file: 'mu-backfill.ts', when: 'standard', dryRun: 'none', note: 'MangaUpdates, universal targets, MangaDex-bridge identity (I6), frontier gate stack (G32)' },
   { file: 'volumes-backfill.ts', when: 'event', trigger: 'volumes-staleness flag (V8) or a new anchored manga', note: 'Wikipedia chapter-list ingest into volume_boundaries (V5/V6)' },
   { file: 'minted-by-backfill.ts', when: 'event', trigger: 'row_minted_by_missing census rows (G57: an unstamped episode row — nobody may delete it until its minter is inferred from the writers\' reach)', note: 'row provenance backfill by reach: afl → afg → stitch → wiki → anilist; --restamp re-infers every row' },
   { file: 'wiki-episodes-backfill.ts', when: 'event', trigger: 'title_incomplete / airdate_incomplete census rows, or a ruled extension', note: 'Wikipedia episode titles/dates under evidence-locked offsets (G41)' },
@@ -33,24 +67,24 @@ export const PULL: RosterEntry[] = [
 ];
 
 export const HEAL: RosterEntry[] = [
-  { file: 'heal-source-kinds.ts', when: 'standard', note: 'series.source_type re-derived from staging through SOURCE_KINDS + SOURCE_TYPE_OVERRIDES; unregistered → NULL + flag (T25)' },
-  { file: 'heal-names-origins.ts', when: 'standard', note: 'series.title_romanized, origin_country, source_origin_country re-derived from staging through lib/names.ts (RM59)' },
-  { file: 'scopes-apply.ts', when: 'standard', note: 'curated series_scopes → canonical; flags unscoped shared-manga siblings (I36)' },
-  { file: 'afg-continua-apply.ts', when: 'standard', note: 'applyContinua over every staged page (G22–G26)' },
-  { file: 'audit-manga-coverage.ts', when: 'standard', note: 'SELF-HEALING despite the name: MU frontier pins, latest_known, status cross-check (G31–G38); classes are a census by-product' },
-  { file: 'heal-volume-boundaries.ts', when: 'standard', note: 'monotonic-start rule over stored boundaries (V1/V2)' },
-  { file: 'heal-anchor-volumes.ts', when: 'standard', note: 'volume := the boundary table\'s volume for the END chapter over every anchor (lib/volumes.ts, the one derivation — anchor_volume_mismatch reads 0)' },
-  { file: 'wiki-episodes-backfill.ts', args: ['--ruled'], when: 'standard', note: 'G59 path B: the wiki writer for the RULED-page keys only (lib/rulings/wiki-pages.ts) — two fetches per heal; the full lag fill stays the event entry below' },
-  { file: 'mint-grids.ts', when: 'standard', note: 'G59 path C: ruled manual grids (lib/rulings/minted-grids.ts) minted / asserted for entries AFL and the wiki cannot serve (minted_by manual)' },
-  { file: 'heal-stuck-runs.ts', when: 'standard', note: "ingest runs left 'running' past the edge wall clock are marked killed (G58) — run_stuck reads as backlog, never as a live run" },
-  { file: 'assert-overrides.ts', when: 'standard', note: 'EPISODE_TYPE_OVERRIDES (T6) + AIR_DATE_OVERRIDES (G53) + the air-date order gate (G54) asserted over standing rows' },
-  { file: 'heal-coverage-continues.ts', when: 'standard', note: 'C2 (amended 2026-09-07, the coverage walk): continue = the first chapter not yet finished at this episode (lib/coverage.ts) over every anchored canon / mixed row; curated rows never touched (C7) — heal-parity-continues.ts is history; runs AFTER assert-overrides and the pin healers because the walk reads annotations and anchors they assert (the fixed-point lesson, 2026-09-07)' },
-  { file: 'sync-watch-order.ts', when: 'standard', note: 'order-only fractionals → watch_order_entries (N31); kind from the matching order-only component (T29)' },
-  { file: 'sync-related-works.ts', when: 'standard', note: 'THE RELATED-WORKS LEDGER (I45): every staged recap / special / OVA / film of an owned series → a watch_order_entries row (origin halo; standing by rule or pending; derived position; never surfaced, never deleted here)' },
-  { file: 'heal-structure.ts', when: 'standard', note: 'series_components re-planned for RULED_STRUCTURE series — numbered extras + span overrides through the one planner (I39); before heal-format' },
-  { file: 'heal-format.ts', when: 'standard', note: 'episodes.format from the containing component kind + FORMAT_OVERRIDES (T29); null = format_missing queue' },
-  { file: 'relations.ts', when: 'standard', note: 'series_relations from AniList edges + ruled overrides (I16)' },
-  { file: 'cleanup-flags.ts', when: 'standard', note: 'dismiss exact-duplicate open flags (G3)' },
+  { file: 'heal-source-kinds.ts', when: 'standard', dryRun: 'reads-flag', note: 'series.source_type re-derived from staging through SOURCE_KINDS + SOURCE_TYPE_OVERRIDES; unregistered → NULL + flag (T25)' },
+  { file: 'heal-names-origins.ts', when: 'standard', dryRun: 'reads-flag', note: 'series.title_romanized, origin_country, source_origin_country re-derived from staging through lib/names.ts (RM59)' },
+  { file: 'scopes-apply.ts', when: 'standard', dryRun: 'reads-flag', note: 'curated series_scopes → canonical; flags unscoped shared-manga siblings (I36)' },
+  { file: 'afg-continua-apply.ts', when: 'standard', dryRun: 'none', note: 'applyContinua over every staged page (G22–G26)' },
+  { file: 'audit-manga-coverage.ts', when: 'standard', dryRun: 'none', note: 'SELF-HEALING despite the name: MU frontier pins, latest_known, status cross-check (G31–G38); classes are a census by-product' },
+  { file: 'heal-volume-boundaries.ts', when: 'standard', dryRun: 'reads-flag', note: 'monotonic-start rule over stored boundaries (V1/V2)' },
+  { file: 'heal-anchor-volumes.ts', when: 'standard', dryRun: 'reads-flag', note: 'volume := the boundary table\'s volume for the END chapter over every anchor (lib/volumes.ts, the one derivation — anchor_volume_mismatch reads 0)' },
+  { file: 'wiki-episodes-backfill.ts', args: ['--ruled'], when: 'standard', dryRun: 'reads-flag', note: 'G59 path B: the wiki writer for the RULED-page keys only (lib/rulings/wiki-pages.ts) — two fetches per heal; the full lag fill stays the event entry below' },
+  { file: 'mint-grids.ts', when: 'standard', dryRun: 'reads-flag', note: 'G59 path C: ruled manual grids (lib/rulings/minted-grids.ts) minted / asserted for entries AFL and the wiki cannot serve (minted_by manual)' },
+  { file: 'heal-stuck-runs.ts', when: 'standard', dryRun: 'reads-flag', note: "ingest runs left 'running' past the edge wall clock are marked killed (G58) — run_stuck reads as backlog, never as a live run" },
+  { file: 'assert-overrides.ts', when: 'standard', dryRun: 'reads-flag', note: 'EPISODE_TYPE_OVERRIDES (T6) + AIR_DATE_OVERRIDES (G53) + the air-date order gate (G54) asserted over standing rows' },
+  { file: 'heal-coverage-continues.ts', when: 'standard', dryRun: 'reads-flag', note: 'C2 (amended 2026-09-07, the coverage walk): continue = the first chapter not yet finished at this episode (lib/coverage.ts) over every anchored canon / mixed row; curated rows never touched (C7) — heal-parity-continues.ts is history; runs AFTER assert-overrides and the pin healers because the walk reads annotations and anchors they assert (the fixed-point lesson, 2026-09-07)' },
+  { file: 'sync-watch-order.ts', when: 'standard', dryRun: 'reads-flag', note: 'order-only fractionals → watch_order_entries (N31); kind from the matching order-only component (T29)' },
+  { file: 'sync-related-works.ts', when: 'standard', dryRun: 'reads-flag', note: 'THE RELATED-WORKS LEDGER (I45): every staged recap / special / OVA / film of an owned series → a watch_order_entries row (origin halo; standing by rule or pending; derived position; never surfaced, never deleted here)' },
+  { file: 'heal-structure.ts', when: 'standard', dryRun: 'reads-flag', note: 'series_components re-planned for RULED_STRUCTURE series — numbered extras + span overrides through the one planner (I39); before heal-format' },
+  { file: 'heal-format.ts', when: 'standard', dryRun: 'reads-flag', note: 'episodes.format from the containing component kind + FORMAT_OVERRIDES (T29); null = format_missing queue' },
+  { file: 'relations.ts', when: 'standard', dryRun: 'reads-flag', note: 'series_relations from AniList edges + ruled overrides (I16)' },
+  { file: 'cleanup-flags.ts', when: 'standard', dryRun: 'reads-flag', note: 'dismiss exact-duplicate open flags (G3)' },
   { file: 'convert-curated-continues.ts', when: 'event', trigger: "the C2 amendment (2026-09-07): the one-time conversion of CURATED continues to the coverage walk under Sean's split (holes / clamps / other convert; a named C1 and a researched finale above an unknown are kept) — dry-run first (P40); re-run only on a ruling that changes the split", note: 'C2 amended 2026-09-07 — the curated queue conversion' },
   { file: 'reconcile-structure.ts', when: 'event', trigger: 'integrity_eps_beyond_total / late-airing entries', note: 'episodes outrunning components → chain walk + rebuild (I33)' },
   { file: 'stitch.ts', when: 'event', trigger: 'count_mismatch candidates or a ruled extension', note: 'the stitcher (I24–I27)' },
@@ -64,10 +98,10 @@ export const HEAL: RosterEntry[] = [
 ];
 
 export const CENSUS: RosterEntry[] = [
-  { file: 'audit-ui-truth.ts', when: 'standard', note: 'THE census: every rule class (P5); ruling_violation must be 0 (P18)' },
-  { file: 'verify-series-display.ts', when: 'standard', args: ['--all'], note: 'whole-series render through the app path (P19)' },
-  { file: 'audit-afg-structure.ts', when: 'standard', note: 'AFG page ↔ canonical structure cross-check; --register by hand (I3–I5)' },
-  { file: 'audit-discovery.ts', when: 'standard', note: 'the DISCOVERY census (I42): the halo buckets, the proposals (never written), the sitting trigger, stale rulings' },
+  { file: 'audit-ui-truth.ts', when: 'standard', dryRun: 'read-only', note: 'THE census: every rule class (P5); ruling_violation must be 0 (P18)' },
+  { file: 'verify-series-display.ts', when: 'standard', dryRun: 'read-only', args: ['--all'], note: 'whole-series render through the app path (P19)' },
+  { file: 'audit-afg-structure.ts', when: 'standard', dryRun: 'read-only', note: 'AFG page ↔ canonical structure cross-check; --register by hand (I3–I5)' },
+  { file: 'audit-discovery.ts', when: 'standard', dryRun: 'read-only', note: 'the DISCOVERY census (I42): the halo buckets, the proposals (never written), the sitting trigger, stale rulings' },
   { file: 'wiki-title-verify.ts', when: 'event', trigger: 'before declaring a wiki numbering shift', note: 'title alignment at offsets −1/0/+1' },
 ];
 

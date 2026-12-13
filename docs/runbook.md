@@ -113,6 +113,17 @@ standard entries in roster order and stop at the first step that does not
 exit 0 (`P42`); `npm run heal -- --list` prints the
 event healers and their triggers.
 
+A dry run (`npm run heal -- --dry-run`, RM67, 2026-12-12) writes nothing. Each
+standard entry says whether it has a dry run (`dryRun`: `reads-flag`,
+`read-only`, or `none`). An entry with `none` is refused by name in the output,
+never run; today that is the four pull sweeps, `afg-continua-apply.ts` and
+`audit-manga-coverage.ts`. Every other entry gets `--dry-run` and
+`INGEST_DRY_RUN=1`. Under either one, `lib/db.ts` builds a client that refuses
+every method but GET and HEAD (`lib/dry-run.ts`), opens no `ingest_runs` row
+and files no flag. So a write a script forgot to guard comes back as an error
+and never reaches the database. The same holds for any script run by hand
+with `--dry-run`.
+
 Healers added in the restructure phase (2026-08-26), all standard:
 `heal-source-kinds.ts` (`T25` — source_type re-derived from staging), `heal-names-origins.ts` (RM59 — the romanized title and both origins re-derived from staging),
 `assert-overrides.ts` (`T6` types, `T26` annotations with `origin`

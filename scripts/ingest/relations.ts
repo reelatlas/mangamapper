@@ -3,9 +3,10 @@
 // Two layers: AUTO (AniList relation edges between any two series' components,
 // kept verbatim lowercase) and RULED (franchise-rulings.md kinds — 'remake'
 // isn't an AniList concept, so rulings override the auto kind per pair).
-//   npx tsx --env-file=.env.ingest scripts/ingest/relations.ts
+//   npx tsx --env-file=.env.ingest scripts/ingest/relations.ts [--dry-run]
+// --dry-run (RM58 fix 4): reads everything, prints the rows it would add and remove against the stored table, writes nothing.
 
-import { db, selectAll, startRun, finishRun } from './lib/db';
+import { db, selectAll, startRun, finishRun, DRY_RUN } from './lib/db';
 import type { AniListMedia } from './lib/anilist';
 import { RULED } from './lib/rulings/relations';
 
@@ -60,8 +61,19 @@ async function main() {
       ruled++;
     }
 
-    await db.from('series_relations').delete().neq('kind', '');
     const all = [...rows.values()];
+    if (DRY_RUN) {
+      const stored = await selectAll<{ from_series: string; to_series: string; kind: string }>('series_relations', 'from_series, to_series, kind');
+      const key = (r: { from_series: string; to_series: string; kind: string }) => `${r.from_series}→${r.to_series}→${r.kind}`;
+      const have = new Set(stored.map(key));
+      const add = all.filter((r) => !have.has(key(r)));
+      const drop = stored.filter((r) => !rows.has(key(r)));
+      for (const r of add) console.log(`  + ${key(r)}`);
+      for (const r of drop) console.log(`  - ${key(r)}`);
+      console.log(`relations (dry run, nothing written): ${all.length} rows would stand (${ruled} ruled pairs applied); ${add.length} added, ${drop.length} removed against ${stored.length} stored`);
+      return;
+    }
+    await db.from('series_relations').delete().neq('kind', '');
     for (let i = 0; i < all.length; i += 500) {
       const { error } = await db.from('series_relations').insert(all.slice(i, i + 500));
       if (error) throw new Error(`insert: ${error.message}`);

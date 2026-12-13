@@ -1,9 +1,10 @@
 // Sync curated series_scopes into canonical without a full re-resolve — the
 // repeatable path after editing scope rows. (Writers also apply scopes inline
 // on every resolve/stitch; this covers already-published series.)
-//   npx tsx --env-file=.env.ingest scripts/ingest/scopes-apply.ts
+//   npx tsx --env-file=.env.ingest scripts/ingest/scopes-apply.ts [--dry-run]
+// --dry-run (RM58 fix 4): reads everything, prints each scope it would write and flag it would file, writes nothing.
 
-import { db, selectAll, startRun, finishRun, fileFlagOnce } from './lib/db';
+import { db, selectAll, startRun, finishRun, fileFlagOnce, DRY_RUN } from './lib/db';
 
 async function main() {
   const runId = await startRun('resolve');
@@ -52,6 +53,10 @@ async function main() {
       const changed = (Object.keys(next) as (keyof typeof next)[]).some((k) => next[k] !== s[k]);
       if (!changed) {
         actions.push(`${scope.series_id}: already scoped`);
+        continue;
+      }
+      if (DRY_RUN) {
+        actions.push(`${scope.series_id}: would scope vol ${next.manga_start_volume ?? 1}-${next.total_volumes ?? '—'} · ch ${next.manga_start_chapter ?? 1}-${next.total_chapters ?? '—'} (dry run)`);
         continue;
       }
       const { error } = await db

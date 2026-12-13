@@ -6,9 +6,10 @@
 // unsurfaced until its own ruling) and live in RULED_LABELS below. Full
 // adaptation fields are carried where the ruling knows them (RULED_RECORDS).
 // Idempotent; run after any fractional disposition change.
-//   npx tsx --env-file=.env.ingest scripts/ingest/sync-watch-order.ts
+//   npx tsx --env-file=.env.ingest scripts/ingest/sync-watch-order.ts [--dry-run]
+// --dry-run (RM58 fix 4): reads everything, counts what it would upsert, names what it would drop, writes nothing.
 
-import { db, selectAll, startRun, finishRun } from './lib/db';
+import { db, selectAll, startRun, finishRun, DRY_RUN } from './lib/db';
 import { loadRelatedWorkRegistry, lookupRelatedWork, wikiKey } from './lib/related-work-ids';
 import { RULED_LABELS, RULED_RECORDS } from './lib/rulings/watch-order-labels';
 
@@ -69,9 +70,10 @@ async function main() {
         const holder = heldBy.get(`${f.series_id}#${known.anilist_id}`);
         if (holder == null || holder === Number(f.position)) { row.anilist_id = known.anilist_id; identities++; }
       }
+      n++;
+      if (DRY_RUN) continue; // RM58 fix 4: the count is what a run would upsert
       const { error } = await db.from('watch_order_entries').upsert(row, { onConflict: 'series_id,position' });
       if (error) throw new Error(`${f.series_id}@${f.position}: ${error.message}`);
-      n++;
     }
     // entries whose fractional record vanished (re-dispositioned) drop out
     // G57 / I45: this writer deletes ONLY its own rows (origin 'wiki'); the related-works ledger (origin 'halo') and
@@ -82,12 +84,13 @@ async function main() {
     for (const e of existing) {
       if ((e.origin ?? 'wiki') !== 'wiki') continue;
       if (!keep.has(`${e.series_id}|${e.position}`)) {
-        await db.from('watch_order_entries').delete().eq('series_id', e.series_id).eq('position', e.position);
+        if (DRY_RUN) console.log(`  would drop ${e.series_id}@${e.position} (dry run)`);
+        else await db.from('watch_order_entries').delete().eq('series_id', e.series_id).eq('position', e.position);
         dropped++;
       }
     }
     const labeled = fr.filter((f) => RULED_LABELS[f.series_id]?.[Number(f.position)] != null).length;
-    console.log(`watch_order_entries: ${n} synced (${labeled} labeled/surfaced, ${identities} identities from the registry), ${dropped} dropped`);
+    console.log(`watch_order_entries${DRY_RUN ? ' (dry run, nothing written)' : ''}: ${n} synced (${labeled} labeled/surfaced, ${identities} identities from the registry), ${dropped} dropped`);
     await finishRun(runId, 'ok', { fetched: 0, unchanged: 0, changed: n, flagged: 0 }, 'watch-order sync');
   } catch (e) {
     await finishRun(runId, 'error', { fetched: 0, unchanged: 0, changed: 0, flagged: 0 }, String(e).slice(0, 200));
