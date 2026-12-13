@@ -609,8 +609,15 @@ const dropOf = (r: StoredAnchor, filter: AnchorDropFilter): AnchorDrop => ({ epi
 /** the annotation kinds that mark a ruled reorder (the same two the audit's rearranged-zone classes read as settled) */
 export const REARRANGEMENT_KINDS = ['rearranged', 'graft'] as const;
 export type RearrangementMark = { episode: number; kind: string; chapters: string | null; note?: string | null; origin?: string | null };
-/** the words syncAnchors itself writes on a graft it records from AFG's bonus chapters */
+/** the words syncAnchors itself writes first on a graft it records from AFG's bonus chapters — written by the writer
+ *  below and read by isAutoGraftNote, one constant for both.
+ *  A STAND-IN (round 3, item 2): the standard is the annotation's own `origin` naming the writer that made it, which
+ *  arrives with RM58 call 4's migration; until then the note's opening is the only stored mark of this writer's graft
+ *  (both store origin `research`). Retire this constant and isAutoGraftNote when that migration lands. */
 export const AUTO_GRAFT_NOTE_PREFIX = 'AFG chart lists bonus/fractional chapter(s)';
+/** true when the note opens with AUTO_GRAFT_NOTE_PREFIX, trimmed and case-insensitive (the stand-in above) */
+export const isAutoGraftNote = (note: string | null | undefined): boolean =>
+  String(note ?? '').trim().toLowerCase().startsWith(AUTO_GRAFT_NOTE_PREFIX.toLowerCase());
 
 /** A curated anchor is a ruled back-jump, not an ordering limit, when all of these stored facts say so (round 2, item 4):
  *  - it is the BACK-JUMP (round 3, item 1): walking the curated anchors (chapter_anchors, source manual / wiki) in
@@ -636,7 +643,7 @@ export function isRearrangementAnchor(
     (m) =>
       m.episode === c.episode &&
       (REARRANGEMENT_KINDS as readonly string[]).includes(m.kind) &&
-      !String(m.note ?? '').startsWith(AUTO_GRAFT_NOTE_PREFIX) &&
+      !isAutoGraftNote(m.note) &&
       !!m.chapters &&
       parseChapters(m.chapters).includes(ch),
   );

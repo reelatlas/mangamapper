@@ -91,6 +91,12 @@ describe('round 3, item 1: only the anchor that goes down is the back-jump', () 
     const p = planAnchorSync({ derived: deriveAnchors([ep(9, [25]), ep(11, [15])]), curated: curatedB, marks: marksB, typeOf: () => 'canon', isSuppressed: () => false, stored: [] });
     expect(p.write).toEqual([]);
   });
+  it('round 3, item 2: the writer\'s own graft is read trimmed and case-insensitive', () => {
+    const curatedA = [{ episode: 5, chapter: 30 }, { episode: 10, chapter: 20.5 }];
+    const m = (note: string) => [{ episode: 10, kind: 'graft', chapters: '20.5', note, origin: 'research' }];
+    expect(isRearrangementAnchor({ episode: 10, chapter: 20.5 }, m('  afg CHART lists bonus/fractional chapter(s) 20.5 woven in'), curatedA)).toBe(false);
+    expect(isRearrangementAnchor({ episode: 10, chapter: 20.5 }, m('Research: ep 10 grafts the omake 20.5'), curatedA)).toBe(true);
+  });
   it('a back-jump that is the only curated anchor stays a limit (the safe side)', () => {
     expect(isRearrangementAnchor({ episode: 50, chapter: 10 }, [{ episode: 50, kind: 'rearranged', chapters: '8-10' }], [{ episode: 50, chapter: 10 }])).toBe(false);
   });
