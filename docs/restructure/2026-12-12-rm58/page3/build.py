@@ -63,8 +63,8 @@ G = [
         ['Not classified yet: 1,904 episodes say canon only because nothing ever looked', 'add', 'An honest gap beats a guessed canon'],
         ['Anime-only material that counts as canon: today a note (adopted), on 122 episodes, never shown', 'add', 'As a shown note beside the type, never a fourth type'],
     ], [['Nothing. One older word, anime-only-canon, was retired on 2026-08-26', 'no', 'Already done']]],
-    ['kind', 'episode', 'Kind', 'What kind of release an episode is', 'One an episode. Stored as "format"', ('episodes', 'format'), [
-        ['tv', 'A regular TV episode', ['episode'], [RN, 'episode', 'A recap airs on TV too; "episode" is the regular one']],
+    ['kind', 'episode', 'Format', 'What kind of release an episode is', 'One an episode', ('episodes', 'format'), [
+        ['tv', 'A regular TV episode', ['episode'], [K, '', 'AniList\'s word, and the list is named Format']],
         ['ova', 'Released on video, not broadcast', [], [K, '', 'The field\'s own word']],
         ['special', 'A special outside the regular run', [], [K, '', 'The field\'s own word']],
         ['movie', 'A film numbered into the run', ['film'], [K, '', 'AniList\'s word']],
@@ -73,7 +73,9 @@ G = [
     ], [
         ['Recap used as a kind: 29 episodes carry a recap note and 1 has the kind', 'add', 'Your example; each of the 29 looked at once'],
         ['A recap\'s own type inside the kind: recap only, canon, mixed or filler', 'add', 'No new field: the type, read on a recap'],
-        ['The group\'s own name: "kind" reads plainer than "format"', 'add', 'Renamed with the other stored names'],
+        ['ONA, released online first: AniList gives it for 153 of the 1,724 works we hold, and we have no word for it', 'add', 'AniList\'s own word; today those sit under another format'],
+        ['TV short, under 15 minutes: AniList gives it for 14 works we hold', 'add', 'AniList\'s own word'],
+        ['Music video: AniList gives it for 1 work we hold', 'later', 'One work; nothing to map'],
     ], [['The same four words (ova, special, movie, recap) are stored in three places: here, parts of a series, related works. One list', 'do', 'One list, read by all three']]],
 
     ['elsewhere', 'made', 'Material from somewhere else', 'A note that part of the episode comes from another place', 'Any number an episode', ('annotations', 'kind'), [
@@ -163,7 +165,10 @@ G = [
         ['finished', 'The anime has ended', [], [K, '', '']],
         ['airing', 'New episodes are coming out', [], [K, '', '']],
         ['upcoming', 'Announced, not aired', [], [K, '', '']],
-    ], [], []],
+    ], [
+        ['Hiatus: AniList has the status; no series we hold is on one today', 'add', 'A real state, and not the same as upcoming'],
+        ['Cancelled: AniList gives it for 1 work we hold', 'add', 'A real state'],
+    ], []],
     ['visibility', 'series', 'Shown or held back', 'Whether a series is in the catalog a visitor sees', 'One a series', ('series', 'visibility'), [
         ['public', 'In the list and the search', [], [K, '', '']],
         ['staged', 'Held back: its types are only defaults', ['not published yet'], [K, '', 'Ours alone; no visitor sees the word']],
@@ -176,7 +181,7 @@ G = [
         ['ova', 'An OVA', [], [K, '', '']],
         ['movie', 'A film', [], [K, '', '']],
         ['special', 'A special', [], [K, '', '']],
-    ], [['recap, which the other two lists of these words have', 'add', 'Comes with the one shared list']], [['One list for kind, shared with episodes and related works', 'do', '']]],
+    ], [['recap, which the other two lists of these words have', 'add', 'Comes with the one shared list']], [['One list for format, shared with episodes and related works', 'do', '']]],
     ['series_relation', 'series', 'Series to series', 'How one series in the catalog relates to another', 'Any number a pair of series', ('relations', 'kind'), [
         ['sequel', 'Continues the other', [], [K, '', 'AniList\'s words, kept as they are']],
         ['prequel', 'Comes before the other', [], [K, '', '']],
@@ -199,13 +204,13 @@ G = [
         ['manga_only', 'In the manga, no episode', [], [RN, 'manga_telling', 'As on the arcs']],
     ], [], []],
 
-    ['work_kind', 'work', 'Kind', 'What kind of release a related work is', 'One a work', ('works', 'kind'), [
+    ['work_kind', 'work', 'Format', 'What kind of release a related work is', 'One a work. Stored as "kind"', ('works', 'kind'), [
         ['movie', 'A film', [], [K, '', '']],
         ['special', 'A special', [], [K, '', '']],
         ['ova', 'An OVA', [], [K, '', '']],
         ['recap', 'A recap or compilation', ['compilation'], [K, '', '']],
         ['', 'Not known', [], [K, '', 'Three works; shown as "Not known yet"']],
-    ], [], [['One list for kind, shared with episodes and parts of a series', 'do', '']]],
+    ], [], [['One list for format, shared with episodes and parts of a series', 'do', '']]],
     ['work_standing', 'work', 'Type', 'Where a related work\'s story comes from', 'One a work. Stored as "standing"', ('works', 'standing'), [
         ['filler', 'Made for the anime', [], [K, '', 'The episode\'s own three words']],
         ['canon', 'Adapts the source', [], [K, '', '']],
@@ -324,51 +329,54 @@ original = {'series': tally('series', 'source_type').get('original', 0), 'tellin
 # The structure I recommend, whole: a block, its one line, then its fields: [name, how many, what it answers, the values,
 # today's stored words that land here (each must be a label on this page), a note on what is there today].
 STRUCT = [
-    ['An episode, and a related work', 'The same four answers for both, in this order', [
-        ['Kind', 'One', 'What kind of release it is', ['Episode', 'Recap', 'Special', 'OVA', 'Movie', 'Not known yet'], ['tv', 'ova', 'special', 'movie', 'recap', 'season'], 'Three lists today (an episode\'s format, a part of a series, a related work): one list'],
-        ['Type', 'One', 'Where its story comes from', ['Canon', 'Mixed', 'Filler', 'Not classified yet'], ['canon', 'mixed', 'filler'], '"Type" on an episode and "standing" on a related work: one name'],
-        ['How much is canon', 'One, when it is not all or none', 'A size in plain words, with minutes where a source prints them', ['A moment', 'A scene', 'About half', 'Most'], [], 'Nothing stored today. My rulings say sliver and substantial'],
-        ['Place', 'One of each', 'Where it sits, and where it shows', ['Place in watch order', 'Place in story order', 'Counts toward the episodes, or not', 'Shown in the list, or beside it'], [], 'Watch order only today; nothing can say "beside the list"'],
+    ['An episode, and a related work', 'The same answers for both, in this order', [
+        ['Format', 'One', 'What kind of release it is', [['TV', 'Broadcast on television'], ['TV short', 'Under 15 minutes, on television'], ['ONA', 'Released online first'], ['OVA', 'Released on disc, not broadcast'], ['Special', 'Outside the regular run'], ['Movie', 'A film'], ['Recap', 'The whole thing is a recap'], ['Not known yet', 'Nothing says']], ['tv', 'ova', 'special', 'movie', 'recap', 'season'], 'Three lists today (an episode\'s format, a part of a series, a related work): one list. TV short and ONA are new'],
+        ['Type', 'One', 'Where its story comes from', [['Canon', 'From the source'], ['Mixed', 'Part source, part anime-only'], ['Filler', 'Anime-only'], ['Not classified yet', 'Nobody has looked']], ['canon', 'mixed', 'filler'], '"Type" on an episode and "standing" on a related work: one name'],
+        ['How much is canon', 'One, when it is not all or none', 'A size in plain words, with minutes where a source prints them', [['A moment', 'A few panels, a cameo, a line'], ['A scene', 'One whole scene'], ['About half', ''], ['Most', '']], [], 'Nothing stored today. My rulings say sliver and substantial'],
+        ['Order', 'Two numbers', 'Where it sits', [['Watch order', 'Its place in the order to watch'], ['Story order', 'Its place in the story\'s own timeline, stored only where it differs']], [], 'Watch order only today'],
+        ['Counted', 'One', 'Whether it is one of the series\' numbered episodes', [['Counted', 'Part of the episode total: a film numbered into the run'], ['Not counted', 'Outside the total: a film beside a 220-episode series']], [], 'Worked out from a table today, never stored on the work'],
+        ['Listed', 'One', 'Where a reader finds it', [['In the list', 'A row among the episodes, at its place'], ['Beside the list', 'A card next to the episodes, as a related work']], [], 'Nothing can say "beside the list" today'],
     ]],
     ['Each part of an episode', 'An episode is one part or several. Each part answers five things', [
-        ['From', 'One', 'Where the material comes from', ['The source', 'Same story, other series', 'Another work', 'The author, unpublished', 'Anime-only', 'Earlier episodes'], ['side_source', 'chain_source', 'recap'], 'Three notes today; the rest is unsaid'],
-        ['Shown', 'One', 'Whether this is where that material is adapted', ['Only here', 'Also elsewhere'], [], 'Nothing stored today. My rulings say sole adaptation and duplicate'],
-        ['Counts', 'One', 'Whether it counts toward the type', ['Yes', 'No'], [], 'Nothing stored today. My rulings say significant, sliver and weightless'],
-        ['Treated', 'Any number', 'How the material is handled', ['As written', 'Out of order', 'Shortened', 'Part of the chapter', 'Changed', 'Departs', 'Loosely follows', 'Moved scene'], ['rearranged', 'abridged', 'partial', 'divergence', 'loose_parallel', 'graft'], 'divergence splits into Changed and Departs'],
-        ['Story weight', 'One', 'What it is to the story', ['Turning point', 'Part of the story', 'Side story'], ['side_story'], 'One note today. My rulings say load-bearing'],
+        ['From', 'One', 'Where the material comes from', [['The source', 'The manga or novel the series adapts'], ['Same story, other series', 'A sequel or prequel manga of the same story'], ['Another work', 'A different work: a novel, a game, a film'], ['The author, unpublished', 'Written by the source\'s author, in no published book'], ['Anime-only', 'Made by the studio'], ['Earlier episodes', 'Footage or events already shown: a recap segment']], ['side_source', 'chain_source', 'recap'], 'Three notes today; the rest is unsaid'],
+        ['Adapted', 'One', 'Whether this is where that material is adapted', [['Only here', 'No other episode adapts it'], ['Also elsewhere', 'Another episode adapts it too: this is a repeat or a preview']], [], 'Nothing stored today. My rulings say sole adaptation and duplicate'],
+        ['Counts', 'One', 'Whether the part is enough to change the episode\'s type', [['Yes', 'Big or important enough: it moves the type'], ['No', 'A glimpse or a repeat: noted, and the type ignores it']], [], 'Nothing stored today. My rulings say significant, sliver and weightless'],
+        ['Treated', 'Any number', 'How the material is handled', [['As written', 'Follows the chapter as it is'], ['Out of order', 'The source\'s events in another order'], ['Shortened', 'Chapters cut down'], ['Part of the chapter', 'Only some of its pages'], ['Changed', 'The same events, restaged: still faithful'], ['Departs', 'The events differ from the source'], ['Loosely follows', 'The arc\'s shape, and no actual scene'], ['Moved scene', 'A scene from another chapter, placed here']], ['rearranged', 'abridged', 'partial', 'divergence', 'loose_parallel', 'graft'], 'divergence splits into Changed and Departs'],
+        ['Story weight', 'One', 'What it is to the story', [['Turning point', 'The story turns on it: a death, a reveal, an arc\'s end'], ['Part of the story', 'Ordinary main-story material'], ['Side story', 'Outside the main line: skipping it loses nothing']], ['side_story'], 'One note today. My rulings say load-bearing'],
     ]],
     ['Who stands behind an episode', 'Material outside the source that counts, or stopped counting', [
-        ['Standing', 'Any number', 'Whose act, and my ruling on it', ['Counts as canon: by the author, the studio or the community', 'Named and refused', 'Dropped later'], ['adopted', 'author', 'studio', 'community', 'retconned'], 'A refused hand has no home today'],
+        ['Standing', 'Any number', 'Whose act, and my ruling on it', [['Counts as canon', 'One value, with who as its sub-value: the author, the studio or the community'], ['Named and refused', 'Someone tied to the source is credited, and I ruled it still does not count'], ['Dropped later', 'It was canon, and the source later dropped it']], ['adopted', 'author', 'studio', 'community', 'retconned'], 'A refused hand has no home today'],
     ]],
-    ['Any stored value', 'Every value carries the same three things', [
-        ['Source', 'One', 'Where it was read', ['Anime Filler List', 'Anime Filler Guide', 'AniList', 'MangaUpdates', 'Wikipedia', 'Research'], ['afl', 'afg', 'afg-continua', 'anilist', 'mu', 'wiki', 'wikipedia', 'halo', 'stitch', 'research'], 'Six lists today, three spellings of two sources: one list'],
-        ['Standing', 'One', 'How settled it is', ['Derived', 'Researched', 'Ruled', 'Locked'], ['manual', 'healer', 'ruling'], 'manual splits into Researched and Ruled'],
-        ['Look again', 'When it applies', 'Accepted for now, with why', ['Look again'], ['unverified'], 'One note today, for one case'],
+    ['Any stored value', 'Every value carries the same things', [
+        ['Source', 'One or several', 'Where it was read', [['Anime Filler List', ''], ['Anime Filler Guide', ''], ['AniList', ''], ['MangaUpdates', ''], ['Wikipedia', 'One site, spelled two ways today'], ['A fan wiki', 'Named: the One Piece Wiki, Narutopedia'], ['Another site', 'Kept by its address, with its class in the source register']], ['afl', 'afg', 'afg-continua', 'anilist', 'mu', 'wiki', 'wikipedia', 'halo', 'stitch', 'research'], 'Six lists today; "research" is how a value was settled, not where it was read'],
+        ['Standing', 'One', 'How settled it is', [['Derived', 'Read straight from a source by a script'], ['Researched', 'Settled by reading several sources'], ['Ruled', 'Decided by me'], ['Locked', 'Closed: no refresh changes it']], ['manual', 'healer', 'ruling'], 'manual splits into Researched and Ruled'],
+        ['Differs from its source', 'When it applies', 'We took a source and corrected it', [['Adjusted', 'With what the source said, and why ours differs']], [], 'Nothing stored today: a corrected value looks like any other'],
+        ['Look again', 'When it applies', 'Accepted for now, with why', [['Look again', '']], ['unverified'], 'One note today, for one case'],
     ]],
-    ['A chapter position', 'Where the reader is after an episode', [
-        ['Continue point', 'One', 'Where to pick up the source', ['Mid-chapter', 'Next chapter', 'Skipped chapter', 'After the finale'], ['open', 'walk', 'hole', 'post_series'], 'Renamed; no screen reads them yet'],
+    ['A chapter position', 'Where the reader is after an episode. The chapter number is stored too: this says why it is that number', [
+        ['Continue point', 'One', 'Where to pick up the source', [['Mid-chapter', 'The episode stopped partway through: start that chapter again'], ['Next chapter', 'The episode ended on a chapter\'s last page'], ['Skipped chapter', 'The anime jumped over a chapter: read it first'], ['After the finale', 'The anime is over, and the source goes on from here']], ['open', 'walk', 'hole', 'post_series'], 'Renamed; no screen reads them yet'],
     ]],
     ['A series', 'One of each a series', [
-        ['Source type', 'One', 'What it adapts', ['Manga', 'Light novel', 'Manhwa', 'Webtoon', 'Visual novel', 'Video game', 'Anime-first'], ['manga', 'light_novel', 'manhwa', 'webtoon', 'visual_novel', 'video_game', 'original'], 'original becomes Anime-first'],
-        ['Relation to its source', 'One', 'Adapts it, or tells the same story beside it', ['Adaptation', 'Parallel telling'], ['adaptation', 'parallel'], 'As today'],
-        ['Chapters', 'One', 'Whether episodes can be tied to chapters', ['Mapped', 'Unmapped'], ['chapter', 'loose'], 'loose becomes Unmapped'],
-        ['Source status', 'One', 'Whether the source is still coming out', ['Finished', 'Publishing', 'Hiatus', 'None'], ['finished', 'publishing', 'hiatus', 'none'], 'Stored as "manga_status" today'],
-        ['The anime\'s run', 'One', 'Whether the anime is still airing', ['Finished', 'Airing', 'Upcoming'], ['airing', 'upcoming'], 'As today'],
-        ['Shown', 'One', 'Whether a visitor sees it', ['Public', 'Staged'], ['public', 'staged'], 'As today'],
-        ['Locked', 'One', 'Closed to refreshes, by my ruling', ['Locked', 'Open'], [], 'Nothing set today'],
-        ['Series to series', 'Any number', 'How two series relate', ['Sequel', 'Prequel', 'Alternative', 'Parent', 'Spin-off', 'Side story', 'Remake'], ['sequel', 'prequel', 'alternative', 'parent', 'spin_off', 'remake'], 'AniList\'s words; one direction stored'],
-        ['A parallel telling', 'Where it applies', 'Which telling carries an arc or an episode', ['Shared', 'Anime telling', 'Manga telling', 'Another work', 'Aligned', 'Told differently'], ['shared', 'anime_only', 'manga_only', 'aligned', 'divergent'], 'anime_only here is not the anime-only that means filler'],
+        ['Source type', 'One', 'What it adapts', [['Manga', ''], ['Light novel', ''], ['Manhwa', ''], ['Webtoon', ''], ['Visual novel', ''], ['Video game', ''], ['Anime-first', 'No source: the anime is the story']], ['manga', 'light_novel', 'manhwa', 'webtoon', 'visual_novel', 'video_game', 'original'], 'original becomes Anime-first'],
+        ['Relation to its source', 'One', 'Adapts it, or tells the same story beside it', [['Adaptation', 'The anime adapts the source'], ['Parallel telling', 'The anime and the manga were each made from one outline; neither adapts the other']], ['adaptation', 'parallel'], 'As today'],
+        ['Chapters', 'One', 'Whether episodes can be tied to chapters', [['Mapped', ''], ['Unmapped', 'Too loose an adaptation to tie to chapters']], ['chapter', 'loose'], 'loose becomes Unmapped'],
+        ['Source status', 'One', 'Whether the source is still coming out', [['Finished', ''], ['Publishing', ''], ['Hiatus', ''], ['None', 'There is no source: an anime-first series']], ['finished', 'publishing', 'hiatus', 'none'], 'Stored as "manga_status" today; None is wrong on 57 series that have a source'],
+        ['The anime\'s run', 'One', 'Whether the anime is still airing', [['Finished', ''], ['Airing', ''], ['Upcoming', 'Announced, not aired'], ['Hiatus', 'Started, and paused'], ['Cancelled', '']], ['airing', 'upcoming'], 'Hiatus and Cancelled are new'],
+        ['Shown', 'One', 'Whether a visitor sees it', [['Public', ''], ['Staged', 'Held back until its types are classified']], ['public', 'staged'], 'As today'],
+        ['Locked', 'One', 'Closed to refreshes, by my ruling', [['Locked', ''], ['Open', '']], [], 'Nothing set today'],
+        ['Series to series', 'Any number', 'How two series in the catalog relate', [['Sequel', 'Continues it'], ['Prequel', 'Comes before it'], ['Alternative', 'Another version of the same story'], ['Parent', 'The main series a side story belongs to'], ['Side story', 'A side story of its parent'], ['Spin-off', 'The same world, another focus'], ['Remake', '']], ['sequel', 'prequel', 'alternative', 'parent', 'spin_off', 'remake'], 'AniList\'s words; one direction stored'],
+        ['A parallel telling', 'Where it applies', 'Which telling carries an arc or an episode. One series today: Dragon Ball Super', [['Shared', 'Both the anime and the manga tell this arc'], ['Anime telling', 'Only the anime tells it'], ['Manga telling', 'Only the manga tells it'], ['Another work', 'It comes from a film'], ['Aligned', 'This episode and the manga tell the event the same way'], ['Told differently', 'The same event, told another way']], ['shared', 'anime_only', 'manga_only', 'aligned', 'divergent'], 'anime_only here is not the anime-only that means filler'],
     ]],
 ]
 GOES = [
     'The retired continue word parity',
     'unverified, into Look again',
-    'Three lists of kind words, into one',
+    'Three lists of format words, into one',
     '"Standing" as a second name for type',
     'manual, split into Researched and Ruled',
     'Sliver, significant, substantial and weightless as loose words in notes',
     '"Original" and "anime-only" used three ways',
-    '"Format" and "manga_status" as names: Kind and Source status',
+    '"manga_status" as a name: Source status',
 ]
 known = {l['word'] for g in groups for l in g['labels']}
 structure = []

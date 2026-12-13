@@ -167,14 +167,14 @@ $('recap').innerHTML = [
   line('Recap / filler', chip('Can be hidden', 'good'), '<span>New anime-only material and nothing from the source</span>'),
 ].join('');
 $('shape').innerHTML = DATA.structure.map((b) => '<div class="list"><div class="head-text"><h3>' + esc(b.title) + '</h3><p class="note">' + esc(b.note) + '</p></div><ul class="rows">'
-  + b.fields.map((f) => line(esc(f.name), chip(f.many), '<span>' + esc(f.answers) + '</span><span class="bar">' + f.values.map((v) => chip(v)).join('') + '</span>'
+  + b.fields.map((f) => line(esc(f.name), chip(f.many), '<span>' + esc(f.answers) + '</span>' + f.values.map((v) => '<span class="bar">' + chip(v[0]) + (v[1] ? '<span>' + esc(v[1]) + '</span>' : '') + '</span>').join('')
     + (f.today.length ? '<span class="bar">Today' + f.today.map((w) => '<code>' + esc(w) + '</code>').join('') + '</span>' : '') + '<span>' + esc(f.said) + '</span>')).join('') + '</ul></div>').join('');
 $('shape-said').textContent = DATA.structure.reduce((t, b) => t + b.fields.length, 0) + ' questions in ' + DATA.structure.length + ' blocks, where today there are ' + DATA.lists + ' lists';
 $('goes').innerHTML = DATA.goes.map((g) => '<li>' + esc(g) + '</li>').join('');
 $('together').innerHTML = [
-  line('Episode', chip('Canon'), '<span>A regular episode from the source</span>'),
-  line('Episode', chip('Filler') + chip('A scene'), '<span>Anime-only, with one source scene noted and where else it is adapted</span>'),
-  line('Episode', chip('Mixed') + chip('About half'), '<span>Half source, half anime-only</span>'),
+  line('TV', chip('Canon'), '<span>A regular episode from the source</span>'),
+  line('TV', chip('Filler') + chip('A scene'), '<span>Anime-only, with one source scene noted and where else it is adapted</span>'),
+  line('TV', chip('Mixed') + chip('About half'), '<span>Half source, half anime-only</span>'),
   line('Recap', chip('Canon') + chip('A scene'), '<span>A recap with a new source scene: always shown</span>'),
   line('Movie', chip('Filler'), '<span>A film made for the anime</span>'),
   line('OVA', chip('Canon') + chip('Side story'), '<span>A side story from the source, outside the main line</span>'),
