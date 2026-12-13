@@ -45,3 +45,12 @@ export type StatusSeries = { id: string; source_type: string | null; manga_statu
  */
 export const originalWithSourceStatus = (s: StatusSeries): boolean =>
   sourceKindOf(s.source_type) != null && !seriesHasSource(s.source_type) && s.manga_status != null && s.manga_status !== 'none';
+
+/**
+ * T22 / T25: a series whose source kind has a source (the registry's seriesHasSource: any registered kind but
+ * `original`) and whose manga_status is 'none'. T22 as written makes 'none' mean "no source publication attached", so
+ * each line is a series whose source's status is not read yet: a publication to attach, or a status to read from a
+ * source AniList does not carry (a game, a visual novel). The settled words of 2026-12-13 (RM58 page 4): a series with a
+ * source reads its status from the source. A queue (research or a ruling), never a guess (P6).
+ */
+export const seriesWithoutSourceStatus = (s: StatusSeries): boolean => seriesHasSource(s.source_type) && s.manga_status === 'none';

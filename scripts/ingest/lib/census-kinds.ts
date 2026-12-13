@@ -65,6 +65,9 @@ export const CENSUS_CLASS_KINDS: Record<string, CensusClassKind> = {
   // T22 / T25: an anime-first series carrying a source status; the series writer's status call is where it is held at
   // zero, so a hand fix alone is undone by the next refresh: a violation
   original_with_source_status: 'violation',
+  // T22 / T25: a series with a source whose status is not read yet waits on research (a publication to attach) or a
+  // ruling (a source AniList carries no status for): a queue
+  series_without_source_status: 'queue',
 };
 
 /** the suffix printed beside a class count */

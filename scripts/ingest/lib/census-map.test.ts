@@ -3,7 +3,7 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { anchorsOnNoncanonRows, continueSourceWithoutKind, originalWithSourceStatus, type AnchorRow, type ContinueRow, type StatusSeries, type TypedRow } from './census-map';
+import { anchorsOnNoncanonRows, continueSourceWithoutKind, originalWithSourceStatus, seriesWithoutSourceStatus, type AnchorRow, type ContinueRow, type StatusSeries, type TypedRow } from './census-map';
 import { CENSUS_CLASS_KINDS } from './census-kinds';
 import { MAPPING_MODES } from './rulings/mapping-modes';
 
@@ -85,5 +85,26 @@ describe('originalWithSourceStatus (T22 / T25)', () => {
   it('the census counts it as a violation', () => {
     expect(AUDIT).toMatch(/originalWithSourceStatus\(row\)\) classes\.original_with_source_status\.push/);
     expect(CENSUS_CLASS_KINDS.original_with_source_status).toBe('violation');
+  });
+});
+
+describe('seriesWithoutSourceStatus (T22 / T25)', () => {
+  const s = (r: Partial<StatusSeries>): StatusSeries => ({ id: 's', source_type: 'light_novel', manga_status: 'none', manga_anilist_id: null, ...r });
+
+  it("lists every kind with a source at 'none' (a light novel, a visual novel, a game, a webtoon, a manga)", () => {
+    for (const k of ['light_novel', 'visual_novel', 'video_game', 'webtoon', 'manga']) expect(seriesWithoutSourceStatus(s({ source_type: k }))).toBe(true);
+  });
+
+  it('passes a series with a status, an anime-first series, and an unregistered or missing kind', () => {
+    expect(seriesWithoutSourceStatus(s({ manga_status: 'publishing' }))).toBe(false);
+    expect(seriesWithoutSourceStatus(s({ manga_status: null }))).toBe(false);
+    expect(seriesWithoutSourceStatus(s({ source_type: 'original' }))).toBe(false);
+    expect(seriesWithoutSourceStatus(s({ source_type: null }))).toBe(false);
+    expect(seriesWithoutSourceStatus(s({ source_type: 'not_a_kind' }))).toBe(false);
+  });
+
+  it('the census counts it as a queue', () => {
+    expect(AUDIT).toMatch(/seriesWithoutSourceStatus\(row\)\) classes\.series_without_source_status\.push/);
+    expect(CENSUS_CLASS_KINDS.series_without_source_status).toBe('queue');
   });
 });
