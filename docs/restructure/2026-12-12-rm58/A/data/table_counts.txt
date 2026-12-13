@@ -1,0 +1,8 @@
+ingest_mangaupdates rows 1 of 207
+ingest_wikipedia_chapters rows 1 of 146
+ingest_anilist_rankings rows 1 of 20629
+ingest_afg_pages rows 1 of 266
+ingest_afl_shows rows 1 of 327
+manga_reader_sites rows 1 of 13
+profiles rows 1 of 3
+anime_progress rows 1 of 17

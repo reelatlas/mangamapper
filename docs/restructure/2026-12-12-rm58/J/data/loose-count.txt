@@ -1,0 +1,1 @@
+mapping-modes.ts loose entries=10

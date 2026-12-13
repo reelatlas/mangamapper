@@ -1,0 +1,5 @@
+bundle=refresh-afg commits_on_main=150 first=2026-08-22 authors=reelatlas,
+bundle=refresh-afl commits_on_main=147 first=2026-08-22 authors=reelatlas,
+bundle=refresh-anilist commits_on_main=146 first=2026-08-22 authors=reelatlas,
+bundle=refresh-discovery commits_on_main=36 first=2026-09-05 authors=reelatlas,
+bundle=refresh-mu commits_on_main=132 first=2026-08-23 authors=reelatlas,

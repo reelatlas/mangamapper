@@ -1,0 +1,8 @@
+episodes 1 of 7 ['minted_by'] filter-only: ['series_id']
+chapter_anchors 8 of 13 ['source', 'note', 'created_at', 'continue_chapter', 'chapters_adapted', 'continue_kind', 'continue_note', 'continue_source'] filter-only: ['series_id']
+episode_annotations 5 of 8 ['chapters', 'note', 'created_at', 'basis', 'origin'] filter-only: ['series_id']
+series 25 of 54 ['anilist_id', 'mal_id', 'title_english', 'synonyms', 'cover_color', 'banner_url', 'format', 'end_date', 'season', 'season_year', 'next_airing_at', 'duration_min', 'average_score', 'mean_score', 'favourites', 'trending', 'tags', 'studios', 'is_adult', 'updated_at', 'afl_slug', 'continue_from_chapter', 'max_adapted_chapter', 'asterisk_review', 'permanence'] filter-only: ['start_date']
+volume_boundaries 3 of 7 ['source', 'source_page', 'created_at'] filter-only: ['manga_anilist_id']
+watch_order_entries 6 of 15 ['note', 'created_at', 'anilist_id', 'relation', 'origin', 'standing'] filter-only: ['series_id']
+anime_progress 0 of 9 [] filter-only: []
+manga_reader_sites 0 of 9 [] filter-only: []

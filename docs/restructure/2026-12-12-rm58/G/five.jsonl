@@ -1,0 +1,120 @@
+{"series_id": "dragon-ball-z", "condition": "anime finished", "met": "yes", "evidence": "g-30", "rows": ["g-30", "g-2", "g-5"]}
+{"series_id": "dragon-ball-z", "condition": "source kind ruled (not null, not other)", "met": "yes", "evidence": "g-30", "rows": ["g-30", "g-6"]}
+{"series_id": "dragon-ball-z", "condition": "source finished where an instrument exists", "met": "yes", "evidence": "g-30", "rows": ["g-30", "g-7", "g-24", "g-28"]}
+{"series_id": "dragon-ball-z", "condition": "mapping mode not loose where an instrument exists", "met": "yes", "evidence": "g-30", "rows": ["g-30", "g-10"]}
+{"series_id": "dragon-ball-z", "condition": "not a parallel series where an instrument exists", "met": "unknown", "evidence": "g-30", "rows": ["g-30", "g-11"]}
+{"series_id": "dragon-ball-z", "condition": "mapping full (ok_full)", "met": "yes", "evidence": "g-30", "rows": ["g-30", "g-8"]}
+{"series_id": "dragon-ball-z", "condition": "a research/manual-tier anchor where an instrument exists", "met": "yes", "evidence": "g-30", "rows": ["g-30", "g-9"]}
+{"series_id": "dragon-ball-z", "condition": "no open census item in the 50 OPEN_CLASSES, whole", "met": "unknown", "evidence": "g-30", "rows": ["g-30", "g-12", "g-15"]}
+{"series_id": "dragon-ball-z", "condition": "no anchor on a filler or other non-canon row", "met": "yes", "evidence": "g-30", "rows": ["g-30", "g-12"]}
+{"series_id": "dragon-ball-z", "condition": "no derived fractional-chapter anchor", "met": "yes", "evidence": "g-30", "rows": ["g-30", "g-12"]}
+{"series_id": "dragon-ball-z", "condition": "asterisk annotations signed (approved) or none", "met": "no", "evidence": "g-30", "rows": ["g-30", "g-16", "g-17", "g-21"]}
+{"series_id": "dragon-ball-z", "condition": "no unruled fractional", "met": "yes", "evidence": "g-30", "rows": ["g-30", "g-12", "g-21"]}
+{"series_id": "dragon-ball-z", "condition": "every episode row has title, air_date, format, minted_by", "met": "yes", "evidence": "g-30", "rows": ["g-30", "g-12"]}
+{"series_id": "dragon-ball-z", "condition": "episode rows equal aired episodes", "met": "yes", "evidence": "g-30", "rows": ["g-30", "g-12"]}
+{"series_id": "dragon-ball-z", "condition": "no canon episode past the last anchor", "met": "yes", "evidence": "g-30", "rows": ["g-30", "g-12"]}
+{"series_id": "dragon-ball-z", "condition": "no gap of more than 12 canon episodes between anchors", "met": "yes", "evidence": "g-30", "rows": ["g-30", "g-12"]}
+{"series_id": "dragon-ball-z", "condition": "every episode row inside a component span", "met": "yes", "evidence": "g-30", "rows": ["g-30", "g-12"]}
+{"series_id": "dragon-ball-z", "condition": "volume boundaries within the chapter total", "met": "yes", "evidence": "g-30", "rows": ["g-30", "g-13", "g-14"]}
+{"series_id": "dragon-ball-z", "condition": "volume boundary starts rise", "met": "yes", "evidence": "g-30", "rows": ["g-30", "g-13"]}
+{"series_id": "dragon-ball-z", "condition": "no open ingest_flags row", "met": "no", "evidence": "g-35", "rows": ["g-35", "g-18", "g-19", "g-22"]}
+{"series_id": "dragon-ball-z", "condition": "signed into the lock (series.permanence set)", "met": "no", "evidence": "g-30", "rows": ["g-30", "g-1", "g-20"]}
+{"series_id": "dragon-ball-z", "condition": "mapping researched and cross-verified", "met": "unknown", "evidence": "g-30", "rows": ["g-30", "g-1"]}
+{"series_id": "dragon-ball-z", "condition": "not touched by a rule change since its last deep read", "met": "unknown", "evidence": "g-30", "rows": ["g-30", "g-3", "g-4"]}
+{"series_id": "dragon-ball-z", "condition": "on no standing per-series queue in STATE (sliver sign-off, N22 anchor)", "met": "unknown", "evidence": "g-30", "rows": ["g-30", "g-21"]}
+{"series_id": "07-ghost", "condition": "anime finished", "met": "yes", "evidence": "g-31", "rows": ["g-31", "g-2", "g-5"]}
+{"series_id": "07-ghost", "condition": "source kind ruled (not null, not other)", "met": "yes", "evidence": "g-31", "rows": ["g-31", "g-6"]}
+{"series_id": "07-ghost", "condition": "source finished where an instrument exists", "met": "yes", "evidence": "g-31", "rows": ["g-31", "g-7", "g-24", "g-28"]}
+{"series_id": "07-ghost", "condition": "mapping mode not loose where an instrument exists", "met": "yes", "evidence": "g-31", "rows": ["g-31", "g-10"]}
+{"series_id": "07-ghost", "condition": "not a parallel series where an instrument exists", "met": "unknown", "evidence": "g-31", "rows": ["g-31", "g-11"]}
+{"series_id": "07-ghost", "condition": "mapping full (ok_full)", "met": "yes", "evidence": "g-31", "rows": ["g-31", "g-8"]}
+{"series_id": "07-ghost", "condition": "a research/manual-tier anchor where an instrument exists", "met": "no", "evidence": "g-31", "rows": ["g-31", "g-9"]}
+{"series_id": "07-ghost", "condition": "no open census item in the 50 OPEN_CLASSES, whole", "met": "unknown", "evidence": "g-31", "rows": ["g-31", "g-12", "g-15"]}
+{"series_id": "07-ghost", "condition": "no anchor on a filler or other non-canon row", "met": "yes", "evidence": "g-31", "rows": ["g-31", "g-12"]}
+{"series_id": "07-ghost", "condition": "no derived fractional-chapter anchor", "met": "yes", "evidence": "g-31", "rows": ["g-31", "g-12"]}
+{"series_id": "07-ghost", "condition": "asterisk annotations signed (approved) or none", "met": "yes", "evidence": "g-31", "rows": ["g-31", "g-16", "g-17", "g-21"]}
+{"series_id": "07-ghost", "condition": "no unruled fractional", "met": "yes", "evidence": "g-31", "rows": ["g-31", "g-12", "g-21"]}
+{"series_id": "07-ghost", "condition": "every episode row has title, air_date, format, minted_by", "met": "yes", "evidence": "g-31", "rows": ["g-31", "g-12"]}
+{"series_id": "07-ghost", "condition": "episode rows equal aired episodes", "met": "yes", "evidence": "g-31", "rows": ["g-31", "g-12"]}
+{"series_id": "07-ghost", "condition": "no canon episode past the last anchor", "met": "yes", "evidence": "g-31", "rows": ["g-31", "g-12"]}
+{"series_id": "07-ghost", "condition": "no gap of more than 12 canon episodes between anchors", "met": "yes", "evidence": "g-31", "rows": ["g-31", "g-12"]}
+{"series_id": "07-ghost", "condition": "every episode row inside a component span", "met": "yes", "evidence": "g-31", "rows": ["g-31", "g-12"]}
+{"series_id": "07-ghost", "condition": "volume boundaries within the chapter total", "met": "yes", "evidence": "g-31", "rows": ["g-31", "g-13", "g-14"]}
+{"series_id": "07-ghost", "condition": "volume boundary starts rise", "met": "yes", "evidence": "g-31", "rows": ["g-31", "g-13"]}
+{"series_id": "07-ghost", "condition": "no open ingest_flags row", "met": "yes", "evidence": "g-31", "rows": ["g-31", "g-18", "g-19", "g-22"]}
+{"series_id": "07-ghost", "condition": "signed into the lock (series.permanence set)", "met": "no", "evidence": "g-31", "rows": ["g-31", "g-1", "g-20"]}
+{"series_id": "07-ghost", "condition": "mapping researched and cross-verified", "met": "unknown", "evidence": "g-31", "rows": ["g-31", "g-1"]}
+{"series_id": "07-ghost", "condition": "not touched by a rule change since its last deep read", "met": "unknown", "evidence": "g-31", "rows": ["g-31", "g-3", "g-4"]}
+{"series_id": "07-ghost", "condition": "on no standing per-series queue in STATE (sliver sign-off, N22 anchor)", "met": "unknown", "evidence": "g-31", "rows": ["g-31", "g-21"]}
+{"series_id": "rurouni-kenshin", "condition": "anime finished", "met": "yes", "evidence": "g-32", "rows": ["g-32", "g-2", "g-5"]}
+{"series_id": "rurouni-kenshin", "condition": "source kind ruled (not null, not other)", "met": "yes", "evidence": "g-32", "rows": ["g-32", "g-6"]}
+{"series_id": "rurouni-kenshin", "condition": "source finished where an instrument exists", "met": "yes", "evidence": "g-32", "rows": ["g-32", "g-7", "g-24", "g-28"]}
+{"series_id": "rurouni-kenshin", "condition": "mapping mode not loose where an instrument exists", "met": "yes", "evidence": "g-32", "rows": ["g-32", "g-10"]}
+{"series_id": "rurouni-kenshin", "condition": "not a parallel series where an instrument exists", "met": "unknown", "evidence": "g-32", "rows": ["g-32", "g-11"]}
+{"series_id": "rurouni-kenshin", "condition": "mapping full (ok_full)", "met": "yes", "evidence": "g-32", "rows": ["g-32", "g-8"]}
+{"series_id": "rurouni-kenshin", "condition": "a research/manual-tier anchor where an instrument exists", "met": "yes", "evidence": "g-32", "rows": ["g-32", "g-9"]}
+{"series_id": "rurouni-kenshin", "condition": "no open census item in the 50 OPEN_CLASSES, whole", "met": "unknown", "evidence": "g-32", "rows": ["g-32", "g-12", "g-15"]}
+{"series_id": "rurouni-kenshin", "condition": "no anchor on a filler or other non-canon row", "met": "yes", "evidence": "g-32", "rows": ["g-32", "g-12"]}
+{"series_id": "rurouni-kenshin", "condition": "no derived fractional-chapter anchor", "met": "yes", "evidence": "g-32", "rows": ["g-32", "g-12"]}
+{"series_id": "rurouni-kenshin", "condition": "asterisk annotations signed (approved) or none", "met": "no", "evidence": "g-32", "rows": ["g-32", "g-16", "g-17", "g-21"]}
+{"series_id": "rurouni-kenshin", "condition": "no unruled fractional", "met": "yes", "evidence": "g-32", "rows": ["g-32", "g-12", "g-21"]}
+{"series_id": "rurouni-kenshin", "condition": "every episode row has title, air_date, format, minted_by", "met": "yes", "evidence": "g-32", "rows": ["g-32", "g-12"]}
+{"series_id": "rurouni-kenshin", "condition": "episode rows equal aired episodes", "met": "yes", "evidence": "g-32", "rows": ["g-32", "g-12"]}
+{"series_id": "rurouni-kenshin", "condition": "no canon episode past the last anchor", "met": "yes", "evidence": "g-32", "rows": ["g-32", "g-12"]}
+{"series_id": "rurouni-kenshin", "condition": "no gap of more than 12 canon episodes between anchors", "met": "yes", "evidence": "g-32", "rows": ["g-32", "g-12"]}
+{"series_id": "rurouni-kenshin", "condition": "every episode row inside a component span", "met": "yes", "evidence": "g-32", "rows": ["g-32", "g-12"]}
+{"series_id": "rurouni-kenshin", "condition": "volume boundaries within the chapter total", "met": "yes", "evidence": "g-32", "rows": ["g-32", "g-13", "g-14"]}
+{"series_id": "rurouni-kenshin", "condition": "volume boundary starts rise", "met": "yes", "evidence": "g-32", "rows": ["g-32", "g-13"]}
+{"series_id": "rurouni-kenshin", "condition": "no open ingest_flags row", "met": "no", "evidence": "g-36", "rows": ["g-36", "g-18", "g-19", "g-22"]}
+{"series_id": "rurouni-kenshin", "condition": "signed into the lock (series.permanence set)", "met": "no", "evidence": "g-32", "rows": ["g-32", "g-1", "g-20"]}
+{"series_id": "rurouni-kenshin", "condition": "mapping researched and cross-verified", "met": "unknown", "evidence": "g-32", "rows": ["g-32", "g-1"]}
+{"series_id": "rurouni-kenshin", "condition": "not touched by a rule change since its last deep read", "met": "unknown", "evidence": "g-32", "rows": ["g-32", "g-3", "g-4"]}
+{"series_id": "rurouni-kenshin", "condition": "on no standing per-series queue in STATE (sliver sign-off, N22 anchor)", "met": "unknown", "evidence": "g-32", "rows": ["g-32", "g-21"]}
+{"series_id": "dr-stone", "condition": "anime finished", "met": "yes", "evidence": "g-33", "rows": ["g-33", "g-2", "g-5"]}
+{"series_id": "dr-stone", "condition": "source kind ruled (not null, not other)", "met": "yes", "evidence": "g-33", "rows": ["g-33", "g-6"]}
+{"series_id": "dr-stone", "condition": "source finished where an instrument exists", "met": "yes", "evidence": "g-33", "rows": ["g-33", "g-7", "g-24", "g-28"]}
+{"series_id": "dr-stone", "condition": "mapping mode not loose where an instrument exists", "met": "yes", "evidence": "g-33", "rows": ["g-33", "g-10"]}
+{"series_id": "dr-stone", "condition": "not a parallel series where an instrument exists", "met": "unknown", "evidence": "g-33", "rows": ["g-33", "g-11"]}
+{"series_id": "dr-stone", "condition": "mapping full (ok_full)", "met": "yes", "evidence": "g-33", "rows": ["g-33", "g-8"]}
+{"series_id": "dr-stone", "condition": "a research/manual-tier anchor where an instrument exists", "met": "yes", "evidence": "g-33", "rows": ["g-33", "g-9"]}
+{"series_id": "dr-stone", "condition": "no open census item in the 50 OPEN_CLASSES, whole", "met": "unknown", "evidence": "g-33", "rows": ["g-33", "g-12", "g-15"]}
+{"series_id": "dr-stone", "condition": "no anchor on a filler or other non-canon row", "met": "yes", "evidence": "g-33", "rows": ["g-33", "g-12"]}
+{"series_id": "dr-stone", "condition": "no derived fractional-chapter anchor", "met": "yes", "evidence": "g-33", "rows": ["g-33", "g-12"]}
+{"series_id": "dr-stone", "condition": "asterisk annotations signed (approved) or none", "met": "yes", "evidence": "g-33", "rows": ["g-33", "g-16", "g-17", "g-21"]}
+{"series_id": "dr-stone", "condition": "no unruled fractional", "met": "yes", "evidence": "g-33", "rows": ["g-33", "g-12", "g-21"]}
+{"series_id": "dr-stone", "condition": "every episode row has title, air_date, format, minted_by", "met": "yes", "evidence": "g-33", "rows": ["g-33", "g-12"]}
+{"series_id": "dr-stone", "condition": "episode rows equal aired episodes", "met": "yes", "evidence": "g-33", "rows": ["g-33", "g-12"]}
+{"series_id": "dr-stone", "condition": "no canon episode past the last anchor", "met": "yes", "evidence": "g-33", "rows": ["g-33", "g-12"]}
+{"series_id": "dr-stone", "condition": "no gap of more than 12 canon episodes between anchors", "met": "yes", "evidence": "g-33", "rows": ["g-33", "g-12"]}
+{"series_id": "dr-stone", "condition": "every episode row inside a component span", "met": "yes", "evidence": "g-33", "rows": ["g-33", "g-12"]}
+{"series_id": "dr-stone", "condition": "volume boundaries within the chapter total", "met": "yes", "evidence": "g-33", "rows": ["g-33", "g-13", "g-14"]}
+{"series_id": "dr-stone", "condition": "volume boundary starts rise", "met": "yes", "evidence": "g-33", "rows": ["g-33", "g-13"]}
+{"series_id": "dr-stone", "condition": "no open ingest_flags row", "met": "yes", "evidence": "g-33", "rows": ["g-33", "g-18", "g-19", "g-22"]}
+{"series_id": "dr-stone", "condition": "signed into the lock (series.permanence set)", "met": "no", "evidence": "g-33", "rows": ["g-33", "g-1", "g-20"]}
+{"series_id": "dr-stone", "condition": "mapping researched and cross-verified", "met": "unknown", "evidence": "g-33", "rows": ["g-33", "g-1"]}
+{"series_id": "dr-stone", "condition": "not touched by a rule change since its last deep read", "met": "unknown", "evidence": "g-33", "rows": ["g-33", "g-3", "g-4"]}
+{"series_id": "dr-stone", "condition": "on no standing per-series queue in STATE (sliver sign-off, N22 anchor)", "met": "unknown", "evidence": "g-33", "rows": ["g-33", "g-21"]}
+{"series_id": "solo-leveling", "condition": "anime finished", "met": "yes", "evidence": "g-34", "rows": ["g-34", "g-2", "g-5"]}
+{"series_id": "solo-leveling", "condition": "source kind ruled (not null, not other)", "met": "yes", "evidence": "g-34", "rows": ["g-34", "g-6"]}
+{"series_id": "solo-leveling", "condition": "source finished where an instrument exists", "met": "yes", "evidence": "g-34", "rows": ["g-34", "g-7", "g-24", "g-28"]}
+{"series_id": "solo-leveling", "condition": "mapping mode not loose where an instrument exists", "met": "yes", "evidence": "g-34", "rows": ["g-34", "g-10"]}
+{"series_id": "solo-leveling", "condition": "not a parallel series where an instrument exists", "met": "unknown", "evidence": "g-34", "rows": ["g-34", "g-11"]}
+{"series_id": "solo-leveling", "condition": "mapping full (ok_full)", "met": "yes", "evidence": "g-34", "rows": ["g-34", "g-8"]}
+{"series_id": "solo-leveling", "condition": "a research/manual-tier anchor where an instrument exists", "met": "yes", "evidence": "g-34", "rows": ["g-34", "g-9"]}
+{"series_id": "solo-leveling", "condition": "no open census item in the 50 OPEN_CLASSES, whole", "met": "unknown", "evidence": "g-34", "rows": ["g-34", "g-12", "g-15"]}
+{"series_id": "solo-leveling", "condition": "no anchor on a filler or other non-canon row", "met": "yes", "evidence": "g-34", "rows": ["g-34", "g-12"]}
+{"series_id": "solo-leveling", "condition": "no derived fractional-chapter anchor", "met": "yes", "evidence": "g-34", "rows": ["g-34", "g-12"]}
+{"series_id": "solo-leveling", "condition": "asterisk annotations signed (approved) or none", "met": "no", "evidence": "g-34", "rows": ["g-34", "g-16", "g-17", "g-21"]}
+{"series_id": "solo-leveling", "condition": "no unruled fractional", "met": "yes", "evidence": "g-34", "rows": ["g-34", "g-12", "g-21"]}
+{"series_id": "solo-leveling", "condition": "every episode row has title, air_date, format, minted_by", "met": "yes", "evidence": "g-34", "rows": ["g-34", "g-12"]}
+{"series_id": "solo-leveling", "condition": "episode rows equal aired episodes", "met": "yes", "evidence": "g-34", "rows": ["g-34", "g-12"]}
+{"series_id": "solo-leveling", "condition": "no canon episode past the last anchor", "met": "yes", "evidence": "g-34", "rows": ["g-34", "g-12"]}
+{"series_id": "solo-leveling", "condition": "no gap of more than 12 canon episodes between anchors", "met": "yes", "evidence": "g-34", "rows": ["g-34", "g-12"]}
+{"series_id": "solo-leveling", "condition": "every episode row inside a component span", "met": "yes", "evidence": "g-34", "rows": ["g-34", "g-12"]}
+{"series_id": "solo-leveling", "condition": "volume boundaries within the chapter total", "met": "yes", "evidence": "g-34", "rows": ["g-34", "g-13", "g-14"]}
+{"series_id": "solo-leveling", "condition": "volume boundary starts rise", "met": "yes", "evidence": "g-34", "rows": ["g-34", "g-13"]}
+{"series_id": "solo-leveling", "condition": "no open ingest_flags row", "met": "no", "evidence": "g-37", "rows": ["g-37", "g-18", "g-19", "g-22"]}
+{"series_id": "solo-leveling", "condition": "signed into the lock (series.permanence set)", "met": "no", "evidence": "g-34", "rows": ["g-34", "g-1", "g-20"]}
+{"series_id": "solo-leveling", "condition": "mapping researched and cross-verified", "met": "unknown", "evidence": "g-34", "rows": ["g-34", "g-1"]}
+{"series_id": "solo-leveling", "condition": "not touched by a rule change since its last deep read", "met": "unknown", "evidence": "g-34", "rows": ["g-34", "g-3", "g-4"]}
+{"series_id": "solo-leveling", "condition": "on no standing per-series queue in STATE (sliver sign-off, N22 anchor)", "met": "unknown", "evidence": "g-34", "rows": ["g-34", "g-21"]}

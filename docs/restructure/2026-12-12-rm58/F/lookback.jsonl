@@ -1,0 +1,15 @@
+{"trigger": "time: an active AFL page older than 8 days", "what_it_reopens": "the AFL page refetch (rows, titles, dates, types)", "how": "automatic (hourly edge; the class reports a stall)", "rows": ["f-192"]}
+{"trigger": "a source's page changing: AniList content_hash differs from resolved_hash", "what_it_reopens": "the series resolve (components, totals, metadata)", "how": "automatic daily edge; refresh-anilist.ts by hand for a catch-up", "rows": ["f-193"]}
+{"trigger": "a source's page changing: AFG page hash", "what_it_reopens": "AFG-tier anchors and continua (afg, afg-continua), never manual anchors", "how": "automatic (pull roster / refresh-afg edge)", "rows": ["f-194"]}
+{"trigger": "a code change: the AFG parser, deriveAnchors, MEDIA_FIELDS", "what_it_reopens": "stored AFG parses, AFG anchors, AniList staging", "how": "by hand (event roster: afg-restage, rederive-anchors, anilist-restage)", "rows": ["f-195"]}
+{"trigger": "a flag: parse_integrity", "what_it_reopens": "the held AFL slug (re-scrape)", "how": "by hand (event)", "rows": ["f-196", "f-185"]}
+{"trigger": "a flag: volumes staleness (V8); no stored flag has that kind", "what_it_reopens": "volume_boundaries from Wikipedia", "how": "by hand (event)", "rows": ["f-197", "f-182"]}
+{"trigger": "a new episode airing (aired_episodes past the rows, or past the last anchor)", "what_it_reopens": "the episode row (AFL lag) and the frontier tail", "how": "automatic listing; the row arrives with the source, the anchor waits for research", "rows": ["f-198"]}
+{"trigger": "a count that moved: episodes outrun components", "what_it_reopens": "series_components (chain walk and rebuild)", "how": "automatic listing, by hand fix (reconcile-structure, event)", "rows": ["f-199"]}
+{"trigger": "a count that moved: MU latest chapter", "what_it_reopens": "MU frontier pins and latest_known_chapters (and so the chapter-space classes)", "how": "automatic (heal roster)", "rows": ["f-200"]}
+{"trigger": "a person: a new ruling in a lib/rulings map", "what_it_reopens": "the stored rows the ruling names", "how": "automatic on the next npm run heal; the census lists the gap meanwhile (ruling_violation)", "rows": ["f-201"]}
+{"trigger": "a person: a rule change (gate, lib behavior, typing ruling)", "what_it_reopens": "prior per-series decisions, catalog-wide", "how": "by hand (/consolidate deep); P21 has no audit class", "rows": ["f-202", "f-175"]}
+{"trigger": "a person: better information", "what_it_reopens": "an unverified share annotation", "how": "by hand only", "rows": ["f-203"]}
+{"trigger": "nothing: a source correcting what a manual anchor says", "what_it_reopens": "a manual (research-tier) anchor", "how": "none found: only internal consistency classes reread it", "rows": ["f-204"]}
+{"trigger": "a count that moved under a lock", "what_it_reopens": "a locked series", "how": "automatic listing", "rows": ["f-205", "f-179"]}
+{"trigger": "a flag: any open ingest_flags row", "what_it_reopens": "the held change it names, on my confirm", "how": "by hand; no census class counts the open queue or its age", "rows": ["f-190", "f-189", "f-183"]}

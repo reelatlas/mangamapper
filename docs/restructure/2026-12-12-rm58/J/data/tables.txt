@@ -1,0 +1,3 @@
+tables and views=28
+prefixes: ingest=9 series=7 episode=2 anime=1 chapter=1 episodes=1 franchises=1 manga=1 profiles=1 related=1 source=1 volume=1 watch=1
+names: anime_progress chapter_anchors episode_annotations episode_correspondence episodes franchises ingest_afg_pages ingest_afl_shows ingest_anilist_media ingest_anilist_rankings ingest_flags ingest_fractionals ingest_mangaupdates ingest_runs ingest_wikipedia_chapters manga_reader_sites profiles related_work_external_ids series series_arcs series_components series_external_ids series_ledger series_relations series_scopes source_map volume_boundaries watch_order_entries

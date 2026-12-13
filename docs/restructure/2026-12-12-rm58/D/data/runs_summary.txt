@@ -1,0 +1,28 @@
+total 877 first 2026-11-12T00:40 last 2026-12-13T04:40
+JOB other:afg | runs 4 | status {'error': 2, 'ok': 2} | days 3 | hours {'09': 2, '22': 2}
+JOB other:anilist | runs 1 | status {'error': 1} | days 1 | hours {'08': 1}
+JOB other:resolve | runs 29 | status {'error': 1, 'ok': 28} | days 3 | hours {'22': 26, '07': 2, '09': 1}
+JOB refresh-afg | runs 29 | status {'ok': 29} | days 29 | hours {'09': 29}
+JOB refresh-afl | runs 749 | status {'ok': 749} | days 32 | hours {'00': 32, '01': 32, '02': 32, '03': 32}
+JOB refresh-anilist | runs 31 | status {'ok': 31} | days 31 | hours {'08': 30, '22': 1}
+JOB refresh-discovery | runs 4 | status {'ok': 4} | days 4 | hours {'10': 4}
+JOB refresh-mu | runs 30 | status {'ok': 30} | days 30 | hours {'09': 30}
+FAIL | other:afg | 3817 | 2026-12-03T09:20 | error | killed: still 'running' 229 h after start — the invocation never closed its run (edge wall clock); marked by heal-stuck-runs (G58)
+FAIL | other:afg | 3871 | 2026-12-05T09:20 | error | killed: still 'running' 181 h after start — the invocation never closed its run (edge wall clock); marked by heal-stuck-runs (G58)
+FAIL | other:anilist | 4061 | 2026-12-12T08:10 | error | killed: still 'running' 14 h after start — the invocation never closed its run (edge wall clock); marked by heal-stuck-runs (G58)
+FAIL | other:resolve | 3493 | 2026-11-21T09:50 | error | killed: still 'running' 516 h after start — the invocation never closed its run (edge wall clock); marked by heal-stuck-runs (G58)
+OTHER | 3493 | resolve | error | 2026-11-21T09:50 | killed: still 'running' 516 h after start — the invocation never closed its run (edge wall clock); marked by heal-stuck-
+OTHER | 3817 | afg | error | 2026-12-03T09:20 | killed: still 'running' 229 h after start — the invocation never closed its run (edge wall clock); marked by heal-stuck-
+OTHER | 3871 | afg | error | 2026-12-05T09:20 | killed: still 'running' 181 h after start — the invocation never closed its run (edge wall clock); marked by heal-stuck-
+OTHER | 4031 | resolve | ok | 2026-12-11T07:23 | heal-names-origins: 375 changed, 0 unstaged
+OTHER | 4033 | resolve | ok | 2026-12-11T07:53 | heal-names-origins: 57 changed, 0 unstaged
+OTHER | 4061 | anilist | error | 2026-12-12T08:10 | killed: still 'running' 14 h after start — the invocation never closed its run (edge wall clock); marked by heal-stuck-r
+OTHER | 4078 | resolve | ok | 2026-12-12T22:03 | related-works ledger: 13 inserted, 22 updated, 0 adopted, 0 removed (dry run)
+OTHER | 4079 | resolve | ok | 2026-12-12T22:03 | heal-structure: 0 re-planned
+OTHER | 4080 | resolve | ok | 2026-12-12T22:03 | heal-source-kinds: 0 changed, 0 unknown, 0 unstaged
+OTHER | 4081 | resolve | ok | 2026-12-12T22:03 | heal-names-origins: 0 changed, 0 unstaged
+OTHER | 4082 | resolve | ok | 2026-12-12T22:03 | scopes apply
+OTHER | 4083 | afg | ok | 2026-12-12T22:03 | afg continua sweep: {"no_data":58,"applied":53,"kept_curated":24,"withheld":4,"suppressed":4,"refused_episode_type":1}
+OTHER | 4084 | resolve | ok | 2026-12-12T22:04 | manga coverage audit
+OTHER | 4085 | resolve | ok | 2026-12-12T22:07 | boundary heal: 0 dropped, 0 re-closed across 0 manga
+OTHER | 4086 | resolve | ok | 2026-12-12T22:07 | heal-anchor-volumes: 2 re-derived

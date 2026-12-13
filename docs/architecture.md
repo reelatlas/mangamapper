@@ -342,6 +342,22 @@ Zeta/ZZ Gundam…) are unreachable on AFL until it is fixed; the periodic
 Rules: `G8` alias defense · `I14` alias-corruption victims excluded · `I1`
 our slug is identity.
 
+## Access (the ways in to what the work reads, and the walls met)
+
+One row a way in, tried or only read about, with its standing and date (the kit's `connect` skill, §4). A wall
+is left where it stood: no second route, and my browser reads a page that refused only on my go.
+
+| what | the way in | standing | what it takes |
+|---|---|---|---|
+| the live database, to read | `docs/restructure/2026-12-12-rm58/tools/q.mjs` over `.env.ingest`: GET only, so a read cannot write | works, 2026-12-12 (375 series, 9,415 anchors, 20,365 episodes read back) | the env file on the machine |
+| `wiki.anidb.net` (AniDB's own documentation) | a plain request | refused, 403, 2026-12-12 (the page before: `https://thetvdb.com/api-information`; refused: `/HTTP_API_Definition`, `/Content:Locks`). In my browser it leads to an AniDB account; I could not make one on the wiki, though I am signed in at anidb.net ("may be blocked from our use", my words) | a wiki account; not reached |
+| `anidb.fandom.com` | a plain request | refused, 403 with a browser check, 2026-12-12. I am signed in there in my browser | a read in my browser on my go; a fan wiki is a lead, not AniDB's own word |
+| `musicbrainz.org/doc/Auto-Editor` | a plain request | a browser check, 2026-12-12 (the page before: `/doc/Edit`, which answered) | my browser, on my go |
+| Discogs' database guidelines | a plain request | refused, 403 with a challenge, 2026-12-12 | my browser, on my go |
+| SEC EDGAR's access page; NCBI's E-utilities page | a plain request | refused (403; a reCAPTCHA), 2026-12-12 | my browser; neither is needed |
+| the MangaUpdates client in the ingest lib, read or named by a shell command | a search or a read through the shell | refused by this machine's privacy hook, 2026-12-12: the file holds a contact address beside a client's name, and a command that only names the file is refused too. Other files may be refused the same way | my call: the address moved to an env value the client reads, or the search run by me |
+| the Supabase and Lovable dashboards | none for a session | not seen | my sign-in; the nine questions are `docs/restructure/2026-12-12-rm58/L/dashboard.jsonl` |
+
 ## Parked: the public-API eventuality (2026-08-26, Sean + Cursor + Code)
 
 Not designed now; the foundation is already the right one. When the catalog

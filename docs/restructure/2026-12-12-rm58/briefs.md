@@ -403,3 +403,57 @@ never "he".
    estimate, marked as yours, in five lines: the floor every reader should meet, and what is a site's own
    choice.
 5. **Budget.** 50 tool calls, gathering stopped at 40 to write.
+
+# RM58, wave 2: the checkers' brief
+
+Written 2026-12-12 when the fourteenth worker landed. Four checkers, not the three planned: the rows read off
+outside pages (63 of them, about 50 pages to fetch again) are a checker's worth by themselves. Each is sent this
+section whole, with its own claims file and folder written in. What a checker gets is `checks/<checker>.jsonl`,
+picked by `tools/select.py` (its head says the rule): 83, 96, 83 and 37 claims. A checker is never given a
+worker's report, its other files or its scripts.
+
+`REPO`, `TOOLS` as in wave 1; `CLAIMS` is the checker's claims file; `PAD` is its own folder.
+
+1. **Goal.** Give every line of `CLAIMS` one verdict against its own source, read or counted by you: is the
+   `claim` true of what the source says or holds?
+2. **Ruled out.** No worker's folder is opened, with one exception in step 4 (a saved page whose address now
+   refuses). No new findings: a thing you notice beside a claim goes in one line at the end of your reply, not
+   into a verdict. No fix proposed. No script of the repo's run (several write to the database).
+3. **Read.** `REPO/CLAUDE.md` whole, first. Then, for each claim, its own `source`, and as much around it as
+   the claim needs: the function whole where the claim says what code does; the rule's whole record where it
+   quotes a rule; the page's whole section where it quotes a page. A file over 100 KB is searched, not read
+   whole.
+4. **Method, by the claim's `kind`.** The claim's `check` note says what its author thought would confirm it;
+   it is a lead, not a limit.
+   - `code`, `doc`: the quote is already proven to stand in the file. Judge the claim: read the code around
+     the line and say whether it does what the claim says, under the conditions the claim states. A claim
+     that something is never done, or that no file does it, is tested by a search of your own, and the search
+     goes in `how`.
+   - `data`: do not open the `saved` file. Make the read again through `TOOLS/q.mjs` into `PAD/data/` and
+     count with a script of your own in `PAD/scripts/`; your figure goes in `found`. Where the claim is a
+     figure the worker built (a comparison, a rebuild of what a writer would do, a simulation), build it again
+     from the rule as the code states it, by your own script; if that will not fit your budget, the verdict is
+     `could not reach` and `how` says what it would take.
+   - `web`: fetch the page again (the safety block's command), find the words, and judge the claim against the
+     section they stand in. If the page refuses now, the verdict is `could not reach`; then, and only then,
+     open the claim's `saved` copy and say in `found` whether it holds the words ("read from the worker's
+     copy").
+   The verdicts: `confirmed` (the source says it); `corrected` (true in part: the source says something
+   narrower, wider or other, and `correction` gives the right words or figure); `wrong` (the source
+   contradicts it; `correction` quotes it); `could not reach` (the source did not answer, or a command was
+   refused; `how` says what was tried and what came back). Never a guess, never an average.
+5. **Output**, in `PAD`: `verdicts.jsonl`, one JSON object a claim, written as you go: `id`, `verdict`,
+   `found`, `how`, `correction`. Before you reply, run `python3 -I TOOLS/verdictcheck.py CLAIMS
+   PAD/verdicts.jsonl`; the reply is not done until its last line is `ok`.
+6. **Budget.** BUDGET tool calls. At the budget, every claim not yet read gets `could not reach` with `how:
+   "not read: budget"`, and you reply.
+7. **Safety.** The wave 1 safety block, whole, with this added: a command that reads
+   `REPO/scripts/ingest/lib/mangaupdates.ts` has been refused by this machine's privacy hook (the file holds a
+   contact address beside a client's name), and other files may be refused the same way. A refused command is
+   not run again in another form and the file is not read another way: the claim is `could not reach`, with
+   the hook's words in `how`.
+8. **The reply.** A table of every claim that is not `confirmed` (`id`, verdict, what the source says), ranked
+   by the damage the claim would do if it were believed. Then five lines: the counts by verdict;
+   `verdictcheck`'s last two lines; your tool-call count; which corrected or wrong rows I should read for
+   myself first; one line for anything you noticed beside the claims. No report file. Text I will read is in
+   my voice ("I", "my rulings"), never "he".

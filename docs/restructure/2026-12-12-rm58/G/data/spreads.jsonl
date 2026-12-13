@@ -1,0 +1,8 @@
+{"spread": "permanence", "values": {"None": 375}}
+{"spread": "asterisk_review", "values": {"None": 194, "pending": 181}}
+{"spread": "light_novel status/manga_status", "values": {"finished/none": 42, "finished/publishing": 1, "upcoming/none": 1}}
+{"spread": "both_finished by source_type", "values": {"manga": 201, "video_game": 4, "original": 38, "visual_novel": 9, "manhwa": 2}}
+{"spread": "open flags", "values": {"rows": 399, "distinct_series_key": 358, "keys_not_a_series_id": 159}}
+{"spread": "open flags on both_finished series", "values": {"rows": 148, "by_kind": {"count_mismatch": 113, "taxonomy_conflict": 17, "match_ambiguous": 2, "parse_integrity": 16}}}
+{"spread": "OPEN_CLASSES entries in audit-ui-truth.ts", "values": {"n": 50}}
+{"spread": "both_finished meeting every countable condition except no_open_flag and locked", "values": {"n": 52}}

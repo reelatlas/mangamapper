@@ -1,0 +1,33 @@
+{"matter": "identification", "practice": "Send a User-Agent on every request.", "strength": "standard recommends", "rows": ["n-9"]}
+{"matter": "identification", "practice": "Name the program and its version in the User-Agent, product/version form; the standard forbids advertising in the product token (MUST NOT), the sites require the name and version.", "strength": "several sites require", "rows": ["n-10", "n-26", "n-33", "n-46"]}
+{"matter": "identification", "practice": "Put a way to reach the operator (a URL or an email) in the User-Agent; a robot may also send a From header with an email.", "strength": "several sites require", "rows": ["n-12", "n-33", "n-43", "n-45", "n-46"]}
+{"matter": "identification", "practice": "Never send a browser's or another program's User-Agent; sites treat it as malicious or block it.", "strength": "several sites require", "rows": ["n-11", "n-26", "n-48"]}
+{"matter": "identification", "practice": "Do not send a bare library default (python-requests, Python-urllib, curl, Java); sites group or block them as anonymous.", "strength": "several sites require", "rows": ["n-34", "n-45", "n-48"]}
+{"matter": "identification", "practice": "Make the robots.txt product token a substring of the User-Agent and describe the crawler's purpose there; include 'bot' where Wikimedia asks.", "strength": "standard recommends", "rows": ["n-1", "n-47"]}
+{"matter": "rate", "practice": "Send requests one at a time, waiting for each answer, rather than in parallel.", "strength": "several sites require", "rows": ["n-37", "n-57", "n-64", "n-27"]}
+{"matter": "rate", "practice": "Keep under the site's published rate, counted across every machine one controls: about 1/s at MusicBrainz, 1 per 3 s at arXiv, 10/s keyless at OpenAlex, 2 threads at OSM.", "strength": "several sites require", "rows": ["n-31", "n-64", "n-65", "n-67", "n-27"]}
+{"matter": "rate", "practice": "Ask the operator before going over a limit or before starting heavy use, rather than spreading across machines.", "strength": "several sites require", "rows": ["n-30", "n-65", "n-66"]}
+{"matter": "rate", "practice": "Spread scheduled background work across the day at random times; do not wake at a fixed clock hour.", "strength": "one site requires", "rows": ["n-35"]}
+{"matter": "rate", "practice": "Batch many items into one request and ask only for the fields needed.", "strength": "advice", "rows": ["n-38", "n-55", "n-61"]}
+{"matter": "rate", "practice": "A published limit is a dated reading that sites change without notice.", "strength": "advice", "rows": ["n-69", "n-31"]}
+{"matter": "conditional requests", "practice": "Store each response's ETag and Last-Modified and send them back as If-None-Match / If-Modified-Since, so an unchanged page costs a 304.", "strength": "standard recommends", "rows": ["n-15", "n-16", "n-22", "n-60"]}
+{"matter": "conditional requests", "practice": "Where the site lists changes (an updated-since filter, webhooks), use that instead of polling each item.", "strength": "several sites require", "rows": ["n-36", "n-54", "n-56"]}
+{"matter": "conditional requests", "practice": "Keep polled requests identical (same parameters, stable order) so validators match.", "strength": "advice", "rows": ["n-61"]}
+{"matter": "caching", "practice": "Cache what was fetched and do not ask again for the same data; most data changes rarely.", "strength": "advice", "rows": ["n-19", "n-20", "n-41", "n-52"]}
+{"matter": "caching", "practice": "With no stated expiry, a fraction (about 10%) of the time since Last-Modified is the standard's example heuristic for freshness.", "strength": "standard recommends", "rows": ["n-21"]}
+{"matter": "backoff", "practice": "On 429 or 503, stop: wait the Retry-After if given, else back off exponentially, and give up after a set number of tries.", "strength": "several sites require", "rows": ["n-39", "n-53", "n-58", "n-68", "n-72"]}
+{"matter": "backoff", "practice": "Do not count on a 429: servers may send 503, drop connections, or block outright instead.", "strength": "advice", "rows": ["n-25", "n-32", "n-14"]}
+{"matter": "backoff", "practice": "Do not auto-retry a non-idempotent request.", "strength": "standard recommends", "rows": ["n-18"]}
+{"matter": "backoff", "practice": "A non-interactive job should yield when the server is loaded (MediaWiki's maxlag).", "strength": "advice", "rows": ["n-40"]}
+{"matter": "robots", "practice": "Fetch /robots.txt and follow its parseable rules; the longest match wins; unmatched is allowed.", "strength": "standard requires", "rows": ["n-2", "n-6"]}
+{"matter": "robots", "practice": "A 4xx on robots.txt allows everything; a 5xx or network failure means disallow everything.", "strength": "standard requires", "rows": ["n-3", "n-4"]}
+{"matter": "robots", "practice": "Re-read robots.txt at least every 24 hours.", "strength": "standard recommends", "rows": ["n-5"]}
+{"matter": "robots", "practice": "Crawl-delay and sitemaps are outside the standard; a crawler may honor them.", "strength": "advice", "rows": ["n-7"]}
+{"matter": "robots", "practice": "robots.txt is not access control; obeying it does not make a read permitted by a site's terms.", "strength": "advice", "rows": ["n-8"]}
+{"matter": "bulk copies in place of crawling", "practice": "For large or whole-catalog reads, use the site's dump or data file instead of its API.", "strength": "several sites require", "rows": ["n-28", "n-44", "n-51"]}
+{"matter": "what gets a reader blocked", "practice": "Hurting the service for others: blocked without notice.", "strength": "several sites require", "rows": ["n-29", "n-35", "n-43", "n-50"]}
+{"matter": "what gets a reader blocked", "practice": "Missing, generic or fake User-Agent: blocked or throttled.", "strength": "several sites require", "rows": ["n-26", "n-34", "n-45", "n-48", "n-49", "n-70"]}
+{"matter": "what gets a reader blocked", "practice": "Continuing while rate limited, circumventing limits, or ignoring repeated errors: ban or suspension.", "strength": "several sites require", "rows": ["n-59", "n-62", "n-65"]}
+{"matter": "what gets a reader blocked", "practice": "Enforcement is uneven: the same contact-less reader passed four sites and was refused by one, and one met a browser challenge.", "strength": "advice", "rows": ["n-49", "n-70", "n-71", "n-73"]}
+{"matter": "other", "practice": "Follow redirects, and update stored URLs on a 301 only.", "strength": "advice", "rows": ["n-63"]}
+{"matter": "other", "practice": "Ask for gzip to cut bandwidth.", "strength": "advice", "rows": ["n-42"]}

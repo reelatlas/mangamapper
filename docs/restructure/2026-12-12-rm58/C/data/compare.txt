@@ -1,0 +1,17 @@
+info single-page series with AFL and AFG both staged: 99
+pair type afl_staged~afg_staged rows compared=5470 differ=525 examples=akame-ga-kill,attack-on-titan,beelzebub strong=321 series_compared=52 series_differ=33
+pair type stored~afl_staged rows compared=16931 differ=1143 examples=86-eighty-six,a-certain-scientific-railgun,ace-attorney top=anime-only-canon->canon:642;anime-only-canon->filler:222;canon->filler:91;canon->mixed:59;mixed->filler:39
+pair title anilist_stored~afl_page_title series compared=287 differ=26 examples=arms-alchemy,blade-of-the-immortal-ona,digimon-digital-monsters
+pair title anilist_stored~afg_page_title series compared=144 differ=22 examples=ace-of-the-diamond,boruto-naruto-next-generations,demon-slayer-kimetsu-no-yaiba
+pair episodes anilist_aired_stored~afl_max series(one anilist entry) compared=285 differ=77 examples=ace-of-the-diamond-act-ii,another,assassination-classroom over_12=40
+pair episodes anilist_aired_stored~afg_max series(one anilist entry) compared=97 differ=12 examples=aoashi,attack-on-titan,black-clover over_12=3
+pair manga_status anilist_stored~mu_staged series compared=220 differ=9 examples=ahiru-no-sora,burn-the-witch,dragon-ball-super ours->mu publishing->hiatus:5;publishing->finished:3;finished->hiatus:1 stored_values finished:209;none:95;publishing:71
+pair chapters anilist_total_stored~mu_latest_staged series compared=160 differ=121 examples=a-certain-scientific-railgun,ajin-demi-human,akame-ga-kill over_10=78
+pair chapters latest_known_stored~mu_latest_staged series compared=219 differ=71 examples=ajin-demi-human,arms-alchemy,assassination-classroom
+pair volumes anilist_total_stored~max_volume_boundary series compared=111 differ=31 examples=07-ghost,a-certain-scientific-railgun,aoashi
+pair anchor afg_chart_staged~manual_or_wiki_stored rows compared=821 differ=119 examples=attack-on-titan,beelzebub,bleach over_2=54 stored_anchor_sources manual:4819;afg:4519;afg-continua:54;mu:18;wiki:5
+pair volume_boundary afg_continua_staged~stored rows compared=76 differ=2 examples=kakegurui,the-promised-neverland stored_sources wikipedia:3012;research:182
+pair episode_title afl_staged~stored rows compared=16931 differ=225 examples=blue-lock,bungo-stray-dogs,dr-stone
+pair episode_air_date afl_staged~stored rows compared=16905 differ=312 examples=beelzebub,beyblade-metal-fusion,black-butler
+pair episode_title afl_staged~afg_staged rows compared=5699 differ=2261 examples=akame-ga-kill,aoashi,attack-on-titan
+pair relation ours_stored~anilist_staged_edge pairs(no direct AniList edge) compared=186 differ=38 examples=ace-of-the-diamond,ace-of-the-diamond-act-ii,blue-exorcist kinds sequel:15;prequel:9;spin_off:6;parent:3;side_story:3;alternative:1;remake:1

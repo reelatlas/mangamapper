@@ -1,0 +1,40 @@
+import json, sys
+P=[
+("identification","Send a User-Agent on every request.","standard recommends",["n-9"]),
+("identification","Name the program and its version in the User-Agent, product/version form; the standard forbids advertising in the product token (MUST NOT), the sites require the name and version.","several sites require",["n-10","n-26","n-33","n-46"]),
+("identification","Put a way to reach the operator (a URL or an email) in the User-Agent; a robot may also send a From header with an email.","several sites require",["n-12","n-33","n-43","n-45","n-46"]),
+("identification","Never send a browser's or another program's User-Agent; sites treat it as malicious or block it.","several sites require",["n-11","n-26","n-48"]),
+("identification","Do not send a bare library default (python-requests, Python-urllib, curl, Java); sites group or block them as anonymous.","several sites require",["n-34","n-45","n-48"]),
+("identification","Make the robots.txt product token a substring of the User-Agent and describe the crawler's purpose there; include 'bot' where Wikimedia asks.","standard recommends",["n-1","n-47"]),
+("rate","Send requests one at a time, waiting for each answer, rather than in parallel.","several sites require",["n-37","n-57","n-64","n-27"]),
+("rate","Keep under the site's published rate, counted across every machine one controls: about 1/s at MusicBrainz, 1 per 3 s at arXiv, 10/s keyless at OpenAlex, 2 threads at OSM.","several sites require",["n-31","n-64","n-65","n-67","n-27"]),
+("rate","Ask the operator before going over a limit or before starting heavy use, rather than spreading across machines.","several sites require",["n-30","n-65","n-66"]),
+("rate","Spread scheduled background work across the day at random times; do not wake at a fixed clock hour.","one site requires",["n-35"]),
+("rate","Batch many items into one request and ask only for the fields needed.","advice",["n-38","n-55","n-61"]),
+("rate","A published limit is a dated reading that sites change without notice.","advice",["n-69","n-31"]),
+("conditional requests","Store each response's ETag and Last-Modified and send them back as If-None-Match / If-Modified-Since, so an unchanged page costs a 304.","standard recommends",["n-15","n-16","n-22","n-60"]),
+("conditional requests","Where the site lists changes (an updated-since filter, webhooks), use that instead of polling each item.","several sites require",["n-36","n-54","n-56"]),
+("conditional requests","Keep polled requests identical (same parameters, stable order) so validators match.","advice",["n-61"]),
+("caching","Cache what was fetched and do not ask again for the same data; most data changes rarely.","advice",["n-19","n-20","n-41","n-52"]),
+("caching","With no stated expiry, a fraction (about 10%) of the time since Last-Modified is the standard's example heuristic for freshness.","standard recommends",["n-21"]),
+("backoff","On 429 or 503, stop: wait the Retry-After if given, else back off exponentially, and give up after a set number of tries.","several sites require",["n-39","n-53","n-58","n-68","n-72"]),
+("backoff","Do not count on a 429: servers may send 503, drop connections, or block outright instead.","advice",["n-25","n-32","n-14"]),
+("backoff","Do not auto-retry a non-idempotent request.","standard recommends",["n-18"]),
+("backoff","A non-interactive job should yield when the server is loaded (MediaWiki's maxlag).","advice",["n-40"]),
+("robots","Fetch /robots.txt and follow its parseable rules; the longest match wins; unmatched is allowed.","standard requires",["n-2","n-6"]),
+("robots","A 4xx on robots.txt allows everything; a 5xx or network failure means disallow everything.","standard requires",["n-3","n-4"]),
+("robots","Re-read robots.txt at least every 24 hours.","standard recommends",["n-5"]),
+("robots","Crawl-delay and sitemaps are outside the standard; a crawler may honor them.","advice",["n-7"]),
+("robots","robots.txt is not access control; obeying it does not make a read permitted by a site's terms.","advice",["n-8"]),
+("bulk copies in place of crawling","For large or whole-catalog reads, use the site's dump or data file instead of its API.","several sites require",["n-28","n-44","n-51"]),
+("what gets a reader blocked","Hurting the service for others: blocked without notice.","several sites require",["n-29","n-35","n-43","n-50"]),
+("what gets a reader blocked","Missing, generic or fake User-Agent: blocked or throttled.","several sites require",["n-26","n-34","n-45","n-48","n-49","n-70"]),
+("what gets a reader blocked","Continuing while rate limited, circumventing limits, or ignoring repeated errors: ban or suspension.","several sites require",["n-59","n-62","n-65"]),
+("what gets a reader blocked","Enforcement is uneven: the same contact-less reader passed four sites and was refused by one, and one met a browser challenge.","advice",["n-49","n-70","n-71","n-73"]),
+("other","Follow redirects, and update stored URLs on a 301 only.","advice",["n-63"]),
+("other","Ask for gzip to cut bandwidth.","advice",["n-42"]),
+]
+with open(sys.argv[1],'w') as f:
+    for m,p,s,r in P: f.write(json.dumps(dict(matter=m,practice=p,strength=s,rows=r),ensure_ascii=False)+"\n")
+ids={json.loads(l)['id'] for l in open(sys.argv[2])}
+miss=[x for _,_,_,r in P for x in r if x not in ids]; print(len(P),'missing',miss)

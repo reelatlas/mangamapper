@@ -1,0 +1,8 @@
+afg episodes [135, 136, 137, 139, 140, 197, 198, 200, 201, 202, 203, 206, 207, 208, 209, 210, 212, 214, 215, 217, 218, 219, 220, 244, 245, 246, 247, 248, 250, 251, 252, 253, 254, 321, 323, 324, 325, 326, 327, 328, 330, 331, 332, 333, 334, 335, 336, 337, 338, 340, 341, 342, 344, 345, 346, 363, 365, 366, 367, 368, 369, 370, 371, 372, 419, 472]
+afg created_at distinct ['2026-09-11T09:20:23'] ... 2026-09-11T09:20:23
+afg created_at min/max 2026-09-11T09:20:23.084816+00:00 2026-09-11T09:20:23.084816+00:00
+all created_at newest 2026-09-11T09:20:23.084816+00:00
+lowest 5 episodes [32, 43, 46, 53, 54]
+{"series_id": "naruto-shippuden", "episode": 135, "volume": 42, "chapter": 385, "source": "afg", "note": null, "created_at": "2026-09-11T09:20:23.084816+00:00", "continue_chapter": null, "start_chapter": 383, "chapters_adapted": "383-385", "continue_kind": null, "continue_note": null, "continue_source": null}
+{"series_id": "naruto-shippuden", "episode": 136, "volume": 42, "chapter": 387, "source": "afg", "note": null, "created_at": "2026-09-11T09:20:23.084816+00:00", "continue_chapter": null, "start_chapter": 386, "chapters_adapted": "386-387", "continue_kind": null, "continue_note": null, "continue_source": null}
+{"series_id": "naruto-shippuden", "episode": 137, "volume": 43, "chapter": 390, "source": "afg", "note": null, "created_at": "2026-09-11T09:20:23.084816+00:00", "continue_chapter": null, "start_chapter": 388, "chapters_adapted": "388-390", "continue_kind": null, "continue_note": null, "continue_source": null}

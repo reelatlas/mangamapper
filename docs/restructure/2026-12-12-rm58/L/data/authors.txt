@@ -1,0 +1,8 @@
+file gitlog-all.tsv
+author=gpt-engineer-app[bot]	commits=2053	first=2025-12-17T06:32:56Z	last=2026-04-18T18:26:37Z
+author=reelatlas	commits=913	first=2026-03-07T00:52:15-08:00	last=2026-12-12T15:46:59-08:00
+author=Lovable	commits=1	first=2025-01-01T00:00:00Z	last=2025-01-01T00:00:00Z
+file gitlog-main.tsv
+author=gpt-engineer-app[bot]	commits=1594	first=2025-12-17T06:32:56Z	last=2026-03-07T06:16:53Z
+author=reelatlas	commits=908	first=2026-03-07T00:52:15-08:00	last=2026-12-12T15:46:59-08:00
+author=Lovable	commits=1	first=2025-01-01T00:00:00Z	last=2025-01-01T00:00:00Z

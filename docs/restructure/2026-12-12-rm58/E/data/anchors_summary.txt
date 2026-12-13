@@ -1,0 +1,21 @@
+count 214
+by source Counter({'manual': 148, 'afg': 66})
+min episode 32
+created ('2026-08-24T00:27', 'manual') 5
+created ('2026-08-24T00:52', 'manual') 20
+created ('2026-08-24T04:16', 'manual') 21
+created ('2026-08-24T08:35', 'manual') 20
+created ('2026-08-24T11:50', 'manual') 8
+created ('2026-08-24T13:07', 'manual') 21
+created ('2026-09-03T03:28', 'manual') 15
+created ('2026-09-03T22:01', 'manual') 3
+created ('2026-09-04T04:49', 'manual') 1
+created ('2026-09-04T06:27', 'manual') 1
+created ('2026-09-04T08:42', 'manual') 5
+created ('2026-09-11T09:20', 'afg') 66
+{"series_id": "naruto-shippuden", "episode": 32, "volume": 32, "chapter": 281, "source": "manual", "note": "research-tier batch 5 (2026-08-23, agent-verified 2+ sources): Kazekage Rescue end (245-281)", "created_at": "2026-08-23T00:36:21.524047+00:00", "continue_chapter": null, "start_chapter": null, "chapters_adapted": null, "continue_kind": null, "continue_note": null, "continue_source": null}
+{"series_id": "naruto-shippuden", "episode": 43, "volume": 33, "chapter": 296, "source": "manual", "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): Tenchi Bridge mid-point (296). narutopedia + listfist + animefillerguide", "created_at": "2026-08-23T22:52:12.029644+00:00", "continue_chapter": null, "start_chapter": null, "chapters_adapted": null, "continue_kind": null, "continue_note": null, "continue_source": null}
+{"series_id": "naruto-shippuden", "episode": 46, "volume": 34, "chapter": 300, "source": "manual", "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): ends at vol-34 opener (299-300). narutopedia + listfist + animefillerguide", "created_at": "2026-08-23T22:52:12.164048+00:00", "continue_chapter": null, "start_chapter": null, "chapters_adapted": null, "continue_kind": null, "continue_note": null, "continue_source": null}
+{"series_id": "naruto-shippuden", "episode": 53, "volume": 35, "chapter": 310, "source": "manual", "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): Sai/Sasuke reunion arc end (309-310). narutopedia + listfist + animefillerguide", "created_at": "2026-08-23T22:52:12.238961+00:00", "continue_chapter": null, "start_chapter": null, "chapters_adapted": null, "continue_kind": null, "continue_note": null, "continue_source": null}
+{"series_id": "naruto-shippuden", "episode": 54, "volume": 35, "chapter": 312, "source": "manual", "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Both sources agree 311-312; synopsis is unmistakably ch 311 'Nicknames' content. Early-pass zone: 313 is NOT here (first adapted in ep 72). [high] <https://naruto.fandom.com/wiki/Nightmare ; https://www.animefillerguide.com/anime/naruto-shippuden/ ; https://en.wikipedia.org/wiki/List_of_Naruto_chapters_(Part_II,_volumes_28%E2%80%9348)>", "created_at": "2026-08-24T08:35:27.34841+00:00", "continue_chapter": null, "start_chapter": 311, "chapters_adapted": "311-312 (Sai's nickname study (311) and the Akatsuki talk / new-training setup (312), inside filler framing \u2014 canon from ~3:35 to 18:33 per afg)", "continue_kind": null, "continue_note": null, "continue_source": null}
+{"series_id": "naruto-shippuden", "episode": 55, "volume": 35, "chapter": 316, "source": "manual", "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Both sources agree 314-316. Ch 313 (Hidan/Kakuzu intro) is skipped by this early pass \u2014 hence continue point 313, the reader's first unread chapter. [high] <https://naruto.fandom.com/wiki/Wind_(episode) ; https://www.animefillerguide.com/anime/naruto-shippuden/ ; https://en.wikipedia.org/wiki/List_of_Naruto_chapters_(Part_II,_volumes_28%E2%80%9348)>", "created_at": "2026-08-24T08:35:27.416533+00:00", "continue_chapter": null, "start_chapter": 314, "chapters_adapted": "314-316 (nature-transformation lecture, litmus paper, shadow-clone training method; ch titles 315 'Special Drills!!' and 316 'Let the Training Begin!!' match the content)", "continue_kind": null, "continue_note": null, "continue_source": null}

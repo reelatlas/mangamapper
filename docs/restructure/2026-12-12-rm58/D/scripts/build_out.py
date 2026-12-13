@@ -1,0 +1,57 @@
+# Write writers.jsonl and schedule.jsonl from the rows read in this pass; fix d-64's wording.
+import json, sys
+D = sys.argv[1]
+rows = [json.loads(l) for l in open(f'{D}/rows.jsonl')]
+for r in rows:
+    if r['id'] == 'd-64':
+        r['claim'] = "The latest afg continua sweep (a hand run of the heal roster on 2026-12-12) reported 4 withheld series; by d-10, any afg-continua anchor those series held was deleted before the gate withheld them (whether they held one is not read here)."
+open(f'{D}/rows.jsonl', 'w').write(''.join(json.dumps(r, ensure_ascii=False) + '\n' for r in rows))
+E = 'supabase/functions/_src/'; S = 'scripts/ingest/'
+W = [
+ # writer, trigger, table, ops, columns, guard, tier_checked, can_remove_confirmed, dry_run, rows
+ (E+'refresh-afl.ts', '40 * * * *', 'ingest_afl_shows', 'update, upsert', 'fetched_at, etag, last_modified, raw, content hash', "activeSet.has(s.slug) && new Date(s.fetched_at).getTime() < cutoff", 'no', 'no: staging only', 'no flag', ['d-2']),
+ (E+'refresh-afl.ts', '40 * * * *', 'series', 'upsert (single component) / update updated_at (stitched)', 'title, totals, total_chapters, manga_start_chapter, manga_status, source_type, dates, scores ... (lib/resolve.ts:648-703)', "if (outcome === 'changed') await resolveSeries(runId, s.slug);", 'no', 'yes: a column value set on the row outside the typed maps (scope, N35, overrides) is replaced at the next resolve', 'no flag', ['d-24','d-26']),
+ (E+'refresh-afl.ts', '40 * * * *', 'episodes', 'upsert, delete', 'number, title, type, air_date, minted_by', "staleOwnRows: r.number <= ceiling && writerOwns(r.minted_by, writer) && !carried.has(r.number)", 'yes (minted_by, deletes only its own)', 'yes: takes over a number another writer minted (manual included) and overwrites its title, type and air_date unless a ruling map holds them', 'no flag', ['d-21','d-22']),
+ (E+'refresh-afl.ts', '40 * * * *', 'series_components', 'upsert', 'anilist_id, season_order, episode_start, episode_end, afl_slug, afl_offset', 'planComponents (ruled span overrides, I39)', 'no', 'unknown', 'no flag', ['d-24']),
+ (E+'refresh-anilist.ts', '10 8 * * *', 'ingest_anilist_media', 'upsert, update', 'raw, fetched_at, content_hash, resolved_hash, resolved_at', 'every fetched payload staged', 'no', 'no: staging only', 'no flag (the local form reads --dry-run)', ['d-23']),
+ (E+'refresh-anilist.ts', '10 8 * * *', 'series / episodes / series_components', 'as refresh-afl (resolveSeries) or update volatile (refreshStitchedVolatile)', 'AFL mode: as refresh-afl; stitched: aired_episodes, total_episodes, start_date, end_date, status, next_airing_at, popularity, average_score', "!ms.some((m) => aniListHash(m) !== (stamps.get(m.id)?.resolved_hash ?? null))", 'no', 'yes: same path as refresh-afl for AFL-mode series', 'no flag', ['d-23','d-25']),
+ (E+'refresh-afg.ts', '20 9 * * *', 'ingest_afg_pages', 'update, upsert', 'fetched_at, raw, raw_html, content_hash, etag, last_modified, changed_at', 'new Date(s.fetched_at).getTime() < cutoff', 'no', 'no: staging only', 'no flag', ['d-3']),
+ (E+'refresh-afg.ts', '20 9 * * *', 'chapter_anchors', 'delete, upsert', "source 'afg' rows (syncAnchors); source 'afg-continua' row (applyContinua); continue_* carried by episode", "syncAnchors: .filter((a) => !protectedEps.has(a.episode)); applyContinua: if (holder && (holder.source === 'manual' || holder.source === 'wiki'))", 'yes (source of the holder)', "yes: a continue set by research on an afg or afg-continua row is lost when the episode is no longer derived or the continua parse is withheld (delete precedes the gate)", 'no flag', ['d-10','d-11','d-12','d-16','d-17']),
+ (E+'refresh-afg.ts', '20 9 * * *', 'series', 'update', 'continue_from_chapter, asterisk_review', "if (continua.continueChapter !== null) (no holder read on the refused_episode_type branch)", 'partly: the applied path returns early for a manual/wiki holder; the refused branch does not', 'yes: series.continue_from_chapter overwritten from AFG', 'no flag', ['d-13','d-14']),
+ (E+'refresh-afg.ts', '20 9 * * *', 'volume_boundaries', 'insert', 'manga_anilist_id, volume, chapter_start, chapter_end', 'if (!existing) (absent-only)', 'n/a', 'no', 'no flag', ['d-15']),
+ (E+'refresh-afg.ts', '20 9 * * *', 'ingest_flags', 'insert, update', 'status dismissed for every open afg flag of the slug', ".eq('series_key', afgSlug).eq('source', 'afg').eq('status', 'open')", 'no', 'yes: open afg flags of any kind dismissed after a sync', 'no flag', ['d-18']),
+ (E+'refresh-mu.ts', '50 9 * * *', 'ingest_mangaupdates', 'update', 'raw, content_hash, fetched_at, changed_at', 'new Date(r.fetched_at).getTime() < cutoff', 'no', 'no: staging only', 'no flag', ['d-4']),
+ (E+'refresh-mu.ts', '50 9 * * *', 'series', 'update', 'latest_known_chapters, updated_at', 'only when the MU hash changed; no test of who set the value', 'no', 'yes: overwritten, without the N35 ruled space (no series id passed)', 'no flag', ['d-9','d-57','d-58']),
+ (E+'refresh-mu.ts', '50 9 * * *', 'chapter_anchors', 'delete, upsert', "source 'mu' row", "if (holder && holder.source !== 'mu') return 'skipped_fresh';", 'yes', 'no for manual/wiki/afg anchors; a repair left on a mu row is deleted (P8, by contract)', 'no flag', ['d-19','d-20','d-27']),
+ (E+'refresh-discovery.ts', '30 10 * * 0', 'ingest_anilist_rankings, ingest_anilist_media, ingest_runs', 'upsert', 'list, snapshot, rank, anilist_id, raw', 'staging only', 'no', 'no: staging only', 'no flag', ['d-5','d-8']),
+ ('scripts/ingest/lib/db.ts (every job)', 'every run', 'ingest_runs', 'insert, update', 'source, status, finished_at, counters, note', 'startRun / finishRun', 'n/a', 'no', 'writes on a dry run (seen: run 4078)', ['d-7','d-45']),
+ (S+'heal-stuck-runs.ts', 'heal (standard)', 'ingest_runs', 'update', 'status error, finished_at, note killed', "runs left 'running' past the edge wall clock", 'n/a', 'no', 'no flag', ['d-44']),
+ (S+'backfill.ts', 'pull (standard)', 'series / episodes / series_components / ingest_afl_shows', 'as refresh-afl', 'as refresh-afl', 'source_map dispositions; 24h resume window', 'as refresh-afl', 'yes: as refresh-afl', 'no flag', ['d-47','d-63']),
+ (S+'afg-backfill.ts', 'pull (standard)', 'ingest_afg_pages / chapter_anchors', 'upsert, delete', 'as refresh-afg (syncAnchors)', 'hash-gated staging', 'yes', 'yes: as refresh-afg', 'no flag', ['d-47','d-63']),
+ (S+'mu-backfill.ts', 'pull (standard)', 'ingest_mangaupdates / series / chapter_anchors', 'upsert, update, delete', 'latest_known_chapters (unconditional, with series id); mu anchors', 'none around the series update', 'no for latest_known; yes for anchors', 'yes: latest_known_chapters overwritten or nulled', 'no flag', ['d-60']),
+ (S+'afg-continua-apply.ts', 'heal (standard)', 'chapter_anchors / series / volume_boundaries', 'delete, upsert, update, insert', 'as applyContinua', 'as applyContinua', 'yes', 'yes: as refresh-afg', 'no flag', ['d-63','d-10','d-47']),
+ (S+'audit-manga-coverage.ts', 'heal (standard)', 'series / chapter_anchors', 'update, delete, upsert', 'latest_known_chapters (null-heal); mu anchors', 'none around the series update', 'no', 'yes: latest_known_chapters overwritten or nulled', 'no flag', ['d-52','d-47']),
+ (S+'assert-overrides.ts', 'heal (standard)', 'chapter_anchors', 'delete', 'any anchor on an ANCHOR_SUPPRESSED episode or a parallel series; every afg anchor of an AFG_CHART_SUPPRESSED series', 'ruling maps (A44, A46, G26)', 'no (any source)', 'yes, by ruling: manual anchors on ruled episodes removed', 'reads the flag, except the G26 chart delete', ['d-48','d-49']),
+ (S+'assert-overrides.ts', 'heal (standard)', 'episodes / episode_annotations / series / franchises / source_map / series_arcs / episode_correspondence', 'update, delete, upsert', 'type, air_date, title; annotations; permanence, franchise_id, visibility, mapping_mode; arcs', 'ruling maps; side-source standing unless a T6 pin', 'no', 'yes: a research-set type outside EPISODE_TYPE_OVERRIDES can be retyped filler', 'reads the flag', ['d-50']),
+ (S+'heal-coverage-continues.ts', 'heal (standard)', 'chapter_anchors', 'update', 'continue_chapter, continue_kind, continue_note, continue_source', "if (isCuratedContinue(row) || row.continue_source === 'source') { ... continue; }", 'yes (continue_source)', 'no: curated continues are kept (kind restamp only)', 'reads the flag', ['d-51']),
+ (S+'heal-volume-boundaries.ts', 'heal (standard)', 'volume_boundaries', 'delete, update', 'whole table of a manga, or single volumes; chapter_end', "if (!research.length && kept.length * 2 < sorted.length)", 'yes (source)', 'no: research rows never deleted', 'reads the flag', ['d-54']),
+ (S+'scopes-apply.ts', 'heal (standard)', 'series / ingest_flags', 'update', 'total_volumes, total_chapters, manga_start_volume, manga_start_chapter', 'curated series_scopes; a null bound keeps the stored value', 'n/a', 'yes, by ruling', 'no flag', ['d-55','d-47']),
+ (S+'relations.ts', 'heal (standard)', 'series_relations', 'delete all, insert', 'from_series, to_series, kind', "delete().neq('kind', '')", 'no', 'yes: any relation outside AniList edges and RULED', 'no flag', ['d-53','d-47']),
+ (S+'sync-watch-order.ts', 'heal (standard)', 'watch_order_entries', 'upsert, delete', 'origin wiki rows', "if ((e.origin ?? 'wiki') !== 'wiki') continue;", 'yes (origin)', 'no', 'no flag', ['d-62','d-47']),
+ (S+'heal-structure.ts', 'heal (standard)', 'series_components', 'delete all, insert', 'every component of a RULED_STRUCTURE series', 'RULED_STRUCTURE', 'no', 'unknown: replaced from the planner', 'reads the flag', ['d-61']),
+ (S+'audit-ui-truth.ts', 'census (standard)', 'series', 'update', "asterisk_review = 'pending'", 'if (row && !row.asterisk_review)', 'n/a', 'no', 'no flag', ['d-56']),
+ (S+'history/*.ts, research/batch*/apply-*.ts', 'by hand (history: never run, P34)', 'many', 'insert, update, upsert, delete', 'per script', 'per script', 'unknown', 'unknown', 'unknown', ['d-36']),
+]
+K = ['writer','trigger','table','ops','columns','guard','tier_checked','can_remove_confirmed','dry_run','rows']
+with open(f'{D}/writers.jsonl','w') as f:
+    for w in W: f.write(json.dumps(dict(zip(K, w)), ensure_ascii=False) + '\n')
+J = [
+ ('refresh-anilist-daily','10 8 * * *',"public.invoke_edge_refresh('refresh-anilist') -> refreshAniList (resolveSeries / refreshStitchedVolatile)",'supabase/migrations/20260823150000_refresh_cron.sql:40',31,1,['d-1','d-23','d-40']),
+ ('refresh-afl-hourly','40 * * * *',"public.invoke_edge_refresh('refresh-afl') -> stageAfl, resolveSeries",'supabase/migrations/20260823150000_refresh_cron.sql:46',749,0,['d-2','d-39']),
+ ('refresh-afg-daily','20 9 * * *',"public.invoke_edge_refresh('refresh-afg') -> syncAnchors, applyContinua",'supabase/migrations/20260823170000_afg_cron.sql:7',31,2,['d-3','d-41']),
+ ('refresh-mu-daily','50 9 * * *',"public.invoke_edge_refresh('refresh-mu') -> bestLatestKnown, crossCheckMangaStatus, applyMuFrontier",'supabase/migrations/20260824120000_mu_cron.sql:8',31,1,['d-4','d-42']),
+ ('refresh-discovery-weekly','30 10 * * 0',"public.invoke_edge_refresh('refresh-discovery') -> snapshotRankings, stageHalo",'supabase/migrations/20260905160000_anilist_rankings.sql:20',4,0,['d-5','d-43']),
+]
+with open(f'{D}/schedule.jsonl','w') as f:
+    for j in J: f.write(json.dumps(dict(zip(['job','expression','what_it_calls','defined_in','runs_seen_30d','failures_30d','rows'], j))) + '\n')
+print(len(W), 'writers', len(J), 'jobs')

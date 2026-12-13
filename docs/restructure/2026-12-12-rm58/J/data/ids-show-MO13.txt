@@ -1,0 +1,2 @@
+mm:MO13  Glyph push
+  kind: motion pattern · status: in use · home: DESIGN_SYSTEM/motion.md:23 (mangamapper)

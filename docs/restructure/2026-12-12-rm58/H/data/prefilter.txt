@@ -1,0 +1,13 @@
+prefilter passes the columns-only part 178
+prefilter no research/manual-tier anchor 76
+prefilter source publishing 67
+prefilter source none 44
+prefilter anime upcoming 7
+prefilter anime airing 3
+prefilter passing no-instrument 51
+prefilter passing with-instrument 127
+anchor source manual 4819
+anchor source afg 4519
+anchor source afg-continua 54
+anchor source mu 18
+anchor source wiki 5

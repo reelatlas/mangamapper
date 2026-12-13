@@ -1,0 +1,8 @@
+term=mangaupdates files_matching_excl_types=1 files=[src/integrations/supabase/types.ts src/data/catalog/assemble.ts ]
+term=manga updates files_matching_excl_types=0 files=[]
+term=animefillerlist files_matching_excl_types=0 files=[]
+term=animefillerguide files_matching_excl_types=0 files=[]
+term=anime filler files_matching_excl_types=0 files=[]
+term=wikipedia files_matching_excl_types=2 files=[src/types/anime.ts src/integrations/supabase/types.ts src/data/catalog/assemble.ts ]
+term=anilist.co files_matching_excl_types=0 files=[]
+term=mangadex files_matching_excl_types=1 files=[src/integrations/supabase/types.ts src/data/catalog/assemble.ts ]

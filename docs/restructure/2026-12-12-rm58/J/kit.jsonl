@@ -1,0 +1,8 @@
+{"gives": "an id grammar", "words": "scope:FAMILY plus a number (`kit:T52`, `mm:MO13`); convert turns old forms into addresses", "rows": ["j-99", "j-100", "j-91"]}
+{"gives": "a resolver", "words": "show: an item: its id, title, kind, status and home (path:line)", "rows": ["j-93", "j-100"]}
+{"gives": "a generated index", "words": "index: the repo's generated index, one line an item (D70)", "rows": ["j-95"]}
+{"gives": "a check", "words": "check: every citation in the repo's own scope resolves and no id is defined twice there", "rows": ["j-94"]}
+{"gives": "the next id", "words": "next: one past the highest number the family has used, in use or left", "rows": ["j-96"]}
+{"gives": "a new kind", "words": "new-kind: a new kind of item (D72): its register line, its home from templates/docs/KIND.md, and the lines a gate and a router need", "rows": ["j-97"]}
+{"gives": "a lifecycle", "words": "retire, merge, move, supersede, split: an item's life changed by its address (D69); repoint rewrites citations", "rows": ["j-98"]}
+{"gives": "its reach in mangamapper today", "words": "R40 converted mangamapper's design rules (DS, MO, IX); the conversion in the other repos is left", "rows": ["j-92", "j-101"]}

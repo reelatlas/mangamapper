@@ -1,0 +1,51 @@
+== author=gpt-engineer-app[bot]
+group=src/components	commits=582
+group=src/pages	commits=518
+group=.lovable	commits=201
+group=src/hooks	commits=35
+group=src	commits=28
+group=src/types	commits=14
+group=src/integrations	commits=8
+group=src/data	commits=8
+group=supabase/migrations	commits=6
+group=(root) bun.lock	commits=3
+group=src/assets	commits=3
+group=(root) package.json	commits=2
+group=public	commits=2
+group=(root) index.html	commits=2
+group=(root) tailwind.config.ts	commits=2
+group=(root) vercel.json	commits=1
+group=(root) tsconfig.app.json	commits=1
+group=(root) tsconfig.json	commits=1
+group=(root) .env	commits=1
+group=(root) package-lock.json	commits=1
+group=supabase	commits=1
+== author=Lovable
+group=(root) .gitignore	commits=1
+group=(root) README.md	commits=1
+group=(root) bun.lockb	commits=1
+group=(root) components.json	commits=1
+group=(root) eslint.config.js	commits=1
+group=(root) index.html	commits=1
+group=(root) package-lock.json	commits=1
+group=(root) package.json	commits=1
+group=(root) postcss.config.js	commits=1
+group=public	commits=1
+group=src	commits=1
+group=src/components	commits=1
+group=src/hooks	commits=1
+group=src/lib	commits=1
+group=src/pages	commits=1
+group=(root) tailwind.config.ts	commits=1
+group=(root) tsconfig.app.json	commits=1
+group=(root) tsconfig.json	commits=1
+group=(root) tsconfig.node.json	commits=1
+group=(root) vite.config.ts	commits=1
+== supabase paths, last date by non-me author
+author=gpt-engineer-app[bot]	path=supabase/config.toml	last=2025-12-17
+author=gpt-engineer-app[bot]	path=supabase/migrations/20251217070232_9175680c-c9ce-4709-8f3a-c4bb34ebccbb.sql	last=2025-12-17
+author=gpt-engineer-app[bot]	path=supabase/migrations/20251217232412_2e5a4c70-5764-4c3f-b1e5-3dd19e1c80d1.sql	last=2025-12-17
+author=gpt-engineer-app[bot]	path=supabase/migrations/20251219004705_30a477f8-b351-45f1-bf90-4b994efea84b.sql	last=2025-12-19
+author=gpt-engineer-app[bot]	path=supabase/migrations/20251219102125_435ba870-56fb-475f-bc05-9cae6fae1f85.sql	last=2025-12-19
+author=gpt-engineer-app[bot]	path=supabase/migrations/20251219114938_eccd4491-0a93-41bc-844d-bbe336524bba.sql	last=2025-12-19
+author=gpt-engineer-app[bot]	path=supabase/migrations/20260308180543_36e21137-caaf-421e-8808-39fee5ec9cb0.sql	last=2026-03-08

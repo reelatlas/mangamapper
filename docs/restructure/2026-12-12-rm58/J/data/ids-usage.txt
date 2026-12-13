@@ -1,0 +1,32 @@
+    python3 -I tooling/ids.py show <id>                 an item: its id, title, kind, status and home (path:line), and
+                                                        the trail when it has left (`moved-to`, `merged-into`,
+                                                        `split-into`, `superseded-by`, or a row of "Ids that have left")
+    python3 -I tooling/ids.py next <scope:FAMILY>       one past the highest number the family has used, in use or left
+    python3 -I tooling/ids.py check [<repo path>]       every citation in the repo's own scope resolves and no id is
+                                                        defined twice there (in the kit, every register line reads); a
+                                                        miss owed by another repo or by the kit, and a word before a
+                                                        colon that is no scope, are said and fail nothing
+    python3 -I tooling/ids.py new-kind <scope> <TOKEN> "<what it is>" <home> [--dry-run]
+                                                        a new kind of item (D72): its register line, its home from
+                                                        `templates/docs/KIND.md`, and the lines a gate and a router need
+    python3 -I tooling/ids.py index <repo path> [--write <file>]   the repo's generated index, one line an item (D70)
+    python3 -I tooling/ids.py atlas --out <file.json>   every item of every scope on this machine, and the register's
+                                                        scopes and families, as JSON (for the atlas page to come);
+                                                        each scope's standing on every machine of docs/machines/, from
+                                                        the record `repo-status.py --all --record` wrote there
+    python3 -I tooling/ids.py retire <id> "<why>"       an item's life changed by its address (D69), in the repo it runs in:
+    python3 -I tooling/ids.py merge <from> <into>       in a file of rules in the kit's shape the bullet leaves and a row
+    python3 -I tooling/ids.py move <from> <to>          joins its table of ids that have left (`| X12 | X15, merged into it
+    python3 -I tooling/ids.py supersede <from> <by>     | <day> |`); elsewhere the bullet becomes one line in place
+    python3 -I tooling/ids.py split <from> <to> <to>... (`- **LS4.** merged-into LS2 (<day>)`). merge, move, supersede
+                                                        then repoint the repo; split and retire list each citation
+    python3 -I tooling/ids.py repoint [<repo path>]     each citation of an id whose trail ends one for one rewritten to
+                                                        its end (`rewrite`, one function of old to new); a split or a
+                                                        retire listed, never rewritten; a second run changes nothing
+    python3 -I tooling/ids.py rename <sc:old> <sc:new>  a name's citations (a part, a skill, a token) after its code was renamed
+    python3 -I tooling/ids.py new-scope <code> <repo>   the register's line `scope <code> <repo>` (D67; the code is Sean's pick)
+    python3 -I tooling/ids.py convert [<repo path>] [--dry-run]
+                                                        the old forms of a citation become addresses, once (D66):
+                                                        `kit testing T52` is `kit:T52`, `storefront R13` is `sf:R13`,
+                                                        a repo's own its bare id; in the kit also `templates/` and the
+                                                        code spans of a rules file's opening

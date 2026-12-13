@@ -1,0 +1,59 @@
+total flags 1159
+by status confirmed=13 dismissed=747 open=399
+flags kind=count_mismatch source=resolve status=dismissed n=303
+flags kind=match_ambiguous source=afl status=dismissed n=177
+flags kind=count_mismatch source=resolve status=open n=77
+flags kind=count_mismatch source=afg status=dismissed n=63
+flags kind=match_ambiguous source=wikipedia status=open n=49
+flags kind=parse_integrity source=afl status=dismissed n=47
+flags kind=count_mismatch source=wikipedia status=open n=45
+flags kind=count_mismatch source=mangaupdates status=open n=44
+flags kind=count_mismatch source=research status=open n=39
+flags kind=parse_integrity source=afl status=open n=38
+flags kind=taxonomy_conflict source=wikipedia status=dismissed n=36
+flags kind=match_ambiguous source=mangaupdates status=open n=35
+flags kind=count_mismatch source=mangaupdates status=dismissed n=28
+flags kind=parse_integrity source=afg status=dismissed n=24
+flags kind=taxonomy_conflict source=wikipedia status=open n=21
+flags kind=count_mismatch source=research status=dismissed n=21
+flags kind=parse_integrity source=resolve status=dismissed n=15
+flags kind=parse_integrity source=wikipedia status=open n=12
+flags kind=parse_integrity source=wikipedia status=dismissed n=12
+flags kind=count_mismatch source=afg status=open n=12
+flags kind=taxonomy_conflict source=mangaupdates status=open n=11
+flags kind=count_mismatch source=resolve status=confirmed n=7
+flags kind=match_ambiguous source=afl status=open n=6
+flags kind=match_ambiguous source=afg status=dismissed n=6
+flags kind=count_mismatch source=wikipedia status=dismissed n=6
+flags kind=match_ambiguous source=wikipedia status=dismissed n=5
+flags kind=taxonomy_conflict source=resolve status=confirmed n=4
+flags kind=parse_integrity source=resolve status=open n=3
+flags kind=parse_integrity source=afg status=open n=3
+flags kind=large_diff source=afl status=open n=2
+flags kind=large_diff source=afl status=dismissed n=2
+flags kind=taxonomy_conflict source=mangaupdates status=dismissed n=2
+flags kind=taxonomy_conflict source=mangaupdates status=confirmed n=2
+flags kind=taxonomy_conflict source=resolve status=open n=2
+open kind=count_mismatch source=resolve n=77
+open kind=match_ambiguous source=wikipedia n=49
+open kind=count_mismatch source=wikipedia n=45
+open kind=count_mismatch source=mangaupdates n=44
+open kind=count_mismatch source=research n=39
+open kind=parse_integrity source=afl n=38
+open kind=match_ambiguous source=mangaupdates n=35
+open kind=taxonomy_conflict source=wikipedia n=21
+open kind=parse_integrity source=wikipedia n=12
+open kind=count_mismatch source=afg n=12
+open kind=taxonomy_conflict source=mangaupdates n=11
+open kind=match_ambiguous source=afl n=6
+open kind=parse_integrity source=resolve n=3
+open kind=parse_integrity source=afg n=3
+open kind=large_diff source=afl n=2
+open kind=taxonomy_conflict source=resolve n=2
+kind_total airdate_withheld=0
+kind_total source_kind_unknown=0
+kind_total taxonomy_conflict=78
+kind_total count_mismatch=645
+kind_total parse_integrity=154
+kind_total match_ambiguous=278
+kind_total large_diff=4

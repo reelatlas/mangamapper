@@ -1,0 +1,5 @@
+CRON refresh-anilist | at 08:10 UTC source anilist | days expected 31 | days with a run 31 | status {'ok': 30, 'error': 1} | missing []
+CRON refresh-afg | at 09:20 UTC source afg | days expected 31 | days with a run 31 | status {'ok': 29, 'error': 2} | missing []
+CRON refresh-mu | at 09:50 UTC source resolve | days expected 31 | days with a run 31 | status {'ok': 30, 'error': 1} | missing []
+CRON refresh-discovery | at 10:30 UTC source anilist | days expected 4 | days with a run 4 | status {'ok': 4} | missing []
+CRON refresh-afl | runs at :40 749 of 749 afl rows | status {'ok': 749}

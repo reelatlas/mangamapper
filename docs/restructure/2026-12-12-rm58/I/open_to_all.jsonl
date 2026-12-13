@@ -1,0 +1,28 @@
+{"table": "ingest_mangaupdates", "visitor_reads": "nothing (RLS on, no policy in the migrations)", "columns": 8, "rows": ["i-75"]}
+{"table": "series_external_ids", "visitor_reads": "every row, every column (select using (true))", "columns": 4, "rows": ["i-61"]}
+{"table": "source_map", "visitor_reads": "nothing (RLS on, no policy in the migrations)", "columns": 11, "rows": ["i-75"]}
+{"table": "ingest_wikipedia_chapters", "visitor_reads": "nothing (RLS on, no policy in the migrations)", "columns": 6, "rows": ["i-75"]}
+{"table": "episode_annotations", "visitor_reads": "every row, every column (select using (true))", "columns": 8, "rows": ["i-63"]}
+{"table": "ingest_anilist_rankings", "visitor_reads": "nothing (RLS on, no policy in the migrations)", "columns": 6, "rows": ["i-75"]}
+{"table": "chapter_anchors", "visitor_reads": "every row, every column (select using (true))", "columns": 13, "rows": ["i-59"]}
+{"table": "manga_reader_sites", "visitor_reads": "nothing; a signed-in user reads only their own rows", "columns": 9, "rows": ["i-72"]}
+{"table": "profiles", "visitor_reads": "nothing; a signed-in user reads only their own rows", "columns": 5, "rows": ["i-72"]}
+{"table": "ingest_anilist_media", "visitor_reads": "nothing (RLS on, no policy in the migrations)", "columns": 7, "rows": ["i-75"]}
+{"table": "franchises", "visitor_reads": "every row, every column (select using (true))", "columns": 6, "rows": ["i-70"]}
+{"table": "series_scopes", "visitor_reads": "nothing (RLS on, no policy in the migrations)", "columns": 8, "rows": ["i-75", "i-74"]}
+{"table": "watch_order_entries", "visitor_reads": "every row, every column (select using (true))", "columns": 15, "rows": ["i-67"]}
+{"table": "ingest_afg_pages", "visitor_reads": "nothing (RLS on, no policy in the migrations)", "columns": 8, "rows": ["i-75"]}
+{"table": "series_arcs", "visitor_reads": "every row, every column (select using (true))", "columns": 11, "rows": ["i-68"]}
+{"table": "series_ledger", "visitor_reads": "nothing (RLS on, no policy in the migrations)", "columns": 4, "rows": ["i-75", "i-73"]}
+{"table": "ingest_flags", "visitor_reads": "nothing (RLS on, no policy in the migrations)", "columns": 9, "rows": ["i-75"]}
+{"table": "anime_progress", "visitor_reads": "nothing; a signed-in user reads only their own rows", "columns": 9, "rows": ["i-72"]}
+{"table": "related_work_external_ids", "visitor_reads": "every row, every column (select using (true))", "columns": 5, "rows": ["i-71"]}
+{"table": "series_relations", "visitor_reads": "every row, every column (select using (true))", "columns": 3, "rows": ["i-60"]}
+{"table": "ingest_afl_shows", "visitor_reads": "nothing (RLS on, no policy in the migrations)", "columns": 7, "rows": ["i-75"]}
+{"table": "episode_correspondence", "visitor_reads": "every row, every column (select using (true))", "columns": 9, "rows": ["i-69"]}
+{"table": "ingest_fractionals", "visitor_reads": "every row, every column (select using (true))", "columns": 8, "rows": ["i-65", "i-64", "i-66"]}
+{"table": "ingest_runs", "visitor_reads": "nothing (RLS on, no policy in the migrations)", "columns": 10, "rows": ["i-75"]}
+{"table": "volume_boundaries", "visitor_reads": "every row, every column (select using (true))", "columns": 7, "rows": ["i-62"]}
+{"table": "series", "visitor_reads": "every row, every column (select using (true))", "columns": 54, "rows": ["i-57", "i-13"]}
+{"table": "series_components", "visitor_reads": "every row, every column (select using (true))", "columns": 11, "rows": ["i-60"]}
+{"table": "episodes", "visitor_reads": "every row, every column (select using (true))", "columns": 7, "rows": ["i-58"]}

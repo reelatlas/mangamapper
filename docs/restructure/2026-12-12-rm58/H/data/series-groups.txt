@@ -1,0 +1,17 @@
+series rows 375
+permanence None 375
+status/manga_status ('airing', 'none') 1
+status/manga_status ('airing', 'publishing') 2
+status/manga_status ('finished', 'finished') 204
+status/manga_status ('finished', 'none') 93
+status/manga_status ('finished', 'publishing') 68
+status/manga_status ('upcoming', 'finished') 5
+status/manga_status ('upcoming', 'none') 1
+status/manga_status ('upcoming', 'publishing') 1
+source_type light_novel 44
+source_type manga 276
+source_type manhwa 2
+source_type original 39
+source_type video_game 4
+source_type visual_novel 9
+source_type webtoon 1

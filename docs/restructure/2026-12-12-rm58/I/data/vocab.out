@@ -1,0 +1,18 @@
+series rows 375
+status {'finished': 365, 'upcoming': 7, 'airing': 3}
+manga_status {'finished': 209, 'none': 95, 'publishing': 71}
+source_type {'manga': 276, 'light_novel': 44, 'original': 39, 'visual_novel': 9, 'video_game': 4, 'manhwa': 2, 'webtoon': 1}
+mapping_mode {'chapter': 365, 'loose': 10}
+visibility {'public': 341, 'staged': 34}
+cover_url hosts {'s4.anilist.co': 375}
+id samples [('urusei-yatsura', 1293, 'urusei-yatsura'), ('beyblade-metal-fusion', 5962, 'beyblade-metal-fight'), ('witch-watch', 180367, None)]
+id equals afl_slug 174 id is digits 0
+external_links key sets {('language', 'site', 'type', 'url'): 2420}
+external_links types {'STREAMING': 1541, 'INFO': 442, 'SOCIAL': 437}
+streaming sites 23 {'Crunchyroll': 349, 'YouTube': 213, 'Hulu': 208, 'Netflix': 208, 'Bilibili TV': 170, 'iQ': 109, 'Amazon Prime Video': 87, 'Tubi TV': 36, 'Hoopla': 35, 'HIDIVE': 31, 'Bilibili': 18, 'Disney Plus': 14}
+synopsis with html tags 332 of non-null 375
+synopsis with (Source:  291
+genres 18 {'Action': 234, 'Comedy': 178, 'Drama': 157, 'Fantasy': 133, 'Adventure': 131, 'Supernatural': 112, 'Romance': 103, 'Sci-Fi': 90, 'Mystery': 63, 'Psychological': 51, 'Slice of Life': 49, 'Ecchi': 36, 'Horror': 31, 'Sports': 29, 'Thriller': 22, 'Mecha': 15, 'Mahou Shoujo': 10, 'Music': 2}
+popularity null 0
+external id sources {'anilist': 375, 'mal': 373, 'afl': 291, 'afg': 144}
+annotation kinds {'side_story': 116, 'divergence': 845, 'adopted': 122, 'graft': 304, 'rearranged': 1081, 'abridged': 245, 'partial': 622, 'loose_parallel': 85, 'retconned': 17, 'recap': 29, 'side_source': 54, 'chain_source': 14, 'unverified': 4}

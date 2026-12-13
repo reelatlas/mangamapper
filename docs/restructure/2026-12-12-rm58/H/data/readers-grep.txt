@@ -1,0 +1,14 @@
+== whole-word permanence|LOCKED|isLocked in supabase/functions (edge bundles and _src)
+count 0
+== whole-word permanence|isLocked in src outside the generated types
+count 0
+== files naming isLocked under scripts src supabase
+scripts/ingest/lib/rulings/permanence.ts
+== files importing lib/rulings/permanence or ./permanence
+scripts/ingest/audit-ui-truth.ts
+scripts/ingest/lib/rulings/index.ts
+scripts/ingest/assert-overrides.ts
+== permanence|locked in docs/rulings.md
+count 4
+== OPEN_CLASSES entries in audit-ui-truth.ts
+count 50

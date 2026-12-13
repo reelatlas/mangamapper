@@ -1,0 +1,85 @@
+series rows=375
+  series.id null=0 nonnull=375
+  series.mapping_mode null=0 chapter=365 loose=10
+  series.asterisk_review null=194 pending=181
+  series.permanence null=375 
+  series.source_relation null=39 adaptation=335 parallel=1
+  series.visibility null=0 public=341 staged=34
+  series.source_type null=0 manga=276 light_novel=44 original=39 visual_novel=9 video_game=4 manhwa=2 webtoon=1
+  series.manga_status null=0 finished=209 none=95 publishing=71
+  series.status null=0 finished=365 upcoming=7 airing=3
+  series.manga_anilist_id null=95 nonnull=280
+  series.afl_slug null=84 nonnull=291
+  series.continue_from_chapter null=289 nonnull=86
+  series.max_adapted_chapter null=373 nonnull=2
+  series.latest_known_chapters null=156 nonnull=219
+  series.franchise_id null=233 nonnull=142
+series_external_ids rows=1183
+  series_external_ids.source null=0 anilist=375 mal=373 afl=291 afg=144
+related_work_external_ids rows=1568
+  related_work_external_ids.source null=0 anilist=789 mal=768 wiki=11
+  related_work_external_ids.registered_by null=0 halo=1535 adoption=33
+source_map rows=364
+  source_map.match_method null=0 exact_title=158 anifiller_seed=123 manual=78 synonym=5
+  source_map.confidence null=0 1=201 0.95=158 0.85=5
+  source_map.verified null=0 True=201 False=163
+  source_map.disposition null=0 active=303 excluded=44 duplicate=16 merged=1
+  source_map.note null=284 nonnull=80
+chapter_anchors rows=9415
+  chapter_anchors.source null=0 manual=4819 afg=4519 afg-continua=54 mu=18 wiki=5
+  chapter_anchors.continue_kind null=5826 open=2636 walk=391 hole=345 post_series=206 parity=11
+  chapter_anchors.continue_source null=5822 healer=2694 manual=899
+  chapter_anchors.continue_chapter null=5822 nonnull=3593
+  chapter_anchors.start_chapter null=328 nonnull=9087
+  chapter_anchors.chapters_adapted null=324 nonnull=9091
+  chapter_anchors.volume null=1206 nonnull=8209
+  chapter_anchors.note null=2717 nonnull=6698
+episode_annotations rows=3538
+  episode_annotations.kind null=0 rearranged=1081 divergence=845 partial=622 graft=304 abridged=245 adopted=122 side_story=116 loose_parallel=85 side_source=54 recap=29 retconned=17 chain_source=14 unverified=4
+  episode_annotations.basis null=3416 community=61 author=60 studio=1
+  episode_annotations.origin null=0 research=3148 ruling=390
+episodes rows=20365
+  episodes.type null=0 canon=15930 filler=3380 mixed=1055
+  episodes.minted_by null=0 afl=16611 stitch=1650 wiki=1366 anilist=650 manual=64 afg=24
+  episodes.format null=18 tv=20122 ova=180 special=29 movie=15 recap=1
+watch_order_entries rows=854
+  watch_order_entries.origin null=0 halo=815 wiki=39
+  watch_order_entries.standing null=459 filler=368 canon=17 mixed=10
+  watch_order_entries.kind null=3 movie=300 special=281 ova=198 recap=72
+  watch_order_entries.relation null=28 SIDE_STORY=407 SEQUEL=87 OTHER=85 ALTERNATIVE=71 SUMMARY=55 SPIN_OFF=31 PREQUEL=14 ALTERNATIVE/SEQUEL=9 PREQUEL/SEQUEL=8 SIDE_STORY/ALTERNATIVE/SEQUEL=6 SUMMARY/SEQUEL=6 SEQUEL/PREQUEL=5 OTHER/CHARACTER=4 CHARACTER=4 SUMMARY/PREQUEL=4 SEQUEL/SUMMARY=3 ALTERNATIVE/PARENT/SEQUEL=2 PARENT=2 CHARACTER/SEQUEL=2 PREQUEL/SUMMARY=2 OTHER/SEQUEL=2 OTHER/SIDE_STORY=2 PREQUEL/ALTERNATIVE=2 SIDE_STORY/PREQUEL=2 SEQUEL/ALTERNATIVE=2 ALTERNATIVE/SIDE_STORY=2 SIDE_STORY/CHARACTER=2 SEQUEL/ALTERNATIVE/PREQUEL=1 ALTERNATIVE/SPIN_OFF=1 SIDE_STORY/SEQUEL=1 OTHER/SEQUEL/PREQUEL=1 SIDE_STORY/ALTERNATIVE=1
+series_arcs rows=8
+  series_arcs.origin null=0 ruling=8
+  series_arcs.kind null=0 shared=4 anime_only=2 side_source=1 manga_only=1
+episode_correspondence rows=63
+  episode_correspondence.alignment null=0 divergent=43 anime_only=19 aligned=1
+  episode_correspondence.origin null=0 research=63
+ingest_fractionals rows=54
+  ingest_fractionals.source null=0 ruling=38 wikipedia=16
+  ingest_fractionals.disposition null=5 order_only=39 excluded_recap=9 modeled=1
+volume_boundaries rows=3194
+  volume_boundaries.source null=0 wikipedia=3012 research=182
+  volume_boundaries.source_page null=41 nonnull=3153
+ingest_flags rows=1159
+  ingest_flags.source null=0 resolve=411 afl=272 wikipedia=186 mangaupdates=122 afg=108 research=60
+  ingest_flags.kind null=0 count_mismatch=645 match_ambiguous=278 parse_integrity=154 taxonomy_conflict=78 large_diff=4
+  ingest_flags.status null=0 dismissed=747 open=399 confirmed=13
+ingest_runs rows=4113
+  ingest_runs.source null=0 afl=2705 resolve=1057 afg=215 anilist=136
+  ingest_runs.status null=0 ok=4027 error=86
+series_components rows=738
+  series_components.kind null=0 season=631 ova=54 movie=29 special=24
+  series_components.afl_slug null=123 nonnull=615
+  series_components.watch_position null=717 nonnull=21
+ingest_anilist_media rows=1724
+  ingest_anilist_media.resolved_hash null=26 nonnull=1698
+  ingest_anilist_media.resolved_at null=1053 nonnull=671
+series_scopes rows=13
+  series_scopes.afl_slug null=1 nonnull=12
+  series_scopes.note null=0 nonnull=13
+franchises rows=54
+  franchises.id null=0 nonnull=54
+  franchises.base_series_id null=0 nonnull=54
+series_relations rows=186
+  series_relations.kind null=0 sequel=50 alternative=44 prequel=28 parent=24 spin_off=18 side_story=16 remake=6
+series_ledger rows=375
+  series_ledger.deleted_at null=375 nonnull=0

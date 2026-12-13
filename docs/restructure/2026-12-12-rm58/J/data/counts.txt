@@ -1,0 +1,22 @@
+ingest_flags.kind n=1159 distinct=5: count_mismatch=645 match_ambiguous=278 parse_integrity=154 taxonomy_conflict=78 large_diff=4
+ingest_flags.source n=1159 distinct=6: resolve=411 afl=272 wikipedia=186 mangaupdates=122 afg=108 research=60
+ingest_flags.status n=1159 distinct=3: dismissed=747 open=399 confirmed=13
+chapter_anchors.source n=9415 distinct=5: manual=4819 afg=4519 afg-continua=54 mu=18 wiki=5
+chapter_anchors.continue_kind n=9415 distinct=6: None=5826 open=2636 walk=391 hole=345 post_series=206 parity=11
+chapter_anchors.continue_source n=9415 distinct=3: None=5822 healer=2694 manual=899
+episodes.type n=20365 distinct=3: canon=15930 filler=3380 mixed=1055
+episodes.format n=20365 distinct=6: tv=20122 ova=180 special=29 None=18 movie=15 recap=1
+episodes.minted_by n=20365 distinct=6: afl=16611 stitch=1650 wiki=1366 anilist=650 manual=64 afg=24
+ingest_runs.source n=4113 distinct=4: afl=2705 resolve=1057 afg=215 anilist=136
+ingest_runs.status n=4113 distinct=2: ok=4027 error=86
+series.status n=375 distinct=3: finished=365 upcoming=7 airing=3
+series.format n=375 distinct=6: TV=332 ONA=15 OVA=14 MOVIE=7 SPECIAL=6 TV_SHORT=1
+series.mapping_mode n=375 distinct=2: chapter=365 loose=10
+series.permanence n=375 distinct=1: None=375
+series.visibility n=375 distinct=2: public=341 staged=34
+series.asterisk_review n=375 distinct=2: None=194 pending=181
+series.source_relation n=375 distinct=3: adaptation=335 None=39 parallel=1
+source_map.match_method n=364 distinct=4: exact_title=158 anifiller_seed=123 manual=78 synonym=5
+source_map.disposition n=364 distinct=4: active=303 excluded=44 duplicate=16 merged=1
+episode_correspondence.alignment n=63 distinct=3: divergent=43 anime_only=19 aligned=1
+episode_correspondence.origin n=63 distinct=1: research=63

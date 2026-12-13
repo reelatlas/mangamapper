@@ -1,0 +1,25 @@
+total 1159 open 399
+status confirmed 13
+status dismissed 747
+status open 399
+kind=count_mismatch open=217 confirmed=7 dismissed=421 other=0 oldest_open=2026-08-22 oldest_open_id=120 newest_any=2026-12-12
+kind=large_diff open=2 confirmed=0 dismissed=2 other=0 oldest_open=2026-08-22 oldest_open_id=416 newest_any=2026-08-22
+kind=match_ambiguous open=90 confirmed=0 dismissed=188 other=0 oldest_open=2026-08-22 oldest_open_id=518 newest_any=2026-09-06
+kind=parse_integrity open=56 confirmed=0 dismissed=98 other=0 oldest_open=2026-08-22 oldest_open_id=421 newest_any=2026-10-05
+kind=taxonomy_conflict open=34 confirmed=6 dismissed=38 other=0 oldest_open=2026-08-23 oldest_open_id=661 newest_any=2026-11-29
+open_by_source source=afg kind=count_mismatch n=12
+open_by_source source=afg kind=parse_integrity n=3
+open_by_source source=afl kind=large_diff n=2
+open_by_source source=afl kind=match_ambiguous n=6
+open_by_source source=afl kind=parse_integrity n=38
+open_by_source source=mangaupdates kind=count_mismatch n=44
+open_by_source source=mangaupdates kind=match_ambiguous n=35
+open_by_source source=mangaupdates kind=taxonomy_conflict n=11
+open_by_source source=research kind=count_mismatch n=39
+open_by_source source=resolve kind=count_mismatch n=77
+open_by_source source=resolve kind=parse_integrity n=3
+open_by_source source=resolve kind=taxonomy_conflict n=2
+open_by_source source=wikipedia kind=count_mismatch n=45
+open_by_source source=wikipedia kind=match_ambiguous n=49
+open_by_source source=wikipedia kind=parse_integrity n=12
+open_by_source source=wikipedia kind=taxonomy_conflict n=21

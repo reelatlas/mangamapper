@@ -1,0 +1,5 @@
+candidates after spike filter 262 of eps<=31 kept: [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 29, 30, 31]
+predicted 66 stored afg 66 equal True
+in predicted not stored [] in stored not predicted []
+without manual 119/120: predicted 112 eps<=31 written: [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 29, 30, 31]
+eps<=31 blocked by curated eps: [119, 120]

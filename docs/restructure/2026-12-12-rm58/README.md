@@ -91,6 +91,51 @@ before it: `https://thetvdb.com/api-information`, which answered; the pages that
 five databases and is left out, not read another way. Getting in would take my go for the fetcher or a read in
 my own browser. Every other page a brief names answered a plain request the same hour.
 
+## Wave 1, as it ran (2026-12-12, 20:40 to 20:50)
+
+All fourteen ran at once and none was refused by the harness; the last landed 9 minutes 54 seconds after the
+launch. 1.77 million agent tokens where 2.1 was set; 25 to 49 tool calls a worker where 45 to 70 were set. Every
+worker's rows passed `tools/rowcheck.py`, run by the worker and again by the session: 1,069 rows. Each letter's
+folder beside this file holds its `findings.md` (the reply, saved from the transcript by `tools/keep.py`), its
+rows and tables, its scripts, and a `MANIFEST.tsv` of what stayed in the scratchpad (pulls of whole tables, saved
+pages), by hash.
+
+The headlines below are the workers' own, **not yet checked**: wave 2 reads the rows they rest on.
+
+| | rows | calls | tokens | headline, unchecked |
+|---|---|---|---|---|
+| A | 63 | 44 | 124k | of 104 columns that hold a fact, 70 record no source, 102 no standing, 104 no confidence; an anchor's `source` stores research and a ruling of mine both as `manual` |
+| B | 66 | 45 | 126k | the pipeline is polite in pace and caching; AniList's terms bar mass collection and competing list or tracker services; MangaUpdates' required credit is shown nowhere; three small retry gaps |
+| C | 61 | 40 | 126k | one source writes each kind of fact and a disagreement is flagged or listed, never applied; all 16 comparable pairs disagree somewhere; two paths go against the ledger (a writer closes flags; an AFG boundary is saved as `wikipedia`) |
+| D | 64 | 48 | 146k | the crons can overwrite or remove researched and ruled values by four paths; eleven roster entries ignore `--dry-run` |
+| E | 40 | 49 | 136k | RM68: a re-derive on 2026-09-11 deleted the AFG rows and the curated-consistency filter, tripped by the manual anchors on episodes 119 and 120, kept 29 rows out; Kowloon Generic Romance ep 11 shows the same |
+| F | 225 | 43 | 165k | 121 census classes, 15 settled by a healer; the 399 open flags have no class; no class compares a manual anchor with a source; the census writes one column |
+| G | 57 | 25 | 100k | no series finished on both sides has nothing open; 41 of 254 pass every countable condition but the lock |
+| H | 38 | 28 | 106k | permanence is a rule, an empty map and a column null on every row; no refresh or writer reads it |
+| I | 82 | 29 | 111k | 15 reads of 8 tables, none of a provenance column; AniList's ids, URLs and words reach the screen; a staging table is readable by any visitor |
+| J | 106 | 33 | 132k | about 34 kinds of named thing, the rule-related ones held by a gate, five word sets by nothing; 17 name clashes |
+| K | 67 | 41 | 146k | the same skeleton in both repos; mangamapper leads on staging, provenance and audits, konomi on timeouts, capped retries and the record of rejected ideas |
+| L | 51 | 43 | 122k | Lovable holds the repo and the Supabase organization; that it deploys the functions is inferred, and its own docs describe no sync that does |
+| M | 76 | 46 | 124k | Wikidata puts a source and a rank on the value; MusicBrainz and OpenStreetMap on the edit; TheTVDB locks a record by a moderator's ruling and reopens it by ticket |
+| N | 73 | 35 | 109k | the standards ask little past robots.txt; the sites agree on a contact in the User-Agent, serial requests, validators, a wait on 429 or 503, and the bulk file |
+
+**Walls met, each left where it stood (my rule: the first refusal is the pause).** The list, with what getting
+in takes, is `docs/architecture.md` ▸ "Access".
+
+**What the briefs got wrong, for the next run of this kind:**
+- the brief's own User-Agent (`rm58-reader`) had no version and no contact, the generic kind N's sources
+  penalize; one of N's extra sites refused it on the first request;
+- the brief did not say that a search across the ingest lib would meet the privacy hook (a file there holds a
+  contact address beside a client's name): four workers lost a command each to it, and the session two;
+- F's `settled_by` words had no word for "waits on another job or source", and 16 classes came back `other`;
+- M's brief did not say which question number a row of each matter takes.
+
+## Wave 2, in flight (2026-12-12, from 21:12)
+
+Four checkers on Opus 5.5, not three: the rows read off outside pages are a checker's worth by themselves. The
+claims are `checks/c1.jsonl` to `c4.jsonl` (83, 96, 83, 37), picked by `tools/select.py`; the brief is the last
+section of `briefs.md`; each checker's verdicts pass `tools/verdictcheck.py` before it replies.
+
 ## Ways in, proven 2026-12-12
 
 - Supabase, read and write: `.env.ingest` (the census and the heal ran through it today)
