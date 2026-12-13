@@ -544,16 +544,30 @@ export type RearrangementMark = { episode: number; kind: string; chapters: strin
 /** the words syncAnchors itself writes on a graft it records from AFG's bonus chapters */
 export const AUTO_GRAFT_NOTE_PREFIX = 'AFG chart lists bonus/fractional chapter(s)';
 
-/** A curated anchor is a ruled back-jump, not an ordering limit, when its own episode carries a rearranged or graft
- *  annotation whose chapters name the anchor's chapter (Shippuden 119 / 120: graft{239-244}, anchors 241 / 244). No
- *  annotation, no chapters, or chapters that do not name it: the anchor stays a limit (fail closed). */
-export function isRearrangementAnchor(c: { episode: number; chapter: number }, marks: readonly RearrangementMark[]): boolean {
+/** A curated anchor is a ruled back-jump, not an ordering limit, when all of these stored facts say so (round 2, item 4):
+ *  - it is OUT OF ORDER among the curated anchors (chapter_anchors, source manual / wiki): an earlier episode's curated
+ *    chapter is above it, or a later one's below it — an in-order anchor stays a limit, whatever is annotated on it;
+ *  - its own episode carries an episode_annotations row of kind `rearranged` or `graft` whose `chapters` name the
+ *    anchor's chapter (Shippuden 119 / 120: graft{239-244}, anchors 241 / 244, after ep 118's 352);
+ *  - that annotation was settled by a person or research, not recorded by this writer from AFG's bonus chapters: its
+ *    `note` does not begin with AUTO_GRAFT_NOTE_PREFIX (the auto-recorded graft is stored with origin `research`, the
+ *    column's default, so origin alone cannot tell them apart).
+ *  No annotation, no chapters, or chapters that do not name it: the anchor stays a limit (fail closed). */
+export function isRearrangementAnchor(
+  c: { episode: number; chapter: number },
+  marks: readonly RearrangementMark[],
+  curated: readonly { episode: number; chapter: number }[],
+): boolean {
+  const ch = Number(c.chapter);
+  const outOfOrder = curated.some((o) => (o.episode < c.episode && Number(o.chapter) > ch) || (o.episode > c.episode && Number(o.chapter) < ch));
+  if (!outOfOrder) return false;
   return marks.some(
     (m) =>
       m.episode === c.episode &&
       (REARRANGEMENT_KINDS as readonly string[]).includes(m.kind) &&
+      !String(m.note ?? '').startsWith(AUTO_GRAFT_NOTE_PREFIX) &&
       !!m.chapters &&
-      parseChapters(m.chapters).includes(Number(c.chapter)),
+      parseChapters(m.chapters).includes(ch),
   );
 }
 
@@ -583,7 +597,7 @@ export function planAnchorSync(input: {
   // research-tier anchor (chapter above a later curated anchor, or below an earlier one) is chart imprecision — the ruling
   // wins, the derived row drops. A curated anchor that is a ruled rearrangement (isRearrangementAnchor) is no ordering
   // limit: its chapter is out of order by ruling (A48, RM58 call 5b).
-  const limits = input.curated.filter((c) => !isRearrangementAnchor(c, input.marks)).map((c) => ({ episode: c.episode, chapter: Number(c.chapter) }));
+  const limits = input.curated.filter((c) => !isRearrangementAnchor(c, input.marks, input.curated)).map((c) => ({ episode: c.episode, chapter: Number(c.chapter) }));
   const dropped = new Map<number, AnchorDropFilter>();
   const write: Derived[] = [];
   const replaced: AnchorDrop[] = [];

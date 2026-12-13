@@ -55,13 +55,31 @@ describe('A48 / call 5b: a ruled rearrangement is not an ordering limit (Naruto 
   });
   it('a mark whose chapters do not name the anchor, or that is not a reorder kind, leaves it a limit (fail closed)', () => {
     const c = { episode: 119, chapter: 241 };
-    expect(isRearrangementAnchor(c, [{ episode: 119, kind: 'graft', chapters: '239-244' }])).toBe(true);
-    expect(isRearrangementAnchor(c, [{ episode: 119, kind: 'rearranged', chapters: '241, 300' }])).toBe(true);
-    expect(isRearrangementAnchor(c, [{ episode: 119, kind: 'graft', chapters: '300-310' }])).toBe(false);
-    expect(isRearrangementAnchor(c, [{ episode: 119, kind: 'graft', chapters: null }])).toBe(false);
-    expect(isRearrangementAnchor(c, [{ episode: 119, kind: 'partial', chapters: '239-244' }])).toBe(false);
-    expect(isRearrangementAnchor(c, [{ episode: 118, kind: 'graft', chapters: '239-244' }])).toBe(false);
+    const around = [{ episode: 118, chapter: 352 }, c];
+    expect(isRearrangementAnchor(c, [{ episode: 119, kind: 'graft', chapters: '239-244' }], around)).toBe(true);
+    expect(isRearrangementAnchor(c, [{ episode: 119, kind: 'rearranged', chapters: '241, 300' }], around)).toBe(true);
+    expect(isRearrangementAnchor(c, [{ episode: 119, kind: 'graft', chapters: '300-310' }], around)).toBe(false);
+    expect(isRearrangementAnchor(c, [{ episode: 119, kind: 'graft', chapters: null }], around)).toBe(false);
+    expect(isRearrangementAnchor(c, [{ episode: 119, kind: 'partial', chapters: '239-244' }], around)).toBe(false);
+    expect(isRearrangementAnchor(c, [{ episode: 118, kind: 'graft', chapters: '239-244' }], around)).toBe(false);
     expect(upTo31(shippuden({ marks: fx.marks.map((m) => ({ ...m, chapters: null })) }))).toEqual([]);
+  });
+});
+
+describe('round 2, item 4: the mark is what a person or research settled, on an anchor truly out of order', () => {
+  it('a graft this writer recorded from AFG\'s bonus chapters does not lift the limit (the checker\'s case a)', () => {
+    const curatedA = [{ episode: 5, chapter: 30 }, { episode: 10, chapter: 20.5 }];
+    const auto = [{ episode: 10, kind: 'graft', chapters: '20.5', note: 'AFG chart lists bonus/fractional chapter(s) 20.5 woven into this episode beyond the mainline (auto-recorded; research refines)', origin: 'research' }];
+    expect(isRearrangementAnchor({ episode: 10, chapter: 20.5 }, auto, curatedA)).toBe(false);
+    expect(isRearrangementAnchor({ episode: 10, chapter: 20.5 }, [{ ...auto[0], note: 'research: ep 10 grafts the omake 20.5' }], curatedA)).toBe(true);
+  });
+  it('an in-order curated anchor stays a limit even with a researched graft naming its chapter (case b)', () => {
+    const inOrder = [{ episode: 5, chapter: 10 }, { episode: 10, chapter: 20 }, { episode: 15, chapter: 30 }];
+    const researched = [{ episode: 10, kind: 'graft', chapters: '19-20', note: 'research', origin: 'research' }];
+    expect(isRearrangementAnchor({ episode: 10, chapter: 20 }, researched, inOrder)).toBe(false);
+    const d = [ep(9, [25]), ep(11, [15])];
+    const p = planAnchorSync({ derived: deriveAnchors(d), curated: inOrder, marks: researched, typeOf: () => 'canon', isSuppressed: () => false, stored: [] });
+    expect(p.write).toEqual([]);
   });
 });
 
