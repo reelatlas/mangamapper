@@ -307,3 +307,138 @@ second after the blind check: version `1797195577-8942`; the file's hash on the 
 build (`dd7a2a2b`).
 
 **Resume.** My answers to W1 to W19, by number. Stage 2 waits on them.
+
+### The continue point, thought through (2026-12-13, a brainstorm: nothing decided)
+
+I took the continue point first, before any other call, and asked for it to be evaluated and brainstormed "before
+we make any decisions right now". My words, whole:
+
+> Okay, first let's start with the continue point. I think that logic makes sense still. Let me know if you
+> disagree. But yes, if we're currently watching an episode that shows earlier material that we've already seen in
+> a previous episode, for example, a recap flashback restage scene we should not count as adapting it because it
+> has already been previously adapted.
+>
+> So if it's just a logical continuous progression and that happens, then it would not count toward the continue
+> point, and we would just have the continue point be wherever the episode ends. So if an episode ends, at chapter
+> 50, with previously adapted scenes, then the continue point would be 51.
+>
+> So now where we have to understand how to apply in cases that aren't as clear. For example, the food wars you
+> listed, so it adapts chapter 34, but also jumps to 40 and 41. So I actually think the logical way we would
+> approach this is if you're the reader, and this is the most recent information you have, the continue point
+> would depend on the makeup of the episode. So if the episode starts with chapter 34 but then ends with 40 and
+> 41, then the continue point would either be 41 if it isn't fully adapted, or if 41 is fully adapted, then it
+> would be 42. We would also include a note that chapters were skipped. So on the UI, if we ever want to add a
+> toggle for notes so people can understand anything they should consider from the continue point, they would be
+> able to see that chapter 34 was adapted, but then it skipped to 40 and 41. And that's why the continue point is
+> either at 41 or 42.
+>
+> Now let's say that we started chapter 34 and it shows parts of chapter 40 and 41, but then resumes back to
+> chapter 34 for the remainder of the episode. And finishes adapting it out and does not explore 40 and 41 any
+> further. Then the continue point would be chapter 35, and the note would be included parts from chapter 40 and
+> 41. So in our default layout UI, the user would probably not be exposed to this, but if they toggled on
+> something we add later, they could have context of what exactly is adapted. Or maybe in our default UI, I don't
+> know, we show the chapters that were adapted for the episode. I'm not sure yet. But just in terms of the
+> continue point, like if this was the last episode you saw and you didn't know any future episodes, you know, the
+> continue point then would be 35 in this example.
+>
+> So where this might change is when we have more information on how the story progresses. So if we just knew the
+> most recent episode with no information, then we make the decision based on what's given to us in the format.
+> But if we know that the next episode continues back at chapter 35, then it means the continue point in the
+> previous episode, even if it ended on chapter 41 or 40, we know that now 40 and 41 will not be the continuity
+> line for the next episode, so the continue at point would be at chapter 35, and we'd have a note that scene's
+> from 40 and 41 were included. But it resumes at 35 in the next episode.
+>
+> And in this example, we know that the next episode actually continues from 42 to 44. So in that case, where we
+> have that information, it means the continue point would be 42 on the previous episode. With the note of the
+> chapter skipped.
+>
+> Everything I just typed was the logic I was working through So please evaluate that and see if it makes sense.
+> But as I sit here thinking, I think that it may create confusion and not a consistent system for us. So this is
+> the alternative logic that I'm thinking of, and let me know if this is a better strategy or if you have any
+> suggestions or a better strategy of yourself. Please share that. So I think what might be a more simple strategy
+> is how you've already listed it out for the food war cases. Where if a earlier chapter is adapted and being
+> shown for the first time, and there's a mix of new chapters out of order that are also shown, that the continue
+> at point is wherever the earliest chapter that hasn't been shown yet. So in this example, chapter 34, we would
+> have the continue point at 35, even though we know this episode and the next episode go from 40 to 44. And the
+> reason is, if someone is trying to catch up and they want to read the manga, to be able to get to the scenes of
+> 40 and 41, they need to know that they have to start at 35, and there's a lot of story that is skipped over. So
+> I think it makes sense where the continue point here is at 35, and then we have a note that lets users know
+> chapter 40 and 41 were also adapted in this episode, and yeah, skipped ahead basically. And then you have it
+> right too, where it adapts 42 to 44 in the next episode, so we continue at 45, and then which is the next
+> chapter, and then I'm not sure if it makes sense here to have a note that says which chapters have not been
+> adapted. I think it does not make sense, because users will have that context from the previous note, and we
+> don't want to overwhelm with data. We just want to I think at the data point where the skips happen or the
+> chapters happen, that's where we want to clarify. So if episode 16 only adapts 42 to 44 and there's no reference
+> to other chapters, then we don't need to complicate it. We would just have the continue point be at 45. But I
+> guess this is where it does get a little confusing, because if the continue point's at 45, I actually think we
+> should have a note that what chapters have been skipped. If it was the previous episode. Because now that when
+> we get to episode 18, and we know that we've already adapted previous chapters, I think the continue at chapter
+> 45 is the right logic, and then we have a note explaining that the chapters were adapted in previous episodes.
+> So before getting into any of the other calls or answering questions, can you evaluate this right here? And
+> let's keep brainstorming around this logic so we can get it to be a very sound and consistent way that we can
+> apply to our data shapes. If we need to create more tags or consider multiple tags or labels, whatever we can do
+> to make this process more clear and straightforward. I think there's a couple things we're considering. The data
+> shape and labels needed to be able to categorize all of these ideas correctly. Then in the UI, we'll be able to
+> clearly signal to our users the correct information they need. So if they want to continue reading from where an
+> episode left off, they will understand what has been skipped, what has been adapted, or what will never be
+> adapted. And I think some of that information comes from knowing the episode catalog and what the actual order
+> is. So maybe the operating principle is better to work with that knowledge. And then when we have an incomplete
+> knowledge set, we can default to a more standard best practice knowledge from what we already know. But yeah,
+> help me think through this strategy, and let's keep brainstorming this before we make any decisions right now.
+> And yeah, if you can lay out to me what you think the optimal strategy or strategies are in logic, in just kind
+> of a concise way that we can, make sure we can group and have the right labels for everything. Let's do that,
+> and including examples of an episode, what it does, where we would continue at, what labels we would use, and
+> then any additional notes that we could surface to our users, how we might surface it, what the note might read
+> as.
+
+**What the session read first.** The stored Food Wars rows, 14 to 20, and the pipeline's own function
+(`scripts/ingest/lib/coverage.ts`, `walkContinue`). What is stored today:
+
+| Episode | Chapters it lists | Stored point | Stored word |
+|---|---|---|---|
+| 15 | 34, 40-41 | 35 | `hole` |
+| 16 | 41 (tail), 42-44, 102 (fragment) | none (so 45) | none |
+| 17 | 35-37 | 38 | `walk`, frozen as hand-set |
+| 18 | up to 39 | 45 | `walk` |
+| 19 | 40 (fragment), 44 (tail), 45-46, 50 (fragment) | 46 | `open` |
+
+**How my two logics read against it.**
+
+- My second logic gives 35, 45, 38, 45, 46: the five stored points, and my ruling of 2026-09-07 (`C2`).
+- My first logic (the point follows where the anime goes next) is what `C2` already rules out: "what the next
+  episode does is a generated note, never the number". It would change an episode's number after a later one
+  airs, and it sends a reader who stops at 15 past chapters 35 to 39.
+- One thread is loose. "The earliest chapter that hasn't been shown yet" gives 35 on episode 16, and I said 45.
+  That is call W17.
+
+**Three strategies, on the same five episodes.**
+
+| Episode | A: after the episode's end, always | B: the earliest unread chapter, always | C: the skip points back once (today) |
+|---|---|---|---|
+| 15 | 42 | 35 | 35 |
+| 16 | 45 | 35 | 45 |
+| 17 | 38 | 38 | 38 |
+| 18 | 45 | 45 | 45 |
+| 19 | 46 | 46 | 46 |
+
+**What a count says about B and C** (`page5/scripts/after-a-skip.py`, read from the stored notes, not the
+pipeline's walk, so a rough count):
+
+- 345 skipped chapters are stored; 198 of them, on 76 series, no mapped episode adapts so far
+- 2,887 of 9,415 chapter positions sit after such a skip in their series; under B each would point back at it
+- the longest: One Piece 425 skips chapter 529, and 703 mapped episodes follow it
+- of the 147 skips a later episode fills, 144 name the episode; 80 are filled by the very next mapped episode
+- 228 positions sit between a skip and the episode that fills it (Food Wars 16 is one): the ones C sends forward
+  while earlier chapters are unread
+
+**The session's recommendation, not a decision.** C, said as one principle: the number answers for this episode,
+and the story so far rides beside it. An earlier gap is named on every episode while it is open ("Unread earlier
+chapters"), which is where I landed for episode 16. What later episodes do never moves a number; it chooses the
+note's words (a later episode returns to the chapters, or none adapts them so far).
+
+**Open, mine.** Which strategy after a skip; whether the line about unread earlier chapters shows by default
+beside the number or behind a toggle; how a skip that no episode ever fills is named on the episodes after it
+(on each, or once in a list for the series); what a reader sees where the point is not known ("Look again").
+
+**Resume.** My reaction to the three strategies and the four open points. W1, W16, W17 and W18 follow from it;
+the other calls wait behind it, as I asked.
