@@ -411,13 +411,12 @@ export async function syncAnchors(
     .limit(1);
   if (maxErr) throw new Error(`syncAnchors(${seriesId}) episodes: ${maxErr.message}`);
   const ourMax = Number(maxRow?.[0]?.number ?? 0);
-  if (!ourMax) {
-    // no episode rows: the alignment gate cannot be tested, so nothing is written and its flags stay as they are
-    await fileFlagByCondition(runId, afgSlug, 'afg', 'count_mismatch', { seriesId, condition: 'afg_no_episode_rows', note: 'the series has no episode rows — the AFG alignment gate cannot be tested; anchors withheld' });
-    return { ...none, withheld: true };
-  }
+  // No episode rows is normal for one kind: a canon-tier series holds none by design (G52; G59 audits anchors on one).
+  // The read succeeded, so the sync proceeds as it always did, with the alignment gate NOT tested: its flag is left as
+  // it stands, never resolved (round 3, item 3). A read that failed threw above.
+  const alignmentTested = ourMax > 0;
   const afgMax = page.episodes.reduce((m, e) => Math.max(m, e.number), 0);
-  if (Math.abs(afgMax - ourMax) > 12) {
+  if (alignmentTested && Math.abs(afgMax - ourMax) > 12) {
     await fileFlagByCondition(runId, afgSlug, 'afg', 'count_mismatch', {
       afgMax,
       ourMax,
@@ -550,7 +549,7 @@ export async function syncAnchors(
   // G1 (amended 2026-12-12, RM58 call 8): no writer dismisses a flag. The conditions this run truly tested (numbering
   // aligned; chapters in space, only where totals exist; which stored rows it held) close the flags they no longer hold
   // as `resolved`; every other open flag stays open for Sean.
-  await resolveAfgFlags(afgSlug, { misaligned: false, chapterSpace: spaceMax > 0 ? false : null, held: plan.held });
+  await resolveAfgFlags(afgSlug, { misaligned: alignmentTested ? false : null, chapterSpace: spaceMax > 0 ? false : null, held: plan.held });
 
   // volumes-staleness event: anchors past the final boundary = new volumes exist
   if (s.manga_anilist_id && rows.length) {

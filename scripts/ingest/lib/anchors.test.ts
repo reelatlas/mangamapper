@@ -234,12 +234,11 @@ describe('round 2, item 1: a read the plan leans on fails closed, before any wri
     await expect(syncAnchors(1, SID, SID, page10)).rejects.toThrow(/series/);
     expect(h.fake.writes).toEqual([]);
   });
-  it('no episode rows: the alignment gate cannot be tested, so no anchor is written and an open misalignment flag stays open', async () => {
+  it('round 3, item 3: no episode rows (a canon-tier series, G52) syncs as before; the alignment flag is left open, no new flag', async () => {
     h.fake = world({ episodes: [], ingest_flags: [{ id: 7, series_key: SID, source: 'afg', kind: 'count_mismatch', status: 'open', detail: { note: AFG_MISALIGNED_NOTE } }] });
     const r = await syncAnchors(1, SID, SID, page10);
-    expect(r.withheld).toBe(true);
-    expect(anchorWrites(h.fake)).toEqual([]);
-    expect(h.fake.rows('ingest_flags').find((f) => f.id === 7)?.status).toBe('open');
+    expect(r).toMatchObject({ withheld: false, anchors: 10 });
+    expect(h.fake.rows('ingest_flags').map((f) => [f.id, f.status])).toEqual([[7, 'open']]);
   });
 });
 
