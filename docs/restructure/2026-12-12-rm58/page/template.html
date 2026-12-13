@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How a fact carries its source</title>
+<meta name="claude:search" content="A working page for an anime-to-manga chapter catalog: how a stored fact carries its source, its standing and its citations, shown on three real series (Naruto Shippuden, Beelzebub, Dr. Stone). Pick a series and an episode, switch between what is stored today and the proposed shape, set which sources restate another, and try what a refresh or a lock does to a value. A plain data board with a table, chips and switches, in light and dark.">
+<style data-from="page-kit"></style>
+<style>
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--spacing-gap-part); }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(calc(var(--spacing) * 64), 1fr)); gap: var(--spacing-gap-panel); }
+.points { display: flex; flex-direction: column; gap: var(--spacing-gap-tight); padding-left: calc(var(--spacing) * 5); font: var(--text-small--font); }
+.links { display: flex; flex-wrap: wrap; gap: var(--spacing-gap-row); }
+.box { max-height: calc(var(--spacing) * 120); overflow-y: auto; }
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="head">
+    <div class="head-text">
+      <h1>How a fact carries its source</h1>
+      <p class="sub">RM58 calls 4 and 6, on three real series</p>
+      <p class="note">Every value is a stored row or a typed ruling, read <span id="read"></span>. Nothing here is built yet.</p>
+    </div>
+    <div class="switch" role="radiogroup" aria-label="Theme">
+      <label><input type="radio" name="theme" value="system" checked>System</label>
+      <label><input type="radio" name="theme" value="light">Light</label>
+      <label><input type="radio" name="theme" value="dark">Dark</label>
+    </div>
+  </header>
+
+  <section class="panel" aria-labelledby="h-judge">
+    <h2 id="h-judge">What to judge</h2>
+    <ul class="points">
+      <li>Four standings: derived, researched, ruled, locked</li>
+      <li>Research and a ruling of mine stored apart</li>
+      <li>Two sources count as two only when neither restates the other</li>
+      <li>A value settled by our own reading is a source of its own</li>
+      <li>A refresh never removes a value silently</li>
+      <li>A lock: no refresh rewrites it, and a difference becomes a flag</li>
+    </ul>
+  </section>
+
+  <section class="panel" aria-labelledby="h-values">
+    <div class="head">
+      <div class="head-text">
+        <h2 id="h-values">The values</h2>
+        <p class="note" id="said" aria-live="polite"></p>
+      </div>
+      <div class="bar">
+        <span class="select"><select id="series" aria-label="Series"><button><selectedcontent></selectedcontent></button></select><svg class="select-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg></span>
+        <div class="switch" role="group" aria-label="Shape" id="view">
+          <button type="button" data-view="today" aria-pressed="false">Stored today</button>
+          <button type="button" data-view="proposed" aria-pressed="true">Proposed</button>
+        </div>
+      </div>
+    </div>
+    <div class="chips" role="group" aria-label="Show" id="filter"></div>
+    <div class="scroll box">
+      <table class="table" id="t">
+        <colgroup><col class="table-num"><col class="table-num"><col class="table-chip"><col class="table-chip"><col class="table-chip"><col class="table-num"><col class="table-chip"></colgroup>
+        <thead>
+          <tr><th scope="col">Episode</th><th scope="col" class="table-num">Chapter</th><th scope="col">Source</th><th scope="col">Standing</th><th scope="col">Independent sources</th><th scope="col" class="table-num">Chart says</th><th scope="col">Type</th></tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="h-record">
+    <div class="head">
+      <div class="head-text">
+        <h2 id="h-record">One value's record</h2>
+        <p class="note" id="record-said" aria-live="polite"></p>
+      </div>
+      <button type="button" class="button" id="reading" aria-pressed="false">Store as our own reading</button>
+    </div>
+    <ul class="rows" id="record"></ul>
+  </section>
+
+  <section class="panel" aria-labelledby="h-indep">
+    <div class="head-text">
+      <h2 id="h-indep">Which sources are independent</h2>
+      <p class="note">Nothing stored today says which source restates which. Set one to see what moves.</p>
+      <p class="note" id="indep-said" aria-live="polite"></p>
+    </div>
+    <ul class="rows" id="indep"></ul>
+  </section>
+
+  <section class="panel" aria-labelledby="h-refresh">
+    <div class="head">
+      <div class="head-text">
+        <h2 id="h-refresh">When a refresh arrives</h2>
+        <p class="note" id="refresh-said" aria-live="polite"></p>
+      </div>
+      <div class="bar">
+        <div class="switch" role="group" aria-label="What the refresh brings" id="brings">
+          <button type="button" data-brings="differs" aria-pressed="true">A different chapter</button>
+          <button type="button" data-brings="removes" aria-pressed="false">No chapter</button>
+        </div>
+        <div class="switch" role="group" aria-label="The series" id="lock">
+          <button type="button" data-lock="open" aria-pressed="true">Series open</button>
+          <button type="button" data-lock="locked" aria-pressed="false">Series locked</button>
+        </div>
+      </div>
+    </div>
+    <div class="pair">
+      <div class="group"><h3>Today</h3><ul class="points" id="out-today"></ul></div>
+      <div class="group"><h3>Proposed</h3><ul class="points" id="out-proposed"></ul></div>
+    </div>
+  </section>
+</main>
+<script>
+const DATA = /*DATA*/null;
+
+const TONE = { derived: '', researched: 'info', ruled: 'accent', locked: 'good' };
+const MEANS = {
+  derived: 'A refresh may replace it, and the old value goes to its history',
+  researched: 'No refresh replaces it; a different value is listed for research',
+  ruled: 'Mine; only a ruling of mine changes it',
+  locked: 'No refresh rewrites it; a difference becomes a flag, and only my ruling reopens it',
+};
+const state = { sid: DATA.series[0].id, view: 'proposed', filter: 'all', pick: 120, brings: 'differs', locked: false, restates: {}, reading: new Set() };
+DATA.series.forEach((s) => s.rows.forEach((r) => { if (r.a && r.a.source === 'our reading') state.reading.add(s.id + ':' + r.n); }));
+
+const $ = (id) => document.getElementById(id);
+const esc = (v) => String(v).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const chip = (words, tone) => '<span class="chip"' + (tone ? ' data-tone="' + tone + '"' : '') + '>' + esc(words) + '</span>';
+const num = (v) => (v === null || v === undefined ? '—' : String(v));
+const series = () => DATA.series.find((s) => s.id === state.sid);
+const key = (r) => state.sid + ':' + r.n;
+
+function root(family) {
+  const seen = new Set();
+  let at = family;
+  while (state.restates[at] && !seen.has(at)) { seen.add(at); at = state.restates[at]; }
+  return at;
+}
+function independent(r) {
+  if (!r.a) return 0;
+  const own = state.reading.has(key(r)) ? 1 : 0;
+  return new Set(r.a.fams.map(root)).size + own;
+}
+function sourceOf(r) {
+  if (!r.a) return 'AFG chart';
+  return state.reading.has(key(r)) ? 'our reading' : r.a.source === 'our reading' ? 'research' : r.a.source;
+}
+function standingOf(r) {
+  if (state.locked && (r.a || r.gone)) return 'locked';
+  return r.a ? r.a.standing : 'derived';
+}
+const differs = (r) => Boolean(r.a && r.a.stored === 'manual' && r.chart !== null && r.chart !== r.a.ch);
+const FILTERS = [
+  ['all', 'All', () => true],
+  ['researched', 'Researched', (r) => Boolean(r.a && r.a.standing === 'researched')],
+  ['derived', 'Derived', (r) => Boolean(r.a && r.a.standing === 'derived')],
+  ['typed', 'Type ruled', (r) => Boolean(r.typeRule)],
+  ['differs', 'Differs from the chart', differs],
+  ['thin', 'Under two independent', (r) => Boolean(r.a && r.a.standing === 'researched' && r.a.urls.length && independent(r) < 2)],
+  ['bare', 'No citation on the row', (r) => Boolean(r.a && r.a.standing === 'researched' && !r.a.urls.length && !state.reading.has(key(r)))],
+  ['gone', 'Removed', (r) => Boolean(r.gone)],
+];
+
+function drawFilter() {
+  const rows = series().rows;
+  $('filter').innerHTML = FILTERS.map(([id, words, test]) => {
+    const n = rows.filter(test).length;
+    return '<button type="button" class="chip" data-filter="' + id + '" aria-pressed="' + (state.filter === id) + '"' + (n ? '' : ' disabled') + '>' + words + '<span class="chip-n">' + n + '</span></button>';
+  }).join('');
+}
+
+function drawRows() {
+  const s = series();
+  const test = FILTERS.find((f) => f[0] === state.filter)[2];
+  const shown = s.rows.filter(test);
+  const today = state.view === 'today';
+  $('rows').innerHTML = shown.map((r) => {
+    const a = r.a;
+    const st = standingOf(r);
+    let source, standing, indep, typeSt;
+    if (today) {
+      source = a ? '<code>' + esc(a.stored) + '</code>' : 'No row';
+      standing = 'Not stored';
+      indep = a && a.urls.length ? 'In the note' : '—';
+      typeSt = '';
+    } else {
+      source = chip(sourceOf(r));
+      standing = r.gone ? chip('Removed', 'miss') : chip(st, TONE[st]);
+      indep = !a ? '—' : a.standing !== 'researched' ? 'One, its own' : !a.urls.length && !state.reading.has(key(r)) ? chip('None on the row', 'warn') : independent(r) < 2 ? chip(independent(r) + ' of ' + a.urls.length + ' cited', 'warn') : independent(r) + ' of ' + a.urls.length + ' cited';
+      typeSt = r.typeRule ? ' ' + chip('ruled', TONE.ruled) : '';
+    }
+    const chart = r.chart === null ? '—' : differs(r) ? chip(r.chart, 'warn') : esc(r.chart);
+    return '<tr><th scope="row"><button type="button" class="chip" data-pick="' + r.n + '" aria-pressed="' + (state.pick === r.n) + '" aria-label="Episode ' + r.n + ', ' + esc(r.title) + '">' + r.n + '</button></th>'
+      + '<td class="table-num">' + (a ? num(a.ch) : '—') + '</td><td>' + source + '</td><td>' + standing + '</td><td>' + indep + '</td><td class="table-num">' + chart + '</td><td>' + chip(r.type) + typeSt + '</td></tr>';
+  }).join('');
+  $('said').textContent = shown.length + ' of ' + s.rows.length + ' episodes with a value, of ' + s.episodes + ' in ' + s.title;
+}
+
+function line(name, tags, detail) {
+  return '<li class="row"><span class="row-name">' + name + '</span><span class="row-tags">' + tags + '</span><span class="row-detail">' + detail + '</span></li>';
+}
+const host = (u) => u.replace(/^https?:\/\/(www\.)?/, '').split('/')[0];
+
+function drawRecord() {
+  const s = series();
+  const r = s.rows.find((x) => x.n === state.pick) || s.rows[0];
+  state.pick = r.n;
+  const a = r.a;
+  const today = state.view === 'today';
+  const st = standingOf(r);
+  const out = [];
+  $('record-said').textContent = 'Episode ' + r.n + ', ' + r.title + (today ? ': as it is stored' : ': as it would be stored');
+  out.push(line('Value', '', a ? '<span>Ends on chapter ' + num(a.ch) + (a.vol ? ', volume ' + a.vol : '') + '</span>' : '<span>No anchor stored. The chart says chapter ' + num(r.gone ? r.gone.ch : r.chart) + '</span>'));
+  if (today) {
+    out.push(line('Source', a ? '<code>' + esc(a.stored) + '</code>' : '', a ? (a.stored === 'manual' ? '<span>Research and a ruling of mine are both stored as this word</span>' : '<span>The writer that made the row</span>') : '<span>No row</span>'));
+    out.push(line('Standing', '', '<span>Not stored</span>'));
+    out.push(line('Citations', '', a && a.urls.length ? '<span>' + a.urls.length + ' links inside the note\'s prose</span>' : '<span>None on the row</span>'));
+    out.push(line('History', '', r.gone ? '<span>Nothing. The row was removed on ' + r.gone.at + ' and no record says so</span>' : '<span>Its last write, ' + esc(a ? a.at : '') + '. A rewrite or a removal leaves nothing</span>'));
+  } else {
+    const src = sourceOf(r);
+    out.push(line('Source', chip(src), '<span>' + (a ? (a.batch ? 'Research ' + esc(a.batch) + ', written ' : 'Written ') + esc(a.at) : 'Read off the source\'s chart') + '</span>' + (src === 'our reading' ? '<span>Settled by reading the episode against the chapter</span>' : '')));
+    out.push(line('Standing', r.gone ? chip('Removed', 'miss') : chip(st, TONE[st]), '<span>' + (r.gone ? 'Held in the history, so it can be put back' : MEANS[st]) + '</span>'));
+    if (a && a.standing === 'researched') {
+      const links = a.urls.map((u) => '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(host(u)) + '</a>').join('');
+      out.push(line('Citations', a.conf ? chip(a.conf) : '', (a.urls.length ? '<span class="links">' + links + '</span><span>' + independent(r) + ' independent of ' + a.urls.length + ' cited</span>' : '<span>None on the row: the citation is in the research file</span>')));
+    }
+    const hist = [];
+    if (r.gone) hist.push('<span>' + r.gone.at + ': removed by the AFG re-derive, chapter ' + num(r.gone.ch) + '</span>');
+    if (a) hist.push('<span>' + esc(a.at) + ': written' + (a.batch ? ', ' + esc(a.batch) : '') + '</span>');
+    if (state.locked) hist.unshift('<span>Locked: by my ruling, with its day</span>');
+    out.push(line('History', '', hist.join('')));
+  }
+  if (a && a.note) out.push(line('Note, as stored', '', '<span>' + esc(a.note) + (a.noteLen > a.note.length ? ' …' : '') + '</span>'));
+  if (r.typeRule) {
+    const t = r.typeRule;
+    out.push(line('Type', chip(r.type) + (today ? '' : chip('ruled', TONE.ruled)), today
+      ? '<span>Which write set it is not stored. The ruling lives in the code</span>'
+      : '<span>Ruled ' + esc(t.on) + ' by ' + esc(t.by) + ', rule ' + esc(t.rule) + (r.chartType && r.chartType !== r.type ? '. The chart says ' + esc(r.chartType) : '') + '</span><span>' + esc(t.reason) + (t.reason.length >= 420 ? ' …' : '') + '</span>'));
+  } else {
+    out.push(line('Type', chip(r.type) + (today ? '' : chip('derived')), today ? '<span>Which write set it is not stored</span>' : '<span>From Anime Filler List' + (r.chartType && r.chartType !== r.type ? '. The chart says ' + esc(r.chartType) + ': listed for research' : '') + '</span>'));
+  }
+  if (r.held) out.push(line('Anchor held back', today ? '' : chip('ruled', TONE.ruled), '<span>Ruled ' + esc(r.held.on) + ' by ' + esc(r.held.by) + ', rule ' + esc(r.held.rule) + '</span><span>' + esc(r.held.reason) + ' …</span>'));
+  $('record').innerHTML = out.join('');
+  const can = Boolean(a && a.standing === 'researched') && !today;
+  $('reading').disabled = !can;
+  $('reading').setAttribute('aria-pressed', String(state.reading.has(key(r))));
+  drawRefresh(r);
+}
+
+function drawIndep() {
+  const s = series();
+  const count = {};
+  s.rows.forEach((r) => r.a && r.a.fams.forEach((f) => { count[f] = (count[f] || 0) + 1; }));
+  const fams = Object.keys(count).sort((x, y) => count[y] - count[x]);
+  $('indep').innerHTML = fams.map((f) => {
+    const options = ['<option value="">Counts on its own</option>'].concat(fams.filter((o) => o !== f).map((o) => '<option value="' + esc(o) + '"' + (state.restates[f] === o ? ' selected' : '') + '>Restates ' + esc(o) + '</option>')).join('');
+    return line(esc(f), chip(count[f] + (count[f] === 1 ? ' anchor' : ' anchors')), '<span class="select"><select data-family="' + esc(f) + '" aria-label="' + esc(f) + '"><button><selectedcontent></selectedcontent></button>' + options + '</select><svg class="select-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg></span>');
+  }).join('') + line('Our reading', chip(((n) => n + (n === 1 ? ' anchor' : ' anchors'))(s.rows.filter((r) => state.reading.has(key(r))).length)), '<span>Always counts on its own</span>');
+  if (!fams.length) $('indep').innerHTML = line('No site cited on a row', '', '<span>This series\' citations are in the research files</span>') + $('indep').innerHTML;
+  const researched = s.rows.filter((r) => r.a && r.a.standing === 'researched' && r.a.urls.length);
+  const thin = researched.filter((r) => independent(r) < 2).length;
+  $('indep-said').textContent = thin + ' of ' + researched.length + ' anchors with links name fewer than two independent sources';
+}
+
+function drawRefresh(r) {
+  const st = r.a ? r.a.standing : 'derived';
+  const removes = state.brings === 'removes';
+  const today = [];
+  const next = [];
+  $('refresh-said').textContent = 'Episode ' + r.n + ': a ' + (r.gone ? 'derived value, already removed once' : st + ' value');
+  if (st === 'derived') {
+    today.push(removes ? 'The row is deleted' : 'The row is replaced', 'Nothing records the old value');
+    if (removes) today.push('Naruto Shippuden lost 29 rows this way on 2026-09-11');
+  } else {
+    today.push('The stored value stays', removes ? 'Nothing else happens' : 'Nothing compares the two');
+  }
+  if (state.locked) {
+    today.push('A lock changes nothing: no writer reads it');
+    next.push('The stored value stays', removes ? 'The missing value becomes a flag of its own kind' : 'The difference becomes a flag of its own kind', 'Only my ruling reopens it');
+  } else if (st === 'derived') {
+    if (removes) next.push('The refresh stops and lists the row', 'Nothing is removed without a look');
+    else next.push('The row is replaced', 'The old value goes to its history');
+  } else {
+    next.push('The stored value stays', removes ? 'Nothing to list' : 'The difference is listed for research, largest gap first');
+  }
+  $('out-today').innerHTML = today.map((w) => '<li>' + esc(w) + '</li>').join('');
+  $('out-proposed').innerHTML = next.map((w) => '<li>' + esc(w) + '</li>').join('');
+}
+
+function draw() {
+  drawFilter();
+  drawRows();
+  drawIndep();
+  drawRecord();
+}
+function press(group, attr, value) {
+  group.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset[attr] === value)));
+}
+
+$('read').textContent = DATA.read;
+$('series').insertAdjacentHTML('beforeend', DATA.series.map((s) => '<option value="' + esc(s.id) + '">' + esc(s.title) + '</option>').join(''));
+$('series').addEventListener('change', (e) => {
+  state.sid = e.target.value;
+  state.filter = 'all';
+  state.restates = {};
+  const rows = series().rows;
+  state.pick = (rows.find(differs) || rows[0]).n;
+  draw();
+});
+$('view').addEventListener('click', (e) => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  state.view = b.dataset.view;
+  press($('view'), 'view', state.view);
+  draw();
+});
+$('filter').addEventListener('click', (e) => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  state.filter = b.dataset.filter;
+  draw();
+});
+$('rows').addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-pick]');
+  if (!b) return;
+  state.pick = Number(b.dataset.pick);
+  draw();
+});
+$('reading').addEventListener('click', () => {
+  const k = state.sid + ':' + state.pick;
+  if (state.reading.has(k)) state.reading.delete(k); else state.reading.add(k);
+  draw();
+});
+$('indep').addEventListener('change', (e) => {
+  const f = e.target.dataset.family;
+  if (!f) return;
+  if (e.target.value) state.restates[f] = e.target.value; else delete state.restates[f];
+  draw();
+});
+$('brings').addEventListener('click', (e) => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  state.brings = b.dataset.brings;
+  press($('brings'), 'brings', state.brings);
+  draw();
+});
+$('lock').addEventListener('click', (e) => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  state.locked = b.dataset.lock === 'locked';
+  press($('lock'), 'lock', b.dataset.lock);
+  draw();
+});
+draw();
+</script>
+</body>
+</html>

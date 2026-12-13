@@ -172,6 +172,29 @@ fixes in wave 4 without a ruling each, and what goes to the roadmap.
 Cost to here: wave 1 1.77 million agent tokens, wave 2 0.58 million: 2.35 million where 2.5 was set (2.51 with
 worker O); 21 minutes of agents' clock from the first launch to the last verdict.
 
+## The page for my eye: calls 4 and 6 (2026-12-12, the third session)
+
+https://claude.ai/artifact/VJZ4ZrgoSknKK953BKrY58, built by `page/build.py` from rows `page/scripts/pull.sh` saves
+(read-only), on the kit's page kit. Three real series: Naruto Shippuden, Beelzebub, Dr. Stone.
+
+- What it shows: each stored anchor and episode type as it is stored today, and as it would be stored (source,
+  standing, citations, history); which sources count as independent, set by hand to see what moves; what a
+  refresh does to a value by its standing, with the series open or locked
+- What stands behind it: every value is a stored row or a typed ruling read 2026-12-12; a second pull built
+  the same bytes; the smoke run (`page/scripts/probe.js`) presses every control; rendered at 390 and 1280 px in
+  both themes and read by the session
+- Worked out by the page, not stored: the words `research`, `derived`, `researched` (from the stored `source`
+  alone: `manual` is read as research, since no ruling map holds an anchor for these three); the 29 removed
+  rows are E's trace, likely and not proven
+- What it found on the way, on Naruto Shippuden's 148 researched anchors: 80 carry a link on the row and 67
+  carry none; 25 of the 80 name fewer than two independent sources as cited, and 46 would if Anime Filler
+  Guide restates the Fandom wiki. One link in a stored note is cut short (`naruto.fand`)
+- Not judged by anyone yet: the four standings' names, `our reading` as a source, what a lock does. Mine
+
+| round | what changed | my words |
+|---|---|---|
+| 1 | first publish | |
+
 ## Ways in, proven 2026-12-12
 
 - Supabase, read and write: `.env.ingest` (the census and the heal ran through it today)
