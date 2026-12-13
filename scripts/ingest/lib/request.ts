@@ -12,7 +12,8 @@
 //  - Every attempt carries a timeout (AbortSignal.timeout).
 //  - A 429 or a 503 (or whatever the caller's `refusal` test adds, e.g.
 //    MediaWiki's maxlag error) waits Retry-After when the header is there, else
-//    DEFAULT_RETRY_AFTER_MS, and tries again up to `retries` times. Still refused,
+//    DEFAULT_RETRY_AFTER_MS, and tries again up to `retries` times (2 in a
+//    script, 0 in an edge function: see defaultRetries). Still refused,
 //    or asked to wait longer than `maxWaitMs`, it throws a RefusedError: the
 //    caller sees a refusal, never "no data" (P6). A caller that walks a batch
 //    stops there; the pages not reached lead its next run.
@@ -24,12 +25,13 @@ export const CONTACT_ENV = 'INGEST_CONTACT';
 export const CLIENT_NAME = 'mangaMapper';
 export const CLIENT_VERSION = '0.1';
 
-// The worst one request can cost is 3 attempts × 20 s + 2 waits × 60 s = 180 s: inside an edge
-// runner's wall clock beside its own budget (G58), and long enough for every source we read.
+// The worst one request can cost: in a script, 3 attempts × 20 s + 2 waits × 60 s = 180 s; in an edge
+// function, which waits out no refusal (defaultRetries, below), 1 attempt × 20 s = 20 s.
 export const DEFAULT_TIMEOUT_MS = 20_000;
 /** the wait when a refusal names none: AniList's own documented minute */
 export const DEFAULT_RETRY_AFTER_MS = 60_000;
 export const DEFAULT_RETRIES = 2;
+export const EDGE_RETRIES = 0;
 /** a Retry-After longer than this is not waited out inside one run: the refusal goes back to the caller */
 export const DEFAULT_MAX_WAIT_MS = 60_000;
 /** the statuses every source means as "not now" */
@@ -39,6 +41,14 @@ export const REFUSAL_STATUSES: readonly number[] = [429, 503];
 const readEnv = (k: string): string | undefined =>
   (typeof Deno !== 'undefined' ? Deno.env.get(k) : undefined) ??
   (typeof process !== 'undefined' ? process.env[k] : undefined);
+
+/** The one test the lib uses to tell the edge runtime from a script (lib/db.ts reads its env the same way). */
+export const inEdgeFunction = (): boolean => typeof Deno !== 'undefined';
+
+// Inside an edge function the schedule is the retry: a wait there spends the function's wall clock, so the
+// first refusal throws at once, the runner stops its batch, and its next scheduled run asks again. A script
+// has no wall clock to lose and waits out a refusal DEFAULT_RETRIES times. `opts.retries` overrides either.
+export const defaultRetries = (): number => (inEdgeFunction() ? EDGE_RETRIES : DEFAULT_RETRIES);
 
 /** The User-Agent every request carries; throws by name when the contact is unset. */
 export function userAgent(contact: string | null | undefined = readEnv(CONTACT_ENV)): string {
@@ -103,7 +113,7 @@ const realSleep = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
 export async function request(url: string, init: RequestInit = {}, opts: RequestOptions = {}): Promise<Response> {
   const ua = userAgent('contact' in opts ? opts.contact : readEnv(CONTACT_ENV));
   const timeoutMs = opts.timeoutMs ?? DEFAULT_TIMEOUT_MS;
-  const retries = opts.retries ?? DEFAULT_RETRIES;
+  const retries = opts.retries ?? defaultRetries();
   const defaultWait = opts.defaultRetryAfterMs ?? DEFAULT_RETRY_AFTER_MS;
   const maxWait = opts.maxWaitMs ?? DEFAULT_MAX_WAIT_MS;
   const now = opts.now ?? Date.now;
