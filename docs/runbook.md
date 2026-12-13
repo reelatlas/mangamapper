@@ -92,7 +92,9 @@ annotations — all surviving refreshes.
 
 `audit-manga-coverage` (self-healing: frontiers + latest_known +
 cross-checks), `reconcile-structure` (episode floor + late-airing entries),
-`audit-ui-truth` (read-only: what the card actually renders),
+`audit-ui-truth` (read-only since RM58, call 12 of 2026-12-12: what the card
+actually renders; its one former write, `asterisk_review = 'pending'` on an
+annotated series with none, is the standard healer `heal-asterisk-review.ts`),
 `audit-afg-structure` (AFG cross-check + `--register`), `cleanup-flags`
 (dedupe). Shared rule logic lives in `lib/` only — scripts and edge functions
 consume the same functions, so a rule fix lands everywhere at once.
@@ -117,7 +119,9 @@ Healers added in the restructure phase (2026-08-26), all standard:
 `heal-source-kinds.ts` (`T25` — source_type re-derived from staging), `heal-names-origins.ts` (RM59 — the romanized title and both origins re-derived from staging),
 `assert-overrides.ts` (`T6` types, `T26` annotations with `origin`
 reconciliation, `A44` anchor suppression, `G53` dates, `G54` order gate,
-`T27` standings), `heal-format.ts` (`T29` — episodes.format), plus the event
+`T27` standings), `heal-format.ts` (`T29` — episodes.format),
+`heal-asterisk-review.ts` (`A43` — `asterisk_review = 'pending'` on an annotated
+series with none, moved out of the census by RM58 call 12), plus the event
 healer `anilist-restage.ts` (any MEDIA_FIELDS change in `lib/anilist.ts`).
 Research batches since batch 18 apply through the standing ruling maps and
 `npm run heal` — there is no `apply-research-batch-N.ts` any more

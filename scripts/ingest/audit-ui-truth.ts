@@ -6,9 +6,11 @@
 // logic in lockstep with supabaseSource.ts when either changes.
 // Classes: ok_full / ok_no_volume / pending_* / no_source /
 // integrity_eps_beyond_total (episodes outrun the component structure).
+// READ-ONLY since RM58 (call 12, 2026-12-12): the census writes nothing. Its one write, asterisk_review 'pending' on an
+// annotated series with none, is heal-asterisk-review.ts (a standard healer).
 //   npx tsx --env-file=.env.ingest scripts/ingest/audit-ui-truth.ts
 
-import { db, selectAll } from './lib/db';
+import { selectAll } from './lib/db';
 import { namesAndOrigins, shortNamesOf } from './lib/names';
 import { c3Ahead, hasSkipLanguage } from './lib/c3';
 import { COMMUNITY_COUNT_OVERRIDES, CONTINUA_SUPPRESSED, EPISODE_TYPE_OVERRIDES, SOURCE_NUMBERING_SHIFTS, translateEpisodeNumber } from './lib/resolve';
@@ -601,8 +603,10 @@ async function main() {
 
   // ASTERISK review workflow (Sean 2026-08-23): kinds derive from
   // episode_annotations (single source of truth); series.asterisk_review
-  // tracks sign-off. Heals annotated-but-unmarked series to 'pending';
-  // 'pending' rows are Sean's sign-off queue for the asterisk UI pass.
+  // tracks sign-off; 'pending' rows are Sean's sign-off queue for the asterisk
+  // UI pass. heal-asterisk-review.ts marks an annotated series with no state
+  // 'pending' (RM58 call 12: the census only reads); an unmarked one counts as
+  // unreviewed here all the same.
   {
     const annos = await selectAll<any>('episode_annotations', 'series_id, episode, kind, note, basis, chapters'); // chapters: the I41 label gate reads it (§12.119)
     // T26 (T4.2): the lib vocabulary and the DB constraint must agree — a
@@ -631,10 +635,6 @@ async function main() {
     }
     for (const [sid, kinds] of kindsBy) {
       const row = series.find((s: any) => s.id === sid);
-      if (row && !row.asterisk_review) {
-        await db.from('series').update({ asterisk_review: 'pending' }).eq('id', sid);
-        row.asterisk_review = 'pending';
-      }
       if (row?.asterisk_review !== 'approved') {
         classes.asterisk_unreviewed.push(`${sid}: [${[...kinds].join(', ')}] — awaiting Sean sign-off`);
       }
