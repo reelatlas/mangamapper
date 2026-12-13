@@ -131,7 +131,10 @@ dismisses; the held change applies only on confirm. Code closes a flag only as
 `resolved`, when it tested the flag's own condition again and it no longer holds
 (`G1`). An AFG re-derive's `anchors_held` flag lists the stored anchors it kept
 rather than remove, each with the filter that dropped it; `anchors_removed` lists
-the ones a hard invariant took (`A48`). Rules: `G1` flag rule ·
+the ones a hard invariant or a ruling took, each with its whole row; `anchors_replaced`
+names another tier's row a writer took over; `continua_held` names the continua
+row kept when the continua was not rewritten (`A48`). A held row leaves when the
+next sync derives it again (the flag resolves) or by a ruling (`A44`, `G26`). Rules: `G1` flag rule ·
 `G3` recurring conditions flag once · `G4` permanent conditions leave the
 queue (planned) · `R1` research first.
 
