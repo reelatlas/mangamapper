@@ -83,6 +83,19 @@ describe('round 2, item 4: the mark is what a person or research settled, on an 
   });
 });
 
+describe('round 3, item 1: only the anchor that goes down is the back-jump', () => {
+  it('the checker\'s case: an in-order anchor before a real back-jump stays a limit, its graft notwithstanding', () => {
+    const curatedB = [{ episode: 10, chapter: 20 }, { episode: 15, chapter: 5 }];
+    const marksB = [{ episode: 10, kind: 'graft', chapters: '19-20', note: 'research', origin: 'research' }];
+    expect(isRearrangementAnchor({ episode: 10, chapter: 20 }, marksB, curatedB)).toBe(false);
+    const p = planAnchorSync({ derived: deriveAnchors([ep(9, [25]), ep(11, [15])]), curated: curatedB, marks: marksB, typeOf: () => 'canon', isSuppressed: () => false, stored: [] });
+    expect(p.write).toEqual([]);
+  });
+  it('a back-jump that is the only curated anchor stays a limit (the safe side)', () => {
+    expect(isRearrangementAnchor({ episode: 50, chapter: 10 }, [{ episode: 50, kind: 'rearranged', chapters: '8-10' }], [{ episode: 50, chapter: 10 }])).toBe(false);
+  });
+});
+
 describe('A48 / call 5a: a re-derive never removes a stored anchor without a flag that names it', () => {
   it('the 2026-09-11 event: stored eps 1-31 that the filter would drop are HELD, each with its filter', () => {
     const before = [...storedAfg, ...derived.filter((a) => LOST.includes(a.episode)).map((a) => ({ episode: a.episode, chapter: a.chapter, source: 'afg' }))];

@@ -613,8 +613,11 @@ export type RearrangementMark = { episode: number; kind: string; chapters: strin
 export const AUTO_GRAFT_NOTE_PREFIX = 'AFG chart lists bonus/fractional chapter(s)';
 
 /** A curated anchor is a ruled back-jump, not an ordering limit, when all of these stored facts say so (round 2, item 4):
- *  - it is OUT OF ORDER among the curated anchors (chapter_anchors, source manual / wiki): an earlier episode's curated
- *    chapter is above it, or a later one's below it — an in-order anchor stays a limit, whatever is annotated on it;
+ *  - it is the BACK-JUMP (round 3, item 1): walking the curated anchors (chapter_anchors, source manual / wiki) in
+ *    episode order, its chapter falls below the running maximum of the curated anchors before it. Only the anchor that
+ *    goes down is the rearrangement, never the in-order ones it went down from (an in-order anchor stays a limit,
+ *    whatever is annotated on it). A back-jump that is the first or only curated anchor cannot be told this way and
+ *    stays a limit: that is the safe side (its rows are held, never lost);
  *  - its own episode carries an episode_annotations row of kind `rearranged` or `graft` whose `chapters` name the
  *    anchor's chapter (Shippuden 119 / 120: graft{239-244}, anchors 241 / 244, after ep 118's 352);
  *  - that annotation was settled by a person or research, not recorded by this writer from AFG's bonus chapters: its
@@ -627,8 +630,8 @@ export function isRearrangementAnchor(
   curated: readonly { episode: number; chapter: number }[],
 ): boolean {
   const ch = Number(c.chapter);
-  const outOfOrder = curated.some((o) => (o.episode < c.episode && Number(o.chapter) > ch) || (o.episode > c.episode && Number(o.chapter) < ch));
-  if (!outOfOrder) return false;
+  const before = curated.filter((o) => o.episode < c.episode).map((o) => Number(o.chapter));
+  if (!before.length || ch >= Math.max(...before)) return false; // not below the running maximum: not the back-jump
   return marks.some(
     (m) =>
       m.episode === c.episode &&
