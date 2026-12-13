@@ -180,6 +180,28 @@ rest I can answer here.
 15. **The 72 overlaps.** Rules that say what another says. Recommended: merged or retired as RM70's first
     piece, each put to me with its before and after, in batches of a family.
 
+## My rulings, 2026-12-12 (my words, as spoken)
+
+| call | my words | what it rules |
+|---|---|---|
+| 1 | "I think that's a good shape, and if you can think of any others that we want to include ... so we give us the most flexibility in terms of how we classify episodes and sources and rules ... let's make it like, you know, kind of foolproof if we can, and ... if we also identify ways to improve it in the future, we want to make sure we can incorporate that in an automated way" | yes to the direction. The session widens it (every fact worth carrying, for episodes, works, sources and rules), proves it against every stored row by script, and gives it a way to grow by a generated list, not a hand edit. A page before any build |
+| 2 | "that makes sense" | `A8` is the definition of an episode's END; `A47`'s first sentence and `A9` brought level; mashle 24 to research |
+| 3 | "I think that makes sense" | a position-less row inside a run shows an honest dash |
+| 4 | "help me rethink what the best strategy is for this. I'm not sure if that's the best strategy ... if anchors will make it easier to classify or filler against source ... Or if we need a separate tag or kind ... we need to make sure we have the easiest way where, you know, if we need to identify filler or anchors or source or whatever, we can, you know, work with that in a consistent, systemized way" | not ruled. The session comes back with a strategy and one recommendation, on the page |
+| 5 | "I guess that's okay ... it's only as reliable as our sources, and sometimes sources are wrong, so ... if there is conflict or confusion, you know, we should just try to make sure we can research it or validate it ... if we're not entirely sure but we decide to validate it for now, you know, it can also be flagged as like a future pass to reevaluate ... we can kind of write off on it but still have a tag that maybe it's something we want to eventually check again" | the walk is the series' continue line. Added by my words: a value can be accepted for now and marked to be looked at again, with why; the mark is part of the fact model (call 4 of the first fifteen) and its queue is counted |
+| 6 | "whatever the best practice is, if we have to create a new data type or kind or shape ... so it's consistent and reliable" | `N23` and `N26` win over `G38`'s floor: nothing stored when the number fails its test; the five series heal by the rule |
+| 7 | "existing data, you know, it probably varies quite a bit, so eventually when we get all this data, we'll want to do it in a very consistent way, so even if, like, other organizations or companies don't do it that way, like, you know, the way we do it will become the standard ... films and how it fits into the canon order, and also do we surface it in the episode list ... making sure that just all our data tags and types can identify this shape" | not a yes to the recommended split as worded: a film or an OVA carries, as facts of its own, where it stands in the order, its standing in canon, and where it is shown (in the episode list, or beside it as a related work). It is part of call 1's structure, on the page |
+| 8 | "whatever you recommend here is the best practice and fits our logic" | `R30` and `R31` become validator checks, with the validator's other fixes |
+| 9 | "any additional types we can do to help us classify, yeah, we should make sure we have" | the register's classes as recommended, with news, fan site and archive copy |
+| 10 | "that makes sense. Yeah, whatever we can do to just have the most reliable data" | each source page is kept as fetched from now on |
+| 11 | "the asterisk sign off, we can retire that and do it at the lock, or like I said, you know, sometimes we might have something that we kind of sign off on, but ... we want to make sure that when we get time, we can re-evaluate it" | the asterisk queue is retired; I sign at the lock; the "look again" mark of call 5 carries what I accept for now |
+| 12 | "whatever you think is best practice here, and you know, we might have to have an extra data type when it's for recap segments ... one rule we definitely need to try to enforce" | one rule for a recap segment with new canon; how much of an episode is recap is a fact of its own in call 1's structure |
+| 13 | "whatever you think is the best strategy here, I'm okay with" | a flag's key takes its condition |
+| 14 | "I do want to be consistent, but I want to make sure it's like the UX is logical and flows ... if we need to, like, you know, create different classifications or ways to tag or group the data ... let's make sure we consider that" | one direction stored, the mirror worked out when read, and what a reader is shown of a relation is weighed with the works on the page |
+| 15 | "let's get our rules in order ... maybe some of the rules need to be reconsidered, or, you know, we'll need to reevaluate our data" | the overlaps merged or retired a family at a time, each shown before and after |
+
+And on how the work is run: "if you have a best strategy or ways to research or strategize, or, you know, talk with your agent team to figure things out and really get us to, you know, our goal ... let me know if you need suggestions or help, or if there's any gaps".
+
 ## What the session fixes without a ruling each
 
 Each is decided by a rule the project already has. None starts before the calls above are answered where
