@@ -6,16 +6,20 @@
 // logic in lockstep with supabaseSource.ts when either changes.
 // Classes: ok_full / ok_no_volume / pending_* / no_source /
 // integrity_eps_beyond_total (episodes outrun the component structure).
+// READ-ONLY since RM58 (call 12, 2026-12-12): the census writes nothing. Its one write, asterisk_review 'pending' on an
+// annotated series with none, is heal-asterisk-review.ts (a standard healer). Every class it prints has a kind in
+// lib/census-kinds.ts; an unkinded class fails the run by name (RM58 fix 6a).
 //   npx tsx --env-file=.env.ingest scripts/ingest/audit-ui-truth.ts
 
-import { db, selectAll } from './lib/db';
+import { selectAll } from './lib/db';
+import { anchorNotesRepeated, boundariesBeyondTotal, openFlagGroups, openFlagLine, tableVolumeMismatch, type MangaSeries } from './lib/census-checks';
+import { censusKindLines, censusKindMark, censusKindSummary } from './lib/census-kinds';
 import { namesAndOrigins, shortNamesOf } from './lib/names';
 import { c3Ahead, hasSkipLanguage } from './lib/c3';
 import { COMMUNITY_COUNT_OVERRIDES, CONTINUA_SUPPRESSED, EPISODE_TYPE_OVERRIDES, SOURCE_NUMBERING_SHIFTS, translateEpisodeNumber } from './lib/resolve';
 import { AIRDATE_REGRESSION_THRESHOLD_DAYS, airdateOrderWalk } from './lib/airdate-order';
 import { offWindowRows, seriesDatesInvalid } from './lib/wiki-identity';
 import { sliverStart, sliverEnd } from './lib/sliver';
-import { repeatedSegment } from './lib/note-text';
 import { RULED_STRUCTURE, RULED_EXTRA_KEYS } from './lib/rulings/structure';
 import { RETIRED_ANNOTATIONS } from './lib/rulings/retired-annotations';
 import { honestTerminal, pinRedundant } from './lib/honest-terminal';
@@ -52,7 +56,7 @@ import { mappingModeFor } from './lib/rulings/mapping-modes';
 async function main() {
   const series = await selectAll<any>('series', 'id, afl_slug, anilist_id, source_type, source_relation, manga_status, status, start_date, end_date, aired_episodes, total_episodes, total_chapters, total_volumes, latest_known_chapters, manga_anilist_id, manga_start_chapter, mapping_mode, asterisk_review, franchise_id, visibility, mal_id, title_romanized, origin_country, source_origin_country, synonyms, short_names');
   const episodes = await selectAll<any>('episodes', 'series_id, number, type, title, air_date, format, minted_by');
-  const anchors = await selectAll<any>('chapter_anchors', 'series_id, episode, chapter, start_chapter, chapters_adapted, continue_chapter, continue_kind, continue_note, continue_source, volume, source');
+  const anchors = await selectAll<any>('chapter_anchors', 'series_id, episode, chapter, start_chapter, chapters_adapted, continue_chapter, continue_kind, continue_note, continue_source, volume, source, note');
   const comps = await selectAll<any>('series_components', 'series_id, episode_end, episode_start, anilist_id, kind, label');
   const bounds = await selectAll<any>('volume_boundaries', 'manga_anilist_id, volume, chapter_start, chapter_end');
   const arcRows = await selectAll<any>('series_arcs', 'series_id, ordinal, label, kind, ep_start, ep_end, ch_start, ch_end, origin');
@@ -120,7 +124,8 @@ async function main() {
     permanence_candidate: [], permanence_violation: [], series_without_franchise: [], identity_registry_gap: [], adoption_held: [], series_staged: [], series_deleted_unruled: [], mixed_fragment_only: [], run_stuck: [], unverified_share: [], sliver_only_anchor: [], chain_source_unmapped: [], side_source_on_chain: [], source_work_unlabelled: [], grid_unminted: [], type_source_disagreement: [], type_default_unclassified: [], side_source_unadopted: [],
     series_without_source_kind: [], names_origins_drift: [], no_source: [], no_instrument: [], ok_full: [], ok_no_volume: [], ok_loose: [], ok_parallel: [],
     source_relation_missing: [], parallel_has_anchor: [], arcs_not_partition: [], arc_row_conflict: [], correspondence_invalid: [], correspondence_incomplete: [],
-    pending_airing_no_anchor: [], pending_finished_no_totals: [], pending_no_canon: [], pending_other: [],
+    pending_airing_no_anchor: [], pending_finished_no_totals: [], pending_no_canon: [],
+    flags_open: [],
   };
   // G58: an ingest run still 'running' hours after it started was killed mid-invocation (the edge wall clock) — the
   // outcome the budgeted edge must prevent; heal-stuck-runs marks the backlog, this class reads what is still open
@@ -601,8 +606,10 @@ async function main() {
 
   // ASTERISK review workflow (Sean 2026-08-23): kinds derive from
   // episode_annotations (single source of truth); series.asterisk_review
-  // tracks sign-off. Heals annotated-but-unmarked series to 'pending';
-  // 'pending' rows are Sean's sign-off queue for the asterisk UI pass.
+  // tracks sign-off; 'pending' rows are Sean's sign-off queue for the asterisk
+  // UI pass. heal-asterisk-review.ts marks an annotated series with no state
+  // 'pending' (RM58 call 12: the census only reads); an unmarked one counts as
+  // unreviewed here all the same.
   {
     const annos = await selectAll<any>('episode_annotations', 'series_id, episode, kind, note, basis, chapters'); // chapters: the I41 label gate reads it (§12.119)
     // T26 (T4.2): the lib vocabulary and the DB constraint must agree — a
@@ -631,10 +638,6 @@ async function main() {
     }
     for (const [sid, kinds] of kindsBy) {
       const row = series.find((s: any) => s.id === sid);
-      if (row && !row.asterisk_review) {
-        await db.from('series').update({ asterisk_review: 'pending' }).eq('id', sid);
-        row.asterisk_review = 'pending';
-      }
       if (row?.asterisk_review !== 'approved') {
         classes.asterisk_unreviewed.push(`${sid}: [${[...kinds].join(', ')}] — awaiting Sean sign-off`);
       }
@@ -783,11 +786,12 @@ async function main() {
     //     (batch-12 rows predate the rule; Sean signs each move)
     //   start_without_span — a START with no chapters_adapted record cannot
     //     be proven (the 27 batch-8/9 seeds until their spans land)
+    // anchor_note_repeated (P5, 2026-09-07 — the Ace act II verifier's aside): an anchor note carrying the same ' | '-separated sentence twice
+    // is a writer's append loop (batch 17's re-runs appended their REPAIR sentence on every pass; 8 rows) — a violation, deduped at the apply.
+    // RM58 fix 6c: every anchor's note, any source, with or without a start (lib/census-checks.ts)
+    classes.anchor_note_repeated.push(...anchorNotesRepeated(anchors));
     for (const a of anchors) {
       if (a.source !== 'manual' || a.start_chapter == null) continue;
-      // anchor_note_repeated (P5, 2026-09-07 — the Ace act II verifier's aside): an anchor note carrying the same ' | '-separated sentence twice
-      // is a writer's append loop (batch 17's re-runs appended their REPAIR sentence on every pass; 8 rows) — a violation, deduped at the apply
-      if (repeatedSegment(a.note)) classes.anchor_note_repeated.push(`${a.series_id}: ep ${a.episode} — the note repeats '${repeatedSegment(a.note)!.slice(0, 50)}…' (an append loop; dedupe the note, fix the writer)`);
       if (!a.chapters_adapted) { classes.start_without_span.push(`${a.series_id}: ep ${a.episode} start ch${a.start_chapter} has no chapters_adapted record — unprovable under A10 (apply-e3 carries the seeding record)`); continue; }
       const v = sliverStart(a.chapters_adapted, a.start_chapter);
       if (v.start !== a.start_chapter) classes.start_sliver_mismatch.push(`${a.series_id}: ep ${a.episode} start ch${a.start_chapter} but the record opens on ch${v.start} '${v.lead.slice(0, 40)}' (≈${v.pages || '?'} p, ${v.reason}) — A10 says ${v.start}; Sean signs`);
@@ -807,6 +811,24 @@ async function main() {
         const nextStart = next ? (next.start_chapter ?? next.chapter) : null;
         const v = sliverEnd(a.chapters_adapted, a.chapter, nextStart);
         if (v.end !== a.chapter) classes.end_sliver_mismatch.push(`${a.series_id}: ep ${a.episode} END ch${a.chapter} but its tail '${v.tail.slice(0, 40)}' (≈${v.pages || '?'} p) is ep ${next.episode}'s (START ${nextStart}) — A47 says ${v.end}; Sean signs`);
+      }
+    }
+    // ANCHOR VOLUME vs THE BOUNDARY TABLE (V11; Sean 2026-08-27, batch 20 wave
+    // 2 — the saint-seiya witness): an anchor whose stored volume is not
+    // the table's volume for its chapter is in the WRONG CHAPTER SPACE
+    // (a migration that missed rows, a +1 edition, a typo). Batch 17's
+    // seiya rows 43-72 sat in the phantom +1 space for two days with
+    // nothing to trip; seven rows disagreed with their own table. Only
+    // TABLE-derived volumes count (never the ratio fallback); a NULL
+    // stored volume is not a mismatch (ok_no_volume covers it). RM58 fix 6c:
+    // every anchor, loose series included — V11 holds for each one, and the
+    // check used to sit below the loose skip.
+    for (const [sid, list] of bySeries) {
+      const mangaId = mangaOf.get(sid);
+      const tableVols = mangaId != null ? boundsBy.get(mangaId) : undefined;
+      for (const a of list) {
+        const tv = tableVolumeMismatch(a, tableVols);
+        if (tv != null) classes.anchor_volume_mismatch.push(`${sid}: ep ${a.episode}→ch${a.chapter} stored v${a.volume}, the boundary table says v${tv} (${a.source}) — wrong chapter space or a stale volume`);
       }
     }
     for (const [sid, list] of bySeries) {
@@ -835,21 +857,7 @@ async function main() {
         }
       }
       const space = spaceOf.get(sid) ?? 0;
-      const mangaId = mangaOf.get(sid);
-      const tableVols = mangaId != null ? boundsBy.get(mangaId) : undefined;
       for (const a of list) {
-        // ANCHOR VOLUME vs THE BOUNDARY TABLE (Sean 2026-08-27, batch 20 wave
-        // 2 — the saint-seiya witness): an anchor whose stored volume is not
-        // the table's volume for its chapter is in the WRONG CHAPTER SPACE
-        // (a migration that missed rows, a +1 edition, a typo). Batch 17's
-        // seiya rows 43-72 sat in the phantom +1 space for two days with
-        // nothing to trip; seven rows disagreed with their own table. Only
-        // TABLE-derived volumes count (never the ratio fallback); a NULL
-        // stored volume is not a mismatch (ok_no_volume covers it).
-        if (tableVols?.length && a.volume != null) {
-          const tv = tableVols.find((b: any) => a.chapter >= b.chapter_start && (b.chapter_end === null || a.chapter <= b.chapter_end))?.volume;
-          if (tv != null && tv !== a.volume) classes.anchor_volume_mismatch.push(`${sid}: ep ${a.episode}→ch${a.chapter} stored v${a.volume}, the boundary table says v${tv} (${a.source}) — wrong chapter space or a stale volume`);
-        }
         if (space > 0 && a.chapter > space + 10) {
           classes.anchor_beyond_chapter_space.push(`${sid}: ep ${a.episode}→ch${a.chapter} exceeds manga space (${space})`);
         }
@@ -1036,8 +1044,10 @@ async function main() {
       }
     } else if (e.lastCanon === 0) classes.pending_no_canon.push(row.id);
     else if (row.status !== 'finished') classes.pending_airing_no_anchor.push(row.id);
-    else if (!row.total_chapters) classes.pending_finished_no_totals.push(`${row.id} (manga ${row.manga_status}, latest_known=${row.latest_known_chapters})`);
-    else classes.pending_other.push(row.id);
+    // RM58 fix 6b: what is left here has no anchor, lastCanon > 0 and a finished anime, so it has no total_chapters
+    // (with one, the finished-total fallback above would have set latestKnown) — the old last branch, pending_other, could
+    // never be reached
+    else classes.pending_finished_no_totals.push(`${row.id} (manga ${row.manga_status}, latest_known=${row.latest_known_chapters})`);
   }
 
   // VOLUME-BOUNDARY IDENTITY (2026-08-23 s2, the Slime ← Cells at Work! /
@@ -1058,6 +1068,8 @@ async function main() {
     for (const sr of srows) if (sr.manga_anilist_id) byManga.set(sr.manga_anilist_id, [...(byManga.get(sr.manga_anilist_id) ?? []), sr]);
     const STOP = new Set(['the', 'of', 'a', 'an', 'and', 'list', 'chapters', 'chapter', 'manga', 'volumes', 'volume', 'no', 'wa', 'to', 'ni', 'in', 'on', 'x', 'i']);
     const toks = (x: string) => new Set(x.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, ' ').split(' ').filter((w) => w && !STOP.has(w)));
+    // boundaries_beyond_total over EVERY boundary row, research-tier ones included (RM58 fix 6c; lib/census-checks.ts)
+    classes.boundaries_beyond_total.push(...boundariesBeyondTotal(brows, byManga as Map<number, MangaSeries[]>));
     const byPage = new Map<string, typeof brows>();
     for (const b of brows) {
       if (b.source !== 'wikipedia' || !b.source_page) continue;
@@ -1077,11 +1089,6 @@ async function main() {
         best = Math.max(best, t.size ? c / t.size : 0);
       }
       if (best < 0.5) classes.boundaries_wrong_page.push(`manga ${mid} (${ss.map((x) => x.id).join(', ')}) ← "${page}" (${rs.length} vols, overlap ${best.toFixed(2)})`);
-      const total = Math.max(...ss.map((x) => x.total_chapters ?? 0));
-      if (total && ss.some((x) => x.manga_status === 'finished')) {
-        const bad = rs.filter((b) => b.chapter_start > total);
-        if (bad.length) classes.boundaries_beyond_total.push(`manga ${mid} (${ss.map((x) => x.id).join(', ')}) total ${total}: ${bad.map((b) => `v${b.volume}:${b.chapter_start}-${b.chapter_end ?? '?'}`).join(' ')}`);
-      }
       // IMPOSSIBLE rows (Sean's Sailor Moon "v3: chs 10-3" report, 2026-08-24):
       // a boundary whose end precedes its start, or whose start does not exceed
       // the previous volume's, is a parse artifact — each one silently
@@ -1181,6 +1188,12 @@ async function main() {
     }
     for (const f of await selectAll<any>('franchises', 'id')) if (!FRANCHISES[f.id]) classes.ruling_violation.push(`franchise '${f.id}' stored but not in lib/rulings/franchises.ts (I43) — run assert-overrides`);
   }
+  // G1 (RM58 call 8, 2026-12-12): the open flag queue, the catalog's other human loop (runbook §6), by source and kind
+  // with the oldest flag of each — one line a group, so the open flags are read, never one unread number
+  {
+    const open = await selectAll<{ id: number; source: string; kind: string; created_at: string }>('ingest_flags', 'id, source, kind, created_at', (q) => q.eq('status', 'open'));
+    classes.flags_open.push(...openFlagGroups(open).map(openFlagLine));
+  }
   // P25 permanence (2026-08-26): the mechanical half of the lock criteria —
   // finished series (source finished too where an instrument exists) whose
   // mapping renders full, carrying at least one research/manual-tier anchor
@@ -1202,7 +1215,7 @@ async function main() {
         classes.afl_page_stale.push(`${stale.length} active AFL page(s) not fetched for more than 8 days (oldest ${oldest}; ${activeSlugs.size} active) — the hourly rotation is not advancing (G9 / G47; lib/resolve.ts#touchAflFetched) or a backlog is draining at 20 an hour`);
       }
     }
-    const OPEN_CLASSES = ['integrity_eps_beyond_total', 'integrity_total_beyond_eps', 'integrity_double_claimed', 'integrity_degenerate_span', 'special_numbered_unreviewed', 'anchor_gap_research', 'frontier_tail_null', 'anchor_nonmonotonic', 'anchor_start_offtrend', 'anchor_volume_mismatch', 'row_minted_by_missing', 'source_relation_missing', 'parallel_has_anchor', 'arcs_not_partition', 'arc_row_conflict', 'correspondence_invalid', 'correspondence_incomplete', 'anchor_beyond_chapter_space', 'anchor_beyond_display_total', 'anchor_fractional_chapter', 'anchor_on_noncanon_row', 'continue_offwalk_healer', 'continue_offwalk_curated', 'continue_provenance_missing', 'boundaries_degenerate', 'boundaries_wrong_page', 'boundaries_beyond_total', 'ruling_violation', 'repair_on_derivation_tier', 'mu_pin_unverified', 'rearranged_zone_unanchored', 'title_incomplete', 'airdate_incomplete', 'airdate_regression', 'airdate_withheld', 'asterisk_unreviewed', 'fractional_unmodeled', 'annotation_invalid', 'afl_anime_canon_unruled', 'format_missing', 'episode_without_component', 'watch_order_kind_missing', 'series_without_source_kind', 'names_origins_drift', 'pending_airing_no_anchor', 'pending_finished_no_totals', 'pending_no_canon', 'pending_other', 'identity_registry_gap', 'adoption_held'];
+    const OPEN_CLASSES = ['integrity_eps_beyond_total', 'integrity_total_beyond_eps', 'integrity_double_claimed', 'integrity_degenerate_span', 'special_numbered_unreviewed', 'anchor_gap_research', 'frontier_tail_null', 'anchor_nonmonotonic', 'anchor_start_offtrend', 'anchor_volume_mismatch', 'row_minted_by_missing', 'source_relation_missing', 'parallel_has_anchor', 'arcs_not_partition', 'arc_row_conflict', 'correspondence_invalid', 'correspondence_incomplete', 'anchor_beyond_chapter_space', 'anchor_beyond_display_total', 'anchor_fractional_chapter', 'anchor_on_noncanon_row', 'continue_offwalk_healer', 'continue_offwalk_curated', 'continue_provenance_missing', 'boundaries_degenerate', 'boundaries_wrong_page', 'boundaries_beyond_total', 'ruling_violation', 'repair_on_derivation_tier', 'mu_pin_unverified', 'rearranged_zone_unanchored', 'title_incomplete', 'airdate_incomplete', 'airdate_regression', 'airdate_withheld', 'asterisk_unreviewed', 'fractional_unmodeled', 'annotation_invalid', 'afl_anime_canon_unruled', 'format_missing', 'episode_without_component', 'watch_order_kind_missing', 'series_without_source_kind', 'names_origins_drift', 'pending_airing_no_anchor', 'pending_finished_no_totals', 'pending_no_canon', 'identity_registry_gap', 'adoption_held'];
     const openBy = new Map<string, Set<string>>();
     const ids = new Set(series.map((s: any) => s.id));
     for (const c of OPEN_CLASSES) for (const line of classes[c] ?? []) {
@@ -1233,12 +1246,18 @@ async function main() {
   }
 
   for (const [k, v] of Object.entries(classes)) {
-    console.log(`\n${k}: ${v.length}`);
+    console.log(`\n${k}: ${v.length}${censusKindMark(k)}`);
     for (const id of v.slice(0, 60)) console.log('   ' + id);
     if (v.length > 60) console.log(`   …+${v.length - 60} more`);
   }
   console.log('\nlight_novel-source series:', lightNovel.length, '→', lightNovel.slice(0, 25).join(', '));
   const eightySix = series.find((s: any) => s.id.includes('86') || s.id.includes('eighty'));
   console.log('\n86 row:', JSON.stringify(eightySix));
+  // RM58 fix 6a: the closing lines total each kind; a class with no kind fails the census by name
+  const summary = censusKindSummary(Object.fromEntries(Object.entries(classes).map(([k, v]) => [k, v.length])));
+  console.log('\nby kind:');
+  for (const line of censusKindLines(summary)) console.log('   ' + line);
+  if (summary.unkinded.length) { console.error(`[audit-ui-truth] FAIL: ${summary.unkinded.length} class(es) with no kind in lib/census-kinds.ts: ${summary.unkinded.join(', ')}`); return 1; }
+  return 0;
 }
-main().then(() => process.exit(0));
+main().then((code) => process.exit(code));

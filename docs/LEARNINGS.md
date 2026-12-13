@@ -313,3 +313,10 @@ Tidied: 2026-12-12 at 64359d6e, since the last (fixed 4, for Sean 0, logged 0; R
 Audited: 2026-12-12 at 1be9b45f, through "2026-12-12: Offline is its own state, and loads by itself when back" (five entries, read by a blind checker against all 17 homes their Promoted lines name: 15 held, 2 in part, filled in 1be9b45f; the seven pieces since the last audit ruled from `upkeep.py --pieces`: four lessons, three rules followed, kit F71, F73 and F145, and F154)
 
 Tidied: 2026-12-12 at 840f5041, since the last (fixed 0, for Sean 0, logged 1; RM63 reached Done, a data pass with no code change: the five docs it wrote read, RM67 logged)
+
+### 2026-12-12: A census class read a column its select never asked for
+
+- `anchor_note_repeated` checked `a.note` on rows from `selectAll<any>('chapter_anchors', '…')`, and that select did not name `note`: every note read as undefined, so the class could not fire on any row, and the `any` kept the type check quiet (RM58 fix 6c, found while widening the check from manual anchors with a start to every anchor). The select now names `note`, and a case reads the census's own select for it.
+- What I do now: a census check moves into a typed function in `lib/`, and a case beside it reads that the census's select names every column the check reads.
+
+**Promoted:** `scripts/ingest/lib/census-checks.ts` (`anchorNotesRepeated`) and its case "the census selects the note it checks" in `scripts/ingest/lib/census-checks.test.ts`; kit: pending.
