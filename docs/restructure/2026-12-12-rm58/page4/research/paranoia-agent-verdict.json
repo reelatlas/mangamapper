@@ -1,0 +1,110 @@
+{
+  "series": "paranoia-agent (NOT in the catalog; a record question only)",
+  "work": "妄想代理人 / Paranoia Agent, Madhouse, dir. Satoshi Kon, 13 eps, WOWOW 2004-02-02 (Mon 24:05 = Tue 00:05; en-WP prints 02-03) to 05-17",
+  "source_relation": "anime-original (AniList id 323 source=ORIGINAL)",
+  "question": "Are eps 8-10 'filler' / outside the main story by the creator's own word?",
+  "episodes": [
+    {
+      "episode": 8,
+      "title_en": "Happy Family Planning",
+      "title_ja": "明るい家族計画",
+      "air_date": "2004-04-05",
+      "what": "Three members of an online suicide pact (Kamome, Fuyubachi, Zebra) keep failing to die and in the end turn out to be already dead; Lil' Slugger is a cameo.",
+      "stand_alone": true,
+      "ties_to_main_story": "slight: the forum's 'FOX' turns out to be Kozuka (the eps 5-7 arc), per ja-WP's character note and en-WP's synopsis ('it is revealed that Kozuka was part of their suicide pact'); nothing later depends on it"
+    },
+    {
+      "episode": 9,
+      "title_en": "ETC",
+      "title_ja": "ETC (ten shorts: IQ, LDK, EBM, OH, HR, TKO, UMA, SOS, HH, ETC)",
+      "air_date": "2004-04-12",
+      "what": "Four housewives trade ever wilder Lil' Slugger rumors, told as an omnibus of shorts by different staff; ends with Kamohara's script-writer husband attacked.",
+      "stand_alone": true,
+      "ties_to_main_story": "slight: Kamohara's husband is the writer of the in-story Mellow Maromi anime (ja-WP: '本編中の表記から、脚本を担当したのは9話に登場した鴨原美栄子の夫だということがわかる'), a link to ep 10 only"
+    },
+    {
+      "episode": 10,
+      "title_en": "Mellow Maromi",
+      "title_ja": "マロミまどろみ",
+      "air_date": "2004-04-19",
+      "what": "The staff making the Maromi TV anime are picked off by Lil' Slugger; the production manager Saruta is killed delivering the tape.",
+      "stand_alone": true,
+      "ties_to_main_story": "thematic only (Maromi's commercial spread); the finale's Maromi/cartoon-world material (eps 12-13 synopses on en-WP) does not rest on any event of ep 10 in the synopses read. No source read says it does."
+    }
+  ],
+  "creator_statement": {
+    "status": "found firsthand",
+    "where": "Satoshi Kon, 「妄想」の産物 (his production notes on 妄想代理人), KON'S TONE",
+    "written": "after the 13 episodes were finished (2004; the はじめに entry says it was written in the free time after 『妄想代理人』全13本完成後); the site's CMS timestamps the entries 2007-03-24 (content_id 20: 15:15:35; 24: 15:52:38; 25: 16:05:02) - a re-post date, not necessarily the writing date",
+    "quotes": [
+      {
+        "url": "https://konstone.s-kon.net/modules/moso/index.php?content_id=25",
+        "entry": "妄想の十「笑う人、まどろむ人」-その1-",
+        "text": "8、9、10話とちょっと番外編的な話数が続いて11話からはいわば「妄想代理人」の本筋に戻ってくるが、その前にオープニングとエンディングについて振り返る。",
+        "gloss": "Eps 8, 9 and 10 are a run of somewhat side-story-like episodes; from ep 11 we return, so to speak, to the main line of Paranoia Agent."
+      },
+      {
+        "url": "https://konstone.s-kon.net/modules/moso/index.php?content_id=20",
+        "entry": "妄想の八「妄想文化祭」-その1- (eps 8 and 9)",
+        "text": "よって急遽、穴の空いた9話を埋めるべく、水上さん、吉野さん、プロデューサー豊田君、そして私という「妄想」中核スタッフが「どうすんだよ9話」とか言いつつ再びゲラゲラ笑いながらテーブルを囲んだ。 / 短編集という形にすれば、他話数のスタッフが少しずつ手伝うことで何とか埋まるのではないか、という制作事情によって考え出された苦肉の策が「短編集」であった。",
+        "gloss": "Ep 9 was a hole left when a director who had promised to write and direct it withdrew; the omnibus form was a stopgap so staff from other episodes could each fill a piece. The diary line quoted on the same page: '11/5（水）…穴が開いた9話は「短編集」という形で乗り越えることにする。'"
+      },
+      {
+        "url": "https://konstone.s-kon.net/modules/moso/index.php?content_id=20",
+        "entry": "same",
+        "text": "第8話は全話中全話中、もっともシナリオの出来は良い話数であろう。",
+        "gloss": "Kon calls ep 8 the best-written script of the series - not a throwaway."
+      },
+      {
+        "url": "https://konstone.s-kon.net/modules/moso/index.php?content_id=24",
+        "entry": "妄想の九「アニメのアニメ」 (ep 10)",
+        "text": "この話数のアイディアは水上さんが入る前から考えられていたネタなのだが、何となく「お蔵」の方向に傾いていた。 / 明確に覚えているのは、10話のこの話は打ち合わせの席でゼロから作ったこと。",
+        "gloss": "The ep 10 idea predated the writer Minakami and had been heading for the shelf; the story itself was built from zero in a script meeting. Kon also says ep 10 had the most compressed schedule of the 13."
+      }
+    ],
+    "what_he_did_not_say": "He does not call them filler (no フィラー / 穴埋め for 8 or 10), and does not say they were made to pad an episode order. Only ep 9 is described as filling a gap, and that gap was a staffing hole, not a padding need. The 'unused ideas' line on en-WP is about the whole series (Japan Media Arts Plaza winner's interview, 2004), not these three."
+  },
+  "secondhand": [
+    {
+      "source": "ja.wikipedia 妄想代理人",
+      "text": "※第8話から第10話は本筋とは交わらない少年バットにまつわるストーリーとなっている。 / 第8話: 本編とは直接関係のない少年バットにまつわるサイドストーリー。 / 第9話: …番外編的なストーリー。",
+      "provenance": "unsourced on the page; it matches Kon's 番外編的 line, so it counts with Kon as one lineage, not a second source"
+    },
+    {
+      "source": "ANN forum, 2005 (search result only, not opened)",
+      "text": "reported as 'there isn't much of anything for plot development in episodes 8-10'",
+      "provenance": "a fan opinion; cross-check only"
+    }
+  ],
+  "catalogs": {
+    "animefillerlist": "no page (https://www.animefillerlist.com/shows/paranoia-agent returned 404)",
+    "animefillerguide": "no page (search for 'paranoia agent' returns 'No results')",
+    "anilist": "id 323, source ORIGINAL, tag 'Episodic'; no per-episode typing exists on AniList",
+    "myanimelist": "not read: the Jikan API (api.jikan.moe/v4/anime/323/episodes) failed to connect twice (curl code 000); myanimelist.net itself not tried. A gap, not a finding",
+    "en_wikipedia": "Paranoia Agent article: per-episode synopses only; no filler / stand-alone / side-story wording anywhere in the wikitext",
+    "ja_wikipedia": "labels 8-10 as stories that do not intersect the main line (quoted above, unsourced)",
+    "fandom": "paranoiaagent.fandom.com: the three episode pages are stubs with plot lines; a search for filler / side story / standalone returns nothing"
+  },
+  "critics_cross_check": [
+    {"source": "Nick Creamer, ANN Classic Review ep 8, 2015-08-31", "url": "https://www.animenewsnetwork.com/review/classic-paranoia-agent/episode-8/.92337", "text": "This week's Paranoia Agent took a break from being Paranoia Agent for a while, to instead be a very different show. / I'd recommend this episode as a standalone accomplishment even to people who aren't watching the show."},
+    {"source": "alternateending.com, ep 9 review (search result)", "url": "https://www.alternateending.com/blog/paranoia-agent-episode-9-etc", "text": "calls ETC 'perhaps the oddest episode' (search-snippet level, not opened)"}
+  ],
+  "catalog_standing_note": "Under T27 a studio original's source is the anime itself, so these rows would be canon, not filler, in catalog vocabulary; Kon's 番外編的 would be at most a side_story-style note. No catalog row exists; nothing to apply.",
+  "confidence_creator_placed_them_outside_main_story": "high for the narrow claim (Kon's own words: 番外編的, 本筋に戻ってくる from ep 11); low for the stronger 'filler / non-essential padding' reading, which Kon does not say",
+  "raises_confidence": "a second firsthand Kon or Minakami statement (the 2020 book collecting his production records, reported by Comic Natalie 2020-07-03, or a DVD booklet / commentary) repeating the 番外編 framing",
+  "repairs": [],
+  "flags_for_sean": [
+    "Your memory is right on the set (8, 9, 10) and right that Kon said it himself; his word is 'somewhat side-story-like' (ちょっと番外編的), not filler, and he calls ep 8 the best script of the series.",
+    "MAL's per-episode filler flags were not read (Jikan unreachable)."
+  ],
+  "pages_read": [
+    "https://konstone.s-kon.net/modules/moso/index.php?content_id=1,2,13,19,20,21,22,23,24,25,26,27",
+    "https://en.wikipedia.org/wiki/Paranoia_Agent (wikitext via API)",
+    "https://ja.wikipedia.org/wiki/妄想代理人 (wikitext via API)",
+    "paranoiaagent.fandom.com: Happy_Family_Planning, ETC, Mellow_Maromi (API)",
+    "AniList GraphQL Media 323",
+    "https://www.animefillerlist.com/shows/paranoia-agent (404)",
+    "https://www.animefillerguide.com/?s=paranoia+agent (no results)",
+    "ANN Classic Review ep 8"
+  ]
+}

@@ -407,7 +407,7 @@ calls = [
              ['Stand-alone, and the creator says so', [['Type', 'Filler'], ['Story weight', 'Side story'], ['Confidence', 'High']]]]},
          {'name': C, 'rule': 'Mixed and Filler retired on anime-first series: what the page said before my note', 'cases': []}],
      'why': 'It mirrors "Accepted as canon", which already says by the author, the studio or the fans. Who says it is what separates a creator\'s word from a feeling',
-     'changes': f'The {af_types["mixed"]} mixed and {af_types["filler"]} filler episodes on the {len(anime_first)} anime-first series are each read under the rule, with who says so recorded. Paranoia Agent is not in the catalog: its three episodes are being researched now as the rule\'s test case'},
+     'changes': f'The {af_types["mixed"]} mixed and {af_types["filler"]} filler episodes on the {len(anime_first)} anime-first series are each read under the rule, with who says so recorded. Paranoia Agent is not in the catalog: its three episodes are researched above as the rule\'s test case, and adding the series is a discovery sitting of its own'},
     {'n': 9, 'state': 'open', 'ask': 'My rulings the new rule does not reproduce: what happens to them?',
      'said': 'can you better explain this one i think i agree but want to understand better',
      'situation': [f'The classification pass ran the new rule over my {rulings_in_force} rulings in force',
