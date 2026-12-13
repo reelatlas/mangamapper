@@ -80,6 +80,27 @@ test.describe('a visitor offline', () => {
   });
 });
 
+test.describe('V1 has no sign-in and no library (RM58 call 2)', () => {
+  for (const path of ['/auth', '/library', '/readers', '/progress']) {
+    test(`${path} answers as any unknown address does`, async ({ page, baseURL }) => {
+      await serve(page, 'fixture', baseURL!);
+      await page.goto(path);
+      await expect(card(page)).toContainText('open_page: none');
+      await expect(card(page)).toContainText(`${path} does not exist`);
+    });
+  }
+
+  test('no link, button or menu entry leads to either', async ({ page, baseURL }) => {
+    await serve(page, 'fixture', baseURL!);
+    for (const path of ['/', '/about', '/anime/alpha']) {
+      await page.goto(path);
+      await expect(page.getByRole('banner').getByRole('link', { name: /about/ })).toBeVisible();
+      await expect(page.locator('a[href^="/auth"], a[href^="/library"]')).toHaveCount(0);
+      await expect(page.getByText(/sign_in|library_data/)).toHaveCount(0);
+    }
+  });
+});
+
 test.describe('the error card on every page', () => {
   test('an address with no page says open_page: none and the address as typed', async ({ page, baseURL }) => {
     await serve(page, 'fixture', baseURL!);

@@ -164,6 +164,7 @@ export const supabaseCatalogSource: CatalogSource = {
     const { count } = await supabase
       .from('series')
       .select('*', { count: 'exact', head: true })
+      .eq('visibility', 'public') // P39: the rank counts what the list shows (RM58 fix 8)
       .gt('popularity', row.popularity);
     return toAnimeSeries(row, (count ?? 0) + 1, toEpisodes(row, eps, anchors, boundaries, annotations), boundaries.length, boundaries, watchOrder);
   },

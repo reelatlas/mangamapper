@@ -31,7 +31,7 @@ date: `python3 -I ~/Projects/claude-kit/tooling/inventory.py --write`.
 | TripleArrow | atom | | new | src/components/TripleArrow.tsx |
 | TypeBadge | atom | | new | src/components/TypeBadge.tsx |
 | EpisodeList | molecule | icons | new | src/components/EpisodeList.tsx |
-| Header | molecule | Button, DropdownMenu | new | src/components/Header.tsx |
+| Header | molecule | Button | new | src/components/Header.tsx |
 | InlineNewReaderForm | molecule | Button, Input, Label | new | src/components/library/InlineNewReaderForm.tsx |
 | MangaMappingDisplay | molecule | TypeBadge | new | src/components/MangaMappingDisplay.tsx |
 | SeriesCombobox | molecule | Command, Popover | new | src/components/SeriesCombobox.tsx |
@@ -50,7 +50,7 @@ date: `python3 -I ~/Projects/claude-kit/tooling/inventory.py --write`.
 | NewSeriesForm | organism | Button, Card, InlineNewReaderForm, Input, Label, Select, SeriesCombobox | extends Card | src/components/library/NewSeriesForm.tsx |
 | SeriesCard | organism | Button, Card, icons, InlineNewReaderForm, Input, Label, Select | new | src/components/library/SeriesCard.tsx |
 | About | page | Collapsible, Header, SiteFooter, TripleArrow | new | src/pages/About.tsx |
-| AnimeDetail | page | Card, CollectionSection, ErrorPage, ErrorState, Header, icons, MangaMappingDisplay, MappingStrip, ScrollArea, SiteFooter, StatusChip, TypeBadge | new | src/pages/AnimeDetail.tsx |
+| AnimeDetail | page | Card, ErrorPage, ErrorState, Header, icons, MangaMappingDisplay, MappingStrip, ScrollArea, SiteFooter, StatusChip, TypeBadge | new | src/pages/AnimeDetail.tsx |
 | Auth | page | Button, Card, GoogleIcon, Input, Label | new | src/pages/Auth.tsx |
 | Index | page | ErrorState, Header | new | src/pages/Index.tsx |
 | Library | page | Button, Header, LibraryFlatView, LibraryGroupedView, NewReaderForm, NewSeriesForm, SiteFooter | new | src/pages/Library.tsx |
@@ -79,6 +79,6 @@ Tokens: src/index.css (98 named values).
 | .text-lg | Tailwind's default `--text-lg`; worn 1 time in 1 file | Tailwind's default theme |
 | .text-sm | Tailwind's default `--text-sm`; worn 93 times in 28 files | Tailwind's default theme |
 | .text-xl | Tailwind's default `--text-xl`; worn 3 times in 1 file | Tailwind's default theme |
-| .text-xs | Tailwind's default `--text-xs`; worn 137 times in 23 files | Tailwind's default theme |
+| .text-xs | Tailwind's default `--text-xs`; worn 131 times in 23 files | Tailwind's default theme |
 
 9 named text styles.

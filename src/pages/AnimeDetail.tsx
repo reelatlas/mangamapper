@@ -1,4 +1,4 @@
-// part: new — page, composed of Header, MappingStrip, MangaMappingDisplay and CollectionSection
+// part: new — page, composed of Header, MappingStrip and MangaMappingDisplay
 import { useState, useCallback } from 'react';
 import { useParams } from 'react-router-dom';
 import { EpisodeType } from '@/types/anime';
@@ -7,7 +7,6 @@ import { SiteFooter } from '@/components/SiteFooter';
 import { MangaMappingDisplay } from '@/components/MangaMappingDisplay';
 import { TypeBadge } from '@/components/TypeBadge';
 import { StatusChip } from '@/components/StatusChip';
-import { CollectionSection } from '@/components/CollectionSection';
 import { Card, CardContent } from '@/components/ui/card';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { useCatalogSeries, useCatalogMapping } from '@/hooks/useCatalog';
@@ -210,11 +209,7 @@ const AnimeDetail = () => {
           </div>
         </div>
 
-        {/* Collection section */}
-        <div className="mb-6">
-          <CollectionSection anime={anime} />
-        </div>
-
+        {/* V1 has no library (RM58 call 2): the collection card (CollectionSection) left with /library */}
         {/* Episodes list */}
         <Card className="border-dashed">
           <div className="terminal-header">
