@@ -294,7 +294,7 @@ Numbered so I can answer by number. Each: what it is, where to see it, what chan
 | 7 | "yes whatever is best practice here" | the three tiers stand, with call 4's rule on independent sources in tier 2 |
 | 8 | "yes sure and if we have better automated systems and logic and validation in place then we did before yes we can revise this to better fit our standards but come up w best strategy here on how we carry forward" | yes; `G1` is amended as recommended, the strategy written with the build |
 | 9 | "the about page i want to rework completely so want to schedule a pass where we go throug hthat, but in the meantime yes can do what you propose jsut so we can follow policy guidaelines to be safe" | the three lines as proposed, now; a full rework of the About page goes to the roadmap as its own pass |
-| 10 | "what do you mean by this? like the same email account that is in use for the pages and data we scan? ..."; then, explained: "ok yes lets do a forwading address -- i think i am using [the address I use for all my websites, named in chat] ... can we do that as the address they see?" | yes: one contact address, the one I named in chat, held in an env value that I set (the env file here, the functions' secrets in Supabase), read by one shared function on every request; the address is written in no file git takes |
+| 10 | "what do you mean by this? like the same email account that is in use for the pages and data we scan? ..."; then, explained: "ok yes lets do a forwading address -- i think i am using [the address I use for all my websites, named in chat] ... can we do that as the address they see?" | yes: one contact address, the one I named in chat, held in an env value that I set (the env file here, the functions' secrets in Supabase), read by one shared function on every request; the address is written in no file git takes. The value's name is `INGEST_CONTACT` (`.env.example` names it), in `.env.ingest` on each machine and in the refresh functions' secrets in Supabase; until wave 4's build reads it, setting it changes nothing |
 | 11 | "yes im logged into lovable now let mw know what we can do to confirm or figure out" | the session reads my Lovable project in my Chrome, read-only |
 | 12 | "yes sounds good" | one census run now; the census's write moves to a healer in wave 4 |
 | 13 | "yes"; then: "for the message to fandom we dont need to send a message dont worry about that it wont be an issue yet ... if we have my contact they can email me if so" | Fandom gets its roster row as a cited research source, read at today's pace through its API, the requests carrying my contact (call 10); no letter; nothing scheduled is built on it. Re-opened the day a scheduled read is wanted |
@@ -334,7 +334,8 @@ and AFG differ: what the class counts is read in wave 4, with the census fixes.
 - The Lovable copy is not live: `mangamapper.lovable.app`, the project's only address (no custom domain is
   connected), answers 404 "Project not found" (read 2026-12-12 21:28). Lovable's dashboard still labels the
   project Published; the session did not press Publish to look for an unpublish, since it could not tell
-  from the page that the press would only open a menu. Clearing the label is a click of mine
+  from the page that the press would only open a menu. I looked myself the same evening: the address is not
+  live and the unpublish button is greyed out. Nothing to do
 - The Supabase command on sean-m1 is signed in and linked to the project: `supabase functions list` answers.
   All five functions carry one update time, 2026-12-11 07:56:57 UTC, 21 seconds after `cb83c749` was
   committed (the push of 2026-12-08 was followed in 18). Our own deploy route needs no new sign-in
