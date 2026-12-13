@@ -1,0 +1,27 @@
+files read {'scripts/ingest/research': 763, 'docs': 510}
+hosts 193 mentions 11959
+host naruto.fandom.com total 752 research 739 docs 13
+host dragonball.fandom.com total 665 research 646 docs 19
+host rezero.fandom.com total 612 research 612 docs 0
+host onepiece.fandom.com total 406 research 388 docs 18
+host gintama.fandom.com total 372 research 372 docs 0
+host dgrayman.fandom.com total 351 research 351 docs 0
+host record-of-ragnarok.fandom.com total 342 research 342 docs 0
+host hokuto.fandom.com total 302 research 302 docs 0
+host kinnikuman.fandom.com total 281 research 272 docs 9
+host tensura.fandom.com total 281 research 281 docs 0
+host reborn.fandom.com total 266 research 266 docs 0
+host ranma.fandom.com total 250 research 249 docs 1
+host kingdom.fandom.com total 244 research 244 docs 0
+host myheroacademia.fandom.com total 234 research 234 docs 0
+host dragonquest.fandom.com total 221 research 221 docs 0
+host sailormoon.fandom.com total 207 research 207 docs 0
+host toarumajutsunoindex.fandom.com total 200 research 190 docs 10
+host toriko.fandom.com total 198 research 198 docs 0
+host kenshin.fandom.com total 181 research 180 docs 1
+host beelzebub.fandom.com total 180 research 180 docs 0
+host hunterxhunter.fandom.com total 166 research 166 docs 0
+host beastars.fandom.com total 165 research 165 docs 0
+host ccsakura.fandom.com total 164 research 164 docs 0
+host sketdance.fandom.com total 163 research 163 docs 0
+host nanatsu-no-taizai.fandom.com total 160 research 160 docs 0

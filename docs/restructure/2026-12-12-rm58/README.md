@@ -160,8 +160,9 @@ checker's `verdicts.jsonl` passed `tools/verdictcheck.py`, run by the checker an
 - A checker reported that its read of two fetch files printed the contact address into its own tool output:
   the privacy hook does not catch every read, and the brief named one file where there are at least three.
 
-A fifteenth worker, O, was added on my ask during wave 2 (Fandom as a named source, `briefs.md`): its folder
-lands with wave 3.
+A fifteenth worker, O, was added on my ask during wave 2 (Fandom as a named source, `briefs.md`), on Opus 5.5
+with the browser tools: 66 rows, 29 calls, 160k tokens, 31 requests to Fandom. Its report is `O/findings.md`;
+no checker has read its rows, and `ANSWERS.md` call 13 says so.
 
 ## Wave 3: the answers and my calls
 

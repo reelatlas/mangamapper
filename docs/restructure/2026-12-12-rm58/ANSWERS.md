@@ -47,8 +47,8 @@ verdicts in `checks/`. Nothing in the data, the schema or the crons has changed.
 - Against the ledger: the anchor sync dismisses every open AFG flag for its page (`G1`: only a person
   closes a flag); an AFG volume boundary is saved with no label, so it reads as Wikipedia's and the next
   Wikipedia backfill deletes it
-- Fandom's wikis carry much of the anchor research (thousands of citations) and have no row in the source
-  roster and no terms on record: worker O is reading both (call 13)
+- Fandom's wikis carry much of the anchor research (193 wikis, 11,959 citations) and have no row in the
+  source roster; their terms forbid automated access without written permission (call 13)
 
 ### 3. The pulls and the crons: what may overwrite what
 
@@ -250,8 +250,24 @@ Numbered so I can answer by number. Each: what it is, where to see it, what chan
 ### 13. Fandom as a named source
 
 - My words, 2026-12-12: "maybe we need to evaluate if it is a good source and how we can use it and give it
-  its place". My go is given; worker O is on it
-- Its API answers a plain program; its pages do not
+  its place". Worker O read it (`O/findings.md`, 66 rows; no checker has read them; the four terms quotes
+  were read by the session in O's rows, each proven against the page's text saved from my Chrome)
+- What it is today: the research cites 193 Fandom wikis 11,959 times (naruto 752, dragonball 665, rezero 612,
+  onepiece 406, gintama 372), read through each wiki's API, by the research definition's own rule
+- Its license fits a citation: the text is CC BY-SA, reuse is allowed with a link to the article, and a link
+  is what each citation already carries. Some wikis carry a non-commercial license: each is checked
+- Its terms do not fit a scheduled program: "not use any robot, spider, scraper or other automated means to
+  access the Services for any purpose without our express written permission"; and no use of the content
+  "for the development of any software program" without written consent. The terms never name the API,
+  which answered all 27 plain requests; Fandom's own pages say nothing on a read rate
+- The wikis are not alike: of five read, four hold the chapters an episode adapts in four different fields
+  and one does not; none shares a field for canon or filler. Each wiki would need its own reader
+- Recommended: (a) Fandom gets its row in the source roster as what it is, a cited research source, read
+  one page at a time through the API, never a writer; (b) I write to Fandom and ask about read-only API use
+  for research and for a scheduled look-back, the session drafting it for my eye; (c) no scheduled read and
+  no cross-check is built before their answer; each wiki's own database dump is the route to ask about
+- What only I can weigh: whether the research keeps reading Fandom as it does while the question is out.
+  The session's recommendation is yes, at today's pace. Not legal advice
 
 ### 14. Names
 

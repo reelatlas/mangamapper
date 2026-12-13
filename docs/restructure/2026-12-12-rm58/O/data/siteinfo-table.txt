@@ -1,0 +1,6 @@
+host community.fandom.com sitename Community Central generator MediaWiki 1.43.12 pages 1879004 articles 45144 activeusers 2538 license CC-BY-SA https://www.fandom.com/licensing
+host naruto.fandom.com sitename Narutopedia generator MediaWiki 1.43.12 pages 241085 articles 8041 activeusers 82 license CC-BY-SA https://www.fandom.com/licensing
+host dragonball.fandom.com sitename Dragon Ball Wiki generator MediaWiki 1.43.12 pages 327078 articles 9616 activeusers 151 license CC-BY-SA https://www.fandom.com/licensing
+host onepiece.fandom.com sitename One Piece Wiki generator MediaWiki 1.43.12 pages 297419 articles 8185 activeusers 247 license CC-BY-SA https://www.fandom.com/licensing
+host rezero.fandom.com sitename Re:Zero Wiki generator MediaWiki 1.43.12 pages 55434 articles 1897 activeusers 34 license CC-BY-SA https://www.fandom.com/licensing
+host gintama.fandom.com sitename Gintama Wiki generator MediaWiki 1.43.12 pages 13992 articles 1872 activeusers 5 license CC-BY-SA https://www.fandom.com/licensing
