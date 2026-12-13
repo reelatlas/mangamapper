@@ -503,6 +503,23 @@ data = {'read': L['data']['read'] if 'data' in L else '2026-12-13', 'sections': 
         'looks': looks, 'faults': faults, 'calls': calls, 'call_tally': dict(call_tally), 'research': research, 'sites': sites,
         'totals': {'episodes': len(T['episodes']), 'series': len(T['series']), 'works': len(T['works']), 'notes': len(T['annotations']), 'positions': len(T['anchors'])}}
 data['read'] = '2026-12-13'
+# the 28 questions as data, with the values the calls added since the labels page, for the builds that follow
+AGREED_SINCE = [
+    ['Type', 'No type', 'A recap with nothing new: the Type is empty, allowed only when the Format is Recap', 'call 15'],
+    ['Source type', 'Manhua', 'A Chinese comic', 'call 14'], ['Source type', 'Doujinshi', 'A self-published comic', 'call 14'],
+    ['Source type', 'Web novel', 'A novel published online', 'call 14'], ['Source type', 'Novel', 'A novel', 'call 14'],
+]
+NEW_QUESTIONS = [{'block': 'Material that is not in the source', 'name': 'Placed outside the story', 'many': 'When it applies, on an anime-first series',
+                  'answers': 'Who placed a Filler episode outside the story its creators tell?', 'said': 'New, from call 8. Nothing stored today',
+                  'values': [['By the creator', 'The creator says it stands outside the main line. Paranoia Agent 8 to 10'], ['By the studio', 'The studio says so'], ['By the fans', 'Read as filler by viewers and critics, with nothing from the makers']]}]
+out = []
+for b in structure:
+    for f in b['fields']:
+        out.append({'block': b['title'], 'name': f['name'], 'many': f['many'], 'answers': f['answers'], 'said': f['said'], 'today': f['today'],
+                    'values': [[v[0], v[1], 'labels page'] for v in f['values']] + [[v, m, c] for q, v, m, c in AGREED_SINCE if q == f['name']]})
+for q in NEW_QUESTIONS:
+    out.append({**q, 'today': [], 'values': [[v[0], v[1], 'call 8'] for v in q['values']]})
+(HERE / 'structure.json').write_text(json.dumps({'settled': '2026-12-13', 'retired_since': [['Source type', 'other', 'call 14: a source kind the list lacks is flagged for a ruling']], 'questions': out}, indent=1, ensure_ascii=False) + '\n')
 with open(HERE / 'map.jsonl', 'w') as f:
     for r in rows:
         f.write(json.dumps(r, ensure_ascii=False) + '\n')
