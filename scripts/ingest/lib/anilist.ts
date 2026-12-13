@@ -2,27 +2,33 @@
 // permanent — see docs/data-pipeline.md §1). Batches 50 media per request via
 // id_in, so a full catalog sweep is ~8 requests.
 
+import { request } from './request';
+
 const ANILIST_URL = 'https://graphql.anilist.co';
 const PACE_MS = 2200; // ~27 req/min ceiling, under the 30 limit
 
 let lastRequest = 0;
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
-
-async function gql<T>(query: string, variables: Record<string, unknown>): Promise<T> {
+const pace = async () => {
   const wait = lastRequest + PACE_MS - Date.now();
   if (wait > 0) await sleep(wait);
   lastRequest = Date.now();
+};
 
-  const res = await fetch(ANILIST_URL, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-    body: JSON.stringify({ query, variables }),
-  });
-  if (res.status === 429) {
-    const retryAfter = Number(res.headers.get('retry-after')) || 60;
-    await sleep(retryAfter * 1000 + 500);
-    return gql(query, variables);
-  }
+// G16: through lib/request.ts — the User-Agent with my contact (b-2: none was sent
+// before 2026-12-12), a timeout, and a 429 waited out (Retry-After, else 60 s) a
+// capped number of times, then a RefusedError (it retried without end before).
+// The pace runs before every attempt. A query is a read, so a retry is safe.
+async function gql<T>(query: string, variables: Record<string, unknown>): Promise<T> {
+  const res = await request(
+    ANILIST_URL,
+    {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({ query, variables }),
+    },
+    { beforeAttempt: pace },
+  );
   if (!res.ok) throw new Error(`AniList ${res.status}: ${(await res.text()).slice(0, 200)}`);
   const body = (await res.json()) as { data?: T; errors?: { message: string }[] };
   if (body.errors?.length) throw new Error(`AniList GraphQL: ${body.errors[0].message}`);

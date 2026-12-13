@@ -5,6 +5,7 @@
 
 import { db, fileFlag } from './db';
 import { searchAnime } from './anilist';
+import { request } from './request';
 
 const ANIFILLER_RAW = 'https://raw.githubusercontent.com/AniraTeam/AniFiller/main/data/shows';
 
@@ -36,9 +37,8 @@ async function fromSourceMap(slug: string): Promise<MatchResult | null> {
 // AniList/MAL ids. Unlicensed, so we use ONLY the id mapping (a fact), never
 // its episode data — our AFL scrape is the data source.
 async function fromAniFillerSeed(slug: string): Promise<{ anilistId: number; malId: number | null } | null> {
-  const res = await fetch(`${ANIFILLER_RAW}/${slug}.json`, {
-    headers: { 'User-Agent': 'mangaMapper/0.1 (ingest; contact: seanreedux@gmail.com)' },
-  });
+  // G16: through lib/request.ts (the User-Agent with my contact, a timeout, a refusal waited out)
+  const res = await request(`${ANIFILLER_RAW}/${slug}.json`);
   if (res.status === 404) return null;
   if (!res.ok) throw new Error(`AniFiller seed fetch (${slug}): ${res.status}`);
   const json = (await res.json()) as { mappings?: { anilist_id?: number; mal_id?: number } };

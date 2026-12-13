@@ -4,8 +4,11 @@
 // deterministically. Volume N spans [its first start .. next volume's first
 // start - 1]; the final (ongoing) volume stays open-ended.
 
+import { request, RefusedError } from './request';
+
 const WIKI_API = 'https://en.wikipedia.org/w/api.php';
-const UA = 'mangaMapper/0.1 (ingest; contact: seanreedux@gmail.com)';
+/** G16: MediaWiki's maxlag etiquette — every API request asks to be refused while replica lag passes 5 s */
+export const WIKI_MAXLAG = '5';
 
 export interface WikiVolume {
   volume: number;
@@ -85,11 +88,25 @@ export function boundariesWithDrops(volumes: WikiVolume[]): {
   };
 }
 
-async function wikiGet(params: Record<string, string>): Promise<unknown> {
-  const qs = new URLSearchParams({ format: 'json', formatversion: '2', ...params });
-  const res = await fetch(`${WIKI_API}?${qs}`, { headers: { 'User-Agent': UA } });
+/** MediaWiki answers a maxlag refusal with a 200 whose `MediaWiki-API-Error` header (and body error code) is `maxlag`. */
+export async function isMaxlag(res: Response): Promise<boolean> {
+  if (res.headers.get('mediawiki-api-error') === 'maxlag') return true;
+  if (!(res.headers.get('content-type') ?? '').includes('json')) return false;
+  const body = (await res.clone().json().catch(() => null)) as { error?: { code?: string } } | null;
+  return body?.error?.code === 'maxlag';
+}
+
+// G16 (b-49): through lib/request.ts with maxlag=5; a maxlag error, a 429 or a
+// 503 is waited out (Retry-After, which MediaWiki sends with maxlag), then thrown
+// as a RefusedError. Exported for its case.
+export async function wikiGet(params: Record<string, string>, opts: Parameters<typeof request>[2] = {}): Promise<unknown> {
+  const qs = new URLSearchParams({ format: 'json', formatversion: '2', ...params, maxlag: WIKI_MAXLAG });
+  const url = `${WIKI_API}?${qs}`;
+  const res = await request(url, {}, { refusal: isMaxlag, ...opts });
   if (!res.ok) throw new Error(`wikipedia ${res.status}`);
-  return res.json();
+  const body = (await res.json()) as { error?: { code?: string } };
+  if (body?.error?.code === 'maxlag') throw new RefusedError(url, res.status, 0, null);
+  return body;
 }
 
 async function prefixFamily(base: string): Promise<string[]> {

@@ -2800,13 +2800,13 @@ Every scrape-host fetch (AFL, AFG) sends If-None-Match / If-Modified-Since from 
 
 ### G16 · Etiquette is non-negotiable: delay, UA, credit
 
-AFL's robots.txt Crawl-delay: 10 is honored exactly as a 10 s per-host floor, and AFG gets the same courtesy; every request carries the identifying User-Agent with a contact address; AniList is paced at 2200 ms under its degraded 30/min limit with retry-after on 429; MangaUpdates is paced ~1.5 s and cached per its AUP with credit in the footer; AFL and AFG get a credits line. Scraping happens only in ingestion, never on a user path. Intervals are FIXED and open — randomizing to obscure footprint is deliberately not done.
+AFL's robots.txt Crawl-delay: 10 is honored exactly as a 10 s per-host floor, and AFG gets the same courtesy; every request, from a script or an edge function, goes through the one request function (lib/request.ts), which carries the identifying User-Agent `mangaMapper/<version> (ingest; contact: <INGEST_CONTACT>)` with the contact read from the env name INGEST_CONTACT and typed in no file, and sends nothing when it is unset ("INGEST_CONTACT is not set"); every request has a timeout, and a 429 or a 503 waits Retry-After (60 s when absent) and retries a capped number of times, then reaches the caller as a refusal, never as "no data" (a batch stops there, the rest leading the next run); every Wikipedia API request sends maxlag=5 and waits out a maxlag error the same way; AniList is paced at 2200 ms under its degraded 30/min limit; MangaUpdates is paced ~1.5 s and cached per its AUP with credit in the footer; AFL and AFG get a credits line. Scraping happens only in ingestion, never on a user path. Intervals are FIXED and open — randomizing to obscure footprint is deliberately not done.
 
 *Why:* Openly polite is what keeps scrapers welcome; a server log identifies us on every request anyway, so stealth would hide nothing and cost goodwill.
 
-- ruled Sean 2026-08-22 (data-pipeline §4 "Etiquette (non-negotiable)"; §11 "On randomized intervals")
+- ruled Sean 2026-08-22 (data-pipeline §4 "Etiquette (non-negotiable)"; §11 "On randomized intervals"; the one request function, the contact from the env, timeouts and refusals: RM58 call 10 and fix 3 (my go, 2026-12-12))
 - layer **writer**
-- enforced: [lib/http.ts#politeFetch](../scripts/ingest/lib/http.ts) · [lib/anilist.ts#gql](../scripts/ingest/lib/anilist.ts) · [lib/mangaupdates.ts](../scripts/ingest/lib/mangaupdates.ts)
+- enforced: [lib/request.ts#request](../scripts/ingest/lib/request.ts) · [lib/http.ts#politeFetch](../scripts/ingest/lib/http.ts) · [lib/anilist.ts#gql](../scripts/ingest/lib/anilist.ts) · [lib/mangaupdates.ts](../scripts/ingest/lib/mangaupdates.ts) · [lib/wikipedia.ts#wikiGet](../scripts/ingest/lib/wikipedia.ts) · [lib/match.ts](../scripts/ingest/lib/match.ts)
 - **audit: none — automation backlog**
 - aliases: etiquette, scraping etiquette, crawl-delay, no randomized intervals
 - see: G15, G47

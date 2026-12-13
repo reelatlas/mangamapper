@@ -4,8 +4,13 @@
 // id). No verified bridge → no MU data (flag, don't guess).
 // MU AUP: cache aggressively (we do), credit MangaUpdates (footer, with
 // AFL/AFG), reasonable request spacing (we pace ~1.5s).
+// G16: both requests go through lib/request.ts (the User-Agent with my contact,
+// a timeout, a 429 / 503 waited out). A source still refusing throws a
+// RefusedError; null stays what it meant before: MU or MangaDex answered, and
+// there is nothing (b-38, b-42).
 
-const UA = 'mangaMapper/0.1 (ingest; contact: seanreedux@gmail.com)';
+import { request } from './request';
+
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 export interface MuBridge {
@@ -16,10 +21,7 @@ export interface MuBridge {
 
 // AniList manga id → MU id, verified through MangaDex's links block.
 export async function bridgeViaMangaDex(anilistMangaId: number, title: string): Promise<MuBridge | null> {
-  const res = await fetch(
-    `https://api.mangadex.org/manga?title=${encodeURIComponent(title)}&limit=10`,
-    { headers: { 'User-Agent': UA } },
-  );
+  const res = await request(`https://api.mangadex.org/manga?title=${encodeURIComponent(title)}&limit=10`);
   if (!res.ok) return null;
   const body = (await res.json()) as {
     data?: { id: string; attributes?: { links?: { al?: string; mu?: string } } }[];
@@ -50,8 +52,8 @@ export interface MuSeries {
 
 export async function fetchMuSeries(muSeriesId: number): Promise<MuSeries | null> {
   await sleep(1500);
-  const res = await fetch(`https://api.mangaupdates.com/v1/series/${muSeriesId}`, {
-    headers: { 'User-Agent': UA, Accept: 'application/json' },
+  const res = await request(`https://api.mangaupdates.com/v1/series/${muSeriesId}`, {
+    headers: { Accept: 'application/json' },
   });
   if (!res.ok) return null;
   const j = (await res.json()) as Record<string, unknown>;

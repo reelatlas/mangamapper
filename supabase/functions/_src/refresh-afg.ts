@@ -8,6 +8,7 @@
 import { db, startRun, finishRun, selectAll } from '../../../scripts/ingest/lib/db';
 import { AFG_BASE, parseAfgPage, parseContinua } from '../../../scripts/ingest/lib/afg';
 import { politeFetch } from '../../../scripts/ingest/lib/http';
+import { isRefusal } from '../../../scripts/ingest/lib/request';
 import { contentHash } from '../../../scripts/ingest/lib/hash';
 import { applyContinua, syncAnchors } from '../../../scripts/ingest/lib/anchors';
 import { slugify } from '../../../scripts/ingest/lib/slug';
@@ -45,6 +46,7 @@ async function run() {
     const reg = await selectAll<{ series_id: string; external_id: string }>('series_external_ids', 'series_id, external_id', (q) => q.eq('source', 'afg'));
     for (const r of reg) bySlug.set(r.external_id, r.series_id);
 
+    let refused = false;
     for (const s of batch) {
       try {
         const res = await politeFetch(`${AFG_BASE}/anime/${s.slug}/`, {
@@ -113,11 +115,15 @@ async function run() {
         }
       } catch (e) {
         notes.push(`${s.slug}: ${String(e).slice(0, 100)}`);
+        // G16 (b-29): a host still refusing after the waits is not asked for the next page; every page
+        // not reached keeps its old fetched_at, so it leads the next daily run (deferred, never skipped)
+        if (isRefusal(e)) { refused = true; break; }
       }
     }
 
-    await finishRun(runId, 'ok', counters, `edge afg refresh: batch of ${batch.length}`);
-    return { ok: true, batch: batch.length, ...counters, errors: notes };
+    const notReached = refused ? batch.length - counters.fetched : 0;
+    await finishRun(runId, 'ok', counters, `edge afg refresh: batch of ${batch.length}${refused ? `; REFUSED by the host, ${notReached} page${notReached === 1 ? '' : 's'} left for the next run (G16)` : ''}`);
+    return { ok: true, batch: batch.length, refused, ...counters, errors: notes };
   } catch (err) {
     await finishRun(runId, 'error', counters, String(err).slice(0, 300));
     return { ok: false, error: String(err).slice(0, 300), ...counters };

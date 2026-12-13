@@ -7,6 +7,7 @@
 import { db, startRun, finishRun, selectAll } from '../../../scripts/ingest/lib/db';
 import { AFL_BASE, parseShowPage } from '../../../scripts/ingest/lib/afl';
 import { politeFetch } from '../../../scripts/ingest/lib/http';
+import { isRefusal } from '../../../scripts/ingest/lib/request';
 import { stageAfl, resolveSeries } from '../../../scripts/ingest/lib/resolve';
 import { cronHandler } from '../../../scripts/ingest/lib/cron-auth';
 
@@ -40,6 +41,7 @@ async function run() {
       .slice(0, BATCH);
 
     let deferred = 0;
+    let refused = false;
     for (const s of batch) {
       if (Date.now() - t0 > TIME_BUDGET_MS) { deferred++; continue; }
       try {
@@ -71,11 +73,15 @@ async function run() {
         if (outcome === 'changed') await resolveSeries(runId, s.slug);
       } catch (e) {
         notes.push(`${s.slug}: ${String(e).slice(0, 100)}`);
+        // G16 (b-26): a host still refusing after the waits is not asked for the next page; every page
+        // not reached keeps its old fetched_at, so it leads the next hourly run (deferred, never skipped)
+        if (isRefusal(e)) { refused = true; break; }
       }
     }
 
-    await finishRun(runId, 'ok', counters, `edge afl refresh: batch of ${batch.length}${deferred ? `; ${deferred} DEFERRED to the next run (G58 time budget ${TIME_BUDGET_MS} ms)` : ''}`);
-    return { ok: true, batch: batch.length, deferred, ms: Date.now() - t0, ...counters, errors: notes };
+    const notReached = refused ? batch.length - counters.fetched : 0;
+    await finishRun(runId, 'ok', counters, `edge afl refresh: batch of ${batch.length}${deferred ? `; ${deferred} DEFERRED to the next run (G58 time budget ${TIME_BUDGET_MS} ms)` : ''}${refused ? `; REFUSED by the host, ${notReached} page${notReached === 1 ? '' : 's'} left for the next run (G16)` : ''}`);
+    return { ok: true, batch: batch.length, deferred, refused, ms: Date.now() - t0, ...counters, errors: notes };
   } catch (err) {
     await finishRun(runId, 'error', counters, String(err).slice(0, 300));
     return { ok: false, error: String(err).slice(0, 300), ...counters };

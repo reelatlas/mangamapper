@@ -12,6 +12,7 @@ import { fetchMuSeries, muHash } from '../../../scripts/ingest/lib/mangaupdates'
 import { contentHash } from '../../../scripts/ingest/lib/hash';
 import { applyMuFrontier, bestLatestKnown, crossCheckMangaStatus } from '../../../scripts/ingest/lib/mu-frontier';
 import { cronHandler } from '../../../scripts/ingest/lib/cron-auth';
+import { isRefusal } from '../../../scripts/ingest/lib/request';
 
 declare const Deno: {
   env: { get(k: string): string | undefined };
@@ -34,6 +35,7 @@ async function run() {
     const cutoff = Date.now() - STALE_MS;
     const batch = (staged ?? []).filter((r) => new Date(r.fetched_at).getTime() < cutoff).slice(0, BATCH);
 
+    let refused = false;
     for (const row of batch) {
       try {
         const mu = await fetchMuSeries(row.mu_series_id);
@@ -75,11 +77,15 @@ async function run() {
         }
       } catch (e) {
         notes.push(`mu:${row.mu_series_id}: ${String(e).slice(0, 100)}`);
+        // G16 (b-38): MU still refusing after the waits is a refusal, not a missing series; the rows not
+        // reached keep their old fetched_at, so they lead the next daily run
+        if (isRefusal(e)) { refused = true; break; }
       }
     }
 
-    await finishRun(runId, 'ok', counters, `edge mu refresh: batch of ${batch.length}`);
-    return { ok: true, batch: batch.length, ...counters, errors: notes };
+    const notReached = refused ? batch.length - counters.fetched : 0;
+    await finishRun(runId, 'ok', counters, `edge mu refresh: batch of ${batch.length}${refused ? `; REFUSED by MangaUpdates, ${notReached} row${notReached === 1 ? '' : 's'} left for the next run (G16)` : ''}`);
+    return { ok: true, batch: batch.length, refused, ...counters, errors: notes };
   } catch (err) {
     await finishRun(runId, 'error', counters, String(err).slice(0, 300));
     return { ok: false, error: String(err).slice(0, 300), ...counters };

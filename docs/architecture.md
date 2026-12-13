@@ -175,6 +175,18 @@ Three lanes carry airing shows, all on the crons (`docs/runbook.md`):
   changelog §12.161's added line.
 - **Secrets for scripts**: `SUPABASE_URL` + `SUPABASE_SECRET_KEY` from the
   gitignored `.env.ingest`; no AniList/AFL/AFG credentials exist at all.
+- **Every request to a source** (2026-12-12, RM58 call 10 and fix 3; `G16`)
+  goes through `lib/request.ts#request`, in a script and in an edge
+  function alike: the User-Agent `mangaMapper/<version> (ingest; contact:
+  …)` with the contact read from `INGEST_CONTACT` (in `.env.ingest`, and as
+  a function secret under the same name, set by me; typed in no file), a
+  timeout on every attempt, and a 429 or 503 (MediaWiki's `maxlag` too)
+  waited out by Retry-After a capped number of times, then thrown as a
+  `RefusedError`. Unset, no request is sent ("INGEST_CONTACT is not set"),
+  so a function deployed without the secret fetches nothing. The callers'
+  pacing (the 10 s host floor, AniList's 2200 ms) runs before every
+  attempt; a runner that meets a refusal stops its batch, and the rows not
+  reached lead the next run.
 - **Supabase management access** (as of 2026-08-18, sean-m1): the Supabase
   CLI's management token is held in the macOS keychain, service "Supabase
   CLI" (go-keyring-base64); never in the repo.
