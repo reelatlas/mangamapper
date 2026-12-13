@@ -167,6 +167,9 @@ describe('G1 as amended / call 8: a writer resolves only the flags whose conditi
     expect(heldFlagAction([open], held)).toEqual({ file: false, update: null, supersede: [] });
     expect(heldFlagAction([{ ...open, detail: { condition: ANCHORS_HELD, episodes: [5, 6] } }], held)).toEqual({ file: false, update: 1, supersede: [] });
     expect(heldFlagAction([{ ...open, status: 'dismissed' }], held)).toEqual({ file: false, update: null, supersede: [] });
+    expect(heldFlagAction([{ ...open, status: 'confirmed' }], held)).toEqual({ file: false, update: null, supersede: [] });
+    // round 3, item 4: a flag code resolved never silences one: held, resolved, held again is flagged again
+    expect(heldFlagAction([{ ...open, status: 'resolved' }], held)).toEqual({ file: true, update: null, supersede: [] });
     expect(heldFlagAction([], [])).toEqual({ file: false, update: null, supersede: [] });
   });
   it('round 2, item 2: a gate that was not tested (null) leaves its flag open', () => {
@@ -286,6 +289,19 @@ describe('round 2, item 3: the held flag is filed before the first write, on eve
     const held = openFlags(h.fake, ANCHORS_HELD);
     expect(held).toHaveLength(1);
     expect(held[0].detail.episodes).toEqual([12, 13]);
+  });
+});
+
+describe('round 3, item 4: a row held, resolved and held again has an open flag', () => {
+  it('the page charts ep 12 again (flag resolved), then drops it again: one open held flag names it', async () => {
+    const p11 = { episodes: [...page10.episodes, ep(11, [21, 22]), ep(12, [23, 24])] };
+    h.fake = world({ chapter_anchors: [afgRow(12, 24)] });
+    h.fake.rows('episodes').push({ series_id: SID, number: 11, type: 'canon' }, { series_id: SID, number: 12, type: 'canon' });
+    await syncAnchors(1, SID, SID, page10); // ep 12 not on the page: held
+    await syncAnchors(2, SID, SID, p11); // charted again: written, flag resolved
+    expect(openFlags(h.fake, ANCHORS_HELD)).toEqual([]);
+    await syncAnchors(3, SID, SID, page10); // dropped again (ep 11, written in run 2, with it)
+    expect(openFlags(h.fake, ANCHORS_HELD).map((f) => f.detail.episodes)).toEqual([[11, 12]]);
   });
 });
 

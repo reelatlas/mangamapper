@@ -781,7 +781,8 @@ export function flagsNoLongerHolding(open: readonly FlagRow[], tested: AfgTested
 }
 
 /** What the held flag of a slug needs (round 2, items 3 and 10): one open flag per slug, updated in place when the held
- *  rows change; none filed when nothing is held, or when Sean already closed a flag that lists exactly these rows. */
+ *  rows change; none filed when nothing is held, or when Sean already closed (dismissed or confirmed) a flag that lists
+ *  exactly these rows. */
 export function heldFlagAction(flags: readonly FlagRow[], held: readonly AnchorDrop[]): { file: boolean; update: number | null; supersede: number[] } {
   const mine = flags.filter((f) => f.detail?.condition === ANCHORS_HELD).sort((x, y) => x.id - y.id);
   const open = mine.filter((f) => (f.status ?? 'open') === 'open');
@@ -791,7 +792,10 @@ export function heldFlagAction(flags: readonly FlagRow[], held: readonly AnchorD
     const [first, ...rest] = open;
     return { file: false, update: sameEpisodes(first, eps) ? null : first.id, supersede: rest.map((f) => f.id) };
   }
-  return { file: !mine.some((f) => sameEpisodes(f, eps)), update: null, supersede: [] };
+  // only a flag Sean closed (dismissed or confirmed) silences a later one for the same rows; a flag code closed as
+  // `resolved` never does: a row held, resolved and held again is flagged again (round 3, item 4)
+  const closedBySean = mine.filter((f) => f.status === 'dismissed' || f.status === 'confirmed');
+  return { file: !closedBySean.some((f) => sameEpisodes(f, eps)), update: null, supersede: [] };
 }
 
 const readFlags = async (key: string, source: string, kind?: string): Promise<FlagRow[]> => {
