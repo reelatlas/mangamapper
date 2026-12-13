@@ -18,6 +18,7 @@ import { findChapterPages, fetchWikitext, parseVolumes, boundariesWithDrops, typ
 import { contentHash } from './lib/hash';
 import { db, selectAll, startRun, finishRun, fileFlagOnce } from './lib/db';
 import { toRuledChapter } from './lib/rulings/chapter-spaces';
+import { boundariesBesideHeld, closeLastWikiVolume, fileFlagByCondition } from './lib/anchors';
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
@@ -181,13 +182,16 @@ async function main() {
         // which Wikipedia only lists in Viz's restarted numbering) close the
         // last wiki volume at their first chapter − 1 — an open-ended wiki
         // row would otherwise swallow every later chapter in chToVol
-        const laterRows = await selectAll<{ volume: number; chapter_start: number }>('volume_boundaries', 'volume, chapter_start', (q) => q.eq('manga_anilist_id', mangaId).neq('source', 'wikipedia'));
+        // the rows of other sources (research, the AFG continua: RM58 fix 2) are never this script's to delete
+        const laterRows = await selectAll<{ volume: number; chapter_start: number; chapter_end: number | null; source: string }>('volume_boundaries', 'volume, chapter_start, chapter_end, source', (q) => q.eq('manga_anilist_id', mangaId).neq('source', 'wikipedia'));
         const lastWiki = bounds[bounds.length - 1];
-        const later = laterRows.filter((r) => r.volume > lastWiki.volume).map((r) => r.chapter_start);
-        if (later.length && (lastWiki.chapterEnd == null || lastWiki.chapterEnd >= Math.min(...later))) lastWiki.chapterEnd = Math.min(...later) - 1;
+        // only an open end is closed by a later row; a stated end is never rewritten, and a later row that starts inside
+        // the last Wikipedia volume closes nothing and is flagged with the disagreements below (RM58 round 3, item 5)
+        const closed = closeLastWikiVolume(lastWiki, laterRows);
+        lastWiki.chapterEnd = closed.chapterEnd;
         await db.from('volume_boundaries').delete().eq('manga_anilist_id', mangaId).eq('source', 'wikipedia');
         // N35 sourceShifts (2026-09-02): en-WP's list numbering converted into the ruled (printed) space before the rows land
-        const rows = bounds.map((b) => ({
+        const parsedRows = bounds.map((b) => ({
           manga_anilist_id: mangaId,
           volume: b.volume,
           chapter_start: toRuledChapter(t.seriesId, 'wikipedia', b.chapterStart, 'start') ?? b.chapterStart,
@@ -195,6 +199,20 @@ async function main() {
           source: 'wikipedia',
           source_page: pages[0],
         }));
+        // a volume another source holds keeps that row; a disagreeing Wikipedia row is flagged, never written over it
+        const { insert: rows, disagree } = boundariesBesideHeld(parsedRows, laterRows);
+        if (disagree.length || closed.conflicts.length) {
+          // keyed by its own condition (fileFlagByCondition): the open volumes-staleness flag on the same key and kind
+          // (lib/anchors.ts syncAnchors) can no longer hide it
+          await fileFlagByCondition(runId, `manga:${mangaId}`, 'wikipedia', 'count_mismatch', {
+            condition: 'boundary_disagrees',
+            title: t.title,
+            disagree: disagree.map((d) => ({ volume: d.wiki.volume, wikipedia: { chapter_start: d.wiki.chapter_start, chapter_end: d.wiki.chapter_end }, [d.held.source]: { chapter_start: d.held.chapter_start, chapter_end: d.held.chapter_end } })),
+            inverted: closed.conflicts.map((r) => ({ volume: r.volume, [r.source]: { chapter_start: r.chapter_start, chapter_end: r.chapter_end }, wikipediaLastVolume: { volume: lastWiki.volume, chapter_start: lastWiki.chapterStart } })),
+            note: 'Wikipedia volume boundaries disagree with a boundary of another source (the same volume, or a later volume starting inside Wikipedia\'s last) — that row kept, verify which edition',
+          });
+          counters.flagged++;
+        }
         for (let i = 0; i < rows.length; i += 500) {
           const { error } = await db.from('volume_boundaries').insert(rows.slice(i, i + 500));
           if (error) throw new Error(error.message);

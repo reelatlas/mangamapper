@@ -241,7 +241,7 @@ Ops:
   healers), `mu` (refresh-mu) and `discovery` (refresh-discovery), the last
   two since 2026-12-12 (RM58 fix 7; before, they ran as `resolve` and
   `anilist`, told apart by the note).
-- `ingest_flags` — kind, detail jsonb, status (open/confirmed/dismissed) — the confirm queue.
+- `ingest_flags` — kind, detail jsonb, status (open/confirmed/dismissed/resolved) — the confirm queue. `confirmed` and `dismissed` are Sean's; `resolved` is code's, for a flag whose own condition was tested again and no longer holds (`G1`, 2026-12-12: `lib/anchors.ts#resolveAfgFlags`). A writer never dismisses.
 - `series_ledger` — the tombstone ledger (`P40`): every series row's creation and deletion, written by triggers the application cannot skip; service-role only.
 
 Application (pre-pipeline, user-scoped):

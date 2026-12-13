@@ -16,7 +16,7 @@
 
 ## Family strip — one line per rule
 
-**A — Anchors & position** (45)
+**A — Anchors & position** (46)
 - `A1` Filler / anime-only rows never carry anchors — aka `invariant 6`, `hard invariant 6`, `A1 rule`, `filler rows never carry anchors`
 - `A2` Cameo / sliver borrowings are never anchors — aka `A2/A3`, `cameo rule`, `cameo/sliver borrowings`, `A2/A3 rejected-as-anchors`
 - `A3` Exact per-episode adaptation always becomes an anchor — aka `GTO lesson`, `GTO 20/21 lesson`, `rearranged-zone rule`, `rearranged zones`
@@ -62,6 +62,7 @@
 - `A45` Retired annotations: a refuted fact is retired by ruling — aka `retired annotations`, `RETIRED_ANNOTATIONS`, `annotation retirement`, `annotation-delete shape`, `annotation deletion`, `annotation_retired_standing`, `retire an annotation`
 - `A46` Positions on a parallel series are correspondence — aka `correspondence`, `correspondence not adaptation`, `series_arcs`, `episode_correspondence`, `RULED_ARCS`, `RULED_CORRESPONDENCE`, `arcs partition`, `aligned divergent anime_only manga_only`, `no anchors on a parallel series`, `parallel_has_anchor`, `arcs_not_partition`, `correspondence_incomplete`, `correspondence_invalid`, `the L-P queue`, `two views one table`, `honest dash on a parallel series`
 - `A47` End-side sliver: an END never advances on an owned tail — aka `END-side sliver`, `end sliver`, `owned tail`, `tail sliver`, `the A10 twin`, `sliverEnd`, `end_sliver_mismatch`, `END does not advance on a tail`, `trailing scrap`
+- `A48` A re-derive never removes a stored anchor without a flag — aka `no silent anchor removal`, `stop and list`, `held anchors`, `anchors_held`, `anchors_removed`, `RM58 call 5a`, `RM58 call 5b`, `the Shippuden 1-31 loss`, `RM68`
 
 **C — Continue-read regimes** (9)
 - `C1` C1: a mid-chapter ending continues in the straddled chapter — aka `C1 rule`, `mid-chapter straddle`, `mid-chapter END`, `straddled chapter`
@@ -655,17 +656,17 @@ One anchor per (series, episode). Tiers: manual/wiki (research) > afg-continua >
 
 ### A25 · Curated-consistency: derived rows never contradict a ruling
 
-A derived chart row whose chapter contradicts the ordering around any research-tier anchor — a chapter above a later curated anchor, or below an earlier one — is chart imprecision: the ruling wins and the derived row drops (equal chapters at different episodes are allowed). An existing curated value is never overwritten by a batch anchor that contradicts it without a ruling. Ruled rearrangements live as annotations, never as derived rows.
+A derived chart row whose chapter contradicts the ordering around any research-tier anchor — a chapter above a later curated anchor, or below an earlier one — is chart imprecision: the ruling wins and the derived row drops (equal chapters at different episodes are allowed). A curated anchor that is a ruled rearrangement — the back-jump (its chapter below the running maximum of the curated anchors before it, in episode order; a first or only curated anchor stays a limit), and its episode carries a `rearranged` or `graft` annotation, settled by a person or research (not the graft the chart sync records from AFG's bonus chapters), whose chapters name the anchor's chapter — is no ordering limit (A48). An existing curated value is never overwritten by a batch anchor that contradicts it without a ruling. Ruled rearrangements live as annotations, never as derived rows.
 
 *Why:* Boruto ep 219: a chart row contradicted the curated ordering around a research anchor and was written anyway.
 
 - ruled session 2026-08-23 (data-pipeline §12.26 "curated-consistency precedence (Boruto ep-219 lesson)"; lib/anchors.ts syncAnchors)
 - layer **writer**
-- enforced: [lib/anchors.ts#syncAnchors](../scripts/ingest/lib/anchors.ts)
+- enforced: [lib/anchors.ts#planAnchorSync](../scripts/ingest/lib/anchors.ts) · [lib/anchors.ts#isRearrangementAnchor](../scripts/ingest/lib/anchors.ts)
 - **audit: none — automation backlog**
-- witnesses: boruto-naruto-next-generations
+- witnesses: boruto-naruto-next-generations, naruto-shippuden
 - aliases: curated-consistency, curated-consistency precedence, Boruto ep-219 lesson
-- see: A24, A19
+- see: A24, A19, A48
 
 ### A26 · MU pin redundancy keys on the pin episode
 
@@ -960,6 +961,20 @@ END (chapter_anchors.chapter) is the furthest mainline chapter the episode adapt
 - witnesses: orient, one-piece-log-fish-man-island-saga, d-gray-man, reborn, dragon-ball-z-kai, dragon-quest-the-adventure-of-dai
 - aliases: END-side sliver, end sliver, owned tail, tail sliver, the A10 twin, sliverEnd, end_sliver_mismatch, END does not advance on a tail, trailing scrap
 - see: A10, A4, A13, A44, C1, T28, P2, N22
+
+### A48 · A re-derive never removes a stored anchor without a flag
+
+A re-derive never removes a stored anchor without a flag that names it. syncAnchors compares the set it would write with the derived rows stored for the series (afg, afg-continua, mu; every column read): a stored afg row the new set does not replace is HELD — kept as stored, and the slug's one open flag (large_diff, condition anchors_held, updated in place as the held rows change) lists each with the filter that dropped it. A row is removed only on an episode typed filler (A1), ruled position-less (A44), or under a chart suppression (G26); a type that is none of canon, mixed or filler removes nothing and is held. The chart never takes an afg-continua row's episode, and takes a mu row's only with an anchors_replaced flag. Every flag a run owes (held, anchors_removed, anchors_replaced) is filed before its first write, with the whole row, so a throw later leaves nothing unnamed. A read the plan leans on that fails throws before any write; an episode read that succeeds with no rows (a canon-tier series, G52) proceeds with the alignment gate not tested, its flag left as it stands. applyContinua holds the same way: nothing is deleted before its gates pass; a path that returns without rewriting keeps the stored afg-continua row and names it (continua_held, resolved by the next apply); a moved frontier's old row and an afg or mu row it takes at the pin episode are named, whole, before the write. A held row's way out: the next sync that derives it again resolves the flag; a ruling (A44, G26) removes it with its flag. A ruled or researched back-jump — a curated anchor whose chapter falls below the running maximum of the curated anchors before it, whose episode carries a rearranged or graft annotation naming its chapter that a person or research settled (not one the chart sync recorded from AFG's bonus chapters) — is not an ordering limit for A25.
+
+*Why:* Naruto Shippuden eps 1-7, 9-27 and 29-31: a re-derive on 2026-09-11 deleted every afg row and the curated-consistency filter, tripped by the Kakashi Gaiden anchors on eps 119-120 (Part I chapters 241 and 244), refused to write the 29 back; no flag was filed and the census read the hole as research (RM58 E/findings.md). Kowloon Generic Romance ep 11 was lost the same way.
+
+- ruled Sean 2026-12-12 (docs/restructure/2026-12-12-rm58/wave4.md Lane B, calls 5a and 5b; E/findings.md)
+- layer **writer**
+- enforced: [lib/anchors.ts#planAnchorSync](../scripts/ingest/lib/anchors.ts) · [lib/anchors.ts#isRearrangementAnchor](../scripts/ingest/lib/anchors.ts) · [lib/anchors.ts#anchorsHeldDetail](../scripts/ingest/lib/anchors.ts) · [lib/anchors.ts#anchorsRemovedDetail](../scripts/ingest/lib/anchors.ts) · [lib/anchors.ts#anchorsReplacedDetail](../scripts/ingest/lib/anchors.ts) · [lib/anchors.ts#fileHeldFlag](../scripts/ingest/lib/anchors.ts) · [lib/anchors.ts#CONTINUA_HELD](../scripts/ingest/lib/anchors.ts) · [lib/anchors.test.ts#A48](../scripts/ingest/lib/anchors.test.ts)
+- **audit: none — automation backlog**
+- witnesses: naruto-shippuden, kowloon-generic-romance
+- aliases: no silent anchor removal, stop and list, held anchors, anchors_held, anchors_removed, RM58 call 5a, RM58 call 5b, the Shippuden 1-31 loss, RM68
+- see: A25, A1, A44, G1, G26, P8, P5
 
 ## C — Continue-read regimes
 
@@ -2627,15 +2642,16 @@ A TV_SHORT or ONA whose STAGED per-episode length is at most five minutes, reach
 
 ### G1 · The flag rule: nothing suspicious auto-applies
 
-Anything suspicious a writer meets — a parse-integrity failure, a taxonomy conflict, an ambiguous match, a suspiciously large diff, a refused frontier — is written to ingest_flags and the associated change is HELD; the previous data stands until Sean confirms or dismisses. A flag records the anomaly AND the proposed data (jsonb detail) so it can be ruled on later without re-scraping. Only a human closes a flag.
+Anything suspicious a writer meets — a parse-integrity failure, a taxonomy conflict, an ambiguous match, a suspiciously large diff, a refused frontier — is written to ingest_flags and the associated change is HELD; the previous data stands until Sean confirms or dismisses. A flag records the anomaly AND the proposed data (jsonb detail) so it can be ruled on later without re-scraping. A writer never dismisses a flag: a flag whose own condition is tested again and no longer holds is closed by code as `resolved`, a status of its own (lib/anchors.ts#resolveAfgFlags for the AFG chart sync), and only when that condition was truly tested in the run: a gate skipped leaves its flag open; confirmed and dismissed are Sean's alone.
 
-*Why:* Guessing is what the flag queue exists to prevent; every AFL/AFG/MU/Wikipedia hold below is an instance of this one rule.
+*Why:* Guessing is what the flag queue exists to prevent; every AFL/AFG/MU/Wikipedia hold below is an instance of this one rule. Amended 2026-12-12 (Sean, RM58 call 8): syncAnchors dismissed every open afg flag of a page after each sync, whatever its kind, so a writer was closing flags no one had read.
 
 - ruled Sean 2026-08-22 (data-pipeline §2 "The flag rule")
 - layer **writer**
-- enforced: [lib/db.ts#fileFlag](../scripts/ingest/lib/db.ts) · [lib/db.ts#FlagKind](../scripts/ingest/lib/db.ts)
+- enforced: [lib/db.ts#fileFlag](../scripts/ingest/lib/db.ts) · [lib/db.ts#FlagKind](../scripts/ingest/lib/db.ts) · [lib/anchors.ts#resolveAfgFlags](../scripts/ingest/lib/anchors.ts) · [lib/anchors.ts#flagsNoLongerHolding](../scripts/ingest/lib/anchors.ts) · [supabase/migrations/20261212120000_flag_status_resolved.sql](../supabase/migrations/20261212120000_flag_status_resolved.sql)
 - **audit: none — automation backlog**
 - aliases: flag rule, the flag rule, the confirm queue, nothing suspicious ever auto-applies
+- retired wording (P38): “Only a human closes a flag.”
 - see: G3, G4, G6, G8, G10, G11, G12, G13, G32, G41
 
 ### G3 · Recurring conditions flag once; only Sean dismisses
@@ -3394,13 +3410,13 @@ For a FINISHED manga with a known total, Wikipedia boundary rows past the total 
 
 ### V7 · Continua boundaries write absent-only
 
-A continua-derived volume boundary (continue-from volume's collected range) is written only when no boundary exists for that (manga, volume); an existing Wikipedia-staged boundary that disagrees is never overwritten — it files a count_mismatch flag ('verify which edition'). A continua pin with null volume writes no boundary.
+A continua-derived volume boundary (continue-from volume's collected range) is written only when no boundary exists for that (manga, volume); an existing Wikipedia-staged boundary that disagrees is never overwritten — it files a count_mismatch flag ('verify which edition'). A continua pin with null volume writes no boundary. The boundary is stored under source 'afg-continua', its own tier's name; volumes-backfill never deletes it, a Wikipedia row at its volume is not written over it, and a later held row closes Wikipedia's last volume only where its end is open, never into an inverted range and never over a stated end (each disagreement flags under its own condition, boundary_disagrees). Rows stored before 2026-12-12 under the default name are relabelled by heal-continua-boundary-source.ts where the staged continua proves them AFG's.
 
-*Why:* Wikipedia and manual research stay co-verifiers; AFG's volume range is a cross-check, not the volume source (§12.52: ok_full 234→231 was a class shuffle, not a regression).
+*Why:* Wikipedia and manual research stay co-verifiers; AFG's volume range is a cross-check, not the volume source (§12.52: ok_full 234→231 was a class shuffle, not a regression). Amended 2026-12-12 (RM58 fix 2): the insert named no source, so the column default stored it as wikipedia and the next volumes-backfill deleted it with the Wikipedia rows.
 
 - ruled Sean 2026-08-23 (data-pipeline §10 'AFG continua source (Sean's full-source ruling 2026-08-23)' (boundaries clause); §12.52)
 - layer **writer**
-- enforced: [lib/anchors.ts#applyContinua](../scripts/ingest/lib/anchors.ts)
+- enforced: [lib/anchors.ts#applyContinua](../scripts/ingest/lib/anchors.ts) · [lib/anchors.ts#CONTINUA_BOUNDARY_SOURCE](../scripts/ingest/lib/anchors.ts) · [lib/anchors.ts#boundariesBesideHeld](../scripts/ingest/lib/anchors.ts) · [volumes-backfill.ts#boundariesBesideHeld](../scripts/ingest/volumes-backfill.ts) · [volumes-backfill.ts#closeLastWikiVolume](../scripts/ingest/volumes-backfill.ts) · [heal-continua-boundary-source.ts#continuaBoundaryRelabels](../scripts/ingest/heal-continua-boundary-source.ts)
 - **audit: none — automation backlog**
 - aliases: boundaries write absent-only, continua boundary write
 - see: V5, V6, V8, AFG continua source, invariant 7
@@ -4514,6 +4530,8 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - anchored row-less episodes → `A42`
 - anchorless rows → `A44`
 - anchors never encode resume positions → `A32`
+- anchors_held → `A48`
+- anchors_removed → `A48`
 - anchorsReachEnd → `A37`
 - AniFiller seed → `I10`
 - AniList naming authority → `I7`
@@ -4989,6 +5007,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - healer-pagination trap → `P32`
 - healers idempotent → `P20`
 - healers idempotent + rostered → `P20`
+- held anchors → `A48`
 - held dispatch → `P13`
 - held verdict files → `P16`
 - HELD_FILES → `P16`
@@ -5193,6 +5212,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - no one-offs, ever → `P9`
 - no randomized intervals → `G16`
 - no script deletes a series → `P40`
+- no silent anchor removal → `A48`
 - no silent TODO → `P28`
 - no-instrument shape → `T31`
 - non-main entries carry the why → `N33`
@@ -5376,6 +5396,9 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - retiredPhrases → `P38`
 - retype stays research-tier → `T6`
 - REVIEWED_NUMBERED_SPECIALS → `N7`
+- RM58 call 5a → `A48`
+- RM58 call 5b → `A48`
+- RM68 → `A48`
 - RM9 → `P41`
 - routine deep skips locked → `P25`
 - row presence → `A42`
@@ -5555,6 +5578,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - stitched-series guard → `I34`
 - stitcher ownership → `I34`
 - stolen slug → `I14`
+- stop and list → `A48`
 - straddled chapter → `C1`
 - strict episode-cell parse → `G20`
 - structural hash → `G58`
@@ -5643,6 +5667,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - the score → `G60`
 - the second root → `I47`
 - the seed queue → `G60`
+- the Shippuden 1-31 loss → `A48`
 - the shorts gate → `I48`
 - the signing table → `I43`
 - the sitting recap → `I42`
@@ -5771,6 +5796,6 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 
 ## Scoreboard
 
-- rules: 294 (live 280, planned 7, superseded 7)
-- live data rules with no audit class (the automation backlog): 79
-- by layer: writer 150 · display 23 · both 35 · process 86
+- rules: 295 (live 281, planned 7, superseded 7)
+- live data rules with no audit class (the automation backlog): 80
+- by layer: writer 151 · display 23 · both 35 · process 86
