@@ -241,14 +241,29 @@ green within 24 minutes.
 
 - **Call 9 is held**, not built: the About page has no part that carries a link in a line, and a link style is a
   design call of mine. The page's list of features still names the library.
-- **Not pushed:** the merges of D, A and C sit on `main` locally and on the branch `wip-2026-12` on GitHub. They
-  change `scripts/ingest/lib/`, so they reach `main` with the bundles rebuilt once and three migrations applied
-  first (`ingest_runs` source names, `replace_series_relations`, and lane B's flag status), deployed by our own
-  command (call 11).
 - **The gate's log, 21:45 to 23:10:** 34 gates, 27 green. Of 7 red, 4 were a builder's first run in a worktree
   with no `.env` (the unit tests under `src/` need the two public values), 1 was lane E's check of a route it
   had just removed. The slot queue held two at a time: 13 gates waited, 142 s at most, 746 s in all; none failed
   under load.
+- **The deploy, by our own route (call 11, RM43), 2026-12-13 07:11 to 07:13 UTC.** In this order, each read back:
+  1. The bundles rebuilt once from lanes A, C and D as merged (`da93b71e`, restamped `a1185418`); the typed
+     contact address is gone from them (one address at the mail domain in each bundle before, none after); the
+     system census OK
+  2. The function secrets read by name: `INGEST_CONTACT` and `CRON_SECRET` are there
+  3. `supabase db push --remote --dry-run` named exactly two migrations (`ingest_runs` source names,
+     `replace_series_relations`); applied; the history reads level, 63 of 63
+  4. `supabase functions deploy --remote` for all five, at 07:12:14 UTC, with nothing pushed: each function's
+     version rose by one and its updated time reads 07:12:14. Our command deploys; no push did
+  5. One real call through the cron's own path (`select public.invoke_edge_refresh('refresh-mu')`): run 4116
+     opened under source `mu` (the new name), fetched 20 MangaUpdates rows about 1.6 s apart through the new
+     request function, and closed `ok` in 33 s, 0 changed, 0 flagged
+  6. `main` pushed at 07:13:16 UTC (`a1185418`). Read 8 and 23 seconds after the push, the functions still
+     stood at 07:12:14; read again later, all five had been deployed a second time at 07:13:41, 25 seconds after
+     the push, each version up by one more. So the deployer that follows a push is still connected and put the
+     same bytes out again. What is left of call 11 is mine: Lovable disconnected from Supabase and from GitHub,
+     after which a bundle change deploys only by our command
+- **Lane B is not in this deploy.** The anchor writer in production is the one from before: it still deletes
+  and re-inserts a series' derived anchors and dismisses the page's open flags. Its third round is running.
 - **What the briefs got wrong:** a fresh worktree has none of the ignored files (the kit's `orchestrate` §4 says
   so, and the brief did not act on it); `scripts/` was fenced whole for lane E; `lib/db.ts` was in no lane's
   table and two lanes needed it; a file tracked for the first time passed the gate untracked (`27175f73`).
