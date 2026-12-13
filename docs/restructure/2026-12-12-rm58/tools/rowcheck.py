@@ -11,7 +11,7 @@ Reads <folder>/rows.jsonl, one JSON object a line, with these keys:
   line    code, doc: the line the quote starts at; data, web: null
   quote   the exact words; "..." splits a quote into parts, each found in order
   saved   data: the file holding the output, in this folder; web: the saved page, or null when only the fetcher read it
-  read_by web only: "curl" or "fetcher"
+  read_by web only: "curl", "browser" (my Chrome, the page's text saved whole) or "fetcher"
   date    the day read, yyyy-mm-dd
   level   measured | reasoned | asserted
   check   what would confirm the row, for a checker
@@ -138,8 +138,8 @@ def main(folder):
             if kind == "web" and not re.match(r"https?://", row["source"]):
                 fail(n, f"a web row's source is a URL: {row['source']!r}")
                 continue
-            if kind == "web" and row.get("read_by") not in ("curl", "fetcher"):
-                fail(n, f"read_by {row.get('read_by')!r} is not curl or fetcher")
+            if kind == "web" and row.get("read_by") not in ("curl", "browser", "fetcher"):
+                fail(n, f"read_by {row.get('read_by')!r} is not curl, browser or fetcher")
                 continue
             if kind == "web" and not row["saved"]:
                 if row.get("read_by") != "fetcher":

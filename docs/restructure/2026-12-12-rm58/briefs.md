@@ -457,3 +457,51 @@ worker's report, its other files or its scripts.
    `verdictcheck`'s last two lines; your tool-call count; which corrected or wrong rows I should read for
    myself first; one line for anything you noticed beside the claims. No report file. Text I will read is in
    my voice ("I", "my rulings"), never "he".
+
+# RM58, a fifteenth worker, added in wave 2 on my ask: O, Fandom as a named source (question 2)
+
+My words, 2026-12-12: "fandom pages in general for like movies and shows and series can have really good info
+... maybe we need to evaluate if it is a good source and how we can use it and give it its place". Sent with the
+wave 1 shared blocks, whole. The ways in, proven the same hour: a Fandom wiki's `api.php` answers a plain
+program (200, JSON, `community.fandom.com`); a Fandom wiki's web page answers a script with a browser check
+(403, `anidb.fandom.com`) and opens in my Chrome.
+
+1. **Goal.** Set down what is needed to give Fandom's wikis their place as a source here: what Fandom's terms
+   and license ask of a program that reads its wikis and of a site that uses what it read; how its API may be
+   used; what a series' own wiki holds for our two facts (which chapters an episode adapts; whether an episode
+   is canon or filler) and how alike the wikis are in holding it; how this project's research uses Fandom
+   today; and what the page I linked, `MediaWiki:Gadgets-definition` on Community Central, is.
+2. **Ruled out.** Nothing edited, posted, enabled or changed on any wiki or in my account: no gadget switched
+   on, no preference touched, no sign-in or sign-out. No bulk pull: at most 60 requests to Fandom in all, two
+   seconds apart, one page a request. No recommendation of which place Fandom should take until the last five
+   lines.
+3. **Read.**
+   - Through the API, with `curl -s -A "rm58-reader"`, saved in `PAD/downloads/`: on
+     `https://community.fandom.com/api.php`, `action=parse&page=<title>&prop=wikitext&format=json` for
+     `MediaWiki:Gadgets-definition` and for Community Central's help pages on the API, on bots and automated
+     access, and on licensing (find their titles with `action=query&list=search`); and
+     `action=query&meta=siteinfo&siprop=general|statistics|rightsinfo`.
+   - Fandom's own terms: `https://www.fandom.com/terms-of-use` and `https://www.fandom.com/licensing`. Try each
+     once with `curl`. If it refuses, read it in my Chrome through Claude in Chrome (my go, given 2026-12-12,
+     covers reading Fandom's pages there): load the `mcp__claude-in-chrome__*` tools in one ToolSearch call,
+     confirm with `list_connected_browsers` that the browser is this computer's, work in one new tab of your
+     own, save each page's text whole to `PAD/downloads/<name>.txt` (`read_by: "browser"`), and close the tab
+     when done. A page that refuses there too is reported and left.
+   - Five series' wikis the research here cites most: `naruto`, `dragonball`, `onepiece`, `rezero` and
+     `gintama` (each `<name>.fandom.com/api.php`). For each: `siteinfo` (pages, active users, the license), and
+     the wikitext of one early episode's page, found by search, read for whether and how it states the
+     chapters the episode adapts (the field's own name) and anything on canon or filler.
+   - In `REPO`: `.claude/agents/research-agent.md`, whole (how research is told to reach Fandom, and the traps
+     on record); the count of mentions of each `*.fandom.com` host under `scripts/ingest/research/` and
+     `docs/`, by a script of yours (hosts and counts only); `docs/architecture.md` §1 and "Access";
+     `docs/runbook.md` §7.
+4. **Output**, in `PAD`: `rows.jsonl` (`q` is 2); `terms.jsonl`, one line a matter: `matter` (`automated
+   reading`, `rate`, `identification`, `bots`, `license of the text`, `facts and data`, `attribution`,
+   `commercial use`, `the API`, `other`), `says` (Fandom's words in short, or `null` when its pages do not
+   say), `rows`; `wikis.jsonl`, one line a wiki: `host`, `pages`, `active_users`, `license`, `episode_page`,
+   `chapters_field` (the field's name, or `null`), `type_field` (or `null`), `note`, `rows`; `use_today.jsonl`:
+   what the research definition says of Fandom, and the hosts with their counts; `gadgets.md`: what the
+   gadgets page is and whether anything in it bears on reading data, in ten lines. End the report with your
+   own estimate, marked as yours, in five lines: what each of three places would rest on (a cited research
+   source, as today; a cross-check a census reads on a schedule; a writer of stored values).
+5. **Budget.** 60 tool calls.

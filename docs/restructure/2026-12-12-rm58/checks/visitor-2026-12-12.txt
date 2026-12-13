@@ -1,0 +1,18 @@
+ingest_fractionals 206 rows 1 of 54 columns: series_id,position,title,air_date,note,fetche
+ingest_flags 200 rows 0 of 0 
+ingest_runs 200 rows 0 of 0 
+ingest_afg_pages 200 rows 0 of 0 
+ingest_afl_shows 200 rows 0 of 0 
+ingest_anilist_media 200 rows 0 of 0 
+ingest_mangaupdates 200 rows 0 of 0 
+ingest_wikipedia_chapters 200 rows 0 of 0 
+ingest_anilist_rankings 200 rows 0 of 0 
+source_map 200 rows 0 of 0 
+series_ledger 200 rows 0 of 0 
+series_scopes 200 rows 0 of 0 
+series 206 rows 1 of 375 columns: id,anilist_id,mal_id,title,title_english,title_native,sy
+series_external_ids 206 rows 1 of 1183 columns: series_id,source,external_id,created_at
+related_work_external_ids 206 rows 1 of 1568 columns: anilist_id,source,external_id,regist
+anime_progress 200 rows 0 of 0 
+manga_reader_sites 200 rows 0 of 0 
+profiles 200 rows 0 of 0 

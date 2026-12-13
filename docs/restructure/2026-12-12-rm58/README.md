@@ -130,11 +130,46 @@ in takes, is `docs/architecture.md` ▸ "Access".
 - F's `settled_by` words had no word for "waits on another job or source", and 16 classes came back `other`;
 - M's brief did not say which question number a row of each matter takes.
 
-## Wave 2, in flight (2026-12-12, from 21:12)
+## Wave 2, as it ran (2026-12-12, 21:12 to 21:21)
 
-Four checkers on Opus 5.5, not three: the rows read off outside pages are a checker's worth by themselves. The
-claims are `checks/c1.jsonl` to `c4.jsonl` (83, 96, 83, 37), picked by `tools/select.py`; the brief is the last
-section of `briefs.md`; each checker's verdicts pass `tools/verdictcheck.py` before it replies.
+Four checkers on Opus 5.5, not three: the rows read off outside pages were a checker's worth by themselves. The
+claims are `checks/c1.jsonl` to `c4.jsonl`, picked by `tools/select.py`; the brief is in `briefs.md`; each
+checker's `verdicts.jsonl` passed `tools/verdictcheck.py`, run by the checker and again by the session.
+
+| | claims | confirmed | corrected | wrong | not reached | calls | tokens |
+|---|---|---|---|---|---|---|---|
+| c1 the pipeline, RM68, the lock (D, E, H, G) | 83 | 70 | 12 | 0 | 1 | 40 | 170k |
+| c2 the model, disagreements, census, names (A, C, F, J) | 96 | 83 | 13 | 0 | 0 | 43 | 198k |
+| c3 terms, the app, konomi, Lovable (B, I, K, L) | 83 | 73 | 7 | 1 | 2 | 45 | 128k |
+| c4 the two practices (M, N) | 37 | 24 | 13 | 0 | 0 | 28 | 85k |
+| | 299 | 250 | 45 | 1 | 3 | | 581k |
+
+- The one wrong row: B's "nothing of library or reader management is built". The library and sign-in
+  routes and their two tables exist.
+- The corrections are narrowings and recounts; each is in the checker's `checks/<c>-findings.md`, and the
+  figures in `ANSWERS.md` are the corrected ones.
+- Not reached: two rows on the MangaUpdates client (the privacy hook), and the recount of the 52 lock
+  candidates (it needs the census's own logic on a copy).
+- The read by a different model (`R24`), by the session at the source: the anchor writer's filter and its
+  flag dismissal, the unlabeled boundary insert, the latest-chapter function and its three callers, the
+  library routes, the staging table's policy and rename, AniList's terms page. The other 34 corrected rows
+  are taken in the checker's words.
+- Read as a visitor by the session, with the app's public key (`tools/visitor.mjs`,
+  `checks/visitor-2026-12-12.txt`): the staging table, all 375 series and both id registries answer; the
+  other pipeline tables give nothing.
+- A checker reported that its read of two fetch files printed the contact address into its own tool output:
+  the privacy hook does not catch every read, and the brief named one file where there are at least three.
+
+A fifteenth worker, O, was added on my ask during wave 2 (Fandom as a named source, `briefs.md`): its folder
+lands with wave 3.
+
+## Wave 3: the answers and my calls
+
+`ANSWERS.md` beside this file: the eleven questions answered, fifteen calls numbered for me, what the session
+fixes in wave 4 without a ruling each, and what goes to the roadmap.
+
+Cost to here: wave 1 1.77 million agent tokens, wave 2 0.58 million: 2.35 million where 2.5 was set; about
+50 minutes of agents' clock from the first launch to the last verdict.
 
 ## Ways in, proven 2026-12-12
 

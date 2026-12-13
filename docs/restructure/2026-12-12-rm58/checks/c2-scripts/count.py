@@ -1,0 +1,26 @@
+import json,sys,collections,os
+D=sys.argv[1]
+def rd(n): return [json.loads(l) for l in open(os.path.join(D,n)) if l.strip()]
+def cnt(rows,k): return collections.Counter(r.get(k) for r in rows)
+A=rd('anchors.jsonl'); S=rd('series.jsonl'); M=rd('source_map.jsonl'); F=rd('flags.jsonl'); C=rd('corr.jsonl'); V=rd('vb.jsonl'); E=rd('episodes.jsonl')
+print('anchors n',len(A),'source',cnt(A,'source'))
+print('continue_source',cnt(A,'continue_source'))
+print('cs null & cc null',sum(1 for a in A if a['continue_source'] is None and a['continue_chapter'] is None),'cs null & cc notnull',sum(1 for a in A if a['continue_source'] is None and a['continue_chapter'] is not None),'cc null & cs notnull',sum(1 for a in A if a['continue_source'] is not None and a['continue_chapter'] is None),'cc null total',sum(1 for a in A if a['continue_chapter'] is None))
+print('afg-continua anchors: continue_source',cnt([a for a in A if a['source']=='afg-continua'],'continue_source'),'cc null',sum(1 for a in A if a['source']=='afg-continua' and a['continue_chapter'] is None))
+print('continue_kind',cnt(A,'continue_kind'))
+print('series n',len(S),'permanence',cnt(S,'permanence'),'asterisk',cnt(S,'asterisk_review'),'format',cnt(S,'format'))
+print('source_map n',len(M),'conf',cnt(M,'confidence'),'verified',cnt(M,'verified'),'method',cnt(M,'match_method'))
+print('method x conf/verified',collections.Counter((m['match_method'],m['confidence'],m['verified']) for m in M))
+print('flags n',len(F),'status',cnt(F,'status'),'source',cnt(F,'source'))
+k=cnt(F,'kind'); print('kinds airdate_withheld',k.get('airdate_withheld',0),'source_kind_unknown',k.get('source_kind_unknown',0),'adoption_held',k.get('adoption_held',0),'parse_integrity',k.get('parse_integrity',0),'count_mismatch',k.get('count_mismatch',0))
+print('corr n',len(C),'alignment',cnt(C,'alignment'),'origin',cnt(C,'origin'))
+print('vb n',len(V),'source',cnt(V,'source'))
+print('episodes n',len(E),'type',cnt(E,'type'))
+sch=rd('schema.jsonl')
+print('confidence cols',[(s['table'],s['column'],s['type']) for s in sch if 'confid' in s['column']])
+print('wiki tables',sorted({s['table'] for s in sch if 'wiki' in s['table']}))
+print('ingest tables',sorted({s['table'] for s in sch if s['table'].startswith('ingest')}))
+print('episodes cols',[s['column'] for s in sch if s['table']=='episodes'])
+for t,c in [('chapter_anchors','source'),('chapter_anchors','continue_source'),('chapter_anchors','continue_kind'),('series','permanence'),('series','asterisk_review'),('series','format'),('ingest_flags','source'),('ingest_flags','kind'),('ingest_flags','status'),('episodes','type'),('episode_correspondence','alignment'),('episode_correspondence','origin'),('volume_boundaries','source'),('source_map','match_method'),('ingest_runs','status'),('series','visibility'),('series','mapping_mode'),('episodes','minted_by')]:
+    print('type',t,c,[s['type'] for s in sch if s['table']==t and s['column']==c])
+print('types in schema',collections.Counter(s['type'] for s in sch))
