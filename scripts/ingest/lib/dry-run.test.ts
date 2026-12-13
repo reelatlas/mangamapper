@@ -64,7 +64,7 @@ describe('the db client under a roster dry run', () => {
       await db.rpc('replace_series_relations', { rows: [] }),
     ];
     for (const w of writes) expect(w.error?.message).toMatch(/dry run: (POST|PATCH|DELETE) .* refused/);
-    const read = await db.from('series').select('id').eq('id', 'a');
+    const read = await db.from('series').select('id').eq('id', 'a').limit(1);
     expect(read.error).toBeNull();
     expect(calls.map((c) => c.method)).toEqual(['GET']);
   });
