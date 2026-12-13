@@ -62,6 +62,9 @@ export const CENSUS_CLASS_KINDS: Record<string, CensusClassKind> = {
   // RM58 wave 4b (2026-12-13), the classes the mapping of stored labels found (lib/census-map.ts). C6 / C7: a continue's
   // source with no kind is a writer's fault the coverage healer repairs on its next pass (C7): a violation
   continue_source_without_kind: 'violation',
+  // T22 / T25: an anime-first series carrying a source status; the series writer's status call is where it is held at
+  // zero, so a hand fix alone is undone by the next refresh: a violation
+  original_with_source_status: 'violation',
 };
 
 /** the suffix printed beside a class count */

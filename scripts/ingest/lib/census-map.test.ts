@@ -3,7 +3,7 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { anchorsOnNoncanonRows, continueSourceWithoutKind, type AnchorRow, type ContinueRow, type TypedRow } from './census-map';
+import { anchorsOnNoncanonRows, continueSourceWithoutKind, originalWithSourceStatus, type AnchorRow, type ContinueRow, type StatusSeries, type TypedRow } from './census-map';
 import { CENSUS_CLASS_KINDS } from './census-kinds';
 import { MAPPING_MODES } from './rulings/mapping-modes';
 
@@ -62,5 +62,28 @@ describe('continueSourceWithoutKind (C6 / C7)', () => {
   it('the census counts it as a violation', () => {
     expect(AUDIT).toMatch(/continueSourceWithoutKind\(a\)\) classes\.continue_source_without_kind\.push/);
     expect(CENSUS_CLASS_KINDS.continue_source_without_kind).toBe('violation');
+  });
+});
+
+describe('originalWithSourceStatus (T22 / T25)', () => {
+  const s = (r: Partial<StatusSeries>): StatusSeries => ({ id: 's', source_type: 'original', manga_status: 'none', manga_anilist_id: null, ...r });
+
+  it('lists an anime-first series with a status (the outlaw-star shape)', () => {
+    expect(originalWithSourceStatus(s({ id: 'outlaw-star', manga_status: 'publishing', manga_anilist_id: 1 }))).toBe(true);
+    expect(originalWithSourceStatus(s({ manga_status: 'finished' }))).toBe(true);
+  });
+
+  it("passes an anime-first series at 'none' or null, a series with a source, and an unregistered kind", () => {
+    expect(originalWithSourceStatus(s({}))).toBe(false);
+    expect(originalWithSourceStatus(s({ manga_status: null }))).toBe(false);
+    expect(originalWithSourceStatus(s({ source_type: 'manga', manga_status: 'publishing' }))).toBe(false);
+    expect(originalWithSourceStatus(s({ source_type: 'video_game', manga_status: 'finished' }))).toBe(false);
+    expect(originalWithSourceStatus(s({ source_type: null, manga_status: 'publishing' }))).toBe(false);
+    expect(originalWithSourceStatus(s({ source_type: 'not_a_kind', manga_status: 'publishing' }))).toBe(false);
+  });
+
+  it('the census counts it as a violation', () => {
+    expect(AUDIT).toMatch(/originalWithSourceStatus\(row\)\) classes\.original_with_source_status\.push/);
+    expect(CENSUS_CLASS_KINDS.original_with_source_status).toBe('violation');
   });
 });
