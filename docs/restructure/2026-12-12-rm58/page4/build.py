@@ -304,9 +304,10 @@ rulings_in_force = behind['pins_in_force']
 # it, the situation in plain lines, the options (a rule, then example episodes with the labels each would carry),
 # why the pick, what changes in the data. A label is [question, value] in the structure's own words, checked below;
 # [question, value, 'new'] is one the labels page does not have yet.
+frames = L['ruled'](r'\bfram|bookend')
 A, B, C = 'Option A', 'Option B', 'Option C'
 calls = [
-    {'n': 1, 'state': 'open', 'ask': 'Each part of an episode answers five questions. Are these the five?',
+    {'n': 1, 'state': 'answered', 'answer': "For number one, yeah, that makes sense. So I guess, okay, yeah, we're gonna have to reassess all our data based on that, and I think those labels are the ones that will help.", 'settled': ['The five stand: From, Adapted, Treated, Story weight, and Affects the type worked out from them', 'All the data is read again against them'], 'picked': 'Option A', 'labels': [],  'ask': 'Each part of an episode answers five questions. Are these the five?',
      'said': '1 and 10 need more clarification on what is meant',
      'situation': ['An episode is one part or several', 'A part is a stretch that comes from one place: 18 minutes the studio added, then 4 minutes from chapter 52',
                    'Every part answers the same questions, and the episode\'s Type is worked out from the answers',
@@ -319,7 +320,7 @@ calls = [
          {'name': B, 'rule': 'A word changed or a question added: I say which', 'cases': []}],
      'why': 'I called the labels page "a great shape now". This only asks me to confirm that covers the five',
      'changes': 'Nothing stored. It fixes the words the builds use'},
-    {'n': 2, 'state': 'open', 'ask': 'An episode the studio added, with one scene from the source: Filler or Mixed?',
+    {'n': 2, 'state': 'answered', 'answer': "For number two, you're recommended makes sense. And if there is a gag or cameo scene or like one brief canon thing that doesn't move the story at all, even if we label it as filler, we still have a way to note that ... it'd be cool to give users the ability in the UI to only show filler, but then within that they can maybe toggle on notes or see any extra info", 'settled': ['Mixed only when the scene is adapted only here and the story moves in it', 'A Filler episode with one source scene keeps the scene on record: How much is canon, and the part with its chapter and its Story weight', 'So a later screen can show "filler with a canon scene" from what is stored. No extra label is needed', "Research records the scene's Story weight from here on. The old rulings that do not say it are read again"], 'picked': 'Option A', 'labels': [['Type', 'Filler'], ['How much is canon', 'A scene'], ['From', 'The source'], ['Story weight', 'Side story']],  'ask': 'An episode the studio added, with one scene from the source: Filler or Mixed?',
      'said': 'like a source scene inside an episode the studio added so youre saying other than the source scene its all filler right? and asking when is it ocnsidered strong enough for mixed?',
      'situation': ['Yes: everything in the episode is added by the studio, except one scene that adapts a source chapter',
                    'The question is when that one scene is enough to make the episode Mixed'],
@@ -340,7 +341,7 @@ calls = [
      'said': '3 yes your recommend',
      'settled': ['Type says where the story comes from', 'Story weight says what it is to the story', 'Whether a screen shows Story weight is a later design call'],
      'labels': [['Type', 'Filler'], ['Story weight', 'Main story']], 'changes': 'Nothing stored changes by this'},
-    {'n': 4, 'state': 'open', 'ask': 'A recap: what decides its Type?',
+    {'n': 4, 'state': 'answered', 'answer': "when there's nothing new, we keep the type as a recap, and we can show it, and that way the UI user can decide if they want to toggle on recaps or toggle them off ... So yeah, do not classify that as a filler unless it actually has filler in it. And yeah, for your note where there's canon with recap in it, the recap would be the noted part.", 'settled': ['What is new decides the Type', 'A recap never makes an episode Mixed, and is never Filler unless the studio added something new', 'Canon with a recap stretch is Canon, the recap noted as a part'], 'picked': 'Option A', 'labels': [['Format', 'Recap'], ['From', 'Recap of earlier episodes']],  'ask': 'A recap: what decides its Type?',
      'said': 'if its a recap with nothing new (meaning no filler no mixed no canon) then it stays as type recap? if it has canon is it canon+recap ? or is it mixed? I think mixed does not work cause we use that for filler can canon',
      'situation': ['Yes, two labels: Format says it is a recap, Type says what is new in it',
                    'The recap itself never counts toward the Type',
@@ -357,7 +358,7 @@ calls = [
              ['fist-of-the-north-star 57, as I ruled it', [['Format', 'TV'], ['Type', 'Mixed']]]]}],
      'why': 'One rule, and it matches how I described it on the labels page: canon inside a recap cannot be toggled off',
      'changes': f'{stored("fist-of-the-north-star", 57)} becomes Canon, its recap noted. detective-conan 128, 1000 and 1001 go to research for what is new in each. Each shown to me before it writes'},
-    {'n': 5, 'state': 'open', 'ask': 'An episode adapts the source, but something happens differently: Canon or Mixed?',
+    {'n': 5, 'state': 'answered', 'answer': 'For number 5, I agree with your recommended.', 'settled': ['Mixed when the changed outcome is a Turning point', 'Otherwise Canon, with Different events noted', 'Minor changes stay Canon'], 'picked': 'Option A', 'labels': [['Treated', 'Different events'], ['Story weight', 'Turning point']],  'ask': 'An episode adapts the source, but something happens differently: Canon or Mixed?',
      'said': 'can you better break down what is meant here and help me work through how we decide the logic of this',
      'situation': ['The episode adapts source chapters, so its material is from the source',
                    'But an outcome differs from the source: someone lives who dies, a fight ends another way',
@@ -391,7 +392,7 @@ calls = [
                  f'{cannot:,} episodes are in that queue today: a needed fact is unsaid, a word is missing, two sources split or two rules collide'],
      'labels': [['Look again', 'Look again']],
      'changes': f'Nothing a visitor sees. Apart from this: the {default_only:,} episodes that say canon only by default become Not classified yet, as on the labels page, and that dry run comes to me first'},
-    {'n': 8, 'state': 'reopened', 'ask': 'An anime-first series: what do Filler and Mixed mean there?',
+    {'n': 8, 'state': 'answered', 'answer': "For number 8, the recommended, I think that's right ... it's kind of like a community decided thing ... definitely in our classification, like, that is something I would 100% we would rule as filler, just because I've watched the series and you can tell it does not fit at all ... So this is definitely a case where 8, 9, and 10 would be filler.", 'settled': ['On an anime-first series, Type is read against the story its creators tell', 'A Filler there says who placed it outside the story: the creator, the studio, the fans', 'A creator calling episodes side-story-like, with the fans reading them as filler, is enough for Filler: my ruling decides such a case', 'Paranoia Agent 8, 9 and 10 are Filler, ruled 2026-12-13: placed outside the main line by the creator in his own notes, called filler by the fans and by me. Kept for the day the series is added', 'Episode 5 is not one of them: main-story material runs through it', 'Why this matters, in my words: "that\'s why we have an edge here, because we go the extra mile to really verify the accuracy of info"'], 'picked': 'Option A', 'labels': [['Type', 'Filler'], ['Story weight', 'Side story'], ['Placed outside the story', 'By the creator', 'new']],  'ask': 'An anime-first series: what do Filler and Mixed mean there?',
      'said': 'i think there is a consideration where it can be mixed -- satoshi kon\'s shonen bat ... 3 episodes before the last few episodes are most definitely filler ... so just to say an anime first series can potentially be mixed or filler although its likely rare and uncommon',
      'situation': ['The page recommended retiring Mixed on anime-first series. My note reverses that',
                    'On an anime-first series the anime is the source, so "from the source" cannot be the test',
@@ -408,7 +409,7 @@ calls = [
          {'name': C, 'rule': 'Mixed and Filler retired on anime-first series: what the page said before my note', 'cases': []}],
      'why': 'It mirrors "Accepted as canon", which already says by the author, the studio or the fans. Who says it is what separates a creator\'s word from a feeling',
      'changes': f'The {af_types["mixed"]} mixed and {af_types["filler"]} filler episodes on the {len(anime_first)} anime-first series are each read under the rule, with who says so recorded. Paranoia Agent is not in the catalog: its three episodes are researched above as the rule\'s test case, and adding the series is a discovery sitting of its own'},
-    {'n': 9, 'state': 'open', 'ask': 'My rulings the new rule does not reproduce: what happens to them?',
+    {'n': 9, 'state': 'answered', 'answer': "For number 9, you're recommended, like all the rulings that I made ... will need to be evaluated just because they are made with much more inferior logic and data shape. So we'll need to evaluate if, under the new shape and the new labeling, if the rule even makes sense. And if we can't determine that, with some of the logics we've defined, then let's make sure that we kind of rule on them and try to work through them. So that fits with A.", 'settled': ['One sitting for the episodes below, each shown before and after', 'Wider than these: every ruling of mine is read against the new shape and labels', 'A ruling the logic cannot decide comes back to me to rule', 'The count stays a census class, run again whenever a rule changes'], 'picked': 'Option A', 'labels': [],  'ask': 'My rulings the new rule does not reproduce: what happens to them?',
      'said': 'can you better explain this one i think i agree but want to understand better',
      'situation': [f'The classification pass ran the new rule over my {rulings_in_force} rulings in force',
                    'Most come out the way I ruled',
@@ -423,7 +424,7 @@ calls = [
      'why': 'And a standing check with it: whenever a rule changes, this list is counted again by the census, so a ruling and a rule can never drift apart unseen',
      'changes': f'Up to {differ_eps} episodes, each on my word. Then the wider read of every ruling, with the builds',
      'list': differs},
-    {'n': 10, 'state': 'open', 'ask': 'Three words the first page left open. Does "a frame" need a word?',
+    {'n': 10, 'state': 'answered', 'answer': "maybe if you think your recommendation is best, I'm okay with whatever you decide is the best strategy here ... If it's something that shows up a lot, then, it might be something worth considering.", 'settled': ['No word of its own for a frame: the bookend is a part like any other', f'It shows up in {frames} of my {len(L["cases"])} ruled groups today', 'The census counts it, and a word is put to me again if it grows'], 'picked': 'Option A', 'labels': [['From', 'Added by the studio']],  'ask': 'Three words the first page left open. Does "a frame" need a word?',
      'said': '1 and 10 need more clarification on what is meant',
      'situation': ['The first page listed three words it had not settled',
                    '"First here against only here": settled on the labels page as Adapted, Only here or Also elsewhere',
@@ -452,11 +453,11 @@ calls = [
      'changes': f'{div["canon"]} notes on a canon episode, {div["filler"]} on a filler one, {div["other"]} on a mixed one'},
     {'n': 14, 'state': 'answered', 'ask': 'Five source types the database allows and no series carries: on the list, or off?',
      'said': '14 yes i think initially i was trying to avoid complicating the data shape but its cause i didnt have a good straegy for labeling so i think now its okay to include the source types we have and make sure theyre respresented if we have the data and figure out best strategy here',
-     'settled': ['Manhua, Doujinshi, Web novel and Novel join Source type', 'Other is retired, as recommended: a series whose source is not known has none set, and I can keep it by saying so',
+     'settled': ['Manhua, Doujinshi, Web novel and Novel join Source type', 'Other is retired, on my word: "Yeah, so for now we retire other, right?"', 'A source kind the list does not have is flagged by the census for a ruling, and a new kind is added by that route: "so that like our database can flag it"',
                  'The strategy: a kind is on the list once its handling is written, and a series gets it only from a source or a ruling'],
      'labels': [['Source type', 'Manhua', 'new'], ['Source type', 'Doujinshi', 'new'], ['Source type', 'Web novel', 'new'], ['Source type', 'Novel', 'new']],
      'changes': 'No row. The list of allowed words only'},
-    {'n': 15, 'state': 'open', 'ask': 'A recap with nothing new in it: what is stored as its Type?',
+    {'n': 15, 'state': 'answered', 'answer': "when there's nothing new, we keep the type as a recap ... do not classify that as a filler unless it actually has filler in it.", 'settled': ['A recap with nothing new has no Type: it shows as "Recap" alone, and a toggle can show or hide recaps', 'Type may be empty only when the Format is Recap'], 'picked': 'Option A', 'labels': [['Format', 'Recap'], ['Type', 'No type', 'new']],  'ask': 'A recap with nothing new in it: what is stored as its Type?',
      'said': 'if its a recap with nothing new (meaning no filler no mixed no canon) then it stays as type recap?',
      'situation': ['New, from my question on call 4', 'Recap is the Format. The Type says what is new, and here nothing is',
                    f'Today such a recap is stored filler: the {L["recap"]["kind"]} recap episode and the {L["recap"]["works"]} recap works'],
@@ -480,6 +481,8 @@ for c in calls:
                 raise SystemExit(f'call {c["n"]}: {l[:2]} is marked new and is not on the list of new words')
         elif l[0] not in FIELDS or (l[1] not in FIELDS[l[0]] and l[0] != 'Affects the type'):
             raise SystemExit(f'call {c["n"]}: the structure has no {l[0]!r}: {l[1]!r}')
+    if c.get('picked') and c['picked'] not in [o['name'] for o in c['options']]:
+        raise SystemExit(f'call {c["n"]}: the picked option is not one of its options')
     if c['state'] != 'answered' and sum(1 for o in c['options'] if o.get('pick')) != 1:
         raise SystemExit(f'call {c["n"]}: one option is the pick')
 call_tally = collections.Counter(c['state'] for c in calls)

@@ -204,20 +204,22 @@ if (DATA.sites) {
 const STATE = { open: ['Open', 'accent'], answered: ['Answered', 'good'], reopened: ['Reopened by my note', 'warn'] };
 const label = (l) => '<span class="bar">' + chip(l[0]) + '<span>' + esc(l[1]) + '</span>' + (l[2] ? chip('New', 'good') : '') + '</span>';
 const lines = (list) => list.map((t) => '<span>' + esc(t) + '</span>').join('');
-function option(o) {
-  return line(esc(o.name), o.pick ? chip('Recommended', 'good') : '', '<span>' + esc(o.rule) + '</span>'
+function option(o, c) {
+  const tag = c.picked ? (o.name === c.picked ? chip('My pick', 'good') : '') : (o.pick ? chip('Recommended', 'good') : '');
+  return line(esc(o.name), tag, '<span>' + esc(o.rule) + '</span>'
     + o.cases.map((c) => '<span>' + esc(c[0]) + '</span>' + (c[1].length ? '<span class="bar">' + c[1].map(label).join('') + '</span>' : '')).join(''));
 }
 function call(c) {
   const note = DATA.research.filter((r) => r.call === c.n).map((r) => line(esc(r.title), chip('Researched', 'info'), lines(r.lines)
     + '<span class="bar">' + r.sources.map((s) => '<a href="' + esc(s[1]) + '">' + esc(s[0]) + '</a>').join('') + '</span>')).join('');
   return '<div class="list" id="call-' + c.n + '"><div class="bar"><h3>' + c.n + '. ' + esc(c.ask) + '</h3>' + chip(STATE[c.state][0], STATE[c.state][1]) + '</div><ul class="rows">'
-    + (c.said ? line('My words', '', '<span>"' + esc(c.said) + '"</span>') : '')
-    + (c.settled ? line('Settled', '', lines(c.settled) + '<span class="bar">' + c.labels.map(label).join('') + '</span>') : '')
+    + (c.said && !c.answer ? line('My words', '', '<span>"' + esc(c.said) + '"</span>') : '')
+    + (c.answer ? line('My answer', '', '<span>"' + esc(c.answer) + '"</span>') : '')
+    + (c.settled ? line('Settled', '', lines(c.settled) + (c.labels.length ? '<span class="bar">' + c.labels.map(label).join('') + '</span>' : '')) : '')
     + (c.situation ? line('The situation', '', lines(c.situation)) : '')
     + (c.terms ? line('The words used', '', c.terms.map((t) => '<span><strong>' + esc(t[0]) + '</strong>: ' + esc(t[1]) + '</span>').join('')) : '')
     + (c.steps ? line('How it is decided', '', c.steps.map((t, i) => '<span>' + (i + 1) + '. ' + esc(t) + '</span>').join('')) : '')
-    + (c.options ? c.options.map(option).join('') : '')
+    + (c.options ? c.options.map((o) => option(o, c)).join('') : '')
     + (c.why ? line('Why the pick', '', '<span>' + esc(c.why) + '</span>') : '')
     + note
     + line('What changes', '', '<span>' + esc(c.changes) + '</span>') + '</ul>'
@@ -227,7 +229,7 @@ function call(c) {
       + '</tbody></table></div>' : '')
     + '</div>';
 }
-const calls = { which: 'open' };
+const calls = { which: DATA.calls.some((c) => c.state !== 'answered') ? 'open' : 'all' };
 function drawCalls() {
   $('calls').innerHTML = DATA.calls.filter((c) => calls.which === 'all' || c.state !== 'answered').map(call).join('');
 }
@@ -240,6 +242,7 @@ $('which').addEventListener('click', (e) => {
   $('which').querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.which === calls.which)));
   drawCalls();
 });
+$('which').querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.which === calls.which)));
 drawCalls();
 draw();
 </script>

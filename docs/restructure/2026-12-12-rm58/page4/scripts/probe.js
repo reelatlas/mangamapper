@@ -21,6 +21,7 @@ try {
   const q = $('questions').querySelectorAll('.row').length;
   if (q !== DATA.questions.length) throw new Error('questions drawn ' + q + ', in the data ' + DATA.questions.length);
   const open = DATA.calls.filter((x) => x.state !== 'answered').length;
+  $('which').querySelector('[data-which="open"]').click();
   if ($('calls').querySelectorAll('.list').length !== open) throw new Error('open calls drawn ' + $('calls').querySelectorAll('.list').length + ', in the data ' + open);
   $('which').querySelector('[data-which="all"]').click();
   const c = $('calls').querySelectorAll('.list').length;
