@@ -127,5 +127,9 @@ if '</' in text:
 template = (HERE / 'template.html').read_text()
 if template.count('/*DATA*/null') != 1:
     raise SystemExit('template.html: the data marker /*DATA*/null must stand exactly once')
+# the template holds a comment where the page kit's marker goes, so the template itself is no unbuilt page
+if template.count('<!--PAGE-KIT-->') != 1:
+    raise SystemExit('template.html: the marker <!--PAGE-KIT--> must stand exactly once')
+template = template.replace('<!--PAGE-KIT-->', '<style data-from="page-kit"></style>')
 (HERE / 'index.html').write_text(template.replace('/*DATA*/null', text))
 print('index.html', len(template) + len(text), 'bytes; data', len(text))
