@@ -216,10 +216,14 @@ export async function applyContinua(
         note: `continua frontier disagrees with the ${holder.source} anchor at ep ${ep} — cross-check finding, ${holder.source} kept`,
       });
     }
+    // TRADE-OFF, left for Sean (round 3): an old continua row at another episode stays, held and flagged, on every run
+    // while a manual anchor blocks the new pin, and the chart cannot write its episode (precedence) — until a ruling.
     await hold(`a ${holder.source} anchor holds the pin episode ${ep}`);
     return 'kept_curated';
   }
-  // A48: every flag this write owes is filed before it — the chart or mu row it takes over, and the old frontier rows it moves off
+  // A48: every flag this write owes is filed before it — the chart or mu row it takes over, and the old frontier rows it moves off.
+  // TRADE-OFF, left for Sean (round 3): a write that then fails leaves these flags with the rows still standing (their
+  // words say "to be removed" / "to be overwritten"), and a retry files them again.
   if (holder && holder.source !== 'afg-continua') {
     await fileFlag(runId, s.id, 'afg', 'large_diff', anchorsReplacedDetail(s.id, [dropOf(holder as StoredAnchor, 'continua_replaced')]));
   }
@@ -494,6 +498,8 @@ export async function syncAnchors(
   });
   // A48, flag first (round 2, item 3): every flag this run owes is filed BEFORE its first write, so a throw after the
   // plan leaves no held, removed or replaced row unnamed. A flag that cannot be filed throws, and nothing is written.
+  // TRADE-OFF, left for Sean (round 3): a write that then fails leaves a flag whose row still stands, and a retry files
+  // another; the flag's words say what was about to happen ("to be removed", "to be overwritten"), never that it did.
   await fileHeldFlag(runId, afgSlug, seriesId, plan.held);
   if (plan.removed.length) await fileFlag(runId, afgSlug, 'afg', 'large_diff', anchorsRemovedDetail(seriesId, plan.removed));
   if (plan.replaced.length) await fileFlag(runId, afgSlug, 'afg', 'large_diff', anchorsReplacedDetail(seriesId, plan.replaced));
@@ -736,14 +742,14 @@ export const anchorsRemovedDetail = (seriesId: string, removed: readonly AnchorD
   condition: ANCHORS_REMOVED,
   episodes: removed.map((d) => d.episode),
   removed: removed.map(dropDetail),
-  note: `the re-derive removed ${removed.length} stored anchor(s) — each named with its rule and every column as stored (A48)`,
+  note: `${removed.length} stored anchor(s) to be removed — each named with its rule and every column as stored (A48)`,
 });
 export const anchorsReplacedDetail = (seriesId: string, replaced: readonly AnchorDrop[]) => ({
   seriesId,
   condition: ANCHORS_REPLACED,
   episodes: replaced.map((d) => d.episode),
   replaced: replaced.map(dropDetail),
-  note: `the re-derive overwrote ${replaced.length} anchor(s) of another tier — each named with every column as stored (A48)`,
+  note: `${replaced.length} anchor(s) of another tier to be overwritten — each named with every column as stored (A48)`,
 });
 export const anchorsHeldDetail = (seriesId: string, held: readonly AnchorDrop[]) => ({
   seriesId,

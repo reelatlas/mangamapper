@@ -339,7 +339,9 @@ describe('round 2, items 5 and 6: removal only for what A1 / A44 say; another ti
 });
 
 describe('round 2, item 8: every paged read has a stable order', () => {
-  it('a full sync passes the fake, which refuses any unordered walk (One Piece is past one page)', async () => {
+  // leans on the fake: its selectAll does no paging and no count check, so this proves every walk declares an order,
+  // not that PostgREST's 1,000-row pages join (and the fake enforces no constraint, e.g. on ingest_flags.status)
+  it('a full sync passes the fake, which refuses any unordered walk (fake: no paging, order declared only)', async () => {
     h.fake = world({ series: [{ id: SID, manga_anilist_id: 77, total_chapters: 100, latest_known_chapters: null }], volume_boundaries: [{ manga_anilist_id: 77, volume: 1, chapter_start: 1, chapter_end: 30 }] });
     const r = await syncAnchors(1, SID, SID, page10);
     expect(r.anchors).toBe(10);
