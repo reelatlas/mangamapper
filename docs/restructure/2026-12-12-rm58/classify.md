@@ -499,6 +499,64 @@ rows and the record, 18 calls)
 | round | what changed | my words |
 |---|---|---|
 | 1 | first publish | |
+| 2 | the calls redrawn as cards: my words, the situation in plain lines, each option as a rule with example episodes and the labels they would carry, why the pick, what changes; a switch for open calls or every call; a link from the top to the calls. Seven calls marked answered with my words, call 8 reopened by my note, call 15 new (a recap with nothing new), the 17 ruled groups of call 9 listed from `classify/proof2.jsonl`. The build checks every label a call names against the structure | "your language is confusing, do we have statuses \"adapted only here\"? -- and what is meant by the other way and what it changes, i need much more clearer explanations of what youre saying and in your recommendations how it will fit to our label or category or whatever else please be more clear" |
+
+**My answers on round 1** (2026-12-13; my message whole, as I typed it)
+
+> 1 and 10 need more clarification on what is meant
+>
+> okay for number 2 i think i udnerstand but will ask to be more clear -- like a source scene inside an episode the studio added so youre saying other than the source scene its all filler right? and asking when is it ocnsidered strong enough for mixed?
+>
+> and your language is confusing, do we have statuses "adapted only here"? -- and what is meant by the other way and what it changes, i need much more clearer explanations of what youre saying and in your recommendations how it will fit to our label or category or whatever else please be more clear
+>
+> 3 yes your recommend
+>
+> 4 i think i agree w recommend but help me understand -- so if its a recap with nothing new (meaning no filler no mixed no canon) then it stays as type recap? if it has canon is it canon+recap ? or is it mixed? I think mixed does not work cause we use that for filler can canon, it'd be mixed if it had both filelr and canon and if it was a recap with only additional filler, is that recap+filler? like we have two labels? or what is best strategy here?
+>
+> 5 can you better break down what is meant here and help me work through how we decide the logic of this
+>
+> 6. by bridges the main story, does that mean it incorporates some canon elements? or if its all filler but starts to bridge the main story wihtout canon we still classify it as filler but also have a main story weight? i think that makes sense to me
+>
+> 7 okay so youre saying if there is a stored type we keep it with the label it has then on the backend the look again tag means we will investigate it at some point? i think that works
+>
+> 8 i think there is a consideration where it can be mixed -- satoshi kon's shonen bat (cant remember jp name) was all anime series anime first/only but i cant remember which episodes exactly maybe its 7 8 9 or 8 9 10 but 3 episodes before the last few episodes are most definitely filler -- and although it may not be officially confirmed i remember reading that satoshi kon said in an interview or an article or soewhere that those episodes were part of non-essential storyline so in essence yes they were filler, so in that case i think they would be filler and not mixed or canon, and maybe filler with a note that its not confirmed or i cant remember if we have. label to help distinguish that -- like filler author decided or something -- so just to say an anime first series can potentially be mixed or filler although its likely rare and uncommon but ya can research the series to get a better sense of what i'm talking about even though many official sources dont even document as such i know for sure that there are 3 filler episodes in the series
+>
+> 9 can you better explain this one i think i agree but want to understand better
+>
+> 11 yes agree w recommended
+>
+> 12 yes we need to update all these or whatever you recommend
+>
+> 13 yes your recommended is good and in general yes as we apply all our new labels and ids to all our data for our shapes we will have to evaluate any rulings as they were all made with a more immature logic and when i was not able to be as consistent so if we have the data and notes that can still be useful, but need to make sure the rulings match up with our new logics and shape for the data
+>
+> 14 yes i think initially i was trying to avoid complicating the data shape but its cause i didnt have a good straegy for labeling so i think now its okay to include the source types we have and make sure theyre respresented if we have the data and figure out best strategy here
+>
+> so there are some answers and some i need help calrifying then i can respond w the rest
+
+And while the round was built: "if paranoia agent is not in database its cause it probably doesnt technically classify according to anime filler list and other guidelines btu please search it and see if you can find validating data to my claims".
+
+| call | where it stands | what is settled, or what is asked now |
+|---|---|---|
+| 1 | open, explained | the five questions a part answers, on a worked example; mine to confirm |
+| 2 | open, explained | A: Mixed only when the scene is adapted only here and the story moves in it; B: whenever it is adapted only here |
+| 3 | answered yes | Type and Story weight are two answers, stored apart |
+| 4 | open, explained | what is new decides the Type; a recap never makes an episode Mixed; Format and Type are the two labels |
+| 5 | open, explained | the five steps; A: Mixed when the changed outcome is a Turning point |
+| 6 | answered yes | Filler with Story weight: Main story; chrono-crusade 5, 7, 11, 12 from Mixed to Filler, shown to me first |
+| 7 | answered yes | the stored Type stays; Look again is a queue of ours; the 1,904 at the default are a dry run of their own |
+| 8 | reopened by my note | my ruling in direction: an anime-first series can hold Filler and, rarely, Mixed. Asked now: whether a Filler there says who placed it outside the story (the creator, the studio, the fans), as "Accepted as canon" does, or the cited source and Confidence carry it. Paranoia Agent is not in the catalog; a research agent is reading for which three episodes and for Kon's own words |
+| 9 | open, explained | the 24 episodes in 17 groups listed; my words on call 13 read as yes to one sitting, and wider: every ruling read against the new logic; mine to confirm |
+| 10 | open, explained | "a frame" is the one word left; recommended none of its own |
+| 11 | answered yes | "Between episodes" |
+| 12 | answered yes | the six join their lists with the builds |
+| 13 | answered yes | each divergence note is read; and every ruling is re-read against the new logic as the labels are applied |
+| 14 | answered yes | Manhua, Doujinshi, Web novel and Novel join Source type; Other is retired as recommended, said to me in the reply as mine to keep |
+| 15 | new, open | a recap with nothing new: no Type (recommended), or Filler as the 73 rows stored today |
+
+The record corrected by this round: call 5 above says the two rulings "go opposite ways". As the checked proof holds them,
+the-promised-neverland 23 is ruled mixed where the table gives canon (its changed outcomes are not a fact the table reads),
+and soul-eater 36 is ruled canon where the table gives mixed for another reason (an original plot also carries it). Both are
+in call 9's list.
 
 **Cost**
 - Agents: 2 workers on Sonnet 5.5, 0.16 and 0.21 million; 1 checker on Opus 5.5, 0.11 million: 0.48 million where

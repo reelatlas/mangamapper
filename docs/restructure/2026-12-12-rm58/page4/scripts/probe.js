@@ -20,10 +20,16 @@ try {
   $('rows').querySelector('[data-rows="all"]').click();
   const q = $('questions').querySelectorAll('.row').length;
   if (q !== DATA.questions.length) throw new Error('questions drawn ' + q + ', in the data ' + DATA.questions.length);
+  const open = DATA.calls.filter((x) => x.state !== 'answered').length;
+  if ($('calls').querySelectorAll('.list').length !== open) throw new Error('open calls drawn ' + $('calls').querySelectorAll('.list').length + ', in the data ' + open);
+  $('which').querySelector('[data-which="all"]').click();
   const c = $('calls').querySelectorAll('.list').length;
   if (c !== DATA.calls.length) throw new Error('calls drawn ' + c + ', in the data ' + DATA.calls.length);
+  const picks = $('calls').querySelectorAll('.chip[data-tone="good"]').length;
+  console.log('calls |', $('calls-said').textContent, '| open drawn', open, '| every call', c, '| option rows', [...$('calls').querySelectorAll('.row-name')].filter((x) => x.textContent.startsWith('Option')).length);
+  $('which').querySelector('[data-which="open"]').click();
   console.log('questions', q, '| blocks', $('questions').querySelectorAll('.list').length, '|', $('questions-said').textContent, '| looks', $('looks').querySelectorAll('tr').length,
-    '| faults', $('faults').querySelectorAll('.row').length, '| sites', DATA.sites ? $('sites').querySelectorAll('tr').length : 'hidden', '| settled', $('settled').querySelectorAll('.row').length, '| calls', c);
+    '| faults', $('faults').querySelectorAll('.row').length, '| sites', DATA.sites ? $('sites').querySelectorAll('tr').length : 'hidden', '| calls', c);
   console.log('PROBE ok');
 } catch (e) { console.log('PROBE-ERR', e.stack); }
 })();

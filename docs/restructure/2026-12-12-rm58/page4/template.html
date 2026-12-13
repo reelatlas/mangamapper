@@ -49,7 +49,7 @@
       <li>First: every label stored today, and where it lands in the structure I agreed to</li>
       <li>Then: the 28 questions, and what fills each</li>
       <li>Then: what a rename cannot place, what was found on the way, and where the old words are read</li>
-      <li>Last: my calls, to answer by number</li>
+      <li>Last: <a href="#my-calls">my calls</a>, to answer by number and option</li>
       <li id="sum"></li>
       <li id="who"></li>
     </ul>
@@ -108,12 +108,24 @@
       <tbody id="sites"></tbody></table></div>
   </section>
 
-  <section class="panel" aria-labelledby="h-calls">
+  <section class="panel" aria-labelledby="h-calls" id="my-calls">
     <div class="head-text">
       <h2 id="h-calls">My calls</h2>
-      <p class="note">Each keeps its number from the first page, so the record stays one. Answer by number.</p>
+      <p class="note">Each keeps its number from the first page, so the record stays one. Answer by number and option: "2 A".</p>
+      <p class="note" id="calls-said"></p>
     </div>
-    <ul class="rows" id="settled"></ul>
+    <ul class="points">
+      <li>The situation: what the call is about, in plain words</li>
+      <li>Each option: its rule, then example episodes with the labels they would carry</li>
+      <li>A label reads as its question, then its value: both are from the labels page unless marked new</li>
+      <li>What changes: the rows that would move, each shown to me before it writes</li>
+    </ul>
+    <div class="bar">
+      <div class="switch" role="group" aria-label="Calls" id="which">
+        <button type="button" data-which="open" aria-pressed="true">Open</button>
+        <button type="button" data-which="all" aria-pressed="false">Every call</button>
+      </div>
+    </div>
     <div id="calls"></div>
   </section>
 </main>
@@ -189,12 +201,46 @@ if (DATA.sites) {
   $('sites-panel').hidden = true;
 }
 
-$('settled').innerHTML = DATA.settled.map((s) => line(s[0] + '. ' + esc(s[1]), chip('On the labels page', 'info'), '<span>' + esc(s[2]) + '</span>')).join('');
-$('calls').innerHTML = DATA.calls.map((c) => '<div class="list" id="call-' + c.n + '"><h3>' + c.n + '. ' + esc(c.ask) + '</h3><ul class="rows">'
-  + line('Today', '', c.today.map((t) => '<span>' + esc(t) + '</span>').join(''))
-  + line('Recommended', chip('Pick', 'good'), '<span>' + esc(c.pick) + '</span><span>' + esc(c.why) + '</span>')
-  + line('The other way', '', '<span>' + esc(c.other) + '</span>')
-  + line('What it changes', '', '<span>' + esc(c.moves) + '</span>') + '</ul></div>').join('');
+const STATE = { open: ['Open', 'accent'], answered: ['Answered', 'good'], reopened: ['Reopened by my note', 'warn'] };
+const label = (l) => '<span class="bar">' + chip(l[0]) + '<span>' + esc(l[1]) + '</span>' + (l[2] ? chip('New', 'good') : '') + '</span>';
+const lines = (list) => list.map((t) => '<span>' + esc(t) + '</span>').join('');
+function option(o) {
+  return line(esc(o.name), o.pick ? chip('Recommended', 'good') : '', '<span>' + esc(o.rule) + '</span>'
+    + o.cases.map((c) => '<span>' + esc(c[0]) + '</span>' + (c[1].length ? '<span class="bar">' + c[1].map(label).join('') + '</span>' : '')).join(''));
+}
+function call(c) {
+  const note = DATA.research.filter((r) => r.call === c.n).map((r) => line(esc(r.title), chip('Researched', 'info'), lines(r.lines)
+    + '<span class="bar">' + r.sources.map((s) => '<a href="' + esc(s[1]) + '">' + esc(s[0]) + '</a>').join('') + '</span>')).join('');
+  return '<div class="list" id="call-' + c.n + '"><div class="bar"><h3>' + c.n + '. ' + esc(c.ask) + '</h3>' + chip(STATE[c.state][0], STATE[c.state][1]) + '</div><ul class="rows">'
+    + (c.said ? line('My words', '', '<span>"' + esc(c.said) + '"</span>') : '')
+    + (c.settled ? line('Settled', '', lines(c.settled) + '<span class="bar">' + c.labels.map(label).join('') + '</span>') : '')
+    + (c.situation ? line('The situation', '', lines(c.situation)) : '')
+    + (c.terms ? line('The words used', '', c.terms.map((t) => '<span><strong>' + esc(t[0]) + '</strong>: ' + esc(t[1]) + '</span>').join('')) : '')
+    + (c.steps ? line('How it is decided', '', c.steps.map((t, i) => '<span>' + (i + 1) + '. ' + esc(t) + '</span>').join('')) : '')
+    + (c.options ? c.options.map(option).join('') : '')
+    + (c.why ? line('Why the pick', '', '<span>' + esc(c.why) + '</span>') : '')
+    + note
+    + line('What changes', '', '<span>' + esc(c.changes) + '</span>') + '</ul>'
+    + (c.list ? '<div class="scroll"><table class="table fit"><colgroup><col class="c-name"><col class="c-what"><col class="c-what"><col class="c-wide"></colgroup>'
+      + '<thead><tr><th scope="col">Episodes</th><th scope="col">I ruled</th><th scope="col">The rule gives</th><th scope="col">Why the rule says so</th></tr></thead><tbody>'
+      + c.list.map((d) => '<tr><th scope="row">' + esc(d.series + ' ' + d.episodes.join(', ')) + '</th><td>' + esc(d.ruled) + ', ' + esc(d.on) + '</td><td>' + esc(d.rule) + '</td><td>' + esc(d.why) + '</td></tr>').join('')
+      + '</tbody></table></div>' : '')
+    + '</div>';
+}
+const calls = { which: 'open' };
+function drawCalls() {
+  $('calls').innerHTML = DATA.calls.filter((c) => calls.which === 'all' || c.state !== 'answered').map(call).join('');
+}
+const CT = DATA.call_tally;
+$('calls-said').textContent = DATA.calls.length + ' calls: ' + (CT.answered || 0) + ' answered, ' + (CT.open || 0) + ' open, ' + (CT.reopened || 0) + ' reopened by my note';
+$('which').addEventListener('click', (e) => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  calls.which = b.dataset.which;
+  $('which').querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.which === calls.which)));
+  drawCalls();
+});
+drawCalls();
 draw();
 </script>
 </body>

@@ -291,72 +291,213 @@ CANNOT = ('needed fact unsaid', 'fact_missing', 'word_missing', 'sources_split',
 cannot = sum(b['episodes'] for b in behind['buckets'] if any(w in b['what'] for w in CANNOT))
 if sum(1 for b in behind['buckets'] if any(w in b['what'] for w in CANNOT)) != len(CANNOT):
     raise SystemExit('behind.json: a bucket call 7 names is missing or named twice')
+
+# the ruled groups the rule does not reproduce, as the checked proof holds them (call 9)
+proof = [json.loads(x) for x in open(HERE.parent / 'classify' / 'proof2.jsonl') if x.strip()]
+differs = [{'series': p['series'], 'episodes': p['episodes'], 'ruled': p['ruled'], 'on': p['ruled_on'], 'rule': p['verdict'].split('table ')[1].split(',')[0], 'why': p['why']}
+           for p in proof if p['verdict'].startswith('differs')]
+differ_eps = sum(len(d['episodes']) for d in differs)
+differ_old = sum(len(d['episodes']) for d in differs if d['on'] < '2026-09-04')
+rulings_in_force = behind['pins_in_force']
+
+# A call: its number (kept from the first page), the question, where it stands (open, answered, reopened), my words on
+# it, the situation in plain lines, the options (a rule, then example episodes with the labels each would carry),
+# why the pick, what changes in the data. A label is [question, value] in the structure's own words, checked below;
+# [question, value, 'new'] is one the labels page does not have yet.
+A, B, C = 'Option A', 'Option B', 'Option C'
 calls = [
-    {'n': 2, 'ask': 'A source scene inside an episode the studio mostly added: when does it make the episode Mixed?',
-     'today': ['Nothing stored: my rulings say sliver or significant', 'Read against my 902 rulings in force by the classification pass'],
-     'pick': 'Only when it is adapted only here and the story moves in it', 'why': 'Closest to how I ruled: 725 agree, 15 differ. Research records one more fact, Story weight',
-     'other': 'Whenever it is adapted only here: no new fact, 737 agree, 24 differ', 'moves': 'How Affects the type is worked out. No stored type changes by this alone'},
-    {'n': 3, 'ask': 'Are Type and Story weight two answers, stored apart?',
-     'today': ['One label does both jobs: filler means "not from the source" and "does not matter"', f'Story weight today: one note, side_story, on {count("annotations", kind="side_story")} episodes'],
-     'pick': 'Yes, as the labels page has it', 'why': 'Type says where the story comes from. Story weight says what it is to the story',
-     'other': 'One label, as the two filler lists do', 'moves': 'Nothing stored changes. Whether a screen shows Story weight is a later design call'},
-    {'n': 4, 'ask': 'Does a recap count for nothing, so that what is new decides the Type?',
-     'today': [f'{L["recap"]["note"]} episodes carry a recap note: ' + ', '.join(f'{c} {t}' for t, c in sorted(recap_types.items(), key=lambda x: -x[1])), stored('fist-of-the-north-star', 57), stored('detective-conan', 128, 1000, 1001),
-               'The recap in these four is in my rulings: none carries a stored recap note'],
-     'pick': 'Yes: one rule', 'why': 'A recap part never affects the Type. The parts that are new decide it',
-     'other': 'A recap keeps the episode Mixed or Filler by itself', 'moves': 'fist-of-the-north-star 57 becomes Canon with its recap noted. detective-conan 128, 1000 and 1001 go to research for what is new'},
-    {'n': 5, 'ask': 'Source material with Different events: Canon or Mixed?',
-     'today': [stored('the-promised-neverland', 23), stored('soul-eater', 36), 'The two rulings go opposite ways'],
-     'pick': 'Mixed when the changed event is a Turning point. Otherwise Canon, with Different events noted', 'why': 'One rule for both, and the reader is told either way',
-     'other': 'Always Canon, noted. Or always Mixed', 'moves': 'Each of the two is read again under the rule and shown to me before and after'},
-    {'n': 6, 'ask': 'An episode added by the studio that bridges the main story: Filler or Mixed?',
-     'today': [stored('chrono-crusade', 5, 7, 11, 12), 'Ruled mixed, with nothing from the source in them'],
-     'pick': 'Filler, with Story weight: Main story', 'why': 'Type says where it comes from. Story weight says the story needs it',
-     'other': 'Mixed, as ruled', 'moves': '4 episodes from Mixed to Filler, shown to me first'},
-    {'n': 7, 'ask': 'When the recorded facts cannot work out a Type, what does a visitor see?',
-     'today': [f'{cannot:,} episodes where a needed fact is unsaid, a word is missing, two sources split or two rules collide',
-               f'{default_only:,} more say canon only by default: {default_groups["largest_groups"][0]["episodes"]:,} on rows made from Wikipedia or AniList that no list classified, {default_groups["largest_groups"][1]["episodes"]} on staged series'],
-     'pick': 'The stored Type stays, with Look again. Never a dash where a list has a label', 'why': 'A list\'s label is still the best reading until the fact is recorded',
-     'other': 'A dash until it is settled', 'moves': f'Nothing for the first group. The {default_only:,} at the default become Not classified yet, as the labels page has it: a dry run first, since it changes what a visitor sees'},
-    {'n': 8, 'ask': 'Can an episode of an anime-first series be Mixed?',
-     'today': [f'{af_types["mixed"]} mixed episodes on {len(af_mixed)} anime-first series: ' + ', '.join(f'{s} {n}' for s, n in af_mixed.most_common(3)), f'All {len(anime_first)} anime-first series together hold {af_types["filler"]} filler episodes and {af_types["canon"]:,} canon'],
-     'pick': 'No: Mixed is retired there, and the rows go to research', 'why': 'With no separate source, nothing is "added by the studio". Recap and Side story say what those episodes are',
-     'other': 'Keep Mixed there, with its own meaning', 'moves': f'{af_types["mixed"]} episodes to research. The {af_types["filler"]} filler ones on anime-first series are read in the same sitting'},
-    {'n': 9, 'ask': 'My rulings the rule does not reproduce: looked at again?',
-     'today': ['24 episodes in 17 groups, 22 of them ruled before 2026-09-04: counted under the other way of call 2', 'Under the recommended way of call 2: 15 episodes'],
-     'pick': 'One sitting, each shown before and after', 'why': 'And the count kept as a census class, run again whenever a rule changes',
-     'other': 'Left as ruled, each marked as an exception', 'moves': 'Up to 24 episodes, each on my word'},
-    {'n': 11, 'ask': '"Between episodes" as the name for a 12.5 or an unnumbered entry in the list?',
-     'today': ['Nothing stored says it', 'The value is on the labels page under Place in the series'],
-     'pick': 'Keep "Between episodes"', 'why': 'It says where the entry sits, whatever its number looks like',
-     'other': 'A name of mine', 'moves': 'A word only'},
-    {'n': 12, 'ask': 'TV short, ONA, Hiatus, Cancelled, Confidence and Re-edit: now, or with the builds?',
-     'today': ['No row carries any of them', 'AniList gives ONA for 153 and TV short for 14 of the works we hold'],
-     'pick': 'With the builds: the words join the lists, and rows get them as a source gives them', 'why': 'ONA and TV short by a script from AniList, a dry run first. Re-edit by my ruling, series by series',
-     'other': 'Later, as a pass of their own', 'moves': 'No row until its dry run'},
-    {'n': 13, 'ask': f'The {sum(div.values())} divergence notes: split by a rule, or read one by one?',
-     'today': [f'{div["canon"]} on a canon episode, {div["filler"]} on a filler one, {div["other"]} on a mixed one', 'One word for a small change and for different events'],
-     'pick': 'Read: a script on each note\'s words first, workers on the rest, a checker after', 'why': 'A rule from the Type would call soul-eater 36 Minor changes. An honest gap beats a guess',
-     'other': 'By the Type: canon is Minor changes, filler is Different events', 'moves': 'Until a note is read it stays as it is today, with Look again'},
-    {'n': 14, 'ask': 'Five source types the database allows and no series carries: on the list, or off?',
-     'today': ['Manhua, Doujinshi, Web novel, Novel and Other are allowed, each with its own handling written', f'No series carries one. The labels page listed the {len(FIELDS["Source type"])} that have rows'],
-     'pick': 'Manhua, Doujinshi, Web novel and Novel join Source type. Other is retired', 'why': 'The four are real kinds the catalog will meet. "Other" names nothing: Not known yet is the honest gap',
-     'other': 'Only the seven with rows, and a new kind is added the day a series needs it', 'moves': 'No row. The list of allowed words only'},
+    {'n': 1, 'state': 'open', 'ask': 'Each part of an episode answers five questions. Are these the five?',
+     'said': '1 and 10 need more clarification on what is meant',
+     'situation': ['An episode is one part or several', 'A part is a stretch that comes from one place: 18 minutes the studio added, then 4 minutes from chapter 52',
+                   'Every part answers the same questions, and the episode\'s Type is worked out from the answers',
+                   'The five: From, Adapted, Treated, Story weight, and Affects the type, which is worked out from the others'],
+     'options': [
+         {'name': A, 'pick': True, 'rule': 'Yes: these five, as the labels page has them', 'cases': [
+             ['Part 1, 18 minutes', [['From', 'Added by the studio'], ['Story weight', 'Side story']]],
+             ['Part 2, 4 minutes', [['From', 'The source'], ['Adapted', 'Only here'], ['Treated', 'As written'], ['Story weight', 'Main story'], ['Affects the type', 'Yes']]],
+             ['So the episode is', [['Type', 'Mixed'], ['How much is canon', 'A scene']]]]},
+         {'name': B, 'rule': 'A word changed or a question added: I say which', 'cases': []}],
+     'why': 'I called the labels page "a great shape now". This only asks me to confirm that covers the five',
+     'changes': 'Nothing stored. It fixes the words the builds use'},
+    {'n': 2, 'state': 'open', 'ask': 'An episode the studio added, with one scene from the source: Filler or Mixed?',
+     'said': 'like a source scene inside an episode the studio added so youre saying other than the source scene its all filler right? and asking when is it ocnsidered strong enough for mixed?',
+     'situation': ['Yes: everything in the episode is added by the studio, except one scene that adapts a source chapter',
+                   'The question is when that one scene is enough to make the episode Mixed'],
+     'terms': [['Adapted: Only here', 'No other episode adapts this scene. A label on the labels page, under "Each part of an episode". New: no row carries it yet'],
+               ['Adapted: Also elsewhere', 'Another episode adapts the same scene, so this one is a repeat or a preview'],
+               ['The story moves in it', 'The scene\'s Story weight is Main story or Turning point, and not Side story']],
+     'options': [
+         {'name': A, 'pick': True, 'rule': 'Mixed only when the scene is adapted only here, and the story moves in it', 'cases': [
+             ['The scene is only here, and the story moves in it', [['Type', 'Mixed'], ['How much is canon', 'A scene'], ['Adapted', 'Only here'], ['Story weight', 'Main story']]],
+             ['The scene is only here, and nothing moves: a gag, a cameo', [['Type', 'Filler'], ['How much is canon', 'A scene'], ['Adapted', 'Only here'], ['Story weight', 'Side story']]],
+             ['Another episode adapts the scene too', [['Type', 'Filler'], ['How much is canon', 'A scene'], ['Adapted', 'Also elsewhere']]]]},
+         {'name': B, 'rule': 'Mixed whenever the scene is adapted only here, whatever happens in it', 'cases': [
+             ['The scene is only here: story or gag alike', [['Type', 'Mixed'], ['How much is canon', 'A scene'], ['Adapted', 'Only here']]],
+             ['Another episode adapts the scene too', [['Type', 'Filler'], ['How much is canon', 'A scene'], ['Adapted', 'Also elsewhere']]]]}],
+     'why': f'Run against my {rulings_in_force} rulings, A contradicts 15 and B contradicts 24. A costs research one more fact a scene: its Story weight',
+     'changes': 'No stored Type by itself. It sets how a Type is worked out from here on, and which of my rulings come up in call 9'},
+    {'n': 3, 'state': 'answered', 'ask': 'Are Type and Story weight two answers, stored apart?',
+     'said': '3 yes your recommend',
+     'settled': ['Type says where the story comes from', 'Story weight says what it is to the story', 'Whether a screen shows Story weight is a later design call'],
+     'labels': [['Type', 'Filler'], ['Story weight', 'Main story']], 'changes': 'Nothing stored changes by this'},
+    {'n': 4, 'state': 'open', 'ask': 'A recap: what decides its Type?',
+     'said': 'if its a recap with nothing new (meaning no filler no mixed no canon) then it stays as type recap? if it has canon is it canon+recap ? or is it mixed? I think mixed does not work cause we use that for filler can canon',
+     'situation': ['Yes, two labels: Format says it is a recap, Type says what is new in it',
+                   'The recap itself never counts toward the Type',
+                   'Mixed keeps its one meaning: part from the source, part added by the studio. A recap never makes an episode Mixed',
+                   'Format is Recap when most of the episode is recap. A regular episode with a recap stretch stays TV, with the stretch noted as a part'],
+     'options': [
+         {'name': A, 'pick': True, 'rule': 'What is new decides the Type', 'cases': [
+             ['A recap with new scenes from the source: "Recap / Canon", always shown', [['Format', 'Recap'], ['Type', 'Canon']]],
+             ['A recap with new scenes added by the studio: "Recap / Filler"', [['Format', 'Recap'], ['Type', 'Filler']]],
+             ['A recap with new scenes of both kinds: "Recap / Mixed"', [['Format', 'Recap'], ['Type', 'Mixed']]],
+             ['A recap with nothing new: call 15', [['Format', 'Recap']]],
+             ['A regular episode, half recap, half new source: fist-of-the-north-star 57', [['Format', 'TV'], ['Type', 'Canon'], ['From', 'Recap of earlier episodes']]]]},
+         {'name': B, 'rule': 'The recap counts as non-source material, as stored today', 'cases': [
+             ['fist-of-the-north-star 57, as I ruled it', [['Format', 'TV'], ['Type', 'Mixed']]]]}],
+     'why': 'One rule, and it matches how I described it on the labels page: canon inside a recap cannot be toggled off',
+     'changes': f'{stored("fist-of-the-north-star", 57)} becomes Canon, its recap noted. detective-conan 128, 1000 and 1001 go to research for what is new in each. Each shown to me before it writes'},
+    {'n': 5, 'state': 'open', 'ask': 'An episode adapts the source, but something happens differently: Canon or Mixed?',
+     'said': 'can you better break down what is meant here and help me work through how we decide the logic of this',
+     'situation': ['The episode adapts source chapters, so its material is from the source',
+                   'But an outcome differs from the source: someone lives who dies, a fight ends another way',
+                   'Small differences in staging or detail are not this call: they are Minor changes, and the episode is Canon',
+                   'This call is Different events: what happens is not what the source has'],
+     'steps': ['Is the event in the source at all? No: it is a part added by the studio, and calls 2 and 6 decide',
+               'The same events, with small differences? Treated: Minor changes. Canon',
+               'The same event, with another outcome? Treated: Different events. Then one more question',
+               'Does the story after it depend on that outcome? Yes: it is a Turning point. Mixed',
+               'No: Canon, with Different events noted'],
+     'options': [
+         {'name': A, 'pick': True, 'rule': 'Mixed when the changed outcome is a Turning point. Otherwise Canon, noted', 'cases': [
+             ['the-promised-neverland 23: chapters 172 to 178 beat for beat, but Isabella lives and Emma keeps her memories', [['Type', 'Mixed'], ['Treated', 'Different events'], ['Story weight', 'Turning point']]],
+             ['A changed outcome the story never returns to', [['Type', 'Canon'], ['Treated', 'Different events'], ['Story weight', 'Main story']]],
+             ['The same events, staged differently', [['Type', 'Canon'], ['Treated', 'Minor changes']]]]},
+         {'name': B, 'rule': 'Always Canon, with Different events noted: Type only says where the material comes from', 'cases': [
+             ['the-promised-neverland 23', [['Type', 'Canon'], ['Treated', 'Different events']]]]},
+         {'name': C, 'rule': 'Always Mixed, however small the changed outcome', 'cases': [
+             ['A changed outcome the story never returns to', [['Type', 'Mixed'], ['Treated', 'Different events']]]]}],
+     'why': 'Type tells a reader whether the episode is the source\'s story. When a turning point is changed, a reader who goes on to the manga meets a different story, and Canon alone would not be true',
+     'changes': f'{stored("the-promised-neverland", 23)} stays as I ruled it. {stored("soul-eater", 36)} is read again in call 9\'s sitting. New research records Treated and Story weight on a changed outcome'},
+    {'n': 6, 'state': 'answered', 'ask': 'An episode added by the studio that bridges the main story: Filler or Mixed?',
+     'said': 'if its all filler but starts to bridge the main story wihtout canon we still classify it as filler but also have a main story weight? i think that makes sense to me',
+     'settled': ['Yes: nothing in it is from the source, and it still carries the main story forward', 'Filler, with Story weight: Main story', 'If it held a source scene, call 2 would decide'],
+     'labels': [['Type', 'Filler'], ['From', 'Added by the studio'], ['Story weight', 'Main story']],
+     'changes': f'{stored("chrono-crusade", 5, 7, 11, 12)}: the four go to Filler. Shown to me before it writes'},
+    {'n': 7, 'state': 'answered', 'ask': 'When the recorded facts cannot work out a Type, what does a visitor see?',
+     'said': 'okay so youre saying if there is a stored type we keep it with the label it has then on the backend the look again tag means we will investigate it at some point? i think that works',
+     'settled': ['Yes: the stored Type stays, and a visitor sees it as today', 'Look again is ours: a queue the census counts and research works through',
+                 'Whether a visitor ever sees a mark for it is a later design call',
+                 f'{cannot:,} episodes are in that queue today: a needed fact is unsaid, a word is missing, two sources split or two rules collide'],
+     'labels': [['Look again', 'Look again']],
+     'changes': f'Nothing a visitor sees. Apart from this: the {default_only:,} episodes that say canon only by default become Not classified yet, as on the labels page, and that dry run comes to me first'},
+    {'n': 8, 'state': 'reopened', 'ask': 'An anime-first series: what do Filler and Mixed mean there?',
+     'said': 'i think there is a consideration where it can be mixed -- satoshi kon\'s shonen bat ... 3 episodes before the last few episodes are most definitely filler ... so just to say an anime first series can potentially be mixed or filler although its likely rare and uncommon',
+     'situation': ['The page recommended retiring Mixed on anime-first series. My note reverses that',
+                   'On an anime-first series the anime is the source, so "from the source" cannot be the test',
+                   'The test there is the story its creators set out to tell: an episode is in it, outside it, or part of each',
+                   'Outside it needs someone who says so. I asked for a way to say who: "like filler author decided"'],
+     'options': [
+         {'name': A, 'pick': True, 'rule': 'Type is read against the creators\' own story, and a Filler there says who placed it outside', 'cases': [
+             ['Part of the story its creators tell', [['Type', 'Canon']]],
+             ['Stand-alone, the main story does not need it, and the creator says so', [['Type', 'Filler'], ['Story weight', 'Side story'], ['Placed outside the story', 'By the creator', 'new']]],
+             ['The same, said only by fans or critics', [['Type', 'Filler'], ['Story weight', 'Side story'], ['Placed outside the story', 'By the fans', 'new'], ['Confidence', 'Medium']]],
+             ['Part of each: rare', [['Type', 'Mixed']]]]},
+         {'name': B, 'rule': 'The same test, with no new label: the cited source and Confidence carry who says so', 'cases': [
+             ['Stand-alone, and the creator says so', [['Type', 'Filler'], ['Story weight', 'Side story'], ['Confidence', 'High']]]]},
+         {'name': C, 'rule': 'Mixed and Filler retired on anime-first series: what the page said before my note', 'cases': []}],
+     'why': 'It mirrors "Accepted as canon", which already says by the author, the studio or the fans. Who says it is what separates a creator\'s word from a feeling',
+     'changes': f'The {af_types["mixed"]} mixed and {af_types["filler"]} filler episodes on the {len(anime_first)} anime-first series are each read under the rule, with who says so recorded. Paranoia Agent is not in the catalog: its three episodes are being researched now as the rule\'s test case'},
+    {'n': 9, 'state': 'open', 'ask': 'My rulings the new rule does not reproduce: what happens to them?',
+     'said': 'can you better explain this one i think i agree but want to understand better',
+     'situation': [f'The classification pass ran the new rule over my {rulings_in_force} rulings in force',
+                   'Most come out the way I ruled',
+                   f'{differ_eps} episodes in {len(differs)} groups do not: I ruled one Type, the rule works out another. They are listed below',
+                   f'{differ_old} of the {differ_eps} I ruled before 2026-09-04, on older logic',
+                   'With Option A of call 2 the count is 15, since some of these turn on that call',
+                   'In my answer on call 13 I said every ruling has to be read against the new logic. That reads as yes to Option A here, and wider than these'],
+     'options': [
+         {'name': A, 'pick': True, 'rule': 'One sitting on a page. For each episode: my ruling and its reason, what the rule gives, the labels either way. I pick one of three, episode by episode', 'cases': [
+             ['Follow the rule: the stored Type changes', []], ['Keep mine, as a named exception with its reason', []], ['The rule is wrong: it is fixed, and everything is run again', []]]},
+         {'name': B, 'rule': 'Left as ruled, each marked as an exception. Nothing changes, and the catalog keeps rulings made on two logics', 'cases': []}],
+     'why': 'And a standing check with it: whenever a rule changes, this list is counted again by the census, so a ruling and a rule can never drift apart unseen',
+     'changes': f'Up to {differ_eps} episodes, each on my word. Then the wider read of every ruling, with the builds',
+     'list': differs},
+    {'n': 10, 'state': 'open', 'ask': 'Three words the first page left open. Does "a frame" need a word?',
+     'said': '1 and 10 need more clarification on what is meant',
+     'situation': ['The first page listed three words it had not settled',
+                   '"First here against only here": settled on the labels page as Adapted, Only here or Also elsewhere',
+                   '"What an original episode does for the story": settled as Story weight. Call 6 is its example',
+                   '"A frame" is the one left: new bookend scenes wrapped around other material. Two characters sit down and remember, then old clips play'],
+     'options': [
+         {'name': A, 'pick': True, 'rule': 'No word of its own: the bookend is a part like any other', 'cases': [
+             ['The bookend scenes', [['From', 'Added by the studio'], ['Story weight', 'Side story']]],
+             ['The clips between them', [['From', 'Recap of earlier episodes']]],
+             ['So the episode is a recap whose only new part is a moment', [['Format', 'Recap'], ['How much is canon', 'A moment']]]]},
+         {'name': B, 'rule': 'A value of its own, "Frame", under Treated', 'cases': []}],
+     'why': 'A frame is always a small part that comes from somewhere. From and Story weight already say what it is',
+     'changes': 'Nothing stored'},
+    {'n': 11, 'state': 'answered', 'ask': '"Between episodes" as the name for a 12.5 or an unnumbered entry in the list?',
+     'said': '11 yes agree w recommended', 'settled': ['The name is "Between episodes"'], 'labels': [['Place in the series', 'Between episodes']], 'changes': 'A word only'},
+    {'n': 12, 'state': 'answered', 'ask': 'TV short, ONA, Hiatus, Cancelled, Confidence and Re-edit: now, or with the builds?',
+     'said': '12 yes we need to update all these or whatever you recommend',
+     'settled': ['All six join their lists with the builds', 'ONA and TV short reach rows by a script from AniList, a dry run first', 'Re-edit by my ruling, series by series', 'Confidence on research from here on'],
+     'labels': [['Format', 'TV short'], ['Format', 'ONA'], ['The anime\'s run', 'Hiatus'], ['The anime\'s run', 'Cancelled'], ['Confidence', 'High'], ['Series relation', 'Re-edit']],
+     'changes': 'No row until its dry run'},
+    {'n': 13, 'state': 'answered', 'ask': f'The {sum(div.values())} divergence notes: split by a rule, or read one by one?',
+     'said': '13 yes your recommended is good and in general yes as we apply all our new labels and ids to all our data for our shapes we will have to evaluate any rulings as they were all made with a more immature logic and when i was not able to be as consistent so if we have the data and notes that can still be useful, but need to make sure the rulings match up with our new logics and shape for the data',
+     'settled': ['Each note is read: a script on its words first, workers on the rest, a checker after', 'Until a note is read it stays as it is today, with Look again',
+                 'And wider, in my words: every ruling is read against the new logic as the labels are applied. That is call 9'],
+     'labels': [['Treated', 'Minor changes'], ['Treated', 'Different events']],
+     'changes': f'{div["canon"]} notes on a canon episode, {div["filler"]} on a filler one, {div["other"]} on a mixed one'},
+    {'n': 14, 'state': 'answered', 'ask': 'Five source types the database allows and no series carries: on the list, or off?',
+     'said': '14 yes i think initially i was trying to avoid complicating the data shape but its cause i didnt have a good straegy for labeling so i think now its okay to include the source types we have and make sure theyre respresented if we have the data and figure out best strategy here',
+     'settled': ['Manhua, Doujinshi, Web novel and Novel join Source type', 'Other is retired, as recommended: a series whose source is not known has none set, and I can keep it by saying so',
+                 'The strategy: a kind is on the list once its handling is written, and a series gets it only from a source or a ruling'],
+     'labels': [['Source type', 'Manhua', 'new'], ['Source type', 'Doujinshi', 'new'], ['Source type', 'Web novel', 'new'], ['Source type', 'Novel', 'new']],
+     'changes': 'No row. The list of allowed words only'},
+    {'n': 15, 'state': 'open', 'ask': 'A recap with nothing new in it: what is stored as its Type?',
+     'said': 'if its a recap with nothing new (meaning no filler no mixed no canon) then it stays as type recap?',
+     'situation': ['New, from my question on call 4', 'Recap is the Format. The Type says what is new, and here nothing is',
+                   f'Today such a recap is stored filler: the {L["recap"]["kind"]} recap episode and the {L["recap"]["works"]} recap works'],
+     'options': [
+         {'name': A, 'pick': True, 'rule': 'No Type at all: it shows as "Recap" alone, and a toggle can hide it', 'cases': [
+             ['Old footage only', [['Format', 'Recap'], ['Type', 'No type', 'new']]]]},
+         {'name': B, 'rule': 'Filler, as stored today', 'cases': [
+             ['Old footage only', [['Format', 'Recap'], ['Type', 'Filler']]]]}],
+     'why': 'Filler would say the studio added a story, and there is no new story. An empty Type is the true answer, allowed only when the Format is Recap',
+     'changes': f'{L["recap"]["kind"] + L["recap"]["works"]} rows from filler to no Type, a dry run first. The app\'s filler counts and filters learn the empty case'},
 ]
-settled = [
-    [1, 'The five facts and their words', 'On the labels page as From, Adapted, Affects the type, Treated and Story weight, with A moment and A scene as sizes. Mine to confirm'],
-    [10, 'Words still open', 'Only here and Also elsewhere are on the labels page. What an added episode does for the story is Story weight. "A frame" has no word: recommended none, since a frame is a part like any other. Mine to confirm'],
-]
+NEW_OK = {('Placed outside the story', 'By the creator'), ('Placed outside the story', 'By the fans'), ('Type', 'No type'),
+          ('Source type', 'Manhua'), ('Source type', 'Doujinshi'), ('Source type', 'Web novel'), ('Source type', 'Novel')}
+for c in calls:
+    if c['state'] not in ('open', 'answered', 'reopened'):
+        raise SystemExit(f'call {c["n"]}: a state the page has no word for')
+    named = list(c.get('labels', [])) + [l for o in c.get('options', []) for _, ls in o['cases'] for l in ls]
+    for l in named:
+        if len(l) == 3:
+            if (l[0], l[1]) not in NEW_OK:
+                raise SystemExit(f'call {c["n"]}: {l[:2]} is marked new and is not on the list of new words')
+        elif l[0] not in FIELDS or (l[1] not in FIELDS[l[0]] and l[0] != 'Affects the type'):
+            raise SystemExit(f'call {c["n"]}: the structure has no {l[0]!r}: {l[1]!r}')
+    if c['state'] != 'answered' and sum(1 for o in c['options'] if o.get('pick')) != 1:
+        raise SystemExit(f'call {c["n"]}: one option is the pick')
+call_tally = collections.Counter(c['state'] for c in calls)
+settled = []
 
 # where the old words are read, from the two inventories (their rows checked by the session)
 inv = HERE / 'sites.json'
 sites = json.loads(inv.read_text()) if inv.exists() else None
 
+# a research note under a call, when its file is there: {call, title, lines: [...], sources: [[name, address]...]}
+note = HERE / 'research.json'
+research = json.loads(note.read_text()) if note.exists() else []
+
 listed = [{'id': g['id'], 'section': g['section'], 'title': g['title'], 'answers': g['answers'], 'stored': g['stored']} for g in groups]
 data = {'read': L['data']['read'] if 'data' in L else '2026-12-13', 'sections': SECTIONS, 'lists': listed, 'rows': rows, 'tally': dict(tally),
         'stored_labels': sum(1 for r in rows if r['stored']), 'ruling_words': sum(1 for r in rows if not r['stored']),
         'questions': questions, 'new_values': new_values, 'new_questions': new_questions, 'blocks': [b['title'] for b in structure],
-        'looks': looks, 'faults': faults, 'calls': calls, 'settled': settled, 'sites': sites,
+        'looks': looks, 'faults': faults, 'calls': calls, 'call_tally': dict(call_tally), 'research': research, 'sites': sites,
         'totals': {'episodes': len(T['episodes']), 'series': len(T['series']), 'works': len(T['works']), 'notes': len(T['annotations']), 'positions': len(T['anchors'])}}
 data['read'] = '2026-12-13'
 with open(HERE / 'map.jsonl', 'w') as f:
