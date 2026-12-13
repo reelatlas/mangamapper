@@ -1,0 +1,45 @@
+// RM58 wave 4b, stage 1 (2026-12-13): the census classes the mapping of stored labels found, held without a database.
+// Pure; every row is the case's own, the clock is never read.
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { describe, expect, it } from 'vitest';
+import { anchorsOnNoncanonRows, type AnchorRow, type TypedRow } from './census-map';
+import { MAPPING_MODES } from './rulings/mapping-modes';
+
+// vitest runs from the repo root (vite.config.ts); the test environment's import.meta.url is not a file URL
+const AUDIT = readFileSync(resolve(process.cwd(), 'scripts/ingest/audit-ui-truth.ts'), 'utf8');
+
+const anchor = (a: Partial<AnchorRow>): AnchorRow => ({ series_id: 's', episode: 1, chapter: 1, source: 'manual', ...a });
+const ep = (e: Partial<TypedRow>): TypedRow => ({ series_id: 's', number: 1, type: 'canon', ...e });
+
+describe('anchorsOnNoncanonRows (A1 on every series)', () => {
+  it('lists an anchor on a filler row and passes canon and mixed', () => {
+    const rows = [ep({ number: 1, type: 'canon' }), ep({ number: 2, type: 'mixed' }), ep({ number: 3, type: 'filler' })];
+    const out = anchorsOnNoncanonRows([anchor({ episode: 1 }), anchor({ episode: 2 }), anchor({ episode: 3, chapter: 9, source: 'afg' })], rows);
+    expect(out).toEqual([{ anchor: anchor({ episode: 3, chapter: 9, source: 'afg' }), rowType: 'filler' }]);
+  });
+
+  it('reads a loose series too (the blood-blockade-battlefront 12 shape)', () => {
+    expect(MAPPING_MODES['blood-blockade-battlefront']).toBe('loose');
+    const out = anchorsOnNoncanonRows([anchor({ series_id: 'blood-blockade-battlefront', episode: 12, chapter: 30 })], [ep({ series_id: 'blood-blockade-battlefront', number: 12, type: 'filler' })]);
+    expect(out.map((h) => `${h.anchor.series_id} ${h.anchor.episode}`)).toEqual(['blood-blockade-battlefront 12']);
+  });
+
+  it('fails closed on an unknown type, and passes a row-less episode (it cannot be typed: anchor_without_row lists it)', () => {
+    const out = anchorsOnNoncanonRows([anchor({ episode: 4 }), anchor({ episode: 5 })], [ep({ number: 4, type: 'recap' })]);
+    expect(out.map((h) => h.rowType)).toEqual(['recap']);
+  });
+
+  it('matches on the series as well as the number', () => {
+    expect(anchorsOnNoncanonRows([anchor({ series_id: 'a', episode: 3 })], [ep({ series_id: 'b', number: 3, type: 'filler' })])).toEqual([]);
+  });
+
+  it('the census calls it over every anchor, outside the loose skip', () => {
+    expect(AUDIT).toMatch(/anchorsOnNoncanonRows\(anchors, episodes\)/);
+    const skip = AUDIT.indexOf('if (looseAll.has(sid)) continue;');
+    const loopEnd = AUDIT.indexOf('anchorsOnNoncanonRows(anchors, episodes)');
+    expect(skip).toBeGreaterThan(0);
+    expect(loopEnd).toBeGreaterThan(skip);
+    expect(AUDIT.slice(skip, loopEnd)).not.toMatch(/classes\.anchor_on_noncanon_row\.push/);
+  });
+});

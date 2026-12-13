@@ -14,6 +14,7 @@
 import { selectAll } from './lib/db';
 import { anchorNotesRepeated, boundariesBeyondTotal, openFlagGroups, openFlagLine, tableVolumeMismatch, type MangaSeries } from './lib/census-checks';
 import { censusKindLines, censusKindMark, censusKindSummary } from './lib/census-kinds';
+import { anchorsOnNoncanonRows } from './lib/census-map';
 import { namesAndOrigins, shortNamesOf } from './lib/names';
 import { c3Ahead, hasSkipLanguage } from './lib/c3';
 import { COMMUNITY_COUNT_OVERRIDES, CONTINUA_SUPPRESSED, EPISODE_TYPE_OVERRIDES, SOURCE_NUMBERING_SHIFTS, translateEpisodeNumber } from './lib/resolve';
@@ -776,8 +777,8 @@ async function main() {
     // refuses MU pins at the writer; this catches ANY source's violation
     // standing in data. A hit means either the anchor is junk (delete via
     // research, honest terminal on the last canon/mixed ep) or the row's
-    // TYPE is wrong — triage, never auto-delete.
-    const typeByEp = new Map(episodes.map((e: any) => [`${e.series_id}#${e.number}`, e.type]));
+    // TYPE is wrong — triage, never auto-delete. Read over every anchor below
+    // the per-series loops (lib/census-map.ts#anchorsOnNoncanonRows).
     // SLIVER RULE (A10, 2026-08-26 — batch 19 E3 / drift item A-6): the ONE
     // derivation in lib/sliver.ts re-run over EVERY manual anchor's own
     // chapters_adapted record — loose series included (their starts are
@@ -887,11 +888,12 @@ async function main() {
         if (!Number.isInteger(a.chapter) && a.source !== 'manual' && a.source !== 'wiki') {
           classes.anchor_fractional_chapter.push(`${sid}: ep ${a.episode}→ch${a.chapter} (${a.source}) — bonus-chapter scrape? research the true value (bonus association belongs in episode_annotations)`);
         }
-        const rowType = typeByEp.get(`${sid}#${a.episode}`);
-        if (rowType && rowType !== 'canon' && rowType !== 'mixed') {
-          classes.anchor_on_noncanon_row.push(`${sid}: ep ${a.episode}→ch${a.chapter} (${a.source}) anchored on a ${rowType} row — A1 forbids; junk anchor (delete, honest terminal on last canon/mixed ep) or wrong row type?`);
-        }
       }
+    }
+    // A1 over EVERY anchor, loose series included (RM58 question 12, call 4; lib/census-map.ts): it sat inside the loose
+    // skip above and missed blood-blockade-battlefront 12 until 2026-12-13
+    for (const { anchor: a, rowType } of anchorsOnNoncanonRows(anchors, episodes)) {
+      classes.anchor_on_noncanon_row.push(`${a.series_id}: ep ${a.episode}→ch${a.chapter} (${a.source}) anchored on a ${rowType} row — A1 forbids; junk anchor (delete, honest terminal on last canon/mixed ep) or wrong row type?`);
     }
   }
   // AFG title-marker gate (Sean's eyeshield report 2026-08-25): "* Filler"
