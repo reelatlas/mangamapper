@@ -91,7 +91,7 @@ before it: `https://thetvdb.com/api-information`, which answered; the pages that
 five databases and is left out, not read another way. Getting in would take my go for the fetcher or a read in
 my own browser. Every other page a brief names answered a plain request the same hour.
 
-## Wave 1, as it ran (2026-12-12, 20:40 to 20:50)
+## Wave 1, as it ran (2026-12-12, 20:40 to 20:51)
 
 All fourteen ran at once and none was refused by the harness; the last landed 9 minutes 54 seconds after the
 launch. 1.77 million agent tokens where 2.1 was set; 25 to 49 tool calls a worker where 45 to 70 were set. Every
@@ -130,7 +130,7 @@ in takes, is `docs/architecture.md` ▸ "Access".
 - F's `settled_by` words had no word for "waits on another job or source", and 16 classes came back `other`;
 - M's brief did not say which question number a row of each matter takes.
 
-## Wave 2, as it ran (2026-12-12, 21:12 to 21:21)
+## Wave 2, as it ran (2026-12-12, 20:53 to 21:01, read from the transcripts)
 
 Four checkers on Opus 5.5, not three: the rows read off outside pages were a checker's worth by themselves. The
 claims are `checks/c1.jsonl` to `c4.jsonl`, picked by `tools/select.py`; the brief is in `briefs.md`; each
@@ -169,8 +169,8 @@ no checker has read its rows, and `ANSWERS.md` call 13 says so.
 `ANSWERS.md` beside this file: the eleven questions answered, fifteen calls numbered for me, what the session
 fixes in wave 4 without a ruling each, and what goes to the roadmap.
 
-Cost to here: wave 1 1.77 million agent tokens, wave 2 0.58 million: 2.35 million where 2.5 was set; about
-50 minutes of agents' clock from the first launch to the last verdict.
+Cost to here: wave 1 1.77 million agent tokens, wave 2 0.58 million: 2.35 million where 2.5 was set (2.51 with
+worker O); 21 minutes of agents' clock from the first launch to the last verdict.
 
 ## Ways in, proven 2026-12-12
 

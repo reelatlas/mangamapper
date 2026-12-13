@@ -287,19 +287,27 @@ Numbered so I can answer by number. Each: what it is, where to see it, what chan
 |---|---|---|
 | 1 | "we make no revenue and ye can use it but lets not get rate limited and keep building from it as a way to help improve our data and logic, its okay to use them as a source if we ever start making revenue we will re-evaluate" | AniList stays a source as it is used today, inside its rate limit; no letter now; re-evaluated the day there is revenue. The session's note, mine to veto: the clauses on mass collection and on competing services do not turn on revenue; call 4 marks every AniList-copied column, so the re-evaluation is mechanical |
 | 2 | "yes for now lets not have the signin/auth or the library those will be for future versions not part of our v1 will not have user accounts or library to store/favorite etc" | `/auth` and `/library` leave the V1 build; the code stays |
-| 3 | "what does this mean here? is this for mangamapper can you better explain?" | open: explained in chat, awaiting my yes |
+| 3 | "what does this mean here? is this for mangamapper can you better explain?"; then, explained: "yes we can tighten that seems smart and best practice" | yes: the database serves a visitor public series only, and the staging table not at all; the session checks first that nothing I use to see a staged series leans on it |
 | 4 | "yes whatever we can do to make this a more reliable a best system -- and remember not all sources have accurate info sometimes sources cite other sources with inaccurate info and that becomes the prevaling data -- however if there is lotss of conflict we find or some conflict from other sources or forums it would be worth considering if we need tovalidate or come up with the logic our selves basically to confirm" | yes to the recommended shape. Added by my words: two sources count as two only when neither copies the other, so the model records which sources are independent; where sources conflict widely, the value is settled by our own reading of the episode and the chapter, and stored as that |
 | 5 | "whatever is best reliable here" | yes to all three parts |
-| 6 | "by locked is this when a series is finished and we've validated all data? like we lock it or is it something else?" | open: explained in chat, awaiting my yes |
+| 6 | "by locked is this when a series is finished and we've validated all data? like we lock it or is it something else?"; then, explained: "yes since it does nothing and it probably wont for awhile cause we need to get a bunch of data and validate ... whatever you think is best strategy here is fine -- if you think we already have candidates we can evaluate for lock that si cool to" | yes to the lock as recommended, and its order is the session's to set. Set: the mechanism is built with calls 4 and 5 (a writer that reads a value's standing reads `locked` too, so it costs little then); no series is locked until the model, the scan of wave 5 and the candidate test's fixes have landed; the 52 candidates stay a queue, and the first lock is put to me as its own sitting |
 | 7 | "yes whatever is best practice here" | the three tiers stand, with call 4's rule on independent sources in tier 2 |
 | 8 | "yes sure and if we have better automated systems and logic and validation in place then we did before yes we can revise this to better fit our standards but come up w best strategy here on how we carry forward" | yes; `G1` is amended as recommended, the strategy written with the build |
 | 9 | "the about page i want to rework completely so want to schedule a pass where we go throug hthat, but in the meantime yes can do what you propose jsut so we can follow policy guidaelines to be safe" | the three lines as proposed, now; a full rework of the About page goes to the roadmap as its own pass |
-| 10 | "what do you mean by this? like the same email account that is in use for the pages and data we scan? ..." | open: explained in chat, awaiting my pick |
+| 10 | "what do you mean by this? like the same email account that is in use for the pages and data we scan? ..."; then, explained: "ok yes lets do a forwading address -- i think i am using [the address I use for all my websites, named in chat] ... can we do that as the address they see?" | yes: one contact address, the one I named in chat, held in an env value that I set (the env file here, the functions' secrets in Supabase), read by one shared function on every request; the address is written in no file git takes |
 | 11 | "yes im logged into lovable now let mw know what we can do to confirm or figure out" | the session reads my Lovable project in my Chrome, read-only |
 | 12 | "yes sounds good" | one census run now; the census's write moves to a healer in wave 4 |
-| 13 | "yes" | Fandom gets its roster row as a cited research source; the session drafts my letter to Fandom; nothing scheduled before their answer; research keeps reading it at today's pace |
+| 13 | "yes"; then: "for the message to fandom we dont need to send a message dont worry about that it wont be an issue yet ... if we have my contact they can email me if so" | Fandom gets its roster row as a cited research source, read at today's pace through its API, the requests carrying my contact (call 10); no letter; nothing scheduled is built on it. Re-opened the day a scheduled read is wanted |
 | 14 | "yes whatever we cn do to improve our hiearrachies and architecture and structure and logic and make sure we create automated self sustaining and improving and pruning and whatever else system that mirror other ways weve built out kit logic so yes what you recommend" | the three renames now; and the data system gets what the kit gave the docs (ids, generated indexes, a resolver, pruning), as a piece of its own on the roadmap |
 | 15 | "yes" | the four ledger and doc lines are corrected |
+
+**Also ruled, 2026-12-12, on what the evening found.** The Lovable copy: "yes for lovable lts unpublish and we can
+make sure its not active and we dont rely on it for anything"; and on moving off it: "what ever is best here to
+get onto our own lets do it". The two suggestions my usage screen offered (a cheaper model for agents; a
+shorter rules file): "i go with what you recommend ... if they are not offering better we do ours and we
+consider how to make ours better too": no change now; a trial of Sonnet 5.5 on the script-checked inventory
+pieces in wave 5; default effort on such pieces; the rules file's three kit-only sections put to me at the
+kit's next tidy.
 
 ## After my rulings, the same evening
 
@@ -309,7 +317,7 @@ the row (the one figure a checker could not reach); `asterisk_unreviewed` 181; `
 `anilist_resolve_debt` 17. The class `type_source_disagreement` reads 2 where C counted 525 rows on which AFL
 and AFG differ: what the class counts is read in wave 4, with the census fixes.
 
-**Lovable, read in my Chrome (call 11), read-only; I was signed in to both.**
+**Lovable, read in my Chrome (call 11), read-only; I was signed in to both.** (Two later reads are at the end of this list.)
 - Lovable's project `mangaMapper` syncs `main`: every commit of today is in its chat as "Pushed from GitHub",
   each "Build unsuccessful", "Preview is out of date". It shows as Published, on Lovable's free plan
 - Its Supabase view reads "Connected", to the project `mangamapper`, with links to its edge functions and
@@ -323,8 +331,13 @@ and AFG differ: what the class counts is read in wave 4, with the census fixes.
   project and this branch. Lovable is the deployer, by elimination and by its own connection; no page says
   "deployed by". The proof that closes it is RM43's own order: our route first, then Lovable disconnected,
   then a bundle change that deploys only by our route
-- New, for me: the Lovable project is Published while its builds fail, so an old copy of the app may be
-  live on a `lovable.app` address. Unpublishing is a click of mine
+- The Lovable copy is not live: `mangamapper.lovable.app`, the project's only address (no custom domain is
+  connected), answers 404 "Project not found" (read 2026-12-12 21:28). Lovable's dashboard still labels the
+  project Published; the session did not press Publish to look for an unpublish, since it could not tell
+  from the page that the press would only open a menu. Clearing the label is a click of mine
+- The Supabase command on sean-m1 is signed in and linked to the project: `supabase functions list` answers.
+  All five functions carry one update time, 2026-12-11 07:56:57 UTC, 21 seconds after `cb83c749` was
+  committed (the push of 2026-12-08 was followed in 18). Our own deploy route needs no new sign-in
 
 ## What the session fixes in wave 4 without a ruling each
 
