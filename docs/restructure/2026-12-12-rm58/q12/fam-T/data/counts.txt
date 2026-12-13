@@ -1,0 +1,26 @@
+episodes.type {'canon': 15930, 'filler': 3380, 'mixed': 1055}
+episodes.format {'tv': 20122, 'ova': 180, 'movie': 15, 'special': 29, None: 18, 'recap': 1}
+series.manga_status {'finished': 209, 'publishing': 71, 'none': 95}
+series.source_type {'manga': 276, 'original': 39, 'visual_novel': 9, 'light_novel': 44, 'webtoon': 1, 'manhwa': 2, 'video_game': 4}
+series.asterisk_review {None: 194, 'pending': 181}
+titles with "* Filler" 0
+recap format by type {'filler': 1}
+witness claymore 24 filler tv annotations=divergence,partial
+witness claymore 25 filler tv annotations=divergence
+witness claymore 26 filler tv annotations=divergence,graft
+witness detective-conan 128 mixed tv annotations=divergence
+witness detective-conan 1000 mixed tv annotations=divergence
+witness detective-conan 1001 mixed tv annotations=divergence
+witness detective-school-q 44 filler tv annotations=divergence
+witness detective-school-q 45 filler tv annotations=divergence
+witness fist-of-the-north-star 57 mixed tv annotations=partial
+witness fist-of-the-north-star 130 canon tv annotations=divergence
+witness gto-great-teacher-onizuka 42 filler tv annotations=divergence
+witness gto-great-teacher-onizuka 43 filler tv annotations=divergence
+witness neon-genesis-evangelion 25 canon tv annotations=
+witness neon-genesis-evangelion 26 canon tv annotations=
+witness x 21 filler tv annotations=divergence
+witness x 22 filler tv annotations=divergence
+witness x 23 filler tv annotations=divergence
+witness x 24 filler tv annotations=divergence
+witness zatch-bell 119 filler tv annotations=abridged

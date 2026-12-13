@@ -1,0 +1,6 @@
+anchor beelzebub 49 none
+anchor dragon-ball-super 6 none
+anchor fullmetal-alchemist 37 none
+anchor one-piece 214 none
+anchor one-piece 216 none
+anchor one-piece 319 none

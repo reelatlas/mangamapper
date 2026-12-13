@@ -1,0 +1,93 @@
+annotation abridged on type NO_EPISODE_ROW: 15
+annotation abridged on type canon: 211
+annotation abridged on type filler: 7
+annotation abridged on type mixed: 12
+annotation adopted on type canon: 121
+annotation adopted on type mixed: 1
+annotation chain_source on type canon: 11
+annotation chain_source on type mixed: 3
+annotation divergence on type canon: 430
+annotation divergence on type filler: 282
+annotation divergence on type mixed: 133
+annotation graft on type NO_EPISODE_ROW: 1
+annotation graft on type canon: 194
+annotation graft on type filler: 75
+annotation graft on type mixed: 34
+annotation loose_parallel on type canon: 20
+annotation loose_parallel on type filler: 53
+annotation loose_parallel on type mixed: 12
+annotation partial on type NO_EPISODE_ROW: 1
+annotation partial on type canon: 508
+annotation partial on type filler: 25
+annotation partial on type mixed: 88
+annotation rearranged on type NO_EPISODE_ROW: 14
+annotation rearranged on type canon: 950
+annotation rearranged on type filler: 9
+annotation rearranged on type mixed: 108
+annotation recap on type canon: 8
+annotation recap on type filler: 16
+annotation recap on type mixed: 5
+annotation retconned on type filler: 17
+annotation side_source on type canon: 10
+annotation side_source on type filler: 41
+annotation side_source on type mixed: 3
+annotation side_story on type canon: 57
+annotation side_story on type filler: 38
+annotation side_story on type mixed: 21
+annotation unverified on type filler: 3
+annotation unverified on type mixed: 1
+rows with adopted or side_source: 166
+of them with a stored chapter anchor (app draws no mapping): 1
+  by type: {'canon': 1}
+  examples: rurouni-kenshin-2023 34
+adopted rows with a stored anchor: 1
+  examples: rurouni-kenshin-2023 34
+side_source without adopted on canon/mixed rows: 3
+  examples: beelzebub 49, dragon-ball-super 6, fullmetal-alchemist 37
+adopted on filler rows: 0
+  examples: 
+chain_source rows: 14
+chain_source rows with a stored anchor: 0
+  examples: 
+chain_source rows by type: {'mixed': 3, 'canon': 11}
+anchors on filler rows: 2
+  examples: blood-blockade-battlefront 12, my-dress-up-darling 13
+anchors with no episode row: 59
+  examples: aoashi 25, aoashi 26, aoashi 27
+anchor source by episode type: {('afg', 'canon'): 4357, ('manual', 'mixed'): 383, ('manual', 'canon'): 4409, ('afg', 'mixed'): 134, ('wiki', 'mixed'): 1, ('wiki', 'canon'): 4, ('manual', None): 26, ('afg', None): 27, ('afg-continua', 'canon'): 49, ('afg-continua', 'mixed'): 2, ('afg-continua', None): 3, ('mu', 'canon'): 13, ('mu', None): 3, ('mu', 'mixed'): 2, ('afg', 'filler'): 1, ('manual', 'filler'): 1}
+episodes.format recap: [('clannad-after-story', 24)]
+annotation recap rows by type: {'canon': 8, 'filler': 16, 'mixed': 5}
+annotation recap rows by format: {'tv': 29}
+  examples: beelzebub 49, bleach 266, boruto-naruto-next-generations 112
+episodes with format recap: their annotation kinds: [[]]
+watch kind by standing: {('ova', None): 136, (None, None): 3, ('special', None): 181, ('movie', 'filler'): 143, ('recap', 'filler'): 72, ('movie', None): 139, ('special', 'filler'): 98, ('movie', 'canon'): 12, ('ova', 'filler'): 55, ('movie', 'mixed'): 6, ('special', 'canon'): 1, ('ova', 'mixed'): 3, ('ova', 'canon'): 4, ('special', 'mixed'): 1}
+watch recap standing: {'filler': 72}
+episodes format by type: {('tv', 'canon'): 15708, ('tv', 'filler'): 3368, ('tv', 'mixed'): 1046, ('ova', 'canon'): 168, ('movie', 'canon'): 14, ('special', 'filler'): 3, (None, 'canon'): 15, ('ova', 'mixed'): 7, ('ova', 'filler'): 5, ('movie', 'mixed'): 1, ('special', 'canon'): 25, (None, 'filler'): 3, ('recap', 'filler'): 1, ('special', 'mixed'): 1}
+correspondence alignment by type: {('divergent', 'mixed'): 6, ('anime_only', 'mixed'): 4, ('aligned', 'canon'): 1, ('divergent', 'canon'): 36, ('anime_only', 'canon'): 11, ('anime_only', 'filler'): 4, ('divergent', 'filler'): 1}
+correspondence series: {'dragon-ball-super': 63}
+correspondence series source_relation: {'parallel': 63}
+arcs: [('dragon-ball-super', 1, 'shared', 'Battle of Gods'), ('dragon-ball-super', 2, 'side_source', "Resurrection 'F'"), ('dragon-ball-super', 3, 'shared', 'Universe 6'), ('dragon-ball-super', 4, 'anime_only', 'Copy-Vegeta'), ('dragon-ball-super', 5, 'shared', 'Future Trunks'), ('dragon-ball-super', 6, 'anime_only', 'Toei interludes'), ('dragon-ball-super', 7, 'shared', 'Universe Survival'), ('dragon-ball-super', 8, 'manga_only', 'Galactic Patrol Prisoner → Granolah → Super Hero')]
+correspondence rows whose episode also carries a divergence annotation: 20
+correspondence anime_only rows with a side_source or adopted annotation: 1
+source_type x source_relation: {('manga', 'adaptation'): 275, ('original', None): 39, ('visual_novel', 'adaptation'): 9, ('light_novel', 'adaptation'): 44, ('webtoon', 'adaptation'): 1, ('manhwa', 'adaptation'): 2, ('video_game', 'adaptation'): 4, ('manga', 'parallel'): 1}
+source_type x manga_status: {('manga', 'finished'): 206, ('manga', 'publishing'): 69, ('original', 'none'): 38, ('visual_novel', 'none'): 9, ('light_novel', 'none'): 43, ('webtoon', 'none'): 1, ('manhwa', 'finished'): 2, ('manga', 'none'): 1, ('light_novel', 'publishing'): 1, ('video_game', 'finished'): 1, ('original', 'publishing'): 1, ('video_game', 'none'): 3}
+source_relation x mapping_mode: {('adaptation', 'loose'): 9, ('adaptation', 'chapter'): 326, (None, 'chapter'): 38, ('parallel', 'chapter'): 1, (None, 'loose'): 1}
+parallel series: ['dragon-ball-super']
+loose series: ['urusei-yatsura', 'rosario-vampire', 'outlaw-star', 'ouran-high-school-host-club', 'city-hunter', 'blood-blockade-battlefront', 'to-love-ru', 'sgt-frog', 'we-never-learn-bokuben', 'elemental-gelade']
+manga_status none and source_type not original: [('yu-no-a-girl-who-chants-love-at-the-bound-of-this-world', 'visual_novel'), ('mobile-suit-gundam-unicorn', 'light_novel'), ('the-beginning-after-the-end', 'webtoon'), ('fate-apocrypha', 'light_novel'), ('saga-of-tanya-the-evil', 'light_novel'), ('clannad', 'visual_novel'), ('sword-art-online-progressive', 'light_novel'), ('sword-oratoria-is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon-on-the-side', 'light_novel')]
+count manga_status none and source_type not original: 57
+source_origin_country null x manga_status: {'none': 95}
+series.format x source_type original: {'TV': 37, 'TV_SHORT': 1, 'ONA': 1}
+episode types on original series: {'canon': 1501, 'filler': 138, 'mixed': 70}
+episode types on parallel series: {'mixed': 5, 'canon': 108, 'filler': 18}
+episode types on loose series: {'canon': 374, 'mixed': 100, 'filler': 312}
+anchors on loose series: 47
+anchors on original-source series: 0
+continue_kind x continue_source: {(None, None): 5822, ('open', 'healer'): 2104, ('walk', 'healer'): 149, ('walk', 'manual'): 242, ('hole', 'healer'): 301, ('open', 'manual'): 532, ('post_series', 'healer'): 138, ('post_series', 'manual'): 68, ('hole', 'manual'): 44, (None, 'healer'): 2, ('parity', 'manual'): 11, (None, 'manual'): 2}
+parity rows: rosario-vampire 1, rosario-vampire 2, rosario-vampire 3, rosario-vampire 5, rosario-vampire 6, rosario-vampire 7, rosario-vampire 8, rosario-vampire 9, rosario-vampire 10, rosario-vampire 11, rosario-vampire 12
+parity series: {'rosario-vampire': 11}
+continue_kind by episode type: {('open', 'canon'): 2435, ('walk', 'mixed'): 54, ('walk', 'canon'): 336, ('hole', 'canon'): 322, ('post_series', 'canon'): 177, ('open', 'mixed'): 194, ('post_series', 'mixed'): 20, ('open', None): 7, ('post_series', None): 9, ('parity', 'canon'): 7, ('parity', 'mixed'): 4, ('hole', 'mixed'): 21, ('walk', None): 1, ('hole', None): 2}
+watch relation tokens: {'SEQUEL': 135, 'SUMMARY': 70, 'PREQUEL': 39, 'SIDE_STORY': 423, 'OTHER': 94, 'ALTERNATIVE': 97, 'SPIN_OFF': 32, 'PARENT': 4, 'CHARACTER': 12}
+series_relations kinds: {'prequel': 28, 'alternative': 44, 'parent': 24, 'sequel': 50, 'side_story': 16, 'spin_off': 18, 'remake': 6}
+components kind x episode format inside span: see below
+watch origin x standing: {('wiki', None): 38, ('halo', 'filler'): 368, ('halo', None): 421, ('halo', 'canon'): 16, ('halo', 'mixed'): 10, ('wiki', 'canon'): 1}

@@ -1,0 +1,11 @@
+hole example: a-couple-of-cuckoos 24 chapter=60 kind=hole source=healer
+hole example: akame-ga-kill 9 chapter=18 kind=hole source=healer
+hole example: assassination-classroom 47 chapter=180 kind=hole source=healer
+original mixed example: yu-gi-oh-gx 5 type=mixed minted_by=afl source_type=original
+original mixed example: yu-gi-oh-gx 6 type=mixed minted_by=afl source_type=original
+original mixed example: yu-gi-oh-gx 10 type=mixed minted_by=afl source_type=original
+staged example: attack-on-titan-lost-girls 1 type=canon minted_by=manual
+staged example: attack-on-titan-lost-girls 2 type=canon minted_by=manual
+tanya: source_type=light_novel manga_status=none source_origin_country=None
+loose anchor example: to-love-ru 44 chapter=162 source=manual
+loose anchor example: to-love-ru 1 chapter=1 source=manual

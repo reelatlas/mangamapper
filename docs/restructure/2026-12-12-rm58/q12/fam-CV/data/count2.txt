@@ -1,0 +1,20 @@
+open rows 2636
+open by mechanism healer / next START = END: 1801
+open by mechanism manual / next START = END: 461
+open by mechanism healer / other (page-partial span or curated): 303
+open by mechanism manual / other (page-partial span or curated): 71
+open by continue_source / anchor source healer / afg: 1537
+open by continue_source / anchor source healer / manual: 567
+open by continue_source / anchor source manual / manual: 530
+open by continue_source / anchor source manual / afg: 2
+  open example the-apothecary-diaries ep 7 span '9-11' END 11 continue 11; ep 8 span '11-13' START 11
+  open example the-apothecary-diaries ep 8 span '11-13' END 13 continue 13; ep 9 span '13-15' START 13
+  open example kaiju-no-8 ep 3 span '4-6' END 6 continue 6; ep 4 span '6-9' START 6
+series with an open row 160
+null kind: to-love-ru ep 32 END 143 continue 44 source healer mapping_mode loose type canon
+null kind: we-never-learn-bokuben ep 26 END 69 continue 69 source healer mapping_mode loose type None
+null kind: blood-blockade-battlefront ep 12 END 14 continue 14 source manual mapping_mode loose type filler
+null kind: ouran-high-school-host-club ep 26 END 36 continue 37 source manual mapping_mode loose type canon
+post_series rows 206; above total_chapters + 1: 0
+post_series rows on a series not finished: 0
+null stored volume, table exists: outside the table=800

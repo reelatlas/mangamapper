@@ -1,0 +1,1573 @@
+DATE 2026-09-07
+
+scripts/ingest/lib/rulings/applied/batch-23.ts
+scripts/ingest/lib/rulings/curated-continues.ts
+scripts/ingest/research/batch23/apply-w1.ts
+DATE 2026-09-07
+
+scripts/ingest/research/batch23/CURATED-CONTINUES-OFF-WALK.md
+DATE 2026-09-07
+
+scripts/ingest/research/batch23/verify/w1-eyeshield.md
+DATE 2026-09-07
+
+scripts/ingest/research/batch23/verify/w1-rok.md
+DATE 2026-09-07
+
+scripts/ingest/research/batch23/verify/w1-sailor-moon.md
+DATE 2026-09-07
+
+scripts/ingest/research/batch23/WAVE1-RECOVERY.md
+scripts/ingest/research/batch23/out/beelzebub-w1.json
+scripts/ingest/research/batch23/out/eyeshield-21-w1.json
+scripts/ingest/research/batch23/out/record-of-ragnarok-w1.json
+scripts/ingest/research/batch23/out/sailor-moon-w1.json
+DATE 2026-09-07
+
+scripts/ingest/research/batch24/apply-rok-interim.ts
+DATE 2026-09-07
+
+scripts/ingest/research/batch24/apply-w2.ts
+DATE 2026-09-07
+
+scripts/ingest/research/batch24/verify/w2-rezero-s2.md
+DATE 2026-09-07
+
+scripts/ingest/research/batch24/out/re-zero-starting-life-in-another-world-w2b.json
+DATE 2026-09-07
+
+scripts/ingest/research/batch24/WAVE2-RECOVERY.md
+scripts/ingest/research/batch24/out/re-zero-starting-life-in-another-world-w2a.json
+DATE 2026-09-06
+
+scripts/ingest/lib/rulings/applied/batch-24.ts
+scripts/ingest/research/batch24/apply-w1.ts
+DATE 2026-09-06
+
+scripts/ingest/research/batch24/verify/w1-ace.md
+DATE 2026-09-06
+
+scripts/ingest/research/batch24/verify/w1-gits.md
+DATE 2026-09-06
+
+scripts/ingest/research/batch24/verify/w1-rezero-s4.md
+DATE 2026-09-06
+
+scripts/ingest/research/batch24/out/ace-of-the-diamond-act-ii-w1.json
+DATE 2026-09-06
+
+scripts/ingest/research/batch24/verify/w1-rezero-s3.md
+DATE 2026-09-06
+
+scripts/ingest/research/batch24/out/ghost-in-the-shell-2026-w1.json
+scripts/ingest/research/batch24/out/re-zero-starting-life-in-another-world-w1b.json
+DATE 2026-09-06
+
+scripts/ingest/research/batch24/WAVE1-RECOVERY.md
+DATE 2026-09-06
+
+scripts/ingest/research/batch24/out/re-zero-starting-life-in-another-world-w1a.json
+DATE 2026-09-06
+
+scripts/ingest/research/batch24/PROTOCOL.md
+scripts/ingest/research/batch24/baseline.ts
+scripts/ingest/research/batch24/context.ts
+scripts/ingest/research/batch24/scan.ts
+scripts/ingest/research/batch24/validate.ts
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/verify/dragon-ball__20778.md
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/verify/one-punch-man__108945.md
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/verify/kaguya-sama-love-is-war__194884.md
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/verify/blue-exorcist__11737.md
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/dragon-ball-super__20778.json
+scripts/ingest/research/discovery/out/dragon-ball-z-kai__20778.json
+scripts/ingest/research/discovery/out/dragon-ball-z__20778.json
+scripts/ingest/research/discovery/out/dragon-ball-z__5152.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/verify/is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon__21660.md
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/verify/bungo-stray-dogs__21791.md
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/verify/fruits-basket-2019__136192.md
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/verify/food-wars__98702.md
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/kaguya-sama-love-is-war__194884.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/one-punch-man__108945.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/blue-exorcist__11737.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon__21660.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/fruits-basket-2019__136192.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/bungo-stray-dogs__21791.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/food-wars__98702.json
+DATE 2026-09-06
+
+scripts/ingest/lib/rulings/discovery.test.ts
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/verify/dragon-ball__14837.md
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/apply-tennis-anchors.ts
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/grid__the-prince-of-tennis-national-tournament.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/verify/the-ancient-magus-bride__21688.md
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/verify/noragami__20494.md
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/verify/overlord__133845.md
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/verify/gintama__114129.md
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/verify/the-seven-deadly-sins__99540.md
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/verify/one-punch-man__21416.md
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/verify/is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon__101166.md
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/dragon-ball-super__14837.json
+scripts/ingest/research/discovery/out/dragon-ball-z-kai__14837.json
+scripts/ingest/research/discovery/out/dragon-ball-z__14837.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/noragami__20494.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/overlord__133845.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/the-ancient-magus-bride__21688.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/gintama__114129.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/the-seven-deadly-sins__99540.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon__101166.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/one-punch-man__21416.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/grid__thus-spoke-rohan-kishibe.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/grid__houkago-no-ouji-sama.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/grid__blue-exorcist-weekend-hero.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/grid__mobile-suit-gundam-thunderbolt.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/grid__tokyo-babylon.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/grid__mobile-suit-gundam-unicorn.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/grid__attack-on-titan-no-regrets.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/out/grid__attack-on-titan-lost-girls.json
+DATE 2026-09-06
+
+scripts/ingest/research/discovery/PROTOCOL-grids.md
+scripts/ingest/research/discovery/validate-grids.ts
+DATE 2026-09-05
+
+scripts/ingest/lib/rulings/related-works.test.ts
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/verify/the-prince-of-tennis__2752.md
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/verify/the-prince-of-tennis__995.md
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/verify/the-prince-of-tennis__4053.md
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/out/the-prince-of-tennis__995.json
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/out/the-prince-of-tennis__2752.json
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/out/the-prince-of-tennis__4053.json
+scripts/ingest/research/discovery/verify/kinnikuman__3276.md
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/verify/kinnikuman__3280.md
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/verify/ranma-1-2__1010.md
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/verify/kinnikuman__3274.md
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/verify/ranma-1-2__1008.md
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/verify/ranma-1-2__1007.md
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/verify/one-piece__20835.md
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/verify/one-piece__16239.md
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/out/kinnikuman__3276.json
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/out/kinnikuman__3280.json
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/out/kinnikuman__3274.json
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/out/ranma-1-2__1010.json
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/out/one-piece__16239.json
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/out/ranma-1-2__1008.json
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/out/one-piece__20835.json
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/out/ranma-1-2__1007.json
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/rule-inventory.ts
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/verify/that-time-i-got-reincarnated-as-a-slime__106509.md
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/verify/attack-on-titan__18397.md
+scripts/ingest/research/discovery/verify/haikyu__153658.md
+scripts/ingest/research/discovery/verify/kaguya-sama-love-is-war__125368.md
+scripts/ingest/research/discovery/verify/konosuba-gods-blessing-on-this-wonderful-world__21574.md
+scripts/ingest/research/discovery/verify/konosuba-gods-blessing-on-this-wonderful-world__97996.md
+scripts/ingest/research/discovery/verify/one-punch-man__21386.md
+scripts/ingest/research/discovery/verify/the-melancholy-of-haruhi-suzumiya__7311.md
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/out/attack-on-titan__18397.json
+scripts/ingest/research/discovery/out/haikyu__153658.json
+scripts/ingest/research/discovery/out/kaguya-sama-love-is-war__125368.json
+scripts/ingest/research/discovery/out/konosuba-gods-blessing-on-this-wonderful-world__21574.json
+scripts/ingest/research/discovery/out/konosuba-gods-blessing-on-this-wonderful-world__97996.json
+scripts/ingest/research/discovery/out/one-punch-man__21386.json
+scripts/ingest/research/discovery/out/that-time-i-got-reincarnated-as-a-slime__106509.json
+scripts/ingest/research/discovery/out/the-melancholy-of-haruhi-suzumiya__7311.json
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/verify/triage__dragon-ball-z.md
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/verify/triage__attack-on-titan.md
+scripts/ingest/research/discovery/verify/triage__detective-conan.md
+scripts/ingest/research/discovery/verify/triage__kinnikuman.md
+scripts/ingest/research/discovery/verify/triage__one-piece.md
+scripts/ingest/research/discovery/verify/triage__ranma-1-2.md
+scripts/ingest/research/discovery/verify/triage__the-prince-of-tennis.md
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/out/triage__a-certain-scientific-railgun.json
+scripts/ingest/research/discovery/out/triage__attack-on-titan.json
+scripts/ingest/research/discovery/out/triage__detective-conan.json
+scripts/ingest/research/discovery/out/triage__dragon-ball-z.json
+scripts/ingest/research/discovery/out/triage__kinnikuman.json
+scripts/ingest/research/discovery/out/triage__mobile-suit-gundam.json
+scripts/ingest/research/discovery/out/triage__naruto.json
+scripts/ingest/research/discovery/out/triage__one-piece.json
+scripts/ingest/research/discovery/out/triage__ranma-1-2.json
+scripts/ingest/research/discovery/out/triage__the-prince-of-tennis.json
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/verify/demon-slayer-kimetsu-no-yaiba__112151.md
+scripts/ingest/research/discovery/verify/goblin-slayer__108623.md
+scripts/ingest/research/discovery/verify/konosuba-gods-blessing-on-this-wonderful-world__102976.md
+scripts/ingest/research/discovery/verify/saga-of-tanya-the-evil__100878.md
+scripts/ingest/research/discovery/verify/slam-dunk__128207.md
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/verify/chainsaw-man__171627.md
+scripts/ingest/research/discovery/verify/demon-slayer-kimetsu-no-yaiba__178788.md
+scripts/ingest/research/discovery/verify/made-in-abyss__100643.md
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/out/chainsaw-man__171627.json
+scripts/ingest/research/discovery/out/demon-slayer-kimetsu-no-yaiba__112151.json
+scripts/ingest/research/discovery/out/demon-slayer-kimetsu-no-yaiba__178788.json
+scripts/ingest/research/discovery/out/goblin-slayer__108623.json
+scripts/ingest/research/discovery/out/konosuba-gods-blessing-on-this-wonderful-world__102976.json
+scripts/ingest/research/discovery/out/made-in-abyss__100643.json
+scripts/ingest/research/discovery/out/saga-of-tanya-the-evil__100878.json
+scripts/ingest/research/discovery/out/slam-dunk__128207.json
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/validate-extras.ts
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/PROTOCOL-extras.md
+scripts/ingest/research/discovery/extras-context.ts
+DATE 2026-09-05
+
+scripts/ingest/lib/rulings/related-works.ts
+scripts/ingest/research/discovery/other-instrument-picks.ts
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/EXTRAS-SITTING.md
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/count-ledger.ts
+scripts/ingest/research/discovery/extras-breakdown.ts
+scripts/ingest/research/discovery/extras-novel-detail.ts
+DATE 2026-09-05
+
+scripts/ingest/lib/rulings/mapping-modes.ts
+DATE 2026-09-05
+
+scripts/ingest/lib/rulings/deleted-series.ts
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/restore-anchors.ts
+scripts/ingest/research/discovery/restore-source-map.ts
+DATE 2026-09-05
+
+scripts/ingest/research/discovery/INCIDENT-2026-09-05.md
+DATE 2026-09-04
+
+scripts/ingest/lib/rulings/visibility.test.ts
+scripts/ingest/lib/rulings/visibility.ts
+DATE 2026-09-04
+
+scripts/ingest/lib/rulings/franchises.test.ts
+scripts/ingest/lib/rulings/franchises.ts
+scripts/ingest/research/discovery/franchise-recap.ts
+DATE 2026-09-04
+
+scripts/ingest/lib/rulings/discovery.ts
+scripts/ingest/research/discovery/recap.ts
+DATE 2026-09-04
+
+scripts/ingest/research/discovery/PROPOSAL.md
+DATE 2026-09-04
+
+scripts/ingest/lib/rulings/applied/batch-22.ts
+scripts/ingest/research/batch23/PROTOCOL.md
+scripts/ingest/research/batch23/baseline.ts
+scripts/ingest/research/batch23/context.ts
+scripts/ingest/research/batch23/scan.ts
+scripts/ingest/research/batch23/validate.ts
+DATE 2026-09-04
+
+scripts/ingest/research/batch22/apply-wave3.ts
+DATE 2026-09-04
+
+scripts/ingest/research/batch22/verify/w3-beelzebub.md
+scripts/ingest/research/batch22/verify/w3-eyeshield.md
+scripts/ingest/research/batch22/verify/w3-rok.md
+scripts/ingest/research/batch22/verify/w3-sailor-moon.md
+DATE 2026-09-04
+
+scripts/ingest/research/batch22/WAVE3-RECOVERY.md
+scripts/ingest/research/batch22/out/beelzebub-w3.json
+scripts/ingest/research/batch22/out/eyeshield-21-w3.json
+scripts/ingest/research/batch22/out/fullmetal-alchemist-w3.json
+scripts/ingest/research/batch22/out/record-of-ragnarok-w3.json
+scripts/ingest/research/batch22/out/sailor-moon-w3.json
+DATE 2026-09-04
+
+scripts/ingest/research/batch22/apply-wave2.ts
+DATE 2026-09-04
+
+scripts/ingest/research/batch22/verify/w2-beelzebub-49.md
+scripts/ingest/research/batch22/verify/w2-beelzebub-crumbs.md
+scripts/ingest/research/batch22/verify/w2-dbs-6.md
+scripts/ingest/research/batch22/verify/w2-fma.md
+DATE 2026-09-04
+
+scripts/ingest/research/batch22/WAVE2-RECOVERY.md
+scripts/ingest/research/batch22/out/beelzebub-w2a.json
+scripts/ingest/research/batch22/out/beelzebub-w2b.json
+scripts/ingest/research/batch22/out/boruto-naruto-next-generations-w2.json
+scripts/ingest/research/batch22/out/dragon-ball-super-w2.json
+scripts/ingest/research/batch22/out/fullmetal-alchemist-w2.json
+DATE 2026-09-04
+
+scripts/ingest/research/batch22/T26-SITTING.md
+scripts/ingest/research/batch22/apply-t26.ts
+DATE 2026-09-04
+
+scripts/ingest/research/batch22/verify/w1-boruto.md
+DATE 2026-09-04
+
+scripts/ingest/research/batch22/WAVE1-RECOVERY.md
+scripts/ingest/research/batch22/apply-wave1.ts
+DATE 2026-09-04
+
+scripts/ingest/research/batch22/out/boruto-naruto-next-generations-w1a.json
+DATE 2026-09-04
+
+scripts/ingest/research/batch22/out/boruto-naruto-next-generations-w1b.json
+DATE 2026-09-04
+
+scripts/ingest/research/batch22/C5-QUEUE.md
+scripts/ingest/research/batch22/c5-queue.ts
+DATE 2026-09-04
+
+scripts/ingest/lib/rulings/applied/batch-21.ts
+scripts/ingest/research/batch22/PROTOCOL.md
+scripts/ingest/research/batch22/baseline.ts
+scripts/ingest/research/batch22/context.ts
+scripts/ingest/research/batch22/scan.ts
+scripts/ingest/research/batch22/validate.ts
+DATE 2026-09-04
+
+scripts/ingest/research/batch21/verify/w3-flips.md
+DATE 2026-09-04
+
+scripts/ingest/research/batch21/apply-wave3.ts
+DATE 2026-09-04
+
+scripts/ingest/research/batch21/WAVE3-RECOVERY.md
+DATE 2026-09-04
+
+scripts/ingest/research/batch21/out/boruto-naruto-next-generations-w3.json
+DATE 2026-09-04
+
+scripts/ingest/research/batch21/out/naruto-shippuden-w3.json
+DATE 2026-09-04
+
+scripts/ingest/research/batch21/out/beelzebub-w3.json
+DATE 2026-09-03
+
+scripts/ingest/research/batch21/verify/w2-flips.md
+DATE 2026-09-03
+
+scripts/ingest/research/batch21/WAVE2-RECOVERY.md
+scripts/ingest/research/batch21/apply-wave2.ts
+DATE 2026-09-03
+
+scripts/ingest/research/batch21/out/black-clover-w2.json
+scripts/ingest/research/batch21/out/dragon-ball-w2.json
+scripts/ingest/research/batch21/out/dragon-ball-z-w2.json
+scripts/ingest/research/batch21/out/my-hero-academia-w2.json
+scripts/ingest/research/batch21/out/rurouni-kenshin-w2.json
+scripts/ingest/research/batch21/out/the-promised-neverland-w2.json
+DATE 2026-09-03
+
+scripts/ingest/research/batch21/out/beelzebub-w2.json
+scripts/ingest/research/batch21/out/bleach-w2.json
+scripts/ingest/research/batch21/out/fairy-tail-w2.json
+scripts/ingest/research/batch21/out/naruto-shippuden-w2a.json
+DATE 2026-09-03
+
+scripts/ingest/research/batch21/out/soul-eater-w2.json
+DATE 2026-09-03
+
+scripts/ingest/research/batch21/out/boruto-naruto-next-generations-w2.json
+scripts/ingest/research/batch21/out/inuyasha-w2.json
+scripts/ingest/research/batch21/out/naruto-shippuden-w2b.json
+scripts/ingest/research/batch21/out/one-piece-w2.json
+DATE 2026-09-03
+
+scripts/ingest/lib/rulings/afg-chart-suppressed.ts
+DATE 2026-09-03
+
+scripts/ingest/research/batch21/verify/w1-flips.md
+DATE 2026-09-03
+
+scripts/ingest/research/batch21/apply-wave1.ts
+DATE 2026-09-03
+
+scripts/ingest/research/batch21/WAVE1-RECOVERY.md
+DATE 2026-09-03
+
+scripts/ingest/research/batch21/out/black-clover-w1.json
+scripts/ingest/research/batch21/out/dragon-ball-z-w1.json
+scripts/ingest/research/batch21/out/fairy-tail-w1.json
+scripts/ingest/research/batch21/out/inuyasha-w1.json
+scripts/ingest/research/batch21/out/naruto-shippuden-w1.json
+scripts/ingest/research/batch21/out/one-piece-w1a.json
+scripts/ingest/research/batch21/out/one-piece-w1b.json
+scripts/ingest/research/batch21/out/ranma-1-2-w1.json
+scripts/ingest/research/batch21/out/slam-dunk-w1.json
+DATE 2026-09-03
+
+scripts/ingest/research/batch21/PROTOCOL.md
+scripts/ingest/research/batch21/baseline.ts
+scripts/ingest/research/batch21/context.ts
+scripts/ingest/research/batch21/scan.ts
+scripts/ingest/research/batch21/validate.ts
+DATE 2026-09-03
+
+scripts/ingest/lib/rulings/minted-grids.ts
+scripts/ingest/lib/rulings/wiki-pages.ts
+DATE 2026-09-03
+
+scripts/ingest/lib/rulings/applied/batch-20-waves-1-8.ts
+scripts/ingest/lib/rulings/applied/batch-20-waves-9-16.ts
+DATE 2026-09-03
+
+scripts/ingest/lib/rulings/source-chains.ts
+scripts/ingest/research/batch20/WAVE16-RECOVERY.md
+scripts/ingest/research/batch20/apply-wave16.ts
+scripts/ingest/research/batch20/verify/w16-anchors.md
+scripts/ingest/research/batch20/verify/w16-types.md
+DATE 2026-09-03
+
+scripts/ingest/research/batch20/out/black-butler-w16.json
+scripts/ingest/research/batch20/out/bleach-w16.json
+scripts/ingest/research/batch20/out/chrono-crusade-w16.json
+scripts/ingest/research/batch20/out/detective-school-q-w16.json
+scripts/ingest/research/batch20/out/eyeshield-21-w16.json
+scripts/ingest/research/batch20/out/fire-force-w16.json
+scripts/ingest/research/batch20/out/hajime-no-ippo-the-fighting-w16.json
+scripts/ingest/research/batch20/out/heavens-lost-property-w16.json
+scripts/ingest/research/batch20/out/naruto-shippuden-w16.json
+scripts/ingest/research/batch20/out/rosario-vampire-w16.json
+scripts/ingest/research/batch20/out/sailor-moon-w16.json
+scripts/ingest/research/batch20/out/saint-seiya-knights-of-the-zodiac-w16.json
+scripts/ingest/research/batch20/out/tokyo-mew-mew-w16.json
+scripts/ingest/research/batch20/out/trigun-w16.json
+scripts/ingest/research/batch20/out/zatch-bell-w16.json
+DATE 2026-09-03
+
+scripts/ingest/research/batch20/rekind-recaps.ts
+DATE 2026-09-03
+
+scripts/ingest/research/batch20/apply-sidecar.ts
+DATE 2026-09-03
+
+scripts/ingest/research/batch20/out/reborn-slivers.json
+scripts/ingest/research/batch20/verify/reborn-slivers.md
+DATE 2026-09-03
+
+scripts/ingest/research/batch20/SIDECAR-DECISIONS.md
+DATE 2026-09-03
+
+scripts/ingest/research/batch20/out/ranking-of-kings-the-treasure-chest-of-courage-scope.json
+DATE 2026-09-03
+
+scripts/ingest/research/batch20/WAVE14-RECOVERY.md
+scripts/ingest/research/batch20/apply-wave14.ts
+scripts/ingest/research/batch20/verify/dragon-quest-the-adventure-of-dai-w14abd.md
+scripts/ingest/research/batch20/verify/dragon-quest-the-adventure-of-dai-w14cefg.md
+DATE 2026-09-03
+
+scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14a.json
+scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14b.json
+scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14c.json
+scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14d.json
+scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14e.json
+scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14f.json
+scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w14g.json
+DATE 2026-09-03
+
+scripts/ingest/lib/rulings/chapter-spaces.test.ts
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/verify/dragon-quest-the-adventure-of-dai-w13defg.md
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/verify/dragon-quest-the-adventure-of-dai-w13abc.md
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/WAVE13-RECOVERY.md
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w13g.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w13d.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w13e.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w13f.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w13c.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w13b.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/dragon-quest-the-adventure-of-dai-w13a.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/apply-wave13.ts
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/verify/the-seven-deadly-sins-four-knights-of-the-apocalypse-w12.md
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/WAVE12-RECOVERY.md
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/the-seven-deadly-sins-four-knights-of-the-apocalypse-w12d.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/apply-wave12.ts
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/the-seven-deadly-sins-four-knights-of-the-apocalypse-w12c.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/the-seven-deadly-sins-four-knights-of-the-apocalypse-w12b.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/the-seven-deadly-sins-four-knights-of-the-apocalypse-w12a.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/verify/naruto-shippuden-w11.md
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/verify/kingdom-w11.md
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/verify/bleach-w11.md
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/apply-wave11.ts
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/WAVE11-RECOVERY.md
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/naruto-shippuden-w11b.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/naruto-shippuden-w11a.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/kingdom-w11d.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/kingdom-w11c.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/kingdom-w11b.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/kingdom-w11a.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/bleach-w11a.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/bleach-w11b.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/verify/fist-of-the-north-star-w10fg.md
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/apply-wave10.ts
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/verify/fist-of-the-north-star-w10de.md
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/verify/fist-of-the-north-star-w10ab.md
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/WAVE10-RECOVERY.md
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/fist-of-the-north-star-w10f.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/fist-of-the-north-star-w10d.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/fist-of-the-north-star-w10g.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/fist-of-the-north-star-w10b.json
+scripts/ingest/research/batch20/out/fist-of-the-north-star-w10c.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/fist-of-the-north-star-w10e.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/fist-of-the-north-star-w10a.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/apply-wave9.ts
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/verify/cells-at-work-code-black.md
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/verify/erased.md
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/verify/gangsta.md
+scripts/ingest/research/batch20/verify/killing-bites-w9.md
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/WAVE9-RECOVERY.md
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/erased.json
+scripts/ingest/research/batch20/out/girls-last-tour.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/gangsta.json
+scripts/ingest/research/batch20/out/magi-adventure-of-sinbad.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/cells-at-work-code-black.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/tsugumomo.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/airdates/killing-bites.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/don-t-toy-with-me-miss-nagatoro.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/the-seven-deadly-sins-four-knights-of-the-apocalypse.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/a47-migrate.ts
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/apply-wave8.ts
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/verify/ranking-of-kings-the-treasure-chest-of-courage.md
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/verify/one-piece-log-fish-man-island-saga.md
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/verify/orient.md
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/verify/made-in-abyss.md
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/WAVE8-RECOVERY.md
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/ranking-of-kings-the-treasure-chest-of-courage.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/handa-kun.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/masamune-kun-s-revenge.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/one-piece-log-fish-man-island-saga.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/orient.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/made-in-abyss.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/pluto.json
+DATE 2026-09-02
+
+scripts/ingest/research/batch20/out/uq-holder.json
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/apply-wave7.ts
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/WAVE7-RECOVERY.md
+scripts/ingest/research/batch20/out/fist-of-the-blue-sky-regenesis-w7.json
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/out/orange.json
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/out/cobra-the-animation.json
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/out/drifters.json
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/out/soul-eater-not.json
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/out/killing-bites.json
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/out/prison-school.json
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/out/shaman-king-flowers.json
+DATE 2026-08-28
+
+scripts/ingest/lib/rulings/chapter-spaces.ts
+scripts/ingest/research/batch20/apply-wave6.ts
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/verify/fist-of-the-north-star-w6.md
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/verify/fist-of-the-blue-sky-regenesis.md
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/WAVE6-RECOVERY.md
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/out/fist-of-the-north-star-w6.json
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/out/btooom.json
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/out/darwin-s-game.json
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/out/fist-of-the-blue-sky-regenesis.json
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/out/d-frag.json
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/out/to-the-abandoned-sacred-beasts.json
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/out/shy.json
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/out/mf-ghost.json
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/apply-wave5.ts
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/out/dragon-ball-super-w5d.json
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/out/dragon-ball-super-w5e.json
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/out/dragon-ball-super-w5f.json
+DATE 2026-08-28
+
+scripts/ingest/lib/rulings/arcs.ts
+scripts/ingest/lib/rulings/correspondence.ts
+scripts/ingest/lib/rulings/source-relations.ts
+scripts/ingest/research/batch20/out/dragon-ball-super-w5c.json
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/verify/dragon-ball-super-w5b.md
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/verify/dragon-ball-super-w5a.md
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/WAVE5-RECOVERY.md
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/out/dragon-ball-super-w5a.json
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/out/dragon-ball-super-w5b.json
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/baseline.ts
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/apply-wave4.ts
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/verify/fist-of-the-north-star-dates.md
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/verify/tokyo-mew-mew-w4.md
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/verify/the-beginning-after-the-end-w4.md
+DATE 2026-08-28
+
+scripts/ingest/research/batch20/verify/shugo-chara-w4.md
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/out/the-beginning-after-the-end-w4.json
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/WAVE4-RECOVERY.md
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/out/airdates/fist-of-the-north-star.json
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/out/shugo-chara.json
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/out/tokyo-mew-mew-w4.json
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/apply-wave3.ts
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/verify/eyeshield-tmm-w3.md
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/verify/fist-of-the-north-star.md
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/verify/kinnikuman-w3.md
+scripts/ingest/research/batch20/verify/shugo-chara.md
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/verify/golden-kamuy.md
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/verify/the-beginning-after-the-end.md
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/verify/x.md
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/verify/solo-leveling.md
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/out/eyeshield-21-w3.json
+scripts/ingest/research/batch20/out/tokyo-mew-mew.json
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/WAVE3-RECOVERY.md
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/out/fist-of-the-north-star.json
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/out/the-beginning-after-the-end.json
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/out/kinnikuman-w3.json
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/out/solo-leveling.json
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/out/airdates/golden-kamuy.json
+scripts/ingest/research/batch20/out/airdates/shugo-chara.json
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/out/x.json
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/validate-airdates.ts
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/apply-wave2.ts
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/verify/eyeshield-21.md
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/verify/naruto-shippuden.md
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/verify/d-gray-man.md
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/verify/kingdom.md
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/verify/saint-seiya-knights-of-the-zodiac.md
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/verify/bleach.md
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/verify/hunter-x-hunter.md
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/verify/yu-yu-hakusho-ghostfiles.md
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/out/saint-seiya-knights-of-the-zodiac.json
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/WAVE2-RECOVERY.md
+scripts/ingest/research/batch20/out/bleach.json
+scripts/ingest/research/batch20/out/d-gray-man.json
+scripts/ingest/research/batch20/out/eyeshield-21.json
+scripts/ingest/research/batch20/out/hunter-x-hunter.json
+scripts/ingest/research/batch20/out/kingdom.json
+scripts/ingest/research/batch20/out/naruto-shippuden.json
+scripts/ingest/research/batch20/out/yu-yu-hakusho-ghostfiles.json
+scripts/ingest/research/batch20/scan.ts
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/apply-wave1.ts
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/verify/gantz.md
+scripts/ingest/research/batch20/verify/gto.md
+scripts/ingest/research/batch20/verify/hellsing.md
+scripts/ingest/research/batch20/verify/kinnikuman.md
+scripts/ingest/research/batch20/verify/slam-dunk.md
+scripts/ingest/research/batch20/verify/toriko.md
+scripts/ingest/research/batch20/verify/zatch-bell.md
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/WAVE1-RECOVERY.md
+scripts/ingest/research/batch20/out/gantz.json
+scripts/ingest/research/batch20/out/gto-great-teacher-onizuka.json
+scripts/ingest/research/batch20/out/hellsing.json
+scripts/ingest/research/batch20/out/kinnikuman.json
+scripts/ingest/research/batch20/out/slam-dunk.json
+scripts/ingest/research/batch20/out/toriko.json
+scripts/ingest/research/batch20/out/zatch-bell.json
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/PROTOCOL.md
+scripts/ingest/research/batch20/context.ts
+scripts/ingest/research/batch20/validate.ts
+DATE 2026-08-27
+
+scripts/ingest/research/batch20/PLAN.md
+DATE 2026-08-27
+
+scripts/ingest/research/batch19/apply-cards-20260827.ts
+DATE 2026-08-27
+
+scripts/ingest/research/batch19/apply-conan-513-584.ts
+scripts/ingest/research/batch19/out/detective-conan-513-584.json
+DATE 2026-08-27
+
+scripts/ingest/research/batch19/apply-rulings-20260827.ts
+DATE 2026-08-27
+
+scripts/ingest/lib/rulings/episode-titles.ts
+scripts/ingest/research/batch19/apply-5ds.ts
+scripts/ingest/research/batch19/apply-wave2.ts
+DATE 2026-08-27
+
+scripts/ingest/research/batch19/verify/b5c-ranma-bobobo-arms-emma.md
+DATE 2026-08-27
+
+scripts/ingest/research/batch19/verify/b3-contradictions.md
+DATE 2026-08-27
+
+scripts/ingest/research/batch19/verify/b5a-conan-eyeshield-kinnikuman.md
+scripts/ingest/research/batch19/verify/b5b-x-seiya-mewmew.md
+DATE 2026-08-26
+
+scripts/ingest/research/batch19/verify/black-cat.md
+scripts/ingest/research/batch19/verify/ghost-in-the-shell-arise-alternative-architecture.md
+scripts/ingest/research/batch19/verify/solo-leveling.md
+scripts/ingest/research/batch19/verify/the-beginning-after-the-end.md
+scripts/ingest/research/batch19/verify/yu-gi-oh-5d-s.md
+DATE 2026-08-26
+
+scripts/ingest/research/batch19/WAVE2-RECOVERY.md
+scripts/ingest/research/batch19/out/airdates/beelzebub.json
+scripts/ingest/research/batch19/out/airdates/beyblade-metal-fusion.json
+scripts/ingest/research/batch19/out/airdates/black-butler.json
+scripts/ingest/research/batch19/out/airdates/black-cat.json
+scripts/ingest/research/batch19/out/airdates/blue-lock.json
+scripts/ingest/research/batch19/out/airdates/city-hunter.json
+scripts/ingest/research/batch19/out/airdates/code-geass-lelouch-of-the-rebellion.json
+scripts/ingest/research/batch19/out/airdates/cowboy-bebop.json
+scripts/ingest/research/batch19/out/airdates/darling-in-the-franxx.json
+scripts/ingest/research/batch19/out/airdates/death-note.json
+scripts/ingest/research/batch19/out/airdates/detective-conan.json
+scripts/ingest/research/batch19/out/airdates/dragon-ball-z-kai.json
+scripts/ingest/research/batch19/out/airdates/durarara.json
+scripts/ingest/research/batch19/out/airdates/f-zero-gp-legend.json
+scripts/ingest/research/batch19/out/airdates/fruits-basket.json
+scripts/ingest/research/batch19/out/airdates/ghost-in-the-shell-stand-alone-complex.json
+scripts/ingest/research/batch19/out/airdates/golden-kamuy.json
+scripts/ingest/research/batch19/out/airdates/gto-great-teacher-onizuka.json
+scripts/ingest/research/batch19/out/airdates/haikyu.json
+scripts/ingest/research/batch19/out/airdates/hell-girl.json
+scripts/ingest/research/batch19/out/airdates/initial-d.json
+scripts/ingest/research/batch19/out/airdates/jojos-bizarre-adventure.json
+scripts/ingest/research/batch19/out/airdates/michiko-and-hatchin.json
+scripts/ingest/research/batch19/out/airdates/nisekoi.json
+scripts/ingest/research/batch19/out/airdates/prison-school.json
+scripts/ingest/research/batch19/out/airdates/ranma-1-2.json
+scripts/ingest/research/batch19/out/airdates/rave-master.json
+scripts/ingest/research/batch19/out/airdates/reborn.json
+scripts/ingest/research/batch19/out/airdates/saga-of-tanya-the-evil.json
+scripts/ingest/research/batch19/out/airdates/sailor-moon-crystal.json
+scripts/ingest/research/batch19/out/airdates/shugo-chara.json
+scripts/ingest/research/batch19/out/airdates/the-asterisk-war.json
+scripts/ingest/research/batch19/out/airdates/the-devil-is-a-part-timer.json
+scripts/ingest/research/batch19/out/airdates/the-future-diary.json
+scripts/ingest/research/batch19/out/airdates/to-love-ru.json
+scripts/ingest/research/batch19/out/airdates/vampire-knight.json
+scripts/ingest/research/batch19/out/airdates/when-they-cry.json
+scripts/ingest/research/batch19/out/airdates/yu-gi-oh-5d-s.json
+scripts/ingest/research/batch19/out/airdates/yu-gi-oh-arc-v.json
+scripts/ingest/research/batch19/out/airdates/yu-gi-oh-gx.json
+scripts/ingest/research/batch19/out/airdates/zatch-bell.json
+scripts/ingest/research/batch19/out/black-cat.json
+scripts/ingest/research/batch19/out/bobobo-bo-bo-bobo.json
+scripts/ingest/research/batch19/out/detective-conan.json
+scripts/ingest/research/batch19/out/emma-a-victorian-romance.json
+scripts/ingest/research/batch19/out/eyeshield-21.json
+scripts/ingest/research/batch19/out/ghost-in-the-shell-arise-alternative-architecture.json
+scripts/ingest/research/batch19/out/kinnikuman.json
+scripts/ingest/research/batch19/out/project-arms.json
+scripts/ingest/research/batch19/out/ranma-1-2.json
+scripts/ingest/research/batch19/out/saint-seiya-knights-of-the-zodiac.json
+scripts/ingest/research/batch19/out/solo-leveling.json
+scripts/ingest/research/batch19/out/the-beginning-after-the-end.json
+scripts/ingest/research/batch19/out/tokyo-mew-mew.json
+scripts/ingest/research/batch19/out/watch-order-kinds.json
+scripts/ingest/research/batch19/out/x.json
+scripts/ingest/research/batch19/out/yu-gi-oh-5d-s.json
+scripts/ingest/research/batch19/validate-airdates.ts
+DATE 2026-08-26
+
+scripts/ingest/research/batch19/context-extra.ts
+DATE 2026-08-26
+
+scripts/ingest/lib/rulings/retired-annotations.ts
+DATE 2026-08-26
+
+scripts/ingest/research/batch19/dismiss-flags-wave1.ts
+DATE 2026-08-26
+
+scripts/ingest/research/batch19/apply-wave1.ts
+DATE 2026-08-26
+
+scripts/ingest/research/batch19/verify/a-certain-scientific-railgun.md
+scripts/ingest/research/batch19/verify/ajin-demi-human.md
+scripts/ingest/research/batch19/verify/chrono-crusade.md
+scripts/ingest/research/batch19/verify/claymore.md
+scripts/ingest/research/batch19/verify/dragon-ball-super.md
+scripts/ingest/research/batch19/verify/gto.md
+scripts/ingest/research/batch19/verify/soul-eater.md
+scripts/ingest/research/batch19/verify/trigun.md
+DATE 2026-08-26
+
+scripts/ingest/research/batch19/WAVE1-RECOVERY.md
+scripts/ingest/research/batch19/out/a-certain-scientific-railgun.json
+scripts/ingest/research/batch19/out/ajin-demi-human.json
+scripts/ingest/research/batch19/out/chrono-crusade.json
+scripts/ingest/research/batch19/out/claymore.json
+scripts/ingest/research/batch19/out/dragon-ball-super.json
+scripts/ingest/research/batch19/out/gto-great-teacher-onizuka.json
+scripts/ingest/research/batch19/out/soul-eater.json
+scripts/ingest/research/batch19/out/trigun.json
+scripts/ingest/research/batch19/validate.ts
+DATE 2026-08-26
+
+scripts/ingest/research/batch19/PROTOCOL.md
+scripts/ingest/research/batch19/context.ts
+DATE 2026-08-26
+
+scripts/ingest/research/batch19/apply-e4.ts
+DATE 2026-08-26
+
+scripts/ingest/lib/rulings/structure.ts
+DATE 2026-08-26
+
+scripts/ingest/research/batch19/apply-e3.ts
+DATE 2026-08-26
+
+scripts/ingest/lib/rulings/air-date-window.ts
+scripts/ingest/research/batch19/apply-e2.ts
+DATE 2026-08-26
+
+scripts/ingest/research/batch19/PLAN.md
+DATE 2026-08-26
+
+scripts/ingest/lib/rulings/permanence.ts
+DATE 2026-08-26
+
+scripts/ingest/lib/rulings/format-overrides.ts
+DATE 2026-08-26
+
+scripts/ingest/lib/rulings/anchor-suppressed.ts
+scripts/ingest/research/batch18/verify/86-eighty-six.md
+scripts/ingest/research/batch18/verify/akame-ga-kill.md
+scripts/ingest/research/batch18/verify/black-clover.md
+scripts/ingest/research/batch18/verify/one-piece.md
+scripts/ingest/research/batch18/verify/rurouni-kenshin-2023.md
+scripts/ingest/research/batch18/verify/sword-art-online.md
+DATE 2026-08-26
+
+scripts/ingest/research/batch18/WAVE3-RECOVERY.md
+scripts/ingest/research/batch18/out/86-eighty-six.json
+scripts/ingest/research/batch18/out/akame-ga-kill.json
+scripts/ingest/research/batch18/out/beastars.json
+scripts/ingest/research/batch18/out/black-clover.json
+scripts/ingest/research/batch18/out/demon-slayer-kimetsu-no-yaiba.json
+scripts/ingest/research/batch18/out/durarara.json
+scripts/ingest/research/batch18/out/fullmetal-alchemist-brotherhood.json
+scripts/ingest/research/batch18/out/girls-last-tour.json
+scripts/ingest/research/batch18/out/high-school-of-the-dead.json
+scripts/ingest/research/batch18/out/naruto-shippuden.json
+scripts/ingest/research/batch18/out/noragami.json
+scripts/ingest/research/batch18/out/one-piece.json
+scripts/ingest/research/batch18/out/rurouni-kenshin-2023.json
+scripts/ingest/research/batch18/out/sgt-frog.json
+scripts/ingest/research/batch18/out/steins-gate.json
+scripts/ingest/research/batch18/out/sword-art-online.json
+scripts/ingest/research/batch18/out/vinland-saga.json
+DATE 2026-08-26
+
+scripts/ingest/research/batch18/verify/a-certain-scientific-railgun.md
+scripts/ingest/research/batch18/verify/ajin-demi-human.md
+scripts/ingest/research/batch18/verify/chrono-crusade.md
+scripts/ingest/research/batch18/verify/claymore.md
+scripts/ingest/research/batch18/verify/gto.md
+scripts/ingest/research/batch18/verify/sailor-moon.md
+scripts/ingest/research/batch18/verify/twin-star-exorcists.md
+DATE 2026-08-26
+
+scripts/ingest/research/batch18/WAVE2-RECOVERY.md
+scripts/ingest/research/batch18/out/a-certain-scientific-railgun.json
+scripts/ingest/research/batch18/out/ajin-demi-human.json
+scripts/ingest/research/batch18/out/chrono-crusade.json
+scripts/ingest/research/batch18/out/claymore.json
+scripts/ingest/research/batch18/out/gto-great-teacher-onizuka.json
+scripts/ingest/research/batch18/out/sailor-moon.json
+scripts/ingest/research/batch18/out/twin-star-exorcists.json
+scripts/ingest/research/batch18/out/world-trigger.json
+DATE 2026-08-26
+
+scripts/ingest/research/batch18/verify/beyblade-metal-fusion.md
+scripts/ingest/research/batch18/verify/boruto.md
+scripts/ingest/research/batch18/verify/dragon-ball-super.md
+scripts/ingest/research/batch18/verify/fullmetal-alchemist.md
+scripts/ingest/research/batch18/verify/outlaw-star.md
+scripts/ingest/research/batch18/verify/soul-eater.md
+DATE 2026-08-26
+
+scripts/ingest/research/batch18/curate.ts
+DATE 2026-08-26
+
+scripts/ingest/research/batch18/WAVE1-RECOVERY.md
+scripts/ingest/research/batch18/out/beyblade-metal-fusion.json
+scripts/ingest/research/batch18/out/boruto-naruto-next-generations-A.json
+scripts/ingest/research/batch18/out/boruto-naruto-next-generations-B.json
+scripts/ingest/research/batch18/out/dragon-ball-super.json
+scripts/ingest/research/batch18/out/fullmetal-alchemist.json
+scripts/ingest/research/batch18/out/outlaw-star.json
+scripts/ingest/research/batch18/out/soul-eater.json
+scripts/ingest/research/batch18/validate.ts
+DATE 2026-08-26
+
+scripts/ingest/research/batch18/PROTOCOL.md
+scripts/ingest/research/batch18/context.ts
+DATE 2026-08-26
+
+scripts/ingest/lib/rulings/standing-annotations.ts
+DATE 2026-08-26
+
+scripts/ingest/lib/rulings/source-kinds.ts
+DATE 2026-08-26
+
+scripts/ingest/lib/rulings/air-date-order.ts
+DATE 2026-08-26
+
+scripts/ingest/lib/rulings/air-dates.ts
+DATE 2026-08-26
+
+scripts/ingest/lib/rulings/afg-registrations.ts
+scripts/ingest/lib/rulings/applied/aot-finale.ts
+scripts/ingest/lib/rulings/applied/aot-s4p2.ts
+scripts/ingest/lib/rulings/applied/batch-1.ts
+scripts/ingest/lib/rulings/applied/batch-10.ts
+scripts/ingest/lib/rulings/applied/batch-11.ts
+scripts/ingest/lib/rulings/applied/batch-12.ts
+scripts/ingest/lib/rulings/applied/batch-13.ts
+scripts/ingest/lib/rulings/applied/batch-14.ts
+scripts/ingest/lib/rulings/applied/batch-15.ts
+scripts/ingest/lib/rulings/applied/batch-16.ts
+scripts/ingest/lib/rulings/applied/batch-17.ts
+scripts/ingest/lib/rulings/applied/batch-3.ts
+scripts/ingest/lib/rulings/applied/batch-4.ts
+scripts/ingest/lib/rulings/applied/batch-5.ts
+scripts/ingest/lib/rulings/applied/batch-6.ts
+scripts/ingest/lib/rulings/applied/batch-7.ts
+scripts/ingest/lib/rulings/applied/batch-8.ts
+scripts/ingest/lib/rulings/applied/batch-9.ts
+scripts/ingest/lib/rulings/applied/continue-points.ts
+scripts/ingest/lib/rulings/applied/rearranged-anchors-2.ts
+scripts/ingest/lib/rulings/applied/rearranged-anchors-3.ts
+scripts/ingest/lib/rulings/applied/rearranged-anchors.ts
+scripts/ingest/lib/rulings/applied/rulings-20260824.ts
+scripts/ingest/lib/rulings/applied/rulings-20260825-mashle.ts
+scripts/ingest/lib/rulings/applied/rulings-20260825b.ts
+scripts/ingest/lib/rulings/applied/start-chapters.ts
+scripts/ingest/lib/rulings/community-counts.ts
+scripts/ingest/lib/rulings/continua-suppressed.ts
+scripts/ingest/lib/rulings/episode-types.ts
+scripts/ingest/lib/rulings/extras-adopted.ts
+scripts/ingest/lib/rulings/index.ts
+scripts/ingest/lib/rulings/mu-frontier-suppressed.ts
+scripts/ingest/lib/rulings/numbering-shifts.ts
+scripts/ingest/lib/rulings/override-chains.ts
+scripts/ingest/lib/rulings/relations.ts
+scripts/ingest/lib/rulings/reviewed-specials.ts
+scripts/ingest/lib/rulings/ruled-splits.ts
+scripts/ingest/lib/rulings/title-exclusions.ts
+scripts/ingest/lib/rulings/types.ts
+scripts/ingest/lib/rulings/watch-order-labels.ts
+DATE 2026-08-25
+
+scripts/ingest/research/batch17/out/fist-of-the-blue-sky.json
+scripts/ingest/research/batch17/out/magic-knight-rayearth.json
+scripts/ingest/research/batch17/out/space-adventure-cobra.json
+DATE 2026-08-25
+
+scripts/ingest/research/batch17/out/arms-alchemy.json
+scripts/ingest/research/batch17/out/blade-of-the-immortal-ona.json
+scripts/ingest/research/batch17/out/detective-conan.json
+scripts/ingest/research/batch17/out/detective-school-q.json
+scripts/ingest/research/batch17/out/emma-a-victorian-romance.json
+scripts/ingest/research/batch17/out/tokyo-mew-mew.json
+scripts/ingest/research/batch17/out/x.json
+DATE 2026-08-25
+
+scripts/ingest/research/batch17/out2/eyeshield-21-contested.json
+DATE 2026-08-25
+
+scripts/ingest/research/batch17/out/angel-heart.json
+scripts/ingest/research/batch17/out/d-gray-man.json
+scripts/ingest/research/batch17/out/eyeshield-21.json
+scripts/ingest/research/batch17/out/hayate-the-combat-butler.json
+scripts/ingest/research/batch17/out/kinnikuman.json
+scripts/ingest/research/batch17/out/project-arms.json
+scripts/ingest/research/batch17/out/saint-seiya-knights-of-the-zodiac.json
+scripts/ingest/research/batch17/out/trigun.json
+DATE 2026-08-25
+
+scripts/ingest/research/batch17/out2/ranma-1-2-reanchor.json
+scripts/ingest/research/batch17/out2/rosario-vampire-asstored.json
+scripts/ingest/research/batch17/out2/welcome-to-demon-school-iruma-kun-asstored.json
+scripts/ingest/research/batch17/out2/zatch-bell-contested.json
+DATE 2026-08-24
+
+scripts/ingest/research/batch17/out/bobobo-bo-bo-bobo.json
+scripts/ingest/research/batch17/out/fist-of-the-north-star.json
+scripts/ingest/research/batch17/out/sket-dance.json
+scripts/ingest/research/batch17/out/zatch-bell.json
+scripts/ingest/research/batch17/out2/a-certain-scientific-railgun-a1.json
+scripts/ingest/research/batch17/out2/black-clover-a1.json
+scripts/ingest/research/batch17/out2/dragon-ball-z-a1.json
+scripts/ingest/research/batch17/out2/dragon-ball-z-kai-a1.json
+scripts/ingest/research/batch17/out2/fairy-tail-a1.json
+scripts/ingest/research/batch17/out2/mashle-magic-and-muscles-a1.json
+scripts/ingest/research/batch17/out2/noragami-a1.json
+scripts/ingest/research/batch17/out2/one-piece-a1.json
+scripts/ingest/research/batch17/out2/ranma-1-2-a1.json
+scripts/ingest/research/batch17/out2/rurouni-kenshin-tb.json
+scripts/ingest/research/batch17/out2/the-promised-neverland-a1.json
+DATE 2026-08-24
+
+scripts/ingest/research/batch17/CHUNK1-RECOVERY.md
+scripts/ingest/research/batch17/out/cardcaptor-sakura.json
+scripts/ingest/research/batch17/out/hellsing.json
+scripts/ingest/research/batch17/out/inuyasha.json
+scripts/ingest/research/batch17/out/slam-dunk.json
+scripts/ingest/research/batch17/out2/gintama-holes.json
+scripts/ingest/research/batch17/out2/hunter-x-hunter-a1.json
+DATE 2026-08-24
+
+scripts/ingest/research/batch17/DECISIONS-FOR-SEAN.md
+DATE 2026-08-24
+
+scripts/ingest/research/batch17/out/heavens-lost-property.json
+scripts/ingest/research/batch17/out/hikaru-no-go.json
+scripts/ingest/research/batch17/out/rave-master.json
+scripts/ingest/research/batch17/out/sailor-moon.json
+DATE 2026-08-24
+
+scripts/ingest/research/batch17/PROTOCOL.md
+scripts/ingest/research/batch17/context.ts
+scripts/ingest/research/batch17/out/ace-of-the-diamond-act-ii.json
+scripts/ingest/research/batch17/out/bleach.json
+scripts/ingest/research/batch17/out/chrono-crusade.json
+scripts/ingest/research/batch17/out/dragon-quest-the-adventure-of-dai.json
+scripts/ingest/research/batch17/out/elfen-lied.json
+scripts/ingest/research/batch17/out/fate-kaleid-liner-prisma-illya.json
+scripts/ingest/research/batch17/out/gantz.json
+scripts/ingest/research/batch17/out/gintama.json
+scripts/ingest/research/batch17/out/hunter-x-hunter.json
+scripts/ingest/research/batch17/out/kenichi-the-mightiest-disciple.json
+scripts/ingest/research/batch17/out/kingdom.json
+scripts/ingest/research/batch17/out/mashle-magic-and-muscles.json
+scripts/ingest/research/batch17/out/naruto-shippuden.json
+scripts/ingest/research/batch17/out/one-piece.json
+scripts/ingest/research/batch17/out/rurouni-kenshin-2023.json
+scripts/ingest/research/batch17/out/rurouni-kenshin.json
+scripts/ingest/research/batch17/out/sailor-moon-crystal.json
+scripts/ingest/research/batch17/out/shadows-house.json
+scripts/ingest/research/batch17/out/shugo-chara.json
+scripts/ingest/research/batch17/out/skip-beat.json
+scripts/ingest/research/batch17/out/soul-eater.json
+scripts/ingest/research/batch17/out/that-time-i-got-reincarnated-as-a-slime.json
+scripts/ingest/research/batch17/out/toriko.json
+scripts/ingest/research/batch17/out/twin-star-exorcists.json
+scripts/ingest/research/batch17/out/vampire-knight.json
+scripts/ingest/research/batch17/out/world-trigger.json
+scripts/ingest/research/batch17/out/yowamushi-pedal.json
+scripts/ingest/research/batch17/out/yu-yu-hakusho-ghostfiles.json
+DATE 2026-08-24
+
+scripts/ingest/research/batch16/DECISIONS-FOR-SEAN.md
+scripts/ingest/research/batch16/PROTOCOL.md
+scripts/ingest/research/batch16/context.ts
+scripts/ingest/research/batch16/out/black-butler.json
+scripts/ingest/research/batch16/out/bleach-thousand-year-blood-war.json
+scripts/ingest/research/batch16/out/cells-at-work.json
+scripts/ingest/research/batch16/out/food-wars.json
+scripts/ingest/research/batch16/out/kamisama-kiss.json
+scripts/ingest/research/batch16/out/miss-kobayashis-dragon-maid.json
+scripts/ingest/research/batch16/out/naruto-shippuden.json
+scripts/ingest/research/batch16/out/naruto.json
+scripts/ingest/research/batch16/out/nisekoi.json
+scripts/ingest/research/batch16/out/tokyo-ghoul-re.json
+DATE 2026-08-24
+
+scripts/ingest/research/batch15/out/beastars-ep44-followup.json
+DATE 2026-08-24
+
+scripts/ingest/research/batch15/apply-parity-continues.ts
+DATE 2026-08-24
+
+scripts/ingest/research/batch15/BOOKMARK-TRIAGE.md
+scripts/ingest/research/batch15/DECISIONS-FOR-SEAN.md
+scripts/ingest/research/batch15/PROTOCOL.md
+scripts/ingest/research/batch15/context.ts
+scripts/ingest/research/batch15/out/a-certain-scientific-railgun.json
+scripts/ingest/research/batch15/out/ajin-demi-human.json
+scripts/ingest/research/batch15/out/attack-on-titan.json
+scripts/ingest/research/batch15/out/ayakashi-triangle.json
+scripts/ingest/research/batch15/out/beastars.json
+scripts/ingest/research/batch15/out/berserk.json
+scripts/ingest/research/batch15/out/black-butler.json
+scripts/ingest/research/batch15/out/bleach-thousand-year-blood-war.json
+scripts/ingest/research/batch15/out/bleach.json
+scripts/ingest/research/batch15/out/blue-exorcist.json
+scripts/ingest/research/batch15/out/cardcaptor-sakura-clear-card.json
+scripts/ingest/research/batch15/out/cardcaptor-sakura.json
+scripts/ingest/research/batch15/out/cells-at-work.json
+scripts/ingest/research/batch15/out/dagashi-kashi.json
+scripts/ingest/research/batch15/out/dragon-ball-z-kai.json
+scripts/ingest/research/batch15/out/edens-zero.json
+scripts/ingest/research/batch15/out/fire-force.json
+scripts/ingest/research/batch15/out/food-wars.json
+scripts/ingest/research/batch15/out/golden-kamuy.json
+scripts/ingest/research/batch15/out/haikyu.json
+scripts/ingest/research/batch15/out/hajime-no-ippo-the-fighting.json
+scripts/ingest/research/batch15/out/hunter-x-hunter-2011.json
+scripts/ingest/research/batch15/out/hunter-x-hunter.json
+scripts/ingest/research/batch15/out/inuyasha.json
+scripts/ingest/research/batch15/out/jujutsu-kaisen.json
+scripts/ingest/research/batch15/out/kamisama-kiss.json
+scripts/ingest/research/batch15/out/komi-cant-communicate.json
+scripts/ingest/research/batch15/out/kowloon-generic-romance.json
+scripts/ingest/research/batch15/out/kurokos-basketball.json
+scripts/ingest/research/batch15/out/miss-kobayashis-dragon-maid.json
+scripts/ingest/research/batch15/out/my-hero-academia.json
+scripts/ingest/research/batch15/out/naruto-shippuden.json
+scripts/ingest/research/batch15/out/naruto.json
+scripts/ingest/research/batch15/out/nisekoi.json
+scripts/ingest/research/batch15/out/ranking-of-kings.json
+scripts/ingest/research/batch15/out/record-of-ragnarok.json
+scripts/ingest/research/batch15/out/relife.json
+scripts/ingest/research/batch15/out/rent-a-girlfriend.json
+scripts/ingest/research/batch15/out/seraph-of-the-end-vampire-reign.json
+scripts/ingest/research/batch15/out/silver-spoon.json
+scripts/ingest/research/batch15/out/the-ancient-magus-bride.json
+scripts/ingest/research/batch15/out/the-seven-deadly-sins.json
+scripts/ingest/research/batch15/out/to-your-eternity.json
+scripts/ingest/research/batch15/out/tokyo-ghoul-re.json
+scripts/ingest/research/batch15/out/tokyo-revengers.json
+scripts/ingest/research/batch15/out/welcome-to-demon-school-iruma-kun.json
+scripts/ingest/research/batch15/out/world-trigger.json
+scripts/ingest/research/batch15/out/yu-yu-hakusho-ghostfiles.json
+scripts/ingest/research/batch15/seed-boundaries.ts
+DATE 2026-08-23
+
+scripts/ingest/research/batch14/out/a-certain-scientific-railgun.json
+scripts/ingest/research/batch14/out/beastars.json
+scripts/ingest/research/batch14/out/black-butler.json
+scripts/ingest/research/batch14/out/cardcaptor-sakura.json
+scripts/ingest/research/batch14/out/claymore.json
+scripts/ingest/research/batch14/out/dagashi-kashi.json
+scripts/ingest/research/batch14/out/dragon-ball-z-kai.json
+scripts/ingest/research/batch14/out/edens-zero.json
+scripts/ingest/research/batch14/out/golden-kamuy.json
+scripts/ingest/research/batch14/out/kingdom.json
+scripts/ingest/research/batch14/out/my-hero-academia-a.json
+scripts/ingest/research/batch14/out/my-hero-academia-b.json
+scripts/ingest/research/batch14/out/naruto-shippuden.json
+scripts/ingest/research/batch14/out/reborn.json
+scripts/ingest/research/batch14/out/rent-a-girlfriend.json
+scripts/ingest/research/batch14/out/rurouni-kenshin.json
+scripts/ingest/research/batch14/out/silver-spoon.json
+scripts/ingest/research/batch14/out/that-time-i-got-reincarnated-as-a-slime.json
+scripts/ingest/research/batch14/out/the-ancient-magus-bride.json
+scripts/ingest/research/batch14/out/the-heroic-legend-of-arslan.json
+scripts/ingest/research/batch14/out/to-love-ru-darkness.json
+scripts/ingest/research/batch14/out/world-trigger.json
+scripts/ingest/research/batch14/out/yu-yu-hakusho-ghostfiles.json
+DATE 2026-08-23
+
+scripts/ingest/research/batch14/out/hajime-no-ippo-the-fighting.json
+scripts/ingest/research/batch14/out/hunter-x-hunter.json
+DATE 2026-08-23
+
+scripts/ingest/research/batch14/PROTOCOL.md
+scripts/ingest/research/batch14/context.ts

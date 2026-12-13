@@ -1,0 +1,118 @@
+P1	live	CLAUDE.md	The data cycle	exists=True	line=97	audit=
+P1	live	.claude/skills/research-batch/SKILL.md	None	exists=True	line=None	audit=
+P1	live	.claude/skills/apply-batch/SKILL.md	None	exists=True	line=None	audit=
+P1	live	.claude/skills/consolidate/SKILL.md	None	exists=True	line=None	audit=
+P2	live	CLAUDE.md	Hard invariants	exists=True	line=39	audit='ruling_violation'
+P2	live	.claude/skills/consolidate/SKILL.md	Writer-consistency sweep	exists=True	line=44	audit='ruling_violation'
+P2	live	scripts/ingest/lib/c3.ts	None	exists=True	line=None	audit='ruling_violation'
+P3	live	scripts/ingest/build-functions.ts	None	exists=True	line=None	audit=
+P3	live	.claude/skills/consolidate/SKILL.md	Lib → edges	exists=True	line=55	audit=
+P3	live	.claude/skills/apply-batch/SKILL.md	A missed edge deploy ships silent drift	exists=True	line=118	audit=
+P4	live	scripts/ingest/lib-hash.ts	libHash	exists=True	line=13	audit=
+P4	live	scripts/ingest/build-functions.ts	None	exists=True	line=None	audit=
+P4	live	scripts/restructure/system-census.ts	None	exists=True	line=None	audit=
+P5	live	scripts/ingest/audit-ui-truth.ts	ruling_violation	exists=True	line=115	audit='ruling_violation'
+P5	live	.claude/skills/research-batch/SKILL.md	When research is the wrong tool	exists=True	line=114	audit='ruling_violation'
+P5	live	.claude/skills/consolidate/SKILL.md	Census	exists=True	line=112	audit='ruling_violation'
+P6	live	src/lib/mapping.ts	None	exists=True	line=None	audit='verify:fail'
+P6	live	src/data/catalog/assemble.ts	None	exists=True	line=None	audit='verify:fail'
+P6	live	.claude/skills/consolidate/SKILL.md	Frontend contract	exists=True	line=147	audit='verify:fail'
+P8	live	scripts/ingest/history/apply-research-batch-17.ts	REPAIRS_APPROVED	exists=True	line=17	audit='repair_on_derivation_tier'
+P8	live	.claude/skills/apply-batch/SKILL.md	Repairs on derivation-tier rows get wiped	exists=True	line=104	audit='repair_on_derivation_tier'
+P8	live	.claude/skills/consolidate/SKILL.md	derivation-tier rows	exists=True	line=52	audit='repair_on_derivation_tier'
+P9	live	CLAUDE.md	No one-offs	exists=True	line=62	audit=
+P9	live	.claude/skills/consolidate/SKILL.md	Writer-consistency sweep	exists=True	line=44	audit=
+P10	live	scripts/ingest/history/apply-research-batch-17.ts	DELETIONS_APPROVED	exists=True	line=13	audit=
+P10	live	scripts/ingest/history/apply-research-batch-17.ts	curated anchors FIRST	exists=True	line=469	audit=
+P10	live	.claude/skills/apply-batch/SKILL.md	The curation principle	exists=True	line=15	audit=
+P11	live	.claude/skills/research-batch/SKILL.md	artifacts are the handoff	exists=True	line=20	audit=
+P11	live	.claude/skills/research-batch/SKILL.md	Establish the work-list from disk	exists=True	line=29	audit=
+P11	live	CLAUDE.md	Artifacts are the handoff	exists=True	line=147	audit=
+P12	live	.claude/skills/research-batch/SKILL.md	Dispatch a wave — 6 to 8 agents, no more	exists=True	line=53	audit=
+P12	live	CLAUDE.md	cap	exists=True	line=62	audit=
+P13	live	.claude/skills/research-batch/SKILL.md	Land and checkpoint	exists=True	line=77	audit=
+P13	live	scripts/ingest/research/batch17/CHUNK1-RECOVERY.md	STATE — nothing is half-applied	exists=True	line=12	audit=
+P15	live	.claude/skills/apply-batch/SKILL.md	Sequence	exists=True	line=52	audit=
+P15	live	scripts/ingest/history/apply-research-batch-17.ts	loadVerdicts	exists=True	line=411	audit=
+P16	live	scripts/ingest/history/apply-research-batch-17.ts	HELD_FILES	exists=True	line=108	audit=
+P17	live	.claude/skills/apply-batch/SKILL.md	Explain every census delta	exists=True	line=85	audit='anchor_nonmonotonic', 'anchor_beyond_chapter_space'
+P17	live	.claude/skills/consolidate/SKILL.md	Census	exists=True	line=112	audit='anchor_nonmonotonic', 'anchor_beyond_chapter_space'
+P17	live	scripts/ingest/audit-ui-truth.ts	None	exists=True	line=None	audit='anchor_nonmonotonic', 'anchor_beyond_chapter_space'
+P18	live	scripts/ingest/audit-ui-truth.ts	ruling_violation	exists=True	line=115	audit='ruling_violation'
+P18	live	.claude/skills/consolidate/SKILL.md	MUST be 0	exists=True	line=117	audit='ruling_violation'
+P18	live	.claude/skills/apply-batch/SKILL.md	Explain every census delta	exists=True	line=85	audit='ruling_violation'
+P19	live	scripts/ingest/verify-series-display.ts	verifySeries	exists=True	line=53	audit='verify:fail', 'verify:hole', 'verify:regression'
+P19	live	.claude/skills/apply-batch/SKILL.md	verify-series-display --all	exists=True	line=83	audit='verify:fail', 'verify:hole', 'verify:regression'
+P20	live	scripts/ingest/rosters.ts	HEAL	exists=True	line=3	audit=
+P20	live	scripts/ingest/run-roster.ts	None	exists=True	line=None	audit=
+P20	live	scripts/restructure/system-census.ts	None	exists=True	line=None	audit=
+P21	live	.claude/skills/consolidate/SKILL.md	Two modes	exists=True	line=16	audit=
+P21	live	.claude/skills/apply-batch/SKILL.md	Next step — offer it	exists=True	line=163	audit=
+P22	live	.claude/skills/consolidate/SKILL.md	None	exists=True	line=None	audit=
+P22	live	scripts/restructure/system-census.ts	None	exists=True	line=None	audit=
+P23	live	.claude/skills/consolidate/SKILL.md	Notes are precedence, not blindfolds	exists=True	line=174	audit=
+P24	live	.claude/skills/consolidate/SKILL.md	Stale cleanup	exists=True	line=178	audit=
+P24	live	docs/restructure/restructure-plan.md	Delete with evidence	exists=True	line=88	audit=
+P25	live	scripts/ingest/lib/rulings/permanence.ts	LOCKED	exists=True	line=1	audit='permanence_candidate', 'permanence_violation'
+P25	live	scripts/ingest/assert-overrides.ts	assertPermanence	exists=True	line=215	audit='permanence_candidate', 'permanence_violation'
+P25	live	scripts/ingest/audit-ui-truth.ts	permanence_violation	exists=True	line=120	audit='permanence_candidate', 'permanence_violation'
+P25	live	supabase/migrations/20260826500000_series_permanence.sql	None	exists=True	line=None	audit='permanence_candidate', 'permanence_violation'
+P25	live	.claude/skills/consolidate/SKILL.md	None	exists=True	line=None	audit='permanence_candidate', 'permanence_violation'
+P25	live	.claude/skills/research-batch/SKILL.md	None	exists=True	line=None	audit='permanence_candidate', 'permanence_violation'
+P27	live	CLAUDE.md	Gates before any commit	exists=True	line=21	audit=
+P27	live	tsconfig.scripts.json	None	exists=True	line=None	audit=
+P27	live	.claude/skills/consolidate/SKILL.md	Frontend contract	exists=True	line=147	audit=
+P28	live	.claude/skills/consolidate/SKILL.md	Save point	exists=True	line=155	audit=
+P28	live	.claude/skills/apply-batch/SKILL.md	Next step — offer it	exists=True	line=163	audit=
+P28	live	.claude/skills/research-batch/SKILL.md	Next step — offer it	exists=True	line=122	audit=
+P29	live	CLAUDE.md	Capture	exists=True	line=110	audit=
+P29	live	.claude/skills/consolidate/SKILL.md	Close the loop	exists=True	line=190	audit=
+P29	live	.claude/skills/apply-batch/SKILL.md	capture	exists=True	line=170	audit=
+P30	live	.claude/skills/apply-batch/SKILL.md	The standing goal	exists=True	line=157	audit=
+P30	live	.claude/skills/consolidate/SKILL.md	costing model attention	exists=True	line=195	audit=
+P30	live	scripts/restructure/ledger-check.ts	noAudit	exists=True	line=142	audit=
+P31	planned	docs/restructure/system-evolution.md	Build `/add-rule`	exists=True	line=44	audit=
+P31	planned	docs/restructure/restructure-plan.md	T3.1	exists=True	line=190	audit=
+P32	live	scripts/ingest/lib/db.ts	selectAll	exists=True	line=24	audit=
+P32	live	scripts/restructure/unpaged-selects.ts	None	exists=True	line=None	audit=
+P33	live	scripts/restructure/system-census.ts	None	exists=True	line=None	audit=
+P33	live	package.json	system:census	exists=True	line=24	audit=
+P34	live	scripts/ingest/history/README.md	None	exists=True	line=None	audit=
+P34	live	scripts/restructure/system-census.ts	None	exists=True	line=None	audit=
+P34	live	scripts/ingest/rosters.ts	ROSTERED	exists=True	line=76	audit=
+P36	live	docs/restructure/restructure-plan.md	Cross-model check the frames	exists=True	line=91	audit=
+P36	live	CLAUDE.md	Model policy	exists=True	line=135	audit=
+P37	live	src/data/catalog/supabaseSource.ts	getById	exists=True	line=135	audit=
+P37	live	src/components/AnimeCard.tsx	None	exists=True	line=None	audit=
+P38	live	scripts/restructure/ledger-check.ts	checkRetiredPhrases	exists=True	line=111	audit='annotation_contradicts_row'
+P38	live	scripts/ingest/lib/ledger/types.ts	Rule	exists=True	line=52	audit='annotation_contradicts_row'
+P38	live	scripts/ingest/audit-ui-truth.ts	annotation_contradicts_row	exists=True	line=117	audit='annotation_contradicts_row'
+P38	live	.claude/skills/add-rule/SKILL.md	None	exists=True	line=None	audit='annotation_contradicts_row'
+P38	live	.claude/skills/consolidate/SKILL.md	None	exists=True	line=None	audit='annotation_contradicts_row'
+P39	live	scripts/ingest/lib/rulings/visibility.ts	deriveVisibility	exists=True	line=38	audit='series_staged', 'ruling_violation'
+P39	live	scripts/ingest/lib/rulings/visibility.ts	PUBLISHED	exists=True	line=16	audit='series_staged', 'ruling_violation'
+P39	live	scripts/ingest/assert-overrides.ts	assertVisibility	exists=True	line=264	audit='series_staged', 'ruling_violation'
+P39	live	scripts/ingest/audit-ui-truth.ts	series_staged	exists=True	line=120	audit='series_staged', 'ruling_violation'
+P39	live	src/data/catalog/supabaseSource.ts	None	exists=True	line=None	audit='series_staged', 'ruling_violation'
+P39	live	scripts/ingest/lib/seed.ts	seedSeries	exists=True	line=None	audit='series_staged', 'ruling_violation'
+P39	live	supabase/migrations/20260905130000_flag_kinds_visibility.sql	None	exists=True	line=None	audit='series_staged', 'ruling_violation'
+P40	live	supabase/migrations/20260905150000_series_ledger.sql	None	exists=True	line=None	audit='series_deleted_unruled'
+P40	live	scripts/ingest/lib/rulings/deleted-series.ts	RULED_DELETIONS	exists=True	line=14	audit='series_deleted_unruled'
+P40	live	scripts/ingest/audit-ui-truth.ts	series_deleted_unruled	exists=True	line=120	audit='series_deleted_unruled'
+P40	live	scripts/ingest/assert-overrides.ts	assertDispositions	exists=True	line=287	audit='series_deleted_unruled'
+P40	live	scripts/ingest/lib/rulings/title-exclusions.ts	MANUAL_EXCLUDE	exists=True	line=3	audit='series_deleted_unruled'
+P40	live	scripts/ingest/history/audit-titles-RETIRED-2026-09-05.ts	None	exists=True	line=None	audit='series_deleted_unruled'
+P40	live	scripts/ingest/rebuild.ts	None	exists=True	line=None	audit='series_deleted_unruled'
+P40	live	.claude/skills/apply-batch/SKILL.md	None	exists=True	line=None	audit='series_deleted_unruled'
+P40	live	.claude/skills/discover/SKILL.md	None	exists=True	line=None	audit='series_deleted_unruled'
+P40	live	.claude/skills/consolidate/SKILL.md	None	exists=True	line=None	audit='series_deleted_unruled'
+P41	live	scripts/ingest/lib/cron-auth.ts	checkCronSecret	exists=True	line=39	audit=
+P41	live	scripts/ingest/lib/cron-auth.ts	cronHandler	exists=True	line=5	audit=
+P41	live	supabase/functions/_src/refresh-afl.ts	cronHandler	exists=True	line=11	audit=
+P41	live	supabase/functions/_src/refresh-afg.ts	cronHandler	exists=True	line=14	audit=
+P41	live	supabase/functions/_src/refresh-anilist.ts	cronHandler	exists=True	line=17	audit=
+P41	live	supabase/functions/_src/refresh-mu.ts	cronHandler	exists=True	line=14	audit=
+P41	live	supabase/functions/_src/refresh-discovery.ts	cronHandler	exists=True	line=14	audit=
+P41	live	scripts/ingest/lib/cron-auth.test.ts	every edge runner is behind the gate	exists=True	line=123	audit=
+P42	live	scripts/ingest/run-roster.ts	process.exit(r.status ?? 1)	exists=True	line=23	audit=
+records 38

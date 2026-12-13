@@ -1,0 +1,268 @@
+{"table":"ingest_mangaupdates","column":"manga_anilist_id","type":"integer","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"ingest_mangaupdates","column":"mu_series_id","type":"bigint","required":true,"comment":null}
+{"table":"ingest_mangaupdates","column":"mu_slug","type":"text","required":false,"comment":null}
+{"table":"ingest_mangaupdates","column":"mangadex_uuid","type":"text","required":false,"comment":null}
+{"table":"ingest_mangaupdates","column":"raw","type":"jsonb","required":true,"comment":null}
+{"table":"ingest_mangaupdates","column":"content_hash","type":"text","required":true,"comment":null}
+{"table":"ingest_mangaupdates","column":"fetched_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"ingest_mangaupdates","column":"changed_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"series_external_ids","column":"series_id","type":"text","required":true,"comment":"Note:\nThis is a Foreign Key to `series.id`.<fk table='series' column='id'/>"}
+{"table":"series_external_ids","column":"source","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"series_external_ids","column":"external_id","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"series_external_ids","column":"created_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"source_map","column":"afl_slug","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"source_map","column":"anilist_id","type":"integer","required":false,"comment":null}
+{"table":"source_map","column":"mal_id","type":"integer","required":false,"comment":null}
+{"table":"source_map","column":"afg_slug","type":"text","required":false,"comment":null}
+{"table":"source_map","column":"match_method","type":"text","required":true,"comment":null}
+{"table":"source_map","column":"confidence","type":"numeric","required":true,"comment":null}
+{"table":"source_map","column":"verified","type":"boolean","required":true,"comment":null}
+{"table":"source_map","column":"note","type":"text","required":false,"comment":null}
+{"table":"source_map","column":"created_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"source_map","column":"updated_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"source_map","column":"disposition","type":"text","required":true,"comment":null}
+{"table":"ingest_wikipedia_chapters","column":"page_title","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"ingest_wikipedia_chapters","column":"manga_anilist_id","type":"integer","required":true,"comment":null}
+{"table":"ingest_wikipedia_chapters","column":"raw_wikitext","type":"text","required":true,"comment":null}
+{"table":"ingest_wikipedia_chapters","column":"content_hash","type":"text","required":true,"comment":null}
+{"table":"ingest_wikipedia_chapters","column":"fetched_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"ingest_wikipedia_chapters","column":"changed_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"episode_annotations","column":"series_id","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>\nThis is a Foreign Key to `series.id`.<fk table='series' column='id'/>"}
+{"table":"episode_annotations","column":"episode","type":"integer","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"episode_annotations","column":"kind","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"episode_annotations","column":"chapters","type":"text","required":false,"comment":null}
+{"table":"episode_annotations","column":"note","type":"text","required":false,"comment":null}
+{"table":"episode_annotations","column":"created_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"episode_annotations","column":"basis","type":"text","required":false,"comment":null}
+{"table":"episode_annotations","column":"origin","type":"text","required":true,"comment":null}
+{"table":"ingest_anilist_rankings","column":"list","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"ingest_anilist_rankings","column":"snapshot","type":"date","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"ingest_anilist_rankings","column":"rank","type":"integer","required":true,"comment":null}
+{"table":"ingest_anilist_rankings","column":"anilist_id","type":"integer","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"ingest_anilist_rankings","column":"raw","type":"jsonb","required":true,"comment":null}
+{"table":"ingest_anilist_rankings","column":"fetched_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"chapter_anchors","column":"series_id","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>\nThis is a Foreign Key to `series.id`.<fk table='series' column='id'/>"}
+{"table":"chapter_anchors","column":"episode","type":"integer","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"chapter_anchors","column":"volume","type":"integer","required":false,"comment":null}
+{"table":"chapter_anchors","column":"chapter","type":"numeric","required":true,"comment":null}
+{"table":"chapter_anchors","column":"source","type":"text","required":true,"comment":null}
+{"table":"chapter_anchors","column":"note","type":"text","required":false,"comment":null}
+{"table":"chapter_anchors","column":"created_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"chapter_anchors","column":"continue_chapter","type":"numeric","required":false,"comment":null}
+{"table":"chapter_anchors","column":"start_chapter","type":"numeric","required":false,"comment":null}
+{"table":"chapter_anchors","column":"chapters_adapted","type":"text","required":false,"comment":null}
+{"table":"chapter_anchors","column":"continue_kind","type":"text","required":false,"comment":null}
+{"table":"chapter_anchors","column":"continue_note","type":"text","required":false,"comment":null}
+{"table":"chapter_anchors","column":"continue_source","type":"text","required":false,"comment":null}
+{"table":"manga_reader_sites","column":"id","type":"uuid","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"manga_reader_sites","column":"user_id","type":"uuid","required":true,"comment":null}
+{"table":"manga_reader_sites","column":"name","type":"text","required":true,"comment":null}
+{"table":"manga_reader_sites","column":"url","type":"text","required":true,"comment":null}
+{"table":"manga_reader_sites","column":"notes","type":"text","required":false,"comment":null}
+{"table":"manga_reader_sites","column":"created_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"manga_reader_sites","column":"anime_id","type":"text","required":false,"comment":null}
+{"table":"manga_reader_sites","column":"series_url","type":"text","required":false,"comment":null}
+{"table":"manga_reader_sites","column":"updated_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"profiles","column":"id","type":"uuid","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"profiles","column":"user_id","type":"uuid","required":true,"comment":null}
+{"table":"profiles","column":"display_name","type":"text","required":false,"comment":null}
+{"table":"profiles","column":"created_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"profiles","column":"updated_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"ingest_anilist_media","column":"anilist_id","type":"integer","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"ingest_anilist_media","column":"raw","type":"jsonb","required":true,"comment":null}
+{"table":"ingest_anilist_media","column":"content_hash","type":"text","required":true,"comment":null}
+{"table":"ingest_anilist_media","column":"fetched_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"ingest_anilist_media","column":"changed_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"ingest_anilist_media","column":"resolved_hash","type":"text","required":false,"comment":"G58: the structural hash the owning series was last resolved from — written only by lib/resolve.ts#stampResolved; content_hash ≠ resolved_hash is a resolve debt"}
+{"table":"ingest_anilist_media","column":"resolved_at","type":"timestamp with time zone","required":false,"comment":"G58: when the owning series was last resolved from this media — the refresh queue's order key (airing first, then oldest)"}
+{"table":"franchises","column":"id","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"franchises","column":"title","type":"text","required":true,"comment":null}
+{"table":"franchises","column":"title_native","type":"text","required":false,"comment":null}
+{"table":"franchises","column":"note","type":"text","required":false,"comment":null}
+{"table":"franchises","column":"base_series_id","type":"text","required":false,"comment":"Note:\nThis is a Foreign Key to `series.id`.<fk table='series' column='id'/>"}
+{"table":"franchises","column":"created_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"series_scopes","column":"afl_slug","type":"text","required":false,"comment":null}
+{"table":"series_scopes","column":"start_volume","type":"integer","required":false,"comment":null}
+{"table":"series_scopes","column":"start_chapter","type":"integer","required":false,"comment":null}
+{"table":"series_scopes","column":"end_volume","type":"integer","required":false,"comment":null}
+{"table":"series_scopes","column":"end_chapter","type":"integer","required":false,"comment":null}
+{"table":"series_scopes","column":"note","type":"text","required":false,"comment":null}
+{"table":"series_scopes","column":"updated_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"series_scopes","column":"series_id","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>\nThis is a Foreign Key to `series.id`.<fk table='series' column='id'/>"}
+{"table":"watch_order_entries","column":"series_id","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>\nThis is a Foreign Key to `series.id`.<fk table='series' column='id'/>"}
+{"table":"watch_order_entries","column":"position","type":"numeric","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"watch_order_entries","column":"title","type":"text","required":true,"comment":null}
+{"table":"watch_order_entries","column":"air_date","type":"date","required":false,"comment":null}
+{"table":"watch_order_entries","column":"kind","type":"text","required":false,"comment":null}
+{"table":"watch_order_entries","column":"display_label","type":"text","required":false,"comment":null}
+{"table":"watch_order_entries","column":"chapter","type":"numeric","required":false,"comment":null}
+{"table":"watch_order_entries","column":"volume","type":"integer","required":false,"comment":null}
+{"table":"watch_order_entries","column":"chapters_adapted","type":"text","required":false,"comment":null}
+{"table":"watch_order_entries","column":"note","type":"text","required":false,"comment":null}
+{"table":"watch_order_entries","column":"created_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"watch_order_entries","column":"anilist_id","type":"integer","required":false,"comment":null}
+{"table":"watch_order_entries","column":"relation","type":"text","required":false,"comment":null}
+{"table":"watch_order_entries","column":"origin","type":"text","required":true,"comment":null}
+{"table":"watch_order_entries","column":"standing","type":"text","required":false,"comment":null}
+{"table":"ingest_afg_pages","column":"slug","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"ingest_afg_pages","column":"raw","type":"jsonb","required":true,"comment":null}
+{"table":"ingest_afg_pages","column":"content_hash","type":"text","required":true,"comment":null}
+{"table":"ingest_afg_pages","column":"etag","type":"text","required":false,"comment":null}
+{"table":"ingest_afg_pages","column":"last_modified","type":"text","required":false,"comment":null}
+{"table":"ingest_afg_pages","column":"fetched_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"ingest_afg_pages","column":"changed_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"ingest_afg_pages","column":"raw_html","type":"text","required":false,"comment":null}
+{"table":"series_arcs","column":"series_id","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>\nThis is a Foreign Key to `series.id`.<fk table='series' column='id'/>"}
+{"table":"series_arcs","column":"ordinal","type":"integer","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"series_arcs","column":"label","type":"text","required":true,"comment":null}
+{"table":"series_arcs","column":"kind","type":"text","required":true,"comment":null}
+{"table":"series_arcs","column":"ep_start","type":"integer","required":false,"comment":null}
+{"table":"series_arcs","column":"ep_end","type":"integer","required":false,"comment":null}
+{"table":"series_arcs","column":"ch_start","type":"numeric","required":false,"comment":null}
+{"table":"series_arcs","column":"ch_end","type":"numeric","required":false,"comment":null}
+{"table":"series_arcs","column":"note","type":"text","required":false,"comment":null}
+{"table":"series_arcs","column":"origin","type":"text","required":true,"comment":null}
+{"table":"series_arcs","column":"created_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"series_ledger","column":"id","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"series_ledger","column":"created_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"series_ledger","column":"deleted_at","type":"timestamp with time zone","required":false,"comment":null}
+{"table":"series_ledger","column":"note","type":"text","required":false,"comment":null}
+{"table":"ingest_flags","column":"id","type":"bigint","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"ingest_flags","column":"run_id","type":"bigint","required":false,"comment":"Note:\nThis is a Foreign Key to `ingest_runs.id`.<fk table='ingest_runs' column='id'/>"}
+{"table":"ingest_flags","column":"series_key","type":"text","required":true,"comment":null}
+{"table":"ingest_flags","column":"source","type":"text","required":true,"comment":null}
+{"table":"ingest_flags","column":"kind","type":"text","required":true,"comment":null}
+{"table":"ingest_flags","column":"detail","type":"jsonb","required":true,"comment":null}
+{"table":"ingest_flags","column":"status","type":"text","required":true,"comment":null}
+{"table":"ingest_flags","column":"created_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"ingest_flags","column":"resolved_at","type":"timestamp with time zone","required":false,"comment":null}
+{"table":"anime_progress","column":"id","type":"uuid","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"anime_progress","column":"user_id","type":"uuid","required":true,"comment":null}
+{"table":"anime_progress","column":"anime_id","type":"text","required":true,"comment":null}
+{"table":"anime_progress","column":"last_watched_episode","type":"integer","required":false,"comment":null}
+{"table":"anime_progress","column":"last_read_volume","type":"integer","required":false,"comment":null}
+{"table":"anime_progress","column":"last_read_chapter","type":"text","required":false,"comment":null}
+{"table":"anime_progress","column":"updated_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"anime_progress","column":"in_library","type":"boolean","required":true,"comment":null}
+{"table":"anime_progress","column":"notes","type":"text","required":false,"comment":null}
+{"table":"related_work_external_ids","column":"anilist_id","type":"integer","required":true,"comment":null}
+{"table":"related_work_external_ids","column":"source","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"related_work_external_ids","column":"external_id","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"related_work_external_ids","column":"registered_by","type":"text","required":true,"comment":null}
+{"table":"related_work_external_ids","column":"created_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"series_relations","column":"from_series","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>\nThis is a Foreign Key to `series.id`.<fk table='series' column='id'/>"}
+{"table":"series_relations","column":"to_series","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>\nThis is a Foreign Key to `series.id`.<fk table='series' column='id'/>"}
+{"table":"series_relations","column":"kind","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"ingest_afl_shows","column":"slug","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"ingest_afl_shows","column":"raw","type":"jsonb","required":true,"comment":null}
+{"table":"ingest_afl_shows","column":"content_hash","type":"text","required":true,"comment":null}
+{"table":"ingest_afl_shows","column":"etag","type":"text","required":false,"comment":null}
+{"table":"ingest_afl_shows","column":"last_modified","type":"text","required":false,"comment":null}
+{"table":"ingest_afl_shows","column":"fetched_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"ingest_afl_shows","column":"changed_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"episode_correspondence","column":"id","type":"bigint","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"episode_correspondence","column":"series_id","type":"text","required":true,"comment":"Note:\nThis is a Foreign Key to `series.id`.<fk table='series' column='id'/>"}
+{"table":"episode_correspondence","column":"episode","type":"integer","required":false,"comment":null}
+{"table":"episode_correspondence","column":"ch_start","type":"numeric","required":false,"comment":null}
+{"table":"episode_correspondence","column":"ch_end","type":"numeric","required":false,"comment":null}
+{"table":"episode_correspondence","column":"alignment","type":"text","required":true,"comment":null}
+{"table":"episode_correspondence","column":"note","type":"text","required":false,"comment":null}
+{"table":"episode_correspondence","column":"origin","type":"text","required":true,"comment":null}
+{"table":"episode_correspondence","column":"created_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"ingest_fractionals","column":"series_id","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>\nThis is a Foreign Key to `series.id`.<fk table='series' column='id'/>"}
+{"table":"ingest_fractionals","column":"position","type":"numeric","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"ingest_fractionals","column":"title","type":"text","required":false,"comment":null}
+{"table":"ingest_fractionals","column":"air_date","type":"date","required":false,"comment":null}
+{"table":"ingest_fractionals","column":"note","type":"text","required":false,"comment":null}
+{"table":"ingest_fractionals","column":"fetched_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"ingest_fractionals","column":"source","type":"text","required":true,"comment":null}
+{"table":"ingest_fractionals","column":"disposition","type":"text","required":false,"comment":null}
+{"table":"ingest_runs","column":"id","type":"bigint","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"ingest_runs","column":"source","type":"text","required":true,"comment":null}
+{"table":"ingest_runs","column":"started_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"ingest_runs","column":"finished_at","type":"timestamp with time zone","required":false,"comment":null}
+{"table":"ingest_runs","column":"status","type":"text","required":true,"comment":null}
+{"table":"ingest_runs","column":"fetched","type":"integer","required":true,"comment":null}
+{"table":"ingest_runs","column":"unchanged","type":"integer","required":true,"comment":null}
+{"table":"ingest_runs","column":"changed","type":"integer","required":true,"comment":null}
+{"table":"ingest_runs","column":"flagged","type":"integer","required":true,"comment":null}
+{"table":"ingest_runs","column":"note","type":"text","required":false,"comment":null}
+{"table":"volume_boundaries","column":"manga_anilist_id","type":"integer","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"volume_boundaries","column":"volume","type":"integer","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"volume_boundaries","column":"chapter_start","type":"numeric","required":true,"comment":null}
+{"table":"volume_boundaries","column":"chapter_end","type":"numeric","required":false,"comment":null}
+{"table":"volume_boundaries","column":"source","type":"text","required":true,"comment":null}
+{"table":"volume_boundaries","column":"source_page","type":"text","required":false,"comment":null}
+{"table":"volume_boundaries","column":"created_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"series","column":"id","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"series","column":"anilist_id","type":"integer","required":false,"comment":null}
+{"table":"series","column":"mal_id","type":"integer","required":false,"comment":null}
+{"table":"series","column":"title","type":"text","required":true,"comment":null}
+{"table":"series","column":"title_english","type":"text","required":false,"comment":null}
+{"table":"series","column":"title_native","type":"text","required":false,"comment":null}
+{"table":"series","column":"synonyms","type":"text[]","required":true,"comment":null}
+{"table":"series","column":"cover_url","type":"text","required":false,"comment":null}
+{"table":"series","column":"cover_color","type":"text","required":false,"comment":null}
+{"table":"series","column":"banner_url","type":"text","required":false,"comment":null}
+{"table":"series","column":"format","type":"text","required":false,"comment":null}
+{"table":"series","column":"status","type":"text","required":true,"comment":null}
+{"table":"series","column":"source_type","type":"text","required":false,"comment":null}
+{"table":"series","column":"start_date","type":"date","required":false,"comment":null}
+{"table":"series","column":"end_date","type":"date","required":false,"comment":null}
+{"table":"series","column":"season","type":"text","required":false,"comment":null}
+{"table":"series","column":"season_year","type":"integer","required":false,"comment":null}
+{"table":"series","column":"total_episodes","type":"integer","required":false,"comment":null}
+{"table":"series","column":"aired_episodes","type":"integer","required":true,"comment":null}
+{"table":"series","column":"next_airing_at","type":"timestamp with time zone","required":false,"comment":null}
+{"table":"series","column":"duration_min","type":"integer","required":false,"comment":null}
+{"table":"series","column":"average_score","type":"integer","required":false,"comment":null}
+{"table":"series","column":"mean_score","type":"integer","required":false,"comment":null}
+{"table":"series","column":"popularity","type":"integer","required":true,"comment":null}
+{"table":"series","column":"favourites","type":"integer","required":false,"comment":null}
+{"table":"series","column":"trending","type":"integer","required":false,"comment":null}
+{"table":"series","column":"genres","type":"text[]","required":true,"comment":null}
+{"table":"series","column":"tags","type":"jsonb","required":true,"comment":null}
+{"table":"series","column":"studios","type":"text[]","required":true,"comment":null}
+{"table":"series","column":"is_adult","type":"boolean","required":true,"comment":null}
+{"table":"series","column":"synopsis_html","type":"text","required":false,"comment":null}
+{"table":"series","column":"external_links","type":"jsonb","required":true,"comment":null}
+{"table":"series","column":"manga_anilist_id","type":"integer","required":false,"comment":null}
+{"table":"series","column":"manga_status","type":"text","required":false,"comment":null}
+{"table":"series","column":"total_volumes","type":"integer","required":false,"comment":null}
+{"table":"series","column":"total_chapters","type":"integer","required":false,"comment":null}
+{"table":"series","column":"manga_start_volume","type":"integer","required":false,"comment":null}
+{"table":"series","column":"manga_start_chapter","type":"integer","required":false,"comment":null}
+{"table":"series","column":"updated_at","type":"timestamp with time zone","required":true,"comment":null}
+{"table":"series","column":"afl_slug","type":"text","required":false,"comment":null}
+{"table":"series","column":"search_text","type":"text","required":true,"comment":null}
+{"table":"series","column":"latest_known_chapters","type":"integer","required":false,"comment":null}
+{"table":"series","column":"mapping_mode","type":"text","required":true,"comment":null}
+{"table":"series","column":"continue_from_chapter","type":"integer","required":false,"comment":null}
+{"table":"series","column":"max_adapted_chapter","type":"integer","required":false,"comment":null}
+{"table":"series","column":"asterisk_review","type":"text","required":false,"comment":null}
+{"table":"series","column":"permanence","type":"text","required":false,"comment":null}
+{"table":"series","column":"source_relation","type":"text","required":false,"comment":null}
+{"table":"series","column":"franchise_id","type":"text","required":false,"comment":"Note:\nThis is a Foreign Key to `franchises.id`.<fk table='franchises' column='id'/>"}
+{"table":"series","column":"visibility","type":"text","required":true,"comment":null}
+{"table":"series","column":"title_romanized","type":"text","required":false,"comment":"RM59: the title in Latin letters (romaji, pinyin); from AniList title.romaji via lib/names.ts"}
+{"table":"series","column":"origin_country","type":"text","required":false,"comment":"RM59: the anime's country of origin, ISO 3166-1 alpha-2"}
+{"table":"series","column":"source_origin_country","type":"text","required":false,"comment":"RM59: the source work's country of origin, ISO 3166-1 alpha-2; null when unknown or none"}
+{"table":"series","column":"short_names","type":"text[]","required":true,"comment":"RM60: the synonyms of two to six letters or digits (lib/names.ts#shortNamesOf), searched as abbreviations"}
+{"table":"series_components","column":"series_id","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>\nThis is a Foreign Key to `series.id`.<fk table='series' column='id'/>"}
+{"table":"series_components","column":"anilist_id","type":"integer","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"series_components","column":"season_order","type":"integer","required":true,"comment":null}
+{"table":"series_components","column":"episode_start","type":"integer","required":false,"comment":null}
+{"table":"series_components","column":"episode_end","type":"integer","required":false,"comment":null}
+{"table":"series_components","column":"label","type":"text","required":false,"comment":null}
+{"table":"series_components","column":"afl_slug","type":"text","required":false,"comment":null}
+{"table":"series_components","column":"afl_offset","type":"integer","required":true,"comment":null}
+{"table":"series_components","column":"kind","type":"text","required":true,"comment":null}
+{"table":"series_components","column":"watch_position","type":"numeric","required":false,"comment":null}
+{"table":"series_components","column":"air_date","type":"date","required":false,"comment":null}
+{"table":"episodes","column":"series_id","type":"text","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>\nThis is a Foreign Key to `series.id`.<fk table='series' column='id'/>"}
+{"table":"episodes","column":"number","type":"integer","required":true,"comment":"Note:\nThis is a Primary Key.<pk/>"}
+{"table":"episodes","column":"title","type":"text","required":true,"comment":null}
+{"table":"episodes","column":"type","type":"text","required":true,"comment":null}
+{"table":"episodes","column":"air_date","type":"date","required":false,"comment":null}
+{"table":"episodes","column":"format","type":"text","required":false,"comment":null}
+{"table":"episodes","column":"minted_by","type":"text","required":true,"comment":null}

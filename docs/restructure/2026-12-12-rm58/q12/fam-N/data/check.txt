@@ -1,0 +1,64 @@
+A N1 series with rows=373 overshoot(max row > max(aired,total))=2 of_which_gt2=2
+A  over black-clover maxrow=176 aired=170 total=None
+A  over fist-of-the-blue-sky maxrow=26 aired=22 total=22
+B dr-stone rows=94 range=1..94 gaps=[] adj_dup_titles=[] aired=94 total=94 aired_gt_maxrow=False minted={'afl': 57, 'stitch': 37}
+B yu-yu-hakusho-ghostfiles rows=112 range=1..112 gaps=[] adj_dup_titles=[] aired=112 total=112 aired_gt_maxrow=False minted={'afl': 112}
+B miss-kobayashis-dragon-maid rows=25 range=1..25 gaps=[] adj_dup_titles=[] aired=25 total=25 aired_gt_maxrow=False minted={'afl': 19, 'stitch': 6}
+B fate-kaleid-liner-prisma-illya rows=42 range=1..42 gaps=[] adj_dup_titles=[] aired=42 total=42 aired_gt_maxrow=False minted={'afl': 42}
+B mashle-magic-and-muscles rows=24 range=1..24 gaps=[] adj_dup_titles=[] aired=24 total=None aired_gt_maxrow=False minted={'afl': 24}
+B prison-school rows=12 range=1..12 gaps=[] adj_dup_titles=[] aired=12 total=12 aired_gt_maxrow=False minted={'afl': 12}
+B to-love-ru-darkness rows=24 range=1..24 gaps=[] adj_dup_titles=[] aired=24 total=24 aired_gt_maxrow=False minted={'afl': 24}
+B ghost-in-the-shell-stand-alone-complex rows=52 range=1..52 gaps=[] adj_dup_titles=[] aired=52 total=52 aired_gt_maxrow=False minted={'afl': 52}
+B yu-gi-oh-2000 rows=224 range=1..224 gaps=[] adj_dup_titles=[] aired=224 total=224 aired_gt_maxrow=False minted={'afl': 224}
+B bungo-stray-dogs rows=60 range=1..60 gaps=[] adj_dup_titles=[] aired=60 total=60 aired_gt_maxrow=False minted={'afl': 60}
+B seraph-of-the-end-vampire-reign rows=24 range=1..24 gaps=[] adj_dup_titles=[] aired=24 total=24 aired_gt_maxrow=False minted={'afl': 24}
+B kimi-ni-todoke-from-me-to-you rows=43 range=1..43 gaps=[] adj_dup_titles=[] aired=43 total=43 aired_gt_maxrow=False minted={'stitch': 43}
+B high-school-dxd rows=48 range=1..48 gaps=[] adj_dup_titles=[] aired=48 total=48 aired_gt_maxrow=False minted={'afl': 48}
+B yu-gi-oh-5d-s rows=154 range=1..154 gaps=[] adj_dup_titles=[] aired=154 total=154 aired_gt_maxrow=False minted={'afl': 153, 'wiki': 1}
+B shugo-chara rows=127 range=1..127 gaps=[] adj_dup_titles=[] aired=127 total=127 aired_gt_maxrow=False minted={'afl': 127}
+C psycho-pass cap=41 aired=41 total=41 rows_above_cap=[] counts_ok=True
+C monogatari-series cap=100 aired=100 total=100 rows_above_cap=[] counts_ok=True
+C high-school-dxd cap=48 aired=48 total=48 rows_above_cap=[] counts_ok=True
+C urusei-yatsura cap=194 aired=194 total=194 rows_above_cap=[] counts_ok=True
+C yu-yu-hakusho-ghostfiles cap=112 aired=112 total=112 rows_above_cap=[] counts_ok=True
+C cardcaptor-sakura cap=71 aired=71 total=71 rows_above_cap=[] counts_ok=True
+C eyeshield-21 cap=145 aired=145 total=145 rows_above_cap=[] counts_ok=True
+C project-arms cap=52 aired=52 total=52 rows_above_cap=[] counts_ok=True
+D N22/N23 anchors=9415 end_beyond_display_total=1 start_beyond=0 continue_beyond_plus1=1
+D  ex ('soul-eater-not', 12, 42, 41, 'manual')
+E N28 anchors_beyond_space_plus10=0
+I N30 fractional_chapter_anchors_by_source={'manual': 3}
+I  ex ('nisekoi', 28, 107.5, 'manual')
+I  ex ('ajin-demi-human', 19, 27.5, 'manual')
+I  ex ('ajin-demi-human', 13, 22.5, 'manual')
+F N26 series_with_latest_known=219 latest_below_nonmu_anchor_max=5
+F  ex ('ajin-demi-human', 22, 28.0)
+F  ex ('orient', 113, 115.0)
+F  ex ('soul-eater-not', 41, 42.0)
+F  ex ('space-adventure-cobra', 17, 76.0)
+F  ex ('that-time-i-got-reincarnated-as-a-slime', 140, 142.0)
+G fist-of-the-blue-sky-regenesis ruled=255 total_chapters=255 latest_known=255 total_ok=True latest_le_ruled=True
+G to-the-abandoned-sacred-beasts ruled=87 total_chapters=87 latest_known=30 total_ok=True latest_le_ruled=True
+G soul-eater-not ruled=42 total_chapters=42 latest_known=41 total_ok=True latest_le_ruled=True
+G orange ruled=22 total_chapters=22 latest_known=22 total_ok=True latest_le_ruled=True
+G don-t-toy-with-me-miss-nagatoro ruled=154 total_chapters=154 latest_known=154 total_ok=True latest_le_ruled=True
+G cells-at-work-code-black ruled=48 total_chapters=48 latest_known=48 total_ok=True latest_le_ruled=True
+G dragon-quest-the-adventure-of-dai ruled=348 total_chapters=348 latest_known=348 total_ok=True latest_le_ruled=True
+G ghost-in-the-shell-2026 ruled=12 total_chapters=12 latest_known=None total_ok=True latest_le_ruled=True
+G sailor-moon ruled=60 total_chapters=60 latest_known=60 total_ok=True latest_le_ruled=True
+G sailor-moon-crystal ruled=60 total_chapters=60 latest_known=60 total_ok=True latest_le_ruled=True
+G gto-great-teacher-onizuka ruled=200 total_chapters=200 latest_known=195 total_ok=True latest_le_ruled=True
+G re-zero-starting-life-in-another-world ruled=45 total_chapters=45 latest_known=None total_ok=True latest_le_ruled=True
+H N24 total_null_latest_set=60 both_set=159 latest_lt_total=87 of_which_in_band=69 below_band=18
+H  lt a-certain-scientific-railgun total=180 latest=170 ratio=0.94
+H  lt ajin-demi-human total=99 latest=22 ratio=0.22
+H  lt akame-ga-kill total=80 latest=78 ratio=0.97
+H  lt assassination-classroom total=188 latest=184 ratio=0.98
+H  lt attack-on-titan total=141 latest=139 ratio=0.99
+H  lt barakamon total=146 latest=60 ratio=0.41
+H  lt beelzebub total=252 latest=240 ratio=0.95
+H  lt beyblade-metal-fusion total=56 latest=1 ratio=0.02
+H  lt blade-of-the-immortal-ona total=219 latest=206 ratio=0.94
+H  lt blood-blockade-battlefront total=33 latest=30 ratio=0.91
+H  lt boarding-school-juliet total=121 latest=119 ratio=0.98
+H  lt bobobo-bo-bo-bobo total=230 latest=219 ratio=0.95

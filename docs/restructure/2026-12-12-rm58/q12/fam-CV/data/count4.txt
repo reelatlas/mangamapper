@@ -1,0 +1,9 @@
+three numbers hunter-x-hunter (finished): app continueFrom max+1 = 186; last row ep 92 END 185 walk continue 185 [post_series]; series.continue_from_chapter 185
+three numbers the-beginning-after-the-end (finished): app continueFrom max+1 = 85; last row ep 23 END 84 walk continue 85 [post_series]; series.continue_from_chapter 86
+three numbers chainsaw-man (finished): app continueFrom max+1 = 39; last row ep 12 END 38 walk continue 39 [post_series]; series.continue_from_chapter 38
+three numbers mashle-magic-and-muscles (upcoming): app continueFrom max+1 = 73; last row ep 24 END 72 walk continue 74 [walk]; series.continue_from_chapter 75
+series with continue_from_chapter and anchors 85; where the three numbers are not all equal 32
+touched interior: yowamushi-pedal ep 3 span '6 (p.4-20), 7, 8 (p.4-20), 9 (p.9-20)' START 6 END 9 continue 9 [open]
+touched interior: edens-zero ep 50 span '138 (p.1-19), 139 (p.19-20), 140' START 138 END 140 continue 141 [post_series]
+touched interior: tokyo-ghoul-re ep 16 span '74 (p.1), 83, 84 (p.16-18), 85 (p.6-8, 15), 86 (p.3, 12-13), 94 (p.1-8, 18), 95-98' START 83 END 98 continue None [None]
+rows listing a qualified (partial / page / recap / flashback) chapter strictly inside START..END: 79

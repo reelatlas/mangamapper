@@ -1,0 +1,33 @@
+info series=375 single_afl=287 single_afg=144 single_afl_with_offset_excluded=0
+info afl type overrides_total=902 not_joinable=146 anime_only_canon_in_differ=232
+info afg type overrides_total=902 not_joinable=307 anime_only_canon_in_differ=0
+info afg chart rows ruled position-less (A44) where the chart gives chapters=10 series=3
+info afg continua skipped (later season or shared page)=38
+info mu end strings with not exactly one Chap token (skipped)=120
+rate afl episode_type settled_rows=673 differ=460 rate=0.6835 series=60 source_has_none=83
+shape afl episode_type type_canon_vs_filler count=320 series=37 ex=sailor-moon ep 75: settled filler, source canon | sailor-moon ep 77: settled filler, source canon | sailor-moon ep 169: settled filler, source canon
+shape afl episode_type type_filler_vs_mixed count=51 series=25 ex=sailor-moon ep 76: settled filler, source mixed | sailor-moon ep 36: settled filler, source mixed | black-butler ep 37: settled filler, source mixed
+shape afl episode_type type_canon_vs_mixed count=89 series=32 ex=sailor-moon ep 167: settled mixed, source canon | sailor-moon ep 168: settled mixed, source canon | x ep 17: settled mixed, source canon
+shape afl episode_type source_has_none count=83 series=10 ex=record-of-ragnarok ep 18: settled canon, source None | record-of-ragnarok ep 19: settled canon, source None | record-of-ragnarok ep 20: settled canon, source None
+rate afg episode_type settled_rows=454 differ=153 rate=0.337 series=18 source_has_none=141
+shape afg episode_type type_filler_vs_mixed count=30 series=12 ex=eyeshield-21 ep 88: settled mixed, source filler | bleach ep 109: settled mixed, source filler | naruto-shippuden ep 180: settled filler, source mixed
+shape afg episode_type type_canon_vs_filler count=93 series=11 ex=eyeshield-21 ep 15: settled filler, source canon | eyeshield-21 ep 52: settled canon, source filler | eyeshield-21 ep 54: settled canon, source filler
+shape afg episode_type type_canon_vs_mixed count=30 series=11 ex=bleach ep 190: settled canon, source mixed | naruto-shippuden ep 72: settled canon, source mixed | naruto-shippuden ep 115: settled mixed, source canon
+shape afg episode_type source_has_none count=141 series=24 ex=sailor-moon ep 75: settled filler, source None | sailor-moon ep 76: settled filler, source None | sailor-moon ep 77: settled filler, source None
+rate afg chart_end_chapter settled_rows=821 differ=119 rate=0.1449 series=33 source_has_none=128
+shape afg chart_end_chapter off_by_more count=27 series=15 ex=hunter-x-hunter-2011 ep 140: settled 324.0, source 339 | hunter-x-hunter-2011 ep 80: settled 190.0, source 204 | hunter-x-hunter-2011 ep 83: settled 196.0, source 288
+shape afg chart_end_chapter later_chapter count=105 series=29 ex=hunter-x-hunter-2011 ep 140: settled 324.0, source 339 | hunter-x-hunter-2011 ep 80: settled 190.0, source 204 | hunter-x-hunter-2011 ep 83: settled 196.0, source 288
+shape afg chart_end_chapter off_by_two_to_five count=36 series=17 ex=beelzebub ep 58: settled 118.0, source 123 | ranma-1-2 ep 89: settled 157.0, source 155 | ranma-1-2 ep 15: settled 24.0, source 27
+shape afg chart_end_chapter earlier_chapter count=14 series=9 ex=ranma-1-2 ep 89: settled 157.0, source 155 | ranma-1-2 ep 128: settled 196.0, source 179 | ranma-1-2 ep 155: settled 224.0, source 220
+shape afg chart_end_chapter off_by_one count=56 series=21 ex=ranma-1-2 ep 132: settled 199.0, source 198 | one-piece ep 419: settled 523.0, source 524 | blue-lock ep 37: settled 143.0, source 142
+shape afg chart_end_chapter source_has_none count=128 series=11 ex=erased ep 11: settled 35.0, source None | ranma-1-2 ep 133: settled 200.0, source None | ranma-1-2 ep 126: settled 193.0, source None
+shape afg chart_end_chapter other count=10 series=3 ex=ranma-1-2 ep 130: settled position-less (A44), source 199 | one-piece ep 456: settled position-less (A44), source 560 | one-piece ep 453: settled position-less (A44), source 556
+rate afg continua_end_chapter settled_rows=11 differ=1 rate=0.0909 series=1 source_has_none=0
+shape afg continua_end_chapter off_by_one count=1 series=1 ex=jujutsu-kaisen ep 59: settled 180.0, source 181
+shape afg continua_end_chapter later_chapter count=1 series=1 ex=jujutsu-kaisen ep 59: settled 180.0, source 181
+rate mu anime_end_chapter settled_rows=43 differ=13 rate=0.3023 series=13 source_has_none=0
+shape mu anime_end_chapter off_by_more count=5 series=5 ex=rosario-vampire ep 24: settled 38.0, source 19.0 | detective-school-q ep 43: settled 89.0, source 69.0 | elfen-lied ep 13: settled 71.0, source 62.0
+shape mu anime_end_chapter earlier_chapter count=8 series=8 ex=rosario-vampire ep 24: settled 38.0, source 19.0 | detective-school-q ep 43: settled 89.0, source 69.0 | elfen-lied ep 13: settled 71.0, source 62.0
+shape mu anime_end_chapter off_by_one count=5 series=5 ex=fate-kaleid-liner-prisma-illya ep 10: settled 13.0, source 14.0 | ouran-high-school-host-club ep 26: settled 36.0, source 37.0 | gto-great-teacher-onizuka ep 41: settled 105.0, source 106.0
+shape mu anime_end_chapter later_chapter count=5 series=5 ex=fate-kaleid-liner-prisma-illya ep 10: settled 13.0, source 14.0 | ouran-high-school-host-club ep 26: settled 36.0, source 37.0 | drifters ep 12: settled 45.0, source 56.0
+shape mu anime_end_chapter off_by_two_to_five count=3 series=3 ex=orient ep 24: settled 115.0, source 113.0 | ajin-demi-human ep 19: settled 27.5, source 22.5 | soul-eater ep 38: settled 39.0, source 37.0

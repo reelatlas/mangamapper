@@ -1,0 +1,57 @@
+suppressed rows in map: 42
+A1 anchors on noncanon rows: 2; on loose series: 1; on non-loose: 1
+  A1-loose blood-blockade-battlefront 12 14 manual filler
+  A1-nonloose my-dress-up-darling 13 47 afg filler
+A44 anchors on suppressed rows: 0
+T26 anchors on adopted/side_source rows: 1
+A46 anchors on parallel series: 0 (parallel series 1)
+A8 anchors with a chapters_adapted record: 9004; END below the record max: 262
+  by source: {'manual': 262}
+  END<max inuyasha 170 END 411 max 512 '409, 411, 380, 512, 505-506, 383-385, 410'
+  END<max dragon-quest-the-adventure-of-dai 1 END 3 max 99 '1-3 (3: first ~6 pages); cold open grafts: 183 (partial), 99'
+  END<max hunter-x-hunter-2011 83 END 196 max 288 '288 (p.9-10), 194 (p.6-7, 10-15), 195-196'
+  END<max golden-kamuy 40 END 200 max 281 '197 (p.10-17), 198-200, 281 (graft)'
+  END<max hajime-no-ippo-the-fighting 103 END 430 max 504 '418 (p.7-8), 419 (p.11-14), 425 (p.5-11), 426 (p.3, 10-19), '
+  END<max food-wars 16 END 44 max 102 '41 (tail), 42-44, 102 (fragment)'
+  END<max beastars 25 END 104 max 156 '99 (part), 98 (part), 100 (part), 101, 104 (part), 119 (part'
+  END<max nisekoi 25 END 56 max 104 '56, 104'
+  END<max inuyasha 168 END 375 max 417 '361-362, 392, 411, 378, 359-361, 367-373, 375, 417 (p.5)'
+  END<max beastars 29 END 117 max 158 '124 (part), 158 (photo), 114 (part), 155 (part), 145 (part),'
+A4 series whose coverage (max END) sits below a chapter their records list: 7
+  cov<rec elfen-lied max END 71 max listed 99
+  cov<rec tsugumomo max END 30 max listed 35
+  cov<rec the-seven-deadly-sins-four-knights-of-the-apocalypse max END 77 max listed 80
+  cov<rec beelzebub max END 121 max listed 123
+  cov<rec mashle-magic-and-muscles max END 72 max listed 74
+  cov<rec kenichi-the-mightiest-disciple max END 195 max listed 196
+  cov<rec that-time-i-got-reincarnated-as-a-slime max END 142 max listed 143
+A9 anchors whose END sits below START: 1
+  END<START mashle-magic-and-muscles 24 73 72 manual
+A44 suppressed canon/mixed rows inside their frontier: 24
+  supp-inside a-certain-scientific-railgun ep 41 | prev ep 40 END 39 | next ep 49 END 43 START 43
+  supp-inside beelzebub ep 49 | prev ep 48 END 110 | next ep 50 END 113 START 110
+  supp-inside bleach ep 46 | prev ep 41 END 117 | next ep 54 END 152 START None
+  supp-inside bleach ep 109 | prev ep 63 END 183 | next ep 110 END 186 START 183
+  supp-inside bleach ep 227 | prev ep 226 END 339 | next ep 272 END 354 START None
+  supp-inside dragon-quest-the-adventure-of-dai ep 61 | prev ep 60 END 220 | next ep 62 END 223 START 221
+  supp-inside emma-a-victorian-romance ep 2 | prev ep 1 END 1 | next ep 3 END 3 START 3
+  supp-inside gto-great-teacher-onizuka ep 27 | prev ep 21 END 70 | next ep 29 END 77 START 75
+  supp-inside heavens-lost-property ep 24 | prev ep 23 END 32 | next ep 25 END 31 START 31
+  supp-inside one-piece ep 453 | prev ep 452 END 549 | next ep 459 END 551 START 551
+  supp-inside one-piece ep 454 | prev ep 452 END 549 | next ep 459 END 551 START 551
+  supp-inside one-piece ep 455 | prev ep 452 END 549 | next ep 459 END 551 START 551
+  supp-inside one-piece ep 456 | prev ep 452 END 549 | next ep 459 END 551 START 551
+  supp-inside ranma-1-2 ep 130 | prev ep 129 END 198 | next ep 132 END 199 START 199
+  supp-inside rosario-vampire ep 14 | prev ep 13 END 10 | next ep 20 END 39 START 39
+  supp-inside sailor-moon ep 74 | prev ep 73 END 18 | next ep 82 END 19 START 19
+  supp-inside saint-seiya-knights-of-the-zodiac ep 32 | prev ep 31 END 25 | next ep 36 END 26 START 26
+  supp-inside soul-eater ep 32 | prev ep 31 END 32 | next ep 33 END 33 START 33
+  supp-inside tokyo-mew-mew ep 21 | prev ep 18 END 17 | next ep 25 END 14 START 14
+  supp-inside x ep 9 | prev ep 8 END 23 | next ep 11 END 24 START 24
+  supp-inside x ep 10 | prev ep 8 END 23 | next ep 11 END 24 START 24
+  supp-inside x ep 16 | prev ep 15 END 41 | next ep 19 END 53 START 51
+  supp-inside x ep 17 | prev ep 15 END 41 | next ep 19 END 53 START 51
+  supp-inside x ep 18 | prev ep 15 END 41 | next ep 19 END 53 START 51
+A41 rearranged/graft annotated rows: 1344
+anchor sources: {'afg': 4519, 'afg-continua': 54, 'manual': 4819, 'mu': 18, 'wiki': 5}
+episode types: {'canon': 15930, 'mixed': 1055, 'filler': 3380}

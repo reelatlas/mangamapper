@@ -1,0 +1,19 @@
+info type_rulings entries=154 series=84 episodes=902 unparsed=['tokyo-mew-mew']
+info parse_check ruled_episodes_with_stored_row=902 stored_equals_ruling=902
+info numbering_shift_series_excluded=15 afl_types={'mixed': 1021, 'canon': 13226, 'filler': 3446, 'anime-only-canon': 1517} afg_types={'canon': 6323, 'filler': 1215, 'mixed': 93}
+pair type afl~afg exact compared=400 series=21 agree=63 both_differ_from_settled=149 shared_mistakes=32 only_afl_wrong=178 only_afg_wrong=42 both_right=31 examples=erased:11:canon/canon->mixed;erased:12:canon/canon->mixed;beelzebub:26:canon/canon->mixed;beelzebub:51:canon/canon->mixed;naruto-shippuden:484:canon/canon->filler;naruto-shippuden:485:canon/canon->filler
+pair type afl~afg coarse(anime-only-canon=canon) compared=400 series=21 agree=107 both_differ_from_settled=78 shared_mistakes=59 only_afl_wrong=161 only_afg_wrong=113 both_right=48 examples=erased:11:canon/canon->mixed;erased:12:canon/canon->mixed;beelzebub:26:canon/canon->mixed;beelzebub:51:canon/canon->mixed;one-piece:737:anime-only-canon/canon->mixed;one-piece:453:anime-only-canon/canon->mixed
+single type afl~ruling(coarse) compared=659 wrong=447
+single type afg~ruling(coarse) compared=520 wrong=199
+pair chapter afg_chart~mu_pin compared=0 agree=0 both_differ_from_settled=0 shared_mistakes=0 only_a_wrong=0 only_b_wrong=0 (both present without a settled anchor=2)
+pair chapter afg_chart~afg_continua compared=0 agree=0 both_differ_from_settled=0 shared_mistakes=0 only_a_wrong=0 only_b_wrong=0 (both present without a settled anchor=52)
+pair chapter mu_pin~afg_continua compared=0 agree=0 both_differ_from_settled=0 shared_mistakes=0 only_a_wrong=0 only_b_wrong=0 (both present without a settled anchor=0)
+single chapter afg_chart~research compared=807 wrong=116
+single chapter mu_pin~research compared=0 wrong=0
+single chapter afg_continua~research compared=0 wrong=0
+notes research_anchors=4819 with_note=4819 naming fandom:4186;wikipedia:2291;afg:478;mal:143;mu:62;listfist:57;afl:27
+notes afg_chart_vs_research by_note_naming_afg afg/agree:377;afg/differ:59;no-afg/agree:314;no-afg/differ:57
+pair type afl~afg coarse,afg_claims_only compared=340 series=19 agree=56 both_differ_from_settled=37 shared_mistakes=26 only_afl_wrong=161 only_afg_wrong=112 both_right=30 shared_by_series=one-piece:13;the-promised-neverland:4;boruto-naruto-next-generations:4;beelzebub:2;fairy-tail:2;bleach:1 shared_kinds=canon->mixed:16;canon->filler:5;filler->canon:4;mixed->canon:1
+compared_by_series boruto-naruto-next-generations:193;one-piece:36;naruto-shippuden:19;black-clover:18;soul-eater:17;beelzebub:15;dragon-ball-z:10;akame-ga-kill:5;rurouni-kenshin:5;bleach:5;the-promised-neverland:4;inuyasha:4;fairy-tail:3;dragon-ball:1;ranma-1-2:1;slam-dunk:1;hajime-no-ippo-the-fighting:1;demon-slayer-kimetsu-no-yaiba:1;my-hero-academia:1
+pair type afl~afg coarse,afg_claims_only,without_boruto compared=147 agree=47 both_differ_from_settled=31 shared_mistakes=22 only_afl_wrong=51 only_afg_wrong=40 both_right=25
+pair type afl~afg coarse,afg_claims_only,boruto_only compared=193 agree=9 both_differ_from_settled=6 shared_mistakes=4 only_afl_wrong=110 only_afg_wrong=72 both_right=5

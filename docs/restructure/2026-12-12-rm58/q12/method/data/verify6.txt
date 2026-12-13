@@ -1,0 +1,14 @@
+batch22/verify/w3-rok.md | different_model_named, recap_baseline_section, read_db, overall_sound_word, fix_or_correction
+batch22/verify/w2-dbs-6.md | different_model_named, recap_baseline_section, ran_validate, read_db, overall_sound_word, fix_or_correction
+batch23/verify/w1-sailor-moon.md | different_model_named, recap_baseline_section, grepped_quotes, ran_validate, ran_scan, read_db, overall_sound_word, fix_or_correction
+batch23/verify/w1-eyeshield.md | different_model_named, recap_baseline_section, grepped_quotes, ran_validate, ran_scan, read_db, overall_sound_word, fix_or_correction
+batch24/verify/w1-ace.md | different_model_named, recap_baseline_section, grepped_quotes, ran_validate, ran_scan, read_db, overall_sound_word, fix_or_correction
+batch24/verify/w2-rezero-s2.md | different_model_named, recap_baseline_section, grepped_quotes, ran_validate, ran_scan, read_db, overall_sound_word, fix_or_correction
+different_model_named: 6 of 6
+recap_baseline_section: 6 of 6
+grepped_quotes: 4 of 6
+ran_validate: 5 of 6
+ran_scan: 4 of 6
+read_db: 6 of 6
+overall_sound_word: 6 of 6
+fix_or_correction: 6 of 6

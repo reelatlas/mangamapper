@@ -1,0 +1,22 @@
+row beelzebub 49: type=mixed kinds=['divergence', 'recap', 'side_source', 'side_story'] anchor=None correspondence=None relation=adaptation mode=chapter
+row dragon-ball-super 6: type=canon kinds=['divergence', 'side_source'] anchor=None correspondence=anime_only relation=parallel mode=chapter
+row fullmetal-alchemist 37: type=mixed kinds=['divergence', 'side_source', 'side_story'] anchor=None correspondence=None relation=adaptation mode=chapter
+row rurouni-kenshin-2023 34: type=canon kinds=['adopted', 'graft'] anchor=('afg', 81) correspondence=None relation=adaptation mode=chapter
+row blood-blockade-battlefront 12: type=filler kinds=['divergence'] anchor=('manual', 14) correspondence=None relation=adaptation mode=loose
+row my-dress-up-darling 13: type=filler kinds=[] anchor=('afg', 47) correspondence=None relation=adaptation mode=chapter
+series original+publishing: [('outlaw-star', 'publishing')]
+series manga+none: ['dragon-ball-gt']
+series video_game+finished: ['super-dragon-ball-heroes']
+series light_novel+publishing: ['that-time-i-got-reincarnated-as-a-slime']
+annotation rows with no episode row, by series: {'to-love-ru': 5, 'we-never-learn-bokuben': 9, 'one-piece-log-fish-man-island-saga': 15}
+annotations with no episode row: 31
+mixed rows on original series, by series: {'yu-gi-oh-gx': 32, 'revolutionary-girl-utena': 5, 'beyblade-x': 7, 'nadia-the-secret-of-blue-water': 3, 'yu-gi-oh-5d-s': 17, 'hell-girl': 6}
+filler rows on original series, by series: {'yu-gi-oh-gx': 39, 'gurren-lagann': 1, 'beyblade-burst-quadstrike': 26, 'beyblade-x': 14, 'mobile-suit-gundam': 1, 'nadia-the-secret-of-blue-water': 6, 'yu-gi-oh-5d-s': 34, 'yu-gi-oh-capsule-monsters': 12, 'yu-gi-oh-arc-v': 2, 'yu-gi-oh-vrains': 3}
+anchors on loose series, by series: {'blood-blockade-battlefront': 4, 'to-love-ru': 17, 'ouran-high-school-host-club': 5, 'we-never-learn-bokuben': 5, 'rosario-vampire': 14, 'city-hunter': 1, 'urusei-yatsura': 1}
+divergence on filler rows, series count: 47
+divergence on filler rows, top series: [('twin-star-exorcists', 30), ('black-butler', 28), ('eyeshield-21', 23), ('to-love-ru', 21), ('fullmetal-alchemist', 17), ('naruto-shippuden', 15)]
+divergence on canon rows, series count: 85
+series with divergence on both canon and filler: 28
+recap annotation on canon rows: [('my-hero-academia', 160, 'canon'), ('record-of-ragnarok', 28, 'canon'), ('naruto-shippuden', 72, 'canon'), ('record-of-ragnarok', 23, 'canon'), ('mashle-magic-and-muscles', 7, 'canon'), ('one-piece', 886, 'canon'), ('naruto-shippuden', 113, 'canon'), ('record-of-ragnarok', 29, 'canon')]
+side_story by type: {'mixed': 21, 'canon': 57, 'filler': 38}
+continue_source set with no continue_kind: [('to-love-ru', 32, 'healer'), ('we-never-learn-bokuben', 26, 'healer'), ('blood-blockade-battlefront', 12, 'manual'), ('ouran-high-school-host-club', 26, 'manual')]

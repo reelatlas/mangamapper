@@ -1,0 +1,4 @@
+I7 title = AniList english: 349
+I7 title = AniList romaji: 25
+I7 title = neither: 1
+  I7 neither: ('monogatari-series', 'Monogatari Series', 'Bakemonogatari', 'Bakemonogatari')

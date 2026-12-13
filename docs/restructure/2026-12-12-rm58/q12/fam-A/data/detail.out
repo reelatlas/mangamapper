@@ -1,0 +1,24 @@
+T26-anchor rurouni-kenshin-2023 34 adopted afg 81 canon
+  rurouni-kenshin-2023 ep 33 [canon] src manual START 79 END 81 cont 81 rec '79-81'
+  rurouni-kenshin-2023 ep 34 [canon] src afg START 81 END 81 cont None rec '81'
+  rurouni-kenshin-2023 ep 35 [canon] src manual START 82 END 84 cont None rec '82-84'
+dress-up-darling around 13 (max END over the series: 81 )
+  my-dress-up-darling ep 11 [canon] src afg START 34 END 36 cont None rec '34-36'
+  my-dress-up-darling ep 12 [canon] src afg START 37 END 39 cont None rec '37-39'
+  my-dress-up-darling ep 13 [filler] src afg START 44 END 47 cont None rec '44-47'
+  my-dress-up-darling ep 14 [canon] src afg START 48 END 49 cont None rec '40-41, 48-49'
+  my-dress-up-darling ep 15 [canon] src afg START 50 END 50 cont None rec '41-43, 50'
+elfen-lied max END 71 ; rows listing a chapter above it:
+  elfen-lied ep 13 [mixed] src manual START 64 END 71 cont 65 rec '64, 67, 69, 71 (loose, non-contiguous beats of the Mariko confrontatio'
+beelzebub max END 121 ; rows listing a chapter above it:
+  beelzebub ep 58 [canon] src manual START 116 END 118 cont 119 rec '116-118, 123 (graft)'
+mashle-magic-and-muscles max END 72 ; rows listing a chapter above it:
+  mashle-magic-and-muscles ep 24 [canon] src manual START 73 END 72 cont 74 rec '73-74 + graft: 81 (mob-reveal epilogue pulled forward from the Tri-Mag'
+mashle 23-25
+  mashle-magic-and-muscles ep 23 [canon] src manual START None END 72 cont None rec ''
+  mashle-magic-and-muscles ep 24 [canon] src manual START 73 END 72 cont 74 rec '73-74 + graft: 81 (mob-reveal epilogue pulled forward from the Tri-Mag'
+x 8-19 types: [(8, 'canon'), (9, 'canon'), (10, 'canon'), (11, 'canon'), (12, 'canon'), (13, 'canon'), (14, 'canon'), (15, 'canon'), (16, 'canon'), (17, 'mixed'), (18, 'canon'), (19, 'canon')]
+  x ep 15 [canon] src manual START 39 END 41 cont 42 rec '39-41 (volume 11 whole; the cold open is the vol-12 bonus 48.5 Seiichi'
+  x ep 19 [canon] src manual START 51 END 53 cont 54 rec "51-53 (volume 13's back half, the Yamanote Line block; Karen's flashba"
+blood-blockade 11-13
+  blood-blockade-battlefront ep 12 [filler] src manual START 1 END 14 cont 14 rec 'S1 out of order: 1 (+2-3 elem.), 4, 5, 6, 8, 11, 9, 12, 13, 14; 11-12 '

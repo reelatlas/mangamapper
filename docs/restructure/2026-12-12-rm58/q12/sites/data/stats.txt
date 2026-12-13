@@ -1,0 +1,30 @@
+stat citations-extracted 34066 by store verdicts 21176, anchors 9105, boundaries 3194, rulings 542, annotations 44, watch_order 5
+stat sites 231 (registrable domains after folding truncated URLs); cited three times or fewer 115
+stat top fandom.com cited 15714 in {'anchors': 5080, 'annotations': 11, 'watch_order': 1, 'rulings': 105, 'verdicts': 10517} series 162 class reference-wiki wikis 156
+stat top wikipedia.org cited 10664 in {'anchors': 2477, 'annotations': 2, 'boundaries': 3012, 'rulings': 233, 'verdicts': 4940} series 310 class reference-wiki
+stat top animefillerguide.com cited 996 in {'anchors': 226, 'annotations': 7, 'verdicts': 763} series 57 class filler-guide
+stat top kanzenshuu.com cited 512 in {'anchors': 172, 'rulings': 2, 'verdicts': 338} series 4 class unknown
+stat top programming-cafe.com cited 486 in {'anchors': 184, 'verdicts': 302} series 7 class list-site
+stat top archive.org cited 436 in {'anchors': 74, 'annotations': 5, 'rulings': 5, 'verdicts': 352} series 30 class unknown
+stat top mangadex.org cited 414 in {'anchors': 129, 'verdicts': 285} series 30 class database
+stat top detectiveconanworld.com cited 331 in {'anchors': 130, 'rulings': 38, 'verdicts': 163} series 1 class reference-wiki
+stat top myanimelist.net cited 288 in {'anchors': 89, 'rulings': 2, 'verdicts': 197} series 31 class database
+stat top toei-anim.co.jp cited 194 in {'anchors': 14, 'rulings': 12, 'verdicts': 168} series 8 class official
+stat top animefillerlist.com cited 183 in {'anchors': 12, 'rulings': 1, 'verdicts': 170} series 48 class filler-guide
+stat top coco13.club cited 174 in {'anchors': 7, 'verdicts': 167} series 1 class community
+stat class citations reference-wiki 27097, unknown 1533, filler-guide 1218, database 1090, official 959, community 865, list-site 709, store 410
+stat class sites official 63, unknown 55, community 45, list-site 23, reference-wiki 16, store 13, database 12, filler-guide 4
+stat anchors-with-a-url by tier afg 0 of 4519, afg-continua 0 of 54, manual 3583 of 4819, mu 0 of 18, wiki 0 of 5
+stat anchor-notes exactly 600 characters 415; exactly 900 21; longest 1490
+stat truncated-urls 20 (Counter({'anchors': 19, 'annotations': 1})); in a note of 600 characters 16; no site recoverable 3
+stat volume_boundaries 3194 rows; source {'wikipedia': 3012, 'research': 182}; source_page is a URL 0; source_page null 41
+stat annotations 3538 rows; with a URL in note 10; with any citation 33
+stat archive-inner ytv.co.jp 98, tv-tokyo.co.jp 95, allyouranime.net 54, xebec-inc.co.jp 50, conanwiki.org 20, toei-anim.co.jp 19, wikimoon.org 19, (none) 17
+stat dates anchors first 2026-08-23 last 2026-09-07 undated 0
+stat dates annotations first 2026-08-23 last 2026-09-04 undated 0
+stat dates rulings first 2026-08-25 last 2026-09-07 undated 0
+stat dates verdicts first 2026-08-23 last 2026-09-07 undated 0
+stat dates boundaries first 2026-08-22 last 2026-12-12 undated 0
+stat fandom facts ['verdict (anchors): 7164', 'anchor (manual): 5080', 'verdict (annotations): 862', 'verdict (type_corrections): 559', 'verdict (repairs): 477', 'verdict (continue_points): 421']
+stat wikipedia facts ['verdict (anchors): 3659', 'volume boundary: 3012', 'anchor (manual): 2477', 'verdict (repairs): 257', 'verdict (type_corrections): 245', 'verdict (annotations): 238']
+stat wikipedia hosts en 5727, ja 1918, fr 6

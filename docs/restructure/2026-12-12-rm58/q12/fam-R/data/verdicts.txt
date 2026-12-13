@@ -1,0 +1,98 @@
+verdict files 361
+count anchors 4087
+count anchors_lt2_sources 314
+count anchors_no_chapters_adapted 1
+count anchors_no_start 2
+count anchors_no_volume 31
+count files 361
+count has_anchor_hostile 186
+count has_flags_for_sean 361
+count has_zone_level_only 59
+count repairs 374
+confidence high 2665
+confidence medium 1422
+type_correction_type filler 103
+type_correction_type mixed 74
+type_correction_type canon 61
+type_correction_type anime-only-canon 11
+annotation_kind divergence 369
+annotation_kind partial 318
+annotation_kind rearranged 282
+annotation_kind graft 173
+annotation_kind abridged 78
+annotation_kind loose_parallel 65
+annotation_kind side_story 59
+annotation_kind side_source 17
+annotation_kind recap 15
+annotation_kind adopted 12
+annotation_kind chain_source 7
+annotation_kind unverified 5
+top_key series_id 361
+top_key summary 361
+top_key flags_for_sean 361
+top_key repairs 360
+top_key anchors 328
+top_key type_corrections 328
+top_key continue_points 325
+top_key annotations 301
+top_key structure 299
+top_key anchor_hostile 186
+top_key zone_level_only 59
+top_key annotation_updates 59
+top_key standings 32
+top_key correspondence 5
+top_key confirmations 2
+top_key clear_card 1
+top_key citations 1
+batch batch14 files=25 flags_for_sean=25
+batch batch15 files=49 flags_for_sean=49 zone_level_only=49
+batch batch16 files=10 flags_for_sean=10 zone_level_only=10
+batch batch17 files=58 flags_for_sean=58
+batch batch18 files=32 flags_for_sean=32
+batch batch19 anchor_hostile=24 files=25 flags_for_sean=25
+batch batch20 anchor_hostile=113 files=113 flags_for_sean=113
+batch batch21 anchor_hostile=27 files=27 flags_for_sean=27
+batch batch22 anchor_hostile=12 files=12 flags_for_sean=12
+batch batch23 anchor_hostile=4 files=4 flags_for_sean=4
+batch batch24 anchor_hostile=6 files=6 flags_for_sean=6
+chapters_adapted_max_ne_end 214
+mismatch scripts/ingest/research/batch14/out/a-certain-scientific-railgun.json ep=57 end=59 ca=56 (tail: Kuroko/Saten Bank list), 57, 58, 59 (first half: Xochitl vs Kouzaku's puppet), 61 (opening beat as cold close: Keitz/10032, alarm)
+mismatch scripts/ingest/research/batch14/out/beastars.json ep=25 end=104 ca=99 (part), 98 (part), 100 (part), 101, 104 (part), 119 (part), 73 (part), 156 (part)
+mismatch scripts/ingest/research/batch14/out/beastars.json ep=26 end=113 ca=101 (tail), 105 (part), 143 (part), 110, 138 (part), 113 (part)
+mismatch scripts/ingest/research/batch14/out/beastars.json ep=27 end=114 ca=114 (part), 125 (part), 102 (part), 103 (part), 104 (end), 106, 107 (start)
+mismatch scripts/ingest/research/batch14/out/beastars.json ep=28 end=109 ca=107 (part), 136 (part), 143 (part), 111 (part), 103 (part), 108, 109, 115 (part)
+mismatch scripts/ingest/research/batch14/out/beastars.json ep=29 end=117 ca=124 (part), 158 (photo), 114 (part), 155 (part), 145 (part), 116, 117, 118 (start)
+mismatch scripts/ingest/research/batch14/out/beastars.json ep=31 end=122 ca=121, 122, 136 (part), 137 (part)
+mismatch scripts/ingest/research/batch14/out/beastars.json ep=32 end=126 ca=126, 107 (part), 145 (part)
+mismatch scripts/ingest/research/batch14/out/beastars.json ep=35 end=139 ca=145 (part), 147 (part), 138 (part), 141 (part), 139
+mismatch scripts/ingest/research/batch14/out/beastars.json ep=36 end=140 ca=140, 157 (part), 141 (part), 145 (part)
+mismatch scripts/ingest/research/batch14/out/beastars.json ep=38 end=146 ca=146 (part), 123, 153 (start)
+mismatch scripts/ingest/research/batch14/out/beastars.json ep=39 end=148 ca=153, 154 (part), 150 (part), 146 (part), 147 (part), 148
+mismatch scripts/ingest/research/batch14/out/beastars.json ep=45 end=163 ca=189 (part), 162 (part), 163 (part)
+mismatch scripts/ingest/research/batch14/out/beastars.json ep=47 end=176 ca=181 (part), 156 (part), 172-176 (abridged)
+mismatch scripts/ingest/research/batch14/out/cardcaptor-sakura.json ep=2 end=2 ca=2, 10
+mismatch scripts/ingest/research/batch14/out/cardcaptor-sakura.json ep=8 end=8 ca=8, 10
+mismatch scripts/ingest/research/batch14/out/claymore.json ep=10 end=29 ca=27-29 (29 through the awakened's death), 30 (Galatea/Ermita observation scene grafted in as cold open)
+mismatch scripts/ingest/research/batch14/out/claymore.json ep=11 end=30 ca=29 (closing scene: Helen/Clare/Deneve confess prior awakenings), 30, 31 (Miria's top-five warning + sword-touching oath, ch 31's opening flashback played as present action)
+mismatch scripts/ingest/research/batch14/out/claymore.json ep=17 end=49 ca=46 (closing scene: Clare pulls Jean back), 47-49, 50 (cold open of ch 50 -- Eva's Pieta hunt routed -- as closing teaser)
+mismatch scripts/ingest/research/batch14/out/claymore.json ep=19 end=54 ca=53-54, 55 (closing scene: Raki saves child Priscilla, Isley appears)
+mismatch scripts/ingest/research/batch14/out/dagashi-kashi.json ep=3 end=20 ca=9-10, 25, 20
+mismatch scripts/ingest/research/batch14/out/dagashi-kashi.json ep=5 end=29 ca=16, 40, 24, 29
+mismatch scripts/ingest/research/batch14/out/dagashi-kashi.json ep=6 end=42 ca=27, 43, 45, 42
+mismatch scripts/ingest/research/batch14/out/dagashi-kashi.json ep=8 end=15 ca=58, 32, 15
+mismatch scripts/ingest/research/batch14/out/dagashi-kashi.json ep=9 end=18 ca=28, 51, 21, 18
+mismatch scripts/ingest/research/batch14/out/dagashi-kashi.json ep=10 end=26 ca=6, 26, 31, 16 (gag fragments only; episode is otherwise anime-original)
+mismatch scripts/ingest/research/batch14/out/dagashi-kashi.json ep=11 end=13 ca=50, 52, 13, 56 (partial; 52 and 56 disputed)
+mismatch scripts/ingest/research/batch14/out/dagashi-kashi.json ep=12 end=49 ca=65, 64, 68, 49
+mismatch scripts/ingest/research/batch14/out/dagashi-kashi.json ep=13 end=60 ca=88, 60
+mismatch scripts/ingest/research/batch14/out/dagashi-kashi.json ep=17 end=110 ca=109-110, 113 (Tara-tara gag grafted)
+mismatch scripts/ingest/research/batch14/out/edens-zero.json ep=12 end=29 ca=27-29, 31 (p.1-3)
+mismatch scripts/ingest/research/batch14/out/golden-kamuy.json ep=32 end=170 ca=151 (p.11-18), 152-153, 154 (p.1-7); frame: 170 (tail) [+171 (part) per programming-cafe]
+mismatch scripts/ingest/research/batch14/out/golden-kamuy.json ep=36 end=200 ca=189 (part), 190, 191 (p.1-12), 192 (p.8-18), 196 (p.1-8, 14-18), 197 (p.1-9), 200 (p.16-20), 201 (p.1-2)
+mismatch scripts/ingest/research/batch14/out/golden-kamuy.json ep=39 end=196 ca=191-196, 201 (part)
+mismatch scripts/ingest/research/batch14/out/golden-kamuy.json ep=40 end=200 ca=197 (p.10-17), 198-200, 281 (graft)
+mismatch scripts/ingest/research/batch14/out/golden-kamuy.json ep=42 end=210 ca=207-210, 211 (p.1-5)
+mismatch scripts/ingest/research/batch14/out/golden-kamuy.json ep=43 end=215 ca=211 (p.6-17), 212, 213 (p.2-17), 214 (p.1-15), 215 (p.3-15), 216 (p.15, 18), 217 (p.2-3)
+mismatch scripts/ingest/research/batch14/out/golden-kamuy.json ep=49 end=243 ca=241-243, 244 (p.4-8)
+mismatch scripts/ingest/research/batch14/out/hunter-x-hunter.json ep=6 end=6 ca=5 (p.2-17), 6 (p.4, 7-19), 7 (p.1-2)
+mismatch scripts/ingest/research/batch14/out/hunter-x-hunter.json ep=7 end=7 ca=7 (p.3-9, 12-19), 8 (p.2-4)

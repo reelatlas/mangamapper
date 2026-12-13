@@ -1,0 +1,3 @@
+wiki sources (fandom or wikipedia): 1569; through api.php: 643
+anchors: 479; with sources on 2+ distinct hosts: 442; on 2+ distinct sites (a fandom wiki = its subdomain): 442
+type_corrections: 53; opening CONFIRMED AS STORED: 25

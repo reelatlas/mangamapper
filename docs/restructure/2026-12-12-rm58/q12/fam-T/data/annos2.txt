@@ -1,0 +1,7 @@
+unverified ghost-in-the-shell-2026 8 mixed
+unverified one-piece 214 filler
+unverified one-piece 216 filler
+unverified one-piece 319 filler
+adopted community by series {'boruto-naruto-next-generations': 61}
+orphan annotations by series {'to-love-ru': 5, 'we-never-learn-bokuben': 10, 'one-piece-log-fish-man-island-saga': 16}
+side_source canon/mixed without adopted ['beelzebub 49 mixed', 'dragon-ball-super 6 canon', 'fullmetal-alchemist 37 mixed']

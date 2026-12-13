@@ -1,0 +1,27 @@
+anchors 9415; with continue_chapter 3593
+source/kind healer/open: 2104
+source/kind manual/open: 532
+source/kind healer/hole: 301
+source/kind manual/walk: 242
+source/kind healer/walk: 149
+source/kind healer/post_series: 138
+source/kind manual/post_series: 68
+source/kind manual/hole: 44
+source/kind manual/parity: 11
+source/kind healer/None: 2
+source/kind manual/None: 2
+continue == END rows 2668: healer/open=2104, manual/open=532, healer/post_series=13, manual/post_series=13, manual/walk=3, manual/parity=1, healer/None=1, manual/None=1
+  straddle example shugo-chara ep 65 END 28 continue 28 kind open note 'None'
+  straddle example yu-yu-hakusho-ghostfiles ep 26 END 52 continue 52 kind open note 'None'
+  straddle example naruto-shippuden ep 216 END 487 continue 487 kind open note 'None'
+healer rows storing END+1 outside post_series: 0
+continue on non-canon/mixed episode rows: 1: filler/manual=1
+  offwalk example blood-blockade-battlefront ep 12 type filler END 14 continue 14 source manual kind None
+continue on rows with null END: 0
+series with continue_from_chapter 86 of 375
+bounds by source: wikipedia=3012, research=182
+manga with boundaries 146; tables with more than one source 6
+non-monotonic adjacent pairs, all sources together 0; within wikipedia rows only 0
+adjacent pairs where an end reaches the next start (overlap) 0
+V11 anchors checked against a table 7070; mismatches 0
+anchors with a chapter, a table, and a null stored volume 800

@@ -1,0 +1,231 @@
+site fandom.com cited 15714 in {"anchors": 5080, "annotations": 11, "watch_order": 1, "rulings": 105, "verdicts": 10517} series 162 first 2026-08-23 last 2026-09-07 class reference-wiki
+site wikipedia.org cited 10664 in {"anchors": 2477, "annotations": 2, "boundaries": 3012, "rulings": 233, "verdicts": 4940} series 310 first 2026-08-22 last 2026-12-12 class reference-wiki
+site animefillerguide.com cited 996 in {"anchors": 226, "annotations": 7, "verdicts": 763} series 57 first 2026-08-23 last 2026-09-07 class filler-guide
+site kanzenshuu.com cited 512 in {"anchors": 172, "rulings": 2, "verdicts": 338} series 4 first 2026-08-23 last 2026-09-04 class unknown
+site programming-cafe.com cited 486 in {"anchors": 184, "verdicts": 302} series 7 first 2026-08-23 last 2026-09-07 class list-site
+site archive.org cited 436 in {"anchors": 74, "annotations": 5, "rulings": 5, "verdicts": 352} series 30 first 2026-08-24 last 2026-09-07 class unknown
+site mangadex.org cited 414 in {"anchors": 129, "verdicts": 285} series 30 first 2026-08-24 last 2026-09-07 class database
+site detectiveconanworld.com cited 331 in {"anchors": 130, "rulings": 38, "verdicts": 163} series 1 first 2026-08-25 last 2026-09-05 class reference-wiki
+site myanimelist.net cited 288 in {"anchors": 89, "rulings": 2, "verdicts": 197} series 31 first 2026-08-23 last 2026-09-07 class database
+site toei-anim.co.jp cited 194 in {"anchors": 14, "rulings": 12, "verdicts": 168} series 8 first 2026-08-26 last 2026-09-07 class official
+site animefillerlist.com cited 183 in {"anchors": 12, "rulings": 1, "verdicts": 170} series 48 first 2026-08-23 last 2026-09-07 class filler-guide
+site coco13.club cited 174 in {"anchors": 7, "verdicts": 167} series 1 first 2026-09-02 last 2026-09-03 class community
+site b-ch.com cited 151 in {"annotations": 6, "rulings": 2, "verdicts": 143} series 10 first 2026-08-26 last 2026-09-07 class store
+site opwiki.org cited 144 in {"anchors": 20, "verdicts": 124} series 2 first 2026-09-02 last 2026-09-03 class reference-wiki
+site wordpress.com cited 139 in {"anchors": 40, "verdicts": 99} series 8 first 2026-08-23 last 2026-09-04 class community
+site anilist.co cited 138 in {"watch_order": 1, "rulings": 65, "verdicts": 72} series 50 first 2026-08-23 last 2026-09-07 class database
+site kinokuniya.co.jp cited 124 in {"anchors": 55, "verdicts": 69} series 3 first 2026-08-23 last 2026-09-06 class store
+site wheredoestheanimeleaveoff.com cited 119 in {"anchors": 34, "annotations": 1, "watch_order": 1, "verdicts": 83} series 31 first 2026-08-23 last 2026-09-02 class list-site
+site sportskeeda.com cited 111 in {"anchors": 45, "verdicts": 66} series 7 first 2026-08-23 last 2026-08-24 class unknown
+site mangaupdates.com cited 109 in {"anchors": 12, "verdicts": 97} series 41 first 2026-08-24 last 2026-09-07 class database
+site re-zero-anime.jp cited 101 in {"anchors": 1, "verdicts": 100} series 1 first 2026-09-06 last 2026-09-07 class official
+site flyingomelette.com cited 99 in {"anchors": 1, "verdicts": 98} series 1 first 2026-08-28 last 2026-09-02 class unknown
+site mangahot.jp cited 93 in {"anchors": 44, "verdicts": 49} series 2 first 2026-08-25 last 2026-08-28 class store
+site mangakansou.xyz cited 89 in {"verdicts": 89} series 1 first 2026-09-06 last 2026-09-06 class community
+site sakura.ne.jp cited 84 in {"anchors": 2, "verdicts": 82} series 1 first 2026-08-28 last 2026-09-02 class unknown
+site nocookie.net cited 70 in {"verdicts": 70} series 1 first 2026-09-07 last 2026-09-07 class reference-wiki
+site tv-tokyo.co.jp cited 66 in {"verdicts": 66} series 5 first 2026-09-02 last 2026-09-04 class official
+site animenewsnetwork.com cited 64 in {"anchors": 3, "annotations": 1, "rulings": 4, "verdicts": 56} series 20 first 2026-08-23 last 2026-09-06 class unknown
+site jajanken.net cited 63 in {"anchors": 31, "verdicts": 32} series 1 first 2026-08-25 last 2026-08-25 class database
+site neverland-anime.com cited 61 in {"anchors": 1, "annotations": 1, "verdicts": 59} series 1 first 2026-09-03 last 2026-09-04 class official
+site syoboi.jp cited 60 in {"rulings": 19, "verdicts": 41} series 16 first 2026-08-27 last 2026-09-02 class database
+site darkhorse.com cited 59 in {"anchors": 29, "verdicts": 30} series 1 first 2026-08-25 last 2026-08-25 class official
+site kodansha.co.jp cited 57 in {"anchors": 8, "rulings": 3, "verdicts": 46} series 10 first 2026-08-23 last 2026-09-07 class official
+site kadokawa.co.jp cited 54 in {"rulings": 2, "verdicts": 52} series 3 first 2026-09-03 last 2026-09-07 class official
+site worldtriggerwiki.com cited 51 in {"anchors": 22, "verdicts": 29} series 1 first 2026-08-23 last 2026-08-24 class reference-wiki
+site caprico-log.com cited 41 in {"anchors": 14, "verdicts": 27} series 1 first 2026-08-23 last 2026-08-24 class community
+site animestoryguide.com cited 38 in {"verdicts": 38} series 1 first 2026-08-23 last 2026-08-23 class filler-guide
+site under-taker.com cited 35 in {"anchors": 8, "annotations": 3, "verdicts": 24} series 1 first 2026-08-23 last 2026-08-24 class community
+site lanobare.com cited 34 in {"verdicts": 34} series 1 first 2026-09-06 last 2026-09-06 class community
+site cbr.com cited 33 in {"anchors": 11, "verdicts": 22} series 9 first 2026-08-23 last 2026-08-27 class unknown
+site blogspot.com cited 33 in {"anchors": 8, "verdicts": 25} series 5 first 2026-08-23 last 2026-08-26 class community
+site wiki.gg cited 31 in {"anchors": 3, "verdicts": 28} series 1 first 2026-08-23 last 2026-08-24 class reference-wiki
+site kingdom-anime.com cited 30 in {"anchors": 1, "verdicts": 29} series 1 first 2026-08-27 last 2026-09-02 class official
+site animerants.net cited 30 in {"anchors": 1, "verdicts": 29} series 2 first 2026-08-23 last 2026-09-02 class community
+site osama-ranking-treasurechest.com cited 29 in {"verdicts": 29} series 1 first 2026-09-02 last 2026-09-03 class official
+site diaace.com cited 28 in {"rulings": 1, "verdicts": 27} series 1 first 2026-09-06 last 2026-09-07 class official
+site saintseiyapedia.com cited 28 in {"verdicts": 28} series 1 first 2026-08-27 last 2026-08-27 class reference-wiki
+site 7sins-4knights.net cited 27 in {"verdicts": 27} series 1 first 2026-09-02 last 2026-09-02 class official
+site completed-manga-review.blog cited 26 in {"anchors": 11, "verdicts": 15} series 1 first 2026-08-24 last 2026-08-24 class community
+site listfist.com cited 25 in {"anchors": 10, "verdicts": 15} series 3 first 2026-08-24 last 2026-08-24 class list-site
+site note.com cited 25 in {"anchors": 5, "verdicts": 20} series 3 first 2026-08-23 last 2026-09-06 class community
+site animatetimes.com cited 25 in {"verdicts": 25} series 5 first 2026-08-26 last 2026-09-06 class unknown
+site saikyo2dome-tbate.com cited 25 in {"verdicts": 25} series 1 first 2026-08-26 last 2026-08-27 class official
+site mangashed.com cited 23 in {"anchors": 9, "verdicts": 14} series 10 first 2026-08-23 last 2026-08-24 class list-site
+site hokutosite.com cited 23 in {"verdicts": 23} series 1 first 2026-08-27 last 2026-09-02 class unknown
+site trigunwiki.com cited 22 in {"anchors": 6, "verdicts": 16} series 1 first 2026-08-25 last 2026-08-26 class reference-wiki
+site anitubu.com cited 22 in {"verdicts": 22} series 3 first 2026-08-27 last 2026-09-02 class community
+site astronerdboy.com cited 21 in {"anchors": 8, "verdicts": 13} series 2 first 2026-08-24 last 2026-09-02 class community
+site tym-animemanganovel.com cited 19 in {"anchors": 9, "verdicts": 10} series 1 first 2026-08-23 last 2026-08-24 class community
+site thetv.jp cited 18 in {"annotations": 1, "rulings": 1, "verdicts": 16} series 4 first 2026-08-27 last 2026-09-07 class unknown
+site moegirl.org.cn cited 18 in {"verdicts": 18} series 1 first 2026-08-23 last 2026-08-23 class reference-wiki
+site ponican.jp cited 18 in {"verdicts": 18} series 1 first 2026-08-27 last 2026-08-27 class official
+site yanaginaya.com cited 18 in {"verdicts": 18} series 1 first 2026-09-06 last 2026-09-06 class community
+site shueisha.co.jp cited 17 in {"anchors": 1, "verdicts": 16} series 7 first 2026-08-25 last 2026-09-03 class official
+site animenian.com cited 17 in {"verdicts": 17} series 1 first 2026-08-27 last 2026-08-27 class community
+site lostinanime.com cited 16 in {"anchors": 5, "annotations": 1, "verdicts": 10} series 3 first 2026-08-23 last 2026-08-24 class community
+site ytv.co.jp cited 16 in {"rulings": 1, "verdicts": 15} series 1 first 2026-08-26 last 2026-09-05 class official
+site rakuten.co.jp cited 16 in {"verdicts": 16} series 1 first 2026-09-04 last 2026-09-07 class community
+site theghostintheshell-anime.jp cited 15 in {"rulings": 1, "verdicts": 14} series 1 first 2026-09-06 last 2026-09-07 class official
+site realsound.jp cited 15 in {"rulings": 1, "verdicts": 14} series 2 first 2026-08-26 last 2026-09-06 class unknown
+site booklive.jp cited 15 in {"verdicts": 15} series 4 first 2026-08-24 last 2026-09-03 class store
+site livedoor.blog cited 15 in {"verdicts": 15} series 2 first 2026-09-02 last 2026-09-02 class community
+site syosetu.com cited 15 in {"verdicts": 15} series 1 first 2026-09-06 last 2026-09-07 class official
+site kodansha.us cited 14 in {"anchors": 5, "verdicts": 9} series 1 first 2026-08-23 last 2026-08-24 class official
+site animeanime.jp cited 14 in {"annotations": 2, "rulings": 4, "verdicts": 8} series 3 first 2026-08-26 last 2026-09-06 class unknown
+site souten-regenesis.com cited 13 in {"anchors": 1, "verdicts": 12} series 1 first 2026-08-28 last 2026-08-29 class official
+site hatenablog.com cited 13 in {"anchors": 3, "verdicts": 10} series 5 first 2026-08-24 last 2026-09-02 class community
+site comic-days.com cited 13 in {"rulings": 1, "verdicts": 12} series 2 first 2026-08-26 last 2026-09-02 class official
+site screenrant.com cited 12 in {"anchors": 2, "verdicts": 10} series 3 first 2026-08-23 last 2026-08-24 class unknown
+site reddit.com cited 11 in {"anchors": 3, "verdicts": 8} series 2 first 2026-08-23 last 2026-08-24 class community
+site subculview.com cited 11 in {"anchors": 2, "verdicts": 9} series 1 first 2026-08-23 last 2026-09-02 class list-site
+site inquisitr.com cited 11 in {"anchors": 3, "verdicts": 8} series 1 first 2026-08-23 last 2026-08-24 class list-site
+site shingeki.tv cited 11 in {"watch_order": 1, "rulings": 10} series 1 first 2026-09-05 last 2026-09-06 class official
+site somanystars.net cited 10 in {"annotations": 2, "verdicts": 8} series 1 first 2026-09-02 last 2026-09-03 class unknown
+site weebly.com cited 10 in {"verdicts": 10} series 1 first 2026-08-26 last 2026-08-26 class community
+site pixiv.net cited 10 in {"verdicts": 10} series 1 first 2026-09-02 last 2026-09-03 class reference-wiki
+site tvtropes.org cited 8 in {"anchors": 2, "verdicts": 6} series 2 first 2026-08-23 last 2026-08-24 class reference-wiki
+site kitsunekko.net cited 8 in {"verdicts": 8} series 1 first 2026-09-04 last 2026-09-04 class unknown
+site theghostintheshell.jp cited 8 in {"verdicts": 8} series 1 first 2026-09-06 last 2026-09-06 class official
+site omoi.com cited 7 in {"anchors": 2, "verdicts": 5} series 1 first 2026-08-25 last 2026-08-25 class store
+site bookwalker.jp cited 7 in {"verdicts": 7} series 1 first 2026-08-28 last 2026-08-28 class store
+site docomo.ne.jp cited 6 in {"anchors": 1, "verdicts": 5} series 4 first 2026-08-26 last 2026-09-04 class store
+site stackexchange.com cited 6 in {"anchors": 1, "verdicts": 5} series 2 first 2026-08-23 last 2026-08-24 class community
+site ameblo.jp cited 6 in {"anchors": 1, "verdicts": 5} series 3 first 2026-08-24 last 2026-09-02 class community
+site yahoo.co.jp cited 6 in {"anchors": 1, "verdicts": 5} series 3 first 2026-08-23 last 2026-08-28 class community
+site bokumachi-anime.com cited 6 in {"verdicts": 6} series 1 first 2026-09-02 last 2026-09-02 class official
+site doublesama.com cited 5 in {"anchors": 2, "verdicts": 3} series 2 first 2026-08-23 last 2026-08-24 class community
+site goodreads.com cited 5 in {"anchors": 2, "verdicts": 3} series 1 first 2026-08-24 last 2026-09-05 class database
+site tvmaze.com cited 5 in {"verdicts": 5} series 1 first 2026-08-23 last 2026-08-23 class database
+site rurouni-kenshin.com cited 5 in {"verdicts": 5} series 1 first 2026-08-26 last 2026-08-26 class official
+site shonenmagazine.com cited 5 in {"verdicts": 5} series 3 first 2026-08-28 last 2026-09-06 class official
+site burninglizardstudios.com cited 5 in {"verdicts": 5} series 1 first 2026-09-07 last 2026-09-07 class community
+site bigcomics.jp cited 4 in {"anchors": 1, "verdicts": 3} series 1 first 2026-08-29 last 2026-09-02 class official
+site orient-anime.jp cited 4 in {"anchors": 1, "verdicts": 3} series 1 first 2026-09-02 last 2026-09-05 class official
+site thiswaydown.org cited 4 in {"anchors": 1, "verdicts": 3} series 1 first 2026-08-24 last 2026-08-25 class community
+site animeexplained.com cited 4 in {"anchors": 2, "verdicts": 2} series 2 first 2026-08-23 last 2026-08-24 class unknown
+site fandomwire.com cited 4 in {"anchors": 1, "verdicts": 3} series 2 first 2026-08-23 last 2026-08-24 class unknown
+site tumblr.com cited 4 in {"anchors": 1, "verdicts": 3} series 3 first 2026-08-24 last 2026-08-24 class community
+site mystiqora.com cited 4 in {"verdicts": 4} series 2 first 2026-08-23 last 2026-08-23 class unknown
+site fugitives.com cited 4 in {"verdicts": 4} series 1 first 2026-08-23 last 2026-08-23 class list-site
+site epicstream.com cited 4 in {"verdicts": 4} series 2 first 2026-08-23 last 2026-08-23 class unknown
+site hiptoro.com cited 4 in {"verdicts": 4} series 1 first 2026-08-24 last 2026-08-24 class list-site
+site sousei-anime.jp cited 4 in {"verdicts": 4} series 1 first 2026-08-26 last 2026-08-26 class official
+site gamerant.com cited 4 in {"verdicts": 4} series 1 first 2026-08-27 last 2026-08-27 class unknown
+site yenpress.com cited 4 in {"verdicts": 4} series 1 first 2026-08-27 last 2026-08-27 class official
+site anibu.jp cited 4 in {"verdicts": 4} series 1 first 2026-09-03 last 2026-09-03 class unknown
+site hatenadiary.com cited 3 in {"anchors": 1, "verdicts": 2} series 1 first 2026-08-23 last 2026-08-24 class community
+site subcalist-manga-anime.com cited 3 in {"anchors": 1, "verdicts": 2} series 1 first 2026-08-24 last 2026-08-24 class list-site
+site shogakukan.co.jp cited 3 in {"anchors": 1, "verdicts": 2} series 2 first 2026-08-25 last 2026-09-02 class official
+site themoviedb.org cited 3 in {"anchors": 1, "verdicts": 2} series 1 first 2026-08-24 last 2026-08-24 class database
+site hackmd.io cited 3 in {"annotations": 1, "rulings": 2} series 1 first 2026-08-26 last 2026-08-27 class unknown
+site eiga.com cited 3 in {"watch_order": 1, "verdicts": 2} series 2 first 2026-08-23 last 2026-09-02 class unknown
+site sunrise-inc.co.jp cited 3 in {"rulings": 3} series 1 first 2026-08-26 last 2026-08-26 class official
+site thetvdb.com cited 3 in {"rulings": 1, "verdicts": 2} series 2 first 2026-08-27 last 2026-08-27 class database
+site sunrise-world.net cited 3 in {"rulings": 3} series 1 first 2026-08-26 last 2026-08-26 class official
+site toaru-project.com cited 3 in {"rulings": 3} series 1 first 2026-09-05 last 2026-09-05 class official
+site one-piece.com cited 3 in {"rulings": 3} series 1 first 2026-09-05 last 2026-09-05 class official
+site tapas.io cited 3 in {"rulings": 1, "verdicts": 2} series 1 first 2026-08-26 last 2026-08-27 class official
+site newstisiki.com cited 3 in {"verdicts": 3} series 3 first 2026-08-23 last 2026-08-24 class community
+site mantan-web.jp cited 3 in {"verdicts": 3} series 3 first 2026-08-24 last 2026-09-02 class unknown
+site comicbook.com cited 3 in {"verdicts": 3} series 2 first 2026-08-26 last 2026-08-27 class unknown
+site rabiralife.com cited 3 in {"verdicts": 3} series 1 first 2026-08-28 last 2026-08-28 class community
+site slashfilm.com cited 3 in {"verdicts": 3} series 1 first 2026-09-04 last 2026-09-04 class list-site
+site re-zero.com cited 3 in {"verdicts": 3} series 1 first 2026-09-07 last 2026-09-07 class official
+site x.com cited 2 in {"anchors": 1, "verdicts": 1} series 1 first 2026-08-23 last 2026-08-24 class community
+site rakeruma.com cited 2 in {"anchors": 1, "verdicts": 1} series 1 first 2026-08-23 last 2026-08-24 class list-site
+site originalworks.jp cited 2 in {"anchors": 1, "verdicts": 1} series 1 first 2026-08-23 last 2026-08-24 class unknown
+site coolbee1.com cited 2 in {"anchors": 1, "verdicts": 1} series 1 first 2026-08-23 last 2026-08-24 class list-site
+site playbite.com cited 2 in {"anchors": 1, "verdicts": 1} series 1 first 2026-08-24 last 2026-08-24 class list-site
+site thecinemaholic.com cited 2 in {"anchors": 1, "verdicts": 1} series 1 first 2026-08-24 last 2026-08-24 class list-site
+site absoluteanime.com cited 2 in {"anchors": 1, "verdicts": 1} series 1 first 2026-08-24 last 2026-08-24 class reference-wiki
+site sao-movie.net cited 2 in {"rulings": 2} series 1 first 2026-08-26 last 2026-08-26 class official
+site gundamania.com cited 2 in {"rulings": 2} series 1 first 2026-09-05 last 2026-09-05 class unknown
+site dualshockers.com cited 2 in {"verdicts": 2} series 1 first 2026-08-23 last 2026-08-23 class list-site
+site inasianspaces.com cited 2 in {"verdicts": 2} series 1 first 2026-08-24 last 2026-08-24 class community
+site epicdope.com cited 2 in {"verdicts": 2} series 1 first 2026-08-24 last 2026-08-24 class list-site
+site kokaku-a.jp cited 2 in {"verdicts": 2} series 1 first 2026-08-26 last 2026-08-26 class official
+site darwins-game.com cited 2 in {"verdicts": 2} series 1 first 2026-08-28 last 2026-08-28 class official
+site comic-compass.com cited 2 in {"verdicts": 2} series 1 first 2026-08-28 last 2026-08-28 class list-site
+site miraheze.org cited 2 in {"verdicts": 2} series 1 first 2026-09-02 last 2026-09-02 class reference-wiki
+site tbs.co.jp cited 2 in {"verdicts": 2} series 1 first 2026-09-02 last 2026-09-02 class official
+site mechacomic.jp cited 2 in {"verdicts": 2} series 1 first 2026-08-28 last 2026-08-28 class store
+site comic-action.com cited 2 in {"verdicts": 2} series 1 first 2026-08-28 last 2026-08-28 class official
+site marv.jp cited 2 in {"verdicts": 2} series 1 first 2026-09-03 last 2026-09-03 class official
+site dexerto.fr cited 2 in {"verdicts": 2} series 1 first 2026-08-27 last 2026-08-27 class unknown
+site katsu-kami.com cited 2 in {"verdicts": 2} series 1 first 2026-08-28 last 2026-08-28 class official
+site fami-geki.com cited 2 in {"verdicts": 2} series 1 first 2026-09-04 last 2026-09-04 class official
+site tvguide.or.jp cited 1 in {"anchors": 1} series 1 first 2026-08-25 last 2026-08-25 class unknown
+site exblog.jp cited 1 in {"rulings": 1} series 1 first 2026-08-26 last 2026-08-26 class community
+site natalie.mu cited 1 in {"rulings": 1} series 1 first 2026-09-07 last 2026-09-07 class unknown
+site animaru.jp cited 1 in {"rulings": 1} series 1 first 2026-09-05 last 2026-09-05 class store
+site osaka.lg.jp cited 1 in {"rulings": 1} series 1 first 2026-09-05 last 2026-09-05 class unknown
+site itmedia.co.jp cited 1 in {"rulings": 1} series 1 first 2026-09-05 last 2026-09-05 class unknown
+site takarush.jp cited 1 in {"rulings": 1} series 1 first 2026-09-05 last 2026-09-05 class unknown
+site kitsu.io cited 1 in {"rulings": 1} series 1 first 2026-09-05 last 2026-09-05 class database
+site productionig.com cited 1 in {"rulings": 1} series 1 first 2026-09-05 last 2026-09-05 class official
+site baka-tsuki.org cited 1 in {"rulings": 1} series 1 first 2026-08-26 last 2026-08-26 class unknown
+site looper.com cited 1 in {"verdicts": 1} series 1 first 2026-08-23 last 2026-08-23 class unknown
+site abema.tv cited 1 in {"verdicts": 1} series 1 first 2026-08-23 last 2026-08-23 class unknown
+site ani-vista.com cited 1 in {"verdicts": 1} series 1 first 2026-08-23 last 2026-08-23 class list-site
+site kunyanblog.com cited 1 in {"verdicts": 1} series 1 first 2026-08-23 last 2026-08-23 class community
+site penginkotsu.com cited 1 in {"verdicts": 1} series 1 first 2026-08-23 last 2026-08-23 class list-site
+site manga-bang.com cited 1 in {"verdicts": 1} series 1 first 2026-08-23 last 2026-08-23 class unknown
+site denofgeek.com cited 1 in {"verdicts": 1} series 1 first 2026-08-23 last 2026-08-23 class unknown
+site resetera.com cited 1 in {"verdicts": 1} series 1 first 2026-08-23 last 2026-08-23 class community
+site dexerto.com cited 1 in {"verdicts": 1} series 1 first 2026-08-23 last 2026-08-23 class list-site
+site pinkvilla.com cited 1 in {"verdicts": 1} series 1 first 2026-08-23 last 2026-08-23 class unknown
+site soapcentral.com cited 1 in {"verdicts": 1} series 1 first 2026-08-23 last 2026-08-23 class unknown
+site putirafa.com cited 1 in {"verdicts": 1} series 1 first 2026-08-23 last 2026-08-23 class list-site
+site anime-vod-mori.com cited 1 in {"verdicts": 1} series 1 first 2026-08-23 last 2026-08-23 class list-site
+site nextpage46.com cited 1 in {"verdicts": 1} series 1 first 2026-08-23 last 2026-08-23 class unknown
+site viz.com cited 1 in {"verdicts": 1} series 1 first 2026-08-23 last 2026-08-23 class official
+site thereviewmonster.blog cited 1 in {"verdicts": 1} series 1 first 2026-08-24 last 2026-08-24 class community
+site beverlyclaire.com cited 1 in {"verdicts": 1} series 1 first 2026-08-24 last 2026-08-24 class community
+site inusec.info cited 1 in {"verdicts": 1} series 1 first 2026-08-24 last 2026-08-24 class unknown
+site bamsmackpow.com cited 1 in {"verdicts": 1} series 1 first 2026-08-24 last 2026-08-24 class community
+site anidb.net cited 1 in {"verdicts": 1} series 1 first 2026-08-24 last 2026-08-24 class database
+site chikorita157.com cited 1 in {"verdicts": 1} series 1 first 2026-08-24 last 2026-08-24 class community
+site afteranime.net cited 1 in {"verdicts": 1} series 1 first 2026-08-24 last 2026-08-24 class unknown
+site bontoku.com cited 1 in {"verdicts": 1} series 1 first 2026-08-24 last 2026-08-24 class unknown
+site inkr.com cited 1 in {"verdicts": 1} series 1 first 2026-08-24 last 2026-08-24 class store
+site angryanimebitches.com cited 1 in {"verdicts": 1} series 1 first 2026-08-24 last 2026-08-24 class community
+site thestorygraph.com cited 1 in {"verdicts": 1} series 1 first 2026-08-24 last 2026-08-24 class unknown
+site mangakatana.com cited 1 in {"verdicts": 1} series 1 first 2026-08-24 last 2026-08-24 class unknown
+site msn.com cited 1 in {"verdicts": 1} series 1 first 2026-08-24 last 2026-08-24 class unknown
+site syou-getsu.biz cited 1 in {"verdicts": 1} series 1 first 2026-08-24 last 2026-08-24 class filler-guide
+site ppi.co.jp cited 1 in {"verdicts": 1} series 1 first 2026-08-26 last 2026-08-26 class official
+site animageplus.jp cited 1 in {"verdicts": 1} series 1 first 2026-08-26 last 2026-08-26 class unknown
+site animeclick.it cited 1 in {"verdicts": 1} series 1 first 2026-08-26 last 2026-08-26 class unknown
+site demonslayer-anime.com cited 1 in {"verdicts": 1} series 1 first 2026-08-26 last 2026-08-26 class official
+site noragami-anime.net cited 1 in {"verdicts": 1} series 1 first 2026-08-26 last 2026-08-26 class official
+site crunchyroll.com cited 1 in {"verdicts": 1} series 1 first 2026-08-26 last 2026-08-26 class store
+site 4gamer.net cited 1 in {"verdicts": 1} series 1 first 2026-08-26 last 2026-08-26 class unknown
+site animanch.com cited 1 in {"verdicts": 1} series 1 first 2026-08-26 last 2026-08-26 class community
+site manga-tantei.com cited 1 in {"verdicts": 1} series 1 first 2026-08-26 last 2026-08-26 class list-site
+site meganekkokyodan.org cited 1 in {"verdicts": 1} series 1 first 2026-08-26 last 2026-08-26 class unknown
+site aniplex.co.jp cited 1 in {"verdicts": 1} series 1 first 2026-08-26 last 2026-08-26 class official
+site saibou-black.com cited 1 in {"verdicts": 1} series 1 first 2026-09-02 last 2026-09-02 class official
+site wiki3.jp cited 1 in {"verdicts": 1} series 1 first 2026-08-28 last 2026-08-28 class reference-wiki
+site nagatorosan.jp cited 1 in {"verdicts": 1} series 1 first 2026-09-02 last 2026-09-02 class official
+site dragonball.news cited 1 in {"verdicts": 1} series 1 first 2026-08-28 last 2026-08-28 class official
+site outatimes.com cited 1 in {"verdicts": 1} series 1 first 2026-09-02 last 2026-09-02 class unknown
+site mynavi.jp cited 1 in {"verdicts": 1} series 1 first 2026-09-02 last 2026-09-02 class unknown
+site shonenjumpplus.com cited 1 in {"verdicts": 1} series 1 first 2026-09-03 last 2026-09-03 class official
+site comic-zenon.com cited 1 in {"verdicts": 1} series 1 first 2026-08-28 last 2026-08-28 class official
+site animenb.com cited 1 in {"verdicts": 1} series 1 first 2026-09-02 last 2026-09-02 class community
+site miabyss.com cited 1 in {"verdicts": 1} series 1 first 2026-09-02 last 2026-09-02 class official
+site masamune-tv.com cited 1 in {"verdicts": 1} series 1 first 2026-09-02 last 2026-09-02 class official
+site mfg-anime.com cited 1 in {"verdicts": 1} series 1 first 2026-08-28 last 2026-08-28 class official
+site futabasha.co.jp cited 1 in {"verdicts": 1} series 1 first 2026-08-28 last 2026-08-28 class official
+site jugem.jp cited 1 in {"verdicts": 1} series 1 first 2026-08-28 last 2026-08-28 class community
+site pluto-anime.com cited 1 in {"verdicts": 1} series 1 first 2026-09-02 last 2026-09-02 class official
+site shamanking-project.com cited 1 in {"verdicts": 1} series 1 first 2026-08-28 last 2026-08-28 class official
+site shy-anime.com cited 1 in {"verdicts": 1} series 1 first 2026-08-28 last 2026-08-28 class official
+site akitashoten.co.jp cited 1 in {"verdicts": 1} series 1 first 2026-08-28 last 2026-08-28 class official
+site lnovel.jp cited 1 in {"verdicts": 1} series 1 first 2026-08-28 last 2026-08-28 class unknown
+site sayo.blog cited 1 in {"verdicts": 1} series 1 first 2026-08-28 last 2026-08-28 class community
+site googleapis.com cited 1 in {"verdicts": 1} series 1 first 2026-08-27 last 2026-08-27 class unknown
+site penguinrandomhouse.com cited 1 in {"verdicts": 1} series 1 first 2026-08-28 last 2026-08-28 class store
+site wikimoon.org cited 1 in {"verdicts": 1} series 1 first 2026-09-07 last 2026-09-07 class reference-wiki
+site mycomics.jp cited 1 in {"verdicts": 1} series 1 first 2026-09-06 last 2026-09-06 class store

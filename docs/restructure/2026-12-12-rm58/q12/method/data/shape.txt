@@ -1,0 +1,25 @@
+TOP series_id: 44 of 44 (nonempty 44 of 44) types={'str': 44}
+TOP summary: 44 of 44 (nonempty 44 of 44) types={'str': 44}
+TOP repairs: 44 of 44 (nonempty 23 of 44) types={'list': 44}
+TOP flags_for_sean: 44 of 44 (nonempty 42 of 44) types={'list': 44}
+TOP anchors: 40 of 44 (nonempty 33 of 44) types={'list': 40}
+TOP type_corrections: 40 of 44 (nonempty 22 of 44) types={'list': 40}
+TOP continue_points: 39 of 44 (nonempty 28 of 44) types={'list': 39}
+TOP annotations: 36 of 44 (nonempty 32 of 44) types={'list': 36}
+TOP structure: 35 of 44 (nonempty 35 of 44) types={'dict': 34, 'list': 1}
+TOP anchor_hostile: 24 of 44 (nonempty 8 of 44) types={'list': 24}
+TOP zone_level_only: 8 of 44 (nonempty 1 of 44) types={'list': 8}
+TOP annotation_updates: 8 of 44 (nonempty 3 of 44) types={'list': 8}
+TOP standings: 4 of 44 (nonempty 4 of 44) types={'list': 4}
+TOP correspondence: 1 of 44 (nonempty 1 of 44) types={'list': 1}
+SUB anchors: chapters_adapted=33, episode=33, sources=33, end_chapter=33, start_chapter=33, volume=33, confidence=33, note=26, why=7
+SUB continue_points: continue_chapter=28, episode=28, note=20, sources=16, kind=16, why=8, confidence=8, rule=1
+SUB annotations: episodes=32, note=32, kind=32, chapters=29, sources=19, basis=1
+SUB type_corrections: type=22, episodes=22, sources=22, note=17, why=6, confidence=2, change=1, stored=1
+SUB structure: notes=33, order_only=20, coverage_set_checked=5, row_identity=1, per_segment_table=1, sources_used=1, detail=1, finding=1, sources=1, unresolved=1, confidence=1, chapter_space=1, fork_resolution=1
+SUB repairs: why=23, sources=23, old=23, field=23, new=23, episode=22, target=8, episodes=2, series_id=2, confidence=2
+SUB annotation_updates: chapters=3, episodes=3, note=3, kind=3
+SUB zone_level_only: best_bound=1, tried=1, episode=1, sources=1, zone=1
+SUB standings: type=4, episodes=4, confidence=4, sources=4, note=4, chapters=3
+SUB anchor_hostile: episode=8, why=8, sources=8
+SUB correspondence: alignment=1, chapters=1, episode=1, sources=1, note=1

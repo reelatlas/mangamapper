@@ -1,0 +1,43 @@
+batch19/out/claymore.json | ep 20 | kind parity | C2 parity, matching the pattern Sean set on eps 1/7/8/10/16/19: ep 20 finishes Scene 56 (the battle group awaiting the Northern Army, ch 56 
+batch19/out/claymore.json | ep 23 | kind post_series | C4 post-series resume. Ep 23 is the last row that carries a position (ch 59); everything after it is filler under Sean's T28 ruling. Ch 60 i
+batch19/out/eyeshield-21.json | ep 38 | kind parity | C2/C3 parity with the anime: ch 91 was already animated at ep 37 and ep 40 restarts at ch 92 (ep 39 is the clip show plus ch 89's Suzuna fra
+batch19/out/eyeshield-21.json | ep 43 | kind parity | C2/C3 parity: this episode adds no forward position - it fills the ch 54-57 hole behind the frontier. Position stays where ep 42 left it (ch
+batch20/out/naruto-shippuden-w11b.json | ep 385 | kind parity | C1: the episode stops in the middle of ch 653 (after the shortcut-to-Hokage exchange) — ep 386 finishes the chapter. Resume inside ch 653, a
+batch20/out/naruto-shippuden-w11b.json | ep 388 | kind parity | C1: the episode stops inside ch 656 (the beasts set out for Madara). Resume inside ch 656 at Kurama's assurance to Minato — the anime return
+batch20/out/naruto-shippuden-w11b.json | ep 392 | kind parity | C1: the episode stops in the middle of ch 660, on Shukaku's Absolute Defence and Madara reattaching the chain. Resume inside ch 660 — its la
+batch20/out/tokyo-mew-mew.json | ep 41 | kind parity | C2 parity: the next episode that carries source pages is ep 45, which starts ch 22 'A Kiss for Kish' (stored anchor 45 -> 22; eps 42-44 carr
+batch20/out/dragon-quest-the-adventure-of-dai-w13f.json | ep 49 | kind parity | ends inside ch 178 正邪のチームワーク, on Popp's Medroa; ep 50 finishes the chapter (C1)
+batch20/out/dragon-quest-the-adventure-of-dai-w13f.json | ep 50 | kind parity | ends inside ch 182 意外なる救援, on Baran's face; ep 51 finishes the chapter (C1)
+batch20/out/dragon-quest-the-adventure-of-dai-w13f.json | ep 51 | kind parity | ends inside ch 185 勝負…!!! (the Hyunckel/Baran duel); ep 52 finishes the chapter (C1). This episode also cold-opens with part of ch 189 — no 
+batch20/out/dragon-quest-the-adventure-of-dai-w13f.json | ep 52 | kind parity | ends inside ch 188 海底の復讐者!! (Fenbren at the undersea gate); ep 53 finishes the chapter (C1). Its grafts of ch 190 and one panel of ch 194 ne
+batch20/out/dragon-quest-the-adventure-of-dai-w13f.json | ep 53 | kind parity | ends inside ch 193 爆弾を抱えた魔王!!!, on the reveal that Hadlar carries the black core; ep 54 continues in the same chapter (C1)
+batch21/out/naruto-shippuden-w2a.json | ep 112 | kind parity | C2 parity with the anime. The reader's forward position is unchanged by this episode: ep 90 already ended on ch 343 and its stored continue 
+batch21/out/the-promised-neverland-w2.json | ep 21 | kind parity | [None] Ends INSIDE ch 154 (only 154's opening scene is adapted; the Adam-blood thread is replaced), so the continue is in the straddled chap
+batch21/out/the-promised-neverland-w2.json | ep 22 | kind parity | [None] Ep 22 finishes ch 170, so the next unread chapter is 171 -- and 171 is never adapted (its Grace Field half is a single-source fragmen
+batch22/out/record-of-ragnarok-w3.json | ep 14 | kind parity | C1 + C2 agree on 25. The episode stops 3 pages into ch 25, so the reader is mid-chapter and continues IN ch 25 (C1); and the next canon row,
+batch22/out/record-of-ragnarok-w3.json | ep 15 | kind parity | C2 parity, which here coincides with END + 1. Ep 15 finishes ch 26 on its last page (no straddle, so C1 does not apply) and the next canon r
+batch22/out/record-of-ragnarok-w3.json | ep 16 | kind parity | C1: the episode ends mid ch 29 (p.24 of 50), so the continue is IN 29, and C2 parity agrees because ep 17 resumes at ch 29 p.25. A reader co
+batch22/out/record-of-ragnarok-w3.json | ep 17 | kind parity | ENRICHMENT, adjacent to the ask — proposed only because this verdict repairs ep 17's anchor and the row has no stored continue. C2 parity: t
+batch22/out/beelzebub-w2b.json | ep 16 | kind parity | C2 parity, which here coincides with END + 1. Ep 16 finishes ch 22 on its last page, so nothing is left mid-chapter (C1 does not apply), and
+batch22/out/beelzebub-w2b.json | ep 51 | kind parity | ENRICHMENT, slightly outside the ask — the row had no stored continue and now carries a repaired anchor, so the census can prove it. C2 pari
+batch23/out/beelzebub-w1.json | ep 59 | kind post_series | C5 POST-SERIES, with the covered-or-not test stated. Ep 59 is the anime's last adapting row (ep 60 is anime-original on every source), and i
+batch23/out/sailor-moon-w1.json | ep 73 | kind parity | C1, NOT C2 — READ THIS BEFORE THE HEALER TOUCHES IT. Ep 73 leaves renewal Act 18 UNFINISHED: it animates the act's opening (the brooch theft
+batch23/out/record-of-ragnarok-w1.json | ep 12 | kind parity | UNCHANGED (stored 20) but re-derived and now resting on the right END. C2 parity: ep 13's START is ch 20 (it opens at p.17 with Heracles' co
+batch23/out/record-of-ragnarok-w1.json | ep 18 | kind parity | CHANGED: stored 34 -> 32, and it is a BACKWARD parity, which is the correct answer after an un-cross-cut (the d-gray-man 5 -> 2 / 6 -> 3 pre
+batch23/out/record-of-ragnarok-w1.json | ep 21 | kind parity | CHANGED: stored 31 ('anime jumps back: ep 22 opens at ch 31') -> 41. The stored value was the healer's parity against ep 22's phantom START 
+batch23/out/record-of-ragnarok-w1.json | ep 22 | kind parity | UNCHANGED (stored 43) but on a different basis now that the END is 43 rather than 42. C2/C3 parity: ep 23's START is ch 43 p.16 — the Jack-t
+batch23/out/record-of-ragnarok-w1.json | ep 26 | kind parity | CHANGED: stored 43 ('anime jumps back: ep 27 opens at ch 43') -> 52. The stored value was the healer's parity against ep 27's phantom START 
+batch23/out/record-of-ragnarok-w1.json | ep 27 | kind parity | UNCHANGED (stored 55). C1: the episode ends on a three-page fragment of ch 55 (pp.21-23, the Qin tease), so the reader is inside ch 55 with 
+batch23/out/record-of-ragnarok-w1.json | ep 32 | kind parity | CHANGED: stored 55 ('anime jumps back: ep 33 opens at ch 55') -> 64. The stored value was the healer's parity against ep 33's phantom START 
+batch23/out/record-of-ragnarok-w1.json | ep 33 | kind parity | UNCHANGED (stored 66) but on a different basis now that the END is 66 rather than 65. C1: the episode ends inside ch 66 — it has played pp.2
+batch23/out/record-of-ragnarok-w1.json | ep 37 | kind parity | CHANGED: stored 66 ('anime jumps back: ep 38 opens at ch 66') -> 76. The stored value was the healer's parity against ep 38's phantom START 
+batch23/out/record-of-ragnarok-w1.json | ep 38 | kind parity | NEW (no stored continue on this row). C2 parity: ep 39's START is ch 78 p.1 (the Greek gods fetching Apollo), and ep 38 ends on ch 77's last
+batch23/out/record-of-ragnarok-w1.json | ep 41 | kind parity | NEW (no stored continue on this row). C1: the episode ends inside ch 83 at p.28 (Leonidas deflecting the arrow of light back through Apollo)
+batch23/out/eyeshield-21-w1.json | ep 54 | kind parity | C5 back-jump exit, resolved by the covered-or-not test run PER CHAPTER, then landed as C2/C3 parity because the anime does cover the gap lat
+batch23/out/eyeshield-21-w1.json | ep 57 | kind parity | OUTSIDE THE ASK, delivered because ep 57 is itself a back-jump exit and a bare anchor there would leave the reader unplaced. C5 covered-or-n
+batch24/out/re-zero-starting-life-in-another-world-w1b.json | ep 77 | kind parity | C1 — the 喪失編 cour ends INSIDE volume 24: the episode closes on v24 ch 1's opening beat (the respawn and the vow) after finishing volume 23, 
+batch24/out/re-zero-starting-life-in-another-world-w1b.json | ep 79 | kind parity | C1 — the block's frontier. Ep 79 ends inside volume 24, having adapted its chapters 1-3 of 6, so the reader continues IN volume 24 at 第四章「５つ
+batch24/out/re-zero-starting-life-in-another-world-w2b.json | ep 50 | kind parity | C2/C3 PARITY at the next episode's start, with the skip named. Ep 50 is the last row of season 2 and it does NOT finish volume 15: the volum
+batch24/out/ace-of-the-diamond-act-ii-w1.json | ep 53 | kind parity | C2 PARITY ACROSS A REORDER (the d-gray-man / bobobo shape: parity is the next canon row's START even when that is backwards). Ep 53 ends on 
+batch24/out/ace-of-the-diamond-act-ii-w1.json | ep 55 | kind parity | C2 PARITY at the next canon row's START. Ep 55 closes the Ichidaisan vs Yakushi game on ch 187's last page (no straddle, so C1 does not appl
+TC anime-only-canon: batch17/out/twin-star-exorcists.json [21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50]

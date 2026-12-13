@@ -1,0 +1,14 @@
+kinds beelzebub 49 divergence None
+kinds beelzebub 49 recap None
+kinds beelzebub 49 side_source None
+kinds beelzebub 49 side_story None
+kinds dragon-ball-super 6 divergence None
+kinds dragon-ball-super 6 side_source None
+kinds fullmetal-alchemist 37 divergence None
+kinds fullmetal-alchemist 37 side_source None
+kinds fullmetal-alchemist 37 side_story None
+kinds one-piece 214 divergence None
+kinds one-piece 214 unverified None
+kinds one-piece 216 divergence None
+kinds one-piece 216 unverified None
+kinds one-piece 319 unverified None

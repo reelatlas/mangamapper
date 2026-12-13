@@ -1,0 +1,30 @@
+files: 44
+anchors: 479
+anchors_2plus_sources: 479
+anchors_all_sources_url: 475
+anchors_with_volume: 479
+anchors_with_start: 478
+anchors_ca_and_end: 478
+anchors_end_in_ca: 478
+anchors_end_is_max_ca: 423
+continues: 194
+type_corrections: 53
+tc_2plus_sources: 53
+tc_episodes_list: 53
+annotations: 171
+flags_is_list: 44
+repairs: 47
+repairs_with_old: 47
+repairs_2plus_sources: 47
+annotations_with_sources: 93
+file_mentions_anime_only_canon: 1
+annotations_weight: 66
+hostile: 18
+hostile_cites_basis_id: 18
+annotations_b21plus: 85
+annotations_weight_b21plus: 62
+file_has_recap_baseline_text: 1
+confidence: {'high': 262, 'medium': 217}
+chapters_adapted types: {'str': 478, 'NoneType': 1}
+tc types: {'mixed': 8, 'anime-only-canon': 1, 'filler': 18, 'canon': 26}
+continue kinds by batch: {(None, 'b14'): 112, (None, 'b15'): 23, (None, 'b16'): 5, (None, 'b17'): 12, ('parity', 'b19'): 3, ('post_series', 'b19'): 1, ('parity', 'b20'): 9, ('parity', 'b21'): 3, ('parity', 'b22'): 6, ('post_series', 'b23'): 1, ('parity', 'b23'): 14, ('parity', 'b24'): 5}

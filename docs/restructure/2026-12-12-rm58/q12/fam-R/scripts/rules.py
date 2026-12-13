@@ -1,0 +1,56 @@
+# Writes rules.jsonl for fam-R. Usage: python3 -I rules.py <pad>
+import sys, json, os
+pad = sys.argv[1]
+F = lambda n: [f"fr-{i}" for i in n]
+L = [
+ ("R1","Source disagreements reach me only as a cited verdict after web research, never as raw numbers.","prose",True,"sound",[],"The parent of the family, stated as hard invariant 5 in CLAUDE.md and cited by the agent's definition; a person's judgment applies it.",None,[65]),
+ ("R2","A tie or oddity between derived writers goes to research, never to a precedence rule.","prose","false: docs/data-pipeline.md is a redirect stub and the research-batch skill has no word on precedence",
+  "overlaps",["R1"],"R1 already sends every source disagreement to research first; R2 adds only that no precedence rule settles it, and neither file it names holds it.",None,[35,36,37]),
+ ("R3","Every anchor rests on two or more independent sources, each cited by URL.","gate","false: validate.ts counts at least two sources but tests neither independence nor URL; the verifier it names is not told to count sources",
+  "unheld",[],"The count is a gate (0 short anchors since batch 20, 314 in batch 17); independence could be checked once lineage is recorded (my ruling 4 in ANSWERS.md asks for that) and nothing checks it; the agent's definition widens it to editorship.",None,[3,4,5,6]),
+ ("R4","Instant answers, AI summaries and content farms are cross-check only, never one of R3's two sources.","prose",True,"judgment",[],"What counts as a content farm is a reader's call; validate.ts counts sources without their kind, so the clause on R3's two is not code-held.",None,[39,5,3]),
+ ("R5","Fan mapping threads are cited and cross-checked but never the sole basis of an anchor.","prose","false: docs/data-pipeline.md is a redirect stub; batch 17's protocol lists threads as sources without the never-alone clause",
+  "overlaps",["R3","R4"],"Never the sole basis is R3's two-source count; two agreeing citations beat one instant answer is R4.",None,[35,38,3]),
+ ("R6","Fandom and Wikipedia are read through the MediaWiki API, never by scraping HTML.","prose",True,"sound",[],"Held in the agent's bar and batch 17's protocol; whether Fandom may be read automatically at all is call 13 in ANSWERS.md, already open.",None,[67,40]),
+ ("R7","Before saying no per-episode source exists, look for a second wiki or a reverse index.","prose",True,"judgment",[],"Only the agent can judge it has looked; held in its definition.",None,[59]),
+ ("R8","Each anchor a verdict delivers carries the whole record: END, START, chapters_adapted, volume, a continue, annotations, and corrections or repairs where warranted.","prose","false: validate.ts gates only a numeric END and START not above END; it cites an R9 no ledger file holds",
+  "overlaps",["A30"],"A30 already requires every research anchor to carry the four chapter fields and volume; R8's chapters_adapted points at a missing R9, and 31 stored anchors lack volume.",None,[1,2,56]),
+ ("R10","Non-linear facts are annotations from a closed vocabulary held in ANNOTATION_KINDS and the database constraint.","both",True,"stale",["T28","I41"],"The gate reads the code's list of 13 kinds, but the statement still lists 10 as the vocabulary: recap and unverified (T28) and chain_source (I41) are missing, and stored verdicts carry all three.","An episode's asterisk, which the display aggregates from its annotations (R10's own why).",[13,14,15,16]),
+ ("R11","A type correction needs two sources and positive per-episode evidence; AFL and AFG typings are starting points.","gate",True,"contradicts",["T27"],"R11 allows anime-only-canon as a correction type; T27 says it is not a stored value and validate.ts refuses a verdict that names it; 11 stored verdict corrections carry it, under batch 17's protocol, which R11 names as its enforcement.",None,[7,8,9,10,11,12]),
+ ("R12","A wrong stored value is corrected only by an explicit repair with episode, field, old, new, why and sources.","gate","false: validate.ts does not test old, though its message names it",
+  "sound",[],"One thing, held at landing; every one of 374 stored repairs carries old, so the missing test has cost nothing yet.",None,[17,18]),
+ ("R13","Where the evidence does not support an anchor, the verdict says so and what was checked; a guessed chapter is a defect.","both","false: the record names zone_level_only, which validate.ts does not read and no verdict has used since batch 16; validate.ts holds the gap as anchor_hostile with a why and a source",
+  "sound",[],"The product promise, agent-facing and gated; only the deliverable's key has moved.","A row whose position the research could not prove carries no chapter rather than a guessed one.",[19,20,21]),
+ ("R14","Anchor every canon or mixed episode when cheap, else every boundary and every 3 to 5 episodes, or a lattice of about 10 on long series.","audit","false: anchor_gap_research fires only past a gap of 12 canon rows; the density wording stands only in batch 17's protocol",
+  "judgment",[],"When a source states it cheaply is the agent's judgment; the audit holds a looser bound than the rule.",None,[41,42]),
+ ("R15","The first and last episode of every season or arc, and the run's end, get exact END, START and volume first.","audit",None,
+  "unheld",[],"Season boundaries are stored, so an anchor on each could be checked by code; the two classes named are about the tail and the frontier (not opened).",None,[62]),
+ ("R16","Confidence is high (two independent sources agree) or medium (one strong source or an arc-span derivation); there is no low.","gate",True,"sound",[],"validate.ts refuses any other value; 2,665 high and 1,422 medium stored, nothing else.",None,[22,23,64]),
+ ("R17","Unresolved source disagreement carries the better-supported value at medium and a flag with links.","prose","false: validate.ts checks only that flags_for_sean is a list",
+  "sound",[],"The step after R1's research: distinct, held in batch 17's protocol.",None,[61]),
+ ("R18","Verdict episodes and chapters are in our numbering, every conversion stated, OVA-inclusive sources flagged.","both",True,"sound",[],"validate.ts refuses an END past the chapter space plus five; the audit named counts anchors past the display total.",None,[60]),
+ ("R19","Before joining a per-episode source, check it counts recaps and specials as our rows do and is complete.","prose",True,"judgment",[],"The agent's check on its sources; no script sees the source table.",None,[57]),
+ ("R20","Research never joins a chart to our rows by position; join on title or air date.","prose",True,"judgment",[],"A verdict does not show how it joined, so only the agent and the verifier can apply it; its own why says the writer still index-joins.",None,[58,63]),
+ ("R21","One verdict JSON per series at the given path, in an exact shape, with a short summary for the curator.","gate","false: validate.ts refuses a missing series_id and nothing else of the shape",
+  "unheld",[],"The field list could be checked and is not: structure is in 299 of 361 verdicts; anchor_hostile, which validate.ts reads, is in 186 and is not in R21's list.",None,[51,52,53]),
+ ("R22","A research agent works one target, read-only, writing only its verdict, in its own scratchpad.","prose",True,"sound",[],"Held in the opening of the agent's definition.",None,[54]),
+ ("R23","A weight-bearing verdict goes through verdict-verifier on a different model before it is applied.","prose",True,"unheld",[],"Whether such a verdict has a verify report beside it could be checked on disk and is not; the skill's weight list names a chapter-space claim where R23 names a re-anchor; batch 24's protocol cites R24 for it; CLAUDE.md says the session's own review already satisfies the cross-model property.",None,[46,47,48]),
+ ("R24","The verifier changes nothing, hunts in a fixed damage order, and reports evidence or soundness.","prose",True,"sound",[],"Its definition carries the order whole; its first item asks the verifier to do mechanically what R25 gives a script.",None,[55,32]),
+ ("R25","Every landed verdict gets a scripted self-consistency scan before curation.","gate","false: validate.ts has no chapters_adapted against END test and no END-order test, two of the six checks R25 names",
+  "unheld",[],"Two named checks are not in the script; and agrees has no stated test, since 278 stored anchors end below their last listed chapter, some legally under A47's trailing-scrap rule in the agent's definition.",None,[30,31,32,33,34]),
+ ("R26","A verdict whose agent died before its summary gets the scan, a database spot-check and one extra review.","prose","false: the research-batch skill named as enforcement has no orphan wording; the rule stands only in batch 17's recovery record",
+  "judgment",[],"The extra review is a person's look, and nothing on disk marks a verdict as orphaned.",None,[50]),
+ ("R27","An anchor_on_noncanon_row hit is researched as its own per-episode triage lane with two citations.","audit",None,"sound",[],"One thing; the audit class is its work-list (class not opened).",None,[66]),
+ ("R28","A lane that decides a rule or gate decides it only when complete; an early signal is noted, never acted on.","prose","false: the research-batch skill named as enforcement has no small-sample wording; it stands in batch 17's recovery record",
+  "judgment",[],"Knowing a lane is complete and a signal early is the session's judgment.",None,[49]),
+ ("R29","A series enters REORDER_REGIMES only for a documented pervasive reorder, each regime annotation from an anchor that jumps.","both","false: the gate is batch 17's history map, a cited record not modified, so no later batch passes through it",
+  "overlaps",["A41"],"A41 also derives a documented out-of-order series' rearranged annotations per episode from its anchors.",None,[43,44,45]),
+ ("R30","Every verdict lists the rule ids it applied, and the apply layer fails closed on listed situations (planned).","nothing","false: the agent's definition never mentions rules_applied",
+  "unheld",[],"Planned and marked so; no stored verdict carries rules_applied.",None,[28,29]),
+ ("R31","A batch runs against one protocol pinned by hash, and every verdict names its pin (planned).","prose","false: no protocol is pinned by hash and no stored verdict names a pin",
+  "unclear",[],"Read one way, the pin is per batch (R31, the skill); read the other, per wave (batch 24's protocol); both cite R31 as live while the record says planned.",None,[24,25,26,27]),
+]
+with open(os.path.join(pad, 'rules.jsonl'), 'w') as o:
+    for (i, says, hb, hbc, v, w, why, rr, rows) in L:
+        o.write(json.dumps(dict(id=i, says=says, held_by=hb, held_by_checked=hbc, verdict=v, **{'with': w}, why=why, reaches_reader=rr, rows=F(rows)), ensure_ascii=False) + "\n")
+print(len(L))

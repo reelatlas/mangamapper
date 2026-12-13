@@ -1,0 +1,46 @@
+# RM58 q12 restates: appends the web, doc and late data rows to rows.jsonl, then writes pairs.jsonl and says.jsonl.
+import json,sys
+P=sys.argv[1]; R=[]
+def w(i,claim,url,saved,quote,level='asserted',check=None):
+    R.append(dict(id=f'r-{i}',q=12,claim=claim,kind='web',source=url,line=None,quote=quote,saved=saved,read_by='curl',date='2026-12-12',level=level,check=check or 'Open the page and find the words.'))
+def d(i,claim,source,saved,quote,level='measured',check='Rerun the script on the saved data and read the line.'):
+    R.append(dict(id=f'r-{i}',q=12,claim=claim,kind='data',source=source,line=None,quote=quote,saved=saved,read_by=None,date='2026-12-12',level=level,check=check))
+d(17,'MU pin against AFG continua: no episode carries both, with or without a research anchor.',f'{P}/scripts/pairs.py','data/pairs.txt','pair chapter mu_pin~afg_continua compared=0 ... (both present without a settled anchor=0)')
+w(18,'Anime Filler List says its lists are made by its community, and names no other source.','https://www.animefillerlist.com/','downloads/afl-home.html','Community created filler lists that help you get to the good stuff.')
+w(19,"AFL's contact form, its only page for corrections, is closed.",'https://www.animefillerlist.com/contact','downloads/afl-contact.html','Submissions for this form are closed.')
+w(20,"AFG's home page text follows AFL's sentence by sentence in other words (AFL: 'Anime is usually based on Manga, a type of Japanese comic popular with people of all ages'; AFG: '...adapted from manga, a style of Japanese comics enjoyed by readers of all ages'; the same for the 'Fillers do not' sentence): the site's own words are modeled on AFL's, a trace of restating in its prose, not shown for its data.",'https://www.animefillerguide.com/','downloads/afg-home.html','Anime is usually adapted from manga, a style of Japanese comics enjoyed by readers of all ages. ... Fillers do not advance the main story and are often considered lower in quality, both visually and narratively.',level='reasoned',check='Set this quote beside r-21 and read the two sentence pairs.')
+w(21,"AFL's home page sentences that AFG's follow.",'https://www.animefillerlist.com/','downloads/afl-home.html','Anime is usually based on Manga, a type of Japanese comic popular with people of all ages. ... Fillers do not further the story and usually are of a lower quality both visually and narratively.')
+d(22,"AFG's staged pages carry one author's byline and a date, January 1, 2025 for Naruto Shippuden and Boruto and September 4, 2026 for One Piece, and name no source for their typing or chapters.",f'{P}/scripts/afg_text.py','data/afg_html_text.txt','page naruto-shippuden: Published by s0uh1r0 on January 1, 2025',check='Read the three staged pages\' text whole for any source line (only the opening and a word search were read).')
+d(23,"On Boruto the two sites split by class, not by error: AFL has 179 anime-only-canon and 28 filler, AFG 210 filler, so AFG did not take AFL's labels there.",f'{P}/scripts/afg_text.py','data/afg_html_text.txt',"counts boruto-naruto-next-generations afl={'mixed': 12, 'anime-only-canon': 179, 'filler': 28, 'canon': 74} afg={'filler': 210, 'canon': 81, 'mixed': 2}",level='reasoned')
+w(24,'The ListFist conversion page research cites says what its list is and names no source for it.','https://listfist.com/list-of-naruto-shippuden-episode-to-chapter-conversion','downloads/listfist-nsh.html','The next list presents all the episodes of the Naruto Shippuden anime, and the respective chapters of the manga that were used as a reference for each of the episodes.')
+w(25,'Narutopedia (Fandom) says it does not rule on canon at all.','https://naruto.fandom.com/api.php?action=parse&page=Project:Canon_policy&prop=wikitext&format=json&redirects=1','downloads/fandom-naruto-canonpolicy.json',"The Narutopedia is not concerned with what is and is not canon.")
+w(26,'Narutopedia takes its facts from the works themselves and asks for a reference where the medium is not labeled.','https://naruto.fandom.com/api.php?action=parse&page=Project:Canon_policy&prop=wikitext&format=json&redirects=1','downloads/fandom-naruto-canonpolicy.json','If an editor chooses not to clearly label a piece of information in this way, they are strongly encouraged to provide a reference instead')
+w(27,"The One Piece Wiki (Fandom) says its first article was built from content copied over from Wikipedia: a restating of Wikipedia at its start, said by the wiki itself.",'https://onepiece.fandom.com/api.php?action=parse&page=Project:About&prop=wikitext&format=json&redirects=1','downloads/fandom-op-about.json','created by [[User:Coopaii|Coopaii]] on April 11, 2006 using content copied over from Wikipedia')
+w(28,"Wikipedia's television style guide lets plot summaries be sourced from the episodes themselves.",'https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Television','downloads/wp-mostv.html','Plot summaries, and other aspects of a program\'s content, such as its credits, may be sourced from the works themselves')
+w(29,'MangaUpdates says its series information is submitted by its users.','https://www.mangaupdates.com/site/aboutus','downloads/mu-aboutus.html','By submitting information to this site, you agree to allow MangaUpdates to display it unconditionally.')
+R.append(dict(id='r-30',q=12,claim='Wikipedia episode lists are not staged, so no Wikipedia pair can be counted from the stored data (RM58 C).',kind='doc',source='/Users/sean/Projects/mangamapper/docs/restructure/2026-12-12-rm58/C/findings.md',line=43,quote='Wikipedia episode titles and air dates, which are not staged;',saved=None,read_by=None,date='2026-12-12',level='asserted',check='Search the schema for a staged Wikipedia episode-list table.'))
+w(31,"AFG's About page does not exist at the address tried (404; the home page, read just before, links only a privacy policy).",'https://www.animefillerguide.com/','downloads/afg-home.html','© 2025 www.animefillerguide.com',level='measured',check='fetch.mjs printed: refused 404 https://www.animefillerguide.com/about/')
+with open(f'{P}/rows.jsonl','a') as f:
+    for r in R: f.write(json.dumps(r)+'\n')
+pairs=[
+ dict(a='AFL',b='AFG',fact='episode type (AFG claims only, anime-only-canon read as canon)',compared=340,agree=56,both_differ_from_settled=37,shared_mistakes=26,only_a_wrong=161,only_b_wrong=112,reading='independent',rows=['r-3','r-4','r-5','r-16']),
+ dict(a='AFL',b='AFG',fact='episode type (AFG claims only), Boruto left out',compared=147,agree=47,both_differ_from_settled=31,shared_mistakes=22,only_a_wrong=51,only_b_wrong=40,reading='independent',rows=['r-6','r-16']),
+ dict(a='AFL',b='AFG',fact='episode type (every AFG row, its default canon included)',compared=400,agree=107,both_differ_from_settled=78,shared_mistakes=59,only_a_wrong=161,only_b_wrong=113,reading='independent',rows=['r-7','r-8','r-16']),
+ dict(a='AFG chart',b='MU pin',fact='the chapter an episode ends on',compared=0,agree=0,both_differ_from_settled=0,shared_mistakes=0,only_a_wrong=0,only_b_wrong=0,reading='too_few',rows=['r-9']),
+ dict(a='AFG chart',b='AFG continua',fact='the chapter an episode ends on',compared=0,agree=0,both_differ_from_settled=0,shared_mistakes=0,only_a_wrong=0,only_b_wrong=0,reading='too_few',rows=['r-10']),
+ dict(a='MU pin',b='AFG continua',fact='the chapter an episode ends on',compared=0,agree=0,both_differ_from_settled=0,shared_mistakes=0,only_a_wrong=0,only_b_wrong=0,reading='too_few',rows=['r-17']),
+]
+with open(f'{P}/pairs.jsonl','w') as f:
+    for p in pairs: f.write(json.dumps(p)+'\n')
+says=[
+ dict(site='Anime Filler List',says_its_data_comes_from='Community created filler lists that help you get to the good stuff.',page='https://www.animefillerlist.com/',rows=['r-18','r-19']),
+ dict(site='Anime Filler Guide',says_its_data_comes_from=None,page='https://www.animefillerguide.com/',rows=['r-20','r-22','r-31']),
+ dict(site='Fandom (Narutopedia)',says_its_data_comes_from='If an editor chooses not to clearly label a piece of information in this way, they are strongly encouraged to provide a reference instead',page='https://naruto.fandom.com/api.php?action=parse&page=Project:Canon_policy&prop=wikitext&format=json&redirects=1',rows=['r-25','r-26']),
+ dict(site='Fandom (One Piece Wiki)',says_its_data_comes_from='using content copied over from Wikipedia',page='https://onepiece.fandom.com/api.php?action=parse&page=Project:About&prop=wikitext&format=json&redirects=1',rows=['r-27']),
+ dict(site='Wikipedia',says_its_data_comes_from="Plot summaries, and other aspects of a program's content, such as its credits, may be sourced from the works themselves",page='https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Television',rows=['r-28','r-30']),
+ dict(site='MangaUpdates',says_its_data_comes_from='By submitting information to this site, you agree to allow MangaUpdates to display it unconditionally.',page='https://www.mangaupdates.com/site/aboutus',rows=['r-29']),
+ dict(site='ListFist',says_its_data_comes_from=None,page='https://listfist.com/list-of-naruto-shippuden-episode-to-chapter-conversion',rows=['r-24']),
+]
+with open(f'{P}/says.jsonl','w') as f:
+    for s in says: f.write(json.dumps(s)+'\n')
+print(len(R),'rows appended')

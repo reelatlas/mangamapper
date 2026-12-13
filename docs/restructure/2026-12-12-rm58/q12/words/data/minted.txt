@@ -1,0 +1,6 @@
+type by minted_by: {('afl', 'canon'): 12334, ('anilist', 'filler'): 68, ('afl', 'mixed'): 1023, ('afl', 'filler'): 3254, ('stitch', 'filler'): 25, ('anilist', 'mixed'): 8, ('anilist', 'canon'): 574, ('wiki', 'canon'): 1326, ('stitch', 'canon'): 1616, ('stitch', 'mixed'): 9, ('manual', 'mixed'): 5, ('afg', 'canon'): 21, ('wiki', 'filler'): 30, ('afg', 'filler'): 3, ('wiki', 'mixed'): 10, ('manual', 'canon'): 59}
+type on staged series: {('wiki', 'canon'): 181, ('anilist', 'canon'): 18, ('manual', 'canon'): 59}
+staged series count: 34
+public series whose every row is minted by wiki/anilist/stitch/manual: ['07-ghost', 'a-couple-of-cuckoos', 'a-sign-of-affection', 'ace-of-the-diamond-act-ii', 'ahiru-no-sora', 'ayakashi-triangle', 'barakamon', 'blue-box', 'boarding-school-juliet', 'call-of-the-night', 'cardcaptor-sakura-clear-card', 'cells-at-work']
+count of those: 58
+types on those: {'filler': 118, 'mixed': 25, 'canon': 1916}

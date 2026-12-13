@@ -1,0 +1,28 @@
+I13 skip-split: ledger rows naming a work another series owns: 23
+I13 skip-split: of those, owner multi-component or not extras-shaped: 0
+   ('jujutsu-kaisen', 131573, 'movie', 'jujutsu-kaisen-0', 1, 'MOVIE')
+   ('the-prince-of-tennis', 20942, 'ova', 'houkago-no-ouji-sama', 1, 'OVA')
+   ('gto-great-teacher-onizuka', 1913, 'ova', 'shounan-junai-gumi', 1, 'OVA')
+   ('detective-conan', 8310, 'special', 'magic-kaito', 1, 'SPECIAL')
+   ('tokyo-ghoul', 21132, 'ova', 'tokyo-ghoul-jack', 1, 'OVA')
+   ('attack-on-titan', 20811, 'ova', 'attack-on-titan-no-regrets', 1, 'OVA')
+   ('attack-on-titan', 99634, 'ova', 'attack-on-titan-lost-girls', 1, 'OVA')
+   ('kurokos-basketball', 21377, 'movie', 'kurokos-basketball-extra-game', 1, 'MOVIE')
+   ('one-piece', 182469, 'special', 'one-piece-novel-mugiwara-stories', 1, 'SPECIAL')
+   ('jojos-bizarre-adventure', 21778, 'ova', 'thus-spoke-rohan-kishibe', 1, 'OVA')
+   ('tokyo-ghoul', 21326, 'ova', 'tokyo-ghoul-hibi', 1, 'OVA')
+   ('one-piece-log-fish-man-island-saga', 182469, 'special', 'one-piece-novel-mugiwara-stories', 1, 'SPECIAL')
+   ('blue-lock', 163147, 'movie', 'blue-lock-episode-nagi', 1, 'MOVIE')
+   ('dragon-ball-z', 12231, 'special', 'dragon-ball-episode-of-bardock', 1, 'SPECIAL')
+   ('mobile-suit-gundam', 6336, 'ova', 'mobile-suit-gundam-unicorn', 1, 'OVA')
+   ('mobile-suit-gundam', 10937, 'ova', 'mobile-suit-gundam-the-origin', 1, 'OVA')
+   ('blue-exorcist', 97891, 'ova', 'blue-exorcist-weekend-hero', 1, 'OVA')
+   ('one-piece', 197178, 'special', 'one-piece-novel-heroines', 1, 'SPECIAL')
+   ('x', 1043, 'ova', 'tokyo-babylon', 1, 'OVA')
+   ('assassination-classroom', 21864, 'movie', 'koro-sensei-q', 1, 'MOVIE')
+   ('bleach', 100719, 'ova', 'colourful-bleach', 1, 'OVA')
+   ('yowamushi-pedal', 21806, 'movie', 'yowamushi-pedal-spare-bike', 1, 'MOVIE')
+   ('detective-conan', 166060, 'special', 'detective-conan-wild-police-story', 1, 'SPECIAL')
+I46 registry anilist rows whose external_id differs from anilist_id: 0
+I46 registry anilist ids with more than one anilist row: 0
+I46 distinct anilist ids in the ledger: 789 registered: 789 registry ids not in ledger: 0

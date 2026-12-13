@@ -1,0 +1,11 @@
+CLAUDE.md lines naming 'How steps 3': 0
+supabase/functions/_src files naming lib-hash or libHash: 0
+_src runner files: 5
+system-census.ts lines naming 'enforcement' or 'deep': 1
+system-census.ts lines naming 'idempot' or 'dry': 0
+CLAUDE.md gate line names system:census: 0
+CLAUDE.md gate line names unpaged-selects: 0
+git hooks other than samples: 0
+census-2026-12-12.tsv rows naming verify: 0
+census-2026-12-12.tsv classes: 114
+permanence.ts LOCKED entries (lines with a quoted slug key): 0

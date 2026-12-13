@@ -1,0 +1,18 @@
+120 beyblade-burst-god resolve 2026-08-22 {"anilistAired": 51, "aflClassified": 1}
+121 beyblade-x resolve 2026-08-22 {"anilistAired": 132, "aflClassified": 40}
+130 dennou-coil resolve 2026-08-22 {"anilistAired": 26, "aflClassified": 13}
+131 detective-school-q resolve 2026-08-22 {"anilistAired": 45, "aflClassified": 26}
+132 digimon-adventure-2020 resolve 2026-08-22 {"anilistAired": 67, "aflClassified": 23}
+166 one-piece-log-fish-man-island-saga resolve 2026-08-22 {"anilistAired": 21, "aflClassified": 6}
+179 sket-dance resolve 2026-08-22 {"anilistAired": 77, "aflClassified": 54}
+181 summertime-render resolve 2026-08-22 {"anilistAired": 25, "aflClassified": 12}
+182 dragon-ball-heroes resolve 2026-08-22 {"anilistAired": 56, "aflClassified": 40}
+189 urusei-yatsura resolve 2026-08-22 {"anilistAired": 195, "aflClassified": 167}
+193 yashahime-princess-half-demon resolve 2026-08-22 {"anilistAired": 24, "aflClassified": 6}
+194 yowamushi-pedal resolve 2026-08-22 {"anilistAired": 38, "aflClassified": 14}
+195 yu-gi-oh-arc-v resolve 2026-08-22 {"anilistAired": 148, "aflClassified": 20}
+196 yu-gi-oh-sevens resolve 2026-08-22 {"anilistAired": 92, "aflClassified": 4}
+197 yu-gi-oh-vrains resolve 2026-08-22 {"anilistAired": 120, "aflClassified": 56}
+262 dragon-quest-adventure-dai resolve 2026-08-22 {"anilistAired": 100, "aflClassified": 17}
+714 gachiakuta resolve 2026-08-23 {"sparse": true, "anilistTotal": 24, "aflClassified": 2}
+952 berserk-golden-age-arc-memorial-edition resolve 2026-08-25 {"sparse": true, "anilistTotal": 13, "aflClassified": 6}

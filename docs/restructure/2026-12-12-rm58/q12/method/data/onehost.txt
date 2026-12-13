@@ -1,0 +1,4 @@
+31 | batch17/out/shugo-chara.json | shugochara.fandom.com
+4 | batch23/out/eyeshield-21-w1.json | no-url
+2 | batch14/out/the-heroic-legend-of-arslan.json | arslansenki.fandom.com
+one-host anchors: 37

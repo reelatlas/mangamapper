@@ -1,0 +1,2 @@
+anchors on parallel series: 0
+continue kinds on parallel series: 0

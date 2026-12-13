@@ -1,0 +1,3 @@
+grep: app files under src reading continue_chapter / continue_kind / continue_note / continue_source / continue_from_chapter, outside the generated supabase types: 0
+grep: tsx files under src naming continueFrom: 0
+grep: lines of audit-ui-truth.ts naming continue_skip_unnoted: 0

@@ -1,0 +1,6 @@
+pages 327
+older than 6 days 40
+older than 8 days 40
+oldest 112.7 attack-titan-ova-0
+newest 4.8 shugo-chara
+by whole day {4: 87, 5: 200, 112: 40}

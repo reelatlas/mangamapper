@@ -1,0 +1,11 @@
+# grep -oE quoted type words in rulings/episode-types.ts | sort | uniq -c
+  84 'canon'
+ 186 'filler'
+ 122 'mixed'
+# grep src components and pages for reads of episode format, annotation kind, alignment, continue_kind, standing
+files in components pages interfaces matching \.format: 0
+files in components pages interfaces matching alignment: 3
+files in components pages interfaces matching continue_kind: 0
+files in components pages interfaces matching \.standing: 0
+files in components pages interfaces matching series_arcs: 0
+files in components pages interfaces matching episode_correspondence: 0

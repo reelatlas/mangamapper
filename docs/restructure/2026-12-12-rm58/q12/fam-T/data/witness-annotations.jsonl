@@ -1,0 +1,317 @@
+{"series_id":"claymore","episode":1,"kind":"abridged","basis":null,"chapters":"2","origin":"research"}
+{"series_id":"claymore","episode":2,"kind":"rearranged","basis":null,"chapters":"2","origin":"research"}
+{"series_id":"claymore","episode":3,"kind":"partial","basis":null,"chapters":"7","origin":"research"}
+{"series_id":"claymore","episode":4,"kind":"partial","basis":null,"chapters":"7","origin":"research"}
+{"series_id":"claymore","episode":7,"kind":"partial","basis":null,"chapters":"21","origin":"research"}
+{"series_id":"claymore","episode":8,"kind":"partial","basis":null,"chapters":"24","origin":"research"}
+{"series_id":"claymore","episode":9,"kind":"partial","basis":null,"chapters":"24","origin":"research"}
+{"series_id":"claymore","episode":10,"kind":"graft","basis":null,"chapters":"30","origin":"research"}
+{"series_id":"claymore","episode":10,"kind":"partial","basis":null,"chapters":"29","origin":"research"}
+{"series_id":"claymore","episode":11,"kind":"graft","basis":null,"chapters":"31","origin":"research"}
+{"series_id":"claymore","episode":11,"kind":"partial","basis":null,"chapters":"29","origin":"research"}
+{"series_id":"claymore","episode":16,"kind":"partial","basis":null,"chapters":"46","origin":"research"}
+{"series_id":"claymore","episode":17,"kind":"graft","basis":null,"chapters":"50","origin":"research"}
+{"series_id":"claymore","episode":17,"kind":"partial","basis":null,"chapters":"46","origin":"research"}
+{"series_id":"claymore","episode":19,"kind":"divergence","basis":null,"chapters":"54-55","origin":"research"}
+{"series_id":"claymore","episode":20,"kind":"rearranged","basis":null,"chapters":"54-56","origin":"research"}
+{"series_id":"claymore","episode":21,"kind":"divergence","basis":null,"chapters":"57","origin":"ruling"}
+{"series_id":"claymore","episode":22,"kind":"divergence","basis":null,"chapters":"58","origin":"ruling"}
+{"series_id":"claymore","episode":23,"kind":"divergence","basis":null,"chapters":"59","origin":"ruling"}
+{"series_id":"claymore","episode":24,"kind":"divergence","basis":null,"chapters":null,"origin":"ruling"}
+{"series_id":"claymore","episode":24,"kind":"partial","basis":null,"chapters":"60 (opening section)","origin":"ruling"}
+{"series_id":"claymore","episode":25,"kind":"divergence","basis":null,"chapters":null,"origin":"ruling"}
+{"series_id":"claymore","episode":26,"kind":"divergence","basis":null,"chapters":null,"origin":"ruling"}
+{"series_id":"claymore","episode":26,"kind":"graft","basis":null,"chapters":"60 (Jean’s sacrifice, transplanted)","origin":"ruling"}
+{"series_id":"detective-conan","episode":1,"kind":"rearranged","basis":null,"chapters":"1-1128","origin":"research"}
+{"series_id":"detective-conan","episode":15,"kind":"rearranged","basis":null,"chapters":"56-58 after 71","origin":"research"}
+{"series_id":"detective-conan","episode":20,"kind":"rearranged","basis":null,"chapters":"17-19 after 58","origin":"research"}
+{"series_id":"detective-conan","episode":39,"kind":"rearranged","basis":null,"chapters":"87-91 after 107","origin":"research"}
+{"series_id":"detective-conan","episode":42,"kind":"rearranged","basis":null,"chapters":"45-48 after 91","origin":"research"}
+{"series_id":"detective-conan","episode":50,"kind":"partial","basis":null,"chapters":"96-98","origin":"research"}
+{"series_id":"detective-conan","episode":72,"kind":"rearranged","basis":null,"chapters":"122-124 after 130","origin":"research"}
+{"series_id":"detective-conan","episode":85,"kind":"rearranged","basis":null,"chapters":"139-143 after 153","origin":"research"}
+{"series_id":"detective-conan","episode":86,"kind":"side_story","basis":null,"chapters":"Detective Conan Special SV1 F2 / SV1 F6","origin":"research"}
+{"series_id":"detective-conan","episode":104,"kind":"rearranged","basis":null,"chapters":"167-169 after 175","origin":"research"}
+{"series_id":"detective-conan","episode":113,"kind":"side_story","basis":null,"chapters":"Detective Conan Special SV1 F2 / SV1 F6","origin":"research"}
+{"series_id":"detective-conan","episode":115,"kind":"rearranged","basis":null,"chapters":"163-165 after 169","origin":"research"}
+{"series_id":"detective-conan","episode":128,"kind":"divergence","basis":null,"chapters":"13-16","origin":"research"}
+{"series_id":"detective-conan","episode":129,"kind":"rearranged","basis":null,"chapters":"176-181 after 199","origin":"research"}
+{"series_id":"detective-conan","episode":145,"kind":"partial","basis":null,"chapters":"various","origin":"research"}
+{"series_id":"detective-conan","episode":174,"kind":"rearranged","basis":null,"chapters":"225-230 after 245","origin":"research"}
+{"series_id":"detective-conan","episode":219,"kind":"graft","basis":null,"chapters":"156, 299-302 (+ Magic Kaito V4 C3-4)","origin":"research"}
+{"series_id":"detective-conan","episode":240,"kind":"rearranged","basis":null,"chapters":"296-298 after 307","origin":"research"}
+{"series_id":"detective-conan","episode":263,"kind":"rearranged","basis":null,"chapters":"314-321 after 327","origin":"research"}
+{"series_id":"detective-conan","episode":286,"kind":"rearranged","basis":null,"chapters":"350-354 after 357","origin":"research"}
+{"series_id":"detective-conan","episode":358,"kind":"rearranged","basis":null,"chapters":"404-406 after 434","origin":"research"}
+{"series_id":"detective-conan","episode":383,"kind":"rearranged","basis":null,"chapters":"445-449 after 465","origin":"research"}
+{"series_id":"detective-conan","episode":422,"kind":"rearranged","basis":null,"chapters":"410-412 after 490","origin":"research"}
+{"series_id":"detective-conan","episode":470,"kind":"rearranged","basis":null,"chapters":"546-547 after 549","origin":"research"}
+{"series_id":"detective-conan","episode":490,"kind":"rearranged","basis":null,"chapters":"518-522 after 581","origin":"research"}
+{"series_id":"detective-conan","episode":493,"kind":"divergence","basis":null,"chapters":"594","origin":"research"}
+{"series_id":"detective-conan","episode":510,"kind":"graft","basis":null,"chapters":"624, 638","origin":"research"}
+{"series_id":"detective-conan","episode":510,"kind":"partial","basis":null,"chapters":"638","origin":"research"}
+{"series_id":"detective-conan","episode":511,"kind":"graft","basis":null,"chapters":"638-640","origin":"research"}
+{"series_id":"detective-conan","episode":511,"kind":"partial","basis":null,"chapters":"638","origin":"research"}
+{"series_id":"detective-conan","episode":513,"kind":"partial","basis":null,"chapters":"629","origin":"research"}
+{"series_id":"detective-conan","episode":514,"kind":"partial","basis":null,"chapters":"629","origin":"research"}
+{"series_id":"detective-conan","episode":517,"kind":"rearranged","basis":null,"chapters":"617-618 after 630","origin":"research"}
+{"series_id":"detective-conan","episode":524,"kind":"graft","basis":null,"chapters":"654 (closing pages)","origin":"research"}
+{"series_id":"detective-conan","episode":530,"kind":"rearranged","basis":null,"chapters":"625-627 after 649","origin":"research"}
+{"series_id":"detective-conan","episode":563,"kind":"rearranged","basis":null,"chapters":"677-679 after 686","origin":"research"}
+{"series_id":"detective-conan","episode":583,"kind":"partial","basis":null,"chapters":"706","origin":"research"}
+{"series_id":"detective-conan","episode":584,"kind":"partial","basis":null,"chapters":"708","origin":"research"}
+{"series_id":"detective-conan","episode":585,"kind":"graft","basis":null,"chapters":"708, 712","origin":"research"}
+{"series_id":"detective-conan","episode":585,"kind":"partial","basis":null,"chapters":"708","origin":"research"}
+{"series_id":"detective-conan","episode":594,"kind":"divergence","basis":null,"chapters":"594","origin":"research"}
+{"series_id":"detective-conan","episode":601,"kind":"rearranged","basis":null,"chapters":"719-721 after 724","origin":"research"}
+{"series_id":"detective-conan","episode":642,"kind":"rearranged","basis":null,"chapters":"759-761 after 764","origin":"research"}
+{"series_id":"detective-conan","episode":724,"kind":"rearranged","basis":null,"chapters":"828-830 after 843","origin":"research"}
+{"series_id":"detective-conan","episode":887,"kind":"rearranged","basis":null,"chapters":"963-965 after 983","origin":"research"}
+{"series_id":"detective-conan","episode":941,"kind":"partial","basis":null,"chapters":"1005-1008","origin":"research"}
+{"series_id":"detective-conan","episode":942,"kind":"partial","basis":null,"chapters":"1005-1008","origin":"research"}
+{"series_id":"detective-conan","episode":1000,"kind":"divergence","basis":null,"chapters":"62-67","origin":"research"}
+{"series_id":"detective-conan","episode":1001,"kind":"divergence","basis":null,"chapters":"62-67","origin":"research"}
+{"series_id":"detective-conan","episode":1029,"kind":"side_story","basis":null,"chapters":"Wild Police Story F1-F12","origin":"research"}
+{"series_id":"detective-conan","episode":1061,"kind":"side_story","basis":null,"chapters":"Wild Police Story F1-F12","origin":"research"}
+{"series_id":"detective-conan","episode":1179,"kind":"rearranged","basis":null,"chapters":"1116-1118 after 1118","origin":"research"}
+{"series_id":"detective-conan","episode":1187,"kind":"side_story","basis":null,"chapters":"882-884, Special Edition File 0","origin":"research"}
+{"series_id":"detective-conan","episode":1193,"kind":"rearranged","basis":null,"chapters":"1119-1120 after 1125","origin":"research"}
+{"series_id":"detective-conan","episode":1205,"kind":"partial","basis":null,"chapters":"various","origin":"research"}
+{"series_id":"detective-conan","episode":1205,"kind":"rearranged","basis":null,"chapters":"1-1128","origin":"research"}
+{"series_id":"detective-school-q","episode":1,"kind":"loose_parallel","basis":null,"chapters":"45-46","origin":"research"}
+{"series_id":"detective-school-q","episode":3,"kind":"rearranged","basis":null,"chapters":"4-13","origin":"research"}
+{"series_id":"detective-school-q","episode":5,"kind":"graft","basis":null,"chapters":"38-39","origin":"research"}
+{"series_id":"detective-school-q","episode":8,"kind":"rearranged","basis":null,"chapters":"4-13","origin":"research"}
+{"series_id":"detective-school-q","episode":9,"kind":"rearranged","basis":null,"chapters":"4-13","origin":"research"}
+{"series_id":"detective-school-q","episode":10,"kind":"rearranged","basis":null,"chapters":"4-13","origin":"research"}
+{"series_id":"detective-school-q","episode":11,"kind":"rearranged","basis":null,"chapters":"4-13","origin":"research"}
+{"series_id":"detective-school-q","episode":12,"kind":"rearranged","basis":null,"chapters":"14-37","origin":"research"}
+{"series_id":"detective-school-q","episode":13,"kind":"rearranged","basis":null,"chapters":"14-37","origin":"research"}
+{"series_id":"detective-school-q","episode":14,"kind":"rearranged","basis":null,"chapters":"14-37","origin":"research"}
+{"series_id":"detective-school-q","episode":16,"kind":"graft","basis":null,"chapters":"38-39","origin":"research"}
+{"series_id":"detective-school-q","episode":16,"kind":"rearranged","basis":null,"chapters":"14-37","origin":"research"}
+{"series_id":"detective-school-q","episode":17,"kind":"rearranged","basis":null,"chapters":"14-37","origin":"research"}
+{"series_id":"detective-school-q","episode":18,"kind":"rearranged","basis":null,"chapters":"14-37","origin":"research"}
+{"series_id":"detective-school-q","episode":19,"kind":"rearranged","basis":null,"chapters":"14-37","origin":"research"}
+{"series_id":"detective-school-q","episode":20,"kind":"rearranged","basis":null,"chapters":"14-37","origin":"research"}
+{"series_id":"detective-school-q","episode":21,"kind":"rearranged","basis":null,"chapters":"14-37","origin":"research"}
+{"series_id":"detective-school-q","episode":22,"kind":"graft","basis":null,"chapters":"38-39","origin":"research"}
+{"series_id":"detective-school-q","episode":23,"kind":"rearranged","basis":null,"chapters":"60-64","origin":"research"}
+{"series_id":"detective-school-q","episode":24,"kind":"rearranged","basis":null,"chapters":"40-41 after 63","origin":"research"}
+{"series_id":"detective-school-q","episode":26,"kind":"partial","basis":null,"chapters":"31-33","origin":"research"}
+{"series_id":"detective-school-q","episode":26,"kind":"rearranged","basis":null,"chapters":"33-33 after 44","origin":"research"}
+{"series_id":"detective-school-q","episode":32,"kind":"rearranged","basis":null,"chapters":"60-64","origin":"research"}
+{"series_id":"detective-school-q","episode":33,"kind":"rearranged","basis":null,"chapters":"60-64","origin":"research"}
+{"series_id":"detective-school-q","episode":34,"kind":"rearranged","basis":null,"chapters":"60-64","origin":"research"}
+{"series_id":"detective-school-q","episode":39,"kind":"abridged","basis":null,"chapters":"77-83, 87.5, 90-94","origin":"research"}
+{"series_id":"detective-school-q","episode":40,"kind":"abridged","basis":null,"chapters":"77-83, 87.5, 90-94","origin":"research"}
+{"series_id":"detective-school-q","episode":40,"kind":"rearranged","basis":null,"chapters":"84-96","origin":"research"}
+{"series_id":"detective-school-q","episode":41,"kind":"rearranged","basis":null,"chapters":"84-96","origin":"research"}
+{"series_id":"detective-school-q","episode":42,"kind":"rearranged","basis":null,"chapters":"84-96","origin":"research"}
+{"series_id":"detective-school-q","episode":43,"kind":"rearranged","basis":null,"chapters":"84-96","origin":"research"}
+{"series_id":"detective-school-q","episode":44,"kind":"divergence","basis":null,"chapters":null,"origin":"research"}
+{"series_id":"detective-school-q","episode":45,"kind":"divergence","basis":null,"chapters":null,"origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":3,"kind":"rearranged","basis":null,"chapters":"5, 7","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":4,"kind":"rearranged","basis":null,"chapters":"5, 7","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":5,"kind":"graft","basis":null,"chapters":"8","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":6,"kind":"divergence","basis":null,"chapters":"11-16","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":7,"kind":"divergence","basis":null,"chapters":"11-16","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":8,"kind":"divergence","basis":null,"chapters":"11-16","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":11,"kind":"divergence","basis":null,"chapters":"17-20","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":12,"kind":"divergence","basis":null,"chapters":"20-23","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":22,"kind":"rearranged","basis":null,"chapters":"6, 8-10","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":23,"kind":"divergence","basis":null,"chapters":"26-33","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":24,"kind":"divergence","basis":null,"chapters":"26-33","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":25,"kind":"divergence","basis":null,"chapters":"26-33","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":26,"kind":"divergence","basis":null,"chapters":"26-33","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":27,"kind":"divergence","basis":null,"chapters":"26-33","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":29,"kind":"rearranged","basis":null,"chapters":"36","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":30,"kind":"graft","basis":null,"chapters":"41","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":33,"kind":"divergence","basis":null,"chapters":"45-49","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":34,"kind":"divergence","basis":null,"chapters":"45-49","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":35,"kind":"divergence","basis":null,"chapters":"45-49","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":38,"kind":"graft","basis":null,"chapters":"54, 60-61 (fragments)","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":39,"kind":"divergence","basis":null,"chapters":"54-57","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":40,"kind":"divergence","basis":null,"chapters":"54-57","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":41,"kind":"graft","basis":null,"chapters":"58","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":42,"kind":"divergence","basis":null,"chapters":"58-61","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":43,"kind":"divergence","basis":null,"chapters":"58-61","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":43,"kind":"graft","basis":null,"chapters":"61","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":43,"kind":"rearranged","basis":null,"chapters":"59","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":53,"kind":"graft","basis":null,"chapters":"78","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":54,"kind":"partial","basis":null,"chapters":"78-79","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":55,"kind":"rearranged","basis":null,"chapters":"80","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":57,"kind":"partial","basis":null,"chapters":"82","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":58,"kind":"rearranged","basis":null,"chapters":"80","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":78,"kind":"recap","basis":null,"chapters":"the run so far (a five-episode retrospective block between ch 109 and ch 110)","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":79,"kind":"recap","basis":null,"chapters":"the run so far (a five-episode retrospective block between ch 109 and ch 110)","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":80,"kind":"recap","basis":null,"chapters":"the run so far (a five-episode retrospective block between ch 109 and ch 110)","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":81,"kind":"recap","basis":null,"chapters":"the run so far (a five-episode retrospective block between ch 109 and ch 110)","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":82,"kind":"recap","basis":null,"chapters":"the run so far (a five-episode retrospective block between ch 109 and ch 110)","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":83,"kind":"divergence","basis":null,"chapters":"110-115","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":84,"kind":"partial","basis":null,"chapters":"110","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":85,"kind":"partial","basis":null,"chapters":"110","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":86,"kind":"partial","basis":null,"chapters":"111-112","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":87,"kind":"partial","basis":null,"chapters":"111-112","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":102,"kind":"graft","basis":null,"chapters":"129","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":108,"kind":"partial","basis":null,"chapters":"136","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":109,"kind":"partial","basis":null,"chapters":"136","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":110,"kind":"divergence","basis":null,"chapters":"137","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":112,"kind":"divergence","basis":null,"chapters":"138-139","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":113,"kind":"divergence","basis":null,"chapters":"140-142","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":114,"kind":"divergence","basis":null,"chapters":"145-149","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":114,"kind":"rearranged","basis":null,"chapters":"145-149","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":115,"kind":"divergence","basis":null,"chapters":"145-147","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":115,"kind":"graft","basis":null,"chapters":"151","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":115,"kind":"rearranged","basis":null,"chapters":"145-149","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":116,"kind":"divergence","basis":null,"chapters":"147-149","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":116,"kind":"rearranged","basis":null,"chapters":"145-149","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":117,"kind":"rearranged","basis":null,"chapters":"143-144","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":118,"kind":"divergence","basis":null,"chapters":"150-153","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":119,"kind":"divergence","basis":null,"chapters":"150-153","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":119,"kind":"partial","basis":null,"chapters":"154 (the duel's opening pages)","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":120,"kind":"divergence","basis":null,"chapters":"154-156","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":121,"kind":"divergence","basis":null,"chapters":"157-158","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":122,"kind":"divergence","basis":null,"chapters":"159-162","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":123,"kind":"abridged","basis":null,"chapters":"162","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":123,"kind":"divergence","basis":null,"chapters":"159-162","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":124,"kind":"rearranged","basis":null,"chapters":"165","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":125,"kind":"abridged","basis":null,"chapters":"166-167","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":126,"kind":"partial","basis":null,"chapters":"172","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":127,"kind":"divergence","basis":null,"chapters":"172-173","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":127,"kind":"rearranged","basis":null,"chapters":"173","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":128,"kind":"divergence","basis":null,"chapters":"174-176","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":129,"kind":"rearranged","basis":null,"chapters":"177","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":130,"kind":"divergence","basis":null,"chapters":"178","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":131,"kind":"partial","basis":null,"chapters":"179","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":132,"kind":"graft","basis":null,"chapters":"183, 186","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":133,"kind":"divergence","basis":null,"chapters":"179","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":133,"kind":"graft","basis":null,"chapters":"181-182 (the scene the manga plays just after Kaioh abducts Lin)","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":133,"kind":"partial","basis":null,"chapters":"180","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":133,"kind":"rearranged","basis":null,"chapters":"179-180","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":134,"kind":"divergence","basis":null,"chapters":"180-181","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":135,"kind":"divergence","basis":null,"chapters":"182-183","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":136,"kind":"divergence","basis":null,"chapters":"184-185","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":137,"kind":"divergence","basis":null,"chapters":"186","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":138,"kind":"divergence","basis":null,"chapters":"187","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":139,"kind":"divergence","basis":null,"chapters":"188","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":139,"kind":"rearranged","basis":null,"chapters":"188","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":140,"kind":"divergence","basis":null,"chapters":"189-190","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":140,"kind":"rearranged","basis":null,"chapters":"189-190","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":141,"kind":"divergence","basis":null,"chapters":"190","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":141,"kind":"rearranged","basis":null,"chapters":"189","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":142,"kind":"divergence","basis":null,"chapters":"191","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":143,"kind":"divergence","basis":null,"chapters":"192-193","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":144,"kind":"graft","basis":null,"chapters":"196 (the Jūkei flashback)","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":144,"kind":"partial","basis":null,"chapters":"196","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":145,"kind":"divergence","basis":null,"chapters":"195-196","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":146,"kind":"divergence","basis":null,"chapters":"197-198","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":147,"kind":"rearranged","basis":null,"chapters":"199-200","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":148,"kind":"rearranged","basis":null,"chapters":"201-202","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":149,"kind":"divergence","basis":null,"chapters":"203-206","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":149,"kind":"rearranged","basis":null,"chapters":"204-205","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":150,"kind":"divergence","basis":null,"chapters":"203-206","origin":"research"}
+{"series_id":"fist-of-the-north-star","episode":151,"kind":"divergence","basis":null,"chapters":"208-209","origin":"research"}
+{"series_id":"gto-great-teacher-onizuka","episode":13,"kind":"rearranged","basis":null,"chapters":"41-43, 46-47","origin":"research"}
+{"series_id":"gto-great-teacher-onizuka","episode":14,"kind":"rearranged","basis":null,"chapters":"44-47","origin":"research"}
+{"series_id":"gto-great-teacher-onizuka","episode":20,"kind":"rearranged","basis":null,"chapters":"73-74 / 70 / 72","origin":"research"}
+{"series_id":"gto-great-teacher-onizuka","episode":21,"kind":"rearranged","basis":null,"chapters":"73-74 / 70 / 72","origin":"research"}
+{"series_id":"gto-great-teacher-onizuka","episode":22,"kind":"divergence","basis":null,"chapters":null,"origin":"ruling"}
+{"series_id":"gto-great-teacher-onizuka","episode":23,"kind":"divergence","basis":null,"chapters":null,"origin":"ruling"}
+{"series_id":"gto-great-teacher-onizuka","episode":24,"kind":"divergence","basis":null,"chapters":null,"origin":"ruling"}
+{"series_id":"gto-great-teacher-onizuka","episode":25,"kind":"chain_source","basis":null,"chapters":"Shonan Junai Gumi: ch 239-242 (the 'Last Signal' arc, tankōbon vol 27; SJG ch 234-242 by the volume)","origin":"ruling"}
+{"series_id":"gto-great-teacher-onizuka","episode":25,"kind":"divergence","basis":null,"chapters":null,"origin":"ruling"}
+{"series_id":"gto-great-teacher-onizuka","episode":26,"kind":"chain_source","basis":null,"chapters":"Shonan Junai Gumi: ch 239-242 (the 'Last Signal' arc, tankōbon vol 27; SJG ch 234-242 by the volume)","origin":"ruling"}
+{"series_id":"gto-great-teacher-onizuka","episode":26,"kind":"divergence","basis":null,"chapters":null,"origin":"ruling"}
+{"series_id":"gto-great-teacher-onizuka","episode":27,"kind":"divergence","basis":null,"chapters":null,"origin":"ruling"}
+{"series_id":"gto-great-teacher-onizuka","episode":27,"kind":"graft","basis":null,"chapters":null,"origin":"ruling"}
+{"series_id":"gto-great-teacher-onizuka","episode":27,"kind":"side_story","basis":null,"chapters":"GTO (Great Toroko Oppai) Scenes 1-7 (vols 11-12)","origin":"ruling"}
+{"series_id":"gto-great-teacher-onizuka","episode":28,"kind":"divergence","basis":null,"chapters":null,"origin":"ruling"}
+{"series_id":"gto-great-teacher-onizuka","episode":34,"kind":"divergence","basis":null,"chapters":null,"origin":"ruling"}
+{"series_id":"gto-great-teacher-onizuka","episode":34,"kind":"loose_parallel","basis":null,"chapters":null,"origin":"ruling"}
+{"series_id":"gto-great-teacher-onizuka","episode":35,"kind":"rearranged","basis":null,"chapters":"73-74 / 70 / 72","origin":"research"}
+{"series_id":"gto-great-teacher-onizuka","episode":40,"kind":"graft","basis":null,"chapters":"102 + 107","origin":"research"}
+{"series_id":"gto-great-teacher-onizuka","episode":42,"kind":"divergence","basis":null,"chapters":null,"origin":"ruling"}
+{"series_id":"gto-great-teacher-onizuka","episode":43,"kind":"divergence","basis":null,"chapters":null,"origin":"ruling"}
+{"series_id":"x","episode":1,"kind":"divergence","basis":null,"chapters":"1","origin":"research"}
+{"series_id":"x","episode":4,"kind":"rearranged","basis":null,"chapters":"10","origin":"research"}
+{"series_id":"x","episode":6,"kind":"divergence","basis":null,"chapters":"14-17","origin":"research"}
+{"series_id":"x","episode":6,"kind":"partial","basis":null,"chapters":"21","origin":"research"}
+{"series_id":"x","episode":7,"kind":"side_story","basis":null,"chapters":"28.5","origin":"research"}
+{"series_id":"x","episode":8,"kind":"partial","basis":null,"chapters":"21","origin":"research"}
+{"series_id":"x","episode":8,"kind":"rearranged","basis":null,"chapters":"10","origin":"research"}
+{"series_id":"x","episode":9,"kind":"rearranged","basis":null,"chapters":"29-30, 41.5","origin":"research"}
+{"series_id":"x","episode":10,"kind":"rearranged","basis":null,"chapters":"29, 24.5, 34.5","origin":"research"}
+{"series_id":"x","episode":12,"kind":"abridged","basis":null,"chapters":"26-28","origin":"research"}
+{"series_id":"x","episode":15,"kind":"divergence","basis":null,"chapters":"39-41","origin":"research"}
+{"series_id":"x","episode":15,"kind":"rearranged","basis":null,"chapters":"49-50","origin":"research"}
+{"series_id":"x","episode":15,"kind":"side_story","basis":null,"chapters":"48.5","origin":"research"}
+{"series_id":"x","episode":16,"kind":"rearranged","basis":null,"chapters":"42-43, 70-78","origin":"research"}
+{"series_id":"x","episode":17,"kind":"divergence","basis":null,"chapters":"","origin":"research"}
+{"series_id":"x","episode":17,"kind":"rearranged","basis":null,"chapters":"54-62, 63","origin":"research"}
+{"series_id":"x","episode":18,"kind":"rearranged","basis":null,"chapters":"49, 63-70","origin":"research"}
+{"series_id":"x","episode":19,"kind":"divergence","basis":null,"chapters":null,"origin":"research"}
+{"series_id":"x","episode":19,"kind":"rearranged","basis":null,"chapters":"39-95","origin":"research"}
+{"series_id":"x","episode":19,"kind":"side_story","basis":null,"chapters":"53.5","origin":"research"}
+{"series_id":"x","episode":20,"kind":"abridged","basis":null,"chapters":"86-93","origin":"research"}
+{"series_id":"x","episode":20,"kind":"rearranged","basis":null,"chapters":"39-95","origin":"research"}
+{"series_id":"x","episode":21,"kind":"divergence","basis":null,"chapters":null,"origin":"research"}
+{"series_id":"x","episode":22,"kind":"divergence","basis":null,"chapters":null,"origin":"research"}
+{"series_id":"x","episode":23,"kind":"divergence","basis":null,"chapters":null,"origin":"research"}
+{"series_id":"x","episode":24,"kind":"divergence","basis":null,"chapters":null,"origin":"research"}
+{"series_id":"zatch-bell","episode":10,"kind":"graft","basis":null,"chapters":"22","origin":"research"}
+{"series_id":"zatch-bell","episode":10,"kind":"rearranged","basis":null,"chapters":"21","origin":"research"}
+{"series_id":"zatch-bell","episode":12,"kind":"rearranged","basis":null,"chapters":"54-55","origin":"research"}
+{"series_id":"zatch-bell","episode":14,"kind":"abridged","basis":null,"chapters":"35-36","origin":"research"}
+{"series_id":"zatch-bell","episode":14,"kind":"partial","basis":null,"chapters":"34","origin":"research"}
+{"series_id":"zatch-bell","episode":14,"kind":"rearranged","basis":null,"chapters":"35-36 after 55","origin":"research"}
+{"series_id":"zatch-bell","episode":15,"kind":"abridged","basis":null,"chapters":"35-36","origin":"research"}
+{"series_id":"zatch-bell","episode":16,"kind":"rearranged","basis":null,"chapters":"29-31 after 38","origin":"research"}
+{"series_id":"zatch-bell","episode":17,"kind":"rearranged","basis":null,"chapters":"21","origin":"research"}
+{"series_id":"zatch-bell","episode":18,"kind":"rearranged","basis":null,"chapters":"52-53","origin":"research"}
+{"series_id":"zatch-bell","episode":19,"kind":"rearranged","basis":null,"chapters":"40-43 after 53","origin":"research"}
+{"series_id":"zatch-bell","episode":22,"kind":"rearranged","basis":null,"chapters":"52-53","origin":"research"}
+{"series_id":"zatch-bell","episode":23,"kind":"graft","basis":null,"chapters":"83","origin":"research"}
+{"series_id":"zatch-bell","episode":24,"kind":"partial","basis":null,"chapters":"58","origin":"research"}
+{"series_id":"zatch-bell","episode":26,"kind":"rearranged","basis":null,"chapters":"32-33, 63","origin":"research"}
+{"series_id":"zatch-bell","episode":28,"kind":"side_story","basis":null,"chapters":"Vol. 8 bonus section","origin":"research"}
+{"series_id":"zatch-bell","episode":36,"kind":"rearranged","basis":null,"chapters":"32-33, 63","origin":"research"}
+{"series_id":"zatch-bell","episode":39,"kind":"rearranged","basis":null,"chapters":"75-82","origin":"research"}
+{"series_id":"zatch-bell","episode":42,"kind":"rearranged","basis":null,"chapters":"75-82","origin":"research"}
+{"series_id":"zatch-bell","episode":43,"kind":"rearranged","basis":null,"chapters":"75-82","origin":"research"}
+{"series_id":"zatch-bell","episode":47,"kind":"rearranged","basis":null,"chapters":"83-99","origin":"research"}
+{"series_id":"zatch-bell","episode":48,"kind":"graft","basis":null,"chapters":"83","origin":"research"}
+{"series_id":"zatch-bell","episode":48,"kind":"rearranged","basis":null,"chapters":"83-99","origin":"research"}
+{"series_id":"zatch-bell","episode":49,"kind":"rearranged","basis":null,"chapters":"83-99","origin":"research"}
+{"series_id":"zatch-bell","episode":50,"kind":"rearranged","basis":null,"chapters":"83-99","origin":"research"}
+{"series_id":"zatch-bell","episode":51,"kind":"divergence","basis":null,"chapters":"22","origin":"research"}
+{"series_id":"zatch-bell","episode":51,"kind":"graft","basis":null,"chapters":"22","origin":"research"}
+{"series_id":"zatch-bell","episode":66,"kind":"partial","basis":null,"chapters":"124-127","origin":"research"}
+{"series_id":"zatch-bell","episode":67,"kind":"partial","basis":null,"chapters":"124-127","origin":"research"}
+{"series_id":"zatch-bell","episode":68,"kind":"partial","basis":null,"chapters":"124-127","origin":"research"}
+{"series_id":"zatch-bell","episode":86,"kind":"partial","basis":null,"chapters":"159-160","origin":"research"}
+{"series_id":"zatch-bell","episode":88,"kind":"graft","basis":null,"chapters":"163","origin":"research"}
+{"series_id":"zatch-bell","episode":90,"kind":"partial","basis":null,"chapters":"34","origin":"research"}
+{"series_id":"zatch-bell","episode":92,"kind":"side_story","basis":null,"chapters":"Vol. 17 bonus side story","origin":"research"}
+{"series_id":"zatch-bell","episode":99,"kind":"graft","basis":null,"chapters":"163","origin":"research"}
+{"series_id":"zatch-bell","episode":101,"kind":"rearranged","basis":null,"chapters":"164-172","origin":"research"}
+{"series_id":"zatch-bell","episode":102,"kind":"graft","basis":null,"chapters":"173","origin":"research"}
+{"series_id":"zatch-bell","episode":102,"kind":"rearranged","basis":null,"chapters":"164-172","origin":"research"}
+{"series_id":"zatch-bell","episode":103,"kind":"graft","basis":null,"chapters":"173","origin":"research"}
+{"series_id":"zatch-bell","episode":104,"kind":"rearranged","basis":null,"chapters":"164-172","origin":"research"}
+{"series_id":"zatch-bell","episode":105,"kind":"rearranged","basis":null,"chapters":"164-172","origin":"research"}
+{"series_id":"zatch-bell","episode":106,"kind":"rearranged","basis":null,"chapters":"164-172","origin":"research"}
+{"series_id":"zatch-bell","episode":107,"kind":"rearranged","basis":null,"chapters":"164-172","origin":"research"}
+{"series_id":"zatch-bell","episode":109,"kind":"graft","basis":null,"chapters":"173","origin":"research"}
+{"series_id":"zatch-bell","episode":116,"kind":"partial","basis":null,"chapters":"183","origin":"research"}
+{"series_id":"zatch-bell","episode":117,"kind":"partial","basis":null,"chapters":"183","origin":"research"}
+{"series_id":"zatch-bell","episode":118,"kind":"divergence","basis":null,"chapters":"190","origin":"research"}
+{"series_id":"zatch-bell","episode":119,"kind":"abridged","basis":null,"chapters":"35-36","origin":"research"}
+{"series_id":"zatch-bell","episode":121,"kind":"partial","basis":null,"chapters":"186","origin":"research"}
+{"series_id":"zatch-bell","episode":122,"kind":"divergence","basis":null,"chapters":null,"origin":"research"}
+{"series_id":"zatch-bell","episode":122,"kind":"partial","basis":null,"chapters":"186","origin":"research"}
+{"series_id":"zatch-bell","episode":136,"kind":"partial","basis":null,"chapters":"207","origin":"research"}
+{"series_id":"zatch-bell","episode":137,"kind":"partial","basis":null,"chapters":"207","origin":"research"}
+{"series_id":"zatch-bell","episode":139,"kind":"divergence","basis":null,"chapters":"212-323","origin":"research"}
+{"series_id":"zatch-bell","episode":139,"kind":"partial","basis":null,"chapters":"212 (pp. 2-10 of 18)","origin":"research"}
+{"series_id":"zatch-bell","episode":150,"kind":"divergence","basis":null,"chapters":"212-323","origin":"research"}

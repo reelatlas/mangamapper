@@ -1,0 +1,6 @@
+all: rules_applied in 0 of 361
+all: protocol pin key in 0 of 361
+all: weight: word in 60 of 361
+sample: rules_applied in 0 of 44
+sample: protocol pin key in 0 of 44
+sample: weight: word in 15 of 44

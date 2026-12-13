@@ -1,0 +1,4 @@
+kept 33881 dropped {'truncated, no site': 3, 'source:research': 182} sites 231
+class sites {'reference-wiki': 16, 'filler-guide': 4, 'unknown': 55, 'list-site': 23, 'database': 12, 'official': 63, 'community': 45, 'store': 13}
+class citations {'reference-wiki': 27097, 'filler-guide': 1218, 'unknown': 1533, 'list-site': 709, 'database': 1090, 'official': 959, 'community': 865, 'store': 410}
+oneoff sites 115

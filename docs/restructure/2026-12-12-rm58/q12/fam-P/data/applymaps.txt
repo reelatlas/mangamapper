@@ -1,0 +1,10 @@
+apply scripts under research/: 13
+scripts naming HELD_FILES: 0
+scripts naming REPAIRS_APPROVED: 0
+scripts naming DELETIONS_APPROVED: 0
+scripts naming BOUNDARY_SEEDS: 0
+scripts naming CURATED_ZONE_ACK: 0
+scripts naming CURATED_ANNOTATIONS: 0
+scripts naming CURATED_CONTINUES: 1
+scripts naming dry-run: 10
+maps imported from lib/rulings in research apply scripts: 3

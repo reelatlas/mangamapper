@@ -1,0 +1,5 @@
+{"source": "afl", "fact": "episode_type", "settled_rows": 673, "differ": 460, "rate": 0.6835, "series": 60, "rows": ["o-1", "o-28", "o-29", "o-30", "o-31", "o-35"]}
+{"source": "afg", "fact": "episode_type", "settled_rows": 454, "differ": 153, "rate": 0.337, "series": 18, "rows": ["o-6", "o-28", "o-31", "o-35"]}
+{"source": "afg", "fact": "chart_end_chapter", "settled_rows": 821, "differ": 119, "rate": 0.1449, "series": 33, "rows": ["o-11", "o-32", "o-37"]}
+{"source": "afg", "fact": "continua_end_chapter", "settled_rows": 11, "differ": 1, "rate": 0.0909, "series": 1, "rows": ["o-19", "o-34"]}
+{"source": "mu", "fact": "anime_end_chapter", "settled_rows": 43, "differ": 13, "rate": 0.3023, "series": 13, "rows": ["o-22", "o-33", "o-40", "o-41"]}

@@ -1,0 +1,8 @@
+beyblade-burst-god status=finished total=51 aired=51 afl_classified=1 under_60pct=True
+dennou-coil status=finished total=26 aired=26 afl_classified=13 under_60pct=True
+dragon-quest-adventure-dai status=finished total=100 aired=100 afl_classified=17 under_60pct=True
+one-piece-log-fish-man-island-saga status=finished total=21 aired=21 afl_classified=6 under_60pct=True
+summertime-render status=finished total=25 aired=25 afl_classified=12 under_60pct=True
+yashahime-princess-half-demon status=finished total=24 aired=24 afl_classified=6 under_60pct=True
+yu-gi-oh-arc-v status=finished total=148 aired=148 afl_classified=20 under_60pct=True
+yu-gi-oh-sevens status=finished total=92 aired=92 afl_classified=4 under_60pct=True

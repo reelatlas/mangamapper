@@ -1,0 +1,9 @@
+key rules_applied 0 of 361
+key protocol 0 of 361
+key protocol_pin 0 of 361
+key pin 0 of 361
+key protocol_hash 0 of 361
+key structure 299 of 361
+key anchor_hostile 186 of 361
+key zone_level_only 59 of 361
+any key containing 'pin' or 'protocol' 0 of 361

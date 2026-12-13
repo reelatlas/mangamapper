@@ -1,0 +1,12 @@
+I19/N4 null-span components by kind: {'special': 7, 'movie': 14, 'ova': 13, 'season': 11}
+I19/N4 null-span non-season components: 34 in 20 series
+   ('yu-yu-hakusho-ghostfiles', 6964, 'special', 'Yuu☆Yuu☆Hakusho Picture Drama')
+   ('ghost-in-the-shell-stand-alone-complex', 1566, 'special', 'Koukaku Kidoutai: STAND ALONE COMPLEX - Solid State Society')
+   ('monogatari-series', 9260, 'movie', 'Kizumonogatari I: Tekketsu-hen')
+   ('black-butler', 20670, 'ova', 'Kuroshitsuji: Book of Murder')
+   ('black-butler', 21425, 'movie', 'Kuroshitsuji: Book of the Atlantic')
+   ('monogatari-series', 21400, 'movie', 'Kizumonogatari III: Reiketsu-hen')
+   ('monogatari-series', 21399, 'movie', 'Kizumonogatari II: Nekketsu-hen')
+   ('miss-kobayashis-dragon-maid', 98580, 'ova', 'Kobayashi-san Chi no Maidragon: Valentine, Soshite Onsen! (Amari Kitai Shinaide Kudasai)')
+   ('psycho-pass', 102649, 'movie', 'PSYCHO-PASS Sinners of the System Case 1: Tsumi to Batsu')
+   ('psycho-pass', 104990, 'movie', 'PSYCHO-PASS Sinners of the System Case 3: Onshuu no Kanata ni ____')

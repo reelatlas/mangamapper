@@ -1,0 +1,22 @@
+flags total 1159
+status {'confirmed': 13, 'dismissed': 747, 'open': 399}
+open by kind {'count_mismatch': 217, 'match_ambiguous': 90, 'parse_integrity': 56, 'taxonomy_conflict': 34, 'large_diff': 2}
+open by source {'wikipedia': 127, 'mangaupdates': 90, 'resolve': 82, 'afl': 46, 'research': 39, 'afg': 15}
+open (series_key,kind) keys 399 keys with >1 open flag 0 flags in them 0
+count_mismatch all 645 open 217
+  cm open mangaupdates keys=anilistCount,muLatestChapter,note 42
+  cm open research keys=kind_of_note,note 39
+  cm open resolve keys=airedEpisodes,maxAnchorEpisode,note 31
+  cm open wikipedia keys=knownTotalChapters,lastVolumeStart,title 24
+  cm open resolve keys=note 24
+  cm open resolve keys=aflClassified,anilistAired 16
+  cm open wikipedia keys=droppedVolumes,kind_of_note,note 7
+  cm open wikipedia keys=lastBoundaryStart,maxAnchorChapter,note,seriesId 6
+  cm open afg keys=afg,note,staged,volume 4
+  cm open wikipedia keys=aired,note,pages,wikiMax 4
+  cm open wikipedia keys=note 3
+  cm open afg keys=afgMax,ambiguity,chain,chainAired,note,note_ruling 2
+  cm open resolve keys=aflClassified,anilistTotal,sparse 2
+  cm open afg keys=afgContinua,episode,mu,note 2
+open count_mismatch series_keys with >1 meaning 0
+closed with resolved_at {'dismissed': 743, 'confirmed': 13}

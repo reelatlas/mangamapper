@@ -1,0 +1,33 @@
+I21 anilist ids claimed by more than one series: 0 []
+I35 components with episode_start > episode_end: 0 []
+I35 components with null episode_start: 45
+component kinds: {'season': 631, 'movie': 29, 'ova': 54, 'special': 24}
+I5 (series, source) pairs holding more than one id: 0
+I2 (source, external_id) held by more than one series: 0
+registry sources: {'anilist': 375, 'mal': 373, 'afl': 291, 'afg': 144}
+I2 series whose anilist_id is not registered as anilist: 0 []
+I2 series whose afl_slug is not registered as afl: 0 []
+I1 series: 375
+I1 series with an afl_slug: 291
+I1 series whose id differs from its afl_slug: 117
+I1 series ids ending -0: ['steins-gate-0', 'jujutsu-kaisen-0']
+I43 franchises: 54
+I43 series with franchise_id: 142
+I43 franchise_id not in franchises: []
+I43 series in a relation with null franchise_id: 0
+I43 relations whose two series sit in different franchises (null counted): 0 []
+I43 franchises whose base series is not a member: []
+I17 relation kinds: {'prequel': 28, 'alternative': 44, 'parent': 24, 'sequel': 50, 'side_story': 16, 'spin_off': 18, 'remake': 6}
+I13e/I45 ledger rows whose anilist_id is a component or head of the same series: 0 []
+I45 ledger origins: {'wiki': 39, 'halo': 815}
+I45 ledger standings: {None: 459, 'filler': 368, 'canon': 17, 'mixed': 10}
+I45 ledger kinds: {'ova': 198, None: 3, 'special': 281, 'movie': 300, 'recap': 72}
+I46 (series, anilist_id) with more than one ledger row: 0 []
+I46 related-work external ids held by more than one anilist_id: 0
+I46 related_work_external_ids sources: {'anilist': 789, 'mal': 768, 'wiki': 11}
+I46 MAL 59832 registered: []
+I40 source_relation by source_type: {('adaptation', 'manga'): 275, (None, 'original'): 39, ('adaptation', 'visual_novel'): 9, ('adaptation', 'light_novel'): 44, ('adaptation', 'webtoon'): 1, ('adaptation', 'manhwa'): 2, ('adaptation', 'video_game'): 4, ('parallel', 'manga'): 1}
+I11 dispositions: {'active': 303, 'excluded': 44, 'duplicate': 16, 'merged': 1}
+I36 manga ids shared by more than one series: 21
+I36 of those with a series lacking a scope row: 16 [['hunter-x-hunter', 'hunter-x-hunter-2011'], ['magic-knight-rayearth-2026', 'magic-knight-rayearth'], ['fist-of-the-blue-sky-regenesis', 'fist-of-the-blue-sky'], ['trigun-stampede', 'trigun'], ['fruits-basket', 'fruits-basket-2019'], ['soul-hunter', 'hakyu-hoshin-engi'], ['the-prince-of-tennis', 'the-prince-of-tennis-national-tournament'], ['ranma-1-2', 'ranma1-2-2024']]
+I36 scope rows: 13

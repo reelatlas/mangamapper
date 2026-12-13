@@ -1,0 +1,5 @@
+F ajin-demi-human total=99 latest=22 status=finished anchors=11 sources=['manual'] top_nonmu=ep17 ch28 (manual) continue=29
+F orient total=156 latest=113 status=finished anchors=2 sources=['manual'] top_nonmu=ep24 ch115 (manual) continue=116
+F soul-eater-not total=42 latest=41 status=finished anchors=1 sources=['manual'] top_nonmu=ep12 ch42 (manual) continue=43
+F space-adventure-cobra total=156 latest=17 status=finished anchors=31 sources=['manual'] top_nonmu=ep31 ch76 (manual) continue=77
+F that-time-i-got-reincarnated-as-a-slime total=None latest=140 status=finished anchors=90 sources=['manual'] top_nonmu=ep91 ch142 (manual) continue=143

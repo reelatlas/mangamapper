@@ -1,0 +1,6 @@
+uncited manual anchors 1236: names a batch 862, names a site in words 175, other 122, names a ruling 77
+uncited annotations 3491: research/names a batch 2964, ruling/names a batch 184, ruling/other 105, ruling/names a site in words 75, research/names a ruling 69, research/names a site in words 43, research/other 35, ruling/names a ruling 16
+sample A47 (Sean 2026-09-02): the tail of ch 190 is ep 113's; END stays 189. [A47 migrated 2026-09-02]
+sample A47 (Sean 2026-09-02): the tail of ch 216 is ep 123's; END stays 215. [A47 migrated 2026-09-02]
+sample research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): Meliodas departs; ep title = ch 310 title. fandom + Wikipedia
+sample research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): pulls ch-470 flashback out of order; 476 finishes in the finale (→479). 2 sources

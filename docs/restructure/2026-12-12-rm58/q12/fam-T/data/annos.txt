@@ -1,0 +1,8 @@
+kinds {'partial': 622, 'graft': 304, 'rearranged': 1081, 'divergence': 845, 'abridged': 245, 'side_story': 116, 'adopted': 122, 'loose_parallel': 85, 'side_source': 54, 'recap': 29, 'retconned': 17, 'chain_source': 14, 'unverified': 4}
+adopted by basis {'author': 60, 'community': 61, 'studio': 1}
+basis on non-adopted 0
+adopted rows by type {'canon': 121, 'mixed': 1}
+side_source rows by type {'filler': 41, 'canon': 10, 'mixed': 3}
+retconned rows by type {'filler': 17}
+unverified rows by type {'filler': 3, 'mixed': 1}
+annotation on no stored episode 29

@@ -1,0 +1,13 @@
+I17 prequel rows: 28 mirrored by a sequel row the other way: 28
+I17 prequel rows not mirrored: []
+I17 parent rows sample: [('colourful-bleach', 'bleach'), ('durarara-gaiden', 'durarara'), ('blue-exorcist-weekend-hero', 'blue-exorcist'), ('attack-on-titan-lost-girls', 'attack-on-titan'), ('one-piece-novel-mugiwara-stories', 'one-piece'), ('dragon-ball-episode-of-bardock', 'dragon-ball-z')]
+I17 pairs stored in both directions: 86 [('gto-great-teacher-onizuka', 'shounan-junai-gumi', ['prequel'], ['sequel']), ('the-prince-of-tennis', 'the-prince-of-tennis-national-tournament', ['sequel'], ['prequel']), ('fruits-basket', 'fruits-basket-2019', ['alternative'], ['remake']), ('hakyu-hoshin-engi', 'soul-hunter', ['alternative'], ['alternative'])]
+I17 pairs carrying more than one kind: 2 [(('clannad', 'clannad-after-story'), ['alternative', 'sequel']), (('clannad-after-story', 'clannad'), ['alternative', 'prequel'])]
+I36 sequel-linked pairs on one manga with a side unscoped: 1 [(30049, 'the-prince-of-tennis', 'the-prince-of-tennis-national-tournament', False, False)]
+I36 scoped series: ['berserk', 'berserk-2016', 'berserk-the-golden-age-arc-memorial-edition', 'bleach', 'bleach-thousand-year-blood-war', 'dragon-ball', 'dragon-ball-z', 'dragon-ball-z-kai', 'naruto', 'naruto-shippuden', 'ranking-of-kings', 'ranking-of-kings-the-treasure-chest-of-courage', 'to-love-ru-darkness']
+I46 anilist ids in more than one series' ledger: 32 [(101554, ['mobile-suit-gundam', 'mobile-suit-gundam-unicorn']), (103712, ['sailor-moon', 'sailor-moon-crystal']), (14837, ['dragon-ball-super', 'dragon-ball-z', 'dragon-ball-z-kai']), (20778, ['dragon-ball-super', 'dragon-ball-z', 'dragon-ball-z-kai']), (372, ['cardcaptor-sakura', 'cardcaptor-sakura-clear-card']), (10519, ['puella-magi-madoka-magica', 'steins-gate'])]
+I45 ledger rows with null kind: [('cells-at-work', 11.5, 'Heat Stress: If There Was Pocari Sweat', 'wiki'), ('the-heroic-legend-of-arslan', 25.2, 'Arslan Senki: Fuujin Ranbu (Season 2, 8 eps)', 'wiki'), ('high-school-dxd', 36.5, 'Holy Behind the Gymnasium (HERO Episode 0)', 'wiki')]
+I45 halo rows with null anilist_id: 0
+I45 standing by origin: {('wiki', None): 38, ('halo', 'filler'): 368, ('halo', None): 421, ('halo', 'canon'): 16, ('halo', 'mixed'): 10, ('wiki', 'canon'): 1}
+I45 labeled rows (display_label set): 0
+I13b one-row movie-format series: ['sword-art-online-progressive', 'yowamushi-pedal-spare-bike', 'koro-sensei-q', 'kurokos-basketball-extra-game', 'blue-lock-episode-nagi', 'ghost-in-the-shell-1995', 'jujutsu-kaisen-0']

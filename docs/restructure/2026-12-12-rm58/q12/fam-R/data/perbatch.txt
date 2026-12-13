@@ -1,0 +1,11 @@
+batch batch14 anchors=1032 aoc=2 end_ne_last_listed=60
+batch batch15 anchors=238 aoc=2 end_ne_last_listed=46
+batch batch16 anchors=38 end_ne_last_listed=3
+batch batch17 anchors=2100 aoc=7 end_ne_last_listed=44 lt2=314
+batch batch19 anchors=32 end_ne_last_listed=6
+batch batch20 anchors=471 end_ne_last_listed=44
+batch batch21 anchors=34 end_ne_last_listed=1
+batch batch22 anchors=10 end_ne_last_listed=2
+batch batch23 anchors=31 end_ne_last_listed=1
+batch batch24 anchors=101 end_ne_last_listed=71
+total anchors=4087 aoc=11 end_ne_last_listed=278 lt2=314

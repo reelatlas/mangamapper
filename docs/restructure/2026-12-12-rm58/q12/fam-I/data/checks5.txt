@@ -1,0 +1,4 @@
+I38 manga-family source with null manga_anilist_id: 2 ['the-beginning-after-the-end', 'dragon-ball-gt']
+I38 source_type counts: {'manga': 276, 'original': 39, 'visual_novel': 9, 'light_novel': 44, 'webtoon': 1, 'manhwa': 2, 'video_game': 4}
+I7 romaji title although AniList has an english title: 105 ['urusei-yatsura', 'magic-knight-rayearth-2026', 'dragon-ball-z', 'fate-apocrypha', 'tsugumomo', 'pluto', 'handa-kun', 'chainsaw-man']
+I45 made-in-abyss ledger rows: [(13.5, "Made in Abyss: Journey's Dawn", 'recap', 'filler', 'halo', None), (13.51, 'Made in Abyss: Wandering Twilight', 'recap', 'filler', 'halo', None), (13.52, 'Made in Abyss: Dawn of the Deep Soul', 'movie', 'canon', 'halo', None), (13.53, 'Made in Abyss: Mezameru Shinpi', 'movie', None, 'halo', None)]
