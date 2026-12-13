@@ -3410,13 +3410,13 @@ For a FINISHED manga with a known total, Wikipedia boundary rows past the total 
 
 ### V7 · Continua boundaries write absent-only
 
-A continua-derived volume boundary (continue-from volume's collected range) is written only when no boundary exists for that (manga, volume); an existing Wikipedia-staged boundary that disagrees is never overwritten — it files a count_mismatch flag ('verify which edition'). A continua pin with null volume writes no boundary.
+A continua-derived volume boundary (continue-from volume's collected range) is written only when no boundary exists for that (manga, volume); an existing Wikipedia-staged boundary that disagrees is never overwritten — it files a count_mismatch flag ('verify which edition'). A continua pin with null volume writes no boundary. The boundary is stored under source 'afg-continua', its own tier's name; volumes-backfill never deletes it, and a Wikipedia row at its volume is not written over it (a disagreeing one files the same flag).
 
-*Why:* Wikipedia and manual research stay co-verifiers; AFG's volume range is a cross-check, not the volume source (§12.52: ok_full 234→231 was a class shuffle, not a regression).
+*Why:* Wikipedia and manual research stay co-verifiers; AFG's volume range is a cross-check, not the volume source (§12.52: ok_full 234→231 was a class shuffle, not a regression). Amended 2026-12-12 (RM58 fix 2): the insert named no source, so the column default stored it as wikipedia and the next volumes-backfill deleted it with the Wikipedia rows.
 
 - ruled Sean 2026-08-23 (data-pipeline §10 'AFG continua source (Sean's full-source ruling 2026-08-23)' (boundaries clause); §12.52)
 - layer **writer**
-- enforced: [lib/anchors.ts#applyContinua](../scripts/ingest/lib/anchors.ts)
+- enforced: [lib/anchors.ts#applyContinua](../scripts/ingest/lib/anchors.ts) · [lib/anchors.ts#CONTINUA_BOUNDARY_SOURCE](../scripts/ingest/lib/anchors.ts) · [lib/anchors.ts#boundariesBesideHeld](../scripts/ingest/lib/anchors.ts) · [volumes-backfill.ts#boundariesBesideHeld](../scripts/ingest/volumes-backfill.ts)
 - **audit: none — automation backlog**
 - aliases: boundaries write absent-only, continua boundary write
 - see: V5, V6, V8, AFG continua source, invariant 7

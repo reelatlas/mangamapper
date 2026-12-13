@@ -245,12 +245,16 @@ export async function applyContinua(
       .eq('volume', continua.continueVolume)
       .maybeSingle();
     if (!existing) {
-      await db.from('volume_boundaries').insert({
+      // RM58 fix 2 (2026-12-12): stored under AFG's own name. Unnamed, the column's default stored it as 'wikipedia' and
+      // the next volumes-backfill deleted it with the Wikipedia rows; volumes-backfill now leaves it (boundariesBesideHeld)
+      const { error: bErr } = await db.from('volume_boundaries').insert({
         manga_anilist_id: s.manga_anilist_id,
         volume: continua.continueVolume,
         chapter_start: continua.volumeStart,
         chapter_end: continua.volumeEnd,
+        source: CONTINUA_BOUNDARY_SOURCE,
       });
+      if (bErr) throw new Error(`applyContinua(${s.id}) boundary: ${bErr.message}`);
     } else if (existing.chapter_start !== continua.volumeStart || existing.chapter_end !== continua.volumeEnd) {
       await fileFlagOnce(runId, s.id, 'afg', 'count_mismatch', {
         volume: continua.continueVolume,
@@ -261,6 +265,25 @@ export async function applyContinua(
     }
   }
   return 'applied';
+}
+
+/** the source name of a volume boundary applyContinua writes — the anchor tier's own name (P8's derivation tiers) */
+export const CONTINUA_BOUNDARY_SOURCE = 'afg-continua';
+type Bound = { volume: number; chapter_start: number; chapter_end: number | null };
+
+/** RM58 fix 2: what volumes-backfill inserts beside the rows it does not own. A row of another source (research, the AFG
+ *  continua) holds its volume: Wikipedia's row there is not inserted (the primary key allows one), and a Wikipedia row
+ *  that disagrees with it is returned to be flagged — sources verify each other, neither deletes the other (V7). */
+export function boundariesBesideHeld<T extends Bound>(wiki: readonly T[], held: readonly (Bound & { source: string })[]): { insert: T[]; disagree: { wiki: T; held: Bound & { source: string } }[] } {
+  const byVol = new Map(held.map((h) => [Number(h.volume), h]));
+  const insert: T[] = [];
+  const disagree: { wiki: T; held: Bound & { source: string } }[] = [];
+  for (const w of wiki) {
+    const h = byVol.get(Number(w.volume));
+    if (!h) insert.push(w);
+    else if (Number(h.chapter_start) !== Number(w.chapter_start) || (h.chapter_end == null ? null : Number(h.chapter_end)) !== (w.chapter_end == null ? null : Number(w.chapter_end))) disagree.push({ wiki: w, held: h });
+  }
+  return { insert, disagree };
 }
 
 // New anchors reaching this far past the last known volume boundary mean the

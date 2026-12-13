@@ -313,3 +313,10 @@ Tidied: 2026-12-12 at 64359d6e, since the last (fixed 4, for Sean 0, logged 0; R
 Audited: 2026-12-12 at 1be9b45f, through "2026-12-12: Offline is its own state, and loads by itself when back" (five entries, read by a blind checker against all 17 homes their Promoted lines name: 15 held, 2 in part, filled in 1be9b45f; the seven pieces since the last audit ruled from `upkeep.py --pieces`: four lessons, three rules followed, kit F71, F73 and F145, and F154)
 
 Tidied: 2026-12-12 at 840f5041, since the last (fixed 0, for Sean 0, logged 1; RM63 reached Done, a data pass with no code change: the five docs it wrote read, RM67 logged)
+
+### 2026-12-12: A row given its own source name must also be given room beside the rows it shares a key with
+
+- The AFG continua's volume boundary named no source, so the column's default stored it as `wikipedia` and `volumes-backfill` deleted it with the Wikipedia rows (RM58 fix 2). Naming it `afg-continua` alone would have broken the backfill worse: the table's key is (manga, volume), so the first Wikipedia list that reached that volume would fail its insert after the delete had run, leaving the manga with no Wikipedia boundaries at all.
+- What I do now: when a writer's rows get their own source, I read every other writer that deletes and reinserts the same key, and make it skip the rows it does not own (`boundariesBesideHeld`), a disagreement flagged.
+
+**Promoted:** `scripts/ingest/lib/anchors.ts#boundariesBesideHeld`, `scripts/ingest/volumes-backfill.ts`, V7 (amended 2026-12-12).

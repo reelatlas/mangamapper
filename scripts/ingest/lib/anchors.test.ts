@@ -14,7 +14,7 @@ import type { AfgEpisode } from './afg';
 vi.mock('./db', () => ({ db: {}, fileFlag: vi.fn(), fileFlagOnce: vi.fn(), selectAll: vi.fn(async () => []) }));
 
 const { deriveAnchors } = await import('./afg');
-const { planAnchorSync, isRearrangementAnchor, flagsNoLongerHolding, heldFlagNeeded, AFG_MISALIGNED_NOTE, ANCHORS_HELD, ANCHORS_REMOVED } = await import('./anchors');
+const { planAnchorSync, isRearrangementAnchor, flagsNoLongerHolding, heldFlagNeeded, boundariesBesideHeld, AFG_MISALIGNED_NOTE, ANCHORS_HELD, ANCHORS_REMOVED, CONTINUA_BOUNDARY_SOURCE } = await import('./anchors');
 
 type Fixture = {
   page: AfgEpisode[];
@@ -122,5 +122,28 @@ describe('G1 as amended / call 8: a writer resolves only the flags whose conditi
     expect(heldFlagNeeded([{ id: 1, kind: 'large_diff', detail: { condition: ANCHORS_HELD, episodes: [5] } }], tested.held)).toBe(false);
     expect(heldFlagNeeded([{ id: 1, kind: 'large_diff', detail: { condition: ANCHORS_HELD, episodes: [5, 6] } }], tested.held)).toBe(true);
     expect(heldFlagNeeded([], [])).toBe(false);
+  });
+});
+
+describe('RM58 fix 2: an AFG continua boundary is stored as AFG\'s, and volumes-backfill leaves it', () => {
+  const wiki = [
+    { volume: 1, chapter_start: 1, chapter_end: 8, source: 'wikipedia' },
+    { volume: 2, chapter_start: 9, chapter_end: 17, source: 'wikipedia' },
+    { volume: 3, chapter_start: 18, chapter_end: null, source: 'wikipedia' },
+  ];
+  it('the continua writes under its own name, never the column default', () => {
+    expect(CONTINUA_BOUNDARY_SOURCE).toBe('afg-continua');
+    expect(CONTINUA_BOUNDARY_SOURCE).not.toBe('wikipedia');
+  });
+  it('a volume the continua holds is not overwritten: an agreeing Wikipedia row is skipped, a disagreeing one is returned to flag', () => {
+    const agree = boundariesBesideHeld(wiki, [{ volume: 2, chapter_start: 9, chapter_end: 17, source: 'afg-continua' }]);
+    expect(agree.insert.map((r) => r.volume)).toEqual([1, 3]);
+    expect(agree.disagree).toEqual([]);
+    const differ = boundariesBesideHeld(wiki, [{ volume: 3, chapter_start: 18, chapter_end: 26, source: 'afg-continua' }]);
+    expect(differ.insert.map((r) => r.volume)).toEqual([1, 2]);
+    expect(differ.disagree.map((d) => [d.wiki.volume, d.held.source])).toEqual([[3, 'afg-continua']]);
+  });
+  it('with nothing held, every Wikipedia row is inserted', () => {
+    expect(boundariesBesideHeld(wiki, []).insert).toEqual(wiki);
   });
 });
