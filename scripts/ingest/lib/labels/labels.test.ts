@@ -1,0 +1,185 @@
+// The labels registry held to the frozen baseline of 2026-12-13 (RM58 wave 4b stage 1):
+// the words are Sean's, so a record that drifts from the baseline fails here until
+// the baseline itself is moved on his word.
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { describe, expect, it } from 'vitest';
+import { LABEL_QUESTIONS, OUTSIDE, columns, isKnown, question, resolveStored, valueOf } from './index';
+
+// vitest runs from the repo root (vite.config.ts); the test environment's import.meta.url is not a file URL
+const BASE = resolve(process.cwd(), 'scripts/ingest/lib/labels/baseline/2026-12-13');
+type SeedQuestion = { block: string; name: string; many: string; answers: string; said?: string; values: [string, string, string][] };
+type Seed = { retired_since: [string, string, string][]; questions: SeedQuestion[] };
+type MapTarget = { question: string; value: string; n: number; who: string; how: string };
+type MapLine = { word: string; stored: string | null; n: number; targets: MapTarget[]; who: string };
+const SEED: Seed = JSON.parse(readFileSync(resolve(BASE, 'structure.json'), 'utf8'));
+const MAP: MapLine[] = readFileSync(resolve(BASE, 'map.jsonl'), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l));
+
+const TABLES: Record<string, string> = { episodes: 'episodes', annotations: 'episode_annotations', anchors: 'chapter_anchors', series: 'series', components: 'series_components', works: 'watch_order_entries', relations: 'series_relations', correspondence: 'episode_correspondence', arcs: 'series_arcs', boundaries: 'volume_boundaries' };
+const snake = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '');
+const SAMPLE_JOINED = 'SIDE_STORY/SEQUEL';
+const where = (line: MapLine) => {
+  const [short, column] = line.stored!.split('.');
+  const key = line.word === 'nothing set' ? null : line.word === 'several joined' ? SAMPLE_JOINED : line.word;
+  return { table: TABLES[short], column, key };
+};
+const RETIRED_IN_MAP = MAP.filter((l) => l.targets.some((t) => t.question === 'Retired'));
+const sortT = (ts: { question: string; value: string }[]) => [...ts].sort((a, b) => `${a.question}/${a.value}`.localeCompare(`${b.question}/${b.value}`));
+
+describe('the registry against structure.json', () => {
+  it('has every question, with its name, question, block, many and said', () => {
+    // the registry is by block; the seed adds call 8's question at its end
+    expect(LABEL_QUESTIONS.map((q) => q.name).sort()).toEqual(SEED.questions.map((q) => q.name).sort());
+    for (const s of SEED.questions) {
+      const q = question(snake(s.name));
+      expect(q, s.name).toBeDefined();
+      expect([q!.name, q!.asks, q!.block, q!.many, q!.said]).toEqual([s.name, s.answers, s.block, s.many, s.said]);
+    }
+  });
+
+  it('has every value, with its label, meaning and where it was agreed, character for character', () => {
+    for (const s of SEED.questions) {
+      const live = question(snake(s.name))!.values.filter((v) => v.status !== 'retired');
+      expect(live.map((v) => [v.label, v.means, v.agreedAt]), s.name).toEqual(s.values);
+      for (const v of live) expect(v.key).toBe(snake(v.label));
+    }
+  });
+
+  it('has no record the baseline lacks: every retired value is in retired_since or a Retired row of the map', () => {
+    const allowed = new Set([...SEED.retired_since.map(([q, w]) => `${snake(q)}/${snake(w)}`)]);
+    for (const l of RETIRED_IN_MAP) {
+      const { table, column } = where(l);
+      const home = LABEL_QUESTIONS.find((q) => q.values.some((v) => v.status !== 'retired' && v.stored.some((s) => s.table === table && s.column === column)))!;
+      allowed.add(`${home.id}/${snake(l.word)}`);
+    }
+    const retired = LABEL_QUESTIONS.flatMap((q) => q.values.filter((v) => v.status === 'retired').map((v) => `${q.id}/${v.key}`));
+    expect(retired.sort()).toEqual([...allowed].sort());
+  });
+
+  it('keeps the words of retired_since retired, with their reason', () => {
+    for (const [q, w, reason] of SEED.retired_since) {
+      const v = valueOf(snake(q), snake(w))!;
+      expect(v.label).toBe(w);
+      expect(v.status).toBe('retired');
+      expect(`${v.agreedAt}: ${v.note}`).toBe(reason);
+    }
+  });
+
+  it('names a successor that is a value of the registry', () => {
+    const withSuccessor = LABEL_QUESTIONS.flatMap((q) => q.values.filter((v) => v.successor));
+    expect(withSuccessor.map((v) => v.key)).toEqual(['manga_only']);
+    for (const v of withSuccessor) expect(valueOf(v.successor!.question, v.successor!.key)?.status).not.toBe('retired');
+    expect(valueOf('a_parallel_telling_an_episode', 'manga_only')!.successor).toEqual({ question: 'a_parallel_telling_an_arc', key: 'manga_alone' });
+  });
+});
+
+describe('the registry against map.jsonl', () => {
+  it.each(MAP.map((l, i) => [i + 1, l] as const).filter(([, l]) => l.stored))('line %i resolves to what the map says', (_n, line) => {
+    const { table, column, key } = where(line);
+    const r = resolveStored(table, column, key);
+    const qs = new Set(line.targets.map((t) => t.question));
+    if (qs.has('Left empty')) return expect(r).toEqual({ kind: 'left_empty' });
+    if (qs.has("AniList's own words")) return expect(r).toEqual({ kind: 'kept' });
+    if (qs.has('Retired')) return expect(r).toEqual({ kind: 'retired' });
+    const targets = line.targets.flatMap((t) => t.value.split(' or ').map((label) => ({ question: snake(t.question), value: snake(label) })));
+    expect(r.kind).toBe('lands');
+    if (r.kind !== 'lands') return;
+    expect(sortT(r.targets)).toEqual(sortT(targets));
+    expect(r.who).toBe(line.who);
+  });
+
+  it('records every word used only in rulings on the value the map names', () => {
+    for (const line of MAP.filter((l) => !l.stored)) {
+      for (const t of line.targets) {
+        const v = valueOf(snake(t.question), snake(t.value))!;
+        expect(v.ruled?.find((r) => r.word === line.word), line.word).toMatchObject({ who: t.who });
+      }
+    }
+  });
+
+  it('holds no stored word the map does not have', () => {
+    const inMap = new Set(MAP.filter((l) => l.stored).map((l) => { const w = where(l); return `${w.table}.${w.column}=${l.word === 'several joined' ? '/' : w.key}`; }));
+    for (const q of LABEL_QUESTIONS) for (const v of q.values) for (const s of v.stored) expect(inMap.has(`${s.table}.${s.column}=${s.key}`), `${q.id}/${v.key}: ${s.table}.${s.column}=${s.key}`).toBe(true);
+    for (const o of OUTSIDE) expect(inMap.has(`${o.table}.${o.column}=${o.joinedBy ?? o.key}`)).toBe(true);
+  });
+
+  it('covers exactly the columns the map names', () => {
+    expect(columns()).toEqual([...new Set(MAP.filter((l) => l.stored).map((l) => { const w = where(l); return `${w.table}.${w.column}`; }))].sort());
+  });
+});
+
+describe('the records themselves', () => {
+  it('keeps keys unique within a question and ids across questions', () => {
+    const ids = LABEL_QUESTIONS.map((q) => q.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    for (const q of LABEL_QUESTIONS) {
+      expect(q.id).toBe(snake(q.name));
+      const keys = q.values.map((v) => v.key);
+      expect(new Set(keys).size, q.id).toBe(keys.length);
+    }
+  });
+
+  it('asks every question as a question', () => {
+    for (const q of LABEL_QUESTIONS) expect(q.asks.endsWith('?'), q.id).toBe(true);
+  });
+
+  it('calls a value in use exactly when a stored word lands on it today', () => {
+    for (const q of LABEL_QUESTIONS) for (const v of q.values) if (v.status !== 'retired') expect(v.status, `${q.id}/${v.key}`).toBe(v.stored.length ? 'in_use' : 'agreed');
+  });
+
+  it('derives a key from its label', () => {
+    expect(valueOf('accepted_as_canon', 'accepted_by_the_author')?.label).toBe('Accepted, by the author');
+    expect(valueOf('series_relation', 'spin_off')?.label).toBe('Spin-off');
+    expect(valueOf('format', 'tv_short')?.label).toBe('TV short');
+    expect(question('the_anime_s_run')?.name).toBe("The anime's run");
+  });
+});
+
+describe('resolveStored', () => {
+  it('reads one stored word by its column', () => {
+    expect(resolveStored('episodes', 'format', 'recap')).toEqual({ kind: 'lands', targets: [{ question: 'format', value: 'recap' }], who: 'rule' });
+    expect(resolveStored('episode_annotations', 'kind', 'recap')).toEqual({ kind: 'lands', targets: [{ question: 'from', value: 'recap_of_earlier_episodes' }], who: 'rule' });
+    expect(resolveStored('chapter_anchors', 'source', 'manual')).toEqual({ kind: 'lands', targets: [{ question: 'certainty', value: 'researched' }, { question: 'certainty', value: 'ruled' }], who: 'rule' });
+    expect(resolveStored('episodes', 'minted_by', 'manual')).toEqual({ kind: 'lands', targets: [{ question: 'certainty', value: 'ruled' }], who: 'rule' });
+  });
+
+  it('reads a null as nothing set, by its column', () => {
+    expect(resolveStored('episodes', 'format', null)).toEqual({ kind: 'lands', targets: [{ question: 'format', value: 'not_known_yet' }], who: 'rule' });
+    expect(resolveStored('series', 'source_relation', undefined)).toEqual({ kind: 'lands', targets: [{ question: 'relation_to_its_source', value: 'anime_first' }], who: 'rule' });
+    expect(resolveStored('chapter_anchors', 'continue_kind', null)).toEqual({ kind: 'left_empty' });
+    expect(resolveStored('episodes', 'type', null)).toEqual({ kind: 'unknown' });
+  });
+
+  it('reads the retired words, the kept words and several joined', () => {
+    expect(resolveStored('chapter_anchors', 'continue_kind', 'parity')).toEqual({ kind: 'retired' });
+    expect(resolveStored('episode_correspondence', 'alignment', 'manga_only')).toEqual({ kind: 'retired' });
+    expect(resolveStored('watch_order_entries', 'relation', 'SEQUEL')).toEqual({ kind: 'kept' });
+    expect(resolveStored('watch_order_entries', 'relation', 'SEQUEL/PREQUEL')).toEqual({ kind: 'kept' });
+  });
+
+  it('carries the strongest who of a split word', () => {
+    expect(resolveStored('series', 'manga_status', 'none')).toMatchObject({ kind: 'lands', who: 'fix' });
+    expect(resolveStored('episode_annotations', 'kind', 'divergence')).toMatchObject({ kind: 'lands', who: 'look' });
+  });
+
+  it('calls a stored word the map does not have unknown', () => {
+    expect(resolveStored('episodes', 'format', 'ona')).toEqual({ kind: 'unknown' });
+    expect(resolveStored('episode_annotations', 'kind', 'tv')).toEqual({ kind: 'unknown' });
+    expect(resolveStored('watch_order_entries', 'relation', 'ADAPTATION')).toEqual({ kind: 'unknown' });
+    expect(resolveStored('series', 'source_type', 'other')).toEqual({ kind: 'unknown' });
+    expect(resolveStored('series', 'no_such_column', 'manga')).toEqual({ kind: 'unknown' });
+    expect(resolveStored('episodes', 'type', 'Canon')).toEqual({ kind: 'unknown' });
+  });
+
+  it('isKnown follows it', () => {
+    expect(isKnown('episodes', 'type', 'canon')).toBe(true);
+    expect(isKnown('series_arcs', 'kind', 'side_source')).toBe(true);
+    expect(isKnown('series_arcs', 'kind', 'divergent')).toBe(false);
+  });
+
+  it('question and valueOf return nothing for a name no record has', () => {
+    expect(question('nope')).toBeUndefined();
+    expect(valueOf('format', 'nope')).toBeUndefined();
+    expect(valueOf('nope', 'tv')).toBeUndefined();
+  });
+});

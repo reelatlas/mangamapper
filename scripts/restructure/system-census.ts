@@ -55,7 +55,7 @@ run('one-hop-check', ['scripts/restructure/one-hop-check.ts']);
 }
 
 // 6. generated docs not stale
-for (const [label, script, out] of [['rules.md', 'scripts/restructure/gen-docs.ts', 'docs/rules.md'], ['rulings.md', 'scripts/restructure/gen-rulings.ts', 'docs/rulings.md']] as const) {
+for (const [label, script, out] of [['rules.md', 'scripts/restructure/gen-docs.ts', 'docs/rules.md'], ['rulings.md', 'scripts/restructure/gen-rulings.ts', 'docs/rulings.md'], ['labels.md', 'scripts/restructure/gen-labels.ts', 'docs/labels.md']] as const) {
   const before = readFileSync(join(ROOT, out), 'utf8');
   const r = spawnSync('npx', ['tsx', script], { cwd: ROOT, encoding: 'utf8' });
   const after = readFileSync(join(ROOT, out), 'utf8');
