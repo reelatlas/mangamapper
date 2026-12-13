@@ -319,39 +319,51 @@ Tidied: 2026-12-12 at 840f5041, since the last (fixed 0, for Sean 0, logged 1; R
 - Lane B's migration carried an earlier timestamp than lane D's, which had been applied an hour before: `supabase db push --remote` answered "Found local migration files to be inserted before the last migration on remote database" and applied nothing; its dry run printed no list, which read as "nothing to apply" until the constraint was read back unchanged.
 - What I do now: after a push of migrations I read the thing the migration changes (the constraint, the function), never the command's quiet; a migration dated before the last applied goes with `--include-all`, dry run first.
 
-**Promoted:** `.claude/skills/consolidate/SKILL.md` §2 (the order of a deploy, `--include-all`); kit: pending.
+**Promoted:** `.claude/skills/consolidate/SKILL.md` §2 (the order of a deploy, `--include-all`); the kit's `practices/pitfalls.md` ▸ supabase (kit:K166, new, holds the rule; kit:K119 only gains that the first writes to a hosted project under CLI 3 ran).
 
 ### 2026-12-13: The lib's hash reads its test files, so a test edit after a build makes every bundle stale
 
 - I fixed one line of a test under `scripts/ingest/lib/` after rebuilding the bundles; the system census then failed "edge bundles: lib-hash STALE" though no bundle's code had changed.
 - What I do now: the bundles are rebuilt last, after every edit under `lib/`, tests included, and the system census is run before a deploy.
 
-**Promoted:** `docs/restructure/2026-12-12-rm58/wave4.md` ▸ "The deploy" (the order); project only.
+**Promoted:** `.claude/skills/consolidate/SKILL.md` §2 ("The bundles are rebuilt last"); the run's order is `docs/restructure/2026-12-12-rm58/wave4.md` ▸ "As it ran" (the bullet "The deploy"); project only.
 
 ### 2026-12-12: A file tracked for the first time passes the gate before it is added
 
 - The page's template held an unfilled style marker; the shape check reads tracked pages only, so the gate passed with the file untracked and the commit `27175f73` landed red, found by the next gate.
 - What I do now: `git add` comes before the gate, so the gate reads the tree the commit will hold.
 
-**Promoted:** `docs/restructure/2026-12-12-rm58/wave4.md` ▸ "What the briefs got wrong"; kit: pending.
+**Promoted:** the kit's `practices/testing-gates-and-shipping.md` ▸ The gate (kit:T52, refined: a new file is staged before a gate that reads tracked files); the fault as it happened is `docs/restructure/2026-12-12-rm58/wave4.md` ▸ "As it ran" (the bullet "What the briefs got wrong").
 
 ### 2026-12-12: A census class read a column its select never asked for
 
 - `anchor_note_repeated` checked `a.note` on rows from `selectAll<any>('chapter_anchors', '…')`, and that select did not name `note`: every note read as undefined, so the class could not fire on any row, and the `any` kept the type check quiet (RM58 fix 6c, found while widening the check from manual anchors with a start to every anchor). The select now names `note`, and a case reads the census's own select for it.
 - What I do now: a census check moves into a typed function in `lib/`, and a case beside it reads that the census's select names every column the check reads.
 
-**Promoted:** `scripts/ingest/lib/census-checks.ts` (`anchorNotesRepeated`) and its case "the census selects the note it checks" in `scripts/ingest/lib/census-checks.test.ts`; kit: pending.
+**Promoted:** `scripts/ingest/lib/census-checks.ts` (`anchorNotesRepeated`) and its case "the census selects the note it checks" in `scripts/ingest/lib/census-checks.test.ts`; the kit's `practices/testing-gates-and-shipping.md` ▸ Proof reads the thing itself (kit:T18, refined).
 
 ### 2026-12-12: A row given its own source name must also be given room beside the rows it shares a key with
 
 - The AFG continua's volume boundary named no source, so the column's default stored it as `wikipedia` and `volumes-backfill` deleted it with the Wikipedia rows (RM58 fix 2). Naming it `afg-continua` alone would have broken the backfill worse: the table's key is (manga, volume), so the first Wikipedia list that reached that volume would fail its insert after the delete had run, leaving the manga with no Wikipedia boundaries at all.
 - What I do now: when a writer's rows get their own source, I read every other writer that deletes and reinserts the same key, and make it skip the rows it does not own (`boundariesBesideHeld`), a disagreement flagged.
 
-**Promoted:** `scripts/ingest/lib/anchors.ts#boundariesBesideHeld`, `scripts/ingest/volumes-backfill.ts`, V7 (amended 2026-12-12).
+**Promoted:** `.claude/skills/apply-batch/SKILL.md` ▸ "Traps this pipeline has actually hit" (the step: read every other writer on the key); the mechanism is `scripts/ingest/lib/anchors.ts#boundariesBesideHeld` in `scripts/ingest/volumes-backfill.ts`, and V7 (amended 2026-12-12) holds the outcome.
 
 ### 2026-12-12: A flag deduped by key and kind is hidden by any other flag of that kind
 
 - `fileFlagOnce` files nothing while any open flag of the same series key and kind exists. Once `syncAnchors` stopped dismissing every open afg flag (RM58 call 8), an open continua `count_mismatch` on a slug that is also the series id would have hidden a new misalignment flag, and the volumes-staleness flag on `manga:<id>` would have hidden a boundary disagreement (the blind check of lane B, round 2).
 - What I do now: a flag a writer must not lose carries a `condition` in its detail and is filed through `fileFlagByCondition`, which dedupes on the condition as well.
 
-**Promoted:** `scripts/ingest/lib/anchors.ts#fileFlagByCondition`, `scripts/ingest/volumes-backfill.ts`, A48 and V7.
+**Promoted:** `.claude/skills/apply-batch/SKILL.md` ▸ "Traps this pipeline has actually hit" ("A flag a writer must not lose is filed by its condition"); the mechanism is `scripts/ingest/lib/anchors.ts#fileFlagByCondition`, used under A48 and V7.
+
+### 2026-12-13: What RM58's briefs got wrong, carried to the kit in one check-in
+
+- Three runs of RM58 (waves 1 to 3, wave 4a, question 12) each closed with a list of what its briefs got wrong, kept in the run's own doc: `docs/restructure/2026-12-12-rm58/README.md` (wave 1), `wave4.md`, `ANSWERS12.md`, and the cross-check step in `q12.md` ▸ "As it ran". Five were new to the kit: a reading wave reads a frozen copy while anything merges; a sample a figure rests on is listed in its rows file; the builders' lane table is read against the files each piece touches; a run's kept scripts sit outside lint; a claim on a gatherer's own ground is put back to that gatherer before a checker is spent.
+- Three the kit already held and the briefs did not act on: a list of words tried on a sample first (16 census classes and 1,533 citations came back with no word), a worktree's missing ignored files, a command handed to every worker run once by the session first.
+- Left here as history: the reader's User-Agent with no version or contact (ended by `scripts/ingest/lib/request.ts` and `tools/fetch.mjs`, RM58 call 10), and the privacy hook met by a search across the ingest lib (a command each for four workers).
+- What I do now: a brief is written with the kit's `skills/orchestrate/briefs.md` open and read against it before it is sent.
+
+**Promoted:** the kit's `skills/orchestrate/briefs.md` ▸ What briefs got wrong (three new bullets, three origins added), `skills/orchestrate/SKILL.md` ▸ 2. Roles (the claim put back to its gatherer) and ▸ 4. Handoffs (kept scripts outside lint); claude-kit 1a92852.
+
+Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wrong, carried to the kit in one check-in" (seven entries, read by a blind checker against the 21 homes their Promoted lines name: 14 held, 7 in part, each filled or its line corrected in the commit that wrote this mark: two named headings that were bullets, the step behind two fixes written into the apply's traps, the bundle order into the consolidate skill. The 32 pieces since the last audit ruled from `upkeep.py --pieces`, by wave 4a's lanes: lessons, the entries above (lane B's flag and boundary fixes, the census's select, the migration's date, the lib's hash, the untracked file); rules followed, lane B's held-and-flagged anchors and the roster's dry run (kit:T46, a writer shows what it would change), the census that only reads (`P5`), the continue kind's healer (`C6`), the latest chapter in its ruled space (`N23`, `N26`); nothing, where the piece is a ruling of mine recorded in `ANSWERS.md`: the request function with my contact (call 10), V1 without sign-in or library, the functions' retries and run names)
+
