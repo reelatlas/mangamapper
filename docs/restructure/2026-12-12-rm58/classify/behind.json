@@ -1,0 +1,125 @@
+{
+ "read": "2026-12-13",
+ "episodes": 20365,
+ "pins_in_force": 902,
+ "pins_with_no_stored_episode": 0,
+ "buckets": [
+  {
+   "what": "a list's label alone, nothing recorded of what the episode is made of",
+   "episodes": 17123,
+   "by_stored_type": {
+    "canon": 13703,
+    "mixed": 589,
+    "filler": 2831
+   }
+  },
+  {
+   "what": "undecided today: default_only",
+   "episodes": 1904,
+   "by_stored_type": {
+    "canon": 1904
+   }
+  },
+  {
+   "what": "a ruling of mine: the table works out the same type",
+   "episodes": 715,
+   "by_stored_type": {
+    "filler": 445,
+    "canon": 245,
+    "mixed": 25
+   }
+  },
+  {
+   "what": "undecided today: sources_split",
+   "episodes": 194,
+   "by_stored_type": {
+    "mixed": 192,
+    "filler": 2
+   }
+  },
+  {
+   "what": "a ruling of mine: the reason leaves a needed fact unsaid",
+   "episodes": 133,
+   "by_stored_type": {
+    "canon": 14,
+    "mixed": 87,
+    "filler": 32
+   }
+  },
+  {
+   "what": "undecided today: word_missing",
+   "episodes": 74,
+   "by_stored_type": {
+    "mixed": 60,
+    "filler": 7,
+    "canon": 7
+   }
+  },
+  {
+   "what": "undecided today: no_rule",
+   "episodes": 70,
+   "by_stored_type": {
+    "mixed": 70
+   }
+  },
+  {
+   "what": "undecided today: fact_missing",
+   "episodes": 59,
+   "by_stored_type": {
+    "filler": 39,
+    "canon": 13,
+    "mixed": 7
+   }
+  },
+  {
+   "what": "undecided today: rules_collide",
+   "episodes": 27,
+   "by_stored_type": {
+    "canon": 21,
+    "mixed": 6
+   }
+  },
+  {
+   "what": "a ruling of mine: the table differs",
+   "episodes": 24,
+   "by_stored_type": {
+    "mixed": 11,
+    "filler": 9,
+    "canon": 4
+   }
+  },
+  {
+   "what": "a ruling of mine: a confirmation with no content",
+   "episodes": 23,
+   "by_stored_type": {
+    "canon": 17,
+    "mixed": 2,
+    "filler": 4
+   }
+  },
+  {
+   "what": "undecided today: stored_fault",
+   "episodes": 8,
+   "by_stored_type": {
+    "filler": 1,
+    "canon": 2,
+    "mixed": 5
+   }
+  },
+  {
+   "what": "a ruling of mine: no row of the table covers it",
+   "episodes": 7,
+   "by_stored_type": {
+    "filler": 6,
+    "mixed": 1
+   }
+  },
+  {
+   "what": "undecided today: other",
+   "episodes": 4,
+   "by_stored_type": {
+    "filler": 4
+   }
+  }
+ ]
+}

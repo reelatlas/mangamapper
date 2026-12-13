@@ -1,0 +1,7 @@
+Output of TOOLS/fetch.mjs for the two pages that did not answer 200, 2026-12-13 (copied as printed):
+== jawiki-anime-original.html
+refused 404 https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB
+exit 3
+== dcw-filler.html
+refused 404 https://www.detectiveconanworld.com/wiki/Filler
+exit 3

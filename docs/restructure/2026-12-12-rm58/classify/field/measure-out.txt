@@ -1,0 +1,8 @@
+Bleach Wiki Episodes page (fandom-bleach-Filler.json): episode-type marks in the episode tables (the legend is not matched)
+Normal: 189
+Expansion: 57
+Filler: 160
+Omake: 0
+Recap: 1
+Wikipedia Naruto: Shippuden season 20, table column heads: No.overall | No. inseason | Title | Directed by | Written by | Animation directed by | Original release date | English air date (the first 8; the rest are home-video tables and a navbox)
+Wikipedia Naruto: Shippuden season 20, mentions of anime original, filler or non-canon in the whole page: 1

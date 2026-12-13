@@ -1,0 +1,24 @@
+{"words": "sliver / SLIVER", "measures": "a source fragment too small to count toward the type (a page, a beat, a hook)", "count": 22, "examples": ["e108 ep 3", "e109 ep 68", "e124 ep 86"]}
+{"words": "zero chapters / no page / no act, beat or page", "measures": "an absence of source material", "count": 14, "examples": ["e44 ep 130,132,133…", "e44 ep 131,134,135…", "e30 ep 28"]}
+{"words": "~N minutes / ~N s / NmNNs", "measures": "runtime in minutes or seconds", "count": 10, "examples": ["e71 ep 10", "e108 ep 3", "e109 ep 68"]}
+{"words": "N pages / one page / page counts", "measures": "how many manga pages a part is", "count": 10, "examples": ["e108 ep 3", "e124 ep 67", "e124 ep 88"]}
+{"words": "weightless / no weight / counts for nothing", "measures": "a part that counts for nothing in the standing (a recap, a sliver)", "count": 9, "examples": ["e143 ep 55", "e143 ep 56", "e90 ep 66"]}
+{"words": "duplicate / already animated / adapted properly later", "measures": "material another episode adapts too", "count": 9, "examples": ["e108 ep 3", "e109 ep 68", "e124 ep 86"]}
+{"words": "closing scene / closing hook / cold open / bookend / opening", "measures": "where in the episode a part sits", "count": 8, "examples": ["e65 ep 56", "e109 ep 68", "e40 ep 256"]}
+{"words": "significant / SIGNIFICANT", "measures": "a source share that counts toward the type", "count": 7, "examples": ["e124 ep 67", "e124 ep 85", "e60 ep 16,17"]}
+{"words": "sole adaptation / only adaptation / first-time / NO other episode", "measures": "material only this episode adapts", "count": 7, "examples": ["e111 ep 246", "e127 ep 69", "e99 ep 18"]}
+{"words": "story-carrying / carries", "measures": "whether a part carries the episode's own story", "count": 6, "examples": ["e108 ep 3", "e124 ep 85", "e124 ep 88"]}
+{"words": "half / first half / second half / back half", "measures": "a share of the runtime by halves", "count": 6, "examples": ["e71 ep 10", "e111 ep 246", "e127 ep 69"]}
+{"words": "remainder / the rest", "measures": "what is left once the source segments are taken out", "count": 6, "examples": ["e108 ep 3", "e109 ep 68", "e90 ep 66"]}
+{"words": "recap / clip-show / montage", "measures": "a part that retells or reshows earlier material", "count": 6, "examples": ["e71 ep 10", "e30 ep 40", "e75 ep 13"]}
+{"words": "echo / loose_parallel", "measures": "a loose thread of the source with no adapted page", "count": 5, "examples": ["e30 ep 37", "e30 ep 40", "e1 ep 75"]}
+{"words": "in full / the whole chapter", "measures": "a whole chapter adapted", "count": 4, "examples": ["e124 ep 88", "e60 ep 78", "e116 ep 195"]}
+{"words": "padding / padded", "measures": "studio material that pads a source beat", "count": 3, "examples": ["e60 ep 16,17", "e116 ep 195", "e117 ep 418,419,420"]}
+{"words": "framing / frame", "measures": "studio material around a source part", "count": 3, "examples": ["e65 ep 56", "e31 ep 6", "e150 ep 17"]}
+{"words": "substantial", "measures": "the size of a source share, said as enough to count", "count": 2, "examples": ["e113 ep 93", "e15 ep 167,168"]}
+{"words": "premise and spine / the episode's JOB", "measures": "the role a part plays in the episode's plot", "count": 2, "examples": ["e121 ep 79", "e117 ep 418,419,420"]}
+{"words": "a third of the episode", "measures": "a share of the runtime by thirds", "count": 1, "examples": ["e113 ep 93"]}
+{"words": "% of the body", "measures": "runtime as a percent of the episode body", "count": 1, "examples": ["e116 ep 195"]}
+{"words": "past the sliver line", "measures": "a page count measured against the sliver threshold", "count": 1, "examples": ["e40 ep 256"]}
+{"words": "a real share, not a sliver", "measures": "a share large enough to count", "count": 1, "examples": ["e83 ep 9"]}
+{"words": "a significant share of each episode", "measures": "a share of the episode, no unit", "count": 1, "examples": ["e60 ep 16,17"]}

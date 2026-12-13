@@ -1,0 +1,10 @@
+replay: afg lane, stored type differs: 23
+replay: afg lane, stored type equal: 1553
+replay: afl lane, stored type equal: 16243
+replay: default lane, stored type differs: 8
+replay: default lane, stored type equal: 1636
+replay: pin lane, stored type equal: 902
+replay: 31 rows where the stored type is not what the chain gives, on 6 series
+replay differs: lane afg | afl None | afg filler | stored canon | replay filler: 23
+replay differs: lane default | afl None | afg None | stored mixed | replay canon: 5
+replay differs: lane default | afl None | afg None | stored filler | replay canon: 3

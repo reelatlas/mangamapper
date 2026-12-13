@@ -1,0 +1,727 @@
+{
+ "words": {
+  "from": [
+   [
+    "source",
+    "The source",
+    "the series' own source work"
+   ],
+   [
+    "chain",
+    "The same story's other work",
+    "another named work of one continuous story"
+   ],
+   [
+    "other_work",
+    "Another work",
+    "a novel, a game, a film"
+   ],
+   [
+    "author_unpublished",
+    "The author, unpublished",
+    "made by the source's author, in no published work"
+   ],
+   [
+    "outline",
+    "The author's outline",
+    "a story the anime and the manga each tell from one outline"
+   ],
+   [
+    "anime",
+    "Made for the anime",
+    "the studio's own material"
+   ],
+   [
+    "earlier",
+    "Earlier episodes",
+    "shown again or retold"
+   ],
+   [
+    "unknown",
+    "Not known yet",
+    "nobody has recorded it"
+   ]
+  ],
+  "here": [
+   [
+    "here",
+    "Adapted here",
+    "this episode is where that material is adapted"
+   ],
+   [
+    "elsewhere",
+    "Adapted elsewhere",
+    "another episode is its adaptation; this one repeats, teases or glimpses it"
+   ],
+   [
+    "unknown",
+    "Not known yet",
+    ""
+   ]
+  ],
+  "role": [
+   [
+    "carries",
+    "Carries the episode",
+    "the episode's story runs on it, alone or beside another part"
+   ],
+   [
+    "scene",
+    "A whole scene",
+    "complete, and the episode does not run on it"
+   ],
+   [
+    "moment",
+    "A moment",
+    "less than a scene: a few panels, a cameo, a line"
+   ],
+   [
+    "unknown",
+    "Not known yet",
+    ""
+   ]
+  ],
+  "story": [
+   [
+    "turning",
+    "The story turns on it",
+    "a death, a reveal, an arc's close"
+   ],
+   [
+    "part",
+    "Part of the story",
+    "ordinary story"
+   ],
+   [
+    "beside",
+    "Beside the story",
+    "a gag, an omake, a side story, flavor"
+   ],
+   [
+    "unknown",
+    "Not known yet",
+    ""
+   ]
+  ],
+  "how": [
+   [
+    "as_written",
+    "As written",
+    ""
+   ],
+   [
+    "changed",
+    "Rearranged or restaged",
+    "the events kept; their order, staging or framing changed"
+   ],
+   [
+    "outcome_changed",
+    "Outcome changed",
+    "the source's events given another outcome"
+   ],
+   [
+    "loose",
+    "Loosely followed",
+    "a thread of the source followed without adapting its scenes"
+   ],
+   [
+    "reshown",
+    "Old footage",
+    ""
+   ],
+   [
+    "retold",
+    "Retold, newly animated",
+    ""
+   ],
+   [
+    "unknown",
+    "Not known yet",
+    ""
+   ]
+  ],
+  "adopted": [
+   [
+    "none",
+    "Nobody's hand named",
+    ""
+   ],
+   [
+    "accepted",
+    "Taken in",
+    "its author, its studio or the community stands behind it, by my ruling"
+   ],
+   [
+    "refused",
+    "Named and refused",
+    "a hand is named, and by my ruling it does not count"
+   ],
+   [
+    "unknown",
+    "Not known yet",
+    ""
+   ]
+  ]
+ },
+ "S": [
+  "carries",
+  "scene",
+  "key_moment",
+  "glimpse",
+  "none",
+  "unknown"
+ ],
+ "O": [
+  "carries",
+  "scene",
+  "moment",
+  "none",
+  "unknown"
+ ],
+ "R": [
+  "yes",
+  "no"
+ ],
+ "rows": [
+  {
+   "S": "carries",
+   "O": "carries",
+   "R": "yes",
+   "type": "mixed",
+   "lane": null,
+   "row": "M1",
+   "why": "source material and an original plot each carry the episode"
+  },
+  {
+   "S": "carries",
+   "O": "carries",
+   "R": "no",
+   "type": "mixed",
+   "lane": null,
+   "row": "M1",
+   "why": "source material and an original plot each carry the episode"
+  },
+  {
+   "S": "carries",
+   "O": "scene",
+   "R": "yes",
+   "type": "canon",
+   "lane": null,
+   "row": "C1",
+   "why": "source material carries the episode; an original scene is noted; a recap segment is noted"
+  },
+  {
+   "S": "carries",
+   "O": "scene",
+   "R": "no",
+   "type": "canon",
+   "lane": null,
+   "row": "C1",
+   "why": "source material carries the episode; an original scene is noted"
+  },
+  {
+   "S": "carries",
+   "O": "moment",
+   "R": "yes",
+   "type": "canon",
+   "lane": null,
+   "row": "C1",
+   "why": "source material carries the episode; an original moment is noted; a recap segment is noted"
+  },
+  {
+   "S": "carries",
+   "O": "moment",
+   "R": "no",
+   "type": "canon",
+   "lane": null,
+   "row": "C1",
+   "why": "source material carries the episode; an original moment is noted"
+  },
+  {
+   "S": "carries",
+   "O": "none",
+   "R": "yes",
+   "type": "canon",
+   "lane": null,
+   "row": "C1",
+   "why": "source material carries the episode; a recap segment is noted"
+  },
+  {
+   "S": "carries",
+   "O": "none",
+   "R": "no",
+   "type": "canon",
+   "lane": null,
+   "row": "C1",
+   "why": "source material carries the episode"
+  },
+  {
+   "S": "carries",
+   "O": "unknown",
+   "R": "yes",
+   "type": null,
+   "lane": "fact_missing",
+   "row": "X2",
+   "why": "whether the material made for the anime carries the episode is not recorded"
+  },
+  {
+   "S": "carries",
+   "O": "unknown",
+   "R": "no",
+   "type": null,
+   "lane": "fact_missing",
+   "row": "X2",
+   "why": "whether the material made for the anime carries the episode is not recorded"
+  },
+  {
+   "S": "scene",
+   "O": "carries",
+   "R": "yes",
+   "type": "mixed",
+   "lane": null,
+   "row": "M1",
+   "why": "an original plot, with a whole scene of the source adapted here"
+  },
+  {
+   "S": "scene",
+   "O": "carries",
+   "R": "no",
+   "type": "mixed",
+   "lane": null,
+   "row": "M1",
+   "why": "an original plot, with a whole scene of the source adapted here"
+  },
+  {
+   "S": "scene",
+   "O": "scene",
+   "R": "yes",
+   "type": "canon",
+   "lane": null,
+   "row": "C1",
+   "why": "all that is new here is source material; an original scene is noted; a recap segment is noted"
+  },
+  {
+   "S": "scene",
+   "O": "scene",
+   "R": "no",
+   "type": "canon",
+   "lane": null,
+   "row": "C1",
+   "why": "all that is new here is source material; an original scene is noted"
+  },
+  {
+   "S": "scene",
+   "O": "moment",
+   "R": "yes",
+   "type": "canon",
+   "lane": null,
+   "row": "C1",
+   "why": "all that is new here is source material; an original moment is noted; a recap segment is noted"
+  },
+  {
+   "S": "scene",
+   "O": "moment",
+   "R": "no",
+   "type": "canon",
+   "lane": null,
+   "row": "C1",
+   "why": "all that is new here is source material; an original moment is noted"
+  },
+  {
+   "S": "scene",
+   "O": "none",
+   "R": "yes",
+   "type": "canon",
+   "lane": null,
+   "row": "C1",
+   "why": "all that is new here is source material; a recap segment is noted"
+  },
+  {
+   "S": "scene",
+   "O": "none",
+   "R": "no",
+   "type": "canon",
+   "lane": null,
+   "row": "C1",
+   "why": "all that is new here is source material"
+  },
+  {
+   "S": "scene",
+   "O": "unknown",
+   "R": "yes",
+   "type": null,
+   "lane": "fact_missing",
+   "row": "X2",
+   "why": "whether the material made for the anime carries the episode is not recorded"
+  },
+  {
+   "S": "scene",
+   "O": "unknown",
+   "R": "no",
+   "type": null,
+   "lane": "fact_missing",
+   "row": "X2",
+   "why": "whether the material made for the anime carries the episode is not recorded"
+  },
+  {
+   "S": "key_moment",
+   "O": "carries",
+   "R": "yes",
+   "type": "mixed",
+   "lane": null,
+   "row": "M1",
+   "why": "an original plot, with the only adaptation of a turning point of the source"
+  },
+  {
+   "S": "key_moment",
+   "O": "carries",
+   "R": "no",
+   "type": "mixed",
+   "lane": null,
+   "row": "M1",
+   "why": "an original plot, with the only adaptation of a turning point of the source"
+  },
+  {
+   "S": "key_moment",
+   "O": "scene",
+   "R": "yes",
+   "type": "canon",
+   "lane": null,
+   "row": "C1",
+   "why": "all that is new here is source material; an original scene is noted; a recap segment is noted"
+  },
+  {
+   "S": "key_moment",
+   "O": "scene",
+   "R": "no",
+   "type": "canon",
+   "lane": null,
+   "row": "C1",
+   "why": "all that is new here is source material; an original scene is noted"
+  },
+  {
+   "S": "key_moment",
+   "O": "moment",
+   "R": "yes",
+   "type": "canon",
+   "lane": null,
+   "row": "C1",
+   "why": "all that is new here is source material; an original moment is noted; a recap segment is noted"
+  },
+  {
+   "S": "key_moment",
+   "O": "moment",
+   "R": "no",
+   "type": "canon",
+   "lane": null,
+   "row": "C1",
+   "why": "all that is new here is source material; an original moment is noted"
+  },
+  {
+   "S": "key_moment",
+   "O": "none",
+   "R": "yes",
+   "type": "canon",
+   "lane": null,
+   "row": "C1",
+   "why": "all that is new here is source material; a recap segment is noted"
+  },
+  {
+   "S": "key_moment",
+   "O": "none",
+   "R": "no",
+   "type": "canon",
+   "lane": null,
+   "row": "C1",
+   "why": "all that is new here is source material"
+  },
+  {
+   "S": "key_moment",
+   "O": "unknown",
+   "R": "yes",
+   "type": null,
+   "lane": "fact_missing",
+   "row": "X2",
+   "why": "whether the material made for the anime carries the episode is not recorded"
+  },
+  {
+   "S": "key_moment",
+   "O": "unknown",
+   "R": "no",
+   "type": null,
+   "lane": "fact_missing",
+   "row": "X2",
+   "why": "whether the material made for the anime carries the episode is not recorded"
+  },
+  {
+   "S": "glimpse",
+   "O": "carries",
+   "R": "yes",
+   "type": "filler",
+   "lane": null,
+   "row": "F1",
+   "why": "made for the anime; a glimpse of source material is noted, with where it is adapted"
+  },
+  {
+   "S": "glimpse",
+   "O": "carries",
+   "R": "no",
+   "type": "filler",
+   "lane": null,
+   "row": "F1",
+   "why": "made for the anime; a glimpse of source material is noted, with where it is adapted"
+  },
+  {
+   "S": "glimpse",
+   "O": "scene",
+   "R": "yes",
+   "type": "filler",
+   "lane": null,
+   "row": "F1",
+   "why": "made for the anime; a glimpse of source material is noted, with where it is adapted"
+  },
+  {
+   "S": "glimpse",
+   "O": "scene",
+   "R": "no",
+   "type": "filler",
+   "lane": null,
+   "row": "F1",
+   "why": "made for the anime; a glimpse of source material is noted, with where it is adapted"
+  },
+  {
+   "S": "glimpse",
+   "O": "moment",
+   "R": "yes",
+   "type": "filler",
+   "lane": null,
+   "row": "F1",
+   "why": "made for the anime; a glimpse of source material is noted, with where it is adapted"
+  },
+  {
+   "S": "glimpse",
+   "O": "moment",
+   "R": "no",
+   "type": "filler",
+   "lane": null,
+   "row": "F1",
+   "why": "made for the anime; a glimpse of source material is noted, with where it is adapted"
+  },
+  {
+   "S": "glimpse",
+   "O": "none",
+   "R": "yes",
+   "type": "filler",
+   "lane": null,
+   "row": "F2",
+   "why": "a recap of earlier episodes and nothing new; a glimpse of source material is noted"
+  },
+  {
+   "S": "glimpse",
+   "O": "none",
+   "R": "no",
+   "type": null,
+   "lane": "no_rule",
+   "row": "X3",
+   "why": "only a glimpse of source material, nothing made for the anime and no recap: no row covers it"
+  },
+  {
+   "S": "glimpse",
+   "O": "unknown",
+   "R": "yes",
+   "type": "filler",
+   "lane": null,
+   "row": "F1",
+   "why": "made for the anime; a glimpse of source material is noted, with where it is adapted"
+  },
+  {
+   "S": "glimpse",
+   "O": "unknown",
+   "R": "no",
+   "type": "filler",
+   "lane": null,
+   "row": "F1",
+   "why": "made for the anime; a glimpse of source material is noted, with where it is adapted"
+  },
+  {
+   "S": "none",
+   "O": "carries",
+   "R": "yes",
+   "type": "filler",
+   "lane": null,
+   "row": "F1",
+   "why": "made for the anime"
+  },
+  {
+   "S": "none",
+   "O": "carries",
+   "R": "no",
+   "type": "filler",
+   "lane": null,
+   "row": "F1",
+   "why": "made for the anime"
+  },
+  {
+   "S": "none",
+   "O": "scene",
+   "R": "yes",
+   "type": "filler",
+   "lane": null,
+   "row": "F1",
+   "why": "made for the anime"
+  },
+  {
+   "S": "none",
+   "O": "scene",
+   "R": "no",
+   "type": "filler",
+   "lane": null,
+   "row": "F1",
+   "why": "made for the anime"
+  },
+  {
+   "S": "none",
+   "O": "moment",
+   "R": "yes",
+   "type": "filler",
+   "lane": null,
+   "row": "F1",
+   "why": "made for the anime"
+  },
+  {
+   "S": "none",
+   "O": "moment",
+   "R": "no",
+   "type": "filler",
+   "lane": null,
+   "row": "F1",
+   "why": "made for the anime"
+  },
+  {
+   "S": "none",
+   "O": "none",
+   "R": "yes",
+   "type": "filler",
+   "lane": null,
+   "row": "F2",
+   "why": "a recap of earlier episodes and nothing new"
+  },
+  {
+   "S": "none",
+   "O": "none",
+   "R": "no",
+   "type": null,
+   "lane": "no_parts",
+   "row": "X4",
+   "why": "nothing is recorded about what the episode is made of"
+  },
+  {
+   "S": "none",
+   "O": "unknown",
+   "R": "yes",
+   "type": "filler",
+   "lane": null,
+   "row": "F1",
+   "why": "made for the anime"
+  },
+  {
+   "S": "none",
+   "O": "unknown",
+   "R": "no",
+   "type": "filler",
+   "lane": null,
+   "row": "F1",
+   "why": "made for the anime"
+  },
+  {
+   "S": "unknown",
+   "O": "carries",
+   "R": "yes",
+   "type": null,
+   "lane": "fact_missing",
+   "row": "X1",
+   "why": "whether the source material here counts is not recorded"
+  },
+  {
+   "S": "unknown",
+   "O": "carries",
+   "R": "no",
+   "type": null,
+   "lane": "fact_missing",
+   "row": "X1",
+   "why": "whether the source material here counts is not recorded"
+  },
+  {
+   "S": "unknown",
+   "O": "scene",
+   "R": "yes",
+   "type": null,
+   "lane": "fact_missing",
+   "row": "X1",
+   "why": "whether the source material here counts is not recorded"
+  },
+  {
+   "S": "unknown",
+   "O": "scene",
+   "R": "no",
+   "type": null,
+   "lane": "fact_missing",
+   "row": "X1",
+   "why": "whether the source material here counts is not recorded"
+  },
+  {
+   "S": "unknown",
+   "O": "moment",
+   "R": "yes",
+   "type": null,
+   "lane": "fact_missing",
+   "row": "X1",
+   "why": "whether the source material here counts is not recorded"
+  },
+  {
+   "S": "unknown",
+   "O": "moment",
+   "R": "no",
+   "type": null,
+   "lane": "fact_missing",
+   "row": "X1",
+   "why": "whether the source material here counts is not recorded"
+  },
+  {
+   "S": "unknown",
+   "O": "none",
+   "R": "yes",
+   "type": null,
+   "lane": "fact_missing",
+   "row": "X1",
+   "why": "whether the source material here counts is not recorded"
+  },
+  {
+   "S": "unknown",
+   "O": "none",
+   "R": "no",
+   "type": null,
+   "lane": "fact_missing",
+   "row": "X1",
+   "why": "whether the source material here counts is not recorded"
+  },
+  {
+   "S": "unknown",
+   "O": "unknown",
+   "R": "yes",
+   "type": null,
+   "lane": "fact_missing",
+   "row": "X1",
+   "why": "whether the source material here counts is not recorded"
+  },
+  {
+   "S": "unknown",
+   "O": "unknown",
+   "R": "no",
+   "type": null,
+   "lane": "fact_missing",
+   "row": "X1",
+   "why": "whether the source material here counts is not recorded"
+  }
+ ]
+}

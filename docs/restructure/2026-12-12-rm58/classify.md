@@ -159,3 +159,51 @@ level with it through `/add-rule`, and the census gains the lanes. That is wave 
 - **The briefs** are `classify/briefs/`: `shared.md`, `cases.md` (one text, the slice's letter filled in),
   `field.md`, `edges.md`. The week's usage read 21% before the launch.
 - **Wave 1 launched 00:50 PST**: five workers at once on Opus 5.5 at high.
+
+## Wave 1, as it ran (2026-12-13, 00:50 to 01:00 PST)
+
+Five workers at once, none refused; 0.79 million agent tokens where 0.9 was set (147 to 170 thousand each);
+21 to 42 calls where 60 to 70 were set. Every check ended `ok`. Their replies are each folder's `findings.md`,
+taken from the transcript by `classify/scripts/keep.py`.
+
+| worker | what it wrote | headline |
+|---|---|---|
+| cases-a | 88 groups over 429 pins | the type is mostly decided by whether anything is adapted at all; size is given on five scales |
+| cases-b | 103 groups over 239 pins | weight is ruled apart from size: "2m30s of a ~16-minute body" is a sliver, one closing scene is "weight: SIGNIFICANT" |
+| cases-c | 123 groups over 276 pins | eight kinds of fact decide; 89 of 177 parts have no stated amount; page ranges measure the chapter, not the episode |
+| field | 83 rows, 24 pages | the two filler lists fold "not from the manga" into "does not matter"; three fan wikis keep the two apart and judge scene by scene |
+| edges | 2,442 episodes in 8 kinds | 1,904 are a canon default nothing classified; 538 real edges |
+
+Found on the way, each read at its source by the session:
+- **Fifteen reasons in the rulings file are cut off mid-word** (ten at 823 characters, five at 813):
+  `scripts/ingest/lib/rulings/episode-types.ts:1128` ends "An origina". The cut is in the file, not the export.
+- **42 pins are superseded by a later block** for the same episode, 35 of them to another type; the file
+  resolves them in order, later wins (`EPISODE_TYPE_OVERRIDES`), so 902 pins are in force of 944 written.
+- **Not reached by the field worker:** Japanese Wikipedia's アニメオリジナル (404: no article at that title), and
+  the canon pages of Narutopedia and the Fairy Tail Wiki (no page at "Filler" or "Canon"). Each is settled by
+  my naming a title to try.
+
+My words while it ran, 2026-12-13: "yes and all previous rulings i made may need to be re-examined or
+reconsidered which i think as we define the rules helps make it so the data can surface that, but ya as we
+define more we'll need to make sure what we already ruled on respects the new logic and rules and whatever
+else we put in placce". What it adds: the list of rulings the table does not reproduce is kept as a standing
+count, run again whenever a rule changes; each one is put to me before it changes.
+
+## The table, first proof (the session, 01:05 to 01:25 PST)
+
+`classify/scripts/table.py` holds the proposed facts, the table and both proofs; `merge.py` joins the three
+slices and marks the pins in force; `behind.py` counts what stands behind every stored type.
+
+- **Total and exclusive:** 60 combinations of the three summary facts, each on exactly one row: canon 18,
+  filler 18, mixed 6, cannot say 18 (a fact missing 16, no row 1, no parts 1).
+- **Against my rulings, 902 pins in force, before any checker:** 715 the table works out the same; 24 differ;
+  110 cannot be worked out because the reason leaves a needed fact unsaid; 23 name one part of a mixed
+  episode; 23 are confirmations with no content; 7 fall where no row covers them. Of the 739 it can decide, it
+  agrees on 715.
+- **Mixed is where the facts are missing:** of 126 pinned mixed, 25 agree outright.
+- **What stands behind all 20,365 stored types** (`behind.json`): 17,123 a list's label alone, with nothing
+  recorded of what the episode is made of (589 of them mixed); 1,904 a default; 902 a ruling of mine; 436
+  undecided for another reason.
+- The mapping from the workers' words to the proposed facts is the session's, written in `table.py`; two
+  blind checkers read every difference and a sample of agreements before any of this is leaned on.
+
