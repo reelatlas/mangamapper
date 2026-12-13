@@ -1,13 +1,14 @@
 // C7 — continue provenance (2026-08-27, the parity-healer gap found closing
 // batch 19 wave 2). continue_chapter / continue_kind / continue_note are
-// CURATED when an apply script or a ruling wrote them; the parity healer
-// fills ABSENT metadata and re-derives only what it wrote itself. Before
+// CURATED when an apply script or a ruling wrote them; the healer (then the
+// parity healer, history/heal-parity-continues.ts; since 2026-09-07 the
+// coverage healer, heal-coverage-continues.ts) fills ABSENT metadata and re-derives only what it wrote itself. Before
 // this, nothing on the row said "curated" and the healer converted three
 // just-applied continues (tokyo-mew-mew 28, eyeshield-21 43, project-arms
 // 43) on the same pass. `continue_source` is the marker:
 //   manual — an apply / ruling (never overwritten; the healer may stamp a
 //            missing kind only)
-//   healer — heal-parity-continues' own C2/C3 derivation (re-derived freely)
+//   healer — heal-coverage-continues' own C2 walk (re-derived freely)
 //   source — afg-continua's parsed continue-from (re-derived by the source)
 // Pure predicates here; the DB write helper is what every apply uses so the
 // marker can never be forgotten (P2).
@@ -34,7 +35,22 @@ export const continueUnprovenanced = (r: ContinueRow): boolean => r.continue_cha
 export type StoredContinueKind = 'hole' | 'open' | 'walk' | 'post_series';
 /** 'parity' / 'unseen' stay in the TYPE so the history scripts that once wrote them still compile; the writer refuses them at runtime */
 export type CuratedContinue = { chapter: number; kind: StoredContinueKind | 'parity' | 'unseen'; note: string };
-const RETIRED_KINDS = new Set(['parity', 'unseen']);
+export const RETIRED_CONTINUE_KINDS: ReadonlySet<string> = new Set(['parity', 'unseen']);
+const RETIRED_KINDS = RETIRED_CONTINUE_KINDS;
+
+/**
+ * C6 (amended 2026-09-07), RM58 fix 9: the kind a stored row with a RETIRED kind is brought to, or null when the row is
+ * not this rule's to change. A curated row (C7: 'manual' or 'source') stands for the facts its note carries, and C6
+ * names its kind `walk`; its value and note are kept. A healer row is not restamped here: heal-coverage-continues
+ * re-derives it whole (value, kind, note), and a row it skips (a loose series, A40; no instrument, T25) is left and
+ * listed, since a kind with no walk behind it would be a guess (P6). The coverage healer runs first, so a curated row
+ * whose value agrees with the walk already has the walk's exact kind.
+ */
+export function restampedKind(r: ContinueRow): StoredContinueKind | null {
+  if (!r.continue_kind || !RETIRED_CONTINUE_KINDS.has(r.continue_kind)) return null;
+  if (r.continue_chapter == null) return null;
+  return r.continue_source === 'manual' || r.continue_source === 'source' ? 'walk' : null;
+}
 
 /** The one way an apply writes a continue: value + kind + note + the 'manual' marker. */
 export async function writeCuratedContinue(seriesId: string, episode: number, c: CuratedContinue): Promise<void> {

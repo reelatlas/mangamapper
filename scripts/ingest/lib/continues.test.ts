@@ -1,6 +1,8 @@
 // C7 — continue provenance, proven on the rows that ruled it (2026-08-27).
 import { describe, expect, it } from 'vitest';
-import { continueUnprovenanced, curatedOverwritten, isCuratedContinue, isHealerNote } from './continues';
+import { continueUnprovenanced, curatedOverwritten, isCuratedContinue, isHealerNote, restampedKind } from './continues';
+import { STORED_CONTINUE_KINDS } from './coverage';
+import { HEAL } from '../rosters';
 
 describe('C7 continue provenance', () => {
   it('a manual continue is curated; healer and source rows are not', () => {
@@ -25,5 +27,26 @@ describe('C7 continue provenance', () => {
   });
   it("recognises the coverage walk's note shape (C2 amended 2026-09-07)", () => {
     expect(isHealerNote('C2 walk (2026-09-07): open the book at ch 111 — ch 110 already adapted (ep 52)')).toBe(true);
+  });
+});
+
+// RM58 fix 9 (j-11): 11 stored rows still held the retired kind parity on 2026-12-12
+describe('C6 retired continue kinds', () => {
+  it('a curated row with a retired kind is brought to walk, the kind C6 names for a curated continue', () => {
+    expect(restampedKind({ continue_chapter: 44, continue_kind: 'parity', continue_source: 'manual' })).toBe('walk');
+    expect(restampedKind({ continue_chapter: 44, continue_kind: 'unseen', continue_source: 'source' })).toBe('walk');
+    expect(STORED_CONTINUE_KINDS).toContain(restampedKind({ continue_chapter: 1, continue_kind: 'parity', continue_source: 'manual' }));
+  });
+  it('a healer row, a stored kind, or a row with no value is not this rule\'s to change', () => {
+    expect(restampedKind({ continue_chapter: 44, continue_kind: 'parity', continue_source: 'healer' })).toBeNull();
+    expect(restampedKind({ continue_chapter: 44, continue_kind: 'parity', continue_source: null })).toBeNull();
+    expect(restampedKind({ continue_chapter: 44, continue_kind: 'walk', continue_source: 'manual' })).toBeNull();
+    expect(restampedKind({ continue_chapter: null, continue_kind: 'parity', continue_source: 'manual' })).toBeNull();
+  });
+  it('the healer is rostered after the coverage healer, with a dry run', () => {
+    const files = HEAL.map((e) => e.file);
+    const at = files.indexOf('heal-retired-continue-kinds.ts');
+    expect(at).toBeGreaterThan(files.indexOf('heal-coverage-continues.ts'));
+    expect(HEAL[at]).toMatchObject({ when: 'standard', dryRun: 'reads-flag' });
   });
 });
