@@ -367,3 +367,10 @@ Tidied: 2026-12-12 at 840f5041, since the last (fixed 0, for Sean 0, logged 1; R
 
 Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wrong, carried to the kit in one check-in" (seven entries, read by a blind checker against the 21 homes their Promoted lines name: 14 held, 7 in part, each filled or its line corrected in the commit that wrote this mark: two named headings that were bullets, the step behind two fixes written into the apply's traps, the bundle order into the consolidate skill. The 32 pieces since the last audit ruled from `upkeep.py --pieces`, by wave 4a's lanes: lessons, the entries above (lane B's flag and boundary fixes, the census's select, the migration's date, the lib's hash, the untracked file); rules followed, lane B's held-and-flagged anchors and the roster's dry run (kit:T46, a writer shows what it would change), the census that only reads (`P5`), the continue kind's healer (`C6`), the latest chapter in its ruled space (`N23`, `N26`); nothing, where the piece is a ruling of mine recorded in `ANSWERS.md`: the request function with my contact (call 10), V1 without sign-in or library, the functions' retries and run names)
 
+### 2026-12-13: A page that proposes a structure was too hard to read; the list of what exists came first
+
+- The classification pass's first page showed a proposal: five new facts, a decision table, ten calls, on switches over 295 ruled groups. My words: "this is too hard for me to understand ... list out every single label and identifier we use to classify our data and give just a very concise description". The second page, the 119 labels stored today in 29 lists with what each says, its count, other names, what is missing and what could go, was built in forty minutes from columns already pulled.
+- What I do now: before a page proposes new words or a new shape, a page of the words that exist, grouped, in the words as stored, each with a few words on what it says and its count; the proposal follows on my reaction to that list, and calls wait until the words are agreed.
+
+**Promoted:** `docs/restructure/2026-12-12-rm58/classify.md` ▸ "The labels page"; kit: pending.
+
