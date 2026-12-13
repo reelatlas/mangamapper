@@ -121,7 +121,7 @@ function list(g) {
     + '<td class="table-num">' + n(l.n) + '</td><td>' + esc(l.says) + '</td><td>' + (l.other.length ? '<span class="bar">' + l.other.map((o) => chip(o, 'info')).join('') + '</span>' : '') + '</td>'
     + '<td>' + rec(l.rec[0], l.rec[1], l.rec[2]) + '</td></tr>').join('');
   const changes = asks.map(([words, tone, m]) => '<tr><th scope="row">' + chip(words, tone) + '</th><td>' + esc(m[0]) + '</td><td>' + rec(m[1], '', m[2]) + '</td></tr>').join('');
-  return '<div class="list"><div class="head-text"><h3>' + esc(g.title) + '</h3><p class="note">' + esc(g.answers) + '. ' + esc(g.how) + '</p></div>'
+  return '<div class="list"><div class="head-text"><h3>' + esc(g.title) + '</h3><p class="note">' + esc(g.answers) + ' ' + esc(g.how) + '</p></div>'
     + (labels.length ? '<div class="scroll"><table class="table fit"><colgroup><col class="c-label"><col class="c-rows"><col class="c-says"><col class="c-other"><col class="c-rec"></colgroup>'
       + '<thead><tr><th scope="col">Label</th><th scope="col" class="table-num">Rows</th><th scope="col">What it says</th><th scope="col">Other names</th><th scope="col">My recommendation</th></tr></thead><tbody>' + rows + '</tbody></table></div>' : '')
     + (asks.length ? '<div class="scroll"><table class="table fit"><colgroup><col class="c-change"><col class="c-what"><col class="c-rec"></colgroup>'
