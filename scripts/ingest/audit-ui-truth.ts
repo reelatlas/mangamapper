@@ -11,7 +11,7 @@
 //   npx tsx --env-file=.env.ingest scripts/ingest/audit-ui-truth.ts
 
 import { selectAll } from './lib/db';
-import { anchorNotesRepeated, boundariesBeyondTotal, tableVolumeMismatch, type MangaSeries } from './lib/census-checks';
+import { anchorNotesRepeated, boundariesBeyondTotal, openFlagGroups, openFlagLine, tableVolumeMismatch, type MangaSeries } from './lib/census-checks';
 import { namesAndOrigins, shortNamesOf } from './lib/names';
 import { c3Ahead, hasSkipLanguage } from './lib/c3';
 import { COMMUNITY_COUNT_OVERRIDES, CONTINUA_SUPPRESSED, EPISODE_TYPE_OVERRIDES, SOURCE_NUMBERING_SHIFTS, translateEpisodeNumber } from './lib/resolve';
@@ -123,6 +123,7 @@ async function main() {
     series_without_source_kind: [], names_origins_drift: [], no_source: [], no_instrument: [], ok_full: [], ok_no_volume: [], ok_loose: [], ok_parallel: [],
     source_relation_missing: [], parallel_has_anchor: [], arcs_not_partition: [], arc_row_conflict: [], correspondence_invalid: [], correspondence_incomplete: [],
     pending_airing_no_anchor: [], pending_finished_no_totals: [], pending_no_canon: [],
+    flags_open: [],
   };
   // G58: an ingest run still 'running' hours after it started was killed mid-invocation (the edge wall clock) — the
   // outcome the budgeted edge must prevent; heal-stuck-runs marks the backlog, this class reads what is still open
@@ -1184,6 +1185,12 @@ async function main() {
       if (want == null && !OWN_IP.has(row.id) && related.has(row.id)) classes.series_without_franchise.push(`${row.id}: related to ${[...related.get(row.id)!].join(', ')} (series_relations) and no franchise ruling (I43) — rule a membership or franchise: null (its own IP)`);
     }
     for (const f of await selectAll<any>('franchises', 'id')) if (!FRANCHISES[f.id]) classes.ruling_violation.push(`franchise '${f.id}' stored but not in lib/rulings/franchises.ts (I43) — run assert-overrides`);
+  }
+  // G1 (RM58 call 8, 2026-12-12): the open flag queue, the catalog's other human loop (runbook §6), by source and kind
+  // with the oldest flag of each — one line a group, so the open flags are read, never one unread number
+  {
+    const open = await selectAll<{ id: number; source: string; kind: string; created_at: string }>('ingest_flags', 'id, source, kind, created_at', (q) => q.eq('status', 'open'));
+    classes.flags_open.push(...openFlagGroups(open).map(openFlagLine));
   }
   // P25 permanence (2026-08-26): the mechanical half of the lock criteria —
   // finished series (source finished too where an instrument exists) whose

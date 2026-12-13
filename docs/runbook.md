@@ -131,7 +131,9 @@ curation gates).
 ## 6. Flag review
 
 `ingest_flags` where `status = 'open'` is the human loop: Sean confirms or
-dismisses; the held change applies only on confirm. Rules: `G1` flag rule ·
+dismisses; the held change applies only on confirm. The UI-truth census's
+`flags_open` class reads the queue by source and kind, one line a group with
+its count and its oldest flag (RM58 call 8). Rules: `G1` flag rule ·
 `G3` recurring conditions flag once · `G4` permanent conditions leave the
 queue (planned) · `R1` research first.
 

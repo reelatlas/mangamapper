@@ -5,7 +5,7 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { anchorNotesRepeated, asteriskPendingTargets, boundariesBeyondTotal, tableVolumeMismatch, type BoundaryRow, type MangaSeries } from './census-checks';
+import { anchorNotesRepeated, asteriskPendingTargets, boundariesBeyondTotal, openFlagGroups, openFlagLine, tableVolumeMismatch, type BoundaryRow, type MangaSeries } from './census-checks';
 
 // vitest runs from the repo root (vite.config.ts); the test environment's import.meta.url is not a file URL
 const AUDIT = readFileSync(resolve(process.cwd(), 'scripts/ingest/audit-ui-truth.ts'), 'utf8');
@@ -65,6 +65,28 @@ describe('anchorNotesRepeated (fix 6c: every anchor note)', () => {
   it('the census selects the note it checks', () => {
     const src = AUDIT;
     expect(src).toMatch(/selectAll<any>\('chapter_anchors', '[^']*\bnote'\)/);
+  });
+});
+
+describe('openFlagGroups (call 8: open flags by source and kind, with the oldest)', () => {
+  const flags = [
+    { id: 518, source: 'afl', kind: 'match_ambiguous', created_at: '2026-08-22T10:00:00Z' },
+    { id: 120, source: 'afl', kind: 'count_mismatch', created_at: '2026-08-22T09:00:00Z' },
+    { id: 300, source: 'afl', kind: 'count_mismatch', created_at: '2026-09-01T00:00:00Z' },
+    { id: 119, source: 'afl', kind: 'count_mismatch', created_at: '2026-08-22T09:00:00Z' },
+    { id: 900, source: 'mu', kind: 'count_mismatch', created_at: '2026-10-01T00:00:00Z' },
+  ];
+  it('groups, counts, and names the oldest flag of each group, largest first', () => {
+    const g = openFlagGroups(flags);
+    expect(g.map(openFlagLine)).toEqual([
+      'afl count_mismatch: 3 open, oldest 2026-08-22 (flag #119)',
+      'afl match_ambiguous: 1 open, oldest 2026-08-22 (flag #518)',
+      'mu count_mismatch: 1 open, oldest 2026-10-01 (flag #900)',
+    ]);
+    expect(g.reduce((n, x) => n + x.count, 0)).toBe(flags.length);
+  });
+  it('reads nothing when no flag is open', () => {
+    expect(openFlagGroups([])).toEqual([]);
   });
 });
 

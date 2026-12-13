@@ -58,6 +58,26 @@ export function anchorNotesRepeated(anchors: { series_id: string; episode: numbe
   return out;
 }
 
+export type OpenFlag = { id: number; source: string; kind: string; created_at: string };
+export type FlagGroup = { source: string; kind: string; count: number; oldest: string; oldestId: number };
+
+/** flags_open (G1, RM58 call 8): the open flag queue by source and kind, each group's count and its oldest flag,
+ * largest group first, so the open flags are no longer one unread number. Reads `created_at` as stored; the clock is
+ * never read. */
+export function openFlagGroups(flags: OpenFlag[]): FlagGroup[] {
+  const by = new Map<string, FlagGroup>();
+  for (const f of flags) {
+    const k = `${f.source}|${f.kind}`;
+    const g = by.get(k);
+    if (!g) { by.set(k, { source: f.source, kind: f.kind, count: 1, oldest: f.created_at, oldestId: f.id }); continue; }
+    g.count++;
+    if (f.created_at < g.oldest || (f.created_at === g.oldest && f.id < g.oldestId)) { g.oldest = f.created_at; g.oldestId = f.id; }
+  }
+  return [...by.values()].sort((a, b) => b.count - a.count || a.source.localeCompare(b.source) || a.kind.localeCompare(b.kind));
+}
+
+export const openFlagLine = (g: FlagGroup): string => `${g.source} ${g.kind}: ${g.count} open, oldest ${g.oldest.slice(0, 10)} (flag #${g.oldestId})`;
+
 /** The asterisk workflow (A43, Sean 2026-08-23): an annotated series with no review state is put on the sign-off queue
  * as 'pending'. The ids heal-asterisk-review.ts writes; the census only reads (RM58 call 12). */
 export function asteriskPendingTargets(series: { id: string; asterisk_review: string | null }[], annotated: Set<string>): string[] {
