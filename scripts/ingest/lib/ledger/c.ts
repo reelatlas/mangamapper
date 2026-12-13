@@ -147,6 +147,8 @@ export const RULES: Rule[] = [
       { path: 'scripts/ingest/lib/coverage.ts', symbol: 'STORED_CONTINUE_KINDS' },
       { path: 'scripts/ingest/lib/continues.ts', symbol: 'CuratedContinue' },
       { path: 'scripts/ingest/heal-coverage-continues.ts' },
+      { path: 'scripts/ingest/lib/continues.ts', symbol: 'restampedKind' },
+      { path: 'scripts/ingest/heal-retired-continue-kinds.ts' },
     ],
     layer: 'writer',
     amendedOn: ['2026-09-07'],

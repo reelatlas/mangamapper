@@ -211,7 +211,7 @@ Canonical (anon `SELECT` via RLS):
 
 - `series` — one row per canonical series: its names (`title`, `title_english`, `title_native`, `title_romanized`) and origins (`origin_country`, `source_origin_country`, ISO codes; RM59, §12.165; each named for the value, never its source, not AniList's `romaji` or `countryOfOrigin`, the countries ISO 3166-1 alpha-2 held by check constraints, so the next source fills the same column: RM58, kit B56), `short_names` (the 2–6 character abbreviations among AniList's synonyms, `lib/names.ts#shortNamesOf`; RM60, §12.166), AniList tier-1/2 metadata, cover + `cover_color`, manga link + totals, `latest_known_chapters`, `mapping_mode`, `asterisk_review`, `search_text` (every name the series answers to).
 - `series_components` — every AniList entry a series is built from: season order, episode ranges in the series' continuous numbering, `kind` (season/movie/ova/special), `watch_position`, `air_date`.
-- `series_relations` — typed links between canonical series (sequel/prequel/side_story/spin_off/alternative/remake).
+- `series_relations` — typed links between canonical series (sequel/prequel/side_story/spin_off/alternative/remake). Rewritten whole by `relations.ts` through `replace_series_relations`, one transaction (RM58 fix 5).
 - `series_scopes` — the range of the source manga an entry owns (chapter/volume start–end) when several series share one manga.
 - `episodes` — pk (series_id, number); `type` check-constrained to the three tokens (canon / mixed / filler, `three_standings`); title/air date.
 - `chapter_anchors` — per-episode ep↔chapter record with `source` provenance (afg / afg-continua / mu / wiki / manual / research): `chapter` (END), `start_chapter`, `chapters_adapted`, `volume`, `note`, and the continue-read fields `continue_chapter` / `continue_kind` / `continue_note`.
@@ -236,7 +236,8 @@ Application (pre-pipeline, user-scoped):
 
 Functions: `invoke_edge_refresh`, `set_vault_secret` (see §5),
 `series_ledger_on_insert`, `series_ledger_on_delete` (`P40`),
-`handle_new_user`, `update_updated_at_column`.
+`handle_new_user`, `update_updated_at_column`, `replace_series_relations`
+(service role only: the delete and the insert of `series_relations` in one call, `lib/series-relations.ts`; RM58 fix 5).
 
 Rules: `I2` identity registry · `T1` episode-type vocabulary · `A24` anchor
 tier precedence · `A43` annotations are first-class · `C6` continue_kind

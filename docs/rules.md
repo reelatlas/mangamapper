@@ -1044,7 +1044,7 @@ chapter_anchors.continue_kind names the walk's reason (C2, amended 2026-09-07) a
 
 - ruled Sean 2026-08-24 (batch-15 DECISIONS-FOR-SEAN C2 (migration 20260825200000); data-pipeline §11 "CONTINUE-READ = ANIME PARITY")
 - layer **writer**
-- enforced: [lib/coverage.ts#STORED_CONTINUE_KINDS](../scripts/ingest/lib/coverage.ts) · [lib/continues.ts#CuratedContinue](../scripts/ingest/lib/continues.ts) · [heal-coverage-continues.ts](../scripts/ingest/heal-coverage-continues.ts)
+- enforced: [lib/coverage.ts#STORED_CONTINUE_KINDS](../scripts/ingest/lib/coverage.ts) · [lib/continues.ts#CuratedContinue](../scripts/ingest/lib/continues.ts) · [heal-coverage-continues.ts](../scripts/ingest/heal-coverage-continues.ts) · [lib/continues.ts#restampedKind](../scripts/ingest/lib/continues.ts) · [heal-retired-continue-kinds.ts](../scripts/ingest/heal-retired-continue-kinds.ts)
 - audit: `continue_offwalk_healer`
 - aliases: continue_kind, continue_kind vocabulary, parity | unseen | post_series, hole | open | walk | post_series
 - retired wording (P38): “parity (continue = the next known canon/mixed episode”

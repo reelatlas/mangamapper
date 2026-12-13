@@ -1,4 +1,5 @@
 import { createClient } from '@supabase/supabase-js';
+import { DRY_RUN_ENV, DRY_RUN_ID, isDryRun, readOnlyFetch } from './dry-run';
 
 // Runs under Node (tsx scripts) AND the Supabase Edge runtime (Deno) — the
 // edge runtime injects SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY by default.
@@ -13,8 +14,13 @@ if (!url || !secretKey) {
   throw new Error('Missing SUPABASE_URL or SUPABASE_SECRET_KEY (run via: npx tsx --env-file=.env.ingest ...)');
 }
 
+// RM67 / RM58 fix 4: a dry run reaches no write — the guard is
+// lib/dry-run.ts (why it is held here, at the one client every script uses).
+export const DRY_RUN = isDryRun(typeof Deno === 'undefined' && typeof process !== 'undefined' ? process.argv : [], env(DRY_RUN_ENV));
+
 export const db = createClient(url, secretKey, {
   auth: { persistSession: false, autoRefreshToken: false },
+  ...(DRY_RUN ? { global: { fetch: readOnlyFetch() } } : {}),
 });
 
 // P32 — completeness as an outcome (restructure T2.3, 2026-08-26). Supabase
@@ -51,6 +57,10 @@ export async function selectAll<T = Record<string, unknown>>(
 
 // Every ingest write goes through a run so provenance is queryable.
 export async function startRun(source: 'afl' | 'afg' | 'anilist' | 'resolve'): Promise<number> {
+  if (DRY_RUN) {
+    console.log(`[dry-run] no ingest_runs row opened (source ${source})`);
+    return DRY_RUN_ID;
+  }
   const { data, error } = await db.from('ingest_runs').insert({ source }).select('id').single();
   if (error) throw new Error(`startRun(${source}): ${error.message}`);
   return data.id as number;
@@ -64,6 +74,7 @@ export interface RunCounters {
 }
 
 export async function finishRun(id: number, status: 'ok' | 'error', counters: RunCounters, note?: string) {
+  if (DRY_RUN || id === DRY_RUN_ID) return;
   const { error } = await db
     .from('ingest_runs')
     .update({ finished_at: new Date().toISOString(), status, ...counters, note: note ?? null })
@@ -82,6 +93,10 @@ export async function fileFlag(
   kind: FlagKind,
   detail: Record<string, unknown>,
 ) {
+  if (DRY_RUN) {
+    console.log(`[dry-run] would file ${kind} on ${seriesKey} (${source}): ${JSON.stringify(detail).slice(0, 200)}`);
+    return;
+  }
   const { error } = await db
     .from('ingest_flags')
     .insert({ run_id: runId, series_key: seriesKey, source, kind, detail });

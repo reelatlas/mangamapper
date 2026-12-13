@@ -203,11 +203,15 @@ async function assertAnchorSuppression() {
     for (const sid of Object.keys(AFG_CHART_SUPPRESSED)) {
       const standing = await selectAll<{ episode: number }>('chapter_anchors', 'episode', (q) => q.eq('series_id', sid).eq('source', 'afg'));
       if (!standing.length) continue;
-      const { error } = await db.from('chapter_anchors').delete().eq('series_id', sid).eq('source', 'afg');
-      if (error) throw new Error(`chart suppression ${sid}: ${error.message}`);
+      console.log(`  ${sid}: ${standing.length} afg anchors on a suppressed chart → removed (G26)`);
+      // RM58 fix 4 (d-48): this delete ran on a dry run too, the one write here without the DRY test
+      if (!DRY) {
+        const { error } = await db.from('chapter_anchors').delete().eq('series_id', sid).eq('source', 'afg');
+        if (error) throw new Error(`chart suppression ${sid}: ${error.message}`);
+      }
       removed += standing.length;
     }
-    console.log(`[assert-overrides] chart suppression (G26): ${Object.keys(AFG_CHART_SUPPRESSED).length} ruled series, ${removed} afg anchors removed`);
+    console.log(`[assert-overrides] chart suppression (G26): ${Object.keys(AFG_CHART_SUPPRESSED).length} ruled series, ${removed} afg anchors removed${DRY ? ' — DRY RUN' : ''}`);
   }
 }
 
