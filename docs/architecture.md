@@ -154,7 +154,15 @@ Three lanes carry airing shows, all on the crons (`docs/runbook.md`):
   Secrets are set via the service-role-only `set_vault_secret` RPC (the
   Vault side) and `supabase secrets set` (the function side) — never in
   the repo.
-- **How a bundle reaches production**: two routes, one of them found, not
+- **How a bundle reaches production**: since 2026-12-13, one route, ours:
+  `supabase functions deploy --remote --yes` for all five, at ship, after
+  the migrations and before the push, off the cron minutes, read back by
+  one real run (`docs/restructure/2026-12-12-rm58/wave4.md` ▸ "The deploy").
+  A push deploys no function: I disconnected Lovable from the project's
+  Supabase and GitHub and revoked it on the Supabase organization, and the
+  push of 07:29:40 UTC that day was followed by no deploy (the one at
+  07:13:16 was, 25 seconds later). What follows is the record of the two
+  routes as they stood until then, one of them found, not
   built. (1) `supabase functions deploy`, by hand (the command is in the
   consolidate skill ▸ "2. Lib → edges"). (2) A push to `main` that
   carries a rebuilt bundle: on 2026-12-08 the push of `6a1f2742` (12:26:41

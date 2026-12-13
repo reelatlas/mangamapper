@@ -237,7 +237,7 @@ green within 24 minutes.
 | D roster | `ab2def46`, `671b0bab`, `88697bdd` | `055f37a1` | 146k, 66, 16 | the same | none; an empty-list refusal added to its migration at the merge, from its own note |
 | A fetch | `e5196170`, `39288473`, `5cd44484`, then `f5fb735b` | `a1372c2e`, `86d5cdb4` | 157k, 101, 32 | the same | one follow-up from its own note: no waiting on a refusal inside an edge function; `lib/db.ts` merged by hand with lane D's |
 | C census | `d9c78c7b`, `f6b4fa11`, `8ada7de1`, `16a2e72b`, `ded0707e` | `2c4b883f` | 177k, 71, 24 | the same | none; its healer's roster line added at the merge |
-| B anchors | `98ad4cf2`, `002e4071` | not merged | 167k, 71, 20 | the same, and a blind read | a second round: the blind read (Fable 5.2, 129k, 19 calls, 8 minutes) found the main path sound and ten gaps around it (`checks/wave4-B/`) |
+| B anchors | 14 commits, `98ad4cf2` to `7c0767d1` | `9cc5f026`, live | 290k over three rounds | the same, and two blind reads | two more rounds, each from a blind read's rows (see below) |
 
 - **Call 9 is held**, not built: the About page has no part that carries a link in a line, and a link style is a
   design call of mine. The page's list of features still names the library.
@@ -262,8 +262,35 @@ green within 24 minutes.
      the push, each version up by one more. So the deployer that follows a push is still connected and put the
      same bytes out again. What is left of call 11 is mine: Lovable disconnected from Supabase and from GitHub,
      after which a bundle change deploys only by our command
-- **Lane B is not in this deploy.** The anchor writer in production is the one from before: it still deletes
-  and re-inserts a series' derived anchors and dismisses the page's open flags. Its third round is running.
+- **Lane B, three rounds, then live (2026-12-13 07:26 UTC).**
+  - Round 1 (`98ad4cf2`, `002e4071`): the rewrite. A blind read (Fable 5.2) found its main path sound and ten gaps
+  - Round 2 (six commits to `1ac2c4b6`): all ten answered, with cases that run `syncAnchors`, `resolveAfgFlags`
+    and `applyContinua` against a fake client. The same checker read the fixes: nothing removes an anchor
+    unnamed; four wrong-data gaps left (the rearrangement mark lifted a real limit; a series with no episode
+    rows, normal for one kind, would never sync; a resolved flag silenced a later one; a stated volume end could
+    be clipped)
+  - Round 3 (six commits to `7c0767d1`): the four fixed; the session read the diff (a different model than
+    wrote it) and merged it as `9cc5f026`, with one read made paged at the merge (the system census named it)
+  - Builder 290k tokens over the three rounds; the checker 214k over two reads. `checks/wave4-B/` holds both
+    reads' rows
+  - Left as trade-offs, said in the code, mine to rule on: a flag is filed before its write, so a write that
+    fails leaves a flag whose row still stands (its words say "to be removed"); an old continua row that a
+    manual anchor now blocks stays, held and flagged, until a ruling; the writer's own grafts are told by a
+    note's first words until call 4's migration gives the annotation's origin a value for them
+- **Lane B's deploy.** The migration `20261212120000_flag_status_resolved.sql` is dated before the last one
+  applied, so the push refused it; applied with `supabase db push --remote --include-all --yes` and the live
+  constraint read back (`resolved` allowed; history 64 of 64). Bundles rebuilt (`861613e7`), all five
+  functions deployed by our command at 07:26:43 UTC, then one real AFG run through the cron's path: run 4117,
+  17 pages fetched ten seconds apart, 1 changed, closed `ok` in 2 minutes 41 seconds; the anchors' count by
+  source is the same before and after (9,415: afg 4,519, manual 4,819, afg-continua 54, mu 18, wiki 5); one
+  new flag, 1164, a continua frontier that disagrees with a manual anchor on hells-paradise episode 25 (94
+  against 89), the manual kept. `main` pushed at 07:29:40 UTC (`73273421`)
+- **Call 11 closed (RM43).** Before that push I had disconnected Lovable from the project's Supabase and GitHub
+  in Lovable's settings and revoked it on the Supabase organization. Read 21, 31 and 50 seconds after the push,
+  no function had been deployed again (all five still at 07:26:43), where the push of 07:13:16 was followed by
+  one at 25 seconds. I then uninstalled Lovable's GitHub App from every repo (it held read and write on
+  administration, code and workflows, on all of them). The Profile's `deploy:` line, the architecture doc and
+  the consolidate skill say the new route.
 - **What the briefs got wrong:** a fresh worktree has none of the ignored files (the kit's `orchestrate` §4 says
   so, and the brief did not act on it); `scripts/` was fenced whole for lane E; `lib/db.ts` was in no lane's
   table and two lanes needed it; a file tracked for the first time passed the gate untracked (`27175f73`).

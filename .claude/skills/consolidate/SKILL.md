@@ -59,7 +59,13 @@ changed: `npx tsx scripts/ingest/build-functions.ts`, deploy EVERY bundle
 (refresh-afl/afg/anilist/mu/discovery — every file under `_src`). The hash proves the bundles are current; that
 they are DEPLOYED is read, never assumed.
 
-- **A push to `main` that carries a rebuilt bundle has deployed it** (2026-12-08: the push of `6a1f2742` at
+- **Since 2026-12-13 a push deploys no function: the command below is the one route** (RM43 closed: Lovable
+  disconnected and revoked; the push of 07:29:40 UTC was followed by no deploy). Order: the migrations
+  (`supabase db push --remote --dry-run`, then `--yes`; `--include-all` for one dated before the last applied),
+  the deploy command, one real run read back (`select public.invoke_edge_refresh('refresh-mu');` through
+  `supabase db query --remote --yes`, then its `ingest_runs` row), then the push. The next bullet is the record
+  of how it stood before.
+- **Until 2026-12-13, a push to `main` that carried a rebuilt bundle had deployed it** (2026-12-08: the push of `6a1f2742` at
   12:26:41 UTC, all five functions updated at 12:26:59 UTC, no deploy command run; what does it is not
   confirmed, `docs/architecture.md` §5 "How a bundle reaches production"). So the commit that holds a rebuilt
   bundle is treated as the deploy: the read-before below happens BEFORE THE PUSH, the push stays off the cron
@@ -67,8 +73,9 @@ they are DEPLOYED is read, never assumed.
   `supabase functions list --remote=ysjnqbnbtftjdepovpkt`: the five show an updated time after the push. If
   they do not, the command below deploys them.
 
-- **The command, where the push did not deploy** (Supabase CLI 3, from the repo root; its help read 2026-12-08, the command not run that day):
-  `supabase functions deploy --remote=ysjnqbnbtftjdepovpkt refresh-afl refresh-afg refresh-anilist refresh-mu refresh-discovery`.
+- **The command** (Supabase CLI 3.5, from the repo root, the project linked; run twice on 2026-12-13):
+  `supabase functions deploy --remote --yes refresh-afl refresh-afg refresh-anilist refresh-mu refresh-discovery`.
+  A change to the hosted project needs `--yes`; without it the CLI answers with a consent error and does nothing.
   Off the cron minutes (:40 every hour; 08:10, 09:20, 09:50 UTC; Sunday 10:30): a deploy landing in a run's minute
   kills the run (§12.155).
 - **Before a deploy that tightens what a function requires, read that the deployed project holds it** (`P41`,
