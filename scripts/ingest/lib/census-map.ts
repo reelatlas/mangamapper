@@ -21,3 +21,14 @@ export function anchorsOnNoncanonRows<A extends AnchorRow>(anchors: A[], episode
   }
   return out;
 }
+
+export type ContinueRow = { series_id: string; episode: number; continue_chapter: number | null; continue_kind: string | null; continue_source: string | null };
+
+/**
+ * C6 / C7: a continue's provenance (continue_source: manual | healer | source) and its reason (continue_kind, C6's
+ * vocabulary) are written together: writeCuratedContinue writes both; heal-coverage-continues re-derives or clears its own
+ * rows whole, and stamps an absent kind on a curated row whose value agrees with the walk (C7). A row with a source and no kind is a writer that wrote one without the
+ * other. The twin of continue_provenance_missing (a continue with no source). The line says whether a continue value
+ * stands beside the source, since the two readings differ: a continue with no reason, or a source with no continue.
+ */
+export const continueSourceWithoutKind = (r: ContinueRow): boolean => !!r.continue_source && r.continue_kind == null;

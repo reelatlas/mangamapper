@@ -3,7 +3,8 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { anchorsOnNoncanonRows, type AnchorRow, type TypedRow } from './census-map';
+import { anchorsOnNoncanonRows, continueSourceWithoutKind, type AnchorRow, type ContinueRow, type TypedRow } from './census-map';
+import { CENSUS_CLASS_KINDS } from './census-kinds';
 import { MAPPING_MODES } from './rulings/mapping-modes';
 
 // vitest runs from the repo root (vite.config.ts); the test environment's import.meta.url is not a file URL
@@ -41,5 +42,25 @@ describe('anchorsOnNoncanonRows (A1 on every series)', () => {
     expect(skip).toBeGreaterThan(0);
     expect(loopEnd).toBeGreaterThan(skip);
     expect(AUDIT.slice(skip, loopEnd)).not.toMatch(/classes\.anchor_on_noncanon_row\.push/);
+  });
+});
+
+describe('continueSourceWithoutKind (C6 / C7)', () => {
+  const c = (r: Partial<ContinueRow>): ContinueRow => ({ series_id: 's', episode: 1, continue_chapter: 10, continue_kind: 'walk', continue_source: 'manual', ...r });
+
+  it('lists a source with no kind, with or without a continue value', () => {
+    expect(continueSourceWithoutKind(c({ continue_kind: null }))).toBe(true);
+    expect(continueSourceWithoutKind(c({ continue_kind: null, continue_chapter: null, continue_source: 'healer' }))).toBe(true);
+  });
+
+  it('passes a source with a kind, and no source at all (continue_provenance_missing is that class)', () => {
+    expect(continueSourceWithoutKind(c({}))).toBe(false);
+    expect(continueSourceWithoutKind(c({ continue_source: null, continue_kind: null }))).toBe(false);
+    expect(continueSourceWithoutKind(c({ continue_source: '', continue_kind: null }))).toBe(false);
+  });
+
+  it('the census counts it as a violation', () => {
+    expect(AUDIT).toMatch(/continueSourceWithoutKind\(a\)\) classes\.continue_source_without_kind\.push/);
+    expect(CENSUS_CLASS_KINDS.continue_source_without_kind).toBe('violation');
   });
 });
