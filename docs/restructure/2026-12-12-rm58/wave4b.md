@@ -217,6 +217,93 @@ into the records and a new dated baseline, in one commit.
 | Locked | Open | (none) | Not locked: a refresh may still change it |
 | Series relation | Remake | (none) | The same story made again |
 
-High and Medium are the two that decide something: research states a confidence today and no written line says
-what each means (`scripts/ingest/research/batch24/PROTOCOL.md` only says every anchor carries one). The drafts
-above are a proposal for that line, mine to word.
+CORRECTED 2026-12-13 (the blind check of the page's round 2): High and Medium already have a meaning, in my rule
+`R16`: high is "2+ independent sources agree on the exact chapter", medium is "a single strong source, or an
+arc-span derivation", and there is no low. The two drafts in the table above are replaced by the rule's words on
+the page (W19). The sentence that stood here said no written line defines them; that was wrong.
+
+### The page, round 2 (2026-12-13, on my notes)
+
+**My notes, as sent.** "for your calls can you help me understand each of them better its a little to ovague and ot
+sure i can make sense of what each does -- and also yes in our labels we need to make sure we are on alignment for
+what each label means and represents so if we need to do passes to confirm that we should -- so like the next
+chapter stuff definitely requires me to look and udnerstan how we are defining it and some cases where like an ep
+shows stuff already shown in previous episodes and where the continue point is is eomthing wed need to iron out and
+figure out which cases are approrpriate for what -- so can you help explain all the calls you made in better detail
+and any other labels we need better understanding of what the labels mean we hshould also explore". Then, mid-turn:
+"also for the wrods on row -- any recommendations you propose please let me know what labels you will change the
+existing ones to to help identify/calssify it along with the reason and uggested action".
+
+**The cause.** Round 1 gave each call one line and each row a sentence that mixed the label, its meaning and the
+action. Nothing showed a real episode, and the continue point's cases were never laid out.
+
+**What changed** (`page5/`: `words.py` gains `AFTER`, `CARDS`, `FOODWARS`, `DRAFTS`; `build.py` reads every figure a
+card states against the pulled rows and stops on a difference; `scripts/pull-more.sh` pulls the continue columns,
+read-only)
+- **Each call is a card**: today, what is off, real cases, recommended, if yes, if no
+- **Each word shows its label today, its label after, why, and the action**: 30 labels stay, 23 change or gain a value
+- **The continue point, case by case**: my ruling `C2` of 2026-09-07 in six lines, Food Wars 15 to 19 as five
+  episodes in a row, and every stored word counted by where its point sits against the episode's last chapter
+- **The 25 drafted meanings** are on the page, as W19
+
+**What the count found** (9,415 chapter positions, read 2026-12-13)
+- Nothing stored, the plain next chapter: 5,792. `open`: 2,636, every one the same chapter. `hole`: 345, every one
+  an earlier chapter
+- `walk`, 391, is three cases: 190 past adapted chapters, 198 the next chapter (on rows frozen as hand-set, 70 of
+  them worked out by the conversion of 2026-09-07; kept under `C6`'s "a curated one may stand ... its kind walk"),
+  3 the same chapter (Record of Ragnarok)
+- `post_series`, 205, hides its case: 163 next, 26 mid-chapter, 7 skipped, 9 past adapted. 18 point one chapter past
+  the last chapter held for the series (Summer Time Rendering at 140 of 139; Bleach at 480, one past the 479 held)
+- Of the 345 skipped chapters, 147 are adapted by a later episode and 198 never are, so far
+- `parity`, retired, 11 on Rosario + Vampire; 4 points with no word; 31 positions on loosely mapped series, no point
+- No screen reads a stored continue point: `src/data/catalog/assemble.ts` shows one a series, the furthest chapter
+  adapted plus one
+
+**The calls, as they now stand**
+- **W1, changed**: the label is worked out from the two numbers (Next chapter, Mid-chapter, Skipped chapter, Past
+  adapted chapters). Round 1's pick, "call `walk` Past adapted chapters", was made before the points were counted
+  and would have been wrong on 201 of the 391
+- **W16, new**: the finale is a yes or no beside the case
+- **W17, new**: after a skip, only the episode that skipped points back (`C2`'s own exception). Recommended: keep,
+  and work the still-unread chapters out as a second answer
+- **W18, new**: a point can land on a chapter no mapped episode covers (Naruto Shippuden 120 at 282, while the next
+  episode opens at 353; of episodes 1 to 42 only 32 holds a position, and the point is frozen as hand-set, so
+  mapping alone would not move it). Recommended: "Look again", and a census class on the pipeline's own test. A first count by a simple test of the session's: 69 points, 50 on series with unmapped
+  episodes before them
+- **W19, new**: the 25 drafts above, on the page
+- **W2 to W15**: as round 1, each now with its real case
+
+**The blind check** (a checker on the session's model, given the cards, the rows and the code, and none of the
+session's reasoning; 56 calls, 0.26 million, 13 minutes): 126 claims, 105 held, 15 wrong, 6 it could not verify from
+the files. The session read each of the 15 back in the rows, the rule or the note, and each held. Corrected on the
+page before my read:
+- **W19**: my rule `R16` does define High and Medium ("2+ independent sources agree on the exact chapter"; "a
+  single strong source, or an arc-span derivation"; no low). The two drafts now carry the rule's words. The line
+  above, "no written line says what each means", was wrong
+- **W13**: Haikyu 64's moved-scene note is withdrawn by a later note on the same episode; the example is now My
+  Hero Academia 109
+- **W14**: 25 notes contain the word recap, and 3 record a recap inside a canon or mixed episode
+- **W18**: Naruto Shippuden 120's point is frozen as hand-set, and episodes 1 to 31 hold no position either
+- **W12**: four reasons, not five, each in the row's note: 209 held for me, 141 waiting for research, 71 an
+  alternative telling, 38 watch-order rows; a work not fetched has no row
+- **W1 and Food Wars 17**: 70 of the 198 next-chapter points were worked out by the conversion and frozen, not set
+  by hand
+- **W15**: 21 of its 27 rows keep their label; **W17**: 147, not 144; **W2**: 45 researched positions and 2 script
+  pins; **W6**: a script does remove a hand-written position where my ruling says the row holds none; **W7**: one
+  of the 57 is Dragon Ball GT, a manga; **W9**: the label already in use is "Another work"
+- **Could not be verified from the files, and now said so or dropped**: that Bleach's chapter 480 is where its
+  sequel starts; that the Apothecary Diaries' novels are still coming out; how many seasons are a TV short or an
+  ONA (the pull holds no AniList format)
+- **Met on the way, to look at**: Naruto Shippuden 120's note names episodes 1 to 32 as covering chapters 245 to
+  281, and today's rows hold a position only on 32; 5 finished series store no `post_series` on their last mapped
+  episode (the checker's count, not read back)
+
+**Evidence.** The build: every typed figure equal to the pulled rows (it stopped once, on W12's 78, which is 70),
+the corrected ones included.
+`node --check` on the page's script: ok. Smoke run: 19 cards, 48 rows under a call, 5 with none, 30 labels stay and
+23 change, 8 continue rows over 9,384 points, 25 drafts, PROBE ok. Rendered at 1280 and 390 px in both themes: 0
+errors, no sideways overflow, 0 of 8 tables wider than their box at 1280. Published to the same link twice, the
+second after the blind check: version `1797195577-8942`; the file's hash on the artifact equals `shasum` of the
+build (`dd7a2a2b`).
+
+**Resume.** My answers to W1 to W19, by number. Stage 2 waits on them.

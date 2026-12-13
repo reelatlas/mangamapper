@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What each stored word really does</title>
-<meta name="claude:search" content="A working page for an anime-to-manga chapter catalog: the stored words whose agreed label does not say what the code makes the word do. Each row gives the stored word, what it really does, the agreed label and meaning, a verdict, and one recommendation, grouped into numbered calls to answer.">
+<meta name="claude:search" content="A working page for an anime-to-manga chapter catalog: the stored words whose agreed label does not say what the code makes the word do. The continue point case by case, each call as a card with a real episode, and each stored word with its label today, its label after, the reason and the action.">
 <!--PAGE-KIT-->
 <style>
 [hidden] { display: none !important; }
@@ -13,13 +13,31 @@
 .list { display: flex; flex-direction: column; gap: var(--spacing-gap-row); padding-top: var(--spacing-pad-panel); border-top: var(--border-hairline) solid var(--line); }
 .list:first-child { padding-top: 0; border-top: 0; }
 .lands { display: flex; flex-direction: column; align-items: flex-start; gap: var(--spacing-gap-tight); overflow-wrap: anywhere; }
+/* a call: its parts down the page, the name of each part beside its words */
+.parts { display: grid; grid-template-columns: calc(var(--spacing) * 36) minmax(0, 1fr); gap: var(--spacing-gap-tight) var(--spacing-gap-row); font: var(--text-small--font); margin: 0; }
+.parts dt, .parts dd { margin: 0; }
+.parts dd { overflow-wrap: anywhere; }
+.parts ul { display: flex; flex-direction: column; gap: var(--spacing-gap-tight); margin: 0; padding-left: calc(var(--spacing) * 5); }
+@media (max-width: 640px) { .parts { grid-template-columns: minmax(0, 1fr); } .parts dd { padding-bottom: var(--spacing-gap-tight); } }
 /* the tables fit their panel: every column a share of it */
-.fit { min-width: calc(var(--spacing) * 220); }
-.fit col.c-word { width: 15%; }
-.fit col.c-really { width: 30%; }
-.fit col.c-agreed { width: 23%; }
-.fit col.c-rec { width: 32%; }
+.fit { min-width: calc(var(--spacing) * 230); }
+.fit col.c-word { width: 13%; }
+.fit col.c-now { width: 20%; }
+.fit col.c-after { width: 23%; }
+.fit col.c-why { width: 25%; }
+.fit col.c-act { width: 19%; }
 .fit td, .fit th { overflow-wrap: anywhere; }
+.mid { min-width: calc(var(--spacing) * 190); }
+.mid col.c-8 { width: 8%; }
+.mid col.c-10 { width: 10%; }
+.mid col.c-12 { width: 12%; }
+.mid col.c-18 { width: 18%; }
+.mid col.c-22 { width: 22%; }
+.mid col.c-20 { width: 20%; }
+.mid col.c-24 { width: 24%; }
+.mid col.c-30 { width: 30%; }
+.mid col.c-60 { width: 60%; }
+.mid td, .mid th { overflow-wrap: anywhere; }
 </style>
 </head>
 <body>
@@ -42,29 +60,68 @@
     <ul class="points">
       <li>The labels page gave each stored word a new label and a one-line meaning</li>
       <li>Those meanings were written from descriptions, not from the code</li>
-      <li>Before the renames, four blind checkers read every word in the code that writes it</li>
       <li id="sum"></li>
       <li id="tally"></li>
       <li id="back"></li>
-      <li>Most rows keep their label and fix its one line. A few need another label or one more value</li>
+      <li>Below: <a href="#continue">the continue point, case by case</a>, then <a href="#my-calls">my calls</a>, each with a real episode, then <a href="#words">every word</a> with its label today and after</li>
     </ul>
+  </section>
+
+  <section class="panel" aria-labelledby="h-continue" id="continue">
+    <div class="head-text">
+      <h2 id="h-continue">The continue point, case by case</h2>
+      <p class="note">Where a reader who stops watching after an episode opens the book.</p>
+    </div>
+    <ul class="points">
+      <li>My ruling of 2026-09-07: the point is the first chapter not finished by this episode or an earlier one</li>
+      <li>Three candidates, and the lowest wins: a chapter this episode skipped; its last chapter, if it stopped inside it; else the chapter after, stepping past chapters already adapted</li>
+      <li>A recap, a flashback or a restaged scene of an earlier chapter never counts as adapting it, and never moves the point</li>
+      <li>A chapter above the point that the episode already showed is named in the point's note: "already seen here: skip on arrival"</li>
+      <li>What the next episode does is a note beside the point, never the number</li>
+      <li>No screen shows a point for each episode today. The screen shows one a series: the furthest chapter adapted, plus one</li>
+    </ul>
+    <div class="list">
+      <div class="head-text"><h3>Five episodes in a row: Food Wars 15 to 19</h3><p class="note">The anime plays these chapters out of order, so four cases show in one stretch.</p></div>
+      <div class="scroll"><table class="table mid" id="foodwars"></table></div>
+    </div>
+    <div class="list">
+      <div class="head-text"><h3>Every case, counted</h3><p class="note" id="cont-note"></p></div>
+      <div class="scroll"><table class="table mid" id="cont"></table></div>
+    </div>
+    <div class="list">
+      <div class="head-text"><h3>What is open</h3><p class="note">Four calls below, W1 and W16 to W18.</p></div>
+      <ul class="points">
+        <li>W1: the stored word walk holds three different cases, so the label is worked out from the two numbers</li>
+        <li>W16: the finale's word hides which case the point is</li>
+        <li>W17: after a skip, only the episode that skipped points back at the skipped chapter</li>
+        <li>W18: a point can land on a chapter we have not mapped, and read as a fact</li>
+      </ul>
+    </div>
   </section>
 
   <section class="panel" aria-labelledby="h-calls" id="my-calls">
     <div class="head-text">
       <h2 id="h-calls">My calls</h2>
-      <p class="note">Answer by number: "W1 yes". W15 covers every corrected meaning at once.</p>
+      <p class="note">Answer by number: "W1 yes". The continue point's four come first.</p>
     </div>
-    <ul class="rows" id="calls"></ul>
+    <div id="calls"></div>
   </section>
 
-  <section class="panel" aria-labelledby="h-rows">
+  <section class="panel" aria-labelledby="h-rows" id="words">
     <div class="head-text">
       <h2 id="h-rows">The words, one a row</h2>
-      <p class="note">What the word does is read from the code and my rules. The recommendation is the session's.</p>
+      <p class="note">Each word: its label today, its label after, why, and the action. The recommendation is the session's.</p>
     </div>
     <div class="chips" role="group" aria-label="Show" id="filter"></div>
     <div id="rows"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="h-drafts" id="drafts-panel">
+    <div class="head-text">
+      <h2 id="h-drafts">Values that had no meaning written</h2>
+      <p class="note">Call W19. Each draft follows the meanings beside it; mine to word.</p>
+    </div>
+    <div class="scroll"><table class="table mid" id="drafts"></table></div>
   </section>
 </main>
 <script>
@@ -73,39 +130,79 @@ const $ = (id) => document.getElementById(id);
 const esc = (v) => String(v).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const chip = (words, tone) => '<span class="chip"' + (tone ? ' data-tone="' + tone + '"' : '') + '>' + esc(words) + '</span>';
 const n = (v) => v.toLocaleString('en-US');
-const line = (name, tags, detail) => '<li class="row"><span class="row-name">' + name + '</span><span class="row-tags">' + tags + '</span><span class="row-detail">' + detail + '</span></li>';
 const state = { call: 'all' };
 const TONE = { different: 'warn', wider: 'accent', narrower: 'accent', gap: 'info' };
 const KTONE = { meaning: '', label: 'accent', add: 'good', data: 'warn', keep: 'info' };
+const CASE = { next: 'Next chapter', same: 'Mid-chapter', earlier: 'Skipped chapter', further: 'Past adapted chapters' };
+const ORDER = ['W1', 'W16', 'W17', 'W18'];
+const callRows = (id) => DATA.rows.filter((r) => r.call === id).length;
+// the meaning without its label in front, where the stored line opens with it
+const rest = (text, label) => (text.indexOf(label + ': ') === 0 ? text.slice(label.length + 2) : text);
 
+function card(c) {
+  const k = DATA.cards[c[0]];
+  const part = (name, html) => '<dt class="note">' + name + '</dt><dd>' + html + '</dd>';
+  const count = callRows(c[0]);
+  return '<div class="list" id="' + c[0] + '"><div class="head-text"><h3>' + esc(c[0]) + '. ' + esc(c[1]) + '</h3></div><dl class="parts">'
+    + part('Today', esc(k.today))
+    + part('What is off', esc(k.off))
+    + part(k.example.length === 1 ? 'A case' : 'Real cases', '<ul>' + k.example.map((x) => '<li>' + esc(x) + '</li>').join('') + '</ul>')
+    + part('Recommended', '<span class="bar">' + chip('Recommended', 'good') + '</span> ' + esc(k.pick))
+    + part('If yes', esc(k.yes))
+    + part('If no', esc(k.no))
+    + (k.note ? part('To know', esc(k.note)) : '')
+    + '</dl>' + (count ? '<div class="bar"><button type="button" class="chip" data-show="' + c[0] + '" aria-pressed="false">Its words below<span class="chip-n">' + count + '</span></button></div>' : '') + '</div>';
+}
 function table(g) {
   const rows = DATA.rows.filter((r) => r.group === g[0] && (state.call === 'all' || r.call === state.call));
   if (!rows.length) return '';
   const body = rows.map((r) => '<tr><th scope="row"><div class="lands"><code>' + esc(r.word) + '</code>' + (r.n === null ? '' : '<span>' + n(r.n) + (r.n === 1 ? ' row' : ' rows') + '</span>') + '</div></th>'
-    + '<td><div class="lands"><span>' + esc(r.really) + '</span>' + (r.read_back ? chip('Read back by the session', 'info') : '') + '</div></td>'
-    + '<td><div class="lands"><span>' + esc(r.agreed) + '</span>' + chip(DATA.verdicts[r.verdict], TONE[r.verdict]) + '</div></td>'
-    + '<td><div class="lands"><span class="bar">' + chip(DATA.kinds[r.kind], KTONE[r.kind]) + (r.call ? chip(r.call) : '') + '</span><span>' + esc(r.rec) + '</span></div></td></tr>').join('');
+    + '<td><div class="lands"><strong>' + esc(r.now) + '</strong><span>' + esc(rest(r.agreed, r.now)) + '</span></div></td>'
+    + '<td><div class="lands"><span class="bar">' + (r.now === r.after ? chip('Label stays') : chip('Label changes', 'accent')) + '</span><strong>' + esc(r.after) + '</strong><span>' + esc(rest(r.rec, r.after)) + '</span></div></td>'
+    + '<td><div class="lands"><span>' + esc(r.really) + '</span><span class="bar">' + chip(DATA.verdicts[r.verdict], TONE[r.verdict]) + (r.read_back ? chip('Read back by the session', 'info') : '') + '</span></div></td>'
+    + '<td><div class="lands"><span class="bar">' + chip(DATA.kinds[r.kind], KTONE[r.kind]) + (r.call ? chip(r.call) : '') + '</span><span>' + esc(r.action) + '</span></div></td></tr>').join('');
   return '<div class="list"><div class="head-text"><h3>' + esc(g[1]) + '</h3><p class="note">' + esc(g[2]) + '</p></div>'
-    + '<div class="scroll"><table class="table fit"><colgroup><col class="c-word"><col class="c-really"><col class="c-agreed"><col class="c-rec"></colgroup>'
-    + '<thead><tr><th scope="col">Stored word</th><th scope="col">What it really does</th><th scope="col">The label I agreed</th><th scope="col">Recommended</th></tr></thead><tbody>' + body + '</tbody></table></div></div>';
+    + '<div class="scroll"><table class="table fit"><colgroup><col class="c-word"><col class="c-now"><col class="c-after"><col class="c-why"><col class="c-act"></colgroup>'
+    + '<thead><tr><th scope="col">Stored word</th><th scope="col">Label today</th><th scope="col">Label after</th><th scope="col">Why: what the word really does</th><th scope="col">Action</th></tr></thead><tbody>' + body + '</tbody></table></div></div>';
 }
 function draw() {
-  $('filter').innerHTML = [['all', 'Every row', DATA.rows.length]].concat(DATA.calls.map((c) => [c[0], c[0], DATA.rows.filter((r) => r.call === c[0]).length]))
+  $('filter').innerHTML = [['all', 'Every row', DATA.rows.length]].concat(DATA.calls.filter((c) => callRows(c[0])).map((c) => [c[0], c[0], callRows(c[0])]))
     .map(([id, words, count]) => '<button type="button" class="chip" data-call="' + id + '" aria-pressed="' + (state.call === id) + '">' + esc(words) + '<span class="chip-n">' + count + '</span></button>').join('');
   $('rows').innerHTML = DATA.groups.map(table).join('');
 }
 
 $('read').textContent = DATA.read;
-$('sum').textContent = DATA.checked + ' stored words read: ' + DATA.same + ' mean what their label says, and ' + DATA.rows.length + ' rows below do not, or have no place';
+$('sum').textContent = 'Four blind checkers read ' + DATA.checked + ' stored words in the code: ' + DATA.same + ' mean what their label says, and ' + DATA.rows.length + ' rows below do not, or have no place';
 const V = DATA.by_verdict;
 $('tally').textContent = (V.different || 0) + ' say something else, ' + (V.wider || 0) + ' claim more than the word means, ' + (V.narrower || 0) + ' cover less than the word does, ' + (V.gap || 0) + ' have no place';
 $('back').textContent = 'The session read ' + DATA.read_back + ' of the worst back in the files the checkers cite, and each held';
-$('calls').innerHTML = DATA.calls.map((c) => line(esc(c[0]) + '. ' + esc(c[1]), chip(((k) => k + (k === 1 ? ' row' : ' rows'))(DATA.rows.filter((r) => r.call === c[0]).length)), '<span class="bar">' + chip('Recommended', 'good') + '<span>' + esc(c[2]) + '</span></span>')).join('');
+
+const cols = (list) => '<colgroup>' + list.map((w) => '<col class="c-' + w + '">').join('') + '</colgroup>';
+$('foodwars').innerHTML = cols([8, 22, 10, 10, 18, 22, 10]) + '<thead><tr><th scope="col">Episode</th><th scope="col">What it does</th><th scope="col" class="table-num">Last chapter</th><th scope="col" class="table-num">Continue at</th><th scope="col">Case</th><th scope="col">Why</th><th scope="col">Stored word</th></tr></thead><tbody>'
+  + DATA.foodwars.map((f) => '<tr><th scope="row">' + f.ep + '</th><td>' + esc(f.adapts) + '</td><td class="table-num">' + f.end + '</td><td class="table-num">' + f.point + '</td><td>' + chip(CASE[f.sits]) + '</td><td>' + esc(f.why) + '</td><td><code>' + esc(f.word) + '</code></td></tr>').join('') + '</tbody>';
+const totals = DATA.sits.map((s, i) => DATA.cont.reduce((a, c) => a + c.sits[i], 0));
+$('cont-note').textContent = n(DATA.positions) + ' chapter positions. Each column is where the point sits against the episode\'s last chapter. ' + DATA.no_point + ' positions on loosely mapped series have no point.';
+$('cont').innerHTML = cols([12, 30, 10, 12, 12, 12, 12]) + '<thead><tr><th scope="col">Stored word</th><th scope="col">What the word says</th><th scope="col" class="table-num">Points</th>' + DATA.sits.map((s) => '<th scope="col" class="table-num">' + CASE[s] + '</th>').join('') + '</tr></thead><tbody>'
+  + DATA.cont.map((c) => '<tr><th scope="row">' + (c.word && c.word !== '?' ? '<code>' + esc(c.word) + '</code>' : esc(c.name)) + '</th><td>' + esc(c.means) + '</td><td class="table-num">' + n(c.n) + '</td>' + c.sits.map((v) => '<td class="table-num">' + (v ? n(v) : '') + '</td>').join('') + '</tr>').join('')
+  + '<tr><th scope="row">Every point</th><td>The label, worked out (W1)</td><td class="table-num">' + n(totals.reduce((a, b) => a + b, 0)) + '</td>' + totals.map((v) => '<td class="table-num">' + n(v) + '</td>').join('') + '</tr></tbody>';
+
+const ordered = ORDER.map((id) => DATA.calls.find((c) => c[0] === id)).concat(DATA.calls.filter((c) => ORDER.indexOf(c[0]) < 0));
+$('calls').innerHTML = ordered.map(card).join('');
+$('drafts').innerHTML = cols([20, 20, 60]) + '<thead><tr><th scope="col">Question</th><th scope="col">Value</th><th scope="col">Draft meaning</th></tr></thead><tbody>'
+  + DATA.drafts.map((d) => '<tr><th scope="row">' + esc(d[0]) + '</th><td>' + esc(d[1]) + '</td><td>' + esc(d[2]) + '</td></tr>').join('') + '</tbody>';
+
 $('filter').addEventListener('click', (e) => {
   const b = e.target.closest('button');
   if (!b) return;
   state.call = b.dataset.call;
   draw();
+});
+$('calls').addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-show]');
+  if (!b) return;
+  state.call = b.dataset.show;
+  draw();
+  if ($('words').scrollIntoView) $('words').scrollIntoView();
 });
 draw();
 </script>
