@@ -15,6 +15,21 @@ structure in how we map our data".
 So the next page is not a show of the structure in `model.md`. It is the answer to one question, on real
 episodes: **given what an episode is made of, what is its type, why, and what happens when we cannot say.**
 
+My go, the same day, with what to keep in mind: "Ready to proceed with your plan, and just keep in mind as
+you're evaluating, like, part of what we identify is if, like our labels substantial, sliver, load bearing,
+like those are probably not the best labels we need to use. So as we scan the data, pull it in, like also come
+up with strategies on what are appropriate labels and classifications, and how we actually build the data
+structure and hierarchy, if we need to add more change labels or remove or combine or whatever else. Just be
+flexible to whatever the data says. We can build an optimal shape around it, and also allow for room for
+potential shapes that we haven't identified. And so when we do come across other things that we need to
+classify as shapes, we have a way to recognize that and make sure that we can incorporate it into our system
+too."
+
+What that changes in the plan: the workers' lists of words are for sorting only. Each records the measure
+words my rulings and the field actually use, beside the nearest provisional word, and lists every shape the
+parts model describes badly. The labels and the hierarchy are proposed from those lists after the wave, and
+the page shows them with their counts. "A shape we have not seen" becomes a lane of its own in the table.
+
 ## Where this starts from (read 2026-12-13)
 
 - The type is decided today by prose: `T26` to `T31`, with `T7`, `T8` and `T11` behind them, applied by a
@@ -119,3 +134,28 @@ my widths in both themes.
 
 The table becomes typed records and one function in `scripts/ingest/lib/` (`P2`), the T family is brought
 level with it through `/add-rule`, and the census gains the lanes. That is wave 4b, with the fact model.
+
+
+## Wave 0, as it ran (2026-12-13, 00:25 to 00:50 PST)
+
+- **A frozen copy** of the repo at `500ca5d8` for every reader (`git archive`), in the session's scratchpad.
+- **Inputs saved once by the session**, read-only: `episodes` (20,365 rows), `episode_annotations` (3,538),
+  `chapter_anchors` (9,415), `series` (375), each "rows n of n"; the census (`audit-ui-truth.ts`, read-only
+  since wave 4a), 737 lines; and the typing rulings exported from
+  `scripts/ingest/lib/rulings/episode-types.ts` by `classify/scripts/export.ts`: 154 blocks, 84 series, 944
+  episode pins (501 filler, 309 canon, 134 mixed).
+- **Three slices**, a series kept whole, balanced by the length of the reasons (`classify/scripts/slices.py`):
+  a, 27 series, 45 blocks, 429 pins; b, 28, 55, 239; c, 29, 54, 276. Each block carries what is stored on
+  its episodes; the notes are looked up an episode at a time (`note.py`).
+- **The lists of words tried on nine blocks** before any brief went out (fist-of-the-north-star twice,
+  fairy-tail, kenichi, twin-star-exorcists, beelzebub, kinnikuman, chrono-crusade, record-of-ragnarok): they
+  held with one word added, `echoes` (a part that follows a thread of the source without adapting its
+  scenes: chrono-crusade 17). What the nine showed of the measures in use: minutes ("~21 of ~22 minutes",
+  "canon to ~14:05"), pages ("ch 380 pp.22-end"), scenes, whether another episode adapts the same pages,
+  and whether the beat matters to the source's story. `T28` already says "size is not the test".
+- **Every command a brief names was run once by the session**: `q.mjs` (the four pulls), `fetch.mjs` (one
+  page, a 200), `rowcheck.py` with `q: 12` (ok), `note.py`, and `casecheck.py` on a hand-made line (its
+  checks passed; only coverage was short, as it should be).
+- **The briefs** are `classify/briefs/`: `shared.md`, `cases.md` (one text, the slice's letter filled in),
+  `field.md`, `edges.md`. The week's usage read 21% before the launch.
+- **Wave 1 launched 00:50 PST**: five workers at once on Opus 5.5 at high.
