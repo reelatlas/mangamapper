@@ -20,7 +20,7 @@ const TIME_BUDGET_MS = 115_000; // the whole run closes inside the edge wall clo
 const HALO_BUDGET = 150; // candidate media staged per run
 async function run() {
   const t0 = Date.now();
-  const runId = await startRun('anilist');
+  const runId = await startRun('discovery'); // its own name in ingest_runs, apart from refresh-anilist (RM58 fix 7, d-8)
   const counters = { fetched: 0, unchanged: 0, changed: 0, flagged: 0 };
   try {
     const r = await snapshotRankings({ timeBudgetMs: 75_000, sleepMs: 2100 });

@@ -23,7 +23,7 @@ const STALE_MS = 7 * 24 * 60 * 60 * 1000;
 const BATCH = 20;
 
 async function run() {
-  const runId = await startRun('resolve');
+  const runId = await startRun('mu'); // its own name in ingest_runs (RM58 fix 7, d-7)
   const counters = { fetched: 0, unchanged: 0, changed: 0, flagged: 0 };
   const notes: string[] = [];
   try {

@@ -76,6 +76,11 @@ describe('refresh-mu', () => {
     expect(mu.bestLatestKnown).toHaveBeenCalled();
     for (const args of mu.bestLatestKnown.mock.calls as unknown[][]) expect(args[3]).toBe('series-a');
   });
+  it('opens its run under its own name, not resolve (d-7)', async () => {
+    mu.fetchMuSeries.mockResolvedValue(payload);
+    await runRunner('refresh-mu');
+    expect(state.startRuns).toEqual(['mu']);
+  });
   it('an answer goes on to the next row', async () => {
     mu.fetchMuSeries.mockResolvedValue(payload);
     const out = await runRunner('refresh-mu');

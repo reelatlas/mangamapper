@@ -49,8 +49,12 @@ export async function selectAll<T = Record<string, unknown>>(
   return out;
 }
 
-// Every ingest write goes through a run so provenance is queryable.
-export async function startRun(source: 'afl' | 'afg' | 'anilist' | 'resolve'): Promise<number> {
+// Every ingest write goes through a run so provenance is queryable. A job runs under
+// its own name: 'mu' is the refresh-mu cron, 'discovery' the refresh-discovery cron
+// (RM58 fix 7, 2026-12-12: they ran as 'resolve' and 'anilist'); the vocabulary is
+// held by ingest_runs_source_check (migration 20261212100000).
+export type RunSource = 'afl' | 'afg' | 'anilist' | 'resolve' | 'mu' | 'discovery';
+export async function startRun(source: RunSource): Promise<number> {
   const { data, error } = await db.from('ingest_runs').insert({ source }).select('id').single();
   if (error) throw new Error(`startRun(${source}): ${error.message}`);
   return data.id as number;

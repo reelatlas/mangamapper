@@ -201,7 +201,7 @@ Three lanes carry airing shows, all on the crons (`docs/runbook.md`):
 Rules: `P3` lib → every edge · `P4` edge bundles carry the lib hash ·
 `P41` the cron gate · `P27` gates before commit.
 
-## 6. Schema (migrations `catalog_pipeline` → `series_short_names`, 61 files, `supabase/migrations/`)
+## 6. Schema (migrations `catalog_pipeline` → `ingest_runs_source_names`, 62 files, `supabase/migrations/`)
 
 Staging (service-role only; RLS enabled, no anon policies unless noted):
 
@@ -237,6 +237,10 @@ Canonical (anon `SELECT` via RLS):
 Ops:
 
 - `ingest_runs` — per-run counters (fetched/unchanged/changed/flagged) + status.
+  `source` names the job: `afl`, `afg`, `anilist`, `resolve` (scripts and
+  healers), `mu` (refresh-mu) and `discovery` (refresh-discovery), the last
+  two since 2026-12-12 (RM58 fix 7; before, they ran as `resolve` and
+  `anilist`, told apart by the note).
 - `ingest_flags` — kind, detail jsonb, status (open/confirmed/dismissed) — the confirm queue.
 - `series_ledger` — the tombstone ledger (`P40`): every series row's creation and deletion, written by triggers the application cannot skip; service-role only.
 
