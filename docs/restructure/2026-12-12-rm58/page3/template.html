@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every label we use</title>
+<meta name="claude:search" content="A working page for an anime-to-manga chapter catalog: every label stored today to classify an episode, a series and a related work, grouped, each with a short meaning and how many rows carry it. Under each group, what is missing, other names to consider, and what could be removed or merged.">
+<!--PAGE-KIT-->
+<style>
+[hidden] { display: none !important; }
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--spacing-gap-tight) var(--spacing-gap-row); }
+.points { display: flex; flex-direction: column; gap: var(--spacing-gap-tight); padding-left: calc(var(--spacing) * 5); font: var(--text-small--font); }
+.stack { display: flex; flex-direction: column; gap: var(--spacing-gap-panel); }
+.list { display: flex; flex-direction: column; gap: var(--spacing-gap-row); padding-top: var(--spacing-pad-panel); border-top: var(--border-hairline) solid var(--line); }
+.list:first-child { padding-top: 0; border-top: 0; }
+.ask { display: flex; flex-direction: column; align-items: flex-start; gap: var(--spacing-gap-tight); }
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="head">
+    <div class="head-text">
+      <h1>Every label we use</h1>
+      <p class="sub">What classifies an episode, a series and a related work today</p>
+      <p class="note">Counted from the database, <span id="read"></span>. Nothing here is changed or built.</p>
+    </div>
+    <div class="switch" role="radiogroup" aria-label="Theme">
+      <label><input type="radio" name="theme" value="system" checked>System</label>
+      <label><input type="radio" name="theme" value="light">Light</label>
+      <label><input type="radio" name="theme" value="dark">Dark</label>
+    </div>
+  </header>
+
+  <section class="panel" aria-labelledby="h-read">
+    <h2 id="h-read">How to read this</h2>
+    <ul class="points">
+      <li>One block a list of labels, grouped by what the list is about</li>
+      <li>Each label: the word as stored, what it says, how many rows carry it</li>
+      <li>"Or": other names to consider</li>
+      <li>"Missing": something we do not store and may need</li>
+      <li>"Remove or merge": something that could go</li>
+      <li id="sum"></li>
+    </ul>
+    <div class="chips" role="group" aria-label="Show" id="filter"></div>
+  </section>
+
+  <div class="stack" id="sections"></div>
+
+  <section class="panel" aria-labelledby="h-names">
+    <div class="head-text">
+      <h2 id="h-names">One word, three meanings</h2>
+      <p class="note">"Original" and "anime-only" are used three ways. Each needs its own word.</p>
+    </div>
+    <ul class="rows" id="names"></ul>
+  </section>
+
+  <section class="panel" aria-labelledby="h-recap">
+    <div class="head-text">
+      <h2 id="h-recap">Recap, as the example</h2>
+      <p class="note">Where recap lives today, and how it reads as a kind with a type inside.</p>
+    </div>
+    <ul class="rows" id="recap"></ul>
+  </section>
+
+  <section class="panel" aria-labelledby="h-shape">
+    <div class="head-text">
+      <h2 id="h-shape">A shape to react to</h2>
+      <p class="note">A suggestion only: four levels, each one question. Nothing above depends on it.</p>
+    </div>
+    <ul class="rows" id="shape"></ul>
+    <h3>Read together</h3>
+    <ul class="rows" id="together"></ul>
+  </section>
+</main>
+<script>
+const DATA = /*DATA*/null;
+const $ = (id) => document.getElementById(id);
+const esc = (v) => String(v).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const chip = (words, tone) => '<span class="chip"' + (tone ? ' data-tone="' + tone + '"' : '') + '>' + esc(words) + '</span>';
+const n = (v) => v.toLocaleString('en-US');
+const line = (name, tags, detail) => '<li class="row"><span class="row-name">' + name + '</span><span class="row-tags">' + tags + '</span><span class="row-detail">' + detail + '</span></li>';
+const state = { show: 'all' };
+
+function ask(words, tone, items) {
+  if (!items.length) return '';
+  return '<div class="ask">' + chip(words, tone) + '<ul class="points">' + items.map((i) => '<li>' + esc(i) + '</li>').join('') + '</ul></div>';
+}
+function list(g) {
+  const rows = g.labels.map((l) => line(l.code ? '<code>' + esc(l.word) + '</code>' : esc(l.word.charAt(0).toUpperCase() + l.word.slice(1)), chip(n(l.n)),
+    '<span>' + esc(l.says) + '</span>' + (l.other.length ? '<span class="bar">Or' + l.other.map((o) => chip(o, 'info')).join('') + '</span>' : ''))).join('');
+  return '<div class="list"><div class="head-text"><h3>' + esc(g.title) + '</h3><p class="note">' + esc(g.answers) + '. ' + esc(g.how) + '</p></div>'
+    + '<ul class="rows">' + rows + '</ul>' + ask('Missing', 'good', g.missing) + ask('Remove or merge', 'warn', g.remove) + '</div>';
+}
+function draw() {
+  $('filter').innerHTML = [['all', 'Everything']].concat(DATA.sections.map((s) => [s[0], s[1]])).map(([id, words]) => {
+    const count = DATA.groups.filter((g) => id === 'all' || g.section === id).reduce((t, g) => t + g.labels.length, 0);
+    return '<button type="button" class="chip" data-show="' + id + '" aria-pressed="' + (state.show === id) + '">' + esc(words) + '<span class="chip-n">' + count + '</span></button>';
+  }).join('');
+  $('sections').innerHTML = DATA.sections.filter((s) => state.show === 'all' || state.show === s[0]).map((s) =>
+    '<section class="panel" aria-labelledby="h-' + s[0] + '"><div class="head-text"><h2 id="h-' + s[0] + '">' + esc(s[1]) + '</h2><p class="note">' + esc(s[2]) + '</p></div>'
+    + DATA.groups.filter((g) => g.section === s[0]).map(list).join('') + '</section>').join('');
+}
+
+$('read').textContent = DATA.read;
+$('sum').textContent = DATA.labels + ' labels in ' + DATA.lists + ' lists, over ' + n(DATA.totals.episodes) + ' episodes, ' + DATA.totals.series + ' series and ' + DATA.totals.works + ' related works';
+$('names').innerHTML = [
+  line('The series is the story', chip(DATA.original.series + ' series'), '<span>Stored as <code>original</code>: the anime is its own source, so its episodes are canon</span><span class="bar">Or' + chip('anime-first', 'info') + chip('no source', 'info') + '</span>'),
+  line('Made for the anime', chip(DATA.original.rulings + ' of ' + DATA.original.groups + ' rulings'), '<span>My rulings say "anime-original" or "anime-only" for material that is not in the source: filler</span><span class="bar">Or' + chip('anime-only', 'info') + chip('studio-made', 'info') + '</span>'),
+  line('Only the anime tells it', chip(DATA.original.tellings + ' rows'), '<span>Stored as <code>anime_only</code> on a parallel telling: canon that the manga does not carry</span><span class="bar">Or' + chip('anime telling only', 'info') + '</span>'),
+].join('');
+const R = DATA.recap;
+$('recap').innerHTML = [
+  line('As a kind', chip(n(R.kind) + ' episode'), '<span>The whole episode is a recap</span>'),
+  line('As a note', chip(n(R.note) + ' episodes'), '<span>A recap stretch inside an episode</span><span>' + Object.entries(R.by_type).map(([t, c]) => c + ' ' + t).join(', ') + '</span>'),
+  line('As a related work', chip(n(R.works) + ' works'), '<span>A recap or compilation beside a series</span>'),
+  line('Recap', chip('Can be hidden', 'good'), '<span>Nothing new in it: a toggle hides it</span>'),
+  line('Recap / canon', chip('Always shown', 'accent'), '<span>New source material inside a recap: the toggle cannot hide it</span>'),
+  line('Recap / mixed', chip('Always shown', 'accent'), '<span>New source material and new anime-only material</span>'),
+  line('Recap / filler', chip('Can be hidden', 'good'), '<span>New anime-only material and nothing from the source</span>'),
+].join('');
+$('shape').innerHTML = [
+  line('1. Kind', chip('One'), '<span>What kind of release it is</span><span class="bar">' + ['Episode', 'Recap', 'Special', 'OVA', 'Movie'].map((w) => chip(w)).join('') + '</span>'),
+  line('2. Type', chip('One'), '<span>Where its story comes from</span><span class="bar">' + ['Canon', 'Mixed', 'Filler', 'Not classified yet'].map((w) => chip(w)).join('') + '</span>'),
+  line('3. How much is canon', chip('One, when it is not all or none'), '<span>A size in plain words, with minutes where a source prints them</span><span class="bar">' + ['A moment', 'A scene', 'About half', 'Most'].map((w) => chip(w)).join('') + '</span>'),
+  line('4. Notes', chip('Any number'), '<span>What else is true of it</span><span class="bar">' + ['Side story', 'Another work', 'Out of order', 'Shortened', 'Changed', 'Taken in as canon', 'Dropped later', 'Shown only here'].map((w) => chip(w)).join('') + '</span>'),
+].join('');
+$('together').innerHTML = [
+  line('Episode', chip('Canon'), '<span>A regular episode from the source</span>'),
+  line('Episode', chip('Filler') + chip('A scene'), '<span>Anime-only, with one source scene noted and where else it is adapted</span>'),
+  line('Episode', chip('Mixed') + chip('About half'), '<span>Half source, half anime-only</span>'),
+  line('Recap', chip('Canon') + chip('A scene'), '<span>A recap with a new source scene: always shown</span>'),
+  line('Movie', chip('Filler'), '<span>A film made for the anime</span>'),
+  line('OVA', chip('Canon') + chip('Side story'), '<span>A side story from the source, outside the main line</span>'),
+].join('');
+$('filter').addEventListener('click', (e) => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  state.show = b.dataset.show;
+  draw();
+});
+draw();
+</script>
+</body>
+</html>

@@ -335,3 +335,46 @@ Numbered so I can answer by number. Each is on the page.
 - The session's window: from 22% to 50% where 36% was set. The cause: the kit's gate ran five times for the
   lessons check-in (a size rule, a headline's form, two pair keys), and wave 0's tools were written here
 
+## The labels page (2026-12-13, after my look at the first page)
+
+My words on the first page: "On the artifact, this is too hard for me to understand. I think where we need to
+start is to list out every single label and identifier we use to classify our data and give just a very concise
+description of what it classifies if the labels or identifiers are similar categories or groups, make sure to
+have them groups. But I just want a single page focused on that ... any potential suggestions you have in terms
+of maybe what isn't currently a label, but we need to add ... alternative names to existing labels ... if
+there's anything you think we should remove as a kind or data type, like that is also its own section like
+within the group." My example: "We should probably have a kind that is recap, just like we have one for movies.
+And then within recap, it can have different classifications. It could be filler, it could be canon, or it
+could just be recap with nothing else, and then or mixed ... a toggle ... If a recap does include any canon
+material, then if they wanted to toggle it off, then they wouldn't be able to because there's canon. So we
+display it as like canon/recap." On levels: "like level 1 labels, and then, you know, like level 2 labels,
+level 3 labels, if that's even necessary". On a word: "we have this word like an original episode. I mean,
+that's confusing. Is original to what the studio created, so it's filler, or is it original to the canon?"
+And on the ten calls: "I don't know if there's, any calls that we can necessarily address just yet."
+
+So the ten calls above wait. The labels come first.
+
+https://claude.ai/artifact/AKpssj8jHddwkfYWwa98dp, built by `page3/build.py` on the kit's page kit, from
+columns `page3/scripts/pull.sh` reads (read-only), the session alone, no agents.
+
+- What it shows: 119 labels in 29 lists, in six sections (an episode; what it is made of; where the reader
+  is; a series; a related work; where a value came from). Each label: the word as stored, what it says in a
+  few words, how many rows carry it, other names to consider. Under each list: what is missing, and what could
+  be removed or merged. Then three short panels: one word with three meanings ("original" and "anime-only"),
+  recap as my example with today's counts, and a four-level shape to react to (kind, type, how much is canon,
+  notes).
+- What stands behind it: every count is counted by the build from rows pulled 2026-12-13, and the build stops
+  on a stored value the page has no line for (it stopped once, on the related works' relation words, and the
+  lines were added); the smoke run presses every filter and counts the labels drawn against the data
+  (`page3/scripts/probe.js`, PROBE ok); rendered at 1280 and 390 px in both themes and read by the session.
+- The words a label "says", every other name, and the lists of what is missing or could go are the
+  session's, for my eye. Not on the page: the census's class names and the flags' kinds, which sort problems
+  and not data; the words of the rulings' own maps.
+- Found while counting: recap lives in three places (the kind on 1 episode, a note on 29, a related work's
+  kind on 72); the same four kind words are stored as three lists; `anime_only` on a parallel telling is a
+  third sense of anime-only.
+
+| round | what changed | my words |
+|---|---|---|
+| 1 | first publish | |
+
