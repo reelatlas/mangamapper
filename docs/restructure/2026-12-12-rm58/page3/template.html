@@ -152,9 +152,9 @@ $('rows').addEventListener('click', (e) => {
   draw();
 });
 $('names').innerHTML = [
-  line('The series is the story', chip(DATA.original.series + ' series'), '<span>Stored as <code>original</code>: the anime is its own source, so its episodes are canon</span><span class="bar">Or' + chip('anime-first', 'info') + chip('no source', 'info') + '</span>'),
-  line('Made for the anime', chip(DATA.original.rulings + ' of ' + DATA.original.groups + ' rulings'), '<span>My rulings say "anime-original" or "anime-only" for material that is not in the source: filler</span><span class="bar">Or' + chip('anime-only', 'info') + chip('studio-made', 'info') + '</span>'),
-  line('Only the anime tells it', chip(DATA.original.tellings + ' rows'), '<span>Stored as <code>anime_only</code> on a parallel telling: canon that the manga does not carry</span><span class="bar">Or' + chip('anime telling only', 'info') + '</span>'),
+  line('The series is the story', chip(DATA.original.series + ' series'), '<span>Stored as <code>original</code>: the anime is its own source, so its episodes are canon</span><span class="bar">Or' + chip('anime, as its source type', 'info') + chip('anime-first, as its relation', 'info') + '</span>'),
+  line('Made for the anime', chip(DATA.original.rulings + ' of ' + DATA.original.groups + ' rulings'), '<span>My rulings say "anime-original" or "anime-only" for material that is not in the source: filler</span><span class="bar">Or' + chip('added by the studio', 'info') + '</span>'),
+  line('Only the anime tells it', chip(DATA.original.tellings + ' rows'), '<span>Stored as <code>anime_only</code> on a parallel telling: canon that the manga does not carry</span><span class="bar">Or' + chip('anime alone', 'info') + '</span>'),
 ].join('');
 const R = DATA.recap;
 $('recap').innerHTML = [
@@ -163,8 +163,8 @@ $('recap').innerHTML = [
   line('As a related work', chip(n(R.works) + ' works'), '<span>A recap or compilation beside a series</span>'),
   line('Recap', chip('Can be hidden', 'good'), '<span>Nothing new in it: a toggle hides it</span>'),
   line('Recap / canon', chip('Always shown', 'accent'), '<span>New source material inside a recap: the toggle cannot hide it</span>'),
-  line('Recap / mixed', chip('Always shown', 'accent'), '<span>New source material and new anime-only material</span>'),
-  line('Recap / filler', chip('Can be hidden', 'good'), '<span>New anime-only material and nothing from the source</span>'),
+  line('Recap / mixed', chip('Always shown', 'accent'), '<span>New source material and new material added by the studio</span>'),
+  line('Recap / filler', chip('Can be hidden', 'good'), '<span>New material added by the studio and nothing from the source</span>'),
 ].join('');
 $('shape').innerHTML = DATA.structure.map((b) => '<div class="list"><div class="head-text"><h3>' + esc(b.title) + '</h3><p class="note">' + esc(b.note) + '</p></div><ul class="rows">'
   + b.fields.map((f) => line(esc(f.name), chip(f.many), '<span>' + esc(f.answers) + '</span>' + f.values.map((v) => '<span class="bar">' + chip(v[0]) + (v[1] ? '<span>' + esc(v[1]) + '</span>' : '') + '</span>').join('')
@@ -173,10 +173,10 @@ $('shape-said').textContent = DATA.structure.reduce((t, b) => t + b.fields.lengt
 $('goes').innerHTML = DATA.goes.map((g) => '<li>' + esc(g) + '</li>').join('');
 $('together').innerHTML = [
   line('TV', chip('Canon'), '<span>A regular episode from the source</span>'),
-  line('TV', chip('Filler') + chip('A scene'), '<span>Anime-only, with one source scene noted and where else it is adapted</span>'),
-  line('TV', chip('Mixed') + chip('About half'), '<span>Half source, half anime-only</span>'),
+  line('TV', chip('Filler') + chip('A scene'), '<span>Added by the studio, with one source scene noted and where else it is adapted</span>'),
+  line('TV', chip('Mixed') + chip('About half'), '<span>Half source, half added by the studio</span>'),
   line('Recap', chip('Canon') + chip('A scene'), '<span>A recap with a new source scene: always shown</span>'),
-  line('Movie', chip('Filler'), '<span>A film made for the anime</span>'),
+  line('Movie', chip('Filler'), '<span>A film added by the studio, not in the source</span>'),
   line('OVA', chip('Canon') + chip('Side story'), '<span>A side story from the source, outside the main line</span>'),
 ].join('');
 $('filter').addEventListener('click', (e) => {
