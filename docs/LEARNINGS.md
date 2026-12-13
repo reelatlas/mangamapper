@@ -372,5 +372,5 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 - The classification pass's first page showed a proposal: five new facts, a decision table, ten calls, on switches over 295 ruled groups. My words: "this is too hard for me to understand ... list out every single label and identifier we use to classify our data and give just a very concise description". The second page, the 119 labels stored today in 29 lists with what each says, its count, other names, what is missing and what could go, was built in forty minutes from columns already pulled.
 - What I do now: before a page proposes new words or a new shape, a page of the words that exist, grouped, in the words as stored, each with a few words on what it says and its count; the proposal follows on my reaction to that list, and calls wait until the words are agreed.
 
-**Promoted:** `docs/restructure/2026-12-12-rm58/classify.md` ▸ "The labels page"; kit: pending.
+**Promoted:** `docs/restructure/2026-12-12-rm58/classify.md` ▸ "The labels page"; the kit's `global/CLAUDE.md` ▸ How Sean works (kit:S70, new, on my yes of 2026-12-13).
 

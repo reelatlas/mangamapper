@@ -377,4 +377,6 @@ columns `page3/scripts/pull.sh` reads (read-only), the session alone, no agents.
 | round | what changed | my words |
 |---|---|---|
 | 1 | first publish | |
+| 2 | each list is a table with my recommendation in its last column: keep, rename, split, replace or retire for a label (82, 27, 4, 4, 2 of 119); add or later for a thing missing (16, 3); do it for a thing to remove or merge (17). A switch shows only what would change. The tables fit their panel at 1280 px (measured: 0 of 48 wider than their box) and scroll sideways at 390 px | "can you also include youre recommendations to any of the proposed names, missing, or remove/merge/ or adds? maybe like a far right oclumn or whatever you decide" |
+| 3 | the last card is the whole recommended structure: 23 questions in 6 blocks where there are 29 lists today, each with its values and the stored words that land in it; the build stops on a stored label with no place in it. Then what goes away, and six examples read together | "like the bottom section if yo uhave just a complete recommendation for how our structure should be completely re-ordered and remapped in an optimal way can you show what that is, like as it's own card iguess"; "or is that what the bottom is?" |
 
