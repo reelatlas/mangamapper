@@ -128,4 +128,97 @@ Estimate: 15 minutes; 0.5 million agent tokens; the session's window from 60% to
 
 ## As it ran
 
-Written by the session when the three have reported.
+Three workers at once, 2026-12-13 07:20 to 07:29 UTC, none refused; 0.38 million agent tokens where 0.5 was
+set; 23 to 47 calls where 55 to 60 were set. Every rows file passes the row check (285 rows). Their files are
+in `model/fit/`, `model/works/` and `model/field/` beside this file. No checker has read them yet: the fit's
+counts are a script's and add up to the table; the works' twins rest on a title match; the field's rows are
+proven against saved pages.
+
+## What the three found
+
+**fit: the six-fact sketch against every stored episode** (`model/fit/combos.jsonl`, 317 combinations)
+- 19,761 of 20,365 episodes map to exactly one set of facts
+- 282 fit two sets, 317 meet a word the sketch lacks, 5 are stored faults (the two filler rows with an anchor;
+  one-piece 214, 216 and 319)
+- What the holes say, in order of weight:
+  1. No fact has a word for "not known yet": 258 rows that are canon only by default (the 34 staged series),
+     18 with no format, 4 with an unverified share
+  2. A mixed episode is two things at once and the sketch gives it one value a fact: `divergence` on 133 mixed
+     rows cannot say which part it speaks of; 12 rows adapt two works; 29 rows have a recap share with no words;
+     38 filler rows carry a side story of unknown weight
+  3. 70 mixed rows sit on series whose source is the anime itself
+  4. The parallel series (dragon-ball-super) needs a word for "tells the outline": 15 rows
+- Nothing in the six has a place for where the reader is (the anchor, 9,415 rows), the order, or the
+  continue point: they are a different kind of fact
+
+**works: every film, OVA, special and recap as stored** (`model/works/works.jsonl`, 1,204 works in 22 shapes)
+- Only works numbered into a run (stored as episode rows) answer all three of my questions from data
+- 34 components with no episode span have no standing at all; 421 ledger rows have a null standing that means
+  four different things, told apart only by a note's first words
+- Nothing stored can say "show it beside the list": the one switch (`display_label`, set on none of 854 rows)
+  means "inside the list"
+- Nine works, perhaps ten, are stored twice in one series (a component and a ledger row)
+- Order is watch order everywhere; story order is stored nowhere (Kizumonogatari sits at 89.25 to 89.75)
+
+**field: what other catalogs carry** (`model/field/kinds.jsonl`, `gaps.jsonl`, `growth.jsonl`)
+- No catalog read (AniList, MyAnimeList, Kitsu, TMDB, TheTVDB) says what an episode adapts, how much, how
+  faithfully, or whose standing it has. That part of the structure would be ours alone
+- What they carry that the sketch lacks is place: an absolute number, where a special sits among the numbered
+  episodes (TheTVDB's airs-before and airs-after), several orders of one series side by side (TMDB's episode
+  groups, TheTVDB's season types), a finale mark, an episode linked to a film
+- How a list of words grows without breaking a reader: a retired word is kept with its successor, never
+  deleted (schema.org, Wikidata); a new word waits as pending before it is core (schema.org); a value outside
+  the list is reported, and the list is served as data so a reader can ask for it (Wikidata, TheTVDB)
+
+## The structure, as the session now proposes it (for my eye on the page; nothing is built)
+
+Four kinds of fact, kept apart, each with its own short lists of words. Every stored value of any of them
+carries what call 4 gave it: its source, its standing (derived, researched, ruled, locked), its citations, and
+a "look again" mark with a reason where I accepted it for now.
+
+1. **What an episode is made of: its parts.** An episode holds one part or several, and each part says:
+   - what it adapts: the series' source, a work on its reading chain, another work (named), the outline of a
+     parallel telling, nothing, or not known yet
+   - which chapters, where it adapts any
+   - how much of the episode it is: whole, substantial, a sliver, not known yet
+   - how it treats them: faithful, altered, departs, a recap of what was already shown, not known yet
+
+   This is the change the fit asks for. A mixed episode is a source part and an original part; a recap segment
+   is a part; an episode that adapts two works has two parts. `divergence`, `partial`, `graft`, `recap`,
+   `side_story` and the rest each become a value of one part.
+2. **What the episode is, as a whole.**
+   - its standing in canon, and whose: the source's own, adopted (by the author, the studio, the community),
+     none, not known yet; and whether it was dropped from canon later
+   - its format: tv, ova, special, movie, recap
+   - its type, canon, mixed or filler, is worked out from its parts and its standing, never typed by hand. A
+     ruling of mine on a type is stored as a ruling on a part or on the standing, so the reason stays with it
+3. **Where the reader is: position.** The chapter an episode ends on, and the continue point after it. A
+   position exists only where the parts say so (see call 4 below), and is nothing (a dash) otherwise.
+4. **Where it stands: place.** For an episode and for a work alike: its place in watch order, its place in
+   story order where that differs, whether it counts toward the series' episodes, and where it is shown: in
+   the episode list, beside it as a related work, or nowhere yet. A film and an OVA are a work with the same
+   facts as an episode, so one read answers "where does this film fit" whatever table it lives in.
+
+**How it grows.** Each fact and its words are one typed record, as a ledger rule is: the word, its meaning,
+its status (in use, pending, retired with its successor). The database's checks, the docs, the app's types and
+a census class "a value outside its list" are generated from the records. A word research needs and the list
+lacks is filed as a proposal with its example; my ruling adds it; nothing is typed into a column by hand. A
+retired word is kept and mapped, so a stored row and an outside reader never meet a word that vanished.
+
+## Call 4, thought through: what an anchor is for
+
+Today one row, an anchor, does two jobs: it says which chapters an episode draws on, and it says where the
+reader is. `A1` ("no anchor on a filler row") is really about the second job, and it collides with the first:
+blood-blockade-battlefront 12 is filler in type and still draws on chapters 1 to 14, out of order.
+
+- **Recommended:** keep the two apart, as facts 1 and 3 above. Any episode may record what it draws on, a
+  filler one included; that is how filler, a sliver, a graft and a loose retelling are told apart from the
+  data. A position (the reader's place) exists only where a part is the series' source or its reading chain,
+  is substantial or whole, and is not a departure. Then `A1` is no longer a rule someone must remember: a
+  filler episode has no such part, so it has no position, and a row that has one without such a part is a
+  fault the census counts on every series, loose ones included.
+- **What it costs:** the migration splits the anchor's two halves (`chapters_adapted` becomes parts; the END
+  and the continue stay as the position), and the 1,931 prose values in `chapters_adapted` are read into parts
+  by script where they parse and listed for research where they do not.
+- **The other ways:** `A1` binds everywhere as worded (the blood-blockade row loses what it draws on, which is
+  real information); or loose series are exempt (two rules for one question, and the census stays blind there).

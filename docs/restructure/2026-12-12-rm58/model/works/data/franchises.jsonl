@@ -1,0 +1,54 @@
+{"id":"yu-gi-oh","title":"Yu-Gi-Oh!","title_native":null,"note":null,"base_series_id":"yu-gi-oh-2000","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"dragon-ball","title":"Dragon Ball","title_native":null,"note":null,"base_series_id":"dragon-ball","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"fate","title":"Fate","title_native":null,"note":null,"base_series_id":"fate-stay-night","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"berserk","title":"Berserk","title_native":null,"note":null,"base_series_id":"berserk","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"bleach","title":"Bleach","title_native":null,"note":null,"base_series_id":"bleach","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"fist-of-the-north-star","title":"Fist of the North Star","title_native":null,"note":null,"base_series_id":"fist-of-the-north-star","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"naruto","title":"Naruto","title_native":null,"note":null,"base_series_id":"naruto","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"shaman-king","title":"Shaman King","title_native":null,"note":null,"base_series_id":"shaman-king","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"soul-eater","title":"Soul Eater","title_native":null,"note":null,"base_series_id":"soul-eater","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"a-certain-magical-index","title":"A Certain Magical Index (Toaru)","title_native":null,"note":null,"base_series_id":"a-certain-magical-index","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"ace-of-the-diamond","title":"Ace of the Diamond","title_native":null,"note":null,"base_series_id":"ace-of-the-diamond","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"attack-on-titan","title":"Attack on Titan","title_native":null,"note":null,"base_series_id":"attack-on-titan","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"barakamon","title":"Barakamon","title_native":null,"note":null,"base_series_id":"barakamon","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"cardcaptor-sakura","title":"Cardcaptor Sakura","title_native":null,"note":null,"base_series_id":"cardcaptor-sakura","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"cells-at-work","title":"Cells at Work!","title_native":null,"note":null,"base_series_id":"cells-at-work","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"clannad","title":"Clannad","title_native":null,"note":null,"base_series_id":"clannad","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"digimon","title":"Digimon","title_native":null,"note":null,"base_series_id":"digimon-digital-monsters","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"fruits-basket","title":"Fruits Basket","title_native":null,"note":null,"base_series_id":"fruits-basket","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"fullmetal-alchemist","title":"Fullmetal Alchemist","title_native":null,"note":null,"base_series_id":"fullmetal-alchemist","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"hunter-x-hunter","title":"Hunter x Hunter","title_native":null,"note":null,"base_series_id":"hunter-x-hunter","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"initial-d","title":"Initial D","title_native":null,"note":null,"base_series_id":"initial-d","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"inuyasha","title":"InuYasha","title_native":null,"note":null,"base_series_id":"inuyasha","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"danmachi","title":"DanMachi (Is It Wrong to Try to Pick Up Girls in a Dungeon?)","title_native":null,"note":null,"base_series_id":"is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"magi","title":"Magi","title_native":null,"note":null,"base_series_id":"magi-the-labyrinth-of-magic","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"negima","title":"Negima!","title_native":null,"note":null,"base_series_id":"negima","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"ghost-in-the-shell","title":"Ghost in the Shell","title_native":"攻殻機動隊","note":null,"base_series_id":"ghost-in-the-shell-stand-alone-complex","created_at":"2026-09-06T07:25:26.953383+00:00"}
+{"id":"jujutsu-kaisen","title":"JUJUTSU KAISEN","title_native":"呪術廻戦","note":null,"base_series_id":"jujutsu-kaisen","created_at":"2026-09-06T07:25:26.953383+00:00"}
+{"id":"kurokos-basketball","title":"Kuroko's Basketball","title_native":"黒子のバスケ","note":null,"base_series_id":"kurokos-basketball","created_at":"2026-09-06T07:25:26.953383+00:00"}
+{"id":"jojos-bizarre-adventure","title":"JoJo's Bizarre Adventure","title_native":"ジョジョの奇妙な冒険","note":null,"base_series_id":"jojos-bizarre-adventure","created_at":"2026-09-06T07:25:26.953383+00:00"}
+{"id":"blue-lock","title":"BLUE LOCK","title_native":"ブルーロック","note":null,"base_series_id":"blue-lock","created_at":"2026-09-06T07:25:26.953383+00:00"}
+{"id":"mobile-suit-gundam","title":"Mobile Suit Gundam","title_native":"機動戦士ガンダム","note":null,"base_series_id":"mobile-suit-gundam","created_at":"2026-09-06T07:25:26.953383+00:00"}
+{"id":"blue-exorcist","title":"Blue Exorcist","title_native":"青の祓魔師","note":null,"base_series_id":"blue-exorcist","created_at":"2026-09-06T07:25:26.953383+00:00"}
+{"id":"saint-seiya-knights-of-the-zodiac","title":"Saint Seiya","title_native":"聖闘士星矢","note":null,"base_series_id":"saint-seiya-knights-of-the-zodiac","created_at":"2026-09-06T07:25:26.953383+00:00"}
+{"id":"durarara","title":"Durarara!!","title_native":"デュラララ!!","note":null,"base_series_id":"durarara","created_at":"2026-09-06T07:25:26.953383+00:00"}
+{"id":"x","title":"X","title_native":"X−エックス−","note":null,"base_series_id":"x","created_at":"2026-09-06T07:25:26.953383+00:00"}
+{"id":"assassination-classroom","title":"Assassination Classroom","title_native":"暗殺教室","note":null,"base_series_id":"assassination-classroom","created_at":"2026-09-06T07:25:26.953383+00:00"}
+{"id":"detective-conan","title":"Detective Conan","title_native":"名探偵コナン","note":null,"base_series_id":"detective-conan","created_at":"2026-09-06T07:25:26.953383+00:00"}
+{"id":"yowamushi-pedal","title":"Yowamushi Pedal","title_native":"弱虫ペダル","note":null,"base_series_id":"yowamushi-pedal","created_at":"2026-09-06T07:25:26.953383+00:00"}
+{"id":"the-prince-of-tennis","title":"The Prince of Tennis","title_native":"テニスの王子様","note":null,"base_series_id":"the-prince-of-tennis","created_at":"2026-09-06T07:25:26.953383+00:00"}
+{"id":"magic-knight-rayearth","title":"Magic Knight Rayearth","title_native":"魔法騎士レイアース","note":null,"base_series_id":"magic-knight-rayearth","created_at":"2026-09-07T01:37:31.359537+00:00"}
+{"id":"my-hero-academia","title":"My Hero Academia","title_native":null,"note":null,"base_series_id":"my-hero-academia","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"one-piece","title":"One Piece","title_native":null,"note":null,"base_series_id":"one-piece","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"ranking-of-kings","title":"Ranking of Kings","title_native":null,"note":null,"base_series_id":"ranking-of-kings","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"ranma-1-2","title":"Ranma ½","title_native":null,"note":null,"base_series_id":"ranma-1-2","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"rurouni-kenshin","title":"Rurouni Kenshin","title_native":null,"note":null,"base_series_id":"rurouni-kenshin","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"sailor-moon","title":"Sailor Moon","title_native":null,"note":null,"base_series_id":"sailor-moon","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"gto","title":"GTO (Great Teacher Onizuka)","title_native":null,"note":null,"base_series_id":"gto-great-teacher-onizuka","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"hoshin-engi","title":"Hoshin Engi","title_native":null,"note":null,"base_series_id":"soul-hunter","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"sword-art-online","title":"Sword Art Online","title_native":null,"note":null,"base_series_id":"sword-art-online","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"the-seven-deadly-sins","title":"The Seven Deadly Sins","title_native":null,"note":null,"base_series_id":"the-seven-deadly-sins","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"to-love-ru","title":"To Love Ru","title_native":null,"note":null,"base_series_id":"to-love-ru","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"tokyo-ghoul","title":"Tokyo Ghoul","title_native":null,"note":null,"base_series_id":"tokyo-ghoul","created_at":"2026-09-05T06:16:28.958785+00:00"}
+{"id":"trigun","title":"Trigun","title_native":null,"note":null,"base_series_id":"trigun","created_at":"2026-09-05T06:39:08.536888+00:00"}
+{"id":"konosuba","title":"KonoSuba","title_native":null,"note":null,"base_series_id":"konosuba-gods-blessing-on-this-wonderful-world","created_at":"2026-09-05T06:39:08.536888+00:00"}

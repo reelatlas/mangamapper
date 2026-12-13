@@ -1,0 +1,15 @@
+{"fact": "absolute number of an episode beside its season number", "who_has_it": ["TheTVDB", "Kitsu", "TMDB (as an episode group)"], "in_sketch": false, "rows": ["f-20", "f-28", "f-14"]}
+{"fact": "where a special sits among the numbered episodes (airs before season and episode, airs after season)", "who_has_it": ["TheTVDB"], "in_sketch": false, "rows": ["f-20"]}
+{"fact": "several orders of one series held side by side (aired, DVD, absolute, story arc, production, regional)", "who_has_it": ["TheTVDB", "TMDB"], "in_sketch": false, "rows": ["f-14", "f-22"]}
+{"fact": "story arc as a grouping of episodes", "who_has_it": ["TMDB"], "in_sketch": false, "rows": ["f-14", "f-15"]}
+{"fact": "finale type of an episode (season, midseason, series)", "who_has_it": ["TheTVDB", "TMDB (episode_type, examples only)"], "in_sketch": false, "rows": ["f-20", "f-16"]}
+{"fact": "an episode row that is a movie or links to a movie record", "who_has_it": ["TheTVDB"], "in_sketch": false, "rows": ["f-21"]}
+{"fact": "relation between works (sequel, prequel, side story, parent, summary, full story, alternative setting or version, spin-off, compilation, contains)", "who_has_it": ["AniList", "MyAnimeList", "Kitsu (resource, no words documented)"], "in_sketch": false, "rows": ["f-2", "f-6", "f-29"]}
+{"fact": "ONA, TV short and music video as formats", "who_has_it": ["AniList", "MyAnimeList", "Kitsu"], "in_sketch": false, "rows": ["f-1", "f-5", "f-27"]}
+{"fact": "the source's medium in a long list (4-koma, web manga, light novel, visual novel, game, picture book, radio)", "who_has_it": ["AniList", "MyAnimeList"], "in_sketch": false, "rows": ["f-3", "f-7"]}
+{"fact": "a value kept with a standing (preferred, deprecated with a reason) instead of removed", "who_has_it": ["Wikidata"], "in_sketch": false, "rows": ["f-34", "f-36"]}
+{"fact": "what an episode adapts, and how much of it (fact 1 and 2)", "who_has_it": [], "in_sketch": true, "rows": ["f-9", "f-28", "f-45"]}
+{"fact": "how faithfully an episode adapts (fact 3)", "who_has_it": [], "in_sketch": true, "rows": ["f-9", "f-28", "f-45"]}
+{"fact": "whose standing an episode has: author, studio, community (fact 4)", "who_has_it": [], "in_sketch": true, "rows": ["f-9", "f-28", "f-45"]}
+{"fact": "dropped from canon later (fact 5)", "who_has_it": [], "in_sketch": true, "rows": ["f-9", "f-28", "f-45"]}
+{"fact": "recap as a kind of episode: the catalogs treat it as a numbering case (unnumbered or decimal goes to Specials), not a word on the episode", "who_has_it": ["TMDB", "TheTVDB"], "in_sketch": true, "rows": ["f-10", "f-18"]}

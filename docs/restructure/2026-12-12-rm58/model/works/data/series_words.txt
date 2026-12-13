@@ -1,0 +1,46 @@
+series rows 375
+word source_type [('light_novel', 44), ('manga', 276), ('manhwa', 2), ('original', 39), ('video_game', 4), ('visual_novel', 9), ('webtoon', 1)]
+word source_relation [('adaptation', 335), ('parallel', 1), (None, 39)]
+word mapping_mode [('chapter', 365), ('loose', 10)]
+word manga_status [('finished', 209), ('none', 95), ('publishing', 71)]
+word visibility [('public', 341), ('staged', 34)]
+word permanence [(None, 375)]
+equiv source_type=original <=> source_relation=None rows 39
+implies source_type=light_novel => source_relation=adaptation rows 44
+implies source_type=manhwa => source_relation=adaptation rows 2
+implies source_type=video_game => source_relation=adaptation rows 4
+implies source_type=visual_novel => source_relation=adaptation rows 9
+implies source_type=light_novel => mapping_mode=chapter rows 44
+implies source_type=manhwa => mapping_mode=chapter rows 2
+implies source_type=video_game => mapping_mode=chapter rows 4
+implies source_type=visual_novel => mapping_mode=chapter rows 9
+implies source_type=manhwa => manga_status=finished rows 2
+implies source_type=visual_novel => manga_status=none rows 9
+implies source_type=manhwa => visibility=public rows 2
+implies source_type=original => visibility=public rows 39
+implies source_type=video_game => visibility=public rows 4
+implies source_type=visual_novel => visibility=public rows 9
+implies source_relation=None => visibility=public rows 39
+implies manga_status=finished => source_relation=adaptation rows 209
+implies manga_status=none => mapping_mode=chapter rows 95
+implies visibility=staged => source_relation=adaptation rows 34
+combo {"source_type": "manga", "source_relation": "adaptation", "mapping_mode": "chapter", "manga_status": "finished", "visibility": "public"} count 180 examples ['beyblade-metal-fusion', 'cells-at-work']
+combo {"source_type": "manga", "source_relation": "adaptation", "mapping_mode": "chapter", "manga_status": "publishing", "visibility": "public"} count 63 examples ['witch-watch', 'hunter-x-hunter']
+combo {"source_type": "original", "source_relation": null, "mapping_mode": "chapter", "manga_status": "none", "visibility": "public"} count 38 examples ['yu-gi-oh-vrains', 'yu-gi-oh-gx']
+combo {"source_type": "light_novel", "source_relation": "adaptation", "mapping_mode": "chapter", "manga_status": "none", "visibility": "public"} count 33 examples ['fate-apocrypha', 'saga-of-tanya-the-evil']
+combo {"source_type": "manga", "source_relation": "adaptation", "mapping_mode": "chapter", "manga_status": "finished", "visibility": "staged"} count 18 examples ['magic-knight-rayearth-2026', 'tokyo-ghoul-jack']
+combo {"source_type": "light_novel", "source_relation": "adaptation", "mapping_mode": "chapter", "manga_status": "none", "visibility": "staged"} count 10 examples ['mobile-suit-gundam-unicorn', 'sword-art-online-progressive']
+combo {"source_type": "visual_novel", "source_relation": "adaptation", "mapping_mode": "chapter", "manga_status": "none", "visibility": "public"} count 9 examples ['yu-no-a-girl-who-chants-love-at-the-bound-of-this-world', 'clannad']
+combo {"source_type": "manga", "source_relation": "adaptation", "mapping_mode": "loose", "manga_status": "finished", "visibility": "public"} count 6 examples ['urusei-yatsura', 'rosario-vampire']
+combo {"source_type": "manga", "source_relation": "adaptation", "mapping_mode": "chapter", "manga_status": "publishing", "visibility": "staged"} count 4 examples ['houkago-no-ouji-sama', 'yowamushi-pedal-spare-bike']
+combo {"source_type": "video_game", "source_relation": "adaptation", "mapping_mode": "chapter", "manga_status": "none", "visibility": "public"} count 3 examples ['f-zero-gp-legend', 'ace-attorney']
+combo {"source_type": "manhwa", "source_relation": "adaptation", "mapping_mode": "chapter", "manga_status": "finished", "visibility": "public"} count 2 examples ['the-god-of-high-school', 'solo-leveling']
+combo {"source_type": "manga", "source_relation": "adaptation", "mapping_mode": "loose", "manga_status": "finished", "visibility": "staged"} count 2 examples ['city-hunter', 'elemental-gelade']
+combo {"source_type": "webtoon", "source_relation": "adaptation", "mapping_mode": "chapter", "manga_status": "none", "visibility": "public"} count 1 examples ['the-beginning-after-the-end']
+combo {"source_type": "manga", "source_relation": "adaptation", "mapping_mode": "chapter", "manga_status": "none", "visibility": "public"} count 1 examples ['dragon-ball-gt']
+combo {"source_type": "light_novel", "source_relation": "adaptation", "mapping_mode": "chapter", "manga_status": "publishing", "visibility": "public"} count 1 examples ['that-time-i-got-reincarnated-as-a-slime']
+combo {"source_type": "video_game", "source_relation": "adaptation", "mapping_mode": "chapter", "manga_status": "finished", "visibility": "public"} count 1 examples ['super-dragon-ball-heroes']
+combo {"source_type": "manga", "source_relation": "parallel", "mapping_mode": "chapter", "manga_status": "publishing", "visibility": "public"} count 1 examples ['dragon-ball-super']
+combo {"source_type": "original", "source_relation": null, "mapping_mode": "loose", "manga_status": "publishing", "visibility": "public"} count 1 examples ['outlaw-star']
+combo {"source_type": "manga", "source_relation": "adaptation", "mapping_mode": "loose", "manga_status": "publishing", "visibility": "public"} count 1 examples ['sgt-frog']
+combos 19 sum 375

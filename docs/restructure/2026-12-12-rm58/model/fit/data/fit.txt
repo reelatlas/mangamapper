@@ -1,0 +1,384 @@
+c-1 | count 4211 | fit one | canon | - | anchor afg | format tv | manga chapter public adaptation | align - | e.g. 07-ghost 1; 07-ghost 2
+c-2 | count 3351 | fit one | canon | - | anchor none | format tv | manga chapter public adaptation | align - | e.g. 07-ghost 5; 07-ghost 6
+c-3 | count 2567 | fit one | canon | - | anchor manual | format tv | manga chapter public adaptation | align - | e.g. a-certain-scientific-railgun 12; a-certain-scientific-railgun 40
+c-4 | count 2283 | fit one | filler | - | anchor none | format tv | manga chapter public adaptation | align - | e.g. a-certain-scientific-railgun 3; a-certain-scientific-railgun 14
+c-5 | count 1470 | fit one | canon | - | anchor none | format tv | original chapter public None | align - | e.g. angel-beats 1; angel-beats 2
+c-6 | count 929 | fit one | canon | - | anchor none | format tv | light_novel chapter public adaptation | align - | e.g. 86-eighty-six 1; 86-eighty-six 2
+c-7 | count 698 | fit one | canon | rearranged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. a-certain-scientific-railgun 32; a-certain-scientific-railgun 33
+c-8 | count 277 | fit one | filler | - | anchor none | format tv | manga loose public adaptation | align - | e.g. ouran-high-school-host-club 13; rosario-vampire 25
+c-9 | count 256 | fit one | mixed | - | anchor none | format tv | manga chapter public adaptation | align - | e.g. a-certain-scientific-railgun 2; ajin-demi-human 10
+c-10 | count 246 | fit one | canon | - | anchor none | format tv | visual_novel chapter public adaptation | align - | e.g. clannad 1; clannad 2
+c-11 | count 234 | fit one | canon | partial | anchor manual | format tv | manga chapter public adaptation | align - | e.g. a-certain-scientific-railgun 61; angel-heart 1
+c-12 | count 211 | fit one | canon | - | anchor none | format tv | manga loose public adaptation | align - | e.g. ouran-high-school-host-club 1; ouran-high-school-host-club 5
+c-13 | count 204 | fit one | filler | divergence | anchor none | format tv | manga chapter public adaptation | align - | e.g. a-certain-scientific-railgun 13; ajin-demi-human 25
+c-14 | count 147 | fit one | mixed | - | anchor manual | format tv | manga chapter public adaptation | align - | e.g. ace-of-the-diamond-act-ii 4; bleach 27
+c-15 | count 147 | fit one | canon | - | anchor none | format tv | video_game chapter public adaptation | align - | e.g. ace-attorney 1; ace-attorney 2
+c-16 | count 144 | fit one | canon | divergence | anchor manual | format tv | manga chapter public adaptation | align - | e.g. ajin-demi-human 14; angel-heart 26
+c-17 | count 138 | fit one | filler | - | anchor none | format tv | original chapter public None | align - | e.g. beyblade-burst-quadstrike 1; beyblade-burst-quadstrike 2
+c-18 | count 130 | fit one | mixed | - | anchor afg | format tv | manga chapter public adaptation | align - | e.g. attack-on-titan 22; attack-on-titan 33
+c-19 | count 107 | fit one | filler | - | anchor none | format tv | video_game chapter public adaptation | align - | e.g. ace-attorney 13; ace-attorney 30
+c-20 | count 106 | fit one | canon | graft | anchor manual | format tv | manga chapter public adaptation | align - | e.g. a-certain-scientific-railgun 57; ace-of-the-diamond-act-ii 52
+c-21 | count 87 | fit one | mixed | - | anchor none | format tv | manga loose public adaptation | align - | e.g. sgt-frog 1; sgt-frog 2
+c-22 | count 82 | fit one | canon | abridged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. ace-of-the-diamond-act-ii 53; ace-of-the-diamond-act-ii 56
+c-23 | count 81 | fit one | canon | - | anchor manual | format tv | light_novel chapter public adaptation | align - | e.g. re-zero-starting-life-in-another-world 2; re-zero-starting-life-in-another-world 3
+c-24 | count 76 | fit none | canon | - | anchor none | format tv | manga loose staged adaptation | align - | e.g. city-hunter 1; city-hunter 2
+c-25 | count 70 | fit two | mixed | - | anchor none | format tv | original chapter public None | align - | e.g. beyblade-x 5; beyblade-x 9
+c-26 | count 66 | fit one | canon | - | anchor none | format tv | manga chapter public parallel | align - | e.g. dragon-ball-super 3; dragon-ball-super 5
+c-27 | count 65 | fit one | canon | divergence,partial | anchor manual | format tv | manga chapter public adaptation | align - | e.g. beelzebub 48; beelzebub 50
+c-28 | count 63 | fit one | canon | partial | anchor none | format tv | manga chapter public adaptation | align - | e.g. assassination-classroom 14; assassination-classroom 28
+c-29 | count 61 | fit one | canon | adopted:community | anchor none | format tv | manga chapter public adaptation | align - | e.g. boruto-naruto-next-generations 221; boruto-naruto-next-generations 222
+c-30 | count 59 | fit one | mixed | rearranged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. assassination-classroom 5; beastars 42
+c-31 | count 54 | fit one | filler | graft | anchor none | format tv | manga chapter public adaptation | align - | e.g. a-certain-scientific-railgun 25; beelzebub 15
+c-32 | count 53 | fit none | canon | - | anchor none | format tv | manga chapter staged adaptation | align - | e.g. mobile-suit-gundam-thunderbolt 1; mobile-suit-gundam-thunderbolt 2
+c-33 | count 48 | fit one | canon | - | anchor afg | format tv | light_novel chapter public adaptation | align - | e.g. the-apothecary-diaries 1; the-apothecary-diaries 2
+c-34 | count 46 | fit none | canon | - | anchor none | format ova | manga chapter staged adaptation | align - | e.g. attack-on-titan-no-regrets 1; attack-on-titan-no-regrets 2
+c-35 | count 44 | fit one | canon | - | anchor afg-continua | format tv | manga chapter public adaptation | align - | e.g. 07-ghost 25; a-sign-of-affection 12
+c-36 | count 44 | fit one | canon | divergence | anchor none | format tv | manga chapter public adaptation | align - | e.g. assassination-classroom 9; assassination-classroom 10
+c-37 | count 41 | fit one | canon | partial,rearranged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. black-butler 49; bleach 153
+c-38 | count 41 | fit one | filler | - | anchor none | format tv | light_novel chapter public adaptation | align - | e.g. another 8; campione 2
+c-39 | count 40 | fit one | mixed | - | anchor none | format tv | light_novel chapter public adaptation | align - | e.g. campione 1; campione 3
+c-40 | count 37 | fit one | mixed | partial | anchor manual | format tv | manga chapter public adaptation | align - | e.g. bleach 119; bleach 120
+c-41 | count 35 | fit two | mixed | divergence | anchor manual | format tv | manga chapter public adaptation | align - | e.g. beastars 37; chrono-crusade 18
+c-42 | count 34 | fit two | filler | side_story | anchor none | format tv | manga chapter public adaptation | align - | e.g. detective-conan 1187; reborn 142
+c-43 | count 33 | fit one | canon | abridged,rearranged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. ace-of-the-diamond-act-ii 54; ace-of-the-diamond-act-ii 55
+c-44 | count 33 | fit one | filler | divergence | anchor none | format tv | manga loose public adaptation | align - | e.g. blood-blockade-battlefront 11; rosario-vampire 15
+c-45 | count 32 | fit one | filler | side_source | anchor none | format tv | manga chapter public adaptation | align - | e.g. black-clover 55; boruto-naruto-next-generations 106
+c-46 | count 31 | fit one | canon | adopted:author | anchor none | format tv | manga chapter public adaptation | align - | e.g. black-clover 130; black-clover 132
+c-47 | count 30 | fit one | canon | partial | anchor afg | format tv | manga chapter public adaptation | align - | e.g. blue-exorcist 38; jujutsu-kaisen 31
+c-48 | count 30 | fit one | canon | side_story | anchor none | format tv | manga chapter public adaptation | align - | e.g. bleach 208; bleach 210
+c-49 | count 26 | fit one | canon | abridged | anchor manual | format tv | light_novel chapter public adaptation | align - | e.g. re-zero-starting-life-in-another-world 12; re-zero-starting-life-in-another-world 13
+c-50 | count 25 | fit one | canon | graft,rearranged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. boruto-naruto-next-generations 293; detective-school-q 16
+c-51 | count 25 | fit none | canon | - | anchor manual | format ova | manga chapter staged adaptation | align - | e.g. the-prince-of-tennis-national-tournament 1; the-prince-of-tennis-national-tournament 2
+c-52 | count 25 | fit one | filler | loose_parallel | anchor none | format tv | manga chapter public adaptation | align - | e.g. ajin-demi-human 20; cardcaptor-sakura 27
+c-53 | count 25 | fit two | mixed | divergence | anchor none | format tv | manga chapter public adaptation | align - | e.g. chrono-crusade 19; detective-conan 128
+c-54 | count 24 | fit one | canon | rearranged | anchor manual | format tv | light_novel chapter public adaptation | align - | e.g. re-zero-starting-life-in-another-world 42; re-zero-starting-life-in-another-world 44
+c-55 | count 24 | fit one | canon | - | anchor none | format tv | original loose public None | align - | e.g. outlaw-star 3; outlaw-star 4
+c-56 | count 22 | fit one | canon | divergence,rearranged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. beastars 46; d-gray-man 104
+c-57 | count 19 | fit one | canon | - | anchor manual | format ova | manga chapter public adaptation | align - | e.g. heavens-lost-property 14; hunter-x-hunter 70
+c-58 | count 18 | fit one | mixed | graft | anchor manual | format tv | manga chapter public adaptation | align - | e.g. ace-of-the-diamond-act-ii 1; ajin-demi-human 12
+c-59 | count 18 | fit one | filler | divergence,loose_parallel | anchor none | format tv | manga chapter public adaptation | align - | e.g. ajin-demi-human 21; ajin-demi-human 23
+c-60 | count 17 | fit one | canon | - | anchor none | format tv | manga chapter public parallel | align divergent | e.g. dragon-ball-super 87; dragon-ball-super 88
+c-61 | count 15 | fit one | canon | adopted:author,divergence | anchor none | format tv | manga chapter public adaptation | align - | e.g. a-certain-scientific-railgun 15; a-certain-scientific-railgun 16
+c-62 | count 15 | fit one | canon | - | anchor none | format ova | manga chapter public adaptation | align - | e.g. hunter-x-hunter 63; hunter-x-hunter 64
+c-63 | count 15 | fit two | canon | loose_parallel | anchor none | format tv | manga chapter public adaptation | align - | e.g. sailor-moon 163; sailor-moon 174
+c-64 | count 14 | fit two | mixed | divergence,partial | anchor manual | format tv | manga chapter public adaptation | align - | e.g. beelzebub 34; beelzebub 51
+c-65 | count 14 | fit one | filler | partial | anchor none | format tv | manga chapter public adaptation | align - | e.g. black-clover 3; black-clover 68
+c-66 | count 14 | fit one | canon | rearranged | anchor none | format tv | manga loose public adaptation | align - | e.g. blood-blockade-battlefront 14; blood-blockade-battlefront 15
+c-67 | count 14 | fit none | canon | - | anchor none | format special | manga chapter staged adaptation | align - | e.g. detective-conan-wild-police-story 1; dragon-ball-episode-of-bardock 1
+c-68 | count 14 | fit one | filler | - | anchor none | format tv | manga chapter public parallel | align - | e.g. dragon-ball-super 42; dragon-ball-super 43
+c-69 | count 13 | fit one | canon | divergence | anchor afg | format tv | manga chapter public adaptation | align - | e.g. fire-force 61; fire-force 62
+c-70 | count 13 | fit two | mixed | divergence,rearranged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. ajin-demi-human 17; bleach 156
+c-71 | count 13 | fit one | canon | rearranged | anchor manual | format tv | manga loose public adaptation | align - | e.g. blood-blockade-battlefront 22; rosario-vampire 3
+c-72 | count 13 | fit none | canon | - | anchor none | format ova | light_novel chapter staged adaptation | align - | e.g. attack-on-titan-lost-girls 1; attack-on-titan-lost-girls 2
+c-73 | count 13 | fit one | canon | - | anchor none | format tv | manhwa chapter public adaptation | align - | e.g. the-god-of-high-school 1; the-god-of-high-school 2
+c-74 | count 13 | fit one | filler | retconned | anchor none | format tv | manga chapter public adaptation | align - | e.g. world-trigger 50; world-trigger 51
+c-75 | count 12 | fit one | canon | - | anchor afg | format tv | manhwa chapter public adaptation | align - | e.g. solo-leveling 1; solo-leveling 2
+c-76 | count 12 | fit one | mixed | partial,rearranged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. black-butler 1; dagashi-kashi 10
+c-77 | count 12 | fit one | canon | graft,partial | anchor manual | format tv | manga chapter public adaptation | align - | e.g. claymore 10; claymore 11
+c-78 | count 12 | fit one | canon | rearranged | anchor none | format tv | manga chapter public adaptation | align - | e.g. berserk 2; berserk 3
+c-79 | count 12 | fit none | canon | - | anchor none | format tv | light_novel chapter staged adaptation | align - | e.g. konosuba-an-explosion-on-this-wonderful-world 1; konosuba-an-explosion-on-this-wonderful-world 2
+c-80 | count 11 | fit one | canon | abridged | anchor afg | format tv | manga chapter public adaptation | align - | e.g. blue-lock 29; inuyasha 176
+c-81 | count 11 | fit one | canon | - | anchor manual | format tv | manga loose public adaptation | align - | e.g. blood-blockade-battlefront 23; blood-blockade-battlefront 24
+c-82 | count 11 | fit one | mixed | side_story | anchor none | format tv | manga chapter public adaptation | align - | e.g. bleach 206; bleach 207
+c-83 | count 11 | fit one | canon | divergence | anchor none | format tv | manga loose public adaptation | align - | e.g. blood-blockade-battlefront 1; blood-blockade-battlefront 2
+c-84 | count 10 | fit one | canon | - | anchor afg | format tv | webtoon chapter public adaptation | align - | e.g. the-beginning-after-the-end 1; the-beginning-after-the-end 2
+c-85 | count 10 | fit one | canon | - | anchor manual | format tv | manhwa chapter public adaptation | align - | e.g. solo-leveling 13; solo-leveling 14
+c-86 | count 10 | fit none | filler | recap | anchor none | format tv | manga chapter public adaptation | align - | e.g. bleach 266; boruto-naruto-next-generations 112
+c-87 | count 9 | fit one | canon | graft | anchor afg | format tv | manga chapter public adaptation | align - | e.g. barakamon 8; blue-exorcist 47
+c-88 | count 9 | fit one | canon | side_story | anchor manual | format tv | manga chapter public adaptation | align - | e.g. bleach 164; cells-at-work-code-black 1
+c-89 | count 9 | fit one | filler | - | anchor none | format tv | visual_novel chapter public adaptation | align - | e.g. clannad 13; clannad 14
+c-90 | count 8 | fit one | canon | rearranged | anchor manual | format ova | manga chapter public adaptation | align - | e.g. hunter-x-hunter 79; hunter-x-hunter 80
+c-91 | count 8 | fit one | canon | divergence | anchor manual | format tv | light_novel chapter public adaptation | align - | e.g. re-zero-starting-life-in-another-world 1; re-zero-starting-life-in-another-world 8
+c-92 | count 8 | fit one | canon | partial | anchor manual | format tv | light_novel chapter public adaptation | align - | e.g. re-zero-starting-life-in-another-world 6; re-zero-starting-life-in-another-world 7
+c-93 | count 8 | fit one | filler | divergence,graft | anchor none | format tv | manga chapter public adaptation | align - | e.g. beelzebub 39; black-butler 37
+c-94 | count 8 | fit one | canon | adopted:author,divergence,side_source | anchor none | format tv | manga chapter public parallel | align - | e.g. dragon-ball-super 19; dragon-ball-super 20
+c-95 | count 7 | fit one | canon | divergence | anchor manual | format ova | manga chapter public adaptation | align - | e.g. black-lagoon 25; black-lagoon 26
+c-96 | count 7 | fit one | canon | abridged,partial | anchor manual | format tv | manga chapter public adaptation | align - | e.g. dagashi-kashi 22; dragon-quest-the-adventure-of-dai 69
+c-97 | count 7 | fit one | canon | - | anchor mu | format tv | manga chapter public adaptation | align - | e.g. dr-stone 94; hayate-the-combat-butler 101
+c-98 | count 7 | fit none | canon | - | anchor none | format movie | manga chapter staged adaptation | align - | e.g. blue-lock-episode-nagi 1; ghost-in-the-shell-1995 1
+c-99 | count 7 | fit one | canon | - | anchor none | format ova | visual_novel chapter public adaptation | align - | e.g. clannad 24; clannad-after-story 25
+c-100 | count 6 | fit none | canon | - | anchor afg | format None | manga chapter public adaptation | align - | e.g. black-clover 171; black-clover 172
+c-101 | count 6 | fit one | canon | abridged,graft | anchor manual | format tv | manga chapter public adaptation | align - | e.g. a-certain-scientific-railgun 49; hajime-no-ippo-the-fighting 103
+c-102 | count 6 | fit one | canon | divergence,graft,rearranged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. ajin-demi-human 16; beastars 43
+c-103 | count 6 | fit one | canon | abridged,divergence | anchor manual | format tv | manga chapter public adaptation | align - | e.g. beelzebub 59; fist-of-the-north-star 123
+c-104 | count 6 | fit one | canon | divergence,partial,rearranged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. dragon-quest-the-adventure-of-dai 75; dragon-quest-the-adventure-of-dai 86
+c-105 | count 6 | fit one | canon | abridged,divergence,rearranged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. kinnikuman 42; kinnikuman 43
+c-106 | count 6 | fit one | canon | abridged,divergence | anchor manual | format tv | light_novel chapter public adaptation | align - | e.g. re-zero-starting-life-in-another-world 15; re-zero-starting-life-in-another-world 22
+c-107 | count 6 | fit one | mixed | partial | anchor none | format tv | manga chapter public adaptation | align - | e.g. naruto 38; naruto 52
+c-108 | count 5 | fit none | canon | - | anchor none | format tv | manga chapter public parallel | align anime_only,divergent | e.g. dragon-ball-super 50; dragon-ball-super 51
+c-109 | count 5 | fit one | mixed | graft,partial | anchor manual | format tv | manga chapter public adaptation | align - | e.g. bleach 149; dragon-ball-z-kai 113
+c-110 | count 5 | fit one | mixed | abridged | anchor manual | format ova | manga chapter public adaptation | align - | e.g. shounan-junai-gumi 1; shounan-junai-gumi 2
+c-111 | count 5 | fit one | canon | - | anchor none | format ova | light_novel chapter public adaptation | align - | e.g. another 0; monogatari-series 97
+c-112 | count 5 | fit one | canon | chain_source,divergence | anchor none | format tv | manga chapter public adaptation | align - | e.g. boruto-naruto-next-generations 21; boruto-naruto-next-generations 23
+c-113 | count 5 | fit one | filler | divergence,partial | anchor none | format tv | manga chapter public adaptation | align - | e.g. chrono-crusade 22; claymore 24
+c-114 | count 5 | fit two | filler | graft,side_source | anchor none | format tv | manga chapter public adaptation | align - | e.g. naruto-shippuden 452; naruto-shippuden 453
+c-115 | count 5 | fit one | filler | loose_parallel | anchor none | format tv | webtoon chapter public adaptation | align - | e.g. the-beginning-after-the-end 13; the-beginning-after-the-end 14
+c-116 | count 4 | fit one | canon | divergence | anchor none | format tv | manga chapter public parallel | align divergent | e.g. dragon-ball-super 79; dragon-ball-super 80
+c-117 | count 4 | fit one | canon | divergence,graft | anchor manual | format tv | manga chapter public adaptation | align - | e.g. ajin-demi-human 15; beelzebub 58
+c-118 | count 4 | fit one | canon | abridged,partial,rearranged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. kinnikuman 33; kinnikuman 34
+c-119 | count 4 | fit one | canon | abridged,divergence,partial,rearranged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. kinnikuman 35; kinnikuman 45
+c-120 | count 4 | fit one | canon | - | anchor manual | format ova | manga loose public adaptation | align - | e.g. to-love-ru 27; to-love-ru 28
+c-121 | count 4 | fit one | canon | divergence,side_story | anchor none | format tv | manga chapter public adaptation | align - | e.g. bleach 227; boruto-naruto-next-generations 39
+c-122 | count 4 | fit one | canon | chain_source | anchor none | format tv | manga chapter public adaptation | align - | e.g. boruto-naruto-next-generations 22; cobra-the-animation 10
+c-123 | count 4 | fit none | canon | - | anchor none | format special | light_novel chapter staged adaptation | align - | e.g. durarara-gaiden 1; durarara-gaiden 2
+c-124 | count 4 | fit two | mixed | divergence | anchor none | format tv | manga loose public adaptation | align - | e.g. to-love-ru 3; to-love-ru 6
+c-125 | count 4 | fit one | canon | - | anchor wiki | format tv | manga chapter public adaptation | align - | e.g. berserk-2016 12; berserk-2016 13
+c-126 | count 3 | fit two | mixed | divergence | anchor none | format tv | manga chapter public parallel | align anime_only,divergent | e.g. dragon-ball-super 1; dragon-ball-super 2
+c-127 | count 3 | fit two | mixed | divergence | anchor afg | format tv | manga chapter public adaptation | align - | e.g. the-promised-neverland 16; the-promised-neverland 17
+c-128 | count 3 | fit one | canon | graft | anchor afg-continua | format tv | manga chapter public adaptation | align - | e.g. ayakashi-triangle 12; record-of-ragnarok 42
+c-129 | count 3 | fit two | mixed | divergence,graft | anchor manual | format tv | manga chapter public adaptation | align - | e.g. elfen-lied 13; hunter-x-hunter 7
+c-130 | count 3 | fit none | canon | - | anchor manual | format None | manga chapter public adaptation | align - | e.g. fist-of-the-blue-sky 23; fist-of-the-blue-sky 24
+c-131 | count 3 | fit one | canon | abridged,graft,rearranged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. hajime-no-ippo-the-fighting 101; tokyo-mew-mew 25
+c-132 | count 3 | fit one | canon | partial | anchor manual | format ova | manga chapter public adaptation | align - | e.g. kamisama-kiss 26; kamisama-kiss 29
+c-133 | count 3 | fit one | mixed | - | anchor manual | format tv | manga loose public adaptation | align - | e.g. rosario-vampire 1; rosario-vampire 20
+c-134 | count 3 | fit one | mixed | rearranged | anchor manual | format tv | manga loose public adaptation | align - | e.g. rosario-vampire 7; rosario-vampire 12
+c-135 | count 3 | fit two | mixed | divergence,rearranged | anchor none | format tv | manga chapter public adaptation | align - | e.g. akame-ga-kill 20; akame-ga-kill 21
+c-136 | count 3 | fit one | canon | - | anchor none | format special | original chapter public None | align - | e.g. angel-beats 14; angel-beats 15
+c-137 | count 3 | fit one | mixed | rearranged | anchor none | format tv | manga chapter public adaptation | align - | e.g. berserk 1; fullmetal-alchemist 8
+c-138 | count 3 | fit none | filler | - | anchor none | format None | manga chapter public adaptation | align - | e.g. bleach-thousand-year-blood-war 45; bleach-thousand-year-blood-war 47
+c-139 | count 3 | fit two | filler | abridged,side_source | anchor none | format tv | manga chapter public adaptation | align - | e.g. boruto-naruto-next-generations 93; boruto-naruto-next-generations 94
+c-140 | count 3 | fit one | canon | graft | anchor none | format tv | manga chapter public adaptation | align - | e.g. bungo-stray-dogs 6; bungo-stray-dogs 7
+c-141 | count 3 | fit one | mixed | graft | anchor none | format tv | manga chapter public adaptation | align - | e.g. chrono-crusade 21; fullmetal-alchemist 21
+c-142 | count 3 | fit one | canon | abridged | anchor none | format tv | manga chapter public adaptation | align - | e.g. kinnikuman 5; magic-knight-rayearth 1
+c-143 | count 3 | fit two | filler | divergence,rearranged | anchor none | format tv | manga chapter public adaptation | align - | e.g. miss-kobayashis-dragon-maid 11; my-hero-academia 104
+c-144 | count 2 | fit none | canon | divergence,partial | anchor none | format tv | manga chapter public parallel | align anime_only,divergent | e.g. dragon-ball-super 94; dragon-ball-super 95
+c-145 | count 2 | fit one | filler | - | anchor none | format tv | manga chapter public parallel | align anime_only | e.g. dragon-ball-super 15; dragon-ball-super 52
+c-146 | count 2 | fit one | canon | side_story | anchor afg | format ova | manga chapter public adaptation | align - | e.g. haikyu 61; haikyu 62
+c-147 | count 2 | fit one | canon | divergence,rearranged | anchor manual | format ova | manga chapter public adaptation | align - | e.g. black-lagoon 28; black-lagoon 29
+c-148 | count 2 | fit one | canon | divergence,side_story | anchor manual | format tv | manga chapter public adaptation | align - | e.g. dragon-quest-the-adventure-of-dai 35; emma-a-victorian-romance 24
+c-149 | count 2 | fit two | mixed | abridged,divergence | anchor manual | format tv | manga chapter public adaptation | align - | e.g. erased 11; the-promised-neverland 22
+c-150 | count 2 | fit two | mixed | divergence,partial,rearranged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. eyeshield-21 57; fire-force 25
+c-151 | count 2 | fit one | canon | rearranged | anchor manual | format special | manga chapter public adaptation | align - | e.g. gintama 368; gintama 369
+c-152 | count 2 | fit two | mixed | loose_parallel | anchor manual | format tv | manga chapter public adaptation | align - | e.g. heavens-lost-property 25; heavens-lost-property 26
+c-153 | count 2 | fit one | canon | abridged,divergence,partial | anchor manual | format tv | manga chapter public adaptation | align - | e.g. kinnikuman 46; kinnikuman 47
+c-154 | count 2 | fit none | canon | divergence,rearranged,recap | anchor manual | format tv | manga chapter public adaptation | align - | e.g. naruto-shippuden 72; naruto-shippuden 113
+c-155 | count 2 | fit one | canon | abridged,rearranged | anchor manual | format tv | light_novel chapter public adaptation | align - | e.g. re-zero-starting-life-in-another-world 20; re-zero-starting-life-in-another-world 43
+c-156 | count 2 | fit one | canon | partial,rearranged | anchor manual | format tv | light_novel chapter public adaptation | align - | e.g. re-zero-starting-life-in-another-world 66; that-time-i-got-reincarnated-as-a-slime 16
+c-157 | count 2 | fit two | mixed | loose_parallel,rearranged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. reborn 29; reborn 73
+c-158 | count 2 | fit one | canon | rearranged,side_story | anchor manual | format tv | manga chapter public adaptation | align - | e.g. sket-dance 21; sket-dance 40
+c-159 | count 2 | fit one | canon | rearranged | anchor manual | format tv | manhwa chapter public adaptation | align - | e.g. solo-leveling 17; solo-leveling 18
+c-160 | count 2 | fit one | canon | graft | anchor manual | format tv | light_novel chapter public adaptation | align - | e.g. that-time-i-got-reincarnated-as-a-slime 23; that-time-i-got-reincarnated-as-a-slime 42
+c-161 | count 2 | fit one | canon | divergence | anchor manual | format tv | webtoon chapter public adaptation | align - | e.g. the-beginning-after-the-end 17; the-beginning-after-the-end 23
+c-162 | count 2 | fit one | canon | divergence,partial | anchor manual | format tv | webtoon chapter public adaptation | align - | e.g. the-beginning-after-the-end 19; the-beginning-after-the-end 20
+c-163 | count 2 | fit one | canon | divergence,rearranged,side_story | anchor manual | format tv | manga chapter public adaptation | align - | e.g. x 15; x 19
+c-164 | count 2 | fit two | mixed | divergence | anchor mu | format tv | manga chapter public adaptation | align - | e.g. project-arms 52; tokyo-ghoul 24
+c-165 | count 2 | fit one | canon | adopted:author,divergence,graft | anchor none | format tv | manga chapter public adaptation | align - | e.g. a-certain-scientific-railgun 46; a-certain-scientific-railgun 47
+c-166 | count 2 | fit two | mixed | divergence,partial | anchor none | format tv | manga chapter public adaptation | align - | e.g. ajin-demi-human 22; naruto-shippuden 417
+c-167 | count 2 | fit one | filler | divergence,retconned | anchor none | format tv | manga chapter public adaptation | align - | e.g. akame-ga-kill 23; akame-ga-kill 24
+c-168 | count 2 | fit one | filler | - | anchor none | format special | manga chapter public adaptation | align - | e.g. assassination-classroom 0; dragon-ball-gt 65
+c-169 | count 2 | fit two | mixed | divergence,side_story | anchor none | format tv | manga chapter public adaptation | align - | e.g. bleach 46; bleach 109
+c-170 | count 2 | fit none | canon | - | anchor none | format None | manga chapter public adaptation | align - | e.g. bleach-thousand-year-blood-war 46; bleach-thousand-year-blood-war 48
+c-171 | count 2 | fit one | canon | graft | anchor none | format tv | manga loose public adaptation | align - | e.g. blood-blockade-battlefront 13; ouran-high-school-host-club 20
+c-172 | count 2 | fit two | mixed | chain_source,divergence | anchor none | format tv | manga chapter public adaptation | align - | e.g. boruto-naruto-next-generations 24; trigun 18
+c-173 | count 2 | fit one | canon | - | anchor none | format movie | manga chapter public adaptation | align - | e.g. heavens-lost-property 28; initial-d 40
+c-174 | count 2 | fit none | filler | divergence,recap | anchor none | format tv | manga chapter public adaptation | align - | e.g. inuyasha 147; inuyasha 148
+c-175 | count 2 | fit one | canon | partial | anchor none | format ova | manga chapter public adaptation | align - | e.g. kamisama-kiss 27; kamisama-kiss 28
+c-176 | count 2 | fit none | filler | graft,recap | anchor none | format tv | manga chapter public adaptation | align - | e.g. my-hero-academia 39; one-piece 326
+c-177 | count 2 | fit fault | filler | divergence,unverified | anchor none | format tv | manga chapter public adaptation | align - | e.g. one-piece 214; one-piece 216
+c-178 | count 2 | fit one | canon | divergence | anchor none | format tv | original loose public None | align - | e.g. outlaw-star 1; outlaw-star 2
+c-179 | count 2 | fit one | filler | - | anchor none | format ova | manga chapter public adaptation | align - | e.g. rurouni-kenshin 99; rurouni-kenshin 100
+c-180 | count 2 | fit one | filler | rearranged | anchor none | format tv | manga chapter public adaptation | align - | e.g. sailor-moon 104; saint-seiya-knights-of-the-zodiac 26
+c-181 | count 2 | fit none | canon | - | anchor none | format movie | light_novel chapter staged adaptation | align - | e.g. sword-art-online-progressive 1; sword-art-online-progressive 2
+c-182 | count 2 | fit none | canon | - | anchor none | format None | light_novel chapter public adaptation | align - | e.g. that-time-i-got-reincarnated-as-a-slime 92; that-time-i-got-reincarnated-as-a-slime 93
+c-183 | count 2 | fit two | filler | retconned,side_story | anchor none | format tv | manga chapter public adaptation | align - | e.g. world-trigger 49; world-trigger 63
+c-184 | count 1 | fit two | canon | divergence | anchor none | format tv | manga chapter public parallel | align aligned,divergent | e.g. dragon-ball-super 78
+c-185 | count 1 | fit two | mixed | - | anchor none | format tv | manga chapter public parallel | align anime_only,divergent | e.g. dragon-ball-super 17
+c-186 | count 1 | fit one | filler | graft | anchor none | format tv | manga chapter public parallel | align anime_only,divergent | e.g. dragon-ball-super 4
+c-187 | count 1 | fit none | canon | divergence,side_source | anchor none | format tv | manga chapter public parallel | align anime_only,divergent | e.g. dragon-ball-super 6
+c-188 | count 1 | fit none | canon | divergence | anchor none | format tv | manga chapter public parallel | align anime_only,divergent | e.g. dragon-ball-super 90
+c-189 | count 1 | fit none | canon | partial | anchor none | format tv | manga chapter public parallel | align anime_only,divergent | e.g. dragon-ball-super 91
+c-190 | count 1 | fit none | canon | - | anchor none | format tv | manga chapter public parallel | align anime_only | e.g. dragon-ball-super 113
+c-191 | count 1 | fit one | filler | loose_parallel | anchor none | format tv | manga chapter public parallel | align anime_only | e.g. dragon-ball-super 22
+c-192 | count 1 | fit one | mixed | - | anchor none | format tv | manga chapter public parallel | align divergent | e.g. dragon-ball-super 16
+c-193 | count 1 | fit two | mixed | divergence,partial | anchor afg | format tv | manga chapter public adaptation | align - | e.g. beelzebub 26
+c-194 | count 1 | fit one | canon | rearranged | anchor afg | format tv | manga chapter public adaptation | align - | e.g. hunter-x-hunter-2011 96
+c-195 | count 1 | fit one | canon | abridged,partial | anchor afg | format tv | manga chapter public adaptation | align - | e.g. inuyasha 174
+c-196 | count 1 | fit none | canon | recap | anchor afg | format tv | manga chapter public adaptation | align - | e.g. mashle-magic-and-muscles 7
+c-197 | count 1 | fit fault | filler | - | anchor afg | format tv | manga chapter public adaptation | align - | e.g. my-dress-up-darling 13
+c-198 | count 1 | fit two | canon | adopted:author,graft | anchor afg | format tv | manga chapter public adaptation | align - | e.g. rurouni-kenshin-2023 34
+c-199 | count 1 | fit one | canon | graft,rearranged | anchor afg | format tv | manga chapter public adaptation | align - | e.g. world-trigger 73
+c-200 | count 1 | fit one | mixed | - | anchor afg-continua | format tv | manga chapter public adaptation | align - | e.g. akame-ga-kill 19
+c-201 | count 1 | fit one | canon | divergence | anchor afg-continua | format tv | manga chapter public adaptation | align - | e.g. kowloon-generic-romance 13
+c-202 | count 1 | fit none | canon | - | anchor afg-continua | format ova | manga chapter staged adaptation | align - | e.g. saint-seiya-the-lost-canvas 26
+c-203 | count 1 | fit one | mixed | partial | anchor afg-continua | format tv | manga chapter public adaptation | align - | e.g. twin-star-exorcists 20
+c-204 | count 1 | fit two | mixed | abridged,divergence,rearranged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. ajin-demi-human 19
+c-205 | count 1 | fit one | canon | abridged,partial,side_story | anchor manual | format tv | manga chapter public adaptation | align - | e.g. arms-alchemy 26
+c-206 | count 1 | fit one | canon | - | anchor manual | format special | manga chapter public adaptation | align - | e.g. attack-on-titan 88
+c-207 | count 1 | fit one | canon | graft | anchor manual | format special | manga chapter public adaptation | align - | e.g. attack-on-titan 89
+c-208 | count 1 | fit fault | filler | divergence | anchor manual | format tv | manga loose public adaptation | align - | e.g. blood-blockade-battlefront 12
+c-209 | count 1 | fit two | mixed | graft,loose_parallel | anchor manual | format tv | manga chapter public adaptation | align - | e.g. cardcaptor-sakura 5
+c-210 | count 1 | fit two | canon | loose_parallel | anchor manual | format tv | manga chapter public adaptation | align - | e.g. cardcaptor-sakura 68
+c-211 | count 1 | fit one | canon | rearranged,side_story | anchor manual | format ova | manga chapter public adaptation | align - | e.g. cardcaptor-sakura 71
+c-212 | count 1 | fit one | mixed | - | anchor manual | format special | manga chapter public adaptation | align - | e.g. dragon-ball-z-kai 98
+c-213 | count 1 | fit one | mixed | rearranged,side_story | anchor manual | format tv | manga chapter public adaptation | align - | e.g. eyeshield-21 88
+c-214 | count 1 | fit none | canon | partial | anchor manual | format None | manga chapter public adaptation | align - | e.g. fist-of-the-blue-sky 26
+c-215 | count 1 | fit two | mixed | divergence,graft,partial,rearranged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. fist-of-the-north-star 133
+c-216 | count 1 | fit none | mixed | divergence,partial,unverified | anchor manual | format tv | manga chapter public adaptation | align - | e.g. ghost-in-the-shell-2026 8
+c-217 | count 1 | fit one | canon | partial,side_story | anchor manual | format tv | manga chapter public adaptation | align - | e.g. heavens-lost-property 18
+c-218 | count 1 | fit two | mixed | divergence,rearranged,side_story | anchor manual | format tv | manga chapter public adaptation | align - | e.g. heavens-lost-property 23
+c-219 | count 1 | fit two | mixed | divergence | anchor manual | format movie | manga chapter public adaptation | align - | e.g. heavens-lost-property 27
+c-220 | count 1 | fit one | mixed | graft,rearranged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. hellsing 10
+c-221 | count 1 | fit one | mixed | - | anchor manual | format ova | manga chapter public adaptation | align - | e.g. kenichi-the-mightiest-disciple 51
+c-222 | count 1 | fit one | canon | graft | anchor manual | format ova | manga chapter public adaptation | align - | e.g. kenichi-the-mightiest-disciple 61
+c-223 | count 1 | fit one | canon | graft,partial,rearranged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. my-hero-academia 113
+c-224 | count 1 | fit none | canon | abridged,rearranged,recap | anchor manual | format tv | manga chapter public adaptation | align - | e.g. my-hero-academia 160
+c-225 | count 1 | fit two | mixed | loose_parallel,partial | anchor manual | format tv | manga chapter public adaptation | align - | e.g. naruto-shippuden 179
+c-226 | count 1 | fit none | mixed | rearranged,recap | anchor manual | format tv | manga chapter public adaptation | align - | e.g. naruto-shippuden 213
+c-227 | count 1 | fit none | canon | divergence,partial,recap | anchor manual | format tv | manga chapter public adaptation | align - | e.g. one-piece 886
+c-228 | count 1 | fit none | canon | divergence,partial | anchor manual | format tv | manga chapter staged adaptation | align - | e.g. orient 12
+c-229 | count 1 | fit none | canon | partial | anchor manual | format tv | manga chapter staged adaptation | align - | e.g. orient 24
+c-230 | count 1 | fit one | canon | divergence | anchor manual | format tv | manga loose public adaptation | align - | e.g. ouran-high-school-host-club 26
+c-231 | count 1 | fit none | mixed | partial,recap | anchor manual | format tv | manga chapter public adaptation | align - | e.g. project-arms 27
+c-232 | count 1 | fit one | canon | abridged,divergence,rearranged | anchor manual | format tv | light_novel chapter public adaptation | align - | e.g. re-zero-starting-life-in-another-world 21
+c-233 | count 1 | fit one | canon | abridged,divergence,partial | anchor manual | format tv | light_novel chapter public adaptation | align - | e.g. re-zero-starting-life-in-another-world 26
+c-234 | count 1 | fit one | canon | divergence,rearranged | anchor manual | format tv | light_novel chapter public adaptation | align - | e.g. re-zero-starting-life-in-another-world 30
+c-235 | count 1 | fit one | canon | abridged,partial | anchor manual | format tv | light_novel chapter public adaptation | align - | e.g. re-zero-starting-life-in-another-world 34
+c-236 | count 1 | fit one | canon | rearranged,side_story | anchor manual | format tv | light_novel chapter public adaptation | align - | e.g. re-zero-starting-life-in-another-world 45
+c-237 | count 1 | fit one | canon | abridged,divergence,graft | anchor manual | format tv | light_novel chapter public adaptation | align - | e.g. re-zero-starting-life-in-another-world 51
+c-238 | count 1 | fit one | canon | divergence,partial | anchor manual | format tv | light_novel chapter public adaptation | align - | e.g. re-zero-starting-life-in-another-world 54
+c-239 | count 1 | fit one | canon | divergence,partial,rearranged | anchor manual | format tv | light_novel chapter public adaptation | align - | e.g. re-zero-starting-life-in-another-world 67
+c-240 | count 1 | fit none | mixed | recap | anchor manual | format tv | manga chapter public adaptation | align - | e.g. reborn 119
+c-241 | count 1 | fit two | canon | loose_parallel,rearranged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. reborn 27
+c-242 | count 1 | fit none | canon | rearranged,recap | anchor manual | format tv | manga chapter public adaptation | align - | e.g. record-of-ragnarok 23
+c-243 | count 1 | fit none | canon | partial,rearranged,recap | anchor manual | format tv | manga chapter public adaptation | align - | e.g. record-of-ragnarok 28
+c-244 | count 1 | fit none | canon | recap | anchor manual | format tv | manga chapter public adaptation | align - | e.g. record-of-ragnarok 29
+c-245 | count 1 | fit one | mixed | partial,rearranged | anchor manual | format tv | manga loose public adaptation | align - | e.g. rosario-vampire 11
+c-246 | count 1 | fit one | canon | divergence,graft | anchor manual | format ova | manga chapter public adaptation | align - | e.g. rurouni-kenshin 95
+c-247 | count 1 | fit one | canon | divergence,partial | anchor manual | format ova | manga chapter public adaptation | align - | e.g. rurouni-kenshin 96
+c-248 | count 1 | fit one | canon | partial,rearranged | anchor manual | format ova | manga chapter public adaptation | align - | e.g. rurouni-kenshin 97
+c-249 | count 1 | fit one | mixed | abridged,partial,rearranged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. sket-dance 77
+c-250 | count 1 | fit one | canon | abridged | anchor manual | format tv | manhwa chapter public adaptation | align - | e.g. solo-leveling 25
+c-251 | count 1 | fit one | mixed | partial,rearranged | anchor manual | format tv | light_novel chapter public adaptation | align - | e.g. that-time-i-got-reincarnated-as-a-slime 30
+c-252 | count 1 | fit one | mixed | - | anchor manual | format tv | light_novel chapter public adaptation | align - | e.g. that-time-i-got-reincarnated-as-a-slime 4
+c-253 | count 1 | fit two | canon | loose_parallel | anchor manual | format tv | webtoon chapter public adaptation | align - | e.g. the-beginning-after-the-end 12
+c-254 | count 1 | fit one | canon | - | anchor manual | format tv | webtoon chapter public adaptation | align - | e.g. the-beginning-after-the-end 18
+c-255 | count 1 | fit one | canon | partial | anchor manual | format tv | webtoon chapter public adaptation | align - | e.g. the-beginning-after-the-end 22
+c-256 | count 1 | fit two | canon | divergence,loose_parallel | anchor manual | format tv | manga chapter public adaptation | align - | e.g. the-heroic-legend-of-arslan 22
+c-257 | count 1 | fit none | canon | rearranged | anchor manual | format ova | manga chapter staged adaptation | align - | e.g. the-prince-of-tennis-national-tournament 7
+c-258 | count 1 | fit two | mixed | divergence,loose_parallel,rearranged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. the-promised-neverland 21
+c-259 | count 1 | fit one | canon | divergence,graft,partial | anchor manual | format tv | manga chapter public adaptation | align - | e.g. the-seven-deadly-sins-four-knights-of-the-apocalypse 24
+c-260 | count 1 | fit two | mixed | divergence | anchor manual | format tv | manga loose public adaptation | align - | e.g. to-love-ru 1
+c-261 | count 1 | fit one | canon | abridged,divergence,side_story | anchor manual | format tv | manga chapter public adaptation | align - | e.g. tokyo-mew-mew 52
+c-262 | count 1 | fit one | mixed | abridged | anchor manual | format tv | manga chapter public adaptation | align - | e.g. toriko 144
+c-263 | count 1 | fit none | canon | - | anchor mu | format None | manga chapter public adaptation | align - | e.g. bleach-thousand-year-blood-war 50
+c-264 | count 1 | fit one | canon | divergence | anchor mu | format tv | manga chapter public adaptation | align - | e.g. bobobo-bo-bo-bobo 76
+c-265 | count 1 | fit none | canon | - | anchor mu | format tv | manga loose staged adaptation | align - | e.g. city-hunter 51
+c-266 | count 1 | fit one | canon | graft | anchor mu | format tv | manga chapter public adaptation | align - | e.g. kurokos-basketball 75
+c-267 | count 1 | fit none | canon | - | anchor mu | format tv | manga chapter staged adaptation | align - | e.g. trigun-stampede 19
+c-268 | count 1 | fit one | canon | - | anchor mu | format tv | manga loose public adaptation | align - | e.g. urusei-yatsura 194
+c-269 | count 1 | fit one | canon | side_story | anchor none | format tv | light_novel chapter public adaptation | align - | e.g. 86-eighty-six 10
+c-270 | count 1 | fit two | mixed | divergence,graft | anchor none | format tv | manga chapter public adaptation | align - | e.g. a-certain-scientific-railgun 41
+c-271 | count 1 | fit one | canon | adopted:studio,divergence | anchor none | format tv | manga chapter public adaptation | align - | e.g. beastars 44
+c-272 | count 1 | fit none | mixed | divergence,recap,side_source,side_story | anchor none | format tv | manga chapter public adaptation | align - | e.g. beelzebub 49
+c-273 | count 1 | fit two | filler | partial,side_source | anchor none | format tv | manga chapter public adaptation | align - | e.g. black-clover 56
+c-274 | count 1 | fit one | canon | graft,rearranged | anchor none | format tv | manga loose public adaptation | align - | e.g. blood-blockade-battlefront 18
+c-275 | count 1 | fit two | mixed | adopted:author,divergence,side_source | anchor none | format tv | manga chapter public adaptation | align - | e.g. boruto-naruto-next-generations 18
+c-276 | count 1 | fit one | canon | chain_source,divergence,partial | anchor none | format tv | manga chapter public adaptation | align - | e.g. boruto-naruto-next-generations 19
+c-277 | count 1 | fit one | canon | chain_source,partial | anchor none | format tv | manga chapter public adaptation | align - | e.g. boruto-naruto-next-generations 20
+c-278 | count 1 | fit one | filler | graft,rearranged | anchor none | format tv | manga chapter public adaptation | align - | e.g. cardcaptor-sakura 7
+c-279 | count 1 | fit one | filler | - | anchor none | format recap | visual_novel chapter public adaptation | align - | e.g. clannad-after-story 24
+c-280 | count 1 | fit one | canon | - | anchor none | format movie | original chapter public None | align - | e.g. cowboy-bebop 27
+c-281 | count 1 | fit one | filler | abridged,partial | anchor none | format tv | manga chapter public adaptation | align - | e.g. d-gray-man 66
+c-282 | count 1 | fit one | mixed | - | anchor none | format ova | manga chapter public adaptation | align - | e.g. deadman-wonderland 0
+c-283 | count 1 | fit two | canon | adopted:author,loose_parallel,side_source | anchor none | format tv | manga chapter public parallel | align - | e.g. dragon-ball-super 18
+c-284 | count 1 | fit one | filler | loose_parallel | anchor none | format ova | light_novel chapter public adaptation | align - | e.g. durarara 25
+c-285 | count 1 | fit two | mixed | divergence,loose_parallel | anchor none | format tv | manga chapter public adaptation | align - | e.g. emma-a-victorian-romance 23
+c-286 | count 1 | fit two | mixed | divergence,loose_parallel,partial | anchor none | format tv | manga chapter public adaptation | align - | e.g. erased 12
+c-287 | count 1 | fit none | filler | partial,recap | anchor none | format tv | manga chapter public adaptation | align - | e.g. eyeshield-21 39
+c-288 | count 1 | fit two | mixed | abridged,divergence,side_story | anchor none | format tv | manga chapter public adaptation | align - | e.g. fullmetal-alchemist 13
+c-289 | count 1 | fit two | mixed | divergence,side_source,side_story | anchor none | format tv | manga chapter public adaptation | align - | e.g. fullmetal-alchemist 37
+c-290 | count 1 | fit two | mixed | divergence,graft,side_story | anchor none | format tv | manga chapter public adaptation | align - | e.g. gto-great-teacher-onizuka 27
+c-291 | count 1 | fit one | filler | graft | anchor none | format special | manga chapter public adaptation | align - | e.g. hajime-no-ippo-the-fighting 76
+c-292 | count 1 | fit two | mixed | divergence,loose_parallel,side_story | anchor none | format tv | manga chapter public adaptation | align - | e.g. heavens-lost-property 24
+c-293 | count 1 | fit one | filler | abridged | anchor none | format ova | manga chapter public adaptation | align - | e.g. high-school-of-the-dead 13
+c-294 | count 1 | fit one | canon | - | anchor none | format ova | original chapter public None | align - | e.g. kill-la-kill 25
+c-295 | count 1 | fit one | filler | abridged,rearranged | anchor none | format tv | manga chapter public adaptation | align - | e.g. kinnikuman 41
+c-296 | count 1 | fit two | filler | divergence,partial,rearranged | anchor none | format tv | manga chapter public adaptation | align - | e.g. naruto-shippuden 71
+c-297 | count 1 | fit one | canon | - | anchor none | format movie | light_novel chapter public adaptation | align - | e.g. no-game-no-life 0
+c-298 | count 1 | fit fault | filler | unverified | anchor none | format tv | manga chapter public adaptation | align - | e.g. one-piece 319
+c-299 | count 1 | fit none | filler | recap,side_story | anchor none | format tv | manga chapter public adaptation | align - | e.g. reborn 154
+c-300 | count 1 | fit none | mixed | chain_source,divergence,recap | anchor none | format tv | manga loose public adaptation | align - | e.g. rosario-vampire 14
+c-301 | count 1 | fit two | filler | divergence,rearranged | anchor none | format tv | manga loose public adaptation | align - | e.g. rosario-vampire 4
+c-302 | count 1 | fit one | mixed | abridged | anchor none | format tv | manga chapter public adaptation | align - | e.g. sailor-moon 70
+c-303 | count 1 | fit two | mixed | loose_parallel,rearranged,side_story | anchor none | format tv | manga chapter public adaptation | align - | e.g. saint-seiya-knights-of-the-zodiac 32
+c-304 | count 1 | fit one | filler | loose_parallel,partial | anchor none | format tv | manga chapter public adaptation | align - | e.g. soul-eater 37
+c-305 | count 1 | fit one | filler | - | anchor none | format ova | visual_novel chapter public adaptation | align - | e.g. steins-gate 25
+c-306 | count 1 | fit one | canon | adopted:author | anchor none | format movie | light_novel chapter public adaptation | align - | e.g. sword-art-online 50
+c-307 | count 1 | fit two | filler | side_story | anchor none | format tv | light_novel chapter public adaptation | align - | e.g. that-time-i-got-reincarnated-as-a-slime 24
+c-308 | count 1 | fit one | filler | divergence,graft,loose_parallel | anchor none | format tv | webtoon chapter public adaptation | align - | e.g. the-beginning-after-the-end 24
+c-309 | count 1 | fit one | canon | - | anchor none | format tv | webtoon chapter public adaptation | align - | e.g. the-beginning-after-the-end 9
+c-310 | count 1 | fit one | filler | divergence,graft,loose_parallel | anchor none | format tv | manga chapter public adaptation | align - | e.g. the-promised-neverland 20
+c-311 | count 1 | fit one | canon | divergence | anchor none | format ova | manga loose public adaptation | align - | e.g. to-love-ru 29
+c-312 | count 1 | fit one | canon | graft | anchor none | format ova | manga loose public adaptation | align - | e.g. to-love-ru 31
+c-313 | count 1 | fit two | mixed | loose_parallel | anchor none | format tv | manga chapter public adaptation | align - | e.g. tokyo-mew-mew 21
+c-314 | count 1 | fit one | canon | abridged,partial | anchor none | format tv | manga chapter public adaptation | align - | e.g. tokyo-mew-mew 48
+c-315 | count 1 | fit one | filler | graft,partial | anchor none | format tv | manga chapter public adaptation | align - | e.g. trigun 6
+c-316 | count 1 | fit one | filler | abridged | anchor none | format tv | manga chapter public adaptation | align - | e.g. zatch-bell 119
+c-317 | count 1 | fit one | mixed | - | anchor wiki | format tv | manga chapter public adaptation | align - | e.g. berserk-2016 1
+
+fit one: 19761 episodes in 211 combinations
+fit two: 282 episodes in 55 combinations
+fit none: 317 episodes in 47 combinations
+fit fault: 5 episodes in 4 combinations
+type derived from the facts: 19930 episodes in 277 combinations, 0 differ from the stored type
+fit one with a fact open: 474 episodes
+fact adapts = "chain": 14 episodes
+fact adapts = "none": 3258 episodes
+fact adapts = "other": 43 episodes
+fact adapts = "source": 16801 episodes
+fact adapts = ["none", "source"]: 1 episodes
+fact adapts = ["other", "source"]: 11 episodes
+fact adapts = null: 237 episodes
+fact dropped = "no": 20090 episodes
+fact dropped = "yes": 17 episodes
+fact dropped = null: 258 episodes
+fact faithful = "altered": 1757 episodes
+fact faithful = "departs": 3365 episodes
+fact faithful = "faithful": 14386 episodes
+fact faithful = ["altered", "departs"]: 166 episodes
+fact faithful = ["altered", "faithful"]: 1 episodes
+fact faithful = null: 690 episodes
+fact format = "movie": 15 episodes
+fact format = "ova": 180 episodes
+fact format = "recap": 1 episodes
+fact format = "special": 29 episodes
+fact format = "tv": 20122 episodes
+fact format = null: 18 episodes
+fact share = "none": 3258 episodes
+fact share = "sliver": 161 episodes
+fact share = "substantial": 981 episodes
+fact share = "whole": 15550 episodes
+fact share = ["sliver", "substantial"]: 38 episodes
+fact share = ["whole", "substantial"]: 70 episodes
+fact share = null: 307 episodes
+fact standing = "author": 60 episodes
+fact standing = "community": 61 episodes
+fact standing = "none": 19985 episodes
+fact standing = "studio": 1 episodes
+fact standing = null: 258 episodes
+left_out | the anchor tier (who placed the position) | chapter_anchors.source | count 9415 | e.g. the-apothecary-diaries 1 afg {"afg": 4519, "manual": 4819, "wiki": 5, "afg-continua": 54, "mu": 18}
+left_out | the position: end chapter | chapter_anchors.chapter | count 9415 | e.g. the-apothecary-diaries 1 1
+left_out | the position: start chapter | chapter_anchors.start_chapter | count 9087 | e.g. the-apothecary-diaries 1 1
+left_out | the prose in chapters_adapted (parts, pages, words) | chapter_anchors.chapters_adapted | count 1931 | e.g. kingdom 76 255 (part), 256, 257 (part), 258-259
+left_out | the continue kind | chapter_anchors.continue_kind | count 3589 | e.g. the-apothecary-diaries 7 open {"open": 2636, "walk": 391, "hole": 345, "post_series": 206, "parity": 11}
+left_out | the volume | chapter_anchors.volume | count 8209 | e.g. the-100-girlfriends-who-really-really-really-really-really-love-you 1 1
+left_out | the continue chapter | chapter_anchors.continue_chapter | count 3593 | e.g. the-apothecary-diaries 7 11
+left_out | who set the continue point | chapter_anchors.continue_source | count 3593 | e.g. the-apothecary-diaries 7 healer
+left_out | the anchor note | chapter_anchors.note | count 6698 | e.g. heavens-lost-property 11 research-tier batch 17 (2026-08-24, agent-verified
+left_out | the continue note | chapter_anchors.continue_note | count 3143 | e.g. the-apothecary-diaries 7 C2 walk (2026-09-07): open the book at vol 11 — vo
+left_out | how an annotation was settled | episode_annotations.origin | count 3538 | e.g. {"research": 3148, "ruling": 390}
+left_out | a page range on an annotation | episode_annotations.chapters (with p.) | count 171 | e.g. black-butler 49 partial 72 (p.1-5)
+left_out | the chapters an annotation names | episode_annotations.chapters | count 3132 | e.g. black-butler 49 partial 72 (p.1-5)
+left_out | the annotation note (the why, the named work) | episode_annotations.note | count 3538 | e.g. black-butler 49 partial
+left_out | rearranged: the order | episode_annotations.kind = rearranged | count 1081 | e.g. the-summer-hikaru-died 12
+left_out | side_story: outside the mainline | episode_annotations.kind = side_story | count 116 | e.g. bleach 207
+left_out | partial: which part of the chapters (canon and mixed rows) | episode_annotations.kind = partial | count 596 | e.g. black-butler 49
+left_out | unverified: an unsized share | episode_annotations.kind = unverified | count 4 | e.g. ghost-in-the-shell-2026 8
+left_out | recap: how much is recap | episode_annotations.kind = recap | count 29 | e.g. my-hero-academia 64
+left_out | a weight on an annotation (significant or sliver, T28) | no column: episode_annotations holds series_id, episode, kind, chapters, note, created_at, basis, origin | count 0 | e.g. -
+left_out | a correspondence row (the manga node an episode tells, its alignment) | episode_correspondence | count 63 | e.g. dragon-ball-super 1 divergent 1 1
+left_out | an arc and its kind | series_arcs | count 8 | e.g. dragon-ball-super Battle of Gods shared 1 14
+left_out | who minted the episode row | episodes.minted_by | count 20365 | e.g. {"afl": 16611, "anilist": 650, "stitch": 1650, "wiki": 1366, "manual": 64, "afg": 24}
+left_out | anchors keyed to no episode row | chapter_anchors | count 59 | e.g. to-love-ru 44 manual
+left_out | annotations keyed to no episode row | episode_annotations | count 31 | e.g. to-love-ru 40 rearranged
+episodes 20365 | combinations 317 | sum of counts 20365 | ok: the counts add up to the episodes table

@@ -1,0 +1,10 @@
+src readers of series_components (excluding tests and generated types): 0 
+src readers of season_order (excluding tests and generated types): 0 
+src readers of watch_position (excluding tests and generated types): 0 
+src readers of series_relations (excluding tests and generated types): 0 
+src readers of from('franchises (excluding tests and generated types): 0 
+src readers of related_work_external_ids (excluding tests and generated types): 0 
+src readers of 'standing' (excluding tests and generated types): 0 
+src readers of source_relation (excluding tests and generated types): 2 data/catalog/assemble.ts:35 data/catalog/assemble.ts:58
+src readers of .format (excluding tests and generated types): 1 data/catalog/assemble.ts:129
+src readers of permanence (excluding tests and generated types): 0 
