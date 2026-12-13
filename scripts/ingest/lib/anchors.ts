@@ -50,9 +50,12 @@ const norm = (s: string) =>
 // Ron's heading), self-consistency (continue-1 = end), chapter-space gate,
 // episode sanity. PRECEDENCE at the (series, episode) PK: manual/wiki are
 // never overwritten (continua cross-CHECKS them, disagreement >1 flags);
-// chart-'afg'/mu yield to the curated continua (>2 disagreement flags).
+// chart-'afg'/mu yield to the curated continua, behind an anchors_replaced flag filed first (A48).
 // Boundaries write absent-only; a disagreeing Wikipedia boundary flags —
 // sources verify each other in conjunction, none limits another.
+// A48 (RM58 round 2, item 7): nothing is deleted before the gates pass. A path that returns without rewriting keeps the
+// stored afg-continua row and names it (condition continua_held, resolved by the next apply); a moved frontier's old
+// row is removed only behind an anchors_removed flag with every column, filed before the write.
 // Shared by afg-continua-apply.ts (sweep) and refresh-afg (inline upkeep).
 export async function applyContinua(
   runId: number,
@@ -62,48 +65,51 @@ export async function applyContinua(
   // space the page lives in (see the conversion note below)
   afgPageMax?: number,
 ): Promise<'applied' | 'withheld' | 'kept_curated' | 'no_data' | 'suppressed' | 'refused_episode_type'> {
+  const standing = () => selectAll<StoredAnchor>('chapter_anchors', '*', (q) => q.eq('series_id', seriesId).eq('source', 'afg-continua').order('episode'));
   // research-ruled suppression (Claymore/Kimi lesson): a source value proven
   // WRONG for a series must not re-enter on any refresh — same-episode
-  // precedence can't stop it landing on a different episode
-  if (CONTINUA_SUPPRESSED[seriesId]) {
-    await db.from('chapter_anchors').delete().eq('series_id', seriesId).eq('source', 'afg-continua');
-    return 'suppressed';
-  }
+  // precedence can't stop it landing on a different episode.
   // A46 (2026-08-28): positions on a PARALLEL series are correspondence, never
-  // anchors — the continua's ep→ch is a counterpart, not an adaptation frontier
-  if (isParallelSeries(seriesId)) {
-    await db.from('chapter_anchors').delete().eq('series_id', seriesId).eq('source', 'afg-continua');
+  // anchors — the continua's ep→ch is a counterpart, not an adaptation frontier.
+  // A48: the rows either ruling removes are named, whole, before the delete.
+  if (CONTINUA_SUPPRESSED[seriesId] || isParallelSeries(seriesId)) {
+    const rows = await standing();
+    if (rows.length) {
+      await fileFlag(runId, seriesId, 'afg', 'large_diff', anchorsRemovedDetail(seriesId, rows.map((r) => dropOf(r, 'continua_suppressed'))));
+      const { error } = await db.from('chapter_anchors').delete().eq('series_id', seriesId).eq('source', 'afg-continua').in('episode', rows.map((r) => r.episode));
+      if (error) throw new Error(`applyContinua(${seriesId}): ${error.message}`);
+    }
     return 'suppressed';
   }
   if (!continua || continua.endChapter === null) return 'no_data';
   // N35 sourceShifts: AFG's chapter numbers into the ruled space (the Dai 348-vs-349 ruling) — END as an end, the continue as a start
   continua = { ...continua, endChapter: toRuledChapter(seriesId, 'afg', continua.endChapter) ?? continua.endChapter, continueChapter: toRuledChapter(seriesId, 'afg', continua.continueChapter, 'start') ?? continua.continueChapter };
-  const { data: s } = await db
+  const { data: s, error: sErr } = await db
     .from('series')
     .select('id, title, title_native, aired_episodes, total_chapters, latest_known_chapters, manga_anilist_id, search_text')
     .eq('id', seriesId)
     .maybeSingle();
+  if (sErr) throw new Error(`applyContinua(${seriesId}) series: ${sErr.message}`);
   if (!s) return 'no_data';
 
-  // parity-continue preservation (Sean's C2 rule 2026-08-24): snapshot the
-  // old continua row's continue fields; restored below when the fresh pin
-  // lands on the same episode
-  const { data: prevContinua } = await db
-    .from('chapter_anchors')
-    .select('episode, continue_chapter, continue_kind, continue_note, continue_source')
-    .eq('series_id', s.id)
-    .eq('source', 'afg-continua')
-    .not('continue_chapter', 'is', null)
-    .maybeSingle();
-  await db.from('chapter_anchors').delete().eq('series_id', s.id).eq('source', 'afg-continua');
+  // parity-continue preservation (Sean's C2 rule 2026-08-24): the stored
+  // continua rows, every column; the continue fields are restored below when
+  // the fresh pin lands on the same episode. Nothing is deleted here (A48).
+  const prev = await standing();
+  const flagC = (kind: FlagKind, condition: string, detail: Record<string, unknown>) => fileFlagByCondition(runId, s.id, 'afg', kind, { ...detail, condition });
+  // a path that returns without rewriting: the stored row stays, and is named
+  const hold = async (why: string) => {
+    if (prev.length) await flagC('large_diff', CONTINUA_HELD, { seriesId: s.id, episodes: prev.map((r) => r.episode), held: prev.map((r) => ({ ...dropOf(r, 'continua_held'), why })), note: `the AFG continua was not rewritten (${why}); the stored afg-continua row is kept until it is (A48)` });
+  };
 
   const heading = continua.heading ? norm(continua.heading) : null;
   const names = norm(`${s.title} ${s.title_native ?? ''} ${s.search_text ?? ''} ${s.id.replace(/-/g, ' ')}`);
   if (heading && !names.includes(heading)) {
-    await fileFlagOnce(runId, s.id, 'afg', 'parse_integrity', {
+    await flagC('parse_integrity', 'continua_heading', {
       continuaHeading: continua.heading,
       note: 'continua table heading names a DIFFERENT series (AFG template bug class — Cuckoos carried Dandadan\'s table) — data withheld, verify by hand',
     });
+    await hold('the heading names another series');
     return 'withheld';
   }
   // continue-from is READING GUIDANCE, not a restatement of the frontier —
@@ -114,20 +120,22 @@ export async function applyContinua(
     continua.continueChapter !== null &&
     Math.abs(continua.continueChapter - 1 - continua.endChapter) > 40
   ) {
-    await fileFlagOnce(runId, s.id, 'afg', 'parse_integrity', {
+    await flagC('parse_integrity', 'continua_gap', {
       endChapter: continua.endChapter,
       continueChapter: continua.continueChapter,
       note: 'continua frontier and continue-from are wildly apart — parse suspect, withheld',
     });
+    await hold('frontier and continue-from are wildly apart');
     return 'withheld';
   }
   const spaceMax = Math.max(s.total_chapters ?? 0, s.latest_known_chapters ?? 0);
   if (spaceMax > 0 && continua.endChapter > spaceMax + 10) {
-    await fileFlagOnce(runId, s.id, 'afg', 'count_mismatch', {
+    await flagC('count_mismatch', 'continua_space', {
       continuaEndChapter: continua.endChapter,
       spaceMax,
       note: "continua frontier exceeds this entry's chapter space — partial structure or edition mismatch; withheld",
     });
+    await hold('the frontier exceeds the chapter space');
     return 'withheld';
   }
   // NUMBERING CONVERSION (§10 rule, systematized 2026-08-23): AFG counts in
@@ -146,7 +154,7 @@ export async function applyContinua(
       const inserts = await selectAll<{ episode_start: number | null; episode_end: number | null; kind: string | null }>(
         'series_components',
         'episode_start, episode_end, kind',
-        (q) => q.eq('series_id', s.id).not('kind', 'eq', 'season').not('episode_start', 'is', null).order('episode_start'),
+        (q) => q.eq('series_id', s.id).not('kind', 'eq', 'season').not('episode_start', 'is', null).order('episode_start').order('episode_end'),
       );
       for (const c of inserts) {
         const len = (c.episode_end ?? c.episode_start!) - c.episode_start! + 1;
@@ -156,7 +164,10 @@ export async function applyContinua(
     if (shifted <= (s.aired_episodes ?? 0)) ep = shifted;
   }
   ep ??= s.aired_episodes;
-  if (!ep) return 'no_data';
+  if (!ep) {
+    await hold('no episode to pin');
+    return 'no_data';
+  }
 
   // A1 at the writer (Sean's D4 ruling, 2026-08-25 — extending D1 to the AFG
   // writers after 49/49 audit hits adjudicated 45 junk / 4 mistyped): filler
@@ -165,20 +176,25 @@ export async function applyContinua(
   // ANCHOR; the continue-from is READING GUIDANCE, not a position, so it
   // still applies. Allow-list (canon/mixed) so unknown types fail closed; a
   // row-less episode can't be typed — the pin stands (D1 parity).
-  const { data: epRow } = await db
+  const { data: epRow, error: epErr } = await db
     .from('episodes')
     .select('type')
     .eq('series_id', s.id)
     .eq('number', ep)
     .maybeSingle();
-  if (isAnchorSuppressed(s.id, ep)) return 'refused_episode_type'; // A44: position-less by ruling — no continua anchor, no flag needed (the ruling is the record)
+  if (epErr) throw new Error(`applyContinua(${s.id}) episode: ${epErr.message}`);
+  if (isAnchorSuppressed(s.id, ep)) {
+    await hold(`A44: ep ${ep} is ruled position-less`); // no continua anchor there; the stored row is named, not removed
+    return 'refused_episode_type';
+  }
   if (epRow && epRow.type !== 'canon' && epRow.type !== 'mixed') {
-    await fileFlagOnce(runId, s.id, 'afg', 'count_mismatch', {
+    await flagC('count_mismatch', 'continua_episode_type', {
       pinEpisode: ep,
       episodeType: epRow.type,
       continuaEndChapter: continua.endChapter,
       note: `AFG continua frontier lands on a ${epRow.type} episode — A1 forbids the anchor; withheld for research to place the honest terminal on the last canon/mixed episode (D4 episode-type refusal)`,
     });
+    await hold(`the pin lands on a ${epRow.type} episode`);
     if (continua.continueChapter !== null) {
       await db
         .from('series')
@@ -188,32 +204,28 @@ export async function applyContinua(
     return 'refused_episode_type';
   }
 
-  const { data: holder } = await db
-    .from('chapter_anchors')
-    .select('source, chapter')
-    .eq('series_id', s.id)
-    .eq('episode', ep)
-    .maybeSingle();
+  const { data: holder, error: hErr } = await db.from('chapter_anchors').select('*').eq('series_id', s.id).eq('episode', ep).maybeSingle();
+  if (hErr) throw new Error(`applyContinua(${s.id}) holder: ${hErr.message}`);
   const diff = holder ? Math.abs(Number(holder.chapter) - continua.endChapter) : 0;
   if (holder && (holder.source === 'manual' || holder.source === 'wiki')) {
     if (diff > 1) {
-      await fileFlagOnce(runId, s.id, 'afg', 'count_mismatch', {
+      await flagC('count_mismatch', 'continua_disagrees_curated', {
         episode: ep,
         [holder.source]: holder.chapter,
         afgContinua: continua.endChapter,
         note: `continua frontier disagrees with the ${holder.source} anchor at ep ${ep} — cross-check finding, ${holder.source} kept`,
       });
     }
+    await hold(`a ${holder.source} anchor holds the pin episode ${ep}`);
     return 'kept_curated';
   }
-  if (holder && diff > 2) {
-    await fileFlagOnce(runId, s.id, 'afg', 'count_mismatch', {
-      episode: ep,
-      [holder.source]: holder.chapter,
-      afgContinua: continua.endChapter,
-      note: `continua frontier disagrees with the ${holder.source} anchor at ep ${ep} by ${diff} ch — continua (curated) applied, verify`,
-    });
+  // A48: every flag this write owes is filed before it — the chart or mu row it takes over, and the old frontier rows it moves off
+  if (holder && holder.source !== 'afg-continua') {
+    await fileFlag(runId, s.id, 'afg', 'large_diff', anchorsReplacedDetail(s.id, [dropOf(holder as StoredAnchor, 'continua_replaced')]));
   }
+  const moved = prev.filter((r) => r.episode !== ep);
+  if (moved.length) await fileFlag(runId, s.id, 'afg', 'large_diff', anchorsRemovedDetail(s.id, moved.map((r) => dropOf(r, 'continua_moved'))));
+  const same = prev.find((r) => r.episode === ep && r.continue_chapter != null);
   const { error } = await db.from('chapter_anchors').upsert({
     series_id: s.id,
     episode: ep,
@@ -221,11 +233,19 @@ export async function applyContinua(
     chapter: continua.endChapter,
     source: 'afg-continua',
     note: `AFG continua table: "${continua.text.slice(0, 180)}"`,
-    ...(prevContinua && prevContinua.episode === ep
-      ? { continue_chapter: prevContinua.continue_chapter, continue_kind: prevContinua.continue_kind, continue_note: prevContinua.continue_note, continue_source: prevContinua.continue_source } // C7: the marker travels with the fields
-      : {}),
+    ...(same
+      ? { continue_chapter: same.continue_chapter, continue_kind: same.continue_kind, continue_note: same.continue_note, continue_source: same.continue_source } // C7: the marker travels with the fields
+      : holder && holder.source !== 'afg-continua' && holder.continue_chapter != null
+        ? { continue_chapter: holder.continue_chapter, continue_kind: holder.continue_kind, continue_note: holder.continue_note, continue_source: holder.continue_source } // C7: the replaced row's curated continue travels too
+        : {}),
   });
   if (error) throw new Error(`applyContinua(${s.id}): ${error.message}`);
+  if (moved.length) {
+    const { error: mErr } = await db.from('chapter_anchors').delete().eq('series_id', s.id).eq('source', 'afg-continua').in('episode', moved.map((r) => r.episode));
+    if (mErr) throw new Error(`applyContinua(${s.id}): ${mErr.message}`);
+  }
+  // the continua was rewritten: a held flag of this series' continua no longer holds (G1)
+  await resolveAfgFlags(s.id, { misaligned: null, chapterSpace: null, held: null, continuaApplied: true });
   // three-numbers model (2026-08-23): the explicit continue-from is data of
   // its own (may skip recaps or backtrack — never derived as frontier+1).
   // Continua owns it ONLY where it owns the frontier: where manual/wiki
@@ -533,7 +553,11 @@ export type AnchorDropFilter =
   | 'curated_consistency' // its chapter contradicts the order around a curated anchor that is not a ruled rearrangement
   | 'not_derived' // the page derives no row for the episode (the spike filter, or the page no longer charts it)
   | 'G26' // the series' chart lane is suppressed by ruling
-  | 'mu_replaced'; // a chart row takes the episode of a mu row (A24's precedence), the mu row named first
+  | 'mu_replaced' // a chart row takes the episode of a mu row (A24's precedence), the mu row named first
+  | 'continua_suppressed' // the continua is suppressed (CONTINUA_SUPPRESSED) or the series is parallel (A46), by ruling
+  | 'continua_held' // the continua was not rewritten this run: its stored row stays
+  | 'continua_moved' // the frontier moved to another episode: the old row goes, named first
+  | 'continua_replaced'; // the continua takes the pin episode from a chart or mu row (precedence), named first
 /** a stored row the plan does not keep as it is; `row` is every column as stored, so it can be put back */
 export type AnchorDrop = { episode: number; chapter: number; filter: AnchorDropFilter; row?: Record<string, unknown> };
 const dropOf = (r: StoredAnchor, filter: AnchorDropFilter): AnchorDrop => ({ episode: r.episode, chapter: Number(r.chapter), filter, row: { ...r } });
@@ -642,9 +666,14 @@ const FILTER_WHY: Record<AnchorDropFilter, string> = {
   not_derived: 'the page derives no row for it (the spike filter, or the page no longer charts it)',
   G26: 'G26: the chart lane is suppressed by ruling',
   mu_replaced: 'A24: the chart row takes the episode of the mu frontier',
+  continua_suppressed: 'the continua is suppressed by ruling, or the series is parallel (A46)',
+  continua_held: 'the continua was not rewritten this run',
+  continua_moved: 'the continua frontier moved to another episode',
+  continua_replaced: 'the continua (curated) takes the pin episode from a derived row',
 };
 export const ANCHORS_HELD = 'anchors_held'; // a state: updated in place, resolved by code once none of its rows is held
 export const ANCHORS_REMOVED = 'anchors_removed'; // an event: never resolved by code, only Sean closes it
+export const CONTINUA_HELD = 'continua_held'; // a state: the continua's stored row kept on a path that did not rewrite it
 export const ANCHORS_REPLACED = 'anchors_replaced'; // an event: another tier's row overwritten, named first
 const dropDetail = (d: AnchorDrop) => ({ ...d, why: FILTER_WHY[d.filter] });
 export const anchorsRemovedDetail = (seriesId: string, removed: readonly AnchorDrop[]) => ({
@@ -674,7 +703,7 @@ export const AFG_CHAPTER_SPACE_NOTE = "AFG chapters exceed this series' own mang
 
 /** What a sync truly tested this run: `false` = tested and does not hold, `true` = holds, `null` = not tested (a gate
  *  skipped: no totals for the chapter space). Only `false` resolves a flag (round 2, item 2). */
-export type AfgTested = { misaligned: boolean | null; chapterSpace: boolean | null; held: readonly AnchorDrop[] };
+export type AfgTested = { misaligned: boolean | null; chapterSpace: boolean | null; held: readonly AnchorDrop[] | null; continuaApplied?: boolean };
 type FlagRow = { id: number; kind: string; status?: string; detail: Record<string, unknown> | null };
 const conditionOf = (d: Record<string, unknown>) =>
   d.condition ?? (d.note === AFG_MISALIGNED_NOTE ? 'afg_numbering_misaligned' : d.note === AFG_CHAPTER_SPACE_NOTE ? 'afg_chapter_space' : null);
@@ -684,14 +713,15 @@ const sameEpisodes = (f: FlagRow, eps: readonly number[]) => Array.isArray(f.det
  *  condition this function does not know, or was not tested, stays open — only Sean closes it. Flags filed before the
  *  `condition` key are read by their exact note. */
 export function flagsNoLongerHolding(open: readonly FlagRow[], tested: AfgTested): number[] {
-  const heldEps = new Set(tested.held.map((d) => d.episode));
+  const heldEps = new Set((tested.held ?? []).map((d) => d.episode));
   return open
     .filter((f) => {
       const d = f.detail ?? {};
       const cond = conditionOf(d);
       if (cond === 'afg_numbering_misaligned') return f.kind === 'count_mismatch' && tested.misaligned === false;
       if (cond === 'afg_chapter_space') return f.kind === 'parse_integrity' && tested.chapterSpace === false;
-      if (cond === ANCHORS_HELD) return Array.isArray(d.episodes) && !d.episodes.some((e) => heldEps.has(Number(e)));
+      if (cond === ANCHORS_HELD) return tested.held !== null && Array.isArray(d.episodes) && !d.episodes.some((e) => heldEps.has(Number(e)));
+      if (cond === CONTINUA_HELD) return tested.continuaApplied === true;
       return false;
     })
     .map((f) => f.id);

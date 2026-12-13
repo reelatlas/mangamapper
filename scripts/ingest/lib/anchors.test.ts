@@ -17,7 +17,7 @@ vi.mock('./db', async () => (await import('./fixtures/fake-db')).fakeDbModule(()
 vi.mock('./resolve', async (orig) => ({ ...(await orig<typeof import('./resolve')>()), registerIds: vi.fn(async () => {}) }));
 
 const { deriveAnchors } = await import('./afg');
-const { planAnchorSync, isRearrangementAnchor, flagsNoLongerHolding, heldFlagAction, boundariesBesideHeld, syncAnchors, resolveAfgFlags, AFG_MISALIGNED_NOTE, ANCHORS_HELD, ANCHORS_REMOVED, ANCHORS_REPLACED, CONTINUA_BOUNDARY_SOURCE } = await import('./anchors');
+const { planAnchorSync, isRearrangementAnchor, flagsNoLongerHolding, heldFlagAction, boundariesBesideHeld, syncAnchors, resolveAfgFlags, applyContinua, CONTINUA_HELD, AFG_MISALIGNED_NOTE, ANCHORS_HELD, ANCHORS_REMOVED, ANCHORS_REPLACED, CONTINUA_BOUNDARY_SOURCE } = await import('./anchors');
 
 type Fixture = {
   page: AfgEpisode[];
@@ -325,5 +325,40 @@ describe('round 2, item 10: a held row\'s way out', () => {
     expect(openFlags(h.fake, ANCHORS_HELD)).toEqual([]);
     expect(h.fake.rows('ingest_flags').find((f) => f.detail?.condition === ANCHORS_HELD)?.status).toBe('resolved');
     expect(anchorAt(h.fake, 6)).toMatchObject({ source: 'afg', chapter: 12 });
+  });
+});
+
+describe('round 2, item 7: applyContinua under A48', () => {
+  const C = (endEpisode: number, endChapter: number, heading: string | null = null) => ({ heading, endEpisode, endSeason: null, endChapter, continueChapter: endChapter + 1, continueVolume: null, volumeStart: null, volumeEnd: null, text: 'continua' });
+  const cWorld = (anchors: Record<string, unknown>[]) =>
+    world({ series: [{ id: SID, title: 'Test Series B', title_native: null, search_text: null, aired_episodes: 10, manga_anilist_id: null, total_chapters: 100, latest_known_chapters: null }], chapter_anchors: anchors, series_components: [] });
+  const contRow = (episode: number, chapter: number) => ({ series_id: SID, episode, chapter, source: 'afg-continua', continue_chapter: chapter + 1, continue_kind: 'parity' });
+  it('a path that returns without rewriting (a heading for another series) keeps the stored row and names it', async () => {
+    h.fake = cWorld([contRow(8, 16)]);
+    expect(await applyContinua(1, SID, C(10, 20, 'Another Show'), 10)).toBe('withheld');
+    expect(anchorAt(h.fake, 8)).toMatchObject({ source: 'afg-continua', chapter: 16, continue_kind: 'parity' });
+    expect(openFlags(h.fake, CONTINUA_HELD)[0].detail.held[0].row).toMatchObject(contRow(8, 16));
+  });
+  it('a moved frontier removes the old row only behind its flag, filed before the write; the held flag resolves', async () => {
+    h.fake = cWorld([contRow(8, 16)]);
+    await applyContinua(1, SID, C(10, 20, 'Another Show'), 10);
+    expect(await applyContinua(2, SID, C(10, 20), 10)).toBe('applied');
+    expect(anchorAt(h.fake, 8)).toBeUndefined();
+    expect(anchorAt(h.fake, 10)).toMatchObject({ source: 'afg-continua', chapter: 20 });
+    expect(openFlags(h.fake, ANCHORS_REMOVED)[0].detail.removed[0]).toMatchObject({ filter: 'continua_moved', row: contRow(8, 16) });
+    expect(h.fake.writes.indexOf('insert:ingest_flags')).toBeLessThan(h.fake.writes.indexOf('upsert:chapter_anchors'));
+    expect(openFlags(h.fake, CONTINUA_HELD)).toEqual([]);
+  });
+  it('the pin episode held by an afg row: taken only with the row named first, its continue fields carried', async () => {
+    h.fake = cWorld([afgRow(10, 19, { continue_chapter: 21, continue_kind: 'straddle' })]);
+    expect(await applyContinua(1, SID, C(10, 20), 10)).toBe('applied');
+    expect(anchorAt(h.fake, 10)).toMatchObject({ source: 'afg-continua', chapter: 20, continue_chapter: 21, continue_kind: 'straddle' });
+    expect(openFlags(h.fake, ANCHORS_REPLACED)[0].detail.replaced[0].row).toMatchObject({ source: 'afg', chapter: 19 });
+  });
+  it('a failed series read throws before any write', async () => {
+    h.fake = cWorld([contRow(8, 16)]);
+    h.fake.failOn = (op, t) => op === 'select' && t === 'series';
+    await expect(applyContinua(1, SID, C(10, 20), 10)).rejects.toThrow();
+    expect(h.fake.writes).toEqual([]);
   });
 });
