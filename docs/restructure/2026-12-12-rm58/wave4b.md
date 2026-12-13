@@ -7,7 +7,7 @@ questions needed, we can pause and try to evaluate. If you come up with better s
 working through, let's consider those too."
 
 What is built from: `page4/map.jsonl` (every stored label and where it lands), `page4/structure.json` (the 28
-questions with their values), `page4/sites.json` and `page4/inventory/app-sites.jsonl` (where each old word is
+questions of the labels page and the one call 8 added, with their values), `page4/sites.json` and `page4/inventory/app-sites.jsonl` (where each old word is
 read), the fifteen calls as settled, and what `ANSWERS12.md` ▸ "My rulings" left for this wave.
 
 ## What does not change, whatever the stage
@@ -95,4 +95,83 @@ a finding, not a failure):
 
 ## As it ran
 
-(written at each stage's close)
+### Stage 1, built 2026-12-13 (on the branch `rm58-wave4b`, pushed; not on `main`)
+
+**Why a branch.** I signed off for the night after my go, and the session held every live change for my return: a
+change under `scripts/ingest/lib/` makes the five bundles' lib hash stale (`npm run system:census` says so by name),
+and `P3` answers that with a rebuild and a deploy. Nothing a function imports changed, so the functions in service
+run the same code as before. Landing it is one step on my word: merge `rm58-wave4b` into `main`, rebuild the
+bundles, deploy all five off the cron minutes, read back by a real run, push.
+
+| piece | who | what stands |
+|---|---|---|
+| the labels registry | builder L (Opus 5.5; 34 calls, 0.12 million, 8 minutes) | `scripts/ingest/lib/labels/`: 29 questions, 117 values (74 in use, 40 agreed, 3 retired), 123 stored words each read by its table and column; the baseline of 2026-12-13 frozen beside it and a test that holds the records to it; `docs/labels.md` generated, in `ledger:docs` and in the system census's stale-docs step. `8e873258` |
+| four census classes | builder C (Opus 5.5; 73 calls, 0.14 million, 14 minutes) | `anchor_on_noncanon_row` reads every series, loose ones included (`A1`); new: `continue_source_without_kind` (violation, `C6`/`C7`), `original_with_source_status` (violation), `series_without_source_status` (queue), each a pure predicate in `lib/census-map.ts` with cases. `885caff6`, `83930a59`, `69e75bf0`, `2c746856` |
+| the seam | the session | `label_outside_list` (queue): every column the registry covers is read whole, and a stored word no record names is listed (`lib/labels/outside-list.ts`, 5 cases). `A1`'s enforcement and `C7`'s audit classes name the new checks; `docs/rules.md` regenerated. `098e8200` |
+
+**The census, run read-only against the live database after the merge** (2026-12-13, `audit-ui-truth.ts`, exit 0):
+
+| class | the plan's table | read |
+|---|---|---|
+| `label_outside_list` | (the proof of the registry) | 0: every word stored in the 25 columns has a record |
+| `anchor_on_noncanon_row` | 2 | 2: my-dress-up-darling 13 (afg), blood-blockade-battlefront 12 (manual) |
+| `continue_source_without_kind` | 4 | 4: to-love-ru 32 and we-never-learn-bokuben 26 (healer), blood-blockade-battlefront 12 and ouran-high-school-host-club 26 (manual) |
+| `original_with_source_status` | 1 | 1: outlaw-star, publishing from the attached manga 37438 |
+| `series_without_source_status` | 57 | 57 |
+| `annotation_without_row` | 31 rows in 3 series | 3 series: the class that already stood |
+| `anchor_without_row` | 59 rows in 14 series | 14 series: the class that already stood |
+
+By kind after it: 5 of 32 violation classes non-zero (10 rows), 25 of 39 queues (471 rows), 15 of 17 listings.
+
+**What the plan had wrong, found by builder C and read back by the session:**
+- Two of the six classes already stood under other names: `annotation_without_row` and `anchor_without_row`, listings
+  under `A42` (a note or a position on an episode whose row a source has not supplied yet; the app makes up a canon
+  row for an aired one). The map called them faults; they are known states. The page and the record are corrected
+  (the page's round 5).
+- The census already listed my-dress-up-darling 13. What it missed was blood-blockade-battlefront 12, because the
+  check sat under the skip of loose series.
+- `T22`'s words say `none` means "no publication attached", so the two source-status classes flag what the settled
+  words call wrong, not what `T22` forbids today. `T22` is amended in stage 5, through `/add-rule`, on my words.
+
+**The gate**: green on every commit (the last: 56 files of cases, the browser suite 34 passed). `npm run
+system:census`: all ok but the bundles' lib hash, as said above.
+
+**Cost of the stage**: 0.26 million agent tokens where 0.5 was set; about 45 minutes; the session's window 41% to 47%.
+
+### Put to me: a meaning for the 25 values that have none (drafts, the session's; nothing is changed until my yes)
+
+On my word, 2026-12-13: "good to go through our labels that need more clarificaiton and make sure to cover that".
+The labels page gave these values no line of meaning. Each draft follows the meanings beside it. On my yes they go
+into the records and a new dated baseline, in one commit.
+
+| question | value | today | draft |
+|---|---|---|---|
+| How much is canon | About half | (none) | Roughly half the episode is from the source |
+| How much is canon | Most | (none) | Most of the episode is from the source, with a smaller part added |
+| Source | Anime Filler List | (none) | animefillerlist.com: a fan-kept list of each episode's type |
+| Source | Anime Filler Guide | (none) | animefillerguide.com: a fan-kept chart of each episode's type and chapters |
+| Source | AniList | (none) | anilist.co: the catalog we read titles, formats, dates and relations from |
+| Source | MangaUpdates | (none) | mangaupdates.com: the catalog we read a source's latest chapter from |
+| Confidence | High | (none) | The sources agree, and at least one shows the pages or the scene itself |
+| Confidence | Medium | (none) | The sources agree in part, or only one could be read |
+| Look again | Look again | (none) | Accepted for now, with the reason it should be checked again |
+| Source type | Manga | (none) | A Japanese comic |
+| Source type | Light novel | (none) | A Japanese illustrated novel, mapped by volume |
+| Source type | Manhwa | (none) | A Korean comic |
+| Source type | Webtoon | (none) | A webcomic from outside Japan, Korea and China |
+| Source type | Visual novel | (none) | A story game read as text and pictures: no chapters to map |
+| Source type | Video game | (none) | A video game: no chapters to map |
+| Chapters | Mapped | (none) | Episodes are tied to chapters |
+| Source status | Finished | (none) | The source has ended |
+| Source status | Publishing | (none) | The source is still coming out |
+| Source status | Hiatus | (none) | The source is paused, not ended |
+| The anime's run | Finished | (none) | The anime has ended |
+| The anime's run | Airing | (none) | New episodes are coming out |
+| The anime's run | Cancelled | (none) | Announced or started, and called off |
+| Shown | Public | (none) | In the list and the search |
+| Locked | Open | (none) | Not locked: a refresh may still change it |
+| Series relation | Remake | (none) | The same story made again |
+
+High and Medium are the two that decide something: research states a confidence today and no written line says
+what each means (`scripts/ingest/research/batch24/PROTOCOL.md` only says every anchor carries one). The drafts
+above are a proposal for that line, mine to word.
