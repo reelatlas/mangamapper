@@ -314,6 +314,27 @@ Audited: 2026-12-12 at 1be9b45f, through "2026-12-12: Offline is its own state, 
 
 Tidied: 2026-12-12 at 840f5041, since the last (fixed 0, for Sean 0, logged 1; RM63 reached Done, a data pass with no code change: the five docs it wrote read, RM67 logged)
 
+### 2026-12-13: A migration dated before the last one applied is refused by the push
+
+- Lane B's migration carried an earlier timestamp than lane D's, which had been applied an hour before: `supabase db push --remote` answered "Found local migration files to be inserted before the last migration on remote database" and applied nothing; its dry run printed no list, which read as "nothing to apply" until the constraint was read back unchanged.
+- What I do now: after a push of migrations I read the thing the migration changes (the constraint, the function), never the command's quiet; a migration dated before the last applied goes with `--include-all`, dry run first.
+
+**Promoted:** `.claude/skills/consolidate/SKILL.md` §2 (the order of a deploy, `--include-all`); kit: pending.
+
+### 2026-12-13: The lib's hash reads its test files, so a test edit after a build makes every bundle stale
+
+- I fixed one line of a test under `scripts/ingest/lib/` after rebuilding the bundles; the system census then failed "edge bundles: lib-hash STALE" though no bundle's code had changed.
+- What I do now: the bundles are rebuilt last, after every edit under `lib/`, tests included, and the system census is run before a deploy.
+
+**Promoted:** `docs/restructure/2026-12-12-rm58/wave4.md` ▸ "The deploy" (the order); project only.
+
+### 2026-12-12: A file tracked for the first time passes the gate before it is added
+
+- The page's template held an unfilled style marker; the shape check reads tracked pages only, so the gate passed with the file untracked and the commit `27175f73` landed red, found by the next gate.
+- What I do now: `git add` comes before the gate, so the gate reads the tree the commit will hold.
+
+**Promoted:** `docs/restructure/2026-12-12-rm58/wave4.md` ▸ "What the briefs got wrong"; kit: pending.
+
 ### 2026-12-12: A census class read a column its select never asked for
 
 - `anchor_note_repeated` checked `a.note` on rows from `selectAll<any>('chapter_anchors', '…')`, and that select did not name `note`: every note read as undefined, so the class could not fire on any row, and the `any` kept the type check quiet (RM58 fix 6c, found while widening the check from manual anchors with a start to every anchor). The select now names `note`, and a case reads the census's own select for it.
