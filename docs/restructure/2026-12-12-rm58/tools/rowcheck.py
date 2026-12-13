@@ -100,8 +100,8 @@ def main(folder):
                 continue
             if row["level"] not in LEVELS:
                 fail(n, f"level {row['level']!r}")
-            if not isinstance(row["q"], int) or not 1 <= row["q"] <= 11:
-                fail(n, f"q {row['q']!r} is not 1 to 11")
+            if not isinstance(row["q"], int) or not 1 <= row["q"] <= 12:
+                fail(n, f"q {row['q']!r} is not 1 to 12")
             if not parts_of(row["quote"] or ""):
                 fail(n, "no quote")
                 continue
