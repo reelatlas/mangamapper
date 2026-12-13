@@ -138,6 +138,51 @@ system:census`: all ok but the bundles' lib hash, as said above.
 
 **Cost of the stage**: 0.26 million agent tokens where 0.5 was set; about 45 minutes; the session's window 41% to 47%.
 
+
+### Before stage 2: every stored word read against the code (2026-12-13, the same night)
+
+**Why.** Opening stage 2, the session read the code that writes the continue point's words and found the label I
+agreed for `walk`, "Next chapter", describes the case the code never stores. The meanings on the labels page were
+written from descriptions, not from the code. So before any rename was designed, every stored word was read where
+it is written. No builder ran.
+
+- **Lineup**: 4 blind checkers on Opus 5.5, one a group of words, each given the registry's generated doc and the
+  code and rules to read, and no word of the session's reasoning (25, 27, 41 and 39 calls; 0.10, 0.10, 0.15 and
+  0.13 million; 5 to 6 minutes each: 0.48 million in all)
+- **Read**: 88 stored words. 33 mean what their agreed label says. 53 rows do not, or have no place: 17 say
+  something else, 22 claim more than the word means, 11 cover less than the word does, 3 are gaps
+- **Read back by the session in the cited files, each held**: `walk` (`lib/coverage.ts`, `walkContinue`), `loose`
+  (`lib/rulings/mapping-modes.ts`), `locked` (`lib/rulings/permanence.ts`), an arc's `anime_only`
+  (`lib/rulings/arcs.ts`), the Berserk `wiki` positions (migration `20260823200000`), Beastars 44, Boruto and
+  World Trigger (`lib/rulings/standing-annotations.ts`), Outlaw Star (`lib/rulings/source-kinds.ts`), a relation's
+  direction (`relations.ts`, `lib/rulings/relations.ts`), `manga_status` `none` (`source-kinds.ts`), and what the
+  provenance words license (`lib/minted.ts`, `lib/continues.ts`, `P8`)
+- **The reports, whole**: `words/notes.md`, `words/series.md`, `words/format.md`, `words/provenance.md`
+- **The page for my rulings**: https://claude.ai/artifact/CAJjUAHK9ARAWJ9dFZfpB2 (`page5/`: `words.py` holds the
+  rows, `build.py` reads every typed count against the pulled rows and stops on a difference; the smoke run presses
+  every call's filter, PROBE ok; rendered at 1280 and 390 px in both themes, 0 of 5 tables wider than their box
+  at 1280). 53 rows, each with what the word really does, the label I agreed, and one recommendation; 15 calls,
+  W1 to W15, W15 covering the 30 rows whose label stays and whose one line is corrected
+
+**What it changes in this plan**
+- **Stage 2 does not start until W1 to W15 are answered.** A rename built on a meaning the code does not have would
+  have moved 391 continue points to "Next chapter" and 10 series with researched positions to "Unmapped"
+- **The provenance words are not renamed or merged** (W6, the session's recommendation): each also says which writer
+  may overwrite or delete a row (`P8`'s tiers, `G57`'s ownership, `C7`'s frozen continues). Source and Certainty are
+  added beside them; the words themselves stay as "Written by"
+- **Two of stage 1's classes flag what is so by design or by my ruling**, and are corrected on the branch after W7:
+  `original_with_source_status` lists outlaw-star, which I ruled a co-made media mix whose manga's status is kept
+  (`G41`'s witness); `series_without_source_status` lists 57 series whose `none` means "no manga attached", by `T22`
+- **The registry's baseline changes on my answers**, in one commit with its new date: the corrected meanings, the
+  labels W1, W2, W4 and W9 change, the values W3, W5, W7 and W12 add
+- **Found on the way, each a repair with a dry run, none started**: a series relation stored in both directions
+  with the kind pointing two ways, and a ruling that removes only its own direction; two writers that disagree on
+  whose status a light novel's `manga_status` is; an unknown AniList status stored as finished; related works
+  stored as special whatever AniList calls them; notes a script wrote stored as research; the research agent told
+  two ways to record a recap (`.claude/agents/research-agent.md`, near lines 282 and 314)
+- **A lesson for the kit, owed through `lessons`**: a label's meaning is read from the code that writes the word
+  before the label is put to me, and the page says which meanings were read and which were described
+
 ### Put to me: a meaning for the 25 values that have none (drafts, the session's; nothing is changed until my yes)
 
 On my word, 2026-12-13: "good to go through our labels that need more clarificaiton and make sure to cover that".
