@@ -99,6 +99,10 @@ annotated series with none, is the standard healer `heal-asterisk-review.ts`),
 (dedupe). Shared rule logic lives in `lib/` only — scripts and edge functions
 consume the same functions, so a rule fix lands everywhere at once.
 
+Every class `audit-ui-truth` prints carries its kind from
+`lib/census-kinds.ts` (violation, queue or listing); its closing lines total
+each kind, and a class with no kind fails the run by name (RM58 fix 6a).
+
 Rules: `P5` audits verify outcomes · `P2` rules live in lib · `P17` every
 census delta explained · `P18` ruling_violation = 0 · `P20` healers
 idempotent + rostered.

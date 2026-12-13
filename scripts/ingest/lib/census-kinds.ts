@@ -1,7 +1,8 @@
 // E16 (Sean 2026-09-05, the rule-logic evaluation) — every census class has a KIND, so the summary separates what MUST be
 // zero from work-lists that are never zero: a VIOLATION is stored data a gate should have prevented (red when non-zero);
-// a QUEUE is Sean's work-list (a sitting consumes it); a LISTING is inventory (explained or queued by name, P17). The
-// discovery census prints the kind beside every class; the UI-truth census adopts the map as its classes are touched.
+// a QUEUE is Sean's work-list (a sitting consumes it); a LISTING is inventory (explained or queued by name, P17). Both
+// censuses print the kind beside every class; the UI-truth census reads this map since RM58 (wave 4a, 2026-12-12, fix
+// 6a): a class it prints with no kind here fails the run by name, and its closing lines total each kind.
 export type CensusClassKind = 'violation' | 'queue' | 'listing';
 
 export const CENSUS_CLASS_KINDS: Record<string, CensusClassKind> = {
@@ -30,6 +31,34 @@ export const CENSUS_CLASS_KINDS: Record<string, CensusClassKind> = {
   continue_offwalk_healer: 'violation', continue_offwalk_curated: 'queue',
   // G9 / G47 (amended 2026-09-07, the stuck rotation): an active AFL page older than 8 days means the hourly refresh is not rotating
   afl_page_stale: 'violation',
+
+  // RM58 fix 6a (2026-12-12): every other UI-truth class. The kind is read from who settles the class (F's inventory,
+  // docs/restructure/2026-12-12-rm58/F/): a class a healer or a writer's gate holds at zero is a violation; one that
+  // waits on Sean's ruling, research or a hand fix is a queue; a count nobody acts on, or one that waits on a source
+  // catching up, is a listing.
+  boundaries_wrong_page: 'violation', boundaries_beyond_total: 'violation', boundaries_degenerate: 'violation',
+  integrity_eps_beyond_total: 'listing', integrity_total_beyond_eps: 'queue', integrity_double_claimed: 'violation', integrity_degenerate_span: 'violation',
+  special_numbered_unreviewed: 'queue', anchor_gap_research: 'queue', frontier_tail_null: 'queue',
+  anchor_volume_mismatch: 'violation', row_minted_by_missing: 'violation',
+  anchor_nonmonotonic: 'queue', anchor_start_offtrend: 'queue', start_sliver_mismatch: 'queue', start_without_span: 'queue', end_sliver_mismatch: 'queue',
+  anchor_beyond_chapter_space: 'violation', anchor_beyond_display_total: 'violation', anchor_fractional_chapter: 'violation', anchor_on_noncanon_row: 'violation',
+  continue_provenance_missing: 'violation', ruling_violation: 'violation', repair_on_derivation_tier: 'violation',
+  mu_pin_unverified: 'queue', mu_pin_flag_redundant: 'listing', anchor_without_row: 'listing', annotation_without_row: 'listing',
+  rearranged_zone_unanchored: 'queue', rearranged_zone_acknowledged: 'listing', annotation_contradicts_row: 'violation',
+  title_incomplete: 'listing', airdate_incomplete: 'listing', airdate_regression: 'queue', airdate_withheld: 'queue', episode_date_off_window: 'queue',
+  asterisk_unreviewed: 'queue', fractional_unmodeled: 'queue', annotation_invalid: 'violation', annotation_retired_standing: 'violation',
+  afl_anime_canon_unruled: 'queue', format_missing: 'queue', episode_without_component: 'queue', watch_order_kind_missing: 'queue',
+  permanence_candidate: 'queue', permanence_violation: 'violation', series_without_franchise: 'queue', identity_registry_gap: 'violation',
+  adoption_held: 'queue', series_staged: 'listing', series_deleted_unruled: 'queue', mixed_fragment_only: 'queue', run_stuck: 'violation',
+  unverified_share: 'queue', sliver_only_anchor: 'queue', chain_source_unmapped: 'queue', side_source_on_chain: 'violation', source_work_unlabelled: 'violation',
+  grid_unminted: 'queue', type_source_disagreement: 'queue', type_default_unclassified: 'queue', side_source_unadopted: 'violation',
+  series_without_source_kind: 'queue', names_origins_drift: 'violation',
+  no_source: 'listing', no_instrument: 'listing', ok_full: 'listing', ok_no_volume: 'listing', ok_loose: 'listing', ok_parallel: 'listing',
+  source_relation_missing: 'violation', parallel_has_anchor: 'violation', arcs_not_partition: 'queue', arc_row_conflict: 'queue',
+  correspondence_invalid: 'violation', correspondence_incomplete: 'queue',
+  pending_airing_no_anchor: 'listing', pending_finished_no_totals: 'listing', pending_no_canon: 'listing',
+  // G1 / RM58 call 8: the open flag queue by source and kind, with the oldest of each
+  flags_open: 'queue',
 };
 
 /** the suffix printed beside a class count */
@@ -37,3 +66,28 @@ export const censusKindMark = (cls: string): string => {
   const k = CENSUS_CLASS_KINDS[cls];
   return k === 'violation' ? '   [violation — must be 0]' : k === 'queue' ? '   [queue]' : k === 'listing' ? '   [listing]' : '   [unkinded — add it to lib/census-kinds.ts]';
 };
+
+export type KindTotal = { classes: number; nonZero: number; rows: number };
+export type KindSummary = { totals: Record<CensusClassKind, KindTotal>; unkinded: string[] };
+
+/** RM58 fix 6a: the closing lines' totals of a census run, from each class's count; `unkinded` names every class the
+ * map gives no kind, and a census with one fails by its name. */
+export function censusKindSummary(counts: Record<string, number>): KindSummary {
+  const totals: Record<CensusClassKind, KindTotal> = { violation: { classes: 0, nonZero: 0, rows: 0 }, queue: { classes: 0, nonZero: 0, rows: 0 }, listing: { classes: 0, nonZero: 0, rows: 0 } };
+  const unkinded: string[] = [];
+  for (const [cls, n] of Object.entries(counts)) {
+    const k = CENSUS_CLASS_KINDS[cls];
+    if (!k) { unkinded.push(cls); continue; }
+    totals[k].classes++;
+    totals[k].rows += n;
+    if (n > 0) totals[k].nonZero++;
+  }
+  return { totals, unkinded: unkinded.sort() };
+}
+
+export const censusKindLines = (s: KindSummary): string[] => [
+  `violation: ${s.totals.violation.nonZero} of ${s.totals.violation.classes} classes non-zero, ${s.totals.violation.rows} rows (must be 0)`,
+  `queue: ${s.totals.queue.nonZero} of ${s.totals.queue.classes} classes non-zero, ${s.totals.queue.rows} rows`,
+  `listing: ${s.totals.listing.nonZero} of ${s.totals.listing.classes} classes non-zero, ${s.totals.listing.rows} rows`,
+  ...(s.unkinded.length ? [`UNKINDED — add each to lib/census-kinds.ts: ${s.unkinded.join(', ')}`] : []),
+];

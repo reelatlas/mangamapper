@@ -7,11 +7,13 @@
 // Classes: ok_full / ok_no_volume / pending_* / no_source /
 // integrity_eps_beyond_total (episodes outrun the component structure).
 // READ-ONLY since RM58 (call 12, 2026-12-12): the census writes nothing. Its one write, asterisk_review 'pending' on an
-// annotated series with none, is heal-asterisk-review.ts (a standard healer).
+// annotated series with none, is heal-asterisk-review.ts (a standard healer). Every class it prints has a kind in
+// lib/census-kinds.ts; an unkinded class fails the run by name (RM58 fix 6a).
 //   npx tsx --env-file=.env.ingest scripts/ingest/audit-ui-truth.ts
 
 import { selectAll } from './lib/db';
 import { anchorNotesRepeated, boundariesBeyondTotal, openFlagGroups, openFlagLine, tableVolumeMismatch, type MangaSeries } from './lib/census-checks';
+import { censusKindLines, censusKindMark, censusKindSummary } from './lib/census-kinds';
 import { namesAndOrigins, shortNamesOf } from './lib/names';
 import { c3Ahead, hasSkipLanguage } from './lib/c3';
 import { COMMUNITY_COUNT_OVERRIDES, CONTINUA_SUPPRESSED, EPISODE_TYPE_OVERRIDES, SOURCE_NUMBERING_SHIFTS, translateEpisodeNumber } from './lib/resolve';
@@ -1244,12 +1246,18 @@ async function main() {
   }
 
   for (const [k, v] of Object.entries(classes)) {
-    console.log(`\n${k}: ${v.length}`);
+    console.log(`\n${k}: ${v.length}${censusKindMark(k)}`);
     for (const id of v.slice(0, 60)) console.log('   ' + id);
     if (v.length > 60) console.log(`   …+${v.length - 60} more`);
   }
   console.log('\nlight_novel-source series:', lightNovel.length, '→', lightNovel.slice(0, 25).join(', '));
   const eightySix = series.find((s: any) => s.id.includes('86') || s.id.includes('eighty'));
   console.log('\n86 row:', JSON.stringify(eightySix));
+  // RM58 fix 6a: the closing lines total each kind; a class with no kind fails the census by name
+  const summary = censusKindSummary(Object.fromEntries(Object.entries(classes).map(([k, v]) => [k, v.length])));
+  console.log('\nby kind:');
+  for (const line of censusKindLines(summary)) console.log('   ' + line);
+  if (summary.unkinded.length) { console.error(`[audit-ui-truth] FAIL: ${summary.unkinded.length} class(es) with no kind in lib/census-kinds.ts: ${summary.unkinded.join(', ')}`); return 1; }
+  return 0;
 }
-main().then(() => process.exit(0));
+main().then((code) => process.exit(code));
