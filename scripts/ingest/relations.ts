@@ -9,6 +9,7 @@
 import { db, selectAll, startRun, finishRun, DRY_RUN } from './lib/db';
 import type { AniListMedia } from './lib/anilist';
 import { RULED } from './lib/rulings/relations';
+import { replaceSeriesRelations } from './lib/series-relations';
 
 const AUTO_KINDS = new Set(['SEQUEL', 'PREQUEL', 'SIDE_STORY', 'SPIN_OFF', 'ALTERNATIVE', 'PARENT']);
 
@@ -73,11 +74,8 @@ async function main() {
       console.log(`relations (dry run, nothing written): ${all.length} rows would stand (${ruled} ruled pairs applied); ${add.length} added, ${drop.length} removed against ${stored.length} stored`);
       return;
     }
-    await db.from('series_relations').delete().neq('kind', '');
-    for (let i = 0; i < all.length; i += 500) {
-      const { error } = await db.from('series_relations').insert(all.slice(i, i + 500));
-      if (error) throw new Error(`insert: ${error.message}`);
-    }
+    // RM58 fix 5 (d-53): one transaction, in the database — a failed insert leaves the table as it was
+    await replaceSeriesRelations(db, all);
 
     await finishRun(runId, 'ok', { fetched: 0, unchanged: 0, changed: all.length, flagged: 0 }, 'relations');
     const kinds: Record<string, number> = {};
