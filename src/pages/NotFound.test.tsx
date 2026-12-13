@@ -23,7 +23,8 @@ describe("NotFound", () => {
         <NotFound />
       </MemoryRouter>,
     );
-    const link = screen.getByRole("link");
+    // the header renders here too since it needs no auth context (RM58 call 2), so the card's own link is named
+    const link = screen.getByRole("link", { name: "> return_home" });
     expect(link).toHaveAttribute("href", "/");
   });
 });
