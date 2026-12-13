@@ -401,10 +401,16 @@ describe('round 2, item 9: the boundary fix closes no inverted range, keeps its 
   it('the checker\'s case: Wikipedia v29 from 270, AFG\'s v30 from 265 — v29 stays open, v30 is returned to flag', () => {
     const r = closeLastWikiVolume({ volume: 29, chapterStart: 270, chapterEnd: null }, [{ volume: 30, chapter_start: 265, chapter_end: 275, source: 'afg-continua' }]);
     expect(r.chapterEnd).toBeNull();
-    expect(r.inverted.map((x) => x.volume)).toEqual([30]);
+    expect(r.conflicts.map((x) => x.volume)).toEqual([30]);
   });
   it('a later row past the volume still closes it (the Dragon Ball Z research rows)', () => {
-    expect(closeLastWikiVolume({ volume: 16, chapterStart: 180, chapterEnd: null }, [{ volume: 17, chapter_start: 195, chapter_end: 206, source: 'research' }])).toEqual({ chapterEnd: 194, inverted: [] });
+    expect(closeLastWikiVolume({ volume: 16, chapterStart: 180, chapterEnd: null }, [{ volume: 17, chapter_start: 195, chapter_end: 206, source: 'research' }])).toEqual({ chapterEnd: 194, conflicts: [] });
+  });
+  it('round 3, item 5: a stated end is never clipped: Wikipedia v29 270-280 beside AFG\'s v30 from 275 stays 270-280, v30 held out to flag', () => {
+    const r = closeLastWikiVolume({ volume: 29, chapterStart: 270, chapterEnd: 280 }, [{ volume: 30, chapter_start: 275, chapter_end: 285, source: 'afg-continua' }]);
+    expect(r.chapterEnd).toBe(280);
+    expect(r.conflicts.map((x) => x.volume)).toEqual([30]);
+    expect(closeLastWikiVolume({ volume: 29, chapterStart: 270, chapterEnd: 280 }, [{ volume: 30, chapter_start: 281, chapter_end: 290, source: 'afg-continua' }])).toEqual({ chapterEnd: 280, conflicts: [] });
   });
   it('the disagreement flag files beside an open staleness flag of the same key and kind', async () => {
     h.fake = world({ ingest_flags: [{ id: 1, series_key: 'manga:77', source: 'wikipedia', kind: 'count_mismatch', status: 'open', detail: { note: 'anchors passed the last known volume boundary' } }] });

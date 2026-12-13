@@ -307,19 +307,21 @@ export function boundariesBesideHeld<T extends Bound>(wiki: readonly T[], held: 
   return { insert, disagree };
 }
 
-/** RM58 round 2, item 9: the end of Wikipedia's last volume, closed at the first LATER held row's start − 1 (the Dragon
- *  Ball Z research rows), but never into an inverted range: a later held row that starts at or before the Wikipedia
- *  volume's own start (Wikipedia v29 from 270, AFG's v30 from 265) closes nothing and is returned to be flagged. */
+/** RM58 round 2 item 9, round 3 item 5: the end of Wikipedia's last volume beside the LATER rows of other sources.
+ *  Only an OPEN end (null) is closed, at the first later row's start − 1 (the Dragon Ball Z research rows). A stated end
+ *  is never rewritten by another source's row. A later row that starts at or before the Wikipedia volume's start
+ *  (Wikipedia v29 from 270, AFG's v30 from 265), or inside its stated range (v29 270-280, AFG's v30 from 275), closes
+ *  nothing: it is held out and returned, to be filed as boundary_disagrees. */
 export function closeLastWikiVolume(
   last: { volume: number; chapterStart: number; chapterEnd: number | null },
   held: readonly (Bound & { source: string })[],
-): { chapterEnd: number | null; inverted: (Bound & { source: string })[] } {
+): { chapterEnd: number | null; conflicts: (Bound & { source: string })[] } {
   const later = held.filter((r) => Number(r.volume) > last.volume);
-  const inverted = later.filter((r) => Number(r.chapter_start) - 1 < last.chapterStart);
-  const ok = later.filter((r) => Number(r.chapter_start) - 1 >= last.chapterStart);
-  if (!ok.length) return { chapterEnd: last.chapterEnd, inverted };
-  const first = Math.min(...ok.map((r) => Number(r.chapter_start)));
-  return { chapterEnd: last.chapterEnd == null || last.chapterEnd >= first ? first - 1 : last.chapterEnd, inverted };
+  const clashes = (r: Bound) => Number(r.chapter_start) <= last.chapterStart || (last.chapterEnd != null && Number(r.chapter_start) <= last.chapterEnd);
+  const conflicts = later.filter(clashes);
+  const fits = later.filter((r) => !clashes(r));
+  if (last.chapterEnd != null || !fits.length) return { chapterEnd: last.chapterEnd, conflicts };
+  return { chapterEnd: Math.min(...fits.map((r) => Number(r.chapter_start))) - 1, conflicts };
 }
 
 /** RM58 round 2, item 9: the boundaries applyContinua stored before fix 2, under the column's default name. A row is
