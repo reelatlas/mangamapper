@@ -309,6 +309,17 @@ consider how to make ours better too": no change now; a trial of Sonnet 5.5 on t
 pieces in wave 5; default effort on such pieces; the rules file's three kit-only sections put to me at the
 kit's next tidy.
 
+## My rulings on the page and what followed it, 2026-12-12, the third session (my words, as spoken)
+
+| what | my words | what it rules |
+|---|---|---|
+| the page for calls 4 and 6 (https://claude.ai/artifact/VJZ4ZrgoSknKK953BKrY58) | "yeah, whatever you think is best here, and if we need to like rescan and reevaluate, you know, let's make sure we do that" | the shape as the page shows it stands: four standings (derived, researched, ruled, locked), research and a ruling stored apart, `our reading` a source of its own, a history of every anchor; calls 4, 6 and 14 are built in wave 4b, and the stored data is scanned again against the model (wave 5) |
+| a locked series reopened (it refines call 6) | "we want to make sure we have automated ways to kind of check and scan lock series. So yeah, that's probably better practice and fits our system. And then you know, when eventually we get a stable version, we'll set up like a email notification. That way, you know, I can manually check" | a monthly look at locked series that reads counts only; new material reopens the series for the new part by code and tells me; a stored value a source contradicts stays locked and becomes a flag for my ruling; the email is `docs/PLAN.md` RM71 |
+| a source register | "Yeah, we definitely need to. You know, anything that improves how we categorize our data and makes it more reliable so we can more easily source and cite ... And if there's anything that we need to restructure now and how it exists, you know, we need to consider that too" | yes: every cited site has a row (its class, what it is trusted for, which source it restates, how often it has been wrong), a cited site with no row is listed by the census; built with call 4, its first rows from question 12's `sites` and `restates` |
+| call 3, a staged series' page by its address | "yeah, follow the recommended, whatever we can do to improve it" | the visitor policy is tightened; a staged series is previewed through the discovery recap, not the public site |
+| question 12 | "yeah, I'll go through the research method. I think it looks good ... make sure you evaluate to all the different anchor logic we used and different differentiations between like canon, filler, source ... we just need to make sure we have a really sound data classification structure ... if we have questions or things we need to focus on and like really work through, you know, we should pause and make sure we get to a good place" | go: `q12.md`. Where it finds a real gap, the work pauses there and the question is put to me |
+| how the agents work together | "if in this process, you have various agents you can use to talk to each other, share information ... vertical and horizontal hierarchies that are integrated ... create an efficient system that can self-sustain ... anywhere you can offer improvements, let's consider" | the session's to set. Set for question 12: gatherers stay blind to each other while they gather (a second voice is worth nothing if it heard the first); once their rows are proven, each worker is sent what the others said of its ground and answers it, through the session, the exchange kept as files |
+
 ## After my rulings, the same evening
 
 **The census run (call 12).** Run once, 2026-12-12 about 21:15; every class's count is
