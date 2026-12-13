@@ -207,3 +207,131 @@ slices and marks the pins in force; `behind.py` counts what stands behind every 
 - The mapping from the workers' words to the proposed facts is the session's, written in `table.py`; two
   blind checkers read every difference and a sample of agreements before any of this is leaned on.
 
+## Wave 2, as it ran: two blind checkers (2026-12-13, 01:30 to 01:42 PST)
+
+Two checkers on Opus 5.5 at high, given each group's facts in the proposed words and nothing of what the table
+made of them; 0.40 million agent tokens (0.3 was set); 23 and 31 calls where 70 were set. Their verdicts are
+`classify/check-1/` and `check-2/`; `classify/scripts/recheck.py` runs the table again on their facts and
+writes `proof2.jsonl`.
+
+| | groups | facts hold | corrected | a fact nobody stated |
+|---|---|---|---|---|
+| check-1: every group not agreeing outright, and 30 with a fact unsaid | 68 | 7 | 58 | 3 |
+| check-2: 60 agreeing groups, every mixed one among them | 60 | 19 | 37 | 4 |
+
+- **The facts were corrected often; the type held.** On the 60 agreeing groups (137 episodes), 128 episodes
+  still come out as I ruled on the checker's own facts, 6 moved to "differs" and 3 to "cannot say".
+- **What was corrected most:** a part left out (the workers described the source share and often not what
+  carries a filler episode), `elsewhere` put on a chapter two episodes share where each has its own pages, and
+  `how` and story-weight words my reasons never state.
+- **After the checkers, 902 pins in force:** 737 the table works out as I ruled; 24 differ (17 groups); 107 a
+  needed fact is unsaid; 24 confirmations with no content; 10 name one part of a mixed episode. Of the 761 it
+  can decide it agrees on 737.
+- **Older rulings are where it differs:** ruled before 2026-09-04, the day of `T28`'s sliver clause, 22 differ
+  of 569; from that day, 2 of 192.
+- **128 of 295 groups were read twice.** The other 167 are one reader's facts.
+
+## What the pass found
+
+1. **"Substantial", "sliver" and "load-bearing" each stand for more than one measure.** My reasons measure a
+   part by minutes, by pages of its chapter, by scenes, by whether another episode adapts the same pages, by
+   whether the story moves in it, and by whether it carries the episode. "Sliver" appears in 36 groups and is a
+   ruling that a piece does not count, never a size: 2m30s of a 16-minute episode is a sliver, and one closing
+   scene is "weight: SIGNIFICANT". Half the parts carry no stated amount at all.
+2. **The type is decided by few things.** Whether anything is adapted at all decides most rulings; then who
+   stands behind the material; then, only where a source part and an original part meet, whether each counts.
+3. **Five facts a part carry it, each one question** (the proposal on the page): where it comes from; whether
+   this episode is where that material is adapted; its role in the episode; its weight in the story; how it is
+   treated. Who stands behind it is a fact of the episode. A length is kept as a number and is never a label.
+4. **Two readings of when a source scene counts, both run.** Counting a whole scene whenever it is adapted
+   here: 737 agree, 24 differ, 107 cannot be worked out. Counting it only when the story moves in it (`T28`'s
+   own sentence, "size is not the test"): 725 agree, 15 differ, 120 cannot be worked out, because my reasons
+   rarely say whether the story moves. The second is closer to how I ruled and asks research for one more fact.
+5. **The type is doing two jobs.** The two filler lists fold "not from the manga" into "does not matter"; the
+   One Piece, Dragon Ball and Detective Conan wikis keep the two apart. The page works out a second answer,
+   "does the story need it", from the same parts; on most rulings it reads "not recorded".
+6. **Mixed is the weak class.** Of 126 pinned mixed, the facts as recorded reproduce 25 before the checkers;
+   589 more stored mixed rows rest on a list's label with nothing recorded of why.
+7. **17,123 of 20,365 stored types rest on a list's label alone**; 1,904 on a default nothing classified; 902
+   on a ruling of mine; 436 are undecided for another reason (`classify/behind.json`, `edges/kinds.jsonl`).
+8. **What two blind readers found hard to apply** is on the page under "The words": scene against moment
+   first, then "the story turns on it", "outcome changed", "as written", "the author's outline".
+9. **In the rulings file itself:** 15 reasons cut off mid-word; 42 pins superseded by a later block, 35 to
+   another type, with nothing marking the older one; 24 pinned episodes whose reason only confirms; pins whose
+   own block's reason concludes another type (sailor-moon 167 and 168, rosario-vampire 14, railgun 15 to 24).
+10. **Faults in what is stored, found on the way:** 23 rows where Anime Filler Guide says filler sit at the
+    canon default and no census class lists them (eyeshield-21, kenichi, tougen-anki, twin-star-exorcists);
+    shounan-junai-gumi 1 to 5 are stored mixed with nothing behind them; blood-blockade-battlefront 12 is
+    filler with an anchor and the census's `anchor_on_noncanon_row` does not see it.
+
+## The page
+
+https://claude.ai/artifact/RrW5sPto4suQ2xorSWEaTo, built by `page2/build.py` on the kit's page kit.
+
+- What it shows: any of the 295 ruled groups as its parts, each part's five facts on switches, the type and its
+  reason worked out beside my ruling, the second answer, the table as a grid, the words with what my rulings
+  call each today, the tally under either reading, what stands behind every stored type, the lanes for "cannot
+  say", who keeps the two answers apart, the shapes the facts met, my calls.
+- What stands behind it: the page's working-out is `page2/scripts/logic.js`, compared with the script's on all 295
+  groups under both readings (`page2/scripts/logic-test.mjs`: 0 differ); the smoke run presses every control
+  (`scripts/probe.js`, PROBE ok); rendered at 1280 and 390 px in both themes and read by the session
+  (`scripts/shots.mjs`).
+- Not read back: the published copy in a browser. Not judged by anyone: every word of the proposal. Mine.
+
+| round | what changed | my words |
+|---|---|---|
+| 1 | first publish | |
+
+## My calls
+
+Numbered so I can answer by number. Each is on the page.
+
+1. **The five facts and their words.** Recommended: keep the five; rename on the page whatever reads wrong.
+   The weakest pair is "a whole scene" against "a moment".
+2. **When a source scene counts.** Recommended: only when the story moves in it, with "not known yet" sent to
+   research. The other way: whenever it is adapted here, which needs no new fact and differs from me more.
+3. **Two answers kept apart.** Recommended: yes: the type says where the material comes from, and "the story
+   needs it" is its own answer, shown beside it. The other way: one label, as the two lists do.
+4. **A recap counts for nothing and what is new decides** (question 12's call 12). Recommended: yes;
+   fist-of-the-north-star 57 becomes canon with its recap noted, and detective-conan 128, 1000 and 1001 go to
+   research for what is new in each.
+5. **The source's events with another outcome.** the-promised-neverland 23 is mixed for it and soul-eater 36
+   is canon with it. Recommended: one rule, mixed when the changed event is one the story turns on.
+6. **An original episode that only bridges the story** (chrono-crusade 5, 7, 11, 12, ruled mixed).
+   Recommended: filler, with the bridge said by the second answer.
+7. **"Cannot say yet" on screen.** Recommended: the stored type stays, marked, until the fact is recorded;
+   never a dash where a list's label exists.
+8. **Mixed on a studio original** (70 stored rows). Recommended: retired there; the rows go to research.
+9. **The rulings the table does not reproduce** (24 episodes, 22 of them ruled before 2026-09-04).
+   Recommended: looked at again in one sitting, each shown before and after; and the count kept as a census
+   class that is run again whenever a rule changes.
+10. **Words still open:** a frame; first here against only here; what an original episode does for the story.
+    Recommended: decided with call 1, after my look.
+
+## What the session fixes without a ruling each
+
+- The 15 cut-off reasons restored from their verdict files, and the cut found and ended
+- A superseded pin marked as superseded, so one episode has one pin in force that a reader can see
+- `anchor_on_noncanon_row` reads loose series too (question 12's call 4 already ruled the direction)
+- A census class for an Anime Filler Guide label under a canon default (the 23 rows)
+- shounan-junai-gumi 1 to 5 listed for research
+
+## What the briefs got wrong, for the next run of this kind
+
+- The checkers' reader of a case cut each episode's notes at 1,800 characters; six corrections rested on words
+  past the cut, and both checkers wrote a full reader of their own. A tool handed to a checker shows its source whole
+- The cases brief asked for "parts" and the workers set down the source share first; what carries a filler
+  episode was often left out. The brief names the carrying part as the first to write
+- "Also elsewhere" was read off chapter numbers; four groups whose episode has its own pages were marked
+  elsewhere. The word is defined on scenes and pages, with the two-episodes-one-chapter case said
+- The export handed every pin, the 42 superseded ones among them, as if in force
+- No mark for a hand named and refused: the workers had `who` and `act` and nowhere to say which way I ruled
+
+## Cost
+
+- Agents: 5 workers 0.79 million, 2 checkers 0.40 million, the lessons audit 0.06 million: 1.25 million where
+  1.2 was set
+- Time: from my go to the publish, about 105 minutes where 110 was set
+- The session's window: from 22% to 50% where 36% was set. The cause: the kit's gate ran five times for the
+  lessons check-in (a size rule, a headline's form, two pair keys), and wave 0's tools were written here
+

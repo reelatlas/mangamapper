@@ -109,8 +109,10 @@ def reduce(g, own_source=False):
     S, O, R, notes2 = summarize(parts, adopted, own_source)
     return S, O, R, parts, adopted, notes + notes2
 
-def summarize(parts, adopted="none", own_source=False):
-    """Parts in the proposed words -> the three summary facts the table reads, with what to note."""
+def summarize(parts, adopted="none", own_source=False, rule="scene"):
+    """Parts in the proposed words -> the three summary facts the table reads, with what to note.
+    rule says when a source scene counts: "scene", whenever it is adapted here; "story", only when the story moves in it
+    (its weight is `turning` or `part`), which is T28's own sentence: size is not the test."""
     notes = []; s_levels = []; o_levels = []; R = "no"
     for q in parts:
         frm = q["from"]
@@ -133,7 +135,11 @@ def summarize(parts, adopted="none", own_source=False):
         if q["how"] == "outcome_changed" and q["role"] == "carries" and frm == "source":
             s_levels.append("carries"); o_levels.append("carries"); notes.append("the source's events are kept and their outcomes changed"); continue
         if q["role"] == "carries": s_levels.append("carries")
+        elif q["role"] == "scene" and rule == "story":
+            s_levels.append("unknown" if q["here"] != "here" or q["story"] == "unknown" else "scene" if q["story"] in ("turning", "part") else "glimpse")
         elif q["role"] == "scene": s_levels.append("scene" if q["here"] == "here" else "unknown")
+        elif q["role"] == "moment" and rule == "story":
+            s_levels.append("key_moment" if (q["here"] == "here" and q["story"] in ("turning", "part")) else "unknown" if (q["here"] == "here" and q["story"] == "unknown") else "glimpse")
         elif q["role"] == "moment": s_levels.append("key_moment" if (q["here"] == "here" and q["story"] == "turning") else "glimpse")
         else: s_levels.append("unknown")
     def top(levels, order):
@@ -196,4 +202,5 @@ def main():
         want = sys.argv[sys.argv.index("--list") + 1]
         for l in lines:
             if l["verdict"].startswith(want): print(l["g"], l["series"], l["episodes"][:4], "| S", l["S"], "O", l["O"], "R", l["R"], "adopted", l["adopted"], "|", l["decider"], "|", [(p["from"], p["role"], p["here"], p["how"]) for p in l["parts"]])
-main()
+if __name__ == "__main__":
+    main()

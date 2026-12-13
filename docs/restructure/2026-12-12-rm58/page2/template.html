@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How an episode gets its type</title>
+<meta name="claude:search" content="A working page for an anime-to-manga chapter catalog: how an episode is classed canon, mixed or filler from what it is made of, as one decision table tried on real ruled episodes, with switches on each part.">
+<!--PAGE-KIT-->
+<style>
+[hidden] { display: none !important; }
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--spacing-gap-part); }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(calc(var(--spacing) * 72), 1fr)); gap: var(--spacing-gap-panel); align-items: start; }
+.points { display: flex; flex-direction: column; gap: var(--spacing-gap-tight); padding-left: calc(var(--spacing) * 5); font: var(--text-small--font); }
+.stack { display: flex; flex-direction: column; gap: var(--spacing-gap-part); }
+.part { display: flex; flex-direction: column; gap: var(--spacing-gap-row); padding: var(--spacing-pad-row) 0; border-top: var(--border-hairline) solid var(--line); }
+.part-name { font: var(--text-label--font); overflow-wrap: anywhere; }
+.fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(calc(var(--spacing) * 40), 1fr)); gap: var(--spacing-gap-row); }
+.field { display: flex; flex-direction: column; gap: var(--spacing-gap-tight); font: var(--text-hint--font); color: var(--soft); }
+.box { max-height: calc(var(--spacing) * 110); overflow-y: auto; }
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="head">
+    <div class="head-text">
+      <h1>How an episode gets its type</h1>
+      <p class="sub">RM58: canon, mixed and filler worked out from what an episode is made of</p>
+      <p class="note">Every episode here is a ruling of mine, read <span id="read"></span>. The words and the table are a proposal. Nothing is built.</p>
+    </div>
+    <div class="switch" role="radiogroup" aria-label="Theme">
+      <label><input type="radio" name="theme" value="system" checked>System</label>
+      <label><input type="radio" name="theme" value="light">Light</label>
+      <label><input type="radio" name="theme" value="dark">Dark</label>
+    </div>
+  </header>
+
+  <section class="panel" aria-labelledby="h-judge">
+    <h2 id="h-judge">What to judge</h2>
+    <ul class="points">
+      <li>Five facts a part, in plain words, in place of substantial, sliver and load-bearing</li>
+      <li>The type worked out from them, with its reason said</li>
+      <li>Two answers kept apart: is it from the source, does the story need it</li>
+      <li>"Cannot say yet" as an answer, with its cause</li>
+      <li>My rulings the table does not reproduce</li>
+      <li>One switch: whether a source scene counts by being adapted here, or only when the story moves in it</li>
+    </ul>
+  </section>
+
+  <section class="panel" aria-labelledby="h-one">
+    <div class="head">
+      <div class="head-text">
+        <h2 id="h-one">One episode</h2>
+        <p class="note" id="said" aria-live="polite"></p>
+      </div>
+      <div class="bar">
+        <div class="switch" role="group" aria-label="When a source scene counts" id="rule">
+          <button type="button" data-rule="scene" aria-pressed="true">A scene counts when adapted here</button>
+          <button type="button" data-rule="story" aria-pressed="false">Only when the story moves in it</button>
+        </div>
+      <span class="select"><select id="pick" aria-label="Episode"><button><selectedcontent></selectedcontent></button></select><svg class="select-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+      </div>
+    </div>
+    <div class="chips" role="group" aria-label="Show" id="filter"></div>
+    <div class="pair">
+      <div class="group">
+        <div class="head">
+          <h3>What it is made of</h3>
+          <div class="bar">
+            <button type="button" class="button" id="add">Add a part</button>
+            <button type="button" class="button" id="reset">Reset</button>
+          </div>
+        </div>
+        <div id="parts"></div>
+        <div class="part">
+          <span class="part-name">The episode as a whole</span>
+          <div class="fields" id="whole"></div>
+        </div>
+      </div>
+      <div class="group">
+        <h3>What it works out to</h3>
+        <ul class="rows" id="out"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="h-table">
+    <div class="head">
+      <div class="head-text">
+        <h2 id="h-table">The table</h2>
+        <p class="note">Three facts in, one answer out. Every combination lands on exactly one row.</p>
+        <p class="note" id="cell-said" aria-live="polite"></p>
+      </div>
+      <div class="switch" role="group" aria-label="A recap segment" id="recap">
+        <button type="button" data-recap="no" aria-pressed="true">No recap</button>
+        <button type="button" data-recap="yes" aria-pressed="false">With a recap</button>
+      </div>
+    </div>
+    <div class="scroll">
+      <table class="counts" id="grid"></table>
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="h-words">
+    <div class="head-text">
+      <h2 id="h-words">The words</h2>
+      <p class="note">Each fact answers one question. Under it, what my rulings call it today, with the groups that use the word.</p>
+    </div>
+    <ul class="rows" id="words"></ul>
+    <h3>Words two blind readers found hard to apply</h3>
+    <ul class="rows" id="hard"></ul>
+  </section>
+
+  <section class="panel" aria-labelledby="h-proof">
+    <div class="head-text">
+      <h2 id="h-proof">Against my rulings</h2>
+      <p class="note" id="proof-said"></p>
+    </div>
+    <ul class="rows" id="tally"></ul>
+    <h3>Where the table and a ruling differ</h3>
+    <div class="scroll box">
+      <table class="table">
+        <colgroup><col class="table-name"><col><col class="table-chip"><col class="table-chip"><col class="table-num"><col class="table-chip"></colgroup>
+        <thead><tr><th scope="col">Series</th><th scope="col">Episodes</th><th scope="col">Mine</th><th scope="col">Table</th><th scope="col" class="table-num">Ruled</th><th scope="col">Look</th></tr></thead>
+        <tbody id="differs"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="h-behind">
+    <div class="head-text">
+      <h2 id="h-behind">Behind every stored type</h2>
+      <p class="note" id="behind-said"></p>
+    </div>
+    <ul class="rows" id="behind"></ul>
+    <h3>When we cannot say</h3>
+    <div class="scroll">
+      <table class="table">
+        <colgroup><col class="table-name"><col class="table-num"><col class="table-num"><col class="table-name"><col></colgroup>
+        <thead><tr><th scope="col">Why</th><th scope="col" class="table-num">Episodes</th><th scope="col" class="table-num">Series</th><th scope="col">Settled by</th><th scope="col">Largest group</th></tr></thead>
+        <tbody id="lanes"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="h-two">
+    <div class="head-text">
+      <h2 id="h-two">Two answers, kept apart</h2>
+      <p class="note">Is it from the source, and does the story need it. Who keeps the two apart today.</p>
+    </div>
+    <ul class="rows" id="field"></ul>
+  </section>
+
+  <section class="panel" aria-labelledby="h-shapes">
+    <div class="head-text">
+      <h2 id="h-shapes">Shapes the facts met</h2>
+      <p class="note">What my rulings held that the first list of words described badly, and what the proposal does about each.</p>
+    </div>
+    <ul class="rows" id="shapes"></ul>
+    <h3>How a new shape gets in</h3>
+    <ul class="points">
+      <li>A record says "does not fit", in plain words, when the facts describe an episode badly</li>
+      <li>The census counts those records as a lane of their own</li>
+      <li>A proposal follows: a new word, a new fact or a new row, with its examples</li>
+      <li>My ruling adds it</li>
+      <li>The lists, the checks and the docs are generated from that one record</li>
+      <li>A retired word is kept and mapped, never deleted</li>
+    </ul>
+  </section>
+
+  <section class="panel" aria-labelledby="h-calls">
+    <h2 id="h-calls">My calls</h2>
+    <ol class="points">
+      <li>The five facts and their words: keep, rename or merge any</li>
+      <li>Two answers kept apart, or one label as the two lists do</li>
+      <li>A whole source scene adapted here makes an original episode mixed; an original scene never makes a source episode mixed</li>
+      <li>A recap counts for nothing and what is new decides: fist-of-the-north-star 57 and 130, detective-conan 128, 1000 and 1001</li>
+      <li>The source's events with another outcome is mixed: the-promised-neverland 23</li>
+      <li>An original episode that only bridges the story: filler, with the bridge said by the second answer</li>
+      <li>"Cannot say yet" on screen: the stored type stays, marked, until the fact is recorded</li>
+      <li>Mixed on a studio original: what it means, or retired there</li>
+      <li>The rulings the table does not reproduce: looked at again, each shown before and after</li>
+      <li>Words still open: a frame, first here against only here, what an original episode does for the story</li>
+    </ol>
+  </section>
+</main>
+<script>
+const DATA = /*DATA*/null;
+/*LOGIC*/
+
+const FACTS = [
+  ['from', 'Where it comes from'],
+  ['here', 'Is it adapted here'],
+  ['role', 'Its role in the episode'],
+  ['story', 'Its weight in the story'],
+  ['how', 'How it is treated'],
+];
+const S_NAME = { carries: 'Source carries the episode', scene: 'A whole source scene, adapted here', key_moment: 'The only adaptation of a turning point', glimpse: 'A glimpse of the source', none: 'No source material', unknown: 'Not known yet' };
+const O_NAME = { carries: 'Carries', scene: 'A scene', moment: 'A moment', none: 'None', unknown: 'Not known' };
+const TYPE = { canon: 'Canon', mixed: 'Mixed', filler: 'Filler' };
+const LANE = { fact_missing: 'a fact is not recorded', no_rule: 'no row covers it', no_parts: 'nothing is recorded' };
+const NEEDS = { yes: ['The story needs it', 'accent'], no: ['The story does not need it', ''], unknown: ['Not recorded', 'warn'] };
+const APART = { yes: ['Keeps them apart', 'good'], partly: ['Partly', 'info'], no: ['One label', ''] };
+const STATUS = { answered: ['Answered', 'good'], 'my call': ['My call', 'accent'], partly: ['Partly', 'info'], open: ['Open', 'warn'] };
+
+const $ = (id) => document.getElementById(id);
+const esc = (v) => String(v).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const chip = (words, tone) => '<span class="chip"' + (tone ? ' data-tone="' + tone + '"' : '') + '>' + esc(words) + '</span>';
+const label = (fact, key) => (DATA.words[fact].find((w) => w[0] === key) || [key, key])[1];
+const row = (S, O, R) => DATA.rows.find((r) => r.S === S && r.O === O && r.R === R);
+const line = (name, tags, detail) => '<li class="row"><span class="row-name">' + name + '</span><span class="row-tags">' + tags + '</span><span class="row-detail">' + detail + '</span></li>';
+const eps = (list) => {
+  const out = [];
+  let i = 0;
+  while (i < list.length) {
+    let j = i;
+    while (j + 1 < list.length && list[j + 1] === list[j] + 1) j += 1;
+    out.push(j > i + 1 ? list[i] + ' to ' + list[j] : j > i ? list[i] + ', ' + list[j] : String(list[i]));
+    i = j + 1;
+  }
+  return out.join(', ');
+};
+const selectHtml = (attrs, fact, value) => '<span class="select"><select ' + attrs + '><button><selectedcontent></selectedcontent></button>'
+  + DATA.words[fact].map((w) => '<option value="' + w[0] + '"' + (w[0] === value ? ' selected' : '') + '>' + esc(w[1]) + '</option>').join('')
+  + '</select><svg class="select-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>';
+
+const first = DATA.groups.find((g) => g.series === 'fairy-tail' && g.eps.includes(246)) || DATA.groups[0];
+const state = { rule: 'scene', filter: first.k, g: first.g, parts: [], adopted: 'none', recap: 'no', cell: null };
+const kOf = (g) => (state.rule === 'story' ? g.k2 : g.k);
+const group = () => DATA.groups.find((g) => g.g === state.g);
+function load() {
+  const g = group();
+  state.parts = g.parts.map((p) => ({ ...p }));
+  state.adopted = g.adopted;
+  state.cell = null;
+}
+function worked() {
+  const g = group();
+  const s = summarize(state.parts, state.adopted, g.own, state.rule);
+  const r = row(s.S, s.O, s.R);
+  return { ...s, r, needs: storyNeeds(state.parts, state.adopted, g.own, r.type, state.rule) };
+}
+
+function drawFilter() {
+  $('filter').innerHTML = DATA.keys.map((k, i) => '<button type="button" class="chip" data-filter="' + esc(k) + '" aria-pressed="' + (state.filter === k) + '"' + (DATA.tally[state.rule][i].groups ? '' : ' disabled') + '>' + esc(DATA.tally[state.rule][i].words) + '<span class="chip-n">' + DATA.tally[state.rule][i].groups + '</span></button>').join('');
+  const shown = DATA.groups.filter((g) => kOf(g) === state.filter);
+  $('pick').innerHTML = '<button><selectedcontent></selectedcontent></button>' + shown.map((g) => '<option value="' + g.g + '"' + (g.g === state.g ? ' selected' : '') + '>' + esc(g.title + ' ' + eps(g.eps)) + '</option>').join('');
+}
+
+function drawParts() {
+  $('parts').innerHTML = state.parts.map((p, i) => '<div class="part"><div class="head"><span class="part-name">' + esc(p.what || 'A part') + '</span>'
+    + '<button type="button" class="button" data-drop="' + i + '" aria-label="Remove this part"' + (state.parts.length > 1 ? '' : ' disabled') + '>Remove</button></div>'
+    + (p.quote ? '<p class="note">' + esc(p.quote) + '</p>' : '')
+    + '<div class="fields">' + FACTS.map(([f, words]) => '<label class="field">' + words + selectHtml('data-part="' + i + '" data-fact="' + f + '"', f, p[f]) + '</label>').join('') + '</div></div>').join('');
+  $('whole').innerHTML = '<label class="field">Who stands behind it' + selectHtml('id="adopted"', 'adopted', state.adopted) + '</label>'
+    + (group().own ? '<span class="field">The series' + chip('The anime is its own source') + '</span>' : '');
+}
+
+function drawOut() {
+  const g = group();
+  const w = worked();
+  const out = [];
+  const type = w.r.type ? chip(TYPE[w.r.type]) : chip('Cannot say yet', 'warn');
+  out.push(line('The table', type, '<span>' + esc(w.r.why.charAt(0).toUpperCase() + w.r.why.slice(1)) + '</span>' + w.notes.map((n) => '<span>' + esc(n) + '</span>').join('')));
+  out.push(line('My ruling', chip(TYPE[g.ruled]), '<span>Ruled ' + esc(g.on) + '</span>' + (g.decided ? '<span>' + esc(g.decided) + '</span>' : '')));
+  const same = w.r.type === g.ruled;
+  out.push(line('Together', w.r.type ? chip(same ? 'Agree' : 'Differ', same ? 'good' : 'warn') : chip('Not worked out', 'warn'),
+    '<span>' + (w.r.type ? (same ? 'The facts as recorded give the type I ruled' : 'The facts as recorded give another type than I ruled') : 'The reason leaves a needed fact unsaid: ' + esc(LANE[w.r.lane])) + '</span>'));
+  out.push(line('Does the story need it', chip(NEEDS[w.needs][0], NEEDS[w.needs][1]), '<span>' + (w.needs === 'unknown' ? 'My rulings rarely record a part\'s weight in the story' : 'Read from the weight of the parts the type rests on') + '</span>'));
+  out.push(line('The table\'s row', '<code>' + esc(w.r.row) + '</code>', '<span>' + esc(S_NAME[w.S]) + '</span><span>Made for the anime: ' + esc(O_NAME[w.O].toLowerCase()) + '</span><span>' + (w.R === 'yes' ? 'With a recap' : 'No recap') + '</span>'));
+  out.push(line('The facts', chip(g.checked ? 'Read twice' : 'Read once', g.checked ? 'good' : ''), '<span>' + (g.checked ? 'A blind checker read my reason and the notes again, and these are its facts' : 'One reader set these down from my reason; no checker has read this group') + '</span>'));
+  out.push(line('The reason, as stored', g.cut ? chip('Cut off in the file', 'warn') : '', '<span>' + esc(g.reason) + (g.reason.length >= 520 ? ' …' : '') + '</span>'));
+  if (g.fits === false) out.push(line('Did not fit', chip('A shape to look at', 'warn'), '<span>' + esc(g.unseen) + '</span>'));
+  $('out').innerHTML = out.join('');
+  $('said').textContent = g.title + ' ' + eps(g.eps) + ': the table says ' + (w.r.type || 'it cannot say yet') + ', my ruling says ' + g.ruled;
+  return w;
+}
+
+function drawGrid(w) {
+  const pressed = state.cell || (w.R === state.recap ? w.S + '|' + w.O : null);
+  $('grid').innerHTML = '<thead><tr><th scope="col">Made for the anime</th>' + DATA.O.map((o) => '<th scope="col">' + esc(O_NAME[o]) + '</th>').join('') + '</tr></thead><tbody>'
+    + DATA.S.map((s) => '<tr><th scope="row">' + esc(S_NAME[s]) + '</th>' + DATA.O.map((o) => {
+      const r = row(s, o, state.recap);
+      const words = r.type ? TYPE[r.type] : '?';
+      return '<td><button type="button" class="cell" data-cell="' + s + '|' + o + '" aria-pressed="' + (pressed === s + '|' + o) + '" aria-label="' + esc(S_NAME[s] + '; made for the anime: ' + O_NAME[o] + ': ' + (r.type || 'cannot say yet')) + '">' + words + '</button></td>';
+    }).join('') + '</tr>').join('') + '</tbody>';
+  if (pressed) {
+    const [s, o] = pressed.split('|');
+    const r = row(s, o, state.recap);
+    $('cell-said').textContent = S_NAME[s] + ', made for the anime: ' + O_NAME[o].toLowerCase() + ': ' + (r.type ? TYPE[r.type] : 'Cannot say yet') + '. ' + r.why.charAt(0).toUpperCase() + r.why.slice(1);
+  } else {
+    $('cell-said').textContent = w.R === 'yes' ? 'The episode above has a recap segment: press "With a recap" to see its cell' : 'The episode above has no recap segment: press "No recap" to see its cell';
+  }
+}
+
+function drawStatic() {
+  $('read').textContent = DATA.read;
+  const factNames = FACTS.concat([['adopted', 'Who stands behind it']]);
+  $('words').innerHTML = factNames.map(([f, words]) => {
+    const today = DATA.terms.filter((t) => t.fact === f).map((t) => '<span>' + esc(t.words) + ': ' + t.groups + (t.groups === 1 ? ' group' : ' groups') + ', becomes "' + esc(t.becomes) + '"</span>').join('');
+    return line(words, '', '<span class="bar">' + DATA.words[f].map((w) => '<span class="chip" title="' + esc(w[2]) + '">' + esc(w[1]) + '</span>').join('') + '</span>' + today);
+  }).join('') + line('How long it is', '', DATA.terms.filter((t) => t.fact === 'length').map((t) => '<span>' + esc(t.words) + ': ' + t.groups + ' groups. ' + esc(t.becomes) + '</span>').join(''));
+  $('hard').innerHTML = DATA.hard.map((h) => line(esc(h[0]), '', '<span>' + esc(h[1]) + '</span>')).join('');
+}
+
+function drawProof() {
+  const T = DATA.tally[state.rule];
+  const total = T.reduce((n, t) => n + t.episodes, 0);
+  const MEANS = ['The facts as recorded give the type I ruled', 'The facts as recorded give another type', 'A mixed ruling whose reason names only its source part or only its original part',
+    'The reason never says a fact the table needs', 'The reason only says the stored type was checked', 'Only a glimpse of the source and nothing else recorded'];
+  $('tally').innerHTML = T.map((t, i) => line(esc(t.words), chip(t.episodes + ' episodes', i === 0 ? 'good' : i === 1 ? 'warn' : ''), '<span>' + t.groups + ' groups</span><span>' + MEANS[i] + '</span>')).join('');
+  const decided = T[0].episodes + T[1].episodes;
+  $('proof-said').textContent = total + ' pinned episodes in force. Of the ' + decided + ' the table can work out, it gives my type on ' + T[0].episodes + '. '
+    + DATA.checked + ' of ' + DATA.groups.length + ' groups were read twice. Ruled before 2026-09-04: ' + DATA.by_day[state.rule].before[1] + ' differ of ' + (DATA.by_day[state.rule].before[0] + DATA.by_day[state.rule].before[1]) + '; from that day: ' + DATA.by_day[state.rule].after[1] + ' of ' + (DATA.by_day[state.rule].after[0] + DATA.by_day[state.rule].after[1]);
+  $('differs').innerHTML = DATA.groups.filter((g) => kOf(g) === 'differs').map((g) => {
+    const s = summarize(g.parts, g.adopted, g.own, state.rule);
+    const r = row(s.S, s.O, s.R);
+    return '<tr><th scope="row">' + esc(g.title) + '</th><td>' + esc(eps(g.eps)) + '</td><td>' + chip(TYPE[g.ruled]) + '</td><td>' + chip(TYPE[r.type]) + '</td><td class="table-num">' + esc(g.on.slice(5)) + '</td>'
+      + '<td><button type="button" class="chip" data-open="' + g.g + '" aria-label="Look at ' + esc(g.title + ' ' + eps(g.eps)) + '">Open</button></td></tr>';
+  }).join('');
+}
+
+function drawRest() {
+  $('behind-said').textContent = DATA.episodes.toLocaleString('en-US') + ' stored episodes, each in one line below';
+  $('behind').innerHTML = DATA.behind.map((b) => line(esc(b.what.charAt(0).toUpperCase() + b.what.slice(1)), chip(b.episodes.toLocaleString('en-US')),
+    '<span>' + Object.entries(b.by_stored_type).map(([t, n]) => n.toLocaleString('en-US') + ' ' + t).join(', ') + '</span>')).join('');
+  $('lanes').innerHTML = DATA.lanes.map((l) => '<tr><th scope="row">' + esc(l.kind) + '</th><td class="table-num">' + l.episodes.toLocaleString('en-US') + '</td><td class="table-num">' + l.series + '</td><td>' + esc(l.settles) + '</td><td>'
+    + esc(l.largest[0] ? l.largest[0].what + ' (' + l.largest[0].episodes + ')' : '') + '</td></tr>').join('');
+  $('field').innerHTML = DATA.field.map((f) => line(esc(f.who), chip(APART[f.apart][0], APART[f.apart][1]), '<span>' + esc(f.how.charAt(0).toUpperCase() + f.how.slice(1)) + '</span>')).join('');
+  $('shapes').innerHTML = DATA.shapes.map((s) => line(esc(s[0]), chip(STATUS[s[3]][0], STATUS[s[3]][1]), '<span>' + esc(s[1]) + '</span><span>' + esc(s[2]) + '</span>')).join('');
+}
+
+function draw() {
+  drawProof();
+  drawFilter();
+  drawParts();
+  drawGrid(drawOut());
+}
+function redraw() { drawGrid(drawOut()); }
+function open(g) {
+  state.g = g;
+  state.filter = kOf(group());
+  load();
+  const w = worked();
+  state.recap = w.R;
+  press($('recap'), 'recap', state.recap);
+  draw();
+}
+function press(el, attr, value) {
+  el.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset[attr] === value)));
+}
+
+$('filter').addEventListener('click', (e) => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  const shown = DATA.groups.filter((g) => kOf(g) === b.dataset.filter);
+  if (shown.length) open(shown[0].g);
+});
+$('pick').addEventListener('change', (e) => open(e.target.value));
+$('rule').addEventListener('click', (e) => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  state.rule = b.dataset.rule;
+  press($('rule'), 'rule', state.rule);
+  state.filter = kOf(group());
+  state.cell = null;
+  draw();
+});
+$('parts').addEventListener('change', (e) => {
+  const t = e.target;
+  if (!t.dataset.fact) return;
+  state.parts[Number(t.dataset.part)][t.dataset.fact] = t.value;
+  state.cell = null;
+  redraw();
+});
+$('parts').addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-drop]');
+  if (!b) return;
+  state.parts.splice(Number(b.dataset.drop), 1);
+  state.cell = null;
+  drawParts();
+  redraw();
+});
+$('whole').addEventListener('change', (e) => {
+  if (e.target.id !== 'adopted') return;
+  state.adopted = e.target.value;
+  state.cell = null;
+  redraw();
+});
+$('add').addEventListener('click', () => {
+  state.parts.push({ what: 'A part added here', from: 'anime', here: 'unknown', role: 'scene', story: 'unknown', how: 'unknown', quote: '' });
+  state.cell = null;
+  drawParts();
+  redraw();
+});
+$('reset').addEventListener('click', () => open(state.g));
+$('recap').addEventListener('click', (e) => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  state.recap = b.dataset.recap;
+  state.cell = null;
+  press($('recap'), 'recap', state.recap);
+  drawGrid(worked());
+});
+$('grid').addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-cell]');
+  if (!b) return;
+  state.cell = b.dataset.cell;
+  drawGrid(worked());
+});
+$('differs').addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-open]');
+  if (!b) return;
+  open(b.dataset.open);
+  if ($('h-one').scrollIntoView) $('h-one').scrollIntoView();   // jsdom has none (kit:K53)
+});
+
+drawStatic();
+drawRest();
+open(state.g);
+</script>
+</body>
+</html>

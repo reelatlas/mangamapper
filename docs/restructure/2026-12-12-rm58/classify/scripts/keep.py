@@ -9,7 +9,7 @@ For each worker it writes, under docs/restructure/2026-12-12-rm58/classify/<work
   MANIFEST.tsv  every file left behind (a pull of a whole table, a downloaded page), with its size and sha256
 Left behind on purpose: downloads/, text copies of someone else's pages (txt/), and a pull over 250 KB (the
 table is the source: tools/q.mjs reads it again). Run again, it writes the same files. Exit 1 if a worker's
-folder holds neither rows.jsonl nor groups.jsonl, or its report could not be read."""
+folder holds none of rows.jsonl, groups.jsonl and verdicts.jsonl, or its report could not be read."""
 import hashlib, os, shutil, subprocess, sys
 SAVEREPORT = os.path.expanduser("~/Projects/claude-kit/docs/runs/2026-12-08-r36/savereport.py")
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -25,8 +25,8 @@ def main(pad, transcripts, pairs):
     for pair in pairs:
         worker, agent = pair.split("=")
         src, dst = os.path.join(pad, worker), os.path.join(HERE, worker)
-        if not any(os.path.isfile(os.path.join(src, n)) for n in ("rows.jsonl", "groups.jsonl")):
-            print(f"{worker}: neither rows.jsonl nor groups.jsonl in {src}"); bad += 1; continue
+        if not any(os.path.isfile(os.path.join(src, n)) for n in ("rows.jsonl", "groups.jsonl", "verdicts.jsonl")):
+            print(f"{worker}: no rows.jsonl, groups.jsonl or verdicts.jsonl in {src}"); bad += 1; continue
         os.makedirs(dst, exist_ok=True)
         copied, left = 0, []
         for root, dirs, files in os.walk(src):
