@@ -320,3 +320,10 @@ Tidied: 2026-12-12 at 840f5041, since the last (fixed 0, for Sean 0, logged 1; R
 - What I do now: when a writer's rows get their own source, I read every other writer that deletes and reinserts the same key, and make it skip the rows it does not own (`boundariesBesideHeld`), a disagreement flagged.
 
 **Promoted:** `scripts/ingest/lib/anchors.ts#boundariesBesideHeld`, `scripts/ingest/volumes-backfill.ts`, V7 (amended 2026-12-12).
+
+### 2026-12-12: A flag deduped by key and kind is hidden by any other flag of that kind
+
+- `fileFlagOnce` files nothing while any open flag of the same series key and kind exists. Once `syncAnchors` stopped dismissing every open afg flag (RM58 call 8), an open continua `count_mismatch` on a slug that is also the series id would have hidden a new misalignment flag, and the volumes-staleness flag on `manga:<id>` would have hidden a boundary disagreement (the blind check of lane B, round 2).
+- What I do now: a flag a writer must not lose carries a `condition` in its detail and is filed through `fileFlagByCondition`, which dedupes on the condition as well.
+
+**Promoted:** `scripts/ingest/lib/anchors.ts#fileFlagByCondition`, `scripts/ingest/volumes-backfill.ts`, A48 and V7.

@@ -258,12 +258,13 @@ export async function applyContinua(
   }
 
   if (s.manga_anilist_id && continua.continueVolume !== null && continua.volumeStart !== null && continua.volumeEnd !== null) {
-    const { data: existing } = await db
+    const { data: existing, error: exErr } = await db
       .from('volume_boundaries')
       .select('chapter_start, chapter_end')
       .eq('manga_anilist_id', s.manga_anilist_id)
       .eq('volume', continua.continueVolume)
       .maybeSingle();
+    if (exErr) throw new Error(`applyContinua(${s.id}) boundary: ${exErr.message}`);
     if (!existing) {
       // RM58 fix 2 (2026-12-12): stored under AFG's own name. Unnamed, the column's default stored it as 'wikipedia' and
       // the next volumes-backfill deleted it with the Wikipedia rows; volumes-backfill now leaves it (boundariesBesideHeld)
@@ -276,7 +277,7 @@ export async function applyContinua(
       });
       if (bErr) throw new Error(`applyContinua(${s.id}) boundary: ${bErr.message}`);
     } else if (existing.chapter_start !== continua.volumeStart || existing.chapter_end !== continua.volumeEnd) {
-      await fileFlagOnce(runId, s.id, 'afg', 'count_mismatch', {
+      await flagC('count_mismatch', 'continua_boundary', {
         volume: continua.continueVolume,
         staged: existing,
         afg: { chapter_start: continua.volumeStart, chapter_end: continua.volumeEnd },
@@ -304,6 +305,47 @@ export function boundariesBesideHeld<T extends Bound>(wiki: readonly T[], held: 
     else if (Number(h.chapter_start) !== Number(w.chapter_start) || (h.chapter_end == null ? null : Number(h.chapter_end)) !== (w.chapter_end == null ? null : Number(w.chapter_end))) disagree.push({ wiki: w, held: h });
   }
   return { insert, disagree };
+}
+
+/** RM58 round 2, item 9: the end of Wikipedia's last volume, closed at the first LATER held row's start − 1 (the Dragon
+ *  Ball Z research rows), but never into an inverted range: a later held row that starts at or before the Wikipedia
+ *  volume's own start (Wikipedia v29 from 270, AFG's v30 from 265) closes nothing and is returned to be flagged. */
+export function closeLastWikiVolume(
+  last: { volume: number; chapterStart: number; chapterEnd: number | null },
+  held: readonly (Bound & { source: string })[],
+): { chapterEnd: number | null; inverted: (Bound & { source: string })[] } {
+  const later = held.filter((r) => Number(r.volume) > last.volume);
+  const inverted = later.filter((r) => Number(r.chapter_start) - 1 < last.chapterStart);
+  const ok = later.filter((r) => Number(r.chapter_start) - 1 >= last.chapterStart);
+  if (!ok.length) return { chapterEnd: last.chapterEnd, inverted };
+  const first = Math.min(...ok.map((r) => Number(r.chapter_start)));
+  return { chapterEnd: last.chapterEnd == null || last.chapterEnd >= first ? first - 1 : last.chapterEnd, inverted };
+}
+
+/** RM58 round 2, item 9: the boundaries applyContinua stored before fix 2, under the column's default name. A row is
+ *  AFG's when all of these stored facts say so: source 'wikipedia' with no source_page (volumes-backfill always names
+ *  its page), and its volume and range equal to the staged continua (ingest_afg_pages.raw.continua: continueVolume,
+ *  volumeStart, volumeEnd) of a page whose series has that manga. A row that matches no staged continua (the page has
+ *  moved on to a later volume since) cannot be told from a Wikipedia row, and is left as it is. */
+export function continuaBoundaryRelabels<T extends Bound & { manga_anilist_id: number; source: string; source_page: string | null }>(
+  boundaries: readonly T[],
+  staged: readonly { mangaAnilistId: number; continua: Pick<AfgContinua, 'continueVolume' | 'volumeStart' | 'volumeEnd'> | null }[],
+): T[] {
+  return boundaries.filter(
+    (b) =>
+      b.source === 'wikipedia' &&
+      b.source_page == null &&
+      staged.some(
+        (p) =>
+          p.continua != null &&
+          Number(p.mangaAnilistId) === Number(b.manga_anilist_id) &&
+          p.continua.continueVolume != null &&
+          Number(p.continua.continueVolume) === Number(b.volume) &&
+          Number(p.continua.volumeStart) === Number(b.chapter_start) &&
+          p.continua.volumeEnd != null &&
+          Number(p.continua.volumeEnd) === Number(b.chapter_end),
+      ),
+  );
 }
 
 // New anchors reaching this far past the last known volume boundary mean the

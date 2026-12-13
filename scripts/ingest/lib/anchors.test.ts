@@ -17,7 +17,7 @@ vi.mock('./db', async () => (await import('./fixtures/fake-db')).fakeDbModule(()
 vi.mock('./resolve', async (orig) => ({ ...(await orig<typeof import('./resolve')>()), registerIds: vi.fn(async () => {}) }));
 
 const { deriveAnchors } = await import('./afg');
-const { planAnchorSync, isRearrangementAnchor, flagsNoLongerHolding, heldFlagAction, boundariesBesideHeld, syncAnchors, resolveAfgFlags, applyContinua, CONTINUA_HELD, AFG_MISALIGNED_NOTE, ANCHORS_HELD, ANCHORS_REMOVED, ANCHORS_REPLACED, CONTINUA_BOUNDARY_SOURCE } = await import('./anchors');
+const { planAnchorSync, isRearrangementAnchor, flagsNoLongerHolding, heldFlagAction, boundariesBesideHeld, syncAnchors, resolveAfgFlags, applyContinua, closeLastWikiVolume, continuaBoundaryRelabels, fileFlagByCondition, CONTINUA_HELD, AFG_MISALIGNED_NOTE, ANCHORS_HELD, ANCHORS_REMOVED, ANCHORS_REPLACED, CONTINUA_BOUNDARY_SOURCE } = await import('./anchors');
 
 type Fixture = {
   page: AfgEpisode[];
@@ -360,5 +360,34 @@ describe('round 2, item 7: applyContinua under A48', () => {
     h.fake.failOn = (op, t) => op === 'select' && t === 'series';
     await expect(applyContinua(1, SID, C(10, 20), 10)).rejects.toThrow();
     expect(h.fake.writes).toEqual([]);
+  });
+});
+
+describe('round 2, item 9: the boundary fix closes no inverted range, keeps its flag apart, and has a healer', () => {
+  it('the checker\'s case: Wikipedia v29 from 270, AFG\'s v30 from 265 — v29 stays open, v30 is returned to flag', () => {
+    const r = closeLastWikiVolume({ volume: 29, chapterStart: 270, chapterEnd: null }, [{ volume: 30, chapter_start: 265, chapter_end: 275, source: 'afg-continua' }]);
+    expect(r.chapterEnd).toBeNull();
+    expect(r.inverted.map((x) => x.volume)).toEqual([30]);
+  });
+  it('a later row past the volume still closes it (the Dragon Ball Z research rows)', () => {
+    expect(closeLastWikiVolume({ volume: 16, chapterStart: 180, chapterEnd: null }, [{ volume: 17, chapter_start: 195, chapter_end: 206, source: 'research' }])).toEqual({ chapterEnd: 194, inverted: [] });
+  });
+  it('the disagreement flag files beside an open staleness flag of the same key and kind', async () => {
+    h.fake = world({ ingest_flags: [{ id: 1, series_key: 'manga:77', source: 'wikipedia', kind: 'count_mismatch', status: 'open', detail: { note: 'anchors passed the last known volume boundary' } }] });
+    expect(await fileFlagByCondition(1, 'manga:77', 'wikipedia', 'count_mismatch', { condition: 'boundary_disagrees' })).toBe(true);
+    expect(await fileFlagByCondition(1, 'manga:77', 'wikipedia', 'count_mismatch', { condition: 'boundary_disagrees' })).toBe(false);
+    expect(openFlags(h.fake)).toHaveLength(2);
+  });
+  it('the healer relabels only a page-less wikipedia row equal to a staged continua of that manga', () => {
+    const b = (volume: number, chapter_start: number, chapter_end: number | null, source = 'wikipedia', source_page: string | null = null) => ({ manga_anilist_id: 77, volume, chapter_start, chapter_end, source, source_page });
+    const staged = [{ mangaAnilistId: 77, continua: { continueVolume: 30, volumeStart: 265, volumeEnd: 275 } }];
+    const rows = [b(30, 265, 275), b(30, 265, 275, 'wikipedia', 'List of X chapters'), b(29, 255, 264), b(30, 265, 276)];
+    expect(continuaBoundaryRelabels(rows, staged)).toEqual([b(30, 265, 275)]);
+    expect(continuaBoundaryRelabels(rows, [{ mangaAnilistId: 78, continua: staged[0].continua }])).toEqual([]);
+  });
+  it('applyContinua stores a new boundary under its own name', async () => {
+    h.fake = world({ series: [{ id: SID, title: 'Test Series B', title_native: null, search_text: null, aired_episodes: 10, manga_anilist_id: 77, total_chapters: 100, latest_known_chapters: null }], series_components: [], volume_boundaries: [] });
+    await applyContinua(1, SID, { heading: null, endEpisode: 10, endSeason: null, endChapter: 20, continueChapter: 21, continueVolume: 3, volumeStart: 19, volumeEnd: 27, text: 't' }, 10);
+    expect(h.fake.rows('volume_boundaries')).toEqual([{ manga_anilist_id: 77, volume: 3, chapter_start: 19, chapter_end: 27, source: CONTINUA_BOUNDARY_SOURCE }]);
   });
 });
