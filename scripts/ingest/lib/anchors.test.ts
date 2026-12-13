@@ -10,11 +10,14 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it, vi } from 'vitest';
 import type { AfgEpisode } from './afg';
+import { FakeDb } from './fixtures/fake-db';
 
-vi.mock('./db', () => ({ db: {}, fileFlag: vi.fn(), fileFlagOnce: vi.fn(), selectAll: vi.fn(async () => []) }));
+const h = vi.hoisted(() => ({ fake: null as unknown as FakeDb }));
+vi.mock('./db', async () => (await import('./fixtures/fake-db')).fakeDbModule(() => h.fake));
+vi.mock('./resolve', async (orig) => ({ ...(await orig<typeof import('./resolve')>()), registerIds: vi.fn(async () => {}) }));
 
 const { deriveAnchors } = await import('./afg');
-const { planAnchorSync, isRearrangementAnchor, flagsNoLongerHolding, heldFlagNeeded, boundariesBesideHeld, AFG_MISALIGNED_NOTE, ANCHORS_HELD, ANCHORS_REMOVED, CONTINUA_BOUNDARY_SOURCE } = await import('./anchors');
+const { planAnchorSync, isRearrangementAnchor, flagsNoLongerHolding, heldFlagAction, boundariesBesideHeld, syncAnchors, resolveAfgFlags, AFG_MISALIGNED_NOTE, ANCHORS_HELD, ANCHORS_REMOVED, ANCHORS_REPLACED, CONTINUA_BOUNDARY_SOURCE } = await import('./anchors');
 
 type Fixture = {
   page: AfgEpisode[];
@@ -26,7 +29,7 @@ type Fixture = {
 const fx = JSON.parse(readFileSync(new URL('./fixtures/naruto-shippuden-afg-2026-12-12.json', import.meta.url), 'utf8')) as Fixture;
 const types = new Map(fx.types);
 const curated = fx.curated.map(([episode, chapter]) => ({ episode, chapter }));
-const storedAfg = fx.storedAfg.map(([episode, chapter]) => ({ episode, chapter }));
+const storedAfg = fx.storedAfg.map(([episode, chapter]) => ({ episode, chapter, source: 'afg' }));
 const derived = deriveAnchors(fx.page);
 const LOST = [...Array.from({ length: 7 }, (_, i) => i + 1), ...Array.from({ length: 19 }, (_, i) => i + 9), 29, 30, 31];
 
@@ -64,7 +67,7 @@ describe('A48 / call 5b: a ruled rearrangement is not an ordering limit (Naruto 
 
 describe('A48 / call 5a: a re-derive never removes a stored anchor without a flag that names it', () => {
   it('the 2026-09-11 event: stored eps 1-31 that the filter would drop are HELD, each with its filter', () => {
-    const before = [...storedAfg, ...derived.filter((a) => LOST.includes(a.episode)).map((a) => ({ episode: a.episode, chapter: a.chapter }))];
+    const before = [...storedAfg, ...derived.filter((a) => LOST.includes(a.episode)).map((a) => ({ episode: a.episode, chapter: a.chapter, source: 'afg' }))];
     const p = shippuden({ marks: [], stored: before });
     expect(p.held.map((h) => h.episode)).toEqual(LOST);
     expect(new Set(p.held.map((h) => h.filter))).toEqual(new Set(['curated_consistency']));
@@ -72,25 +75,28 @@ describe('A48 / call 5a: a re-derive never removes a stored anchor without a fla
   });
   it('a stored row the page no longer derives is held as not_derived', () => {
     // ep 600 is past the page and has no episode row: nothing derives it and no type gate removes it
-    const p = shippuden({ stored: [...storedAfg, { episode: 600, chapter: 699 }] });
-    expect(p.held).toEqual([{ episode: 600, chapter: 699, filter: 'not_derived' }]);
+    const p = shippuden({ stored: [...storedAfg, { episode: 600, chapter: 699, source: 'afg' }] });
+    expect(p.held).toMatchObject([{ episode: 600, chapter: 699, filter: 'not_derived' }]);
   });
-  it('a stored row on a filler (A1) or position-less (A44) episode is REMOVED, named with its rule', () => {
+  it('a stored row on a filler (A1) or position-less (A44) episode is REMOVED, named with its rule and its whole row', () => {
     const ep = storedAfg[0].episode;
     const a1 = shippuden({ typeOf: (e) => (e === ep ? 'filler' : types.get(e)) });
-    expect(a1.removed).toEqual([{ episode: ep, chapter: storedAfg[0].chapter, filter: 'A1' }]);
+    expect(a1.removed).toEqual([{ episode: ep, chapter: storedAfg[0].chapter, filter: 'A1', row: storedAfg[0] }]);
     const a44 = shippuden({ isSuppressed: (e) => e === ep });
-    expect(a44.removed).toEqual([{ episode: ep, chapter: storedAfg[0].chapter, filter: 'A44' }]);
+    expect(a44.removed).toMatchObject([{ episode: ep, chapter: storedAfg[0].chapter, filter: 'A44' }]);
     expect(a1.held).toEqual([]);
   });
-  it('an unknown type fails closed: the derived row is not written and the stored row is removed with its flag, not silently', () => {
+  it('round 2, item 5: a type that is not canon, mixed or filler removes nothing: the row is held as type_unclear', () => {
     const ep = storedAfg[1].episode;
-    const p = shippuden({ typeOf: (e) => (e === ep ? 'unknown' : types.get(e)) });
-    expect(p.write.some((a) => a.episode === ep)).toBe(false);
-    expect(p.removed.map((r) => r.episode)).toEqual([ep]);
+    for (const t of ['', 'anime-only-canon', 'unknown']) {
+      const p = shippuden({ typeOf: (e) => (e === ep ? t : types.get(e)) });
+      expect(p.write.some((a) => a.episode === ep)).toBe(false);
+      expect(p.removed).toEqual([]);
+      expect(p.held).toMatchObject([{ episode: ep, filter: 'type_unclear' }]);
+    }
   });
   it('a stored row the new set replaces at its episode is neither held nor removed', () => {
-    const p = shippuden({ stored: [{ episode: storedAfg[2].episode, chapter: 1 }] });
+    const p = shippuden({ stored: [{ episode: storedAfg[2].episode, chapter: 1, source: 'afg' }] });
     expect(p.held).toEqual([]);
     expect(p.removed).toEqual([]);
   });
@@ -117,11 +123,22 @@ describe('G1 as amended / call 8: a writer resolves only the flags whose conditi
     expect(flagsNoLongerHolding(open, tested)).toEqual([11]);
     expect(flagsNoLongerHolding(open, { ...tested, held: [] })).toEqual([10, 11]);
   });
-  it('files a held flag only when no open one lists the same episodes', () => {
-    expect(heldFlagNeeded([], tested.held)).toBe(true);
-    expect(heldFlagNeeded([{ id: 1, kind: 'large_diff', detail: { condition: ANCHORS_HELD, episodes: [5] } }], tested.held)).toBe(false);
-    expect(heldFlagNeeded([{ id: 1, kind: 'large_diff', detail: { condition: ANCHORS_HELD, episodes: [5, 6] } }], tested.held)).toBe(true);
-    expect(heldFlagNeeded([], [])).toBe(false);
+  it('one held flag per slug: filed once, updated in place when the rows change, not filed again once Sean closed it', () => {
+    const held = tested.held;
+    expect(heldFlagAction([], held)).toEqual({ file: true, update: null, supersede: [] });
+    const open = { id: 1, kind: 'large_diff', status: 'open', detail: { condition: ANCHORS_HELD, episodes: [5] } };
+    expect(heldFlagAction([open], held)).toEqual({ file: false, update: null, supersede: [] });
+    expect(heldFlagAction([{ ...open, detail: { condition: ANCHORS_HELD, episodes: [5, 6] } }], held)).toEqual({ file: false, update: 1, supersede: [] });
+    expect(heldFlagAction([{ ...open, status: 'dismissed' }], held)).toEqual({ file: false, update: null, supersede: [] });
+    expect(heldFlagAction([], [])).toEqual({ file: false, update: null, supersede: [] });
+  });
+  it('round 2, item 2: a gate that was not tested (null) leaves its flag open', () => {
+    const open = [
+      { id: 1, kind: 'count_mismatch', detail: { condition: 'afg_numbering_misaligned' } },
+      { id: 2, kind: 'parse_integrity', detail: { condition: 'afg_chapter_space' } },
+    ];
+    expect(flagsNoLongerHolding(open, { misaligned: null, chapterSpace: null, held: [] })).toEqual([]);
+    expect(flagsNoLongerHolding(open, { misaligned: false, chapterSpace: null, held: [] })).toEqual([1]);
   });
 });
 
@@ -145,5 +162,150 @@ describe('RM58 fix 2: an AFG continua boundary is stored as AFG\'s, and volumes-
   });
   it('with nothing held, every Wikipedia row is inserted', () => {
     expect(boundariesBesideHeld(wiki, []).insert).toEqual(wiki);
+  });
+});
+
+// ───────────────────── round 2: the writers themselves, against the in-memory client (fixtures/fake-db.ts) ─────────────────────
+const SID = 'test-series-b';
+const ep = (number: number, chapters: number[]): AfgEpisode => ({ number, title: '', arc: null, canonStart: null, chapters, type: 'canon' });
+/** ten canon episodes, episode n adapting chapters 2n-1 and 2n (its anchor: chapter 2n) */
+const page10 = { episodes: Array.from({ length: 10 }, (_, i) => ep(i + 1, [2 * i + 1, 2 * i + 2])) };
+const world = (over: Record<string, Record<string, unknown>[]> = {}) =>
+  new FakeDb({
+    series: [{ id: SID, manga_anilist_id: null, total_chapters: 100, latest_known_chapters: null }],
+    episodes: Array.from({ length: 10 }, (_, i) => ({ series_id: SID, number: i + 1, type: 'canon' })),
+    chapter_anchors: [],
+    episode_annotations: [],
+    ingest_flags: [],
+    ...over,
+  });
+const afgRow = (episode: number, chapter: number, extra: Record<string, unknown> = {}) => ({ series_id: SID, episode, chapter, source: 'afg', ...extra });
+const anchorAt = (f: FakeDb, e: number) => f.rows('chapter_anchors').find((r) => r.episode === e);
+const openFlags = (f: FakeDb, condition?: string) => f.rows('ingest_flags').filter((r) => r.status === 'open' && (!condition || r.detail?.condition === condition));
+const anchorWrites = (f: FakeDb) => f.writes.filter((w) => w.endsWith(':chapter_anchors'));
+
+describe('round 2, item 1: a read the plan leans on fails closed, before any write', () => {
+  it('a failed episodes read throws, and nothing is written (no anchor, no flag)', async () => {
+    h.fake = world({ chapter_anchors: [afgRow(3, 6)] });
+    h.fake.failOn = (op, t) => op === 'select' && t === 'episodes';
+    await expect(syncAnchors(1, SID, SID, page10)).rejects.toThrow(/episodes/);
+    expect(h.fake.writes).toEqual([]);
+  });
+  it('a failed series read throws, and nothing is written', async () => {
+    h.fake = world();
+    h.fake.failOn = (op, t) => op === 'select' && t === 'series';
+    await expect(syncAnchors(1, SID, SID, page10)).rejects.toThrow(/series/);
+    expect(h.fake.writes).toEqual([]);
+  });
+  it('no episode rows: the alignment gate cannot be tested, so no anchor is written and an open misalignment flag stays open', async () => {
+    h.fake = world({ episodes: [], ingest_flags: [{ id: 7, series_key: SID, source: 'afg', kind: 'count_mismatch', status: 'open', detail: { note: AFG_MISALIGNED_NOTE } }] });
+    const r = await syncAnchors(1, SID, SID, page10);
+    expect(r.withheld).toBe(true);
+    expect(anchorWrites(h.fake)).toEqual([]);
+    expect(h.fake.rows('ingest_flags').find((f) => f.id === 7)?.status).toBe('open');
+  });
+});
+
+describe('round 2, item 2: resolve only what was truly tested', () => {
+  it('no chapter totals: the space gate is skipped and its open flag stays open; the tested alignment flag resolves', async () => {
+    h.fake = world({
+      series: [{ id: SID, manga_anilist_id: null, total_chapters: null, latest_known_chapters: null }],
+      ingest_flags: [
+        { id: 1, series_key: SID, source: 'afg', kind: 'parse_integrity', status: 'open', detail: { condition: 'afg_chapter_space' } },
+        { id: 2, series_key: SID, source: 'afg', kind: 'count_mismatch', status: 'open', detail: { condition: 'afg_numbering_misaligned' } },
+        { id: 3, series_key: SID, source: 'afg', kind: 'parse_integrity', status: 'open', detail: { note: 'a parser flag no sync tests' } },
+      ],
+    });
+    await syncAnchors(1, SID, SID, page10);
+    expect(h.fake.rows('ingest_flags').map((f) => [f.id, f.status])).toEqual([[1, 'open'], [2, 'resolved'], [3, 'open']]);
+  });
+  it('resolveAfgFlags closes nothing when its read fails', async () => {
+    h.fake = world({ ingest_flags: [{ id: 2, series_key: SID, source: 'afg', kind: 'count_mismatch', status: 'open', detail: { condition: 'afg_numbering_misaligned' } }] });
+    h.fake.failOn = (op, t) => op === 'select' && t === 'ingest_flags';
+    await expect(resolveAfgFlags(SID, { misaligned: false, chapterSpace: false, held: [] })).rejects.toThrow();
+    expect(h.fake.rows('ingest_flags')[0].status).toBe('open');
+  });
+});
+
+describe('round 2, item 3: the held flag is filed before the first write, on every path, once per slug', () => {
+  it('a page that derives no anchor while rows are stored: every row kept, one held flag names them', async () => {
+    h.fake = world({ chapter_anchors: [afgRow(3, 6), afgRow(4, 8)] });
+    const r = await syncAnchors(1, SID, SID, { episodes: [ep(1, []), ep(2, [])] });
+    expect(r.held).toBe(2);
+    expect(h.fake.rows('chapter_anchors')).toHaveLength(2);
+    expect(openFlags(h.fake, ANCHORS_HELD).map((f) => f.detail.episodes)).toEqual([[3, 4]]);
+  });
+  it('a throw after the plan (the upsert fails) leaves the held row named', async () => {
+    h.fake = world({ chapter_anchors: [afgRow(12, 40)] }); // ep 12 is past the page: not derived, held
+    h.fake.failOn = (op, t) => op === 'upsert' && t === 'chapter_anchors';
+    await expect(syncAnchors(1, SID, SID, page10)).rejects.toThrow();
+    expect(openFlags(h.fake, ANCHORS_HELD).map((f) => f.detail.episodes)).toEqual([[12]]);
+    expect(anchorAt(h.fake, 12)?.chapter).toBe(40);
+  });
+  it('a second run that holds more rows updates the one open flag; it never leaves two', async () => {
+    h.fake = world({ chapter_anchors: [afgRow(12, 40)] });
+    await syncAnchors(1, SID, SID, page10);
+    h.fake.rows('chapter_anchors').push(afgRow(13, 42));
+    await syncAnchors(2, SID, SID, page10);
+    const held = openFlags(h.fake, ANCHORS_HELD);
+    expect(held).toHaveLength(1);
+    expect(held[0].detail.episodes).toEqual([12, 13]);
+  });
+});
+
+describe('round 2, items 5 and 6: removal only for what A1 / A44 say; another tier is never overwritten silently', () => {
+  it('a row on a filler episode is removed with every column in its flag, filed before the delete', async () => {
+    h.fake = world({ chapter_anchors: [afgRow(3, 6, { continue_chapter: 9, continue_kind: 'straddle', start_chapter: 5 })] });
+    h.fake.rows('episodes').find((e) => e.number === 3)!.type = 'filler';
+    await syncAnchors(1, SID, SID, page10);
+    expect(anchorAt(h.fake, 3)).toBeUndefined();
+    const [flag] = openFlags(h.fake, ANCHORS_REMOVED);
+    expect(flag.detail.removed[0].row).toEqual(afgRow(3, 6, { continue_chapter: 9, continue_kind: 'straddle', start_chapter: 5 }));
+    expect(h.fake.writes.indexOf('insert:ingest_flags')).toBeLessThan(h.fake.writes.indexOf('delete:chapter_anchors'));
+  });
+  it('a row on an episode of another type word is not removed, and is held', async () => {
+    h.fake = world({ chapter_anchors: [afgRow(3, 6)] });
+    h.fake.rows('episodes').find((e) => e.number === 3)!.type = 'anime-only-canon';
+    await syncAnchors(1, SID, SID, page10);
+    expect(anchorAt(h.fake, 3)).toMatchObject({ source: 'afg', chapter: 6 });
+    expect(openFlags(h.fake, ANCHORS_HELD)[0].detail.held[0].filter).toBe('type_unclear');
+  });
+  it('an afg-continua row keeps its episode and its continue fields; a mu row is replaced only with its flag first, its continue fields carried', async () => {
+    h.fake = world({
+      chapter_anchors: [
+        { series_id: SID, episode: 5, chapter: 11, source: 'afg-continua', continue_chapter: 12, continue_kind: 'parity' },
+        { series_id: SID, episode: 6, chapter: 13, source: 'mu', continue_chapter: 14, continue_kind: 'straddle' },
+      ],
+    });
+    const r = await syncAnchors(1, SID, SID, page10);
+    expect(anchorAt(h.fake, 5)).toMatchObject({ source: 'afg-continua', chapter: 11, continue_chapter: 12, continue_kind: 'parity' });
+    expect(anchorAt(h.fake, 6)).toMatchObject({ source: 'afg', chapter: 12, continue_chapter: 14, continue_kind: 'straddle' });
+    expect(r.replaced).toBe(1);
+    expect(openFlags(h.fake, ANCHORS_REPLACED)[0].detail.replaced[0].row).toMatchObject({ source: 'mu', chapter: 13 });
+    expect(h.fake.writes.indexOf('insert:ingest_flags')).toBeLessThan(h.fake.writes.indexOf('upsert:chapter_anchors'));
+  });
+});
+
+describe('round 2, item 8: every paged read has a stable order', () => {
+  it('a full sync passes the fake, which refuses any unordered walk (One Piece is past one page)', async () => {
+    h.fake = world({ series: [{ id: SID, manga_anilist_id: 77, total_chapters: 100, latest_known_chapters: null }], volume_boundaries: [{ manga_anilist_id: 77, volume: 1, chapter_start: 1, chapter_end: 30 }] });
+    const r = await syncAnchors(1, SID, SID, page10);
+    expect(r.anchors).toBe(10);
+    expect(anchorAt(h.fake, 10)).toMatchObject({ chapter: 20, volume: 1 });
+  });
+});
+
+describe('round 2, item 10: a held row\'s way out', () => {
+  it('the next sync that derives the episode again writes it and resolves the held flag', async () => {
+    // run 1: a manual anchor at ep 8, ch 10 holds ep 6 (ch 12 above it) by curated consistency
+    h.fake = world({ chapter_anchors: [afgRow(6, 12), { series_id: SID, episode: 8, chapter: 10, source: 'manual' }] });
+    await syncAnchors(1, SID, SID, page10);
+    expect(openFlags(h.fake, ANCHORS_HELD).map((f) => f.detail.episodes)).toEqual([[6]]);
+    // run 2: the manual anchor is corrected to ch 16; ep 6 derives again
+    h.fake.rows('chapter_anchors').find((r) => r.source === 'manual')!.chapter = 16;
+    await syncAnchors(2, SID, SID, page10);
+    expect(openFlags(h.fake, ANCHORS_HELD)).toEqual([]);
+    expect(h.fake.rows('ingest_flags').find((f) => f.detail?.condition === ANCHORS_HELD)?.status).toBe('resolved');
+    expect(anchorAt(h.fake, 6)).toMatchObject({ source: 'afg', chapter: 12 });
   });
 });

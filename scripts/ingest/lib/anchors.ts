@@ -5,7 +5,7 @@
 // and the volumes-staleness event trigger).
 
 import { deriveAnchors, deriveBonusChapters, parseChapters, type AfgPage, type AfgContinua } from './afg';
-import { db, fileFlag, fileFlagOnce, selectAll } from './db';
+import { db, fileFlag, fileFlagOnce, selectAll, type FlagKind } from './db';
 import { upsertAnnotation } from './annotations';
 import { CONTINUA_SUPPRESSED, registerIds, translateEpisodeNumber } from './resolve';
 import { AFG_CHART_SUPPRESSED } from './rulings/afg-chart-suppressed';
@@ -24,7 +24,7 @@ export async function boundsFor(mangaAnilistId: number | null | undefined): Prom
   if (!mangaAnilistId) return [];
   let bounds = boundsCache.get(mangaAnilistId);
   if (!bounds) {
-    bounds = await selectAll<VolumeBound>('volume_boundaries', 'volume, chapter_start, chapter_end', (q) => q.eq('manga_anilist_id', mangaAnilistId));
+    bounds = await selectAll<VolumeBound>('volume_boundaries', 'volume, chapter_start, chapter_end', (q) => q.eq('manga_anilist_id', mangaAnilistId).order('volume'));
     boundsCache.set(mangaAnilistId, bounds);
   }
   return bounds;
@@ -291,48 +291,79 @@ export function boundariesBesideHeld<T extends Bound>(wiki: readonly T[], held: 
 // re-ingest for that manga (validation tier is event-driven, never scheduled).
 const VOLUME_STALE_MARGIN = 20;
 
+/** the derived tiers (P8) whose rows a chart sync reads beside its own: afg is its own; it never takes an afg-continua
+ *  row's episode (the continua outranks the chart), and takes a mu row's only with a flag filed first (A48) */
+export const DERIVED_SOURCES = ['afg', 'afg-continua', 'mu'] as const;
+/** a stored anchor row, every column as read (`*`), so a flag that names a removed or replaced row can put it back */
+export type StoredAnchor = { episode: number; chapter: number; source: string; [column: string]: unknown };
+export type SyncResult = { anchors: number; withheld: boolean; held: number; removed: number; replaced: number };
+
 export async function syncAnchors(
   runId: number,
   seriesId: string,
   afgSlug: string,
   page: Pick<AfgPage, 'episodes'>,
-): Promise<{ anchors: number; withheld: boolean; held: number; removed: number }> {
+): Promise<SyncResult> {
+  const none: SyncResult = { anchors: 0, withheld: false, held: 0, removed: 0, replaced: 0 };
   // G26 on the CHART lane (2026-09-04, ranma): a ruled-unjoinable page is suppressed for the series — the standing afg anchors are
   // this writer's to delete (G57), and nothing from the chart lands
   if (AFG_CHART_SUPPRESSED[seriesId]) {
-    // A48: the rows the ruling removes are named in a flag before the delete; a flag that cannot be filed deletes nothing
-    const standing = await selectAll<{ episode: number; chapter: number }>('chapter_anchors', 'episode, chapter', (q) => q.eq('series_id', seriesId).eq('source', 'afg'));
+    // A48: the rows the ruling removes are named in a flag (every column) before the delete; a flag that cannot be filed deletes nothing
+    const standing = await selectAll<StoredAnchor>('chapter_anchors', '*', (q) => q.eq('series_id', seriesId).eq('source', 'afg').order('episode'));
     if (standing.length) {
-      await fileFlag(runId, afgSlug, 'afg', 'large_diff', anchorsRemovedDetail(seriesId, standing.map((r) => ({ episode: r.episode, chapter: Number(r.chapter), filter: 'G26' as const }))));
-      const { error } = await db.from('chapter_anchors').delete().eq('series_id', seriesId).eq('source', 'afg');
+      await fileFlag(runId, afgSlug, 'afg', 'large_diff', anchorsRemovedDetail(seriesId, standing.map((r) => dropOf(r, 'G26'))));
+      const { error } = await db.from('chapter_anchors').delete().eq('series_id', seriesId).eq('source', 'afg').in('episode', standing.map((r) => r.episode));
       if (error) throw new Error(`anchors (${seriesId}): ${error.message}`);
     }
-    return { anchors: 0, withheld: false, held: 0, removed: standing.length };
+    return { ...none, removed: standing.length };
   }
-  const anchors = deriveAnchors(page.episodes);
-  if (!anchors.length) return { anchors: 0, withheld: false, held: 0, removed: 0 };
   // A46: no anchors on a parallel series (the ruling is the record; the healer removes standing rows)
-  if (isParallelSeries(seriesId)) return { anchors: 0, withheld: false, held: 0, removed: 0 };
-  const { data: mangaRow } = await db.from('series').select('manga_anilist_id').eq('id', seriesId).maybeSingle();
-  const bounds = await boundsFor(mangaRow?.manga_anilist_id ?? null); // the volume at write (2026-09-06)
+  if (isParallelSeries(seriesId)) return none;
 
-  const { data: maxRow } = await db
+  // RM58 round 2, item 1: every read the plan leans on is checked — a failed read throws, an empty one stops the sync,
+  // both before any write. The series row carries the manga id (the volume at write) and the chapter space.
+  const { data: s, error: sErr } = await db
+    .from('series')
+    .select('manga_anilist_id, total_chapters, latest_known_chapters')
+    .eq('id', seriesId)
+    .maybeSingle();
+  if (sErr) throw new Error(`syncAnchors(${seriesId}) series: ${sErr.message}`);
+  if (!s) throw new Error(`syncAnchors(${seriesId}): no series row — nothing written`);
+  // A48: the stored derived rows, every column, the set the new one is compared with (P32: ordered, so no page skips a row)
+  const stored = await selectAll<StoredAnchor>('chapter_anchors', '*', (q) => q.eq('series_id', seriesId).in('source', DERIVED_SOURCES as unknown as string[]).order('episode'));
+
+  const anchors = deriveAnchors(page.episodes);
+  if (!anchors.length) {
+    // nothing derived: every stored afg row is HELD, named before anything else happens; nothing is written
+    const held = stored.filter((r) => r.source === 'afg').map((r) => dropOf(r, 'not_derived'));
+    await fileHeldFlag(runId, afgSlug, seriesId, held);
+    return { ...none, held: held.length };
+  }
+  const bounds = await boundsFor(s.manga_anilist_id ?? null); // the volume at write (2026-09-06)
+
+  const { data: maxRow, error: maxErr } = await db
     .from('episodes')
     .select('number')
     .eq('series_id', seriesId)
     .order('number', { ascending: false })
     .limit(1);
-  const ourMax = maxRow?.[0]?.number ?? 0;
+  if (maxErr) throw new Error(`syncAnchors(${seriesId}) episodes: ${maxErr.message}`);
+  const ourMax = Number(maxRow?.[0]?.number ?? 0);
+  if (!ourMax) {
+    // no episode rows: the alignment gate cannot be tested, so nothing is written and its flags stay as they are
+    await fileFlagByCondition(runId, afgSlug, 'afg', 'count_mismatch', { seriesId, condition: 'afg_no_episode_rows', note: 'the series has no episode rows — the AFG alignment gate cannot be tested; anchors withheld' });
+    return { ...none, withheld: true };
+  }
   const afgMax = page.episodes.reduce((m, e) => Math.max(m, e.number), 0);
-  if (ourMax && Math.abs(afgMax - ourMax) > 12) {
-    await fileFlagOnce(runId, afgSlug, 'afg', 'count_mismatch', {
+  if (Math.abs(afgMax - ourMax) > 12) {
+    await fileFlagByCondition(runId, afgSlug, 'afg', 'count_mismatch', {
       afgMax,
       ourMax,
       seriesId,
       condition: 'afg_numbering_misaligned', // G1: the condition resolveAfgFlags tests again
       note: AFG_MISALIGNED_NOTE,
     });
-    return { anchors: 0, withheld: true, held: 0, removed: 0 };
+    return { ...none, withheld: true };
   }
 
   // CHAPTER-SPACE gate (Sean 2026-08-23, the Boruto ch-710 class): an AFG
@@ -340,47 +371,34 @@ export async function syncAnchors(
   // outside this series' own manga space (Boruto has 81 chapters; AFG's rows
   // said 702-710 — Naruto-space). One out-of-space anchor means the whole
   // page's numbering is suspect: withhold and flag, never partially write.
-  // The margin absorbs a frontier slightly ahead of stale totals.
-  const { data: chapterSpace } = await db
-    .from('series')
-    .select('total_chapters, latest_known_chapters')
-    .eq('id', seriesId)
-    .maybeSingle();
-  const spaceMax = Math.max(chapterSpace?.total_chapters ?? 0, chapterSpace?.latest_known_chapters ?? 0);
+  // The margin absorbs a frontier slightly ahead of stale totals. No totals: the gate is NOT tested (round 2, item 2).
+  const spaceMax = Math.max(Number(s.total_chapters ?? 0), Number(s.latest_known_chapters ?? 0));
   const maxAnchorCh = anchors.reduce((m, a) => Math.max(m, a.chapter), 0);
   if (spaceMax > 0 && maxAnchorCh > spaceMax + 10) {
-    await fileFlagOnce(runId, afgSlug, 'afg', 'parse_integrity', {
+    await fileFlagByCondition(runId, afgSlug, 'afg', 'parse_integrity', {
       seriesId,
       maxAnchorCh,
       spaceMax,
       condition: 'afg_chapter_space', // G1: the condition resolveAfgFlags tests again
       note: AFG_CHAPTER_SPACE_NOTE,
     });
-    return { anchors: 0, withheld: true, held: 0, removed: 0 };
+    return { ...none, withheld: true };
   }
 
   // PARITY-CONTINUE PRESERVATION (Sean's C2 rule 2026-08-24): continue
-  // fields are CURATED data that may live on derived rows — the
-  // delete+reinsert rebuild must carry them over by episode, or the hourly
-  // cron erodes the catalog-wide parity conversion one series at a time.
-  // A48 (RM58 call 5a, 2026-12-12): the same complete read is the stored set the new one is compared with — selectAll throws
-  // on a walk it cannot prove complete, so a comparison that cannot be made writes and deletes nothing.
-  const stored = await selectAll<{ episode: number; chapter: number; continue_chapter: number | null; continue_kind: string | null; continue_note: string | null; continue_source: string | null }>(
-    'chapter_anchors',
-    'episode, chapter, continue_chapter, continue_kind, continue_note, continue_source',
-    (q) => q.eq('series_id', seriesId).eq('source', 'afg'),
-  );
-  const contByEp = new Map(stored.filter((c) => c.continue_chapter != null).map((c) => [c.episode, c]));
+  // fields are CURATED data that may live on derived rows — the rewrite
+  // carries them over by episode (C7: the marker travels with the fields), from whichever derived row it replaces.
+  const contByEp = new Map(stored.filter((c) => c.source !== 'afg-continua' && c.continue_chapter != null).map((c) => [c.episode, c]));
   // PRECEDENCE (completed 2026-08-23, the HxH ep-140 lesson): the PK allows
   // one anchor per episode, so a derived chart row at an episode holding a
   // manual/wiki (research-tier) anchor would OVERWRITE the ruling on every
   // refresh. Curated rows always win — derived rows at their episodes drop.
   const curated = await selectAll<{ episode: number; chapter: number }>('chapter_anchors', 'episode, chapter', (q) =>
-    q.eq('series_id', seriesId).in('source', ['manual', 'wiki']),
+    q.eq('series_id', seriesId).in('source', ['manual', 'wiki']).order('episode'),
   );
   // A48 / RM58 call 5b: the episodes' rearranged / graft annotations mark a curated anchor that is a ruled back-jump
-  const marks = await selectAll<RearrangementMark>('episode_annotations', 'episode, kind, chapters', (q) =>
-    q.eq('series_id', seriesId).in('kind', REARRANGEMENT_KINDS as unknown as string[]),
+  const marks = await selectAll<RearrangementMark>('episode_annotations', 'episode, kind, chapters, note, origin', (q) =>
+    q.eq('series_id', seriesId).in('kind', REARRANGEMENT_KINDS as unknown as string[]).order('episode').order('kind'),
   );
   // NUMBERING TRANSLATION (2026-08-23): chart episode numbers live in the
   // source's space — shift-ruled series translate exactly like episode rows
@@ -399,8 +417,8 @@ export async function syncAnchors(
   // anchor_on_noncanon_row audit class.
   // P32 (2026-08-26): this read was UNPAGED — one-piece / detective-conan
   // exceed 1000 rows, so episodes past the cap passed as "row-less". selectAll
-  // proves the walk complete or throws.
-  const typeRows = await selectAll<{ number: number; type: string }>('episodes', 'number, type', (q) => q.eq('series_id', seriesId));
+  // proves the walk complete or throws; the order keeps the pages from skipping or doubling a row.
+  const typeRows = await selectAll<{ number: number; type: string }>('episodes', 'number, type', (q) => q.eq('series_id', seriesId).order('number'));
   const typeByEp = new Map(typeRows.map((e) => [e.number, e.type]));
   // the filters (A1, A44, precedence, curated consistency) and the comparison with the stored set: planAnchorSync, below
   const plan = planAnchorSync({
@@ -409,12 +427,14 @@ export async function syncAnchors(
     marks,
     typeOf: (ep) => typeByEp.get(ep),
     isSuppressed: (ep) => isAnchorSuppressed(seriesId, ep),
-    stored: stored.map((r) => ({ episode: r.episode, chapter: Number(r.chapter) })),
+    stored: stored.map((r) => ({ ...r, chapter: Number(r.chapter) })),
   });
-  // A48: a removal (A1 / A44 only: a hard invariant outranks keeping the row) is named in its flag BEFORE the delete — a
-  // flag that cannot be filed throws, and nothing is deleted
+  // A48, flag first (round 2, item 3): every flag this run owes is filed BEFORE its first write, so a throw after the
+  // plan leaves no held, removed or replaced row unnamed. A flag that cannot be filed throws, and nothing is written.
+  await fileHeldFlag(runId, afgSlug, seriesId, plan.held);
+  if (plan.removed.length) await fileFlag(runId, afgSlug, 'afg', 'large_diff', anchorsRemovedDetail(seriesId, plan.removed));
+  if (plan.replaced.length) await fileFlag(runId, afgSlug, 'afg', 'large_diff', anchorsReplacedDetail(seriesId, plan.replaced));
   if (plan.removed.length) {
-    await fileFlag(runId, afgSlug, 'afg', 'large_diff', anchorsRemovedDetail(seriesId, plan.removed));
     const { error } = await db
       .from('chapter_anchors')
       .delete()
@@ -433,10 +453,10 @@ export async function syncAnchors(
       chapters_adapted: a.chaptersAdapted,
       source: 'afg',
       note: a.arc,
-      continue_chapter: contByEp.get(a.episode)?.continue_chapter ?? null,
-      continue_kind: contByEp.get(a.episode)?.continue_kind ?? null,
-      continue_note: contByEp.get(a.episode)?.continue_note ?? null,
-      continue_source: contByEp.get(a.episode)?.continue_source ?? null, // C7
+      continue_chapter: (contByEp.get(a.episode)?.continue_chapter as number | null | undefined) ?? null,
+      continue_kind: (contByEp.get(a.episode)?.continue_kind as string | null | undefined) ?? null,
+      continue_note: (contByEp.get(a.episode)?.continue_note as string | null | undefined) ?? null,
+      continue_source: (contByEp.get(a.episode)?.continue_source as string | null | undefined) ?? null, // C7
     }));
   for (let i = 0; i < rows.length; i += 500) {
     const { error } = await db.from('chapter_anchors').upsert(rows.slice(i, i + 500));
@@ -456,7 +476,7 @@ export async function syncAnchors(
         episode: b.episode,
         kind: 'graft',
         chapters: b.chapters.join(', '),
-        note: `AFG chart lists bonus/fractional chapter(s) ${b.chapters.join(', ')} woven into this episode beyond the mainline (auto-recorded; research refines — may even BE the anchor if the episode adapts the bonus)`,
+        note: `${AUTO_GRAFT_NOTE_PREFIX} ${b.chapters.join(', ')} woven into this episode beyond the mainline (auto-recorded; research refines — may even BE the anchor if the episode adapts the bonus)`,
       },
       { ignoreDuplicates: true },
     );
@@ -465,24 +485,24 @@ export async function syncAnchors(
     await db.from('series').update({ asterisk_review: 'pending' }).eq('id', seriesId).is('asterisk_review', null);
   }
   await registerIds(seriesId, { afg: afgSlug });
-  // G1 (amended 2026-12-12, RM58 call 8): no writer dismisses a flag. The conditions this run tested again (numbering
-  // aligned, chapters in space, which stored rows it held) close the flags they no longer hold as `resolved`; every other
-  // open flag stays open for Sean.
-  await resolveAfgFlags(runId, afgSlug, seriesId, { misaligned: false, chapterSpace: false, held: plan.held });
+  // G1 (amended 2026-12-12, RM58 call 8): no writer dismisses a flag. The conditions this run truly tested (numbering
+  // aligned; chapters in space, only where totals exist; which stored rows it held) close the flags they no longer hold
+  // as `resolved`; every other open flag stays open for Sean.
+  await resolveAfgFlags(afgSlug, { misaligned: false, chapterSpace: spaceMax > 0 ? false : null, held: plan.held });
 
   // volumes-staleness event: anchors past the final boundary = new volumes exist
-  const { data: series } = await db.from('series').select('manga_anilist_id').eq('id', seriesId).maybeSingle();
-  if (series?.manga_anilist_id) {
-    const { data: lastBoundary } = await db
+  if (s.manga_anilist_id && rows.length) {
+    const { data: lastBoundary, error: lbErr } = await db
       .from('volume_boundaries')
       .select('chapter_start')
-      .eq('manga_anilist_id', series.manga_anilist_id)
+      .eq('manga_anilist_id', s.manga_anilist_id)
       .order('volume', { ascending: false })
       .limit(1);
+    if (lbErr) throw new Error(`syncAnchors(${seriesId}) boundaries: ${lbErr.message}`);
     const lastStart = lastBoundary?.[0]?.chapter_start;
     const maxChapter = Math.max(...rows.map((r) => r.chapter));
     if (lastStart != null && maxChapter > Number(lastStart) + VOLUME_STALE_MARGIN) {
-      await fileFlagOnce(runId, `manga:${series.manga_anilist_id}`, 'wikipedia', 'count_mismatch', {
+      await fileFlagOnce(runId, `manga:${s.manga_anilist_id}`, 'wikipedia', 'count_mismatch', {
         seriesId,
         maxAnchorChapter: maxChapter,
         lastBoundaryStart: lastStart,
@@ -491,26 +511,38 @@ export async function syncAnchors(
     }
   }
 
-  return { anchors: rows.length, withheld: false, held: plan.held.length, removed: plan.removed.length };
+  return { anchors: rows.length, withheld: false, held: plan.held.length, removed: plan.removed.length, replaced: plan.replaced.length };
 }
 
 // ───────────────────────── A48: a re-derive never removes a stored anchor without a flag that names it ─────────────────
 // (RM58 calls 5a and 5b, Sean 2026-12-12; the witness: Naruto Shippuden eps 1-31, lost on 2026-09-11 to the
 // curated-consistency filter with no flag — docs/restructure/2026-12-12-rm58/E/findings.md.)
+//
+// A HELD ROW'S WAY OUT (round 2, item 10): (1) the next sync that derives the episode again writes it, the row is no
+// longer held, and its flag is updated to the rows still held or, when none is, closed as `resolved` (resolveAfgFlags);
+// (2) a ruling of Sean's removes it: ANCHOR_SUPPRESSED (A44) for the episode, or AFG_CHART_SUPPRESSED (G26) for the
+// series, and the next sync removes the row with its `anchors_removed` flag. A held flag Sean has closed is not filed
+// again for the same rows.
 
 /** the filter that dropped a derived row, or the reason a stored row has no derived row this run */
 export type AnchorDropFilter =
-  | 'A1' // not a canon or mixed episode
+  | 'A1' // the episode is typed filler
   | 'A44' // ruled position-less
-  | 'precedence' // a manual / wiki anchor holds the episode
+  | 'type_unclear' // the episode's type is neither canon, mixed nor filler: nothing written, nothing removed
+  | 'precedence' // a manual / wiki anchor, or the AFG continua (afg-continua), holds the episode
   | 'curated_consistency' // its chapter contradicts the order around a curated anchor that is not a ruled rearrangement
   | 'not_derived' // the page derives no row for the episode (the spike filter, or the page no longer charts it)
-  | 'G26'; // the series' chart lane is suppressed by ruling
-export type AnchorDrop = { episode: number; chapter: number; filter: AnchorDropFilter };
+  | 'G26' // the series' chart lane is suppressed by ruling
+  | 'mu_replaced'; // a chart row takes the episode of a mu row (A24's precedence), the mu row named first
+/** a stored row the plan does not keep as it is; `row` is every column as stored, so it can be put back */
+export type AnchorDrop = { episode: number; chapter: number; filter: AnchorDropFilter; row?: Record<string, unknown> };
+const dropOf = (r: StoredAnchor, filter: AnchorDropFilter): AnchorDrop => ({ episode: r.episode, chapter: Number(r.chapter), filter, row: { ...r } });
 
 /** the annotation kinds that mark a ruled reorder (the same two the audit's rearranged-zone classes read as settled) */
 export const REARRANGEMENT_KINDS = ['rearranged', 'graft'] as const;
-export type RearrangementMark = { episode: number; kind: string; chapters: string | null };
+export type RearrangementMark = { episode: number; kind: string; chapters: string | null; note?: string | null; origin?: string | null };
+/** the words syncAnchors itself writes on a graft it records from AFG's bonus chapters */
+export const AUTO_GRAFT_NOTE_PREFIX = 'AFG chart lists bonus/fractional chapter(s)';
 
 /** A curated anchor is a ruled back-jump, not an ordering limit, when its own episode carries a rearranged or graft
  *  annotation whose chapters name the anchor's chapter (Shippuden 119 / 120: graft{239-244}, anchors 241 / 244). No
@@ -527,22 +559,26 @@ export function isRearrangementAnchor(c: { episode: number; chapter: number }, m
 
 type Derived = ReturnType<typeof deriveAnchors>[number];
 
-/** The pure half of syncAnchors: which derived rows are written, and what happens to each stored row they do not
- *  replace. A stored row is REMOVED only where a hard invariant forbids it (A1, A44: its flag names it); every other
- *  stored row the new set would drop is HELD — kept as stored and named in the held flag with the filter that dropped it. */
+/** The pure half of syncAnchors: which derived rows are written, and what happens to each stored derived row.
+ *  - a stored afg row the new set does not replace is HELD (kept as stored, named in the held flag with its filter),
+ *    unless its episode is typed `filler` (A1) or ruled position-less (A44): then it is REMOVED, its flag first;
+ *  - an afg-continua row's episode is never taken (precedence); a mu row's is, and the mu row is REPLACED, named first;
+ *  - a type that is not canon, mixed or filler writes nothing and removes nothing (type_unclear, held and flagged). */
 export function planAnchorSync(input: {
   derived: readonly Derived[];
   curated: readonly { episode: number; chapter: number }[];
   marks: readonly RearrangementMark[];
   typeOf: (episode: number) => string | undefined;
   isSuppressed: (episode: number) => boolean;
-  stored: readonly { episode: number; chapter: number }[];
-}): { write: Derived[]; dropped: Map<number, AnchorDropFilter>; held: AnchorDrop[]; removed: AnchorDrop[] } {
-  const typeOk = (ep: number) => {
+  stored: readonly StoredAnchor[];
+}): { write: Derived[]; dropped: Map<number, AnchorDropFilter>; held: AnchorDrop[]; removed: AnchorDrop[]; replaced: AnchorDrop[] } {
+  const typeFilter = (ep: number): AnchorDropFilter | null => {
     const t = input.typeOf(ep);
-    return t === undefined || t === 'canon' || t === 'mixed'; // allow-list: unknown types fail closed; row-less episodes pass (D1)
+    if (t === undefined || t === 'canon' || t === 'mixed') return null; // allow-list; row-less episodes pass (D1)
+    return t === 'filler' ? 'A1' : 'type_unclear';
   };
   const protectedEps = new Set(input.curated.map((c) => c.episode));
+  const byEp = new Map(input.stored.map((s) => [s.episode, s]));
   // curated-CONSISTENCY (2026-08-23, the Boruto ep-219 lesson): a derived row that contradicts the ordering around a
   // research-tier anchor (chapter above a later curated anchor, or below an earlier one) is chart imprecision — the ruling
   // wins, the derived row drops. A curated anchor that is a ruled rearrangement (isRearrangementAnchor) is no ordering
@@ -550,49 +586,66 @@ export function planAnchorSync(input: {
   const limits = input.curated.filter((c) => !isRearrangementAnchor(c, input.marks)).map((c) => ({ episode: c.episode, chapter: Number(c.chapter) }));
   const dropped = new Map<number, AnchorDropFilter>();
   const write: Derived[] = [];
+  const replaced: AnchorDrop[] = [];
   for (const a of input.derived) {
-    const filter: AnchorDropFilter | null = !typeOk(a.episode)
-      ? 'A1'
-      : input.isSuppressed(a.episode)
+    const holder = byEp.get(a.episode);
+    const filter: AnchorDropFilter | null =
+      typeFilter(a.episode) ??
+      (input.isSuppressed(a.episode)
         ? 'A44'
-        : protectedEps.has(a.episode)
+        : protectedEps.has(a.episode) || holder?.source === 'afg-continua'
           ? 'precedence'
           : !limits.every((c) => (a.episode < c.episode ? a.chapter <= c.chapter : a.episode > c.episode ? a.chapter >= c.chapter : true))
             ? 'curated_consistency'
-            : null;
-    if (filter) dropped.set(a.episode, filter);
-    else write.push(a);
+            : null);
+    if (filter) {
+      dropped.set(a.episode, filter);
+      continue;
+    }
+    write.push(a);
+    if (holder?.source === 'mu') replaced.push(dropOf(holder, 'mu_replaced'));
   }
   const written = new Set(write.map((a) => a.episode));
   const held: AnchorDrop[] = [];
   const removed: AnchorDrop[] = [];
   for (const s of input.stored) {
-    if (written.has(s.episode)) continue; // replaced in place by the new row
-    if (!typeOk(s.episode)) removed.push({ episode: s.episode, chapter: s.chapter, filter: 'A1' });
-    else if (input.isSuppressed(s.episode)) removed.push({ episode: s.episode, chapter: s.chapter, filter: 'A44' });
-    else held.push({ episode: s.episode, chapter: s.chapter, filter: dropped.get(s.episode) ?? 'not_derived' });
+    if (s.source !== 'afg' || written.has(s.episode)) continue; // another tier's row, or replaced in place by the new row
+    const t = typeFilter(s.episode);
+    if (t === 'A1') removed.push(dropOf(s, 'A1'));
+    else if (input.isSuppressed(s.episode)) removed.push(dropOf(s, 'A44'));
+    else held.push(dropOf(s, t ?? dropped.get(s.episode) ?? 'not_derived'));
   }
-  const byEp = (x: AnchorDrop, y: AnchorDrop) => x.episode - y.episode;
-  return { write, dropped, held: held.sort(byEp), removed: removed.sort(byEp) };
+  const order = (x: AnchorDrop, y: AnchorDrop) => x.episode - y.episode;
+  return { write, dropped, held: held.sort(order), removed: removed.sort(order), replaced: replaced.sort(order) };
 }
 
 const FILTER_WHY: Record<AnchorDropFilter, string> = {
-  A1: 'A1: the episode is not canon or mixed',
+  A1: 'A1: the episode is typed filler',
   A44: 'A44: the episode is ruled position-less',
-  precedence: 'a manual or wiki anchor holds the episode',
+  type_unclear: 'the episode type is not canon, mixed or filler — nothing written, nothing removed',
+  precedence: 'a manual, wiki or AFG-continua anchor holds the episode',
   curated_consistency: 'curated consistency: its chapter contradicts the order around a curated anchor',
   not_derived: 'the page derives no row for it (the spike filter, or the page no longer charts it)',
   G26: 'G26: the chart lane is suppressed by ruling',
+  mu_replaced: 'A24: the chart row takes the episode of the mu frontier',
 };
-export const ANCHORS_HELD = 'anchors_held'; // a state: resolved by code once none of its episodes is held
+export const ANCHORS_HELD = 'anchors_held'; // a state: updated in place, resolved by code once none of its rows is held
 export const ANCHORS_REMOVED = 'anchors_removed'; // an event: never resolved by code, only Sean closes it
+export const ANCHORS_REPLACED = 'anchors_replaced'; // an event: another tier's row overwritten, named first
 const dropDetail = (d: AnchorDrop) => ({ ...d, why: FILTER_WHY[d.filter] });
 export const anchorsRemovedDetail = (seriesId: string, removed: readonly AnchorDrop[]) => ({
   seriesId,
   condition: ANCHORS_REMOVED,
   episodes: removed.map((d) => d.episode),
   removed: removed.map(dropDetail),
-  note: `the AFG re-derive removed ${removed.length} stored afg anchor(s) a hard invariant forbids — each named with its rule (A48)`,
+  note: `the re-derive removed ${removed.length} stored anchor(s) — each named with its rule and every column as stored (A48)`,
+});
+export const anchorsReplacedDetail = (seriesId: string, replaced: readonly AnchorDrop[]) => ({
+  seriesId,
+  condition: ANCHORS_REPLACED,
+  episodes: replaced.map((d) => d.episode),
+  replaced: replaced.map(dropDetail),
+  note: `the re-derive overwrote ${replaced.length} anchor(s) of another tier — each named with every column as stored (A48)`,
 });
 export const anchorsHeldDetail = (seriesId: string, held: readonly AnchorDrop[]) => ({
   seriesId,
@@ -605,46 +658,85 @@ export const anchorsHeldDetail = (seriesId: string, held: readonly AnchorDrop[])
 export const AFG_MISALIGNED_NOTE = 'AFG numbering misaligned — anchors withheld';
 export const AFG_CHAPTER_SPACE_NOTE = "AFG chapters exceed this series' own manga space — franchise-continuous numbering suspected; anchors withheld";
 
-/** What a sync tested again this run: whether each withholding condition still holds, and the stored rows it held. */
-export type AfgTested = { misaligned: boolean; chapterSpace: boolean; held: readonly AnchorDrop[] };
-type OpenFlag = { id: number; kind: string; detail: Record<string, unknown> | null };
+/** What a sync truly tested this run: `false` = tested and does not hold, `true` = holds, `null` = not tested (a gate
+ *  skipped: no totals for the chapter space). Only `false` resolves a flag (round 2, item 2). */
+export type AfgTested = { misaligned: boolean | null; chapterSpace: boolean | null; held: readonly AnchorDrop[] };
+type FlagRow = { id: number; kind: string; status?: string; detail: Record<string, unknown> | null };
+const conditionOf = (d: Record<string, unknown>) =>
+  d.condition ?? (d.note === AFG_MISALIGNED_NOTE ? 'afg_numbering_misaligned' : d.note === AFG_CHAPTER_SPACE_NOTE ? 'afg_chapter_space' : null);
+const sameEpisodes = (f: FlagRow, eps: readonly number[]) => Array.isArray(f.detail?.episodes) && (f.detail.episodes as unknown[]).map(Number).join(',') === eps.join(',');
 
 /** G1 (amended 2026-12-12): the open flags whose own condition was tested again and no longer holds. A flag whose
- *  condition this function does not know stays open — only Sean closes it. Flags filed before the `condition` key are
- *  read by their exact note. */
-export function flagsNoLongerHolding(open: readonly OpenFlag[], tested: AfgTested): number[] {
+ *  condition this function does not know, or was not tested, stays open — only Sean closes it. Flags filed before the
+ *  `condition` key are read by their exact note. */
+export function flagsNoLongerHolding(open: readonly FlagRow[], tested: AfgTested): number[] {
   const heldEps = new Set(tested.held.map((d) => d.episode));
   return open
     .filter((f) => {
       const d = f.detail ?? {};
-      const cond = d.condition ?? (d.note === AFG_MISALIGNED_NOTE ? 'afg_numbering_misaligned' : d.note === AFG_CHAPTER_SPACE_NOTE ? 'afg_chapter_space' : null);
-      if (cond === 'afg_numbering_misaligned') return f.kind === 'count_mismatch' && !tested.misaligned;
-      if (cond === 'afg_chapter_space') return f.kind === 'parse_integrity' && !tested.chapterSpace;
+      const cond = conditionOf(d);
+      if (cond === 'afg_numbering_misaligned') return f.kind === 'count_mismatch' && tested.misaligned === false;
+      if (cond === 'afg_chapter_space') return f.kind === 'parse_integrity' && tested.chapterSpace === false;
       if (cond === ANCHORS_HELD) return Array.isArray(d.episodes) && !d.episodes.some((e) => heldEps.has(Number(e)));
       return false;
     })
     .map((f) => f.id);
 }
 
-/** True when no open held flag already lists exactly these episodes (so a re-run files no copy). */
-export function heldFlagNeeded(open: readonly OpenFlag[], held: readonly AnchorDrop[]): boolean {
-  if (!held.length) return false;
-  const key = held.map((d) => d.episode).join(',');
-  return !open.some((f) => f.detail?.condition === ANCHORS_HELD && Array.isArray(f.detail.episodes) && f.detail.episodes.map(Number).join(',') === key);
+/** What the held flag of a slug needs (round 2, items 3 and 10): one open flag per slug, updated in place when the held
+ *  rows change; none filed when nothing is held, or when Sean already closed a flag that lists exactly these rows. */
+export function heldFlagAction(flags: readonly FlagRow[], held: readonly AnchorDrop[]): { file: boolean; update: number | null; supersede: number[] } {
+  const mine = flags.filter((f) => f.detail?.condition === ANCHORS_HELD).sort((x, y) => x.id - y.id);
+  const open = mine.filter((f) => (f.status ?? 'open') === 'open');
+  const eps = held.map((d) => d.episode);
+  if (!held.length) return { file: false, update: null, supersede: [] }; // resolveAfgFlags closes the open one
+  if (open.length) {
+    const [first, ...rest] = open;
+    return { file: false, update: sameEpisodes(first, eps) ? null : first.id, supersede: rest.map((f) => f.id) };
+  }
+  return { file: !mine.some((f) => sameEpisodes(f, eps)), update: null, supersede: [] };
 }
 
-/** The writer half: files the held flag when its list is new, and closes as `resolved` the open afg flags of the slug
- *  whose condition no longer holds. A flag read that fails throws: nothing is filed or closed on a guess. */
-export async function resolveAfgFlags(runId: number, afgSlug: string, seriesId: string, tested: AfgTested): Promise<{ resolved: number; filed: boolean }> {
-  const { data, error } = await db.from('ingest_flags').select('id, kind, detail').eq('series_key', afgSlug).eq('source', 'afg').eq('status', 'open');
-  if (error) throw new Error(`flags (${afgSlug}): ${error.message}`);
-  const open = (data ?? []) as OpenFlag[];
-  const filed = heldFlagNeeded(open, tested.held);
-  if (filed) await fileFlag(runId, afgSlug, 'afg', 'large_diff', anchorsHeldDetail(seriesId, tested.held));
+const readFlags = async (key: string, source: string, kind?: string): Promise<FlagRow[]> => {
+  let q = db.from('ingest_flags').select('id, kind, status, detail').eq('series_key', key).eq('source', source);
+  if (kind) q = q.eq('kind', kind);
+  const { data, error } = await q;
+  if (error) throw new Error(`flags (${key}): ${error.message}`);
+  return (data ?? []) as FlagRow[];
+};
+
+/** files, updates or leaves the slug's one held flag; a flag read or write that fails throws before any anchor write */
+export async function fileHeldFlag(runId: number, afgSlug: string, seriesId: string, held: readonly AnchorDrop[]): Promise<void> {
+  const act = heldFlagAction(await readFlags(afgSlug, 'afg', 'large_diff'), held);
+  if (act.file) await fileFlag(runId, afgSlug, 'afg', 'large_diff', anchorsHeldDetail(seriesId, held));
+  if (act.update != null) {
+    const { error } = await db.from('ingest_flags').update({ run_id: runId, detail: anchorsHeldDetail(seriesId, held) }).eq('id', act.update);
+    if (error) throw new Error(`flags (${afgSlug}): ${error.message}`);
+  }
+  if (act.supersede.length) {
+    // a second open held flag of the slug (none is filed now): its rows are listed in the one kept open
+    const { error } = await db.from('ingest_flags').update({ status: 'resolved', resolved_at: new Date().toISOString() }).in('id', act.supersede);
+    if (error) throw new Error(`flags (${afgSlug}): ${error.message}`);
+  }
+}
+
+/** fileFlagOnce keyed on the flag's own condition, not only its kind (round 2): an open flag of the same key and kind
+ *  but another condition (a continua count_mismatch on a slug that is also the series id) no longer hides this one. */
+export async function fileFlagByCondition(runId: number, key: string, source: string, kind: FlagKind, detail: Record<string, unknown> & { condition: string }): Promise<boolean> {
+  const open = (await readFlags(key, source, kind)).filter((f) => (f.status ?? 'open') === 'open' && conditionOf(f.detail ?? {}) === detail.condition);
+  if (open.length) return false;
+  await fileFlag(runId, key, source, kind, detail);
+  return true;
+}
+
+/** The writer half of G1's resolve: closes as `resolved` the open afg flags of the slug whose condition was tested and
+ *  no longer holds. A flag read that fails throws: nothing is closed on a guess. */
+export async function resolveAfgFlags(afgSlug: string, tested: AfgTested): Promise<{ resolved: number }> {
+  const open = (await readFlags(afgSlug, 'afg')).filter((f) => (f.status ?? 'open') === 'open');
   const ids = flagsNoLongerHolding(open, tested);
   if (ids.length) {
-    const { error: upErr } = await db.from('ingest_flags').update({ status: 'resolved', resolved_at: new Date().toISOString() }).in('id', ids);
-    if (upErr) throw new Error(`flags (${afgSlug}): ${upErr.message}`);
+    const { error } = await db.from('ingest_flags').update({ status: 'resolved', resolved_at: new Date().toISOString() }).in('id', ids);
+    if (error) throw new Error(`flags (${afgSlug}): ${error.message}`);
   }
-  return { resolved: ids.length, filed };
+  return { resolved: ids.length };
 }

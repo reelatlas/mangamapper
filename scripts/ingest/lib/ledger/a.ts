@@ -992,7 +992,7 @@ export const RULES: Rule[] = [
     family: 'A',
     title: 'A re-derive never removes a stored anchor without a flag',
     statement:
-      "A re-derive never removes a stored anchor without a flag that names it. syncAnchors compares the set it would write with the afg rows stored for the series: a stored row the new set does not replace is HELD — kept as stored, and one open flag (large_diff, condition anchors_held) lists each such episode with the filter that dropped it (curated consistency, precedence, or not derived from the page); only where a hard invariant forbids the row (A1, A44) or a ruling suppresses the chart (G26) is it removed, and its flag (condition anchors_removed) is filed before the delete. A comparison that cannot be made (an incomplete read) writes and deletes nothing. A ruled or researched back-jump — a curated anchor whose episode carries a rearranged or graft annotation naming its chapter — is not an ordering limit for A25.",
+      "A re-derive never removes a stored anchor without a flag that names it. syncAnchors compares the set it would write with the derived rows stored for the series (afg, afg-continua, mu; every column read): a stored afg row the new set does not replace is HELD — kept as stored, and the slug's one open flag (large_diff, condition anchors_held, updated in place as the held rows change) lists each with the filter that dropped it. A row is removed only on an episode typed filler (A1), ruled position-less (A44), or under a chart suppression (G26); a type that is none of canon, mixed or filler removes nothing and is held. The chart never takes an afg-continua row's episode, and takes a mu row's only with an anchors_replaced flag. Every flag a run owes (held, anchors_removed, anchors_replaced) is filed before its first write, with the whole row, so a throw later leaves nothing unnamed. A read the plan leans on that fails throws, and an empty one stops the sync, before any write. A held row's way out: the next sync that derives it again resolves the flag; a ruling (A44, G26) removes it with its flag. A ruled or researched back-jump — a curated anchor whose episode carries a rearranged or graft annotation naming its chapter — is not an ordering limit for A25.",
     why: "Naruto Shippuden eps 1-7, 9-27 and 29-31: a re-derive on 2026-09-11 deleted every afg row and the curated-consistency filter, tripped by the Kakashi Gaiden anchors on eps 119-120 (Part I chapters 241 and 244), refused to write the 29 back; no flag was filed and the census read the hole as research (RM58 E/findings.md). Kowloon Generic Romance ep 11 was lost the same way.",
     ruledBy: 'Sean',
     ruledOn: '2026-12-12',
@@ -1002,6 +1002,8 @@ export const RULES: Rule[] = [
       { path: 'scripts/ingest/lib/anchors.ts', symbol: 'isRearrangementAnchor' },
       { path: 'scripts/ingest/lib/anchors.ts', symbol: 'anchorsHeldDetail' },
       { path: 'scripts/ingest/lib/anchors.ts', symbol: 'anchorsRemovedDetail' },
+      { path: 'scripts/ingest/lib/anchors.ts', symbol: 'anchorsReplacedDetail' },
+      { path: 'scripts/ingest/lib/anchors.ts', symbol: 'fileHeldFlag' },
       { path: 'scripts/ingest/lib/anchors.test.ts', symbol: 'A48' },
     ],
     layer: 'writer',
