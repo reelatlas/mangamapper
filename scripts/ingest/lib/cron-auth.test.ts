@@ -52,8 +52,8 @@ const STARTS: Record<string, string> = {
   'refresh-afg': 'startRun:afg',
   'refresh-afl': 'startRun:afl',
   'refresh-anilist': 'refreshAniList',
-  'refresh-discovery': 'startRun:anilist',
-  'refresh-mu': 'startRun:resolve',
+  'refresh-discovery': 'startRun:discovery', // RM58 fix 7: each runner's run under its own name (d-7, d-8)
+  'refresh-mu': 'startRun:mu',
 };
 
 type Handler = (req: Request) => Promise<Response>;

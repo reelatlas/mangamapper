@@ -12,6 +12,7 @@ import { fetchMuSeries, muHash } from '../../../scripts/ingest/lib/mangaupdates'
 import { contentHash } from '../../../scripts/ingest/lib/hash';
 import { applyMuFrontier, bestLatestKnown, crossCheckMangaStatus } from '../../../scripts/ingest/lib/mu-frontier';
 import { cronHandler } from '../../../scripts/ingest/lib/cron-auth';
+import { isRefusal } from '../../../scripts/ingest/lib/request';
 
 declare const Deno: {
   env: { get(k: string): string | undefined };
@@ -22,7 +23,7 @@ const STALE_MS = 7 * 24 * 60 * 60 * 1000;
 const BATCH = 20;
 
 async function run() {
-  const runId = await startRun('resolve');
+  const runId = await startRun('mu'); // its own name in ingest_runs (RM58 fix 7, d-7)
   const counters = { fetched: 0, unchanged: 0, changed: 0, flagged: 0 };
   const notes: string[] = [];
   try {
@@ -34,6 +35,7 @@ async function run() {
     const cutoff = Date.now() - STALE_MS;
     const batch = (staged ?? []).filter((r) => new Date(r.fetched_at).getTime() < cutoff).slice(0, BATCH);
 
+    let refused = false;
     for (const row of batch) {
       try {
         const mu = await fetchMuSeries(row.mu_series_id);
@@ -63,10 +65,12 @@ async function run() {
         for (const s of linked) {
           const { data: epTop } = await db.from('chapter_anchors').select('episode').eq('series_id', s.id).neq('source', 'mu').order('episode', { ascending: false }).limit(1);
           const { data: chTop } = await db.from('chapter_anchors').select('chapter').eq('series_id', s.id).neq('source', 'mu').order('chapter', { ascending: false }).limit(1);
+          // N35 (d-58): the series id puts the value in my ruled chapter space (the MU shift, the cap), the
+          // same value mu-backfill and the coverage healer write, so assert-overrides has nothing to re-clamp
           await db
             .from('series')
             .update({
-              latest_known_chapters: bestLatestKnown(mu, s.total_chapters, chTop?.[0]?.chapter ?? 0),
+              latest_known_chapters: bestLatestKnown(mu, s.total_chapters, chTop?.[0]?.chapter ?? 0, s.id),
               updated_at: new Date().toISOString(),
             })
             .eq('id', s.id);
@@ -75,11 +79,15 @@ async function run() {
         }
       } catch (e) {
         notes.push(`mu:${row.mu_series_id}: ${String(e).slice(0, 100)}`);
+        // G16 (b-38): MU still refusing after the waits is a refusal, not a missing series; the rows not
+        // reached keep their old fetched_at, so they lead the next daily run
+        if (isRefusal(e)) { refused = true; break; }
       }
     }
 
-    await finishRun(runId, 'ok', counters, `edge mu refresh: batch of ${batch.length}`);
-    return { ok: true, batch: batch.length, ...counters, errors: notes };
+    const notReached = refused ? batch.length - counters.fetched : 0;
+    await finishRun(runId, 'ok', counters, `edge mu refresh: batch of ${batch.length}${refused ? `; REFUSED by MangaUpdates, ${notReached} row${notReached === 1 ? '' : 's'} left for the next run (G16)` : ''}`);
+    return { ok: true, batch: batch.length, refused, ...counters, errors: notes };
   } catch (err) {
     await finishRun(runId, 'error', counters, String(err).slice(0, 300));
     return { ok: false, error: String(err).slice(0, 300), ...counters };
