@@ -1,0 +1,18 @@
+import { chromium } from 'playwright'
+import { pathToFileURL } from 'node:url'
+const [page_, out] = process.argv.slice(2)
+const browser = await chromium.launch({ channel: 'chrome' })
+const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } })
+const page = await ctx.newPage()
+await page.goto(pathToFileURL(page_).href)
+await page.locator('input[name="theme"][value="dark"]').check()
+for (const id of ['h-looks', 'h-faults', 'h-sites']) await page.locator(`section[aria-labelledby="${id}"]`).screenshot({ path: `${out}/m-${id}.png` })
+await page.locator('#rows [data-rows="changes"]').click()
+await page.locator('#filter [data-show="made"]').click()
+await page.locator('section[aria-labelledby="h-map"]').screenshot({ path: `${out}/m-map-made.png` })
+const m = await ctx.newPage(); await m.setViewportSize({ width: 390, height: 844 }); await m.goto(pathToFileURL(page_).href)
+await m.locator('#call-4').screenshot({ path: `${out}/m-390-call.png` })
+const wide = await m.evaluate(() => [...document.querySelectorAll('.scroll')].filter((s) => s.scrollWidth > s.clientWidth).length + ' of ' + document.querySelectorAll('.scroll').length + ' tables scroll sideways at 390; page overflow ' + (document.documentElement.scrollWidth - document.documentElement.clientWidth))
+const fit = await page.evaluate(() => [...document.querySelectorAll('.scroll')].filter((s) => s.scrollWidth > s.clientWidth).length + ' of ' + document.querySelectorAll('.scroll').length + ' tables wider than their box at 1280')
+console.log(wide, '|', fit)
+await browser.close()

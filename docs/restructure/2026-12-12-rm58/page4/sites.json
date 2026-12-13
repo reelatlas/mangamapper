@@ -1,0 +1,187 @@
+{
+ "points": [
+  "The app reads 10 of the 25 stored lists. The other 15 are read by the pipeline alone",
+  "The list the app reads most, the Type's three words, keeps its words",
+  "A visitor sees a stored word as it is in three places: the type badge, the anime's run, and \"loose_adaptation\"",
+  "The database's own rules hold 20 of the 25 lists. 5 take any text",
+  "The app types every one of these columns as plain text, so a rename fails no type check: its tests and fixtures have to carry it",
+  "The pipeline counts are a worker's, within about 3. The shared rules are in them, so every edge bundle is rebuilt after the change"
+ ],
+ "columns": [
+  {
+   "column": "episodes.type",
+   "app": 14,
+   "pipe": 19,
+   "db": "canon, mixed, filler",
+   "change": "The three words stay. Not classified yet joins them"
+  },
+  {
+   "column": "episodes.format",
+   "app": 3,
+   "pipe": 8,
+   "db": "tv, ova, special, movie, recap, or empty",
+   "change": "TV short and ONA join the list"
+  },
+  {
+   "column": "episodes.minted_by",
+   "app": 0,
+   "pipe": 11,
+   "db": "afl, afg, wiki, stitch, anilist, manual",
+   "change": "wiki becomes wikipedia. manual becomes Certainty: Ruled. The word also says which writer may delete a row, and that rule keeps reading it"
+  },
+  {
+   "column": "episode_annotations.kind",
+   "app": 2,
+   "pipe": 8,
+   "db": "The 13 note words",
+   "change": "Splits into From, Treated, Story weight, Accepted as canon and Look again. The app reads two of the words: adopted and side_source"
+  },
+  {
+   "column": "episode_annotations.basis",
+   "app": 0,
+   "pipe": 4,
+   "db": "author, studio, community, or empty",
+   "change": "Folds into Accepted as canon"
+  },
+  {
+   "column": "episode_annotations.origin",
+   "app": 0,
+   "pipe": 4,
+   "db": "ruling, research",
+   "change": "Becomes Certainty"
+  },
+  {
+   "column": "chapter_anchors.source",
+   "app": 0,
+   "pipe": 14,
+   "db": "afg, manual, wiki, mu, afg-continua",
+   "change": "manual becomes Certainty. wiki becomes wikipedia"
+  },
+  {
+   "column": "chapter_anchors.continue_kind",
+   "app": 0,
+   "pipe": 7,
+   "db": "Any text: no rule",
+   "change": "Four renames, and a rule that allows only the four"
+  },
+  {
+   "column": "chapter_anchors.continue_source",
+   "app": 0,
+   "pipe": 7,
+   "db": "manual, healer, source",
+   "change": "Becomes Certainty. \"source\" is allowed and on no row"
+  },
+  {
+   "column": "series.status",
+   "app": 12,
+   "pipe": 10,
+   "db": "airing, finished, hiatus, upcoming",
+   "change": "The words stay. Hiatus is already allowed. Cancelled joins"
+  },
+  {
+   "column": "series.source_type",
+   "app": 8,
+   "pipe": 17,
+   "db": "12 words, five of them on no series",
+   "change": "original becomes anime. The five are call 14"
+  },
+  {
+   "column": "series.source_relation",
+   "app": 1,
+   "pipe": 6,
+   "db": "adaptation, parallel, or empty",
+   "change": "Empty becomes anime-first"
+  },
+  {
+   "column": "series.mapping_mode",
+   "app": 3,
+   "pipe": 5,
+   "db": "chapter, loose",
+   "change": "The name becomes chapters. loose becomes unmapped"
+  },
+  {
+   "column": "series.manga_status",
+   "app": 6,
+   "pipe": 10,
+   "db": "publishing, finished, hiatus, none",
+   "change": "The name becomes source status. 57 wrong rows repaired"
+  },
+  {
+   "column": "series.visibility",
+   "app": 3,
+   "pipe": 3,
+   "db": "public, staged",
+   "change": "No change"
+  },
+  {
+   "column": "series.permanence",
+   "app": 0,
+   "pipe": 4,
+   "db": "locked, or empty",
+   "change": "No change. The lock is built on it"
+  },
+  {
+   "column": "series_components.kind",
+   "app": 0,
+   "pipe": 8,
+   "db": "season, movie, ova, special",
+   "change": "Reads the one Format list. season becomes TV"
+  },
+  {
+   "column": "watch_order_entries.kind",
+   "app": 3,
+   "pipe": 6,
+   "db": "Any text: no rule",
+   "change": "Reads the one Format list, with a rule"
+  },
+  {
+   "column": "watch_order_entries.standing",
+   "app": 0,
+   "pipe": 6,
+   "db": "canon, mixed, filler, or empty",
+   "change": "The name becomes type"
+  },
+  {
+   "column": "watch_order_entries.relation",
+   "app": 0,
+   "pipe": 5,
+   "db": "Any text: no rule",
+   "change": "A joined value becomes a list"
+  },
+  {
+   "column": "watch_order_entries.origin",
+   "app": 0,
+   "pipe": 6,
+   "db": "wiki, ruling, halo",
+   "change": "halo becomes anilist. wiki becomes wikipedia"
+  },
+  {
+   "column": "series_relations.kind",
+   "app": 0,
+   "pipe": 3,
+   "db": "Any text: no rule",
+   "change": "The words stay. Re-edit joins, with a rule"
+  },
+  {
+   "column": "series_arcs.kind",
+   "app": 0,
+   "pipe": 2,
+   "db": "shared, anime_only, manga_only, side_source",
+   "change": "Four renames"
+  },
+  {
+   "column": "episode_correspondence.alignment",
+   "app": 0,
+   "pipe": 3,
+   "db": "aligned, divergent, anime_only, manga_only",
+   "change": "Three renames. manga_only retired"
+  },
+  {
+   "column": "volume_boundaries.source",
+   "app": 0,
+   "pipe": 7,
+   "db": "Any text: no rule",
+   "change": "research becomes Certainty: Researched"
+  }
+ ]
+}

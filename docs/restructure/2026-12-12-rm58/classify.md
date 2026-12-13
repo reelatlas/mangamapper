@@ -406,3 +406,103 @@ The earlier open points, as they stood before round 8 (kept for the record):
 
 **Where the labels page stands (2026-12-13):** agreed in words, nothing built. The structure is 28 questions in 6 blocks, written as data in `page3/build.py` (`STRUCT`), which also holds every stored label, the session's recommendation on each, and the check that every stored label has a place. The next piece, in a new session, is the evaluation in the settled words: the state home's pick-up says its parts.
 
+
+## The evaluation in the settled words (2026-12-13, a new session)
+
+My words closing the labels page: "do our eval with all the settled words and make sure we map all the data properly
+removed old logics and words etc". My go on the plan card: "yes proceed as reocmmended". Parts (a) and (b) ran;
+part (c), the builds, is wave 4b and gets its own card after my answers. Nothing in the data, the rules or the code
+has changed.
+
+**Plan card, as shown**
+- Depth: standard, read-only, one page for my eye
+- Lineup: the session (the map script, the page); 2 workers on Sonnet 5.5 (where each old word is read: the app, the
+  pipeline with the database's rules); 1 blind checker on Opus 5.5 (the page's numbers against the stored rows)
+- Estimate: 90 minutes, 30% of the session's context, 0.5 million agent tokens
+
+**What was made** (`page4/`)
+- `build.py`: runs `page3/build.py` up to its own checks, so both pages name a label the same way; holds the map,
+  one line a stored label; stops on a label with no line, on a question or a value the structure does not have, and
+  on targets that do not add up to the rows that carry the label
+- `map.jsonl`: the map as data, the handoff to wave 4b: a line a label, its targets, who places its rows
+- `sites.json`: where the old words are read, a row a stored column
+- `scripts/probe.js`, `probe-run.mjs`, `shots.mjs`, `mid.mjs`: the smoke run and the renders
+
+**What the map says** (counted from rows pulled 2026-12-13 by `page3/scripts/pull.sh`)
+- 113 stored labels: 30 keep their word, 49 renamed, 11 move to another question, 7 split, 14 left as AniList
+  gives them, 2 retired; and the 6 words my rulings use
+- A script places 108 whole; 2 need each row read (divergence, side_source); 3 need a repair first (parity, none,
+  publishing on an anime-first series)
+- Of the 28 questions, 5 start with no row: How much is canon, Place in the series, Adapted, Confidence, Differs
+  from its source; 28 values are new
+- Not split yet: divergence (845: 430 on a canon episode, 282 on a filler one, 133 on a mixed one); manual on a
+  chapter position (4,819) and on a continue point (899), Researched or Ruled; none on 57 series with a source
+
+**Found while mapping**
+- 31 notes on an episode that has no row (one-piece-log-fish-man-island-saga 16, we-never-learn-bokuben 10,
+  to-love-ru 5)
+- 59 chapter positions on an episode that has no row, in 14 series
+- 2 chapter positions on a filler episode: blood-blockade-battlefront 12 (known), my-dress-up-darling 13 (new)
+- 4 continue points with a source and no kind; outlaw-star, anime-first with a publishing source; 11 parity rows
+- The database allows words no row carries, which the labels page, counting rows, did not list: source types
+  manhua, doujinshi, web_novel, novel, other (`supabase/migrations/20260826000000_source_kinds.sql`, each with its
+  handling in `scripts/ingest/lib/rulings/source-kinds.ts`); `source` on a continue point; `ruling` on a related
+  work's origin; `locked` on a series; `hiatus` on the anime's run
+- An episode row's `minted_by` is also the word that says which writer may delete the row (`G57`,
+  `scripts/ingest/lib/minted.ts`): a rename there moves that rule's words with it
+
+**Where the old words are read** (the two workers; the session read 21 of the app's 502 rows back against their
+files, 21 matched, and read every database rule named here in its migration)
+- The app reads 10 of the 25 stored lists, the Type's three words most (14 files), and they keep their words
+- A visitor sees a stored word as it is in three places: `TypeBadge`, `StatusChip`, and `// loose_adaptation` in
+  `InlinePositionRow`
+- The app types every one of these columns as plain text (`src/integrations/supabase/types.ts`), so a rename fails
+  no type check; `src/data/mockAnime.ts` carries 79 type words for the library views
+- The database's rules hold 20 of the 25 lists; `continue_kind`, a related work's `kind` and `relation`,
+  `series_relations.kind` and `volume_boundaries.source` take any text
+- The writers are few: `lib/resolve.ts`, `lib/minted.ts`, `lib/anchors.ts`, `lib/annotations.ts`, `lib/chain.ts`,
+  `assert-overrides.ts`, `sync-related-works.ts`, the healers, `mint-grids.ts`
+- The pipeline worker's per-row file is a heuristic (its column is guessed on some rows) and is not kept; its
+  migration and writer findings were read from the files. The app worker's rows are the handoff:
+  `page4/inventory/app-sites.jsonl`
+
+**My calls, in the settled words** (on the page; each keeps its number from "My calls" above)
+- 1 and 10: answered by the labels page
+- 2 to 9: put again, each with what is stored today, the recommendation, the other way and what it changes
+- 11: "Between episodes" as the name
+- 12: TV short, ONA, Hiatus, Cancelled, Confidence and Re-edit, now or with the builds
+- 13 (new): the 845 divergence notes, split by a rule or read one by one
+- 14 (new): the five source types the database allows and no series carries
+
+**The blind check** (1 checker on Opus 5.5, blind to `build.py` and the template: 41 rows recounted from the pulled
+rows and the record, 18 calls)
+- Held: 35, among them every label's count, every target's sum, every question and value as the structure spells
+  it, the splits, what a rename cannot place, and every fault with its named examples
+- Wrong, fixed before the publish: call 7 said 1,845 of the 1,904 default rows are "on public series"; the record
+  says they are rows made from Wikipedia or AniList that no list classified, and at least 144 are on staged series
+- Differed, fixed: call 8's 138 filler and 1,501 canon are across all 39 anime-first series, not the 6 that hold
+  a mixed episode; call 7's 499 named four buckets and summed seven (now 487, five named, checked by the build);
+  call 13 used "Changes", a word the structure does not have; call 9's 24 are under the other way of call 2 (15
+  under the recommended one)
+- Calls 1 and 10 were shown as answered; nothing records me ruling them so. They read "on the labels page, mine to
+  confirm", and "a frame" from call 10 is said as still without a word
+- Call 4's four examples carry no stored recap note: their recap is in my rulings. Said on the page
+- Rests on the record alone, since the pulled rows cannot show it: the 1,904 at the default; ONA 153 and TV short 14
+
+**The page**: https://claude.ai/artifact/RF1u7dRnxyX8CuZyYPpLFt, built by `page4/build.py` on the kit's page kit.
+- What stands behind it: the build's own checks (above); the smoke run presses every filter and the rows switch and
+  counts what is drawn against the data (`scripts/probe.js`, PROBE ok: 119 labels, 28 questions, 12 calls); rendered
+  at 1280 and 390 px in both themes and read by the session (0 of 8 tables wider than their box at 1280; no sideways
+  overflow of the page at 390)
+- Not read back: the published copy in a browser. Not judged by anyone: the recommendation on each call. Mine
+
+| round | what changed | my words |
+|---|---|---|
+| 1 | first publish | |
+
+**Cost**
+- Agents: 2 workers on Sonnet 5.5, 0.16 and 0.21 million; 1 checker on Opus 5.5, 0.11 million: 0.48 million where
+  0.5 was set
+- The Sonnet trial: the app inventory held on the session's sample (21 of 21 rows) and its own check file balanced;
+  the pipeline inventory's per-row file was a heuristic the worker itself flagged, and its findings that the page
+  uses were each read back in the migrations by the session

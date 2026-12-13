@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where every label lands</title>
+<meta name="claude:search" content="A working page for an anime-to-manga chapter catalog: every label stored today mapped to its place in the agreed structure of 28 questions, what fills each question, what a script cannot place, faults found while mapping, where the old words are read in the code, and the open calls with a recommendation each.">
+<!--PAGE-KIT-->
+<style>
+[hidden] { display: none !important; }
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--spacing-gap-tight) var(--spacing-gap-row); }
+.points { display: flex; flex-direction: column; gap: var(--spacing-gap-tight); padding-left: calc(var(--spacing) * 5); font: var(--text-small--font); }
+.stack { display: flex; flex-direction: column; gap: var(--spacing-gap-panel); }
+.list { display: flex; flex-direction: column; gap: var(--spacing-gap-row); padding-top: var(--spacing-pad-panel); border-top: var(--border-hairline) solid var(--line); }
+.list:first-child { padding-top: 0; border-top: 0; }
+.lands { display: flex; flex-direction: column; align-items: flex-start; gap: var(--spacing-gap-tight); overflow-wrap: anywhere; }
+/* the tables fit their panel: every column a share of it */
+.fit { min-width: calc(var(--spacing) * 190); }
+.fit col.c-label { width: 17%; }
+.fit col.c-rows { width: 8%; }
+.fit col.c-lands { width: 33%; }
+.fit col.c-what { width: 14%; }
+.fit col.c-how { width: 28%; }
+.fit col.c-fifth { width: 20%; }
+.fit col.c-wide { width: 32%; }
+.fit col.c-name { width: 27%; }
+.fit col.c-db { width: 25%; }
+.fit td, .fit th { overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="head">
+    <div class="head-text">
+      <h1>Where every label lands</h1>
+      <p class="sub">The evaluation in the settled words: the map first, then my calls</p>
+      <p class="note">Counted from the database, <span id="read"></span>. Nothing here is changed or built.</p>
+    </div>
+    <div class="switch" role="radiogroup" aria-label="Theme">
+      <label><input type="radio" name="theme" value="system" checked>System</label>
+      <label><input type="radio" name="theme" value="light">Light</label>
+      <label><input type="radio" name="theme" value="dark">Dark</label>
+    </div>
+  </header>
+
+  <section class="panel" aria-labelledby="h-read">
+    <h2 id="h-read">How to read this</h2>
+    <ul class="points">
+      <li>First: every label stored today, and where it lands in the structure I agreed to</li>
+      <li>Then: the 28 questions, and what fills each</li>
+      <li>Then: what a rename cannot place, what was found on the way, and where the old words are read</li>
+      <li>Last: my calls, to answer by number</li>
+      <li id="sum"></li>
+      <li id="who"></li>
+    </ul>
+  </section>
+
+  <section class="panel" aria-labelledby="h-map">
+    <div class="head-text">
+      <h2 id="h-map">Where every stored label lands</h2>
+      <p class="note">One block a list as it is stored today. The words my rulings use are in it too.</p>
+    </div>
+    <div class="bar">
+      <div class="switch" role="group" aria-label="Rows" id="rows">
+        <button type="button" data-rows="all" aria-pressed="true">Every label</button>
+        <button type="button" data-rows="changes" aria-pressed="false">Only what changes</button>
+      </div>
+    </div>
+    <div class="chips" role="group" aria-label="Show" id="filter"></div>
+    <div id="map"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="h-questions">
+    <div class="head-text">
+      <h2 id="h-questions">The 28 questions, and what fills each</h2>
+      <p class="note">The number beside a value is the rows that land on it from today's labels: episodes, notes, positions, series and works together.</p>
+      <p class="note" id="questions-said"></p>
+    </div>
+    <div id="questions"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="h-looks">
+    <div class="head-text">
+      <h2 id="h-looks">What a rename cannot place</h2>
+      <p class="note">Today's word does not say which new value a row takes. Each needs more than a rename.</p>
+    </div>
+    <div class="scroll"><table class="table fit"><colgroup><col class="c-fifth"><col class="c-rows"><col class="c-fifth"><col class="c-wide"><col class="c-fifth"></colgroup>
+      <thead><tr><th scope="col">Today</th><th scope="col" class="table-num">Rows</th><th scope="col">Needs</th><th scope="col">Why</th><th scope="col">How it gets placed</th></tr></thead>
+      <tbody id="looks"></tbody></table></div>
+  </section>
+
+  <section class="panel" aria-labelledby="h-faults">
+    <div class="head-text">
+      <h2 id="h-faults">Found while mapping</h2>
+      <p class="note">In what is stored, and in what the database allows. Each is repaired with the builds, its dry run shown to me first.</p>
+    </div>
+    <ul class="rows" id="faults"></ul>
+  </section>
+
+  <section class="panel" aria-labelledby="h-sites" id="sites-panel">
+    <div class="head-text">
+      <h2 id="h-sites">Where the old words are read</h2>
+      <p class="note">Every place the code or the database names a stored label, counted by two workers and sampled by the session.</p>
+    </div>
+    <ul class="points" id="sites-points"></ul>
+    <div class="scroll"><table class="table fit"><colgroup><col class="c-name"><col class="c-rows"><col class="c-rows"><col class="c-db"><col class="c-wide"></colgroup>
+      <thead><tr><th scope="col">Stored as</th><th scope="col" class="table-num">App files</th><th scope="col" class="table-num">Pipeline files</th><th scope="col">What the database allows</th><th scope="col">What changes with the map</th></tr></thead>
+      <tbody id="sites"></tbody></table></div>
+  </section>
+
+  <section class="panel" aria-labelledby="h-calls">
+    <div class="head-text">
+      <h2 id="h-calls">My calls</h2>
+      <p class="note">Each keeps its number from the first page, so the record stays one. Answer by number.</p>
+    </div>
+    <ul class="rows" id="settled"></ul>
+    <div id="calls"></div>
+  </section>
+</main>
+<script>
+const DATA = /*DATA*/null;
+const $ = (id) => document.getElementById(id);
+const esc = (v) => String(v).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const chip = (words, tone) => '<span class="chip"' + (tone ? ' data-tone="' + tone + '"' : '') + '>' + esc(words) + '</span>';
+const n = (v) => v.toLocaleString('en-US');
+const line = (name, tags, detail) => '<li class="row"><span class="row-name">' + name + '</span><span class="row-tags">' + tags + '</span><span class="row-detail">' + detail + '</span></li>';
+const state = { show: 'all', rows: 'all' };
+
+const CHANGE = { same: ['Same word', ''], renamed: ['Renamed', 'accent'], moved: ['Moves', 'accent'], split: ['Split', 'accent'], kept: ['Left as it is', ''], retired: ['Retired', 'warn'] };
+const WHO = { rule: null, look: ['Needs a read', 'info'], fix: ['Repair first', 'warn'] };
+const changes = (r) => r.change !== 'same' && r.change !== 'kept';
+
+function lands(r) {
+  return r.targets.map((t) => '<span class="bar">' + chip(t.question, t.question === 'Retired' ? 'warn' : '') + (t.value ? '<span>' + esc(t.value) + '</span>' : '')
+    + (r.targets.length > 1 ? '<span class="table-num">' + n(t.n) + '</span>' : '') + '</span>').join('');
+}
+function list(g) {
+  const rows = DATA.rows.filter((r) => r.list === g.id && (state.rows === 'all' || changes(r)));
+  if (!rows.length) return '';
+  const body = rows.map((r) => '<tr><th scope="row">' + (r.code ? '<code>' + esc(r.word) + '</code>' : esc(r.word.charAt(0).toUpperCase() + r.word.slice(1))) + '</th>'
+    + '<td class="table-num">' + n(r.n) + '</td><td><div class="lands">' + lands(r) + '</div></td>'
+    + '<td><div class="lands">' + chip(CHANGE[r.change][0], CHANGE[r.change][1]) + (WHO[r.who] ? chip(WHO[r.who][0], WHO[r.who][1]) : '') + '</div></td>'
+    + '<td><div class="lands">' + r.targets.filter((t) => t.how).map((t) => '<span>' + esc(t.how) + '</span>').join('') + '</div></td></tr>').join('');
+  return '<div class="list"><div class="head-text"><h3>' + esc(g.title) + '</h3><p class="note">' + esc(g.answers) + (g.stored ? ' Stored as <code>' + esc(g.stored) + '</code>' : ' Words my rulings use, stored nowhere') + '</p></div>'
+    + '<div class="scroll"><table class="table fit"><colgroup><col class="c-label"><col class="c-rows"><col class="c-lands"><col class="c-what"><col class="c-how"></colgroup>'
+    + '<thead><tr><th scope="col">Label today</th><th scope="col" class="table-num">Rows</th><th scope="col">Lands in</th><th scope="col">What happens</th><th scope="col">Note</th></tr></thead><tbody>' + body + '</tbody></table></div></div>';
+}
+function draw() {
+  $('filter').innerHTML = [['all', 'Everything']].concat(DATA.sections.map((s) => [s[0], s[1]])).map(([id, words]) => {
+    const ids = DATA.lists.filter((g) => id === 'all' || g.section === id).map((g) => g.id);
+    const count = DATA.rows.filter((r) => ids.includes(r.list) && (state.rows === 'all' || changes(r))).length;
+    return '<button type="button" class="chip" data-show="' + id + '" aria-pressed="' + (state.show === id) + '">' + esc(words) + '<span class="chip-n">' + count + '</span></button>';
+  }).join('');
+  $('map').innerHTML = DATA.lists.filter((g) => state.show === 'all' || g.section === state.show).map(list).join('');
+}
+
+$('read').textContent = DATA.read;
+const C = DATA.tally;
+$('sum').textContent = DATA.stored_labels + ' stored labels: ' + C.same + ' keep their word, ' + C.renamed + ' renamed, ' + C.moved + ' move to another question, ' + C.split + ' split, '
+  + C.kept + ' left as they are, ' + C.retired + ' retired. And ' + DATA.ruling_words + ' words my rulings use';
+$('who').textContent = 'A script places ' + C['who:rule'] + ' of them whole. ' + (C['who:look'] || 0) + ' need each row read, and ' + (C['who:fix'] || 0) + ' need a repair first';
+$('rows').addEventListener('click', (e) => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  state.rows = b.dataset.rows;
+  $('rows').querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.rows === state.rows)));
+  draw();
+});
+$('filter').addEventListener('click', (e) => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  state.show = b.dataset.show;
+  draw();
+});
+
+$('questions-said').textContent = DATA.new_questions.length + ' questions start with no row at all: ' + DATA.new_questions.join(', ') + '. ' + DATA.new_values + ' values in all are new';
+$('questions').innerHTML = DATA.blocks.map((b) => '<div class="list"><h3>' + esc(b) + '</h3><ul class="rows">'
+  + DATA.questions.filter((q) => q.block === b).map((q) => line(esc(q.name), chip(q.many), '<span>' + esc(q.answers) + '</span><span class="bar">'
+    + q.values.map((v) => chip(v[0] + (q.worked || v[2] && !v[1] ? '' : v[1] ? ' ' + n(v[1]) : ' new'), q.worked || v[1] || v[2] ? '' : 'good')).join('')
+    + q.unsplit.map((v) => chip(v[0] + ' ' + n(v[1]) + ', not split yet', 'info')).join('') + '</span><span>' + esc(q.said) + '</span>')).join('') + '</ul></div>').join('');
+
+$('looks').innerHTML = DATA.looks.map((l) => '<tr><th scope="row">' + esc(l[0]) + '</th><td class="table-num">' + n(l[1]) + '</td><td>' + esc(l[3]) + '</td><td>' + esc(l[4]) + '</td><td>' + esc(l[5]) + '</td></tr>').join('');
+$('faults').innerHTML = DATA.faults.map((f) => line(esc(f[0]), chip(n(f[1]), 'warn'), '<span>' + esc(f[2]) + '</span>')).join('');
+
+if (DATA.sites) {
+  $('sites-points').innerHTML = DATA.sites.points.map((p) => '<li>' + esc(p) + '</li>').join('');
+  $('sites').innerHTML = DATA.sites.columns.map((c) => '<tr><th scope="row"><code>' + esc(c.column) + '</code></th><td class="table-num">' + n(c.app) + '</td><td class="table-num">' + n(c.pipe) + '</td><td>' + esc(c.db) + '</td><td>' + esc(c.change) + '</td></tr>').join('');
+} else {
+  $('sites-panel').hidden = true;
+}
+
+$('settled').innerHTML = DATA.settled.map((s) => line(s[0] + '. ' + esc(s[1]), chip('On the labels page', 'info'), '<span>' + esc(s[2]) + '</span>')).join('');
+$('calls').innerHTML = DATA.calls.map((c) => '<div class="list" id="call-' + c.n + '"><h3>' + c.n + '. ' + esc(c.ask) + '</h3><ul class="rows">'
+  + line('Today', '', c.today.map((t) => '<span>' + esc(t) + '</span>').join(''))
+  + line('Recommended', chip('Pick', 'good'), '<span>' + esc(c.pick) + '</span><span>' + esc(c.why) + '</span>')
+  + line('The other way', '', '<span>' + esc(c.other) + '</span>')
+  + line('What it changes', '', '<span>' + esc(c.moves) + '</span>') + '</ul></div>').join('');
+draw();
+</script>
+</body>
+</html>
