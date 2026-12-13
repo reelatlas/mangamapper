@@ -182,7 +182,7 @@ export const RULES: Rule[] = [
     layer: 'writer',
     amendedOn: ['2026-09-07'],
     retiredPhrases: ['the healer CLEARS the continue on its next pass'],
-    auditClass: ['ruling_violation', 'continue_provenance_missing', 'continue_offwalk_curated'],
+    auditClass: ['ruling_violation', 'continue_provenance_missing', 'continue_offwalk_curated', 'continue_source_without_kind'],
     witnesses: ['trigun', 'tokyo-mew-mew', 'eyeshield-21', 'project-arms', 'record-of-ragnarok'],
     status: 'live',
     see: ['C2', 'C6', 'A14', 'A24', 'invariant 7'],

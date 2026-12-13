@@ -15,6 +15,8 @@ import { selectAll } from './lib/db';
 import { anchorNotesRepeated, boundariesBeyondTotal, openFlagGroups, openFlagLine, tableVolumeMismatch, type MangaSeries } from './lib/census-checks';
 import { censusKindLines, censusKindMark, censusKindSummary } from './lib/census-kinds';
 import { anchorsOnNoncanonRows, continueSourceWithoutKind, originalWithSourceStatus, seriesWithoutSourceStatus } from './lib/census-map';
+import { columns as labelColumns } from './lib/labels';
+import { wordsOutsideList } from './lib/labels/outside-list';
 import { namesAndOrigins, shortNamesOf } from './lib/names';
 import { c3Ahead, hasSkipLanguage } from './lib/c3';
 import { COMMUNITY_COUNT_OVERRIDES, CONTINUA_SUPPRESSED, EPISODE_TYPE_OVERRIDES, SOURCE_NUMBERING_SHIFTS, translateEpisodeNumber } from './lib/resolve';
@@ -112,6 +114,7 @@ async function main() {
   };
 
   const classes: Record<string, string[]> = {
+    label_outside_list: [],
     boundaries_wrong_page: [], boundaries_beyond_total: [],
     integrity_eps_beyond_total: [], integrity_total_beyond_eps: [], integrity_double_claimed: [],
     integrity_degenerate_span: degenerateSpans,
@@ -1249,6 +1252,20 @@ async function main() {
       const why = verdict(row);
       if (LOCKED.has(row.id)) { if (why) classes.permanence_violation.push(`${row.id}: LOCKED but ${why}`); }
       else if (!why) classes.permanence_candidate.push(`${row.id} (${noMap.has(row.id) ? 'no instrument' : 'full'}) — meets every mechanical criterion; Sean signs → lib/rulings/permanence.ts`);
+    }
+  }
+
+  // RM58 wave 4b stage 1 (2026-12-13): a stored word no label record names (lib/labels; P5: no rule of its own yet).
+  // Every column the registry covers is read whole; a word outside its list waits on a ruling that adds its record,
+  // or on a repair of the rows.
+  {
+    const byTable = new Map<string, string[]>();
+    for (const tc of labelColumns()) { const [t, c] = tc.split('.'); byTable.set(t, [...(byTable.get(t) ?? []), c]); }
+    for (const [t, cols] of byTable) {
+      const rows = await selectAll<Record<string, string | null>>(t, cols.join(', '));
+      for (const c of cols)
+        for (const w of wordsOutsideList(t, c, rows.map((r) => r[c])))
+          classes.label_outside_list.push(`${t}.${c}: ${w.value === null ? 'empty' : `'${w.value}'`} on ${w.rows} row(s) — no label record names it (lib/labels): a ruling adds the word, or the rows are repaired`);
     }
   }
 

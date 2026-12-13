@@ -339,7 +339,7 @@ A chapter anchor attaches only to an episode typed canon or mixed. Filler rows n
 
 - ruled Sean 2026-08-24 (data-pipeline §12.38 (A1 RULED); CLAUDE.md hard invariant 6)
 - layer **both**
-- enforced: [lib/mu-frontier.ts#applyMuFrontier](../scripts/ingest/lib/mu-frontier.ts) · [lib/anchors.ts#syncAnchors](../scripts/ingest/lib/anchors.ts) · [lib/anchors.ts#applyContinua](../scripts/ingest/lib/anchors.ts) · [src/data/catalog/assemble.ts#toEpisodes](../src/data/catalog/assemble.ts) · [src/lib/mapping.ts#chToEp](../src/lib/mapping.ts) · [.claude/agents/research-agent.md](../.claude/agents/research-agent.md)
+- enforced: [lib/mu-frontier.ts#applyMuFrontier](../scripts/ingest/lib/mu-frontier.ts) · [lib/anchors.ts#syncAnchors](../scripts/ingest/lib/anchors.ts) · [lib/anchors.ts#applyContinua](../scripts/ingest/lib/anchors.ts) · [src/data/catalog/assemble.ts#toEpisodes](../src/data/catalog/assemble.ts) · [src/lib/mapping.ts#chToEp](../src/lib/mapping.ts) · [.claude/agents/research-agent.md](../.claude/agents/research-agent.md) · [lib/census-map.ts#anchorsOnNoncanonRows](../scripts/ingest/lib/census-map.ts)
 - audit: `anchor_on_noncanon_row`, `mu_refused_episode_type`
 - witnesses: my-hero-academia, toriko, one-piece, dragon-ball-z
 - aliases: invariant 6, hard invariant 6, A1 rule, filler rows never carry anchors
@@ -1074,7 +1074,7 @@ continue_chapter / continue_kind / continue_note are curated data that may live 
 - ruled session 2026-08-24 (data-pipeline §12.38 "CRON REVIEW" (preservation added to syncAnchors + applyContinua); apply-research-batch-17 CURATED_CONTINUES)
 - layer **writer**
 - enforced: [lib/anchors.ts#syncAnchors](../scripts/ingest/lib/anchors.ts) · [lib/anchors.ts#applyContinua](../scripts/ingest/lib/anchors.ts) · [history/apply-research-batch-17.ts#CURATED_CONTINUES](../scripts/ingest/history/apply-research-batch-17.ts) · [heal-coverage-continues.ts](../scripts/ingest/heal-coverage-continues.ts) · [lib/continues.ts#isCuratedContinue](../scripts/ingest/lib/continues.ts) · [lib/continues.ts#writeCuratedContinue](../scripts/ingest/lib/continues.ts) · [audit-ui-truth.ts#classes.continue_provenance_missing](../scripts/ingest/audit-ui-truth.ts) · [audit-ui-truth.ts#classes.continue_offwalk_curated](../scripts/ingest/audit-ui-truth.ts)
-- audit: `ruling_violation`, `continue_provenance_missing`, `continue_offwalk_curated`
+- audit: `ruling_violation`, `continue_provenance_missing`, `continue_offwalk_curated`, `continue_source_without_kind`
 - witnesses: trigun, tokyo-mew-mew, eyeshield-21, project-arms, record-of-ragnarok
 - aliases: parity-continue preservation, continue fields survive re-derive, curated continues, CURATED_CONTINUES, continue_source, continue provenance, continue_provenance_missing, curated continue overwritten, writeCuratedContinue
 - retired wording (P38): “the healer CLEARS the continue on its next pass”

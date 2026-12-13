@@ -28,6 +28,7 @@ export const RULES: Rule[] = [
       { path: 'src/data/catalog/assemble.ts', symbol: 'toEpisodes' },
       { path: 'src/lib/mapping.ts', symbol: 'chToEp' },
       { path: '.claude/agents/research-agent.md' },
+      { path: 'scripts/ingest/lib/census-map.ts', symbol: 'anchorsOnNoncanonRows' },
     ],
     layer: 'both',
     auditClass: ['anchor_on_noncanon_row', 'mu_refused_episode_type'],
