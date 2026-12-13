@@ -391,3 +391,15 @@ describe('round 2, item 9: the boundary fix closes no inverted range, keeps its 
     expect(h.fake.rows('volume_boundaries')).toEqual([{ manga_anilist_id: 77, volume: 3, chapter_start: 19, chapter_end: 27, source: CONTINUA_BOUNDARY_SOURCE }]);
   });
 });
+
+describe('round 2: the staleness flag and the disagreement flag do not hide each other', () => {
+  it('a sync past the last boundary files volumes_stale beside an open boundary_disagrees flag', async () => {
+    h.fake = world({
+      series: [{ id: SID, manga_anilist_id: 77, total_chapters: 100, latest_known_chapters: null }],
+      volume_boundaries: [{ manga_anilist_id: 77, volume: 1, chapter_start: -30, chapter_end: null }],
+      ingest_flags: [{ id: 1, series_key: 'manga:77', source: 'wikipedia', kind: 'count_mismatch', status: 'open', detail: { condition: 'boundary_disagrees' } }],
+    });
+    await syncAnchors(1, SID, SID, page10);
+    expect(openFlags(h.fake, 'volumes_stale')).toHaveLength(1);
+  });
+});

@@ -564,7 +564,9 @@ export async function syncAnchors(
     const lastStart = lastBoundary?.[0]?.chapter_start;
     const maxChapter = Math.max(...rows.map((r) => r.chapter));
     if (lastStart != null && maxChapter > Number(lastStart) + VOLUME_STALE_MARGIN) {
-      await fileFlagOnce(runId, `manga:${s.manga_anilist_id}`, 'wikipedia', 'count_mismatch', {
+      // keyed by its own condition: an open boundary_disagrees flag on the same manga key and kind no longer hides it
+      await fileFlagByCondition(runId, `manga:${s.manga_anilist_id}`, 'wikipedia', 'count_mismatch', {
+        condition: 'volumes_stale',
         seriesId,
         maxAnchorChapter: maxChapter,
         lastBoundaryStart: lastStart,
