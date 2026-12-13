@@ -357,7 +357,7 @@ is left where it stood: no second route, and my browser reads a page that refuse
 | Discogs' database guidelines | a plain request | refused, 403 with a challenge, 2026-12-12 | my browser, on my go |
 | SEC EDGAR's access page; NCBI's E-utilities page | a plain request | refused (403; a reCAPTCHA), 2026-12-12 | my browser; neither is needed |
 | the MangaUpdates client in the ingest lib, read or named by a shell command | a search or a read through the shell | refused by this machine's privacy hook, 2026-12-12: the file holds a contact address beside a client's name, and a command that only names the file is refused too. Other files may be refused the same way | my call: the address moved to an env value the client reads, or the search run by me |
-| the Supabase and Lovable dashboards | none for a session | not seen | my sign-in; the nine questions are `docs/restructure/2026-12-12-rm58/L/dashboard.jsonl` |
+| the Supabase and Lovable dashboards | my Chrome through Claude in Chrome, where I am signed in to both, read-only | works, 2026-12-12: Lovable's project chat, its Supabase and Git views; Supabase's functions list and its integrations page. No page names who deployed a function | my sign-in in the browser. What was read: `docs/restructure/2026-12-12-rm58/ANSWERS.md` ▸ "After my rulings"; the questions left: `L/dashboard.jsonl` 4 to 7 and 9 |
 
 ## Parked: the public-API eventuality (2026-08-26, Sean + Cursor + Code)
 

@@ -1,0 +1,115 @@
+script	class	count	mark
+audit-ui-truth.ts	boundaries_wrong_page	0	
+audit-ui-truth.ts	boundaries_beyond_total	0	
+audit-ui-truth.ts	integrity_eps_beyond_total	2	
+audit-ui-truth.ts	integrity_total_beyond_eps	16	
+audit-ui-truth.ts	integrity_double_claimed	0	
+audit-ui-truth.ts	integrity_degenerate_span	0	
+audit-ui-truth.ts	special_numbered_unreviewed	0	
+audit-ui-truth.ts	anchor_gap_research	5	
+audit-ui-truth.ts	frontier_tail_null	10	
+audit-ui-truth.ts	anchor_volume_mismatch	0	
+audit-ui-truth.ts	row_minted_by_missing	0	
+audit-ui-truth.ts	anchor_nonmonotonic	3	
+audit-ui-truth.ts	anchor_start_offtrend	4	
+audit-ui-truth.ts	start_sliver_mismatch	1	
+audit-ui-truth.ts	start_without_span	0	
+audit-ui-truth.ts	end_sliver_mismatch	2	
+audit-ui-truth.ts	anchor_note_repeated	0	
+audit-ui-truth.ts	anchor_beyond_chapter_space	0	
+audit-ui-truth.ts	anchor_beyond_display_total	2	
+audit-ui-truth.ts	anchor_fractional_chapter	0	
+audit-ui-truth.ts	anchor_on_noncanon_row	1	
+audit-ui-truth.ts	continue_offwalk_healer	0	
+audit-ui-truth.ts	continue_offwalk_curated	6	
+audit-ui-truth.ts	continue_provenance_missing	0	
+audit-ui-truth.ts	afl_page_stale	0	
+audit-ui-truth.ts	boundaries_degenerate	0	
+audit-ui-truth.ts	ruling_violation	0	
+audit-ui-truth.ts	repair_on_derivation_tier	0	
+audit-ui-truth.ts	mu_pin_unverified	1	
+audit-ui-truth.ts	mu_pin_flag_redundant	0	
+audit-ui-truth.ts	anchor_without_row	14	
+audit-ui-truth.ts	annotation_without_row	3	
+audit-ui-truth.ts	rearranged_zone_unanchored	1	
+audit-ui-truth.ts	rearranged_zone_acknowledged	4	
+audit-ui-truth.ts	annotation_contradicts_row	0	
+audit-ui-truth.ts	title_incomplete	26	
+audit-ui-truth.ts	airdate_incomplete	22	
+audit-ui-truth.ts	airdate_regression	0	
+audit-ui-truth.ts	airdate_withheld	0	
+audit-ui-truth.ts	episode_date_off_window	3	
+audit-ui-truth.ts	asterisk_unreviewed	181	
+audit-ui-truth.ts	fractional_unmodeled	5	
+audit-ui-truth.ts	annotation_invalid	0	
+audit-ui-truth.ts	annotation_retired_standing	0	
+audit-ui-truth.ts	afl_anime_canon_unruled	3	
+audit-ui-truth.ts	format_missing	4	
+audit-ui-truth.ts	episode_without_component	4	
+audit-ui-truth.ts	watch_order_kind_missing	3	
+audit-ui-truth.ts	permanence_candidate	52	
+audit-ui-truth.ts	permanence_violation	0	
+audit-ui-truth.ts	series_without_franchise	0	
+audit-ui-truth.ts	identity_registry_gap	0	
+audit-ui-truth.ts	adoption_held	0	
+audit-ui-truth.ts	series_staged	34	
+audit-ui-truth.ts	series_deleted_unruled	0	
+audit-ui-truth.ts	mixed_fragment_only	3	
+audit-ui-truth.ts	run_stuck	0	
+audit-ui-truth.ts	unverified_share	4	
+audit-ui-truth.ts	sliver_only_anchor	0	
+audit-ui-truth.ts	chain_source_unmapped	0	
+audit-ui-truth.ts	side_source_on_chain	0	
+audit-ui-truth.ts	source_work_unlabelled	0	
+audit-ui-truth.ts	grid_unminted	0	
+audit-ui-truth.ts	type_source_disagreement	2	
+audit-ui-truth.ts	type_default_unclassified	84	
+audit-ui-truth.ts	side_source_unadopted	0	
+audit-ui-truth.ts	series_without_source_kind	0	
+audit-ui-truth.ts	names_origins_drift	0	
+audit-ui-truth.ts	no_source	39	
+audit-ui-truth.ts	no_instrument	13	
+audit-ui-truth.ts	ok_full	255	
+audit-ui-truth.ts	ok_no_volume	10	
+audit-ui-truth.ts	ok_loose	9	
+audit-ui-truth.ts	ok_parallel	1	
+audit-ui-truth.ts	source_relation_missing	0	
+audit-ui-truth.ts	parallel_has_anchor	0	
+audit-ui-truth.ts	arcs_not_partition	0	
+audit-ui-truth.ts	arc_row_conflict	0	
+audit-ui-truth.ts	correspondence_invalid	0	
+audit-ui-truth.ts	correspondence_incomplete	1	
+audit-ui-truth.ts	pending_airing_no_anchor	0	
+audit-ui-truth.ts	pending_finished_no_totals	44	
+audit-ui-truth.ts	pending_no_canon	4	
+audit-ui-truth.ts	pending_other	0	
+audit-discovery.ts	halo_sequel_unclaimed	101	[queue]
+audit-discovery.ts	halo_series_unclaimed	96	[queue]
+audit-discovery.ts	extra_same_instrument	138	[listing]
+audit-discovery.ts	extra_other_instrument	36	[listing]
+audit-discovery.ts	extra_unknown	311	[listing]
+audit-discovery.ts	extra_unstaged	0	[listing]
+audit-discovery.ts	extra_recap	63	[listing]
+audit-discovery.ts	extra_original	172	[listing]
+audit-discovery.ts	extra_crossover	88	[listing]
+audit-discovery.ts	extra_promo	11	[listing]
+audit-discovery.ts	extra_alternative	72	[listing]
+audit-discovery.ts	related_work_stale	0	[listing]
+audit-discovery.ts	related_work_violation	0	[violation — must be 0]
+audit-discovery.ts	related_work_short_unlisted	0	[violation — must be 0]
+audit-discovery.ts	related_work_duplicate	0	[violation — must be 0]
+audit-discovery.ts	related_work_identity_gap	0	[violation — must be 0]
+audit-discovery.ts	related_work_identity_conflict	0	[violation — must be 0]
+audit-discovery.ts	related_work_identity_orphan	0	[violation — must be 0]
+audit-discovery.ts	related_work_unruled	431	[queue]
+audit-discovery.ts	related_work_base_missing	0	[violation — must be 0]
+audit-discovery.ts	related_work_cluster_disorder	52	[listing]
+audit-discovery.ts	series_relation_missing	0	[violation — must be 0]
+audit-discovery.ts	discovery_new_since_sitting	14	[queue]
+audit-discovery.ts	discovery_ruled_unbuilt	0	[queue]
+audit-discovery.ts	discovery_ruling_stale	0	[listing]
+audit-discovery.ts	seed_candidate	818	[queue]
+audit-discovery.ts	anilist_resolve_debt	17	[violation — must be 0]
+audit-discovery.ts	related_work_ruling_orphan	0	[listing]
+audit-discovery.ts	halo_airing	53	[queue]
+audit-discovery.ts	seed_airing	348	[queue]
