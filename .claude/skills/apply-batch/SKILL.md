@@ -63,12 +63,12 @@ line after it. Never point Sean at the file for the baseline.**
    `lib/rulings/`, never a direct row write. Deletions cite `A1`/`A6`;
    curated anchors/continues cite `A24`/`C5`; a repair on a derivation-tier
    row flips the source to manual (`P8`). CONTINUES ARE DERIVED (`C2` amended
-   2026-09-07, the coverage walk): after the anchors and annotations land, the
+   2026-12-13, the point flows forward): after the anchors and annotations land, the
    coverage healer derives every continue from the spans
    (`lib/coverage.ts#walkContinue`); the apply writes a curated continue
    ONLY where the verdict carries page-level facts the walk cannot see, and
    only through `lib/continues.ts#writeCuratedContinue` (`C7`) with a kind
-   from `hole | open | walk | post_series` and the walk's own note prepended
+   from `open | walk | post_series` (`hole` retired 2026-12-13, `C6`) and the walk's own note prepended
    — a curated value that merely restates the walk is dead weight, and one
    that disagrees with it lands in `continue_offwalk_curated` for Sean.
 3. **Dry run** — the batch's own apply script, `research/batchNN/apply-*.ts --dry-run` (the runbook: there is no `apply-research-batch-N.ts` any more; those are in `history/`). Read the output as

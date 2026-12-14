@@ -18,7 +18,6 @@ import { anchorsOnNoncanonRows, continueSourceWithoutKind, originalWithSourceSta
 import { columns as labelColumns } from './lib/labels';
 import { wordsOutsideList } from './lib/labels/outside-list';
 import { namesAndOrigins, shortNamesOf } from './lib/names';
-import { c3Ahead, hasSkipLanguage } from './lib/c3';
 import { COMMUNITY_COUNT_OVERRIDES, CONTINUA_SUPPRESSED, EPISODE_TYPE_OVERRIDES, SOURCE_NUMBERING_SHIFTS, translateEpisodeNumber } from './lib/resolve';
 import { AIRDATE_REGRESSION_THRESHOLD_DAYS, airdateOrderWalk } from './lib/airdate-order';
 import { offWindowRows, seriesDatesInvalid } from './lib/wiki-identity';
@@ -719,12 +718,12 @@ async function main() {
         );
       }
     }
-    // C2 (amended 2026-09-07 — the coverage walk, "open the book here"): every anchored canon / mixed row's continue is
-    // the walk's value (lib/coverage.ts#walkContinue — the healer and the apply read the same function). A HEALER row off
-    // the walk (a stale value, a stale note, a missing stored value, a value where the walk says END + 1) is a healer that
-    // has not run (violation). A CURATED row off the walk (continue_source manual / source) is Sean's review queue: the
-    // proposed value and reason are printed beside the stored ones; a curated note that names no skip where the row
-    // covered chapters above its continue is listed too (C3's note requirement).
+    // C2 (amended 2026-12-13 — the point flows forward): every anchored canon / mixed row's continue is the walk's value
+    // (lib/coverage.ts#walkContinue — the healer and the apply read the same function). A HEALER row off the walk (a stale
+    // value, a stale note, a missing stored value, a value the walk does not store) is a healer that has not run
+    // (violation). A CURATED row off the walk (continue_source manual / source) is Sean's review queue: the proposed value
+    // and reason are printed beside the stored ones. C3's skip-on-arrival check is retired with C3 (2026-12-13): the
+    // point never sits below chapters the same episode lists.
     {
       const annos = await selectAll<CoverageAnnotation & { series_id: string }>('episode_annotations', 'series_id, episode, kind, chapters');
       const annBy = new Map<string, CoverageAnnotation[]>();
@@ -735,7 +734,7 @@ async function main() {
       const unitOf = new Map(series.map((s: any) => [s.id, sourceKindOf(s.source_type)?.unit === 'volume' ? 'vol' : 'ch']));
       for (const [sid, list] of bySeries) {
         if (looseIds.has(sid)) continue;
-        const index = buildCoverage(list as CoverageAnchor[], annBy.get(sid) ?? [], (n) => tOf.get(`${sid}#${n}`));
+        const index = buildCoverage(list as CoverageAnchor[], annBy.get(sid) ?? [], (n) => tOf.get(`${sid}#${n}`), { suppressed: ANCHOR_SUPPRESSED[sid] ?? [] });
         const last = index.rows[index.rows.length - 1];
         for (const row of index.rows) {
           const w = walkContinue(row, index, { finale: statusOf.get(sid) === 'finished' && row === last, unit: unitOf.get(sid) as 'ch' | 'vol' });
@@ -743,11 +742,10 @@ async function main() {
           if (curated) {
             const notes: string[] = [];
             if (!continueValueAgrees(row, w) && !curatedStandsByRuling(row, w, index, ruledContinue(sid, row.episode))) notes.push(`the walk says ${w.value} [${w.kind}]${w.stored ? '' : ' (END + 1, nothing stored)'}`);
-            if (row.continue_chapter != null && c3Ahead(row.chapters_adapted, row.continue_chapter).length && !hasSkipLanguage(row.continue_note ?? null)) notes.push('the note names no skip for the chapters this episode covered above its continue (C3)');
             if (notes.length) classes.continue_offwalk_curated.push(`${sid}: ep ${row.episode}→ch${row.chapter} curated continue ${row.continue_chapter} [${row.continue_kind ?? 'no kind'}] — ${notes.join('; ')} — ${w.note.slice(0, 140)}`);
             continue;
           }
-          if (continueAgrees(row, w) && (!w.stored || row.continue_note === w.note)) continue;
+          if (continueAgrees(row, w) && (!w.stored || (row.continue_note ?? '') === w.note)) continue;
           classes.continue_offwalk_healer.push(`${sid}: ep ${row.episode}→ch${row.chapter} ${row.continue_chapter == null ? 'no continue' : `healer continue ${row.continue_chapter} [${row.continue_kind ?? 'no kind'}]`} but the walk says ${w.stored ? `${w.value} [${w.kind}]` : 'END + 1 (nothing stored)'} — run heal-coverage-continues`);
         }
       }
