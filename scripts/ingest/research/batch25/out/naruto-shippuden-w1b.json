@@ -1,0 +1,532 @@
+{
+  "series_id": "naruto-shippuden",
+  "summary": "Rows 17-27 and 29-31: 14 new anchors, chs 261-280, every row first-time and monotonic (START 261 at ep 17 → END 280 at ep 31), 8 high / 6 medium (18, 19, 20, 24, 26, 31 — each for a START seam; ep 20 also for its END held at 265); no anchor_hostile and no retype (row 28 stays filler: its two source beats are exactly the pages 27 and 29 leave out). Seam 16/17: row 16 ends inside ch 261 (plus a ch-266 council graft); row 17 STARTs on 261 with Gaara's death. Fence ep 32 → END 281 confirmed; repairs add START 280 and the list '280 (closing third), 281'. Lineage: Narutopedia's 2009 chapters= values and animefillerguide are one lineage; the independent legs are TV Tokyo's 2007 synopses and en-WP's summaries matched to Narutopedia's chapter summaries and page refs. No continue points (batch 25).",
+  "anchors": [
+    {
+      "episode": 17,
+      "end_chapter": 262,
+      "start_chapter": 261,
+      "chapters_adapted": "261 (closing pages: the Phantom Dragons sealing completes and Gaara dies; Team Guy reaches the hideout), 262 (the pursuit resumed, Kakashi telling Chiyo that Naruto is a jinchūriki, Chiyo's confession that she sealed Shukaku into Gaara (pp 12-14), the two teams converging — Team Guy's attempt on the boulder and Neji's look inside are held for ep 18)",
+      "volume": 29,
+      "confidence": "high",
+      "why": "NEW ANCHOR (row had no chapters). THE SEAM 16/17: ep 16 adapts ch 261 only up to Chiyo's jinchūriki lecture and Sakura's tears (TV Tokyo 236話 「状況が把握できないサクラとナルトに『尾獣』とそれを宿す『人柱力』の関係について語り始めるチヨバア。その衝撃の内容に『人柱力』であるナルトの運命を重ね、サクラは思わず一筋の涙を流す。」 — see the ep-16 note in structure); ch 261's CLOSE — 'Akatsuki, meanwhile, finishes extracting Shukaku from Gaara's body. At that same moment Team Guy arrives outside.' (Narutopedia ch 261 'Jinchūriki…!!') — is this episode's title beat: TV Tokyo 237話 「一方その頃、暁による『封印術・幻龍九封尽』は完成の時を迎えていた。薄れゆく我愛羅の意識は白い光の中に飲み込まれていき——。」; en-WP ep 17 'The Akatsuki finishes the sealing of Shukaku into the Gedo Statue which apparently kills Gaara'. START 261 (A10: a first-time, story-carrying leading share — Gaara's death — no page count and no sliver wording). Ch 262 = TV Tokyo 「カカシはナルトが人柱力であることを説明。…自ら進んで我愛羅に守鶴を憑依させたチヨバアは、己の過去の過ちを悔い」 ↔ Narutopedia ch 262 'Chiyo asks Kakashi why Naruto is so committed to saving Gaara… Chiyo reveals that she was the one who sealed Shukaku into Gaara's body… Team 7 joins up with Team Guy' (Chiyo article: ch 262 p 14; Naruto article: ch 262 pp 12-13). END 262 (A4). Both field lineages print '261, 262'. Volume 29 (254-262, en-WP vol 29 list ends on 262 「駆ける思い」). LINEAGE (R3): Narutopedia's per-episode `chapters=` field for this run was typed in 2009 by two editors (Simant 2009-10-01/03, Snapper2 2009-10-08/11; page histories read) and animefillerguide prints exactly those 2009 values — ONE lineage for the chapter set. Two editors re-edited the field in Oct-Dec 2026 (Ara213 on eps 16, 20, 21, 22; Jiner455 on 2026-12-04 on eps 19, 24, 26, 27, 28, 31, no edit summaries) — a second, very recent, single-editor claim. The independent legs are CONTENT legs: TV Tokyo's 2007 back-number synopses (Wayback, episodes.html, 2007-10-28 capture) and en-WP's season-1 summaries on the episode side, matched against Narutopedia's per-chapter summaries and the page-level <ref>s on its character/jutsu articles on the chapter side.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/The_Death_of_Gaara!",
+        "https://naruto.fandom.com/wiki/Jinch%C5%ABriki%E2%80%A6!!",
+        "https://naruto.fandom.com/wiki/Raging_Feelings%E2%80%A6!!",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+        "https://www.animefillerguide.com/anime/naruto-shippuden/"
+      ]
+    },
+    {
+      "episode": 18,
+      "end_chapter": 263,
+      "start_chapter": 262,
+      "chapters_adapted": "262 (Team Guy's held-back share: Neji's Byakugan look inside the cave at the statue and Guy's strike stopped by the barrier — the manga places Team Guy's break-in attempt before the teams converge), 263 (the Five-Seal Barrier and its five tags located and torn off together, the Akatsuki projections ending with Sasori and Deidara ordered to take the jinchūriki alive, the entry, Sasori and Deidara on Gaara's body; ends as the copies start to form — their attack opens ep 19)",
+      "volume": 30,
+      "confidence": "medium",
+      "why": "NEW ANCHOR. TV Tokyo 238話 「早速侵入を試みるも、暁の仕掛けた五封結界に行く手を阻まれてしまう。結界解除の方法は、仕掛けられた五枚の札を同時に剥がすことのみ。ネジの白眼で札のありかを探り出し、連係プレイで結界を破壊する木ノ葉勢。」 ↔ Narutopedia ch 263 'Sasori and Deidara are instructed to deal with Team 7 and Team Guy and to capture Naruto… The five tags that create the barrier need to be removed simultaneously, so Team Guy splits up, locates the tags, and does so… Team 7 breaks into the base and finds Sasori and Deidara with Gaara's body' (Neji article: ch 263 p 8, the Byakugan's range). END 263. START 262 on en-WP ep 18 ('Neji uses his Byakugan and observes what's happening inside the caves… Guy tries to break the big rock covering the cave but is obstructed by a strong Five-Seal Barrier') ↔ ch 262 'Team Guy tries to break into the Akatsuki lair, alerting Akatsuki to their presence' — first-time pages, no count, no sliver wording → A10 counts them. MEDIUM because the 262/263 boundary inside this opening is inferred from chapter summaries, not pages. Both field lineages print '262, 263'. LINEAGE (R3): Narutopedia's per-episode `chapters=` field for this run was typed in 2009 by two editors (Simant 2009-10-01/03, Snapper2 2009-10-08/11; page histories read) and animefillerguide prints exactly those 2009 values — ONE lineage for the chapter set. Two editors re-edited the field in Oct-Dec 2026 (Ara213 on eps 16, 20, 21, 22; Jiner455 on 2026-12-04 on eps 19, 24, 26, 27, 28, 31, no edit summaries) — a second, very recent, single-editor claim. The independent legs are CONTENT legs: TV Tokyo's 2007 back-number synopses (Wayback, episodes.html, 2007-10-28 capture) and en-WP's season-1 summaries on the episode side, matched against Narutopedia's per-chapter summaries and the page-level <ref>s on its character/jutsu articles on the chapter side.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Charge_Tactic!_Button_Hook_Entry",
+        "https://naruto.fandom.com/wiki/Getting_Angry_with_a_Loud_Voice%E2%80%A6!!",
+        "https://naruto.fandom.com/wiki/Raging_Feelings%E2%80%A6!!",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+        "https://www.animefillerguide.com/anime/naruto-shippuden/"
+      ]
+    },
+    {
+      "episode": 19,
+      "end_chapter": 264,
+      "start_chapter": 263,
+      "chapters_adapted": "263 (closing pages: the copies of Team Guy attack), 264 (Deidara on Gaara's body, the art quarrel with Sasori (p 7), Deidara flying off with the body, Naruto in pursuit and Kakashi following with his parting instruction, Hiruko's tail turning Chiyo's kunai and the scorpion armour revealed (p 17)), 265 (fragment, unverified: credited only by a 2026-12-04 Narutopedia field edit; no content leg names a ch-265 beat here)",
+      "volume": 30,
+      "confidence": "medium",
+      "why": "NEW ANCHOR. TV Tokyo 239話 「「五封結界」解除の際のトラップにより、おのれの写し身との戦いを余儀なくされるガイ班。…我愛羅を攫ってアジトを飛び出すデイダラを怒りに任せて追っていってしまうナルト。必然、後を追わざるを得ないカカシは残るチヨバアとサクラに「無茶をするな」と言い残すが——。」 ↔ Narutopedia ch 264 'Deidara merely flies off with Gaara's body. Naruto pursues him… Kakashi goes with him, instructing Chiyo and Sakura to keep Sasori busy… Sasori removes his Akatsuki cloak, revealing a scorpion-like body'; Hiruko article cites ch 264 p 17 for the tail turning 'launched kunai' = Narutopedia's ep-19 synopsis 'Chiyo attacks Sasori and some of the kunai manage to hit… He then shows his puppet armour, Hiruko' — the episode reaches ch 264's last page. END 264 (the 2009 lineage '263, 264'; the 2026 edit adds 265 with nothing to locate it — R3 existence clause: held, kept as a qualified fragment). START 263: the clone attack is ch 263's close ('They are immediately attacked by exact copies of themselves') and TV Tokyo's opening beat; no count → A10 counts it. MEDIUM: the size of that 263 share is not countable from the sources read. LINEAGE (R3): Narutopedia's per-episode `chapters=` field for this run was typed in 2009 by two editors (Simant 2009-10-01/03, Snapper2 2009-10-08/11; page histories read) and animefillerguide prints exactly those 2009 values — ONE lineage for the chapter set. Two editors re-edited the field in Oct-Dec 2026 (Ara213 on eps 16, 20, 21, 22; Jiner455 on 2026-12-04 on eps 19, 24, 26, 27, 28, 31, no edit summaries) — a second, very recent, single-editor claim. The independent legs are CONTENT legs: TV Tokyo's 2007 back-number synopses (Wayback, episodes.html, 2007-10-28 capture) and en-WP's season-1 summaries on the episode side, matched against Narutopedia's per-chapter summaries and the page-level <ref>s on its character/jutsu articles on the chapter side.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Traps_Activate!_Team_Guy%27s_Enemies!",
+        "https://naruto.fandom.com/wiki/Sasori%27s_Art%E2%80%A6!!",
+        "https://naruto.fandom.com/wiki/Hiruko",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+        "https://www.animefillerguide.com/anime/naruto-shippuden/"
+      ]
+    },
+    {
+      "episode": 20,
+      "end_chapter": 265,
+      "start_chapter": 265,
+      "chapters_adapted": "264 (opening, re-told: Naruto's pursuit out of the cave and Kakashi's parting instruction to Sakura and Chiyo — the beats that close ep 19), 265 (Chiyo's Hiruko briefing (pp 4-5), Deidara telling Kakashi that Sasori is the stronger (p 11), the poisoned needles and the arm launcher (p 15), Chiyo's threads on Sakura, Hiruko smashed), 266 (≈pp 12-14 only, a trailing fragment: Deidara's taunt that nobody ever came for the jinchūriki they killed, and Sasori climbing out of Hiruko's wreck with his face hidden — ep 21 carries the face reveal and the Third Kazekage)",
+      "volume": 30,
+      "confidence": "medium",
+      "why": "NEW ANCHOR. TV Tokyo 240話 「あらわになったサソリ異形におののくサクラに、チヨバアは攻防一体の傀儡『ヒルコ』の説明をする。中にいるサソリ本体を倒すにはまずヒルコを破壊せねばならない。」 ↔ Narutopedia ch 265 'Chiyo informs Sakura that Sasori is hiding within Hiruko… Deidara informs Naruto and Kakashi that Sasori is stronger than he is… Sakura dodges his attacks with unusual dexterity and destroys Hiruko' (Sasori article: ch 265 pp 4, 11, 15; Hiruko article: ch 265 p 5). en-WP ep 20: 'As Chiyo paralyzes Hiruko's scorpion tail, Sakura unleashes her brute strength and breaks the puppet releasing the real Sasori'. START 265 (A10 recap clause): both field lineages list 264, but ep 19 already reached ch 264's last page (Hiruko article, p 17) and TV Tokyo's ep-19 synopsis ends on Kakashi following Naruto out with 「無茶をするな」 — the same beat Narutopedia's ep-20 synopsis opens on ('Kakashi also tags along, telling Sakura and Chiyo to handle Sasori') → re-told, not first-time. END 265, NOT 266 (A47 + the R3 existence clause, both): only the 2026 Ara213 edit credits 266 here (the 2009 lineage stops at 265), and the share is bracketed by Narutopedia's ch-266 refs at p 11 (the Suna-council mention of the Third, animated in ep 16) and p 17 (the Third Kazekage puppet, ep 21) — at most ~5 pages, and the next anchored row (21) STARTS on 266. The content of the share is real and first-time (Narutopedia ep 20: 'Deidara finds Naruto's behaviour odd, stating that with the exception of Gaara, they have killed two Jinchūriki before, and that no one came to their rescue' ↔ ch 266 'points out how peculiar it is for anyone to want Gaara back, jinchūriki typically being despised'). LINEAGE (R3): Narutopedia's per-episode `chapters=` field for this run was typed in 2009 by two editors (Simant 2009-10-01/03, Snapper2 2009-10-08/11; page histories read) and animefillerguide prints exactly those 2009 values — ONE lineage for the chapter set. Two editors re-edited the field in Oct-Dec 2026 (Ara213 on eps 16, 20, 21, 22; Jiner455 on 2026-12-04 on eps 19, 24, 26, 27, 28, 31, no edit summaries) — a second, very recent, single-editor claim. The independent legs are CONTENT legs: TV Tokyo's 2007 back-number synopses (Wayback, episodes.html, 2007-10-28 capture) and en-WP's season-1 summaries on the episode side, matched against Narutopedia's per-chapter summaries and the page-level <ref>s on its character/jutsu articles on the chapter side.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Hiruko_vs._Two_Kunoichi!",
+        "https://naruto.fandom.com/wiki/Granny_Chiyo_and_Sakura",
+        "https://naruto.fandom.com/wiki/Sasori,_Revealed%E2%80%A6!!",
+        "https://naruto.fandom.com/wiki/Sasori",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+        "https://www.animefillerguide.com/anime/naruto-shippuden/"
+      ]
+    },
+    {
+      "episode": 21,
+      "end_chapter": 267,
+      "start_chapter": 266,
+      "chapters_adapted": "266 (from Sasori's unmasking: his unaged face, Chiyo's puppet threads on Sakura exposed, the Third Kazekage puppet (pp 17-18) — the chapter's Suna-council opening is ep 16's, its Deidara cut-in ep 20's), 267 (through the poison gas: Sasori as the Third's killer and the spies Yūra and Mukade (pp 3-4), the Thousand Hands, the gas — Mother and Father are held for ep 22), 270 (fragment pulled forward: Temari and Kankurō leave Sunagakure, ch 270's colour page and p 4 — the chapter's mainline is ep 24's)",
+      "volume": 30,
+      "confidence": "high",
+      "why": "NEW ANCHOR. TV Tokyo 241話 「ヒルコからサソリを引きずり出す事に成功したチヨバアとサクラ。しかし驚いた事にサソリは二十年前と変わらぬ風貌をしていた。…それは歴代最強と謳われた、三代目風影の人傀儡だった。十年以上前の風影失踪事件の黒幕はサソリだったのだ。」 ↔ Narutopedia ch 266 'He emerges from the rubble of Hiruko and Chiyo is amazed to find that he still looks like a boy… he reveals another puppet: the Third Kazekage' (Third Kazekage (puppet) article: ch 266 p 17) and ch 267 'Chiyo realises that Sasori was responsible for the Third Kazekage's disappearance years earlier' (Sasori article: ch 267 pp 3-4). The ch-270 graft: TV Tokyo 「一方その頃、砂隠れではカンクロウとテマリを始めとする忍達がある場所を目指していた。」 and en-WP ep 21 'while arriving to the Land of Rivers, Ebizo tells the Hidden Sand's villagers about the Third Kazekage' ↔ Narutopedia ch 270 'Temari and Kankurō depart from Sunagakure, intending to finally join the effort to rescue Gaara' (Kankurō article: ch 270 p 4; Temari: ch 270 colour page). END 267 — the graft is relocated, not running order (A4; the beelzebub-46 lesson: a pulled-forward chapter is never the END). START 266: the chapter's titular beat (「サソリ、現る」) is this episode's title beat; no page count (see flags: it sits between the p-11 and p-17/18 refs). Both field lineages print '266, 267'; the 2026 Ara213 edit adds 270, which the two content legs confirm. TV TOKYO DEFECT: its 242話 (ep 22) entry reprints this 241話 text verbatim — bound here by content, not number. LINEAGE (R3): Narutopedia's per-episode `chapters=` field for this run was typed in 2009 by two editors (Simant 2009-10-01/03, Snapper2 2009-10-08/11; page histories read) and animefillerguide prints exactly those 2009 values — ONE lineage for the chapter set. Two editors re-edited the field in Oct-Dec 2026 (Ara213 on eps 16, 20, 21, 22; Jiner455 on 2026-12-04 on eps 19, 24, 26, 27, 28, 31, no edit summaries) — a second, very recent, single-editor claim. The independent legs are CONTENT legs: TV Tokyo's 2007 back-number synopses (Wayback, episodes.html, 2007-10-28 capture) and en-WP's season-1 summaries on the episode side, matched against Narutopedia's per-chapter summaries and the page-level <ref>s on its character/jutsu articles on the chapter side.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Sasori%27s_Real_Face",
+        "https://naruto.fandom.com/wiki/Sasori,_Revealed%E2%80%A6!!",
+        "https://naruto.fandom.com/wiki/Intense_Determination%E2%80%A6!!",
+        "https://naruto.fandom.com/wiki/Miscalculation%E2%80%A6!!",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+        "https://www.animefillerguide.com/anime/naruto-shippuden/"
+      ]
+    },
+    {
+      "episode": 22,
+      "end_chapter": 268,
+      "start_chapter": 267,
+      "chapters_adapted": "267 (closing pages: Sakura out of the gas and Chiyo bringing out the Mother and Father puppets), 268 (first half, through p 9: the Mother and Father explained and fought against the Third — the buzzsaw arm, the sword and club broken — ending as the Third's Iron Sand is unveiled), 270 (loose cut-in, sliver: Deidara trying to shake Kakashi off the chase and running short of clay — Narutopedia 2026 edit only; ch 270's own chase panel is one line in its summary)",
+      "volume": 30,
+      "confidence": "high",
+      "why": "NEW ANCHOR. en-WP ep 22: 'Sasori uses strong chakra threads to trap Sakura in the toxic gas but she uses an explosive tag to escape. Chiyo summons the puppet versions of Sasori's late parents… Sasori releases the Kazekage's secret technique: Iron Sand' ↔ Narutopedia ch 267 'Chiyo opts to bring out the Mother and Father, the first puppets Sasori created, to block the Third' and ch 268 'Chiyo fights the Third Kazekage puppet with them and they are able to stalemate with it in a normal fight. The Third, having once been human, retains all of the abilities he had in life, including the Iron Sand' (Iron Sand article: ch 268 p 9, 'the most feared weapon in the history of Sunagakure' — the unveiling line on which Narutopedia's ep-22 synopsis ends: 'Sasori unveils the Third Kazekage's secret technique: Iron Sand, touted to be the most dangerous technique in Sunagakure history'). START 267 (A10: first-time closing pages, no count). END 268. Both field lineages print '267, 268'. TV Tokyo's own 242話 text is a duplicate of 241話 (site defect) — this row's episode-side legs are en-WP and Narutopedia's synopsis. LINEAGE (R3): Narutopedia's per-episode `chapters=` field for this run was typed in 2009 by two editors (Simant 2009-10-01/03, Snapper2 2009-10-08/11; page histories read) and animefillerguide prints exactly those 2009 values — ONE lineage for the chapter set. Two editors re-edited the field in Oct-Dec 2026 (Ara213 on eps 16, 20, 21, 22; Jiner455 on 2026-12-04 on eps 19, 24, 26, 27, 28, 31, no edit summaries) — a second, very recent, single-editor claim. The independent legs are CONTENT legs: TV Tokyo's 2007 back-number synopses (Wayback, episodes.html, 2007-10-28 capture) and en-WP's season-1 summaries on the episode side, matched against Narutopedia's per-chapter summaries and the page-level <ref>s on its character/jutsu articles on the chapter side.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Chiyo%27s_Secret_Skills",
+        "https://naruto.fandom.com/wiki/Intense_Determination%E2%80%A6!!",
+        "https://naruto.fandom.com/wiki/Puppet_Master_vs._Puppet_Master!!",
+        "https://naruto.fandom.com/wiki/Iron_Sand",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+        "https://www.animefillerguide.com/anime/naruto-shippuden/"
+      ]
+    },
+    {
+      "episode": 23,
+      "end_chapter": 269,
+      "start_chapter": 268,
+      "chapters_adapted": "268 (second half, pp 10-18: Iron Sand Drizzle, the chakra shields, the Father puppet clogged and both puppets sealed by the sand), 269 (through Sakura's offer to be Chiyo's puppet, pp 12-15, and the first counter-move: Chiyo's shield arm, 'Great puppet masters think alike' (p 5), the Sakumo/White Fang memory of Sasori's parents)",
+      "volume": 30,
+      "confidence": "high",
+      "why": "NEW ANCHOR. TV Tokyo 243話 「人体から作った『人傀儡』最大の利点は生前のその者の術を扱えるという事。…瞬く間に『父』と『母』を砂鉄で封じられ、傀儡を失ってしまった。一気に勝負を畳み掛けるサソリ。訪れる絶体絶命の窮地の中で、サクラはひとつの決断をする。」 ↔ Narutopedia ch 268 'Sasori neutralises the puppets with the Iron Sand and attacks Chiyo and Sakura with it' (Third Kazekage article: ch 268 pp 10-11, 16-18) and ch 269 'Chiyo protects herself and Sakura… with a shield installed in her arm… Sakura offers herself as Chiyo's puppet' (Sakura article: ch 269 pp 12-15, the 'contempt for losing' line at p 14; Sasori article: ch 269 p 5 'Great puppet masters think alike'). Narutopedia's ep-23 synopsis ends on the offer and the first counter ('Sakura, however, offered herself as a puppet for Chiyo to use'). START 268 (pp 10-18 — about nine first-time pages). END 269. Both field lineages print '268, 269'. LINEAGE (R3): Narutopedia's per-episode `chapters=` field for this run was typed in 2009 by two editors (Simant 2009-10-01/03, Snapper2 2009-10-08/11; page histories read) and animefillerguide prints exactly those 2009 values — ONE lineage for the chapter set. Two editors re-edited the field in Oct-Dec 2026 (Ara213 on eps 16, 20, 21, 22; Jiner455 on 2026-12-04 on eps 19, 24, 26, 27, 28, 31, no edit summaries) — a second, very recent, single-editor claim. The independent legs are CONTENT legs: TV Tokyo's 2007 back-number synopses (Wayback, episodes.html, 2007-10-28 capture) and en-WP's season-1 summaries on the episode side, matched against Narutopedia's per-chapter summaries and the page-level <ref>s on its character/jutsu articles on the chapter side.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Father_and_Mother_(episode)",
+        "https://naruto.fandom.com/wiki/Puppet_Master_vs._Puppet_Master!!",
+        "https://naruto.fandom.com/wiki/What_I_Can_Do%E2%80%A6!!",
+        "https://naruto.fandom.com/wiki/Sakura_Haruno",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+        "https://www.animefillerguide.com/anime/naruto-shippuden/"
+      ]
+    },
+    {
+      "episode": 24,
+      "end_chapter": 270,
+      "start_chapter": 270,
+      "chapters_adapted": "269 (closing pages at most, sliver: Sakura, steered by Chiyo's threads, smashing back the Iron Sand — credited only by the 2009 lineage; the offer runs pp 12-15 and ep 23 carries it), 270 (mainline from p 5: Sakura reading Sasori's patterns from Tsunade's training (pp 9-11), the pyramid and prism punched back, Iron Sand: World Order and the poisoned cut, the Third Kazekage destroyed with one punch — the antidote explanation that closes the chapter opens ep 25)",
+      "volume": 30,
+      "confidence": "medium",
+      "why": "NEW ANCHOR. TV Tokyo 244話 「三代目風影の砂鉄攻撃を怪力で押し返すサクラ。「医療忍者に最も必要な能力は、攻撃に対する回避能力」その信念の元、修業期間中綱手に徹底的に鍛えられたサクラは…このままでは時間を食うと判断したサソリは、チャクラ消費を覚悟で広域にて標的を捉える「砂鉄界法」を繰り出す。」 ↔ Narutopedia ch 270 'Sasori grows tired of Sakura's continued success with dodging the Third Kazekage's attacks, so covers the area in Iron Sand. She is injured and collapses… The Third moves in to finish her off but Sakura gets up at the last minute and destroys the puppet' (Tsunade article: ch 270 pp 9-10, the evasion doctrine; Sakura article: ch 270 pp 9-11). END 270. START 270, NOT 269: the field lineages split (2009 Snapper2 '269, 270' = AFG; 2026 Jiner455 '270'), and the content puts ch 269's offer at pp 12-15 inside ep 23 with ep 23's synopsis running on to the first counter — what is left of 269 is the chapter's last pages at most (A10's ≤5-page clause, by bracket; R3 existence clause for the single lineage). MEDIUM for that reason. LINEAGE (R3): Narutopedia's per-episode `chapters=` field for this run was typed in 2009 by two editors (Simant 2009-10-01/03, Snapper2 2009-10-08/11; page histories read) and animefillerguide prints exactly those 2009 values — ONE lineage for the chapter set. Two editors re-edited the field in Oct-Dec 2026 (Ara213 on eps 16, 20, 21, 22; Jiner455 on 2026-12-04 on eps 19, 24, 26, 27, 28, 31, no edit summaries) — a second, very recent, single-editor claim. The independent legs are CONTENT legs: TV Tokyo's 2007 back-number synopses (Wayback, episodes.html, 2007-10-28 capture) and en-WP's season-1 summaries on the episode side, matched against Narutopedia's per-chapter summaries and the page-level <ref>s on its character/jutsu articles on the chapter side.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/The_Third_Kazekage_(episode)",
+        "https://naruto.fandom.com/wiki/Miscalculation%E2%80%A6!!",
+        "https://naruto.fandom.com/wiki/What_I_Can_Do%E2%80%A6!!",
+        "https://naruto.fandom.com/wiki/Tsunade",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+        "https://www.animefillerguide.com/anime/naruto-shippuden/"
+      ]
+    },
+    {
+      "episode": 25,
+      "end_chapter": 271,
+      "start_chapter": 270,
+      "chapters_adapted": "270 (closing pages: Sakura explains the antidote and its three minutes and gives Chiyo the last vial), 271 (through p 9: Kakashi calming Naruto and laying the two-man plan against Deidara, Sasori deducing the antidote from Sakura's medical-nin skills and shedding his robe to show the puppet body — the attack that follows opens ep 26)",
+      "volume": 30,
+      "confidence": "high",
+      "why": "NEW ANCHOR. TV Tokyo 245話 「隠し玉の解毒薬にて三代目風影を破壊したサクラ。驚愕のチヨバアにサクラは解毒薬の説明をする。…ここにきてサクラの実力を認めざるをえないサソリは、遂に奥の手のカラクリを披露。——その頃、我愛羅奪還の為デイダラを追うナルトとカカシは標的捕獲の為、ある作戦を立てていた。」 ↔ Narutopedia ch 270's close 'Sakura reveals to Chiyo that she gave herself the antidote she created earlier, and is now immune to the poison for the next three minutes' and ch 271 'Kakashi tries to get Naruto to calm down so that they can team-up against Deidara, suggesting a plan… Sasori gives up on other puppets and removes his robe, revealing that his body is a puppet too' (Sasori article: ch 271 p 9, the puppet body). START 270 (first-time closing pages, no count → A10). END 271. Both field lineages print '270, 271'. LINEAGE (R3): Narutopedia's per-episode `chapters=` field for this run was typed in 2009 by two editors (Simant 2009-10-01/03, Snapper2 2009-10-08/11; page histories read) and animefillerguide prints exactly those 2009 values — ONE lineage for the chapter set. Two editors re-edited the field in Oct-Dec 2026 (Ara213 on eps 16, 20, 21, 22; Jiner455 on 2026-12-04 on eps 19, 24, 26, 27, 28, 31, no edit summaries) — a second, very recent, single-editor claim. The independent legs are CONTENT legs: TV Tokyo's 2007 back-number synopses (Wayback, episodes.html, 2007-10-28 capture) and en-WP's season-1 summaries on the episode side, matched against Narutopedia's per-chapter summaries and the page-level <ref>s on its character/jutsu articles on the chapter side.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Three_Minutes_Between_Life_and_Death",
+        "https://naruto.fandom.com/wiki/Miscalculation%E2%80%A6!!",
+        "https://naruto.fandom.com/wiki/Unknown_Power%E2%80%A6!!",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+        "https://www.animefillerguide.com/anime/naruto-shippuden/"
+      ]
+    },
+    {
+      "episode": 26,
+      "end_chapter": 273,
+      "start_chapter": 271,
+      "chapters_adapted": "271 (from p 10: Sasori's puppet-body attack — flamethrowers, water jets, the poisoned cable — separating Sakura from Chiyo), 272 (Sakura hauls him in by the cable and shatters him, he reassembles; Chiyo's Chikamatsu Collection (p 12) against the Performance of a Hundred Puppets (pp 15-16)), 273 (the puppet battle, the core moved into another body, Sakura taking the blade meant for Chiyo), 275 (fragment, unverified: credited only by a 2026-12-04 Narutopedia field edit; no content leg names the beat)",
+      "volume": 31,
+      "confidence": "medium",
+      "why": "NEW ANCHOR. TV Tokyo 246話 「人傀儡として己を使うサソリと壮絶な死闘を繰り広げるサクラ達。なんとか制限時間内にサソリを倒すことに成功するが、傀儡であるサソリは再び蘇ってしまう。…チヨバアは己で禁じていたカラクリ「白秘儀・十機近松の集」を口寄せ、対するサソリは「赤秘儀・百機の操演」の構えに入る。」 ↔ Narutopedia ch 272 'Sakura grabs Sasori before he can reach Chiyo and pulls him towards her. She punches him and he falls apart… brings out the Chikamatsu Collection… his puppet body allows him to control one hundred puppets' and ch 273 'another Sasori appears behind Chiyo. He tries to kill Chiyo but Sakura uses herself as a shield'. END 273 (both lineages). START 271, NOT 272: en-WP ep 26 opens 'Sasori keeps on attacking Sakura using fire moves' and Narutopedia's ep-26 synopsis on the flamethrowers and Water Stream Shooters — ch 271's close ('He attacks Sakura and separates her from Chiyo, and then turns his attention to the defenceless Chiyo'); the Sasori article puts the puppet-body reveal at ch 271 p 9, which ends ep 25, so the attack pages after it (~p 10 to the end) are more than a sliver → A10 counts them. The 2009 lineage printed '272, 273'; the 2026 Jiner455 edit added 271 (and 275, unlocated). MEDIUM: page sizes are bracketed from one ref, not counted. LINEAGE (R3): Narutopedia's per-episode `chapters=` field for this run was typed in 2009 by two editors (Simant 2009-10-01/03, Snapper2 2009-10-08/11; page histories read) and animefillerguide prints exactly those 2009 values — ONE lineage for the chapter set. Two editors re-edited the field in Oct-Dec 2026 (Ara213 on eps 16, 20, 21, 22; Jiner455 on 2026-12-04 on eps 19, 24, 26, 27, 28, 31, no edit summaries) — a second, very recent, single-editor claim. The independent legs are CONTENT legs: TV Tokyo's 2007 back-number synopses (Wayback, episodes.html, 2007-10-28 capture) and en-WP's season-1 summaries on the episode side, matched against Narutopedia's per-chapter summaries and the page-level <ref>s on its character/jutsu articles on the chapter side.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Puppet_Fight:_10_vs_100!",
+        "https://naruto.fandom.com/wiki/Unknown_Power%E2%80%A6!!",
+        "https://naruto.fandom.com/wiki/Granny_Chiyo_vs._Sasori%E2%80%A6!!",
+        "https://naruto.fandom.com/wiki/The_Last_Battle!!",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+        "https://www.animefillerguide.com/anime/naruto-shippuden/"
+      ]
+    },
+    {
+      "episode": 27,
+      "end_chapter": 275,
+      "start_chapter": 274,
+      "chapters_adapted": "274, 275 (all but the closing Chiyo-collapse beat: the life-transfer that does not kill Chiyo, Sasori's 'unfinished puppet' speech (pp 6-9), his death in the Mother and Father's embrace (pp 11-12), the Tenchi Bridge reward (p 16), Kakashi's Mangekyō readied for Naruto — Chiyo collapsing and refusing to go back is in ep 28's filler), 276 (opening panel only, sliver: the Mangekyō shown on the episode's last beat — ep 29 adapts the chapter)",
+      "volume": 31,
+      "confidence": "high",
+      "why": "NEW ANCHOR. TITLE TEST: ep 27 「叶わぬ夢」 = ch 274 「叶わぬ夢」 (en-WP vol 31 list: 'Impossible Dream'). TV Tokyo 247話 「身を挺して自分の危機を救ったサクラの為、同じく毒に侵されたチヨバアは迷わず最後の解毒薬を使った。…チヨバアの最後の反撃がついにサソリを打ち倒す。…もはや医療忍術では救いきれないサクラの命を繋ぎとめたのは、皮肉にもチヨバアがかつてサソリのために開発した禁断の術だった。」 ↔ Narutopedia ch 274 'Chiyo uses the Mother and Father puppets to stab him through his core… transferring her life to Sakura' and ch 275 'as a reward to Sakura for surviving, he tells her of a spy within Orochimaru's ranks… He dies in the embrace of his Mother and Father puppets' (Sasori article: ch 275 pp 6-9, p 16; Chiyo: pp 11-12). en-WP ep 27: 'Kakashi activates his Mangekyo Sharingan and along with Naruto sets the plan against Deidara'. Ch 275's 'She collapses, still poisoned, but refuses Sakura's offers to take her back' is Narutopedia's EP-28 synopsis (the stored T28 partial{275-276} on filler row 28) — consistent. END 275: the 2026 edit's 276 is the Mangekyō panel the next anchored row (29) STARTS on — A47, a teaser-sized trailing scrap. LINEAGE (R3): Narutopedia's per-episode `chapters=` field for this run was typed in 2009 by two editors (Simant 2009-10-01/03, Snapper2 2009-10-08/11; page histories read) and animefillerguide prints exactly those 2009 values — ONE lineage for the chapter set. Two editors re-edited the field in Oct-Dec 2026 (Ara213 on eps 16, 20, 21, 22; Jiner455 on 2026-12-04 on eps 19, 24, 26, 27, 28, 31, no edit summaries) — a second, very recent, single-editor claim. The independent legs are CONTENT legs: TV Tokyo's 2007 back-number synopses (Wayback, episodes.html, 2007-10-28 capture) and en-WP's season-1 summaries on the episode side, matched against Narutopedia's per-chapter summaries and the page-level <ref>s on its character/jutsu articles on the chapter side.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Impossible_Dream",
+        "https://naruto.fandom.com/wiki/An_Unfulfilled_Dream",
+        "https://naruto.fandom.com/wiki/Reward%E2%80%A6!!",
+        "https://en.wikipedia.org/wiki/List_of_Naruto_chapters_(Part_II,_volumes_28%E2%80%9348)",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+        "https://www.animefillerguide.com/anime/naruto-shippuden/"
+      ]
+    },
+    {
+      "episode": 29,
+      "end_chapter": 277,
+      "start_chapter": 276,
+      "chapters_adapted": "276 (from Kamui: Kakashi's misses and Deidara's arm taken (pp 4-11), the clay bird cut in two by Naruto's Rasengan, Gaara's body recovered and found dead, Deidara fleeing on foot — the chapter's opening resolve 'I'll finish him if you can't' is in ep 28's filler), 277 (opening: the shadow clones beating the clay clone and the Nine-Tails cloak forming — the seal and the rest open ep 30)",
+      "volume": 31,
+      "confidence": "high",
+      "why": "NEW ANCHOR. TV Tokyo's 「カカシ開眼！」 entry (2007年9月27日; the page prints no 話 number from here on) 「すべての準備を終え、ついに発動するカカシの「万華鏡写輪眼」。その術は瞳に捕らえられた空間をべつの空間に転送してしまうという脅威の瞳術だった。術を食らったデイダラの隙をつき、ようやく我愛羅奪還に成功するナルト。しかし改めて目にする我愛羅の姿はナルトの怒りに火をつけ、凶暴な感情を呼び起こす。」 ↔ Narutopedia ch 276 'He uses Kamui to try and send Deidara to another dimension, but… only manages to severe Deidara's arm… Naruto retrieves Gaara's body' (Kamui article: ch 276 pp 4-11; Deidara: p 9) and ch 277 'Naruto and his shadow clones surround and pummel Deidara, only to discover that they are attacking a Clay Clone. Frustrated, Naruto begins to develop a chakra cloak'. en-WP ep 29: 'This causes Naruto to angrily attack Deidara and accidentally uses his Nine-Tails chakra'. END 277 (the 277 share is the clone beating plus the cloak — no count, no teaser wording; A47 advances, the Dai convention). Both field lineages print '276, 277'. LINEAGE (R3): Narutopedia's per-episode `chapters=` field for this run was typed in 2009 by two editors (Simant 2009-10-01/03, Snapper2 2009-10-08/11; page histories read) and animefillerguide prints exactly those 2009 values — ONE lineage for the chapter set. Two editors re-edited the field in Oct-Dec 2026 (Ara213 on eps 16, 20, 21, 22; Jiner455 on 2026-12-04 on eps 19, 24, 26, 27, 28, 31, no edit summaries) — a second, very recent, single-editor claim. The independent legs are CONTENT legs: TV Tokyo's 2007 back-number synopses (Wayback, episodes.html, 2007-10-28 capture) and en-WP's season-1 summaries on the episode side, matched against Narutopedia's per-chapter summaries and the page-level <ref>s on its character/jutsu articles on the chapter side.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Kakashi_Enlightened!",
+        "https://naruto.fandom.com/wiki/The_New_Sharingan!!",
+        "https://naruto.fandom.com/wiki/The_Ultimate_Art!!_(chapter_277)",
+        "https://naruto.fandom.com/wiki/Kamui",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+        "https://www.animefillerguide.com/anime/naruto-shippuden/"
+      ]
+    },
+    {
+      "episode": 30,
+      "end_chapter": 278,
+      "start_chapter": 277,
+      "chapters_adapted": "277 (remainder: Jiraiya's seal stopping the second tail, Sakura and Chiyo arriving, Deidara learning Sasori is dead (p 14), Team Guy cutting off his escape, the clay swallowed), 278 (Kamui swallowing the blast and Kakashi collapsing, Sakura unable to revive Gaara, Naruto's outburst at Chiyo, Chiyo resolving to give her life)",
+      "volume": 31,
+      "confidence": "high",
+      "why": "NEW ANCHOR. TV Tokyo's 「瞬間の美学」 entry 「事前に自来也の忠告を受けていたカカシは、すんでのところで九尾の暴走を抑える事に成功する。潜んで成り行きを見守っていたデイダラは、合流してきたサクラ達の様子からサソリの敗北を知るが、時を同じくして駆けつけたガイ班に退路を塞がれる。」 ↔ Narutopedia ch 277 'Kakashi suppresses with a seal given to him by Jiraiya… Chiyo and Sakura join up with them, revealing to Deidara that Sasori has been defeated… stopped by Team Guy… Deidara consumes some clay and starts to blow up' (Deidara article: ch 277 p 14) and ch 278 'Kakashi… uses Kamui on Deidara to send the explosion to another dimension… Sakura tries to revive Gaara… Naruto begins to cry and lashes out at Chiyo… Chiyo begins to use her life-transference technique on Gaara'. en-WP ep 30: 'Chiyo uses her One's Own Life Reincarnation Technique on Gaara, preparing to sacrifice her own life'. START 277, END 278. Both field lineages print '277, 278'. LINEAGE (R3): Narutopedia's per-episode `chapters=` field for this run was typed in 2009 by two editors (Simant 2009-10-01/03, Snapper2 2009-10-08/11; page histories read) and animefillerguide prints exactly those 2009 values — ONE lineage for the chapter set. Two editors re-edited the field in Oct-Dec 2026 (Ara213 on eps 16, 20, 21, 22; Jiner455 on 2026-12-04 on eps 19, 24, 26, 27, 28, 31, no edit summaries) — a second, very recent, single-editor claim. The independent legs are CONTENT legs: TV Tokyo's 2007 back-number synopses (Wayback, episodes.html, 2007-10-28 capture) and en-WP's season-1 summaries on the episode side, matched against Narutopedia's per-chapter summaries and the page-level <ref>s on its character/jutsu articles on the chapter side.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Aesthetics_of_an_Instant!",
+        "https://naruto.fandom.com/wiki/The_Ultimate_Art!!_(chapter_277)",
+        "https://naruto.fandom.com/wiki/Gaara%27s_Death",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+        "https://www.animefillerguide.com/anime/naruto-shippuden/"
+      ]
+    },
+    {
+      "episode": 31,
+      "end_chapter": 280,
+      "start_chapter": 279,
+      "chapters_adapted": "278 (closing panel, re-shown: Chiyo laying her hands on Gaara — the beat that closes ep 30), 279 (Chiyo's chakra failing, Naruto lending his, her last words to Naruto and Sakura (pp 8-11), Gaara waking among the Sand ninja), 280 (pp ~1-13: the celebration, Kankurō's thanks, Chiyo's death revealed, Temari's 'You have the power to change people' (pp 12-13), the silent prayer — Deidara's and Tobi's ring scenes open ep 32)",
+      "volume": 31,
+      "confidence": "medium",
+      "why": "NEW ANCHOR. TV Tokyo's 「継がれゆくもの」 entry 「ナルトの力を借りつつ、我愛羅に転生忍術を施すチヨバア。…やがて目覚めた我愛羅が目にしたのはナルト達の他、我愛羅を慕い駆けつけた多くの砂忍たちの姿だった。我愛羅復活の賑わいの中、ひっそりとその命を終えるチヨバア。」 ↔ Narutopedia ch 279 'Naruto offers to help her bring him back… Gaara wakes up and finds himself surrounded by all of the Sunagakure ninja' and ch 280 'Temari and Kankurō thank Naruto… Chiyo gave her life to resurrect Gaara… Everyone present has a moment of silence for her' (Chiyo article: ch 279 pp 8-11; Temari: ch 280 pp 12-13; Gaara: ch 280 p 5). END 280. START 279, NOT 278: the 2009 lineage prints '279, 280'; the 2026 Jiner455 edit's 278 is ch 278's closing beat ('Chiyo begins to use her life-transference technique on Gaara'), which ep 30 already ends on (en-WP ep 30) — re-shown, A10 recap clause. MEDIUM only for that seam. LINEAGE (R3): Narutopedia's per-episode `chapters=` field for this run was typed in 2009 by two editors (Simant 2009-10-01/03, Snapper2 2009-10-08/11; page histories read) and animefillerguide prints exactly those 2009 values — ONE lineage for the chapter set. Two editors re-edited the field in Oct-Dec 2026 (Ara213 on eps 16, 20, 21, 22; Jiner455 on 2026-12-04 on eps 19, 24, 26, 27, 28, 31, no edit summaries) — a second, very recent, single-editor claim. The independent legs are CONTENT legs: TV Tokyo's 2007 back-number synopses (Wayback, episodes.html, 2007-10-28 capture) and en-WP's season-1 summaries on the episode side, matched against Narutopedia's per-chapter summaries and the page-level <ref>s on its character/jutsu articles on the chapter side.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/The_Legacy!",
+        "https://naruto.fandom.com/wiki/A_Miraculous_Power%E2%80%A6!!",
+        "https://naruto.fandom.com/wiki/Entrusted_Feelings!!",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+        "https://www.animefillerguide.com/anime/naruto-shippuden/"
+      ]
+    }
+  ],
+  "continue_points": [],
+  "anchor_hostile": [],
+  "annotations": [
+    {
+      "episodes": [
+        17,
+        18
+      ],
+      "kind": "rearranged",
+      "chapters": "262",
+      "note": "weight: NONE for the standing (a position note). Ch 262 runs Team Guy's attempt on the hideout ('Team Guy tries to break into the Akatsuki lair, alerting Akatsuki to their presence') BEFORE Chiyo's conversation with Kakashi (pp 12-14) and the two teams converging (Narutopedia ch 262). The anime plays the conversation and the convergence in ep 17 and moves Team Guy's break-in (Neji's Byakugan look inside, Guy's strike stopped by the barrier) to the head of ep 18 (en-WP ep 18; TV Tokyo 238話 「早速侵入を試みるも、暁の仕掛けた五封結界に行く手を阻まれてしまう」). So ep 18's START 262 is not a regression of ep 17's END 262: each row carries different, first-time pages of the chapter.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Raging_Feelings%E2%80%A6!!",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1"
+      ]
+    },
+    {
+      "episodes": [
+        17
+      ],
+      "kind": "divergence",
+      "chapters": "261-262",
+      "note": "weight: NONE for the standing here (T28 faithfulness clause; the stored mixed type is AFL's and is not re-examined in this mapping ask). Studio-made beats inside the adapted chapters: Chiyo seeing the child Sasori in the sleeping Naruto (TV Tokyo 237話 「チヨバアはまどろむナルトに幼い日のサソリの面影を重ねる」), Kankurō watching Gaara's photo crack (en-WP ep 17 'Kankuro watches as the photo of Gaara shatters'), and Gaara's last thoughts as the light takes him. No chapter summary read carries them.",
+      "sources": [
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+        "https://naruto.fandom.com/wiki/The_Death_of_Gaara!"
+      ]
+    },
+    {
+      "episodes": [
+        19,
+        22,
+        24
+      ],
+      "kind": "divergence",
+      "chapters": "263-277",
+      "note": "weight: NONE for these rows' positions (T28 faithfulness clause). Team Guy's fight with their copies is cut into these episodes far beyond the manga's share: Narutopedia's ep-28 trivia says 'only the start and end of Team Guy's fights against their clones are seen in the manga' (start = ch 263's close, end = ch 277's 'they having finally defeated their exact counterparts'). The interludes (ep 19 TV Tokyo 「各自の能力をもコピーする精巧な偽物に思わぬ足止めを食わされてしまう」; ep 22 en-WP 'Team Guy exhaust themselves fighting their own clones'; ep 24 en-WP 'Outside, Team Guy fights their clones and complains that they aren't getting anywhere') are anime expansion; ep 28's whole plot is the payoff.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Beasts!_Alive_Again!",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1"
+      ]
+    },
+    {
+      "episodes": [
+        19
+      ],
+      "kind": "partial",
+      "chapters": "265",
+      "note": "weight: SLIVER at most, and UNLOCATED — because the only witness is a 2026-12-04 Narutopedia field edit (Jiner455, '263, 264' → '263, 264, 265', no summary); TV Tokyo's 239話 synopsis, en-WP ep 19 and Narutopedia's own ep-19 synopsis all stop at ch 264's last page (Hiruko's tail turning the kunai, Hiruko article ch 264 p 17). If a ch-265 beat is here it is the chapter's first pages, which ep 20 adapts properly (Chiyo's Hiruko briefing, pp 4-5). R3 existence clause: END held at 264.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Traps_Activate!_Team_Guy%27s_Enemies!",
+        "https://naruto.fandom.com/wiki/Hiruko",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html"
+      ]
+    },
+    {
+      "episodes": [
+        20
+      ],
+      "kind": "recap",
+      "chapters": "264 (the pursuit out of the cave and Kakashi's parting instruction)",
+      "note": "weight: NONE (T28 recap clause). Narutopedia's ep-20 synopsis opens on 'Kakashi also tags along, telling Sakura and Chiyo to handle Sasori until Team Guy manages to return' — the beat TV Tokyo's ep-19 synopsis ends on (「カカシは残るチヨバアとサクラに「無茶をするな」と言い残すが——」). Both field lineages list 264 for ep 20; this is why the row's START is 265, not 264 (A10 recap clause).",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Hiruko_vs._Two_Kunoichi!",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html",
+        "https://www.animefillerguide.com/anime/naruto-shippuden/"
+      ]
+    },
+    {
+      "episodes": [
+        20
+      ],
+      "kind": "partial",
+      "chapters": "266 (≈pp 12-14: Deidara's jinchūriki taunt, Sasori out of Hiruko's wreck with his face hidden)",
+      "note": "weight: SLIVER — because it is a trailing fragment the NEXT episode owns: ep 21 (START 266) adapts the chapter's titular beat, the unmasking and the Third Kazekage puppet (ch 266 p 17). The material is NEW (no other episode has Deidara's 'with the exception of Gaara, they have killed two Jinchūriki before, and that no one came to their rescue' — Narutopedia ep 20 ↔ ch 266 'jinchūriki typically being despised'). Bracketed by Narutopedia's ch-266 refs at p 11 (council, ep 16) and p 17 (puppet, ep 21): ≤ ~5 pages. Only the 2026 Ara213 edit lists 266 for ep 20; the 2009 lineage stops at 265. END 265 (A47 + R3 existence).",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Hiruko_vs._Two_Kunoichi!",
+        "https://naruto.fandom.com/wiki/Sasori,_Revealed%E2%80%A6!!",
+        "https://naruto.fandom.com/wiki/Third_Kazekage_(puppet)"
+      ]
+    },
+    {
+      "episodes": [
+        16,
+        20,
+        21
+      ],
+      "kind": "rearranged",
+      "chapters": "266",
+      "note": "weight: NONE (a position note). Ch 266 is split THREE ways: its Suna-council opening (pp ~1-11, the Third Kazekage's disappearance remembered — Third Kazekage article ch 266 p 11) is pulled forward into ep 16; its Deidara cut-in and Sasori's emergence (≈pp 12-14) close ep 20; the unmasking and the Third Kazekage puppet (pp ~15-18, puppet at p 17) open ep 21. Ch 266 is FINISHED by ep 21.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Sasori,_Revealed%E2%80%A6!!",
+        "https://naruto.fandom.com/wiki/Third_Kazekage",
+        "https://naruto.fandom.com/wiki/The_Secret_of_Jinch%C5%ABriki",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html"
+      ]
+    },
+    {
+      "episodes": [
+        21,
+        22,
+        24,
+        25
+      ],
+      "kind": "rearranged",
+      "chapters": "270",
+      "note": "weight: NONE (a position note). Ch 270 is spread over four rows: its colour page and p 4 (Temari and Kankurō leaving Sunagakure) are pulled forward into ep 21; a Deidara-chase cut-in may sit in ep 22 (loose; see the graft); the mainline (Sakura's Tsunade-trained evasion pp 9-11, Iron Sand: World Order, the poisoned cut, the Third destroyed) is ep 24; the closing antidote explanation opens ep 25. Ch 270 is FINISHED by ep 25.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Miscalculation%E2%80%A6!!",
+        "https://naruto.fandom.com/wiki/Kankur%C5%8D",
+        "https://naruto.fandom.com/wiki/Tsunade",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1"
+      ]
+    },
+    {
+      "episodes": [
+        21
+      ],
+      "kind": "graft",
+      "chapters": "270 (colour page / p 4: Temari and Kankurō leave Sunagakure)",
+      "note": "weight: SLIVER — because it is a one-off out-of-order setup beat with no resolution in this episode (the relief party only arrives in ep 31), pulled forward three episodes past chs 268-269; the material is NEW (no later episode re-shows the departure). TV Tokyo 241話 「一方その頃、砂隠れではカンクロウとテマリを始めとする忍達がある場所を目指していた。」; en-WP ep 21; Narutopedia ch 270 'Temari and Kankurō depart from Sunagakure'; Kankurō article ch 270 p 4. Ch 270 is adapted in full by eps 24-25.",
+      "sources": [
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+        "https://naruto.fandom.com/wiki/Miscalculation%E2%80%A6!!",
+        "https://naruto.fandom.com/wiki/Kankur%C5%8D"
+      ]
+    },
+    {
+      "episodes": [
+        21
+      ],
+      "kind": "divergence",
+      "chapters": "266",
+      "note": "weight: NONE for the standing (T28 faithfulness clause). Ebizō, halting the relief party on the field where Team Kakashi fought 'Itachi', tells the Third Kazekage's disappearance and the war it caused (Narutopedia ep 21; en-WP ep 21 'Ebizo tells the Hidden Sand's villagers about the Third Kazekage'). It restages ch 266's council memory ('remembering the complications that arose years earlier when Sunagakure went searching for the Third Kazekage', already animated in ep 16) as Ebizō's tale; no chapter summary read has Ebizō telling it — silence, not proof.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Sasori%27s_Real_Face",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+        "https://naruto.fandom.com/wiki/Sasori,_Revealed%E2%80%A6!!"
+      ]
+    },
+    {
+      "episodes": [
+        22
+      ],
+      "kind": "graft",
+      "chapters": "270 (loose: the Deidara-chase cut-in)",
+      "note": "weight: SLIVER — because it is a chase interlude with no resolution (en-WP ep 22: 'Naruto and Kakashi avoid Deidara's clay bombs. Deidara tries to cut off Kakashi to fight alone with Naruto but is unsuccessful and loses his explosive clay'), and its tie to ch 270 ('Naruto and Kakashi meanwhile are still struggling to get Gaara's body back from Deidara', one sentence of the chapter summary) rests on the 2026 Ara213 field edit alone; the chase's substance — Kakashi's plan — is ch 271, adapted in ep 25. Possibly anime padding of the chase rather than ch 270's own panel.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+        "https://naruto.fandom.com/wiki/Chiyo%27s_Secret_Skills",
+        "https://naruto.fandom.com/wiki/Miscalculation%E2%80%A6!!"
+      ]
+    },
+    {
+      "episodes": [
+        24
+      ],
+      "kind": "partial",
+      "chapters": "269 (closing pages at most)",
+      "note": "weight: SLIVER — because at most the chapter's last pages can be here: Sakura's offer to be Chiyo's puppet runs pp 12-15 (Sakura article) and Narutopedia's ep-23 synopsis runs past it to the first counter ('she is still able to help move Sakura out of the way of the Iron Sand'); ep 24 opens on the pushback (TV Tokyo 244話 「三代目風影の砂鉄攻撃を怪力で押し返すサクラ」), which ch 270's own pp 9-11 (Sakura's evasion, Tsunade's doctrine) also carry. The 2009 lineage listed 269 here, the 2026 edit removed it. Ch 269 is adapted in full by ep 23. START 270.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Sakura_Haruno",
+        "https://naruto.fandom.com/wiki/Father_and_Mother_(episode)",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html",
+        "https://www.animefillerguide.com/anime/naruto-shippuden/"
+      ]
+    },
+    {
+      "episodes": [
+        25
+      ],
+      "kind": "divergence",
+      "chapters": "270-271",
+      "note": "weight: NONE for the standing here (the stored mixed type is AFL's; not re-examined). Deidara's jumping-spider/cricket bombs splitting Naruto and Kakashi and Kakashi's shadow-clone decoy (Narutopedia ep 25; en-WP ep 25 'Deidara plants small jumping spider explosives between Naruto and Kakashi. Kakashi creates a fake shadow clone') are not in Narutopedia's ch-270 or ch-271 summaries, which give only the chase and Kakashi's plan — silence, not proof that they are anime-original.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Three_Minutes_Between_Life_and_Death",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+        "https://naruto.fandom.com/wiki/Unknown_Power%E2%80%A6!!"
+      ]
+    },
+    {
+      "episodes": [
+        26
+      ],
+      "kind": "partial",
+      "chapters": "275",
+      "note": "weight: UNKNOWN, UNLOCATED — the only witness is the 2026-12-04 Jiner455 field edit ('272, 273' → '271, 272, 273, 275'); no content leg (TV Tokyo 246話, en-WP ep 26, Narutopedia's own ep-26 synopsis) names a ch-275 beat. A plausible candidate is an explanatory flash of Sasori's hidden core-swap ('under the cover of battle, Sasori secretly transfers… his core — into another puppet', Narutopedia ep 26), but nothing ties it to ch 275's pages. Ch 275 is adapted by ep 27. Not position-bearing.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Puppet_Fight:_10_vs_100!",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1"
+      ]
+    },
+    {
+      "episodes": [
+        27
+      ],
+      "kind": "partial",
+      "chapters": "275 (all but the closing Chiyo-collapse beat), 276 (opening panel)",
+      "note": "weight: SIGNIFICANT for 275 — the chapter's death of Sasori and the Tenchi Bridge reward are this episode's plot (Sasori article ch 275 pp 6-9, 16); its closing beat, Chiyo collapsing and refusing to go back to Suna, is in ep 28 (Narutopedia ep 28; the stored T28 partial on filler row 28). SLIVER for 276 — the Mangekyō shown on the last beat (Narutopedia ep 27 'Kakashi reveals his Mangekyō Sharingan'); A47: ep 29, the next anchored row, STARTS on 276 and adapts it (Kamui pp 4-11). END 275.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Impossible_Dream",
+        "https://naruto.fandom.com/wiki/Reward%E2%80%A6!!",
+        "https://naruto.fandom.com/wiki/The_New_Sharingan!!",
+        "https://naruto.fandom.com/wiki/Beasts!_Alive_Again!"
+      ]
+    },
+    {
+      "episodes": [
+        31
+      ],
+      "kind": "recap",
+      "chapters": "278 (closing panel: Chiyo begins the reincarnation technique)",
+      "note": "weight: NONE (T28 recap clause). Ch 278 ends 'Knowing he is right, Chiyo begins to use her life-transference technique on Gaara'; ep 30 ends there (en-WP ep 30 'Chiyo uses her One's Own Life Reincarnation Technique on Gaara, preparing to sacrifice her own life'); ep 31 opens on it again before ch 279's chakra failure. Only the 2026 Jiner455 edit lists 278 for ep 31. START 279.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/The_Legacy!",
+        "https://naruto.fandom.com/wiki/Gaara%27s_Death",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1"
+      ]
+    },
+    {
+      "episodes": [
+        31,
+        32
+      ],
+      "kind": "partial",
+      "chapters": "280",
+      "note": "weight: SIGNIFICANT on both sides — ch 280 is page-split: ep 31 carries the celebration, Chiyo's death and the prayer (Gaara article ch 280 p 5; Kankurō p 4; Temari pp 12-13); ep 32 opens on the Akatsuki half — Deidara surfacing by Hiding Like a Mole (Deidara article ch 280 p 16) and Tobi with Sasori's ring (Tobi article ch 280 p 20). Each half is first-time; ch 280 is FINISHED by ep 32.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Entrusted_Feelings!!",
+        "https://naruto.fandom.com/wiki/Return_of_the_Kazekage",
+        "https://naruto.fandom.com/wiki/Deidara",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html"
+      ]
+    }
+  ],
+  "repairs": [
+    {
+      "episode": 32,
+      "target": "anchor",
+      "field": "start_chapter",
+      "old": null,
+      "new": 280,
+      "why": "ENRICHMENT, NOT A CONTRADICTION — the stored fence ep 32 → END 281 (vol 32) is CONFIRMED; the anchor carries no START. Ep 32 opens on ch 280's Akatsuki third: TV Tokyo's 「風影の帰還」 entry 「一方、森はずれの荒野では暁のゼツと手下トビの前に、満身創痍のデイダラが現れる。デイダラは自爆分身を陽動に逃げおおせていたのだった。」; Narutopedia's ep-32 synopsis 'Deidara pops out of a hole in the ground… decides to search for its remains, as well as the Akatsuki ring… Tobi manages to locate Sasori's Akatsuki ring… accidentally dropping the ring into a crevice' ↔ Narutopedia ch 280 'Deidara, having escaped Kakashi and the others, goes looking for his severed arm… Zetsu and Tobi also search for Sasori's ring… it accidentally slips through his hand' (Deidara article ch 280 p 16; Tobi ch 280 p 20 — the chapter's last pages, about a third of it, first-time: ep 31 stops at the prayer). A10: a first-time leading share of that size counts → START 280. Both field lineages print '280, 281'.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Return_of_the_Kazekage",
+        "https://naruto.fandom.com/wiki/Entrusted_Feelings!!",
+        "https://naruto.fandom.com/wiki/Deidara",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html",
+        "https://www.animefillerguide.com/anime/naruto-shippuden/"
+      ]
+    },
+    {
+      "episode": 32,
+      "target": "anchor",
+      "field": "chapters_adapted",
+      "old": null,
+      "new": "280 (closing third: Deidara surfacing by Hiding Like a Mole and hunting for his arm; Zetsu and Tobi at Sasori's body, Tobi dropping Sasori's ring), 281",
+      "why": "The stored anchor has no list. Ch 281 is adapted whole: TV Tokyo's 「風影の帰還」 entry 「チヨの墓参りを済ませ、別れを惜しむ一同。照れるナルトは我愛羅に促され、別れの握手を交わす。…さらに木ノ葉では謎の少年サイをカカシ班に潜入させようという動きが——！？」 ↔ Narutopedia ch 281 'Word reaches Konoha of Gaara's rescue… Team 7 attends Chiyo's funeral… Naruto silently shakes hands with Gaara… Guy decides to carry him back… Tobi finds Deidara's ring… Back in Konoha, a boy named Sai is informed that he will be joining Team 7' (Kamui article ch 281 p 12; Sai ch 281 p 15; Deidara ch 281 p 16). en-WP ep 32 agrees beat for beat. Ch 282 is ep 33's.",
+      "sources": [
+        "https://naruto.fandom.com/wiki/Return_of_the_Kazekage",
+        "https://naruto.fandom.com/wiki/The_Road_to_Sasuke!!",
+        "https://naruto.fandom.com/wiki/Sai",
+        "http://web.archive.org/web/20071028133113/http://www.tv-tokyo.co.jp/anime/naruto/episodes.html",
+        "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1"
+      ]
+    }
+  ],
+  "type_corrections": [],
+  "structure": {
+    "notes": "IDENTITY FIRST (R20): the 15 rows 17-31 join on title + date to TV Tokyo's own 2007 back-number list (episodes.html, Wayback 2007-10-28: 237話 「我愛羅死す！」 2007年6月7日 … 248話 「蘇る獣たち」 2007年9月13日, then unnumbered entries to 「継がれゆくもの」 2007年10月18日 and 「風影の帰還」 2007年10月25日; the 1-hour special 「カカシ開眼！」/「瞬間の美学」 both 2007年9月27日; 242話/243話 both 2007年8月2日) and to en-WP's season-1 table. Every stored air date in the ask matches TV Tokyo (17: 06-07 … 31: 10-18); repairs carry no date. THE SEAM 16/17 (for comparison with naruto-shippuden-w1a.json): I read ROW 16 as ending INSIDE ch 261 — it adapts ch 260's close (the body doubles' aftermath; TV Tokyo 236話 「倒された鬼鮫とイタチは『象転の術』によって姿と能力を模されたまったくの別人だった」), ch 261 up to Chiyo's jinchūriki lecture and Sakura's tears, and a ch-266 GRAFT pulled forward (the Suna council on a new Kazekage and the Third's lost body — Narutopedia ep 16; en-WP ep 16 'in the Hidden Sand, the advisory council argues about Yura and his loyalty and also about the change in Kazekage position'; Narutopedia ch 266 opening; Third Kazekage article ch 266 p 11). Its END is 261 under A4 (the 266 council is relocated, not running order); ROW 17 STARTS on 261 (the extraction's completion = Gaara's death, ch 261's closing pages). Ch 261 is split 16/17 on both field lineages (16: '261' in 2009, '260, 261, 266' after Ara213 2026-11-03; 17: '261, 262'). THE UPPER FENCE (ep 32 → 281): CONFIRMED as END and ENRICHED (repairs): ep 32 opens on ch 280's last third (Deidara surfacing by Hiding Like a Mole, Deidara article ch 280 p 16; Tobi with Sasori's ring, Tobi article ch 280 p 20) and adapts ch 281 whole (Kakashi carried by Guy, Kamui article ch 281 p 12; Sai named, Sai article ch 281 p 15; the 'Buddha loses patience' line, Deidara article ch 281 p 16). ch 282 is ep 33's (Narutopedia ep 33 '282, 283'). COVERAGE BY CHAPTER (rows 17-32): 261 = 16/17; 262 = 17/18 (intra-chapter reorder); 263 = 18/19; 264 = 19 (re-told at 20's open); 265 = 20; 266 = 16 (council, pp ~1-11) / 20 (≈pp 12-14) / 21 (pp ~15-18+); 267 = 21/22; 268 = 22/23; 269 = 23 (last pages possibly 24); 270 = 21 (colour page / p 4) / 22 (loose chase cut-in) / 24 (mainline) / 25 (close); 271 = 25/26; 272-273 = 26; 274 = 27; 275 = 27 (+ the collapse beat in filler 28); 276 = 27 (panel) / 28 filler (opening resolve) / 29; 277 = 29/30; 278 = 30 (closing panel re-shown in 31); 279 = 31; 280 = 31/32; 281 = 32. No chapter in 261-281 is left unadapted. ROW 28 (outside the ask): nothing read refutes the stored FILLER + partial{275-276}: the episode's job is the Team Guy clone fights (Narutopedia ep 28 trivia: 'only the start and end of Team Guy's fights against their clones are seen in the manga'), and its two source beats — Chiyo's collapse (ch 275's close) and Naruto's 'I'll find a way' (ch 276's opening) — are exactly the pages rows 27 and 29 leave out. TYPES: the mixed rows 17, 18, 19, 24, 25 are AFL's; this is a mapping ask and they are not re-examined. The anime-original material seen while mapping is listed in the divergence annotations (Team Guy's clone-fight cut-ins in 19/22/24, Chiyo's Sasori reverie and Kankurō's shattering photo in 17, Ebizō's Third-Kazekage tale in 21, Deidara's cricket bombs and Kakashi's shadow-clone decoy in 25). SOURCE DEFECTS: TV Tokyo's 242話 (ep 22) entry reprints 241話's text verbatim; Narutopedia's chapters= fields for this run were re-edited in Oct-Dec 2026 by two editors without summaries (Ara213, Jiner455) — the additions mostly check out on content (16←266, 21←270, 26←271) but 19←265, 26←275 and 27←276 have no content leg."
+  },
+  "flags_for_sean": [
+    "A10 PAGE-COUNT QUESTION (no ruling needed unless you want the stricter reading): three STARTs rest on a leading share whose size is bracketed by Narutopedia's page refs, never counted — ep 21 ← ch 266 (the unmasking and the Third Kazekage, between the p-11 and p-17/18 refs), ep 22 ← ch 267 (the gas escape and the Mother and Father, after the pp-15-16 ref), ep 25 ← ch 270 (the antidote explanation). I applied the Dai convention (unquantified is not small) and gave each the leading chapter; if a page count ever showed ≤5 pages, A10 would move them to 267 / 268 / 271. No manga page source was reachable for this run (MangaDex's Naruto entry has no English feed; MangaPlus carries only the first and last chapters).",
+    "NARUTOPEDIA FIELD RE-EDITS (2026-10-27 to 2026-12-04, editors Ara213 and Jiner455, no summaries) changed the chapters= field on eps 16, 19, 20, 21, 22, 24, 26, 27, 28, 31 away from the 2009 values that animefillerguide still prints. Content confirms 16←266, 21←270, 26←271 and the 24←269 removal; it does not locate 19←265, 26←275 or 27←276, and 20←266 / 31←278 are a ≤5-page tail and a re-shown panel. Any later verdict counting 'Narutopedia + AFG' as two sources on this run is counting one 2009 lineage against one 2026 editor."
+  ]
+}

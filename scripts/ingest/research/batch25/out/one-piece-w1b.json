@@ -1,0 +1,494 @@
+{
+ "series_id": "one-piece",
+ "summary": "All fourteen One Piece 'not mapped' rows take anchors (13 high, 1 medium): 616 → 690, 648 → 718, 657 → 725 (mixed, A47 holds the 726 tail), 675 → 742 [741], 702 → 763, 711 → 772 (medium; an un-cross-cut with relocated 769/770/771/780 pages), 714 → 774, 715 → 775, 745 → 800, 865 → 891, 871 → 896, 900 → 914, 1045 → 1022, 1109 → 1076 (rearranged: an un-cross-cut with ep 1108, END below 1108's 1077 by design). Zero anchor_hostile entries, zero retypes. Fence repairs: ep 899's stored END 915 is wrong (it adapts ch 913 p.11-17 only; ch 915 first airs in ep 901) → 913; ep 746's stored 800 is wrong (ep 746 is ch 801; ch 800 is ep 745) → 801; ep 1108's bare '1075-1077' → page-qualified; ep 649 START 718 → 719 under A10. Sources: OPwiki's per-episode 'Umgesetzte Kapitel' for every row, Toei's own synopses for 648-746, onepiece.fandom's infobox fields (616/648/657), chapter summaries and Qref citations. continue_points empty (batch 25).",
+ "anchors": [
+  {
+   "episode": 616,
+   "end_chapter": 690,
+   "start_chapter": 690,
+   "chapters_adapted": "690, 693 (p.1-2, fragment: the color-spread image of the New World's key figures reused under Law's declaration; ch 693 is adapted by ep 619)",
+   "volume": 69,
+   "confidence": "high",
+   "why": "NEW ANCHOR. Ep 616 adapts ch 690 「SAD」 end to end: Caesar's fist-imprinted face and second punch, the crew / G-5 / children running from Shinokuni toward Building R, Usopp stumbling into the room of Caesar's men, Vergo beating Smoker while Smoker slips Law his heart back, Law slicing Vergo, the SAD room and the mountain, and Law's 'gears of the New World' declaration to Doflamingo — the fandom's ch-690 summary matches the fandom's ep-616 summary beat for beat. Two page maps: onepiece.fandom's ep-616 infobox 'chapter = [[Chapter 690]] (p. 2-19) <br/>[[Chapter 693]] (p. 1-2)' and OPwiki's 'Umgesetzte Kapitel: Kapitel 690'. The two differ only on the ch-693 fragment, which the fandom's own Anime Notes explain: 'The key figures from the New World are shown the same way as on the cover of [[Chapter 693]]' — ch 693's pp.1-2 are a COLOR SPREAD (the fandom's ch-693 Cover Page: the Straw Hats, Law, Kin'emon, Momonosuke … with images of Charlotte Linlin and others behind), i.e. a non-story image borrowed for the montage, never a position. Fence: ep 615 → 689 (OPwiki: Kapitel 689), ep 617 → 692 [691] (OPwiki: Kapitel 691, 692 S.2-5). END 690 = START 690, volume 69 (679-690).",
+   "sources": [
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_616",
+    "https://opwiki.org/wiki/Episode_616",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_690",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_693",
+    "https://opwiki.org/wiki/Episode_615",
+    "https://opwiki.org/wiki/Episode_617"
+   ]
+  },
+  {
+   "episode": 648,
+   "end_chapter": 718,
+   "start_chapter": 718,
+   "chapters_adapted": "718 (p.2-18), 726 (p.15, fragment: the illustration of the Donquixote Family's oppression of the dwarves, shown early; the page is adapted in place by ep 658)",
+   "volume": 72,
+   "confidence": "high",
+   "why": "NEW ANCHOR. Both wikis print the same map: onepiece.fandom ep-648 'chapter = [[Chapter 718]] (p. 2-18) <br />[[Chapter 726]] (p. 15)' and OPwiki 'Kapitel 718 (S. 2-18) Kapitel 726 (S. 15)'. Independent content lineage: Toei's synopsis for 第648話 — the dwarves' insect squadrons at the airport, Gancho's 'about 900 years ago', Franky taken for a toy under the sunflower field and welcomed by the one-legged soldier's unit, Zoro watching the Colosseum broadcast, Luffy vs Chinjao, Law escaping Doflamingo with Caesar, Nami's Clima-Tact turned to art by Giolla — is ch 718 「Riku Royal Army on the Flower Hill」 and its neighbours' strands. The ch-726 page is explained by the fandom's Anime Notes: 'The illustration of the dwarves' oppression by the Donquixote Family is shown when Gancho first mentions the dwarves' history … In the manga, that illustration was shown … at the hidden base in the Flower Field' — a relocated single image; ep 658's own field ('726 (p. 3-11, 14-19)') animates p.15 in place, so this is a duplicate-to-be, never a position. Fence: ep 647 → 717 (OPwiki 717 S.3-19), ep 649 → 718 (p.18-19) + 719. END 718 = START 718, volume 72 (712-721).",
+   "sources": [
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_648",
+    "https://opwiki.org/wiki/Episode_648",
+    "https://lineup.toei-anim.co.jp/ja/tv/onep/episode/648/",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_718",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_649",
+    "https://opwiki.org/wiki/Episode_649"
+   ]
+  },
+  {
+   "episode": 657,
+   "end_chapter": 725,
+   "start_chapter": 725,
+   "chapters_adapted": "725 (p.14-17), 726 (p.12-13, tail: Luffy's Gray Terminal reflection; A47 — ep 658 opens on ch 726), 727 (p.2, fragment: the Logan chase page; the chapter is adapted by ep 659), 731 (p.15, fragment: Luffy running into Bartolomeo, relocated forward; the chapter is adapted by ep 663)",
+   "volume": 73,
+   "confidence": "high",
+   "why": "NEW ANCHOR on a MIXED row (stored mixed, AFL mixed; the type is not in question here and is kept). Both wikis print the same four segments: fandom ep-657 'chapter = [[Chapter 725]] (p. 14-17)<br />[[Chapter 726]] (p. 12-13)<br />[[Chapter 727]] (p. 2)<br />[[Chapter 731]] (p. 15)' and OPwiki 'Kapitel 725 (S. 14-17) Kapitel 726 (S. 12-13) Kapitel 727 (S. 2) Kapitel 731 (S. 15)'. Toei's synopsis is the independent lineage and places every segment: Sai dropped into the underground pit with the Block-C losers (725's tail), Logan vs Rebecca (727 p.2: 'Rolling Logan is chasing her, knocking out other contestants'), the anime's extended fight with the female gladiator Acilia (the original share that makes the row mixed; the fandom's Anime Notes: 'In the manga, Rolling Logan was defeated by Hakuba. In the anime, Rebecca makes him fall out of the ring'), Luffy 'グレイターミナルを思い出していた' (= ch 726's 'Luffy immediately draws a parallel … to the Grey Terminal', p.12-13), and the closing beat where Bartolomeo runs into Luffy (= ch 731's 'Luffy … bumps into Bartolomeo and Bellamy', p.15). END: the furthest chapter in running order is 726, but its share is 2 pages trailing and the next anchored row, ep 658, STARTS on 726 ('726 (p. 3-11, 14-19)') — A47 holds the END at 725 and the tail stays in chapters_adapted with a `partial`. 727 p.2 and 731 p.15 are single relocated pages (A44 fragments), never a position. START 725 (ep 656 = 725 p.2-13, OPwiki). Volume 73 (722-731).",
+   "sources": [
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_657",
+    "https://opwiki.org/wiki/Episode_657",
+    "https://lineup.toei-anim.co.jp/ja/tv/onep/episode/657/",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_725",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_726",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_727",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_731",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_658",
+    "https://opwiki.org/wiki/Episode_656"
+   ]
+  },
+  {
+   "episode": 675,
+   "end_chapter": 742,
+   "start_chapter": 741,
+   "chapters_adapted": "741 (p.14-19), 742 (p.2-8)",
+   "volume": 74,
+   "confidence": "high",
+   "why": "NEW ANCHOR. OPwiki: 'Kapitel 741 (S. 14-19) Kapitel 742 (S. 2-8)'. Toei's synopsis is the content lineage: Usopp's blow on Trebol undone as he reassembles ('すぐさま復元され慌てふためく'), Violet telling the one-legged soldier that King Riku fought under a false name, then the whole Kyros flashback — the revenge, the 100 wins, the 1,000 and 3,000 wins, 'Ricky', captain of the guard, Scarlett, Rebecca, gloves, 'いつでもそばにいる', and the fire at the palace ten years ago. That is ch 741's last pages (the fandom's ch-741 summary: 'Meanwhile, Thunder Soldier reflects on his life as Kyros') and ch 742 「I'll Always Be By Your Side」's opening; the fandom's own reference index agrees independently of any episode field: the Kyros article cites '{{Qref|name=c742p2-3|chap=742|page=2-3|ep=675}}' and '{{Qref|name=c742|chap=742|ep=675|ep2=676}}' (ch 742 split across eps 675-676). START 741: the leading share of ch 741 is six pages (p.14-19), above A10's five-page sliver line, so it counts (ep 674 = 741 p.3-13 per OPwiki). END 742: the trailing share is seven pages (p.2-8), so A47 does not hold it back; ep 676 continues at 742 p.8-19 (OPwiki). Volume 74 (732-742).",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_675",
+    "https://lineup.toei-anim.co.jp/ja/tv/onep/episode/675/",
+    "https://onepiece.fandom.com/api.php?action=parse&page=Kyros&prop=wikitext&format=json",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_741",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_742",
+    "https://opwiki.org/wiki/Episode_674",
+    "https://opwiki.org/wiki/Episode_676"
+   ]
+  },
+  {
+   "episode": 702,
+   "end_chapter": 763,
+   "start_chapter": 763,
+   "chapters_adapted": "763",
+   "volume": 76,
+   "confidence": "high",
+   "why": "NEW ANCHOR. OPwiki: 'Kapitel 763 (S. 2-17)' — the whole chapter after its cover. Toei's synopsis is ch 763 「Declaration of Humanity」 scene for scene against the fandom's ch-763 summary: Doflamingo's nightmare of being hung from a wall with his father and brother, woken by a Den Den Mushi; Homing renouncing Mary Geoise 33 years ago and moving the family to a non-member country in the north; the mob burning the house, the mother's death; Law formally inducted and promised a place as right hand in ten years, Corazon covering for him; two years later Law telling Buffalo and Baby 5 his full name 'Trafalgar D. Water Law' and Corazon dragging him away and SPEAKING to warn him. Fence: ep 701 → 762 (OPwiki 762 S.2-17), ep 703 → 764 (OPwiki 764 S.2-19). END = START 763, volume 76 (753-763).",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_702",
+    "https://lineup.toei-anim.co.jp/ja/tv/onep/episode/702/",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_763",
+    "https://opwiki.org/wiki/Episode_701",
+    "https://opwiki.org/wiki/Episode_703"
+   ]
+  },
+  {
+   "episode": 711,
+   "end_chapter": 772,
+   "start_chapter": 772,
+   "chapters_adapted": "769 (p.17, fragment: a Bellamy page; ch 769 is adapted by eps 708-709), 770 (p.2-3, fragment: Bellamy's Haki punch; OPwiki lists the same pages on ep 710), 771 (p.3-4, tail: Zoro, Pica and Elizabello; ep 710 adapts the chapter), 772 (p.3-8), 780 (p.2-3, relocated: the Doflamingo-Trebol beating of Law, moved into chronological order; ch 780 is adapted by ep 721)",
+   "volume": 77,
+   "confidence": "medium",
+   "why": "NEW ANCHOR, an un-cross-cut row. OPwiki: 'Kapitel 769 (S. 17) Kapitel 770 (S. 2-3) Kapitel 771 (S. 3-4) Kapitel 772 (S. 3-8) Kapitel 780 (S. 2-3)'; the fandom's ch-771 page independently gives 'anime = [[Episode 710]] (p. 5-19)<br />[[Episode 711]] (p. 2-4)'. Toei's synopsis places each strand: Zoro vs Pica with Elizabello's offer (771), Diamante vs Kyros and Kyros refusing to let Rebecca hold a sword again (772: 'Kyros continues his fight with Diamante while refusing to allow his daughter to fight ever again'), Bellamy's last charge and the Haki punch into Luffy's belly (769-770; the fandom's ep-711 Anime Notes: 'In the manga, Luffy just coughed up some blood'), Doflamingo and Trebol stamping on Law and the Counter Shock (ch 780's opening flashback, 'Previously, Doflamingo and Trebol overwhelmed Law', told here in chronological order), Gladius blowing up the ground while Bartolomeo refuses Cavendish his barrier (772). START 772 under A10: the shares of 769, 770 and 771 are 1-3 pages each, below the five-page line. END 772 (six pages, p.3-8; ep 712 takes p.9-15 per OPwiki). Ch 780's pages are relocated, never the END (A4: running order). Medium because only OPwiki sizes the 769/770 pages and its 770 p.2-3 also sits on ep 710 (either a reprise or one wiki's double count). Volume 77 (764-775).",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_711",
+    "https://lineup.toei-anim.co.jp/ja/tv/onep/episode/711/",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_771",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_772",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_780",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_711",
+    "https://opwiki.org/wiki/Episode_710",
+    "https://opwiki.org/wiki/Episode_712"
+   ]
+  },
+  {
+   "episode": 714,
+   "end_chapter": 774,
+   "start_chapter": 774,
+   "chapters_adapted": "774 (p.2-15), 779 (p.12-13, relocated fragment: Luffy and Bellamy, pulled into the episode's running Bellamy strand; ch 779 is adapted by ep 720)",
+   "volume": 77,
+   "confidence": "high",
+   "why": "NEW ANCHOR. OPwiki: 'Kapitel 774 (S. 2-15) Kapitel 779 (S. 12-13)'. Toei's synopsis is ch 774 「Leo, Chief of the Tontatta Tribe Warriors」 against the fandom's ch-774 summary: Robin catching Rebecca from Diamante's blade so Kyros can turn on Diamante, the executives carried into the palace chapel, Giolla forcing Mansherry and discovering her tears heal, Leo and Kabu breaking in, Kabu's Beetle Upper scattering the executives, Leo stitching Giolla down and rescuing the princess; plus the Bellamy beat ('たとえ死んだとしても、ルフィを倒せばドフラミンゴの記憶に残るかもしれない') that OPwiki books to ch 779 p.12-13 — the pages where the manga reveals how Luffy ended the Bellamy fight, relocated forward. Fence: ep 713 → 773 (OPwiki 773 S.6-17), ep 715 opens on ch 775. END = START 774, volume 77.",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_714",
+    "https://lineup.toei-anim.co.jp/ja/tv/onep/episode/714/",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_774",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_779",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_714",
+    "https://opwiki.org/wiki/Episode_713"
+   ]
+  },
+  {
+   "episode": 715,
+   "end_chapter": 775,
+   "start_chapter": 775,
+   "chapters_adapted": "775 (p.3-17), 779 (p.13, relocated fragment: one Luffy-Bellamy page; ch 779 is adapted by ep 720)",
+   "volume": 77,
+   "confidence": "high",
+   "why": "NEW ANCHOR. OPwiki: 'Kapitel 775 (S. 3-17) Kapitel 779 (S. 13)'. Toei's synopsis is ch 775 「To Russian With Love」 against the fandom's ch-775 summary: Leo carrying Mansherry out, Giolla failing to warn Doflamingo that the Chiyu Chiyu back-up plan for the factory is gone, Franky and Señor Pink trading the same move, Señor's ultimate attack and Franky standing up, then Señor's past — Russian, the lie about being a banker, Gimlet's death, the landslide, the bonnet. The fandom's ep-715 Short Summary repeats ch 775's short summary nearly word for word. The Luffy-Bellamy page (779 p.13) is a relocated fragment. Fence: ep 716 = 775 (p.17-19) + 776 (p.2-14) per OPwiki, so the chapter's last pages fall to ep 716; END = START 775, volume 77 (764-775).",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_715",
+    "https://lineup.toei-anim.co.jp/ja/tv/onep/episode/715/",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_775",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_715",
+    "https://opwiki.org/wiki/Episode_716"
+   ]
+  },
+  {
+   "episode": 745,
+   "end_chapter": 800,
+   "start_chapter": 800,
+   "chapters_adapted": "800",
+   "volume": 80,
+   "confidence": "high",
+   "why": "NEW ANCHOR. OPwiki: 'Umgesetzte Kapitel: Kapitel 800'. Toei's synopsis is ch 800 「Sons' Cups」 (the episode's title is the chapter's title, and the content agrees): Luffy refusing the sake cups, the pirates who lost their deals with Doflamingo massing to attack, Bartolomeo's oath, Fujitora's rubble wiping out their fleet, the seven captains drinking one-sidedly, the banquet, Rebecca and Kyros watching from the flower field, Fujitora apologising and being overheard by Sengoku. Fence: ep 744 = 799 (S.7-17) per OPwiki (stored 744 → 799 agrees); the stored ep 746 → 800 is WRONG and is repaired in this verdict to 801 (see repairs) — with or without that repair this END sits in running order. Volume 80 (796-806).",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_745",
+    "https://lineup.toei-anim.co.jp/ja/tv/onep/episode/745/",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_800",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_745",
+    "https://opwiki.org/wiki/Episode_744"
+   ]
+  },
+  {
+   "episode": 865,
+   "end_chapter": 891,
+   "start_chapter": 891,
+   "chapters_adapted": "890 (p.18-19, tail: Nami's capture of Zeus and Big Mom rising again), 891 (p.2-11)",
+   "volume": 89,
+   "confidence": "high",
+   "why": "NEW ANCHOR. OPwiki: 'Kapitel 890 (S. 18-19) Kapitel 891 (S. 2-11)'. Toei's lineup site has no page for this episode (it redirects to its home page), so the content lineage is the fandom's ep-865 summary against the fandom's chapter summaries: Flampe watching and sending her men at Luffy, Luffy overpowered by Katakuri but getting up, 'Remembering Rayleigh's training, Luffy is beginning to see into the future' = ch 891 「They Believe in Me」 ('trying to strengthen his Observation Haki'); 'the Straw Hats manage to capture Zeus, but Big Mom continues pursuing' = ch 890's last pages ('Nami then captures Zeus, but a weakened Big Mom prepares to attack again') + ch 891's Prometheus threat. START 891 under A10: the leading ch-890 share is two pages. END 891 (p.2-11; ep 866 continues at p.12-17 per OPwiki, stored 866 START 891 agrees). Fence: ep 864 → 890 (OPwiki 890 S.5-18). Volume 89 (890-900).",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_865",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_865",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_890",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_891",
+    "https://opwiki.org/wiki/Episode_864",
+    "https://opwiki.org/wiki/Episode_866"
+   ]
+  },
+  {
+   "episode": 871,
+   "end_chapter": 896,
+   "start_chapter": 896,
+   "chapters_adapted": "896",
+   "volume": 89,
+   "confidence": "high",
+   "why": "NEW ANCHOR. OPwiki: 'Umgesetzte Kapitel: Kapitel 896'. Content lineage (Toei's lineup site has no page for 871): the fandom's ep-871 summary — the Fire Tank Pirates and the wedding cake racing Big Mom, the Straw Hats nearing Cacao Island, Sanji and Pudding's last moments, Luffy winning in the Mirro-World, Brûlée's escape and Pekoms arriving with her recaptured to honour Pedro — is the fandom's ch-896 「The Last Request」 summary point for point. Fence: ep 870 = 895 and ep 872 = 897 per OPwiki (both agree with the stored rows). END = START 896, volume 89.",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_871",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_871",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_896",
+    "https://opwiki.org/wiki/Episode_870",
+    "https://opwiki.org/wiki/Episode_872"
+   ]
+  },
+  {
+   "episode": 900,
+   "end_chapter": 914,
+   "start_chapter": 914,
+   "chapters_adapted": "914 (p.2-13)",
+   "volume": 91,
+   "confidence": "high",
+   "why": "NEW ANCHOR, and the reason ep 899's stored END is repaired (see repairs). OPwiki: 'Kapitel 914 (S. 2 - 13)'. Content lineage: the fandom's ep-900 summary ('Luffy and Tsuru give the tea to Tama, who immediately feels better. They also feed her … However, they are attacked by Batman, a SMILE user, and Tama is kidnapped by Gazelleman') is ch 914 「Okobore Town」 (the fandom's ch-914 summary: the herbal tea, the oshiruko, 'the best day of her life', Tsuru's account of Wano, Batman's arrow, Gazelleman taking Tama); the episode's own title (fandom Kanji field 「最高の日 お玉初めてのおしるこ」) is that chapter's beat. Toei's lineup site has no page for 900. Ep 901 = 914 (p.13-17) + 915 (p.2-7) per OPwiki, so the chapter's last pages fall to ep 901 and its stored START 915 stands under A10 (a five-page leading share). Volume 91 (the boundary table: v91 = 911-921).",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_900",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_900",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_914",
+    "https://opwiki.org/wiki/Episode_901",
+    "https://opwiki.org/wiki/Episode_899"
+   ]
+  },
+  {
+   "episode": 1045,
+   "end_chapter": 1022,
+   "start_chapter": 1022,
+   "chapters_adapted": "1022 (p.2-14)",
+   "volume": 101,
+   "confidence": "high",
+   "why": "NEW ANCHOR. OPwiki: 'Kapitel 1022 (S. 2 - 14)'. Content lineage (Toei's lineup site has no page for 1045): the fandom's ep-1045 summary — 'Raizo battles Fukurokuju, Killer battles Hawkins, Sanji battles both King and Queen and Nekomamushi enters battle with Perospero. After Sanji is defeated, King pursues Zoro while he is still incapacitated' — is the fandom's ch-1022 「The Stars Take the Stage」 summary in its own order (Raizo/Fukurokuju, Killer vs Hawkins' doll tied to Kid, King and Queen on the Live Floor, Perospero's candy arrow and Nekomamushi, the samurai confronted by King); the fandom's Anime Notes compare the episode to that chapter's panels (the removed targeting image of Perospero's arrow). Fence: ep 1044 = 1021 (S.5-17), ep 1046 = 1022 (S.14-17) + 1023 (S.2-10) per OPwiki. END = START 1022, volume 101 (1016-1025).",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_1045",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_1045",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_1022",
+    "https://opwiki.org/wiki/Episode_1044",
+    "https://opwiki.org/wiki/Episode_1046"
+   ]
+  },
+  {
+   "episode": 1109,
+   "end_chapter": 1076,
+   "start_chapter": 1076,
+   "chapters_adapted": "1076 (p.4-9, 12-17)",
+   "volume": 106,
+   "confidence": "high",
+   "why": "NEW ANCHOR, an un-cross-cut: END 1076 sits BELOW ep 1108's stored END 1077 by design — deliver with the `rearranged` annotation, not a fence repair. OPwiki: 'Kapitel 1076 (S. 4 - 9, 12 - 17)' for ep 1109 and 'Kapitel 1075 (S. 10 - 15) Kapitel 1076 (S. 3 - 4, 10 - 11) Kapitel 1077 (S. 2 - 3)' for ep 1108 — the two rows partition ch 1076 between them, and ep 1108 reaches two pages ahead into ch 1077 before ep 1109 returns. Content lineage: the fandom's ep-1109 summary (Zoro naming S-Hawk's Supa Supa power, Luffy and Shaka freeing Lucci and Kaku, the paired attacks on S-Bear and S-Hawk; Shanks at an Elbaph bar, the Kid Pirates' approach, the Road Poneglyph wager) is the fandom's ch-1076 「Old Friends」 summary ('Luffy reluctantly agrees to free Lucci and Kaku … on Elbaph, the Red Hair Pirates … confront the Kid Pirates to demand their copies of the Road Poneglyph'); the episode's title (fandom Kanji field 「苦渋の決断！異色の共闘戦線！」) is that beat. Ep 1108's fandom summary independently carries the 1076 p.10-11 and 1077 p.2-3 strands (Vegapunk sealed in a tube with the Cipher Pol agents; Sentomaru warning the Fabriophase civilians). Ep 1110 = 1077 (S.4-17) per OPwiki. Volume 106 (1066-1076).",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_1109",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_1109",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_1076",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_1108",
+    "https://opwiki.org/wiki/Episode_1108",
+    "https://opwiki.org/wiki/Episode_1110"
+   ]
+  }
+ ],
+ "continue_points": [],
+ "anchor_hostile": [],
+ "annotations": [
+  {
+   "episodes": [
+    616
+   ],
+   "kind": "graft",
+   "chapters": "693 (p.1-2)",
+   "note": "weight: sliver — because it is a color-spread IMAGE, not a scene: the montage of the New World's key figures under Law's declaration copies ch 693's cover spread (the fandom's ep-616 Anime Notes: 'The key figures from the New World are shown the same way as on the cover of [[Chapter 693]] … Doflamingo and [[Charlotte Linlin]] were shown with the image from Chapter 690'). A cover carries no story and no position (A44); ch 693's story is adapted by ep 619. First-time use of the image, not of the chapter's pages.",
+   "sources": [
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_616",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_693"
+   ]
+  },
+  {
+   "episodes": [
+    648
+   ],
+   "kind": "graft",
+   "chapters": "726 (p.15)",
+   "note": "weight: sliver — because it is one illustration moved forward: the drawing of the Donquixote Family's oppression of the dwarves, shown when Gancho first mentions the 900-year history (fandom Anime Notes: 'In the manga, that illustration was shown when Gancho explains the past history in more detail after the rendezvous with Thunder Soldier'). Ep 658 animates ch 726 p.3-11 and 14-19 in place (both wikis), so the page is a DUPLICATE once ep 658 airs; it never moves position.",
+   "sources": [
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_648",
+    "https://opwiki.org/wiki/Episode_648",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_658"
+   ]
+  },
+  {
+   "episodes": [
+    657
+   ],
+   "kind": "partial",
+   "chapters": "726 (p.12-13)",
+   "note": "weight: sliver — because it is a two-page reflective beat (Luffy watching Rebecca and drawing the parallel to the Gray Terminal: the fandom's ch-726 summary; Toei: 'グレイターミナルを思い出していた'). NEW and sole (ep 658 takes 726 p.3-11, 14-19), but it is A47's shape: a ≤5-page trailing scrap of ch 726 when the next anchored row, ep 658, starts on 726, so the END stays 725 and the pages stay in chapters_adapted.",
+   "sources": [
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_657",
+    "https://opwiki.org/wiki/Episode_657",
+    "https://lineup.toei-anim.co.jp/ja/tv/onep/episode/657/",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_726"
+   ]
+  },
+  {
+   "episodes": [
+    657
+   ],
+   "kind": "graft",
+   "chapters": "727 (p.2), 731 (p.15)",
+   "note": "weight: sliver — because each is a single page pulled out of order into the episode's anime-extended Logan vs Rebecca fight: 727 p.2 is Logan chasing Rebecca through the crowd of contestants (the rest of ch 727 is ep 659's), 731 p.15 is Luffy bumping into Bartolomeo as he looks for a way out (the fandom's ch-731 summary; Toei's last line: 'ルフィと鉢合わせになって'), placed here four chapters early; ch 731 is adapted by ep 663. Both are first-time pages of those chapters; neither carries a position (A44).",
+   "sources": [
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_657",
+    "https://opwiki.org/wiki/Episode_657",
+    "https://lineup.toei-anim.co.jp/ja/tv/onep/episode/657/",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_727",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_731"
+   ]
+  },
+  {
+   "episodes": [
+    657
+   ],
+   "kind": "divergence",
+   "chapters": "725-727",
+   "note": "The original share that keeps the row MIXED (stored, AFL): the anime extends the Block D fight with the gladiator Acilia rescuing Rebecca from Logan's hold and Rebecca throwing Logan out of the ring; the fandom's Anime Notes: 'In the manga, Rolling Logan was defeated by Hakuba. In the anime, Rebecca makes him fall out of the ring.' Toei's synopsis gives the fight two of its four paragraphs. Type not re-opened (not in the ask).",
+   "sources": [
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_657",
+    "https://lineup.toei-anim.co.jp/ja/tv/onep/episode/657/"
+   ]
+  },
+  {
+   "episodes": [
+    711
+   ],
+   "kind": "rearranged",
+   "chapters": "769 (p.17), 770 (p.2-3), 771 (p.3-4), 772 (p.3-8), 780 (p.2-3)",
+   "note": "weight: the 772 share is significant (Kyros vs Diamante, Gladius' explosion — the row's anchor); the rest are slivers. Oda cross-cuts the King's Plateau fights a few pages at a time across chs 769-780; Toei regroups them per fight, so this episode takes the next pages of each strand: a Bellamy page of 769 and two of 770 (both chapters are adapted by eps 708-710), the Zoro/Pica/Elizabello pages of 771 (the fandom's ch-771 page: 'Episode 710 (p. 5-19), Episode 711 (p. 2-4)'), and ch 780's opening FLASHBACK — 'Previously, Doflamingo and Trebol overwhelmed Law' (fandom ch-780 summary) — told here in chronological order nine chapters early; ch 780 is adapted in running order by ep 721. The relocated 780 pages are never the END (A4).",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_711",
+    "https://lineup.toei-anim.co.jp/ja/tv/onep/episode/711/",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_771",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_780"
+   ]
+  },
+  {
+   "episodes": [
+    714,
+    715
+   ],
+   "kind": "rearranged",
+   "chapters": "779 (p.12-13)",
+   "note": "weight: sliver — because these are the Luffy-Bellamy pages of ch 779 (the manga reveals, after Pica's defeat, how Luffy ended the Bellamy fight with one blow) pulled forward into the episodes' running Bellamy strand: OPwiki books 779 p.12-13 to ep 714 and 779 p.13 to ep 715. Ch 779 is adapted in running order by ep 720 (stored 720 → 779). Never a position.",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_714",
+    "https://opwiki.org/wiki/Episode_715",
+    "https://lineup.toei-anim.co.jp/ja/tv/onep/episode/714/",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_779"
+   ]
+  },
+  {
+   "episodes": [
+    1108,
+    1109
+   ],
+   "kind": "rearranged",
+   "chapters": "1076 (p.3-4, 10-11 in ep 1108; p.4-9, 12-17 in ep 1109), 1077 (p.2-3 in ep 1108)",
+   "note": "weight: significant — because ch 1076 is ep 1109's whole content. THE UN-CROSS-CUT (the bleach 152-159 shape): ep 1108 runs 1075 p.10-15, then 1076's S-Hawk and Vegapunk-in-the-tube pages, then 1077's opening (Sentomaru warning the Fabriophase); ep 1109 goes BACK for the rest of 1076 (the Lucci/Kaku alliance and Elbaph). One END regression (1109's 1076 below 1108's 1077), both rows `rearranged`. Every page is NEW; nothing is re-shown (OPwiki's maps partition 1076 with a one-page overlap at p.4). Ep 1110 resumes at 1077 p.4.",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_1108",
+    "https://opwiki.org/wiki/Episode_1109",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_1108",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_1109",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_1076",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_1077"
+   ]
+  },
+  {
+   "episodes": [
+    899
+   ],
+   "kind": "divergence",
+   "chapters": "913",
+   "note": "The studio stages, inside ch 913's Okobore Town scene, a beat the manga only REPORTS two chapters later: Zoro scaring Urashima away from the teahouse (the fandom's ep-899 Anime Notes: 'Zoro intimidating Urashima is shown. In the manga, it was only mentioned'; ch 915: Urashima 'having left her at Okobore Town due to fearing Zoro's aura'). A back-fill of a mention, not an adaptation of ch 915's pages — the likely origin of the stored '915' on this row (see repairs). Also anime-added: Kaido resting on Onigashima.",
+   "sources": [
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_899",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_915",
+    "https://opwiki.org/wiki/Episode_899"
+   ]
+  }
+ ],
+ "repairs": [
+  {
+   "episode": 899,
+   "target": "anchor",
+   "field": "anchor.end_chapter",
+   "old": "915",
+   "new": "913",
+   "why": "THE FORK IS NOT A PREMISE — the stored ep 899 row is the error, not ep 901. Stored: 'ep899→915 [913] {913, 915} v91 (afg)'. OPwiki books ep 899 to 'Kapitel 913 (S. 11 - 17)' and nothing else; ep 898 to 913 (S.2-10); ep 900 to 914 (S.2-13); ep 901 to 914 (S.13-17) + 915 (S.2-7); ep 902 to 915 (S.8-17) + 916 (S.3-6) — so ch 915's pages first air in ep 901. The fandom's ep-899 summary is ch 913's second half beat for beat (the Reverse Hierophant straw monster, Zoro's 'Nigiri: Toro Samon', Hawkins redirecting damage, the Hierophant card, Tsuru hiding in Komachiyo's tail, the teahouse, Urashima harassing a waitress, Bepo watching) and contains nothing of ch 915 (Bakura Town, Holed'em, the sumo tournament). The '915' is AFG's reading-position conversion meeting a back-filled beat: the fandom's Anime Notes say Zoro intimidating Urashima 'is shown. In the manga, it was only mentioned' — mentioned in ch 915 ('having left her at Okobore Town due to fearing Zoro's aura'). With END 913 the run reads 898 → 913, 899 → 913, 900 → 914, 901 → 915 in order and the stored 'continue 914/hole' note disappears. P8: the row is afg-tier; the repair must land at the manual tier or AFG's next re-derive restores 915.",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_899",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_899",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_913",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_915",
+    "https://opwiki.org/wiki/Episode_900",
+    "https://opwiki.org/wiki/Episode_901"
+   ]
+  },
+  {
+   "episode": 899,
+   "target": "anchor",
+   "field": "anchor.chapters_adapted",
+   "old": "913, 915",
+   "new": "913 (p.11-17)",
+   "why": "Same evidence as the END repair: ep 899 adapts ch 913 pp.11-17 only (OPwiki), ep 898 having taken pp.2-10; ch 915 is first animated in ep 901. The back-filled Urashima beat is carried by the `divergence{913}` annotation in this verdict instead of a chapter claim.",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_899",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_899",
+    "https://opwiki.org/wiki/Episode_898"
+   ]
+  },
+  {
+   "episode": 746,
+   "target": "anchor",
+   "field": "anchor.end_chapter",
+   "old": "800",
+   "new": "801",
+   "why": "Stored 'ep746→800 [800] {800} v80 (afg)' gives ep 746 the chapter ep 745 adapts. Three witnesses put ep 746 on ch 801 「Opening Speech」: OPwiki 'Umgesetzte Kapitel: Kapitel 801'; Toei's synopsis for 第746話 (the CP investigating the weapons stolen from the underground port, King Riku revealing the dwarves, Doflamingo in Seastone chains telling Tsuru of the coming war for the vacant top, Jack waiting for a chance to free him, the Going Luffy-senpai, the new bounties with Sanji 'only alive'); the fandom's ch-801 summary is that list in the same order, and the fandom's ep-746 summary matches it. Ch 800 is ep 745's (OPwiki 'Kapitel 800'; Toei 745 = the sake cups, Fujitora's rubble, the banquet). Eps 747-750 are filler and ep 751 → 802, so the repair closes the run 744 → 799, 745 → 800, 746 → 801, 751 → 802. P8: manual tier, or AFG's re-derive restores 800.",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_746",
+    "https://lineup.toei-anim.co.jp/ja/tv/onep/episode/746/",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_801",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_746",
+    "https://opwiki.org/wiki/Episode_745",
+    "https://lineup.toei-anim.co.jp/ja/tv/onep/episode/745/"
+   ]
+  },
+  {
+   "episode": 746,
+   "target": "anchor",
+   "field": "anchor.start_chapter",
+   "old": "800",
+   "new": "801",
+   "why": "Same evidence: ep 746 opens on ch 801 (Toei: Law alone looking back at Dressrosa, then the CP in Dressrosa) and takes nothing of ch 800.",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_746",
+    "https://lineup.toei-anim.co.jp/ja/tv/onep/episode/746/"
+   ]
+  },
+  {
+   "episode": 746,
+   "target": "anchor",
+   "field": "anchor.chapters_adapted",
+   "old": "800",
+   "new": "801",
+   "why": "Same evidence: OPwiki 'Kapitel 801'; Toei's synopsis is ch 801 end to end.",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_746",
+    "https://lineup.toei-anim.co.jp/ja/tv/onep/episode/746/"
+   ]
+  },
+  {
+   "episode": 1108,
+   "target": "anchor",
+   "field": "anchor.chapters_adapted",
+   "old": "1075-1077",
+   "new": "1075 (p.10-15), 1076 (p.3-4, 10-11), 1077 (p.2-3)",
+   "why": "Not a position change — END 1077 and START 1075 stand. The bare range claims ep 1108 finishes all three chapters; it finishes none. OPwiki: 'Kapitel 1075 (S. 10 - 15) Kapitel 1076 (S. 3 - 4, 10 - 11) Kapitel 1077 (S. 2 - 3)'; the fandom's ep-1108 summary carries exactly those strands (S-Snake petrifying York and the Seraphim turning on the group = 1075; S-Hawk's Supa Supa attack and Vegapunk sealed in a tube with the Cipher Pol agents = 1076; Sentomaru warning the Fabriophase civilians = 1077's opening), and the fandom's Vegapunk/York article carries a Qref citation with chap = 1075, page = 7-11 and episodes 1107 and 1108 (ch 1075 split across 1107-1108). Ep 1109 takes 1076 p.4-9, 12-17 and ep 1110 takes 1077 p.4-17. With the page-qualified list the coverage walk sees 1076 and 1077 still open after ep 1108. P8: manual tier.",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_1108",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_1108",
+    "https://onepiece.fandom.com/api.php?action=parse&page=Vegapunk/York&prop=wikitext&format=json",
+    "https://opwiki.org/wiki/Episode_1109",
+    "https://opwiki.org/wiki/Episode_1110"
+   ]
+  },
+  {
+   "episode": 649,
+   "target": "anchor",
+   "field": "anchor.start_chapter",
+   "old": "718",
+   "new": "719",
+   "why": "A10: ep 649's leading share of ch 718 is two pages, under the five-page sliver line, so it never counts as the START. Both page maps agree: the fandom's ep-649 infobox 'chapter = [[Chapter 718]] (p. 18-19) <br />[[Chapter 719]] (p. 2-19)' and OPwiki 'Kapitel 718 (S. 18-19) Kapitel 719'. END 719 is unchanged. Lineage caveat: the two wikis' splits on eps 648/649/657 are identical, so they may be one editorship at page level; the content (ch 719 「Open, Chinjao」 = the episode's Luffy vs Chinjao finish) is not in doubt. Outside the ask (a fence row of ep 648); the apply may hold it.",
+   "sources": [
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_649",
+    "https://opwiki.org/wiki/Episode_649",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Chapter_719"
+   ]
+  },
+  {
+   "episode": 649,
+   "target": "anchor",
+   "field": "anchor.chapters_adapted",
+   "old": "718-719",
+   "new": "718 (p.18-19), 719",
+   "why": "Same maps: 718 is only touched (its pp.2-18 are ep 648's), 719 is adapted in full.",
+   "sources": [
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Episode_649",
+    "https://opwiki.org/wiki/Episode_649"
+   ]
+  }
+ ],
+ "type_corrections": [],
+ "structure": {
+  "note": "One Piece A2 gap rows 616-1109: all fourteen rows adapt numbered mainline chapters; nothing here is position-less. Two un-cross-cut shapes (711 with chs 769-780; 1108/1109 with chs 1076-1077) and three relocated fragment patterns (616's cover image, 648's illustration, 714/715's ch-779 pages). Two stored fence rows carried wrong values: ep 899 (END 915 → 913) and ep 746 (800 → 801)."
+ },
+ "flags_for_sean": [
+  "A10 START on two more fence rows rests on OPwiki alone, so it is flagged, not repaired: ep 716 is stored [START 775] but OPwiki gives '775 (S. 17-19) + 776 (S. 2-14)' — a three-page leading share, so A10 would make the START 776; ep 1046 is stored [START 1022] but OPwiki gives '1022 (S. 14 - 17) + 1023 (S. 2 - 10)' — a four-page share, START 1023. Neither fandom page carries a chapter field. A second page-level source (Toei's synopsis for 716 exists on lineup.toei-anim.co.jp; 1046 has none there) would settle them.",
+  "Page-split lineage: OPwiki and onepiece.fandom print IDENTICAL multi-segment splits on eps 648, 649 and 657, so at page level they may be one editorship (R3 counts lineages, not wikis). Every anchor here is made two-source by a content lineage instead — Toei's own synopsis (eps 648-746) or the fandom's episode summary matched beat by beat against the fandom's chapter summaries (616, 865, 871, 900, 1045, 1109). Page numbers in chapters_adapted are OPwiki's unless stated.",
+  "Toei's lineup site (lineup.toei-anim.co.jp/ja/tv/onep/episode/N/) serves synopses for eps 648-746 but answers 302 → its home page for 616 and for 865 onward — not a refusal, the pages do not exist there; the content lineage for those rows is the fandom's summaries.",
+  "Volume: ep 900's anchor ch 914 is volume 91 (911-921); the stored ep 901-905 rows already sit in v91."
+ ]
+}

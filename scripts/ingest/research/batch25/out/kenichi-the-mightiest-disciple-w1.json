@@ -1,0 +1,335 @@
+{
+ "series_id": "kenichi-the-mightiest-disciple",
+ "summary": "Rows 40-50 (the 2006 TV series' last eleven episodes) anchored, all eleven: 40 → 114 [113], 41 → 116 [115], 42 → 119 [117], 43 → 122 [119], 44 → 125 [123], 45 → 128 [126], 46 → 131 [129], 47 → 134 [132], 48 → 137 [135], 49 → 140 [138], 50 → 143 [141]; no anchor_hostile, no retype (all CONFIRMED canon). The TV series skipped 106-109 (later OAD 5 = ep 55, confirming the stored note) AND 111-112 (the father's visit, never adapted); ch 110 is split between eps 40 and 41 and ch 119 between 42 and 43. One date repair (ep 50 2007-09-29 → 2007-09-30). Fences hold (ep 39 END 105; ep 51 START 144).",
+ "anchors": [
+  {
+   "episode": 40,
+   "end_chapter": 114,
+   "start_chapter": 113,
+   "chapters_adapted": "110 (pp 6-8 only: Hermit's Three-of-Cards warning, a fragment; the chapter's story is in ep 41), 113-114",
+   "volume": 13,
+   "confidence": "medium",
+   "why": "NEW ANCHOR. END 114 (high): the episode's own title 「約束の地！　すべてはここから」 (TV Tokyo) is ch 114's title 「約束の地」 (en-WP chapter list, vol 13), and its content is Battles 113-114 end to end: Tōchūmaru steals the Yin-Yang badge (113 'Days of Peace' per the fandom arc page's 'Reunion with Ryūto' section), Miu and Kenichi visit his old neighbourhood and the badge store, the cat-badge trade, Odin arrives and is recognised as Ryūto Asamiya, the childhood promise after watching 6-year-old Miu beat three thugs, Ryūto refuses the truce and challenges him (en-WP ep 40 synopsis; TV Tokyo 第四十撃: 「ケンイチはあることに引っかかっていた」…「ケンイチが襟元につけていたバッジにただならぬ興味を示していた」). The fight itself opens ch 115 ('Kenichi punched quickly, but Odin caught it', fandom Battle 115 summary) and belongs to ep 41 (TV Tokyo 第四十一撃 opens 「しかも龍斗はケンイチに対し決闘を挑んできた」). START 113 (medium): en-WP's ep 40 opens 'Tanimoto tells Kenichi about the Eight Fists top 3 fighters ... Odin was personally trained by Sage Fist' — that is ch 110 pp 6-8 (read on the pages: 'I would hardly stand a chance ... Odin is receiving training directly from Kensei [sic, the scanlation's rendering]'), three pages of exposition. The rest of ch 110 — Niijima's rebuffed recruitment (pp 1-5) and the 'Code Name H' scheme, Siegfried posing as Hermit (pp 9-20) — is ep 41 (en-WP ep 41; fandom ep 41 overview 'Niijima tries to recruit Tanimoto to the Shinpaku Alliance using a trump card of his'). A10: the leading share is ≤5 pages and expository → not the START; it stays in chapters_adapted with its pages. Chs 106-109 (the Elder's Apachai tale) and 111-112 (Kenichi's father visits Ryōzanpaku) are NOT in this episode — see structure.",
+   "sources": [
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Episode%2040%20-%20%22The%20Place%20the%20Promise%20was%20Made%21%20Everything%20Started%20Here%21%22",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_episodes",
+    "https://www.tv-tokyo.co.jp/contents/kenichi/episodes/episodes3/",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Final%20Clash%20Arc",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_chapters",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20113",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20114",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20115",
+    "https://api.mangadex.org/at-home/server/3bd87e36-6a55-4a04-bd33-d4719cb087b2"
+   ]
+  },
+  {
+   "episode": 41,
+   "end_chapter": 116,
+   "start_chapter": 115,
+   "chapters_adapted": "115-116, 110 (pp 1-5 and 9-20: Niijima's recruitment of Tanimoto and the Code Name H scheme, Siegfried posing as Hermit; relocated after the Odin fight)",
+   "volume": 13,
+   "confidence": "high",
+   "why": "NEW ANCHOR. Title 「制空圏の恐怖！　龍は舞い降りた！」 = ch 116 「制空圏」 + ch 115 「威を振るう龍」 (en-WP chapter list). Content = Battles 115-116 (fandom chapter summaries): Odin's killing intent, Sakaki knocking out a thug with ki in front of Honoka and Apachai (115), the Seikūken, the Strongest Combo blocked, Odin takes the badge and leaves a 'loser's' badge (116), the masters tease Kenichi and the Elder says he learned more from losing (116's last page = en-WP ep 41's last sentence). TV Tokyo 第四十一撃 matches (「睨まれただけで、その威圧感に動けなくなっていくケンイチ」…「龍斗は不思議な技を繰り出しケンイチの攻撃を無効にしてしまう」). Inside it the anime inserts ch 110's main story: 'Niijima starts a rumour that Tanimoto has joined Shinpaku Alliance, when in reality it was Siegfried, now a member of Shinpaku Alliance, wearing Tanimoto's Hermit clothes' (en-WP ep 41) — ch 110 pp 9-20 on the pages (Loki's shadows confronted by Niijima's 'Hermit'); the fandom's own ep 41 overview names the same beat. START stays 115 (A13/A12: 110 is relocated, not the opener).",
+   "sources": [
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Episode%2041%20-%20%22Terror%20of%20the%20Sphere%20of%20Control%21%20A%20Dragon%20Descends%21%22",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_episodes",
+    "https://www.tv-tokyo.co.jp/contents/kenichi/episodes/episodes3/",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Final%20Clash%20Arc",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_chapters",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20115",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20116",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20110",
+    "https://api.mangadex.org/at-home/server/3bd87e36-6a55-4a04-bd33-d4719cb087b2"
+   ]
+  },
+  {
+   "episode": 42,
+   "end_chapter": 119,
+   "start_chapter": 117,
+   "chapters_adapted": "117-118, 119 (pp 1-~11 and 18-20: lost and starving among poison plants; the bell-pepper interrogation and Akisame's gamble speech — the Ogata rescue pages 12-17 air in ep 43)",
+   "volume": 14,
+   "confidence": "high",
+   "why": "NEW ANCHOR. Title 「長老特急！　決死の山篭りツアー」 ~ ch 117 「長老、立つ!!」. Content (en-WP ep 42; TV Tokyo 第四十二撃 「長老はケンイチにいつもと違った場所での特訓はどうか？と持ちかける」…「闇ヶ谷という山中に入り」…「一切の「武」の修行を禁ずる」): the Elder offers personal training (117), Siegfried wins Kisara over with kittens and Niijima warns of Berserker (117, arc page), the trip to Yamigadani, the Loki/Berserker card game, the walnuts and the secret night training (118 'Hunger Strikes'), the attempt to steal the Elder's food and getting lost (119). The episode ENDS on the Ryōzanpaku bell-pepper interrogation and Akisame's 'if he fails, the Kenichi we know will vanish' — read on the pages as ch 119 pp 18-20 (p 19 'Green peppers and beef!', p 20 'This is a huge gamble ... the Kenichi that we know today will have disappeared'), en-WP ep 42's last sentence verbatim in substance. The anime moved that scene in front of ch 119's Ogata rescue (pp 12-17), which opens ep 43. END 119 is not an A47 scrap: ep 42 holds ~14 of ch 119's 20 pages.",
+   "sources": [
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Episode%2042%20-%20%22Elder%20%27s%20Super%20Express%21%20Do-or-Die%20Secluded%20Tour%20in%20the%20Mountains%21%22",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_episodes",
+    "https://www.tv-tokyo.co.jp/contents/kenichi/episodes/episodes3/",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Final%20Clash%20Arc",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_chapters",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20117",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20118",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20119",
+    "https://api.mangadex.org/at-home/server/b6040c73-de93-4d3d-820f-99868c5c81ed"
+   ]
+  },
+  {
+   "episode": 43,
+   "end_chapter": 122,
+   "start_chapter": 119,
+   "chapters_adapted": "119 (pp ~10-17: Kenichi collapses and wakes in Ogata's house), 120-122",
+   "volume": 14,
+   "confidence": "high",
+   "why": "NEW ANCHOR. Title 「リミッター！　修羅道への誘い」 = ch 121 「リミッター」. Opens on the rescue: TV Tokyo 第四十三撃 「食料を求めてさまようケンイチは遂に倒れてしまう」…「倒れるケンイチの前には緒方一神斎という人物が現れて、ケンイチは回復する」; en-WP ep 43 'Kenichi is found unconscious by Ogata Ishinsai'. On the pages that is ch 119 pp ~10-17 (p 13 'Are you alright? ... Eat this', p 17 'I'm Ishinsai Ogata ... you should just stay here') — six-plus pages of a first meeting, a significant leading share, so START 119 (A10). Then 120 「出没注意!!」 (the bear), 121 (Akisame's Sei/Dou explanation, Ogata's past as Ryōzanpaku's would-be disciple), 122 (Ogata's offer refused, the Elder finds Kenichi, Seikūken fishing, the 'wind' was the Elder). END 122: read on the pages — ch 122's last page (p 20) is Ogata donning his hood, 'That damn old man from Ryōzanpaku ... using me as training for his disciple ... now I have to join in on the fun' = en-WP ep 43's last sentence ('Deciding to return to the city he dons his fighting outfit, revealing his true identity as the Sage Fist'); ch 123 p 1-2 opens back at the high school with Niijima's party invitation, which is ep 44.",
+   "sources": [
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Episode%2043%20-%20%22Limiter%21%20Invitation%20to%20the%20World%20of%20Bloodshed%21%22",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_episodes",
+    "https://www.tv-tokyo.co.jp/contents/kenichi/episodes/episodes3/",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Final%20Clash%20Arc",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_chapters",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20119",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20121",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20122",
+    "https://api.mangadex.org/at-home/server/b6040c73-de93-4d3d-820f-99868c5c81ed",
+    "https://api.mangadex.org/at-home/server/057758a9-7655-41cc-aff2-1339290f4cf9",
+    "https://api.mangadex.org/at-home/server/b611040a-fcc3-46e5-94d6-0451e99d0220"
+   ]
+  },
+  {
+   "episode": 44,
+   "end_chapter": 125,
+   "start_chapter": 123,
+   "chapters_adapted": "123-125",
+   "volume": 14,
+   "confidence": "high",
+   "why": "NEW ANCHOR. Title 「新白連合崩壊！　忍び寄る狂拳」 ~ ch 124 「新白狩り」. TV Tokyo 第四十四撃: 「街では新島をはじめとする新白連合とキサラやジークといった元「ラグナレク」メンバーの親睦会が開かれていた」…「バーサーカーが新白連合を壊滅するために動き始めた」 = ch 123 「パーティー...天と地と。」 (pages: p 2 'Back at the high school ... Shinpaku Alliance is going to hold a meeting ... an invitation'). en-WP ep 44: Elder's Seikūken training continues (125 opening, fandom Battle 125 summary 'Kenichi was still enduring the elder's hellish training'), Miu meets Kisara at a pet shop, Freya and the Valkyries attack, Berserker beats Takeda and Ukita, Niijima challenges him (124, fandom summary), Niijima's strip-chase and the second pit trap (125 — whose summary ends with Matsui pouring super glue into the pit). en-WP ep 45 OPENS on the glue, so the boundary is 125/126.",
+   "sources": [
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Episode%2044%20-%20%22Collapse%20of%20the%20Shinpaku%20Federation%21%20The%20Crazy%20Fist%20Stealthily%20Approaches%21%22",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_episodes",
+    "https://www.tv-tokyo.co.jp/contents/kenichi/episodes/episodes3/",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Final%20Clash%20Arc",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_chapters",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20123",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20124",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20125",
+    "https://api.mangadex.org/at-home/server/b611040a-fcc3-46e5-94d6-0451e99d0220"
+   ]
+  },
+  {
+   "episode": 45,
+   "end_chapter": 128,
+   "start_chapter": 126,
+   "chapters_adapted": "126-128",
+   "volume": 15,
+   "confidence": "high",
+   "why": "NEW ANCHOR. Title 「決別の一撃！　キサラ、舞う！」 = ch 128 「キサラ...舞う!!」. Content = fandom Battle 126-128 summaries in order: Berserker climbs out of the glue pit, Siegfried intercepts him on the fence, breaks ribs, Requiem dive into the river and Berserk Mode (126); Akisame and Sakaki fish Siegfried out, Kisara's Valkyrie past (127); Kisara copies Miu, breaks Freya's staff, Freya yields; Natsu gets Niijima's hideout from Matsui; Koga's laxative drink; Ragnarök surrounds the hideout (128). en-WP ep 45 carries the same beats ending 'Loki and Number 20 arrive with every member of Ragnarok's army and surround the warehouse'; TV Tokyo 第四十五撃 「そこにジークが現れてバーサーカーの前に立ちはだかる！」…「キサラとフレイヤは過去に因縁を持っていた」.",
+   "sources": [
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Episode%2045%20-%20%22The%20Decisive%20Attack%21%20Kisara%20Dances%21%22",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_episodes",
+    "https://www.tv-tokyo.co.jp/contents/kenichi/episodes/episodes3/",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Final%20Clash%20Arc",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_chapters",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20126",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20127",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20128"
+   ]
+  },
+  {
+   "episode": 46,
+   "end_chapter": 131,
+   "start_chapter": 129,
+   "chapters_adapted": "129-131",
+   "volume": 15,
+   "confidence": "high",
+   "why": "NEW ANCHOR. Title 「さらば！！　新島、決意の出陣」 = ch 129 「新島の決意!!」. TV Tokyo 第四十六撃 opens on Niijima's mail (「新島からメールが届く」…「長老に相談してみると、山を降りることを許されるケンイチ」) = the arc page's 'Loki's Plan Set into Motion' section, which runs 129-131: the message, the hideout set on fire, the Elder running on power lines, Thor and Hermit arrive (129); Odin and Berserker arrive, Siegfried carried in his bed, Loki's eight new fists (130 「革命（レボリューション）...!?」); Berserker turns on Loki, Hermit challenges Berserker, Odin's Shintōkei on Thor, the Elder drops Kenichi in front of Odin (131). en-WP ep 46 matches beat for beat and ends 'Before Thor can be killed the Elder drops Kenichi right in front of Odin'. The next edge is proven: ch 132 opens with the masters' riverside picnic and the Elder arriving after dropping Kenichi (fandom Battle 132 summary) = en-WP ep 47's first sentence. Chs 129-131 have no fandom per-chapter summary; the set is fixed by the two proven edges (128 end / 132 start) and the arc page.",
+   "sources": [
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Episode%2046%20-%20%22Farewell%21%20A%20Determined%20Niijima%20Joins%20the%20Fray%21%22",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_episodes",
+    "https://www.tv-tokyo.co.jp/contents/kenichi/episodes/episodes3/",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Final%20Clash%20Arc",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_chapters",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20128",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20132"
+   ]
+  },
+  {
+   "episode": 47,
+   "end_chapter": 134,
+   "start_chapter": 132,
+   "chapters_adapted": "132-134",
+   "volume": 15,
+   "confidence": "high",
+   "why": "NEW ANCHOR. Title 「天才の弱点！　努力は才能を凌駕する！」 = Hermit's closing line in ch 134 (hard work overcomes talent, fandom Battle 134). Content = fandom Battle 132-134: picnic across the river, Kenichi learns Berserker beat everyone, his Seikūken drops the thugs, Hermit steps in and Berserker marks his forehead (132); Hermit's Sōgetsu Ma training, Berserker's kicks from above, the forehead mark bleeds, Berserk Mode (133); the masters read Berserker as Dou, Hermit's elbow counter and dislocation, 'tagged in Kenichi to fight Odin' (134). en-WP ep 47 ends 'Kenichi prepares to face Odin'; TV Tokyo 第四十七撃 「ハーミットが出てきてケンイチを制止し、自分がバーサーカーと戦うと宣言する」.",
+   "sources": [
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Episode%2047%20-%20%22The%20Weakness%20of%20the%20Genius%21%20Effort%20Surpasses%20Talent%21%22",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_episodes",
+    "https://www.tv-tokyo.co.jp/contents/kenichi/episodes/episodes3/",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Final%20Clash%20Arc",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_chapters",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20132",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20133",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20134"
+   ]
+  },
+  {
+   "episode": 48,
+   "end_chapter": 137,
+   "start_chapter": 135,
+   "chapters_adapted": "135-137",
+   "volume": 16,
+   "confidence": "high",
+   "why": "NEW ANCHOR. Title 「頂上対決！　伝説の槍を持つ男！」 = ch 135 「大将戦...!!」 + ch 137 「見透す槍」. en-WP ep 48 opens 'Berserker manages to stand up again but is convinced by Kenichi to give up ... Odin suddenly knocks out the weakened Berserker' = ch 135 (fandom summary), then the Seikūken clash and the masters sensing Sage Fist (135), Siegfried swims and is dropped in by the Elder, the Shinpaku Alliance arrives (136), Kenichi's first technique throws Odin, the glasses come off, Inner Eye and the Gungnir (137) — en-WP's last sentences. TV Tokyo 第四十八撃 「そして満を持しての大将戦、ケンイチＶＳオーディーンの戦いが始まる」.",
+   "sources": [
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Episode%2048%20-%20%22Summit%20Showdown%21%20The%20Man%20with%20the%20Legendary%20Spear%21%22",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_episodes",
+    "https://www.tv-tokyo.co.jp/contents/kenichi/episodes/episodes3/",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Final%20Clash%20Arc",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_chapters",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20135",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20136",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20137"
+   ]
+  },
+  {
+   "episode": 49,
+   "end_chapter": 140,
+   "start_chapter": 138,
+   "chapters_adapted": "138-140",
+   "volume": 16,
+   "confidence": "high",
+   "why": "NEW ANCHOR. Title 「最強変身！　リズム梁山泊！」 = ch 140 「リズム梁山泊」. en-WP ep 49: Kenichi takes repeated Gungnir hits, Odin's childhood memory and the Matsui/badge beat, Ryūto's tournament disqualification and meeting Sage Fist (138); Siegfried's Mubyōshi hint, the blocked point-blank strike, the pipe (139 「閃きの兼一!!」); imitating Apachai, Sakaki, Kensei, Shigure and Akisame, the nail, Sei and Dou released together (140 — whose summary ends 'he did something unforgivable'). TV Tokyo 第四十九撃 「己の力を解放したオーディーンは必殺技「グングニル」を繰り出し、ケンイチに深いダメージを与える」.",
+   "sources": [
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Episode%2049%20-%20%22The%20Strongest%20Transformation%21%20The%20Ry%C5%8Dzanpaku%20Rhythm%21%22",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_episodes",
+    "https://www.tv-tokyo.co.jp/contents/kenichi/episodes/episodes3/",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Final%20Clash%20Arc",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_chapters",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20138",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20139",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20140"
+   ]
+  },
+  {
+   "episode": 50,
+   "end_chapter": 143,
+   "start_chapter": 141,
+   "chapters_adapted": "141-143",
+   "volume": 16,
+   "confidence": "high",
+   "why": "NEW ANCHOR — the 2006 TV series' finale and its frontier. Title 「史上最強の弟子　ケンイチ！！」; content = fandom Battle 141-143: the dual-ki assault and the whistle story (141 「あの日...」), the masters stop Sage Fist interfering, Odin's body gives out (142 「時間切れ」), the final punch, the burning warehouse, Ryūto returns the badge, Sage Fist and the Elder catch the two disciples, the bonsai exchange and Yami warning, 'the Number One Disciple has returned' (143 「約束の果て」). en-WP ep 50 and TV Tokyo 第五十撃 (「「動」の気と「静」の気を同時に発動したオーディーン」 ending 「ひとまずここに完結！」) carry the same beats. 143 is vol 16's last chapter; the stored OVA row 51 opens on 144 (vol 17), so the fence holds with no gap.",
+   "sources": [
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Episode%2050%20-%20%22History%27s%20Strongest%20Disciple%20Kenichi%21%21%22",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_episodes",
+    "https://www.tv-tokyo.co.jp/contents/kenichi/episodes/episodes3/",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Final%20Clash%20Arc",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_chapters",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20141",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20142",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20143",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20144"
+   ]
+  }
+ ],
+ "continue_points": [],
+ "anchor_hostile": [],
+ "annotations": [
+  {
+   "episodes": [
+    40
+   ],
+   "kind": "partial",
+   "chapters": "110 (pp 6-8)",
+   "note": "weight: sliver — because it is three pages of exposition (Hermit, walking home, warns that the Three of Cards are out of Kenichi's league and that Odin trains under Sage Fist); the chapter's story — Niijima's Code Name H scheme with Siegfried posing as Hermit — is adapted properly in ep 41. First-time pages, not a duplicate. Read on the pages (MangaDex ch 110 pp 3-9) against en-WP's ep 40 opener.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_episodes",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Episode%2041%20-%20%22Terror%20of%20the%20Sphere%20of%20Control%21%20A%20Dragon%20Descends%21%22",
+    "https://api.mangadex.org/at-home/server/3bd87e36-6a55-4a04-bd33-d4719cb087b2",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Final%20Clash%20Arc"
+   ]
+  },
+  {
+   "episodes": [
+    41
+   ],
+   "kind": "rearranged",
+   "chapters": "110 (pp 1-5, 9-20)",
+   "note": "weight: significant — because it is ch 110's whole story (Siegfried returns as a Shinpaku member, fools Loki's shadows in Hermit's stolen outfit, and the rumour that Hermit has joined the alliance spreads), first-time pages. The manga tells it before the badge chapters (110 → 113-116); the anime airs it inside the post-defeat stretch of ch 116, after the Odin fight. en-WP ep 41 and the fandom ep 41 overview both put it here. Which episode holds pp 1-5 (Niijima's rebuffed invitation) is not stated by any synopsis; ep 41 is the likelier home (the fandom's 'recruit Tanimoto ... using a trump card'), so both are listed here with that caveat.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_episodes",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Episode%2041%20-%20%22Terror%20of%20the%20Sphere%20of%20Control%21%20A%20Dragon%20Descends%21%22",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20110",
+    "https://api.mangadex.org/at-home/server/3bd87e36-6a55-4a04-bd33-d4719cb087b2"
+   ]
+  },
+  {
+   "episodes": [
+    42,
+    43
+   ],
+   "kind": "rearranged",
+   "chapters": "119",
+   "note": "weight: significant — because ch 119 is split across two episodes out of page order: its final scene (pp 18-20, the bell-pepper interrogation and Akisame's 'huge gamble' speech) closes ep 42, and its middle (pp ~10-17, Kenichi collapses and wakes in Ogata's house) opens ep 43. Every page is first-time; no page is shown twice. Proven on the pages (MangaDex ch 119 pp 11, 13, 17, 19, 20) against en-WP eps 42/43 and TV Tokyo 第四十三撃.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_episodes",
+    "https://www.tv-tokyo.co.jp/contents/kenichi/episodes/episodes3/",
+    "https://api.mangadex.org/at-home/server/b6040c73-de93-4d3d-820f-99868c5c81ed",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Final%20Clash%20Arc"
+   ]
+  },
+  {
+   "episodes": [
+    40
+   ],
+   "kind": "divergence",
+   "chapters": "106-109, 111-112",
+   "note": "Two blocks of the manga between our ep 39 (END 105) and ep 50 (END 143) are not in the 2006 TV series. 106-109 (the Elder's tale of how Apachai came to Ryōzanpaku) was adapted later by OAD 5 = our ep 55 (the fandom's Battle 106-109 infoboxes carry 'episode = [[OVA 5]]'; en-WP's OVA 5 synopsis is that story). 111-112 (Kenichi's father Mototsugu storms Ryōzanpaku with his rifle) was never adapted by any episode: the fandom arc page's Story Impact says 'Kenichi's father, Mototsugu, visiting Ryōzanpaku was omitted from the anime', the Battle 111/112 infoboxes carry no episode field (106-109 and 144 do), no en-WP or TV Tokyo synopsis of eps 40-50 or of the eleven OADs has the visit. Noted on ep 40, the row that jumps them.",
+   "sources": [
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Final%20Clash%20Arc",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20106",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20109",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20111",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Battle%20112",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_episodes",
+    "https://www.tv-tokyo.co.jp/contents/kenichi/episodes/episodes3/"
+   ]
+  }
+ ],
+ "repairs": [
+  {
+   "episode": 50,
+   "target": "episode",
+   "kind": "G53",
+   "field": "air_date",
+   "old": "2007-09-29",
+   "new": "2007-09-30",
+   "why": "G53: the stored run uses the CALENDAR date of TV Tokyo's late-night Saturday slot — eps 40-49 are stored on Sundays (2007-07-22 ... 2007-09-23), and syobocal TID 988 shows each first airing on TV Tokyo (ChID 7) at 00:55 on exactly those Sundays (ep 40 '2007-07-22 00:55:00', ep 49 '2007-09-23 00:55:00'). Ep 50's first airing is '2007-09-30 00:55:00' on the same channel (flag 4 = final episode), so its calendar date is 2007-09-30; the stored 2007-09-29 is the PROGRAMMING day (Saturday 24:55), the regime TV Tokyo's own page prints for every episode (「2007年9月29日放送」, and 「2007年7月21日放送」 for ep 40). en-WP mixes the two regimes (calendar for 40-49, programming day for 50) and is where the stored value came from. One airing, two conventions; the stored row is the one outlier in its own run. If the curator prefers the programming-day regime, eps 1-49 would all move instead — named as a fork in flags.",
+   "sources": [
+    "https://cal.syoboi.jp/db.php?Command=ProgLookup&TID=988&JOIN=SubTitles",
+    "https://www.tv-tokyo.co.jp/contents/kenichi/episodes/episodes3/",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_episodes"
+   ]
+  }
+ ],
+ "type_corrections": [
+  {
+   "episodes": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+   ],
+   "type": "canon",
+   "note": "CONFIRMED AS STORED (canon) for all eleven rows — delivered with the stored type so the A2 census stops listing them. Each adapts identified Battles 113-143 (plus ch 110 and part of 119) end to end, three chapters an episode from ep 43 on; none carries a story-carrying anime-original share under T28. Differences are faithful-telling divergences (ch 110's scheme relocated into ep 41; ch 119 split across 42/43). Sources: the licensor's per-episode synopses (TV Tokyo 第四十撃-第五十撃), en-WP's episode summaries, the fandom's chapter summaries and arc page, the manga pages read at the boundaries.",
+   "sources": [
+    "https://www.tv-tokyo.co.jp/contents/kenichi/episodes/episodes3/",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_episodes",
+    "https://kenichi.fandom.com/api.php?action=parse&format=json&prop=wikitext&page=Final%20Clash%20Arc",
+    "https://en.wikipedia.org/wiki/List_of_Kenichi:_The_Mightiest_Disciple_chapters"
+   ]
+  }
+ ],
+ "structure": {
+  "notes": "IDENTITY FIRST (R20): rows 40-50 join on title and date to en-WP's episode list, the fandom's Episode 40-50 pages and TV Tokyo's 第四十撃-第五十撃 (same JP titles; TV Tokyo prints programming-day dates one day before the stored calendar dates for 40-49, see the ep 50 repair). Chapter space: MangaDex's aggregate and en-WP's volume list put 108-116 in vol 13, 117-125 in vol 14, 126-134 in vol 15, 135-143 in vol 16 — the stored boundary table exactly; the fandom's 'Battle N' is the printed number (Battle 110 = Code Name H on both). Chapter-by-chapter, 106-143 (two sources each): 106-109 — NOT in the TV series; OAD 5 = our ep 55 (fandom Battle 106-109 'episode = [[OVA 5]]'; en-WP OVA 5 synopsis; en-WP/TV Tokyo eps 39-40 hold no such story). 110 — split: pp 6-8 ep 40 (sliver), pp 1-5 + 9-20 ep 41 (relocated) (pages; en-WP 40/41; fandom ep 41 overview). 111-112 — NEVER adapted (fandom arc page 'omitted from the anime'; no episode field on Battle 111/112; absent from every TV and OAD synopsis). 113-114 — ep 40. 115-116 — ep 41. 117-118 — ep 42. 119 — split: pp 1-~11 + 18-20 ep 42, pp ~10-17 ep 43 (pages). 120-122 — ep 43 (122/123 edge read on the pages). 123-125 — ep 44. 126-128 — ep 45. 129-131 — ep 46. 132-134 — ep 47. 135-137 — ep 48. 138-140 — ep 49. 141-143 — ep 50. Sources per chapter: the fandom's chapter summaries (115-116, 124-128, 132-143) and arc page (one lineage), en-WP's episode summaries (a second), TV Tokyo's per-episode synopses (the licensor, a third), chapter-title identity with the episode titles via en-WP's chapter list, and the scanlated pages for 110, 119, 120, 122, 123. The stored ep 55 note ('106-109 ... the exact chapters the 2006 TV series skipped between our eps 39-40') is CONFIRMED; it is not the only skip: 111-112 were skipped too and nothing adapts them. Fences: ep 39 END 105 < ep 40 START 113 (a jump over 106-112); ep 50 END 143 is followed by stored ep 51 START 144 — no fence repair. Batch 25: continue_points left empty per the protocol.",
+  "order_only": []
+ },
+ "flags_for_sean": [
+  "Ep 50's air date: the stored run uses calendar dates (eps 40-49 on Sundays, matching syobocal's 00:55 first airings on TV Tokyo) and ep 50 alone sits on the programming day (Saturday 2007-09-29, en-WP's and TV Tokyo's value). Proposed: 2007-09-29 → 2007-09-30 to match the run. The alternative (programming-day regime for the whole run) would move every other row instead.",
+  "Chs 111-112 (Kenichi's father visits Ryōzanpaku) are adapted by no TV episode and no OAD — a permanent never-adapted pair the continue walk will surface after ep 40 (it opens at 113)."
+ ]
+}

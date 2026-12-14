@@ -1,0 +1,331 @@
+{
+  "series_id": "one-piece",
+  "summary": "one-piece rows 46, 47, 49, 68, 69, 101, 174, 265, 430 (lane A2). Five anchors: 49 → 97 [97], 101 → 159 [159] (mixed under the sole-adaptation exception, rearranged back-jump), 174 → 266 [265], 265 → 377 [376], 430 → 529 [529]. Four rows are anchor_hostile under A44 with a side_story annotation, because they adapt Oda's cover-page serials, which have no chapter number of their own, the same shape as the stored 453-456: 46 and 47 (Buggy's Crew Adventure Chronicles, covers of ch 35-75), 68 and 69 (Diary of Koby-Meppo, covers of ch 83-119). The mainline anchors on either side (45 → 96, 48 → 97, 67 → 114, 70 → 117) carry their position. No retypes; mixed confirmed on 46, 47, 68, 69, 101. Two fence repairs on afg-tier rows: ep 48 END 98 → 97 and ep 425 END 530 → 528 (+ graft{530}). Sources: onepiece.fandom through the MediaWiki API (episode infoboxes, arc-page Qrefs, chapter and serial pages), animefillerguide's chapter cells and notes, and ja-WP's bold legend as a typing cross-check. OPwiki refused (login required) and was not worked around.",
+  "anchors": [
+    {
+      "episode": 49,
+      "end_chapter": 97,
+      "start_chapter": 97,
+      "chapters_adapted": "97 (from the arms shop to the chapter's close; its opening pages, Nami's fitting and Luffy at Roger's platform, are ep 48's)",
+      "volume": 11,
+      "confidence": "high",
+      "why": "ch 97 「三代鬼徹」 is the episode's own title and its plot: Zoro at Ipponmatsu's arms shop, Tashigi naming Wado Ichimonji and Sandai Kitetsu, the curse test with the blade spun around his arm, Yubashiri given free, and the chapter's last beats (Smoker sending for Tashigi; Sanji staring at the 'beautiful woman', who is in the episode's cast list). Two lineages: onepiece.fandom's Loguetown Arc page cites the sword-shop paragraph {{Qref|name=c97|chap=97|ep=48|ep2=49}} (ch 97 split across eps 48 and 49), and animefillerguide's chapter cell for row 49 is '97'. A4: END 97, the furthest mainline chapter; A10: the episode opens inside ch 97 (the opening pages already aired in ep 48), so START 97. The anime-added scenes (Smoker confronting Luffy at the platform, Luffy running into the disguised Buggy Pirates, Tashigi making Zoro work as a janitor, Zoro robbing two Marines) are divergence, not an original plot carrying the episode: the episode's job is the swords (T28 faithfulness clause). FENCE: the stored ep 48 END 98 would make this a regression; the pages say ep 48 holds no ch 98 (see the ep 48 repair), and with that repair END 97 sits between ep 48 (97) and ep 52 (99 [98]). Air date 2000-11-22 matches ja-WP.",
+      "sources": [
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_49",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Loguetown_Arc",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_97",
+        "https://www.animefillerguide.com/anime/one-piece/"
+      ]
+    },
+    {
+      "episode": 101,
+      "end_chapter": 159,
+      "start_chapter": 159,
+      "chapters_adapted": "159 (Ace's farewell only: he hands Luffy the paper, thanks the crew and says they will meet at the top; the rest of ch 159 aired in eps 95-96)",
+      "volume": 18,
+      "confidence": "medium",
+      "why": "The row is mixed under T28's SOLE-ADAPTATION EXCEPTION, and so it may carry the anchor. The source share is small (animefillerguide's note: 「we only watch from」 20:35 to the end, and 「This is where Ace&#8217;s farewell takes place. In the manga, this farewell happened much earlier」; about 2-3 minutes); the rest is the anime-original Scorpion plot (ja-WP bolds row 101 under its legend 「'''太字'''はアニメオリジナルストーリー」 and attaches <ref name=\"original\">一部原作のストーリーあり。</ref>). Half one, the pages are in no other episode: in ch 159 Ace hands Luffy the paper and leaves on the Merry at Nanohana; ep 95 animates the Billions-ship destruction from the same chapter but not the paper, and the fandom's ep 96 notes say 「All scenes with Ace were added, since in the manga, he already left the Straw Hats after he saves them from Baroque Works」, so eps 96-100 carry no farewell; ep 101 is where it airs. Half two, the beat is a major plot point: the fandom's ep 101 note reads 「Most of this episode is filler, but this episode has one major manga event, which is Ace giving Luffy the [[Vivre Card]], an important factor later on during the [[Impel Down Arc]]」. Both hold, so the row stays MIXED, and the anchor stops the pages from reading as never adapted. Behind is not a basis: END 159 sits five chapters behind ep 100's END 164, delivered with `rearranged` (first-time pages of an already-ENDed chapter number, the 'pages, not numbers' shape). Volume 18 (156-166).",
+      "sources": [
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_101",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_96",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_95",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_159",
+        "https://www.animefillerguide.com/anime/one-piece/",
+        "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=ONE%20PIECE%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7"
+      ]
+    },
+    {
+      "episode": 174,
+      "end_chapter": 266,
+      "start_chapter": 265,
+      "chapters_adapted": "263 (p.19, tail: Robin meets Yama), 264 (p.7-10, tail: Pagaya, Conis and Aisa reach the Merry; Robin vs Yama opens with Calendula), 265, 266 (opening: Robin at Shandora's town centre), 268 (fragment, relocated ahead: Robin's descent and her discovery of Shandora; ep 176 adapts ch 268), 272 (fragment, relocated ahead: no gold, the poneglyph on the golden bell; eps 178-179 adapt ch 272)",
+      "volume": 29,
+      "confidence": "high",
+      "why": "Ch 265 ('Pirate Robin vs. Divine Soldiers Commander Yama', the fandom's title) is the episode's plot, start to finish: Pagaya's restored waver, Aisa's Mantra, Luffy lost in the 'cave', Zoro and the southbird, Robin beating Yama. Two lineages: onepiece.fandom's Skypiea Arc page cites {{Qref|name=c265|chap=265|ep=174}}, c264 → eps 173 and 174, c266 → eps 174 and 175, c263 → eps 172 and 174, and its c268 / c272 refs name 'Chapter 268 and Episodes 174 & 176' and 'Chapter 272 and Episodes 174, 178–179'; animefillerguide's row 174 prints '263, 264, 265, 266, 268, 272'. The page splits close against the fandom's neighbouring fields: ep 172 = 263 p.2-4, ep 173 = 263 p.5-18 + 264 p.2-6 and 11-19, so ep 174 holds 263 p.19 (1 page) and 264 p.7-10 (4 pages). A10: both leading partials are ≤5 pages, so START 265. A4 / A47: END 266. Ep 175 STARTS on 266 too, but no source sizes ep 174's share of it, and the share exists on two sources (fandom c266, AFG), so the END advances (the Dai ruling; partial{266} names it). The 268 and 272 pieces are Robin's thread pulled forward out of running order: they never set the END (the beelzebub 46/47 trap) and are annotated `rearranged`, weight sliver. Fence: ep 173 END 264 < 266 ≤ ep 175 END 267 [266].",
+      "sources": [
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_174",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_173",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_172",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Skypiea_Arc",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_265",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_266",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_268",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_272",
+        "https://www.animefillerguide.com/anime/one-piece/"
+      ]
+    },
+    {
+      "episode": 265,
+      "end_chapter": 377,
+      "start_chapter": 376,
+      "chapters_adapted": "376 (tail: the Franky Family and Galley-La charge the main gate; Spandam's intruder report; the Rocketman's countdown), 377, 378 (opening, single-lineage: Kashii and Oimo flatten the Kairiki Destroyers)",
+      "volume": 39,
+      "confidence": "high",
+      "why": "Ch 377 「司法の島の大決戦!!」 (the fandom's 'Great Battle on the Judiciary Island!!') is the episode's title and plot: Luffy's Mikata Robo on the captured Marine, the leap over the gate, Spandam told Kashii and Oimo are asleep, the Franky Family and Galley-La forcing the main gate, the two giants appearing, and Luffy surrounded by 10,000 men, which is the chapter's last beat and the episode's last beat. Two lineages: onepiece.fandom's Enies Lobby Arc page cites {{Qref|name=c377|chap=377|ep=265}} and c376 → eps 264 and 265; animefillerguide's row 265 prints '376, 377, 388'. START: A10 counts ch 376's trailing share (no source sizes it at ≤5 pages, and two sources credit it), so START 376. END: ch 378's opening (the Kairiki Destroyers beaten, which ep 266's fandom summary opens on as already done) is credited only by onepiece.fandom (c378 → eps 265 and 266). AFG prints '388', not 378: probably a typo, since ch 388 is Gear 2 / Blueno and nothing of it is in this episode, but it cannot be read as a witness for 378. Under R3 before A47 the END holds at 377, the furthest two-source chapter, and the 378 share stays in chapters_adapted as a single-lineage partial. Fence: ep 264 END 376 < 377 < ep 266 END 379 [378].",
+      "sources": [
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_265",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_266",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Enies_Lobby_Arc",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_376",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_377",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_378",
+        "https://www.animefillerguide.com/anime/one-piece/"
+      ]
+    },
+    {
+      "episode": 430,
+      "end_chapter": 529,
+      "start_chapter": 529,
+      "chapters_adapted": "528 (p.16-19, tail: the Level 2 monitor room and Jinbe in Ace's cell), 529",
+      "volume": 54,
+      "confidence": "high",
+      "why": "Page-exact on two lineages. onepiece.fandom's Episode 430 infobox: 'chapter = [[Chapter 528|528]] p.16-19 and [[Chapter 529|529]] p.2-19'; its Impel Down Arc page: {{Qref|name=c528.2|chap=528|page=16-19|ep=430}} and {{Qref|name=c529|chap=529|ep=430}}; animefillerguide's row 430 prints '528, 529'. Content: ch 529 ('Level 2 Wild Beast Hell') is the plot (Jinbe telling Ace of Whitebeard's protection of Fish-Man Island, the Level 6 chorus, the manticores, the sphinx, the fall to Level 3). A10: the 4-page leading share of ch 528 is ≤5 pages, so START 529; END 529 (A4). FENCE: the stored ep 425 END 530 would make this a regression. The pages say ep 425's 530 is a relocated fragment, not a position, so the fence repair is on ep 425 (see repairs). With it, ep 425 END 528 < 529 < ep 431 END 530.",
+      "sources": [
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_430",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Impel_Down_Arc",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_528",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_529",
+        "https://www.animefillerguide.com/anime/one-piece/"
+      ]
+    }
+  ],
+  "continue_points": [],
+  "anchor_hostile": [
+    {
+      "episode": 46,
+      "why": "A44 position-less: the row adapts a COVER-PAGE SERIAL, which has no chapter number of its own. The same basis is ruled on 453-456 (the Straw Hat's Separation Serial). The episode's plot is Buggy's Crew Adventure Chronicles (バギー一味冒険記), Oda's first short-term cover serial, printed on the title pages of ch 35-75: Buggy launched by Luffy's punch, the raft, the giant bird that spits him out, Gaimon on the Island of Rare Animals, the sea beast, and the meeting and alliance with the slimmed Alvida. That is exactly the serial's installments 1 and 3-14 (onepiece.fandom's serial page lists their covers as ch 35, 37, 39, 40, 42, 43, 46, 47, 48, 50, 51, 53, 54), and animefillerguide's row 46 prints the same set: '35, 37, 39, 40, 42, 43, 46-48, 50, 51, 53, 54'. The framing (the Straw Hats sailing toward Loguetown at night) is anime-made and adapts no mainline pages. A cover number is the host chapter's number, not a story position (ch 35's covers sit beside Syrup Village; the episode airs between eps 45 (96) and 48 (97)), so no anchor can be honest. The mainline fence is untouched. The tie is the side_story annotation.",
+      "sources": [
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_46",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Buggy%27s_Crew_Adventure_Chronicles",
+        "https://www.animefillerguide.com/anime/one-piece/",
+        "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=ONE%20PIECE%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7"
+      ]
+    },
+    {
+      "episode": 47,
+      "why": "A44 position-less, the same basis as ep 46 and 453-456: the plot is the second half of Buggy's Crew Adventure Chronicles. The Buggy Pirates hold Buggy's funeral, Mohji and Cabaji fight their twelve-hour succession duel, sleepwalking Richie wins, the Richie Pirates are captured by the cannibal (Kumate) tribe, and Buggy reassembles and rescues them. onepiece.fandom's serial page lists those installments as covers of ch 36 and 55-75 (installment 2 'Mohji and Cabaji' = ch 36, installments 15-28 = ch 55-75, the two 'Adventures of Richie's Pirate Crew!' bonus covers = ch 62-63), and animefillerguide's row 47 prints '36, 55, 57-60, 62, 63, 65-68, 71-75'. The Straw Hats nearing Loguetown is anime framing with no mainline pages. No chapter number holds this content as a position, so there is no anchor. The tie is the side_story annotation.",
+      "sources": [
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_47",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Buggy%27s_Crew_Adventure_Chronicles",
+        "https://www.animefillerguide.com/anime/one-piece/",
+        "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=ONE%20PIECE%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7"
+      ]
+    },
+    {
+      "episode": 68,
+      "why": "A44 position-less: the plot is the Diary of Koby-Meppo (コビメッポ奮闘日記), Oda's second short-term cover serial, printed on the title pages of ch 83-119. Its pages are no position in the mainline chapter space, the same basis as 453-456. The episode animates installments 1-25: the chore-boy life, the window cleaning, the off-base lunch with Rika, the Morgan arraignment ship, Garp's arrival, Morgan taking Helmeppo hostage, Koby blocking the cannon, Bogard, Helmeppo's return, the apology and Garp taking the pair under his wing. animefillerguide's row 68 prints exactly those installments' host chapters, '83-85, 87-93, 95-99, 101, 102, 104-106, 108-110, 112, 113', which match onepiece.fandom's serial page title for title (installment 25 'Koby-Meppo, to the Marine Headquarters' = ch 113). The fandom's own Anime Notes compare the episode to the serial ('In the manga, Koby was seen holding guns ... before Bogard sliced the guns into pieces'). The Going Merry framing (Luffy remembering Koby when Morgan's name comes up) and Koby's dream are anime-made. The mainline fence (ep 67 → 114, ep 70 → 117) is untouched. The tie is the side_story annotation.",
+      "sources": [
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_68",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Diary_of_Koby-Meppo",
+        "https://www.animefillerguide.com/anime/one-piece/",
+        "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=ONE%20PIECE%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7"
+      ]
+    },
+    {
+      "episode": 69,
+      "why": "A44 position-less, the same basis as ep 68: the plot is the close of the Diary of Koby-Meppo. Koby and Helmeppo arrive at Marine Headquarters, do chores there, train at night, and are trained by Garp; Rika is left at Shells Town. These are installments 26-30, whose host chapters are ch 114, 116, 118 and 119 on onepiece.fandom's serial page, and animefillerguide's row 69 prints the same '114, 116, 118, 119'. The fandom's Anime Notes mark the anime's addition ('Koby and Helmeppo fighting Garp to prove themselves is added in the anime'), and the Merry framing (the newspaper photo of Koby, the water-drawing machine) is anime-made. The cover numbers 114-119 sit beside Whisky Peak / Little Garden in the mainline (ep 67 → 114, ep 70 → 117), but a cover is not its host chapter's story, so the row takes no anchor. The tie is the side_story annotation.",
+      "sources": [
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_69",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Diary_of_Koby-Meppo",
+        "https://www.animefillerguide.com/anime/one-piece/",
+        "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=ONE%20PIECE%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7"
+      ]
+    }
+  ],
+  "annotations": [
+    {
+      "episodes": [
+        46,
+        47
+      ],
+      "kind": "side_story",
+      "chapters": "Buggy's Crew Adventure Chronicles (バギー一味冒険記), cover-page serial ch 35-75 (covers)",
+      "note": "weight: significant, because the serial IS each episode's plot. Oda's first short-term cover serial (28 installments + 2 'Adventures of Richie's Pirate Crew!' bonus covers), drawn by the source's author and printed in the source's own chapters, so it is the source (the GTO / 453-456 rule) but carries no chapter number of its own (A44). Split: ep 46 = installments 1 and 3-14 (covers of ch 35, 37, 39, 40, 42, 43, 46-48, 50, 51, 53, 54: Buggy's raft, the giant bird, Gaimon, the alliance with Alvida); ep 47 = installment 2 and 15-28 plus the bonus covers (ch 36, 55, 57-60, 62, 63, 65-68, 71-75: the funeral, the 12-hour duel, Richie, the cannibals, the reunion). Sources: onepiece.fandom's serial page (titles with chapters) and animefillerguide's chapter cells for rows 46 / 47, which match it installment for installment; ja-WP leaves both rows unbolded (not アニメオリジナル by its legend). Added in the anime: the Straw Hats' framing scenes, and in ep 47 the Kumate tribe's name and the Buggy Pirates' new combination moves (the fandom's 'Non-Canon Techniques'). Neither 4Kids nor the remaster aired these two episodes (fandom)."
+    },
+    {
+      "episodes": [
+        68,
+        69
+      ],
+      "kind": "side_story",
+      "chapters": "Diary of Koby-Meppo (コビメッポ奮闘日記), cover-page serial ch 83-119 (covers)",
+      "note": "weight: significant, because the serial IS each episode's plot. Oda's second short-term cover serial, 30 installments on the covers of ch 83-119; drawn by the source's author, so it is the source, but position-less (A44). Split: ep 68 = installments 1-25 (covers of ch 83-85, 87-93, 95-99, 101, 102, 104-106, 108-110, 112, 113: the chores, the Morgan arraignment, Garp, the hostage escape, the apology, 'I shall take these two under my wing'); ep 69 = installments 26-30 (covers of ch 114, 116, 118, 119: Marine HQ chores, the night training, the farewell to Rika, Garp's laughter). Sources: onepiece.fandom's Diary of Koby-Meppo page, which lists titles with chapters and calls itself 'the second cover story to be animated' in 'two episodes', and animefillerguide's chapter cells for rows 68 / 69; ja-WP leaves both rows unbolded. Added in the anime: Garp's first on-screen appearance with his dog hat, the Going Merry framing (Luffy remembering Koby; the newspaper in ep 69), and the Koby/Helmeppo-vs-Garp test (fandom ep 69 note: 'added in the anime')."
+    },
+    {
+      "episodes": [
+        49
+      ],
+      "kind": "divergence",
+      "chapters": "97",
+      "note": "weight: sliver. These are beats added around the adapted chapter, not a second plot (T28 faithfulness clause): Smoker confronting Luffy at the execution platform and Luffy's misfired attack launching him away; Luffy spotting the disguised Buggy Pirates and running back; Tashigi making Zoro work as a janitor to pay for her glasses; Zoro attacking two Marines who recognise him and taking their money; Tashigi informed back at base. In the manga Smoker and Luffy do not meet until the execution (ch 99-100), and the sword shop follows straight on from the street encounter (ch 96-97). Source: onepiece.fandom Episode 49 summary against Chapter 97's long summary."
+    },
+    {
+      "episodes": [
+        101
+      ],
+      "kind": "partial",
+      "chapters": "159 (Ace's farewell)",
+      "note": "weight: significant, under T28's sole-adaptation exception (both halves are stated in the anchor's why): these pages air in no other episode, and the Vivre Card is a load-bearing beat (Impel Down / Marineford). Size: about 2-3 minutes, the closing scene (AFG: from 20:35 to the end). The rest of the episode is the anime-original Scorpion plot (Scorpion, Popo, Chip and Dip, the Badlands), so the row is MIXED, not canon. Restaged: in the manga Ace gives the paper on the Going Merry at Nanohana before routing the Billions ships; here it is in the desert after the Scorpion duel."
+    },
+    {
+      "episodes": [
+        101
+      ],
+      "kind": "rearranged",
+      "chapters": "159",
+      "note": "Ch 159 is split out of order across three episodes. Ep 95 has the Billions-ship destruction, moved ahead of the farewell; ep 96 has Vivi sending Karoo with the letter (moved, per the fandom's ep 96 notes); ep 101 has Ace's farewell, held back five episodes because the anime keeps Ace with the crew through the desert (eps 96-101; the fandom's ep 96 note: 'All scenes with Ace were added'). The anchor on 101 (END 159) is therefore a back-jump behind ep 100's END 164: first-time pages, not a re-showing."
+    },
+    {
+      "episodes": [
+        174
+      ],
+      "kind": "partial",
+      "chapters": "266 (opening)",
+      "note": "Ch 266 is shared with ep 175 (fandom Skypiea Arc: c266 → eps 174 and 175; AFG prints 266 on both rows). Ep 174 takes the opening, Robin reaching Shandora's town centre and finding that the layout does not match the map; ep 175 takes Chopper vs Ohm and the rest. Unsized: no source gives the page split, so under the Dai convention the END advances to 266 and the walk reads the chapter as open here."
+    },
+    {
+      "episodes": [
+        174
+      ],
+      "kind": "rearranged",
+      "chapters": "268, 272",
+      "note": "weight: sliver, because each is a fragment of Robin's thread pulled ahead of its running order, and each chapter is adapted properly later: ch 268 (Robin digging down into the lower ruins and the final-page discovery of Shandora) by ep 176, and ch 272 (no gold; the poneglyph was on the golden bell, which is missing; 'the city fought to protect the poneglyph', a line ep 178 repeats) by eps 178-179. Two sources each: the fandom Skypiea Arc refs 'Chapter 268 and Episodes 174 & 176' and 'Chapter 272 and Episodes 174, 178–179', and animefillerguide's row-174 cell '…, 268, 272'. They are not the END (A4: running order; the beelzebub 46/47 trap of a graft promoted to a position). Whether ep 176 re-animates the 268 discovery page or only the rest of the chapter is not stated by any source: the fandom's ep 176 summary has no Robin paragraph. That is silence, not a finding."
+    },
+    {
+      "episodes": [
+        265
+      ],
+      "kind": "partial",
+      "chapters": "378 (opening)",
+      "note": "weight: significant but single-lineage. The giants Kashii and Oimo flattening the Kairiki Destroyers is the opening of ch 378 ('they are easily defeated by them despite being the strongest members of the Franky Family'), and ep 265 shows it. onepiece.fandom alone credits it (Enies Lobby Arc c378 → eps 265 and 266; ep 266's summary opens 'Even after the Kairiki Destroyers are defeated'). animefillerguide prints '388', which is not 378 and cannot be counted. R3 before A47: the END is held at 377; the share stays visible here and in chapters_adapted. A second lineage (a licensor synopsis) would advance it to 378."
+    },
+    {
+      "episodes": [
+        430
+      ],
+      "kind": "partial",
+      "chapters": "528 (p.16-19)",
+      "note": "The 4-page tail of ch 528 (the smashed Level 2 monitor room; Hancock's party descending; Jinbe in Ace's cell) opens the episode. Ch 528 p.2-15 is ep 425's (fandom Qref c528.1 page=2-15 ep=425). A10: ≤5 pages, so this is not the START."
+    },
+    {
+      "episodes": [
+        425
+      ],
+      "kind": "graft",
+      "chapters": "530 (fragment: Sengoku's Shiki remark)",
+      "note": "weight: sliver, because it is a single out-of-order beat moved ahead of its chapter. The scene is ep 425's coda: Sengoku at Marineford learns Luffy has entered Impel Down and remembers Shiki the Golden Lion, the only man ever to escape it, with Shiki's full silhouette shown 'one month before his official appearance in Strong World' (fandom ep 425 note: a film tie-in). In the manga it is part of ch 530's Marine Headquarters scene ('Sengoku reveals that a man named Golden Lion ... had escaped 20 years ago'). Ch 530 is adapted properly by ep 431 (fandom field 530 p.2-18 + 1st panel p.19; its summary has Sengoku berating Garp at Marine HQ) and ep 432. This tie is what manufactured ep 425's stored END 530: see the repair."
+    },
+    {
+      "episodes": [
+        48
+      ],
+      "kind": "partial",
+      "chapters": "97 (opening)",
+      "note": "Ch 97's opening pages, Nami's clothes fitting and Luffy reaching and reflecting at Roger's execution platform, are ep 48's (the fandom's ep 48 notes describe Nami's outfits; the summary ends as Luffy 'finally locates the execution platform'); the arms shop onward is ep 49 (fandom Loguetown Arc c97 → eps 48 and 49). This goes with the ep 48 repair."
+    }
+  ],
+  "repairs": [
+    {
+      "episode": 48,
+      "target": "anchor",
+      "kind": "fence",
+      "field": "end_chapter / chapters_adapted",
+      "old": "ep48→98 [96] {96-98} v11 (afg)",
+      "new": "ep48→97 [96] {96, 97 (opening: Nami's fitting, Luffy at Roger's platform)} v11 (manual)",
+      "why": "No ch 98 page is in ep 48. Ch 98 「暗雲」 is Luffy on the platform addressed by Alvida, the reveal of Buggy, Cabaji shackling him, and Smoker deciding to wait for the execution. Its first animation is ep 52 (title 「バギーのリベンジ！処刑台で笑う男！」; fandom field 'Chapter 98 (p. 3-19) / Chapter 99 (p. 2-19) / Chapter 100 (p. 1)'), and its shopping page is ep 51's stored graft {98}. onepiece.fandom's Loguetown Arc page cites ch 98 to 'ep=51|ep2=52' and ch 97 to 'ep=48|ep2=49', and ep 48's own summary has no Alvida, Buggy or Cabaji: its Smoker is the anime's Gally fight and the Gold Roger bar. The '98' is animefillerguide's chapter cell ('96, 97, 98'), a reading-position conversion, not an adaptation claim. Kept, the value makes ep 49 (END 97) read as a back-jump that never happened. P8: the row is derivation-tier (afg), so the repaired value must land at the manual tier or AFG's next re-derive restores it. Outside the ask, but it is the fence ep 49's anchor needs.",
+      "sources": [
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Loguetown_Arc",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_48",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_52",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_98",
+        "https://www.animefillerguide.com/anime/one-piece/"
+      ]
+    },
+    {
+      "episode": 425,
+      "target": "anchor",
+      "kind": "fence",
+      "field": "end_chapter / chapters_adapted",
+      "old": "ep425→530 [528] {528, 530} v54 (afg)",
+      "new": "ep425→528 [528] {528 (p.2-15), 530 (fragment, relocated ahead: Sengoku's Shiki remark; ch 530 is adapted by eps 431-432)} v54 (manual)",
+      "why": "The beelzebub 46/47 shape: a relocated fragment promoted to the row's END. Ep 425 adapts ch 528 p.2-15 (onepiece.fandom Impel Down Arc: {{Qref|name=c528.1|chap=528|page=2-15|ep=425}}): the Basilisk, the Level 2 monitor room smashed by Gigant Pistol, Hancock's party at Magellan's office, the intruder alarm, and Mr. 3 in his cell. Its one ch 530 beat is the closing Marineford scene of Sengoku remembering Shiki. Ch 529 (Jinbe and Ace, the manticores, the sphinx) airs after it in ep 430 (fandom field '528 p.16-19 and 529 p.2-19'), and ch 530 proper in ep 431 (fandom field '530 p.2-18, 1st panel p.19'; Qref c530 → eps 431, 432; animefillerguide row 431 '530'). In running order the row ends in ch 528 (A4). AFG's '528, 530' on row 425 is the source of the stored value, and the 530 is kept as the graft annotation. P8: derivation-tier row, so the repair must land at the manual tier. Outside the ask, but it is the fence ep 430's anchor needs.",
+      "sources": [
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Impel_Down_Arc",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_425",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_430",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_431",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_530",
+        "https://www.animefillerguide.com/anime/one-piece/"
+      ]
+    }
+  ],
+  "type_corrections": [
+    {
+      "episodes": [
+        46,
+        47
+      ],
+      "stored_type": "mixed",
+      "type": "mixed",
+      "why": "CONFIRMED AS STORED. Source + non-source in one episode (T28): the plot is Oda's own cover serial (Buggy's Crew Adventure Chronicles), the source drawn by its author, wrapped in anime-made framing and padding (the Straw Hats' sailing scenes, the Kumate tribe's name, the new Buggy Pirate moves). The same ruling as 453-456 (Sean 2026-08-26): cover-serial rows are mixed + side_story and position-less (A44). AFL types both Mixed; ja-WP leaves both unbolded (not anime-original); onepiece.fandom treats them as the serial's adaptation (the serial page's 'two episodes adapting this arc').",
+      "sources": [
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Buggy%27s_Crew_Adventure_Chronicles",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_46",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_47",
+        "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=ONE%20PIECE%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7",
+        "https://www.animefillerguide.com/anime/one-piece/"
+      ]
+    },
+    {
+      "episodes": [
+        68,
+        69
+      ],
+      "stored_type": "mixed",
+      "type": "mixed",
+      "why": "CONFIRMED AS STORED. Source + non-source in one episode (T28): the plot is the Diary of Koby-Meppo cover serial, with anime-made framing on the Going Merry and the anime's added Garp test (fandom ep 69 note). The same ruling as 453-456: mixed + side_story, position-less (A44). AFL types both Mixed; ja-WP leaves both unbolded; onepiece.fandom's serial page counts them as its 'two episodes'.",
+      "sources": [
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Diary_of_Koby-Meppo",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_68",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_69",
+        "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=ONE%20PIECE%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7",
+        "https://www.animefillerguide.com/anime/one-piece/"
+      ]
+    },
+    {
+      "episodes": [
+        101
+      ],
+      "stored_type": "mixed",
+      "type": "mixed",
+      "why": "CONFIRMED AS STORED, under T28's SOLE-ADAPTATION EXCEPTION, both halves stated. The source share is a fragment (Ace's farewell from ch 159, about 2-3 minutes from 20:35 per animefillerguide) inside an anime-original plot (Scorpion; ja-WP bold + 「一部原作のストーリーあり。」), so by share alone it would be filler + graft. Half one: those pages appear in no other episode (ep 95 animates ch 159's Billions rout, and the fandom's ep 96 notes say Ace's later scenes are anime additions because in the manga he had already left). Half two: the beat is a major plot point, the Vivre Card (fandom ep 101 note: 'one major manga event ... an important factor later on during the Impel Down Arc'). Both hold, so the row is MIXED and carries the anchor (159 + rearranged).",
+      "sources": [
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_101",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_96",
+        "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_159",
+        "https://www.animefillerguide.com/anime/one-piece/",
+        "https://ja.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=ONE%20PIECE%E3%81%AE%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7"
+      ]
+    }
+  ],
+  "structure": {
+    "notes": "Row identity first (R20): every target row was joined on TITLE and air date. ja-WP's 「ONE PIECEのアニメエピソード一覧」 gives 46 = 2000-11-01, 47 = 11-08, 49 = 11-22, 68 = 2001-05-13, 69 = 05-20, 101 = 2002-02-17, 174 = 2003-11-16, 265 = 2006-06-04, 430 = 2009-12-13, all equal to the stored air dates, so no date repairs. animefillerguide's rows 44-49, 52, 67-70, 95-103, 173-175, 264-266, 424-431 match ours by title (no offset in these zones). Stored types are kept on all nine rows: 46, 47, 68, 69, 101 mixed; 49, 174, 265, 430 canon. SHAPE: four rows are cover-serial adaptations, position-less (A44): 46 and 47 = Buggy's Crew Adventure Chronicles (covers of ch 35-75); 68 and 69 = Diary of Koby-Meppo (covers of ch 83-119). These are the 1999-2001 counterparts of the stored 453-456 shape and get the same side_story + anchor_hostile delivery. Five rows anchor: 49 → 97, 101 → 159 (sole-adaptation exception, rearranged), 174 → 266 [265], 265 → 377 [376], 430 → 529. Two fence repairs on afg-tier rows, both one shape (an AFG chapter cell promoted to an END): ep 48 98 → 97 and ep 425 530 → 528. Without them, ep 49 and ep 430 would each read as a false back-jump. INSTRUMENTS: onepiece.fandom (episode infoboxes: chapter fields are present on 430 and the 172/173/424/431 neighbours, empty on the rest; arc pages' {{Qref|chap|page|ep}} citations; chapter pages; the two cover-serial pages), read only through the MediaWiki API. animefillerguide's chapter cells and notes form the second lineage; its cells here are content-true, and on the cover-serial rows they list the exact installment set, so they are not a reading-position plateau. ja-WP's episode list is a typing cross-check only: bold = anime-original; 101 is bold with 「一部原作のストーリーあり。」, the other eight are unbolded. REFUSED SOURCE (S57; reported, not worked around): OPwiki, the German One Piece wiki used by earlier One Piece verdicts for 'Umgesetzte Kapitel' page splits. Its API (https://opwiki.org/api.php?action=query&prop=revisions&titles=Episode_46) returns a PHP fatal error, and its raw-wikitext endpoint (https://opwiki.org/wiki?title=Episode_046&action=raw) returns a page reading 'Du musst dich anmelden, um Seiten lesen zu können' (a login link inside the sentence; a login is required to read pages). No page was open before it (a direct fetch). I did not try the rendered page or a cache. Reading OPwiki again would take a sign-in by Sean in his browser, or a decision that the rendered page is a separate permitted route. Its page splits would most help the ep 265 378 share and the ep 174 266 split. No continue_points, per the batch-25 protocol.",
+    "per_row": {
+      "46": "anchor_hostile A44 + side_story (Buggy serial, installments 1, 3-14)",
+      "47": "anchor_hostile A44 + side_story (Buggy serial, installments 2, 15-28 + 2 bonus)",
+      "49": "anchor 97 [97]; fence repair on ep 48 (98 → 97)",
+      "68": "anchor_hostile A44 + side_story (Koby-Meppo, installments 1-25)",
+      "69": "anchor_hostile A44 + side_story (Koby-Meppo, installments 26-30)",
+      "101": "anchor 159 [159] + partial + rearranged (sole-adaptation exception)",
+      "174": "anchor 266 [265] + partial{266} + rearranged{268, 272}",
+      "265": "anchor 377 [376] + single-lineage partial{378}",
+      "430": "anchor 529 [529]; fence repair on ep 425 (530 → 528) + graft{530}"
+    }
+  },
+  "flags_for_sean": [
+    "1. Ep 101 anchors at ch 159, five chapters behind ep 100's END 164. This uses T28's sole-adaptation exception (the Vivre Card hand-off airs only here and is load-bearing for Impel Down), so the row stays mixed and carries the anchor + rearranged. The alternative is anchor_hostile: an A44 fragment inside an original plot, which would leave ch 159's farewell pages reading as never adapted. My recommendation: the anchor (the FotNS 57 witness shape).",
+    "2. Two fence repairs touch derivation-tier (afg) rows outside the ask: ep 48 END 98 → 97, and ep 425 END 530 → 528 with a graft{530}. P8: both must be applied at the manual tier, or AFG's next re-derive restores the bad ENDs.",
+    "3. OPwiki (opwiki.org) is now login-gated for raw reads and its API errors (S57). Earlier One Piece verdicts cite it about 100 times as the page-split instrument. If it is to stay an instrument, it needs Sean's sign-in, or a ruling on whether its rendered page is in bounds. Refused page: https://opwiki.org/wiki?title=Episode_046&action=raw (no page before it; direct fetch).",
+    "4. Ep 265's END is held at 377, not 378, under R3 before A47: only onepiece.fandom credits ch 378's opening to ep 265, and animefillerguide's cell reads '388' (likely a typo, not countable). A licensor synopsis (Toei / Fuji TV 2006 back numbers via the Wayback Machine) is the one-row job that would settle it."
+  ]
+}

@@ -1,0 +1,443 @@
+{
+ "series_id": "naruto-shippuden",
+ "summary": "Batch 25 wave 1, lane A2: Naruto Shippuden rows 1-16 anchored — sixteen new anchors, ch 245-261, vols 28-29: 1 → 245 [245], 2 → 247 [245], 3 → 248 [246], 4 → 248 [246], 5 → 249 [248], 6 → 249 [249], 7 → 250 [250], 8 → 251 [250], 9 → 252 [251], 10 → 253 [253], 11 → 254 [253], 12 → 256 [254], 13 → 257 [256], 14 → 259 [258], 15 → 260 [258], 16 → 261 [260]; confidence high on 12 rows, medium on 7, 10, 12 and 13 (the rows where the chapter-set witnesses disagree and A47's existence clause holds the END). No anchor_hostile rows, no type_corrections (all 16 stay mixed as stored; the AFL-vs-AFG typing split is flagged), no repairs (stored dates match TV Tokyo; the ep-32 fence END 281 is confirmed). Two pulled-forward blocks are qualified, never the END: ep 10's cold open (ch 254 close + 255 opening) and ep 16's ch-266 council scene (page position unsettled). Seam: ep 16 ends inside ch 261; row 17 starts in 261 and runs into 262. NO continue_points (batch 25).",
+ "anchors": [
+  {
+   "episode": 1,
+   "end_chapter": 245,
+   "start_chapter": 245,
+   "chapters_adapted": "245 (first part: Naruto and Jiraiya enter by the gate, the reunion with Sakura and Konohamaru, the Sexy Technique exchange and Sakura's punch, the report to Tsunade; ch 245's Kakashi greeting and the Jiraiya hand-over open ep 2), 307-309 (flash-forward only: the cold-open dream of the Sasuke reunion — adapted properly in eps 51-52)",
+   "volume": 28,
+   "confidence": "high",
+   "why": "NEW ANCHOR (row had no chapters). CONTENT: TV Tokyo 帰郷 (2007-02-15): 「綱手の顔岩が増えた木ノ葉の里では、下忍へと成長した木ノ葉丸軍団が担当のエビスの元、Ｄランク任務にいそしんでいた…そんな折、木ノ葉の門をくぐる人影があった。その人物こそ自来也との長き旅を終え、大きく成長したうずまきナルト本人だった！！」 = Narutopedia ch 245 ('After two-and-a-half years of training, Naruto returns to Konoha ... Naruto also runs into Sakura and Konohamaru soon after getting back. Konohamaru demonstrates his Sexy Technique ... Sakura demonstrates the monstrous strength ... by hitting Naruto'). The Team Ebisu cat mission that opens the body is anime-made (TV Tokyo's own first sentence; Narutopedia trivia: identical to the 2002 series' Tora mission). The episode ends at Tsunade's door before Kakashi appears — ch 245's Kakashi greeting / Icha Icha gift and Jiraiya's hand-over are ep 2's (Narutopedia ep 2 trivia: 'The first appearance of Kakashi after the timeskip is different to that of the manga'). END 245 (open — ep 2 finishes it). START 245 (the Kazekage Rescue arc 'covers chapters 245 to 281 ... and episodes 1 to 32', Narutopedia arc page). The cold-open dream (Sasuke at the hideout, the Nine-Tails and the Madara likeness) is a newly drawn flash-forward of the reunion that 'does not actually occur until Naruto: Shippūden episode 51' (Narutopedia trivia; en-WP: 'The episode begins with the preview of episode 51') — qualified, never a bare number. LINEAGE (R3): Narutopedia's per-episode `chapters=` fields for eps 1-17 were first typed by one editor (Simant) on 2009-10-03 in one sitting (page histories read); animefillerguide and listfist print exactly those 2009 values on every row 1-17 (7: 250, 251 / 8: 250 / 10: 253, 254 / 12: 254, 255 / 13: 256 ...), so the three are ONE lineage for the chapter SET. The live Narutopedia fields are later, unsummarised revisions (LeafShinobi 2013, Narutoguy420 2023, and Ara213 / Jiner455 between 2026-10-24 and 2026-12-04, still churning: ep 5's 245 was added and removed within six weeks). The independent legs are CONTENT legs: TV Tokyo's own 2007 back-number synopses (web.archive.org, 2007-06-16 snapshot) and en-WP's season-1 episode summaries, each matched beat by beat against Narutopedia's per-CHAPTER summaries (and en-WP's volume list for titles).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Homecoming_(episode)",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Naruto%27s_Homecoming!!",
+    "https://web.archive.org/web/20070616095712/http://www.tv-tokyo.co.jp:80/anime/naruto/episodes.html",
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+    "https://www.animefillerguide.com/anime/naruto-shippuden/"
+   ]
+  },
+  {
+   "episode": 2,
+   "end_chapter": 247,
+   "start_chapter": 245,
+   "chapters_adapted": "245 (remainder: Kakashi at Tsunade's window receives Icha Icha Tactics, Jiraiya returns Naruto to Kakashi's care with the Akatsuki warning, the bell-test challenge set), 246 (opening: Training Ground 3 at night, Kakashi raises his forehead protector for the Sharingan), 247 (through Yūra killing the border guards: Shikamaru and Temari, the ranks and Gaara as Kazekage, the Suna council and Yūra's headache, Sasori and Deidara at the gate — the chapter's closing Sasori/Deidara exchange opens ep 3)",
+   "volume": 28,
+   "confidence": "high",
+   "why": "NEW ANCHOR. CONTENT: TV Tokyo 暁、始動 (2007-02-15): 「自来也の最新作『イチャイチャタクティクス』を受け取り浮かれるカカシ。しかし自来也は暁が動き出したという極秘情報をも里に持ち帰った…かつて行った『サバイバル演習』にてカカシに挑む事になる。一方、砂の里では風影となった我愛羅の近くで不審な動きが始まろうとしていた。遂に『暁』のメンバーが砂の里に降り立ったのだ。」 = Narutopedia ch 245 (Kakashi 'receives Icha Icha Tactics as a gift from Naruto ... Jiraiya leaves Naruto's training up to Kakashi ... who suggests they have a bell test') + ch 246's opening ('Kakashi does not read his new Icha Icha Tactics book and immediately uncovers his Sharingan') + ch 247 ('They run into Shikamaru escorting Temari ... Gaara has become the Fifth Kazekage. In Sunagakure, Gaara has a meeting with the village's council ... Yūra begins acting peculiar ... He eliminates Sunagakure's border guards'). en-WP ep 2 corroborates every thread ('Learning that all of his friends were promoted to Chunin ... gives a copy of Jiraiya's new book ... before Yura senses Sasori and Deidara arriving'). The anime reorders 245's Kakashi greeting after 247's Shikamaru/Temari meeting (rearranged, a position note). END 247 (A4; the 247 share is the chapter's bulk, not a scrap — ep 3 opens on its closing exchange). START 245. LINEAGE (R3): Narutopedia's per-episode `chapters=` fields for eps 1-17 were first typed by one editor (Simant) on 2009-10-03 in one sitting (page histories read); animefillerguide and listfist print exactly those 2009 values on every row 1-17 (7: 250, 251 / 8: 250 / 10: 253, 254 / 12: 254, 255 / 13: 256 ...), so the three are ONE lineage for the chapter SET. The live Narutopedia fields are later, unsummarised revisions (LeafShinobi 2013, Narutoguy420 2023, and Ara213 / Jiner455 between 2026-10-24 and 2026-12-04, still churning: ep 5's 245 was added and removed within six weeks). The independent legs are CONTENT legs: TV Tokyo's own 2007 back-number synopses (web.archive.org, 2007-06-16 snapshot) and en-WP's season-1 episode summaries, each matched beat by beat against Narutopedia's per-CHAPTER summaries (and en-WP's volume list for titles).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=The_Akatsuki_Makes_Its_Move",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Naruto%27s_Homecoming!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=The_Pair%27s_Growth!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Intruders_in_Suna",
+    "https://web.archive.org/web/20070616095712/http://www.tv-tokyo.co.jp:80/anime/naruto/episodes.html",
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+    "https://www.animefillerguide.com/anime/naruto-shippuden/"
+   ]
+  },
+  {
+   "episode": 3,
+   "end_chapter": 248,
+   "start_chapter": 246,
+   "chapters_adapted": "246 (bell-test body: Naruto's shadow-clone attacks, Sakura's ground-breaking strength, Kakashi's Sharingan from the start — expanded by the anime, see divergence; the test's close is ep 4's), 247 (closing pages: Sasori praises Yūra the sleeper agent and Deidara sets off alone on his clay bird), 248 (opening: Deidara's clay kills the sky watch and Gaara confronts him — the aerial battle is ep 4's)",
+   "volume": 28,
+   "confidence": "high",
+   "why": "NEW ANCHOR. CONTENT: TV Tokyo 修業の成果 (2007-02-22): 「白熱するナルト達のサバイバル演習。二人の成長を肌で感じるカカシは、はじめから写輪眼を解放する…その頃、砂の里では我愛羅を狙う暁のデイダラが極秘潜入工作を開始していた。たやすく張り巡らされた数々の警備を突破していくデイダラ。潜入成功かと思われたそのとき――。」 = Narutopedia ch 246 (the bell test; 'Naruto once again attacks before being given permission, though he is not as easily subdued') and ch 248's opening ('Deidara, riding a clay bird, eliminates Sunagakure's scouts ... When he infiltrates the village he is immediately confronted by Gaara'); en-WP ep 3: 'Deidara ... stealthily infiltrates the village from the air, taking out three men who are tasked with watching the sky. However, he is confronted by Gaara'. The ch-247 tail is in the 2009 chapter set (Simant 246, 247, 248) and in Narutopedia's synopsis ('Sasori and Deidara easily enter Sunagakure after Yūra ... killed the guards ... Deidara tells Sasori to hang back') against ch 247's close ('Sasori is glad to see Yūra has remained a loyal sleeper agent, and Deidara prepares to capture Gaara'). END 248 (open). START 246 (the episode opens on the bell test). LINEAGE (R3): Narutopedia's per-episode `chapters=` fields for eps 1-17 were first typed by one editor (Simant) on 2009-10-03 in one sitting (page histories read); animefillerguide and listfist print exactly those 2009 values on every row 1-17 (7: 250, 251 / 8: 250 / 10: 253, 254 / 12: 254, 255 / 13: 256 ...), so the three are ONE lineage for the chapter SET. The live Narutopedia fields are later, unsummarised revisions (LeafShinobi 2013, Narutoguy420 2023, and Ara213 / Jiner455 between 2026-10-24 and 2026-12-04, still churning: ep 5's 245 was added and removed within six weeks). The independent legs are CONTENT legs: TV Tokyo's own 2007 back-number synopses (web.archive.org, 2007-06-16 snapshot) and en-WP's season-1 episode summaries, each matched beat by beat against Narutopedia's per-CHAPTER summaries (and en-WP's volume list for titles).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=The_Results_of_Training",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=The_Pair%27s_Growth!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Intruders_in_Suna",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Suna%27s_Welcome_Attack%E2%80%A6!!",
+    "https://web.archive.org/web/20070616095712/http://www.tv-tokyo.co.jp:80/anime/naruto/episodes.html",
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+    "https://www.animefillerguide.com/anime/naruto-shippuden/"
+   ]
+  },
+  {
+   "episode": 4,
+   "end_chapter": 248,
+   "start_chapter": 246,
+   "chapters_adapted": "246 (closing pages: the stalemate and the Icha Icha spoiler gamble — Kakashi shuts his ears and eyes and the bells are taken), 248 (the aerial battle body: the pseudo-Shukaku arms, the sand platform, the C1 barrage absorbed, the sand cocoon and Sand Binding — the arm-crushing close is ep 5's)",
+   "volume": 28,
+   "confidence": "high",
+   "why": "NEW ANCHOR. CROSS-CUT: the anime interleaves the manga's two threads, opening on Suna (248) and closing the bell test (246) inside the episode. CONTENT: TV Tokyo 砂の人柱力 (2007-03-01): 「巨鳥に乗るデイダラと砂に乗る我愛羅の空中戦が展開される…一方、木ノ葉ではナルト達のサバイバル演習が続いていた…膠着する戦況。遂に二人は、いちかばちかのある作戦に出る。」; en-WP ep 4: 'Naruto, knowing about Kakashi's love for the book \"Make-Out Tactics\" threatens him to tell him a big spoiler. As Kakashi covers his ears ... Naruto and Sakura retrieve the bells' = Narutopedia ch 246's close ('he threatens to spoil the ending of Icha Icha Tactics, forcing Kakashi to shut his ears ... and his eyes ... This creates an opening for Naruto and Sakura to take a bell'). The 2009 set (Simant; = AFG/listfist) printed 248 alone — the 246 share is on TV Tokyo + en-WP + Ara213's 2026 field: AFG's omission is the coarse 2009 value, not a dissent. Kakashi's three-element barrage is not in the ch-246 summary (divergence). END 248 (open — ep 5 carries the arm crush). START 246 (the lowest chapter with first-time pages; the episode's first scene is 248). LINEAGE (R3): Narutopedia's per-episode `chapters=` fields for eps 1-17 were first typed by one editor (Simant) on 2009-10-03 in one sitting (page histories read); animefillerguide and listfist print exactly those 2009 values on every row 1-17 (7: 250, 251 / 8: 250 / 10: 253, 254 / 12: 254, 255 / 13: 256 ...), so the three are ONE lineage for the chapter SET. The live Narutopedia fields are later, unsummarised revisions (LeafShinobi 2013, Narutoguy420 2023, and Ara213 / Jiner455 between 2026-10-24 and 2026-12-04, still churning: ep 5's 245 was added and removed within six weeks). The independent legs are CONTENT legs: TV Tokyo's own 2007 back-number synopses (web.archive.org, 2007-06-16 snapshot) and en-WP's season-1 episode summaries, each matched beat by beat against Narutopedia's per-CHAPTER summaries (and en-WP's volume list for titles).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=The_Jinch%C5%ABriki_of_the_Sand",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=The_Pair%27s_Growth!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Suna%27s_Welcome_Attack%E2%80%A6!!",
+    "https://web.archive.org/web/20070616095712/http://www.tv-tokyo.co.jp:80/anime/naruto/episodes.html",
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+    "https://www.animefillerguide.com/anime/naruto-shippuden/"
+   ]
+  },
+  {
+   "episode": 5,
+   "end_chapter": 249,
+   "start_chapter": 248,
+   "chapters_adapted": "248 (closing pages: Gaara's Sand Binding Coffin crushes Deidara's left arm), 249 (through the C3 drop: Deidara's two-sands deduction, Baki's fear of Shukaku, Kankurō's memory of Gaara's resolve, the village rallying, the C3 dropped — Gaara's shield, the hidden clay and the capture are ep 6's), 245 (relocated beat only: Jiraiya's departure lines — Akatsuki on the move, Naruto back in Kakashi's care — moved from the homecoming chapter)",
+   "volume": 28,
+   "confidence": "high",
+   "why": "NEW ANCHOR. CONTENT: TV Tokyo 風影として…！ (2007-03-15): 「カカシとの勝負に勝ち…綱手は二人の力を認め、三人一組(スリーマンセル)としてカカシ班に配属する…一方、砂の里では我愛羅とデイダラの激しい戦闘が続いていた。戦況を見守るバキは万一、守鶴が発現した場合を考え警戒するが、カンクロウはその可能性を否定する。」 = Narutopedia ch 249 ('The Sunagakure villagers watch the battle from the ground below, Kankurō remembering Gaara's desire to protect the village ... Deidara drops a C3 explosive on the village'); en-WP ep 5: 'Gaara ... catches Deidara's arm and breaks it using the Sand Coffin Technique ... Deidara summons a huge puppet, which is an explosive named C3 ... and drops it on the Hidden Sand' — the arm crush is ch 248's close ('Deidara's left arm is ultimately crushed by Gaara's sand'), on en-WP + Narutopedia's synopsis + the 2023/2026 fields (the 2009 set printed 249 alone). The 245 beat: Narutopedia ep-5 trivia 'The adaptation of chapter 245 in this episode is Jiraiya leaving. He says the same lines, but he originally left in 245', en-WP 'Jiraiya tells Kakashi that he is entrusting Naruto back to Kakashi ... and will be leaving'. Narutopedia's live field also lists 247 (Ara213 2026-10-24, kept by Jiner455 2026-12-04) — no synopsis beat is 247's; single-source, not carried. END 249 (open). START 248 (A10: a leading share of the preceding chapter counts; the arm crush is the 248 climax, not a sliver; the relocated 245 lines are never the START, A12). LINEAGE (R3): Narutopedia's per-episode `chapters=` fields for eps 1-17 were first typed by one editor (Simant) on 2009-10-03 in one sitting (page histories read); animefillerguide and listfist print exactly those 2009 values on every row 1-17 (7: 250, 251 / 8: 250 / 10: 253, 254 / 12: 254, 255 / 13: 256 ...), so the three are ONE lineage for the chapter SET. The live Narutopedia fields are later, unsummarised revisions (LeafShinobi 2013, Narutoguy420 2023, and Ara213 / Jiner455 between 2026-10-24 and 2026-12-04, still churning: ep 5's 245 was added and removed within six weeks). The independent legs are CONTENT legs: TV Tokyo's own 2007 back-number synopses (web.archive.org, 2007-06-16 snapshot) and en-WP's season-1 episode summaries, each matched beat by beat against Narutopedia's per-CHAPTER summaries (and en-WP's volume list for titles).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=The_Kazekage_Stands_Tall",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Naruto%27s_Homecoming!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Suna%27s_Welcome_Attack%E2%80%A6!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=As_Kazekage%E2%80%A6!!",
+    "https://web.archive.org/web/20070616095712/http://www.tv-tokyo.co.jp:80/anime/naruto/episodes.html",
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=timestamp|user|comment|content&rvslots=main&rvlimit=50&rvdir=newer&titles=The_Kazekage_Stands_Tall"
+   ]
+  },
+  {
+   "episode": 6,
+   "end_chapter": 249,
+   "start_chapter": 249,
+   "chapters_adapted": "249 (remainder: Gaara's sand umbrella stops the C3, the clay hidden in the special sand detonates his shell, he carries the falling sand out of the village with his last chakra, and Deidara takes him), 248 (callback only: Deidara's explanation that he slipped clay into the sand when his arm was crushed — the crush was animated in ep 5)",
+   "volume": 28,
+   "confidence": "high",
+   "why": "NEW ANCHOR. CONTENT: TV Tokyo ノルマクリアー (2007-03-29): 「デイダラの起爆粘土から里を守るため、チャクラを総動員して巨大な砂の盾を完成させる我愛羅…生じた隙から絶対防御を逆手に取られ、次々とデイダラの罠に絡め取られていく…遂に我愛羅は最後の力を里の為に使い、デイダラの手に落ちるのだった…。」 = Narutopedia ch 249 ('Gaara shields the village from the explosion ... Gaara finds that Deidara has managed to hide explosives in this special sand. After they detonate, Gaara uses the last of his energy to make sure that the sand from their battle should not fall on the entire village before Deidara captures him'); en-WP ep 6 the same. The 2009 set and AFG/listfist print 249; Narutoguy420's 2023 edit added 248 — the only 248-shaped beat is the arm-crush callback, which re-shows ep 5's material (qualified, never bare). The Ichiraku scene with Iruka (anime-original, half of Narutopedia's synopsis) and the Tsunade/Shizune mission-rank argument are divergence. END 249 — FINISHED here (ep 7 opens on ch 250's flight from the village). START 249. LINEAGE (R3): Narutopedia's per-episode `chapters=` fields for eps 1-17 were first typed by one editor (Simant) on 2009-10-03 in one sitting (page histories read); animefillerguide and listfist print exactly those 2009 values on every row 1-17 (7: 250, 251 / 8: 250 / 10: 253, 254 / 12: 254, 255 / 13: 256 ...), so the three are ONE lineage for the chapter SET. The live Narutopedia fields are later, unsummarised revisions (LeafShinobi 2013, Narutoguy420 2023, and Ara213 / Jiner455 between 2026-10-24 and 2026-12-04, still churning: ep 5's 245 was added and removed within six weeks). The independent legs are CONTENT legs: TV Tokyo's own 2007 back-number synopses (web.archive.org, 2007-06-16 snapshot) and en-WP's season-1 episode summaries, each matched beat by beat against Narutopedia's per-CHAPTER summaries (and en-WP's volume list for titles).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Mission_Cleared",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Suna%27s_Welcome_Attack%E2%80%A6!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=As_Kazekage%E2%80%A6!!",
+    "https://web.archive.org/web/20070616095712/http://www.tv-tokyo.co.jp:80/anime/naruto/episodes.html",
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+    "https://www.animefillerguide.com/anime/naruto-shippuden/"
+   ]
+  },
+  {
+   "episode": 7,
+   "end_chapter": 250,
+   "start_chapter": 250,
+   "chapters_adapted": "250 (first part: Deidara flies off with Gaara, Kankurō's pursuit, Suna's message sent by hawk, Kankurō catches the pair and Sasori stays behind to face his three puppets; the Konoha close — the kidnapping news and Team Kakashi's assignment — opens ep 8)",
+   "volume": 28,
+   "confidence": "medium",
+   "why": "NEW ANCHOR. CONTENT: TV Tokyo 疾走れカンクロウ (2007-03-29): 「力尽きた我愛羅を奪い去るデイダラ。カンクロウはバキの制止を振り切り…追跡を開始する…カンクロウは執念の追跡で、ただ一人暁の元に辿り着くのだった。一方その頃、木ノ葉ではナルト達が新チーム初任務の日を迎えていた。」 = Narutopedia ch 250 ('Deidara takes Gaara's unconscious body and flies off. Kankurō follows him while the other Sunagakure forces regroup and send word to Konoha ... they are confronted by Kankurō ... He brings out his three puppets'). The ch-250 Konoha close is ep 8's (TV Tokyo's 4/12 text below; Narutopedia ep 8 'the decoder delivers word ... Team Kakashi's mission is to ... assist the Suna'). DISSENT: the 2009 set (Simant; = AFG/listfist) prints 250, 251 for this row and 250 for ep 8; Ara213 moved the 251 to ep 8 on 2026-10-25. The content follows the move: ch 251 opens with Kankurō already beaten ('Kankurō has been defeated, his puppets destroyed ... Having managed to poison Kankurō') and the poisoning, Sasori as the puppets' maker and Jiraiya's gate warning are all ep 8 (TV Tokyo, en-WP, Narutopedia). The puppets Kuroari and Sanshōuo are smashed here (Narutopedia synopsis) — anime choreography of a fight the manga skips between 250 and 251, or 251's opening panels; no source sizes it, so END holds at 250 (R3: the 251 credit on this row is one lineage). The C-rank gold-convoy compromise, Naruto's dusty apartment, Sasori's traps on the pursuers and Shikamaru seeing Temari off are divergence. END 250 (open). START 250. LINEAGE (R3): Narutopedia's per-episode `chapters=` fields for eps 1-17 were first typed by one editor (Simant) on 2009-10-03 in one sitting (page histories read); animefillerguide and listfist print exactly those 2009 values on every row 1-17 (7: 250, 251 / 8: 250 / 10: 253, 254 / 12: 254, 255 / 13: 256 ...), so the three are ONE lineage for the chapter SET. The live Narutopedia fields are later, unsummarised revisions (LeafShinobi 2013, Narutoguy420 2023, and Ara213 / Jiner455 between 2026-10-24 and 2026-12-04, still churning: ep 5's 245 was added and removed within six weeks). The independent legs are CONTENT legs: TV Tokyo's own 2007 back-number synopses (web.archive.org, 2007-06-16 snapshot) and en-WP's season-1 episode summaries, each matched beat by beat against Narutopedia's per-CHAPTER summaries (and en-WP's volume list for titles).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Run,_Kankur%C5%8D",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=New_Team,_First_Mission!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=To_Suna%E2%80%A6!!",
+    "https://web.archive.org/web/20070616095712/http://www.tv-tokyo.co.jp:80/anime/naruto/episodes.html",
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=timestamp|user|comment|content&rvslots=main&rvlimit=50&rvdir=newer&titles=Run,_Kankur%C5%8D",
+    "https://www.animefillerguide.com/anime/naruto-shippuden/"
+   ]
+  },
+  {
+   "episode": 8,
+   "end_chapter": 251,
+   "start_chapter": 250,
+   "chapters_adapted": "250 (closing pages: the coded message reaches Konoha and Tsunade sends Team Kakashi to Suna), 251 (first part: Kankurō's puppets read and broken, Sasori revealed as their maker, the poisoned tail, Kankurō collapses; Jiraiya's 'that technique' warning at the gate — Kankurō's recovery and the meeting with Temari open ep 9)",
+   "volume": 28,
+   "confidence": "high",
+   "why": "NEW ANCHOR. CONTENT: TV Tokyo's 2007-04-12 pair — NOTE the page prints the two synopses under each other's headers (the text 「砂の里からの緊急通信により、暁による風影誘拐の報せが木ノ葉に届く。一刻を争うと判断した綱手は、早速『暁』に関しての情報をもつカカシ班を砂の里に向かわせる。一方、我愛羅を取り戻すべく暁との戦端を開くカンクロウ。しかし傀儡の仕込みを次々と読まれ苦境に追い込まれる。その敵の正体はカンクロウの傀儡の製作者であり…『赤砂のサソリ』だったのだ――！」 sits under 「人柱力の涙」 with images 070412c/d, while 「出撃、カカシ班」 carries 070412a/b and the Temari / tears text); bound by CONTENT, this is ep 8 (出撃、カカシ班 = 'Team Kakashi, Deployed'), matching en-WP ep 8 ('Kankuro fails to attack Sasori who uses his stinging tail to destroy Kankuro's puppets and injures Kankuro with the three day poison, before Sasori declares that he created Kankuro's puppets ... Tsunade ... assigns Naruto, Sakura and Kakashi') and Narutopedia ch 251 ('having created the puppets years ago, Sasori easily stops Kankurō. Having managed to poison Kankurō ... Jiraiya speaks with Naruto before he leaves, reminding him not to use that technique') + ch 250's close ('When they hear of Gaara's kidnapping, Tsunade immediately assigns them to go to Sunagakure'). The 2009 set printed 250 only (AFG/listfist); the 2026 field is 250, 251. Yurika the decoder is anime-made (divergence). END 251 (open). START 250. LINEAGE (R3): Narutopedia's per-episode `chapters=` fields for eps 1-17 were first typed by one editor (Simant) on 2009-10-03 in one sitting (page histories read); animefillerguide and listfist print exactly those 2009 values on every row 1-17 (7: 250, 251 / 8: 250 / 10: 253, 254 / 12: 254, 255 / 13: 256 ...), so the three are ONE lineage for the chapter SET. The live Narutopedia fields are later, unsummarised revisions (LeafShinobi 2013, Narutoguy420 2023, and Ara213 / Jiner455 between 2026-10-24 and 2026-12-04, still churning: ep 5's 245 was added and removed within six weeks). The independent legs are CONTENT legs: TV Tokyo's own 2007 back-number synopses (web.archive.org, 2007-06-16 snapshot) and en-WP's season-1 episode summaries, each matched beat by beat against Narutopedia's per-CHAPTER summaries (and en-WP's volume list for titles).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Team_Kakashi,_Deployed",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=New_Team,_First_Mission!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=To_Suna%E2%80%A6!!",
+    "https://web.archive.org/web/20070419125425/http://www.tv-tokyo.co.jp:80/anime/naruto/episodes.html",
+    "https://web.archive.org/web/20070616095712/http://www.tv-tokyo.co.jp:80/anime/naruto/episodes.html",
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=timestamp|user|comment|content&rvslots=main&rvlimit=50&rvdir=newer&titles=Team_Kakashi,_Deployed"
+   ]
+  },
+  {
+   "episode": 9,
+   "end_chapter": 252,
+   "start_chapter": 251,
+   "chapters_adapted": "251 (remainder: Kankurō found dying of an unknown poison and naming Sasori, Team Kakashi meeting Temari on the road), 252 (Temari joins, Naruto's jinchūriki speech, Sakura on Itachi and Orochimaru's vessel, Baki asks Chiyo and she learns the poisoner is her grandson Sasori)",
+   "volume": 28,
+   "confidence": "high",
+   "why": "NEW ANCHOR. CONTENT: TV Tokyo's other 04-12 synopsis (printed under the 出撃、カカシ班 header, bound to this row by content and by the title it describes): 「砂の里に急ぐ道すがら、テマリと合流するカカシ班…体に化物を飼うという、同じ苦しみを分かち合う仲間として心から我愛羅の身を案じるナルト。その涙はテマリの心を深く揺さぶる。一方、瀕死の状態で回収されるカンクロウ…このままでは二、三日の内に命が尽きると判明する。」 = Narutopedia ch 251's remainder ('Kankurō loses consciousness and is collected by Sunagakure forces ... Suna's medical-nin can't cure him ... As they head to Suna they encounter Temari') + ch 252 ('Naruto voices his disgust with Akatsuki for pursuing both Gaara and himself because they are jinchūriki ... Sakura also notes that Itachi ... In Sunagakure, Baki tries to get Chiyo to cure the poisoned Kankurō. She has no interest until she discovers that the one who poisoned Kankurō was Sasori, her grandson'); en-WP ep 9 the same threads. All three Narutopedia revisions and AFG/listfist agree 251, 252. Baki's sweep of the explosive tags is anime-made (divergence). END 252 (finished here; Narutopedia's live ep-10 field adds 252 from Narutoguy420's 2023 edit, single-source — at most Chiyo and Ebizō setting out). START 251. LINEAGE (R3): Narutopedia's per-episode `chapters=` fields for eps 1-17 were first typed by one editor (Simant) on 2009-10-03 in one sitting (page histories read); animefillerguide and listfist print exactly those 2009 values on every row 1-17 (7: 250, 251 / 8: 250 / 10: 253, 254 / 12: 254, 255 / 13: 256 ...), so the three are ONE lineage for the chapter SET. The live Narutopedia fields are later, unsummarised revisions (LeafShinobi 2013, Narutoguy420 2023, and Ara213 / Jiner455 between 2026-10-24 and 2026-12-04, still churning: ep 5's 245 was added and removed within six weeks). The independent legs are CONTENT legs: TV Tokyo's own 2007 back-number synopses (web.archive.org, 2007-06-16 snapshot) and en-WP's season-1 episode summaries, each matched beat by beat against Narutopedia's per-CHAPTER summaries (and en-WP's volume list for titles).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=The_Jinch%C5%ABriki%27s_Tears",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=To_Suna%E2%80%A6!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Feelings,_Running_Wild%E2%80%A6!!",
+    "https://web.archive.org/web/20070419125425/http://www.tv-tokyo.co.jp:80/anime/naruto/episodes.html",
+    "https://web.archive.org/web/20070616095712/http://www.tv-tokyo.co.jp:80/anime/naruto/episodes.html",
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+    "https://www.animefillerguide.com/anime/naruto-shippuden/"
+   ]
+  },
+  {
+   "episode": 10,
+   "end_chapter": 253,
+   "start_chapter": 253,
+   "chapters_adapted": "253 (first part: Chiyo and Ebizō's antidotes fail and only Tsunade could cure him, Tsunade's omens and Team Guy sent as backup, Team Kakashi through the sandstorm into Suna, Chiyo attacking Kakashi as the White Fang — the healing opens ep 11), 254 (closing pages, pulled forward as the cold open: Sasori and Deidara reach the hideout and the leader convenes the members), 255 (opening pages, pulled forward as the cold open: the three-day Phantom Dragons Nine Consuming Seals begins and Zetsu is posted at the entrance)",
+   "volume": 28,
+   "confidence": "medium",
+   "why": "NEW ANCHOR. CONTENT: TV Tokyo 封印術・幻龍九封尽 (2007-04-19): 「一刻を争うカンクロウの病状に手を尽くす砂忍達。しかしそれは毒の専門であるチヨ婆の手にすら余る代物だった…しかし肝心のナルト達は、砂嵐により行く手を阻まれてしまう。一方、木ノ葉にてカカシ班の任務の行方を案ずる綱手は最悪の事態を想定し、任務帰りのガイ班四名を援軍として砂へ走らせる。同じ頃、我愛羅を奪取しアジトに運んだ“暁”達は我愛羅から尾獣を引き剥がすべく『封印術・幻龍九封尽(げんりゅうきゅうふうじん)』を開始するのだった。」 = Narutopedia ch 253 ('Despite her best efforts, Chiyo can do nothing to help Kankurō. She suggests that only Tsunade would be able to counteract Sasori's poison. Team Kakashi and Temari arrive in Sunagakure ... Tsunade ... sends Team Guy as backup') for the body, and ch 254's close ('Sasori and Deidara arrive at an Akatsuki base with Gaara. They meet with their leader, who convenes the other members') + ch 255's opening ('Akatsuki begins removing Shukaku from Gaara's body, a process that will take three days'; Narutopedia's technique page: 'debut manga=255') for the titular cold open; en-WP ep 10: 'Deidara and Sasori arrive at the hideout cave, where their leader gathers ... they took three full days to extract and seal Shukaku ... Chiyo who attacks Kakashi, mistaking him for his father'. THE FORK (flagged for Sean): the cold open is FIRST-TIME pages of 254/255 never re-animated (ep 12 opens 'As the Akatsuki extraction continues'), but it is a pulled-forward block — the episode's running order returns to 253 and eps 11-12 then adapt 253-255 in the manga's order. Delivered on the catalog's pulled-forward convention (ep 152's 416, ep 155's 419, ep 159's 427 are qualified and never the END): END 253, the 254 / 255 pages qualified, `rearranged` names them. A4 read literally (furthest chapter in the row) would give END 255 and render eps 11-12 as a back-jump. Chapter set: 2009 = 253, 254 (AFG/listfist); 2023 Narutoguy420 = 252, 253, 254, 255 (the 252 is single-source — no synopsis beat is 252's). The sandstorm and Tsunade's cracked-mug / lottery omens are anime-made (divergence). END 253 (open). START 253 (the lowest chapter with first-time pages in running order's main body; the 254/255 cold open is relocated, A12's twin). LINEAGE (R3): Narutopedia's per-episode `chapters=` fields for eps 1-17 were first typed by one editor (Simant) on 2009-10-03 in one sitting (page histories read); animefillerguide and listfist print exactly those 2009 values on every row 1-17 (7: 250, 251 / 8: 250 / 10: 253, 254 / 12: 254, 255 / 13: 256 ...), so the three are ONE lineage for the chapter SET. The live Narutopedia fields are later, unsummarised revisions (LeafShinobi 2013, Narutoguy420 2023, and Ara213 / Jiner455 between 2026-10-24 and 2026-12-04, still churning: ep 5's 245 was added and removed within six weeks). The independent legs are CONTENT legs: TV Tokyo's own 2007 back-number synopses (web.archive.org, 2007-06-16 snapshot) and en-WP's season-1 episode summaries, each matched beat by beat against Narutopedia's per-CHAPTER summaries (and en-WP's volume list for titles).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Sealing_Technique:_Phantom_Dragons_Nine_Consuming_Seals_(episode)",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Reliable_Reinforcements%E2%80%A6!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Brothers%E2%80%A6!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Approaching%E2%80%A6!!_(chapter_255)",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Sealing_Technique:_Phantom_Dragons_Nine_Consuming_Seals",
+    "https://web.archive.org/web/20070616095712/http://www.tv-tokyo.co.jp:80/anime/naruto/episodes.html",
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=timestamp|user|comment|content&rvslots=main&rvlimit=50&rvdir=newer&titles=Sealing_Technique:_Phantom_Dragons_Nine_Consuming_Seals_(episode)"
+   ]
+  },
+  {
+   "episode": 11,
+   "end_chapter": 254,
+   "start_chapter": 253,
+   "chapters_adapted": "253 (remainder: Naruto and Ebizō stop Chiyo, Kakashi names his father, Sakura extracts the poison), 254 (first part: Sakura's three antidotes, Tsunade's message about Team Guy, Kankurō's scrap of Sasori's cloth and Kakashi's ninja hounds, Kankurō asks Naruto to save his brother — Chiyo volunteering opens ep 12)",
+   "volume": 29,
+   "confidence": "high",
+   "why": "NEW ANCHOR. CONTENT: TV Tokyo 医療忍者の弟子 (2007-04-26): 「危篤状態のカンクロウの治療を開始するサクラ…一命を取り留めたカンクロウは暁追跡への手掛かりを提供。早速カカシは忍犬による追跡を開始する。」 = Narutopedia ch 253's close ('Sakura, Tsunade's disciple, offers to cure him. She removes the poison from his body') + ch 254 ('Sakura makes three antidotes ... Kankurō gives Team 7 a piece of Sasori's clothing ... Kankurō pleads for Naruto to save his brother'); en-WP ep 11: 'Kankuro gives Sasori's torn mask cloth to Pakkun ... Kankuro asks Naruto to save Gaara'. Every Narutopedia revision and AFG/listfist agree 253, 254. END 254 (open). START 253. LINEAGE (R3): Narutopedia's per-episode `chapters=` fields for eps 1-17 were first typed by one editor (Simant) on 2009-10-03 in one sitting (page histories read); animefillerguide and listfist print exactly those 2009 values on every row 1-17 (7: 250, 251 / 8: 250 / 10: 253, 254 / 12: 254, 255 / 13: 256 ...), so the three are ONE lineage for the chapter SET. The live Narutopedia fields are later, unsummarised revisions (LeafShinobi 2013, Narutoguy420 2023, and Ara213 / Jiner455 between 2026-10-24 and 2026-12-04, still churning: ep 5's 245 was added and removed within six weeks). The independent legs are CONTENT legs: TV Tokyo's own 2007 back-number synopses (web.archive.org, 2007-06-16 snapshot) and en-WP's season-1 episode summaries, each matched beat by beat against Narutopedia's per-CHAPTER summaries (and en-WP's volume list for titles).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=The_Medical_Ninja%27s_Student",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Reliable_Reinforcements%E2%80%A6!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Brothers%E2%80%A6!!",
+    "https://web.archive.org/web/20070616095712/http://www.tv-tokyo.co.jp:80/anime/naruto/episodes.html",
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+    "https://www.animefillerguide.com/anime/naruto-shippuden/"
+   ]
+  },
+  {
+   "episode": 12,
+   "end_chapter": 256,
+   "start_chapter": 254,
+   "chapters_adapted": "254 (remainder: the council keeps Suna's shinobi at home and Chiyo volunteers in Temari's place), 255 (remainder: Pakkun finds the hideout and is sent to Team Guy, Zetsu reports, Kisame chosen and attacking Team Guy — irritated that Guy does not remember him), 256 (Team Kakashi thread only: Chiyo on the tailed beasts, Zetsu spots the team, Itachi dispatched and blocking their way — 256's opening, Kisame's lake against Team Guy, opens ep 13), 257 (single-source, unsized: Narutopedia's live field adds 257 — at most Itachi's appearance before the team)",
+   "volume": 29,
+   "confidence": "medium",
+   "why": "NEW ANCHOR. CONTENT: TV Tokyo 隠居ババアの決意 (2007-05-03): 「危暁のアジトを突き止めるパックン。直ちに我愛羅奪還に発とうとするカカシ班とテマリだが、テマリは里の上役により手薄になっている里の警備を命じられてしまう。代わって名乗りをあげたのはチヨバアだった。四人一組となったナルト達は暁のアジトを目指すが、道すがらチヨバアより『尾獣』の話を聞き、衝撃を受けるナルトとサクラ。一方、その頃パックンは砂へ向かう途中のガイ班の元に辿り付いていた…だがその動きは既に敵の知る所だった。」 = Narutopedia ch 254's close ('Although Temari is originally to escort Team 7, Chiyo volunteers to go instead') + ch 255 ('Team 7 determines that Gaara has been taken to the Land of Rivers ... Pakkun is sent to guide them. Zetsu sees Team Guy approaching ... Kisame ... attacks Team Guy, but is disappointed to find that Guy doesn't remember him') + ch 256's Team-Kakashi half ('Sakura asks about Akatsuki's reasons for pursuing Naruto and Gaara, which Chiyo explains to be to gain the nine tailed beasts. Zetsu sees them ... Itachi is sent to stop Team 7'). The 256 share is on TV Tokyo's 尾獣 talk + Narutopedia's synopsis (Zetsu notifies, 'Itachi is dispatched') + Narutoguy420's 2023 field; the 2009 set (AFG/listfist) prints 254, 255 — its coarse value, as on ep 4. HELD at 256 (A47's existence clause, R3 first): the 257 credit is one unsummarised edit (Jiner455, 2026-12-04, nine days before this verdict) and no source puts a 257 beat (Kakashi's no-eye-contact warning, the Mangekyō talk) in this row — TV Tokyo puts the warning in ep 13. en-WP's ep-12 summary carries the water prison, which Narutopedia and TV Tokyo both place in ep 13 — en-WP overreaches here and is not used for the END. END 256. START 254. LINEAGE (R3): Narutopedia's per-episode `chapters=` fields for eps 1-17 were first typed by one editor (Simant) on 2009-10-03 in one sitting (page histories read); animefillerguide and listfist print exactly those 2009 values on every row 1-17 (7: 250, 251 / 8: 250 / 10: 253, 254 / 12: 254, 255 / 13: 256 ...), so the three are ONE lineage for the chapter SET. The live Narutopedia fields are later, unsummarised revisions (LeafShinobi 2013, Narutoguy420 2023, and Ara213 / Jiner455 between 2026-10-24 and 2026-12-04, still churning: ep 5's 245 was added and removed within six weeks). The independent legs are CONTENT legs: TV Tokyo's own 2007 back-number synopses (web.archive.org, 2007-06-16 snapshot) and en-WP's season-1 episode summaries, each matched beat by beat against Narutopedia's per-CHAPTER summaries (and en-WP's volume list for titles).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=The_Retired_Granny%27s_Determination",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Brothers%E2%80%A6!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Approaching%E2%80%A6!!_(chapter_255)",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=The_People_Blocking_the_Way!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Kakashi%27s_EXP",
+    "https://web.archive.org/web/20070616095712/http://www.tv-tokyo.co.jp:80/anime/naruto/episodes.html",
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=timestamp|user|comment|content&rvslots=main&rvlimit=50&rvdir=newer&titles=The_Retired_Granny%27s_Determination"
+   ]
+  },
+  {
+   "episode": 13,
+   "end_chapter": 257,
+   "start_chapter": 256,
+   "chapters_adapted": "256 (opening, Team Guy thread: Kisame floods the clearing and Team Guy shields Guy), 257 (Kakashi's warning not to meet Itachi's eyes, Chiyo's plan and the Mangekyō's price, the deteriorating eyes; Kisame's water clones and the Water Prison on Neji, Lee and Tenten), 258 (opening beat at most, single-lineage: Naruto strikes a clone and sees his team fall — he does not yet know it is genjutsu; ep 14 carries 258's realisation and Guy's fight)",
+   "volume": 29,
+   "confidence": "medium",
+   "why": "NEW ANCHOR. CONTENT: TV Tokyo 因縁あいまみえる (2007-05-10): 「かつて敗北を喫した因縁の相手、うちはイタチと遭遇したカカシ班。カカシは瞳術にかけられるのを防ぐ為、写輪眼を見ないよう皆に警告する…一方、同じく因縁の相手、干柿鬼鮫との戦闘に突入するガイ班…圧倒的なチャクラ量で木ノ葉勢を追い込み、遂にはネジ、リー、テンテンを水牢の術に囲い込む！」 = Narutopedia ch 256's opening ('Kisame spits a large volume of water from his mouth, converting the desert around them into a lake. He attacks Guy, but the rest of Team Guy protects him') + ch 257 ('Kakashi warns Team 7 not to make eye contact ... He then asks how much Itachi's eyes have deteriorated ... Kisame catches the rest of the team in a prison of water'). The 258 tail: Narutopedia's synopsis ends with Naruto's Rasengan on a clone and his teammates turning into Itachi, and Ara213's 2026-10-26 edit added 258 (Jiner455 then 259); en-WP's ep-13 summary is muddled (it puts the Big Ball Rasengan, an ep-15 beat, here). TV Tokyo puts Naruto's capture in ep 14 (「写輪眼を見ていないのにもかかわらずイタチの幻術に捕らわれてしまったナルト」). HELD at 257 (A47's existence clause): the 2009 / 2010 set (Simant 256; Snapper2 256, 257 = AFG/listfist) and TV Tokyo agree on 257; the 258 credit is one lineage and unsized; the 259 credit (Jiner455, 2026-12-04) has no beat at all. Guy's Dynamic Action sword-steal is not in the ch-256/257 summaries (unsized, noted). END 257. START 256. LINEAGE (R3): Narutopedia's per-episode `chapters=` fields for eps 1-17 were first typed by one editor (Simant) on 2009-10-03 in one sitting (page histories read); animefillerguide and listfist print exactly those 2009 values on every row 1-17 (7: 250, 251 / 8: 250 / 10: 253, 254 / 12: 254, 255 / 13: 256 ...), so the three are ONE lineage for the chapter SET. The live Narutopedia fields are later, unsummarised revisions (LeafShinobi 2013, Narutoguy420 2023, and Ara213 / Jiner455 between 2026-10-24 and 2026-12-04, still churning: ep 5's 245 was added and removed within six weeks). The independent legs are CONTENT legs: TV Tokyo's own 2007 back-number synopses (web.archive.org, 2007-06-16 snapshot) and en-WP's season-1 episode summaries, each matched beat by beat against Narutopedia's per-CHAPTER summaries (and en-WP's volume list for titles).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=A_Meeting_With_Destiny",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=The_People_Blocking_the_Way!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Kakashi%27s_EXP",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Guy_vs._Kisame!!",
+    "https://web.archive.org/web/20070616095712/http://www.tv-tokyo.co.jp:80/anime/naruto/episodes.html",
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=timestamp|user|comment|content&rvslots=main&rvlimit=50&rvdir=newer&titles=A_Meeting_With_Destiny",
+    "https://www.animefillerguide.com/anime/naruto-shippuden/"
+   ]
+  },
+  {
+   "episode": 14,
+   "end_chapter": 259,
+   "start_chapter": 258,
+   "chapters_adapted": "258 (Guy vs Kisame to the Morning Peacock stance: Guy alone against Kisame, the Eight Gates opened to the sixth, Neji breaks the Water Prison and frees the team; Naruto realises he is in a genjutsu cast through Itachi's ring — the Peacock's strike and the stranger's body are ep 15's), 259 (first part: Jiraiya's Genjutsu Cancel training remembered and the crows dispelled — the release by Sakura and Chiyo is ep 15's)",
+   "volume": 29,
+   "confidence": "high",
+   "why": "NEW ANCHOR. CONTENT: TV Tokyo ナルトの成長 (2007-05-17): 「教え子三人を水牢の術に捕らえられ、失策を悔いるガイ…遂にガイは一気に勝負をつけるため禁断の奥義の準備に入る。一方、写輪眼を見ていないのにもかかわらずイタチの幻術に捕らわれてしまったナルト。焦燥にかられるナルトだが、その脳裏を過ぎったのは師・自来也による『幻術対策』の修業の数々だった。」 = Narutopedia ch 258 ('Naruto attacks Itachi but finds that, despite his attempts to avoid it, he has been caught in a genjutsu. Elsewhere, Guy must fight Kisame alone ... He opens the sixth of the Eight Gates') + ch 259 ('He tries to free himself by using the Genjutsu Cancel taught to him by Jiraiya'); en-WP ep 14: 'Naruto remembers his Genjutsu breaking training sessions with Jiraiya ... Guy ... opens the sixth Inner Gate'. 2009 set (Simant; = AFG/listfist) 258, 259; Jiner455's 2026-12-04 addition of 257 has no beat (the Water Prison is already standing). END 259 (open). START 258. LINEAGE (R3): Narutopedia's per-episode `chapters=` fields for eps 1-17 were first typed by one editor (Simant) on 2009-10-03 in one sitting (page histories read); animefillerguide and listfist print exactly those 2009 values on every row 1-17 (7: 250, 251 / 8: 250 / 10: 253, 254 / 12: 254, 255 / 13: 256 ...), so the three are ONE lineage for the chapter SET. The live Narutopedia fields are later, unsummarised revisions (LeafShinobi 2013, Narutoguy420 2023, and Ara213 / Jiner455 between 2026-10-24 and 2026-12-04, still churning: ep 5's 245 was added and removed within six weeks). The independent legs are CONTENT legs: TV Tokyo's own 2007 back-number synopses (web.archive.org, 2007-06-16 snapshot) and en-WP's season-1 episode summaries, each matched beat by beat against Narutopedia's per-CHAPTER summaries (and en-WP's volume list for titles).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Naruto%27s_Growth",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Guy_vs._Kisame!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Itachi%27s_Power%E2%80%A6!!",
+    "https://web.archive.org/web/20070616095712/http://www.tv-tokyo.co.jp:80/anime/naruto/episodes.html",
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+    "https://www.animefillerguide.com/anime/naruto-shippuden/"
+   ]
+  },
+  {
+   "episode": 15,
+   "end_chapter": 260,
+   "start_chapter": 258,
+   "chapters_adapted": "258 (closing pages: the Morning Peacock destroys Kisame and the body is a stranger), 259 (closing pages: Sakura and Chiyo release Naruto from the genjutsu), 260 (Kakashi vs Itachi, Kakashi's shadow-clone trap, the Big Ball Rasengan, the body is Yūra — the two teams' deduction that it bought Akatsuki time opens ep 16)",
+   "volume": 29,
+   "confidence": "high",
+   "why": "NEW ANCHOR. CONTENT: TV Tokyo 隠し玉 名付けて…！ (2007-05-24): 「幻術返しが決まらず窮地に陥るナルトを救ったのは、チヨとサクラだった。すかさず反撃に転じるカカシ…遂にナルトと協力してイタチを仕留めるのだった。一方、鬼鮫相手に苦戦を強いられていたガイだが、大技『朝孔雀』にて鬼鮫を撃破。無事因縁の敵を倒した筈の木ノ葉勢だったが――！？」 = Narutopedia ch 259's close ('Sakura and Chiyo are able to release him') + ch 260 ('Kakashi engages Itachi ... it is only a shadow clone ... Naruto then strikes Itachi with his Big Ball Rasengan. When looking at the dead body, they discover that it was only a body double') + ch 258's close ('assaults Kisame with his Morning Peacock ... they examine the body but are confused by what they find'); en-WP ep 15: 'Chiyo and Sakura free Naruto ... Itachi who turns out to be Yura ... kills Kisame who is later identified as Mukade'. 2009 set 260 (AFG/listfist); 2026 fields 259, 260 then 258, 259, 260 — content carries all three. Kakashi's Hiding in Mist / Phoenix Sage Fire exchanges and the Jiraiya Big-Ball flashback are expansion inside ch 260 (divergence). END 260 (open). START 258 (the lowest chapter with first-time pages; the episode opens on 259's release). LINEAGE (R3): Narutopedia's per-episode `chapters=` fields for eps 1-17 were first typed by one editor (Simant) on 2009-10-03 in one sitting (page histories read); animefillerguide and listfist print exactly those 2009 values on every row 1-17 (7: 250, 251 / 8: 250 / 10: 253, 254 / 12: 254, 255 / 13: 256 ...), so the three are ONE lineage for the chapter SET. The live Narutopedia fields are later, unsummarised revisions (LeafShinobi 2013, Narutoguy420 2023, and Ara213 / Jiner455 between 2026-10-24 and 2026-12-04, still churning: ep 5's 245 was added and removed within six weeks). The independent legs are CONTENT legs: TV Tokyo's own 2007 back-number synopses (web.archive.org, 2007-06-16 snapshot) and en-WP's season-1 episode summaries, each matched beat by beat against Narutopedia's per-CHAPTER summaries (and en-WP's volume list for titles).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=The_Secret_Weapon_is_Called%E2%80%A6",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Guy_vs._Kisame!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Itachi%27s_Power%E2%80%A6!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Kakashi_vs._Itachi!!",
+    "https://web.archive.org/web/20070616095712/http://www.tv-tokyo.co.jp:80/anime/naruto/episodes.html",
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+    "https://www.animefillerguide.com/anime/naruto-shippuden/"
+   ]
+  },
+  {
+   "episode": 16,
+   "end_chapter": 261,
+   "start_chapter": 260,
+   "chapters_adapted": "260 (closing beat: both teams read the doubles as a delaying tactic and press on), 261 (first part: Chiyo explains the tailed beasts and the jinchūriki who die when the beast is extracted, Sakura's tears, Naruto's 'keep moving' — the extraction's completion and Team Guy's arrival open ep 17), 266 (the Suna-council pages only, pulled forward five chapters: the council's debate on replacing Gaara and its memory of the lost Third Kazekage — Narutopedia's ch-266 summary opens on them; the sibling verdict reads Narutopedia's ch-266 ref for the Third's mention at p 11, so their page position is not settled)",
+   "volume": 29,
+   "confidence": "high",
+   "why": "NEW ANCHOR. CONTENT: TV Tokyo 人柱力の秘密 (2007-05-31): 「倒された鬼鮫とイタチは『象転の術』によって姿と能力を模されたまったくの別人だった。これを時間稼ぎと読むチヨバアとカカシは、既に暁は我愛羅から尾獣を引き剥がしにかかっていると推測、焦りをにじませる。状況が把握できないサクラとナルトに『尾獣』とそれを宿す『人柱力』の関係について語り始めるチヨバア。その衝撃の内容に『人柱力』であるナルトの運命を重ね、サクラは思わず一筋の涙を流す。」 = Narutopedia ch 260's close ('Team 7 and Team Guy continue on to the Akatsuki lair, Akatsuki having bought the necessary time') + ch 261 ('Sakura questions Chiyo about jinchūriki ... Sakura asks what will happen to Gaara or any other jinchūriki that has had its tailed beast removed. Chiyo says they will die. Sakura worries about Naruto, but he says there is no need. They continue towards Akatsuki's base'). The council scene: en-WP ep 16 ('in the Hidden Sand, the advisory council argues about Yura and his loyalty and also about the change in Kazekage position, due to which Kankuro becomes furious') + Narutopedia's synopsis (the Third Kazekage 'was also kidnapped') = Narutopedia ch 266's council scene, the first sentence of its summary ('In Sunagakure, the Suna council discusses Gaara's kidnapping. Some councillors suggest that this has been a blessing ... remembering the complications that arose years earlier when Sunagakure went searching for the Third Kazekage'); field 260, 261, 266 (Ara213, 2026-11-03). The pulled-forward 266 pages never set the END (the catalog's convention, ep 152 / 155 / 159); `rearranged` names them so the ep-21 row (the sibling ask) does not claim 266's council pages as its own. The two rest stops and the Akatsuki debrief (the leader praising Itachi and Kisame, Sasori's sacrificed subordinates) are not in any chapter summary 260-262 — SILENCE, not a finding; noted as divergence. END 261 (open — ep 17 finishes it). START 260 (A10: the leading 260 share is counted — no page count and no sliver wording establishes it at ≤ 5 pages; it is partly a re-statement of ep 15's reveal, which the qualifier says). SEAM: row 17 begins IN ch 261 (START 261): its closing pages — Shukaku's extraction completes and Gaara dies, Team Guy reaches the sealed entrance — are ep 17's (TV Tokyo 我愛羅死す！ 2007-06-07: 「一方その頃、暁による『封印術・幻龍九封尽』は完成の時を迎えていた。薄れゆく我愛羅の意識は白い光の中に飲み込まれていき――。」; Narutopedia ch 261: 'Akatsuki, meanwhile, finishes extracting Shukaku from Gaara's body. At that same moment Team Guy arrives outside'; Narutopedia ep 17 field 261, 262 unchanged since 2009, = AFG/listfist), and ep 17's running order opens on ch 262's Chiyo–Kakashi exchange (TV Tokyo: 「カカシはナルトが人柱力であることを説明…己の過去の過ちを悔い」 = ch 262). LINEAGE (R3): Narutopedia's per-episode `chapters=` fields for eps 1-17 were first typed by one editor (Simant) on 2009-10-03 in one sitting (page histories read); animefillerguide and listfist print exactly those 2009 values on every row 1-17 (7: 250, 251 / 8: 250 / 10: 253, 254 / 12: 254, 255 / 13: 256 ...), so the three are ONE lineage for the chapter SET. The live Narutopedia fields are later, unsummarised revisions (LeafShinobi 2013, Narutoguy420 2023, and Ara213 / Jiner455 between 2026-10-24 and 2026-12-04, still churning: ep 5's 245 was added and removed within six weeks). The independent legs are CONTENT legs: TV Tokyo's own 2007 back-number synopses (web.archive.org, 2007-06-16 snapshot) and en-WP's season-1 episode summaries, each matched beat by beat against Narutopedia's per-CHAPTER summaries (and en-WP's volume list for titles).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=The_Secret_of_Jinch%C5%ABriki",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Kakashi_vs._Itachi!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Jinch%C5%ABriki%E2%80%A6!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Sasori,_Revealed%E2%80%A6!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=The_Death_of_Gaara!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Raging_Feelings%E2%80%A6!!",
+    "https://web.archive.org/web/20070616095712/http://www.tv-tokyo.co.jp:80/anime/naruto/episodes.html",
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=timestamp|user|comment|content&rvslots=main&rvlimit=50&rvdir=newer&titles=The_Secret_of_Jinch%C5%ABriki"
+   ]
+  }
+ ],
+ "continue_points": [],
+ "anchor_hostile": [],
+ "annotations": [
+  {
+   "episodes": [
+    1
+   ],
+   "kind": "graft",
+   "chapters": "307-309 (flash-forward: the Sasuke reunion at Orochimaru's hideout)",
+   "note": "weight: SLIVER — because it is a newly drawn cold-open dream, not an adaptation in running order: Sasuke above Naruto and Sakura, his 'I didn't want to kill you the way Itachi did', the Nine-Tails meeting Sasuke inside Naruto and calling him the image of Madara. A DUPLICATE of material adapted properly in eps 51-52 (Narutopedia ep 51 chapters=305, 306, 307; ep 52 chapters=307, 308, 309). Narutopedia ep-1 trivia: 'The first part of the episode shows Naruto's first post-timeskip reunion with Sasuke, something that does not actually occur until Naruto: Shippūden episode 51'; en-WP ep 1: 'The episode begins with the preview of episode 51'. Never a position (A44 for the fragment; the row's anchor is 245)."
+  },
+  {
+   "episodes": [
+    1
+   ],
+   "kind": "divergence",
+   "note": "weight: none for the anchor — the Team Ebisu D-rank cat mission and Konohamaru's 'Seventh Hokage' sit-in are anime-made (TV Tokyo 帰郷's first sentence: 「下忍へと成長した木ノ葉丸軍団が担当のエビスの元、Ｄランク任務にいそしんでいた」; Narutopedia trivia: identical to the 2002 series' Tora mission). Not weighed toward a retype here (the ask is anchors; see flags_for_sean)."
+  },
+  {
+   "episodes": [
+    2
+   ],
+   "kind": "rearranged",
+   "chapters": "245, 247",
+   "note": "weight: NONE (a position note). Ch 245's Kakashi greeting and Icha Icha gift are moved into Tsunade's office AFTER ch 247's Shikamaru/Temari meeting (Narutopedia ep-2 trivia: 'The first appearance of Kakashi after the timeskip is different to that of the manga'); ch 245's homecoming half is ep 1."
+  },
+  {
+   "episodes": [
+    3,
+    4
+   ],
+   "kind": "rearranged",
+   "chapters": "246, 247-248",
+   "note": "weight: NONE (a position note). The manga tells the bell test whole in ch 246 and then turns to Suna (247-248); the anime cross-cuts the two threads across eps 3-4 — ep 3 = 246's body + 247's close + 248's opening, ep 4 = 248's aerial battle + 246's close (the spoiler gamble). Ep 4's START 246 below its first scene (248) is this cross-cut, not a back-jump."
+  },
+  {
+   "episodes": [
+    3,
+    4
+   ],
+   "kind": "divergence",
+   "chapters": "246",
+   "note": "weight: NONE for the standing (T28 faithfulness clause): the bell test is expanded beyond ch 246's summary — Kakashi's Front Lotus on three clones, the wounded-Sasuke genjutsu Sakura sees through, the rope trap (ep 3), and Kakashi's Fire / Earth / Water barrage (ep 4; en-WP ep 4 names all three). Ch 246 carries the contest 'into the night' without these beats (Narutopedia ch 246)."
+  },
+  {
+   "episodes": [
+    5
+   ],
+   "kind": "rearranged",
+   "chapters": "245 (Jiraiya's departure lines)",
+   "note": "weight: SLIVER — because it is a one-off out-of-order beat: Jiraiya's 'Akatsuki are on the move, Naruto is in your care again' farewell, moved from ch 245 (where he leaves on Naruto's return) to after the bell test. Narutopedia ep-5 trivia: 'The adaptation of chapter 245 in this episode is Jiraiya leaving. He says the same lines, but he originally left in 245'; en-WP ep 5 carries it. Ch 245 itself is adapted by eps 1-2."
+  },
+  {
+   "episodes": [
+    6
+   ],
+   "kind": "divergence",
+   "note": "weight: none for the anchor — the Ichiraku scene with Iruka (half of Narutopedia's synopsis; en-WP: 'Iruka and Naruto discuss Naruto's growth and his ambitions over a bowl of Ramen') and the Tsunade / Shizune mission-rank argument are anime-made; ch 250's own Konoha opener is Naruto arguing with Tsunade over the mission (Narutopedia ch 250), which the anime restages across eps 6-7 with Shizune — no source cites a chapter for it."
+  },
+  {
+   "episodes": [
+    7
+   ],
+   "kind": "divergence",
+   "note": "weight: none for the anchor — the C-rank gold-convoy compromise, Naruto's dusty apartment and the Team 7 photo, Sasori's traps thinning the pursuers (TV Tokyo: 「巧妙に仕掛けたトラップで次々と砂の追っ手を脱落させていく」), and Shikamaru seeing Temari off at the gate are anime-made around ch 250. The smashing of Kuroari and Sanshōuo fills the fight the manga skips between ch 250 ('Sasori has no difficulty blocking his first attack') and ch 251 ('Kankurō has been defeated, his puppets destroyed') — unsized; this is why the row's END holds at 250 (see the anchor)."
+  },
+  {
+   "episodes": [
+    8
+   ],
+   "kind": "divergence",
+   "note": "weight: none — Yurika of the Cryptanalysis team decoding Suna's message is anime-made, the expansion of ch 250's 'send word to Konoha'."
+  },
+  {
+   "episodes": [
+    10
+   ],
+   "kind": "rearranged",
+   "chapters": "254 (closing pages), 255 (opening pages)",
+   "note": "weight: SIGNIFICANT — because it is a complete scene with a beat the source's plot turns on (the three-day extraction begins), it is FIRST-TIME material, and no other episode animates it (ep 12 opens 'As the Akatsuki extraction continues'). Pulled forward as the cold open ahead of ch 253's Suna and Konoha scenes; eps 11-12 then adapt the rest of 253-255 in the manga's order. Held out of the END on the catalog's pulled-forward convention — the fork is in flags_for_sean."
+  },
+  {
+   "episodes": [
+    10
+   ],
+   "kind": "divergence",
+   "note": "weight: none — Tsunade's cracked mug and lottery win as bad omens, and the sandstorm that delays Team Kakashi (TV Tokyo: 「肝心のナルト達は、砂嵐により行く手を阻まれてしまう」), are anime-made around ch 253."
+  },
+  {
+   "episodes": [
+    12,
+    13
+   ],
+   "kind": "rearranged",
+   "chapters": "256",
+   "note": "weight: NONE (a position note). Ch 256 is split by THREAD: its Team-Kakashi half (Chiyo on the tailed beasts, Zetsu's sighting, Itachi dispatched) closes ep 12; its opening Team-Guy pages (Kisame's lake) open ep 13. Ep 13's START 256 is this split, not a regression."
+  },
+  {
+   "episodes": [
+    12
+   ],
+   "kind": "partial",
+   "chapters": "257 (single-source)",
+   "note": "weight: SLIVER at most — because it is unsized and single-lineage: Narutopedia's live field gained 257 in one unsummarised edit (Jiner455, 2026-12-04); the only candidate beat is Itachi appearing in the team's path, which may be ch 256's closing page. Ch 257's substance (the eye-contact warning, the Mangekyō talk, the Water Prison) is ep 13's on TV Tokyo and Narutopedia. A47's existence clause: END held at 256."
+  },
+  {
+   "episodes": [
+    13
+   ],
+   "kind": "partial",
+   "chapters": "258 (opening beat, single-lineage)",
+   "note": "weight: SLIVER at most — because it is unsized and one lineage: Naruto's Rasengan on an Itachi clone and his teammates 'lying wounded' turning into Itachi (Narutopedia's synopsis; Ara213's 2026-10-26 field edit); TV Tokyo places Naruto's capture in ep 14 and the 2009 / 2010 set ends at 257. Ch 258 is adapted properly in eps 14-15. A47's existence clause: END held at 257."
+  },
+  {
+   "episodes": [
+    13,
+    14,
+    15
+   ],
+   "kind": "rearranged",
+   "chapters": "257-260",
+   "note": "weight: NONE (a position note). The manga alternates the two fights chapter by chapter (257 both, 258 Naruto's capture + Guy's six gates, 259 Naruto, 260 Kakashi); the anime keeps the alternation but splits 258 and 259 across episodes: 258 = ep 13 (opening beat, single-lineage) / ep 14 (Guy to the Morning Peacock stance, Naruto's realisation) / ep 15 (the Peacock's strike and the stranger's body); 259 = ep 14 (Jiraiya's training, the crows dispelled) / ep 15 (the release)."
+  },
+  {
+   "episodes": [
+    16
+   ],
+   "kind": "rearranged",
+   "chapters": "266 (the Suna-council pages)",
+   "note": "weight: SIGNIFICANT — because it is a complete scene that progresses the source's own plot (the council moves to replace the kidnapped Kazekage; Kankurō and Baki refuse), it is FIRST-TIME material, and it is pulled forward five chapters out of ch 266 (page position not settled: the summary opens on it, Narutopedia's ref for the Third's mention is p 11 per the sibling verdict), whose remainder (Naruto vs Deidara, Sasori leaving Hiruko, the Third Kazekage puppet) belongs to the Sasori fight (AFG / listfist ep 21 = 266, 267 — the sibling ask). en-WP ep 16 + Narutopedia ep 16 synopsis against Narutopedia ch 266's summary; field edit Ara213 2026-11-03. Never the END (pulled-forward convention)."
+  },
+  {
+   "episodes": [
+    16
+   ],
+   "kind": "divergence",
+   "note": "weight: none — the two rest stops (Kakashi's for Naruto's spent chakra; Guy collapsing after the sixth gate) and the Akatsuki debrief (the leader praising Itachi and Kisame, Sasori claiming credit for his two sacrificed subordinates, Zetsu sent to dispose of the bodies) appear in no Narutopedia chapter summary 260-262. That is SILENCE, not a finding: they may be anime-made or beats the terse summaries omit."
+  }
+ ],
+ "repairs": [],
+ "type_corrections": [],
+ "structure": {
+  "notes": "IDENTITY (R20): joined on title + date, never index. Our rows 1-16 = en-WP season 1 eps 1-16 = TV Tokyo's 2007 back-numbers with the same titles (帰郷 / 暁、始動 / 修業の成果 / 砂の人柱力 / 風影として…！ / ノルマクリアー / 疾走れカンクロウ / 出撃、カカシ班 / 人柱力の涙 / 封印術・幻龍九封尽 / 医療忍者の弟子 / 隠居ババアの決意 / 因縁あいまみえる / ナルトの成長 / 隠し玉 名付けて…！ / 人柱力の秘密) and the same dates: double broadcasts on 2007-02-15 (1, 2), 03-29 (6, 7) and 04-12 (8, 9), single episodes every other Thursday listed; no broadcast on 03-08, 03-22 or 04-05. Every stored air date matches TV Tokyo and en-WP and falls on a Thursday — no date repair. TRAP (for the verifier): TV Tokyo's 2007-04-19 and 06-16 snapshots print the 04-12 pair's synopses under each other's headers (「人柱力の涙」 carries the deployment / Sasori text and images 070412c/d; 「出撃、カカシ班」 carries the Temari / tears text and 070412a/b) — bind by content, never by header. THE BLOCK: eps 1-16 adapt ch 245-261 (+ the pulled-forward council pages of 266) monotonic by END with no hole: 1 → 245, 2 → 247, 3 → 248, 4 → 248, 5 → 249, 6 → 249, 7 → 250, 8 → 251, 9 → 252, 10 → 253, 11 → 254, 12 → 256, 13 → 257, 14 → 259, 15 → 260, 16 → 261. Page-split chapters: 245 (1 | 2, + a relocated beat in 5), 246 (2 | 3 | 4), 247 (2 | 3), 248 (3 | 4 | 5), 249 (5 | 6), 250 (7 | 8), 251 (8 | 9), 253 (10 | 11), 254 (10 cold open | 11 | 12), 255 (10 cold open | 12), 256 (12 | 13), 258 (14 | 15, + a single-lineage beat in 13), 259 (14 | 15), 260 (15 | 16), 261 (16 | 17). Every chapter 245-261 is finished by ep 17. START convention used: the lowest chapter with first-time pages in the row's main body (relocated beats and pulled-forward cold opens are never the START, A12 / A13's twin); where the anime cross-cuts (eps 4, 10, 15) the row's first scene is a higher chapter — named in each `why`. LINEAGE: Narutopedia's 2009 per-episode chapter fields (Simant, 2009-10-03) = animefillerguide = listfist on all 17 rows: ONE lineage for the chapter set; the live Narutopedia fields are 2013-2026 revisions by other editors, unsummarised and churning (Ara213 and Jiner455 between 2026-10-24 and 2026-12-04). The content legs are TV Tokyo (licensor, 2007) and en-WP's season summaries (en-WP's eps 12-13 summaries overreach — the water prison and the Big Ball Rasengan sit an episode early — and were not used for an END). VOLUMES: 245-253 = vol 28, 254-262 = vol 29 (en-WP's volume list; the stored table). UPPER FENCE: ep 32 → END 281 is CONFIRMED (Narutopedia ep 32 chapters=280, 281; AFG / listfist 280, 281; Narutopedia's arc page: the Kazekage Rescue Mission 'covers chapters 245 to 281 of the manga and episodes 1 to 32') — the row carries no START / list; START 280 is the sibling ask's to deliver. SEAM 16 / 17: ep 16 END 261 (first part, through Naruto's 'keep moving'); row 17 STARTS IN 261 (its closing pages: the extraction completes, Gaara dies, Team Guy at the sealed entrance) and runs into 262 (Chiyo's confession to Kakashi, Team Kakashi joining Team Guy) — Narutopedia ep 17 chapters=261, 262 (unchanged since 2009), AFG / listfist 261, 262, TV Tokyo 我愛羅死す！ (2007-06-07). Ch 266's council scene is already in ep 16 (the sibling w1b verdict agrees: 'row 17 STARTs on 261 with Gaara's death' and the Third's council mention 'animated in ep 16').",
+  "scratch": "/private/tmp/claude-501/s/529431028730/scratchpad/b25/ns-a/"
+ },
+ "flags_for_sean": [
+  "EP 10 END — a fork on the pulled-forward convention: the cold open animates ch 254's closing pages and ch 255's opening pages (the Phantom Dragons extraction begins) for the first and only time, then the episode returns to ch 253. Delivered END 253 with the 254 / 255 pages qualified and `rearranged` (the convention the stored ep 152 / 155 / 159 rows follow: a pulled-forward block is never the END). A4 read literally (the furthest chapter the row adapts) would give END 255 and render eps 11 (→ 254) and 12 (→ 256) as a back-jump and recovery. Recommendation: keep 253. Ep 16's pulled-forward ch-266 council scene is the same shape (delivered END 261, not 266).",
+  "TYPING (not retyped — the ask is anchors): all 16 rows are stored mixed on AFL's claim, while animefillerguide says of season 1 'The first season contains 32 episodes, none of which are filler' and prints no Mixed class on any of them. Under T28 most of these rows look canon by the faithfulness clause (anime-made padding inside adapted chapters is noted, never weighed); the candidates with a story-carrying original share are ep 1 (the dream + the Tora mission) and ep 6 (the Ichiraku scene with Iruka, half of Narutopedia's synopsis). Deciding needs a minute-level sizing instrument (no AFG minute windows exist for these rows) — worth a typing ask of its own.",
+  "CHURN on the Narutopedia fields: Ara213 and Jiner455 rewrote the chapters fields of eps 4-16 between 2026-10-24 and 2026-12-04 (unsummarised; ep 5's 245 added and removed within six weeks; ep 12's 257 and ep 13's 259 are nine days old with no supporting beat). Verdicts this batch that read the live fields should read the history first."
+ ]
+}

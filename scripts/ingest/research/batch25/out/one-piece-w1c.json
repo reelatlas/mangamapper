@@ -1,0 +1,409 @@
+{
+ "series_id": "one-piece",
+ "summary": "Lane C, ten One Piece rows, each far-earlier chapter read page-level on two lineages: OPwiki's per-episode 'Umgesetzte Kapitel' page ranges, and onepiece.fandom's episode summaries, Anime Notes and chapter/character Qrefs (plus en-WP's season summaries where they speak). No anchor changes: the stored anchors stand on all ten rows (18→42, 19→42, 91→155, 176→269, 256→366, 320→435, 325→441, 504→589, 642→712, 654→723), and no type changes (all ten stay canon). Findings: FIRST-TIME material moved out of order on 18 (ch 22 whole, no repair), 19 (ch 5 Kuina flashback), 91 (ch 142 p.5-8), 256 (ch 358 p.2, 4-10), 325 (ch 434 p.18-19) and 504 (ch 1 p.47-51), each significant. 320 holds one first-time page (ch 358 p.3, sliver graft) inside a recap of eps 250/256. 654 is a first-time sliver (the Block D roster introductions). 642 is a true second showing (the Block C roster, first in ep 639; recap). 176's ch 15 is a phantom (nothing of Orange Town in the episode) and is removed. Repairs: the ten target lists less ep 18 (nine), plus six EARLIER-episode lists marked partial (2, 4, 85, 250, 251, 316), all to the manual tier (P8). No continue points (batch 25).",
+ "anchors": [],
+ "continue_points": [],
+ "anchor_hostile": [],
+ "annotations": [
+  {
+   "episodes": [
+    18
+   ],
+   "kind": "rearranged",
+   "chapters": "22",
+   "note": "CASE (b), first-time material; no repair needed, since the stored bare '22' is right. weight: significant, because ch 22 IS the episode's plot (Gaimon, the Island of Rare Animals, the empty treasure chests). The anime moved it from between ch 21 and 23 (where Luffy, Zoro and Nami meet Gaimon on leaving Orange Town) to after Syrup Village, with Usopp added to the scene. No earlier episode has any of it: OPwiki ep 8 = 'Kapitel 019 Kapitel 020 Kapitel 021', ep 9 = 'Kapitel 023 Kapitel 024 (S. 2-14)', ep 18 = 'Kapitel 022 Kapitel 042 (S. 2-3)' (the whole chapter, no page qualifier). onepiece.fandom: Gaimon 'first = [[Chapter 22]]; [[Episode 18]]{{Qref|name=debut|chap=22|page=7-29|ep=18|…}}'; ep 18's Anime Notes say 'Usopp was not present in the manga during the meeting with Gaimon, but in the anime he was.' A12: the START stays 42 (ep 18 opens on ch 42 p.2-3, the Jolly Roger). The stored '42' in this row is p.2-3 only (OPwiki); ep 19 has p.4-12. That is outside the ask and left as stored.",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_018",
+    "https://opwiki.org/wiki/Episode_008",
+    "https://opwiki.org/wiki/Episode_009",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_18",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Gaimon",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_22"
+   ]
+  },
+  {
+   "episodes": [
+    19
+   ],
+   "kind": "rearranged",
+   "chapters": "5 (the Kuina flashback)",
+   "note": "CASE (b). weight: significant, because the flashback is most of the episode's plot (the title itself: 三刀流の過去！ゾロとくいなの誓い！) and its first full adaptation. Ep 2 shows Kuina only in a glimpse; Koushirou, who is on the flashback pages, debuts here (fandom Qref chap=5|page=10|ep=19). Pages: OPwiki p.11-16; fandom Qrefs also put p.9-10 and p.15 here. The anime expands it (fandom: 'Zoro's challenge against Kuina is expanded in the anime'; OPwiki: the drawing-board wager, Kuina overhearing her father, the eight-years-later departure), divergence-sized additions inside an adapted scene (T28 faithfulness clause), so the row stays canon. Repairs on ep 19 and ep 2 carry the coverage facts.",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_019",
+    "https://opwiki.org/wiki/Episode_002",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_19",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_2",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Shimotsuki_Koushirou",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Shimotsuki_Kuina"
+   ]
+  },
+  {
+   "episodes": [
+    91
+   ],
+   "kind": "rearranged",
+   "chapters": "142 (p.5-8)",
+   "note": "CASE (b). weight: significant, because it is a full source scene, sole-adapted here: Dalton's Levely memory, the series' first look at Vivi's poise and the first naming of Dragon as a revolutionary (Thalassa Lucas, fandom Qref chap=142|ep=91|page=6). It is moved from ch 142, inside Hiriluk's backstory, to after the Drum departure. Ep 85 adapts ch 142 around it (OPwiki p.2-5, 9-19), and the ep 85 repair marks that share.",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_091",
+    "https://opwiki.org/wiki/Episode_085",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_91",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Thalassa_Lucas",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_142"
+   ]
+  },
+  {
+   "episodes": [
+    256
+   ],
+   "kind": "rearranged",
+   "chapters": "358 (p.2, 4-10)",
+   "note": "CASE (b). weight: significant, because it is the first and only telling of Franky's return to Water 7 and Iceburg handing him the Pluton blueprints, the backstory the Enies Lobby alliance and Franky's motives rest on. The anime moved it from ch 358 (between the run-over and Lucci's present, eps 250-251) to Iceburg's memory as the Rocketman sets out. ch 358's partition by OPwiki: ep 250 p.11-14, ep 251 p.15-19, ep 256 p.2, 4-10, ep 320 p.3 (p.1 is in no episode's cell). The ep 250 / 251 repairs mark those shares.",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_256",
+    "https://opwiki.org/wiki/Episode_250",
+    "https://opwiki.org/wiki/Episode_251",
+    "https://opwiki.org/wiki/Episode_320",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_256",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_250",
+    "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&redirects=1&titles=One_Piece_season_8"
+   ]
+  },
+  {
+   "episodes": [
+    320
+   ],
+   "kind": "graft",
+   "chapters": "358 (p.3)",
+   "note": "CASE (b) for this page. weight: sliver, because it is one page (Franky's wreck boarding a passing scrap ship and resolving to rebuild his body) inside a memory montage, and the episode's job is ch 435 (the bounties, the Log Pose to Fish-Man Island, the Sunny finished). It is NEW (no earlier episode animates p.3: OPwiki's cells give it only to ep 320; ep 250's and ep 256's fandom summaries have no scrap ship) and it is its sole adaptation. It is not a major plot point, so it does not bear on the standing (the row is canon on ch 435 anyway). No anchor change.",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_320",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_320",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_250",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_256",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_358"
+   ]
+  },
+  {
+   "episodes": [
+    320
+   ],
+   "kind": "recap",
+   "chapters": "357, 358 (p.4-10)",
+   "note": "weight: none (T28 recap clause). Franky's memory re-tells the Puffing Tom run-over (ch 357, first animated in ep 250) and the Cutty Flam reunion with Iceburg (ch 358 p.4-10, first animated in ep 256). Whether this is reused footage or newly drawn is not established (no source sizes it). Either way it is a retelling of covered chapters, inside an episode that adapts ch 435. OPwiki's ep 320 cell, which counts only p.3 of ch 358, is consistent with this.",
+   "sources": [
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_320",
+    "https://opwiki.org/wiki/Episode_320",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_250",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_256"
+   ]
+  },
+  {
+   "episodes": [
+    325
+   ],
+   "kind": "rearranged",
+   "chapters": "434 (p.18-19)",
+   "note": "CASE (b). weight: significant, because it is the scene that opens the Ace–Blackbeard duel (Blackbeard setting out to take Luffy, Ace finding him), first and only adapted here. It is moved from ch 434's close (the Shanks–Whitebeard chapter, ep 316) to the head of the duel episode, ahead of ch 440 p.11-19 and ch 441. The ep 316 repair marks ch 434 p.1-17 as its share.",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_325",
+    "https://opwiki.org/wiki/Episode_316",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_325",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_316",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_434",
+    "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&redirects=1&titles=One_Piece_season_9"
+   ]
+  },
+  {
+   "episodes": [
+    504
+   ],
+   "kind": "rearranged",
+   "chapters": "1 (p.47-51)",
+   "note": "CASE (b). weight: significant, because it is the source's own launch beat (Luffy putting out to sea at 17 and defeating the Lord of the Coast), held back from ep 4 and first animated here, 500 episodes later, closing Luffy's flashback. Sole adaptation. The ep 4 repair marks ch 1 p.5-46 as ep 4's share. A12: START stays 589.",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_504",
+    "https://opwiki.org/wiki/Episode_004",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_504",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_4",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_1"
+   ]
+  },
+  {
+   "episodes": [
+    642
+   ],
+   "kind": "recap",
+   "chapters": "706 (the Block C roster)",
+   "note": "CASE (a). weight: none (T28 recap clause). The Block C gladiators are presented again as the block starts. They were formally introduced first in ep 639 (fandom ep 639: 'the fighters of Block C are formally introduced for the first time in this episode'), and OPwiki gives ep 642 no ch 706 page at all. It is newly animated text and cards (the fandom notes misspelled names on them), but it re-presents covered material and progresses nothing. ep 639's stored list ({710}) does not hold this ch 706 touch; see flags.",
+   "sources": [
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_642",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_639",
+    "https://opwiki.org/wiki/Episode_642",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_706"
+   ]
+  },
+  {
+   "episodes": [
+    654
+   ],
+   "kind": "graft",
+   "chapters": "706 (the Block D roster)",
+   "note": "CASE (b). weight: sliver, because it is roster introductions (the Block D favourites' 'formal introduction for the first time', fandom ep 654) framing a battle royale, in an episode whose plot is ch 723 p.8-19 plus the anime-only Gardoa fight. It is NEW as formal introductions; the same fighters are already on screen at ep 652's starting bell (duplicate presence, new introductions). The page is disputed: fandom p.11 (Acilia's Qref), OPwiki p.6, which OPwiki also gives ep 634. No anchor change; the row is canon on ch 723.",
+   "sources": [
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_654",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_652",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Acilia",
+    "https://opwiki.org/wiki/Episode_654",
+    "https://opwiki.org/wiki/Episode_634",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_706"
+   ]
+  }
+ ],
+ "repairs": [
+  {
+   "episode": 19,
+   "target": "anchor",
+   "field": "chapters_adapted",
+   "old": "ep19→42 [42] {5, 42} v5 (afg)",
+   "new": "ep19→42 [42] {5 (the Kuina flashback), 42} v5 (manual)",
+   "why": "CASE (b), first-time material. Ch 5's Kuina flashback (the dojo, the 2001st defeat, the night duel with real swords, the promise, Kuina's death, Koushirou giving Zoro the Wado Ichimonji) is adapted in full for the first time here, out of order, as Zoro's nap dream. OPwiki ep 19: 'Kapitel 005 (S. 11-16) Kapitel 042 (S. 4-12)', and its synopsis is the flashback ('Rückblick: Zorro kommt als Kind in ein Dojo …'). onepiece.fandom: Koushirou's 'first = [[Chapter 5]]; [[Episode 19]]', with {{Qref|chap=5|page=9-10|ep=19}}, {{Qref|name=debut|chap=5|page=10|ep=19}}, {{Qref|name=c5|chap=5|page=15|ep=19}}, and Kuina's {{Qref|name=Past|chap=5|ep=19}} / {{Qref|name=e19|ep=19|Zoro's challenge against Kuina is expanded in the anime.}}. The two wikis disagree on where the flashback starts (fandom p.9-10, OPwiki p.11), so the qualifier names the scene, not pages. The chapter is a share of ch 5, so it is never a bare number. ch 42 stays as stored (OPwiki: p.4-12 here, p.2-3 in ep 18; ep 20 continues). P8: the row is afg-tier, so the value lands at the manual tier. OPwiki quotes are its rendered 'Umgesetzte Kapitel' cell (in the HTML the chapter link and the page range are separated by </a>).",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_019",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_19",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Shimotsuki_Koushirou",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Shimotsuki_Kuina",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_5"
+   ]
+  },
+  {
+   "episode": 2,
+   "target": "anchor",
+   "field": "chapters_adapted",
+   "old": "ep2→5 [3] {3-5} v1 (afg)",
+   "new": "ep2→5 [3] {3-4, 5 (all but the Kuina flashback, which it shows only as a glimpse; ep 19 adapts it)} v1 (manual)",
+   "why": "The EARLIER episode's share for ep 19's ch 5 (the ask's (b) branch): ep 2 does not adapt ch 5's flashback. onepiece.fandom's ep 2 cast lists 'Kuina (flashback)' (her debut Qref is chap=5|ep=2) but not Koushirou, who is on the flashback pages and debuts in ep 19 (Qref chap=5|page=10|ep=19); its long summary has no flashback. OPwiki's ep 2 synopsis has no flashback either ('Schließlich hat er sie und kommt gerade noch rechtzeitig, um den Schwall Kugeln abzufangen …' runs straight from the swords to the bullets). OPwiki's cell for ep 2 reads 'Kapitel 005 (S. 2-10, 12-20)', which overlaps its own ep 19 range (p.11-16) on p.12-16; with no flashback in its own synopsis, that range is a closure convention, not a claim that ep 2 animates the dojo. The glimpse is a sliver; ep 19 is the adaptation. Outside the ten named rows, delivered because the ask's (b) branch asks whether the earlier episode's list needs the partial mark. OPwiki quotes are its rendered 'Umgesetzte Kapitel' cell (in the HTML the chapter link and the page range are separated by </a>).",
+   "sources": [
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_2",
+    "https://opwiki.org/wiki/Episode_002",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Shimotsuki_Kuina",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Shimotsuki_Koushirou"
+   ]
+  },
+  {
+   "episode": 91,
+   "target": "anchor",
+   "field": "chapters_adapted",
+   "old": "ep91→155 [154] {142, 154-155} v17 (afg)",
+   "new": "ep91→155 [154] {142 (p.5-8, Dalton's Levely flashback), 154-155} v17 (manual)",
+   "why": "CASE (b), first-time material. Ch 142 p.5-8 is Dalton's memory of the Levely (Thalassa Lucas showing Dragon's picture, Cobra rebuking Wapol, Wapol striking young Vivi, Vivi crying with Igaram). Ep 85 adapted the rest of ch 142 and skipped this; ep 91 animates it out of order, after the departure from Drum. OPwiki: ep 85 'Kapitel 142 (S. 2-5, 9-19)', ep 91 'Kapitel 142 (S. 5-8) Kapitel 154 Kapitel 155 (S. 14-18)'. onepiece.fandom: Thalassa Lucas 'first = [[Chapter 142]]; [[Episode 91]]{{qref|name=debut|chap=142|ep=91|page=6|…}}'; ep 91's charDebut is 'Nefertari Cobra, Chaka, Pell, Thalassa Lucas, Ace', and its summary carries the scene ('Dalton then remembers an incident 10 years before, involving Wapol at a Levely …'); ep 85's cast is Chopper, Luffy, Sanji, Nami, Kureha, Hiriluk (flashback): no Dalton, no Levely. ch 154-155 stay as stored. P8: manual tier. OPwiki quotes are its rendered 'Umgesetzte Kapitel' cell (in the HTML the chapter link and the page range are separated by </a>).",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_091",
+    "https://opwiki.org/wiki/Episode_085",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_91",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_85",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Thalassa_Lucas",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_142"
+   ]
+  },
+  {
+   "episode": 85,
+   "target": "anchor",
+   "field": "chapters_adapted",
+   "old": "ep85→143 [140] {140-143} v16 (afg)",
+   "new": "ep85→143 [140] {140-141, 142 (p.2-5, 9-19), 143} v16 (manual)",
+   "why": "The EARLIER episode's share for ep 91's ch 142 (the ask's (b) branch): ep 85 skips p.6-8, Dalton's Levely flashback, which ep 91 adapts (see ep 91). OPwiki ep 85: 'Kapitel 140 (S. 18-19) Kapitel 141 (S. 10-19) Kapitel 142 (S. 2-5, 9-19) Kapitel 143 (S. 2-8)'; onepiece.fandom's ep 85 cast has no Dalton, Wapol's men, Cobra or Vivi, and the scene's characters debut in ep 91. Only the 142 token changes; OPwiki's page ranges on 140, 141 and 143 are single-source here and left out of this repair. Outside the ten named rows. OPwiki quotes are its rendered 'Umgesetzte Kapitel' cell (in the HTML the chapter link and the page range are separated by </a>).",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_085",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_85",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_91",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Thalassa_Lucas"
+   ]
+  },
+  {
+   "episode": 176,
+   "target": "anchor",
+   "field": "chapters_adapted",
+   "old": "ep176→269 [268] {268, 15, 269} v29 (afg)",
+   "new": "ep176→269 [268] {268 (p.1-7, 11-13, 15), 269} v29 (manual)",
+   "why": "CASE (c), the stored list is wrong. Nothing of ch 15 'Gong' (Buggy defeating Mayor Boodle in Orange Town, Luffy knocking the mayor out) is in ep 176. OPwiki ep 176: 'Kapitel 268 (S. 1-7, 11-13, 15) Kapitel 269', with no ch 15. onepiece.fandom's ep 176 summary and cast are the Upper Ruins fight only (Nola, Ohm, Zoro, Wyper, Gan Fall, Holy, Pierre, Nami, Aisa, Conis, Pagaya, Enel …): no Buggy, no Boodle, no Orange Town, and no flashback mark on any character. The 268 split is on two sources: OPwiki's page ranges, and the fandom cast, which has no Robin while ch 268 cuts away to Robin digging into the ruins and finding Shandora. The '15' is animefillerguide's chapter cell ('268, 15, 269'); a guess at its origin, not established: it matches OPwiki's page qualifier 'S. … 15' on ch 268, read as a chapter. P8: manual tier. The rest of ch 268 is not this row's (animefillerguide's ep 174 cell carries 268; ep 174 is in one-piece-w1a's ask). OPwiki quotes are its rendered 'Umgesetzte Kapitel' cell (in the HTML the chapter link and the page range are separated by </a>).",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_176",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_176",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_15",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_268",
+    "https://www.animefillerguide.com/anime/one-piece/"
+   ]
+  },
+  {
+   "episode": 256,
+   "target": "anchor",
+   "field": "chapters_adapted",
+   "old": "ep256→366 [366] {358, 366} v38 (afg)",
+   "new": "ep256→366 [366] {358 (p.2, 4-10, Iceburg's flashback), 366} v38 (manual)",
+   "why": "CASE (b), first-time material. Ch 358 p.2 and 4-10 are Kokoro drinking over Franky's 'death', and four years later Franky's return as 'Cutty Flam' (Kalifa announcing him, the night meeting, Franky's scrap-metal body, Iceburg handing him the Pluton blueprints). They were first animated here, out of order, as Iceburg's memory. Ep 250 jumps from the run-over (ch 357) straight to Lucci in the present (ch 358 p.11-14); ep 251 picks up at Spandam's call (p.15-19). OPwiki: ep 250 'Kapitel 358 (S. 11-14)', ep 251 'Kapitel 358 (S. 15-19)', ep 256 'Kapitel 358 (S. 2, 4-10) Kapitel 366 (S. 1-15)', ep 320 'Kapitel 358 (S. 3)'. onepiece.fandom: ep 250's summary goes from 'Franky is soon run over by Puffing Tom' to 'Back to the present, Rob Lucci says …'; ep 256's has 'Years later, Iceburg is informed by Kalifa that someone named \"Cutty Flam\" is here to see him … Iceburg is seen giving the blueprints to Pluton to Franky', matching ch 358's own summary. en-WP season 8: ep 250 '… was presumed dead by everyone. In the present, after being restrained, Franky finally learns …'; ep 256 'Iceberg has a flashback about when he finally met Franky again in Water Seven.' P8: manual tier. OPwiki quotes are its rendered 'Umgesetzte Kapitel' cell (in the HTML the chapter link and the page range are separated by </a>).",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_256",
+    "https://opwiki.org/wiki/Episode_250",
+    "https://opwiki.org/wiki/Episode_251",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_256",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_250",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_358",
+    "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&redirects=1&titles=One_Piece_season_8"
+   ]
+  },
+  {
+   "episode": 250,
+   "target": "anchor",
+   "field": "chapters_adapted",
+   "old": "ep250→358 [356] {356-358} v38 (afg)",
+   "new": "ep250→358 [356] {356-357, 358 (p.11-14)} v38 (manual)",
+   "why": "The EARLIER episode's share for ep 256 / 320's ch 358 (the ask's (b) branch): ep 250 animates only ch 358 p.11-14 (back in the present: Lucci on Tom, Franky's charges, the Den Den Mushi call from the chief), and skips p.2-10 (eps 256 and 320 animate those). OPwiki ep 250: 'Kapitel 356 (S. 11-19) Kapitel 357 Kapitel 358 (S. 11-14)'. onepiece.fandom's ep 250 summary runs from the run-over to 'Back to the present', with no Kokoro drink, scrap ship or Cutty Flam return. en-WP season 8 ep 250 agrees ('In the present, after being restrained …'). The END stays 358 (A4: the furthest mainline chapter adapted). Only the 358 token changes; OPwiki's 356 range is single-source here. Outside the ten named rows. OPwiki quotes are its rendered 'Umgesetzte Kapitel' cell (in the HTML the chapter link and the page range are separated by </a>).",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_250",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_250",
+    "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&redirects=1&titles=One_Piece_season_8",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_358"
+   ]
+  },
+  {
+   "episode": 251,
+   "target": "anchor",
+   "field": "chapters_adapted",
+   "old": "ep251→359 [358] {358-359} v38 (afg)",
+   "new": "ep251→359 [358] {358 (p.15-19), 359} v38 (manual)",
+   "why": "The EARLIER episode's share for ep 256 / 320's ch 358: ep 251 opens at Franky recognising Spandam's voice and covers the rest of the chapter (CP9 leaving with Franky, Usopp's protest, Chopper carrying Iceburg and Paulie out of the fire), ch 358 p.15-19. OPwiki ep 251: 'Kapitel 358 (S. 15-19) Kapitel 359'. onepiece.fandom's ep 251 summary opens 'At his base, Franky finally recognizes Spandam's voice' and has Chopper's rescue, which is ch 358's own close. Outside the ten named rows. OPwiki quotes are its rendered 'Umgesetzte Kapitel' cell (in the HTML the chapter link and the page range are separated by </a>).",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_251",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_251",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_358"
+   ]
+  },
+  {
+   "episode": 320,
+   "target": "anchor",
+   "field": "chapters_adapted",
+   "old": "ep320→435 [435] {358, 435} v45 (afg)",
+   "new": "ep320→435 [435] {358 (p.3 first animated here; the rest of the flashback re-tells eps 250 and 256), 435} v45 (manual)",
+   "why": "CASES (b) AND (a) IN ONE FLASHBACK. Franky's memory in ep 320 re-tells the run-over (ch 357, first animated in ep 250) and the return-to-Water 7 talk with Iceburg (ch 358 p.4-10, first animated in ep 256). Between them is one page no earlier episode animated: ch 358 p.3, the wrecked Franky climbing aboard a passing scrap-metal ship and resolving to rebuild his body. OPwiki ep 320: 'Kapitel 358 (S. 3) Kapitel 435 (S. 9-19)', the only episode its cells give p.3 to (ep 250 = p.11-14, 251 = p.15-19, 256 = p.2, 4-10). onepiece.fandom ep 320: 'The train runs him over … At that point, a derelict iron ship passes. With his remaining strength, he climbs aboard … He resolves first and foremost to rebuild himself. He then recalled his conversation with Iceburg back when he returned to Water 7'. Neither ep 250's nor ep 256's fandom summary has the scrap ship. Whether the re-told parts reuse footage or are redrawn is not established; either way they are recap and weightless (T28). ch 435 stays as stored. P8: manual tier. OPwiki quotes are its rendered 'Umgesetzte Kapitel' cell (in the HTML the chapter link and the page range are separated by </a>).",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_320",
+    "https://opwiki.org/wiki/Episode_250",
+    "https://opwiki.org/wiki/Episode_256",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_320",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_250",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_256",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_358"
+   ]
+  },
+  {
+   "episode": 325,
+   "target": "anchor",
+   "field": "chapters_adapted",
+   "old": "ep325→441 [440] {434, 440-441} v46 (afg)",
+   "new": "ep325→441 [440] {434 (p.18-19), 440-441} v46 (manual)",
+   "why": "CASE (b), first-time material. Ch 434 closes on Banaro Island: Blackbeard's crew reading about Luffy's raised bounty and setting out after him, and Ace finding them ('Teach'). Ep 316 adapted ch 434 up to the Shanks–Whitebeard clash and went straight to the next morning's newspaper (ch 435). Ep 325 opens on these two pages, relocated to lead into the duel (ch 440-441). OPwiki: ep 316 'Kapitel 433 (S. 19) Kapitel 434 (S. 1-17) Kapitel 435 (S. 1-7)', ep 325 'Kapitel 434 (S. 18-19) Kapitel 440 (S. 11-19) Kapitel 441'. onepiece.fandom: ch 434's last line 'Elsewhere, Blackbeard crew prepares to chase Luffy … However, they are stopped by Ace who has finally found them'; ep 316's summary ends on the clash and 'The next day, the Franky Family reads the newspaper'; ep 325 opens with Blackbeard reading and 'Ace calls out Blackbeard by referencing him as Teach'. en-WP season 9 ep 325: 'Blackbeard receives the news of the Straw Hats' devastation of Enies Lobby and decides to pursue them. However, his plans are interrupted by Ace'. A12: the relocated opener is not the START (stays 440). P8: manual tier. OPwiki quotes are its rendered 'Umgesetzte Kapitel' cell (in the HTML the chapter link and the page range are separated by </a>).",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_325",
+    "https://opwiki.org/wiki/Episode_316",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_325",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_316",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_434",
+    "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&redirects=1&titles=One_Piece_season_9"
+   ]
+  },
+  {
+   "episode": 316,
+   "target": "anchor",
+   "field": "chapters_adapted",
+   "old": "ep316→435 [433] {433-435} v45 (afg)",
+   "new": "ep316→435 [433] {433, 434 (p.1-17), 435} v45 (manual)",
+   "why": "The EARLIER episode's share for ep 325's ch 434 (the ask's (b) branch): ep 316 leaves out the chapter's last two pages (Blackbeard's crew and Ace on Banaro), which ep 325 adapts. OPwiki ep 316: 'Kapitel 434 (S. 1-17)'. onepiece.fandom's ep 316 summary has no Banaro scene; it goes from the clash to 'The next day'. Only the 434 token changes; OPwiki's 433 (p.19) and 435 (p.1-7) ranges are single-source here. Outside the ten named rows. OPwiki quotes are its rendered 'Umgesetzte Kapitel' cell (in the HTML the chapter link and the page range are separated by </a>).",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_316",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_316",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_434"
+   ]
+  },
+  {
+   "episode": 504,
+   "target": "anchor",
+   "field": "chapters_adapted",
+   "old": "ep504→589 [589] {1, 589} v60 (afg)",
+   "new": "ep504→589 [589] {1 (p.47-51, Luffy sets out and defeats the Lord of the Coast), 589} v60 (manual)",
+   "why": "CASE (b), first-time material, not a re-showing of ep 4. Ch 1 ends ten years after Shanks leaves: Luffy putting out to sea and punching out the Lord of the Coast. Ep 4 adapted the Shanks story and cut that ending, and ep 504 animates it for the first time inside Luffy's memories. OPwiki: ep 4 'Kapitel 001 (S. 5-46) Kapitel 008 (S. 2-16)', ep 504 'Kapitel 001 (S. 47-51) Kapitel 589 (S. 7-19)'. onepiece.fandom: ep 4's Anime Notes say 'the ending bit showing Luffy leaving Foosha Village is snipped out in the anime adaptation until [[Episode 504]]'; ep 504's say 'Luffy defeating the Lord of the Coast is properly shown for the first time in the anime version in this episode'; ch 1's summary ends '10 years later, Luffy sets out to sea and defeats the Sea King'. A12: START stays 589. P8: manual tier. OPwiki quotes are its rendered 'Umgesetzte Kapitel' cell (in the HTML the chapter link and the page range are separated by </a>).",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_504",
+    "https://opwiki.org/wiki/Episode_004",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_504",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_4",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_1"
+   ]
+  },
+  {
+   "episode": 4,
+   "target": "anchor",
+   "field": "chapters_adapted",
+   "old": "ep4→8 [8] {1, 8} v1 (afg)",
+   "new": "ep4→8 [8] {1 (p.5-46), 8} v1 (manual)",
+   "why": "The EARLIER episode's share for ep 504's ch 1 (the ask's (b) branch): ep 4 adapts ch 1 without its ending (p.47-51, Luffy's departure and the Lord of the Coast), which ep 504 animates. OPwiki ep 4: 'Kapitel 001 (S. 5-46) Kapitel 008 (S. 2-16)'. onepiece.fandom's ep 4 note: 'the ending bit showing Luffy leaving Foosha Village is snipped out in the anime adaptation until [[Episode 504]]'. Ch 1 p.1-4 (Roger's execution) is not in ep 4 either, by OPwiki; it is presumably ep 1's prologue, which this verdict has not checked. Only the 1 token changes. Outside the ten named rows. OPwiki quotes are its rendered 'Umgesetzte Kapitel' cell (in the HTML the chapter link and the page range are separated by </a>).",
+   "sources": [
+    "https://opwiki.org/wiki/Episode_004",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_4",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_504"
+   ]
+  },
+  {
+   "episode": 642,
+   "target": "anchor",
+   "field": "chapters_adapted",
+   "old": "ep642→712 [712] {706, 711-712} v72 (afg)",
+   "new": "ep642→712 [712] {706 (the Block C roster, re-presented; first animated in ep 639), 711-712} v72 (manual)",
+   "why": "CASE (a), a second showing. Ep 642's only ch 706 content is the presentation of the Block C gladiators as the block starts (onepiece.fandom ep 642: 'In the presentation showing some fighters from Block C, there are 2 misspelled names: Hairudin instead Hajrudin and Fighting Bull's epithet …'). That material is the Block C part of ch 706's roster spread (p.10-11), and ep 639 presented it first. onepiece.fandom ep 639's Anime Notes: 'In the anime, the fighters of Block C are formally introduced for the first time in this episode. In addition, their backgrounds are explained prior to Block C'. The Block C debut Qrefs agree (Ucy: chap=706|page=10|ep=639; Ideo: chap=706|ep=639 'The C Block gladiators are introduced'; Jean Ango and Hajrudin: chap=706|ep=639). Ep 636 took only Block B from the spread ('Cavendish also explains to Luffy about the big names in just Block B, instead of the manga spread showing all the big names from Blocks B, C, and D at once'). OPwiki credits ep 642 with no ch 706 at all ('Kapitel 711 (S. 19) Kapitel 712 (S. 10-19)'), so the second lineage agrees it is not adapted material there; OPwiki files the spread under ep 636's 'Kapitel 706 (S. 2-5, 9-15)'. The wikis differ on where the roster was first shown (ep 639 or ep 636) but agree it is not first shown in ep 642. Kept with its qualifier (T28: a re-shown scene is never a bare number). P8: manual tier. OPwiki quotes are its rendered 'Umgesetzte Kapitel' cell (in the HTML the chapter link and the page range are separated by </a>).",
+   "sources": [
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_642",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_639",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_636",
+    "https://opwiki.org/wiki/Episode_642",
+    "https://opwiki.org/wiki/Episode_636",
+    "https://opwiki.org/wiki/Episode_639",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Ucy",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Ideo",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_706"
+   ]
+  },
+  {
+   "episode": 654,
+   "target": "anchor",
+   "field": "chapters_adapted",
+   "old": "ep654→723 [723] {706, 723} v73 (afg)",
+   "new": "ep654→723 [723] {706 (fragment: the Block D fighters' formal introductions), 723} v73 (manual)",
+   "why": "CASE (b), first-time material, a sliver. Ep 654 gives the Block D favourites from ch 706's roster spread (Mummy, Orlumbus, Cavendish, Fighting Lion, Rebecca, Damask, Rolling Logan, Acilia, Suleiman) their introductions. onepiece.fandom ep 654's Anime Notes: 'All of the major Block D fighters (except [[Meadows]]) are given a formal introduction for the first time in this episode'; Acilia 'first = [[Chapter 706]]; [[Episode 654]]{{Qref|name=c706|chap=706|page=11|ep=654|Acilia is introduced.}}'. Ep 636 skipped Blocks C and D (see ep 642). Ep 652 only shows the favourites at the starting bell ('seven of the favored fighters from earlier are shown'; Mummy, Damask and Rolling Logan carry chap=706|page=11|ep=652 debut Qrefs). OPwiki also credits ep 654 with a ch 706 fragment, but a different page: 'Kapitel 706 (S. 6) Kapitel 723 (S. 8-19)', a page its cells also give ep 634 ('Kapitel 706 (S. 6-7)'). The page is disputed (fandom p.11, OPwiki p.6), so the qualifier names the scene. Weight: sliver. These are roster introductions framing the battle royale, and the episode's plot is ch 723 (Law's escape with Caesar, Sanji intercepting Doflamingo) plus the anime-only Gardoa fight. ch 723 stays as stored (OPwiki: p.8-19; ep 653 has p.2-7). P8: manual tier. OPwiki quotes are its rendered 'Umgesetzte Kapitel' cell (in the HTML the chapter link and the page range are separated by </a>).",
+   "sources": [
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_654",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_652",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Episode_636",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Acilia",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Mummy",
+    "https://opwiki.org/wiki/Episode_654",
+    "https://opwiki.org/wiki/Episode_634",
+    "https://opwiki.org/wiki/Episode_636",
+    "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&titles=Chapter_706"
+   ]
+  }
+ ],
+ "type_corrections": [],
+ "structure": [
+  {
+   "kind": "note",
+   "note": "animefillerguide's chapter cell on these ten rows lists the far-earlier chapter as a bare number. Nine of the ten are real touches, each a relocated or flashback page set with a page-level partition across episodes on OPwiki. First-time material: 18 (ch 22, the whole chapter), 19 (ch 5 flashback), 91 (ch 142 p.5-8), 256 (ch 358 p.2, 4-10), 320 (ch 358 p.3, plus a recap), 325 (ch 434 p.18-19), 504 (ch 1 p.47-51), 654 (ch 706 Block D roster, a sliver). A second showing: 642 (ch 706 Block C roster). One is a phantom: 176 (ch 15). So 'second showing' is mostly a FIRST showing out of order; the earlier episode's list was the one over-claiming the chapter (eps 2, 4, 85, 250, 251, 316 hold the whole chapter bare)."
+  }
+ ],
+ "flags_for_sean": [
+  "P8: every repaired row here is afg-tier (the context prints '(afg)' on all of them). The new values must land at the MANUAL tier, or animefillerguide's next re-derive restores the bare lists, including the phantom ch 15 on ep 176.",
+  "Six repairs sit on rows outside the ten named ones (eps 2, 4, 85, 250, 251, 316). They are the ask's own (b) branch, 'whether the EARLIER episode's share needs the repair instead (its list marked partial)'. Each changes only the one chapter token the far-earlier chapter concerns. Your call whether to apply them with the ten or hold them.",
+  "Single-source, not delivered as repairs: ep 639's stored list ({710}) lacks the Block C portion of ch 706's roster spread, and ep 652's ({722}) the Block D favourites. Only onepiece.fandom credits these (Anime Notes and debut Qrefs); OPwiki files the whole spread under ep 636 'Kapitel 706 (S. 2-5, 9-15)', a range its own ep 636 synopsis does not support beyond Block B. Both are slivers and do not change a type or an anchor. Your call whether a sliver needs a second source before it is written as a qualifier.",
+  "Page-level disagreements between the two wikis, kept out of the qualifiers by naming the scene instead of pages: ch 5's flashback start (fandom p.9-10, OPwiki p.11; OPwiki's ep 2 range 'S. 2-10, 12-20' overlaps its own ep 19 range on p.12-16) and ch 706's Block D page (fandom p.11, OPwiki p.6).",
+  "opwiki.org answered 522 (Cloudflare origin timeout) on the first three tries, then came back and served every page used here. Nothing refused the fetch; no archived copy was used."
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "series_id": "naruto-shippuden",
+ "summary": "Batch 25 wave 1, lane A2: Naruto Shippuden rows 75-79 anchored (five new anchors: 75 → 321 [320], 76 → 322 [321], 77 → 323 [322], 78 → 325 [324], 79 → 326 [326], vol 36; confidence 76 and 77 high, 75, 78 and 79 medium), all five confirmed canon as stored; no anchor_hostile rows; the ep-80 fence gains START 327 and chapters '327, 328' (repairs, END 328 unchanged); the ep-74 fence 318-319 stands. Ch 320-328 run monotonic across eps 75-80 with three page-split chapters (321, 322, 325); no Deidara/Tobi page sits in 320-328, so ep 112's 317-318 share is untouched. NO continue_points (batch 25).",
+ "anchors": [
+  {
+   "episode": 75,
+   "end_chapter": 321,
+   "start_chapter": 320,
+   "chapters_adapted": "320, 321 (opening, through Kakashi revealing at the waterfall that he can perform the Rasengan too)",
+   "volume": 36,
+   "confidence": "medium",
+   "why": "NEW ANCHOR (row had no chapters). THREADS: Asuma-squad thread + Naruto-training thread of ch 320, and the opening of ch 321's training thread; NO Akatsuki-side Deidara/Tobi material (nothing for ep 112's 317-318 share is here). CONTENT: Asuma's squad at the ruined Fire Temple, Chiriku the only body not recovered, the bounty deduction, word sent to the other squads, the old monk's prayer (TV Tokyo 295話: 「アスマ班は無残に壊滅した火ノ寺に到着していた。地陸の遺体だけが見当たらないことから、暁の目的は地陸にかかっていた賞金ではないかと推測するアスマ達。早速、木ノ葉に伝令を走らせ、自分たちは近隣の換金所に向かう事にする」) = Narutopedia ch 320 ('Asuma takes his Nijū Shōtai team to the Fire Temple ... they theorise that Akatsuki is collecting the bounty on his head. The team heads for the nearest bounty station and sends word to the other Nijū Shōtai teams'); Asuma's 35-million bounty boast = ch 320 pp 3, 9 (Narutopedia's Asuma article). Naruto exhausted, Kakashi takes him to Ichiraku with 'something to show him' = ch 320's close. The episode then ends on Kakashi producing his own Rasengan at the waterfall (en-WP: 'Back at the training ground, Kakashi shows Naruto that he too, like Jiraiya and Naruto, is able to perform the Rasengan') = ch 321's first beat ('Kakashi corrects him by showing that he can also use the Rasengan'); ch 321's Rasengan-as-incomplete explanation (pp 9-10 per Narutopedia's Rasengan article) is ep 76's. END 321 (A4): the ch-321 share exists on two legs (en-WP + Narutopedia's synopsis against the ch-321 summary); its page SIZE is not established, and under the Dai ruling (A47's exception needs a page count ≤ 5 or teaser wording; position language is not evidence) the END advances to 321 with the tail named — ep 76 also starts in 321. START 320 (the episode opens on TV Tokyo's anime-made 'Tsunade's dragnet finds nothing' bridge, then the Fire Temple = 320). LINEAGE (R3): Narutopedia's per-episode `chapters=` fields for eps 75-79 were all typed by one editor (Snapper2) in one sitting on 2009-10-11 (page histories read), and animefillerguide and listfist print exactly those 2009 values (75: 320, 321 / 76: 320, 321, 322 / 77: 322, 323 / 78: 323, 324, 325 / 79: 325, 326) — the three are ONE lineage for the chapter SET. The independent legs are content legs: en-WP's season-4 episode summaries and TV Tokyo's own 2008 back-number synopses (295話-299話, read via the Wayback Machine) on the episode side, matched beat-for-beat against Narutopedia's per-CHAPTER summaries and the page-level <ref>s on its Hidan / Kakuzu / Asuma / Kotetsu articles (a different editorship from the 2009 episode fields) on the chapter side. Page splits rest on those page refs and synopses; no manga page was read (MangaPlus refused, see flags).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=The_Old_Monk%27s_Prayer",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Bounties%E2%80%A6!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Smooth_Talking%E2%80%A6!!",
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_4",
+    "https://web.archive.org/web/20090221030522/http://www.tv-tokyo.co.jp/anime/naruto/episodes2008.html",
+    "https://www.animefillerguide.com/anime/naruto-shippuden/"
+   ]
+  },
+  {
+   "episode": 76,
+   "end_chapter": 322,
+   "start_chapter": 321,
+   "chapters_adapted": "320 (fragment: Asuma's squad sending word to the other squads and making for the exchange point, first animated in ep 75 — en-WP's ep-76 summary and the 2009 field place a 320 beat here; no source names a first-time 320 page), 321 (remainder: from Kakashi's Rasengan reveal re-shown from ep 75's close — the Rasengan as the pinnacle of shape transformation, the Fourth Hokage's failure to add his nature, the Chidori as Kakashi's answer, and Shikamaru noticing Asuma has not smoked since Chiriku's death, ch 321 p 16), 322 (through Hidan sensing someone behind him outside the bounty station: Asuma's answer about the cigarettes, Kakuzu cashing Chiriku's body with Zangei and the 'that guy can't be killed' partnership speech, pp 4-5, the Nine-Tails clones suppressed by Yamato, Hidan waiting outside)",
+   "volume": 36,
+   "confidence": "high",
+   "why": "NEW ANCHOR. THREADS: the training thread of 321-322, the Asuma-squad thread of 321-322 and the Akatsuki (Hidan/Kakuzu) thread of 322 — Hidan and Kakuzu only; no Deidara/Tobi material. Episode side: en-WP ep 76 (Kakashi on the Rasengan as incomplete / the Chidori / the Fourth; the Nine-Tails cloak suppressed by Yamato; 'Kakuzu eventually reaches the checkpoint and exchanges Chiriku's corpse, explaining to a concerned collector that there is a reason why he and Hidan are partners'); TV Tokyo 296話 「螺旋丸に属性を組み込む事は四代目火影にさえできなかったと知らされる…一方、暁の二人は換金所に到着、そこで地陸を倒した賞金を受け取っていた」. Chapter side: ch 321 = Rasengan + Fourth + Shikamaru on the smoking (Narutopedia ch 321; Asuma article cites ch 321 p 16 for the smoking break); ch 322 = Asuma's admission, the clones losing control of the Nine-Tails' chakra, Hidan outside, Asuma's attack (Narutopedia ch 322) — and the Zangei partnership speech is ch 322 pp 4-5 (Narutopedia's Kakuzu article: 'He was deemed a fitting partner for Kakuzu as he could not be killed' <ref>chapter 322, pages 4-5</ref>; Hidan article <ref>chapter 322, page 5</ref>), which is also the chapter's own title 「あいつは殺せない」. The episode stops as Hidan turns toward the presence behind him; the attack itself opens ep 77. END 322 (first-time bulk of the chapter). START 321 (A13: the episode opens on ch 321 — the reveal is re-shown, the remainder is new; the 320 fragment is not the opener and is not shown to be first-time pages). LINEAGE (R3): Narutopedia's per-episode `chapters=` fields for eps 75-79 were all typed by one editor (Snapper2) in one sitting on 2009-10-11 (page histories read), and animefillerguide and listfist print exactly those 2009 values (75: 320, 321 / 76: 320, 321, 322 / 77: 322, 323 / 78: 323, 324, 325 / 79: 325, 326) — the three are ONE lineage for the chapter SET. The independent legs are content legs: en-WP's season-4 episode summaries and TV Tokyo's own 2008 back-number synopses (295話-299話, read via the Wayback Machine) on the episode side, matched beat-for-beat against Narutopedia's per-CHAPTER summaries and the page-level <ref>s on its Hidan / Kakuzu / Asuma / Kotetsu articles (a different editorship from the 2009 episode fields) on the chapter side. Page splits rest on those page refs and synopses; no manga page was read (MangaPlus refused, see flags).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=The_Next_Step",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Smooth_Talking%E2%80%A6!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=That_Guy_Can%27t_be_Killed",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Kakuzu",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Hidan",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Asuma_Sarutobi",
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_4",
+    "https://web.archive.org/web/20090221030522/http://www.tv-tokyo.co.jp/anime/naruto/episodes2008.html"
+   ]
+  },
+  {
+   "episode": 77,
+   "end_chapter": 323,
+   "start_chapter": 322,
+   "chapters_adapted": "322 (closing pages: Asuma's ambush, Hidan blocking, Shikamaru's Shadow Sewing, Izumo and Kotetsu's kunai-blade stabs, pp 16-17 per Narutopedia), 323",
+   "volume": 36,
+   "confidence": "high",
+   "why": "NEW ANCHOR. THREAD: the Asuma-squad vs Hidan/Kakuzu battle only (no training thread, no Deidara/Tobi). en-WP ep 77: 'Asuma's team reaches the bounty station and ambushes Hidan. Izumo and Kotetsu attack, but are unable to kill him ... Hidan cuts Asuma on the cheek with his scythe, drinking the blood while drawing a circle of blood on the ground. Asuma then uses a Burning Ash Jutsu ... on Hidan who steps into the circle, his skin pigment changing'; TV Tokyo 297話 「遂に暁の飛段との戦いになだれ込むアスマ班…そこにもう一人の暁、角都も登場」. Chapter side: ch 322's close = the ambush and the stabs (Kotetsu article: ch 322 pp 16-17; Hidan article: rib cage crushed by two kunai blades, ch 322 p 17); ch 323 = Hidan confirms he is immortal (p 1), Kakuzu frees him by attacking Shikamaru, the blood design, Asuma vs Hidan (pp 11-13), the cheek cut, Ash Pile Burning (Asuma article: ch 323 pp 14-16; the technique's debut manga = 323, debut anime = 77) and the Grim Reaper transformation (Hidan article: ch 323 p 17) — the episode ends there, so 323 is adapted whole. START 322: the leading ch-322 share is the ambush (from Asuma's strike to the stabs); its exact first page is not established — it MAY be ≤ 5 pages (pp 13-17 at most on the refs), but A10 needs a count, not a presumption, so the lead counts and START is 322 (flagged). LINEAGE (R3): Narutopedia's per-episode `chapters=` fields for eps 75-79 were all typed by one editor (Snapper2) in one sitting on 2009-10-11 (page histories read), and animefillerguide and listfist print exactly those 2009 values (75: 320, 321 / 76: 320, 321, 322 / 77: 322, 323 / 78: 323, 324, 325 / 79: 325, 326) — the three are ONE lineage for the chapter SET. The independent legs are content legs: en-WP's season-4 episode summaries and TV Tokyo's own 2008 back-number synopses (295話-299話, read via the Wayback Machine) on the episode side, matched beat-for-beat against Narutopedia's per-CHAPTER summaries and the page-level <ref>s on its Hidan / Kakuzu / Asuma / Kotetsu articles (a different editorship from the 2009 episode fields) on the chapter side. Page splits rest on those page refs and synopses; no manga page was read (MangaPlus refused, see flags).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Climbing_Silver",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=That_Guy_Can%27t_be_Killed",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=God%27s_Judgment!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Hidan",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Asuma_Sarutobi",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Kotetsu_Hagane",
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_4",
+    "https://web.archive.org/web/20090221030522/http://www.tv-tokyo.co.jp/anime/naruto/episodes2008.html"
+   ]
+  },
+  {
+   "episode": 78,
+   "end_chapter": 325,
+   "start_chapter": 324,
+   "chapters_adapted": "323 (closing flames re-shown from ep 77: Hidan inside the Ash Pile Burning), 324, 325 (through the decapitation: Shikamaru's deduction, Hidan forced out of the circle, the shuriken test on his ear, Asuma's Chakra Blade: Straight Line)",
+   "volume": 36,
+   "confidence": "medium",
+   "why": "NEW ANCHOR. THREAD: the battle only. Episode side: en-WP ep 78 ('Asuma's Fire Jutsu strikes Hidan, but, to his team's surprise, Asuma gets burnt as well ... Hidan stabs himself in the leg ... Shikamaru realizes Hidan needs to be in the circle ... Asuma is able to use his chakra knife to decapitate Hidan'); TV Tokyo 298話 「全ての攻撃をわが身に受けてしまうアスマ…間一髪、影首縛りで飛段の動きを止めるシカマル…飛段の術の分析を進めるシカマル」. Chapter side: ch 324 opens on the burn turned back on Asuma (Hidan article: ch 324 p 1, 'Asuma's Fire Release: Ash Pile Burning could maim his own arm, but not Hidan's'), the leg stab (ch 324 p 4), the shadow hold and Shikamaru's analysis (ch 324 pp 16-17); ch 325 = the blood + circle explanation (p 2), Hidan forced out, the harmless test wounds, the decapitation (Chakra Blade: Straight Line debut manga = 325). The 2009 field's '323' is the ep-77 close re-shown at the cold open — ep 77 already ends on Hidan transforming in the flames (en-WP ep 77; ch 323 p 17), so it is never a bare number (T28 recap clause) and not the START. END 325: the episode stops on the decapitation; the chapter's last pages (p 16 on, the severed head cursing Asuma and Kakuzu) open ep 79, which STARTS on 326 — so A47 does not move this END (the next anchored row does not start on 325). Confidence medium on the START: no source states the cold open's length in pages, only that ep 77 already animated the flames. LINEAGE (R3): Narutopedia's per-episode `chapters=` fields for eps 75-79 were all typed by one editor (Snapper2) in one sitting on 2009-10-11 (page histories read), and animefillerguide and listfist print exactly those 2009 values (75: 320, 321 / 76: 320, 321, 322 / 77: 322, 323 / 78: 323, 324, 325 / 79: 325, 326) — the three are ONE lineage for the chapter SET. The independent legs are content legs: en-WP's season-4 episode summaries and TV Tokyo's own 2008 back-number synopses (295話-299話, read via the Wayback Machine) on the episode side, matched beat-for-beat against Narutopedia's per-CHAPTER summaries and the page-level <ref>s on its Hidan / Kakuzu / Asuma / Kotetsu articles (a different editorship from the 2009 episode fields) on the chapter side. Page splits rest on those page refs and synopses; no manga page was read (MangaPlus refused, see flags).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=The_Judgment",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=God%27s_Judgment!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Shikamaru%27s_Analysis!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=There_Won%27t_be_a_Later%E2%80%A6!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Hidan",
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_4",
+    "https://web.archive.org/web/20090221030522/http://www.tv-tokyo.co.jp/anime/naruto/episodes2008.html"
+   ]
+  },
+  {
+   "episode": 79,
+   "end_chapter": 326,
+   "start_chapter": 326,
+   "chapters_adapted": "325 (closing pages from p 16: Hidan's severed head alive and cursing Asuma and Kakuzu), 326",
+   "volume": 36,
+   "confidence": "medium",
+   "why": "NEW ANCHOR. THREAD: the battle only. Episode side: en-WP ep 79 ('Despite being beheaded by Asuma, Hidan is still alive ... Kakuzu sews Hidan's head back on his body ... Izumo and Kotetsu try to attack Kakuzu using a Water Style: Syrup Jutsu, but he manages to grab them both ... Hidan ... returns to the circle ... stabs himself in the chest with another spike. This fatally wounds Asuma'); TV Tokyo 299話 「首を切断されたにもかかわらず飛段は生き続けていた…角都が参戦を宣言する…一瞬の隙をつき、アスマは飛段の術中に落ちてしまう」. Chapter side: ch 325's close = the talking head (Hidan article: ch 325 p 16); ch 326 = the head sewn back (pp 3, 5-6; Earth Grudge Fear debut manga 326 / anime 79), the Starch Syrup field and Conch Shell Mace (both debut manga 326 / anime 79; Kotetsu article ch 326 p 7), the scythe through Hidan (p 12), Hidan back in the symbol (pp 13-14), the spear through his heart (pp 16-17) — the chapter's close and the episode's. START 326 under A10: the ch-325 lead runs from p 16 to the chapter's end — at most four pages of a weekly chapter (≤ 5) and first-time pages, which A10 does not exempt (the ep-114 precedent). END 326, NOT 327: Narutopedia's field read '325, 326' from 2009-10-11 until an unsummarised edit by Jiner455 on 2026-12-04 appended 327 (revision 1469723, read via the API history); animefillerguide and listfist still print 325, 326; en-WP and TV Tokyo place Asuma's collapse and the reinforcements in ep 80, and ch 327 OPENS on that collapse (Narutopedia ch 327: 'Asuma collapses while his team watches helplessly ... stopped by Aoba Yamashiro and Raidō Namiashi'). A single-source trailing share with no named beat fails A47's existence clause (R3 before A47): held at 326, the claim recorded in the annotations. LINEAGE (R3): Narutopedia's per-episode `chapters=` fields for eps 75-79 were all typed by one editor (Snapper2) in one sitting on 2009-10-11 (page histories read), and animefillerguide and listfist print exactly those 2009 values (75: 320, 321 / 76: 320, 321, 322 / 77: 322, 323 / 78: 323, 324, 325 / 79: 325, 326) — the three are ONE lineage for the chapter SET. The independent legs are content legs: en-WP's season-4 episode summaries and TV Tokyo's own 2008 back-number synopses (295話-299話, read via the Wayback Machine) on the episode side, matched beat-for-beat against Narutopedia's per-CHAPTER summaries and the page-level <ref>s on its Hidan / Kakuzu / Asuma / Kotetsu articles (a different editorship from the 2009 episode fields) on the chapter side. Page splits rest on those page refs and synopses; no manga page was read (MangaPlus refused, see flags).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Unfulfilled_Scream",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=There_Won%27t_be_a_Later%E2%80%A6!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Desired_Pain%E2%80%A6!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Amidst_Despair%E2%80%A6",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Hidan",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Kotetsu_Hagane",
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_4",
+    "https://web.archive.org/web/20090221030522/http://www.tv-tokyo.co.jp/anime/naruto/episodes2008.html",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=timestamp|user|comment|ids&titles=Unfulfilled_Scream&rvlimit=10"
+   ]
+  }
+ ],
+ "continue_points": [],
+ "anchor_hostile": [],
+ "annotations": [
+  {
+   "episodes": [
+    75
+   ],
+   "kind": "divergence",
+   "chapters": "320",
+   "note": "weight: NONE for the standing (T28 faithfulness clause) — studio-made padding around ch 320's own beats, carrying no plot of its own: (a) a cold-open bridge in which Tsunade's dragnet finds no trace (TV Tokyo 295話 「暁を追い、蟻の這い出る隙もない包囲網を敷く木ノ葉達。しかし一考につかめぬ足取りに、ツナデの苛立ちはつのってゆく」); (b) Sakura bringing food pills to the empty waterfall and Sai fleeing their taste (Narutopedia ep 75; no chapter summary of 317-322 carries Sakura or Sai); (c) Ichiraku turned into a dipping-noodle shop (TV Tokyo: 「休憩の為一楽を訪れたナルトにかつてない事態が襲い掛かっていた」), the comic expansion of ch 320's closing Ichiraku visit. (d) PROVENANCE NOT ESTABLISHED: the Hidan/Kakuzu banter on the road to the bounty station (en-WP: 'the two bantering over their opposing ideals'; Narutopedia: Kakuzu warns he may kill Hidan one day) — Narutopedia's ch 320/321 summaries do not carry it; it may be anime-made or a beat of 320/321 the terse summaries omit. Canon stands: the remainder is source."
+  },
+  {
+   "episodes": [
+    76
+   ],
+   "kind": "recap",
+   "chapters": "321 (Kakashi's Rasengan reveal, first animated at the close of ep 75), 320 (the word sent to the other squads, first animated in ep 75)",
+   "note": "weight: NONE (T28 recap clause). The cold open replays ep 75's last beat; the 320 touch is the 2009 field's and en-WP's ('Asuma sends word to the other teams about the Akatsuki's location and proceeds on to the exchange point'), and both TV Tokyo 295話 (「早速、木ノ葉に伝令を走らせ」) and Narutopedia's ep-75 synopsis ('Izumo sends word to the other teams') put that dispatch in ep 75 — no first-time 320 page is named for ep 76."
+  },
+  {
+   "episodes": [
+    77
+   ],
+   "kind": "divergence",
+   "chapters": "322-323",
+   "note": "weight: NONE for the standing (T28 faithfulness clause) — anime-made beats inside the adapted battle: (a) the other squads reaching the other bounty stations and finding nothing (Narutopedia ep 77 opener; ch 320 only says word was sent); (b) the Climbing Silver (棒銀) shōgi flashback that gives the episode its title — Shikamaru remembering beating Asuma with a sacrificial line and asking whether Asuma means to sacrifice himself (Narutopedia ep 77; en-WP 'Shikamaru realizes that Asuma is considering sacrificing himself') — provenance not established on pages: no chapter summary of 322-323 carries a shōgi flashback, and I hold it as anime-made expansion of ch 323's 'Asuma engages him in battle while Shikamaru observes'; (c) Asuma using Chiriku's Welcoming Approach: Thousand-Armed Murder to shield his team — the technique's Narutopedia page carries debut anime = 73 and NO debut-manga field, i.e. it is an anime-only technique. The battle's spine is ch 322-323's."
+  },
+  {
+   "episodes": [
+    78
+   ],
+   "kind": "recap",
+   "chapters": "323 (the Ash Pile Burning flames and Hidan's transformation, first animated at the close of ep 77)",
+   "note": "weight: NONE (T28 recap clause). The 2009 Narutopedia field (copied by animefillerguide and listfist) lists 323 for ep 78; ep 77 already ends on Hidan walking into the flames as his skin changes (en-WP ep 77; Narutopedia ep 77; ch 323 p 17), and ep 78 opens on the aftermath, which is ch 324 p 1 (the burn turned back on Asuma). The 323 is the carried-over cliffhanger, never a bare number and never the START."
+  },
+  {
+   "episodes": [
+    79
+   ],
+   "kind": "partial",
+   "chapters": "325 (pp 16 to the end: Hidan's severed head cursing Asuma and then Kakuzu)",
+   "note": "weight: SLIVER for position (A10) — a first-time lead of at most four pages (Narutopedia's Hidan article cites ch 325 p 16 for the head's tirade; the chapter is a weekly-length chapter), so START is 326. Ep 78 owns ch 325's bulk through the decapitation; this lead is the other side of that split, so ch 325 is page-partitioned 78 | 79 and both shares are first-time."
+  },
+  {
+   "episodes": [
+    79
+   ],
+   "kind": "divergence",
+   "chapters": "326",
+   "note": "weight: NONE for the standing — a short Konoha cutaway at the episode's close: Kurenai sees a flower drop and split in two and senses it concerns Asuma (Narutopedia ep 79). Provenance not established on pages: Narutopedia's Kurenai article places a petal-falling omen at her apartment as Asuma's squad mobilises (the ch-319 departure, no ref given), so this may be that beat relocated or an anime addition. ALSO RECORDED (single-source claim, NOT adopted): Narutopedia's chapters field gained '327' on 2026-12-04 (Jiner455, unsummarised, revision 1469723) after seventeen years at '325, 326'; animefillerguide and listfist print 325, 326; en-WP and TV Tokyo put the collapse and the reinforcements — ch 327's opening — in ep 80. If the edit means this cutaway is a ch-327 panel, it is a sliver of a chapter ep 80 adapts in full; if it means Asuma's collapse, that is ep 80's opening. Either way the END holds at 326."
+  }
+ ],
+ "repairs": [
+  {
+   "episode": 80,
+   "target": "anchor",
+   "field": "start_chapter",
+   "old": null,
+   "new": 327,
+   "why": "ENRICHMENT, NOT A CONTRADICTION — the stored fence ep 80 → END 328 (vol 36) is confirmed; the anchor carries no START. Ep 80 opens on Asuma collapsing and the reinforcements (Ino, Chōji, Aoba, Raidō) arriving (en-WP ep 80: 'Asuma is mortally wounded and collapses. Shortly thereafter, Ino, Choji, Aoba, and Raido appear'; TV Tokyo 300話 「飛段の術により瀕死の重傷を負うアスマ…そこに駆けつけたのは、イノとチョウジをはじめとする木ノ葉の増援部隊だった…何者かの突然の介入により、暁達は突如撤退してゆく」) — which is ch 327 from its first page (Narutopedia ch 327: 'Asuma collapses while his team watches helplessly. Kakuzu prepares to finish off Izumo and Kotetsu, but is stopped by Aoba Yamashiro and Raidō Namiashi ... interrupted by the summons of the Akatsuki leader'). Ep 79 ends on ch 326's last page (the spear through Hidan's heart). LINEAGE (R3): Narutopedia's per-episode `chapters=` fields for eps 75-79 were all typed by one editor (Snapper2) in one sitting on 2009-10-11 (page histories read), and animefillerguide and listfist print exactly those 2009 values (75: 320, 321 / 76: 320, 321, 322 / 77: 322, 323 / 78: 323, 324, 325 / 79: 325, 326) — the three are ONE lineage for the chapter SET. The independent legs are content legs: en-WP's season-4 episode summaries and TV Tokyo's own 2008 back-number synopses (295話-299話, read via the Wayback Machine) on the episode side, matched beat-for-beat against Narutopedia's per-CHAPTER summaries and the page-level <ref>s on its Hidan / Kakuzu / Asuma / Kotetsu articles (a different editorship from the 2009 episode fields) on the chapter side. Page splits rest on those page refs and synopses; no manga page was read (MangaPlus refused, see flags).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Last_Words",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Amidst_Despair%E2%80%A6",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Team_10_(chapter)",
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_4",
+    "https://web.archive.org/web/20090221030522/http://www.tv-tokyo.co.jp/anime/naruto/episodes2008.html",
+    "https://www.animefillerguide.com/anime/naruto-shippuden/"
+   ]
+  },
+  {
+   "episode": 80,
+   "target": "anchor",
+   "field": "chapters_adapted",
+   "old": null,
+   "new": "327, 328",
+   "why": "Companion to the START repair: ep 80 adapts ch 327 whole (collapse, reinforcements, Ino's first aid, the leader's summons) and ch 328 whole (the retreat, Ino unable to heal four punctured vital points, Asuma's last words to Ino, Chōji and Shikamaru — ch 328 pp 7-11 per Narutopedia's Asuma article — the last cigarette, and Shikamaru's 'the smoke stings my eyes', the chapter's close and the episode's: Narutopedia ep 80 synopsis vs ch 328 summary). The stored note's '(327-328)' already says so; this writes it into the field. THREAD: Asuma squad + Akatsuki duo; the Akatsuki leader appears only as a telepathic call — no Deidara/Tobi or sealing scene (the sealing and the leader's goals are ch 329, ep 81).",
+   "sources": [
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Last_Words",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Amidst_Despair%E2%80%A6",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Team_10_(chapter)",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Asuma_Sarutobi",
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_4",
+    "https://web.archive.org/web/20090221030522/http://www.tv-tokyo.co.jp/anime/naruto/episodes2008.html"
+   ]
+  }
+ ],
+ "type_corrections": [
+  {
+   "episodes": [
+    75,
+    76,
+    77,
+    78,
+    79
+   ],
+   "type": "canon",
+   "note": "CONFIRMED AS STORED (canon) — each of the five adapts ch 320-326 in running order on the episode synopses of two lineages (en-WP; TV Tokyo's own back-number あらすじ) matched against the per-chapter summaries, and none carries a story-carrying anime-original share: the anime-made material (75's food-pill and dipping-noodle comedy, 77's other-squads opener, shōgi flashback and Chiriku technique, 79's Kurenai cutaway) is padding inside adapted chapters — the T28 faithfulness clause notes it as divergence, never weighs it toward mixed.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_4",
+    "https://web.archive.org/web/20090221030522/http://www.tv-tokyo.co.jp/anime/naruto/episodes2008.html",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=The_Old_Monk%27s_Prayer",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Climbing_Silver",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Bounties%E2%80%A6!!",
+    "https://naruto.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=God%27s_Judgment!!"
+   ]
+  }
+ ],
+ "structure": {
+  "notes": "IDENTITY (R20): joined on title + date, never index. Our rows 74-80 = en-WP season 4 eps 74-80 (season-internal 3-9) = TV Tokyo's cumulative 294話-300話 (the 2002 series' 220 + Shippuden's count) with the same titles (星空の下で / 老僧の祈り / 次なる段階 / 棒銀 / 下された裁き / 届かぬ絶叫 / 最期の言葉) and the same dates: 75 = 2008-09-11; 76 and 77 = 2008-09-25 (a double broadcast; TV Tokyo prints both on 9月25日); 78 and 79 = 2008-10-02 (again both); 80 = 2008-10-16. Stored air dates match both lists — no date repair. THE BLOCK: eps 75-80 adapt ch 320-328 monotonic and without a hole: 75 = 320 + 321 opening; 76 = 321 rest + 322 to Hidan's turn; 77 = 322 close + 323; 78 = 324 + 325 to the decapitation; 79 = 325 close + 326; 80 = 327 + 328. Page-partitioned chapters: 321 (75 | 76), 322 (76 | 77), 325 (78 | 79). THREADS (for the later back-reaching rows): 320-328 carry three threads — Asuma's squad, Naruto's training, and the Hidan/Kakuzu side — all inside eps 75-80; no Deidara/Tobi/Three-Tails page sits in 320-328 (Narutopedia's per-chapter summaries 320-328 carry none; the Three-Tails capture is 317-318, and the Akatsuki sealing / the leader's goals is 329). Ep 112's stored 317-318 'Akatsuki thread only' share therefore does not overlap any row here — no contradiction met. FENCE CHECK: ep 74 → 318-319 stands (its synopsis has no Fire Temple / bounty material; the 2009 Narutopedia field's '317, 318, 319, 320' on ep 74 is not borne out by its own synopsis, and AFG/listfist print 318, 319); ep 80 END 328 stands (START and list added as repairs). The volume is 36 for every anchor (v36 = 320-329 on the stored table and en-WP's volume list).",
+  "row_count_identity": "no recap or special numbered into this stretch on any list read"
+ },
+ "flags_for_sean": [
+  "MangaPlus refused the page route: I was on MangaDex's chapter record for ch 323 (https://api.mangadex.org/chapter/3f1569e9-b94e-4b08-82db-909566bea4b1, whose externalUrl is the official Spanish edition on MangaPlus, viewer 2009150) and the MangaPlus viewer API refused with 403 (https://jumpg-webapi.tokyo-cdn.com/api/manga_viewer?chapter_id=2009150). I did not go around it. Every page number in this verdict is a Narutopedia <ref>, not a page I read; reading chs 321, 322 and 325 would settle the three page splits (and ep 77's START, below).",
+  "Ep 77 START 322 vs 323 (A10): the ch-322 lead is the ambush (Asuma's strike through Izumo and Kotetsu's stabs, pp 16-17 on the refs); if the pages show it is ≤ 5 pages, START becomes 323. Delivered as 322 because A10 needs a count, not a presumption.",
+  "Ep 79's Narutopedia field changed to '325, 326, 327' on 2026-12-04 (unsummarised). Held at END 326 on R3 / A47's existence clause; if an editor-side reason surfaces (a ch-327 Kurenai panel), it is at most a sliver of a chapter ep 80 adapts whole and does not move the position."
+ ]
+}

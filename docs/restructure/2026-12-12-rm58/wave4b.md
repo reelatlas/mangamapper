@@ -1111,3 +1111,51 @@ me with their baseline tables; nothing stored before my ruling and its dry run.
 
 **Resume.** If a session picks this up cold: `git branch -a` for `rm58-continue` (the builder's worktree is under
 `.claude/worktrees/`), and `ls scripts/ingest/research/batch25/out/` against the seven files the protocol names.
+
+### The continue rules, built, and the dry run of the stored points (2026-12-13)
+
+**The build** (branch `rm58-continue`, pushed, `7a7c74bd`; not on `main`; three commits, each after the full
+gate): `db520ead` the forward point and a row's facts (`lib/coverage.ts#rowFacts`: the cell, each skip with its
+outcome, the chapters stepped over, the partial), the note in my wording, the ledger's records `C2`, `C3`
+(superseded), `C5`, `C6`, `A44`; `237a013d` the healer and the audits after it; `7a7c74bd` four listings
+(`positionless_unexplained`, `continue_behind_unmapped`, `jump_across_unmapped`, `second_showing_unexplained`).
+The builder's 18 ruled rows come out as ruled, value and note, in unit tests and on the pulled copy; it broke the
+code in eight places and each break failed a test. The session read `rowFacts` and the walk against my rulings:
+as ruled.
+
+**Decided by the session, mine to reverse:** a row whose point is its last chapter plus one but that skipped
+chapters is stored with kind `walk`, so its note has a home (318 rows); the label of a point is worked out from
+its numbers either way (W1). **Left for the labels:** the stored word `hole` ("Skipped chapter") has no rows after
+this. **Not built:** the last episode's line and the pieces' wording (the screen's). **A slip:** `db520ead`'s
+message says its tests are page6's 21 rows; they are the brief's 18.
+
+**The dry run** (the healer's `--dry-run` on the live data, read only, 2026-12-13; the whole output:
+`docs/restructure/2026-12-12-rm58/dryrun-continue-2026-12-13.txt`, the stored value first on every line). 314
+series, 9,367 rows walked, nothing written:
+
+| What would change | Rows |
+|---|---|
+| The point moves forward off a skipped chapter (stored `hole`; 224 become `walk`, 53 `open`) | 277 |
+| The point moves and nothing is left to store (the row's last chapter is itself a scene; Sket Dance 11, Hayate 3) | 24 |
+| A last episode's point moves (The Promised Neverland 23: 177 → 179) | 5 |
+| The same point, the note rewritten in my wording | 2,385 |
+| A note stored for the first time, the point unchanged (the row skipped chapters) | 318 |
+| Hand-set points the walk disagrees with: listed, never touched | 73 |
+
+The median move is 4 chapters; the largest are Kingdom 16 (49 → 101), Inuyasha 171 (392 → 437) and The Promised
+Neverland 16 (74 → 110). Most moves sit on Sket Dance (18), Beastars (17), The Seven Deadly Sins (14) and Komi
+Can't Communicate (13). Food Wars 15: 35 → 42, "Skips ch 35-39, not adapted until ep 17, 18". One Piece 425: 529
+→ 530. Kenichi 53: 147 → 151; 54: 168 → 173.
+
+**A row whose last chapter is marked a moved scene has no cell beyond its first chapters** (Sket Dance 19 holds
+"46, 64" and 64 carries a Moved scene note): its skip is not claimed and its point is 65. 24 rows, 15 of them on
+the out-of-order series, which show no point.
+
+**RM74's first wave landed, 7 of 7** (`scripts/ingest/research/batch25/WAVE1-RECOVERY.md`): 65 new anchors, four
+position-less rows, and repairs on stored neighbours. Two findings touch my examples: One Piece's chapter 529 is
+adapted, in episode 430, and 425's stored "528, 530" is the error; episode 899's "913, 915" is the error and 900
+adapts 914. Five verifiers on a second model are out. Nothing is applied.
+
+**Resume.** My word on the dry run; then the landing (merge `rm58-continue`, every bundle rebuilt, the five
+functions deployed, read back, the healer run). The verifiers' reports, then my rulings on the wave with their
+tables.
