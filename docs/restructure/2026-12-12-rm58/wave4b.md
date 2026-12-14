@@ -7,7 +7,7 @@ questions needed, we can pause and try to evaluate. If you come up with better s
 working through, let's consider those too."
 
 What is built from: `page4/map.jsonl` (every stored label and where it lands), `page4/structure.json` (the 28
-questions with their values), `page4/sites.json` and `page4/inventory/app-sites.jsonl` (where each old word is
+questions of the labels page and the one call 8 added, with their values), `page4/sites.json` and `page4/inventory/app-sites.jsonl` (where each old word is
 read), the fifteen calls as settled, and what `ANSWERS12.md` ▸ "My rulings" left for this wave.
 
 ## What does not change, whatever the stage
@@ -95,4 +95,984 @@ a finding, not a failure):
 
 ## As it ran
 
-(written at each stage's close)
+### Stage 1, built 2026-12-13 (on the branch `rm58-wave4b`, pushed; not on `main`)
+
+**Why a branch.** I signed off for the night after my go, and the session held every live change for my return: a
+change under `scripts/ingest/lib/` makes the five bundles' lib hash stale (`npm run system:census` says so by name),
+and `P3` answers that with a rebuild and a deploy. Nothing a function imports changed, so the functions in service
+run the same code as before. Landing it is one step on my word: merge `rm58-wave4b` into `main`, rebuild the
+bundles, deploy all five off the cron minutes, read back by a real run, push.
+
+| piece | who | what stands |
+|---|---|---|
+| the labels registry | builder L (Opus 5.5; 34 calls, 0.12 million, 8 minutes) | `scripts/ingest/lib/labels/`: 29 questions, 117 values (74 in use, 40 agreed, 3 retired), 123 stored words each read by its table and column; the baseline of 2026-12-13 frozen beside it and a test that holds the records to it; `docs/labels.md` generated, in `ledger:docs` and in the system census's stale-docs step. `8e873258` |
+| four census classes | builder C (Opus 5.5; 73 calls, 0.14 million, 14 minutes) | `anchor_on_noncanon_row` reads every series, loose ones included (`A1`); new: `continue_source_without_kind` (violation, `C6`/`C7`), `original_with_source_status` (violation), `series_without_source_status` (queue), each a pure predicate in `lib/census-map.ts` with cases. `885caff6`, `83930a59`, `69e75bf0`, `2c746856` |
+| the seam | the session | `label_outside_list` (queue): every column the registry covers is read whole, and a stored word no record names is listed (`lib/labels/outside-list.ts`, 5 cases). `A1`'s enforcement and `C7`'s audit classes name the new checks; `docs/rules.md` regenerated. `098e8200` |
+
+**The census, run read-only against the live database after the merge** (2026-12-13, `audit-ui-truth.ts`, exit 0):
+
+| class | the plan's table | read |
+|---|---|---|
+| `label_outside_list` | (the proof of the registry) | 0: every word stored in the 25 columns has a record |
+| `anchor_on_noncanon_row` | 2 | 2: my-dress-up-darling 13 (afg), blood-blockade-battlefront 12 (manual) |
+| `continue_source_without_kind` | 4 | 4: to-love-ru 32 and we-never-learn-bokuben 26 (healer), blood-blockade-battlefront 12 and ouran-high-school-host-club 26 (manual) |
+| `original_with_source_status` | 1 | 1: outlaw-star, publishing from the attached manga 37438 |
+| `series_without_source_status` | 57 | 57 |
+| `annotation_without_row` | 31 rows in 3 series | 3 series: the class that already stood |
+| `anchor_without_row` | 59 rows in 14 series | 14 series: the class that already stood |
+
+By kind after it: 5 of 32 violation classes non-zero (10 rows), 25 of 39 queues (471 rows), 15 of 17 listings.
+
+**What the plan had wrong, found by builder C and read back by the session:**
+- Two of the six classes already stood under other names: `annotation_without_row` and `anchor_without_row`, listings
+  under `A42` (a note or a position on an episode whose row a source has not supplied yet; the app makes up a canon
+  row for an aired one). The map called them faults; they are known states. The page and the record are corrected
+  (the page's round 5).
+- The census already listed my-dress-up-darling 13. What it missed was blood-blockade-battlefront 12, because the
+  check sat under the skip of loose series.
+- `T22`'s words say `none` means "no publication attached", so the two source-status classes flag what the settled
+  words call wrong, not what `T22` forbids today. `T22` is amended in stage 5, through `/add-rule`, on my words.
+
+**The gate**: green on every commit (the last: 56 files of cases, the browser suite 34 passed). `npm run
+system:census`: all ok but the bundles' lib hash, as said above.
+
+**Cost of the stage**: 0.26 million agent tokens where 0.5 was set; about 45 minutes; the session's window 41% to 47%.
+
+
+### Before stage 2: every stored word read against the code (2026-12-13, the same night)
+
+**Why.** Opening stage 2, the session read the code that writes the continue point's words and found the label I
+agreed for `walk`, "Next chapter", describes the case the code never stores. The meanings on the labels page were
+written from descriptions, not from the code. So before any rename was designed, every stored word was read where
+it is written. No builder ran.
+
+- **Lineup**: 4 blind checkers on Opus 5.5, one a group of words, each given the registry's generated doc and the
+  code and rules to read, and no word of the session's reasoning (25, 27, 41 and 39 calls; 0.10, 0.10, 0.15 and
+  0.13 million; 5 to 6 minutes each: 0.48 million in all)
+- **Read**: 88 stored words. 33 mean what their agreed label says. 53 rows do not, or have no place: 17 say
+  something else, 22 claim more than the word means, 11 cover less than the word does, 3 are gaps
+- **Read back by the session in the cited files, each held**: `walk` (`lib/coverage.ts`, `walkContinue`), `loose`
+  (`lib/rulings/mapping-modes.ts`), `locked` (`lib/rulings/permanence.ts`), an arc's `anime_only`
+  (`lib/rulings/arcs.ts`), the Berserk `wiki` positions (migration `20260823200000`), Beastars 44, Boruto and
+  World Trigger (`lib/rulings/standing-annotations.ts`), Outlaw Star (`lib/rulings/source-kinds.ts`), a relation's
+  direction (`relations.ts`, `lib/rulings/relations.ts`), `manga_status` `none` (`source-kinds.ts`), and what the
+  provenance words license (`lib/minted.ts`, `lib/continues.ts`, `P8`)
+- **The reports, whole**: `words/notes.md`, `words/series.md`, `words/format.md`, `words/provenance.md`
+- **The page for my rulings**: https://claude.ai/artifact/CAJjUAHK9ARAWJ9dFZfpB2 (`page5/`: `words.py` holds the
+  rows, `build.py` reads every typed count against the pulled rows and stops on a difference; the smoke run presses
+  every call's filter, PROBE ok; rendered at 1280 and 390 px in both themes, 0 of 5 tables wider than their box
+  at 1280). 53 rows, each with what the word really does, the label I agreed, and one recommendation; 15 calls,
+  W1 to W15, W15 covering the 30 rows whose label stays and whose one line is corrected
+
+**What it changes in this plan**
+- **Stage 2 does not start until W1 to W15 are answered.** A rename built on a meaning the code does not have would
+  have moved 391 continue points to "Next chapter" and 10 series with researched positions to "Unmapped"
+- **The provenance words are not renamed or merged** (W6, the session's recommendation): each also says which writer
+  may overwrite or delete a row (`P8`'s tiers, `G57`'s ownership, `C7`'s frozen continues). Source and Certainty are
+  added beside them; the words themselves stay as "Written by"
+- **Two of stage 1's classes flag what is so by design or by my ruling**, and are corrected on the branch after W7:
+  `original_with_source_status` lists outlaw-star, which I ruled a co-made media mix whose manga's status is kept
+  (`G41`'s witness); `series_without_source_status` lists 57 series whose `none` means "no manga attached", by `T22`
+- **The registry's baseline changes on my answers**, in one commit with its new date: the corrected meanings, the
+  labels W1, W2, W4 and W9 change, the values W3, W5, W7 and W12 add
+- **Found on the way, each a repair with a dry run, none started**: a series relation stored in both directions
+  with the kind pointing two ways, and a ruling that removes only its own direction; two writers that disagree on
+  whose status a light novel's `manga_status` is; an unknown AniList status stored as finished; related works
+  stored as special whatever AniList calls them; notes a script wrote stored as research; the research agent told
+  two ways to record a recap (`.claude/agents/research-agent.md`, near lines 282 and 314)
+- **A lesson for the kit, owed through `lessons`**: a label's meaning is read from the code that writes the word
+  before the label is put to me, and the page says which meanings were read and which were described
+
+### Put to me: a meaning for the 25 values that have none (drafts, the session's; nothing is changed until my yes)
+
+On my word, 2026-12-13: "good to go through our labels that need more clarificaiton and make sure to cover that".
+The labels page gave these values no line of meaning. Each draft follows the meanings beside it. On my yes they go
+into the records and a new dated baseline, in one commit.
+
+| question | value | today | draft |
+|---|---|---|---|
+| How much is canon | About half | (none) | Roughly half the episode is from the source |
+| How much is canon | Most | (none) | Most of the episode is from the source, with a smaller part added |
+| Source | Anime Filler List | (none) | animefillerlist.com: a fan-kept list of each episode's type |
+| Source | Anime Filler Guide | (none) | animefillerguide.com: a fan-kept chart of each episode's type and chapters |
+| Source | AniList | (none) | anilist.co: the catalog we read titles, formats, dates and relations from |
+| Source | MangaUpdates | (none) | mangaupdates.com: the catalog we read a source's latest chapter from |
+| Confidence | High | (none) | The sources agree, and at least one shows the pages or the scene itself |
+| Confidence | Medium | (none) | The sources agree in part, or only one could be read |
+| Look again | Look again | (none) | Accepted for now, with the reason it should be checked again |
+| Source type | Manga | (none) | A Japanese comic |
+| Source type | Light novel | (none) | A Japanese illustrated novel, mapped by volume |
+| Source type | Manhwa | (none) | A Korean comic |
+| Source type | Webtoon | (none) | A webcomic from outside Japan, Korea and China |
+| Source type | Visual novel | (none) | A story game read as text and pictures: no chapters to map |
+| Source type | Video game | (none) | A video game: no chapters to map |
+| Chapters | Mapped | (none) | Episodes are tied to chapters |
+| Source status | Finished | (none) | The source has ended |
+| Source status | Publishing | (none) | The source is still coming out |
+| Source status | Hiatus | (none) | The source is paused, not ended |
+| The anime's run | Finished | (none) | The anime has ended |
+| The anime's run | Airing | (none) | New episodes are coming out |
+| The anime's run | Cancelled | (none) | Announced or started, and called off |
+| Shown | Public | (none) | In the list and the search |
+| Locked | Open | (none) | Not locked: a refresh may still change it |
+| Series relation | Remake | (none) | The same story made again |
+
+CORRECTED 2026-12-13 (the blind check of the page's round 2): High and Medium already have a meaning, in my rule
+`R16`: high is "2+ independent sources agree on the exact chapter", medium is "a single strong source, or an
+arc-span derivation", and there is no low. The two drafts in the table above are replaced by the rule's words on
+the page (W19). The sentence that stood here said no written line defines them; that was wrong.
+
+### The page, round 2 (2026-12-13, on my notes)
+
+**My notes, as sent.** "for your calls can you help me understand each of them better its a little to ovague and ot
+sure i can make sense of what each does -- and also yes in our labels we need to make sure we are on alignment for
+what each label means and represents so if we need to do passes to confirm that we should -- so like the next
+chapter stuff definitely requires me to look and udnerstan how we are defining it and some cases where like an ep
+shows stuff already shown in previous episodes and where the continue point is is eomthing wed need to iron out and
+figure out which cases are approrpriate for what -- so can you help explain all the calls you made in better detail
+and any other labels we need better understanding of what the labels mean we hshould also explore". Then, mid-turn:
+"also for the wrods on row -- any recommendations you propose please let me know what labels you will change the
+existing ones to to help identify/calssify it along with the reason and uggested action".
+
+**The cause.** Round 1 gave each call one line and each row a sentence that mixed the label, its meaning and the
+action. Nothing showed a real episode, and the continue point's cases were never laid out.
+
+**What changed** (`page5/`: `words.py` gains `AFTER`, `CARDS`, `FOODWARS`, `DRAFTS`; `build.py` reads every figure a
+card states against the pulled rows and stops on a difference; `scripts/pull-more.sh` pulls the continue columns,
+read-only)
+- **Each call is a card**: today, what is off, real cases, recommended, if yes, if no
+- **Each word shows its label today, its label after, why, and the action**: 30 labels stay, 23 change or gain a value
+- **The continue point, case by case**: my ruling `C2` of 2026-09-07 in six lines, Food Wars 15 to 19 as five
+  episodes in a row, and every stored word counted by where its point sits against the episode's last chapter
+- **The 25 drafted meanings** are on the page, as W19
+
+**What the count found** (9,415 chapter positions, read 2026-12-13)
+- Nothing stored, the plain next chapter: 5,792. `open`: 2,636, every one the same chapter. `hole`: 345, every one
+  an earlier chapter
+- `walk`, 391, is three cases: 190 past adapted chapters, 198 the next chapter (on rows frozen as hand-set, 70 of
+  them worked out by the conversion of 2026-09-07; kept under `C6`'s "a curated one may stand ... its kind walk"),
+  3 the same chapter (Record of Ragnarok)
+- `post_series`, 205, hides its case: 163 next, 26 mid-chapter, 7 skipped, 9 past adapted. 18 point one chapter past
+  the last chapter held for the series (Summer Time Rendering at 140 of 139; Bleach at 480, one past the 479 held)
+- Of the 345 skipped chapters, 147 are adapted by a later episode and 198 never are, so far
+- `parity`, retired, 11 on Rosario + Vampire; 4 points with no word; 31 positions on loosely mapped series, no point
+- No screen reads a stored continue point: `src/data/catalog/assemble.ts` shows one a series, the furthest chapter
+  adapted plus one
+
+**The calls, as they now stand**
+- **W1, changed**: the label is worked out from the two numbers (Next chapter, Mid-chapter, Skipped chapter, Past
+  adapted chapters). Round 1's pick, "call `walk` Past adapted chapters", was made before the points were counted
+  and would have been wrong on 201 of the 391
+- **W16, new**: the finale is a yes or no beside the case
+- **W17, new**: after a skip, only the episode that skipped points back (`C2`'s own exception). Recommended: keep,
+  and work the still-unread chapters out as a second answer
+- **W18, new**: a point can land on a chapter no mapped episode covers (Naruto Shippuden 120 at 282, while the next
+  episode opens at 353; of episodes 1 to 42 only 32 holds a position, and the point is frozen as hand-set, so
+  mapping alone would not move it). Recommended: "Look again", and a census class on the pipeline's own test. A first count by a simple test of the session's: 69 points, 50 on series with unmapped
+  episodes before them
+- **W19, new**: the 25 drafts above, on the page
+- **W2 to W15**: as round 1, each now with its real case
+
+**The blind check** (a checker on the session's model, given the cards, the rows and the code, and none of the
+session's reasoning; 56 calls, 0.26 million, 13 minutes): 126 claims, 105 held, 15 wrong, 6 it could not verify from
+the files. The session read each of the 15 back in the rows, the rule or the note, and each held. Corrected on the
+page before my read:
+- **W19**: my rule `R16` does define High and Medium ("2+ independent sources agree on the exact chapter"; "a
+  single strong source, or an arc-span derivation"; no low). The two drafts now carry the rule's words. The line
+  above, "no written line says what each means", was wrong
+- **W13**: Haikyu 64's moved-scene note is withdrawn by a later note on the same episode; the example is now My
+  Hero Academia 109
+- **W14**: 25 notes contain the word recap, and 3 record a recap inside a canon or mixed episode
+- **W18**: Naruto Shippuden 120's point is frozen as hand-set, and episodes 1 to 31 hold no position either
+- **W12**: four reasons, not five, each in the row's note: 209 held for me, 141 waiting for research, 71 an
+  alternative telling, 38 watch-order rows; a work not fetched has no row
+- **W1 and Food Wars 17**: 70 of the 198 next-chapter points were worked out by the conversion and frozen, not set
+  by hand
+- **W15**: 21 of its 27 rows keep their label; **W17**: 147, not 144; **W2**: 45 researched positions and 2 script
+  pins; **W6**: a script does remove a hand-written position where my ruling says the row holds none; **W7**: one
+  of the 57 is Dragon Ball GT, a manga; **W9**: the label already in use is "Another work"
+- **Could not be verified from the files, and now said so or dropped**: that Bleach's chapter 480 is where its
+  sequel starts; that the Apothecary Diaries' novels are still coming out; how many seasons are a TV short or an
+  ONA (the pull holds no AniList format)
+- **Met on the way, to look at**: Naruto Shippuden 120's note names episodes 1 to 32 as covering chapters 245 to
+  281, and today's rows hold a position only on 32; 5 finished series store no `post_series` on their last mapped
+  episode (the checker's count, not read back)
+
+**Evidence.** The build: every typed figure equal to the pulled rows (it stopped once, on W12's 78, which is 70),
+the corrected ones included.
+`node --check` on the page's script: ok. Smoke run: 19 cards, 48 rows under a call, 5 with none, 30 labels stay and
+23 change, 8 continue rows over 9,384 points, 25 drafts, PROBE ok. Rendered at 1280 and 390 px in both themes: 0
+errors, no sideways overflow, 0 of 8 tables wider than their box at 1280. Published to the same link twice, the
+second after the blind check: version `1797195577-8942`; the file's hash on the artifact equals `shasum` of the
+build (`dd7a2a2b`).
+
+**Resume.** My answers to W1 to W19, by number. Stage 2 waits on them.
+
+### The continue point, thought through (2026-12-13, a brainstorm: nothing decided)
+
+I took the continue point first, before any other call, and asked for it to be evaluated and brainstormed "before
+we make any decisions right now". My words, whole:
+
+> Okay, first let's start with the continue point. I think that logic makes sense still. Let me know if you
+> disagree. But yes, if we're currently watching an episode that shows earlier material that we've already seen in
+> a previous episode, for example, a recap flashback restage scene we should not count as adapting it because it
+> has already been previously adapted.
+>
+> So if it's just a logical continuous progression and that happens, then it would not count toward the continue
+> point, and we would just have the continue point be wherever the episode ends. So if an episode ends, at chapter
+> 50, with previously adapted scenes, then the continue point would be 51.
+>
+> So now where we have to understand how to apply in cases that aren't as clear. For example, the food wars you
+> listed, so it adapts chapter 34, but also jumps to 40 and 41. So I actually think the logical way we would
+> approach this is if you're the reader, and this is the most recent information you have, the continue point
+> would depend on the makeup of the episode. So if the episode starts with chapter 34 but then ends with 40 and
+> 41, then the continue point would either be 41 if it isn't fully adapted, or if 41 is fully adapted, then it
+> would be 42. We would also include a note that chapters were skipped. So on the UI, if we ever want to add a
+> toggle for notes so people can understand anything they should consider from the continue point, they would be
+> able to see that chapter 34 was adapted, but then it skipped to 40 and 41. And that's why the continue point is
+> either at 41 or 42.
+>
+> Now let's say that we started chapter 34 and it shows parts of chapter 40 and 41, but then resumes back to
+> chapter 34 for the remainder of the episode. And finishes adapting it out and does not explore 40 and 41 any
+> further. Then the continue point would be chapter 35, and the note would be included parts from chapter 40 and
+> 41. So in our default layout UI, the user would probably not be exposed to this, but if they toggled on
+> something we add later, they could have context of what exactly is adapted. Or maybe in our default UI, I don't
+> know, we show the chapters that were adapted for the episode. I'm not sure yet. But just in terms of the
+> continue point, like if this was the last episode you saw and you didn't know any future episodes, you know, the
+> continue point then would be 35 in this example.
+>
+> So where this might change is when we have more information on how the story progresses. So if we just knew the
+> most recent episode with no information, then we make the decision based on what's given to us in the format.
+> But if we know that the next episode continues back at chapter 35, then it means the continue point in the
+> previous episode, even if it ended on chapter 41 or 40, we know that now 40 and 41 will not be the continuity
+> line for the next episode, so the continue at point would be at chapter 35, and we'd have a note that scene's
+> from 40 and 41 were included. But it resumes at 35 in the next episode.
+>
+> And in this example, we know that the next episode actually continues from 42 to 44. So in that case, where we
+> have that information, it means the continue point would be 42 on the previous episode. With the note of the
+> chapter skipped.
+>
+> Everything I just typed was the logic I was working through So please evaluate that and see if it makes sense.
+> But as I sit here thinking, I think that it may create confusion and not a consistent system for us. So this is
+> the alternative logic that I'm thinking of, and let me know if this is a better strategy or if you have any
+> suggestions or a better strategy of yourself. Please share that. So I think what might be a more simple strategy
+> is how you've already listed it out for the food war cases. Where if a earlier chapter is adapted and being
+> shown for the first time, and there's a mix of new chapters out of order that are also shown, that the continue
+> at point is wherever the earliest chapter that hasn't been shown yet. So in this example, chapter 34, we would
+> have the continue point at 35, even though we know this episode and the next episode go from 40 to 44. And the
+> reason is, if someone is trying to catch up and they want to read the manga, to be able to get to the scenes of
+> 40 and 41, they need to know that they have to start at 35, and there's a lot of story that is skipped over. So
+> I think it makes sense where the continue point here is at 35, and then we have a note that lets users know
+> chapter 40 and 41 were also adapted in this episode, and yeah, skipped ahead basically. And then you have it
+> right too, where it adapts 42 to 44 in the next episode, so we continue at 45, and then which is the next
+> chapter, and then I'm not sure if it makes sense here to have a note that says which chapters have not been
+> adapted. I think it does not make sense, because users will have that context from the previous note, and we
+> don't want to overwhelm with data. We just want to I think at the data point where the skips happen or the
+> chapters happen, that's where we want to clarify. So if episode 16 only adapts 42 to 44 and there's no reference
+> to other chapters, then we don't need to complicate it. We would just have the continue point be at 45. But I
+> guess this is where it does get a little confusing, because if the continue point's at 45, I actually think we
+> should have a note that what chapters have been skipped. If it was the previous episode. Because now that when
+> we get to episode 18, and we know that we've already adapted previous chapters, I think the continue at chapter
+> 45 is the right logic, and then we have a note explaining that the chapters were adapted in previous episodes.
+> So before getting into any of the other calls or answering questions, can you evaluate this right here? And
+> let's keep brainstorming around this logic so we can get it to be a very sound and consistent way that we can
+> apply to our data shapes. If we need to create more tags or consider multiple tags or labels, whatever we can do
+> to make this process more clear and straightforward. I think there's a couple things we're considering. The data
+> shape and labels needed to be able to categorize all of these ideas correctly. Then in the UI, we'll be able to
+> clearly signal to our users the correct information they need. So if they want to continue reading from where an
+> episode left off, they will understand what has been skipped, what has been adapted, or what will never be
+> adapted. And I think some of that information comes from knowing the episode catalog and what the actual order
+> is. So maybe the operating principle is better to work with that knowledge. And then when we have an incomplete
+> knowledge set, we can default to a more standard best practice knowledge from what we already know. But yeah,
+> help me think through this strategy, and let's keep brainstorming this before we make any decisions right now.
+> And yeah, if you can lay out to me what you think the optimal strategy or strategies are in logic, in just kind
+> of a concise way that we can, make sure we can group and have the right labels for everything. Let's do that,
+> and including examples of an episode, what it does, where we would continue at, what labels we would use, and
+> then any additional notes that we could surface to our users, how we might surface it, what the note might read
+> as.
+
+**What the session read first.** The stored Food Wars rows, 14 to 20, and the pipeline's own function
+(`scripts/ingest/lib/coverage.ts`, `walkContinue`). What is stored today:
+
+| Episode | Chapters it lists | Stored point | Stored word |
+|---|---|---|---|
+| 15 | 34, 40-41 | 35 | `hole` |
+| 16 | 41 (tail), 42-44, 102 (fragment) | none (so 45) | none |
+| 17 | 35-37 | 38 | `walk`, frozen as hand-set |
+| 18 | up to 39 | 45 | `walk` |
+| 19 | 40 (fragment), 44 (tail), 45-46, 50 (fragment) | 46 | `open` |
+
+**How my two logics read against it.**
+
+- My second logic gives 35, 45, 38, 45, 46: the five stored points, and my ruling of 2026-09-07 (`C2`).
+- My first logic (the point follows where the anime goes next) is what `C2` already rules out: "what the next
+  episode does is a generated note, never the number". It would change an episode's number after a later one
+  airs, and it sends a reader who stops at 15 past chapters 35 to 39.
+- One thread is loose. "The earliest chapter that hasn't been shown yet" gives 35 on episode 16, and I said 45.
+  That is call W17.
+
+**Three strategies, on the same five episodes.**
+
+| Episode | A: after the episode's end, always | B: the earliest unread chapter, always | C: the skip points back once (today) |
+|---|---|---|---|
+| 15 | 42 | 35 | 35 |
+| 16 | 45 | 35 | 45 |
+| 17 | 38 | 38 | 38 |
+| 18 | 45 | 45 | 45 |
+| 19 | 46 | 46 | 46 |
+
+**What a count says about B and C** (`page5/scripts/after-a-skip.py`, read from the stored notes, not the
+pipeline's walk, so a rough count):
+
+- 345 skipped chapters are stored; 198 of them, on 76 series, no mapped episode adapts so far
+- 2,887 of 9,415 chapter positions sit after such a skip in their series; under B each would point back at it
+- the longest: One Piece 425 skips chapter 529, and 703 mapped episodes follow it
+- of the 147 skips a later episode fills, 144 name the episode; 80 are filled by the very next mapped episode
+- 228 positions sit between a skip and the episode that fills it (Food Wars 16 is one): the ones C sends forward
+  while earlier chapters are unread
+
+**The session's recommendation, not a decision.** C, said as one principle: the number answers for this episode,
+and the story so far rides beside it. An earlier gap is named on every episode while it is open ("Unread earlier
+chapters"), which is where I landed for episode 16. What later episodes do never moves a number; it chooses the
+note's words (a later episode returns to the chapters, or none adapts them so far).
+
+**Open, mine.** Which strategy after a skip; whether the line about unread earlier chapters shows by default
+beside the number or behind a toggle; how a skip that no episode ever fills is named on the episodes after it
+(on each, or once in a list for the series); what a reader sees where the point is not known ("Look again").
+
+**Resume.** My reaction to the three strategies and the four open points. W1, W16, W17 and W18 follow from it;
+the other calls wait behind it, as I asked.
+
+### The continue point, how it reads (2026-12-13, my second note: leanings, no final ruling yet)
+
+My words: "nice proposals. I think it all makes sense." Then, on how a row reads: "very concisely so it's easy
+to scan. We have a column that shows which chapters were adapted, right? So we will already be surfacing that
+information." My draft rows, as I typed them:
+
+- 15: "ch adapted - 34, 40, 41", "continue at 35", notes "Skips ch 35-39, adapted later in ep 17" and "Adapts ch
+  40, 41, ep 16 continues at ch 42"
+- 16: "ch adapted 42-44", "continue is at 45", note "Skips ch 35-39, adapted later in ep 17 -- or do we not need
+  this at all because that information is already clarified previously?"
+- 17: "ch adapted is 35-37, continue at is 38", note "ch 40-44 adapted in ep 15, 16"
+- 18: "ch adapted is 35-37, continue at is 45", note "ch 40-44 adapted in ep 15, 16"
+- 19: "ch adapted is 45-46, continue at is 46", note "ch 46 not finished, continues in ep 20"
+
+My leanings, in my words: "for the look again yes that makes sense"; "unread earlier chapters acn show by default
+and we can also make it toggleable"; "for a skip no episode eer fills, i think that makes sense we list once when
+it happens, and have a list for chapters the anime left out"; "if we need any addtional data labels or tags to
+help accomodate thse structures lets consider it". I asked what "the anime's last episode" is, and for the One
+Piece case explained better, "then i can start to make a final ruling".
+
+**What the session read for it.**
+
+- **The chapters column today.** The screen draws an episode's chapters as its first to its last
+  (`src/data/catalog/assemble.ts`, the `start_chapter`-`chapter` range): Food Wars 15 reads "34-41", which takes
+  in the five chapters it skips. The list ("34, 40-41") is stored on 9,091 of 9,415 positions, and on 343 of the
+  345 skips, and no screen draws it. My format needs the list
+- **Food Wars 18** adapts chapters 38 and 39 (my draft row repeats 17's "35-37"); it stores an end of 39, no
+  start and no list
+- **The stored lists hold pieces too**: 16 is "41 (tail), 42-44, 102 (fragment)", 19 is "40 (fragment), 44
+  (tail), 45-46, 50 (fragment)"
+- **Today's note names one episode for a skip**: "ep 17 adapts them" for 35 to 39, where 17 adapts 35 to 37 and 18
+  adapts 38 and 39
+- **The last episode.** `post_series` sits on 205 rows: the last mapped episode of a series whose status is
+  `finished`. On 144 the manga is finished too, on 58 it is still publishing, on 3 the status is `none`. The
+  status is the run I hold: Jujutsu Kaisen 59 and Chainsaw Man 12 carry the word, and it cannot say whether more
+  anime follows. Summer Time Rendering 25 points at 140 of 139 chapters: nothing is left to read
+- **One Piece 425.** 424 adapts 527; 425 lists 528 and 530; 426 to 430 hold no position; 431 opens at 530 and 432
+  goes on to 531; no mapped episode to 1180 lists 529. The rows cannot say whether the anime left 529 out or the
+  list for 425 is short
+
+**Put to me, not ruled.** After a skip, strategy C; on the episodes between a skip and its fill, one line ("Ch
+35-39 not adapted yet, ep 17-18"); the line about what the next episode does dropped where the next row shows
+it; the chapters column drawn from the list; the pieces (tail, fragment) in the notes; "Last episode" as the
+flag's words, and a case of its own where nothing is left to read; a skip no episode fills worded "not adapted
+so far" until a check confirms it, and the series' list published after that check (198 skips on 76 series); the
+note kept as its facts, worded by the screen.
+
+**Resume.** My final ruling on the continue point, by number, from the session's reply of this round.
+
+### The continue point, my rulings so far and what is still open (2026-12-13, my third note)
+
+**Ruled, in my words.**
+
+- "yes to animes last episode, and yes to manga fully adapted, and yes to last episode as we dont know if anime
+  ends here or not": the flag reads "Last episode"; "Manga fully adapted" is a case of its own
+- A skip reads "Skips ch 529, not adapted in later ep", and "the not adapated in later ep flag would change if
+  the data ever changes to support that, if 529 eventually gets adpated in like ep 1800, then the note would
+  change to skips ch 529, not adapted until ep 1800"
+- The episodes between a skip and its fill read "Ch 35-39 not adapted until ep 17-18"
+- "instead of saying ch not finished, we should match our label better like Ch 530 partially adapted, continues
+  in ep 432 or any other suggestion you have"
+- A moved scene goes in the note ("that note will include scene from ch 102"), never in the chapters column
+- "its okay to write what our data supports, if we get feedback or complaints that our data is wrong then we have
+  surface area to investigate on -- but yes the idea is that we will have complete data and systems that help us
+  keep our data up to date automatically so the one piece thing we reflect what we currently know about our data,
+  if our data says its never adapated we can confidently put that, if we get more data to uspport it differently
+  we can change it so developing automated ways taht keep this posible for us is what we are striving for". So
+  the list of chapters an anime has not adapted waits for no check
+
+**Asked again, so not ruled.** "for ep 15 continue at 35 or 42?"
+
+**Asked.** Whether the end of chapter 41 in episode 16 is seen there for the first time ("if its first time then
+ch adpated should be 41-44 right?"); whether the shape is clearer; what other rules and areas need their logic
+defined ("other areas where there are skipped or loosely adapted or chaotic episode orders"); and that the
+shapes stay consistent with the architecture and the naming scheme, "not sure if its for this pass or another".
+
+**What the session read for it.**
+
+- **The end of chapter 41.** Episode 15 stores an end of 41 and lists "34, 40-41"; episode 16 stores a start of 42
+  and lists "41 (tail), 42-44, 102 (fragment)". By the list's own word the last pages of 41 are first shown in
+  16; no note on either episode says more, and it was not checked against the episodes. My ruling `A47`
+  (2026-09-02) already covers the mirror case: a chapter belongs to the episode that adapts its substance, and a
+  few pages in the next one never move a start or an end. Drawing 16 as "41-44" would part the column from the
+  stored start, and would make 15's chapter 41 partly adapted. 76 stored lists name a tail or an end, 30 a
+  fragment
+- **Out of order.** 793 episodes on 85 of 223 series start below where an earlier episode ended; 31 series do it
+  on 10 or more episodes or a fifth of them (Gintama 188 of 345, Sket Dance 61 of 75, Hayate the Combat Butler 23
+  of 31, Miss Kobayashi's Dragon Maid 17 of 21), and 29 of the 31 are mapped as plain `chapter`, 2 as `loose`
+- **Episodes with no position**, on series that hold positions: 2,445 filler, 2,545 canon, 241 mixed. No rule
+  says what such an episode shows for its continue point
+- **A skip a film fills.** 21 related works on 15 series store chapters; none lists a chapter of the 198 skips no
+  episode fills. No case today, on thin data
+- **What "not adapted in a later ep" rests on.** 87 of the 198 skips, on 45 series, have a later canon or mixed
+  episode that holds no position (One Piece: 19 after 425)
+
+Counts: `page5/scripts/other-shapes.py`, rough, from the pulled rows.
+
+**Put to me.** 35 on episode 15; the column keeps to chapters adapted in substance (`A47`), with "End of ch 41"
+in the note; one word, "Partially adapted", for the label, the case and the note; a rule for a series told out
+of order; an episode with no position carries the point of the last one that has one; the architecture and
+naming pass as one design note before stage 2, not a pass of its own.
+
+**Resume.** My answers to those six. Then the rule's amendment drafted for my yes, and a prototype on real series.
+
+### The continue point, a note never repeats its row (2026-12-13, my fourth note)
+
+**Ruled, in my words.** "for the one piece note, since the column already specifies that 530 is adapted we
+actually should not include it most likely right? Sae with the food wars ep 15 -- Adapts ch 40-41 we dont need to
+include it -- where we do include it is when its like end of ch 41, end of ch44, scenes from ch 40, 50, scene
+from ch 102, cause that is context not understood by looking at the table before it".
+
+**What it makes.** One test for every line of a note: it says what the row's own columns cannot show, which is
+what other episodes did or a piece of a chapter. So "Adapts ch 40-41" and "Adapts ch 530" go; "Ch 40-44 adapted
+in ep 15-16" stays on 17 and 18, since it is about other rows; the pieces stay. The line about what the next
+episode does goes by the same test, since the next row shows it. A skipped stretch has two wordings and no
+third: "not adapted until ep N" and "not adapted in later ep".
+
+**Everything ruled so far on the continue point.** A recap, a flashback or a restaged scene never moves the
+point; a later episode never moves an earlier one's number, it words the note; the line on unread earlier
+chapters shows by default and can be toggled; a skip no episode fills is named once, on its episode, and on a
+list for the series, with no check first; "Last episode" as the flag's words; "Manga fully adapted" as a case;
+the wordings above and "Ch 46 partially adapted, continues in ep 20"; a moved scene in the note, never the
+column; write what the data supports; a point on chapters not mapped is not shown as a number.
+
+**Put to me, twelve points, by number in the session's reply.** 35 on the skipping episode; the column drawn
+from the stored list; a tail kept out of the column (`A47`); the pieces by default or behind the toggle;
+"Partially adapted" as the one word; whether the case shows on a row; an episode with no position; what a reader
+sees where the point is not known; the out-of-order flag; the heading of the series' list; the last episode's
+line; the design note before stage 2.
+
+**Resume.** My answers to the twelve. Then the `C` rules' amendment, before and after, for my yes, and the
+prototype.
+
+### The continue point, eight of the twelve answered (2026-12-13, my fifth note)
+
+**My answers, in my words.** 1 "agree" (35 on the skipping episode). 2 "yes agree -- and question on formatting
+is it better practice to do 34, 40, 41 and save the hypen for when its more than 1 episode gaps, for example 50,
+80-88, 90, 91, 95-99 or what do you think here?" (the column from the stored list). 3 "yes agree" (a tail stays
+out of the column). 4 "yes show by default we can modify later as we start to see how it looks in the UI if we
+want" (the pieces). 5 "yes agree" ("Partially adapted" as the one word). 6 "yes agree" (the case is not shown on
+a row). 10 "yes agree" ("Chapters not adapted" as the list's heading). 12 "okay if you think this is best for our
+strategy then yes agree" (one design note before stage 2). On my clarification of the fourth note: "when our ch
+adpated column already specifies the ch adapted, we dont need to repeat it in our note unless we are refercining
+something that cannot be undrstood by just looking at the ch column alone". "the food wars flows and looks really
+good".
+
+**Asked to be explained with examples, so open:** 7 (an episode with no position), 8 (where the point is not
+known), 9 (the out-of-order flag), 11 (the last episode's line). And how One Piece reads.
+
+**What the session read for them**, this time with the pipeline's own walk run on the pulled rows
+(`page5/scripts/walk-series.ts`):
+
+- **One Piece 422 to 433.** 426 to 429 are filler, with no position; 430 is canon and holds none; 425 lists 528
+  and 530, 431 lists 530, 432 lists 530-531, so chapter 530 is spread over three episodes
+- **Naruto Shippuden 117 to 123.** 118 ends on 352; 119 and 120 adapt chapters 239 to 244 (Kakashi Gaiden, an
+  earlier part of the manga, each with a moved-scene note); 121 opens at 353. 120 stores 282, frozen as
+  hand-set; the walk says 245, a chapter no mapped episode holds, since of episodes 1 to 34 only 32 has a
+  position. The series holds 214 positions on 275 canon and mixed episodes
+- **Sket Dance 17 to 30.** The points run 52, 55, 47, 67, 40, 41, 41, 42, 45; 19 lists "46, 64" and skips twelve
+  chapters
+- **"Out of order" is a label I already agreed**, on an episode: stored `rearranged`, "The source's events in
+  another order", 1,081 notes on 122 series (Gintama 73, Sket Dance 30, Food Wars 16). The series flag is a
+  roll-up of it, not a new idea. `loose` (`A40`) is something else: reserved for adaptations that cannot be
+  tracked, 10 series
+- **A jump between two episodes is no skip under today's rule.** The pipeline's `hole` is a jump inside one
+  episode. 777 times, on 159 series, an episode starts past the furthest chapter reached and leaves chapters no
+  episode so far has finished (The Apothecary Diaries 25 ends on 41 and 26 starts at 43); 329 have an unmapped
+  canon or mixed episode between the two, 448 have none, and a later episode fills 125 of those
+  (`page5/scripts/between-episodes.ts`, a rough count on the pipeline's own index)
+
+**Put to me.** 7, 8, 9 and 11 with their examples; the list's format (a run of three or more takes the hyphen);
+a thirteenth point: an episode that starts past unread chapters skips them, the same as one that jumps inside.
+
+**Resume.** My answers to 7, 8, 9, 11 and 13. Then the amendment and the prototype.
+
+### The continue point, a filler holds no point, and four still open (2026-12-13, my sixth note)
+
+**My words.** On One Piece: "the notes 'from ep 425' is not exactly clear -- i think when its all filler and no
+canon, we would not have a "Continue at" because the user would just see the previous episode that was canon to
+find where they should continue, i think it gets confusing if we start hving continues from filler episodes
+right?" On the format: "okay yes lets apply that rule then". On 7: "i think its actually better to leave a hyphen
+or emdash or empty state to make it scanabble and easy if we have a word like none then its a bit of extra
+processing to read and not easily scanabble when huge list of filler -- if its a filler episode users ar enot
+trying to see what to read next they will either undestand it does not follow an arc and watch cause its filler,
+or will skip entirely -- if its mixed or has any canon or source then it matters -- so however we can accrurately
+label this in our data shape i think is a good aproach". On 8: "yes that makes sense when we dont know the data
+then cant make a mapping, however in these cases didnt we also think it was a good idea to have it mapped against
+the data we have and that is known? rather than try to account for something else? So if our data does not show
+whether it was adapted or not, then we assume it was not right? also can you edxplain this more clearly im a
+little confused on this and do you have other examples or can make this example more clear? -- and if we need a
+series mapped we should map it and prioritie it right?" On 9: "sorry i need to rethink this one, do you have a
+stragegy here? can you propose some ideas then i will better evalute and share my thoughts". On 11: "11 is good".
+On 13: "can you show me examples of this may be mapped out then i will help give better feedback".
+
+**Ruled by this note.**
+
+- **A filler episode shows no "Continue at"**, and no "From ep 425" note: the reader looks at the canon row before
+  it. Its cells are an empty state, never a word like "none"
+- **The list's format:** a pair is written out and a run of three or more takes the hyphen ("34, 40, 41";
+  "50, 80-88, 90, 91, 95-99"), for chapters and for episodes
+- **11, the last episode's line**, as shown: "Last episode · manga runs to ch 324", "Last episode · manga
+  ongoing", and "Manga fully adapted" with no number
+
+**What the session read for the open four** (`page5/scripts/open-points.ts`, the pipeline's own index and walk on
+the pulled rows; the tests for "may hold" and "a jump" are the session's own, so the counts are rough):
+
+- **7. Why an episode holds no chapters**, on the 216 mapped series: 2,392 are filler; 2,389 are canon or mixed
+  with nothing stored (134 series: Detective Conan 497, Bleach 117, Boruto 77, Naruto 70, Kuroko's Basketball 66,
+  Ranma 1/2 60, Naruto Shippuden 59, Sailor Moon 54, Food Wars 53); 37 are canon or mixed and ruled position-less
+  (`A44`: a cover-page story, a side story with no chapter number); 78 are canon or mixed with a note on what
+  they adapt. The reason can be worked out from what is stored (the type, the `A44` map, the notes): no new
+  stored value. `A44` says today that such a row's display carries the previous position forward
+- **8. A point that lands behind unmapped episodes.** 718 points land at or below the furthest chapter reached.
+  On 41 of them, on 12 series, the chapter the point lands on sits in the stretch an earlier unmapped canon or
+  mixed episode may hold (above the last END before that episode, below the next START after it): Detective
+  Conan 20, Tougen Anki 8, Naruto Shippuden 3 (112, 119, 120), one each on nine more. 123 unmapped episodes
+  stand behind the 41. Kenichi 55 adapts 106 to 109 (its list says "the exact chapters the 2006 TV series skipped
+  between our eps 39-40"); 40 to 50 are canon with nothing stored, so the walk says 110 while the anime has
+  reached 172. Of the 206 skips inside an episode that no later episode fills, none has a later unmapped episode
+  in whose stretch the skipped chapter falls: the earlier "87 of 198" counted any later unmapped episode
+- **9. How far out of order a series runs**, as the share of its mapped episodes that start below the furthest
+  chapter reached (179 series with five or more mapped): none on 96; up to 5% on 26; 5 to 10% on 19; 10 to 20%
+  on 16; 20 to 35% on 7; 35 to 50% on 7; over half on 8 (Sket Dance 81%, Miss Kobayashi's Dragon Maid 81%, Hayate
+  the Combat Butler 74%, Space Adventure Cobra 58%, Gintama 54%, Heaven's Lost Property 54%, Detective School Q
+  53%, Cells at Work 53%). Food Wars 13%, Reborn 17%, Naruto Shippuden 11%, My Hero Academia 4%, One Piece 0%.
+  After Sket Dance 21 (chapter 39) the furthest chapter reached is 66 and 22 chapters below it are unread
+- **13. The count of 777 was too high.** 248 of those were rows that store an END alone, with no START and no
+  list, which say nothing of where the episode began. Counted without them: 538 jumps; 229 with an unmapped
+  canon or mixed episode between the two (Bleach 27 ends on 89, 28 to 31 hold nothing, 32 starts at 98); 309
+  with none between (100 leave one chapter, 122 two to five, 87 six or more), of which a later episode fills
+  121. The Apothecary Diaries 25 "40-41", 26 "43", 27 "44-45": 42 is never adapted. The 100 Girlfriends 18
+  "35-36", 19 "38-39" (37, adapted in 24), 22 "45-46" (44, never), 23 "48-49" (47, never), 24 "50, 37"
+
+**Put to me** (recommendations, the session's):
+
+- **7.** Three reasons, each with its own empty state: filler, both cells blank; canon or mixed not mapped, a
+  dash in both; canon or mixed with no chapter number, blank with the note saying what it adapts. That last one
+  changes `A44`'s sentence on carrying the position forward
+- **8.** My rule stands (a chapter no mapped episode shows counts as not adapted) except on those 41 rows, where
+  an unmapped episode sits exactly where the answer would be: no number, "Ep 40-50 not mapped yet", and those
+  123 episodes mapped first
+- **9.** Three ideas: A, every row keeps its number and a long list of unread chapters becomes a count; B, a
+  series where over half the episodes go back shows "Out of order" and no number on its rows; C, on such a series
+  the number becomes the furthest chapter reached. The session recommends B
+- **13.** An episode that starts past unread chapters skips them, as one that jumps inside does (The Apothecary
+  Diaries 26: "Continue at 42 · Skips ch 42, not adapted in later ep"); with an unmapped episode between, no
+  skip is claimed
+
+**Resume.** My answers to 7, 8, 9 and 13. Then the amendment and the prototype.
+
+### The continue point, said once, and by the data we hold (2026-12-13, my seventh note)
+
+**My words.** On a partial: "if something is partially adapted we dont have to identify where it continues, user
+wiill be able to infer that as they look at episode list right? so i htink if something is partially adapted we
+just indicate that In general, I think that'll be a cleaner approach." On the empty states: "when filler adapts
+nothing, let's don't leave it blank. Let's do an M dash, and same with the continue app. I think that'll be
+better for our null states. And I think it's okay if we also have an M dash for not mapped yet. Like, I don't
+think we need 2 different things. Let's just keep it consistent, and users will be able to infer that if there's
+a dash, it's not mapped yet. Same with the canon or mixed condition, where there's no chapter number, but we have
+a note." On 8: "I think for Kenichi, like, we still go based on what our data has, because as soon as we get the
+data that fills in the episodes 40 to 50 and we can map it, then the value will shift ... I don't want to make
+these one-off rules that are just for very niche one-off circumstances ... We just follow our rules and note how
+we should note it, and then as we get more complete data, you know, our rules will help the shape update, and
+then it'll display what we now know ... we can prioritize getting data for these series so we can more
+effectively, like, close the gaps too, just like we are for Paranoia Agent ... when we have incomplete data that
+we need, you know, we should try to bump it up in the priority if we can". On 13, The 100 Girlfriends: "episode
+19 is right ... for 20 and 21, we don't need to include the note that chapter 37 is not adapted because the
+previous episode already does that ... for episode 22, I think the continue at 44 where we say skip chapter 44
+not adapted in later episode. That's good. And then here we don't need the chapter 37 is not adapted. We don't
+need that note because we already specified it when it happened. So we don't need to keep carrying that
+forward." And asked: whether this challenges the Food Wars rows; whether the logic works on the other series
+(Bleach); an example of the canon row with no chapter number; 9's three ideas as tables; 13 in the table's form.
+
+**Ruled by this note.**
+
+- **A partial says only that it is one:** "Ch 46 partially adapted", with no "continues in ep 20"
+- **Every empty cell is an em dash**, in "Ch adapted" and in "Continue at": a filler, a canon or mixed episode not
+  mapped, and a canon or mixed episode whose source has no chapter number (its note still says what it adapts)
+- **8: the point is what the data we hold gives**, with no special case for a point that lands behind unmapped
+  episodes (Kenichi 55 reads 110, Naruto Shippuden 120 reads 245, 41 rows in all); the number moves by itself
+  when those episodes are mapped. This replaces my earlier yes to "Look again" (no number shown). The series
+  whose missing data stands behind a point are mapped first (`docs/PLAN.md` RM74)
+- **13: an episode that starts past unread chapters skips them** (The 100 Girlfriends 19 reads 37, 22 reads 44,
+  23 reads 47), and **a skip is said once, on the row where it happens**, never carried to the rows after it
+
+**What the session read** (`page5/scripts/render-rows.ts`, a sketch that draws a stretch by the rules as ruled;
+the pieces are worded by hand):
+
+- **Said once changes two Food Wars lines I had agreed.** 16 loses "Ch 35-39 not adapted until ep 17-18" (the
+  same line as The 100 Girlfriends 20 and 21); "Ch 40-44 adapted in ep 15, 16" stood on 17 and 18 and would
+  stand on 18 alone, the row whose point steps over those chapters (39, then 45)
+- **The canon row with no chapter number: One Piece 453 to 456**, mixed, ruled position-less (`A44`, the cover-page
+  side story); 452 holds 549 and points at 550. `A44` carries 550 forward on the four rows; my ruling shows a
+  dash. Nothing is stored on those rows that a note could say: the reason is in the ruling map. 37 episodes are
+  ruled this way and 78 more hold no chapters and carry a note
+- **Today the app fills an unmapped canon episode with an estimate.** `src/lib/mapping.ts` works out a first
+  chapter between the mapped episodes on either side (my ruling of 2026-08-23), and the row's code carries no
+  mark that says it is an estimate. 1,881 canon or mixed episodes with nothing stored sit between two mapped
+  episodes, 623 before the first or after the last. A dash on "not mapped" replaces that estimate
+- **322 rows store an END alone**, with no START and no list (104 series: Naruto Shippuden 18, The Seven Deadly
+  Sins 15, Bleach 15, Hunter x Hunter 14, Food Wars 12; 247 hand-set). The app already works out their first
+  chapter (the END before, plus one); the coverage index does not, so Food Wars 18 (END 39) finishes 39 alone
+  and a note worded chapter by chapter would say 38 is never adapted. The notes need the app's own working
+- **Bleach is mapped thinly:** of episodes 20 to 34, three hold a position (20 ends on 70, 27 on 89, 32 holds
+  98), each an END alone or a single chapter; eleven canon episodes between them hold nothing. By the data
+  alone 32 would read "Skips ch 90-97, not adapted in later ep". 229 jumps have an unmapped episode between
+- **A skip that is part filled takes two lines:** Kenichi 52 (158 to 166) starts past 146 to 157; 53 adapts 146
+  and 148 to 150, and nothing adapts 147 or 151 to 157
+- **A word in an arc's name reads as a scrap.** Kenichi 55's list is "106-109 (Apachai Flashback arc ...)"; the
+  pipeline's word list has "flashback", so 107 and 108 count as scenes and stay unread (`coverage.ts` `SCRAP`)
+- **Gintama 25** stores chapter 100 while the furthest chapter reached is 40: idea A's skip note would name 59
+  chapters
+
+**Put to me** (recommendations, the session's):
+
+1. The two Food Wars lines above: said once, with the "adapted in" line on the row whose point steps over
+2. A dash on an unmapped canon episode against today's estimate: keep the estimate, marked as one, and no point
+3. A skip across unmapped episodes (Bleach 32): claim none, since a dash row says we do not know what it adapts
+4. 9, as three tables on Sket Dance 17 to 25: A, B or C; the session recommends B
+5. My go for RM74's first wave: Naruto Shippuden 1 to 27, 29 to 31 and 75 to 79, and Kenichi 40 to 50
+
+**Resume.** My answers to the five. Then the amendment and the prototype.
+
+### The continue point, the number flows forward and the note says what was passed (2026-12-13, my eighth note)
+
+**My words.** On One Piece 432: "if the majority of it is adapted in 432, then yeah, we don't need the note." On
+453 to 456: "a side story in mixed is a little bit misleading, because if there's no actual canon, shouldn't it be
+filler? Unless the mixed represents the side story is canon, then, you know, in our notes we need to have
+something that indicates that." On an unmapped canon episode: "if we know it's a canon episode, then that means
+that we need to get data that lets us understand what makes it canon. Then it won't be empty anymore, right? ...
+it shouldn't be a problem if we have a dash, because we know that we just need to do the data and it'll be fine.
+The problem is if we have all the data and then we're still coming up with a dash for the canon episode. We need
+to figure out how to resolve that. And the dash might be okay, but our notes need to indicate why." On Kenichi
+38: "Wouldn't it be the previous episode, like episode 37, where they continue at 100?" On 56: "I'm wondering if
+like the continue point should be 178, and then we let them know that 173, 174 were skipped and not adapted, so
+that they can read that if they want, but like the continue point wouldn't necessarily be 173." On The 100
+Girlfriends: "when we say continue at, it's like if they want to continue on in the story, they wouldn't
+necessarily think to go back to 37. It's just, if they want to catch up on the skipped content, then we need to
+be able to let them know that that's possible. But maybe the continue at is still 40 because that's what
+naturally flows." On Food Wars: "the food wars table is looking good". On Naruto Shippuden: "based on our rules,
+that makes sense ... just to keep our rules consistent". On 9: "I like the recommendation B ... having notes like
+if something's only partially adapted or the last episode, you know, that'll still carry over." On Gintama: "if
+our data set is incomplete ... then if we get more data to fill it in, then we would have to make sure it updates
+to have our rules".
+
+**Ruled by this note.**
+
+- **Food Wars 15 to 19 as redrawn:** a skip said once on 15; no note on 16's skip or on 17; "Ch 40-44 adapted in
+  ep 15, 16" on 18, the row whose point steps over them; "Ch 46 partially adapted" on 19
+- **9: B.** A series out of order shows "Out of order" and no point on its rows; a partial and the last episode's
+  line still show
+- **8: the Naruto Shippuden rows stand as drawn** (119 reads 242, 120 reads 245), and the episodes behind such a
+  point are a priority (RM74)
+- **13, turned:** the point does not go back for chapters skipped before the episode starts; the row before
+  already points at them (Kenichi 37 reads 100), and the skipping row says so in its note and keeps the point
+  that flows (38 reads 103, 56 reads 178; The 100 Girlfriends 19 reads 40, 22 reads 47, 23 reads 50)
+- **A dash on a canon episode is fine where the data is still to come; a canon episode that will never hold
+  chapters needs a note that says why**
+
+**What the session read.**
+
+- **Correction.** The section above says nothing is stored on One Piece 453 to 456 that a note could say. Wrong:
+  the session had read the file that holds four kinds of note. All four rows carry the stored `side_story`, my
+  agreed label "Side story" ("Outside the main line: skipping it loses nothing"). They are mixed because the
+  cover-page story is the author's own, animated beside original scenes
+- **The counts for an episode with no chapters, read again with every kind of note** (216 mapped series): filler
+  2,392; canon or mixed not mapped 2,226 on 129 series (Detective Conan 493, Bleach 110, Naruto 70); canon or
+  mixed ruled position-less 37; canon or mixed with a note that says what it adapts 241 (Accepted 111, a part or
+  a scene 86, Side story 51, Loosely follows 20, Same story, other series 9, Another work 2, Recap 1). Of the 42
+  rows in the position-less map, 33 carry such a note and 9 carry none: Akame ga Kill 20 and 21, Emma 2, Sailor
+  Moon 74, X 9, 10, 16, 17 and 18
+- **The number rule this leaves is today's `C2`, unchanged:** the point goes back only for a skip inside the
+  episode (Food Wars 15 reads 35, One Piece 425 reads 529), where no earlier row points at the chapters. The
+  fully forward rule would move those two to 42 and 530, and 345 stored points of kind `hole` with them
+- **One Piece 432** lists 530 and 531 and finishes 530: no note. "Partially adapted" is on each episode that
+  shows a chapter before the one that finishes it; how much of a chapter an episode shows is not stored
+- **Gintama is mapped whole** (345 of its 346 canon and mixed episodes) and 54% of them go back: out of order on
+  full data. The flag is worked out from the rows each time, so a series that fills in is read again
+- **"Out of order" is already stored on Kenichi 52, 53 and 55** and on Food Wars 15, 17 and 18 (`rearranged`);
+  Naruto Shippuden 119 and 120 carry "Moved scene" (`graft`). 793 rows start below the furthest chapter reached
+  and 475 of them carry the label
+- **A limit of these sketches:** the session's copy of the notes names chapters for four kinds only; the
+  chapters of a Shortened or a Recap note are not in it, so a row with one may walk differently in the pipeline
+
+**Put to me** (recommendations, the session's):
+
+1. A skip inside the episode: the point stays on the first skipped chapter (35, 529), today's rule; or flows
+   forward too (42, 530). The session recommends it stays
+2. A read-back: my dash on a canon episode not mapped replaces today's estimated chapter on those rows
+3. A skip across unmapped episodes (Bleach 32): no skip is claimed
+4. Worth adding: the stored "Out of order" shown on a row that goes back (Kenichi 55)
+5. My go for RM74's first wave
+
+**The session's own:** the nine position-less rows with no note are listed for a note through the data cycle; a
+census class for a canon or mixed episode ruled position-less with no note that says why.
+
+**Resume.** My answers to the five. Then the amendment and the prototype.
+
+### The continue point, forward everywhere, and the page that draws it (2026-12-13, my ninth note)
+
+**My words.** "I think we do need to also update when a skip happens inside an episode, that in the note we call
+it out, but the continue at is still the forward rule. Because if the anime series is covering canon and episode
+arcs that are after the skips and a user wants to continue, the user needs to be able to make that decision. So
+we can make them aware of the skips, but then they would look at the episode list and decide if it's worth going
+back or not ... I think this just keeps our logic the most consistent and cohesive across all series, because
+we're helping keep the chronological and canonical flow of whatever the anime episode is showing. But then we're
+also giving context to the user of what the episode skipped and whether they will cover it later or not." On the
+side story: "that makes sense. And the user will know that, if they want more info, they'll have to search to
+understand more context." On Gintama: "we can rule however it is now to be the most consistent, but let's also
+add a note in a roadmap that we want to do a full pass on that later ... for now, just do whatever you think is
+best, and then we can flag it as having a review later". On the label on a row: "we don't want to put out of
+order on a row that goes back, because I think it's just kind of extra noise ... if a series is completely out of
+order, having some kind of tag that indicates that rather than putting on every row, I think that will be more
+useful." And, sent while the session worked: "if the last episode covered was like 145 and it was, you know,
+partially adapted and there were some skips ... we don't increase the n+1 count because the most recent is just
+partial, so the continue would be the same 145."
+
+**Ruled by this note.**
+
+- **The point flows forward on every row.** A skip inside an episode is a note, as a skip before it is; the point
+  never goes back for either. Food Wars 15 reads 42 (it read 35), One Piece 425 reads 530 (it read 529), Kenichi
+  53 reads 151 and 54 reads 173. This replaces my answer to point 1 and `C2`'s first candidate, of 2026-09-07
+- **A last chapter partly adapted holds the point** on that chapter, skips or no skips (Kenichi 51 reads 145)
+- **"Out of order" is a tag on the series**, never a note on a row
+- **Gintama is ruled as it comes out** (out of order, no point on its rows), with a full pass later: RM75
+
+**The rule change this makes, for my yes** (the ledger's records are edited on my yes, never before):
+
+| Rule | Today | After |
+|---|---|---|
+| `C2`, the point | The first chapter not finished so far: a chapter this episode jumped over, else its last chapter while open, else the next one, stepping past chapters already adapted | Its last chapter while that is partly adapted, else the next chapter no episode so far has adapted. A jumped chapter never moves it |
+| `C2` and `C5`, a skip | Inside an episode it is the point; before an episode it is nothing | A note on the row that skipped it, said once: "Skips ch N, not adapted until ep M" or "not adapted in later ep"; and on the series' list of chapters not adapted |
+| `C3`, "already seen here, skip on arrival" | Required where the point sits below chapters the episode lists | Retired: the point never sits below them |
+| `C6`, the stored kinds | `hole`, `open`, `walk`, `post_series` | `open`, `walk`, `post_series`; 345 stored points of kind `hole` are worked out again, and I see the dry run first |
+| The generated note | Three parts, the next episode's opening among them | Only what the row's columns cannot show: a skip, "Ch N partially adapted", "Ch A-B adapted in ep X, Y" where the point steps over them, the pieces, the last episode's line |
+| `A44`, a row with no chapter number | The display carries the previous point forward | An em dash, and a note that says what it adapts |
+| An episode with no chapters | A filler shows a dash; a canon episode not mapped shows an estimated chapter | An em dash in both columns for every one |
+| A row that stores its last chapter alone | The app works out its first chapter; the coverage index does not | Both use the one working |
+| New | | A series where over half the mapped episodes go back is tagged "Out of order" and shows no point on its rows; worked out from the rows each time |
+
+**The page** (`page6/`, https://claude.ai/artifact/BjmHv8Nerbi81ZyDx86JNr). Ten series drawn episode by
+episode by these rulings: Food Wars, One Piece, Kenichi, The 100 Girlfriends, The Promised Neverland, Naruto
+Shippuden, Bleach, The Apothecary Diaries, Sket Dance, Gintama. Three switches for what is still to judge: a
+skip claimed across episodes not mapped, a skip carried on the rows until it is adapted, the points on an
+out-of-order series.
+
+- **Round 1** (2026-12-13). Built by `page6/scripts/build.ts` from the pulled copy, on the pipeline's own index;
+  the build refuses to write the page unless 17 rows I ruled on by hand come out as ruled, and it caught one
+  (Food Wars 16 drew the tail of 41 in its column). The page kit put in and checked (0 failing). The probe reads
+  14 ruled rows off the drawn table and presses each switch: `PROBE ok`. Rendered at 1280 and 390 px in light
+  and dark: 0 errors, no sideways overflow of the page; at 390 the table scrolls sideways inside its box. The
+  published file's hash equals the built file's (`ca54a7fe`)
+- **Not judged by the session:** how the rows read to my eye; the pieces are worded by a simple reading of the
+  stored list ("tail" reads as "End of ch", any other piece as "Scene from ch")
+- **The Promised Neverland is the hard case for the forward rule:** 16 lists 73 and 104 to 109 and reads 110
+  with "Skips ch 51-72, 74-103, not adapted in later ep"; its last episode reads 179 of 181 while 95 chapters
+  were never adapted
+
+**Put to me.** My yes to the rule change above; a skip across episodes not mapped (the first switch; the session
+recommends claiming none); worth adding, the count of chapters never adapted on the last episode's line; my go
+for RM74's first wave.
+
+**Resume.** My yes on the rule change and what I see on the page. Then the ledger records, the dry run of the
+345 points, and the other calls (W2 to W15, W19).
+
+### The continue point, how a note is worded and ordered (2026-12-13, my tenth note)
+
+**My words.** "Ch 40-44 adapted in ep 15, 16 would becme Ch 40-44 previously adapted in ep 15, 16 -- i think its a
+clearer signal to our users that if they want to see where those chapters went or are wondering why we are
+recommending a further read ahead that they can understand previously it was adapted". On the order: "should we
+work on the order being Scenes from ch 40, 50 · End of ch 44 · Ch 46 partially adapted -- the reason being is
+that chronologically the flow is cohesive, so basically if something in the note happens first we have the order
+first". On Kenichi 52: "as a user when reading it would be much easier to read it as Skips ch 146-157 · ch 146,
+148-150 not adapted until ep 53 · ch 147, 151-157, not adapted in later ep". On 53: "even if we already specified
+it, when an episode that has a range where that same skip is happening, we should make sure to still call out the
+skip and even if we reeapt it, it will keep the logic cohesive". On a chapter jumped that an earlier episode
+adapted: "one piece ep 510 would have a note that says Ch 592 skipped, previously adapted in ep 508, 509 ... if
+the ch aaptated was 34, 38, 39 then the note would read, Skips ch 35-37, previously adapted in ep 17 · Ch 40-44
+previously adapted in ep 15, 16". On the order of a skip's parts: "the order would be to say the eps skipped
+first so its readable and easy, then to clarify which eps were previously adapted first, any eps that will be
+adapted as second, then last would be any that are not adapted in any ep". On a franchise: "if an episode in
+naruto ship has source from original naruto, we would want to be able to identify and call this out so its clear
+... if this needs to be a later pass thats okay too just want to call it out now". And: "for one piece there are
+some eps like 900 which say canon but no ch and no notes, is that cause our data is incomplete?"
+
+**Ruled by this note.**
+
+- **"Previously adapted"** is the word for chapters an earlier episode adapted: "Ch 40-44 previously adapted in
+  ep 15, 16"
+- **A row's notes run in the order of the chapters they name**; the last episode's line comes last
+- **Every chapter an episode jumps is a skip, and each has one of three outcomes, named in this order:**
+  previously adapted (in ep N), adapted later (not adapted until ep N), never (not adapted in later ep). One
+  outcome is one phrase ("Skips ch 592, previously adapted in ep 508, 509"); more than one names every skipped
+  chapter first, then each outcome ("Skips ch 146-157 · ch 146, 148-150 not adapted until ep 53 · ch 147, 151-157
+  not adapted in later ep")
+- **An episode names its own skips every time**, also where an earlier episode named the chapter (Kenichi 53
+  says 147 again). "Said once" stands for the rows that do not skip it themselves: they never carry it
+- **Chapters past an episode's last one that the point steps over are not a skip:** "Ch 40-44 previously adapted
+  in ep 15, 16", with no "Skips"
+
+**What the session read.**
+
+- **There is no fourth outcome.** A skipped chapter was shown before, is shown later, or is never shown; the only
+  other state is a jump across episodes not mapped, where nothing is known (still put to me)
+- **The rows I named, drawn by the rule:** One Piece 510 "591, 593", 594, "Skips ch 592, previously adapted in ep
+  508, 509"; Naruto Shippuden 73 "314, 318", 318, "Skips ch 315-317, previously adapted in ep 55, 56 · Ch 318
+  partially adapted"; 128 "369, 372, 373, 376, 382", 383, "Skips ch 370, 371, 374, 375, 377-381 · ch 381
+  previously adapted in ep 127 · ch 370, 371, 374, 375, 377-380 not adapted until ep 130-132, 134"; The 100
+  Girlfriends 33 "77, 81", 82, "Skips ch 78-80 · ch 79 not adapted until ep 35 · ch 78, 80 not adapted in later
+  ep"; Kenichi 59 "193-195", 196, "Skips ch 181-192 · ch 181-188 not adapted until ep 60, 61 · ch 189-192 not
+  adapted in later ep"
+- **One Piece 900 is not mapped.** 27 of One Piece's canon and mixed episodes hold no chapters: the four of the
+  side story, and 23 with nothing stored (46, 47, 49, 68, 69, 101, 174, 265, 430, 616, 648, 657, 675, 702, 711,
+  714, 715, 745, 865, 871, 900, 1045, 1109). The type comes from the filler list and the chapters from a chart
+  that has no line for them. 899 holds "913, 915" and 901 "914-915"
+- **The franchise today:** Naruto, Naruto Shippuden and Boruto are one franchise in the rulings
+  (`lib/rulings/franchises.ts`). Naruto and Shippuden share one manga, split at chapter 245, so a Shippuden
+  episode on a chapter below 245 can be told from the numbers (119 and 120 hold 239 to 244); for a different
+  manga of the same story my agreed label is "Same story, other series". No row says today that its chapters
+  belong to another series' part of the story
+- **The 100 Girlfriends holds chapters for episodes 34 to 36, which have no episode row**
+
+**The page, round 2** (2026-12-13, the same URL). My note; the cause: the first round worded a skip with two
+outcomes only, dropped a skip an earlier row had named, and kept the notes in the order the build made them. The
+change: three outcomes, an episode's own skips every time, notes ordered by chapter, "previously adapted", and a
+fourth switch that joins a skip and its outcomes with a colon and semicolons (the session's suggestion). The
+build's ruled rows are 20 and all come out as ruled; the probe reads 18 rows off the drawn table and presses
+each switch: `PROBE ok`; rendered at 1280 and 390 px in both themes with 0 errors; the published file's hash
+equals the built file's (`5b54c85a`).
+
+**Put to me.** The colon form (the fourth switch); One Piece's 23 added to RM74's first wave; and, still open
+from before: my yes to the rule change, a skip across episodes not mapped, the count on the last episode's line.
+
+**Resume.** My answers. Then the ledger records, the dry run of the stored points, the other calls.
+
+### The continue point, a skip is every gap in the cell (2026-12-13, my eleventh note)
+
+**My words.** "question for the 100 girlfriends 35 -- it looks like our rule didnt trigger correctly, we have ch
+adapted 79, 134, so wuold the skip be 80-133 insstead of 84-133?" On the colon: "yes that binds and makes it much
+more readable so we dont have to repeat ch either, really nice suggestion lets go with it". On the count on the
+last episode's line: "yes worth adding". And: "let me know if all is good and if it is if we should proceed and
+how or any suggesitons or changes or gaps we need to get before moving onto the next".
+
+**Ruled by this note.**
+
+- **A skip is every chapter missing between two chapters of the "Ch adapted" cell**, as the reader sees it, and
+  every chapter between the furthest reached and the cell's first. The 100 Girlfriends 35 reads "Skips ch 80-133:
+  81-83 previously adapted in ep 33, 34; 85 not adapted until ep 36; 80, 84, 86-133 not adapted in later ep"
+- **A skip with more than one outcome takes a colon, and a semicolon between its outcomes**, with "ch" said once
+- **The last episode's line counts the chapters no episode adapted:** "Last episode · manga runs to ch 181 · 95
+  chapters not adapted"
+
+**The cause of 35.** Round 2 counted an episode's skips from its stored START, as the pipeline does: a chapter
+more than five below the START (79, under a START of 134) was read as a chapter the episode went back for, never
+where a jump begins, so 80 to 83 were left out.
+
+**What the new rule costs.** An episode that goes back for one old chapter now explains everything between: 19
+rows on the eight in-order series of the page (of 1,517 mapped). The longest: One Piece 320 ("358, 435") names
+76 chapters as previously adapted across about 60 episodes; The 100 Girlfriends 36 ("56, 85, 135") names 78
+chapters. A jump of more than 100 chapters inside a cell is read as another numbering and is no skip (One Piece
+504 holds "1, 589").
+
+**"Manga fully adapted" is said only where no chapter was left out**; a series that ends past its manga's last
+chapter and skipped some reads "Last episode · manga runs to ch N · K chapters not adapted" (the session's own
+reading of my two rulings together).
+
+**The page, round 3** (2026-12-13, the same URL). The three rulings above; the colon switch is gone. The build
+checks 21 ruled rows (35 among them, chapter by chapter); the probe reads 19 off the drawn table: `PROBE ok`;
+rendered at both widths in both themes, 0 errors; the published file's hash equals the built file's
+(`8a8d3093`).
+
+**How it goes on, put to me as a plan** (depth: standard):
+
+1. My two answers still open: a skip across episodes not mapped (the session recommends claiming none), and my
+   go for RM74's first wave
+2. The rules built on the branch `rm58-wave4b`, beside stage 1: the ledger's records (`C2`, `C3`, `C5`, `C6`,
+   `A44`), the forward walk and a skip's outcomes in `lib/coverage.ts` as facts the screen words, the 21 ruled
+   rows as its tests, a census class for a position-less row with no note and one for the episodes behind a
+   point. Nothing stored changes
+3. A dry run of every stored point that would change (the 345 of kind `hole`, and hand-set ones such as Naruto
+   Shippuden 120), before and after, for my eye
+4. On my word: the branch lands (merge, every bundle rebuilt, the five functions deployed, read back)
+5. The episode table is a new screen: its design is a step of its own, with a mock
+6. The other calls, W2 to W15 and W19; W1, W16, W17 and W18 close from these rulings
+
+**Gaps the session names:** the words that make a piece ("tail", "fragment", "flashback panels") need a ruled
+list before the pipeline words them; the sketch's copy lacks the chapters of Shortened and Recap notes; my dash
+on an episode not mapped was taken as replacing today's estimate and is drawn so.
+
+**Resume.** My go on the plan and its two answers.
+
+### The continue point, a flashback in the cell, and a jump across episodes not mapped (2026-12-13, my twelfth note)
+
+**My words.** On the cost of the cell rule: "that is okay and actually logical and makes sense even if it adds some
+more info i think this will be the most consistent logic for our users". On a jump of more than 100 chapters: "a
+jump more than 100 chapters wont be a skip -- we still want to make sure that for Ch adapted we include both --
+but also dont we have rules on flashbacks too, and when to make sure to include? i gues in one piece if it does
+include significant stuff from Ch 1 that is not a flashback and not already covered, we would include it as Ch
+adapated and since its over 100 chapters no skip -- but if Ch1 is purely flashback and already material seen,
+then by our rules does that mean we do not include it as Ch 1 adapted because its a flashback we already saw? if
+its new material we want to make sure its included". On "Manga fully adapted" only where nothing was left out:
+"yes that makes sense to me". On Bleach 32: "in the case where we do not have the data fully mapped, then i guess
+it makes sense to not claim a skip -- but when we have it mapped, if ch 89 was the last canon adapted, then
+whatever is the next canon if there is a skip we'd include it -- but ya when not mapped i think that makes the
+most sense for now, and we'd definitely on the back end want to tag it to make sure we get data mapped for the
+series to rule on it".
+
+**Ruled by this note.**
+
+- **The cell rule stands with its cost** (an episode that goes back for an old chapter explains all between)
+- **A jump of more than 100 chapters inside a cell is no skip**, and both chapters stay in the cell
+- **"Manga fully adapted" only where no chapter was left out**
+- **No skip is claimed across episodes not mapped;** once they are mapped the skip is claimed as anywhere. Such a
+  jump is tagged so the series is mapped (RM74's second group, 226 stretches)
+- **A flashback, as my rules already have it:** material already seen, shown again, is a piece in the note and
+  never in "Ch adapted"; material shown for the first time is adapted, wherever the anime places it
+
+**What the session read** (`page6/scripts/far-back.ts`, a rough count on the pipeline's index):
+
+- **One Piece 504 stores "1, 589" bare**, with no note of any kind. Chapter 1 was first adapted in episode 4
+  ("1, 8"). Nothing stored says whether 504 shows it again or shows a part of it for the first time, so the
+  pipeline reads it as adapted
+- **86 rows hold, as adapted, a chapter more than five below their START.** 75 such chapters no earlier episode
+  had adapted (first shown there: The 100 Girlfriends 35's 79). 46 an earlier episode had already adapted, a
+  second showing; 11 of the 46 sit on an episode noted Out of order, Moved scene or Recap, and 35 have nothing
+  that says why (One Piece 9, Blue Exorcist 4, Inuyasha 4, The Seven Deadly Sins 3, Hell's Paradise 3, Hunter x
+  Hunter 3, Beastars 3)
+
+**Put to me.** A census class for a second showing with nothing that says why, each ruled through the data
+cycle as a piece (out of the cell) or a first showing (it stays); One Piece's nine go with its 23 in RM74's first
+wave. My go on the plan, and on that wave.
+
+**Resume.** My go.

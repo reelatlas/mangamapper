@@ -40,3 +40,6 @@ supabase/.temp/
 # the browser suite output (npm run e2e): never committed; its cases are e2e/
 test-results/
 playwright-report/
+
+# Python bytecode caches made when a page builder runs
+__pycache__/

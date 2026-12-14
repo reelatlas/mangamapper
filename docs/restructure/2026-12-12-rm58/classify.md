@@ -440,9 +440,10 @@ has changed.
 
 **Found while mapping**
 - 31 notes on an episode that has no row (one-piece-log-fish-man-island-saga 16, we-never-learn-bokuben 10,
-  to-love-ru 5)
-- 59 chapter positions on an episode that has no row, in 14 series
-- 2 chapter positions on a filler episode: blood-blockade-battlefront 12 (known), my-dress-up-darling 13 (new)
+  to-love-ru 5), and 59 chapter positions the same, in 14 series. CORRECTED the same day (`wave4b.md` ▸ "As it
+  ran"): both are states the census already lists under `A42`, not new faults
+- 2 chapter positions on a filler episode: blood-blockade-battlefront 12 and my-dress-up-darling 13. CORRECTED: the
+  census had listed my-dress-up-darling 13 and missed blood-blockade-battlefront 12, on a series it skipped
 - 4 continue points with a source and no kind; outlaw-star, anime-first with a publishing source; 11 parity rows
 - The database allows words no row carries, which the labels page, counting rows, did not list: source types
   manhua, doujinshi, web_novel, novel, other (`supabase/migrations/20260826000000_source_kinds.sql`, each with its
@@ -502,6 +503,7 @@ rows and the record, 18 calls)
 | 2 | the calls redrawn as cards: my words, the situation in plain lines, each option as a rule with example episodes and the labels they would carry, why the pick, what changes; a switch for open calls or every call; a link from the top to the calls. Seven calls marked answered with my words, call 8 reopened by my note, call 15 new (a recap with nothing new), the 17 ruled groups of call 9 listed from `classify/proof2.jsonl`. The build checks every label a call names against the structure | "your language is confusing, do we have statuses \"adapted only here\"? -- and what is meant by the other way and what it changes, i need much more clearer explanations of what youre saying and in your recommendations how it will fit to our label or category or whatever else please be more clear" |
 | 3 | the research on Paranoia Agent under call 8, with its sources as links: episodes 8, 9 and 10; Satoshi Kon's own line on KON'S TONE, 「8、9、10話とちょっと番外編的な話数が続いて11話からはいわば「妄想代理人」の本筋に戻ってくる」 (side-story-like, then back to the main line at 11); episode 9 a stopgap; no word for filler; no page on either filler list. One research agent on Opus 5.5 (26 calls, 0.10 million), the sentence read back on Kon's page by a second fetch. The verdict file: `page4/research/paranoia-agent-verdict.json`. Asked with the call: whether "side-story-like" in the creator's words is enough for Filler, or makes them Canon with Story weight: Side story | "if paranoia agent is not in database its cause it probably doesnt technically classify according to anime filler list and other guidelines btu please search it and see if you can find validating data to my claims" |
 | 4 | every call answered: each card keeps its options with my pick marked, my answer in my words and what is settled; the research note's question marked ruled | my second message, whole below |
+| 5 | two rows of "Found while mapping" corrected after wave 4b's stage 1: a note or a chapter position on an episode with no row is a state the census already lists (`annotation_without_row`, `anchor_without_row`, `A42`), not a new fault; and of the two positions on a filler episode the census had listed one and missed the other | none: the session's correction of its own page |
 
 **My answers on round 1** (2026-12-13; my message whole, as I typed it)
 

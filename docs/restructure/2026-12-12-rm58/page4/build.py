@@ -258,9 +258,9 @@ orphan_pos = [a for a in T['anchors'] if (a['series_id'], a['episode']) not in e
 no_kind = sum(1 for a in T['anchors'] if a['continue_source'] and not a['continue_kind'])
 on_filler = [a for a in T['anchors'] if (e := episodes.get((a['series_id'], a['episode']))) and e['type'] == 'filler']
 faults = [
-    ['Notes on an episode that has no row', len(orphan_notes), f'{len({a["series_id"] for a in orphan_notes})} series: ' + ', '.join(f'{s} {n}' for s, n in collections.Counter(a['series_id'] for a in orphan_notes).most_common(3))],
-    ['Chapter positions on an episode that has no row', len(orphan_pos), f'{len({a["series_id"] for a in orphan_pos})} series: ' + ', '.join(f'{s} {n}' for s, n in collections.Counter(a['series_id'] for a in orphan_pos).most_common(3))],
-    ['Chapter positions on a filler episode', len(on_filler), ', '.join(sorted({f'{a["series_id"]} {a["episode"]}' for a in on_filler}))],
+    ['Notes on an episode that has no row yet', len(orphan_notes), f'{len({a["series_id"] for a in orphan_notes})} series: ' + ', '.join(f'{s} {n}' for s, n in collections.Counter(a['series_id'] for a in orphan_notes).most_common(3)) + '. Not a new fault: the census already lists these, and the note waits for a source to supply the row'],
+    ['Chapter positions on an episode that has no row yet', len(orphan_pos), f'{len({a["series_id"] for a in orphan_pos})} series: ' + ', '.join(f'{s} {n}' for s, n in collections.Counter(a['series_id'] for a in orphan_pos).most_common(3)) + '. Not a new fault: the census already lists these, mostly airing series a list has not caught up with'],
+    ['Chapter positions on a filler episode', len(on_filler), ', '.join(sorted({f'{a["series_id"]} {a["episode"]}' for a in on_filler})) + '. The census listed the second and missed the first, on a series it skipped. It reads every series since 2026-12-13'],
     ['A continue point\'s source with no continue point', no_kind, 'Set by a script or by hand, and nothing to set'],
     ['An anime-first series whose source says publishing', publishing_wrong, ', '.join(s['id'] for s in T['series'] if s['manga_status'] == 'publishing' and s['id'] in anime_first)],
     ['The retired continue word parity', count('anchors', continue_kind='parity'), 'Its healer waits on a dry run'],
