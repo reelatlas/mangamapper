@@ -692,3 +692,76 @@ the pulled rows; the tests for "may hold" and "a jump" are the session's own, so
   skip is claimed
 
 **Resume.** My answers to 7, 8, 9 and 13. Then the amendment and the prototype.
+
+### The continue point, said once, and by the data we hold (2026-12-13, my seventh note)
+
+**My words.** On a partial: "if something is partially adapted we dont have to identify where it continues, user
+wiill be able to infer that as they look at episode list right? so i htink if something is partially adapted we
+just indicate that In general, I think that'll be a cleaner approach." On the empty states: "when filler adapts
+nothing, let's don't leave it blank. Let's do an M dash, and same with the continue app. I think that'll be
+better for our null states. And I think it's okay if we also have an M dash for not mapped yet. Like, I don't
+think we need 2 different things. Let's just keep it consistent, and users will be able to infer that if there's
+a dash, it's not mapped yet. Same with the canon or mixed condition, where there's no chapter number, but we have
+a note." On 8: "I think for Kenichi, like, we still go based on what our data has, because as soon as we get the
+data that fills in the episodes 40 to 50 and we can map it, then the value will shift ... I don't want to make
+these one-off rules that are just for very niche one-off circumstances ... We just follow our rules and note how
+we should note it, and then as we get more complete data, you know, our rules will help the shape update, and
+then it'll display what we now know ... we can prioritize getting data for these series so we can more
+effectively, like, close the gaps too, just like we are for Paranoia Agent ... when we have incomplete data that
+we need, you know, we should try to bump it up in the priority if we can". On 13, The 100 Girlfriends: "episode
+19 is right ... for 20 and 21, we don't need to include the note that chapter 37 is not adapted because the
+previous episode already does that ... for episode 22, I think the continue at 44 where we say skip chapter 44
+not adapted in later episode. That's good. And then here we don't need the chapter 37 is not adapted. We don't
+need that note because we already specified it when it happened. So we don't need to keep carrying that
+forward." And asked: whether this challenges the Food Wars rows; whether the logic works on the other series
+(Bleach); an example of the canon row with no chapter number; 9's three ideas as tables; 13 in the table's form.
+
+**Ruled by this note.**
+
+- **A partial says only that it is one:** "Ch 46 partially adapted", with no "continues in ep 20"
+- **Every empty cell is an em dash**, in "Ch adapted" and in "Continue at": a filler, a canon or mixed episode not
+  mapped, and a canon or mixed episode whose source has no chapter number (its note still says what it adapts)
+- **8: the point is what the data we hold gives**, with no special case for a point that lands behind unmapped
+  episodes (Kenichi 55 reads 110, Naruto Shippuden 120 reads 245, 41 rows in all); the number moves by itself
+  when those episodes are mapped. This replaces my earlier yes to "Look again" (no number shown). The series
+  whose missing data stands behind a point are mapped first (`docs/PLAN.md` RM74)
+- **13: an episode that starts past unread chapters skips them** (The 100 Girlfriends 19 reads 37, 22 reads 44,
+  23 reads 47), and **a skip is said once, on the row where it happens**, never carried to the rows after it
+
+**What the session read** (`page5/scripts/render-rows.ts`, a sketch that draws a stretch by the rules as ruled;
+the pieces are worded by hand):
+
+- **Said once changes two Food Wars lines I had agreed.** 16 loses "Ch 35-39 not adapted until ep 17-18" (the
+  same line as The 100 Girlfriends 20 and 21); "Ch 40-44 adapted in ep 15, 16" stood on 17 and 18 and would
+  stand on 18 alone, the row whose point steps over those chapters (39, then 45)
+- **The canon row with no chapter number: One Piece 453 to 456**, mixed, ruled position-less (`A44`, the cover-page
+  side story); 452 holds 549 and points at 550. `A44` carries 550 forward on the four rows; my ruling shows a
+  dash. Nothing is stored on those rows that a note could say: the reason is in the ruling map. 37 episodes are
+  ruled this way and 78 more hold no chapters and carry a note
+- **Today the app fills an unmapped canon episode with an estimate.** `src/lib/mapping.ts` works out a first
+  chapter between the mapped episodes on either side (my ruling of 2026-08-23), and the row's code carries no
+  mark that says it is an estimate. 1,881 canon or mixed episodes with nothing stored sit between two mapped
+  episodes, 623 before the first or after the last. A dash on "not mapped" replaces that estimate
+- **322 rows store an END alone**, with no START and no list (104 series: Naruto Shippuden 18, The Seven Deadly
+  Sins 15, Bleach 15, Hunter x Hunter 14, Food Wars 12; 247 hand-set). The app already works out their first
+  chapter (the END before, plus one); the coverage index does not, so Food Wars 18 (END 39) finishes 39 alone
+  and a note worded chapter by chapter would say 38 is never adapted. The notes need the app's own working
+- **Bleach is mapped thinly:** of episodes 20 to 34, three hold a position (20 ends on 70, 27 on 89, 32 holds
+  98), each an END alone or a single chapter; eleven canon episodes between them hold nothing. By the data
+  alone 32 would read "Skips ch 90-97, not adapted in later ep". 229 jumps have an unmapped episode between
+- **A skip that is part filled takes two lines:** Kenichi 52 (158 to 166) starts past 146 to 157; 53 adapts 146
+  and 148 to 150, and nothing adapts 147 or 151 to 157
+- **A word in an arc's name reads as a scrap.** Kenichi 55's list is "106-109 (Apachai Flashback arc ...)"; the
+  pipeline's word list has "flashback", so 107 and 108 count as scenes and stay unread (`coverage.ts` `SCRAP`)
+- **Gintama 25** stores chapter 100 while the furthest chapter reached is 40: idea A's skip note would name 59
+  chapters
+
+**Put to me** (recommendations, the session's):
+
+1. The two Food Wars lines above: said once, with the "adapted in" line on the row whose point steps over
+2. A dash on an unmapped canon episode against today's estimate: keep the estimate, marked as one, and no point
+3. A skip across unmapped episodes (Bleach 32): claim none, since a dash row says we do not know what it adapts
+4. 9, as three tables on Sket Dance 17 to 25: A, B or C; the session recommends B
+5. My go for RM74's first wave: Naruto Shippuden 1 to 27, 29 to 31 and 75 to 79, and Kenichi 40 to 50
+
+**Resume.** My answers to the five. Then the amendment and the prototype.
