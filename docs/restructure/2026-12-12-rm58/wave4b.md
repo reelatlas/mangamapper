@@ -1421,3 +1421,8 @@ Bleach 153 has now been converted twice (2026-09-07, 2026-12-14). Released to th
 the rule as the mapping grows. That changes who owns a row (`C7`), so it is a rule's change, through `/add-rule`.
 
 **Resume.** Stage 2's first commit (the baseline with my fourteen answers). Naruto Shippuden's six after the wave.
+
+**Answered 2026-12-14, later** ("11 whatever is the bet optimal practice here for how we get data i wil ldefer to your
+reocmmend ye"): the release of converted points is folded into RM78. Once an episode's chapters are rows with a
+kind, the walk reads what a hand-set point was set for, no point is set by hand, and the healer owns them all
+(`docs/PLAN.md` RM78). Nothing changes until then.

@@ -69,8 +69,10 @@ database section, and the Media Arts Database tested on three series. Its calls 
   with history, four files in the ignored `.sources/fandom/`. The links were read in my Chrome from each wiki's
   `Special:Statistics`
 - **Kenichi's dump (2024-03-21) cannot be fetched:** Amazon answers `InvalidObjectState`, the file is in its deep
-  archive. A fresh one is a signed-in request on https://kenichi.fandom.com/wiki/Special:Statistics, mine to click;
-  the same for a newer One Piece dump
+  archive. A fresh one cannot be asked for by me either: signed in on
+  https://kenichi.fandom.com/wiki/Special:Statistics (read in my Chrome, 2026-12-14) the page shows no request
+  control; Fandom gives it to a wiki's admins. Ways left: a note to that wiki's admins, mine to send, or the
+  wiki's pages read through its own API as before. The same holds for a newer One Piece dump
 - **TV Tokyo's robots file also bars `ChatGPT-User`,** a user's own assistant, so the session does not read the
   site through my browser either. I read a page and paste it. thetv.jp, KADOKAWA's guide, prints the same kind of
   synopsis and its robots file allows every agent: not tested yet
@@ -79,8 +81,8 @@ database section, and the Media Arts Database tested on three series. Its calls 
 
 ## My calls
 
-1. TV Tokyo's archived copies, read by agents in batch 25 before the wall was known: whether what was read stays
-   and whether more is read. Open. The session's recommendation: keep what was read, read no more by agent
+1. TV Tokyo's archived copies, read by agents in batch 25 before the wall was known: **ruled 2026-12-14** ("1 yes
+   agree"): what was read stays, and no agent reads more
 2. cal.syoboi.jp: **ruled 2026-12-14** ("for call 2 broadcast record okay sounds good"): its API, as its page for
    programs asks. Before the first run: a client name of our own and a public page saying who reads, its wording
    shown to me first

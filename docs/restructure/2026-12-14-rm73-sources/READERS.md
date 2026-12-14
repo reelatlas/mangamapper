@@ -275,15 +275,31 @@ correction in the checker's saved pages.
 - **The first pass's two findings on the Media Arts Database** were given to worker 21 as claims to test, not as
   given, and both fell
 
-## My calls
+## My calls, as answered 2026-12-14
 
 Numbered on from the five put to me the same day (`../2026-12-12-rm58/wave4b.md`, and `SOURCES.md`).
 
-6. The 21 sites that name Anthropic's agents: off for an agent, as TV Tokyo is. The session's recommendation: yes
-7. The readers adopted as reading copies, each fact storing "scan reader" as its kind of source: MangaKatana,
+**My words.** "6 can we try to see if we can scan anything even though it says off or did we already try? / 7 yes /
+8yes / 9 yes / 10 yes / 11 whatever is the bet optimal practice here for how we get data i wil ldefer to your
+reocmmend ye".
+
+6. **The 21 sites that name Anthropic's agents.** My question was whether we could still scan them. The answer:
+   they were already read, before the robots lines were seen, and what each holds is in `readers/readers.json` and
+   the workers' reports (atsu.moe: six whole lists and pages; webnex.cc: lists for all seven; xcomic.me, mangak.io
+   and mangadot.net: totals for all seven; mangastash.org: four lists; reimanga.net: Kenichi, Sket Dance and a
+   60-chapter Cobra). The session does not send agents back to a site that names Anthropic's agents; I can open
+   any of them myself. What that costs: nothing the standing readers lack for six of the seven series; for Cobra,
+   MangaDex holds it whole (call 10)
+7. **Ruled: adopted as reading copies,** each fact storing "scan reader" as its kind of source: MangaKatana,
    mangafreak.me, mangaread.org, readmanga.cc for pages; mangapill.com, swarm.ws and the fanfox family to
-   cross-check a numbering. Recommended: yes, used when RM78's source kind exists
-8. Notify.moe's API for episode titles, air times and Syoboi ids. Recommended: yes
-9. The Media Arts Database as the base chapter list to 2017, by printed number and order, for a series whose
-   magazine printed its numbers; a part of RM78's design. Recommended: yes
-10. One fetch of a MangaDex page image under a client name of our own, as its documentation asks. Recommended: yes
+   cross-check a numbering. Used when RM78's source kind exists
+8. **Ruled: Notify.moe's API** for episode titles, air times and Syoboi ids
+9. **Ruled: the Media Arts Database is the base chapter list to 2017,** by printed number and order, for a series
+   whose magazine printed its numbers; a part of RM78's design
+10. **Ruled, and run:** one MangaDex page image under the project's own client name (`lib/request.ts`):
+    the at-home call 200, 52 pages listed, the image 200, `image/jpeg`, 155,494 bytes, not kept. The first pass's
+    403 was the client name. MangaDex is a reading copy wherever it holds the chapters (Kenichi and Cobra whole)
+11. **A converted continue point, frozen or released: I defer to the recommendation.** It is folded into RM78:
+    once an episode's chapters are rows with a kind, the walk reads every fact a hand-set point was set for (a
+    skip, a chapter stopped part-way), so no point is set by hand and the healer owns them all. Until then the
+    converted rows stay as they are, and the census lists any that drift
