@@ -45,6 +45,7 @@
       <li>A skipped chapter never moves the point: the episode that skips it says so, with what became of it</li>
       <li>A skipped chapter was previously adapted, is adapted later, or is never adapted, named in that order</li>
       <li>A row's notes run in the order of the chapters they name, and say only what its columns cannot show</li>
+      <li>The last episode's line counts the chapters no episode adapted</li>
       <li>An em dash: a filler, an episode not mapped yet, or one with nothing to map, where the note says why</li>
       <li>A series where over half the mapped episodes go back shows "Out of order" and no point on its rows</li>
     </ul>
@@ -59,7 +60,7 @@
       <li>The Promised Neverland 16 to 23: an anime that leaves out most of the manga</li>
       <li>Bleach 20 to 32, with the first switch below: a jump across episodes not mapped</li>
       <li>Sket Dance and Gintama, with the third switch: an out-of-order series with and without its points</li>
-      <li>Kenichi 52 and Naruto Shippuden 128, with the fourth switch: one skip with more than one outcome, joined two ways</li>
+      <li>Kenichi 52, Naruto Shippuden 128 and The 100 Girlfriends 35: one skip with more than one outcome</li>
     </ul>
   </section>
 
@@ -83,20 +84,22 @@ const DASH = '—';
 const TYPE = { canon: 'Canon', mixed: 'Mixed', filler: 'Filler' };
 // a pair is written out; a run of three or more takes the hyphen
 const fmt = (xs) => { const s = [...new Set(xs)].sort((a, b) => a - b), o = []; for (let i = 0; i < s.length; i++) { let j = i; while (j + 1 < s.length && s[j + 1] === s[j] + 1) j++; o.push(j - i >= 2 ? s[i] + '-' + s[j] : s.slice(i, j + 1).join(', ')); i = j; } return o.join(', '); };
-const state = { series: DATA.series[0].id, rows: 'all', across: false, carried: false, points: false, colon: false };
+const state = { series: DATA.series[0].id, rows: 'all', across: false, carried: false, points: false };
 const SHOW = [['all', 'Every episode'], ['notes', 'Only rows with a note']];
-const SWITCH = [['across', 'Claim a skip across episodes not mapped'], ['carried', 'Carry a skip on the rows until it is adapted'], ['points', 'Show points on an out-of-order series'], ['colon', 'Join a skip and what became of it with a colon']];
+const SWITCH = [['across', 'Claim a skip across episodes not mapped'], ['carried', 'Carry a skip on the rows until it is adapted'], ['points', 'Show points on an out-of-order series']];
 const current = () => DATA.series.find((s) => s.id === state.series);
 // a row is [episode, type, chapters, point, skips, partial, stepped, pieces, carried, says, last]
 const quiet = (s, r) => s.ooo && !state.points && !r[10];
-// what became of a row's skipped chapters: previously adapted, adapted later, never; one fate is one phrase, more than
-// one names every skipped chapter first and then each fate
+// what became of a row's skipped chapters: previously adapted, adapted later, never; one outcome is one phrase, more
+// than one names every skipped chapter first, then a colon and each outcome, a semicolon between them
 function skips(sk) {
   const eps = (xs) => fmt([].concat(...xs.map((x) => x[2]))), ch = (xs) => fmt(xs.map((x) => x[0]));
   const parts = [[sk.filter((x) => x[1] === 2), (xs) => 'previously adapted in ep ' + eps(xs)], [sk.filter((x) => x[1] === 1), (xs) => 'not adapted until ep ' + eps(xs)], [sk.filter((x) => x[1] === 0), () => 'not adapted in later ep']].filter((p) => p[0].length);
   if (parts.length === 1) return 'Skips ch ' + ch(sk) + ', ' + parts[0][1](parts[0][0]);
-  return state.colon ? 'Skips ch ' + ch(sk) + ': ' + parts.map((p) => ch(p[0]) + ' ' + p[1](p[0])).join('; ') : 'Skips ch ' + ch(sk) + ' \u00b7 ' + parts.map((p) => 'ch ' + ch(p[0]) + ' ' + p[1](p[0])).join(' \u00b7 ');
+  return 'Skips ch ' + ch(sk) + ': ' + parts.map((p) => ch(p[0]) + ' ' + p[1](p[0])).join('; ');
 }
+// the chapters of a series no episode adapts, each counted once
+const neverOf = (s) => { const set = new Set(); for (const r of s.rows) for (const x of r[4]) if (x[1] === 0 && (state.across || !x[3])) set.add(x[0]); return [...set].sort((a, b) => a - b); };
 function notes(s, r) {
   const out = [];
   for (const w of r[9]) out.push([-1, w]);
@@ -108,7 +111,7 @@ function notes(s, r) {
   }
   if (r[5]) out.push([r[5], 'Ch ' + r[5] + ' partially adapted']);
   for (const p of r[7]) out.push(p);
-  if (r[10]) out.push([Infinity, r[10]]);
+  if (r[10]) { const left = neverOf(s).length; out.push([Infinity, r[10] + (left ? ' \u00b7 ' + left + (left === 1 ? ' chapter' : ' chapters') + ' not adapted' : '')]); }
   return out.map((p, i) => [p[0], i, p[1]]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map((p) => p[2]);
 }
 // consecutive episodes with no chapters and the same words are one row
@@ -126,8 +129,7 @@ function draw() {
   $('pick').innerHTML = DATA.series.map((x) => '<button type="button" class="chip" data-series="' + esc(x.id) + '" aria-pressed="' + (x.id === state.series) + '">' + esc(x.title.length > 28 ? x.title.slice(0, 19) + '…' : x.title) + '</button>').join('');
   $('show').innerHTML = SHOW.map(([id, words]) => '<button type="button" class="chip" data-rows="' + id + '" aria-pressed="' + (state.rows === id) + '">' + words + '</button>').join('');
   $('switches').innerHTML = SWITCH.map(([id, words]) => '<button type="button" class="chip" data-switch="' + id + '" aria-pressed="' + state[id] + '">' + words + '</button>').join('');
-  const never = [];
-  for (const r of s.rows) for (const x of r[4]) if (x[1] === 0 && (state.across || !x[3])) never.push(x[0]);
+  const never = neverOf(s);
   const facts = [esc(s.rows.length + ' episodes, ' + s.mapped + ' with chapters' + (s.notMapped ? ', ' + s.notMapped + ' canon or mixed not mapped yet' : ''))];
   if (s.ooo) facts.push('<span class="bar"><span class="chip" data-tone="warn">Out of order</span><span>' + esc(s.back + ' of its ' + s.mapped + ' mapped episodes go back to earlier chapters') + '</span></span>');
   facts.push(esc(never.length ? 'Chapters not adapted (' + never.length + '): ' + fmt(never) : 'Chapters not adapted: none found'));

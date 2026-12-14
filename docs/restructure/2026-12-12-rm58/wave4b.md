@@ -977,3 +977,59 @@ equals the built file's (`5b54c85a`).
 from before: my yes to the rule change, a skip across episodes not mapped, the count on the last episode's line.
 
 **Resume.** My answers. Then the ledger records, the dry run of the stored points, the other calls.
+
+### The continue point, a skip is every gap in the cell (2026-12-13, my eleventh note)
+
+**My words.** "question for the 100 girlfriends 35 -- it looks like our rule didnt trigger correctly, we have ch
+adapted 79, 134, so wuold the skip be 80-133 insstead of 84-133?" On the colon: "yes that binds and makes it much
+more readable so we dont have to repeat ch either, really nice suggestion lets go with it". On the count on the
+last episode's line: "yes worth adding". And: "let me know if all is good and if it is if we should proceed and
+how or any suggesitons or changes or gaps we need to get before moving onto the next".
+
+**Ruled by this note.**
+
+- **A skip is every chapter missing between two chapters of the "Ch adapted" cell**, as the reader sees it, and
+  every chapter between the furthest reached and the cell's first. The 100 Girlfriends 35 reads "Skips ch 80-133:
+  81-83 previously adapted in ep 33, 34; 85 not adapted until ep 36; 80, 84, 86-133 not adapted in later ep"
+- **A skip with more than one outcome takes a colon, and a semicolon between its outcomes**, with "ch" said once
+- **The last episode's line counts the chapters no episode adapted:** "Last episode · manga runs to ch 181 · 95
+  chapters not adapted"
+
+**The cause of 35.** Round 2 counted an episode's skips from its stored START, as the pipeline does: a chapter
+more than five below the START (79, under a START of 134) was read as a chapter the episode went back for, never
+where a jump begins, so 80 to 83 were left out.
+
+**What the new rule costs.** An episode that goes back for one old chapter now explains everything between: 19
+rows on the eight in-order series of the page (of 1,517 mapped). The longest: One Piece 320 ("358, 435") names
+76 chapters as previously adapted across about 60 episodes; The 100 Girlfriends 36 ("56, 85, 135") names 78
+chapters. A jump of more than 100 chapters inside a cell is read as another numbering and is no skip (One Piece
+504 holds "1, 589").
+
+**"Manga fully adapted" is said only where no chapter was left out**; a series that ends past its manga's last
+chapter and skipped some reads "Last episode · manga runs to ch N · K chapters not adapted" (the session's own
+reading of my two rulings together).
+
+**The page, round 3** (2026-12-13, the same URL). The three rulings above; the colon switch is gone. The build
+checks 21 ruled rows (35 among them, chapter by chapter); the probe reads 19 off the drawn table: `PROBE ok`;
+rendered at both widths in both themes, 0 errors; the published file's hash equals the built file's
+(`8a8d3093`).
+
+**How it goes on, put to me as a plan** (depth: standard):
+
+1. My two answers still open: a skip across episodes not mapped (the session recommends claiming none), and my
+   go for RM74's first wave
+2. The rules built on the branch `rm58-wave4b`, beside stage 1: the ledger's records (`C2`, `C3`, `C5`, `C6`,
+   `A44`), the forward walk and a skip's outcomes in `lib/coverage.ts` as facts the screen words, the 21 ruled
+   rows as its tests, a census class for a position-less row with no note and one for the episodes behind a
+   point. Nothing stored changes
+3. A dry run of every stored point that would change (the 345 of kind `hole`, and hand-set ones such as Naruto
+   Shippuden 120), before and after, for my eye
+4. On my word: the branch lands (merge, every bundle rebuilt, the five functions deployed, read back)
+5. The episode table is a new screen: its design is a step of its own, with a mock
+6. The other calls, W2 to W15 and W19; W1, W16, W17 and W18 close from these rulings
+
+**Gaps the session names:** the words that make a piece ("tail", "fragment", "flashback panels") need a ruled
+list before the pipeline words them; the sketch's copy lacks the chapters of Shortened and Recap notes; my dash
+on an episode not mapped was taken as replacing today's estimate and is drawn so.
+
+**Resume.** My go on the plan and its two answers.

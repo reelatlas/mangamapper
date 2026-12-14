@@ -23,6 +23,7 @@ const span = (a: number, b: number) => Array.from({ length: Math.max(0, b - a + 
 
 type Row = { e: number; t: string; c: number[] | null; p: number | null; sk: any[][]; pa: number; so: [number[], number[]] | null; pc: any[][]; ca: number[][]; why: string[]; last: string | null };
 const out: any[] = [];
+const reach: string[] = [];
 for (const sid of SERIES) {
   const meta = all.series.find((s) => s.id === sid);
   if (!meta) { console.error(`no series ${sid}`); process.exit(1); }
@@ -78,17 +79,26 @@ for (const sid of SERIES) {
       }
     }
     if (!column.size) column.add(end);
+    const farBack = start != null && [...column].some((c) => start - c > 5);
+    if (farBack) reach.push(`${sid} ${e}: ${[...column].sort((x, y) => x - y).join(', ')}`);
     // skipped: chapters past the furthest reached that this row starts beyond, and chapters it jumps inside; each said once
     const knowsStart = r.start_chapter != null || r.chapters_adapted != null;
     const across = prev != null && gapOf(prev, e) ? 1 : 0;
     // a skip is [chapter, fate, episodes, across]: fate 2 previously adapted (by those episodes), 1 adapted later (by that one), 0 never
     const sk: any[][] = [];
     const earlier = (c: number) => [...new Set((index.byChapter.get(c) ?? []).filter((k) => k.episode < e && (k.touch === 'whole' || k.isStart || k.isEnd)).map((k) => k.episode))].sort((x, y) => x - y);
-    if (top != null && knowsStart && lo > Math.floor(top) + 1 && lo - top <= 100) for (const c of span(Math.floor(top) + 1, lo - 1)) if (!index.finishedAt(c, e) && !listed.has(c)) { const f = index.finishedLaterBy(c, e); sk.push([c, f ? 1 : 0, f ? [f] : [], across]); }
-    if (end - lo <= 100) for (const c of span(Math.floor(lo) + 1, Math.ceil(end) - 1)) {
-      if (listed.has(c) || column.has(c) || sk.some((s) => s[0] === c)) continue;
-      if (index.finishedAt(c, e)) { sk.push([c, 2, earlier(c), 0]); continue; }
-      const f = index.finishedLaterBy(c, e); sk.push([c, f ? 1 : 0, f ? [f] : [], 0]);
+    // a skip is what the reader sees missing: every chapter between two chapters of the cell (a jump of more than 100 is
+    // another numbering, never a skip), and every chapter between the furthest reached and the cell's first
+    const cell = [...column].sort((x, y) => x - y), shown = new Set<number>([...cell, ...tails, ...scenes]);
+    const first = cell[0];
+    if (top != null && knowsStart && first > Math.floor(top) + 1 && first - top <= 100) for (const c of span(Math.floor(top) + 1, Math.ceil(first) - 1)) if (!index.finishedAt(c, e) && !shown.has(c)) { const f = index.finishedLaterBy(c, e); sk.push([c, f ? 1 : 0, f ? [f] : [], across]); }
+    for (let k = 1; k < cell.length; k++) {
+      if (cell[k] - cell[k - 1] > 100) continue;
+      for (const c of span(Math.floor(cell[k - 1]) + 1, Math.ceil(cell[k]) - 1)) {
+        if (shown.has(c)) continue;
+        if (index.finishedAt(c, e)) { sk.push([c, 2, earlier(c), 0]); continue; }
+        const f = index.finishedLaterBy(c, e); sk.push([c, f ? 1 : 0, f ? [f] : [], 0]);
+      }
     }
     // carried: chapters an earlier row skipped that a later episode adapts and none has yet
     const ca = [...named.entries()].filter(([c, v]) => v.fill > e && !index.finishedAt(c, e) && !column.has(c) && !sk.some((s) => s[0] === c)).map(([c, v]) => [c, v.fill, v.x]);
@@ -111,7 +121,8 @@ for (const sid of SERIES) {
   const lastRow = [...rows].reverse().find((r) => r.c);
   if (lastRow && meta.status === 'finished' && !numbers.some((e) => e > lastRow.e && notMapped(e))) {
     const total = meta.total_chapters;
-    if (meta.manga_status === 'finished' && total != null && lastRow.p != null && lastRow.p > total) { lastRow.last = 'Manga fully adapted'; lastRow.p = null; }
+    const leftOut = rows.some((r) => r.sk.some((x) => x[1] === 0));
+    if (meta.manga_status === 'finished' && total != null && lastRow.p != null && lastRow.p > total) { lastRow.last = leftOut ? `Last episode · manga runs to ch ${total}` : 'Manga fully adapted'; lastRow.p = null; }
     else lastRow.last = meta.manga_status === 'finished' && total != null ? `Last episode · manga runs to ch ${total}` : meta.manga_status === 'publishing' ? 'Last episode · manga ongoing' : 'Last episode';
   }
   const mapped = rows.filter((r) => r.c).length;
@@ -120,12 +131,15 @@ for (const sid of SERIES) {
 
 // rows I ruled on by hand, 2026-12-13: the page is not written unless each comes out as ruled
 const at = (sid: string, e: number) => out.find((s) => s.id === sid).rows.find((r: any[]) => r[0] === e);
+// The 100 Girlfriends 35 holds 79 and 134: every chapter between them is a skip (my note of 2026-12-13, on round 2)
+const GF35 = ['80:0:', '81:2:33', '82:2:34', '83:2:34', '84:0:', '85:1:36', ...Array.from({ length: 48 }, (_, k) => `${86 + k}:0:`)].join('|');
 const CHECKS: [string, number, number | null, string][] = [
   ['food-wars', 15, 42, '35:1:17|36:1:17|37:1:17|38:1:18|39:1:18'], ['food-wars', 16, 45, ''], ['food-wars', 17, 38, ''], ['food-wars', 18, 45, ''], ['food-wars', 19, 46, ''],
   ['one-piece', 425, 530, '529:0:'], ['one-piece', 432, 532, ''], ['one-piece', 453, null, ''], ['one-piece', 510, 594, '592:2:508,509'],
   ['kenichi-the-mightiest-disciple', 38, 103, '100:0:'], ['kenichi-the-mightiest-disciple', 53, 151, '147:0:'], ['kenichi-the-mightiest-disciple', 55, 110, ''], ['kenichi-the-mightiest-disciple', 56, 178, '173:1:58|174:1:58'],
   ['the-100-girlfriends-who-really-really-really-really-really-love-you', 19, 40, '37:1:24'], ['the-100-girlfriends-who-really-really-really-really-really-love-you', 22, 47, '44:0:'],
   ['the-100-girlfriends-who-really-really-really-really-really-love-you', 33, 82, '78:0:|79:1:35|80:0:'],
+  ['the-100-girlfriends-who-really-really-really-really-really-love-you', 35, 135, GF35],
   ['naruto-shippuden', 120, 245, ''], ['the-apothecary-diaries', 26, 44, '42:0:'],
 ];
 const wrong: string[] = [];
@@ -142,4 +156,5 @@ const template = readFileSync(join(HERE, '..', 'template.html'), 'utf8');
 for (const marker of ['/*DATA*/null', '<!--PAGE-KIT-->']) if (template.split(marker).length !== 2) { console.error(`template.html: the marker ${marker} must stand exactly once`); process.exit(1); }
 const text = JSON.stringify({ built: '2026-12-13', series: out });
 writeFileSync(join(HERE, '..', 'index.html'), template.split('<!--PAGE-KIT-->').join('<style data-from="page-kit"></style>').split('/*DATA*/null').join(text));
+console.log(`rows whose cell reaches more than five chapters back of the START: ${reach.length} | ${reach.slice(0, 40).join(' | ')}`);
 console.log(`index.html ${template.length + text.length} bytes | ${out.map((s) => `${s.id.slice(0, 14)} ${s.rows.length} rows, ${s.mapped} mapped, ${s.back} back${s.ooo ? ', out of order' : ''}`).join(' | ')} | ${CHECKS.length + 2} ruled rows checked`);
