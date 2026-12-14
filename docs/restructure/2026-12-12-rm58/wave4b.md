@@ -1306,3 +1306,45 @@ kind for every source, so each fact says how it was read; the official readers a
 their cost; the wave cap, 8 to 12.
 
 **Resume.** My answers; then RM78's design note, shown to me before any database change.
+
+### Six answers, and the source dive started (2026-12-14)
+
+**My words.** On the partial's wording: "i think its okay to say partially adapted, the area we need more
+clarificaiton is when there are skips or strong reorders -- but partially adapted i think will give most users
+enough value -- in our backend data we can make sure we know those values if ch n partially adapted, not adapted
+in later ep -- in case we ever want to surface that and btw that is how we would surface it, remove the 'rest' to
+match our other language". On "shortened": "for now just showing partially adapted is sufficent enough, so ont he
+ui it will look the same, but on backend we'll have classificaiton if its vailable ... the items we are looking
+for when trying to evaluate what is shown would be like partial adapted, flashback, one shot/one scene/super
+short, full adapted, and anythign else?" On source kinds: "yes for sure, and we need to make sure that if our
+strategy calls for going beyond our sources and finding stuff outside we can also categorize it -- i think for our
+rsearch pass we should also consider if any forums like MAL or reddit or whatever else could be useful as often
+the most hardcore fans are in the forums and raising issues whenever there are discrepancies". On the readers:
+"can you do a fresh pass on this to see if these are still valid sources ... come to me with something that is
+more current than just emmory ... we do a dive into all potential sources we can utilize". On the cap: "no
+conventional caps unless its the caps we've definied by understanding our technical limits on the m1/ryzen and
+what we're using or the qulaity limits by if we keep having to redo work or get errors ... if we have to retrace
+our steps often it means we need to readjust the formula". On Paranoia Agent's reason: "lets leave it as drafted
+and when we surface in the UI I will decide probably how to shorten it or where we place it".
+
+**Ruled.**
+
+- **A row says "Ch N partially adapted" and no more.** What became of the rest is stored; if it is ever shown it
+  reads "Ch N partially adapted, not adapted in later ep"
+- **"Shortened" is stored, never shown for now.** What a visitor sees about a chapter stays the few words ruled:
+  adapted (the cell), partially adapted, a scene, a flashback or recap; the finer kinds are kept in the data for a
+  later screen or an API
+- **Every fact stores the kind of source it was read on,** forums and other outside finds included
+- **No fixed cap on a wave's width:** it is set by what a run meets (the machine, the account, rework and errors),
+  widened step by step and written down; `P12`'s "6 to 8" is amended with the next wave, its before and after
+  shown to me
+- **Paranoia Agent's reason stands as drafted** (RM72)
+
+**Running: the source dive** (RM73; eight gatherers, one question each; reports land in
+`docs/restructure/2026-12-14-rm73-sources/reports/`): Shueisha's and VIZ's readers; the other publishers' services;
+libraries, archives and bibliographic databases; scan readers; the sites that state an episode's chapters; forums
+and fan communities; broadcasters' and licensors' synopses and the broadcast record; structured databases and
+their terms. Each checks real series by name, quotes the terms on automated reading, and names what refused it.
+Their claims on price and terms are checked before I am shown a list.
+
+**Resume.** The dive's reports; then the checked list for me, the scorecard, and RM78's design note.
