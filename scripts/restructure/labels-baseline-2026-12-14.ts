@@ -24,6 +24,8 @@ type Edit =
   | { call: Call; question: string; value: string; field: 'label'; before: string; after: string }
   /** a value's one line of meaning */
   | { call: Call; question: string; value: string; field: 'meaning'; before: string; after: string }
+  /** a question's own words: the one-line question it asks (`answers` in the baseline), or its `said` line */
+  | { call: Call; question: string; value: '(the question)'; field: 'asks' | 'said'; before: string; after: string }
   /** a value added to a question, placed after the value named in `place` (a label, or 'end') */
   | { call: Call; question: string; value: string; field: 'new value'; before: null; after: string; place: string }
   /** a map line's target, the line found by its stored word and column, the target by its question and value */
@@ -163,6 +165,25 @@ const EDITS: Edit[] = [
   { call: 'W19', question: 'Shown', value: 'Public', field: 'meaning', before: '', after: 'In the list and the search' },
   { call: 'W19', question: 'Locked', value: 'Open', field: 'meaning', before: '', after: 'Not locked: a refresh may still change it' },
   { call: 'W19', question: 'Series relation', value: 'Remake', field: 'meaning', before: '', after: 'The same story made again' },
+  // ---- my ten sentences of 2026-12-14 (the coordinator's brief of the same day), after the edits above
+  { call: 'W3', question: 'Chapters', value: 'Nothing to map', field: 'meaning', before: '', after: 'The source has no chapters: an anime-first series, a visual novel, a video game' },
+  { call: 'W3', question: 'Chapters', value: 'Not mapped yet', field: 'meaning', before: '', after: 'The series has a source, and no episode is tied to a chapter yet' },
+  { call: 'W7', question: 'Source status', value: 'Not read yet', field: 'meaning', before: '', after: 'The series has a source, and nothing reads its status yet' },
+  { call: 'W8', question: 'Relation to its source', value: 'Not known yet', field: 'meaning', before: '', after: 'Whether the anime adapts a source is not known yet' },
+  { call: 'W3', question: 'Chapters', value: '(the question)', field: 'said', before: 'loose becomes Unmapped', after: 'loose becomes Loosely mapped; the answer is worked out from what the series holds' },
+  { call: 'W7', question: 'Source status', value: '(the question)', field: 'said', before: 'Stored as "manga_status" today; None is wrong on 57 series that have a source', after: 'Stored as "manga_status" today; None means no source, and the 57 with a source nothing reads show Not read yet' },
+  { call: 'W14', question: 'Treated', value: '(the question)', field: 'said', before: 'divergence splits into Minor changes and Different events', after: 'divergence splits into Minor changes and Different events; a recap inside an episode lands on Recap of earlier episodes' },
+  { call: 'W8', question: 'Source type', value: '(the question)', field: 'said', before: 'original becomes Anime; that the anime came first is said by the relation below', after: 'original becomes Anime; that the anime is its own source is said by the relation below' },
+  { call: 'W8', question: 'Relation to its source', value: '(the question)', field: 'asks', before: 'Which came first, the source or the anime?', after: 'Does the anime adapt a source, or is it its own source?' },
+  { call: 'W8', question: 'Relation to its source', value: 'Adaptation', field: 'meaning', before: 'The source came first, and the anime adapts it', after: 'The anime adapts the source' },
+
+  // ---- two map hows of the session's
+  { call: 'W6', question: 'Certainty', value: 'Researched or Ruled', field: 'map target', word: 'manual', stored: 'anchors.continue_source',
+    before: { question: 'Certainty', value: 'Researched or Ruled', n: 899, who: 'rule', how: 'As on the chapter position. Not counted yet' },
+    after: [{ question: 'Certainty', value: 'Researched or Ruled', n: 899, who: 'rule', how: 'Hand-set and frozen: no healer may overwrite it. Not counted yet' }] },
+  { call: 'W14', question: 'Treated', value: 'Minor changes or Different events', field: 'map target', word: 'divergence', stored: 'annotations.kind',
+    before: { question: 'Treated', value: 'Minor changes or Different events', n: 842, who: 'look', how: '430 on a canon episode, 282 on a filler one, 133 on a mixed one. The type alone cannot say which' },
+    after: [{ question: 'Treated', value: 'Minor changes or Different events', n: 842, who: 'look', how: '430 on a canon episode, 282 on a filler one, 133 on a mixed one. The type alone cannot say which (of all 845 notes; the 3 that record a recap are among them)' }] },
 ];
 
 const fail = (e: Edit, why: string): never => {
@@ -198,6 +219,12 @@ function main() {
       continue;
     }
     const q = byName.get(e.question) ?? fail(e, 'no such question');
+    if (e.field === 'asks' || e.field === 'said') {
+      const key = e.field === 'asks' ? 'answers' : 'said';
+      if (q[key] !== e.before) fail(e, `the baseline holds ${JSON.stringify(q[key])}, not ${JSON.stringify(e.before)}`);
+      q[key] = e.after;
+      continue;
+    }
     if (e.field === 'new value') {
       if (q.values.some(([label]) => label === e.value)) fail(e, 'the value is already there');
       const at = e.place === 'end' ? q.values.length : q.values.findIndex(([label]) => label === e.place) + 1;

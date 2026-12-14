@@ -14,7 +14,7 @@ export const SERIES: LabelQuestion[] = [
     asks: 'What does it adapt?',
     block: BLOCK,
     many: 'One',
-    said: 'original becomes Anime; that the anime came first is said by the relation below',
+    said: 'original becomes Anime; that the anime is its own source is said by the relation below',
     values: [
       { key: 'manga', label: 'Manga', means: 'A Japanese comic', status: 'in_use', agreedAt: 'labels page',
         stored: [
@@ -72,12 +72,12 @@ export const SERIES: LabelQuestion[] = [
   {
     id: 'relation_to_its_source',
     name: 'Relation to its source',
-    asks: 'Which came first, the source or the anime?',
+    asks: 'Does the anime adapt a source, or is it its own source?',
     block: BLOCK,
     many: 'One',
     said: 'Anime-first is new as a value: the 39 series with no relation today are the 39 stored as original',
     values: [
-      { key: 'adaptation', label: 'Adaptation', means: 'The source came first, and the anime adapts it', status: 'in_use', agreedAt: 'labels page',
+      { key: 'adaptation', label: 'Adaptation', means: 'The anime adapts the source', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series', column: 'source_relation', key: 'adaptation', who: 'rule' },
         ],
@@ -92,7 +92,7 @@ export const SERIES: LabelQuestion[] = [
           { table: 'series', column: 'source_relation', key: 'parallel', who: 'rule' },
         ],
       },
-      { key: 'not_known_yet', label: 'Not known yet', means: '', status: 'agreed', agreedAt: 'W8',
+      { key: 'not_known_yet', label: 'Not known yet', means: 'Whether the anime adapts a source is not known yet', status: 'agreed', agreedAt: 'W8',
         stored: [],
       },
     ],
@@ -103,7 +103,7 @@ export const SERIES: LabelQuestion[] = [
     asks: 'Can episodes be tied to chapters?',
     block: BLOCK,
     many: 'One',
-    said: 'loose becomes Unmapped',
+    said: 'loose becomes Loosely mapped; the answer is worked out from what the series holds',
     values: [
       { key: 'mapped', label: 'Mapped', means: 'Episodes are tied to chapters', status: 'in_use', agreedAt: 'labels page',
         stored: [
@@ -115,12 +115,12 @@ export const SERIES: LabelQuestion[] = [
           { table: 'series', column: 'mapping_mode', key: 'loose', who: 'rule' },
         ],
       },
-      { key: 'nothing_to_map', label: 'Nothing to map', means: '', status: 'in_use', agreedAt: 'W3',
+      { key: 'nothing_to_map', label: 'Nothing to map', means: 'The source has no chapters: an anime-first series, a visual novel, a video game', status: 'in_use', agreedAt: 'W3',
         stored: [
           { table: 'series', column: 'mapping_mode', key: 'chapter', who: 'rule', how: 'The answer is worked out from what the series holds' },
         ],
       },
-      { key: 'not_mapped_yet', label: 'Not mapped yet', means: '', status: 'in_use', agreedAt: 'W3',
+      { key: 'not_mapped_yet', label: 'Not mapped yet', means: 'The series has a source, and no episode is tied to a chapter yet', status: 'in_use', agreedAt: 'W3',
         stored: [
           { table: 'series', column: 'mapping_mode', key: 'chapter', who: 'rule', how: 'The answer is worked out from what the series holds' },
         ],
@@ -133,7 +133,7 @@ export const SERIES: LabelQuestion[] = [
     asks: 'Is the source still coming out?',
     block: BLOCK,
     many: 'One',
-    said: 'Stored as "manga_status" today; None is wrong on 57 series that have a source',
+    said: 'Stored as "manga_status" today; None means no source, and the 57 with a source nothing reads show Not read yet',
     values: [
       { key: 'finished', label: 'Finished', means: 'The source has ended', status: 'in_use', agreedAt: 'labels page',
         stored: [
@@ -155,7 +155,7 @@ export const SERIES: LabelQuestion[] = [
           { table: 'series', column: 'manga_status', key: 'none', who: 'rule', how: 'Anime-first: no separate source' },
         ],
       },
-      { key: 'not_read_yet', label: 'Not read yet', means: '', status: 'in_use', agreedAt: 'W7',
+      { key: 'not_read_yet', label: 'Not read yet', means: 'The series has a source, and nothing reads its status yet', status: 'in_use', agreedAt: 'W7',
         stored: [
           { table: 'series', column: 'manga_status', key: 'none', who: 'rule', how: 'A series with a source whose status no pull reads' },
         ],

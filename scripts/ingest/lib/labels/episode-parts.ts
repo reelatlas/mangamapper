@@ -84,7 +84,7 @@ export const EPISODE_PARTS: LabelQuestion[] = [
     asks: 'How is the material handled?',
     block: BLOCK,
     many: 'Any number',
-    said: 'divergence splits into Minor changes and Different events',
+    said: 'divergence splits into Minor changes and Different events; a recap inside an episode lands on Recap of earlier episodes',
     values: [
       { key: 'as_written', label: 'As written', means: 'Follows the chapter as it is', status: 'agreed', agreedAt: 'labels page',
         stored: [],
@@ -106,12 +106,12 @@ export const EPISODE_PARTS: LabelQuestion[] = [
       },
       { key: 'minor_changes', label: 'Minor changes', means: 'The same events, with small differences in staging or detail', status: 'in_use', agreedAt: 'labels page',
         stored: [
-          { table: 'episode_annotations', column: 'kind', key: 'divergence', who: 'look', how: '430 on a canon episode, 282 on a filler one, 133 on a mixed one. The type alone cannot say which' },
+          { table: 'episode_annotations', column: 'kind', key: 'divergence', who: 'look', how: '430 on a canon episode, 282 on a filler one, 133 on a mixed one. The type alone cannot say which (of all 845 notes; the 3 that record a recap are among them)' },
         ],
       },
       { key: 'different_events', label: 'Different events', means: 'What happens is not what the source has', status: 'in_use', agreedAt: 'labels page',
         stored: [
-          { table: 'episode_annotations', column: 'kind', key: 'divergence', who: 'look', how: '430 on a canon episode, 282 on a filler one, 133 on a mixed one. The type alone cannot say which' },
+          { table: 'episode_annotations', column: 'kind', key: 'divergence', who: 'look', how: '430 on a canon episode, 282 on a filler one, 133 on a mixed one. The type alone cannot say which (of all 845 notes; the 3 that record a recap are among them)' },
         ],
       },
       { key: 'loosely_follows', label: 'Loosely follows', means: 'Echoes the arc\'s shape, a beat or an outcome, and adapts no scene', status: 'in_use', agreedAt: 'labels page',

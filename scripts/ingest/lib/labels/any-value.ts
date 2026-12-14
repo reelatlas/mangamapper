@@ -77,7 +77,7 @@ export const ANY_VALUE: LabelQuestion[] = [
         stored: [
           { table: 'chapter_anchors', column: 'source', key: 'manual', who: 'rule', how: 'Researched, all of them. Ruled is written from here on' },
           { table: 'episode_annotations', column: 'origin', key: 'research', who: 'rule' },
-          { table: 'chapter_anchors', column: 'continue_source', key: 'manual', who: 'rule', how: 'As on the chapter position. Not counted yet' },
+          { table: 'chapter_anchors', column: 'continue_source', key: 'manual', who: 'rule', how: 'Hand-set and frozen: no healer may overwrite it. Not counted yet' },
           { table: 'volume_boundaries', column: 'source', key: 'research', who: 'rule' },
         ],
       },
@@ -85,7 +85,7 @@ export const ANY_VALUE: LabelQuestion[] = [
         stored: [
           { table: 'episodes', column: 'minted_by', key: 'manual', who: 'rule', how: 'Certainty: Ruled, with the source the ruling cites' },
           { table: 'episode_annotations', column: 'origin', key: 'ruling', who: 'rule' },
-          { table: 'chapter_anchors', column: 'continue_source', key: 'manual', who: 'rule', how: 'As on the chapter position. Not counted yet' },
+          { table: 'chapter_anchors', column: 'continue_source', key: 'manual', who: 'rule', how: 'Hand-set and frozen: no healer may overwrite it. Not counted yet' },
         ],
       },
     ],

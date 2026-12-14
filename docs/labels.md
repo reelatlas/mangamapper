@@ -116,7 +116,7 @@ Is the part enough to change the episode's type? · `affects_the_type` · Worked
 
 How is the material handled? · `treated` · Any number
 
-> divergence splits into Minor changes and Different events
+> divergence splits into Minor changes and Different events; a recap inside an episode lands on Recap of earlier episodes
 
 | label | stored key | what it means | status | stored today as |
 |---|---|---|---|---|
@@ -124,8 +124,8 @@ How is the material handled? · `treated` · Any number
 | Out of order | `out_of_order` | The source's events in another order | in use (labels page) | `episode_annotations.kind` `rearranged` |
 | Shortened | `shortened` | Chapters cut down | in use (labels page) | `episode_annotations.kind` `abridged` |
 | Partially adapted | `partially_adapted` | Only part of the chapter, or of the chapters, it covers | in use (labels page) | `episode_annotations.kind` `partial` |
-| Minor changes | `minor_changes` | The same events, with small differences in staging or detail | in use (labels page) | `episode_annotations.kind` `divergence` [look] (430 on a canon episode, 282 on a filler one, 133 on a mixed one. The type alone cannot say which) |
-| Different events | `different_events` | What happens is not what the source has | in use (labels page) | `episode_annotations.kind` `divergence` [look] (430 on a canon episode, 282 on a filler one, 133 on a mixed one. The type alone cannot say which) |
+| Minor changes | `minor_changes` | The same events, with small differences in staging or detail | in use (labels page) | `episode_annotations.kind` `divergence` [look] (430 on a canon episode, 282 on a filler one, 133 on a mixed one. The type alone cannot say which (of all 845 notes; the 3 that record a recap are among them)) |
+| Different events | `different_events` | What happens is not what the source has | in use (labels page) | `episode_annotations.kind` `divergence` [look] (430 on a canon episode, 282 on a filler one, 133 on a mixed one. The type alone cannot say which (of all 845 notes; the 3 that record a recap are among them)) |
 | Loosely follows | `loosely_follows` | Echoes the arc's shape, a beat or an outcome, and adapts no scene | in use (labels page) | `episode_annotations.kind` `loose_parallel` |
 | Moved scene | `moved_scene` | A scene or a bonus chapter from elsewhere in the source, placed here | in use (labels page) | `episode_annotations.kind` `graft` |
 
@@ -197,8 +197,8 @@ How settled is it? · `certainty` · One
 |---|---|---|---|---|
 | Derived | `derived` | Read straight from a source by a script | agreed (labels page) |  |
 | Worked out | `worked_out` | Computed by a script from our own stored values | in use (W5) | `chapter_anchors.continue_source` `healer` |
-| Researched | `researched` | Settled by reading several sources | in use (labels page) | `chapter_anchors.source` `manual` (Researched, all of them. Ruled is written from here on); `episode_annotations.origin` `research`; `chapter_anchors.continue_source` `manual` (As on the chapter position. Not counted yet); `volume_boundaries.source` `research` |
-| Ruled | `ruled` | Decided by me | in use (labels page) | `episodes.minted_by` `manual` (Certainty: Ruled, with the source the ruling cites); `episode_annotations.origin` `ruling`; `chapter_anchors.continue_source` `manual` (As on the chapter position. Not counted yet) |
+| Researched | `researched` | Settled by reading several sources | in use (labels page) | `chapter_anchors.source` `manual` (Researched, all of them. Ruled is written from here on); `episode_annotations.origin` `research`; `chapter_anchors.continue_source` `manual` (Hand-set and frozen: no healer may overwrite it. Not counted yet); `volume_boundaries.source` `research` |
+| Ruled | `ruled` | Decided by me | in use (labels page) | `episodes.minted_by` `manual` (Certainty: Ruled, with the source the ruling cites); `episode_annotations.origin` `ruling`; `chapter_anchors.continue_source` `manual` (Hand-set and frozen: no healer may overwrite it. Not counted yet) |
 
 ### Confidence
 
@@ -263,7 +263,7 @@ Which chapters has the anime not reached? · `source_beyond_the_anime` · Worked
 
 What does it adapt? · `source_type` · One
 
-> original becomes Anime; that the anime came first is said by the relation below
+> original becomes Anime; that the anime is its own source is said by the relation below
 
 | label | stored key | what it means | status | stored today as |
 |---|---|---|---|---|
@@ -282,35 +282,35 @@ What does it adapt? · `source_type` · One
 
 ### Relation to its source
 
-Which came first, the source or the anime? · `relation_to_its_source` · One
+Does the anime adapt a source, or is it its own source? · `relation_to_its_source` · One
 
 > Anime-first is new as a value: the 39 series with no relation today are the 39 stored as original
 
 | label | stored key | what it means | status | stored today as |
 |---|---|---|---|---|
-| Adaptation | `adaptation` | The source came first, and the anime adapts it | in use (labels page) | `series.source_relation` `adaptation` |
+| Adaptation | `adaptation` | The anime adapts the source | in use (labels page) | `series.source_relation` `adaptation` |
 | Anime-first | `anime_first` | The anime is its own source. A manga made beside it or after it is not its source | in use (labels page) | `series.source_relation` nothing set (The same series as source type Anime) |
 | Parallel telling | `parallel_telling` | Two official tellings of one outline that was never published, by my ruling | in use (labels page) | `series.source_relation` `parallel` |
-| Not known yet | `not_known_yet` |  | agreed (W8) |  |
+| Not known yet | `not_known_yet` | Whether the anime adapts a source is not known yet | agreed (W8) |  |
 
 ### Chapters
 
 Can episodes be tied to chapters? · `chapters` · One
 
-> loose becomes Unmapped
+> loose becomes Loosely mapped; the answer is worked out from what the series holds
 
 | label | stored key | what it means | status | stored today as |
 |---|---|---|---|---|
 | Mapped | `mapped` | Episodes are tied to chapters | in use (labels page) | `series.mapping_mode` `chapter` (The answer is worked out from what the series holds) |
 | Loosely mapped | `loosely_mapped` | Episodes are tied to chapters, out of the source's order: no series-wide position or continue point | in use (labels page) | `series.mapping_mode` `loose` |
-| Nothing to map | `nothing_to_map` |  | in use (W3) | `series.mapping_mode` `chapter` (The answer is worked out from what the series holds) |
-| Not mapped yet | `not_mapped_yet` |  | in use (W3) | `series.mapping_mode` `chapter` (The answer is worked out from what the series holds) |
+| Nothing to map | `nothing_to_map` | The source has no chapters: an anime-first series, a visual novel, a video game | in use (W3) | `series.mapping_mode` `chapter` (The answer is worked out from what the series holds) |
+| Not mapped yet | `not_mapped_yet` | The series has a source, and no episode is tied to a chapter yet | in use (W3) | `series.mapping_mode` `chapter` (The answer is worked out from what the series holds) |
 
 ### Source status
 
 Is the source still coming out? · `source_status` · One
 
-> Stored as "manga_status" today; None is wrong on 57 series that have a source
+> Stored as "manga_status" today; None means no source, and the 57 with a source nothing reads show Not read yet
 
 | label | stored key | what it means | status | stored today as |
 |---|---|---|---|---|
@@ -318,7 +318,7 @@ Is the source still coming out? · `source_status` · One
 | Publishing | `publishing` | The source is still coming out | in use (labels page) | `series.manga_status` `publishing` |
 | Hiatus | `hiatus` | The source is paused, not ended | in use (labels page) | `series.manga_status` `hiatus` (On no series today) |
 | None | `none` | No separate source: an anime-first series | in use (labels page) | `series.manga_status` `none` (Anime-first: no separate source) |
-| Not read yet | `not_read_yet` |  | in use (W7) | `series.manga_status` `none` (A series with a source whose status no pull reads) |
+| Not read yet | `not_read_yet` | The series has a source, and nothing reads its status yet | in use (W7) | `series.manga_status` `none` (A series with a source whose status no pull reads) |
 
 ### The anime's run
 

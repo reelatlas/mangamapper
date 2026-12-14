@@ -268,7 +268,7 @@
    "name": "Treated",
    "many": "Any number",
    "answers": "How is the material handled?",
-   "said": "divergence splits into Minor changes and Different events",
+   "said": "divergence splits into Minor changes and Different events; a recap inside an episode lands on Recap of earlier episodes",
    "today": [
     "rearranged",
     "abridged",
@@ -585,7 +585,7 @@
    "name": "Source type",
    "many": "One",
    "answers": "What does it adapt?",
-   "said": "original becomes Anime; that the anime came first is said by the relation below",
+   "said": "original becomes Anime; that the anime is its own source is said by the relation below",
    "today": [
     "manga",
     "light_novel",
@@ -657,7 +657,7 @@
    "block": "A series",
    "name": "Relation to its source",
    "many": "One",
-   "answers": "Which came first, the source or the anime?",
+   "answers": "Does the anime adapt a source, or is it its own source?",
    "said": "Anime-first is new as a value: the 39 series with no relation today are the 39 stored as original",
    "today": [
     "adaptation",
@@ -666,7 +666,7 @@
    "values": [
     [
      "Adaptation",
-     "The source came first, and the anime adapts it",
+     "The anime adapts the source",
      "labels page"
     ],
     [
@@ -681,7 +681,7 @@
     ],
     [
      "Not known yet",
-     "",
+     "Whether the anime adapts a source is not known yet",
      "W8"
     ]
    ]
@@ -691,7 +691,7 @@
    "name": "Chapters",
    "many": "One",
    "answers": "Can episodes be tied to chapters?",
-   "said": "loose becomes Unmapped",
+   "said": "loose becomes Loosely mapped; the answer is worked out from what the series holds",
    "today": [
     "chapter",
     "loose"
@@ -709,12 +709,12 @@
     ],
     [
      "Nothing to map",
-     "",
+     "The source has no chapters: an anime-first series, a visual novel, a video game",
      "W3"
     ],
     [
      "Not mapped yet",
-     "",
+     "The series has a source, and no episode is tied to a chapter yet",
      "W3"
     ]
    ]
@@ -724,7 +724,7 @@
    "name": "Source status",
    "many": "One",
    "answers": "Is the source still coming out?",
-   "said": "Stored as \"manga_status\" today; None is wrong on 57 series that have a source",
+   "said": "Stored as \"manga_status\" today; None means no source, and the 57 with a source nothing reads show Not read yet",
    "today": [
     "finished",
     "publishing",
@@ -754,7 +754,7 @@
     ],
     [
      "Not read yet",
-     "",
+     "The series has a source, and nothing reads its status yet",
      "W7"
     ]
    ]
