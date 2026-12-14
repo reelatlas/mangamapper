@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An episode’s chapters as rows</title>
+<meta name="claude:search" content="A working page for an anime-to-manga chapter catalog: any real episode's stored chapter sentence beside the rows a design note proposes for it, one row a chapter, read by a script from the stored words.">
+<!--PAGE-KIT-->
+<style>
+[hidden] { display: none !important; }
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--spacing-gap-row); }
+.points { display: flex; flex-direction: column; gap: var(--spacing-gap-tight); padding-left: calc(var(--spacing) * 5); font: var(--text-small--font); }
+.part { display: flex; flex-direction: column; gap: var(--spacing-gap-row); min-width: 0; padding-top: var(--spacing-pad-panel); border-top: var(--border-hairline) solid var(--line); }
+.said { overflow-wrap: anywhere; }
+/* the entries of today: every column a share of the panel */
+.entries { min-width: calc(var(--spacing) * 80); }
+.entries col.c-entry { width: 46%; }
+.entries col.c-today { width: 24%; }
+.entries col.c-read { width: 30%; }
+/* the proposed rows: the note's columns, scrolled sideways inside the panel on a phone */
+.proposed { min-width: calc(var(--spacing) * 240); }
+.proposed thead th { overflow-wrap: normal; }   /* a column's title breaks between words, never inside one */
+.proposed col.c-seq { width: 5%; }
+.proposed col.c-work { width: 6%; }
+.proposed col.c-vol, .proposed col.c-ch, .proposed col.c-first { width: 8%; }
+.proposed col.c-re { width: 7%; }
+.proposed col.c-pages { width: 9%; }
+.proposed col.c-ext { width: 18%; }
+.proposed col.c-note { width: 20%; }
+.proposed col.c-by { width: 11%; }
+.tally { min-width: calc(var(--spacing) * 80); }
+.tally col.c-what { width: 72%; }
+.tally col.c-n { width: 28%; }
+.calls { display: flex; flex-direction: column; gap: var(--spacing-gap-tight); }
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="head">
+    <div class="head-text">
+      <h1>An episode’s chapters as rows</h1>
+      <p class="sub">The design note RM78 on real episodes: the stored sentence, and the rows it would become</p>
+      <p class="note">The rows shown are a script’s reading of the stored words: a preview of the shape, not converted data. Nothing in the database has changed.</p>
+      <p class="note">Built <span id="built"></span> from a copy of the data read that day<span id="titles-note"></span></p>
+    </div>
+    <div class="switch" role="radiogroup" aria-label="Theme">
+      <label><input type="radio" name="theme" value="system" checked>System</label>
+      <label><input type="radio" name="theme" value="light">Light</label>
+      <label><input type="radio" name="theme" value="dark">Dark</label>
+    </div>
+  </header>
+
+  <section class="panel" aria-labelledby="h-how">
+    <h2 id="h-how">How the script reads an entry</h2>
+    <ul class="points">
+      <li>The sentence is split as today’s code splits it: a comma or a semicolon outside parentheses</li>
+      <li>A bare chapter or a range is <code>whole</code>; a range is one row a chapter</li>
+      <li>Page numbers fill pages: five pages or fewer is <code>few_pages</code>, more is <code>partially_adapted</code></li>
+      <li>Tail, sliver, scrap, glimpse or fragment is <code>few_pages</code></li>
+      <li>Condensed, abridged or shortened is <code>shortened</code></li>
+      <li>Half, part, most, bulk, rest, opening, end and the like are <code>partially_adapted</code></li>
+      <li>Grafted, pulled forward or moved is <code>moved_scene</code></li>
+      <li>Re-shown, recap or replay sets re-shown, with the first episode the words name, else the earliest earlier episode that lists the chapter</li>
+      <li>Flashback sets re-shown only where an earlier episode lists the chapter; else it is a first showing</li>
+      <li>Words that are not structure go to the note</li>
+      <li>What none of these settle needs a reading, shown as stored</li>
+    </ul>
+  </section>
+
+  <section class="panel" aria-labelledby="h-pick" id="pick-panel">
+    <h2 id="h-pick">Pick an episode</h2>
+    <div class="bar">
+      <input class="input" type="search" id="find" placeholder="Type a series" aria-label="Find a series" autocomplete="off">
+      <span class="select"><select id="series" aria-label="Series"></select><svg class="select-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg></span>
+      <span class="select"><select id="episode" aria-label="Episode"></select><svg class="select-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg></span>
+    </div>
+    <p class="note" id="find-note"></p>
+    <div class="group">
+      <h3>Ready cases</h3>
+      <div class="chips" role="group" aria-label="Ready cases" id="cases"></div>
+    </div>
+
+    <div class="part" aria-labelledby="h-today">
+      <h3 id="h-today">Today</h3>
+      <p class="note" id="where"></p>
+      <ul class="points" id="today"></ul>
+      <div class="scroll"><table class="table entries" id="entries"></table></div>
+    </div>
+
+    <div class="part" aria-labelledby="h-rows">
+      <h3 id="h-rows">Proposed: one row a chapter</h3>
+      <div class="scroll"><table class="table proposed" id="rows"></table></div>
+    </div>
+
+    <div class="part" aria-labelledby="h-back">
+      <h3 id="h-back">The sentence written back from the rows</h3>
+      <ul class="points" id="back"></ul>
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="h-counts">
+    <h2 id="h-counts">Across every list</h2>
+    <div class="scroll"><table class="table tally" id="counts"></table></div>
+    <h3>Why an entry needs a reading</h3>
+    <div class="scroll"><table class="table tally" id="whys"></table></div>
+  </section>
+
+  <section class="panel" aria-labelledby="h-calls">
+    <div class="head-text">
+      <h2 id="h-calls">My calls</h2>
+      <p class="note">The design note’s section 4. I answer in chat by number.</p>
+    </div>
+    <ol class="samples" id="calls"></ol>
+  </section>
+</main>
+<script>
+/*READING*/
+const DATA = /*DATA*/null;
+const $ = (id) => document.getElementById(id);
+const esc = (v) => String(v).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const DASH = '—';
+const n = (x) => Number(x).toLocaleString('en-US');
+// a cut by visible character, never by .slice on the string (kit pitfalls K46)
+const SEG = new Intl.Segmenter('en', { granularity: 'grapheme' });
+const cut = (s, k) => { const g = [...SEG.segment(s)].map((x) => x.segment); return g.length > k ? g.slice(0, k - 1).join('') + '…' : s; };
+const TODAY = { w: 'The whole chapter', p: 'A part', n: 'Nothing that finishes a chapter', x: 'Nothing at all' };
+const KIND = { abridged: 'Shortened', partial: 'Partially adapted', graft: 'Moved scene', recap: 'Recap of earlier episodes' };
+const EXTENT = { whole: 'The whole chapter', shortened: 'Shortened', partially_adapted: 'Partially adapted', few_pages: 'A few pages', moved_scene: 'Moved scene', reshown: 'Re-shown, how much not said' };
+const series = new Map(DATA.series.map((s) => [s.id, s]));
+const cache = new Map();
+// a series' lists read and settled once, as the build read them
+const readOf = (sid) => { if (!cache.has(sid)) cache.set(sid, settle(series.get(sid).eps.map((e) => ({ episode: e[0], entries: readList(e[4]) })))); return cache.get(sid); };
+const state = { sid: null, ep: null };
+
+function fillSeries(q) {
+  const words = q.trim().toLowerCase();
+  const hits = DATA.series.filter((s) => !words || s.title.toLowerCase().includes(words) || s.id.includes(words.replace(/\s+/g, '-')));
+  $('find-note').textContent = words ? (hits.length ? hits.length + (hits.length === 1 ? ' series matches' : ' series match') : 'No series matches') : DATA.series.length + ' series hold a list';
+  const list = hits.length ? hits : DATA.series;
+  if (!list.some((s) => s.id === state.sid) && hits.length) { state.sid = list[0].id; state.ep = series.get(state.sid).eps[0][0]; }
+  $('series').innerHTML = '<button><selectedcontent></selectedcontent></button>' + list.map((s) => '<option value="' + esc(s.id) + '"' + (s.id === state.sid ? ' selected' : '') + '>' + esc(cut(s.title, 40)) + ' (' + s.eps.length + ')</option>').join('');
+}
+function fillEpisodes() {
+  const s = series.get(state.sid);
+  $('episode').innerHTML = '<button><selectedcontent></selectedcontent></button>' + s.eps.map((e) => '<option value="' + e[0] + '"' + (e[0] === state.ep ? ' selected' : '') + '>Ep ' + e[0] + ' · ' + esc(cut(e[4], 24)) + '</option>').join('');
+}
+const rowCells = (r, by) => {
+  const pages = r.pages_from == null ? DASH : r.pages_to === r.pages_from ? 'p ' + r.pages_from : 'pp ' + r.pages_from + '-' + (r.pages_to ?? 'end');
+  return '<td class="table-num">' + r.seq + '</td><td>' + DASH + '</td><td class="table-num">' + (r.volume ?? DASH) + '</td><td class="table-num">' + r.chapter + '</td><td>' + (r.extent ? '<code>' + r.extent + '</code>' : DASH) + '</td><td>' + pages + '</td><td>' + (r.reshown ? 'Yes' : 'No') + '</td><td class="table-num">' + (r.first_episode ?? DASH) + '</td><td>' + (r.note ? esc(r.note) : DASH) + '</td><td>' + esc(by) + '</td>';
+};
+function draw() {
+  const s = series.get(state.sid), e = s.eps.find((x) => x[0] === state.ep) ?? s.eps[0];
+  state.ep = e[0];
+  const [ep, start, end, by, sentence, codes, notes] = e;
+  const entries = readOf(s.id).find((x) => x.episode === ep).entries;
+  $('where').textContent = s.title + ', episode ' + ep;
+  const today = ['Stored sentence: <code>' + esc(sentence) + '</code>', 'START: ' + (start ?? DASH), 'END: ' + (end ?? DASH), 'Written by: ' + esc(by)];
+  for (const [kind, ch] of notes) today.push('A note of kind ' + esc(KIND[kind] ? KIND[kind] + ' (' + kind + ')' : kind) + ': ' + (ch ? 'ch ' + esc(ch) : 'no chapters'));
+  $('today').innerHTML = today.map((t) => '<li class="said">' + t + '</li>').join('');
+  $('entries').innerHTML = '<colgroup><col class="c-entry"><col class="c-today"><col class="c-read"></colgroup><thead><tr><th scope="col">Entry as stored</th><th scope="col">Today’s reader</th><th scope="col">The script</th></tr></thead><tbody>'
+    + entries.map((en, i) => '<tr><td><code>' + esc(en.entry) + '</code></td><td>' + TODAY[codes[i]] + '</td><td>' + (en.status === 'reading' ? 'Needs a reading: ' + esc(en.why) : en.status === 'plain' ? 'Rows, no words' : 'Rows from its words') + '</td></tr>').join('') + '</tbody>';
+  const body = [];
+  for (const en of entries) {
+    if (en.status === 'reading') body.push('<tr><td class="table-num">' + DASH + '</td><td colspan="9"><code>' + esc(en.entry) + '</code> · Needs a reading</td></tr>');
+    else for (const r of en.rows) body.push('<tr>' + rowCells(r, by) + '</tr>');
+  }
+  $('rows').innerHTML = '<colgroup><col class="c-seq"><col class="c-work"><col class="c-vol"><col class="c-ch"><col class="c-ext"><col class="c-pages"><col class="c-re"><col class="c-first"><col class="c-note"><col class="c-by"></colgroup>'
+    + '<thead><tr><th scope="col" class="table-num">Seq</th><th scope="col">Work</th><th scope="col" class="table-num">Volume</th><th scope="col" class="table-num">Chapter</th><th scope="col">Extent</th><th scope="col">Pages</th><th scope="col">Re-shown</th><th scope="col" class="table-num">First episode</th><th scope="col">Note</th><th scope="col">Written by</th></tr></thead><tbody>' + body.join('') + '</tbody>';
+  const back = writeBack(entries), waiting = entries.filter((en) => en.status === 'reading').length;
+  $('back').innerHTML = ['As stored: <code>' + esc(sentence) + '</code>', 'From the rows: <code>' + esc(back) + '</code>', back === sentence ? 'The same words as stored' : 'Written in the rows’ own words', waiting ? waiting + (waiting === 1 ? ' entry still to be read is' : ' entries still to be read are') + ' written as stored' : 'Every entry is in the rows']
+    .map((t) => '<li class="said">' + t + '</li>').join('');
+  for (const b of $('cases').querySelectorAll('button')) b.setAttribute('aria-pressed', String(b.dataset.at === s.id + '/' + ep));
+  const hash = '#' + s.id + '/' + ep;
+  if (location.hash !== hash) history.replaceState(null, '', hash);
+}
+function pick(sid, ep) {
+  if (!series.has(sid)) return;
+  state.sid = sid; state.ep = ep ?? series.get(sid).eps[0][0];
+  $('find').value = '';
+  fillSeries(''); fillEpisodes(); draw();
+}
+function fromHash() { const m = location.hash.match(/^#([^/]+)\/(\d+(?:\.\d+)?)$/); if (m && series.has(m[1])) { pick(m[1], Number(m[2])); return true; } return false; }
+
+const c = DATA.counts;
+const tally = [
+  ['Lists', c.lists], ['Entries on them', c.entries],
+  ['Entries turned into rows with no words left over', c.plain],
+  ['Entries read from their words', c.read],
+  ...Object.entries(EXTENT).filter(([k]) => c.by[k]).map(([k, w]) => ['· ' + w, c.by[k]]),
+  ['· Of these, with words kept as a note', c.noted],
+  ['Entries that need a reading', c.reading],
+  ['Rows the lists become, entries still to read left out', c.rows],
+  ['Lists with every entry in rows', c.listsWhole],
+  ['Lists whose written-back sentence reads back to the same rows', c.roundTrip],
+];
+$('counts').innerHTML = '<colgroup><col class="c-what"><col class="c-n"></colgroup><tbody>' + tally.map(([w, k]) => '<tr><th scope="row">' + esc(w) + '</th><td class="table-num">' + n(k) + '</td></tr>').join('') + '</tbody>';
+$('whys').innerHTML = '<colgroup><col class="c-what"><col class="c-n"></colgroup><tbody>' + Object.entries(c.why).sort((a, b) => b[1] - a[1]).map(([w, k]) => '<tr><th scope="row">' + esc(w.charAt(0).toUpperCase() + w.slice(1)) + '</th><td class="table-num">' + n(k) + '</td></tr>').join('') + '</tbody>';
+$('cases').innerHTML = DATA.cases.map((x) => '<button type="button" class="chip" data-at="' + esc(x.at.join('/')) + '" aria-pressed="false">' + esc(x.label) + '</button>').join('');
+$('calls').innerHTML = DATA.calls.map((x, i) => '<li class="sample"><div class="sample-name"><h3>' + (i + 1) + '. ' + esc(x.q) + '</h3></div><div class="calls sample-text"><p>Recommended: ' + esc(x.rec) + '</p><p class="note">Or: ' + esc(x.or) + '</p><p><a href="#' + esc(x.at.join('/')) + '">See a case: ' + esc(x.label) + '</a>, ' + esc(x.see) + '</p></div></li>').join('');
+$('built').textContent = DATA.built;
+if (!DATA.titles) $('titles-note').textContent = '; series titles are written from their ids, since the copy holds none';
+$('find').addEventListener('input', () => { fillSeries($('find').value); fillEpisodes(); draw(); });
+$('series').addEventListener('change', () => { state.sid = $('series').value; state.ep = series.get(state.sid).eps[0][0]; fillEpisodes(); draw(); });
+$('episode').addEventListener('change', () => { state.ep = Number($('episode').value); draw(); });
+$('cases').addEventListener('click', (ev) => { const b = ev.target.closest('button'); if (!b) return; const [sid, ep] = b.dataset.at.split('/'); pick(sid, Number(ep)); });
+window.addEventListener('hashchange', () => { if (fromHash()) $('pick-panel').scrollIntoView(); });
+if (!fromHash()) pick(DATA.cases.find((x) => x.label.startsWith('My Hero')).at[0], DATA.cases.find((x) => x.label.startsWith('My Hero')).at[1]);
+</script>
+</body>
+</html>
