@@ -51,7 +51,7 @@ for (const q of LABEL_QUESTIONS) {
 const OUTSIDE_AT = new Map(OUTSIDE.filter((o) => !o.joinedBy).map((o) => [at(o.table, o.column, o.key ?? null), o]));
 const JOINED = OUTSIDE.filter((o) => o.joinedBy);
 
-/** what the map of 2026-12-13 says for a stored word, read by its table and column */
+/** what the map of the baseline (2026-12-14) says for a stored word, read by its table and column */
 export function resolveStored(table: StoredTable | string, column: string, value: string | null | undefined): Resolved {
   const v = value ?? null;
   const hits = HITS.get(at(table, column, v));

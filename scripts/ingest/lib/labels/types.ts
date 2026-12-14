@@ -1,7 +1,8 @@
 // The shape of the labels registry (RM58 wave 4b stage 1): the one home for the
 // words that classify an episode, a series and a related work. A REGISTRY, not an
 // enum, as lib/rulings/source-kinds.ts is: one declarative record a question, its
-// values the words Sean settled on 2026-12-13, and every stored word that lands on
+// values the words Sean settled on 2026-12-13 (moved on his answers to the label calls of
+// 2026-12-14, stage 2a), and every stored word that lands on
 // a value today named with its real table and column (S29: a stored key is kept
 // apart from its label, and an old key is read as the new one by one function).
 // Pure: no database import, so the app can read the same records the writers do (P2).
@@ -22,8 +23,9 @@ export type StoredTable =
 /** who moves a stored word onto its label: a rule, a look by a person, or a fix of a wrong value */
 export type Who = 'rule' | 'look' | 'fix';
 
-/** where a value was agreed: on the labels page, or in one of the numbered calls */
-export type AgreedAt = 'labels page' | `call ${number}`;
+/** where a value was agreed: on the labels page, in one of the numbered calls of the evaluation, or in one of the
+ * label calls of 2026-12-14 (W2 to W19: docs/restructure/2026-12-12-rm58/page5/words.py) */
+export type AgreedAt = 'labels page' | `call ${number}` | `W${number}`;
 
 /** a stored word that lands on a value today */
 export type StoredWord = {

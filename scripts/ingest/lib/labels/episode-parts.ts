@@ -1,7 +1,7 @@
 // The labels of the block "Each part of an episode" (RM58 wave 4b stage 1; the words are Sean's,
 // settled 2026-12-13 on the labels page and in the calls that followed it).
 // One record a question. A word is added, renamed or retired here, in its record;
-// labels.test.ts holds the records to the frozen baseline in ./baseline/2026-12-13/.
+// labels.test.ts holds the records to the frozen baseline in ./baseline/2026-12-14/.
 // Pure: no database import (P2).
 import type { LabelQuestion } from './types';
 
@@ -19,7 +19,7 @@ export const EPISODE_PARTS: LabelQuestion[] = [
       { key: 'the_source', label: 'The source', means: 'The manga or novel the series adapts', status: 'agreed', agreedAt: 'labels page',
         stored: [],
       },
-      { key: 'same_story_other_series', label: 'Same story, other series', means: 'A sequel or prequel manga of the same story', status: 'in_use', agreedAt: 'labels page',
+      { key: 'same_story_other_series', label: 'Same story, other series', means: 'Another manga on this series\' reading chain, as my chain map names it', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'episode_annotations', column: 'kind', key: 'chain_source', who: 'rule' },
         ],
@@ -38,6 +38,7 @@ export const EPISODE_PARTS: LabelQuestion[] = [
       { key: 'recap_of_earlier_episodes', label: 'Recap of earlier episodes', means: 'Footage or events already shown', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'episode_annotations', column: 'kind', key: 'recap', who: 'rule', how: 'Each is also read once: is the whole episode a recap' },
+          { table: 'episode_annotations', column: 'kind', key: 'divergence', who: 'look', how: 'A recap inside a canon or mixed episode' },
         ],
       },
     ],
@@ -98,7 +99,7 @@ export const EPISODE_PARTS: LabelQuestion[] = [
           { table: 'episode_annotations', column: 'kind', key: 'abridged', who: 'rule' },
         ],
       },
-      { key: 'part_of_the_chapter', label: 'Part of the chapter', means: 'Only some of its pages', status: 'in_use', agreedAt: 'labels page',
+      { key: 'partially_adapted', label: 'Partially adapted', means: 'Only part of the chapter, or of the chapters, it covers', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'episode_annotations', column: 'kind', key: 'partial', who: 'rule' },
         ],
@@ -113,12 +114,12 @@ export const EPISODE_PARTS: LabelQuestion[] = [
           { table: 'episode_annotations', column: 'kind', key: 'divergence', who: 'look', how: '430 on a canon episode, 282 on a filler one, 133 on a mixed one. The type alone cannot say which' },
         ],
       },
-      { key: 'loosely_follows', label: 'Loosely follows', means: 'The arc\'s shape, and no actual scene', status: 'in_use', agreedAt: 'labels page',
+      { key: 'loosely_follows', label: 'Loosely follows', means: 'Echoes the arc\'s shape, a beat or an outcome, and adapts no scene', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'episode_annotations', column: 'kind', key: 'loose_parallel', who: 'rule' },
         ],
       },
-      { key: 'moved_scene', label: 'Moved scene', means: 'A scene from another chapter, placed here', status: 'in_use', agreedAt: 'labels page',
+      { key: 'moved_scene', label: 'Moved scene', means: 'A scene or a bonus chapter from elsewhere in the source, placed here', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'episode_annotations', column: 'kind', key: 'graft', who: 'rule' },
         ],
@@ -140,7 +141,7 @@ export const EPISODE_PARTS: LabelQuestion[] = [
       { key: 'main_story', label: 'Main story', means: 'Ordinary main-story material', status: 'agreed', agreedAt: 'labels page',
         stored: [],
       },
-      { key: 'side_story', label: 'Side story', means: 'Outside the main line: skipping it loses nothing', status: 'in_use', agreedAt: 'labels page',
+      { key: 'side_story', label: 'Side story', means: 'From the source, outside the main line: a one-shot, an extra chapter', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'episode_annotations', column: 'kind', key: 'side_story', who: 'rule', how: 'Moves from a note to its own answer' },
         ],
