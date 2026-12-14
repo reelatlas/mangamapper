@@ -1033,3 +1033,46 @@ list before the pipeline words them; the sketch's copy lacks the chapters of Sho
 on an episode not mapped was taken as replacing today's estimate and is drawn so.
 
 **Resume.** My go on the plan and its two answers.
+
+### The continue point, a flashback in the cell, and a jump across episodes not mapped (2026-12-13, my twelfth note)
+
+**My words.** On the cost of the cell rule: "that is okay and actually logical and makes sense even if it adds some
+more info i think this will be the most consistent logic for our users". On a jump of more than 100 chapters: "a
+jump more than 100 chapters wont be a skip -- we still want to make sure that for Ch adapted we include both --
+but also dont we have rules on flashbacks too, and when to make sure to include? i gues in one piece if it does
+include significant stuff from Ch 1 that is not a flashback and not already covered, we would include it as Ch
+adapated and since its over 100 chapters no skip -- but if Ch1 is purely flashback and already material seen,
+then by our rules does that mean we do not include it as Ch 1 adapted because its a flashback we already saw? if
+its new material we want to make sure its included". On "Manga fully adapted" only where nothing was left out:
+"yes that makes sense to me". On Bleach 32: "in the case where we do not have the data fully mapped, then i guess
+it makes sense to not claim a skip -- but when we have it mapped, if ch 89 was the last canon adapted, then
+whatever is the next canon if there is a skip we'd include it -- but ya when not mapped i think that makes the
+most sense for now, and we'd definitely on the back end want to tag it to make sure we get data mapped for the
+series to rule on it".
+
+**Ruled by this note.**
+
+- **The cell rule stands with its cost** (an episode that goes back for an old chapter explains all between)
+- **A jump of more than 100 chapters inside a cell is no skip**, and both chapters stay in the cell
+- **"Manga fully adapted" only where no chapter was left out**
+- **No skip is claimed across episodes not mapped;** once they are mapped the skip is claimed as anywhere. Such a
+  jump is tagged so the series is mapped (RM74's second group, 226 stretches)
+- **A flashback, as my rules already have it:** material already seen, shown again, is a piece in the note and
+  never in "Ch adapted"; material shown for the first time is adapted, wherever the anime places it
+
+**What the session read** (`page6/scripts/far-back.ts`, a rough count on the pipeline's index):
+
+- **One Piece 504 stores "1, 589" bare**, with no note of any kind. Chapter 1 was first adapted in episode 4
+  ("1, 8"). Nothing stored says whether 504 shows it again or shows a part of it for the first time, so the
+  pipeline reads it as adapted
+- **86 rows hold, as adapted, a chapter more than five below their START.** 75 such chapters no earlier episode
+  had adapted (first shown there: The 100 Girlfriends 35's 79). 46 an earlier episode had already adapted, a
+  second showing; 11 of the 46 sit on an episode noted Out of order, Moved scene or Recap, and 35 have nothing
+  that says why (One Piece 9, Blue Exorcist 4, Inuyasha 4, The Seven Deadly Sins 3, Hell's Paradise 3, Hunter x
+  Hunter 3, Beastars 3)
+
+**Put to me.** A census class for a second showing with nothing that says why, each ruled through the data
+cycle as a piece (out of the cell) or a first showing (it stays); One Piece's nine go with its 23 in RM74's first
+wave. My go on the plan, and on that wave.
+
+**Resume.** My go.
