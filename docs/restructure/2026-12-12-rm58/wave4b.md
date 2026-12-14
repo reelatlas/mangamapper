@@ -617,3 +617,78 @@ known), 9 (the out-of-order flag), 11 (the last episode's line). And how One Pie
 a thirteenth point: an episode that starts past unread chapters skips them, the same as one that jumps inside.
 
 **Resume.** My answers to 7, 8, 9, 11 and 13. Then the amendment and the prototype.
+
+### The continue point, a filler holds no point, and four still open (2026-12-13, my sixth note)
+
+**My words.** On One Piece: "the notes 'from ep 425' is not exactly clear -- i think when its all filler and no
+canon, we would not have a "Continue at" because the user would just see the previous episode that was canon to
+find where they should continue, i think it gets confusing if we start hving continues from filler episodes
+right?" On the format: "okay yes lets apply that rule then". On 7: "i think its actually better to leave a hyphen
+or emdash or empty state to make it scanabble and easy if we have a word like none then its a bit of extra
+processing to read and not easily scanabble when huge list of filler -- if its a filler episode users ar enot
+trying to see what to read next they will either undestand it does not follow an arc and watch cause its filler,
+or will skip entirely -- if its mixed or has any canon or source then it matters -- so however we can accrurately
+label this in our data shape i think is a good aproach". On 8: "yes that makes sense when we dont know the data
+then cant make a mapping, however in these cases didnt we also think it was a good idea to have it mapped against
+the data we have and that is known? rather than try to account for something else? So if our data does not show
+whether it was adapted or not, then we assume it was not right? also can you edxplain this more clearly im a
+little confused on this and do you have other examples or can make this example more clear? -- and if we need a
+series mapped we should map it and prioritie it right?" On 9: "sorry i need to rethink this one, do you have a
+stragegy here? can you propose some ideas then i will better evalute and share my thoughts". On 11: "11 is good".
+On 13: "can you show me examples of this may be mapped out then i will help give better feedback".
+
+**Ruled by this note.**
+
+- **A filler episode shows no "Continue at"**, and no "From ep 425" note: the reader looks at the canon row before
+  it. Its cells are an empty state, never a word like "none"
+- **The list's format:** a pair is written out and a run of three or more takes the hyphen ("34, 40, 41";
+  "50, 80-88, 90, 91, 95-99"), for chapters and for episodes
+- **11, the last episode's line**, as shown: "Last episode · manga runs to ch 324", "Last episode · manga
+  ongoing", and "Manga fully adapted" with no number
+
+**What the session read for the open four** (`page5/scripts/open-points.ts`, the pipeline's own index and walk on
+the pulled rows; the tests for "may hold" and "a jump" are the session's own, so the counts are rough):
+
+- **7. Why an episode holds no chapters**, on the 216 mapped series: 2,392 are filler; 2,389 are canon or mixed
+  with nothing stored (134 series: Detective Conan 497, Bleach 117, Boruto 77, Naruto 70, Kuroko's Basketball 66,
+  Ranma 1/2 60, Naruto Shippuden 59, Sailor Moon 54, Food Wars 53); 37 are canon or mixed and ruled position-less
+  (`A44`: a cover-page story, a side story with no chapter number); 78 are canon or mixed with a note on what
+  they adapt. The reason can be worked out from what is stored (the type, the `A44` map, the notes): no new
+  stored value. `A44` says today that such a row's display carries the previous position forward
+- **8. A point that lands behind unmapped episodes.** 718 points land at or below the furthest chapter reached.
+  On 41 of them, on 12 series, the chapter the point lands on sits in the stretch an earlier unmapped canon or
+  mixed episode may hold (above the last END before that episode, below the next START after it): Detective
+  Conan 20, Tougen Anki 8, Naruto Shippuden 3 (112, 119, 120), one each on nine more. 123 unmapped episodes
+  stand behind the 41. Kenichi 55 adapts 106 to 109 (its list says "the exact chapters the 2006 TV series skipped
+  between our eps 39-40"); 40 to 50 are canon with nothing stored, so the walk says 110 while the anime has
+  reached 172. Of the 206 skips inside an episode that no later episode fills, none has a later unmapped episode
+  in whose stretch the skipped chapter falls: the earlier "87 of 198" counted any later unmapped episode
+- **9. How far out of order a series runs**, as the share of its mapped episodes that start below the furthest
+  chapter reached (179 series with five or more mapped): none on 96; up to 5% on 26; 5 to 10% on 19; 10 to 20%
+  on 16; 20 to 35% on 7; 35 to 50% on 7; over half on 8 (Sket Dance 81%, Miss Kobayashi's Dragon Maid 81%, Hayate
+  the Combat Butler 74%, Space Adventure Cobra 58%, Gintama 54%, Heaven's Lost Property 54%, Detective School Q
+  53%, Cells at Work 53%). Food Wars 13%, Reborn 17%, Naruto Shippuden 11%, My Hero Academia 4%, One Piece 0%.
+  After Sket Dance 21 (chapter 39) the furthest chapter reached is 66 and 22 chapters below it are unread
+- **13. The count of 777 was too high.** 248 of those were rows that store an END alone, with no START and no
+  list, which say nothing of where the episode began. Counted without them: 538 jumps; 229 with an unmapped
+  canon or mixed episode between the two (Bleach 27 ends on 89, 28 to 31 hold nothing, 32 starts at 98); 309
+  with none between (100 leave one chapter, 122 two to five, 87 six or more), of which a later episode fills
+  121. The Apothecary Diaries 25 "40-41", 26 "43", 27 "44-45": 42 is never adapted. The 100 Girlfriends 18
+  "35-36", 19 "38-39" (37, adapted in 24), 22 "45-46" (44, never), 23 "48-49" (47, never), 24 "50, 37"
+
+**Put to me** (recommendations, the session's):
+
+- **7.** Three reasons, each with its own empty state: filler, both cells blank; canon or mixed not mapped, a
+  dash in both; canon or mixed with no chapter number, blank with the note saying what it adapts. That last one
+  changes `A44`'s sentence on carrying the position forward
+- **8.** My rule stands (a chapter no mapped episode shows counts as not adapted) except on those 41 rows, where
+  an unmapped episode sits exactly where the answer would be: no number, "Ep 40-50 not mapped yet", and those
+  123 episodes mapped first
+- **9.** Three ideas: A, every row keeps its number and a long list of unread chapters becomes a count; B, a
+  series where over half the episodes go back shows "Out of order" and no number on its rows; C, on such a series
+  the number becomes the furthest chapter reached. The session recommends B
+- **13.** An episode that starts past unread chapters skips them, as one that jumps inside does (The Apothecary
+  Diaries 26: "Continue at 42 · Skips ch 42, not adapted in later ep"); with an unmapped episode between, no
+  skip is claimed
+
+**Resume.** My answers to 7, 8, 9 and 13. Then the amendment and the prototype.
