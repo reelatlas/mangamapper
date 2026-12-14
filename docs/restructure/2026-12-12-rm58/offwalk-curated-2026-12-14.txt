@@ -1,0 +1,54 @@
+continue_offwalk_curated: 53   [queue]
+   bleach: ep 153→ch262 curated continue 257 [hole] — the walk says 262 [open] — Skips ch 257-261, not adapted until ep 156-158 · Ch 262 partially adapted
+   bleach: ep 161→ch270 curated continue 267 [hole] — the walk says 270 [open] — Skips ch 266-268: 266, 268 previously adapted in ep 155, 160; 267 not adapted in later ep · Ch 270 partially adapted
+   naruto-shippuden: ep 120→ch244 curated continue 282 [walk] — the walk says 245 [default] (END + 1, nothing stored) — 
+   naruto-shippuden: ep 199→ch457 curated continue 458 [walk] — the walk says 457 [open] — Ch 457 partially adapted
+   naruto-shippuden: ep 211→ch481 curated continue 482 [walk] — the walk says 481 [open] — Ch 481 partially adapted
+   naruto-shippuden: ep 213→ch482 curated continue 482 [open] — the walk says 483 [default] (END + 1, nothing stored) — 
+   naruto-shippuden: ep 243→ch493 curated continue 494 [walk] — the walk says 493 [open] — Ch 493 partially adapted
+   naruto-shippuden: ep 302→ch558 curated continue 559 [walk] — the walk says 558 [open] — Ch 558 partially adapted
+   eyeshield-21: ep 23→ch60 curated continue 54 [hole] — the walk says 61 [default] — Skips ch 50-52, 54-57: 54, 57 not adapted until ep 43; 50-52, 55, 56 not adapted in later ep
+   eyeshield-21: ep 31→ch81 curated continue 79 [hole] — the walk says 82 [default] — Skips ch 79, not adapted until ep 32
+   welcome-to-demon-school-iruma-kun: ep 63→ch145 curated continue 143 [hole] — the walk says 145 [open] — Skips ch 141, 143, 144: 143, 144 not adapted until ep 64; 141 not adapted in later ep · Ch 145 partially adapted
+   my-hero-academia: ep 36→ch67 curated continue 65 [hole] — the walk says 67 [open] — Skips ch 65, not adapted in later ep · Ch 67 partially adapted
+   naruto: ep 108→ch177 curated continue 178 [walk] — the walk says 181 [walk] — Ch 178-180 previously adapted in ep 100
+   saint-seiya-knights-of-the-zodiac: ep 100→ch48 curated continue 47 [hole] — the walk says 48 [open] — Skips ch 47, not adapted in later ep · Ch 48 partially adapted
+   golden-kamuy: ep 46→ch232 curated continue 228 [hole] — the walk says 232 [open] — Skips ch 228, not adapted in later ep · Ch 232 partially adapted
+   toriko: ep 23→ch65 curated continue 64 [hole] — the walk says 65 [open] — Skips ch 64, not adapted in later ep · Ch 65 partially adapted
+   toriko: ep 96→ch171 curated continue 170 [hole] — the walk says 171 [open] — Skips ch 170, not adapted in later ep · Ch 171 partially adapted
+   toriko: ep 108→ch188 curated continue 187 [hole] — the walk says 188 [open] — Skips ch 187, not adapted in later ep · Ch 188 partially adapted
+   toriko: ep 109→ch190 curated continue 189 [hole] — the walk says 190 [open] — Skips ch 189, not adapted in later ep · Ch 190 partially adapted
+   toriko: ep 133→ch220 curated continue 219 [hole] — the walk says 220 [open] — Skips ch 219, not adapted in later ep · Ch 220 partially adapted
+   fist-of-the-north-star: ep 12→ch23 curated continue 21 [hole] — the walk says 23 [open] — Skips ch 21, 22, not adapted in later ep · Ch 23 partially adapted
+   tokyo-ghoul-re: ep 18→ch118 curated continue 101 [hole] — the walk says 118 [open] — Skips ch 101, 102, 104, 113, 115, 116: 102 previously adapted in ep 17; 101, 104, 113, 115, 116 not adapted in later ep · Ch 118 partially a
+   tokyo-ghoul-re: ep 20→ch144 curated continue 140 [hole] — the walk says 145 [default] — Skips ch 140-142, not adapted in later ep
+   reborn: ep 73→ch55 curated continue 43 [hole] — the walk says 61 [walk] — Skips ch 23-54: 23-42, 48-54 previously adapted in ep 6, 8, 11-19, 29-32, 39, 67-69, 71; 43-47 not adapted in later ep · Ch 56-60 previously
+   hunter-x-hunter: ep 41→ch62 curated continue 57 [hole] — the walk says 62 [open] — Skips ch 57-59, not adapted until ep 43, 44 · Ch 62 partially adapted
+   hunter-x-hunter: ep 79→ch145 curated continue 143 [hole] — the walk says 146 [default] — Skips ch 143, not adapted until ep 80
+   d-gray-man: ep 2→ch7 curated continue 3 [hole] — the walk says 8 [default] — Skips ch 3, 4, not adapted until ep 6, 7
+   sailor-moon: ep 167→ch44 curated continue 41 [hole] — the walk says 44 [open] — Skips ch 39-43: 39, 40, 43 previously adapted in ep 128, 143, 158; 41, 42 not adapted in later ep · Ch 44 partially adapted
+   sailor-moon: ep 168→ch49 curated continue 45 [hole] — the walk says 50 [default] — Skips ch 45-47: 46 previously adapted in ep 158; 45, 47 not adapted in later ep
+   hajime-no-ippo-the-fighting: ep 101→ch415 curated continue 399 [hole] — the walk says 416 [default] (END + 1, nothing stored) — 
+   detective-conan: ep 510→ch638 curated continue 625 [hole] — the walk says 638 [open] — Ch 638 partially adapted
+   detective-conan: ep 585→ch712 curated continue 709 [hole] — the walk says 713 [default] (END + 1, nothing stored) — 
+   dagashi-kashi: ep 21→ch119 curated continue 118 [hole] — the walk says 120 [default] — Skips ch 118, not adapted in later ep
+   dagashi-kashi: ep 22→ch123 curated continue 122 [hole] — the walk says 123 [open] — Skips ch 121, 122: 121 previously adapted in ep 20; 122 not adapted in later ep · Ch 123 partially adapted
+   hayate-the-combat-butler: ep 21→ch25 curated continue 12 [hole] — the walk says 26 [default] (END + 1, nothing stored) — 
+   hayate-the-combat-butler: ep 49→ch128 curated continue 105 [hole] — the walk says 130 [walk] — Ch 129 previously adapted in ep 42
+   sket-dance: ep 31→ch96 curated continue 73 [hole] — the walk says 97 [default] (END + 1, nothing stored) — 
+   vampire-knight: ep 5→ch7 curated continue 6 [hole] — the walk says 7 [open] — Skips ch 6, not adapted in later ep · Ch 7 partially adapted
+   that-time-i-got-reincarnated-as-a-slime: ep 28→ch56 curated continue 55 [hole] — the walk says 56 [open] — Skips vol 46-52, 55: 46-52 previously adapted in ep 20-23; 55 not adapted until ep 30 · Vol 56 partially adapted
+   gantz: ep 2→ch10 curated continue 5 [hole] — the walk says 10 [open] — Skips ch 5-9, not adapted in later ep · Ch 10 partially adapted
+   gantz: ep 9→ch34 curated continue 32 [hole] — the walk says 34 [open] — Skips ch 32, 33, not adapted in later ep · Ch 34 partially adapted
+   gantz: ep 10→ch38 curated continue 35 [hole] — the walk says 38 [open] — Skips ch 35-37, not adapted in later ep · Ch 38 partially adapted
+   gantz: ep 15→ch59 curated continue 56 [hole] — the walk says 59 [open] — Skips ch 56-58, not adapted in later ep · Ch 59 partially adapted
+   gantz: ep 16→ch62 curated continue 60 [hole] — the walk says 62 [open] — Skips ch 60, 61, not adapted in later ep · Ch 62 partially adapted
+   gantz: ep 17→ch64 curated continue 63 [hole] — the walk says 64 [open] — Skips ch 63, not adapted in later ep · Ch 64 partially adapted
+   gantz: ep 18→ch68 curated continue 65 [hole] — the walk says 68 [open] — Skips ch 65-67, not adapted in later ep · Ch 68 partially adapted
+   gantz: ep 19→ch74 curated continue 69 [hole] — the walk says 74 [open] — Skips ch 69-73, not adapted in later ep · Ch 74 partially adapted
+   gantz: ep 20→ch80 curated continue 75 [hole] — the walk says 80 [open] — Skips ch 75-79, not adapted in later ep · Ch 80 partially adapted
+   gantz: ep 21→ch90 curated continue 81 [post_series] — the walk says 91 [post_series] — Skips ch 81-89, not adapted in later ep
+   kinnikuman: ep 3→ch6 curated continue 2 [hole] — the walk says 8 [walk] — Skips ch 2-5: 3-5 previously adapted in ep 1, 2; 2 not adapted in later ep · Ch 7 previously adapted in ep 1
+   masamune-kun-s-revenge: ep 12→ch29 curated continue 28 [post_series] — the walk says 30 [post_series] — Skips ch 28, not adapted in later ep
+   shadows-house: ep 5→ch24 curated continue 21 [hole] — the walk says 24 [open] — Skips ch 21-23, not adapted in later ep · Ch 24 partially adapted
+   shadows-house: ep 17→ch60 curated continue 58 [hole] — the walk says 60 [open] — Skips ch 58, 59, not adapted in later ep · Ch 60 partially adapted

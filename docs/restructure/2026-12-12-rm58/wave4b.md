@@ -1348,3 +1348,27 @@ their terms. Each checks real series by name, quotes the terms on automated read
 Their claims on price and terms are checked before I am shown a list.
 
 **Resume.** The dive's reports; then the checked list for me, the scorecard, and RM78's design note.
+
+### The 53 hand-set points, sorted, and the label calls still open (2026-12-14, a new session)
+
+**My question.** "what are the 53 set points and label calls? and anything else we need to address before moving
+forward".
+
+**The 53** (`continue_offwalk_curated`, read from the live data 2026-12-14, read only; every row, the stored value
+first: `offwalk-curated-2026-12-14.txt`). Each is an episode whose continue point was set by hand under the rule
+before 2026-12-13 (after a skip, point back at the first skipped chapter) and frozen, so the healer that applied
+my forward rule to 2,985 rows left it alone. 26 series; stored kinds: `hole` 44, `walk` 6, `post_series` 2, `open` 1.
+
+| group | rows | what the forward rule gives | the session's recommendation |
+|---|---|---|---|
+| The skip is now in the note | 40 | the point moves forward to the episode's last chapter or the one after, and the note names each skipped chapter and what became of it (Bleach 153: 257 → 262, "Skips ch 257-261, not adapted until ep 156-158 · Ch 262 partially adapted") | convert, dry run first |
+| The last chapter is partially adapted | 5 | the point stays on that chapter (Naruto Shippuden 199: 458 → 457) | convert; four are Naruto Shippuden's, ruled 2026-12-12 (RM65) and held |
+| The chapters between were adapted earlier | 2 | the point steps past them (Naruto 108: 178 → 181; Hayate 49: 105 → 130) | convert |
+| No note: the stored lists show no skip | 6 | the plain next chapter (Sket Dance 31: 73 → 97; Hayate 21: 12 → 26; Hajime no Ippo 101: 399 → 416; Detective Conan 585: 709 → 713; Naruto Shippuden 213: 482 → 483; Naruto Shippuden 120: 282 → 245) | not converted blind: either a skip is missing from our lists or the hand-set point is wrong. Shippuden 120 waits for batch 25's wave (episodes 1 to 31); 213 is ruled (RM65); the other four are a research row each |
+
+Nothing is changed. The conversion is `convert-curated-continues.ts`, a series at a time, its dry run put to me.
+
+**The label calls.** The state line said nineteen. Four closed with my continue rulings of 2026-12-13 (this file,
+"The continue point, said once", item 6): W1, W16, W17, W18. One was overtaken by my words of 2026-12-14: W4's
+"Part adapted" is "Partially adapted". **Open: fourteen, W2, W3, W5 to W15 and W19**, on
+https://claude.ai/artifact/CAJjUAHK9ARAWJ9dFZfpB2. Stage 2 waits on them.
