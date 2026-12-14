@@ -1515,3 +1515,15 @@ complete on 2026-08-24: a repair of one row, with a dry run, if I say so.
 **What the brief got wrong.** A fresh worktree has none of the ignored files a gate needs (the kit's lesson of
 2026-11-30, held and not acted on a second time): the brief gave no way to `.env`. And the design's table named
 rows by their action word, where six of them had no sentence to copy: a brief names each edit, not a class of rows.
+
+**The builder's fixes are in** (2026-12-14, the same agent, 13 more calls): `4774545f` and `6e48095f`, each after
+the full gate; the branch is pushed as `rm58-stage2a`. The script now holds 71 edits: the six lines the design
+asked for (the five Berserk positions land on "A fan wiki", a value the registry already had; `manual` on a
+chapter position lands on Researched alone), `divergence` 842 + 3, `publishing` 71 with nothing moved to None, a
+test that every line's parts add up (all 119 do), one shared date for the test and the generator, and Outlaw
+Star's ruling registered (`docs/rulings.md`, 2,834 rulings). Left for the merge, the session's: `divergence`'s
+line of three figures still adds to 845; `manual` on a continue point still says "As on the chapter position";
+no stored word lands on Derived now, where two lines' words say "Certainty: Derived" (`afg`, `mu`): each is
+read again when the twelve sentences are mine. Then the fixes get their own blind read, the merge runs through
+the gate with the real `.env`, the bundles are rebuilt and read for a change (`P3`: `source-kinds.ts` is in
+four), and the census is read on the live data.
