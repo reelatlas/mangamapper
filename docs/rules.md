@@ -75,7 +75,7 @@
 - `C8` AFG continue-from is reading guidance, not the frontier — aka `continue-from is guidance`, `continue-from-is-guidance`, `sanity band`, `40-chapter band`, `three-numbers model`
 - `C9` Default continue = anchor end + 1 (superseded by C2) *(superseded)* — aka `continue-reading points`, `end+1 default`, `default continue = end + 1`, `apply-continue-points`
 
-**T — Typing & taxonomy** (31)
+**T — Typing & taxonomy** (32)
 - `T1` Episode-type vocabulary: four stored tokens — aka `four tokens`, `AFL class map`, `CLASS_TO_TYPE`, `episodes.type vocabulary`, `type_corrections allowed types`
 - `T2` Episode-type semantics (Sean 2026-08-25) — aka `episode-type semantics`, `Sean's vocabulary`, `typing vocabulary`, `filler = zero canon`, `consensus-canon`, `mixed = canon AND non-canon`
 - `T3` Filler = outside both canons (b17 D3 form) *(superseded)* — aka `b17 D3`, `outside both canons`, `b17 D3 form`
@@ -107,6 +107,7 @@
 - `T29` The format axis: derived, stored, never a type — aka `format axis`, `episodes.format`, `FORMAT_OVERRIDES`, `heal-format`, `format_missing`, `episode_without_component`, `watch_order_kind_missing`, `D-11`, `tv ova special movie recap`
 - `T30` Standing on a parallel series: from the outline or not — aka `parallel standing`, `from the outline or not`, `the timelines model`, `timeline D`, `studio padding`, `the story test`, `load-bearing test`, `B vs D proxy`, `anime-only telling`, `arc_row_conflict`, `DBS standing`
 - `T31` No-instrument shape: originals enter, publish by ruling — aka `no-instrument shape`, `the no-instrument shape`, `the no-instrument family`, `originals`, `no instrument`, `newIp`, `new IP`, `the partition`, `source families`, `OTHER_SOURCES`, `other family`, `airing-other`, `popular-other`, `upcoming-other`, `isNoInstrumentSource`, `seedRelationHold`
+- `T32` Discontinued: a source that stopped without an ending — aka `Discontinued`, `discontinued`, `source status Discontinued`, `stopped without an ending`, `SOURCE_STATUS_OVERRIDES`, `ruled source status`, `mangaStatusFor`, `heal-source-status`, `the ten-year line`
 
 **N — Numbering, counts & chapter spaces** (32)
 - `N1` Episode-floor invariant — aka `episode-floor invariant`, `episode floor`, `floor rule`, `EXTRAS_ADOPTED`
@@ -1402,16 +1403,17 @@ AniList's ADAPTATION edge is directionless. A source=ORIGINAL anime never claims
 
 ### T22 · manga_status vocabulary and the 'anime_only' homonym
 
-series.manga_status maps the attached publication's AniList status — RELEASING → publishing, FINISHED → finished, HIATUS → hiatus, NOT_YET_RELEASED → publishing, CANCELLED → finished, unknown → publishing — and is 'none' when no source publication is attached (T4.1, 2026-08-26: the 'anime_only' homonym is retired; 'none' = 'no source publication to compare against'). The vocabulary lives in lib/rulings/source-kinds.ts (MANGA_STATUS_MAP / mangaStatusOf) and both writers call it. hasSource / hasInstrument derive from the SOURCE KIND alone (T25), never from manga_status; manga_status only says whether the attached publication is still running.
+series.manga_status maps the attached publication's AniList status — RELEASING → publishing, FINISHED → finished, HIATUS → hiatus, NOT_YET_RELEASED → publishing, CANCELLED → finished, unknown → publishing — and is 'none' when no source publication is attached (T4.1, 2026-08-26: the 'anime_only' homonym is retired; 'none' = 'no source publication to compare against'). The vocabulary lives in lib/rulings/source-kinds.ts (MANGA_STATUS_VALUES; AniList's word read by MANGA_STATUS_MAP / mangaStatusOf), and both writers store it through mangaStatusFor, which holds a ruled status over AniList's (T32); no AniList status maps to 'discontinued'. hasSource / hasInstrument derive from the SOURCE KIND alone (T25), never from manga_status; manga_status only says whether the attached publication is still running.
 
 *Why:* The homonym is T4.0 D-12 (renamed in the same session as the badge strings). chain.ts#aggregate's inline map lacks CANCELLED → finished (DRIFT-LIST §C). The hasSource predicate is inlined in buildMapping and both audits (census bucket no_source, not an outcome check) and — with manga_status dropped — in AnimeCard/usePositionLookup: a series with source_type manga but manga_status anime_only renders differently in card and mapping (DRIFT-LIST §C 'hasSource').
 
 - ruled session 2026-08-22 (lib/resolve.ts MANGA_STATUS_MAP / resolveSeries; assemble.ts buildMapping hasSource)
 - layer **both**
-- enforced: [lib/rulings/source-kinds.ts#mangaStatusOf](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/resolve.ts#resolveSeries](../scripts/ingest/lib/resolve.ts) · [lib/chain.ts#aggregate](../scripts/ingest/lib/chain.ts) · [supabase/migrations/20260826000000_source_kinds.sql](../supabase/migrations/20260826000000_source_kinds.sql)
+- enforced: [lib/rulings/source-kinds.ts#mangaStatusOf](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/rulings/source-kinds.ts#MANGA_STATUS_VALUES](../scripts/ingest/lib/rulings/source-kinds.ts) · [supabase/migrations/20261214120000_manga_status_discontinued.sql](../supabase/migrations/20261214120000_manga_status_discontinued.sql) · [lib/resolve.ts#resolveSeries](../scripts/ingest/lib/resolve.ts) · [lib/chain.ts#aggregate](../scripts/ingest/lib/chain.ts) · [supabase/migrations/20260826000000_source_kinds.sql](../supabase/migrations/20260826000000_source_kinds.sql)
 - **audit: none — automation backlog**
 - aliases: manga_status vocabulary, MANGA_STATUS_MAP, manga_status 'anime_only', hasSource, anime_only homonym
-- see: T19, T20, T21, T17
+- retired wording (P38): “(MANGA_STATUS_MAP / mangaStatusOf) and both writers call it”
+- see: T19, T20, T21, T17, T32
 
 ### T23 · Format is orthogonal to canon standing
 
@@ -1541,6 +1543,20 @@ A series whose source has no instrument to map — a studio original, a visual n
 - witnesses: kill-la-kill, puella-magi-madoka-magica, digimon-beatbreak (anilist 188388, deferred at C1 2026-09-06)
 - aliases: no-instrument shape, the no-instrument shape, the no-instrument family, originals, no instrument, newIp, new IP, the partition, source families, OTHER_SOURCES, other family, airing-other, popular-other, upcoming-other, isNoInstrumentSource, seedRelationHold
 - see: T25, P39, G52, G60, I42, I13, I44
+
+### T32 · Discontinued: a source that stopped without an ending
+
+A source that stopped without an ending is Discontinued (stored 'discontinued'), never Finished and never on Hiatus: its author or publisher said it is over, or nothing has come out in ten years. No AniList status maps to it (T22's MANGA_STATUS_MAP is unchanged), so it is stored only by a ruling: SOURCE_STATUS_OVERRIDES in lib/rulings/source-kinds.ts holds a series' source status, any value of the vocabulary, where its outside record is wrong, each entry with its reason. Every writer stores manga_status through mangaStatusFor, which holds the ruling over AniList's word and fails closed on a ruled value outside the vocabulary (the series' write is refused, never defaulted); heal-source-status asserts the map over standing rows; a stored status that is not the map's is a ruling_violation. The ten-year line is not yet read by a script: no stored column holds a date for a source's latest chapter, so a series it would move is listed by research, for my eye, before it moves (P6).
+
+*Why:* Sean 2026-12-14, on Outlaw Star: 'for outlaw star its been what 20+ years? isnt it finished or?' and 'i think discontinued works better'. The research (docs/restructure/2026-12-12-rm58/outlaw-star-status-2026-12-14.json) found its manga ran 1996 to 1999 in Ultra Jump, 21 chapters, 3 volumes, four chapters never collected and no ending drawn; the Japanese sources call it 休載 (hiatus), never 完結 (concluded), and nothing has come out in 27 years. AniList 37438 reads RELEASING, an unfilled record (no end date, no counts), and the AniList refresh would write it back, so the value must be held at the manual tier (P8). The ten-year line also catches long official hiatuses (NANA): each is listed for my eye before it moves.
+
+- ruled Sean 2026-12-14 (docs/PLAN.md RM79; docs/restructure/2026-12-12-rm58/wave4b.md (Stage 2b, piece C))
+- layer **writer**
+- enforced: [lib/rulings/source-kinds.ts#SOURCE_STATUS_OVERRIDES](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/rulings/source-kinds.ts#mangaStatusFor](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/rulings/source-kinds.ts#sourceStatusDrift](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/resolve.ts#resolveSeries](../scripts/ingest/lib/resolve.ts) · [lib/chain.ts#aggregate](../scripts/ingest/lib/chain.ts) · [heal-source-status.ts](../scripts/ingest/heal-source-status.ts) · [audit-ui-truth.ts#ruling_violation](../scripts/ingest/audit-ui-truth.ts) · [lib/labels/series.ts#discontinued](../scripts/ingest/lib/labels/series.ts) · [supabase/migrations/20261214120000_manga_status_discontinued.sql](../supabase/migrations/20261214120000_manga_status_discontinued.sql)
+- audit: `ruling_violation`
+- witnesses: outlaw-star
+- aliases: Discontinued, discontinued, source status Discontinued, stopped without an ending, SOURCE_STATUS_OVERRIDES, ruled source status, mangaStatusFor, heal-source-status, the ten-year line
+- see: T22, T25, G41, P8, P6
 
 ## N — Numbering, counts & chapter spaces
 
@@ -4807,6 +4823,8 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - deriveWatchPosition → `I45`
 - direction of travel → `P30`
 - disagreement handling → `R17`
+- discontinued → `T32`
+- Discontinued → `T32`
 - discovery → `I42`
 - discovery_new_since_sitting → `I42`
 - discovery_ruled_unbuilt → `I42`
@@ -5006,6 +5024,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - hasSource → `T22`
 - hasSource vs hasInstrument → `T25`
 - heal-format → `T29`
+- heal-source-status → `T32`
 - heal-structure → `I39`
 - heal-volume-boundaries → `V2`
 - healer roster → `P20`
@@ -5127,6 +5146,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - manga-status cross-check → `G41`
 - MangaDex bridge → `I6`
 - MangaDex-bridge-only identity → `I6`
+- mangaStatusFor → `T32`
 - manual grid → `G59`
 - MANUAL_EXCLUDE → `I11`
 - mapping_mode loose → `A40`
@@ -5421,6 +5441,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - ruled manga link → `I40`
 - ruled NULL air date → `G53`
 - ruled reorder exemption → `A41`
+- ruled source status → `T32`
 - ruled splits stay split → `I20`
 - ruled structure → `I39`
 - ruled titles → `G53`
@@ -5534,6 +5555,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - source numbering translation → `N11`
 - source relation → `I40`
 - source spaces → `N12`
+- source status Discontinued → `T32`
 - source suppressions → `G26`
 - source typing → `T20`
 - SOURCE_CHAINS → `I41`
@@ -5544,6 +5566,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - source_relation → `I40`
 - source_relation_missing → `I40`
 - SOURCE_RELATION_OVERRIDES → `I40`
+- SOURCE_STATUS_OVERRIDES → `T32`
 - source_type derivation → `T20`
 - source_type vocabulary → `T20`
 - SOURCE_TYPE_OVERRIDES → `T25`
@@ -5588,6 +5611,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - stitcher ownership → `I34`
 - stolen slug → `I14`
 - stop and list → `A48`
+- stopped without an ending → `T32`
 - straddled chapter → `C1`
 - strict episode-cell parse → `G20`
 - structural hash → `G58`
@@ -5687,6 +5711,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - the standing goal → `P30`
 - the START clause → `A18`
 - the story test → `T30`
+- the ten-year line → `T32`
 - the three layers → `I45`
 - the timelines model → `T30`
 - the tombstone ledger → `P40`
@@ -5807,6 +5832,6 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 
 ## Scoreboard
 
-- rules: 295 (live 280, planned 7, superseded 8)
+- rules: 296 (live 281, planned 7, superseded 8)
 - live data rules with no audit class (the automation backlog): 80
-- by layer: writer 151 · display 23 · both 35 · process 86
+- by layer: writer 152 · display 23 · both 35 · process 86

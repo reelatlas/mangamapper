@@ -467,14 +467,18 @@ export const RULES: Rule[] = [
     family: 'T',
     title: "manga_status vocabulary and the 'anime_only' homonym",
     statement:
-      "series.manga_status maps the attached publication's AniList status — RELEASING → publishing, FINISHED → finished, HIATUS → hiatus, NOT_YET_RELEASED → publishing, CANCELLED → finished, unknown → publishing — and is 'none' when no source publication is attached (T4.1, 2026-08-26: the 'anime_only' homonym is retired; 'none' = 'no source publication to compare against'). The vocabulary lives in lib/rulings/source-kinds.ts (MANGA_STATUS_MAP / mangaStatusOf) and both writers call it. hasSource / hasInstrument derive from the SOURCE KIND alone (T25), never from manga_status; manga_status only says whether the attached publication is still running.",
+      "series.manga_status maps the attached publication's AniList status — RELEASING → publishing, FINISHED → finished, HIATUS → hiatus, NOT_YET_RELEASED → publishing, CANCELLED → finished, unknown → publishing — and is 'none' when no source publication is attached (T4.1, 2026-08-26: the 'anime_only' homonym is retired; 'none' = 'no source publication to compare against'). The vocabulary lives in lib/rulings/source-kinds.ts (MANGA_STATUS_VALUES; AniList's word read by MANGA_STATUS_MAP / mangaStatusOf), and both writers store it through mangaStatusFor, which holds a ruled status over AniList's (T32); no AniList status maps to 'discontinued'. hasSource / hasInstrument derive from the SOURCE KIND alone (T25), never from manga_status; manga_status only says whether the attached publication is still running.",
     why:
       "The homonym is T4.0 D-12 (renamed in the same session as the badge strings). chain.ts#aggregate's inline map lacks CANCELLED → finished (DRIFT-LIST §C). The hasSource predicate is inlined in buildMapping and both audits (census bucket no_source, not an outcome check) and — with manga_status dropped — in AnimeCard/usePositionLookup: a series with source_type manga but manga_status anime_only renders differently in card and mapping (DRIFT-LIST §C 'hasSource').",
+    retiredPhrases: ['(MANGA_STATUS_MAP / mangaStatusOf) and both writers call it'],
+    amendedOn: ['2026-12-14'],
     ruledBy: 'session',
     ruledOn: '2026-08-22',
     origin: 'lib/resolve.ts MANGA_STATUS_MAP / resolveSeries; assemble.ts buildMapping hasSource',
     enforcement: [
       { path: 'scripts/ingest/lib/rulings/source-kinds.ts', symbol: 'mangaStatusOf' },
+      { path: 'scripts/ingest/lib/rulings/source-kinds.ts', symbol: 'MANGA_STATUS_VALUES' },
+      { path: 'supabase/migrations/20261214120000_manga_status_discontinued.sql' },
       { path: 'scripts/ingest/lib/resolve.ts', symbol: 'resolveSeries' },
       { path: 'scripts/ingest/lib/chain.ts', symbol: 'aggregate' },
       { path: 'supabase/migrations/20260826000000_source_kinds.sql' },
@@ -482,7 +486,7 @@ export const RULES: Rule[] = [
     layer: 'both',
     auditClass: [],
     status: 'live',
-    see: ['T19', 'T20', 'T21', 'T17'],
+    see: ['T19', 'T20', 'T21', 'T17', 'T32'],
   },
   {
     id: 'T23',
@@ -729,5 +733,34 @@ export const RULES: Rule[] = [
     witnesses: ['kill-la-kill', 'puella-magi-madoka-magica', 'digimon-beatbreak (anilist 188388, deferred at C1 2026-09-06)'],
     status: 'live',
     see: ['T25', 'P39', 'G52', 'G60', 'I42', 'I13', 'I44'],
+  },
+  {
+    id: 'T32',
+    aliases: ['Discontinued', 'discontinued', 'source status Discontinued', 'stopped without an ending', 'SOURCE_STATUS_OVERRIDES', 'ruled source status', 'mangaStatusFor', 'heal-source-status', 'the ten-year line'],
+    family: 'T',
+    title: 'Discontinued: a source that stopped without an ending',
+    statement:
+      "A source that stopped without an ending is Discontinued (stored 'discontinued'), never Finished and never on Hiatus: its author or publisher said it is over, or nothing has come out in ten years. No AniList status maps to it (T22's MANGA_STATUS_MAP is unchanged), so it is stored only by a ruling: SOURCE_STATUS_OVERRIDES in lib/rulings/source-kinds.ts holds a series' source status, any value of the vocabulary, where its outside record is wrong, each entry with its reason. Every writer stores manga_status through mangaStatusFor, which holds the ruling over AniList's word and fails closed on a ruled value outside the vocabulary (the series' write is refused, never defaulted); heal-source-status asserts the map over standing rows; a stored status that is not the map's is a ruling_violation. The ten-year line is not yet read by a script: no stored column holds a date for a source's latest chapter, so a series it would move is listed by research, for my eye, before it moves (P6).",
+    why:
+      "Sean 2026-12-14, on Outlaw Star: 'for outlaw star its been what 20+ years? isnt it finished or?' and 'i think discontinued works better'. The research (docs/restructure/2026-12-12-rm58/outlaw-star-status-2026-12-14.json) found its manga ran 1996 to 1999 in Ultra Jump, 21 chapters, 3 volumes, four chapters never collected and no ending drawn; the Japanese sources call it 休載 (hiatus), never 完結 (concluded), and nothing has come out in 27 years. AniList 37438 reads RELEASING, an unfilled record (no end date, no counts), and the AniList refresh would write it back, so the value must be held at the manual tier (P8). The ten-year line also catches long official hiatuses (NANA): each is listed for my eye before it moves.",
+    ruledBy: 'Sean',
+    ruledOn: '2026-12-14',
+    origin: 'docs/PLAN.md RM79; docs/restructure/2026-12-12-rm58/wave4b.md (Stage 2b, piece C)',
+    enforcement: [
+      { path: 'scripts/ingest/lib/rulings/source-kinds.ts', symbol: 'SOURCE_STATUS_OVERRIDES' },
+      { path: 'scripts/ingest/lib/rulings/source-kinds.ts', symbol: 'mangaStatusFor' },
+      { path: 'scripts/ingest/lib/rulings/source-kinds.ts', symbol: 'sourceStatusDrift' },
+      { path: 'scripts/ingest/lib/resolve.ts', symbol: 'resolveSeries' },
+      { path: 'scripts/ingest/lib/chain.ts', symbol: 'aggregate' },
+      { path: 'scripts/ingest/heal-source-status.ts' },
+      { path: 'scripts/ingest/audit-ui-truth.ts', symbol: 'ruling_violation' },
+      { path: 'scripts/ingest/lib/labels/series.ts', symbol: 'discontinued' },
+      { path: 'supabase/migrations/20261214120000_manga_status_discontinued.sql' },
+    ],
+    layer: 'writer',
+    auditClass: ['ruling_violation'],
+    witnesses: ['outlaw-star'],
+    status: 'live',
+    see: ['T22', 'T25', 'G41', 'P8', 'P6'],
   },
 ];
