@@ -575,3 +575,45 @@ line; the design note before stage 2.
 
 **Resume.** My answers to the twelve. Then the `C` rules' amendment, before and after, for my yes, and the
 prototype.
+
+### The continue point, eight of the twelve answered (2026-12-13, my fifth note)
+
+**My answers, in my words.** 1 "agree" (35 on the skipping episode). 2 "yes agree -- and question on formatting
+is it better practice to do 34, 40, 41 and save the hypen for when its more than 1 episode gaps, for example 50,
+80-88, 90, 91, 95-99 or what do you think here?" (the column from the stored list). 3 "yes agree" (a tail stays
+out of the column). 4 "yes show by default we can modify later as we start to see how it looks in the UI if we
+want" (the pieces). 5 "yes agree" ("Partially adapted" as the one word). 6 "yes agree" (the case is not shown on
+a row). 10 "yes agree" ("Chapters not adapted" as the list's heading). 12 "okay if you think this is best for our
+strategy then yes agree" (one design note before stage 2). On my clarification of the fourth note: "when our ch
+adpated column already specifies the ch adapted, we dont need to repeat it in our note unless we are refercining
+something that cannot be undrstood by just looking at the ch column alone". "the food wars flows and looks really
+good".
+
+**Asked to be explained with examples, so open:** 7 (an episode with no position), 8 (where the point is not
+known), 9 (the out-of-order flag), 11 (the last episode's line). And how One Piece reads.
+
+**What the session read for them**, this time with the pipeline's own walk run on the pulled rows
+(`page5/scripts/walk-series.ts`):
+
+- **One Piece 422 to 433.** 426 to 429 are filler, with no position; 430 is canon and holds none; 425 lists 528
+  and 530, 431 lists 530, 432 lists 530-531, so chapter 530 is spread over three episodes
+- **Naruto Shippuden 117 to 123.** 118 ends on 352; 119 and 120 adapt chapters 239 to 244 (Kakashi Gaiden, an
+  earlier part of the manga, each with a moved-scene note); 121 opens at 353. 120 stores 282, frozen as
+  hand-set; the walk says 245, a chapter no mapped episode holds, since of episodes 1 to 34 only 32 has a
+  position. The series holds 214 positions on 275 canon and mixed episodes
+- **Sket Dance 17 to 30.** The points run 52, 55, 47, 67, 40, 41, 41, 42, 45; 19 lists "46, 64" and skips twelve
+  chapters
+- **"Out of order" is a label I already agreed**, on an episode: stored `rearranged`, "The source's events in
+  another order", 1,081 notes on 122 series (Gintama 73, Sket Dance 30, Food Wars 16). The series flag is a
+  roll-up of it, not a new idea. `loose` (`A40`) is something else: reserved for adaptations that cannot be
+  tracked, 10 series
+- **A jump between two episodes is no skip under today's rule.** The pipeline's `hole` is a jump inside one
+  episode. 777 times, on 159 series, an episode starts past the furthest chapter reached and leaves chapters no
+  episode so far has finished (The Apothecary Diaries 25 ends on 41 and 26 starts at 43); 329 have an unmapped
+  canon or mixed episode between the two, 448 have none, and a later episode fills 125 of those
+  (`page5/scripts/between-episodes.ts`, a rough count on the pipeline's own index)
+
+**Put to me.** 7, 8, 9 and 11 with their examples; the list's format (a run of three or more takes the hyphen);
+a thirteenth point: an episode that starts past unread chapters skips them, the same as one that jumps inside.
+
+**Resume.** My answers to 7, 8, 9, 11 and 13. Then the amendment and the prototype.
