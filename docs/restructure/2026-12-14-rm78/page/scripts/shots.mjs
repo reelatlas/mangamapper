@@ -18,19 +18,30 @@ for (const [w, h] of [[1440, 900], [390, 844]]) {
     const errors = []
     page.on('pageerror', (e) => errors.push(String(e)))
     page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()) })
-    await page.goto(url + (theme === 'dark' ? '#a-certain-scientific-railgun/12' : '#naruto-shippuden/162'))
+    await page.goto(url + (theme === 'dark' ? '#a-certain-scientific-railgun--12' : '#naruto-shippuden--162'))
     await page.locator(`input[name="theme"][value="${theme}"]`).check()
     await page.mouse.move(0, 0)   // the pointer off every control, so no hover is shot
     await page.waitForTimeout(300)
     const total = await page.evaluate(() => document.documentElement.scrollHeight)
     const wide = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)
+    const boxes = await page.evaluate(() => [...document.querySelectorAll('.scroll')].filter((b) => b.offsetParent && b.scrollWidth > b.clientWidth).length)
     const fields = await page.evaluate(() => [...document.querySelectorAll('input.input, select')].map((f) => parseFloat(getComputedStyle(f).fontSize)))
     await page.screenshot({ path: `${out}/rm78-${w}-${theme}.png`, fullPage: true })
     await page.locator('#pick-panel').screenshot({ path: `${out}/rm78-${w}-${theme}-episode.png` })
-    console.log(w, theme, 'height', total, 'sideways overflow', wide, 'field font sizes', fields.join(','), 'errors', errors.length, errors.slice(0, 2).join(' | '))
-    if (wide > 0 || errors.length || (w === 390 && fields.some((f) => f < 16))) bad++
+    console.log(w, theme, 'height', total, 'sideways overflow', wide, 'boxes that scroll sideways', boxes, 'field font sizes', fields.join(','), 'errors', errors.length, errors.slice(0, 2).join(' | '))
+    if (wide > 0 || (w === 390 && boxes) || errors.length || (w === 390 && fields.some((f) => f < 16))) bad++
     await ctx.close()
   }
+}
+// One Piece 504 at 390: a bare chapter an earlier episode also lists
+{
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, reducedMotion: 'reduce', hasTouch: true, isMobile: true })
+  const page = await ctx.newPage()
+  await page.goto(url + '#one-piece--504')
+  await page.waitForTimeout(300)
+  await page.locator('#pick-panel').screenshot({ path: `${out}/rm78-390-light-one-piece-504.png` })
+  console.log('one piece 504 block:', (await page.locator('#stack li').first().innerText()).replace(/\n/g, ' / '))
+  await ctx.close()
 }
 // the probe
 const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true })

@@ -13,11 +13,12 @@ const L = (n: string) => { const p = `${D}/${n}.jsonl`; if (!existsSync(p)) { co
 const anchors = L('anchors'), seriesRows = L('series'), ann = L('ann'), touch = L('entry-touch');
 const stop = (why: string) => { console.error(why); process.exit(1); };
 
-// a series' title: the stored one where the pull holds it; else its id written as words (today's pull has no titles)
+// a series' title: series.jsonl's own where the pull holds it, else titles.jsonl's in the data dir, else its id as words
 const SMALL = new Set(['a', 'an', 'the', 'of', 'to', 'in', 'on', 'and', 'or', 'no', 'wa', 'ga', 'wo', 'de', 'ni', 'with', 'who', 'is', 'at', 'for', 'from']);
 const meta = new Map(seriesRows.map((s: any) => [s.id, s]));
-const titleOf = (id: string) => meta.get(id)?.title ?? id.split('-').map((w, i) => (i > 0 && SMALL.has(w) ? w : w.charAt(0).toUpperCase() + w.slice(1))).join(' ');
-const hasTitles = seriesRows.some((s: any) => s.title);
+const titles = new Map<string, string>(existsSync(`${D}/titles.jsonl`) ? L('titles').map((t: any) => [t.id, t.title]) : []);
+const realTitle = (id: string): string | undefined => meta.get(id)?.title ?? titles.get(id);
+const titleOf = (id: string) => realTitle(id) ?? id.split('-').map((w, i) => (i > 0 && SMALL.has(w) ? w : w.charAt(0).toUpperCase() + w.slice(1))).join(' ');
 
 // today's reader, an entry at a time, in the order reader-touch.ts wrote it: anchors in file order, entries in list order
 const TOUCH: Record<string, string> = { whole: 'w', part: 'p', never: 'n', nothing: 'x' };
@@ -44,9 +45,10 @@ if (ti !== touch.length) stop(`entry-touch.jsonl holds ${touch.length} entries, 
 
 // every list read and settled, series by series, as the page reads them
 const series = [...bySeries.entries()].map(([id, eps]) => ({ id, title: titleOf(id), eps: eps.sort((x, y) => x[0] - y[0]) })).sort((x, y) => x.title.localeCompare(y.title));
+const hasTitles = series.every((s) => realTitle(s.id) != null);
 const read = new Map<string, any[]>();
 for (const s of series) read.set(s.id, settle(s.eps.map((e: any[]) => ({ episode: e[0], entries: readList(e[4]) }))));
-const c = { lists: 0, entries: 0, plain: 0, read: 0, reading: 0, rows: 0, noted: 0, listsWhole: 0, roundTrip: 0, by: {} as Record<string, number>, why: {} as Record<string, number>, shapes: {} as Record<string, number> };
+const c = { lists: 0, entries: 0, plain: 0, read: 0, reading: 0, rows: 0, noted: 0, listsWhole: 0, roundTrip: 0, by: {} as Record<string, number>, also: { rows: 0, before: 0, near: 0, far: 0 }, why: {} as Record<string, number>, shapes: {} as Record<string, number> };
 for (const s of series) for (const ep of read.get(s.id)!) {
   c.lists++;
   if (ep.entries.every((en: any) => en.status !== 'reading')) c.listsWhole++;
@@ -57,6 +59,7 @@ for (const s of series) for (const ep of read.get(s.id)!) {
     c.shapes[shapeOf(en.entry)] = (c.shapes[shapeOf(en.entry)] ?? 0) + 1;
     c[en.status as 'plain' | 'read' | 'reading']++;
     c.rows += en.rows.length;
+    for (const r of en.rows) if (r.also != null) { const d = ep.episode - r.also; c.also.rows++; c.also[d === 1 ? 'before' : d < 10 ? 'near' : 'far']++; }
     if (en.status === 'read') { const x = entryExtent(en)!; c.by[x] = (c.by[x] ?? 0) + 1; if (en.rows.some((r: any) => r.note)) c.noted++; }
     if (en.status === 'reading') c.why[en.why] = (c.why[en.why] ?? 0) + 1;
   }
@@ -80,27 +83,43 @@ cases.push({ label: 'Railgun: Level Upper main story', at: railgun });
 const twoStretch = holding('599 (pp. 2, 4-19)') ?? stop('no list holds "599 (pp. 2, 4-19)"');
 cases.push({ label: 'A chapter in two page ranges', at: twoStretch });
 
-// call 4: a chapter of a series whose every row is a moved scene or a few pages
-let only: any = null;
-for (const s of series) {
-  if (only) break;
+// my calls' cases: each from a different series where the data allows, the long-running series first
+const LONG = ['one-piece', 'naruto-shippuden', 'my-hero-academia', 'bleach', 'hunter-x-hunter-2011', 'hunter-x-hunter'];
+const ordered = [...series].sort((x, y) => (LONG.includes(x.id) ? LONG.indexOf(x.id) : 99) - (LONG.includes(y.id) ? LONG.indexOf(y.id) : 99));
+const used = new Set<string>();
+const caseWhere = (f: (es: any[], ep: any, sid: string) => any) => {
+  for (const pass of [0, 1]) for (const s of ordered) {
+    if (pass === 0 && used.has(s.id)) continue;
+    for (const ep of read.get(s.id)!) { const hit = f(ep.entries, ep, s.id); if (hit) { used.add(s.id); return { at: [s.id, ep.episode], hit }; } }
+  }
+  return null;
+};
+// a chapter whose every row in its series is a moved scene or a few pages, found series by series
+const piecesOnly = (sid: string) => {
   const seen = new Map<number, { kinds: Set<string>; eps: number[] }>();
-  for (const ep of read.get(s.id)!) for (const en of ep.entries) for (const r of en.rows) { if (r.reshown) continue; const v = seen.get(r.chapter) ?? { kinds: new Set(), eps: [] }; v.kinds.add(r.extent); v.eps.push(ep.episode); seen.set(r.chapter, v); }
-  for (const [ch, v] of seen) if ([...v.kinds].every((k) => k === 'few_pages' || k === 'moved_scene') && Number.isInteger(ch)) { only = { at: [s.id, v.eps[0]], ch, eps: [...new Set(v.eps)] }; break; }
-}
-if (!only) stop('no chapter shown only as moved scenes or a few pages');
-const mixedCase = firstWhere((_s, _e, es) => es.some((en: any) => en.status === 'plain') && es.some((en: any) => en.status === 'read' && en.rows.some((r: any) => r.extent === 'partially_adapted' && r.pages_from == null)));
-const reshownCase = firstWhere((_s, _e, es) => es.some((en: any) => en.rows.some((r: any) => r.reshown && r.first_episode != null)));
-const tail = holding('25 (tail pages)'), volume = holding('v1 ch 3 (from the respawn)');
-if (!mixedCase || !reshownCase || !tail || !volume) stop('a call has no case');
+  for (const ep of read.get(sid)!) for (const en of ep.entries) for (const r of en.rows) { if (r.reshown) continue; const v = seen.get(r.chapter) ?? { kinds: new Set(), eps: [] }; v.kinds.add(r.extent); v.eps.push(ep.episode); seen.set(r.chapter, v); }
+  for (const [ch, v] of seen) if (Number.isInteger(ch) && [...v.kinds].every((k) => k === 'few_pages' || k === 'moved_scene')) return { ch, eps: [...new Set(v.eps)] };
+  return null;
+};
+const pieceMemo = new Map<string, any>();
+const pieceOf = (sid: string) => { if (!pieceMemo.has(sid)) pieceMemo.set(sid, piecesOnly(sid)); return pieceMemo.get(sid); };
+// the most constrained first, so each takes a series of its own
+const volumeCase = caseWhere((es) => es.some((en: any) => /^v(?:ol\.?|olume)?\s*\d/i.test(en.entry) && en.status !== 'reading'));
+const onlyCase = caseWhere((_es, ep, sid) => { const p = pieceOf(sid); return p && p.eps[0] === ep.episode ? p : null; });
+const reshownCase = caseWhere((es) => es.some((en: any) => en.rows.some((r: any) => r.reshown && r.first_episode != null)));
+const tailCase = caseWhere((es) => es.some((en: any) => en.status === 'read' && /\btail\b/i.test(en.entry) && en.rows.some((r: any) => r.extent === 'few_pages' && r.pages_from == null)));
+const mixedCase = caseWhere((es) => es.some((en: any) => en.status === 'plain') && es.some((en: any) => en.status === 'read' && en.rows.some((r: any) => r.extent === 'partially_adapted' && r.pages_from == null)));
+const readingCase = caseWhere((es) => es.some((en: any) => en.status === 'reading' && en.why === 'no word says how much of the chapter'));
+if (!volumeCase || !onlyCase || !reshownCase || !tailCase || !mixedCase || !readingCase) stop('a call has no case');
+const worded = c.read + c.reading;
 const label = (a: any) => `${titleOf(a[0])} ep ${a[1]}`;
 const calls = [
-  { q: 'The word for the whole chapter', rec: '“Whole chapter”, shown as the bare number, never as a tag', or: '“As written”, which the labels page uses for how faithful a part is', at: mixedCase, see: 'whole chapters beside a part' },
-  { q: 'A few pages at an episode’s edge: its own kind, or a part with its pages?', rec: 'Its own kind, “A few pages”: five pages or fewer, owned by the neighboring episode (A10, A47 today)', or: 'Partially adapted with pages, and no page numbers means a real part', at: tail, see: 'a tail with no page numbers' },
-  { q: 'The word for material shown again', rec: '“Re-shown”, with the line “First adapted in ep N”', or: '“Second showing” (the census’s word today), or “Recap” (which also names an episode’s format)', at: reshownCase, see: 'a re-shown row with its first episode' },
-  { q: 'A chapter only ever shown as moved scenes or a few pages', rec: 'Never finished; listed with the chapters not adapted, with a note naming the episodes that show a piece', or: 'Finished by the last episode that shows any of it', at: only.at, see: `ch ${only.ch}, shown only in pieces (ep ${only.eps.join(', ')})` },
-  { q: `The reading of the ${(c.read + c.reading).toLocaleString('en-US')} worded entries (step 3)`, rec: 'Agents read each entry from its own words, no outside source; a checker reads a sample of every kind; an entry the words do not settle is a research row. About 1.5 million agent tokens', or: 'A script’s best guess for all, and research only where the dry run moves a point', at: railgun, see: 'an entry this script cannot settle' },
-  { q: 'The order: rows first, the source’s chapter list second', rec: 'As the steps have it; the Media Arts Database needs its own way in and its own card', or: 'Both tables in one migration, the list empty until it is filled', at: volume, see: 'a list numbered by volume' },
+  { q: 'The word for the whole chapter', rec: '“Whole chapter”, shown as the bare number, never as a tag', or: '“As written”, which the labels page uses for how faithful a part is', at: mixedCase.at, see: 'whole chapters beside a part' },
+  { q: 'A few pages at an episode’s edge: its own kind, or a part with its pages?', rec: 'Its own kind, “A few pages”: five pages or fewer, owned by the neighboring episode (A10, A47 today)', or: 'Partially adapted with pages, and no page numbers means a real part', at: tailCase.at, see: 'a tail with no page numbers' },
+  { q: 'The word for material shown again', rec: '“Re-shown”, with the line “First adapted in ep N”', or: '“Second showing” (the census’s word today), or “Recap” (which also names an episode’s format)', at: reshownCase.at, see: 'a re-shown row with its first episode' },
+  { q: 'A chapter only ever shown as moved scenes or a few pages', rec: 'Never finished; listed with the chapters not adapted, with a note naming the episodes that show a piece', or: 'Finished by the last episode that shows any of it', at: onlyCase.at, see: `ch ${onlyCase.hit.ch}, shown only in pieces (ep ${onlyCase.hit.eps.join(', ')})` },
+  { q: `The reading of the ${worded.toLocaleString('en-US')} entries that carry words (step 3)`, rec: 'Agents read each entry from its own words, no outside source; a checker reads a sample of every kind; an entry the words do not settle is a research row. About 1.5 million agent tokens', or: 'A script’s best guess for all, and research only where the dry run moves a point', at: readingCase.at, see: 'an entry this script cannot settle' },
+  { q: 'The order: rows first, the source’s chapter list second', rec: 'As the steps have it; the Media Arts Database needs its own way in and its own card', or: 'Both tables in one migration, the list empty until it is filled', at: volumeCase.at, see: 'a list numbered by volume' },
 ].map((x) => ({ ...x, label: label(x.at) }));
 
 const template = readFileSync(join(HERE, '..', 'template.html'), 'utf8');
@@ -112,4 +131,5 @@ const script = page.slice(page.indexOf('<script>') + 8, page.lastIndexOf('</scri
 try { new Function(script); } catch (e) { stop(`the page's script does not parse: ${e}`); }   // kit pitfalls K68
 writeFileSync(join(HERE, '..', 'index.html'), page);
 console.log(`index.html ${Buffer.byteLength(page)} bytes before the page kit | ${series.length} series, ${c.lists} lists, ${c.entries} entries | plain ${c.plain}, read with words ${c.read} (${JSON.stringify(c.by)}), with a note ${c.noted}, need a reading ${c.reading} | rows ${c.rows} | lists read whole ${c.listsWhole}, round trip ${c.roundTrip} | why ${JSON.stringify(c.why)} | shapes ${JSON.stringify(c.shapes)}`);
+console.log(`also in ${JSON.stringify(c.also)} | calls ${calls.map((x) => x.label).join(' | ')} | titles ${hasTitles}`);
 console.log(`cases ${cases.map((x) => `${x.label} = ${x.at.join(' ')}`).join(' | ')} | calls ${calls.map((x) => x.label).join(' | ')}`);

@@ -8,8 +8,8 @@
 //   a bare chapter or a range is `whole`
 //   page numbers fill the pages; five pages or fewer is `few_pages`, more is `partially_adapted`
 //   tail, sliver, scrap, glimpse, fragment, a few pages: `few_pages`
-//   condensed, abridged, compressed, shortened: `shortened`
-//   half, part, partial, most, bulk, rest, remainder, opening, start, end, continued and the like: `partially_adapted`
+//   condensed, abridged, compressed, shortened, most, bulk, majority, main events: `shortened` (my ruling, 2026-12-14)
+//   half, part, partial, rest, remainder, opening, start, end, continued and the like: `partially_adapted`
 //   grafted, pulled forward, moved, out of order: `moved_scene`
 //   re-shown, recap, replay, second showing, previously adapted: re-shown, its first episode the one the words name,
 //   else the earliest earlier episode whose list holds the chapter
@@ -41,8 +41,9 @@ export function shapeOf(e) { for (const [k, , rx] of SHAPES) if (rx.test(e)) ret
 const W = {
   moved: /\b(graft(?:ed)?|pulled(?: forward)?|pulls?|moved|transplanted|out[- ]of[- ]order|lifted forward)\b/,
   few: /\b(tail|sliver|scraps?|glimpse|fragments?|a few pages|few pages|one page|1-page|a page|1 panel|one panel)\b/,
-  shortened: /\b(condensed|abridged|compressed|shortened|summari[sz]ed)\b/,
-  partial: /\b(half|halves|part|partial(?:ly)?|most|bulk|rest|remainder|remaining|majority|opening|start|beginning|ending|end|conclusion|cont|continued|continuation|portion|split|beats|only)\b|\b(?:first|last|final|closing)\s+(?:pages?|part|scenes?)\b|\b1\/2\b/,
+  // my ruling of 2026-12-14 (the design note's words): most of the chapter or its main events, cuts and all
+  shortened: /\b(condensed|abridged|compressed|shortened|summari[sz]ed|most|bulk|majority|main events)\b/,
+  partial: /\b(half|halves|part|partial(?:ly)?|rest|remainder|remaining|opening|start|beginning|ending|end|conclusion|cont|continued|continuation|portion|split|beats|only)\b|\b(?:first|last|final|closing)\s+(?:pages?|part|scenes?)\b|\b1\/2\b/,
   whole: /\b(in full|whole|complete|entire|full chapter)\b/,
   reshown: /\b(re-?shown|recap|replay(?:ed)?|second showing|previously adapted|re-?adapt\w*)\b/,
   flash: /\bflashbacks?\b/,
@@ -51,7 +52,7 @@ const W = {
 const STOP = new Set(('p pp pg page pages of the a an and to from only its it in ep eps episode ch chapter end on at with is as by '
   + 'first second last final few couple mid up through just this that tail sliver scrap scraps glimpse fragment fragments '
   + 'condensed abridged compressed shortened summarised summarized half halves part partial partially most bulk rest remainder '
-  + 'remaining majority opening start beginning ending conclusion cont continued continuation portion split beats '
+  + 'remaining majority main events opening start beginning ending conclusion cont continued continuation portion split beats '
   + 'graft grafted pulled pull pulls forward moved transplanted out order lifted in full whole complete entire '
   + 're shown reshown recap replay replayed second showing previously adapted scene scenes one panel').split(' '));
 const leftWords = (s) => (s.toLowerCase().match(/[a-zÀ-￿][a-zÀ-￿'’]*/g) ?? []).filter((w) => !STOP.has(w.replace(/['’]s$/, '')));
@@ -200,7 +201,8 @@ export function readList(sentence) {
 }
 
 // across a series, in episode order: a flashback row is re-shown only where an earlier episode's list holds its
-// chapter; a re-shown row whose words name no episode takes the earliest earlier episode that holds it
+// chapter; a re-shown row whose words name no episode takes the earliest earlier episode that holds it; a row of a
+// plain entry whose chapter an earlier episode's list holds keeps its reading and notes that episode as `also`
 export function settle(episodes) {
   const firstAt = new Map();
   for (const ep of [...episodes].sort((x, y) => x.episode - y.episode)) {
@@ -208,6 +210,7 @@ export function settle(episodes) {
       if (en.status === 'reading') continue;
       for (const r of en.rows) {
         const key = `${r.volume ?? ''}:${r.chapter}`, before = firstAt.get(key);
+        if (en.status === 'plain' && before != null && before < ep.episode) r.also = before;
         if (r.flash) { r.flash = false; if (before != null && before < ep.episode) { r.reshown = true; r.first_episode = before; } }
         else if (r.reshown && r.first_episode == null && before != null && before < ep.episode) r.first_episode = before;
       }

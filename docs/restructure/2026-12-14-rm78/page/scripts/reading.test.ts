@@ -25,6 +25,10 @@ const CASES: [string, 'plain' | 'read' | 'reading', R[] | null][] = [
   ['187 in full (Kaioh returns)', 'read', [[187, 'whole', '|||in full (Kaioh returns)']]],
   ['175 (graft; 171/173-174 not on TV)', 'read', [[175, 'moved_scene', '|||171/173-174 not on TV']]],
   ['372-373 (present-day halves: Pain arrives)', 'reading', null],
+  ['259 (bulk)', 'read', [[259, 'shortened', '|||']]],
+  ['62 (most)', 'read', [[62, 'shortened', '|||']]],
+  ['12 (main events)', 'read', [[12, 'shortened', '|||']]],
+  ['11 (rest)', 'read', [[11, 'partially_adapted', '|||']]],
   ['1-16 (Level Upper main story)', 'reading', null],
   ['9 (princess reveal)', 'reading', null],
   ['416-420 (page-split)', 'reading', null],
@@ -47,6 +51,8 @@ if (shapeOf('flashback 50-51') !== 'unit' || shapeOf('v1 ch 3 (from the respawn)
 const eps = settle([{ episode: 10, entries: readList('50-51') }, { episode: 106, entries: readList('flashback 50-51') }, { episode: 107, entries: readList('80 (paths flashback)') }]);
 const fb = eps[1].entries[0];
 if (fb.status !== 'read' || !fb.rows.every((r: any) => r.reshown && r.first_episode === 10 && r.extent === null)) fail.push(`flashback re-shown: ${JSON.stringify(fb)}`);
+const op = settle([{ episode: 1, entries: readList('1') }, { episode: 504, entries: readList('1, 589') }]);
+if (op[1].entries[0].rows[0].also !== 1 || op[1].entries[0].rows[0].extent !== 'whole' || op[1].entries[1].rows[0].also !== undefined) fail.push(`also in: ${JSON.stringify(op[1].entries)}`);
 if (eps[2].entries[0].status !== 'reading') fail.push('first-time flashback with no extent word should need a reading');
 // a list's rows written back read again as the same rows
 for (const s of ['12-13, 14 (pp 1-6)', '279-281, 282 (p.1-4)', '96-98', '54 (tail)-57 (57 partial, concluded in ep 17)', '599 (pp. 2, 4-19), 600']) {
