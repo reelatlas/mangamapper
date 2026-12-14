@@ -1,7 +1,7 @@
 // The labels of the block "A series" (RM58 wave 4b stage 1; the words are Sean's,
 // settled 2026-12-13 on the labels page and in the calls that followed it).
 // One record a question. A word is added, renamed or retired here, in its record;
-// labels.test.ts holds the records to the frozen baseline in ./baseline/2026-12-14/.
+// labels.test.ts holds the records to the frozen baseline in ./baseline/2026-12-14-rm79/.
 // Pure: no database import (P2).
 import type { LabelQuestion } from './types';
 
@@ -148,6 +148,11 @@ export const SERIES: LabelQuestion[] = [
       { key: 'hiatus', label: 'Hiatus', means: 'The source is paused, not ended', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series', column: 'manga_status', key: 'hiatus', who: 'rule', how: 'On no series today' },
+        ],
+      },
+      { key: 'discontinued', label: 'Discontinued', means: 'Stopped without an ending', status: 'in_use', agreedAt: 'RM79',
+        stored: [
+          { table: 'series', column: 'manga_status', key: 'discontinued', who: 'rule', how: 'On no series today: only a ruling stores it' },
         ],
       },
       { key: 'none', label: 'None', means: 'No separate source: an anime-first series', status: 'in_use', agreedAt: 'labels page',
