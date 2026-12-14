@@ -16,6 +16,7 @@ import { db, fileFlagOnce, selectAll } from './db';
 import { MU_FRONTIER_SUPPRESSED } from './rulings/mu-frontier-suppressed';
 import { isAnchorSuppressed } from './rulings/anchor-suppressed';
 import { isParallelSeries } from './rulings/source-relations';
+import { ruledSourceStatus, SOURCE_STATUS_OVERRIDES } from './rulings/source-kinds';
 import { honestTerminal, pinRedundant } from './honest-terminal';
 
 export { parseCoverageAll, parseCoverageSegments, pickEntrySegments, segmentIsEntry, type CoverageSegment, type EntryWindow } from './mu-coverage';
@@ -310,19 +311,33 @@ export function muPublicationStatus(mu: {
 // publication status — disagreement with our AniList-derived manga_status
 // flags for review, never auto-applies. Catches both AniList lag on
 // just-finished manga and the null-totals-but-actually-finished gap.
+// RM79 (T32): a series whose source status is ruled (SOURCE_STATUS_OVERRIDES) is not cross-checked — the ruling is the
+// answer, and MU's mapping can never say 'discontinued'. Pure: the flag's payload, or null where there is nothing to file.
+export function muStatusConflict(
+  seriesId: string,
+  ourStatus: string,
+  mu: { status?: string | null; completed?: boolean | null },
+  overrides: Record<string, string> = SOURCE_STATUS_OVERRIDES,
+) {
+  if (ruledSourceStatus(seriesId, overrides) !== undefined) return null;
+  const muStatus = muPublicationStatus(mu);
+  if (!muStatus || ourStatus === 'none' || muStatus === ourStatus) return null;
+  return {
+    ourMangaStatus: ourStatus,
+    muStatus: mu.status,
+    muCompleted: mu.completed,
+    muMapped: muStatus,
+    note: 'MU and AniList disagree on the manga publication status — review (AniList lag on a just-finished manga, or a data gap)',
+  };
+}
+
 export async function crossCheckMangaStatus(
   runId: number,
   seriesId: string,
   ourStatus: string,
   mu: { status?: string | null; completed?: boolean | null },
 ) {
-  const muStatus = muPublicationStatus(mu);
-  if (!muStatus || ourStatus === 'none' || muStatus === ourStatus) return;
-  await fileFlagOnce(runId, seriesId, 'mangaupdates', 'taxonomy_conflict', {
-    ourMangaStatus: ourStatus,
-    muStatus: mu.status,
-    muCompleted: mu.completed,
-    muMapped: muStatus,
-    note: 'MU and AniList disagree on the manga publication status — review (AniList lag on a just-finished manga, or a data gap)',
-  });
+  const conflict = muStatusConflict(seriesId, ourStatus, mu);
+  if (!conflict) return;
+  await fileFlagOnce(runId, seriesId, 'mangaupdates', 'taxonomy_conflict', conflict);
 }

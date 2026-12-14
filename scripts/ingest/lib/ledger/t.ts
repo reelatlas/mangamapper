@@ -754,6 +754,7 @@ export const RULES: Rule[] = [
       { path: 'scripts/ingest/lib/chain.ts', symbol: 'aggregate' },
       { path: 'scripts/ingest/lib/chain.ts', symbol: 'rekeySeries' },
       { path: 'scripts/ingest/heal-source-status.ts' },
+      { path: 'scripts/ingest/lib/mu-frontier.ts', symbol: 'muStatusConflict' },
       { path: 'scripts/ingest/audit-ui-truth.ts', symbol: 'ruling_violation' },
       { path: 'scripts/ingest/lib/labels/series.ts', symbol: 'discontinued' },
       { path: 'supabase/migrations/20261214120000_manga_status_discontinued.sql' },

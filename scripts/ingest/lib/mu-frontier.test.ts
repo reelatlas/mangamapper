@@ -126,3 +126,26 @@ describe('bestLatestKnown — the coverage floor (G38, four-knights 2026-09-04)'
     expect(bestLatestKnown({ latest_chapter: null, status: null, anime: null }, null, 0, undefined, 88)).toBe(88);
   });
 });
+
+import { vi } from 'vitest';
+import { muStatusConflict } from './mu-frontier';
+vi.mock('./db', async () => { const m = await import('./fixtures/fake-db'); const fake = new m.FakeDb(); return m.fakeDbModule(() => fake); }); // lib/db needs credentials; nothing here reads it
+describe('muStatusConflict — the MU cross-check of the source status (RM79, T32)', () => {
+  const ongoing = { status: '3 Volumes (Ongoing)', completed: false };
+  const complete = { status: '3 Volumes (Complete)', completed: true };
+  it('does not cross-check a series whose source status is ruled: the ruling is the answer', () => {
+    expect(muStatusConflict('ruled', 'discontinued', complete, { ruled: 'discontinued' })).toBeNull();
+    expect(muStatusConflict('ruled', 'discontinued', ongoing, { ruled: 'discontinued' })).toBeNull();
+  });
+  it('checks an unruled series exactly as before: a conflict where MU and the stored status differ', () => {
+    expect(muStatusConflict('other', 'publishing', complete, { ruled: 'discontinued' })).toEqual({
+      ourMangaStatus: 'publishing', muStatus: '3 Volumes (Complete)', muCompleted: true, muMapped: 'finished',
+      note: 'MU and AniList disagree on the manga publication status — review (AniList lag on a just-finished manga, or a data gap)',
+    });
+    expect(muStatusConflict('other', 'finished', complete, {})).toBeNull();
+    expect(muStatusConflict('other', 'none', ongoing, {})).toBeNull();
+    expect(muStatusConflict('other', 'finished', { status: null, completed: null }, {})).toBeNull();
+    expect(muStatusConflict('other', 'hiatus', { status: '12 Chapters (Hiatus)' }, {})).toBeNull();
+    expect(muStatusConflict('other', 'finished', { status: '12 Chapters (Hiatus)' }, {})?.muMapped).toBe('hiatus');
+  });
+});
