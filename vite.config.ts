@@ -31,5 +31,11 @@ export default defineConfig({
     setupFiles: ["./src/test/setup.ts"],
     include: ["src/**/*.{test,spec}.{ts,tsx}", "scripts/ingest/lib/**/*.test.ts"],
     css: false,
+    // a unit test never reaches the database: the client is built on placeholder values, so the suite runs in a
+    // tree with no .env (a builder's worktree). The browser suite sets its own (e2e/fixtures/postgrest.ts).
+    env: {
+      VITE_SUPABASE_URL: "http://localhost:54321",
+      VITE_SUPABASE_PUBLISHABLE_KEY: "unit-test-placeholder",
+    },
   },
 });

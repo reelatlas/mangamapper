@@ -395,3 +395,5 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 - What I do now: a builder's brief says how the gate runs without the ignored env file (the two placeholder `VITE_` values in front of the chain, the merge's gate with the real file), and names each edit with its words before and after, never a class of rows.
 
 **Promoted:** `docs/restructure/2026-12-12-rm58/wave4b.md` ▸ "Stage 2a, as it ran" ("What the brief got wrong"); the kit's `skills/orchestrate/briefs.md` ("names each edit with its words before and after") and `skills/orchestrate/SKILL.md` §4 (the worktree rule's origin), kit `d45428b`.
+
+**Since then:** 2026-12-14, the same day: a third brief (RM79's builder) missed it and was told by message. The unit tests now build the database client on placeholder values from the test config (`vite.config.ts` ▸ `test.env`), read with the env folder pointed at an empty one: 3 suites failed before, 57 of 57 pass after. A builder's brief no longer carries the two values for `npm test`.
