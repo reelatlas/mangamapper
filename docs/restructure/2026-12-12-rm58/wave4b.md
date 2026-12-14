@@ -491,3 +491,58 @@ so far" until a check confirms it, and the series' list published after that che
 note kept as its facts, worded by the screen.
 
 **Resume.** My final ruling on the continue point, by number, from the session's reply of this round.
+
+### The continue point, my rulings so far and what is still open (2026-12-13, my third note)
+
+**Ruled, in my words.**
+
+- "yes to animes last episode, and yes to manga fully adapted, and yes to last episode as we dont know if anime
+  ends here or not": the flag reads "Last episode"; "Manga fully adapted" is a case of its own
+- A skip reads "Skips ch 529, not adapted in later ep", and "the not adapated in later ep flag would change if
+  the data ever changes to support that, if 529 eventually gets adpated in like ep 1800, then the note would
+  change to skips ch 529, not adapted until ep 1800"
+- The episodes between a skip and its fill read "Ch 35-39 not adapted until ep 17-18"
+- "instead of saying ch not finished, we should match our label better like Ch 530 partially adapted, continues
+  in ep 432 or any other suggestion you have"
+- A moved scene goes in the note ("that note will include scene from ch 102"), never in the chapters column
+- "its okay to write what our data supports, if we get feedback or complaints that our data is wrong then we have
+  surface area to investigate on -- but yes the idea is that we will have complete data and systems that help us
+  keep our data up to date automatically so the one piece thing we reflect what we currently know about our data,
+  if our data says its never adapated we can confidently put that, if we get more data to uspport it differently
+  we can change it so developing automated ways taht keep this posible for us is what we are striving for". So
+  the list of chapters an anime has not adapted waits for no check
+
+**Asked again, so not ruled.** "for ep 15 continue at 35 or 42?"
+
+**Asked.** Whether the end of chapter 41 in episode 16 is seen there for the first time ("if its first time then
+ch adpated should be 41-44 right?"); whether the shape is clearer; what other rules and areas need their logic
+defined ("other areas where there are skipped or loosely adapted or chaotic episode orders"); and that the
+shapes stay consistent with the architecture and the naming scheme, "not sure if its for this pass or another".
+
+**What the session read for it.**
+
+- **The end of chapter 41.** Episode 15 stores an end of 41 and lists "34, 40-41"; episode 16 stores a start of 42
+  and lists "41 (tail), 42-44, 102 (fragment)". By the list's own word the last pages of 41 are first shown in
+  16; no note on either episode says more, and it was not checked against the episodes. My ruling `A47`
+  (2026-09-02) already covers the mirror case: a chapter belongs to the episode that adapts its substance, and a
+  few pages in the next one never move a start or an end. Drawing 16 as "41-44" would part the column from the
+  stored start, and would make 15's chapter 41 partly adapted. 76 stored lists name a tail or an end, 30 a
+  fragment
+- **Out of order.** 793 episodes on 85 of 223 series start below where an earlier episode ended; 31 series do it
+  on 10 or more episodes or a fifth of them (Gintama 188 of 345, Sket Dance 61 of 75, Hayate the Combat Butler 23
+  of 31, Miss Kobayashi's Dragon Maid 17 of 21), and 29 of the 31 are mapped as plain `chapter`, 2 as `loose`
+- **Episodes with no position**, on series that hold positions: 2,445 filler, 2,545 canon, 241 mixed. No rule
+  says what such an episode shows for its continue point
+- **A skip a film fills.** 21 related works on 15 series store chapters; none lists a chapter of the 198 skips no
+  episode fills. No case today, on thin data
+- **What "not adapted in a later ep" rests on.** 87 of the 198 skips, on 45 series, have a later canon or mixed
+  episode that holds no position (One Piece: 19 after 425)
+
+Counts: `page5/scripts/other-shapes.py`, rough, from the pulled rows.
+
+**Put to me.** 35 on episode 15; the column keeps to chapters adapted in substance (`A47`), with "End of ch 41"
+in the note; one word, "Partially adapted", for the label, the case and the note; a rule for a series told out
+of order; an episode with no position carries the point of the last one that has one; the architecture and
+naming pass as one design note before stage 2, not a pass of its own.
+
+**Resume.** My answers to those six. Then the rule's amendment drafted for my yes, and a prototype on real series.
