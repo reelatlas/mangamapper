@@ -1,5 +1,5 @@
 (() => {
-// Picks each series, reads rows I ruled on by hand off the drawn table, and presses each switch once. Ends with PROBE ok.
+// Picks each series, reads rows I ruled on by hand off the drawn table, presses each switch once, and prints the rows I asked to see. Ends with PROBE ok.
 try {
   const rows = () => [...document.querySelectorAll('#rows tbody tr')].map((tr) => [...tr.children].map((c) => c.textContent));
   const press = (sel) => { const b = document.querySelector(sel); if (!b) throw new Error('no control ' + sel); b.click(); };
@@ -15,19 +15,31 @@ try {
   same(row(15).slice(2).join(' | '), '34, 40, 41 | 42 | Skips ch 35-39, not adapted until ep 17, 18', 'Food Wars 15');
   same(row(16).slice(2).join(' | '), '42-44 | 45 | End of ch 41 · Scene from ch 102', 'Food Wars 16');
   same(row(17).slice(2).join(' | '), '35-37 | 38 | ', 'Food Wars 17');
-  same(row(18).slice(2).join(' | '), '38, 39 | 45 | Ch 40-44 adapted in ep 15, 16', 'Food Wars 18');
-  same(row(19).slice(2).join(' | '), '45, 46 | 46 | Ch 46 partially adapted · End of ch 44 · Scenes from ch 40, 50', 'Food Wars 19');
+  same(row(18).slice(2).join(' | '), '38, 39 | 45 | Ch 40-44 previously adapted in ep 15, 16', 'Food Wars 18');
+  same(row(19).slice(2).join(' | '), '45, 46 | 46 | Scenes from ch 40, 50 · End of ch 44 · Ch 46 partially adapted', 'Food Wars 19');
+  same(row(22).slice(2).join(' | '), '53, 55-57 | 58 | Scene from ch 48 · Skips ch 54, not adapted until ep 23', 'Food Wars 22');
   press('[data-switch="carried"]');
-  same(row(16)[4], 'End of ch 41 · Scene from ch 102 · Ch 35-39 not adapted until ep 17, 18', 'Food Wars 16, carried');
+  same(row(16)[4], 'Ch 35-39 not adapted until ep 17, 18 · End of ch 41 · Scene from ch 102', 'Food Wars 16, carried');
   press('[data-switch="carried"]');
   press('[data-series="one-piece"]');
   same(row(425).slice(2).join(' | '), '528, 530 | 530 | Skips ch 529, not adapted in later ep · Ch 530 partially adapted', 'One Piece 425');
   same(row('426-429').slice(1).join(' | '), 'Filler | — | — | ', 'One Piece 426-429');
+  same(row(510).slice(2).join(' | '), '591, 593 | 594 | Skips ch 592, previously adapted in ep 508, 509', 'One Piece 510');
   same(row('453-456').slice(1).join(' | '), 'Mixed | — | — | Side story', 'One Piece 453-456');
   press('[data-series="kenichi-the-mightiest-disciple"]');
   same(row(38).slice(2).join(' | '), '101-103 | 103 | Skips ch 100, not adapted in later ep · Ch 103 partially adapted', 'Kenichi 38');
+  same(row(52).slice(2).join(' | '), '158-166 | 167 | Skips ch 146-157 · ch 146, 148-150 not adapted until ep 53 · ch 147, 151-157 not adapted in later ep', 'Kenichi 52');
+  same(row(53).slice(2).join(' | '), '145, 146, 148-150 | 151 | Skips ch 147, not adapted in later ep', 'Kenichi 53');
+  press('[data-switch="colon"]');
+  same(row(52)[4], 'Skips ch 146-157: 146, 148-150 not adapted until ep 53; 147, 151-157 not adapted in later ep', 'Kenichi 52, with a colon');
+  press('[data-switch="colon"]');
+  for (const e of [57, 58, 59, 60, 61]) console.log('kenichi', row(e).join(' | '));
   same(row(55).slice(2).join(' | '), '106-109 | 110 | ', 'Kenichi 55');
   same(row(56).slice(2).join(' | '), '175-177 | 178 | Skips ch 173, 174, not adapted until ep 58', 'Kenichi 56');
+  press('[data-series="naruto-shippuden"]');
+  for (const e of [72, 73, 74, 126, 127, 128, 129, 130]) console.log('naruto', row(e).join(' | '));
+  press('[data-series="the-100-girlfriends-who-really-really-really-really-really-love-you"]');
+  for (const e of [33, 35, 36]) console.log('girlfriends', row(e).join(' | '));
   press('[data-series="bleach"]');
   const quietBleach = row(32)[4];
   press('[data-switch="across"]');

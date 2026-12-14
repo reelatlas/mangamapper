@@ -907,3 +907,73 @@ for RM74's first wave.
 
 **Resume.** My yes on the rule change and what I see on the page. Then the ledger records, the dry run of the
 345 points, and the other calls (W2 to W15, W19).
+
+### The continue point, how a note is worded and ordered (2026-12-13, my tenth note)
+
+**My words.** "Ch 40-44 adapted in ep 15, 16 would becme Ch 40-44 previously adapted in ep 15, 16 -- i think its a
+clearer signal to our users that if they want to see where those chapters went or are wondering why we are
+recommending a further read ahead that they can understand previously it was adapted". On the order: "should we
+work on the order being Scenes from ch 40, 50 · End of ch 44 · Ch 46 partially adapted -- the reason being is
+that chronologically the flow is cohesive, so basically if something in the note happens first we have the order
+first". On Kenichi 52: "as a user when reading it would be much easier to read it as Skips ch 146-157 · ch 146,
+148-150 not adapted until ep 53 · ch 147, 151-157, not adapted in later ep". On 53: "even if we already specified
+it, when an episode that has a range where that same skip is happening, we should make sure to still call out the
+skip and even if we reeapt it, it will keep the logic cohesive". On a chapter jumped that an earlier episode
+adapted: "one piece ep 510 would have a note that says Ch 592 skipped, previously adapted in ep 508, 509 ... if
+the ch aaptated was 34, 38, 39 then the note would read, Skips ch 35-37, previously adapted in ep 17 · Ch 40-44
+previously adapted in ep 15, 16". On the order of a skip's parts: "the order would be to say the eps skipped
+first so its readable and easy, then to clarify which eps were previously adapted first, any eps that will be
+adapted as second, then last would be any that are not adapted in any ep". On a franchise: "if an episode in
+naruto ship has source from original naruto, we would want to be able to identify and call this out so its clear
+... if this needs to be a later pass thats okay too just want to call it out now". And: "for one piece there are
+some eps like 900 which say canon but no ch and no notes, is that cause our data is incomplete?"
+
+**Ruled by this note.**
+
+- **"Previously adapted"** is the word for chapters an earlier episode adapted: "Ch 40-44 previously adapted in
+  ep 15, 16"
+- **A row's notes run in the order of the chapters they name**; the last episode's line comes last
+- **Every chapter an episode jumps is a skip, and each has one of three outcomes, named in this order:**
+  previously adapted (in ep N), adapted later (not adapted until ep N), never (not adapted in later ep). One
+  outcome is one phrase ("Skips ch 592, previously adapted in ep 508, 509"); more than one names every skipped
+  chapter first, then each outcome ("Skips ch 146-157 · ch 146, 148-150 not adapted until ep 53 · ch 147, 151-157
+  not adapted in later ep")
+- **An episode names its own skips every time**, also where an earlier episode named the chapter (Kenichi 53
+  says 147 again). "Said once" stands for the rows that do not skip it themselves: they never carry it
+- **Chapters past an episode's last one that the point steps over are not a skip:** "Ch 40-44 previously adapted
+  in ep 15, 16", with no "Skips"
+
+**What the session read.**
+
+- **There is no fourth outcome.** A skipped chapter was shown before, is shown later, or is never shown; the only
+  other state is a jump across episodes not mapped, where nothing is known (still put to me)
+- **The rows I named, drawn by the rule:** One Piece 510 "591, 593", 594, "Skips ch 592, previously adapted in ep
+  508, 509"; Naruto Shippuden 73 "314, 318", 318, "Skips ch 315-317, previously adapted in ep 55, 56 · Ch 318
+  partially adapted"; 128 "369, 372, 373, 376, 382", 383, "Skips ch 370, 371, 374, 375, 377-381 · ch 381
+  previously adapted in ep 127 · ch 370, 371, 374, 375, 377-380 not adapted until ep 130-132, 134"; The 100
+  Girlfriends 33 "77, 81", 82, "Skips ch 78-80 · ch 79 not adapted until ep 35 · ch 78, 80 not adapted in later
+  ep"; Kenichi 59 "193-195", 196, "Skips ch 181-192 · ch 181-188 not adapted until ep 60, 61 · ch 189-192 not
+  adapted in later ep"
+- **One Piece 900 is not mapped.** 27 of One Piece's canon and mixed episodes hold no chapters: the four of the
+  side story, and 23 with nothing stored (46, 47, 49, 68, 69, 101, 174, 265, 430, 616, 648, 657, 675, 702, 711,
+  714, 715, 745, 865, 871, 900, 1045, 1109). The type comes from the filler list and the chapters from a chart
+  that has no line for them. 899 holds "913, 915" and 901 "914-915"
+- **The franchise today:** Naruto, Naruto Shippuden and Boruto are one franchise in the rulings
+  (`lib/rulings/franchises.ts`). Naruto and Shippuden share one manga, split at chapter 245, so a Shippuden
+  episode on a chapter below 245 can be told from the numbers (119 and 120 hold 239 to 244); for a different
+  manga of the same story my agreed label is "Same story, other series". No row says today that its chapters
+  belong to another series' part of the story
+- **The 100 Girlfriends holds chapters for episodes 34 to 36, which have no episode row**
+
+**The page, round 2** (2026-12-13, the same URL). My note; the cause: the first round worded a skip with two
+outcomes only, dropped a skip an earlier row had named, and kept the notes in the order the build made them. The
+change: three outcomes, an episode's own skips every time, notes ordered by chapter, "previously adapted", and a
+fourth switch that joins a skip and its outcomes with a colon and semicolons (the session's suggestion). The
+build's ruled rows are 20 and all come out as ruled; the probe reads 18 rows off the drawn table and presses
+each switch: `PROBE ok`; rendered at 1280 and 390 px in both themes with 0 errors; the published file's hash
+equals the built file's (`5b54c85a`).
+
+**Put to me.** The colon form (the fourth switch); One Piece's 23 added to RM74's first wave; and, still open
+from before: my yes to the rule change, a skip across episodes not mapped, the count on the last episode's line.
+
+**Resume.** My answers. Then the ledger records, the dry run of the stored points, the other calls.

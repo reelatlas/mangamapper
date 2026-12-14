@@ -3,7 +3,8 @@ import { dirname, join } from 'node:path';
 import { buildCoverage, spanContributions, walkContinue } from '../../../../../scripts/ingest/lib/coverage';
 import { isAnchorSuppressed } from '../../../../../scripts/ingest/lib/rulings/anchor-suppressed';
 // Builds the page that draws the continue point on real series by my rulings of 2026-12-13 (RM58): the point flows
-// forward, a skip is a note said once, every empty cell is an em dash, an out-of-order series shows no point.
+// forward, an episode's skips are a note with what became of each chapter, every empty cell is an em dash, an
+// out-of-order series shows no point.
 // A sketch for my eye, on a pulled copy of the data: nothing here is the product's code, and nothing is written back.
 //   npx tsx build.ts <data folder>     then     python3 -I ~/Projects/claude-kit/tooling/page-kit.py build ../index.html
 // It refuses to write the page when a row I ruled on by hand does not come out as ruled (the CHECKS at the foot).
@@ -20,7 +21,7 @@ const all = { anchors: L('anchors-full'), notes: L('notes-full'), eps: L('episod
 const segments = (s: string) => { const out: string[] = []; let d = 0, cur = ''; for (const ch of s) { if (ch === '(') d++; if (ch === ')') d = Math.max(0, d - 1); if ((ch === ',' || ch === ';') && d === 0) { out.push(cur.trim()); cur = ''; } else cur += ch; } if (cur.trim()) out.push(cur.trim()); return out; };
 const span = (a: number, b: number) => Array.from({ length: Math.max(0, b - a + 1) }, (_, k) => a + k);
 
-type Row = { e: number; t: string; c: number[] | null; p: number | null; sk: number[][]; pa: number; so: [number[], number[]] | null; pc: string[]; ca: number[][]; why: string[]; last: string | null };
+type Row = { e: number; t: string; c: number[] | null; p: number | null; sk: any[][]; pa: number; so: [number[], number[]] | null; pc: any[][]; ca: number[][]; why: string[]; last: string | null };
 const out: any[] = [];
 for (const sid of SERIES) {
   const meta = all.series.find((s) => s.id === sid);
@@ -80,21 +81,28 @@ for (const sid of SERIES) {
     // skipped: chapters past the furthest reached that this row starts beyond, and chapters it jumps inside; each said once
     const knowsStart = r.start_chapter != null || r.chapters_adapted != null;
     const across = prev != null && gapOf(prev, e) ? 1 : 0;
-    const sk: number[][] = [];
-    if (top != null && knowsStart && lo > Math.floor(top) + 1 && lo - top <= 100) for (const c of span(Math.floor(top) + 1, lo - 1)) if (!index.finishedAt(c, e) && !listed.has(c) && !named.has(c)) sk.push([c, index.finishedLaterBy(c, e) ?? 0, across]);
-    for (const c of w.holes) if (!named.has(c) && !sk.some((s) => s[0] === c)) sk.push([c, index.finishedLaterBy(c, e) ?? 0, 0]);
+    // a skip is [chapter, fate, episodes, across]: fate 2 previously adapted (by those episodes), 1 adapted later (by that one), 0 never
+    const sk: any[][] = [];
+    const earlier = (c: number) => [...new Set((index.byChapter.get(c) ?? []).filter((k) => k.episode < e && (k.touch === 'whole' || k.isStart || k.isEnd)).map((k) => k.episode))].sort((x, y) => x - y);
+    if (top != null && knowsStart && lo > Math.floor(top) + 1 && lo - top <= 100) for (const c of span(Math.floor(top) + 1, lo - 1)) if (!index.finishedAt(c, e) && !listed.has(c)) { const f = index.finishedLaterBy(c, e); sk.push([c, f ? 1 : 0, f ? [f] : [], across]); }
+    if (end - lo <= 100) for (const c of span(Math.floor(lo) + 1, Math.ceil(end) - 1)) {
+      if (listed.has(c) || column.has(c) || sk.some((s) => s[0] === c)) continue;
+      if (index.finishedAt(c, e)) { sk.push([c, 2, earlier(c), 0]); continue; }
+      const f = index.finishedLaterBy(c, e); sk.push([c, f ? 1 : 0, f ? [f] : [], 0]);
+    }
     // carried: chapters an earlier row skipped that a later episode adapts and none has yet
-    const ca = [...named.entries()].filter(([c, v]) => v.fill > e && !index.finishedAt(c, e) && !column.has(c)).map(([c, v]) => [c, v.fill, v.x]);
-    for (const [c, fill, x] of sk) named.set(c, { fill, x });
+    const ca = [...named.entries()].filter(([c, v]) => v.fill > e && !index.finishedAt(c, e) && !column.has(c) && !sk.some((s) => s[0] === c)).map(([c, v]) => [c, v.fill, v.x]);
+    for (const [c, fate, by, x] of sk) if (fate === 1) named.set(c, { fill: by[0], x });
     // the point: the last chapter while it is partly adapted, else the next chapter no episode so far has adapted
     const open = index.endOpenAt(r, e);
     let fwd = Math.floor(end) + 1; while (fwd <= end + 500 && index.finishedAt(fwd, e)) fwd++;
     const stepped = open ? [] : span(Math.floor(end) + 1, fwd - 1);
     const steppedBy = new Set<number>();
     for (const c of stepped) for (const k of index.byChapter.get(c) ?? []) if (k.episode <= e && (k.touch === 'whole' || k.isStart || k.isEnd)) steppedBy.add(k.episode);
-    const pc: string[] = [];
-    if (tails.length) pc.push(`End of ch ${[...new Set(tails)].sort((x, y) => x - y).join(', ')}`);
-    if (scenes.length) { const s = [...new Set(scenes)].sort((x, y) => x - y); pc.push(`${s.length > 1 ? 'Scenes' : 'Scene'} from ch ${s.join(', ')}`); }
+    // a piece is [its first chapter, its words], so the page can order a row's notes by chapter
+    const pc: any[][] = [];
+    if (tails.length) { const s = [...new Set(tails)].sort((x, y) => x - y); pc.push([s[0], `End of ch ${s.join(', ')}`]); }
+    if (scenes.length) { const s = [...new Set(scenes)].sort((x, y) => x - y); pc.push([s[0], `${s.length > 1 ? 'Scenes' : 'Scene'} from ch ${s.join(', ')}`]); }
     if (top != null && (start ?? end) < top) back++;
     rows.push({ e, t: type, c: [...column].sort((x, y) => x - y), p: open ? end : fwd, sk, pa: open ? end : 0, so: stepped.length ? [stepped, [...steppedBy].sort((x, y) => x - y)] : null, pc, ca, why: [], last: null });
     top = Math.max(top ?? 0, end); prev = e;
@@ -113,15 +121,16 @@ for (const sid of SERIES) {
 // rows I ruled on by hand, 2026-12-13: the page is not written unless each comes out as ruled
 const at = (sid: string, e: number) => out.find((s) => s.id === sid).rows.find((r: any[]) => r[0] === e);
 const CHECKS: [string, number, number | null, string][] = [
-  ['food-wars', 15, 42, '35,17|36,17|37,17|38,18|39,18'], ['food-wars', 16, 45, ''], ['food-wars', 17, 38, ''], ['food-wars', 18, 45, ''], ['food-wars', 19, 46, ''],
-  ['one-piece', 425, 530, '529,0'], ['one-piece', 432, 532, ''], ['one-piece', 453, null, ''],
-  ['kenichi-the-mightiest-disciple', 38, 103, '100,0'], ['kenichi-the-mightiest-disciple', 55, 110, ''], ['kenichi-the-mightiest-disciple', 56, 178, '173,58|174,58'],
-  ['the-100-girlfriends-who-really-really-really-really-really-love-you', 19, 40, '37,24'], ['the-100-girlfriends-who-really-really-really-really-really-love-you', 22, 47, '44,0'],
-  ['naruto-shippuden', 120, 245, ''], ['the-apothecary-diaries', 26, 44, '42,0'],
+  ['food-wars', 15, 42, '35:1:17|36:1:17|37:1:17|38:1:18|39:1:18'], ['food-wars', 16, 45, ''], ['food-wars', 17, 38, ''], ['food-wars', 18, 45, ''], ['food-wars', 19, 46, ''],
+  ['one-piece', 425, 530, '529:0:'], ['one-piece', 432, 532, ''], ['one-piece', 453, null, ''], ['one-piece', 510, 594, '592:2:508,509'],
+  ['kenichi-the-mightiest-disciple', 38, 103, '100:0:'], ['kenichi-the-mightiest-disciple', 53, 151, '147:0:'], ['kenichi-the-mightiest-disciple', 55, 110, ''], ['kenichi-the-mightiest-disciple', 56, 178, '173:1:58|174:1:58'],
+  ['the-100-girlfriends-who-really-really-really-really-really-love-you', 19, 40, '37:1:24'], ['the-100-girlfriends-who-really-really-really-really-really-love-you', 22, 47, '44:0:'],
+  ['the-100-girlfriends-who-really-really-really-really-really-love-you', 33, 82, '78:0:|79:1:35|80:0:'],
+  ['naruto-shippuden', 120, 245, ''], ['the-apothecary-diaries', 26, 44, '42:0:'],
 ];
 const wrong: string[] = [];
 for (const [sid, e, point, skips] of CHECKS) {
-  const r = at(sid, e); const got = r ? r[4].map((s: number[]) => `${s[0]},${s[1]}`).join('|') : 'no row';
+  const r = at(sid, e); const got = r ? r[4].map((s: any[]) => `${s[0]}:${s[1]}:${s[2].join(',')}`).join('|') : 'no row';
   if (!r || r[3] !== point || got !== skips) wrong.push(`${sid} ${e}: point ${r?.[3]} (ruled ${point}), skips ${got} (ruled ${skips})`);
 }
 const fw = at('food-wars', 18), op = at('one-piece', 453);
