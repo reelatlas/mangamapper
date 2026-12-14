@@ -388,3 +388,10 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 - What I do now: a word a dry run prints for a stored column is read against `docs/labels.md` before the apply, and an event script takes that word from the lib function the healer uses.
 
 **Promoted:** `.claude/skills/apply-batch/SKILL.md` ▸ "Traps this pipeline has actually hit" ("A word a dry run prints for a stored column is read against the labels registry before the apply"); the fix and the repair are in `scripts/ingest/convert-curated-continues.ts`; the record is `docs/restructure/2026-12-12-rm58/wave4b.md` ▸ "My answers of 2026-12-14, and the 47 converted".
+
+### 2026-12-14: A builder's brief gave no way to the env file, and named six edits by a class of rows
+
+- Stage 2a's builder worked in a fresh worktree with no `.env`, so three test suites stopped on a missing address until it ran the gate with placeholder values (the suite answers the database from fixtures, so nothing was reached). The kit has held this lesson since 2026-11-30 and this repo's wave 4 brief missed it once before. The same brief asked for "every row whose action is `meaning`"; six of those rows had no sentence in quotes to copy, the builder left them out, and a blind check found them.
+- What I do now: a builder's brief says how the gate runs without the ignored env file (the two placeholder `VITE_` values in front of the chain, the merge's gate with the real file), and names each edit with its words before and after, never a class of rows.
+
+**Promoted:** `docs/restructure/2026-12-12-rm58/wave4b.md` ▸ "Stage 2a, as it ran" ("What the brief got wrong"). kit: pending

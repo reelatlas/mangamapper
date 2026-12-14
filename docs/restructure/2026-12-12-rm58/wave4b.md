@@ -1575,3 +1575,27 @@ same thing as Anime-first; From's note says "Three notes today" where four store
 answer is that it is over and not finished, the story having no ending, and its recommendation changed from
 `hiatus` to a new value, "Discontinued: stopped without an ending", told from Hiatus by a rule (the author or
 publisher said it is over, or nothing has come out in ten years). Mine to choose: Discontinued, Finished or Hiatus.
+
+### Landed: stage 2a (2026-12-14, on my go for the label calls)
+
+| Step | When (UTC) | Read back |
+|---|---|---|
+| The merge of `rm58-stage2a`, uncommitted, then the full gate with the real `.env` | 12:1x | exit 0; browser suite 34 passed, 2 skipped; the merge commit `817d32a6` |
+| The five bundles rebuilt | 12:18 | all five changed: four carry the sibling-status ruling as data no function reads, all five the new lib hash `5def2fd7…`; committed after the gate, `29e1b3e1` |
+| The system census | 12:20 | OK: ledger, rosters, rulings index, the three generated docs current, the hash current in every bundle |
+| Deploy of the five functions | 12:20:52 to 12:21:06 | each ACTIVE, updated 12:21:06; clear of the hourly run at :40 |
+| One real run (`invoke_edge_refresh('refresh-mu')`) | 12:21:12 | the call answered 200; its `ingest_runs` row 4155: ok, 12:21:13 to 12:21:48, 20 fetched, 3 changed |
+| Push of `main` | 12:23 | in sync with `origin/main` |
+| Census of the live data | 12:2x | 92 classes; two differ from the read after the conversion, both as designed |
+
+**Every census count that moved** (P17): `original_with_source_status` 1 → 0 (Outlaw Star's ruling keeps its
+manga's status); `series_without_source_status` 57, a queue → 57, a listing ("source status not read yet").
+Nothing else moved. No stored value changed.
+
+**Cost.** The builder, four rounds: 62 calls, 0.22 million. Two blind reads: 0.16 and 0.12 million. The research
+on Outlaw Star: 0.12 million. Estimated 45 minutes and 0.35 million for the build and one read; it ran about two
+hours with my answers between rounds, and 0.50 million for the build and both reads.
+
+**Next in stage 2:** the continue point's words (W1, W16) read against the build of 2026-12-13; then the renames
+(widen, move, narrow), each dry run put to me. **Its own piece, on my word of 2026-12-14** ("i think discontinued
+works better"): a Source status value "Discontinued: stopped without an ending" (`docs/PLAN.md` RM79).
