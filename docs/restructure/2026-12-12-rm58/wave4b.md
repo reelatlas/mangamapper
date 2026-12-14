@@ -1527,3 +1527,51 @@ no stored word lands on Derived now, where two lines' words say "Certainty: Deri
 read again when the twelve sentences are mine. Then the fixes get their own blind read, the merge runs through
 the gate with the real `.env`, the bundles are rebuilt and read for a change (`P3`: `source-kinds.ts` is in
 four), and the census is read on the live data.
+
+**My answer on the twelve sentences (2026-12-14).** "for stage 2a, what is meant by an arc? like the arc of a
+series? for anime only cant remember if we came up for better label than that or not / otherwise yes to the rest".
+And on Outlaw Star: "yes repair that im not sure what the actual ruling should be or not so prbably needs a recheck
+to make sure its not some remake or new series in the same universe being published or whatever else".
+
+- **Ruled: ten of the twelve as drafted** (1 to 4, 6, 7, 9 to 12), sent to the builder for the same branch
+- **Open: 5 and 8,** the two on an arc, until my two questions are answered (the session's reply of the same hour:
+  an arc is a named stretch of one series' story, and the question "Who tells this arc?" is asked of Dragon Ball
+  Super only; the stored word `anime_only` already has the labels I agreed, "Anime alone" on an arc and "No manga
+  version" on an episode)
+- **Outlaw Star:** researched first (a narrow question to the research agent: what AniList's record 37438 is, the
+  manga's real history, any other work that would explain "publishing"); the repair follows its verdict, a dry run
+  first
+
+**Outlaw Star's manga, researched (2026-12-14; the research agent on Opus 5.5, 33 calls, 0.12 million; the
+verdict whole: `outlaw-star-status-2026-12-14.json`).** Stored: `manga_status = publishing`, read from AniList's
+record 37438. What the sources say: the manga ran in Ultra Jump from 1996-09-20 to 1999-05-20, 21 chapters, 17 of
+them in three volumes (1997-08, 1998-05, 1999-02), chapters 18 to 21 never collected; it stopped without an
+ending and has not resumed (Japanese Wikipedia: 「3巻まで刊行したところで突如休載となる。2019年の時点においても連載は
+再開されておらず」; the Media Arts Database holds three volumes; MangaUpdates: "3 Volumes (Complete) Chapter 18-21
+uncollected", `completed = False`). AniList's record is the manga itself, left at RELEASING with no end date; no
+remake, new edition or sequel serial was found, and Angel Links has its own record. My "complete" of 2026-08-24
+rests on MangaUpdates' count of volumes, not on the story ending.
+
+**Put to me.** Stored `publishing` → proposed `hiatus` ("The source is paused, not ended"): the nearest true value,
+and the word the Japanese sources use (休載). The other way: a new value for a source that stopped and never
+concluded. Either is held where AniList's next refresh cannot put RELEASING back. Not settled: no primary source
+for the hiatus (the author's own site and Shueisha's pages were not reached); volume 3's month differs by source
+(January or February 1999).
+
+**The fixes' own blind read, and the last round (2026-12-14).** A second checker on the session's model read the
+range `347f08f6..dc9f0052` against 28 sentences, with no note of the builder's or of the first checker's (14
+calls, 0.12 million, 5 minutes): 28 hold, 0 wrong. A copy of the script run in its own folder gave both baseline
+files byte for byte; the new test adds every one of the 119 lines up. Then my yes to the two arc sentences ("ok
+yes to both for arc"): `e1d54ac7`, read by the session in the diff. The branch is `rm58-stage2a` on GitHub at
+`e1d54ac7`, 85 edits.
+
+**Four older sentences the checker found reading against the new ones** (none wrong on the letter; mine to word,
+with stage 3): Certainty's note still says "manual splits into Researched and Ruled", true now of the 899
+continue points only; the 39 related works written `wiki` still land on Wikipedia by rule beside the line "Its
+source is read from the entry's own record, not assumed"; Source type's note and its own value Anime now say the
+same thing as Anime-first; From's note says "Three notes today" where four stored words land on it.
+
+**Outlaw Star, my question** ("for outlaw star its been what 20+ years? isnt it finished or?"): the session's
+answer is that it is over and not finished, the story having no ending, and its recommendation changed from
+`hiatus` to a new value, "Discontinued: stopped without an ending", told from Hiatus by a rule (the author or
+publisher said it is over, or nothing has come out in ten years). Mine to choose: Discontinued, Finished or Hiatus.

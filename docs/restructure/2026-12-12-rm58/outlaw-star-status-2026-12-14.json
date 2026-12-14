@@ -1,0 +1,124 @@
+{
+  "series": "outlaw-star",
+  "question": "manga status",
+  "stored": {
+    "manga_status": "publishing",
+    "derived_from": "AniList manga 37438 (status RELEASING)",
+    "ledger_note": "docs/rules.md G41 'Why': 'Outlaw Star confirmed complete by Sean 2026-08-24 — the standing example of the rule working.' This verdict does not support 'complete' in the sense of a concluded story; see reason."
+  },
+  "anilist_37438": {
+    "read": "2026-12-14, https://graphql.anilist.co (POST, one Media query + one Staff query)",
+    "id": 37438,
+    "idMal": 7438,
+    "type": "MANGA",
+    "format": "MANGA",
+    "status": "RELEASING",
+    "title": {"romaji": "Outlaw Star", "english": null, "native": "アウトロースター"},
+    "synonyms": ["Autoroo Sutaa", "Seihou Bukyou Autoroo Sutaa", "Seihou Bukyou Outlaw Star"],
+    "startDate": "1997-08-25",
+    "endDate": null,
+    "chapters": null,
+    "volumes": null,
+    "source": "ORIGINAL",
+    "countryOfOrigin": "JP",
+    "staff": "Takehiko Itou (伊東岳彦), Story & Art",
+    "relations": [{"relationType": "ADAPTATION", "id": 400, "title": "Seihou Bukyou Outlaw Star", "format": "TV", "status": "FINISHED", "year": 1998}],
+    "updatedAt": "1797249607 = 2026-12-14 12:00 UTC (a record touch, not an edit we can see)",
+    "reading": "This is the Outlaw Star manga itself (Ito, the only relation is the 1998 TV anime). Its startDate 1997-08-25 is the vol 1 tankobon month, not the magazine debut (UJ, 1996-09-20). RELEASING with no end date, no chapter count and no volume count is an unfilled record, not a claim about new publication. Ito's other manga are separate AniList entries (Angel Links manga = 55630, FINISHED 1999), so 37438 has absorbed nothing."
+  },
+  "history": [
+    {
+      "fact": "Serialized in Shueisha's monthly Ultra Jump, ch 1 'Fire & Ice' in the 1996-09-20 issue (no. 7) to ch 21 'Chaser' in the 1999-05-20 issue (no. 30); 21 chapters, 17 of them collected in 3 tankobon; ch 18-21 never collected.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Outlaw_Star_chapters (read via api.php, rev 2026-08-30)",
+      "quote": "A total of 21 chapters were published, and 17 of these chapters were compiled among three tankōbon (collected volumes), released between August 1997 and January 1999. ... ==Not released in tankōbon format== *18. \"Intermission\" (November 20, 1998, issue 24) *19. \"Intermission II\" (December 18, 1998, issue 25) *20. \"Sacred Ground\" (March 20, 1999, issue 28) *21. \"Chaser\" (May 20, 1999, issue 30)",
+      "read": "2026-12-14"
+    },
+    {
+      "fact": "en-WP's main article infobox: magazine Ultra Jump, first 1996-09-20, last 1999-05-20, volumes 3; no 'hiatus' or 'ended' wording in the prose.",
+      "source": "https://en.wikipedia.org/wiki/Outlaw_Star (read via api.php, rev 2026-12-11)",
+      "quote": "| magazine = [[Ultra Jump]] | first = September 20, 1996 | last = May 20, 1999 | volumes = 3",
+      "read": "2026-12-14"
+    },
+    {
+      "fact": "Japanese Wikipedia: the serial stopped suddenly after volume 3 and had not resumed as of 2019, with no prospect of resumption. The sentence is unreferenced.",
+      "source": "https://ja.wikipedia.org/wiki/星方武侠アウトロースター (read via api.php, rev 2026-12-06), section == 漫画 ==",
+      "quote": "テレビの放送に先駆けて『ウルトラジャンプ』誌上で漫画での連載が始められたが、3巻まで刊行したところで突如休載となる。2019年の時点においても連載は再開されておらず、具体的な再開の目処も立っていない。 (The serial began in Ultra Jump ahead of the TV broadcast, but went on sudden hiatus once three volumes had been published. As of 2019 it had not resumed, and there is no concrete prospect of it resuming.)",
+      "read": "2026-12-14"
+    },
+    {
+      "fact": "ja-WP's first revision (2005-11-10, revid 3487054) records that Ito's own site gave the reason as a shortage of mecha assistants, that the site stopped updating after 2004-09, and that a plot for 'Outlaw Star 2' reportedly existed. Second-hand: Ito's site (ceres.dti.ne.jp/~morning/) could not be read (Internet Archive offline).",
+      "source": "https://ja.wikipedia.org/w/index.php?oldid=3487054 (read via api.php rvdir=newer rvlimit=1)",
+      "quote": "月刊ウルトラジャンプにて連載されている原作（2005年11月現在休載中） ... 3巻まで刊行したところで突如休載となる。2005年11月現在も連載は再開されていない。原作者の伊東岳彦のサイトでは「メカアシスタント不足のため」という理由が明記されているが、2004年9月を最後にサイトの更新も途絶えており、再開のメドは立っていない。過去に出された情報によると、メルフィナを主人公にしてキャスターの謎に迫る、という「アウトロースター２」のプロットはあるらしい。 (The original serialized in monthly Ultra Jump (on hiatus as of November 2005) ... it went on sudden hiatus after three volumes; as of November 2005 it had not resumed. Ito's site states the reason as 'a shortage of mecha assistants', but the site itself stopped updating in September 2004 and there is no prospect of resumption. Earlier information says a plot for 'Outlaw Star 2', with Melfina as the lead and probing the mystery of the Caster, apparently exists.)",
+      "read": "2026-12-14"
+    },
+    {
+      "fact": "The manga's intended ending was never drawn: Ito said at serialization time the ending would land where the anime's does (Animage 1997-06, as cited by ja-WP); vol 3 ends with the ship leaving the Sentinel system.",
+      "source": "https://ja.wikipedia.org/wiki/星方武侠アウトロースター (read via api.php), section == 漫画 ==, ref Animage 1997年6月号 pp.17-18",
+      "quote": "伊東は連載時にて「漫画とアニメでは、途中の道中の展開は大きく変更する」「ラストシーンはアニメと同じ着地点にすると本郷監督と決めた」と構想を語っていた。 ... 内容は、2巻でジーンがヒルダを倒してメルフィナが目覚め、3巻でアウトロースター号で宇宙に出てセンチネル星系を旅立つ。 (Ito described his plan during the serial: 'the journey in between will differ greatly between manga and anime' and 'I agreed with director Hongo that the last scene will land at the same point as the anime.' ... In vol 2 Gene defeats Hilda and Melfina awakens; in vol 3 they go into space aboard the Outlaw Star and leave the Sentinel system.)",
+      "read": "2026-12-14"
+    },
+    {
+      "fact": "Media Arts Database (bibliographic data from NDL, Kyoto International Manga Museum, Meiji Yonezawa library): the book series アウトロースター (C306843) holds 3 items; vol 1 1997-08 (ISBN 4088755553), vol 2 1998-05 (4088756444), vol 3 1999-02 (4088757548, 179p, subtitle 'Loud minoriry'). No 完結 marker; no fourth volume and no later edition.",
+      "source": "https://mediaarts-db.artmuseums.go.jp/sparql (two SPARQL calls, 4 s apart); records https://mediaarts-db.artmuseums.go.jp/id/C306843 , /id/M223255 , /id/M223262 , /id/M223266",
+      "quote": "C306843 numberOfItems 3; brand ヤングジャンプ・コミックス・ウルトラ; M223255 volumeNumber 3, datePublished 1999-02, isbn 4088757548, alternateName Loud minoriry, providerName 国立国会図書館 / 京都国際マンガミュージアム / 明治大学米沢嘉博記念図書館・現代マンガ図書館",
+      "read": "2026-12-14"
+    },
+    {
+      "fact": "openBD (the Japanese book-trade bibliographic API) carries the same three volumes and dates, and nothing later.",
+      "source": "https://api.openbd.jp/v1/get?isbn=9784088755557,9784088756448,9784088757544",
+      "quote": "9784088755557 アウトロースター 1 (Fire & ice) ヤングジャンプ・コミックス・ウルトラ 集英社 199708 / 9784088756448 アウトロースター 2 (Grappler ship) ヤングジャンプ・コミックス UJ 集英社 199805 / 9784088757544 アウトロースター 3 (Loud minoriry) ヤングジャンプ・コミックス UJ 集英社 199902",
+      "read": "2026-12-14"
+    },
+    {
+      "fact": "MangaUpdates: the status string says the 3-volume run is complete with ch 18-21 uncollected, while MU's own `completed` flag is false. '(Complete)' here describes the volume count, not a concluded story. This is the string G41's 2026-08-24 'complete' reading came from.",
+      "source": "https://api.mangaupdates.com/v1/series/22966286624",
+      "quote": "status = '3 Volumes (Complete) Chapter 18-21 uncollected'; completed = False; latest_chapter = 16; publications = Ultra Jump (Shueisha); last_updated 2026-05-16",
+      "read": "2026-12-14"
+    },
+    {
+      "fact": "Anime News Network encyclopedia: vintage 1996 to 1999, 3 tankoubon; no status field.",
+      "source": "https://cdn.animenewsnetwork.com/encyclopedia/api.xml?manga=1798",
+      "quote": "Number of tankoubon | 3; Vintage | 1996 to 1999; Vintage | 1997",
+      "read": "2026-12-14"
+    },
+    {
+      "fact": "Ultra Jump's own Outlaw Star page (archived 2004-10-29) lists the chapter pages through issue 30 and comics vol 3 on sale. It makes no statement about an ending or a hiatus.",
+      "source": "http://web.archive.org/web/20041029121407/http://ultra.shueisha.co.jp:80/OLS/OLSWorld.html",
+      "quote": "伊東岳彦「アウトロースター」コミックス第3巻 ―扉絵コレクション― 16号 17号 18号 19号 20号 21号 22号 23号 24号 25号 28号 30号 ... ●●アニメのTV放映は終了しました。LD&VIDOでご覧ください●●",
+      "read": "2026-12-14"
+    }
+  ],
+  "other_works": [
+    {"work": "星方天使エンジェルリンクス / Angel Links", "what": "1999 WOWOW anime in the same Toward Star Worlds setting (two of its characters guest in Outlaw Star ep 19); its manga is a SEPARATE AniList entry 55630, MANGA, FINISHED, 1999, 1 volume, 6 chapters", "bears_on_37438": "no; it has not been absorbed into 37438", "sources": ["ja-WP 星方武侠アウトロースター (Toward Star Worlds paragraph)", "AniList Staff 98750 staffMedia"]},
+    {"work": "宇宙英雄物語 (Uchuu Eiyuu Monogatari)", "what": "Ito's earlier Toward Stars manga (Comic Comp 1988-92, Ultra Jump 1995-96); AniList 33718 FINISHED", "bears_on_37438": "no", "sources": ["en-WP Takehiko Itō", "AniList Staff 98750"]},
+    {"work": "アウトロースター２", "what": "a plot Ito reportedly had (Melfina as lead), per ja-WP's 2005 revision quoting his site; never published as far as any source read shows", "bears_on_37438": "no; not a published work", "sources": ["ja-WP oldid 3487054"]},
+    {"work": "Novels: 銀河の龍脈編 (Chiba, 1998-99, 2 vols), 雲海のエルドラド (Sakai, 2000)", "what": "anime novelizations / side story by other writers", "bears_on_37438": "no", "sources": ["ja-WP == 小説 =="]},
+    {"work": "remake, new edition, sequel serial", "what": "none found: MADB and openBD hold only the three 1997-99 volumes; web searches for a resumption, reboot or new manga found nothing (search results cross-check only)", "bears_on_37438": "nothing explains RELEASING", "sources": ["MADB C306843", "openBD"]}
+  ],
+  "answer": "none fits",
+  "reason": "Publishing is false: the last chapter (ch 21) ran in Ultra Jump in May 1999, the last volume (vol 3) came out in February 1999, and nothing has been published since; AniList's RELEASING is an unfilled record (no end date, no chapter or volume count, start date = vol 1's month). Finished is also wrong if it means the story concluded: the Japanese sources call the stop 休載 (hiatus), never 完結 (concluded) or 連載終了 (serialization ended). Ito's planned ending, matching the anime's, was never drawn; four magazine chapters (18-21) were never collected; and MU's '(Complete)' refers to the volume count while its own completed flag is false. Hiatus is the sources' literal word, and the only one with a source behind it (ja-WP 2005: 「2005年11月現在休載中」, the reason per Ito's site 「メカアシスタント不足のため」). But no Shueisha announcement was read, and it is 27 years without a resumption or any announcement either way, so the honest state is 'suspended since 1999 and never concluded'. If the vocabulary must pick one, Hiatus is the closest true value and Finished is the misleading one, since a user would read it as 'the manga is complete'.",
+  "proposed_value_if_forced": "hiatus",
+  "confidence": "high",
+  "confidence_note": "High that it is not Publishing, and high that it stopped without an ending: en-WP's chapter list, ja-WP, MADB, openBD and MU agree on the 3-volume, 1996-99 facts and on the uncollected ch 18-21. Medium on Hiatus over a 'discontinued' state: the hiatus wording rests on ja-WP (unreferenced) and on its 2005 second-hand report of Ito's site; the primary (Ito's site, Shueisha's notice) was not read.",
+  "flags_for_sean": [
+    "S15: this reverses the reading recorded in docs/rules.md G41 ('Outlaw Star confirmed complete by Sean 2026-08-24'). MU's string '3 Volumes (Complete) Chapter 18-21 uncollected' means the volume count is final, while MU's completed flag is false and the story was never concluded. Stored: manga_status = publishing (from AniList RELEASING). Proposed: hiatus if one of the three must hold; otherwise a status the vocabulary lacks (stopped, never concluded). The G41 witness line may need rewording either way."
+  ],
+  "repairs": [
+    {"field": "manga_status", "old": "publishing", "new": "hiatus (closest fit; see answer 'none fits')", "evidence": "ja-WP 漫画 section and oldid 3487054; en-WP List of Outlaw Star chapters; MADB C306843 numberOfItems 3; openBD three ISBNs 1997-08 to 1999-02; MU completed=false", "note": "AniList 37438 will re-assert RELEASING on its next refresh unless the value is held at the manual tier (P8)"}
+  ],
+  "unresolved": [
+    "No primary for the hiatus itself: Ito's Morning Star site (http://www.ceres.dti.ne.jp/~morning/) was not read, and no Shueisha or Ultra Jump notice of 休載 or 終了 was found; the hiatus wording rests on ja-WP (unreferenced) and its 2005 second-hand report.",
+    "Vol 3 date: en-WP says the volumes ran to 'January 1999'; MADB and openBD both give 1999-02 (a trade on-sale versus a colophon date, probably). It does not change the answer.",
+    "Whether Ito ever printed further Outlaw Star material in his doujin circle 闇の魔法陣 was not checked; even if he did, it would not be a resumption of the Shueisha serial.",
+    "Whether the catalog's vocabulary should gain a 'discontinued / unfinished' state is a vocabulary question for Sean, not settled here."
+  ],
+  "unreached": [
+    {"source": "NDL Search OpenSearch API", "before": "https://api.mangaupdates.com/v1/series/22966286624", "refused": "https://ndlsearch.ndl.go.jp/api/opensearch?title=アウトロースター&creator=伊東岳彦&cnt=20", "error": "HTTP body <error><code>429</code><message>Too Many Requests/同時アクセス数の上限に達したため、リクエストの制限を行っています。</message></error>", "note": "not retried; NDL's holdings are already in MADB (providerName 国立国会図書館)"},
+    {"source": "Shueisha book pages", "before": "https://ndlsearch.ndl.go.jp/api/opensearch (429)", "refused": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-875555-7 and ?isbn=978-4-08-875754-4", "error": "HTTP 503, 'メンテナンスのお知らせ ... 再開は、12月中旬を予定しております。' (Maintenance notice ... service is expected to resume in mid-December.)"},
+    {"source": "Jikan (MyAnimeList 7438)", "before": "https://graphql.anilist.co (Staff query)", "refused": "https://api.jikan.moe/v4/manga/7438", "error": "response was not JSON (body not captured); not retried"},
+    {"source": "Internet Archive CDX (Ito's Morning Star site)", "before": "http://web.archive.org/web/20041029121407/http://ultra.shueisha.co.jp:80/OLS/OLSWorld.html", "refused": "http://web.archive.org/cdx/search/cdx?url=ceres.dti.ne.jp/%7Emorning/&matchType=prefix", "error": "HTTP 503 'Internet Archive: Temporarily Offline'"}
+  ],
+  "cross_check_only": [
+    "WebSearch summaries (3 queries) found no resumption, reboot or new Outlaw Star manga; one summary called the manga '完結' from MU and MyAnimePulse, the same MU string. Not cited."
+  ]
+}

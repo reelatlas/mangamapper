@@ -335,3 +335,10 @@ person's own agent (`anthropic-ai`, `Claude-Web`, `Claude-User`) or bars such ag
 Of the 21, that changes one: mangastash.org names `ClaudeBot` only. The other reading, mine to choose: every
 Fandom wiki is off for an agent and is read from its dumps and by my hand; the cost is the per-series wikis, the
 main place an episode's chapters are stated, for every series with no fresh dump.
+
+**Call 12, ruled 2026-12-14** ("i thin fandom is a good source so whenever we can use it to help we should try the
+api and dump seems like the best way so whateer is reommended there is cool"): a Fandom wiki is read through its
+own API and its dumps, never by crawling its pages. That is already the research agent's bar
+(`.claude/agents/research-agent.md` ▸ "The bar": "Fandom/wiki access via the MediaWiki API ... never HTML
+scraping"). The rule of call 6 stands as sharpened: a site is off for an agent when its robots file names a token
+that covers a person's own agent, or bars such agents at large.
