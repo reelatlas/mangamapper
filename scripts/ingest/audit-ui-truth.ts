@@ -42,7 +42,7 @@ import { ANCHOR_SUPPRESSED } from './lib/rulings/anchor-suppressed';
 import { deriveFormat } from './lib/format';
 import { LOCKED } from './lib/rulings/permanence';
 import { ENTRIES as TYPE_RULINGS } from './lib/rulings/episode-types';
-import { deriveSourceKind, seriesHasInstrument, seriesHasSource, SOURCE_TYPE_OVERRIDES } from './lib/rulings/source-kinds';
+import { deriveSourceKind, seriesHasInstrument, seriesHasSource, SOURCE_TYPE_OVERRIDES, sourceStatusDrift } from './lib/rulings/source-kinds';
 import { deriveSourceRelation, isParallelSeries, MANGA_LINK_OVERRIDES } from './lib/rulings/source-relations';
 import { arcOfEpisode, arcsPartitionProblems, RULED_ARCS } from './lib/rulings/arcs';
 import { correspondenceCoverage, correspondenceProblem, type Alignment } from './lib/rulings/correspondence';
@@ -394,6 +394,12 @@ async function main() {
       if (d.value !== row.source_type) classes.ruling_violation.push(`${row.id}: source_type '${row.source_type}' ≠ derived '${d.value}' (${d.reason}; T25)`);
       if (SOURCE_TYPE_OVERRIDES[row.id] && row.source_type !== SOURCE_TYPE_OVERRIDES[row.id]) classes.ruling_violation.push(`${row.id}: source_type '${row.source_type}' ≠ ruled '${SOURCE_TYPE_OVERRIDES[row.id]}' (T25)`);
     }
+    // RM79 (T22): a stored source status that is not the ruling's (SOURCE_STATUS_OVERRIDES), and a ruling outside the
+    // vocabulary, which the gate refuses — fix the map, never the data
+    const status = sourceStatusDrift(series);
+    for (const d of status.drift) classes.ruling_violation.push(`${d.id}: manga_status '${d.stored}' ≠ ruled '${d.ruled}' (RM79, T22) — run heal-source-status`);
+    for (const d of status.refused) classes.ruling_violation.push(`${d.id}: ruled source status '${d.ruled}' is outside the vocabulary (T22) — the gate refuses every write of the series`);
+    for (const id of status.missing) classes.ruling_violation.push(`${id}: a ruled source status (SOURCE_STATUS_OVERRIDES) on a series no row holds (RM79)`);
   }
   // T29 format axis (T4.4, 2026-08-26): every row's format must equal the
   // derivation (component kind + FORMAT_OVERRIDES) — a disagreement is a
