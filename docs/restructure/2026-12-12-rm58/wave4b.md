@@ -1426,3 +1426,47 @@ the rule as the mapping grows. That changes who owns a row (`C7`), so it is a ru
 reocmmend ye"): the release of converted points is folded into RM78. Once an episode's chapters are rows with a
 kind, the walk reads what a hand-set point was set for, no point is set by hand, and the healer owns them all
 (`docs/PLAN.md` RM78). Nothing changes until then.
+
+## Stage 2a: the registry's baseline with my fourteen answers (designed 2026-12-14)
+
+**What it is.** The labels registry is held, word for word, to a frozen baseline of 2026-12-13
+(`scripts/ingest/lib/labels/baseline/2026-12-13/`: `structure.json`, `map.jsonl`). My answers move the words, so
+the baseline moves on my word: a new one dated 2026-12-14, made from the old by a kept script that lists every
+edit with its call, the records brought to it, the test pointed at it, `docs/labels.md` generated again. No stored
+value changes and nothing reads the registry in the pipeline or the app yet, so no screen and no row moves.
+
+**In this commit** (the words are `page5/words.py`: a row's seventh field is the label and line after, `DRAFTS`
+the 25 meanings):
+
+| call | the edit |
+|---|---|
+| W15, W13, W8, W9, and the `halo` row of W6 | the one line of meaning corrected, on each row whose action is `meaning` |
+| W2 | "Unmapped" becomes "Loosely mapped", with its line |
+| W9 | an arc's "From a film" becomes "Another work" |
+| W4, as I worded it on 2026-12-14 | "Part of the chapter" becomes "Partially adapted": "Only part of the chapter, or of the chapters, it covers" |
+| W3 | Chapters holds four values, worked out: Mapped, Loosely mapped, Nothing to map, Not mapped yet |
+| W5 | Certainty gains "Worked out": "Computed by a script from our own stored values" |
+| W7 | Source status gains "Not read yet"; the two census checks corrected (below) |
+| W8 | "Not known yet" for a series whose kind is not known |
+| W14 | a third landing for a `divergence` note, "Recap of earlier episodes" |
+| W19 | the 25 drafted meanings; High and Medium in the words of `R16` |
+
+**The two census checks (W7).** `original_with_source_status` stops listing a series whose ruling keeps a sibling
+manga's status (Outlaw Star, `G41`'s witness), read from the typed ruling and never from an id in the check: 1 → 0.
+`series_without_source_status` becomes a listing, "source status not read yet", and is no longer a queue: 57 stay
+listed.
+
+**Not in this commit, and why.**
+- **The continue point's words (W1, W16):** closed by my continue rulings, built on 2026-12-13 as a label worked
+  out from the two numbers. The registry's continue records are read against that build first; the session's next
+  piece
+- **W12's four reasons:** a new stored value, its home designed in stage 3
+- **W10, W11:** no word of the registry changes; W10 is a repair from AniList with a dry run
+- **Every repair of rows** the rows of `words.py` name (`data`): each its own dry run, put to me
+
+**Lineup** (standard: the census is code every session runs)
+- 1 builder, Opus 5.5 high, in a worktree: the baseline script, the records, the tests, the two checks, the docs
+- 1 blind checker, the session's model: every edit read against `words.py` and my words of 2026-12-14
+- The session: the merge through the gate, the bundles read for a change (`P3`), the census read on the live data
+
+**Estimate.** 45 minutes; 0.35 million agent tokens; 4 % of the session's window.
