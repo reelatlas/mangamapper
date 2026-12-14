@@ -1214,3 +1214,53 @@ episodes (One Piece chapter 1: episode 4 and episode 504). Usage: research 1.70 
 
 **Resume.** My rulings on the wave: the two gaps first, then the forks. Then the corrected verdicts, their dry
 run, the apply.
+
+### Batch 25, my rulings on the gaps and the forks (2026-12-14)
+
+**My words.** On gap 1: "if the recommended is to store the episode chapters as rows, and that can really give us a
+powerful data structure, yeah, let's definitely do it. And however we need to improve our data structure, whatever
+we need to modify, rearrange to make sure that we can scale this ... we'll make it the easiest for our agents, for
+our code, for everything to interact and play with each other, and also reference and have a consistent shape."
+On gap 2: "I think that makes sense. Is that the most logical and sound? ... a lot of series, like, you know, they
+will adapt most of the chapter or really key parts of the chapter, but they don't always do all of it. And so,
+you know, sometimes if it still covers all the main points or significance, or, you know, it's never going to be
+referenced again, then, you know, it can be considered like, you know, adapted in a way that still moves the story
+reliably to the source ... whatever you think is the best strategy here so it's consistent". On the forks: "number
+3, yeah, that one's really clear ... Row number 4, yeah, that logic makes really sense ... That would be mixed
+... 5 ... if you think that's the safer, better approach, I agree. And yeah, for everything else, the only thing
+I don't understand is the Kenichi one. What is meant by air dates, calendar dates, and move both? ... Everything
+else I agree with." And asked: whether third-party scan readers could be read safely as a source of manga pages.
+
+**Ruled.**
+
+- **Gap 1: an episode's chapters are stored as rows with a kind**, not as a sentence the code reads (RM78)
+- **The forks, as recommended:** One Piece 48 ends at 97 with chapter 98's scene kept as a scene; 101 is mixed
+  with chapter 159; 174 ends at 265; 265 ends at 378; 1108 ends at 1076; Naruto Shippuden 13 ends at 258; 20 ends
+  at 266; 23 keeps the end of 269, flagged, until the pages are read
+
+**Put to me.**
+
+- **Gap 2, made exact on my note:** a chapter is finished by the first episode that adapts it whole or in
+  substance (most of it or its main events, cuts and all; today's "Shortened"); where no one episode does, by the
+  last episode that shows a first-time part; a later first-time piece of a chapter already finished is a note and
+  never reopens it. One Piece chapter 1 is then finished by episode 4 and episode 504 holds a scene first shown
+  there; chapter 530 is finished by 432. This is the ledger's own "FINISHED = substantively adapted" (`C2`, `T28`)
+- **Kenichi 11 and 50, explained:** the series aired after midnight. 48 of its 50 rows store the calendar date of
+  the airing (a Sunday, 00:55); rows 11 and 50 store the day before, the TV schedule's Saturday. Stored 2006-12-16
+  and 2007-09-29; proposed 2006-12-17 and 2007-09-30
+- **Scan readers:** the session's advice is against building on them (below)
+- An access sitting; the wave cap, 8 to 12; my go on RM78's plan
+
+**What the session read for RM78** (the pulled copy): 9,091 of 9,415 positions store a list, 12,490 entries in
+all. 9,598 are a bare chapter or range; 2,510 carry words in parentheses (1,256 name pages, 486 say half, part or
+rest, 215 first or opening, 189 hold a scrap word, 167 tail or end, 49 flashback; 46 nest parentheses); 382 are
+free prose the reader's pattern does not take. 1,935 lists hold at least one worded entry.
+
+**On scan readers, the session's advice.** A fetch by the session or an agent reads a page's text or an image
+file; no browser runs, so a page's ads and scripts never run and nothing is installed. The exception is my own
+Chrome, which runs everything: such a site is never opened there. The reasons against are others: the copies are
+unlicensed, which sits badly with data I mean to license to companies; their page numbers follow each scan group
+(credits pages, split spreads) and do not match the printed volume; and the pages move. The licensed route gives
+the same reading: a publisher's reader I sign in to, read beside me through my browser.
+
+**Resume.** My answers: gap 2 as worded, Kenichi's two dates, the access sitting, the cap, the go on RM78.
