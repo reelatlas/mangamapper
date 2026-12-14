@@ -285,7 +285,7 @@ export const SERIES: LabelQuestion[] = [
     asks: 'Who tells this arc?',
     block: BLOCK,
     many: 'One an arc',
-    said: 'Dragon Ball Super only, today. anime_only here is not the anime-only that means filler',
+    said: 'Dragon Ball Super only, today. anime_only here is studio padding: its episodes are filler unless the author took them in',
     values: [
       { key: 'both', label: 'Both', means: 'The anime and the manga each tell it', status: 'in_use', agreedAt: 'labels page',
         stored: [
@@ -302,7 +302,7 @@ export const SERIES: LabelQuestion[] = [
           { table: 'series_arcs', column: 'kind', key: 'manga_only', who: 'rule' },
         ],
       },
-      { key: 'another_work', label: 'Another work', means: 'The arc retells a film', status: 'in_use', agreedAt: 'labels page',
+      { key: 'another_work', label: 'Another work', means: 'The arc retells another licensed work, named in its note', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series_arcs', column: 'kind', key: 'side_source', who: 'rule' },
         ],

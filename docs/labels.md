@@ -377,14 +377,14 @@ How do two series in the catalog relate? · `series_relation` · Any number
 
 Who tells this arc? · `a_parallel_telling_an_arc` · One an arc
 
-> Dragon Ball Super only, today. anime_only here is not the anime-only that means filler
+> Dragon Ball Super only, today. anime_only here is studio padding: its episodes are filler unless the author took them in
 
 | label | stored key | what it means | status | stored today as |
 |---|---|---|---|---|
 | Both | `both` | The anime and the manga each tell it | in use (labels page) | `series_arcs.kind` `shared` |
 | Anime alone | `anime_alone` | Only the anime has it: studio padding. Its episodes are filler unless the author took them in | in use (labels page) | `series_arcs.kind` `anime_only` |
 | Manga alone | `manga_alone` | Only the manga has it | in use (labels page) | `series_arcs.kind` `manga_only` |
-| Another work | `another_work` | The arc retells a film | in use (labels page) | `series_arcs.kind` `side_source` |
+| Another work | `another_work` | The arc retells another licensed work, named in its note | in use (labels page) | `series_arcs.kind` `side_source` |
 
 ### A parallel telling: an episode
 

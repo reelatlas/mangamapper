@@ -133,7 +133,8 @@ const EDITS: Edit[] = [
     change: { before: 'split', after: 'moved' } },
 
   // ---- W14: a third landing for a divergence note, on the value "Recap of earlier episodes" already has (From). The 3
-  // recap notes are among the 845, so 842 + 3; the how's breakdown (of all 845) is left as the 2026-12-13 map gave it
+  // recap notes are among the 845, so 842 + 3; the how's breakdown (of all 845) is kept here, and an edit below adds
+  // that it is of all 845 notes
   { call: 'W14', question: 'From', value: 'Recap of earlier episodes', field: 'map target', word: 'divergence', stored: 'annotations.kind',
     before: { question: 'Treated', value: 'Minor changes or Different events', n: 845, who: 'look', how: '430 on a canon episode, 282 on a filler one, 133 on a mixed one. The type alone cannot say which' },
     after: [
@@ -176,6 +177,10 @@ const EDITS: Edit[] = [
   { call: 'W8', question: 'Source type', value: '(the question)', field: 'said', before: 'original becomes Anime; that the anime came first is said by the relation below', after: 'original becomes Anime; that the anime is its own source is said by the relation below' },
   { call: 'W8', question: 'Relation to its source', value: '(the question)', field: 'asks', before: 'Which came first, the source or the anime?', after: 'Does the anime adapt a source, or is it its own source?' },
   { call: 'W8', question: 'Relation to its source', value: 'Adaptation', field: 'meaning', before: 'The source came first, and the anime adapts it', after: 'The anime adapts the source' },
+
+  // ---- my two arc sentences of 2026-12-14
+  { call: 'W9', question: 'A parallel telling: an arc', value: 'Another work', field: 'meaning', before: 'The arc retells a film', after: 'The arc retells another licensed work, named in its note' },
+  { call: 'W9', question: 'A parallel telling: an arc', value: '(the question)', field: 'said', before: 'Dragon Ball Super only, today. anime_only here is not the anime-only that means filler', after: 'Dragon Ball Super only, today. anime_only here is studio padding: its episodes are filler unless the author took them in' },
 
   // ---- two map hows of the session's
   { call: 'W6', question: 'Certainty', value: 'Researched or Ruled', field: 'map target', word: 'manual', stored: 'anchors.continue_source',

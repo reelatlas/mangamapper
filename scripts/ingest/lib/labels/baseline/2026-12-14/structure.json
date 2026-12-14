@@ -902,7 +902,7 @@
    "name": "A parallel telling: an arc",
    "many": "One an arc",
    "answers": "Who tells this arc?",
-   "said": "Dragon Ball Super only, today. anime_only here is not the anime-only that means filler",
+   "said": "Dragon Ball Super only, today. anime_only here is studio padding: its episodes are filler unless the author took them in",
    "today": [
     "shared",
     "anime_only",
@@ -926,7 +926,7 @@
     ],
     [
      "Another work",
-     "The arc retells a film",
+     "The arc retells another licensed work, named in its note",
      "labels page"
     ]
    ]
