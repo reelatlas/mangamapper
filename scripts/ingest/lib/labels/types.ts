@@ -23,9 +23,9 @@ export type StoredTable =
 /** who moves a stored word onto its label: a rule, a look by a person, or a fix of a wrong value */
 export type Who = 'rule' | 'look' | 'fix';
 
-/** where a value was agreed: on the labels page, in one of the numbered calls of the evaluation, or in one of the
- * label calls of 2026-12-14 (W2 to W19: docs/restructure/2026-12-12-rm58/page5/words.py) */
-export type AgreedAt = 'labels page' | `call ${number}` | `W${number}`;
+/** where a value was agreed: on the labels page, in one of the numbered calls of the evaluation, in one of the label
+ * calls of 2026-12-14 (W2 to W19: docs/restructure/2026-12-12-rm58/page5/words.py), or in a roadmap item (RM79) */
+export type AgreedAt = 'labels page' | `call ${number}` | `W${number}` | `RM${number}`;
 
 /** a stored word that lands on a value today */
 export type StoredWord = {

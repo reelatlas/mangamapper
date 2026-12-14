@@ -1,0 +1,153 @@
+// RM79 (my word of 2026-12-14): "Discontinued" as a source status. T22's vocabulary, the migration that
+// mirrors it, and the AniList map, which no part of RM79 changes.
+import { readFileSync, readdirSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { describe, expect, it } from 'vitest';
+import { ALL_RULINGS } from './index';
+import { MANGA_STATUS_MAP, MANGA_STATUS_VALUES, SOURCE_STATUS_ENTRIES, SOURCE_STATUS_OVERRIDES, isMangaStatus, mangaStatusFor, mangaStatusOf, sourceStatusDrift } from './source-kinds';
+
+// vitest runs from the repo root (vite.config.ts)
+const MIGRATIONS = resolve(process.cwd(), 'supabase/migrations');
+
+/** the values of the newest migration that sets series_manga_status_check */
+const newestCheck = (): string[] => {
+  const files = readdirSync(MIGRATIONS).filter((f) => f.endsWith('.sql')).sort();
+  for (const f of files.reverse()) {
+    const sql = readFileSync(resolve(MIGRATIONS, f), 'utf8');
+    const m = sql.match(/add constraint series_manga_status_check check \(\s*manga_status in \(([^)]*)\)/);
+    if (m) return [...m[1].matchAll(/'([^']+)'/g)].map((x) => x[1]);
+  }
+  return [];
+};
+
+describe('T22: the source status vocabulary (RM79)', () => {
+  it("holds 'discontinued' beside the four of before", () => {
+    expect([...MANGA_STATUS_VALUES]).toEqual(['publishing', 'finished', 'hiatus', 'discontinued', 'none']);
+    expect(isMangaStatus('discontinued')).toBe(true);
+    expect(isMangaStatus('anime_only')).toBe(false);
+    expect(isMangaStatus(null)).toBe(false);
+  });
+
+  it("is mirrored by the newest migration's series_manga_status_check, value for value", () => {
+    expect(newestCheck().sort()).toEqual([...MANGA_STATUS_VALUES].sort());
+  });
+
+  it('is never reached from AniList: every AniList status maps as it did before RM79', () => {
+    expect(MANGA_STATUS_MAP).toEqual({ RELEASING: 'publishing', FINISHED: 'finished', HIATUS: 'hiatus', NOT_YET_RELEASED: 'publishing', CANCELLED: 'finished' });
+    for (const s of ['RELEASING', 'FINISHED', 'HIATUS', 'NOT_YET_RELEASED', 'CANCELLED', 'SOMETHING_NEW', null]) {
+      expect(mangaStatusOf({ status: s })).not.toBe('discontinued');
+    }
+    expect(mangaStatusOf(null)).toBe('none');
+  });
+});
+
+// every AniList status a manga node can carry, an unknown one, an empty one, and no node at all: what the code of
+// 3cd13122 (before RM79) wrote for each, pinned as literals
+const TODAY: [string, { status: string | null } | null, string][] = [
+  ['RELEASING', { status: 'RELEASING' }, 'publishing'],
+  ['FINISHED', { status: 'FINISHED' }, 'finished'],
+  ['HIATUS', { status: 'HIATUS' }, 'hiatus'],
+  ['NOT_YET_RELEASED', { status: 'NOT_YET_RELEASED' }, 'publishing'],
+  ['CANCELLED', { status: 'CANCELLED' }, 'finished'],
+  ['an unknown status', { status: 'SOMETHING_NEW' }, 'publishing'],
+  ['a null status', { status: null }, 'publishing'],
+  ['no node', null, 'none'],
+];
+const NODES = TODAY.map(([, n]) => n);
+const SERIES = ['one-piece', 'nana', 'outlaw-star', 'berserk', 'a-series-nobody-ruled', ''];
+
+/** every .ts file under a folder, history/ and research/ left out */
+const walk = (dir: string): string[] =>
+  readdirSync(dir, { withFileTypes: true }).flatMap((d) =>
+    d.isDirectory() ? (['history', 'research', 'node_modules'].includes(d.name) ? [] : walk(resolve(dir, d.name))) : d.name.endsWith('.ts') ? [resolve(dir, d.name)] : []);
+const SCANNED = [...walk(resolve(process.cwd(), 'scripts/ingest')), ...walk(resolve(process.cwd(), 'supabase/functions/_src'))].filter((f) => !f.endsWith('.test.ts'));
+const rel = (f: string) => f.slice(process.cwd().length + 1);
+
+describe('the gate: mangaStatusFor (RM79, P2)', () => {
+  it.each(TODAY)('writes for %s what the code wrote before RM79, for every series the map does not hold', (_name, node, word) => {
+    for (const id of [...SERIES, null, undefined]) {
+      expect(mangaStatusFor(id, node, {}), `${id} (empty map)`).toBe(word);
+      if (id == null || !Object.prototype.hasOwnProperty.call(SOURCE_STATUS_OVERRIDES, id)) expect(mangaStatusFor(id, node), `${id}`).toBe(word);
+    }
+  });
+
+  it('holds no entry yet: no stored value can move until the first ruling is put to me', () => {
+    expect(SOURCE_STATUS_ENTRIES).toEqual([]);
+    for (const id of SERIES) for (const [, n, word] of TODAY) expect(mangaStatusFor(id, n)).toBe(word);
+  });
+
+  it("holds a ruled value over AniList's, for any series and any value of the vocabulary", () => {
+    for (const v of MANGA_STATUS_VALUES) {
+      for (const n of NODES) expect(mangaStatusFor('some-series', n, { 'some-series': v })).toBe(v);
+    }
+    expect(mangaStatusFor('other', { status: 'RELEASING' }, { 'some-series': 'discontinued' })).toBe('publishing');
+  });
+
+  it('fails closed on a ruled value outside the vocabulary: the write is refused, never defaulted', () => {
+    for (const bad of ['cancelled', 'Discontinued', 'anime_only', '']) {
+      expect(() => mangaStatusFor('some-series', { status: 'FINISHED' }, { 'some-series': bad })).toThrow(/outside the source status vocabulary/);
+    }
+  });
+
+  it('scans every writer: a .ts file of scripts/ingest (not history/, not research/) or supabase/functions/_src', () => {
+    expect(SCANNED.map(rel)).toEqual(expect.arrayContaining(['scripts/ingest/lib/resolve.ts', 'scripts/ingest/lib/chain.ts', 'scripts/ingest/heal-source-status.ts', 'supabase/functions/_src/refresh-anilist.ts']));
+    expect(SCANNED.length).toBeGreaterThan(100);
+  });
+
+  it('is the only way to mangaStatusOf: no call of it outside lib/rulings/source-kinds.ts', () => {
+    const callers = SCANNED.filter((f) => rel(f) !== 'scripts/ingest/lib/rulings/source-kinds.ts' && /\bmangaStatusOf\(/.test(readFileSync(f, 'utf8')));
+    expect(callers.map(rel)).toEqual([]);
+  });
+
+  it('is what every manga_status written in code is: a value other than mangaStatusFor( is a type, or a ruling record', () => {
+    const TYPE = /^(string|null)(\s*\|\s*(string|null))*\s*$/;
+    const off: string[] = [];
+    const writes: string[] = [];
+    for (const f of SCANNED) {
+      if (rel(f).startsWith('scripts/ingest/lib/rulings/')) continue; // ruling records are data the writers read, never a write
+      for (const m of readFileSync(f, 'utf8').matchAll(/\bmanga_status\??:\s*([^,;}\n]+)/g)) {
+        if (m[1].startsWith('mangaStatusFor(')) writes.push(rel(f));
+        else if (!TYPE.test(m[1])) off.push(`${rel(f)}: manga_status: ${m[1].trim()}`);
+      }
+    }
+    expect(off).toEqual([]);
+    expect([...new Set(writes)].sort()).toEqual(['scripts/ingest/heal-source-status.ts', 'scripts/ingest/lib/chain.ts', 'scripts/ingest/lib/resolve.ts']);
+  });
+
+  it('is registered with the other rulings: index.ts spreads SOURCE_STATUS_ENTRIES into ALL_RULINGS, whatever its length', () => {
+    const index = readFileSync(resolve(process.cwd(), 'scripts/ingest/lib/rulings/index.ts'), 'utf8');
+    const alias = index.match(/\bSOURCE_STATUS_ENTRIES as (\w+)\b[^;]*from '\.\/source-kinds'/)?.[1];
+    expect(alias, 'SOURCE_STATUS_ENTRIES imported from ./source-kinds').toBeDefined();
+    const all = index.match(/export const ALL_RULINGS: RulingEntry\[\] = \[([^\]]*)\]/)?.[1] ?? '';
+    expect(all.split(',').map((x) => x.trim())).toContain(`...${alias}`);
+    for (const e of SOURCE_STATUS_ENTRIES) expect(ALL_RULINGS).toContain(e);
+  });
+});
+
+describe('standing rows against the map: sourceStatusDrift (the healer and ruling_violation)', () => {
+  const rows = [
+    { id: 'a', manga_status: 'publishing' },
+    { id: 'b', manga_status: 'discontinued' },
+    { id: 'c', manga_status: null },
+    { id: 'd', manga_status: 'finished' },
+  ];
+  it('lists a stored value that is not the ruling, the stored value first', () => {
+    expect(sourceStatusDrift(rows, { a: 'discontinued', b: 'discontinued', c: 'hiatus' })).toEqual({
+      drift: [{ id: 'a', stored: 'publishing', ruled: 'discontinued' }, { id: 'c', stored: null, ruled: 'hiatus' }],
+      refused: [],
+      missing: [],
+    });
+  });
+  it('refuses a ruling outside the vocabulary and names a ruled id no row holds', () => {
+    expect(sourceStatusDrift(rows, { d: 'cancelled', z: 'discontinued' })).toEqual({
+      drift: [],
+      refused: [{ id: 'd', stored: 'finished', ruled: 'cancelled' }],
+      missing: ['z'],
+    });
+  });
+  it('finds nothing where every stored value is the ruling, or the map is empty', () => {
+    expect(sourceStatusDrift(rows, { b: 'discontinued', d: 'finished' })).toEqual({ drift: [], refused: [], missing: [] });
+    expect(sourceStatusDrift(rows, {})).toEqual({ drift: [], refused: [], missing: [] });
+    expect(sourceStatusDrift([], {})).toEqual({ drift: [], refused: [], missing: [] });
+  });
+});

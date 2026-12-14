@@ -1,6 +1,7 @@
 // The labels registry held to the frozen baseline of 2026-12-14 (RM58 wave 4b stage 2a): the baseline of
 // 2026-12-13 (stage 1) moved on Sean's word of 2026-12-14, his answers to the label calls, with edits under W2, W3,
-// W4, W5, W6, W7, W8, W9, W13, W14, W15 and W19, by scripts/restructure/labels-baseline-2026-12-14.ts. The words are Sean's, so a record that drifts from the
+// W4, W5, W6, W7, W8, W9, W13, W14, W15 and W19, by scripts/restructure/labels-baseline-2026-12-14.ts; then
+// 2026-12-14-rm79, the source status Discontinued (RM79), by scripts/restructure/labels-baseline-2026-12-14-rm79.ts. The words are Sean's, so a record that drifts from the
 // baseline fails here until the baseline itself is moved on his word.
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -171,6 +172,8 @@ describe('resolveStored', () => {
     expect(strongestWho(['rule', 'look', 'rule'])).toBe('look');
     expect(strongestWho(['rule', 'rule'])).toBe('rule');
     expect(strongestWho([])).toBe('rule');
+    expect(resolveStored('series', 'manga_status', 'discontinued')).toEqual({ kind: 'lands', targets: [{ question: 'source_status', value: 'discontinued' }], who: 'rule' }); // RM79
+    expect(valueOf('source_status', 'discontinued')).toMatchObject({ label: 'Discontinued', means: 'Stopped without an ending', agreedAt: 'RM79' });
     expect(resolveStored('series', 'manga_status', 'publishing')).toEqual({ kind: 'lands', targets: [{ question: 'source_status', value: 'publishing' }], who: 'rule' });
     expect(resolveStored('series', 'manga_status', 'none')).toEqual({ kind: 'lands', targets: [{ question: 'source_status', value: 'none' }, { question: 'source_status', value: 'not_read_yet' }], who: 'rule' });
     expect(resolveStored('episode_annotations', 'kind', 'divergence')).toMatchObject({ kind: 'lands', who: 'look' });

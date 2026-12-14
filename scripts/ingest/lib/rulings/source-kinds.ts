@@ -233,6 +233,73 @@ export const MANGA_STATUS_MAP: Record<string, string> = {
   NOT_YET_RELEASED: 'publishing',
   CANCELLED: 'finished',
 };
-export const MANGA_STATUS_VALUES = ['publishing', 'finished', 'hiatus', 'none'] as const;
+// RM79 (my word of 2026-12-14): 'discontinued' is a source that stopped without
+// an ending (its author or publisher said it is over, or nothing has come out in
+// ten years). No AniList status maps to it: MANGA_STATUS_MAP is unchanged, so only
+// a ruling can store it (supabase/migrations/20261214120000_manga_status_discontinued.sql).
+export const MANGA_STATUS_VALUES = ['publishing', 'finished', 'hiatus', 'discontinued', 'none'] as const;
+export type MangaStatusValue = (typeof MANGA_STATUS_VALUES)[number];
+export const isMangaStatus = (v: unknown): v is MangaStatusValue => typeof v === 'string' && (MANGA_STATUS_VALUES as readonly string[]).includes(v);
+/** AniList's word for the attached publication, read through MANGA_STATUS_MAP. Not a writer's call: the writers store
+ * mangaStatusFor, which holds a ruled status over this (RM79) */
 export const mangaStatusOf = (node: { status?: string | null } | null | undefined): string =>
   node ? MANGA_STATUS_MAP[node.status ?? ''] ?? 'publishing' : 'none';
+
+// ---- SOURCE_STATUS_OVERRIDES (RM79, my word of 2026-12-14): a series' source
+// status held where its outside record is wrong (Outlaw Star's AniList manga
+// reads RELEASING, and every refresh would write it back). Any series, any value
+// of MANGA_STATUS_VALUES; the reason says what the record gets wrong. A ruled
+// value is stored by the writers through mangaStatusFor and asserted over
+// standing rows by heal-source-status.ts; a stored row that is not the map's is
+// a ruling_violation (audit-ui-truth.ts).
+export const SOURCE_STATUS_ENTRIES: RulingEntry<MangaStatusValue>[] = [];
+export const SOURCE_STATUS_OVERRIDES: Record<string, string> = toRecord(SOURCE_STATUS_ENTRIES);
+
+const outsideVocabulary = (seriesId: string, ruled: string) =>
+  `SOURCE_STATUS_OVERRIDES['${seriesId}'] = '${ruled}' is outside the source status vocabulary (T22): refused, nothing written`;
+
+/** The ruled source status of a series, keyed by the id its row is stored under, or undefined where the map holds
+ * none: the one lookup the gate and the MangaUpdates cross-check (mu-frontier.ts) read (RM79) */
+export const ruledSourceStatus = (seriesId: string | null | undefined, overrides: Record<string, string> = SOURCE_STATUS_OVERRIDES): string | undefined =>
+  seriesId != null && Object.prototype.hasOwnProperty.call(overrides, seriesId) ? overrides[seriesId] : undefined;
+
+/**
+ * The gate (P2): the one function through which manga_status is written —
+ * resolve.ts#resolveSeries (the import, refix, rebuild and the AniList refresh)
+ * and chain.ts#aggregate (stitch, extend, expansion, reconcile). A series the
+ * map does not hold gets AniList's word, exactly as mangaStatusOf gives it; a
+ * ruled series gets the ruling. Fails closed: a ruled value outside the
+ * vocabulary throws, so the series' write is refused and the caller's error
+ * list names it, never a default.
+ */
+export const mangaStatusFor = (
+  seriesId: string | null | undefined,
+  node: { status?: string | null } | null | undefined,
+  overrides: Record<string, string> = SOURCE_STATUS_OVERRIDES,
+): string => {
+  const ruled = ruledSourceStatus(seriesId, overrides);
+  if (ruled === undefined) return mangaStatusOf(node);
+  if (!isMangaStatus(ruled)) throw new Error(outsideVocabulary(seriesId!, ruled));
+  return ruled;
+};
+
+export type SourceStatusRow = { id: string; manga_status: string | null };
+export type SourceStatusDrift = { id: string; stored: string | null; ruled: string };
+
+/** Standing rows against the map: what heal-source-status writes and ruling_violation lists. `drift` is a stored value
+ * that is not the ruling; `refused` a ruling outside the vocabulary, never written; `missing` a ruled id no row holds */
+export const sourceStatusDrift = (
+  rows: SourceStatusRow[],
+  overrides: Record<string, string> = SOURCE_STATUS_OVERRIDES,
+): { drift: SourceStatusDrift[]; refused: SourceStatusDrift[]; missing: string[] } => {
+  const byId = new Map(rows.map((r) => [r.id, r]));
+  const out = { drift: [] as SourceStatusDrift[], refused: [] as SourceStatusDrift[], missing: [] as string[] };
+  for (const [id, ruled] of Object.entries(overrides)) {
+    const row = byId.get(id);
+    if (!row) { out.missing.push(id); continue; }
+    const at = { id, stored: row.manga_status ?? null, ruled };
+    if (!isMangaStatus(ruled)) out.refused.push(at);
+    else if (at.stored !== ruled) out.drift.push(at);
+  }
+  return out;
+};

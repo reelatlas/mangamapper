@@ -1,8 +1,8 @@
 # Labels — the words that classify an episode, a series and a related work
 
-> GENERATED from `scripts/ingest/lib/labels/*.ts` by `scripts/restructure/gen-labels.ts` — do not edit by hand. A word is added, renamed or retired in its record; `labels.test.ts` holds the records to the baseline of 2026-12-14 (RM58).
+> GENERATED from `scripts/ingest/lib/labels/*.ts` by `scripts/restructure/gen-labels.ts` — do not edit by hand. A word is added, renamed or retired in its record; `labels.test.ts` holds the records to the baseline of 2026-12-14-rm79 (RM58).
 
-- questions: 29 · values: 122 (in use 78 · agreed 41 · retired 3) · stored words on a value: 108 · stored words on no value: 14
+- questions: 29 · values: 123 (in use 79 · agreed 41 · retired 3) · stored words on a value: 109 · stored words on no value: 14
 
 ## An episode, and a related work
 
@@ -317,6 +317,7 @@ Is the source still coming out? · `source_status` · One
 | Finished | `finished` | The source has ended | in use (labels page) | `series.manga_status` `finished` |
 | Publishing | `publishing` | The source is still coming out | in use (labels page) | `series.manga_status` `publishing` |
 | Hiatus | `hiatus` | The source is paused, not ended | in use (labels page) | `series.manga_status` `hiatus` (On no series today) |
+| Discontinued | `discontinued` | Stopped without an ending | in use (RM79) | `series.manga_status` `discontinued` (On no series today: only a ruling stores it) |
 | None | `none` | No separate source: an anime-first series | in use (labels page) | `series.manga_status` `none` (Anime-first: no separate source) |
 | Not read yet | `not_read_yet` | The series has a source, and nothing reads its status yet | in use (W7) | `series.manga_status` `none` (A series with a source whose status no pull reads) |
 

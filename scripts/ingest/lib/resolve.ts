@@ -72,7 +72,7 @@ export { EXTRAS_ADOPTED } from './rulings/extras-adopted';
 export { AIR_DATE_OVERRIDES } from './rulings/air-dates';
 import { AIR_DATE_OVERRIDES } from './rulings/air-dates';
 import { EPISODE_TITLE_OVERRIDES } from './rulings/episode-titles';
-import { aflAnimeCanonStanding, deriveSourceKind, mangaStatusOf, seriesHasSource } from './rulings/source-kinds';
+import { aflAnimeCanonStanding, deriveSourceKind, mangaStatusFor, seriesHasSource } from './rulings/source-kinds';
 import { loadEpisodeTies, sideSourceStanding, type RowTies } from './side-source';
 import { deriveSourceRelation, pickMangaNode } from './rulings/source-relations';
 import { ruledChapterSpace } from './rulings/chapter-spaces';
@@ -469,7 +469,7 @@ export const STATUS_MAP: Record<string, string> = {
 
 // T22 vocabulary lives with the source registry (pure, shared with the app);
 // re-exported here so existing writers keep their import.
-export { MANGA_STATUS_MAP, mangaStatusOf } from './rulings/source-kinds';
+export { MANGA_STATUS_MAP, mangaStatusFor, mangaStatusOf } from './rulings/source-kinds';
 
 // T25 (T4.1): source_type is DERIVED by the registry — AniList source × the
 // picked manga node's country × SOURCE_TYPE_OVERRIDES — and fails closed
@@ -685,7 +685,7 @@ export async function resolveSeries(runId: number, slug: string): Promise<{ epis
     synopsis_html: media.description,
     external_links: media.externalLinks,
     manga_anilist_id: manga?.id ?? null,
-    manga_status: mangaStatusOf(manga),
+    manga_status: mangaStatusFor(id, manga), // RM79: a ruled source status holds over AniList's (the gate)
     ...(await (async () => {
       const scoped = await applyScope(id, {
         total_volumes: manga?.volumes ?? null,
