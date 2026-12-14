@@ -1599,3 +1599,103 @@ hours with my answers between rounds, and 0.50 million for the build and both re
 **Next in stage 2:** the continue point's words (W1, W16) read against the build of 2026-12-13; then the renames
 (widen, move, narrow), each dry run put to me. **Its own piece, on my word of 2026-12-14** ("i think discontinued
 works better"): a Source status value "Discontinued: stopped without an ending" (`docs/PLAN.md` RM79).
+
+## Stage 2b and three pieces beside it (designed 2026-12-14, a new session)
+
+**On my word of 2026-12-14** ("ready to continue as you recommend ... for as many tasks as we can run in parallel we
+should so will leave it to you to go to what is next"). Call 14 answered yes and done: the stage 2a builder's
+worktree, its local branch and `rm58-stage2a` on GitHub are removed, every commit of theirs already in `main`.
+
+**The pieces.** Four at once: three read and write nothing in the repo, one builds in a worktree. No stored
+value changes in this sitting; each dry run is put to me.
+
+| piece | what | who | writes | budget |
+|---|---|---|---|---|
+| A | the registry's continue records read against the build of 2026-12-13 and my thirteen notes (W1, W16) | 1 checker, Opus 5.5 | its scratchpad folder | 60 calls |
+| B | RM78: what stores and reads an episode's chapters today, every item, counted (the list before the design note) | 1 worker, Opus 5.5 | its scratchpad folder | 90 calls |
+| C | RM79: "Discontinued" as a source status, the mechanism through `/add-rule`, to a dry run | 1 builder, Opus 5.5 high, a worktree | its branch | 110 calls |
+| D | RM73 (1): the source scorecard from what we hold, by script | 1 worker, Opus 5.5 | its scratchpad folder | 90 calls |
+
+The session: the briefs, each report read against the files, RM78's design note written from B, C's dry run on
+the live data (read only), the merge through the gate, this record. A's edits are built after C, since both move
+the labels baseline. Scratchpad: `<the session's scratchpad>/s2b/<piece letter>/`.
+
+**Every reader (A, B, D).** The repo is read and never written; nothing merges into the tree while you read. The
+database is read only through `docs/restructure/2026-12-12-rm58/tools/q.mjs` (GET only), run as
+`node --env-file=.env.ingest docs/restructure/2026-12-12-rm58/tools/q.mjs "<table>?select=..." --all --out <file>`
+from the repo root; no script under `scripts/ingest/` is run. Rows are JSON lines; a quote is exact, with its
+file and line; no label the source does not carry. A file that holds a contact address (`lib/http.ts`,
+`lib/mangaupdates.ts`, `lib/wikipedia.ts`, `lib/match.ts`) is opened with Read, never named in a shell command.
+The reply is the report as text, the answer first, then ten lines (the three strongest findings, what could not
+be read and why, the tool-call count, the files written). Text I will read is in my voice ("my rulings").
+
+**A, the continue words.** Goal: one row for every word the registry holds about a continue point, saying whether
+it matches what the code now does and what I ruled. The records: `scripts/ingest/lib/labels/` (the
+`continue_point` record of `chapter-position.ts`; the `continue_source` values of `any-value.ts`; the
+`chapter_anchors` rows of `outside.ts`; any other record that names a continue point, found by reading every
+record file). The build: `scripts/ingest/lib/coverage.ts` (`rowFacts`, the walk, the note's wording),
+`lib/continues.ts`, the healer and the audit classes that name a continue, the ledger records `C2`, `C3`, `C5`,
+`C6`, `C7`, `A44` (`scripts/ingest/lib/ledger/`). My rulings: this file from "The continue point, thought
+through" to "My answers of 2026-12-14, and the 47 converted"; a later note wins over an earlier one. The live
+counts: `chapter_anchors` by `continue_kind` and by `continue_source`, read today. A row:
+`{id, file, line, stored_words, code_says: {file, line, quote}, ruling: {line, quote}, rows_today, verdict, edit}`,
+the verdict one of `holds` (the words match the code and the ruling), `differs` (say which side), `no_rows`
+(a stored word nothing holds any more), `missing` (the code or a ruling has a word the registry lacks),
+`not_ruled` (the words are the session's draft and no ruling covers them). `edit` is the exact new words where a
+ruling gives them, in my wording, and empty where it would be yours. Ruled out: proposing wording of your own;
+the screen's wording (not built).
+
+**B, RM78's list.** Goal: everything that stores, writes, reads or words an episode's chapters today, each item
+with what it is, where, and its count, so the design note names nothing that is not there. Read
+`docs/PLAN.md` RM78 whole first. The list: (1) every table and column that holds a chapter for an episode or a
+position, with its type, its constraint and its row count, from `supabase/migrations/` and the live data; (2)
+every function that reads the words of the stored sentence (`chapters_adapted`, wherever it is held) or splits
+it, with file, line and what words it looks for; (3) every writer of those columns (apply scripts, healers,
+edge functions, converters); (4) the shapes the stored lists take today, counted on the live data by a script of
+yours and each with three examples as stored: a bare chapter, a range, a chapter with words, free prose, and
+whatever else is there; say how each count is made; (5) the words for a kind that already exist (the labels
+registry's records for an episode's parts and a chapter's position, the verdict vocabulary in
+`.claude/agents/research-agent.md`, the shape of batch 25's verdicts under `scripts/ingest/research/batch25/`),
+each quoted; (6) what my answers of 2026-12-14 add: `docs/restructure/2026-12-14-rm73-sources/READERS.md` calls
+7, 9 and 11, quoted, and the ledger record `C7`; (7) every screen or app file that shows the sentence or a
+chapter list. Rows: `{group, item, where, what_it_is, count, examples, quote}`. Ruled out: a proposed table, a
+proposed name, a recommendation.
+
+**C, RM79.** Read `docs/PLAN.md` RM79, `.claude/skills/add-rule/SKILL.md`, and "Every builder" of `wave4.md`
+(items 1 and 3 to 9 bind as written; your rows are this paragraph; your folder is `s2b/C/`). The predicate: a
+source that stopped without an ending is Discontinued, not Finished and not on Hiatus: its author or publisher
+said it is over, or nothing has come out in ten years. Witness: Outlaw Star
+(`docs/restructure/2026-12-12-rm58/outlaw-star-status-2026-12-14.json`). Commits, in this order, one each:
+(1) the stored word `discontinued` in `MANGA_STATUS_VALUES` (`lib/rulings/source-kinds.ts`, `T22`) and every
+place that lists the vocabulary (types, tests, the app's reading of it, e2e fixtures), with a migration under
+`supabase/migrations/` that widens `series_manga_status_check` and changes no row, written and not applied;
+(2) a typed ruling map that holds a series' source status where its outside record is wrong, empty of entries,
+registered with the others (`lib/rulings/index.ts`), the gate that reads it on the one path that writes
+`manga_status` (find it: the import and the AniList refresh must go through the same lib function, `P2`), failing
+closed on a value outside the vocabulary, with cases; `ruling_violation` extended to a stored status that is not
+the map's; a healer or an assert with `--dry-run` that prints the stored value first, joined to `rosters.ts`
+(`P20`); (3) a census listing of every series the ten-year line would move, from a date we hold for a source's
+latest chapter: say which column that is; if no stored column can carry it, do not invent one: leave the listing
+out and say what is missing (`P6`); (4) the label: a Source status value "Discontinued" with the line "Stopped
+without an ending", the labels baseline moved the way `scripts/restructure/labels-baseline-2026-12-14.ts` moved
+it (a kept script that lists the edit with its call, `RM79`; a new baseline folder named `2026-12-14-rm79`, or
+your own name for it if the code reads the folder's name as a date), `docs/labels.md` generated again; (5) the
+ledger record, `npm run ledger:docs`; (6) LAST, alone, so it can be held out of a merge: the map's first entry,
+Outlaw Star `discontinued`, its reason from the research file. Not yours: `MANGA_STATUS_MAP` (AniList's
+`CANCELLED` reads `finished` today; whether it becomes `discontinued` is my call: say in your reply whether we
+store AniList's raw status anywhere, so the series it would move can be counted); the bundles; the database.
+
+**D, the scorecard.** Goal: for each source a stored value can come from, how many rows it gives, how often it
+agrees with a row research has verified, and whose copy it is, from what we hold and nothing fetched. Read
+`docs/PLAN.md` RM73 whole and `docs/restructure/2026-12-14-rm73-sources/SOURCES.md` first. First the list: every
+table and column that records where a value came from (a `source` column, a staging table, `minted_by`,
+`origin`, `basis`, a verdict file's citations), each with its values as stored and their counts. Then, where two
+sources hold a value for the same key (a staging table's chapter cell beside a hand-set or researched anchor on
+the same episode; a filler list's type beside a ruled type), the agreement, counted by a script of yours, with
+the exact rule of comparison and ten disagreements as stored. Then whose copy: only where our own data can show
+it (two sources that agree on rows a third proves wrong). A verified row is one a typed ruling or a research
+verdict stands behind: say exactly how you told it. Rows: `{source, table, column, rows, compared_with, same,
+differ, rule, examples}`. Ruled out: fetching any site; ranking the sources; a recommendation.
+
+**Estimate.** 90 minutes; 0.9 million agent tokens (A 0.15, B 0.25, C 0.3, D 0.2); the session's window about a
+fifth. The week before: 45 % used, Fable 65 %.
