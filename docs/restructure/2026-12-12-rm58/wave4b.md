@@ -1744,3 +1744,79 @@ A checker reads the load-bearing figures of B and D next.
 **What the briefs got wrong.** C's brief gave no way to run the gate without the ignored env file, the lesson of
 stage 2a, logged the same day; the session sent it by message two minutes after launch. The fix is the test
 config's own placeholder values, so no brief carries it (next, after C lands).
+
+### Stage 2b, as it ran, the second half (2026-12-14): the checks, the page, RM79 landed
+
+| piece | calls | tokens | what came back |
+|---|---|---|---|
+| C, RM79's builder (two rounds) | 110 | 0.23 M | ten commits: the mechanism, then a fix round after the blind read; Outlaw Star's entry last and alone |
+| E, RM78's page (two rounds) | 54 | 0.21 M | the page, its build, the reading module with 31 cases, the shots |
+| F, a checker over eight figures of B and D | 19 | 0.07 M | seven hold, one corrected: 211 series hold a list (223 hold a position) |
+| G, a blind read of C's first five commits | 31 | 0.11 M | the empty-map claim holds; one latent fault, four weak cases, one cross-check that would flag a ruled series |
+
+**Cost.** Estimated 90 minutes and 0.9 million agent tokens for A to D. It ran about 100 minutes and 1.1 million
+for A to G: the two checks and the two fix rounds were not on the card. The session's window went from 3 % to 34 %.
+
+**F, what it changed.** `DESIGN.md` now says 211 series. D's "3,950 verified rows" holds on one reading of "latest
+verdict" (the last file that names the episode in `anchors[]` or `repairs[]`); the stricter reading (the last file
+with an `anchors[]` entry) gives 3,934, and the filler guide's figures become 424 of 484.
+
+**G, and the fix round** (`s2b/C/findings.md` holds the builder's two reports). The read's ten rows: with the map
+empty no path writes another `manga_status` than the code before it. Found, and fixed before the merge:
+- `chain.ts#aggregate` keyed the gate by the title's slug while four event scripts store the row under another id.
+  Now `chain.ts#rekeySeries` keys it by the stored id, six keyings each with a case
+- `crossCheckMangaStatus` would flag a ruled series on its first MangaUpdates run. A ruled series is no longer
+  cross-checked (`mu-frontier.ts#muStatusConflict`)
+- Two cases could not fail while the map is empty and two were weak: the old outputs are pinned as literals, the
+  writer scan walks `scripts/ingest/` and `supabase/functions/_src/`
+- **Left on purpose:** the same keying flaw for `deriveSourceKind` and `ruledChapterSpace` inside `aggregate`.
+  Fixing it could move stored values; its own piece (`docs/FINDINGS.md` ▸ Sixth pass)
+
+**Left out of RM79, honestly:** the ten-year listing. No stored column holds the date of a source's latest
+chapter (AniList's relation node has none; MangaUpdates' payload is staged but no date is read from it). It
+waits for `source_chapters` (RM78's step 7), where a chapter carries its date.
+
+### Landed: RM79's mechanism (2026-12-14, the map empty; Outlaw Star's row waits for my yes)
+
+| Step | When (UTC) | Read back |
+|---|---|---|
+| The merge of the builder's branch without its last commit, then the full gate with the real `.env` | 13:2x | exit 0; 59 test files, 817 tests; browser suite 34 passed, 2 skipped; `c8f60260` |
+| The five bundles rebuilt | 13:21 | all five changed; committed after the gate, `934c9e36` |
+| The system census | 13:22 | OK: ledger, rosters, rulings index, the three generated docs, the hash current in every bundle |
+| The census of the live data, before | 13:25 | 2,471 lines kept |
+| The migration `20261214120000_manga_status_discontinued.sql` | 13:26 | its dry run named this file alone; applied; the check reads `publishing, finished, hiatus, discontinued, none`; the stored values as before (finished 209, none 95, publishing 71) |
+| Deploy of the five functions | 13:26:24 to 13:26:38 | each ACTIVE, updated 13:26:37; clear of the hourly run at :40 |
+| One real run (`invoke_edge_refresh('refresh-mu')`) | 13:26:42 | the call answered 200; `ingest_runs` 4157: ok, 13:26:44 to 13:26:56, 7 fetched, 1 changed, 0 flagged |
+| Push of `main` | 13:27 | `934c9e36` on `origin/main` |
+| The census of the live data, after | 13:29 | the same 2,471 lines: nothing moved (`P17`) |
+
+**No stored value changed.** `ruling_violation` reads 1 before and after, not from this landing: Detective Conan
+episode 1223 holds no format where `T29` derives `tv` (a new episode from the cron; the healer sets it at the next
+consolidate, its dry run first).
+
+**Outlaw Star's dry run** (the healer at `4149ebfa`, read only): `outlaw-star: stored 'publishing' → ruled
+'discontinued'`; 1 ruled, 1 would change, 0 refused, 0 missing. The entry is on the branch `rm79-outlaw-star`
+(pushed). On my yes, in this order: merge it, rebuild and deploy the five bundles (a refresh running old code
+would write `publishing` back), then `heal-source-status`, then the census (`ruling_violation` must not gain a line).
+
+**AniList's own word in our staging** (the session's read, `ingest_anilist_media`, 280 series with a manga): one
+series' manga is CANCELLED, High School of the Dead, which the code reads as `finished` today. Six series store
+`publishing` where staging's word is another: High School of the Dead (CANCELLED) and In the Clear Moonlit Dusk
+(FINISHED) on every staged copy; Witch Watch, The Summer Hikaru Died, Sakamoto Days and Seraph of the End on some
+copies. No audit lists a stored status that staging contradicts. Cause not found.
+
+**The page** (`docs/restructure/2026-12-14-rm78/page/`, https://claude.ai/artifact/F89TXih4MuWQDC1smk79rT, merged
+`8d7da9c8`). Round 1 built by E; the session's notes after the shots at 390 and 1440: the rows stacked on a phone,
+labels in words, "most" and "bulk" read as Shortened (the session's brief had them as Partially adapted, against my
+ruling), "Also in ep N" on a chapter an earlier episode lists, real titles, a case from a different series for each
+call. The page's counts: 9,675 of 12,508 entries become rows with no words left over; 2,188 are read from their
+words (Partially adapted 1,549, A few pages 505, Shortened 61, Moved scene 59, Whole chapter 12, re-shown 2); 645
+need a reading; 23,741 rows in all; 2,156 rows are a chapter an earlier episode also lists (1,897 the episode
+before, 231 from 2 to 9 back, 28 from 10 or more back). Its pull failed on its last step when the session ran it
+(a kept script written for another folder); the page now has its own `entry-touch.ts`, and the pull and the build
+give the published page's data byte for byte.
+
+**What the briefs got wrong, this half.** The session sent builders a placeholder address the browser suite does
+not answer (26 tests, 0 rows); the line in `wave4.md` ▸ "Every builder" is corrected. The page's brief said "most"
+is Partially adapted against the design note it pointed at. A brief's own figure (223 series) was wrong before
+the checker's count came back.

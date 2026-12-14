@@ -1,6 +1,8 @@
 # RM78: an episode's chapters as rows
 
 **Status: open, a draft for my read (2026-12-14). Nothing is built and no database change is made until my yes.**
+The page to try it on, any real episode's sentence beside the rows it would become: https://claude.ai/artifact/F89TXih4MuWQDC1smk79rT
+(its source: `docs/restructure/2026-12-14-rm78/page/`).
 The roadmap item: `docs/PLAN.md` RM78. My go for rows: `docs/restructure/2026-12-12-rm58/wave4b.md` ▸ "Sources:
 scan readers are in; the finishing rule and Kenichi's dates ruled". The list this note is drawn from, every item
 with its file and line: `docs/restructure/2026-12-12-rm58/s2b/B/` (`findings.md`, `rows.jsonl`, the scripts that

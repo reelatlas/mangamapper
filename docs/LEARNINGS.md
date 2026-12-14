@@ -404,3 +404,10 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 - What I do now: a per-series gate is keyed by the id the row is stored under, and a caller that re-keys a row goes through one lib function that re-reads the keyed values (`rekeySeries`). The same keying flaw stands for `deriveSourceKind`, the manga pick and `ruledChapterSpace` inside `aggregate`, recorded for its own piece, since fixing it could move other stored values.
 
 **Promoted:** `scripts/ingest/lib/chain.ts#rekeySeries` (its comment) and T32's enforcement (`scripts/ingest/lib/ledger/t.ts`).
+
+### 2026-12-14: A brief said again what a note it pointed at already said, and said it wrong
+
+- The brief for RM78's page told its builder to read the design note, then listed the readings itself: "half, part, most" as Partially adapted. The note, and my ruling behind it, put "most of the chapter" under Shortened. The builder followed the brief, and its report named the difference; 42 entries moved when it was put right. The same brief gave a count (223 series) before the checker's recount came back (211).
+- What I do now: a brief points at the note's section for a rule and does not say the rule again, and it carries no figure a check has not returned yet.
+
+**Promoted:** `docs/restructure/2026-12-12-rm58/wave4b.md` ▸ "Stage 2b, as it ran, the second half" ("What the briefs got wrong, this half"); the kit's `skills/orchestrate/briefs.md` ("A brief names the fact wanted, never where it is remembered to live or what it is remembered to be": the same rule, this run added to its origin).
