@@ -1,7 +1,7 @@
 // RM58 wave 4b, stage 1 (2026-12-13): the census classes the mapping of stored labels found. Each is a pure predicate
 // over rows the census has already read (P2: the rule lives here, the census only counts and prints); no database,
 // no clock. The census is audit-ui-truth.ts; each class's kind is in census-kinds.ts.
-import { seriesHasSource, sourceKindOf } from './rulings/source-kinds';
+import { keepsSiblingStatus, seriesHasSource, sourceKindOf } from './rulings/source-kinds';
 
 export type AnchorRow = { series_id: string; episode: number; chapter: number; source: string | null };
 export type TypedRow = { series_id: string; number: number; type: string | null };
@@ -39,18 +39,18 @@ export type StatusSeries = { id: string; source_type: string | null; manga_statu
 /**
  * T22 / T25: an anime-first series (a registered source kind with no source: `original`, read from the registry, never a
  * literal) carries a source status. The settled words of 2026-12-13 (RM58 page 4, "Source status"): None on an
- * anime-first series, since it has no separate source. T22 as written today says only that manga_status is the attached
- * publication's status, so a sibling manga attached to an original (outlaw-star, publishing) is what it lets through;
- * its record says "audit: none", and amending its words is Sean's (/add-rule). A null status is not a status (P6).
+ * anime-first series, since it has no separate source. A series whose ruling keeps a sibling manga's status is not
+ * listed (RM58 call W7, Sean 2026-12-14: "Outlaw Star keeps its status, as I ruled"), read from the typed ruling
+ * SIBLING_STATUS in rulings/source-kinds.ts, never from an id here. A null status is not a status (P6).
  */
 export const originalWithSourceStatus = (s: StatusSeries): boolean =>
-  sourceKindOf(s.source_type) != null && !seriesHasSource(s.source_type) && s.manga_status != null && s.manga_status !== 'none';
+  sourceKindOf(s.source_type) != null && !seriesHasSource(s.source_type) && s.manga_status != null && s.manga_status !== 'none' && !keepsSiblingStatus(s.id);
 
 /**
  * T22 / T25: a series whose source kind has a source (the registry's seriesHasSource: any registered kind but
  * `original`) and whose manga_status is 'none'. T22 as written makes 'none' mean "no source publication attached", so
  * each line is a series whose source's status is not read yet: a publication to attach, or a status to read from a
- * source AniList does not carry (a game, a visual novel). The settled words of 2026-12-13 (RM58 page 4): a series with a
- * source reads its status from the source. A queue (research or a ruling), never a guess (P6).
+ * source AniList does not carry (a game, a visual novel). Since RM58 call W7 (Sean 2026-12-14) such a series shows
+ * "Not read yet" and its 'none' is not a fault: a listing, never a guess (P6). Reading a novel's status is RM73.
  */
 export const seriesWithoutSourceStatus = (s: StatusSeries): boolean => seriesHasSource(s.source_type) && s.manga_status === 'none';

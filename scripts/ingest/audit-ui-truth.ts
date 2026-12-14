@@ -375,7 +375,7 @@ async function main() {
     for (const row of series) {
       // RM58 wave 4b (2026-12-13; T22 / T25, lib/census-map.ts): an anime-first series has no source to carry a status
       if (originalWithSourceStatus(row)) classes.original_with_source_status.push(`${row.id}: source_type '${row.source_type}' (anime-first) and manga_status '${row.manga_status}'${row.manga_anilist_id != null ? ` from the attached manga ${row.manga_anilist_id}` : ''} — an anime-first series has no source status (T22 / T25; the settled words: None)`);
-      if (seriesWithoutSourceStatus(row)) classes.series_without_source_status.push(`${row.id}: source_type '${row.source_type}' and manga_status 'none' — ${row.manga_anilist_id != null ? `manga ${row.manga_anilist_id} attached` : 'no publication attached'}; the source's status is not read yet (T22 / T25; research or a ruling)`);
+      if (seriesWithoutSourceStatus(row)) classes.series_without_source_status.push(`${row.id}: source_type '${row.source_type}' — source status not read yet (manga_status 'none', ${row.manga_anilist_id != null ? `manga ${row.manga_anilist_id} attached` : 'no publication attached'}; W7, T22 / T25)`);
       if (row.source_type == null) classes.series_without_source_kind.push(`${row.id}: source_type NULL — AniList source ${rawBy.get(row.anilist_id)?.source ?? '?'} needs a SOURCE_KINDS record or a SOURCE_TYPE_OVERRIDES ruling`);
       // RM59: the romanized title and both origins are what lib/names.ts derives from staging (heal-names-origins)
       {
