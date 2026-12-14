@@ -1,6 +1,7 @@
-// C2 (amended 2026-09-07) — the coverage walk, proven on the rows that ruled it (batch 23 wave 1 + the consolidate).
+// C2 (amended 2026-09-07, then 2026-12-13: the point flows forward) — the coverage walk, proven on the rows that ruled it
+// (batch 23 wave 1 + the consolidate), and on the rows Sean ruled on by hand on 2026-12-13 (at the foot).
 import { describe, expect, it } from 'vitest';
-import { annotationChapters, buildCoverage, continueAgrees, curatedStandsByRuling, spanContributions, walkContinue, type CoverageAnchor } from './coverage';
+import { annotationChapters, buildCoverage, continueAgrees, continueNote, curatedStandsByRuling, formatNumbers, rowFacts, spanContributions, walkContinue, type CoverageAnchor, type CoverageIndex } from './coverage';
 
 const canon = () => 'canon';
 const row = (episode: number, chapter: number, start: number | null, span: string | null, extra: Partial<CoverageAnchor> = {}): CoverageAnchor => ({ episode, chapter, start_chapter: start, chapters_adapted: span, ...extra });
@@ -27,7 +28,7 @@ describe('spanContributions reads what a chapters_adapted record says per chapte
   });
 });
 
-describe('the walk — record-of-ragnarok (the hole this episode made; the open END)', () => {
+describe('the walk — record-of-ragnarok (a skip inside the episode is a note; the open END)', () => {
   const rows = [
     row(17, 30, 29, '29 (pp.25-50), 30, 32 (pp.6-8, 30-32), 33 (pp.27-60)'),
     row(18, 34, 34, '31, 34 (pp.1-27)'),
@@ -39,14 +40,16 @@ describe('the walk — record-of-ragnarok (the hole this episode made; the open 
     row(24, 46, 45, '45 (pp.13-68), 46'),
   ];
   const index = buildCoverage(rows, [], canon);
-  it('ep 18 plays 31 then 34: the reader has not read 32 — a hole, ep 19 adapts it', () => {
+  it('ep 18 plays 31 then 34: the skip of 32-33 is a note and the point stays forward, on the open 34 (pp.1-27)', () => {
     const w = walkContinue(rows[1], index, { finale: false });
-    expect(w.value).toBe(32); expect(w.kind).toBe('hole'); expect(w.holes).toEqual([32, 33]); expect(w.stored).toBe(true);
-    expect(w.note).toContain('skipped ch 32-33'); expect(w.note).toContain('ep 19 adapts them');
+    expect(w.value).toBe(34); expect(w.kind).toBe('open'); expect(w.stored).toBe(true);
+    // 32 is first finished by ep 19's START; 33 is only ever touched (pages), so it is never finished
+    expect(w.facts.skips).toEqual([{ chapter: 32, outcome: 'later', episodes: [19] }, { chapter: 33, outcome: 'never', episodes: [] }]);
+    expect(w.note).toBe('Skips ch 32, 33: 32 not adapted until ep 19; 33 not adapted in later ep · Ch 34 partially adapted');
   });
   it('ep 22 leaves ch 43 open (pp.16-21 are ep 23\'s): continue 43 (C1)', () => {
     const w = walkContinue(rows[5], index, { finale: false });
-    expect(w.value).toBe(43); expect(w.kind).toBe('open'); expect(w.note).toContain('ep 23 finishes it');
+    expect(w.value).toBe(43); expect(w.kind).toBe('open'); expect(w.note).toBe('Ch 43 partially adapted');
   });
   it('ep 21 → 41 is END + 1: derived, nothing stored; the note is not needed', () => {
     const w = walkContinue(rows[4], index, { finale: false });
@@ -59,11 +62,11 @@ describe('the walk — record-of-ragnarok (the hole this episode made; the open 
   it('a hole an EARLIER episode made never pulls a later row back (the binge reader after ep 24 opens at 47)', () => {
     const early = [row(18, 34, 34, '31, 34'), row(24, 46, 45, '45, 46')];
     const w = walkContinue(early[1], buildCoverage(early, [], canon), { finale: false });
-    expect(w.value).toBe(47); expect(w.holes).toEqual([]);
+    expect(w.value).toBe(47); expect(w.facts.skips).toEqual([]);
   });
 });
 
-describe('the walk — eyeshield-21 (the walk over chapters earlier episodes finished; the back-jump as a note)', () => {
+describe('the walk — eyeshield-21 (the walk over chapters earlier episodes finished; the next episode is never the note)', () => {
   const rows = [
     row(52, 110, 110, '110'),
     row(54, 109, 109, '109'),
@@ -73,26 +76,26 @@ describe('the walk — eyeshield-21 (the walk over chapters earlier episodes fin
     row(58, 116, 116, '116'),
   ];
   const index = buildCoverage(rows, [{ episode: 58, kind: 'abridged', chapters: '116-118' }], canon);
-  it('ep 54: 110 was ep 52, 111 is unread until ep 57 → 111, and the note says the anime skips ahead to 112', () => {
+  it('ep 54: 110 was ep 52, 111 is unread until ep 57 → 111; the note says what was stepped over, never the next episode', () => {
     const w = walkContinue(rows[1], index, { finale: false });
     expect(w.value).toBe(111); expect(w.kind).toBe('walk');
-    expect(w.finishedEarlier.chapters).toEqual([110]); expect(w.finishedEarlier.episodes).toEqual([52]);
-    expect(w.note).toContain('ch 110 already adapted (ep 52)'); expect(w.note).toContain('skips ahead: ep 55 opens at ch 112');
+    expect(w.facts.steppedOver).toEqual({ chapters: [110], episodes: [52] });
+    expect(w.note).toBe('Ch 110 previously adapted in ep 52');
   });
-  it('ep 57: 113-114 were eps 55-56, 115 never → 115; ep 58 opens at 116', () => {
+  it('ep 57: 113-114 were eps 55-56, 115 never → 115', () => {
     const w = walkContinue(rows[4], index, { finale: false });
     expect(w.value).toBe(115); expect(w.kind).toBe('walk');
-    expect(w.note).toContain('ch 113-114 already adapted (eps 55-56)'); expect(w.note).toContain('ep 58 opens at ch 116');
+    expect(w.note).toBe('Ch 113, 114 previously adapted in ep 55, 56');
   });
-  it('ep 56: END + 1 = 115 is unread — nothing stored; the back-jump to 111 is a note only', () => {
+  it('ep 56: END + 1 = 115 is unread — nothing stored, nothing noted (the back-jump of ep 57 is its own row\'s)', () => {
     const w = walkContinue(rows[3], index, { finale: false });
-    expect(w.value).toBe(115); expect(w.stored).toBe(false); expect(w.note).toContain('jumps back: ep 57 opens at ch 111');
+    expect(w.value).toBe(115); expect(w.stored).toBe(false); expect(w.note).toBe('');
   });
   it('abridged finishes what the row lists: a later back-jump row walks over 116-118 (ep 58 abridged them)', () => {
     const rows2 = [row(58, 118, 116, '116-118 (abridged)'), row(59, 115, 115, '115')];
     const index2 = buildCoverage(rows2, [{ episode: 58, kind: 'abridged', chapters: '116-118' }], canon);
     const w = walkContinue(rows2[1], index2, { finale: false });
-    expect(w.value).toBe(119); expect(w.kind).toBe('walk'); expect(w.finishedEarlier.chapters).toEqual([116, 117, 118]); expect(w.finishedEarlier.episodes).toEqual([58]);
+    expect(w.value).toBe(119); expect(w.kind).toBe('walk'); expect(w.facts.steppedOver).toEqual({ chapters: [116, 117, 118], episodes: [58] });
   });
 });
 
@@ -111,16 +114,18 @@ describe('the reader on the shapes stored data actually has', () => {
     const w = walkContinue(rows[0], index, { finale: false });
     expect(w.value).toBe(14); expect(w.kind).toBe('default');
   });
-  it('a flash-forward inside the span is a hole the episode made (kingdom 16 plays 48 then 96-100)', () => {
+  it('a flash-forward inside the span is a skip the episode names, never the point (kingdom 16 plays 48 then 96-100)', () => {
     const rows = [row(15, 47, 45, '44 (tail), 45-47'), row(16, 100, 48, '48, 96-100'), row(17, 52, 49, '49-52')];
     const w = walkContinue(rows[1], buildCoverage(rows, [], canon), { finale: false });
-    expect(w.value).toBe(49); expect(w.kind).toBe('hole'); expect(w.note).toContain('ep 17 adapts them');
+    expect(w.value).toBe(101); expect(w.kind).toBe('default'); expect(w.stored).toBe(true);
+    expect(w.note).toBe('Skips ch 49-95: 49-52 not adapted until ep 17; 53-95 not adapted in later ep');
   });
-  it('a graft block annotation lists its chapters as touched, so they are neither holes nor finished (kingdom 44-48)', () => {
+  it('a graft block annotation lists its chapters as touched, so they are neither skips nor finished (kingdom 44-48)', () => {
     const rows = [row(22, 82, 71, '71-73, 82'), row(44, 185, 184, '74, 184-185')];
     const index = buildCoverage(rows, [{ episode: 44, kind: 'graft', chapters: '74-82' }], canon);
     const w = walkContinue(rows[1], index, { finale: false });
-    expect(w.holes).toEqual([]); expect(index.finishedAt(75, 44)).toBe(false);
+    // 74 is the row's own scrap (the graft): not in its cell, and no chapter of the graft is a skip
+    expect(w.facts.cell).toEqual([184, 185]); expect(w.facts.skips).toEqual([]); expect(index.finishedAt(75, 44)).toBe(false);
   });
 });
 
@@ -135,15 +140,19 @@ describe('a segment naming another work contributes nothing (dragon-maid 25)', (
   it('the finale walks from its own chapters, not from the spin-off number (49-64 finished earlier → post_series 65)', () => {
     const rows = [row(16, 64, 49, '49-64'), row(24, 47, 41, '41-47'), row(25, 48, 40, '40, 48, Elma OL ch 6')];
     const w = walkContinue(rows[2], buildCoverage(rows, [], canon), { finale: true });
-    expect(w.holes).toEqual([]); expect(w.value).toBe(65); expect(w.kind).toBe('post_series');
+    expect(w.value).toBe(65); expect(w.kind).toBe('post_series');
+    expect(w.note).toBe('Skips ch 41-47, previously adapted in ep 24 · Ch 49-64 previously adapted in ep 16');
   });
 });
 
-describe('a far-back sliver never sets the hole floor (nagatoro 12)', () => {
-  it("'43-46; ch 8 epilogue (post-credits scene, first animated here)' walks from 47, not from 9", () => {
+describe('a chapter far back in the cell never moves the point (nagatoro 12)', () => {
+  it("'43-46; ch 8 epilogue (post-credits scene, first animated here)' walks from 47, and the cell rule names what lies between", () => {
     const rows = [row(11, 42, 39, '39-42'), row(12, 46, 43, '43-46; ch 8 epilogue (post-credits scene, first animated here)')];
     const w = walkContinue(rows[1], buildCoverage(rows, [], canon), { finale: true });
-    expect(w.holes).toEqual([]); expect(w.value).toBe(47); expect(w.kind).toBe('post_series');
+    expect(w.value).toBe(47); expect(w.kind).toBe('post_series');
+    // 8 is a first showing (in the cell); 9-38 nothing anchored here adapts, 39-42 were ep 11 (Sean 2026-12-13: the cell rule stands with its cost)
+    expect(w.facts.cell).toEqual([8, 43, 44, 45, 46]);
+    expect(w.note).toBe('Skips ch 9-42: 39-42 previously adapted in ep 11; 9-38 not adapted in later ep');
   });
 });
 
@@ -198,7 +207,7 @@ describe('the walk — finales, unknown rows, curated agreement', () => {
     const rows = [row(58, 118, 116, '116-118, 123 (graft)'), row(59, 121, 119, '119, 120, 121')];
     const w = walkContinue(rows[1], buildCoverage(rows, [], canon), { finale: true });
     expect(w.value).toBe(122); expect(w.kind).toBe('post_series'); expect(w.stored).toBe(true);
-    expect(w.note).toContain('the anime ends here');
+    expect(w.note).toBe('');
   });
   it('a grafted chapter is touched, never finished: 123 stays unread after ep 58', () => {
     const rows = [row(58, 118, 116, '116-118, 123 (graft)')];
@@ -208,7 +217,7 @@ describe('the walk — finales, unknown rows, curated agreement', () => {
   it('unknown is never finished: unanchored canon rows between leave the walk at END + 1 (ranma 93 → 59)', () => {
     const rows = [row(93, 58, 57, '57-58'), row(121, 183, 158, '158-183')];
     const w = walkContinue(rows[0], buildCoverage(rows, [], canon), { finale: false });
-    expect(w.value).toBe(59); expect(w.kind).toBe('default'); expect(w.note).toContain('skips ahead: ep 121 opens at ch 158');
+    expect(w.value).toBe(59); expect(w.kind).toBe('default'); expect(w.note).toBe('');
   });
   it('a filler row contributes nothing and gets no walk', () => {
     const rows = [row(10, 20, 19, '19-20'), row(11, 22, 21, '21-22')];
@@ -225,5 +234,184 @@ describe('the walk — finales, unknown rows, curated agreement', () => {
     expect(continueAgrees({ ...rows2[1], continue_chapter: 111, continue_kind: 'walk' }, w)).toBe(true);
     const d = walkContinue(rows2[0], index, { finale: false });
     expect(d.stored).toBe(false); expect(continueAgrees(rows2[0], d)).toBe(true);
+  });
+});
+
+// C2 / C5 / C6 (amended 2026-12-13; Sean, RM58 wave 4b, docs/restructure/2026-12-12-rm58/wave4b.md notes 9 to 12): the
+// point flows forward, a skip is a fact on the row, and the note is worded by the ruling. The rows are the ones Sean ruled
+// on by hand (page6's CHECKS), copied from the stored data of 2026-12-13 (chapter_anchors, episodes, episode_annotations);
+// nothing here reads a database or the clock.
+
+type A = [episode: number, start: number | null, end: number, list: string | null];
+const anchors = (rows: A[]): CoverageAnchor[] => rows.map(([episode, start, chapter, list]) => ({ episode, start_chapter: start, chapter, chapters_adapted: list }));
+const typed = (types: Record<number, string>) => (n: number) => types[n];
+const range = (a: number, b: number, t: string): Record<number, string> => Object.fromEntries(Array.from({ length: b - a + 1 }, (_, k) => [a + k, t]));
+const at = (index: CoverageIndex, episode: number) => {
+  const row = index.rows.find((r) => r.episode === episode)!;
+  return { w: walkContinue(row, index, { finale: false }), f: rowFacts(row, index) };
+};
+
+describe('formatNumbers: a pair is written out, a run of three or more takes a hyphen', () => {
+  it('chapters and episodes alike', () => {
+    expect(formatNumbers([40, 41])).toBe('40, 41');
+    expect(formatNumbers([35, 36, 37, 38, 39])).toBe('35-39');
+    expect(formatNumbers([147, 151, 152, 153, 154, 155, 156, 157])).toBe('147, 151-157');
+    expect(formatNumbers([18, 17, 17])).toBe('17, 18');
+    expect(formatNumbers([])).toBe('');
+  });
+});
+
+describe('Food Wars 15-19 (a skip inside an episode; a row that stores its END alone)', () => {
+  const rows = anchors([
+    [12, null, 27, null], [14, null, 33, null], [15, 34, 41, '34, 40-41'], [16, 42, 44, '41 (tail), 42-44, 102 (fragment)'],
+    [17, 35, 37, '35-37'], [18, null, 39, null], [19, 45, 46, '40 (fragment), 44 (tail), 45-46, 50 (fragment)'],
+    [20, 46, 48, '46-48, 49-50 (fragments), 54 (fragment), 56 (fragment)'],
+  ]);
+  const index = buildCoverage(rows, [{ episode: 3, kind: 'graft', chapters: '9, 17' }], typed(range(1, 24, 'canon')));
+  it('15 reads 42: the skip of 35-39 is a note, never the value', () => {
+    const { w, f } = at(index, 15);
+    expect(w.value).toBe(42); expect(w.kind).toBe('default'); expect(w.stored).toBe(true);
+    expect(f.cell).toEqual([34, 40, 41]);
+    expect(f.skips.map((s) => `${s.chapter}:${s.outcome}:${s.episodes.join(',')}`).join('|')).toBe('35:later:17|36:later:17|37:later:17|38:later:18|39:later:18');
+    expect(w.note).toBe('Skips ch 35-39, not adapted until ep 17, 18');
+  });
+  it('16 reads 45; 17 reads 38', () => {
+    expect(at(index, 16).w.value).toBe(45);
+    expect(at(index, 17).w.value).toBe(38);
+  });
+  it('18 stores END 39 alone after 17\'s 35-37: it finishes 38 and 39, and steps over 40-44 (eps 15, 16) to 45', () => {
+    const row18 = index.rows.find((r) => r.episode === 18)!;
+    expect(index.startOf(row18)).toBe(38);
+    expect(index.finishedAt(38, 18)).toBe(true); expect(index.finishedAt(38, 17)).toBe(false);
+    const { w, f } = at(index, 18);
+    expect(w.value).toBe(45); expect(w.kind).toBe('walk');
+    expect(f.cell).toEqual([38, 39]); expect(f.skips).toEqual([]);
+    expect(f.steppedOver).toEqual({ chapters: [40, 41, 42, 43, 44], episodes: [15, 16] });
+    expect(w.note).toBe('Ch 40-44 previously adapted in ep 15, 16');
+  });
+  it('19 reads 46 (ep 20 opens on it): the END is open', () => {
+    const { w } = at(index, 19);
+    expect(w.value).toBe(46); expect(w.kind).toBe('open'); expect(w.note).toBe('Ch 46 partially adapted');
+  });
+  it('an END alone after a not-mapped episode derives no START (14 follows 12 across 13)', () => {
+    const row14 = index.rows.find((r) => r.episode === 14)!;
+    expect(index.notMapped(13)).toBe(true);
+    expect(index.startOf(row14)).toBeNull();
+    expect(index.finishedAt(30, 14)).toBe(false);
+  });
+  it('without D, 38 would never be finished: 15 would say 38 is never adapted (the case fails on a broken D)', () => {
+    const noD = buildCoverage(rows.map((r) => (r.episode === 18 ? { ...r, chapters_adapted: '39' } : r)), [], typed(range(1, 24, 'canon')));
+    expect(at(noD, 15).w.note).not.toBe('Skips ch 35-39, not adapted until ep 17, 18');
+  });
+  it('an END alone whose previous END is not below it derives nothing', () => {
+    const i2 = buildCoverage(anchors([[1, 10, 12, '10-12'], [2, null, 12, null]]), [], typed(range(1, 2, 'canon')));
+    expect(i2.startOf(i2.rows[1])).toBeNull();
+  });
+});
+
+describe('One Piece 425, 432, 504, 510', () => {
+  const types: Record<number, string> = { ...range(500, 512, 'canon'), 506: 'filler', ...range(420, 434, 'canon'), 426: 'filler', 427: 'filler', 428: 'filler', 429: 'filler', 420: 'mixed', 421: 'mixed' };
+  const rows = anchors([
+    [424, 527, 527, '527'], [425, 528, 530, '528, 530'], [431, 530, 530, '530'], [432, 530, 531, '530-531'], [433, 532, 532, '532'],
+    [503, 588, 589, '588-589'], [504, 589, 589, '1, 589'], [505, 590, 590, '590'], [507, 591, 591, '591'], [508, 592, 592, '592'],
+    [509, 592, 592, '592'], [510, 593, 593, '591, 593'], [511, 594, 594, '594'], [512, 594, 594, '593-594'],
+  ]);
+  const index = buildCoverage(rows, [{ episode: 506, kind: 'graft', chapters: '593' }], typed(types));
+  it('425 ("528, 530") reads 530, ep 431 opens on it; 529 is never adapted', () => {
+    const { w } = at(index, 425);
+    expect(w.value).toBe(530); expect(w.kind).toBe('open');
+    expect(w.note).toBe('Skips ch 529, not adapted in later ep · Ch 530 partially adapted');
+  });
+  it('432 reads 532 with no note', () => {
+    const { w } = at(index, 432);
+    expect(w.value).toBe(532); expect(w.note).toBe(''); expect(w.stored).toBe(false);
+  });
+  it('510 ("591, 593") reads 594: 592 was eps 508 and 509', () => {
+    const { w } = at(index, 510);
+    expect(w.value).toBe(594); expect(w.note).toBe('Skips ch 592, previously adapted in ep 508, 509');
+  });
+  it('504 ("1, 589"): more than 100 apart is another numbering, no skip; both stay in the cell', () => {
+    const { w, f } = at(index, 504);
+    expect(f.cell).toEqual([1, 589]); expect(f.skips).toEqual([]); expect(w.value).toBe(590); expect(w.note).toBe('');
+  });
+});
+
+describe('Kenichi 38, 51-56 (a jump across episodes not mapped is flagged, never claimed)', () => {
+  const types = { ...range(35, 60, 'canon'), 51: 'mixed' };
+  const rows = anchors([
+    [37, 97, 99, '97-99'], [38, 101, 103, '101-103'], [39, 103, 105, '103-105'],
+    [51, 144, 145, '144, 145 (elements only; bulk of 145 in ep 53)'],
+    [52, 158, 166, "158-166 (Spark arc; wiki marks 157, the arc opening, as unadapted — OVA page says 'most of the Spark arc')"],
+    [53, 145, 150, '145-146, 148-150 (147 unmarked on wiki chapter page but inside the Eclair arc 144-150 — presumed covered)'],
+    [54, 167, 172, '167, 170-172 (168-169 unmarked on wiki chapter pages — possibly compressed or skipped)'],
+    [55, 106, 109, '106-109 (Apachai Flashback arc — the exact chapters the 2006 TV series skipped between our eps 39-40)'],
+    [56, 175, 177, '175-177'], [57, 178, 180, '178-179, 180 (first half only per Battle 180 infobox)'],
+    [58, 173, 174, '173-174 (Takeda finds James Shiba — deferred from earlier in the YOMI Introduction arc)'],
+  ]);
+  const index = buildCoverage(rows, [], typed(types));
+  it('38 reads 103 (ep 39 opens on it) and names 100, never adapted', () => {
+    const { w } = at(index, 38);
+    expect(w.value).toBe(103); expect(w.note).toBe('Skips ch 100, not adapted in later ep · Ch 103 partially adapted');
+  });
+  it('51 reads 145, open; its jump over 106-143 is not claimed (40-50 are not mapped) but is flagged', () => {
+    const { w, f } = at(index, 51);
+    expect(w.value).toBe(145); expect(w.kind).toBe('open');
+    expect(index.unmappedBetween(39, 51)).toEqual([40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50]);
+    expect(f.skips).toEqual([]);
+    expect(f.unclaimed.map((s) => s.chapter)).toEqual(Array.from({ length: 38 }, (_, k) => 106 + k));
+    expect(f.unclaimed.every((s) => s.acrossUnmapped)).toBe(true);
+    expect(f.unclaimed.find((s) => s.chapter === 106)).toMatchObject({ outcome: 'later', episodes: [55] });
+    expect(w.note).toBe('Ch 145 partially adapted');
+  });
+  it('52 reads 167 and names 146-157 with two outcomes', () => {
+    const { w } = at(index, 52);
+    expect(w.value).toBe(167);
+    expect(w.note).toBe('Skips ch 146-157: 146, 148-150 not adapted until ep 53; 147, 151-157 not adapted in later ep');
+  });
+  it('53 reads 151 and names 147 again (an episode names its own skips every time)', () => {
+    const { w } = at(index, 53);
+    expect(w.value).toBe(151); expect(w.note).toBe('Skips ch 147, not adapted in later ep');
+  });
+  it('55 reads 110, no note; 56 reads 178 and names 173, 174 (ep 58)', () => {
+    expect(at(index, 55).w.value).toBe(110); expect(at(index, 55).w.note).toBe('');
+    const { w } = at(index, 56);
+    expect(w.value).toBe(178); expect(w.note).toBe('Skips ch 173, 174, not adapted until ep 58');
+  });
+  it('an annotation that says what an episode adapts, or a ruling that it is position-less, makes it no longer "not mapped"', () => {
+    const explained = buildCoverage(rows, [40, 41, 42, 43, 44, 45, 46, 47, 48, 49].map((episode) => ({ episode, kind: 'side_story', chapters: null })), typed(types), { suppressed: [50] });
+    expect(explained.unmappedBetween(39, 51)).toEqual([]);
+    expect(at(explained, 51).f.unclaimed).toEqual([]);
+    expect(at(explained, 51).f.skips.length).toBe(38);
+  });
+});
+
+describe('The 100 Girlfriends 19, 22, 35 (every gap in the cell; episodes with no row are not "not mapped")', () => {
+  const rows = anchors([
+    [18, 35, 36, '35-36'], [19, 38, 39, '38-39'], [20, 40, 41, '40-41'], [21, 42, 43, '42-43'], [22, 45, 46, '45-46'],
+    [23, 48, 49, '48-49'], [24, 50, 50, '50, 37'], [33, 77, 81, '77, 81'], [34, 82, 83, '82-83'], [35, 134, 134, '79, 134'], [36, 135, 135, '135, 85, 56'],
+  ]);
+  const index = buildCoverage(rows, [], typed(range(15, 33, 'canon')));
+  it('19 reads 40: 37 waits for ep 24', () => {
+    const { w } = at(index, 19);
+    expect(w.value).toBe(40); expect(w.note).toBe('Skips ch 37, not adapted until ep 24');
+  });
+  it('22 reads 47: 44 is never adapted', () => {
+    const { w } = at(index, 22);
+    expect(w.value).toBe(47); expect(w.note).toBe('Skips ch 44, not adapted in later ep');
+  });
+  it('35 ("79, 134") reads 135 and names every chapter between, by outcome', () => {
+    const { w } = at(index, 35);
+    expect(w.value).toBe(135);
+    expect(w.note).toBe('Skips ch 80-133: 81-83 previously adapted in ep 33, 34; 85 not adapted until ep 36; 80, 84, 86-133 not adapted in later ep');
+  });
+});
+
+describe('continueNote orders its parts by the first chapter each names', () => {
+  it('a skip below the END comes before the open END; stepped over comes after a skip', () => {
+    expect(continueNote({ skips: [{ chapter: 50, outcome: 'never', episodes: [] }], steppedOver: { chapters: [], episodes: [] }, partial: 40 })).toBe('Ch 40 partially adapted · Skips ch 50, not adapted in later ep');
+    expect(continueNote({ skips: [{ chapter: 36, outcome: 'previous', episodes: [17] }], steppedOver: { chapters: [40, 41], episodes: [15] }, partial: null })).toBe('Skips ch 36, previously adapted in ep 17 · Ch 40, 41 previously adapted in ep 15');
+  });
+  it('volume space says vol', () => {
+    expect(continueNote({ skips: [], steppedOver: { chapters: [], episodes: [] }, partial: 3 }, 'vol')).toBe('Vol 3 partially adapted');
   });
 });

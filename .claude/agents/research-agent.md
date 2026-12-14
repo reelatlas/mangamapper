@@ -112,11 +112,11 @@ Read both, fully:
   `partial` names it; a finale's tail stands, C1); page splits live in
   `chapters_adapted`; a row displays its FIRST chapter (`A13`). Chapter-NUMBER
   space only — the manga's own numbering, never a count with specials, never
-  a sequel's or a sibling manga's space. CONTINUE = OPEN THE BOOK HERE (`C2`
-  amended 2026-09-07 with Cursor): the first chapter not yet FINISHED by this
-  or any earlier episode — a hole this episode jumped over, else the END while
-  it is still open (`C1`), else END + 1 stepping over chapters finished
-  earlier; covered means FINISHED, not touched (a sliver, recap, graft,
+  a sequel's or a sibling manga's space. CONTINUE = OPEN THE BOOK HERE, AND
+  IT FLOWS FORWARD (`C2` amended 2026-12-13 by Sean): the END while it is still
+  open (`C1`), else END + 1 stepping over chapters finished at or before this
+  episode; a chapter the episode jumped over never moves it — it is a skip, a
+  fact on the row its note words; covered means FINISHED, not touched (a sliver, recap, graft,
   flashback or restaging never finishes; abridged does). The apply's healer
   DERIVES it from your coverage facts (`lib/coverage.ts`); deliver a
   `continue_points` entry only where you hold page-level facts the walk
@@ -243,7 +243,7 @@ Read both, fully:
 - **A chapter-space check you can run without a source: the stored VOLUME.** An anchor whose volume disagrees with the boundary table's volume for its chapter is in the wrong space (saint-seiya's batch-17 rows sat in Wikipedia's +1 phantom space; seven rows disagreed with their own table) — the `anchor_volume_mismatch` class now lists it; when you see one, say which space every source uses before converting (SaintSeiyaPedia = OUR below 46 but +1 from 47: it numbers the Cygnus omake as 046 — two causes, one +1).
 - **An OVA block can have two "official" date regimes** (hxh G.I. Final: ja-WP's table vs Nippon Animation's sell-through schedule, 2-3 weeks apart on five of seven volumes) — repair only where both regimes agree against the stored value (83/84: a Sunday among Wednesdays), and name the regime choice as a series-level fork.
 - **Un-cross-cutting is a reorder shape** (bleach 152-159: Kubo's parallel fights serialized one after another) — one END regression + one START back-jump, both `rearranged`; page-partitioned wiki fields (each shared chapter split exactly once across rows) are what make such anchors trustworthy.
-- **A reorder's continue is the walk, never the next row's START** (`C2` amended 2026-09-07; the d-gray-man 5 → 2 / bobobo shape retired): after a row that jumped over chapters, the continue is the first of those it left unread (a hole it made); after a back-jump block the walk steps over what earlier rows finished. The next row opening backwards is the generated note ("the anime jumps back: ep 6 opens at ch 3"). Deliver spans with page splits and `rearranged`; the healer does the rest.
+- **A reorder's continue is the walk, never the next row's START** (`C2` amended 2026-12-13; the d-gray-man 5 → 2 / bobobo shape retired): after a row that jumped over chapters, the continue still flows forward (the END while open, else END + 1 stepping over what was finished), and each chapter it jumped is a skip its note names with what became of it; after a back-jump block the walk steps over what earlier rows finished. The next row's move is never in the note. Deliver spans with page splits and `rearranged`; the healer does the rest.
 - **Two fandom hostnames can be ONE wiki** (batch 20 wave 3: `x1999.fandom` == `xtvclamp.fandom`; `solo-leveling.fandom` is an alias of `sololeveling.fandom`). Before counting two wikis as two sources, compare `api.php?action=query&meta=siteinfo` (the `base` / logo) or diff one page byte for byte.
 - **A task premise is a claim, not a fact** (TBATE: "AFG 81-85" was not on the live page — it prints 81-84 → 86). Re-read the live source before arguing from the ask; say so when the premise fails.
 - **Web-short contamination is a BLOCK** (golden-kamuy: rows 25-46 = en-WP's second `{{Episode list}}` of Dōga Gekijō shorts, exactly the flag's 22 conflicts, entered where AFL's title authority stopped). When one row carries a short's title, check the whole run to the next clean row — and the repair is one atomic block, or the seam regresses.

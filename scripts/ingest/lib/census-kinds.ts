@@ -27,7 +27,7 @@ export const CENSUS_CLASS_KINDS: Record<string, CensusClassKind> = {
   related_work_identity_gap: 'violation', related_work_identity_conflict: 'violation', related_work_identity_orphan: 'violation',
   // P5 (2026-09-07, batch 24): an anchor note carrying the same sentence twice is a writer's append loop
   anchor_note_repeated: 'violation',
-  // C2 (amended 2026-09-07 — the coverage walk): a healer row off the walk is a healer that has not run; a curated row off it is Sean's review queue
+  // C2 (amended 2026-09-07, then 2026-12-13 — the point flows forward): a healer row off the walk is a healer that has not run; a curated row off it is Sean's review queue
   continue_offwalk_healer: 'violation', continue_offwalk_curated: 'queue',
   // G9 / G47 (amended 2026-09-07, the stuck rotation): an active AFL page older than 8 days means the hourly refresh is not rotating
   afl_page_stale: 'violation',
@@ -59,6 +59,21 @@ export const CENSUS_CLASS_KINDS: Record<string, CensusClassKind> = {
   pending_airing_no_anchor: 'listing', pending_finished_no_totals: 'listing', pending_no_canon: 'listing',
   // G1 / RM58 call 8: the open flag queue by source and kind, with the oldest of each
   flags_open: 'queue',
+  // RM58 wave 4b (2026-12-13), the classes the mapping of stored labels found (lib/census-map.ts). C6 / C7: a continue's
+  // source with no kind is a writer's fault the coverage healer repairs on its next pass (C7): a violation
+  continue_source_without_kind: 'violation',
+  // the seam of stage 1: a stored word no label record names (lib/labels/outside-list.ts) waits on a ruling that adds
+  // its record, or on a repair of the rows: a queue
+  label_outside_list: 'queue',
+  // T22 / T25: an anime-first series carrying a source status; the series writer's status call is where it is held at
+  // zero, so a hand fix alone is undone by the next refresh: a violation
+  original_with_source_status: 'violation',
+  // T22 / T25: a series with a source whose status is not read yet waits on research (a publication to attach) or a
+  // ruling (a source AniList carries no status for): a queue
+  series_without_source_status: 'queue',
+  // C2 / A44 (amended 2026-12-13; RM58 wave 4b): rows the continue rules cannot settle from the data we hold, listed so
+  // the series is mapped or the row is ruled through the data cycle (RM74); nothing moves on them: listings
+  positionless_unexplained: 'listing', continue_behind_unmapped: 'listing', jump_across_unmapped: 'listing', second_showing_unexplained: 'listing',
 };
 
 /** the suffix printed beside a class count */

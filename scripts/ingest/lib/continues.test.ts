@@ -1,7 +1,7 @@
 // C7 — continue provenance, proven on the rows that ruled it (2026-08-27).
 import { describe, expect, it } from 'vitest';
-import { continueUnprovenanced, curatedOverwritten, isCuratedContinue, isHealerNote, restampedKind } from './continues';
-import { STORED_CONTINUE_KINDS } from './coverage';
+import { continueUnprovenanced, curatedOverwritten, isCuratedContinue, isHealerNote, restampedKind, UNWRITTEN_CONTINUE_KINDS, writeCuratedContinue } from './continues';
+import { READ_CONTINUE_KINDS, STORED_CONTINUE_KINDS } from './coverage';
 import { HEAL } from '../rosters';
 
 describe('C7 continue provenance', () => {
@@ -48,5 +48,21 @@ describe('C6 retired continue kinds', () => {
     const at = files.indexOf('heal-retired-continue-kinds.ts');
     expect(at).toBeGreaterThan(files.indexOf('heal-coverage-continues.ts'));
     expect(HEAL[at]).toMatchObject({ when: 'standard', dryRun: 'reads-flag' });
+  });
+});
+
+// C6 (amended 2026-12-13; Sean, RM58 wave 4b): 'hole' is retired from the kinds a writer stores, and a stored one is still read
+describe('C6 the hole kind, retired 2026-12-13', () => {
+  it('is read, never written', () => {
+    expect(STORED_CONTINUE_KINDS).not.toContain('hole');
+    expect(READ_CONTINUE_KINDS.has('hole')).toBe(true);
+    expect(UNWRITTEN_CONTINUE_KINDS.has('hole')).toBe(true);
+    for (const k of STORED_CONTINUE_KINDS) expect(UNWRITTEN_CONTINUE_KINDS.has(k)).toBe(false);
+  });
+  it('the writer refuses it before it reaches the database', async () => {
+    await expect(writeCuratedContinue('food-wars', 15, { chapter: 35, kind: 'hole', note: 'x' })).rejects.toThrow(/retired/);
+  });
+  it('a stored hole is not restamped as a kind: its row is re-derived whole', () => {
+    expect(restampedKind({ continue_chapter: 35, continue_kind: 'hole', continue_source: 'manual' })).toBeNull();
   });
 });

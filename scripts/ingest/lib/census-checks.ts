@@ -4,6 +4,7 @@
 // the census's asterisk_unreviewed class reads, so the census's one write could move out of it (RM58 call 12).
 
 import { repeatedSegment } from './note-text';
+import { formatNumbers, rowFacts, SAYS_WHAT_IT_ADAPTS, walkContinue, type CoverageAnchor, type CoverageAnnotation, type CoverageIndex } from './coverage';
 
 export type BoundaryRow = { manga_anilist_id: number; volume: number; chapter_start: number; chapter_end: number | null; source: string; source_page: string | null };
 export type MangaSeries = { id: string; total_chapters: number | null; manga_status: string | null };
@@ -82,4 +83,76 @@ export const openFlagLine = (g: FlagGroup): string => `${g.source} ${g.kind}: ${
  * as 'pending'. The ids heal-asterisk-review.ts writes; the census only reads (RM58 call 12). */
 export function asteriskPendingTargets(series: { id: string; asterisk_review: string | null }[], annotated: Set<string>): string[] {
   return series.filter((s) => annotated.has(s.id) && !s.asterisk_review).map((s) => s.id).sort();
+}
+
+// RM58 wave 4b (Sean, 2026-12-13; docs/restructure/2026-12-12-rm58/wave4b.md notes 9 to 12): four LISTINGS of rows the
+// continue rules cannot settle from the data we hold. Each reads one series' coverage index (lib/coverage.ts#buildCoverage,
+// built with the series' ANCHOR_SUPPRESSED list) and returns the lines its class prints; the census only counts them.
+// They list, they never move a value: each waits on research or a ruling through the data cycle.
+
+/** positionless_unexplained (A44, amended 2026-12-13): a row ruled position-less (ANCHOR_SUPPRESSED) with no annotation
+ * that says what it adapts (SAYS_WHAT_IT_ADAPTS) — its display would show an em dash and nothing to say why. */
+export function positionlessUnexplained(seriesId: string, suppressed: readonly number[], annotations: CoverageAnnotation[]): string[] {
+  const says = new Set(annotations.filter((a) => SAYS_WHAT_IT_ADAPTS.has(a.kind)).map((a) => a.episode));
+  return [...suppressed].sort((x, y) => x - y).filter((e) => !says.has(e)).map((e) => `${seriesId}: ep ${e} is ruled position-less (A44) and no annotation says what it adapts — the row would show a dash and nothing to say why`);
+}
+
+/** the stretches episodes not mapped may hold: between the last mapped row before a run of them and the first after it,
+ * above the one's END and below the other's START (its first chapter where no START is stored) */
+export function unmappedStretches(index: CoverageIndex): { from: number; to: number; episodes: number[]; lo: number; hi: number }[] {
+  const out: { from: number; to: number; episodes: number[]; lo: number; hi: number }[] = [];
+  for (let k = 1; k < index.rows.length; k++) {
+    const a = index.rows[k - 1], b = index.rows[k];
+    const episodes = index.unmappedBetween(a.episode, b.episode);
+    if (!episodes.length) continue;
+    out.push({ from: a.episode, to: b.episode, episodes, lo: Number(a.chapter), hi: index.startOf(b) ?? rowFacts(b, index).cell[0] });
+  }
+  return out;
+}
+
+/** continue_behind_unmapped (C2, amended 2026-12-13): a row after a run of episodes not mapped whose value lands in the
+ * stretch they may hold (above the last END before them, below the next START after them): those episodes may already
+ * have adapted the chapter the point names. Kenichi 55 reads 110, inside 106-143 where 40-50 sit unmapped. */
+export function continueBehindUnmapped(seriesId: string, index: CoverageIndex): string[] {
+  const stretches = unmappedStretches(index);
+  const out: string[] = [];
+  for (const row of index.rows) {
+    const w = walkContinue(row, index, { finale: false }); // the value; a finale's kind does not move it
+    const hit = stretches.find((s) => row.episode >= s.to && w.value > s.lo && w.value < s.hi);
+    if (hit) out.push(`${seriesId}: ep ${row.episode} reads ${w.value}, inside ch ${Math.floor(hit.lo) + 1}-${Math.ceil(hit.hi) - 1} that ep ${formatNumbers(hit.episodes)} (not mapped) may hold — map them, then the point is sure`);
+  }
+  return out;
+}
+
+/** jump_across_unmapped (C2, amended 2026-12-13): the jump into a row across episodes not mapped, never claimed as a
+ * skip (rowFacts' `unclaimed`): one line a row, so the series is mapped and the skip can be ruled (RM74). */
+export function jumpsAcrossUnmapped(seriesId: string, index: CoverageIndex): string[] {
+  const out: string[] = [];
+  for (const row of index.rows) {
+    const f = rowFacts(row, index);
+    if (!f.unclaimed.length) continue;
+    const prev = index.prevRow(row.episode);
+    const between = prev ? index.unmappedBetween(prev.episode, row.episode) : [];
+    out.push(`${seriesId}: ep ${row.episode} jumps over ch ${formatNumbers(f.unclaimed.map((s) => s.chapter))} after ep ${formatNumbers(between)} (not mapped) — no skip is claimed until they are mapped`);
+  }
+  return out;
+}
+
+/** the annotation kinds that explain a chapter shown far below the START a second time */
+const SECOND_SHOWING_SAYS: ReadonlySet<string> = new Set(['rearranged', 'graft', 'recap']);
+
+/** second_showing_unexplained (Sean 2026-12-13, the twelfth note: a flashback of material already seen is a piece, never
+ * in "Ch adapted"; no rule of its own yet, A12 / A31 the nearest): a chapter a row's cell holds as adapted, more than
+ * five below its START, that an earlier episode had already adapted, on an episode with no rearranged, graft or recap
+ * annotation. Each is ruled through the data cycle as a piece (out of the cell) or a first showing (it stays). */
+export function secondShowingsUnexplained(seriesId: string, index: CoverageIndex, annotations: CoverageAnnotation[]): string[] {
+  const explained = new Set(annotations.filter((a) => SECOND_SHOWING_SAYS.has(a.kind)).map((a) => a.episode));
+  const out: string[] = [];
+  for (const row of index.rows) {
+    const start = row.start_chapter == null ? null : Number(row.start_chapter);
+    if (start == null || explained.has(row.episode)) continue;
+    const seen = rowFacts(row, index).cell.filter((c) => start - c > 5).map((c) => ({ c, by: index.finishedBy(c, row.episode).filter((e) => e !== row.episode) })).filter((x) => x.by.length);
+    if (seen.length) out.push(`${seriesId}: ep ${row.episode} (START ${start}) holds ${seen.map((x) => `ch ${x.c} (first adapted in ep ${x.by[0]})`).join(', ')} as adapted, and nothing says why it is shown again — a piece, or a first showing?`);
+  }
+  return out;
 }

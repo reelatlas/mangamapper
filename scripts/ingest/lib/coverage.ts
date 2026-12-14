@@ -1,16 +1,15 @@
-// C2 (amended 2026-09-07 — "open the book here"; Sean with Cursor after batch 23 wave 1): THE COVERAGE WALK.
+// C2 (amended 2026-12-13 — "the point flows forward"; Sean, RM58 wave 4b, docs/restructure/2026-12-12-rm58/wave4b.md
+// notes 9 to 12): THE COVERAGE WALK.
 //
-// The continue is where a reader who stops watching after this episode OPENS THE BOOK: the first chapter not yet
-// FINISHED by this or any earlier episode in watch order. Three candidates, the lowest wins:
-//   1. a HOLE this episode made — a chapter inside its own span that it jumped over (record-of-ragnarok 18 plays
-//      31 then 34: the reader has not read 32 → continue 32);
-//   2. its END, when the END chapter is still OPEN — a first-time remainder is pending (C1: the next canon / mixed
-//      row starts on it, or the span marks it page-partial and no row at or before this one closes it);
-//   3. END + 1, stepping over every chapter finished at or before this episode (eyeshield-21 54: 110 was ep 52 and
-//      111 is unread until ep 57 → 111; a stretch never adapted stops the walk at its first chapter).
-// What the NEXT episode does is a NOTE, never the number — the next row's START is on screen already (parity, the
-// old C2 value, survives as that note). Holes made by EARLIER episodes never pull a later row's number back: the
-// owning row said so, the next row echoes it, the strip carries the series-wide list.
+// The continue is where a reader who stops watching after this episode opens the book, and it flows FORWARD:
+//   1. its END, while the END chapter is still OPEN — a first-time remainder is pending (C1: the next canon / mixed
+//      row starts on it, or the span marks it page-partial and no row at or before this one closes it; Kenichi 51
+//      reads 145);
+//   2. else END + 1, stepping over every chapter finished at or before this episode (eyeshield-21 54: 110 was ep 52
+//      and 111 is unread until ep 57 → 111; Food Wars 18: 40-44 were eps 15-16 → 45).
+// A chapter the episode jumped over NEVER moves the value (Food Wars 15 reads 42, One Piece 425 reads 530): a skip is
+// a FACT on the row (rowFacts), with what became of each chapter, and the note words it (continueNote). The 'hole'
+// candidate of 2026-09-07 is retired; a stored 'hole' is read, never written.
 //
 // FINISHED = substantively adapted (T28): a position (START / END — A10 / A47 already judged it), a bare listing in
 // chapters_adapted, or an `abridged` annotation. A page-ranged or partial listing TOUCHES (the chapter stays open);
@@ -19,7 +18,6 @@
 // number. Volume-space owners (T24) walk in volumes with the same code. Pure; ONE derivation for the healer, the
 // audit and the apply (P2); unit-tested on the rows that ruled it.
 import { allSegments, volumeUnit } from './sliver';
-import { c3Ahead } from './c3';
 
 export type CoverageAnchor = {
   episode: number;
@@ -34,9 +32,15 @@ export type CoverageAnchor = {
 };
 export type CoverageAnnotation = { episode: number; kind: string; chapters: string | null };
 export type Touch = 'whole' | 'part' | 'never';
-export type ContinueKind = 'hole' | 'open' | 'walk' | 'default' | 'post_series';
-/** the kinds a STORED continue may carry (C6, amended 2026-09-07): 'default' is never stored — the display derives END + 1 */
-export const STORED_CONTINUE_KINDS = ['hole', 'open', 'walk', 'post_series'] as const;
+export type ContinueKind = 'open' | 'walk' | 'default' | 'post_series';
+/** the kinds a writer STORES (C6, amended 2026-12-13): 'default' is never stored as a kind — a stored END + 1 (a row
+ * whose note says a skip) takes 'walk' (kindFor); 'hole' is retired: read on a stored row, never written */
+export const STORED_CONTINUE_KINDS = ['open', 'walk', 'post_series'] as const;
+/** every kind a stored row may still carry and be read without error: the stored kinds and the retired 'hole' */
+export const READ_CONTINUE_KINDS: ReadonlySet<string> = new Set([...STORED_CONTINUE_KINDS, 'hole']);
+/** the annotation kinds that say what an episode with no chapters adapts (RM58, 2026-12-13): an episode carrying one
+ * is explained, never "not mapped"; a position-less row (A44) with none is listed (positionless_unexplained) */
+export const SAYS_WHAT_IT_ADAPTS: ReadonlySet<string> = new Set(['adopted', 'side_source', 'chain_source', 'side_story', 'recap', 'partial', 'graft', 'loose_parallel']);
 
 const SCRAP = /sliver|teaser|cold[- ]open|fragment|panel|scrap|recap|flashback|montage|preview|replay|relocat|graft|restag|re-?staged|re-?shown|retold|clip|condens|motif|echo|allud|callback|homage|mirror|reprise|revisit|nod to|wrap-?up|wrap\b/i;
 const WHOLE_WORDS = /\b(complete|in full|whole|entire|full chapter)\b/i;
@@ -124,25 +128,70 @@ export type CoverageIndex = {
   endOpenAt: (row: CoverageAnchor, episode: number) => boolean;
   /** the first row AFTER `episode` that finishes `chapter` (null = never, so far) */
   finishedLaterBy: (chapter: number, episode: number) => number | null;
+  /** the rows at or before `episode` whose contribution finishes `chapter` by then, in watch order */
+  finishedBy: (chapter: number, episode: number) => number[];
   /** the units this row names (touch ≠ never) plus its positions */
   listed: (row: CoverageAnchor) => Map<number, Touch>;
+  /** the row's START: the stored one, else the one derived for a row that stores its END alone (D, below), else null */
+  startOf: (row: CoverageAnchor) => number | null;
+  /** an episode typed canon or mixed that holds no chapters and says nothing of what it adapts (RM58, 2026-12-13) */
+  notMapped: (episode: number) => boolean;
+  /** the not-mapped episodes strictly between two episode numbers */
+  unmappedBetween: (from: number, to: number) => number[];
+  /** the anchored canon / mixed row before `episode` (null at the start) */
+  prevRow: (episode: number) => CoverageAnchor | null;
 };
 
 const ANNOTATION_TOUCH: Record<string, Touch | undefined> = { abridged: 'whole', partial: 'part', graft: 'never', recap: 'never' };
 
-/** build the coverage index for ONE series: `typeOf` reads the episode's type (undefined = no row → treated as canon, the AFL-lag case) */
-export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAnnotation[], typeOf: (episode: number) => string | undefined): CoverageIndex {
+export type CoverageOpts = {
+  /** the episodes ruled position-less for this series (A44, ANCHOR_SUPPRESSED): never "not mapped" */
+  suppressed?: readonly number[];
+};
+
+/** build the coverage index for ONE series: `typeOf` reads the episode's type (undefined = no row → treated as canon, the AFL-lag case).
+ * NOT MAPPED (RM58, Sean 2026-12-13): an episode typed canon or mixed with no anchor, not in ANCHOR_SUPPRESSED (pass
+ * `opts.suppressed`), and carrying no annotation that says what it adapts (SAYS_WHAT_IT_ADAPTS). Episodes are walked
+ * as integers between two rows, so a fractional special between them is never read as not mapped. */
+export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAnnotation[], typeOf: (episode: number) => string | undefined, opts: CoverageOpts = {}): CoverageIndex {
   const rows = anchors
     .filter((a) => a.chapter != null && Number.isFinite(Number(a.episode)))
     .filter((a) => { const t = typeOf(a.episode); return t === undefined || t === 'canon' || t === 'mixed'; })
     .sort((x, y) => x.episode - y.episode);
   const annByEp = new Map<number, CoverageAnnotation[]>();
   for (const a of annotations) annByEp.set(a.episode, [...(annByEp.get(a.episode) ?? []), a]);
+  const anchored = new Set(anchors.filter((a) => a.chapter != null).map((a) => Number(a.episode)));
+  const suppressed = new Set(opts.suppressed ?? []);
+  const explained = new Set(annotations.filter((a) => SAYS_WHAT_IT_ADAPTS.has(a.kind)).map((a) => a.episode));
+  const notMapped = (episode: number): boolean => {
+    const t = typeOf(episode);
+    return (t === 'canon' || t === 'mixed') && !anchored.has(episode) && !suppressed.has(episode) && !explained.has(episode);
+  };
+  const unmappedBetween = (from: number, to: number): number[] => {
+    const out: number[] = [];
+    for (let n = Math.floor(from) + 1; n < to; n++) if (notMapped(n)) out.push(n);
+    return out;
+  };
   const listedOf = new Map<number, Map<number, Touch>>();
+  const derivedStart = new Map<number, number>();
   const byChapter = new Map<number, Contribution[]>();
+  let prev: CoverageAnchor | null = null;
   for (const r of rows) {
     const span = spanContributions(r.chapters_adapted);
-    const end = Number(r.chapter), start = r.start_chapter == null ? null : Number(r.start_chapter);
+    const end = Number(r.chapter);
+    let start = r.start_chapter == null ? null : Number(r.start_chapter);
+    // D (RM58, Sean 2026-12-13: "a row that stores its last chapter alone — both use the one working"): a row that
+    // stores its END alone (no START, no list) holds from the chapter after the previous canon / mixed row's END up
+    // to its own END, when that previous row is mapped, no not-mapped episode sits between them, and the previous
+    // END is below this END. The app derives the same start for display (src/lib/mapping.ts#canonEpStartCh: the
+    // previous canon episode's end + 1, clamped to this END); it is stated here, not imported (P2: scripts never
+    // read src/). Food Wars 18 stores END 39 alone after 17's 35-37: it finishes 38 and 39.
+    if (start == null && !String(r.chapters_adapted ?? '').trim() && prev && Number(prev.chapter) < end && !unmappedBetween(prev.episode, r.episode).length) {
+      start = Math.min(end, Math.floor(Number(prev.chapter)) + 1);
+      derivedStart.set(r.episode, start);
+      for (let c = start; c < end; c++) span.set(c, 'whole');
+    }
+    prev = r;
     // positions are substantive by A10 / A47: a START or END the span does not qualify is finished by the position
     // itself (an afg row with no span, an END-only continua pin); only the span's own page range keeps an END open
     if (start != null && !span.has(start)) span.set(start, 'whole');
@@ -185,13 +234,14 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
     }
     return false;
   };
-  const finishedAt = (chapter: number, episode: number): boolean =>
-    (byChapter.get(chapter) ?? []).some((k) => {
+  const finishedBy = (chapter: number, episode: number): number[] =>
+    (byChapter.get(chapter) ?? []).filter((k) => {
       if (k.episode > episode) return false;
       if (k.touch === 'whole' || k.isStart) return true;
       if (k.isEnd) { const r = rowOf.get(k.episode); return !!r && !endOpenAt(r, episode); }
       return false;
-    });
+    }).map((k) => k.episode);
+  const finishedAt = (chapter: number, episode: number): boolean => finishedBy(chapter, episode).length > 0;
   const finishedLaterBy = (chapter: number, episode: number): number | null => {
     for (const k of byChapter.get(chapter) ?? []) {
       if (k.episode <= episode) continue;
@@ -199,7 +249,141 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
     }
     return null;
   };
-  return { rows, byChapter, nextRow, finishedAt, endOpenAt, finishedLaterBy, listed: (row) => listedOf.get(row.episode) ?? new Map() };
+  const prevRow = (episode: number): CoverageAnchor | null => { let p: CoverageAnchor | null = null; for (const r of rows) { if (r.episode >= episode) break; p = r; } return p; };
+  const startOf = (row: CoverageAnchor): number | null => (row.start_chapter != null ? Number(row.start_chapter) : derivedStart.get(row.episode) ?? null);
+  return { rows, byChapter, nextRow, finishedAt, finishedBy, endOpenAt, finishedLaterBy, listed: (row) => listedOf.get(row.episode) ?? new Map(), startOf, notMapped, unmappedBetween, prevRow };
+}
+
+export type SkipOutcome = 'previous' | 'later' | 'never';
+/** a chapter the row skipped and what became of it: finished by earlier episodes (named), first finished by a later
+ * one (named), or never adapted. `acrossUnmapped` marks a skip of the jump into the row that is NOT claimed, since a
+ * not-mapped episode sits between the previous mapped row and this one (RM58, 2026-12-13): jump_across_unmapped lists it */
+export type Skip = { chapter: number; outcome: SkipOutcome; episodes: number[]; acrossUnmapped?: true };
+
+export type RowFacts = {
+  episode: number;
+  end: number;
+  /** the chapters the row adapts, as the "Ch adapted" cell shows them */
+  cell: number[];
+  /** every claimed skip, in chapter order */
+  skips: Skip[];
+  /** the jump into the row across a not-mapped episode: never claimed, each flagged acrossUnmapped */
+  unclaimed: Skip[];
+  /** chapters between END + 1 and the value that earlier episodes finished, with the episodes that did */
+  steppedOver: { chapters: number[]; episodes: number[] };
+  /** the END chapter while it is open (C1), else null */
+  partial: number | null;
+  /** the continue value (C2, amended 2026-12-13) */
+  value: number;
+};
+
+/** C2 / C5 (amended 2026-12-13; Sean, RM58 wave 4b): the facts of ONE anchored canon / mixed row, from which the
+ * value and the note are both read.
+ *   - cell: the stored list less its scraps (a unit the row shows only as a scrap, 'never', is not adapted here) and
+ *     less anything above the END (A47: never finished here); a row with no list holds START to END (the START
+ *     derived for an END-only row, D), or its END alone.
+ *   - skips: (1) every integer chapter missing between two consecutive chapters of the cell, unless the two are more
+ *     than 100 apart (another numbering: no skip — One Piece 504 holds "1, 589"); (2) every chapter between the
+ *     furthest END an earlier row reached and the cell's first, when that distance is at most 100 and the row states
+ *     a START or a list. (2) is not claimed across a not-mapped episode: those go to `unclaimed`. A chapter the row
+ *     itself shows (even as a scrap) is not a skip. An episode names its own skips every time, also where an earlier
+ *     episode named the same chapter (Kenichi 53 names 147 again).
+ *   - the value: the END while it is open, else END + 1 stepping over every chapter finished at or before this
+ *     episode; a skip never moves it. */
+export function rowFacts(row: CoverageAnchor, index: CoverageIndex): RowFacts {
+  const ep = row.episode;
+  const end = Number(row.chapter);
+  const listed = index.listed(row);
+  const start = index.startOf(row);
+  const hasList = !!String(row.chapters_adapted ?? '').trim();
+  const cellSet = new Set<number>();
+  if (hasList) {
+    const stored = spanContributions(row.chapters_adapted);
+    for (const c of [...stored.keys(), ...(start != null ? [start] : []), end]) if (c <= end && listed.get(c) !== 'never') cellSet.add(c);
+  } else if (start != null) {
+    for (let c = start; c < end; c++) cellSet.add(c);
+    cellSet.add(end);
+  } else cellSet.add(end);
+  const cell = [...cellSet].sort((x, y) => x - y);
+  const outcomeOf = (c: number): Skip => {
+    const before = index.finishedBy(c, ep).filter((e) => e !== ep);
+    if (before.length) return { chapter: c, outcome: 'previous', episodes: [...new Set(before)].sort((x, y) => x - y) };
+    const later = index.finishedLaterBy(c, ep);
+    return later != null ? { chapter: c, outcome: 'later', episodes: [later] } : { chapter: c, outcome: 'never', episodes: [] };
+  };
+  const skips: Skip[] = [], unclaimed: Skip[] = [];
+  // (1) the gaps inside the cell
+  for (let k = 1; k < cell.length; k++) {
+    if (cell[k] - cell[k - 1] > 100) continue;
+    for (let c = Math.floor(cell[k - 1]) + 1; c < cell[k]; c++) if (!listed.has(c)) skips.push(outcomeOf(c));
+  }
+  // (2) the jump into the row, past the furthest END any earlier row reached
+  const earlier = index.rows.filter((r) => r.episode < ep);
+  if (earlier.length && (row.start_chapter != null || hasList)) {
+    const top = Math.max(...earlier.map((r) => Number(r.chapter)));
+    const first = cell[0];
+    if (first - top <= 100) {
+      const prev = index.prevRow(ep);
+      const across = prev != null && index.unmappedBetween(prev.episode, ep).length > 0;
+      for (let c = Math.floor(top) + 1; c < first; c++) {
+        if (listed.has(c) || skips.some((s) => s.chapter === c)) continue;
+        if (across) unclaimed.push({ ...outcomeOf(c), acrossUnmapped: true }); else skips.push(outcomeOf(c));
+      }
+    }
+  }
+  skips.sort((x, y) => x.chapter - y.chapter);
+  // the value: from the next INTEGER unit (a fractional END, ajin 19 → 27.5, continues at 28, never 28.5)
+  const open = index.endOpenAt(row, ep);
+  let walk = Math.floor(end) + 1;
+  while (walk <= end + 500 && index.finishedAt(walk, ep)) walk++;
+  const value = open ? end : walk;
+  const stepped: number[] = [];
+  const steppedEps = new Set<number>();
+  if (!open) for (let c = Math.floor(end) + 1; c < value; c++) { stepped.push(c); for (const e of index.finishedBy(c, ep)) steppedEps.add(e); }
+  return { episode: ep, end, cell, skips, unclaimed, steppedOver: { chapters: stepped, episodes: [...steppedEps].sort((x, y) => x - y) }, partial: open ? end : null, value };
+}
+
+/** a list of chapters or episodes as the notes write it (RM58, Sean 2026-12-13): a pair is written out ("40, 41"), a
+ * run of three or more takes a hyphen ("35-39") — one formatter for chapters and episodes alike */
+export function formatNumbers(xs: number[]): string {
+  const s = [...new Set(xs)].sort((a, b) => a - b), out: string[] = [];
+  for (let i = 0; i < s.length; i++) {
+    let j = i;
+    while (j + 1 < s.length && s[j + 1] === s[j] + 1) j++;
+    out.push(j - i >= 2 ? `${s[i]}-${s[j]}` : s.slice(i, j + 1).join(', '));
+    i = j;
+  }
+  return out.join(', ');
+}
+
+const OUTCOME_ORDER: SkipOutcome[] = ['previous', 'later', 'never'];
+const outcomePhrase = (o: SkipOutcome, xs: Skip[]): string =>
+  o === 'previous' ? `previously adapted in ep ${formatNumbers(xs.flatMap((x) => x.episodes))}` : o === 'later' ? `not adapted until ep ${formatNumbers(xs.flatMap((x) => x.episodes))}` : 'not adapted in later ep';
+
+/** C6 (amended 2026-12-13): the note, worded by Sean's ruling from a row's facts, its parts ordered by the first chapter
+ * each names and joined by ' · ':
+ *   - a skip with one outcome: "Skips ch 592, previously adapted in ep 508, 509" / "Skips ch 37, not adapted until ep
+ *     24" / "Skips ch 529, not adapted in later ep";
+ *   - a skip with more than one, in the order previous, later, never: "Skips ch 80-133: 81-83 previously adapted in
+ *     ep 33, 34; 85 not adapted until ep 36; 80, 84, 86-133 not adapted in later ep";
+ *   - stepped over: "Ch 40-44 previously adapted in ep 15, 16" (no "Skips");
+ *   - the END open: "Ch 46 partially adapted".
+ * Only what the row's columns cannot show; '' when there is nothing to say. The words for a scrap ("End of ch",
+ * "Scene from ch") are not ruled yet and are not written. */
+export function continueNote(f: Pick<RowFacts, 'skips' | 'steppedOver' | 'partial'>, unit: 'ch' | 'vol' = 'ch'): string {
+  const Unit = unit === 'ch' ? 'Ch' : 'Vol';
+  const parts: [number, string][] = [];
+  if (f.skips.length) {
+    const groups = OUTCOME_ORDER.map((o) => [o, f.skips.filter((s) => s.outcome === o)] as const).filter(([, xs]) => xs.length);
+    const all = formatNumbers(f.skips.map((s) => s.chapter));
+    const text = groups.length === 1
+      ? `Skips ${unit} ${all}, ${outcomePhrase(groups[0][0], groups[0][1])}`
+      : `Skips ${unit} ${all}: ${groups.map(([o, xs]) => `${formatNumbers(xs.map((x) => x.chapter))} ${outcomePhrase(o, xs)}`).join('; ')}`;
+    parts.push([Math.min(...f.skips.map((s) => s.chapter)), text]);
+  }
+  if (f.steppedOver.chapters.length) parts.push([f.steppedOver.chapters[0], `${Unit} ${formatNumbers(f.steppedOver.chapters)} previously adapted in ep ${formatNumbers(f.steppedOver.episodes)}`]);
+  if (f.partial != null) parts.push([f.partial, `${Unit} ${f.partial} partially adapted`]);
+  return parts.map((p, i) => [p[0], i, p[1]] as const).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map((p) => p[2]).join(' · ').slice(0, 600);
 }
 
 export type WalkResult = {
@@ -208,85 +392,31 @@ export type WalkResult = {
   /** the chapter to open the book at */
   value: number;
   kind: ContinueKind;
-  /** false when the display's derived END + 1 already says it (kind 'default') */
+  /** false only when the display's derived END + 1 already says it all: kind 'default' and nothing to note */
   stored: boolean;
-  holes: number[];
-  /** chapters between END and the value that earlier episodes finished, with the episodes that did */
-  finishedEarlier: { chapters: number[]; episodes: number[] };
-  /** chapters this episode listed ABOVE the value (C3: skip on arrival) */
-  ahead: number[];
-  /** the next anchored canon / mixed row and its START (null = unknown) */
-  next: { episode: number; start: number | null } | null;
+  facts: RowFacts;
+  /** the ruled note ('' when there is nothing to say) */
   note: string;
 };
 
-const ranges = (chs: number[]): string => {
-  const out: [number, number][] = [];
-  for (const c of [...new Set(chs)].sort((a, b) => a - b)) { const last = out[out.length - 1]; if (last && c === last[1] + 1) last[1] = c; else out.push([c, c]); }
-  return out.map(([a, b]) => (a === b ? `${a}` : `${a}-${b}`)).join(', ');
-};
-const epRanges = (eps: number[]): string => {
-  const r = ranges(eps);
-  return `${r.includes('-') || r.includes(',') ? 'eps' : 'ep'} ${r}`;
-};
-
+/** the note of 2026-09-07 led with this prefix, and stored rows may still carry it; a note written since 2026-12-13
+ * carries none (the ruled words are read by people). continues.ts#HEALER_NOTE_PREFIXES keeps it so an old healer note
+ * on a curated row is still recognized (C7). Never written. */
 export const WALK_NOTE_PREFIX = 'C2 walk (2026-09-07)';
 
 /** derive the continue for ONE anchored canon / mixed row; `finale` = the series is finished and this is its last anchored row */
 export function walkContinue(row: CoverageAnchor, index: CoverageIndex, opts: { finale: boolean; unit?: 'ch' | 'vol' }): WalkResult {
-  const unit = opts.unit ?? 'ch';
-  const end = Number(row.chapter);
-  const ep = row.episode;
-  const listed = index.listed(row);
-  // 1. holes this episode made: between its floor and its END, unnamed, not finished so far. The floor is the START, or a
-  // named unit at most five below it (RoK 18 plays 31 then 34 from a START of 34); a far-earlier unit is a relocated
-  // fragment (A12 — nagatoro 12's 'ch 8 epilogue, first animated here' under a START of 43) and never the floor
-  const named = [...listed.entries()].filter(([, t]) => t !== 'never').map(([c]) => c);
-  const start = row.start_chapter == null ? null : Number(row.start_chapter);
-  const near = start == null ? named : named.filter((c) => c <= start && start - c <= 5);
-  const lo = start != null ? Math.min(start, ...near) : named.length ? Math.min(...named) : end;
-  const holes: number[] = [];
-  if (end - lo <= 100) for (let c = lo + 1; c < end; c++) if (!listed.has(c) && !index.finishedAt(c, ep)) holes.push(c);
-  // 2. the END still open
-  const open = index.endOpenAt(row, ep);
-  // 3. the forward walk — from the next INTEGER unit (a fractional END, ajin 19 → 27.5, continues at 28, never 28.5)
-  let walk = Math.floor(end) + 1;
-  while (walk <= end + 500 && index.finishedAt(walk, ep)) walk++;
-  const value = holes.length ? holes[0] : open ? end : walk;
-  let kind: ContinueKind = holes.length ? 'hole' : open ? 'open' : walk > Math.floor(end) + 1 ? 'walk' : 'default';
+  const facts = rowFacts(row, index);
+  const end = facts.end;
+  let kind: ContinueKind = facts.partial != null ? 'open' : facts.value > Math.floor(end) + 1 ? 'walk' : 'default';
   if (opts.finale) kind = 'post_series';
-  const stored = kind !== 'default';
-  const finishedChapters: number[] = [];
-  const finishedEps = new Set<number>();
-  if (!holes.length && !open) for (let c = Math.floor(end) + 1; c < value; c++) {
-    finishedChapters.push(c);
-    for (const k of index.byChapter.get(c) ?? []) if (k.episode <= ep && (k.touch === 'whole' || k.isStart || k.isEnd)) finishedEps.add(k.episode);
-  }
-  const ahead = c3Ahead(row.chapters_adapted, value).filter((c) => listed.get(c) !== 'never');
-  const g = index.nextRow(ep);
-  const next = g ? { episode: g.episode, start: g.start_chapter == null ? null : Number(g.start_chapter) } : null;
-  // the note: three facts, generated, episodes named as ranges (never hand prose)
-  const parts: string[] = [];
-  if (holes.length) {
-    const later = index.finishedLaterBy(holes[0], ep);
-    parts.push(`this episode skipped ${unit} ${ranges(holes)} (unread)${later ? ` — ep ${later} adapts ${holes.length > 1 ? 'them' : 'it'}` : ' — never adapted so far'}`);
-  }
-  if (open && !holes.length) {
-    const closer = g && next?.start === end ? g.episode : index.finishedLaterBy(end, ep);
-    parts.push(`${unit} ${end} is left open here${closer ? ` — ep ${closer} finishes it` : ''}`);
-  }
-  if (finishedChapters.length) parts.push(`${unit} ${ranges(finishedChapters)} already adapted (${epRanges([...finishedEps])})`);
-  if (ahead.length) parts.push(`already seen here: ${unit} ${ranges(ahead)} — skip on arrival`);
-  if (next) {
-    if (next.start == null) parts.push(`ep ${next.episode}'s start is unknown`);
-    else if (next.start > value) parts.push(`the anime skips ahead: ep ${next.episode} opens at ${unit} ${next.start}`);
-    else if (next.start < value) parts.push(`the anime jumps back: ep ${next.episode} opens at ${unit} ${next.start}`);
-  } else if (opts.finale) parts.push('the anime ends here — the book continues');
-  const note = `${WALK_NOTE_PREFIX}: open the book at ${unit} ${value}${parts.length ? ' — ' + parts.join('; ') : ''}`.slice(0, 600);
-  return { episode: ep, end, value, kind, stored, holes, finishedEarlier: { chapters: finishedChapters, episodes: [...finishedEps].sort((a, b) => a - b) }, ahead, next, note };
+  const note = continueNote(facts, opts.unit ?? 'ch');
+  // a row whose value is END + 1 still carries its note when it skipped (RM58: a skip is a fact on the row), so it is stored
+  const stored = kind !== 'default' || note !== '';
+  return { episode: row.episode, end, value: facts.value, kind, stored, facts, note };
 }
 
-/** the stored VALUE agrees with the walk: the walk's value, or nothing where the walk says END + 1 — a stored END + 1 is redundant, never wrong */
+/** the stored VALUE agrees with the walk: the walk's value, or nothing where the walk stores nothing (END + 1 and no note) */
 export const continueValueAgrees = (row: CoverageAnchor, w: WalkResult): boolean =>
   row.continue_chapter == null ? !w.stored : Number(row.continue_chapter) === w.value;
 
@@ -308,9 +438,10 @@ export const curatedStandsByRuling = (row: CoverageAnchor, w: WalkResult, index:
 };
 
 /** the walk stopped at a unit NO anchored row touches — an unknown (A14), not a fact about the adaptation */
-export const walkStoppedAtUnknown = (w: WalkResult, index: CoverageIndex): boolean => w.kind !== 'open' && !w.holes.length && !index.byChapter.has(w.value);
+export const walkStoppedAtUnknown = (w: WalkResult, index: CoverageIndex): boolean => w.kind !== 'open' && !index.byChapter.has(w.value);
 
-/** the kind a stored row should carry for this walk (C6): the walk's own, or 'walk' for a curated value the healer would not store */
+/** the kind a stored row should carry for this walk (C6, amended 2026-12-13): the walk's own, or 'walk' for an END + 1 that is
+ * stored (a row whose note says a skip, or a curated value) — the labels' "Next chapter" */
 export const kindFor = (w: WalkResult): Exclude<ContinueKind, 'default'> => (w.kind === 'default' ? 'walk' : w.kind);
 
 /** the stored continue agrees with the walk in value AND kind (the healer's own test; a curated row is judged on value by the audit) */

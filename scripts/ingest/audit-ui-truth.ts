@@ -14,8 +14,10 @@
 import { selectAll } from './lib/db';
 import { anchorNotesRepeated, boundariesBeyondTotal, openFlagGroups, openFlagLine, tableVolumeMismatch, type MangaSeries } from './lib/census-checks';
 import { censusKindLines, censusKindMark, censusKindSummary } from './lib/census-kinds';
+import { anchorsOnNoncanonRows, continueSourceWithoutKind, originalWithSourceStatus, seriesWithoutSourceStatus } from './lib/census-map';
+import { columns as labelColumns } from './lib/labels';
+import { wordsOutsideList } from './lib/labels/outside-list';
 import { namesAndOrigins, shortNamesOf } from './lib/names';
-import { c3Ahead, hasSkipLanguage } from './lib/c3';
 import { COMMUNITY_COUNT_OVERRIDES, CONTINUA_SUPPRESSED, EPISODE_TYPE_OVERRIDES, SOURCE_NUMBERING_SHIFTS, translateEpisodeNumber } from './lib/resolve';
 import { AIRDATE_REGRESSION_THRESHOLD_DAYS, airdateOrderWalk } from './lib/airdate-order';
 import { offWindowRows, seriesDatesInvalid } from './lib/wiki-identity';
@@ -29,6 +31,7 @@ import { AIR_DATE_OVERRIDES } from './lib/rulings/air-dates';
 import { EPISODE_TITLE_OVERRIDES } from './lib/rulings/episode-titles';
 import { continueUnprovenanced, curatedOverwritten, isCuratedContinue } from './lib/continues';
 import { buildCoverage, continueAgrees, continueValueAgrees, curatedStandsByRuling, walkContinue, type CoverageAnchor, type CoverageAnnotation } from './lib/coverage';
+import { continueBehindUnmapped, jumpsAcrossUnmapped, positionlessUnexplained, secondShowingsUnexplained } from './lib/census-checks';
 import { sourceKindOf } from './lib/rulings/source-kinds';
 import { ruledContinue } from './lib/rulings/curated-continues';
 import { annotationWorkLabel, isChainWork } from './lib/rulings/source-chains';
@@ -111,18 +114,20 @@ async function main() {
   };
 
   const classes: Record<string, string[]> = {
+    label_outside_list: [],
+    positionless_unexplained: [], continue_behind_unmapped: [], jump_across_unmapped: [], second_showing_unexplained: [],
     boundaries_wrong_page: [], boundaries_beyond_total: [],
     integrity_eps_beyond_total: [], integrity_total_beyond_eps: [], integrity_double_claimed: [],
     integrity_degenerate_span: degenerateSpans,
     special_numbered_unreviewed: [], anchor_gap_research: [], frontier_tail_null: [],
     anchor_volume_mismatch: [], row_minted_by_missing: [],
-    anchor_nonmonotonic: [], anchor_start_offtrend: [], start_sliver_mismatch: [], start_without_span: [], end_sliver_mismatch: [], anchor_note_repeated: [], anchor_beyond_chapter_space: [], anchor_beyond_display_total: [], anchor_fractional_chapter: [], anchor_on_noncanon_row: [], continue_offwalk_healer: [], continue_offwalk_curated: [], continue_provenance_missing: [], afl_page_stale: [], boundaries_degenerate: [], ruling_violation: [], repair_on_derivation_tier: [],
+    anchor_nonmonotonic: [], anchor_start_offtrend: [], start_sliver_mismatch: [], start_without_span: [], end_sliver_mismatch: [], anchor_note_repeated: [], anchor_beyond_chapter_space: [], anchor_beyond_display_total: [], anchor_fractional_chapter: [], anchor_on_noncanon_row: [], continue_offwalk_healer: [], continue_offwalk_curated: [], continue_provenance_missing: [], continue_source_without_kind: [], afl_page_stale: [], boundaries_degenerate: [], ruling_violation: [], repair_on_derivation_tier: [],
     mu_pin_unverified: [], mu_pin_flag_redundant: [], anchor_without_row: [], annotation_without_row: [],
     rearranged_zone_unanchored: [], rearranged_zone_acknowledged: [], annotation_contradicts_row: [],
     title_incomplete: [], airdate_incomplete: [], airdate_regression: [], airdate_withheld: [], episode_date_off_window: [], asterisk_unreviewed: [],
     fractional_unmodeled: [], annotation_invalid: [], annotation_retired_standing: [], afl_anime_canon_unruled: [], format_missing: [], episode_without_component: [], watch_order_kind_missing: [],
     permanence_candidate: [], permanence_violation: [], series_without_franchise: [], identity_registry_gap: [], adoption_held: [], series_staged: [], series_deleted_unruled: [], mixed_fragment_only: [], run_stuck: [], unverified_share: [], sliver_only_anchor: [], chain_source_unmapped: [], side_source_on_chain: [], source_work_unlabelled: [], grid_unminted: [], type_source_disagreement: [], type_default_unclassified: [], side_source_unadopted: [],
-    series_without_source_kind: [], names_origins_drift: [], no_source: [], no_instrument: [], ok_full: [], ok_no_volume: [], ok_loose: [], ok_parallel: [],
+    series_without_source_kind: [], original_with_source_status: [], series_without_source_status: [], names_origins_drift: [], no_source: [], no_instrument: [], ok_full: [], ok_no_volume: [], ok_loose: [], ok_parallel: [],
     source_relation_missing: [], parallel_has_anchor: [], arcs_not_partition: [], arc_row_conflict: [], correspondence_invalid: [], correspondence_incomplete: [],
     pending_airing_no_anchor: [], pending_finished_no_totals: [], pending_no_canon: [],
     flags_open: [],
@@ -368,6 +373,9 @@ async function main() {
     const staged = await selectAll<{ anilist_id: number; raw: any }>('ingest_anilist_media', 'anilist_id, raw', (q) => q.in('anilist_id', ids));
     const rawBy = new Map(staged.map((r) => [r.anilist_id, r.raw]));
     for (const row of series) {
+      // RM58 wave 4b (2026-12-13; T22 / T25, lib/census-map.ts): an anime-first series has no source to carry a status
+      if (originalWithSourceStatus(row)) classes.original_with_source_status.push(`${row.id}: source_type '${row.source_type}' (anime-first) and manga_status '${row.manga_status}'${row.manga_anilist_id != null ? ` from the attached manga ${row.manga_anilist_id}` : ''} — an anime-first series has no source status (T22 / T25; the settled words: None)`);
+      if (seriesWithoutSourceStatus(row)) classes.series_without_source_status.push(`${row.id}: source_type '${row.source_type}' and manga_status 'none' — ${row.manga_anilist_id != null ? `manga ${row.manga_anilist_id} attached` : 'no publication attached'}; the source's status is not read yet (T22 / T25; research or a ruling)`);
       if (row.source_type == null) classes.series_without_source_kind.push(`${row.id}: source_type NULL — AniList source ${rawBy.get(row.anilist_id)?.source ?? '?'} needs a SOURCE_KINDS record or a SOURCE_TYPE_OVERRIDES ruling`);
       // RM59: the romanized title and both origins are what lib/names.ts derives from staging (heal-names-origins)
       {
@@ -430,6 +438,8 @@ async function main() {
   for (const a of anchors) {
     if (curatedOverwritten(a)) classes.ruling_violation.push(`${a.series_id}: ep ${a.episode} curated continue ${a.continue_chapter} carries the healer's note — overwritten (C7)`);
     if (continueUnprovenanced(a)) classes.continue_provenance_missing.push(`${a.series_id}: ep ${a.episode} continue ${a.continue_chapter} has no continue_source — the writer must set manual | healer | source (C7)`);
+    // RM58 wave 4b (2026-12-13): the twin — a source with no kind (C6 / C7; lib/census-map.ts)
+    if (continueSourceWithoutKind(a)) classes.continue_source_without_kind.push(`${a.series_id}: ep ${a.episode} continue_source '${a.continue_source}' and no continue_kind — ${a.continue_chapter == null ? 'and no continue value' : `continue ${a.continue_chapter}`} (C6 / C7: a writer wrote one without the other)`);
   }
   // G53 title overrides (2026-08-27): a transposition carries the title with the date — a stored title that disagrees with a ruled one = the same bypass.
   for (const [sid, titles] of Object.entries(EPISODE_TITLE_OVERRIDES)) {
@@ -710,12 +720,12 @@ async function main() {
         );
       }
     }
-    // C2 (amended 2026-09-07 — the coverage walk, "open the book here"): every anchored canon / mixed row's continue is
-    // the walk's value (lib/coverage.ts#walkContinue — the healer and the apply read the same function). A HEALER row off
-    // the walk (a stale value, a stale note, a missing stored value, a value where the walk says END + 1) is a healer that
-    // has not run (violation). A CURATED row off the walk (continue_source manual / source) is Sean's review queue: the
-    // proposed value and reason are printed beside the stored ones; a curated note that names no skip where the row
-    // covered chapters above its continue is listed too (C3's note requirement).
+    // C2 (amended 2026-12-13 — the point flows forward): every anchored canon / mixed row's continue is the walk's value
+    // (lib/coverage.ts#walkContinue — the healer and the apply read the same function). A HEALER row off the walk (a stale
+    // value, a stale note, a missing stored value, a value the walk does not store) is a healer that has not run
+    // (violation). A CURATED row off the walk (continue_source manual / source) is Sean's review queue: the proposed value
+    // and reason are printed beside the stored ones. C3's skip-on-arrival check is retired with C3 (2026-12-13): the
+    // point never sits below chapters the same episode lists.
     {
       const annos = await selectAll<CoverageAnnotation & { series_id: string }>('episode_annotations', 'series_id, episode, kind, chapters');
       const annBy = new Map<string, CoverageAnnotation[]>();
@@ -724,9 +734,15 @@ async function main() {
       const looseIds = new Set(series.filter((s: any) => s.mapping_mode === 'loose').map((s: any) => s.id));
       const statusOf = new Map(series.map((s: any) => [s.id, s.status]));
       const unitOf = new Map(series.map((s: any) => [s.id, sourceKindOf(s.source_type)?.unit === 'volume' ? 'vol' : 'ch']));
+      // RM58 wave 4b (2026-12-13; lib/census-checks.ts): A44's display needs a note on every position-less row
+      for (const [sid, eps] of Object.entries(ANCHOR_SUPPRESSED)) classes.positionless_unexplained.push(...positionlessUnexplained(sid, eps, annBy.get(sid) ?? []));
       for (const [sid, list] of bySeries) {
         if (looseIds.has(sid)) continue;
-        const index = buildCoverage(list as CoverageAnchor[], annBy.get(sid) ?? [], (n) => tOf.get(`${sid}#${n}`));
+        const index = buildCoverage(list as CoverageAnchor[], annBy.get(sid) ?? [], (n) => tOf.get(`${sid}#${n}`), { suppressed: ANCHOR_SUPPRESSED[sid] ?? [] });
+        // RM58 wave 4b (2026-12-13; lib/census-checks.ts): what the continue rules cannot settle from the rows we hold
+        classes.continue_behind_unmapped.push(...continueBehindUnmapped(sid, index));
+        classes.jump_across_unmapped.push(...jumpsAcrossUnmapped(sid, index));
+        classes.second_showing_unexplained.push(...secondShowingsUnexplained(sid, index, annBy.get(sid) ?? []));
         const last = index.rows[index.rows.length - 1];
         for (const row of index.rows) {
           const w = walkContinue(row, index, { finale: statusOf.get(sid) === 'finished' && row === last, unit: unitOf.get(sid) as 'ch' | 'vol' });
@@ -734,11 +750,10 @@ async function main() {
           if (curated) {
             const notes: string[] = [];
             if (!continueValueAgrees(row, w) && !curatedStandsByRuling(row, w, index, ruledContinue(sid, row.episode))) notes.push(`the walk says ${w.value} [${w.kind}]${w.stored ? '' : ' (END + 1, nothing stored)'}`);
-            if (row.continue_chapter != null && c3Ahead(row.chapters_adapted, row.continue_chapter).length && !hasSkipLanguage(row.continue_note ?? null)) notes.push('the note names no skip for the chapters this episode covered above its continue (C3)');
             if (notes.length) classes.continue_offwalk_curated.push(`${sid}: ep ${row.episode}→ch${row.chapter} curated continue ${row.continue_chapter} [${row.continue_kind ?? 'no kind'}] — ${notes.join('; ')} — ${w.note.slice(0, 140)}`);
             continue;
           }
-          if (continueAgrees(row, w) && (!w.stored || row.continue_note === w.note)) continue;
+          if (continueAgrees(row, w) && (!w.stored || (row.continue_note ?? '') === w.note)) continue;
           classes.continue_offwalk_healer.push(`${sid}: ep ${row.episode}→ch${row.chapter} ${row.continue_chapter == null ? 'no continue' : `healer continue ${row.continue_chapter} [${row.continue_kind ?? 'no kind'}]`} but the walk says ${w.stored ? `${w.value} [${w.kind}]` : 'END + 1 (nothing stored)'} — run heal-coverage-continues`);
         }
       }
@@ -776,8 +791,8 @@ async function main() {
     // refuses MU pins at the writer; this catches ANY source's violation
     // standing in data. A hit means either the anchor is junk (delete via
     // research, honest terminal on the last canon/mixed ep) or the row's
-    // TYPE is wrong — triage, never auto-delete.
-    const typeByEp = new Map(episodes.map((e: any) => [`${e.series_id}#${e.number}`, e.type]));
+    // TYPE is wrong — triage, never auto-delete. Read over every anchor below
+    // the per-series loops (lib/census-map.ts#anchorsOnNoncanonRows).
     // SLIVER RULE (A10, 2026-08-26 — batch 19 E3 / drift item A-6): the ONE
     // derivation in lib/sliver.ts re-run over EVERY manual anchor's own
     // chapters_adapted record — loose series included (their starts are
@@ -887,11 +902,12 @@ async function main() {
         if (!Number.isInteger(a.chapter) && a.source !== 'manual' && a.source !== 'wiki') {
           classes.anchor_fractional_chapter.push(`${sid}: ep ${a.episode}→ch${a.chapter} (${a.source}) — bonus-chapter scrape? research the true value (bonus association belongs in episode_annotations)`);
         }
-        const rowType = typeByEp.get(`${sid}#${a.episode}`);
-        if (rowType && rowType !== 'canon' && rowType !== 'mixed') {
-          classes.anchor_on_noncanon_row.push(`${sid}: ep ${a.episode}→ch${a.chapter} (${a.source}) anchored on a ${rowType} row — A1 forbids; junk anchor (delete, honest terminal on last canon/mixed ep) or wrong row type?`);
-        }
       }
+    }
+    // A1 over EVERY anchor, loose series included (RM58 question 12, call 4; lib/census-map.ts): it sat inside the loose
+    // skip above and missed blood-blockade-battlefront 12 until 2026-12-13
+    for (const { anchor: a, rowType } of anchorsOnNoncanonRows(anchors, episodes)) {
+      classes.anchor_on_noncanon_row.push(`${a.series_id}: ep ${a.episode}→ch${a.chapter} (${a.source}) anchored on a ${rowType} row — A1 forbids; junk anchor (delete, honest terminal on last canon/mixed ep) or wrong row type?`);
     }
   }
   // AFG title-marker gate (Sean's eyeshield report 2026-08-25): "* Filler"
@@ -1215,7 +1231,7 @@ async function main() {
         classes.afl_page_stale.push(`${stale.length} active AFL page(s) not fetched for more than 8 days (oldest ${oldest}; ${activeSlugs.size} active) — the hourly rotation is not advancing (G9 / G47; lib/resolve.ts#touchAflFetched) or a backlog is draining at 20 an hour`);
       }
     }
-    const OPEN_CLASSES = ['integrity_eps_beyond_total', 'integrity_total_beyond_eps', 'integrity_double_claimed', 'integrity_degenerate_span', 'special_numbered_unreviewed', 'anchor_gap_research', 'frontier_tail_null', 'anchor_nonmonotonic', 'anchor_start_offtrend', 'anchor_volume_mismatch', 'row_minted_by_missing', 'source_relation_missing', 'parallel_has_anchor', 'arcs_not_partition', 'arc_row_conflict', 'correspondence_invalid', 'correspondence_incomplete', 'anchor_beyond_chapter_space', 'anchor_beyond_display_total', 'anchor_fractional_chapter', 'anchor_on_noncanon_row', 'continue_offwalk_healer', 'continue_offwalk_curated', 'continue_provenance_missing', 'boundaries_degenerate', 'boundaries_wrong_page', 'boundaries_beyond_total', 'ruling_violation', 'repair_on_derivation_tier', 'mu_pin_unverified', 'rearranged_zone_unanchored', 'title_incomplete', 'airdate_incomplete', 'airdate_regression', 'airdate_withheld', 'asterisk_unreviewed', 'fractional_unmodeled', 'annotation_invalid', 'afl_anime_canon_unruled', 'format_missing', 'episode_without_component', 'watch_order_kind_missing', 'series_without_source_kind', 'names_origins_drift', 'pending_airing_no_anchor', 'pending_finished_no_totals', 'pending_no_canon', 'identity_registry_gap', 'adoption_held'];
+    const OPEN_CLASSES = ['integrity_eps_beyond_total', 'integrity_total_beyond_eps', 'integrity_double_claimed', 'integrity_degenerate_span', 'special_numbered_unreviewed', 'anchor_gap_research', 'frontier_tail_null', 'anchor_nonmonotonic', 'anchor_start_offtrend', 'anchor_volume_mismatch', 'row_minted_by_missing', 'source_relation_missing', 'parallel_has_anchor', 'arcs_not_partition', 'arc_row_conflict', 'correspondence_invalid', 'correspondence_incomplete', 'anchor_beyond_chapter_space', 'anchor_beyond_display_total', 'anchor_fractional_chapter', 'anchor_on_noncanon_row', 'continue_offwalk_healer', 'continue_offwalk_curated', 'continue_provenance_missing', 'continue_source_without_kind', 'boundaries_degenerate', 'boundaries_wrong_page', 'boundaries_beyond_total', 'ruling_violation', 'repair_on_derivation_tier', 'mu_pin_unverified', 'rearranged_zone_unanchored', 'title_incomplete', 'airdate_incomplete', 'airdate_regression', 'airdate_withheld', 'asterisk_unreviewed', 'fractional_unmodeled', 'annotation_invalid', 'afl_anime_canon_unruled', 'format_missing', 'episode_without_component', 'watch_order_kind_missing', 'series_without_source_kind', 'original_with_source_status', 'names_origins_drift', 'pending_airing_no_anchor', 'pending_finished_no_totals', 'pending_no_canon', 'identity_registry_gap', 'adoption_held'];
     const openBy = new Map<string, Set<string>>();
     const ids = new Set(series.map((s: any) => s.id));
     for (const c of OPEN_CLASSES) for (const line of classes[c] ?? []) {
@@ -1242,6 +1258,20 @@ async function main() {
       const why = verdict(row);
       if (LOCKED.has(row.id)) { if (why) classes.permanence_violation.push(`${row.id}: LOCKED but ${why}`); }
       else if (!why) classes.permanence_candidate.push(`${row.id} (${noMap.has(row.id) ? 'no instrument' : 'full'}) — meets every mechanical criterion; Sean signs → lib/rulings/permanence.ts`);
+    }
+  }
+
+  // RM58 wave 4b stage 1 (2026-12-13): a stored word no label record names (lib/labels; P5: no rule of its own yet).
+  // Every column the registry covers is read whole; a word outside its list waits on a ruling that adds its record,
+  // or on a repair of the rows.
+  {
+    const byTable = new Map<string, string[]>();
+    for (const tc of labelColumns()) { const [t, c] = tc.split('.'); byTable.set(t, [...(byTable.get(t) ?? []), c]); }
+    for (const [t, cols] of byTable) {
+      const rows = await selectAll<Record<string, string | null>>(t, cols.join(', '));
+      for (const c of cols)
+        for (const w of wordsOutsideList(t, c, rows.map((r) => r[c])))
+          classes.label_outside_list.push(`${t}.${c}: ${w.value === null ? 'empty' : `'${w.value}'`} on ${w.rows} row(s) — no label record names it (lib/labels): a ruling adds the word, or the rows are repaired`);
     }
   }
 

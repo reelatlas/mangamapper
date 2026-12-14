@@ -1,3 +1,5 @@
+// lib/c3.ts is retired with C3 (2026-12-13) and kept for the history script that imports it: these cases hold what the
+// function still does for that script, not a live rule.
 import { describe, expect, it } from 'vitest';
 import { c3Ahead, hasSkipLanguage } from './c3';
 

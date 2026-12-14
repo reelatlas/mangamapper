@@ -63,14 +63,13 @@
       "ask": "which chapter does the reader continue from when an episode skipped material the next episode will cover?",
       "expected": [
         "C2",
-        "C3",
         "C5"
       ],
       "terms": [
         "parity",
         "skip"
       ],
-      "source": "iruma ep 63 (C3 regime)"
+      "source": "iruma ep 63 (C3 regime) — re-pointed 2026-12-13 (C3 superseded by C2: the point flows forward and never sits below chapters the episode lists; the skip is a fact on the row and a note)"
     },
     {
       "ask": "START chapter when an episode opens with the last three pages of the previous chapter",
@@ -487,11 +486,11 @@
         "C5"
       ],
       "terms": [
-        "hole",
+        "skip",
         "finished",
         "walk"
       ],
-      "source": "2026-09-04 (Sean + Cursor): the continue is watch-along — is the stretch between this END and the frontier already covered? yes → the frontier; no → END + 1 (or the next known START, C2) with the never-adapted range NAMED (kind unseen); never the hole itself unless the next episode starts there; an unfinished END continues in that chapter (C1). The C3 twin (backjump_continue_unnoted) checks the note says already / never. — re-pointed 2026-09-07 (C2 amended: a hole this episode made is its continue; an earlier episode's hole is not)"
+      "source": "2026-09-04 (Sean + Cursor): the continue is watch-along — is the stretch between this END and the frontier already covered? yes → the frontier; no → END + 1 (or the next known START, C2) with the never-adapted range NAMED (kind unseen); never the hole itself unless the next episode starts there; an unfinished END continues in that chapter (C1). The C3 twin (backjump_continue_unnoted) checks the note says already / never. — re-pointed 2026-09-07 (C2 amended: a hole this episode made is its continue; an earlier episode's hole is not) — re-pointed 2026-12-13 (C2 amended, Sean, RM58: the point flows forward, 301; the never-adapted range is a skip named on the row that jumped it, never the value)"
     },
     {
       "ask": "a rule clause was just retired — where do the old words go so nothing keeps citing them?",
