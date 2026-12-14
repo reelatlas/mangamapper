@@ -1,0 +1,1 @@
+SELECT ?p ?o WHERE { <https://mediaarts-db.artmuseums.go.jp/id/M543335> ?p ?o } LIMIT 200

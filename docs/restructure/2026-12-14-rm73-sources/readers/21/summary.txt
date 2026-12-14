@@ -1,0 +1,29 @@
+naruto.csv entries 722 titled 721 printed no. 621 counted 699 first 週刊少年ジャンプ 1999.0 43 1999-10-04 last 週刊少年ジャンプ 2016.0 21 2016-05-09 BREAK rows 133
+    38 issue number skipped, >8 days (issue absent?)
+    34 week off (issue with contents, no entry)
+    26 issue number skipped, <=8 days (combined issue?)
+    11 short extra (<=4 pp, unnumbered)
+    11 side story (700+N / gaiden)
+    3 cover date out of order
+    2 printed-number typo
+    1 printed number jumps (chapter missing from record)
+    1 special or side chapter (title)
+    1 no chapter title
+    1 two chapters in one issue
+kenichi.csv entries 582 titled 582 printed no. 580 counted 581 first 週刊少年サンデー 2002.0 20 2002-05-01 last 週刊少年サンデー 2014.0 42 2014-09-17 BREAK rows 51
+    45 issue number skipped, >8 days (issue absent?)
+    15 week off (issue with contents, no entry)
+    6 issue number skipped, <=8 days (combined issue?)
+    3 printed-number typo
+    2 printed number jumps (chapter missing from record)
+    1 issue present with no contents
+    1 two chapters in one issue
+    1 cover date out of order
+    1 special or side chapter (title)
+cobra.csv entries 155 titled 153 printed no. 0 counted 155 first 週刊少年ジャンプ 1978.0 45 1978-11-06 last 週刊少年ジャンプ 1984.0 48 1984-11-12 BREAK rows 12
+    10 week off (issue with contents, no entry)
+    6 title variant of the work name
+    5 issue number skipped, >8 days (issue absent?)
+    5 issue number skipped, <=8 days (combined issue?)
+    2 no chapter title
+    1 issue present with no contents

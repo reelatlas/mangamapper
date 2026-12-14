@@ -374,3 +374,17 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 
 **Promoted:** `docs/restructure/2026-12-12-rm58/classify.md` ▸ "The labels page"; the kit's `global/CLAUDE.md` ▸ How Sean works (kit:S70, new, on my yes of 2026-12-13).
 
+
+### 2026-12-14: A brief that reads a robots file did not say that Anthropic's agents named in it is a stop
+
+- The reader survey's brief told eight workers to read each site's `robots.txt` first and stop where it disallows every agent. 21 of 65 sites allow every agent and then name `ClaudeBot`, `anthropic-ai` and `Claude-Web` with `Disallow: /`, the wall I had ruled on for TV Tokyo the same day. The workers read those sites under curl's own name; one called such a site its best find. The session saw it only when a script read the saved robots files into one table.
+- What I do now: a brief that has an agent read the web says that a robots file naming an Anthropic agent is a refusal, recorded and never read past, and the session's table of sites reads the saved robots files for those names before any site is called usable.
+
+**Promoted:** `docs/restructure/2026-12-14-rm73-sources/READERS.md` ▸ "What the briefs got wrong" and its call 6; the table's check is `docs/restructure/2026-12-14-rm73-sources/readers/build_table.py`. kit: pending
+
+### 2026-12-14: An event script chose a stored word by its own test and wrote one no label names
+
+- `convert-curated-continues.ts` (2026-09-07) picked the stored continue word with a line of its own. The forward rule of 2026-12-13 made "the next chapter, with a skip to note" a stored point whose word is `walk`; the healer was written to `kindFor`, this script was not, and on 2026-12-14 it stored `default` on seven of 47 rows. Its dry run printed `[default]` and I did not read it as a stored word. `label_outside_list`, a census class added with the labels registry the day before, went 0 → 1 and named the column and the word.
+- What I do now: a word a dry run prints for a stored column is read against `docs/labels.md` before the apply, and an event script takes that word from the lib function the healer uses.
+
+**Promoted:** `.claude/skills/apply-batch/SKILL.md` ▸ "Traps this pipeline has actually hit" ("A word a dry run prints for a stored column is read against the labels registry before the apply"); the fix and the repair are in `scripts/ingest/convert-curated-continues.ts`; the record is `docs/restructure/2026-12-12-rm58/wave4b.md` ▸ "My answers of 2026-12-14, and the 47 converted".

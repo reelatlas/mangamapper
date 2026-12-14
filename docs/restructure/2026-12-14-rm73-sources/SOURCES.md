@@ -59,10 +59,30 @@ the checker read is marked (checked). Everything else rests on one gatherer's re
 - The survey's budget ran out before any service's terms were read in report 02
 - Episode counts for One Piece disagree by database: 1,421, 1,169, 1,168, 891
 
+## The second pass (2026-12-14, later)
+
+`READERS.md`: 65 reader sites from the everythingmoe.com index, the reader-extension repositories, the index's
+database section, and the Media Arts Database tested on three series. Its calls are numbered 6 to 10.
+
+- **Fandom's dumps are downloaded for two wikis** (my yes: "yes do it"): Naruto (dated 2026-12-13; 57,087,622 and
+  176,649,461 bytes) and One Piece (2026-08-29; 64,758,346 and 237,641,146 bytes), the current pages and the pages
+  with history, four files in the ignored `.sources/fandom/`. The links were read in my Chrome from each wiki's
+  `Special:Statistics`
+- **Kenichi's dump (2024-03-21) cannot be fetched:** Amazon answers `InvalidObjectState`, the file is in its deep
+  archive. A fresh one is a signed-in request on https://kenichi.fandom.com/wiki/Special:Statistics, mine to click;
+  the same for a newer One Piece dump
+- **TV Tokyo's robots file also bars `ChatGPT-User`,** a user's own assistant, so the session does not read the
+  site through my browser either. I read a page and paste it. thetv.jp, KADOKAWA's guide, prints the same kind of
+  synopsis and its robots file allows every agent: not tested yet
+- **cal.syoboi.jp's own page for programs** says to use the API and feeds and not to scrape the pages, one request
+  at a time, a second apart, under a client name with a page that says who we are
+
 ## My calls
 
-1. TV Tokyo: its robots file names Anthropic's agent. Agents stop reading it; I read it in my browser on my go;
-   whether archived copies stay usable
-2. cal.syoboi.jp: its robots file disallows the API paths
-3. Which accounts and keys I make first
-4. Whether the Media Arts Database becomes the base for chapter lists up to 2017
+1. TV Tokyo's archived copies, read by agents in batch 25 before the wall was known: whether what was read stays
+   and whether more is read. Open. The session's recommendation: keep what was read, read no more by agent
+2. cal.syoboi.jp: **ruled 2026-12-14** ("for call 2 broadcast record okay sounds good"): its API, as its page for
+   programs asks. Before the first run: a client name of our own and a public page saying who reads, its wording
+   shown to me first
+3. Accounts and keys: MyAnimeList's and Annict's are made. Nothing paid for now ("i want to avoid paying for now")
+4. The Media Arts Database as the base for chapter lists: tested; `READERS.md`, call 9

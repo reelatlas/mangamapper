@@ -43,3 +43,6 @@ playwright-report/
 
 # Python bytecode caches made when a page builder runs
 __pycache__/
+
+# Source files downloaded for research (database dumps and the like): never committed (RM73)
+.sources/

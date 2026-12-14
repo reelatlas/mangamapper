@@ -1,0 +1,7 @@
+PREFIX schema: <https://schema.org/>
+SELECT ?y (COUNT(DISTINCT ?issue) AS ?issues) (MAX(?date) AS ?maxdate) WHERE {
+  ?issue schema:genre "マンガ雑誌単号" ; schema:datePublished ?date .
+  FILTER(STR(?date) >= "2015")
+  FILTER EXISTS { ?issue schema:hasPart ?p }
+  BIND(SUBSTR(STR(?date),1,4) AS ?y)
+} GROUP BY ?y ORDER BY ?y

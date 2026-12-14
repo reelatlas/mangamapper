@@ -1,0 +1,2 @@
+PREFIX schema: <https://schema.org/>
+SELECT ?part ?p ?o WHERE { <https://mediaarts-db.artmuseums.go.jp/id/M543335> schema:hasPart ?part . ?part ?p ?o . ?part schema:name "NARUTO-ナルト-" } LIMIT 100

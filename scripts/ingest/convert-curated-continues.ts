@@ -44,6 +44,17 @@ async function main() {
     }
     if (bad.length) console.log(`  note shape repaired on ${bad.length} converted row(s) (the TAG leads; the walk prefix is the healer's)`);
   }
+  // REPAIR (2026-12-14): a conversion run before the line below was fixed stored continue_kind 'default', a word no label
+  // record names (label_outside_list). 'default' is the walk's word for END + 1 and is never stored: the stored word is 'walk'
+  // (C6). Idempotent: a repaired row no longer matches
+  {
+    const bad = (await selectAll<{ series_id: string; episode: number }>('chapter_anchors', 'series_id, episode', (q) => q.eq('continue_source', 'manual').eq('continue_kind', 'default')))
+      .filter((r) => !ONLY.length || ONLY.includes(r.series_id));
+    for (const r of bad) {
+      if (!DRY) { const { error } = await db.from('chapter_anchors').update({ continue_kind: 'walk' }).eq('series_id', r.series_id).eq('episode', r.episode); if (error) throw new Error(`${r.series_id} ep${r.episode}: ${error.message}`); }
+    }
+    if (bad.length) console.log(`  kind 'default' → 'walk' on ${bad.length} converted row(s): ${bad.map((r) => `${r.series_id} ${r.episode}`).join(', ')}${DRY ? ' (dry run)' : ''}`);
+  }
   const rows: string[] = [];
   for (const s of targets) {
     const anchors = await selectAll<CoverageAnchor>('chapter_anchors', 'episode, chapter, start_chapter, chapters_adapted, continue_chapter, continue_kind, continue_note, continue_source, source', (q) => q.eq('series_id', s.id).order('episode'));
@@ -75,7 +86,9 @@ async function main() {
         continue;
       }
       counts[bucket]++;
-      const kind = w.stored ? w.kind : kindFor(w);
+      // the stored word is always kindFor's: an END + 1 whose row carries a note is stored as 'walk', never the walk's own 'default' (C6;
+      // the healer's rule since 2026-12-13 — this line predated it and wrote 'default' on 7 rows, 2026-12-14, repaired below)
+      const kind = kindFor(w);
       // the note leads with the conversion TAG, never the healer's prefix — a manual row wearing a healer note is a ruling violation (C7)
       const note = `${TAG}: ${w.note.replace(WALK_PREFIX, '')} | was ${stored} [${row.continue_kind ?? '-'}]: ${String(row.continue_note ?? '').trim()}`.slice(0, 1200);
       rows.push(`  ${s.id} ep ${row.episode}: ${bucket.toUpperCase()} — ${stored} [${row.continue_kind ?? '-'}] → ${w.value} [${kind}] — ${w.note.replace(/^C2 walk \(2026-09-07\): /, '').slice(0, 100)}`);

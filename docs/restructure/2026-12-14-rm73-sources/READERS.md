@@ -1,6 +1,6 @@
 # RM73, second pass: the reader sites, the extension repos, the databases
 
-Status: wave 0 written 2026-12-14; wave 1 out the same hour. Nothing is adopted or dropped by this pass.
+Status: gathered and checked 2026-12-14. Nothing is adopted or dropped yet: my calls are at the foot.
 
 ## Why
 
@@ -69,9 +69,9 @@ read again on my note, at its series pages.
 
 | wave | estimate | actual |
 |---|---|---|
-| 1, eleven workers | 150 calls a worker, gathering stopped at 120; 1.9 million agent tokens; 25 minutes | |
-| 2, one checker | 80 calls; 0.2 million; 10 minutes | |
-| the session | 10 % of its window | |
+| 1, eleven workers | 150 calls a worker, gathering stopped at 120; 1.9 million agent tokens; 25 minutes | 37 to 79 calls a worker; 1.35 million (the eight probes 0.83, the three readers 0.52); 16 minutes, the longest worker |
+| 2, one checker | 80 calls; 0.2 million; 10 minutes | 42 calls; 0.08 million; 7 minutes |
+| the session | 10 % of its window | 9 % to 36 %, with the 53 points, the label calls and the conversion in the same sitting |
 
 The week stood at 41 % used when the card was written (Fable 59 % of the week), read by the gauge.
 
@@ -182,4 +182,108 @@ The week stood at 41 % used when the card was written (Fable 59 % of the week), 
 
 ## As it ran
 
-(written as each wave closes)
+Each worker's report, rows, sources and scripts: `readers/<number>/` (`findings.md` first). The table of all 65
+sites is built by `readers/build_table.py` from the workers' rows and their saved robots files (`readers/readers.json`).
+The pages they fetched were not kept. A claim the checker read is marked (checked).
+
+### What the 65 reader sites gave
+
+9 were called usable, 22 a cross-check, 34 a skip. Then two things took sites off the list.
+
+**21 of the 65 name Anthropic's agents in their robots file** (`ClaudeBot`, `anthropic-ai`, `Claude-Web`, four also
+`Claude-User`), the wall TV Tokyo set. The brief did not make that a stop, and the workers read on under curl's own
+name until the session's table showed it. Among them: atsu.moe (whole lists for six of the seven, and pages),
+webnex.cc, xcomic.me, mangak.io, mangastash.org, mangadot.net, mangataro.org, reimanga.net, comico.moe,
+nihonkuni.com, rawfree.me. They are off for an agent: my call 6.
+
+**Readers that stand: they answer a plain script, their robots file names no Anthropic agent (checked for the first six)**
+
+| reader | chapter lists, of the seven test series | pages by a plain script | what else |
+|---|---|---|---|
+| MangaKatana (first pass) | six whole; Cobra to volume 10 | yes | the extension's code confirms plain pages, and that it sometimes answers an empty page |
+| mangafreak.me | six: Naruto 1 to 700, One Piece to 1201, Bleach 687, Kenichi 1 to 583, Sket Dance (180 missing), InuYasha 559 (checked; a worker had Kenichi as absent). A "Cobra: The Space Pirate", 28 chapters, not checked | yes: 53 images in the page, one loaded (checked) | a title on 693 of Naruto's 700 rows, a date on each |
+| mangaread.org | Naruto, Kenichi, InuYasha whole (checked); Bleach 1 to 687; One Piece with 265 numbers missing (checked; a worker had it as absent) | yes | titles and dates on Naruto; robots bars `/WP-manga/` only |
+| readmanga.cc | Naruto, One Piece, Bleach, Sket Dance, no whole number missing (checked for two) | yes | its terms forbid "Excessive automated scraping" (checked) |
+| mangapill.com | all seven (checked for four; Cobra's 17 is 17.1 and 17.2) | no: the image host answers 403 (checked) | "Chapter N" only |
+| swarm.ws | all seven, many scan groups and languages on one page | no: scripts | One Piece's page stops at a cap of 10,000 entries, so it shows 697 to 1201 only (checked) |
+| mangavyvy.com | six, with titles, volumes and dates (checked for two) | no: every chapter link leaves for another site | "does NOT own or host any content" (checked) |
+| fanfox.net, mangatown.com, mangahome.com | one family, the same gaps on each: lists with titles and volumes | no: scripts, or the image host answers 403 | fanfox puts Kenichi and Cobra behind an age notice |
+| manga-doom.com | six, with gaps | no | |
+| raw1001.net, mangaraw.best, spoilerplus.sc, mangaraw4u.com (Japanese) | One Piece whole on each; Naruto on mangaraw.best with 19 missing | raw1001 and mangaraw4u yes | no Japanese copy of Kenichi, Cobra or InuYasha on any raw site that answers |
+| twbzmg.com (Chinese) | five, with gaps, volumes and chapters mixed | yes | |
+
+**Closed to a script, by the site's own design** (the extension code names a signed token, encryption or a captcha
+step; named, never read for how): MangaFire, Comix, MangaHub, Mangago, KLZ9, Nicomanga. **A bot check at the door:**
+mangaball.net, toonkotsu.com, mangago.me, mangahub.io, komix.to, onisaga.com, silentquill.net, manga-bay.biz,
+toonz.to. **Robots disallows every agent:** mangacloud.org, mangaraw.org. **Its terms forbid scraping:** oriyami.com
+(three whole lists), mangak.io. **Gone or moved to another name:** likemanga.ink, justmanga.cc, app.ninekon.com.
+**Nothing of ours:** the four scan groups' own sites, mangacherri.com, weloma.art, nicomanga.com.
+
+### The extension repos (worker 19)
+
+- **My lead goes to one project:** Keiyoushi (`github.com/keiyoushi/extensions-source`, Apache 2.0), the home of the
+  parsers since Tachiyomi's own repository was archived in January 2024. Tachimanga has no repository of its own
+- **1,728 extensions, 2,838 sources, 150 language codes** (English 594, Japanese 210). 753 run on one of 87 shared
+  engines: Madara 223 sites, MangaThemesia 107. One reader written for an engine reads every site on it
+- **It explains the first pass's empty pages:** Sen Manga, Rawdevart and Raw Otaku serve their lists from JSON
+  addresses the code names; Weeb Central and Rawkuma are plain pages behind a bot check at the door
+- **MangaDex:** the extension sends a client name of its own; the first pass sent Python's default and its image
+  was refused. Not settled: my call 10
+
+### The databases (worker 20)
+
+- **No site on the index says which chapters an episode adapts**
+- **Notify.moe:** a free API, no key, with every episode's Japanese title and air time and each show's Syoboi id;
+  its terms say "Please use the API instead" of scraping. Naruto 1: 「参上！うずまきナルト」, 2002-10-03
+- **Yomoru:** where each anime season ends in the manga, with a confidence word and a method close to ours (copies of
+  one list count once); by season, not by episode; 956 series; one person with AI tools. A cross-check
+- **MangaBaka and Kuroiru** carry MangaUpdates' adaptation text word for word (MangaBaka's own schema says so): one
+  source with MangaUpdates. MangaBaka's value is its cross-ids and a daily dump; its data is CC BY-NC-SA 4.0
+- **Refused, not tried another way:** anibase.net, LiveChart, Hoshika, Kurozora, SIMKL, aniSearch
+
+### The Media Arts Database test (worker 21)
+
+| series | entries held | printed chapter numbers | right at 20 check points: by printed number and order | by order alone |
+|---|---|---|---|---|
+| Naruto | 722 (699 chapters; chapter 63 missing) | 621, from chapter 76 on | 19 | 2 |
+| Kenichi | 582 (chapters 239 and 256 missing) | 580 | 20 | 8 |
+| Space Adventure Cobra | 155 of 157 instalments, Jump's run only | none | cannot be numbered | |
+
+- **It works as the base list to 2017 for a series whose magazine printed its chapter numbers,** with order
+  filling between two printed numbers and a span that does not land left unnumbered. By order alone one missing
+  chapter shifts every later number
+- **The first pass was wrong twice:** "most entries carry no chapter number" (true of Cobra and Naruto's first 75
+  only), and the dumps are not frozen (30 releases, the latest 2026-11-20)
+- **The contents are in no dump.** They are reached through the live endpoint only, which answered every query in
+  under two seconds. The last contents record is dated 2017-12-01
+- **The sort key is the magazine's volume number and issue number,** never the cover date
+- **The National Diet Library's volume contents** gave chapter titles for Kenichi's later volumes: a second source
+  worth its own look
+
+### The check (worker 22, blind)
+
+30 claims on six readers: 20 confirmed, 6 corrected, 2 wrong, none unreached. The two wrong were both "not on the
+site" where a search had missed: mangafreak.me holds Kenichi, mangaread.org holds One Piece. The session read each
+correction in the checker's saved pages.
+
+### What the briefs got wrong
+
+- **A robots file that names Anthropic's agents was not made a stop.** The brief said to read what the file says
+  for every agent. 21 sites named them and were read
+- **"Not on the site" was reported where a search had not found a title.** The brief's row took a yes or a no; it
+  now needs a third answer, not located
+- **The first pass's two findings on the Media Arts Database** were given to worker 21 as claims to test, not as
+  given, and both fell
+
+## My calls
+
+Numbered on from the five put to me the same day (`../2026-12-12-rm58/wave4b.md`, and `SOURCES.md`).
+
+6. The 21 sites that name Anthropic's agents: off for an agent, as TV Tokyo is. The session's recommendation: yes
+7. The readers adopted as reading copies, each fact storing "scan reader" as its kind of source: MangaKatana,
+   mangafreak.me, mangaread.org, readmanga.cc for pages; mangapill.com, swarm.ws and the fanfox family to
+   cross-check a numbering. Recommended: yes, used when RM78's source kind exists
+8. Notify.moe's API for episode titles, air times and Syoboi ids. Recommended: yes
+9. The Media Arts Database as the base chapter list to 2017, by printed number and order, for a series whose
+   magazine printed its numbers; a part of RM78's design. Recommended: yes
+10. One fetch of a MangaDex page image under a client name of our own, as its documentation asks. Recommended: yes

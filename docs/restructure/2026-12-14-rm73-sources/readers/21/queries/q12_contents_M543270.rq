@@ -1,0 +1,9 @@
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX schema: <https://schema.org/>
+PREFIX ma: <https://mediaarts-db.artmuseums.go.jp/data/property#>
+SELECT ?id ?genre ?name ?head ?ps ?pe ?work WHERE {
+  <https://mediaarts-db.artmuseums.go.jp/id/M543270> schema:hasPart ?part .
+  ?part schema:identifier ?id ; schema:genre ?genre ; schema:name ?name .
+  OPTIONAL { ?part schema:alternativeHeadline ?head } OPTIONAL { ?part schema:pageStart ?ps } OPTIONAL { ?part schema:pageEnd ?pe }
+  OPTIONAL { ?part ma:relatedCollectionOfManga ?work }
+} ORDER BY xsd:float(?ps)

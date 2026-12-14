@@ -1,0 +1,1 @@
+SELECT ?p ?o WHERE { <https://mediaarts-db.artmuseums.go.jp/id/S1060804> ?p ?o }

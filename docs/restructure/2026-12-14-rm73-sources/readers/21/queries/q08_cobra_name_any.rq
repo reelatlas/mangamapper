@@ -1,0 +1,8 @@
+PREFIX schema: <https://schema.org/>
+PREFIX ma: <https://mediaarts-db.artmuseums.go.jp/data/property#>
+SELECT ?name ?work ?mag (COUNT(?part) AS ?n) (MIN(?date) AS ?first) (MAX(?date) AS ?last) WHERE {
+  ?part a <https://mediaarts-db.artmuseums.go.jp/data/class#Supplement> ; schema:name ?name ; schema:genre "マンガ作品" ; ma:relatedCollectionOfMagazine ?issue .
+  FILTER(CONTAINS(?name, "コブラ"))
+  OPTIONAL { ?part ma:relatedCollectionOfManga ?work }
+  OPTIONAL { ?issue schema:datePublished ?date . ?issue schema:isPartOf ?mag }
+} GROUP BY ?name ?work ?mag ORDER BY ?first

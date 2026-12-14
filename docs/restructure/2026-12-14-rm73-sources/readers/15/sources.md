@@ -1,0 +1,66 @@
+https://app.ninekon.com/robots.txt | 200 21832 https://www.dehentai.com/en/ | pages/robots_ninekon
+https://mangapill.com/robots.txt | 200 1248 https://mangapill.com/robots.txt | pages/robots_mangapill
+https://www.mangakawaii.fr/robots.txt | 200 3075 https://www.mangakawaii.fr/robots.txt | pages/robots_kawaii
+https://oriyami.com/robots.txt | 200 214 https://oriyami.com/robots.txt | pages/robots_oriyami
+https://www.mgeko.cc/robots.txt | 200 89 https://www.mgeko.cc/robots.txt | pages/robots_mgeko
+https://justmanga.cc/robots.txt | 200 1690 https://justanime.to/robots.txt | pages/robots_justmanga
+https://mangascroll.app/robots.txt | 200 596 https://mangascroll.app/robots.txt | pages/robots_mscroll
+https://manga-bay.biz/robots.txt | 200 684 https://manga-bay.biz/robots.txt | pages/robots_mbay
+https://app.ninekon.com/ | 200 21832 https://www.dehentai.com/en/ | pages/home_ninekon
+https://mangapill.com/ | 200 78334 https://mangapill.com/ | pages/home_mangapill
+https://www.mangakawaii.fr/ | 200 234063 https://www.mangakawaii.fr/ | pages/home_kawaii
+https://oriyami.com/ | 200 227603 https://oriyami.com/ | pages/home_oriyami
+https://www.mgeko.cc/ | 200 47375 https://www.mgeko.cc/ | pages/home_mgeko
+https://justmanga.cc/ | 200 92634 https://justanime.to/manga | pages/home_justmanga
+https://mangascroll.app/ | 200 5240 https://mangascroll.app/ | pages/home_mscroll
+https://manga-bay.biz/ | 404 21089 https://manga-bay.biz/_c?t=MTcyLjI1MC4yNy4xNDB8MTc5NzI0NjczOHwyfDkxODIzNHxmOWZjZGRlNjFlNDA0YTliMDE1YjdlYjAxZjU0YmE4Nw%3D%3D&u=https%3A%2F%2Fmanga-bay.biz%2F | pages/home_mbay
+https://mangapill.com/search?q=naruto | 200 64284 https://mangapill.com/search?q=naruto | pages/mp_s_naruto
+https://mangapill.com/search?q=one+piece | 200 135189 https://mangapill.com/search?q=one+piece | pages/mp_s_one+piece
+https://mangapill.com/search?q=bleach | 200 57068 https://mangapill.com/search?q=bleach | pages/mp_s_bleach
+https://mangapill.com/search?q=kenichi | 200 54972 https://mangapill.com/search?q=kenichi | pages/mp_s_kenichi
+https://mangapill.com/search?q=sket+dance | 200 45626 https://mangapill.com/search?q=sket+dance | pages/mp_s_sket+dance
+https://mangapill.com/search?q=cobra | 200 53285 https://mangapill.com/search?q=cobra | pages/mp_s_cobra
+https://mangapill.com/search?q=inuyasha | 200 47554 https://mangapill.com/search?q=inuyasha | pages/mp_s_inuyasha
+https://mangapill.com/manga/3069/naruto | 200 166628 https://mangapill.com/manga/3069/naruto | pages/mp_naruto
+https://mangapill.com/manga/2/one-piece | 200 275802 https://mangapill.com/manga/2/one-piece | pages/mp_onepiece
+https://mangapill.com/manga/552/bleach | 200 166095 https://mangapill.com/manga/552/bleach | pages/mp_bleach
+https://mangapill.com/manga/1743/history-s-strongest-disciple-kenichi | 200 200089 https://mangapill.com/manga/1743/history-s-strongest-disciple-kenichi | pages/mp_kenichi
+https://mangapill.com/manga/4053/sket-dance | 200 81843 https://mangapill.com/manga/4053/sket-dance | pages/mp_sket
+https://mangapill.com/manga/4122/space-adventure-cobra | 200 29250 https://mangapill.com/manga/4122/space-adventure-cobra | pages/mp_cobra
+https://mangapill.com/manga/1951/inuyasha | 200 138924 https://mangapill.com/manga/1951/inuyasha | pages/mp_inuyasha
+https://mangapill.com/chapters/3069-10001000/naruto-chapter-1 | 200 134069 https://mangapill.com/chapters/3069-10001000/naruto-chapter-1 | pages/mp_chap
+https://cdn.readdetectiveconan.com/file/mangap/3069/10001000/1.jpg | 403 4558 text/html; charset=UTF-8 | img (deleted)
+https://mangapill.com/privacy | 200 20423 https://mangapill.com/privacy | pages/mp_terms
+https://www.mangakawaii.fr/manga/naruto | 404 15015 https://www.mangakawaii.fr/manga/naruto | pages/kw_naruto
+https://www.mangakawaii.fr/sitemap.xml | 200 641 https://www.mangakawaii.fr/sitemap.xml | pages/kw_sitemap
+https://www.mangakawaii.fr/sitemap-mangas.xml | 200 1977866 https://www.mangakawaii.fr/sitemap-mangas.xml | pages/kw_sm_mangas
+https://www.mangakawaii.fr/manga/shijou-saikyou-no-deshi-kenichi | 200 220634 https://www.mangakawaii.fr/manga/shijou-saikyou-no-deshi-kenichi | pages/kw_kenichi
+https://www.mangakawaii.fr/manga/shijou-saikyou-no-deshi-kenichi/583 | 403 1563 https://www.mangakawaii.fr/manga/shijou-saikyou-no-deshi-kenichi/583 | pages/kw_chap
+https://www.mangakawaii.fr/conditions-utilisation | 200 94294 https://www.mangakawaii.fr/conditions-utilisation | pages/kw_terms
+https://oriyami.com/manga/naruto | 200 200421 https://oriyami.com/manga/naruto | pages/or_naruto
+https://oriyami.com/manga/one-piece | 200 228379 https://oriyami.com/manga/one-piece | pages/or_one-piece
+https://oriyami.com/manga/bleach | 200 191475 https://oriyami.com/manga/bleach | pages/or_bleach
+https://oriyami.com/manga/kenichi | 404 39925 https://oriyami.com/manga/kenichi | pages/or_kenichi
+https://oriyami.com/manga/shijou-saikyou-no-deshi-kenichi | 404 39997 https://oriyami.com/manga/shijou-saikyou-no-deshi-kenichi | pages/or_shijou-saikyou-no-deshi-kenichi
+https://oriyami.com/manga/sket-dance | 404 39934 https://oriyami.com/manga/sket-dance | pages/or_sket-dance
+https://oriyami.com/manga/space-adventure-cobra | 404 39967 https://oriyami.com/manga/space-adventure-cobra | pages/or_space-adventure-cobra
+https://oriyami.com/manga/inuyasha | 404 39928 https://oriyami.com/manga/inuyasha | pages/or_inuyasha
+https://oriyami.com/sitemap.xml | 200 1373 https://oriyami.com/sitemap.xml | pages/or_sitemap
+https://oriyami.com/sitemaps/mangas.xml | 200 716083 https://oriyami.com/sitemaps/mangas.xml | pages/or_sm_mangas
+https://oriyami.com/manga/shijo-saikyo-no-deshi-kenichi | 200 149200 https://oriyami.com/manga/shijo-saikyo-no-deshi-kenichi | pages/or_kenichi2
+https://oriyami.com/manga/naruto/chapter-1 | 200 198506 https://oriyami.com/manga/naruto/chapter-1 | pages/or_chap
+https://cdn.oriyami.com/manga/naruto/1/JPEG/96736923.jpg | image fetched, measured, deleted | img
+https://oriyami.com/manga/shijo-saikyo-no-deshi-kenichi/chapters | 200 105575 https://oriyami.com/manga/shijo-saikyo-no-deshi-kenichi/chapters | pages/or_kenichi_ch
+https://oriyami.com/terms-of-service | 200 108076 https://oriyami.com/terms-of-service | pages/or_terms
+https://www.mgeko.cc/search/?search=naruto | 200 14051 https://www.mgeko.cc/search/?search=naruto | pages/mg_s_naruto
+https://www.mgeko.cc/search/?search=one+piece | 200 13017 https://www.mgeko.cc/search/?search=one+piece | pages/mg_s_one+piece
+https://www.mgeko.cc/search/?search=bleach | 200 13014 https://www.mgeko.cc/search/?search=bleach | pages/mg_s_bleach
+https://www.mgeko.cc/search/?search=kenichi | 200 13015 https://www.mgeko.cc/search/?search=kenichi | pages/mg_s_kenichi
+https://www.mgeko.cc/search/?search=sket+dance | 200 13018 https://www.mgeko.cc/search/?search=sket+dance | pages/mg_s_sket+dance
+https://www.mgeko.cc/search/?search=cobra | 200 13013 https://www.mgeko.cc/search/?search=cobra | pages/mg_s_cobra
+https://www.mgeko.cc/search/?search=inuyasha | 200 13016 https://www.mgeko.cc/search/?search=inuyasha | pages/mg_s_inuyasha
+https://www.mgeko.cc/sitemap_2.xml | 200 1140290 https://www.mgeko.cc/sitemap_2.xml | pages/mg_sitemap2
+https://www.mgeko.cc/manga/renge-to-naruto/ | 200 64994 https://www.mgeko.cc/manga/renge-to-naruto/ | pages/mg_ex
+https://justmanga.cc/ 301 -> https://justanime.to/manga
+https://app.ninekon.com/ 301 -> https://www.dehentai.com/
+https://manga-bay.biz/ 302 -> https://manga-bay.biz/_c?t=MTcyLjI1MC4yNy4xNDB8MTc5NzI0Njk3OHwyfDE5MjM2N3w4ODVjNmNlMTJhMjA3ZWJjZDgyZDQzNDQyNDNhOTJkNw%3D%3D&u=https%3A%2F%2Fmanga-bay.biz%2F

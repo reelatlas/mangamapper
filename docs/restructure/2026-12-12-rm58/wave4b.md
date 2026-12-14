@@ -1372,3 +1372,52 @@ Nothing is changed. The conversion is `convert-curated-continues.ts`, a series a
 "The continue point, said once", item 6): W1, W16, W17, W18. One was overtaken by my words of 2026-12-14: W4's
 "Part adapted" is "Partially adapted". **Open: fourteen, W2, W3, W5 to W15 and W19**, on
 https://claude.ai/artifact/CAJjUAHK9ARAWJ9dFZfpB2. Stage 2 waits on them.
+
+### My answers of 2026-12-14, and the 47 converted (the same session)
+
+**My words.** On the 53: "if we have mechanical rules that are better than what is in place just override if it has
+info that we can find useful we can wait to evaluate, but if it needs more research anyway we can also clear them
+and make room for our new rules and labels, so whatever is best here is okay -- and if need to resaerch fine
+whatever is good here". On the label calls: "okay to go with all you recommend as you go through and figure a
+better strategy or need to change lets consider that too". On the tidy, the three worktrees and the kit's ruling:
+"yes lets get all those settled when you think is best time".
+
+**Ruled.**
+
+- **The fourteen label calls, as recommended:** W2, W3, W5 to W15 and W19 (the cards: `page5/words.py`). A better
+  strategy met on the way is put to me. Stage 2 may start: first the registry's baseline with these answers in one
+  dated commit and the two census classes corrected (W7), then the renames, each dry run put to me
+- **The hand-set points follow the forward rule.** What a point held is kept, not cleared: each converted row's
+  note ends "was <old value> [<old word>]: <the old note>"
+
+**As it ran** (the live data; `convert-curated-continues.ts`, the script of 2026-09-07 and of RM65).
+
+| Step | Read back |
+|---|---|
+| The 53 rows exported as stored | `offwalk-curated-before-2026-12-14.jsonl`, 53 rows |
+| Dry run, every series | 53 would convert; kept as ruled: 16 named mid-chapter points, 3 researched finales, 1 ruling |
+| Dry run, the 25 series other than Naruto Shippuden | 47, the same lines |
+| Applied to the 25 | 47 converted, 0 errors; the dry run after: 0 |
+| Census | `continue_offwalk_curated` 53 → 6; `label_outside_list` 0 → 1 |
+| The fault read | 7 of the 47 stored the word `default`, which no label record names |
+| The script fixed, the 7 repaired by it | `default` → `walk` on 7 rows |
+| Census again | the only count that differs from this morning's: `continue_offwalk_curated` 53 → 6. The healer's dry run: 0 written, 0 cleared |
+
+**The fault.** The script chose the stored word itself (`w.stored ? w.kind : kindFor(w)`). Since the forward rule
+of 2026-12-13 a point that is the next chapter with a skip to note is stored, and its word is `walk`; the walk's
+own word for it, `default`, is never stored. The healer was written to that; this script was not. The dry run
+printed `[default]` on seven lines and the session did not read it as a stored word. The census did. The line is
+now `kindFor(w)`, and the script repairs any `default` it wrote, each time it runs.
+
+**Held: Naruto Shippuden's six** (120, 199, 211, 213, 243, 302; RM65). The script converts a series whole, and
+episode 120 would be frozen at 245, which is wrong until batch 25's wave maps episodes 1 to 31.
+
+**Four converted rows whose old value named a skip our lists do not hold** (a research row each; the old value is
+in the row's note): Sket Dance 31 (was 73), Hayate the Combat Butler 21 (was 12), Hajime no Ippo 101 (was 399),
+Detective Conan 585 (was 709).
+
+**Worth adding, put to me:** a converted row stays hand-set, so it is frozen at the value the rule gave that day.
+Bleach 153 has now been converted twice (2026-09-07, 2026-12-14). Released to the healer, such a row would follow
+the rule as the mapping grows. That changes who owns a row (`C7`), so it is a rule's change, through `/add-rule`.
+
+**Resume.** Stage 2's first commit (the baseline with my fourteen answers). Naruto Shippuden's six after the wave.

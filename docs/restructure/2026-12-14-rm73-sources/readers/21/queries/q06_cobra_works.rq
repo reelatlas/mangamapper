@@ -1,0 +1,7 @@
+PREFIX schema: <https://schema.org/>
+PREFIX ma: <https://mediaarts-db.artmuseums.go.jp/data/property#>
+SELECT ?work ?name ?genre (COUNT(?part) AS ?n) (MIN(?date) AS ?first) (MAX(?date) AS ?last) (SAMPLE(?mag) AS ?amag) WHERE {
+  ?part schema:creator "寺沢武一" ; schema:name ?name ; schema:genre ?genre ; ma:relatedCollectionOfMagazine ?issue .
+  OPTIONAL { ?part ma:relatedCollectionOfManga ?work }
+  OPTIONAL { ?issue schema:datePublished ?date . ?issue schema:isPartOf ?mag }
+} GROUP BY ?work ?name ?genre ORDER BY ?first

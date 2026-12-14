@@ -1,0 +1,7 @@
+PREFIX schema: <https://schema.org/>
+SELECT ?mag ?mname (COUNT(DISTINCT ?issue) AS ?issues) (COUNT(DISTINCT ?withc) AS ?with_contents) (MIN(?d) AS ?first) (MAX(?d) AS ?last) (MIN(?dc) AS ?first_c) (MAX(?dc) AS ?last_c) WHERE {
+  VALUES ?mname { "スーパージャンプ" "コミックフラッパー" "月刊コミックフラッパー" }
+  ?issue schema:genre "マンガ雑誌単号" ; schema:name ?mname ; schema:isPartOf ?mag .
+  OPTIONAL { ?issue schema:datePublished ?d }
+  OPTIONAL { ?issue schema:hasPart ?p . BIND(?issue AS ?withc) OPTIONAL { ?issue schema:datePublished ?dc } }
+} GROUP BY ?mag ?mname
