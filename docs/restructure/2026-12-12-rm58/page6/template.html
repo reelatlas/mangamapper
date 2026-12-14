@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The continue point on real series</title>
+<meta name="claude:search" content="A working page for an anime-to-manga chapter catalog: ten real series drawn episode by episode with the chapters each adapts, where a reader continues, and the notes a row needs, by the rulings of 2026-12-13.">
+<!--PAGE-KIT-->
+<style>
+[hidden] { display: none !important; }
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--spacing-gap-tight) var(--spacing-gap-row); }
+.points { display: flex; flex-direction: column; gap: var(--spacing-gap-tight); padding-left: calc(var(--spacing) * 5); font: var(--text-small--font); }
+.list { display: flex; flex-direction: column; gap: var(--spacing-gap-row); padding-top: var(--spacing-pad-panel); border-top: var(--border-hairline) solid var(--line); }
+.list:first-child { padding-top: 0; border-top: 0; }
+/* the episode table fits its panel: every column a share of it */
+.eps { min-width: calc(var(--spacing) * 170); }
+.eps col.c-ep { width: 11%; }
+.eps col.c-type { width: 10%; }
+.eps col.c-ch { width: 19%; }
+.eps col.c-at { width: 12%; }
+.eps col.c-notes { width: 48%; }
+.eps td, .eps th { overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="head">
+    <div class="head-text">
+      <h1>The continue point on real series</h1>
+      <p class="sub">Ten series, drawn by my rulings of 2026-12-13</p>
+      <p class="note">A sketch on a copy of the data, built <span id="built"></span>. Nothing here is stored or shipped.</p>
+    </div>
+    <div class="switch" role="radiogroup" aria-label="Theme">
+      <label><input type="radio" name="theme" value="system" checked>System</label>
+      <label><input type="radio" name="theme" value="light">Light</label>
+      <label><input type="radio" name="theme" value="dark">Dark</label>
+    </div>
+  </header>
+
+  <section class="panel" aria-labelledby="h-rules">
+    <h2 id="h-rules">How a row reads</h2>
+    <ul class="points">
+      <li>Continue at: the chapter after the last one the episode showed, stepping past chapters already adapted</li>
+      <li>When the last chapter is only partially adapted, the point stays on that chapter</li>
+      <li>A skipped chapter never moves the point: it is a note on the row that skipped it, said once</li>
+      <li>A note says only what the row's own columns cannot show</li>
+      <li>An em dash: a filler, an episode not mapped yet, or one with nothing to map, where the note says why</li>
+      <li>A series where over half the mapped episodes go back shows "Out of order" and no point on its rows</li>
+    </ul>
+  </section>
+
+  <section class="panel" aria-labelledby="h-try">
+    <h2 id="h-try">Where to look</h2>
+    <ul class="points">
+      <li>Food Wars 15 to 19: a skip inside an episode, filled two episodes later</li>
+      <li>One Piece 425 to 432, and 453 to 456: a chapter never adapted, and a side story with no chapter number</li>
+      <li>Kenichi 37 to 56: skips before and inside an episode, and eleven episodes not mapped</li>
+      <li>The Promised Neverland 16 to 23: an anime that leaves out most of the manga</li>
+      <li>Bleach 20 to 32, with the first switch below: a jump across episodes not mapped</li>
+      <li>Sket Dance and Gintama, with the third switch: an out-of-order series with and without its points</li>
+    </ul>
+  </section>
+
+  <section class="panel" aria-labelledby="h-series" id="series-panel">
+    <div class="head-text">
+      <h2 id="h-series">A series, episode by episode</h2>
+      <p class="note" id="series-note"></p>
+    </div>
+    <div class="chips" role="group" aria-label="Series" id="pick"></div>
+    <div class="chips" role="group" aria-label="Rows" id="show"></div>
+    <div class="chips" role="group" aria-label="Still to judge" id="switches"></div>
+    <ul class="points" id="facts"></ul>
+    <div class="scroll"><table class="table eps" id="rows"></table></div>
+  </section>
+</main>
+<script>
+const DATA = /*DATA*/null;
+const $ = (id) => document.getElementById(id);
+const esc = (v) => String(v).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const DASH = '—';
+const TYPE = { canon: 'Canon', mixed: 'Mixed', filler: 'Filler' };
+// a pair is written out; a run of three or more takes the hyphen
+const fmt = (xs) => { const s = [...new Set(xs)].sort((a, b) => a - b), o = []; for (let i = 0; i < s.length; i++) { let j = i; while (j + 1 < s.length && s[j + 1] === s[j] + 1) j++; o.push(j - i >= 2 ? s[i] + '-' + s[j] : s.slice(i, j + 1).join(', ')); i = j; } return o.join(', '); };
+const state = { series: DATA.series[0].id, rows: 'all', across: false, carried: false, points: false };
+const SHOW = [['all', 'Every episode'], ['notes', 'Only rows with a note']];
+const SWITCH = [['across', 'Claim a skip across episodes not mapped'], ['carried', 'Carry a skip on the rows until it is adapted'], ['points', 'Show points on an out-of-order series']];
+const current = () => DATA.series.find((s) => s.id === state.series);
+// a row is [episode, type, chapters, point, skips, partial, stepped, pieces, carried, says, last]
+const quiet = (s, r) => s.ooo && !state.points && !r[10];
+function notes(s, r) {
+  const out = [];
+  if (!quiet(s, r)) {
+    const sk = r[4].filter((x) => state.across || !x[2]);
+    const filled = sk.filter((x) => x[1]), never = sk.filter((x) => !x[1]);
+    if (filled.length) out.push('Skips ch ' + fmt(filled.map((x) => x[0])) + ', not adapted until ep ' + fmt(filled.map((x) => x[1])));
+    if (never.length) out.push('Skips ch ' + fmt(never.map((x) => x[0])) + ', not adapted in later ep');
+  }
+  if (r[5]) out.push('Ch ' + r[5] + ' partially adapted');
+  if (r[6] && !quiet(s, r)) out.push('Ch ' + fmt(r[6][0]) + ' adapted in ep ' + fmt(r[6][1]));
+  for (const p of r[7]) out.push(p);
+  if (state.carried && !quiet(s, r)) { const ca = r[8].filter((x) => state.across || !x[2]); if (ca.length) out.push('Ch ' + fmt(ca.map((x) => x[0])) + ' not adapted until ep ' + fmt(ca.map((x) => x[1]))); }
+  for (const w of r[9]) out.push(w);
+  if (r[10]) out.push(r[10]);
+  return out;
+}
+// consecutive episodes with no chapters and the same words are one row
+function lines(s) {
+  const out = [];
+  for (const r of s.rows) {
+    const n = notes(s, r), last = out[out.length - 1];
+    if (!r[2] && last && !last.row[2] && last.row[1] === r[1] && last.notes.join('|') === n.join('|') && last.to === r[0] - 1) { last.to = r[0]; continue; }
+    out.push({ from: r[0], to: r[0], row: r, notes: n });
+  }
+  return state.rows === 'notes' ? out.filter((l) => l.notes.length) : out;
+}
+function draw() {
+  const s = current();
+  $('pick').innerHTML = DATA.series.map((x) => '<button type="button" class="chip" data-series="' + esc(x.id) + '" aria-pressed="' + (x.id === state.series) + '">' + esc(x.title.length > 28 ? x.title.slice(0, 19) + '…' : x.title) + '</button>').join('');
+  $('show').innerHTML = SHOW.map(([id, words]) => '<button type="button" class="chip" data-rows="' + id + '" aria-pressed="' + (state.rows === id) + '">' + words + '</button>').join('');
+  $('switches').innerHTML = SWITCH.map(([id, words]) => '<button type="button" class="chip" data-switch="' + id + '" aria-pressed="' + state[id] + '">' + words + '</button>').join('');
+  const never = [];
+  for (const r of s.rows) for (const x of r[4]) if (!x[1] && (state.across || !x[2])) never.push(x[0]);
+  const facts = [esc(s.rows.length + ' episodes, ' + s.mapped + ' with chapters' + (s.notMapped ? ', ' + s.notMapped + ' canon or mixed not mapped yet' : ''))];
+  if (s.ooo) facts.push('<span class="bar"><span class="chip" data-tone="warn">Out of order</span><span>' + esc(s.back + ' of its ' + s.mapped + ' mapped episodes go back to earlier chapters') + '</span></span>');
+  facts.push(esc(never.length ? 'Chapters not adapted (' + never.length + '): ' + fmt(never) : 'Chapters not adapted: none found'));
+  $('facts').innerHTML = facts.map((f) => '<li>' + f + '</li>').join('');
+  $('series-note').textContent = s.title;
+  const body = lines(s).map((l) => {
+    const r = l.row;
+    return '<tr><th scope="row">' + (l.from === l.to ? l.from : l.from + '-' + l.to) + '</th><td>' + esc(TYPE[r[1]] || r[1]) + '</td><td>' + (r[2] ? esc(fmt(r[2])) : DASH) + '</td><td class="table-num">' + (r[3] === null || quiet(s, r) ? DASH : r[3]) + '</td><td>' + esc(l.notes.join(' · ')) + '</td></tr>';
+  }).join('');
+  $('rows').innerHTML = '<colgroup><col class="c-ep"><col class="c-type"><col class="c-ch"><col class="c-at"><col class="c-notes"></colgroup>'
+    + '<thead><tr><th scope="col">Ep</th><th scope="col">Type</th><th scope="col">Ch adapted</th><th scope="col" class="table-num">Continue at</th><th scope="col">Notes</th></tr></thead><tbody>' + body + '</tbody>';
+}
+$('built').textContent = DATA.built;
+$('series-panel').addEventListener('click', (e) => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  if (b.dataset.series) state.series = b.dataset.series;
+  else if (b.dataset.rows) state.rows = b.dataset.rows;
+  else if (b.dataset.switch) state[b.dataset.switch] = !state[b.dataset.switch];
+  else return;
+  draw();
+});
+draw();
+</script>
+</body>
+</html>
