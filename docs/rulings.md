@@ -2,7 +2,7 @@
 
 > GENERATED from `scripts/ingest/lib/rulings/**` by `scripts/restructure/gen-rulings.ts` — do not edit by hand. A ruling is an INSTANCE of a rule (`docs/rules.md`); the map is the record, this is the index.
 
-- rulings: 2834 across 389 series/keys · by Sean: 1333 · UNRECORDED reasons: 9 · with a retire condition: 123
+- rulings: 2835 across 389 series/keys · by Sean: 1334 · UNRECORDED reasons: 9 · with a retire condition: 123
 
 ## Retire conditions (re-evaluate when…)
 
@@ -3386,7 +3386,7 @@
 | `A40` | {"table":"series","mapping_mode":"loose"} | pervasive volume-jumping from ep 10 + anime-original finale → loose (sgt-frog class); the MU pin (ch 37) becomes the continue point, not an end anchor. Research-ruled. | session 2026-08-23 · scripts/ingest/apply-research-batch-10.ts, scratchpad batch10/ouran-high-school-host-club.json (session scratchpad, not on disk), docs/changelog.md §12.29 |  |
 | `A40` | loose | Volume-jumping from ep 10 and an anime-original finale — the anchors are a borrow-map, not a curve; MU pin → continue point 37 (Sean 2026-08-23). | Sean 2026-08-23 · docs/changelog.md §12.29-31 (2026-08-23, the MU-pin verification session) |  |
 
-### outlaw-star (10)
+### outlaw-star (11)
 
 | rule | value | reason | ruled | retires when |
 |---|---|---|---|---|
@@ -3394,6 +3394,7 @@
 | `I39` | {"spans":{"400":{"episodeEnd":26}}} | AniList 400 counts 24 (TV-aired; eps 16 and 23 were 未放映) but the production space is 26 and our rows are in it — rows 25 'Maze of Despair' and 26 'Return to Space' (1998-06-18/25) are the last two episodes (Sunrise; batch 18 verified). Formats ruled tv (T29); the span is the structure half of that ruling. | Sean 2026-08-26 · https://www.sunrise-inc.co.jp/work/detail.php?cid=94, scripts/ingest/research/batch18/verify/outlaw-star.md |  |
 | `T25` | original | AniList says source MANGA, but the show is a co-primary media-mix, not an adaptation: Sunrise's official page credits 原作／矢立 肇、伊東岳彦 on the anime and 漫画／伊東岳彦 as the parallel branch (「メディアミックス作品でもある」); Hajime Yatate — Sunrise's house pseudonym — sits in the MANGA's own vol-1 index; Ito plotted the anime from 1994, the manga started 「テレビの放送に先駆けて」 as a lead-in, and he scripted ep 19 himself. The anime IS its own source; the 3-volume manga is a sibling telling (Sean's A40/G3 rulings already found no chapter mapping meaningful). Distinct from the Evangelion class (T21: manga adapts the anime) — sibling BY DESIGN. Batch 18, verified R24. | Sean 2026-08-26 · https://www.sunrise-world.net/titles/pickup_094.php, https://ja.wikipedia.org/wiki/星方武侠アウトロースター, scripts/ingest/research/batch18/verify/outlaw-star.md |  |
 | `G41` | true | Outlaw Star is anime-first and keeps the status of its manga, which Sean ruled a sibling work (the T25 override above: the 3-volume manga is a sibling telling, started as a lead-in to the broadcast), and G41 names it as its witness. RM58 call W7, answered 2026-12-14: None stays for no source, Outlaw Star keeps its status. | Sean 2026-12-14 · docs/restructure/2026-12-12-rm58/page5/words.py (CARDS W7), docs/restructure/2026-12-12-rm58/wave4b.md (Stage 2a) |  |
+| `T32` | discontinued | The manga ran in Ultra Jump from 1996-09 to 1999-05, 21 chapters, three volumes (the last 1999-02), chapters 18 to 21 never collected and the planned ending never drawn; the Japanese sources call the stop 休載 (hiatus), never 完結 (concluded), and nothing has come out in 27 years. AniList 37438's RELEASING is an unfilled record (no end date, no chapter or volume count), which the refresh would write back. Sean 2026-12-14: 'i think discontinued works better'. | Sean 2026-12-14 · docs/restructure/2026-12-12-rm58/outlaw-star-status-2026-12-14.json, docs/PLAN.md (RM79) |  |
 | `T26` | [{"episodes":[1,2],"kind":"divergence","chapters":"vol 1 (ch 1-4)","note":"Same opening events, different execution: the manga's ch 1 antagonist (Wraith, rev… | Batch 18 (2026-08-26), verified R24, Sean ruled the series original (co-primary media-mix); the manga overlap survives as trivia, never as an anchor. | Sean 2026-08-26 · scripts/ingest/research/batch18/out/outlaw-star.json, scripts/ingest/research/batch18/verify/outlaw-star.md, https://www.sunrise-world.net/titles/pickup_094.php |  |
 | `T29` | {"25":"tv","26":"tv"} | Rows 25-26 ('Maze of Despair', 'Return to Space', 1998-06-18/25) are the series' last two TV episodes in the 26-episode space; the component's 1-24 span is AniList's TV-aired count (16 and 23 were 未放映) — a stale span (I33 reconcile), not a format question. | Sean 2026-08-26 · https://www.sunrise-inc.co.jp/work/detail.php?cid=94, scripts/ingest/research/batch18/verify/outlaw-star.md |  |
 | `A40` | {"mapping_mode":"loose"} | parallel telling: anime finished ~11 months before the manga; episodic vs manga's direct Leyline drive (Wikipedia + anime-planet) | Sean 2026-08-24 · scripts/ingest/apply-research-batch.ts |  |
