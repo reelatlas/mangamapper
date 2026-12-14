@@ -914,7 +914,7 @@ A canon or mixed row whose source content cannot be a reading position — a cov
 - ruled Sean 2026-08-26 (scripts/ingest/research/batch18/verify/one-piece.md (verifier finding 1))
 - layer **writer**
 - enforced: [lib/rulings/anchor-suppressed.ts#ANCHOR_SUPPRESSED](../scripts/ingest/lib/rulings/anchor-suppressed.ts) · [lib/anchors.ts#syncAnchors](../scripts/ingest/lib/anchors.ts) · [lib/anchors.ts#applyContinua](../scripts/ingest/lib/anchors.ts) · [lib/mu-frontier.ts#applyMuFrontier](../scripts/ingest/lib/mu-frontier.ts) · [assert-overrides.ts#assertAnchorSuppression](../scripts/ingest/assert-overrides.ts) · [audit-ui-truth.ts#classes.continue_offwalk_healer](../scripts/ingest/audit-ui-truth.ts) · [lib/coverage.ts#SAYS_WHAT_IT_ADAPTS](../scripts/ingest/lib/coverage.ts)
-- audit: `ruling_violation`, `continue_offwalk_healer`, `continue_offwalk_curated`, `annotation_contradicts_row`
+- audit: `ruling_violation`, `continue_offwalk_healer`, `continue_offwalk_curated`, `annotation_contradicts_row`, `positionless_unexplained`
 - witnesses: one-piece, gto-great-teacher-onizuka, sailor-moon, a-certain-scientific-railgun, naruto-shippuden
 - aliases: anchor suppression, ANCHOR_SUPPRESSED, anchorless rows, position-less rows, cover-page serial rule, suppressed anchor
 - retired wording (P38): “acts that sit behind an earlier anchor” · “unless anchoring it would relocate the reader” · “never its END + 1” · “no anchor, the display carries the previous position forward” · “otherwise END + 1 or the next known START with the never-adapted range named”
@@ -1001,7 +1001,7 @@ AMENDED 2026-12-13 (Sean, RM58 wave 4b — docs/restructure/2026-12-12-rm58/wave
 - ruled Sean 2026-08-24 (batch-15 DECISIONS-FOR-SEAN "C2 continue-read = ANIME PARITY"; data-pipeline §12.37; migration 20260825200000)
 - layer **both**
 - enforced: [lib/coverage.ts#walkContinue](../scripts/ingest/lib/coverage.ts) · [lib/coverage.ts#rowFacts](../scripts/ingest/lib/coverage.ts) · [lib/coverage.ts#buildCoverage](../scripts/ingest/lib/coverage.ts) · [heal-coverage-continues.ts](../scripts/ingest/heal-coverage-continues.ts) · [audit-ui-truth.ts#classes.continue_offwalk_healer](../scripts/ingest/audit-ui-truth.ts) · [audit-ui-truth.ts#classes.continue_offwalk_curated](../scripts/ingest/audit-ui-truth.ts) · [lib/rulings/curated-continues.ts#CURATED_CONTINUES](../scripts/ingest/lib/rulings/curated-continues.ts) · [lib/coverage.ts#curatedStandsByRuling](../scripts/ingest/lib/coverage.ts)
-- audit: `continue_offwalk_healer`, `continue_offwalk_curated`
+- audit: `continue_offwalk_healer`, `continue_offwalk_curated`, `jump_across_unmapped`, `continue_behind_unmapped`, `second_showing_unexplained`
 - witnesses: eyeshield-21, sailor-moon, record-of-ragnarok, beelzebub, food-wars, one-piece, kenichi-the-mightiest-disciple, the-100-girlfriends-who-really-really-really-really-really-love-you
 - aliases: C2 rule, anime parity, parity continue, C2 ANIME-PARITY continue rule, open the book here, the coverage walk, coverage walk, continue walk, walkContinue, first unfinished chapter, covered means finished, the point flows forward, forward rule, a skip is a fact on the row, rowFacts, skip outcomes, previously adapted
 - retired wording (P38): “continue_chapter = that start” · “continue-read = anime parity” · “stays in step with the anime even across skips” · “Three candidates, the lowest wins” · “a HOLE this episode made (a chapter inside its own span it jumped over”

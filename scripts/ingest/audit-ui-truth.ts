@@ -31,6 +31,7 @@ import { AIR_DATE_OVERRIDES } from './lib/rulings/air-dates';
 import { EPISODE_TITLE_OVERRIDES } from './lib/rulings/episode-titles';
 import { continueUnprovenanced, curatedOverwritten, isCuratedContinue } from './lib/continues';
 import { buildCoverage, continueAgrees, continueValueAgrees, curatedStandsByRuling, walkContinue, type CoverageAnchor, type CoverageAnnotation } from './lib/coverage';
+import { continueBehindUnmapped, jumpsAcrossUnmapped, positionlessUnexplained, secondShowingsUnexplained } from './lib/census-checks';
 import { sourceKindOf } from './lib/rulings/source-kinds';
 import { ruledContinue } from './lib/rulings/curated-continues';
 import { annotationWorkLabel, isChainWork } from './lib/rulings/source-chains';
@@ -114,6 +115,7 @@ async function main() {
 
   const classes: Record<string, string[]> = {
     label_outside_list: [],
+    positionless_unexplained: [], continue_behind_unmapped: [], jump_across_unmapped: [], second_showing_unexplained: [],
     boundaries_wrong_page: [], boundaries_beyond_total: [],
     integrity_eps_beyond_total: [], integrity_total_beyond_eps: [], integrity_double_claimed: [],
     integrity_degenerate_span: degenerateSpans,
@@ -732,9 +734,15 @@ async function main() {
       const looseIds = new Set(series.filter((s: any) => s.mapping_mode === 'loose').map((s: any) => s.id));
       const statusOf = new Map(series.map((s: any) => [s.id, s.status]));
       const unitOf = new Map(series.map((s: any) => [s.id, sourceKindOf(s.source_type)?.unit === 'volume' ? 'vol' : 'ch']));
+      // RM58 wave 4b (2026-12-13; lib/census-checks.ts): A44's display needs a note on every position-less row
+      for (const [sid, eps] of Object.entries(ANCHOR_SUPPRESSED)) classes.positionless_unexplained.push(...positionlessUnexplained(sid, eps, annBy.get(sid) ?? []));
       for (const [sid, list] of bySeries) {
         if (looseIds.has(sid)) continue;
         const index = buildCoverage(list as CoverageAnchor[], annBy.get(sid) ?? [], (n) => tOf.get(`${sid}#${n}`), { suppressed: ANCHOR_SUPPRESSED[sid] ?? [] });
+        // RM58 wave 4b (2026-12-13; lib/census-checks.ts): what the continue rules cannot settle from the rows we hold
+        classes.continue_behind_unmapped.push(...continueBehindUnmapped(sid, index));
+        classes.jump_across_unmapped.push(...jumpsAcrossUnmapped(sid, index));
+        classes.second_showing_unexplained.push(...secondShowingsUnexplained(sid, index, annBy.get(sid) ?? []));
         const last = index.rows[index.rows.length - 1];
         for (const row of index.rows) {
           const w = walkContinue(row, index, { finale: statusOf.get(sid) === 'finished' && row === last, unit: unitOf.get(sid) as 'ch' | 'vol' });

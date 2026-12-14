@@ -71,6 +71,9 @@ export const CENSUS_CLASS_KINDS: Record<string, CensusClassKind> = {
   // T22 / T25: a series with a source whose status is not read yet waits on research (a publication to attach) or a
   // ruling (a source AniList carries no status for): a queue
   series_without_source_status: 'queue',
+  // C2 / A44 (amended 2026-12-13; RM58 wave 4b): rows the continue rules cannot settle from the data we hold, listed so
+  // the series is mapped or the row is ruled through the data cycle (RM74); nothing moves on them: listings
+  positionless_unexplained: 'listing', continue_behind_unmapped: 'listing', jump_across_unmapped: 'listing', second_showing_unexplained: 'listing',
 };
 
 /** the suffix printed beside a class count */

@@ -5,7 +5,9 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { anchorNotesRepeated, asteriskPendingTargets, boundariesBeyondTotal, openFlagGroups, openFlagLine, tableVolumeMismatch, type BoundaryRow, type MangaSeries } from './census-checks';
+import { anchorNotesRepeated, asteriskPendingTargets, boundariesBeyondTotal, continueBehindUnmapped, jumpsAcrossUnmapped, openFlagGroups, openFlagLine, positionlessUnexplained, secondShowingsUnexplained, tableVolumeMismatch, unmappedStretches, type BoundaryRow, type MangaSeries } from './census-checks';
+import { buildCoverage, type CoverageAnchor } from './coverage';
+import { CENSUS_CLASS_KINDS } from './census-kinds';
 
 // vitest runs from the repo root (vite.config.ts); the test environment's import.meta.url is not a file URL
 const AUDIT = readFileSync(resolve(process.cwd(), 'scripts/ingest/audit-ui-truth.ts'), 'utf8');
@@ -113,5 +115,64 @@ describe('the census only reads (RM58 call 12)', () => {
   it('writes nothing: no update, insert, upsert or delete', () => {
     expect(AUDIT).not.toMatch(/\.(update|insert|upsert|delete)\(/);
     expect(AUDIT).not.toMatch(/import \{[^}]*\bdb\b[^}]*\} from '\.\/lib\/db'/);
+  });
+});
+
+// RM58 wave 4b (Sean, 2026-12-13): the four listings for rows the continue rules cannot settle. The rows are copied from the
+// stored data of 2026-12-13 (Kenichi, One Piece); no database, no clock.
+describe('the continue listings (RM58 wave 4b, 2026-12-13)', () => {
+  type A = [episode: number, start: number | null, end: number, list: string | null];
+  const anchors = (rows: A[]): CoverageAnchor[] => rows.map(([episode, start_chapter, chapter, chapters_adapted]) => ({ episode, start_chapter, chapter, chapters_adapted }));
+  const types: Record<number, string> = Object.fromEntries(Array.from({ length: 22 }, (_, k) => [37 + k, k + 37 === 51 ? 'mixed' : 'canon']));
+  const kenichi = anchors([
+    [37, 97, 99, '97-99'], [38, 101, 103, '101-103'], [39, 103, 105, '103-105'],
+    [51, 144, 145, '144, 145 (elements only; bulk of 145 in ep 53)'],
+    [52, 158, 166, "158-166 (Spark arc; wiki marks 157, the arc opening, as unadapted — OVA page says 'most of the Spark arc')"],
+    [53, 145, 150, '145-146, 148-150 (147 unmarked on wiki chapter page but inside the Eclair arc 144-150 — presumed covered)'],
+    [54, 167, 172, '167, 170-172 (168-169 unmarked on wiki chapter pages — possibly compressed or skipped)'],
+    [55, 106, 109, '106-109 (Apachai Flashback arc — the exact chapters the 2006 TV series skipped between our eps 39-40)'],
+    [56, 175, 177, '175-177'], [57, 178, 180, '178-179, 180 (first half only per Battle 180 infobox)'], [58, 173, 174, '173-174 (Takeda finds James Shiba — deferred from earlier in the YOMI Introduction arc)'],
+  ]);
+  const index = buildCoverage(kenichi, [], (n) => types[n]);
+
+  it('positionless_unexplained: a ruled position-less row with no annotation that says what it adapts', () => {
+    // One Piece 453-456 (the cover-page serial) carry side_story: explained; a fifth ruled row with none is listed
+    const anns = [453, 454, 455, 456].map((episode) => ({ episode, kind: 'side_story', chapters: null }));
+    expect(positionlessUnexplained('one-piece', [453, 454, 455, 456], anns)).toEqual([]);
+    expect(positionlessUnexplained('one-piece', [453, 454, 455, 456, 457], [...anns, { episode: 457, kind: 'rearranged', chapters: '1' }])).toEqual([
+      'one-piece: ep 457 is ruled position-less (A44) and no annotation says what it adapts — the row would show a dash and nothing to say why',
+    ]);
+  });
+
+  it('continue_behind_unmapped: Kenichi 55 reads 110, inside 106-143 that 40-50 may hold; 39 (before them) is not listed', () => {
+    expect(unmappedStretches(index)).toEqual([{ from: 39, to: 51, episodes: [40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50], lo: 105, hi: 144 }]);
+    expect(continueBehindUnmapped('kenichi', index)).toEqual(['kenichi: ep 55 reads 110, inside ch 106-143 that ep 40-50 (not mapped) may hold — map them, then the point is sure']);
+    const mapped = buildCoverage(kenichi, [], (n) => types[n], { suppressed: [40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50] });
+    expect(continueBehindUnmapped('kenichi', mapped)).toEqual([]);
+  });
+
+  it('jump_across_unmapped: Kenichi 51 jumps over 106-143 after 40-50, never claimed', () => {
+    expect(jumpsAcrossUnmapped('kenichi', index)).toEqual(['kenichi: ep 51 jumps over ch 106-143 after ep 40-50 (not mapped) — no skip is claimed until they are mapped']);
+  });
+
+  it('second_showing_unexplained: a chapter far below the START that an earlier episode adapted, with nothing that says why', () => {
+    // One Piece 320 holds "358, 435": 358 was first adapted by ep 252 (copied shape, the rows between left out)
+    const op = buildCoverage(anchors([[252, 357, 358, '357-358'], [319, 433, 434, '433-434'], [320, 435, 435, '358, 435']]), [], () => 'canon');
+    expect(secondShowingsUnexplained('one-piece', op, [])).toEqual(['one-piece: ep 320 (START 435) holds ch 358 (first adapted in ep 252) as adapted, and nothing says why it is shown again — a piece, or a first showing?']);
+    expect(secondShowingsUnexplained('one-piece', op, [{ episode: 320, kind: 'rearranged', chapters: '358' }])).toEqual([]);
+    // a far chapter shown for the first time (The 100 Girlfriends 35's 79) is not a second showing
+    const gf = buildCoverage(anchors([[34, 82, 83, '82-83'], [35, 134, 134, '79, 134']]), [], () => 'canon');
+    expect(secondShowingsUnexplained('gf', gf, [])).toEqual([]);
+    // five below is near: never listed
+    const near = buildCoverage(anchors([[1, 10, 12, '10-12'], [2, 15, 16, '10, 15-16']]), [], () => 'canon');
+    expect(secondShowingsUnexplained('near', near, [])).toEqual([]);
+  });
+
+  it('the census prints all four as listings', () => {
+    for (const c of ['positionless_unexplained', 'continue_behind_unmapped', 'jump_across_unmapped', 'second_showing_unexplained']) {
+      expect(CENSUS_CLASS_KINDS[c]).toBe('listing');
+      expect(AUDIT).toMatch(new RegExp(`classes\\.${c}\\.push`));
+      expect(AUDIT).toMatch(new RegExp(`${c}: \\[\\]`));
+    }
   });
 });

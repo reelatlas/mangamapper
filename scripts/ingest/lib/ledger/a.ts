@@ -902,7 +902,7 @@ export const RULES: Rule[] = [
       { path: 'scripts/ingest/lib/coverage.ts', symbol: 'SAYS_WHAT_IT_ADAPTS' },
     ],
     layer: 'writer',
-    auditClass: ['ruling_violation', 'continue_offwalk_healer', 'continue_offwalk_curated', 'annotation_contradicts_row'],
+    auditClass: ['ruling_violation', 'continue_offwalk_healer', 'continue_offwalk_curated', 'annotation_contradicts_row', 'positionless_unexplained'],
     witnesses: ['one-piece', 'gto-great-teacher-onizuka', 'sailor-moon', 'a-certain-scientific-railgun', 'naruto-shippuden'],
     amendedOn: ['2026-09-03', '2026-09-04', '2026-12-13'],
     status: 'live',

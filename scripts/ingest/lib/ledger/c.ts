@@ -56,7 +56,7 @@ export const RULES: Rule[] = [
     layer: 'both',
     amendedOn: ['2026-09-07', '2026-12-13'],
     retiredPhrases: ['continue_chapter = that start', 'continue-read = anime parity', 'stays in step with the anime even across skips', 'Three candidates, the lowest wins', 'a HOLE this episode made (a chapter inside its own span it jumped over'],
-    auditClass: ['continue_offwalk_healer', 'continue_offwalk_curated'],
+    auditClass: ['continue_offwalk_healer', 'continue_offwalk_curated', 'jump_across_unmapped', 'continue_behind_unmapped', 'second_showing_unexplained'],
     witnesses: ['eyeshield-21', 'sailor-moon', 'record-of-ragnarok', 'beelzebub', 'food-wars', 'one-piece', 'kenichi-the-mightiest-disciple', 'the-100-girlfriends-who-really-really-really-really-really-love-you'],
     status: 'live',
     supersedes: ['C9'],
