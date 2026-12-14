@@ -1264,3 +1264,45 @@ unlicensed, which sits badly with data I mean to license to companies; their pag
 the same reading: a publisher's reader I sign in to, read beside me through my browser.
 
 **Resume.** My answers: gap 2 as worded, Kenichi's two dates, the access sitting, the cap, the go on RM78.
+
+### Sources: scan readers are in; the finishing rule and Kenichi's dates ruled (2026-12-14)
+
+**My words.** On scan readers: "its okay to cite and source it, its okay if citations eventually disappear, its okay
+if companies know where the cites come from and they can evaluate what that means -- the main purpose of the scan
+readers would be to help shape and stabilize or data especially if there is no other existing way that is humanly
+possible to do so, so much of the data is lost or gate kept or impossible to access, so if a scan site has access
+we should utilize it to the best of our abilities ... sometimes having any data at all is what helps support this
+even if its not from a verified source, we can use our common sense and logic to read the info and help decide
+ourselves how valid something is, so this should definitely not be somethign that is downplayed or overlooked and
+should be considered as potentially optimal in whatever situations it could be optimal ... we have to ignore
+standard conventions that are widespread and known and get tactical and creative in how we source and build our
+data". On publishers: "i have no problem with publisher spends ... often they have very short history of the data
+they store". On gap 2: "yes that makes sense -- we can always cite if a first scene is show at a later epsidoe but
+need to have smart logic that keeps our data good". And asked: "what if something is partially coverd and the rest
+never gets covered, youre saying partially adapted would no longer fit that? do we have another label that does".
+On Kenichi: "okay yes move both one convention". On the rows: "yes whatever it takes that is best practice lets do
+it for sure, if we need to come up with more labels or better ways to categorize our data as we go through it lets
+do that too, if we need to do this for our series or series franchise logic or research or literally anythign".
+
+**Ruled.**
+
+- **Scan readers are a source**, used wherever they are the best or the only way to read a chapter, and cited as
+  what they are. This reverses the session's advice of the note before
+- **Which episode finishes a chapter:** the first that adapts it whole or in substance; else the last that shows a
+  first-time part; a later first-time piece is a note and never reopens it
+- **Kenichi 11 and 50** take the calendar date of their airing: 2006-12-16 → 2006-12-17, 2007-09-29 → 2007-09-30
+  (applied with the wave, after its dry run)
+- **RM78 has my go:** chapters as rows, and more labels or better shapes wherever they help, for series, franchises
+  and research too
+
+**How the session works with scan readers** (the lines it keeps, said once): it reads a page's text or an image
+file and never runs a site's scripts; a site that turns an automated fetch away is a pause put to me, never
+disguised past; a page is read and cited, never kept or republished, so what is stored is the fact and its link;
+and such a site is never opened in my own Chrome.
+
+**Put to me.** A partial whose rest is never adapted reads "Ch N partially adapted, rest not adapted in later ep"
+(the point stays on that chapter when it is the episode's last); worth adding, "Ch N shortened" on a row; a stored
+kind for every source, so each fact says how it was read; the official readers and libraries to look into, with
+their cost; the wave cap, 8 to 12.
+
+**Resume.** My answers; then RM78's design note, shown to me before any database change.
