@@ -546,3 +546,32 @@ of order; an episode with no position carries the point of the last one that has
 naming pass as one design note before stage 2, not a pass of its own.
 
 **Resume.** My answers to those six. Then the rule's amendment drafted for my yes, and a prototype on real series.
+
+### The continue point, a note never repeats its row (2026-12-13, my fourth note)
+
+**Ruled, in my words.** "for the one piece note, since the column already specifies that 530 is adapted we
+actually should not include it most likely right? Sae with the food wars ep 15 -- Adapts ch 40-41 we dont need to
+include it -- where we do include it is when its like end of ch 41, end of ch44, scenes from ch 40, 50, scene
+from ch 102, cause that is context not understood by looking at the table before it".
+
+**What it makes.** One test for every line of a note: it says what the row's own columns cannot show, which is
+what other episodes did or a piece of a chapter. So "Adapts ch 40-41" and "Adapts ch 530" go; "Ch 40-44 adapted
+in ep 15-16" stays on 17 and 18, since it is about other rows; the pieces stay. The line about what the next
+episode does goes by the same test, since the next row shows it. A skipped stretch has two wordings and no
+third: "not adapted until ep N" and "not adapted in later ep".
+
+**Everything ruled so far on the continue point.** A recap, a flashback or a restaged scene never moves the
+point; a later episode never moves an earlier one's number, it words the note; the line on unread earlier
+chapters shows by default and can be toggled; a skip no episode fills is named once, on its episode, and on a
+list for the series, with no check first; "Last episode" as the flag's words; "Manga fully adapted" as a case;
+the wordings above and "Ch 46 partially adapted, continues in ep 20"; a moved scene in the note, never the
+column; write what the data supports; a point on chapters not mapped is not shown as a number.
+
+**Put to me, twelve points, by number in the session's reply.** 35 on the skipping episode; the column drawn
+from the stored list; a tail kept out of the column (`A47`); the pieces by default or behind the toggle;
+"Partially adapted" as the one word; whether the case shows on a row; an episode with no position; what a reader
+sees where the point is not known; the out-of-order flag; the heading of the series' list; the last episode's
+line; the design note before stage 2.
+
+**Resume.** My answers to the twelve. Then the `C` rules' amendment, before and after, for my yes, and the
+prototype.
