@@ -4,10 +4,12 @@ import { isAnchorSuppressed } from '../../../../../scripts/ingest/lib/rulings/an
 // The continue point's rows as ruled so far (RM58, 2026-12-13), drawn for a stretch of a series: the chapters from the
 // stored list, the point, and the notes a row's own columns cannot show. A sketch for my reading, not the product's code:
 // the pieces (a tail, a fragment) are printed raw under each row, to be worded by hand.
-// Run from the repo root: npx tsx render-rows.ts <data folder> <series id> <first episode> <last episode> [A|B|C]...
-//   A: every row keeps its point; B: an out-of-order series shows none; C: the point is the furthest chapter reached, plus one
+// Run from the repo root: npx tsx render-rows.ts <data folder> <series id> <first episode> <last episode> <A|N|F|B|C>...
+//   A: the point goes back to any skipped chapter, inside the episode or before it; N: today's point (it goes back only for a skip
+//   inside the episode) and a skip before the episode is a note alone; F: the point never goes back, every skip is a note alone;
+//   B: an out-of-order series shows no point; C: the point is the furthest chapter reached, plus one
 const D = process.argv[2];
-if (!D || (process.argv.length - 3) % 4 !== 0 || process.argv.length < 7) { console.error('usage: render-rows.ts <data folder> (<series id> <first ep> <last ep> <A|B|C>)...'); process.exit(1); }
+if (!D || (process.argv.length - 3) % 4 !== 0 || process.argv.length < 7) { console.error('usage: render-rows.ts <data folder> (<series id> <first ep> <last ep> <A|N|F|B|C>)...'); process.exit(1); }
 const L = (n: string) => readFileSync(`${D}/${n}.jsonl`, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l));
 const all = { anchors: L('anchors-full'), notes: L('notes-full'), eps: L('episodes') };
 // a pair is written out; a run of three or more takes the hyphen (my ruling, 2026-12-13)
@@ -16,7 +18,7 @@ const DASH = '—';
 
 for (let i = 3; i + 3 < process.argv.length; i += 4) {
   const sid = process.argv[i], a = Number(process.argv[i + 1]), b = Number(process.argv[i + 2]), mode = process.argv[i + 3];
-  if (!['A', 'B', 'C'].includes(mode)) { console.error(`unknown mode ${mode}`); process.exit(1); }
+  if (!['A', 'N', 'F', 'B', 'C'].includes(mode)) { console.error(`unknown mode ${mode}`); process.exit(1); }
   const anchors = all.anchors.filter((r) => r.series_id === sid), notes = all.notes.filter((r) => r.series_id === sid);
   const eps = new Map<number, any>(all.eps.filter((r) => r.series_id === sid).map((e) => [e.number, e]));
   if (!anchors.length) { console.error(`no positions stored for ${sid}`); process.exit(1); }
@@ -47,16 +49,17 @@ for (let i = 3; i + 3 < process.argv.length; i += 4) {
     const skipped = [...gap, ...w.holes];
     const newTop = Math.max(top ?? 0, end);
     let furthest = Math.floor(newTop) + 1; while (furthest <= newTop + 500 && index.finishedAt(furthest, e)) furthest++;
-    const value = mode === 'B' ? DASH : mode === 'C' ? String(furthest) : String(skipped.length ? Math.min(...skipped) : w.value);
+    let forward = Math.floor(end) + 1; while (forward <= end + 500 && index.finishedAt(forward, e)) forward++;
+    const value = mode === 'B' ? DASH : mode === 'C' ? String(furthest) : mode === 'N' ? String(w.value) : mode === 'F' ? String(index.endOpenAt(r, e) ? end : forward) : String(skipped.length ? Math.min(...skipped) : w.value);
     const out: string[] = [];
-    if (mode === 'A') {
+    if (mode === 'A' || mode === 'N' || mode === 'F') {
       const later = new Map<number, number | null>(skipped.map((c) => [c, index.finishedLaterBy(c, e)]));
       const filled = skipped.filter((c) => later.get(c) != null), never = skipped.filter((c) => later.get(c) == null);
       if (filled.length) out.push(`Skips ch ${fmt(filled)}, not adapted until ep ${fmt(filled.map((c) => later.get(c)!))}`);
       if (never.length) out.push(`Skips ch ${fmt(never)}, not adapted in later ep`);
     }
     if (index.endOpenAt(r, e)) out.push(`Ch ${end} partially adapted`);
-    if (mode === 'A' && !skipped.length && w.finishedEarlier.chapters.length) out.push(`Ch ${fmt(w.finishedEarlier.chapters)} adapted in ep ${fmt(w.finishedEarlier.episodes)}`);
+    if ((mode === 'A' || mode === 'N' || mode === 'F') && !w.holes.length && w.finishedEarlier.chapters.length) out.push(`Ch ${fmt(w.finishedEarlier.chapters)} adapted in ep ${fmt(w.finishedEarlier.episodes)}`);
     if (pieces.length) out.push(`[pieces: ch ${fmt(pieces)}]`);
     if (e >= a) {
       console.log(`| ${e} | ${type} | ${fmt(column)} | ${value} | ${out.join(' · ')} |`);

@@ -765,3 +765,78 @@ the pieces are worded by hand):
 5. My go for RM74's first wave: Naruto Shippuden 1 to 27, 29 to 31 and 75 to 79, and Kenichi 40 to 50
 
 **Resume.** My answers to the five. Then the amendment and the prototype.
+
+### The continue point, the number flows forward and the note says what was passed (2026-12-13, my eighth note)
+
+**My words.** On One Piece 432: "if the majority of it is adapted in 432, then yeah, we don't need the note." On
+453 to 456: "a side story in mixed is a little bit misleading, because if there's no actual canon, shouldn't it be
+filler? Unless the mixed represents the side story is canon, then, you know, in our notes we need to have
+something that indicates that." On an unmapped canon episode: "if we know it's a canon episode, then that means
+that we need to get data that lets us understand what makes it canon. Then it won't be empty anymore, right? ...
+it shouldn't be a problem if we have a dash, because we know that we just need to do the data and it'll be fine.
+The problem is if we have all the data and then we're still coming up with a dash for the canon episode. We need
+to figure out how to resolve that. And the dash might be okay, but our notes need to indicate why." On Kenichi
+38: "Wouldn't it be the previous episode, like episode 37, where they continue at 100?" On 56: "I'm wondering if
+like the continue point should be 178, and then we let them know that 173, 174 were skipped and not adapted, so
+that they can read that if they want, but like the continue point wouldn't necessarily be 173." On The 100
+Girlfriends: "when we say continue at, it's like if they want to continue on in the story, they wouldn't
+necessarily think to go back to 37. It's just, if they want to catch up on the skipped content, then we need to
+be able to let them know that that's possible. But maybe the continue at is still 40 because that's what
+naturally flows." On Food Wars: "the food wars table is looking good". On Naruto Shippuden: "based on our rules,
+that makes sense ... just to keep our rules consistent". On 9: "I like the recommendation B ... having notes like
+if something's only partially adapted or the last episode, you know, that'll still carry over." On Gintama: "if
+our data set is incomplete ... then if we get more data to fill it in, then we would have to make sure it updates
+to have our rules".
+
+**Ruled by this note.**
+
+- **Food Wars 15 to 19 as redrawn:** a skip said once on 15; no note on 16's skip or on 17; "Ch 40-44 adapted in
+  ep 15, 16" on 18, the row whose point steps over them; "Ch 46 partially adapted" on 19
+- **9: B.** A series out of order shows "Out of order" and no point on its rows; a partial and the last episode's
+  line still show
+- **8: the Naruto Shippuden rows stand as drawn** (119 reads 242, 120 reads 245), and the episodes behind such a
+  point are a priority (RM74)
+- **13, turned:** the point does not go back for chapters skipped before the episode starts; the row before
+  already points at them (Kenichi 37 reads 100), and the skipping row says so in its note and keeps the point
+  that flows (38 reads 103, 56 reads 178; The 100 Girlfriends 19 reads 40, 22 reads 47, 23 reads 50)
+- **A dash on a canon episode is fine where the data is still to come; a canon episode that will never hold
+  chapters needs a note that says why**
+
+**What the session read.**
+
+- **Correction.** The section above says nothing is stored on One Piece 453 to 456 that a note could say. Wrong:
+  the session had read the file that holds four kinds of note. All four rows carry the stored `side_story`, my
+  agreed label "Side story" ("Outside the main line: skipping it loses nothing"). They are mixed because the
+  cover-page story is the author's own, animated beside original scenes
+- **The counts for an episode with no chapters, read again with every kind of note** (216 mapped series): filler
+  2,392; canon or mixed not mapped 2,226 on 129 series (Detective Conan 493, Bleach 110, Naruto 70); canon or
+  mixed ruled position-less 37; canon or mixed with a note that says what it adapts 241 (Accepted 111, a part or
+  a scene 86, Side story 51, Loosely follows 20, Same story, other series 9, Another work 2, Recap 1). Of the 42
+  rows in the position-less map, 33 carry such a note and 9 carry none: Akame ga Kill 20 and 21, Emma 2, Sailor
+  Moon 74, X 9, 10, 16, 17 and 18
+- **The number rule this leaves is today's `C2`, unchanged:** the point goes back only for a skip inside the
+  episode (Food Wars 15 reads 35, One Piece 425 reads 529), where no earlier row points at the chapters. The
+  fully forward rule would move those two to 42 and 530, and 345 stored points of kind `hole` with them
+- **One Piece 432** lists 530 and 531 and finishes 530: no note. "Partially adapted" is on each episode that
+  shows a chapter before the one that finishes it; how much of a chapter an episode shows is not stored
+- **Gintama is mapped whole** (345 of its 346 canon and mixed episodes) and 54% of them go back: out of order on
+  full data. The flag is worked out from the rows each time, so a series that fills in is read again
+- **"Out of order" is already stored on Kenichi 52, 53 and 55** and on Food Wars 15, 17 and 18 (`rearranged`);
+  Naruto Shippuden 119 and 120 carry "Moved scene" (`graft`). 793 rows start below the furthest chapter reached
+  and 475 of them carry the label
+- **A limit of these sketches:** the session's copy of the notes names chapters for four kinds only; the
+  chapters of a Shortened or a Recap note are not in it, so a row with one may walk differently in the pipeline
+
+**Put to me** (recommendations, the session's):
+
+1. A skip inside the episode: the point stays on the first skipped chapter (35, 529), today's rule; or flows
+   forward too (42, 530). The session recommends it stays
+2. A read-back: my dash on a canon episode not mapped replaces today's estimated chapter on those rows
+3. A skip across unmapped episodes (Bleach 32): no skip is claimed
+4. Worth adding: the stored "Out of order" shown on a row that goes back (Kenichi 55)
+5. My go for RM74's first wave
+
+**The session's own:** the nine position-less rows with no note are listed for a note through the data cycle; a
+census class for a canon or mixed episode ruled position-less with no note that says why.
+
+**Resume.** My answers to the five. Then the amendment and the prototype.

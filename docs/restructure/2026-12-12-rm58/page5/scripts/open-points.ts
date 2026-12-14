@@ -7,11 +7,13 @@ import { isAnchorSuppressed } from '../../../../../scripts/ingest/lib/rulings/an
 const D = process.argv[2]; if (!D) { console.error('usage: open-points.ts <data folder> [<series id> <first ep> <last ep>]...'); process.exit(1); }
 const L = (n: string) => readFileSync(`${D}/${n}.jsonl`, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l));
 const group = (xs: any[]) => { const m = new Map<string, any[]>(); for (const x of xs) m.set(x.series_id, [...(m.get(x.series_id) ?? []), x]); return m; };
-const A = group(L('anchors-full')), N = group(L('notes-full')), E = group(L('episodes'));
+// notes-full holds the notes that name chapters (partial, graft, divergence, unverified); annotations holds every kind, with no chapters
+const A = group(L('anchors-full')), N = group(L('notes-full')), E = group(L('episodes')), K = group(L('annotations'));
 const series = new Map<string, any>(L('series-full').map((s) => [s.id, s]));
 const ranges = (xs: number[]) => { const o: string[] = []; for (let i = 0; i < xs.length; i++) { let j = i; while (j + 1 < xs.length && xs[j + 1] === xs[j] + 1) j++; o.push(j - i >= 2 ? `${xs[i]}-${xs[j]}` : xs.slice(i, j + 1).join(', ')); i = j; } return o.join(', '); };
 const RECORD = new Set(['adopted', 'side_source', 'chain_source', 'side_story', 'recap', 'graft', 'partial', 'loose_parallel']);
 
+const recordKinds = new Map<string, number>();
 const none = { filler: 0, ruled: 0, record: 0, unmapped: 0, other: 0 }; const unmappedBy = new Map<string, number>();
 let back = 0, backUnknown = 0; const unknownSeries = new Map<string, number>(); const blockers = new Set<string>(); const unknownEx: string[] = [];
 let skipsNever = 0, skipsUnknown = 0;
@@ -27,7 +29,8 @@ for (const [sid, anchors] of A) {
   const index = buildCoverage(anchors as any, notes as any, (e) => eps.get(e)?.type);
   if (!index.rows.length) continue;
   const held = new Set(index.rows.map((r) => r.episode));
-  const kinds = new Map<number, Set<string>>(); for (const n of notes) kinds.set(n.episode, (kinds.get(n.episode) ?? new Set()).add(n.kind));
+  const kinds = new Map<number, Set<string>>(); for (const n of [...notes, ...(K.get(sid) ?? [])]) kinds.set(n.episode, (kinds.get(n.episode) ?? new Set()).add(n.kind));
+  for (const e of eps.values()) if (!held.has(e.number) && (e.type === 'canon' || e.type === 'mixed')) for (const k of kinds.get(e.number) ?? []) if (RECORD.has(k)) recordKinds.set(k, (recordKinds.get(k) ?? 0) + 1);
   // an unmapped canon or mixed episode, and the stretch of chapters it may hold: above the last END before it, below the next START after it
   const unmapped: Ctx['unmapped'] = [];
   for (const e of [...eps.values()].sort((x, y) => x.number - y.number)) {
@@ -72,6 +75,7 @@ for (const [sid, anchors] of A) {
   shares.push({ sid, rows: index.rows.length, back: backRows });
 }
 console.log(`7. episodes with no chapters on ${ctx.size} mapped series: filler ${none.filler}; canon or mixed ruled position-less ${none.ruled}; canon or mixed with a record of what they adapt ${none.record}; canon or mixed with nothing (not mapped) ${none.unmapped}; other types ${none.other}`);
+console.log('   notes on a canon or mixed episode with no chapters, by kind: ' + [...recordKinds].sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} ${n}`).join(', '));
 console.log('   not mapped, by series: ' + [...unmappedBy].sort((a, b) => b[1] - a[1]).slice(0, 14).map(([s, n]) => `${s} ${n}`).join(', ') + ` (${unmappedBy.size} series)`);
 console.log(`8. points that land at or below the furthest chapter reached: ${back}; of those, on a chapter an earlier unmapped episode may hold: ${backUnknown} on ${unknownSeries.size} series, behind ${blockers.size} unmapped episodes`);
 console.log('   by series: ' + [...unknownSeries].sort((a, b) => b[1] - a[1]).slice(0, 14).map(([s, n]) => `${s} ${n}`).join(', '));
