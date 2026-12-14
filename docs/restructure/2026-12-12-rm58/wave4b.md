@@ -1159,3 +1159,58 @@ adapts 914. Five verifiers on a second model are out. Nothing is applied.
 **Resume.** My word on the dry run; then the landing (merge `rm58-continue`, every bundle rebuilt, the five
 functions deployed, read back, the healer run). The verifiers' reports, then my rulings on the wave with their
 tables.
+
+### Landed: stage 1 and the continue rules (2026-12-14, on my go)
+
+**My words.** "yes for the dry run to go to land it -- whatever we need to do to get our data in the best shape
+possible". On the 24 rows whose last chapter is a moved scene: "for these series lets make sure to evaluate in a
+later pass, we apply whatever our bset rules are now, then i can evaluate each series at a later pass" (RM75). On
+the scans: "anywhere where our scans could benefit from another label or way to store alues in the backend or
+restructured logics or whateer else we should ocnsider if it can improve" (RM77). On scope: "all data we had
+before we started these passes, need to be reconsidered ... everything im implying is for all data we have and all
+rulings made" (RM77). On sources: "it may be good to do a throughough re evaaluation of our sources" and
+"anythign that refuses or blocks ... you work with me manually to see if there is any way we can get access"
+(RM73).
+
+**What the merge carried** (read from the comparison with `main`, T87): 36 files; the labels registry (stage 1,
+`scripts/ingest/lib/labels/`, `docs/labels.md`), the continue rules (`lib/coverage.ts`, `continues.ts`,
+`census-checks.ts`, the healer, the audit), the ledger's records, the research agent's definition and the
+apply-batch skill. No migration.
+
+| Step | When (UTC) | Read back |
+|---|---|---|
+| Census of the live data, before | 07:5x | 114 classes; violations 5 rows in 4 classes |
+| Merge of `rm58-continue`, uncommitted; the five bundles rebuilt | 08:0x | system census OK after two one-hop cases were re-pointed at the amended `C2` (`C3` is superseded; they failed on it) |
+| The full gate, then the merge commit `c1b3e9ec` | 08:07 | exit 0; browser suite 34 passed, 2 skipped |
+| The healer's dry run from the merged `main` | 08:09 | the same lines as the dry run I was shown |
+| Deploy of the five functions | 08:14:03 to 08:14:18 | each function's updated time 08:14:18; clear of the 08:10 run |
+| One real run (`invoke_edge_refresh('refresh-mu')`) | 08:14:25 | the call answered 200; its `ingest_runs` row: ok, 08:14:26 to 08:15:00, 4 changed |
+| Push of `main` | 08:15 | in sync with `origin/main` |
+| The continue healer, for real | 08:15 to 08:20 | 2,985 written, 24 cleared, 0 errors; its dry run after: 0 written, 0 cleared |
+| Stored rows read from the database | 08:2x | Food Wars 15: 42, "Skips ch 35-39, not adapted until ep 17, 18"; 18: 45, "Ch 40-44 previously adapted in ep 15, 16"; One Piece 425: 530; Kenichi 53: 151; Naruto Shippuden 120: 282, hand-set, untouched |
+| Census after | 08:3x | 122 classes |
+
+**Every census count that moved, explained** (P17):
+
+- `continue_offwalk_healer` 1 → 0: the healer wrote Spy x Family 50's point
+- `continue_offwalk_curated` 6 → 53: hand-set points the forward rule disagrees with; the healer never touches them. 44 of them still carry the stored kind `hole` and 11 `parity`, all hand-set
+- `anchor_on_noncanon_row` 1 → 2: stage 1 widened the class to loosely mapped series; Blood Blockade Battlefront 12 was there before and is seen now
+- New with stage 1, on data that stood before: `continue_source_without_kind` 4 (the four rows stage 1's record names), `original_with_source_status` 1 (Outlaw Star), `series_without_source_status` 57, `label_outside_list` 0
+- New with the continue rules, listings: `continue_behind_unmapped` 37, `jump_across_unmapped` 216, `positionless_unexplained` 9, `second_showing_unexplained` 41
+
+**Violations that stand, none made by this landing** (10 rows; `ruling_violation` should read 0 by `P18`): Soul Eater
+Not 12 (2 rows, a point past the display total); My Dress-Up Darling 13 and Blood Blockade Battlefront 12 (an anchor
+on a filler row); the four rows with a source and no kind; Outlaw Star's source status; Detective Conan 1223's
+format. Listed with the data repairs.
+
+**Batch 25, wave 1: all five checks back** (`scripts/ingest/research/batch25/verify/`). The anchors hold on every
+verdict (within one chapter on Naruto Shippuden). What the checks say must not be applied as written: wordings our
+own reader misfiles (the word "flashback" files a first showing as a scene; a "scrap of cloth" in a description
+reads as a scrap; page ranges in nested parentheses read as chapters), repairs written in the wrong shape, two
+annotations of one kind on one episode (the second overwrites the first), and forks that are mine. Two gaps in
+the rules: which words make a piece, and which episode finishes a chapter shown in parts across far-apart
+episodes (One Piece chapter 1: episode 4 and episode 504). Usage: research 1.70 million tokens, the five checks
+1.70 million, the builder 0.29 million.
+
+**Resume.** My rulings on the wave: the two gaps first, then the forks. Then the corrected verdicts, their dry
+run, the apply.

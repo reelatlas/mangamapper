@@ -167,3 +167,16 @@ Research: 197,726 (ns 75-79), 215,074 (kenichi), 217,462 (op later), 245,946 (op
 | 504 | canon · anchor 589 [589] | + rearranged{1 (p.47-51)}; repair chapters_adapted |
 | 642 | canon · anchor 712 [712] | + recap{706 (the Block C roster)}; repair chapters_adapted |
 | 654 | canon · anchor 723 [723] | + graft{706 (the Block D roster)}; repair chapters_adapted |
+
+## Verified (2026-12-14, five verifiers on a second model; reports in `verify/`)
+
+| file | the check's result | not to be applied as written |
+|---|---|---|
+| kenichi-the-mightiest-disciple-w1 | 11 anchors sound; both fences hold; 106-109 and 111-112 confirmed | ep 50's date repair (its reason: ep 11 is a second programming-day row; cite ja-WP); ep 43's "pp ~10-17" (make it pp 12-17); the 110 strings (pp 1-5 unproven); one void argument struck |
+| one-piece-w1a | 5 anchors and 4 position-less rows hold; 425 → 528 confirmed on three lineages; 430 → 529 confirmed | ep 48's repair (ch 98's scene IS in ep 48: keep it as a fragment); 101 (a three-way fork); 174's END (265 or 266); 265's END (377 or 378); ep 69's note (ch 115); scene glosses |
+| one-piece-w1b | 14 anchors and 4 repairs hold | ep 657's ch 731 wording (the wrong scene); the 1108/1109 annotation's chapters string; one sentence of 899's note; 899+900 and 1108+1109 are packages; 1108's END 1077 or 1076 |
+| one-piece-w1c | every fact holds at scene level | all 15 `new` values (the context line, not the list); eps 2, 19, 91, 256 ("flashback" lands a first showing as a scrap); 642 (lands as adapted); the partial marks on 85, 316, 4 (a chapter in two page shares is never finished); 250 (its END); contested page numbers on 176, 85, 91 |
+| naruto-shippuden (three files) | 35 anchors within one chapter; the seam, the run and the lineage claim confirmed | w1b eps 20, 23, 24; the wording of w1a 6 and 11, w1b 27, w1c 76; w1a 13's END (257 or 258); three colliding `rearranged` annotations (13, 16, 21); w1c's canon type confirmations |
+
+Two gaps in the rules, for Sean before the apply: which words make a piece; which episode finishes a chapter shown
+in parts. Verifier usage: 265,577 + 324,606 + 308,131 + 345,534 + 460,930 = 1,704,778 subagent tokens.
