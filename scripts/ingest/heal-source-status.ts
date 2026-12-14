@@ -6,7 +6,7 @@
 //   npx tsx --env-file=.env.ingest scripts/ingest/heal-source-status.ts [--dry-run]
 
 import { db, finishRun, selectAll, startRun } from './lib/db';
-import { SOURCE_STATUS_OVERRIDES, sourceStatusDrift, type SourceStatusRow } from './lib/rulings/source-kinds';
+import { mangaStatusFor, SOURCE_STATUS_OVERRIDES, sourceStatusDrift, type SourceStatusRow } from './lib/rulings/source-kinds';
 
 const DRY = process.argv.includes('--dry-run');
 
@@ -24,7 +24,8 @@ async function main() {
   for (const d of drift) {
     console.log(`  ${d.id}: stored '${d.stored}' → ruled '${d.ruled}'`);
     if (!DRY) {
-      const { error } = await db.from('series').update({ manga_status: d.ruled }).eq('id', d.id);
+      // through the gate, as every writer of manga_status is (RM79): for a ruled id it is the ruling, and it fails closed
+      const { error } = await db.from('series').update({ manga_status: mangaStatusFor(d.id, null) }).eq('id', d.id);
       if (error) throw new Error(`${d.id}: ${error.message}`);
     }
   }

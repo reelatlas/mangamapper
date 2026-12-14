@@ -8,7 +8,6 @@ import { MANGA_STATUS_MAP, MANGA_STATUS_VALUES, SOURCE_STATUS_ENTRIES, SOURCE_ST
 
 // vitest runs from the repo root (vite.config.ts)
 const MIGRATIONS = resolve(process.cwd(), 'supabase/migrations');
-const LIB = resolve(process.cwd(), 'scripts/ingest/lib');
 
 /** the values of the newest migration that sets series_manga_status_check */
 const newestCheck = (): string[] => {
@@ -42,21 +41,39 @@ describe('T22: the source status vocabulary (RM79)', () => {
   });
 });
 
-// every AniList status a manga node can carry, an unknown one, an empty one, and no node at all
-const NODES = [...Object.keys(MANGA_STATUS_MAP), 'SOMETHING_NEW', null].map((status) => ({ status })).concat([null as never]);
+// every AniList status a manga node can carry, an unknown one, an empty one, and no node at all: what the code of
+// 3cd13122 (before RM79) wrote for each, pinned as literals
+const TODAY: [string, { status: string | null } | null, string][] = [
+  ['RELEASING', { status: 'RELEASING' }, 'publishing'],
+  ['FINISHED', { status: 'FINISHED' }, 'finished'],
+  ['HIATUS', { status: 'HIATUS' }, 'hiatus'],
+  ['NOT_YET_RELEASED', { status: 'NOT_YET_RELEASED' }, 'publishing'],
+  ['CANCELLED', { status: 'CANCELLED' }, 'finished'],
+  ['an unknown status', { status: 'SOMETHING_NEW' }, 'publishing'],
+  ['a null status', { status: null }, 'publishing'],
+  ['no node', null, 'none'],
+];
+const NODES = TODAY.map(([, n]) => n);
 const SERIES = ['one-piece', 'nana', 'outlaw-star', 'berserk', 'a-series-nobody-ruled', ''];
 
+/** every .ts file under a folder, history/ and research/ left out */
+const walk = (dir: string): string[] =>
+  readdirSync(dir, { withFileTypes: true }).flatMap((d) =>
+    d.isDirectory() ? (['history', 'research', 'node_modules'].includes(d.name) ? [] : walk(resolve(dir, d.name))) : d.name.endsWith('.ts') ? [resolve(dir, d.name)] : []);
+const SCANNED = [...walk(resolve(process.cwd(), 'scripts/ingest')), ...walk(resolve(process.cwd(), 'supabase/functions/_src'))].filter((f) => !f.endsWith('.test.ts'));
+const rel = (f: string) => f.slice(process.cwd().length + 1);
+
 describe('the gate: mangaStatusFor (RM79, P2)', () => {
-  it('writes, for every series the map does not hold, exactly what mangaStatusOf wrote before RM79', () => {
+  it.each(TODAY)('writes for %s what the code wrote before RM79, for every series the map does not hold', (_name, node, word) => {
     for (const id of [...SERIES, null, undefined]) {
-      if (id != null && Object.prototype.hasOwnProperty.call(SOURCE_STATUS_OVERRIDES, id)) continue;
-      for (const n of NODES) expect(mangaStatusFor(id, n), `${id} ${JSON.stringify(n)}`).toBe(mangaStatusOf(n));
+      expect(mangaStatusFor(id, node, {}), `${id} (empty map)`).toBe(word);
+      if (id == null || !Object.prototype.hasOwnProperty.call(SOURCE_STATUS_OVERRIDES, id)) expect(mangaStatusFor(id, node), `${id}`).toBe(word);
     }
   });
 
   it('holds no entry yet: no stored value can move until the first ruling is put to me', () => {
     expect(SOURCE_STATUS_ENTRIES).toEqual([]);
-    for (const id of SERIES) for (const n of NODES) expect(mangaStatusFor(id, n)).toBe(mangaStatusOf(n));
+    for (const id of SERIES) for (const [, n, word] of TODAY) expect(mangaStatusFor(id, n)).toBe(word);
   });
 
   it("holds a ruled value over AniList's, for any series and any value of the vocabulary", () => {
@@ -72,15 +89,37 @@ describe('the gate: mangaStatusFor (RM79, P2)', () => {
     }
   });
 
-  it('is what every writer of manga_status calls: no lib file stores mangaStatusOf directly', () => {
-    const writers = ['resolve.ts', 'chain.ts'].map((f) => readFileSync(resolve(LIB, f), 'utf8'));
-    for (const src of writers) expect(src).toMatch(/manga_status: mangaStatusFor\(/);
-    for (const f of readdirSync(LIB).filter((x) => x.endsWith('.ts') && !x.endsWith('.test.ts'))) {
-      expect(readFileSync(resolve(LIB, f), 'utf8'), f).not.toMatch(/manga_status: mangaStatusOf\(/);
-    }
+  it('scans every writer: a .ts file of scripts/ingest (not history/, not research/) or supabase/functions/_src', () => {
+    expect(SCANNED.map(rel)).toEqual(expect.arrayContaining(['scripts/ingest/lib/resolve.ts', 'scripts/ingest/lib/chain.ts', 'scripts/ingest/heal-source-status.ts', 'supabase/functions/_src/refresh-anilist.ts']));
+    expect(SCANNED.length).toBeGreaterThan(100);
   });
 
-  it('is registered with the other rulings', () => {
+  it('is the only way to mangaStatusOf: no call of it outside lib/rulings/source-kinds.ts', () => {
+    const callers = SCANNED.filter((f) => rel(f) !== 'scripts/ingest/lib/rulings/source-kinds.ts' && /\bmangaStatusOf\(/.test(readFileSync(f, 'utf8')));
+    expect(callers.map(rel)).toEqual([]);
+  });
+
+  it('is what every manga_status written in code is: a value other than mangaStatusFor( is a type, or a ruling record', () => {
+    const TYPE = /^(string|null)(\s*\|\s*(string|null))*\s*$/;
+    const off: string[] = [];
+    const writes: string[] = [];
+    for (const f of SCANNED) {
+      if (rel(f).startsWith('scripts/ingest/lib/rulings/')) continue; // ruling records are data the writers read, never a write
+      for (const m of readFileSync(f, 'utf8').matchAll(/\bmanga_status\??:\s*([^,;}\n]+)/g)) {
+        if (m[1].startsWith('mangaStatusFor(')) writes.push(rel(f));
+        else if (!TYPE.test(m[1])) off.push(`${rel(f)}: manga_status: ${m[1].trim()}`);
+      }
+    }
+    expect(off).toEqual([]);
+    expect([...new Set(writes)].sort()).toEqual(['scripts/ingest/heal-source-status.ts', 'scripts/ingest/lib/chain.ts', 'scripts/ingest/lib/resolve.ts']);
+  });
+
+  it('is registered with the other rulings: index.ts spreads SOURCE_STATUS_ENTRIES into ALL_RULINGS, whatever its length', () => {
+    const index = readFileSync(resolve(process.cwd(), 'scripts/ingest/lib/rulings/index.ts'), 'utf8');
+    const alias = index.match(/\bSOURCE_STATUS_ENTRIES as (\w+)\b[^;]*from '\.\/source-kinds'/)?.[1];
+    expect(alias, 'SOURCE_STATUS_ENTRIES imported from ./source-kinds').toBeDefined();
+    const all = index.match(/export const ALL_RULINGS: RulingEntry\[\] = \[([^\]]*)\]/)?.[1] ?? '';
+    expect(all.split(',').map((x) => x.trim())).toContain(`...${alias}`);
     for (const e of SOURCE_STATUS_ENTRIES) expect(ALL_RULINGS).toContain(e);
   });
 });
@@ -106,8 +145,9 @@ describe('standing rows against the map: sourceStatusDrift (the healer and rulin
       missing: ['z'],
     });
   });
-  it('finds nothing with the map as it stands', () => {
-    const asStored = Object.entries(SOURCE_STATUS_OVERRIDES).map(([id, v]) => ({ id, manga_status: v }));
-    expect(sourceStatusDrift([...rows, ...asStored])).toEqual({ drift: [], refused: [], missing: [] });
+  it('finds nothing where every stored value is the ruling, or the map is empty', () => {
+    expect(sourceStatusDrift(rows, { b: 'discontinued', d: 'finished' })).toEqual({ drift: [], refused: [], missing: [] });
+    expect(sourceStatusDrift(rows, {})).toEqual({ drift: [], refused: [], missing: [] });
+    expect(sourceStatusDrift([], {})).toEqual({ drift: [], refused: [], missing: [] });
   });
 });
