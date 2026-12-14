@@ -4,7 +4,9 @@
 The roadmap item: `docs/PLAN.md` RM78. My go for rows: `docs/restructure/2026-12-12-rm58/wave4b.md` ▸ "Sources:
 scan readers are in; the finishing rule and Kenichi's dates ruled". The list this note is drawn from, every item
 with its file and line: `docs/restructure/2026-12-12-rm58/s2b/B/` (`findings.md`, `rows.jsonl`, the scripts that
-made each count), read on the live data on 2026-12-14.
+made each count), read on the live data on 2026-12-14. Eight of its figures were
+counted again by a checker with its own code (`s2b/F/findings.md`): seven hold, and one was corrected here (211
+series hold a list; 223 hold a position).
 
 ## 1. What exists today
 
@@ -12,7 +14,7 @@ made each count), read on the live data on 2026-12-14.
 
 | what | where | how many |
 |---|---|---|
-| The sentence: the chapters an episode adapts, as text | `chapter_anchors.chapters_adapted` | 9,091 of 9,415 positions, 223 series |
+| The sentence: the chapters an episode adapts, as text | `chapter_anchors.chapters_adapted` | 9,091 of 9,415 positions, 211 series |
 | The last chapter (END) and the first (START) | `chapter_anchors.chapter`, `.start_chapter` | 9,415 and 9,087 |
 | Who wrote the row, one word for the whole row | `chapter_anchors.source` | manual 4,819 · afg 4,519 · afg-continua 54 · mu 18 · wiki 5 |
 | The continue point and its note | `chapter_anchors.continue_*` | 3,886 points |

@@ -68,7 +68,11 @@ session's window from 30% to about 45%.
    the fix's name in the body. Each commit is made on the gate's exit status, in one line, the gate taking a
    slot so two run at once on this machine and a third waits:
    `python3 -I ~/Projects/claude-kit/tooling/gate-slot.py -- sh -c 'npx tsc -b --noEmit && npm run lint && npm test && npm run build && npm run ledger:check && npm run palette:check && npm run fields:check && npm run e2e && node scripts/kit-shape.mjs' > <your folder>/gate-<n>.txt 2>&1 && npx tsc -b --noEmit && git add -A && git commit -m "..."`
-   (the second `npx tsc` is on purpose: the commit hook looks for the gate's first step in the line). Your
+   (the second `npx tsc` is on purpose: the commit hook looks for the gate's first step in the line). A worktree
+   has no `.env`: there the chain inside `sh -c '...'` begins
+   `export VITE_SUPABASE_URL=https://placeholder.supabase.co VITE_SUPABASE_PUBLISHABLE_KEY=placeholder;` (the build
+   and the browser suite read them; the suite answers only a `.supabase.co` address and intercepts every request,
+   so nothing is reached; the unit tests carry their own since `22e03f69`; added 2026-12-14). Your
    folder is `<the session's scratchpad>/wave4/<lane letter>/`, named in your prompt. A timeout in the browser
    suite is read as load first: look at the file, wait a minute, run the line again once; a second failure is
    reported, not retried.

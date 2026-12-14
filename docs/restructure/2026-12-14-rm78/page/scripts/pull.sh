@@ -1,6 +1,6 @@
 #!/bin/sh
 # Saves what RM78's preview page reads into <data dir>, read-only (RM58's q.mjs: GET only), then today's reader's
-# take on each entry (s2b/B's reader-touch.ts). Untested as of 2026-12-14: the page was built from s2b/B's pull.
+# take on each entry (entry-touch.ts beside this file). Run once on 2026-12-14; the page itself was built from s2b/B's pull.
 # Usage: sh pull.sh <data dir>      then: npx tsx build.ts <data dir>
 set -e
 D="$1"; [ -n "$D" ] || { echo "usage: pull.sh <data dir>"; exit 2; }
@@ -13,4 +13,4 @@ q "chapter_anchors?select=series_id,episode,volume,chapter,source,note,start_cha
 q "series?select=id,title,manga_start_chapter,total_chapters,latest_known_chapters,continue_from_chapter,max_adapted_chapter" --all --out "$D/series.jsonl"
 q "episodes?select=series_id,number,type,title" --all --out "$D/episodes.jsonl"
 q "episode_annotations?select=series_id,episode,kind,chapters,note,basis,origin" --all --out "$D/ann.jsonl"
-(cd "$REPO" && npx tsx docs/restructure/2026-12-12-rm58/s2b/B/scripts/reader-touch.ts "$D/anchors.jsonl" "$D/entry-touch.jsonl" > /dev/null)
+(cd "$REPO" && npx tsx docs/restructure/2026-12-14-rm78/page/scripts/entry-touch.ts "$D/anchors.jsonl" "$D/entry-touch.jsonl")
