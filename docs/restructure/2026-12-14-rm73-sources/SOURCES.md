@@ -68,11 +68,18 @@ database section, and the Media Arts Database tested on three series. Its calls 
   176,649,461 bytes) and One Piece (2026-08-29; 64,758,346 and 237,641,146 bytes), the current pages and the pages
   with history, four files in the ignored `.sources/fandom/`. The links were read in my Chrome from each wiki's
   `Special:Statistics`
-- **Kenichi's dump (2024-03-21) cannot be fetched:** Amazon answers `InvalidObjectState`, the file is in its deep
-  archive. A fresh one cannot be asked for by me either: signed in on
-  https://kenichi.fandom.com/wiki/Special:Statistics (read in my Chrome, 2026-12-14) the page shows no request
-  control; Fandom gives it to a wiki's admins. Ways left: a note to that wiki's admins, mine to send, or the
-  wiki's pages read through its own API as before. The same holds for a newer One Piece dump
+- **Kenichi's dump (2024-03-21) cannot be fetched or asked for:** Amazon answers `InvalidObjectState` (the file is
+  in its deep archive), and signed in as me the wiki's `Special:Statistics` shows no request control: Fandom gives
+  it to a wiki's admins. A note to the admins is a last resort, on my word
+- **Kenichi's wiki was read whole through its own API instead** (2026-12-14, the project's client name, a request
+  a second, 103 calls): 2,202 pages with their text, and the edit history of its 50 episode pages (387 edits, the
+  latest 2026-02-20), in the ignored `.sources/fandom/kenichi-api/`. What it holds: 595 chapter pages with titles
+  and, on some, a volume; 50 episode pages with titles, air dates and arcs. **It does not say which chapters an
+  episode adapts:** the episode pages have no chapter field and name no chapter in their text, and the chapter
+  pages' "Corresponding episodes" field is empty on every page that has it. For Kenichi the wiki is a source of
+  titles, not of the mapping
+- **Fandom's robots file names `ClaudeBot`** and allows `/api.php` to every other agent: `READERS.md` ▸ "After my
+  answers", my call 12
 - **TV Tokyo's robots file also bars `ChatGPT-User`,** a user's own assistant, so the session does not read the
   site through my browser either. I read a page and paste it. thetv.jp, KADOKAWA's guide, prints the same kind of
   synopsis and its robots file allows every agent: not tested yet

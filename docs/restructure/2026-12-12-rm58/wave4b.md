@@ -1470,3 +1470,48 @@ listed.
 - The session: the merge through the gate, the bundles read for a change (`P3`), the census read on the live data
 
 **Estimate.** 45 minutes; 0.35 million agent tokens; 4 % of the session's window.
+
+### Stage 2a, as it ran (2026-12-14; built and checked, not merged)
+
+- **The builder** (Opus 5.5, its own worktree, branch `worktree-agent-a9c0a36832e2372f4` from `3067b449`; 44 calls,
+  0.19 million, 12 minutes): the baseline of 2026-12-14 by a kept script of 63 edits, the records, the test, the
+  two census checks, `docs/labels.md`. Two commits, each after the full gate. Its worktree had no `.env`, so three
+  suites stopped on a missing address until it ran the gate with placeholder values; the merge's gate runs with
+  the real file
+- **The blind check** (the session's model, given the design, `words.py` and the diff, no note of the builder's;
+  20 calls, 0.16 million, 7 minutes): 93 rows, 73 hold, 18 wrong, 2 it could not tell. **Every one of the 63
+  edits carries the agreed words, character for character.** What it found:
+  - six corrections the design's table asks for were not made: each changes where a stored word lands or the
+    line beside it, and has no sentence in quotes (`unverified`, the five Berserk positions, `manual` on an
+    episode row and on a chapter position, `wiki` on a related work, `halo`)
+  - the `divergence` line counted 845 + 3 against 845, and no test added a line's parts up
+  - the `publishing` line still moved Outlaw Star to None, against W7 and against the census fix beside it
+  - older sentences that now contradict the new words (below), a stale date in the generator, the new ruling
+    not registered for `docs/rulings.md`
+- **Sent back to the builder,** the same agent, the mechanical rows: the six lines, the two counts, a test that
+  every line's parts add up, the generator's date, the ruling's registration
+- **Not merged.** The baseline moves once, so it waits for my words on the sentences below
+
+**Put to me: sentences only I can word** (the stored words first; the drafts are the session's):
+
+| # | where | stored today | draft |
+|---|---|---|---|
+| 1 | Chapters ▸ Nothing to map | (no meaning) | The source has no chapters: an anime-first series, a visual novel, a video game |
+| 2 | Chapters ▸ Not mapped yet | (no meaning) | The series has a source, and no episode is tied to a chapter yet |
+| 3 | Source status ▸ Not read yet | (no meaning) | The series has a source, and nothing reads its status yet |
+| 4 | Relation to its source ▸ Not known yet | (no meaning) | Whether the anime adapts a source is not known yet |
+| 5 | A parallel telling: an arc ▸ Another work | The arc retells a film | The arc retells another licensed work, named in its note |
+| 6 | Chapters, its note | loose becomes Unmapped | loose becomes Loosely mapped; the answer is worked out from what the series holds |
+| 7 | Source status, its note | Stored as "manga_status" today; None is wrong on 57 series that have a source | Stored as "manga_status" today; None means no source, and the 57 with a source nothing reads show Not read yet |
+| 8 | A parallel telling: an arc, its note | Dragon Ball Super only, today. anime_only here is not the anime-only that means filler | Dragon Ball Super only, today. anime_only here is studio padding: its episodes are filler unless the author took them in |
+| 9 | Treated, its note | divergence splits into Minor changes and Different events | divergence splits into Minor changes and Different events; a recap inside an episode lands on Recap of earlier episodes |
+| 10 | Source type, its note | original becomes Anime; that the anime came first is said by the relation below | original becomes Anime; that the anime is its own source is said by the relation below |
+| 11 | Relation to its source, its question | Which came first, the source or the anime? | Does the anime adapt a source, or is it its own source? |
+| 12 | Relation to its source ▸ Adaptation | The source came first, and the anime adapts it | The anime adapts the source |
+
+**Also put to me.** Outlaw Star's manga status reads `publishing`, and `G41`'s record says I confirmed the manga
+complete on 2026-08-24: a repair of one row, with a dry run, if I say so.
+
+**What the brief got wrong.** A fresh worktree has none of the ignored files a gate needs (the kit's lesson of
+2026-11-30, held and not acted on a second time): the brief gave no way to `.env`. And the design's table named
+rows by their action word, where six of them had no sentence to copy: a brief names each edit, not a class of rows.

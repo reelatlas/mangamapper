@@ -303,3 +303,35 @@ reocmmend ye".
     once an episode's chapters are rows with a kind, the walk reads every fact a hand-set point was set for (a
     skip, a chapter stopped part-way), so no point is set by hand and the healer owns them all. Until then the
     converted rows stay as they are, and the census lists any that drift
+
+## After my answers: the sites kept for my own hand, and what Fandom's robots file says (2026-12-14, later)
+
+**My words.** "ok sounds good w 6 if we need help verifying data and none of the others work keep those in mind so i
+can go through and check them manual and let you know what i find but ya wont scrape them sounds good". On Kenichi's
+wiki: "no sending notes to admins will take too much time and not be sustainable however if we cannot validate in
+any other way that is something we can suggest when the time comes ... yes try to throug hte wiki or just browser
+or you can take control of my browser too to see what is viable". On call 11: "sounds good".
+
+**Ruled.**
+
+- **The 21 sites are mine to check by hand,** when a fact cannot be verified any other way: the session names the
+  site and the page, I read it and say what I found. No agent reads them
+- **A note to a wiki's admins is a last resort,** suggested only when nothing else can verify a thing
+- **Call 11 as recommended:** hand-set continue points retire with RM78
+
+**Found: Fandom's robots file names `ClaudeBot`.** Read in my Chrome (a plain fetch of the file is refused, 403):
+`kenichi.fandom.com/robots.txt` disallows the whole site to `GPTBot`, `OAI-SearchBot`, `ChatGPT-User`, `CCBot`,
+`ClaudeBot`, four of xAI's and two of Meta's. It does not name `anthropic-ai`, `Claude-Web` or `Claude-User`. For
+every other agent it allows `/api.php` by name and disallows `/wiki/Special:` and the user and template pages.
+
+**What the session did with that, and its reading, put to me as call 12.** `ClaudeBot` is Anthropic's crawler that
+gathers pages for training. `Claude-User` is the name for a fetch a person's own Claude makes for them, and Fandom
+left it out while naming OpenAI's equivalent, `ChatGPT-User`. The session's reading: Fandom has refused the
+training crawler, not a reader working for me, and it points every other program at its API. So the session read
+Kenichi's wiki through the API only, under the project's own client name (`lib/request.ts`), a request a second.
+This sharpens the rule of call 6: a site is off for an agent when its robots file names a token that covers a
+person's own agent (`anthropic-ai`, `Claude-Web`, `Claude-User`) or bars such agents at large; where it names
+`ClaudeBot` alone, the site's own channel for programs (an API, a dump) is used and its pages are not crawled.
+Of the 21, that changes one: mangastash.org names `ClaudeBot` only. The other reading, mine to choose: every
+Fandom wiki is off for an agent and is read from its dumps and by my hand; the cost is the per-series wikis, the
+main place an episode's chapters are stated, for every series with no fresh dump.
