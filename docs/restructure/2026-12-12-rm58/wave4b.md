@@ -1076,3 +1076,38 @@ cycle as a piece (out of the cell) or a first showing (it stays); One Piece's ni
 wave. My go on the plan, and on that wave.
 
 **Resume.** My go.
+
+### The continue rules: my go, and what is running (2026-12-13, my thirteenth note)
+
+**My words.** "yes go on the plan great reocmmendations and ready to go! everything we can run in parallel lets
+run and go thanks". "if you can leverage swarms or many agents without complicating taks or processes or errors
+then can go for it, otherwise everything you planned is good and ready to act as you recommend -- as you go
+through and we need to calrify or better strategies are found lets make sure we consider and work through". And,
+for the roadmap: "in terms of all the data we have and different notes and labels, yes we will need to evaluate
+if they are still valid or will benefit from a nother research and validation round -- there are many sites that
+or forums that try to explain proper watch orders, or now with our new rules that we know what we are looking for
+when we research so we may need to restructure quite a bit to make sure out data is the most optimal and best
+architectured and structured that it can be so we can get to an automated system where our rules apply with
+extreme accuracy and precesison as we gather more data" (`docs/PLAN.md` RM77).
+
+**Running, side by side** (started 2026-12-13, sean-m1):
+
+- **The rules build**, one builder in its own worktree, on a new branch `rm58-continue` cut from `rm58-wave4b`
+  (`098e8200`) with `main` merged in: the forward point and a skip's outcomes in `lib/coverage.ts`, the ruled
+  rows as its tests, the ledger's records (`C2`, `C3`, `C5`, `C6`, `A44`), the healer and the audits after it,
+  four listings (a position-less row with no note, a point behind episodes not mapped, a jump across episodes
+  not mapped, a second showing with nothing that says why). Three commits, each after the gate. It writes
+  nothing to the database and pushes nothing
+- **RM74's first mapping wave**, research batch 25 (`scripts/ingest/research/batch25/`, its protocol pinned:
+  no continue points are asked, and a chapter a row only touches takes a qualifier that says what kind of touch).
+  Seven research agents, one ask each: Naruto Shippuden 1 to 16; 17 to 27 and 29 to 31; 75 to 79; Kenichi 40 to
+  50; One Piece's nine early rows with nothing stored; its fourteen later ones; and the far-earlier chapter of
+  ten One Piece rows (18, 19, 91, 176, 256, 320, 325, 504, 642, 654). Verdicts land in `batch25/out/`; the
+  contexts were generated from the live data, read only
+
+**Then, in order:** the builder's diff read by the session; the dry run of every stored point that would change,
+for my eye; the wave's verdicts validated, scanned, checked by a second model where they carry weight, and put to
+me with their baseline tables; nothing stored before my ruling and its dry run.
+
+**Resume.** If a session picks this up cold: `git branch -a` for `rm58-continue` (the builder's worktree is under
+`.claude/worktrees/`), and `ls scripts/ingest/research/batch25/out/` against the seven files the protocol names.
