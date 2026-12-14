@@ -45,6 +45,13 @@ the checker read is marked (checked). Everything else rests on one gatherer's re
 | The German One Piece wiki | A login was reported on its episode pages; the checker read one freely the same day | Nothing today; watch it | High for page ranges |
 | The National Diet Library's search | Too many requests | A slower retry | Low |
 
+## Opened since the survey (2026-12-14)
+
+- **MyAnimeList's API works:** a forum topic read back with my client ID (`docs/architecture.md` ▸ Access)
+- **Annict's API works** with my token
+- **Fandom offers an official database dump of every wiki**, every page or every page with its history, from the wiki's `Special:Statistics` page; the page refuses a script, so I download it in my browser. It would replace reading a wiki page by page and gives each field's edit history
+- **The German One Piece wiki reads without a login** (the checker, the same day a gatherer reported a wall)
+
 ## Found on the way
 
 - Three gatherers sent requests under a browser-style client name until the kit's hook stopped them. Every brief
