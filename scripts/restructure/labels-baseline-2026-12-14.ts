@@ -51,6 +51,27 @@ const EDITS: Edit[] = [
   { call: 'W15', question: 'Series relation', value: 'Side story', field: 'meaning', before: 'A side story of its parent', after: "The same events from another point of view, where I ruled it; AniList's broader sense where it wrote the row" },
   { call: 'W15', question: 'A parallel telling: an episode', value: 'No manga version', field: 'meaning', before: 'The manga does not have this event', after: 'Inside an arc both tell, the anime has an event the manga does not. Canon' },
 
+  // ---- W15 and W6: the rows of action 'meaning' whose words say where a stored word lands, or how (ROWS' AFTER)
+  { call: 'W15', question: 'Look again', value: 'Look again', field: 'map target', word: 'unverified', stored: 'annotations.kind',
+    before: { question: 'Look again', value: 'Look again', n: 4, who: 'rule', how: 'With its reason kept' },
+    after: [{ question: 'Look again', value: 'Look again', n: 4, who: 'rule', how: 'A chapter is in the episode; how much is not known' }] },
+  { call: 'W15', question: 'Source', value: 'A fan wiki', field: 'map target', word: 'wiki', stored: 'anchors.source',
+    before: { question: 'Source', value: 'Wikipedia', n: 5, who: 'rule', how: 'Certainty: Derived' },
+    after: [{ question: 'Source', value: 'A fan wiki', n: 5, who: 'rule', how: 'Researched by hand from the Berserk fan wiki. Certainty: Researched' }] },
+  { call: 'W15', question: 'Certainty', value: 'Ruled', field: 'map target', word: 'manual', stored: 'episodes.minted_by',
+    before: { question: 'Certainty', value: 'Ruled', n: 64, who: 'rule', how: 'A list of mine: no source to name' },
+    after: [{ question: 'Certainty', value: 'Ruled', n: 64, who: 'rule', how: 'Certainty: Ruled, with the source the ruling cites' }] },
+  { call: 'W15', question: 'Certainty', value: 'Researched', field: 'map target', word: 'manual', stored: 'anchors.source',
+    before: { question: 'Certainty', value: 'Researched or Ruled', n: 4819, who: 'rule', how: 'Ruled where one of my rulings maps holds the position. Not counted yet' },
+    after: [{ question: 'Certainty', value: 'Researched', n: 4819, who: 'rule', how: 'Researched, all of them. Ruled is written from here on' }],
+    change: { before: 'split', after: 'renamed' } },
+  { call: 'W15', question: 'Source', value: 'Wikipedia', field: 'map target', word: 'wiki', stored: 'works.origin',
+    before: { question: 'Source', value: 'Wikipedia', n: 39, who: 'rule', how: '' },
+    after: [{ question: 'Source', value: 'Wikipedia', n: 39, who: 'rule', how: "Its source is read from the entry's own record, not assumed" }] },
+  { call: 'W6', question: 'Source', value: 'AniList', field: 'map target', word: 'halo', stored: 'works.origin',
+    before: { question: 'Source', value: 'AniList', n: 815, who: 'rule', how: '' },
+    after: [{ question: 'Source', value: 'AniList', n: 815, who: 'rule', how: "The row's Source is AniList; its Type carries its own Certainty. A value, not a row, says where it came from" }] },
+
   // ---- W13: graft, the wider meaning now
   { call: 'W13', question: 'Treated', value: 'Moved scene', field: 'meaning', before: 'A scene from another chapter, placed here', after: 'A scene or a bonus chapter from elsewhere in the source, placed here' },
 
@@ -100,12 +121,21 @@ const EDITS: Edit[] = [
   { call: 'W7', question: 'Source status', value: 'Not read yet', field: 'map target', word: 'none', stored: 'series.manga_status',
     before: { question: 'Source status', value: 'Finished or Publishing or Hiatus', n: 57, who: 'fix', how: 'A series with a source: read from the source' },
     after: [{ question: 'Source status', value: 'Not read yet', n: 57, who: 'rule', how: 'A series with a source whose status no pull reads' }] },
+  // Outlaw Star keeps its status, as I ruled: publishing is Publishing on all 71, by a rule
+  { call: 'W7', question: 'Source status', value: 'Publishing', field: 'map target', word: 'publishing', stored: 'series.manga_status',
+    before: { question: 'Source status', value: 'Publishing', n: 70, who: 'rule', how: '' },
+    after: [{ question: 'Source status', value: 'Publishing', n: 71, who: 'rule', how: '' }] },
+  { call: 'W7', question: 'Source status', value: 'None', field: 'map target', word: 'publishing', stored: 'series.manga_status',
+    before: { question: 'Source status', value: 'None', n: 1, who: 'fix', how: 'An anime-first series whose source says publishing' },
+    after: [],
+    change: { before: 'split', after: 'moved' } },
 
-  // ---- W14: a third landing for a divergence note, on the value "Recap of earlier episodes" already has (From)
+  // ---- W14: a third landing for a divergence note, on the value "Recap of earlier episodes" already has (From). The 3
+  // recap notes are among the 845, so 842 + 3; the how's breakdown (of all 845) is left as the 2026-12-13 map gave it
   { call: 'W14', question: 'From', value: 'Recap of earlier episodes', field: 'map target', word: 'divergence', stored: 'annotations.kind',
     before: { question: 'Treated', value: 'Minor changes or Different events', n: 845, who: 'look', how: '430 on a canon episode, 282 on a filler one, 133 on a mixed one. The type alone cannot say which' },
     after: [
-      { question: 'Treated', value: 'Minor changes or Different events', n: 845, who: 'look', how: '430 on a canon episode, 282 on a filler one, 133 on a mixed one. The type alone cannot say which' },
+      { question: 'Treated', value: 'Minor changes or Different events', n: 842, who: 'look', how: '430 on a canon episode, 282 on a filler one, 133 on a mixed one. The type alone cannot say which' },
       { question: 'From', value: 'Recap of earlier episodes', n: 3, who: 'look', how: 'A recap inside a canon or mixed episode' },
     ] },
 

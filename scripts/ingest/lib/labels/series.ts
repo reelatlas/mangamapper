@@ -152,7 +152,6 @@ export const SERIES: LabelQuestion[] = [
       },
       { key: 'none', label: 'None', means: 'No separate source: an anime-first series', status: 'in_use', agreedAt: 'labels page',
         stored: [
-          { table: 'series', column: 'manga_status', key: 'publishing', who: 'fix', how: 'An anime-first series whose source says publishing' },
           { table: 'series', column: 'manga_status', key: 'none', who: 'rule', how: 'Anime-first: no separate source' },
         ],
       },

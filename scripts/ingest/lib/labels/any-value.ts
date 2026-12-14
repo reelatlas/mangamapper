@@ -32,7 +32,7 @@ export const ANY_VALUE: LabelQuestion[] = [
       { key: 'anilist', label: 'AniList', means: 'anilist.co: the catalog we read titles, formats, dates and relations from', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'episodes', column: 'minted_by', key: 'anilist', who: 'rule' },
-          { table: 'watch_order_entries', column: 'origin', key: 'halo', who: 'rule' },
+          { table: 'watch_order_entries', column: 'origin', key: 'halo', who: 'rule', how: 'The row\'s Source is AniList; its Type carries its own Certainty. A value, not a row, says where it came from' },
         ],
       },
       { key: 'mangaupdates', label: 'MangaUpdates', means: 'mangaupdates.com: the catalog we read a source\'s latest chapter from', status: 'in_use', agreedAt: 'labels page',
@@ -42,14 +42,15 @@ export const ANY_VALUE: LabelQuestion[] = [
       },
       { key: 'wikipedia', label: 'Wikipedia', means: 'One site, spelled two ways today', status: 'in_use', agreedAt: 'labels page',
         stored: [
-          { table: 'chapter_anchors', column: 'source', key: 'wiki', who: 'rule', how: 'Certainty: Derived' },
           { table: 'episodes', column: 'minted_by', key: 'wiki', who: 'rule' },
-          { table: 'watch_order_entries', column: 'origin', key: 'wiki', who: 'rule' },
+          { table: 'watch_order_entries', column: 'origin', key: 'wiki', who: 'rule', how: 'Its source is read from the entry\'s own record, not assumed' },
           { table: 'volume_boundaries', column: 'source', key: 'wikipedia', who: 'rule' },
         ],
       },
-      { key: 'a_fan_wiki', label: 'A fan wiki', means: 'Named: the One Piece Wiki, Narutopedia', status: 'agreed', agreedAt: 'labels page',
-        stored: [],
+      { key: 'a_fan_wiki', label: 'A fan wiki', means: 'Named: the One Piece Wiki, Narutopedia', status: 'in_use', agreedAt: 'labels page',
+        stored: [
+          { table: 'chapter_anchors', column: 'source', key: 'wiki', who: 'rule', how: 'Researched by hand from the Berserk fan wiki. Certainty: Researched' },
+        ],
       },
       { key: 'another_site', label: 'Another site', means: 'Kept by its address, with its class in the source register', status: 'agreed', agreedAt: 'labels page',
         stored: [],
@@ -74,7 +75,7 @@ export const ANY_VALUE: LabelQuestion[] = [
       },
       { key: 'researched', label: 'Researched', means: 'Settled by reading several sources', status: 'in_use', agreedAt: 'labels page',
         stored: [
-          { table: 'chapter_anchors', column: 'source', key: 'manual', who: 'rule', how: 'Ruled where one of my rulings maps holds the position. Not counted yet' },
+          { table: 'chapter_anchors', column: 'source', key: 'manual', who: 'rule', how: 'Researched, all of them. Ruled is written from here on' },
           { table: 'episode_annotations', column: 'origin', key: 'research', who: 'rule' },
           { table: 'chapter_anchors', column: 'continue_source', key: 'manual', who: 'rule', how: 'As on the chapter position. Not counted yet' },
           { table: 'volume_boundaries', column: 'source', key: 'research', who: 'rule' },
@@ -82,8 +83,7 @@ export const ANY_VALUE: LabelQuestion[] = [
       },
       { key: 'ruled', label: 'Ruled', means: 'Decided by me', status: 'in_use', agreedAt: 'labels page',
         stored: [
-          { table: 'chapter_anchors', column: 'source', key: 'manual', who: 'rule', how: 'Ruled where one of my rulings maps holds the position. Not counted yet' },
-          { table: 'episodes', column: 'minted_by', key: 'manual', who: 'rule', how: 'A list of mine: no source to name' },
+          { table: 'episodes', column: 'minted_by', key: 'manual', who: 'rule', how: 'Certainty: Ruled, with the source the ruling cites' },
           { table: 'episode_annotations', column: 'origin', key: 'ruling', who: 'rule' },
           { table: 'chapter_anchors', column: 'continue_source', key: 'manual', who: 'rule', how: 'As on the chapter position. Not counted yet' },
         ],
@@ -129,7 +129,7 @@ export const ANY_VALUE: LabelQuestion[] = [
     values: [
       { key: 'look_again', label: 'Look again', means: 'Accepted for now, with the reason it should be checked again', status: 'in_use', agreedAt: 'labels page',
         stored: [
-          { table: 'episode_annotations', column: 'kind', key: 'unverified', who: 'rule', how: 'With its reason kept' },
+          { table: 'episode_annotations', column: 'kind', key: 'unverified', who: 'rule', how: 'A chapter is in the episode; how much is not known' },
         ],
       },
     ],

@@ -5,7 +5,7 @@
 
 import { writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { LABEL_QUESTIONS, OUTSIDE, question } from '../ingest/lib/labels';
+import { LABELS_BASELINE, LABEL_QUESTIONS, OUTSIDE, question } from '../ingest/lib/labels';
 import type { StoredOutside, StoredWord } from '../ingest/lib/labels';
 
 const esc = (s: string) => String(s).replace(/\|/g, '\\|').replace(/\n+/g, ' ');
@@ -18,7 +18,7 @@ function main() {
   const values = LABEL_QUESTIONS.flatMap((q) => q.values);
   const count = (s: string) => values.filter((v) => v.status === s).length;
   L.push('# Labels — the words that classify an episode, a series and a related work', '');
-  L.push('> GENERATED from `scripts/ingest/lib/labels/*.ts` by `scripts/restructure/gen-labels.ts` — do not edit by hand. A word is added, renamed or retired in its record; `labels.test.ts` holds the records to the baseline of 2026-12-13 (RM58).', '');
+  L.push(`> GENERATED from \`scripts/ingest/lib/labels/*.ts\` by \`scripts/restructure/gen-labels.ts\` — do not edit by hand. A word is added, renamed or retired in its record; \`labels.test.ts\` holds the records to the baseline of ${LABELS_BASELINE} (RM58).`, '');
   L.push(`- questions: ${LABEL_QUESTIONS.length} · values: ${values.length} (in use ${count('in_use')} · agreed ${count('agreed')} · retired ${count('retired')}) · stored words on a value: ${values.reduce((n, v) => n + v.stored.length, 0)} · stored words on no value: ${OUTSIDE.length}`, '');
   const blocks = [...new Set(LABEL_QUESTIONS.map((q) => q.block))];
   for (const block of blocks) {

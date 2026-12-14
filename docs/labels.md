@@ -1,8 +1,8 @@
 # Labels — the words that classify an episode, a series and a related work
 
-> GENERATED from `scripts/ingest/lib/labels/*.ts` by `scripts/restructure/gen-labels.ts` — do not edit by hand. A word is added, renamed or retired in its record; `labels.test.ts` holds the records to the baseline of 2026-12-13 (RM58).
+> GENERATED from `scripts/ingest/lib/labels/*.ts` by `scripts/restructure/gen-labels.ts` — do not edit by hand. A word is added, renamed or retired in its record; `labels.test.ts` holds the records to the baseline of 2026-12-14 (RM58).
 
-- questions: 29 · values: 122 (in use 77 · agreed 42 · retired 3) · stored words on a value: 110 · stored words on no value: 14
+- questions: 29 · values: 122 (in use 78 · agreed 41 · retired 3) · stored words on a value: 108 · stored words on no value: 14
 
 ## An episode, and a related work
 
@@ -181,10 +181,10 @@ Where was it read? · `source` · One or several
 |---|---|---|---|---|
 | Anime Filler List | `anime_filler_list` | animefillerlist.com: a fan-kept list of each episode's type | in use (labels page) | `episodes.minted_by` `afl`; `episodes.minted_by` `stitch` (Two sources on one row: Anime Filler List for the type, AniList for the seasons its one page was joined from) |
 | Anime Filler Guide | `anime_filler_guide` | animefillerguide.com: a fan-kept chart of each episode's type and chapters | in use (labels page) | `chapter_anchors.source` `afg` (Certainty: Derived); `chapter_anchors.source` `afg-continua` (One name on screen, two stored: each table is re-derived on its own); `episodes.minted_by` `afg` |
-| AniList | `anilist` | anilist.co: the catalog we read titles, formats, dates and relations from | in use (labels page) | `episodes.minted_by` `anilist`; `watch_order_entries.origin` `halo` |
+| AniList | `anilist` | anilist.co: the catalog we read titles, formats, dates and relations from | in use (labels page) | `episodes.minted_by` `anilist`; `watch_order_entries.origin` `halo` (The row's Source is AniList; its Type carries its own Certainty. A value, not a row, says where it came from) |
 | MangaUpdates | `mangaupdates` | mangaupdates.com: the catalog we read a source's latest chapter from | in use (labels page) | `chapter_anchors.source` `mu` (Certainty: Derived) |
-| Wikipedia | `wikipedia` | One site, spelled two ways today | in use (labels page) | `chapter_anchors.source` `wiki` (Certainty: Derived); `episodes.minted_by` `wiki`; `watch_order_entries.origin` `wiki`; `volume_boundaries.source` `wikipedia` |
-| A fan wiki | `a_fan_wiki` | Named: the One Piece Wiki, Narutopedia | agreed (labels page) |  |
+| Wikipedia | `wikipedia` | One site, spelled two ways today | in use (labels page) | `episodes.minted_by` `wiki`; `watch_order_entries.origin` `wiki` (Its source is read from the entry's own record, not assumed); `volume_boundaries.source` `wikipedia` |
+| A fan wiki | `a_fan_wiki` | Named: the One Piece Wiki, Narutopedia | in use (labels page) | `chapter_anchors.source` `wiki` (Researched by hand from the Berserk fan wiki. Certainty: Researched) |
 | Another site | `another_site` | Kept by its address, with its class in the source register | agreed (labels page) |  |
 
 ### Certainty
@@ -197,8 +197,8 @@ How settled is it? · `certainty` · One
 |---|---|---|---|---|
 | Derived | `derived` | Read straight from a source by a script | agreed (labels page) |  |
 | Worked out | `worked_out` | Computed by a script from our own stored values | in use (W5) | `chapter_anchors.continue_source` `healer` |
-| Researched | `researched` | Settled by reading several sources | in use (labels page) | `chapter_anchors.source` `manual` (Ruled where one of my rulings maps holds the position. Not counted yet); `episode_annotations.origin` `research`; `chapter_anchors.continue_source` `manual` (As on the chapter position. Not counted yet); `volume_boundaries.source` `research` |
-| Ruled | `ruled` | Decided by me | in use (labels page) | `chapter_anchors.source` `manual` (Ruled where one of my rulings maps holds the position. Not counted yet); `episodes.minted_by` `manual` (A list of mine: no source to name); `episode_annotations.origin` `ruling`; `chapter_anchors.continue_source` `manual` (As on the chapter position. Not counted yet) |
+| Researched | `researched` | Settled by reading several sources | in use (labels page) | `chapter_anchors.source` `manual` (Researched, all of them. Ruled is written from here on); `episode_annotations.origin` `research`; `chapter_anchors.continue_source` `manual` (As on the chapter position. Not counted yet); `volume_boundaries.source` `research` |
+| Ruled | `ruled` | Decided by me | in use (labels page) | `episodes.minted_by` `manual` (Certainty: Ruled, with the source the ruling cites); `episode_annotations.origin` `ruling`; `chapter_anchors.continue_source` `manual` (As on the chapter position. Not counted yet) |
 
 ### Confidence
 
@@ -229,7 +229,7 @@ Was it accepted only for now, and why? · `look_again` · When it applies
 
 | label | stored key | what it means | status | stored today as |
 |---|---|---|---|---|
-| Look again | `look_again` | Accepted for now, with the reason it should be checked again | in use (labels page) | `episode_annotations.kind` `unverified` (With its reason kept) |
+| Look again | `look_again` | Accepted for now, with the reason it should be checked again | in use (labels page) | `episode_annotations.kind` `unverified` (A chapter is in the episode; how much is not known) |
 
 ## A chapter position
 
@@ -317,7 +317,7 @@ Is the source still coming out? · `source_status` · One
 | Finished | `finished` | The source has ended | in use (labels page) | `series.manga_status` `finished` |
 | Publishing | `publishing` | The source is still coming out | in use (labels page) | `series.manga_status` `publishing` |
 | Hiatus | `hiatus` | The source is paused, not ended | in use (labels page) | `series.manga_status` `hiatus` (On no series today) |
-| None | `none` | No separate source: an anime-first series | in use (labels page) | `series.manga_status` `publishing` [fix] (An anime-first series whose source says publishing); `series.manga_status` `none` (Anime-first: no separate source) |
+| None | `none` | No separate source: an anime-first series | in use (labels page) | `series.manga_status` `none` (Anime-first: no separate source) |
 | Not read yet | `not_read_yet` |  | in use (W7) | `series.manga_status` `none` (A series with a source whose status no pull reads) |
 
 ### The anime's run
