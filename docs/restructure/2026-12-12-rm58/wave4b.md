@@ -442,3 +442,52 @@ beside the number or behind a toggle; how a skip that no episode ever fills is n
 
 **Resume.** My reaction to the three strategies and the four open points. W1, W16, W17 and W18 follow from it;
 the other calls wait behind it, as I asked.
+
+### The continue point, how it reads (2026-12-13, my second note: leanings, no final ruling yet)
+
+My words: "nice proposals. I think it all makes sense." Then, on how a row reads: "very concisely so it's easy
+to scan. We have a column that shows which chapters were adapted, right? So we will already be surfacing that
+information." My draft rows, as I typed them:
+
+- 15: "ch adapted - 34, 40, 41", "continue at 35", notes "Skips ch 35-39, adapted later in ep 17" and "Adapts ch
+  40, 41, ep 16 continues at ch 42"
+- 16: "ch adapted 42-44", "continue is at 45", note "Skips ch 35-39, adapted later in ep 17 -- or do we not need
+  this at all because that information is already clarified previously?"
+- 17: "ch adapted is 35-37, continue at is 38", note "ch 40-44 adapted in ep 15, 16"
+- 18: "ch adapted is 35-37, continue at is 45", note "ch 40-44 adapted in ep 15, 16"
+- 19: "ch adapted is 45-46, continue at is 46", note "ch 46 not finished, continues in ep 20"
+
+My leanings, in my words: "for the look again yes that makes sense"; "unread earlier chapters acn show by default
+and we can also make it toggleable"; "for a skip no episode eer fills, i think that makes sense we list once when
+it happens, and have a list for chapters the anime left out"; "if we need any addtional data labels or tags to
+help accomodate thse structures lets consider it". I asked what "the anime's last episode" is, and for the One
+Piece case explained better, "then i can start to make a final ruling".
+
+**What the session read for it.**
+
+- **The chapters column today.** The screen draws an episode's chapters as its first to its last
+  (`src/data/catalog/assemble.ts`, the `start_chapter`-`chapter` range): Food Wars 15 reads "34-41", which takes
+  in the five chapters it skips. The list ("34, 40-41") is stored on 9,091 of 9,415 positions, and on 343 of the
+  345 skips, and no screen draws it. My format needs the list
+- **Food Wars 18** adapts chapters 38 and 39 (my draft row repeats 17's "35-37"); it stores an end of 39, no
+  start and no list
+- **The stored lists hold pieces too**: 16 is "41 (tail), 42-44, 102 (fragment)", 19 is "40 (fragment), 44
+  (tail), 45-46, 50 (fragment)"
+- **Today's note names one episode for a skip**: "ep 17 adapts them" for 35 to 39, where 17 adapts 35 to 37 and 18
+  adapts 38 and 39
+- **The last episode.** `post_series` sits on 205 rows: the last mapped episode of a series whose status is
+  `finished`. On 144 the manga is finished too, on 58 it is still publishing, on 3 the status is `none`. The
+  status is the run I hold: Jujutsu Kaisen 59 and Chainsaw Man 12 carry the word, and it cannot say whether more
+  anime follows. Summer Time Rendering 25 points at 140 of 139 chapters: nothing is left to read
+- **One Piece 425.** 424 adapts 527; 425 lists 528 and 530; 426 to 430 hold no position; 431 opens at 530 and 432
+  goes on to 531; no mapped episode to 1180 lists 529. The rows cannot say whether the anime left 529 out or the
+  list for 425 is short
+
+**Put to me, not ruled.** After a skip, strategy C; on the episodes between a skip and its fill, one line ("Ch
+35-39 not adapted yet, ep 17-18"); the line about what the next episode does dropped where the next row shows
+it; the chapters column drawn from the list; the pieces (tail, fragment) in the notes; "Last episode" as the
+flag's words, and a case of its own where nothing is left to read; a skip no episode fills worded "not adapted
+so far" until a check confirms it, and the series' list published after that check (198 skips on 76 series); the
+note kept as its facts, worded by the screen.
+
+**Resume.** My final ruling on the continue point, by number, from the session's reply of this round.
