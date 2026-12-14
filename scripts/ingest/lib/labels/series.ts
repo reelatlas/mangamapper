@@ -1,7 +1,7 @@
 // The labels of the block "A series" (RM58 wave 4b stage 1; the words are Sean's,
 // settled 2026-12-13 on the labels page and in the calls that followed it).
 // One record a question. A word is added, renamed or retired here, in its record;
-// labels.test.ts holds the records to the frozen baseline in ./baseline/2026-12-13/.
+// labels.test.ts holds the records to the frozen baseline in ./baseline/2026-12-14/.
 // Pure: no database import (P2).
 import type { LabelQuestion } from './types';
 
@@ -14,39 +14,39 @@ export const SERIES: LabelQuestion[] = [
     asks: 'What does it adapt?',
     block: BLOCK,
     many: 'One',
-    said: 'original becomes Anime; that the anime came first is said by the relation below',
+    said: 'original becomes Anime; that the anime is its own source is said by the relation below',
     values: [
-      { key: 'manga', label: 'Manga', means: '', status: 'in_use', agreedAt: 'labels page',
+      { key: 'manga', label: 'Manga', means: 'A Japanese comic', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series', column: 'source_type', key: 'manga', who: 'rule' },
         ],
       },
-      { key: 'light_novel', label: 'Light novel', means: '', status: 'in_use', agreedAt: 'labels page',
+      { key: 'light_novel', label: 'Light novel', means: 'A Japanese illustrated novel, mapped by volume', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series', column: 'source_type', key: 'light_novel', who: 'rule' },
         ],
       },
-      { key: 'manhwa', label: 'Manhwa', means: '', status: 'in_use', agreedAt: 'labels page',
+      { key: 'manhwa', label: 'Manhwa', means: 'A Korean comic', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series', column: 'source_type', key: 'manhwa', who: 'rule' },
         ],
       },
-      { key: 'webtoon', label: 'Webtoon', means: '', status: 'in_use', agreedAt: 'labels page',
+      { key: 'webtoon', label: 'Webtoon', means: 'A webcomic from outside Japan, Korea and China', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series', column: 'source_type', key: 'webtoon', who: 'rule' },
         ],
       },
-      { key: 'visual_novel', label: 'Visual novel', means: '', status: 'in_use', agreedAt: 'labels page',
+      { key: 'visual_novel', label: 'Visual novel', means: 'A story game read as text and pictures: no chapters to map', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series', column: 'source_type', key: 'visual_novel', who: 'rule' },
         ],
       },
-      { key: 'video_game', label: 'Video game', means: '', status: 'in_use', agreedAt: 'labels page',
+      { key: 'video_game', label: 'Video game', means: 'A video game: no chapters to map', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series', column: 'source_type', key: 'video_game', who: 'rule' },
         ],
       },
-      { key: 'anime', label: 'Anime', means: 'The story\'s first form is the anime itself', status: 'in_use', agreedAt: 'labels page',
+      { key: 'anime', label: 'Anime', means: 'The anime is its own source', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series', column: 'source_type', key: 'original', who: 'rule' },
         ],
@@ -72,25 +72,28 @@ export const SERIES: LabelQuestion[] = [
   {
     id: 'relation_to_its_source',
     name: 'Relation to its source',
-    asks: 'Which came first, the source or the anime?',
+    asks: 'Does the anime adapt a source, or is it its own source?',
     block: BLOCK,
     many: 'One',
     said: 'Anime-first is new as a value: the 39 series with no relation today are the 39 stored as original',
     values: [
-      { key: 'adaptation', label: 'Adaptation', means: 'The source came first, and the anime adapts it', status: 'in_use', agreedAt: 'labels page',
+      { key: 'adaptation', label: 'Adaptation', means: 'The anime adapts the source', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series', column: 'source_relation', key: 'adaptation', who: 'rule' },
         ],
       },
-      { key: 'anime_first', label: 'Anime-first', means: 'The anime came first. A manga or novel made later adapts the anime, and is not its source', status: 'in_use', agreedAt: 'labels page',
+      { key: 'anime_first', label: 'Anime-first', means: 'The anime is its own source. A manga made beside it or after it is not its source', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series', column: 'source_relation', key: null, who: 'rule', how: 'The same series as source type Anime' },
         ],
       },
-      { key: 'parallel_telling', label: 'Parallel telling', means: 'Both were made at the same time from the author\'s outline; neither adapts the other', status: 'in_use', agreedAt: 'labels page',
+      { key: 'parallel_telling', label: 'Parallel telling', means: 'Two official tellings of one outline that was never published, by my ruling', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series', column: 'source_relation', key: 'parallel', who: 'rule' },
         ],
+      },
+      { key: 'not_known_yet', label: 'Not known yet', means: 'Whether the anime adapts a source is not known yet', status: 'agreed', agreedAt: 'W8',
+        stored: [],
       },
     ],
   },
@@ -100,16 +103,26 @@ export const SERIES: LabelQuestion[] = [
     asks: 'Can episodes be tied to chapters?',
     block: BLOCK,
     many: 'One',
-    said: 'loose becomes Unmapped',
+    said: 'loose becomes Loosely mapped; the answer is worked out from what the series holds',
     values: [
-      { key: 'mapped', label: 'Mapped', means: '', status: 'in_use', agreedAt: 'labels page',
+      { key: 'mapped', label: 'Mapped', means: 'Episodes are tied to chapters', status: 'in_use', agreedAt: 'labels page',
         stored: [
-          { table: 'series', column: 'mapping_mode', key: 'chapter', who: 'rule' },
+          { table: 'series', column: 'mapping_mode', key: 'chapter', who: 'rule', how: 'The answer is worked out from what the series holds' },
         ],
       },
-      { key: 'unmapped', label: 'Unmapped', means: 'Too loose an adaptation to tie to chapters', status: 'in_use', agreedAt: 'labels page',
+      { key: 'loosely_mapped', label: 'Loosely mapped', means: 'Episodes are tied to chapters, out of the source\'s order: no series-wide position or continue point', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series', column: 'mapping_mode', key: 'loose', who: 'rule' },
+        ],
+      },
+      { key: 'nothing_to_map', label: 'Nothing to map', means: 'The source has no chapters: an anime-first series, a visual novel, a video game', status: 'in_use', agreedAt: 'W3',
+        stored: [
+          { table: 'series', column: 'mapping_mode', key: 'chapter', who: 'rule', how: 'The answer is worked out from what the series holds' },
+        ],
+      },
+      { key: 'not_mapped_yet', label: 'Not mapped yet', means: 'The series has a source, and no episode is tied to a chapter yet', status: 'in_use', agreedAt: 'W3',
+        stored: [
+          { table: 'series', column: 'mapping_mode', key: 'chapter', who: 'rule', how: 'The answer is worked out from what the series holds' },
         ],
       },
     ],
@@ -120,30 +133,31 @@ export const SERIES: LabelQuestion[] = [
     asks: 'Is the source still coming out?',
     block: BLOCK,
     many: 'One',
-    said: 'Stored as "manga_status" today; None is wrong on 57 series that have a source',
+    said: 'Stored as "manga_status" today; None means no source, and the 57 with a source nothing reads show Not read yet',
     values: [
-      { key: 'finished', label: 'Finished', means: '', status: 'in_use', agreedAt: 'labels page',
+      { key: 'finished', label: 'Finished', means: 'The source has ended', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series', column: 'manga_status', key: 'finished', who: 'rule' },
-          { table: 'series', column: 'manga_status', key: 'none', who: 'fix', how: 'A series with a source: read from the source' },
         ],
       },
-      { key: 'publishing', label: 'Publishing', means: '', status: 'in_use', agreedAt: 'labels page',
+      { key: 'publishing', label: 'Publishing', means: 'The source is still coming out', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series', column: 'manga_status', key: 'publishing', who: 'rule' },
-          { table: 'series', column: 'manga_status', key: 'none', who: 'fix', how: 'A series with a source: read from the source' },
         ],
       },
-      { key: 'hiatus', label: 'Hiatus', means: '', status: 'in_use', agreedAt: 'labels page',
+      { key: 'hiatus', label: 'Hiatus', means: 'The source is paused, not ended', status: 'in_use', agreedAt: 'labels page',
         stored: [
-          { table: 'series', column: 'manga_status', key: 'none', who: 'fix', how: 'A series with a source: read from the source' },
           { table: 'series', column: 'manga_status', key: 'hiatus', who: 'rule', how: 'On no series today' },
         ],
       },
       { key: 'none', label: 'None', means: 'No separate source: an anime-first series', status: 'in_use', agreedAt: 'labels page',
         stored: [
-          { table: 'series', column: 'manga_status', key: 'publishing', who: 'fix', how: 'An anime-first series whose source says publishing' },
           { table: 'series', column: 'manga_status', key: 'none', who: 'rule', how: 'Anime-first: no separate source' },
+        ],
+      },
+      { key: 'not_read_yet', label: 'Not read yet', means: 'The series has a source, and nothing reads its status yet', status: 'in_use', agreedAt: 'W7',
+        stored: [
+          { table: 'series', column: 'manga_status', key: 'none', who: 'rule', how: 'A series with a source whose status no pull reads' },
         ],
       },
     ],
@@ -156,17 +170,17 @@ export const SERIES: LabelQuestion[] = [
     many: 'One',
     said: 'Hiatus and Cancelled are new',
     values: [
-      { key: 'finished', label: 'Finished', means: '', status: 'in_use', agreedAt: 'labels page',
+      { key: 'finished', label: 'Finished', means: 'The anime has ended', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series', column: 'status', key: 'finished', who: 'rule' },
         ],
       },
-      { key: 'airing', label: 'Airing', means: '', status: 'in_use', agreedAt: 'labels page',
+      { key: 'airing', label: 'Airing', means: 'New episodes are coming out', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series', column: 'status', key: 'airing', who: 'rule' },
         ],
       },
-      { key: 'upcoming', label: 'Upcoming', means: 'Announced, not aired', status: 'in_use', agreedAt: 'labels page',
+      { key: 'upcoming', label: 'Upcoming', means: 'A new season, or the series itself, is announced, and nothing is airing', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series', column: 'status', key: 'upcoming', who: 'rule' },
         ],
@@ -174,7 +188,7 @@ export const SERIES: LabelQuestion[] = [
       { key: 'hiatus', label: 'Hiatus', means: 'Started, and paused', status: 'agreed', agreedAt: 'labels page',
         stored: [],
       },
-      { key: 'cancelled', label: 'Cancelled', means: '', status: 'agreed', agreedAt: 'labels page',
+      { key: 'cancelled', label: 'Cancelled', means: 'Announced or started, and called off', status: 'agreed', agreedAt: 'labels page',
         stored: [],
       },
     ],
@@ -187,12 +201,12 @@ export const SERIES: LabelQuestion[] = [
     many: 'One',
     said: 'As today',
     values: [
-      { key: 'public', label: 'Public', means: '', status: 'in_use', agreedAt: 'labels page',
+      { key: 'public', label: 'Public', means: 'In the list and the search', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series', column: 'visibility', key: 'public', who: 'rule' },
         ],
       },
-      { key: 'staged', label: 'Staged', means: 'Held back until its types are classified', status: 'in_use', agreedAt: 'labels page',
+      { key: 'staged', label: 'Staged', means: 'Not in the list or the search yet, and reachable by its address', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series', column: 'visibility', key: 'staged', who: 'rule' },
         ],
@@ -210,7 +224,7 @@ export const SERIES: LabelQuestion[] = [
       { key: 'locked', label: 'Locked', means: 'Every value in the series is closed, however it was settled', status: 'agreed', agreedAt: 'labels page',
         stored: [],
       },
-      { key: 'open', label: 'Open', means: '', status: 'in_use', agreedAt: 'labels page',
+      { key: 'open', label: 'Open', means: 'Not locked: a refresh may still change it', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series', column: 'permanence', key: null, who: 'rule', how: 'No series is locked yet' },
         ],
@@ -240,12 +254,12 @@ export const SERIES: LabelQuestion[] = [
           { table: 'series_relations', column: 'kind', key: 'alternative', who: 'rule' },
         ],
       },
-      { key: 'parent', label: 'Parent', means: 'The main series a side story belongs to', status: 'in_use', agreedAt: 'labels page',
+      { key: 'parent', label: 'Parent', means: 'The main series a side story or a spin-off belongs to', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series_relations', column: 'kind', key: 'parent', who: 'rule' },
         ],
       },
-      { key: 'side_story', label: 'Side story', means: 'A side story of its parent', status: 'in_use', agreedAt: 'labels page',
+      { key: 'side_story', label: 'Side story', means: 'The same events from another point of view, where I ruled it; AniList\'s broader sense where it wrote the row', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series_relations', column: 'kind', key: 'side_story', who: 'rule' },
         ],
@@ -255,7 +269,7 @@ export const SERIES: LabelQuestion[] = [
           { table: 'series_relations', column: 'kind', key: 'spin_off', who: 'rule' },
         ],
       },
-      { key: 'remake', label: 'Remake', means: '', status: 'in_use', agreedAt: 'labels page',
+      { key: 'remake', label: 'Remake', means: 'The same story made again', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series_relations', column: 'kind', key: 'remake', who: 'rule' },
         ],
@@ -271,14 +285,14 @@ export const SERIES: LabelQuestion[] = [
     asks: 'Who tells this arc?',
     block: BLOCK,
     many: 'One an arc',
-    said: 'Dragon Ball Super only, today. anime_only here is not the anime-only that means filler',
+    said: 'Dragon Ball Super only, today. anime_only here is studio padding: its episodes are filler unless the author took them in',
     values: [
       { key: 'both', label: 'Both', means: 'The anime and the manga each tell it', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series_arcs', column: 'kind', key: 'shared', who: 'rule' },
         ],
       },
-      { key: 'anime_alone', label: 'Anime alone', means: 'Only the anime has it. It is still canon: the anime is one of the two tellings', status: 'in_use', agreedAt: 'labels page',
+      { key: 'anime_alone', label: 'Anime alone', means: 'Only the anime has it: studio padding. Its episodes are filler unless the author took them in', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series_arcs', column: 'kind', key: 'anime_only', who: 'rule' },
         ],
@@ -288,7 +302,7 @@ export const SERIES: LabelQuestion[] = [
           { table: 'series_arcs', column: 'kind', key: 'manga_only', who: 'rule' },
         ],
       },
-      { key: 'from_a_film', label: 'From a film', means: 'The arc retells a film', status: 'in_use', agreedAt: 'labels page',
+      { key: 'another_work', label: 'Another work', means: 'The arc retells another licensed work, named in its note', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series_arcs', column: 'kind', key: 'side_source', who: 'rule' },
         ],
@@ -313,7 +327,7 @@ export const SERIES: LabelQuestion[] = [
           { table: 'episode_correspondence', column: 'alignment', key: 'divergent', who: 'rule' },
         ],
       },
-      { key: 'no_manga_version', label: 'No manga version', means: 'The manga does not have this event', status: 'in_use', agreedAt: 'labels page',
+      { key: 'no_manga_version', label: 'No manga version', means: 'Inside an arc both tell, the anime has an event the manga does not. Canon', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'episode_correspondence', column: 'alignment', key: 'anime_only', who: 'rule' },
         ],

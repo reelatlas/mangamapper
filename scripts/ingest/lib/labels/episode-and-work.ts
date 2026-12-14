@@ -1,7 +1,7 @@
 // The labels of the block "An episode, and a related work" (RM58 wave 4b stage 1; the words are Sean's,
 // settled 2026-12-13 on the labels page and in the calls that followed it).
 // One record a question. A word is added, renamed or retired here, in its record;
-// labels.test.ts holds the records to the frozen baseline in ./baseline/2026-12-13/.
+// labels.test.ts holds the records to the frozen baseline in ./baseline/2026-12-14/.
 // Pure: no database import (P2).
 import type { LabelQuestion } from './types';
 
@@ -35,7 +35,7 @@ export const EPISODE_AND_WORK: LabelQuestion[] = [
           { table: 'watch_order_entries', column: 'kind', key: 'ova', who: 'rule' },
         ],
       },
-      { key: 'special', label: 'Special', means: 'Outside the regular run', status: 'in_use', agreedAt: 'labels page',
+      { key: 'special', label: 'Special', means: 'A one-off outside the numbered run, as AniList lists it or as I ruled', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'episodes', column: 'format', key: 'special', who: 'rule' },
           { table: 'series_components', column: 'kind', key: 'special', who: 'rule' },
@@ -71,19 +71,19 @@ export const EPISODE_AND_WORK: LabelQuestion[] = [
     many: 'One',
     said: '"Type" on an episode and "standing" on a related work: one name',
     values: [
-      { key: 'canon', label: 'Canon', means: 'From the source', status: 'in_use', agreedAt: 'labels page',
+      { key: 'canon', label: 'Canon', means: 'From the source, or accepted as canon', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'episodes', column: 'type', key: 'canon', who: 'rule', how: 'A list or a ruling classified it' },
           { table: 'watch_order_entries', column: 'standing', key: 'canon', who: 'rule' },
         ],
       },
-      { key: 'mixed', label: 'Mixed', means: 'Part source, part added by the studio', status: 'in_use', agreedAt: 'labels page',
+      { key: 'mixed', label: 'Mixed', means: 'Part from the source that counts, part added by the studio', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'episodes', column: 'type', key: 'mixed', who: 'rule' },
           { table: 'watch_order_entries', column: 'standing', key: 'mixed', who: 'rule' },
         ],
       },
-      { key: 'filler', label: 'Filler', means: 'Added by the studio', status: 'in_use', agreedAt: 'labels page',
+      { key: 'filler', label: 'Filler', means: 'No source material that counts: added by the studio', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'episodes', column: 'type', key: 'filler', who: 'rule' },
           { table: 'watch_order_entries', column: 'standing', key: 'filler', who: 'rule', how: '"Standing" becomes Type' },
@@ -115,11 +115,11 @@ export const EPISODE_AND_WORK: LabelQuestion[] = [
       { key: 'a_scene', label: 'A scene', means: 'One whole scene', status: 'agreed', agreedAt: 'labels page',
         stored: [],
       },
-      { key: 'about_half', label: 'About half', means: '', status: 'agreed', agreedAt: 'labels page',
+      { key: 'about_half', label: 'About half', means: 'Roughly half the episode is from the source', status: 'agreed', agreedAt: 'labels page',
         stored: [],
         ruled: [{ word: 'substantial', who: 'look', how: 'About half or Most, ruling by ruling' }],
       },
-      { key: 'most', label: 'Most', means: '', status: 'agreed', agreedAt: 'labels page',
+      { key: 'most', label: 'Most', means: 'Most of the episode is from the source, with a smaller part added', status: 'agreed', agreedAt: 'labels page',
         stored: [],
       },
     ],

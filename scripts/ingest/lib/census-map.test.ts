@@ -6,6 +6,7 @@ import { describe, expect, it } from 'vitest';
 import { anchorsOnNoncanonRows, continueSourceWithoutKind, originalWithSourceStatus, seriesWithoutSourceStatus, type AnchorRow, type ContinueRow, type StatusSeries, type TypedRow } from './census-map';
 import { CENSUS_CLASS_KINDS } from './census-kinds';
 import { MAPPING_MODES } from './rulings/mapping-modes';
+import { SIBLING_STATUS_ENTRIES, keepsSiblingStatus } from './rulings/source-kinds';
 
 // vitest runs from the repo root (vite.config.ts); the test environment's import.meta.url is not a file URL
 const AUDIT = readFileSync(resolve(process.cwd(), 'scripts/ingest/audit-ui-truth.ts'), 'utf8');
@@ -68,9 +69,20 @@ describe('continueSourceWithoutKind (C6 / C7)', () => {
 describe('originalWithSourceStatus (T22 / T25)', () => {
   const s = (r: Partial<StatusSeries>): StatusSeries => ({ id: 's', source_type: 'original', manga_status: 'none', manga_anilist_id: null, ...r });
 
-  it('lists an anime-first series with a status (the outlaw-star shape)', () => {
-    expect(originalWithSourceStatus(s({ id: 'outlaw-star', manga_status: 'publishing', manga_anilist_id: 1 }))).toBe(true);
+  it('lists an ordinary anime-first series with a status', () => {
+    expect(originalWithSourceStatus(s({ manga_status: 'publishing', manga_anilist_id: 1 }))).toBe(true);
     expect(originalWithSourceStatus(s({ manga_status: 'finished' }))).toBe(true);
+  });
+
+  it("passes a series whose ruling keeps a sibling manga's status (W7: outlaw-star, read from SIBLING_STATUS)", () => {
+    const [ruled] = SIBLING_STATUS_ENTRIES;
+    expect(ruled.seriesId).toBe('outlaw-star');
+    expect(keepsSiblingStatus(ruled.seriesId)).toBe(true);
+    expect(originalWithSourceStatus(s({ id: ruled.seriesId, manga_status: 'publishing', manga_anilist_id: 37438 }))).toBe(false);
+    expect(originalWithSourceStatus(s({ id: ruled.seriesId, manga_status: 'finished' }))).toBe(false);
+    // the same shape on a series with no such ruling is still listed
+    expect(keepsSiblingStatus('outlaw-star-2')).toBe(false);
+    expect(originalWithSourceStatus(s({ id: 'outlaw-star-2', manga_status: 'publishing', manga_anilist_id: 37438 }))).toBe(true);
   });
 
   it("passes an anime-first series at 'none' or null, a series with a source, and an unregistered kind", () => {
@@ -103,8 +115,8 @@ describe('seriesWithoutSourceStatus (T22 / T25)', () => {
     expect(seriesWithoutSourceStatus(s({ source_type: 'not_a_kind' }))).toBe(false);
   });
 
-  it('the census counts it as a queue', () => {
-    expect(AUDIT).toMatch(/seriesWithoutSourceStatus\(row\)\) classes\.series_without_source_status\.push/);
-    expect(CENSUS_CLASS_KINDS.series_without_source_status).toBe('queue');
+  it('the census lists it, saying the source status is not read yet (W7)', () => {
+    expect(AUDIT).toMatch(/seriesWithoutSourceStatus\(row\)\) classes\.series_without_source_status\.push\(`\$\{row\.id\}: source_type '\$\{row\.source_type\}' — source status not read yet/);
+    expect(CENSUS_CLASS_KINDS.series_without_source_status).toBe('listing');
   });
 });

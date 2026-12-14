@@ -19,6 +19,10 @@ import type { LabelQuestion, LabelValue, StoredTable, Who } from './types';
 export type * from './types';
 export { OUTSIDE };
 
+/** the frozen baseline the records are held to (./baseline/<date>/): labels.test.ts reads it, gen-labels.ts names it.
+ * Moved only on Sean's word, by a kept script (scripts/restructure/labels-baseline-<date>.ts) */
+export const LABELS_BASELINE = '2026-12-14';
+
 /** every question, block by block, each block's questions in the order of the baseline */
 export const LABEL_QUESTIONS: LabelQuestion[] = [...EPISODE_AND_WORK, ...EPISODE_PARTS, ...NOT_IN_SOURCE, ...ANY_VALUE, ...CHAPTER_POSITION, ...SERIES];
 
@@ -35,6 +39,8 @@ export type Resolved =
   | { kind: 'unknown' };
 
 const WHO_RANK: Record<Who, number> = { rule: 0, look: 1, fix: 2 };
+/** the strongest who of a split word's targets: a fix over a look over a rule */
+export const strongestWho = (whos: Who[]): Who => whos.reduce<Who>((w, x) => (WHO_RANK[x] > WHO_RANK[w] ? x : w), 'rule');
 const NULL_KEY = '\u0000null';
 const at = (table: string, column: string, value: string | null) => `${table}.${column}=${value === null ? NULL_KEY : value}`;
 
@@ -51,13 +57,13 @@ for (const q of LABEL_QUESTIONS) {
 const OUTSIDE_AT = new Map(OUTSIDE.filter((o) => !o.joinedBy).map((o) => [at(o.table, o.column, o.key ?? null), o]));
 const JOINED = OUTSIDE.filter((o) => o.joinedBy);
 
-/** what the map of 2026-12-13 says for a stored word, read by its table and column */
+/** what the map of the baseline (2026-12-14) says for a stored word, read by its table and column */
 export function resolveStored(table: StoredTable | string, column: string, value: string | null | undefined): Resolved {
   const v = value ?? null;
   const hits = HITS.get(at(table, column, v));
   if (hits?.length) {
     if (hits.some((h) => h.v.status === 'retired')) return { kind: 'retired' };
-    const who = hits.reduce<Who>((w, h) => (WHO_RANK[h.who] > WHO_RANK[w] ? h.who : w), 'rule');
+    const who = strongestWho(hits.map((h) => h.who));
     return { kind: 'lands', targets: hits.map((h) => ({ question: h.q.id, value: h.v.key })), who };
   }
   const out = OUTSIDE_AT.get(at(table, column, v));

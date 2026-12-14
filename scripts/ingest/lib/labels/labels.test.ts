@@ -1,13 +1,14 @@
-// The labels registry held to the frozen baseline of 2026-12-13 (RM58 wave 4b stage 1):
-// the words are Sean's, so a record that drifts from the baseline fails here until
-// the baseline itself is moved on his word.
+// The labels registry held to the frozen baseline of 2026-12-14 (RM58 wave 4b stage 2a): the baseline of
+// 2026-12-13 (stage 1) moved on Sean's word of 2026-12-14, his answers to the label calls, with edits under W2, W3,
+// W4, W5, W6, W7, W8, W9, W13, W14, W15 and W19, by scripts/restructure/labels-baseline-2026-12-14.ts. The words are Sean's, so a record that drifts from the
+// baseline fails here until the baseline itself is moved on his word.
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { LABEL_QUESTIONS, OUTSIDE, columns, isKnown, question, resolveStored, valueOf } from './index';
+import { LABELS_BASELINE, LABEL_QUESTIONS, OUTSIDE, columns, isKnown, question, resolveStored, strongestWho, valueOf } from './index';
 
 // vitest runs from the repo root (vite.config.ts); the test environment's import.meta.url is not a file URL
-const BASE = resolve(process.cwd(), 'scripts/ingest/lib/labels/baseline/2026-12-13');
+const BASE = resolve(process.cwd(), 'scripts/ingest/lib/labels/baseline', LABELS_BASELINE);
 type SeedQuestion = { block: string; name: string; many: string; answers: string; said?: string; values: [string, string, string][] };
 type Seed = { retired_since: [string, string, string][]; questions: SeedQuestion[] };
 type MapTarget = { question: string; value: string; n: number; who: string; how: string };
@@ -103,6 +104,10 @@ describe('the registry against map.jsonl', () => {
     for (const o of OUTSIDE) expect(inMap.has(`${o.table}.${o.column}=${o.joinedBy ?? o.key}`)).toBe(true);
   });
 
+  it("adds each line's targets up to the line's rows", () => {
+    for (const [i, l] of MAP.entries()) expect(l.targets.reduce((n, t) => n + t.n, 0), `line ${i + 1}: ${l.word} in ${l.stored}`).toBe(l.n);
+  });
+
   it('covers exactly the columns the map names', () => {
     expect(columns()).toEqual([...new Set(MAP.filter((l) => l.stored).map((l) => { const w = where(l); return `${w.table}.${w.column}`; }))].sort());
   });
@@ -139,7 +144,9 @@ describe('resolveStored', () => {
   it('reads one stored word by its column', () => {
     expect(resolveStored('episodes', 'format', 'recap')).toEqual({ kind: 'lands', targets: [{ question: 'format', value: 'recap' }], who: 'rule' });
     expect(resolveStored('episode_annotations', 'kind', 'recap')).toEqual({ kind: 'lands', targets: [{ question: 'from', value: 'recap_of_earlier_episodes' }], who: 'rule' });
-    expect(resolveStored('chapter_anchors', 'source', 'manual')).toEqual({ kind: 'lands', targets: [{ question: 'certainty', value: 'researched' }, { question: 'certainty', value: 'ruled' }], who: 'rule' });
+    // since W15 (2026-12-14) every manual chapter position is Researched; Ruled is written from here on
+    expect(resolveStored('chapter_anchors', 'source', 'manual')).toEqual({ kind: 'lands', targets: [{ question: 'certainty', value: 'researched' }], who: 'rule' });
+    expect(resolveStored('chapter_anchors', 'continue_source', 'manual')).toEqual({ kind: 'lands', targets: [{ question: 'certainty', value: 'researched' }, { question: 'certainty', value: 'ruled' }], who: 'rule' });
     expect(resolveStored('episodes', 'minted_by', 'manual')).toEqual({ kind: 'lands', targets: [{ question: 'certainty', value: 'ruled' }], who: 'rule' });
   });
 
@@ -158,7 +165,14 @@ describe('resolveStored', () => {
   });
 
   it('carries the strongest who of a split word', () => {
-    expect(resolveStored('series', 'manga_status', 'none')).toMatchObject({ kind: 'lands', who: 'fix' });
+    // since W7 (2026-12-14) no stored word lands by a fix (none's 57 are Not read yet, Outlaw Star keeps Publishing),
+    // so the ranking is held on its own data and the records on what they now say
+    expect(strongestWho(['rule', 'fix', 'look'])).toBe('fix');
+    expect(strongestWho(['rule', 'look', 'rule'])).toBe('look');
+    expect(strongestWho(['rule', 'rule'])).toBe('rule');
+    expect(strongestWho([])).toBe('rule');
+    expect(resolveStored('series', 'manga_status', 'publishing')).toEqual({ kind: 'lands', targets: [{ question: 'source_status', value: 'publishing' }], who: 'rule' });
+    expect(resolveStored('series', 'manga_status', 'none')).toEqual({ kind: 'lands', targets: [{ question: 'source_status', value: 'none' }, { question: 'source_status', value: 'not_read_yet' }], who: 'rule' });
     expect(resolveStored('episode_annotations', 'kind', 'divergence')).toMatchObject({ kind: 'lands', who: 'look' });
   });
 

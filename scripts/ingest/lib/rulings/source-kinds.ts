@@ -160,6 +160,29 @@ export const OVERRIDE_ENTRIES: RulingEntry<string>[] = [
 ];
 export const SOURCE_TYPE_OVERRIDES: Record<string, string> = toRecord(OVERRIDE_ENTRIES);
 
+// ---- SIBLING_STATUS: an anime-first series whose ruling keeps the status of a
+// sibling manga (RM58 call W7, Sean 2026-12-14: "Outlaw Star keeps its status,
+// as I ruled"). The series stays `original` (its own source, the override
+// above), and its manga_status is the sibling's, read as any status is; the
+// census's original_with_source_status passes it by this record, never by an id
+// written into the check (lib/census-map.ts).
+export const SIBLING_STATUS_ENTRIES: RulingEntry<true>[] = [
+  {
+    seriesId: 'outlaw-star',
+    ruleId: 'G41',
+    value: true,
+    reason:
+      "Outlaw Star is anime-first and keeps the status of its manga, which Sean ruled a sibling work (the T25 override above: the 3-volume manga is a sibling telling, started as a lead-in to the broadcast), and G41 names it as its witness. RM58 call W7, answered 2026-12-14: None stays for no source, Outlaw Star keeps its status.",
+    ruledBy: 'Sean',
+    ruledOn: '2026-12-14',
+    cite: ['docs/restructure/2026-12-12-rm58/page5/words.py (CARDS W7)', 'docs/restructure/2026-12-12-rm58/wave4b.md (Stage 2a)'],
+  },
+];
+export const SIBLING_STATUS: Record<string, true> = toRecord(SIBLING_STATUS_ENTRIES);
+
+/** W7: the series' ruling keeps a sibling manga's status, so a status on it is not a fault */
+export const keepsSiblingStatus = (seriesId: string): boolean => SIBLING_STATUS[seriesId] === true;
+
 export type DerivationInput = {
   /** AniList `source` on the anime media */
   source: string | null | undefined;
