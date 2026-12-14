@@ -233,6 +233,12 @@ export const MANGA_STATUS_MAP: Record<string, string> = {
   NOT_YET_RELEASED: 'publishing',
   CANCELLED: 'finished',
 };
-export const MANGA_STATUS_VALUES = ['publishing', 'finished', 'hiatus', 'none'] as const;
+// RM79 (my word of 2026-12-14): 'discontinued' is a source that stopped without
+// an ending (its author or publisher said it is over, or nothing has come out in
+// ten years). No AniList status maps to it: MANGA_STATUS_MAP is unchanged, so only
+// a ruling can store it (supabase/migrations/20261214120000_manga_status_discontinued.sql).
+export const MANGA_STATUS_VALUES = ['publishing', 'finished', 'hiatus', 'discontinued', 'none'] as const;
+export type MangaStatusValue = (typeof MANGA_STATUS_VALUES)[number];
+export const isMangaStatus = (v: unknown): v is MangaStatusValue => typeof v === 'string' && (MANGA_STATUS_VALUES as readonly string[]).includes(v);
 export const mangaStatusOf = (node: { status?: string | null } | null | undefined): string =>
   node ? MANGA_STATUS_MAP[node.status ?? ''] ?? 'publishing' : 'none';

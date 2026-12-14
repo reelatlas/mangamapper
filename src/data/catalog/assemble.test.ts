@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { streamingOn, toEpisodes, volumeFor, type AnchorRow, type Boundary, type EpisodeRow, type SeriesRow } from './assemble';
+import { streamingOn, toAnimeSeries, toEpisodes, volumeFor, type AnchorRow, type Boundary, type EpisodeRow, type SeriesRow } from './assemble';
 
 // Fixture-based tests over the pure assembly step that turns DB rows into
 // the UI's Episode shape. Every rule exercised here is cited by its ledger
@@ -102,6 +102,18 @@ describe('toEpisodes', () => {
     const out = toEpisodes(row(), [{ ...ep(1, 'canon'), format: 'ova' }, ep(2, 'canon')], [], []);
     expect(out[0].format).toBe('ova');
     expect('format' in out[1]).toBe(false);
+  });
+});
+
+describe('toAnimeSeries: the source status (T22, RM79)', () => {
+  it("reads 'discontinued' as its own status, a series with a source", () => {
+    const s = toAnimeSeries(row({ manga_status: 'discontinued' }), 1, []);
+    expect(s.mangaStatus).toBe('discontinued');
+    expect(s.hasManga).toBe(true);
+  });
+  it("reads 'none' and an empty status as no source, as before", () => {
+    expect(toAnimeSeries(row({ manga_status: 'none' }), 1, []).hasManga).toBe(false);
+    expect(toAnimeSeries(row({ manga_status: null }), 1, []).mangaStatus).toBe('none');
   });
 });
 

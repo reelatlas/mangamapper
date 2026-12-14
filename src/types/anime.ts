@@ -49,7 +49,7 @@ export interface MappingSummary {
 }
 
 export type AnimeStatus = 'airing' | 'finished' | 'hiatus' | 'upcoming';
-export type MangaStatus = 'publishing' | 'finished' | 'hiatus' | 'none'; // 'none' = no source publication attached (T22; was the 'anime_only' homonym)
+export type MangaStatus = 'publishing' | 'finished' | 'hiatus' | 'discontinued' | 'none'; // 'none' = no source publication attached (T22; was the 'anime_only' homonym); 'discontinued' = stopped without an ending (RM79)
 
 export type TrackingSite = 'mal' | 'anilist';
 export type StreamingService = 'all' | 'crunchyroll' | 'netflix' | 'amazon' | 'disney-hulu' | 'bilibili' | 'hidive';
