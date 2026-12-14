@@ -20,7 +20,7 @@ import { politeFetch } from './lib/http';
 import { contentHash } from './lib/hash';
 import { db, selectAll, startRun, finishRun, fileFlagOnce } from './lib/db';
 import { stageAniList, applyScope, applyEpisodeFloor, filterEpisodeRows } from './lib/resolve';
-import { aired, walkChain, aggregate, writeComponents, ownedAnilistIds } from './lib/chain';
+import { aired, walkChain, aggregate, rekeySeries, writeComponents, ownedAnilistIds } from './lib/chain';
 import { syncAnchors } from './lib/anchors';
 import { loadEpisodeTies } from './lib/side-source';
 import { RULED_SPLITS } from './lib/rulings/ruled-splits';
@@ -136,7 +136,7 @@ async function main() {
 
         for (const m of chain) await stageAniList(m);
         const row = aggregate(chain, s.afl_slug, s.title);
-        row.id = s.id; // canonical id is stable once assigned — never re-keyed here
+        rekeySeries(row, s.id, chain); // canonical id is stable once assigned — never re-keyed here; RM79: the status gate keyed by it
         row.title = s.title; // naming changes go through resolver/stitcher paths only
         Object.assign(
           row,

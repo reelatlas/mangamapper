@@ -14,7 +14,7 @@ import { db, selectAll } from './db';
 import { mediaByIds, type AniListMedia } from './anilist';
 import { stageAniList, searchTextFor } from './resolve';
 import { slugify } from './slug';
-import { deriveSourceKind, mangaStatusFor, seriesHasSource } from './rulings/source-kinds';
+import { deriveSourceKind, mangaStatusFor, seriesHasSource, SOURCE_STATUS_OVERRIDES } from './rulings/source-kinds';
 import { deriveSourceRelation, MANGA_LINK_OVERRIDES, pickMangaNode } from './rulings/source-relations';
 import { NOVEL_SOURCE_TYPES } from './related-works';
 import { ruledChapterSpace } from './rulings/chapter-spaces';
@@ -146,6 +146,27 @@ export async function walkChain(
     }
   }
   return walked;
+}
+
+/**
+ * RM79: the source status gate is keyed by the id a row is STORED under. aggregate keys it by the title's slug (or the
+ * ruled slug); a caller that stores the row under another id (afg-extend and reconcile-structure: the existing id;
+ * stitch: the old id or the override title's slug; afg-expansion: the slug with a year or an AniList id) re-keys
+ * through this, so a ruling on the stored id is never missed and a ruling on the slug never leaks to a new id. The
+ * status is read again from the manga node aggregate picked (the row's manga_anilist_id on the head's edges), so for an
+ * id the map does not hold it is AniList's word exactly as before. Only the id and manga_status move: source_type, the
+ * manga pick and the chapter space stay as aggregate keyed them (that flaw is recorded for its own piece).
+ */
+export function rekeySeries<R extends { id: string; manga_status: string; manga_anilist_id: number | null }>(
+  row: R,
+  storedId: string,
+  chain: AniListMedia[],
+  overrides: Record<string, string> = SOURCE_STATUS_OVERRIDES,
+): R {
+  const node = row.manga_anilist_id == null ? null : chain[0]?.relations.edges.find((e) => e.node.id === row.manga_anilist_id)?.node ?? null;
+  row.id = storedId;
+  row.manga_status = mangaStatusFor(storedId, node, overrides);
+  return row;
 }
 
 export function aggregate(chain: AniListMedia[], aflSlug: string | null, fallbackTitle: string, ruledSlug?: string | null) {

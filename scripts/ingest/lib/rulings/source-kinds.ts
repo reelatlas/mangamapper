@@ -258,6 +258,11 @@ export const SOURCE_STATUS_OVERRIDES: Record<string, string> = toRecord(SOURCE_S
 const outsideVocabulary = (seriesId: string, ruled: string) =>
   `SOURCE_STATUS_OVERRIDES['${seriesId}'] = '${ruled}' is outside the source status vocabulary (T22): refused, nothing written`;
 
+/** The ruled source status of a series, keyed by the id its row is stored under, or undefined where the map holds
+ * none: the one lookup the gate and the MangaUpdates cross-check (mu-frontier.ts) read (RM79) */
+export const ruledSourceStatus = (seriesId: string | null | undefined, overrides: Record<string, string> = SOURCE_STATUS_OVERRIDES): string | undefined =>
+  seriesId != null && Object.prototype.hasOwnProperty.call(overrides, seriesId) ? overrides[seriesId] : undefined;
+
 /**
  * The gate (P2): the one function through which manga_status is written —
  * resolve.ts#resolveSeries (the import, refix, rebuild and the AniList refresh)
@@ -272,9 +277,9 @@ export const mangaStatusFor = (
   node: { status?: string | null } | null | undefined,
   overrides: Record<string, string> = SOURCE_STATUS_OVERRIDES,
 ): string => {
-  if (seriesId == null || !Object.prototype.hasOwnProperty.call(overrides, seriesId)) return mangaStatusOf(node);
-  const ruled = overrides[seriesId];
-  if (!isMangaStatus(ruled)) throw new Error(outsideVocabulary(seriesId, ruled));
+  const ruled = ruledSourceStatus(seriesId, overrides);
+  if (ruled === undefined) return mangaStatusOf(node);
+  if (!isMangaStatus(ruled)) throw new Error(outsideVocabulary(seriesId!, ruled));
   return ruled;
 };
 

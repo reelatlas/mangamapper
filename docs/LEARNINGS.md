@@ -395,3 +395,10 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 - What I do now: a builder's brief says how the gate runs without the ignored env file (the two placeholder `VITE_` values in front of the chain, the merge's gate with the real file), and names each edit with its words before and after, never a class of rows.
 
 **Promoted:** `docs/restructure/2026-12-12-rm58/wave4b.md` ▸ "Stage 2a, as it ran" ("What the brief got wrong"). kit: pending
+
+### 2026-12-14: A gate keyed by a title's slug missed the id four callers store the row under
+
+- RM79's source status gate ran inside `lib/chain.ts#aggregate`, keyed by the title's slug, and four callers then store the row under another id (`afg-extend.ts` and `reconcile-structure.ts` the existing id, `stitch.ts` the old id or the override title's slug, `afg-expansion.ts` the slug with a year or an AniList id). A ruling on the stored id would be missed, and one on a slug would leak to a new series stored under a suffixed id. A blind read of the branch found it; the empty map hid it from every case.
+- What I do now: a per-series gate is keyed by the id the row is stored under, and a caller that re-keys a row goes through one lib function that re-reads the keyed values (`rekeySeries`). The same keying flaw stands for `deriveSourceKind`, the manga pick and `ruledChapterSpace` inside `aggregate`, recorded for its own piece, since fixing it could move other stored values.
+
+**Promoted:** `scripts/ingest/lib/chain.ts#rekeySeries` (its comment) and T32's enforcement (`scripts/ingest/lib/ledger/t.ts`).

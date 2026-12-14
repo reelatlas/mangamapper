@@ -23,7 +23,7 @@ import { syncMintedRows } from './lib/minted';
 import { loadEpisodeTies } from './lib/side-source';
 import { slugify } from './lib/slug';
 import type { AflShowPage } from './lib/afl';
-import { getMedia, aired, walkChain, aggregate, writeComponents, ownedAnilistIds } from './lib/chain';
+import { getMedia, aired, walkChain, aggregate, rekeySeries, writeComponents, ownedAnilistIds } from './lib/chain';
 import { OVERRIDE_CHAINS } from './lib/rulings/override-chains';
 
 // Override chains live in lib/rulings/override-chains.ts (restructure T2.1,
@@ -157,7 +157,7 @@ async function main() {
       const series = aggregate(chain, noAfl ? null : cand.slug, page?.title ?? chain[0]?.title?.romaji ?? cand.slug);
       if (override?.title) {
         series.title = override.title;
-        series.id = slugify(override.title);
+        rekeySeries(series, slugify(override.title), chain); // RM79: the status gate keyed by the stored id
       }
       const { data: old } = noAfl
         ? await db.from('series').select('id, title').eq('id', cand.slug).maybeSingle()
@@ -165,7 +165,7 @@ async function main() {
       // a ruled extension is structure only: the canonical id/title an
       // existing series already carries are stable (afg-extend's rule)
       if (ruled && old) {
-        series.id = old.id;
+        rekeySeries(series, old.id, chain); // RM79: the status gate keyed by the stored id
         series.title = old.title;
       }
       const { data: topRow } = await db.from('episodes').select('number').eq('series_id', old?.id ?? series.id).order('number', { ascending: false }).limit(1);

@@ -21,7 +21,7 @@ import { db, selectAll, startRun, finishRun, fileFlagOnce } from './lib/db';
 import { stageAniList, registerIds, applyScope, applyEpisodeFloor, filterEpisodeRows } from './lib/resolve';
 import { syncMintedRows } from './lib/minted';
 import { loadEpisodeTies } from './lib/side-source';
-import { aired, walkChain, aggregate, writeComponents, ownedAnilistIds } from './lib/chain';
+import { aired, walkChain, aggregate, rekeySeries, writeComponents, ownedAnilistIds } from './lib/chain';
 import { syncAnchors } from './lib/anchors';
 import { slugify } from './lib/slug';
 
@@ -178,7 +178,7 @@ async function main() {
           }
         }
         if (!id) continue;
-        row.id = id;
+        rekeySeries(row, id, chain); // RM79: the status gate keyed by the stored id
         row.search_text = [row.search_text, page.title.toLowerCase()].join(' ');
         Object.assign(
           row,

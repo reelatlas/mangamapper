@@ -752,6 +752,7 @@ export const RULES: Rule[] = [
       { path: 'scripts/ingest/lib/rulings/source-kinds.ts', symbol: 'sourceStatusDrift' },
       { path: 'scripts/ingest/lib/resolve.ts', symbol: 'resolveSeries' },
       { path: 'scripts/ingest/lib/chain.ts', symbol: 'aggregate' },
+      { path: 'scripts/ingest/lib/chain.ts', symbol: 'rekeySeries' },
       { path: 'scripts/ingest/heal-source-status.ts' },
       { path: 'scripts/ingest/audit-ui-truth.ts', symbol: 'ruling_violation' },
       { path: 'scripts/ingest/lib/labels/series.ts', symbol: 'discontinued' },

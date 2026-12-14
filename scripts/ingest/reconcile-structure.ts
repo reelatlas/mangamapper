@@ -12,7 +12,7 @@
 
 import { db, selectAll, startRun, finishRun, fileFlagOnce } from './lib/db';
 import { stageAniList, applyScope, EXTRAS_ADOPTED, applyEpisodeFloor } from './lib/resolve';
-import { aired, walkChain, aggregate, writeComponents, ownedAnilistIds } from './lib/chain';
+import { aired, walkChain, aggregate, rekeySeries, writeComponents, ownedAnilistIds } from './lib/chain';
 
 async function main() {
   const runId = await startRun('resolve');
@@ -93,7 +93,7 @@ async function main() {
 
         for (const m of chain) await stageAniList(m);
         const row = aggregate(chain, s.afl_slug, s.title);
-        row.id = s.id; // canonical id/title/afl_slug are stable — structure only
+        rekeySeries(row, s.id, chain); // canonical id/title/afl_slug are stable — structure only; RM79: the status gate keyed by it
         row.title = s.title;
         Object.assign(
           row,
