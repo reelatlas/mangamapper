@@ -380,7 +380,7 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 - The reader survey's brief told eight workers to read each site's `robots.txt` first and stop where it disallows every agent. 21 of 65 sites allow every agent and then name `ClaudeBot`, `anthropic-ai` and `Claude-Web` with `Disallow: /`, the wall I had ruled on for TV Tokyo the same day. The workers read those sites under curl's own name; one called such a site its best find. The session saw it only when a script read the saved robots files into one table.
 - What I do now: a brief that has an agent read the web says that a robots file naming an Anthropic agent is a refusal, recorded and never read past, and the session's table of sites reads the saved robots files for those names before any site is called usable.
 
-**Promoted:** `docs/restructure/2026-12-14-rm73-sources/READERS.md` ▸ "What the briefs got wrong" and its call 6; the table's check is `docs/restructure/2026-12-14-rm73-sources/readers/build_table.py`. kit: pending
+**Promoted:** `docs/restructure/2026-12-14-rm73-sources/READERS.md` ▸ "What the briefs got wrong" and its call 6; the table's check is `docs/restructure/2026-12-14-rm73-sources/readers/build_table.py`; the kit's `skills/orchestrate/briefs.md` ("a robots file naming an Anthropic agent ... is a refusal", kit `d45428b`).
 
 ### 2026-12-14: An event script chose a stored word by its own test and wrote one no label names
 
@@ -394,4 +394,4 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 - Stage 2a's builder worked in a fresh worktree with no `.env`, so three test suites stopped on a missing address until it ran the gate with placeholder values (the suite answers the database from fixtures, so nothing was reached). The kit has held this lesson since 2026-11-30 and this repo's wave 4 brief missed it once before. The same brief asked for "every row whose action is `meaning`"; six of those rows had no sentence in quotes to copy, the builder left them out, and a blind check found them.
 - What I do now: a builder's brief says how the gate runs without the ignored env file (the two placeholder `VITE_` values in front of the chain, the merge's gate with the real file), and names each edit with its words before and after, never a class of rows.
 
-**Promoted:** `docs/restructure/2026-12-12-rm58/wave4b.md` ▸ "Stage 2a, as it ran" ("What the brief got wrong"). kit: pending
+**Promoted:** `docs/restructure/2026-12-12-rm58/wave4b.md` ▸ "Stage 2a, as it ran" ("What the brief got wrong"); the kit's `skills/orchestrate/briefs.md` ("names each edit with its words before and after") and `skills/orchestrate/SKILL.md` §4 (the worktree rule's origin), kit `d45428b`.

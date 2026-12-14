@@ -1699,3 +1699,48 @@ differ, rule, examples}`. Ruled out: fetching any site; ranking the sources; a r
 
 **Estimate.** 90 minutes; 0.9 million agent tokens (A 0.15, B 0.25, C 0.3, D 0.2); the session's window about a
 fifth. The week before: 45 % used, Fable 65 %.
+
+### Stage 2b, as it ran (2026-12-14): A, B and D back; C building
+
+| piece | calls | tokens | what came back | kept in |
+|---|---|---|---|---|
+| A | 35 | 0.15 M | 16 records read: 5 hold, 6 differ, 4 missing, 1 with no rows | `docs/restructure/2026-12-12-rm58/s2b/A/` |
+| B | 61 | 0.18 M | 100 rows: every table, reader, writer, shape and word for an episode's chapters | `docs/restructure/2026-12-12-rm58/s2b/B/` |
+| D | 54 | 0.14 M | 151 rows: the list of where a value's source is stored, twelve comparisons, whose copy | `docs/restructure/2026-12-14-rm73-sources/scorecard/` |
+
+**A, read by the session against the files** (every ruling and code line it cites opened: all stand). The live
+counts, 9,415 positions: `continue_kind` empty 5,533 · `open` 2,719 · `walk` 946 · `post_series` 206 · `parity` 11 ·
+`hole` 0; `continue_source` empty 5,529 · `healer` 2,987 · `manual` 899 · `source` 0. Nothing is built from it yet:
+the eleven edits are one move of the labels baseline, put to me first.
+
+| # | the registry today | what the build and my rulings say | the edit | whose |
+|---|---|---|---|---|
+| L1 | `open`: "Mid-chapter" | "one word, 'Partially adapted', for the label, the case and the note" (my yes, point 5) | label → "Partially adapted" | ruled |
+| L2 | `post_series`: "After the finale: The anime is over, and the source goes on from here" | "the flag reads 'Last episode'"; "we dont know if anime ends here" | label → "Last episode"; the line needs words | label ruled; line mine |
+| L3 | `hole`: "Skipped chapter", in use | retired in code 2026-12-13; 0 rows | status → retired | ruled |
+| L4 | `manual`: "Hand-set and frozen: no healer may overwrite it. Not counted yet" | counted: 899 | drop "Not counted yet" | a fact |
+| L5 | no record | "'Manga fully adapted' only where no chapter was left out" (not built) | add, status agreed | ruled |
+| L6 | "Out of order" only as a part of an episode | "'Out of order' is a tag on the series, never a note on a row" | add to the series' values, status agreed | ruled |
+| L7 | an empty `continue_kind`: "No continue point on that position" | 5,529 rows store no point because the display works out the plain next chapter (`C6`) | the line needs words | mine |
+| L8 | `walk`: "Next chapter: The episode ended on a chapter's last page" | the label is worked out from the two numbers (W1); 728 of the 946 are the next chapter, 215 further on, 3 the same chapter; "last page" is narrower than "whole or in substance" | the line needs words; how one stored word carries two labels is the builder's | mine |
+| L9 | no record for the further-on case | the W1 card says "Past adapted chapters"; my tenth note says "Previously adapted" for the note | one word to pick | mine |
+| L10 | `continue_source` `source`: no label | typed in code, 0 rows; a row written with it would fail `label_outside_list` | a label, or the word retired from the code | mine |
+| L11 | `post_series` as a value of the continue point | W16: the finale is a yes or no beside the case | a shape change, stage 3 | stage 3 |
+
+**B → RM78's design note**, written by the session from B's list, awaiting my read:
+`docs/restructure/2026-12-14-rm78/DESIGN.md`. What the list turned up that the roadmap did not hold: today's
+reader takes 879 worded entries as the whole chapter; no one shared function writes a researched sentence
+(thirteen apply scripts each write their own); the database checks no value of `continue_kind`. B's counts and the
+read of 2026-12-14 differ by a few entries (12,508 against 12,490) since that read's split was not recorded.
+
+**D, the scorecard** (`scorecard/findings.md`; no source ranked, nothing fetched). A verified row is a stored
+`manual` row whose END equals the latest verdict's (batches 14 to 25): 3,950. The filler guide's END matches 425
+of the 486 verified rows it also covers, and 346 of those verdicts cite the filler guide themselves; where
+research did not cite it, 78 match and 11 differ. On 399 ruled types both filler lists give, they share the same
+wrong type on 105. The filler guide and the Naruto wiki share the same wrong END on 12 of 96 verified rows, and
+the wiki is never right where the guide is wrong. Not compared: MangaUpdates, Wikipedia's volumes, batches 1 to 13.
+A checker reads the load-bearing figures of B and D next.
+
+**What the briefs got wrong.** C's brief gave no way to run the gate without the ignored env file, the lesson of
+stage 2a, logged the same day; the session sent it by message two minutes after launch. The fix is the test
+config's own placeholder values, so no brief carries it (next, after C lands).
