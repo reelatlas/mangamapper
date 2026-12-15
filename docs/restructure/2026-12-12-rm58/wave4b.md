@@ -2011,3 +2011,15 @@ Nothing reads the table yet. Removed on my yes, each read first as 0 commits ahe
 - **Estimate:** the trial 0.15 million agent tokens; the wave 1.5 to 2 million; two sittings. The week stands at 52 % used, Fable 75 %
 - **Stops:** the trial's error rate above 1 row in 20 stops the wave for a better brief; no row is written before its dry run is put to me
 
+### Stage 2d, as it ran (2026-12-15)
+
+| piece | calls | tokens | what came back | kept in |
+|---|---|---|---|---|
+| L2, the labels the table's words need | 61 | 0.14 M | one move of the baseline to `2026-12-15-rows`, four new values; green at `385b731a`, pushed, its merge held for my eye | the branch `worktree-agent-aa8982c5…` |
+| W, the words for a source's kind, unit and mapped work | 38 | 0.16 M | 215 rows: stored words, code words, a visitor's words, the 132 series that do not fit the simple case, the overlaps | `docs/restructure/2026-12-15-rm80/` |
+| T, the sort of the totals that differ | 23 | 0.11 M | 98 series: 51 explained by what we hold, 47 for research, ranked | `docs/restructure/2026-12-15-rm82/sort/` |
+| RM82 wave 1, four research agents, two series each | 36 to 40 each | 0.12 to 0.17 M each | eight verdicts: six corrections proposed, two honest gaps | `docs/restructure/2026-12-15-rm82/wave1/` |
+| the verifier, a second model, a plain client | 30 | 0.16 M | five APPLY, one HOLD (a scope call), two "no change" agreed | `wave1/verify-2026-12-15.md` |
+
+No stored value changed in stage 2d after RM78's rows. The research agent's definition gained a trap from the wave: a catalog's chapter figure is not the publisher's count until read against it.
+

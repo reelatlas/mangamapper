@@ -1,0 +1,116 @@
+{
+  "series": "masamune-kuns-revenge",
+  "anilist_manga_id": 76716,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "No batch PROTOCOL.md was named in the task; the shape follows the task's own list. No database touched.",
+  "stored": { "chapters_total": 54, "source": "AniList (live read 2026-12-15: chapters 54, volumes 10, FINISHED, 2012-10-27 to 2018-06-27)" },
+  "answer": {
+    "main_story_last_numbered_chapter": 49,
+    "numbering": "Chapters 1-49 across vols 1-10, with four half-numbered extras inside the run (9.5, 12.5, 14.5, 20.5) in the English edition's table of contents; last = Chapter 49 'Dead or Love?' (vol 10)",
+    "which_stored_figure_is_the_publishers_count": "49 (MangaUpdates' release record), not AniList's 54 — on the English licensor's numbering as en-WP reproduces it; the Japanese printed chapter numbers were NOT read directly",
+    "confidence": "medium"
+  },
+  "serialization_end": "Monthly Comic Rex 2018年8月号 (on sale 2018-06-27 per AniList's end date; Mantan: 「今年6月に約6年の連載に幕を下ろした」)",
+  "volumes": 10,
+  "related_works": [
+    {
+      "work": "政宗くんのリベンジ after school",
+      "what": "A short-run serialization (短期集中連載) in Comic Rex 2018年11月号 - 2019年3月号 telling the story after the main ending; one volume, 2019-04-26 (ISBN 978-4-7580-6799-7)",
+      "numbering": "Seven Seas numbers its chapters 50-56 as 'Vol 11' (en-WP: Chapter 50 'Adagaki Aki' ... Chapter 56 'Makabe Masamune'); the Japanese storefront labels the book 11 (「政宗くんのリベンジ: 11 after school」); ja-WP counts it in 全13巻. Japanese chapter numbers not read",
+      "part_of_main_count": "No: an after-story begun after the main serialization ended; MangaUpdates' 49 and AniList's volumes 10 both exclude it. Note that the English edition's continuous numbering makes 56 a figure some catalogs could show (MangaDex's main entry: lastChapter 56, lastVolume 11 — cross-check only)"
+    },
+    {
+      "work": "政宗くんのリベンジ -engagement-",
+      "what": "A university-era sequel, distributed on comic HOWL 2023-04-26 to 2023-12-06 (ja-WP); two volumes, 2023-07-27 and 2023-12-27; labeled 12 and 13 on the storefront",
+      "numbering": "Not read; MangaDex lists it as a separate entry (lastChapter 11, lastVolume 2 — cross-check only)",
+      "part_of_main_count": "No: a sequel series with its own entry"
+    },
+    {
+      "work": "政宗くんのリベンジ 0巻 (2017-04-27, ISBN 978-4-7580-6650-1)",
+      "what": "Collects bonus episodes printed in Comic Rex but left out of the volumes (storefront: 「月刊ComicREXにて掲載された単行本未収録の番外編エピソードを１冊にまとめて収録！」), single-character episodes",
+      "part_of_main_count": "Not in vols 1-10; unnumbered in the main space as far as read"
+    },
+    {
+      "work": "特別編 レンタル彼氏 政宗くん (digital 2020-07-27; Comic Rex 2020年10月号)",
+      "what": "A one-off special; the storefront says engagement vol 1 includes its content",
+      "part_of_main_count": "No"
+    }
+  ],
+  "extras": {
+    "inside_vols_1_10": "Four half-numbered chapters per the English edition's TOC as en-WP lists it: 9.5 'Investigative Report: Adagaki Aki', 12.5 'A Fine Tradition of Stewardship', 14.5 'Incident at Tsunade Island (Part 3)', 20.5 'Kojuro Wants to Be a Dandy'",
+    "counted_by": "Not settled. 49 + 4 = 53, one short of AniList's 54; no reading produced 54"
+  },
+  "why_the_catalogs_differ": {
+    "status": "not found",
+    "reason": "AniList states no composition. 49 numbered + 4 half-numbered = 53; 49 + after school's 7 = 56 (MangaDex's figure). Neither gives 54. MangaUpdates' 49 matches the last numbered main chapter."
+  },
+  "sources": [
+    {
+      "name": "en.wikipedia Masamune-kun's Revenge, volume list (via the parse API; chapter titles from the Seven Seas edition, each volume cited to sevenseasentertainment.com)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Masamune-kun%27s_Revenge&prop=wikitext&format=json&formatversion=2",
+      "quoted": "VolumeNumber = 10 ... \"* Chapter 45: St. Valentine Is Watching\" ... \"* Chapter 48: People Say Happiness Lives in the Distant Sky Beyond the Mountains * Chapter 49: Dead or Love?\"; VolumeNumber = 11 (RelDate April 26, 2019) \"* Chapter 50: Adagaki Aki\" ... \"* Chapter 56: Makaba Masamune\"; infobox \"''Masamune-kun's Revenge After School'' (September 27, 2018 – January 26, 2019, 1 volume)\"; \"Ten tankōbon volumes were released between April 2013 and July 2018.\"",
+      "supports": "last numbered main chapter 49; 10 main volumes; after school = 50-56 in the English numbering; four .5 extras (parsed line-wise: 56 integer entries 1-56, decimals 9.5, 12.5, 14.5, 20.5)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "ja.wikipedia 政宗くんのリベンジ (infobox, lead, volume list, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E6%94%BF%E5%AE%97%E3%81%8F%E3%82%93%E3%81%AE%E3%83%AA%E3%83%99%E3%83%B3%E3%82%B8&prop=wikitext&format=json&formatversion=2",
+      "quoted": "「『月刊ComicREX』（一迅社刊）にて2012年12月号から2018年8月号まで連載。その後、本編後の物語を取り扱った『政宗くんのリベンジ after school』…が2018年11月号から2019年3月号まで短期集中連載された。大学生編『政宗くんのリベンジ -engagement-』…が『comic HOWL』にて2023年4月26日から2023年12月6日まで配信された。」; infobox 「|巻数= 全13巻」 (vols 1-10 + 「after school」 + two 「-engagement-」)",
+      "supports": "end issue, what after school and engagement are, the volume structure; prints no chapter count",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "MANTANWEB, 「政宗くんのリベンジ：“その後”描く短期集中連載がスタート」 (published 2018-09-27, datePublished read on the page)",
+      "url": "https://mantan-web.jp/article/20180926dog00m200043000c.html",
+      "quoted": "「今年6月に約6年の連載に幕を下ろしたマンガ「 政宗くんのリベンジ 」の“その後”を描く短期集中連載「政宗くんのリベンジ after school」がスタートした「月刊ComicREX」11月号」",
+      "supports": "main serialization ended June 2018; after school is a separate post-ending short run",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "NDL Search OpenSearch, ISBN 9784758067300",
+      "url": "https://ndlsearch.ndl.go.jp/api/opensearch?isbn=9784758067300",
+      "quoted": "title 政宗くんのリベンジ, dcndl:volume 10, dcterms:issued 2018.8",
+      "supports": "vol 10 exists as the last main volume record (no contents field)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 76716)",
+      "quoted": "chapters: 54, volumes: 10, status: FINISHED, endDate 2018-06-27",
+      "supports": "the stored value; volumes 10 shows AniList scopes this entry to the main run",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "まんが王国 (comic.k-manga.jp/title/180400/vol/10, /11, /14, /15), a storefront: vol 10 「終幕の第10巻!!」; vol 11 after school 「愛姫と政宗が両想いになった10巻のその後を描いたアフターストーリー」; labels 0, 11, 12, 13 and 「15巻 完結」 (its count includes vol 0 and the Rental Kareshi special) — unit labels, not serialization numbers",
+    "MangaDex aggregate bb5d9e0b-3736-432b-b3fe-dc08920243e9 (scanlation sort keys): vol 10 ends on 49 (+49.1); vol 11 = 50-56",
+    "MangaUpdates' release record 49 (from the task; not re-read)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://en.wikipedia.org/w/api.php?action=parse&page=Masamune-kun%27s_Revenge&prop=wikitext&format=json&formatversion=2 (which cites them)",
+      "page_refused": "https://sevenseasentertainment.com/books/masamune-kuns-revenge-vol-10/ and https://sevenseasentertainment.com/books/masamune-kuns-revenge-after-school/",
+      "how": "HTTP 403 to a plain client name; not tried another way"
+    },
+    {
+      "page_before": "https://ndlsearch.ndl.go.jp/api/opensearch?isbn=9784758067300",
+      "page_refused": "https://ndlsearch.ndl.go.jp/api/opensearch?isbn=9784758067997 (after school)",
+      "how": "HTTP 429 (rate limit); not retried"
+    }
+  ],
+  "not_found": [
+    "Ichijinsha's own product pages: the site search (https://www.ichijinsha.co.jp/?s=...) returned 'Nothing Found'; no publisher page with contents was read",
+    "The Japanese printed chapter numbers (第N話) of vol 10 and of after school: not read on any source; the 49 rests on the English edition's numbering as en-WP lists it, matched by MangaUpdates and MangaDex",
+    "The composition of AniList's 54"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Masamune-kun's Revenge)",
+      "old": 54,
+      "new": 49,
+      "evidence": "en-WP's volume list (Seven Seas TOC): vol 10 ends on Chapter 49 'Dead or Love?', after school begins at 50; MangaUpdates 49. AniList's 54 has no composition found.",
+      "note": "Medium confidence: one direct lineage (the English edition via en-WP) plus the two disputed records and a scanlation cross-check. A read of the Japanese vol 10 contents or Seven Seas' page would raise it"
+    }
+  ]
+}

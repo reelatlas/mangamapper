@@ -1,0 +1,160 @@
+{
+ "series": "ouran-high-school-host-club",
+ "work": "桜蘭高校ホスト部 (Ouran High School Host Club), Bisco Hatori; LaLa, Hakusensha; 花とゆめコミックス. AniList MANGA 30030; MangaUpdates series_id 71865329587",
+ "question": "Publisher's main-story chapter total (stored 97 from AniList vs MangaUpdates 83), extras, end date, volumes.",
+ "read_date": "2026-12-15",
+ "answer": 83,
+ "answer_basis": "83 numbered main-story chapters (Chapter 1 to Chapter 83, vol 18 = Chapters 80-83). The stored 97 is not the main-story count; MangaUpdates' 83 is.",
+ "confidence": "high on 83 as the main-story count (three differently edited sources plus a cross-check agree); medium on it being the PRINTED Japanese label: Hakusensha's page carries no chapter numbers and en-WP calls the chapters 'untitled', so I did not read the Japanese 第N話 label itself",
+ "stored_figure_verdict": {
+  "anilist_97": "not the publisher's main-story count",
+  "mangaupdates_83": "matches the main-story count"
+ },
+ "ended": {
+  "answer": "Serialization ran LaLa 2002年9月号 to 2010年11月号; the final chapter's issue went on sale 2010-09-24.",
+  "confidence": "high",
+  "evidence": [
+   "ja-WP infobox: 「開始号 = 2002年9月号」「終了号 = 2010年11月号」",
+   "ja-WP ref title (article not reachable): 「LaLaで「ホスト部」最終回、夏目友人帳ドラマCD付録」 Comic Natalie date=2010-09-24",
+   "AniList endDate 2010-09-24 (record in dispute, consistent)",
+   "en-WP list lead: 'running from August 5, 2003, and to September 24, 2010' (its start date is vol 1's release, not the serialization start; ja-WP's 2002年9月号 is the serialization start)"
+  ]
+ },
+ "volumes": {
+  "answer": 18,
+  "final": "Vol 18, 2011-04-05, ISBN 978-4-592-18718-9",
+  "evidence": [
+   "Hakusensha vol 18 page: 「■発売日： 2011.04.05」「感動＆爆笑必至の最終巻！特別編も収録!!」",
+   "ja-WP infobox 「巻数 = 全18巻」; 書誌情報 lists 18 volumes",
+   "MangaUpdates status '18 Volumes (Complete)'",
+   "AniList volumes 18"
+  ]
+ },
+ "extras": [
+  {
+   "name": "Ouran 'Extra Episode' / bonus stories collected in vols 1-13",
+   "count": 10,
+   "items": [
+    "v1 Honey's Bun-Bun",
+    "v3 Daily Life in the Fujioka Family",
+    "v4 Ouran Suspense Theater",
+    "v5 Mori's Secret",
+    "v7 Hitachiin Family Background",
+    "v8 Seizaburo Tachibana, Ohtori Staff Member",
+    "v9 The Host Club's Operation for Modest Happiness",
+    "v11 Chika-chan and Mori's pet chick, Piyo-chan",
+    "v12 Senior Kuze's Unfortunate Yet Happy Days",
+    "v13 The First Day"
+   ],
+   "source": "en-WP List of Ouran High School Host Club chapters, per-volume ChapterList"
+  },
+  {
+   "name": "Love Egoist (Hatori's separate short stories, collected in vols 2, 4, 7, 9)",
+   "count": 4,
+   "note": "a different work bundled in the volumes, never Ouran chapters",
+   "source": "en-WP list: v2 'Love Egoist story 1: \"Romantic Egoist\"', v4 story 2, v7 story 3 'Please Please Me', v9 'Love Egoist 4: \"Love or Dream?\"'"
+  },
+  {
+   "name": "特別編 (60-page special, LaLa 2011年3月号), collected in vol 18",
+   "count": 1,
+   "source": "ja-WP 概要: 「本誌である『LaLa』2011年3月号に、「特別編」として60ページの読み切りが掲載された（こちらは、最終巻に収録されている）」; Hakusensha vol 18: 「特別編も収録!!」; ouran.fandom Epilogue: 'Volume 18 Extra Chapter'. en-WP's vol 18 ChapterList does not list it."
+  },
+  {
+   "name": "Post-ending omake in LaLa Special issues and a LaLa Special 6-page 書き下ろし (uncollected), plus a 16-page 特別編 in LaLa 2011年9月号/10月号 for the drama",
+   "count": "at least 4 LaLa Special pieces per ouran.fandom; exact total not settled",
+   "source": "ja-WP 概要: 「6ページの書き下ろし…（ただし、この書き下ろし分は現在のところ単行本未収録）」 and 「『LaLa』2011年9月号・10月号と連続して関連記事や16ページの「特別編」が掲載され」; ouran.fandom Epilogue: 'goes on to produce four additional publications that serve as the epilogue to the main storyline'"
+  }
+ ],
+ "why_catalogs_differ": [
+  {
+   "status": "inferred",
+   "text": "AniList 97 = 83 main chapters + 10 Ouran extra episodes + 4 Love Egoist stories, exactly the units en-WP's volume lists print for vols 1-18. The sum matches to the unit; AniList publishes no per-chapter list, so this is arithmetic, not a read of AniList's basis. (Adding the vol-18 特別編 would give 98, so the match depends on en-WP's list, which omits it.)"
+  },
+  {
+   "status": "found",
+   "text": "MangaUpdates 83 is its latest_chapter field = 83 (status '18 Volumes (Complete)'), which equals the last numbered chapter."
+  },
+  {
+   "status": "found",
+   "text": "MangaDex (cross-check only) aggregate: 108 units, integers 1-83 plus 25 decimal sort keys (3.5 ... 83.1-83.5) for extras and omake: the extras exist in at least one more catalog and are counted differently there."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ja.wikipedia 桜蘭高校ホスト部 (API parse)",
+   "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E6%A1%9C%E8%98%AD%E9%AB%98%E6%A0%A1%E3%83%9B%E3%82%B9%E3%83%88%E9%83%A8&prop=wikitext&format=json&formatversion=2",
+   "quote": "| 開始号 = 2002年9月号 | 終了号 = 2010年11月号 | 巻数 = 全18巻; 2011年4月に、本編最終巻となる18巻が刊行された",
+   "read": "2026-12-15",
+   "tier": "primary reference"
+  },
+  {
+   "name": "Hakusensha, 桜蘭高校ホスト部 18 (publisher)",
+   "url": "https://www.hakusensha.co.jp/comicslist/44721/",
+   "quote": "■発売日： 2011.04.05 … 感動＆爆笑必至の最終巻！特別編も収録!!",
+   "read": "2026-12-15",
+   "tier": "publisher; no chapter numbers on the page"
+  },
+  {
+   "name": "en.wikipedia List of Ouran High School Host Club chapters (API parse)",
+   "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Ouran_High_School_Host_Club_chapters&prop=wikitext&format=json&formatversion=2&redirects=1",
+   "quote": "| VolumeNumber = 18 … | ChapterList = * Chapters 80–83; lead: 'The untitled chapters have been collected in eighteen tankōbon volumes'",
+   "read": "2026-12-15",
+   "tier": "English-edition list"
+  },
+  {
+   "name": "ouran.fandom.com Chapter 83 and Epilogue (MediaWiki API)",
+   "url": "https://ouran.fandom.com/api.php?action=query&titles=Epilogue%7CChapter%2083%7CChapter%2084&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",
+   "quote": "Chapter 83: '|number = 83 … |next = [[Epilogue]]'; Chapter 84: missing; Epilogue: 'Immediately following [[Chapter 83]], [[Bisco Hatori]] presents an extra chapter, then goes on to produce four additional publications that serve as the epilogue to the main storyline.'",
+   "read": "2026-12-15",
+   "tier": "fan wiki, separate editorship"
+  },
+  {
+   "name": "MangaUpdates series 71865329587 (API)",
+   "url": "https://api.mangaupdates.com/v1/series/71865329587",
+   "quote": "latest_chapter 83; status '18 Volumes (Complete)'",
+   "read": "2026-12-15",
+   "tier": "record in dispute"
+  },
+  {
+   "name": "AniList Media 30030 (GraphQL)",
+   "url": "https://anilist.co/manga/30030",
+   "quote": "chapters 97, volumes 18, status FINISHED, endDate 2010-09-24",
+   "read": "2026-12-15",
+   "tier": "record in dispute"
+  },
+  {
+   "name": "MangaDex aggregate 661a792b-6729-4f54-af20-4108db55ccf4",
+   "url": "https://api.mangadex.org/manga/661a792b-6729-4f54-af20-4108db55ccf4/aggregate",
+   "quote": "lastChapter 83.5; 108 units, decimals 3.5 … 83.1-83.5",
+   "read": "2026-12-15",
+   "tier": "cross-check only (scanlator sort keys)"
+  },
+  {
+   "name": "Web search result for comic.k-manga.jp (not fetched)",
+   "url": "https://comic.k-manga.jp/title/12261/pv",
+   "quote": "the search summary reported '18巻 完結/209話 完結'",
+   "read": "2026-12-15",
+   "tier": "cross-check only; a digital storefront's re-cut unit count, never a serialization number; not used"
+  }
+ ],
+ "could_not_reach": [
+  {
+   "page": "https://natalie.mu/comic/news/38096",
+   "what": "HTTP 405, 'Human Verification … solving a CAPTCHA puzzle'",
+   "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E6%A1%9C%E8%98%AD%E9%AB%98%E6%A0%A1%E3%83%9B%E3%82%B9%E3%83%88%E9%83%A8&prop=wikitext&format=json&formatversion=2",
+   "note": "not tried another way; only its headline (quoted by ja-WP) is used, and the end date rests on ja-WP's 終了号 plus AniList"
+  }
+ ],
+ "repairs": [
+  {
+   "field": "total chapters (manga total for the series)",
+   "old": 97,
+   "new": 83,
+   "evidence": "en-WP vol 18 = Chapters 80-83; ouran.fandom Chapter 83 → next Epilogue, no Chapter 84; MangaUpdates latest_chapter 83; 97 is consistent with 83 + 14 extra units (inferred)",
+   "note": "a proposal for the curator; the catalog's mechanism (an override vs the MU figure) is the apply's call"
+  }
+ ],
+ "flags_for_sean": [
+  "The Japanese printed chapter label was not read directly (Hakusensha's page prints none); 83 rests on the English-edition numbering, two wikis, and MU."
+ ]
+}

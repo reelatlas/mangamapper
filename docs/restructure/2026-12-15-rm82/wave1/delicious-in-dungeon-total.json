@@ -1,0 +1,79 @@
+{
+  "series": "delicious-in-dungeon",
+  "question": "RM82: the finished manga's chapter total by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "answer": 97,
+  "confidence": "high",
+  "stored": { "total": 111, "source": "AniList manga 86082 (chapters: 111, volumes: 14, endDate 2023-09-15, read 2026-12-15)" },
+  "disputed_record": { "mangaupdates": 97, "detail": "MU series 19088665446: status '14 Volumes (Complete)', latest_chapter 97, completed true (API read 2026-12-15)" },
+  "which_stored_figure_is_the_main_story_count": "MangaUpdates' 97. AniList's 111 is not the publisher's count.",
+  "main_serialization": {
+    "last_numbered_chapter": 97,
+    "last_chapter_title": "第97話「ダンジョン飯」 (en-WP: \"97. Delicious in Dungeon\"), in volume 14",
+    "magazine": "Harta (KADOKAWA), volume 11 to volume 107",
+    "ended": "2023-09-15 (Harta volume 107)",
+    "volumes": 14,
+    "final_volume": "vol 14, 2023-12-15, ISBN 978-4-04-737740-0 (vol 13 released the same day)"
+  },
+  "extras": [
+    { "name": "モンスターよもやま話 1-14 (Miscellaneous Monster Tales)", "count": 14, "where": "one per volume, after the volume's last chapter", "numbered": false, "note": "en-WP prints each as 'Bonus.' with no chapter number" },
+    { "name": "Volume 14's newly drawn 10-page manga", "count": 1, "where": "vol 14", "numbered": false, "note": "KADOKAWA's product page; it is not given a chapter number on any source read" },
+    { "name": "ダンジョン飯 ワールドガイド 冒険者バイブル (and its 完全版)", "count": null, "where": "a separate guidebook", "numbered": false, "note": "a separate book with its own MU entry (64558810039), not part of the chapter run" }
+  ],
+  "why_catalogs_differ": {
+    "status": "inferred",
+    "reason": "97 numbered chapters + 14 unnumbered 'Miscellaneous Monster Tales' bonuses (one per volume) = 111, exactly AniList's figure. AniList does not say what it counts, so the cause is a match of numbers, not a statement."
+  },
+  "sources": [
+    {
+      "name": "ja.wikipedia ダンジョン飯 (infobox), MediaWiki API",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%83%80%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%B3%E9%A3%AF&prop=wikitext&format=json&formatversion=2",
+      "quote": "| 開始号 = volume11 / | 終了号 = volume107 / | 開始日 = 2014年2月15日 / | 終了日 = 2023年9月15日 / | 巻数 = 全14巻 / | 話数 = 全97話",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia List of Delicious in Dungeon chapters, MediaWiki API (a separate editorship)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Delicious_in_Dungeon_chapters&prop=wikitext&format=json&formatversion=2",
+      "quote": "vol 14: \"* 92. {{Nihongo|\\\"The Island\\\"|島|Shima}}\" ... \"* 97. {{Nihongo|\\\"Delicious in Dungeon\\\"|ダンジョン飯|Danjon Meshi}}\" / \"* Bonus. {{Nihongo|\\\"Miscellaneous Monster Tales -14-\\\"|モンスターよもやま話14|...}}\". Parsed: 97 numbered chapters, 1-97 with none missing; 14 'Bonus.' entries, one per volume.",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "KADOKAWA product page, ダンジョン飯 14巻 (publisher)",
+      "url": "https://www.kadokawa.co.jp/product/322308000857/",
+      "quote": "発売日： 2023年12月15日 ... ページ数： 192 ... 九井諒子描き下ろし漫画、１０ページ収録の最終巻。",
+      "note": "The publisher's page confirms the final volume and a 10-page extra; it prints no chapter number or chapter count.",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Dengeki Online, news report of the ending (published 2023-09-13 16:57, the page's own 公開日時)",
+      "url": "https://dengekionline.com/articles/202191/",
+      "quote": "【9月15日発売】ハルタ107号 〇最終回『ダンジョン飯』九井諒子 冒険の終着点を見届けよう。",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "MangaUpdates API series record (a record in dispute)",
+      "url": "https://api.mangaupdates.com/v1/series/19088665446",
+      "quote": "status: '14 Volumes (Complete)', latest_chapter: 97, completed: True",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL, Media 86082 (the record in dispute)",
+      "url": "https://graphql.anilist.co (query Media(id:86082){chapters volumes status endDate})",
+      "quote": "\"chapters\":111,\"volumes\":14,\"status\":\"FINISHED\",\"endDate\":{\"year\":2023,\"month\":9,\"day\":15}",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "A web-search summary (not cited) agreed: Harta 107 (2023-09-15) carried the final chapter.",
+    "MangaDex (peek only, not cited): the main entry's lastChapter 97, lastVolume 14; its feed holds only 4 chapters (licensed), so it shows nothing about the bonuses."
+  ],
+  "independence_note": "ja-WP and en-WP are two editorships; MU's 97 comes from release records, a third lineage. No publisher page read prints the number 97 itself: KADOKAWA's page confirms the volume and the extra but not the count.",
+  "repairs": [
+    { "field": "series total chapters (stored from AniList)", "old": 111, "new": 97, "evidence": "ja-WP 話数 = 全97話; en-WP's chapter list numbers 1-97 with 14 unnumbered bonuses; MU latest_chapter 97. 111 = 97 + 14 bonuses (inferred)." }
+  ],
+  "could_not_reach": [],
+  "not_checked": [
+    "Yen Press's volume 14 page (not fetched; the English edition is not needed for the number)",
+    "A scan of volume 14's printed table of contents (not available to read)"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+ "series": "kimi-ni-todoke",
+ "work": "君に届け (Kimi ni Todoke: From Me to You), Karuho Shiina; Bessatsu Margaret, Shueisha; マーガレットコミックス. AniList MANGA 33378; MangaUpdates series_id 1613386561",
+ "question": "Publisher's main-story chapter total (stored 127 from AniList vs MangaUpdates 112), extras, end date, volumes.",
+ "read_date": "2026-12-15",
+ "answer": 123,
+ "answer_basis": "The main serialization's last numbered chapter is 123 (「全123話」), with a chapter 0 'Prologue' at the head of vol 1, so 124 installments numbered 0-123. Neither stored figure is the publisher's count: 127 overcounts and 112 is a MangaUpdates release-record figure.",
+ "confidence": "high on 123 as the last numbered chapter (ja-WP's infobox, en-WP's Viz-titled volume list and kiminitodoke.fandom agree; MangaDex cross-check agrees); the Shueisha volume page was unreachable, so no publisher primary was read",
+ "stored_figure_verdict": {
+  "anilist_127": "not the publisher's count",
+  "mangaupdates_112": "not the publisher's count (a release-record figure, not a total)"
+ },
+ "ended": {
+  "answer": "Final chapter in Bessatsu Margaret 2017年12月号, on sale 2017-11-13 (serialization 2006年1月号, 2005-12-13, to 2017年12月号).",
+  "confidence": "high",
+  "evidence": [
+   "ja-WP infobox: 「開始号 = 2006年1月号」「終了号 = 2017年12月号」「開始日 = 2005年12月13日」「終了日 = 2017年11月13日」",
+   "ANN 2017-10-12: 'Kimi ni Todoke manga will end in the next issue on November 13. The manga will appear on the issue's cover and the final chapter will have color opening pages.'",
+   "AniList endDate 2017-11-13 (record in dispute, consistent)"
+  ]
+ },
+ "volumes": {
+  "answer": 30,
+  "final": "Vol 30, 2018-03-23, ISBN 978-4-08-844007-1",
+  "evidence": [
+   "ja-WP infobox 「巻数 = 全30巻」; 書誌情報: 「2018年3月23日発売」 for vol 30",
+   "en-WP vol 30 OriginalRelDate March 23, 2018",
+   "kiminitodoke.fandom Volume 30: 'is the thirtieth and final volume of the main series', Japanese release 23 March 2018",
+   "MangaUpdates status '30 Volumes (Complete)'"
+  ]
+ },
+ "extras": [
+  {
+   "name": "Chapter 0 'Prologue' (vol 1)",
+   "count": 1,
+   "source": "en-WP vol 1 ChapterList: '* 0. \"Prologue\" * 1. \"Seat Change\" * 2. \"After School\" * 3. \"Smile\"'; MangaDex aggregate starts at 0. A numbered chapter, not an extra, but it makes 124 installments, not 123."
+  },
+  {
+   "name": "君に届け 番外編〜運命の人〜 (Soulmate), a separate side-story run",
+   "count": "12 episodes (+ a 'Bonus Episode' per the Viz contents), 3 volumes, Bessatsu Margaret 2018年5月号 to 2022年6月号, ended 2022-05-13",
+   "source": "ja-WP second infobox: 「タイトル = 君に届け 番外編〜運命の人〜 … 開始号 = 2018年5月号 | 終了号 = 2022年6月号 … 終了日 = 2022年5月13日 … 巻数 = 全3巻 | 話数 = 全12話」; en-WP Soulmate vol 3: '* Episode 9 * Episode 10 * Episode 11 * Final Episode * Bonus Episode'; MangaUpdates lists it as a separate 'Side Story' entry"
+  },
+  {
+   "name": "Original 2005 one-shot (Bessatsu Margaret 2005年9月号)",
+   "count": 1,
+   "source": "ja-WP 概要: 「『CRAZY FOR YOU』の単行本最終巻（第6巻）に収録するために読み切り作品として執筆され、『別冊マーガレット』2005年9月号に掲載された」; where it is collected was not established"
+  },
+  {
+   "name": "MangaDex decimal units (cross-check)",
+   "count": 5,
+   "source": "0.5, 33.5, 75.1, 91.5, 123.5: scanlator sort keys for unnumbered extras, never printed numbers"
+  }
+ ],
+ "why_catalogs_differ": [
+  {
+   "status": "found",
+   "text": "MangaUpdates 112 is its latest_chapter field (derived from its latest-dated release records); its status text '30 Volumes (Complete)' carries no chapter count. 112 is the opening chapter of vol 28 (en-WP: vol 28 = 112-115), so the field is not a total."
+  },
+  {
+   "status": "not found",
+   "text": "AniList 127: AniList publishes no per-chapter list. 127 is 3 more than the 124 installments 0-123 and 4 more than 123; it matches neither the main story plus the 12-episode 番外編 (136) nor MangaDex's 129 units. Its basis cannot be settled from what I read."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ja.wikipedia 君に届け (API parse)",
+   "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E5%90%9B%E3%81%AB%E5%B1%8A%E3%81%91&prop=wikitext&format=json&formatversion=2",
+   "quote": "| 終了号 = 2017年12月号 | 開始日 = 2005年12月13日 | 終了日 = 2017年11月13日 … | 巻数 = 全30巻 | 話数 = 全123話",
+   "read": "2026-12-15",
+   "tier": "primary reference (its 全123話 cites Comic Natalie 256495, which I could not reach)"
+  },
+  {
+   "name": "en.wikipedia List of Kimi ni Todoke chapters (API parse)",
+   "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Kimi_ni_Todoke_chapters&prop=wikitext&format=json&formatversion=2&redirects=1",
+   "quote": "| VolumeNumber = 30 … | ChapterList = <!-- titles from Viz Media ---> * 120. \"Departure\" * 121. \"New Life\" * 122. \"The Same Feeling\" * 123. \"From Me To You\"",
+   "read": "2026-12-15",
+   "tier": "English-edition list"
+  },
+  {
+   "name": "kiminitodoke.fandom.com Kimi ni Todoke Manga Volume 30 (MediaWiki API)",
+   "url": "https://kiminitodoke.fandom.com/api.php?action=query&titles=Kimi%20ni%20Todoke%20Manga%20Volume%2030&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2",
+   "quote": "'is the thirtieth and final volume of the main series'; contents: Chapter 120 - Departure, Chapter 121 - New Life, Chapter 122 - The Same Feeling, Chapter 123 - From Me to You; |next = Unmei no Hito Manga Volume 01",
+   "read": "2026-12-15",
+   "tier": "fan wiki, separate editorship"
+  },
+  {
+   "name": "Anime News Network, 'Kimi ni Todoke Manga Ends in November' (posted 2017-10-12)",
+   "url": "https://www.animenewsnetwork.com/news/2017-10-12/kimi-ni-todoke-manga-ends-in-november/.122574",
+   "quote": "Karuho Shiina 's Kimi ni Todoke manga will end in the next issue on November 13",
+   "read": "2026-12-15",
+   "tier": "news report of the ending"
+  },
+  {
+   "name": "MangaUpdates series 1613386561 (API)",
+   "url": "https://api.mangaupdates.com/v1/series/1613386561",
+   "quote": "latest_chapter 112; status '30 Volumes (Complete)'; related 'Side Story' Kimi ni Todoke Bangai-hen - Unmei no hito",
+   "read": "2026-12-15",
+   "tier": "record in dispute"
+  },
+  {
+   "name": "AniList Media 33378 (GraphQL)",
+   "url": "https://anilist.co/manga/33378",
+   "quote": "chapters 127, volumes 30, status FINISHED, endDate 2017-11-13",
+   "read": "2026-12-15",
+   "tier": "record in dispute"
+  },
+  {
+   "name": "MangaDex aggregate b3b6fa42-08df-4663-b827-caaa49c7ccbf",
+   "url": "https://api.mangadex.org/manga/b3b6fa42-08df-4663-b827-caaa49c7ccbf/aggregate",
+   "quote": "lastChapter 123, lastVolume 30; 129 units: 0-123 plus 0.5, 33.5, 75.1, 91.5, 123.5",
+   "read": "2026-12-15",
+   "tier": "cross-check only"
+  }
+ ],
+ "could_not_reach": [
+  {
+   "page": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-844007-1",
+   "what": "HTTP 503 maintenance notice: 「このページは、メンテナンス中のため、現在ご利用いただけません。…再開は、12月中旬を予定しております。」",
+   "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E5%90%9B%E3%81%AB%E5%B1%8A%E3%81%91&prop=wikitext&format=json&formatversion=2",
+   "note": "the publisher's vol 30 page; not tried another way. A re-read after the maintenance could add the publisher's own primary"
+  },
+  {
+   "page": "https://natalie.mu/comic/news/256495",
+   "what": "HTTP 405, 'Human Verification … solving a CAPTCHA puzzle'",
+   "page_before": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E5%90%9B%E3%81%AB%E5%B1%8A%E3%81%91&prop=wikitext&format=json&formatversion=2",
+   "note": "ja-WP's citation for the end date and 全123話; not tried another way"
+  }
+ ],
+ "repairs": [
+  {
+   "field": "total chapters (manga total for the series)",
+   "old": 127,
+   "new": 123,
+   "evidence": "ja-WP 全123話; en-WP vol 30 = 120-123; kiminitodoke.fandom vol 30 = Chapters 120-123; MangaDex lastChapter 123 (cross-check)",
+   "note": "chapter 0 (Prologue) exists, so 124 installments; 'runs to chapter 123' is the true statement. The mechanism is the apply's call"
+  }
+ ],
+ "flags_for_sean": [
+  "No publisher primary was readable (Shueisha in maintenance until mid-December); 123 rests on ja-WP, en-WP, and the fandom, with MangaDex as a cross-check.",
+  "AniList's 127 has no basis I could find."
+ ]
+}

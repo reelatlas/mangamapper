@@ -1,0 +1,92 @@
+{
+  "series": "btooom",
+  "question": "RM82: the finished manga's chapter total by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "answer": "cannot be settled",
+  "confidence": "low",
+  "stored": { "total": 125, "source": "AniList manga 50593 (chapters: 125, volumes: 27, endDate 2018-08-09, read 2026-12-15)" },
+  "disputed_record": { "mangaupdates": 104, "detail": "MU series 71848480938: status '26 Volumes + 1 Dark Ending Volume (Complete)', latest_chapter 104, completed true (API read 2026-12-15)" },
+  "which_stored_figure_is_the_main_story_count": "Neither is proven. MangaUpdates' 104 is NOT a total: it is the highest chapter a scanlation group released, in volume 22 (found). AniList's 125 has no source I could read, either for or against it.",
+  "main_serialization": {
+    "last_numbered_chapter": "not found on any publisher, wiki or licensor source read",
+    "magazines": "Weekly Comic Bunch 2009 #29 (2009-06-19) to 2010 #39 (2010-08-27, the magazine's last issue); then Monthly Comic @Bunch, 2011 Mar issue (2011-01-21) to 2018 May issue",
+    "ended": "The Light ending's last chapter: Monthly Comic @Bunch May 2018 issue, on sale March 2018 (ANN; ja-WP). The Dark ending: a short run in B Bunch from June 2018 (ANN). Both final volumes went on sale 2018-08-09 (Shinchosha).",
+    "volumes": "26 numbered volumes in 27 books. Shinchosha numbers vol 26 twice: 'BTOOOM！ Light 友情編 26巻' (ISBN 978-4-10-772109-9, 258 pp) and 'BTOOOM！ Dark 真実編 26巻' (ISBN 978-4-10-772110-5, 306 pp). AniList's 27 counts books; ja-WP and Shinchosha say 全26巻.",
+    "two_endings_numbering": "Not found. ANN says the story branches at a choice: the Light ending ran in the magazine's main serialization (Feb to May 2018 issues), the Dark ending in B Bunch. I found no source that gives the two endings' chapter numbers (whether they share numbers after the branch, or the Dark chapters continue after the Light ones)."
+  },
+  "extras": [
+    { "name": "BTOOOM! ~ANOTHER SIDE EPISODE HIMIKO~", "count": "3 parts at least (ja-WP cites 第1話-第3話)", "where": "a web serial on Comic @Bunch's site, collected in vol 5", "numbered": "its own 第N話, separate from the main run", "note": "a candidate for one catalog counting it and another not; not proven to be in AniList's 125" },
+    { "name": "The Dark 真実編 ending chapters", "count": "unknown", "where": "B Bunch from June 2018; vol 26 Dark", "numbered": "unknown", "note": "an alternate ending a catalog could add to or leave out of a total" },
+    { "name": "BTOOOM! U-18 (spin-off, art by Hiroki Ito)", "count": 48, "where": "Monthly Comic Bunch 2018 Jun issue to 2023 Feb issue, 6 volumes", "numbered": "its own space", "note": "a separate work with its own MU entry (60230672351); not part of this total" }
+  ],
+  "why_catalogs_differ": {
+    "status": "found (for MangaUpdates) / not found (for AniList)",
+    "reason": "MU's latest_chapter 104 is its highest release record: 'Btooom!' vol 22, chapter 104, Sawhorse Uploads, release_date 2019-07-09 (103 on 2019-07-05, 102 on 2019-06-22, vol 21 = 98-101, vol 20 = 97). The scanlation stopped in volume 22 of 26, so 104 is a floor, not a total. Why AniList prints 125 was not found; one reading I could not test: about four or five chapters per monthly-era volume from vol 22 on would put the end of one ending near 125, but that is arithmetic, not evidence, and it is not a finding."
+  },
+  "sources": [
+    {
+      "name": "ja.wikipedia BTOOOM! (infobox and 書誌情報), MediaWiki API",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=BTOOOM!&prop=wikitext&format=json&formatversion=2",
+      "quote": "| 開始号 = 2009年29号 | 終了号 = 2010年39号<br />（週刊コミックバンチ）<br />2011年3月号 - 2018年5月号<br />（月刊コミック@バンチ） | 巻数 = 全26巻 ... *# 2018年8月9日発売、{{ISBN|978-4-10-772109-9}}（Light友情編） / {{ISBN|978-4-10-772110-5}}（Dark真実編）",
+      "note": "The main work's infobox has no 話数 field (the U-18 infobox does: 全48話).",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Shinchosha, BTOOOM！ Light 友情編 26巻 (publisher)",
+      "url": "https://www.shinchosha.co.jp/book/772109/",
+      "quote": "発売日：2018/08/09 ... 堂々完結！ 友情編か真実編か、結末を選ぶのはあなた!! ... 頁数 258ページ ISBN 978-4-10-772109-9",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Shinchosha, BTOOOM！ Dark 真実編 26巻 (publisher)",
+      "url": "https://www.shinchosha.co.jp/book/772110/",
+      "quote": "発売日：2018/08/09 ... 坂本が織田との決闘を選んだ世界を描く、Dark真実編。... 頁数 306ページ ISBN 978-4-10-772110-5",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Shinchosha, BTOOOM！ 25巻 (publisher)",
+      "url": "https://www.shinchosha.co.jp/book/772051/",
+      "quote": "発売日：2018/02/09 ... 示される二つの選択肢……。次巻、完結!!",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'Btooom! Manga Gets 2 Endings, 2 Final Volumes' (dated 2018-02-09 in its URL; the page's <time> tag printed the fetch time, so the URL date is the date given)",
+      "url": "https://www.animenewsnetwork.com/news/2018-02-09/junya-inoue-btooom-manga-gets-2-endings-2-final-volumes/.127572",
+      "quote": "The \"Light\" ending is already being serialized as part of the manga's main serialization in Shinchosha's Monthly Comic @Bunch magazine starting from the February issue last December, and ending in the May issue in March. The \"Dark\" ending will have a short serialization in Shinchosha's B Bunch magazine starting in June.",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "MangaUpdates API, release records (a record in dispute)",
+      "url": "https://api.mangaupdates.com/v1/releases/search (search 71848480938, search_type series)",
+      "quote": "total_hits 109; highest: volume 22, chapter 104, Sawhorse Uploads, release_date 2019-07-09",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "MangaUpdates API series record",
+      "url": "https://api.mangaupdates.com/v1/series/71848480938",
+      "quote": "status: '26 Volumes + 1 Dark Ending Volume (Complete)', latest_chapter: 104; anime: start 'Vol 1, Chap 1', end 'Vol 9, Chap 50'",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL, Media 50593 (the record in dispute)",
+      "url": "https://graphql.anilist.co (query Media(id:50593){chapters volumes status endDate})",
+      "quote": "\"chapters\":125,\"volumes\":27,\"status\":\"FINISHED\",\"endDate\":{\"year\":2018,\"month\":8,\"day\":9}",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "en-WP 'Btooom!' (API): 26 volumes; 'An anime adaptation covering the first 50 chapters'; its volume list has no chapter lists.",
+    "mechacomic.jp/books/103357 (through a web-search summary only, not fetched): '全301話', Light 276-287, Dark 288-301. These are a storefront's sales units, not serialization numbers (the storefront re-cut trap); never a chapter number."
+  ],
+  "repairs": [],
+  "repair_note": "None proposed. The stored 125 is not proven wrong; it is not proven right either. Hold it, and say on the series that MU's 104 is a scanlation floor in vol 22.",
+  "could_not_reach": [
+    { "page_before": "the web-search results for '月刊コミック@バンチ 2018年5月号 BTOOOM! 最終回 話'", "refused": "https://natalie.mu/comic/news/262147", "response": "HTTP 405", "lost": "Comic Natalie's notice that BTOOOM! ends in spring 2018 (its wording, date and any chapter count)" },
+    { "page_before": "the same web-search results", "refused": "https://www.cmoa.jp/title/125147/", "response": "HTTP 503", "lost": "the storefront page for the Monthly Comic @Bunch May 2018 issue (its contents line might name the final chapter's number)" }
+  ],
+  "what_would_settle_it": [
+    "Vol 26's printed table of contents (both editions) or a scan of the final chapter's title page with its 第N話",
+    "A publisher's per-chapter list (a Shinchosha or Comic Bunch web reader listing the run's 第N話)",
+    "Yen Press's vol 26 Light and Dark tables of contents"
+  ]
+}

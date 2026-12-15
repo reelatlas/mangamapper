@@ -1,0 +1,131 @@
+{
+  "series": "the-seven-deadly-sins",
+  "work": "七つの大罪 (Nanatsu no Taizai / The Seven Deadly Sins), Nakaba Suzuki; Weekly Shonen Magazine, Kodansha; Kodansha Comics. AniList MANGA 74485; MangaUpdates series_id 62758791984",
+  "question": "Publisher's main-story chapter total (stored 367 from AniList vs MangaUpdates 346), the extras, the end date, the volume count, and why the catalogs differ.",
+  "read_date": "2026-12-15",
+  "answers": {
+    "chapters": {
+      "answer": 346,
+      "basis": "Main serialization numbered 第1話 to 第346話; ch 346 「あの空のように」 is the last chapter of vol 41, the final volume.",
+      "confidence": "high",
+      "evidence": [
+        "ja-WP infobox (API wikitext): 「| 開始号 = 2012年45号 | 終了号 = 2020年17号 | 巻数 = 全41巻 | 話数 = 全346話」",
+        "en-WP 'List of The Seven Deadly Sins chapters' (API wikitext, a separate editorship): vol 41 (May 15, 2020) lists *338. 「誕生」 through *346. {{nihongo|\"Like That Sky\"|あの空のように|Ano Sora no Yō ni}}. Over the whole list the numbered items run 1 to 346 with no gap and no duplicate number.",
+        "Kodansha's own vol 41 page (publisher): 初出 「『週刊少年マガジン』２０２０年第７号、第８号、第１０号～第１２号、第１４号～第１７号」 = nine issues, which matches nine chapters 338-346 and ends on the final issue No. 17; the blurb closes 「〈罪〉作り七人を巡る大冒険叙事詩、完結!!」",
+        "MangaUpdates (record in dispute): latest_chapter 346; anime coverage segment 'Vol 41, Chap 346 (S4)'"
+      ]
+    },
+    "extras": {
+      "answer": "Yes. Unnumbered extras exist in two places. (1) Inside the 41 volumes: en-WP's list carries 24 unnumbered items labeled 'Bonus Chapter', 'Side Story', 'Bonus Story' or 'Extra Story' (e.g. vol 24's 'Extra Story. 大罪 Vacation', the 'Extra Story. 妹よ' after ch 302). (2) Separate books: 『七つの大罪 番外編集 ＜原罪＞』 (KC Deluxe, 2018-07-17) collects six works: エジンバラの吸血鬼 前編・中編・後編 (Blu-ray/DVD bonuses), 番外編／キケンなお使い (なかよし 2014年11月号), キャラクター人気投票結果発表漫画 (WSM 2015年第12号), 読み切り版「七つの大罪」 (WSM 2011年第52号, the pilot one-shot). 『七つの大罪 外伝集 ＜罪実＞』 (2020-02-17) also exists (ja-WP); its contents were not read. ja-WP also records a post-finale one-shot (「本編最終回後の読み切り」, the Lancelot story). None of these carry a mainline number (N35: facts, never numbers).",
+      "confidence": "high that the extras exist and are unnumbered; the exact count depends on which catalog you ask (24 in en-WP's volume list; 6 in 原罪; 罪実 not read)"
+    },
+    "ended": {
+      "answer": "Yes. The final chapter ran in Weekly Shonen Magazine 2020 No. 17, on sale 2020-03-25.",
+      "confidence": "high",
+      "evidence": [
+        "MANTANWEB (datePublished 2020-03-25T00:00:00+09:00): 「鈴木央（なかば）さんの人気マンガ「 七つの大罪 」が、3月25日発売の連載誌「週刊少年マガジン」（講談社）第17号で最終回を迎え、約8年の連載に幕を下ろした。」",
+        "ja-WP: 「2012年45号から2020年17号まで連載された」",
+        "AniList endDate 2020-03-25 (agrees)"
+      ]
+    },
+    "volumes": {
+      "answer": 41,
+      "final_release": "2020-05-15 (Kodansha vol 41 page: 「発売日 2020年05月15日 ISBN 9784065186855」)",
+      "confidence": "high",
+      "evidence": [
+        "MANTANWEB 2020-03-25: 「コミックスが第40巻まで発売されており、累計発行部数は3700万部以上。最終41巻が5月15日に発売される。」",
+        "ja-WP: 「巻数 = 全41巻」",
+        "MangaUpdates status: '41 Volumes (Complete)'"
+      ]
+    },
+    "why_367_vs_346": {
+      "answer": "Not found. AniList does not publish where 367 comes from.",
+      "inferred": "AniList's 367 is 21 above the publisher's 346, which fits a unit count that adds some of the unnumbered extras (en-WP's volume list alone carries 24; the 原罪 collection has 6). The arithmetic does not match any one list exactly, so this is inferred, not found. MangaUpdates' 346 is the publisher's numbering.",
+      "confidence": "low (arithmetic only)"
+    }
+  },
+  "catalog_reading": {
+    "anilist": "status FINISHED, volumes 41, endDate 2020-03-25 all right; chapters 367 is not the publisher's main-story count.",
+    "mangaupdates": "'41 Volumes (Complete)', completed True, latest_chapter 346: matches the publisher."
+  },
+  "proposed_values": {
+    "chapters": 346,
+    "volumes": 41,
+    "ended": "2020-03-25 (Weekly Shonen Magazine 2020 No. 17)"
+  },
+  "repairs": [
+    {
+      "field": "chapters (series total)",
+      "old": 367,
+      "new": 346,
+      "evidence": "ja-WP 全346話; en-WP's list numbers 1-346 contiguously with ch 346 closing vol 41; Kodansha's vol 41 初出 is nine issues ending on WSM 2020 No. 17 (= 338-346); MU latest_chapter 346. Stored 367 is AniList's figure, which counts something beyond the numbered chapters. The stored episode mapping already reaches 346, so the total and the mapping agree after the repair."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Kodansha, 七つの大罪（41） product page (publisher)",
+      "url": "https://www.kodansha.co.jp/comic/products/0000337855",
+      "read": "2026-12-15",
+      "quote": "初出 『週刊少年マガジン』２０２０年第７号、第８号、第１０号～第１２号、第１４号～第１７号 ... 発売日 2020年05月15日 ISBN 9784065186855 ... 〈罪〉作り七人を巡る大冒険叙事詩、完結!!"
+    },
+    {
+      "name": "Kodansha, 七つの大罪 番外編集 ＜原罪＞ product page (publisher)",
+      "url": "https://www.kodansha.co.jp/comic/products/0000313598",
+      "read": "2026-12-15",
+      "quote": "収録作品 ... エジンバラの吸血鬼 前編 ... 中編 ... 後編 ... 番外編／キケンなお使い 初出 『なかよし』２０１４年１１月号 ... キャラクター人気投票結果発表漫画 初出 『週刊少年マガジン』２０１５年第１２号 ... 読み切り版「七つの大罪」 初出 『週刊少年マガジン』２０１１年第５２号"
+    },
+    {
+      "name": "ja.wikipedia 七つの大罪 (漫画) (API wikitext)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E4%B8%83%E3%81%A4%E3%81%AE%E5%A4%A7%E7%BD%AA_(%E6%BC%AB%E7%94%BB)&prop=wikitext&format=json&formatversion=2",
+      "read": "2026-12-15",
+      "quote": "| 開始号 = 2012年45号 | 終了号 = 2020年17号 | 巻数 = 全41巻 | 話数 = 全346話"
+    },
+    {
+      "name": "en.wikipedia List of The Seven Deadly Sins chapters (API wikitext)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_The_Seven_Deadly_Sins_chapters&prop=wikitext&format=json&formatversion=2",
+      "read": "2026-12-15",
+      "quote": "*345. {{nihongo|\"Heirs\"|継がれゆくもの|Tsugareyuku Mono}} *346. {{nihongo|\"Like That Sky\"|あの空のように|Ano Sora no Yō ni}}",
+      "note": "Parsed line-wise: numbered items 1-346, 346 unique numbers, none missing; 24 unnumbered extra items."
+    },
+    {
+      "name": "MANTANWEB, 2020-03-25 (news report of the ending)",
+      "url": "https://mantan-web.jp/article/20200324dog00m200032000c.html",
+      "read": "2026-12-15",
+      "published": "2020-03-25T00:00:00+09:00 (datePublished on the page)",
+      "quote": "3月25日発売の連載誌「週刊少年マガジン」（講談社）第17号で最終回を迎え、約8年の連載に幕を下ろした。 ... 最終41巻が5月15日に発売される。"
+    },
+    {
+      "name": "AniList GraphQL, Media 74485 (record in dispute)",
+      "url": "https://graphql.anilist.co (https://anilist.co/manga/74485)",
+      "read": "2026-12-15",
+      "quote": "\"status\":\"FINISHED\",\"chapters\":367,\"volumes\":41,\"startDate\":{\"year\":2012,\"month\":10,\"day\":10},\"endDate\":{\"year\":2020,\"month\":3,\"day\":25}"
+    },
+    {
+      "name": "MangaUpdates API, series 62758791984 (record in dispute)",
+      "url": "https://api.mangaupdates.com/v1/series/62758791984",
+      "read": "2026-12-15",
+      "quote": "status '41 Volumes (Complete)'; completed True; latest_chapter 346; anime.end 'Vol 13, Chap 103 (S1) / Vol 24, Chap 197 (S2) / Vol 32, Chap 267 (S3) / Vol 41, Chap 346 (S4)'"
+    }
+  ],
+  "unreached": [
+    {
+      "page_before": "https://mantan-web.jp/article/20200324dog00m200032000c.html",
+      "page": "https://kodansha.us/series/the-seven-deadly-sins/",
+      "result": "Refused: HTTP 403 with a 'Just a moment...' bot-check page. Not retried, no other route tried. Nothing in this verdict rests on it."
+    },
+    {
+      "page_before": "https://www.kodansha.co.jp/comic/products/0000337855 (its マガポケ link)",
+      "page": "https://pocket.shonenmagazine.com/title/00002/episode/481",
+      "result": "Reached (HTTP 200), but the episode list loads by script and the page carried no chapter titles to read; it prints 'total_episode_count':620, a platform unit count (Magazine Pocket splits chapters), never a chapter number. Not used."
+    },
+    {
+      "page_before": "ja-WP bibliography (lists it)",
+      "page": "七つの大罪 外伝集 ＜罪実＞ (Kodansha product page)",
+      "result": "Not fetched (budget); its contents are unknown."
+    }
+  ],
+  "process_note": "Every request went out under the plain client name 'research-fetch/1.0'. No refused page was retried.",
+  "flags_for_sean": [
+    "chapters: stored 367 (AniList) vs the publisher's 346. Recommend 346; the stored mapping already ends at 346."
+  ]
+}

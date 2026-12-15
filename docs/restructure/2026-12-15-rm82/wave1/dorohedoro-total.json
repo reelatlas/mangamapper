@@ -1,0 +1,99 @@
+{
+  "series": "dorohedoro",
+  "anilist_manga_id": 31133,
+  "question": "chapter total of the finished manga by the publisher's own numbering",
+  "date_read": "2026-12-15",
+  "protocol_note": "No batch PROTOCOL.md was named in the task; the shape follows the task's own list. No database touched.",
+  "stored": { "chapters_total": 191, "source": "AniList (live read 2026-12-15: chapters 191, volumes 23, FINISHED, end 2018-09-12)" },
+  "answer": {
+    "main_story_last_numbered_chapter": 167,
+    "numbering": "魔の1 ... 魔の167 (en: 'Spells' / 'Curses'); the last is Curse 167 'All-Star Sayonara'",
+    "which_stored_figure_is_the_publishers_count": "167 (MangaUpdates' release record), not AniList's 191",
+    "confidence": "high"
+  },
+  "serialization_end": "2018-09-12 (Monthly Shonen Sunday / ゲッサン 2018年10月号)",
+  "volumes": 23,
+  "extras": {
+    "in_the_23_volumes": 24,
+    "detail": [
+      "One bonus chapter per volume, vols 1-23 (en-WP 'Extra Evil 1' ... 'Extra Evil 23'; the fandom's 'Bonus Curse' entries): 23",
+      "One 'Special Chapter' / 'Special Curse' at the head of vol 23: 「トカゲ男カイマンと魔法の苗」 ('The Lizard Head and the Magic Whistle'): 1"
+    ],
+    "outside_the_volumes": [
+      "A 14-page special chapter in Monthly Shonen Sunday, 2020-02-12 (en-WP lead, citing ANN 2020-02-11 and Comic Natalie 2020-02-12; not read directly)",
+      "A one-shot in ゲッサン 2026年5月号 for the Season 2 anime (ja-WP, citing Comic Natalie 2026-04-11; not read directly)"
+    ],
+    "counted_by": "AniList appears to count the 24 in-volume extras; MangaUpdates and ja-WP's 話数 do not"
+  },
+  "why_the_catalogs_differ": {
+    "status": "inferred",
+    "reason": "167 numbered chapters + 24 in-volume extras (23 bonus + 1 special) = 191, exactly AniList's figure. AniList does not state its composition, so the match is arithmetic, not a statement."
+  },
+  "sources": [
+    {
+      "name": "Shogakukan, ドロヘドロ 23 (publisher's volume page)",
+      "url": "https://www.shogakukan.co.jp/books/09188693",
+      "quoted": "「混沌の物語…完結！これが…ドロヘドロ！」; 「全ての問いに答えが出る、最終巻！！」; 「IKKI→ヒバナ→ゲッサンと引き継がれ、１８年間に及ぶ連載についに幕を下ろした『ドロヘドロ』！！」; hatsubai_date_first 2018-11-11T15:00Z (= 2018-11-12 JST)",
+      "supports": "vol 23 is the final volume (23 volumes); the page prints no chapter numbers",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "ja.wikipedia ドロヘドロ (infobox, via the parse API)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%83%89%E3%83%AD%E3%83%98%E3%83%89%E3%83%AD&prop=wikitext&format=json&formatversion=2",
+      "quoted": "| 終了号 = 2018年10月号 | 終了日 = 2018年9月12日 | 巻数 = 全23巻 | 話数 = 全167話＋特別編",
+      "supports": "167 numbered chapters, end date, 23 volumes",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "en.wikipedia List of Dorohedoro chapters (via the parse API)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Dorohedoro_chapters&prop=wikitext&format=json&formatversion=2",
+      "quoted": "\"The manga finished after eighteen years of publication on September 12, 2018, with its 167th chapter.\"; vol 23 ChapterList: \"* Special Chapter: {{Nihongo|\\\"The Lizard Head and the Magic Whistle\\\"|トカゲ男カイマンと魔法の苗|...}}\", {{Numbered list|start=156 ... start=162}} ending at 167, \"* \\\"Extra Evil 23\\\"\"",
+      "supports": "numbered lists sum to 167 across 23 volumes (parsed line-wise: vol 1 = 1-6 ... vol 23 = 156-167); one 'Extra Evil N' per volume, 1-23; one Special Chapter in vol 23",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "Anime News Network, 'Q Hayashida's Dorohedoro Manga Ends in 3 Chapters' (2018-07-11)",
+      "url": "https://www.animenewsnetwork.com/news/2018-07-11/q-hayashida-dorohedoro-manga-ends-in-3-chapters/.134141",
+      "quoted": "\"If there are no breaks, the manga will end with the 167th chapter on September 12.\"",
+      "supports": "167 as the last chapter (a prospective report; ja-WP and en-WP confirm the end date)",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "dorohedoro.fandom.com Volume 23 and Volumes and Chapters (MediaWiki API)",
+      "url": "https://dorohedoro.fandom.com/api.php?action=parse&page=Volume_23&prop=wikitext&format=json&formatversion=2",
+      "quoted": "Volume 23: \"*[[Bonus Curse 23|Special Curse: The Lizard Head and the Magic Whistle]]\" ... \"*[[Final Chapter|Curse 167: All-Star Sayonara]]\" \"*[[Bonus Curse 24]]\"; the Volumes and Chapters page has 167 'Curse N -' lines (max 167), 23 'Bonus Curse -' lines and 1 'Special Curse' line",
+      "supports": "167 numbered + 24 extras; a differently edited wiki from en-WP (different labels: 'Bonus Curse' vs 'Extra Evil'). Its own numbering folds the Special Curse in as 'Bonus Curse 23' so its bonus pages run to 24",
+      "date_read": "2026-12-15"
+    },
+    {
+      "name": "AniList GraphQL (the record in dispute)",
+      "url": "https://graphql.anilist.co (Media id 31133)",
+      "quoted": "chapters: 191, volumes: 23, status: FINISHED, endDate 2018-09-12",
+      "supports": "the stored value",
+      "date_read": "2026-12-15"
+    }
+  ],
+  "cross_check_only": [
+    "MangaUpdates' release record 167 (from the task; not re-read)"
+  ],
+  "could_not_reach": [
+    {
+      "page_before": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Dorohedoro_chapters&prop=wikitext&format=json&formatversion=2 (which cites it)",
+      "page_refused": "https://natalie.mu/comic/news/299260 (Comic Natalie's report of the ending, 2018-09-12)",
+      "how": "HTTP 405 to a plain client name; not tried another way"
+    }
+  ],
+  "not_found": [
+    "No publisher page prints the chapter numbers (Shogakukan's page carries blurbs only); the 167 rests on ja-WP, en-WP, the fandom and ANN, not on a printed table of contents read here",
+    "shogakukan-comic.jp/book?isbn=9784091886934 answered 200 but carried no contents text"
+  ],
+  "repairs": [
+    {
+      "field": "series chapter total (Dorohedoro)",
+      "old": 191,
+      "new": 167,
+      "evidence": "ja-WP 話数 = 全167話＋特別編; en-WP 'with its 167th chapter'; ANN 'end with the 167th chapter'; fandom index max Curse 167. AniList's 191 = 167 + 24 in-volume extras (inferred).",
+      "note": "Proposed for the curator's ruling; the 24 extras are facts to keep, not numbers in the chapter space"
+    }
+  ]
+}

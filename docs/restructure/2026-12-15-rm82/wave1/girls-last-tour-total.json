@@ -1,0 +1,143 @@
+{
+  "series": "girls-last-tour",
+  "work": "少女終末旅行 (Shoujo Shuumatsu Ryokou / Girls' Last Tour), Tsukumizu; Kurage Bunch (web), Shinchosha; BUNCH COMICS. AniList MANGA 85412; MangaUpdates series_id 65172390077",
+  "question": "Publisher's main-story chapter total (stored 47 from AniList vs a MangaUpdates figure of 39), the extras, the end date, the volume count, and why the catalogs differ.",
+  "read_date": "2026-12-15",
+  "premise_check": "The ask's 'MangaUpdates release record: 39' is MU's latest_chapter field (the chapter of its latest-dated release records, a known trap), not MU's count. MU's own status line reads '6 Volumes (Complete) / 47 Chapters (Complete)', so MU and AniList both say 47.",
+  "answers": {
+    "chapters": {
+      "answer": 42,
+      "answer_scope": "The last numbered installment of the main serialization as the publisher numbers it on its own site. Which number the catalog should store cannot be settled yet: see catalog_space_warning.",
+      "basis": "Kurage Bunch, the publisher's own site, lists the series as 42 numbered episodes, '01 星空' to '42 終末', with no unnumbered extra in the feed.",
+      "confidence": "medium. One primary read (the publisher's own feed, strong), and the two cross-checks that agree (pixiv dictionary: 'It has 42 chapters plus extra chapters'; Moegirl: 全42话(连载版)/47话(单行本)) were seen only as search-result text, never read. The printed tankōbon table of contents was not reached.",
+      "evidence": [
+        "Kurage Bunch RSS for series 10834108156628842498 (publisher): 42 items, '42 終末' first and '01 星空' last; titles match the anime's subtitles (e.g. '27 接続', '28 仲間' = TV ep 12 「接続」「仲間」 in ja-WP's episode list).",
+        "Kurage Bunch episode 1 page (publisher): title 「少女終末旅行 - つくみず / 01 星空 | くらげバンチ」; page data 'series_ongoing':0.",
+        "Search-result text only (cross-check, not read): pixiv 'It has 42 chapters plus extra chapters'; Moegirl '全42话(连载版)/47话(单行本)'."
+      ]
+    },
+    "extras": {
+      "answer": "Yes: the tankōbon carries at least one chapter that is not in the web numbering. 「風呂」 is the third story of vol 1 (a remake of the author's pre-serialization short) and does not appear in the publisher's web list (01 星空, 02 戦争, 03 日記, 04 洗濯 ...). Moegirl's 47 (book) against 42 (web) implies five book-only chapters in all; only 風呂 is confirmed here. Separate works: 『少女終末旅行 公式アンソロジーコミック』 (KADOKAWA, 2 vols, other artists; not the source) and the 2026 prequel 『階層都市断片集』 (Kurage Bunch, from 2026-06-26, its own work).",
+      "confidence": "high for 風呂 (ja-WP plus the publisher's list that lacks it plus a book club reading the tankōbon as 'Chapter 3: 風呂'); low for the count of five (arithmetic from an unread Moegirl line)",
+      "evidence": [
+        "ja-WP: 「原型にあたる短編作品はのちに単行本第1巻の3話目に収録された「風呂」としてリメイクされた」",
+        "WaniKani beginner book club thread, created 2019-03-15 (fan forum, cross-check): 「少女終末旅行 home thread Chapter 3: 風呂 ... Previous Chapter: Chapter 2 Next Chapter: Chapter 4」",
+        "TV ep 2 subtitles 「風呂」「日記」「洗濯」 (ja-WP episode list) against the web's 03 日記 / 04 洗濯"
+      ]
+    },
+    "ended": {
+      "answer": "Yes. The serialization ran 2014-02-21 to 2018-01-12 on Kurage Bunch.",
+      "confidence": "high",
+      "evidence": [
+        "ja-WP: 「『くらげバンチ』（新潮社）において、2014年2月21日 ... から2018年1月12日まで連載された」; infobox 「開始日 = 2014年2月21日 | 終了日 = 2018年1月12日」",
+        "AniList startDate 2014-02-21, endDate 2018-01-12 (agrees)"
+      ]
+    },
+    "volumes": {
+      "answer": 6,
+      "final_release": "2018-03-09 (Shinchosha vol 6 page: 「発売日：2018/03/09」)",
+      "confidence": "high",
+      "evidence": [
+        "Shinchosha vol 6 page (publisher): 「終末世界を生きた少女ふたりの旅路がフィナーレを迎える最終巻！」",
+        "ja-WP: 「巻数 = 全6巻」",
+        "MangaUpdates status: '6 Volumes (Complete)'"
+      ]
+    },
+    "why_47_vs_42": {
+      "answer": "Partly found. Found: the publisher's web numbering ends at 42, and the tankōbon adds at least one chapter (風呂) the web list does not have. Inferred: 47 is the tankōbon's count of chapters (42 + 5 book-only), which is what AniList and MU's status line carry. Not reached: the printed table of contents, so whether the books PRINT numbers to 47 is unknown.",
+      "confidence": "medium on the shape, low on the exact five"
+    }
+  },
+  "catalog_space_warning": "The stored episode mapping reaches chapter 32, and MU's anime segment reads 'Vol 5, Chap 32'. But TV ep 12 adapts 「接続」「仲間」, which are web 27 and 28 on the publisher's own list. So the stored anchors appear to be in a tankōbon count space (+4 by that point), not in the web numbering. This is inferred, not read on the pages. If so, the stored 47 is the total in the SAME space as the anchors, and storing 42 without converting the anchors would mix two spaces (N35). The space has to be settled first.",
+  "catalog_reading": {
+    "anilist": "status FINISHED, volumes 6, dates right; chapters 47 is (inferred) the tankōbon count, not the publisher's web numbering.",
+    "mangaupdates": "status '47 Chapters (Complete)' agrees with AniList; its latest_chapter 39 is a release-record field, not a count."
+  },
+  "proposed_values": {
+    "chapters": "cannot be settled as one stored value yet: 42 in the publisher's web numbering (read); 47 in the tankōbon count (inferred, and apparently the space the stored anchors use)",
+    "volumes": 6,
+    "ended": "2018-01-12"
+  },
+  "repairs": [],
+  "sources": [
+    {
+      "name": "Kurage Bunch series RSS (publisher's own site)",
+      "url": "https://kuragebunch.com/rss/series/10834108156628842498",
+      "read": "2026-12-15",
+      "quote": "42 items: '42 終末', '41 沈黙', '40 睡眠', '39 喪失' ... '28 仲間', '27 接続' ... '04 洗濯', '03 日記', '02 戦争', '01 星空'"
+    },
+    {
+      "name": "Kurage Bunch, episode 01 page (publisher)",
+      "url": "https://kuragebunch.com/episode/10834108156628843815",
+      "read": "2026-12-15",
+      "quote": "少女終末旅行 - つくみず / 01 星空 | くらげバンチ; 'series_ongoing':0; 'series_id':'10834108156628842498'"
+    },
+    {
+      "name": "Shinchosha, 少女終末旅行 6巻 (publisher)",
+      "url": "https://www.shinchosha.co.jp/book/772060/",
+      "read": "2026-12-15",
+      "quote": "発売日：2018/03/09 ... 終末世界を生きた少女ふたりの旅路がフィナーレを迎える最終巻！ ... 頁数 160ページ ISBN 978-4-10-772060-3"
+    },
+    {
+      "name": "Shinchosha, 少女終末旅行 1巻 (publisher)",
+      "url": "https://www.shinchosha.co.jp/book/771781/",
+      "read": "2026-12-15",
+      "quote": "発売日：2014/11/08",
+      "note": "No table of contents on the page."
+    },
+    {
+      "name": "ja.wikipedia 少女終末旅行 (API wikitext)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E5%B0%91%E5%A5%B3%E7%B5%82%E6%9C%AB%E6%97%85%E8%A1%8C&prop=wikitext&format=json&formatversion=2",
+      "read": "2026-12-15",
+      "quote": "| 開始日 = 2014年2月21日 | 終了日 = 2018年1月12日 | 巻数 = 全6巻 ... 原型にあたる短編作品はのちに単行本第1巻の3話目に収録された「風呂」としてリメイクされた",
+      "note": "The infobox has no 話数 field."
+    },
+    {
+      "name": "en.wikipedia Girls' Last Tour (API wikitext)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Girls%27_Last_Tour&prop=wikitext&format=json&formatversion=2",
+      "read": "2026-12-15",
+      "quote": "with its chapters collected in six tankōbon volumes",
+      "note": "Its volume list carries dates and ISBNs only, no chapter lists."
+    },
+    {
+      "name": "WaniKani community, 少女終末旅行: Chapter 3 Discussion (fan forum, cross-check only)",
+      "url": "https://community.wanikani.com/t/35635.json",
+      "read": "2026-12-15",
+      "quote": "少女終末旅行 home thread Chapter 3: 風呂 ... Previous Chapter: Chapter 2 Next Chapter: Chapter 4"
+    },
+    {
+      "name": "AniList GraphQL, Media 85412 (record in dispute)",
+      "url": "https://graphql.anilist.co (https://anilist.co/manga/85412)",
+      "read": "2026-12-15",
+      "quote": "\"status\":\"FINISHED\",\"chapters\":47,\"volumes\":6,\"startDate\":{\"year\":2014,\"month\":2,\"day\":21},\"endDate\":{\"year\":2018,\"month\":1,\"day\":12}"
+    },
+    {
+      "name": "MangaUpdates API, series 65172390077 (record in dispute)",
+      "url": "https://api.mangaupdates.com/v1/series/65172390077",
+      "read": "2026-12-15",
+      "quote": "status '6 Volumes (Complete)  \\n47 Chapters (Complete)'; completed True; latest_chapter 39; anime {'start': 'Vol 1, Chap 1', 'end': 'Vol 5, Chap 32'}"
+    }
+  ],
+  "unreached": [
+    {
+      "page_before": "the web search results page for 少女終末旅行 単行本 目次 (which showed Moegirl's 42/47 line as result text)",
+      "page": "https://zh.moegirl.org.cn/api.php?action=parse&page=少女终末旅行&prop=wikitext",
+      "result": "Refused: the API answered {\"error\":{\"code\":\"action-notallowed\",\"info\":\"Unauthorized API call\"}}. Not retried, no HTML or other route tried. Its 42/47 table is known only from search-result text and is not a finding."
+    },
+    {
+      "page_before": "ja-WP's citation (archived 2018)",
+      "page": "http://www.kurage-bunch.com/manga/shojoshumatsu/",
+      "result": "No connection (the old host is gone; curl returned 000). Not a refusal. The live site kuragebunch.com was read instead."
+    },
+    {
+      "page_before": "https://www.shinchosha.co.jp/book/771781/",
+      "page": "the printed tankōbon tables of contents (vols 1-6)",
+      "result": "No readable source found within budget. This is the gap: it would show whether the books print chapter numbers and whether they run to 47."
+    }
+  ],
+  "process_note": "Every request went out under the plain client name 'research-fetch/1.0'. No refused page was retried. A MangaDex peek found only side entries (fan-colored, anthology); nothing from it is used.",
+  "flags_for_sean": [
+    "Girls' Last Tour has two numberings: the publisher's web serialization ends at 42; the tankōbon count is (inferred) 47, with at least 風呂 as a book-only chapter. Neither stored figure is wrong on its own terms; 39 is not a count at all.",
+    "The stored anchors (end 32) look like they are in the tankōbon count, since TV ep 12 adapts web 27-28. Recommend settling the chapter space (N35) from the printed table of contents before changing the total; until then keep 47 so the total and the anchors stay in one space."
+  ]
+}
