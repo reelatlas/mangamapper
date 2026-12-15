@@ -18,19 +18,30 @@ import { question } from './labels';
 
 // vitest runs from the repo root (vite.config.ts)
 const MIGRATIONS = resolve(process.cwd(), 'supabase/migrations');
-const files = () => readdirSync(MIGRATIONS).filter((f) => f.endsWith('.sql')).sort();
+type Migration = { file: string; sql: string };
+const ALL: Migration[] = readdirSync(MIGRATIONS).filter((f) => f.endsWith('.sql')).sort().map((file) => ({ file, sql: readFileSync(resolve(MIGRATIONS, file), 'utf8') }));
 const quoted = (s: string): string[] => [...s.matchAll(/'([^']+)'/g)].map((x) => x[1]);
+const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
-/** the values of a check `<name> check (<column> in (...))` in the newest migration that sets it */
-const newestCheck = (name: string, column: string): string[] => {
-  const rx = new RegExp(`constraint ${name}\\s+check \\(\\s*${column} in \\(([^)]*)\\)`);
-  for (const f of files().reverse()) {
-    const m = readFileSync(resolve(MIGRATIONS, f), 'utf8').match(rx);
-    if (m) return quoted(m[1]);
+/** the values of the check `<name> check (<column> in (...))` in the newest migration that sets it. It fails loudly,
+ * never passing on an older list, when a newer migration names the constraint, or touches the column of the table
+ * (alter, drop, or a check on it under another name), in a form it cannot read */
+function newestCheck(migrations: Migration[], table: string, name: string, column: string): string[] {
+  const rx = new RegExp(`constraint ${esc(name)}\\s+check \\(\\s*${esc(column)} in \\(([^)]*)\\)`);
+  const touch = new RegExp(`\\b${esc(name)}\\b|\\b(?:alter|drop) column (?:if exists )?${esc(column)}\\b|check \\(\\s*\\(?\\s*${esc(column)}\\b`, 'i');
+  for (const m of [...migrations].sort((a, b) => a.file.localeCompare(b.file)).reverse()) {
+    const sql = m.sql.replace(/--.*$/gm, ''); // a comment says, never sets
+    const found = sql.match(rx);
+    if (found) return quoted(found[1]);
+    if (new RegExp(`\\b${esc(table)}\\b`).test(sql) && touch.test(sql)) throw new Error(`${m.file} touches ${table}.${column} (${name}) in a form the reader cannot read`);
   }
-  return [];
-};
-const TABLE = readFileSync(resolve(MIGRATIONS, '20261215100000_episode_chapters.sql'), 'utf8');
+  throw new Error(`no migration sets ${name}`);
+}
+/** every table a statement names after `on [table] public.` or after `to` (a rename) */
+const namedTables = (sql: string): string[] => [
+  ...new Set([...sql.matchAll(/\b(?:alter table|create table|on(?: table)?|to)\s+(?:public\.)?(\w+)/gi)].map((m) => m[1]).filter((t) => !['anon', 'authenticated', 'service_role', 'delete', 'update', 'public'].includes(t))),
+];
+const TABLE = ALL.find((m) => m.file === '20261215100000_episode_chapters.sql')!.sql;
 
 describe('RM78: the words of episode_chapters', () => {
   it.each([
@@ -39,11 +50,11 @@ describe('RM78: the words of episode_chapters', () => {
     ['episode_chapters_source_kind_check', 'source_kind', EPISODE_CHAPTER_SOURCE_KINDS],
     ['episode_chapters_certainty_check', 'certainty', EPISODE_CHAPTER_CERTAINTIES],
   ] as const)("%s mirrors the lib's list, value for value", (name, column, list) => {
-    expect(newestCheck(name, column)).toEqual([...list]);
+    expect(newestCheck(ALL, 'episode_chapters', name, column)).toEqual([...list]);
   });
 
   it('lets a row be written by exactly the writers chapter_anchors allows today', () => {
-    expect(newestCheck('chapter_anchors_source_check', 'source').sort()).toEqual([...EPISODE_CHAPTER_WRITERS].sort());
+    expect(newestCheck(ALL, 'chapter_anchors', 'chapter_anchors_source_check', 'source').sort()).toEqual([...EPISODE_CHAPTER_WRITERS].sort());
   });
 
   it("takes the Source list from the registry's Source question, with scan_reader added", () => {
@@ -90,7 +101,9 @@ describe('RM78: the words of episode_chapters', () => {
     expect(TABLE).toMatch(/check \(\(episode is null\) <> \(watch_position is null\)\)/);
     expect(TABLE).toMatch(/check \(first_episode is null or reshown\)/);
     expect(TABLE).toMatch(/check \(pages_from is null or pages_to is null or pages_from <= pages_to\)/);
-    expect(TABLE).toMatch(/chapter numeric not null/);
+    expect(TABLE).toMatch(/^\s*chapter numeric,/m);
+    expect(TABLE).toMatch(/constraint episode_chapters_unit_check check \(chapter is not null or volume is not null\)/);
+    expect(TABLE).toMatch(/constraint episode_chapters_work_check check \(work is null or work <> ''\)/);
     expect(TABLE).toMatch(/series_id text not null references public\.series \(id\)/);
   });
 
@@ -99,6 +112,29 @@ describe('RM78: the words of episode_chapters', () => {
     expect(sql.match(/create table/g)).toHaveLength(1);
     expect(sql).not.toMatch(/^\s*(drop|update|insert|delete|truncate|comment)\b/im);
     expect([...sql.matchAll(/alter table (\S+)/g)].map((m) => m[1])).toEqual(['public.episode_chapters']);
+    expect(namedTables(sql)).toEqual(['episode_chapters']);
+  });
+
+  it('refuses a statement on another table, after `on public.` or `to`', () => {
+    expect(namedTables('create index x on public.chapter_anchors (series_id);')).toEqual(['chapter_anchors']);
+    expect(namedTables('grant select on table public.series to anon;')).toEqual(['series']);
+    expect(namedTables('alter table public.episode_chapters rename to public.other;')).toEqual(['episode_chapters', 'other']);
+    expect(namedTables('alter table public.episode_chapters rename to other;')).toEqual(['episode_chapters', 'other']);
+    expect(namedTables('grant select on public.episode_chapters to anon, authenticated;')).toEqual(['episode_chapters']);
+  });
+
+  it('fails loudly, never passing on an older list, when a later migration touches a check it cannot read', () => {
+    const base = ALL.filter((m) => m.file <= '20261215100000_episode_chapters.sql');
+    const later = (sql: string) => [...base, { file: '20991231000000_later.sql', sql }];
+    expect(newestCheck(later('create index y on public.episode_chapters (note);'), 'episode_chapters', 'episode_chapters_extent_check', 'extent')).toEqual([...EPISODE_CHAPTER_EXTENTS]);
+    for (const sql of [
+      'alter table public.episode_chapters drop constraint episode_chapters_extent_check;',
+      "alter table public.episode_chapters add constraint episode_chapters_extent_check check (extent = any (array['whole']));",
+      "alter table public.episode_chapters add constraint extent_words check (extent in ('whole'));",
+      'alter table public.episode_chapters alter column extent type text;',
+    ]) expect(() => newestCheck(later(sql), 'episode_chapters', 'episode_chapters_extent_check', 'extent'), sql).toThrow(/cannot read/);
+    expect(newestCheck(later("alter table public.episode_chapters drop constraint episode_chapters_extent_check;\nalter table public.episode_chapters add constraint episode_chapters_extent_check check (extent in ('whole', 'few_pages'));"), 'episode_chapters', 'episode_chapters_extent_check', 'extent')).toEqual(['whole', 'few_pages']);
+    expect(() => newestCheck(base, 'episode_chapters', 'episode_chapters_nothing_check', 'nothing')).toThrow(/no migration sets/);
   });
 
   it('reads as chapter_anchors does: RLS on, a public read, and no write for the browser roles', () => {

@@ -15,7 +15,7 @@ create table public.episode_chapters (
   seq integer not null,             -- its place in the episode's own list: 1, 2, 3 ...
   work text,                        -- empty: the series' own source; else the other work's name
   volume integer,                   -- only where the source is numbered by volume
-  chapter numeric not null,         -- numeric: chapter 10.5 exists
+  chapter numeric,                  -- numeric: chapter 10.5 exists; empty on a row a volume names whole (a light novel's)
   extent text not null,             -- how much of the chapter this episode adapts
   pages_from integer,               -- its pages, where a source gives them
   pages_to integer,
@@ -30,6 +30,8 @@ create table public.episode_chapters (
   updated_at timestamptz not null default now(),
   constraint episode_chapters_position_check check ((episode is null) <> (watch_position is null)),
   constraint episode_chapters_seq_check check (seq >= 1),
+  constraint episode_chapters_unit_check check (chapter is not null or volume is not null),
+  constraint episode_chapters_work_check check (work is null or work <> ''),
   constraint episode_chapters_extent_check check (extent in ('whole', 'shortened', 'partially_adapted', 'few_pages', 'moved_scene')),
   constraint episode_chapters_written_by_check check (written_by in ('afg', 'manual', 'wiki', 'mu', 'afg-continua')),
   constraint episode_chapters_source_kind_check check (source_kind in ('anime_filler_list', 'anime_filler_guide', 'anilist', 'mangaupdates', 'wikipedia', 'a_fan_wiki', 'another_site', 'scan_reader')),
