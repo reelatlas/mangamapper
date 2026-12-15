@@ -73,8 +73,9 @@ export const CENSUS_CLASS_KINDS: Record<string, CensusClassKind> = {
   series_without_source_status: 'listing',
   // G61 (2026-12-15): a stored source status its own staging contradicts. The writers' lookup and heal-source-status hold
   // it at zero, as names_origins_drift (stored ≠ derived from staging) and ruling_violation (stored ≠ the map) are held:
-  // a violation. Its neighbor, a chapter or volume total the stitched paths' writer would change, waits on my ruling of
-  // the totals' dry run: a listing until then
+  // a violation. Its neighbor, a chapter or volume total the next run would change: the stitched paths and the healer
+  // fill the totals since my yes of 2026-12-15, so it lists what the next run will write and reads 0 after a heal; a
+  // listing, since the totals are not yet held at zero by every writer (stitch.ts composes them its own way)
   source_status_drift: 'violation', source_totals_drift: 'listing',
   // G61: a row whose source status the lookup cannot tell (its manga off its head's staged edges, or its head not
   // staged) waits on a person — a restage, a re-resolve or a ruling of the link — as series_without_source_kind (the

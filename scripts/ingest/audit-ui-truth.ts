@@ -408,9 +408,9 @@ async function main() {
     const fromStaging = stagedSourceStatusDrift(series, headOf);
     for (const d of fromStaging.drift) classes.source_status_drift.push(`${d.id}: manga_status stored '${d.stored}' ≠ staged '${d.staged}' (G61) — run heal-source-status`);
     for (const u of fromStaging.untold) classes.source_status_untold.push(`${untoldLine(u)} (G61) — restage its head, or re-resolve its manga link`);
-    // G61, a listing: a chapter or volume total the stitched paths' writer would change (lib/resolve.ts#stagedTotalsDrift,
-    // the patch totalsWrite gives, each field through the scope and the ruled chapter space); a listing until my ruling
-    // on the totals' dry run
+    // G61, a listing: every series whose chapter or volume total differs from what the patch totalsWrite gives
+    // (lib/resolve.ts#stagedTotalsDrift, each field through the scope and the ruled chapter space), the change the next
+    // run of the stitched paths or heal-source-status writes; it reads 0 after a heal
     const scopes = new Map((await selectAll<ScopeRow & { series_id: string }>('series_scopes', '*', (q) => q.order('series_id'))).map((r) => [r.series_id, r]));
     for (const t of stagedTotalsDrift(series, headOf, (id) => scopes.get(id))) classes.source_totals_drift.push(`${t.id}: ${t.field} stored '${t.stored}' → staged '${t.staged}' (G61) — run heal-source-status`);
   }
