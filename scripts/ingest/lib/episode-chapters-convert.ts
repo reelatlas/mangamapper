@@ -19,8 +19,7 @@
 //   1e a chapter listed twice in the list
 //   1f a chapter another position of the series also lists (a plain entry, or a worded entry's span), unless it is
 //      the boundary case (boundaryChapters)
-//   its neighbor cannot be counted: the previous or the next position with a sentence, no canon or mixed episode
-//      between, holds ANY entry whose chapters cannot be read (one that cannot be counted, one written oddly, a worded
+//   its neighbor cannot be counted: the previous or the next position with a sentence, only filler between, holds ANY entry whose chapters cannot be read (one that cannot be counted, one written oddly, a worded
 //      entry whose span cannot be read), whatever its own reason, so a chapter it shares with this list could not be
 //      seen (rounds 3 and 4). A worded neighbor whose span reads needs no such rule: 1f reads its span
 import { allSegments } from './sliver';
@@ -208,13 +207,10 @@ function seenOf(p: ConvertPosition, entries: { read: EntryRead }[]): Seen {
   return { episode: p.episode, chapters, plainAt, first: at(entries[0], 'first'), last: at(entries[entries.length - 1], 'last'), start: p.start_chapter, end: p.chapter };
 }
 
-/** no canon or mixed episode sits strictly between two episodes; an episode number the series does not hold counts as
- * one (unknown is never filler) */
-export function noCanonBetween(a: number, b: number, episodeTypes: ReadonlyMap<number, string>): boolean {
-  for (let n = Math.min(a, b) + 1; n < Math.max(a, b); n++) {
-    const t = episodeTypes.get(n);
-    if (t === undefined || t === 'canon' || t === 'mixed') return false;
-  }
+/** only filler sits strictly between two episodes. It fails closed: canon, mixed, any type that is not one of the three
+ * stored words, and an episode number the series does not hold all block (unknown is never filler) */
+export function onlyFillerBetween(a: number, b: number, episodeTypes: ReadonlyMap<number, string>): boolean {
+  for (let n = Math.min(a, b) + 1; n < Math.max(a, b); n++) if (episodeTypes.get(n) !== 'filler') return false;
   return true;
 }
 
@@ -252,7 +248,7 @@ function ownReason(p: ConvertPosition, entries: { entry: string; read: EntryRead
  *   the last (B) lists it first AND it is B's lowest chapter AND B's stored START is it or empty
  *   any between lists only it, its stored END is it and its START is it or empty (A ends on it, B is only it, C starts)
  *   each one and the next share that chapter and no other (implied by the highest and lowest, kept as a guard)
- *   no canon or mixed episode sits between one and the next (noCanonBetween)
+ *   only filler sits between one and the next (onlyFillerBetween: canon, mixed, an unknown type or number block)
  * Then the chapter is `partially_adapted`, worked out, on every one: today's continue point reads the same (C1). An
  * overlap of two or more chapters is never the boundary case, nor a pair whose stored positions disagree (ep 47
  * `136-138`, ep 48 `138-141` with START 139: both wait). A partner that waits for a reason that does not dispute the
@@ -276,7 +272,7 @@ export function boundaryChapters(seen: Seen[], episodeTypes: ReadonlyMap<number,
       if (isA) return true;
       const prev = g[i - 1];
       const shared = new Set(s.chapters.filter((x) => prev.chapters.includes(x)));
-      return shared.size === 1 && noCanonBetween(prev.episode, s.episode, episodeTypes);
+      return shared.size === 1 && onlyFillerBetween(prev.episode, s.episode, episodeTypes);
     });
     if (ok) out.set(c, new Set(g.map((s) => s.episode)));
   }
@@ -295,11 +291,11 @@ export function convertSeries(seriesId: string, positions: ConvertPosition[], fa
    * worded entry beside `4 (most) + minor ch-5 pulls` still hides chapter 5) */
   const hides = (k: number) => thousandsMark(read[k].p.chapters_adapted) || read[k].entries.some(({ read: r }) => r.kind === 'uncountable' || r.kind === 'odd' || (r.kind === 'worded' && r.chapters === null));
   const hiddenBy = (k: number) => thousandsMark(read[k].p.chapters_adapted) ? 'a thousands comma' : read[k].entries.find(({ read: r }) => r.kind === 'uncountable' || r.kind === 'odd' || (r.kind === 'worded' && r.chapters === null))!.entry;
-  /** the nearest position before (step -1) or after (+1) that holds a sentence, if no canon or mixed episode sits between */
+  /** the nearest position before (step -1) or after (+1) that holds a sentence, if only filler sits between */
   const neighbor = (i: number, step: -1 | 1): number | null => {
     for (let k = i + step; k >= 0 && k < read.length; k += step) {
       if (!read[k].entries.length) continue;
-      return noCanonBetween(read[i].p.episode, read[k].p.episode, facts.episodeTypes) ? k : null;
+      return onlyFillerBetween(read[i].p.episode, read[k].p.episode, facts.episodeTypes) ? k : null;
     }
     return null;
   };

@@ -5,6 +5,7 @@ import { describe, expect, it } from 'vitest';
 import {
   WAIT_ORDER,
   boundaryChapters,
+  onlyFillerBetween,
   classOf,
   convertSeries,
   exactChapter,
@@ -200,6 +201,36 @@ describe('1f and 2: a chapter two positions list', () => {
   });
 });
 
+describe('the order of reasons, pair by pair: a list that meets both gets the earlier', () => {
+  const lv = facts(40, {}, true);
+  const cases: [string, string, () => SeriesConversion, number][] = [
+    ['no_sentence', 'unknown_writer', () => one(null, { source: 'research' }), 1],
+    ['unknown_writer', 'worded_entry', () => one('5 (half)', { source: 'research' }), 1],
+    ['worded_entry', 'uncountable_entry', () => one('NOT adapted, 5 (first half)'), 1],
+    ['uncountable_entry', 'odd_number', () => one('012, NOT adapted'), 1],
+    ['odd_number', 'work_not_stored', () => one('012', undefined, lv), 1],
+    ['work_not_stored', 'outside_start_end', () => one('12-130', { start: 12, end: 13 }, lv), 1],
+    ['outside_start_end', 'listed_twice', () => one('14, 14', { end: 13 }), 1],
+    ['listed_twice', 'shared_chapter', () => conv([[1, '12, 12'], [2, '12']]), 1],
+    ['shared_chapter', 'neighbor_uncountable', () => conv([[1, 'NOT adapted'], [2, '5-6'], [3, '6-8']]), 2],
+  ];
+  it('covers every adjacent pair of WAIT_ORDER', () => {
+    expect(cases.map(([a, b]) => [a, b])).toEqual(WAIT_ORDER.slice(0, -1).map((r, k) => [r, WAIT_ORDER[k + 1]]));
+  });
+  it.each(cases)('%s before %s', (earlier, _later, make, episode) => {
+    expect(make().lists.find((l) => l.episode === episode)!.wait).toBe(earlier);
+  });
+});
+
+describe('only filler between (fails closed)', () => {
+  it('an episode whose type is not one of the three stored words blocks the boundary case and the neighbor', () => {
+    expect(waits(conv([[11, '11-12', { end: 12 }], [13, '12-13', { start: 12 }]], facts(40, { 12: 'special' })))).toEqual([[11, 'shared_chapter'], [13, 'shared_chapter']]);
+    expect(waits(conv([[1, 'NOT adapted'], [3, '12-13']], facts(40, { 2: 'recap' })))).toEqual([[1, 'uncountable_entry'], [3, null]]);
+    expect(onlyFillerBetween(1, 3, new Map([[2, 'filler']]))).toBe(true);
+    expect(onlyFillerBetween(1, 3, new Map([[2, 'Filler']]))).toBe(false);
+  });
+});
+
 describe('its neighbor cannot be counted (last in the order)', () => {
   it('waits when the previous position waits for an uncountable entry, and when the next one is written oddly', () => {
     expect(waits(conv([[1, 'NOT adapted'], [2, '12-13']]))).toEqual([[1, 'uncountable_entry'], [2, 'neighbor_uncountable']]);
@@ -241,9 +272,6 @@ describe('who wrote it, and how sure', () => {
   it('a writer outside the words waits; an empty and a null sentence wait as no sentence', () => {
     expect(one('7', { source: 'research' }).lists[0].wait).toBe('unknown_writer');
     for (const s of ['', '   ', null]) expect(one(s).lists[0]).toEqual(expect.objectContaining({ wait: 'no_sentence', entries: [] }));
-  });
-  it('tries the reasons in their order', () => {
-    expect([...WAIT_ORDER]).toEqual(['no_sentence', 'unknown_writer', 'worded_entry', 'uncountable_entry', 'odd_number', 'work_not_stored', 'outside_start_end', 'listed_twice', 'shared_chapter', 'neighbor_uncountable']);
   });
 });
 
