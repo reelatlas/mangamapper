@@ -9,9 +9,10 @@
 // every row is certain. A list waits for the first of these that applies (WAIT_ORDER):
 //   no sentence; a writer outside the table's words
 //   1a a worded entry; an entry whose chapters cannot be counted
-//   1b a number written oddly: a leading zero (`044`, the mark of `1,044` split at its comma), or a character outside
-//      digits, one dot, one hyphen and spaces (an en or em dash, a non-breaking space, a full-width digit). Never a
-//      zero stripped to make a number (P6)
+//   1b a number written oddly: a leading zero (`044`), a trailing zero after a dot (`12.50`), a thousands comma of any
+//      shape outside parentheses (`1,044`, `1,144`), or a character outside digits, one dot, one hyphen and spaces (an
+//      en or em dash, a non-breaking space inside an entry, a full-width digit). A space of any kind at an entry's
+//      edge is trimmed by the splitter, and the entry reads plain. Never a zero stripped to make a number (P6)
 //   1c the series' source is not a manga (its kind's unit is not `chapter`): which work its numbers count in is not
 //      stored yet, pending my ruling on that shape
 //   1d a chapter outside the position's own START to END (a null START: no lower bound)
@@ -139,7 +140,8 @@ function span(a: string, b: string | undefined): number[] | string {
   if (b === undefined) return [x];
   if (!Number.isInteger(x) || !Number.isInteger(y)) return 'a range with a decimal end';
   if (y < x) return 'a range that runs backward';
-  if (y - x >= WIDEST_RANGE) return `a range of ${WIDEST_RANGE} chapters or more`;
+  // WIDEST_RANGE (coverage.ts) bounds the difference: `1-400` (400 chapters) is read, `1-401` (401 chapters) is not
+  if (y - x >= WIDEST_RANGE) return `a range of more than ${WIDEST_RANGE} chapters`;
   return Array.from({ length: y - x + 1 }, (_, i) => x + i);
 }
 
@@ -211,6 +213,18 @@ export function noCanonBetween(a: number, b: number, episodeTypes: ReadonlyMap<n
   return true;
 }
 
+/** a thousands comma of any shape: a digit, a comma and exactly three digits with no space after it, outside
+ * parentheses (`1,144` splits into the plain `1` and `144`). Inside parentheses it is page talk (`437 (p.1-2,7-end)`) */
+export function thousandsMark(sentence: string | null): boolean {
+  let depth = 0, out = '';
+  for (const ch of String(sentence ?? '')) {
+    if (ch === '(') depth++;
+    else if (ch === ')') depth = Math.max(0, depth - 1);
+    else out += depth ? ' ' : ch;
+  }
+  return /\d,\d{3}(?!\d)/.test(out);
+}
+
 /** the reasons a list's own entries and writer give, the first five of WAIT_ORDER; null when none applies */
 function ownReason(p: ConvertPosition, entries: { entry: string; read: EntryRead }[]): { reason: WaitReason; why: string | null } | null {
   const first = (kind: EntryRead['kind']) => entries.find((e) => e.read.kind === kind);
@@ -222,6 +236,7 @@ function ownReason(p: ConvertPosition, entries: { entry: string; read: EntryRead
   if (uncountable) return { reason: UNCOUNTABLE_ENTRY, why: `${uncountable.entry} (${(uncountable.read as { why: string }).why})` };
   const odd = first('odd');
   if (odd) return { reason: ODD_NUMBER, why: `${JSON.stringify(odd.entry)} (${(odd.read as { why: string }).why})` };
+  if (thousandsMark(p.chapters_adapted)) return { reason: ODD_NUMBER, why: 'a thousands comma' };
   return null;
 }
 
@@ -273,8 +288,8 @@ export function convertSeries(seriesId: string, positions: ConvertPosition[], fa
   /** a neighbor hides a chapter when ANY of its entries cannot be read for its chapters: one that cannot be counted, one
    * written oddly, or a worded entry whose span cannot be read; whatever reason the neighbor itself waits under (a
    * worded entry beside `4 (most) + minor ch-5 pulls` still hides chapter 5) */
-  const hides = (k: number) => read[k].entries.some(({ read: r }) => r.kind === 'uncountable' || r.kind === 'odd' || (r.kind === 'worded' && r.chapters === null));
-  const hiddenBy = (k: number) => read[k].entries.find(({ read: r }) => r.kind === 'uncountable' || r.kind === 'odd' || (r.kind === 'worded' && r.chapters === null))!.entry;
+  const hides = (k: number) => thousandsMark(read[k].p.chapters_adapted) || read[k].entries.some(({ read: r }) => r.kind === 'uncountable' || r.kind === 'odd' || (r.kind === 'worded' && r.chapters === null));
+  const hiddenBy = (k: number) => thousandsMark(read[k].p.chapters_adapted) ? 'a thousands comma' : read[k].entries.find(({ read: r }) => r.kind === 'uncountable' || r.kind === 'odd' || (r.kind === 'worded' && r.chapters === null))!.entry;
   /** the nearest position before (step -1) or after (+1) that holds a sentence, if no canon or mixed episode sits between */
   const neighbor = (i: number, step: -1 | 1): number | null => {
     for (let k = i + step; k >= 0 && k < read.length; k += step) {

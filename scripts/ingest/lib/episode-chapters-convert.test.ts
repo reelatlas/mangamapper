@@ -75,6 +75,20 @@ describe('1b a number written oddly (never a zero stripped to make one, P6)', ()
     expect(c.rows).toEqual([]);
     expect(c.lists[0].wait).toBe('odd_number');
   });
+  it('holds a thousands comma of any shape outside parentheses, never page talk inside them', () => {
+    expect(one('1,144').lists[0]).toEqual(expect.objectContaining({ wait: 'odd_number', why: 'a thousands comma' }));
+    expect(one('1,144').rows).toEqual([]);
+    expect(one('437 (p.1-2,7-end)').lists[0].wait).toBe('worded_entry');
+    expect(rowsOf(one('1, 144'))).toEqual([[1, 1, 1, 'whole'], [1, 2, 144, 'whole']]);
+    expect(waits(conv([[1, '1,144'], [2, '145']]))).toEqual([[1, 'odd_number'], [2, 'neighbor_uncountable']]);
+  });
+  it('reads a range of 400 chapters and refuses 401 (WIDEST_RANGE)', () => {
+    expect(one('1-400').rows).toHaveLength(400);
+    expect(one('1-401').lists[0]).toEqual(expect.objectContaining({ wait: 'uncountable_entry', why: '1-401 (a range of more than 400 chapters)' }));
+  });
+  it('trims a non-breaking space at an entry’s edge, as intended: the entry reads plain', () => {
+    expect(rowsOf(one('12\u00a0, \u00a013'))).toEqual([[1, 1, 12, 'whole'], [1, 2, 13, 'whole']]);
+  });
   it('refuses a leading zero outright', () => {
     expect(exactChapter('012')).toBeNull();
     expect(exactChapter('12.50')).toBeNull();
