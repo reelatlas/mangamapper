@@ -156,6 +156,9 @@ Estimate for steps 1 to 4: three sittings; about 2 million agent tokens, most of
   and "scan reader" is a place a fact was read, never an owner
 - **One shared writer for researched rows**, since thirteen scripts each writing their own is how a rule gets
   inlined (`P2`)
+- **A chapter two episodes both list plainly** (the conversion, 2026-12-15): where they follow one another (`11-12`
+  then `12-13`), both rows are Partially adapted, Worked out, as my continue point reads it today; where they are
+  apart, or one list names it twice, neither row is written until step 3 reads it (`lib/episode-chapters-convert.ts#sharedChapter`)
 
 ## 4. My calls
 
