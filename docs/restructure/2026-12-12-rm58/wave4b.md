@@ -1923,3 +1923,54 @@ every entry gives a readable span, so `seq` is final; worded entries left out an
 `convert-episode-chapters.ts` with a dry run. **Decided by the session, mine to reverse with the dry run:** a
 chapter two consecutive episodes both list plainly is Partially adapted on both, worked out (today's reading); two
 episodes apart are left out for step 3. Ruled out: the labels registry (L is moving it), any reader of the table.
+
+### Stage 2c, as it ran (2026-12-15): three builders, five blind reads, two landings
+
+| piece | rounds | calls | tokens | what came back | read blind |
+|---|---|---|---|---|---|
+| L, the continue point's words | 2 | 26 | 0.10 M | ten edits as one move of the baseline to `2026-12-15-continue`; the retired `hole` line counted at 0 | by the session, line by line (words in a registry) |
+| S, the source status kept fresh | 3 | 130 | 0.31 M | fifteen commits: the map, one shared lookup, both stitched paths, three census classes, the healer's derived case and `--status-only`, the totals writer, `isSourceClosed`, the MangaUpdates cross-check | twice (`s2c/checks/S-blind-read.md`, `S-blind-read-round2.md`): seven fixes, then five |
+| R, RM78's steps 1 and 2 | 5 | 150 | 0.34 M | the migration, the vocabulary, the converter rebuilt on "written whole or waits whole", twelve checks by an independent pass, the writer with `--expect-rows` | twice (`R-blind-read.md`, `R-blind-read-rounds2-3.md`), a third running on rounds 4 and 5 |
+| F14, the cause of the stale statuses | 1 | 30 | 0.10 M | the refresh path that never wrote the status and stamped the series resolved | read by the session at its source |
+| two research questions | 1 each | 35, - | 0.10 M, - | Blue Box 250 and Project ARMS 242 hold (`s2c/totals/`); The Summer Hikaru Died's status, running | by the session |
+
+**What the blind reads caught that the builders' own gates passed.** S, read 1: the MangaUpdates cross-check would have flagged every derived Discontinued; a row the lookup cannot tell was counted and never named; one fault listed by two violation classes; three tests that could not fail. S, read 2: Project ARMS' verified 242 overwritten by AniList's 241 (ruled the same hour); a failed scope read taken as "no scope", so a scoped series would have been given the whole manga's total. R, read 1: a plain chapter written whole beside a worded neighbor that splits it; places kept for a worded entry that can outgrow them; six of seven totals that could not fail. R, read 2: a neighbor hidden behind its first waiting reason; a boundary chapter written though the partner's stored START disputes it; four of twelve checks that could not fail. Then the new value check itself stopped the dry run on 23 whole rows a far position also names, and the converter's naming was widened to match the independent pass.
+
+**The rules the session set for the converter, by principle (mine to reverse):** a list is written whole or waits whole for step 3; the boundary case alone writes a shared chapter, and only where the chapter is the true edge both ways and the stored END and START agree; a chapter outside the position's own START to END holds its list; a series whose source is not counted in chapters waits (RM80); a list whose neighbor cannot be read waits.
+
+### Landed: the source status and totals on every path (2026-12-15)
+
+| Step | When (UTC) | Read back |
+|---|---|---|
+| The label words merged, the full gate | 09:5x | 823 tests; browser suite 34 passed, 2 skipped; `f954e71c` |
+| Blue Box 250 and Project ARMS 242 ruled (`N35`) | 10:1x | `b2389d43`; no stored value changes |
+| S merged, the full gate | 10:2x | 881 tests; `d426c8af` |
+| The five bundles rebuilt, the system census | 10:27 | lib hash `388530f93793…` current in every bundle; `8e4ca5be` |
+| The census of the live data, before | 10:35 | 2,497 lines (a first try was cut short by a network failure and discarded); `source_status_drift` 6, `source_totals_drift` 9 |
+| The healer's full dry run from `main` | 10:35 | the six status rows and the nine totals, neither Blue Box nor Project ARMS |
+| Deploy of the five functions | 10:42:17 | each ACTIVE; after the hourly run of 10:40 |
+| `heal-source-status --status-only` | 10:42:26 | 374 derived, 6 changed (`ingest_runs` 4185) |
+| `heal-source-status`, the totals | 10:42:37 | 9 totals changed on 5 series (4186); a third dry run: 0 and 0 |
+| One real run (`refresh-mu`) | 10:42:51 | `ingest_runs` 4187: ok, a batch of 20; it opened flag 1167 (below) |
+| The census of the live data, after | 10:45 | the two classes read 0; the violations 24 rows → 18; `ok_full` 255 → 256, `ok_no_volume` 10 → 9 (the totals); one new open `taxonomy_conflict` |
+
+**Stored values changed, all on my yes:** `manga_status` on six series (High School of the Dead `publishing` → `discontinued`; In the Clear Moonlit Dusk, Sakamoto Days, Seraph of the End, The Summer Hikaru Died, Witch Watch `publishing` → `finished`), and nine totals that were empty (Witch Watch 270 and 30; Sakamoto Days 284 and 31; The Summer Hikaru Died 160 and 10; In the Clear Moonlit Dusk 45 and 12; Seraph of the End 163).
+
+**The cross-check answered within the minute.** Flag 1167, `taxonomy_conflict`, The Summer Hikaru Died: MangaUpdates reads "9 Volumes (Ongoing)" where we now store `finished` from AniList (160 chapters, 10 volumes). One of the two is wrong; a research agent is reading the publisher's pages. Until it is back, that series' three healed values are the ones in doubt.
+
+**Not read back:** the two stitched paths under a real cron run. The daily AniList refresh of 08:10 UTC on 2026-12-16 is the first; its `ingest_runs` row and the two census classes are the proof to read.
+
+### Landed: `episode_chapters`, empty (2026-12-15)
+
+| Step | When (UTC) | Read back |
+|---|---|---|
+| R merged, the full gate | 10:4x | 997 tests in 65 files; `c8824b64` |
+| The five bundles rebuilt, the system census | 10:47 | lib hash `d7069e87ed1b…` current in every bundle; `e9339a9c` |
+| The migration's dry run | 10:48 | names `20261215100000_episode_chapters.sql` alone |
+| The migration applied | 10:48:52 | the table exists with 0 rows; RLS on, 1 policy; 10 checks; 4 indexes; anon may select, may not insert; authenticated may not delete |
+| Deploy of the five functions | 10:49:08 | each ACTIVE |
+| One real run (`refresh-mu`) | 10:49:18 | `ingest_runs` 4188: ok |
+| Push of `main` | 10:49 | `e9339a9c` on `origin/main` |
+
+**The converter's dry run from `main`** (`s2c/R-dry-run-final-2026-12-15.txt`; nothing written): 9,417 positions on 223 series; 6,258 lists converted to 15,567 rows (whole 12,816; the boundary case 2,751 on 2,163 lists; `afg` 9,828, `manual` 5,739); waiting 2,835 lists (a worded entry 1,664; a chapter another position names 449; outside START to END 298; an entry that cannot be counted 261; work not stored 85; its neighbor cannot be counted 75; listed twice 3) and 324 with no sentence; twelve checks ok. The rows wait for my yes and for the third blind read.
+

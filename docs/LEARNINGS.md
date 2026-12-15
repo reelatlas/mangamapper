@@ -420,3 +420,18 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 **Promoted:** `G61` in `scripts/ingest/lib/ledger/g.ts` (the rule, its writers and its census class); `docs/runbook.md` ▸ "1. The freshness map" (the AniList row); `docs/architecture.md` (the writers of the source status, beside the field tiers).
 
 **Since then:** 2026-12-15, the same day: I said yes to the same fix filling the totals, after its own dry run. The two stitched paths now write them through one patch with the status (`lib/resolve.ts#standingSourceWrite`), and the healer prints them apart, `--status-only` leaving them out (`G61` amended).
+
+### 2026-12-15: A fix round was merged only after its own blind read, and both second reads found a fault that would have shipped
+
+- Two builders each came back green from a fix round answering a first blind read. A second read of only the fix round found, on the status fix, a ruled-by-research total (Project ARMS 242) that the new totals writer would have overwritten with AniList's 241, and a failed scope read taken as "no scope" on a cron path; on RM78's converter, a neighbor hidden behind its first waiting reason and a boundary chapter written against the partner's stored START. The builders' gates passed all four. Then the converter's new value check, itself asked for by that read, stopped the live dry run on 23 rows.
+- What I do now: a fix round that changes what a cron or a converter writes gets its own blind read before the merge, given the diff of the round alone and the rules as a list, never the first reader's verdicts; and a dry run's checks are asked one question, "which wrong row would pass all of these", before its totals are believed.
+
+**Promoted:** the kit's `practices/testing-gates-and-shipping.md` T78 ("A fix gets its own blind read before it is leaned on": the same rule, held here four times in one sitting; this run is added to its origin at the next kit check-in, kit: pending); `docs/restructure/2026-12-12-rm58/wave4b.md` ▸ "Stage 2c, as it ran" ("What the blind reads caught").
+
+### 2026-12-15: A label was offered that reads two ways, and the kind of a source was read as the work its numbers count in
+
+- I recommended "Past adapted chapters" for a continue point that steps over chapters an earlier episode adapted; asked what it meant, I saw it also reads as "chapters adapted in the past", the opposite of the point. The same day a converter's brief treated "a light novel series" as "numbered by volume", then as "numbered by its manga's chapters": the three mapped novels each count in a different work (the novel, a manga adaptation, an unnamed one), and nothing stored says which.
+- What I do now: a word I propose is read cold for a second meaning before it goes to me, and offered beside two or three other names with the row it would sit on; and a fact about a kind (a source is a novel) is never used to decide a fact about a series (which work its positions count in) that the catalog does not store: the series waits, and the missing fact becomes a roadmap item (`docs/PLAN.md` RM80).
+
+**Promoted:** `scripts/ingest/lib/labels/chapter-position.ts` ("Next new chapter", the name I picked from the four); `scripts/ingest/lib/episode-chapters-convert.ts` (`WORK_NOT_STORED`: a series whose source is not counted in chapters waits whole); `docs/PLAN.md` RM80.
+
