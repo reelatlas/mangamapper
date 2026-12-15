@@ -1,21 +1,27 @@
-// RM78 step 2 (my yes of 2026-12-15 on docs/restructure/2026-12-14-rm78/DESIGN.md): the plain entries of every
-// position's sentence (chapter_anchors.chapters_adapted) written as episode_chapters rows, through the one converter
-// (lib/episode-chapters-convert.ts, P2). An EVENT entry: it runs once, on its trigger, after its dry run is read.
-//   --dry-run  reads every position and prints the counts, ten examples of each class, and the totals a second way;
-//              writes nothing (and lib/db.ts refuses any write under it)
-//   --apply    writes the rows, only into episode_chapters, under an ingest run; refused while the table holds any row
-//              (there is no replace: the table has no mark that tells this converter's rows from a later writer's)
-// Neither flag: refused. It reads chapter_anchors only; no other table, column or row is touched.
+// RM78 step 2 (my yes of 2026-12-15 on docs/restructure/2026-12-14-rm78/DESIGN.md; round 2 of 2026-12-15): every
+// position's list (chapter_anchors.chapters_adapted) written whole as episode_chapters rows, or left waiting whole for
+// step 3 with its one reason, through the one converter (lib/episode-chapters-convert.ts, P2). An EVENT entry: it
+// runs once, on its trigger, after its dry run is read.
+//   --dry-run                 reads chapter_anchors, series and episodes and prints the counts, examples spread
+//                             across the catalog, and the proof (the totals a second way); writes nothing (and
+//                             lib/db.ts refuses any write under it)
+//   --apply --expect-rows N   writes the rows into episode_chapters and opens and closes its ingest_runs row; refused
+//                             unless the rows it computes are exactly N (the dry run's figure: the cron rewrites
+//                             sentences daily), while the table holds any row, or when a proof check fails
+// Neither: refused. It writes nothing else.
 //   npx tsx --env-file=.env.ingest scripts/ingest/convert-episode-chapters.ts --dry-run
 
 import { db, finishRun, selectAll, startRun } from './lib/db';
 import {
-  ENTRY_REASONS,
-  LIST_REASONS,
-  ROW_REASONS,
-  classesOf,
+  DESIGN_FIGURES,
+  WAIT_ORDER,
+  WAIT_WORDS,
+  classOf,
   convertSeries,
   exampleText,
+  numberedByVolume,
+  proof,
+  spread,
   tally,
   type ConvertPosition,
   type SeriesConversion,
@@ -23,70 +29,86 @@ import {
 
 const DRY = process.argv.includes('--dry-run');
 const APPLY = process.argv.includes('--apply');
-const EXAMPLES = 10;
+const at = process.argv.indexOf('--expect-rows');
+const EXPECT = at >= 0 ? Number(process.argv[at + 1]) : null;
 const CHUNK = 500;
 
 type Stored = ConvertPosition & { series_id: string };
+const line = (s: string) => console.log(s);
+const fmt = (m: Record<string, number>) => Object.entries(m).filter(([, n]) => n).sort(([, a], [, b]) => b - a).map(([k, n]) => `${k} ${n}`).join(' · ') || 'none';
+const tableCount = async (): Promise<number> => {
+  const { count, error } = await db.from('episode_chapters').select('id', { count: 'exact', head: true });
+  if (error) throw new Error(`episode_chapters count: ${error.message}`);
+  return count ?? 0;
+};
 
 async function main() {
-  if (!DRY && !APPLY) {
-    console.error('[convert-episode-chapters] refused: give --dry-run (writes nothing) or --apply (writes the rows)');
+  if (DRY === APPLY) {
+    console.error('[convert-episode-chapters] refused: give --dry-run (writes nothing) or --apply --expect-rows N (writes the rows)');
     process.exitCode = 2;
     return;
   }
-  // selectAll pages against the server's exact count and throws when it read fewer (P32); the order keeps paging stable
-  const stored = await selectAll<Stored>('chapter_anchors', 'series_id, episode, chapters_adapted, source', (q) => q.order('series_id').order('episode'));
+  if (APPLY && (EXPECT === null || !Number.isInteger(EXPECT) || EXPECT < 0)) {
+    console.error('[convert-episode-chapters] refused: --apply needs --expect-rows N, the row count of the dry run that was read');
+    process.exitCode = 2;
+    return;
+  }
+  // every catalog-sized read pages against the server's exact count and throws when it read fewer (selectAll, P32);
+  // the order keeps the paging stable
+  const stored = await selectAll<Stored>('chapter_anchors', 'series_id, episode, chapters_adapted, source, start_chapter, chapter', (q) => q.order('series_id').order('episode'));
+  const series = await selectAll<{ id: string; source_type: string | null }>('series', 'id, source_type', (q) => q.order('id'));
+  const episodes = await selectAll<{ series_id: string; number: number; type: string }>('episodes', 'series_id, number, type', (q) => q.order('series_id').order('number'));
+  const sourceType = new Map(series.map((s) => [s.id, s.source_type]));
+  const types = new Map<string, Map<number, string>>();
+  for (const e of episodes) types.set(e.series_id, (types.get(e.series_id) ?? new Map()).set(e.number, e.type));
   const bySeries = new Map<string, ConvertPosition[]>();
-  for (const p of stored) bySeries.set(p.series_id, [...(bySeries.get(p.series_id) ?? []), { episode: p.episode, chapters_adapted: p.chapters_adapted, source: p.source }]);
-  const all: SeriesConversion[] = [...bySeries].map(([id, ps]) => convertSeries(id, ps));
+  for (const p of stored) bySeries.set(p.series_id, [...(bySeries.get(p.series_id) ?? []), p]);
+  const all: SeriesConversion[] = [...bySeries].map(([id, ps]) =>
+    convertSeries(id, ps, { byVolume: numberedByVolume(sourceType.get(id)), episodeTypes: types.get(id) ?? new Map() }));
   const t = tally(all);
+  const pr = proof(stored, all);
 
-  const examples = new Map<string, string[]>();
-  for (const s of all) {
-    for (const list of s.lists) {
-      const rows = s.rows.filter((r) => r.episode === list.episode), held = s.held.filter((h) => h.episode === list.episode);
-      for (const c of classesOf(list, rows, held)) {
-        const at = examples.get(c) ?? [];
-        if (at.length < EXAMPLES) at.push(exampleText(s.seriesId, list, rows, held));
-        examples.set(c, at);
-      }
-    }
+  const classes = new Map<string, string[]>();
+  for (const s of all) for (const l of s.lists) {
+    const rows = s.rows.filter((r) => r.episode === l.episode);
+    const c = classOf(l, rows);
+    classes.set(c, [...(classes.get(c) ?? []), exampleText(s.seriesId, l, rows)]);
   }
 
-  const line = (s: string) => console.log(s);
   line(`[convert-episode-chapters] ${stored.length} positions of ${bySeries.size} series read${DRY ? ' — DRY RUN, nothing written' : ''}`);
-  line('\nLists');
-  line(`  read ${t.lists.read} · converted ${t.lists.converted} · left out ${t.lists.read - t.lists.converted}`);
-  for (const [k, n] of Object.entries(t.lists.leftOut)) if (n) line(`  left out, ${LIST_REASONS[k as keyof typeof LIST_REASONS]}: ${n}`);
-  line('\nEntries');
-  line(`  read ${t.entries.read} · plain ${t.entries.plain} · worded ${t.entries.worded} · neither ${t.entries.other}`);
-  line(`  written whole ${t.entries.written} · written in part ${t.entries.writtenInPart} · held whole ${t.entries.heldWhole} · ${ENTRY_REASONS.worded} ${t.entries.worded_kept} · ${ENTRY_REASONS.in_list} ${t.entries.inLeftOutList}`);
-  line('\nRows');
-  line(`  ${t.rows.total} rows`);
-  line(`  by extent: ${fmt(t.rows.byExtent)}`);
-  line(`  by written_by: ${fmt(t.rows.byWriter)}`);
-  line(`  by certainty: ${fmt(t.rows.byCertainty)}`);
-  line('\nA chapter two positions both list plainly (rows)');
-  line(`  in a row, written partially_adapted: ${t.shared.consecutive}`);
-  line(`  held, ${ROW_REASONS.apart}: ${t.shared.apart}`);
-  line(`  held, ${ROW_REASONS.twice}: ${t.shared.twice}`);
+  line('\nConverted');
+  line(`  lists ${t.lists.converted} · rows ${t.rows.total}`);
+  line(`  rows by extent: ${fmt(t.rows.byExtent)}`);
+  line(`  rows by written_by: ${fmt(t.rows.byWriter)}`);
+  line(`  rows by certainty: ${fmt(t.rows.byCertainty)}`);
+  line(`  the boundary case: ${t.boundary.lists} lists, ${t.boundary.rows} rows partially_adapted`);
+  line('\nWaiting for step 3, by reason (the first that applies)');
+  line(`  lists ${t.lists.read - t.lists.converted}`);
+  for (const k of WAIT_ORDER) line(`  ${k} (${WAIT_WORDS[k]}): ${t.lists.waiting[k]}`);
+  line('\nEntries the converter read');
+  line(`  ${t.entries.read}: plain ${t.entries.plain} · worded ${t.entries.worded} · cannot be counted ${t.entries.uncountable} · written oddly ${t.entries.odd}`);
+  line('\nAgainst DESIGN §1 (read 2026-12-14), by the plain pass');
+  for (const [k, words] of [['listsWithSentence', 'lists with a sentence'], ['entries', 'entries'], ['plainEntries', 'plain entries']] as const) {
+    const now = pr.figures[k], then = DESIGN_FIGURES[k];
+    line(`  ${words}: ${now} now · ${then} in the note · difference ${now - then >= 0 ? '+' : ''}${now - then}`);
+  }
   line('\nThe totals a second way');
-  for (const c of t.checks) line(`  ${c.ok ? 'ok  ' : 'MISS'} ${c.name}: ${c.left} = ${c.right}`);
-  line('\nExamples (series, episode: the sentence → the rows)');
-  for (const [c, xs] of [...examples].sort(([a], [b]) => a.localeCompare(b))) {
-    line(`  ${c}`);
-    for (const x of xs) line(`    ${x}`);
+  for (const c of pr.checks) line(`  ${c.ok ? 'ok  ' : 'MISS'} ${c.name}: ${c.left} = ${c.right}`);
+  line('\nExamples, spread across each class (series, episode: the sentence → the rows)');
+  for (const [c, xs] of [...classes].sort(([a], [b]) => a.localeCompare(b))) {
+    line(`  ${c} (${xs.length})`);
+    for (const x of spread(xs)) line(`    ${x}`);
   }
 
-  const miss = t.checks.filter((c) => !c.ok);
-  if (miss.length) throw new Error(`a miscount: ${miss.map((c) => c.name).join('; ')} — nothing written`);
+  const miss = pr.checks.filter((c) => !c.ok);
+  if (miss.length) throw new Error(`a miscount: ${miss.map((c) => c.name).join('; ')}. Nothing written`);
   if (DRY) return;
 
-  const { count, error: countError } = await db.from('episode_chapters').select('id', { count: 'exact', head: true });
-  if (countError) throw new Error(`episode_chapters: ${countError.message}`);
-  if ((count ?? 0) > 0) throw new Error(`episode_chapters already holds ${count} rows: refused (there is no replace; nothing written)`);
-
   const rows = all.flatMap((s) => s.rows);
+  if (rows.length !== EXPECT) throw new Error(`computed ${rows.length} rows, the dry run read said ${EXPECT}: refused, nothing written (a sentence changed since)`);
+  const before = await tableCount();
+  if (before > 0) throw new Error(`episode_chapters already holds ${before} rows: refused (there is no replace; nothing written)`);
+
   const runId = await startRun('resolve');
   const written: number[] = [];
   try {
@@ -95,27 +117,22 @@ async function main() {
       if (error) throw new Error(`insert at row ${i}: ${error.message}`);
       written.push(...(data ?? []).map((r: { id: number }) => r.id));
     }
-    const { count: after, error: afterError } = await db.from('episode_chapters').select('id', { count: 'exact', head: true });
-    if (afterError) throw new Error(`episode_chapters read back: ${afterError.message}`);
+    const after = await tableCount();
     if (after !== rows.length) throw new Error(`read back ${after} rows, wrote ${rows.length}`);
   } catch (e) {
-    // a run that cannot finish takes back exactly the rows it wrote, by their ids, so the table is as it found it
-    let back = 0;
-    for (let i = 0; i < written.length; i += CHUNK) {
-      const ids = written.slice(i, i + CHUNK);
-      const { error } = await db.from('episode_chapters').delete().in('id', ids);
-      if (!error) back += ids.length;
-    }
-    await finishRun(runId, 'error', { fetched: stored.length, unchanged: 0, changed: written.length - back, flagged: 0 }, `convert-episode-chapters: ${(e as Error).message}; ${back} of ${written.length} rows written taken back`);
-    throw e;
+    // take back the rows this run wrote, by their ids, then count the table again: what is left is said, never assumed
+    for (let i = 0; i < written.length; i += CHUNK) await db.from('episode_chapters').delete().in('id', written.slice(i, i + CHUNK));
+    let left: number | string;
+    try { left = await tableCount(); } catch (err) { left = `unknown (${(err as Error).message})`; }
+    const said = left === 0 ? 'the table holds no row again' : `the table still holds ${left} rows: look before any rerun`;
+    await finishRun(runId, 'error', { fetched: stored.length, unchanged: 0, changed: written.length, flagged: 0 }, `convert-episode-chapters: ${(e as Error).message}; ${said}`);
+    throw new Error(`${(e as Error).message}; ${said}`, { cause: e });
   }
-  const held = t.chapters.held.apart + t.chapters.held.twice;
-  const note = `convert-episode-chapters: ${rows.length} rows from ${t.lists.converted} of ${t.lists.read} lists; ${held} rows held; ${t.entries.worded_kept} worded entries kept for step 3 (RM78)`;
-  await finishRun(runId, 'ok', { fetched: stored.length, unchanged: 0, changed: rows.length, flagged: held }, note);
+  const waiting = t.lists.read - t.lists.converted;
+  const note = `convert-episode-chapters: ${rows.length} rows from ${t.lists.converted} of ${t.lists.read} lists; ${waiting} lists wait for step 3 (RM78)`;
+  await finishRun(runId, 'ok', { fetched: stored.length, unchanged: 0, changed: rows.length, flagged: waiting }, note);
   line(`\n[convert-episode-chapters] ${note}`);
 }
-
-const fmt = (m: Record<string, number>) => Object.entries(m).sort(([, a], [, b]) => b - a).map(([k, n]) => `${k} ${n}`).join(' · ');
 
 // ends by returning, never process.exit(), since it has used fetch (kit K70)
 main().catch((e) => { console.error(`[convert-episode-chapters] ${(e as Error).message}`); process.exitCode = 1; });

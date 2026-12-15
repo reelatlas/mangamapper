@@ -141,10 +141,13 @@ healer `anilist-restage.ts` (any MEDIA_FIELDS change in `lib/anilist.ts`).
 
 `convert-episode-chapters.ts` (RM78 step 2) is an event entry of the HEAL
 roster: once, after the `episode_chapters` migration is applied and I have read
-its `--dry-run` (lists, entries and rows counted by reason, extent, writer and
-certainty; ten examples a class; the totals a second way). `--apply` writes only
-into `episode_chapters` and is refused while the table holds a row; neither flag
-is refused.
+its `--dry-run`. A list is written whole or waits whole for step 3, with one
+reason. The dry run shows the converted lists and their rows (by extent, writer
+and certainty), the waiting lists by reason, examples spread across each class,
+DESIGN §1's three figures with the difference, and the totals a second way.
+`--apply --expect-rows N` writes `episode_chapters` and its `ingest_runs` row and
+nothing else. It is refused unless it computes exactly N rows, while the table
+holds a row, or on any failed check; given neither flag, it is refused.
 
 Research batches since batch 18 apply through the standing ruling maps and
 `npm run heal` — there is no `apply-research-batch-N.ts` any more

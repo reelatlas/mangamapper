@@ -1,6 +1,6 @@
 # RM78: an episode's chapters as rows
 
-**Status: open, a draft for my read (2026-12-14). Nothing is built and no database change is made until my yes.**
+**Status: my six calls answered 2026-12-15 (each recommendation). Steps 1 and 2 are built; no row is written until I have seen the dry run.**
 The page to try it on, any real episode's sentence beside the rows it would become: https://claude.ai/artifact/F89TXih4MuWQDC1smk79rT
 (its source: `docs/restructure/2026-12-14-rm78/page/`).
 The roadmap item: `docs/PLAN.md` RM78. My go for rows: `docs/restructure/2026-12-12-rm58/wave4b.md` ▸ "Sources:
@@ -156,9 +156,15 @@ Estimate for steps 1 to 4: three sittings; about 2 million agent tokens, most of
   and "scan reader" is a place a fact was read, never an owner
 - **One shared writer for researched rows**, since thirteen scripts each writing their own is how a rule gets
   inlined (`P2`)
-- **A chapter two episodes both list plainly** (the conversion, 2026-12-15): where they follow one another (`11-12`
-  then `12-13`), both rows are Partially adapted, Worked out, as my continue point reads it today; where they are
-  apart, or one list names it twice, neither row is written until step 3 reads it (`lib/episode-chapters-convert.ts#sharedChapter`)
+- **A list is written whole, or it waits whole for step 3** (the conversion, 2026-12-15): a worded entry can become
+  more or fewer rows than its span, so no place is kept for it. A list waits, with the first reason that applies: a
+  worded entry or one whose chapters cannot be counted; a number written oddly (a leading zero, `1,044` split at its
+  comma, any character but digits, one dot, one hyphen and spaces); a source numbered by volume, until I rule how
+  such a row is stored; a chapter outside its START to END; a chapter listed twice; a chapter another position also lists
+- **The one shared chapter step 2 writes is the boundary case**: it is the last chapter of one list and the first of
+  the next (any list between holds only it), both plain, sharing no other chapter, with no canon or mixed episode
+  between. It is Partially adapted, Worked out, on each, as my continue point reads it today; an overlap of two
+  chapters or more waits (`lib/episode-chapters-convert.ts#boundaryChapters`)
 
 ## 4. My calls
 
