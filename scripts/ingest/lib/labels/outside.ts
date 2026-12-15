@@ -6,7 +6,7 @@ import type { StoredOutside } from './types';
 
 export const OUTSIDE: StoredOutside[] = [
   { table: 'episode_annotations', column: 'basis', key: null, kind: 'left_empty', who: 'rule', how: 'The note is not an acceptance' },
-  { table: 'chapter_anchors', column: 'continue_kind', key: null, kind: 'left_empty', who: 'rule', how: 'No continue point on that position' },
+  { table: 'chapter_anchors', column: 'continue_kind', key: null, kind: 'left_empty', who: 'rule', how: 'Nothing stored: continue at the next chapter' },
   { table: 'watch_order_entries', column: 'relation', key: 'SIDE_STORY', kind: 'kept', who: 'rule', how: 'Kept as AniList gives it' },
   { table: 'watch_order_entries', column: 'relation', key: 'SEQUEL', kind: 'kept', who: 'rule', how: 'Kept as AniList gives it' },
   { table: 'watch_order_entries', column: 'relation', key: 'OTHER', kind: 'kept', who: 'rule', how: 'Kept as AniList gives it' },

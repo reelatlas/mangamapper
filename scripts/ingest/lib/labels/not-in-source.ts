@@ -1,7 +1,7 @@
 // The labels of the block "Material that is not in the source" (RM58 wave 4b stage 1; the words are Sean's,
 // settled 2026-12-13 on the labels page and in the calls that followed it).
 // One record a question. A word is added, renamed or retired here, in its record;
-// labels.test.ts holds the records to the frozen baseline in ./baseline/2026-12-14-rm79/.
+// labels.test.ts holds the records to the frozen baseline in ./baseline/2026-12-15-continue/.
 // Pure: no database import (P2).
 import type { LabelQuestion } from './types';
 

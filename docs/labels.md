@@ -1,8 +1,8 @@
 # Labels — the words that classify an episode, a series and a related work
 
-> GENERATED from `scripts/ingest/lib/labels/*.ts` by `scripts/restructure/gen-labels.ts` — do not edit by hand. A word is added, renamed or retired in its record; `labels.test.ts` holds the records to the baseline of 2026-12-14-rm79 (RM58).
+> GENERATED from `scripts/ingest/lib/labels/*.ts` by `scripts/restructure/gen-labels.ts` — do not edit by hand. A word is added, renamed or retired in its record; `labels.test.ts` holds the records to the baseline of 2026-12-15-continue (RM58).
 
-- questions: 29 · values: 123 (in use 79 · agreed 41 · retired 3) · stored words on a value: 109 · stored words on no value: 14
+- questions: 29 · values: 126 (in use 79 · agreed 43 · retired 4) · stored words on a value: 111 · stored words on no value: 14
 
 ## An episode, and a related work
 
@@ -197,8 +197,8 @@ How settled is it? · `certainty` · One
 |---|---|---|---|---|
 | Derived | `derived` | Read straight from a source by a script | agreed (labels page) |  |
 | Worked out | `worked_out` | Computed by a script from our own stored values | in use (W5) | `chapter_anchors.continue_source` `healer` |
-| Researched | `researched` | Settled by reading several sources | in use (labels page) | `chapter_anchors.source` `manual` (Researched, all of them. Ruled is written from here on); `episode_annotations.origin` `research`; `chapter_anchors.continue_source` `manual` (Hand-set and frozen: no healer may overwrite it. Not counted yet); `volume_boundaries.source` `research` |
-| Ruled | `ruled` | Decided by me | in use (labels page) | `episodes.minted_by` `manual` (Certainty: Ruled, with the source the ruling cites); `episode_annotations.origin` `ruling`; `chapter_anchors.continue_source` `manual` (Hand-set and frozen: no healer may overwrite it. Not counted yet) |
+| Researched | `researched` | Settled by reading several sources | in use (labels page) | `chapter_anchors.source` `manual` (Researched, all of them. Ruled is written from here on); `episode_annotations.origin` `research`; `chapter_anchors.continue_source` `manual` (Hand-set and frozen: no healer may overwrite it); `volume_boundaries.source` `research` |
+| Ruled | `ruled` | Decided by me | in use (labels page) | `episodes.minted_by` `manual` (Certainty: Ruled, with the source the ruling cites); `episode_annotations.origin` `ruling`; `chapter_anchors.continue_source` `manual` (Hand-set and frozen: no healer may overwrite it) |
 
 ### Confidence
 
@@ -241,10 +241,12 @@ Where does the reader pick up the source? · `continue_point` · One
 
 | label | stored key | what it means | status | stored today as |
 |---|---|---|---|---|
-| Mid-chapter | `mid_chapter` | The episode stopped partway through: start that chapter again | in use (labels page) | `chapter_anchors.continue_kind` `open` |
-| Next chapter | `next_chapter` | The episode ended on a chapter's last page | in use (labels page) | `chapter_anchors.continue_kind` `walk` |
-| Skipped chapter | `skipped_chapter` | The anime jumped over a chapter: read it first | in use (labels page) | `chapter_anchors.continue_kind` `hole` |
-| After the finale | `after_the_finale` | The anime is over, and the source goes on from here | in use (labels page) | `chapter_anchors.continue_kind` `post_series` |
+| Partially adapted | `partially_adapted` | The episode stopped partway through: start that chapter again | in use (labels page) | `chapter_anchors.continue_kind` `open`; `chapter_anchors.continue_kind` `walk` (The point is the episode's last chapter) |
+| Next chapter | `next_chapter` | The episode finished its last chapter: start the next one | in use (labels page) | `chapter_anchors.continue_kind` `walk` (The point is the chapter after the episode's last) |
+| Next new chapter | `next_new_chapter` | The next chapters were adapted earlier: start at the first one that was not | in use (RM58) | `chapter_anchors.continue_kind` `walk` (The point is further on, past chapters an earlier episode adapted) |
+| Last episode | `last_episode` | The source goes on past the anime | in use (labels page) | `chapter_anchors.continue_kind` `post_series` |
+| Manga fully adapted | `manga_fully_adapted` | The anime reached the source's last chapter and left none out | agreed (RM58) |  |
+| Skipped chapter | `hole` | The anime jumped over a chapter: read it first | retired (labels page) | `chapter_anchors.continue_kind` `hole` |
 | parity | `parity` |  | retired (labels page) | `chapter_anchors.continue_kind` `parity` [fix] (Its healer is written; the dry run comes to me first) |
 
 ### Source beyond the anime
@@ -302,6 +304,7 @@ Can episodes be tied to chapters? · `chapters` · One
 | label | stored key | what it means | status | stored today as |
 |---|---|---|---|---|
 | Mapped | `mapped` | Episodes are tied to chapters | in use (labels page) | `series.mapping_mode` `chapter` (The answer is worked out from what the series holds) |
+| Out of order | `out_of_order` | Over half its mapped episodes go back in the source: no continue point on its rows | agreed (RM58) |  |
 | Loosely mapped | `loosely_mapped` | Episodes are tied to chapters, out of the source's order: no series-wide position or continue point | in use (labels page) | `series.mapping_mode` `loose` |
 | Nothing to map | `nothing_to_map` | The source has no chapters: an anime-first series, a visual novel, a video game | in use (W3) | `series.mapping_mode` `chapter` (The answer is worked out from what the series holds) |
 | Not mapped yet | `not_mapped_yet` | The series has a source, and no episode is tied to a chapter yet | in use (W3) | `series.mapping_mode` `chapter` (The answer is worked out from what the series holds) |
@@ -317,7 +320,7 @@ Is the source still coming out? · `source_status` · One
 | Finished | `finished` | The source has ended | in use (labels page) | `series.manga_status` `finished` |
 | Publishing | `publishing` | The source is still coming out | in use (labels page) | `series.manga_status` `publishing` |
 | Hiatus | `hiatus` | The source is paused, not ended | in use (labels page) | `series.manga_status` `hiatus` (On no series today) |
-| Discontinued | `discontinued` | Stopped without an ending | in use (RM79) | `series.manga_status` `discontinued` (On no series today: only a ruling stores it) |
+| Discontinued | `discontinued` | Stopped without an ending | in use (RM79) | `series.manga_status` `discontinued` (Stored by a ruling, or where AniList marks the source cancelled) |
 | None | `none` | No separate source: an anime-first series | in use (labels page) | `series.manga_status` `none` (Anime-first: no separate source) |
 | Not read yet | `not_read_yet` | The series has a source, and nothing reads its status yet | in use (W7) | `series.manga_status` `none` (A series with a source whose status no pull reads) |
 
@@ -407,7 +410,7 @@ A column left empty on purpose, and AniList's own relation words, kept as AniLis
 | stored in | word | kept as | how |
 |---|---|---|---|
 | `episode_annotations.basis` | nothing set | left empty | The note is not an acceptance |
-| `chapter_anchors.continue_kind` | nothing set | left empty | No continue point on that position |
+| `chapter_anchors.continue_kind` | nothing set | left empty | Nothing stored: continue at the next chapter |
 | `watch_order_entries.relation` | `SIDE_STORY` | kept | Kept as AniList gives it |
 | `watch_order_entries.relation` | `SEQUEL` | kept | Kept as AniList gives it |
 | `watch_order_entries.relation` | `OTHER` | kept | Kept as AniList gives it |
