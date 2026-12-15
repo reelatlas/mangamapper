@@ -13,7 +13,7 @@
 //      shape outside parentheses (`1,044`, `1,144`), or a character outside digits, one dot, one hyphen and spaces (an
 //      en or em dash, a non-breaking space inside an entry, a full-width digit). A space of any kind at an entry's
 //      edge is trimmed by the splitter, and the entry reads plain. Never a zero stripped to make a number (P6)
-//   1c the series' source is not a manga (its kind's unit is not `chapter`): which work its numbers count in is not
+//   1c the series' source is not counted in chapters (its kind's unit is not `chapter`; a manhwa converts): which work its numbers count in is not
 //      stored yet, pending my ruling on that shape
 //   1d a chapter outside the position's own START to END (a null START: no lower bound)
 //   1e a chapter listed twice in the list
@@ -54,7 +54,7 @@ export type SeriesFacts = {
   episodeTypes: ReadonlyMap<number, string>;
 };
 
-/** the source is not a manga: its kind's unit is not `chapter` (lib/rulings/source-kinds.ts). Decided from the kind
+/** the source is not counted in chapters: its kind's unit is not `chapter` (a manhwa, a manhua, a webtoon convert) (lib/rulings/source-kinds.ts). Decided from the kind
  * alone: Re:Zero counts in the novel's volumes, Slime in its manga's chapters, The Apothecary Diaries with no manga
  * attached, and no stored fact says which work a series' numbers count in, so an empty `work` would say something
  * false (RM78 round 3, 2026-12-15; the shape is mine to rule). An unknown kind waits too */
@@ -100,7 +100,7 @@ export const WAIT_WORDS: Record<WaitReason, string> = {
   worded_entry: 'a worded entry',
   uncountable_entry: 'an entry whose chapters cannot be counted',
   odd_number: 'a number written oddly',
-  work_not_stored: 'the source is not a manga: which work its numbers count in is not stored yet',
+  work_not_stored: 'the source is not counted in chapters: which work its numbers count in is not stored yet',
   outside_start_end: 'a chapter outside its START to END',
   listed_twice: 'a chapter listed twice',
   shared_chapter: 'a chapter another position also lists',

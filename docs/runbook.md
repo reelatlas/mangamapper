@@ -143,11 +143,13 @@ healer `anilist-restage.ts` (any MEDIA_FIELDS change in `lib/anilist.ts`).
 roster: once, after the `episode_chapters` migration is applied and I have read
 its `--dry-run`. A list is written whole or waits whole for step 3, with one
 reason. The dry run shows the converted lists and their rows (by extent, writer
-and certainty), the waiting lists by reason, examples spread across each class,
-DESIGN §1's three figures with the difference, and the totals a second way.
-`--apply --expect-rows N` writes `episode_chapters` and its `ingest_runs` row and
-nothing else. It is refused unless it computes exactly N rows, while the table
-holds a row, or on any failed check; given neither flag, it is refused.
+and certainty), the waiting lists by reason and by writer, examples spread
+across each class with a shared chapter's partner sentences, the lists the two
+passes split differently, DESIGN §1's three figures with the difference, the
+tallies, and the checks. `--apply --expect-rows N` writes `episode_chapters` and
+its `ingest_runs` row and nothing else. It is refused unless it computes exactly
+N rows, while the table holds a row, or on any failed check. Both flags together
+are refused, and so is neither.
 
 Research batches since batch 18 apply through the standing ruling maps and
 `npm run heal` — there is no `apply-research-batch-N.ts` any more

@@ -104,7 +104,7 @@ describe('1b a number written oddly (never a zero stripped to make one, P6)', ()
   });
 });
 
-describe('1c a source that is not a manga: which work its numbers count in is not stored', () => {
+describe('1c a source not counted in chapters: which work its numbers count in is not stored', () => {
   it('waits on a novel series, whatever its list', () => {
     expect(one('3-4', undefined, facts(40, {}, true)).lists[0].wait).toBe('work_not_stored');
   });

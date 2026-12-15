@@ -8,7 +8,7 @@
 //   --apply --expect-rows N   writes the rows into episode_chapters and opens and closes its ingest_runs row; refused
 //                             unless the rows it computes are exactly N (the dry run's figure: the cron rewrites
 //                             sentences daily), while the table holds any row, or when a proof check fails
-// Neither: refused. It writes nothing else.
+// Both flags together, or neither: refused. It writes nothing else.
 //   npx tsx --env-file=.env.ingest scripts/ingest/convert-episode-chapters.ts --dry-run
 
 import { db, finishRun, selectAll, startRun } from './lib/db';
