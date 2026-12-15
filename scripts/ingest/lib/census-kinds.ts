@@ -73,9 +73,9 @@ export const CENSUS_CLASS_KINDS: Record<string, CensusClassKind> = {
   series_without_source_status: 'listing',
   // G61 (2026-12-15): a stored source status its own staging contradicts. The writers' lookup and heal-source-status hold
   // it at zero, as names_origins_drift (stored ≠ derived from staging) and ruling_violation (stored ≠ the map) are held:
-  // a violation. Its neighbor, an empty chapter or volume total the staged manga holds, has no writer yet and waits on my
-  // decision of which path writes it: a listing until then
-  source_status_drift: 'violation', source_totals_unstored: 'listing',
+  // a violation. Its neighbor, a chapter or volume total the stitched paths' writer would change, waits on my ruling of
+  // the totals' dry run: a listing until then
+  source_status_drift: 'violation', source_totals_drift: 'listing',
   // G61: a row whose source status the lookup cannot tell (its manga off its head's staged edges, or its head not
   // staged) waits on a person — a restage, a re-resolve or a ruling of the link — as series_without_source_kind (the
   // fail-closed null) and adoption_held do: a queue

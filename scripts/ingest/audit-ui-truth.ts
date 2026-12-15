@@ -47,7 +47,7 @@ import { deriveSourceRelation, isParallelSeries, MANGA_LINK_OVERRIDES } from './
 import { arcOfEpisode, arcsPartitionProblems, RULED_ARCS } from './lib/rulings/arcs';
 import { correspondenceCoverage, correspondenceProblem, type Alignment } from './lib/rulings/correspondence';
 import { CHAPTER_SPACE_OVERRIDES } from './lib/rulings/chapter-spaces';
-import { pickManga, stagedTotalsUnstored, type ScopeRow } from './lib/resolve';
+import { pickManga, stagedTotalsDrift, type ScopeRow } from './lib/resolve';
 import { annotationProblem } from './lib/annotations';
 import { loadAllEpisodeTies, sideSourceStandingProblem } from './lib/side-source';
 import { REVIEWED_NUMBERED_SPECIALS } from './lib/rulings/reviewed-specials';
@@ -127,7 +127,7 @@ async function main() {
     title_incomplete: [], airdate_incomplete: [], airdate_regression: [], airdate_withheld: [], episode_date_off_window: [], asterisk_unreviewed: [],
     fractional_unmodeled: [], annotation_invalid: [], annotation_retired_standing: [], afl_anime_canon_unruled: [], format_missing: [], episode_without_component: [], watch_order_kind_missing: [],
     permanence_candidate: [], permanence_violation: [], series_without_franchise: [], identity_registry_gap: [], adoption_held: [], series_staged: [], series_deleted_unruled: [], mixed_fragment_only: [], run_stuck: [], unverified_share: [], sliver_only_anchor: [], chain_source_unmapped: [], side_source_on_chain: [], source_work_unlabelled: [], grid_unminted: [], type_source_disagreement: [], type_default_unclassified: [], side_source_unadopted: [],
-    series_without_source_kind: [], original_with_source_status: [], series_without_source_status: [], source_status_drift: [], source_status_untold: [], source_totals_unstored: [], names_origins_drift: [], no_source: [], no_instrument: [], ok_full: [], ok_no_volume: [], ok_loose: [], ok_parallel: [],
+    series_without_source_kind: [], original_with_source_status: [], series_without_source_status: [], source_status_drift: [], source_status_untold: [], source_totals_drift: [], names_origins_drift: [], no_source: [], no_instrument: [], ok_full: [], ok_no_volume: [], ok_loose: [], ok_parallel: [],
     source_relation_missing: [], parallel_has_anchor: [], arcs_not_partition: [], arc_row_conflict: [], correspondence_invalid: [], correspondence_incomplete: [],
     pending_airing_no_anchor: [], pending_finished_no_totals: [], pending_no_canon: [],
     flags_open: [],
@@ -408,10 +408,11 @@ async function main() {
     const fromStaging = stagedSourceStatusDrift(series, headOf);
     for (const d of fromStaging.drift) classes.source_status_drift.push(`${d.id}: manga_status stored '${d.stored}' ≠ staged '${d.staged}' (G61) — run heal-source-status`);
     for (const u of fromStaging.untold) classes.source_status_untold.push(`${untoldLine(u)} (G61) — restage its head, or re-resolve its manga link`);
-    // G61's neighbor, a listing: a chapter or volume total stored empty where the full resolve would store a number,
-    // each field through the scope and the ruled chapter space (lib/resolve.ts#stagedTotals)
+    // G61, a listing: a chapter or volume total the stitched paths' writer would change (lib/resolve.ts#stagedTotalsDrift,
+    // the patch totalsWrite gives, each field through the scope and the ruled chapter space); a listing until my ruling
+    // on the totals' dry run
     const scopes = new Map((await selectAll<ScopeRow & { series_id: string }>('series_scopes', '*', (q) => q.order('series_id'))).map((r) => [r.series_id, r]));
-    for (const t of stagedTotalsUnstored(series, headOf, (id) => scopes.get(id))) classes.source_totals_unstored.push(`${t.id}: ${t.field} stored empty, the full resolve would store ${t.staged} (G61's neighbor)`);
+    for (const t of stagedTotalsDrift(series, headOf, (id) => scopes.get(id))) classes.source_totals_drift.push(`${t.id}: ${t.field} stored '${t.stored}' → staged '${t.staged}' (G61) — run heal-source-status`);
   }
   // T29 format axis (T4.4, 2026-08-26): every row's format must equal the
   // derivation (component kind + FORMAT_OVERRIDES) — a disagreement is a

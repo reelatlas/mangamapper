@@ -244,7 +244,7 @@
 - `G58` Budgeted edges: structural hash, deferral, closed run row — aka `budgeted edge`, `structural hash`, `volatile fields`, `edge wall clock`, `run_stuck`, `deferred not skipped`, `the refresh-anilist lesson`, `aniListHash`, `time budget`, `resolved_hash`, `resolve debt`, `anilist_resolve_debt`, `airing-first queue`, `refreshAniList`, `stampResolved`, `the catch-up`, `the airing writer fix`
 - `G59` The mint rule: who creates the grid when AFL has nothing — aka `the mint rule`, `who mints the grid`, `grid minting`, `ruled wiki page`, `WIKI_PAGES`, `MINTED_GRIDS`, `manual grid`, `grid_unminted`, `AFL has nothing`, `wiki writer dry run`, `family-offset carry`, `companion-table guard`, `the finder searches every variant`, `titleCased`, `extractMainArticles`, `season sub-articles`
 - `G60` Rankings are a reader: a ranked queue, never authority — aka `rankings`, `the rankings reader`, `AniList rankings`, `ingest_anilist_rankings`, `seed_candidate`, `the seed queue`, `seed engine`, `product fit`, `productFitScore`, `the score`, `refresh-discovery`, `the fifth bundle`, `weekly discovery`, `LISTS`, `snapshotRankings`, `seedCandidates`, `manga-first`, `popularity is a sort key`, `rank is a sort key`, `top 500`
-- `G61` Every path that stamps resolved writes the source status — aka `stored source status follows staging`, `source status on every refresh path`, `stagedSourceStatus`, `sourceStatusWrite`, `stitchedVolatileUpdate`, `the volatile path writes the source status`, `a stamp hides a field it did not write`, `source_status_drift`, `source_totals_unstored`
+- `G61` A resolved stamp covers the source status and the totals — aka `stored source status follows staging`, `source status on every refresh path`, `stagedSourceStatus`, `sourceStatusWrite`, `stitchedVolatileUpdate`, `the volatile path writes the source status`, `a stamp hides a field it did not write`, `source_status_drift`, `source_status_untold`, `source_totals_drift`, `the totals writer`, `standingSourceWrite`, `--status-only`
 
 **V — Volumes & boundaries** (11)
 - `V1` Monotonic starts, or the row is not data — aka `monotonic-start gate`, `MONOTONIC-START rule`, `monotonic boundaries`, `monotonic starts`, `Sailor Moon v3 report`, `Sailor Moon "v3: chs 10-3"`
@@ -3341,18 +3341,19 @@ AniList's ranked lists are a READER of an existing source, never a fifth source 
 - retired wording (P38): “airing / upcoming novel-sourced, all-time popularity top 500 manga and top 200 novel, trending, and MANGA-FIRST”
 - see: I42, I43, I44, P39, G51, G47, G58, G50, R4, I21, T25, P3
 
-### G61 · Every path that stamps resolved writes the source status
+### G61 · A resolved stamp covers the source status and the totals
 
-A series' stored source status (series.manga_status) is what mangaStatusFor gives for the manga node staged for it, on every path that marks the series resolved: the full resolve and aggregate pick the node, and a path that keeps the row's manga (refreshStitchedVolatile, the stitched branch of resolveSeries, rekeySeries) reads it again through lib/rulings/source-kinds.ts#stagedSourceStatus, the node on the head's staged relation edges (the row's anilist_id) whose id is the row's manga_anilist_id, before it stamps. A ruled status holds over staging on every path (T32). A stored manga id the head's edges do not hold cannot be told: the stored value is left alone, never a default written over it (P6). A stored status that staging contradicts is listed by the census and repaired by heal-source-status, whose dry run is read first.
+A series' stored source status (series.manga_status) is what mangaStatusFor gives for the manga node staged for it, and its chapter and volume totals (total_chapters, total_volumes) are what the full resolve would store from that node (its chapters and volumes through applyScope's pure part, scopeFields, then ruledChapterSpace, field by field), on every path that marks the series resolved. The full resolve and aggregate pick the node; a path that keeps the row's manga reads it again as the node on the head's staged relation edges (the row's anilist_id) whose id is the row's manga_anilist_id, before it stamps: refreshStitchedVolatile and the stitched branch of resolveSeries through lib/resolve.ts#standingSourceWrite (the status and both totals), rekeySeries through lib/rulings/source-kinds.ts#stagedSourceStatus (the status). A ruled status holds over staging on every path (T32). Where the stored manga id is not on the head's edges, or the head is not staged, the lookup cannot tell: the two stitched paths and heal-source-status leave the stored values as they are, and rekeySeries refuses the row whole (it throws, so nothing is written). A total the staged node does not hold is never written over a stored number, and manga_start_volume and manga_start_chapter are never touched (P6). A stored status that staging contradicts is a violation (source_status_drift), a row the lookup cannot tell a queue (source_status_untold), a total the writer would change a listing (source_totals_drift); heal-source-status repairs the status and the totals apart (--status-only leaves the totals out), its dry run read first.
 
-*Why:* 2026-12-15: six series stored 'publishing' while the manga staged for them read FINISHED or CANCELLED (Witch Watch, The Summer Hikaru Died, High School of the Dead, Sakamoto Days, Seraph of the End, In the Clear Moonlit Dusk). lib/anilist-refresh.ts#resolveInputsOf sends a series with no AFL page, or more than one ranged component, to refreshStitchedVolatile, which wrote the aired and total episodes, dates, status and metrics and never manga_status, then stamped the components resolved (G58), so the refresh saw no debt and never queued the series again; the stitched branch of resolveSeries did the same. The chapter and volume totals have the same gap and are a decision of their own.
+*Why:* 2026-12-15: six series stored 'publishing' while the manga staged for them read FINISHED or CANCELLED (Witch Watch, The Summer Hikaru Died, High School of the Dead, Sakamoto Days, Seraph of the End, In the Clear Moonlit Dusk). lib/anilist-refresh.ts#resolveInputsOf sends a series with no AFL page, or more than one ranged component, to refreshStitchedVolatile, which wrote the aired and total episodes, dates, status and metrics and never manga_status, then stamped the components resolved (G58), so the refresh saw no debt and never queued the series again; the stitched branch of resolveSeries did the same. The chapter and volume totals had the same gap (five of the six stored none where staging held them); I said yes the same day to the same fix filling them, after its own dry run.
 
 - ruled session 2026-12-15 (the session's brief for builder S, 2026-12-15 (the rule's words; CANCELLED -> discontinued on my yes of the same day))
 - layer **writer**
-- enforced: [lib/rulings/source-kinds.ts#stagedSourceStatus](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/rulings/source-kinds.ts#stagedMangaNode](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/rulings/source-kinds.ts#sourceStatusWrite](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/resolve.ts#stitchedVolatileUpdate](../scripts/ingest/lib/resolve.ts) · [lib/resolve.ts#refreshStitchedVolatile](../scripts/ingest/lib/resolve.ts) · [lib/resolve.ts#resolveSeries](../scripts/ingest/lib/resolve.ts) · [lib/chain.ts#rekeySeries](../scripts/ingest/lib/chain.ts) · [lib/rulings/source-kinds.ts#stagedSourceStatusDrift](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/resolve.ts#stagedTotals](../scripts/ingest/lib/resolve.ts) · [lib/resolve.ts#stagedTotalsUnstored](../scripts/ingest/lib/resolve.ts) · [lib/resolve.ts#scopeFields](../scripts/ingest/lib/resolve.ts) · [heal-source-status.ts](../scripts/ingest/heal-source-status.ts) · [lib/source-status-heal.ts#healSourceStatus](../scripts/ingest/lib/source-status-heal.ts) · [audit-ui-truth.ts#source_status_untold](../scripts/ingest/audit-ui-truth.ts) · [audit-ui-truth.ts#source_status_drift](../scripts/ingest/audit-ui-truth.ts) · [audit-ui-truth.ts#source_totals_unstored](../scripts/ingest/audit-ui-truth.ts)
-- audit: `source_status_drift`, `source_status_untold`, `source_totals_unstored`
+- enforced: [lib/rulings/source-kinds.ts#stagedSourceStatus](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/rulings/source-kinds.ts#stagedMangaNode](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/rulings/source-kinds.ts#sourceStatusWrite](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/resolve.ts#stitchedVolatileUpdate](../scripts/ingest/lib/resolve.ts) · [lib/resolve.ts#refreshStitchedVolatile](../scripts/ingest/lib/resolve.ts) · [lib/resolve.ts#resolveSeries](../scripts/ingest/lib/resolve.ts) · [lib/chain.ts#rekeySeries](../scripts/ingest/lib/chain.ts) · [lib/rulings/source-kinds.ts#stagedSourceStatusDrift](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/resolve.ts#stagedTotals](../scripts/ingest/lib/resolve.ts) · [lib/resolve.ts#stagedTotalsDrift](../scripts/ingest/lib/resolve.ts) · [lib/resolve.ts#totalsWrite](../scripts/ingest/lib/resolve.ts) · [lib/resolve.ts#standingSourceWrite](../scripts/ingest/lib/resolve.ts) · [lib/resolve.ts#scopeFields](../scripts/ingest/lib/resolve.ts) · [heal-source-status.ts](../scripts/ingest/heal-source-status.ts) · [lib/source-status-heal.ts#healSourceStatus](../scripts/ingest/lib/source-status-heal.ts) · [audit-ui-truth.ts#source_status_untold](../scripts/ingest/audit-ui-truth.ts) · [audit-ui-truth.ts#source_status_drift](../scripts/ingest/audit-ui-truth.ts) · [audit-ui-truth.ts#source_totals_drift](../scripts/ingest/audit-ui-truth.ts)
+- audit: `source_status_drift`, `source_status_untold`, `source_totals_drift`
 - witnesses: Witch Watch, The Summer Hikaru Died, High School of the Dead, Sakamoto Days, Seraph of the End, In the Clear Moonlit Dusk (2026-12-15: stored publishing over a FINISHED or CANCELLED manga), scripts/ingest/lib/resolve-volatile.test.ts
-- aliases: stored source status follows staging, source status on every refresh path, stagedSourceStatus, sourceStatusWrite, stitchedVolatileUpdate, the volatile path writes the source status, a stamp hides a field it did not write, source_status_drift, source_totals_unstored
+- aliases: stored source status follows staging, source status on every refresh path, stagedSourceStatus, sourceStatusWrite, stitchedVolatileUpdate, the volatile path writes the source status, a stamp hides a field it did not write, source_status_drift, source_status_untold, source_totals_drift, the totals writer, standingSourceWrite, --status-only
+- retired wording (P38): “the stored value is left alone, never a default written over it”
 - see: G58, T22, T32, P6, P2, P5
 
 ## V — Volumes & boundaries
@@ -4429,6 +4430,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 
 ## Alias index
 
+- --status-only → `G61`
 - * Filler marker → `T16`
 - /add-rule → `P31`
 - /discover → `I42`
@@ -5586,7 +5588,8 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - SOURCE_RELATION_OVERRIDES → `I40`
 - source_status_drift → `G61`
 - SOURCE_STATUS_OVERRIDES → `T32`
-- source_totals_unstored → `G61`
+- source_status_untold → `G61`
+- source_totals_drift → `G61`
 - source_type derivation → `T20`
 - source_type vocabulary → `T20`
 - SOURCE_TYPE_OVERRIDES → `T25`
@@ -5619,6 +5622,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - stale-zone healing → `N19`
 - stampResolved → `G58`
 - standing migration → `T27`
+- standingSourceWrite → `G61`
 - START = first chapter animated → `A10`
 - START majority rule → `A11`
 - start reaches back → `A18`
@@ -5739,6 +5743,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - the three layers → `I45`
 - the timelines model → `T30`
 - the tombstone ledger → `P40`
+- the totals writer → `G61`
 - the umbrella → `I43`
 - the unverified share → `T28`
 - the verifier → `P19`

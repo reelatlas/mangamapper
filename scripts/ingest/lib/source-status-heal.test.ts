@@ -20,8 +20,8 @@ const head = (id: number, manga: { id: number; status: string | null; chapters?:
 const seed = () =>
   new FakeDb({
     series: [
-      { id: 'made-up-finished', anilist_id: 1, manga_anilist_id: 101, manga_status: 'publishing', total_chapters: 120, total_volumes: 12 },
-      { id: 'made-up-cancelled', anilist_id: 2, manga_anilist_id: 102, manga_status: 'publishing', total_chapters: 40, total_volumes: 5 },
+      { id: 'made-up-finished', anilist_id: 1, manga_anilist_id: 101, manga_status: 'publishing', total_chapters: 110, total_volumes: 12, manga_start_chapter: 5 },
+      { id: 'made-up-cancelled', anilist_id: 2, manga_anilist_id: 102, manga_status: 'publishing', total_chapters: null, total_volumes: null },
       { id: 'made-up-agrees', anilist_id: 3, manga_anilist_id: 103, manga_status: 'publishing', total_chapters: null, total_volumes: 3 },
       { id: 'made-up-off-edges', anilist_id: 1, manga_anilist_id: 999, manga_status: 'hiatus', total_chapters: null, total_volumes: null },
       { id: 'made-up-unstaged', anilist_id: 77, manga_anilist_id: 105, manga_status: 'publishing', total_chapters: null, total_volumes: null },
@@ -54,7 +54,16 @@ describe('healSourceStatus: the derived case (G61)', () => {
       '  made-up-unstaged: head 77 not staged, left as stored',
     ]));
     expect(lines.some((l) => l.includes('outlaw-star') && l.includes('staged'))).toBe(false);
-    expect(lines.at(-1)).toBe('[heal-source-status] heal-source-status (G61): 5 derived, 2 would change, 2 cannot tell (left as stored) — DRY RUN');
+    expect(lines).toContain('[heal-source-status] heal-source-status (G61): 5 derived, 2 would change, 2 cannot tell (left as stored) — DRY RUN');
+    // the totals, printed and counted apart, after the status lines
+    const totals = lines.slice(lines.findIndex((l) => l.includes('(G61): 5 derived')) + 1);
+    expect(totals).toEqual([
+      "  made-up-cancelled: total_chapters stored 'null' → staged '40'",
+      "  made-up-cancelled: total_volumes stored 'null' → staged '5'",
+      "  made-up-finished: total_chapters stored '110' → staged '120'",
+      '[heal-source-status] heal-source-status (G61 totals): 6 series, 3 total(s) would change on 2 series — DRY RUN',
+    ]);
+    expect(r.totalsChanged).toBe(3);
   });
 
   it('writes what the dry run printed, leaves what it cannot tell, and a second run changes nothing', async () => {
@@ -65,10 +74,15 @@ describe('healSourceStatus: the derived case (G61)', () => {
     expect(statusOf('made-up-off-edges')).toBe('hiatus');
     expect(statusOf('made-up-unstaged')).toBe('publishing');
     expect(statusOf('outlaw-star')).toBe('discontinued');
+    const row = (id: string) => h.fake.rows('series').find((r) => r.id === id)!;
+    expect(row('made-up-finished')).toMatchObject({ total_chapters: 120, total_volumes: 12, manga_start_chapter: 5 });
+    expect(row('made-up-cancelled')).toMatchObject({ total_chapters: 40, total_volumes: 5 });
+    expect(row('made-up-off-edges')).toMatchObject({ total_chapters: null, total_volumes: null });
     const after = JSON.stringify(h.fake.rows('series'));
     h.fake.writes = [];
     const again = await healSourceStatus({ dry: false, log });
     expect(again.statusChanged).toBe(0);
+    expect(again.totalsChanged).toBe(0);
     expect(h.fake.writes).toEqual([]);
     expect(JSON.stringify(h.fake.rows('series'))).toBe(after);
   });
@@ -78,5 +92,15 @@ describe('healSourceStatus: the derived case (G61)', () => {
     await healSourceStatus({ dry: false, log });
     expect(statusOf('outlaw-star')).toBe('discontinued');
     expect(lines).toContain("  outlaw-star: stored 'publishing' → ruled 'discontinued'");
+  });
+
+  it('leaves the totals out entirely under --status-only, dry run or not', async () => {
+    const dry = await healSourceStatus({ dry: true, statusOnly: true, log });
+    expect(dry.totalsChanged).toBeNull();
+    expect(lines.filter((l) => l.includes('total_'))).toEqual([]);
+    expect(lines.at(-1)).toBe('[heal-source-status] totals left out (--status-only)');
+    await healSourceStatus({ dry: false, statusOnly: true, log });
+    expect(h.fake.rows('series').find((r) => r.id === 'made-up-cancelled')).toMatchObject({ manga_status: 'discontinued', total_chapters: null, total_volumes: null });
+    expect(h.fake.rows('series').find((r) => r.id === 'made-up-finished')!.total_chapters).toBe(110);
   });
 });

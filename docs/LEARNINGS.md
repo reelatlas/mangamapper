@@ -418,3 +418,5 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 - What I do now: a path that stamps resolved writes every field the hash covers that it owns, or leaves the field to a writer that does and says so; a field it keeps (the manga attached) is read again from staging through the one lookup the other writers share, and a stored value staging contradicts is a census class with a healer. The chapter and volume totals have the same gap on the same path, listed by the census and left for my decision.
 
 **Promoted:** `G61` in `scripts/ingest/lib/ledger/g.ts` (the rule, its writers and its census class); `docs/runbook.md` ▸ "1. The freshness map" (the AniList row); `docs/architecture.md` (the writers of the source status, beside the field tiers).
+
+**Since then:** 2026-12-15, the same day: I said yes to the same fix filling the totals, after its own dry run. The two stitched paths now write them through one patch with the status (`lib/resolve.ts#standingSourceWrite`), and the healer prints them apart, `--status-only` leaving them out (`G61` amended).
