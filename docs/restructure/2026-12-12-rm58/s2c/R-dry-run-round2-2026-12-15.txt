@@ -1,0 +1,136 @@
+[convert-episode-chapters] 9417 positions of 223 series read — DRY RUN, nothing written
+
+Converted
+  lists 6368 · rows 15852
+  rows by extent: whole 13090 · partially_adapted 2762
+  rows by written_by: afg 9856 · manual 5996
+  rows by certainty: derived 7340 · researched 5750 · worked_out 2762
+  the boundary case: 2173 lists, 2762 rows partially_adapted
+
+Waiting for step 3, by reason (the first that applies)
+  lists 3049
+  no_sentence (no sentence): 324
+  unknown_writer (a writer outside the table’s words): 0
+  worded_entry (a worded entry): 1664
+  uncountable_entry (an entry whose chapters cannot be counted): 261
+  odd_number (a number written oddly): 0
+  volume_source (the source is numbered by volume): 85
+  outside_start_end (a chapter outside its START to END): 298
+  listed_twice (a chapter listed twice): 3
+  shared_chapter (a chapter another position also lists): 414
+
+Entries the converter read
+  12510: plain 9615 · worded 2469 · cannot be counted 426 · written oddly 0
+
+Against DESIGN §1 (read 2026-12-14), by the plain pass
+  lists with a sentence: 9093 now · 9091 in the note · difference +2
+  entries: 12492 now · 12508 in the note · difference -16
+  plain entries: 9615 now · 9613 in the note · difference +2
+
+The totals a second way
+  ok   positions read = lists read: 9417 = 9417
+  ok   lists read = converted + waiting: 9417 = 9417
+  ok   lists with a sentence (plain pass) = lists read − no sentence: 9093 = 9093
+  MISS entries (plain pass) = entries read: 12492 = 12510
+  ok   converted lists the plain pass does not read as plain = 0: 0 = 0
+  ok   rows = the converted lists’ chapters (plain pass): 15852 = 15852
+  ok   converted lists whose rows differ from their chapters = 0: 0 = 0
+  ok   rows on a waiting list = 0: 0 = 0
+  ok   rows = rows by extent: 15852 = 15852
+  ok   rows = rows by writer: 15852 = 15852
+  ok   rows = rows by certainty: 15852 = 15852
+
+Examples, spread across each class (series, episode: the sentence → the rows)
+  converted: a boundary chapter, partially_adapted (2173)
+    07-ghost, 23: 24 → #1 24 partially_adapted (worked_out)
+    boruto-naruto-next-generations, 62: 5-6 → #1 5 partially_adapted (worked_out) · #2 6 partially_adapted (worked_out)
+    dragon-ball, 119: 154-155 → #1 154 whole · #2 155 partially_adapted (worked_out)
+    fairy-tail, 170: 289-290 → #1 289 whole · #2 290 partially_adapted (worked_out)
+    hunter-x-hunter-2011, 102: 242-244 → #1 242 partially_adapted (worked_out) · #2 243 whole · #3 244 partially_adapted (worked_out)
+    my-hero-academia, 69: 134-136 → #1 134 partially_adapted (worked_out) · #2 135 whole · #3 136 whole
+    one-piece, 389: 494-495 → #1 494 partially_adapted (worked_out) · #2 495 whole
+    one-piece, 856: 883 → #1 883 partially_adapted (worked_out)
+    one-punch-man, 32: 98-101 → #1 98 partially_adapted (worked_out) · #2 99 whole · #3 100 whole · #4 101 partially_adapted (worked_out)
+    solo-leveling, 2: 4-10 → #1 4 partially_adapted (worked_out) · #2 5 whole · #3 6 whole · #4 7 whole · #5 8 whole · #6 9 whole · #7 10 whole
+  converted: every row whole (4195)
+    07-ghost, 1: 1 → #1 1 whole
+    blue-box, 23: 72-74 → #1 72 whole · #2 73 whole · #3 74 whole
+    detective-conan, 491: 585-586 → #1 585 whole · #2 586 whole
+    fairy-tail, 4: 8-9 → #1 8 whole · #2 9 whole
+    gintama, 77: 112-114 → #1 112 whole · #2 113 whole · #3 114 whole
+    inuyasha, 24: 85-88 → #1 85 whole · #2 86 whole · #3 87 whole · #4 88 whole
+    naruto-shippuden, 473: 688-689 → #1 688 whole · #2 689 whole
+    project-arms, 39: 118-120 → #1 118 whole · #2 119 whole · #3 120 whole
+    sket-dance, 65: 142, 174 → #1 142 whole · #2 174 whole
+    tokyo-revengers, 49: 176-181 → #1 176 whole · #2 177 whole · #3 178 whole · #4 179 whole · #5 180 whole · #6 181 whole
+  waiting: a chapter another position also lists (414)
+    a-certain-scientific-railgun, 53: 49, 50 → waits (a chapter another position also lists: 49, also ep 52)
+    blue-exorcist, 50: 69-71 → waits (a chapter another position also lists: 69, also ep 51)
+    edens-zero, 13: 30-32 → waits (a chapter another position also lists: 31, also ep 12)
+    hells-paradise, 11: 31-35 → waits (a chapter another position also lists: 35, also ep 12, 14)
+    kingdom, 22: 71-73, 82 → waits (a chapter another position also lists: 82, also ep 48)
+    naruto-shippuden, 297: 547-548 → waits (a chapter another position also lists: 548, also ep 298, 300)
+    one-piece, 324: 439-440 → waits (a chapter another position also lists: 440, also ep 325)
+    one-piece, 890: 909 → waits (a chapter another position also lists: 909, also ep 892)
+    sakamoto-days, 7: 19-22, 24 → waits (a chapter another position also lists: 20, also ep 8)
+    the-seven-deadly-sins, 89: 306-307, 309 → waits (a chapter another position also lists: 309, also ep 90)
+  waiting: a chapter listed twice (3)
+    to-your-eternity, 12: 28, 28, 30-31 → waits (a chapter listed twice: 28)
+    tougen-anki, 3: 6-7, 6, 9-10 → waits (a chapter listed twice: 6)
+    world-trigger, 73: 121, 121, 123-124 → waits (a chapter listed twice: 121)
+  waiting: a chapter outside its START to END (298)
+    a-couple-of-cuckoos, 25: 57-58, 61 → waits (a chapter outside its START to END: 57 outside 61 to 61)
+    black-clover, 167: 255, 258-260 → waits (a chapter outside its START to END: 255 outside 258 to 260)
+    dagashi-kashi, 12: 65, 64, 68, 49 → waits (a chapter outside its START to END: 64 outside 65 to 68)
+    hells-paradise, 17: 46, 57-59 → waits (a chapter outside its START to END: 46 outside 57 to 59)
+    jujutsu-kaisen, 48: 138-141 → waits (a chapter outside its START to END: 138 outside 139 to 141)
+    one-piece, 18: 22, 42 → waits (a chapter outside its START to END: 22 outside 42 to 42)
+    one-piece, 556: 634-636 → waits (a chapter outside its START to END: 634 outside 635 to 636)
+    ragna-crimson, 10: 19-21 → waits (a chapter outside its START to END: 19 outside 20 to 21)
+    saint-seiya-knights-of-the-zodiac, 68: 42 → waits (a chapter outside its START to END: 42 outside 41 to 41)
+    the-seven-deadly-sins, 82: 277-280 → waits (a chapter outside its START to END: 277 outside 278 to 280)
+  waiting: a worded entry (1664)
+    a-certain-scientific-railgun, 12: 1-16 (Level Upper main story) → waits (a worded entry: 1-16 (Level Upper main story))
+    bleach, 192: 290, 291, 292 (p.1-8) → waits (a worded entry: 292 (p.1-8))
+    dragon-ball-z-kai, 54: 328 (p.11-end), 329 (p.1-10) → waits (a worded entry: 328 (p.11-end))
+    dragon-quest-the-adventure-of-dai, 78: 271 (completion), 272, 273, 274 (bulk) → waits (a worded entry: 271 (completion))
+    gintama, 187: 271(1/2), 272 → waits (a worded entry: 271(1/2))
+    hunter-x-hunter, 42: 62 (p.7-), 55 (part), 63 (part) → waits (a worded entry: 62 (p.7-))
+    kinnikuman, 34: 99, 100 (100 straddled with ep 35A, which finishes the Ramenman vs Brocken Jr. match) → waits (a worded entry: 100 (100 straddled with ep 35A, which finishes the Ramenman vs Brocken Jr. match))
+    one-piece, 217: 313 (p.12-19), 314 → waits (a worded entry: 313 (p.12-19))
+    sailor-moon, 71: 16 (loose: Berthier vs Mercury chess duel) → waits (a worded entry: 16 (loose: Berthier vs Mercury chess duel))
+    the-seven-deadly-sins-four-knights-of-the-apocalypse, 16: 46 (p.17-20), 47, 48, 49, 50 → waits (a worded entry: 46 (p.17-20))
+  waiting: an entry whose chapters cannot be counted (261)
+    ajin-demi-human, 3: 3, 4 (most) + minor ch-5 pulls → waits (an entry whose chapters cannot be counted: 4 (most) + minor ch-5 pulls (no chapter span))
+    fist-of-the-north-star, 56: 81 (cont.: Ken kills Komaku and seals the dam) - 82 (to Rei entering the house; his death is ep 57) → waits (an entry whose chapters cannot be counted: 81 (cont.: Ken kills Komaku and seals the dam) - 82 (to Rei entering the house; his death is ep 57) (no chapter span))
+    gantz, 7: 27-28 (Kato vs bullies, Kishimoto clone/old home) + slivers of 29-30 (Hojo/stalker intro) → waits (an entry whose chapters cannot be counted: 27-28 (Kato vs bullies, Kishimoto clone/old home) + slivers of 29-30 (Hojo/stalker intro) (no chapter span))
+    killing-bites, 12: 29 (from the chameleon assassins being put down / Ui declared champion) - 30 → waits (an entry whose chapters cannot be counted: 29 (from the chameleon assassins being put down / Ui declared champion) - 30 (no chapter span))
+    re-zero-starting-life-in-another-world, 1: v1 ch 1-2, v1 ch 3 (its opening — the respawn and the 'Satella' taboo) → waits (an entry whose chapters cannot be counted: v1 ch 1-2 (no chapter span))
+    re-zero-starting-life-in-another-world, 27: v10 ch 1 「帰り着いた場所で」 (p 014), v10 ch 2 「聖域への道中」 (p 076) — v10's プロローグ『墓所』 (p 011) is dropped, see the abridged → waits (an entry whose chapters cannot be counted: v10 ch 1 「帰り着いた場所で」 (p 014) (no chapter span))
+    re-zero-starting-life-in-another-world, 53: v17 ch 2-4 → waits (an entry whose chapters cannot be counted: v17 ch 2-4 (no chapter span))
+    re-zero-starting-life-in-another-world, 79: v24 ch 2 (the library run), v24 ch 3 → waits (an entry whose chapters cannot be counted: v24 ch 2 (the library run) (no chapter span))
+    to-love-ru, 33: 49; 87-88; 74+107 (merged) → waits (an entry whose chapters cannot be counted: 74+107 (merged) (no chapter span))
+    toriko, 108: 186(cont)-188 → waits (an entry whose chapters cannot be counted: 186(cont)-188 (no chapter span))
+  waiting: no sentence (324)
+    07-ghost, 25: null → waits (no sentence)
+    bleach, 41: null → waits (no sentence)
+    bungo-stray-dogs, 11: null → waits (no sentence)
+    fire-force, 41: null → waits (no sentence)
+    hunter-x-hunter-2011, 87: null → waits (no sentence)
+    kowloon-generic-romance, 13: null → waits (no sentence)
+    naruto, 62: null → waits (no sentence)
+    ranma1-2-2024, 24: null → waits (no sentence)
+    the-cafe-terrace-and-its-goddesses, 24: null → waits (no sentence)
+    to-your-eternity, 59: null → waits (no sentence)
+  waiting: the source is numbered by volume (85)
+    that-time-i-got-reincarnated-as-a-slime, 12: 18, 19 → waits (the source is numbered by volume)
+    that-time-i-got-reincarnated-as-a-slime, 33: 62-63 → waits (the source is numbered by volume)
+    that-time-i-got-reincarnated-as-a-slime, 56: 93 → waits (the source is numbered by volume)
+    that-time-i-got-reincarnated-as-a-slime, 72: 118 → waits (the source is numbered by volume)
+    that-time-i-got-reincarnated-as-a-slime, 82: 128-129 → waits (the source is numbered by volume)
+    the-apothecary-diaries, 4: 5 → waits (the source is numbered by volume)
+    the-apothecary-diaries, 12: 19-20 → waits (the source is numbered by volume)
+    the-apothecary-diaries, 20: 33-35 → waits (the source is numbered by volume)
+    the-apothecary-diaries, 28: 46-47 → waits (the source is numbered by volume)
+    the-apothecary-diaries, 36: 62-64 → waits (the source is numbered by volume)
+[convert-episode-chapters] a miscount: entries (plain pass) = entries read. Nothing written

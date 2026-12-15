@@ -1,0 +1,20 @@
+[heal-source-status] heal-source-status: 1 ruled, 0 would change, 0 refused, 0 missing — DRY RUN
+  high-school-of-the-dead: stored 'publishing' → staged 'discontinued'
+  in-the-clear-moonlit-dusk: stored 'publishing' → staged 'finished'
+  sakamoto-days: stored 'publishing' → staged 'finished'
+  seraph-of-the-end-vampire-reign: stored 'publishing' → staged 'finished'
+  the-summer-hikaru-died: stored 'publishing' → staged 'finished'
+  witch-watch: stored 'publishing' → staged 'finished'
+[heal-source-status] heal-source-status (G61): 374 derived, 6 would change, 0 cannot tell (left as stored) — DRY RUN
+  blue-box: total_chapters stored '250' → staged '251'
+  in-the-clear-moonlit-dusk: total_chapters stored 'null' → staged '45'
+  in-the-clear-moonlit-dusk: total_volumes stored 'null' → staged '12'
+  project-arms: total_chapters stored '242' → staged '241'
+  sakamoto-days: total_chapters stored 'null' → staged '284'
+  sakamoto-days: total_volumes stored 'null' → staged '31'
+  seraph-of-the-end-vampire-reign: total_chapters stored 'null' → staged '163'
+  the-summer-hikaru-died: total_chapters stored 'null' → staged '160'
+  the-summer-hikaru-died: total_volumes stored 'null' → staged '10'
+  witch-watch: total_chapters stored 'null' → staged '270'
+  witch-watch: total_volumes stored 'null' → staged '30'
+[heal-source-status] heal-source-status (G61 totals): 375 series, 11 total(s) would change on 7 series — DRY RUN
