@@ -84,6 +84,26 @@ describe('stagedTotals and the listing: each total judged on its own, as the ful
     // a ruling with no volumes (soul-eater-not: 42 chapters, N35) still takes the manga's volumes
     expect(stagedTotals('soul-eater-not', MANGA, h1, null)).toEqual({ total_chapters: 42, total_volumes: 10 });
   });
+  it('stores a 0 the node holds: 0 is a number the node holds, and the full path stores it too (manga?.chapters ?? null)', () => {
+    const zero = media(1, { manga: 'FINISHED', chapters: 0, volumes: 0 });
+    expect(stagedTotals('made-up-series', MANGA, zero, null)).toEqual({ total_chapters: 0, total_volumes: 0 });
+    expect(totalsWrite({ total_chapters: 40, total_volumes: null }, { total_chapters: 0, total_volumes: 0 })).toEqual({ total_chapters: 0, total_volumes: 0 });
+  });
+
+  it('takes a ruled chapter space with volumes whole, and one without volumes for its chapters only', () => {
+    // re-zero (N35: 45 / 45) and soul-eater-not (N35: 42, no volumes), from the live map
+    expect(stagedTotals('re-zero-starting-life-in-another-world', MANGA, h1, null)).toEqual({ total_chapters: 45, total_volumes: 45 });
+    expect(stagedTotals('soul-eater-not', MANGA, h1, null)).toEqual({ total_chapters: 42, total_volumes: 10 });
+  });
+
+  it('puts a ruled chapter space over a scope end on the same series, as the full resolve composes them', () => {
+    // no live series holds both (the 13 scoped ids and the 14 ruled ids do not overlap, read 2026-12-15); this pins the
+    // new writer: scopeFields first, then ruledChapterSpace, as resolveSeries' full path does. stitch.ts composes the
+    // other way (aggregate's ruledChapterSpace, then applyScope), a difference recorded for its own piece
+    expect(stagedTotals('soul-eater-not', MANGA, h1, { end_chapter: 60, end_volume: 4 })).toEqual({ total_chapters: 42, total_volumes: 4 });
+    expect(stagedTotals('re-zero-starting-life-in-another-world', MANGA, h1, { end_chapter: 60, end_volume: 4 })).toEqual({ total_chapters: 45, total_volumes: 45 });
+  });
+
   it('cannot tell where the stored manga is off the edges or the head is not staged', () => {
     expect(stagedTotals('made-up-series', 9999, h1, null)).toBeUndefined();
     expect(stagedTotals('made-up-series', MANGA, null, null)).toBeUndefined();
