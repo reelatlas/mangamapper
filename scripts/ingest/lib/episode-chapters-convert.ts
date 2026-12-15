@@ -373,8 +373,10 @@ export const DESIGN_FIGURES = { listsWithSentence: 9091, entries: 12508, plainEn
 
 /** THE PLAIN PASS: the stored sentence read a second way, by hand, calling nothing the converter calls. It splits on a
  * comma or a semicolon outside parentheses and on a spaced dot (the separators the stored form uses), and calls an
- * entry plain when it is digits, at most one dot a number, at most one hyphen, and spaces */
-export function plainPass(sentence: string | null): { entries: string[]; plain: number; chapters: number | null } {
+ * entry plain when it is digits, at most one dot a number, at most one hyphen, and spaces. `expanded` is the list's
+ * chapters in order when every entry is plain (else null); `spans` every chapter an entry names, a parenthesized
+ * entry by its leading span, in order */
+export function plainPass(sentence: string | null): { entries: string[]; plain: number; chapters: number | null; expanded: number[] | null; spans: number[][] } {
   const entries: string[] = [];
   let depth = 0, cur = '';
   const s = String(sentence ?? '');
@@ -388,75 +390,113 @@ export function plainPass(sentence: string | null): { entries: string[]; plain: 
   }
   entries.push(cur);
   const kept = entries.map((e) => e.trim()).filter((e) => e !== '');
-  let plain = 0, chapters: number | null = 0;
-  for (const e of kept) {
+  const isPlain = (e: string) => {
     const sides = e.split('-');
-    const isPlain = [...e].every((c) => (c >= '0' && c <= '9') || c === '.' || c === '-' || c === ' ') && sides.length <= 2 && sides.every((x) => x.split('.').length <= 2);
-    if (isPlain) plain++;
-    const [a, b] = sides.map((x) => x.trim());
-    const count = !isPlain || a === '' ? null : b === undefined ? 1 : b !== '' && !a.includes('.') && !b.includes('.') ? Number(b) - Number(a) + 1 : null;
-    chapters = chapters === null || count === null || count < 1 ? null : chapters + count;
-  }
-  return { entries: kept, plain, chapters };
+    return e !== '' && [...e].every((c) => (c >= '0' && c <= '9') || c === '.' || c === '-' || c === ' ') && sides.length <= 2 && sides.every((x) => x.trim() !== '' && x.split('.').length <= 2);
+  };
+  const expand = (e: string): number[] | null => {
+    if (!isPlain(e)) return null;
+    const [a, b] = e.split('-').map((x) => x.trim());
+    if (b === undefined) return [Number(a)];
+    if (a.includes('.') || b.includes('.') || Number(b) < Number(a)) return null;
+    const out: number[] = [];
+    for (let n = Number(a); n <= Number(b); n++) out.push(n);
+    return out;
+  };
+  let plain = 0;
+  const each = kept.map((e) => {
+    if (isPlain(e)) plain++;
+    return expand(e);
+  });
+  const all = each.every((x) => x !== null) ? (each as number[][]).flat() : null;
+  const spans = kept.map((e) => expand(e) ?? (e.includes('(') ? expand(e.slice(0, e.indexOf('(')).trim()) : null)).filter((x): x is number[] => x !== null);
+  return { entries: kept, plain, chapters: all ? all.length : null, expanded: all, spans };
 }
 
 export type Check = { name: string; left: number; right: number; ok: boolean };
 /** a list the two passes split differently: its sentence, and each pass's count of entries */
 export type SplitDiffers = { seriesId: string; episode: number; sentence: string | null; plainPass: number; converter: number; converted: boolean };
 export type Proof = { figures: { listsWithSentence: number; entries: number; plainEntries: number }; checks: Check[]; splitDiffers: SplitDiffers[] };
+export type StoredPosition = { series_id: string; episode: number; chapters_adapted: string | null; start_chapter?: number | null; chapter?: number | null };
 
-/** the totals a second way: the stored positions counted by the plain pass, and the written rows counted from the rows
- * themselves, against what the converter says. A false check is a miscount, and the script then writes nothing */
-export function proof(stored: { series_id: string; episode: number; chapters_adapted: string | null }[], all: SeriesConversion[]): Proof {
+/** the totals a second way, made by the plain pass and the stored values, never by the converter's own reading: every
+ * check can fail, and a false one stops the script before it writes. (Lists read = converted + waiting and the rows by
+ * extent, writer and certainty are the converter's own sums: the script prints them as tallies, not as checks) */
+export function proof(stored: StoredPosition[], all: SeriesConversion[], sourceTypes: ReadonlyMap<string, string | null>): Proof {
   const t = tally(all);
   const figures = { listsWithSentence: 0, entries: 0, plainEntries: 0 };
+  const key = (series: string, episode: number) => `${series}:${episode}`;
   const raw = new Map<string, ReturnType<typeof plainPass>>();
+  const at = new Map<string, StoredPosition>();
+  /** series → chapter → the episodes that name it, by the plain pass */
+  const named = new Map<string, Map<number, Set<number>>>();
   for (const p of stored) {
     const r = plainPass(p.chapters_adapted);
-    raw.set(`${p.series_id}:${p.episode}`, r);
+    raw.set(key(p.series_id, p.episode), r);
+    at.set(key(p.series_id, p.episode), p);
     if (String(p.chapters_adapted ?? '').trim() !== '') figures.listsWithSentence++;
     figures.entries += r.entries.length;
     figures.plainEntries += r.plain;
+    const m = named.get(p.series_id) ?? new Map<number, Set<number>>();
+    for (const c of r.spans.flat()) m.set(c, (m.get(c) ?? new Set()).add(p.episode));
+    named.set(p.series_id, m);
   }
-  const rowsAt = new Map<string, number>();
-  for (const s of all) for (const r of s.rows) rowsAt.set(`${s.seriesId}:${r.episode}`, (rowsAt.get(`${s.seriesId}:${r.episode}`) ?? 0) + 1);
-  let notPlain = 0, mismatched = 0, onWaiting = 0, expected = 0;
-  // the two splits, list by list: where they give as many entries, the entries must be the same text; a list they
-  // split differently is listed, and stops the run only when it was converted (a waiting list writes nothing)
+  const edge = (series: string, episode: number, end: 'first' | 'last'): number | null => {
+    const sp = raw.get(key(series, episode))?.spans ?? [];
+    const run = end === 'first' ? sp[0] : sp[sp.length - 1];
+    return run?.length ? (end === 'first' ? run[0] : run[run.length - 1]) : null;
+  };
+  const rowsAt = new Map<string, EpisodeChapterRow[]>();
+  for (const s of all) for (const r of s.rows) rowsAt.set(key(s.seriesId, r.episode), [...(rowsAt.get(key(s.seriesId, r.episode)) ?? []), r]);
+
   let sameCountEntries = 0, sameCountAgree = 0, convertedSplitDiffers = 0;
   const splitDiffers: SplitDiffers[] = [];
+  let notPlain = 0, notInOrder = 0, onWaiting = 0, expected = 0, wholeShared = 0, partNotEdge = 0, notChapters = 0, outside = 0;
   for (const s of all) for (const l of s.lists) {
-    const r = raw.get(`${s.seriesId}:${l.episode}`);
+    const k = key(s.seriesId, l.episode), r = raw.get(k), rows = [...(rowsAt.get(k) ?? [])].sort((a, b) => a.seq - b.seq);
+    // the two splits, list by list: where they give as many entries the entries must be the same text; a list they
+    // split differently is listed, and stops the run only when it was converted (a waiting list writes nothing)
     const mine = l.entries.map((e) => e.entry), theirs = r?.entries ?? [];
-    if (mine.length === theirs.length) {
-      sameCountEntries += theirs.length;
-      sameCountAgree += theirs.filter((e, k) => e === mine[k]).length;
-    }
-    if (mine.length !== theirs.length || mine.some((e, k) => e !== theirs[k])) {
+    if (mine.length === theirs.length) { sameCountEntries += theirs.length; sameCountAgree += theirs.filter((e, n) => e === mine[n]).length; }
+    if (mine.length !== theirs.length || mine.some((e, n) => e !== theirs[n])) {
       splitDiffers.push({ seriesId: s.seriesId, episode: l.episode, sentence: l.sentence, plainPass: theirs.length, converter: mine.length, converted: !l.wait });
       if (!l.wait) convertedSplitDiffers++;
     }
-  }
-  for (const s of all) for (const l of s.lists) {
-    const key = `${s.seriesId}:${l.episode}`, got = rowsAt.get(key) ?? 0, r = raw.get(key);
-    if (l.wait) { onWaiting += got; continue; }
-    if (!r || r.chapters === null || r.plain !== r.entries.length) { notPlain++; continue; }
-    expected += r.chapters;
-    if (got !== r.chapters) mismatched++;
+    if (l.wait) { onWaiting += rows.length; continue; }
+    if (!r || !r.expanded || r.plain !== r.entries.length) { notPlain++; continue; }
+    expected += r.expanded.length;
+    // (1) the rows are the plain pass's chapters, in seq order, element by element, seq running 1..n
+    if (rows.length !== r.expanded.length || rows.some((row, n) => row.seq !== n + 1 || row.chapter !== r.expanded![n])) notInOrder++;
+    if (sourceKindOf(sourceTypes.get(s.seriesId))?.unit !== 'chapter') notChapters++; // (4)
+    const p = at.get(k);
+    if (r.expanded.some((c) => (p?.start_chapter != null && c < p.start_chapter) || (p?.chapter != null && c > p.chapter))) outside++; // (5)
+    for (const row of rows) {
+      const others = [...(named.get(s.seriesId)?.get(row.chapter) ?? [])].filter((e) => e !== l.episode);
+      if (row.extent === 'whole' && others.length) wholeShared++; // (2)
+      if (row.extent === 'partially_adapted') {
+        // (3) at an edge of its list, and the edge chapter of the neighboring position(s) the rule names
+        const isLast = row.seq === rows.length, isFirst = row.seq === 1, c = row.chapter;
+        const before = others.filter((e) => e < l.episode), after = others.filter((e) => e > l.episode);
+        const neighborsOk = before.every((e) => edge(s.seriesId, e, 'last') === c) && after.every((e) => edge(s.seriesId, e, 'first') === c);
+        const sideOk = rows.length === 1 ? true : isLast && !isFirst ? after.length > 0 && before.length === 0 : isFirst && !isLast ? before.length > 0 && after.length === 0 : false;
+        const edgesOk = others.length > 0 && neighborsOk && sideOk;
+        if (!edgesOk) partNotEdge++;
+      }
+    }
   }
   const checks: Omit<Check, 'ok'>[] = [
     { name: 'positions read = lists read', left: stored.length, right: t.lists.read },
-    { name: 'lists read = converted + waiting', left: t.lists.read, right: t.lists.converted + sum(t.lists.waiting) },
     { name: 'lists with a sentence (plain pass) = lists read − no sentence', left: figures.listsWithSentence, right: t.lists.read - t.lists.waiting.no_sentence },
     { name: 'entries agree, over the lists both passes split into as many entries', left: sameCountEntries, right: sameCountAgree },
     { name: 'converted lists the two passes split differently = 0', left: convertedSplitDiffers, right: 0 },
     { name: 'converted lists the plain pass does not read as plain = 0', left: notPlain, right: 0 },
     { name: 'rows = the converted lists’ chapters (plain pass)', left: t.rows.total, right: expected },
-    { name: 'converted lists whose rows differ from their chapters = 0', left: mismatched, right: 0 },
+    { name: 'converted lists whose rows are not the plain pass’s chapters in seq order, seq 1..n = 0', left: notInOrder, right: 0 },
     { name: 'rows on a waiting list = 0', left: onWaiting, right: 0 },
-    { name: 'rows = rows by extent', left: t.rows.total, right: sum(t.rows.byExtent) },
-    { name: 'rows = rows by writer', left: t.rows.total, right: sum(t.rows.byWriter) },
-    { name: 'rows = rows by certainty', left: t.rows.total, right: sum(t.rows.byCertainty) },
+    { name: 'whole rows whose chapter another position of the series names = 0', left: wholeShared, right: 0 },
+    { name: 'partially_adapted rows not at an edge shared with the neighboring position = 0', left: partNotEdge, right: 0 },
+    { name: 'converted lists of a series not counted in chapters = 0', left: notChapters, right: 0 },
+    { name: 'converted lists with a chapter outside their stored START to END = 0', left: outside, right: 0 },
   ];
   return { figures, checks: checks.map((c) => ({ ...c, ok: c.left === c.right })), splitDiffers };
 }

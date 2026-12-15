@@ -3,7 +3,6 @@
 // identities made to fail by a deliberately wrong count.
 import { describe, expect, it } from 'vitest';
 import {
-  DESIGN_FIGURES,
   WAIT_ORDER,
   boundaryChapters,
   classOf,
@@ -255,6 +254,8 @@ describe('the proof: the totals a second way, made to fail', () => {
   ];
   const stored = DOZEN.map((p) => ({ series_id: 's', ...pos(p) }));
   const c = conv(DOZEN);
+  const TYPES = new Map([['s', 'manga']]);
+  const prove = (st: Parameters<typeof proof>[0], xs: SeriesConversion[], types: ReadonlyMap<string, string | null> = TYPES) => proof(st, xs, types);
   const ok = (x: ReturnType<typeof proof>) => x.checks.filter((k) => !k.ok).map((k) => k.name);
 
   it('counts the dozen by hand, and every identity holds', () => {
@@ -263,41 +264,60 @@ describe('the proof: the totals a second way, made to fail', () => {
     expect(t.lists.converted).toBe(4);
     expect(t.rows).toEqual({ total: 9, byExtent: { whole: 7, partially_adapted: 2 }, byWriter: { afg: 4, mu: 3, wiki: 2 }, byCertainty: { derived: 5, worked_out: 2, researched: 2 } });
     expect(t.boundary).toEqual({ lists: 2, rows: 2 });
-    expect(ok(proof(stored, [c]))).toEqual([]);
-    expect(proof(stored, [c]).figures).toEqual({ listsWithSentence: 10, entries: 17, plainEntries: 15 });
+    expect(ok(prove(stored, [c]))).toEqual([]);
+    expect(prove(stored, [c]).figures).toEqual({ listsWithSentence: 10, entries: 17, plainEntries: 15 });
+  });
+  const edit = (episode: number, chapter: number, change: Partial<SeriesConversion['rows'][number]>) => ({ ...c, rows: c.rows.map((r) => (r.episode === episode && r.chapter === chapter ? { ...r, ...change } : r)) });
+  it('D1 two rows in the wrong order, or a seq that skips, fail', () => {
+    const swapped = { ...c, rows: c.rows.map((r) => (r.episode === 5 && r.chapter === 7 ? { ...r, chapter: 8 } : r.episode === 5 && r.chapter === 8 ? { ...r, chapter: 7 } : r)) };
+    expect(ok(prove(stored, [swapped]))).toEqual(['converted lists whose rows are not the plain pass’s chapters in seq order, seq 1..n = 0']);
+    expect(ok(prove(stored, [edit(5, 9, { seq: 5 })]))).toEqual(['converted lists whose rows are not the plain pass’s chapters in seq order, seq 1..n = 0']);
+  });
+  it('D2 a whole row on a chapter another position names fails', () => {
+    expect(ok(prove(stored, [edit(1, 2, { extent: 'whole' })]))).toEqual(['whole rows whose chapter another position of the series names = 0']);
+  });
+  it('D3 a partially_adapted row inside its list, or one no neighbor shares, fails', () => {
+    expect(ok(prove(stored, [edit(5, 8, { extent: 'partially_adapted' })]))).toEqual(['partially_adapted rows not at an edge shared with the neighboring position = 0']);
+    expect(ok(prove(stored, [edit(5, 9, { extent: 'partially_adapted' })]))).toEqual(['partially_adapted rows not at an edge shared with the neighboring position = 0']);
+  });
+  it('D4 a converted list of a series not counted in chapters fails', () => {
+    expect(ok(prove(stored, [c], new Map([['s', 'light_novel']])))).toEqual(['converted lists of a series not counted in chapters = 0']);
+  });
+  it('D5 a converted list outside its stored START to END fails', () => {
+    const moved = stored.map((p) => (p.episode === 5 ? { ...p, chapter: 8 } : p));
+    expect(ok(prove(moved, [c]))).toEqual(['converted lists with a chapter outside their stored START to END = 0']);
   });
   it('a row dropped fails the row identities', () => {
-    expect(ok(proof(stored, [{ ...c, rows: c.rows.slice(1) }]))).toEqual(['rows = the converted lists’ chapters (plain pass)', 'converted lists whose rows differ from their chapters = 0']);
+    expect(ok(prove(stored, [{ ...c, rows: c.rows.slice(1) }]))).toEqual(['rows = the converted lists’ chapters (plain pass)', 'converted lists whose rows are not the plain pass’s chapters in seq order, seq 1..n = 0']);
   });
   it('a row on a waiting list fails', () => {
-    expect(ok(proof(stored, [{ ...c, rows: [...c.rows, { ...c.rows[0], episode: 8 }] }]))).toEqual(expect.arrayContaining(['rows on a waiting list = 0']));
+    expect(ok(prove(stored, [{ ...c, rows: [...c.rows, { ...c.rows[0], episode: 8 }] }]))).toEqual(expect.arrayContaining(['rows on a waiting list = 0']));
   });
   it('a position the converter never read fails', () => {
-    expect(ok(proof([...stored, { series_id: 's', episode: 13, chapters_adapted: '20' }], [c]))).toEqual(expect.arrayContaining(['positions read = lists read']));
+    expect(ok(prove([...stored, { series_id: 's', episode: 13, chapters_adapted: '20' }], [c]))).toEqual(expect.arrayContaining(['positions read = lists read']));
   });
   it('a worded list counted as converted fails', () => {
     const lists = c.lists.map((l) => (l.episode === 3 ? { ...l, wait: null } : l));
-    expect(ok(proof(stored, [{ ...c, lists }]))).toEqual(['converted lists the plain pass does not read as plain = 0']);
+    expect(ok(prove(stored, [{ ...c, lists }]))).toEqual(['converted lists the plain pass does not read as plain = 0']);
   });
   it('an entry the converter lost fails', () => {
     const lists = c.lists.map((l) => (l.episode === 5 ? { ...l, entries: l.entries.slice(1) } : l));
-    expect(ok(proof(stored, [{ ...c, lists }]))).toEqual(['converted lists the two passes split differently = 0']);
+    expect(ok(prove(stored, [{ ...c, lists }]))).toEqual(['converted lists the two passes split differently = 0']);
   });
   it('a waiting list split differently is listed and stops nothing; an entry of different text fails', () => {
     const lists = c.lists.map((l) => (l.episode === 60 ? { ...l, entries: l.entries.slice(1) } : l));
-    const p = proof(stored, [{ ...c, lists }]);
+    const p = prove(stored, [{ ...c, lists }]);
     expect(ok(p)).toEqual([]);
     expect(p.splitDiffers).toEqual([{ seriesId: 's', episode: 60, sentence: 'v1 ch 3 (from the respawn), 10', plainPass: 2, converter: 1, converted: false }]);
     const typo = c.lists.map((l) => (l.episode === 3 ? { ...l, entries: l.entries.map((e, k) => (k === 0 ? { ...e, entry: '4 ' } : e)) } : l));
-    expect(ok(proof(stored, [{ ...c, lists: typo }]))).toEqual(['entries agree, over the lists both passes split into as many entries']);
+    expect(ok(prove(stored, [{ ...c, lists: typo }]))).toEqual(['entries agree, over the lists both passes split into as many entries']);
   });
   it('splits a real sentence the same way both passes do: no list differs on the dozen', () => {
-    expect(proof(stored, [c]).splitDiffers).toEqual([]);
+    expect(prove(stored, [c]).splitDiffers).toEqual([]);
   });
   it('the plain pass splits by hand, as the stored form separates', () => {
-    expect(plainPass('7 · 8; 9, 10 (pp 1, 2)')).toEqual({ entries: ['7', '8', '9', '10 (pp 1, 2)'], plain: 3, chapters: null });
-    expect(plainPass('12 - 14, 15')).toEqual({ entries: ['12 - 14', '15'], plain: 2, chapters: 4 });
-    expect(DESIGN_FIGURES).toEqual({ listsWithSentence: 9091, entries: 12508, plainEntries: 9613 });
+    expect(plainPass('7 · 8; 9, 10 (pp 1, 2)')).toEqual({ entries: ['7', '8', '9', '10 (pp 1, 2)'], plain: 3, chapters: null, expanded: null, spans: [[7], [8], [9], [10]] });
+    expect(plainPass('12 - 14, 15')).toEqual({ entries: ['12 - 14', '15'], plain: 2, chapters: 4, expanded: [12, 13, 14, 15], spans: [[12, 13, 14], [15]] });
   });
 });
 

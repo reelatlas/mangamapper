@@ -66,7 +66,7 @@ async function main() {
   const all: SeriesConversion[] = [...bySeries].map(([id, ps]) =>
     convertSeries(id, ps, { workNotStored: workNotStored(sourceType.get(id)), episodeTypes: types.get(id) ?? new Map() }));
   const t = tally(all);
-  const pr = proof(stored, all);
+  const pr = proof(stored, all, sourceType);
 
   const classes = new Map<string, string[]>();
   for (const s of all) for (const l of s.lists) {
@@ -95,7 +95,11 @@ async function main() {
   line('\nLists the two passes split differently (information unless converted)');
   line(`  ${pr.splitDiffers.length} lists, ${pr.splitDiffers.filter((d) => d.converted).length} of them converted`);
   for (const d of spread(pr.splitDiffers)) line(`    ${d.seriesId}, ${d.episode}: ${d.sentence ?? 'null'} → plain pass ${d.plainPass}, converter ${d.converter}${d.converted ? ' (CONVERTED)' : ''}`);
-  line('\nThe totals a second way');
+  line('\nTallies (the converter\'s own sums: shown, never a check)');
+  const total = (m: Record<string, number>) => Object.values(m).reduce((a, b) => a + b, 0);
+  line(`  lists read ${t.lists.read} · converted ${t.lists.converted} + waiting ${total(t.lists.waiting)}`);
+  line(`  rows ${t.rows.total} · by extent ${total(t.rows.byExtent)} · by writer ${total(t.rows.byWriter)} · by certainty ${total(t.rows.byCertainty)}`);
+  line('\nThe checks (the plain pass and the stored values; any MISS stops the run)');
   for (const c of pr.checks) line(`  ${c.ok ? 'ok  ' : 'MISS'} ${c.name}: ${c.left} = ${c.right}`);
   line('\nExamples, spread across each class (series, episode: the sentence → the rows)');
   for (const [c, xs] of [...classes].sort(([a], [b]) => a.localeCompare(b))) {
