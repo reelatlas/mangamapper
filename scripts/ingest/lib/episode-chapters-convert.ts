@@ -18,6 +18,9 @@
 //   1e a chapter listed twice in the list
 //   1f a chapter another position of the series also lists (a plain entry, or a worded entry's span), unless it is
 //      the boundary case (boundaryChapters)
+//   its neighbor cannot be counted: the previous or the next position with a sentence, no canon or mixed episode
+//      between, itself waits for an uncountable entry or a number written oddly, so a chapter it shares with this list
+//      could not be seen (round 3). A worded neighbor needs no such rule: 1f reads its span
 import { allSegments } from './sliver';
 import { WIDEST_RANGE } from './coverage';
 import { sourceKindOf } from './rulings/source-kinds';
@@ -87,7 +90,8 @@ export const WORK_NOT_STORED = 'work_not_stored'; // 1c
 export const OUTSIDE_START_END = 'outside_start_end'; // 1d
 export const LISTED_TWICE = 'listed_twice'; // 1e
 export const SHARED_CHAPTER = 'shared_chapter'; // 1f
-export const WAIT_ORDER = [NO_SENTENCE, UNKNOWN_WRITER, WORDED_ENTRY, UNCOUNTABLE_ENTRY, ODD_NUMBER, WORK_NOT_STORED, OUTSIDE_START_END, LISTED_TWICE, SHARED_CHAPTER] as const;
+export const NEIGHBOR_UNCOUNTABLE = 'neighbor_uncountable'; // round 3
+export const WAIT_ORDER = [NO_SENTENCE, UNKNOWN_WRITER, WORDED_ENTRY, UNCOUNTABLE_ENTRY, ODD_NUMBER, WORK_NOT_STORED, OUTSIDE_START_END, LISTED_TWICE, SHARED_CHAPTER, NEIGHBOR_UNCOUNTABLE] as const;
 export type WaitReason = (typeof WAIT_ORDER)[number];
 export const WAIT_WORDS: Record<WaitReason, string> = {
   no_sentence: 'no sentence',
@@ -99,6 +103,7 @@ export const WAIT_WORDS: Record<WaitReason, string> = {
   outside_start_end: 'a chapter outside its START to END',
   listed_twice: 'a chapter listed twice',
   shared_chapter: 'a chapter another position also lists',
+  neighbor_uncountable: 'its neighbor cannot be counted',
 };
 
 // ————————————————————————————————— one entry
@@ -185,6 +190,30 @@ function seenOf(episode: number, entries: { read: EntryRead }[]): Seen {
   return { episode, chapters, plainAt, first: at(entries[0], 'first'), last: at(entries[entries.length - 1], 'last') };
 }
 
+/** no canon or mixed episode sits strictly between two episodes; an episode number the series does not hold counts as
+ * one (unknown is never filler) */
+export function noCanonBetween(a: number, b: number, episodeTypes: ReadonlyMap<number, string>): boolean {
+  for (let n = Math.min(a, b) + 1; n < Math.max(a, b); n++) {
+    const t = episodeTypes.get(n);
+    if (t === undefined || t === 'canon' || t === 'mixed') return false;
+  }
+  return true;
+}
+
+/** the reasons a list's own entries and writer give, the first five of WAIT_ORDER; null when none applies */
+function ownReason(p: ConvertPosition, entries: { entry: string; read: EntryRead }[]): { reason: WaitReason; why: string | null } | null {
+  const first = (kind: EntryRead['kind']) => entries.find((e) => e.read.kind === kind);
+  if (!entries.length) return { reason: NO_SENTENCE, why: null };
+  if (!isEpisodeChapterWriter(p.source)) return { reason: UNKNOWN_WRITER, why: p.source };
+  const worded = first('worded');
+  if (worded) return { reason: WORDED_ENTRY, why: worded.entry };
+  const uncountable = first('uncountable');
+  if (uncountable) return { reason: UNCOUNTABLE_ENTRY, why: `${uncountable.entry} (${(uncountable.read as { why: string }).why})` };
+  const odd = first('odd');
+  if (odd) return { reason: ODD_NUMBER, why: `${JSON.stringify(odd.entry)} (${(odd.read as { why: string }).why})` };
+  return null;
+}
+
 /** THE BOUNDARY CASE (the session's, by principle; RM78 DESIGN §3, mine to reverse), the only shared chapter step 2
  * writes. The positions that list a chapter, in episode order, are the boundary case when:
  *   every one lists it once, in a plain entry
@@ -199,13 +228,7 @@ export function boundaryChapters(seen: Seen[], episodeTypes: ReadonlyMap<number,
   const out = new Map<number, Set<number>>();
   const byChapter = new Map<number, Seen[]>();
   for (const s of seen) for (const c of new Set(s.chapters)) byChapter.set(c, [...(byChapter.get(c) ?? []), s]);
-  const clear = (a: number, b: number) => {
-    for (let n = a + 1; n < b; n++) {
-      const t = episodeTypes.get(n);
-      if (t === undefined || t === 'canon' || t === 'mixed') return false;
-    }
-    return true;
-  };
+  const clear = (a: number, b: number) => noCanonBetween(a, b, episodeTypes);
   for (const [c, group] of byChapter) {
     if (group.length < 2) continue;
     const g = [...group].sort((x, y) => x.episode - y.episode);
@@ -229,19 +252,22 @@ export function convertSeries(seriesId: string, positions: ConvertPosition[], fa
   const read = ordered.map((p) => ({ p, entries: allSegments(p.chapters_adapted).map((entry) => ({ entry, read: readEntry(entry) })) }));
   const seen = read.map(({ p, entries }) => seenOf(p.episode, entries));
   const boundary = boundaryChapters(seen, facts.episodeTypes);
+  const ownReasons = read.map(({ p, entries }) => ownReason(p, entries));
+  const hides = (k: number) => ownReasons[k]?.reason === UNCOUNTABLE_ENTRY || ownReasons[k]?.reason === ODD_NUMBER;
+  /** the nearest position before (step -1) or after (+1) that holds a sentence, if no canon or mixed episode sits between */
+  const neighbor = (i: number, step: -1 | 1): number | null => {
+    for (let k = i + step; k >= 0 && k < read.length; k += step) {
+      if (!read[k].entries.length) continue;
+      return noCanonBetween(read[i].p.episode, read[k].p.episode, facts.episodeTypes) ? k : null;
+    }
+    return null;
+  };
   const lists: ListOutcome[] = [];
   const rows: EpisodeChapterRow[] = [];
   read.forEach(({ p, entries }, i) => {
     const wait = (reason: WaitReason, why: string | null) => lists.push({ episode: p.episode, sentence: p.chapters_adapted, wait: reason, why, entries });
-    const first = (kind: EntryRead['kind']) => entries.find((e) => e.read.kind === kind);
-    if (!entries.length) return wait(NO_SENTENCE, null);
-    if (!isEpisodeChapterWriter(p.source)) return wait(UNKNOWN_WRITER, p.source);
-    const worded = first('worded');
-    if (worded) return wait(WORDED_ENTRY, worded.entry);
-    const uncountable = first('uncountable');
-    if (uncountable) return wait(UNCOUNTABLE_ENTRY, `${uncountable.entry} (${(uncountable.read as { why: string }).why})`);
-    const odd = first('odd');
-    if (odd) return wait(ODD_NUMBER, `${JSON.stringify(odd.entry)} (${(odd.read as { why: string }).why})`);
+    const mine = ownReasons[i];
+    if (mine) return wait(mine.reason, mine.why);
     if (facts.workNotStored) return wait(WORK_NOT_STORED, null);
     const chapters = seen[i].chapters;
     const outside = chapters.find((c) => (p.start_chapter != null && c < p.start_chapter) || (p.chapter != null && c > p.chapter));
@@ -252,7 +278,8 @@ export function convertSeries(seriesId: string, positions: ConvertPosition[], fa
       const others = seen.filter((s, k) => k !== i && s.chapters.includes(c)).map((s) => s.episode);
       if (others.length && !boundary.has(c)) return wait(SHARED_CHAPTER, `${c}, also ep ${others.join(', ')}`);
     }
-    const own = WRITER_PROVENANCE[p.source];
+    for (const k of [neighbor(i, -1), neighbor(i, 1)]) if (k !== null && hides(k)) return wait(NEIGHBOR_UNCOUNTABLE, `ep ${read[k].p.episode}: ${ownReasons[k]!.why}`);
+    const own = WRITER_PROVENANCE[p.source as EpisodeChapterWriter];
     lists.push({ episode: p.episode, sentence: p.chapters_adapted, wait: null, why: null, entries });
     chapters.forEach((c, k) => {
       const part = boundary.has(c);
