@@ -12,6 +12,7 @@
 //   npx tsx --env-file=.env.ingest scripts/ingest/convert-episode-chapters.ts --dry-run
 
 import { db, finishRun, selectAll, startRun } from './lib/db';
+import { readFlags, writeRows, type ChapterTable } from './lib/episode-chapters-write';
 import {
   DESIGN_FIGURES,
   WAIT_ORDER,
@@ -27,32 +28,18 @@ import {
   workNotStored,
 } from './lib/episode-chapters-convert';
 
-const DRY = process.argv.includes('--dry-run');
-const APPLY = process.argv.includes('--apply');
-const at = process.argv.indexOf('--expect-rows');
-const EXPECT = at >= 0 ? Number(process.argv[at + 1]) : null;
-const CHUNK = 500;
+const MODE = readFlags(process.argv);
 
 type Stored = ConvertPosition & { series_id: string };
 const line = (s: string) => console.log(s);
 const fmt = (m: Record<string, number>) => Object.entries(m).filter(([, n]) => n).sort(([, a], [, b]) => b - a).map(([k, n]) => `${k} ${n}`).join(' · ') || 'none';
-const tableCount = async (): Promise<number> => {
-  const { count, error } = await db.from('episode_chapters').select('id', { count: 'exact', head: true });
-  if (error) throw new Error(`episode_chapters count: ${error.message}`);
-  return count ?? 0;
-};
-
 async function main() {
-  if (DRY === APPLY) {
-    console.error('[convert-episode-chapters] refused: give --dry-run (writes nothing) or --apply --expect-rows N (writes the rows)');
+  if ('refused' in MODE) {
+    console.error(`[convert-episode-chapters] refused: ${MODE.refused}`);
     process.exitCode = 2;
     return;
   }
-  if (APPLY && (EXPECT === null || !Number.isInteger(EXPECT) || EXPECT < 0)) {
-    console.error('[convert-episode-chapters] refused: --apply needs --expect-rows N, the row count of the dry run that was read');
-    process.exitCode = 2;
-    return;
-  }
+  const DRY = MODE.mode === 'dry';
   // every catalog-sized read pages against the server's exact count and throws when it read fewer (selectAll, P32);
   // the order keeps the paging stable
   const stored = await selectAll<Stored>('chapter_anchors', 'series_id, episode, chapters_adapted, source, start_chapter, chapter', (q) => q.order('series_id').order('episode'));
@@ -111,33 +98,11 @@ async function main() {
   if (miss.length) throw new Error(`a miscount: ${miss.map((c) => c.name).join('; ')}. Nothing written`);
   if (DRY) return;
 
+  if (MODE.mode !== 'apply') return;
   const rows = all.flatMap((s) => s.rows);
-  if (rows.length !== EXPECT) throw new Error(`computed ${rows.length} rows, the dry run read said ${EXPECT}: refused, nothing written (a sentence changed since)`);
-  const before = await tableCount();
-  if (before > 0) throw new Error(`episode_chapters already holds ${before} rows: refused (there is no replace; nothing written)`);
-
-  const runId = await startRun('resolve');
-  const written: number[] = [];
-  try {
-    for (let i = 0; i < rows.length; i += CHUNK) {
-      const { data, error } = await db.from('episode_chapters').insert(rows.slice(i, i + CHUNK)).select('id');
-      if (error) throw new Error(`insert at row ${i}: ${error.message}`);
-      written.push(...(data ?? []).map((r: { id: number }) => r.id));
-    }
-    const after = await tableCount();
-    if (after !== rows.length) throw new Error(`read back ${after} rows, wrote ${rows.length}`);
-  } catch (e) {
-    // take back the rows this run wrote, by their ids, then count the table again: what is left is said, never assumed
-    for (let i = 0; i < written.length; i += CHUNK) await db.from('episode_chapters').delete().in('id', written.slice(i, i + CHUNK));
-    let left: number | string;
-    try { left = await tableCount(); } catch (err) { left = `unknown (${(err as Error).message})`; }
-    const said = left === 0 ? 'the table holds no row again' : `the table still holds ${left} rows: look before any rerun`;
-    await finishRun(runId, 'error', { fetched: stored.length, unchanged: 0, changed: written.length, flagged: 0 }, `convert-episode-chapters: ${(e as Error).message}; ${said}`);
-    throw new Error(`${(e as Error).message}; ${said}`, { cause: e });
-  }
   const waiting = t.lists.read - t.lists.converted;
   const note = `convert-episode-chapters: ${rows.length} rows from ${t.lists.converted} of ${t.lists.read} lists; ${waiting} lists wait for step 3 (RM78)`;
-  await finishRun(runId, 'ok', { fetched: stored.length, unchanged: 0, changed: rows.length, flagged: waiting }, note);
+  await writeRows({ client: db as unknown as ChapterTable, rows, expectRows: MODE.expectRows, fetched: stored.length, flagged: waiting, note, log: (x) => console.error(x), run: { start: () => startRun('resolve'), finish: finishRun } });
   line(`\n[convert-episode-chapters] ${note}`);
 }
 
