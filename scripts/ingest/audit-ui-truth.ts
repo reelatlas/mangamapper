@@ -42,7 +42,7 @@ import { ANCHOR_SUPPRESSED } from './lib/rulings/anchor-suppressed';
 import { deriveFormat } from './lib/format';
 import { LOCKED } from './lib/rulings/permanence';
 import { ENTRIES as TYPE_RULINGS } from './lib/rulings/episode-types';
-import { deriveSourceKind, seriesHasInstrument, seriesHasSource, SOURCE_TYPE_OVERRIDES, sourceStatusDrift, stagedSourceStatusDrift, stagedTotalsUnstored } from './lib/rulings/source-kinds';
+import { deriveSourceKind, seriesHasInstrument, seriesHasSource, SOURCE_TYPE_OVERRIDES, sourceStatusDrift, stagedSourceStatusDrift, stagedTotalsUnstored, untoldLine } from './lib/rulings/source-kinds';
 import { deriveSourceRelation, isParallelSeries, MANGA_LINK_OVERRIDES } from './lib/rulings/source-relations';
 import { arcOfEpisode, arcsPartitionProblems, RULED_ARCS } from './lib/rulings/arcs';
 import { correspondenceCoverage, correspondenceProblem, type Alignment } from './lib/rulings/correspondence';
@@ -127,7 +127,7 @@ async function main() {
     title_incomplete: [], airdate_incomplete: [], airdate_regression: [], airdate_withheld: [], episode_date_off_window: [], asterisk_unreviewed: [],
     fractional_unmodeled: [], annotation_invalid: [], annotation_retired_standing: [], afl_anime_canon_unruled: [], format_missing: [], episode_without_component: [], watch_order_kind_missing: [],
     permanence_candidate: [], permanence_violation: [], series_without_franchise: [], identity_registry_gap: [], adoption_held: [], series_staged: [], series_deleted_unruled: [], mixed_fragment_only: [], run_stuck: [], unverified_share: [], sliver_only_anchor: [], chain_source_unmapped: [], side_source_on_chain: [], source_work_unlabelled: [], grid_unminted: [], type_source_disagreement: [], type_default_unclassified: [], side_source_unadopted: [],
-    series_without_source_kind: [], original_with_source_status: [], series_without_source_status: [], source_status_drift: [], source_totals_unstored: [], names_origins_drift: [], no_source: [], no_instrument: [], ok_full: [], ok_no_volume: [], ok_loose: [], ok_parallel: [],
+    series_without_source_kind: [], original_with_source_status: [], series_without_source_status: [], source_status_drift: [], source_status_untold: [], source_totals_unstored: [], names_origins_drift: [], no_source: [], no_instrument: [], ok_full: [], ok_no_volume: [], ok_loose: [], ok_parallel: [],
     source_relation_missing: [], parallel_has_anchor: [], arcs_not_partition: [], arc_row_conflict: [], correspondence_invalid: [], correspondence_incomplete: [],
     pending_airing_no_anchor: [], pending_finished_no_totals: [], pending_no_canon: [],
     flags_open: [],
@@ -401,10 +401,13 @@ async function main() {
     for (const d of status.refused) classes.ruling_violation.push(`${d.id}: ruled source status '${d.ruled}' is outside the vocabulary (T22) — the gate refuses every write of the series`);
     for (const id of status.missing) classes.ruling_violation.push(`${id}: a ruled source status (SOURCE_STATUS_OVERRIDES) on a series no row holds (RM79)`);
     // G61 (2026-12-15): a stored source status the staging contradicts — the manga the row names, on its head's staged
-    // edges, read through the one lookup the writers share; a ruled series judged against its ruling; a stored manga id
-    // off the edges cannot be told and is not listed (P6)
+    // edges, read through the one lookup the writers share. Only the series the map does not hold: a ruled one off its
+    // ruling is ruling_violation's line above (one fault, one list). A row the lookup cannot tell is named in its own
+    // queue, never guessed (P5, P6)
     const headOf = (id: number | null) => (id == null ? undefined : rawBy.get(id));
-    for (const d of stagedSourceStatusDrift(series, headOf).drift) classes.source_status_drift.push(`${d.id}: manga_status stored '${d.stored}' ≠ ${d.ruled ? 'ruled' : 'staged'} '${d.staged}' (G61) — run heal-source-status`);
+    const fromStaging = stagedSourceStatusDrift(series, headOf);
+    for (const d of fromStaging.drift) classes.source_status_drift.push(`${d.id}: manga_status stored '${d.stored}' ≠ staged '${d.staged}' (G61) — run heal-source-status`);
+    for (const u of fromStaging.untold) classes.source_status_untold.push(`${untoldLine(u)} (G61) — restage its head, or re-resolve its manga link`);
     // G61's neighbor, a listing: a chapter or volume total the staged manga holds and the row does not, where no
     // chapter-space ruling (N35) or source scope sets the totals; which writer fills them is a decision of its own
     const scoped = new Set((await selectAll<{ series_id: string }>('series_scopes', 'series_id', (q) => q.order('series_id'))).map((r) => r.series_id));

@@ -4,7 +4,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { ALL_RULINGS } from './index';
-import { MANGA_STATUS_MAP, MANGA_STATUS_VALUES, SOURCE_STATUS_ENTRIES, SOURCE_STATUS_OVERRIDES, isMangaStatus, mangaStatusFor, mangaStatusOf, sourceStatusDrift, sourceStatusWrite, stagedMangaNode, stagedSourceStatus, stagedSourceStatusDrift, stagedTotalsUnstored } from './source-kinds';
+import { MANGA_STATUS_MAP, MANGA_STATUS_VALUES, SOURCE_STATUS_ENTRIES, SOURCE_STATUS_OVERRIDES, isMangaStatus, mangaStatusFor, mangaStatusOf, sourceStatusDrift, sourceStatusWrite, stagedMangaNode, stagedSourceStatus, stagedSourceStatusDrift, stagedTotalsUnstored, untoldLine } from './source-kinds';
 
 // vitest runs from the repo root (vite.config.ts)
 const MIGRATIONS = resolve(process.cwd(), 'supabase/migrations');
@@ -93,7 +93,7 @@ describe('the gate: mangaStatusFor (RM79, P2)', () => {
   });
 
   it('scans every writer: a .ts file of scripts/ingest (not history/, not research/) or supabase/functions/_src', () => {
-    expect(SCANNED.map(rel)).toEqual(expect.arrayContaining(['scripts/ingest/lib/resolve.ts', 'scripts/ingest/lib/chain.ts', 'scripts/ingest/heal-source-status.ts', 'supabase/functions/_src/refresh-anilist.ts']));
+    expect(SCANNED.map(rel)).toEqual(expect.arrayContaining(['scripts/ingest/lib/resolve.ts', 'scripts/ingest/lib/chain.ts', 'scripts/ingest/lib/source-status-heal.ts', 'supabase/functions/_src/refresh-anilist.ts']));
     expect(SCANNED.length).toBeGreaterThan(100);
   });
 
@@ -114,7 +114,7 @@ describe('the gate: mangaStatusFor (RM79, P2)', () => {
       }
     }
     expect(off).toEqual([]);
-    expect([...new Set(writes)].sort()).toEqual(['scripts/ingest/heal-source-status.ts', 'scripts/ingest/lib/chain.ts', 'scripts/ingest/lib/resolve.ts']);
+    expect([...new Set(writes)].sort()).toEqual(['scripts/ingest/lib/chain.ts', 'scripts/ingest/lib/resolve.ts', 'scripts/ingest/lib/source-status-heal.ts']);
   });
 
   it('is registered with the other rulings: index.ts spreads SOURCE_STATUS_ENTRIES into ALL_RULINGS, whatever its length', () => {
@@ -217,28 +217,30 @@ describe('standing rows against staging: stagedSourceStatusDrift (the healer and
     { id: 'no-manga-drift', anilist_id: 4, manga_anilist_id: null, manga_status: 'finished' },
   ];
 
-  it('lists exactly the rows whose stored value differs, the stored value first', () => {
+  it('lists exactly the rows whose stored value differs, the stored value first, and names each it cannot tell', () => {
     expect(stagedSourceStatusDrift(rows, headOf, {})).toEqual({
       drift: [
-        { id: 'finished-drift', stored: 'publishing', staged: 'finished', ruled: false },
-        { id: 'cancelled-drift', stored: 'publishing', staged: 'discontinued', ruled: false },
-        { id: 'no-manga-drift', stored: 'finished', staged: 'none', ruled: false },
+        { id: 'finished-drift', stored: 'publishing', staged: 'finished' },
+        { id: 'cancelled-drift', stored: 'publishing', staged: 'discontinued' },
+        { id: 'no-manga-drift', stored: 'finished', staged: 'none' },
       ],
-      cannotTell: ['off-edges', 'unstaged'],
-      refused: [],
+      untold: [{ id: 'off-edges', why: 'off-edges', mangaId: 999 }, { id: 'unstaged', why: 'unstaged', headId: 77 }],
     });
   });
 
-  it('judges a ruled row against its ruling: listed only where it does not follow it', () => {
-    const map = { agrees: 'publishing', 'finished-drift': 'publishing', 'off-edges': 'discontinued' };
-    const out = stagedSourceStatusDrift(rows, headOf, map);
-    expect(out.drift.map((d) => d.id)).toEqual(['cancelled-drift', 'off-edges', 'no-manga-drift']);
-    expect(out.drift.find((d) => d.id === 'off-edges')).toEqual({ id: 'off-edges', stored: 'hiatus', staged: 'discontinued', ruled: true });
-    expect(out.cannotTell).toEqual(['unstaged']);
+  it('names an untold row in one line, its manga or its head', () => {
+    expect(untoldLine({ id: 'off-edges', why: 'off-edges', mangaId: 999 })).toBe("off-edges: manga 999 is not on its head's staged edges, left as stored");
+    expect(untoldLine({ id: 'unstaged', why: 'unstaged', headId: 77 })).toBe('unstaged: head 77 not staged, left as stored');
+    expect(untoldLine({ id: 'headless', why: 'unstaged', headId: null })).toBe('headless: head none not staged, left as stored');
   });
 
-  it('sets aside a ruling outside the vocabulary (ruling_violation lists it), never throwing', () => {
-    expect(stagedSourceStatusDrift(rows, headOf, { agrees: 'cancelled' }).refused).toEqual(['agrees']);
+  it('never judges a series the map holds: its ruled case is sourceStatusDrift\'s (ruling_violation), one fault, one list', () => {
+    const map = { 'finished-drift': 'publishing', 'cancelled-drift': 'hiatus', 'off-edges': 'discontinued', unstaged: 'cancelled' };
+    const out = stagedSourceStatusDrift(rows, headOf, map);
+    expect(out.drift.map((d) => d.id)).toEqual(['no-manga-drift']);
+    expect(out.untold).toEqual([]);
+    // the same rows the ruled case lists, once (the out-of-vocabulary ruling is refused there)
+    expect(sourceStatusDrift(rows, map).drift.map((d) => d.id)).toEqual(['cancelled-drift', 'off-edges']);
   });
 
   it('finds nothing on rows that follow their staging', () => {
@@ -259,15 +261,5 @@ describe('standing rows against staging: stagedSourceStatusDrift (the healer and
       { id: 'finished-drift', field: 'total_volumes', staged: 12 },
       { id: 'cancelled-drift', field: 'total_volumes', staged: 5 },
     ]);
-  });
-});
-
-describe('heal-source-status: the derived case beside the ruled one (G61)', () => {
-  const HEAL = readFileSync(resolve(process.cwd(), 'scripts/ingest/heal-source-status.ts'), 'utf8');
-  it('leaves a ruled series to its ruled case, and writes the derived one through the shared lookup', () => {
-    expect(HEAL).toMatch(/\.filter\(\(r\) => ruledSourceStatus\(r\.id\) === undefined\)/);
-    expect(HEAL).toMatch(/update\(sourceStatusWrite\(r\.id, r\.manga_anilist_id, headOf\(r\.anilist_id\)\)\)/);
-    expect(HEAL).toContain("console.log(`  ${d.id}: stored '${d.stored}' → ruled '${d.ruled}'`);");
-    expect(HEAL).toContain("console.log(`  ${d.id}: stored '${d.stored}' → staged '${d.staged}'`);");
   });
 });

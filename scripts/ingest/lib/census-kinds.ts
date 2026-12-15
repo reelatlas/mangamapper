@@ -76,6 +76,10 @@ export const CENSUS_CLASS_KINDS: Record<string, CensusClassKind> = {
   // a violation. Its neighbor, an empty chapter or volume total the staged manga holds, has no writer yet and waits on my
   // decision of which path writes it: a listing until then
   source_status_drift: 'violation', source_totals_unstored: 'listing',
+  // G61: a row whose source status the lookup cannot tell (its manga off its head's staged edges, or its head not
+  // staged) waits on a person — a restage, a re-resolve or a ruling of the link — as series_without_source_kind (the
+  // fail-closed null) and adoption_held do: a queue
+  source_status_untold: 'queue',
   // C2 / A44 (amended 2026-12-13; RM58 wave 4b): rows the continue rules cannot settle from the data we hold, listed so
   // the series is mapped or the row is ruled through the data cycle (RM74); nothing moves on them: listings
   positionless_unexplained: 'listing', continue_behind_unmapped: 'listing', jump_across_unmapped: 'listing', second_showing_unexplained: 'listing',

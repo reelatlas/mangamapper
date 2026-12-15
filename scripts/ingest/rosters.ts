@@ -68,7 +68,7 @@ export const PULL: RosterEntry[] = [
 
 export const HEAL: RosterEntry[] = [
   { file: 'heal-source-kinds.ts', when: 'standard', dryRun: 'reads-flag', note: 'series.source_type re-derived from staging through SOURCE_KINDS + SOURCE_TYPE_OVERRIDES; unregistered → NULL + flag (T25)' },
-  { file: 'heal-source-status.ts', when: 'standard', dryRun: 'reads-flag', note: "series.manga_status := the ruled source status of SOURCE_STATUS_OVERRIDES over standing rows (RM79, T22); a ruling outside the vocabulary refused and listed; then every other series := what its staged manga reads (G61: the row's manga on its head's staged edges), a manga it cannot tell counted and never written; prints the stored value first" },
+  { file: 'heal-source-status.ts', when: 'standard', dryRun: 'reads-flag', note: "series.manga_status := the ruled source status of SOURCE_STATUS_OVERRIDES over standing rows (RM79, T22); a ruling outside the vocabulary refused and listed; then every other series := what its staged manga reads (G61: the row's manga on its head's staged edges), a row it cannot tell named and never written (the body: lib/source-status-heal.ts); prints the stored value first" },
   { file: 'heal-names-origins.ts', when: 'standard', dryRun: 'reads-flag', note: 'series.title_romanized, origin_country, source_origin_country re-derived from staging through lib/names.ts (RM59)' },
   { file: 'scopes-apply.ts', when: 'standard', dryRun: 'reads-flag', note: 'curated series_scopes → canonical; flags unscoped shared-manga siblings (I36)' },
   { file: 'afg-continua-apply.ts', when: 'standard', dryRun: 'none', note: 'applyContinua over every staged page (G22–G26)' },

@@ -340,25 +340,34 @@ export const sourceStatusWrite = (
 };
 
 export type StagedStatusRow = { id: string; anilist_id: number | null; manga_anilist_id: number | null; manga_status: string | null };
-export type StagedStatusDrift = { id: string; stored: string | null; staged: string; ruled: boolean };
+export type StagedStatusDrift = { id: string; stored: string | null; staged: string };
+/** a row the lookup cannot tell: its stored manga id is not on its head's staged edges, or its head is not staged */
+export type StagedStatusUntold = { id: string; why: 'off-edges'; mangaId: number } | { id: string; why: 'unstaged'; headId: number | null };
 type HeadOf = (anilistId: number | null) => StagedEdges<{ id: number; status?: string | null }> | null | undefined;
 
-/** G61: standing rows against staging, what heal-source-status writes and source_status_drift lists. `drift` is a stored
- * value that is not what stagedSourceStatus gives (a ruled series judged against its ruling); `cannotTell` a row whose
- * stored manga id is not on its head's staged edges, never written; `refused` a ruling outside the vocabulary, which
- * ruling_violation lists */
+/** the line a row the lookup cannot tell is named by, in the healer and the census (P5) */
+export const untoldLine = (u: StagedStatusUntold): string =>
+  u.why === 'off-edges' ? `${u.id}: manga ${u.mangaId} is not on its head's staged edges, left as stored` : `${u.id}: head ${u.headId ?? 'none'} not staged, left as stored`;
+
+/** G61: standing rows against staging, what heal-source-status writes and source_status_drift lists. A series the map
+ * holds is never judged here: its ruled case is sourceStatusDrift's, and ruling_violation lists it (one fault, one
+ * list). `drift` is a stored value that is not what stagedSourceStatus gives; `untold` a row it cannot tell, never
+ * written and named by its reason */
 export function stagedSourceStatusDrift(
   rows: StagedStatusRow[],
   headOf: HeadOf,
   overrides: Record<string, string> = SOURCE_STATUS_OVERRIDES,
-): { drift: StagedStatusDrift[]; cannotTell: string[]; refused: string[] } {
-  const out = { drift: [] as StagedStatusDrift[], cannotTell: [] as string[], refused: [] as string[] };
+): { drift: StagedStatusDrift[]; untold: StagedStatusUntold[] } {
+  const out = { drift: [] as StagedStatusDrift[], untold: [] as StagedStatusUntold[] };
   for (const r of rows) {
-    const ruled = ruledSourceStatus(r.id, overrides);
-    if (ruled !== undefined && !isMangaStatus(ruled)) { out.refused.push(r.id); continue; }
-    const staged = stagedSourceStatus(r.id, r.manga_anilist_id, headOf(r.anilist_id), overrides);
-    if (staged === null) { out.cannotTell.push(r.id); continue; }
-    if ((r.manga_status ?? null) !== staged) out.drift.push({ id: r.id, stored: r.manga_status ?? null, staged, ruled: ruled !== undefined });
+    if (ruledSourceStatus(r.id, overrides) !== undefined) continue;
+    const head = headOf(r.anilist_id);
+    const staged = stagedSourceStatus(r.id, r.manga_anilist_id, head, overrides);
+    if (staged === null) {
+      out.untold.push(head ? { id: r.id, why: 'off-edges', mangaId: r.manga_anilist_id as number } : { id: r.id, why: 'unstaged', headId: r.anilist_id });
+      continue;
+    }
+    if ((r.manga_status ?? null) !== staged) out.drift.push({ id: r.id, stored: r.manga_status ?? null, staged });
   }
   return out;
 }

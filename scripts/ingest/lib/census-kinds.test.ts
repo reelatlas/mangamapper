@@ -37,7 +37,8 @@ describe('the UI-truth census kinds (RM58 fix 6a)', () => {
   });
 
   it('G61: the stored source status against staging is a violation, the empty totals beside it a listing', () => {
-    expect(auditClasses()).toEqual(expect.arrayContaining(['source_status_drift', 'source_totals_unstored']));
+    expect(auditClasses()).toEqual(expect.arrayContaining(['source_status_drift', 'source_status_untold', 'source_totals_unstored']));
+    expect(CENSUS_CLASS_KINDS.source_status_untold).toBe('queue');
     expect(CENSUS_CLASS_KINDS.source_status_drift).toBe('violation');
     expect(CENSUS_CLASS_KINDS.source_totals_unstored).toBe('listing');
   });
