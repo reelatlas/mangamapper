@@ -330,7 +330,11 @@ describe('examples', () => {
   it('writes "series, episode: the sentence → the rows", and names its class', () => {
     const c = conv([[11, '11-12', { end: 12 }], [12, '12-13', { start: 12 }], [13, '14 (first half)']]);
     const at = (ep: number) => [c.lists.find((l) => l.episode === ep)!, c.rows.filter((r) => r.episode === ep)] as const;
-    expect(exampleText('s', ...at(11))).toBe('s, 11: 11-12 → #1 11 whole · #2 12 partially_adapted (worked_out)');
+    const sentenceOf = (e: number) => c.lists.find((l) => l.episode === e)!.sentence;
+    expect(exampleText('s', ...at(11), sentenceOf)).toBe('s, 11: 11-12 → #1 11 whole · #2 12 partially_adapted (worked_out) | ep 12: 12-13');
+    const shared = conv([[1, '11-12'], [2, '12-13']]);
+    expect(exampleText('s', shared.lists[0], [], (e) => shared.lists.find((l) => l.episode === e)!.sentence)).toBe('s, 1: 11-12 → waits (a chapter another position also lists: 12, also ep 2) | ep 2: 12-13');
+    expect(tally([shared]).lists.waitingByWriter).toEqual({ afg: 2 });
     expect(exampleText('s', ...at(13))).toBe('s, 13: 14 (first half) → waits (a worded entry: 14 (first half))');
     expect(classOf(...at(11))).toBe('converted: a boundary chapter, partially_adapted');
     expect(classOf(...at(13))).toBe('waiting: a worded entry');

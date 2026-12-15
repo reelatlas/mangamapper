@@ -59,7 +59,8 @@ async function main() {
   for (const s of all) for (const l of s.lists) {
     const rows = s.rows.filter((r) => r.episode === l.episode);
     const c = classOf(l, rows);
-    classes.set(c, [...(classes.get(c) ?? []), exampleText(s.seriesId, l, rows)]);
+    const sentenceOf = (e: number) => s.lists.find((x) => x.episode === e)?.sentence ?? null;
+    classes.set(c, [...(classes.get(c) ?? []), exampleText(s.seriesId, l, rows, sentenceOf)]);
   }
 
   line(`[convert-episode-chapters] ${stored.length} positions of ${bySeries.size} series read${DRY ? ' — DRY RUN, nothing written' : ''}`);
@@ -72,6 +73,7 @@ async function main() {
   line('\nWaiting for step 3, by reason (the first that applies)');
   line(`  lists ${t.lists.read - t.lists.converted}`);
   for (const k of WAIT_ORDER) line(`  ${k} (${WAIT_WORDS[k]}): ${t.lists.waiting[k]}`);
+  line(`  by written_by: ${fmt(t.lists.waitingByWriter)}`);
   line('\nEntries the converter read');
   line(`  ${t.entries.read}: plain ${t.entries.plain} · worded ${t.entries.worded} · cannot be counted ${t.entries.uncountable} · written oddly ${t.entries.odd}`);
   line('\nAgainst DESIGN §1 (read 2026-12-14), by the plain pass');

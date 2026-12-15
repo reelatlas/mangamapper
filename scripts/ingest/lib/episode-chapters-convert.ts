@@ -173,6 +173,11 @@ export type ListOutcome = {
   /** the entry, chapter or neighbor that set the reason, as the dry run shows it */
   why: string | null;
   entries: { entry: string; read: EntryRead }[];
+  /** the position's writer (chapter_anchors.source) */
+  writer: string;
+  /** the other positions that list its shared chapter: the 1f partners of a waiting list, or the boundary partners of a
+   * converted one */
+  partners: number[];
 };
 
 export type SeriesConversion = { seriesId: string; lists: ListOutcome[]; rows: EpisodeChapterRow[] };
@@ -301,7 +306,7 @@ export function convertSeries(seriesId: string, positions: ConvertPosition[], fa
   const lists: ListOutcome[] = [];
   const rows: EpisodeChapterRow[] = [];
   read.forEach(({ p, entries }, i) => {
-    const wait = (reason: WaitReason, why: string | null) => lists.push({ episode: p.episode, sentence: p.chapters_adapted, wait: reason, why, entries });
+    const wait = (reason: WaitReason, why: string | null, partners: number[] = []) => lists.push({ episode: p.episode, sentence: p.chapters_adapted, wait: reason, why, entries, writer: p.source, partners });
     const mine = ownReasons[i];
     if (mine) return wait(mine.reason, mine.why);
     if (facts.workNotStored) return wait(WORK_NOT_STORED, null);
@@ -312,11 +317,12 @@ export function convertSeries(seriesId: string, positions: ConvertPosition[], fa
     if (twice !== undefined) return wait(LISTED_TWICE, String(twice));
     for (const c of chapters) {
       const others = seen.filter((s, k) => k !== i && s.chapters.includes(c)).map((s) => s.episode);
-      if (others.length && !boundary.has(c)) return wait(SHARED_CHAPTER, `${c}, also ep ${others.join(', ')}`);
+      if (others.length && !boundary.has(c)) return wait(SHARED_CHAPTER, `${c}, also ep ${others.join(', ')}`, others);
     }
     for (const k of [neighbor(i, -1), neighbor(i, 1)]) if (k !== null && hides(k)) return wait(NEIGHBOR_UNCOUNTABLE, `ep ${read[k].p.episode}: ${hiddenBy(k)}`);
     const own = WRITER_PROVENANCE[p.source as EpisodeChapterWriter];
-    lists.push({ episode: p.episode, sentence: p.chapters_adapted, wait: null, why: null, entries });
+    const partners = [...new Set(chapters.flatMap((c) => [...(boundary.get(c) ?? [])]))].filter((e) => e !== p.episode).sort((a, b) => a - b);
+    lists.push({ episode: p.episode, sentence: p.chapters_adapted, wait: null, why: null, entries, writer: p.source, partners });
     chapters.forEach((c, k) => {
       const part = boundary.has(c);
       rows.push({
@@ -332,7 +338,7 @@ export function convertSeries(seriesId: string, positions: ConvertPosition[], fa
 // ————————————————————————————————— the dry run's counts, and its proof
 
 export type Tally = {
-  lists: { read: number; converted: number; waiting: Record<WaitReason, number> };
+  lists: { read: number; converted: number; waiting: Record<WaitReason, number>; waitingByWriter: Record<string, number> };
   entries: { read: number; plain: number; worded: number; uncountable: number; odd: number };
   rows: { total: number; byExtent: Record<string, number>; byWriter: Record<string, number>; byCertainty: Record<string, number> };
   /** converted lists that hold a boundary chapter, and the rows written partially_adapted */
@@ -344,7 +350,7 @@ const sum = (m: Record<string, number>) => Object.values(m).reduce((a, b) => a +
 
 export function tally(all: SeriesConversion[]): Tally {
   const t: Tally = {
-    lists: { read: 0, converted: 0, waiting: Object.fromEntries(WAIT_ORDER.map((k) => [k, 0])) as Record<WaitReason, number> },
+    lists: { read: 0, converted: 0, waiting: Object.fromEntries(WAIT_ORDER.map((k) => [k, 0])) as Record<WaitReason, number>, waitingByWriter: {} },
     entries: { read: 0, plain: 0, worded: 0, uncountable: 0, odd: 0 },
     rows: { total: 0, byExtent: {}, byWriter: {}, byCertainty: {} },
     boundary: { lists: 0, rows: 0 },
@@ -352,7 +358,7 @@ export function tally(all: SeriesConversion[]): Tally {
   for (const s of all) {
     for (const l of s.lists) {
       t.lists.read++;
-      if (l.wait) t.lists.waiting[l.wait]++; else t.lists.converted++;
+      if (l.wait) { t.lists.waiting[l.wait]++; bump(t.lists.waitingByWriter, l.writer); } else t.lists.converted++;
       for (const e of l.entries) { t.entries.read++; t.entries[e.read.kind]++; }
     }
     const partLists = new Set<number>();
@@ -517,8 +523,10 @@ export function classOf(list: ListOutcome, rows: EpisodeChapterRow[]): string {
 /** a row as the dry run prints it: `#2 12 whole` or `#2 12 partially_adapted (worked_out)` */
 export const rowText = (r: EpisodeChapterRow): string => `#${r.seq} ${r.chapter} ${r.extent}${r.certainty === 'worked_out' ? ' (worked_out)' : ''}`;
 
-/** one example as the dry run prints it: "series, episode: the sentence → the rows" */
-export function exampleText(seriesId: string, list: ListOutcome, rows: EpisodeChapterRow[]): string {
+/** one example as the dry run prints it: "series, episode: the sentence → the rows", and each partner position's
+ * sentence beside it where the list has partners (a shared chapter, a boundary) */
+export function exampleText(seriesId: string, list: ListOutcome, rows: EpisodeChapterRow[], sentenceOf: (episode: number) => string | null = () => null): string {
   const tail = list.wait ? `waits (${WAIT_WORDS[list.wait]}${list.why ? `: ${list.why}` : ''})` : rows.map(rowText).join(' · ');
-  return `${seriesId}, ${list.episode}: ${list.sentence ?? 'null'} → ${tail}`;
+  const partners = list.partners.map((e) => ` | ep ${e}: ${sentenceOf(e) ?? 'null'}`).join('');
+  return `${seriesId}, ${list.episode}: ${list.sentence ?? 'null'} → ${tail}${partners}`;
 }
