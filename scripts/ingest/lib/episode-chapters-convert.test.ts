@@ -2,6 +2,7 @@
 // §1's table as a literal case, each waiting reason in its order, the boundary case both ways, and the proof's
 // identities made to fail by a deliberately wrong count.
 import { describe, expect, it } from 'vitest';
+import { MANGA_LINK_OVERRIDES } from './rulings/source-relations';
 import {
   DESIGN_FIGURES,
   WAIT_ORDER,
@@ -93,9 +94,17 @@ describe('1b a number written oddly (never a zero stripped to make one, P6)', ()
 describe('1c the source numbered by volume', () => {
   it('waits on a novel, whatever its list, and reads the unit as coverage’s callers do', () => {
     expect(one('3-4', undefined, facts(40, {}, true)).lists[0].wait).toBe('volume_source');
-    expect(numberedByVolume('light_novel')).toBe(true);
-    expect(numberedByVolume('manga')).toBe(false);
-    expect(numberedByVolume(null)).toBe(false);
+    expect(numberedByVolume({ id: 'a-novel', source_type: 'light_novel', manga_anilist_id: null })).toBe(true);
+    expect(numberedByVolume({ id: 're-zero-starting-life-in-another-world', source_type: 'light_novel', manga_anilist_id: null })).toBe(true);
+    expect(numberedByVolume({ id: 'a-manga', source_type: 'manga', manga_anilist_id: 30013 })).toBe(false);
+    expect(numberedByVolume({ id: 'no-kind', source_type: null, manga_anilist_id: null })).toBe(false);
+  });
+  it('a novel series with a manga attached is in that manga’s chapters, and converts', () => {
+    expect(numberedByVolume({ id: 'a-novel', source_type: 'light_novel', manga_anilist_id: 86399 })).toBe(false);
+    const ruled = Object.keys(MANGA_LINK_OVERRIDES)[0];
+    expect(numberedByVolume({ id: ruled, source_type: 'light_novel', manga_anilist_id: null })).toBe(false);
+    const f = facts(40, {}, numberedByVolume({ id: 'slime', source_type: 'light_novel', manga_anilist_id: 86399 }));
+    expect(rowsOf(one('128-129', undefined, f))).toEqual([[1, 1, 128, 'whole'], [1, 2, 129, 'whole']]);
   });
 });
 

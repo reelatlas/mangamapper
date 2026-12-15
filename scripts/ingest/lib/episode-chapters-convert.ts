@@ -19,7 +19,7 @@
 //      the boundary case (boundaryChapters)
 import { allSegments } from './sliver';
 import { WIDEST_RANGE } from './coverage';
-import { sourceKindOf } from './rulings/source-kinds';
+import { positionUnit } from './rulings/source-kinds';
 import {
   WRITER_PROVENANCE,
   isEpisodeChapterWriter,
@@ -48,8 +48,8 @@ export type SeriesFacts = {
   episodeTypes: ReadonlyMap<number, string>;
 };
 
-/** T24, as coverage's callers decide it: the series' source kind says its unit (lib/rulings/source-kinds.ts) */
-export const numberedByVolume = (sourceType: string | null | undefined): boolean => sourceKindOf(sourceType)?.unit === 'volume';
+/** T24: the series' positions are numbered by volume, the unit of its instrument (lib/rulings/source-kinds.ts#positionUnit) */
+export const numberedByVolume = (series: Parameters<typeof positionUnit>[0]): boolean => positionUnit(series) === 'volume';
 
 /** one row of episode_chapters, every column but the key and the times */
 export type EpisodeChapterRow = {

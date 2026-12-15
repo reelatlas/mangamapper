@@ -56,15 +56,15 @@ async function main() {
   // every catalog-sized read pages against the server's exact count and throws when it read fewer (selectAll, P32);
   // the order keeps the paging stable
   const stored = await selectAll<Stored>('chapter_anchors', 'series_id, episode, chapters_adapted, source, start_chapter, chapter', (q) => q.order('series_id').order('episode'));
-  const series = await selectAll<{ id: string; source_type: string | null }>('series', 'id, source_type', (q) => q.order('id'));
+  const series = await selectAll<{ id: string; source_type: string | null; manga_anilist_id: number | null }>('series', 'id, source_type, manga_anilist_id', (q) => q.order('id'));
   const episodes = await selectAll<{ series_id: string; number: number; type: string }>('episodes', 'series_id, number, type', (q) => q.order('series_id').order('number'));
-  const sourceType = new Map(series.map((s) => [s.id, s.source_type]));
+  const seriesOf = new Map(series.map((s) => [s.id, s]));
   const types = new Map<string, Map<number, string>>();
   for (const e of episodes) types.set(e.series_id, (types.get(e.series_id) ?? new Map()).set(e.number, e.type));
   const bySeries = new Map<string, ConvertPosition[]>();
   for (const p of stored) bySeries.set(p.series_id, [...(bySeries.get(p.series_id) ?? []), p]);
   const all: SeriesConversion[] = [...bySeries].map(([id, ps]) =>
-    convertSeries(id, ps, { byVolume: numberedByVolume(sourceType.get(id)), episodeTypes: types.get(id) ?? new Map() }));
+    convertSeries(id, ps, { byVolume: numberedByVolume(seriesOf.get(id) ?? { id, source_type: null, manga_anilist_id: null }), episodeTypes: types.get(id) ?? new Map() }));
   const t = tally(all);
   const pr = proof(stored, all);
 
