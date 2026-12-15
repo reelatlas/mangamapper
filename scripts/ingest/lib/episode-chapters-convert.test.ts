@@ -5,6 +5,7 @@ import { describe, expect, it } from 'vitest';
 import {
   WAIT_ORDER,
   boundaryChapters,
+  namedBy,
   onlyFillerBetween,
   classOf,
   convertSeries,
@@ -192,7 +193,7 @@ describe('1f and 2: a chapter two positions list', () => {
     expect(rowsOf(c)).toEqual([[11, 1, 11, 'whole'], [11, 2, 12, 'partially_adapted']]);
   });
   it('2 is one function, read alone', () => {
-    const s = (episode: number, chapters: number[], plain = true) => ({ episode, chapters, plainAt: new Set(plain ? chapters : []), first: chapters[0] ?? null, last: chapters[chapters.length - 1] ?? null, start: chapters[0] ?? null, end: chapters[chapters.length - 1] ?? null });
+    const s = (episode: number, chapters: number[], plain = true) => ({ episode, chapters, plainAt: new Set(plain ? chapters : []), first: chapters[0] ?? null, last: chapters[chapters.length - 1] ?? null, start: chapters[0] ?? null, end: chapters[chapters.length - 1] ?? null, names: new Set(chapters) });
     const types = facts().episodeTypes;
     expect([...boundaryChapters([s(1, [1, 2]), s(2, [2, 3])], types).keys()]).toEqual([2]);
     expect([...boundaryChapters([s(1, [1, 2]), s(2, [2, 3], false)], types).keys()]).toEqual([]);
@@ -219,6 +220,28 @@ describe('the order of reasons, pair by pair: a list that meets both gets the ea
   });
   it.each(cases)('%s before %s', (earlier, _later, make, episode) => {
     expect(make().lists.find((l) => l.episode === episode)!.wait).toBe(earlier);
+  });
+});
+
+describe('round 5: a chapter named far away by an entry that cannot be written (check 9’s 23)', () => {
+  it.each([
+    ['words after its parenthesis', '4 (most) + minor ch-5 pulls', '4'],
+    ['a range broken by its words', '24 (2nd half)-28 + first pages of 29', '24'],
+    ['two parentheses', '7 (part) (re-shown)', '7'],
+    ['a leading zero, in a worded list', '012, 5 (half)', '12'],
+    ['a range too wide to write', '1-500', '450'],
+  ])('%s still names its chapter, and the far list waits: %s', (_name, far, near) => {
+    const series: P[] = [[1, near], [5, '30'], [9, far]];
+    const c = conv(series);
+    expect(c.lists[0]).toEqual(expect.objectContaining({ wait: 'shared_chapter', partners: [9] }));
+    const st = series.map((p) => ({ series_id: 's', ...pos(p) }));
+    expect(proof(st, [c], new Map([['s', 'manga']])).checks.filter((k) => !k.ok).map((k) => k.name)).toEqual([]);
+  });
+  it('names by the leading span alone, as the plain pass does', () => {
+    expect(namedBy('4 (most) + minor ch-5 pulls', readEntry('4 (most) + minor ch-5 pulls'))).toEqual([4]);
+    expect(namedBy('v1 ch 3 (from the respawn)', readEntry('v1 ch 3 (from the respawn)'))).toEqual([]);
+    expect(namedBy('12–13', readEntry('12–13'))).toEqual([]);
+    expect(plainPass('4 (most) + minor ch-5 pulls').spans).toEqual([[4]]);
   });
 });
 
@@ -303,6 +326,11 @@ describe('the proof: the totals a second way, made to fail', () => {
   });
   it('D2 a whole row on a chapter another position names fails', () => {
     expect(ok(prove(stored, [edit(1, 2, { extent: 'whole' })]))).toEqual(['whole rows whose chapter another position of the series names = 0']);
+  });
+  it('D2 names its offenders: the row, and the other position with its sentence', () => {
+    const miss = prove(stored, [edit(1, 2, { extent: 'whole' })]).checks.find((k) => !k.ok)!;
+    expect(miss.offenders).toEqual(['s, 1: 1-2 → #2 2 whole (worked_out) | ep 2: 2-3']);
+    expect(prove(stored, [c]).checks.every((k) => k.offenders.length === 0)).toBe(true);
   });
   it('D3 a partially_adapted row inside its list, or one no neighbor shares, fails', () => {
     expect(ok(prove(stored, [edit(5, 8, { extent: 'partially_adapted' })]))).toEqual(['partially_adapted rows not at an edge shared with the neighboring position = 0']);

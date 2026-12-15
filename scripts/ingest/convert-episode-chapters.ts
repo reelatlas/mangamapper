@@ -89,7 +89,12 @@ async function main() {
   line(`  lists read ${t.lists.read} · converted ${t.lists.converted} + waiting ${total(t.lists.waiting)}`);
   line(`  rows ${t.rows.total} · by extent ${total(t.rows.byExtent)} · by writer ${total(t.rows.byWriter)} · by certainty ${total(t.rows.byCertainty)}`);
   line('\nThe checks (the plain pass and the stored values; any MISS stops the run)');
-  for (const c of pr.checks) line(`  ${c.ok ? 'ok  ' : 'MISS'} ${c.name}: ${c.left} = ${c.right}`);
+  for (const c of pr.checks) {
+    line(`  ${c.ok ? 'ok  ' : 'MISS'} ${c.name}: ${c.left} = ${c.right}`);
+    // a failed check names its offenders, up to twenty, before the run stops
+    if (!c.ok) for (const o of c.offenders.slice(0, 20)) line(`      ${o}`);
+    if (!c.ok && c.offenders.length > 20) line(`      … and ${c.offenders.length - 20} more`);
+  }
   line('\nExamples, spread across each class (series, episode: the sentence → the rows)');
   for (const [c, xs] of [...classes].sort(([a], [b]) => a.localeCompare(b))) {
     line(`  ${c} (${xs.length})`);
