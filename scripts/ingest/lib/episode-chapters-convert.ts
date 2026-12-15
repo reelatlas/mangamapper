@@ -175,9 +175,19 @@ export type ListOutcome = {
 
 export type SeriesConversion = { seriesId: string; lists: ListOutcome[]; rows: EpisodeChapterRow[] };
 
-/** a list's chapters as another list sees them: every plain entry's and every worded entry's readable span, in order */
-type Seen = { episode: number; chapters: number[]; plainAt: Set<number>; first: number | null; last: number | null };
-function seenOf(episode: number, entries: { read: EntryRead }[]): Seen {
+/** a list's chapters as another list sees them: every plain entry's and every worded entry's readable span, in order,
+ * with the position's stored START and END */
+export type Seen = {
+  episode: number;
+  chapters: number[];
+  plainAt: Set<number>;
+  first: number | null;
+  last: number | null;
+  /** chapter_anchors.start_chapter and .chapter */
+  start: number | null;
+  end: number | null;
+};
+function seenOf(p: ConvertPosition, entries: { read: EntryRead }[]): Seen {
   const chapters: number[] = [], plainAt = new Set<number>();
   for (const { read } of entries) {
     if (read.kind === 'plain') { chapters.push(...read.chapters); read.chapters.forEach((c) => plainAt.add(c)); }
@@ -188,7 +198,7 @@ function seenOf(episode: number, entries: { read: EntryRead }[]): Seen {
     const cs = r && (r.kind === 'plain' || r.kind === 'worded') ? r.chapters : null;
     return cs?.length ? (end === 'first' ? cs[0] : cs[cs.length - 1]) : null;
   };
-  return { episode, chapters, plainAt, first: at(entries[0], 'first'), last: at(entries[entries.length - 1], 'last') };
+  return { episode: p.episode, chapters, plainAt, first: at(entries[0], 'first'), last: at(entries[entries.length - 1], 'last'), start: p.start_chapter, end: p.chapter };
 }
 
 /** no canon or mixed episode sits strictly between two episodes; an episode number the series does not hold counts as
@@ -216,31 +226,37 @@ function ownReason(p: ConvertPosition, entries: { entry: string; read: EntryRead
 }
 
 /** THE BOUNDARY CASE (the session's, by principle; RM78 DESIGN §3, mine to reverse), the only shared chapter step 2
- * writes. The positions that list a chapter, in episode order, are the boundary case when:
+ * writes. The positions that list a chapter, in episode order, are the boundary case when every one of these holds:
  *   every one lists it once, in a plain entry
- *   the first ends its list on it, the last begins its list on it, and any between lists only it (A ends on it, B is
- *     only it, C starts on it)
- *   each one and the next share that chapter and no other
- *   no canon or mixed episode sits between one and the next (filler between does not break it; an episode number the
- *     series does not hold breaks it: unknown is never filler)
+ *   the first (A) lists it last AND it is A's highest chapter AND A's stored END is it
+ *   the last (B) lists it first AND it is B's lowest chapter AND B's stored START is it or empty
+ *   any between lists only it, its stored END is it and its START is it or empty (A ends on it, B is only it, C starts)
+ *   each one and the next share that chapter and no other (implied by the highest and lowest, kept as a guard)
+ *   no canon or mixed episode sits between one and the next (noCanonBetween)
  * Then the chapter is `partially_adapted`, worked out, on every one: today's continue point reads the same (C1). An
- * overlap of two or more chapters is never the boundary case. Returns the chapters that are, with their positions. */
+ * overlap of two or more chapters is never the boundary case, nor a pair whose stored positions disagree (ep 47
+ * `136-138`, ep 48 `138-141` with START 139: both wait). A partner that waits for a reason that does not dispute the
+ * shared chapter leaves the other's row as it is: ep 11 `11-12` (END 12), ep 12 `12-13, 14 (first half)` (START 12):
+ * ep 12 waits as worded_entry, and ep 11 writes 12 partially_adapted. Returns the chapters that are, with their
+ * positions. */
 export function boundaryChapters(seen: Seen[], episodeTypes: ReadonlyMap<number, string>): Map<number, Set<number>> {
   const out = new Map<number, Set<number>>();
   const byChapter = new Map<number, Seen[]>();
   for (const s of seen) for (const c of new Set(s.chapters)) byChapter.set(c, [...(byChapter.get(c) ?? []), s]);
-  const clear = (a: number, b: number) => noCanonBetween(a, b, episodeTypes);
   for (const [c, group] of byChapter) {
     if (group.length < 2) continue;
     const g = [...group].sort((x, y) => x.episode - y.episode);
+    const startsOn = (s: Seen) => s.start === null || s.start === c;
     const ok = g.every((s, i) => {
       if (!s.plainAt.has(c) || s.chapters.filter((x) => x === c).length !== 1) return false;
-      if (i === 0) return s.last === c;
-      if (i === g.length - 1) { if (s.first !== c) return false; }
-      else if (s.chapters.length !== 1) return false;
+      const isA = i === 0, isB = i === g.length - 1;
+      if (isA && !(s.last === c && Math.max(...s.chapters) === c && s.end === c)) return false;
+      if (isB && !(s.first === c && Math.min(...s.chapters) === c && startsOn(s))) return false;
+      if (!isA && !isB && !(s.chapters.length === 1 && s.end === c && startsOn(s))) return false;
+      if (isA) return true;
       const prev = g[i - 1];
       const shared = new Set(s.chapters.filter((x) => prev.chapters.includes(x)));
-      return shared.size === 1 && clear(prev.episode, s.episode);
+      return shared.size === 1 && noCanonBetween(prev.episode, s.episode, episodeTypes);
     });
     if (ok) out.set(c, new Set(g.map((s) => s.episode)));
   }
@@ -251,7 +267,7 @@ export function boundaryChapters(seen: Seen[], episodeTypes: ReadonlyMap<number,
 export function convertSeries(seriesId: string, positions: ConvertPosition[], facts: SeriesFacts): SeriesConversion {
   const ordered = [...positions].sort((a, b) => a.episode - b.episode);
   const read = ordered.map((p) => ({ p, entries: allSegments(p.chapters_adapted).map((entry) => ({ entry, read: readEntry(entry) })) }));
-  const seen = read.map(({ p, entries }) => seenOf(p.episode, entries));
+  const seen = read.map(({ p, entries }) => seenOf(p, entries));
   const boundary = boundaryChapters(seen, facts.episodeTypes);
   const ownReasons = read.map(({ p, entries }) => ownReason(p, entries));
   /** a neighbor hides a chapter when ANY of its entries cannot be read for its chapters: one that cannot be counted, one

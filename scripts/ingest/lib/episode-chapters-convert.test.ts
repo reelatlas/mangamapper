@@ -125,13 +125,13 @@ describe('1e a chapter listed twice', () => {
 
 describe('1f and 2: a chapter two positions list', () => {
   it('2 the boundary case: back to back, A ends on it and B starts on it, both partially_adapted, worked out', () => {
-    const c = conv([[11, '11-12'], [12, '12-13']]);
+    const c = conv([[11, '11-12', { end: 12 }], [12, '12-13', { start: 12 }]]);
     expect(rowsOf(c)).toEqual([[11, 1, 11, 'whole'], [11, 2, 12, 'partially_adapted'], [12, 1, 12, 'partially_adapted'], [12, 2, 13, 'whole']]);
     expect(c.rows.filter((r) => r.chapter === 12).map((r) => r.certainty)).toEqual(['worked_out', 'worked_out']);
     expect(c.rows.filter((r) => r.chapter !== 12).map((r) => r.certainty)).toEqual(['derived', 'derived']);
   });
   it('2 three in a row (places 0, 1, 3, a filler row with no sentence between): the boundary case on all three', () => {
-    const c = conv([[1, '10-12'], [2, '12'], [3, null], [4, '12-14']], facts(40, { 3: 'filler' }));
+    const c = conv([[1, '10-12', { end: 12 }], [2, '12', { start: 12, end: 12 }], [3, null], [4, '12-14', { start: null }]], facts(40, { 3: 'filler' }));
     expect(c.rows.filter((r) => r.chapter === 12).map((r) => [r.episode, r.extent])).toEqual([[1, 'partially_adapted'], [2, 'partially_adapted'], [4, 'partially_adapted']]);
     expect(waits(c)).toEqual([[1, null], [2, null], [3, 'no_sentence'], [4, null]]);
   });
@@ -140,7 +140,7 @@ describe('1f and 2: a chapter two positions list', () => {
     expect(waits(c)).toEqual([[1, 'shared_chapter'], [2, 'shared_chapter'], [3, 'no_sentence'], [4, 'shared_chapter']]);
   });
   it('2 an episode-number gap with only filler between holds; with a canon episode between it breaks', () => {
-    expect(rowsOf(conv([[11, '11-12'], [14, '12-13']], facts(40, { 12: 'filler', 13: 'filler' })))).toHaveLength(4);
+    expect(rowsOf(conv([[11, '11-12', { end: 12 }], [14, '12-13', { start: 12 }]], facts(40, { 12: 'filler', 13: 'filler' })))).toHaveLength(4);
     expect(waits(conv([[11, '11-12'], [14, '12-13']], facts(40, { 12: 'filler', 13: 'canon' })))).toEqual([[11, 'shared_chapter'], [14, 'shared_chapter']]);
     expect(waits(conv([[11, '11-12'], [14, '12-13']], facts(40, { 12: 'filler', 13: 'mixed' })))).toEqual([[11, 'shared_chapter'], [14, 'shared_chapter']]);
   });
@@ -160,8 +160,25 @@ describe('1f and 2: a chapter two positions list', () => {
   it('1f positions apart', () => {
     expect(waits(conv([[1, '11-12'], [2, '20'], [3, '12-13']]))).toEqual([[1, 'shared_chapter'], [2, null], [3, 'shared_chapter']]);
   });
+  it('B: the stored positions must agree: ep 48 starting on 139 makes both wait', () => {
+    expect(waits(conv([[47, '136-138', { start: 136, end: 138 }], [48, '138-141', { start: 139, end: 141 }]]))).toEqual([[47, 'shared_chapter'], [48, 'outside_start_end']]);
+    expect(waits(conv([[47, '136-138', { start: 136, end: 140 }], [48, '138-141', { start: 138, end: 141 }]]))).toEqual([[47, 'shared_chapter'], [48, 'shared_chapter']]);
+    expect(waits(conv([[47, '136-138', { start: 136, end: 138 }], [48, '138-141', { start: 138, end: 141 }]]))).toEqual([[47, null], [48, null]]);
+    expect(waits(conv([[47, '136-138', { start: 136, end: 138 }], [48, '138-141', { start: null, end: 141 }]]))).toEqual([[47, null], [48, null]]);
+  });
+  it('B: the shared chapter must be B’s first listed (B holds it later, all else passing)', () => {
+    expect(waits(conv([[1, '11-12', { end: 12 }], [2, '13, 12', { end: 13 }]]))).toEqual([[1, 'shared_chapter'], [2, 'shared_chapter']]);
+  });
+  it('B: last listed is not enough; it must be A’s highest (12, 10 then 10-11)', () => {
+    expect(waits(conv([[1, '12, 10', { end: 10 }], [2, '10-11', { start: 10 }]]))).toEqual([[1, 'outside_start_end'], [2, 'shared_chapter']]);
+  });
+  it('B: a partner waiting for a reason that does not dispute the chapter leaves the other’s row as it is', () => {
+    const c = conv([[11, '11-12', { end: 12 }], [12, '12-13, 14 (first half)', { start: 12 }]]);
+    expect(waits(c)).toEqual([[11, null], [12, 'worded_entry']]);
+    expect(rowsOf(c)).toEqual([[11, 1, 11, 'whole'], [11, 2, 12, 'partially_adapted']]);
+  });
   it('2 is one function, read alone', () => {
-    const s = (episode: number, chapters: number[], plain = true) => ({ episode, chapters, plainAt: new Set(plain ? chapters : []), first: chapters[0] ?? null, last: chapters[chapters.length - 1] ?? null });
+    const s = (episode: number, chapters: number[], plain = true) => ({ episode, chapters, plainAt: new Set(plain ? chapters : []), first: chapters[0] ?? null, last: chapters[chapters.length - 1] ?? null, start: chapters[0] ?? null, end: chapters[chapters.length - 1] ?? null });
     const types = facts().episodeTypes;
     expect([...boundaryChapters([s(1, [1, 2]), s(2, [2, 3])], types).keys()]).toEqual([2]);
     expect([...boundaryChapters([s(1, [1, 2]), s(2, [2, 3], false)], types).keys()]).toEqual([]);
@@ -219,7 +236,7 @@ describe('who wrote it, and how sure', () => {
 
 describe('the proof: the totals a second way, made to fail', () => {
   const DOZEN: P[] = [
-    [1, '1-2'], [2, '2-3'], [3, '4, 5 (first half), 6', { source: 'manual' }], [4, null], [5, '7 · 8; 9', { source: 'mu' }],
+    [1, '1-2', { end: 2 }], [2, '2-3', { start: 2 }], [3, '4, 5 (first half), 6', { source: 'manual' }], [4, null], [5, '7 · 8; 9', { source: 'mu' }],
     [60, 'v1 ch 3 (from the respawn), 10'], [7, '10.5, 11', { source: 'wiki' }], [8, '13'], [9, ''], [10, '13-14'], [11, '15, 15'], [12, '012'],
   ];
   const stored = DOZEN.map((p) => ({ series_id: 's', ...pos(p) }));
@@ -277,7 +294,7 @@ describe('examples', () => {
     expect(spread([1, 2, 3])).toEqual([1, 2, 3]);
   });
   it('writes "series, episode: the sentence → the rows", and names its class', () => {
-    const c = conv([[11, '11-12'], [12, '12-13'], [13, '14 (first half)']]);
+    const c = conv([[11, '11-12', { end: 12 }], [12, '12-13', { start: 12 }], [13, '14 (first half)']]);
     const at = (ep: number) => [c.lists.find((l) => l.episode === ep)!, c.rows.filter((r) => r.episode === ep)] as const;
     expect(exampleText('s', ...at(11))).toBe('s, 11: 11-12 → #1 11 whole · #2 12 partially_adapted (worked_out)');
     expect(exampleText('s', ...at(13))).toBe('s, 13: 14 (first half) → waits (a worded entry: 14 (first half))');
