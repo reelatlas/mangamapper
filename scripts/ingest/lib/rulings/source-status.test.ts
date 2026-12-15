@@ -102,19 +102,47 @@ describe('the gate: mangaStatusFor (RM79, P2)', () => {
     expect(callers.map(rel)).toEqual([]);
   });
 
-  it('is what every manga_status written in code is: a value other than mangaStatusFor( is a type, or a ruling record', () => {
+  it('is what every manga_status written in code is: mangaStatusFor(, the shared lookup (G61), a type, or a ruling record', () => {
     const TYPE = /^(string|null)(\s*\|\s*(string|null))*\s*$/;
     const off: string[] = [];
-    const writes: string[] = [];
+    const literal: string[] = [];
+    const assigned: string[] = [];
+    const routed: string[] = [];
     for (const f of SCANNED) {
-      if (rel(f).startsWith('scripts/ingest/lib/rulings/')) continue; // ruling records are data the writers read, never a write
-      for (const m of readFileSync(f, 'utf8').matchAll(/\bmanga_status\??:\s*([^,;}\n]+)/g)) {
-        if (m[1].startsWith('mangaStatusFor(')) writes.push(rel(f));
-        else if (!TYPE.test(m[1])) off.push(`${rel(f)}: manga_status: ${m[1].trim()}`);
+      const r = rel(f);
+      // ruling records are data the writers read, never a write; source-kinds.ts holds the gate and the write patch, so it is read
+      if (r.startsWith('scripts/ingest/lib/rulings/') && r !== 'scripts/ingest/lib/rulings/source-kinds.ts') continue;
+      const src = readFileSync(f, 'utf8');
+      // `told` is a write only where the file took it from the shared lookup
+      const fromLookup = (v: string) => v.trim() === 'told' && /const told = stagedSourceStatus\(/.test(src);
+      for (const m of src.matchAll(/\bmanga_status\??:\s*([^,;}\n]+)/g)) {
+        if (m[1].startsWith('mangaStatusFor(') || fromLookup(m[1])) literal.push(r);
+        else if (!TYPE.test(m[1])) off.push(`${r}: manga_status: ${m[1].trim()}`);
       }
+      for (const m of src.matchAll(/\.manga_status\s*=(?!=)\s*([^;\n]+)/g)) {
+        if (m[1].startsWith('mangaStatusFor(') || fromLookup(m[1])) assigned.push(r);
+        else off.push(`${r}: .manga_status = ${m[1].trim()}`);
+      }
+      // the patch routes: a spread or an update of sourceStatusWrite / standingSourceWrite, their definitions aside
+      for (const m of src.matchAll(/(\.\.\.|update\()(sourceStatusWrite|standingSourceWrite)\(/g)) routed.push(`${r}#${m[2]}`);
     }
     expect(off).toEqual([]);
-    expect([...new Set(writes)].sort()).toEqual(['scripts/ingest/lib/chain.ts', 'scripts/ingest/lib/resolve.ts', 'scripts/ingest/lib/source-status-heal.ts']);
+    expect([...new Set(literal)].sort()).toEqual(['scripts/ingest/lib/chain.ts', 'scripts/ingest/lib/resolve.ts', 'scripts/ingest/lib/rulings/source-kinds.ts', 'scripts/ingest/lib/source-status-heal.ts']);
+    expect([...new Set(assigned)].sort()).toEqual(['scripts/ingest/lib/chain.ts']);
+    expect([...new Set(routed)].sort()).toEqual([
+      'scripts/ingest/lib/resolve.ts#sourceStatusWrite',
+      'scripts/ingest/lib/resolve.ts#standingSourceWrite',
+      'scripts/ingest/lib/source-status-heal.ts#sourceStatusWrite',
+    ]);
+    // the two stitched paths both take the patch: the volatile one and resolveSeries' branch
+    const resolveSrc = readFileSync(resolve(process.cwd(), 'scripts/ingest/lib/resolve.ts'), 'utf8');
+    expect(resolveSrc.match(/\.\.\.standingSourceWrite\(/g)).toHaveLength(2);
+  });
+
+  it('sees a write that bypasses the gate: the scan flags a bare literal and a bare assignment', () => {
+    const probe = "row.manga_status = 'finished'; const x = { manga_status: d.staged };";
+    expect([...probe.matchAll(/\.manga_status\s*=(?!=)\s*([^;\n]+)/g)].map((m) => m[1])).toEqual(["'finished'"]);
+    expect([...probe.matchAll(/\bmanga_status\??:\s*([^,;}\n]+)/g)].map((m) => m[1].trim())).toEqual(['d.staged']);
   });
 
   it('is registered with the other rulings: index.ts spreads SOURCE_STATUS_ENTRIES into ALL_RULINGS, whatever its length', () => {
@@ -169,7 +197,7 @@ describe('stagedSourceStatus: the stored manga id on the head\'s staged edges (G
   });
 
   it("reads CANCELLED as 'discontinued' (my yes of 2026-12-15)", () => {
-    expect(stagedSourceStatus('witch-watch', 37438, head('CANCELLED'), {})).toBe('discontinued');
+    expect(stagedSourceStatus('made-up-cancelled', 37438, head('CANCELLED'), {})).toBe('discontinued');
   });
 
   it("is 'none' where the row attaches no manga, staged head or not", () => {

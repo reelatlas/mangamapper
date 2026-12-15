@@ -74,6 +74,6 @@ describe('rekeySeries: the status gate keyed by the stored id (RM79)', () => {
   });
 
   it("reads CANCELLED as 'discontinued' for the stored id (my yes of 2026-12-15)", () => {
-    expect(rekeySeries(built('witch', 'CANCELLED', {}), 'witch-watch', chainWith('CANCELLED'), {}).manga_status).toBe('discontinued');
+    expect(rekeySeries(built('made-up', 'CANCELLED', {}), 'made-up-cancelled', chainWith('CANCELLED'), {}).manga_status).toBe('discontinued');
   });
 });
