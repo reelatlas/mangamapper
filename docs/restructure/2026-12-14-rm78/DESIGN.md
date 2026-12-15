@@ -159,8 +159,8 @@ Estimate for steps 1 to 4: three sittings; about 2 million agent tokens, most of
 - **A list is written whole, or it waits whole for step 3** (the conversion, 2026-12-15): a worded entry can become
   more or fewer rows than its span, so no place is kept for it. A list waits, with the first reason that applies: a
   worded entry or one whose chapters cannot be counted; a number written oddly (a leading zero, `1,044` split at its
-  comma, any character but digits, one dot, one hyphen and spaces); a source numbered by volume, until I rule how
-  such a row is stored; a chapter outside its START to END; a chapter listed twice; a chapter another position also lists
+  comma, any character but digits, one dot, one hyphen and spaces); a source that is not a manga, until I rule how a
+  row says which work its numbers count in; a chapter outside its START to END; a chapter listed twice; a chapter another position also lists
 - **The one shared chapter step 2 writes is the boundary case**: it is the last chapter of one list and the first of
   the next (any list between holds only it), both plain, sharing no other chapter, with no canon or mixed episode
   between. It is Partially adapted, Worked out, on each, as my continue point reads it today; an overlap of two

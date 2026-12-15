@@ -2,7 +2,6 @@
 // §1's table as a literal case, each waiting reason in its order, the boundary case both ways, and the proof's
 // identities made to fail by a deliberately wrong count.
 import { describe, expect, it } from 'vitest';
-import { MANGA_LINK_OVERRIDES } from './rulings/source-relations';
 import {
   DESIGN_FIGURES,
   WAIT_ORDER,
@@ -11,7 +10,6 @@ import {
   convertSeries,
   exactChapter,
   exampleText,
-  numberedByVolume,
   plainPass,
   proof,
   readEntry,
@@ -20,13 +18,14 @@ import {
   type ConvertPosition,
   type SeriesConversion,
   type SeriesFacts,
+  workNotStored,
 } from './episode-chapters-convert';
 
 type P = [episode: number, sentence: string | null, opts?: { source?: string; start?: number | null; end?: number | null }];
 const pos = ([episode, sentence, o]: P): ConvertPosition => ({ episode, chapters_adapted: sentence, source: o?.source ?? 'afg', start_chapter: o?.start ?? null, chapter: o?.end ?? null });
 /** every episode 1..n canon, unless typed otherwise */
-const facts = (n = 40, types: Record<number, string> = {}, byVolume = false): SeriesFacts => ({
-  byVolume,
+const facts = (n = 40, types: Record<number, string> = {}, workNot = false): SeriesFacts => ({
+  workNotStored: workNot,
   episodeTypes: new Map(Array.from({ length: n }, (_, i) => [i + 1, types[i + 1] ?? 'canon'])),
 });
 const conv = (ps: P[], f = facts()) => convertSeries('s', ps.map(pos), f);
@@ -91,20 +90,18 @@ describe('1b a number written oddly (never a zero stripped to make one, P6)', ()
   });
 });
 
-describe('1c the source numbered by volume', () => {
-  it('waits on a novel, whatever its list, and reads the unit as coverage’s callers do', () => {
-    expect(one('3-4', undefined, facts(40, {}, true)).lists[0].wait).toBe('volume_source');
-    expect(numberedByVolume({ id: 'a-novel', source_type: 'light_novel', manga_anilist_id: null })).toBe(true);
-    expect(numberedByVolume({ id: 're-zero-starting-life-in-another-world', source_type: 'light_novel', manga_anilist_id: null })).toBe(true);
-    expect(numberedByVolume({ id: 'a-manga', source_type: 'manga', manga_anilist_id: 30013 })).toBe(false);
-    expect(numberedByVolume({ id: 'no-kind', source_type: null, manga_anilist_id: null })).toBe(false);
+describe('1c a source that is not a manga: which work its numbers count in is not stored', () => {
+  it('waits on a novel series, whatever its list', () => {
+    expect(one('3-4', undefined, facts(40, {}, true)).lists[0].wait).toBe('work_not_stored');
   });
-  it('a novel series with a manga attached is in that manga’s chapters, and converts', () => {
-    expect(numberedByVolume({ id: 'a-novel', source_type: 'light_novel', manga_anilist_id: 86399 })).toBe(false);
-    const ruled = Object.keys(MANGA_LINK_OVERRIDES)[0];
-    expect(numberedByVolume({ id: ruled, source_type: 'light_novel', manga_anilist_id: null })).toBe(false);
-    const f = facts(40, {}, numberedByVolume({ id: 'slime', source_type: 'light_novel', manga_anilist_id: 86399 }));
-    expect(rowsOf(one('128-129', undefined, f))).toEqual([[1, 1, 128, 'whole'], [1, 2, 129, 'whole']]);
+  it('decides from the kind alone: a light novel waits with a manga attached or without; an unknown kind waits', () => {
+    for (const kind of ['light_novel', 'web_novel', 'novel', 'visual_novel', 'original', null]) expect(workNotStored(kind), String(kind)).toBe(true);
+  });
+  it('a manga, manhwa, manhua, webtoon or doujinshi series converts', () => {
+    for (const kind of ['manga', 'manhwa', 'manhua', 'webtoon', 'doujinshi']) {
+      expect(workNotStored(kind), kind).toBe(false);
+      expect(rowsOf(one('128-129', undefined, facts(40, {}, workNotStored(kind))))).toEqual([[1, 1, 128, 'whole'], [1, 2, 129, 'whole']]);
+    }
   });
 });
 
@@ -148,7 +145,7 @@ describe('1f and 2: a chapter two positions list', () => {
     expect(waits(conv([[11, '11-12'], [14, '12-13']], facts(40, { 12: 'filler', 13: 'mixed' })))).toEqual([[11, 'shared_chapter'], [14, 'shared_chapter']]);
   });
   it('2 an episode number the series does not hold breaks it: unknown is never filler', () => {
-    const f: SeriesFacts = { byVolume: false, episodeTypes: new Map([[11, 'canon'], [13, 'canon']]) };
+    const f: SeriesFacts = { workNotStored: false, episodeTypes: new Map([[11, 'canon'], [13, 'canon']]) };
     expect(waits(conv([[11, '11-12'], [13, '12-13']], f))).toEqual([[11, 'shared_chapter'], [13, 'shared_chapter']]);
   });
   it('1f an overlap of two chapters or more is never the boundary case', () => {
@@ -191,7 +188,7 @@ describe('who wrote it, and how sure', () => {
     for (const s of ['', '   ', null]) expect(one(s).lists[0]).toEqual(expect.objectContaining({ wait: 'no_sentence', entries: [] }));
   });
   it('tries the reasons in their order', () => {
-    expect([...WAIT_ORDER]).toEqual(['no_sentence', 'unknown_writer', 'worded_entry', 'uncountable_entry', 'odd_number', 'volume_source', 'outside_start_end', 'listed_twice', 'shared_chapter']);
+    expect([...WAIT_ORDER]).toEqual(['no_sentence', 'unknown_writer', 'worded_entry', 'uncountable_entry', 'odd_number', 'work_not_stored', 'outside_start_end', 'listed_twice', 'shared_chapter']);
   });
 });
 

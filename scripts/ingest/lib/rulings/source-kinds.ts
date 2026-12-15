@@ -16,7 +16,6 @@
 //
 // Pure — no db import — because src/data/catalog/assemble.ts (the app) reads
 // the same registry the writers do (P2).
-import { MANGA_LINK_OVERRIDES } from './source-relations';
 import { toRecord, type RulingEntry } from './types';
 
 export type SourceUnit = 'chapter' | 'volume' | 'none';
@@ -83,17 +82,6 @@ export const aflAnimeCanonStanding = (sourceType: string | null | undefined): 'c
 export const seriesHasInstrument = (sourceType: string | null | undefined): boolean => {
   const k = sourceKindOf(sourceType);
   return !!k && k.value !== 'original' && k.unit !== 'none';
-};
-
-/** T24: the unit a series' stored positions are numbered in, the unit of its INSTRUMENT. A novel kind is in volumes
- * only while the series attaches no manga: a manga the series links (`series.manga_anilist_id`, set by I38's pick or a
- * ruled link in MANGA_LINK_OVERRIDES) is its instrument, and its positions are that manga's chapters (Slime, a
- * light_novel with a ruled manga, stores 118 and 128-129). CHAPTER_SPACE_OVERRIDES is not read here: it rules a
- * length, not a unit, and a novel's ruled space is held in it as volumes (Re:Zero's 45). RM78, 2026-12-15 */
-export const positionUnit = (series: { id: string; source_type: string | null | undefined; manga_anilist_id: number | null | undefined }): SourceUnit | null => {
-  const unit = sourceKindOf(series.source_type)?.unit ?? null;
-  if (unit !== 'volume') return unit;
-  return series.manga_anilist_id != null || MANGA_LINK_OVERRIDES[series.id] != null ? 'chapter' : 'volume';
 };
 
 // ---- SOURCE_TYPE_OVERRIDES: AniList's mistakes, ruled (T25). A ruled value

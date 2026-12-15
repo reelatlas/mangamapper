@@ -12,14 +12,15 @@
 //   1b a number written oddly: a leading zero (`044`, the mark of `1,044` split at its comma), or a character outside
 //      digits, one dot, one hyphen and spaces (an en or em dash, a non-breaking space, a full-width digit). Never a
 //      zero stripped to make a number (P6)
-//   1c the series' source is numbered by volume (T24), pending a ruling on how such a row is stored
+//   1c the series' source is not a manga (its kind's unit is not `chapter`): which work its numbers count in is not
+//      stored yet, pending my ruling on that shape
 //   1d a chapter outside the position's own START to END (a null START: no lower bound)
 //   1e a chapter listed twice in the list
 //   1f a chapter another position of the series also lists (a plain entry, or a worded entry's span), unless it is
 //      the boundary case (boundaryChapters)
 import { allSegments } from './sliver';
 import { WIDEST_RANGE } from './coverage';
-import { positionUnit } from './rulings/source-kinds';
+import { sourceKindOf } from './rulings/source-kinds';
 import {
   WRITER_PROVENANCE,
   isEpisodeChapterWriter,
@@ -42,14 +43,18 @@ export type ConvertPosition = {
 
 /** what the converter needs to know of the series beyond its positions */
 export type SeriesFacts = {
-  /** T24: the source is numbered by volume (a novel) */
-  byVolume: boolean;
+  /** the series' source kind's unit is not `chapter` (a novel, or a kind with no instrument): which work its numbers
+   * count in is not stored yet */
+  workNotStored: boolean;
   /** every episode of the series by number, its type (episodes.type: canon, mixed, filler) */
   episodeTypes: ReadonlyMap<number, string>;
 };
 
-/** T24: the series' positions are numbered by volume, the unit of its instrument (lib/rulings/source-kinds.ts#positionUnit) */
-export const numberedByVolume = (series: Parameters<typeof positionUnit>[0]): boolean => positionUnit(series) === 'volume';
+/** the source is not a manga: its kind's unit is not `chapter` (lib/rulings/source-kinds.ts). Decided from the kind
+ * alone: Re:Zero counts in the novel's volumes, Slime in its manga's chapters, The Apothecary Diaries with no manga
+ * attached, and no stored fact says which work a series' numbers count in, so an empty `work` would say something
+ * false (RM78 round 3, 2026-12-15; the shape is mine to rule). An unknown kind waits too */
+export const workNotStored = (sourceType: string | null | undefined): boolean => sourceKindOf(sourceType)?.unit !== 'chapter';
 
 /** one row of episode_chapters, every column but the key and the times */
 export type EpisodeChapterRow = {
@@ -78,11 +83,11 @@ export const UNKNOWN_WRITER = 'unknown_writer';
 export const WORDED_ENTRY = 'worded_entry'; // 1a
 export const UNCOUNTABLE_ENTRY = 'uncountable_entry'; // 1a
 export const ODD_NUMBER = 'odd_number'; // 1b
-export const VOLUME_SOURCE = 'volume_source'; // 1c
+export const WORK_NOT_STORED = 'work_not_stored'; // 1c
 export const OUTSIDE_START_END = 'outside_start_end'; // 1d
 export const LISTED_TWICE = 'listed_twice'; // 1e
 export const SHARED_CHAPTER = 'shared_chapter'; // 1f
-export const WAIT_ORDER = [NO_SENTENCE, UNKNOWN_WRITER, WORDED_ENTRY, UNCOUNTABLE_ENTRY, ODD_NUMBER, VOLUME_SOURCE, OUTSIDE_START_END, LISTED_TWICE, SHARED_CHAPTER] as const;
+export const WAIT_ORDER = [NO_SENTENCE, UNKNOWN_WRITER, WORDED_ENTRY, UNCOUNTABLE_ENTRY, ODD_NUMBER, WORK_NOT_STORED, OUTSIDE_START_END, LISTED_TWICE, SHARED_CHAPTER] as const;
 export type WaitReason = (typeof WAIT_ORDER)[number];
 export const WAIT_WORDS: Record<WaitReason, string> = {
   no_sentence: 'no sentence',
@@ -90,7 +95,7 @@ export const WAIT_WORDS: Record<WaitReason, string> = {
   worded_entry: 'a worded entry',
   uncountable_entry: 'an entry whose chapters cannot be counted',
   odd_number: 'a number written oddly',
-  volume_source: 'the source is numbered by volume',
+  work_not_stored: 'the source is not a manga: which work its numbers count in is not stored yet',
   outside_start_end: 'a chapter outside its START to END',
   listed_twice: 'a chapter listed twice',
   shared_chapter: 'a chapter another position also lists',
@@ -237,7 +242,7 @@ export function convertSeries(seriesId: string, positions: ConvertPosition[], fa
     if (uncountable) return wait(UNCOUNTABLE_ENTRY, `${uncountable.entry} (${(uncountable.read as { why: string }).why})`);
     const odd = first('odd');
     if (odd) return wait(ODD_NUMBER, `${JSON.stringify(odd.entry)} (${(odd.read as { why: string }).why})`);
-    if (facts.byVolume) return wait(VOLUME_SOURCE, null);
+    if (facts.workNotStored) return wait(WORK_NOT_STORED, null);
     const chapters = seen[i].chapters;
     const outside = chapters.find((c) => (p.start_chapter != null && c < p.start_chapter) || (p.chapter != null && c > p.chapter));
     if (outside !== undefined) return wait(OUTSIDE_START_END, `${outside} outside ${p.start_chapter ?? '…'} to ${p.chapter ?? '…'}`);
