@@ -1,0 +1,399 @@
+// RM78 step 2, round 2: a list is written whole, or it waits whole for step 3 with one reason. Every shape of DESIGN
+// §1's table as a literal case, each waiting reason in its order, the boundary case both ways, and the proof's
+// identities made to fail by a deliberately wrong count.
+import { describe, expect, it } from 'vitest';
+import {
+  WAIT_ORDER,
+  boundaryChapters,
+  namedBy,
+  onlyFillerBetween,
+  classOf,
+  convertSeries,
+  exactChapter,
+  exampleText,
+  plainPass,
+  proof,
+  readEntry,
+  spread,
+  tally,
+  type ConvertPosition,
+  type SeriesConversion,
+  type SeriesFacts,
+  workNotStored,
+} from './episode-chapters-convert';
+
+type P = [episode: number, sentence: string | null, opts?: { source?: string; start?: number | null; end?: number | null }];
+const pos = ([episode, sentence, o]: P): ConvertPosition => ({ episode, chapters_adapted: sentence, source: o?.source ?? 'afg', start_chapter: o?.start ?? null, chapter: o?.end ?? null });
+/** every episode 1..n canon, unless typed otherwise */
+const facts = (n = 40, types: Record<number, string> = {}, workNot = false): SeriesFacts => ({
+  workNotStored: workNot,
+  episodeTypes: new Map(Array.from({ length: n }, (_, i) => [i + 1, types[i + 1] ?? 'canon'])),
+});
+const conv = (ps: P[], f = facts()) => convertSeries('s', ps.map(pos), f);
+const one = (sentence: string | null, o?: P[2], f = facts()) => conv([[1, sentence, o]], f);
+const rowsOf = (c: SeriesConversion) => c.rows.map((r) => [r.episode, r.seq, r.chapter, r.extent]);
+const waits = (c: SeriesConversion) => c.lists.map((l) => [l.episode, l.wait]);
+
+describe('the shapes of DESIGN §1, one literal case each', () => {
+  it('a bare chapter is one row, whole', () => {
+    expect(rowsOf(one('3'))).toEqual([[1, 1, 3, 'whole']]);
+  });
+  it('a range is one row a chapter, in order', () => {
+    expect(rowsOf(one('40-42'))).toEqual([[1, 1, 40, 'whole'], [1, 2, 41, 'whole'], [1, 3, 42, 'whole']]);
+    expect(rowsOf(one('12 - 13'))).toEqual([[1, 1, 12, 'whole'], [1, 2, 13, 'whole']]);
+  });
+  it.each(['25 (tail pages)', '28 (bulk: remaining pages)', '32 (first half)', '1-16 (Level Upper main story)'])('1a a worded entry: the list waits whole, %s', (entry) => {
+    const c = one(`10, ${entry}, 11`);
+    expect(c.rows).toEqual([]);
+    expect(c.lists[0]).toEqual(expect.objectContaining({ wait: 'worded_entry', why: entry }));
+  });
+  it('a worded entry with pages after a plain one: nothing of the list is written (no place is kept)', () => {
+    expect(one('25 (pp 1-3, 7), 26').rows).toEqual([]);
+  });
+  it.each(['4 (most) + minor ch-5 pulls', 'v1 ch 3 (from the respawn)', 'NOT adapted', '+ ending of 53 grafted', 'flashback 50-51', '10.5-12', '13-12', '1-500'])(
+    '1a an entry whose chapters cannot be counted: the list waits, %s', (entry) => {
+      const c = one(`9, ${entry}`);
+      expect(c.rows).toEqual([]);
+      expect(c.lists[0].wait).toBe('uncountable_entry');
+    });
+  it('1a a worded entry is tried before an uncountable one', () => {
+    expect(one('NOT adapted, 5 (first half)').lists[0].wait).toBe('worded_entry');
+  });
+});
+
+describe('1b a number written oddly (never a zero stripped to make one, P6)', () => {
+  it.each([
+    ['a leading zero', '012'],
+    ['the thousands comma, split at its comma', '1,044'],
+    ['a trailing zero', '12.50'],
+    ['an en dash', '12–13'],
+    ['an em dash', '12—13'],
+    ['a non-breaking space', '12 - 13'],
+    ['a full-width digit', '１２'],
+    ['two dots', '12.5.1'],
+  ])('%s waits: %s', (_name, sentence) => {
+    const c = one(sentence);
+    expect(c.rows).toEqual([]);
+    expect(c.lists[0].wait).toBe('odd_number');
+  });
+  it('holds a thousands comma of any shape outside parentheses, never page talk inside them', () => {
+    expect(one('1,144').lists[0]).toEqual(expect.objectContaining({ wait: 'odd_number', why: 'a thousands comma' }));
+    expect(one('1,144').rows).toEqual([]);
+    expect(one('437 (p.1-2,7-end)').lists[0].wait).toBe('worded_entry');
+    expect(rowsOf(one('1, 144'))).toEqual([[1, 1, 1, 'whole'], [1, 2, 144, 'whole']]);
+    expect(waits(conv([[1, '1,144'], [2, '145']]))).toEqual([[1, 'odd_number'], [2, 'neighbor_uncountable']]);
+  });
+  it('reads a range of 400 chapters and refuses 401 (WIDEST_RANGE)', () => {
+    expect(one('1-400').rows).toHaveLength(400);
+    expect(one('1-401').lists[0]).toEqual(expect.objectContaining({ wait: 'uncountable_entry', why: '1-401 (a range of more than 400 chapters)' }));
+  });
+  it('trims a non-breaking space at an entry’s edge, as intended: the entry reads plain', () => {
+    expect(rowsOf(one('12\u00a0, \u00a013'))).toEqual([[1, 1, 12, 'whole'], [1, 2, 13, 'whole']]);
+  });
+  it('refuses a leading zero outright', () => {
+    expect(exactChapter('012')).toBeNull();
+    expect(exactChapter('12.50')).toBeNull();
+    expect(exactChapter('9007199254740993')).toBeNull();
+    expect(exactChapter('545.5')).toBe(545.5);
+    expect(exactChapter('0')).toBe(0);
+  });
+  it('chapter 0 and a decimal chapter are rows of their own number', () => {
+    expect(rowsOf(one('0, 0.5, 1'))).toEqual([[1, 1, 0, 'whole'], [1, 2, 0.5, 'whole'], [1, 3, 1, 'whole']]);
+  });
+  it('an uncountable entry is tried before an odd one', () => {
+    expect(one('012, NOT adapted').lists[0].wait).toBe('uncountable_entry');
+  });
+});
+
+describe('1c a source not counted in chapters: which work its numbers count in is not stored', () => {
+  it('waits on a novel series, whatever its list', () => {
+    expect(one('3-4', undefined, facts(40, {}, true)).lists[0].wait).toBe('work_not_stored');
+  });
+  it('decides from the kind alone: a light novel waits with a manga attached or without; an unknown kind waits', () => {
+    for (const kind of ['light_novel', 'web_novel', 'novel', 'visual_novel', 'original', null]) expect(workNotStored(kind), String(kind)).toBe(true);
+  });
+  it('a manga, manhwa, manhua, webtoon or doujinshi series converts', () => {
+    for (const kind of ['manga', 'manhwa', 'manhua', 'webtoon', 'doujinshi']) {
+      expect(workNotStored(kind), kind).toBe(false);
+      expect(rowsOf(one('128-129', undefined, facts(40, {}, workNotStored(kind))))).toEqual([[1, 1, 128, 'whole'], [1, 2, 129, 'whole']]);
+    }
+  });
+});
+
+describe('1d a chapter outside its START to END', () => {
+  it('waits on 12-130 typed for 12-13', () => {
+    expect(one('12-130', { start: 12, end: 13 }).lists[0]).toEqual(expect.objectContaining({ wait: 'outside_start_end', why: '14 outside 12 to 13' }));
+  });
+  it('waits below START; a null START is no lower bound', () => {
+    expect(one('11-13', { start: 12, end: 13 }).lists[0].wait).toBe('outside_start_end');
+    expect(rowsOf(one('11-13', { start: null, end: 13 }))).toEqual([[1, 1, 11, 'whole'], [1, 2, 12, 'whole'], [1, 3, 13, 'whole']]);
+  });
+});
+
+describe('1e a chapter listed twice', () => {
+  it('waits, and its neighbor that lists it too waits under 1f', () => {
+    const c = conv([[5, '12, 12'], [6, '12-13']]);
+    expect(waits(c)).toEqual([[5, 'listed_twice'], [6, 'shared_chapter']]);
+    expect(c.rows).toEqual([]);
+  });
+});
+
+describe('1f and 2: a chapter two positions list', () => {
+  it('2 the boundary case: back to back, A ends on it and B starts on it, both partially_adapted, worked out', () => {
+    const c = conv([[11, '11-12', { end: 12 }], [12, '12-13', { start: 12 }]]);
+    expect(rowsOf(c)).toEqual([[11, 1, 11, 'whole'], [11, 2, 12, 'partially_adapted'], [12, 1, 12, 'partially_adapted'], [12, 2, 13, 'whole']]);
+    expect(c.rows.filter((r) => r.chapter === 12).map((r) => r.certainty)).toEqual(['worked_out', 'worked_out']);
+    expect(c.rows.filter((r) => r.chapter !== 12).map((r) => r.certainty)).toEqual(['derived', 'derived']);
+  });
+  it('2 three in a row (places 0, 1, 3, a filler row with no sentence between): the boundary case on all three', () => {
+    const c = conv([[1, '10-12', { end: 12 }], [2, '12', { start: 12, end: 12 }], [3, null], [4, '12-14', { start: null }]], facts(40, { 3: 'filler' }));
+    expect(c.rows.filter((r) => r.chapter === 12).map((r) => [r.episode, r.extent])).toEqual([[1, 'partially_adapted'], [2, 'partially_adapted'], [4, 'partially_adapted']]);
+    expect(waits(c)).toEqual([[1, null], [2, null], [3, 'no_sentence'], [4, null]]);
+  });
+  it('1f places 0, 1, 3 with a canon row between: every list that holds the chapter waits', () => {
+    const c = conv([[1, '10-12'], [2, '12'], [3, null], [4, '12-14']]);
+    expect(waits(c)).toEqual([[1, 'shared_chapter'], [2, 'shared_chapter'], [3, 'no_sentence'], [4, 'shared_chapter']]);
+  });
+  it('2 an episode-number gap with only filler between holds; with a canon episode between it breaks', () => {
+    expect(rowsOf(conv([[11, '11-12', { end: 12 }], [14, '12-13', { start: 12 }]], facts(40, { 12: 'filler', 13: 'filler' })))).toHaveLength(4);
+    expect(waits(conv([[11, '11-12'], [14, '12-13']], facts(40, { 12: 'filler', 13: 'canon' })))).toEqual([[11, 'shared_chapter'], [14, 'shared_chapter']]);
+    expect(waits(conv([[11, '11-12'], [14, '12-13']], facts(40, { 12: 'filler', 13: 'mixed' })))).toEqual([[11, 'shared_chapter'], [14, 'shared_chapter']]);
+  });
+  it('2 an episode number the series does not hold breaks it: unknown is never filler', () => {
+    const f: SeriesFacts = { workNotStored: false, episodeTypes: new Map([[11, 'canon'], [13, 'canon']]) };
+    expect(waits(conv([[11, '11-12'], [13, '12-13']], f))).toEqual([[11, 'shared_chapter'], [13, 'shared_chapter']]);
+  });
+  it('1f an overlap of two chapters or more is never the boundary case', () => {
+    expect(waits(conv([[1, '10-14'], [2, '12-16']]))).toEqual([[1, 'shared_chapter'], [2, 'shared_chapter']]);
+  });
+  it('1f a shared chapter that is not at both edges waits: A ends elsewhere', () => {
+    expect(waits(conv([[1, '12, 15'], [2, '12-13']], facts()))).toEqual([[1, 'shared_chapter'], [2, 'shared_chapter']]);
+  });
+  it('1f plain beside a worded neighbor: the worded list waits under 1a, the plain one under 1f', () => {
+    expect(waits(conv([[11, '11-12'], [12, '12 (rest), 13']]))).toEqual([[11, 'shared_chapter'], [12, 'worded_entry']]);
+  });
+  it('1f positions apart', () => {
+    expect(waits(conv([[1, '11-12'], [2, '20'], [3, '12-13']]))).toEqual([[1, 'shared_chapter'], [2, null], [3, 'shared_chapter']]);
+  });
+  it('B: the stored positions must agree: ep 48 starting on 139 makes both wait', () => {
+    expect(waits(conv([[47, '136-138', { start: 136, end: 138 }], [48, '138-141', { start: 139, end: 141 }]]))).toEqual([[47, 'shared_chapter'], [48, 'outside_start_end']]);
+    expect(waits(conv([[47, '136-138', { start: 136, end: 140 }], [48, '138-141', { start: 138, end: 141 }]]))).toEqual([[47, 'shared_chapter'], [48, 'shared_chapter']]);
+    expect(waits(conv([[47, '136-138', { start: 136, end: 138 }], [48, '138-141', { start: 138, end: 141 }]]))).toEqual([[47, null], [48, null]]);
+    expect(waits(conv([[47, '136-138', { start: 136, end: 138 }], [48, '138-141', { start: null, end: 141 }]]))).toEqual([[47, null], [48, null]]);
+  });
+  it('B: the shared chapter must be B’s first listed (B holds it later, all else passing)', () => {
+    expect(waits(conv([[1, '11-12', { end: 12 }], [2, '13, 12', { end: 13 }]]))).toEqual([[1, 'shared_chapter'], [2, 'shared_chapter']]);
+  });
+  it('B: last listed is not enough; it must be A’s highest (12, 10 then 10-11)', () => {
+    expect(waits(conv([[1, '12, 10', { end: 10 }], [2, '10-11', { start: 10 }]]))).toEqual([[1, 'outside_start_end'], [2, 'shared_chapter']]);
+  });
+  it('B: a partner waiting for a reason that does not dispute the chapter leaves the other’s row as it is', () => {
+    const c = conv([[11, '11-12', { end: 12 }], [12, '12-13, 14 (first half)', { start: 12 }]]);
+    expect(waits(c)).toEqual([[11, null], [12, 'worded_entry']]);
+    expect(rowsOf(c)).toEqual([[11, 1, 11, 'whole'], [11, 2, 12, 'partially_adapted']]);
+  });
+  it('2 is one function, read alone', () => {
+    const s = (episode: number, chapters: number[], plain = true) => ({ episode, chapters, plainAt: new Set(plain ? chapters : []), first: chapters[0] ?? null, last: chapters[chapters.length - 1] ?? null, start: chapters[0] ?? null, end: chapters[chapters.length - 1] ?? null, names: new Set(chapters) });
+    const types = facts().episodeTypes;
+    expect([...boundaryChapters([s(1, [1, 2]), s(2, [2, 3])], types).keys()]).toEqual([2]);
+    expect([...boundaryChapters([s(1, [1, 2]), s(2, [2, 3], false)], types).keys()]).toEqual([]);
+    expect([...boundaryChapters([s(1, [1, 2]), s(2, [2]), s(3, [2, 3])], types).keys()]).toEqual([2]);
+    expect([...boundaryChapters([s(1, [1, 2]), s(2, [2, 5]), s(3, [2, 3])], types).keys()]).toEqual([]);
+  });
+});
+
+describe('the order of reasons, pair by pair: a list that meets both gets the earlier', () => {
+  const lv = facts(40, {}, true);
+  const cases: [string, string, () => SeriesConversion, number][] = [
+    ['no_sentence', 'unknown_writer', () => one(null, { source: 'research' }), 1],
+    ['unknown_writer', 'worded_entry', () => one('5 (half)', { source: 'research' }), 1],
+    ['worded_entry', 'uncountable_entry', () => one('NOT adapted, 5 (first half)'), 1],
+    ['uncountable_entry', 'odd_number', () => one('012, NOT adapted'), 1],
+    ['odd_number', 'work_not_stored', () => one('012', undefined, lv), 1],
+    ['work_not_stored', 'outside_start_end', () => one('12-130', { start: 12, end: 13 }, lv), 1],
+    ['outside_start_end', 'listed_twice', () => one('14, 14', { end: 13 }), 1],
+    ['listed_twice', 'shared_chapter', () => conv([[1, '12, 12'], [2, '12']]), 1],
+    ['shared_chapter', 'neighbor_uncountable', () => conv([[1, 'NOT adapted'], [2, '5-6'], [3, '6-8']]), 2],
+  ];
+  it('covers every adjacent pair of WAIT_ORDER', () => {
+    expect(cases.map(([a, b]) => [a, b])).toEqual(WAIT_ORDER.slice(0, -1).map((r, k) => [r, WAIT_ORDER[k + 1]]));
+  });
+  it.each(cases)('%s before %s', (earlier, _later, make, episode) => {
+    expect(make().lists.find((l) => l.episode === episode)!.wait).toBe(earlier);
+  });
+});
+
+describe('round 5: a chapter named far away by an entry that cannot be written (check 9’s 23)', () => {
+  it.each([
+    ['words after its parenthesis', '4 (most) + minor ch-5 pulls', '4'],
+    ['a range broken by its words', '24 (2nd half)-28 + first pages of 29', '24'],
+    ['two parentheses', '7 (part) (re-shown)', '7'],
+    ['a leading zero, in a worded list', '012, 5 (half)', '12'],
+    ['a range too wide to write', '1-500', '450'],
+  ])('%s still names its chapter, and the far list waits: %s', (_name, far, near) => {
+    const series: P[] = [[1, near], [5, '30'], [9, far]];
+    const c = conv(series);
+    expect(c.lists[0]).toEqual(expect.objectContaining({ wait: 'shared_chapter', partners: [9] }));
+    const st = series.map((p) => ({ series_id: 's', ...pos(p) }));
+    expect(proof(st, [c], new Map([['s', 'manga']])).checks.filter((k) => !k.ok).map((k) => k.name)).toEqual([]);
+  });
+  it('names by the leading span alone, as the plain pass does', () => {
+    expect(namedBy('4 (most) + minor ch-5 pulls', readEntry('4 (most) + minor ch-5 pulls'))).toEqual([4]);
+    expect(namedBy('v1 ch 3 (from the respawn)', readEntry('v1 ch 3 (from the respawn)'))).toEqual([]);
+    expect(namedBy('12–13', readEntry('12–13'))).toEqual([]);
+    expect(plainPass('4 (most) + minor ch-5 pulls').spans).toEqual([[4]]);
+  });
+});
+
+describe('only filler between (fails closed)', () => {
+  it('an episode whose type is not one of the three stored words blocks the boundary case and the neighbor', () => {
+    expect(waits(conv([[11, '11-12', { end: 12 }], [13, '12-13', { start: 12 }]], facts(40, { 12: 'special' })))).toEqual([[11, 'shared_chapter'], [13, 'shared_chapter']]);
+    expect(waits(conv([[1, 'NOT adapted'], [3, '12-13']], facts(40, { 2: 'recap' })))).toEqual([[1, 'uncountable_entry'], [3, null]]);
+    expect(onlyFillerBetween(1, 3, new Map([[2, 'filler']]))).toBe(true);
+    expect(onlyFillerBetween(1, 3, new Map([[2, 'Filler']]))).toBe(false);
+  });
+});
+
+describe('its neighbor cannot be counted (last in the order)', () => {
+  it('waits when the previous position waits for an uncountable entry, and when the next one is written oddly', () => {
+    expect(waits(conv([[1, 'NOT adapted'], [2, '12-13']]))).toEqual([[1, 'uncountable_entry'], [2, 'neighbor_uncountable']]);
+    expect(waits(conv([[1, '12-13'], [2, '014']]))).toEqual([[1, 'neighbor_uncountable'], [2, 'odd_number']]);
+    expect(conv([[1, '12-13'], [2, '014']]).lists[0].why).toBe('ep 2: 014');
+  });
+  it('reads the neighbor’s entries, not its first reason: a worded and an uncountable entry together hide', () => {
+    const c = conv([[3, '2 (tail), 4 (most) + minor ch-5 pulls'], [4, '5-6']]);
+    expect(waits(c)).toEqual([[3, 'worded_entry'], [4, 'neighbor_uncountable']]);
+    expect(c.rows).toEqual([]);
+    expect(waits(conv([[3, '2 (tail), 10.5-12 (most)'], [4, '13-14']]))).toEqual([[3, 'worded_entry'], [4, 'neighbor_uncountable']]);
+  });
+  it('reads past a filler episode between, and past a position with no sentence', () => {
+    expect(waits(conv([[1, 'NOT adapted'], [3, '12-13']], facts(40, { 2: 'filler' })))).toEqual([[1, 'uncountable_entry'], [3, 'neighbor_uncountable']]);
+    expect(waits(conv([[1, 'NOT adapted'], [2, null], [3, '12-13']], facts(40, { 2: 'filler' })))).toEqual([[1, 'uncountable_entry'], [2, 'no_sentence'], [3, 'neighbor_uncountable']]);
+  });
+  it('a canon episode between: the far list hides nothing, and the list converts', () => {
+    expect(waits(conv([[1, 'NOT adapted'], [3, '12-13']]))).toEqual([[1, 'uncountable_entry'], [3, null]]);
+    expect(waits(conv([[1, 'NOT adapted'], [2, null], [3, '12-13']]))).toEqual([[1, 'uncountable_entry'], [2, 'no_sentence'], [3, null]]);
+  });
+  it('a worded neighbor needs no such rule', () => {
+    expect(waits(conv([[1, '5 (first half)'], [2, '12-13']]))).toEqual([[1, 'worded_entry'], [2, null]]);
+  });
+});
+
+describe('who wrote it, and how sure', () => {
+  it.each([
+    ['afg', 'derived', 'anime_filler_guide'],
+    ['afg-continua', 'derived', 'anime_filler_guide'],
+    ['mu', 'derived', 'mangaupdates'],
+    ['wiki', 'researched', 'a_fan_wiki'],
+    ['manual', 'researched', null],
+  ])('a %s row is %s, read from %s', (source, certainty, kind) => {
+    expect(one('7', { source }).rows).toEqual([{
+      series_id: 's', episode: 1, watch_position: null, seq: 1, work: null, volume: null, chapter: 7, extent: 'whole', pages_from: null, pages_to: null,
+      reshown: false, first_episode: null, note: null, written_by: source, source_kind: kind, certainty, verdict: null,
+    }]);
+  });
+  it('a writer outside the words waits; an empty and a null sentence wait as no sentence', () => {
+    expect(one('7', { source: 'research' }).lists[0].wait).toBe('unknown_writer');
+    for (const s of ['', '   ', null]) expect(one(s).lists[0]).toEqual(expect.objectContaining({ wait: 'no_sentence', entries: [] }));
+  });
+});
+
+describe('the proof: the totals a second way, made to fail', () => {
+  const DOZEN: P[] = [
+    [1, '1-2', { end: 2 }], [2, '2-3', { start: 2 }], [3, '4, 5 (first half), 6', { source: 'manual' }], [4, null], [5, '7 · 8; 9', { source: 'mu' }],
+    [60, 'v1 ch 3 (from the respawn), 10'], [7, '10.5, 11', { source: 'wiki' }], [8, '13'], [9, ''], [10, '13-14'], [11, '15, 15'], [12, '012'],
+  ];
+  const stored = DOZEN.map((p) => ({ series_id: 's', ...pos(p) }));
+  const c = conv(DOZEN);
+  const TYPES = new Map([['s', 'manga']]);
+  const prove = (st: Parameters<typeof proof>[0], xs: SeriesConversion[], types: ReadonlyMap<string, string | null> = TYPES) => proof(st, xs, types);
+  const ok = (x: ReturnType<typeof proof>) => x.checks.filter((k) => !k.ok).map((k) => k.name);
+
+  it('counts the dozen by hand, and every identity holds', () => {
+    const t = tally([c]);
+    expect(waits(c)).toEqual([[1, null], [2, null], [3, 'worded_entry'], [4, 'no_sentence'], [5, null], [7, null], [8, 'shared_chapter'], [9, 'no_sentence'], [10, 'shared_chapter'], [11, 'listed_twice'], [12, 'odd_number'], [60, 'uncountable_entry']]);
+    expect(t.lists.converted).toBe(4);
+    expect(t.rows).toEqual({ total: 9, byExtent: { whole: 7, partially_adapted: 2 }, byWriter: { afg: 4, mu: 3, wiki: 2 }, byCertainty: { derived: 5, worked_out: 2, researched: 2 } });
+    expect(t.boundary).toEqual({ lists: 2, rows: 2 });
+    expect(ok(prove(stored, [c]))).toEqual([]);
+    expect(prove(stored, [c]).figures).toEqual({ listsWithSentence: 10, entries: 17, plainEntries: 15 });
+  });
+  const edit = (episode: number, chapter: number, change: Partial<SeriesConversion['rows'][number]>) => ({ ...c, rows: c.rows.map((r) => (r.episode === episode && r.chapter === chapter ? { ...r, ...change } : r)) });
+  it('D1 two rows in the wrong order, or a seq that skips, fail', () => {
+    const swapped = { ...c, rows: c.rows.map((r) => (r.episode === 5 && r.chapter === 7 ? { ...r, chapter: 8 } : r.episode === 5 && r.chapter === 8 ? { ...r, chapter: 7 } : r)) };
+    expect(ok(prove(stored, [swapped]))).toEqual(['converted lists whose rows are not the plain pass’s chapters in seq order, seq 1..n = 0']);
+    expect(ok(prove(stored, [edit(5, 9, { seq: 5 })]))).toEqual(['converted lists whose rows are not the plain pass’s chapters in seq order, seq 1..n = 0']);
+  });
+  it('D2 a whole row on a chapter another position names fails', () => {
+    expect(ok(prove(stored, [edit(1, 2, { extent: 'whole' })]))).toEqual(['whole rows whose chapter another position of the series names = 0']);
+  });
+  it('D2 names its offenders: the row, and the other position with its sentence', () => {
+    const miss = prove(stored, [edit(1, 2, { extent: 'whole' })]).checks.find((k) => !k.ok)!;
+    expect(miss.offenders).toEqual(['s, 1: 1-2 → #2 2 whole (worked_out) | ep 2: 2-3']);
+    expect(prove(stored, [c]).checks.every((k) => k.offenders.length === 0)).toBe(true);
+  });
+  it('D3 a partially_adapted row inside its list, or one no neighbor shares, fails', () => {
+    expect(ok(prove(stored, [edit(5, 8, { extent: 'partially_adapted' })]))).toEqual(['partially_adapted rows not at an edge shared with the neighboring position = 0']);
+    expect(ok(prove(stored, [edit(5, 9, { extent: 'partially_adapted' })]))).toEqual(['partially_adapted rows not at an edge shared with the neighboring position = 0']);
+  });
+  it('D4 a converted list of a series not counted in chapters fails', () => {
+    expect(ok(prove(stored, [c], new Map([['s', 'light_novel']])))).toEqual(['converted lists of a series not counted in chapters = 0']);
+  });
+  it('D5 a converted list outside its stored START to END fails', () => {
+    const moved = stored.map((p) => (p.episode === 5 ? { ...p, chapter: 8 } : p));
+    expect(ok(prove(moved, [c]))).toEqual(['converted lists with a chapter outside their stored START to END = 0']);
+  });
+  it('a row dropped fails the row identities', () => {
+    expect(ok(prove(stored, [{ ...c, rows: c.rows.slice(1) }]))).toEqual(['rows = the converted lists’ chapters (plain pass)', 'converted lists whose rows are not the plain pass’s chapters in seq order, seq 1..n = 0']);
+  });
+  it('a row on a waiting list fails', () => {
+    expect(ok(prove(stored, [{ ...c, rows: [...c.rows, { ...c.rows[0], episode: 8 }] }]))).toEqual(expect.arrayContaining(['rows on a waiting list = 0']));
+  });
+  it('a position the converter never read fails', () => {
+    expect(ok(prove([...stored, { series_id: 's', episode: 13, chapters_adapted: '20' }], [c]))).toEqual(expect.arrayContaining(['positions read = lists read']));
+  });
+  it('a worded list counted as converted fails', () => {
+    const lists = c.lists.map((l) => (l.episode === 3 ? { ...l, wait: null } : l));
+    expect(ok(prove(stored, [{ ...c, lists }]))).toEqual(['converted lists the plain pass does not read as plain = 0']);
+  });
+  it('an entry the converter lost fails', () => {
+    const lists = c.lists.map((l) => (l.episode === 5 ? { ...l, entries: l.entries.slice(1) } : l));
+    expect(ok(prove(stored, [{ ...c, lists }]))).toEqual(['converted lists the two passes split differently = 0']);
+  });
+  it('a waiting list split differently is listed and stops nothing; an entry of different text fails', () => {
+    const lists = c.lists.map((l) => (l.episode === 60 ? { ...l, entries: l.entries.slice(1) } : l));
+    const p = prove(stored, [{ ...c, lists }]);
+    expect(ok(p)).toEqual([]);
+    expect(p.splitDiffers).toEqual([{ seriesId: 's', episode: 60, sentence: 'v1 ch 3 (from the respawn), 10', plainPass: 2, converter: 1, converted: false }]);
+    const typo = c.lists.map((l) => (l.episode === 3 ? { ...l, entries: l.entries.map((e, k) => (k === 0 ? { ...e, entry: '4 ' } : e)) } : l));
+    expect(ok(prove(stored, [{ ...c, lists: typo }]))).toEqual(['entries agree, over the lists both passes split into as many entries']);
+  });
+  it('splits a real sentence the same way both passes do: no list differs on the dozen', () => {
+    expect(prove(stored, [c]).splitDiffers).toEqual([]);
+  });
+  it('the plain pass splits by hand, as the stored form separates', () => {
+    expect(plainPass('7 · 8; 9, 10 (pp 1, 2)')).toEqual({ entries: ['7', '8', '9', '10 (pp 1, 2)'], plain: 3, chapters: null, expanded: null, spans: [[7], [8], [9], [10]] });
+    expect(plainPass('12 - 14, 15')).toEqual({ entries: ['12 - 14', '15'], plain: 2, chapters: 4, expanded: [12, 13, 14, 15], spans: [[12, 13, 14], [15]] });
+  });
+});
+
+describe('examples', () => {
+  it('spreads across a class: every k-th, never the first ten met', () => {
+    const xs = Array.from({ length: 95 }, (_, i) => i);
+    expect(spread(xs)).toEqual([0, 9, 18, 27, 36, 45, 54, 63, 72, 81]);
+    expect(spread([1, 2, 3])).toEqual([1, 2, 3]);
+  });
+  it('writes "series, episode: the sentence → the rows", and names its class', () => {
+    const c = conv([[11, '11-12', { end: 12 }], [12, '12-13', { start: 12 }], [13, '14 (first half)']]);
+    const at = (ep: number) => [c.lists.find((l) => l.episode === ep)!, c.rows.filter((r) => r.episode === ep)] as const;
+    const sentenceOf = (e: number) => c.lists.find((l) => l.episode === e)!.sentence;
+    expect(exampleText('s', ...at(11), sentenceOf)).toBe('s, 11: 11-12 → #1 11 whole · #2 12 partially_adapted (worked_out) | ep 12: 12-13');
+    const shared = conv([[1, '11-12'], [2, '12-13']]);
+    expect(exampleText('s', shared.lists[0], [], (e) => shared.lists.find((l) => l.episode === e)!.sentence)).toBe('s, 1: 11-12 → waits (a chapter another position also lists: 12, also ep 2) | ep 2: 12-13');
+    expect(tally([shared]).lists.waitingByWriter).toEqual({ afg: 2 });
+    expect(exampleText('s', ...at(13))).toBe('s, 13: 14 (first half) → waits (a worded entry: 14 (first half))');
+    expect(classOf(...at(11))).toBe('converted: a boundary chapter, partially_adapted');
+    expect(classOf(...at(13))).toBe('waiting: a worded entry');
+    expect(readEntry('12')).toEqual({ kind: 'plain', chapters: [12] });
+  });
+});

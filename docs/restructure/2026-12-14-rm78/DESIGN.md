@@ -1,6 +1,6 @@
 # RM78: an episode's chapters as rows
 
-**Status: open, a draft for my read (2026-12-14). Nothing is built and no database change is made until my yes.**
+**Status: my six calls answered 2026-12-15 (each recommendation). Steps 1 and 2 are built; no row is written until I have seen the dry run.**
 The page to try it on, any real episode's sentence beside the rows it would become: https://claude.ai/artifact/F89TXih4MuWQDC1smk79rT
 (its source: `docs/restructure/2026-12-14-rm78/page/`).
 The roadmap item: `docs/PLAN.md` RM78. My go for rows: `docs/restructure/2026-12-12-rm58/wave4b.md` ▸ "Sources:
@@ -97,7 +97,7 @@ A new table, `episode_chapters`. The range `12-13` is two rows. A chapter shown 
 | `seq` | its place in the episode's list | 1, 2, 3 ... |
 | `work` | whose chapter it is | empty: the series' own source; else the other work's name |
 | `volume` | only where the source is numbered by volume | |
-| `chapter` | the chapter | a number; 10.5 is allowed |
+| `chapter` | the chapter | a number; 10.5 is allowed; empty only on a row a volume names whole |
 | `extent` | how much of the chapter this episode adapts | whole · shortened · partially_adapted · few_pages · moved_scene |
 | `pages_from`, `pages_to` | its pages, where a source gives them | |
 | `reshown` | shown before, and shown again here | yes or no |
@@ -137,7 +137,7 @@ A chapter row can then point at a real chapter, and "chapters not adapted" is re
 | step | what | waits on me |
 |---|---|---|
 | 1 | The table (a migration that only adds) | my yes on this note |
-| 2 | The 9,613 plain entries converted by script | its dry run: counts and examples |
+| 2 | The lists whose every entry is plain converted by script, each whole (the count: see the dry run) | its dry run: counts and examples |
 | 3 | The 2,895 worded entries read from their words by agents, a checker over a sample | the list by kind; what cannot be read from its words goes to research |
 | 4 | One function reads the rows; old reading beside new | **the dry run of every END, START, continue point and note that moves** |
 | 5 | One shared writer; the cron, the apply and the research protocol deliver rows; the sentence written from them | nothing |
@@ -156,6 +156,19 @@ Estimate for steps 1 to 4: three sittings; about 2 million agent tokens, most of
   and "scan reader" is a place a fact was read, never an owner
 - **One shared writer for researched rows**, since thirteen scripts each writing their own is how a rule gets
   inlined (`P2`)
+- **A list is written whole, or it waits whole for step 3** (the conversion, 2026-12-15): a worded entry can become
+  more or fewer rows than its span, so no place is kept for it. A list waits, with the first reason that applies: a
+  worded entry or one whose chapters cannot be counted; a number written oddly (a leading zero, a trailing zero after a
+  dot, a thousands comma of any shape outside parentheses, a character outside digits, one dot, one hyphen and
+  spaces); a source not counted in chapters, until I rule how a row says which work its numbers count in; a chapter
+  outside its START to END; a chapter listed twice; a chapter another position also lists; a neighbor (only filler
+  between) that holds any entry whose chapters cannot be read, whatever its own reason, since it could hide a shared
+  chapter
+- **The one shared chapter step 2 writes is the boundary case**: it is the last listed and highest chapter of one
+  list and the first listed and lowest of the next (any list between holds only it), both plain, with only filler
+  between; the stored positions must agree: the first one's END is that chapter, and the next one's START is that
+  chapter or empty. It is Partially adapted, Worked out, on each, as my continue point reads it today; an overlap of
+  two chapters or more waits (`lib/episode-chapters-convert.ts#boundaryChapters`)
 
 ## 4. My calls
 

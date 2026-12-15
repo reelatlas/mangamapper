@@ -1,0 +1,555 @@
+// RM78 step 2 (my yes of 2026-12-15 on docs/restructure/2026-12-14-rm78/DESIGN.md; round 2 of 2026-12-15): the plain
+// lists of today's sentences (chapter_anchors.chapters_adapted) turned into episode_chapters rows. Pure: one series'
+// positions and facts in, each list converted whole or waiting whole for step 3 with ONE reason; the script
+// scripts/ingest/convert-episode-chapters.ts reads and writes (P2). The sentence is split by the one splitter today's
+// readers use, lib/sliver.ts#allSegments; nothing here splits it a third way.
+//
+// A LIST IS WRITTEN WHOLE, OR IT WAITS WHOLE. A worded entry can become more or fewer rows than its span (a chapter in
+// two stretches of pages is two rows), so no place in a list can be kept for it; step 2 writes only the lists whose
+// every row is certain. A list waits for the first of these that applies (WAIT_ORDER):
+//   no sentence; a writer outside the table's words
+//   1a a worded entry; an entry whose chapters cannot be counted
+//   1b a number written oddly: a leading zero (`044`), a trailing zero after a dot (`12.50`), a thousands comma of any
+//      shape outside parentheses (`1,044`, `1,144`), or a character outside digits, one dot, one hyphen and spaces (an
+//      en or em dash, a non-breaking space inside an entry, a full-width digit). A space of any kind at an entry's
+//      edge is trimmed by the splitter, and the entry reads plain. Never a zero stripped to make a number (P6)
+//   1c the series' source is not counted in chapters (its kind's unit is not `chapter`; a manhwa converts): which work its numbers count in is not
+//      stored yet, pending my ruling on that shape
+//   1d a chapter outside the position's own START to END (a null START: no lower bound)
+//   1e a chapter listed twice in the list
+//   1f a chapter another position of the series also lists (a plain entry, or a worded entry's span), unless it is
+//      the boundary case (boundaryChapters)
+//   its neighbor cannot be counted: the previous or the next position with a sentence, only filler between, holds ANY entry whose chapters cannot be read (one that cannot be counted, one written oddly, a worded
+//      entry whose span cannot be read), whatever its own reason, so a chapter it shares with this list could not be
+//      seen (rounds 3 and 4). A worded neighbor whose span reads needs no such rule: 1f reads its span
+import { allSegments } from './sliver';
+import { WIDEST_RANGE } from './coverage';
+import { sourceKindOf } from './rulings/source-kinds';
+import {
+  WRITER_PROVENANCE,
+  isEpisodeChapterWriter,
+  type EpisodeChapterCertainty,
+  type EpisodeChapterExtent,
+  type EpisodeChapterSourceKind,
+  type EpisodeChapterWriter,
+} from './episode-chapters';
+
+/** one position as chapter_anchors stores it: what the converter reads */
+export type ConvertPosition = {
+  episode: number;
+  chapters_adapted: string | null;
+  source: string;
+  /** START (chapter_anchors.start_chapter); null = no lower bound */
+  start_chapter: number | null;
+  /** END (chapter_anchors.chapter); null = no upper bound */
+  chapter: number | null;
+};
+
+/** what the converter needs to know of the series beyond its positions */
+export type SeriesFacts = {
+  /** the series' source kind's unit is not `chapter` (a novel, or a kind with no instrument): which work its numbers
+   * count in is not stored yet */
+  workNotStored: boolean;
+  /** every episode of the series by number, its type (episodes.type: canon, mixed, filler) */
+  episodeTypes: ReadonlyMap<number, string>;
+};
+
+/** the source is not counted in chapters: its kind's unit is not `chapter` (a manhwa, a manhua, a webtoon convert) (lib/rulings/source-kinds.ts). Decided from the kind
+ * alone: Re:Zero counts in the novel's volumes, Slime in its manga's chapters, The Apothecary Diaries with no manga
+ * attached, and no stored fact says which work a series' numbers count in, so an empty `work` would say something
+ * false (RM78 round 3, 2026-12-15; the shape is mine to rule). An unknown kind waits too */
+export const workNotStored = (sourceType: string | null | undefined): boolean => sourceKindOf(sourceType)?.unit !== 'chapter';
+
+/** one row of episode_chapters, every column but the key and the times */
+export type EpisodeChapterRow = {
+  series_id: string;
+  episode: number;
+  watch_position: null;
+  seq: number;
+  work: null;
+  volume: null;
+  chapter: number;
+  extent: EpisodeChapterExtent;
+  pages_from: null;
+  pages_to: null;
+  reshown: false;
+  first_episode: null;
+  note: null;
+  written_by: EpisodeChapterWriter;
+  source_kind: EpisodeChapterSourceKind | null;
+  certainty: EpisodeChapterCertainty;
+  verdict: null;
+};
+
+/** why a list waits, in the order they are tried: the first that applies is its one reason */
+export const NO_SENTENCE = 'no_sentence';
+export const UNKNOWN_WRITER = 'unknown_writer';
+export const WORDED_ENTRY = 'worded_entry'; // 1a
+export const UNCOUNTABLE_ENTRY = 'uncountable_entry'; // 1a
+export const ODD_NUMBER = 'odd_number'; // 1b
+export const WORK_NOT_STORED = 'work_not_stored'; // 1c
+export const OUTSIDE_START_END = 'outside_start_end'; // 1d
+export const LISTED_TWICE = 'listed_twice'; // 1e
+export const SHARED_CHAPTER = 'shared_chapter'; // 1f
+export const NEIGHBOR_UNCOUNTABLE = 'neighbor_uncountable'; // round 3
+export const WAIT_ORDER = [NO_SENTENCE, UNKNOWN_WRITER, WORDED_ENTRY, UNCOUNTABLE_ENTRY, ODD_NUMBER, WORK_NOT_STORED, OUTSIDE_START_END, LISTED_TWICE, SHARED_CHAPTER, NEIGHBOR_UNCOUNTABLE] as const;
+export type WaitReason = (typeof WAIT_ORDER)[number];
+export const WAIT_WORDS: Record<WaitReason, string> = {
+  no_sentence: 'no sentence',
+  unknown_writer: 'a writer outside the table’s words',
+  worded_entry: 'a worded entry',
+  uncountable_entry: 'an entry whose chapters cannot be counted',
+  odd_number: 'a number written oddly',
+  work_not_stored: 'the source is not counted in chapters: which work its numbers count in is not stored yet',
+  outside_start_end: 'a chapter outside its START to END',
+  listed_twice: 'a chapter listed twice',
+  shared_chapter: 'a chapter another position also lists',
+  neighbor_uncountable: 'its neighbor cannot be counted',
+};
+
+// ————————————————————————————————— one entry
+
+const NUM = String.raw`\d+(?:\.\d+)?`;
+/** plain: digits, one dot a number, one hyphen, ASCII spaces; nothing else */
+const PLAIN = new RegExp(`^(${NUM})(?: *- *(${NUM}))?$`);
+/** a chapter span and its words in one parenthesis, nothing after it: `25 (tail pages)`, `1-16 (Level Upper main story)` */
+const WORDED = new RegExp(`^(${NUM})(?:\\s*[-–]\\s*(${NUM}))?\\s*\\([^()]*\\)$`);
+/** made only of digits of any script, spaces of any kind, dashes of any kind and dots: a number, written oddly */
+const NUMBERISH = /^[\p{Nd}\p{Zs}\p{Pd}.\s−]+$/u;
+const LEADING_ZERO = /(?:^|[^\d.])0\d/;
+const TRAILING_ZERO = /\.\d*0(?!\d)/;
+
+/** the number as written, if it is written plainly and a JS number (so the numeric column) holds it exactly: no
+ * leading zero is stripped and no trailing zero dropped to make one (P6) */
+export function exactChapter(text: string): number | null {
+  if (!/^\d+(?:\.\d+)?$/.test(text) || LEADING_ZERO.test(text) || TRAILING_ZERO.test(text)) return null;
+  const n = Number(text);
+  return Number.isFinite(n) && String(n) === text ? n : null;
+}
+
+export type EntryRead =
+  | { kind: 'plain'; chapters: number[] }
+  | { kind: 'worded'; chapters: number[] | null }
+  | { kind: 'uncountable'; why: string }
+  | { kind: 'odd'; why: string };
+
+function span(a: string, b: string | undefined): number[] | string {
+  const x = exactChapter(a), y = b === undefined ? x : exactChapter(b);
+  if (x === null || y === null) return 'a number the column cannot hold exactly';
+  if (b === undefined) return [x];
+  if (!Number.isInteger(x) || !Number.isInteger(y)) return 'a range with a decimal end';
+  if (y < x) return 'a range that runs backward';
+  // WIDEST_RANGE (coverage.ts) bounds the difference: `1-400` (400 chapters) is read, `1-401` (401 chapters) is not
+  if (y - x >= WIDEST_RANGE) return `a range of more than ${WIDEST_RANGE} chapters`;
+  return Array.from({ length: y - x + 1 }, (_, i) => x + i);
+}
+
+/** one entry: plain, worded, one whose chapters cannot be counted, or a number written oddly */
+export function readEntry(entry: string): EntryRead {
+  const plain = entry.match(PLAIN);
+  if (plain) {
+    if (LEADING_ZERO.test(entry)) return { kind: 'odd', why: 'a leading zero' };
+    if (TRAILING_ZERO.test(entry)) return { kind: 'odd', why: 'a trailing zero after the dot' };
+    const s = span(plain[1], plain[2]);
+    return typeof s === 'string' ? { kind: 'uncountable', why: s } : { kind: 'plain', chapters: s };
+  }
+  const worded = entry.match(WORDED);
+  if (worded) {
+    const s = span(worded[1], worded[2]);
+    return { kind: 'worded', chapters: typeof s === 'string' ? null : s };
+  }
+  if (NUMBERISH.test(entry)) return { kind: 'odd', why: 'a character outside digits, one dot, one hyphen and spaces' };
+  return { kind: 'uncountable', why: 'no chapter span' };
+}
+
+// ————————————————————————————————— one series
+
+export type ListOutcome = {
+  episode: number;
+  sentence: string | null;
+  /** null: converted, its rows written; else the one reason it waits for step 3 */
+  wait: WaitReason | null;
+  /** the entry, chapter or neighbor that set the reason, as the dry run shows it */
+  why: string | null;
+  entries: { entry: string; read: EntryRead }[];
+  /** the position's writer (chapter_anchors.source) */
+  writer: string;
+  /** the other positions that list its shared chapter: the 1f partners of a waiting list, or the boundary partners of a
+   * converted one */
+  partners: number[];
+};
+
+export type SeriesConversion = { seriesId: string; lists: ListOutcome[]; rows: EpisodeChapterRow[] };
+
+/** a list's chapters as another list sees them: every plain entry's and every worded entry's readable span, in order,
+ * with the position's stored START and END */
+export type Seen = {
+  episode: number;
+  chapters: number[];
+  plainAt: Set<number>;
+  first: number | null;
+  last: number | null;
+  /** chapter_anchors.start_chapter and .chapter */
+  start: number | null;
+  end: number | null;
+  /** every chapter the list NAMES, for the sharing rule (namedBy): wider than `chapters` */
+  names: Set<number>;
+};
+
+/** the chapters an entry names, read as widely as either reading reads it: its own span where the converter reads
+ * one (plain, or worded with a readable span); else the leading chapter or range before its first parenthesis, or the
+ * whole entry when it has none, wherever that is digits, one dot a number, one hyphen and spaces. So
+ * `4 (most) + minor ch-5 pulls` names 4, `24 (2nd half)-28 + first pages of 29` names 24, `012` names 12, `1-500` names
+ * 1 to 500: none of them can be written, and each still names its chapters. The dry run's plain pass names the same
+ * chapters by its own code (check 9, round 5: 23 whole rows were named by such an entry far from them) */
+export function namedBy(entry: string, read: EntryRead): number[] {
+  if (read.kind === 'plain') return read.chapters;
+  if (read.kind === 'worded' && read.chapters) return read.chapters;
+  const head = (entry.includes('(') ? entry.slice(0, entry.indexOf('(')) : entry).trim();
+  const m = head.match(/^(\d+(?:\.\d+)?)(?: *- *(\d+(?:\.\d+)?))?$/);
+  if (!m) return [];
+  const a = Number(m[1]);
+  if (m[2] === undefined) return [a];
+  const b = Number(m[2]);
+  if (!Number.isInteger(a) || !Number.isInteger(b) || b < a) return [];
+  return Array.from({ length: b - a + 1 }, (_, i) => a + i);
+}
+
+function seenOf(p: ConvertPosition, entries: { entry: string; read: EntryRead }[]): Seen {
+  const chapters: number[] = [], plainAt = new Set<number>(), names = new Set<number>();
+  for (const { entry, read } of entries) {
+    for (const c of namedBy(entry, read)) names.add(c);
+    if (read.kind === 'plain') { chapters.push(...read.chapters); read.chapters.forEach((c) => plainAt.add(c)); }
+    else if (read.kind === 'worded' && read.chapters) chapters.push(...read.chapters);
+  }
+  const at = (e: { read: EntryRead } | undefined, end: 'first' | 'last') => {
+    const r = e?.read;
+    const cs = r && (r.kind === 'plain' || r.kind === 'worded') ? r.chapters : null;
+    return cs?.length ? (end === 'first' ? cs[0] : cs[cs.length - 1]) : null;
+  };
+  return { episode: p.episode, chapters, plainAt, first: at(entries[0], 'first'), last: at(entries[entries.length - 1], 'last'), start: p.start_chapter, end: p.chapter, names };
+}
+
+/** only filler sits strictly between two episodes. It fails closed: canon, mixed, any type that is not one of the three
+ * stored words, and an episode number the series does not hold all block (unknown is never filler) */
+export function onlyFillerBetween(a: number, b: number, episodeTypes: ReadonlyMap<number, string>): boolean {
+  for (let n = Math.min(a, b) + 1; n < Math.max(a, b); n++) if (episodeTypes.get(n) !== 'filler') return false;
+  return true;
+}
+
+/** a thousands comma of any shape: a digit, a comma and exactly three digits with no space after it, outside
+ * parentheses (`1,144` splits into the plain `1` and `144`). Inside parentheses it is page talk (`437 (p.1-2,7-end)`) */
+export function thousandsMark(sentence: string | null): boolean {
+  let depth = 0, out = '';
+  for (const ch of String(sentence ?? '')) {
+    if (ch === '(') depth++;
+    else if (ch === ')') depth = Math.max(0, depth - 1);
+    else out += depth ? ' ' : ch;
+  }
+  return /\d,\d{3}(?!\d)/.test(out);
+}
+
+/** the reasons a list's own entries and writer give, the first five of WAIT_ORDER; null when none applies */
+function ownReason(p: ConvertPosition, entries: { entry: string; read: EntryRead }[]): { reason: WaitReason; why: string | null } | null {
+  const first = (kind: EntryRead['kind']) => entries.find((e) => e.read.kind === kind);
+  if (!entries.length) return { reason: NO_SENTENCE, why: null };
+  if (!isEpisodeChapterWriter(p.source)) return { reason: UNKNOWN_WRITER, why: p.source };
+  const worded = first('worded');
+  if (worded) return { reason: WORDED_ENTRY, why: worded.entry };
+  const uncountable = first('uncountable');
+  if (uncountable) return { reason: UNCOUNTABLE_ENTRY, why: `${uncountable.entry} (${(uncountable.read as { why: string }).why})` };
+  const odd = first('odd');
+  if (odd) return { reason: ODD_NUMBER, why: `${JSON.stringify(odd.entry)} (${(odd.read as { why: string }).why})` };
+  if (thousandsMark(p.chapters_adapted)) return { reason: ODD_NUMBER, why: 'a thousands comma' };
+  return null;
+}
+
+/** THE BOUNDARY CASE (the session's, by principle; RM78 DESIGN §3, mine to reverse), the only shared chapter step 2
+ * writes. The positions that list a chapter, in episode order, are the boundary case when every one of these holds:
+ *   every one lists it once, in a plain entry
+ *   the first (A) lists it last AND it is A's highest chapter AND A's stored END is it
+ *   the last (B) lists it first AND it is B's lowest chapter AND B's stored START is it or empty
+ *   any between lists only it, its stored END is it and its START is it or empty (A ends on it, B is only it, C starts)
+ *   each one and the next share that chapter and no other (implied by the highest and lowest, kept as a guard)
+ *   only filler sits between one and the next (onlyFillerBetween: canon, mixed, an unknown type or number block)
+ * Then the chapter is `partially_adapted`, worked out, on every one: today's continue point reads the same (C1). An
+ * overlap of two or more chapters is never the boundary case, nor a pair whose stored positions disagree (ep 47
+ * `136-138`, ep 48 `138-141` with START 139: both wait). A partner that waits for a reason that does not dispute the
+ * shared chapter leaves the other's row as it is: ep 11 `11-12` (END 12), ep 12 `12-13, 14 (first half)` (START 12):
+ * ep 12 waits as worded_entry, and ep 11 writes 12 partially_adapted. Returns the chapters that are, with their
+ * positions. */
+export function boundaryChapters(seen: Seen[], episodeTypes: ReadonlyMap<number, string>): Map<number, Set<number>> {
+  const out = new Map<number, Set<number>>();
+  const byChapter = new Map<number, Seen[]>();
+  for (const s of seen) for (const c of s.names) byChapter.set(c, [...(byChapter.get(c) ?? []), s]); // a position that only names it is in the group, and breaks it
+  for (const [c, group] of byChapter) {
+    if (group.length < 2) continue;
+    const g = [...group].sort((x, y) => x.episode - y.episode);
+    const startsOn = (s: Seen) => s.start === null || s.start === c;
+    const ok = g.every((s, i) => {
+      if (!s.plainAt.has(c) || s.chapters.filter((x) => x === c).length !== 1) return false;
+      const isA = i === 0, isB = i === g.length - 1;
+      if (isA && !(s.last === c && Math.max(...s.chapters) === c && s.end === c)) return false;
+      if (isB && !(s.first === c && Math.min(...s.chapters) === c && startsOn(s))) return false;
+      if (!isA && !isB && !(s.chapters.length === 1 && s.end === c && startsOn(s))) return false;
+      if (isA) return true;
+      const prev = g[i - 1];
+      const shared = new Set(s.chapters.filter((x) => prev.chapters.includes(x)));
+      return shared.size === 1 && onlyFillerBetween(prev.episode, s.episode, episodeTypes);
+    });
+    if (ok) out.set(c, new Set(g.map((s) => s.episode)));
+  }
+  return out;
+}
+
+/** all of one series' positions → each list converted or waiting with its one reason, and the rows */
+export function convertSeries(seriesId: string, positions: ConvertPosition[], facts: SeriesFacts): SeriesConversion {
+  const ordered = [...positions].sort((a, b) => a.episode - b.episode);
+  const read = ordered.map((p) => ({ p, entries: allSegments(p.chapters_adapted).map((entry) => ({ entry, read: readEntry(entry) })) }));
+  const seen = read.map(({ p, entries }) => seenOf(p, entries));
+  const boundary = boundaryChapters(seen, facts.episodeTypes);
+  const ownReasons = read.map(({ p, entries }) => ownReason(p, entries));
+  /** a neighbor hides a chapter when ANY of its entries cannot be read for its chapters: one that cannot be counted, one
+   * written oddly, or a worded entry whose span cannot be read; whatever reason the neighbor itself waits under (a
+   * worded entry beside `4 (most) + minor ch-5 pulls` still hides chapter 5) */
+  const hides = (k: number) => thousandsMark(read[k].p.chapters_adapted) || read[k].entries.some(({ read: r }) => r.kind === 'uncountable' || r.kind === 'odd' || (r.kind === 'worded' && r.chapters === null));
+  const hiddenBy = (k: number) => thousandsMark(read[k].p.chapters_adapted) ? 'a thousands comma' : read[k].entries.find(({ read: r }) => r.kind === 'uncountable' || r.kind === 'odd' || (r.kind === 'worded' && r.chapters === null))!.entry;
+  /** the nearest position before (step -1) or after (+1) that holds a sentence, if only filler sits between */
+  const neighbor = (i: number, step: -1 | 1): number | null => {
+    for (let k = i + step; k >= 0 && k < read.length; k += step) {
+      if (!read[k].entries.length) continue;
+      return onlyFillerBetween(read[i].p.episode, read[k].p.episode, facts.episodeTypes) ? k : null;
+    }
+    return null;
+  };
+  const lists: ListOutcome[] = [];
+  const rows: EpisodeChapterRow[] = [];
+  read.forEach(({ p, entries }, i) => {
+    const wait = (reason: WaitReason, why: string | null, partners: number[] = []) => lists.push({ episode: p.episode, sentence: p.chapters_adapted, wait: reason, why, entries, writer: p.source, partners });
+    const mine = ownReasons[i];
+    if (mine) return wait(mine.reason, mine.why);
+    if (facts.workNotStored) return wait(WORK_NOT_STORED, null);
+    const chapters = seen[i].chapters;
+    const outside = chapters.find((c) => (p.start_chapter != null && c < p.start_chapter) || (p.chapter != null && c > p.chapter));
+    if (outside !== undefined) return wait(OUTSIDE_START_END, `${outside} outside ${p.start_chapter ?? '…'} to ${p.chapter ?? '…'}`);
+    const twice = chapters.find((c, k) => chapters.indexOf(c) !== k);
+    if (twice !== undefined) return wait(LISTED_TWICE, String(twice));
+    for (const c of chapters) {
+      const others = seen.filter((s, k) => k !== i && s.names.has(c)).map((s) => s.episode);
+      if (others.length && !boundary.has(c)) return wait(SHARED_CHAPTER, `${c}, also ep ${others.join(', ')}`, others);
+    }
+    for (const k of [neighbor(i, -1), neighbor(i, 1)]) if (k !== null && hides(k)) return wait(NEIGHBOR_UNCOUNTABLE, `ep ${read[k].p.episode}: ${hiddenBy(k)}`);
+    const own = WRITER_PROVENANCE[p.source as EpisodeChapterWriter];
+    const partners = [...new Set(chapters.flatMap((c) => [...(boundary.get(c) ?? [])]))].filter((e) => e !== p.episode).sort((a, b) => a - b);
+    lists.push({ episode: p.episode, sentence: p.chapters_adapted, wait: null, why: null, entries, writer: p.source, partners });
+    chapters.forEach((c, k) => {
+      const part = boundary.has(c);
+      rows.push({
+        series_id: seriesId, episode: p.episode, watch_position: null, seq: k + 1, work: null, volume: null, chapter: c,
+        extent: part ? 'partially_adapted' : 'whole', pages_from: null, pages_to: null, reshown: false, first_episode: null,
+        note: null, written_by: p.source as EpisodeChapterWriter, source_kind: own.sourceKind, certainty: part ? 'worked_out' : own.certainty, verdict: null,
+      });
+    });
+  });
+  return { seriesId, lists, rows };
+}
+
+// ————————————————————————————————— the dry run's counts, and its proof
+
+export type Tally = {
+  lists: { read: number; converted: number; waiting: Record<WaitReason, number>; waitingByWriter: Record<string, number> };
+  entries: { read: number; plain: number; worded: number; uncountable: number; odd: number };
+  rows: { total: number; byExtent: Record<string, number>; byWriter: Record<string, number>; byCertainty: Record<string, number> };
+  /** converted lists that hold a boundary chapter, and the rows written partially_adapted */
+  boundary: { lists: number; rows: number };
+};
+
+const bump = (m: Record<string, number>, k: string) => { m[k] = (m[k] ?? 0) + 1; };
+const sum = (m: Record<string, number>) => Object.values(m).reduce((a, b) => a + b, 0);
+
+export function tally(all: SeriesConversion[]): Tally {
+  const t: Tally = {
+    lists: { read: 0, converted: 0, waiting: Object.fromEntries(WAIT_ORDER.map((k) => [k, 0])) as Record<WaitReason, number>, waitingByWriter: {} },
+    entries: { read: 0, plain: 0, worded: 0, uncountable: 0, odd: 0 },
+    rows: { total: 0, byExtent: {}, byWriter: {}, byCertainty: {} },
+    boundary: { lists: 0, rows: 0 },
+  };
+  for (const s of all) {
+    for (const l of s.lists) {
+      t.lists.read++;
+      if (l.wait) { t.lists.waiting[l.wait]++; bump(t.lists.waitingByWriter, l.writer); } else t.lists.converted++;
+      for (const e of l.entries) { t.entries.read++; t.entries[e.read.kind]++; }
+    }
+    const partLists = new Set<number>();
+    for (const r of s.rows) {
+      t.rows.total++;
+      bump(t.rows.byExtent, r.extent);
+      bump(t.rows.byWriter, r.written_by);
+      bump(t.rows.byCertainty, r.certainty);
+      if (r.extent === 'partially_adapted') { t.boundary.rows++; partLists.add(r.episode); }
+    }
+    t.boundary.lists += partLists.size;
+  }
+  return t;
+}
+
+/** DESIGN §1's figures (read on the live data on 2026-12-14), which the dry run's own plain pass is read against */
+export const DESIGN_FIGURES = { listsWithSentence: 9091, entries: 12508, plainEntries: 9613 } as const;
+
+/** THE PLAIN PASS: the stored sentence read a second way, by hand, calling nothing the converter calls. It splits on a
+ * comma or a semicolon outside parentheses and on a spaced dot (the separators the stored form uses), and calls an
+ * entry plain when it is digits, at most one dot a number, at most one hyphen, and spaces. `expanded` is the list's
+ * chapters in order when every entry is plain (else null); `spans` every chapter an entry names, a parenthesized
+ * entry by its leading span, in order */
+export function plainPass(sentence: string | null): { entries: string[]; plain: number; chapters: number | null; expanded: number[] | null; spans: number[][] } {
+  const entries: string[] = [];
+  let depth = 0, cur = '';
+  const s = String(sentence ?? '');
+  for (let i = 0; i < s.length; i++) {
+    const ch = s[i];
+    if (ch === '(') depth++;
+    if (ch === ')') depth = Math.max(0, depth - 1);
+    const dot = ch === '·' && s[i - 1] === ' ' && s[i + 1] === ' ';
+    if ((depth === 0 && (ch === ',' || ch === ';')) || dot) { entries.push(cur); cur = ''; continue; }
+    cur += ch;
+  }
+  entries.push(cur);
+  const kept = entries.map((e) => e.trim()).filter((e) => e !== '');
+  const isPlain = (e: string) => {
+    const sides = e.split('-');
+    return e !== '' && [...e].every((c) => (c >= '0' && c <= '9') || c === '.' || c === '-' || c === ' ') && sides.length <= 2 && sides.every((x) => x.trim() !== '' && x.split('.').length <= 2);
+  };
+  const expand = (e: string): number[] | null => {
+    if (!isPlain(e)) return null;
+    const [a, b] = e.split('-').map((x) => x.trim());
+    if (b === undefined) return [Number(a)];
+    if (a.includes('.') || b.includes('.') || Number(b) < Number(a)) return null;
+    const out: number[] = [];
+    for (let n = Number(a); n <= Number(b); n++) out.push(n);
+    return out;
+  };
+  let plain = 0;
+  const each = kept.map((e) => {
+    if (isPlain(e)) plain++;
+    return expand(e);
+  });
+  const all = each.every((x) => x !== null) ? (each as number[][]).flat() : null;
+  const spans = kept.map((e) => expand(e) ?? (e.includes('(') ? expand(e.slice(0, e.indexOf('(')).trim()) : null)).filter((x): x is number[] => x !== null);
+  return { entries: kept, plain, chapters: all ? all.length : null, expanded: all, spans };
+}
+
+/** a check, and every list or row that broke it, as the dry run prints them (series, episode: the sentence → the row) */
+export type Check = { name: string; left: number; right: number; ok: boolean; offenders: string[] };
+/** a list the two passes split differently: its sentence, and each pass's count of entries */
+export type SplitDiffers = { seriesId: string; episode: number; sentence: string | null; plainPass: number; converter: number; converted: boolean };
+export type Proof = { figures: { listsWithSentence: number; entries: number; plainEntries: number }; checks: Check[]; splitDiffers: SplitDiffers[] };
+export type StoredPosition = { series_id: string; episode: number; chapters_adapted: string | null; start_chapter?: number | null; chapter?: number | null };
+
+/** the totals a second way, made by the plain pass and the stored values, never by the converter's own reading: every
+ * check can fail, and a false one stops the script before it writes. (Lists read = converted + waiting and the rows by
+ * extent, writer and certainty are the converter's own sums: the script prints them as tallies, not as checks) */
+export function proof(stored: StoredPosition[], all: SeriesConversion[], sourceTypes: ReadonlyMap<string, string | null>): Proof {
+  const t = tally(all);
+  const figures = { listsWithSentence: 0, entries: 0, plainEntries: 0 };
+  const key = (series: string, episode: number) => `${series}:${episode}`;
+  const raw = new Map<string, ReturnType<typeof plainPass>>();
+  const at = new Map<string, StoredPosition>();
+  /** series → chapter → the episodes that name it, by the plain pass */
+  const named = new Map<string, Map<number, Set<number>>>();
+  for (const p of stored) {
+    const r = plainPass(p.chapters_adapted);
+    raw.set(key(p.series_id, p.episode), r);
+    at.set(key(p.series_id, p.episode), p);
+    if (String(p.chapters_adapted ?? '').trim() !== '') figures.listsWithSentence++;
+    figures.entries += r.entries.length;
+    figures.plainEntries += r.plain;
+    const m = named.get(p.series_id) ?? new Map<number, Set<number>>();
+    for (const c of r.spans.flat()) m.set(c, (m.get(c) ?? new Set()).add(p.episode));
+    named.set(p.series_id, m);
+  }
+  const edge = (series: string, episode: number, end: 'first' | 'last'): number | null => {
+    const sp = raw.get(key(series, episode))?.spans ?? [];
+    const run = end === 'first' ? sp[0] : sp[sp.length - 1];
+    return run?.length ? (end === 'first' ? run[0] : run[run.length - 1]) : null;
+  };
+  const rowsAt = new Map<string, EpisodeChapterRow[]>();
+  for (const s of all) for (const r of s.rows) rowsAt.set(key(s.seriesId, r.episode), [...(rowsAt.get(key(s.seriesId, r.episode)) ?? []), r]);
+
+  let sameCountEntries = 0, sameCountAgree = 0, convertedSplitDiffers = 0;
+  const splitDiffers: SplitDiffers[] = [];
+  let notPlain = 0, notInOrder = 0, onWaiting = 0, expected = 0, wholeShared = 0, partNotEdge = 0, notChapters = 0, outside = 0;
+  const offenders = new Map<string, string[]>();
+  const offend = (check: string, text: string) => offenders.set(check, [...(offenders.get(check) ?? []), text]);
+  for (const s of all) for (const l of s.lists) {
+    const k = key(s.seriesId, l.episode), r = raw.get(k), rows = [...(rowsAt.get(k) ?? [])].sort((a, b) => a.seq - b.seq);
+    const here = () => `${s.seriesId}, ${l.episode}: ${l.sentence ?? 'null'}`;
+    // the two splits, list by list: where they give as many entries the entries must be the same text; a list they
+    // split differently is listed, and stops the run only when it was converted (a waiting list writes nothing)
+    const mine = l.entries.map((e) => e.entry), theirs = r?.entries ?? [];
+    if (mine.length === theirs.length) { sameCountEntries += theirs.length; sameCountAgree += theirs.filter((e, n) => e === mine[n]).length; }
+    if (mine.length !== theirs.length || mine.some((e, n) => e !== theirs[n])) {
+      splitDiffers.push({ seriesId: s.seriesId, episode: l.episode, sentence: l.sentence, plainPass: theirs.length, converter: mine.length, converted: !l.wait });
+      if (!l.wait) { convertedSplitDiffers++; offend('split', `${here()} (plain pass ${theirs.length} entries, converter ${mine.length})`); }
+    }
+    if (l.wait) { onWaiting += rows.length; if (rows.length) offend('waiting', `${here()} → ${rows.map(rowText).join(' · ')} (waits: ${WAIT_WORDS[l.wait]})`); continue; }
+    if (!r || !r.expanded || r.plain !== r.entries.length) { notPlain++; offend('notPlain', here()); continue; }
+    expected += r.expanded.length;
+    // (1) the rows are the plain pass's chapters, in seq order, element by element, seq running 1..n
+    if (rows.length !== r.expanded.length || rows.some((row, n) => row.seq !== n + 1 || row.chapter !== r.expanded![n])) { notInOrder++; offend('order', `${here()} → ${rows.map(rowText).join(' · ')} (plain pass ${r.expanded.join(', ')})`); }
+    if (sourceKindOf(sourceTypes.get(s.seriesId))?.unit !== 'chapter') { notChapters++; offend('kind', `${here()} (source ${sourceTypes.get(s.seriesId) ?? 'none'})`); } // (4)
+    const p = at.get(k);
+    if (r.expanded.some((c) => (p?.start_chapter != null && c < p.start_chapter) || (p?.chapter != null && c > p.chapter))) { outside++; offend('outside', `${here()} (START ${p?.start_chapter ?? '…'}, END ${p?.chapter ?? '…'})`); } // (5)
+    for (const row of rows) {
+      const others = [...(named.get(s.seriesId)?.get(row.chapter) ?? [])].filter((e) => e !== l.episode);
+      if (row.extent === 'whole' && others.length) { wholeShared++; offend('whole', `${here()} → ${rowText(row)}${others.map((e) => ` | ep ${e}: ${at.get(key(s.seriesId, e))?.chapters_adapted ?? 'null'}`).join('')}`); } // (2)
+      if (row.extent === 'partially_adapted') {
+        // (3) at an edge of its list, and the edge chapter of the neighboring position(s) the rule names
+        const isLast = row.seq === rows.length, isFirst = row.seq === 1, c = row.chapter;
+        const before = others.filter((e) => e < l.episode), after = others.filter((e) => e > l.episode);
+        const neighborsOk = before.every((e) => edge(s.seriesId, e, 'last') === c) && after.every((e) => edge(s.seriesId, e, 'first') === c);
+        const sideOk = rows.length === 1 ? true : isLast && !isFirst ? after.length > 0 && before.length === 0 : isFirst && !isLast ? before.length > 0 && after.length === 0 : false;
+        const edgesOk = others.length > 0 && neighborsOk && sideOk;
+        if (!edgesOk) { partNotEdge++; offend('edge', `${here()} → ${rowText(row)}${others.map((e) => ` | ep ${e}: ${at.get(key(s.seriesId, e))?.chapters_adapted ?? 'null'}`).join('')}`); }
+      }
+    }
+  }
+  const checks: (Omit<Check, 'ok' | 'offenders'> & { tag?: string })[] = [
+    { name: 'positions read = lists read', left: stored.length, right: t.lists.read },
+    { name: 'lists with a sentence (plain pass) = lists read − no sentence', left: figures.listsWithSentence, right: t.lists.read - t.lists.waiting.no_sentence },
+    { name: 'entries agree, over the lists both passes split into as many entries', left: sameCountEntries, right: sameCountAgree },
+    { name: 'converted lists the two passes split differently = 0', tag: 'split', left: convertedSplitDiffers, right: 0 },
+    { name: 'converted lists the plain pass does not read as plain = 0', tag: 'notPlain', left: notPlain, right: 0 },
+    { name: 'rows = the converted lists’ chapters (plain pass)', left: t.rows.total, right: expected },
+    { name: 'converted lists whose rows are not the plain pass’s chapters in seq order, seq 1..n = 0', tag: 'order', left: notInOrder, right: 0 },
+    { name: 'rows on a waiting list = 0', tag: 'waiting', left: onWaiting, right: 0 },
+    { name: 'whole rows whose chapter another position of the series names = 0', tag: 'whole', left: wholeShared, right: 0 },
+    { name: 'partially_adapted rows not at an edge shared with the neighboring position = 0', tag: 'edge', left: partNotEdge, right: 0 },
+    { name: 'converted lists of a series not counted in chapters = 0', tag: 'kind', left: notChapters, right: 0 },
+    { name: 'converted lists with a chapter outside their stored START to END = 0', tag: 'outside', left: outside, right: 0 },
+  ];
+  return { figures, checks: checks.map(({ tag, ...c }) => ({ ...c, ok: c.left === c.right, offenders: tag ? offenders.get(tag) ?? [] : [] })), splitDiffers };
+}
+
+/** up to n examples spread across a class: every k-th, k from the class's size, never the first n met */
+export function spread<T>(items: T[], n = 10): T[] {
+  if (items.length <= n) return items;
+  const k = Math.floor(items.length / n);
+  return Array.from({ length: n }, (_, i) => items[i * k]);
+}
+
+/** the class a list is shown under in the dry run */
+export function classOf(list: ListOutcome, rows: EpisodeChapterRow[]): string {
+  if (list.wait) return `waiting: ${WAIT_WORDS[list.wait]}`;
+  return rows.some((r) => r.extent === 'partially_adapted') ? 'converted: a boundary chapter, partially_adapted' : 'converted: every row whole';
+}
+
+/** a row as the dry run prints it: `#2 12 whole` or `#2 12 partially_adapted (worked_out)` */
+export const rowText = (r: EpisodeChapterRow): string => `#${r.seq} ${r.chapter} ${r.extent}${r.certainty === 'worked_out' ? ' (worked_out)' : ''}`;
+
+/** one example as the dry run prints it: "series, episode: the sentence → the rows", and each partner position's
+ * sentence beside it where the list has partners (a shared chapter, a boundary) */
+export function exampleText(seriesId: string, list: ListOutcome, rows: EpisodeChapterRow[], sentenceOf: (episode: number) => string | null = () => null): string {
+  const tail = list.wait ? `waits (${WAIT_WORDS[list.wait]}${list.why ? `: ${list.why}` : ''})` : rows.map(rowText).join(' · ');
+  const partners = list.partners.map((e) => ` | ep ${e}: ${sentenceOf(e) ?? 'null'}`).join('');
+  return `${seriesId}, ${list.episode}: ${list.sentence ?? 'null'} → ${tail}${partners}`;
+}

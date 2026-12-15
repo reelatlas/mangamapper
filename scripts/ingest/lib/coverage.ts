@@ -45,6 +45,8 @@ export const SAYS_WHAT_IT_ADAPTS: ReadonlySet<string> = new Set(['adopted', 'sid
 const SCRAP = /sliver|teaser|cold[- ]open|fragment|panel|scrap|recap|flashback|montage|preview|replay|relocat|graft|restag|re-?staged|re-?shown|retold|clip|condens|motif|echo|allud|callback|homage|mirror|reprise|revisit|nod to|wrap-?up|wrap\b/i;
 const WHOLE_WORDS = /\b(complete|in full|whole|entire|full chapter)\b/i;
 const PARTIAL_WORDS = /\bp\.?\s*\d|\bpp\.?|pages?\b|partial|\bhalf\b|opening|closing|\bfirst\b|\blast\b|remainder|rest of|beats|\bonly\b|through|\bto p|\bfrom p|\bend of\b|\bstart of\b/i;
+/** the widest range a sentence's entry may name and still be read as chapters (one constant, shared with lib/episode-chapters-convert.ts: P2) */
+export const WIDEST_RANGE = 400;
 const rank = (t: Touch): number => (t === 'whole' ? 2 : t === 'part' ? 1 : 0);
 /** the integer units a fragment names: ranges expand ('15-17'), a letter-prefixed token is a bonus / scene unit, never a chapter ('B5', 'Scene 3') */
 const ints = (s: string): number[] => {
@@ -52,7 +54,7 @@ const ints = (s: string): number[] => {
   for (const m of s.matchAll(/(?<![A-Za-z])(\d+)(?:\.\d+)?(?:\s*[-–]\s*(\d+))?/g)) {
     const a = Number(m[1]), b = m[2] == null ? a : Number(m[2]);
     if (!Number.isInteger(a)) continue;
-    if (b >= a && b - a < 400) for (let n = a; n <= b; n++) out.push(n); else out.push(a);
+    if (b >= a && b - a < WIDEST_RANGE) for (let n = a; n <= b; n++) out.push(n); else out.push(a);
   }
   return out;
 };
@@ -87,7 +89,7 @@ export function spanContributions(chaptersAdapted: string | null | undefined): M
     const range = head.match(/^(?:[A-Za-z][\w'’.-]*\s+)?(\d+)\s*[-–]\s*(\d+)$/);
     if (range) {
       const a = Number(range[1]), b = Number(range[2]);
-      if (b >= a && b - a < 400) for (let n = a; n <= b; n++) put(n, 'whole');
+      if (b >= a && b - a < WIDEST_RANGE) for (let n = a; n <= b; n++) put(n, 'whole');
       continue;
     }
     const single = head.match(/^(?:[A-Za-z][\w'’.-]*\s+)?(\d+)(?:\.\d+)?$/);
