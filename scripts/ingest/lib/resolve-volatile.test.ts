@@ -197,3 +197,34 @@ describe("resolveSeries' stitched branch: the writer, over an in-memory database
     expect(stamps()).toEqual({ 1: null, 2: null });
   });
 });
+
+describe('a failed scope read is not "no scope": no write, no stamp, on both stitched paths', () => {
+  const seedBoth = () => {
+    h.fake = new FakeDb({
+      ingest_afl_shows: [{ slug: 'made-up-show', raw: { title: 'Made Up', episodes: [1, 2].map((n) => ({ number: n, title: `ep ${n}`, type: 'canon', airDate: `2024-01-0${n}` })) } }],
+      source_map: [{ id: 1, afl_slug: 'made-up-show', anilist_id: 2, mal_id: null }],
+      ingest_anilist_media: [stagedRow(media(1, { manga: 'FINISHED' })), stagedRow(media(2))],
+      series: [{ id: 'made-up-stitched', afl_slug: 'made-up-show', source_type: 'manga', anilist_id: 1, manga_anilist_id: MANGA, manga_status: 'publishing', total_chapters: 60, total_volumes: 6 }],
+      series_components: [1, 2].map((c, i) => ({ id: c, series_id: 'made-up-stitched', anilist_id: c, season_order: i + 1, episode_start: i * 12 + 1 })),
+      series_external_ids: [],
+      series_scopes: [{ series_id: 'made-up-stitched', end_chapter: 60, end_volume: 6 }],
+      episodes: [],
+    });
+    h.fake.failOn = (op, table) => op === 'select' && table === 'series_scopes';
+  };
+  const untouched = () => {
+    expect(h.fake.writes.filter((w) => w === 'update:series' || w === 'update:ingest_anilist_media')).toEqual([]);
+    expect(h.fake.rows('series')[0]).toMatchObject({ manga_status: 'publishing', total_chapters: 60, total_volumes: 6 });
+    expect(stamps()).toEqual({ 1: null, 2: null });
+  };
+  it('refreshStitchedVolatile', async () => {
+    seedBoth();
+    await expect(refreshStitchedVolatile('made-up-stitched')).rejects.toThrow(/readScope \(made-up-stitched\)/);
+    untouched();
+  });
+  it("resolveSeries' stitched branch", async () => {
+    seedBoth();
+    await expect(resolveSeries(1, 'made-up-show')).rejects.toThrow(/readScope \(made-up-stitched\)/);
+    untouched();
+  });
+});

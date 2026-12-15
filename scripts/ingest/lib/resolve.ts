@@ -55,7 +55,10 @@ export function scopeFields(scope: ScopeRow | null | undefined, fields: ScopeFie
 
 /** the series' scope row, keyed by the entry's series.id since 2026-09-03 (an AFL-less entry can own a scope — the Ranking of Kings side series) */
 export async function readScope(seriesId: string): Promise<ScopeRow | null> {
-  const { data: scope } = await db.from('series_scopes').select('*').eq('series_id', seriesId).maybeSingle();
+  // a failed read is not "no scope": the caller would store the manga-wide total over a scoped one and stamp it, so it
+  // throws as the reads beside it do, the series write is refused and nothing is stamped (the refresh retries next run)
+  const { data: scope, error } = await db.from('series_scopes').select('*').eq('series_id', seriesId).maybeSingle();
+  if (error) throw new Error(`readScope (${seriesId}): ${error.message}`);
   return scope ?? null;
 }
 
