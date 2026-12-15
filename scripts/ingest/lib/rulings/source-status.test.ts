@@ -4,7 +4,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { ALL_RULINGS } from './index';
-import { MANGA_STATUS_MAP, MANGA_STATUS_VALUES, SOURCE_STATUS_ENTRIES, SOURCE_STATUS_OVERRIDES, isMangaStatus, mangaStatusFor, mangaStatusOf, sourceStatusDrift, sourceStatusWrite, stagedMangaNode, stagedSourceStatus, stagedSourceStatusDrift, untoldLine } from './source-kinds';
+import { MANGA_STATUS_MAP, MANGA_STATUS_VALUES, SOURCE_STATUS_ENTRIES, SOURCE_STATUS_OVERRIDES, isMangaStatus, mangaStatusFor, mangaStatusOf, sourceStatusDrift, sourceStatusWrite, stagedMangaNode, stagedSourceStatus, stagedSourceStatusDrift, isSourceClosed, untoldLine } from './source-kinds';
 
 // vitest runs from the repo root (vite.config.ts)
 const MIGRATIONS = resolve(process.cwd(), 'supabase/migrations');
@@ -276,3 +276,11 @@ describe('standing rows against staging: stagedSourceStatusDrift (the healer and
   });
 
 });
+
+describe('isSourceClosed: a source whose count is final (T32, my word of 2026-12-15)', () => {
+  it('is true for finished and discontinued, false for every other word of the vocabulary and anything else', () => {
+    expect(Object.fromEntries(MANGA_STATUS_VALUES.map((v) => [v, isSourceClosed(v)]))).toEqual({ publishing: false, finished: true, hiatus: false, discontinued: true, none: false });
+    for (const x of [null, undefined, '', 'Finished', 'cancelled', 'anime_only']) expect(isSourceClosed(x)).toBe(false);
+  });
+});
+

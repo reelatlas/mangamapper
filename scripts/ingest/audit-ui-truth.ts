@@ -12,7 +12,7 @@
 //   npx tsx --env-file=.env.ingest scripts/ingest/audit-ui-truth.ts
 
 import { selectAll } from './lib/db';
-import { anchorNotesRepeated, boundariesBeyondTotal, openFlagGroups, openFlagLine, tableVolumeMismatch, type MangaSeries } from './lib/census-checks';
+import { anchorNotesRepeated, boundariesBeyondTotal, lockSourceBlock, openFlagGroups, openFlagLine, tableVolumeMismatch, type MangaSeries } from './lib/census-checks';
 import { censusKindLines, censusKindMark, censusKindSummary } from './lib/census-kinds';
 import { anchorsOnNoncanonRows, continueSourceWithoutKind, originalWithSourceStatus, seriesWithoutSourceStatus } from './lib/census-map';
 import { columns as labelColumns } from './lib/labels';
@@ -1266,7 +1266,8 @@ async function main() {
       if (row.status !== 'finished') return `anime ${row.status}`;
       if (!row.source_type || row.source_type === 'other') return `source kind ${row.source_type} (a ruling is pending, T25)`;
       const instrument = !noMap.has(row.id);
-      if (instrument && row.manga_status !== 'finished') return `source ${row.manga_status}`;
+      const sourceBlock = lockSourceBlock(row, instrument); // T32: a closed source, finished or discontinued
+      if (sourceBlock) return sourceBlock;
       if (instrument && !full.has(row.id)) return 'mapping not full';
       if (instrument && !researched.has(row.id)) return 'no research/manual-tier anchor';
       const open = openBy.get(row.id);

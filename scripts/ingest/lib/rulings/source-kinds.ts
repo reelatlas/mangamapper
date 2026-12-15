@@ -241,6 +241,12 @@ export const MANGA_STATUS_MAP: Record<string, string> = {
 export const MANGA_STATUS_VALUES = ['publishing', 'finished', 'hiatus', 'discontinued', 'none'] as const;
 export type MangaStatusValue = (typeof MANGA_STATUS_VALUES)[number];
 export const isMangaStatus = (v: unknown): v is MangaStatusValue => typeof v === 'string' && (MANGA_STATUS_VALUES as readonly string[]).includes(v);
+/** The source is closed: no more chapters are coming, its chapter count final. True for 'finished' and 'discontinued'
+ * (my word of 2026-12-15: "I agree with your call on discontinued"), false for every other word. The one predicate the
+ * lock check, the boundary checks and the volumes backfill read where they ask "is the count final" (T32, P2); a place
+ * that means "ended with an ending" compares with 'finished' itself and says so */
+export const isSourceClosed = (status: string | null | undefined): boolean => status === 'finished' || status === 'discontinued';
+
 /** AniList's word for the attached publication, read through MANGA_STATUS_MAP. Not a writer's call: the writers store
  * mangaStatusFor, which holds a ruled status over this (RM79) */
 export const mangaStatusOf = (node: { status?: string | null } | null | undefined): string =>
