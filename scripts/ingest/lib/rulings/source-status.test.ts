@@ -4,7 +4,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { ALL_RULINGS } from './index';
-import { MANGA_STATUS_MAP, MANGA_STATUS_VALUES, SOURCE_STATUS_ENTRIES, SOURCE_STATUS_OVERRIDES, isMangaStatus, mangaStatusFor, mangaStatusOf, sourceStatusDrift, sourceStatusWrite, stagedMangaNode, stagedSourceStatus, stagedSourceStatusDrift, stagedTotalsUnstored, untoldLine } from './source-kinds';
+import { MANGA_STATUS_MAP, MANGA_STATUS_VALUES, SOURCE_STATUS_ENTRIES, SOURCE_STATUS_OVERRIDES, isMangaStatus, mangaStatusFor, mangaStatusOf, sourceStatusDrift, sourceStatusWrite, stagedMangaNode, stagedSourceStatus, stagedSourceStatusDrift, untoldLine } from './source-kinds';
 
 // vitest runs from the repo root (vite.config.ts)
 const MIGRATIONS = resolve(process.cwd(), 'supabase/migrations');
@@ -247,19 +247,4 @@ describe('standing rows against staging: stagedSourceStatusDrift (the healer and
     expect(stagedSourceStatusDrift(rows.filter((r) => ['agrees', 'no-manga'].includes(r.id)), headOf, {}).drift).toEqual([]);
   });
 
-  it('lists an empty total the staged manga holds, never where a chapter space or a scope sets the totals', () => {
-    const t = [
-      { id: 'finished-drift', anilist_id: 1, manga_anilist_id: 101, total_chapters: null, total_volumes: null },
-      { id: 'cancelled-drift', anilist_id: 2, manga_anilist_id: 102, total_chapters: 40, total_volumes: null },
-      { id: 'agrees', anilist_id: 3, manga_anilist_id: 103, total_chapters: null, total_volumes: 3 },
-      { id: 'off-edges', anilist_id: 4, manga_anilist_id: 999, total_chapters: null, total_volumes: null },
-      { id: 'ruled-space', anilist_id: 1, manga_anilist_id: 101, total_chapters: null, total_volumes: null },
-      { id: 'scoped', anilist_id: 1, manga_anilist_id: 101, total_chapters: null, total_volumes: null },
-    ];
-    expect(stagedTotalsUnstored(t, headOf, { 'ruled-space': { chapters: 1 } }, new Set(['scoped']))).toEqual([
-      { id: 'finished-drift', field: 'total_chapters', staged: 120 },
-      { id: 'finished-drift', field: 'total_volumes', staged: 12 },
-      { id: 'cancelled-drift', field: 'total_volumes', staged: 5 },
-    ]);
-  });
 });

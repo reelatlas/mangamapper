@@ -372,29 +372,6 @@ export function stagedSourceStatusDrift(
   return out;
 }
 
-type StagedTotalsNode = { id: number; chapters?: number | null; volumes?: number | null };
-export type StagedTotalsRow = { id: string; anilist_id: number | null; manga_anilist_id: number | null; total_chapters: number | null; total_volumes: number | null };
-
-/** G61's neighbor, a listing only: a stored chapter or volume total that is empty where the manga node staged for the row
- * holds one, on a series with no chapter-space ruling (N35) and no source scope (series_scopes), the two that set
- * totals of their own. No writer change rides on it: which path writes the totals is a decision of its own */
-export function stagedTotalsUnstored(
-  rows: StagedTotalsRow[],
-  headOf: (anilistId: number | null) => StagedEdges<StagedTotalsNode> | null | undefined,
-  ruledSpaces: Record<string, unknown>,
-  scoped: Set<string>,
-): { id: string; field: 'total_chapters' | 'total_volumes'; staged: number }[] {
-  const out: { id: string; field: 'total_chapters' | 'total_volumes'; staged: number }[] = [];
-  for (const r of rows) {
-    if (Object.prototype.hasOwnProperty.call(ruledSpaces, r.id) || scoped.has(r.id)) continue;
-    const node = stagedMangaNode(r.manga_anilist_id, headOf(r.anilist_id));
-    if (!node) continue;
-    if (r.total_chapters == null && node.chapters != null) out.push({ id: r.id, field: 'total_chapters', staged: node.chapters });
-    if (r.total_volumes == null && node.volumes != null) out.push({ id: r.id, field: 'total_volumes', staged: node.volumes });
-  }
-  return out;
-}
-
 export type SourceStatusRow = { id: string; manga_status: string | null };
 export type SourceStatusDrift = { id: string; stored: string | null; ruled: string };
 

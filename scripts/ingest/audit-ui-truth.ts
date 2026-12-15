@@ -42,12 +42,12 @@ import { ANCHOR_SUPPRESSED } from './lib/rulings/anchor-suppressed';
 import { deriveFormat } from './lib/format';
 import { LOCKED } from './lib/rulings/permanence';
 import { ENTRIES as TYPE_RULINGS } from './lib/rulings/episode-types';
-import { deriveSourceKind, seriesHasInstrument, seriesHasSource, SOURCE_TYPE_OVERRIDES, sourceStatusDrift, stagedSourceStatusDrift, stagedTotalsUnstored, untoldLine } from './lib/rulings/source-kinds';
+import { deriveSourceKind, seriesHasInstrument, seriesHasSource, SOURCE_TYPE_OVERRIDES, sourceStatusDrift, stagedSourceStatusDrift, untoldLine } from './lib/rulings/source-kinds';
 import { deriveSourceRelation, isParallelSeries, MANGA_LINK_OVERRIDES } from './lib/rulings/source-relations';
 import { arcOfEpisode, arcsPartitionProblems, RULED_ARCS } from './lib/rulings/arcs';
 import { correspondenceCoverage, correspondenceProblem, type Alignment } from './lib/rulings/correspondence';
 import { CHAPTER_SPACE_OVERRIDES } from './lib/rulings/chapter-spaces';
-import { pickManga } from './lib/resolve';
+import { pickManga, stagedTotalsUnstored, type ScopeRow } from './lib/resolve';
 import { annotationProblem } from './lib/annotations';
 import { loadAllEpisodeTies, sideSourceStandingProblem } from './lib/side-source';
 import { REVIEWED_NUMBERED_SPECIALS } from './lib/rulings/reviewed-specials';
@@ -408,10 +408,10 @@ async function main() {
     const fromStaging = stagedSourceStatusDrift(series, headOf);
     for (const d of fromStaging.drift) classes.source_status_drift.push(`${d.id}: manga_status stored '${d.stored}' ≠ staged '${d.staged}' (G61) — run heal-source-status`);
     for (const u of fromStaging.untold) classes.source_status_untold.push(`${untoldLine(u)} (G61) — restage its head, or re-resolve its manga link`);
-    // G61's neighbor, a listing: a chapter or volume total the staged manga holds and the row does not, where no
-    // chapter-space ruling (N35) or source scope sets the totals; which writer fills them is a decision of its own
-    const scoped = new Set((await selectAll<{ series_id: string }>('series_scopes', 'series_id', (q) => q.order('series_id'))).map((r) => r.series_id));
-    for (const t of stagedTotalsUnstored(series, headOf, CHAPTER_SPACE_OVERRIDES, scoped)) classes.source_totals_unstored.push(`${t.id}: ${t.field} stored empty, staged manga holds ${t.staged} (G61's neighbor; no writer change yet)`);
+    // G61's neighbor, a listing: a chapter or volume total stored empty where the full resolve would store a number,
+    // each field through the scope and the ruled chapter space (lib/resolve.ts#stagedTotals)
+    const scopes = new Map((await selectAll<ScopeRow & { series_id: string }>('series_scopes', '*', (q) => q.order('series_id'))).map((r) => [r.series_id, r]));
+    for (const t of stagedTotalsUnstored(series, headOf, (id) => scopes.get(id))) classes.source_totals_unstored.push(`${t.id}: ${t.field} stored empty, the full resolve would store ${t.staged} (G61's neighbor)`);
   }
   // T29 format axis (T4.4, 2026-08-26): every row's format must equal the
   // derivation (component kind + FORMAT_OVERRIDES) — a disagreement is a

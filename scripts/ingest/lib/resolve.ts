@@ -39,17 +39,11 @@ export const searchTextFor = (parts: (string | null | undefined)[], synonyms: st
 // Source-scope enforcement (DESIGN_SYSTEM §6): curated series_scopes rows
 // override manga-wide totals with the entry's OWN range. Applied by every
 // writer AND runnable standalone (scopes-apply) after curated edits.
-export async function applyScope(
-  seriesId: string,
-  fields: {
-    total_volumes: number | null;
-    total_chapters: number | null;
-    manga_start_volume: number | null;
-    manga_start_chapter: number | null;
-  },
-) {
-  // keyed by the entry's series.id since 2026-09-03 (an AFL-less entry can own a scope — the Ranking of Kings side series)
-  const { data: scope } = await db.from('series_scopes').select('*').eq('series_id', seriesId).maybeSingle();
+export type ScopeRow = { start_volume?: number | null; end_volume?: number | null; start_chapter?: number | null; end_chapter?: number | null };
+type ScopeFields = { total_volumes: number | null; total_chapters: number | null; manga_start_volume: number | null; manga_start_chapter: number | null };
+
+/** applyScope's pure part: a scope's own range wins field by field, a field it leaves empty falls through */
+export function scopeFields(scope: ScopeRow | null | undefined, fields: ScopeFields): ScopeFields {
   if (!scope) return fields;
   return {
     total_volumes: scope.end_volume ?? fields.total_volumes,
@@ -57,6 +51,38 @@ export async function applyScope(
     manga_start_volume: scope.start_volume ?? fields.manga_start_volume,
     manga_start_chapter: scope.start_chapter ?? fields.manga_start_chapter,
   };
+}
+
+/** the series' scope row, keyed by the entry's series.id since 2026-09-03 (an AFL-less entry can own a scope — the Ranking of Kings side series) */
+export async function readScope(seriesId: string): Promise<ScopeRow | null> {
+  const { data: scope } = await db.from('series_scopes').select('*').eq('series_id', seriesId).maybeSingle();
+  return scope ?? null;
+}
+
+export async function applyScope(seriesId: string, fields: ScopeFields) {
+  return scopeFields(await readScope(seriesId), fields);
+}
+
+export type StagedTotals = { total_chapters: number | null; total_volumes: number | null };
+type TotalsNode = { id: number; chapters?: number | null; volumes?: number | null };
+
+/**
+ * G61: the chapter and volume totals the full resolve would store for a standing row: the node its manga_anilist_id names
+ * on the head's staged edges (stagedMangaNode, the lookup of the source status), its chapters and volumes through the
+ * scope and then the ruled chapter space, field by field, exactly as resolveSeries composes them. undefined = cannot
+ * tell (the stored id is off the edges, or the head is not staged).
+ */
+export function stagedTotals(
+  seriesId: string,
+  mangaAnilistId: number | null | undefined,
+  head: { relations?: { edges?: { node: TotalsNode }[] | null } | null } | null | undefined,
+  scope: ScopeRow | null | undefined,
+): StagedTotals | undefined {
+  const node = stagedMangaNode(mangaAnilistId, head);
+  if (node === undefined) return undefined;
+  const scoped = scopeFields(scope, { total_volumes: node?.volumes ?? null, total_chapters: node?.chapters ?? null, manga_start_volume: null, manga_start_chapter: null });
+  const ruled = ruledChapterSpace(seriesId, scoped); // N35: a ruled chapter space wins
+  return { total_chapters: ruled.total_chapters, total_volumes: ruled.total_volumes };
 }
 
 // Volatile-field refresh for STITCHED series (the daily AniList sweep):
@@ -72,7 +98,7 @@ export { EXTRAS_ADOPTED } from './rulings/extras-adopted';
 export { AIR_DATE_OVERRIDES } from './rulings/air-dates';
 import { AIR_DATE_OVERRIDES } from './rulings/air-dates';
 import { EPISODE_TITLE_OVERRIDES } from './rulings/episode-titles';
-import { aflAnimeCanonStanding, deriveSourceKind, mangaStatusFor, seriesHasSource, sourceStatusWrite } from './rulings/source-kinds';
+import { aflAnimeCanonStanding, deriveSourceKind, mangaStatusFor, seriesHasSource, sourceStatusWrite, stagedMangaNode } from './rulings/source-kinds';
 import { loadEpisodeTies, sideSourceStanding, type RowTies } from './side-source';
 import { deriveSourceRelation, pickMangaNode } from './rulings/source-relations';
 import { ruledChapterSpace } from './rulings/chapter-spaces';
@@ -308,6 +334,27 @@ export async function refreshStitchedVolatile(seriesId: string) {
     .eq('id', seriesId);
   if (error) throw new Error(`refreshStitchedVolatile write (${seriesId}): ${error.message}`);
   await stampResolved(comps.map((c) => c.anilist_id)); // G58: the volatile fields were derived from these components as staged now
+}
+
+export type StagedTotalsRow = { id: string; anilist_id: number | null; manga_anilist_id: number | null; total_chapters: number | null; total_volumes: number | null };
+
+/** G61's listing: a stored total that is empty where the full resolve would store a number for that field, each field
+ * judged on its own through stagedTotals (a scope or a chapter space that sets one total leaves the other to the manga) */
+export function stagedTotalsUnstored(
+  rows: StagedTotalsRow[],
+  headOf: (anilistId: number | null) => { relations?: { edges?: { node: TotalsNode }[] | null } | null } | null | undefined,
+  scopeOf: (seriesId: string) => ScopeRow | null | undefined,
+): { id: string; field: 'total_chapters' | 'total_volumes'; staged: number }[] {
+  const out: { id: string; field: 'total_chapters' | 'total_volumes'; staged: number }[] = [];
+  for (const r of rows) {
+    const t = stagedTotals(r.id, r.manga_anilist_id, headOf(r.anilist_id), scopeOf(r.id));
+    if (!t) continue;
+    for (const field of ['total_chapters', 'total_volumes'] as const) {
+      const v = t[field];
+      if (r[field] == null && v != null) out.push({ id: r.id, field, staged: v });
+    }
+  }
+  return out;
 }
 
 // The identity registry (data-pipeline.md): external ids map INTO our id.

@@ -10,7 +10,7 @@ import { FakeDb } from './fixtures/fake-db';
 
 const h = vi.hoisted(() => ({ fake: null as unknown as FakeDb }));
 vi.mock('./db', async () => (await import('./fixtures/fake-db')).fakeDbModule(() => h.fake));
-const { refreshStitchedVolatile, stitchedVolatileUpdate } = await import('./resolve');
+const { refreshStitchedVolatile, stagedTotals, stagedTotalsUnstored, stitchedVolatileUpdate } = await import('./resolve');
 
 const MANGA = 500;
 const NOW = '2026-12-15T00:00:00.000Z';
@@ -116,5 +116,36 @@ describe("resolveSeries' stitched branch writes the source status before its sta
     expect(branch).toMatch(/sourceStatusWrite\(existing\.id, existing\.manga_anilist_id, stitchedHead\)/);
     expect(branch.indexOf('sourceStatusWrite(')).toBeLessThan(branch.indexOf('stampResolved('));
     expect(branch).toMatch(/existing\.anilist_id === media\.id \? media : null/);
+  });
+});
+
+describe('stagedTotals and the listing: each total judged on its own, as the full resolve composes it (G61)', () => {
+  const h1 = media(1, { manga: 'FINISHED' }); // the manga holds 100 chapters, 10 volumes
+  it("takes the manga's chapters and volumes, a scope's end field by field, then a ruled chapter space", () => {
+    expect(stagedTotals('a-series', MANGA, h1, null)).toEqual({ total_chapters: 100, total_volumes: 10 });
+    expect(stagedTotals('a-series', MANGA, h1, { end_chapter: 60, end_volume: null })).toEqual({ total_chapters: 60, total_volumes: 10 });
+    expect(stagedTotals('a-series', MANGA, h1, { end_volume: 4 })).toEqual({ total_chapters: 100, total_volumes: 4 });
+    // a ruling with no volumes (soul-eater-not: 42 chapters) still takes the manga's volumes
+    expect(stagedTotals('soul-eater-not', MANGA, h1, null)).toEqual({ total_chapters: 42, total_volumes: 10 });
+  });
+  it('cannot tell where the stored manga is off the edges or the head is not staged', () => {
+    expect(stagedTotals('a-series', 9999, h1, null)).toBeUndefined();
+    expect(stagedTotals('a-series', MANGA, null, null)).toBeUndefined();
+  });
+  it('lists an empty field the full resolve would fill, per field, and nothing it cannot tell', () => {
+    const rows = [
+      { id: 'made-up-empty', anilist_id: 1, manga_anilist_id: MANGA, total_chapters: null, total_volumes: null },
+      { id: 'soul-eater-not', anilist_id: 1, manga_anilist_id: MANGA, total_chapters: 42, total_volumes: null },
+      { id: 'made-up-scoped', anilist_id: 1, manga_anilist_id: MANGA, total_chapters: null, total_volumes: 4 },
+      { id: 'made-up-full', anilist_id: 1, manga_anilist_id: MANGA, total_chapters: 100, total_volumes: 10 },
+      { id: 'made-up-off-edges', anilist_id: 1, manga_anilist_id: 9999, total_chapters: null, total_volumes: null },
+    ];
+    const scopes: Record<string, { end_chapter?: number; end_volume?: number }> = { 'made-up-scoped': { end_volume: 4 } };
+    expect(stagedTotalsUnstored(rows, () => h1, (id) => scopes[id])).toEqual([
+      { id: 'made-up-empty', field: 'total_chapters', staged: 100 },
+      { id: 'made-up-empty', field: 'total_volumes', staged: 10 },
+      { id: 'soul-eater-not', field: 'total_volumes', staged: 10 },
+      { id: 'made-up-scoped', field: 'total_chapters', staged: 100 },
+    ]);
   });
 });
