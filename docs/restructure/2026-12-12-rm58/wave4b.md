@@ -1820,3 +1820,106 @@ give the published page's data byte for byte.
 not answer (26 tests, 0 rows); the line in `wave4.md` ▸ "Every builder" is corrected. The page's brief said "most"
 is Partially adapted against the design note it pointed at. A brief's own figure (223 series) was wrong before
 the checker's count came back.
+
+## Stage 2c (2026-12-15): my answers, Outlaw Star landed, three builders
+
+**My answers** to the sixth pass's fifteen calls are in `docs/FINDINGS.md` ▸ Seventh pass, in my words. In short:
+yes to every recommendation; the last episode's meaning "The source goes on past the anime"; the empty point
+"Nothing stored: continue at the next chapter"; Next chapter "The episode finished its last chapter: start the
+next one"; the case past chapters an earlier episode adapted is "Next new chapter" ("Past adapted chapters" was
+withdrawn by the session: it also reads as chapters adapted in the past), its note still "previously adapted".
+
+### Landed: Outlaw Star's source status (2026-12-15)
+
+| Step | When (UTC) | Read back |
+|---|---|---|
+| The merge of the entry (`4149ebfa`), the full gate | 08:5x | exit 0; browser suite 34 passed, 2 skipped; `50b8bef4` |
+| The five bundles rebuilt, the system census, the gate | 09:03 | all five changed; lib hash `713940df7e33…` current in every bundle; `70909dd8` |
+| The census of the live data, before | 09:06 | 2,469 lines; `ruling_violation` 2 (Outlaw Star's stored `publishing` against its ruling; Detective Conan 1223) |
+| The healer's dry run | 09:06 | `outlaw-star: stored 'publishing' → ruled 'discontinued'`; 1 ruled, 1 would change, 0 refused, 0 missing |
+| Deploy of the five functions | 09:06:41 | each ACTIVE, updated 09:06:41; clear of 09:20 |
+| `heal-source-status` | 09:07:09 | 1 ruled, 1 changed (`ingest_runs` 4179); a second dry run: 0 would change; the row reads `discontinued` |
+| One real run (`invoke_edge_refresh('refresh-mu')`) | 09:07:20 | `ingest_runs` 4180: ok, a batch of 0 |
+| The census of the live data, after | 09:10 | 2,468 lines; the difference is Outlaw Star's violation line gone (2 → 1, the total 11 → 10) and its place in the `no_source` listing; nothing else |
+| Push of `main` | 09:1x | `70909dd8` on `origin/main` |
+
+**One stored value changed:** `series.manga_status` of `outlaw-star`, `publishing` → `discontinued`.
+
+### Also landed, no deploy
+
+- `.env.production` tracked (`84e4368d`, my yes on call 15): the two public browser values. The key's role claim
+  reads `anon`; the built site already carries it. With `.env` set aside: build, `fields:check` and the browser
+  suite pass (34 passed, 2 skipped). A builder's brief needs no env line from here on
+- Removed on my yes (call 13), each read first as holding nothing `main` lacks: the worktrees `agent-a2718e06…`
+  and `agent-aa687dff…` with their branches; `rm79-entry` here and on GitHub; `rm79-outlaw-star` on GitHub
+
+### The six stale statuses: the cause (a worker, 30 calls, 0.10 M tokens; kept in `s2c/F14/`)
+
+Read by the session at its source, and it stands: `scripts/ingest/lib/anilist-refresh.ts#resolveInputsOf` sends a
+series with no filler-list page, or with more than one ranged component, down the `volatile` path;
+`resolve.ts#refreshStitchedVolatile` writes episodes, dates, status and scores and never `manga_status`, then
+`stampResolved` marks its components resolved, so the refresh sees no debt again. The stitched branch of
+`resolveSeries` does the same. Only the full resolve, `chain.ts#aggregate` and `rekeySeries` (event scripts) store
+the status.
+
+| series | stored | staged head | would store |
+|---|---|---|---|
+| witch-watch | publishing | FINISHED | finished |
+| the-summer-hikaru-died | publishing | FINISHED | finished |
+| sakamoto-days | publishing | FINISHED | finished |
+| seraph-of-the-end-vampire-reign | publishing | FINISHED | finished |
+| in-the-clear-moonlit-dusk | publishing | FINISHED | finished |
+| high-school-of-the-dead | publishing | CANCELLED | finished today; discontinued once the map reads it so |
+
+- Five of the six also store no chapter total where the staged manga has one (270, 160, 284, 45, 163); four store
+  no volume total. Not built: listed for me (Seventh pass)
+- Five staged manga nodes read CANCELLED; one is a series' attached manga (High School of the Dead). The other
+  four are ALTERNATIVE edges of light-novel series that store `none`, which no writer picks
+- The map change moves no row by itself: nothing on a schedule writes the status for a series on this path
+- Could not be shown: what staging said in September (it keeps the latest payload only)
+
+### The card: three builders from `70909dd8` (launched 09:1x UTC)
+
+- **Depth:** standard for S and R (code every session runs; a new table), light for L (words in a registry)
+- **Lineup:** three builders, each in its own worktree; a blind read of S and R before either merge; the session
+  runs every dry run and applies every migration
+- **Budgets:** L 70 calls, S 140, R 160; about 1.1 million agent tokens in all
+- **Files:** L `scripts/ingest/lib/labels/`, the baseline, `docs/labels.md`; S `lib/resolve.ts`,
+  `lib/rulings/source-kinds.ts`, `lib/chain.ts`, `lib/ledger/`, `audit-ui-truth.ts`, `heal-source-status.ts`; R a
+  new migration, new lib files, a new script, `docs/architecture.md`. S and R both add a line to `docs/runbook.md`
+  and `rosters.ts`: merged one after the other
+- **Stops:** nothing merges red; no stored value moves before I see its dry run
+
+**Builder L, the continue point's words** (one move of the baseline to `2026-12-15-continue`, by
+`scripts/restructure/labels-baseline-2026-12-15-continue.ts`):
+
+| # | before | after |
+|---|---|---|
+| E1 | "Mid-chapter" | "Partially adapted" (the meaning unchanged) |
+| E2 | "After the finale: The anime is over, and the source goes on from here" | "Last episode: The source goes on past the anime" |
+| E3 | "Skipped chapter", in use | retired (0 rows) |
+| E4 | "Hand-set and frozen: no healer may overwrite it. Not counted yet" | "Hand-set and frozen: no healer may overwrite it" |
+| E5 | no record | "Manga fully adapted: The anime reached the source's last chapter and left none out", agreed, not stored |
+| E6 | "Out of order" only as a part of an episode | also a value of the series' Chapters question, between Mapped and Loosely mapped: "Over half its mapped episodes go back in the source: no continue point on its rows", agreed, not stored |
+| E7 | an empty point: "No continue point on that position" | "Nothing stored: continue at the next chapter" |
+| E8 | Next chapter: "The episode ended on a chapter's last page" | "The episode finished its last chapter: start the next one" |
+| E9 | no record | "Next new chapter: The next chapters were adapted earlier: start at the first one that was not"; the stored word `walk` lands on three values: Next chapter ("The point is the chapter after the episode's last", 728), Next new chapter ("The point is further on, past chapters an earlier episode adapted", 215), Partially adapted ("The point is the episode's last chapter", 3) |
+| E10 | Discontinued's stored word: "On no series today: only a ruling stores it", 0 | "Stored by a ruling, or where AniList marks the source cancelled", 1 |
+
+The meanings of E5 and E6, E6's place, E9's three notes and E10's note are the session's drafts: mine to see
+before the merge. No screen is changed; a string under `src/` that still says an old word is listed, not changed.
+
+**Builder S, the source status kept fresh** (through `/add-rule`): `MANGA_STATUS_MAP` reads CANCELLED as
+`discontinued`, `T22` and `T32` amended; one shared function gives a standing row's status from the staged head
+(the lookup `rekeySeries` does), and `refreshStitchedVolatile` and the stitched branch of `resolveSeries` write
+through it before they stamp; a stored manga id not on the head's edges leaves the stored value alone (`P6`); a
+census class for a stored status staging contradicts, and a listing for the missing totals; `heal-source-status`
+gains the derived case with a dry run. Ruled out: the totals' writer, any ruling entry, the anime's own status map.
+
+**Builder R, RM78's steps 1 and 2:** `supabase/migrations/20261215100000_episode_chapters.sql` (only adds; the
+design note's columns, checks held to lib constants by a test, the same read policy as `chapter_anchors`); a pure
+converter of the plain entries (a bare chapter is a row, a range a row a chapter; a list is converted only when
+every entry gives a readable span, so `seq` is final; worded entries left out and counted); the script
+`convert-episode-chapters.ts` with a dry run. **Decided by the session, mine to reverse with the dry run:** a
+chapter two consecutive episodes both list plainly is Partially adapted on both, worked out (today's reading); two
+episodes apart are left out for step 3. Ruled out: the labels registry (L is moving it), any reader of the table.
