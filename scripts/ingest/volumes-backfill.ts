@@ -18,6 +18,8 @@ import { findChapterPages, fetchWikitext, parseVolumes, boundariesWithDrops, typ
 import { contentHash } from './lib/hash';
 import { db, selectAll, startRun, finishRun, fileFlagOnce } from './lib/db';
 import { toRuledChapter } from './lib/rulings/chapter-spaces';
+import { isSourceClosed } from './lib/rulings/source-kinds';
+import { trimBoundsToTotal } from './lib/volumes';
 import { boundariesBesideHeld, closeLastWikiVolume, fileFlagByCondition } from './lib/anchors';
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
@@ -45,7 +47,7 @@ async function main() {
     }>('series', 'id, title, anilist_id, manga_anilist_id, popularity, total_chapters, manga_status', (q) =>
       q.not('manga_anilist_id', 'is', null).order('popularity', { ascending: false }),
     );
-    const targets = new Map<number, { title: string; candidates: string[]; totalChapters: number | null; finished: boolean; seriesId: string }>();
+    const targets = new Map<number, { title: string; candidates: string[]; totalChapters: number | null; closed: boolean; seriesId: string }>();
     for (const s of series) {
       if (targets.has(s.manga_anilist_id!)) continue;
       // an explicit id list overrides the anchored-only default (healing a
@@ -62,7 +64,7 @@ async function main() {
         )?.node;
         if (mangaNode?.title.romaji) candidates.unshift(mangaNode.title.romaji);
       }
-      targets.set(s.manga_anilist_id!, { title: s.title, candidates, totalChapters: s.total_chapters, finished: s.manga_status === 'finished', seriesId: s.id });
+      targets.set(s.manga_anilist_id!, { title: s.title, candidates, totalChapters: s.total_chapters, closed: isSourceClosed(s.manga_status), seriesId: s.id }); // T32: finished or discontinued, the count final
     }
     console.log(`[wiki] ${targets.size} manga targets`);
 
@@ -143,18 +145,11 @@ async function main() {
           actions.push(`${t.title}: ${parsedBounds.dropped.length} non-increasing volume start(s) dropped — flagged`);
         }
         let bounds = parsedBounds.boundaries.filter((b) => b.chapterStart < 5000);
-        // finished manga with a known total: rows past the total belong to a
-        // sequel/other series sharing the page — trim, clamp the last end
-        let trimmed = 0;
-        if (t.totalChapters && t.finished) {
-          const keep = bounds.filter((b) => b.chapterStart <= t.totalChapters!);
-          trimmed = bounds.length - keep.length;
-          if (keep.length) {
-            const last = keep[keep.length - 1];
-            if (last.chapterEnd == null || last.chapterEnd > t.totalChapters) last.chapterEnd = t.totalChapters;
-          }
-          bounds = keep;
-        }
+        // a closed manga (finished or discontinued, T32) with a known total: rows past the total belong to a
+        // sequel/other series sharing the page — trim, clamp the last end (lib/volumes.ts#trimBoundsToTotal)
+        const cut = trimBoundsToTotal(bounds, t.totalChapters, t.closed);
+        const trimmed = cut.trimmed;
+        bounds = cut.bounds;
         if (bounds.length < 2) {
           await fileFlagOnce(runId, `manga:${mangaId}`, 'wikipedia', 'parse_integrity', {
             title: t.title,

@@ -71,6 +71,16 @@ export const CENSUS_CLASS_KINDS: Record<string, CensusClassKind> = {
   // T22 / T25: a series with a source whose status is not read yet shows "Not read yet" (RM58 call W7, Sean
   // 2026-12-14): a known state, not a fault, until a pull reads the status (RM73): a listing
   series_without_source_status: 'listing',
+  // G61 (2026-12-15): a stored source status its own staging contradicts. The writers' lookup and heal-source-status hold
+  // it at zero, as names_origins_drift (stored ≠ derived from staging) and ruling_violation (stored ≠ the map) are held:
+  // a violation. Its neighbor, a chapter or volume total the next run would change: the stitched paths and the healer
+  // fill the totals since my yes of 2026-12-15, so it lists what the next run will write and reads 0 after a heal; a
+  // listing, since the totals are not yet held at zero by every writer (stitch.ts composes them its own way)
+  source_status_drift: 'violation', source_totals_drift: 'listing',
+  // G61: a row whose source status the lookup cannot tell (its manga off its head's staged edges, or its head not
+  // staged) waits on a person — a restage, a re-resolve or a ruling of the link — as series_without_source_kind (the
+  // fail-closed null) and adoption_held do: a queue
+  source_status_untold: 'queue',
   // C2 / A44 (amended 2026-12-13; RM58 wave 4b): rows the continue rules cannot settle from the data we hold, listed so
   // the series is mapped or the row is ruled through the data cycle (RM74); nothing moves on them: listings
   positionless_unexplained: 'listing', continue_behind_unmapped: 'listing', jump_across_unmapped: 'listing', second_showing_unexplained: 'listing',

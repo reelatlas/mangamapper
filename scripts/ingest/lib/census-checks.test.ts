@@ -5,7 +5,7 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { anchorNotesRepeated, asteriskPendingTargets, boundariesBeyondTotal, continueBehindUnmapped, jumpsAcrossUnmapped, openFlagGroups, openFlagLine, positionlessUnexplained, secondShowingsUnexplained, tableVolumeMismatch, unmappedStretches, type BoundaryRow, type MangaSeries } from './census-checks';
+import { anchorNotesRepeated, asteriskPendingTargets, boundariesBeyondTotal, lockSourceBlock, continueBehindUnmapped, jumpsAcrossUnmapped, openFlagGroups, openFlagLine, positionlessUnexplained, secondShowingsUnexplained, tableVolumeMismatch, unmappedStretches, type BoundaryRow, type MangaSeries } from './census-checks';
 import { buildCoverage, type CoverageAnchor } from './coverage';
 import { CENSUS_CLASS_KINDS } from './census-kinds';
 
@@ -176,3 +176,24 @@ describe('the continue listings (RM58 wave 4b, 2026-12-13)', () => {
     }
   });
 });
+
+describe('a discontinued source is closed, as a finished one is (T32, 2026-12-15)', () => {
+  const beside = (status: string) => new Map<number, MangaSeries[]>([[7, [{ id: 'made-up-series', total_chapters: 194, manga_status: status }]]]);
+  it('boundariesBeyondTotal lists a row past the total of a discontinued source beside a finished one, never a publishing or hiatus one', () => {
+    const past = [row({ volume: 17, chapter_start: 195, chapter_end: 206 })];
+    for (const s of ['finished', 'discontinued']) expect(boundariesBeyondTotal(past, beside(s))).toEqual(['manga 7 (made-up-series) total 194: v17:195-206']);
+    for (const s of ['publishing', 'hiatus', 'none']) expect(boundariesBeyondTotal(past, beside(s))).toEqual([]);
+  });
+  it('the LOCK check passes a discontinued source beside a finished one, and names any other', () => {
+    expect(lockSourceBlock({ manga_status: 'finished' }, true)).toBeNull();
+    expect(lockSourceBlock({ manga_status: 'discontinued' }, true)).toBeNull();
+    expect(lockSourceBlock({ manga_status: 'publishing' }, true)).toBe('source publishing');
+    expect(lockSourceBlock({ manga_status: 'hiatus' }, true)).toBe('source hiatus');
+    expect(lockSourceBlock({ manga_status: 'publishing' }, false)).toBeNull();
+  });
+  it('the census reads the LOCK condition from the shared check', () => {
+    expect(AUDIT).toMatch(/lockSourceBlock\(row, instrument\)/);
+    expect(AUDIT).not.toMatch(/manga_status !== 'finished'/);
+  });
+});
+

@@ -39,17 +39,11 @@ export const searchTextFor = (parts: (string | null | undefined)[], synonyms: st
 // Source-scope enforcement (DESIGN_SYSTEM §6): curated series_scopes rows
 // override manga-wide totals with the entry's OWN range. Applied by every
 // writer AND runnable standalone (scopes-apply) after curated edits.
-export async function applyScope(
-  seriesId: string,
-  fields: {
-    total_volumes: number | null;
-    total_chapters: number | null;
-    manga_start_volume: number | null;
-    manga_start_chapter: number | null;
-  },
-) {
-  // keyed by the entry's series.id since 2026-09-03 (an AFL-less entry can own a scope — the Ranking of Kings side series)
-  const { data: scope } = await db.from('series_scopes').select('*').eq('series_id', seriesId).maybeSingle();
+export type ScopeRow = { start_volume?: number | null; end_volume?: number | null; start_chapter?: number | null; end_chapter?: number | null };
+type ScopeFields = { total_volumes: number | null; total_chapters: number | null; manga_start_volume: number | null; manga_start_chapter: number | null };
+
+/** applyScope's pure part: a scope's own range wins field by field, a field it leaves empty falls through */
+export function scopeFields(scope: ScopeRow | null | undefined, fields: ScopeFields): ScopeFields {
   if (!scope) return fields;
   return {
     total_volumes: scope.end_volume ?? fields.total_volumes,
@@ -57,6 +51,41 @@ export async function applyScope(
     manga_start_volume: scope.start_volume ?? fields.manga_start_volume,
     manga_start_chapter: scope.start_chapter ?? fields.manga_start_chapter,
   };
+}
+
+/** the series' scope row, keyed by the entry's series.id since 2026-09-03 (an AFL-less entry can own a scope — the Ranking of Kings side series) */
+export async function readScope(seriesId: string): Promise<ScopeRow | null> {
+  // a failed read is not "no scope": the caller would store the manga-wide total over a scoped one and stamp it, so it
+  // throws as the reads beside it do, the series write is refused and nothing is stamped (the refresh retries next run)
+  const { data: scope, error } = await db.from('series_scopes').select('*').eq('series_id', seriesId).maybeSingle();
+  if (error) throw new Error(`readScope (${seriesId}): ${error.message}`);
+  return scope ?? null;
+}
+
+export async function applyScope(seriesId: string, fields: ScopeFields) {
+  return scopeFields(await readScope(seriesId), fields);
+}
+
+export type StagedTotals = { total_chapters: number | null; total_volumes: number | null };
+type TotalsNode = { id: number; chapters?: number | null; volumes?: number | null };
+
+/**
+ * G61: the chapter and volume totals the full resolve would store for a standing row: the node its manga_anilist_id names
+ * on the head's staged edges (stagedMangaNode, the lookup of the source status), its chapters and volumes through the
+ * scope and then the ruled chapter space, field by field, exactly as resolveSeries composes them. undefined = cannot
+ * tell (the stored id is off the edges, or the head is not staged).
+ */
+export function stagedTotals(
+  seriesId: string,
+  mangaAnilistId: number | null | undefined,
+  head: { relations?: { edges?: { node: TotalsNode }[] | null } | null } | null | undefined,
+  scope: ScopeRow | null | undefined,
+): StagedTotals | undefined {
+  const node = stagedMangaNode(mangaAnilistId, head);
+  if (node === undefined) return undefined;
+  const scoped = scopeFields(scope, { total_volumes: node?.volumes ?? null, total_chapters: node?.chapters ?? null, manga_start_volume: null, manga_start_chapter: null });
+  const ruled = ruledChapterSpace(seriesId, scoped); // N35: a ruled chapter space wins
+  return { total_chapters: ruled.total_chapters, total_volumes: ruled.total_volumes };
 }
 
 // Volatile-field refresh for STITCHED series (the daily AniList sweep):
@@ -72,7 +101,7 @@ export { EXTRAS_ADOPTED } from './rulings/extras-adopted';
 export { AIR_DATE_OVERRIDES } from './rulings/air-dates';
 import { AIR_DATE_OVERRIDES } from './rulings/air-dates';
 import { EPISODE_TITLE_OVERRIDES } from './rulings/episode-titles';
-import { aflAnimeCanonStanding, deriveSourceKind, mangaStatusFor, seriesHasSource } from './rulings/source-kinds';
+import { aflAnimeCanonStanding, deriveSourceKind, mangaStatusFor, seriesHasSource, sourceStatusWrite, stagedMangaNode } from './rulings/source-kinds';
 import { loadEpisodeTies, sideSourceStanding, type RowTies } from './side-source';
 import { deriveSourceRelation, pickMangaNode } from './rulings/source-relations';
 import { ruledChapterSpace } from './rulings/chapter-spaces';
@@ -222,6 +251,63 @@ export function applyEpisodeFloor(
   if (row.total_episodes != null) row.total_episodes = Math.max(row.total_episodes, epMax);
 }
 
+/** what refreshStitchedVolatile reads for one series: the ranged components' staged media (season order), the row's
+ * head media and stored manga id, and its top episode number */
+export type StitchedVolatileInput = {
+  seriesId: string;
+  media: AniListMedia[];
+  head: AniListMedia | null;
+  mangaAnilistId: number | null;
+  /** the row's stored totals: a null derivation is never written over a number (P6) */
+  stored: StagedTotals;
+  /** the row's source scope (series_scopes), read by readScope */
+  scope: ScopeRow | null;
+  /** the source status map (SOURCE_STATUS_OVERRIDES when not given): a case gives its own */
+  statusOverrides?: Record<string, string>;
+  topEpisode: number;
+  now: string;
+};
+
+/**
+ * The series patch of the volatile refresh, pure (no database): aggregates from the components as staged now, and the
+ * source status and the chapter and volume totals from the head (G61). Before 2026-12-15 this path wrote no manga_status and then stamped resolved, so a
+ * stored status the staging had moved past was never queued again (Witch Watch and five more stored 'publishing' over a
+ * FINISHED or CANCELLED manga, and five of them no totals). Where the lookup cannot tell, the fields are left out, so
+ * the stored values stand (P6).
+ */
+export function stitchedVolatileUpdate(i: StitchedVolatileInput) {
+  const { seriesId, media } = i;
+  const aired = (m: AniListMedia) => (m.nextAiringEpisode ? m.nextAiringEpisode.episode - 1 : m.episodes ?? 0);
+  const statuses = new Set(media.map((m) => m.status));
+  const releasing = media.find((m) => m.status === 'RELEASING');
+  const weightSum = media.reduce((s, m) => s + m.popularity, 0) || 1;
+  const volatile = {
+    aired_episodes: media.reduce((s, m) => s + aired(m), 0),
+    total_episodes: media.every((m) => m.episodes != null) ? media.reduce((s, m) => s + (m.episodes ?? 0), 0) : null,
+  };
+  applyEpisodeFloor(seriesId, volatile, i.topEpisode);
+  applyCommunityCap(seriesId, volatile);
+  const status = statuses.has('RELEASING') ? 'airing' : statuses.has('NOT_YET_RELEASED') ? 'upcoming' : statuses.has('HIATUS') ? 'hiatus' : 'finished';
+  // the WINDOW is volatile too (2026-09-04, the fist-of-the-blue-sky 1987 catch): the head's start, the tail's end when
+  // finished, P6-windowed — before this, a stitched series' dates were written once at stitch time and never re-derived
+  const startDate = fuzzyDate(media[0].startDate);
+  const endDate = status === 'finished' ? windowedEnd(startDate, fuzzyDate(media[media.length - 1].endDate)) : null;
+  return {
+    ...volatile,
+    start_date: startDate,
+    end_date: endDate,
+    status,
+    next_airing_at: releasing?.nextAiringEpisode
+      ? new Date(releasing.nextAiringEpisode.airingAt * 1000).toISOString()
+      : null,
+    popularity: Math.max(...media.map((m) => m.popularity)),
+    average_score: Math.round(media.reduce((s, m) => s + (m.averageScore ?? 0) * m.popularity, 0) / weightSum) || null,
+    trending: Math.max(...media.map((m) => m.trending ?? 0)) || null,
+    ...standingSourceWrite(seriesId, { manga_anilist_id: i.mangaAnilistId, ...i.stored }, i.head, i.scope, i.statusOverrides), // G61: the status and the totals, before the stamp, or the stamp hides the debt
+    updated_at: i.now,
+  };
+}
+
 export async function refreshStitchedVolatile(seriesId: string) {
   // order-only components (null episode range — Kizu movies, Psycho-Pass
   // films) hold watch-order positions and NEVER count toward aired/totals
@@ -229,50 +315,78 @@ export async function refreshStitchedVolatile(seriesId: string) {
     q.eq('series_id', seriesId).not('episode_start', 'is', null).order('season_order'),
   );
   if (!comps.length) return;
+  const { data: row, error: eRow } = await db.from('series').select('anilist_id, manga_anilist_id, total_chapters, total_volumes').eq('id', seriesId).maybeSingle();
+  if (eRow) throw new Error(`refreshStitchedVolatile read (${seriesId}): ${eRow.message}`);
+  if (!row) return;
   const media: AniListMedia[] = [];
   for (const c of comps) {
     const { data } = await db.from('ingest_anilist_media').select('raw').eq('anilist_id', c.anilist_id).maybeSingle();
     if (data) media.push(data.raw as AniListMedia);
   }
   if (!media.length) return;
-  const aired = (m: AniListMedia) => (m.nextAiringEpisode ? m.nextAiringEpisode.episode - 1 : m.episodes ?? 0);
-  const statuses = new Set(media.map((m) => m.status));
-  const releasing = media.find((m) => m.status === 'RELEASING');
-  const weightSum = media.reduce((s, m) => s + m.popularity, 0) || 1;
+  // G61: the head is the row's anilist_id. aggregate stores head.id there and picks the manga from head.relations.edges
+  // (resolveSeries: the AFL page's media, whose id it stores), so the head's staged edges are the ones that hold the
+  // node manga_anilist_id names. It is usually the first ranged component; read from staging when it is not.
+  let head: AniListMedia | null = media.find((m) => m.id === row.anilist_id) ?? null;
+  if (!head && row.anilist_id != null) {
+    const { data } = await db.from('ingest_anilist_media').select('raw').eq('anilist_id', row.anilist_id).maybeSingle();
+    head = (data?.raw as AniListMedia | undefined) ?? null;
+  }
   const { data: topEp } = await db
     .from('episodes')
     .select('number')
     .eq('series_id', seriesId)
     .order('number', { ascending: false })
     .limit(1);
-  const volatile = {
-    aired_episodes: media.reduce((s, m) => s + aired(m), 0),
-    total_episodes: media.every((m) => m.episodes != null) ? media.reduce((s, m) => s + (m.episodes ?? 0), 0) : null,
-  };
-  applyEpisodeFloor(seriesId, volatile, topEp?.[0]?.number ?? 0);
-  applyCommunityCap(seriesId, volatile);
-  const status = statuses.has('RELEASING') ? 'airing' : statuses.has('NOT_YET_RELEASED') ? 'upcoming' : statuses.has('HIATUS') ? 'hiatus' : 'finished';
-  // the WINDOW is volatile too (2026-09-04, the fist-of-the-blue-sky 1987 catch): the head's start, the tail's end when
-  // finished, P6-windowed — before this, a stitched series' dates were written once at stitch time and never re-derived
-  const startDate = fuzzyDate(media[0].startDate);
-  const endDate = status === 'finished' ? windowedEnd(startDate, fuzzyDate(media[media.length - 1].endDate)) : null;
-  await db
+  const { error } = await db
     .from('series')
-    .update({
-      ...volatile,
-      start_date: startDate,
-      end_date: endDate,
-      status,
-      next_airing_at: releasing?.nextAiringEpisode
-        ? new Date(releasing.nextAiringEpisode.airingAt * 1000).toISOString()
-        : null,
-      popularity: Math.max(...media.map((m) => m.popularity)),
-      average_score: Math.round(media.reduce((s, m) => s + (m.averageScore ?? 0) * m.popularity, 0) / weightSum) || null,
-      trending: Math.max(...media.map((m) => m.trending ?? 0)) || null,
-      updated_at: new Date().toISOString(),
-    })
+    .update(stitchedVolatileUpdate({ seriesId, media, head, mangaAnilistId: row.manga_anilist_id, stored: { total_chapters: row.total_chapters, total_volumes: row.total_volumes }, scope: await readScope(seriesId), topEpisode: topEp?.[0]?.number ?? 0, now: new Date().toISOString() }))
     .eq('id', seriesId);
+  if (error) throw new Error(`refreshStitchedVolatile write (${seriesId}): ${error.message}`);
   await stampResolved(comps.map((c) => c.anilist_id)); // G58: the volatile fields were derived from these components as staged now
+}
+
+/** G61: the totals patch a refresh writer spreads. A field carries the derived total when it is a number, or null when
+ * the stored value is empty too; a null is never written over a stored number (P6), and nothing at all where the lookup
+ * cannot tell. manga_start_volume and manga_start_chapter are never touched here */
+export function totalsWrite(stored: StagedTotals, derived: StagedTotals | undefined): Partial<StagedTotals> {
+  if (!derived) return {};
+  const out: Partial<StagedTotals> = {};
+  for (const f of ['total_chapters', 'total_volumes'] as const) {
+    if (derived[f] != null) out[f] = derived[f];
+    else if (stored[f] == null) out[f] = null;
+  }
+  return out;
+}
+
+export type StandingRow = { manga_anilist_id: number | null } & StagedTotals;
+type StagedHead = { relations?: { edges?: { node: TotalsNode & { status?: string | null } }[] | null } | null } | null | undefined;
+
+/** G61, the one patch of a writer that keeps a row's manga (refreshStitchedVolatile, the stitched branch of resolveSeries,
+ * heal-source-status): the source status and the two totals the full resolve would store, read from the row's head */
+export const standingSourceWrite = (seriesId: string, row: StandingRow, head: StagedHead, scope: ScopeRow | null | undefined, statusOverrides?: Record<string, string>) => ({
+  ...sourceStatusWrite(seriesId, row.manga_anilist_id, head, statusOverrides),
+  ...totalsWrite(row, stagedTotals(seriesId, row.manga_anilist_id, head, scope)),
+});
+
+export type StagedTotalsRow = { id: string; anilist_id: number | null } & StandingRow;
+export type StagedTotalsDrift = { id: string; field: 'total_chapters' | 'total_volumes'; stored: number | null; staged: number | null };
+
+/** G61: every stored total the writer's patch (totalsWrite) would change — what heal-source-status prints and writes and
+ * source_totals_drift lists, each field judged on its own */
+export function stagedTotalsDrift(
+  rows: StagedTotalsRow[],
+  headOf: (anilistId: number | null) => StagedHead,
+  scopeOf: (seriesId: string) => ScopeRow | null | undefined,
+): StagedTotalsDrift[] {
+  const out: StagedTotalsDrift[] = [];
+  for (const r of rows) {
+    const patch = totalsWrite(r, stagedTotals(r.id, r.manga_anilist_id, headOf(r.anilist_id), scopeOf(r.id)));
+    for (const field of ['total_chapters', 'total_volumes'] as const) {
+      if (field in patch && patch[field] !== (r[field] ?? null)) out.push({ id: r.id, field, stored: r[field] ?? null, staged: patch[field] ?? null });
+    }
+  }
+  return out;
 }
 
 // The identity registry (data-pipeline.md): external ids map INTO our id.
@@ -451,7 +565,7 @@ export async function stageAniList(media: AniListMedia): Promise<StageOutcome> {
  */
 export async function stampResolved(ids: number[]): Promise<void> {
   if (!ids.length) return;
-  const rows = await selectAll<{ anilist_id: number; content_hash: string | null }>('ingest_anilist_media', 'anilist_id, content_hash', (q) => q.in('anilist_id', ids));
+  const rows = await selectAll<{ anilist_id: number; content_hash: string | null }>('ingest_anilist_media', 'anilist_id, content_hash', (q) => q.in('anilist_id', ids).order('anilist_id')); // P32: a paged walk is ordered
   const now = new Date().toISOString();
   for (const r of rows) {
     const { error } = await db.from('ingest_anilist_media').update({ resolved_hash: r.content_hash, resolved_at: now }).eq('anilist_id', r.anilist_id);
@@ -537,7 +651,7 @@ export async function resolveSeries(runId: number, slug: string): Promise<{ epis
   // A STITCHED series (multiple components) is owned by the stitcher — a
   // plain resolve would collapse it back to one season. Refresh only the
   // episode rows (AFL's data) and leave the aggregate to the next stitch run.
-  const { data: existing } = await db.from('series').select('id, source_type').eq('afl_slug', slug).maybeSingle();
+  const { data: existing } = await db.from('series').select('id, source_type, anilist_id, manga_anilist_id, total_chapters, total_volumes').eq('afl_slug', slug).maybeSingle();
   if (existing) {
     const { count: compCount } = await db
       .from('series_components')
@@ -575,7 +689,20 @@ export async function resolveSeries(runId: number, slug: string): Promise<{ epis
       const ourPageMax = stitchedRows.reduce((m, e) => Math.max(m, e.number), 0);
       const srcMax = translatedMax(existing.id, page.episodes, 'afl', SOURCE_NUMBERING_SHIFTS);
       await syncMintedRows(existing.id, stitchedRows, 'afl', Math.max(ourPageMax, srcMax));
-      await db.from('series').update({ updated_at: new Date().toISOString() }).eq('id', existing.id);
+      // G61: the source status and the totals from the row's head (its anilist_id: the media aggregate picked the manga
+      // from, whose staged edges hold the node manga_anilist_id names), before the stamp; the AFL page's media when it is
+      // the head
+      let stitchedHead: AniListMedia | null = existing.anilist_id === media.id ? media : null;
+      if (!stitchedHead && existing.anilist_id != null) {
+        const { data: h, error: eh } = await db.from('ingest_anilist_media').select('raw').eq('anilist_id', existing.anilist_id).maybeSingle();
+        if (eh) throw new Error(`resolve read head (${slug}): ${eh.message}`);
+        stitchedHead = (h?.raw as AniListMedia | undefined) ?? null;
+      }
+      const { error: eu } = await db
+        .from('series')
+        .update({ ...standingSourceWrite(existing.id, existing, stitchedHead, await readScope(existing.id)), updated_at: new Date().toISOString() })
+        .eq('id', existing.id);
+      if (eu) throw new Error(`series update (${slug}): ${eu.message}`);
       await stampResolved([map.anilist_id]); // G58: the rows were derived from the head as staged now
       return { episodes: stitchedRows.length, flagged: false };
     }

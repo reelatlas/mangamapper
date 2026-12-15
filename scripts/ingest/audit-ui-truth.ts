@@ -12,7 +12,7 @@
 //   npx tsx --env-file=.env.ingest scripts/ingest/audit-ui-truth.ts
 
 import { selectAll } from './lib/db';
-import { anchorNotesRepeated, boundariesBeyondTotal, openFlagGroups, openFlagLine, tableVolumeMismatch, type MangaSeries } from './lib/census-checks';
+import { anchorNotesRepeated, boundariesBeyondTotal, lockSourceBlock, openFlagGroups, openFlagLine, tableVolumeMismatch, type MangaSeries } from './lib/census-checks';
 import { censusKindLines, censusKindMark, censusKindSummary } from './lib/census-kinds';
 import { anchorsOnNoncanonRows, continueSourceWithoutKind, originalWithSourceStatus, seriesWithoutSourceStatus } from './lib/census-map';
 import { columns as labelColumns } from './lib/labels';
@@ -42,12 +42,12 @@ import { ANCHOR_SUPPRESSED } from './lib/rulings/anchor-suppressed';
 import { deriveFormat } from './lib/format';
 import { LOCKED } from './lib/rulings/permanence';
 import { ENTRIES as TYPE_RULINGS } from './lib/rulings/episode-types';
-import { deriveSourceKind, seriesHasInstrument, seriesHasSource, SOURCE_TYPE_OVERRIDES, sourceStatusDrift } from './lib/rulings/source-kinds';
+import { deriveSourceKind, seriesHasInstrument, seriesHasSource, SOURCE_TYPE_OVERRIDES, sourceStatusDrift, stagedSourceStatusDrift, untoldLine } from './lib/rulings/source-kinds';
 import { deriveSourceRelation, isParallelSeries, MANGA_LINK_OVERRIDES } from './lib/rulings/source-relations';
 import { arcOfEpisode, arcsPartitionProblems, RULED_ARCS } from './lib/rulings/arcs';
 import { correspondenceCoverage, correspondenceProblem, type Alignment } from './lib/rulings/correspondence';
 import { CHAPTER_SPACE_OVERRIDES } from './lib/rulings/chapter-spaces';
-import { pickManga } from './lib/resolve';
+import { pickManga, stagedTotalsDrift, type ScopeRow } from './lib/resolve';
 import { annotationProblem } from './lib/annotations';
 import { loadAllEpisodeTies, sideSourceStandingProblem } from './lib/side-source';
 import { REVIEWED_NUMBERED_SPECIALS } from './lib/rulings/reviewed-specials';
@@ -127,7 +127,7 @@ async function main() {
     title_incomplete: [], airdate_incomplete: [], airdate_regression: [], airdate_withheld: [], episode_date_off_window: [], asterisk_unreviewed: [],
     fractional_unmodeled: [], annotation_invalid: [], annotation_retired_standing: [], afl_anime_canon_unruled: [], format_missing: [], episode_without_component: [], watch_order_kind_missing: [],
     permanence_candidate: [], permanence_violation: [], series_without_franchise: [], identity_registry_gap: [], adoption_held: [], series_staged: [], series_deleted_unruled: [], mixed_fragment_only: [], run_stuck: [], unverified_share: [], sliver_only_anchor: [], chain_source_unmapped: [], side_source_on_chain: [], source_work_unlabelled: [], grid_unminted: [], type_source_disagreement: [], type_default_unclassified: [], side_source_unadopted: [],
-    series_without_source_kind: [], original_with_source_status: [], series_without_source_status: [], names_origins_drift: [], no_source: [], no_instrument: [], ok_full: [], ok_no_volume: [], ok_loose: [], ok_parallel: [],
+    series_without_source_kind: [], original_with_source_status: [], series_without_source_status: [], source_status_drift: [], source_status_untold: [], source_totals_drift: [], names_origins_drift: [], no_source: [], no_instrument: [], ok_full: [], ok_no_volume: [], ok_loose: [], ok_parallel: [],
     source_relation_missing: [], parallel_has_anchor: [], arcs_not_partition: [], arc_row_conflict: [], correspondence_invalid: [], correspondence_incomplete: [],
     pending_airing_no_anchor: [], pending_finished_no_totals: [], pending_no_canon: [],
     flags_open: [],
@@ -400,6 +400,19 @@ async function main() {
     for (const d of status.drift) classes.ruling_violation.push(`${d.id}: manga_status '${d.stored}' ≠ ruled '${d.ruled}' (RM79, T22) — run heal-source-status`);
     for (const d of status.refused) classes.ruling_violation.push(`${d.id}: ruled source status '${d.ruled}' is outside the vocabulary (T22) — the gate refuses every write of the series`);
     for (const id of status.missing) classes.ruling_violation.push(`${id}: a ruled source status (SOURCE_STATUS_OVERRIDES) on a series no row holds (RM79)`);
+    // G61 (2026-12-15): a stored source status the staging contradicts — the manga the row names, on its head's staged
+    // edges, read through the one lookup the writers share. Only the series the map does not hold: a ruled one off its
+    // ruling is ruling_violation's line above (one fault, one list). A row the lookup cannot tell is named in its own
+    // queue, never guessed (P5, P6)
+    const headOf = (id: number | null) => (id == null ? undefined : rawBy.get(id));
+    const fromStaging = stagedSourceStatusDrift(series, headOf);
+    for (const d of fromStaging.drift) classes.source_status_drift.push(`${d.id}: manga_status stored '${d.stored}' ≠ staged '${d.staged}' (G61) — run heal-source-status`);
+    for (const u of fromStaging.untold) classes.source_status_untold.push(`${untoldLine(u)} (G61) — restage its head, or re-resolve its manga link`);
+    // G61, a listing: every series whose chapter or volume total differs from what the patch totalsWrite gives
+    // (lib/resolve.ts#stagedTotalsDrift, each field through the scope and the ruled chapter space), the change the next
+    // run of the stitched paths or heal-source-status writes; it reads 0 after a heal
+    const scopes = new Map((await selectAll<ScopeRow & { series_id: string }>('series_scopes', '*', (q) => q.order('series_id'))).map((r) => [r.series_id, r]));
+    for (const t of stagedTotalsDrift(series, headOf, (id) => scopes.get(id))) classes.source_totals_drift.push(`${t.id}: ${t.field} stored '${t.stored}' → staged '${t.staged}' (G61) — run heal-source-status`);
   }
   // T29 format axis (T4.4, 2026-08-26): every row's format must equal the
   // derivation (component kind + FORMAT_OVERRIDES) — a disagreement is a
@@ -1237,7 +1250,7 @@ async function main() {
         classes.afl_page_stale.push(`${stale.length} active AFL page(s) not fetched for more than 8 days (oldest ${oldest}; ${activeSlugs.size} active) — the hourly rotation is not advancing (G9 / G47; lib/resolve.ts#touchAflFetched) or a backlog is draining at 20 an hour`);
       }
     }
-    const OPEN_CLASSES = ['integrity_eps_beyond_total', 'integrity_total_beyond_eps', 'integrity_double_claimed', 'integrity_degenerate_span', 'special_numbered_unreviewed', 'anchor_gap_research', 'frontier_tail_null', 'anchor_nonmonotonic', 'anchor_start_offtrend', 'anchor_volume_mismatch', 'row_minted_by_missing', 'source_relation_missing', 'parallel_has_anchor', 'arcs_not_partition', 'arc_row_conflict', 'correspondence_invalid', 'correspondence_incomplete', 'anchor_beyond_chapter_space', 'anchor_beyond_display_total', 'anchor_fractional_chapter', 'anchor_on_noncanon_row', 'continue_offwalk_healer', 'continue_offwalk_curated', 'continue_provenance_missing', 'continue_source_without_kind', 'boundaries_degenerate', 'boundaries_wrong_page', 'boundaries_beyond_total', 'ruling_violation', 'repair_on_derivation_tier', 'mu_pin_unverified', 'rearranged_zone_unanchored', 'title_incomplete', 'airdate_incomplete', 'airdate_regression', 'airdate_withheld', 'asterisk_unreviewed', 'fractional_unmodeled', 'annotation_invalid', 'afl_anime_canon_unruled', 'format_missing', 'episode_without_component', 'watch_order_kind_missing', 'series_without_source_kind', 'original_with_source_status', 'names_origins_drift', 'pending_airing_no_anchor', 'pending_finished_no_totals', 'pending_no_canon', 'identity_registry_gap', 'adoption_held'];
+    const OPEN_CLASSES = ['integrity_eps_beyond_total', 'integrity_total_beyond_eps', 'integrity_double_claimed', 'integrity_degenerate_span', 'special_numbered_unreviewed', 'anchor_gap_research', 'frontier_tail_null', 'anchor_nonmonotonic', 'anchor_start_offtrend', 'anchor_volume_mismatch', 'row_minted_by_missing', 'source_relation_missing', 'parallel_has_anchor', 'arcs_not_partition', 'arc_row_conflict', 'correspondence_invalid', 'correspondence_incomplete', 'anchor_beyond_chapter_space', 'anchor_beyond_display_total', 'anchor_fractional_chapter', 'anchor_on_noncanon_row', 'continue_offwalk_healer', 'continue_offwalk_curated', 'continue_provenance_missing', 'continue_source_without_kind', 'boundaries_degenerate', 'boundaries_wrong_page', 'boundaries_beyond_total', 'ruling_violation', 'repair_on_derivation_tier', 'mu_pin_unverified', 'rearranged_zone_unanchored', 'title_incomplete', 'airdate_incomplete', 'airdate_regression', 'airdate_withheld', 'asterisk_unreviewed', 'fractional_unmodeled', 'annotation_invalid', 'afl_anime_canon_unruled', 'format_missing', 'episode_without_component', 'watch_order_kind_missing', 'series_without_source_kind', 'original_with_source_status', 'source_status_drift', 'names_origins_drift', 'pending_airing_no_anchor', 'pending_finished_no_totals', 'pending_no_canon', 'identity_registry_gap', 'adoption_held'];
     const openBy = new Map<string, Set<string>>();
     const ids = new Set(series.map((s: any) => s.id));
     for (const c of OPEN_CLASSES) for (const line of classes[c] ?? []) {
@@ -1253,7 +1266,8 @@ async function main() {
       if (row.status !== 'finished') return `anime ${row.status}`;
       if (!row.source_type || row.source_type === 'other') return `source kind ${row.source_type} (a ruling is pending, T25)`;
       const instrument = !noMap.has(row.id);
-      if (instrument && row.manga_status !== 'finished') return `source ${row.manga_status}`;
+      const sourceBlock = lockSourceBlock(row, instrument); // T32: a closed source, finished or discontinued
+      if (sourceBlock) return sourceBlock;
       if (instrument && !full.has(row.id)) return 'mapping not full';
       if (instrument && !researched.has(row.id)) return 'no research/manual-tier anchor';
       const open = openBy.get(row.id);

@@ -2,7 +2,9 @@
 // applyContinua) with no database (RM58 lane B round 2). It answers the query chains those writers use, keeps each
 // table's primary key, and can be told to fail one operation on one table. selectAll here refuses a walk with no
 // order, the way a paged walk past 1,000 rows needs one to neither skip nor double a row (P32). No clock: rows carry
-// what the case gives them.
+// what the case gives them. A select returns only the columns it names (`*`, or no list, returns all; a list with an
+// embedded relation or an alias, which this stand-in does not model, returns all too), a named column a row lacks as
+// null, as the database does, so a writer that forgets a column in its select reads null, not the seeded value.
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type Row = Record<string, any>;
 type Op = 'select' | 'insert' | 'upsert' | 'update' | 'delete';
@@ -50,10 +52,18 @@ class FakeQuery implements PromiseLike<{ data: any; error: { message: string } |
   private payload: Row[] = [];
   private patch: Row = {};
   private ignoreDuplicates = false;
+  private columns: string[] | null = null;
   ordered = false;
   constructor(private fake: FakeDb, private table: string) {}
 
-  select() { return this; }
+  select(cols?: string) {
+    const list = cols?.split(',').map((c) => c.trim()).filter(Boolean) ?? [];
+    this.columns = !list.length || list.includes('*') || list.some((c) => /[():]/.test(c)) ? null : list;
+    return this;
+  }
+  private project(r: Row): Row {
+    return this.columns ? Object.fromEntries(this.columns.map((c) => [c, r[c] ?? null])) : r;
+  }
   insert(rows: Row | Row[]) { this.op = 'insert'; this.payload = ([] as Row[]).concat(rows); return this; }
   upsert(rows: Row | Row[], opts?: { ignoreDuplicates?: boolean }) { this.op = 'upsert'; this.payload = ([] as Row[]).concat(rows); this.ignoreDuplicates = !!opts?.ignoreDuplicates; return this; }
   update(patch: Row) { this.op = 'update'; this.patch = patch; return this; }
@@ -83,6 +93,7 @@ class FakeQuery implements PromiseLike<{ data: any; error: { message: string } |
       const count = out.length;
       if (this.span) out = out.slice(this.span[0], this.span[1] + 1);
       if (this.lim != null) out = out.slice(0, this.lim);
+      out = out.map((r) => this.project(r));
       if (this.single) return out.length > 1 ? { data: null, error: { message: 'more than one row' } } : { data: out[0] ?? null, error: null };
       return { data: out, error: null, count };
     }
@@ -110,8 +121,8 @@ class FakeQuery implements PromiseLike<{ data: any; error: { message: string } |
 export function fakeDbModule(fake: () => FakeDb) {
   return {
     get db() { return fake(); },
-    selectAll: async (table: string, _select: string, apply?: (q: any) => any) => {
-      let q: any = fake().from(table).select();
+    selectAll: async (table: string, select: string, apply?: (q: any) => any) => {
+      let q: any = fake().from(table).select(select);
       if (apply) q = apply(q);
       if (!q.ordered) throw new Error(`selectAll(${table}): a walk with no order can skip or double a row past one page`);
       const { data, error } = await q;

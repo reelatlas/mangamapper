@@ -411,3 +411,12 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 - What I do now: a brief points at the note's section for a rule and does not say the rule again, and it carries no figure a check has not returned yet.
 
 **Promoted:** `docs/restructure/2026-12-12-rm58/wave4b.md` ▸ "Stage 2b, as it ran, the second half" ("What the briefs got wrong, this half"); the kit's `skills/orchestrate/briefs.md` ("A brief names the fact wanted, never where it is remembered to live or what it is remembered to be": the same rule, this run added to its origin).
+
+### 2026-12-15: A refresh path that marks a series resolved without writing every field its hash covers
+
+- Six series stored 'publishing' while the manga staged for them read FINISHED or CANCELLED. The AniList refresh sends a series with no AFL page, or with more than one ranged component, to `refreshStitchedVolatile`, which wrote the episodes, dates, status and metrics, never the source status, and then stamped the components resolved; the stitched branch of `resolveSeries` did the same. The stamp says "derived from staging as it is now", so the refresh saw no debt and never queued the series again: the stale value was hidden by the very mark meant to expose it. The same path also stamped after a failed write, which it now refuses.
+- What I do now: a path that stamps resolved writes every field the hash covers that it owns, or leaves the field to a writer that does and says so; a field it keeps (the manga attached) is read again from staging through the one lookup the other writers share, and a stored value staging contradicts is a census class with a healer. The chapter and volume totals have the same gap on the same path, listed by the census and left for my decision.
+
+**Promoted:** `G61` in `scripts/ingest/lib/ledger/g.ts` (the rule, its writers and its census class); `docs/runbook.md` ▸ "1. The freshness map" (the AniList row); `docs/architecture.md` (the writers of the source status, beside the field tiers).
+
+**Since then:** 2026-12-15, the same day: I said yes to the same fix filling the totals, after its own dry run. The two stitched paths now write them through one patch with the status (`lib/resolve.ts#standingSourceWrite`), and the healer prints them apart, `--status-only` leaving them out (`G61` amended).

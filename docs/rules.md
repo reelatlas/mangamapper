@@ -193,7 +193,7 @@
 - `I47` A tag routes; only research or a ruling asserts the fact — aka `a tag routes, research asserts`, `the source tag is a routing hint`, `relation type is a routing hint`, `sources are evidence never truth`, `the owner-instrument edge counts`, `E15`, `the second root`
 - `I48` Short-form spin-offs are related works, never series — aka `the shorts gate`, `short-form route`, `chibi shorts`, `short-form spin-off`, `a shorts spin-off is an extra`, `TV_SHORT spin-off`, `five-minute ONA`, `isShortForm`, `related_work_short_unlisted`, `SHORT_FORM_MAX_MINUTES`
 
-**G — Gates & freshness (sources)** (50)
+**G — Gates & freshness (sources)** (51)
 - `G1` The flag rule: nothing suspicious auto-applies — aka `flag rule`, `the flag rule`, `the confirm queue`, `nothing suspicious ever auto-applies`
 - `G3` Recurring conditions flag once; only Sean dismisses — aka `fileFlagOnce`, `once-per-open-kind`
 - `G4` Permanent conditions leave the open queue *(planned)* — aka `dismissed_permanent`, `permanent-flag disposition`, `A-8`
@@ -244,6 +244,7 @@
 - `G58` Budgeted edges: structural hash, deferral, closed run row — aka `budgeted edge`, `structural hash`, `volatile fields`, `edge wall clock`, `run_stuck`, `deferred not skipped`, `the refresh-anilist lesson`, `aniListHash`, `time budget`, `resolved_hash`, `resolve debt`, `anilist_resolve_debt`, `airing-first queue`, `refreshAniList`, `stampResolved`, `the catch-up`, `the airing writer fix`
 - `G59` The mint rule: who creates the grid when AFL has nothing — aka `the mint rule`, `who mints the grid`, `grid minting`, `ruled wiki page`, `WIKI_PAGES`, `MINTED_GRIDS`, `manual grid`, `grid_unminted`, `AFL has nothing`, `wiki writer dry run`, `family-offset carry`, `companion-table guard`, `the finder searches every variant`, `titleCased`, `extractMainArticles`, `season sub-articles`
 - `G60` Rankings are a reader: a ranked queue, never authority — aka `rankings`, `the rankings reader`, `AniList rankings`, `ingest_anilist_rankings`, `seed_candidate`, `the seed queue`, `seed engine`, `product fit`, `productFitScore`, `the score`, `refresh-discovery`, `the fifth bundle`, `weekly discovery`, `LISTS`, `snapshotRankings`, `seedCandidates`, `manga-first`, `popularity is a sort key`, `rank is a sort key`, `top 500`
+- `G61` A resolved stamp covers the source status and the totals — aka `stored source status follows staging`, `source status on every refresh path`, `stagedSourceStatus`, `sourceStatusWrite`, `stitchedVolatileUpdate`, `the volatile path writes the source status`, `a stamp hides a field it did not write`, `source_status_drift`, `source_status_untold`, `source_totals_drift`, `the totals writer`, `standingSourceWrite`, `--status-only`
 
 **V — Volumes & boundaries** (11)
 - `V1` Monotonic starts, or the row is not data — aka `monotonic-start gate`, `MONOTONIC-START rule`, `monotonic boundaries`, `monotonic starts`, `Sailor Moon v3 report`, `Sailor Moon "v3: chs 10-3"`
@@ -1403,16 +1404,16 @@ AniList's ADAPTATION edge is directionless. A source=ORIGINAL anime never claims
 
 ### T22 · manga_status vocabulary and the 'anime_only' homonym
 
-series.manga_status maps the attached publication's AniList status — RELEASING → publishing, FINISHED → finished, HIATUS → hiatus, NOT_YET_RELEASED → publishing, CANCELLED → finished, unknown → publishing — and is 'none' when no source publication is attached (T4.1, 2026-08-26: the 'anime_only' homonym is retired; 'none' = 'no source publication to compare against'). The vocabulary lives in lib/rulings/source-kinds.ts (MANGA_STATUS_VALUES; AniList's word read by MANGA_STATUS_MAP / mangaStatusOf), and both writers store it through mangaStatusFor, which holds a ruled status over AniList's (T32); no AniList status maps to 'discontinued'. hasSource / hasInstrument derive from the SOURCE KIND alone (T25), never from manga_status; manga_status only says whether the attached publication is still running.
+series.manga_status maps the attached publication's AniList status — RELEASING → publishing, FINISHED → finished, HIATUS → hiatus, NOT_YET_RELEASED → publishing, CANCELLED → discontinued, unknown → publishing — and is 'none' when no source publication is attached (T4.1, 2026-08-26: the 'anime_only' homonym is retired; 'none' = 'no source publication to compare against'). The vocabulary lives in lib/rulings/source-kinds.ts (MANGA_STATUS_VALUES; AniList's word read by MANGA_STATUS_MAP / mangaStatusOf), and every writer stores it through mangaStatusFor, which holds a ruled status over AniList's (T32): resolveSeries on its full path, chain.ts#aggregate and heal-source-status's ruled case directly, and the paths that keep a row's manga (refreshStitchedVolatile, the stitched branch of resolveSeries, rekeySeries, and heal-source-status's derived case) through the shared lookup stagedSourceStatus (G61). hasSource / hasInstrument derive from the SOURCE KIND alone (T25), never from manga_status; manga_status only says whether the attached publication is still running.
 
-*Why:* The homonym is T4.0 D-12 (renamed in the same session as the badge strings). chain.ts#aggregate's inline map lacks CANCELLED → finished (DRIFT-LIST §C). The hasSource predicate is inlined in buildMapping and both audits (census bucket no_source, not an outcome check) and — with manga_status dropped — in AnimeCard/usePositionLookup: a series with source_type manga but manga_status anime_only renders differently in card and mapping (DRIFT-LIST §C 'hasSource').
+*Why:* The homonym is T4.0 D-12 (renamed in the same session as the badge strings). chain.ts#aggregate's inline map had no entry for AniList's CANCELLED, which the shared map then read as finished (DRIFT-LIST §C; it reads discontinued since my yes of 2026-12-15). The hasSource predicate is inlined in buildMapping and both audits (census bucket no_source, not an outcome check) and — with manga_status dropped — in AnimeCard/usePositionLookup: a series with source_type manga but manga_status anime_only renders differently in card and mapping (DRIFT-LIST §C 'hasSource').
 
 - ruled session 2026-08-22 (lib/resolve.ts MANGA_STATUS_MAP / resolveSeries; assemble.ts buildMapping hasSource)
 - layer **both**
 - enforced: [lib/rulings/source-kinds.ts#mangaStatusOf](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/rulings/source-kinds.ts#MANGA_STATUS_VALUES](../scripts/ingest/lib/rulings/source-kinds.ts) · [supabase/migrations/20261214120000_manga_status_discontinued.sql](../supabase/migrations/20261214120000_manga_status_discontinued.sql) · [lib/resolve.ts#resolveSeries](../scripts/ingest/lib/resolve.ts) · [lib/chain.ts#aggregate](../scripts/ingest/lib/chain.ts) · [supabase/migrations/20260826000000_source_kinds.sql](../supabase/migrations/20260826000000_source_kinds.sql)
 - **audit: none — automation backlog**
 - aliases: manga_status vocabulary, MANGA_STATUS_MAP, manga_status 'anime_only', hasSource, anime_only homonym
-- retired wording (P38): “(MANGA_STATUS_MAP / mangaStatusOf) and both writers call it”
+- retired wording (P38): “(MANGA_STATUS_MAP / mangaStatusOf) and both writers call it” · “CANCELLED → finished” · “no AniList status maps to 'discontinued'” · “both writers store it through mangaStatusFor” · “rekeySeries, heal-source-status) through the shared lookup”
 - see: T19, T20, T21, T17, T32
 
 ### T23 · Format is orthogonal to canon standing
@@ -1546,16 +1547,17 @@ A series whose source has no instrument to map — a studio original, a visual n
 
 ### T32 · Discontinued: a source that stopped without an ending
 
-A source that stopped without an ending is Discontinued (stored 'discontinued'), never Finished and never on Hiatus: its author or publisher said it is over, or nothing has come out in ten years. No AniList status maps to it (T22's MANGA_STATUS_MAP is unchanged), so it is stored only by a ruling: SOURCE_STATUS_OVERRIDES in lib/rulings/source-kinds.ts holds a series' source status, any value of the vocabulary, where its outside record is wrong, each entry with its reason. Every writer stores manga_status through mangaStatusFor, which holds the ruling over AniList's word and fails closed on a ruled value outside the vocabulary (the series' write is refused, never defaulted); heal-source-status asserts the map over standing rows; a stored status that is not the map's is a ruling_violation. The ten-year line is not yet read by a script: no stored column holds a date for a source's latest chapter, so a series it would move is listed by research, for my eye, before it moves (P6).
+A source that stopped without an ending is Discontinued (stored 'discontinued'), never Finished and never on Hiatus: its author or publisher said it is over, or nothing has come out in ten years. AniList's CANCELLED maps to it (T22); a series whose outside record is wrong is held by a ruling: SOURCE_STATUS_OVERRIDES in lib/rulings/source-kinds.ts holds a series' source status, any value of the vocabulary, where its outside record is wrong, each entry with its reason. Every writer stores manga_status through mangaStatusFor, which holds the ruling over AniList's word and fails closed on a ruled value outside the vocabulary (the series' write is refused, never defaulted); heal-source-status asserts the map over standing rows; a stored status that is not the map's is a ruling_violation. A Discontinued source is closed, its chapter count final, exactly as a Finished one is: the lock check, the boundary checks and the volumes backfill read lib/rulings/source-kinds.ts#isSourceClosed, never a comparison with 'finished' alone. The ten-year line is not yet read by a script: no stored column holds a date for a source's latest chapter, so a series it would move is listed by research, for my eye, before it moves (P6).
 
 *Why:* Sean 2026-12-14, on Outlaw Star: 'for outlaw star its been what 20+ years? isnt it finished or?' and 'i think discontinued works better'. The research (docs/restructure/2026-12-12-rm58/outlaw-star-status-2026-12-14.json) found its manga ran 1996 to 1999 in Ultra Jump, 21 chapters, 3 volumes, four chapters never collected and no ending drawn; the Japanese sources call it 休載 (hiatus), never 完結 (concluded), and nothing has come out in 27 years. AniList 37438 reads RELEASING, an unfilled record (no end date, no counts), and the AniList refresh would write it back, so the value must be held at the manual tier (P8). The ten-year line also catches long official hiatuses (NANA): each is listed for my eye before it moves.
 
 - ruled Sean 2026-12-14 (docs/PLAN.md RM79; docs/restructure/2026-12-12-rm58/wave4b.md (Stage 2b, piece C))
 - layer **writer**
-- enforced: [lib/rulings/source-kinds.ts#SOURCE_STATUS_OVERRIDES](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/rulings/source-kinds.ts#mangaStatusFor](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/rulings/source-kinds.ts#sourceStatusDrift](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/resolve.ts#resolveSeries](../scripts/ingest/lib/resolve.ts) · [lib/chain.ts#aggregate](../scripts/ingest/lib/chain.ts) · [lib/chain.ts#rekeySeries](../scripts/ingest/lib/chain.ts) · [heal-source-status.ts](../scripts/ingest/heal-source-status.ts) · [lib/mu-frontier.ts#muStatusConflict](../scripts/ingest/lib/mu-frontier.ts) · [audit-ui-truth.ts#ruling_violation](../scripts/ingest/audit-ui-truth.ts) · [lib/labels/series.ts#discontinued](../scripts/ingest/lib/labels/series.ts) · [supabase/migrations/20261214120000_manga_status_discontinued.sql](../supabase/migrations/20261214120000_manga_status_discontinued.sql)
+- enforced: [lib/rulings/source-kinds.ts#SOURCE_STATUS_OVERRIDES](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/rulings/source-kinds.ts#mangaStatusFor](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/rulings/source-kinds.ts#sourceStatusDrift](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/resolve.ts#resolveSeries](../scripts/ingest/lib/resolve.ts) · [lib/chain.ts#aggregate](../scripts/ingest/lib/chain.ts) · [lib/chain.ts#rekeySeries](../scripts/ingest/lib/chain.ts) · [heal-source-status.ts](../scripts/ingest/heal-source-status.ts) · [lib/mu-frontier.ts#muStatusConflict](../scripts/ingest/lib/mu-frontier.ts) · [lib/rulings/source-kinds.ts#isSourceClosed](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/census-checks.ts#lockSourceBlock](../scripts/ingest/lib/census-checks.ts) · [lib/census-checks.ts#boundariesBeyondTotal](../scripts/ingest/lib/census-checks.ts) · [lib/volumes.ts#trimBoundsToTotal](../scripts/ingest/lib/volumes.ts) · [audit-ui-truth.ts#ruling_violation](../scripts/ingest/audit-ui-truth.ts) · [lib/labels/series.ts#discontinued](../scripts/ingest/lib/labels/series.ts) · [supabase/migrations/20261214120000_manga_status_discontinued.sql](../supabase/migrations/20261214120000_manga_status_discontinued.sql)
 - audit: `ruling_violation`
 - witnesses: outlaw-star
 - aliases: Discontinued, discontinued, source status Discontinued, stopped without an ending, SOURCE_STATUS_OVERRIDES, ruled source status, mangaStatusFor, heal-source-status, the ten-year line
+- retired wording (P38): “No AniList status maps to it (T22's MANGA_STATUS_MAP is unchanged), so it is stored only by a ruling”
 - see: T22, T25, G41, P8, P6
 
 ## N — Numbering, counts & chapter spaces
@@ -3080,7 +3082,7 @@ Every manga-linked series is an MU staging target — MU applies to ALL series a
 
 ### G41 · Manga-status cross-check flags, never auto-applies
 
-MU's publication status is an independent statement — the explicit completed flag wins, else the FIRST line of the status string (complete → finished, hiatus → hiatus, ongoing → publishing), else completed === false → publishing. Disagreement with our AniList-derived manga_status files a taxonomy_conflict flag for review and NEVER auto-applies; the check is skipped when ours is anime_only or MU has no status.
+MU's publication status is an independent statement — the explicit completed flag wins, else the FIRST line of the status string (complete → finished, hiatus → hiatus, ongoing → publishing), else completed === false → publishing. Disagreement with our AniList-derived manga_status files a taxonomy_conflict flag for review and NEVER auto-applies; the check is skipped when ours is none (no source publication attached) or MU has no status. Where ours is 'discontinued' (AniList's CANCELLED, T22), only MU's publishing is a disagreement, since MU has no word for a stop without an ending; a ruled source status (T32) is not cross-checked.
 
 *Why:* Caught Frieren, Gangsta and Ahiru no Sora hiatuses that AniList lagged; Outlaw Star confirmed complete by Sean 2026-08-24 — the standing example of the rule working.
 
@@ -3090,6 +3092,7 @@ MU's publication status is an independent statement — the explicit completed f
 - **audit: none — automation backlog**
 - witnesses: frieren, gangsta, ahiru-no-sora, outlaw-star
 - aliases: manga-status cross-check, cross-check tier, taxonomy_conflict (MU status)
+- retired wording (P38): “the check is skipped when ours is anime_only”
 - see: G1, G5, G39
 
 ### G42 · MU change detection hashes only the acted-on fields
@@ -3338,6 +3341,21 @@ AniList's ranked lists are a READER of an existing source, never a fifth source 
 - aliases: rankings, the rankings reader, AniList rankings, ingest_anilist_rankings, seed_candidate, the seed queue, seed engine, product fit, productFitScore, the score, refresh-discovery, the fifth bundle, weekly discovery, LISTS, snapshotRankings, seedCandidates, manga-first, popularity is a sort key, rank is a sort key, top 500
 - retired wording (P38): “airing / upcoming novel-sourced, all-time popularity top 500 manga and top 200 novel, trending, and MANGA-FIRST”
 - see: I42, I43, I44, P39, G51, G47, G58, G50, R4, I21, T25, P3
+
+### G61 · A resolved stamp covers the source status and the totals
+
+A series' stored source status (series.manga_status) is what mangaStatusFor gives for the manga node staged for it, on every path that marks the series resolved, and its chapter and volume totals (total_chapters, total_volumes) are derived from that node on every such path. The full resolve and aggregate pick the node and write the totals as each did before: resolveSeries writes all four fields (both totals and both start fields) from its own pick through applyScope then ruledChapterSpace, and aggregate writes the totals through ruledChapterSpace and sets the start fields empty. A path that keeps the row's manga reads it again as the node on the head's staged relation edges (the row's anilist_id) whose id is the row's manga_anilist_id, before it stamps: refreshStitchedVolatile and the stitched branch of resolveSeries through lib/resolve.ts#standingSourceWrite (the status and both totals), rekeySeries through lib/rulings/source-kinds.ts#stagedSourceStatus (the status). A ruled status holds over staging on every path (T32). Where the stored manga id is not on the head's edges, or the head is not staged, the lookup cannot tell: the two stitched paths and heal-source-status leave the stored values as they are, and rekeySeries refuses the row whole (it throws, so nothing is written). On the two stitched paths and in heal-source-status the totals are the node's chapters and volumes through scopeFields (applyScope's pure part) then ruledChapterSpace, field by field; a total the node does not hold is never written over a stored number, and manga_start_volume and manga_start_chapter are never touched (P6). A stored status that staging contradicts is a violation (source_status_drift), a row the lookup cannot tell a queue (source_status_untold), a total the writer would change a listing (source_totals_drift); heal-source-status repairs the status and the totals apart (--status-only leaves the totals out), its dry run read first.
+
+*Why:* 2026-12-15: six series stored 'publishing' while the manga staged for them read FINISHED or CANCELLED (Witch Watch, The Summer Hikaru Died, High School of the Dead, Sakamoto Days, Seraph of the End, In the Clear Moonlit Dusk). lib/anilist-refresh.ts#resolveInputsOf sends a series with no AFL page, or more than one ranged component, to refreshStitchedVolatile, which wrote the aired and total episodes, dates, status and metrics and never manga_status, then stamped the components resolved (G58), so the refresh saw no debt and never queued the series again; the stitched branch of resolveSeries did the same. The chapter and volume totals had the same gap (five of the six stored none where staging held them); I said yes the same day to the same fix filling them, after its own dry run.
+
+- ruled session 2026-12-15 (the session's brief for builder S, 2026-12-15 (the rule's words; CANCELLED -> discontinued on my yes of the same day))
+- layer **writer**
+- enforced: [lib/rulings/source-kinds.ts#stagedSourceStatus](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/rulings/source-kinds.ts#stagedMangaNode](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/rulings/source-kinds.ts#sourceStatusWrite](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/resolve.ts#stitchedVolatileUpdate](../scripts/ingest/lib/resolve.ts) · [lib/resolve.ts#refreshStitchedVolatile](../scripts/ingest/lib/resolve.ts) · [lib/resolve.ts#resolveSeries](../scripts/ingest/lib/resolve.ts) · [lib/chain.ts#rekeySeries](../scripts/ingest/lib/chain.ts) · [lib/rulings/source-kinds.ts#stagedSourceStatusDrift](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/resolve.ts#stagedTotals](../scripts/ingest/lib/resolve.ts) · [lib/resolve.ts#stagedTotalsDrift](../scripts/ingest/lib/resolve.ts) · [lib/resolve.ts#totalsWrite](../scripts/ingest/lib/resolve.ts) · [lib/resolve.ts#standingSourceWrite](../scripts/ingest/lib/resolve.ts) · [lib/resolve.ts#scopeFields](../scripts/ingest/lib/resolve.ts) · [heal-source-status.ts](../scripts/ingest/heal-source-status.ts) · [lib/source-status-heal.ts#healSourceStatus](../scripts/ingest/lib/source-status-heal.ts) · [audit-ui-truth.ts#source_status_untold](../scripts/ingest/audit-ui-truth.ts) · [audit-ui-truth.ts#source_status_drift](../scripts/ingest/audit-ui-truth.ts) · [audit-ui-truth.ts#source_totals_drift](../scripts/ingest/audit-ui-truth.ts)
+- audit: `source_status_drift`, `source_status_untold`, `source_totals_drift`
+- witnesses: Witch Watch, The Summer Hikaru Died, High School of the Dead, Sakamoto Days, Seraph of the End, In the Clear Moonlit Dusk (2026-12-15: stored publishing over a FINISHED or CANCELLED manga), scripts/ingest/lib/resolve-volatile.test.ts
+- aliases: stored source status follows staging, source status on every refresh path, stagedSourceStatus, sourceStatusWrite, stitchedVolatileUpdate, the volatile path writes the source status, a stamp hides a field it did not write, source_status_drift, source_status_untold, source_totals_drift, the totals writer, standingSourceWrite, --status-only
+- retired wording (P38): “the stored value is left alone, never a default written over it” · “are what the full resolve would store from that node (its chapters and volumes through applyScope's pure part, scopeFields, then ruledChapterSpace, field by field), on every path that marks the series resolved”
+- see: G58, T22, T32, P6, P2, P5
 
 ## V — Volumes & boundaries
 
@@ -4413,6 +4431,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 
 ## Alias index
 
+- --status-only → `G61`
 - * Filler marker → `T16`
 - /add-rule → `P31`
 - /discover → `I42`
@@ -4432,6 +4451,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - a roster run stops at the first failure → `P42`
 - a shorts spin-off is an extra → `I48`
 - a skip is a fact on the row → `C2`
+- a stamp hides a field it did not write → `G61`
 - a tag routes, research asserts → `I47`
 - a wave is the unit of loss → `P12`
 - a writer deletes only rows it minted → `G57`
@@ -5556,6 +5576,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - source relation → `I40`
 - source spaces → `N12`
 - source status Discontinued → `T32`
+- source status on every refresh path → `G61`
 - source suppressions → `G26`
 - source typing → `T20`
 - SOURCE_CHAINS → `I41`
@@ -5566,7 +5587,10 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - source_relation → `I40`
 - source_relation_missing → `I40`
 - SOURCE_RELATION_OVERRIDES → `I40`
+- source_status_drift → `G61`
 - SOURCE_STATUS_OVERRIDES → `T32`
+- source_status_untold → `G61`
+- source_totals_drift → `G61`
 - source_type derivation → `T20`
 - source_type vocabulary → `T20`
 - SOURCE_TYPE_OVERRIDES → `T25`
@@ -5576,6 +5600,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - source-scope rule → `I36`
 - sources are evidence never truth → `I47`
 - sourceShifts → `N35`
+- sourceStatusWrite → `G61`
 - sourceType → `T20`
 - span override → `I39`
 - sparse guard → `G12`
@@ -5586,6 +5611,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - staged → `P39`
 - staged on seed → `P39`
 - staged series → `P39`
+- stagedSourceStatus → `G61`
 - staging freshness → `G28`
 - staging hashes make re-runs no-ops → `G9`
 - staging is greedy → `G51`
@@ -5597,6 +5623,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - stale-zone healing → `N19`
 - stampResolved → `G58`
 - standing migration → `T27`
+- standingSourceWrite → `G61`
 - START = first chapter animated → `A10`
 - START majority rule → `A11`
 - start reaches back → `A18`
@@ -5608,10 +5635,12 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - stitch finalize gate → `I25`
 - stitch-aware expansion → `I31`
 - stitched-series guard → `I34`
+- stitchedVolatileUpdate → `G61`
 - stitcher ownership → `I34`
 - stolen slug → `I14`
 - stop and list → `A48`
 - stopped without an ending → `T32`
+- stored source status follows staging → `G61`
 - straddled chapter → `C1`
 - strict episode-cell parse → `G20`
 - structural hash → `G58`
@@ -5715,9 +5744,11 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - the three layers → `I45`
 - the timelines model → `T30`
 - the tombstone ledger → `P40`
+- the totals writer → `G61`
 - the umbrella → `I43`
 - the unverified share → `T28`
 - the verifier → `P19`
+- the volatile path writes the source status → `G61`
 - three rosters → `P33`
 - three standings → `T27`
 - three-numbers model → `C8`
@@ -5832,6 +5863,6 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 
 ## Scoreboard
 
-- rules: 296 (live 281, planned 7, superseded 8)
+- rules: 297 (live 282, planned 7, superseded 8)
 - live data rules with no audit class (the automation backlog): 80
-- by layer: writer 152 · display 23 · both 35 · process 86
+- by layer: writer 153 · display 23 · both 35 · process 86

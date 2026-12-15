@@ -312,7 +312,10 @@ export function muPublicationStatus(mu: {
 // flags for review, never auto-applies. Catches both AniList lag on
 // just-finished manga and the null-totals-but-actually-finished gap.
 // RM79 (T32): a series whose source status is ruled (SOURCE_STATUS_OVERRIDES) is not cross-checked — the ruling is the
-// answer, and MU's mapping can never say 'discontinued'. Pure: the flag's payload, or null where there is nothing to file.
+// answer, and MU's mapping can never say 'discontinued'. For the same reason a 'discontinued' read from AniList's CANCELLED
+// (T22, my yes of 2026-12-15) contradicts MU only where MU says the source is still publishing: MU's 'finished' or
+// 'hiatus' is the nearest word it has for a stop without an ending, no conflict. Pure: the flag's payload, or null where
+// there is nothing to file.
 export function muStatusConflict(
   seriesId: string,
   ourStatus: string,
@@ -322,6 +325,7 @@ export function muStatusConflict(
   if (ruledSourceStatus(seriesId, overrides) !== undefined) return null;
   const muStatus = muPublicationStatus(mu);
   if (!muStatus || ourStatus === 'none' || muStatus === ourStatus) return null;
+  if (ourStatus === 'discontinued' && muStatus !== 'publishing') return null;
   return {
     ourMangaStatus: ourStatus,
     muStatus: mu.status,

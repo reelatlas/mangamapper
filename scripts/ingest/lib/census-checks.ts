@@ -3,6 +3,7 @@
 // case can hold what the class counts without a database. The healer heal-asterisk-review.ts reads the same derivation
 // the census's asterisk_unreviewed class reads, so the census's one write could move out of it (RM58 call 12).
 
+import { isSourceClosed } from './rulings/source-kinds';
 import { repeatedSegment } from './note-text';
 import { formatNumbers, rowFacts, SAYS_WHAT_IT_ADAPTS, walkContinue, type CoverageAnchor, type CoverageAnnotation, type CoverageIndex } from './coverage';
 
@@ -25,7 +26,7 @@ export function boundariesBeyondTotal(rows: BoundaryRow[], seriesOfManga: Map<nu
     const ss = seriesOfManga.get(Number(mid)) ?? [];
     if (!ss.length) continue;
     const total = Math.max(...ss.map((x) => x.total_chapters ?? 0));
-    if (!total || !ss.some((x) => x.manga_status === 'finished')) continue;
+    if (!total || !ss.some((x) => isSourceClosed(x.manga_status))) continue; // T32: a closed source (finished or discontinued) has a final count
     const bad = rs.filter((b) => b.chapter_start > total).sort((a, b) => a.volume - b.volume);
     if (!bad.length) continue;
     const tag = source === 'wikipedia' ? '' : ` [${source}]`;
@@ -156,3 +157,8 @@ export function secondShowingsUnexplained(seriesId: string, index: CoverageIndex
   }
   return out;
 }
+
+/** the LOCK check's source condition (P25): a series with an instrument locks only once its source is closed, its count
+ * final (T32: finished or discontinued); the reason it cannot, else null */
+export const lockSourceBlock = (row: { manga_status: string | null }, instrument: boolean): string | null =>
+  instrument && !isSourceClosed(row.manga_status) ? `source ${row.manga_status}` : null;

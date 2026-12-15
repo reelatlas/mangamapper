@@ -231,15 +231,22 @@ export const MANGA_STATUS_MAP: Record<string, string> = {
   FINISHED: 'finished',
   HIATUS: 'hiatus',
   NOT_YET_RELEASED: 'publishing',
-  CANCELLED: 'finished',
+  CANCELLED: 'discontinued', // my yes of 2026-12-15: a publication AniList calls cancelled stopped without an ending (T32)
 };
 // RM79 (my word of 2026-12-14): 'discontinued' is a source that stopped without
 // an ending (its author or publisher said it is over, or nothing has come out in
-// ten years). No AniList status maps to it: MANGA_STATUS_MAP is unchanged, so only
-// a ruling can store it (supabase/migrations/20261214120000_manga_status_discontinued.sql).
+// ten years). AniList's CANCELLED maps to it (T22, my yes of 2026-12-15); a series
+// whose outside record is wrong is held by a ruling, SOURCE_STATUS_OVERRIDES below
+// (supabase/migrations/20261214120000_manga_status_discontinued.sql).
 export const MANGA_STATUS_VALUES = ['publishing', 'finished', 'hiatus', 'discontinued', 'none'] as const;
 export type MangaStatusValue = (typeof MANGA_STATUS_VALUES)[number];
 export const isMangaStatus = (v: unknown): v is MangaStatusValue => typeof v === 'string' && (MANGA_STATUS_VALUES as readonly string[]).includes(v);
+/** The source is closed: no more chapters are coming, its chapter count final. True for 'finished' and 'discontinued'
+ * (my word of 2026-12-15: "I agree with your call on discontinued"), false for every other word. The one predicate the
+ * lock check, the boundary checks and the volumes backfill read where they ask "is the count final" (T32, P2); a place
+ * that means "ended with an ending" compares with 'finished' itself and says so */
+export const isSourceClosed = (status: string | null | undefined): boolean => status === 'finished' || status === 'discontinued';
+
 /** AniList's word for the attached publication, read through MANGA_STATUS_MAP. Not a writer's call: the writers store
  * mangaStatusFor, which holds a ruled status over this (RM79) */
 export const mangaStatusOf = (node: { status?: string | null } | null | undefined): string =>
@@ -293,6 +300,83 @@ export const mangaStatusFor = (
   if (!isMangaStatus(ruled)) throw new Error(outsideVocabulary(seriesId!, ruled));
   return ruled;
 };
+
+// ---- G61 (2026-12-15): the source status of a STANDING row, read again from staging. A writer that refreshes a row
+// without re-picking its manga (refreshStitchedVolatile, the stitched branch of resolveSeries, rekeySeries) finds the
+// node the row already names: the one on the head's staged relation edges whose id is the row's manga_anilist_id, the
+// edges aggregate and resolveSeries picked it from. One copy, read by the writers, the healer and the census (P2).
+
+type StagedEdges<N> = { relations?: { edges?: { node: N }[] | null } | null };
+
+/** the node a stored manga id names on the head's staged edges: null when the row attaches no manga, undefined when the
+ * id is not on the edges or the head is not staged (cannot tell) */
+export function stagedMangaNode<N extends { id: number }>(mangaAnilistId: number | null | undefined, head: StagedEdges<N> | null | undefined): N | null | undefined {
+  if (mangaAnilistId == null) return null;
+  return head?.relations?.edges?.find((e) => e.node.id === mangaAnilistId)?.node ?? undefined;
+}
+
+/**
+ * What mangaStatusFor gives for a standing row, keyed by the id the row is stored under: a ruled status first (it holds
+ * over staging on every path, RM79), else AniList's word for the node the row's manga_anilist_id names on the head's
+ * staged edges, 'none' when no manga is attached. null = cannot tell (the stored id is not on the edges, or the head
+ * is not staged): the caller leaves the stored value alone, never a default written over it (P6). Throws, as the gate
+ * does, on a ruled value outside the vocabulary.
+ */
+export function stagedSourceStatus(
+  seriesId: string,
+  mangaAnilistId: number | null | undefined,
+  head: StagedEdges<{ id: number; status?: string | null }> | null | undefined,
+  overrides: Record<string, string> = SOURCE_STATUS_OVERRIDES,
+): string | null {
+  if (ruledSourceStatus(seriesId, overrides) !== undefined) return mangaStatusFor(seriesId, null, overrides);
+  const node = stagedMangaNode(mangaAnilistId, head);
+  if (node === undefined) return null;
+  return mangaStatusFor(seriesId, node, overrides);
+}
+
+/** the patch a refresh writer spreads into its update: the status from staging, or nothing where it cannot tell (G61) */
+export const sourceStatusWrite = (
+  seriesId: string,
+  mangaAnilistId: number | null | undefined,
+  head: StagedEdges<{ id: number; status?: string | null }> | null | undefined,
+  overrides: Record<string, string> = SOURCE_STATUS_OVERRIDES,
+): { manga_status?: string } => {
+  const told = stagedSourceStatus(seriesId, mangaAnilistId, head, overrides);
+  return told === null ? {} : { manga_status: told };
+};
+
+export type StagedStatusRow = { id: string; anilist_id: number | null; manga_anilist_id: number | null; manga_status: string | null };
+export type StagedStatusDrift = { id: string; stored: string | null; staged: string };
+/** a row the lookup cannot tell: its stored manga id is not on its head's staged edges, or its head is not staged */
+export type StagedStatusUntold = { id: string; why: 'off-edges'; mangaId: number } | { id: string; why: 'unstaged'; headId: number | null };
+type HeadOf = (anilistId: number | null) => StagedEdges<{ id: number; status?: string | null }> | null | undefined;
+
+/** the line a row the lookup cannot tell is named by, in the healer and the census (P5) */
+export const untoldLine = (u: StagedStatusUntold): string =>
+  u.why === 'off-edges' ? `${u.id}: manga ${u.mangaId} is not on its head's staged edges, left as stored` : `${u.id}: head ${u.headId ?? 'none'} not staged, left as stored`;
+
+/** G61: standing rows against staging, what heal-source-status writes and source_status_drift lists. A series the map
+ * holds is never judged here: its ruled case is sourceStatusDrift's, and ruling_violation lists it (one fault, one
+ * list). `drift` is a stored value that is not what stagedSourceStatus gives; `untold` a row it cannot tell, never
+ * written and named by its reason */
+export function stagedSourceStatusDrift(
+  rows: StagedStatusRow[],
+  headOf: HeadOf,
+  overrides: Record<string, string> = SOURCE_STATUS_OVERRIDES,
+): { drift: StagedStatusDrift[]; untold: StagedStatusUntold[] } {
+  const out = { drift: [] as StagedStatusDrift[], untold: [] as StagedStatusUntold[] };
+  for (const r of rows) {
+    if (ruledSourceStatus(r.id, overrides) !== undefined) continue;
+    const head = headOf(r.anilist_id);
+    const staged = stagedSourceStatus(r.id, r.manga_anilist_id, head, overrides);
+    if (staged === null) {
+      out.untold.push(head ? { id: r.id, why: 'off-edges', mangaId: r.manga_anilist_id as number } : { id: r.id, why: 'unstaged', headId: r.anilist_id });
+      continue;
+    }
+    if ((r.manga_status ?? null) !== staged) out.drift.push({ id: r.id, stored: r.manga_status ?? null, staged });
+  }
+  return out;
+}
 
 export type SourceStatusRow = { id: string; manga_status: string | null };
 export type SourceStatusDrift = { id: string; stored: string | null; ruled: string };
