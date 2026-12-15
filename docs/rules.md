@@ -1403,7 +1403,7 @@ AniList's ADAPTATION edge is directionless. A source=ORIGINAL anime never claims
 
 ### T22 · manga_status vocabulary and the 'anime_only' homonym
 
-series.manga_status maps the attached publication's AniList status — RELEASING → publishing, FINISHED → finished, HIATUS → hiatus, NOT_YET_RELEASED → publishing, CANCELLED → finished, unknown → publishing — and is 'none' when no source publication is attached (T4.1, 2026-08-26: the 'anime_only' homonym is retired; 'none' = 'no source publication to compare against'). The vocabulary lives in lib/rulings/source-kinds.ts (MANGA_STATUS_VALUES; AniList's word read by MANGA_STATUS_MAP / mangaStatusOf), and both writers store it through mangaStatusFor, which holds a ruled status over AniList's (T32); no AniList status maps to 'discontinued'. hasSource / hasInstrument derive from the SOURCE KIND alone (T25), never from manga_status; manga_status only says whether the attached publication is still running.
+series.manga_status maps the attached publication's AniList status — RELEASING → publishing, FINISHED → finished, HIATUS → hiatus, NOT_YET_RELEASED → publishing, CANCELLED → discontinued, unknown → publishing — and is 'none' when no source publication is attached (T4.1, 2026-08-26: the 'anime_only' homonym is retired; 'none' = 'no source publication to compare against'). The vocabulary lives in lib/rulings/source-kinds.ts (MANGA_STATUS_VALUES; AniList's word read by MANGA_STATUS_MAP / mangaStatusOf), and both writers store it through mangaStatusFor, which holds a ruled status over AniList's (T32). hasSource / hasInstrument derive from the SOURCE KIND alone (T25), never from manga_status; manga_status only says whether the attached publication is still running.
 
 *Why:* The homonym is T4.0 D-12 (renamed in the same session as the badge strings). chain.ts#aggregate's inline map lacks CANCELLED → finished (DRIFT-LIST §C). The hasSource predicate is inlined in buildMapping and both audits (census bucket no_source, not an outcome check) and — with manga_status dropped — in AnimeCard/usePositionLookup: a series with source_type manga but manga_status anime_only renders differently in card and mapping (DRIFT-LIST §C 'hasSource').
 
@@ -1412,7 +1412,7 @@ series.manga_status maps the attached publication's AniList status — RELEASING
 - enforced: [lib/rulings/source-kinds.ts#mangaStatusOf](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/rulings/source-kinds.ts#MANGA_STATUS_VALUES](../scripts/ingest/lib/rulings/source-kinds.ts) · [supabase/migrations/20261214120000_manga_status_discontinued.sql](../supabase/migrations/20261214120000_manga_status_discontinued.sql) · [lib/resolve.ts#resolveSeries](../scripts/ingest/lib/resolve.ts) · [lib/chain.ts#aggregate](../scripts/ingest/lib/chain.ts) · [supabase/migrations/20260826000000_source_kinds.sql](../supabase/migrations/20260826000000_source_kinds.sql)
 - **audit: none — automation backlog**
 - aliases: manga_status vocabulary, MANGA_STATUS_MAP, manga_status 'anime_only', hasSource, anime_only homonym
-- retired wording (P38): “(MANGA_STATUS_MAP / mangaStatusOf) and both writers call it”
+- retired wording (P38): “(MANGA_STATUS_MAP / mangaStatusOf) and both writers call it” · “CANCELLED → finished” · “no AniList status maps to 'discontinued'”
 - see: T19, T20, T21, T17, T32
 
 ### T23 · Format is orthogonal to canon standing
@@ -1546,7 +1546,7 @@ A series whose source has no instrument to map — a studio original, a visual n
 
 ### T32 · Discontinued: a source that stopped without an ending
 
-A source that stopped without an ending is Discontinued (stored 'discontinued'), never Finished and never on Hiatus: its author or publisher said it is over, or nothing has come out in ten years. No AniList status maps to it (T22's MANGA_STATUS_MAP is unchanged), so it is stored only by a ruling: SOURCE_STATUS_OVERRIDES in lib/rulings/source-kinds.ts holds a series' source status, any value of the vocabulary, where its outside record is wrong, each entry with its reason. Every writer stores manga_status through mangaStatusFor, which holds the ruling over AniList's word and fails closed on a ruled value outside the vocabulary (the series' write is refused, never defaulted); heal-source-status asserts the map over standing rows; a stored status that is not the map's is a ruling_violation. The ten-year line is not yet read by a script: no stored column holds a date for a source's latest chapter, so a series it would move is listed by research, for my eye, before it moves (P6).
+A source that stopped without an ending is Discontinued (stored 'discontinued'), never Finished and never on Hiatus: its author or publisher said it is over, or nothing has come out in ten years. AniList's CANCELLED maps to it (T22); a series whose outside record is wrong is held by a ruling: SOURCE_STATUS_OVERRIDES in lib/rulings/source-kinds.ts holds a series' source status, any value of the vocabulary, where its outside record is wrong, each entry with its reason. Every writer stores manga_status through mangaStatusFor, which holds the ruling over AniList's word and fails closed on a ruled value outside the vocabulary (the series' write is refused, never defaulted); heal-source-status asserts the map over standing rows; a stored status that is not the map's is a ruling_violation. The ten-year line is not yet read by a script: no stored column holds a date for a source's latest chapter, so a series it would move is listed by research, for my eye, before it moves (P6).
 
 *Why:* Sean 2026-12-14, on Outlaw Star: 'for outlaw star its been what 20+ years? isnt it finished or?' and 'i think discontinued works better'. The research (docs/restructure/2026-12-12-rm58/outlaw-star-status-2026-12-14.json) found its manga ran 1996 to 1999 in Ultra Jump, 21 chapters, 3 volumes, four chapters never collected and no ending drawn; the Japanese sources call it 休載 (hiatus), never 完結 (concluded), and nothing has come out in 27 years. AniList 37438 reads RELEASING, an unfilled record (no end date, no counts), and the AniList refresh would write it back, so the value must be held at the manual tier (P8). The ten-year line also catches long official hiatuses (NANA): each is listed for my eye before it moves.
 
@@ -1556,6 +1556,7 @@ A source that stopped without an ending is Discontinued (stored 'discontinued'),
 - audit: `ruling_violation`
 - witnesses: outlaw-star
 - aliases: Discontinued, discontinued, source status Discontinued, stopped without an ending, SOURCE_STATUS_OVERRIDES, ruled source status, mangaStatusFor, heal-source-status, the ten-year line
+- retired wording (P38): “No AniList status maps to it (T22's MANGA_STATUS_MAP is unchanged), so it is stored only by a ruling”
 - see: T22, T25, G41, P8, P6
 
 ## N — Numbering, counts & chapter spaces

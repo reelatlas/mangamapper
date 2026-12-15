@@ -50,10 +50,10 @@ describe('rekeySeries: the status gate keyed by the stored id (RM79)', () => {
     }
   });
 
-  it("with the map empty, writes AniList's word exactly as before RM79, for every status and no manga", () => {
+  it("with the map empty, writes AniList's word through the map, for every status and no manga (CANCELLED → discontinued, my yes of 2026-12-15)", () => {
     const TODAY: [string | null, string][] = [
       ['RELEASING', 'publishing'], ['FINISHED', 'finished'], ['HIATUS', 'hiatus'], ['NOT_YET_RELEASED', 'publishing'],
-      ['CANCELLED', 'finished'], ['SOMETHING_NEW', 'publishing'], [null, 'publishing'],
+      ['CANCELLED', 'discontinued'], ['SOMETHING_NEW', 'publishing'], [null, 'publishing'],
     ];
     for (const [status, word] of TODAY) {
       for (const [, slug, stored] of PATHS) {

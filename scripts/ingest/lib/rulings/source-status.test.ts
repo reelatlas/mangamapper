@@ -1,5 +1,5 @@
 // RM79 (my word of 2026-12-14): "Discontinued" as a source status. T22's vocabulary, the migration that
-// mirrors it, and the AniList map, which no part of RM79 changes.
+// mirrors it, and the AniList map, where CANCELLED reads 'discontinued' since my yes of 2026-12-15.
 import { readFileSync, readdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
@@ -32,9 +32,10 @@ describe('T22: the source status vocabulary (RM79)', () => {
     expect(newestCheck().sort()).toEqual([...MANGA_STATUS_VALUES].sort());
   });
 
-  it('is never reached from AniList: every AniList status maps as it did before RM79', () => {
-    expect(MANGA_STATUS_MAP).toEqual({ RELEASING: 'publishing', FINISHED: 'finished', HIATUS: 'hiatus', NOT_YET_RELEASED: 'publishing', CANCELLED: 'finished' });
-    for (const s of ['RELEASING', 'FINISHED', 'HIATUS', 'NOT_YET_RELEASED', 'CANCELLED', 'SOMETHING_NEW', null]) {
+  it("is reached from AniList by CANCELLED alone (my yes of 2026-12-15); every other status maps as before", () => {
+    expect(MANGA_STATUS_MAP).toEqual({ RELEASING: 'publishing', FINISHED: 'finished', HIATUS: 'hiatus', NOT_YET_RELEASED: 'publishing', CANCELLED: 'discontinued' });
+    expect(mangaStatusOf({ status: 'CANCELLED' })).toBe('discontinued');
+    for (const s of ['RELEASING', 'FINISHED', 'HIATUS', 'NOT_YET_RELEASED', 'SOMETHING_NEW', null]) {
       expect(mangaStatusOf({ status: s })).not.toBe('discontinued');
     }
     expect(mangaStatusOf(null)).toBe('none');
@@ -42,13 +43,14 @@ describe('T22: the source status vocabulary (RM79)', () => {
 });
 
 // every AniList status a manga node can carry, an unknown one, an empty one, and no node at all: what the code of
-// 3cd13122 (before RM79) wrote for each, pinned as literals
+// 3cd13122 (before RM79) wrote for each, pinned as literals, but CANCELLED, which reads 'discontinued' since my yes of
+// 2026-12-15 (it read 'finished' before)
 const TODAY: [string, { status: string | null } | null, string][] = [
   ['RELEASING', { status: 'RELEASING' }, 'publishing'],
   ['FINISHED', { status: 'FINISHED' }, 'finished'],
   ['HIATUS', { status: 'HIATUS' }, 'hiatus'],
   ['NOT_YET_RELEASED', { status: 'NOT_YET_RELEASED' }, 'publishing'],
-  ['CANCELLED', { status: 'CANCELLED' }, 'finished'],
+  ['CANCELLED', { status: 'CANCELLED' }, 'discontinued'],
   ['an unknown status', { status: 'SOMETHING_NEW' }, 'publishing'],
   ['a null status', { status: null }, 'publishing'],
   ['no node', null, 'none'],
@@ -64,7 +66,7 @@ const SCANNED = [...walk(resolve(process.cwd(), 'scripts/ingest')), ...walk(reso
 const rel = (f: string) => f.slice(process.cwd().length + 1);
 
 describe('the gate: mangaStatusFor (RM79, P2)', () => {
-  it.each(TODAY)('writes for %s what the code wrote before RM79, for every series the map does not hold', (_name, node, word) => {
+  it.each(TODAY)('writes for %s the word of the map, for every series the map does not hold', (_name, node, word) => {
     for (const id of [...SERIES, null, undefined]) {
       expect(mangaStatusFor(id, node, {}), `${id} (empty map)`).toBe(word);
       if (id == null || !Object.prototype.hasOwnProperty.call(SOURCE_STATUS_OVERRIDES, id)) expect(mangaStatusFor(id, node), `${id}`).toBe(word);
