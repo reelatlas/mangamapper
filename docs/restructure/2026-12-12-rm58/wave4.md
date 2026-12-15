@@ -72,7 +72,8 @@ session's window from 30% to about 45%.
    has no `.env`: there the chain inside `sh -c '...'` begins
    `export VITE_SUPABASE_URL=https://placeholder.supabase.co VITE_SUPABASE_PUBLISHABLE_KEY=placeholder;` (the build
    and the browser suite read them; the suite answers only a `.supabase.co` address and intercepts every request,
-   so nothing is reached; the unit tests carry their own since `22e03f69`; added 2026-12-14). Your
+   so nothing is reached; the unit tests carry their own since `22e03f69`; added 2026-12-14). Since 2026-12-15
+   the line is not needed: the two values are tracked in `.env.production`, which every worktree has. Your
    folder is `<the session's scratchpad>/wave4/<lane letter>/`, named in your prompt. A timeout in the browser
    suite is read as load first: look at the file, wait a minute, run the line again once; a second failure is
    reported, not retried.

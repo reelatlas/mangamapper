@@ -16,6 +16,8 @@ dist-ssr
 .env
 .env.*
 !.env.example
+# Tracked on purpose: the two public values the site ships in its own code (RM58 call 15). No secret goes in it.
+!.env.production
 
 # Editor directories and files
 .vscode/*

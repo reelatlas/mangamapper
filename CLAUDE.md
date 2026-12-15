@@ -156,6 +156,7 @@ On purpose; each stays as it is (kit:W26).
 |---|---|---|
 | frontend F35: a class list two files build is a recipe, written once | shared class lists are `@utility` blocks in `src/index.css`, not a TS recipes module | Tailwind 4's own mechanism |
 | frontend F16: no one-off values inside components | `GoogleIcon`'s four hex fills | a brand mark's own colors |
+| backend B30: env files are ignored by glob | `.env.production` is tracked, holding the two public browser values | a fresh worktree builds and runs the browser suite with no file copied in (Sean, 2026-12-15) |
 
 ## Profile (read by the global skills)
 

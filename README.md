@@ -23,7 +23,9 @@ npm install          # Node 24 (.nvmrc, engine-strict)
 npm run dev
 ```
 
-Browser env: `VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHABLE_KEY` in `.env`.
+Browser env: `VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHABLE_KEY`. Both are public and tracked in
+`.env.production`, so a fresh checkout or worktree builds and runs the browser suite as it is; the dev server
+reads them from `.env` (ignored by git, beside the test account).
 Ingest scripts read `.env.ingest` (service role, never shipped):
 `npm run pull`, `npm run heal`, `npm run census`.
 
