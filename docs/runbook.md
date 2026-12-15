@@ -138,6 +138,14 @@ reconciliation, `A44` anchor suppression, `G53` dates, `G54` order gate,
 `heal-asterisk-review.ts` (`A43` — `asterisk_review = 'pending'` on an annotated
 series with none, moved out of the census by RM58 call 12), plus the event
 healer `anilist-restage.ts` (any MEDIA_FIELDS change in `lib/anilist.ts`).
+
+`convert-episode-chapters.ts` (RM78 step 2) is an event entry of the HEAL
+roster: once, after the `episode_chapters` migration is applied and I have read
+its `--dry-run` (lists, entries and rows counted by reason, extent, writer and
+certainty; ten examples a class; the totals a second way). `--apply` writes only
+into `episode_chapters` and is refused while the table holds a row; neither flag
+is refused.
+
 Research batches since batch 18 apply through the standing ruling maps and
 `npm run heal` — there is no `apply-research-batch-N.ts` any more
 (`scripts/ingest/research/batch18/{validate,curate}.ts` are the landing and

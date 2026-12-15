@@ -209,7 +209,7 @@ Three lanes carry airing shows, all on the crons (`docs/runbook.md`):
 Rules: `P3` lib → every edge · `P4` edge bundles carry the lib hash ·
 `P41` the cron gate · `P27` gates before commit.
 
-## 6. Schema (migrations `catalog_pipeline` → `ingest_runs_source_names`, 62 files, `supabase/migrations/`)
+## 6. Schema (migrations `catalog_pipeline` → `episode_chapters`, 66 files, `supabase/migrations/`)
 
 Staging (service-role only; RLS enabled, no anon policies unless noted):
 
@@ -235,6 +235,7 @@ Canonical (anon `SELECT` via RLS):
 - `series_scopes` — the range of the source manga an entry owns (chapter/volume start–end) when several series share one manga.
 - `episodes` — pk (series_id, number); `type` check-constrained to the three tokens (canon / mixed / filler, `three_standings`); title/air date.
 - `chapter_anchors` — per-episode ep↔chapter record with `source` provenance (afg / afg-continua / mu / wiki / manual / research): `chapter` (END), `start_chapter`, `chapters_adapted`, `volume`, `note`, and the continue-read fields `continue_chapter` / `continue_kind` / `continue_note`.
+- `episode_chapters` — RM78 (my yes of 2026-12-15, `docs/restructure/2026-12-14-rm78/DESIGN.md` §2): one row a chapter an episode (or a film, an OVA by `watch_position`) touches, in its list's order (`seq`): `chapter` (numeric), `extent` (whole / shortened / partially_adapted / few_pages / moved_scene), pages, `reshown` + `first_episode`, `note`, and who owns it (`written_by`), where it was read (`source_kind`), how sure (`certainty`), its `verdict`. Its words live in `lib/episode-chapters.ts`, held to the checks by its test. Filled by `convert-episode-chapters.ts` (the plain entries, step 2); **nothing reads it yet** (step 4).
 - `episode_annotations` — first-class non-linear facts per episode (rearranged, graft, partial, divergence, …) with their evidence.
 - `series.source_relation` — I40 (2026-08-28): `adaptation` | `parallel` | NULL (no source). HOW the anime stands to its linked work; derived by the resolver / heal-source-kinds from `lib/rulings/source-relations.ts` (a parallel series' manga link is part of the ruling — AniList has no ADAPTATION edge for it).
 - `series_arcs` — A46: the arc-grain correspondence (`shared` | `anime_only` | `manga_only` | `side_source`, episode + chapter ranges, note); ruled rows mirrored from `lib/rulings/arcs.ts` by assert-overrides; must partition 1..N on a parallel series.
