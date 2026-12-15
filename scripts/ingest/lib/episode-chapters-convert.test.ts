@@ -174,7 +174,13 @@ describe('its neighbor cannot be counted (last in the order)', () => {
   it('waits when the previous position waits for an uncountable entry, and when the next one is written oddly', () => {
     expect(waits(conv([[1, 'NOT adapted'], [2, '12-13']]))).toEqual([[1, 'uncountable_entry'], [2, 'neighbor_uncountable']]);
     expect(waits(conv([[1, '12-13'], [2, '014']]))).toEqual([[1, 'neighbor_uncountable'], [2, 'odd_number']]);
-    expect(conv([[1, '12-13'], [2, '014']]).lists[0].why).toBe('ep 2: "014" (a leading zero)');
+    expect(conv([[1, '12-13'], [2, '014']]).lists[0].why).toBe('ep 2: 014');
+  });
+  it('reads the neighbor’s entries, not its first reason: a worded and an uncountable entry together hide', () => {
+    const c = conv([[3, '2 (tail), 4 (most) + minor ch-5 pulls'], [4, '5-6']]);
+    expect(waits(c)).toEqual([[3, 'worded_entry'], [4, 'neighbor_uncountable']]);
+    expect(c.rows).toEqual([]);
+    expect(waits(conv([[3, '2 (tail), 10.5-12 (most)'], [4, '13-14']]))).toEqual([[3, 'worded_entry'], [4, 'neighbor_uncountable']]);
   });
   it('reads past a filler episode between, and past a position with no sentence', () => {
     expect(waits(conv([[1, 'NOT adapted'], [3, '12-13']], facts(40, { 2: 'filler' })))).toEqual([[1, 'uncountable_entry'], [3, 'neighbor_uncountable']]);

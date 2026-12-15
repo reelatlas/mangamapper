@@ -19,8 +19,9 @@
 //   1f a chapter another position of the series also lists (a plain entry, or a worded entry's span), unless it is
 //      the boundary case (boundaryChapters)
 //   its neighbor cannot be counted: the previous or the next position with a sentence, no canon or mixed episode
-//      between, itself waits for an uncountable entry or a number written oddly, so a chapter it shares with this list
-//      could not be seen (round 3). A worded neighbor needs no such rule: 1f reads its span
+//      between, holds ANY entry whose chapters cannot be read (one that cannot be counted, one written oddly, a worded
+//      entry whose span cannot be read), whatever its own reason, so a chapter it shares with this list could not be
+//      seen (rounds 3 and 4). A worded neighbor whose span reads needs no such rule: 1f reads its span
 import { allSegments } from './sliver';
 import { WIDEST_RANGE } from './coverage';
 import { sourceKindOf } from './rulings/source-kinds';
@@ -253,7 +254,11 @@ export function convertSeries(seriesId: string, positions: ConvertPosition[], fa
   const seen = read.map(({ p, entries }) => seenOf(p.episode, entries));
   const boundary = boundaryChapters(seen, facts.episodeTypes);
   const ownReasons = read.map(({ p, entries }) => ownReason(p, entries));
-  const hides = (k: number) => ownReasons[k]?.reason === UNCOUNTABLE_ENTRY || ownReasons[k]?.reason === ODD_NUMBER;
+  /** a neighbor hides a chapter when ANY of its entries cannot be read for its chapters: one that cannot be counted, one
+   * written oddly, or a worded entry whose span cannot be read; whatever reason the neighbor itself waits under (a
+   * worded entry beside `4 (most) + minor ch-5 pulls` still hides chapter 5) */
+  const hides = (k: number) => read[k].entries.some(({ read: r }) => r.kind === 'uncountable' || r.kind === 'odd' || (r.kind === 'worded' && r.chapters === null));
+  const hiddenBy = (k: number) => read[k].entries.find(({ read: r }) => r.kind === 'uncountable' || r.kind === 'odd' || (r.kind === 'worded' && r.chapters === null))!.entry;
   /** the nearest position before (step -1) or after (+1) that holds a sentence, if no canon or mixed episode sits between */
   const neighbor = (i: number, step: -1 | 1): number | null => {
     for (let k = i + step; k >= 0 && k < read.length; k += step) {
@@ -278,7 +283,7 @@ export function convertSeries(seriesId: string, positions: ConvertPosition[], fa
       const others = seen.filter((s, k) => k !== i && s.chapters.includes(c)).map((s) => s.episode);
       if (others.length && !boundary.has(c)) return wait(SHARED_CHAPTER, `${c}, also ep ${others.join(', ')}`);
     }
-    for (const k of [neighbor(i, -1), neighbor(i, 1)]) if (k !== null && hides(k)) return wait(NEIGHBOR_UNCOUNTABLE, `ep ${read[k].p.episode}: ${ownReasons[k]!.why}`);
+    for (const k of [neighbor(i, -1), neighbor(i, 1)]) if (k !== null && hides(k)) return wait(NEIGHBOR_UNCOUNTABLE, `ep ${read[k].p.episode}: ${hiddenBy(k)}`);
     const own = WRITER_PROVENANCE[p.source as EpisodeChapterWriter];
     lists.push({ episode: p.episode, sentence: p.chapters_adapted, wait: null, why: null, entries });
     chapters.forEach((c, k) => {
