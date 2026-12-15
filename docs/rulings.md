@@ -2,7 +2,7 @@
 
 > GENERATED from `scripts/ingest/lib/rulings/**` by `scripts/restructure/gen-rulings.ts` — do not edit by hand. A ruling is an INSTANCE of a rule (`docs/rules.md`); the map is the record, this is the index.
 
-- rulings: 2837 across 389 series/keys · by Sean: 1336 · UNRECORDED reasons: 9 · with a retire condition: 123
+- rulings: 2839 across 389 series/keys · by Sean: 1338 · UNRECORDED reasons: 9 · with a retire condition: 123
 
 ## Retire conditions (re-evaluate when…)
 
@@ -3845,7 +3845,7 @@
 |---|---|---|---|---|
 | `I43` | {"franchise":"saint-seiya-knights-of-the-zodiac"} | The step-2 picks pass (2026-09-06): a series minted from a (d) declaration (I13 b/d) belongs to its parent's franchise; the membership is ruled with the seed so the row lands in it at creation. | Sean 2026-09-06 · scripts/ingest/lib/rulings/discovery.ts (the declaration) |  |
 
-### seraph-of-the-end-vampire-reign (16)
+### seraph-of-the-end-vampire-reign (17)
 
 | rule | value | reason | ruled | retires when |
 |---|---|---|---|---|
@@ -3865,6 +3865,7 @@
 | `C9` | {"episode":24,"continue_chapter":42} | finale ends ch 41 with altered execution — resume ch 42 | Sean 2026-08-23 · scripts/ingest/apply-continue-points.ts, docs/changelog.md §12.27, batch 9 verdict (seraph-of-the-end-vampire-reign) | RETIRED 2026-08-27 (batch 19 wave 2 deep) — the parity healer (heal-parity-continues, C2/C3 with the C1 guard) re-derives every continue catalog-wide on each pass; the batch-17 values were converted 2026-08-24/26 and nothing stands outside the mechanism |
 | `N11` | {"drop":[25],"shifts":[]} | AFL counts the anime-original OVA 'Vampire Shahal' (May 2016) as a trailing ep 25; only 24 TV episodes exist. No shift — the row is at the end. The OVA holds watch position 24.5 (order-only, adapts no manga). Research batch 9. | session 2026-08-23 |  |
 | `T29` | {"position":24.5,"record":{"kind":"ova","anilistId":21586}} | AniList 21586 'Owari no Seraph: Kyuuketsuki Shahal' format=OVA, 1 ep, 2016-05-02 = the entry's stated date. en-WP Seraph of the End infobox: type=ova, 'Seraph of the End: Vampire Shahal', released May 2, 2016. | Sean 2026-08-27 · scripts/ingest/research/batch19/out/watch-order-kinds.json, https://anilist.co/anime/21586, https://en.wikipedia.org/wiki/Seraph_of_the_End |  |
+| `N35` | {"chapters":161} | The serialization ended in Jump SQ.'s January 2027 issue, on sale 2026-12-04 (the magazine's own page: 「今号、最終回!!」), at chapter 161: ja-WP's infobox 「全161話」, Viz's chapter list (Ch. 1 to 161, no half-chapters) and MangaUpdates ('161 chapters (Complete)'). AniList 73661 reads 163; two unnumbered side-story one-shots (Weekly Shonen Jump 2013 #26, 2015 #18) fit the difference, which is arithmetic, not a finding. G61's heal stored 163 on 2026-12-15 over an empty total; researched and verified by a second model with a plain client the same day (R24). Sean 2026-12-15: rule it. Volumes stay AniList's 37, the finished work's count (36 are out; vol 37, the last, is due February 2027). | Sean 2026-12-15 · docs/restructure/2026-12-12-rm58/s2c/totals/seraph-of-the-end-total.json, docs/restructure/2026-12-12-rm58/s2c/totals/verify-2026-12-15.md, https://www.viz.com/shonenjump/chapters/seraph-of-the-end |  |
 
 ### seven-deadly-sins-four-knights-apocalypse (1)
 
@@ -4290,13 +4291,14 @@
 | `A47` | {"episode":5,"kind":"partial","chapters":"14 (the C-part tag)","note":"The verifier (wave 12): ep 5's C-part is ch 14's opening (nissi0725 ep 5 \"そこそこの長さ\" S… | ep 5's C-part is ch 14's opening (nissi0725 ep 5 + ep 6 cold open — two sources); a tail ep 6 starts on (A47: END 13 unchanged) | session 2026-09-02 · scripts/ingest/research/batch20/verify/the-seven-deadly-sins-four-knights-of-the-apocalypse-w12.md, scripts/ingest/history/apply-wave12.ts, §12.102 |  |
 | `I43` | {"franchise":"the-seven-deadly-sins"} | The Seven Deadly Sins and Four Knights of the Apocalypse (the ruled separate sequel); one IP. | Sean 2026-09-05 · signed by Sean 2026-09-05 ("Sign the 39 / 97 franchise table"), the 2026-09-05 franchise bootstrap (connected components of series_relations ∪ AniList story / PARENT / SAME_UNIVERSE edges between owned entries; scripts/ingest/research/discovery/PROPOSAL.md §2), docs/franchise-rulings.md "Final rulings" Seven Deadly Sins |  |
 
-### the-summer-hikaru-died (3)
+### the-summer-hikaru-died (4)
 
 | rule | value | reason | ruled | retires when |
 |---|---|---|---|---|
 | `A3` | {"episode":12,"chapter":26,"volume":null,"source":"manual"} | finale is mostly ch 26 with re-spliced ch-24 pages; small trim off ch 26 end. animefillerguide.com + wheredoestheanimeleaveoff.com | Sean 2026-08-23 · scripts/ingest/apply-research-batch-3.ts |  |
 | `A43` | {"episode":12,"kind":"rearranged","chapters":"ch 24 pages + ch 26"} | non-linear finale re-splices earlier chapter pages; ends inside ch 26 | Sean 2026-08-23 · scripts/ingest/apply-research-batch-3.ts |  |
 | `C8` | {"continue_from_chapter":27} | finale ends inside ch 26; continue at 27. | Sean 2026-08-23 · scripts/ingest/apply-research-batch-3.ts |  |
+| `N35` | {"chapters":51} | The publisher numbers 第1話 to 第51話; the serialization ended on Young Ace UP with 第51話 on 2026-10-20 (Real Sound 2026-10-28: 「2026年10月20日更新の第51話をもって完結を迎えた」; ja-WP's infobox 「全51話」; KADOKAWA's vol 10 page: 「ここに完結」). AniList 138603 reads 160, most likely the web platform's installments (an inference: the labels themselves were not read). G61's heal stored 160 on 2026-12-15 over an empty total, and the MangaUpdates cross-check flagged the series within the minute (flag 1167); researched and verified by a second model with a plain client the same day (R24). The series' own positions run to chapter 26. Sean 2026-12-15: rule it. Volumes stay AniList's 10, the finished work's count (9 are out; vol 10, the last, is due 2027-01-25). | Sean 2026-12-15 · docs/restructure/2026-12-12-rm58/s2c/totals/the-summer-hikaru-died-status.json, docs/restructure/2026-12-12-rm58/s2c/totals/verify-2026-12-15.md, https://realsound.jp/book/2026/10/post-2564722.html |  |
 
 ### thus-spoke-rohan-kishibe (3)
 

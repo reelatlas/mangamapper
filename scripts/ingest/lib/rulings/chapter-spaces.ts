@@ -162,6 +162,26 @@ export const ENTRIES: RulingEntry<ChapterSpace>[] = [
     ruledOn: '2026-12-15',
     cite: ['docs/restructure/2026-12-12-rm58/s2c/totals/project-arms-total.json', 'https://mechacomic.jp/books/45997', 'https://ja.wikipedia.org/wiki/ARMS'],
   },
+  {
+    seriesId: 'the-summer-hikaru-died',
+    ruleId: 'N35',
+    value: { chapters: 51 },
+    reason:
+      "The publisher numbers 第1話 to 第51話; the serialization ended on Young Ace UP with 第51話 on 2026-10-20 (Real Sound 2026-10-28: 「2026年10月20日更新の第51話をもって完結を迎えた」; ja-WP's infobox 「全51話」; KADOKAWA's vol 10 page: 「ここに完結」). AniList 138603 reads 160, most likely the web platform's installments (an inference: the labels themselves were not read). G61's heal stored 160 on 2026-12-15 over an empty total, and the MangaUpdates cross-check flagged the series within the minute (flag 1167); researched and verified by a second model with a plain client the same day (R24). The series' own positions run to chapter 26. Sean 2026-12-15: rule it. Volumes stay AniList's 10, the finished work's count (9 are out; vol 10, the last, is due 2027-01-25).",
+    ruledBy: 'Sean',
+    ruledOn: '2026-12-15',
+    cite: ['docs/restructure/2026-12-12-rm58/s2c/totals/the-summer-hikaru-died-status.json', 'docs/restructure/2026-12-12-rm58/s2c/totals/verify-2026-12-15.md', 'https://realsound.jp/book/2026/10/post-2564722.html'],
+  },
+  {
+    seriesId: 'seraph-of-the-end-vampire-reign',
+    ruleId: 'N35',
+    value: { chapters: 161 },
+    reason:
+      "The serialization ended in Jump SQ.'s January 2027 issue, on sale 2026-12-04 (the magazine's own page: 「今号、最終回!!」), at chapter 161: ja-WP's infobox 「全161話」, Viz's chapter list (Ch. 1 to 161, no half-chapters) and MangaUpdates ('161 chapters (Complete)'). AniList 73661 reads 163; two unnumbered side-story one-shots (Weekly Shonen Jump 2013 #26, 2015 #18) fit the difference, which is arithmetic, not a finding. G61's heal stored 163 on 2026-12-15 over an empty total; researched and verified by a second model with a plain client the same day (R24). Sean 2026-12-15: rule it. Volumes stay AniList's 37, the finished work's count (36 are out; vol 37, the last, is due February 2027).",
+    ruledBy: 'Sean',
+    ruledOn: '2026-12-15',
+    cite: ['docs/restructure/2026-12-12-rm58/s2c/totals/seraph-of-the-end-total.json', 'docs/restructure/2026-12-12-rm58/s2c/totals/verify-2026-12-15.md', 'https://www.viz.com/shonenjump/chapters/seraph-of-the-end'],
+  },
 ];
 
 export const CHAPTER_SPACE_OVERRIDES: Record<string, ChapterSpace> = toRecord(ENTRIES);
