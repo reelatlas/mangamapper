@@ -21,6 +21,11 @@ describe('wordsOutsideList (RM58 wave 4b stage 1)', () => {
     expect(wordsOutsideList('episodes', 'format', [null, undefined])).toEqual([]);
     expect(wordsOutsideList('episodes', 'type', [null])).toEqual([{ value: null, rows: 1 }]);
   });
+  it('reads a boolean column by its value, and lists nothing for the words of episode_chapters (RM78)', () => {
+    expect(wordsOutsideList('episode_chapters', 'reshown', [false, false, true])).toEqual([]);
+    expect(wordsOutsideList('episode_chapters', 'source_kind', ['anime_filler_guide', null])).toEqual([]);
+    expect(wordsOutsideList('episode_chapters', 'extent', ['whole', 'sliver'])).toEqual([{ value: 'sliver', rows: 1 }]);
+  });
   it('keeps AniList\'s relation words, joined ones too, and lists one AniList added since', () => {
     expect(wordsOutsideList('watch_order_entries', 'relation', ['SEQUEL', 'ALTERNATIVE/SEQUEL', null])).toEqual([]);
     expect(wordsOutsideList('watch_order_entries', 'relation', ['SAME_UNIVERSE'])).toEqual([{ value: 'SAME_UNIVERSE', rows: 1 }]);

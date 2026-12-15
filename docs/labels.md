@@ -1,8 +1,8 @@
 # Labels — the words that classify an episode, a series and a related work
 
-> GENERATED from `scripts/ingest/lib/labels/*.ts` by `scripts/restructure/gen-labels.ts` — do not edit by hand. A word is added, renamed or retired in its record; `labels.test.ts` holds the records to the baseline of 2026-12-15-continue (RM58).
+> GENERATED from `scripts/ingest/lib/labels/*.ts` by `scripts/restructure/gen-labels.ts` — do not edit by hand. A word is added, renamed or retired in its record; `labels.test.ts` holds the records to the baseline of 2026-12-15-rows (RM58).
 
-- questions: 29 · values: 126 (in use 79 · agreed 43 · retired 4) · stored words on a value: 111 · stored words on no value: 14
+- questions: 29 · values: 130 (in use 85 · agreed 41 · retired 4) · stored words on a value: 134 · stored words on no value: 16
 
 ## An episode, and a related work
 
@@ -121,13 +121,16 @@ How is the material handled? · `treated` · Any number
 | label | stored key | what it means | status | stored today as |
 |---|---|---|---|---|
 | As written | `as_written` | Follows the chapter as it is | agreed (labels page) |  |
+| Whole chapter | `whole_chapter` | The episode adapts the whole chapter: shown as the bare number, never as a tag | in use (RM78) | `episode_chapters.extent` `whole` |
 | Out of order | `out_of_order` | The source's events in another order | in use (labels page) | `episode_annotations.kind` `rearranged` |
-| Shortened | `shortened` | Chapters cut down | in use (labels page) | `episode_annotations.kind` `abridged` |
-| Partially adapted | `partially_adapted` | Only part of the chapter, or of the chapters, it covers | in use (labels page) | `episode_annotations.kind` `partial` |
+| Shortened | `shortened` | Chapters cut down | in use (labels page) | `episode_annotations.kind` `abridged`; `episode_chapters.extent` `shortened` |
+| Partially adapted | `partially_adapted` | Only part of the chapter, or of the chapters, it covers | in use (labels page) | `episode_annotations.kind` `partial`; `episode_chapters.extent` `partially_adapted` |
+| A few pages | `a_few_pages` | Five pages or fewer at an episode's edge, owned by the neighboring episode | in use (RM78) | `episode_chapters.extent` `few_pages` |
 | Minor changes | `minor_changes` | The same events, with small differences in staging or detail | in use (labels page) | `episode_annotations.kind` `divergence` [look] (430 on a canon episode, 282 on a filler one, 133 on a mixed one. The type alone cannot say which (of all 845 notes; the 3 that record a recap are among them)) |
 | Different events | `different_events` | What happens is not what the source has | in use (labels page) | `episode_annotations.kind` `divergence` [look] (430 on a canon episode, 282 on a filler one, 133 on a mixed one. The type alone cannot say which (of all 845 notes; the 3 that record a recap are among them)) |
 | Loosely follows | `loosely_follows` | Echoes the arc's shape, a beat or an outcome, and adapts no scene | in use (labels page) | `episode_annotations.kind` `loose_parallel` |
-| Moved scene | `moved_scene` | A scene or a bonus chapter from elsewhere in the source, placed here | in use (labels page) | `episode_annotations.kind` `graft` |
+| Moved scene | `moved_scene` | A scene or a bonus chapter from elsewhere in the source, placed here | in use (labels page) | `episode_annotations.kind` `graft`; `episode_chapters.extent` `moved_scene` |
+| Re-shown | `re_shown` | Shown before, and shown again here: first adapted in an earlier episode | in use (RM78) | `episode_chapters.reshown` `true` |
 
 ### Story weight
 
@@ -179,13 +182,14 @@ Where was it read? · `source` · One or several
 
 | label | stored key | what it means | status | stored today as |
 |---|---|---|---|---|
-| Anime Filler List | `anime_filler_list` | animefillerlist.com: a fan-kept list of each episode's type | in use (labels page) | `episodes.minted_by` `afl`; `episodes.minted_by` `stitch` (Two sources on one row: Anime Filler List for the type, AniList for the seasons its one page was joined from) |
-| Anime Filler Guide | `anime_filler_guide` | animefillerguide.com: a fan-kept chart of each episode's type and chapters | in use (labels page) | `chapter_anchors.source` `afg` (Certainty: Derived); `chapter_anchors.source` `afg-continua` (One name on screen, two stored: each table is re-derived on its own); `episodes.minted_by` `afg` |
-| AniList | `anilist` | anilist.co: the catalog we read titles, formats, dates and relations from | in use (labels page) | `episodes.minted_by` `anilist`; `watch_order_entries.origin` `halo` (The row's Source is AniList; its Type carries its own Certainty. A value, not a row, says where it came from) |
-| MangaUpdates | `mangaupdates` | mangaupdates.com: the catalog we read a source's latest chapter from | in use (labels page) | `chapter_anchors.source` `mu` (Certainty: Derived) |
-| Wikipedia | `wikipedia` | One site, spelled two ways today | in use (labels page) | `episodes.minted_by` `wiki`; `watch_order_entries.origin` `wiki` (Its source is read from the entry's own record, not assumed); `volume_boundaries.source` `wikipedia` |
-| A fan wiki | `a_fan_wiki` | Named: the One Piece Wiki, Narutopedia | in use (labels page) | `chapter_anchors.source` `wiki` (Researched by hand from the Berserk fan wiki. Certainty: Researched) |
-| Another site | `another_site` | Kept by its address, with its class in the source register | agreed (labels page) |  |
+| Anime Filler List | `anime_filler_list` | animefillerlist.com: a fan-kept list of each episode's type | in use (labels page) | `episodes.minted_by` `afl`; `episodes.minted_by` `stitch` (Two sources on one row: Anime Filler List for the type, AniList for the seasons its one page was joined from); `episode_chapters.source_kind` `anime_filler_list` |
+| Anime Filler Guide | `anime_filler_guide` | animefillerguide.com: a fan-kept chart of each episode's type and chapters | in use (labels page) | `chapter_anchors.source` `afg` (Certainty: Derived); `chapter_anchors.source` `afg-continua` (One name on screen, two stored: each table is re-derived on its own); `episodes.minted_by` `afg`; `episode_chapters.written_by` `afg`; `episode_chapters.written_by` `afg-continua`; `episode_chapters.source_kind` `anime_filler_guide` |
+| AniList | `anilist` | anilist.co: the catalog we read titles, formats, dates and relations from | in use (labels page) | `episodes.minted_by` `anilist`; `watch_order_entries.origin` `halo` (The row's Source is AniList; its Type carries its own Certainty. A value, not a row, says where it came from); `episode_chapters.source_kind` `anilist` |
+| MangaUpdates | `mangaupdates` | mangaupdates.com: the catalog we read a source's latest chapter from | in use (labels page) | `chapter_anchors.source` `mu` (Certainty: Derived); `episode_chapters.written_by` `mu`; `episode_chapters.source_kind` `mangaupdates` |
+| Wikipedia | `wikipedia` | One site, spelled two ways today | in use (labels page) | `episodes.minted_by` `wiki`; `watch_order_entries.origin` `wiki` (Its source is read from the entry's own record, not assumed); `volume_boundaries.source` `wikipedia`; `episode_chapters.source_kind` `wikipedia` |
+| A fan wiki | `a_fan_wiki` | Named: the One Piece Wiki, Narutopedia | in use (labels page) | `chapter_anchors.source` `wiki` (Researched by hand from the Berserk fan wiki. Certainty: Researched); `episode_chapters.written_by` `wiki`; `episode_chapters.source_kind` `a_fan_wiki` |
+| Another site | `another_site` | Kept by its address, with its class in the source register | in use (labels page) | `episode_chapters.source_kind` `another_site` |
+| Scan reader | `scan_reader` | A scanned copy of the source, read to check a page | in use (RM78) | `episode_chapters.source_kind` `scan_reader` |
 
 ### Certainty
 
@@ -195,10 +199,10 @@ How settled is it? · `certainty` · One
 
 | label | stored key | what it means | status | stored today as |
 |---|---|---|---|---|
-| Derived | `derived` | Read straight from a source by a script | agreed (labels page) |  |
-| Worked out | `worked_out` | Computed by a script from our own stored values | in use (W5) | `chapter_anchors.continue_source` `healer` |
-| Researched | `researched` | Settled by reading several sources | in use (labels page) | `chapter_anchors.source` `manual` (Researched, all of them. Ruled is written from here on); `episode_annotations.origin` `research`; `chapter_anchors.continue_source` `manual` (Hand-set and frozen: no healer may overwrite it); `volume_boundaries.source` `research` |
-| Ruled | `ruled` | Decided by me | in use (labels page) | `episodes.minted_by` `manual` (Certainty: Ruled, with the source the ruling cites); `episode_annotations.origin` `ruling`; `chapter_anchors.continue_source` `manual` (Hand-set and frozen: no healer may overwrite it) |
+| Derived | `derived` | Read straight from a source by a script | in use (labels page) | `episode_chapters.certainty` `derived` |
+| Worked out | `worked_out` | Computed by a script from our own stored values | in use (W5) | `chapter_anchors.continue_source` `healer`; `episode_chapters.certainty` `worked_out` |
+| Researched | `researched` | Settled by reading several sources | in use (labels page) | `chapter_anchors.source` `manual` (Researched, all of them. Ruled is written from here on); `episode_annotations.origin` `research`; `chapter_anchors.continue_source` `manual` (Hand-set and frozen: no healer may overwrite it); `volume_boundaries.source` `research`; `episode_chapters.written_by` `manual`; `episode_chapters.certainty` `researched` |
+| Ruled | `ruled` | Decided by me | in use (labels page) | `episodes.minted_by` `manual` (Certainty: Ruled, with the source the ruling cites); `episode_annotations.origin` `ruling`; `chapter_anchors.continue_source` `manual` (Hand-set and frozen: no healer may overwrite it); `episode_chapters.certainty` `ruled` |
 
 ### Confidence
 
@@ -423,3 +427,5 @@ A column left empty on purpose, and AniList's own relation words, kept as AniLis
 | `watch_order_entries.relation` | nothing set | left empty |  |
 | `watch_order_entries.relation` | several joined by `/` | kept | Split on the slash into a list |
 | `chapter_anchors.continue_source` | nothing set | left empty |  |
+| `episode_chapters.reshown` | `false` | left empty |  |
+| `episode_chapters.source_kind` | nothing set | left empty | Where the row was read is not stored yet |

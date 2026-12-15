@@ -1,0 +1,1023 @@
+{
+ "settled": "2026-12-15",
+ "retired_since": [
+  [
+   "Source type",
+   "other",
+   "call 14: a source kind the list lacks is flagged for a ruling"
+  ]
+ ],
+ "questions": [
+  {
+   "block": "An episode, and a related work",
+   "name": "Format",
+   "many": "One",
+   "answers": "What kind of release is it?",
+   "said": "Three lists today (an episode's format, a part of a series, a related work): one list. TV short and ONA are new",
+   "today": [
+    "tv",
+    "ova",
+    "special",
+    "movie",
+    "recap",
+    "season"
+   ],
+   "values": [
+    [
+     "TV",
+     "Broadcast on television",
+     "labels page"
+    ],
+    [
+     "TV short",
+     "Under 15 minutes, on television",
+     "labels page"
+    ],
+    [
+     "ONA",
+     "Released online first",
+     "labels page"
+    ],
+    [
+     "OVA",
+     "Released on disc, not broadcast",
+     "labels page"
+    ],
+    [
+     "Special",
+     "A one-off outside the numbered run, as AniList lists it or as I ruled",
+     "labels page"
+    ],
+    [
+     "Movie",
+     "A film",
+     "labels page"
+    ],
+    [
+     "Recap",
+     "The whole thing is a recap",
+     "labels page"
+    ],
+    [
+     "Not known yet",
+     "Nothing says",
+     "labels page"
+    ]
+   ]
+  },
+  {
+   "block": "An episode, and a related work",
+   "name": "Type",
+   "many": "One",
+   "answers": "Where does its story come from?",
+   "said": "\"Type\" on an episode and \"standing\" on a related work: one name",
+   "today": [
+    "canon",
+    "mixed",
+    "filler"
+   ],
+   "values": [
+    [
+     "Canon",
+     "From the source, or accepted as canon",
+     "labels page"
+    ],
+    [
+     "Mixed",
+     "Part from the source that counts, part added by the studio",
+     "labels page"
+    ],
+    [
+     "Filler",
+     "No source material that counts: added by the studio",
+     "labels page"
+    ],
+    [
+     "Not classified yet",
+     "Nobody has looked",
+     "labels page"
+    ],
+    [
+     "No type",
+     "A recap with nothing new: the Type is empty, allowed only when the Format is Recap",
+     "call 15"
+    ]
+   ]
+  },
+  {
+   "block": "An episode, and a related work",
+   "name": "How much is canon",
+   "many": "One, when it is not all or none",
+   "answers": "How much of it is canon?",
+   "said": "A size in plain words, with minutes where a source prints them. Nothing stored today; my rulings say sliver and substantial",
+   "today": [],
+   "values": [
+    [
+     "A moment",
+     "A few panels, a cameo, a line",
+     "labels page"
+    ],
+    [
+     "A scene",
+     "One whole scene",
+     "labels page"
+    ],
+    [
+     "About half",
+     "Roughly half the episode is from the source",
+     "labels page"
+    ],
+    [
+     "Most",
+     "Most of the episode is from the source, with a smaller part added",
+     "labels page"
+    ]
+   ]
+  },
+  {
+   "block": "An episode, and a related work",
+   "name": "Order",
+   "many": "Two numbers",
+   "answers": "Where does it sit?",
+   "said": "Watch order only today",
+   "today": [],
+   "values": [
+    [
+     "Watch order",
+     "Its place in the order to watch",
+     "labels page"
+    ],
+    [
+     "Story order",
+     "Its place in the story's own timeline, stored only where it differs",
+     "labels page"
+    ]
+   ]
+  },
+  {
+   "block": "An episode, and a related work",
+   "name": "Place in the series",
+   "many": "One",
+   "answers": "How does it sit in the series?",
+   "said": "Two things today, neither stored on the work: whether it counts is worked out from a table, and nothing can say \"under related works\"",
+   "today": [],
+   "values": [
+    [
+     "Numbered episode",
+     "Has its own whole number, counts toward the total, shows in the list",
+     "labels page"
+    ],
+    [
+     "Between episodes",
+     "Shows in the list between two episodes, with a number such as 12.5 or none; does not count toward the total",
+     "labels page"
+    ],
+    [
+     "Related work",
+     "Under related works. A view by watch order can still slot it between episodes, since its watch order is stored either way",
+     "labels page"
+    ]
+   ]
+  },
+  {
+   "block": "Each part of an episode",
+   "name": "From",
+   "many": "One",
+   "answers": "Where does the material come from?",
+   "said": "Three notes today; the rest is unsaid",
+   "today": [
+    "side_source",
+    "chain_source",
+    "recap"
+   ],
+   "values": [
+    [
+     "The source",
+     "The manga or novel the series adapts",
+     "labels page"
+    ],
+    [
+     "Same story, other series",
+     "Another manga on this series' reading chain, as my chain map names it",
+     "labels page"
+    ],
+    [
+     "Another work",
+     "A different work, with two sub-values: its name, and its medium (a novel, a game, a film)",
+     "labels page"
+    ],
+    [
+     "The author, unpublished",
+     "Written by the source's author, in no published book",
+     "labels page"
+    ],
+    [
+     "Added by the studio",
+     "Not in the source: made by the studio",
+     "labels page"
+    ],
+    [
+     "Recap of earlier episodes",
+     "Footage or events already shown",
+     "labels page"
+    ]
+   ]
+  },
+  {
+   "block": "Each part of an episode",
+   "name": "Adapted",
+   "many": "One",
+   "answers": "Is this where that material is adapted?",
+   "said": "Nothing stored today. My rulings say sole adaptation and duplicate",
+   "today": [],
+   "values": [
+    [
+     "Only here",
+     "No other episode adapts it",
+     "labels page"
+    ],
+    [
+     "Also elsewhere",
+     "Another episode adapts it too: this is a repeat or a preview",
+     "labels page"
+    ]
+   ]
+  },
+  {
+   "block": "Each part of an episode",
+   "name": "Affects the type",
+   "many": "Worked out, not stored",
+   "answers": "Is the part enough to change the episode's type?",
+   "said": "Worked out from Adapted and Story weight. My rulings say significant, sliver and weightless",
+   "today": [],
+   "values": [
+    [
+     "Yes",
+     "Adapted only here, and the story moves in it",
+     "labels page"
+    ],
+    [
+     "No",
+     "A glimpse or a repeat: noted, and the type ignores it",
+     "labels page"
+    ]
+   ]
+  },
+  {
+   "block": "Each part of an episode",
+   "name": "Treated",
+   "many": "Any number",
+   "answers": "How is the material handled?",
+   "said": "divergence splits into Minor changes and Different events; a recap inside an episode lands on Recap of earlier episodes",
+   "today": [
+    "rearranged",
+    "abridged",
+    "partial",
+    "divergence",
+    "loose_parallel",
+    "graft"
+   ],
+   "values": [
+    [
+     "As written",
+     "Follows the chapter as it is",
+     "labels page"
+    ],
+    [
+     "Whole chapter",
+     "The episode adapts the whole chapter: shown as the bare number, never as a tag",
+     "RM78"
+    ],
+    [
+     "Out of order",
+     "The source's events in another order",
+     "labels page"
+    ],
+    [
+     "Shortened",
+     "Chapters cut down",
+     "labels page"
+    ],
+    [
+     "Partially adapted",
+     "Only part of the chapter, or of the chapters, it covers",
+     "labels page"
+    ],
+    [
+     "A few pages",
+     "Five pages or fewer at an episode's edge, owned by the neighboring episode",
+     "RM78"
+    ],
+    [
+     "Minor changes",
+     "The same events, with small differences in staging or detail",
+     "labels page"
+    ],
+    [
+     "Different events",
+     "What happens is not what the source has",
+     "labels page"
+    ],
+    [
+     "Loosely follows",
+     "Echoes the arc's shape, a beat or an outcome, and adapts no scene",
+     "labels page"
+    ],
+    [
+     "Moved scene",
+     "A scene or a bonus chapter from elsewhere in the source, placed here",
+     "labels page"
+    ],
+    [
+     "Re-shown",
+     "Shown before, and shown again here: first adapted in an earlier episode",
+     "RM78"
+    ]
+   ]
+  },
+  {
+   "block": "Each part of an episode",
+   "name": "Story weight",
+   "many": "One",
+   "answers": "What is it to the story?",
+   "said": "One note today. My rulings say load-bearing",
+   "today": [
+    "side_story"
+   ],
+   "values": [
+    [
+     "Turning point",
+     "The story turns on it: a death, a reveal, an arc's end",
+     "labels page"
+    ],
+    [
+     "Main story",
+     "Ordinary main-story material",
+     "labels page"
+    ],
+    [
+     "Side story",
+     "From the source, outside the main line: a one-shot, an extra chapter",
+     "labels page"
+    ]
+   ]
+  },
+  {
+   "block": "Material that is not in the source",
+   "name": "Accepted as canon",
+   "many": "When it applies",
+   "answers": "Is it accepted as canon though the source does not have it?",
+   "said": "One value with who as a sub-value today (adopted, with author, studio or community). \"Credited, not canon\" has no home today",
+   "today": [
+    "adopted",
+    "author",
+    "studio",
+    "community",
+    "retconned"
+   ],
+   "values": [
+    [
+     "Accepted, by the author",
+     "By a specific act: wrote it, supervised it, declared it, or later put its events in the source. Never a blanket credit",
+     "labels page"
+    ],
+    [
+     "Accepted, by the studio",
+     "The studio's own addition, ruled canon. Beastars 44: a bridge the later episodes build on",
+     "labels page"
+    ],
+    [
+     "Accepted, by the fans",
+     "The fans and the later story treat it as having happened. Boruto 221 to 281",
+     "labels page"
+    ],
+    [
+     "Credited, not canon",
+     "The author's name is on it and it still does not count. Black Butler 37: the author wrote the script, and it stayed filler",
+     "labels page"
+    ],
+    [
+     "Rejected later",
+     "Dropped later, by the source or by a later season. World Trigger 49 to 63: season 2 goes on as if it never happened",
+     "labels page"
+    ]
+   ]
+  },
+  {
+   "block": "Any stored value",
+   "name": "Source",
+   "many": "One or several",
+   "answers": "Where was it read?",
+   "said": "Six lists today; \"research\" is how a value was settled, not where it was read",
+   "today": [
+    "afl",
+    "afg",
+    "afg-continua",
+    "anilist",
+    "mu",
+    "wiki",
+    "wikipedia",
+    "halo",
+    "stitch",
+    "research"
+   ],
+   "values": [
+    [
+     "Anime Filler List",
+     "animefillerlist.com: a fan-kept list of each episode's type",
+     "labels page"
+    ],
+    [
+     "Anime Filler Guide",
+     "animefillerguide.com: a fan-kept chart of each episode's type and chapters",
+     "labels page"
+    ],
+    [
+     "AniList",
+     "anilist.co: the catalog we read titles, formats, dates and relations from",
+     "labels page"
+    ],
+    [
+     "MangaUpdates",
+     "mangaupdates.com: the catalog we read a source's latest chapter from",
+     "labels page"
+    ],
+    [
+     "Wikipedia",
+     "One site, spelled two ways today",
+     "labels page"
+    ],
+    [
+     "A fan wiki",
+     "Named: the One Piece Wiki, Narutopedia",
+     "labels page"
+    ],
+    [
+     "Another site",
+     "Kept by its address, with its class in the source register",
+     "labels page"
+    ],
+    [
+     "Scan reader",
+     "A scanned copy of the source, read to check a page",
+     "RM78"
+    ]
+   ]
+  },
+  {
+   "block": "Any stored value",
+   "name": "Certainty",
+   "many": "One",
+   "answers": "How settled is it?",
+   "said": "manual splits into Researched and Ruled. A lock is not here: it is a fact of the series",
+   "today": [
+    "manual",
+    "healer",
+    "ruling"
+   ],
+   "values": [
+    [
+     "Derived",
+     "Read straight from a source by a script",
+     "labels page"
+    ],
+    [
+     "Worked out",
+     "Computed by a script from our own stored values",
+     "W5"
+    ],
+    [
+     "Researched",
+     "Settled by reading several sources",
+     "labels page"
+    ],
+    [
+     "Ruled",
+     "Decided by me",
+     "labels page"
+    ]
+   ]
+  },
+  {
+   "block": "Any stored value",
+   "name": "Confidence",
+   "many": "One, on a researched value",
+   "answers": "How sure was the research?",
+   "said": "Research states it, and no stored value keeps it today",
+   "today": [],
+   "values": [
+    [
+     "High",
+     "2+ independent sources agree on the exact chapter",
+     "labels page"
+    ],
+    [
+     "Medium",
+     "a single strong source, or an arc-span derivation",
+     "labels page"
+    ]
+   ]
+  },
+  {
+   "block": "Any stored value",
+   "name": "Differs from its source",
+   "many": "When it applies",
+   "answers": "Did we correct the source?",
+   "said": "Nothing stored today: a corrected value looks like any other",
+   "today": [],
+   "values": [
+    [
+     "Adjusted",
+     "With what the source said, and why ours differs",
+     "labels page"
+    ]
+   ]
+  },
+  {
+   "block": "Any stored value",
+   "name": "Look again",
+   "many": "When it applies",
+   "answers": "Was it accepted only for now, and why?",
+   "said": "One note today, for one case",
+   "today": [
+    "unverified"
+   ],
+   "values": [
+    [
+     "Look again",
+     "Accepted for now, with the reason it should be checked again",
+     "labels page"
+    ]
+   ]
+  },
+  {
+   "block": "A chapter position",
+   "name": "Continue point",
+   "many": "One",
+   "answers": "Where does the reader pick up the source?",
+   "said": "Renamed; no screen reads them yet",
+   "today": [
+    "open",
+    "walk",
+    "post_series"
+   ],
+   "values": [
+    [
+     "Partially adapted",
+     "The episode stopped partway through: start that chapter again",
+     "labels page"
+    ],
+    [
+     "Next chapter",
+     "The episode finished its last chapter: start the next one",
+     "labels page"
+    ],
+    [
+     "Next new chapter",
+     "The next chapters were adapted earlier: start at the first one that was not",
+     "RM58"
+    ],
+    [
+     "Last episode",
+     "The source goes on past the anime",
+     "labels page"
+    ],
+    [
+     "Manga fully adapted",
+     "The anime reached the source's last chapter and left none out",
+     "RM58"
+    ]
+   ]
+  },
+  {
+   "block": "A chapter position",
+   "name": "Source beyond the anime",
+   "many": "Worked out, not stored",
+   "answers": "Which chapters has the anime not reached?",
+   "said": "Shown today as \"manga only\" on a series' page",
+   "today": [],
+   "values": [
+    [
+     "Not animated yet",
+     "Source chapters after the last one adapted",
+     "labels page"
+    ]
+   ]
+  },
+  {
+   "block": "A series",
+   "name": "Source type",
+   "many": "One",
+   "answers": "What does it adapt?",
+   "said": "original becomes Anime; that the anime is its own source is said by the relation below",
+   "today": [
+    "manga",
+    "light_novel",
+    "manhwa",
+    "webtoon",
+    "visual_novel",
+    "video_game",
+    "original"
+   ],
+   "values": [
+    [
+     "Manga",
+     "A Japanese comic",
+     "labels page"
+    ],
+    [
+     "Light novel",
+     "A Japanese illustrated novel, mapped by volume",
+     "labels page"
+    ],
+    [
+     "Manhwa",
+     "A Korean comic",
+     "labels page"
+    ],
+    [
+     "Webtoon",
+     "A webcomic from outside Japan, Korea and China",
+     "labels page"
+    ],
+    [
+     "Visual novel",
+     "A story game read as text and pictures: no chapters to map",
+     "labels page"
+    ],
+    [
+     "Video game",
+     "A video game: no chapters to map",
+     "labels page"
+    ],
+    [
+     "Anime",
+     "The anime is its own source",
+     "labels page"
+    ],
+    [
+     "Manhua",
+     "A Chinese comic",
+     "call 14"
+    ],
+    [
+     "Doujinshi",
+     "A self-published comic",
+     "call 14"
+    ],
+    [
+     "Web novel",
+     "A novel published online",
+     "call 14"
+    ],
+    [
+     "Novel",
+     "A novel",
+     "call 14"
+    ]
+   ]
+  },
+  {
+   "block": "A series",
+   "name": "Relation to its source",
+   "many": "One",
+   "answers": "Does the anime adapt a source, or is it its own source?",
+   "said": "Anime-first is new as a value: the 39 series with no relation today are the 39 stored as original",
+   "today": [
+    "adaptation",
+    "parallel"
+   ],
+   "values": [
+    [
+     "Adaptation",
+     "The anime adapts the source",
+     "labels page"
+    ],
+    [
+     "Anime-first",
+     "The anime is its own source. A manga made beside it or after it is not its source",
+     "labels page"
+    ],
+    [
+     "Parallel telling",
+     "Two official tellings of one outline that was never published, by my ruling",
+     "labels page"
+    ],
+    [
+     "Not known yet",
+     "Whether the anime adapts a source is not known yet",
+     "W8"
+    ]
+   ]
+  },
+  {
+   "block": "A series",
+   "name": "Chapters",
+   "many": "One",
+   "answers": "Can episodes be tied to chapters?",
+   "said": "loose becomes Loosely mapped; the answer is worked out from what the series holds",
+   "today": [
+    "chapter",
+    "loose"
+   ],
+   "values": [
+    [
+     "Mapped",
+     "Episodes are tied to chapters",
+     "labels page"
+    ],
+    [
+     "Out of order",
+     "Over half its mapped episodes go back in the source: no continue point on its rows",
+     "RM58"
+    ],
+    [
+     "Loosely mapped",
+     "Episodes are tied to chapters, out of the source's order: no series-wide position or continue point",
+     "labels page"
+    ],
+    [
+     "Nothing to map",
+     "The source has no chapters: an anime-first series, a visual novel, a video game",
+     "W3"
+    ],
+    [
+     "Not mapped yet",
+     "The series has a source, and no episode is tied to a chapter yet",
+     "W3"
+    ]
+   ]
+  },
+  {
+   "block": "A series",
+   "name": "Source status",
+   "many": "One",
+   "answers": "Is the source still coming out?",
+   "said": "Stored as \"manga_status\" today; None means no source, and the 57 with a source nothing reads show Not read yet",
+   "today": [
+    "finished",
+    "publishing",
+    "hiatus",
+    "discontinued",
+    "none"
+   ],
+   "values": [
+    [
+     "Finished",
+     "The source has ended",
+     "labels page"
+    ],
+    [
+     "Publishing",
+     "The source is still coming out",
+     "labels page"
+    ],
+    [
+     "Hiatus",
+     "The source is paused, not ended",
+     "labels page"
+    ],
+    [
+     "Discontinued",
+     "Stopped without an ending",
+     "RM79"
+    ],
+    [
+     "None",
+     "No separate source: an anime-first series",
+     "labels page"
+    ],
+    [
+     "Not read yet",
+     "The series has a source, and nothing reads its status yet",
+     "W7"
+    ]
+   ]
+  },
+  {
+   "block": "A series",
+   "name": "The anime's run",
+   "many": "One",
+   "answers": "Is the anime still airing?",
+   "said": "Hiatus and Cancelled are new",
+   "today": [
+    "airing",
+    "upcoming"
+   ],
+   "values": [
+    [
+     "Finished",
+     "The anime has ended",
+     "labels page"
+    ],
+    [
+     "Airing",
+     "New episodes are coming out",
+     "labels page"
+    ],
+    [
+     "Upcoming",
+     "A new season, or the series itself, is announced, and nothing is airing",
+     "labels page"
+    ],
+    [
+     "Hiatus",
+     "Started, and paused",
+     "labels page"
+    ],
+    [
+     "Cancelled",
+     "Announced or started, and called off",
+     "labels page"
+    ]
+   ]
+  },
+  {
+   "block": "A series",
+   "name": "Shown",
+   "many": "One",
+   "answers": "Does a visitor see it?",
+   "said": "As today",
+   "today": [
+    "public",
+    "staged"
+   ],
+   "values": [
+    [
+     "Public",
+     "In the list and the search",
+     "labels page"
+    ],
+    [
+     "Staged",
+     "Not in the list or the search yet, and reachable by its address",
+     "labels page"
+    ]
+   ]
+  },
+  {
+   "block": "A series",
+   "name": "Locked",
+   "many": "One",
+   "answers": "Is it closed to refreshes, by my ruling?",
+   "said": "Nothing set today",
+   "today": [],
+   "values": [
+    [
+     "Locked",
+     "Every value in the series is closed, however it was settled",
+     "labels page"
+    ],
+    [
+     "Open",
+     "Not locked: a refresh may still change it",
+     "labels page"
+    ]
+   ]
+  },
+  {
+   "block": "A series",
+   "name": "Series relation",
+   "many": "Any number",
+   "answers": "How do two series in the catalog relate?",
+   "said": "AniList's words; one direction stored",
+   "today": [
+    "sequel",
+    "prequel",
+    "alternative",
+    "parent",
+    "spin_off",
+    "remake"
+   ],
+   "values": [
+    [
+     "Sequel",
+     "Continues it",
+     "labels page"
+    ],
+    [
+     "Prequel",
+     "Comes before it",
+     "labels page"
+    ],
+    [
+     "Alternative",
+     "Another version of the same story",
+     "labels page"
+    ],
+    [
+     "Parent",
+     "The main series a side story or a spin-off belongs to",
+     "labels page"
+    ],
+    [
+     "Side story",
+     "The same events from another point of view, where I ruled it; AniList's broader sense where it wrote the row",
+     "labels page"
+    ],
+    [
+     "Spin-off",
+     "The same world, another focus",
+     "labels page"
+    ],
+    [
+     "Remake",
+     "The same story made again",
+     "labels page"
+    ],
+    [
+     "Re-edit",
+     "The same episodes recut: One Piece Log, Dragon Ball Kai. New",
+     "labels page"
+    ]
+   ]
+  },
+  {
+   "block": "A series",
+   "name": "A parallel telling: an arc",
+   "many": "One an arc",
+   "answers": "Who tells this arc?",
+   "said": "Dragon Ball Super only, today. anime_only here is studio padding: its episodes are filler unless the author took them in",
+   "today": [
+    "shared",
+    "anime_only",
+    "manga_only"
+   ],
+   "values": [
+    [
+     "Both",
+     "The anime and the manga each tell it",
+     "labels page"
+    ],
+    [
+     "Anime alone",
+     "Only the anime has it: studio padding. Its episodes are filler unless the author took them in",
+     "labels page"
+    ],
+    [
+     "Manga alone",
+     "Only the manga has it",
+     "labels page"
+    ],
+    [
+     "Another work",
+     "The arc retells another licensed work, named in its note",
+     "labels page"
+    ]
+   ]
+  },
+  {
+   "block": "A series",
+   "name": "A parallel telling: an episode",
+   "many": "One an episode",
+   "answers": "Does this episode match the manga's version of the same event?",
+   "said": "Dragon Ball Super only, today. Stored as aligned, divergent and anime_only",
+   "today": [
+    "aligned",
+    "divergent"
+   ],
+   "values": [
+    [
+     "Same",
+     "Both tell it the same way",
+     "labels page"
+    ],
+    [
+     "Told differently",
+     "The same event, told another way",
+     "labels page"
+    ],
+    [
+     "No manga version",
+     "Inside an arc both tell, the anime has an event the manga does not. Canon",
+     "labels page"
+    ]
+   ]
+  },
+  {
+   "block": "Material that is not in the source",
+   "name": "Placed outside the story",
+   "many": "When it applies, on an anime-first series",
+   "answers": "Who placed a Filler episode outside the story its creators tell?",
+   "said": "New, from call 8. Nothing stored today",
+   "values": [
+    [
+     "By the creator",
+     "The creator says it stands outside the main line. Paranoia Agent 8 to 10",
+     "call 8"
+    ],
+    [
+     "By the studio",
+     "The studio says so",
+     "call 8"
+    ],
+    [
+     "By the fans",
+     "Read as filler by viewers and critics, with nothing from the makers",
+     "call 8"
+    ]
+   ],
+   "today": []
+  }
+ ]
+}

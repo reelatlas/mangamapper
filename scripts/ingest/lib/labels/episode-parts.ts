@@ -1,7 +1,7 @@
 // The labels of the block "Each part of an episode" (RM58 wave 4b stage 1; the words are Sean's,
 // settled 2026-12-13 on the labels page and in the calls that followed it).
 // One record a question. A word is added, renamed or retired here, in its record;
-// labels.test.ts holds the records to the frozen baseline in ./baseline/2026-12-15-continue/.
+// labels.test.ts holds the records to the frozen baseline in ./baseline/2026-12-15-rows/.
 // Pure: no database import (P2).
 import type { LabelQuestion } from './types';
 
@@ -89,6 +89,12 @@ export const EPISODE_PARTS: LabelQuestion[] = [
       { key: 'as_written', label: 'As written', means: 'Follows the chapter as it is', status: 'agreed', agreedAt: 'labels page',
         stored: [],
       },
+      // RM78 call 1 (2026-12-15)
+      { key: 'whole_chapter', label: 'Whole chapter', means: 'The episode adapts the whole chapter: shown as the bare number, never as a tag', status: 'in_use', agreedAt: 'RM78',
+        stored: [
+          { table: 'episode_chapters', column: 'extent', key: 'whole', who: 'rule' },
+        ],
+      },
       { key: 'out_of_order', label: 'Out of order', means: 'The source\'s events in another order', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'episode_annotations', column: 'kind', key: 'rearranged', who: 'rule' },
@@ -97,11 +103,19 @@ export const EPISODE_PARTS: LabelQuestion[] = [
       { key: 'shortened', label: 'Shortened', means: 'Chapters cut down', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'episode_annotations', column: 'kind', key: 'abridged', who: 'rule' },
+          { table: 'episode_chapters', column: 'extent', key: 'shortened', who: 'rule' },
         ],
       },
       { key: 'partially_adapted', label: 'Partially adapted', means: 'Only part of the chapter, or of the chapters, it covers', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'episode_annotations', column: 'kind', key: 'partial', who: 'rule' },
+          { table: 'episode_chapters', column: 'extent', key: 'partially_adapted', who: 'rule' },
+        ],
+      },
+      // RM78 call 2 (2026-12-15)
+      { key: 'a_few_pages', label: 'A few pages', means: 'Five pages or fewer at an episode\'s edge, owned by the neighboring episode', status: 'in_use', agreedAt: 'RM78',
+        stored: [
+          { table: 'episode_chapters', column: 'extent', key: 'few_pages', who: 'rule' },
         ],
       },
       { key: 'minor_changes', label: 'Minor changes', means: 'The same events, with small differences in staging or detail', status: 'in_use', agreedAt: 'labels page',
@@ -122,6 +136,14 @@ export const EPISODE_PARTS: LabelQuestion[] = [
       { key: 'moved_scene', label: 'Moved scene', means: 'A scene or a bonus chapter from elsewhere in the source, placed here', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'episode_annotations', column: 'kind', key: 'graft', who: 'rule' },
+          { table: 'episode_chapters', column: 'extent', key: 'moved_scene', who: 'rule' },
+        ],
+      },
+      // RM78 call 3 (2026-12-15). reshown is a boolean column: its true is read as the text 'true' (index.ts#resolveStored);
+      // its false says nothing and is left empty (outside.ts)
+      { key: 're_shown', label: 'Re-shown', means: 'Shown before, and shown again here: first adapted in an earlier episode', status: 'in_use', agreedAt: 'RM78',
+        stored: [
+          { table: 'episode_chapters', column: 'reshown', key: 'true', who: 'rule' },
         ],
       },
     ],

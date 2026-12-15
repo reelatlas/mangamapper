@@ -1,7 +1,7 @@
 // The labels of the block "A chapter position" (RM58 wave 4b stage 1; the words are Sean's,
 // settled 2026-12-13 on the labels page and in the calls that followed it).
 // One record a question. A word is added, renamed or retired here, in its record;
-// labels.test.ts holds the records to the frozen baseline in ./baseline/2026-12-15-continue/ (the continue point's
+// labels.test.ts holds the records to the frozen baseline in ./baseline/2026-12-15-rows/ (the continue point's
 // words of RM58 rows L1 to L9, my calls of 2026-12-13 to 2026-12-15).
 // Pure: no database import (P2).
 import type { LabelQuestion } from './types';

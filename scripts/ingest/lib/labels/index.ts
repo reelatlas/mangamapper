@@ -21,7 +21,7 @@ export { OUTSIDE };
 
 /** the frozen baseline the records are held to (./baseline/<date>/): labels.test.ts reads it, gen-labels.ts names it.
  * Moved only on Sean's word, by a kept script (scripts/restructure/labels-baseline-<date>.ts) */
-export const LABELS_BASELINE = '2026-12-15-continue'; // a folder's name, never read as a date (RM79)
+export const LABELS_BASELINE = '2026-12-15-rows'; // a folder's name, never read as a date (RM79)
 
 /** every question, block by block, each block's questions in the order of the baseline */
 export const LABEL_QUESTIONS: LabelQuestion[] = [...EPISODE_AND_WORK, ...EPISODE_PARTS, ...NOT_IN_SOURCE, ...ANY_VALUE, ...CHAPTER_POSITION, ...SERIES];
@@ -42,7 +42,10 @@ const WHO_RANK: Record<Who, number> = { rule: 0, look: 1, fix: 2 };
 /** the strongest who of a split word's targets: a fix over a look over a rule */
 export const strongestWho = (whos: Who[]): Who => whos.reduce<Who>((w, x) => (WHO_RANK[x] > WHO_RANK[w] ? x : w), 'rule');
 const NULL_KEY = '\u0000null';
-const at = (table: string, column: string, value: string | null) => `${table}.${column}=${value === null ? NULL_KEY : value}`;
+/** a stored value as the records key it: a boolean column's value as its text, 'true' or 'false', the way Postgres
+ * writes it (episode_chapters.reshown, RM78) */
+export type StoredValue = string | boolean | null | undefined;
+const at = (table: string, column: string, value: string | boolean | null) => `${table}.${column}=${value === null ? NULL_KEY : String(value)}`;
 
 type Hit = { q: LabelQuestion; v: LabelValue; who: Who };
 const HITS = new Map<string, Hit[]>();
@@ -57,8 +60,8 @@ for (const q of LABEL_QUESTIONS) {
 const OUTSIDE_AT = new Map(OUTSIDE.filter((o) => !o.joinedBy).map((o) => [at(o.table, o.column, o.key ?? null), o]));
 const JOINED = OUTSIDE.filter((o) => o.joinedBy);
 
-/** what the map of the baseline (2026-12-15-continue) says for a stored word, read by its table and column */
-export function resolveStored(table: StoredTable | string, column: string, value: string | null | undefined): Resolved {
+/** what the map of the baseline (2026-12-15-rows) says for a stored word, read by its table and column */
+export function resolveStored(table: StoredTable | string, column: string, value: StoredValue): Resolved {
   const v = value ?? null;
   const hits = HITS.get(at(table, column, v));
   if (hits?.length) {
@@ -68,7 +71,7 @@ export function resolveStored(table: StoredTable | string, column: string, value
   }
   const out = OUTSIDE_AT.get(at(table, column, v));
   if (out) return { kind: out.kind };
-  if (v !== null) {
+  if (typeof v === 'string') {
     const joined = JOINED.find((o) => o.table === table && o.column === column && v.includes(o.joinedBy));
     if (joined) return { kind: joined.kind };
   }
@@ -76,7 +79,7 @@ export function resolveStored(table: StoredTable | string, column: string, value
 }
 
 /** a stored word some record names */
-export const isKnown = (table: StoredTable | string, column: string, value: string | null | undefined): boolean => resolveStored(table, column, value).kind !== 'unknown';
+export const isKnown = (table: StoredTable | string, column: string, value: StoredValue): boolean => resolveStored(table, column, value).kind !== 'unknown';
 
 const BY_ID = new Map(LABEL_QUESTIONS.map((q) => [q.id, q]));
 export const question = (id: string): LabelQuestion | undefined => BY_ID.get(id);

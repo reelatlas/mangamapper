@@ -57,9 +57,10 @@ describe('RM78: the words of episode_chapters', () => {
     expect(newestCheck(ALL, 'chapter_anchors', 'chapter_anchors_source_check', 'source').sort()).toEqual([...EPISODE_CHAPTER_WRITERS].sort());
   });
 
-  it("takes the Source list from the registry's Source question, with scan_reader added", () => {
+  // since the labels baseline 2026-12-15-rows the registry's Source question has Scan reader, last, as the list has it
+  it("takes the Source list from the registry's Source question, scan_reader included", () => {
     const source = question('source')!.values.filter((v) => v.status !== 'retired').map((v) => v.key);
-    expect([...EPISODE_CHAPTER_SOURCE_KINDS]).toEqual([...source, 'scan_reader']);
+    expect([...EPISODE_CHAPTER_SOURCE_KINDS]).toEqual(source);
   });
 
   it("takes the Certainty list from the registry's Certainty question", () => {
