@@ -1,7 +1,9 @@
 // The labels registry held to the frozen baseline of 2026-12-14 (RM58 wave 4b stage 2a): the baseline of
 // 2026-12-13 (stage 1) moved on Sean's word of 2026-12-14, his answers to the label calls, with edits under W2, W3,
 // W4, W5, W6, W7, W8, W9, W13, W14, W15 and W19, by scripts/restructure/labels-baseline-2026-12-14.ts; then
-// 2026-12-14-rm79, the source status Discontinued (RM79), by scripts/restructure/labels-baseline-2026-12-14-rm79.ts. The words are Sean's, so a record that drifts from the
+// 2026-12-14-rm79, the source status Discontinued (RM79), by scripts/restructure/labels-baseline-2026-12-14-rm79.ts; then
+// 2026-12-15-continue, the continue point's words (RM58 rows L1 to L9, Sean's calls of 2026-12-13 to 2026-12-15) and
+// RM79's how line, by scripts/restructure/labels-baseline-2026-12-15-continue.ts. The words are Sean's, so a record that drifts from the
 // baseline fails here until the baseline itself is moved on his word.
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -177,6 +179,43 @@ describe('resolveStored', () => {
     expect(resolveStored('series', 'manga_status', 'publishing')).toEqual({ kind: 'lands', targets: [{ question: 'source_status', value: 'publishing' }], who: 'rule' });
     expect(resolveStored('series', 'manga_status', 'none')).toEqual({ kind: 'lands', targets: [{ question: 'source_status', value: 'none' }, { question: 'source_status', value: 'not_read_yet' }], who: 'rule' });
     expect(resolveStored('episode_annotations', 'kind', 'divergence')).toMatchObject({ kind: 'lands', who: 'look' });
+  });
+
+  // the continue point in the words of 2026-12-15 (RM58 L1 to L9); the keys renamed with the labels, since nothing
+  // outside the registry read the old ones
+  it('reads open as Partially adapted (RM58 L1)', () => {
+    expect(resolveStored('chapter_anchors', 'continue_kind', 'open')).toEqual({ kind: 'lands', targets: [{ question: 'continue_point', value: 'partially_adapted' }], who: 'rule' });
+    expect(valueOf('continue_point', 'partially_adapted')?.label).toBe('Partially adapted');
+    expect(valueOf('continue_point', 'mid_chapter')).toBeUndefined();
+  });
+
+  it('reads post_series as Last episode (RM58 L2)', () => {
+    expect(resolveStored('chapter_anchors', 'continue_kind', 'post_series')).toEqual({ kind: 'lands', targets: [{ question: 'continue_point', value: 'last_episode' }], who: 'rule' });
+    expect(valueOf('continue_point', 'last_episode')).toMatchObject({ label: 'Last episode', means: 'The source goes on past the anime' });
+    expect(valueOf('continue_point', 'after_the_finale')).toBeUndefined();
+  });
+
+  it('reads hole as retired, the way parity is (RM58 L3)', () => {
+    expect(resolveStored('chapter_anchors', 'continue_kind', 'hole')).toEqual({ kind: 'retired' });
+    expect(valueOf('continue_point', 'hole')).toMatchObject({ label: 'Skipped chapter', status: 'retired' });
+  });
+
+  it('has Manga fully adapted, agreed and stored nowhere (RM58 L5)', () => {
+    expect(valueOf('continue_point', 'manga_fully_adapted')).toMatchObject({ label: 'Manga fully adapted', status: 'agreed', agreedAt: 'RM58', stored: [] });
+  });
+
+  it('reads walk as three values, told apart by the two chapter numbers (RM58 L8, L9)', () => {
+    expect(resolveStored('chapter_anchors', 'continue_kind', 'walk')).toEqual({ kind: 'lands', targets: [
+      { question: 'continue_point', value: 'partially_adapted' }, { question: 'continue_point', value: 'next_chapter' }, { question: 'continue_point', value: 'next_new_chapter' },
+    ], who: 'rule' });
+    expect(valueOf('continue_point', 'next_new_chapter')).toMatchObject({ label: 'Next new chapter', status: 'in_use', agreedAt: 'RM58' });
+    expect(question('continue_point')!.values.filter((v) => v.status !== 'retired').map((v) => v.key)).toEqual(['partially_adapted', 'next_chapter', 'next_new_chapter', 'last_episode', 'manga_fully_adapted']);
+  });
+
+  it("reads a series' chapters with Out of order, agreed and stored nowhere (RM58 L6)", () => {
+    expect(valueOf('chapters', 'out_of_order')).toMatchObject({ label: 'Out of order', status: 'agreed', agreedAt: 'RM58', stored: [] });
+    expect(question('chapters')!.values.map((v) => v.key)).toEqual(['mapped', 'out_of_order', 'loosely_mapped', 'nothing_to_map', 'not_mapped_yet']);
+    expect(resolveStored('series', 'mapping_mode', 'loose')).toEqual({ kind: 'lands', targets: [{ question: 'chapters', value: 'loosely_mapped' }], who: 'rule' });
   });
 
   it('calls a stored word the map does not have unknown', () => {

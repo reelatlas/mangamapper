@@ -1,7 +1,7 @@
 // The labels of the block "A series" (RM58 wave 4b stage 1; the words are Sean's,
 // settled 2026-12-13 on the labels page and in the calls that followed it).
 // One record a question. A word is added, renamed or retired here, in its record;
-// labels.test.ts holds the records to the frozen baseline in ./baseline/2026-12-14-rm79/.
+// labels.test.ts holds the records to the frozen baseline in ./baseline/2026-12-15-continue/.
 // Pure: no database import (P2).
 import type { LabelQuestion } from './types';
 
@@ -110,6 +110,9 @@ export const SERIES: LabelQuestion[] = [
           { table: 'series', column: 'mapping_mode', key: 'chapter', who: 'rule', how: 'The answer is worked out from what the series holds' },
         ],
       },
+      { key: 'out_of_order', label: 'Out of order', means: 'Over half its mapped episodes go back in the source: no continue point on its rows', status: 'agreed', agreedAt: 'RM58',
+        stored: [],
+      },
       { key: 'loosely_mapped', label: 'Loosely mapped', means: 'Episodes are tied to chapters, out of the source\'s order: no series-wide position or continue point', status: 'in_use', agreedAt: 'labels page',
         stored: [
           { table: 'series', column: 'mapping_mode', key: 'loose', who: 'rule' },
@@ -152,7 +155,7 @@ export const SERIES: LabelQuestion[] = [
       },
       { key: 'discontinued', label: 'Discontinued', means: 'Stopped without an ending', status: 'in_use', agreedAt: 'RM79',
         stored: [
-          { table: 'series', column: 'manga_status', key: 'discontinued', who: 'rule', how: 'On no series today: only a ruling stores it' },
+          { table: 'series', column: 'manga_status', key: 'discontinued', who: 'rule', how: 'Stored by a ruling, or where AniList marks the source cancelled' },
         ],
       },
       { key: 'none', label: 'None', means: 'No separate source: an anime-first series', status: 'in_use', agreedAt: 'labels page',

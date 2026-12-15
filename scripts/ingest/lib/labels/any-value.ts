@@ -1,7 +1,7 @@
 // The labels of the block "Any stored value" (RM58 wave 4b stage 1; the words are Sean's,
 // settled 2026-12-13 on the labels page and in the calls that followed it).
 // One record a question. A word is added, renamed or retired here, in its record;
-// labels.test.ts holds the records to the frozen baseline in ./baseline/2026-12-14-rm79/.
+// labels.test.ts holds the records to the frozen baseline in ./baseline/2026-12-15-continue/.
 // Pure: no database import (P2).
 import type { LabelQuestion } from './types';
 
@@ -77,7 +77,7 @@ export const ANY_VALUE: LabelQuestion[] = [
         stored: [
           { table: 'chapter_anchors', column: 'source', key: 'manual', who: 'rule', how: 'Researched, all of them. Ruled is written from here on' },
           { table: 'episode_annotations', column: 'origin', key: 'research', who: 'rule' },
-          { table: 'chapter_anchors', column: 'continue_source', key: 'manual', who: 'rule', how: 'Hand-set and frozen: no healer may overwrite it. Not counted yet' },
+          { table: 'chapter_anchors', column: 'continue_source', key: 'manual', who: 'rule', how: 'Hand-set and frozen: no healer may overwrite it' },
           { table: 'volume_boundaries', column: 'source', key: 'research', who: 'rule' },
         ],
       },
@@ -85,7 +85,7 @@ export const ANY_VALUE: LabelQuestion[] = [
         stored: [
           { table: 'episodes', column: 'minted_by', key: 'manual', who: 'rule', how: 'Certainty: Ruled, with the source the ruling cites' },
           { table: 'episode_annotations', column: 'origin', key: 'ruling', who: 'rule' },
-          { table: 'chapter_anchors', column: 'continue_source', key: 'manual', who: 'rule', how: 'Hand-set and frozen: no healer may overwrite it. Not counted yet' },
+          { table: 'chapter_anchors', column: 'continue_source', key: 'manual', who: 'rule', how: 'Hand-set and frozen: no healer may overwrite it' },
         ],
       },
     ],
