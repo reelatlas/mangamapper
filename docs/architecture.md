@@ -282,7 +282,15 @@ vocabulary · `N31` watch-order entries · `G46` fractional staging.
   streamingEpisodes; paginated collections (staff, characters) cost extra
   requests — on-demand per series later, never in the sweep.
 
-Rules: `T20` source_type derivation · `T22` manga_status vocabulary.
+The source status (`series.manga_status`) is written through
+`lib/rulings/source-kinds.ts#mangaStatusFor` by `resolveSeries` on its full
+path and `chain.ts#aggregate`, which pick the manga node, and through
+`stagedSourceStatus` (the row's `manga_anilist_id` on its head's staged
+edges) by `refreshStitchedVolatile`, the stitched branch of `resolveSeries`
+and `rekeySeries`, which keep the row's manga; `heal-source-status.ts`
+asserts both the ruling and the staged value over standing rows (`G61`).
+
+Rules: `T20` source_type derivation · `T22` manga_status vocabulary · `G61` the source status on every path that stamps resolved.
 
 ## 8. Franchise structure as a system (Sean's rulings, 2026-08-22)
 

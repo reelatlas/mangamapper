@@ -1105,4 +1105,31 @@ export const RULES: Rule[] = [
     status: 'live',
     see: ['I42', 'I43', 'I44', 'P39', 'G51', 'G47', 'G58', 'G50', 'R4', 'I21', 'T25', 'P3'],
   },
+  {
+    id: 'G61',
+    aliases: ['stored source status follows staging', 'source status on every refresh path', 'stagedSourceStatus', 'sourceStatusWrite', 'stitchedVolatileUpdate', 'the volatile path writes the source status', 'a stamp hides a field it did not write'],
+    family: 'G',
+    title: 'Every path that stamps resolved writes the source status',
+    statement:
+      "A series' stored source status (series.manga_status) is what mangaStatusFor gives for the manga node staged for it, on every path that marks the series resolved: the full resolve and aggregate pick the node, and a path that keeps the row's manga (refreshStitchedVolatile, the stitched branch of resolveSeries, rekeySeries) reads it again through lib/rulings/source-kinds.ts#stagedSourceStatus, the node on the head's staged relation edges (the row's anilist_id) whose id is the row's manga_anilist_id, before it stamps. A ruled status holds over staging on every path (T32). A stored manga id the head's edges do not hold cannot be told: the stored value is left alone, never a default written over it (P6). A stored status that staging contradicts is listed by the census and repaired by heal-source-status, whose dry run is read first.",
+    why:
+      "2026-12-15: six series stored 'publishing' while the manga staged for them read FINISHED or CANCELLED (Witch Watch, The Summer Hikaru Died, High School of the Dead, Sakamoto Days, Seraph of the End, In the Clear Moonlit Dusk). lib/anilist-refresh.ts#resolveInputsOf sends a series with no AFL page, or more than one ranged component, to refreshStitchedVolatile, which wrote the aired and total episodes, dates, status and metrics and never manga_status, then stamped the components resolved (G58), so the refresh saw no debt and never queued the series again; the stitched branch of resolveSeries did the same. The chapter and volume totals have the same gap and are a decision of their own.",
+    ruledBy: 'session',
+    ruledOn: '2026-12-15',
+    origin: "the session's brief for builder S, 2026-12-15 (the rule's words; CANCELLED -> discontinued on my yes of the same day)",
+    enforcement: [
+      { path: 'scripts/ingest/lib/rulings/source-kinds.ts', symbol: 'stagedSourceStatus' },
+      { path: 'scripts/ingest/lib/rulings/source-kinds.ts', symbol: 'stagedMangaNode' },
+      { path: 'scripts/ingest/lib/rulings/source-kinds.ts', symbol: 'sourceStatusWrite' },
+      { path: 'scripts/ingest/lib/resolve.ts', symbol: 'stitchedVolatileUpdate' },
+      { path: 'scripts/ingest/lib/resolve.ts', symbol: 'refreshStitchedVolatile' },
+      { path: 'scripts/ingest/lib/resolve.ts', symbol: 'resolveSeries' },
+      { path: 'scripts/ingest/lib/chain.ts', symbol: 'rekeySeries' },
+    ],
+    layer: 'writer',
+    auditClass: [],
+    witnesses: ['Witch Watch, The Summer Hikaru Died, High School of the Dead, Sakamoto Days, Seraph of the End, In the Clear Moonlit Dusk (2026-12-15: stored publishing over a FINISHED or CANCELLED manga)', 'scripts/ingest/lib/resolve-volatile.test.ts'],
+    status: 'live',
+    see: ['G58', 'T22', 'T32', 'P6', 'P2', 'P5'],
+  },
 ];

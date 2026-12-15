@@ -67,4 +67,13 @@ describe('rekeySeries: the status gate keyed by the stored id (RM79)', () => {
   it('fails closed on a ruled value outside the vocabulary', () => {
     expect(() => rekeySeries(built('a', 'FINISHED', {}), 'b', chainWith('FINISHED'), { b: 'cancelled' })).toThrow(/outside the source status vocabulary/);
   });
+
+  it('refuses a stored manga id the head\'s edges do not hold (G61), never writing a default', () => {
+    const row = { ...built('a', 'FINISHED', {}), manga_anilist_id: 1234 };
+    expect(() => rekeySeries(row, 'a', chainWith('FINISHED'), {})).toThrow(/cannot be told: refused \(G61\)/);
+  });
+
+  it("reads CANCELLED as 'discontinued' for the stored id (my yes of 2026-12-15)", () => {
+    expect(rekeySeries(built('witch', 'CANCELLED', {}), 'witch-watch', chainWith('CANCELLED'), {}).manga_status).toBe('discontinued');
+  });
 });

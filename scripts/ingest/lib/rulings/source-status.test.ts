@@ -4,7 +4,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { ALL_RULINGS } from './index';
-import { MANGA_STATUS_MAP, MANGA_STATUS_VALUES, SOURCE_STATUS_ENTRIES, SOURCE_STATUS_OVERRIDES, isMangaStatus, mangaStatusFor, mangaStatusOf, sourceStatusDrift } from './source-kinds';
+import { MANGA_STATUS_MAP, MANGA_STATUS_VALUES, SOURCE_STATUS_ENTRIES, SOURCE_STATUS_OVERRIDES, isMangaStatus, mangaStatusFor, mangaStatusOf, sourceStatusDrift, sourceStatusWrite, stagedMangaNode, stagedSourceStatus } from './source-kinds';
 
 // vitest runs from the repo root (vite.config.ts)
 const MIGRATIONS = resolve(process.cwd(), 'supabase/migrations');
@@ -152,5 +152,48 @@ describe('standing rows against the map: sourceStatusDrift (the healer and rulin
     expect(sourceStatusDrift(rows, { b: 'discontinued', d: 'finished' })).toEqual({ drift: [], refused: [], missing: [] });
     expect(sourceStatusDrift(rows, {})).toEqual({ drift: [], refused: [], missing: [] });
     expect(sourceStatusDrift([], {})).toEqual({ drift: [], refused: [], missing: [] });
+  });
+});
+
+// G61 (2026-12-15): a standing row's source status read again from staging, the one lookup the refresh writers, the
+// healer, the census and rekeySeries share. Each case gives the map by hand.
+describe('stagedSourceStatus: the stored manga id on the head\'s staged edges (G61)', () => {
+  const head = (status: string | null, id = 37438) => ({ relations: { edges: [
+    { node: { id: 9, status: 'FINISHED' } },
+    { node: { id, status } },
+  ] } });
+
+  it.each(TODAY.filter(([, n]) => n != null))('reads %s on the node the row names, as mangaStatusFor gives it', (_name, node, word) => {
+    expect(stagedSourceStatus('a-series', 37438, head(node!.status), {})).toBe(word);
+    expect(sourceStatusWrite('a-series', 37438, head(node!.status), {})).toEqual({ manga_status: word });
+  });
+
+  it("reads CANCELLED as 'discontinued' (my yes of 2026-12-15)", () => {
+    expect(stagedSourceStatus('witch-watch', 37438, head('CANCELLED'), {})).toBe('discontinued');
+  });
+
+  it("is 'none' where the row attaches no manga, staged head or not", () => {
+    expect(stagedSourceStatus('a-series', null, head('RELEASING'), {})).toBe('none');
+    expect(stagedSourceStatus('a-series', null, null, {})).toBe('none');
+  });
+
+  it('cannot tell where the stored id is not on the edges or the head is not staged: nothing is written', () => {
+    expect(stagedMangaNode(1234, head('FINISHED'))).toBeUndefined();
+    expect(stagedSourceStatus('a-series', 1234, head('FINISHED'), {})).toBeNull();
+    expect(stagedSourceStatus('a-series', 37438, null, {})).toBeNull();
+    expect(stagedSourceStatus('a-series', 37438, { relations: { edges: [] } }, {})).toBeNull();
+    expect(sourceStatusWrite('a-series', 1234, head('FINISHED'), {})).toEqual({});
+  });
+
+  it('holds a ruled id over staging, a node found or not', () => {
+    const map = { 'a-series': 'discontinued' };
+    for (const h of [head('RELEASING'), head('FINISHED'), null]) {
+      for (const id of [37438, 1234, null]) expect(stagedSourceStatus('a-series', id, h, map)).toBe('discontinued');
+    }
+    expect(stagedSourceStatus('other', 37438, head('RELEASING'), map)).toBe('publishing');
+  });
+
+  it('fails closed on a ruled value outside the vocabulary', () => {
+    expect(() => stagedSourceStatus('a-series', 37438, head('FINISHED'), { 'a-series': 'cancelled' })).toThrow(/outside the source status vocabulary/);
   });
 });

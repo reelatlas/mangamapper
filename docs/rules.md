@@ -193,7 +193,7 @@
 - `I47` A tag routes; only research or a ruling asserts the fact — aka `a tag routes, research asserts`, `the source tag is a routing hint`, `relation type is a routing hint`, `sources are evidence never truth`, `the owner-instrument edge counts`, `E15`, `the second root`
 - `I48` Short-form spin-offs are related works, never series — aka `the shorts gate`, `short-form route`, `chibi shorts`, `short-form spin-off`, `a shorts spin-off is an extra`, `TV_SHORT spin-off`, `five-minute ONA`, `isShortForm`, `related_work_short_unlisted`, `SHORT_FORM_MAX_MINUTES`
 
-**G — Gates & freshness (sources)** (50)
+**G — Gates & freshness (sources)** (51)
 - `G1` The flag rule: nothing suspicious auto-applies — aka `flag rule`, `the flag rule`, `the confirm queue`, `nothing suspicious ever auto-applies`
 - `G3` Recurring conditions flag once; only Sean dismisses — aka `fileFlagOnce`, `once-per-open-kind`
 - `G4` Permanent conditions leave the open queue *(planned)* — aka `dismissed_permanent`, `permanent-flag disposition`, `A-8`
@@ -244,6 +244,7 @@
 - `G58` Budgeted edges: structural hash, deferral, closed run row — aka `budgeted edge`, `structural hash`, `volatile fields`, `edge wall clock`, `run_stuck`, `deferred not skipped`, `the refresh-anilist lesson`, `aniListHash`, `time budget`, `resolved_hash`, `resolve debt`, `anilist_resolve_debt`, `airing-first queue`, `refreshAniList`, `stampResolved`, `the catch-up`, `the airing writer fix`
 - `G59` The mint rule: who creates the grid when AFL has nothing — aka `the mint rule`, `who mints the grid`, `grid minting`, `ruled wiki page`, `WIKI_PAGES`, `MINTED_GRIDS`, `manual grid`, `grid_unminted`, `AFL has nothing`, `wiki writer dry run`, `family-offset carry`, `companion-table guard`, `the finder searches every variant`, `titleCased`, `extractMainArticles`, `season sub-articles`
 - `G60` Rankings are a reader: a ranked queue, never authority — aka `rankings`, `the rankings reader`, `AniList rankings`, `ingest_anilist_rankings`, `seed_candidate`, `the seed queue`, `seed engine`, `product fit`, `productFitScore`, `the score`, `refresh-discovery`, `the fifth bundle`, `weekly discovery`, `LISTS`, `snapshotRankings`, `seedCandidates`, `manga-first`, `popularity is a sort key`, `rank is a sort key`, `top 500`
+- `G61` Every path that stamps resolved writes the source status — aka `stored source status follows staging`, `source status on every refresh path`, `stagedSourceStatus`, `sourceStatusWrite`, `stitchedVolatileUpdate`, `the volatile path writes the source status`, `a stamp hides a field it did not write`
 
 **V — Volumes & boundaries** (11)
 - `V1` Monotonic starts, or the row is not data — aka `monotonic-start gate`, `MONOTONIC-START rule`, `monotonic boundaries`, `monotonic starts`, `Sailor Moon v3 report`, `Sailor Moon "v3: chs 10-3"`
@@ -3340,6 +3341,20 @@ AniList's ranked lists are a READER of an existing source, never a fifth source 
 - retired wording (P38): “airing / upcoming novel-sourced, all-time popularity top 500 manga and top 200 novel, trending, and MANGA-FIRST”
 - see: I42, I43, I44, P39, G51, G47, G58, G50, R4, I21, T25, P3
 
+### G61 · Every path that stamps resolved writes the source status
+
+A series' stored source status (series.manga_status) is what mangaStatusFor gives for the manga node staged for it, on every path that marks the series resolved: the full resolve and aggregate pick the node, and a path that keeps the row's manga (refreshStitchedVolatile, the stitched branch of resolveSeries, rekeySeries) reads it again through lib/rulings/source-kinds.ts#stagedSourceStatus, the node on the head's staged relation edges (the row's anilist_id) whose id is the row's manga_anilist_id, before it stamps. A ruled status holds over staging on every path (T32). A stored manga id the head's edges do not hold cannot be told: the stored value is left alone, never a default written over it (P6). A stored status that staging contradicts is listed by the census and repaired by heal-source-status, whose dry run is read first.
+
+*Why:* 2026-12-15: six series stored 'publishing' while the manga staged for them read FINISHED or CANCELLED (Witch Watch, The Summer Hikaru Died, High School of the Dead, Sakamoto Days, Seraph of the End, In the Clear Moonlit Dusk). lib/anilist-refresh.ts#resolveInputsOf sends a series with no AFL page, or more than one ranged component, to refreshStitchedVolatile, which wrote the aired and total episodes, dates, status and metrics and never manga_status, then stamped the components resolved (G58), so the refresh saw no debt and never queued the series again; the stitched branch of resolveSeries did the same. The chapter and volume totals have the same gap and are a decision of their own.
+
+- ruled session 2026-12-15 (the session's brief for builder S, 2026-12-15 (the rule's words; CANCELLED -> discontinued on my yes of the same day))
+- layer **writer**
+- enforced: [lib/rulings/source-kinds.ts#stagedSourceStatus](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/rulings/source-kinds.ts#stagedMangaNode](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/rulings/source-kinds.ts#sourceStatusWrite](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/resolve.ts#stitchedVolatileUpdate](../scripts/ingest/lib/resolve.ts) · [lib/resolve.ts#refreshStitchedVolatile](../scripts/ingest/lib/resolve.ts) · [lib/resolve.ts#resolveSeries](../scripts/ingest/lib/resolve.ts) · [lib/chain.ts#rekeySeries](../scripts/ingest/lib/chain.ts)
+- **audit: none — automation backlog**
+- witnesses: Witch Watch, The Summer Hikaru Died, High School of the Dead, Sakamoto Days, Seraph of the End, In the Clear Moonlit Dusk (2026-12-15: stored publishing over a FINISHED or CANCELLED manga), scripts/ingest/lib/resolve-volatile.test.ts
+- aliases: stored source status follows staging, source status on every refresh path, stagedSourceStatus, sourceStatusWrite, stitchedVolatileUpdate, the volatile path writes the source status, a stamp hides a field it did not write
+- see: G58, T22, T32, P6, P2, P5
+
 ## V — Volumes & boundaries
 
 ### V1 · Monotonic starts, or the row is not data
@@ -4433,6 +4448,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - a roster run stops at the first failure → `P42`
 - a shorts spin-off is an extra → `I48`
 - a skip is a fact on the row → `C2`
+- a stamp hides a field it did not write → `G61`
 - a tag routes, research asserts → `I47`
 - a wave is the unit of loss → `P12`
 - a writer deletes only rows it minted → `G57`
@@ -5557,6 +5573,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - source relation → `I40`
 - source spaces → `N12`
 - source status Discontinued → `T32`
+- source status on every refresh path → `G61`
 - source suppressions → `G26`
 - source typing → `T20`
 - SOURCE_CHAINS → `I41`
@@ -5577,6 +5594,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - source-scope rule → `I36`
 - sources are evidence never truth → `I47`
 - sourceShifts → `N35`
+- sourceStatusWrite → `G61`
 - sourceType → `T20`
 - span override → `I39`
 - sparse guard → `G12`
@@ -5587,6 +5605,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - staged → `P39`
 - staged on seed → `P39`
 - staged series → `P39`
+- stagedSourceStatus → `G61`
 - staging freshness → `G28`
 - staging hashes make re-runs no-ops → `G9`
 - staging is greedy → `G51`
@@ -5609,10 +5628,12 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - stitch finalize gate → `I25`
 - stitch-aware expansion → `I31`
 - stitched-series guard → `I34`
+- stitchedVolatileUpdate → `G61`
 - stitcher ownership → `I34`
 - stolen slug → `I14`
 - stop and list → `A48`
 - stopped without an ending → `T32`
+- stored source status follows staging → `G61`
 - straddled chapter → `C1`
 - strict episode-cell parse → `G20`
 - structural hash → `G58`
@@ -5719,6 +5740,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - the umbrella → `I43`
 - the unverified share → `T28`
 - the verifier → `P19`
+- the volatile path writes the source status → `G61`
 - three rosters → `P33`
 - three standings → `T27`
 - three-numbers model → `C8`
@@ -5833,6 +5855,6 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 
 ## Scoreboard
 
-- rules: 296 (live 281, planned 7, superseded 8)
-- live data rules with no audit class (the automation backlog): 80
-- by layer: writer 152 · display 23 · both 35 · process 86
+- rules: 297 (live 282, planned 7, superseded 8)
+- live data rules with no audit class (the automation backlog): 81
+- by layer: writer 153 · display 23 · both 35 · process 86

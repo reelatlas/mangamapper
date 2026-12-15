@@ -295,6 +295,50 @@ export const mangaStatusFor = (
   return ruled;
 };
 
+// ---- G61 (2026-12-15): the source status of a STANDING row, read again from staging. A writer that refreshes a row
+// without re-picking its manga (refreshStitchedVolatile, the stitched branch of resolveSeries, rekeySeries) finds the
+// node the row already names: the one on the head's staged relation edges whose id is the row's manga_anilist_id, the
+// edges aggregate and resolveSeries picked it from. One copy, read by the writers, the healer and the census (P2).
+
+type StagedEdges<N> = { relations?: { edges?: { node: N }[] | null } | null };
+
+/** the node a stored manga id names on the head's staged edges: null when the row attaches no manga, undefined when the
+ * id is not on the edges or the head is not staged (cannot tell) */
+export function stagedMangaNode<N extends { id: number }>(mangaAnilistId: number | null | undefined, head: StagedEdges<N> | null | undefined): N | null | undefined {
+  if (mangaAnilistId == null) return null;
+  return head?.relations?.edges?.find((e) => e.node.id === mangaAnilistId)?.node ?? undefined;
+}
+
+/**
+ * What mangaStatusFor gives for a standing row, keyed by the id the row is stored under: a ruled status first (it holds
+ * over staging on every path, RM79), else AniList's word for the node the row's manga_anilist_id names on the head's
+ * staged edges, 'none' when no manga is attached. null = cannot tell (the stored id is not on the edges, or the head
+ * is not staged): the caller leaves the stored value alone, never a default written over it (P6). Throws, as the gate
+ * does, on a ruled value outside the vocabulary.
+ */
+export function stagedSourceStatus(
+  seriesId: string,
+  mangaAnilistId: number | null | undefined,
+  head: StagedEdges<{ id: number; status?: string | null }> | null | undefined,
+  overrides: Record<string, string> = SOURCE_STATUS_OVERRIDES,
+): string | null {
+  if (ruledSourceStatus(seriesId, overrides) !== undefined) return mangaStatusFor(seriesId, null, overrides);
+  const node = stagedMangaNode(mangaAnilistId, head);
+  if (node === undefined) return null;
+  return mangaStatusFor(seriesId, node, overrides);
+}
+
+/** the patch a refresh writer spreads into its update: the status from staging, or nothing where it cannot tell (G61) */
+export const sourceStatusWrite = (
+  seriesId: string,
+  mangaAnilistId: number | null | undefined,
+  head: StagedEdges<{ id: number; status?: string | null }> | null | undefined,
+  overrides: Record<string, string> = SOURCE_STATUS_OVERRIDES,
+): { manga_status?: string } => {
+  const told = stagedSourceStatus(seriesId, mangaAnilistId, head, overrides);
+  return told === null ? {} : { manga_status: told };
+};
+
 export type SourceStatusRow = { id: string; manga_status: string | null };
 export type SourceStatusDrift = { id: string; stored: string | null; ruled: string };
 

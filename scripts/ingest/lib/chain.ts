@@ -14,7 +14,7 @@ import { db, selectAll } from './db';
 import { mediaByIds, type AniListMedia } from './anilist';
 import { stageAniList, searchTextFor } from './resolve';
 import { slugify } from './slug';
-import { deriveSourceKind, mangaStatusFor, seriesHasSource, SOURCE_STATUS_OVERRIDES } from './rulings/source-kinds';
+import { deriveSourceKind, mangaStatusFor, seriesHasSource, SOURCE_STATUS_OVERRIDES, stagedSourceStatus } from './rulings/source-kinds';
 import { deriveSourceRelation, MANGA_LINK_OVERRIDES, pickMangaNode } from './rulings/source-relations';
 import { NOVEL_SOURCE_TYPES } from './related-works';
 import { ruledChapterSpace } from './rulings/chapter-spaces';
@@ -155,7 +155,9 @@ export async function walkChain(
  * through this, so a ruling on the stored id is never missed and a ruling on the slug never leaks to a new id. The
  * status is read again from the manga node aggregate picked (the row's manga_anilist_id on the head's edges), so for an
  * id the map does not hold it is AniList's word exactly as before. Only the id and manga_status move: source_type, the
- * manga pick and the chapter space stay as aggregate keyed them (that flaw is recorded for its own piece).
+ * manga pick and the chapter space stay as aggregate keyed them (that flaw is recorded for its own piece). The lookup is
+ * the one every refresh writer reads (G61, source-kinds.ts#stagedSourceStatus); a stored manga id the head's edges do
+ * not hold cannot happen for a row aggregate built from the same chain, and is refused, never written as 'none' (P6).
  */
 export function rekeySeries<R extends { id: string; manga_status: string; manga_anilist_id: number | null }>(
   row: R,
@@ -163,9 +165,10 @@ export function rekeySeries<R extends { id: string; manga_status: string; manga_
   chain: AniListMedia[],
   overrides: Record<string, string> = SOURCE_STATUS_OVERRIDES,
 ): R {
-  const node = row.manga_anilist_id == null ? null : chain[0]?.relations.edges.find((e) => e.node.id === row.manga_anilist_id)?.node ?? null;
+  const told = stagedSourceStatus(storedId, row.manga_anilist_id, chain[0], overrides);
+  if (told === null) throw new Error(`rekeySeries (${storedId}): manga ${row.manga_anilist_id} is not on the head's staged edges, so its source status cannot be told: refused (G61)`);
   row.id = storedId;
-  row.manga_status = mangaStatusFor(storedId, node, overrides);
+  row.manga_status = told;
   return row;
 }
 
