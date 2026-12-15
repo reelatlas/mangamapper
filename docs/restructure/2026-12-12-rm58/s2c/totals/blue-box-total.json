@@ -1,0 +1,36 @@
+{
+  "series": "blue-box",
+  "work": "アオのハコ (Ao no Hako / Blue Box), Kouji Miura, Weekly Shonen Jump (Shueisha); AniList manga 132182; MangaUpdates 8517620677",
+  "question": "Total number of numbered chapters of the finished serialization, counted as the publisher and the collected volumes number them; why AniList reads 251 while MangaUpdates and our stored total read 250.",
+  "answer": 250,
+  "confidence": "high",
+  "stored_total": 250,
+  "proposed_total": 250,
+  "repairs": [],
+  "serialization_status": {
+    "ended": true,
+    "final_chapter": "Chapter 250 「このハコに」 (\"In This Box\")",
+    "final_issue": "Weekly Shonen Jump 2026 No. 33",
+    "final_date_jp": "2026-07-13",
+    "final_date_us_simulpub": "2026-07-12 (Viz)",
+    "volumes": "28 (vol 28 released 2026-12-04, chapters 244-250 plus the 2020 one-shot)"
+  },
+  "why_catalogs_differ": "Most likely the 2020 one-shot. Blue Box began as a 49-page one-shot in Weekly Shonen Jump 2020 No. 35. ja-WP says it is collected in the final volume (vol 28, 2026-12-04). That makes 251 stories in the collected edition, with 250 of them numbered chapters. AniList's record (updatedAt 1797328858, after vol 28 shipped) reads 251, which matches 250 + the bundled one-shot. This is an inference: AniList's edit history is not public, and no source states that AniList counts the one-shot. Every numbered source (ja-WP 全250話, en-WP's vol 28 list ending at 250, Viz's chapter list ending at Ch. 250, MangaUpdates latest_chapter 250) stops at 250. The one-shot is an unnumbered extra, so it is a fact for the record, not a chapter number (N35).",
+  "unnumbered_extras": [
+    {"title": "アオのハコ (読切)", "printed": "Weekly Shonen Jump 2020 No. 35, 49 pages", "collected": "vol 28 (final volume), per ja-WP", "numbered": false}
+  ],
+  "sources": [
+    {"name": "ja.wikipedia アオのハコ (MediaWiki API parse, wikitext)", "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%82%A2%E3%82%AA%E3%81%AE%E3%83%8F%E3%82%B3&prop=wikitext&format=json&formatversion=2", "read": "2026-12-15", "quote": "| 開始号 = 2021年19号 | 終了号 = 2026年33号 | 開始日 = 2021年4月12日 ... | 終了日 = 2026年7月13日 ... | 巻数 = 全28巻 | 話数 = 全250話", "also": "== 読切版 == 『週刊少年ジャンプ』2020年35号に掲載された49ページの読切。コミックス最終巻（第28巻）に収録されている。 / vol 28 entry: 「このハコに」2026年12月4日発売"},
+    {"name": "en.wikipedia List of Blue Box chapters (MediaWiki API parse)", "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Blue_Box_chapters&prop=wikitext&format=json&formatversion=2", "read": "2026-12-15", "quote": "VolumeNumber = 28 | RelDate = December 4, 2026 | ISBN = 978-4-08-885376-5 ... {{Numbered list|start=248 ... |{{Nihongo|\"In This Box\"|このハコに|Kono Hako ni}}", "note": "Vol 28 = chapters 244-250; the last numbered chapter is 250 「このハコに」. This is an editorship separate from ja-WP."},
+    {"name": "Viz Shonen Jump chapter list (official English simulpub)", "url": "https://www.viz.com/shonenjump/chapters/blue-box", "read": "2026-12-15", "quote": "Ch. 250, July 12, 2026", "note": "The highest chapter listed. No chapter 0 or one-shot is listed. The page carries no 'complete' wording. This is the publisher-licensed lineage."},
+    {"name": "MangaUpdates API series 8517620677", "url": "https://api.mangaupdates.com/v1/series/8517620677", "read": "2026-12-15", "quote": "status: 28 Volumes (Complete); latest_chapter: 250; completed: True; last_updated 2026-12-04", "note": "latest_chapter is a release-record figure. It is a cross-check that agrees, not an edition authority."},
+    {"name": "AniList GraphQL Media 132182", "url": "https://graphql.anilist.co", "read": "2026-12-15", "quote": "status FINISHED, chapters 251, volumes 28, startDate 2021-04-12, endDate 2026-07-13", "note": "The dissenting figure. Its end date agrees with ja-WP's 2026-07-13."}
+  ],
+  "not_reached": [
+    {"page": "https://natalie.mu/comic/news/680495", "result": "HTTP 403 (refused); not retried", "page_before": "the ja.wikipedia API parse of アオのハコ (it cites this article for the 2026-07-13 end)"},
+    {"page": "https://www.s-manga.net/items/contents.html?isbn=978-4-08-885198-3", "result": "HTTP 403 (refused); not retried", "page_before": "the ja.wikipedia API parse of アオのハコ (vol 27 ref)"},
+    {"page": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-885376-5", "result": "HTTP 503, empty body; not retried", "page_before": "the en.wikipedia API parse of List of Blue Box chapters (vol 28 ref)"}
+  ],
+  "unread": "The vol 28 printed table of contents itself (whether it prints the one-shot as an unnumbered extra) and AniList's edit history.",
+  "note": "Answer 250, high confidence. Two independent lineages agree on the last numbered chapter: Viz (publisher-licensed, Ch. 250) and en-WP's per-volume list (vol 28 ends at 250 「このハコに」). ja-WP's 全250話 and MangaUpdates' 250 agree as well. The serialization ended in WSJ 2026 No. 33, dated 2026-07-13 by ja-WP and AniList; Viz's US date for Ch. 250 is 2026-07-12. AniList's 251 is best explained by the 2020 one-shot that vol 28 bundles (unnumbered extra), but that cause is an inference. Keep the stored 250; no repair."
+}

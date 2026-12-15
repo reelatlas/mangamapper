@@ -2,7 +2,7 @@
 
 > GENERATED from `scripts/ingest/lib/rulings/**` by `scripts/restructure/gen-rulings.ts` — do not edit by hand. A ruling is an INSTANCE of a rule (`docs/rules.md`); the map is the record, this is the index.
 
-- rulings: 2835 across 389 series/keys · by Sean: 1334 · UNRECORDED reasons: 9 · with a retire condition: 123
+- rulings: 2837 across 389 series/keys · by Sean: 1336 · UNRECORDED reasons: 9 · with a retire condition: 123
 
 ## Retire conditions (re-evaluate when…)
 
@@ -1060,11 +1060,12 @@
 | `I41` | {"works":[{"label":"Kekkai Sensen","anilistMangaId":42994,"note":"Kekkai Sensen (2009-15, 33 ch / 10 vols; AniList 42994 / MAL 12994), the entry's instrument… | The step-2 picks pass (2026-09-06, Cursor's correction): the & BEYOND OVA (101695) adapts side chapters of Back 2 Back — the owner's own S2 instrument, not another run; registering the chain (I41) makes every Back 2 Back edge the owner's own (I47) so the OVA reads same_instrument and the picks read never proposes a mint for it. | Sean 2026-09-06 · scripts/ingest/research/discovery/EXTRAS-SITTING.md §6.3 |  |
 | `A40` | loose | Borrows chapters out of any order (the A40 witness with Ouran): anchors are maps, not a curve (Sean 2026-08-23). | Sean 2026-08-23 · docs/changelog.md §12.29-31 (2026-08-23, the MU-pin verification session), docs/rules.md A40 |  |
 
-### blue-box (1)
+### blue-box (2)
 
 | rule | value | reason | ruled | retires when |
 |---|---|---|---|---|
 | `I27` | {"ids":[170942,189123],"ruledExtent":"NO AFL page (keyed by series id); S1 = 25 rows; S2 (189123, TV, from 2026-10-04, our 26+) joins now — the series flips … | C2 (2026-09-07, the second airing sitting; Sean with Cursor: 'C2 as proposed, with four flips'): halo_airing — SEQUEL, season ordinal; Sean: component. | Sean 2026-09-07 · audit-discovery halo_airing (2026-09-07), scripts/ingest/research/discovery/recap.ts --scope sequel,series --airing (2026-09-07), docs/changelog.md §12.148 | an AFL page appears (I44 adoption) — then keyed by its slug |
+| `N35` | {"chapters":250} | The serialization ended at chapter 250 (「このハコに」, Weekly Shonen Jump 2026 No. 33, 2026-07-13), 28 volumes: ja-WP's infobox 「話数 = 全250話」, Viz's chapter list ('Ch. 250, July 12, 2026'), en-WP's chapter list (vol 28 holds 244-250) and MangaUpdates (latest chapter 250, complete). AniList 132182 reads 251, most likely the 2020 one-shot printed unnumbered in vol 28 (an inference: no source says so). Found when G61's totals writer listed 250 → 251 (2026-12-15): the refresh would have written AniList's count over the stored one. Sean 2026-12-15: rule both. Volumes stay AniList's (28). | Sean 2026-12-15 · docs/restructure/2026-12-12-rm58/s2c/totals/blue-box-total.json, https://ja.wikipedia.org/wiki/アオのハコ, https://www.viz.com/shonenjump/chapters/blue-box |  |
 
 ### blue-exorcist (10)
 
@@ -3444,7 +3445,7 @@
 | `T29` | {"position":12.5,"record":{"kind":"ova","anilistId":21565}} | AniList 21565 'Prison School: Mad Wax' format=OVA, 1 ep, 2016-03-04. (en-WP's Prison School article has no video infobox for it.) | Sean 2026-08-27 · scripts/ingest/research/batch19/out/watch-order-kinds.json, https://anilist.co/anime/21565 |  |
 | `R21` | {"file":"scripts/ingest/research/batch20/out/prison-school.json"} | verdict folded as delivered: anchors re-land at the MANUAL tier (P8: the mu/afg pins they replace would re-derive), continues through writeCuratedContinue (C7), annotations origin 'research'; the curated deviations are the sibling entries of this wave | Sean 2026-08-28 · scripts/ingest/research/batch20/out/prison-school.json, scripts/ingest/history/apply-wave7.ts, §12.93 |  |
 
-### project-arms (6)
+### project-arms (7)
 
 | rule | value | reason | ruled | retires when |
 |---|---|---|---|---|
@@ -3453,6 +3454,7 @@
 | `N3` | {"total_chapters":242,"total_episodes":52,"aired_episodes":52} | verifier-confirmed: 242 chapters (AniList's 241 = the dropped-v10-chapter parse error) and 52 episodes (row 53 is a PS2 game, deleted by apply-rulings-20260825b; durable guard COMMUNITY_COUNT_OVERRIDES cap 52) | session 2026-08-25 · scripts/ingest/research/batch17/out/project-arms.json, scripts/ingest/apply-research-batch-17.ts, scripts/ingest/apply-rulings-20260825b.ts, §12.47 |  |
 | `N2` | {"delete_episode":53,"title":"PS2 Video Game"} | episode row 53 "PS2 Video Game" is an animefillerlist artifact (a Bandai PS2 game, air date 2002-03-28 — BEFORE ep 52's 03-30, the giveaway; proven 5 ways). The row is deleted here; its mu anchor is deleted by batch 17's DELETIONS_APPROVED; counts 53→52 via SERIES_UPDATES. Deleting the anchor alone would be resurrected (row typed mixed, mu re-derives) — hence the row. Durable guard: COMMUNITY_COUNT_OVERRIDES cap 52 (lib/resolve.ts) so the next AFL refresh cannot resurrect it | Sean 2026-08-25 · scripts/ingest/research/batch17/out/project-arms.json, scripts/ingest/apply-rulings-20260825b.ts, scripts/ingest/apply-research-batch-17.ts (DELETIONS_APPROVED, SERIES_UPDATES), scripts/ingest/research/batch17/CHUNK1-RECOVERY.md §14, §12.47 |  |
 | `N3` | {"cap":52,"note":"AFL row 53 \"PS2 Video Game\" is a Bandai PS2 game absorbed as an episode row (air date 2002-03-28 sits BEFORE ep 52's — verifier-confirmed… | AFL row 53 "PS2 Video Game" is a Bandai PS2 game absorbed as an episode row (its air date 2002-03-28 sits BEFORE ep 52's — verifier-confirmed); the anime is 52 episodes (26+26). The cap keeps the phantom from re-entering on any AFL refresh. | session 2026-08-25 · scripts/ingest/research/batch17/out/project-arms.json |  |
+| `N35` | {"chapters":242} | A COUNT, not a printed number: the books restart at No.1 in every volume (vol 22 ends on 「No.11 再開」). The publisher's digital edition lists 243 entries with vol 1's first chapter split in two (「No.1 遭遇(1)」, 「No.1 遭遇(2)」), so 242 chapters (vol 1 has 10, vol 7 has 12, the other twenty 11 each); a second lineage's index ends vol 22 at 232-242. ja-WP's uncited 「全243話」 is the split count; nothing read supports AniList 31503's 241. Medium confidence: no printed table of contents was reached. Found when G61's totals writer listed 242 → 241 (2026-12-15). Sean 2026-12-15: rule both. Volumes stay AniList's (22). | Sean 2026-12-15 · docs/restructure/2026-12-12-rm58/s2c/totals/project-arms-total.json, https://mechacomic.jp/books/45997, https://ja.wikipedia.org/wiki/ARMS |  |
 | `T28` | {"episode":27,"from":"partial","chapters":"the series so far (the first half is an anime-original clip show)","keepFrom":true} | batch 17: mixed — a clip-show half (recap) + a canon half (partial{78} stays). THE RECAP CLAUSE (T28): weightless in the standing; the remainder decides the type | session 2026-09-04 · scripts/ingest/history/apply-research-batch-17.ts, scripts/ingest/history/rekind-recaps.ts, §12.107 |  |
 
 ### psycho-pass (3)

@@ -142,6 +142,26 @@ export const ENTRIES: RulingEntry<ChapterSpace>[] = [
     cite: ['scripts/ingest/research/batch24/out/re-zero-starting-life-in-another-world-w1a.json', 'scripts/ingest/research/batch24/verify/w1-rezero-s3.md', 'https://ja.wikipedia.org/wiki/Re:ゼロから始める異世界生活'],
     retiresWhen: 'the LN main line passes 45 volumes — amend the count (the ongoing series publishes ~2 volumes a year)',
   },
+  {
+    seriesId: 'blue-box',
+    ruleId: 'N35',
+    value: { chapters: 250 },
+    reason:
+      "The serialization ended at chapter 250 (「このハコに」, Weekly Shonen Jump 2026 No. 33, 2026-07-13), 28 volumes: ja-WP's infobox 「話数 = 全250話」, Viz's chapter list ('Ch. 250, July 12, 2026'), en-WP's chapter list (vol 28 holds 244-250) and MangaUpdates (latest chapter 250, complete). AniList 132182 reads 251, most likely the 2020 one-shot printed unnumbered in vol 28 (an inference: no source says so). Found when G61's totals writer listed 250 → 251 (2026-12-15): the refresh would have written AniList's count over the stored one. Sean 2026-12-15: rule both. Volumes stay AniList's (28).",
+    ruledBy: 'Sean',
+    ruledOn: '2026-12-15',
+    cite: ['docs/restructure/2026-12-12-rm58/s2c/totals/blue-box-total.json', 'https://ja.wikipedia.org/wiki/アオのハコ', 'https://www.viz.com/shonenjump/chapters/blue-box'],
+  },
+  {
+    seriesId: 'project-arms',
+    ruleId: 'N35',
+    value: { chapters: 242 },
+    reason:
+      "A COUNT, not a printed number: the books restart at No.1 in every volume (vol 22 ends on 「No.11 再開」). The publisher's digital edition lists 243 entries with vol 1's first chapter split in two (「No.1 遭遇(1)」, 「No.1 遭遇(2)」), so 242 chapters (vol 1 has 10, vol 7 has 12, the other twenty 11 each); a second lineage's index ends vol 22 at 232-242. ja-WP's uncited 「全243話」 is the split count; nothing read supports AniList 31503's 241. Medium confidence: no printed table of contents was reached. Found when G61's totals writer listed 242 → 241 (2026-12-15). Sean 2026-12-15: rule both. Volumes stay AniList's (22).",
+    ruledBy: 'Sean',
+    ruledOn: '2026-12-15',
+    cite: ['docs/restructure/2026-12-12-rm58/s2c/totals/project-arms-total.json', 'https://mechacomic.jp/books/45997', 'https://ja.wikipedia.org/wiki/ARMS'],
+  },
 ];
 
 export const CHAPTER_SPACE_OVERRIDES: Record<string, ChapterSpace> = toRecord(ENTRIES);

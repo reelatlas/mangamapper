@@ -1,0 +1,89 @@
+{
+  "series": "project-arms",
+  "work": "ARMS, Ryoji Minagawa with Kyoichi Nanatsuki (原案協力), Weekly Shonen Sunday (Shogakukan) 1997 No. 16 to 2002 No. 20; 22 volumes (Shonen Sunday Comics Special); AniList manga 31503; MangaUpdates 35200022753",
+  "question": "Total number of numbered chapters of the finished serialization, counted as the publisher and the collected volumes number them; why AniList reads 241 while MangaUpdates and our stored total read 242.",
+  "answer": 242,
+  "confidence": "medium",
+  "stored_total": 242,
+  "proposed_total": 242,
+  "repairs": [],
+  "serialization_status": {
+    "ended": true,
+    "run": "Weekly Shonen Sunday 1997 No. 16 to 2002 No. 20 (ja-WP); en-WP gives March 16, 1997 to April 17, 2002",
+    "volumes": 22,
+    "final_chapter": "vol 22 「No.11 再開」 (per-volume numbering; 242nd chapter overall)"
+  },
+  "chapter_space_finding": "The collected edition carries no running chapter number. Shogakukan's digital edition, as listed on mechacomic, labels each chapter 「No.N <title>」 and restarts at No.1 in every volume (vol 2 opens 「No.1 迎撃」, vol 22 opens 「No.1 勇気」). Vol 1 has No.1-10, vol 7 has No.1-12, and every other volume has No.1-11: 10 + 12 + 20x11 = 242. There is therefore no 'last chapter's printed number' to read. 242 is a COUNT, and any catalog's 1-242 running numbers are its own sequence (N35: say which space). I have not read a printed tankōbon to confirm that the No.N labels reproduce the book's own headings. They are the storefront's, from Shogakukan-supplied data.",
+  "why_catalogs_differ": "Three figures are in circulation: 241 (AniList), 242 (our store; MangaDex's vol 22 = 232-242), and 243 (ja-WP 全243話; mechacomic 全243話完結). The 243 is a storefront re-cut: mechacomic splits vol 1's opener 「No.1 遭遇」 into two units, 001話 「No.1 遭遇(1)」 and 002話 「No.1 遭遇(2)」, so 243 units = 242 chapters + 1 split. ja-WP's 全243話 carries no citation and matches that unit count exactly, so it is probably the storefront figure. I did not trace the edit in the history: only the 50 latest revisions were read. AniList's 241 is NOT EXPLAINED: no source found carries 241 or a 241-chapter partition. Because the printed edition restarts its numbering every volume, a hand count by any catalog can easily miss one (for example vol 7's 12th chapter, the only volume above 11, or treating vol 1 as 11). That is a plausible mechanism, not a finding.",
+  "unnumbered_extras": "None found. The mechacomic list has no 番外編 / おまけ / プロローグ unit; every unit carries a No. label. The extra unit is the split opener, not an extra chapter.",
+  "sources": [
+    {
+      "name": "mechacomic ARMS (Shogakukan digital edition, per-chapter storefront list), all 25 list pages",
+      "url": "https://mechacomic.jp/books/45997 (?page=1..25)",
+      "read": "2026-12-15",
+      "quote": "配信話数|全243話完結|配信巻数|全22巻完結 ; 001話 No.1 遭遇(1) ; 002話 No.1 遭遇(2) ; 003話 No.2 失踪 ; ... 241話 No.9 極熱 ; 242話 No.10 暁光 ; 243話 No.11 再開",
+      "note": "Parsed all 243 units. The No. sequence restarts at units 12, 23, 34, 45, 56, 67, 79, 90, 101, 112, 123, 134, 145, 156, 167, 178, 189, 200, 211, 222, 233 (22 volumes). Unit 2 is the only repeat (遭遇 split in two). Storefront unit labels are a count at best (the rayearth trap); the No. titles are what carry the volume structure."
+    },
+    {
+      "name": "MangaDex aggregate for ARMS (9c5eda08-09b5-4f52-85db-d8eb80000492), scanlation numbering",
+      "url": "https://api.mangadex.org/manga/9c5eda08-09b5-4f52-85db-d8eb80000492/aggregate",
+      "read": "2026-12-15",
+      "quote": "vol 8: 78-88 ... vol 21: 221-231; vol 22: 232-242 (11 chapters); manga lastChapter 242, lastVolume 22",
+      "note": "A different lineage (scanlators). Its vol 7/8 seam (77 | 78) and vol 22 = 232-242 agree exactly with the counts derived from mechacomic's per-volume No. labels. Vols 2-7 hold overlapping uploads (mixed editions), so it is used only from vol 8 on."
+    },
+    {
+      "name": "ja.wikipedia ARMS (MediaWiki API parse)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=ARMS&prop=wikitext&format=json&formatversion=2",
+      "read": "2026-12-15",
+      "quote": "| 開始号 = [[1997年]]16号 | 終了号 = [[2002年]]20号 | ... | 巻数 = 全22巻 ... | 話数 = 全243話 | その他 = 原案協力：[[七月鏡一]]",
+      "note": "Uncited, and it equals the storefront unit count. It dissents by +1."
+    },
+    {
+      "name": "en.wikipedia Project ARMS (MediaWiki API parse)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Project_ARMS&prop=wikitext&format=json&formatversion=2",
+      "read": "2026-12-15",
+      "quote": "| first = March 16, 1997 | last = April 17, 2002 | volumes = 22",
+      "note": "No chapter count; its volume list has no chapter lists."
+    },
+    {
+      "name": "AniList GraphQL Media 31503",
+      "url": "https://graphql.anilist.co",
+      "read": "2026-12-15",
+      "quote": "status FINISHED, chapters 241, volumes 22, startDate 1997-04-02, endDate 2002-05-01",
+      "note": "The dissenting figure, unexplained. Its dates are also off from en-WP's March 16, 1997 / April 17, 2002."
+    },
+    {
+      "name": "MangaUpdates API series 35200022753",
+      "url": "https://api.mangaupdates.com/v1/series/35200022753",
+      "read": "2026-12-15",
+      "quote": "status: 22 Volumes Tankoubon 1997 (Complete) ... latest_chapter: 0; completed: True",
+      "note": "TASK PREMISE FAILS: the live record reads latest_chapter 0, not 242. MU gives no chapter figure today."
+    },
+    {
+      "name": "web search, cross-check only",
+      "url": "https://www.bing.com (WebSearch tool)",
+      "read": "2026-12-15",
+      "quote": "コミック情報サイトでは22巻 完結/243話 完結と記載",
+      "note": "Echoes the storefront figure; not a citation."
+    }
+  ],
+  "not_reached": [
+    {
+      "page": "https://www.shogakukan.co.jp/books/09126822",
+      "result": "connection reset (curl exit 56, empty body); not retried",
+      "page_before": "the ja.wikipedia API parse of ARMS (vol 22 ISBN 4-09-126822-6)"
+    },
+    {
+      "page": "https://web.archive.org/web/20060428020634/http://www.s-book.com/plsql/com2_detail?isbn=4091268226",
+      "result": "HTTP 200 with an empty body; not retried",
+      "page_before": "the en.wikipedia API parse of Project ARMS (its vol22 ref)"
+    },
+    {
+      "page": "https://mediaarts-db.artmuseums.go.jp/search/results?query=ARMS%20%E7%9A%86%E5%B7%9D%E4%BA%AE%E4%BA%8C",
+      "result": "a JS-rendered shell with no results in the served HTML (not a refusal); magazine-issue records not read",
+      "page_before": "the en.wikipedia API parse of Project ARMS"
+    }
+  ],
+  "unread": "A printed vol 22 table of contents, the Shonen Sunday 2002 No. 20 contents page (Media Arts DB magazine records), the provenance of ja-WP's 全243話 (only the 50 latest revisions were read), and AniList's edit history.",
+  "note": "Answer 242, medium confidence. Two lineages agree on the count: Shogakukan's digital edition as listed by mechacomic (243 units = 242 chapters + vol 1's opener split in two) and the scanlation aggregate (vol 22 = 232-242, with matching volume seams). There is no publisher page or printed table of contents behind it, and the books restart their chapter numbering every volume ('No.1'-'No.11'), so 242 is a count, not a printed number. ja-WP's 243 is explained as the storefront unit count. AniList's 241 is not explained. MangaUpdates' live latest_chapter reads 0, not 242 (the premise failed). Keep the stored 242; no repair."
+}
