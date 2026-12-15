@@ -71,9 +71,10 @@ describe('the gate: mangaStatusFor (RM79, P2)', () => {
     }
   });
 
-  it('holds no entry yet: no stored value can move until the first ruling is put to me', () => {
-    expect(SOURCE_STATUS_ENTRIES).toEqual([]);
-    for (const id of SERIES) for (const [, n, word] of TODAY) expect(mangaStatusFor(id, n)).toBe(word);
+  it("holds one entry, my ruling on Outlaw Star (RM79), and it wins over AniList's RELEASING", () => {
+    expect(SOURCE_STATUS_ENTRIES.map((e) => [e.seriesId, e.ruleId, e.value, e.ruledBy])).toEqual([['outlaw-star', 'T32', 'discontinued', 'Sean']]);
+    for (const n of NODES) expect(mangaStatusFor('outlaw-star', n)).toBe('discontinued');
+    for (const id of SERIES.filter((x) => x !== 'outlaw-star')) for (const [, n, word] of TODAY) expect(mangaStatusFor(id, n)).toBe(word);
   });
 
   it("holds a ruled value over AniList's, for any series and any value of the vocabulary", () => {
