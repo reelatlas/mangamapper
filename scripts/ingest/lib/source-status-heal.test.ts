@@ -5,10 +5,10 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { FakeDb } from './fixtures/fake-db';
 
-const h = vi.hoisted(() => ({ fake: null as unknown as FakeDb }));
+const h = vi.hoisted(() => ({ fake: null as unknown as FakeDb, runs: 0 }));
 vi.mock('./db', async () => {
   const m = (await import('./fixtures/fake-db')).fakeDbModule(() => h.fake);
-  return { get db() { return h.fake; }, selectAll: m.selectAll, fileFlag: m.fileFlag, fileFlagOnce: m.fileFlagOnce, startRun: async () => 1, finishRun: async () => {} };
+  return { get db() { return h.fake; }, selectAll: m.selectAll, fileFlag: m.fileFlag, fileFlagOnce: m.fileFlagOnce, startRun: async () => ++h.runs, finishRun: async () => {} };
 });
 const { healSourceStatus } = await import('./source-status-heal');
 
@@ -40,12 +40,13 @@ const statusOf = (id: string) => h.fake.rows('series').find((r) => r.id === id)!
 
 describe('healSourceStatus: the derived case (G61)', () => {
   let lines: string[];
-  beforeEach(() => { h.fake = seed(); lines = []; });
+  beforeEach(() => { h.fake = seed(); lines = []; h.runs = 0; });
   const log = (l: string) => lines.push(l);
 
   it('writes nothing under a dry run, and prints a line a row, the stored value first', async () => {
     const r = await healSourceStatus({ dry: true, log });
     expect(h.fake.writes).toEqual([]);
+    expect(h.runs).toBe(0); // no ingest_runs row is started under a dry run
     expect(r.statusChanged).toBe(2);
     expect(lines).toEqual(expect.arrayContaining([
       "  made-up-finished: stored 'publishing' → staged 'finished'",
@@ -68,6 +69,7 @@ describe('healSourceStatus: the derived case (G61)', () => {
 
   it('writes what the dry run printed, leaves what it cannot tell, and a second run changes nothing', async () => {
     await healSourceStatus({ dry: false, log });
+    expect(h.runs).toBe(1);
     expect(statusOf('made-up-finished')).toBe('finished');
     expect(statusOf('made-up-cancelled')).toBe('discontinued');
     expect(statusOf('made-up-agrees')).toBe('publishing');

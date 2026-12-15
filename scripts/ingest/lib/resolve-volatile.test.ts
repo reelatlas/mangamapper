@@ -190,6 +190,13 @@ describe("resolveSeries' stitched branch: the writer, over an in-memory database
     expect(stored()).toMatchObject({ manga_status: 'hiatus', total_chapters: 7, total_volumes: null });
   });
 
+  it('reads the stored totals: a null the staged node holds never lands on a stored number (the select names them)', async () => {
+    seed('FINISHED', { total_chapters: 40, total_volumes: 5 });
+    h.fake.tables.ingest_anilist_media[0].raw = media(1, { manga: 'FINISHED', chapters: null, volumes: null });
+    await resolveSeries(1, 'made-up-show');
+    expect(stored()).toMatchObject({ manga_status: 'finished', total_chapters: 40, total_volumes: 5 });
+  });
+
   it('stamps nothing when the series write fails', async () => {
     seed('FINISHED');
     h.fake.failOn = (op, table) => op === 'update' && table === 'series';
