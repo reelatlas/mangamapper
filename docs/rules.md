@@ -244,7 +244,7 @@
 - `G58` Budgeted edges: structural hash, deferral, closed run row — aka `budgeted edge`, `structural hash`, `volatile fields`, `edge wall clock`, `run_stuck`, `deferred not skipped`, `the refresh-anilist lesson`, `aniListHash`, `time budget`, `resolved_hash`, `resolve debt`, `anilist_resolve_debt`, `airing-first queue`, `refreshAniList`, `stampResolved`, `the catch-up`, `the airing writer fix`
 - `G59` The mint rule: who creates the grid when AFL has nothing — aka `the mint rule`, `who mints the grid`, `grid minting`, `ruled wiki page`, `WIKI_PAGES`, `MINTED_GRIDS`, `manual grid`, `grid_unminted`, `AFL has nothing`, `wiki writer dry run`, `family-offset carry`, `companion-table guard`, `the finder searches every variant`, `titleCased`, `extractMainArticles`, `season sub-articles`
 - `G60` Rankings are a reader: a ranked queue, never authority — aka `rankings`, `the rankings reader`, `AniList rankings`, `ingest_anilist_rankings`, `seed_candidate`, `the seed queue`, `seed engine`, `product fit`, `productFitScore`, `the score`, `refresh-discovery`, `the fifth bundle`, `weekly discovery`, `LISTS`, `snapshotRankings`, `seedCandidates`, `manga-first`, `popularity is a sort key`, `rank is a sort key`, `top 500`
-- `G61` Every path that stamps resolved writes the source status — aka `stored source status follows staging`, `source status on every refresh path`, `stagedSourceStatus`, `sourceStatusWrite`, `stitchedVolatileUpdate`, `the volatile path writes the source status`, `a stamp hides a field it did not write`
+- `G61` Every path that stamps resolved writes the source status — aka `stored source status follows staging`, `source status on every refresh path`, `stagedSourceStatus`, `sourceStatusWrite`, `stitchedVolatileUpdate`, `the volatile path writes the source status`, `a stamp hides a field it did not write`, `source_status_drift`, `source_totals_unstored`
 
 **V — Volumes & boundaries** (11)
 - `V1` Monotonic starts, or the row is not data — aka `monotonic-start gate`, `MONOTONIC-START rule`, `monotonic boundaries`, `monotonic starts`, `Sailor Moon v3 report`, `Sailor Moon "v3: chs 10-3"`
@@ -3349,10 +3349,10 @@ A series' stored source status (series.manga_status) is what mangaStatusFor give
 
 - ruled session 2026-12-15 (the session's brief for builder S, 2026-12-15 (the rule's words; CANCELLED -> discontinued on my yes of the same day))
 - layer **writer**
-- enforced: [lib/rulings/source-kinds.ts#stagedSourceStatus](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/rulings/source-kinds.ts#stagedMangaNode](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/rulings/source-kinds.ts#sourceStatusWrite](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/resolve.ts#stitchedVolatileUpdate](../scripts/ingest/lib/resolve.ts) · [lib/resolve.ts#refreshStitchedVolatile](../scripts/ingest/lib/resolve.ts) · [lib/resolve.ts#resolveSeries](../scripts/ingest/lib/resolve.ts) · [lib/chain.ts#rekeySeries](../scripts/ingest/lib/chain.ts)
-- **audit: none — automation backlog**
+- enforced: [lib/rulings/source-kinds.ts#stagedSourceStatus](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/rulings/source-kinds.ts#stagedMangaNode](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/rulings/source-kinds.ts#sourceStatusWrite](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/resolve.ts#stitchedVolatileUpdate](../scripts/ingest/lib/resolve.ts) · [lib/resolve.ts#refreshStitchedVolatile](../scripts/ingest/lib/resolve.ts) · [lib/resolve.ts#resolveSeries](../scripts/ingest/lib/resolve.ts) · [lib/chain.ts#rekeySeries](../scripts/ingest/lib/chain.ts) · [lib/rulings/source-kinds.ts#stagedSourceStatusDrift](../scripts/ingest/lib/rulings/source-kinds.ts) · [lib/rulings/source-kinds.ts#stagedTotalsUnstored](../scripts/ingest/lib/rulings/source-kinds.ts) · [heal-source-status.ts#stagedSourceStatusDrift](../scripts/ingest/heal-source-status.ts) · [audit-ui-truth.ts#source_status_drift](../scripts/ingest/audit-ui-truth.ts) · [audit-ui-truth.ts#source_totals_unstored](../scripts/ingest/audit-ui-truth.ts)
+- audit: `source_status_drift`, `source_totals_unstored`
 - witnesses: Witch Watch, The Summer Hikaru Died, High School of the Dead, Sakamoto Days, Seraph of the End, In the Clear Moonlit Dusk (2026-12-15: stored publishing over a FINISHED or CANCELLED manga), scripts/ingest/lib/resolve-volatile.test.ts
-- aliases: stored source status follows staging, source status on every refresh path, stagedSourceStatus, sourceStatusWrite, stitchedVolatileUpdate, the volatile path writes the source status, a stamp hides a field it did not write
+- aliases: stored source status follows staging, source status on every refresh path, stagedSourceStatus, sourceStatusWrite, stitchedVolatileUpdate, the volatile path writes the source status, a stamp hides a field it did not write, source_status_drift, source_totals_unstored
 - see: G58, T22, T32, P6, P2, P5
 
 ## V — Volumes & boundaries
@@ -5584,7 +5584,9 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - source_relation → `I40`
 - source_relation_missing → `I40`
 - SOURCE_RELATION_OVERRIDES → `I40`
+- source_status_drift → `G61`
 - SOURCE_STATUS_OVERRIDES → `T32`
+- source_totals_unstored → `G61`
 - source_type derivation → `T20`
 - source_type vocabulary → `T20`
 - SOURCE_TYPE_OVERRIDES → `T25`
@@ -5856,5 +5858,5 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 ## Scoreboard
 
 - rules: 297 (live 282, planned 7, superseded 8)
-- live data rules with no audit class (the automation backlog): 81
+- live data rules with no audit class (the automation backlog): 80
 - by layer: writer 153 · display 23 · both 35 · process 86

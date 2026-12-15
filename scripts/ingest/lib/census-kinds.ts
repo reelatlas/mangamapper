@@ -71,6 +71,11 @@ export const CENSUS_CLASS_KINDS: Record<string, CensusClassKind> = {
   // T22 / T25: a series with a source whose status is not read yet shows "Not read yet" (RM58 call W7, Sean
   // 2026-12-14): a known state, not a fault, until a pull reads the status (RM73): a listing
   series_without_source_status: 'listing',
+  // G61 (2026-12-15): a stored source status its own staging contradicts. The writers' lookup and heal-source-status hold
+  // it at zero, as names_origins_drift (stored ≠ derived from staging) and ruling_violation (stored ≠ the map) are held:
+  // a violation. Its neighbor, an empty chapter or volume total the staged manga holds, has no writer yet and waits on my
+  // decision of which path writes it: a listing until then
+  source_status_drift: 'violation', source_totals_unstored: 'listing',
   // C2 / A44 (amended 2026-12-13; RM58 wave 4b): rows the continue rules cannot settle from the data we hold, listed so
   // the series is mapped or the row is ruled through the data cycle (RM74); nothing moves on them: listings
   positionless_unexplained: 'listing', continue_behind_unmapped: 'listing', jump_across_unmapped: 'listing', second_showing_unexplained: 'listing',

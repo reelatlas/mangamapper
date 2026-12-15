@@ -339,6 +339,53 @@ export const sourceStatusWrite = (
   return told === null ? {} : { manga_status: told };
 };
 
+export type StagedStatusRow = { id: string; anilist_id: number | null; manga_anilist_id: number | null; manga_status: string | null };
+export type StagedStatusDrift = { id: string; stored: string | null; staged: string; ruled: boolean };
+type HeadOf = (anilistId: number | null) => StagedEdges<{ id: number; status?: string | null }> | null | undefined;
+
+/** G61: standing rows against staging, what heal-source-status writes and source_status_drift lists. `drift` is a stored
+ * value that is not what stagedSourceStatus gives (a ruled series judged against its ruling); `cannotTell` a row whose
+ * stored manga id is not on its head's staged edges, never written; `refused` a ruling outside the vocabulary, which
+ * ruling_violation lists */
+export function stagedSourceStatusDrift(
+  rows: StagedStatusRow[],
+  headOf: HeadOf,
+  overrides: Record<string, string> = SOURCE_STATUS_OVERRIDES,
+): { drift: StagedStatusDrift[]; cannotTell: string[]; refused: string[] } {
+  const out = { drift: [] as StagedStatusDrift[], cannotTell: [] as string[], refused: [] as string[] };
+  for (const r of rows) {
+    const ruled = ruledSourceStatus(r.id, overrides);
+    if (ruled !== undefined && !isMangaStatus(ruled)) { out.refused.push(r.id); continue; }
+    const staged = stagedSourceStatus(r.id, r.manga_anilist_id, headOf(r.anilist_id), overrides);
+    if (staged === null) { out.cannotTell.push(r.id); continue; }
+    if ((r.manga_status ?? null) !== staged) out.drift.push({ id: r.id, stored: r.manga_status ?? null, staged, ruled: ruled !== undefined });
+  }
+  return out;
+}
+
+type StagedTotalsNode = { id: number; chapters?: number | null; volumes?: number | null };
+export type StagedTotalsRow = { id: string; anilist_id: number | null; manga_anilist_id: number | null; total_chapters: number | null; total_volumes: number | null };
+
+/** G61's neighbor, a listing only: a stored chapter or volume total that is empty where the manga node staged for the row
+ * holds one, on a series with no chapter-space ruling (N35) and no source scope (series_scopes), the two that set
+ * totals of their own. No writer change rides on it: which path writes the totals is a decision of its own */
+export function stagedTotalsUnstored(
+  rows: StagedTotalsRow[],
+  headOf: (anilistId: number | null) => StagedEdges<StagedTotalsNode> | null | undefined,
+  ruledSpaces: Record<string, unknown>,
+  scoped: Set<string>,
+): { id: string; field: 'total_chapters' | 'total_volumes'; staged: number }[] {
+  const out: { id: string; field: 'total_chapters' | 'total_volumes'; staged: number }[] = [];
+  for (const r of rows) {
+    if (Object.prototype.hasOwnProperty.call(ruledSpaces, r.id) || scoped.has(r.id)) continue;
+    const node = stagedMangaNode(r.manga_anilist_id, headOf(r.anilist_id));
+    if (!node) continue;
+    if (r.total_chapters == null && node.chapters != null) out.push({ id: r.id, field: 'total_chapters', staged: node.chapters });
+    if (r.total_volumes == null && node.volumes != null) out.push({ id: r.id, field: 'total_volumes', staged: node.volumes });
+  }
+  return out;
+}
+
 export type SourceStatusRow = { id: string; manga_status: string | null };
 export type SourceStatusDrift = { id: string; stored: string | null; ruled: string };
 

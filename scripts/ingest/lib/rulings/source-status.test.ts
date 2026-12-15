@@ -4,7 +4,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { ALL_RULINGS } from './index';
-import { MANGA_STATUS_MAP, MANGA_STATUS_VALUES, SOURCE_STATUS_ENTRIES, SOURCE_STATUS_OVERRIDES, isMangaStatus, mangaStatusFor, mangaStatusOf, sourceStatusDrift, sourceStatusWrite, stagedMangaNode, stagedSourceStatus } from './source-kinds';
+import { MANGA_STATUS_MAP, MANGA_STATUS_VALUES, SOURCE_STATUS_ENTRIES, SOURCE_STATUS_OVERRIDES, isMangaStatus, mangaStatusFor, mangaStatusOf, sourceStatusDrift, sourceStatusWrite, stagedMangaNode, stagedSourceStatus, stagedSourceStatusDrift, stagedTotalsUnstored } from './source-kinds';
 
 // vitest runs from the repo root (vite.config.ts)
 const MIGRATIONS = resolve(process.cwd(), 'supabase/migrations');
@@ -195,5 +195,79 @@ describe('stagedSourceStatus: the stored manga id on the head\'s staged edges (G
 
   it('fails closed on a ruled value outside the vocabulary', () => {
     expect(() => stagedSourceStatus('a-series', 37438, head('FINISHED'), { 'a-series': 'cancelled' })).toThrow(/outside the source status vocabulary/);
+  });
+});
+
+describe('standing rows against staging: stagedSourceStatusDrift (the healer and source_status_drift, G61)', () => {
+  const edge = (id: number, status: string | null, chapters: number | null = null, volumes: number | null = null) => ({ node: { id, status, chapters, volumes } });
+  const HEADS: Record<number, { relations: { edges: ReturnType<typeof edge>[] } }> = {
+    1: { relations: { edges: [edge(101, 'FINISHED', 120, 12)] } },
+    2: { relations: { edges: [edge(102, 'CANCELLED', 40, 5)] } },
+    3: { relations: { edges: [edge(103, 'RELEASING', null, 3)] } },
+    4: { relations: { edges: [edge(104, 'FINISHED')] } },
+  };
+  const headOf = (id: number | null) => (id == null ? undefined : HEADS[id]);
+  const rows = [
+    { id: 'finished-drift', anilist_id: 1, manga_anilist_id: 101, manga_status: 'publishing' },
+    { id: 'cancelled-drift', anilist_id: 2, manga_anilist_id: 102, manga_status: 'publishing' },
+    { id: 'agrees', anilist_id: 3, manga_anilist_id: 103, manga_status: 'publishing' },
+    { id: 'off-edges', anilist_id: 4, manga_anilist_id: 999, manga_status: 'hiatus' },
+    { id: 'unstaged', anilist_id: 77, manga_anilist_id: 105, manga_status: 'publishing' },
+    { id: 'no-manga', anilist_id: 4, manga_anilist_id: null, manga_status: 'none' },
+    { id: 'no-manga-drift', anilist_id: 4, manga_anilist_id: null, manga_status: 'finished' },
+  ];
+
+  it('lists exactly the rows whose stored value differs, the stored value first', () => {
+    expect(stagedSourceStatusDrift(rows, headOf, {})).toEqual({
+      drift: [
+        { id: 'finished-drift', stored: 'publishing', staged: 'finished', ruled: false },
+        { id: 'cancelled-drift', stored: 'publishing', staged: 'discontinued', ruled: false },
+        { id: 'no-manga-drift', stored: 'finished', staged: 'none', ruled: false },
+      ],
+      cannotTell: ['off-edges', 'unstaged'],
+      refused: [],
+    });
+  });
+
+  it('judges a ruled row against its ruling: listed only where it does not follow it', () => {
+    const map = { agrees: 'publishing', 'finished-drift': 'publishing', 'off-edges': 'discontinued' };
+    const out = stagedSourceStatusDrift(rows, headOf, map);
+    expect(out.drift.map((d) => d.id)).toEqual(['cancelled-drift', 'off-edges', 'no-manga-drift']);
+    expect(out.drift.find((d) => d.id === 'off-edges')).toEqual({ id: 'off-edges', stored: 'hiatus', staged: 'discontinued', ruled: true });
+    expect(out.cannotTell).toEqual(['unstaged']);
+  });
+
+  it('sets aside a ruling outside the vocabulary (ruling_violation lists it), never throwing', () => {
+    expect(stagedSourceStatusDrift(rows, headOf, { agrees: 'cancelled' }).refused).toEqual(['agrees']);
+  });
+
+  it('finds nothing on rows that follow their staging', () => {
+    expect(stagedSourceStatusDrift(rows.filter((r) => ['agrees', 'no-manga'].includes(r.id)), headOf, {}).drift).toEqual([]);
+  });
+
+  it('lists an empty total the staged manga holds, never where a chapter space or a scope sets the totals', () => {
+    const t = [
+      { id: 'finished-drift', anilist_id: 1, manga_anilist_id: 101, total_chapters: null, total_volumes: null },
+      { id: 'cancelled-drift', anilist_id: 2, manga_anilist_id: 102, total_chapters: 40, total_volumes: null },
+      { id: 'agrees', anilist_id: 3, manga_anilist_id: 103, total_chapters: null, total_volumes: 3 },
+      { id: 'off-edges', anilist_id: 4, manga_anilist_id: 999, total_chapters: null, total_volumes: null },
+      { id: 'ruled-space', anilist_id: 1, manga_anilist_id: 101, total_chapters: null, total_volumes: null },
+      { id: 'scoped', anilist_id: 1, manga_anilist_id: 101, total_chapters: null, total_volumes: null },
+    ];
+    expect(stagedTotalsUnstored(t, headOf, { 'ruled-space': { chapters: 1 } }, new Set(['scoped']))).toEqual([
+      { id: 'finished-drift', field: 'total_chapters', staged: 120 },
+      { id: 'finished-drift', field: 'total_volumes', staged: 12 },
+      { id: 'cancelled-drift', field: 'total_volumes', staged: 5 },
+    ]);
+  });
+});
+
+describe('heal-source-status: the derived case beside the ruled one (G61)', () => {
+  const HEAL = readFileSync(resolve(process.cwd(), 'scripts/ingest/heal-source-status.ts'), 'utf8');
+  it('leaves a ruled series to its ruled case, and writes the derived one through the shared lookup', () => {
+    expect(HEAL).toMatch(/\.filter\(\(r\) => ruledSourceStatus\(r\.id\) === undefined\)/);
+    expect(HEAL).toMatch(/update\(sourceStatusWrite\(r\.id, r\.manga_anilist_id, headOf\(r\.anilist_id\)\)\)/);
+    expect(HEAL).toContain("console.log(`  ${d.id}: stored '${d.stored}' → ruled '${d.ruled}'`);");
+    expect(HEAL).toContain("console.log(`  ${d.id}: stored '${d.stored}' → staged '${d.staged}'`);");
   });
 });
