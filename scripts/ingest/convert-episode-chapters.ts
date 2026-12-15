@@ -74,6 +74,9 @@ async function main() {
   line(`  lists ${t.lists.read - t.lists.converted}`);
   for (const k of WAIT_ORDER) line(`  ${k} (${WAIT_WORDS[k]}): ${t.lists.waiting[k]}`);
   line(`  by written_by: ${fmt(t.lists.waitingByWriter)}`);
+  line(`  shared_chapter held by the greedy reading alone: ${t.greedyOnly}`);
+  const greedyHeld = all.flatMap((s) => s.lists.filter((l) => l.greedy).map((l) => exampleText(s.seriesId, l, [], (e) => s.lists.find((x) => x.episode === e)?.sentence ?? null)));
+  for (const x of spread(greedyHeld)) line(`    ${x}`);
   line('\nEntries the converter read');
   line(`  ${t.entries.read}: plain ${t.entries.plain} · worded ${t.entries.worded} · cannot be counted ${t.entries.uncountable} · written oddly ${t.entries.odd}`);
   line('\nAgainst DESIGN §1 (read 2026-12-14), by the plain pass');
