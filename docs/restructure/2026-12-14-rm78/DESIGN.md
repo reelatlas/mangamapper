@@ -1,6 +1,6 @@
 # RM78: an episode's chapters as rows
 
-**Status: my six calls answered 2026-12-15 (each recommendation). Steps 1 and 2 are built; no row is written until I have seen the dry run.**
+**Status: my six calls answered 2026-12-15 (each recommendation). Steps 1 and 2 are done: the table holds 15,263 rows from 6,132 episodes, written 2026-12-15 on my yes to their dry run; 2,961 lists wait for step 3, whose card is drafted for my go (`docs/restructure/2026-12-12-rm58/wave4b.md` ▸ "Stage 2d").**
 The page to try it on, any real episode's sentence beside the rows it would become: https://claude.ai/artifact/F89TXih4MuWQDC1smk79rT
 (its source: `docs/restructure/2026-12-14-rm78/page/`).
 The roadmap item: `docs/PLAN.md` RM78. My go for rows: `docs/restructure/2026-12-12-rm58/wave4b.md` ▸ "Sources:

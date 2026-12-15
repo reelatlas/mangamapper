@@ -1984,3 +1984,30 @@ episodes apart are left out for step 3. Ruled out: the labels registry (L is mov
 - **What the day's totals showed** (`docs/PLAN.md` RM82): four of seven AniList chapter totals checked against the publisher were wrong. Of 160 closed series holding both catalogs' figures, 94 unruled ones differ.
 - **Held for me:** RM78's rows (the final dry run above) and the removal of the three builders' worktrees; my last yes named call 7 only.
 
+### Landed: RM78's rows, step 2 (2026-12-15, on my yes to calls 8 and 9)
+
+| Step | When (UTC) | Read back |
+|---|---|---|
+| The converter's dry run, the same minute | 11:36:17 | 6,132 lists, 15,263 rows, thirteen checks ok: the dry run I was shown (`s2c/R-dry-run-applied-2026-12-15.txt`) |
+| `convert-episode-chapters.ts --apply --expect-rows 15263` | 11:36:33 to 11:36:45 | exit 0; `ingest_runs` 4191: ok, "15263 rows from 6132 of 9417 lists; 3285 lists wait for step 3" |
+| The table read from the database | 11:36 | 15,263 rows on 181 series and 6,132 episodes; whole 12,565, partially adapted 2,698; `afg` 9,658, `manual` 5,605; worked out 2,698; re-shown 0; `seq` 1 to 28. My Hero Academia 68 reads 131 partially adapted, 132 and 133 whole, 134 partially adapted |
+
+Nothing reads the table yet. Removed on my yes, each read first as 0 commits ahead of `main` and clean: the three builders' worktrees (`agent-ab71f222…`, `agent-ac75fec7…`, `agent-a0f9595f…`) and their branches, here and on GitHub.
+
+### Stage 2d (2026-12-15, while I sleep): three read-only or held pieces, and step 3's card for my go
+
+- **Out now:** builder L2, the labels the table's stored words need, as one move of the baseline to `2026-12-15-rows` (four new values: "Whole chapter", "A few pages", "Re-shown", "Scan reader"; their meaning lines are the session's drafts, so its merge waits for my eye); worker W, the list of every word we use for a source's kind, its unit, and which work a series is mapped in (RM80 step 1); worker T, the 94 closed series whose two chapter figures differ, sorted by what our own data explains (RM82 step 1). None writes to the database.
+- **Budgets:** L2 80 calls, W 60, T 45; about 0.5 million agent tokens.
+
+**Step 3's card, a draft awaiting my go (nothing started).**
+
+- **What:** the 2,961 lists that wait, read into rows; each list whole, with its neighbors beside it
+- **Depth:** full for the reading (every stated row is checked or sampled), standard for the writer
+- **Before the wave, built and read blind:** the step 3 writer (an episode's rows written or rewritten whole, never part; `seq` final by construction; held to a dry run's count), and a top-up of the converter for lists a rule now clears (the greedy naming holds 131 lists, many on page numbers read as chapters: narrowed first, so agents are not sent what a rule can settle)
+- **The work list, from the rows on disk:** by reason (a worded entry 1,664; a chapter another position names 580; outside START to END 298; an entry that cannot be counted 261; work not stored 85, which waits for RM80 and is not in the wave; its neighbor cannot be counted 70; listed twice 3), grouped by series so one agent holds a series' vocabulary; about 180 series
+- **Each agent gets:** the series' waiting lists with each one's sentence, stored START and END, its notes, and the sentences of the positions before and after; the extent words and their meanings; the finishing rule. It returns rows in the table's shape, and for every row the words it read them from. No outside source: a list its own words do not settle is returned as "needs research", with the question
+- **Checks:** a script holds every returned list to its sentence (every chapter the sentence names is a row or is named as left out, and no row names a chapter the sentence does not); a blind checker reads a sample of every extent and every "needs research"; the step 4 dry run (old reading beside new) is the last gate before anything a visitor sees moves
+- **Lineup, to settle with me:** workers one series a piece (about 180), on the model the trial shows reads these sentences reliably at the least cost; a trial of 12 series on two models first, its rows read by the session
+- **Estimate:** the trial 0.15 million agent tokens; the wave 1.5 to 2 million; two sittings. The week stands at 52 % used, Fable 75 %
+- **Stops:** the trial's error rate above 1 row in 20 stops the wave for a better brief; no row is written before its dry run is put to me
+
