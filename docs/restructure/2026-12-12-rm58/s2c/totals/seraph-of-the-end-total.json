@@ -1,0 +1,163 @@
+{
+  "series": "seraph-of-the-end",
+  "work": "終わりのセラフ (Owari no Seraph / Seraph of the End), story Takaya Kagami, art Yamato Yamamoto, storyboards Daisuke Furuya; Jump SQ., Shueisha; Jump Comics SQ. AniList MANGA 73661; MangaUpdates series_id 60210408032",
+  "question": "Publisher's chapter total (AniList 163 vs MangaUpdates 161), ended or not, volumes, and why the two catalogs differ by two.",
+  "read_date": "2026-12-15",
+  "answers": {
+    "ended": {
+      "answer": "Yes. The final chapter ran in Jump SQ. 2027年1月号 (1月特大号), on sale 2026-12-04.",
+      "confidence": "high",
+      "evidence": [
+        "Jump SQ. official site (publisher), current-issue page: 「【巻中カラー】優とミカが導いた運命の果てはーー今号、最終回!! 終わりのセラフ」; news line: 「ジャンプSQ.1月特大号 本日発売!【表紙＆巻頭カラー】『怪物事変』【巻中カラー】『終わりのセラフ』【巻中カラー】『この音とまれ！』 2026/12/4」",
+        "ja-WP infobox: 「終了号 = 2027年1月号」「終了日 = 2026年12月4日」",
+        "ANN 2026-11-03: 'manga will end in the next issue on December 4'",
+        "Anime Corner (datePublished 2026-12-04, cross-check): 'has officially ended its approximately 14-year serialization with the release of Shueisha’s Jump SQ. January 2027 issue on December 4, 2026'"
+      ]
+    },
+    "chapters": {
+      "answer": 161,
+      "basis": "第1話 to 第161話 in the publisher's numbering; 161 is the last 第N話.",
+      "confidence": "high on the serialization numbering (the final volume's table of contents is not out yet)",
+      "evidence": [
+        "ja-WP infobox: 「話数 = 全161話」",
+        "Viz Media (Shueisha's licensed English simulpub, which follows the Japanese numbering) chapter list: 161 entries labeled 'Ch. 1' to 'Ch. 161', no decimals and no extras; the top entry reads 'December 3, 2026 Ch. 161 FREE November 3, 2026 Ch. 160'",
+        "MangaUpdates: '161 chapters (Complete)', latest_chapter 161 (one of the records in dispute)",
+        "en-WP chapter list: vol 36 = chapters 151-155 (start=151, five titles); 'Chapters not yet in tankōbon format' starts at 156. That leaves 156-161 for vol 37."
+      ]
+    },
+    "volumes": {
+      "released": 36,
+      "latest": "Vol 36, 2026-05-01 (ISBN 978-4-08-885047-4)",
+      "final": 37,
+      "final_release": "2027-02-04 (Anime Corner; the title of ja-WP's Comic Natalie ref, which I could not read, says 「最終37巻は来年2月発売」)",
+      "confidence": "high on 37 as the final count; medium on the exact 2027-02-04 date (one readable cross-check source plus an unread Natalie headline)",
+      "evidence": [
+        "Jump SQ. series page: 「終わりのセラフ 第1〜36巻」",
+        "ANN 2026-05-04: 'The afterword of the 36th volume ... revealed on Friday the manga will end in its 37th volume.'",
+        "ja-WP: 「既刊36巻（2026年5月1日現在）」"
+      ]
+    },
+    "why_163_vs_161": {
+      "answer": "Not found. AniList does not publish where its 163 comes from.",
+      "candidate_unproven": "ja-WP records two unnumbered 番外編 one-shots outside Jump SQ: 「『週刊少年ジャンプ』（集英社）2013年26号において、出張読み切りとして鏡による番外編が掲載されている。その後、アニメ放送開始記念として二度目の出張読み切りを『週刊少年ジャンプ』（集英社）2015年18号に掲載されている。」 161 + 2 = 163 fits, but nothing ties AniList's figure to them. They are unnumbered extras (N35), never chapter numbers. Also seen: BookWalker's store page reportedly shows 「全267話」, a web-installment re-cut (storefront units are not chapters). This came from a search snippet only and was not read.",
+      "confidence": "low (the candidate is arithmetic)"
+    }
+  },
+  "catalog_reading": {
+    "anilist": "Status FINISHED and endDate 2026-12-04 are right; volumes 37 is the announced final count, one ahead of the 36 on sale; chapters 163 does not match the publisher's 161.",
+    "mangaupdates": "'161 chapters (Complete)' matches the publisher; its completed flag reads False."
+  },
+  "proposed_values": {
+    "status": "FINISHED (2026-12-04, Jump SQ. 2027年1月号)",
+    "chapters": 161,
+    "volumes": "37 final (36 released; vol 37 2027-02-04)"
+  },
+  "repairs": [
+    {
+      "field": "chapters",
+      "old": 163,
+      "new": 161,
+      "evidence": "ja-WP 全161話; Viz's simulpub list ends at Ch. 161 with no extras; MU 161. Stored 163 is AniList's figure."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Jump SQ. official, current issue (publisher)",
+      "url": "https://jumpsq.shueisha.co.jp/sq/",
+      "read": "2026-12-15",
+      "quote": "【巻中カラー】優とミカが導いた運命の果てはーー今号、最終回!! 終わりのセラフ 原作：鏡貴也 漫画：山本ヤマト コンテ構成：降矢大輔"
+    },
+    {
+      "name": "Jump SQ. official top page, news",
+      "url": "https://jumpsq.shueisha.co.jp/",
+      "read": "2026-12-15",
+      "quote": "ジャンプSQ.1月特大号 本日発売!【表紙＆巻頭カラー】『怪物事変』【巻中カラー】『終わりのセラフ』【巻中カラー】『この音とまれ！』 2026/12/4"
+    },
+    {
+      "name": "Jump SQ. series page",
+      "url": "https://jumpsq.shueisha.co.jp/rensai/owarinoseraph/",
+      "read": "2026-12-15",
+      "quote": "終わりのセラフ 第1〜36巻"
+    },
+    {
+      "name": "ja.wikipedia 終わりのセラフ (API wikitext)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E7%B5%82%E3%82%8F%E3%82%8A%E3%81%AE%E3%82%BB%E3%83%A9%E3%83%95&prop=wikitext&format=json&formatversion=2",
+      "read": "2026-12-15",
+      "quote": "| 開始号 = 2012年10月号 | 終了号 = 2027年1月号 | 開始日 = 2012年9月4日 | 終了日 = 2026年12月4日 | 巻数 = 既刊36巻（2026年5月現在） | 話数 = 全161話"
+    },
+    {
+      "name": "Viz Media chapter list (licensed English simulpub)",
+      "url": "https://www.viz.com/shonenjump/chapters/seraph-of-the-end",
+      "read": "2026-12-15",
+      "quote": "December 3, 2026 Ch. 161 FREE November 3, 2026 Ch. 160 FREE September 3, 2026 Ch. 159",
+      "note": "161 'Ch.' labels, 1-161, no decimals, no duplicates. The date is the US date of the simultaneous release."
+    },
+    {
+      "name": "Anime News Network 2026-05-04",
+      "url": "https://www.animenewsnetwork.com/news/2026-05-04/seraph-of-the-end-manga-to-end-with-37th-volume/.237042",
+      "read": "2026-12-15",
+      "published": "2026-05-04 05:19 EDT (page's own byline)",
+      "quote": "The afterword of the 36th volume ... revealed on Friday the manga will end in its 37th volume."
+    },
+    {
+      "name": "Anime News Network 2026-11-03",
+      "url": "https://www.animenewsnetwork.com/news/2026-11-03/seraph-of-the-end-manga-ends-on-december-4/.243493",
+      "read": "2026-12-15",
+      "published": "2026-11-03 16:00 EST",
+      "quote": "The December issue of Shueisha 's Jump SQ. magazine announced on Wednesday that ... Seraph of the End: Vampire Reign ( Owari no Seraph ) manga will end in the next issue on December 4."
+    },
+    {
+      "name": "Anime Corner (cross-check only)",
+      "url": "https://animecorner.me/seraph-of-the-end-manga-ends-after-14-years-final-volume-to-release-in-february-2027/",
+      "read": "2026-12-15",
+      "published": "2026-12-04T10:17:16+00:00 (datePublished)",
+      "quote": "The 37th and final volume is scheduled to release in Japan on February 4, 2027."
+    },
+    {
+      "name": "en.wikipedia List of Seraph of the End chapters (API)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Seraph_of_the_End_chapters&prop=wikitext&format=json&formatversion=2",
+      "read": "2026-12-15",
+      "quote": "| VolumeNumber    = 36 ... | ChapterList     = {{Numbered list|start=151 ... ===Chapters not yet in ''tankōbon'' format=== {{Numbered list|start=156"
+    },
+    {
+      "name": "AniList GraphQL, Media 73661 (record in dispute)",
+      "url": "https://graphql.anilist.co (https://anilist.co/manga/73661)",
+      "read": "2026-12-15",
+      "quote": "\"status\":\"FINISHED\",\"chapters\":163,\"volumes\":37,\"startDate\":{\"year\":2012,\"month\":9,\"day\":3},\"endDate\":{\"year\":2026,\"month\":12,\"day\":4}"
+    },
+    {
+      "name": "MangaUpdates API, series 60210408032 (record in dispute)",
+      "url": "https://api.mangaupdates.com/v1/series/60210408032",
+      "read": "2026-12-15",
+      "quote": "status = '161 chapters (Complete)'; completed = False; latest_chapter = 161; last_updated 2026-12-12T08:43:16-08:00"
+    },
+    {
+      "name": "MangaDex aggregate (peek only, never a citation)",
+      "url": "https://api.mangadex.org/manga/17ce37ea-1cda-4429-b062-c4b627814225/aggregate",
+      "read": "2026-12-15",
+      "quote": "20 uploads, max chapter 161, no extras"
+    }
+  ],
+  "unreached": [
+    {
+      "page_before": "https://ja.wikipedia.org/wiki/終わりのセラフ (cites it as natalie20261204)",
+      "page": "https://natalie.mu/comic/news/701152",
+      "result": "Refused: an AWS WAF 'Human Verification' CAPTCHA (HTTP 405). Not retried, and no archive or other route tried. Only the headline as ja-WP's ref prints it is known: 「終わりのセラフ」約14年の連載に幕、最終37巻は来年2月発売."
+    },
+    {
+      "page_before": "ja-WP vol 36 row (cites it)",
+      "page": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-885047-4",
+      "result": "HTTP 503 メンテナンスのお知らせ: 「再開は、12月中旬を予定しております。」 This is maintenance, not a refusal. Vol 37's Shueisha page was not reachable for the same reason."
+    },
+    {
+      "page_before": "en-WP chapter list (cites it for vol 36)",
+      "page": "https://www.s-manga.net/items/contents.html?isbn=978-4-08-885047-4",
+      "result": "Refused (HTTP 403). Not retried."
+    }
+  ],
+  "process_note": "Fetches of natalie.mu, jumpsq.shueisha.co.jp, shueisha.co.jp, s-manga.net, viz.com, animenewsnetwork.com (2026-05-04 and 2026-11-03 articles), animecorner.me, kodansha.co.jp and cmoa.jp were made with a browser-like user agent. The kit hook later refused that as a browser-dressed curl (kit:R41), and every later fetch used 'claude-kit/1.0'. No bot check was passed and nothing refused was retried. Flagged so the verifier can re-read these pages under a descriptive user agent.",
+  "flags_for_sean": [
+    "chapters: stored 163 (AniList) vs the publisher's 161. Recommend 161.",
+    "volumes: 37 is the final count, but only 36 are on sale until about 2027-02-04."
+  ]
+}

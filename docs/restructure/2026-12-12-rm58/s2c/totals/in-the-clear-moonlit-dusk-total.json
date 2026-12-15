@@ -1,0 +1,146 @@
+{
+  "series": "in-the-clear-moonlit-dusk",
+  "work": "うるわしの宵の月 (Uruwashi no Yoi no Tsuki / In the Clear Moonlit Dusk), Mika Yamamori; Dessert, Kodansha; KC Dessert. AniList MANGA 120502; MangaUpdates series_id 68233124088",
+  "question": "Ended or not and when; the chapter total in the publisher's numbering (AniList 45 vs MU latest 37); volumes; which figure is current.",
+  "read_date": "2026-12-15",
+  "answers": {
+    "ended": {
+      "answer": "Yes, the main story (本編). Its final chapter ran in Dessert 2026年12月号, on sale 2026-10-23.",
+      "confidence": "high",
+      "evidence": [
+        "Dessert official site (Kodansha), news 2026-10-23: 「26/10/23 ★表紙＆巻頭カラーで登場★ やまもり三香 『うるわしの宵の月』 ついに本編最終回！」",
+        "ja-WP: 「2020年9月号より2026年12月号まで連載された」; infobox 「終了日 = 2026年10月23日」",
+        "The 2027年1月号 issue page (on sale 2026-11-24) does not list the series: no extra or epilogue chapter followed."
+      ],
+      "note": "Natalie's wording (ja-WP's ref title, unread) is 「本編完結」, and Dessert's is 本編最終回. A later 番外編 is possible; none was seen as of 2026-12-15. AniList's endDate 2026-10-24 is one day after the publisher's 2026-10-23."
+    },
+    "chapters": {
+      "answer": 45,
+      "basis": "第1話 to 第45話 in the publisher's numbering (Kodansha's per-chapter プチデザ singles carry 話番 = the chapter number).",
+      "confidence": "high",
+      "evidence": [
+        "ja-WP infobox: 「話数 = 全45話<!-- 本編 -->」",
+        "Kodansha's vol 11 page lists the per-chapter digital singles up to 「うるわしの宵の月 プチデザ（４３） 話番 43」, with 初出 「「デザート」2026年3月号、4月号、6月号～8月号掲載」. So vol 11 ends at ch 43.",
+        "Dessert's issue pages: the series is absent from 2026年9月号 and 10月号 and present in 11月号 (cover) and 12月号 (cover, 本編最終回). That is exactly two chapters after 43, so the last is 45. The absence was checked by text match on the issue pages' cover lines and 掲載作品 lists.",
+        "AniList: chapters 45"
+      ]
+    },
+    "volumes": {
+      "released": 11,
+      "latest": "Vol 11, 2026-09-11 (ISBN 9784065448892)",
+      "final": 12,
+      "final_release": "not announced with a date; 'next spring' (ANN) / 'Q2 2027' (en-WP)",
+      "confidence": "high on 12 as the final count; the date is not settled",
+      "evidence": [
+        "Kodansha series page, 最新刊情報: 「うるわしの宵の月（１１） 発売日：2026年09月11日」; no vol 12 is listed",
+        "ANN 2026-09-12: 'Mika Yamamori announced in the author's notes from the 11th ... manga volume on Friday that the series will end in next volume next spring.'",
+        "ja-WP: 「既刊11巻（2026年9月11日現在）」"
+      ]
+    },
+    "which_figure_is_current": {
+      "answer": "AniList's 45 is current and matches the publisher. MU's latest_chapter 37 is a release-record figure (the known MU trap), not a total, and MU's status '10 Volumes (Ongoing)' is stale on both halves: 11 volumes are out and the main story ended 2026-10-23.",
+      "confidence": "high"
+    }
+  },
+  "catalog_reading": {
+    "anilist": "FINISHED / 45 match the publisher. volumes 12 is the announced final count, one ahead of the 11 on sale. endDate 2026-10-24 is one day late.",
+    "mangaupdates": "Stale: '10 Volumes (Ongoing)', completed False, latest_chapter 37."
+  },
+  "proposed_values": {
+    "status": "FINISHED (main story, 2026-10-23, Dessert 2026年12月号)",
+    "chapters": 45,
+    "volumes": "12 final (11 released; vol 12 spring 2027, no date yet)"
+  },
+  "repairs": [],
+  "repairs_note": "No repair if our stored total is AniList's 45. If any stored field holds MU's 37 or '10 volumes / ongoing', it should be 45 / 11 released, 12 final / finished. I did not read the database.",
+  "sources": [
+    {
+      "name": "Dessert official site, news sp2612 (publisher)",
+      "url": "https://go-dessert.jp/news/sp2612.html",
+      "read": "2026-12-15",
+      "quote": "【デザート12月号✦本日発売】表紙には実写映画『うるわしの宵の月』から主演・道枝駿佑さんが登場！ 巻頭カラーは本編最終回を迎える『うるわしの宵の月』！ ... 26/10/23 ★表紙＆巻頭カラーで登場★ やまもり三香 『うるわしの宵の月』 ついに本編最終回！"
+    },
+    {
+      "name": "Dessert official site, 2026年12月号 issue page",
+      "url": "https://go-dessert.jp/dessert/2026/12.html",
+      "read": "2026-12-15",
+      "quote": "デザート《2026年12月号》 2026年10月23日発売！ 表紙＆巻頭カラー『うるわしの宵の月』"
+    },
+    {
+      "name": "Dessert official site, issue pages 2026年3月号-11月号 and 2027年1月号",
+      "url": "https://go-dessert.jp/dessert/2026/{3..11}.html ; https://go-dessert.jp/dessert/2027/1.html",
+      "read": "2026-12-15",
+      "quote": "11月号: 「デザート《2026年11月号》 2026年09月24日発売！ 表紙＆巻頭カラー『うるわしの宵の月』」; the series is not in 5月号, 9月号, 10月号 or 2027年1月号 (by text match)."
+    },
+    {
+      "name": "Kodansha, うるわしの宵の月（11） product page",
+      "url": "https://www.kodansha.co.jp/comic/products/0000430661",
+      "read": "2026-12-15",
+      "quote": "紙版 発売日 2026年09月11日 ISBN 9784065448892 ... マイクロコンテンツ タイトル うるわしの宵の月 プチデザ（４３） 話番 43 発売日 2026年09月25日 ... 初出 「デザート」2026年3月号、4月号、6月号～8月号掲載"
+    },
+    {
+      "name": "Kodansha series page",
+      "url": "https://www.kodansha.co.jp/titles/1000038268",
+      "read": "2026-12-15",
+      "quote": "最新刊情報 うるわしの宵の月（１１） 発売日：2026年09月11日"
+    },
+    {
+      "name": "ja.wikipedia うるわしの宵の月 (API wikitext)",
+      "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E3%81%86%E3%82%8B%E3%82%8F%E3%81%97%E3%81%AE%E5%AE%B5%E3%81%AE%E6%9C%88&prop=wikitext&format=json&formatversion=2",
+      "read": "2026-12-15",
+      "quote": "| 開始号 = 2020年9月号 | 終了号 = 2026年12月号<!-- 本編 --> | 開始日 = 2020年7月21日 ... | 終了日 = 2026年10月23日 | 巻数 = 既刊11巻（2026年9月11日現在） | 話数 = 全45話<!-- 本編 -->"
+    },
+    {
+      "name": "Anime News Network 2026-09-12",
+      "url": "https://www.animenewsnetwork.com/news/2026-09-12/in-the-clear-moonlit-dusk-manga-to-end-in-12th-volume-next-spring/.241708",
+      "read": "2026-12-15",
+      "published": "2026-09-12 22:03 EDT (byline)",
+      "quote": "Mika Yamamori announced in the author's notes from the 11th In the Clear Moonlit Dusk ( Uruwashi no Yoi no Tsuki ) manga volume on Friday that the series will end in next volume next spring."
+    },
+    {
+      "name": "en.wikipedia In the Clear Moonlit Dusk (API)",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=In_the_Clear_Moonlit_Dusk&prop=wikitext&format=json&formatversion=2",
+      "read": "2026-12-15",
+      "quote": "The series is set to end with the release of its twelfth volume in Q2 2027."
+    },
+    {
+      "name": "AniList GraphQL, Media 120502 (record in dispute)",
+      "url": "https://graphql.anilist.co (https://anilist.co/manga/120502)",
+      "read": "2026-12-15",
+      "quote": "\"status\":\"FINISHED\",\"chapters\":45,\"volumes\":12,\"startDate\":{\"year\":2020,\"month\":7,\"day\":21},\"endDate\":{\"year\":2026,\"month\":10,\"day\":24}"
+    },
+    {
+      "name": "MangaUpdates API, series 68233124088 (record in dispute)",
+      "url": "https://api.mangaupdates.com/v1/series/68233124088",
+      "read": "2026-12-15",
+      "quote": "status = '10 Volumes (Ongoing)'; completed = False; latest_chapter = 37; last_updated 2026-12-11T12:07:24-08:00"
+    },
+    {
+      "name": "MangaDex aggregate (peek only)",
+      "url": "https://api.mangadex.org/manga/0f4e9922-e84f-46f2-958b-e34a4e27a4a8/aggregate",
+      "read": "2026-12-15",
+      "quote": "max 36, scanlator extras 33.5 / 34.5 (sort keys, never numbers)"
+    }
+  ],
+  "unreached": [
+    {
+      "page_before": "https://ja.wikipedia.org/wiki/うるわしの宵の月 (cites it as natalie694859)",
+      "page": "https://natalie.mu/comic/news/694859",
+      "result": "Refused: AWS WAF 'Human Verification' CAPTCHA (HTTP 405). Not retried. Only ja-WP's ref title is known: 全日制女子×定時制男子のすれ違いラブ新連載、「うるわしの宵の月」は本編完結 (2026-10-23)."
+    },
+    {
+      "page_before": "WebSearch results for 「デザート 2026年12月号 うるわしの宵の月 最終回」",
+      "page": "https://www.cmoa.jp/title/90846/vol/142/ (also vol 141, 143)",
+      "result": "Refused: HTTP 503 「アクセス制限のお知らせ」. Not retried."
+    },
+    {
+      "page": "A vol 12 product page or release date",
+      "result": "Not found; Kodansha's series page lists vol 11 as the latest."
+    }
+  ],
+  "process_note": "Fetches of natalie.mu, jumpsq.shueisha.co.jp, shueisha.co.jp, s-manga.net, viz.com, animenewsnetwork.com (2026-05-04 and 2026-11-03 articles), animecorner.me, kodansha.co.jp and cmoa.jp were made with a browser-like user agent. The kit hook later refused that as a browser-dressed curl (kit:R41), and every later fetch used 'claude-kit/1.0'. No bot check was passed and nothing refused was retried. Flagged so the verifier can re-read these pages under a descriptive user agent.",
+  "flags_for_sean": [
+    "MU's record is stale (37 / 10 volumes / Ongoing). AniList's 45 is right.",
+    "volumes: 12 is the final count, but only 11 are on sale; vol 12 has no date yet ('next spring')."
+  ]
+}

@@ -1,0 +1,55 @@
+rows 15567 · whole 12816 · partially_adapted 2751
+
+1. OPEN CASE: a partial row whose partner waits outside START to END on that same chapter: 0
+
+2. boundary rows whose later partner stores no START: 0
+
+3. K6: END written whole while the next position stores START on it: 0
+
+4a. a whole row whose chapter another position names anywhere outside parentheses (greedy): 15
+   attack-on-titan 26 ch 34 whole | ep 89: 135-139 + vol-34 extended-ending pages
+   beastars 20 ch 68 whole | ep 18: 65b, 66b, 67, 68a, 69b
+   chained-soldier 16 ch 56 whole | ep 15: 52, 54, 56.5
+   fist-of-the-north-star 2 ch 3 whole | ep 126: 169-171 + ch 172 pp 3-6 (the Shachi/Lin exchange at the shore, played mid-episode — A47 leaves it out of the END)
+   fist-of-the-north-star 90 ch 114 whole | ep 115: 145 (Falco's debut -- the fleeing governor executed with Gento Ko Ken; the manga's 市都/city is demoted to a 郡都/county), 146 (closing pages: Falco's unit reaches the captured city -- 
+   fist-of-the-north-star 91 ch 115 whole | ep 114: 145-149, all partial and all restaged: the Harn brothers freed from their concrete block (145, freed by Bat and the Hokuto Army instead of Ein and Kenshiro, at a captured county cap
+   fist-of-the-north-star 92 ch 116 whole | ep 114: 145-149, all partial and all restaged: the Harn brothers freed from their concrete block (145, freed by Bat and the Hokuto Army instead of Ein and Kenshiro, at a captured county cap
+   fist-of-the-north-star 96 ch 120 whole | ep 119: 152 (Jakoh's Raoh nightmare; the first gate; Myu's manga debut) - 153 (the electrified second gate, the blackout and Jakoh stabbing his own general's leg, the nunchaku at the last g
+   miss-kobayashis-dragon-maid 12 ch 12 whole | ep 16: 45, 53, Kanna ch 12, 60
+   my-hero-academia 20 ch 34 whole | ep 34: 34.5, 60, 61 (p.1-12), 67 (p.1-2)
+   sket-dance 3 ch 5 whole | ep 21: 39; vol-5 special 'Resort Dance'
+   the-seven-deadly-sins 2 ch 3 whole | ep 35: 126, Side Story 3
+   the-seven-deadly-sins 3 ch 5 whole | ep 94: 327, Side Story 5
+   welcome-to-demon-school-iruma-kun 1 ch 1 whole | ep 35: 68, 69 (p.2, 4, 6-8, 10, 11), Kalego Gaiden 1
+   yowamushi-pedal 15 ch 49 whole | ep 21: 67-70 [+ ch149 graft]
+
+4b. a whole row whose chapter another position names inside a parenthesis, page talk aside: 29
+   black-lagoon 8 ch 2 whole | ep 9: 3-4 (parts 2-3 split)
+   boruto-naruto-next-generations 218 ch 55 whole | ep 287: 56 (+start of 57; ch-55 recap; ch-60 bit)
+   boruto-naruto-next-generations 288 ch 57 whole | ep 287: 56 (+start of 57; ch-55 recap; ch-60 bit)
+   boruto-naruto-next-generations 289 ch 60 whole | ep 287: 56 (+start of 57; ch-55 recap; ch-60 bit)
+   emma-a-victorian-romance 3 ch 3 whole | ep 24: 51-52 (+ anime-original epilogue; Further Tales chs 3-4 'Brighton by the Sea' material and Ernest appear in the ending montage)
+   eyeshield-21 3 ch 4 whole | ep 88: 100 (partial - selected 4-koma strips only)
+   eyeshield-21 9 ch 21 whole | ep 60: 122-123 (ch 123's game beats only: Kakei's 'block everyone but Eyeshield 21' counter, Hiruma's long pass to Taki, Monta's touchdown for the 12-10 first lead; ch 123's Mizumachi flashback pages a
+   eyeshield-21 32 ch 79 whole | ep 31: 78, 80-81 (ch 79 held back to ep 32)
+   eyeshield-21 62 ch 124 whole | ep 61: 123 (the 'And One Year Later' pages: Mizumachi's middle-school swimming past and the team-mates who abandoned his standard - manga pp 13-21 of the chapter, played here AFTER the comeback the m
+   fist-of-the-north-star 31 ch 41 whole | ep 30: 39 (+ ch 41's Ken/Jagi sparring flashback lifted forward — see the graft annotation)
+   fist-of-the-north-star 104 ch 129 whole | ep 102: 126 (+ grafted 129)
+   hayate-the-combat-butler 44 ch 100 whole | ep 17: 68 (+ ch 100 cold-open gag only)
+   project-arms 42 ch 154 whole | ep 43: 155-161 (by closure between ep 42's 154 and ep 45's 162; en-WP synopsis)
+   project-arms 44 ch 186 whole | ep 48: ~178-185, 191-192 (186-190 relocated to ep 44)
+   project-arms 44 ch 187 whole | ep 48: ~178-185, 191-192 (186-190 relocated to ep 44)
+   project-arms 44 ch 188 whole | ep 48: ~178-185, 191-192 (186-190 relocated to ep 44)
+   project-arms 44 ch 189 whole | ep 48: ~178-185, 191-192 (186-190 relocated to ep 44)
+   project-arms 44 ch 190 whole | ep 48: ~178-185, 191-192 (186-190 relocated to ep 44)
+   project-arms 45 ch 162 whole | ep 43: 155-161 (by closure between ep 42's 154 and ep 45's 162; en-WP synopsis)
+   reborn 17 ch 29 whole | ep 16: 30 (+ Enzio scene from 29)
+   reborn 43 ch 98 whole | ep 44: 99 (opens on the tail of 98)
+   reborn 95 ch 169 whole | ep 94: 168 (+ opening of 169)
+   shugo-chara 1 ch 1 whole | ep 43: 26 (pt.1)
+   to-your-eternity 23 ch 65 whole | ep 24: 64, 66 (65 pulled into ep 23)
+   welcome-to-demon-school-iruma-kun 64 ch 143 whole | ep 63: 142 (the Ocho / Baal / Kiriwo half), 145 (教師陣の宴 — the bar party, the bulk; airs here FIRST, ahead of 143-144)
+   welcome-to-demon-school-iruma-kun 64 ch 144 whole | ep 63: 142 (the Ocho / Baal / Kiriwo half), 145 (教師陣の宴 — the bar party, the bulk; airs here FIRST, ahead of 143-144)
+   x 4 ch 12 whole | ep 15: 39-41 (volume 11 whole; the cold open is the vol-12 bonus 48.5 Seiichiro Aoki — see annotations)
+   zatch-bell 8 ch 18 whole | ep 139: 212 (pp. 2-10 of 18 — first-time pages: Riou's order, Kiyomaro's re-entry resolve, the chase, the family/classmates montage, Riou/Zaruchim, Dikaporuku, the gulp of water; the schism is at p. 10 —
+   zatch-bell 11 ch 28 whole | ep 136: 206, 207 (207 partial — its opening pages only: the return-device room and the 28-character keypad; finished at ep 137)

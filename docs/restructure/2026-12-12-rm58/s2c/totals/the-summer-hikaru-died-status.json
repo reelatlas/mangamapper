@@ -1,0 +1,70 @@
+{
+  "series": "the-summer-hikaru-died",
+  "work": "光が死んだ夏 (Hikaru ga Shinda Natsu / The Summer Hikaru Died), Mokumokuren; KADOKAWA, serialized on the web magazine ヤングエースUP; collected in 角川コミックス・エース. AniList MANGA id 138603 (NOT 177689, see premise_correction); MangaUpdates series_id 9839035525",
+  "question": "Status, chapter count and volume count: AniList reads FINISHED / 160 / 10; MangaUpdates reads '9 Volumes (Ongoing)'. Which is right on each field?",
+  "read_date": "2026-12-15",
+  "premise_correction": "The task names AniList id 177689 as the manga. The AniList API returns id 177689 as the TV ANIME (siteUrl https://anilist.co/anime/177689, status FINISHED, startDate 2025-07-06, endDate 2025-09-28, chapters null, volumes null). The manga record holding FINISHED / 160 / 10 is AniList id 138603 (siteUrl https://anilist.co/manga/138603). If our catalog keys the manga's totals on 177689, that join is itself a defect to check; I did not read the database and cannot say which id the stored values came from.",
+  "answers": {
+    "1_serialization_ended": {
+      "answer": "Yes. The serialization ended with 第51話, posted on ヤングエースUP on 2026-10-20.",
+      "confidence": "high",
+      "final_chapter": "第51話 (final chapter)",
+      "final_date": "2026-10-20",
+      "place": "ヤングエースUP (KADOKAWA's web comic site)",
+      "publisher_words": "KADOKAWA's vol 10 product page: 「きっと永遠にこの夏を思い出す。 鮮烈な青春ホラー、ここに完結。」",
+      "news_words": "ORICON NEWS 2026-10-20 11:41: 「漫画『光が死んだ夏』の最終話が、WEB漫画サイト『ヤングエースUP』に掲載された。連載5年の歴史に幕を下ろした。」; Real Sound 2026-10-28 06:55: 「『光が死んだ夏』（モクモクれん）が、2026年10月20日更新の第51話をもって完結を迎えた。」",
+      "not_reached": "I could not read Young Ace UP's own series page. The URL cited by ja-WP (web-ace.jp/youngaceup/contents/1000183/) now 301-redirects to the 連載中 list, and the series is not in that list. A guessed finished-list URL (lineup/finished.html) returned 404. The site's real ended-series list (lineup/series_ends.html, pages 1-3) did not contain the title in the served HTML, so it is probably rendered by script or on another page. This was a redirect and a missing page, not a refusal. Comic Natalie: a search turned up no completion article, so the official account's announcement is not quoted here."
+    },
+    "2_chapter_and_volume_count": {
+      "chapters": 51,
+      "chapters_confidence": "high",
+      "chapter_basis": "The publisher numbers the chapters 第1話 to 第51話. Sources: ja-WP infobox 「話数 = 全51話」; Real Sound 「第51話をもって完結」; the fandom's Chapter 51 page 'This is the 51st and Final Chapter'. There are also ten unnumbered bonus shorts, one at the back of each volume, which the fandom lists as 6.5, 11.5, 16.5, 21.5, 26.5, 31.5, 36.5, 41.5, 46.5 and 51.5 (dated on volume release days). KADOKAWA's vol 9 and vol 10 copy names them 描き下ろし短編. These are unnumbered extras (N35), never chapter numbers.",
+      "volumes_released": 9,
+      "latest_volume": "Vol 9, released 2026-06-04 (KADOKAWA: 「発売日： 2026年06月04日」, ISBN 9784041174807, 180 pages)",
+      "final_volume_announced": "Vol 10 (final), scheduled for 2027-01-25 (KADOKAWA product 322607000462: 「発売日： 2027年01月25日 判型： Ｂ６判 ページ数： 212 ISBN： 9784041179369」 … 「鮮烈な青春ホラー、ここに完結。 巻末には、かおるが「兄」を探す描き下ろし短編も収録。」). As of 2026-12-15 it is not yet out. The fandom gives vol 10 as chapters 47-51 + 51.5.",
+      "volumes_confidence": "high",
+      "what_anilist_160_counts": "Inferred, not found. Young Ace UP posted each 第N話 in parts across several update dates. The fandom's jp_date fields give date RANGES per chapter (e.g. ch 2 'September 7, 2021 – September 21, 2021'; ch 21 'September 12, 2023 – October 3, 2023'). Counting one part per week inside each range gives about 172 posts over 51 chapters. Counting one part per two weeks gives about 102. 160 falls inside that bracket, which fits AniList counting web installments (each 第N話 split into parts) rather than 第N話 numbers. I did not see the part labels themselves, because the Young Ace UP / カドコミ episode list could not be read. AniList's edit history is not public, so the reason for 160 cannot be proven. The ten bonus shorts cannot account for the gap of about 109."
+    },
+    "3_which_catalog_is_right": {
+      "status": {"right": "AniList (FINISHED)", "wrong": "MangaUpdates ('9 Volumes (Ongoing)', completed=false), which has been stale since the 2026-10-20 finale. MU's last_updated is 2026-12-12, so the record was touched after the end and the status still was not changed.", "confidence": "high"},
+      "chapters": {"right": "Neither. The publisher's count is 51 (第51話 final). AniList's 160 is not the publisher's numbering; most likely it counts web installments (inference). MU's record has no chapter total; its latest_chapter=31 comes from its latest-dated release records (the known MU trap), not a total.", "confidence": "high that 51 is the 第N話 total; low on what 160 counts"},
+      "volumes": {"right": "Depends on the question. Released as of 2026-12-15: 9, so MU's '9 Volumes' count is right and its '(Ongoing)' is wrong. Final total: 10, so AniList is right ahead of the fact, because KADOKAWA lists vol 10 for 2027-01-25 as the 完結 volume. For a stored 'total volumes' field on a finished series, 10 is the true final count once 2027-01-25 passes. Until then, '10 (vol 10 announced for 2027-01-25)' is the honest value.", "confidence": "high"}
+    }
+  },
+  "proposed_values": {
+    "status": "FINISHED (serialization ended 2026-10-20)",
+    "chapters": 51,
+    "volumes": "10 final (9 released; vol 10 on 2027-01-25)"
+  },
+  "repairs": [
+    {"field": "chapters", "old": 160, "new": 51, "evidence": "ja-WP 全51話; Real Sound 第51話をもって完結; fandom Chapter 51 = final. Stored 160 = AniList's figure, not the publisher's 第N話 numbering."},
+    {"field": "volumes", "old": 10, "new": 10, "evidence": "Keep 10 as the final count; vol 10 is announced, not out (KADOKAWA 2027-01-25). Flag rather than change: 9 are on sale today."}
+  ],
+  "sources": [
+    {"name": "KADOKAWA product page, 光が死んだ夏 10", "url": "https://www.kadokawa.co.jp/product/322607000462/", "read": "2026-12-15", "quote": "発売日： 2027年01月25日 判型： Ｂ６判 ページ数： 212 ISBN： 9784041179369 … きっと永遠にこの夏を思い出す。 鮮烈な青春ホラー、ここに完結。 巻末には、かおるが「兄」を探す描き下ろし短編も収録。"},
+    {"name": "KADOKAWA product page, 光が死んだ夏 9", "url": "https://www.kadokawa.co.jp/product/322602000784/", "read": "2026-12-15", "quote": "発売日： 2026年06月04日 判型： Ｂ６判 ページ数： 180 ISBN： 9784041174807 … 巻末には、田中の「会社」での仕事模様を描いた描き下ろし短編も収録。", "also": "A user review on the same page (cross-check only) gives vol 9 as 「第42～46話」. A second product id, 322602000785, is the vol 9 e-book/variant listing with the same date."},
+    {"name": "ja.wikipedia 光が死んだ夏 (MediaWiki API parse, wikitext)", "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=%E5%85%89%E3%81%8C%E6%AD%BB%E3%82%93%E3%81%A0%E5%A4%8F&prop=wikitext&format=json&formatversion=2", "read": "2026-12-15", "quote": "| 掲載誌 = [[ヤングエースUP]] | 開始日 = 2021年8月31日 | 終了日 = 2026年10月20日 | 巻数 = 既刊9巻（2026年6月4日現在） | 話数 = 全51話", "also": "lead: 「『ヤングエースUP』（KADOKAWA）にて、2021年8月31日より2026年10月20日まで連載された」; the volume list ends at vol 9 2026年6月4日 (vol 10 is not yet listed)."},
+    {"name": "ORICON NEWS", "url": "https://www.oricon.co.jp/news/2487527/full/", "read": "2026-12-15", "published": "2026-10-20 11:41 (page's own <time>)", "quote": "漫画『光が死んだ夏』の最終話が、WEB漫画サイト『ヤングエースUP』に掲載された。連載5年の歴史に幕を下ろした。", "note": "Shift-JIS page, decoded locally. The WebFetch summarizer returned mojibake, so the quote comes from the raw bytes."},
+    {"name": "Real Sound ブック column", "url": "https://realsound.jp/book/2026/10/post-2564722.html", "read": "2026-12-15", "published": "2026-10-28T06:55:48+09:00 (datePublished)", "quote": "『光が死んだ夏』（モクモクれん）が、2026年10月20日更新の第51話をもって完結を迎えた。"},
+    {"name": "the-summer-hikaru-died.fandom.com (MediaWiki API: allpages prefix Chapter = 61 pages; the 60 chapter pages read in two 30-title batches; 'Chapters & Volumes' parse)", "url": "https://the-summer-hikaru-died.fandom.com/api.php?action=parse&page=Chapter_51&prop=wikitext&format=json&formatversion=2", "read": "2026-12-15", "quote": "| japanese = 第51話 | volume = Volume 10 | number = 51 | jp_date = October 20, 2026 … This is the '''51st and Final Chapter'''", "also": "Chapters & Volumes: vol 10 'release jp = January 25, 2027' citing KADOKAWA 322607000462, chapters 47-51 + 51.5. The jp_date fields carry multi-date ranges per chapter, the basis of the installment inference. Its dates have typos (ch 34 'March 4, 2024', ch 41 'October 4, 2025 - October 11, 2025' overlapping ch 40, ch 46.5 'June 4, 2025' for vol 9's 2026 short), so the 102-172 bracket is approximate. This is a fan wiki: cross-check tier for counts."},
+    {"name": "AniList GraphQL, manga 138603", "url": "https://graphql.anilist.co (Media id 138603; https://anilist.co/manga/138603)", "read": "2026-12-15", "quote": "\"status\":\"FINISHED\",\"chapters\":160,\"volumes\":10,\"startDate\":{\"year\":2021,\"month\":8,\"day\":31},\"endDate\":{\"year\":2026,\"month\":10,\"day\":20},\"updatedAt\":1797328808"},
+    {"name": "AniList GraphQL, id 177689", "url": "https://graphql.anilist.co (Media id 177689; https://anilist.co/anime/177689)", "read": "2026-12-15", "quote": "\"status\":\"FINISHED\",\"chapters\":null,\"volumes\":null,\"startDate\":{\"year\":2025,\"month\":7,\"day\":6},\"endDate\":{\"year\":2025,\"month\":9,\"day\":28},\"siteUrl\":\"https://anilist.co/anime/177689\"", "note": "This is the anime, not the manga."},
+    {"name": "MangaUpdates API, series 9839035525", "url": "https://api.mangaupdates.com/v1/series/9839035525 (https://www.mangaupdates.com/series/4ipwoed/hikaru-ga-shinda-natsu)", "read": "2026-12-15", "quote": "status = '9 Volumes (Ongoing)'; completed = False; latest_chapter = 31; last_updated = 2026-12-12T16:28:58-08:00; anime = {'start': 'Vol 1, Chap 1 (S1)', 'end': 'Vol 5, Chap 26 (S1)'}"},
+    {"name": "版元ドットコム, 光が死んだ夏 3 (novel, 額賀澪)", "url": "https://www.hanmoto.com/bd/isbn/9784040766737", "read": "2026-12-15", "quote": "大人気コミックノベライズ最終巻！ … 発売予定日 2027年1月25日", "note": "This is the NOVELIZATION (AniList 190970), not the manga. It is listed so its 完結 / 2027-01-25 is not mistaken for manga evidence. It shares the manga vol 10's release date."}
+  ],
+  "catalog_errors": {
+    "anilist": "Status and end date are right. chapters=160 is not the publisher's 第N話 count (51); it is most likely a web-installment count (inferred). volumes=10 counts a volume not out until 2027-01-25 (right as a final total, early as a released count).",
+    "mangaupdates": "Status '(Ongoing)' / completed=false is stale (the series ended 2026-10-20). '9 Volumes' is right as a released count today. latest_chapter=31 is a release-record figure, not a total."
+  },
+  "unreached": [
+    {"page_before": "https://ja.wikipedia.org/wiki/光が死んだ夏 (cites the series page)", "page": "https://web-ace.jp/youngaceup/contents/1000183/", "result": "301 to https://web-ace.jp/youngaceup/lineup/series.html (the 連載中 list; the title is not in it). This is a redirect, not a refusal."},
+    {"page_before": "https://web-ace.jp/youngaceup/lineup/series.html", "page": "https://web-ace.jp/youngaceup/lineup/finished.html", "result": "404 (my guessed URL; the real list is series_ends.html, whose served pages 1-3 did not contain the title)"},
+    {"page": "Comic Natalie completion article / official X account announcement", "result": "not found by search; not quoted"},
+    {"page": "Yen Press (English volume count)", "result": "not fetched (budget); the fandom cites Yen Press vol 9 for 2027-05-25"}
+  ],
+  "flags_for_sean": [
+    "The task's AniList id 177689 is the ANIME; the manga is 138603. Check which id the stored manga totals were joined on.",
+    "chapters: stored 160 (AniList) vs the publisher's 51. Recommend 51, the printed 第N話 space (N35).",
+    "volumes: 10 is the announced final count, but only 9 are on sale until 2027-01-25."
+  ]
+}
