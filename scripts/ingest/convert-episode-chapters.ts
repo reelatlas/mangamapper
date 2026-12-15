@@ -92,6 +92,9 @@ async function main() {
     const now = pr.figures[k], then = DESIGN_FIGURES[k];
     line(`  ${words}: ${now} now · ${then} in the note · difference ${now - then >= 0 ? '+' : ''}${now - then}`);
   }
+  line('\nLists the two passes split differently (information unless converted)');
+  line(`  ${pr.splitDiffers.length} lists, ${pr.splitDiffers.filter((d) => d.converted).length} of them converted`);
+  for (const d of spread(pr.splitDiffers)) line(`    ${d.seriesId}, ${d.episode}: ${d.sentence ?? 'null'} → plain pass ${d.plainPass}, converter ${d.converter}${d.converted ? ' (CONVERTED)' : ''}`);
   line('\nThe totals a second way');
   for (const c of pr.checks) line(`  ${c.ok ? 'ok  ' : 'MISS'} ${c.name}: ${c.left} = ${c.right}`);
   line('\nExamples, spread across each class (series, episode: the sentence → the rows)');

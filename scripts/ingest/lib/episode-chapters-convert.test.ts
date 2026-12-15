@@ -228,7 +228,18 @@ describe('the proof: the totals a second way, made to fail', () => {
   });
   it('an entry the converter lost fails', () => {
     const lists = c.lists.map((l) => (l.episode === 5 ? { ...l, entries: l.entries.slice(1) } : l));
-    expect(ok(proof(stored, [{ ...c, lists }]))).toEqual(['entries (plain pass) = entries read']);
+    expect(ok(proof(stored, [{ ...c, lists }]))).toEqual(['converted lists the two passes split differently = 0']);
+  });
+  it('a waiting list split differently is listed and stops nothing; an entry of different text fails', () => {
+    const lists = c.lists.map((l) => (l.episode === 6 ? { ...l, entries: l.entries.slice(1) } : l));
+    const p = proof(stored, [{ ...c, lists }]);
+    expect(ok(p)).toEqual([]);
+    expect(p.splitDiffers).toEqual([{ seriesId: 's', episode: 6, sentence: 'v1 ch 3 (from the respawn), 10', plainPass: 2, converter: 1, converted: false }]);
+    const typo = c.lists.map((l) => (l.episode === 3 ? { ...l, entries: l.entries.map((e, k) => (k === 0 ? { ...e, entry: '4 ' } : e)) } : l));
+    expect(ok(proof(stored, [{ ...c, lists: typo }]))).toEqual(['entries agree, over the lists both passes split into as many entries']);
+  });
+  it('splits a real sentence the same way both passes do: no list differs on the dozen', () => {
+    expect(proof(stored, [c]).splitDiffers).toEqual([]);
   });
   it('the plain pass splits by hand, as the stored form separates', () => {
     expect(plainPass('7 · 8; 9, 10 (pp 1, 2)')).toEqual({ entries: ['7', '8', '9', '10 (pp 1, 2)'], plain: 3, chapters: null });

@@ -333,7 +333,9 @@ export function plainPass(sentence: string | null): { entries: string[]; plain: 
 }
 
 export type Check = { name: string; left: number; right: number; ok: boolean };
-export type Proof = { figures: { listsWithSentence: number; entries: number; plainEntries: number }; checks: Check[] };
+/** a list the two passes split differently: its sentence, and each pass's count of entries */
+export type SplitDiffers = { seriesId: string; episode: number; sentence: string | null; plainPass: number; converter: number; converted: boolean };
+export type Proof = { figures: { listsWithSentence: number; entries: number; plainEntries: number }; checks: Check[]; splitDiffers: SplitDiffers[] };
 
 /** the totals a second way: the stored positions counted by the plain pass, and the written rows counted from the rows
  * themselves, against what the converter says. A false check is a miscount, and the script then writes nothing */
@@ -351,6 +353,22 @@ export function proof(stored: { series_id: string; episode: number; chapters_ada
   const rowsAt = new Map<string, number>();
   for (const s of all) for (const r of s.rows) rowsAt.set(`${s.seriesId}:${r.episode}`, (rowsAt.get(`${s.seriesId}:${r.episode}`) ?? 0) + 1);
   let notPlain = 0, mismatched = 0, onWaiting = 0, expected = 0;
+  // the two splits, list by list: where they give as many entries, the entries must be the same text; a list they
+  // split differently is listed, and stops the run only when it was converted (a waiting list writes nothing)
+  let sameCountEntries = 0, sameCountAgree = 0, convertedSplitDiffers = 0;
+  const splitDiffers: SplitDiffers[] = [];
+  for (const s of all) for (const l of s.lists) {
+    const r = raw.get(`${s.seriesId}:${l.episode}`);
+    const mine = l.entries.map((e) => e.entry), theirs = r?.entries ?? [];
+    if (mine.length === theirs.length) {
+      sameCountEntries += theirs.length;
+      sameCountAgree += theirs.filter((e, k) => e === mine[k]).length;
+    }
+    if (mine.length !== theirs.length || mine.some((e, k) => e !== theirs[k])) {
+      splitDiffers.push({ seriesId: s.seriesId, episode: l.episode, sentence: l.sentence, plainPass: theirs.length, converter: mine.length, converted: !l.wait });
+      if (!l.wait) convertedSplitDiffers++;
+    }
+  }
   for (const s of all) for (const l of s.lists) {
     const key = `${s.seriesId}:${l.episode}`, got = rowsAt.get(key) ?? 0, r = raw.get(key);
     if (l.wait) { onWaiting += got; continue; }
@@ -362,7 +380,8 @@ export function proof(stored: { series_id: string; episode: number; chapters_ada
     { name: 'positions read = lists read', left: stored.length, right: t.lists.read },
     { name: 'lists read = converted + waiting', left: t.lists.read, right: t.lists.converted + sum(t.lists.waiting) },
     { name: 'lists with a sentence (plain pass) = lists read − no sentence', left: figures.listsWithSentence, right: t.lists.read - t.lists.waiting.no_sentence },
-    { name: 'entries (plain pass) = entries read', left: figures.entries, right: t.entries.read },
+    { name: 'entries agree, over the lists both passes split into as many entries', left: sameCountEntries, right: sameCountAgree },
+    { name: 'converted lists the two passes split differently = 0', left: convertedSplitDiffers, right: 0 },
     { name: 'converted lists the plain pass does not read as plain = 0', left: notPlain, right: 0 },
     { name: 'rows = the converted lists’ chapters (plain pass)', left: t.rows.total, right: expected },
     { name: 'converted lists whose rows differ from their chapters = 0', left: mismatched, right: 0 },
@@ -371,7 +390,7 @@ export function proof(stored: { series_id: string; episode: number; chapters_ada
     { name: 'rows = rows by writer', left: t.rows.total, right: sum(t.rows.byWriter) },
     { name: 'rows = rows by certainty', left: t.rows.total, right: sum(t.rows.byCertainty) },
   ];
-  return { figures, checks: checks.map((c) => ({ ...c, ok: c.left === c.right })) };
+  return { figures, checks: checks.map((c) => ({ ...c, ok: c.left === c.right })), splitDiffers };
 }
 
 /** up to n examples spread across a class: every k-th, k from the class's size, never the first n met */
