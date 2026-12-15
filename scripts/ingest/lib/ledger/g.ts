@@ -652,7 +652,7 @@ export const RULES: Rule[] = [
     family: 'G',
     title: 'Manga-status cross-check flags, never auto-applies',
     statement:
-      'MU\'s publication status is an independent statement — the explicit completed flag wins, else the FIRST line of the status string (complete → finished, hiatus → hiatus, ongoing → publishing), else completed === false → publishing. Disagreement with our AniList-derived manga_status files a taxonomy_conflict flag for review and NEVER auto-applies; the check is skipped when ours is anime_only or MU has no status.',
+      'MU\'s publication status is an independent statement — the explicit completed flag wins, else the FIRST line of the status string (complete → finished, hiatus → hiatus, ongoing → publishing), else completed === false → publishing. Disagreement with our AniList-derived manga_status files a taxonomy_conflict flag for review and NEVER auto-applies; the check is skipped when ours is anime_only or MU has no status. Where ours is \'discontinued\' (AniList\'s CANCELLED, T22), only MU\'s publishing is a disagreement, since MU has no word for a stop without an ending; a ruled source status (T32) is not cross-checked.',
     why: 'Caught Frieren, Gangsta and Ahiru no Sora hiatuses that AniList lagged; Outlaw Star confirmed complete by Sean 2026-08-24 — the standing example of the rule working.',
     ruledBy: 'Sean',
     ruledOn: '2026-08-24',
@@ -664,6 +664,7 @@ export const RULES: Rule[] = [
     layer: 'writer',
     auditClass: [],
     witnesses: ['frieren', 'gangsta', 'ahiru-no-sora', 'outlaw-star'],
+    amendedOn: ['2026-12-15'],
     status: 'live',
     see: ['G1', 'G5', 'G39'],
   },

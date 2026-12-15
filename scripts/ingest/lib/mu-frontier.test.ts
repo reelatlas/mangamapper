@@ -148,4 +148,9 @@ describe('muStatusConflict — the MU cross-check of the source status (RM79, T3
     expect(muStatusConflict('other', 'hiatus', { status: '12 Chapters (Hiatus)' }, {})).toBeNull();
     expect(muStatusConflict('other', 'finished', { status: '12 Chapters (Hiatus)' }, {})?.muMapped).toBe('hiatus');
   });
+  it("against a derived 'discontinued' (AniList's CANCELLED, my yes of 2026-12-15) flags only MU's 'publishing'", () => {
+    expect(muStatusConflict('made-up-cancelled', 'discontinued', ongoing, {})).toMatchObject({ ourMangaStatus: 'discontinued', muMapped: 'publishing' });
+    expect(muStatusConflict('made-up-cancelled', 'discontinued', complete, {})).toBeNull();
+    expect(muStatusConflict('made-up-cancelled', 'discontinued', { status: '12 Chapters (Hiatus)' }, {})).toBeNull();
+  });
 });
