@@ -5,6 +5,7 @@ import { describe, expect, it } from 'vitest';
 import {
   WAIT_ORDER,
   boundaryChapters,
+  chaptersNamedAnywhere,
   namedBy,
   onlyFillerBetween,
   classOf,
@@ -245,6 +246,80 @@ describe('round 5: a chapter named far away by an entry that cannot be written (
   });
 });
 
+describe('round 6: the greedy reading holds a list another sentence names anywhere', () => {
+  // the real cases of the session's count: each a whole row that was not certain; canon episodes between, so neither
+  // the boundary case nor the neighbor rule applies
+  it.each([
+    ['beastars: a letter-suffixed half', '65b, 66b, 67, 68a, 69b', 18, '68', 20],
+    ['reborn 43: a tail named in the words', '99 (opens on the tail of 98)', 44, '98', 43],
+    ['reborn 95: an opening after a plus', '168 (+ opening of 169)', 94, '169', 95],
+    ['boruto 288: a start inside the words', '56 (+start of 57; ch-55 recap; ch-60 bit)', 287, '57', 288],
+    ['fist-of-the-north-star 104: a graft', '126 (+ grafted 129)', 102, '129', 104],
+    ['hayate 44: a cold-open gag', '68 (+ ch 100 cold-open gag only)', 17, '100', 44],
+  ])('%s holds', (_name, far, farEp, near, nearEp) => {
+    const c = conv([[farEp, far], [nearEp, near]]);
+    expect(c.lists.find((l) => l.episode === nearEp)).toEqual(expect.objectContaining({ wait: 'shared_chapter', greedy: true, partners: [farEp] }));
+    expect(c.rows.filter((r) => r.episode === nearEp)).toEqual([]);
+  });
+
+  // the false hits the same count met: each holds or converts, and why
+  it.each([
+    ['135-139 + vol-34 extended-ending pages', '137', 'holds', 'a range names its chapters'],
+    ['135-139 + vol-34 extended-ending pages', '34', 'converts', 'vol- sets 34 aside'],
+    ['52, 54, 56.5', '56', 'holds', 'a decimal names its integer part: safe'],
+    ['45, 53, Kanna ch 12, 60', '12', 'holds', 'another work’s chapter after words: a false hit, held, safe'],
+    ['126, Side Story 3', '3', 'holds', 'a side story’s number: a false hit, held, safe'],
+    ['67-70 [+ ch149 graft]', '149', 'holds', 'inside brackets after words: a true naming'],
+    ['61(1/2)', '1', 'converts', 'either side of a fraction is set aside'],
+    ['61(1/2)', '61', 'holds', 'the chapter before the fraction is named'],
+    ['212 (pp. 2-10 of 18 …)', '5', 'converts', 'a range after pp. is pages'],
+    ['212 (pp. 2-10 of 18 …)', '18', 'holds', '“of 18” is not set aside: a false hit, held, safe'],
+    ['26 (pt.1)', '1', 'holds', '“pt.” is not in the list: a false hit, held, safe'],
+    ['100 (partial - selected 4-koma strips only)', '4', 'converts', 'a number before -koma is set aside'],
+    ['300 (the duel) is animated in ep 114', '114', 'converts', 'a number after ep is an episode'],
+    ['v1 ch 30 (from the respawn)', '1', 'converts', 'a v touching the number is a volume'],
+    ['30 (2nd half)', '2', 'converts', 'a number before nd is an ordinal'],
+  ])('%s beside %s: %s (%s)', (far, near, verdict) => {
+    const c = conv([[1, far], [5, near]]);
+    expect(c.lists[1].wait).toBe(verdict === 'holds' ? 'shared_chapter' : null);
+  });
+
+  it('never holds a list alone in its series', () => {
+    expect(waits(one('12-13'))).toEqual([[1, null]]);
+  });
+  it('leaves the boundary case to boundaryChapters: the partner names it at its edge, the row is written', () => {
+    const c = conv([[11, '11-12', { end: 12 }], [12, '12-13', { start: 12 }]]);
+    expect(rowsOf(c).filter((r) => r[2] === 12)).toEqual([[11, 2, 12, 'partially_adapted'], [12, 1, 12, 'partially_adapted']]);
+  });
+  it('a third position far away naming the boundary chapter holds the list', () => {
+    const c = conv([[11, '11-12', { end: 12 }], [12, '12-13', { start: 12 }], [20, '40 (+ a ch 12 flashback)']]);
+    expect(waits(c)).toEqual([[11, 'shared_chapter'], [12, 'shared_chapter'], [20, 'worded_entry']]);
+  });
+  it('the proof reads it a second time by hand and stops on a whole row named anywhere', () => {
+    const series: P[] = [[17, '68 (+ ch 100 cold-open gag only)'], [44, '100']];
+    const st = series.map((p) => ({ series_id: 's', ...pos(p) }));
+    const c = conv(series);
+    expect(proof(st, [c], new Map([['s', 'manga']])).checks.every((k) => k.ok)).toBe(true);
+    const forced = { ...c, lists: c.lists.map((l) => (l.episode === 44 ? { ...l, wait: null, greedy: undefined } : l)), rows: [{ ...one('100').rows[0], episode: 44 }] };
+    const miss = proof(st, [forced], new Map([['s', 'manga']])).checks.filter((k) => !k.ok);
+    expect(miss.map((k) => k.name)).toEqual(['whole rows whose chapter any other position’s sentence names anywhere = 0']);
+    expect(miss[0].offenders).toEqual(['s, 44: 100 → #1 100 whole | ep 17: 68 (+ ch 100 cold-open gag only)']);
+  });
+  it('both readings agree, number by number, on every sentence above', () => {
+    const sentences = ['65b, 66b, 67, 68a, 69b', '99 (opens on the tail of 98)', '56 (+start of 57; ch-55 recap; ch-60 bit)', '135-139 + vol-34 extended-ending pages', '52, 54, 56.5', '61(1/2)', '212 (pp. 2-10 of 18 …)', '100 (partial - selected 4-koma strips only)', '300 (the duel) is animated in ep 114', 'v1 ch 30 (from the respawn)', '30 (2nd half)', '12–13, 14—15', '20-18', '10.5-12'];
+    for (const sentence of sentences) {
+      const mine = chaptersNamedAnywhere(sentence);
+      const st = [{ series_id: 's', episode: 1, chapters_adapted: sentence }];
+      for (let ch = 0; ch <= 310; ch += 0.5) {
+        const lists = [{ episode: 2, sentence: String(ch), wait: null, why: null, entries: [], writer: 'afg', partners: [] }];
+        const rows = [{ ...one(String(ch)).rows[0] ?? one('1').rows[0], episode: 2, chapter: ch }];
+        const byHand = !proof([...st, { series_id: 's', episode: 2, chapters_adapted: String(ch) }], [{ seriesId: 's', lists, rows }], new Map([['s', 'manga']])).checks.find((k) => k.name.startsWith('whole rows whose chapter any other'))!.ok;
+        expect(byHand, `${sentence} @ ${ch}`).toBe(mine.has(ch));
+      }
+    }
+  });
+});
+
 describe('only filler between (fails closed)', () => {
   it('an episode whose type is not one of the three stored words blocks the boundary case and the neighbor', () => {
     expect(waits(conv([[11, '11-12', { end: 12 }], [13, '12-13', { start: 12 }]], facts(40, { 12: 'special' })))).toEqual([[11, 'shared_chapter'], [13, 'shared_chapter']]);
@@ -261,9 +336,11 @@ describe('its neighbor cannot be counted (last in the order)', () => {
     expect(conv([[1, '12-13'], [2, '014']]).lists[0].why).toBe('ep 2: 014');
   });
   it('reads the neighbor’s entries, not its first reason: a worded and an uncountable entry together hide', () => {
-    const c = conv([[3, '2 (tail), 4 (most) + minor ch-5 pulls'], [4, '5-6']]);
+    const c = conv([[3, '2 (tail), the rest of the arc'], [4, '5-6']]);
     expect(waits(c)).toEqual([[3, 'worded_entry'], [4, 'neighbor_uncountable']]);
     expect(c.rows).toEqual([]);
+    // the round 4 case: since round 6 the greedy reading names ch-5 first, and the list is held one rule earlier
+    expect(conv([[3, '2 (tail), 4 (most) + minor ch-5 pulls'], [4, '5-6']]).lists[1]).toEqual(expect.objectContaining({ wait: 'shared_chapter', greedy: true }));
     expect(waits(conv([[3, '2 (tail), 10.5-12 (most)'], [4, '13-14']]))).toEqual([[3, 'worded_entry'], [4, 'neighbor_uncountable']]);
   });
   it('reads past a filler episode between, and past a position with no sentence', () => {
@@ -301,7 +378,7 @@ describe('who wrote it, and how sure', () => {
 describe('the proof: the totals a second way, made to fail', () => {
   const DOZEN: P[] = [
     [1, '1-2', { end: 2 }], [2, '2-3', { start: 2 }], [3, '4, 5 (first half), 6', { source: 'manual' }], [4, null], [5, '7 · 8; 9', { source: 'mu' }],
-    [60, 'v1 ch 3 (from the respawn), 10'], [7, '10.5, 11', { source: 'wiki' }], [8, '13'], [9, ''], [10, '13-14'], [11, '15, 15'], [12, '012'],
+    [60, 'v1 ch 30 (from the respawn), 10'], [7, '10.5, 11', { source: 'wiki' }], [8, '13'], [9, ''], [10, '13-14'], [11, '15, 15'], [12, '012'],
   ];
   const stored = DOZEN.map((p) => ({ series_id: 's', ...pos(p) }));
   const c = conv(DOZEN);
@@ -325,10 +402,10 @@ describe('the proof: the totals a second way, made to fail', () => {
     expect(ok(prove(stored, [edit(5, 9, { seq: 5 })]))).toEqual(['converted lists whose rows are not the plain pass’s chapters in seq order, seq 1..n = 0']);
   });
   it('D2 a whole row on a chapter another position names fails', () => {
-    expect(ok(prove(stored, [edit(1, 2, { extent: 'whole' })]))).toEqual(['whole rows whose chapter another position of the series names = 0']);
+    expect(ok(prove(stored, [edit(1, 2, { extent: 'whole' })]))).toEqual(['whole rows whose chapter another position of the series names = 0', 'whole rows whose chapter any other position’s sentence names anywhere = 0']);
   });
   it('D2 names its offenders: the row, and the other position with its sentence', () => {
-    const miss = prove(stored, [edit(1, 2, { extent: 'whole' })]).checks.find((k) => !k.ok)!;
+    const miss = prove(stored, [edit(1, 2, { extent: 'whole' })]).checks.find((k) => k.name.startsWith('whole rows whose chapter another'))!;
     expect(miss.offenders).toEqual(['s, 1: 1-2 → #2 2 whole (worked_out) | ep 2: 2-3']);
     expect(prove(stored, [c]).checks.every((k) => k.offenders.length === 0)).toBe(true);
   });
@@ -364,7 +441,7 @@ describe('the proof: the totals a second way, made to fail', () => {
     const lists = c.lists.map((l) => (l.episode === 60 ? { ...l, entries: l.entries.slice(1) } : l));
     const p = prove(stored, [{ ...c, lists }]);
     expect(ok(p)).toEqual([]);
-    expect(p.splitDiffers).toEqual([{ seriesId: 's', episode: 60, sentence: 'v1 ch 3 (from the respawn), 10', plainPass: 2, converter: 1, converted: false }]);
+    expect(p.splitDiffers).toEqual([{ seriesId: 's', episode: 60, sentence: 'v1 ch 30 (from the respawn), 10', plainPass: 2, converter: 1, converted: false }]);
     const typo = c.lists.map((l) => (l.episode === 3 ? { ...l, entries: l.entries.map((e, k) => (k === 0 ? { ...e, entry: '4 ' } : e)) } : l));
     expect(ok(prove(stored, [{ ...c, lists: typo }]))).toEqual(['entries agree, over the lists both passes split into as many entries']);
   });

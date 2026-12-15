@@ -177,9 +177,36 @@ export type ListOutcome = {
   /** the other positions that list its shared chapter: the 1f partners of a waiting list, or the boundary partners of a
    * converted one */
   partners: number[];
+  /** a shared_chapter list held by the greedy reading alone (chaptersNamedAnywhere), and by no earlier rule */
+  greedy?: true;
 };
 
 export type SeriesConversion = { seriesId: string; lists: ListOutcome[]; rows: EpisodeChapterRow[] };
+
+/** THE GREEDY READING (round 6, the session's rule; only ever holds, never writes): every chapter a sentence could be
+ * naming, ANYWHERE in it: outside or inside parentheses and brackets, after words, with a letter suffix (`68a` names
+ * 68), in a range with a hyphen, an en or an em dash (a range names every chapter from its lower end's integer part to
+ * its upper end; one that runs backward names its two ends). A decimal names its value and its integer part (`56.5`
+ * holds 56). Set aside, as surely not a chapter: either side of a fraction (`1/2`); a number directly after `p`, `pp`,
+ * `page`, `pages`, `ep`, `eps`, `episode`, `episodes`, `vol`, `volume` (each with or without a dot and a space),
+ * `vol-`, or a `v` touching it (`v1`); a number directly followed by `-koma`, `-page`, `-character`, `st`, `nd`, `rd`
+ * or `th`. When unsure, it names: a held list is read by step 3 */
+export function chaptersNamedAnywhere(sentence: string | null): { has(chapter: number): boolean } {
+  const s = String(sentence ?? '');
+  const singles = new Set<number>(), spans: [number, number][] = [];
+  const BEFORE = /(?:\b(?:pp?|pages?|eps?|episodes?|vol|volume)\.?\s*|\bvol-|\bv)$/i;
+  const AFTER = /^(?:-koma|-page|-character|(?:st|nd|rd|th)(?![a-z]))/i;
+  for (const m of s.matchAll(/(\d+(?:\.\d+)?)(?:\s*[-–—]\s*(\d+(?:\.\d+)?))?/g)) {
+    const at = m.index ?? 0, before = s.slice(0, at), after = s.slice(at + m[0].length);
+    if (BEFORE.test(before) || /\d\/$/.test(before) || /^\//.test(after) || AFTER.test(after)) continue;
+    const a = Number(m[1]);
+    if (m[2] === undefined) { singles.add(a); singles.add(Math.floor(a)); continue; }
+    const b = Number(m[2]);
+    if (b >= a) spans.push([Math.floor(a), b]);
+    else for (const x of [a, b]) { singles.add(x); singles.add(Math.floor(x)); }
+  }
+  return { has: (c) => singles.has(c) || spans.some(([lo, hi]) => c >= lo && c <= hi) };
+}
 
 /** a list's chapters as another list sees them: every plain entry's and every worded entry's readable span, in order,
  * with the position's stored START and END */
@@ -308,6 +335,7 @@ export function convertSeries(seriesId: string, positions: ConvertPosition[], fa
   const read = ordered.map((p) => ({ p, entries: allSegments(p.chapters_adapted).map((entry) => ({ entry, read: readEntry(entry) })) }));
   const seen = read.map(({ p, entries }) => seenOf(p, entries));
   const boundary = boundaryChapters(seen, facts.episodeTypes);
+  const greedy = read.map(({ p }) => chaptersNamedAnywhere(p.chapters_adapted));
   const ownReasons = read.map(({ p, entries }) => ownReason(p, entries));
   /** a neighbor hides a chapter when ANY of its entries cannot be read for its chapters: one that cannot be counted, one
    * written oddly, or a worded entry whose span cannot be read; whatever reason the neighbor itself waits under (a
@@ -338,6 +366,16 @@ export function convertSeries(seriesId: string, positions: ConvertPosition[], fa
       const others = seen.filter((s, k) => k !== i && s.names.has(c)).map((s) => s.episode);
       if (others.length && !boundary.has(c)) return wait(SHARED_CHAPTER, `${c}, also ep ${others.join(', ')}`, others);
     }
+    // the greedy reading, after every narrower one: a chapter any other position's sentence names anywhere holds the
+    // list, except a boundary chapter's own partners (boundaryChapters excuses them, as before)
+    for (const c of chapters) {
+      const chain = boundary.get(c);
+      const named = read.flatMap(({ p: q }, k) => (k !== i && !chain?.has(q.episode) && greedy[k].has(c) ? [q.episode] : []));
+      if (named.length) {
+        lists.push({ episode: p.episode, sentence: p.chapters_adapted, wait: SHARED_CHAPTER, why: `${c}, named in ep ${named.join(', ')}`, entries, writer: p.source, partners: named, greedy: true });
+        return;
+      }
+    }
     for (const k of [neighbor(i, -1), neighbor(i, 1)]) if (k !== null && hides(k)) return wait(NEIGHBOR_UNCOUNTABLE, `ep ${read[k].p.episode}: ${hiddenBy(k)}`);
     const own = WRITER_PROVENANCE[p.source as EpisodeChapterWriter];
     const partners = [...new Set(chapters.flatMap((c) => [...(boundary.get(c) ?? [])]))].filter((e) => e !== p.episode).sort((a, b) => a - b);
@@ -362,6 +400,8 @@ export type Tally = {
   rows: { total: number; byExtent: Record<string, number>; byWriter: Record<string, number>; byCertainty: Record<string, number> };
   /** converted lists that hold a boundary chapter, and the rows written partially_adapted */
   boundary: { lists: number; rows: number };
+  /** shared_chapter lists the greedy reading alone holds */
+  greedyOnly: number;
 };
 
 const bump = (m: Record<string, number>, k: string) => { m[k] = (m[k] ?? 0) + 1; };
@@ -373,11 +413,12 @@ export function tally(all: SeriesConversion[]): Tally {
     entries: { read: 0, plain: 0, worded: 0, uncountable: 0, odd: 0 },
     rows: { total: 0, byExtent: {}, byWriter: {}, byCertainty: {} },
     boundary: { lists: 0, rows: 0 },
+    greedyOnly: 0,
   };
   for (const s of all) {
     for (const l of s.lists) {
       t.lists.read++;
-      if (l.wait) { t.lists.waiting[l.wait]++; bump(t.lists.waitingByWriter, l.writer); } else t.lists.converted++;
+      if (l.wait) { t.lists.waiting[l.wait]++; bump(t.lists.waitingByWriter, l.writer); if (l.greedy) t.greedyOnly++; } else t.lists.converted++;
       for (const e of l.entries) { t.entries.read++; t.entries[e.read.kind]++; }
     }
     const partLists = new Set<number>();
@@ -439,6 +480,50 @@ export function plainPass(sentence: string | null): { entries: string[]; plain: 
 }
 
 /** a check, and every list or row that broke it, as the dry run prints them (series, episode: the sentence → the row) */
+/** THE GREEDY READING WRITTEN A SECOND TIME, by hand (a character scan, never a call of chaptersNamedAnywhere), for the
+ * proof: a number anywhere names its chapter, a dash between two numbers makes a range, and the same few things are set
+ * aside (a fraction's sides; a number after p, pp, page(s), ep(s), episode(s), vol, volume, vol-, a touching v; one
+ * followed by -koma, -page, -character, st, nd, rd, th) */
+function namedAnywhereByHand(sentence: string | null): (chapter: number) => boolean {
+  const s = String(sentence ?? ''), low = s.toLowerCase();
+  const digit = (ch: string | undefined) => ch !== undefined && ch >= '0' && ch <= '9';
+  const letter = (ch: string | undefined) => ch !== undefined && ch.toLowerCase() !== ch.toUpperCase();
+  const tokens: { from: number; to: number; value: number }[] = [];
+  for (let i = 0; i < s.length;) {
+    if (!digit(s[i])) { i++; continue; }
+    let j = i;
+    while (digit(s[j])) j++;
+    if (s[j] === '.' && digit(s[j + 1])) { j++; while (digit(s[j])) j++; }
+    tokens.push({ from: i, to: j, value: Number(s.slice(i, j)) });
+    i = j;
+  }
+  const asideBefore = (from: number) => {
+    const raw = low.slice(0, from);
+    if (raw.endsWith('vol-') && !letter(raw[raw.length - 5])) return true;
+    if (raw.endsWith('v') && !letter(raw[raw.length - 2])) return true;
+    if (digit(raw[raw.length - 2]) && raw.endsWith('/')) return true;
+    const t = raw.trimEnd();
+    return ['pp.', 'pp', 'p.', 'p', 'pages.', 'pages', 'page.', 'page', 'eps.', 'eps', 'ep.', 'ep', 'episodes.', 'episodes', 'episode.', 'episode', 'vol.', 'vol', 'volume.', 'volume']
+      .some((w) => t.endsWith(w) && !letter(t[t.length - w.length - 1]));
+  };
+  const asideAfter = (to: number) => {
+    const rest = low.slice(to);
+    return rest.startsWith('/') || ['-koma', '-page', '-character'].some((w) => rest.startsWith(w)) || (['st', 'nd', 'rd', 'th'].some((w) => rest.startsWith(w)) && !letter(rest[2]));
+  };
+  const singles: number[] = [], spans: [number, number][] = [];
+  for (let k = 0; k < tokens.length; k++) {
+    const a = tokens[k], gap = tokens[k + 1] ? s.slice(a.to, tokens[k + 1].from) : null;
+    const joined = gap !== null && /^\s*[-–—]\s*$/.test(gap);
+    const last = joined ? tokens[k + 1] : a;
+    if (joined) k++;
+    if (asideBefore(a.from) || asideAfter(last.to)) continue;
+    if (!joined) { singles.push(a.value, Math.floor(a.value)); continue; }
+    if (last.value >= a.value) spans.push([Math.floor(a.value), last.value]);
+    else singles.push(a.value, Math.floor(a.value), last.value, Math.floor(last.value));
+  }
+  return (c) => singles.includes(c) || spans.some(([lo, hi]) => c >= lo && c <= hi);
+}
+
 export type Check = { name: string; left: number; right: number; ok: boolean; offenders: string[] };
 /** a list the two passes split differently: its sentence, and each pass's count of entries */
 export type SplitDiffers = { seriesId: string; episode: number; sentence: string | null; plainPass: number; converter: number; converted: boolean };
@@ -472,12 +557,16 @@ export function proof(stored: StoredPosition[], all: SeriesConversion[], sourceT
     const run = end === 'first' ? sp[0] : sp[sp.length - 1];
     return run?.length ? (end === 'first' ? run[0] : run[run.length - 1]) : null;
   };
+  const anywhere = new Map<string, (c: number) => boolean>();
+  for (const p of stored) anywhere.set(key(p.series_id, p.episode), namedAnywhereByHand(p.chapters_adapted));
+  const bySeries = new Map<string, StoredPosition[]>();
+  for (const p of stored) bySeries.set(p.series_id, [...(bySeries.get(p.series_id) ?? []), p]);
   const rowsAt = new Map<string, EpisodeChapterRow[]>();
   for (const s of all) for (const r of s.rows) rowsAt.set(key(s.seriesId, r.episode), [...(rowsAt.get(key(s.seriesId, r.episode)) ?? []), r]);
 
   let sameCountEntries = 0, sameCountAgree = 0, convertedSplitDiffers = 0;
   const splitDiffers: SplitDiffers[] = [];
-  let notPlain = 0, notInOrder = 0, onWaiting = 0, expected = 0, wholeShared = 0, partNotEdge = 0, notChapters = 0, outside = 0;
+  let greedyShared = 0, notPlain = 0, notInOrder = 0, onWaiting = 0, expected = 0, wholeShared = 0, partNotEdge = 0, notChapters = 0, outside = 0;
   const offenders = new Map<string, string[]>();
   const offend = (check: string, text: string) => offenders.set(check, [...(offenders.get(check) ?? []), text]);
   for (const s of all) for (const l of s.lists) {
@@ -501,6 +590,10 @@ export function proof(stored: StoredPosition[], all: SeriesConversion[], sourceT
     if (r.expanded.some((c) => (p?.start_chapter != null && c < p.start_chapter) || (p?.chapter != null && c > p.chapter))) { outside++; offend('outside', `${here()} (START ${p?.start_chapter ?? '…'}, END ${p?.chapter ?? '…'})`); } // (5)
     for (const row of rows) {
       const others = [...(named.get(s.seriesId)?.get(row.chapter) ?? [])].filter((e) => e !== l.episode);
+      if (row.extent === 'whole') {
+        const anyOther = (bySeries.get(s.seriesId) ?? []).filter((q) => q.episode !== l.episode && anywhere.get(key(s.seriesId, q.episode))!(row.chapter));
+        if (anyOther.length) { greedyShared++; offend('anywhere', `${here()} → ${rowText(row)}${anyOther.map((q) => ` | ep ${q.episode}: ${q.chapters_adapted ?? 'null'}`).join('')}`); }
+      }
       if (row.extent === 'whole' && others.length) { wholeShared++; offend('whole', `${here()} → ${rowText(row)}${others.map((e) => ` | ep ${e}: ${at.get(key(s.seriesId, e))?.chapters_adapted ?? 'null'}`).join('')}`); } // (2)
       if (row.extent === 'partially_adapted') {
         // (3) at an edge of its list, and the edge chapter of the neighboring position(s) the rule names
@@ -523,6 +616,7 @@ export function proof(stored: StoredPosition[], all: SeriesConversion[], sourceT
     { name: 'converted lists whose rows are not the plain pass’s chapters in seq order, seq 1..n = 0', tag: 'order', left: notInOrder, right: 0 },
     { name: 'rows on a waiting list = 0', tag: 'waiting', left: onWaiting, right: 0 },
     { name: 'whole rows whose chapter another position of the series names = 0', tag: 'whole', left: wholeShared, right: 0 },
+    { name: 'whole rows whose chapter any other position’s sentence names anywhere = 0', left: greedyShared, right: 0, tag: 'anywhere' },
     { name: 'partially_adapted rows not at an edge shared with the neighboring position = 0', tag: 'edge', left: partNotEdge, right: 0 },
     { name: 'converted lists of a series not counted in chapters = 0', tag: 'kind', left: notChapters, right: 0 },
     { name: 'converted lists with a chapter outside their stored START to END = 0', tag: 'outside', left: outside, right: 0 },
