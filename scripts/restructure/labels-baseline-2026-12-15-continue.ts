@@ -59,6 +59,8 @@ const EDITS: Edit[] = [
   // ---- RM58 L3: hole retired in code 2026-12-13
   { call: 'RM58', row: 'L3', question: 'Continue point', field: 'status', value: 'Skipped chapter', before: 'in_use', after: 'retired',
     line: { word: 'hole', stored: 'anchors.continue_kind' } },
+  // the live read of 2026-12-14: hole on 0 rows (docs/restructure/2026-12-12-rm58/wave4b.md row L3); no database is read here
+  { call: 'RM58', row: 'L3', field: 'count', line: { word: 'hole', stored: 'anchors.continue_kind' }, target: { question: 'Retired', value: '' }, before: 345, after: 0 },
   // ---- RM58 L4: counted, 899
   { call: 'RM58', row: 'L4', field: 'how', line: { word: 'manual', stored: 'anchors.continue_source' }, target: { question: 'Certainty', value: 'Researched or Ruled' },
     before: 'Hand-set and frozen: no healer may overwrite it. Not counted yet', after: 'Hand-set and frozen: no healer may overwrite it' },
