@@ -272,12 +272,22 @@ const continueEntry = ([sid, ep, cont, why]: ContinueRow): RulingEntry => {
   };
 };
 
-const annotationEntry = ([sid, eps, kind, chapters, note]: AnnotationRow): RulingEntry => ({
-  seriesId: sid, ruleId: 'A43',
-  value: { episodes: eps, kind, chapters, note: `${B}: ${note}` },
-  reason: note,
-  ruledBy: 'session', ruledOn: RULED_ON, cite: cite(sid),
-});
+// annotation entries a later ruling overtook, keyed sid#kind#episodes → the retire line, marked in place (batch 12's
+// AS_STORED_SWEEP shape): the entry stays as the record of what this batch applied
+const ANNOTATIONS_OVERTAKEN: Record<string, string> = {
+  'black-lagoon#rearranged#8,9,10': "OVERTAKEN 2026-12-16 (batch 26 follow-up, Sean ruled calls 47, 54 and 55; research/batch26/rulings-w1-followups.ts, written by apply-w1-followups.ts) — the chapters per episode: ep 8 '2', eps 9 and 10 '3-4' (batch 26 wave 1's sentences: ep 9 has ch 3 up to Roberta's knife and ch 4's mobilization scene, ep 10 the rest of both); the kind stands",
+};
+const annotationEntry = ([sid, eps, kind, chapters, note]: AnnotationRow): RulingEntry => {
+  const e: RulingEntry = {
+    seriesId: sid, ruleId: 'A43',
+    value: { episodes: eps, kind, chapters, note: `${B}: ${note}` },
+    reason: note,
+    ruledBy: 'session', ruledOn: RULED_ON, cite: cite(sid),
+  };
+  const later = ANNOTATIONS_OVERTAKEN[`${sid}#${kind}#${eps.join(',')}`];
+  if (later) e.retiresWhen = later;
+  return e;
+};
 
 const KNT = 'kimi-ni-todoke-from-me-to-you';
 
