@@ -452,3 +452,32 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 - What I do now: a column's kind is held by the compiler (string, number, boolean read the same with or without the flag); whether it may be empty is held to the migration by a record written beside the type and read by a test.
 
 **Promoted:** `scripts/ingest/lib/episode-chapters.test.ts` (`STORED_ROW_SHAPE` and the note above it); nothing for the kit: the flag is this repo's setting, not a fact of TypeScript every project meets.
+
+### 2026-12-16: A guard that held a count let a stale write of equal size through
+
+- The writer of `episode_chapters` was briefed to hold a write "to a dry run's counts". Its builder added a guard of its own, the count of rows read for the position, and a blind read showed the hole on a throwaway Postgres: a research write of two rows landing between a derivation writer's read and its call left the count at two, the guard passed, and researched rows were replaced (`P8`).
+- What I do now: a replace is held to the rows it read, by their ids, compared as a set inside the same transaction; and a brief for a guard names the thing guarded against with the case that defeats a weaker guard, never "held to the counts".
+
+**Promoted:** `supabase/migrations/20261216100000_replace_episode_chapters.sql` (the ids compared) and `supabase/tests/replace-episode-chapters.sh` (the stale plan of equal size, which fails with the guard removed); `docs/restructure/2026-12-16-rm78-step3/RECORD.md` ▸ "What the briefs got wrong"; the kit's `skills/orchestrate/briefs.md` (a brief for a guard names the case that defeats a weaker one).
+
+### 2026-12-16: A check with a reading of its own passed a page number as a chapter, three blind reads running
+
+- The check that holds an agent's reading to its sentence was built to the brief's words ("every whole number inside a span the sentence writes"), with its own regex for spans. Each blind read found a way through it (a page span's numbers, a decimal no sentence writes, a page list used as the place a row was read from), each fix closed that one, and the next read found its sibling, because the check and the converter did not read a sentence the same way.
+- What I do now: a check of a reading takes what a sentence names from the one reading the converter uses, with the place of each number (`P2`), and adds nothing of its own; a class of fault that comes back on a second read is taken as the design's, not the round's.
+
+**Promoted:** `docs/restructure/2026-12-16-rm78-step3/RECORD.md` ▸ "Builder Y" (decisions 1 and 3: the one reading, with places) and `scripts/ingest/lib/episode-chapter-readings.ts`; nothing for the kit beyond its T78 (a fix gets its own blind read), which this run held seven times.
+
+### 2026-12-16: Two models read the same lists apart, and their differences were the brief's open questions
+
+- Before step 3's wave, 12 series (278 lists) were read by Sonnet and by Haiku, each blind to the other. They agreed on 204 lists. Of the 74 they did not, one was a misread; the rest were questions the brief had not answered (is five pages a stretch or a chapter; is a part of a far-off chapter a moved scene; what extent has another work's chapter), which each model had settled its own way and consistently. One rule of mine was simply wrong ("a row with pages is never whole"), and a sentence showed it.
+- What I do now: a brief that hands a judgment to many agents is tried on the same sample by two models read apart, and every difference is read first as a gap in the brief; a rule a script can apply (a count of pages, a place in a list) is taken out of the brief and into the lib.
+
+**Promoted:** `docs/restructure/2026-12-16-rm78-step3/RECORD.md` ▸ "The trial" and "Decided by the session after the trial" (decisions 5 to 11); the kit's `skills/orchestrate/briefs.md` (the rule that a brief's words are tried on a sample: this run added to its origin).
+
+### 2026-12-16: A wave's card priced the reading and left out what an agent costs before it reads
+
+- Step 3's card estimated the trial at 0.15 million tokens for 24 agents. It came to 1.5 million: an agent spends about 30 thousand tokens on its own instructions and tools before the first list, and a list adds well under a thousand. The wave's estimate held only once batches were sized by lists, not by series (one agent a batch of 60 lists, not one a series).
+- What I do now: an estimate for a wave of readers is the count of agents times their base cost, plus the reading; the lever on the cost is how much one agent reads, and the card says the batch size.
+
+**Promoted:** `docs/restructure/2026-12-16-rm78-step3/RECORD.md` ▸ "Builder Y" (decision 12: batches of at most 60 lists); the kit's `docs/runs/depth-log.md` ▸ "Starting budgets" (a reader's base cost).
+
