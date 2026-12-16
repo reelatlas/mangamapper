@@ -320,7 +320,7 @@ describe('round 6: the greedy reading holds a list another sentence names anywhe
     expect(proof(st, [c], new Map([['s', 'manga']])).checks.every((k) => k.ok)).toBe(true);
     const forced = { ...c, lists: c.lists.map((l) => (l.episode === 44 ? { ...l, wait: null, greedy: undefined } : l)), rows: [{ ...one('100').rows[0], episode: 44 }] };
     const miss = proof(st, [forced], new Map([['s', 'manga']])).checks.filter((k) => !k.ok);
-    expect(miss.map((k) => k.name)).toEqual(['whole rows whose chapter any other position’s sentence names anywhere, but those same two (a namer with words never) = 0']);
+    expect(miss.map((k) => k.name)).toEqual(['whole rows whose chapter any other position’s sentence names anywhere, but those same three (a namer with words never) = 0']);
     expect(miss[0].offenders).toEqual(['s, 44: 100 → #1 100 whole | ep 17: 68 (+ ch 100 cold-open gag only)']);
   });
   it('both readings agree, number by number, on every sentence above', () => {
@@ -525,7 +525,7 @@ describe('the proof: the totals a second way, made to fail', () => {
     expect(ok(prove(stored, [edit(5, 9, { seq: 5 })]))).toEqual(['converted lists whose rows are not the plain pass’s chapters in seq order, a repeat at its first place, seq 1..n = 0']);
   });
   it('D2 a whole row on a chapter another position names fails', () => {
-    expect(ok(prove(stored, [edit(1, 2, { extent: 'whole' })]))).toEqual(['whole rows whose chapter another position of the series names, but the earlier list of a later stray (rule 29) or the untouched side of a rule 28 pair = 0', 'whole rows whose chapter any other position’s sentence names anywhere, but those same two (a namer with words never) = 0', 'rule 27 by hand: rows partially_adapted on the earlier’s END where neighbors face (strays and unshared decimals set aside) on one or two chapters, or on identical neighbors, and nowhere else = 0']);
+    expect(ok(prove(stored, [edit(1, 2, { extent: 'whole' })]))).toEqual(['whole rows whose chapter another position of the series names, but the earlier list of a later stray (rule 29), a row an earlier list names only outside its own run, or the untouched side of a rule 28 pair = 0', 'whole rows whose chapter any other position’s sentence names anywhere, but those same three (a namer with words never) = 0', 'rule 27 by hand: rows partially_adapted on the earlier’s END where neighbors face (strays and unshared decimals set aside) on one or two chapters, or on identical neighbors, and nowhere else = 0']);
   });
   it('D2 names its offenders: the row, and the other position with its sentence', () => {
     const miss = prove(stored, [edit(1, 2, { extent: 'whole' })]).checks.find((k) => k.name.startsWith('whole rows whose chapter another'))!;
@@ -605,6 +605,7 @@ describe('the second round (rules 27 to 33)', () => {
   const two = (ps: P[], f = facts(2000)) => convertSeries('s', ps.map(pos), f, 2);
   const at = (c: SeriesConversion, episode: number) => c.lists.find((l) => l.episode === episode)!;
   const rowsAt = (c: SeriesConversion, episode: number) => c.rows.filter((r) => r.episode === episode).map((r) => [r.chapter, r.extent, r.certainty]);
+  const misses = (ps: P[], c: SeriesConversion) => proof(ps.map((p) => ({ series_id: 's', ...pos(p) })), [c], new Map([['s', 'manga']])).checks.filter((k) => !k.ok).map((k) => k.name);
 
   it('rule 31: a number a derived list names twice is one row, at the first place it stands (to-your-eternity 12)', () => {
     const series: P[] = [[12, '28, 28, 30-31', { start: 28, end: 31 }]];
@@ -636,7 +637,7 @@ describe('the second round (rules 27 to 33)', () => {
   it('rule 33: a derived chapter below the previous position\'s highest that no earlier position names waits, stray_unheld (rurouni-kenshin 3)', () => {
     const series: P[] = [[2, '3', { start: 3, end: 3 }], [3, '2, 4', { start: 4, end: 4 }]];
     expect(at(conv(series), 3).wait).toBe('outside_start_end');
-    expect(at(two(series), 3)).toEqual(expect.objectContaining({ wait: 'stray_unheld', why: '2 below ep 2\'s 3, named by no earlier position', partners: [2] }));
+    expect(at(two(series), 3)).toEqual(expect.objectContaining({ wait: 'stray_unheld', why: '2 below ep 2\'s 3, held by no earlier position', partners: [2] }));
   });
   it('rule 27: neighbors at facing edges sharing two chapters, partially_adapted in both, worked out (a-couple-of-cuckoos 34/35)', () => {
     const series: P[] = [[34, '100-105', { start: 100, end: 105 }], [35, '104-109', { start: 105, end: 109 }]];
@@ -751,7 +752,25 @@ describe('the second round (rules 27 to 33)', () => {
     expect(waits(conv([[38, '54, 56', { start: 54, end: 56 }], [39, '55-56', { start: 56, end: 56 }]]))).toEqual([[38, 'shared_chapter'], [39, 'outside_start_end']]);
     expect(waits(bc)).toEqual([[38, null], [39, 'stray_unheld']]);
     expect(rowsAt(bc, 38).map((r) => r[1])).toEqual(['whole', 'partially_adapted']);
-    expect(at(two([[23, '82-85', { start: 82, end: 85 }], [24, '68-70, 85', { start: 85, end: 85 }]]), 24)).toEqual(expect.objectContaining({ wait: 'stray_unheld', why: '68 below ep 23\'s 85, named by no earlier position' }));
+    expect(at(two([[23, '82-85', { start: 82, end: 85 }], [24, '68-70, 85', { start: 85, end: 85 }]]), 24)).toEqual(expect.objectContaining({ wait: 'stray_unheld', why: '68 below ep 23\'s 85, held by no earlier position' }));
+  });
+  // the fix round, decision B (2026-12-16): an earlier list holds a chapter only inside its own run
+  it('decision B: a researched earlier list\'s flash-forward outside its START to END holds nothing (seven-deadly-sins 53/61)', () => {
+    const series: P[] = [[53, '197, 219, 225', { start: 197, end: 197, source: 'manual' }], [54, '198-201', { start: 198, end: 201 }], [61, '219-223', { start: 219, end: 223 }]];
+    const c = two(series);
+    expect(rowsAt(c, 61).map((r) => [r[0], r[1]])).toEqual([[219, 'whole'], [220, 'whole'], [221, 'whole'], [222, 'whole'], [223, 'whole']]);
+    expect(at(c, 61).second!.sized).toEqual([{ seq: 1, chapter: 219, rule: 29, partner: 53 }]);
+    expect(at(c, 53)).toEqual(expect.objectContaining({ wait: 'outside_researched_range', why: '219 outside 197 to 197' }));
+    expect(misses(series, c)).toEqual([]);
+  });
+  it('decision B: a derived earlier list\'s own stray holds nothing; both stay what the unshared rule makes them (hells-paradise 12/13/14)', () => {
+    const series: P[] = [[12, '35, 37-40', { start: 37, end: 40 }], [13, '36, 41-45', { start: 41, end: 45 }], [14, '35-36, 45, 47-48, 50', { start: 45, end: 50 }]];
+    const c = two(series);
+    expect(at(c, 14)).toEqual(expect.objectContaining({ wait: 'stray_unheld', why: '36 below ep 13\'s 45, held by no earlier position' }));
+    expect(at(c, 13)).toEqual(expect.objectContaining({ wait: 'stray_unheld', why: '36 below ep 12\'s 40, held by no earlier position' }));
+    // the chapter an earlier list holds in its run is still a moved scene: 35, which ep 12 lists first
+    expect(waits(two([[12, '35, 37-40', { start: 35, end: 40 }], [13, '41-45', { start: 41, end: 45 }], [14, '35, 45, 47-48, 50', { start: 45, end: 50 }]]))).toEqual([[12, null], [13, null], [14, null]]);
+    expect(rowsAt(two([[12, '35, 37-40', { start: 35, end: 40 }], [13, '41-45', { start: 41, end: 45 }], [14, '35, 45, 47-48, 50', { start: 45, end: 50 }]]), 14)[0]).toEqual([35, 'moved_scene', 'worked_out']);
   });
   it('a later position\'s stray mention never holds the earlier list, and an earlier stray never waits as stray_unheld', () => {
     expect(waits(two([[1, '10-12', { start: 10, end: 12 }], [2, '13-15', { start: 13, end: 15 }], [3, '11, 16', { start: 16, end: 16 }]]))).toEqual([[1, null], [2, null], [3, null]]);

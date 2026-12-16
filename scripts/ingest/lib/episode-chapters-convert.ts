@@ -537,6 +537,14 @@ function secondRound(seriesId: string, one: RoundOne, lists: ListOutcome[], rows
   const prevOf = (i: number): number | null => { const n = place.get(i)!; return n > 0 ? order[n - 1] : null; };
   const nextOf = (i: number): number | null => { const n = place.get(i)!; return n < order.length - 1 ? order[n + 1] : null; };
   const pairOf = (a: number, b: number) => facingPair(seen[a].chapters, seen[b].chapters);
+  /** a position names chapter c inside its own run: a researched row inside its stored START to END; a derived row at
+   * or above the highest chapter of the position before it (so not its own stray) */
+  const holdsInRun = (k: number, c: number) => {
+    const q = read[k].p;
+    if (isResearchWriter(q.source)) return insideRange(c, q.start_chapter, q.chapter);
+    const pv = prevOf(k);
+    return pv === null || !seen[pv].chapters.length || c >= Math.max(...seen[pv].chapters);
+  };
   const rowsOf = new Map<number, EpisodeChapterRow[]>();
   for (const r of rows) rowsOf.set(r.episode, [...(rowsOf.get(r.episode) ?? []), r]);
   read.forEach(({ p, entries }, i) => {
@@ -610,7 +618,9 @@ function secondRound(seriesId: string, one: RoundOne, lists: ListOutcome[], rows
       }
       // rule 29: a chapter an earlier position names, that no rule above sized here, is a moved scene here; a later
       // position's mention never changes or holds this list
-      const earlier = ks.filter((k) => k < i);
+      // decision B (the fix round, 2026-12-16): an earlier list holds the chapter only inside its own run; its own
+      // stray or a mention outside its researched range does not, and the chapter is sized here as if unnamed
+      const earlier = ks.filter((k) => k < i && holdsInRun(k, c));
       if (earlier.length) { size('moved_scene', 29, earlier[earlier.length - 1]); continue; }
       if (researched) {
         if (!insideRange(c, p.start_chapter, p.chapter)) return wait(OUTSIDE_RESEARCHED_RANGE, `${c} outside ${p.start_chapter ?? '…'} to ${p.chapter ?? '…'}`);
@@ -618,9 +628,9 @@ function secondRound(seriesId: string, one: RoundOne, lists: ListOutcome[], rows
         // rule 30: a derived row's START is computed from its neighbor (lib/afg.ts:231-238), so it holds nothing back,
         // and a decimal never fails a range test there; an integer above END cannot be on a chart row, and waits
         if (Number.isInteger(c) && p.chapter != null && c > Number(p.chapter)) return wait(OUTSIDE_START_END, `${c} outside ${p.start_chapter ?? '…'} to ${p.chapter}`);
-        // rule 33: a chapter below the previous position's highest that no earlier position names waits for research
+        // rule 33: a chapter below the previous position's highest that no earlier position holds waits for research
         const top = before !== null && seen[before].chapters.length ? Math.max(...seen[before].chapters) : null;
-        if (top !== null && c < top) return wait(STRAY_UNHELD, `${c} below ep ${ep(before!)}'s ${top}, named by no earlier position`, [ep(before!)]);
+        if (top !== null && c < top) return wait(STRAY_UNHELD, `${c} below ep ${ep(before!)}'s ${top}, held by no earlier position`, [ep(before!)]);
         if ((p.start_chapter != null && c < Number(p.start_chapter)) || (p.chapter != null && c > Number(p.chapter))) { rules.add(30); sized.push({ seq: n + 1, chapter: c, rule: 30, partner: null }); }
       }
       // a whole row a rule frees: the earlier side of a rule 28 pair, or the earlier list of a later stray (rule 29)
@@ -904,6 +914,13 @@ export function proof(stored: StoredPosition[], all: SeriesConversion[], sourceT
     if (researchedBy(a) && a.chapter != null && b.start_chapter != null && Number(a.chapter) + 1 === c && Number(b.start_chapter) === c) return a;
     return null;
   };
+  /** decision B by hand: o names c inside its own run (a researched row's whole part inside its START to END; a derived
+   * row at or above the highest chapter of the position with a sentence before it) */
+  const handHolds = (o: StoredPosition, c: number) => {
+    if (researchedBy(o)) return (o.start_chapter == null || Math.floor(c) >= Number(o.start_chapter)) && (o.chapter == null || Math.floor(c) <= Number(o.chapter));
+    const pv = neighborsOf(o)[0], cs = pv ? chaptersOf(pv) : [];
+    return !cs.length || c >= Math.max(...cs);
+  };
   /** the extent the rules give chapter c of position q, by hand, and the namers a whole row of it is excused for */
   const handExtent = (q: StoredPosition, c: number): { extent: EpisodeChapterExtent; excused: number[] } => {
     let others = handNamers(q, c);
@@ -919,7 +936,7 @@ export function proof(stored: StoredPosition[], all: SeriesConversion[], sourceT
       const pr = x.episode < q.episode ? handPair(x, q) : handPair(q, x);
       if (pr.shared.includes(c) && (pr.identical || (pr.facing && pr.shared.length <= 2 && pr.edge.includes(c)))) return { extent: 'partially_adapted', excused };
     }
-    if (others.some((o) => o.episode < q.episode)) return { extent: 'moved_scene', excused };
+    if (others.some((o) => o.episode < q.episode && handHolds(o, c))) return { extent: 'moved_scene', excused };
     return { extent: 'whole', excused: [...excused, ...others.map((o) => o.episode)] };
   };
   let rule27Disagree = 0, rule28Disagree = 0, rule29Disagree = 0, twiceRows = 0, strayWhole = 0, overlapConverted = 0, wordedSecond = 0;
@@ -975,7 +992,7 @@ export function proof(stored: StoredPosition[], all: SeriesConversion[], sourceT
       }
       // rule 33: a derived whole row below the previous position's highest that no earlier position names (a
       // second-round list: the first round's lists are never read again)
-      if (l.second && !research && row.extent === 'whole' && prev && p && chaptersOf(prev).length && row.chapter < Math.max(...chaptersOf(prev)) && !handNamers(p, row.chapter).some((o) => o.episode < p.episode)) { strayWhole++; offend('stray', `${here()} → ${rowText(row)} | ep ${prev.episode}: ${prev.chapters_adapted ?? 'null'}`); }
+      if (l.second && !research && row.extent === 'whole' && prev && p && chaptersOf(prev).length && row.chapter < Math.max(...chaptersOf(prev)) && !handNamers(p, row.chapter).some((o) => o.episode < p.episode && handHolds(o, row.chapter))) { strayWhole++; offend('stray', `${here()} → ${rowText(row)} | ep ${prev.episode}: ${prev.chapters_adapted ?? 'null'}`); }
       if (row.extent === 'whole') {
         // the earlier list of a later stray (rule 29) and the untouched side of a rule 28 pair are excused, and nothing
         // else: a namer whose sentence has words never is
@@ -1006,16 +1023,16 @@ export function proof(stored: StoredPosition[], all: SeriesConversion[], sourceT
     { name: 'rows = the converted lists’ chapters (plain pass, a number a list names twice counted once)', left: t.rows.total, right: expected },
     { name: 'converted lists whose rows are not the plain pass’s chapters in seq order, a repeat at its first place, seq 1..n = 0', tag: 'order', left: notInOrder, right: 0 },
     { name: 'rows on a waiting list = 0', tag: 'waiting', left: onWaiting, right: 0 },
-    { name: 'whole rows whose chapter another position of the series names, but the earlier list of a later stray (rule 29) or the untouched side of a rule 28 pair = 0', tag: 'whole', left: wholeShared, right: 0 },
-    { name: 'whole rows whose chapter any other position’s sentence names anywhere, but those same two (a namer with words never) = 0', left: greedyShared, right: 0, tag: 'anywhere' },
+    { name: 'whole rows whose chapter another position of the series names, but the earlier list of a later stray (rule 29), a row an earlier list names only outside its own run, or the untouched side of a rule 28 pair = 0', tag: 'whole', left: wholeShared, right: 0 },
+    { name: 'whole rows whose chapter any other position’s sentence names anywhere, but those same three (a namer with words never) = 0', left: greedyShared, right: 0, tag: 'anywhere' },
     { name: 'partially_adapted rows neither at an edge shared with the neighboring position nor on the earlier’s END where neighbors face (strays and unshared decimals set aside) on one or two chapters, nor on identical neighbors = 0', tag: 'edge', left: partNotEdge, right: 0 },
     { name: 'converted lists of a series not counted in chapters = 0', tag: 'kind', left: notChapters, right: 0 },
     { name: 'converted lists with a chapter outside their stored START to END (rule 30: a derived row only by an integer above END; a researched row by its whole part, but a few pages or a moved scene) = 0', tag: 'outside', left: outside, right: 0 },
     { name: 'rule 27 by hand: rows partially_adapted on the earlier’s END where neighbors face (strays and unshared decimals set aside) on one or two chapters, or on identical neighbors, and nowhere else = 0', tag: 'r27', left: rule27Disagree, right: 0 },
     { name: 'rule 28 by hand: rows few_pages where a researched START or END leaves out the chapter its neighbor ends or starts on, and nowhere else = 0', tag: 'r28', left: rule28Disagree, right: 0 },
-    { name: 'rule 29 by hand: rows moved_scene where an earlier position names the chapter and no rule above sizes it, and nowhere else = 0', tag: 'r29', left: rule29Disagree, right: 0 },
+    { name: 'rule 29 by hand: rows moved_scene where an earlier position holds the chapter inside its own run and no rule above sizes it, and nowhere else = 0', tag: 'r29', left: rule29Disagree, right: 0 },
     { name: 'rule 31: converted lists with two rows of one chapter, or researched lists naming a number twice = 0', tag: 'twice', left: twiceRows, right: 0 },
-    { name: 'rule 33: second-round derived whole rows below the previous position’s highest that no earlier position names = 0', tag: 'stray', left: strayWhole, right: 0 },
+    { name: 'rule 33: second-round derived whole rows below the previous position’s highest that no earlier position holds inside its run = 0', tag: 'stray', left: strayWhole, right: 0 },
     { name: 'rule 33: converted lists sharing three chapters or more with a neighbor, not identical = 0', tag: 'overlap', left: overlapConverted, right: 0 },
     { name: 'second-round lists converted with a chapter a sentence with words names = 0', tag: 'worded', left: wordedSecond, right: 0 },
   ];
