@@ -1,5 +1,6 @@
 // Batch 26 wave 1 (RM89's first pass): the readings of the ten ruled lists (rulings-w1.ts, my rulings of 2026-12-16), or
-// with --map saint-seiya of Saint Seiya's four (rulings-w1-saint-seiya.ts, a dry run until I rule on it),
+// with --map saint-seiya of Saint Seiya's four (rulings-w1-saint-seiya.ts, a dry run until I rule on it), or with
+// --map w2 of the four lists of waves 2 to 4 (rulings-w2.ts, my call 44 of 2026-12-16),
 // exported from the verdict files in the reading contract's shape for the one path a reading takes to episode_chapters
 // (apply-episode-chapter-readings.ts). Read-only on the database: it reads files and writes files.
 // A packet file holds every list of its series that waits for a reading, and the check holds a reading to answer each
@@ -9,7 +10,8 @@
 // Each reading file is named as the packet file that holds its lists (<series>.json, or <series>.part-<n>.json).
 // Refused, nothing written: a ruled list the packets do not hold, or one whose packet sentence is not the verdict's
 // sentence_after (the sentence apply has not landed, or the packets are older than it).
-//   --map main|saint-seiya      which map's lists (required): apply-w1.ts's ten, or apply-w1-saint-seiya.ts's four
+//   --map main|saint-seiya|w2   which map's lists (required): apply-w1.ts's ten, apply-w1-saint-seiya.ts's four, or
+//                               apply-w2.ts's four
 //   --packets <folder>          episode-chapter-packets.ts's output, made AFTER that map's apply
 //   --readings <folder>         where the readings go: the kept folder, a repo path (rows name it as their verdict)
 //   --scoped-packets <folder>   where the scoped packet files go (the session's scratch folder: they hold stored state)
@@ -17,7 +19,9 @@
 // The sequence after the sentence apply:
 //   1. npx tsx --env-file=.env.ingest scripts/ingest/episode-chapter-packets.ts --out <p> --series attack-on-titan,black-lagoon,golden-kamuy,kamisama-kiss,ranking-of-kings
 //   2. this script, as above (for Saint Seiya: --map saint-seiya, --series saint-seiya-knights-of-the-zodiac in step 1,
-//      and the readings in scripts/ingest/research/batch26/readings-w1-saint-seiya)
+//      and the readings in scripts/ingest/research/batch26/readings-w1-saint-seiya; for waves 2 to 4: --map w2,
+//      --series ajin-demi-human,inuyasha,reborn,world-trigger in step 1, and the readings in
+//      scripts/ingest/research/batch26/readings-w2)
 //   3. npx tsx scripts/ingest/check-episode-chapter-readings.ts --packets <s> --readings scripts/ingest/research/batch26/readings-w1
 //   4. npx tsx --env-file=.env.ingest scripts/ingest/apply-episode-chapter-readings.ts --packets <s> --readings scripts/ingest/research/batch26/readings-w1 --verdict scripts/ingest/research/batch26/readings-w1 --dry-run --out <f> --research-out <g>
 //   5. the apply line step 4 prints (--replace added by hand only where it names positions to replace, after reading them)
@@ -25,8 +29,11 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 
 import { readPacketFolder, type Packet, type PacketFile } from '../../lib/episode-chapter-readings';
 import { OUT, RULED_LISTS } from './rulings-w1';
 import { SS_RULED_LISTS } from './rulings-w1-saint-seiya';
+import { W2_RULED_LISTS } from './rulings-w2';
 
 const NAME = '[batch26 readings-w1]';
+/** each --map's ruled lists */
+const MAPS = { main: RULED_LISTS, 'saint-seiya': SS_RULED_LISTS, w2: W2_RULED_LISTS } as const;
 const flag = (name: string) => { const i = process.argv.indexOf(name); const v = i < 0 ? null : process.argv[i + 1]; return v && !v.startsWith('--') ? v : null; };
 const refuse = (why: string) => { console.error(`${NAME} refused: ${why}`); process.exitCode = 2; };
 
@@ -34,8 +41,8 @@ type VerdictList = { episode: number; answer: string; sentence_after: string | n
 
 function main() {
   const map = flag('--map');
-  if (map !== 'main' && map !== 'saint-seiya') return refuse('--map main|saint-seiya is required');
-  const lists = map === 'main' ? RULED_LISTS : SS_RULED_LISTS;
+  if (!map || !Object.hasOwn(MAPS, map)) return refuse(`--map ${Object.keys(MAPS).join('|')} is required`);
+  const lists = MAPS[map as keyof typeof MAPS];
   const packets = flag('--packets'), readings = flag('--readings'), scoped = flag('--scoped-packets');
   if (!packets || !existsSync(packets)) return refuse('--packets <folder> is required and must exist');
   for (const [k, v] of [['--readings', readings], ['--scoped-packets', scoped]] as const) {
