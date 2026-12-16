@@ -63,6 +63,20 @@ Mine to judge by eye, as the builder listed them:
 7. An extent's label reads "Whole chapter" on a row that is a novel's volume (episode 451): the label list has no word
    for a unit that is not a chapter
 
+## My answer on the page and the shape (2026-12-16, evening)
+
+My words: "The Naruto shape you shared looks really good. And in general, I think that's like a good framework for how
+we kind of want to group series. And as we get more data and start doing this more, if we think of better strategies
+or see ways we can improve it, or if we need to add tags or make changes, let's always be open to that. But for now,
+it is a good start or good job."
+
+- The shape stands as the framework for how series are grouped; it changes as the data teaches
+- The top word is "universe" (my ruling the same day)
+- The page's calls take the session's recommendations, each mine to reverse: works grouped by kind with standing as a
+  tag; "film" in the model, the app's "Movie" following when RM86 lands; episodes as bars of 50; where two stored
+  facts give a work two standings the stored standing shows first; no light palette
+- Next: step 1 of the build order (works), with a plan card to me before it is built
+
 ## What briefs got wrong
 
 - A worker wrote a scratch file by a relative path and it landed in the repo's root (moved out at once). The checkers'
