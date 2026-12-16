@@ -92,6 +92,41 @@ export type StoredEpisodeChapterRow = {
   verdict: string | null;
 };
 
+/** each column's kind in the migration and whether it may be empty, held to the migration by the test (and its kind to
+ * StoredEpisodeChapterRow by tsc there). The scripts compile without strictNullChecks, so this record, not the type,
+ * is what a row is checked against before a write (lib/episode-chapters-write.ts#rowFaults) */
+export const EPISODE_CHAPTER_COLUMN_KINDS = {
+  series_id: { kind: 'text', nullable: false },
+  episode: { kind: 'integer', nullable: true },
+  watch_position: { kind: 'numeric', nullable: true },
+  seq: { kind: 'integer', nullable: false },
+  work: { kind: 'text', nullable: true },
+  volume: { kind: 'integer', nullable: true },
+  chapter: { kind: 'numeric', nullable: true },
+  extent: { kind: 'text', nullable: false },
+  pages_from: { kind: 'integer', nullable: true },
+  pages_to: { kind: 'integer', nullable: true },
+  reshown: { kind: 'boolean', nullable: false },
+  first_episode: { kind: 'integer', nullable: true },
+  note: { kind: 'text', nullable: true },
+  written_by: { kind: 'text', nullable: false },
+  source_kind: { kind: 'text', nullable: true },
+  certainty: { kind: 'text', nullable: false },
+  verdict: { kind: 'text', nullable: true },
+} as const satisfies Record<EpisodeChapterColumn, { kind: 'text' | 'integer' | 'numeric' | 'boolean'; nullable: boolean }>;
+
+/** what is wrong with one value of a row for its column, or null: absent (or undefined), empty where the column is
+ * not null, or not of the column's kind (text a string, integer a whole number, numeric a finite number, boolean a
+ * boolean: the string "10.5" is not a chapter) */
+export function columnFault(row: Record<string, unknown>, column: EpisodeChapterColumn): string | null {
+  const { kind, nullable } = EPISODE_CHAPTER_COLUMN_KINDS[column];
+  if (!(column in row) || row[column] === undefined) return 'absent';
+  const v = row[column];
+  if (v === null) return nullable ? null : 'empty in a column that is not null';
+  const ok = kind === 'text' ? typeof v === 'string' : kind === 'integer' ? Number.isInteger(v) : kind === 'numeric' ? typeof v === 'number' && Number.isFinite(v) : typeof v === 'boolean';
+  return ok ? null : `${typeof v === 'string' ? JSON.stringify(v) : String(v)} is not ${kind === 'integer' ? 'an integer' : `a ${kind === 'numeric' ? 'finite number' : kind}`}`;
+}
+
 /** a row's certainty and place of reading, by the writer of its position, as the labels registry lands
  * chapter_anchors.source: `afg` and `mu` are "Certainty: Derived" on their Source values; `afg-continua` is the same
  * guide's other table, derived the same way; `wiki` is "Certainty: Researched" from a fan wiki; `manual` lands on

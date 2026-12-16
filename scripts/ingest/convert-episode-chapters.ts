@@ -12,21 +12,26 @@
 //   npx tsx --env-file=.env.ingest scripts/ingest/convert-episode-chapters.ts --dry-run
 // RM78 step 3 (RECORD.md of 2026-12-16, builder X): the top-up, for the lists the table does not hold yet (the
 // converter learns lists after step 2's fill, as the greedy naming is narrowed and the cron rewrites sentences):
-//   --top-up --dry-run        computes every list as above and holds the checks; reads episode_chapters for every
-//                             position the converter converts and prints the counts (held the same, not held yet,
-//                             held otherwise), every list not held yet with its sentence and rows, and every list
-//                             held otherwise with its stored rows beside the computed ones; writes nothing
-//   --top-up --apply --expect-rows N --expect-lists M
+//   --top-up --dry-run        computes every list as above and holds the checks; reads the whole of episode_chapters
+//                             and prints the counts (held the same, not held yet, held otherwise), every list not
+//                             held yet with its sentence and rows, every list held otherwise with its stored rows
+//                             beside the computed ones, every held position the converter now leaves waiting or no
+//                             longer sees (its stored rows, today's sentence, the wait reason), and the exact apply
+//                             line with the plan's hash; writes nothing
+//   --top-up --apply --expect-rows N --expect-lists M --expect-plan H
 //                             writes only the lists not held yet, whole, through the one writer of a position's rows
 //                             (lib/episode-chapters-write.ts#applyPlan, the function replace_episode_chapters), under
-//                             one ingest_runs row; refused unless it computes exactly M lists of N rows to write
+//                             one ingest_runs row; refused unless it computes exactly M lists of N rows to write whose
+//                             plan hashes H (a sentence or a stored row changed since the dry run)
 // The top-up never replaces: a list the table holds otherwise than the converter computes is listed and stops the
 // run, dry or not, and --replace is refused. A list the converter leaves waiting is never read or written by it.
 //   npx tsx --env-file=.env.ingest scripts/ingest/convert-episode-chapters.ts --top-up --dry-run
 
 import { db, finishRun, selectAll, startRun } from './lib/db';
 import {
+  applyFlags,
   applyPlan,
+  heldElsewhere,
   listWords,
   listsOf,
   planWrite,
@@ -88,7 +93,8 @@ async function topUp(positions: number, seriesCount: number, all: SeriesConversi
   stopOnMiss(checks);
   const lists = listsOf(all.flatMap((s) => s.rows));
   const client = db as unknown as PositionClient;
-  const plan = await planWrite(client, lists);
+  // the whole table is read: a held position the converter no longer converts is named too
+  const plan = await planWrite(client, lists, 'all');
   const sentence = new Map(all.flatMap((s) => s.lists.map((l) => [positionKey({ series_id: s.seriesId, episode: l.episode, watch_position: null }), l.sentence] as const)));
   const said = (p: { list: Parameters<typeof positionKey>[0] }) => `${positionText(p.list)}: ${sentence.get(positionKey(p.list)) ?? 'null'}`;
   const of = (k: 'new' | 'replacement') => plan.lists.filter((p) => p.kind === k);
@@ -100,14 +106,25 @@ async function topUp(positions: number, seriesCount: number, all: SeriesConversi
   }
   line('\nNot held yet (each written whole by --apply)');
   for (const p of of('new')) line(`  ${said(p)} → ${listWords(p.list.rows)}`);
+  // a position the table holds that the converter now leaves waiting (the cron rewrote its sentence) or no longer sees
+  // (no chapter_anchors row; a film's or an OVA's watch position, which the converter never reads): named, never
+  // written or stopped on here, since their reading is step 3's
+  const outcome = new Map(all.flatMap((s) => s.lists.map((l) => [positionKey({ series_id: s.seriesId, episode: l.episode, watch_position: null }), l] as const)));
+  const elsewhere = heldElsewhere(lists, plan.read);
+  line(`\nHeld, but the converter now leaves it waiting or no longer sees it: ${elsewhere.length} (nothing written there; their reading is step 3's)`);
+  for (const h of elsewhere) {
+    const o = outcome.get(positionKey(h.position));
+    const why = !o ? 'the converter no longer sees this position' : o.wait ? `waits: ${o.wait} (${WAIT_WORDS[o.wait]})${o.why ? `, ${o.why}` : ''}` : 'converted, yet not among the lists (a fault: look)';
+    line(`  ${positionText(h.position)}: ${o?.sentence ?? 'no sentence read'} — ${why}\n    stored: ${listWords(h.rows)}`);
+  }
   if (of('replacement').length) throw new Error(`${of('replacement').length} lists the table holds differ from the converter's: the top-up never replaces. Nothing written`);
   if (DRY) {
-    line(`\nTo write them: --top-up --apply --expect-rows ${plan.toWrite.rows} --expect-lists ${plan.toWrite.lists}`);
+    line(`\nTo write them: --top-up ${applyFlags(plan)}`);
     return;
   }
-  const note = `convert-episode-chapters --top-up: ${plan.toWrite.lists} lists not held yet written whole (${plan.toWrite.rows} rows); ${plan.counts.same} held the same (RM78 step 3)`;
+  const note = `convert-episode-chapters --top-up: ${plan.toWrite.lists} lists not held yet written whole (${plan.toWrite.rows} rows); ${plan.counts.same} held the same; ${elsewhere.length} held positions the converter leaves waiting or no longer sees, left as they are (RM78 step 3)`;
   const done = await applyPlan({
-    client, plan, expectRows: mode.expectRows, expectLists: mode.expectLists, replace: false, fetched: positions, note, name: 'convert-episode-chapters',
+    client, plan, expectRows: mode.expectRows, expectLists: mode.expectLists, expectPlan: mode.expectPlan, replace: false, fetched: positions, note, name: 'convert-episode-chapters',
     log: (x) => console.error(x), run: { start: () => startRun('resolve'), finish: finishRun },
   });
   line(`\n[convert-episode-chapters] --top-up wrote ${done.lists} lists, ${done.rows} rows, read back`);

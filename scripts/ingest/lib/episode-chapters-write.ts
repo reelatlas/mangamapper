@@ -7,10 +7,15 @@
 //   every later write goes: a position's list is written whole or replaced whole by the database function
 //   replace_episode_chapters (migration 20261216100000), one transaction a call. A dry run reads the stored rows of
 //   the positions and names each list new, the same (skipped, never rewritten) or a replacement; --apply is held to
-//   the dry run's counts of lists and rows, a replacement needs --replace, and P8 is held here: a derivation writer's
-//   list never replaces a research writer's rows, and one such list refuses the whole run.
+//   the dry run's counts of lists and rows and its plan's hash, a replacement needs --replace, and P8 is held here: a
+//   derivation writer's list never replaces a research writer's rows, and one such list refuses the whole run. Each
+//   list carries the ids of the stored rows it was planned against; the function refuses the whole call when the rows
+//   it deletes are not exactly those, so a row written since the plan was read can never be replaced unseen (P8 holds
+//   through a race). A row is refused before anything is read unless every column holds a value of its own kind.
+import { createHash } from 'node:crypto';
 import {
   EPISODE_CHAPTER_COLUMNS,
+  columnFault,
   isDerivationWriter,
   isResearchWriter,
   type StoredEpisodeChapterRow,
@@ -106,6 +111,8 @@ export const REPLACE_FN = 'replace_episode_chapters';
 export type Position = { series_id: string; episode: number | null; watch_position: number | null };
 /** one position's list: its rows in the list's order, seq 1, 2, 3 ... */
 export type PositionList = Position & { rows: StoredEpisodeChapterRow[] };
+/** a stored row as read, with its key: a list carries the ids of the rows it replaces */
+export type HeldRow = StoredEpisodeChapterRow & { id: number };
 
 export const positionKey = (p: Position): string => `${p.series_id}\t${p.episode ?? ''}\t${p.watch_position ?? ''}`;
 export const positionText = (p: Position): string => `${p.series_id}, ${p.episode !== null ? `episode ${p.episode}` : `watch position ${p.watch_position}`}`;
@@ -123,16 +130,27 @@ export function listsOf(rows: readonly StoredEpisodeChapterRow[]): PositionList[
   return [...at.values()];
 }
 
-/** a caller's mistake in the lists, found before anything is read: each is named */
+/** a caller's mistake in the lists, found before anything is read: each is named by its list, its row and its column.
+ * Every column of every row must hold a value of its own kind (lib/episode-chapters.ts#columnFault), so a value that
+ * differs from the stored one only in how it is written (the string "10.5") never plans as a replacement, and a list
+ * the table would refuse is refused before any of the run is written */
 export function listFaults(lists: readonly PositionList[]): string[] {
   const faults: string[] = [], seen = new Set<string>();
   for (const l of lists) {
     const here = positionText(l);
+    for (const c of ['series_id', 'episode', 'watch_position'] as const) {
+      const f = columnFault(l as unknown as Record<string, unknown>, c);
+      if (f) faults.push(`${here}: the list's ${c}: ${f}`);
+    }
     if ((l.episode === null) === (l.watch_position === null)) faults.push(`${here}: exactly one of episode and watch_position is set`);
     if (seen.has(positionKey(l))) faults.push(`${here}: the position is given twice`);
     seen.add(positionKey(l));
     if (l.rows.length === 0) faults.push(`${here}: no rows (this writer never empties a position)`);
     l.rows.forEach((r, i) => {
+      for (const c of EPISODE_CHAPTER_COLUMNS) {
+        const f = columnFault(r as unknown as Record<string, unknown>, c);
+        if (f) faults.push(`${here}: row ${i + 1}, ${c}: ${f}`);
+      }
       if (!samePosition(r, l)) faults.push(`${here}: row ${i + 1} is at ${positionText(r)}`);
       if (r.seq !== i + 1) faults.push(`${here}: row ${i + 1} has seq ${r.seq}`);
     });
@@ -140,26 +158,40 @@ export function listFaults(lists: readonly PositionList[]): string[] {
   return faults;
 }
 
-/** two lists of rows equal column for column, in order */
+/** two lists of rows equal column for column, in order (the key is not a column of the list) */
 export const sameRows = (a: readonly StoredEpisodeChapterRow[], b: readonly StoredEpisodeChapterRow[]): boolean =>
   a.length === b.length && a.every((r, i) => EPISODE_CHAPTER_COLUMNS.every((c) => r[c] === b[i][c]));
 
 export type ListKind = 'new' | 'same' | 'replacement';
 /** one list beside what its position holds. `p8`: a replacement P8 refuses (new rows of a derivation writer over a
  * research writer's stored rows) */
-export type ListPlan = { list: PositionList; stored: StoredEpisodeChapterRow[]; kind: ListKind; p8: boolean };
+export type ListPlan = { list: PositionList; stored: HeldRow[]; kind: ListKind; p8: boolean };
 export type WritePlan = {
   lists: ListPlan[];
   counts: { new: number; same: number; replacement: number };
   /** the lists a write sends (new and replacements) and their rows: what --expect-lists and --expect-rows hold */
   toWrite: { lists: number; rows: number; replaced: number };
   refusedByP8: ListPlan[];
+  /** what --expect-plan holds: a hash over every list a write sends, every column of its rows, the ids it replaces */
+  hash: string;
+  /** every stored row that was read, the positions of no list too */
+  read: HeldRow[];
 };
 
+/** the plan's fingerprint: the lists a write sends in a fixed order (by position), each with every column of every row
+ * in its order and the sorted ids of the stored rows it replaces; twelve hex digits of its sha256 */
+export function planHash(plans: readonly ListPlan[]): string {
+  const sent = plans
+    .filter((p) => p.kind !== 'same')
+    .map((p) => [positionKey(p.list), p.list.rows.map((r) => EPISODE_CHAPTER_COLUMNS.map((c) => r[c])), p.stored.map((r) => r.id).sort((a, b) => a - b)] as const)
+    .sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+  return createHash('sha256').update(JSON.stringify(sent)).digest('hex').slice(0, 12);
+}
+
 /** each list beside the stored rows of its position (pure). The stored rows may hold other positions; they are not
- * read */
-export function planLists(lists: readonly PositionList[], stored: readonly StoredEpisodeChapterRow[]): WritePlan {
-  const at = new Map<string, StoredEpisodeChapterRow[]>();
+ * planned, and heldElsewhere names them */
+export function planLists(lists: readonly PositionList[], stored: readonly HeldRow[]): WritePlan {
+  const at = new Map<string, HeldRow[]>();
   for (const r of stored) at.set(positionKey(r), [...(at.get(positionKey(r)) ?? []), r]);
   const plans: ListPlan[] = lists.map((list) => {
     const held = [...(at.get(positionKey(list)) ?? [])].sort((a, b) => a.seq - b.seq);
@@ -174,14 +206,31 @@ export function planLists(lists: readonly PositionList[], stored: readonly Store
     counts: { new: of('new').length, same: of('same').length, replacement: of('replacement').length },
     toWrite: { lists: sent.length, rows: sent.reduce((n, p) => n + p.list.rows.length, 0), replaced: sent.reduce((n, p) => n + p.stored.length, 0) },
     refusedByP8: plans.filter((p) => p.p8),
+    hash: planHash(plans),
+    read: [...stored],
   };
 }
 
-type Answered<T> = PromiseLike<{ data: T | null; count?: number | null; error: { message: string } | null }>;
+/** the stored positions no list names, each with its rows in order, sorted by position */
+export function heldElsewhere(lists: readonly Position[], stored: readonly HeldRow[]): { position: Position; rows: HeldRow[] }[] {
+  const named = new Set(lists.map(positionKey));
+  const at = new Map<string, HeldRow[]>();
+  for (const r of stored) if (!named.has(positionKey(r))) at.set(positionKey(r), [...(at.get(positionKey(r)) ?? []), r]);
+  return [...at.values()]
+    .map((rows) => ({ position: { series_id: rows[0].series_id, episode: rows[0].episode, watch_position: rows[0].watch_position }, rows: rows.sort((a, b) => a.seq - b.seq) }))
+    .sort((a, b) => a.position.series_id.localeCompare(b.position.series_id) || (a.position.episode ?? Infinity) - (b.position.episode ?? Infinity) || (a.position.watch_position ?? Infinity) - (b.position.watch_position ?? Infinity));
+}
+
+/** a Supabase error as PostgREST gives it: the message, and its details, hint and code where it has them */
+export type DbError = { message: string; details?: string | null; hint?: string | null; code?: string | null };
+export const errorWords = (e: DbError): string =>
+  `${e.message}${e.details ? ` (details: ${e.details})` : ''}${e.hint ? ` (hint: ${e.hint})` : ''}${e.code ? ` [${e.code}]` : ''}`;
+
+type Answered<T> = PromiseLike<{ data: T | null; count?: number | null; error: DbError | null }>;
 interface StoredQuery {
   in(column: 'series_id', values: string[]): StoredQuery;
   order(column: 'series_id' | 'episode' | 'watch_position' | 'seq'): StoredQuery;
-  range(from: number, to: number): Answered<StoredEpisodeChapterRow[]>;
+  range(from: number, to: number): Answered<HeldRow[]>;
 }
 /** the part of a Supabase client the writer of a position's rows uses */
 export interface PositionClient {
@@ -190,17 +239,21 @@ export interface PositionClient {
 }
 
 const SERIES_A_READ = 40, PAGE = 1000;
-/** every stored row of these series, paged against the server's exact count, refused when it read fewer (P32) */
-export async function readStored(client: PositionClient, seriesIds: readonly string[]): Promise<StoredEpisodeChapterRow[]> {
-  const ids = [...new Set(seriesIds)].sort(), out: StoredEpisodeChapterRow[] = [];
-  for (let i = 0; i < ids.length; i += SERIES_A_READ) {
-    const some = ids.slice(i, i + SERIES_A_READ), got: StoredEpisodeChapterRow[] = [];
+/** every stored row of these series (or of the whole table), with its id, paged against the server's exact count,
+ * refused when it read fewer (P32) */
+export async function readStored(client: PositionClient, seriesIds: readonly string[] | 'all'): Promise<HeldRow[]> {
+  const ids = seriesIds === 'all' ? [] : [...new Set(seriesIds)].sort();
+  const groups: (string[] | null)[] = seriesIds === 'all' ? [null] : [];
+  for (let i = 0; i < ids.length; i += SERIES_A_READ) groups.push(ids.slice(i, i + SERIES_A_READ));
+  const out: HeldRow[] = [];
+  for (const some of groups) {
+    const got: HeldRow[] = [];
     let expected: number | null = null;
     for (let from = 0; ; from += PAGE) {
-      const q = client.from('episode_chapters').select(EPISODE_CHAPTER_COLUMNS.join(', '), from === 0 ? { count: 'exact' } : undefined)
-        .in('series_id', some).order('series_id').order('episode').order('watch_position').order('seq');
-      const { data, count, error } = await q.range(from, from + PAGE - 1);
-      if (error) throw new Error(`episode_chapters read: ${error.message}`);
+      let q = client.from('episode_chapters').select(`${EPISODE_CHAPTER_COLUMNS.join(', ')}, id`, from === 0 ? { count: 'exact' } : undefined);
+      if (some) q = q.in('series_id', some);
+      const { data, count, error } = await q.order('series_id').order('episode').order('watch_position').order('seq').range(from, from + PAGE - 1);
+      if (error) throw new Error(`episode_chapters read: ${errorWords(error)}`);
       if (from === 0) expected = typeof count === 'number' ? count : null;
       got.push(...(data ?? []));
       if (!data || data.length < PAGE) break;
@@ -211,30 +264,35 @@ export async function readStored(client: PositionClient, seriesIds: readonly str
   return out;
 }
 
-/** the lists beside what the table holds: refused on a caller's mistake before anything is read */
-export async function planWrite(client: PositionClient, lists: readonly PositionList[]): Promise<WritePlan> {
+/** the lists beside what the table holds: refused on a caller's mistake before anything is read. `scope` 'all' reads
+ * the whole table (the top-up names the held positions no list covers); else the series of the lists */
+export async function planWrite(client: PositionClient, lists: readonly PositionList[], scope: 'series' | 'all' = 'series'): Promise<WritePlan> {
   const faults = listFaults(lists);
   if (faults.length) throw new Error(`the lists are refused, nothing read or written: ${faults.slice(0, 20).join('; ')}${faults.length > 20 ? `; … and ${faults.length - 20} more` : ''}`);
-  return planLists(lists, await readStored(client, lists.map((l) => l.series_id)));
+  return planLists(lists, await readStored(client, scope === 'all' ? 'all' : lists.map((l) => l.series_id)));
 }
 
-export type ListMode = { mode: 'dry' } | { mode: 'apply'; expectRows: number; expectLists: number; replace: boolean } | { refused: string };
+export type ListMode = { mode: 'dry' } | { mode: 'apply'; expectRows: number; expectLists: number; expectPlan: string; replace: boolean } | { refused: string };
 
 const whole = (argv: readonly string[], flag: string): number | null => {
   const at = argv.indexOf(flag);
   return at >= 0 && at + 1 < argv.length && /^\d+$/.test(argv[at + 1]) ? Number(argv[at + 1]) : null;
 };
-/** the writer's flags: --dry-run, or --apply --expect-rows N --expect-lists M (the dry run's two counts of what it
- * sends), with --replace where a replacement is meant; both, neither, or --apply without the two whole counts are
- * refused, and so is --replace without --apply */
+const hashFlag = (argv: readonly string[]): string | null => {
+  const at = argv.indexOf('--expect-plan');
+  return at >= 0 && at + 1 < argv.length && /^[0-9a-f]{12}$/.test(argv[at + 1]) ? argv[at + 1] : null;
+};
+/** the writer's flags: --dry-run, or --apply --expect-rows N --expect-lists M --expect-plan H (the dry run's two counts
+ * of what it sends and its plan's hash), with --replace where a replacement is meant; both, neither, or --apply
+ * without all three are refused, and so is --replace without --apply */
 export function readListFlags(argv: readonly string[]): ListMode {
   const dry = argv.includes('--dry-run'), apply = argv.includes('--apply'), replace = argv.includes('--replace');
   if (dry && apply) return { refused: 'give --dry-run or --apply, never both' };
-  if (!dry && !apply) return { refused: 'give --dry-run (writes nothing) or --apply --expect-rows N --expect-lists M (writes the lists)' };
+  if (!dry && !apply) return { refused: 'give --dry-run (writes nothing) or --apply --expect-rows N --expect-lists M --expect-plan H (writes the lists)' };
   if (dry) return replace ? { refused: '--replace goes with --apply, never with --dry-run (a dry run lists every replacement)' } : { mode: 'dry' };
-  const expectRows = whole(argv, '--expect-rows'), expectLists = whole(argv, '--expect-lists');
-  if (expectRows === null || expectLists === null) return { refused: '--apply needs --expect-rows N and --expect-lists M, the counts of the dry run that was read' };
-  return { mode: 'apply', expectRows, expectLists, replace };
+  const expectRows = whole(argv, '--expect-rows'), expectLists = whole(argv, '--expect-lists'), expectPlan = hashFlag(argv);
+  if (expectRows === null || expectLists === null || expectPlan === null) return { refused: '--apply needs --expect-rows N, --expect-lists M and --expect-plan H (twelve hex digits), as the dry run that was read printed them' };
+  return { mode: 'apply', expectRows, expectLists, expectPlan, replace };
 }
 
 /** convert-episode-chapters.ts --top-up's flags: the writer's, without --replace (the top-up never replaces: a stored
@@ -243,6 +301,10 @@ export function readTopUpFlags(argv: readonly string[]): ListMode {
   if (argv.includes('--replace')) return { refused: '--top-up never replaces: --replace is refused (a stored list that differs stops the run)' };
   return readListFlags(argv);
 }
+
+/** the exact flags that write a plan, as a dry run prints them */
+export const applyFlags = (plan: WritePlan): string =>
+  `--apply --expect-rows ${plan.toWrite.rows} --expect-lists ${plan.toWrite.lists} --expect-plan ${plan.hash}${plan.counts.replacement ? ' --replace' : ''}`;
 
 const CHUNK_LISTS = 100;
 const rowPayload = (r: StoredEpisodeChapterRow) => ({
@@ -264,11 +326,12 @@ function answerFaults(chunk: readonly ListPlan[], data: unknown): string[] {
 }
 
 /** write a plan, held to the dry run that was read: refused before any write on a P8 list, a replacement without
- * --replace, or counts that are not the dry run's. Chunks of lists go through the function, each one transaction, and
- * each answer is read; the table is read back at the end. One ingest run opened and closed. On a failure the lists of
- * the chunks before it stand whole (the next dry run names them the same), and the words say so */
+ * --replace, counts that are not the dry run's, or a plan whose hash is not. Chunks of lists go through the function,
+ * each one transaction holding each list to the ids it was planned against, and each answer is read; the table is
+ * read back at the end. One ingest run opened and closed. On a failure the lists of the chunks before it stand whole
+ * (the next dry run names them the same), and the words say so */
 export async function applyPlan(o: {
-  client: PositionClient; plan: WritePlan; expectRows: number; expectLists: number; replace: boolean;
+  client: PositionClient; plan: WritePlan; expectRows: number; expectLists: number; expectPlan: string; replace: boolean;
   fetched: number; run: RunLog; log: (s: string) => void; note: string; name: string;
 }): Promise<{ lists: number; rows: number }> {
   const { client, plan } = o;
@@ -276,6 +339,7 @@ export async function applyPlan(o: {
   const replacing = plan.lists.filter((p) => p.kind === 'replacement');
   if (replacing.length && !o.replace) throw new Error(`${replacing.length} lists would replace stored rows and --replace was not given: refused, nothing written: ${named(replacing)}`);
   if (plan.toWrite.lists !== o.expectLists || plan.toWrite.rows !== o.expectRows) throw new Error(`computed ${plan.toWrite.lists} lists and ${plan.toWrite.rows} rows to write, the dry run read said ${o.expectLists} and ${o.expectRows}: refused, nothing written (a sentence or a row changed since)`);
+  if (plan.hash !== o.expectPlan) throw new Error(`the plan hashes ${plan.hash}, the dry run read said ${o.expectPlan}: refused, nothing written (a sentence or a stored row changed since the dry run)`);
   const sent = plan.lists.filter((p) => p.kind !== 'same');
   if (sent.length === 0) {
     o.log(`[${o.name}] nothing to write: every list is held the same`);
@@ -286,9 +350,9 @@ export async function applyPlan(o: {
   try {
     for (let i = 0; i < sent.length; i += CHUNK_LISTS) {
       const chunk = sent.slice(i, i + CHUNK_LISTS);
-      const payload = chunk.map((p) => ({ series_id: p.list.series_id, episode: p.list.episode, watch_position: p.list.watch_position, replaces: p.stored.length, rows: p.list.rows.map(rowPayload) }));
+      const payload = chunk.map((p) => ({ series_id: p.list.series_id, episode: p.list.episode, watch_position: p.list.watch_position, replaces: p.stored.map((r) => r.id), rows: p.list.rows.map(rowPayload) }));
       const { data, error } = await client.rpc(REPLACE_FN, { lists: payload });
-      if (error) throw new Error(`${REPLACE_FN} at list ${i + 1}: ${error.message} (that call wrote nothing)`);
+      if (error) throw new Error(`${REPLACE_FN} at list ${i + 1}: ${errorWords(error)} (that call wrote nothing)`);
       const faults = answerFaults(chunk, data);
       if (faults.length) throw new Error(`${REPLACE_FN} at list ${i + 1} answered otherwise than sent: ${faults.slice(0, 5).join('; ')}`);
       lists += chunk.length;

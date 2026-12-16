@@ -6,12 +6,14 @@ import { describe, expect, it } from 'vitest';
 import {
   EPISODE_CHAPTER_CERTAINTIES,
   EPISODE_CHAPTER_COLUMNS,
+  EPISODE_CHAPTER_COLUMN_KINDS,
   EPISODE_CHAPTER_DERIVATION_WRITERS,
   EPISODE_CHAPTER_EXTENTS,
   EPISODE_CHAPTER_RESEARCH_WRITERS,
   EPISODE_CHAPTER_SOURCE_KINDS,
   EPISODE_CHAPTER_WRITERS,
   WRITER_PROVENANCE,
+  columnFault,
   isEpisodeChapterCertainty,
   isEpisodeChapterExtent,
   isEpisodeChapterSourceKind,
@@ -154,11 +156,29 @@ describe('RM78: the words of episode_chapters', () => {
   // RM78 step 3: the stored row's full type, held to the table's columns, their kinds and whether each may be empty
   it('types every column of the table but the key and the times, in its order, with the kind it holds', () => {
     const body = TABLE.match(/create table public\.episode_chapters \(([\s\S]*?)\n\);/)![1].replace(/--.*$/gm, '');
-    const columns = body.split('\n').map((l) => l.trim().match(/^(\w+) (text|integer|numeric|boolean|bigint|timestamptz)\b(.*)$/)).filter((m) => m !== null);
+    // every line that is not a constraint is a column; a column of a kind this test does not know fails it, never
+    // drops out of the comparison
+    const lines = body.split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('constraint '));
+    const columns = lines.map((l) => {
+      const m = l.match(/^(\w+) (text|integer|numeric|boolean|bigint|timestamptz)\b(.*)$/);
+      if (!m) throw new Error(`a column of a kind this test does not read: ${l}`);
+      return m;
+    });
     const read = columns.filter((m) => !['id', 'created_at', 'updated_at'].includes(m[1]));
     expect(read.map((m) => m[1])).toEqual([...EPISODE_CHAPTER_COLUMNS]);
-    const kind = { text: 'string', integer: 'number', numeric: 'number', boolean: 'boolean' } as const;
-    expect(Object.fromEntries(read.map((m) => [m[1], { kind: kind[m[2] as keyof typeof kind], nullable: !/not null/.test(m[3]) }]))).toEqual(STORED_ROW_SHAPE);
+    expect(Object.fromEntries(read.map((m) => [m[1], { kind: m[2], nullable: !/not null/.test(m[3]) }]))).toEqual(EPISODE_CHAPTER_COLUMN_KINDS);
+  });
+
+  it('refuses a value that is not of its column: absent, undefined, empty where not null, or of another kind', () => {
+    const row: Record<string, unknown> = { chapter: 10.5, note: null, seq: 2, reshown: false, written_by: 'afg' };
+    expect([columnFault(row, 'chapter'), columnFault(row, 'note'), columnFault(row, 'seq'), columnFault(row, 'reshown')]).toEqual([null, null, null, null]);
+    expect(columnFault({ chapter: '10.5' }, 'chapter')).toBe('"10.5" is not a finite number');
+    expect(columnFault({ chapter: Number.NaN }, 'chapter')).toBe('NaN is not a finite number');
+    expect(columnFault({ note: undefined }, 'note')).toBe('absent');
+    expect(columnFault({}, 'verdict')).toBe('absent');
+    expect(columnFault({ seq: 1.5 }, 'seq')).toBe('1.5 is not an integer');
+    expect(columnFault({ reshown: 'no' }, 'reshown')).toBe('"no" is not a boolean');
+    expect(columnFault({ written_by: null }, 'written_by')).toBe('empty in a column that is not null');
   });
 
   it("lets the converter's narrow row stand where the stored row is asked for", () => {
@@ -178,28 +198,9 @@ describe('RM78: the words of episode_chapters', () => {
   });
 });
 
-/** what the type says of each column. Its kind is held to StoredEpisodeChapterRow by tsc (a column whose kind the
- * type changes fails the compile) and to the migration by the test above. Whether it may be empty is held to the
- * migration only: the scripts' project compiles without strictNullChecks (tsconfig.scripts.json), so no type can tell
- * `number` from `number | null` there, and this record is the type's `| null` written out beside it */
-type Kind<T> = [NonNullable<T>] extends [string] ? 'string' : [NonNullable<T>] extends [number] ? 'number' : [NonNullable<T>] extends [boolean] ? 'boolean' : never;
+/** the record's kinds held to StoredEpisodeChapterRow by tsc: a column whose kind the type changes fails the compile
+ * (text a string, integer and numeric a number, boolean a boolean); whether it may be empty is the record's alone (the
+ * scripts compile without strictNullChecks, tsconfig.scripts.json) and is held to the migration by the test above */
+type Kind<T> = [NonNullable<T>] extends [string] ? 'text' : [NonNullable<T>] extends [number] ? 'integer' | 'numeric' : [NonNullable<T>] extends [boolean] ? 'boolean' : never;
 type Shape = { [K in keyof Required<StoredEpisodeChapterRow>]: { kind: Kind<StoredEpisodeChapterRow[K]>; nullable: boolean } };
-const STORED_ROW_SHAPE: Shape = {
-  series_id: { kind: 'string', nullable: false },
-  episode: { kind: 'number', nullable: true },
-  watch_position: { kind: 'number', nullable: true },
-  seq: { kind: 'number', nullable: false },
-  work: { kind: 'string', nullable: true },
-  volume: { kind: 'number', nullable: true },
-  chapter: { kind: 'number', nullable: true },
-  extent: { kind: 'string', nullable: false },
-  pages_from: { kind: 'number', nullable: true },
-  pages_to: { kind: 'number', nullable: true },
-  reshown: { kind: 'boolean', nullable: false },
-  first_episode: { kind: 'number', nullable: true },
-  note: { kind: 'string', nullable: true },
-  written_by: { kind: 'string', nullable: false },
-  source_kind: { kind: 'string', nullable: true },
-  certainty: { kind: 'string', nullable: false },
-  verdict: { kind: 'string', nullable: true },
-};
+export const KINDS_MATCH_THE_TYPE: Shape = EPISODE_CHAPTER_COLUMN_KINDS;
