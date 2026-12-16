@@ -360,6 +360,58 @@ describe('RM78 step 3, decision 1: a page list inside a parenthesis names no cha
     expect(named((c) => chaptersNamedAnywhere(sentence).has(c))).toEqual(after);
     expect(named(namedAnywhereByHand(sentence))).toEqual(after);
   });
+  // RM78 step 3, builder Y, decision 2: the plural volume words are set aside too, in both readings
+  it.each([
+    ['10, Volumes 2-3', [10]],
+    ['10, volumes. 2-3', [10]],
+    ['10, vols 4', [10]],
+    ['10, vols. 4-5, 6', [6, 10]],
+    ['10 (novel vol 2, volume 3)', [10]],
+    ['10, xvols 4', [4, 10]], // a marker glued to a letter is no marker
+  ])('%s names %j (the plural volume words, decision 2)', (sentence, after) => {
+    expect(named((c) => chaptersNamedAnywhere(sentence).has(c))).toEqual(after);
+    expect(named(namedAnywhereByHand(sentence))).toEqual(after);
+  });
+  it('the plural volume words agree in both readings, number by number, halves too', () => {
+    for (const sentence of ['10, Volumes 2-3', '10, vols. 4-5, 6', '1 (vols 2.5), 3']) {
+      const mine = chaptersNamedAnywhere(sentence);
+      const byHand = namedAnywhereByHand(sentence);
+      for (let ch = 0; ch <= 12; ch += 0.5) expect(byHand(ch), `${sentence} @ ${ch}`).toBe(mine.has(ch));
+    }
+  });
+  it('a list named only by volumes in the plural converts (the volumes\' own list waits for its own reason)', () => {
+    expect(waits(conv([[1, '2'], [5, '10, Volumes 2-3 (novel)']]))).toEqual([[1, null], [5, 'uncountable_entry']]);
+  });
+
+  // RM78 step 3, builder Y, decision 1: the same reading as places, each with where it stands
+  it('gives each thing it names with its place: a number as written, a span with both ends, a backward span as two numbers', () => {
+    const s = '157 (p.10-19), 158-159, 56.5, 20-18, 10.5-12';
+    const { places } = chaptersNamedAnywhere(s);
+    expect(places).toEqual([
+      { kind: 'number', value: 157, from: 0, to: 3 },
+      { kind: 'span', lo: 158, hi: 159, from: 15, to: 22 },
+      { kind: 'number', value: 56.5, from: 24, to: 28 },
+      { kind: 'number', value: 20, from: 30, to: 32 },
+      { kind: 'number', value: 18, from: 33, to: 35 },
+      { kind: 'span', lo: 10.5, hi: 12, from: 37, to: 44 },
+    ]);
+    for (const p of places) expect(s.slice(p.from, p.to)).toMatch(/^\d/);
+    expect(places.map((p) => s.slice(p.from, p.to))).toEqual(['157', '158-159', '56.5', '20', '18', '10.5-12']);
+  });
+  it('places leave out what is set aside, and spaces at a dash stay inside a span', () => {
+    const s = '12 – 14 (ep 3), 30 (2nd half), v2, 61(1/2), 4-koma';
+    expect(chaptersNamedAnywhere(s).places.map((p) => s.slice(p.from, p.to))).toEqual(['12 – 14', '30', '61']);
+    expect(chaptersNamedAnywhere(null).places).toEqual([]);
+  });
+  it('places name exactly what has names, on every sentence of the cases above', () => {
+    const sentences = [...PAGE_LISTS.map(([s]) => s), '65b, 66b, 67, 68a, 69b', '52, 54, 56.5', '20-18', '10.5-12', '12–13, 14—15', '157 (p.18-20, 158 p.1-3)', '10, Volumes 2-3'];
+    for (const s of sentences) {
+      const { has, places } = chaptersNamedAnywhere(s);
+      const byPlace = (c: number) => places.some((p) => (p.kind === 'number' ? c === p.value || c === Math.floor(p.value) : c >= Math.floor(p.lo) && c <= p.hi));
+      for (let ch = 0; ch <= 400; ch += 0.5) expect(byPlace(ch), `${s} @ ${ch}`).toBe(has(ch));
+    }
+  });
+
   it('a list named only by a page list converts, and the proof agrees', () => {
     const series: P[] = [[8, '6'], [26, '16, 14 (p.21-24), 15 (p.10), 17 (p.1-2, 6-23, 33-37, 39-40)']];
     const c = conv(series);
