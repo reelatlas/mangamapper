@@ -154,8 +154,10 @@ are refused, and so is neither.
 RM78 step 3 adds two event entries of the HEAL roster, both read-only.
 `episode-chapter-packets.ts --out <folder>` writes the agents' packets: one JSON
 file a series for every list the converter leaves waiting for a reading (every
-wait reason but `no_sentence` and `work_not_stored`), and `index.json` with each
-series' lists by reason. It reads the database and writes files only, and is
+wait reason but `no_sentence`), and `index.json` with each series' lists by
+reason. A series whose source is not counted in chapters gets no packet, whatever
+its lists wait for: `index.json` names it in `left_out_work_not_stored` with its
+count of waiting lists, and the last line printed gives the total, until RM80. It reads the database and writes files only, and is
 refused when the folder already holds a file. `check-episode-chapter-readings.ts
 --packets <folder> --readings <folder>` holds every reading to its packet,
 prints a line a list, and exits nonzero on any failure; it runs before any

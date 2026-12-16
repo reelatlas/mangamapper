@@ -120,6 +120,23 @@ describe('the packet', () => {
     expect(index).toMatchObject({ series: 1, lists: 3 });
     expect(index.by_reason).toMatchObject({ worded_entry: 1, shared_chapter: 1, outside_start_end: 1, uncountable_entry: 0 });
     expect(index.every_series).toEqual([{ series_id: 's1', title: 'Series One', lists: 3, by_reason: index.by_reason }]);
+    expect(index.left_out_work_not_stored).toEqual([{ series_id: 'nov', lists: 1 }]);
+  });
+
+  it('gives a series not counted in chapters no packet, whatever its lists wait for, and names it in the index', () => {
+    const src: PacketSource = {
+      positions: [
+        ...positions('ln', [[1, '1 (prologue)', 1, 1], [2, '2', 2, 2], [3, null, null, null]]),
+        ...positions('mg', [[1, '1 (most)', 1, 1], [2, '2', 2, 2]]),
+      ],
+      series: [{ id: 'ln', title: 'A Light Novel', source_type: 'light_novel' }, { id: 'mg', title: 'A Manga', source_type: 'manga' }],
+      episodes: [...episodes('ln', 3), ...episodes('mg', 2)],
+      notes: [],
+    };
+    const { packets, index } = buildPackets(src);
+    expect(packets.map((p) => [p.series_id, p.lists.map((l) => [l.episode, l.wait])])).toEqual([['mg', [[1, 'worded_entry']]]]);
+    expect(index.left_out_work_not_stored).toEqual([{ series_id: 'ln', lists: 2 }]);
+    expect(index).toMatchObject({ series: 1, lists: 1 });
   });
 
   it('narrows to the named series, the converter still seeing each series whole', () => {

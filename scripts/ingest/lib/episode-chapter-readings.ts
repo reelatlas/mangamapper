@@ -2,8 +2,9 @@
 // reading" and "Builder W"): the lists that wait in chapter_anchors.chapters_adapted, read by agents from their own
 // words into episode_chapters rows. Three pieces, each pure (no database import, P2):
 //   THE PACKET   what an agent is handed, one a series: every list the converter leaves waiting for a reading (every
-//                wait reason but no_sentence and work_not_stored), read through convertSeries itself, never a second
-//                reading of what waits; with the position's stored START and END, its notes (episode_annotations, the
+//                wait reason but no_sentence), read through convertSeries itself, never a second reading of what
+//                waits; no packet for a series whose source is not counted in chapters, whatever its lists wait for
+//                (index.json names it, with its count, until RM80); with the position's stored START and END, its notes (episode_annotations, the
 //                place the app reads an episode's notes from), its two positions before and two after, and every
 //                position the converter names as holding it (its partners)
 //   THE CHECK    a reading held to its packet, list by list, each failure in words an agent can act on
@@ -36,7 +37,8 @@ import {
 // ————————————————————————————————— the packet
 
 /** the reasons a list is read for: every wait reason of the converter but a list with no sentence (nothing to read)
- * and one whose source is not counted in chapters (it waits for RM80, my ruling on which work its numbers count in) */
+ * and one whose source is not counted in chapters (it waits for RM80, my ruling on which work its numbers count in;
+ * buildPackets leaves out every other list of such a series too) */
 export const PACKET_REASONS: readonly WaitReason[] = WAIT_ORDER.filter((r) => r !== NO_SENTENCE && r !== WORK_NOT_STORED);
 
 /** a position beside the list (one of the two before or after it), or one that holds it (a partner) */
@@ -65,7 +67,16 @@ export type PacketList = {
 };
 export type Packet = { series_id: string; title: string | null; source_type: string | null; lists: PacketList[] };
 export type PacketIndexSeries = { series_id: string; title: string | null; lists: number; by_reason: Record<string, number> };
-export type PacketIndex = { series: number; lists: number; by_reason: Record<string, number>; every_series: PacketIndexSeries[] };
+/** `left_out_work_not_stored`: every series whose source is not counted in chapters (workNotStored), with its count of
+ * waiting lists: none gets a packet, whatever reason the converter gave a list first, until my ruling on RM80 (which
+ * work its numbers count in); listed so the count is seen and nothing is dropped silently */
+export type PacketIndex = {
+  series: number;
+  lists: number;
+  by_reason: Record<string, number>;
+  every_series: PacketIndexSeries[];
+  left_out_work_not_stored: { series_id: string; lists: number }[];
+};
 
 /** what the packets are made from: the four tables, as read */
 export type PacketSource = {
@@ -91,8 +102,11 @@ export async function readPacketSource(read: TableReader): Promise<PacketSource>
   return { positions, series, episodes, notes };
 }
 
-/** every series with a list waiting for a reading → its packet, and the index of them all. `only` narrows to the named
- * series (the converter still sees every position of each, so a list waits exactly as it does in the full run) */
+/** every series with a list waiting for a reading → its packet, and the index of them all. A series whose source is
+ * not counted in chapters gets no packet at all (a worded list of a light novel waits as worded_entry, the converter's
+ * first reason, and is still left out): it is named in the index's left_out_work_not_stored with its waiting lists.
+ * `only` narrows to the named series (the converter still sees every position of each, so a list waits exactly as it
+ * does in the full run) */
 export function buildPackets(src: PacketSource, only?: ReadonlySet<string>): { packets: Packet[]; index: PacketIndex } {
   const seriesOf = new Map(src.series.map((s) => [s.id, s]));
   const episodesOf = new Map<string, Map<number, { title: string | null; type: string }>>();
@@ -106,12 +120,19 @@ export function buildPackets(src: PacketSource, only?: ReadonlySet<string>): { p
   for (const p of src.positions) bySeries.set(p.series_id, [...(bySeries.get(p.series_id) ?? []), p]);
 
   const packets: Packet[] = [];
+  const leftOut: PacketIndex['left_out_work_not_stored'] = [];
   for (const id of [...bySeries.keys()].sort()) {
     if (only && !only.has(id)) continue;
     const eps = episodesOf.get(id) ?? new Map<number, { title: string | null; type: string }>();
     const types = new Map([...eps].map(([n, e]) => [n, e.type]));
     // the same facts convert-episode-chapters.ts gives the converter
-    const conv = convertSeries(id, bySeries.get(id)!, { workNotStored: workNotStored(seriesOf.get(id)?.source_type), episodeTypes: types });
+    const workNot = workNotStored(seriesOf.get(id)?.source_type);
+    const conv = convertSeries(id, bySeries.get(id)!, { workNotStored: workNot, episodeTypes: types });
+    if (workNot) {
+      const waiting = conv.lists.filter((l) => l.wait && l.wait !== NO_SENTENCE && l.sentence !== null).length;
+      if (waiting) leftOut.push({ series_id: id, lists: waiting });
+      continue;
+    }
     const ordered = [...bySeries.get(id)!].sort((a, b) => a.episode - b.episode);
     const at = new Map(ordered.map((p, i) => [p.episode, i]));
     const position = (p: ConvertPosition): PacketPosition => ({ episode: p.episode, episode_type: eps.get(p.episode)?.type ?? null, sentence: p.chapters_adapted, start: p.start_chapter, end: p.chapter });
@@ -138,7 +159,7 @@ export function buildPackets(src: PacketSource, only?: ReadonlySet<string>): { p
     if (lists.length) packets.push({ series_id: id, title: seriesOf.get(id)?.title ?? null, source_type: seriesOf.get(id)?.source_type ?? null, lists });
   }
   const zero = () => Object.fromEntries(PACKET_REASONS.map((r) => [r, 0])) as Record<string, number>;
-  const index: PacketIndex = { series: packets.length, lists: 0, by_reason: zero(), every_series: [] };
+  const index: PacketIndex = { series: packets.length, lists: 0, by_reason: zero(), every_series: [], left_out_work_not_stored: leftOut };
   for (const pk of packets) {
     const by = zero();
     for (const l of pk.lists) { by[l.wait]++; index.by_reason[l.wait]++; }

@@ -2,7 +2,8 @@
 // packets the step 3 agents are handed, one JSON file a series with a list waiting for a reading, and index.json (every
 // series with its count of lists by reason). Read-only: it reads chapter_anchors, series, episodes and
 // episode_annotations and writes files only, never the database (lib/episode-chapter-readings.ts#buildPackets reads
-// what waits through the converter itself, P2). An EVENT entry: run by the session before a wave of readings.
+// what waits through the converter itself, P2). A series whose source is not counted in chapters gets no packet; the
+// index names it with its count (left_out_work_not_stored), and the last line says how many. An EVENT entry: run by the session before a wave of readings.
 //   --out <folder>     where the files go (required, no default; refused when the folder already holds a file, so
 //                      no packet of an earlier export is ever mixed in)
 //   --series a,b       only these series
@@ -39,6 +40,8 @@ async function main() {
   writeFileSync(join(out, 'index.json'), `${JSON.stringify(index, null, 2)}\n`);
   console.log(`${NAME} ${index.lists} lists on ${index.series} series written to ${out}`);
   for (const r of PACKET_REASONS) console.log(`  ${r}: ${index.by_reason[r]}`);
+  const away = index.left_out_work_not_stored;
+  console.log(`${NAME} left out, the source not counted in chapters (RM80): ${away.reduce((n, x) => n + x.lists, 0)} lists on ${away.length} series`);
 }
 
 // ends by returning, never process.exit(), since it has used fetch (kit K70)
