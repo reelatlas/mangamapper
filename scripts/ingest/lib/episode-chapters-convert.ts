@@ -477,18 +477,33 @@ export function convertSeries(seriesId: string, positions: ConvertPosition[], fa
 }
 
 /** two neighbors' lists, the earlier first: the chapters both list (each once), whether the two lists are the same
- * chapters, and whether the shared ones are the earlier's |S| highest and the later's |S| lowest (facing edges) */
-export type Pair = { shared: number[]; identical: boolean; facing: boolean };
+ * chapters, and whether they face (the fix round, decision A, 2026-12-16: strays and decimals set aside). The edge is
+ * the shared chapters at the earlier's END: those at or above its highest whole-number chapter minus 1 (at most two
+ * whole numbers). The two face when the edge is not empty, is the |edge| highest of the earlier's whole-number chapters
+ * (a decimal the two do not share, `64.5` after `61-64`, does not break it; a shared one, `116.1`, stays among them),
+ * and is the |edge| lowest of the later's chapters that are not below the edge (a lower chapter of the later, `358` in
+ * `358, 435`, or a shared one below the edge, `25` in `25, 27-30` after `25-27`, is its stray, sized on its own by rule
+ * 29 or the unshared rule). Every pair that faced before still faces */
+export type Pair = { shared: number[]; edge: number[]; identical: boolean; facing: boolean };
 export function facingPair(earlier: readonly number[], later: readonly number[]): Pair {
   const a = [...new Set(earlier)], b = [...new Set(later)];
   const shared = a.filter((c) => b.includes(c));
-  const top = [...a].sort((x, y) => y - x).slice(0, shared.length), bottom = [...b].sort((x, y) => x - y).slice(0, shared.length);
+  const whole = a.filter((c) => Number.isInteger(c));
+  const top = whole.length ? Math.max(...whole) : Math.max(...a);
+  const edge = shared.filter((c) => c >= top - 1);
+  const low = Math.min(...edge);
+  const runA = a.filter((c) => Number.isInteger(c) || shared.includes(c)), runB = b.filter((c) => c >= low);
+  const highest = [...runA].sort((x, y) => y - x).slice(0, edge.length), lowest = [...runB].sort((x, y) => x - y).slice(0, edge.length);
   return {
     shared,
+    edge,
     identical: shared.length > 0 && shared.length === a.length && shared.length === b.length,
-    facing: shared.length > 0 && top.every((c) => shared.includes(c)) && bottom.every((c) => shared.includes(c)),
+    facing: edge.length > 0 && highest.every((c) => edge.includes(c)) && lowest.every((c) => edge.includes(c)),
   };
 }
+/** RULE 27, the boundary extended: a chapter both neighbors list is partially_adapted in both when it is on the edge
+ * of two neighbors that face and share one or two chapters, or when the two lists are identical (any number) */
+export const rule27 = (pair: Pair, c: number): boolean => pair.shared.includes(c) && (pair.identical || (pair.facing && pair.shared.length <= 2 && pair.edge.includes(c)));
 /** RULE 28, a researched range is evidence (A10, A47): of two neighbors that both list chapter c plainly, the side
  * that has c as a few pages, or null. The later is `manual` or `wiki`, c is its stored START − 1, and the earlier's
  * stored END is c (a researched START leaves out only scraps, A10); or, turned around, the earlier is researched, c is
@@ -499,9 +514,6 @@ export function researchedEdge(earlier: ConvertPosition, later: ConvertPosition,
   if (isResearchWriter(earlier.source) && earlier.chapter != null && later.start_chapter != null && c === Number(earlier.chapter) + 1 && Number(later.start_chapter) === c) return 'earlier';
   return null;
 }
-/** RULE 27, the boundary extended: a chapter both neighbors list is partially_adapted in both when they share it at
- * facing edges, one or two chapters, or when the two lists are identical (any number) */
-export const rule27 = (pair: Pair, c: number): boolean => pair.shared.includes(c) && (pair.identical || (pair.facing && pair.shared.length <= 2));
 
 type RoundOne = {
   read: { p: ConvertPosition; entries: { entry: string; read: EntryRead }[] }[];
@@ -876,9 +888,13 @@ export function proof(stored: StoredPosition[], all: SeriesConversion[], sourceT
    * and every other chapter of the later above them (the facing edges), or the two are the same chapters */
   const handPair = (a: StoredPosition, b: StoredPosition) => {
     const A = chaptersOf(a), B = chaptersOf(b), shared = A.filter((c) => B.includes(c));
-    const restA = A.filter((c) => !shared.includes(c)), restB = B.filter((c) => !shared.includes(c));
-    const facing = shared.length > 0 && restA.every((x) => shared.every((c) => x < c)) && restB.every((x) => shared.every((c) => x > c));
-    return { shared, facing, identical: shared.length > 0 && !restA.length && !restB.length };
+    // decision A, by hand: the edge is what both list at or above the earlier's highest whole number less one; the
+    // earlier's other whole numbers and shared chapters lie below it, the later's chapters not below it lie above it
+    const whole = A.filter(Number.isInteger), top = whole.length ? Math.max(...whole) : Math.max(...A);
+    const edge = shared.filter((c) => c >= top - 1);
+    const restA = A.filter((c) => !edge.includes(c) && (Number.isInteger(c) || shared.includes(c))), restB = B.filter((c) => !edge.includes(c) && edge.some((e) => c >= e));
+    const facing = edge.length > 0 && restA.every((x) => edge.every((c) => x < c)) && restB.every((x) => edge.every((c) => x > c));
+    return { shared, edge, facing, identical: shared.length > 0 && A.length === shared.length && B.length === shared.length };
   };
   const expandedHas = (q: StoredPosition, c: number) => raw.get(key(q.series_id, q.episode))?.expanded?.includes(c) ?? false;
   /** rule 28 by hand: which of the two neighbors (a the earlier) has c as a few pages */
@@ -901,7 +917,7 @@ export function proof(stored: StoredPosition[], all: SeriesConversion[], sourceT
     for (const x of near) {
       if (excused.includes(x.episode)) continue;
       const pr = x.episode < q.episode ? handPair(x, q) : handPair(q, x);
-      if (pr.shared.includes(c) && (pr.identical || (pr.facing && pr.shared.length <= 2))) return { extent: 'partially_adapted', excused };
+      if (pr.shared.includes(c) && (pr.identical || (pr.facing && pr.shared.length <= 2 && pr.edge.includes(c)))) return { extent: 'partially_adapted', excused };
     }
     if (others.some((o) => o.episode < q.episode)) return { extent: 'moved_scene', excused };
     return { extent: 'whole', excused: [...excused, ...others.map((o) => o.episode)] };
@@ -975,7 +991,7 @@ export function proof(stored: StoredPosition[], all: SeriesConversion[], sourceT
         const neighborsOk = before.every((e) => edge(s.seriesId, e, 'last') === c) && after.every((e) => edge(s.seriesId, e, 'first') === c);
         const sideOk = rows.length === 1 ? true : isLast && !isFirst ? after.length > 0 && before.length === 0 : isFirst && !isLast ? before.length > 0 && after.length === 0 : false;
         // or rule 27 by hand: a neighbor at facing edges sharing one or two chapters, or an identical neighbor
-        const facingOk = !!p && [prev, next].some((x) => { if (!x) return false; const pr = x.episode < p.episode ? handPair(x, p) : handPair(p, x); return pr.shared.includes(c) && (pr.identical || (pr.facing && pr.shared.length <= 2)); });
+        const facingOk = !!p && [prev, next].some((x) => { if (!x) return false; const pr = x.episode < p.episode ? handPair(x, p) : handPair(p, x); return pr.shared.includes(c) && (pr.identical || (pr.facing && pr.shared.length <= 2 && pr.edge.includes(c))); });
         const edgesOk = (others.length > 0 && neighborsOk && sideOk) || facingOk;
         if (!edgesOk) { partNotEdge++; offend('edge', `${here()} → ${rowText(row)}${others.map((e) => ` | ep ${e}: ${at.get(key(s.seriesId, e))?.chapters_adapted ?? 'null'}`).join('')}`); }
       }
@@ -992,10 +1008,10 @@ export function proof(stored: StoredPosition[], all: SeriesConversion[], sourceT
     { name: 'rows on a waiting list = 0', tag: 'waiting', left: onWaiting, right: 0 },
     { name: 'whole rows whose chapter another position of the series names, but the earlier list of a later stray (rule 29) or the untouched side of a rule 28 pair = 0', tag: 'whole', left: wholeShared, right: 0 },
     { name: 'whole rows whose chapter any other position’s sentence names anywhere, but those same two (a namer with words never) = 0', left: greedyShared, right: 0, tag: 'anywhere' },
-    { name: 'partially_adapted rows neither at an edge shared with the neighboring position nor at a facing edge of one or two chapters or on identical neighbors = 0', tag: 'edge', left: partNotEdge, right: 0 },
+    { name: 'partially_adapted rows neither at an edge shared with the neighboring position nor on the earlier’s END where neighbors face (strays and unshared decimals set aside) on one or two chapters, nor on identical neighbors = 0', tag: 'edge', left: partNotEdge, right: 0 },
     { name: 'converted lists of a series not counted in chapters = 0', tag: 'kind', left: notChapters, right: 0 },
     { name: 'converted lists with a chapter outside their stored START to END (rule 30: a derived row only by an integer above END; a researched row by its whole part, but a few pages or a moved scene) = 0', tag: 'outside', left: outside, right: 0 },
-    { name: 'rule 27 by hand: rows partially_adapted where neighbors face on one or two chapters or are identical, and nowhere else = 0', tag: 'r27', left: rule27Disagree, right: 0 },
+    { name: 'rule 27 by hand: rows partially_adapted on the earlier’s END where neighbors face (strays and unshared decimals set aside) on one or two chapters, or on identical neighbors, and nowhere else = 0', tag: 'r27', left: rule27Disagree, right: 0 },
     { name: 'rule 28 by hand: rows few_pages where a researched START or END leaves out the chapter its neighbor ends or starts on, and nowhere else = 0', tag: 'r28', left: rule28Disagree, right: 0 },
     { name: 'rule 29 by hand: rows moved_scene where an earlier position names the chapter and no rule above sizes it, and nowhere else = 0', tag: 'r29', left: rule29Disagree, right: 0 },
     { name: 'rule 31: converted lists with two rows of one chapter, or researched lists naming a number twice = 0', tag: 'twice', left: twiceRows, right: 0 },

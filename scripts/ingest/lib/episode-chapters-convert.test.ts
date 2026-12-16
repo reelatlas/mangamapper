@@ -15,6 +15,7 @@ import {
   convertSeries,
   exactChapter,
   exampleText,
+  facingPair,
   plainPass,
   proof,
   readEntry,
@@ -524,7 +525,7 @@ describe('the proof: the totals a second way, made to fail', () => {
     expect(ok(prove(stored, [edit(5, 9, { seq: 5 })]))).toEqual(['converted lists whose rows are not the plain pass’s chapters in seq order, a repeat at its first place, seq 1..n = 0']);
   });
   it('D2 a whole row on a chapter another position names fails', () => {
-    expect(ok(prove(stored, [edit(1, 2, { extent: 'whole' })]))).toEqual(['whole rows whose chapter another position of the series names, but the earlier list of a later stray (rule 29) or the untouched side of a rule 28 pair = 0', 'whole rows whose chapter any other position’s sentence names anywhere, but those same two (a namer with words never) = 0', 'rule 27 by hand: rows partially_adapted where neighbors face on one or two chapters or are identical, and nowhere else = 0']);
+    expect(ok(prove(stored, [edit(1, 2, { extent: 'whole' })]))).toEqual(['whole rows whose chapter another position of the series names, but the earlier list of a later stray (rule 29) or the untouched side of a rule 28 pair = 0', 'whole rows whose chapter any other position’s sentence names anywhere, but those same two (a namer with words never) = 0', 'rule 27 by hand: rows partially_adapted on the earlier’s END where neighbors face (strays and unshared decimals set aside) on one or two chapters, or on identical neighbors, and nowhere else = 0']);
   });
   it('D2 names its offenders: the row, and the other position with its sentence', () => {
     const miss = prove(stored, [edit(1, 2, { extent: 'whole' })]).checks.find((k) => k.name.startsWith('whole rows whose chapter another'))!;
@@ -532,8 +533,8 @@ describe('the proof: the totals a second way, made to fail', () => {
     expect(prove(stored, [c]).checks.every((k) => k.offenders.length === 0)).toBe(true);
   });
   it('D3 a partially_adapted row inside its list, or one no neighbor shares, fails', () => {
-    expect(ok(prove(stored, [edit(5, 8, { extent: 'partially_adapted' })]))).toEqual(['partially_adapted rows neither at an edge shared with the neighboring position nor at a facing edge of one or two chapters or on identical neighbors = 0', 'rule 27 by hand: rows partially_adapted where neighbors face on one or two chapters or are identical, and nowhere else = 0']);
-    expect(ok(prove(stored, [edit(5, 9, { extent: 'partially_adapted' })]))).toEqual(['partially_adapted rows neither at an edge shared with the neighboring position nor at a facing edge of one or two chapters or on identical neighbors = 0', 'rule 27 by hand: rows partially_adapted where neighbors face on one or two chapters or are identical, and nowhere else = 0']);
+    expect(ok(prove(stored, [edit(5, 8, { extent: 'partially_adapted' })]))).toEqual(['partially_adapted rows neither at an edge shared with the neighboring position nor on the earlier’s END where neighbors face (strays and unshared decimals set aside) on one or two chapters, nor on identical neighbors = 0', 'rule 27 by hand: rows partially_adapted on the earlier’s END where neighbors face (strays and unshared decimals set aside) on one or two chapters, or on identical neighbors, and nowhere else = 0']);
+    expect(ok(prove(stored, [edit(5, 9, { extent: 'partially_adapted' })]))).toEqual(['partially_adapted rows neither at an edge shared with the neighboring position nor on the earlier’s END where neighbors face (strays and unshared decimals set aside) on one or two chapters, nor on identical neighbors = 0', 'rule 27 by hand: rows partially_adapted on the earlier’s END where neighbors face (strays and unshared decimals set aside) on one or two chapters, or on identical neighbors, and nowhere else = 0']);
   });
   it('D4 a converted list of a series not counted in chapters fails', () => {
     expect(ok(prove(stored, [c], new Map([['s', 'light_novel']])))).toEqual(['converted lists of a series not counted in chapters = 0']);
@@ -715,29 +716,42 @@ describe('the second round (rules 27 to 33)', () => {
     expect(rowsAt(c, 35).map((r) => r[1])).toEqual(['whole', 'whole', 'whole', 'whole', 'whole', 'whole']);
     expect(at(c, 35).second!.sized).toEqual([{ seq: 1, chapter: 104, rule: 30, partner: null }, { seq: 5, chapter: 108, rule: 29, partner: 36 }]);
   });
-  it('rule 29: shared but not at the facing edges (haikyu 11/12), and a stray far back with its END (one-piece 316/320)', () => {
-    const haikyu = two([[11, '25-27', { start: 25, end: 27 }], [12, '25, 27-30', { start: 27, end: 30 }]]);
-    expect(rowsAt(haikyu, 12).map((r) => [r[0], r[1]])).toEqual([[25, 'moved_scene'], [27, 'moved_scene'], [28, 'whole'], [29, 'whole'], [30, 'whole']]);
-    expect(rowsAt(haikyu, 11).map((r) => r[1])).toEqual(['whole', 'whole', 'whole']);
+  // the fix round, decision A (2026-12-16): facing edges are judged with the later list's strays and the earlier's
+  // unshared decimals set aside, on the shared chapters at the earlier's END
+  it('decision A: a stray below the later list\'s run does not break the seam (one-piece 316/320: 435 partially_adapted, 358 a moved scene)', () => {
     const op: P[] = [[256, '358, 366', { start: 366, end: 366 }], [316, '433-435', { start: 433, end: 435 }], [320, '358, 435', { start: 435, end: 435 }]];
     expect(at(conv(op), 320).wait).toBe('outside_start_end');
-    expect(at(two(op), 320).second!.sized).toEqual([{ seq: 1, chapter: 358, rule: 29, partner: 256 }, { seq: 2, chapter: 435, rule: 29, partner: 316 }]);
-    expect(rowsAt(two(op), 320).map((r) => r[1])).toEqual(['moved_scene', 'moved_scene']);
+    expect(at(two(op), 320).second!.sized).toEqual([{ seq: 1, chapter: 358, rule: 29, partner: 256 }, { seq: 2, chapter: 435, rule: 27, partner: 316, gap: true }]); // canon 317 to 319 hold no sentence
+    expect(rowsAt(two(op), 320).map((r) => r[1])).toEqual(['moved_scene', 'partially_adapted']);
+    expect(rowsAt(two(op), 316).map((r) => r[1])).toEqual(['whole', 'whole', 'partially_adapted']);
+    expect(facingPair([433, 434, 435], [358, 435])).toEqual({ shared: [435], edge: [435], identical: false, facing: true });
   });
-  it('rule 29 and rule 33: the shared chapter is a moved scene, and the chapter below it no earlier list names waits (black-clover 38/39, hells-paradise 23/24)', () => {
-    const bc = two([[38, '54, 56', { start: 54, end: 56 }], [39, '55-56', { start: 56, end: 56 }]]);
-    expect(waits(conv([[38, '54, 56', { start: 54, end: 56 }], [39, '55-56', { start: 56, end: 56 }]]))).toEqual([[38, 'shared_chapter'], [39, 'outside_start_end']]);
-    expect(waits(bc)).toEqual([[38, null], [39, 'stray_unheld']]);
-    expect(rowsAt(bc, 38).map((r) => r[1])).toEqual(['whole', 'whole']);
-    expect(at(two([[23, '82-85', { start: 82, end: 85 }], [24, '68-70, 85', { start: 85, end: 85 }]]), 24)).toEqual(expect.objectContaining({ wait: 'stray_unheld', why: '68 below ep 23\'s 85, named by no earlier position' }));
+  it('decision A: a shared stray below the edge is the later list\'s own, and the edge chapter faces (haikyu 11/12)', () => {
+    const haikyu = two([[11, '25-27', { start: 25, end: 27 }], [12, '25, 27-30', { start: 27, end: 30 }]]);
+    expect(rowsAt(haikyu, 12).map((r) => [r[0], r[1]])).toEqual([[25, 'moved_scene'], [27, 'partially_adapted'], [28, 'whole'], [29, 'whole'], [30, 'whole']]);
+    expect(rowsAt(haikyu, 11).map((r) => r[1])).toEqual(['whole', 'whole', 'partially_adapted']);
+    expect(facingPair([25, 26, 27], [25, 27, 28, 29, 30])).toEqual({ shared: [25, 27], edge: [27], identical: false, facing: true });
   });
-  it('rule 30: the decimal after its integer is a row; the shared chapter before it is not at the facing edge (blue-exorcist 47/48)', () => {
+  it('decision A: an unshared decimal after the earlier\'s END does not break it; a shared one stays on the edge (blue-exorcist 47/48, 69/70)', () => {
     const series: P[] = [[47, '61-64, 64.5', { start: 61, end: 64 }], [48, '64-66', { start: 64, end: 66 }]];
     expect(waits(conv(series))).toEqual([[47, 'outside_start_end'], [48, 'shared_chapter']]);
     const c = two(series);
-    expect(rowsAt(c, 47).map((r) => [r[0], r[1]])).toEqual([[61, 'whole'], [62, 'whole'], [63, 'whole'], [64, 'whole'], [64.5, 'whole']]);
-    expect(at(c, 47).second!.rules).toEqual([29, 30]);
-    expect(rowsAt(c, 48).map((r) => [r[0], r[1]])).toEqual([[64, 'moved_scene'], [65, 'whole'], [66, 'whole']]);
+    expect(rowsAt(c, 47).map((r) => [r[0], r[1]])).toEqual([[61, 'whole'], [62, 'whole'], [63, 'whole'], [64, 'partially_adapted'], [64.5, 'whole']]);
+    expect(at(c, 47).second!.rules).toEqual([27, 29, 30]); // 29: the greedy reading of `64-66` names 64.5, a later mention
+    expect(rowsAt(c, 48).map((r) => [r[0], r[1]])).toEqual([[64, 'partially_adapted'], [65, 'whole'], [66, 'whole']]);
+    const decimal = two([[69, '115-116, 116.1', { start: 115, end: 116 }], [70, '116.1, 117', { start: 117, end: 117 }]]);
+    expect(decimal.rows.filter((r) => r.chapter === 116.1).map((r) => [r.episode, r.extent])).toEqual([[69, 'partially_adapted'], [70, 'partially_adapted']]);
+  });
+  it('decision A: neither rule 27 nor its edge is read wider than one or two chapters at the earlier\'s END', () => {
+    expect(facingPair([104, 105, 106, 107, 108, 109], [108, 110, 111, 112]).facing).toBe(false); // a-couple-of-cuckoos 35/36: 108 is not the END
+    expect(facingPair([8, 10], [8, 9]).facing).toBe(false); // cardcaptor-sakura 8/9: the earlier's own stray 10 is its highest
+  });
+  it('rule 29 and rule 33: the edge chapter faces, and the chapter below it no earlier list names waits (black-clover 38/39, hells-paradise 23/24)', () => {
+    const bc = two([[38, '54, 56', { start: 54, end: 56 }], [39, '55-56', { start: 56, end: 56 }]]);
+    expect(waits(conv([[38, '54, 56', { start: 54, end: 56 }], [39, '55-56', { start: 56, end: 56 }]]))).toEqual([[38, 'shared_chapter'], [39, 'outside_start_end']]);
+    expect(waits(bc)).toEqual([[38, null], [39, 'stray_unheld']]);
+    expect(rowsAt(bc, 38).map((r) => r[1])).toEqual(['whole', 'partially_adapted']);
+    expect(at(two([[23, '82-85', { start: 82, end: 85 }], [24, '68-70, 85', { start: 85, end: 85 }]]), 24)).toEqual(expect.objectContaining({ wait: 'stray_unheld', why: '68 below ep 23\'s 85, named by no earlier position' }));
   });
   it('a later position\'s stray mention never holds the earlier list, and an earlier stray never waits as stray_unheld', () => {
     expect(waits(two([[1, '10-12', { start: 10, end: 12 }], [2, '13-15', { start: 13, end: 15 }], [3, '11, 16', { start: 16, end: 16 }]]))).toEqual([[1, null], [2, null], [3, null]]);
