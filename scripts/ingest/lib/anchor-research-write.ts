@@ -227,3 +227,107 @@ export async function applyResearchedPlan(o: { client: AnchorClient; plan: Resea
   }
   return { positions: written, changes: plan.changes };
 }
+
+// NOTE APPENDS AND CURATED DELETIONS (batch 26's follow-ups to wave 1, my rulings of 2026-12-16, call 47). Two shapes the
+// writer above has no path for, split the same way (a pure plan, a compare-and-set apply):
+// - A NOTE APPEND (planNoteAppends): a batch's words on a position's `note` or `continue_note` when nothing else of the
+//   row changes. The words go after ' | ', never over the stored words (apply-batch's trap: a whole-note write would drop
+//   earlier rulings' words and per-row markers). Each append names the words of the stored note it corrects (`untrue`):
+//   a stored note that no longer holds them refuses it (the words were reworded since they were read), as does a
+//   position with no row, an empty append, a second append to one field of one position, and a position whose anchor
+//   the same apply deletes (apply-batch's regenesis trap: a write to a deleted row lands nothing). A note that already
+//   holds the words stands, so a second run plans nothing.
+// - A CURATED DELETION (planAnchorDeletions): A6's deletion map, the answer to an A1 hit. It deletes only a row A1
+//   forbids (a filler row, by anchorsOnNoncanonRows, the census's own reading); a canon or mixed row is refused, since a
+//   deletion there is not A1's. An absent row stands. The apply deletes the row only while every column is as read.
+// Both applies match one row each by every column they hold to (a NULL by IS) and stop on the first that matches none.
+
+/** the note column a batch's words are appended to */
+export type NoteField = 'note' | 'continue_note';
+/** one append: `untrue` the stored words it corrects, `words` what it appends */
+export type NoteAppend = { series_id: string; episode: number; field: NoteField; untrue: string; words: string; why: string };
+export type StoredNotes = { series_id: string; episode: number; note: string | null; continue_note: string | null };
+export type NoteAppendPosition = { series_id: string; episode: number; field: NoteField; why: string; set: Record<string, string>; expect: Record<string, string | null> };
+export type NoteAppendPlan = { positions: NoteAppendPosition[]; standing: string[]; refused: string[]; hash: string };
+
+/** the appends' plan: pure. `deleting` names the positions (`series#episode`) the same apply deletes */
+export function planNoteAppends(stored: readonly StoredNotes[], appends: readonly NoteAppend[], deleting: ReadonlySet<string> = new Set()): NoteAppendPlan {
+  const rows = new Map(stored.map((r) => [key(r.series_id, r.episode), r]));
+  const positions: NoteAppendPosition[] = [], standing: string[] = [], refused: string[] = [];
+  const seen = new Set<string>();
+  const sorted = [...appends].sort((a, b) => a.series_id.localeCompare(b.series_id) || a.episode - b.episode || a.field.localeCompare(b.field));
+  for (const n of sorted) {
+    const at = `${n.series_id} ep ${n.episode} ${n.field}`;
+    const k = key(n.series_id, n.episode);
+    if (seen.has(`${k}#${n.field}`)) { refused.push(`${at}: appended to twice; one append a field`); continue; }
+    seen.add(`${k}#${n.field}`);
+    if (!n.words.trim() || !n.untrue.trim()) { refused.push(`${at}: an append names the words it corrects and the words it adds`); continue; }
+    if (deleting.has(k)) { refused.push(`${at}: the same apply deletes this position's anchor; an append there lands nothing`); continue; }
+    const r = rows.get(k);
+    if (!r) { refused.push(`${at}: no chapter_anchors position today`); continue; }
+    const now = r[n.field];
+    if (now != null && now.includes(n.words)) { standing.push(`${at}: already carries the words`); continue; }
+    if (now == null || !now.includes(n.untrue)) { refused.push(`${at}: the stored words do not hold ${q(n.untrue)} today; read the note again`); continue; }
+    positions.push({ series_id: n.series_id, episode: n.episode, field: n.field, why: n.why, set: { [n.field]: `${now} | ${n.words}` }, expect: { [n.field]: now } });
+  }
+  return { positions, standing, refused, hash: researchPlanHash(positions) };
+}
+
+/** one curated deletion: A6's answer to an A1 hit */
+export type AnchorDeletion = { series_id: string; episode: number; rule: 'A1'; why: string };
+/** the row as a deletion reads it: every column the apply holds it to */
+export type DeletableAnchor = StoredAnchor & { continue_chapter: number | null; continue_kind: string | null; continue_note: string | null; continue_source: string | null };
+export const DELETION_COLUMNS = ['chapter', 'start_chapter', 'chapters_adapted', 'volume', 'source', 'note', 'continue_chapter', 'continue_kind', 'continue_note', 'continue_source'] as const;
+export type DeletionPosition = { series_id: string; episode: number; type: string; why: string; expect: Record<string, unknown> };
+export type DeletionPlan = { positions: DeletionPosition[]; standing: string[]; refused: string[]; hash: string };
+
+/** the deletions' plan: pure */
+export function planAnchorDeletions(input: { anchors: readonly DeletableAnchor[]; types: ResearchInput['types'] }, deletions: readonly AnchorDeletion[]): DeletionPlan {
+  const rows = new Map(input.anchors.map((a) => [key(a.series_id, a.episode), a]));
+  const positions: DeletionPosition[] = [], standing: string[] = [], refused: string[] = [];
+  for (const d of [...deletions].sort((a, b) => a.series_id.localeCompare(b.series_id) || a.episode - b.episode)) {
+    const at = `${d.series_id} ep ${d.episode}`;
+    if (positions.some((p) => p.series_id === d.series_id && p.episode === d.episode)) { refused.push(`${at}: deleted twice`); continue; }
+    const a = rows.get(key(d.series_id, d.episode));
+    if (!a) { standing.push(`${at}: no anchor stands; nothing to delete`); continue; }
+    const hit = anchorsOnNoncanonRows([{ series_id: a.series_id, episode: a.episode, chapter: a.chapter, source: a.source }], input.types);
+    if (!hit.length) { refused.push(`${at}: the row is not typed filler; A1 does not forbid its anchor, so this is not A1's deletion`); continue; }
+    const expect = Object.fromEntries(DELETION_COLUMNS.map((c) => [c, a[c] ?? null]));
+    positions.push({ series_id: a.series_id, episode: a.episode, type: hit[0].rowType, why: d.why, expect });
+  }
+  return { positions, standing, refused, hash: researchPlanHash(positions.map((p) => ({ ...p, set: { deleted: true } }))) };
+}
+
+/** the part of a Supabase client the note and deletion applies use */
+export interface AnchorWriteClient {
+  from(table: 'chapter_anchors'): { update(set: Record<string, unknown>): Filtered<Record<string, unknown>>; delete(): Filtered<Record<string, unknown>> };
+}
+const oneRow = async (what: string, answer: Answer<Record<string, unknown>[]>, expectOf: Record<string, unknown>, done: number) => {
+  const { data, error } = await answer;
+  if (error) throw new Error(`${what}: ${error.message}; ${done} written before it`);
+  if (!data || data.length !== 1) throw new Error(`${what}: the row is not what the plan read (planned against ${JSON.stringify(expectOf)}). Nothing written there; ${done} written before it`);
+};
+
+/** the appends: one compare-and-set UPDATE a position, in plan order */
+export async function applyNoteAppends(o: { client: AnchorWriteClient; plan: NoteAppendPlan; log: (s: string) => void }): Promise<number> {
+  if (o.plan.refused.length) throw new Error(`${o.plan.refused.length} note appends refused: curate them and dry-run again. Nothing written`);
+  let done = 0;
+  for (const p of o.plan.positions) {
+    await oneRow(`${p.series_id} ep ${p.episode} ${p.field}`, casFilters(o.client.from('chapter_anchors').update(p.set), p).select('series_id, episode'), p.expect, done);
+    done++;
+    o.log(`  appended ${p.series_id} ep ${p.episode} ${p.field}`);
+  }
+  return done;
+}
+
+/** the deletions: one compare-and-set DELETE a position, in plan order */
+export async function applyAnchorDeletions(o: { client: AnchorWriteClient; plan: DeletionPlan; log: (s: string) => void }): Promise<number> {
+  if (o.plan.refused.length) throw new Error(`${o.plan.refused.length} deletions refused: curate them and dry-run again. Nothing deleted`);
+  let done = 0;
+  for (const p of o.plan.positions) {
+    await oneRow(`${p.series_id} ep ${p.episode} delete`, casFilters(o.client.from('chapter_anchors').delete(), p).select('series_id, episode'), p.expect, done);
+    done++;
+    o.log(`  deleted ${p.series_id} ep ${p.episode} (${p.type})`);
+  }
+  return done;
+}

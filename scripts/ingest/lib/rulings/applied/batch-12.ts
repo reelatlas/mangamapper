@@ -296,12 +296,21 @@ const continueEntry = ([sid, ep, cont, why]: ContinueRow): RulingEntry => {
   return e;
 };
 
-const annotationEntry = ([sid, eps, kind, chapters, note]: AnnotationRow): RulingEntry => ({
-  seriesId: sid, ruleId: 'A43',
-  value: { episodes: eps, kind, chapters, note: `${B}: ${note}` },
-  reason: note,
-  ruledBy: 'session', ruledOn: RULED_ON, cite: cite(sid),
-});
+// annotation entries a later ruling overtook, keyed sid#kind → the retire line, marked in place (AS_STORED_SWEEP's shape)
+const ANNOTATIONS_OVERTAKEN: Record<string, string> = {
+  'ajin-demi-human#graft': "OVERTAKEN in part — ep 12's graft narrowed to '22 (opening beat)' in batch 15 (2026-08-24); ep 13's chapters '22-24 + later-manga material' → '22-23 + later-manga material' 2026-12-16 (batch 26 follow-up A, Sean ruled, call 47; research/batch26/rulings-w1-followups.ts): ch 24 is ep 14's",
+};
+const annotationEntry = ([sid, eps, kind, chapters, note]: AnnotationRow): RulingEntry => {
+  const e: RulingEntry = {
+    seriesId: sid, ruleId: 'A43',
+    value: { episodes: eps, kind, chapters, note: `${B}: ${note}` },
+    reason: note,
+    ruledBy: 'session', ruledOn: RULED_ON, cite: cite(sid),
+  };
+  const later = ANNOTATIONS_OVERTAKEN[`${sid}#${kind}`];
+  if (later) e.retiresWhen = later;
+  return e;
+};
 
 const range = (a: number, b: number, t: string): Record<number, string> => Object.fromEntries(Array.from({ length: b - a + 1 }, (_, i) => [a + i, t]));
 

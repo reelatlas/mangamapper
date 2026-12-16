@@ -215,6 +215,14 @@ const ANNOTATIONS: AnnotationRow[] = [
   ['berserk', [22, 23], 'divergence', '57, 59-66, 69 skipped (vol 11 nearly whole)', 'Wyald/Black Dog Knights cut entirely; continuity resumes at 67'],
 ];
 
+// ---- entries a later ruling overtook, keyed `A:` (an anchor) or `C:` (a continue) + sid#ep → the retire line, marked
+// in place (batch 12's AS_STORED_SWEEP shape): the entry stays as the record of what this batch applied
+const BBB_B26 = 'OVERTAKEN 2026-12-16 (batch 26 follow-up B, Sean ruled, call 47; research/batch26/rulings-w1-followups.ts) — A1 decides: ep 12 is filler and carries no chapter anchor, so the S1 soft ceiling (START 1, END 14) and its continue 14 are deleted (A6); the continue is the walk\'s (C2)';
+const OVERTAKEN: Record<string, string> = {
+  'A:blood-blockade-battlefront#12': BBB_B26,
+  'C:blood-blockade-battlefront#12': BBB_B26,
+};
+
 // ---- entry builders
 const anchorEntry = ([sid, ep, ch, start, adapted, vol, note]: AnchorRow): RulingEntry => {
   const e: RulingEntry = {
@@ -226,6 +234,8 @@ const anchorEntry = ([sid, ep, ch, start, adapted, vol, note]: AnchorRow): Rulin
     ruledBy: 'session', ruledOn: RULED_ON, cite: cite(sid),
   };
   if (sid === 'boruto-naruto-next-generations' && ep === 293) e.supersedes = 'the bare boruto ep-293 → 67 anchor (pre-batch-11; no full record)';
+  const later = OVERTAKEN[`A:${sid}#${ep}`];
+  if (later) e.retiresWhen = later;
   return e;
 };
 
@@ -234,7 +244,10 @@ const continueEntry = ([sid, ep, cont, why]: ContinueRow): RulingEntry => {
   const end = anchor?.[2] ?? null;
   // continue = END (mid-chapter) → C1; continue below covered chapters (a skip note) → C3; else parity → C2
   const ruleId = end != null && cont === end ? 'C1' : end != null && cont < end ? 'C3' : 'C2';
-  return { seriesId: sid, ruleId, value: { episode: ep, continue_chapter: cont }, reason: why, ruledBy: 'session', ruledOn: RULED_ON, cite: cite(sid) };
+  const e: RulingEntry = { seriesId: sid, ruleId, value: { episode: ep, continue_chapter: cont }, reason: why, ruledBy: 'session', ruledOn: RULED_ON, cite: cite(sid) };
+  const later = OVERTAKEN[`C:${sid}#${ep}`];
+  if (later) e.retiresWhen = later;
+  return e;
 };
 
 const annotationEntry = ([sid, eps, kind, chapters, note]: AnnotationRow): RulingEntry => {

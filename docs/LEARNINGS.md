@@ -618,3 +618,11 @@ Tidied: 2026-12-16 at c478d348, since the last (fixed 36, for Sean 4, logged 2; 
 
 **Promoted:** `.claude/skills/apply-batch/SKILL.md` ▸ "Traps" (the writer and the note); `docs/architecture.md` ▸ `chapter_anchors` (the writer, `lib/sentence-shift.ts`).
 
+
+### 2026-12-16: A ruling's record named two rows where one had been narrowed since, and a deletion on a loose series moves no continue
+
+- Batch 26's follow-up A was ruled on the batch-12 entry `docs/rulings.md` shows for ajin-demi-human, a graft "22-24 + later-manga material" on episodes 12 and 13. Read from the database, episode 12's graft had been narrowed by batch 15 to "22 (opening beat)", and the batch-12 entry was never marked: the generated record still named both rows. Writing the ruled words on both would have widened episode 12 back over episode 13's chapters. The dry run puts episode 12 to me with its two options; the batch-12 entry is now marked overtaken in part (`lib/rulings/applied/batch-12.ts`, `ANNOTATIONS_OVERTAKEN`).
+- Blood Blockade Battlefront is ruled loose (`A40`), and `heal-coverage-continues.ts` skips a loose series, so the healer's dry run scoped to it walks nothing. The walk read through `lib/coverage.ts` puts no filler row in it, so taking out episode 12's anchor changes no continue: episode 24's post-series 31 is the walk's either way, and the series shows no continue point today or after (`assemble.ts`: no `latestKnown` on a loose series).
+- What I do now: a ruling's stored words are read from the rows themselves before a dry run proposes them, never from the generated record alone; and a note or an annotation's words are corrected through the lib's writers, appended after ' | ' and held to the words they correct (`lib/anchor-research-write.ts#planNoteAppends`, `lib/annotation-research-write.ts`).
+
+**Promoted:** `.claude/skills/apply-batch/SKILL.md` ▸ "Traps" (read the rows, not the record); `docs/architecture.md` ▸ `chapter_anchors` and `episode_annotations` (the two writers).
