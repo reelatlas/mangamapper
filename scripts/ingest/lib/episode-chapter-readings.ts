@@ -302,6 +302,42 @@ export function volumesWritten(s: string): Set<number> {
   return out;
 }
 
+/** a page, an episode or a volume marker, glued to nothing before it (no letter of any script, digit or underscore),
+ * directly before a number: `p.10`, `pp 3`, `eps 5`, `episodes 12`, `vols. 2`, `volume 4`, `vol-34`, `v1` */
+const MARKER = /(?<![\p{L}0-9_])(?:(?:pp?|pages?|eps?|episodes?|vols?|volumes?)\.?\s*|vol-|v)(?=\d)/giu;
+const NUMBER_AT = /^\d+(?:\.\d+)?/;
+/** what joins a marker's list: commas, semicolons, spaces, hyphens, en dashes, `~`, `&`, `and`, `to` */
+const LIST_JOIN = /^(?:\s*(?:[,;\-–~&]|(?:and|to)(?!\p{L}))\s*)+(?=\d)|^\s+(?=\d)/iu;
+/** a page marker after a number and a space: that number heads its own pages, a chapter (the converter's own rule) */
+const PAGES_NEXT = /^\s+(?:pp?|pages?)(?!\p{L})/iu;
+/** the numbers a marker governs (the fix round on 98fd501d, decision 2): the number right after a page, episode or
+ * volume marker, and every number that continues that marker's list, joined to the one before by commas, semicolons,
+ * spaces, hyphens, en dashes, `~`, `&`, `and` or `to`, until any other word or a closing parenthesis. A number of the
+ * list followed by a space and a page marker is a chapter heading its own pages and ends the list, as the converter
+ * reads it (`157 (p.18-20, 158 p.1-3)`). Each is never a row's chapter; where the converter's reading names it, the
+ * reading answers for it in left_out */
+export function governedNumbers(sentence: string): { from: number; to: number }[] {
+  const out: { from: number; to: number }[] = [];
+  for (const m of sentence.matchAll(MARKER)) {
+    let i = (m.index ?? 0) + m[0].length, first = true;
+    for (;;) {
+      const n = NUMBER_AT.exec(sentence.slice(i));
+      if (!n) break;
+      const to = i + n[0].length;
+      if (!first && PAGES_NEXT.test(sentence.slice(to))) break;
+      out.push({ from: i, to });
+      first = false;
+      const j = LIST_JOIN.exec(sentence.slice(to));
+      if (!j) break;
+      i = to + j[0].length;
+    }
+  }
+  return out;
+}
+/** each volume a volume word writes, where it stands */
+const volumePlaces = (sentence: string) =>
+  [...sentence.matchAll(VOLUME)].map((m) => ({ from: m.index ?? 0, to: (m.index ?? 0) + m[0].length, values: volumesWritten(m[0]) }));
+
 /** one thing the sentence names, where it stands (`from` its first character, `to` after its last), and every chapter
  * it names: a number names itself as written (`34.5` names 34.5, never 34); a span names its ends as written and every
  * whole number between (`10.5-12` names 10.5, 11 and 12, never 10) */
@@ -313,7 +349,7 @@ export type Naming = { from: number; to: number; values: number[]; text: string 
  * at the dash), its low end before its high. `could(c)`: some naming names c. `named`: every chapter some naming names,
  * each a row or left out with a why, so a number it names that is not a chapter (`last 5 pages`, `S1`) is answered.
  * `at(c)`: the namings that name c. `tooWide`: each span of more than SPAN_LIMIT whole numbers, in words */
-export type SentenceNames = { namings: Naming[]; could: (chapter: number) => boolean; named: number[]; at: (chapter: number) => Naming[]; tooWide: string[] };
+export type SentenceNames = { namings: Naming[]; could: (chapter: number) => boolean; named: number[]; at: (chapter: number) => Naming[]; forRows: (chapter: number) => Naming[]; tooWide: string[] };
 const WORDED_GAP = /^\s*\([^()]*\)[-–]$/;
 export function namesOf(sentence: string): SentenceNames {
   const { places } = chaptersNamedAnywhere(sentence);
@@ -338,7 +374,9 @@ export function namesOf(sentence: string): SentenceNames {
   });
   const of = new Map<number, Naming[]>();
   for (const n of namings) for (const v of new Set(n.values)) of.set(v, [...(of.get(v) ?? []), n]);
-  return { namings, could: (c) => of.has(c), named: [...of.keys()].sort((x, y) => x - y), at: (c) => of.get(c) ?? [], tooWide };
+  // `forRows(c)`: the namings of c a row may stand on: none that starts on a number a marker governs
+  const governed = new Set(governedNumbers(sentence).map((g) => g.from));
+  return { namings, could: (c) => of.has(c), named: [...of.keys()].sort((x, y) => x - y), at: (c) => of.get(c) ?? [], forRows: (c) => (of.get(c) ?? []).filter((n) => !governed.has(n.from)), tooWide };
 }
 /** the two sides of namesOf, as the tests and the first builds read them */
 export const couldName = (sentence: string): { could: (chapter: number) => boolean; named: number[] } => {
@@ -363,8 +401,8 @@ export function placesOf(sentence: string, stretch: string): { all: number[]; wh
 }
 /** a stretch of the sentence that cuts no number, at some place it stands */
 export const stretchOf = (sentence: string, stretch: string): boolean => placesOf(sentence, stretch).whole.length > 0;
-/** the starts, among `whole` (sorted), of a stretch `length` long that holds the naming whole */
-const holding = (whole: readonly number[], length: number, n: Naming): number[] => {
+/** the starts, among `whole` (sorted), of a stretch `length` long that holds the place whole */
+const holding = (whole: readonly number[], length: number, n: { from: number; to: number }): number[] => {
   const lo = n.to - length, hi = n.from;
   let a = 0, b = whole.length;
   while (a < b) { const m = (a + b) >> 1; if (whole[m] < lo) a = m + 1; else b = m; }
@@ -438,13 +476,16 @@ function rowFailures(row: unknown, n: number, list: PacketList, names: SentenceN
         out.push(Number.isInteger(c)
           ? `${me}: the sentence does not name chapter ${c}; a row holds only a chapter its words name (a page span names no chapter)`
           : `${me}: the sentence does not write ${c} out; a chapter that is not a whole number is only one the sentence writes`);
+      } else if (!names.forRows(c).length) {
+        out.push(`${me}: ${c} is a number the sentence gives after a page, episode or volume word (p., pp., ep, eps, vol, vols, v), or in the list that follows one: never a chapter; put it in left_out with a why that says what it is`);
       } else {
-        found = [...new Set(names.at(c).flatMap((x) => holding(whole, r.length, x)))].sort((a, b) => a - b);
+        // the place a row stands on is the naming's own start in the sentence (decision 1 of the fix round on 98fd501d)
+        found = [...new Set(names.forRows(c).filter((x) => holding(whole, r.length, x).length).map((x) => x.from))].sort((a, b) => a - b);
         if (!found.length) out.push(`${me}: read_from ${JSON.stringify(r)} does not name chapter ${c} where it stands in the sentence; it is the stretch that names the chapter, the number itself or a span that holds it (a page span names no chapter)`);
       }
     } else if (c === null && isInt(v)) {
       if (!volumesWritten(r).has(v)) out.push(`${me}: read_from ${JSON.stringify(r)} does not hold volume ${v} after a volume word; it is the stretch that writes the volume`);
-      else found = whole;
+      else found = volumePlaces(list.sentence).filter((p) => p.values.has(v) && holding(whole, r.length, p).length).map((p) => p.from);
     }
   }
   return { failures: out, at: found };
@@ -489,9 +530,10 @@ function listFailures(answer: Record<string, unknown>, list: PacketList): string
   // decision 5 of builder Y: a row counted in volumes answers for its volume only, never for a chapter the sentence names
   const missing = names.named.filter((c) => !rowChapters.has(c) && !leftChapters.has(c));
   if (missing.length) out.push(`the sentence names ${missing.join(', ')}, neither a row nor left out; make each a row, or put it in left_out with a why (a page count, a season, an episode: say so; a row counted in volumes answers for no chapter)`);
-  // the same chapter twice: only where the two rows differ in pages, extent, reshown, first_episode or work, or are
-  // read from different places of the sentence (decision 6 of builder Y: `40 (part), 38, 40 (end)`); each row of the
-  // same kind takes the first place of its read_from not taken already
+  // the same chapter twice: only where the two rows differ in pages, extent, reshown, first_episode or work, or stand on
+  // different places of the sentence (decision 6 of builder Y: `40 (part), 38, 40 (end)`): a place is the named
+  // number's own start, never where a read_from string starts (`10, 12` read from "12" and " 12" is one place); each
+  // row of the same kind takes the first place its read_from holds that is not taken already
   const taken = new Map<string, { row: number; at: Set<number> }>();
   rows.forEach((r, k) => {
     if (!isObj(r) || !(isNum(r.chapter) || r.chapter === null)) return;
@@ -609,15 +651,19 @@ export type ReadingRows = {
 /** five pages or fewer: the most a chapter's pages may come to for the lib to call it a few pages */
 export const FEW_PAGES = 5;
 /** decision 5 of 2026-12-16 (builder Y, decision 9): the extents of a list's rows once the lib has set `few_pages` from
- * the pages. A chapter (of its work) is a few pages when it is the first or the last chapter of its list and every
- * row of it carries both page ends, together FEW_PAGES pages or fewer. Only rows the reading wrote `partially_adapted`
- * and not re-shown become `few_pages`: a whole chapter whose pages say where it sits (decision 11), a shortened one, a
+ * the pages. A chapter (of its work) is a few pages when it is the first or the last chapter row of its list (a volume
+ * row at either end is skipped over) and every row of it carries both page ends, together FEW_PAGES pages or fewer.
+ * DECISION 5'S READING (builder Y, held by the fix round on 98fd501d): the rule applies only to rows the reading wrote
+ * `partially_adapted` and not re-shown. A whole chapter whose pages say where it sits (decision 11), a shortened one, a
  * moved scene and a re-shown scrap keep what their words give, and so does a chapter with any such row */
 export function extentsByPages(rows: readonly ReadingRow[]): EpisodeChapterExtent[] {
   const out = rows.map((r) => r.extent);
   if (!rows.length) return out;
   const unit = (r: ReadingRow) => (r.chapter === null ? null : JSON.stringify([r.work ?? null, r.chapter]));
-  for (const edge of new Set([unit(rows[0]), unit(rows[rows.length - 1])])) {
+  // the edge is the first and the last chapter row: a volume row at either end is skipped over (the fix round's decision 3)
+  const chapters = rows.filter((r) => r.chapter !== null);
+  if (!chapters.length) return out;
+  for (const edge of new Set([unit(chapters[0]), unit(chapters[chapters.length - 1])])) {
     if (edge === null) continue;
     const of = rows.flatMap((r, k) => (unit(r) === edge ? [k] : []));
     const scrap = of.every((k) => {

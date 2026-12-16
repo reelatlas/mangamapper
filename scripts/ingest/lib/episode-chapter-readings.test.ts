@@ -16,6 +16,7 @@ import {
   checkReading,
   couldName,
   extentsByPages,
+  governedNumbers,
   hasWords,
   manifestOf,
   namesOf,
@@ -583,6 +584,61 @@ describe('builder Y: the check on the places (decisions 3 to 9)', () => {
     rows[2].extent = 'few_pages';
     only(read(s, rows, [{ chapter: 5, why: 'a count of pages' }]), /row 3 \(chapter 60\): few_pages is not written on a row with pages; the lib decides it from the page count/);
     only(read('60 (p.3)', [P(60, '60 (p.3)', { extent: 'few_pages', pages_from: 3 })]), /few_pages is not written on a row with pages/);
+  });
+});
+
+describe('the fix round on 98fd501d: the check (decisions 1 to 3)', () => {
+  const only = (fs: string[], words: RegExp) => { expect(fs.length, fs.join(' | ')).toBe(1); expect(fs[0]).toMatch(words); };
+  const read = (s: string, rows: ReadingRow[], left_out: ReadingList['left_out'] = []) =>
+    failuresOf(packet([list(30, s)]), { series_id: 'wt', lists: [answer(30, s, rows, { left_out })] });
+  it('1: two rows of one chapter stand on different places only where the named place differs', () => {
+    for (const from of [' 12', '10, 12', '12']) only(read('10, 12', [row(10, '10'), row(12, '12'), row(12, from)]), /rows 2 and 3 are chapter 12 twice/);
+    expect(read('12, 10, 12', [row(12, '12, 10'), row(10, '10'), row(12, '10, 12')])).toEqual([]); // two places of 12
+    const v = (from: string) => row(null, from, { volume: 2 });
+    only(read('10, vol 2', [row(10, '10'), v('vol 2'), v(' vol 2')]), /rows 2 and 3 are volume 2 twice/);
+  });
+  it('2: the numbers a marker governs, the list after it too', () => {
+    const texts = (s: string) => governedNumbers(s).map((g) => s.slice(g.from, g.to));
+    expect(texts('10, vols 2, 3')).toEqual(['2', '3']);
+    expect(texts('157 (eps 5, 6)')).toEqual(['5', '6']);
+    expect(texts('30, episodes 12 and 13')).toEqual(['12', '13']);
+    expect(texts('157 (pp. 3 and 5)')).toEqual(['3', '5']);
+    expect(texts('12 (pages 5 to 9)')).toEqual(['5', '9']);
+    expect(texts('17 (p.1-2; 6-23)')).toEqual(['1', '2', '6', '23']);
+    expect(texts('12 (p.3 & 7 ~ 9), 14')).toEqual(['3', '7', '9']); // the closing parenthesis ends it
+    expect(texts('12 (p.3 of 18), 4')).toEqual(['3']); // another word ends it
+    expect(texts('157 (p.18-20, 158 p.1-3)')).toEqual(['18', '20', '1', '3']); // 158 heads its own pages
+    expect(texts('v1 ch 30, vol-34, ép 5, 7p 2')).toEqual(['1', '34']); // a marker glued to a letter or digit is none
+  });
+  it('2: a governed number is never a row\'s chapter; left out, it passes', () => {
+    const governed = /is a number the sentence gives after a page, episode or volume word .*: never a chapter; put it in left_out/;
+    const cases: [string, ReadingRow[], number][] = [
+      ['10, vols 2, 3', [row(10, '10')], 3],
+      ['157 (eps 5, 6)', [row(157, '157')], 6],
+      ['30, episodes 12 and 13', [row(30, '30')], 13],
+      ['157 (pp. 3 and 5)', [row(157, '157')], 5],
+      ['12 (pages 5 to 9)', [row(12, '12')], 9],
+      ['17 (p.1-2; 6-23)', [row(17, '17')], 10],
+    ];
+    for (const [s, rows, c] of cases) {
+      const named = couldName(s).named.filter((x) => x !== rows[0].chapter);
+      const left = named.map((x) => ({ chapter: x, why: 'a page, an episode or a volume number, not a chapter' }));
+      expect(read(s, rows, left), s).toEqual([]);
+      const as = row(c, s);
+      const fs = read(s, [...rows, as], left.filter((x) => x.chapter !== c));
+      expect(fs.length, `${s}: ${fs.join(' | ')}`).toBe(1);
+      expect(fs[0], s).toMatch(governed);
+    }
+    expect(read('157 (p.18-20, 158 p.1-3)', [row(157, '157', { extent: 'partially_adapted', pages_from: 18, pages_to: 20 }), row(158, '158 p.1-3', { extent: 'partially_adapted', pages_from: 1, pages_to: 3 })])).toEqual([]);
+    // a number governed in one place and written as a chapter in another stands on the chapter
+    expect(read('5 (ep 3), 3', [row(5, '5'), row(3, '3')], [])).toEqual([]);
+  });
+  it('3: the page rule\'s edge is the first and the last chapter row; a volume row at an end is skipped over', () => {
+    const pg = (c: number) => row(c, String(c), { extent: 'partially_adapted', pages_from: 1, pages_to: 3 });
+    const vol = row(null, 'vol 2', { volume: 2 });
+    expect(extentsByPages([vol, pg(14), row(15, '15')])).toEqual(['whole', 'few_pages', 'whole']);
+    expect(extentsByPages([row(15, '15'), pg(16), vol])).toEqual(['whole', 'few_pages', 'whole']);
+    expect(extentsByPages([vol])).toEqual(['whole']);
   });
 });
 
