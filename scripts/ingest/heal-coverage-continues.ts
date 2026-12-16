@@ -6,7 +6,7 @@
 //   - a HEALER row (continue_source 'healer', or null with a value, or no continue): written when the walk stores a
 //     value (kind open / walk / post_series, or an END + 1 whose row carries a note, stored as walk) and the stored row
 //     differs; CLEARED when the walk stores nothing (END + 1, nothing to note: the display derives it) and a healer
-//     value stands. Value, kind, the ruled note. A stored 'hole' (retired 2026-12-13, C6) is re-derived whole.
+//     value stands, an END + 1 [walk] too (lib/coverage.ts#healerRowSettled, 2026-12-16). Value, kind, the ruled note. A stored 'hole' (retired 2026-12-13, C6) is re-derived whole.
 //   - a CURATED row (continue_source 'manual' — an apply / ruling — or 'source') is never overwritten (C7): the audit
 //     lists a disagreement (continue_offwalk_curated) for Sean; the healer only migrates a stale KIND vocabulary
 //     ('parity' / 'unseen' / 'hole', or none) where the VALUE already agrees with the walk.
@@ -16,7 +16,7 @@
 import { db, selectAll, DRY_RUN } from './lib/db';
 import { seriesHasInstrument, sourceKindOf } from './lib/rulings/source-kinds';
 import { ANCHOR_SUPPRESSED } from './lib/rulings/anchor-suppressed';
-import { buildCoverage, continueAgrees, continueValueAgrees, kindFor, walkContinue, type CoverageAnchor, type CoverageAnnotation } from './lib/coverage';
+import { buildCoverage, continueValueAgrees, healerRowSettled, kindFor, walkContinue, type CoverageAnchor, type CoverageAnnotation } from './lib/coverage';
 import { isCuratedContinue, UNWRITTEN_CONTINUE_KINDS } from './lib/continues'; // the kinds a curated row may carry that the healer brings to the walk's own where the value agrees (C6)
 
 const DRY = DRY_RUN;
@@ -53,7 +53,7 @@ async function main() {
         } else if (!continueValueAgrees(row, w)) curatedOff++;
         continue;
       }
-      if (continueAgrees(row, w) && (!w.stored || (row.continue_note ?? '') === w.note)) continue;
+      if (healerRowSettled(row, w)) continue; // C2 / C7: where the walk stores nothing, no healer value stands (lib/coverage.ts)
       if (!w.stored) {
         if (row.continue_chapter == null) continue;
         lines.push(`  ep${row.episode}: healer continue ${row.continue_chapter} [${row.continue_kind ?? 'no kind'}] ${quote(row.continue_note)} CLEARED — the walk says END + 1 = ${Math.floor(w.end) + 1} with nothing to note (derived)`);

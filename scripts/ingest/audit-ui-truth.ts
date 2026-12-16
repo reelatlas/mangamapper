@@ -29,8 +29,8 @@ import { orphanRecords } from './lib/row-presence';
 import { STANDING_ANNOTATIONS } from './lib/rulings/standing-annotations';
 import { AIR_DATE_OVERRIDES } from './lib/rulings/air-dates';
 import { EPISODE_TITLE_OVERRIDES } from './lib/rulings/episode-titles';
-import { continueUnprovenanced, curatedOverwritten, isCuratedContinue } from './lib/continues';
-import { buildCoverage, continueAgrees, continueValueAgrees, curatedStandsByRuling, walkContinue, type CoverageAnchor, type CoverageAnnotation } from './lib/coverage';
+import { continueUnprovenanced, curatedOverwritten, displayTotal, isCuratedContinue } from './lib/continues';
+import { buildCoverage, curatedListedOffWalk, healerRowSettled, walkContinue, type CoverageAnchor, type CoverageAnnotation } from './lib/coverage';
 import { sourceKindOf } from './lib/rulings/source-kinds';
 import { isDerivationWriter } from './lib/episode-chapters';
 import { MU_PIN_WITHHELD_NOTE } from './lib/mu-frontier';
@@ -775,11 +775,11 @@ async function main() {
           const curated = isCuratedContinue(row) || row.continue_source === 'source';
           if (curated) {
             const notes: string[] = [];
-            if (!continueValueAgrees(row, w) && !curatedStandsByRuling(row, w, index, ruledContinue(sid, row.episode))) notes.push(`the walk says ${w.value} [${w.kind}]${w.stored ? '' : ' (END + 1, nothing stored)'}`);
+            if (curatedListedOffWalk(row, w, index, ruledContinue(sid, row.episode))) notes.push(`the walk says ${w.value} [${w.kind}]${w.stored ? '' : ' (END + 1, nothing stored)'}`);
             if (notes.length) classes.continue_offwalk_curated.push(`${sid}: ep ${row.episode}→ch${row.chapter} curated continue ${row.continue_chapter} [${row.continue_kind ?? 'no kind'}] — ${notes.join('; ')} — ${w.note.slice(0, 140)}`);
             continue;
           }
-          if (continueAgrees(row, w) && (!w.stored || (row.continue_note ?? '') === w.note)) continue;
+          if (healerRowSettled(row, w)) continue; // the healer's own test (lib/coverage.ts)
           classes.continue_offwalk_healer.push(`${sid}: ep ${row.episode}→ch${row.chapter} ${row.continue_chapter == null ? 'no continue' : `healer continue ${row.continue_chapter} [${row.continue_kind ?? 'no kind'}]`} but the walk says ${w.stored ? `${w.value} [${w.kind}]` : 'END + 1 (nothing stored)'} — run heal-coverage-continues`);
         }
       }
@@ -807,10 +807,7 @@ async function main() {
     // mirrored by applyMuFrontier's count→number conversion): for finished
     // manga the position row's denominator is MU's last chapter NUMBER when
     // AniList's COUNT sits just above it. Coverage must live in that space.
-    const displayTotalOf = new Map(series.map((s: any) => {
-      const t = s.total_chapters, l = s.latest_known_chapters;
-      return [s.id, t != null && l != null && l < t && l >= t * 0.8 ? l : t] as const;
-    }));
+    const displayTotalOf = new Map(series.map((s: any) => [s.id, displayTotal(s.total_chapters, s.latest_known_chapters)] as const)); // lib/continues.ts
     const looseAll = new Set(series.filter((s: any) => s.mapping_mode === 'loose').map((s: any) => s.id));
     // A1 outcome check (Sean's A1 ruling, MHA ep 104; writer-side D1 gate
     // 2026-08-24): filler/anime-only rows never take anchors. applyMuFrontier

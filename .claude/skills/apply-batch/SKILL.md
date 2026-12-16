@@ -72,7 +72,13 @@ line after it. Never point Sean at the file for the baseline.**
    only through `lib/continues.ts#writeCuratedContinue` (`C7`) with a kind
    from `open | walk | post_series` (`hole` retired 2026-12-13, `C6`) and the walk's own note prepended
    — a curated value that merely restates the walk is dead weight, and one
-   that disagrees with it lands in `continue_offwalk_curated` for Sean.
+   that disagrees with it lands in `continue_offwalk_curated` for Sean. A curated continue
+   RULED wrong goes through `lib/continues.ts#planContinueRulings` (batch 26 wave 5,
+   2026-12-16): where the ruled value is the walk's, the row is RELEASED to the
+   healer (`continue_source` → healer, nothing else; the heal after the apply writes
+   it, and `continue_offwalk_healer` lists it until then); elsewhere it stays
+   curated at the ruled value, held to the row as read, and goes into
+   `lib/rulings/curated-continues.ts` so the census reads the disagreement as ruled.
 3. **Dry run** — the batch's own apply script, `research/batchNN/apply-*.ts --dry-run` (the runbook: there is no `apply-research-batch-N.ts` any more; those are in `history/`). Read the output as
    a proposal. Every line is a change you are authorising.
 4. **Apply.** The script is idempotent and file-driven; re-running as later

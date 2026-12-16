@@ -1,0 +1,112 @@
+[batch26 apply-w5-continues] 6 rulings (rulings-w5-continues.ts) on 3 series — DRY RUN, nothing written
+  no screen reads a stored continue today: src/data/catalog/supabaseSource.ts selects episode, volume, chapter, start_chapter;
+  src/data/catalog/assemble.ts derives a series' continue as its latest known chapter + 1; docs/labels.md: "no screen reads them yet";
+  outside scripts/ only refresh-afg's bundle (lib/anchors.ts, C7) carries the four columns over a rebuild; no view or RPC reads them
+
+[1] dragon-ball-z-kai ep 118 · RELEASE to the walk [stored type mixed]
+  stored sentence:  "453 (p.6-end), 454 (p.1-2)", START 453, END 453
+  stored continue:  453 [open] source manual
+  stored note:      "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 453 — ch 453 is left open here; already seen here: ch 454 — skip on arrival; the anime skips ahead: ep 119 opens at ch 454 | was 454 [parity]: "
+  ruled:            454 (was 453)
+  the apply writes: continue_source "manual" -> "healer" (value, kind and note as read)
+  held to:          chapters_adapted, start_chapter, chapter, continue_chapter, continue_kind, continue_note, continue_source as read
+  after the apply:  453 [open] source healer, note "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 453 — ch 453 is left open here; already seen here: ch 454 — skip on arrival; the anime skips ahead: ep 119 opens at ch 454 | was 454 [parity]: "
+  listed between:   continue_offwalk_healer (healer continue 453 [open]; the walk says END + 1 (nothing stored)): until the healer's next run
+  the hash binds:   the walk's value, kind, stored, note as planned
+  the next heal:    writes nothing stored (chapter, kind, note, source all null)
+  listed after it:  by no continue class
+  the walk today:   454 [default] (END + 1, nothing stored: the display derives it), note ""
+  not (b):          kept curated it would store 454 [walk] source manual, a curated value that restates the walk (C5: the apply writes a curated continue only for page-level facts the walk cannot see)
+  why: my ruling of 2026-12-16 (call 57): the sentence holds "453 (p.6-end), 454 (p.1-2)", and ep 117 holds "453 (p.1-6)": ch 453's closing share is here, so 453 is finished and the book opens at 454 (END 453 + 1, which the display derives; 454's two pages are a sliver, A47)
+  plan: RELEASE
+
+[2] dragon-ball-z-kai ep 119 · RELEASE to the walk [stored type mixed]
+  stored sentence:  "452 (p.1-3), 454 (p.3-end), 455 (p.1-5)", START 454, END 454
+  stored continue:  454 [open] source manual
+  stored note:      "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 454 — ch 454 is left open here; already seen here: ch 455 — skip on arrival; the anime skips ahead: ep 120 opens at ch 455 | was 455 [parity]: "
+  ruled:            455 (was 454)
+  the apply writes: continue_source "manual" -> "healer" (value, kind and note as read)
+  held to:          chapters_adapted, start_chapter, chapter, continue_chapter, continue_kind, continue_note, continue_source as read
+  after the apply:  454 [open] source healer, note "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 454 — ch 454 is left open here; already seen here: ch 455 — skip on arrival; the anime skips ahead: ep 120 opens at ch 455 | was 455 [parity]: "
+  listed between:   continue_offwalk_healer (healer continue 454 [open]; the walk says 455 [default]): until the healer's next run
+  the hash binds:   the walk's value, kind, stored, note as planned
+  the next heal:    writes 455 [walk] source healer, note "Skips ch 453, previously adapted in ep 117, 118"
+  listed after it:  by no continue class
+  the walk today:   455 [default], note "Skips ch 453, previously adapted in ep 117, 118"
+  not (b):          kept curated it would store 455 [walk] source manual, a curated value that restates the walk (C5: the apply writes a curated continue only for page-level facts the walk cannot see)
+  why: my ruling of 2026-12-16 (call 57): the sentence holds "454 (p.3-end), 455 (p.1-5)": ch 454's closing share is here, so the book opens at 455
+  plan: RELEASE
+
+[3] dragon-ball-z-kai ep 136 · RELEASE to the walk [stored type mixed]
+  stored sentence:  "477 (p.5-end), 478 (p.1-3)", START 477, END 477
+  stored continue:  477 [open] source manual
+  stored note:      "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 477 — ch 477 is left open here; already seen here: ch 478 — skip on arrival; the anime skips ahead: ep 137 opens at ch 478 | was 478 [parity]: "
+  ruled:            478 (was 477)
+  the apply writes: continue_source "manual" -> "healer" (value, kind and note as read)
+  held to:          chapters_adapted, start_chapter, chapter, continue_chapter, continue_kind, continue_note, continue_source as read
+  after the apply:  477 [open] source healer, note "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 477 — ch 477 is left open here; already seen here: ch 478 — skip on arrival; the anime skips ahead: ep 137 opens at ch 478 | was 478 [parity]: "
+  listed between:   continue_offwalk_healer (healer continue 477 [open]; the walk says END + 1 (nothing stored)): until the healer's next run
+  the hash binds:   the walk's value, kind, stored, note as planned
+  the next heal:    writes nothing stored (chapter, kind, note, source all null)
+  listed after it:  by no continue class
+  the walk today:   478 [default] (END + 1, nothing stored: the display derives it), note ""
+  not (b):          kept curated it would store 478 [walk] source manual, a curated value that restates the walk (C5: the apply writes a curated continue only for page-level facts the walk cannot see)
+  why: my ruling of 2026-12-16 (call 57): the sentence holds "477 (p.5-end), 478 (p.1-3)": ch 477's closing share is here, so the book opens at 478
+  plan: RELEASE
+
+[4] dragon-ball-z-kai ep 156 · RELEASE to the walk [stored type mixed]
+  stored sentence:  "507 (p.6-end), 508 (p.1-3,5)", START 507, END 507
+  stored continue:  507 [open] source manual
+  stored note:      "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 507 — ch 507 is left open here; already seen here: ch 508 — skip on arrival; the anime skips ahead: ep 157 opens at ch 508 | was 508 [parity]: "
+  ruled:            508 (was 507)
+  the apply writes: continue_source "manual" -> "healer" (value, kind and note as read)
+  held to:          chapters_adapted, start_chapter, chapter, continue_chapter, continue_kind, continue_note, continue_source as read
+  after the apply:  507 [open] source healer, note "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 507 — ch 507 is left open here; already seen here: ch 508 — skip on arrival; the anime skips ahead: ep 157 opens at ch 508 | was 508 [parity]: "
+  listed between:   continue_offwalk_healer (healer continue 507 [open]; the walk says END + 1 (nothing stored)): until the healer's next run
+  the hash binds:   the walk's value, kind, stored, note as planned
+  the next heal:    writes nothing stored (chapter, kind, note, source all null)
+  listed after it:  by no continue class
+  the walk today:   508 [default] (END + 1, nothing stored: the display derives it), note ""
+  not (b):          kept curated it would store 508 [walk] source manual, a curated value that restates the walk (C5: the apply writes a curated continue only for page-level facts the walk cannot see)
+  why: my ruling of 2026-12-16 (call 57): the sentence holds "507 (p.6-end), 508 (p.1-3,5)": ch 507's closing share is here, so the book opens at 508
+  plan: RELEASE
+
+[5] hunter-x-hunter ep 79 · RELEASE to the walk [stored type canon]
+  stored sentence:  "140, 141, 142 (part), 144 (part), 145 (part)", START 140, END 145
+  stored continue:  146 [walk] source manual
+  stored note:      "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): Skips ch 143, not adapted until ep 80 | was 143 [hole]: CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 143 — this episode skipped ch 143 (unread) — ep 80 adapts it; already seen here: ch 144-145 — skip on arrival | was 142 [parity]: research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): Resume IN ch 142 (C1 — ep 79 stops mid-chapter on Genthru announcing the bombs; ep 80 opens on the same chapter's last pages). C3 caveat: ep 79 already showed Bisky's training from ch 144-145 and Razor expelling the Troupe (144 tail-145) ahead of this point, so those pages will re-read; ch 143 and ch 144's 'Release' massacre are still unseen and are covered by ep 80."
+  ruled:            145 (was 146)
+  the apply writes: continue_source "manual" -> "healer" (value, kind and note as read)
+  held to:          chapters_adapted, start_chapter, chapter, continue_chapter, continue_kind, continue_note, continue_source as read
+  after the apply:  146 [walk] source healer, note "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): Skips ch 143, not adapted until ep 80 | was 143 [hole]: CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 143 — this episode skipped ch 143 (unread) — ep 80 adapts it; already seen here: ch 144-145 — skip on arrival | was 142 [parity]: research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): Resume IN ch 142 (C1 — ep 79 stops mid-chapter on Genthru announcing the bombs; ep 80 opens on the same chapter's last pages). C3 caveat: ep 79 already showed Bisky's training from ch 144-145 and Razor expelling the Troupe (144 tail-145) ahead of this point, so those pages will re-read; ch 143 and ch 144's 'Release' massacre are still unseen and are covered by ep 80."
+  listed between:   continue_offwalk_healer (healer continue 146 [walk]; the walk says 145 [open]): until the healer's next run
+  the hash binds:   the walk's value, kind, stored, note as planned
+  the next heal:    writes 145 [open] source healer, note "Skips ch 143, not adapted until ep 80 · Ch 145 partially adapted"
+  listed after it:  by no continue class
+  the walk today:   145 [open], note "Skips ch 143, not adapted until ep 80 · Ch 145 partially adapted"
+  not (b):          kept curated it would store 145 [open] source manual, a curated value that restates the walk (C5: the apply writes a curated continue only for page-level facts the walk cannot see)
+  why: my ruling of 2026-12-16 (call 57): the episode holds "145 (part)" and ep 80 "145 (tail)": ch 145 is still open after ep 79, so the book opens at 145 (C1), not 146
+  plan: RELEASE
+
+[6] naruto-shippuden ep 154 · CURATED continue [stored type canon]
+  stored sentence:  "407 (the decryption), 408 (Naruto/Fukasaku half only; Taka's Kumo interrogation was adapted in ep 142), 409 (reverse-summoned to Mount Myoboku; 'you'd have to die first')", START 407, END 409
+  stored continue:  409 [open] source manual
+  stored note:      "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 409 — ch 409 is left open here; the anime skips ahead: ep 155 opens at ch 410 | was 415 [parity]: C5 (Sean 2026-09-04, back-jump exit): chs 410-415 already adapted by earlier episodes (eps 142-143) — not a skip."
+  ruled:            410 [walk] (was 409)
+  the apply writes: continue_chapter "409" -> "410"; continue_kind "open" -> "walk"; continue_note "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 409 — ch 409 is left open here; the anime skips ahead: ep 155 opens at ch 410 | was 415 [parity]: C5 (Sean 2026-09-04, back-jump exit): chs 410-415 already adapted by earlier episodes (eps 142-143) — not a skip." -> "CURATED (batch 26 wave 5, 2026-12-16, Sean ruled, call 57): open the book at ch 410. Ch 409 is whole in this episode. Ch 410 is not finished before ep 155: ep 142's '410-411' is the Taka half, and ep 155 holds 410's Naruto half (its sentence: the Taka halves were adapted in eps 142-143). The walk cannot see this: it reads the worded spans of eps 142 and 143 as whole and steps over ch 410-415 to 416. Ruled in lib/rulings/curated-continues.ts until RM78 step 4 reads those words; then it is released to the walk." (continue_source stays "manual")
+  held to:          chapters_adapted, start_chapter, chapter, continue_chapter, continue_kind, continue_note, continue_source as read
+  after the apply:  410 [walk] source manual, note "CURATED (batch 26 wave 5, 2026-12-16, Sean ruled, call 57): open the book at ch 410. Ch 409 is whole in this episode. Ch 410 is not finished before ep 155: ep 142's '410-411' is the Taka half, and ep 155 holds 410's Naruto half (its sentence: the Taka halves were adapted in eps 142-143). The walk cannot see this: it reads the worded spans of eps 142 and 143 as whole and steps over ch 410-415 to 416. Ruled in lib/rulings/curated-continues.ts until RM78 step 4 reads those words; then it is released to the walk."
+  listed between:   by no continue class
+  the hash binds:   the walk's value as planned
+  the next heal:    leaves it (curated, C7)
+  listed after it:  by no continue class
+  the walk today:   416 [walk], note "Ch 410-415 previously adapted in ep 142, 143"
+  why: my ruling of 2026-12-16 (call 57): chapter 409 is whole in this episode and 410's Naruto half airs in ep 155, so the book opens at 410. The walk says 416 here, which is wrong: it reads the worded spans of eps 142 and 143 as whole (a known gap left for RM78 step 4), so this one is set by hand, recorded in lib/rulings/curated-continues.ts so the census reads it as ruled, and released when RM78 step 4 makes the walk say 410
+  plan: CURATE
+
+[batch26 apply-w5-continues] 6 changes: releases 5, curated continues 1; 0 already standing; 0 refused
+  plan cafa62991752
+  continue_offwalk_curated over the catalog: 13 today, 7 after the apply, 7 after the heal
+    after the heal: hajime-no-ippo-the-fighting 127, naruto-shippuden 120, naruto-shippuden 199, naruto-shippuden 211, naruto-shippuden 213, naruto-shippuden 243, naruto-shippuden 302
+
+To write them, on my ruling only, then the heal (npm run heal): npx tsx --env-file=.env.ingest scripts/ingest/research/batch26/apply-w5-continues.ts --apply --expect-changes 6 --expect-plan cafa62991752

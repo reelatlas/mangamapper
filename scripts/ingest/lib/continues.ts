@@ -12,8 +12,13 @@
 //   source — afg-continua's parsed continue-from (re-derived by the source)
 // Pure predicates here; the DB write helper is what every apply uses so the
 // marker can never be forgotten (P2).
+import { createHash } from 'node:crypto';
 import { isParallelSeries } from './rulings/source-relations';
-import type { StoredContinueKind } from './coverage';
+import { ANCHOR_SUPPRESSED } from './rulings/anchor-suppressed';
+import { seriesHasInstrument, sourceKindOf } from './rulings/source-kinds';
+import { buildCoverage, curatedListedOffWalk, healerRowSettled, kindFor, STORED_CONTINUE_KINDS, walkContinue, type CoverageAnchor, type CoverageAnnotation, type CoverageIndex, type StoredContinueKind, type WalkResult } from './coverage';
+import { ruledContinue } from './rulings/curated-continues';
+import { casFilters, type AnchorWriteClient, type Reader } from './anchor-research-write';
 
 export type ContinueSource = 'manual' | 'healer' | 'source';
 
@@ -66,4 +71,229 @@ export async function writeCuratedContinue(seriesId: string, episode: number, c:
   const { db } = await import('./db'); // lazy: the predicates above stay pure
   const { error } = await db.from('chapter_anchors').update({ continue_chapter: c.chapter, continue_kind: c.kind, continue_note: c.note.slice(0, 600), continue_source: 'manual' }).eq('series_id', seriesId).eq('episode', episode);
   if (error) throw new Error(`continue ${seriesId} ep${episode}: ${error.message}`);
+}
+
+// CONTINUE RULINGS (batch 26 wave 5, my ruling of 2026-12-16, call 57; P2): a curated continue ruled wrong is answered
+// one of two ways, and what decides between them is here, where a test reaches it, never in a batch's script.
+// - A RELEASE (C5: "the healer derives the value; the apply writes a curated continue only where the verdict carries
+//   page-level facts the walk cannot see"): where the ruled value IS the walk's value today, the row stops being
+//   curated. The release writes one column, continue_source 'manual' → 'healer', and nothing else: the healer owns
+//   continues and the apply writes facts (apply-batch's trap), so the value, kind and note stay as read until the
+//   coverage healer's next run, which writes what lib/coverage.ts#healerRowSettled and healerContinueFor say: the walk's
+//   value, kind and ruled note, or all four cleared where the walk stores nothing (C2: END + 1 "is derived by the display
+//   and stored only where the row carries a note"). Between the two the row is a healer row off the walk, which
+//   continue_offwalk_healer lists ("run heal-coverage-continues"), apply-batch's step 6; it is never listed by
+//   continue_source_without_kind (its kind stays), continue_provenance_missing (its source is set) or ruling_violation
+//   (curatedOverwritten reads manual rows only). Refused: a ruled value the walk does not derive (that is a curated
+//   continue, below), a row the healer does not walk (a loose series, A40, or one whose mapping_mode is empty, which the
+//   healer's `<> 'loose'` read leaves out; no instrument, T25; not an anchored canon or mixed row: a release would leave
+//   it to no one), a row whose stored kind is empty (it would list under continue_source_without_kind), and an
+//   afg-continua row (continue_source 'source', its source's, C7). A row no longer curated stands.
+// - A CURATED CONTINUE (C7) where the ruled value disagrees with the walk on purpose: value, kind, note and 'manual',
+//   as writeCuratedContinue writes them, with its checks (A46 on a parallel series; a retired kind, C6), and more: the
+//   value is a whole chapter number (no fraction, NaN or Infinity: a continue is a chapter the book opens at) and never
+//   more than one past the display total (C5: "may sit exactly one chapter past the display total and never further");
+//   the kind is a stored word of the labels registry (STORED_CONTINUE_KINDS; docs/labels.md ▸ Continue point) and fits
+//   the value (open is the END itself, C1; walk and post_series lie past it; nothing sits below the END, C2), and
+//   post_series only on the row the walk marks the finale (C6: "the finale"); the note is required (C6: a curated one
+//   stands for the facts its note carries), at most CONTINUE_NOTE_MAX characters (refused by name, never cut: the words
+//   written are the words ruled), never opens with a healer prefix (curatedOverwritten would read it as overwritten,
+//   apply-batch's trap) and is not the walk's own note; and a value the walk derives today is refused (a curated value
+//   that merely restates the walk is dead weight: release it). A row already holding the ruled value, kind, note and
+//   'manual' stands, before its `was` is read, so a second run of the same map plans nothing.
+// Both are held to the row as read: the plan names every column the ruling rests on (the sentence, START, END and the
+// continue's chapter, kind, note and source), the apply's one UPDATE a position holds them all in its WHERE
+// (anchor-research-write.ts#casFilters, a NULL by IS), so a row changed since the dry run matches nothing and the run
+// stops. What a ruling rests on outside its row, the walk (which reads the neighbors' sentences), is bound into the plan's
+// hash: a release's whole answer (value, kind, note, stored or not), a curated continue's value. The apply re-reads the
+// rows and re-plans before it writes (the batch script), so a neighbor's sentence that moved the walk since the dry run
+// moves the hash and the apply refuses. Each ruling names the curated value it read (`was`): a stored value that is not
+// it refuses the ruling. The plan says, for each position, what the row holds after the apply, what the healer writes
+// on its next run, and which of the census classes above list it in between and after.
+export type ContinueRulingRow = {
+  series_id: string; episode: number; chapter: number; start_chapter: number | null; chapters_adapted: string | null;
+  continue_chapter: number | null; continue_kind: string | null; continue_note: string | null; continue_source: string | null;
+};
+/** the columns a continue ruling is held to: the sentence, START and END its reason rests on, and the continue as read */
+export const CONTINUE_RULING_COLUMNS = ['chapters_adapted', 'start_chapter', 'chapter', 'continue_chapter', 'continue_kind', 'continue_note', 'continue_source'] as const;
+/** the longest continue_note a writer stores (writeCuratedContinue cuts there; a ruling is refused past it) */
+export const CONTINUE_NOTE_MAX = 600;
+/** the row stops being curated: the ruled value is the walk's */
+export type ContinueRelease = { action: 'release'; series_id: string; episode: number; was: number; ruled: number; why: string };
+/** a curated continue at a value the walk does not derive */
+export type ContinueCurate = { action: 'curate'; series_id: string; episode: number; was: number | null; chapter: number; kind: StoredContinueKind; note: string; why: string };
+export type ContinueRuling = ContinueRelease | ContinueCurate;
+/** what the coverage healer writes on a non-curated row for its walk (heal-coverage-continues.ts: the write, or the clear
+ * where the walk stores nothing) */
+export type HealerContinue = { continue_chapter: number | null; continue_kind: StoredContinueKind | null; continue_note: string | null; continue_source: 'healer' | null };
+export const healerContinueFor = (w: WalkResult): HealerContinue =>
+  w.stored ? { continue_chapter: w.value, continue_kind: kindFor(w), continue_note: w.note || null, continue_source: 'healer' } : { continue_chapter: null, continue_kind: null, continue_note: null, continue_source: null };
+/** the DISPLAY total by the same-edition band (assemble.ts totalChapters; the audit's anchor_beyond_display_total): MU's
+ * last chapter NUMBER where AniList's COUNT sits just above it, else the count */
+export const displayTotal = (total: number | null | undefined, latestKnown: number | null | undefined): number | null =>
+  total != null && latestKnown != null && latestKnown < total && latestKnown >= total * 0.8 ? latestKnown : (total ?? null);
+/** the walk as the plan prints it */
+export type WalkToday = Pick<WalkResult, 'value' | 'kind' | 'stored' | 'note'>;
+type ContinueCols = { continue_chapter: number | null; continue_kind: string | null; continue_note: string | null; continue_source: string | null };
+export type ContinueRulingPosition = {
+  action: ContinueRuling['action']; series_id: string; episode: number; why: string;
+  set: Record<string, unknown>; expect: Record<string, unknown>;
+  /** what of the walk the position rests on, bound into the hash */
+  walkBound: Partial<WalkToday>;
+  /** the row's continue after the apply */
+  after: ContinueCols;
+  /** what the healer's next run writes: null when it leaves the row (a curated one, or a released row already the walk's) */
+  afterHeal: HealerContinue | null;
+  /** the census classes that list the row between the apply and the healer's next run, and after it */
+  between: string[]; listedAfterHeal: string[];
+  walk: WalkToday;
+};
+export type ContinueRulingPlan = { positions: ContinueRulingPosition[]; standing: string[]; refused: string[]; changes: number; hash: string };
+export type ContinueRulingInput = {
+  rows: readonly ContinueRulingRow[]; walks: ReadonlyMap<string, WalkResult>;
+  /** each walked series' index, for the audit's own reading of a curated row (curatedStandsByRuling's finale clause) */
+  indexes?: ReadonlyMap<string, CoverageIndex>;
+  /** each series' display total (displayTotal); a series absent is not bounded */
+  totals?: ReadonlyMap<string, number | null>;
+  types?: readonly { series_id: string; number: number; type: string | null }[];
+  /** the curated continues ruled in (lib/rulings/curated-continues.ts), unless a test hands another */
+  ruled?: (seriesId: string, episode: number) => { chapter: number } | undefined;
+};
+
+const rkey = (sid: string, ep: number) => `${sid}#${ep}`;
+const rq = (v: unknown) => (v == null ? 'null' : JSON.stringify(String(v)));
+const asCoverage = (r: { episode: number }, c: ContinueCols): CoverageAnchor => ({ episode: r.episode, chapter: null, start_chapter: null, chapters_adapted: null, ...c });
+
+/** the plan: pure. Rulings in any order; positions come out by series, then episode */
+export function planContinueRulings(input: ContinueRulingInput, rulings: readonly ContinueRuling[]): ContinueRulingPlan {
+  const rows = new Map(input.rows.map((r) => [rkey(r.series_id, r.episode), r]));
+  const ruledOf = input.ruled ?? ruledContinue;
+  const positions: ContinueRulingPosition[] = [], standing: string[] = [], refused: string[] = [];
+  const seen = new Set<string>();
+  for (const r of [...rulings].sort((a, b) => a.series_id.localeCompare(b.series_id) || a.episode - b.episode)) {
+    const at = `${r.series_id} ep ${r.episode}:`;
+    const k = rkey(r.series_id, r.episode);
+    if (seen.has(k)) { refused.push(`${at} ruled twice; one answer a continue`); continue; }
+    seen.add(k);
+    const row = rows.get(k);
+    if (!row) { refused.push(`${at} no chapter_anchors position today`); continue; }
+    const w = input.walks.get(k);
+    if (!w) { refused.push(`${at} the healer does not walk this row (a loose series, A40, or an empty mapping_mode; no instrument, T25; not an anchored canon or mixed row)`); continue; }
+    const walk: WalkToday = { value: w.value, kind: w.kind, stored: w.stored, note: w.note };
+    const expect = Object.fromEntries(CONTINUE_RULING_COLUMNS.map((c) => [c, row[c] ?? null]));
+    const index = input.indexes?.get(r.series_id) ?? null;
+    const stored = row.continue_chapter == null ? null : Number(row.continue_chapter);
+    if (row.continue_source === 'source') { refused.push(`${at} an afg-continua continue is its source's (C7); no ruling here moves it`); continue; }
+    if (r.action === 'release') {
+      if (!isCuratedContinue(row)) { standing.push(`${at} not curated today (continue_source ${rq(row.continue_source)}); the healer owns it`); continue; }
+      if (stored !== r.was) { refused.push(`${at} stored continue ${row.continue_chapter}, the ruling was written against ${r.was}`); continue; }
+      if (r.ruled !== w.value) { refused.push(`${at} the walk says ${w.value} [${w.kind}] today, not the ruled ${r.ruled}; a release lands the walk's value, so this is a curated continue`); continue; }
+      if (row.continue_kind == null) { refused.push(`${at} the stored kind is empty; released, the row would list under continue_source_without_kind`); continue; }
+      const after: ContinueCols = { continue_chapter: row.continue_chapter, continue_kind: row.continue_kind, continue_note: row.continue_note, continue_source: 'healer' };
+      const settled = healerRowSettled(asCoverage(row, after), w);
+      const between = settled ? [] : [`continue_offwalk_healer (healer continue ${row.continue_chapter} [${row.continue_kind}]; the walk says ${w.stored ? `${w.value} [${w.kind}]` : 'END + 1 (nothing stored)'}): until the healer's next run`];
+      positions.push({ action: 'release', series_id: r.series_id, episode: r.episode, why: r.why, set: { continue_source: 'healer' }, expect, walkBound: walk, after, afterHeal: settled ? null : healerContinueFor(w), between, listedAfterHeal: [], walk });
+      continue;
+    }
+    // a curated continue
+    const note = r.note.trim();
+    const end = Math.floor(Number(row.chapter));
+    const total = input.totals?.get(r.series_id) ?? null;
+    if (isParallelSeries(r.series_id)) { refused.push(`${at} a parallel series has no continue point; the manga_only arc is the tail (A46)`); continue; }
+    if (UNWRITTEN_CONTINUE_KINDS.has(r.kind) || !(STORED_CONTINUE_KINDS as readonly string[]).includes(r.kind)) { refused.push(`${at} kind ${rq(r.kind)} is not a stored word (C6: open | walk | post_series; docs/labels.md)`); continue; }
+    if (typeof r.chapter !== 'number' || !Number.isInteger(r.chapter) || r.chapter <= 0) { refused.push(`${at} ${rq(r.chapter)} is not a whole chapter number; a continue is a chapter the book opens at`); continue; }
+    if (r.chapter < end) { refused.push(`${at} ${r.chapter} sits below the END ${row.chapter}; the point flows forward (C2)`); continue; }
+    if (r.kind === 'open' && r.chapter !== end) { refused.push(`${at} kind open is the END itself (${end}, C1), not ${r.chapter}`); continue; }
+    if (r.kind !== 'open' && r.chapter === end) { refused.push(`${at} ${r.chapter} is the END; its kind is open (C1), not ${r.kind}`); continue; }
+    if (r.kind === 'post_series' && w.kind !== 'post_series') { refused.push(`${at} post_series is the finale (C6), and the walk does not mark this row the series' last on a finished series`); continue; }
+    if (total != null && r.chapter > total + 1) { refused.push(`${at} ${r.chapter} is more than one past the display total ${total} (C5: exactly one past it and never further)`); continue; }
+    if (!note) { refused.push(`${at} a curated continue stands for the facts its note carries (C6); the note is empty`); continue; }
+    if (note.length > CONTINUE_NOTE_MAX) { refused.push(`${at} the note is ${note.length} characters, over the ${CONTINUE_NOTE_MAX} a continue_note holds; it is refused, never cut: shorten the ruled words`); continue; }
+    if (isHealerNote(note)) { refused.push(`${at} the note opens with a healer prefix; curatedOverwritten would list it as a ruling violation (C7)`); continue; }
+    if (w.note && note === w.note) { refused.push(`${at} the note is the walk's own; a curated note says what the walk cannot see`); continue; }
+    if (r.chapter === w.value) { refused.push(`${at} ${r.chapter} is the walk's value today; a curated value that restates the walk is dead weight: release it`); continue; }
+    if (stored === r.chapter && row.continue_kind === r.kind && row.continue_note === note && row.continue_source === 'manual') { standing.push(`${at} already the curated ${r.chapter} [${r.kind}] with its note`); continue; }
+    if (stored !== r.was) { refused.push(`${at} stored continue ${row.continue_chapter ?? 'null'}, the ruling was written against ${r.was ?? 'null'}`); continue; }
+    const after: ContinueCols = { continue_chapter: r.chapter, continue_kind: r.kind, continue_note: note, continue_source: 'manual' };
+    const listed = curatedListedOffWalk({ ...asCoverage(row, after), chapter: row.chapter }, w, index, ruledOf(r.series_id, r.episode))
+      ? [`continue_offwalk_curated (the walk says ${w.value} [${w.kind}]; the healer never touches it)`] : [];
+    positions.push({ action: 'curate', series_id: r.series_id, episode: r.episode, why: r.why, set: { ...after }, expect, walkBound: { value: w.value }, after, afterHeal: null, between: listed, listedAfterHeal: listed, walk });
+  }
+  const hash = createHash('sha256').update(JSON.stringify(positions.map((p) => ({ series_id: p.series_id, episode: p.episode, set: p.set, expect: p.expect, walk: p.walkBound })))).digest('hex').slice(0, 12);
+  return { positions, standing, refused, changes: positions.length, hash };
+}
+
+/** the flags a dry run prints for its apply line; null while anything is refused */
+export const continueRulingFlags = (plan: ContinueRulingPlan): string | null => (plan.refused.length ? null : `--apply --expect-changes ${plan.changes} --expect-plan ${plan.hash}`);
+
+/** the rows continue_offwalk_curated lists (audit-ui-truth.ts: a curated row, manual or source, curatedListedOffWalk), as
+ * `series#episode`, over rows the caller has walked in the audit's scope (walkSeries(…, 'audit')) */
+export function curatedOffWalkKeys(input: Pick<ContinueRulingInput, 'rows' | 'walks' | 'indexes' | 'ruled'>): string[] {
+  const ruledOf = input.ruled ?? ruledContinue;
+  const out: string[] = [];
+  for (const r of input.rows) {
+    if (!(isCuratedContinue(r) || r.continue_source === 'source')) continue;
+    const w = input.walks.get(rkey(r.series_id, r.episode));
+    if (w && curatedListedOffWalk({ ...r }, w, input.indexes?.get(r.series_id) ?? null, ruledOf(r.series_id, r.episode))) out.push(rkey(r.series_id, r.episode));
+  }
+  return out.sort();
+}
+
+type RulingSeries = { id: string; status: string | null; mapping_mode: string | null; source_type: string | null };
+/** every anchored canon / mixed row's walk, with each series' index. `healer` walks what heal-coverage-continues walks (its
+ * read `mapping_mode <> 'loose'` leaves an empty mode out, as SQL does; a series with no instrument skipped, T25);
+ * `audit` what audit-ui-truth's continue classes walk (every series not loose). A44's suppressed rows; the finale on a
+ * finished series' last row; the series' unit. Pure */
+export function walkSeries(series: readonly RulingSeries[], anchors: readonly (CoverageAnchor & { series_id: string })[], annotations: readonly (CoverageAnnotation & { series_id: string })[], types: readonly { series_id: string; number: number; type: string | null }[], scope: 'healer' | 'audit' = 'healer'): { walks: Map<string, WalkResult>; indexes: Map<string, CoverageIndex> } {
+  const walks = new Map<string, WalkResult>(), indexes = new Map<string, CoverageIndex>();
+  const bySeries = new Map<string, (CoverageAnchor & { series_id: string })[]>();
+  for (const a of anchors) bySeries.set(a.series_id, [...(bySeries.get(a.series_id) ?? []), a]);
+  const annBy = new Map<string, CoverageAnnotation[]>();
+  for (const a of annotations) annBy.set(a.series_id, [...(annBy.get(a.series_id) ?? []), a]);
+  const typeOf = new Map(types.map((t) => [rkey(t.series_id, Number(t.number)), t.type ?? undefined]));
+  for (const s of series) {
+    if (s.mapping_mode === 'loose') continue;
+    if (scope === 'healer' && (s.mapping_mode == null || !seriesHasInstrument(s.source_type))) continue;
+    const list = [...(bySeries.get(s.id) ?? [])].sort((a, b) => a.episode - b.episode);
+    if (!list.length) continue;
+    const index = buildCoverage(list, annBy.get(s.id) ?? [], (n) => typeOf.get(rkey(s.id, n)), { suppressed: ANCHOR_SUPPRESSED[s.id] ?? [] });
+    indexes.set(s.id, index);
+    const unit = sourceKindOf(s.source_type)?.unit === 'volume' ? 'vol' : 'ch';
+    const last = index.rows[index.rows.length - 1];
+    for (const row of index.rows) walks.set(rkey(s.id, row.episode), walkContinue(row, index, { finale: s.status === 'finished' && row === last, unit }));
+  }
+  return { walks, indexes };
+}
+/** the healer's walks alone */
+export const walksOf = (...a: Parameters<typeof walkSeries>): Map<string, WalkResult> => walkSeries(...a).walks;
+
+/** the rows and walks a plan reads, for the series named (every series when `seriesIds` is null), through the caller's
+ * reader (lib/db.ts#selectAll in a script), walked in `scope` */
+export async function readContinueRulingInput(read: Reader, seriesIds: readonly string[] | null, scope: 'healer' | 'audit' = 'healer'): Promise<ContinueRulingInput & { types: NonNullable<ContinueRulingInput['types']> }> {
+  const ids = seriesIds ? [...new Set(seriesIds)].sort() : null;
+  const only = <Q>(x: Q, col: string): Q => (ids ? (x as unknown as { in(c: string, v: readonly string[]): Q }).in(col, ids) : x);
+  const series = await read<RulingSeries & { total_chapters: number | null; latest_known_chapters: number | null }>('series', 'id, status, mapping_mode, source_type, total_chapters, latest_known_chapters', (x) => only(x, 'id').order('id'));
+  const rows = await read<ContinueRulingRow & CoverageAnchor & { source: string | null }>('chapter_anchors', 'series_id, episode, chapter, start_chapter, chapters_adapted, continue_chapter, continue_kind, continue_note, continue_source, source', (x) => only(x, 'series_id').order('series_id').order('episode'));
+  const types = await read<{ series_id: string; number: number; type: string | null }>('episodes', 'series_id, number, type', (x) => only(x, 'series_id').order('series_id').order('number'));
+  const annotations = await read<CoverageAnnotation & { series_id: string }>('episode_annotations', 'series_id, episode, kind, chapters', (x) => only(x, 'series_id').order('series_id').order('episode'));
+  const { walks, indexes } = walkSeries(series, rows, annotations, types, scope);
+  return { rows, walks, indexes, types, totals: new Map(series.map((s) => [s.id, displayTotal(s.total_chapters, s.latest_known_chapters)])) };
+}
+
+/** the apply: held to the dry run's count and hash, then one compare-and-set UPDATE a position, in plan order. Throws
+ * before any write on a refusal or a moved plan, and stops at the first row that is not what the plan read. The caller
+ * re-reads and re-plans before it (the plan's hash binds the walk each position rests on) */
+export async function applyContinueRulings(o: { client: AnchorWriteClient; plan: ContinueRulingPlan; expectChanges: number; expectPlan: string; log: (s: string) => void }): Promise<number> {
+  const { plan } = o;
+  if (plan.refused.length) throw new Error(`${plan.refused.length} refused: curate them and dry-run again. Nothing written`);
+  if (plan.changes !== o.expectChanges || plan.hash !== o.expectPlan) throw new Error(`the plan is ${plan.changes} changes, ${plan.hash}; the run expected ${o.expectChanges}, ${o.expectPlan}. Dry-run again. Nothing written`);
+  let done = 0;
+  for (const p of plan.positions) {
+    const { data, error } = await casFilters(o.client.from('chapter_anchors').update(p.set), p).select('series_id, episode');
+    if (error) throw new Error(`${p.series_id} ep ${p.episode}: ${error.message}; ${done} written before it`);
+    if (!data || data.length !== 1) throw new Error(`${p.series_id} ep ${p.episode}: the row is not what the plan read (planned against ${JSON.stringify(p.expect)}). Nothing written there; ${done} written before it`);
+    done++;
+    o.log(`  ${p.action === 'release' ? 'released' : 'curated'} ${p.series_id} ep ${p.episode}`);
+  }
+  return done;
 }

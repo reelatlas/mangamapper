@@ -1,8 +1,9 @@
 // C2 (amended 2026-09-07) — CURATED CONTINUES BY RULING: the continue is derived by the coverage walk (lib/coverage.ts);
 // a curated continue exists only for a page-level fact the walk cannot see, and it is recorded HERE so the audit
 // (continue_offwalk_curated) knows the disagreement is ruled, never stale. One entry per row; the apply writes the
-// value through lib/continues.ts#writeCuratedContinue (C7) and this map is the ruling the census reads (P5). A row
-// whose entry no longer matches the stored value is listed — re-rule or retire the entry (P24).
+// value through lib/continues.ts (writeCuratedContinue, or planContinueRulings / applyContinueRulings, which hold the
+// row as read; C7) and this map is the ruling the census reads (P5). A row whose entry no longer matches the stored
+// value is listed — re-rule or retire the entry (P24).
 import { type RulingEntry } from './types';
 
 export type CuratedContinueRuling = { episode: number; chapter: number; kind: 'hole' | 'open' | 'walk' | 'post_series' };
@@ -17,6 +18,17 @@ export const ENTRIES: RulingEntry<CuratedContinueRuling>[] = [
     ruledBy: 'Sean',
     ruledOn: '2026-09-07',
     cite: ['scripts/ingest/research/batch23/verify/w1-eyeshield.md', 'scripts/ingest/research/batch23/out/eyeshield-21-w1.json'],
+  },
+  {
+    seriesId: 'naruto-shippuden',
+    ruleId: 'C2',
+    value: { episode: 154, chapter: 410, kind: 'walk' },
+    reason:
+      "Batch 26 wave 5 (my ruling of 2026-12-16, call 57): ch 409 is whole in ep 154, and ch 410 is not finished before ep 155: ep 142's '410-411' is the Taka half, and ep 155 holds 410's Naruto half (its sentence: the Taka halves were adapted in eps 142-143). After ep 154 the reader opens at 410. The walk says 416: it reads the worded spans of eps 142 and 143 as whole and steps over 410-415, a known gap left for RM78 step 4.",
+    ruledBy: 'Sean',
+    ruledOn: '2026-12-16',
+    cite: ['scripts/ingest/research/batch26/rulings-w5-continues.ts', 'scripts/ingest/research/batch26/dry/apply-w5-continues-2026-12-16.txt'],
+    retiresWhen: 'RM78 step 4 reads the words after a span and the walk says 410 here: then the row is released to the walk (lib/continues.ts#planContinueRulings) and this entry retired',
   },
 ];
 
