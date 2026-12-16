@@ -39,6 +39,59 @@ export const isEpisodeChapterWriter = (v: unknown): v is EpisodeChapterWriter =>
 export const isEpisodeChapterSourceKind = (v: unknown): v is EpisodeChapterSourceKind => has(EPISODE_CHAPTER_SOURCE_KINDS, v);
 export const isEpisodeChapterCertainty = (v: unknown): v is EpisodeChapterCertainty => has(EPISODE_CHAPTER_CERTAINTIES, v);
 
+/** `P8`'s two tiers among the writers: a derivation writer's rows are wiped and derived again by contract, so its
+ * rows never replace rows a research writer owns (the ledger record's own words name the three; its test holds them) */
+export const EPISODE_CHAPTER_DERIVATION_WRITERS = ['afg', 'afg-continua', 'mu'] as const satisfies readonly EpisodeChapterWriter[];
+export const EPISODE_CHAPTER_RESEARCH_WRITERS = ['manual', 'wiki'] as const satisfies readonly EpisodeChapterWriter[];
+export const isDerivationWriter = (v: unknown): boolean => has(EPISODE_CHAPTER_DERIVATION_WRITERS, v);
+export const isResearchWriter = (v: unknown): boolean => has(EPISODE_CHAPTER_RESEARCH_WRITERS, v);
+
+/** the columns of a stored row, in the migration's order: every column of 20261215100000 but the key (`id`) and the
+ * times (`created_at`, `updated_at`); held to the migration, name for name, by the test */
+export const EPISODE_CHAPTER_COLUMNS = [
+  'series_id',
+  'episode',
+  'watch_position',
+  'seq',
+  'work',
+  'volume',
+  'chapter',
+  'extent',
+  'pages_from',
+  'pages_to',
+  'reshown',
+  'first_episode',
+  'note',
+  'written_by',
+  'source_kind',
+  'certainty',
+  'verdict',
+] as const;
+export type EpisodeChapterColumn = (typeof EPISODE_CHAPTER_COLUMNS)[number];
+
+/** one stored row of episode_chapters, each column with the type it holds (`numeric` and `integer` are numbers; a
+ * column without `not null` may be null). The converter's narrower EpisodeChapterRow (lib/episode-chapters-convert.ts)
+ * is assignable to it; the writer (lib/episode-chapters-write.ts) takes this one */
+export type StoredEpisodeChapterRow = {
+  series_id: string;
+  episode: number | null;
+  watch_position: number | null;
+  seq: number;
+  work: string | null;
+  volume: number | null;
+  chapter: number | null;
+  extent: EpisodeChapterExtent;
+  pages_from: number | null;
+  pages_to: number | null;
+  reshown: boolean;
+  first_episode: number | null;
+  note: string | null;
+  written_by: EpisodeChapterWriter;
+  source_kind: EpisodeChapterSourceKind | null;
+  certainty: EpisodeChapterCertainty;
+  verdict: string | null;
+};
+
 /** a row's certainty and place of reading, by the writer of its position, as the labels registry lands
  * chapter_anchors.source: `afg` and `mu` are "Certainty: Derived" on their Source values; `afg-continua` is the same
  * guide's other table, derived the same way; `wiki` is "Certainty: Researched" from a fan wiki; `manual` lands on
