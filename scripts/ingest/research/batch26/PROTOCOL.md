@@ -1,0 +1,127 @@
+# Batch 26: research protocol (pinned for the batch, R31)
+
+RM89's first pass (`docs/PLAN.md` RM89; Sean's go, 2026-12-16): the lists the readings of RM78 step 3 sent to
+research. Each is one episode's sentence of chapters with one question a reader of our own words could not answer.
+The vocabulary and the traps live in `.claude/agents/research-agent.md`; this file pins the task, the output and
+what differs. Where the two disagree on the OUTPUT, this file wins for batch 26.
+
+## The task
+
+Your context file holds one series and its asks. Each ask has:
+
+- `question`: what the reader could not settle, as it was written
+- `reader_remark`: the reader's own note on why
+- `stored`: the list as stored today: the episode, its `sentence` (the chapters we say it adapts), the stored
+  `start` and `end`, the `notes` on that episode, the positions `before` and `after`, and `partners` (other
+  episodes whose sentences name the same chapters)
+
+Answer each ask from sources: which chapters does this episode adapt, and how much of each. Our stored sentence,
+our START and END, our notes and our neighbors' sentences are all OUR words; any of them may be the error. Deliver
+what the pages prove: the sentence standing as stored, a corrected sentence, or a repair of a neighbor or of START
+and END, with old and new. Never "make the stored value fit".
+
+The question names the fork a reader saw. It is not a premise: a third answer the pages prove is the answer.
+
+## What a row means (the product reads it as: after this episode, has the viewer seen this chapter?)
+
+The extents, the words that set them and the shape of a reading are in
+`docs/restructure/2026-12-16-rm78-step3/checks/READING-BRIEF-second.md`: read its sections "The shape of a
+reading" and "What to do" in full. Two rulings made since replace what that brief says:
+
+- **Size decides, wherever the piece comes from** (Sean, 2026-12-16): a piece taken from elsewhere in the source
+  that is more than a scene (over five pages of that chapter, or the words say a half, most, the bulk, the
+  remainder) is `partially_adapted`; a scene-sized piece, or one whose size nothing tells, is a `moved_scene`; the
+  whole chapter is `whole`.
+- **A note stored on another episode that names this episode counts here** as this list's own note for that
+  chapter.
+
+That brief forbids the web and tells its reader to send doubt to research. You ARE the research: you read the
+web, and where the brief says `needs_research` you answer `could_not_settle`.
+
+## Sources (R3)
+
+- A settled answer cites two or more INDEPENDENT sources, each with its URL and the words it shows, quoted. Two
+  pages that copy one another are one source. A fan wiki's per-episode field and the same wiki's chapter page are
+  one lineage.
+- What can state this kind of fact: the episode's own credits or the licensor's synopsis, a chapter-by-chapter
+  summary read against an episode summary (name the scene and the chapter it is in), a publisher's contents page,
+  a wiki's adaptation field. Forums are leads to verify, never sources.
+- Where only one lineage exists, the answer is `settled` at `confidence: medium` only if you matched the
+  episode's events to the chapters' events yourself from two different kinds of page (an episode summary and a
+  chapter summary); say so in `finding`. Otherwise `could_not_settle`.
+- A robots file that names an Anthropic agent (`ClaudeBot`, `anthropic-ai`, `Claude-Web`) with `Disallow: /`
+  is a refusal for that site, recorded in `could_not_reach` and never read past. A 429 is a wait of a minute and
+  the same request once more, the same way; a second one is "could not reach". A page that refuses is not tried
+  another way.
+
+## Output: one JSON file, at the path your task names
+
+```json
+{
+  "series_id": "<as in the context>",
+  "summary": "<two or three sentences: what was settled, what was not>",
+  "lists": [
+    {
+      "episode": 13,
+      "sentence": "<the stored sentence, character for character>",
+      "question": "<the ask's question, character for character>",
+      "answer": "settled | could_not_settle",
+      "finding": "<what the sources show, in plain words, three sentences at most>",
+      "confidence": "high | medium",
+      "sources": [ { "url": "...", "quote": "<the words on the page>", "shows": "<what it proves>", "lineage": "<whose data this is>" } ],
+      "sentence_after": "<the sentence as it should be stored; the stored one, character for character, if it stands>",
+      "reading": { "episode": 13, "sentence": "<sentence_after, character for character>", "outcome": "rows", "rows": [ ... ], "left_out": [], "question": null, "remark": "<yours>" },
+      "repairs": [ { "episode": 14, "field": "chapters_adapted | start_chapter | end_chapter", "old": "...", "new": "...", "why": "...", "sources": [ ... ] } ],
+      "could_not_reach": [ { "before": "<the page you were on>", "refused": "<the page that refused>", "would_show": "..." } ],
+      "for_sean": "<only when could_not_settle: what would settle it, and where a person could look>"
+    }
+  ],
+  "flags_for_sean": []
+}
+```
+
+- Every ask of the context is one entry of `lists`, in the context's order.
+- `sentence_after` is written the way our stored sentences are: chapters and plain spans separated by commas, a
+  parenthesis after a chapter for a part, pages or a scene (`157 (p.10-19), 158-159, 160 (first half)`). It says
+  only what the sources prove.
+- `reading` reads `sentence_after` into rows by the brief's rules and the two rulings above. A `could_not_settle`
+  entry has `sentence_after`, `reading` and `confidence` null.
+- `repairs` holds a change the finding forces on ANOTHER stored value: a neighbor's sentence, this episode's START
+  or END. The episode's own sentence is never a repair; it is `sentence_after`.
+- No continue points, no anchors, no type corrections in this batch. A wrong episode type you meet goes in
+  `flags_for_sean`, one line.
+
+## Before you finish
+
+Hold each settled reading to its sentence with the repo's own check, from the repo's root:
+
+`python3 -I scripts/ingest/research/batch26/hold.py <your verdict.json> <your context.json> <your scratch folder>`
+
+It prints a line a list. Fix what it names, three rounds at most; the check holds a reading to its sentence and
+does not know what is true, so never change a finding to make it pass.
+
+## Your final message
+
+Five to ten lines: asks settled and not; then one line an ask, the series as the title:
+`ep N: stored "<sentence>" -> "<sentence_after>" | same | could not settle (<why, in six words>)`; then repairs
+proposed, pages that refused, your tool-call count. No footer, no recommendation.
+
+## Waves (P12: seven a wave; a wave that reads the web is never wider)
+
+1. ranking-of-kings (7 asks), saint-seiya-knights-of-the-zodiac (4), project-arms (3), attack-on-titan (2),
+   black-lagoon (2), golden-kamuy (2), kamisama-kiss (2)
+2. kingdom (2), naruto-shippuden (2), a-certain-scientific-railgun, ajin-demi-human, beastars,
+   blood-blockade-battlefront, btooom
+3. fairy-tail, fist-of-the-blue-sky-regenesis, gantz, hajime-no-ippo-the-fighting, heavens-lost-property,
+   inuyasha, orange
+4. reborn, relife, shadows-house, to-love-ru, vampire-knight, we-never-learn-bokuben, world-trigger
+
+Verdicts: `out/<series>.json`. Contexts are made fresh each session by `context.py` (its header has the three
+lines) and live in the session's scratch folder.
+
+## Verification (R23, R24)
+
+`verdict-verifier`, on a different model than the author, in halves as verdicts land, over every verdict that
+changes a sentence or proposes a repair: each cited quote fetched again and read against the claim, the reading
+read against `sentence_after`. Reports: `verify/w<wave>-<series>.md`. Nothing is written to the database before
+Sean rules, and a stored value changes only after he has seen its dry run.
