@@ -577,29 +577,41 @@ describe('builder Y: the check on the places (decisions 3 to 9)', () => {
     const s = '6 (complete — pp.106-146)';
     expect(read(s, [P(6, s, { pages_from: 106, pages_to: 146 })])).toEqual([]);
   });
-  it('8: the check of one list grows no worse than the square of its rows: 4,000 rows cost under 150 times what 500 do', () => {
-    // A ratio, never a clock bound. The first form of this case held 9,999 rows under two seconds: it failed once at a
-    // load of 13.7 (2,231 ms, 2026-12-16) and could not fail on what it claimed, since the check is not linear (a comma
-    // list: 5.7 ms at 1,000 rows, 447 ms at 9,999, 78 times). The second form measured a ratio at 9,999 rows and met the
-    // runner's own five-second clock under another gate's load the same day. So: sizes small enough to finish under any
-    // load, the runner's clock set far off, and the growth as a ratio (eight times the rows: linear is 8, the square 64,
-    // a cube 512). The longest stored list has under 100 rows.
+  it('8: the check of one list grows no worse than the square of its rows: 4,000 rows cost under 600 times what 250 do', () => {
+    // A ratio of the process's own CPU time, never a clock. The first form of this case held 9,999 rows under two
+    // seconds: it failed once at a load of 13.7 (2,231 ms, 2026-12-16) and could not fail on what it claimed, since the
+    // check is not linear (a comma list: 5.7 ms at 1,000 rows, 447 ms at 9,999, 78 times). The second form measured a
+    // ratio at 9,999 rows and met the runner's own five-second clock under another gate's load the same day. The third
+    // took the ratio of two wall-clock times (4,000 rows against 500, under 150) and failed at a load of 62 with five
+    // agents reading the repo: 2.9 ms against 638.8 ms, 222 times, because a run of milliseconds fits between two
+    // preemptions and a run of half a second is preempted many times. So: the time counted is the CPU this process
+    // spent (`process.cpuUsage`), which waiting for a core does not add to; each size is run several times and its
+    // least taken; and the sizes stand sixteen times apart (linear is 16, the square 256, a cube 4,096), the bound
+    // between the square and the cube with room for a slower core. Measured nine times at loads of 63 to 109: the
+    // comma list 52 to 84 times (2 ms, 110 ms), the span 14 to 28, the shared sentence 22 to 25; with the bound at 40
+    // the case fails on the comma list. The longest stored list has under 100 rows.
     const shapes: Array<(cs: number[]) => [string, ReadingRow[]]> = [
       (cs) => [cs.join(', '), cs.map((c) => P(c, String(c)))],
       (cs) => [`1-${cs.length}`, cs.map((c) => P(c, `1-${cs.length}`))],
       (cs) => [cs.join(', '), cs.map((c) => P(c, cs.join(', ')))],
     ];
+    const cpuMs = (): number => {
+      const u = process.cpuUsage();
+      return (u.user + u.system) / 1000;
+    };
     const timed = (make: (cs: number[]) => [string, ReadingRow[]], n: number): number => {
       const [sentence, rows] = make(upTo(1, n));
-      const t = performance.now();
+      const t = cpuMs();
       expect(read(sentence, rows, [], 10_000)).toEqual([]);
-      return performance.now() - t;
+      return cpuMs() - t;
     };
+    const least = (make: (cs: number[]) => [string, ReadingRow[]], n: number, runs: number): number =>
+      Math.min(...Array.from({ length: runs }, () => timed(make, n)));
     for (const make of shapes) {
-      timed(make, 500); // warm the path before it is measured
-      const small = Math.max(timed(make, 500), 0.5);
-      const big = timed(make, 4000);
-      expect(big / small, `small ${small.toFixed(1)} ms, big ${big.toFixed(1)} ms`).toBeLessThan(150);
+      timed(make, 250); // warm the path before it is measured
+      const small = Math.max(least(make, 250, 5), 0.05);
+      const big = least(make, 4000, 2);
+      expect(big / small, `small ${small.toFixed(2)} ms, big ${big.toFixed(1)} ms`).toBeLessThan(600);
     }
   }, 120_000);
   it('8b: a list of 9,999 rows passes the check', () => {

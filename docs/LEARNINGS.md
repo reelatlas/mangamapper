@@ -520,7 +520,9 @@ Tidied: 2026-12-15 at 61cac2b3, since the last (fixed 89, for Sean 2, logged 3; 
 
 **Came back, the same day:** the ratio form still ran 9,999 rows three times and met the test runner's own five-second clock while another gate loaded the machine. A ratio is not enough: the sizes are small enough to finish under any load and the runner's clock is set far off (`6412b9b5`, 18 runs at a load of 11).
 
-**Promoted:** `scripts/ingest/lib/episode-chapter-readings.test.ts` (case 8, `9b56f932`, then `6412b9b5`); carried to the kit's review: its testing practice has T54 (a gate that cannot fail is a bug) and T30 (a flaky test is a real fault) and no line on timing tests.
+**Came back, a third time (2026-12-16, the fourth sitting):** the ratio of two wall-clock times (4,000 rows against 500, under 150) failed the gate at a load of 62, five agents reading the repo: 2.9 ms against 638.8 ms, 222 times. A run of milliseconds fits between two preemptions and a run of half a second is preempted many times, so a ratio of clock times still measures the load. The case now counts the CPU time the process itself spent (`process.cpuUsage`), takes the least of several runs at each size, and sets the sizes sixteen times apart (the square 256, a cube 4,096, the bound 600). Nine runs at loads of 63 to 109 read 52 to 84 times; with the bound at 40 it fails.
+
+**Promoted:** `scripts/ingest/lib/episode-chapter-readings.test.ts` (case 8, `9b56f932`, then `6412b9b5`, then the fourth sitting's form, its comment holding each failure and the measured figures); carried to the kit's review: its testing practice has T54 (a gate that cannot fail is a bug) and T30 (a flaky test is a real fault) and no line on timing tests. The third return refines the rule the kit is writing for this (a ratio of clock times is not enough: the time counted is the process's own CPU): kit: pending
 
 ### 2026-12-16: A newline ended the chain, and a commit went out under a merge's message
 
