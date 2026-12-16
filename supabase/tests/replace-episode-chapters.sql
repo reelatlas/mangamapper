@@ -23,6 +23,10 @@ create function t.ids(s text, e integer) returns jsonb language sql as $$
   select coalesce(jsonb_agg(id order by id), '[]') from public.episode_chapters where series_id = s and episode = e $$;
 create function t.l(s text, e integer, replaces jsonb, rows jsonb) returns jsonb language sql as $$
   select jsonb_build_object('series_id', s, 'episode', e, 'watch_position', null, 'replaces', replaces, 'rows', rows) $$;
+create function t.wids(s text, w numeric) returns jsonb language sql as $$
+  select coalesce(jsonb_agg(id order by id), '[]') from public.episode_chapters where series_id = s and watch_position = w $$;
+create function t.w(s text, w numeric, replaces jsonb, rows jsonb) returns jsonb language sql as $$
+  select jsonb_build_object('series_id', s, 'episode', null, 'watch_position', w, 'replaces', replaces, 'rows', rows) $$;
 create function t.writers(s text, e integer) returns text language sql as $$
   select string_agg(written_by || ':' || chapter, ',' order by seq) from public.episode_chapters where series_id = s and episode = e $$;
 
@@ -72,6 +76,17 @@ begin
   perform t.refused('an empty batch', '[]', 'an empty batch is refused');
   perform t.refused('an object for the batch', '{}', 'lists must be a json array');
   perform t.say('no refused call wrote a row', (select count(*) from public.episode_chapters where series_id = 't') = 0);
+
+  -- 9. the watch-position branch (builder Y, decision 14): a film's list is replaced through its own delete, against its
+  -- own ids; the episodes of the series and another watch position are untouched, and a stale plan is refused there too
+  held := t.ids('s', 1);
+  perform public.replace_episode_chapters(jsonb_build_array(t.w('s', 3.5, '[]', jsonb_build_array(t.r(40)))));
+  a := public.replace_episode_chapters(jsonb_build_array(t.w('s', 2.5, t.wids('s', 2.5), jsonb_build_array(t.r(4), t.r(5)))));
+  perform t.say('a watch position replaced against its ids answers deleted 1, inserted 2', a = '[{"series_id": "s", "episode": null, "watch_position": 2.5, "deleted": 1, "inserted": 2}]'::jsonb);
+  perform t.say('the watch position holds the new rows in order', (select array_agg(seq || ':' || chapter order by seq) from public.episode_chapters where series_id = 's' and watch_position = 2.5) = array['1:4', '2:5']);
+  perform t.say('the episode and the other watch position are untouched', t.ids('s', 1) = held and t.writers('s', 1) = 'manual:12,manual:13' and (select count(*) from public.episode_chapters where series_id = 's' and watch_position = 3.5) = 1);
+  perform t.refused('a stale plan of a watch position is refused by the ids', jsonb_build_array(t.w('s', 2.5, '[1]', jsonb_build_array(t.r(4)))), 'the caller planned against ids');
+  perform t.say('after it the watch position still holds its two rows', (select count(*) from public.episode_chapters where series_id = 's' and watch_position = 2.5) = 2);
 
   -- 8. who may call it, and with what rights
   perform t.say('anon cannot execute it', not has_function_privilege('anon', 'public.replace_episode_chapters(jsonb)', 'execute'));

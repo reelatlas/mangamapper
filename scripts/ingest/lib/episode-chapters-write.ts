@@ -11,10 +11,16 @@
 //   derivation writer's list never replaces a research writer's rows, and one such list refuses the whole run. Each
 //   list carries the ids of the stored rows it was planned against; the function refuses the whole call when the rows
 //   it deletes are not exactly those, so a row written since the plan was read can never be replaced unseen (P8 holds
-//   through a race). A row is refused before anything is read unless every column holds a value of its own kind.
+//   through a race). A row is refused before anything is read unless every column holds a value of its own kind and
+//   the row meets the table's own checks (tableFaults), so no chunk is refused by the table after earlier chunks.
 import { createHash } from 'node:crypto';
 import {
+  EPISODE_CHAPTER_CERTAINTIES,
   EPISODE_CHAPTER_COLUMNS,
+  EPISODE_CHAPTER_COLUMN_KINDS,
+  EPISODE_CHAPTER_EXTENTS,
+  EPISODE_CHAPTER_SOURCE_KINDS,
+  EPISODE_CHAPTER_WRITERS,
   columnFault,
   isDerivationWriter,
   isResearchWriter,
@@ -130,6 +136,33 @@ export function listsOf(rows: readonly StoredEpisodeChapterRow[]): PositionList[
   return [...at.values()];
 }
 
+/** the integer column's bounds: a whole number from -2,147,483,648 up, below 2,147,483,648 */
+const INT_MIN = -(2 ** 31), INT_MAX = 2 ** 31;
+const WORDS = { written_by: EPISODE_CHAPTER_WRITERS, extent: EPISODE_CHAPTER_EXTENTS, certainty: EPISODE_CHAPTER_CERTAINTIES, source_kind: EPISODE_CHAPTER_SOURCE_KINDS } as const;
+/** what the table itself would refuse in a row whose every column is of its kind (builder Y, decision 14, from the
+ * second blind read of the writer): each word column a word of its vocabulary (source_kind may be null), the table's
+ * own checks (a chapter or a volume; first_episode only with reshown; pages in order; work not empty), every integer
+ * column inside the integer's bounds, note and verdict null or not empty, a series id, an episode of 0 or more. So
+ * nothing the function would refuse reaches it after earlier chunks were written */
+export function tableFaults(r: Record<string, unknown>): string[] {
+  const out: string[] = [];
+  for (const [c, words] of Object.entries(WORDS)) {
+    const v = r[c];
+    if (typeof v === 'string' && !(words as readonly string[]).includes(v)) out.push(`${c}: ${JSON.stringify(v)} is not one of ${words.join(', ')}`);
+  }
+  for (const [c, k] of Object.entries(EPISODE_CHAPTER_COLUMN_KINDS)) {
+    const v = r[c];
+    if (k.kind === 'integer' && Number.isInteger(v) && ((v as number) < INT_MIN || (v as number) >= INT_MAX)) out.push(`${c}: ${v} is outside the integer column (below 2,147,483,648 and from -2,147,483,648 up)`);
+  }
+  if (r.chapter === null && r.volume === null) out.push('a row holds a chapter or a volume (both are empty)');
+  if (r.first_episode !== null && r.first_episode !== undefined && r.reshown === false) out.push('first_episode is set on a row that is not reshown');
+  if (typeof r.pages_from === 'number' && typeof r.pages_to === 'number' && r.pages_from > r.pages_to) out.push(`pages_from ${r.pages_from} is after pages_to ${r.pages_to}`);
+  for (const c of ['work', 'note', 'verdict'] as const) if (typeof r[c] === 'string' && (r[c] as string).trim() === '') out.push(`${c}: empty words (null, or words)`);
+  if (typeof r.series_id === 'string' && r.series_id.trim() === '') out.push('series_id: empty');
+  if (typeof r.episode === 'number' && r.episode < 0) out.push(`episode: ${r.episode} is below 0`);
+  return out;
+}
+
 /** a caller's mistake in the lists, found before anything is read: each is named by its list, its row and its column.
  * Every column of every row must hold a value of its own kind (lib/episode-chapters.ts#columnFault), so a value that
  * differs from the stored one only in how it is written (the string "10.5") never plans as a replacement, and a list
@@ -142,15 +175,18 @@ export function listFaults(lists: readonly PositionList[]): string[] {
       const f = columnFault(l as unknown as Record<string, unknown>, c);
       if (f) faults.push(`${here}: the list's ${c}: ${f}`);
     }
+    const key = l as unknown as Record<string, unknown>;
+    if (typeof key.series_id === 'string' && key.series_id.trim() === '') faults.push(`${here}: the list's series_id: empty`);
+    if (typeof key.episode === 'number' && (key.episode < 0 || key.episode >= INT_MAX)) faults.push(`${here}: the list's episode: ${key.episode} is not from 0 up, below 2,147,483,648`);
     if ((l.episode === null) === (l.watch_position === null)) faults.push(`${here}: exactly one of episode and watch_position is set`);
     if (seen.has(positionKey(l))) faults.push(`${here}: the position is given twice`);
     seen.add(positionKey(l));
     if (l.rows.length === 0) faults.push(`${here}: no rows (this writer never empties a position)`);
     l.rows.forEach((r, i) => {
-      for (const c of EPISODE_CHAPTER_COLUMNS) {
-        const f = columnFault(r as unknown as Record<string, unknown>, c);
-        if (f) faults.push(`${here}: row ${i + 1}, ${c}: ${f}`);
-      }
+      const kinds = EPISODE_CHAPTER_COLUMNS.map((c) => [c, columnFault(r as unknown as Record<string, unknown>, c)] as const).filter(([, f]) => f);
+      for (const [c, f] of kinds) faults.push(`${here}: row ${i + 1}, ${c}: ${f}`);
+      // the table's own checks, read once every column is of its kind
+      if (!kinds.length) for (const f of tableFaults(r as unknown as Record<string, unknown>)) faults.push(`${here}: row ${i + 1}, ${f}`);
       if (!samePosition(r, l)) faults.push(`${here}: row ${i + 1} is at ${positionText(r)}`);
       if (r.seq !== i + 1) faults.push(`${here}: row ${i + 1} has seq ${r.seq}`);
     });
