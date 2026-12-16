@@ -12,7 +12,9 @@
 //                `written_by` the position's source, `source_kind` and `certainty` as WRITER_PROVENANCE gives them,
 //                `verdict` the reading's file). The model's reading is a way of reading the same words, not a source
 // scripts/ingest/episode-chapter-packets.ts writes the packets; scripts/ingest/check-episode-chapter-readings.ts runs
-// the check over two folders. Nothing here writes the table: lib/episode-chapters-write.ts does.
+// the check over two folders; scripts/ingest/apply-episode-chapter-readings.ts turns checked readings into rows and
+// writes them through lib/episode-chapters-write.ts (planWrite, applyPlan), the one writer: THE APPLY below is handed
+// the client, never opens one.
 import {
   NO_SENTENCE,
   UNKNOWN_WRITER,
@@ -34,6 +36,7 @@ import {
   type EpisodeChapterSourceKind,
   type EpisodeChapterWriter,
 } from './episode-chapters';
+import { applyPlan, listWords, planWrite, positionText, type PositionClient, type PositionList, type RunLog, type WritePlan } from './episode-chapters-write';
 
 // ————————————————————————————————— the packet
 
@@ -653,4 +656,99 @@ export function rowsFromReading(packet: Packet, reading: Reading, verdict: strin
     });
   }
   return out;
+}
+
+// ————————————————————————————————— the apply (builder Y, decision 13)
+
+/** a list a reading sent to research, for the session */
+export type ResearchItem = { file: string; series_id: string; episode: number; sentence: string; question: string; remark: string | null };
+/** the checked readings of two folders as the writer's lists. `failures`: the check's FAIL lines (any stops the run);
+ * `unread`: packet files in scope with no reading yet (named, never a failure: a wave may land in parts) */
+export type ReadingLists = { failures: string[]; checked: number; lists: PositionList[]; research: ResearchItem[]; unread: string[]; sentences: Map<string, { file: string; sentence: string }> };
+
+/** the readings' kept folder as the rows' verdict names it: a path inside the repo, never absolute, never `..` */
+export function verdictFault(folder: string | null): string | null {
+  if (!folder) return '--verdict <repo path of the readings\' kept folder> is required (each row\'s verdict is that path and its file\'s name)';
+  if (folder.startsWith('/') || /^[A-Za-z]:/.test(folder) || folder.split('/').includes('..') || folder.includes('\\')) return `--verdict ${folder} is not a path inside the repo (relative, with / between folders, no ..)`;
+  return null;
+}
+
+/** every reading in scope checked against the packet file of its name, then each list answered with rows turned into
+ * its position's list by rowsFromReading (verdict: `<folder>/<file>.json`), each sent to research kept for the session */
+export function readingLists(packets: readonly PacketFile[], readings: readonly ReadingFile[], verdictFolder: string, only?: ReadonlySet<string>): ReadingLists {
+  const fault = verdictFault(verdictFolder);
+  if (fault) throw new Error(fault);
+  const folder = verdictFolder.replace(/\/+$/, '');
+  const inScope = (name: string) => !only || only.has(seriesOfFile(name));
+  const mine = readings.filter((r) => inScope(r.name));
+  const read = new Set(mine.map((r) => r.name));
+  const files = packets.filter((p) => inScope(p.name) && read.has(p.name));
+  const checked = checkFolders(files, mine);
+  const out: ReadingLists = { failures: checked.lines.filter((l) => l.startsWith('FAIL')), checked: files.reduce((n, f) => n + f.packet.lists.length, 0), lists: [], research: [], unread: packets.filter((p) => inScope(p.name) && !read.has(p.name)).map((p) => p.name), sentences: new Map() };
+  if (out.failures.length) return out;
+  for (const f of files) {
+    const reading = mine.find((r) => r.name === f.name)!.json as Reading;
+    const got = rowsFromReading(f.packet, reading, `${folder}/${f.name}.json`);
+    const sentence = new Map(f.packet.lists.map((l) => [l.episode, l.sentence]));
+    for (const l of got.lists) {
+      out.lists.push({ series_id: l.series_id, episode: l.episode, watch_position: null, rows: l.rows });
+      out.sentences.set(positionText({ series_id: l.series_id, episode: l.episode, watch_position: null }), { file: f.name, sentence: sentence.get(l.episode)! });
+    }
+    const remark = new Map(reading.lists.map((l) => [l.episode, l.remark]));
+    for (const q of got.needsResearch) out.research.push({ file: f.name, series_id: f.packet.series_id, episode: q.episode, sentence: sentence.get(q.episode)!, question: q.question, remark: remark.get(q.episode) ?? null });
+  }
+  return out;
+}
+
+const tallyBy = (xs: readonly string[]) => {
+  const m = new Map<string, number>();
+  for (const x of xs) m.set(x, (m.get(x) ?? 0) + 1);
+  return [...m].sort(([a, n], [b, k]) => k - n || a.localeCompare(b)).map(([k, n]) => `${k} ${n}`).join(' · ') || 'none';
+};
+/** the dry run's words: the counts (lists, rows, by extent, by writer, by series, new against replacement), the lists
+ * sent to research by series; `out` every list as its sentence and rows, `researchOut` every list sent to research with
+ * its question */
+export function readingsReport(got: ReadingLists, plan: WritePlan): { lines: string[]; out: string; researchOut: string } {
+  const sent = plan.lists.filter((p) => p.kind !== 'same');
+  const rows = sent.flatMap((p) => p.list.rows);
+  const lines = [
+    `  readings: ${got.checked} lists checked, every one passes; ${got.lists.length} answered with rows, ${got.research.length} sent to research`,
+    `  packet files with no reading yet: ${got.unread.length}${got.unread.length ? ` (${got.unread.slice(0, 20).join(', ')}${got.unread.length > 20 ? `, … and ${got.unread.length - 20} more` : ''})` : ''}`,
+    `  lists: new ${plan.counts.new} · replacement ${plan.counts.replacement} · held the same ${plan.counts.same} (skipped)`,
+    `  to write: ${plan.toWrite.lists} lists, ${plan.toWrite.rows} rows${plan.toWrite.replaced ? `, replacing ${plan.toWrite.replaced} stored rows` : ''}`,
+    `  rows by extent: ${tallyBy(rows.map((r) => r.extent))}`,
+    `  rows by writer: ${tallyBy(rows.map((r) => r.written_by))}`,
+    `  rows by series: ${tallyBy(rows.map((r) => r.series_id))}`,
+    `  lists sent to research, by series: ${tallyBy(got.research.map((r) => r.series_id))}`,
+  ];
+  if (plan.refusedByP8.length) lines.push(`  P8: ${plan.refusedByP8.length} lists of a derivation writer would replace a researched position's rows; --apply refuses the run: ${plan.refusedByP8.map((p) => positionText(p.list)).join('; ')}`);
+  const said = (p: WritePlan['lists'][number]) => got.sentences.get(positionText(p.list));
+  const out = plan.lists.map((p) => {
+    const at = said(p);
+    const head = `${positionText(p.list)} [${p.kind}] (${at?.file ?? '?'}.json): ${at?.sentence ?? '?'}`;
+    return p.kind === 'replacement' ? `${head}\n  stored: ${listWords(p.stored)}\n  read:   ${listWords(p.list.rows)}` : `${head}\n  → ${listWords(p.list.rows)}`;
+  }).join('\n');
+  const researchOut = got.research.map((r) => `${r.series_id}, episode ${r.episode} (${r.file}.json): ${r.sentence}\n  question: ${r.question}${r.remark ? `\n  remark: ${r.remark}` : ''}`).join('\n');
+  return { lines, out: out ? `${out}\n` : '', researchOut: researchOut ? `${researchOut}\n` : '' };
+}
+
+/** the apply, over the client it is handed: refused on a verdict outside the repo, on any failing list (every reading
+ * is checked first), and on a caller's mistake in the lists; then planWrite (the stored rows of the readings' series)
+ * and, under `apply`, applyPlan held to the dry run's counts and hash. Nothing else writes */
+export async function applyReadings(o: {
+  client: PositionClient; packets: readonly PacketFile[]; readings: readonly ReadingFile[]; verdict: string; only?: ReadonlySet<string>;
+  mode: { mode: 'dry' } | { mode: 'apply'; expectRows: number; expectLists: number; expectPlan: string; replace: boolean };
+  run: RunLog; log: (s: string) => void;
+}): Promise<{ got: ReadingLists; plan: WritePlan | null; written: { lists: number; rows: number } | null }> {
+  const got = readingLists(o.packets, o.readings, o.verdict, o.only);
+  if (got.failures.length) return { got, plan: null, written: null };
+  if (!got.lists.length) return { got, plan: null, written: null };
+  const plan = await planWrite(o.client, got.lists);
+  if (o.mode.mode === 'dry') return { got, plan, written: null };
+  const note = `apply-episode-chapter-readings: ${plan.toWrite.lists} lists (${plan.toWrite.rows} rows) read from ${o.verdict}; ${plan.counts.same} held the same; ${got.research.length} lists sent to research (RM78 step 3)`;
+  const written = await applyPlan({
+    client: o.client, plan, expectRows: o.mode.expectRows, expectLists: o.mode.expectLists, expectPlan: o.mode.expectPlan, replace: o.mode.replace,
+    fetched: got.checked, run: o.run, log: o.log, note, name: 'apply-episode-chapter-readings',
+  });
+  return { got, plan, written };
 }

@@ -202,7 +202,16 @@ refused when the folder already holds a file. `check-episode-chapter-readings.ts
 --packets <folder> --readings <folder>` holds every reading to its packet,
 prints a line a list, and exits nonzero on any failure; it runs before any
 reading is turned into rows (`lib/episode-chapter-readings.ts#rowsFromReading`).
-Both take `--series a,b` to narrow.
+Both take `--series a,b` to narrow. A third, `apply-episode-chapter-readings.ts
+--packets <folder> --readings <folder> --verdict <repo path>`, is the one path a
+reading takes to the table: it checks every reading first (one failing list stops
+it), turns each list answered with rows into its position's rows, and writes them
+through the writer of a position's rows (`planWrite`, `applyPlan`). Its
+`--dry-run --out <file> --research-out <file>` prints the counts and the exact
+apply line and writes every list and every list sent to research to the two
+files; `--apply --expect-rows N --expect-lists M --expect-plan H` (with
+`--replace` where a position holds rows) writes them. The readings are kept in
+the repo first, at the `--verdict` path, since each row names its file there.
 
 Research batches since batch 18 apply through the standing ruling maps and
 `npm run heal` — there is no `apply-research-batch-N.ts` any more

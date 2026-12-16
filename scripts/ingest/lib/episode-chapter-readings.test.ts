@@ -3,8 +3,14 @@
 // sentences from docs/restructure/2026-12-16-rm78-step3/greedy-held.jsonl where a rule needs one. No case here rests
 // on what chaptersNamedAnywhere names inside a page list with a comma (builder N narrows that while this is built).
 import { describe, expect, it } from 'vitest';
+import type { StoredEpisodeChapterRow } from './episode-chapters';
+import type { HeldRow, PositionClient } from './episode-chapters-write';
 import {
   PACKET_REASONS,
+  applyReadings,
+  readingLists,
+  readingsReport,
+  verdictFault,
   buildPackets,
   checkFolders,
   checkReading,
@@ -26,6 +32,7 @@ import {
   type PacketSource,
   type Reading,
   type ReadingList,
+  type ReadingFile,
   type ReadingRow,
   type TableReader,
 } from './episode-chapter-readings';
@@ -663,5 +670,142 @@ describe('rows from a reading', () => {
     expect(() => rowsFromReading(wtPacket(), bad, 'v.json')).toThrow(/fails its check/);
     expect(() => rowsFromReading(wtPacket(), wtReading(), '')).toThrow(/verdict/);
     expect(() => rowsFromReading(packet([list(85, WT, { writer: 'scraper' })]), wtReading(), 'v.json')).toThrow(/writer "scraper" is not one of the table's words/);
+  });
+});
+
+// ————————————————————————————————— the apply (builder Y, decision 13)
+
+/** a fake episode_chapters behind the writer's client, as the writer's own tests have it: reads paged by range with an
+ * exact count; rpc replaces each list whole when the rows it deletes are exactly its `replaces` */
+function fakeStore(rows: StoredEpisodeChapterRow[] = []) {
+  let id = 100;
+  let table: HeldRow[] = rows.map((r) => ({ ...r, id: ++id }));
+  const reads: string[][] = [], calls: unknown[][] = [];
+  type Sent = { series_id: string; episode: number | null; watch_position: number | null; replaces: number[]; rows: object[] };
+  const client: PositionClient = {
+    from: () => ({
+      select: (columns: string) => {
+        let ids: string[] = [];
+        const q = {
+          in: (_c: 'series_id', v: string[]) => { ids = v; return q; },
+          order: () => q,
+          range: (from: number, to: number) => {
+            if (from === 0) reads.push(ids);
+            const all = table.filter((r) => ids.includes(r.series_id)).sort((a, b) => a.series_id.localeCompare(b.series_id) || (a.episode ?? 0) - (b.episode ?? 0) || a.seq - b.seq);
+            const cols = columns.split(', ');
+            return Promise.resolve({ data: all.slice(from, to + 1).map((r) => Object.fromEntries(cols.map((c) => [c, r[c as keyof HeldRow]])) as HeldRow), count: all.length, error: null });
+          },
+        };
+        return q;
+      },
+    }),
+    rpc: (_fn, args) => {
+      const lists = args.lists as Sent[];
+      calls.push(lists);
+      const answer = lists.map((l) => {
+        const here = (r: HeldRow) => r.series_id === l.series_id && r.episode === l.episode && r.watch_position === l.watch_position;
+        const gone = table.filter(here);
+        table = [...table.filter((r) => !here(r)), ...l.rows.map((r, i) => ({ ...(r as object), series_id: l.series_id, episode: l.episode, watch_position: l.watch_position, seq: i + 1, id: ++id }) as HeldRow)];
+        return { series_id: l.series_id, episode: l.episode, watch_position: l.watch_position, deleted: gone.length, inserted: l.rows.length };
+      });
+      return Promise.resolve({ data: answer, error: null });
+    },
+  };
+  return { client, reads, calls, table: () => table };
+}
+
+describe('builder Y: the readings\' apply (decision 13)', () => {
+  const KEPT = 'docs/restructure/2026-12-16-rm78-step3/readings';
+  const files = () => [
+    { name: 'wt', packet: wtPacket() },
+    { name: 'two', packet: packet([list(1, '7 (most)', { writer: 'manual' }), list(2, '8 (?)', { writer: 'manual' })], 'two') },
+    { name: 'later', packet: packet([list(1, '9')], 'later') },
+  ];
+  const readings = () => [
+    { name: 'wt', path: 'r/wt.json', json: wtReading() },
+    { name: 'two', path: 'r/two.json', json: { series_id: 'two', lists: [answer(1, '7 (most)', [row(7, '7 (most)', { extent: 'shortened' })]), answer(2, '8 (?)', [], { outcome: 'needs_research', question: 'Is 8 shown?', remark: 'the guide is silent' })] } },
+  ];
+  const runs: string[] = [];
+  const go = (store: ReturnType<typeof fakeStore>, mode: Parameters<typeof applyReadings>[0]['mode'], o: { readings?: ReadingFile[]; verdict?: string; only?: Set<string> } = {}) =>
+    applyReadings({ client: store.client, packets: files(), readings: o.readings ?? readings(), verdict: o.verdict ?? KEPT, only: o.only, mode, log: () => {}, run: { start: async () => 1, finish: async (_i, status, _c, note) => { runs.push(`${status}: ${note}`); } } });
+
+  it('the dry run: every reading checked, its rows planned through the writer, research and unread named', async () => {
+    const store = fakeStore();
+    const { got, plan, written } = await go(store, { mode: 'dry' });
+    expect(written).toBeNull();
+    expect(store.calls).toEqual([]);
+    expect(store.reads).toEqual([['two', 'wt']]);
+    expect(got.failures).toEqual([]);
+    expect(got.unread).toEqual(['later']);
+    expect(got.lists.map((l) => [l.series_id, l.episode, l.rows.length, l.rows[0].verdict, l.rows[0].written_by])).toEqual([
+      ['wt', 85, 4, `${KEPT}/wt.json`, 'afg'],
+      ['two', 1, 1, `${KEPT}/two.json`, 'manual'],
+    ]);
+    expect(got.research).toEqual([{ file: 'two', series_id: 'two', episode: 2, sentence: '8 (?)', question: 'Is 8 shown?', remark: 'the guide is silent' }]);
+    expect(plan!.counts).toEqual({ new: 2, same: 0, replacement: 0 });
+    const report = readingsReport(got, plan!);
+    expect(report.lines).toEqual([
+      '  readings: 3 lists checked, every one passes; 2 answered with rows, 1 sent to research',
+      '  packet files with no reading yet: 1 (later)',
+      '  lists: new 2 · replacement 0 · held the same 0 (skipped)',
+      '  to write: 2 lists, 5 rows',
+      '  rows by extent: partially_adapted 2 · whole 2 · shortened 1',
+      '  rows by writer: afg 4 · manual 1',
+      '  rows by series: wt 4 · two 1',
+      '  lists sent to research, by series: two 1',
+    ]);
+    expect(report.out).toBe(`wt, episode 85 [new] (wt.json): ${WT}\n  → #1 157 partially_adapted pp 10-19 · #2 158 whole · #3 159 whole · #4 160 partially_adapted pp 1-11 [afg · derived · anime_filler_guide · ${KEPT}/wt.json]\ntwo, episode 1 [new] (two.json): 7 (most)\n  → #1 7 shortened [manual · researched · ${KEPT}/two.json]\n`);
+    expect(report.researchOut).toBe('two, episode 2 (two.json): 8 (?)\n  question: Is 8 shown?\n  remark: the guide is silent\n');
+  });
+  it('one failing list stops the run before anything is read', async () => {
+    const store = fakeStore();
+    const bad = readings(); (bad[0].json as Reading).lists[0].sentence = 'x';
+    const { got, plan } = await go(store, { mode: 'dry' }, { readings: bad });
+    expect(plan).toBeNull();
+    expect(store.reads).toEqual([]);
+    expect(got.failures).toHaveLength(1);
+    expect(got.failures[0]).toMatch(/^FAIL wt ep 85: sentence differs/);
+    const ghost = [...readings(), { name: 'ghost', path: 'r/ghost.json', json: {} }];
+    expect((await go(fakeStore(), { mode: 'dry' }, { readings: ghost })).got.failures).toEqual(['FAIL ghost: r/ghost.json has no packet']);
+  });
+  it('the verdict is a path inside the repo', async () => {
+    for (const v of ['/private/tmp/r', '../r', 'docs/../r', 'C:/r', 'docs\\r', '']) expect(verdictFault(v), v).not.toBeNull();
+    expect(verdictFault(KEPT)).toBeNull();
+    await expect(go(fakeStore(), { mode: 'dry' }, { verdict: '/private/tmp/r' })).rejects.toThrow(/not a path inside the repo/);
+    expect(readingLists(files(), readings(), `${KEPT}/`).lists[0].rows[0].verdict).toBe(`${KEPT}/wt.json`);
+  });
+  it('--series narrows the readings and the packets alike', async () => {
+    const { got } = await go(fakeStore(), { mode: 'dry' }, { only: new Set(['two']) });
+    expect([got.checked, got.lists.map((l) => l.series_id), got.unread]).toEqual([2, ['two'], []]);
+  });
+  it('the apply writes through the writer, held to the dry run, and a second dry run finds every list the same', async () => {
+    const store = fakeStore();
+    const { plan } = await go(store, { mode: 'dry' });
+    const held = { mode: 'apply' as const, expectRows: plan!.toWrite.rows, expectLists: plan!.toWrite.lists, expectPlan: plan!.hash, replace: false };
+    await expect(go(store, { ...held, expectRows: 4 })).rejects.toThrow(/the dry run read said 2 and 4: refused, nothing written/);
+    expect(store.calls).toEqual([]);
+    const { written } = await go(store, held);
+    expect(written).toEqual({ lists: 2, rows: 5 });
+    expect(store.calls).toHaveLength(1);
+    expect(store.table().map((r) => [r.series_id, r.episode, r.seq, r.chapter, r.extent, r.verdict])).toEqual([
+      ['wt', 85, 1, 157, 'partially_adapted', `${KEPT}/wt.json`], ['wt', 85, 2, 158, 'whole', `${KEPT}/wt.json`], ['wt', 85, 3, 159, 'whole', `${KEPT}/wt.json`], ['wt', 85, 4, 160, 'partially_adapted', `${KEPT}/wt.json`],
+      ['two', 1, 1, 7, 'shortened', `${KEPT}/two.json`],
+    ]);
+    expect(runs.at(-1)).toBe(`ok: apply-episode-chapter-readings: 2 lists (5 rows) read from ${KEPT}; 0 held the same; 1 lists sent to research (RM78 step 3)`);
+    expect((await go(store, { mode: 'dry' })).plan!.counts).toEqual({ new: 0, same: 2, replacement: 0 });
+  });
+  it('a replacement needs --replace, and P8 holds a derivation writer off a researched position', async () => {
+    const stored = (writer: 'manual' | 'afg'): StoredEpisodeChapterRow => ({ series_id: 'wt', episode: 85, watch_position: null, seq: 1, work: null, volume: null, chapter: 157, extent: 'whole', pages_from: null, pages_to: null, reshown: false, first_episode: null, note: null, written_by: writer, source_kind: null, certainty: 'researched', verdict: 'v' });
+    const mine = fakeStore([stored('afg')]);
+    const { plan } = await go(mine, { mode: 'dry' });
+    expect(plan!.counts).toEqual({ new: 1, same: 0, replacement: 1 });
+    const held = { mode: 'apply' as const, expectRows: plan!.toWrite.rows, expectLists: plan!.toWrite.lists, expectPlan: plan!.hash, replace: false };
+    await expect(go(mine, held)).rejects.toThrow(/would replace stored rows and --replace was not given/);
+    expect((await go(mine, { ...held, replace: true })).written).toEqual({ lists: 2, rows: 5 });
+    const theirs = fakeStore([stored('manual')]);
+    const p8 = (await go(theirs, { mode: 'dry' })).plan!;
+    expect(readingsReport((await go(theirs, { mode: 'dry' })).got, p8).lines.at(-1)).toBe("  P8: 1 lists of a derivation writer would replace a researched position's rows; --apply refuses the run: wt, episode 85");
+    await expect(go(theirs, { mode: 'apply', expectRows: p8.toWrite.rows, expectLists: p8.toWrite.lists, expectPlan: p8.hash, replace: true })).rejects.toThrow(/^P8: 1 lists/);
+    expect(theirs.calls).toEqual([]);
   });
 });
