@@ -178,11 +178,46 @@ an archived copy. Everything else in their fetch rule stands.
   live host's robots file where there is one: no rule of Sean's is in play, and his words of 2026-12-16 cover it
   ("this can sometimes be the only way info still exists"). It is labeled the same way, "archive of <host>, captured
   <date>", and its `lineage` adds "page gone" (hajime-no-ippo-the-fighting 102's NTV page, raised by its verifier).
-- **A scan site is not a source.** Pages of a manga served by a fan-translation or scan site (MangaDex and the
-  like) are not read: MangaDex's own robots file disallows its page endpoint (`/at-home/`) for every agent, and a
-  fan scan of a licensed work is no source for this catalog until Sean says by name that it is. A site's listing of
-  chapter numbers and titles is a lead at most. (Added 2026-12-16 after wave 5: an agent read twelve pages of an
-  orange chapter that way; the read was struck, its files removed, and the list judged again without it.)
+- **A fan scan may be a source** (Sean, 2026-12-16, call 53; it replaces this section's first wording of the same day,
+  which barred it). A fan's scan of the published pages is the chapter itself, and sometimes the only place a
+  chapter's content can be read. The rules for it:
+  - *After the others, never in place of them.* The publisher's and the licensor's own free pages first (a first
+    chapter, a preview, a free-to-read run), then the fan-written sources. A scan is read where those leave the ask
+    open, or to confirm what they say.
+  - *The site's own rules stand.* Its robots file is read first and alone. A path it disallows is not read: MangaDex
+    disallows its page endpoint (`/at-home/`) for every agent, so its pages are not read, though its chapter listing
+    is. A robots file that names an Anthropic agent, a sign-in, a CAPTCHA or a challenge, a changed client name and a
+    proxy are stops as everywhere in this protocol.
+  - *Labeled.* The source's `lineage` begins "fan scan: <group or uploader>, <site>, read <date>", and its `shows`
+    says which pages were read (the scan's own page numbers, never passed off as the printed volume's). A list
+    that rests on a fan scan alone says so in `finding`, is `medium` at most, and carries a line in
+    `flags_for_sean`: "fan scan only". Every such list is found by one search and gets a second check: another
+    group's scan, an official page, or Sean by hand.
+  - *The chapter is identified before it is read.* Scan groups number chapters their own way (by volume, by
+    magazine issue, two chapters joined). The chapter is matched by its title or its events to the numbering our
+    stored rows use, and the verdict says how it was matched.
+  - *Calibrated.* Before a scan site settles an open list, the same site is read for one chapter of a list this
+    catalog already holds at high confidence, and the verdict says whether it lined up.
+  - *Read, never kept.* Events are described and pages cited. No page image goes into the repo or a verdict, no
+    page's text is copied out beyond a line or two that identifies a scene, and the agent removes what it
+    downloaded from its scratch folder before it finishes.
+  - *A lead as well as a source.* What a scan shows (a title, a scene, a character's first page) is a search term
+    for the other sources, and the verdict says what it led to.
+  - *Three ways a page is read, in this order.* (1) An agent reads it, where the site's own rules allow. (2) Where
+    they do not, or a sign-in or a challenge stands in the way, the agent stops and writes the page into
+    `could_not_reach` with exactly which pages would settle the ask (often two or three: a chapter's first page, its
+    last, the page of one scene); Sean opens them in his own browser, signing in or answering the challenge himself,
+    and the session reads what he has open or the screenshots he saves to a folder outside the repo. Such a source's
+    `lineage` says "read in Sean's browser, <site>, <date>" (and "fan scan: …" where it is one). No agent pages
+    through a site behind a sign-in or a challenge that Sean cleared. (3) Where no page can be read at all, the
+    chapters verified on either side bracket the gap (verified through 40 and from 43 on: the unread pair is 41 and
+    42), and the verdict says the placement is an inference from its neighbors, never a reading.
+  - *The citation outlives the link.* Scan sites go down and move. The source says what was seen (the chapter's
+    title as shown, the scene, the scan's page number), by whom it was scanned where the site says, and the date
+    read, so the fact stands when the address no longer answers; a dead link is re-found by those words, not
+    dropped.
+  - *No copy is kept* unless Sean says so for a page that is the only proof of a fact; then it is kept outside the
+    repo, and the verdict says where.
 - **Still a stop:** a robots file that names an Anthropic agent with `Disallow: /` (no page of that host, live or
   archived); any changed client name, any proxy, any answer to a CAPTCHA or a challenge. None of these is done on any
   instruction.
