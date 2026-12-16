@@ -3,16 +3,16 @@ lists whose rows differ from ec-all.jsonl: round one alone 0; with the second ro
 
 second round: 796 lists read again (796 read, 0 kept as the first round left them)
 newly converted 391; of them among the 603 plain lists 391
-  rows 1286: few_pages 4 · moved_scene 74 · partially_adapted 607 · whole 601
-  rule 27: 334 lists; rows moved_scene 47 · partially_adapted 607 · whole 450
+  rows 1286: few_pages 4 · moved_scene 74 · partially_adapted 603 · whole 605
+  rule 27: 333 lists; rows moved_scene 47 · partially_adapted 603 · whole 450
   rule 28: 8 lists; rows few_pages 4 · moved_scene 2 · whole 24
-  rule 29: 133 lists; rows few_pages 2 · moved_scene 74 · partially_adapted 111 · whole 274
-  rule 30: 7 lists; rows partially_adapted 8 · whole 20
+  rule 29: 134 lists; rows few_pages 2 · moved_scene 74 · partially_adapted 111 · whole 278
+  rule 30: 8 lists; rows partially_adapted 8 · whole 24
   rule 31: 2 lists; rows partially_adapted 1 · whole 6
-  by the set of rules: 27 246 · 27+29 81 · 29 47 · 28 5 · 27+30 4 · 28+29 3 · 27+29+30 2 · 31 1 · 27+31 1 · 30 1
+  by the set of rules: 27 245 · 27+29 81 · 29 47 · 28 5 · 27+30 4 · 28+29 3 · 27+29+30 2 · 31 1 · 29+30 1 · 27+31 1 · 30 1
 
-of the 603: converted 391; still waiting 212: neighbor_uncountable 70 · stray_unheld 69 · outside_researched_range 53 · overlap_three_or_more 20
-  first reason → now: shared_chapter → converted 250 · outside_start_end → converted 139 · outside_start_end → stray_unheld 68 · neighbor_uncountable → neighbor_uncountable 65 · outside_start_end → outside_researched_range 53 · shared_chapter → overlap_three_or_more 10 · outside_start_end → overlap_three_or_more 10 · outside_start_end → neighbor_uncountable 4 · listed_twice → converted 2 · shared_chapter → stray_unheld 1 · shared_chapter → neighbor_uncountable 1
+of the 603: converted 391; still waiting 212: neighbor_uncountable 70 · stray_unheld 68 · outside_researched_range 54 · overlap_three_or_more 20
+  first reason → now: shared_chapter → converted 250 · outside_start_end → converted 139 · outside_start_end → stray_unheld 67 · neighbor_uncountable → neighbor_uncountable 65 · outside_start_end → outside_researched_range 54 · shared_chapter → overlap_three_or_more 10 · outside_start_end → overlap_three_or_more 10 · outside_start_end → neighbor_uncountable 4 · listed_twice → converted 2 · shared_chapter → stray_unheld 1 · shared_chapter → neighbor_uncountable 1
 
 the checks on the second round
   ok   positions read = lists read: 9417 = 9417
@@ -20,23 +20,31 @@ the checks on the second round
   ok   entries agree, over the lists both passes split into as many entries: 12477 = 12477
   ok   converted lists the two passes split differently = 0: 0 = 0
   ok   converted lists the plain pass does not read as plain = 0: 0 = 0
-  ok   rows = the converted lists’ chapters (plain pass, a number a list names twice counted once): 16744 = 16744
-  ok   converted lists whose rows are not the plain pass’s chapters in seq order, a repeat at its first place, seq 1..n = 0: 0 = 0
+  ok   rows = the converted lists’ chapters (plain pass): 15458 = 15458
+  ok   converted lists whose rows are not the plain pass’s chapters in seq order, seq 1..n = 0: 0 = 0
   ok   rows on a waiting list = 0: 0 = 0
-  ok   whole rows whose chapter another position of the series names, but the earlier list of a later stray (rule 29), a row an earlier list names only outside its own run, or the untouched side of a rule 28 pair = 0: 0 = 0
-  ok   whole rows whose chapter any other position’s sentence names anywhere, but those same three (a namer with words never) = 0: 0 = 0
-  ok   partially_adapted rows neither at an edge shared with the neighboring position nor on the earlier’s END where neighbors face (strays and unshared decimals set aside) on one or two chapters, nor on identical neighbors = 0: 0 = 0
+  ok   whole rows whose chapter another position of the series names = 0: 0 = 0
+  ok   whole rows whose chapter any other position’s sentence names anywhere = 0: 0 = 0
+  ok   partially_adapted rows not at an edge shared with the neighboring position = 0: 0 = 0
   ok   converted lists of a series not counted in chapters = 0: 0 = 0
-  ok   converted lists with a chapter outside their stored START to END (rule 30: a derived row only by an integer above END; a researched row by its whole part, but a few pages or a moved scene) = 0: 0 = 0
-  ok   rule 27 by hand: rows partially_adapted on the earlier’s END where neighbors face (strays and unshared decimals set aside) on one or two chapters, or on identical neighbors, and nowhere else = 0: 0 = 0
-  ok   rule 28 by hand: rows few_pages where a researched START or END leaves out the chapter its neighbor ends or starts on, and nowhere else = 0: 0 = 0
-  ok   rule 29 by hand: rows moved_scene where an earlier position holds the chapter inside its own run and no rule above sizes it, and nowhere else = 0: 0 = 0
-  ok   rule 31: converted lists with two rows of one chapter, or researched lists naming a number twice = 0: 0 = 0
+  ok   converted lists with a chapter outside their stored START to END = 0: 0 = 0
+  ok   second round: rows = its lists’ chapters (plain pass), a number named twice counted once (held also by the order check below: any count that differs differs on a list): 1286 = 1286
+  ok   second round: lists whose rows are not the plain pass’s chapters in seq order, a repeat at its first place, seq 1..n = 0: 0 = 0
+  ok   second round: whole rows another position names plainly with no excuse found by hand (the earlier holder of a later stray, the untouched side of a rule 28 pair, the other list’s own stray; held also by rule 27, 28 and 29 by hand, the stray, outside and words-or-filler checks) = 0: 0 = 0
+  ok   second round: whole rows any other sentence names anywhere, but with that excuse from a plain sentence (held also by rule 27, 28 and 29 by hand, the stray, outside and words-or-filler checks) = 0: 0 = 0
+  ok   converted lists with a chapter outside their stored START to END (rule 30: second-round lists; a derived list by any whole number above END, decision D; a researched row by its whole part, but a few pages or a moved scene) = 0: 0 = 0
+  ok   rule 27 by hand: second-round rows partially_adapted on the edge by rank (decision C) of neighbors sharing one or two, or on identical neighbors, and nowhere else = 0: 0 = 0
+  ok   rule 28 by hand: second-round rows few_pages where a researched START or END leaves out the chapter its neighbor agrees on (decision E), and nowhere else = 0: 0 = 0
+  ok   rule 29 by hand: second-round rows moved_scene where an earlier position holds the chapter inside its own run and no rule above sizes it, and nowhere else = 0: 0 = 0
+  ok   rule 27 and decision F: second-round lists in a pair whose sized edge leaves a researched START to END = 0: 0 = 0
+  ok   rule 31: second-round lists with two rows of one chapter, or researched lists naming a number twice = 0: 0 = 0
   ok   rule 33: second-round derived whole rows below the previous position’s highest that no earlier position holds inside its run = 0: 0 = 0
-  ok   rule 33: converted lists sharing three chapters or more with a neighbor, not identical = 0: 0 = 0
-  ok   second-round lists converted with a chapter a sentence with words names = 0: 0 = 0
+  ok   rule 33: second-round lists sharing three chapters or more with a neighbor, not identical = 0: 0 = 0
+  ok   second-round lists converted with a chapter a sentence with words or a filler row names = 0: 0 = 0
+  ok   decision I: rows whose written_by, source_kind or certainty is not the position’s own by hand (worked_out exactly on a rule’s partially_adapted, few_pages or moved_scene row; on a first-round list on its partially_adapted row) = 0: 0 = 0
+  ok   first-round lists whose rows the second round changed, row for row (of 6217) = 0: 0 = 0
 
-examples, rule 27 (334 lists, 50 series)
+examples, rule 27 (333 lists, 50 series)
   delicious-in-dungeon 14 [afg, START 31 END 33]: 15, 31-33 → #1 15 moved_scene (worked_out) [rule 29, ep 7] · #2 31 whole · #3 32 whole · #4 33 partially_adapted (worked_out) [rule 27, ep 15] | ep 7: 14-16 | ep 15: 33-34
   naruto-shippuden 198 [afg, START 453 END 455]: 453-455 → #1 453 partially_adapted (worked_out) [rule 27, ep 197] · #2 454 partially_adapted (worked_out) [rule 27, ep 199] · #3 455 partially_adapted (worked_out) [rule 27, ep 199] | ep 197: 451-453 | ep 199: 454, 455, 456, 457
   one-punch-man 13 [afg, START 38 END 42]: 38-42 → #1 38 whole · #2 39 whole · #3 40 whole · #4 41 partially_adapted (worked_out) [rule 27, ep 14] · #5 42 partially_adapted (worked_out) [rule 27, ep 14] | ep 14: 41-45
@@ -54,7 +62,7 @@ examples, rule 28 (8 lists, 4 series)
   seraph-of-the-end-vampire-reign 14 [manual, START 19 END 22]: 19-20, 22, 21 → #1 19 whole · #2 20 whole · #3 22 whole [rule 28, ep 15] · #4 21 whole [rule 29, ep 6] | ep 15: 23, 22, 18, 37 | ep 6: 6, 21, 7
   x 6 [manual, START 15 END 21]: 15-21 → #1 15 whole · #2 16 whole · #3 17 whole · #4 18 whole · #5 19 whole · #6 20 whole · #7 21 whole [rule 28, ep 8] | ep 8: 10, 21, 22-23
 
-examples, rule 29 (133 lists, 36 series)
+examples, rule 29 (134 lists, 36 series)
   delicious-in-dungeon 7 [afg, START 14 END 16]: 14-16 → #1 14 whole · #2 15 whole [rule 29, ep 14] · #3 16 whole | ep 14: 15, 31-33
   oshi-no-ko 1 [afg, START 1 END 10]: 1-10 → #1 1 whole · #2 2 whole · #3 3 whole · #4 4 whole · #5 5 whole · #6 6 whole · #7 7 whole · #8 8 whole · #9 9 whole · #10 10 whole [rule 29, ep 4] | ep 4: 10, 17-19
   attack-on-titan 39 [afg, START 54 END 59]: 54-59 → #1 54 whole [rule 29, ep 43] · #2 55 whole · #3 56 whole · #4 57 whole [rule 29, ep 41] · #5 58 whole · #6 59 partially_adapted (worked_out) [rule 27, ep 41] | ep 43: 54, 62-65 | ep 41: 57, 59-61
@@ -66,12 +74,13 @@ examples, rule 29 (133 lists, 36 series)
   demon-slayer-kimetsu-no-yaiba 25 [afg, START 50 END 53]: 50-51, 53 → #1 50 partially_adapted (worked_out) [rule 27, ep 24] · #2 51 whole [rule 29, ep 26] · #3 53 partially_adapted (worked_out) [rule 27, ep 26] | ep 24: 48-50 | ep 26: 51-54
   spy-x-family 1 [afg, START 1 END 1]: 1 → #1 1 whole [rule 29, ep 3] | ep 3: 1, 3
 
-examples, rule 30 (7 lists, 7 series)
+examples, rule 30 (8 lists, 8 series)
   blue-exorcist 47 [afg, START 61 END 64]: 61-64, 64.5 → #1 61 partially_adapted (worked_out) [rule 27, ep 46] · #2 62 whole · #3 63 whole · #4 64 partially_adapted (worked_out) [rule 27, ep 48] · #5 64.5 whole [rule 30, ep null] | ep 46: 59-61 | ep 48: 64-66
   naruto-shippuden 340 [afg, START 590 END 592]: 589-592 → #1 589 whole [rule 30, ep null] · #2 590 whole · #3 591 whole · #4 592 partially_adapted (worked_out) [rule 27, ep 341] | ep 341: 592-594
   chained-soldier 15 [afg, START 52 END 54]: 52, 54, 56.5 → #1 52 partially_adapted (worked_out) [rule 27, ep 14] · #2 54 whole [rule 29, ep 18] · #3 56.5 whole [rule 30, ep null] | ep 14: 49-52 | ep 18: 54, 60, 63-65 | ep 16: 55-59
   one-piece 459 [afg, START 551 END 551]: 549-551 → #1 549 partially_adapted (worked_out) [rule 27, ep 452] · #2 550 whole [rule 30, ep null] · #3 551 partially_adapted (worked_out) [rule 27, ep 460] | ep 452: 549 | ep 460: 551
   jujutsu-kaisen 48 [afg, START 139 END 141]: 138-141 → #1 138 whole [rule 30, ep null] · #2 139 whole · #3 140 whole · #4 141 partially_adapted (worked_out) [rule 27, ep 49] | ep 49: 141-144
+  my-dress-up-darling 14 [afg, START 48 END 49]: 40-41, 48-49 → #1 40 whole [rule 30, ep null] · #2 41 whole [rule 30, ep null] · #3 48 whole · #4 49 whole | ep 15: 41-43, 50
   spy-x-family 39 [afg, START 61 END 61]: 61, 62.1, 62.2 → #1 61 whole · #2 62.1 whole [rule 30, ep null] · #3 62.2 whole [rule 30, ep null]
   black-clover 171 [afg, START 272 END 275]: 270-275 → #1 270 whole [rule 30, ep null] · #2 271 whole [rule 30, ep null] · #3 272 whole · #4 273 whole · #5 274 whole · #6 275 partially_adapted (worked_out) [rule 27, ep 172] | ep 172: 275-279
 
@@ -79,13 +88,13 @@ examples, rule 31 (2 lists, 2 series)
   to-your-eternity 12 [afg, START 28 END 31]: 28, 28, 30-31 → #1 28 whole · #2 30 whole · #3 31 whole
   tougen-anki 3 [afg, START 6 END 10]: 6-7, 6, 9-10 → #1 6 whole · #2 7 whole · #3 9 whole · #4 10 partially_adapted (worked_out) [rule 27, ep 4] | ep 4: 10-14
 
-still waiting, stray_unheld (69)
+still waiting, stray_unheld (68)
   a-couple-of-cuckoos 25: 57-58, 61 → 57 below ep 24's 60, held by no earlier position
   call-of-the-night 15: 48-51, 54 → 48 below ep 14's 53, held by no earlier position
   hells-paradise 17: 46, 57-59 → 46 below ep 16's 56, held by no earlier position
   jujutsu-kaisen 56: 164-167 → 165 below ep 55's 167, held by no earlier position
-  the-100-girlfriends-who-really-really-really-really-really-love-you 24: 50, 37 → 37 below ep 23's 49, held by no earlier position
-  vinland-saga 3: 8-11 → 8 below ep 2's 9, held by no earlier position
+  the-100-girlfriends-who-really-really-really-really-really-love-you 35: 79, 134 → 79 below ep 34's 83, held by no earlier position
+  vinland-saga 29: 52, 61-62 → 52 below ep 28's 60, held by no earlier position
 
 still waiting, neighbor_uncountable (70)
   attack-on-titan 88: 131-134 → ep 89: 135-139 + vol-34 extended-ending pages
@@ -103,13 +112,13 @@ still waiting, overlap_three_or_more (20)
   kenichi-the-mightiest-disciple 2: 3-5, 8-9 → 3 with ep 3: 3, 8, 9
   one-punch-man 20: 66-67, 69-74 → 4 with ep 19: 67, 69, 70, 71
 
-still waiting, outside_researched_range (53)
-  beelzebub 46: 97-101 → 97 outside 98 to 101
+still waiting, outside_researched_range (54)
+  beelzebub 45: 95-98 → 97 outside 98 to 101 (ep 46, its rule 27 partner)
   dagashi-kashi 12: 65, 64, 68, 49 → 64 outside 65 to 68
-  inuyasha 185: 494, 512, 519-520 → 494 outside 519 to 520
-  saint-seiya-knights-of-the-zodiac 46: 32 → 32 outside 31 to 31
-  saint-seiya-knights-of-the-zodiac 56: 35 → 35 outside 34 to 34
-  saint-seiya-knights-of-the-zodiac 67: 41 → 41 outside 40 to 40
+  komi-cant-communicate 9: 51, 48, 43, 52-53 → 48 outside 51 to 53
+  saint-seiya-knights-of-the-zodiac 48: 33 → 33 outside 32 to 32
+  saint-seiya-knights-of-the-zodiac 59: 36 → 36 outside 35 to 35
+  saint-seiya-knights-of-the-zodiac 71: 43 → 43 outside 42 to 42
 
 the brief's named cases
   a-couple-of-cuckoos 34: a-couple-of-cuckoos 34 [afg, START 100 END 105]: 100-105 → #1 100 whole · #2 101 whole · #3 102 whole · #4 103 whole · #5 104 partially_adapted (worked_out) [rule 27, ep 35] · #6 105 partially_adapted (worked_out) [rule 27, ep 35] | ep 35: 104-109
@@ -140,4 +149,48 @@ moved_scene rows on the later list's stored START that is also the earlier partn
   cardcaptor-sakura 9 8-9 (START 8) / ep 8 8, 10 (END 8): 8
 moved_scene rows whose earlier mention is above that earlier list's own END (a flash-forward there?): 0
 overlap_three_or_more lists: 20; of them at facing edges 8, not facing 12
-tally: converted 6608 lists, 16744 rows; second round converted 391, gap pairs 23; still waiting in the second round {"no_sentence":0,"unknown_writer":0,"worded_entry":0,"uncountable_entry":0,"odd_number":0,"work_not_stored":0,"outside_start_end":0,"listed_twice":0,"shared_chapter":223,"neighbor_uncountable":40,"overlap_three_or_more":20,"stray_unheld":69,"outside_researched_range":53}
+tally: converted 6608 lists, 16744 rows; second round converted 391, gap pairs 23; still waiting in the second round {"no_sentence":0,"unknown_writer":0,"worded_entry":0,"uncountable_entry":0,"odd_number":0,"work_not_stored":0,"outside_start_end":0,"listed_twice":0,"shared_chapter":223,"neighbor_uncountable":40,"overlap_three_or_more":20,"stray_unheld":68,"outside_researched_range":54}
+
+one-sided: 42
+  the-seven-deadly-sins, 37: 130-131, 138-139 → 130 by rule 28 | ep 36: 127-130 (waits: neighbor_uncountable, ep 35: Side Story 3)
+  the-seven-deadly-sins, 79: 271, 287-289 → 289 by rule 27 | ep 80: 271-273, 289-292 (waits: shared_chapter, 271, also ep 78, 79)
+  black-lagoon, 26: 51-56 → 56 by rule 27 | ep 27: 56-63 (waits: neighbor_uncountable, ep 28: 64-69 + 72-73 (interleaved))
+  welcome-to-demon-school-iruma-kun, 76: 178, 181 → 181 by rule 27 | ep 77: 178-181 (waits: stray_unheld, 179 below ep 76's 181, held by no earlier position)
+  welcome-to-demon-school-iruma-kun, 85: 187-189, 191 → 191 by rule 27 | ep 86: 189-193 (waits: stray_unheld, 190 below ep 85's 191, held by no earlier position)
+  attack-on-titan, 43: 54, 62-65 → 62 by rule 27 | ep 42: 53, 62, 62 (waits: stray_unheld, 53 below ep 41's 61, held by no earlier position)
+  attack-on-titan, 71: 110-111 → 110 by rule 27 | ep 72: 110-112 (waits: shared_chapter, 112, named with words in ep 73)
+  haikyu, 55: 164-171 → 171 by rule 27 | ep 56: 149, 171-174 (waits: outside_researched_range, 149 outside 171 to 174)
+  chained-soldier, 10: 30-33, 35 → 35 by rule 27 | ep 11: 34-40 (waits: stray_unheld, 34 below ep 10's 35, held by no earlier position)
+  chained-soldier, 17: 59-62 → 59 by rule 27 | ep 16: 55-59 (waits: stray_unheld, 55 below ep 15's 56.5, held by no earlier position)
+  one-piece, 19: 5, 42 → 42 by rule 27 | ep 18: 22, 42 (waits: stray_unheld, 22 below ep 17's 41, held by no earlier position)
+  one-piece, 503: 588-589 → 589 by rule 27 | ep 504: 1, 589 (waits: stray_unheld, 1 below ep 503's 589, held by no earlier position)
+  one-piece, 899: 913, 915 → 915 by rule 27 | ep 901: 914-915 (waits: stray_unheld, 914 below ep 899's 915, held by no earlier position)
+  one-piece, 902: 915-916 → 915 by rule 27 | ep 901: 914-915 (waits: stray_unheld, 914 below ep 899's 915, held by no earlier position)
+  naruto, 98: 172, 173, 174 → 173 by rule 27 | ep 107: 173-175, 184 (waits: outside_researched_range, 184 outside 173 to 175)
+  hells-paradise, 9: 22-26, 28 → 28 by rule 27 | ep 10: 27-30 (waits: stray_unheld, 27 below ep 9's 28, held by no earlier position)
+  hells-paradise, 19: 63-67 → 66 by rule 27 | ep 20: 66-67, 71-74 (waits: shared_chapter, 71, named with words in ep 25)
+  hells-paradise, 23: 82-85 → 85 by rule 27 | ep 24: 68-70, 85 (waits: stray_unheld, 68 below ep 23's 85, held by no earlier position)
+  jujutsu-kaisen, 25: 76, 65-66 → 76 by rule 27 | ep 28: 73-76 (waits: stray_unheld, 73 below ep 25's 76, held by no earlier position)
+  jujutsu-kaisen, 32: 83-88 → 83 by rule 27 | ep 31: 80-83 (waits: shared_chapter, 80, also ep 30)
+  jujutsu-kaisen, 53: 154-158 → 154 by rule 27 | ep 52: 147, 153-155 (waits: stray_unheld, 147 below ep 51's 152, held by no earlier position)
+  jujutsu-kaisen, 54: 158, 160-162 → 162 by rule 27 | ep 55: 159, 162-164, 167 (waits: stray_unheld, 159 below ep 54's 162, held by no earlier position)
+  jujutsu-kaisen, 57: 167-170 → 167 by rule 27 | ep 56: 164-167 (waits: stray_unheld, 165 below ep 55's 167, held by no earlier position)
+  hunter-x-hunter-2011, 38: 66, 69 → 69 by rule 27 | ep 40: 68-70 (waits: stray_unheld, 68 below ep 38's 69, held by no earlier position)
+  hunter-x-hunter-2011, 41: 70-72 → 70 by rule 27 | ep 40: 68-70 (waits: stray_unheld, 68 below ep 38's 69, held by no earlier position)
+  hunter-x-hunter-2011, 66: 148-150, 152 → 152 by rule 27 | ep 67: 151-155 (waits: stray_unheld, 151 below ep 66's 152, held by no earlier position)
+  hunter-x-hunter-2011, 100: 235-238, 241 → 241 by rule 27 | ep 101: 238-242 (waits: stray_unheld, 239 below ep 100's 241, held by no earlier position)
+  hunter-x-hunter-2011, 124: 293-294 → 293 by rule 27 | ep 125: 290-291, 293-295 (waits: stray_unheld, 291 below ep 124's 294, held by no earlier position)
+  seraph-of-the-end-vampire-reign, 14: 19-20, 22, 21 → 22 by rule 28 | ep 15: 23, 22, 18, 37 (waits: outside_researched_range, 37 outside 23 to 23)
+  vinland-saga, 2: 5-7, 9 → 9 by rule 27 | ep 3: 8-11 (waits: stray_unheld, 8 below ep 2's 9, held by no earlier position)
+  beelzebub, 42: 88-90 → 89 by rule 27 | ep 43: 89-93 (waits: overlap_three_or_more, 3 with ep 44: 91, 92, 93)
+  demon-slayer-kimetsu-no-yaiba, 25: 50-51, 53 → 53 by rule 27 | ep 26: 51-54 (waits: stray_unheld, 52 below ep 25's 53, held by no earlier position)
+  tougen-anki, 18: 49, 51-53 → 51 by rule 27 | ep 17: 46-51 (waits: overlap_three_or_more, 3 with ep 16: 46, 48, 49)
+  tougen-anki, 31: 97, 101, 103, 102, 104 → 104 by rule 27 | ep 32: 104, 98, 105-106 (waits: stray_unheld, 98 below ep 31's 104, held by no earlier position)
+  tougen-anki, 33: 106-110 → 106 by rule 27 | ep 32: 104, 98, 105-106 (waits: stray_unheld, 98 below ep 31's 104, held by no earlier position)
+  the-summer-hikaru-died, 6: 13-16 → 14 by rule 27 | ep 5: 10-12, 14 (waits: stray_unheld, 10 below ep 2's 13, held by no earlier position)
+  black-clover, 38: 54, 56 → 56 by rule 27 | ep 39: 55-56 (waits: stray_unheld, 55 below ep 38's 56, held by no earlier position)
+  black-clover, 110: 182-183, 186 → 186 by rule 27 | ep 111: 183-184, 186-188 (waits: stray_unheld, 184 below ep 110's 186, held by no earlier position)
+  cardcaptor-sakura, 1: 1-2 → 2 by rule 27 | ep 2: 2, 10 (waits: outside_researched_range, 10 outside 2 to 2)
+  call-of-the-night, 5: 12-13, 15-16 → 16 by rule 27 | ep 6: 14, 16-18 (waits: stray_unheld, 14 below ep 5's 16, held by no earlier position)
+  sakamoto-days, 7: 19-22, 24 → 24 by rule 27 | ep 8: 20, 23-27 (waits: stray_unheld, 23 below ep 7's 24, held by no earlier position)
+  witch-watch, 5: 13, 15-16 → 16 by rule 27 | ep 6: 16, 12, 17 (waits: stray_unheld, 12 below ep 5's 16, held by no earlier position)

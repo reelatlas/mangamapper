@@ -23,6 +23,11 @@
 //                             (lib/episode-chapters-write.ts#applyPlan, the function replace_episode_chapters), under
 //                             one ingest_runs row; refused unless it computes exactly M lists of N rows to write whose
 //                             plan hashes H (a sentence or a stored row changed since the dry run)
+// RM78 step 3 (RECORD.md "The 603 plain lists: measured, then ruled", rules 27 to 33, builder P): every mode converts
+// with the second round (convertSeries(..., 2)); both dry runs print what it converts by rule and what still waits by
+// reason, and every list it converts with its rows, each row a rule sized marked with the rule. The checks hold its
+// rules a second way, by hand. A list the first round converts is never read again, so the top-up's held-the-same
+// count does not move; the second round's lists are new to the table.
 // The top-up never replaces: a list the table holds otherwise than the converter computes is listed and stops the
 // run, dry or not, and --replace is refused. A list the converter leaves waiting is never read or written by it.
 //   npx tsx --env-file=.env.ingest scripts/ingest/convert-episode-chapters.ts --top-up --dry-run
@@ -46,12 +51,16 @@ import {
 } from './lib/episode-chapters-write';
 import {
   DESIGN_FIGURES,
+  SECOND_ROUND_FROM,
+  SECOND_ROUND_WAITS,
   WAIT_ORDER,
   WAIT_WORDS,
   classOf,
   convertSeries,
   exampleText,
   proof,
+  oneSided,
+  sizedRowsText,
   spread,
   tally,
   type Check,
@@ -83,6 +92,33 @@ function stopOnMiss(checks: Check[]) {
   if (miss.length) throw new Error(`a miscount: ${miss.map((c) => c.name).join('; ')}. Nothing written`);
 }
 
+/** the second round (RM78 step 3, RECORD.md rules 27 to 33): what it read again, what it converted by each rule, what
+ * still waits by reason (the three reasons only it gives apart), and every list it converted with its rows, each row
+ * a rule sized or freed marked with the rule */
+function printSecondRound(all: SeriesConversion[], t: Tally) {
+  const x = t.second;
+  line(`\nThe second round (RM78 step 3, rules 27 to 33): the lists the first round left waiting for ${SECOND_ROUND_FROM.join(', ')}, read again`);
+  line(`  read again ${x.read} (${x.kept} kept as the first round left them: a sentence that is not plain)`);
+  line(`  newly converted ${x.converted} lists, ${sum(x.rows)} rows: ${fmt(x.rows)}`);
+  for (const [rule, b] of Object.entries(x.byRule).sort(([a], [b]) => Number(a) - Number(b))) line(`    rule ${rule}: ${b.lists} lists, rows ${fmt(b.rows)}`);
+  line('    (a list is counted under every rule that sized or freed a row of it)');
+  const theirs = SECOND_ROUND_WAITS as readonly string[];
+  line(`  still waiting ${sum(x.waiting)}: ${fmt(Object.fromEntries(Object.entries(x.waiting).filter(([k]) => !theirs.includes(k))))}`);
+  line(`    the second round's own (RECORD.md rule 33, for research): ${SECOND_ROUND_WAITS.map((k) => `${k} ${x.waiting[k]}`).join(' · ')}`);
+  line(`  neighbor pairs a rule 27 or 28 row is written across with a canon, mixed or unknown episode and no sentence between: ${x.gapPairs}`);
+  // decision F: a written list holding a rule 27 or 28 row whose partner list waits ("one-sided"); counted, never held
+  const sides = oneSided(all);
+  line(`  one-sided: ${sides.length} written lists hold a rule 27 or 28 row whose partner list waits (counted, never held: the session's call)`);
+  for (const o of spread(sides, 5)) line(`    ${o}`);
+  line('\n  Every list the second round converts (each written whole by --top-up --apply)');
+  for (const s of all) for (const l of s.lists) {
+    if (!l.second || l.wait) continue;
+    const sentenceOf = (e: number) => s.lists.find((y) => y.episode === e)?.sentence ?? 'null';
+    line(`    ${s.seriesId}, ${l.episode}: ${l.sentence ?? 'null'} → ${sizedRowsText(l, s.rows.filter((r) => r.episode === l.episode))}${l.partners.map((e) => ` | ep ${e}: ${sentenceOf(e)}`).join('')}`);
+  }
+}
+const sum = (m: Record<string, number>) => Object.values(m).reduce((a, b) => a + b, 0);
+
 /** --top-up: only the lists the table does not hold yet, never a replacement */
 async function topUp(positions: number, seriesCount: number, all: SeriesConversion[], t: Tally, checks: Check[]) {
   const mode = TOP_MODE;
@@ -90,6 +126,7 @@ async function topUp(positions: number, seriesCount: number, all: SeriesConversi
   const DRY = mode.mode === 'dry';
   line(`[convert-episode-chapters --top-up] ${positions} positions of ${seriesCount} series read${DRY ? ' — DRY RUN, nothing written' : ''}`);
   line(`  the converter converts ${t.lists.converted} of ${t.lists.read} lists (${t.rows.total} rows); ${t.lists.read - t.lists.converted} wait, never read or written here`);
+  printSecondRound(all, t);
   printChecks(checks);
   stopOnMiss(checks);
   const lists = listsOf(all.flatMap((s) => s.rows));
@@ -149,10 +186,12 @@ async function main() {
   for (const e of episodes) types.set(e.series_id, (types.get(e.series_id) ?? new Map()).set(e.number, e.type));
   const bySeries = new Map<string, ConvertPosition[]>();
   for (const p of stored) bySeries.set(p.series_id, [...(bySeries.get(p.series_id) ?? []), p]);
-  const all: SeriesConversion[] = [...bySeries].map(([id, ps]) =>
-    convertSeries(id, ps, { workNotStored: workNotStored(sourceType.get(id)), episodeTypes: types.get(id) ?? new Map() }));
+  const convert = (rounds: 1 | 2): SeriesConversion[] => [...bySeries].map(([id, ps]) =>
+    convertSeries(id, ps, { workNotStored: workNotStored(sourceType.get(id)), episodeTypes: types.get(id) ?? new Map() }, rounds));
+  const all = convert(2);
   const t = tally(all);
-  const pr = proof(stored, all, sourceType);
+  // the first round too: the proof holds every list it converts to the same rows in the second round's output (H2)
+  const pr = proof(stored, all, sourceType, { first: convert(1), episodeTypes: types });
   if (TOP_UP) return topUp(stored.length, bySeries.size, all, t, pr.checks);
 
   const classes = new Map<string, string[]>();
@@ -169,12 +208,13 @@ async function main() {
   line(`  rows by extent: ${fmt(t.rows.byExtent)}`);
   line(`  rows by written_by: ${fmt(t.rows.byWriter)}`);
   line(`  rows by certainty: ${fmt(t.rows.byCertainty)}`);
-  line(`  the boundary case: ${t.boundary.lists} lists, ${t.boundary.rows} rows partially_adapted`);
+  line(`  the boundary case (the first round): ${t.boundary.lists} lists, ${t.boundary.rows} rows partially_adapted`);
   line('\nWaiting for step 3, by reason (the first that applies)');
   line(`  lists ${t.lists.read - t.lists.converted}`);
-  for (const k of WAIT_ORDER) line(`  ${k} (${WAIT_WORDS[k]}): ${t.lists.waiting[k]}`);
+  for (const k of [...WAIT_ORDER, ...SECOND_ROUND_WAITS]) line(`  ${k} (${WAIT_WORDS[k]}): ${t.lists.waiting[k]}`);
   line(`  by written_by: ${fmt(t.lists.waitingByWriter)}`);
   line(`  shared_chapter held by the greedy reading alone: ${t.greedyOnly}`);
+  printSecondRound(all, t);
   const greedyHeld = all.flatMap((s) => s.lists.filter((l) => l.greedy).map((l) => exampleText(s.seriesId, l, [], (e) => s.lists.find((x) => x.episode === e)?.sentence ?? null)));
   for (const x of spread(greedyHeld)) line(`    ${x}`);
   line('\nEntries the converter read');

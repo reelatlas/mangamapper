@@ -1,6 +1,67 @@
 # Builder P: the converter's second round (RM78 step 3, RECORD.md rules 27 to 33)
 
-The fix round's section comes first; the sections after it are the first run as it stood.
+The newest round's section comes first; the sections after it are the earlier rounds as they stood.
+
+## The third fix round (2026-12-16): decisions I and J
+
+**Commit.** `effcf614 fix: the proof holds who wrote each row, and labels its redundant checks`, on the gate's exit status. Gate, last: `34 passed (48.7s)` · `ok   the repo has the kit's shape: profile, learnings, roadmap` · `DUE  21 lessons in the log since the last audit: the blind audit is due (every 10)`. The test file passed 20 runs, the last ten under two busy loops, none left.
+
+**I.** A new check reads `written_by`, `source_kind` and `certainty` by hand, from its own table of the five writers rather than `WRITER_PROVENANCE`:
+- **Every converted list, both rounds:** the row is the position's own writer and place of reading.
+- **Second-round lists:** `worked_out` exactly on partially_adapted, few_pages and moved_scene rows, the writer's own certainty on whole rows (including the whole rows rule 28 or 29 freed).
+- **First-round lists:** `worked_out` exactly on the partially_adapted row, the first round's rule at 51f9f909 (`certainty: part ? 'worked_out' : own.certainty`).
+
+Tests forge the blind read's three faults (partially_adapted marked `derived`, whole marked `worked_out`, an afg row marked `manual`), plus a wrong `source_kind`, on a second-round list; each fires this check alone. A first-round forgery fires it alone when the row-for-row check is not given (with it given, that check fires too, by construction). D2 and D3 of 51f9f909 now also see it fire, since their forged rows keep the old certainty. Their expectations add the check by name, and their forgeries are unchanged.
+
+**J.** All three are labeled redundant; none got a case of its own, because every fault each could catch is caught elsewhere by construction:
+- **The second round's rows count:** held also by its order check, which compares each list's row count.
+- **`whole2`:** a whole row whose hand extent is not whole fires rule 27, 28 or 29 by hand. A whole row the hand reading also calls whole always has an excuse, unless the list does not hold the chapter in its run (the stray or outside check) or the namer is a filler row (the words-or-filler check).
+- **`anywhere2`:** the same, over the wider namer set the hand extent already reads.
+
+The labels and the runbook say so; a test shows each firing with the checks its label names.
+
+**Offline (`offline-final-4.txt`), unchanged:** 391 converted, 212 waiting (neighbor_uncountable 70, stray_unheld 68, outside_researched_range 54, overlap 20), 0 first-round lists changed (ec-all and the row-for-row check, of 6,217), 28 checks ok, one-sided 42.
+
+## The second fix round (2026-12-16): decisions C to H
+
+**Commits.** `2c1aea14 chore: merge main into builder P's branch` (main's timing-test fix), then `df405de5 fix: the second round's edge by rank, its stale ENDs and its checks apart` (C to H in one commit: each decision's hand reading in the proof had to change with it, so no decision gates green alone). Gate, last: `34 passed (50.3s)` · `ok   the repo has the kit's shape: profile, learnings, roadmap` · `DUE  21 lessons in the log since the last audit: the blind audit is due (every 10)`. The test file passed 20 runs, the last ten under two busy loops, none left. Offline: `offline-final-3.txt`.
+
+**As implemented.**
+- **C:** `facingPair` ranks the earlier's whole-number chapters and the decimals both lists share. It takes the largest k of 2 and 1 whose top k the later lists as its k lowest among those not below them. *Not as written:* a shared decimal still ranks, so blue-exorcist 69/70 at 116.1 still faces, as in every earlier round; an unshared decimal does not.
+- **D:** a derived list with a whole number above its stored END waits as `outside_start_end`, right after rule 31's dedupe.
+- **E:** `researchedEdge` takes both lists' chapters. A derived earlier agrees when the chapter is its highest whole number; a derived later agrees when the chapter is its lowest chapter.
+- **F:** before any row is sized, each neighbor pair's rule-27 chapters (not rule 28's) must sit inside every researched list's range; else the list waits as `outside_researched_range`, its partner the same on its own read. `oneSided` is counted and printed, never held.
+- **G:** positions are rows with a sentence whose type is not filler (an unknown type is a position). *Not as written:* the first round's own definition differs by more than a word, since `onlyFillerBetween` also breaks adjacency on a canon or mixed episode without a sentence and on an episode number the series lacks. Using it would undo decision A's own case: one-piece 316/320 have canon 317 to 319 without sentences between them. I kept G's wording. The 23 pairs written across such a gap are still counted.
+- **G, beyond its words:** a list a filler row names waits as `shared_chapter` ("named in filler ep N"), and a row with a sentence between a list and its neighbor that cannot be counted holds it as `neighbor_uncountable`.
+- **H:**
+  - The 13 first-round checks are back word for word, over first-round lists only. "rows = the converted lists’ chapters" now counts first-round rows, the second round's being apart.
+  - `secondRoundProof` holds 13 second-round checks plus the row-for-row check (the script passes `{ first, episodeTypes }`).
+  - The hand edge is a different formulation from `facingPair` (every ranked chapter outside the edge below it, every later chapter not below the edge's low end above its high end).
+  - The whole check passes a row only with one of three excuses found by hand: the earlier holder of a later stray, the untouched side of rule 28, or the other list's own stray (decision B).
+
+**Tests added:** C (the blind read's `10, 12` then `10, 12-13`, and the four named pairs), D (both blind cases), E (manual `8-10` END 9 then afg `10-12`), F (both manual lists wait), G (filler `50` between; a filler row naming the chapter). For H, each check fires on a forgery: H1 (the blind read's W), H2 (a changed and a held first-round list), H3, H4 (rank), the stray (the blind read's S), D, F and G. And the fuzz: seeds 1 and 7, 2,000 series each, every converted list passing every check (27 of them).
+
+### The 603: last run → now
+
+| | last run (`offline-final-2.txt`) | now (`offline-final-3.txt`) |
+|---|---|---|
+| converted | 391 | 391 |
+| rule 27 / 28 / 29 / 30 / 31 (lists) | 334 / 8 / 133 / 7 / 2 | 333 / 8 / 134 / 8 / 2 |
+| rows | 1,286: whole 601 · partially_adapted 607 · moved_scene 74 · few_pages 4 | 1,286: whole 605 · partially_adapted 603 · moved_scene 74 · few_pages 4 |
+| waiting: neighbor_uncountable / stray_unheld / outside_researched_range / overlap | 70 / 69 / 53 / 20 | 70 / 68 / 54 / 20 |
+| first-round lists changed (ec-all and the row-for-row check) | 0 | 0 of 6,217 |
+| checks | 20 ok | 27 ok |
+| one-sided | (not counted) | 42 |
+
+One-sided partners wait for: stray_unheld 30, shared_chapter 4, outside_researched_range 4, neighbor_uncountable 2, overlap 2. Five:
+- the-seven-deadly-sins 37 (130 by rule 28) / ep 36 `127-130` (neighbor_uncountable: ep 35 `Side Story 3`)
+- chained-soldier 10 `30-33, 35` (35 by rule 27) / ep 11 `34-40` (stray_unheld)
+- hells-paradise 19 `63-67` (66) / ep 20 `66-67, 71-74` (shared_chapter: 71 named with words in ep 25)
+- tougen-anki 18 `49, 51-53` (51) / ep 17 `46-51` (overlap with ep 16)
+- sakamoto-days 7 `19-22, 24` (24) / ep 8 `20, 23-27` (stray_unheld)
+
+**The two seams, under C:** unchanged, both still moved scenes. haikyu 27 `72-74` after 26 `71-72, 76-77`: 26's two highest whole numbers by rank are 77 and 76, which 27 does not list, so no edge; 26 holds 72 inside its range (71 to 72), so 72 is a moved scene in 27. cardcaptor-sakura 9 `8-9` after 8 `8, 10`: 8's highest is 10 (its own flash-forward), so no edge; 8 holds 8 in its run, so 8 is a moved scene. On an earlier stray: 0.
+
 
 Worktree: `/Users/sean/Projects/mangamapper/.claude/worktrees/agent-a2cab6759de9c8c0b`, branch `worktree-agent-a2cab6759de9c8c0b`, from `51f9f909`. Nothing pushed, nothing run against the database, `build-functions.ts` not run.
 
