@@ -1,13 +1,13 @@
 {
  "series_id": "relife",
- "summary": "Not settled. The publisher-side pages place a flashback of Yoake's and Hishiro's past in chapter 112's title and in volume 8, and two episode-side texts show ep 14's own events (second term, Hishiro's question to Yoake, An as her supervisor, the festival committee); no page I could read says whether chapters 112-115 appear in ep 14 condensed or not at all. The one per-chapter lineage (relife.fandom) answered a Cloudflare challenge on its robots file.",
+ "summary": "Not settled, second pass. Read from the Internet Archive, the fan wiki's chapter pages give 112, 114 and 115 as Yoake's flashback of Hishiro's failed first year (113 has no capture), but its Episode 14 page is a stub with no chapters field, and no episode-side page I could read describes or excludes that flashback. The one lead, an Italian episode guide said by a search summary to open ep 14 on a flashback of Hishiro joining the project, refused live and has no capture.",
  "lists": [
   {
    "episode": 14,
    "sentence": "109-111, 116-128 (112-115 omitted/condensed)",
    "question": "Are chapters 112-115 omitted in ep 14, or condensed into it (and so seen by the viewer)?",
    "answer": "could_not_settle",
-   "finding": "Chapter side: BookLive's split edition titles the chapters report112 「夜明と日代の一年半」, 113 「期待の星々」, 114 「オーバーハート」, 115 「だから僕らは笑う」, 116 「そして季節はめぐり」, and honcierge's per-volume summary says volume 8's main matter is Yoake's recollection of his failed first year supporting Hishiro, then a return to the present where she puts her question to him; neither gives per-chapter content for 113-115. Episode side: Bandai Channel's synopsis and en-WP's summary of ep 14 show the second term starting, Hishiro calling Yoake out with 「海崎さんもリライフ被験者なんじゃないですか？」, An becoming her supervisor and the festival committee. Neither names a chapter or shows Yoake's past, and neither says it is left out. So whether 112-115 are cut or condensed here is not established; the tried kinds were a fan wiki (refused), the licensor's per-episode synopsis, en-WP and ja-WP, a split-edition storefront, a per-volume summary, review blogs (one refused by robots) and forums (refused by robots).",
+   "finding": "Chapter side: the wiki's chapter pages, read this time from the Internet Archive (112, 114, 115; 113 has no capture), give 112 as Yoake's flashbacks of Hishiro's experiment back to their first meeting, 114 as her failed first year and his collapse, 115 as An rallying him and his asking Hishiro to repeat the year; none carries an anime or episode field. Episode side: the wiki's own Episode 14 page (only capture 2022-06-17) and its anime page are a three-sentence stub with no chapters field, and Bandai Channel, en-WP, TheTVDB and Lost in Anime show the second term, Hishiro's question to Yoake, An as her supervisor and the festival committee, none of them naming a chapter or describing Yoake's past. So whether 112-115's flashback appears in ep 14 condensed or not at all is still not established; kinds tried: the fan wiki (archive), the licensor's synopsis, en-WP, an episode database, a split-edition storefront, a per-volume summary, review blogs, and an Italian episode guide (refused live, no archive capture).",
    "confidence": null,
    "sources": [
     {
@@ -45,6 +45,42 @@
      "quote": "It focuses more on Chizuru than anything else, as she's put the pieces together and figured out that Arata is almost surely another test subject.",
      "shows": "ep 14's focus, from a reviewer; names no chapter",
      "lineage": "Lost in Anime review, plain fetch"
+    },
+    {
+     "url": "https://web.archive.org/web/20221219115406/https://relife.fandom.com/wiki/Report_112",
+     "quote": "Flashbacks plays in rewinding order, from the night of the fireworks festival to the first meeting between Chizuru and Ryō. … The events in this chapter consist entirely of flashbacks from earlier in the comic series and the time before Arata became a subject in the ReLIFE experiment.",
+     "shows": "chapter 112's content: Yoake's flashbacks of Hishiro's experiment, back to their first meeting; the page has no anime or episode field and names no episode",
+     "lineage": "archive of relife.fandom.com, captured 2022-12-19 (plain fetch of the capture; the live host answered a Cloudflare challenge)"
+    },
+    {
+     "url": "https://web.archive.org/web/20221219115406/https://relife.fandom.com/wiki/Report_114",
+     "quote": "Caught between contradictory demands from the higher-ups, and Test Subject 001's absolute self-reliance, Ryō no longer knows what to do... … he was strained to the point that he ended up collapsing at work.",
+     "shows": "chapter 114's content: Hishiro's failed first year and Yoake's collapse; no anime or episode field",
+     "lineage": "archive of relife.fandom.com, captured 2022-12-19 (same wiki as Report_112: one lineage)"
+    },
+    {
+     "url": "https://web.archive.org/web/20221219115406/https://relife.fandom.com/wiki/Report_115",
+     "quote": "With An's help, Ryō overcomes his self-doubt and finds motivation to continue working as support for the next school year. … Ryō told her that he believed she could succeed if she gave it another year, and asked if she wanted to continue the experiment.",
+     "shows": "chapter 115's content: An rallies Yoake and he asks Hishiro to repeat the year; no anime or episode field",
+     "lineage": "archive of relife.fandom.com, captured 2022-12-19 (same wiki: one lineage)"
+    },
+    {
+     "url": "https://web.archive.org/web/20220617191625/https://relife.fandom.com/wiki/Episode_14",
+     "quote": "The second school term began, with Kazuomi and Rena being the new class reps. Rena asked if Chizuru intentionally did poorly on the test, but Chizuru was very absent-minded. Chizuru confronted Ryō : \"Is Kaizaki also a ReLIFE test subject?\"",
+     "shows": "ep 14's opening events only (a three-sentence stub); the page has no chapters field and names no chapter",
+     "lineage": "archive of relife.fandom.com, captured 2022-06-17, the only capture of this page (same wiki: one lineage)"
+    },
+    {
+     "url": "https://web.archive.org/web/20251212111824/https://relife.fandom.com/wiki/ReLIFE_(Anime)",
+     "quote": "The anime ReLIFE is a direct adaptation of the original webcomic series. It is composed of a 13-episode TV series and a 4-episode direct-to-disc finale.",
+     "shows": "the wiki's anime page carries the same ep 14 stub synopsis and no per-episode chapter column",
+     "lineage": "archive of relife.fandom.com, captured 2025-12-12 (same wiki: one lineage)"
+    },
+    {
+     "url": "https://thetvdb.com/series/relife/episodes/6480072",
+     "quote": "Chizuru approaches Ryo about whether or not Arata is a participant in the ReLIFE experiment only to learn that she'll now be under the care of An; Arata gets put in charge of the cultural festival.",
+     "shows": "ep 14's (Seed) events from the English overview; names no chapter and does not mention Yoake's past",
+     "lineage": "TheTVDB contributors' overview, plain fetch (robots allows)"
     }
    ],
    "sentence_after": null,
@@ -52,22 +88,37 @@
    "repairs": [],
    "could_not_reach": [
     {
-     "before": "none: the first request of this run, made from the context file's ask (relife.json)",
+     "before": "https://web.archive.org/robots.txt (answered 404, no robots file; read first and alone)",
      "refused": "https://relife.fandom.com/robots.txt",
-     "would_show": "the wiki's robots file; behind it the per-chapter pages Report_112 to Report_116, the only per-chapter summaries found, with any anime-adaptation note (a Cloudflare 'Just a moment...' challenge with a 403; not tried another way)"
+     "would_show": "the live robots file (403, Cloudflare 'Just a moment...' challenge, again this run); read instead from the archive's latest capture, https://web.archive.org/web/20221112164658/https://relife.fandom.com/robots.txt, which names no Anthropic agent; the wiki's pages were then read only from the archive"
+    },
+    {
+     "before": "https://web.archive.org/web/20221219115406/https://relife.fandom.com/wiki/Report_112",
+     "refused": "https://relife.fandom.com/wiki/Report_113",
+     "would_show": "chapter 113's summary (「期待の星々」); the archive holds no capture of it (availability endpoint empty, absent from the CDX prefix list), and the live host answers a challenge"
+    },
+    {
+     "before": "https://www.animeclick.it/robots.txt (allows all)",
+     "refused": "https://www.animeclick.it/public/app.php/episodio/406669/seed",
+     "would_show": "AnimeClick's Italian episode guide for ep 14; a search engine's summary (cross-check only, not a source) says it describes the episode opening on a flashback to when Hishiro joined the project, which would be 112-115 material. Live: 403, Cloudflare 'Just a moment...'. Archive: no capture under either address form (availability endpoint empty; a CDX prefix query first answered 503 'Internet Archive services are temporarily offline', the second returned none)"
     },
     {
      "before": "https://lostinanime.com/2018/11/relife-kanketsu-hen-01/",
      "refused": "https://randomc.net/robots.txt",
-     "would_show": "robots names ClaudeBot, anthropic-ai and Claude-Web with Disallow: /; the ep 14 review at https://randomc.net/?p=18034 was not fetched"
+     "would_show": "robots names ClaudeBot, anthropic-ai and Claude-Web with Disallow: / (first pass); the ep 14 review at https://randomc.net/?p=18034 was read neither live nor archived"
     },
     {
      "before": "https://honcierge.jp/articles/shelf_story/5028",
      "refused": "https://myanimelist.net/robots.txt",
-     "would_show": "robots names ClaudeBot, anthropic-ai and Claude-Web with Disallow: /; a forum post a search result previewed (about the anime adding Yoake's regret flashbacks) was not fetched, and a forum would be a lead only"
+     "would_show": "robots names ClaudeBot, anthropic-ai and Claude-Web with Disallow: / (first pass); forum posts read neither live nor archived, and a forum would be a lead only"
+    },
+    {
+     "before": "https://web.archive.org/web/20221219115406/https://relife.fandom.com/wiki/Report_114",
+     "refused": "https://web.archive.org/web/20221219115406/https://relife.fandom.com/wiki/Report_115 and https://web.archive.org/web/20251212111824/https://relife.fandom.com/wiki/ReLIFE_(Anime)",
+     "would_show": "transient archive failures, not refusals: each first request dropped the connection with no HTTP status, and each answered 200 on one retry after a wait; after the CDX 503 above, no further requests went to the archive"
     }
    ],
-   "for_sean": "What settles it: a per-chapter summary of Reports 112-115 read against ep 14 itself. relife.fandom.com/wiki/Report_112 to Report_115 (refused here by Cloudflare; you may be able to open them) carry the per-chapter summaries; the other check is watching ep 14 (Bandai Channel 第14話, needs sign-in for playback) for Yoake's flashback of his first year with Hishiro: present and how long, or absent."
+   "for_sean": "What settles it: whether ep 14 shows Yoake's flashback of Hishiro's first year (chapters 112-115: their first meeting, her failed year, his collapse, An rallying him, his asking her to repeat the year), and how much. The wiki, now read from the archive, cannot answer: its Episode 14 page is a stub with no chapters field. The one page to look at is AnimeClick's guide, https://www.animeclick.it/public/app.php/episodio/406669/seed (a Cloudflare challenge here, no archive capture), which a search summary says opens on a flashback to Hishiro joining the project; you may be able to open it. The surer check is watching ep 14 (Bandai Channel 第14話, needs sign-in for playback) for that flashback: present and how long, or absent."
   }
  ],
  "flags_for_sean": []

@@ -1,13 +1,13 @@
 {
  "series_id": "gantz",
- "summary": "Ep 6's one ask is settled at medium: the episode adapts ch 25 from the handbook's return, ch 26's night, and one scene of ch 29 (the bikers' assault on a father, ch 29's opening); ch 27's story is shown in ep 7, and no ep-6 summary names a ch 27 event. The Kato/aunt and Ryota/grandmother scenes are on episode summaries only and are not placed in a chapter. START 26 -> 25 is proposed with it.",
+ "summary": "Ep 6's one ask is settled at medium: the episode adapts ch 25 from the handbook's return, part of ch 26 (the night), and one scene of ch 29 (the bikers' assault on a father, ch 29's opening); ch 27's story is ep 7's, so ch 27 is not a row. The Kato/aunt and Ryota/grandmother scenes are on episode summaries only and are not placed in a chapter. START 26 -> 25 is proposed with it.",
  "lists": [
   {
    "episode": 6,
    "sentence": "25 (tail) + 26; intro scenes grafted forward from chs 27/29 (Kato's brother, Tetsuo, Ryota+grandmother)",
    "question": "Are chs 27 and 29 each adapted as a scene (a moved piece) in this episode, as 'intro scenes grafted forward from chs 27/29' says, given the sentence writes them as 'chs 27/29' and so names no chapter to hold a row?",
    "answer": "settled",
-   "finding": "Ep 6 holds ch 25 from Kishimoto's return of the handbook through her asking to be kept as a pet, ch 26's night (condoms, shared bed, refused proposition), and one scene of ch 29, the bikers beating a father in front of his son (ch 29's opening; its ambush and deaths are ep 8's). Ch 27's story (Kato beating Onizuka in the toilets) is shown in ep 7 by Fuji TV's #6 and en-WP, and none of the three ep-6 summaries names a ch 27 event, so ch 27 is not written here; the Kato/aunt scene of ep 6 and its Ryota/grandmother introduction are shown by episode summaries only, and the chapter pages name the aunt and brother on ch 28 and Ryota on ch 30, so neither scene is placed in a chapter. Settled at medium: the chapters rest on one lineage (gantz.fandom's chapter pages, read from the archive) matched by me against two other kinds of page, Fuji TV's synopsis and en-WP's summary.",
+   "finding": "Ep 6 holds ch 25 from Kishimoto's return of the handbook (ep 5 ends on Kurono finding her asleep at his door), the night of ch 26 (the condoms, the shared bed, the refused proposition), and one scene of ch 29, the bikers beating a father in front of his son (ch 29's opening; its ambush and deaths are ep 8's). Ch 27's story (Kato beating Onizuka in the toilet stall) is shown in ep 7 by Fuji TV's #6, en-WP and the wiki's ep 7 summary, so ch 27 is not a row here; ep 6's Kato/aunt scene and its Ryota/grandmother introduction are shown by episode summaries only and are not placed in a chapter. Medium: the chapters rest on one lineage (gantz.fandom's chapter pages, read from the archive), matched by me against two other kinds of page, Fuji TV's synopsis and en-WP's summary.",
    "confidence": "medium",
    "sources": [
     {
@@ -23,52 +23,70 @@
      "lineage": "English Wikipedia (List of Gantz episodes redirects to Gantz (TV series)), MediaWiki API action=parse wikitext"
     },
     {
-     "url": "https://gantz.fandom.com/wiki/Episode_6",
-     "quote": "Kishimoto spends some time with Kei and after trying to leave, she frantically asks him to keep her \"as a pet\". He accepts her ... After going through the trouble of buying condoms while she showered, and getting them to sleep in the bed together, Kishimoto stops him ... Elsewhere, Kato finds out that his little brother is being physically abused by their aunt. Also, two groups of new characters are introduced: Tetsuo , a biker who is married and has a child but still goes riding with his gang and Ryōta a spoiled selfish kid and his overprotective doting grandmother .",
+     "url": "https://web.archive.org/web/20250121123632/https://gantz.fandom.com/wiki/Episode_6",
+     "quote": "Kishimoto spends some time with Kei and after trying to leave, she frantically asks him to keep her \"as a pet\". He accepts her ... After going through the trouble of buying condoms while she showered, and getting them to sleep in the bed together, Kishimoto stops him ... Elsewhere, Kato finds out that his little brother is being physically abused by their aunt. Also, two groups of new characters are introduced: Tetsuo, a biker who is married and has a child but still goes riding with his gang and Ryōta a spoiled selfish kid and his overprotective doting grandmother.",
      "shows": "Ep 6's events, the wiki's own summary. Its infobox reads 'Adapted from Chapter 023 - Chapter 029', the same range printed on eps 5 and 7 (the copy-paste field batch 17 found), so the field is not used.",
-     "lineage": "gantz.fandom.com (fan wiki), read from the Internet Archive's copy by a plain fetch: archive of gantz.fandom.com, captured 2025-01-21 (20250121123632); the live host answered a Cloudflare challenge on 2026-12-16"
+     "lineage": "archive of gantz.fandom.com (the series' fan wiki), captured 2025-01-21; read by a plain fetch of the Wayback id_ copy. The live host answered a Cloudflare challenge. One lineage with every other gantz.fandom page cited here"
     },
     {
-     "url": "https://gantz.fandom.com/wiki/Chapter_25",
+     "url": "https://web.archive.org/web/20250121110455/https://gantz.fandom.com/wiki/Episode_5",
+     "quote": "On the other hand, Kishimoto tries to go home, and discovers that she did not actually die, and is a duplicate without a place to return to, by the end of the episode, she is found by Kurono, waiting for him outside his apartment, asleep.",
+     "shows": "Ep 5 ends on ch 25's doorstep scene (Kurono finds Kishimoto asleep outside his apartment), so ch 25 is split between eps 5 and 6 and ep 6 opens after the doorstep. Events only; the chapter comes from the ch 25 page.",
+     "lineage": "archive of gantz.fandom.com (the series' fan wiki), captured 2025-01-21; read by a plain fetch of the Wayback id_ copy. The live host answered a Cloudflare challenge. One lineage with every other gantz.fandom page cited here"
+    },
+    {
+     "url": "https://web.archive.org/web/20250121122735/https://gantz.fandom.com/wiki/Chapter_25",
      "quote": "Upon reaching the top of the stairs, he turns to find none other than Kishimoto sitting in front of his apartment asleep. ... Kishimoto returns Kurono his student handbook ... At that moment, Kishimoto asks: \"Will...will you...keep me...as your pet?\" ... That evening, as Kishimoto showers, Kurono's heart beats with excitement",
-     "shows": "The handbook's return and the pet request are in ch 25, after the opening school and subway scenes; ep 5's summary on the same wiki ends with Kurono finding her asleep at his door, so ch 25 is split and ep 6 holds it from the handbook on.",
-     "lineage": "gantz.fandom.com (fan wiki), read from the Internet Archive's copy by a plain fetch: archive of gantz.fandom.com, captured 2025-01-21 (20250121122735); the live host answered a Cloudflare challenge on 2026-12-16"
+     "shows": "The doorstep, the handbook's return and the pet request are in ch 25, after its school and subway scenes, and the chapter goes on to the evening shower that ch 26 opens on. With ep 5's last line (Kurono finds her asleep at his door) and Fuji's #5 (the handbook's return is in our ep 6), ch 25 is split and ep 6 holds it from the handbook on. The chapter's end is not a boundary any page draws, so the part word names only the start.",
+     "lineage": "archive of gantz.fandom.com (the series' fan wiki), captured 2025-01-21; read by a plain fetch of the Wayback id_ copy. The live host answered a Cloudflare challenge. One lineage with every other gantz.fandom page cited here"
     },
     {
-     "url": "https://gantz.fandom.com/wiki/Chapter_26",
-     "quote": "Running out to the Family Mart, he buys an issue of Young Jump ... and gets condoms along with it. ... she asks if she can sleep in his bed. ... she tells him that she's his pet and that owners don't have sex with their pets. ... The next morning ... He glances at his wrist and notices something: his burn scar is gone.",
-     "shows": "The condoms, the shared bed and the refused proposition are ch 26. No page says the chapter's last scene (the burn scar gone next morning) is in ep 6, so the row is written as the night it shows.",
-     "lineage": "gantz.fandom.com (fan wiki), read from the Internet Archive's copy by a plain fetch: archive of gantz.fandom.com, captured 2025-01-21 (20250121103226); the live host answered a Cloudflare challenge on 2026-12-16"
+     "url": "https://web.archive.org/web/20250121103226/https://gantz.fandom.com/wiki/Chapter_26",
+     "quote": "Kishimoto is showering while Kurono is sitting on his bed anxiously. ... Running out to the Family Mart, he buys an issue of Young Jump ... and gets condoms along with it. ... she asks if she can sleep in his bed. ... she tells him that she's his pet and that owners don't have sex with their pets. ... The next morning, Kurono has awoken to the sounds of the birds chirping. ... He glances at his wrist and notices something: his burn scar is gone. He wonders how that's possible as the chapter ends.",
+     "shows": "The shower, the condoms, the shared bed and the refused proposition are ch 26's night, which the ep 6 summaries show; the chapter closes on a short next-morning scene (the burn scar gone). Which episode holds that closing scene is not established by any page read here (the ep 6 and ep 7 summaries do not name it), so the row names the part the pages show.",
+     "lineage": "archive of gantz.fandom.com (the series' fan wiki), captured 2025-01-21; read by a plain fetch of the Wayback id_ copy. The live host answered a Cloudflare challenge. One lineage with every other gantz.fandom page cited here"
     },
     {
-     "url": "https://gantz.fandom.com/wiki/Chapter_29",
-     "quote": "The gang is confronted by an un-named father with his son , who refers to the bikers as \"ticks\" and threatens to exterminate them. Tetsuo Nemoto comes up to him and holds a knife to his face ... the man is viciously assaulted and humiliated by the bikers despite his pleas for help. After brutalising the man, the bikers split up, with Tetsuo going home to his wife and infant son . ... the gang is ambushed by a Rival Biker Gang ... the four of them are almost immediately killed",
+     "url": "https://web.archive.org/web/20250121125142/https://gantz.fandom.com/wiki/Chapter_29",
+     "quote": "The gang is confronted by an un-named father with his son, who refers to the bikers as \"ticks\" and threatens to exterminate them. Tetsuo Nemoto comes up to him and holds a knife to his face ... the man is viciously assaulted and humiliated by the bikers despite his pleas for help. After brutalising the man, the bikers split up, with Tetsuo going home to his wife and infant son. ... the gang is ambushed by a Rival Biker Gang ... the four of them are almost immediately killed",
      "shows": "The bikers' assault on a father before his son, the scene en-WP's ep-6 summary describes, is ch 29's opening; the chapter's ambush and deaths are what en-WP gives to ep 8 ('a new biker gang kills Tetsu and three of his men').",
-     "lineage": "gantz.fandom.com (fan wiki), read from the Internet Archive's copy by a plain fetch: archive of gantz.fandom.com, captured 2025-01-21 (20250121125142); the live host answered a Cloudflare challenge on 2026-12-16"
+     "lineage": "archive of gantz.fandom.com (the series' fan wiki), captured 2025-01-21; read by a plain fetch of the Wayback id_ copy. The live host answered a Cloudflare challenge. One lineage with every other gantz.fandom page cited here"
     },
     {
      "url": "https://www.fujitv.co.jp/b_hp/gantz/backnumber/204000011-6.html",
      "quote": "＃6 狙ってるぜ ... 一方、加藤は叔母の体罰でアザだらけの弟を心配し、守ってやれない自分に苛立ちを感じていた。そんな中、ホモのヤンキー・鬼塚に目をつけられるが、暴力衝動を抑えられなくなった加藤は鬼塚を徹底的に痛めつけてしまう……。",
-     "shows": "Our ep 7 (狙ってるぜ) holds Kato beating Onizuka, which the wiki's ch 27 page gives as that chapter's story ('enters the stall that Onizuka is using ... beating him to a bloody pulp'). Events only; it names no chapter.",
+     "shows": "Our ep 7 (狙ってるぜ, joined on the title) holds Kato beating Onizuka, which is ch 27's story (the ch 27 source below). Events only; it names no chapter.",
      "lineage": "Fuji TV (the broadcaster's own back-number page), live, plain fetch"
     },
     {
-     "url": "https://gantz.fandom.com/wiki/Chapter_28",
-     "quote": "The chapter then cuts to Kato, who is being scolded by his aunt, Chikako Matsura , for getting into a fight at school. His cousins then walk in, talking about steak, and she leaves with them ... Whilst they eat rice at home, his brother tells Kato that he wants steak too",
-     "shows": "Of chs 25-30, the aunt and the brother Ayumu are named on ch 28's page, a scene set after the school fight that ep 7 holds; which chapter ep 6's Kato/aunt scene comes from is not established.",
-     "lineage": "gantz.fandom.com (fan wiki), read from the Internet Archive's copy by a plain fetch: archive of gantz.fandom.com, captured 2025-01-21 (20250121113206); the live host answered a Cloudflare challenge on 2026-12-16"
+     "url": "https://web.archive.org/web/20250121124029/https://gantz.fandom.com/wiki/Chapter_27",
+     "quote": "Masaru Kato comes to his rescue, however, and manages to scare off the group due to his intimidating size. ... It is at that point where Chiaki Onizuka, a large and extremely well-built senior, comes out of the bathroom stall and expresses a desire to rape Kato ... He then walks past the second year bathroom after his lesson ends, where the delinquents are conversing, and enters the stall that Onizuka is using, locking it, before beating him to a bloody pulp despite his pleas for mercy.",
+     "shows": "Ch 27 is Kato rescuing the umbrella boy, Onizuka's threat and Kato beating him in the stall: the story Fuji's #6 and the wiki's ep 7 summary put in our ep 7. It holds no aunt or brother scene, so it is not the source of ep 6's Kato/aunt scene, and ch 27 is not an ep 6 row.",
+     "lineage": "archive of gantz.fandom.com (the series' fan wiki), captured 2025-01-21; read by a plain fetch of the Wayback id_ copy. The live host answered a Cloudflare challenge. One lineage with every other gantz.fandom page cited here"
     },
     {
-     "url": "https://gantz.fandom.com/wiki/Chapter_30",
-     "quote": "At this point, Kayo Sugihara pulls up behind the two of them in her car, along with her grandson, Ryota Sugihara . Masanobu and Sadako continue to bicker until a truck comes into few behind them ... and crashes into all four of them, killing them instantly.",
+     "url": "https://web.archive.org/web/20250214023320/https://gantz.fandom.com/wiki/Episode_7",
+     "quote": "Kato is told by a classmate of this plot, and he chooses to meet him directly, walking right into the toilets and beating up the much larger bully.",
+     "shows": "Ep 7 holds Kato beating the older bully in the toilets, ch 27's story. Events only.",
+     "lineage": "archive of gantz.fandom.com (the series' fan wiki), captured 2025-02-14; read by a plain fetch of the Wayback id_ copy. The live host answered a Cloudflare challenge. One lineage with every other gantz.fandom page cited here"
+    },
+    {
+     "url": "https://web.archive.org/web/20250121113206/https://gantz.fandom.com/wiki/Chapter_28",
+     "quote": "The chapter then cuts to Kato, who is being scolded by his aunt, Chikako Matsura, for getting into a fight at school. His cousins then walk in, talking about steak, and she leaves with them ... Whilst they eat rice at home, his brother tells Kato that he wants steak too",
+     "shows": "Of chs 25-30, the aunt and the brother Ayumu are named on ch 28's page, a scene set after the school fight that ep 7 holds; which chapter ep 6's Kato/aunt scene comes from is not established.",
+     "lineage": "archive of gantz.fandom.com (the series' fan wiki), captured 2025-01-21; read by a plain fetch of the Wayback id_ copy. The live host answered a Cloudflare challenge. One lineage with every other gantz.fandom page cited here"
+    },
+    {
+     "url": "https://web.archive.org/web/20241205185435/https://gantz.fandom.com/wiki/Chapter_30",
+     "quote": "At this point, Kayo Sugihara pulls up behind the two of them in her car, along with her grandson, Ryota Sugihara. Masanobu and Sadako continue to bicker until a truck comes into few behind them ... and crashes into all four of them, killing them instantly.",
      "shows": "Ryota and his grandmother appear on ch 30's page (in the car at the crash), the deaths en-WP gives to ep 8; ep 6's introduction of them is on the wiki's episode summary alone and is not placed in a chapter.",
-     "lineage": "gantz.fandom.com (fan wiki), read from the Internet Archive's copy by a plain fetch: archive of gantz.fandom.com, captured 2024-12-05 (20241205185435); the live host answered a Cloudflare challenge on 2026-12-16"
+     "lineage": "archive of gantz.fandom.com (the series' fan wiki), captured 2024-12-05; read by a plain fetch of the Wayback id_ copy. The live host answered a Cloudflare challenge. One lineage with every other gantz.fandom page cited here"
     }
    ],
-   "sentence_after": "25 (from the handbook's return through the pet request), 26 (the night: the condoms, the shared bed, the refused proposition), 29 (scene: Tetsuo's biker gang beats a father in front of his son)",
+   "sentence_after": "25 (from the handbook's return), 26 (part: the night of the condoms, the shared bed and the refused proposition), 29 (scene: Tetsuo's biker gang beats a father in front of his son)",
    "reading": {
     "episode": 6,
-    "sentence": "25 (from the handbook's return through the pet request), 26 (the night: the condoms, the shared bed, the refused proposition), 29 (scene: Tetsuo's biker gang beats a father in front of his son)",
+    "sentence": "25 (from the handbook's return), 26 (part: the night of the condoms, the shared bed and the refused proposition), 29 (scene: Tetsuo's biker gang beats a father in front of his son)",
     "outcome": "rows",
     "rows": [
      {
@@ -80,8 +98,8 @@
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "from the handbook's return through the pet request",
-      "read_from": "25 (from the handbook's return through the pet request)"
+      "note": "from the handbook's return",
+      "read_from": "25 (from the handbook's return)"
      },
      {
       "chapter": 26,
@@ -92,8 +110,8 @@
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "the night: the condoms, the shared bed, the refused proposition",
-      "read_from": "26 (the night: the condoms, the shared bed, the refused proposition)"
+      "note": "part: the night of the condoms, the shared bed and the refused proposition",
+      "read_from": "26 (part: the night of the condoms, the shared bed and the refused proposition)"
      },
      {
       "chapter": 29,
@@ -110,7 +128,7 @@
     ],
     "left_out": [],
     "question": null,
-    "remark": "note: 'character-intro scenes (Kato's brother/aunt, Tetsuo's gang, Ryota+grandmother, Hojo/stalker) redistributed across eps 6-7 ahead of their manga order'. 25 is the chapter just before the stored START 26, split with ep 5 ('ch 25 split with ep 6'); a part, not a scrap, so the START repair to 25 goes with it. 29 sits away from the run 25-26 and is adapted in ep 8 ('29-31 (biker gang / Hojo deaths ...)'): a scene here, so moved_scene. Ch 27 is not a row: its story (Kato and Onizuka) is shown in ep 7, and no ep-6 summary names it. Mine: the stored '27/29' looks like a reading of the wiki's copied 'Chapter 023 - Chapter 029' field, a guess only."
+    "remark": "note: 'character-intro scenes (Kato's brother/aunt, Tetsuo's gang, Ryota+grandmother, Hojo/stalker) redistributed across eps 6-7 ahead of their manga order'. 25 is the chapter just before the stored START 26, split with ep 5 ('ch 25 split with ep 6'): from the handbook's return on, a part, so partially_adapted, and the START repair to 25 goes with it; the earlier 'through the pet request' is struck, since the ch 25 page goes on past the request to the evening shower that ch 26 opens on. 26 is partially_adapted by the protocol's rule 'whole needs a quote about the whole chapter' (Where no page sizes a chapter's share, sentence_after gives the part the pages show): the pages show the night in ep 6; the chapter's closing morning scene (the burn scar gone) is placed in no episode by any page read, which is not established either way; the only-chapter exception (call 45) does not apply, since ep 6 has three chapters, and for batch 26 the protocol wins over the brief's parenthesis default. 29 sits away from the run 25-26 and is adapted in ep 8 ('29-31 (biker gang / Hojo deaths ...)'): a scene here, so moved_scene. Ch 27 is not a row: its story is ep 7's. Mine, a guess only: the stored '27/29' looks like a reading of the wiki's copied 'Chapter 023 - Chapter 029' field."
    },
    "repairs": [
     {
@@ -118,10 +136,26 @@
      "field": "start_chapter",
      "old": "26",
      "new": "25",
-     "why": "Forced by this ask's finding: the stored START 26 rested on '25 (tail)', a scrap word; the pages show ep 6 opens on ch 25 from the handbook's return (after the school, subway and doorstep scenes of the chapter) through the dinner and the pet request, a share of unknown page count with no sliver wording, so under A10 the leading partial counts and START is 25. Ep 5 ('23-25 (ch 25 split with ep 6)', END 25) already agrees.",
+     "why": "Forced by this ask's finding: the stored START 26 rested on '25 (tail)', a scrap word; the pages show ep 6 opens on ch 25 at the handbook's return (after the chapter's school, subway and doorstep scenes, the doorstep being ep 5's last scene) and holds the dinner and the pet request, a share of unknown page count with no sliver wording, so under A10 the leading partial counts and START is 25. Ep 5 ('23-25 (ch 25 split with ep 6)', END 25) already agrees.",
      "sources": [
-      "https://www.fujitv.co.jp/b_hp/gantz/backnumber/204000011-5.html",
-      "https://gantz.fandom.com/wiki/Chapter_25 (archive of gantz.fandom.com, captured 2025-01-21)"
+      {
+       "url": "https://www.fujitv.co.jp/b_hp/gantz/backnumber/204000011-5.html",
+       "quote": "＃5 やったああああっ 加藤は弟の待つ叔母の家に戻っていた。叔母一家に冷遇されながらもお互いを想い合う加藤兄弟…。その一方で、玄野の部屋にやって来る行き場のない岸本。最初は忘れ物の生徒手帳を返しに来ただけのはずだったが、結局「私を飼ってくれないかな？」と言って泊り込んでしまう。",
+       "shows": "The broadcaster's synopsis of our ep 6 (joined on the title やったああああっ, Fuji's 第5回): Kishimoto comes to Kurono's room to return the forgotten student handbook and asks to be kept. Events only; it names no chapter.",
+       "lineage": "Fuji TV (the broadcaster's own back-number page), live, plain fetch"
+      },
+      {
+       "url": "https://web.archive.org/web/20250121122735/https://gantz.fandom.com/wiki/Chapter_25",
+       "quote": "Upon reaching the top of the stairs, he turns to find none other than Kishimoto sitting in front of his apartment asleep. ... Kishimoto returns Kurono his student handbook ... At that moment, Kishimoto asks: \"Will...will you...keep me...as your pet?\"",
+       "shows": "The doorstep, the handbook's return and the pet request are ch 25's, after the chapter's school and subway scenes: the scenes Fuji's #5 puts in ep 6 open in ch 25.",
+       "lineage": "archive of gantz.fandom.com (the series' fan wiki), captured 2025-01-21; read by a plain fetch of the Wayback id_ copy. The live host answered a Cloudflare challenge. One lineage with every other gantz.fandom page cited here"
+      },
+      {
+       "url": "https://web.archive.org/web/20250121110455/https://gantz.fandom.com/wiki/Episode_5",
+       "quote": "On the other hand, Kishimoto tries to go home, and discovers that she did not actually die, and is a duplicate without a place to return to, by the end of the episode, she is found by Kurono, waiting for him outside his apartment, asleep.",
+       "shows": "Ep 5 ends on ch 25's doorstep scene (Kurono finds Kishimoto asleep outside his apartment), so ch 25 is split between eps 5 and 6 and ep 6 opens after the doorstep. Events only; the chapter comes from the ch 25 page.",
+       "lineage": "archive of gantz.fandom.com (the series' fan wiki), captured 2025-01-21; read by a plain fetch of the Wayback id_ copy. The live host answered a Cloudflare challenge. One lineage with every other gantz.fandom page cited here"
+      }
      ]
     }
    ],
@@ -129,7 +163,7 @@
     {
      "before": "(the first request to the host; the task began there)",
      "refused": "https://gantz.fandom.com/robots.txt",
-     "would_show": "the robots file, then the wiki's API (Episode_6, Chapter_25-30); the live host answered a Cloudflare managed challenge, so its pages were read from the Internet Archive's 2024-12 / 2025-01 copies under the protocol's archive allowance (since suspended; nothing more was read after the suspension)"
+     "would_show": "The live host's robots file: it answered a Cloudflare managed challenge, so the live file was never read and no live page of the host was fetched. Read instead from the Internet Archive (web.archive.org/robots.txt answered 404, read first and alone): the capture https://web.archive.org/web/20260221140727/https://gantz.fandom.com/robots.txt (captured 2026-02-21) holds 'User-agent: SemrushBot', 'serpstatbot', 'GPTBot' and 'ImagesiftBot', each with 'Disallow: /', a 'User-agent: *' group, and 'User-agent: ias_crawler'; it names no Anthropic agent, so the host's pages stand as sources. The pages were read as archive copies (2024-12 to 2025-02 captures); the first reads came before the archive route was suspended at 12:20 UTC, and Chapters 25-30 and Episodes 5-7 were read again for this revision after it was reopened (call 40)."
     }
    ],
    "for_sean": null
@@ -137,6 +171,7 @@
  ],
  "flags_for_sean": [
   "ep 7's stored sentence '27-28 (...) + slivers of 29-30 (Hojo/stalker intro)': gantz.fandom's ch 30 page holds the Hojo/stalker bookstore scene ('The chapter begins in a bookstore with Masanobu Hojo'), and its ch 29 page is the bikers'; the 'slivers of 29' half is not supported by what was read. No ask forces it.",
-  "gantz.fandom's episode infoboxes for eps 5, 6 and 7 all read 'Adapted from Chapter 023 - Chapter 029' (archive captures 2025-01-21/22): the copied field batch 17 found is still there, so no gantz.fandom episode field is a chapter witness for this zone."
+  "gantz.fandom's episode infoboxes for eps 5, 6 and 7 all read 'Adapted from Chapter 023 - Chapter 029' (archive captures 2025-01-21/22): the copied field batch 17 found is still there, so no gantz.fandom episode field is a chapter witness for this zone.",
+  "Ep 6's stored note (kind rearranged, chapters '27-30') no longer matches sentence_after: ch 27 is not an ep 6 row, ch 28's aunt scene and ch 30's Hojo scene are ep 7's by its sentence, and only ch 29's opening scene is moved here."
  ]
 }

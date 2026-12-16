@@ -590,7 +590,7 @@ Tidied: 2026-12-15 at 61cac2b3, since the last (fixed 89, for Sean 2, logged 3; 
 - What the session did: took the rule's side while I slept, suspended the allowance in the protocol, messaged every running agent, and marked the eight lists that rest on an archive read as held for my word.
 - What I do now: when my words in chat seem to lift a standing rule of mine that a check enforces, the session reads them back to me as that rule, by its id, before acting on them; an archive of a site that no longer exists is a source like any other and was never in question.
 
-**Promoted:** `scripts/ingest/research/batch26/PROTOCOL.md` ▸ "Where you may read when a page refuses" (its suspension) and `docs/FINDINGS.md` call 40. For the kit: the check on briefs does not see a message to a running agent or a file a brief names, reproduced and logged as `kit:R47` (kit `2da299e`); a rule of mine lifted in chat is read back by its id first, put to me as a question on the kit's rules beside `kit:H60`, waiting for my word: kit: pending
+**Promoted:** `scripts/ingest/research/batch26/PROTOCOL.md` ▸ "Where you may read when a page refuses" (its suspension) and `docs/FINDINGS.md` call 40. For the kit: the check on briefs does not see a message to a running agent or a file a brief names, reproduced and logged as `kit:R47` (kit `2da299e`); a rule of mine lifted in chat is read back by its id first, in `kit:H60` on my yes of 2026-12-16 (kit `b6655d0`, with the archive route itself as S57's one open route, `kit:R48`)
 
 ### 2026-12-16: The edge platform retired a worker at 200 s with its run still open, 25 times since August, and the healer's note named the wrong limit
 

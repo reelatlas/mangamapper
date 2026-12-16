@@ -144,10 +144,10 @@ Three verifiers on a second model read wave 1's seven verdicts and sent 29 point
 
 ## Where you may read when a page refuses (Sean, 2026-12-16; `docs/FINDINGS.md` call 40)
 
-**In force again on Sean's yes by name, 2026-12-16 16:00 UTC (call 40), once the kit's check carries it.** The third
+**In force again on Sean's yes by name, 2026-12-16 16:00 UTC (call 40); the kit's check carries it since his merge at about 17:50 UTC (kit `b6655d0`).** The third
 bullet below (the Internet Archive's copy of a page whose live host refused) was suspended at 12:20 UTC the same day,
 when the kit's check on a brief refused the route against his standing rule S57. He ruled it open: S57 now has that one
-route (kit branch `r48-archive-route`, which lands on his own merge), and a wave's brief names it only after that merge.
+route (kit `b6655d0`, landed by his own merge), and a wave's brief may name it from then on.
 What an agent read from an archive before the suspension is named as an archive in its verdict; the eight lists that
 rest on it get their second read on a different model before anything is ruled or applied.
 
@@ -173,6 +173,16 @@ an archived copy. Everything else in their fetch rule stands.
   may read the Internet Archive's copy of that page (`web.archive.org`, after its own robots file, read first and
   alone). The source's `lineage` says "archive of <host>, captured <date>", and it is the same lineage as the live page
   would be. Record the live refusal in `could_not_reach` all the same.
+- **A page that is gone is not a refusal.** Where a live host answers 404 for a page it once served (a broadcaster's
+  old episode page), or the host no longer exists, the Internet Archive's copy is a source like any other, after the
+  live host's robots file where there is one: no rule of Sean's is in play, and his words of 2026-12-16 cover it
+  ("this can sometimes be the only way info still exists"). It is labeled the same way, "archive of <host>, captured
+  <date>", and its `lineage` adds "page gone" (hajime-no-ippo-the-fighting 102's NTV page, raised by its verifier).
+- **A scan site is not a source.** Pages of a manga served by a fan-translation or scan site (MangaDex and the
+  like) are not read: MangaDex's own robots file disallows its page endpoint (`/at-home/`) for every agent, and a
+  fan scan of a licensed work is no source for this catalog until Sean says by name that it is. A site's listing of
+  chapter numbers and titles is a lead at most. (Added 2026-12-16 after wave 5: an agent read twelve pages of an
+  orange chapter that way; the read was struck, its files removed, and the list judged again without it.)
 - **Still a stop:** a robots file that names an Anthropic agent with `Disallow: /` (no page of that host, live or
   archived); any changed client name, any proxy, any answer to a CAPTCHA or a challenge. None of these is done on any
   instruction.
@@ -186,6 +196,10 @@ an archived copy. Everything else in their fetch rule stands.
 3. fairy-tail, fist-of-the-blue-sky-regenesis, gantz, hajime-no-ippo-the-fighting, heavens-lost-property,
    inuyasha, orange
 4. reborn, relife, shadows-house, to-love-ru, vampire-knight, we-never-learn-bokuben, world-trigger
+5. the archive pass (2026-12-16, after call 40): the lists left `could_not_settle` because a fan wiki answered a
+   challenge, read again with the Internet Archive's copy open: shadows-house, relife, heavens-lost-property,
+   we-never-learn-bokuben; then to-love-ru, orange, vampire-knight, blood-blockade-battlefront. Beside it, the
+   second read (verification) of the eight lists settled from an archive before the suspension.
 
 Verdicts: `out/<series>.json`. Contexts are made fresh each session by `context.py` (its header has the three
 lines) and live in the session's scratch folder.
