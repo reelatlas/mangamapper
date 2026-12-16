@@ -21,7 +21,13 @@
 // never closing), a fraction, 序盤 / 終盤, "(ending)", a letter written onto the number ("65b"). Left as they are, on
 // purpose: an entry whose head is prose ("59 + 63 (…)") touches its chapters (hunter-x-hunter 44, berserk 21); a
 // scrap word outranks a share word in one entry (gangsta 12 "26 (from … flashback to the chapter's end …)" is never); a
-// description that happens to open with a share word ("rest day at the inn") would read as one: no stored entry does. An unanchored row contributes nothing: unknown is never finished (A14). Watch order is the episode
+// description that happens to open with a share word ("rest day at the inn") would read as one: no stored entry does.
+// LEFT by the re-read of 8354fd9a (2026-12-16): a "from" share whose own description holds "to" reads as bounded (errs
+// toward open); a worded second half that airs before its first half closes the chapter early (naruto-shippuden 159 /
+// 160, no value moves today); parts in two episodes that add up to the whole are still "partly adapted" (hunter-x-hunter
+// 36 and 62, record-of-ragnarok 18, naruto-shippuden 155, oshi-no-ko 14: RM78 step 4); "half" inside a description
+// reads as a share (naruto-shippuden 302 "Mū's split half": holding it to the brief's positions also unreads
+// naruto-shippuden 142 "Taka half" and tokyo-mew-mew 41, both partial rows). An unanchored row contributes nothing: unknown is never finished (A14). Watch order is the episode
 // number. Volume-space owners (T24) walk in volumes with the same code. Pure; ONE derivation for the healer, the
 // audit and the apply (P2); unit-tested on the rows that ruled it.
 import { allSegments, volumeUnit } from './sliver';
@@ -107,9 +113,13 @@ const movedPiece = (qualifier: string): boolean => { const own = ownWords(qualif
 /** the words an entry says of its OWN chapter: the parenthesis less its '+ …' clauses, which name another chapter's
  * material (the reading brief: "30 (+ Enzio scene from 29)" leaves 30 whole), and less quoted words, a title or a line
  * ("her joining 'for part of the way'") */
+/** quoted words removed: a quote opens where no letter is before it and closes where none is after it; an apostrophe
+ * inside a word does not close it (naruto-shippuden 154: "409 (…; 'you'd have to die first')", a whole row: its "first"
+ * is a line of dialogue; 2026-12-16) */
+const QUOTED = /(?<!\w)['‘"“](?:[^'‘’"“”]|['’](?=\w))*['’"”](?!\w)/g;
+const unquoted = (qualifier: string): string => qualifier.replace(QUOTED, ' ');
 const ownWords = (qualifier: string): string =>
-  qualifier.replace(/^\(\s*/, '').replace(/\)\s*$/, '')
-    .replace(/(?<!\w)['‘"“][^'’"”]*['’"”](?!\w)/g, ' ')
+  unquoted(qualifier.replace(/^\(\s*/, '').replace(/\)\s*$/, ''))
     .replace(/\+[^;]*/g, ' ')
     .replace(EPISODE_HALF, ' ')
     .trim();
@@ -119,7 +129,7 @@ const EPISODE_HALF = /\bPart [A-Z]\b(?:\s+anime-original)?/g;
 /** the entry's own words say a part of its chapter (C2): the walk's partial words, or an opening, middle or closing share */
 const saysPart = (qualifier: string): boolean => {
   const own = ownWords(qualifier);
-  return PARTIAL_WORDS.test(qualifier) || OPENING_ANY.test(own) || OPENING_LEAD.test(own) || MIDDLE_ANY.test(own) || SCENE_NAMED.test(own) || CLOSING.test(own) || FROM_LEAD.test(own);
+  return PARTIAL_WORDS.test(unquoted(qualifier)) || OPENING_ANY.test(own) || OPENING_LEAD.test(own) || MIDDLE_ANY.test(own) || SCENE_NAMED.test(own) || CLOSING.test(own) || FROM_LEAD.test(own);
 };
 /** a CLOSING share (C1, 2026-12-16): the chapter's remainder is adapted here, nothing of it is pending */
 const saysClose = (qualifier: string): boolean => { const own = ownWords(qualifier); return CLOSING.test(own) || (FROM_LEAD.test(own) && !FROM_BOUNDED.test(own)); };
@@ -474,7 +484,7 @@ export function formatNumbers(xs: number[]): string {
 }
 
 const OUTCOME_ORDER: SkipOutcome[] = ['previous', 'later', 'partly', 'never'];
-/** the phrase for a chapter other episodes hold only as a part (C6, proposed 2026-12-16; its words are Sean's to rule) */
+/** the phrase for a chapter other episodes hold only as a part (C6; its words ruled by Sean, 2026-12-16) */
 export const PARTLY_ADAPTED = 'partly adapted in ep';
 const outcomePhrase = (o: SkipOutcome, xs: Skip[]): string => {
   const eps = formatNumbers(xs.flatMap((x) => x.episodes));
@@ -484,7 +494,7 @@ const outcomePhrase = (o: SkipOutcome, xs: Skip[]): string => {
 /** C6 (amended 2026-12-13): the note, worded by Sean's ruling from a row's facts, its parts ordered by the first chapter
  * each names and joined by ' · ':
  *   - a skip with one outcome: "Skips ch 592, previously adapted in ep 508, 509" / "Skips ch 37, not adapted until ep
- *     24" / "Skips ch 529, not adapted in later ep" / "Skips ch 102, 103, partly adapted in ep 27" (proposed 2026-12-16: other
+ *     24" / "Skips ch 529, not adapted in later ep" / "Skips ch 102, 103, partly adapted in ep 27" (ruled by Sean 2026-12-16: other
  *     episodes hold it as a part and none finishes it);
  *   - a skip with more than one, in the order previous, later, partly, never: "Skips ch 80-133: 81-83 previously adapted in
  *     ep 33, 34; 85 not adapted until ep 36; 80, 84, 86-133 not adapted in later ep";

@@ -44,7 +44,7 @@ describe('the walk — record-of-ragnarok (a skip inside the episode is a note; 
     const w = walkContinue(rows[1], index, { finale: false });
     expect(w.value).toBe(34); expect(w.kind).toBe('open'); expect(w.stored).toBe(true);
     // 32 is first finished by ep 19's START; 33 is only ever touched (pages, eps 17 and 19), so it is never finished
-    // and the note says so (2026-12-16: "partly adapted in ep N", proposed; it read "not adapted in later ep")
+    // and the note says so (2026-12-16: "partly adapted in ep N", ruled by Sean; it read "not adapted in later ep")
     expect(w.facts.skips).toEqual([{ chapter: 32, outcome: 'later', episodes: [19] }, { chapter: 33, outcome: 'partly', episodes: [17, 19] }]);
     expect(w.note).toBe('Skips ch 32, 33: 32 not adapted until ep 19; 33 partly adapted in ep 17, 19 · Ch 34 partially adapted');
   });
@@ -610,16 +610,26 @@ describe('round 3 (2026-12-16): a share bounded at both ends, the closing halves
     expect(walk(rows, 44)).toMatchObject({ value: 81, kind: 'open' });
     expect(walk(rows, 45)).toMatchObject({ value: 82, kind: 'default', note: 'Skips ch 79, 80, previously adapted in ep 44' }); // its 78 (description) opens the cell
   });
-  it('back half closes (tokyo-mew-mew 4, 7; 5 and 6 are filler) → 6', () => {
+  const tmmTypes = (n: number) => (n === 5 || n === 6 ? 'filler' : n === 4 ? 'mixed' : 'canon');
+  it('constructed, tokyo-mew-mew 4 and 7 without their annotation: back half closes → 6', () => {
     const rows = [r3(3, 3, 4, '3-4'), r3(4, 4, 5, '4-5 (front half of ch 5)'), r3(7, 5, 5, '5 (back half)')];
-    const i = buildCoverage(rows, [], (n) => (n === 5 || n === 6 ? 'filler' : n === 4 ? 'mixed' : 'canon'));
+    const i = buildCoverage(rows, [], tmmTypes);
     expect(walkContinue(rows[1], i, { finale: false })).toMatchObject({ value: 5, kind: 'open' });
     expect(walkContinue(rows[2], i, { finale: false })).toMatchObject({ value: 6, stored: false });
   });
-  it('closing scene closes (zatch-bell 116, 117) → 184; "minus its closing pages" does not (fist-of-the-north-star 110)', () => {
+  it('tokyo-mew-mew 7 as stored: its partial annotation over 1-10 cancels the close → 5 [open], as stored', () => {
+    const rows = [r3(3, 3, 4, '3-4'), r3(4, 4, 5, '4-5 (front half of ch 5)'), r3(7, 5, 5, '5 (back half)')];
+    const i = buildCoverage(rows, [{ episode: 4, kind: 'partial', chapters: '1-10' }, { episode: 7, kind: 'partial', chapters: '1-10' }], tmmTypes);
+    expect(walkContinue(rows[2], i, { finale: false })).toMatchObject({ value: 5, kind: 'open' });
+  });
+  it('constructed, zatch-bell 116 and 117 without their annotation: closing scene closes → 184', () => {
     const rows = [r3(116, 182, 183, '182-183'), r3(117, 183, 183, '183 (closing scene only; ch 183 is otherwise adapted at ep 116)')];
     expect(walk(rows, 116)).toMatchObject({ value: 183, kind: 'open' });
     expect(walk(rows, 117)).toMatchObject({ value: 184, stored: false });
+  });
+  it('zatch-bell 117 as stored: the partial annotations on 183 (eps 116 and 117) cancel the close → 183 [open], as stored; "minus its closing pages" does not close (fist-of-the-north-star 110)', () => {
+    const rows = [r3(116, 182, 183, '182-183'), r3(117, 183, 183, '183 (closing scene only; ch 183 is otherwise adapted at ep 116)')];
+    expect(walk(rows, 117, [{ episode: 116, kind: 'partial', chapters: '183' }, { episode: 117, kind: 'partial', chapters: '183' }])).toMatchObject({ value: 183, kind: 'open' });
     expect(rd("137 (minus its closing pages — Kenshiro on Kokuoh killing the Imperial Executioner in front of the doubled bounty posters — which the anime cuts entirely)", 137)).toBe('part');
   });
   it('the other closing halves, each on a stored entry', () => {
@@ -670,7 +680,7 @@ describe('round 3 (2026-12-16): a share bounded at both ends, the closing halves
   it('cont alone is a middle share (toriko 96, fist-of-the-north-star 24)', () => {
     expect(rd('169(cont)-171', 169)).toBe('part'); expect(rd('26 (cont.)-27', 26)).toBe('part');
   });
-  it('the skip note names a chapter other episodes hold only as a part (beastars 25 and 27; proposed words)', () => {
+  it('the skip note names a chapter other episodes hold only as a part (beastars 25 and 27; words ruled by Sean, 2026-12-16)', () => {
     const rows = [
       r3(25, 101, 104, '99 (part), 98 (part), 100 (part), 101, 104 (part), 119 (part), 73 (part), 156 (part)'),
       r3(26, 110, 113, '101 (tail), 105 (part), 143 (part), 110, 138 (part), 113 (part)'),
@@ -678,5 +688,52 @@ describe('round 3 (2026-12-16): a share bounded at both ends, the closing halves
     ];
     expect(walk(rows, 25).facts.skips.filter((x) => x.chapter > 100)).toEqual([{ chapter: 102, outcome: 'partly', episodes: [27] }, { chapter: 103, outcome: 'partly', episodes: [27] }]);
     expect(walk(rows, 25).note).toContain('102, 103 partly adapted in ep 27');
+  });
+});
+
+describe('round 4 (2026-12-16): the cases the re-read of 8354fd9a found uncovered', () => {
+  const r4 = (episode: number, start: number | null, chapter: number, span: string | null): CoverageAnchor => ({ episode, chapter, start_chapter: start, chapters_adapted: span });
+  const rd = (s: string, n: number) => { const r = spanReadings(s).get(n); return r ? `${r.touch}${r.closes ? '+closes' : ''}` : 'absent'; };
+  const note = (rows: CoverageAnchor[], ep: number, anns: { episode: number; kind: string; chapters: string | null }[] = []) => {
+    const i = buildCoverage(rows, anns, canon); return walkContinue(i.rows.find((r) => r.episode === ep)!, i, { finale: false }).note;
+  };
+  it('"from its opening" names the chapter\'s start and never closes, with nothing else to bound it', () => {
+    expect(rd('180 (from its opening — Jūkei leaving Leia and Tao)', 180)).toBe('part');
+    expect(rd('180 (from the opening)', 180)).toBe('part');
+  });
+  it('through, until and till bound a "from" share as "to" does', () => {
+    expect(rd('13 (from the duel through the fall)', 13)).toBe('part');
+    expect(rd('13 (from the duel until the fall)', 13)).toBe('part');
+    expect(rd('13 (from the duel till the fall)', 13)).toBe('part');
+  });
+  // "partly adapted" names only a part the other episode's own words give (three filters)
+  const skipOf2 = [r4(1, 1, 1, '1'), r4(2, 3, 4, '3, 4')];
+  it('a part a prose head reads is not named "partly adapted"', () => {
+    expect(note([...skipOf2, r4(3, 5, 5, '5 + 2 (the duel)')], 2)).toBe('Skips ch 2, not adapted in later ep');
+    expect(note([...skipOf2, r4(3, 5, 5, '5, 2 (part)')], 2)).toBe('Skips ch 2, partly adapted in ep 3');
+  });
+  it('a part an annotation sets is not named "partly adapted" (how a note was filed sizes nothing)', () => {
+    expect(note([...skipOf2, r4(3, 5, 5, '5, 2')], 2, [{ episode: 3, kind: 'partial', chapters: '2' }])).toBe('Skips ch 2, not adapted in later ep');
+  });
+  it('a bare chapter listed above another row\'s END is not named "partly adapted" (dagashi-kashi 3 lists 25 bare above its END)', () => {
+    expect(note([r4(1, 1, 5, '1-5'), r4(2, 6, 8, '6, 8'), r4(3, 5, 5, '5, 7')], 2)).toBe('Skips ch 7, not adapted in later ep');
+    expect(note([r4(1, 1, 5, '1-5'), r4(2, 6, 8, '6, 8'), r4(3, 5, 5, '5, 7 (part)')], 2)).toBe('Skips ch 7, partly adapted in ep 3');
+  });
+  it('a chapter named twice keeps the share a later mention gives it', () => {
+    expect(spanReadings('40 + 41 (the duel), 40 (part)').get(40)?.share).toBe(true);
+  });
+  it('one note with both "partly adapted" and "not adapted in later ep" puts them in that order', () => {
+    expect(continueNote({ skips: [{ chapter: 12, outcome: 'never', episodes: [] }, { chapter: 13, outcome: 'partly', episodes: [2] }], steppedOver: { chapters: [], episodes: [] }, partial: null }))
+      .toBe('Skips ch 12, 13: 13 partly adapted in ep 2; 12 not adapted in later ep');
+  });
+  it('a quote holding an apostrophe is stripped whole (naruto-shippuden 154: its 409 row is whole)', () => {
+    expect(rd("406, 409 (reverse-summoned to Mount Myoboku; 'you'd have to die first')", 409)).toBe('whole');
+    expect(rd('409 (first pages)', 409)).toBe('part');
+  });
+  it('known, left for RM78 step 4: "half" inside a description is read as a share (naruto-shippuden 302: its 557 row is whole)', () => {
+    // holding "half" to the brief's positions would also turn naruto-shippuden 142's "408 (Taka half: …)" and
+    // tokyo-mew-mew 41's "21 (the Tokyo-harbour red-tide half of the chapter …)", both partially_adapted rows, whole
+    expect(rd("557 (the Second Mizukage sealed; Mū's split half; Kabuto's trump card)", 557)).toBe('part');
+    expect(rd('408 (Taka half: the Kumo interrogation of Kiyoi Yotsuki)', 408)).toBe('part');
   });
 });
