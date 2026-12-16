@@ -12,7 +12,7 @@ that verify outcomes in the data rather than intentions in the code.
 ## Stack
 
 Vite 8 · React 19 · TypeScript 6 (strict in `src/`) · Tailwind 4 (CSS-first)
-· shadcn/ui (15 primitives, customised) · Motion · TanStack Query + Virtual ·
+· shadcn/ui (13 primitives, customized) · Motion · TanStack Query + Virtual ·
 Supabase (Postgres, RLS on every table, 5 edge functions, pg_cron + Vault)
 · Vercel from `main`.
 
@@ -32,10 +32,11 @@ Ingest scripts read `.env.ingest` (service role, never shipped):
 ## Gates
 
 ```bash
-npx tsc -b --noEmit && npm run lint && npm test && npm run build && npm run system:census
+npx tsc -b --noEmit && npm run lint && npm test && npm run build && npm run ledger:check && npm run palette:check && npm run fields:check && npm run e2e && node scripts/kit-shape.mjs
 ```
 
-`system:census` is the project's own gate: ledger integrity (every rule
+That is the Profile's `gate:` line in `CLAUDE.md`, which is its home.
+`npm run system:census` runs beside it, the project's own census: ledger integrity (every rule
 points at a file, a symbol, and an audit class that exist), citation sweep,
 edge-bundle hash parity, roster membership, generated-doc freshness. The
 GitHub Actions workflow runs the first four on dispatch only (see "What is
@@ -47,16 +48,16 @@ deliberately not here").
   assembly of DB rows into the UI's `Episode`/`MappingSummary` shapes
   (`assemble.ts`), and the Supabase and mock implementations.
 - `src/lib/mapping.ts` — position math (episode ↔ volume ↔ chapter).
-- `src/components/` — `CatalogField` (the search-and-takeover instrument),
-  `EpisodeList` (virtualised, hand-rolled scroll anchoring), `MappingStrip`.
-  Behavioural contracts per component live in `docs/components/`.
+- `src/interfaces/field/` — `CatalogField` (the search-and-takeover instrument);
+  `src/components/` — `EpisodeList` (virtualized, hand-rolled scroll anchoring),
+  `MappingStrip`. Behavioral contracts per component live in `docs/components/`.
 - `scripts/ingest/lib/` — the rules and gates, consumed identically by the
   CLI scripts and the edge functions (`supabase/functions/_src/`), bundled
   by `build-functions.ts` with a lib hash the census checks.
 - `scripts/ingest/lib/ledger/` — the rules as typed records; rendered to
   `docs/rules.md` by `npm run ledger:docs`.
 - `scripts/restructure/` — `ledger-check`, `system-census`, doc generators.
-- `supabase/migrations/` — 59 migrations: schema, RLS, cron, vault.
+- `supabase/migrations/` — 66 migrations: schema, RLS, cron, vault.
 
 Docs: `CLAUDE.md` routes to everything; `docs/STATE.md` is where the
 project stands; `docs/rules.md` the ledger; `docs/architecture.md`,
@@ -75,9 +76,9 @@ trigger:
 - **No error reporting service.** A render failure hits the app's one
   `ErrorBoundary`; a failed fetch shows the error card (`ErrorState`); both log to the
   console. Trigger: real traffic.
-- **Scripts are not strict TypeScript.** `src/` is; `scripts/` (51k lines,
-  heavy `any` at the HTTP boundaries) is typed per module behind its 335
-  tests as modules are touched. Trigger: a module's next change.
+- **Scripts are not strict TypeScript.** `src/` is; `scripts/` (56k lines of
+  `.ts` and `.mjs` outside `research/`, heavy `any` at the HTTP boundaries)
+  is typed per module behind its 907 tests as modules are touched. Trigger: a module's next change.
 - **Research transcripts are tracked** (`scripts/ingest/research/`, 15 MB):
   they are the provenance the ledger cites. Trigger for LFS: the clone
   getting slow.
