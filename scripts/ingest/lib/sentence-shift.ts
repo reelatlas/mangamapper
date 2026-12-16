@@ -33,23 +33,31 @@ export function spaceShiftOf(rulings: readonly RulingEntry[], seriesId: string):
   return distinct.length ? { shift: distinct[0].shift, from_chapter: distinct[0].from_chapter } : null;
 }
 
-/** a count, not a chapter: what follows the number is a hyphen and a word, or a space and a unit word */
-const COUNT_AFTER = /^(?:-\p{L}|\s+(?:days?|nights?|weeks?|months?|years?|hours?|minutes?|seconds?|pages?|panels?|chapters?|episodes?|volumes?|times)(?![\p{L}0-9_]))/iu;
+const UNIT = String.raw`(?:days?|nights?|weeks?|months?|years?|hours?|minutes?|seconds?|pages?|panels?|chapters?|episodes?|volumes?|times)(?![\p{L}0-9_])`;
+/** a count, not a chapter: the number is joined to a unit word by a hyphen (`30-day`, read whole anywhere) or followed
+ * by a space and a unit word (`30 days`, read whole inside a parenthesis) */
+const HYPHEN_UNIT = new RegExp(String.raw`^-${UNIT}`, 'iu');
+const SPACE_UNIT = new RegExp(String.raw`^\s+${UNIT}`, 'iu');
+/** a number joined to a letter that starts no unit word (`31-A`, `33-A's`): a lettered part, or a word; never read */
+const HYPHEN_LETTER = /^-\p{L}/u;
 /** the chapters a sentence names, where they stand: the converter's places less those a marker governs and counts */
 export function chapterPlaces(sentence: string) {
   return readPlaces(sentence).places;
 }
 /** the converter's places sorted three ways: `places` the chapters; a number a marker governs is dropped; a count is
- * dropped too, but a count that stands OUTSIDE every parenthesis is `unsure` (`31 pages 1-5, 32`: is 31 a chapter
- * heading its pages, or a count? `31-A`: a chapter with a lettered part?). A sentence with an unsure number is one the
- * shift cannot read whole */
+ * dropped too (`30-day` anywhere, `30 days` inside a parenthesis). `unsure`: a number joined to a letter by a hyphen
+ * with no unit word, inside a parenthesis or outside (`31-A`, `33-A's`: a lettered part?), and a number followed by a
+ * unit word OUTSIDE every parenthesis (`31 pages 1-5, 32`: a chapter heading its pages, or a count?). A sentence with
+ * an unsure number is one the shift cannot read whole */
 function readPlaces(sentence: string) {
   const governed = new Set(governedNumbers(sentence).map((g) => g.from));
   const depth: number[] = [];
   for (let k = 0, d = 0; k <= sentence.length; k++) { depth.push(d); d = sentence[k] === '(' ? d + 1 : sentence[k] === ')' ? Math.max(0, d - 1) : d; }
   const all = chaptersNamedAnywhere(sentence).places.filter((p) => !governed.has(p.from));
-  const count = (p: (typeof all)[number]) => COUNT_AFTER.test(sentence.slice(p.to));
-  return { places: all.filter((p) => !count(p)), unsure: all.filter((p) => count(p) && depth[p.from] === 0) };
+  const after = (p: (typeof all)[number]) => sentence.slice(p.to);
+  const count = (p: (typeof all)[number]) => HYPHEN_UNIT.test(after(p)) || (SPACE_UNIT.test(after(p)) && depth[p.from] > 0);
+  const unsure = (p: (typeof all)[number]) => (HYPHEN_LETTER.test(after(p)) && !HYPHEN_UNIT.test(after(p))) || (SPACE_UNIT.test(after(p)) && depth[p.from] === 0);
+  return { places: all.filter((p) => !count(p) && !unsure(p)), unsure: all.filter(unsure) };
 }
 /** the lowest and highest chapter a sentence names, or null when it names none */
 export function chapterBounds(sentence: string): { lo: number; hi: number } | null {
@@ -62,42 +70,57 @@ export function sentenceInside(sentence: string, at: { start: number | null; end
   return !!b && (at.start == null || b.lo >= at.start) && b.hi <= at.end;
 }
 
-export type ShiftWhy = 'moved' | 'names no chapter' | 'below the shift' | 'not read whole' | 'inside START to END already' | 'outside START to END when moved';
+export type ShiftWhy = 'moved' | 'names no chapter' | 'below the shift' | 'not read whole' | 'duplicate unclear' | 'inside START to END already' | 'outside START to END when moved';
 export type ShiftAnswer = { sentence: string; moved: boolean; why: ShiftWhy };
-/** every chapter from the shift's first one moved; a duplicate THE MOVE makes collapses (two places that differed as
- * written and are equal moved, joined by a comma: in a list, `29, 30` -> `29`; a number then a span, `29, 30-31` ->
- * `29-30`; a span then a number, `28-29, 30` -> `28-29`; a span's own ends, `29-30` -> `29`); a duplicate that stood
- * before the move (`12, 12, 31`) is left exactly as written */
-function moved(sentence: string, shift: SpaceShift): string {
+/** every chapter from the shift's first one moved; a duplicate THE MOVE makes goes (two places joined by a comma that
+ * differed as written and are equal moved), and a duplicate that stood before the move is left exactly as written:
+ *   `29, 30` -> `29`             a list: the moved number collapses into the one before
+ *   `29-30` -> `29`              a span's own ends
+ *   `29, 30-31` -> `29-30`       a number then a span starting on it: the span stands, in the number's place
+ *   `28-29, 30` -> `28-29`       a span then a number: the number collapses into the span
+ *   `28-29, 30-31` -> `28-30`    a span then a span starting on its end: one span, the first's start to the second's end
+ *   `29, 29-30` -> `29, 29`      the span's own ends collapse; `29` and the span's `29` stood as a duplicate before
+ *   `12, 12, 31` -> `12, 12, 30` a duplicate that stood before
+ *   `29, 30, 30` -> null         the second `30` duplicates both a move-made `29` and a written `30`: the rule does not
+ *                                say which it is, so the sentence is not moved ('duplicate unclear')
+ * null: a shape the rule does not settle */
+function moved(sentence: string, shift: SpaceShift): string | null {
   const move = (n: number) => (n >= shift.from_chapter ? n + shift.shift : n);
-  // each place moved, with the text before it; lo / hi as written and as moved
-  type Piece = { gap: string; text: string; lo: number; hi: number; mlo: number; mhi: number };
+  // each place moved, with the text before it; lo / hi as written and as moved; `gone` the written values collapsed into it
+  type Piece = { gap: string; text: string; lo: number; hi: number; mlo: number; mhi: number; gone: number[] };
   const pieces: Piece[] = [];
   let i = 0;
   for (const p of chapterPlaces(sentence)) {
     const gap = sentence.slice(i, p.from);
+    const written = sentence.slice(p.from, p.to);
     i = p.to;
     const [lo, hi] = p.kind === 'number' ? [p.value, p.value] : [p.lo, p.hi];
     const [mlo, mhi] = [move(lo), move(hi)];
-    const text = p.kind === 'number' ? String(mlo) : mlo === mhi && lo !== hi ? String(mlo) : sentence.slice(p.from, p.to).replace(/\d+(?:\.\d+)?/g, (d) => String(move(Number(d))));
+    const text = p.kind === 'number' ? String(mlo) : mlo === mhi && lo !== hi ? String(mlo) : written.replace(/\d+(?:\.\d+)?/g, (d) => String(move(Number(d))));
     const prev = pieces[pieces.length - 1];
-    const comma = /^\s*,\s*$/.test(gap);
-    if (prev && comma && prev.mhi === mlo && prev.hi !== lo) {
-      if (mlo === mhi) continue; // the moved place is the one before's last: it collapses into it
-      if (prev.mlo === prev.mhi) { pieces[pieces.length - 1] = { ...prev, text, lo, hi, mlo, mhi }; continue; } // a number then a span starting on it: the span stands, in the number's place
+    if (prev && /^\s*,\s*$/.test(gap) && prev.mhi === mlo && prev.hi !== lo) {
+      if (prev.gone.includes(lo)) return null; // `29, 30, 30`: the duplicate is both the move's and the writer's
+      if (mlo === mhi) { prev.gone.push(lo); continue; } // a number (or a span the move closes) collapses into the place before
+      if (prev.mlo === prev.mhi) { pieces[pieces.length - 1] = { ...prev, text, lo, hi, mlo, mhi, gone: [...prev.gone, prev.lo] }; continue; } // number then span
+      const dash = /\s*[-–—]\s*/.exec(prev.text)?.[0] ?? '-';
+      pieces[pieces.length - 1] = { ...prev, text: `${prev.mlo}${dash}${mhi}`, hi, mhi, gone: [...prev.gone, lo] }; // span then span
+      continue;
     }
-    pieces.push({ gap, text, lo, hi, mlo, mhi });
+    pieces.push({ gap, text, lo, hi, mlo, mhi, gone: [] });
   }
   return pieces.map((x) => x.gap + x.text).join('') + sentence.slice(i);
 }
 /** the sentence in the ruled space, or the sentence as it is with why (the header: the sentence is the unit) */
 export function shiftSentence(sentence: string, shift: SpaceShift, at: { start: number | null; end: number }): ShiftAnswer {
   const b = chapterBounds(sentence);
+  // never a half-moved sentence: an unsure number, where any number read or unsure reaches the shift, stops it
+  const values = [...chapterPlaces(sentence), ...readPlaces(sentence).unsure].flatMap((p) => (p.kind === 'number' ? [p.value] : [p.lo, p.hi]));
+  if (readPlaces(sentence).unsure.length && values.some((v) => v >= shift.from_chapter)) return { sentence, moved: false, why: 'not read whole' };
   if (!b) return { sentence, moved: false, why: 'names no chapter' };
   if (b.hi < shift.from_chapter) return { sentence, moved: false, why: 'below the shift' };
-  if (readPlaces(sentence).unsure.length) return { sentence, moved: false, why: 'not read whole' }; // never a half-moved sentence
   if (sentenceInside(sentence, at)) return { sentence, moved: false, why: 'inside START to END already' };
   const out = moved(sentence, shift);
+  if (out === null) return { sentence, moved: false, why: 'duplicate unclear' };
   return sentenceInside(out, at) ? { sentence: out, moved: true, why: 'moved' } : { sentence, moved: false, why: 'outside START to END when moved' };
 }
 

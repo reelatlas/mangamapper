@@ -51,6 +51,17 @@ describe('shiftSentence', () => {
     expect(shiftSentence('29, 30, 31', N, { start: 29, end: 30 }).sentence).toBe('29, 30');
     expect(shiftSentence('12, 12, 31', N, { start: 12, end: 30 }).sentence).toBe('12, 12, 30');
   });
+  it('a number joined to a letter is never read, inside a parenthesis or outside; a hyphenated or parenthesized count is', () => {
+    expect(shiftSentence("31 (with 33-A's opening), 32", N, { start: 30, end: 31 })).toEqual({ sentence: "31 (with 33-A's opening), 32", moved: false, why: 'not read whole' });
+    expect(shiftSentence('12, 31-A', N, { start: 12, end: 30 }).why).toBe('not read whole');
+    expect(shiftSentence('12 pages, 31', N, { start: 12, end: 30 }).why).toBe('not read whole');
+    expect(shiftSentence('31 (12 pages), 32', N, { start: 30, end: 31 }).sentence).toBe('30 (12 pages), 31');
+  });
+  it('the move\'s own duplicate between two spans goes; one that stood before is kept; an unclear one leaves the sentence unmoved', () => {
+    expect(shiftSentence('28-29, 30-31', N, { start: 28, end: 30 }).sentence).toBe('28-30');
+    expect(shiftSentence('29, 29-30', N, { start: 29, end: 29 }).sentence).toBe('29, 29');
+    expect(shiftSentence('29, 30, 30', N, { start: 29, end: 29 })).toEqual({ sentence: '29, 30, 30', moved: false, why: 'duplicate unclear' });
+  });
   it('a sentence it cannot read whole is never half-moved: unmoved, and it says so', () => {
     expect(shiftSentence('31 pages 1-5, 32', N, { start: 30, end: 31 })).toEqual({ sentence: '31 pages 1-5, 32', moved: false, why: 'not read whole' });
     expect(shiftSentence('31-A, 32', N, { start: 30, end: 31 })).toEqual({ sentence: '31-A, 32', moved: false, why: 'not read whole' });

@@ -114,6 +114,12 @@ describe('planResearchedChanges', () => {
         expect(heldOf(plan)).toEqual([expect.stringMatching(/^A47 would move END 7 -> 6 on ep 2, against this START 7/)]);
       }
     });
+    it('previous planned (its END lowered off the teaser): read once, on its own row at its planned END; nothing held', () => {
+      const plan = planResearchedChanges(input(pair()), [start7, change({ field: 'end_chapter', old: '7', new: '6' })]);
+      expect(heldOf(plan)).toEqual([]);
+      expect(plan.positions.find((x) => x.episode === 3)!.gates.join()).not.toMatch(/on ep 2/);
+      expect(researchApplyFlags(plan)).toMatch(/--expect-changes 2 /);
+    });
     it('previous planned: read on its own row, against this planned START', () => {
       const plan = planResearchedChanges(input(pair({ chapters_adapted: '5-7' })), [start7, change({ old: '5-7', new: '5-6, 7 (teaser)' })]);
       expect(plan.positions.find((x) => x.episode === 2)!.held).toEqual([expect.stringMatching(/^A47 would move END 7 -> 6 \(/)]);
