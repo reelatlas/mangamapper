@@ -68,6 +68,7 @@ A packet is what an agent is given, one file a series. A reading is what it retu
 - `extent` is one of the table's five words; `reshown` with `first_episode` where the words name the earlier episode
 - `read_from` is the exact stretch of the sentence a row was read from
 - `left_out` names a chapter the sentence mentions that this episode does not adapt, each with a `why` (`{ "chapter": 79, "why": "held back to ep 32" }`), and a `work` where it is another work's chapter
+- Since the third sitting (builder Z): a `left_out` entry may instead be `{ "chapter": null, "work": "<the title as written>", "why": … }` for a chapter the sentence names by its title alone; it answers for no number. A worded span whose dash is set off by spaces (`36 (cont.; …) - 38`) names its inner chapters as the tight form does
 - `remark` is free: a disagreement between the sentence and the stored START and END goes there
 - Tightened after the blind read of the check (2026-12-16): a field the contract does not name fails the reading; a row with pages may be `whole` ("6 (complete — pp.106-146)"; the first fix round's opposite rule was wrong) but is never `few_pages`, which the lib sets by count; `read_from` holds the row's own chapter as written; a chapter that is not a whole number passes only where the sentence writes it out; a row counted in volumes has `chapter: null`, its `volume`, and the volume written in the sentence
 

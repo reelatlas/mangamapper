@@ -495,7 +495,8 @@ describe('the check, third round: one reading of spans, the converter\'s', () =>
     expect(read('12 (anime original) — 20', [[12, '12'], [15, '12 (anime original) — 20'], [20, '20']])).toContain(named(15));
     expect(read('20 (cont.)-23', [20, 21, 22, 23].map((c) => [c, '20 (cont.)-23'] as [number, string]))).toEqual([]);
     expect(read('12 (recap)–15', [12, 13, 14, 15].map((c) => [c, '12 (recap)–15'] as [number, string]))).toEqual([]);
-    expect(couldName('12 (recap) - 15').could(13)).toBe(false); // a space at the dash: no worded span
+    // a space at the dash was no worded span until builder Z, decision 1: it is one now (its cases are below)
+    expect(couldName('12 (recap) - 15').could(13)).toBe(true);
   });
   it('2: read_from cuts no number, and names the row\'s chapter by the same reading', () => {
     only(read('14 (p.10-19), 15', [[14, '14 (p.10-19)'], [15, '14 (p.10-19)']]), /row 2 \(chapter 15\): read_from "14 \(p.10-19\)" does not name chapter 15/);
@@ -596,6 +597,93 @@ describe('builder Y: the check on the places (decisions 3 to 9)', () => {
     rows[2].extent = 'few_pages';
     only(read(s, rows, [{ chapter: 5, why: 'a count of pages' }]), /row 3 \(chapter 60\): few_pages is not written on a row with pages; the lib decides it from the page count/);
     only(read('60 (p.3)', [P(60, '60 (p.3)', { extent: 'few_pages', pages_from: 3 })]), /few_pages is not written on a row with pages/);
+  });
+});
+
+describe('builder Z: a worded span written with a spaced dash is a span (decision 1)', () => {
+  const only = (fs: string[], words: RegExp) => { expect(fs.length, fs.join(' | ')).toBe(1); expect(fs[0]).toMatch(words); };
+  const P = (c: number, from: string, o: Partial<ReadingRow> = {}): ReadingRow => row(c, from, o);
+  const read = (s: string, rows: ReadingRow[], left_out: ReadingList['left_out'] = []) =>
+    failuresOf(packet([list(30, s)]), { series_id: 'wt', lists: [answer(30, s, rows, { left_out })] });
+  // real sentences of the wave (docs/restructure/2026-12-16-rm78-step3/packets)
+  const GOJIBA = "36 (cont.; includes the Gojiba fight, which the manga plays BEFORE ep 28's Ken/Rei duel) - 38";
+  const DEPTHS = '205 (cont.: the fall into the depths, … which ep 149 pulled forward) - 207';
+  const GANTZ = '80 (all but its opening page or two — ch 80 split with ep 20) - 90, heavily compressed: eleven chapters in one episode; ch 90 is carried to its final page (Kurono alone in the Gantz room, 8 pts / 46 total, then leaving)';
+  const YUDA = "78 (Komaku's report to Yuda) - 79 (Toki's Shinreidai and Rei's white-haired revival)";
+
+  it('a spaced dash after one parenthesis spans the two numbers, every whole number between required', () => {
+    expect(couldName(GOJIBA).named).toEqual([36, 37, 38]);
+    expect(read(GOJIBA, [P(36, '36 (cont.'), P(37, GOJIBA), P(38, '38')])).toEqual([]);
+    only(read(GOJIBA, [P(36, '36 (cont.'), P(38, '38')]), /the sentence names 37, neither a row nor left out/);
+    expect(read(GOJIBA, [P(36, '36 (cont.'), P(38, '38')], [{ chapter: 37, why: 'held to ep 13' }])).toEqual([]);
+    expect(couldName(DEPTHS).named).toEqual([205, 206, 207]);
+    expect(read(DEPTHS, [205, 206, 207].map((c) => P(c, DEPTHS)))).toEqual([]);
+  });
+  it('a place inside the parenthesis stays its own, and the span still runs from the first number', () => {
+    expect(couldName(GANTZ).named).toEqual([8, 46, ...upTo(80, 90)]);
+    const span = upTo(80, 90).map((c) => P(c, '80 (all but its opening page or two — ch 80 split with ep 20) - 90'));
+    // 8 and 46 are points: numbers the sentence names that are not chapters, answered in left_out as `last 5 pages` is
+    expect(read(GANTZ, span, [{ chapter: 8, why: 'points, not a chapter' }, { chapter: 46, why: 'points, not a chapter' }])).toEqual([]);
+    only(read(GANTZ, span.filter((r) => r.chapter !== 85), [{ chapter: 8, why: 'points' }, { chapter: 46, why: 'points' }]), /the sentence names 85, neither a row nor left out/);
+  });
+  it('two worded numbers joined by a spaced dash still pass as two rows', () => {
+    expect(couldName(YUDA).named).toEqual([78, 79]);
+    expect(read(YUDA, [P(78, "78 (Komaku's report to Yuda)"), P(79, "79 (Toki's Shinreidai and Rei's white-haired revival)")])).toEqual([]);
+  });
+  it('spaces on either side of the dash, an en dash, a bracket group', () => {
+    expect(couldName('12 (recap)- 15').named).toEqual(upTo(12, 15));
+    expect(couldName('12 (recap) -15').named).toEqual(upTo(12, 15));
+    expect(couldName('12 (recap) – 15').named).toEqual(upTo(12, 15));
+    expect(couldName('12 [recap] - 15').named).toEqual(upTo(12, 15));
+    expect(couldName('12 [recap]-15').named).toEqual(upTo(12, 15));
+  });
+  it('a dash that begins words is not a span', () => {
+    expect(couldName('36 (cont.) - the duel, 38').named).toEqual([36, 38]);
+    expect(couldName('36 (cont.) - ch 38').named).toEqual([36, 38]);
+  });
+  it('an em dash is no worded span\'s dash; with nothing between, it is the greedy reading\'s span, as before', () => {
+    expect(couldName('12 (x) — 14').named).toEqual([12, 14]);
+    expect(couldName('12 (x)—14').named).toEqual([12, 14]);
+    expect(couldName('12 — 14').named).toEqual([12, 13, 14]);
+  });
+  it('a second number lower than or equal to the first is not a span', () => {
+    expect(couldName('38 (cont.) - 36').named).toEqual([36, 38]);
+    expect(namesOf('36 (cont.) - 36').namings.map((n) => n.text)).toEqual(['36', '36']);
+  });
+  it('two groups are not one: the span takes one parenthesis between its numbers', () => {
+    expect(couldName('12 (a) (b) - 15').named).toEqual([12, 15]);
+  });
+  it('the spaced form has no cap of its own: a span wider than SPAN_LIMIT is too wide, as the unspaced form\'s is', () => {
+    expect(couldName('5 (x) - 300').named).toEqual(upTo(5, 300));
+    expect(namesOf('1 (x) - 20002').tooWide).toEqual(['1 (x) - 20002']);
+    expect(namesOf('1 (x)-20002').tooWide).toEqual(['1 (x)-20002']);
+  });
+});
+
+describe('builder Z: a chapter of the extras named by its title alone is left out by name (decision 2)', () => {
+  const only = (fs: string[], words: RegExp) => { expect(fs.length, fs.join(' | ')).toBe(1); expect(fs[0]).toMatch(words); };
+  const s = "12-13, the bonus chapter 'Kanna's Day Off'";
+  const read = (left_out: unknown[]) =>
+    failuresOf(packet([list(30, s)]), { series_id: 'wt', lists: [answer(30, s, [row(12, '12-13'), row(13, '12-13')], { left_out: left_out as ReadingList['left_out'] })] });
+  it('a titled entry passes, and answers for no number', () => {
+    expect(read([{ chapter: null, work: "Kanna's Day Off", why: 'the bonus chapter is ep 31' }])).toEqual([]);
+    expect(read([{ chapter: null, work: "the bonus chapter 'Kanna's Day Off'", why: 'held to ep 31' }])).toEqual([]);
+    // it answers for no number: a chapter the sentence names is still a row or a numbered entry
+    only(failuresOf(packet([list(30, s)]), { series_id: 'wt', lists: [answer(30, s, [row(12, '12-13')], { left_out: [{ chapter: null, work: "Kanna's Day Off", why: 'x' }] })] }), /the sentence names 13, neither a row nor left out/);
+  });
+  it('fails where work is not in the sentence character for character', () => {
+    only(read([{ chapter: null, work: "Kanna's day off", why: 'x' }]), /left_out 1 \(chapter null\): work "Kanna's day off" is not in the sentence/);
+    only(read([{ chapter: null, work: 'Kanna’s Day Off', why: 'x' }]), /is not in the sentence; copy the title/);
+  });
+  it('fails where chapter is null and work is missing, empty, or not words', () => {
+    only(read([{ chapter: null, why: 'x' }]), /left_out 1 \(chapter null\): a left_out entry with chapter null names a chapter by its title/);
+    only(read([{ chapter: null, work: '', why: 'x' }]), /names a chapter by its title/);
+    only(read([{ chapter: null, work: null, why: 'x' }]), /names a chapter by its title/);
+    only(read([{ chapter: null, work: "Kanna's Day Off" }]), /left_out 1 \(chapter null\): say why the episode leaves it out/);
+    only(read([{ chapter: null, work: "Kanna's Day Off", why: 'x', volume: 2 }]), /the field "volume" is not in the contract/);
+  });
+  it('a numbered entry is held as before', () => {
+    only(read([{ chapter: 'bonus', why: 'x' }]), /left_out 1: write it as \{ "chapter": <number>/);
   });
 });
 

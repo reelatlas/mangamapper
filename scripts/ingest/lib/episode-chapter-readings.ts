@@ -274,8 +274,11 @@ export type ReadingList = {
   outcome: ReadingOutcome;
   /** in the list's order: `seq` is made from it */
   rows: ReadingRow[];
-  /** a chapter the sentence mentions that this episode does not adapt; `work` where it is another work's chapter */
-  left_out: { chapter: number; why: string; work?: string | null }[];
+  /** a chapter the sentence mentions that this episode does not adapt; `work` where it is another work's chapter. Or a
+   * chapter of the source's extras the sentence names by its title alone (`the bonus chapter 'Kanna's Day Off'`): a
+   * titled entry, `chapter` null and `work` the title as the sentence writes it, character for character; it answers
+   * for no number (RM78 step 3, builder Z, decision 2) */
+  left_out: ({ chapter: number; why: string; work?: string | null } | { chapter: null; work: string; why: string })[];
   question: string | null;
   remark: string | null;
 };
@@ -360,13 +363,20 @@ const volumePlaces = (sentence: string) =>
 export type Naming = { from: number; to: number; values: number[]; text: string };
 /** what a sentence names, the check's one reading (RM78 step 3, builder Y, decisions 3 and 4): the places of
  * chaptersNamedAnywhere (the converter's greedy reading, imported, never copied), and THE WORDED SPAN, the one span this
- * file reads itself: two places with one parenthesis between, then a hyphen or an en dash touching the closing
- * parenthesis and the next place (`24 (2nd half)-28`, `20 (cont.)-23`, `12 (recap)–15`; never an em dash, never a space
- * at the dash), its low end before its high. `could(c)`: some naming names c. `named`: every chapter some naming names,
+ * file reads itself: a place, then one parenthesis or bracket group, then a hyphen or an en dash with or without spaces
+ * on either side, then the place that stands right after it, its low end below its high (`24 (2nd half)-28`,
+ * `20 (cont.)-23`, `12 (recap)–15`, `36 (cont.; the Gojiba fight) - 38`, `80 (… ch 80 split with ep 20) - 90`: a place
+ * inside the group stays a naming of its own). No letter stands between the closing parenthesis and the second place
+ * (`36 (cont.) - the duel, 38` is two numbers), and an em dash is never this span's dash (`12 (x) — 14` is two numbers;
+ * `12 — 14`, with nothing between, is the greedy reading's own span). The spaced form is RM78 step 3, builder Z,
+ * decision 1: it has no cap of its own; a span of more than SPAN_LIMIT whole numbers is tooWide, as the unspaced form's
+ * is. `could(c)`: some naming names c. `named`: every chapter some naming names,
  * each a row or left out with a why, so a number it names that is not a chapter (`last 5 pages`, `S1`) is answered.
  * `at(c)`: the namings that name c. `tooWide`: each span of more than SPAN_LIMIT whole numbers, in words */
 export type SentenceNames = { namings: Naming[]; could: (chapter: number) => boolean; named: number[]; at: (chapter: number) => Naming[]; forRows: (chapter: number) => Naming[]; tooWide: string[] };
-const WORDED_GAP = /^\s*\([^()]*\)[-–]$/;
+/** what stands between a worded span's first place and its second: one parenthesis or bracket group, then a hyphen or
+ * an en dash, spaces allowed on either side of the dash and before the group, nothing else */
+const WORDED_GAP = /^\s*(?:\([^()]*\)|\[[^[\]]*\])\s*[-–]\s*/;
 export function namesOf(sentence: string): SentenceNames {
   const { places } = chaptersNamedAnywhere(sentence);
   const namings: Naming[] = [], tooWide: string[] = [];
@@ -380,13 +390,15 @@ export function namesOf(sentence: string): SentenceNames {
     if (!Number.isInteger(hi) && hi !== lo) values.push(hi);
     namings.push({ from, to, values, text });
   };
-  places.forEach((p, k) => {
+  const startingAt = new Map(places.map((p) => [p.from, p]));
+  places.forEach((p) => {
     if (p.kind === 'number') namings.push({ from: p.from, to: p.to, values: [p.value], text: sentence.slice(p.from, p.to) });
     else span(p.lo, p.hi, p.from, p.to);
-    const q = places[k + 1];
-    if (!q || !WORDED_GAP.test(sentence.slice(p.to, q.from))) return;
+    const gap = WORDED_GAP.exec(sentence.slice(p.to));
+    const q = gap ? startingAt.get(p.to + gap[0].length) : undefined;
+    if (!q) return;
     const lo = p.kind === 'number' ? p.value : p.hi, hi = q.kind === 'number' ? q.value : q.lo;
-    if (lo <= hi) span(lo, hi, p.from, q.to);
+    if (lo < hi) span(lo, hi, p.from, q.to);
   });
   const of = new Map<number, Naming[]>();
   for (const n of namings) for (const v of new Set(n.values)) of.set(v, [...(of.get(v) ?? []), n]);
@@ -533,7 +545,16 @@ function listFailures(answer: Record<string, unknown>, list: PacketList): string
   const rowChapters = new Set(asRows.map((r) => r.chapter).filter(isNum));
   const leftChapters = new Set<number>();
   leftOut.forEach((x, k) => {
-    if (!isObj(x) || !isNum(x.chapter)) { out.push(`left_out ${k + 1}: write it as { "chapter": <number>, "why": "<words>" }, with "work" where it is another work's chapter`); return; }
+    // a titled entry (builder Z, decision 2): a chapter named by its title alone, which no row can hold; it answers for no number
+    if (isObj(x) && x.chapter === null) {
+      const where = `left_out ${k + 1} (chapter null)`;
+      out.push(...extraFields(x, LEFT_OUT_FIELDS, where));
+      if (!text(x.work)) out.push(`${where}: a left_out entry with chapter null names a chapter by its title: write the title as the sentence writes it in "work"`);
+      else if (!list.sentence.includes(x.work)) out.push(`${where}: work ${JSON.stringify(x.work)} is not in the sentence; copy the title from the sentence character for character`);
+      if (!text(x.why)) out.push(`${where}: say why the episode leaves it out`);
+      return;
+    }
+    if (!isObj(x) || !isNum(x.chapter)) { out.push(`left_out ${k + 1}: write it as { "chapter": <number>, "why": "<words>" }, with "work" where it is another work's chapter, or as { "chapter": null, "work": "<the title as the sentence writes it>", "why": "<words>" } for a chapter the sentence names by its title alone`); return; }
     const where = `left_out chapter ${x.chapter}`;
     out.push(...extraFields(x, LEFT_OUT_FIELDS, where));
     if (!text(x.why)) out.push(`${where}: say why the episode leaves it out`);
