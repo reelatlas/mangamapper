@@ -28,7 +28,10 @@ for c in spec['cases']:
     stored = f'<p class="sent">{e(c["stored"]["sentence"])}</p>' + notes
     rows = '<div class="line">' + ''.join(f'<span class="plain">{e(r["ch"])}</span>' if r.get('plain') else chip(r) for r in c['rows']) + '</div>'
     why = '<ul class="points">' + ''.join(f'<li>{e(w)}</li>' for w in c['why']) + '</ul>'
-    app = f'<pre class="app">{e(chr(10).join(c["app"]))}</pre><p class="note">{e(c["then"])}</p>'
+    app = (f'<p class="note">Recommended</p>' if c.get('app_or') else '') + f'<pre class="app">{e(chr(10).join(c["app"]))}</pre>'
+    if c.get('app_or'):
+        app += f'<p class="note">Or</p><pre class="app">{e(chr(10).join(c["app_or"]))}</pre>'
+    app += f'<p class="note">{e(c["then"])}</p>'
     parts = [part('Stored', stored), part('Rows', rows), part('Why', why), part('In the app', app)]
     if c.get('ask'):
         a = c['ask']

@@ -6,6 +6,7 @@
     "Three cases end in a call for me (1, 6 and 9)",
     "One shows a gap found while picking these, now fixed (5)",
     "The rest show a rule doing its job",
+    "The row's chapter cell lists what the episode adapts for the first time, in full or in part; scraps, moved scenes and re-shown chapters show when the row is opened",
     "The app lines are a sketch in words, in the list's own voice; not a design"
   ],
   "legend": [
@@ -72,18 +73,28 @@
         "The first reading called 64 a moved scene; the second and the adjudicator made it whole"
       ],
       "app": [
-        "#30  It's Like That                      ch:79-80",
-        "     ch 64    whole chapter · out of its place (skipped in season 1)",
+        "#30  It's Like That                      ch:64, 79-80",
+        "     ch 64    whole chapter",
         "     ch 79    p.8-21   partially adapted",
         "     ch 80    p.1-13   partially adapted",
         "     continue: ch 80  // partway through"
       ],
-      "then": "Chapter 64 counts as adapted from episode 30 on. As a moved scene it would be listed as never adapted.",
+      "then": "Recommended: chapter 64 sits in the cell with the others and counts as adapted from episode 30 on. Nothing marks it as out of its place: the number says so, and the note's words stay on the row for a detail view.",
       "ask": {
         "q": "A chapter skipped at its place and adapted whole later: what is it?",
-        "rec": "Whole, as built. Its number already shows it is out of its place, and the app can say so",
-        "or": "Moved scene: never counted as adapted, the reader is sent to read it"
-      }
+        "rec": "Whole, as built. The cell reads ch:64, 79-80 with no extra mark; the note's words are kept on the row",
+        "or": "Moved scene: the cell reads ch:79-80, and chapter 64 is listed as never adapted, with a line that episode 30 shows a scene of it"
+      },
+      "app_or": [
+        "#30  It's Like That                      ch:79-80",
+        "     ch 64    moved scene",
+        "     ch 79    p.8-21   partially adapted",
+        "     ch 80    p.1-13   partially adapted",
+        "     continue: ch 80  // partway through",
+        "",
+        "     and in the chapter list:",
+        "     ch 64    not adapted · a scene in ep 30"
+      ]
     },
     {
       "n": 2,
@@ -255,7 +266,7 @@
         "A script that folded the filing onto every chapter it names would have shortened 44 chapters of Tokyo Ghoul:re"
       ],
       "app": [
-        "#19  proof: Bonds                           ch:121-132",
+        "#19  proof: Bonds                           ch:121-126, 128-132",
         "     ch 127   not adapted",
         "#160 Toshinori Yagi: Rising/Origin          ch:399-400",
         "     ch 377   p.1      moved scene · the cold open",
@@ -378,7 +389,13 @@
         "q": "A chapter described in words, with no part word: how is it read?",
         "rec": "As built: whole, unless another episode describes the same chapter, then a share in each. The blind check passed it",
         "or": "Send every list where two episodes describe one chapter to research"
-      }
+      },
+      "app_or": [
+        "#54  Beloved Mamiya! …                      ch:78-79",
+        "     continue: ch 80",
+        "#73  Akatsuki's Invasion                    ch:—",
+        "     ch 314, 318   being researched"
+      ]
     },
     {
       "n": 7,
@@ -417,7 +434,7 @@
         "A re-shown row never moves the reading position"
       ],
       "app": [
-        "#155 The Real Six Funeral Wreaths           ch:227-229",
+        "#155 The Real Six Funeral Wreaths           ch:229",
         "     ch 227-228        re-shown · first adapted in ep 140",
         "     ch 229            whole chapter",
         "     continue: ch 230"
@@ -523,16 +540,32 @@
       ],
       "app": [
         "#34  …                                      ch:100-105",
+        "     ch 104-105        partially adapted · worked out",
         "     continue: ch 104  // partway through · worked out",
+        "#35  …                                      ch:104-109",
+        "     ch 104-105        partially adapted · worked out",
+        "     continue: ch 110",
         "#36  …                                      ch:110-112",
-        "     ch 108   moved scene · worked out"
+        "     ch 108   moved scene · worked out",
+        "     continue: ch 113"
       ],
       "then": "603 lists have this shape. Not yet built; the converter's second round is with a builder. A stray chapter no earlier list holds (about 90 lists) is not ruled: eight cases cannot say whether it is a flashback or a skipped chapter adapted late, so those wait for research.",
       "ask": {
         "q": "Chart-only lists: write the measured presumption, or wait?",
         "rec": "Write them as \"worked out\" and show that word; research replaces them series by series",
         "or": "Hold all 603 for research: nothing presumed, and the old reading (both episodes finish a shared chapter) stays in the app meanwhile"
-      }
+      },
+      "app_or": [
+        "#34  …                                      ch:100-105",
+        "     continue: ch 105  // partway through",
+        "#35  …                                      ch:105-109",
+        "     continue: ch 110",
+        "#36  …                                      ch:110-112",
+        "     continue: ch 113",
+        "",
+        "     as the app reads these today: chapter 104 counts as finished by both",
+        "     episodes, and episode 36's 108 as finished a second time"
+      ]
     }
   ]
 }
