@@ -320,7 +320,7 @@ describe('round 6: the greedy reading holds a list another sentence names anywhe
     expect(proof(st, [c], new Map([['s', 'manga']])).checks.every((k) => k.ok)).toBe(true);
     const forced = { ...c, lists: c.lists.map((l) => (l.episode === 44 ? { ...l, wait: null, greedy: undefined } : l)), rows: [{ ...one('100').rows[0], episode: 44 }] };
     const miss = proof(st, [forced], new Map([['s', 'manga']])).checks.filter((k) => !k.ok);
-    expect(miss.map((k) => k.name)).toEqual(['whole rows whose chapter any other position’s sentence names anywhere, but those same three (a namer with words never) = 0']);
+    expect(miss.map((k) => k.name)).toEqual(['whole rows whose chapter any other position’s sentence names anywhere = 0']);
     expect(miss[0].offenders).toEqual(['s, 44: 100 → #1 100 whole | ep 17: 68 (+ ch 100 cold-open gag only)']);
   });
   it('both readings agree, number by number, on every sentence above', () => {
@@ -521,11 +521,11 @@ describe('the proof: the totals a second way, made to fail', () => {
   const edit = (episode: number, chapter: number, change: Partial<SeriesConversion['rows'][number]>) => ({ ...c, rows: c.rows.map((r) => (r.episode === episode && r.chapter === chapter ? { ...r, ...change } : r)) });
   it('D1 two rows in the wrong order, or a seq that skips, fail', () => {
     const swapped = { ...c, rows: c.rows.map((r) => (r.episode === 5 && r.chapter === 7 ? { ...r, chapter: 8 } : r.episode === 5 && r.chapter === 8 ? { ...r, chapter: 7 } : r)) };
-    expect(ok(prove(stored, [swapped]))).toEqual(['converted lists whose rows are not the plain pass’s chapters in seq order, a repeat at its first place, seq 1..n = 0']);
-    expect(ok(prove(stored, [edit(5, 9, { seq: 5 })]))).toEqual(['converted lists whose rows are not the plain pass’s chapters in seq order, a repeat at its first place, seq 1..n = 0']);
+    expect(ok(prove(stored, [swapped]))).toEqual(['converted lists whose rows are not the plain pass’s chapters in seq order, seq 1..n = 0']);
+    expect(ok(prove(stored, [edit(5, 9, { seq: 5 })]))).toEqual(['converted lists whose rows are not the plain pass’s chapters in seq order, seq 1..n = 0']);
   });
   it('D2 a whole row on a chapter another position names fails', () => {
-    expect(ok(prove(stored, [edit(1, 2, { extent: 'whole' })]))).toEqual(['whole rows whose chapter another position of the series names, but the earlier list of a later stray (rule 29), a row an earlier list names only outside its own run, or the untouched side of a rule 28 pair = 0', 'whole rows whose chapter any other position’s sentence names anywhere, but those same three (a namer with words never) = 0', 'rule 27 by hand: rows partially_adapted on the earlier’s END where neighbors face (strays and unshared decimals set aside) on one or two chapters, or on identical neighbors, and nowhere else = 0']);
+    expect(ok(prove(stored, [edit(1, 2, { extent: 'whole' })]))).toEqual(['whole rows whose chapter another position of the series names = 0', 'whole rows whose chapter any other position’s sentence names anywhere = 0']);
   });
   it('D2 names its offenders: the row, and the other position with its sentence', () => {
     const miss = prove(stored, [edit(1, 2, { extent: 'whole' })]).checks.find((k) => k.name.startsWith('whole rows whose chapter another'))!;
@@ -533,18 +533,18 @@ describe('the proof: the totals a second way, made to fail', () => {
     expect(prove(stored, [c]).checks.every((k) => k.offenders.length === 0)).toBe(true);
   });
   it('D3 a partially_adapted row inside its list, or one no neighbor shares, fails', () => {
-    expect(ok(prove(stored, [edit(5, 8, { extent: 'partially_adapted' })]))).toEqual(['partially_adapted rows neither at an edge shared with the neighboring position nor on the earlier’s END where neighbors face (strays and unshared decimals set aside) on one or two chapters, nor on identical neighbors = 0', 'rule 27 by hand: rows partially_adapted on the earlier’s END where neighbors face (strays and unshared decimals set aside) on one or two chapters, or on identical neighbors, and nowhere else = 0']);
-    expect(ok(prove(stored, [edit(5, 9, { extent: 'partially_adapted' })]))).toEqual(['partially_adapted rows neither at an edge shared with the neighboring position nor on the earlier’s END where neighbors face (strays and unshared decimals set aside) on one or two chapters, nor on identical neighbors = 0', 'rule 27 by hand: rows partially_adapted on the earlier’s END where neighbors face (strays and unshared decimals set aside) on one or two chapters, or on identical neighbors, and nowhere else = 0']);
+    expect(ok(prove(stored, [edit(5, 8, { extent: 'partially_adapted' })]))).toEqual(['partially_adapted rows not at an edge shared with the neighboring position = 0']);
+    expect(ok(prove(stored, [edit(5, 9, { extent: 'partially_adapted' })]))).toEqual(['partially_adapted rows not at an edge shared with the neighboring position = 0']);
   });
   it('D4 a converted list of a series not counted in chapters fails', () => {
     expect(ok(prove(stored, [c], new Map([['s', 'light_novel']])))).toEqual(['converted lists of a series not counted in chapters = 0']);
   });
   it('D5 a converted list outside its stored START to END fails', () => {
     const moved = stored.map((p) => (p.episode === 5 ? { ...p, chapter: 8 } : p));
-    expect(ok(prove(moved, [c]))).toEqual(['converted lists with a chapter outside their stored START to END (rule 30: a derived row only by an integer above END; a researched row by its whole part, but a few pages or a moved scene) = 0']);
+    expect(ok(prove(moved, [c]))).toEqual(['converted lists with a chapter outside their stored START to END = 0']);
   });
   it('a row dropped fails the row identities', () => {
-    expect(ok(prove(stored, [{ ...c, rows: c.rows.slice(1) }]))).toEqual(['rows = the converted lists’ chapters (plain pass, a number a list names twice counted once)', 'converted lists whose rows are not the plain pass’s chapters in seq order, a repeat at its first place, seq 1..n = 0']);
+    expect(ok(prove(stored, [{ ...c, rows: c.rows.slice(1) }]))).toEqual(['rows = the converted lists’ chapters (plain pass)', 'converted lists whose rows are not the plain pass’s chapters in seq order, seq 1..n = 0']);
   });
   it('a row on a waiting list fails', () => {
     expect(ok(prove(stored, [{ ...c, rows: [...c.rows, { ...c.rows[0], episode: 8 }] }]))).toEqual(expect.arrayContaining(['rows on a waiting list = 0']));
@@ -670,8 +670,13 @@ describe('the second round (rules 27 to 33)', () => {
   });
   it('rule 27 on a researched row asks its stored START to END: a shared chapter outside it is not partially_adapted', () => {
     const c = two([[1, '10-12', { start: 10, end: 10, source: 'manual' }], [2, '12-14', { start: 12, end: 14, source: 'manual' }]]);
-    expect(at(c, 1)).toEqual(expect.objectContaining({ wait: 'outside_researched_range', why: '11 outside 10 to 10' }));
-    expect(rowsAt(c, 2)[0]).toEqual([12, 'partially_adapted', 'worked_out']);
+    expect(at(c, 1)).toEqual(expect.objectContaining({ wait: 'outside_researched_range', why: '12 outside 10 to 10' }));
+    // decision F: the pair is sized only when the edge sits inside both researched ranges, so the later waits too
+    expect(at(c, 2)).toEqual(expect.objectContaining({ wait: 'outside_researched_range', why: '12 outside 10 to 10 (ep 1, its rule 27 partner)', partners: [1] }));
+    const blind = two([[1, '8-10', { start: 8, end: 11, source: 'manual' }], [3, '10-12', { start: 11, end: 12, source: 'manual' }]]);
+    expect(conv([[1, '8-10', { start: 8, end: 11, source: 'manual' }], [3, '10-12', { start: 11, end: 12, source: 'manual' }]]).lists.map((l) => l.wait)).toEqual(['shared_chapter', 'outside_start_end']);
+    expect(blind.lists.map((l) => [l.episode, l.wait])).toEqual([[1, 'outside_researched_range'], [3, 'outside_researched_range']]);
+    expect(blind.rows).toEqual([]);
   });
   it('rule 28: a researched START leaves out a few pages of the chapter the previous position ends on (seven-deadly-sins 81/82, 36/37)', () => {
     const series: P[] = [[81, '274-277', { start: 274, end: 277, source: 'manual' }], [82, '277-280', { start: 278, end: 280, source: 'manual' }]];
@@ -694,9 +699,19 @@ describe('the second round (rules 27 to 33)', () => {
   });
   it('rule 28 asks the researched side only: a derived later row\'s START is no evidence', () => {
     expect(researchedEdge(pos([81, '274-277', { start: 274, end: 277, source: 'manual' }]), pos([82, '277-280', { start: 278, end: 280 }]), 277)).toBeNull();
-    expect(researchedEdge(pos([81, '274-277', { start: 274, end: 277 }]), pos([82, '277-280', { start: 278, end: 280, source: 'wiki' }]), 277)).toBe('later');
-    expect(researchedEdge(pos([121, '186-187', { start: 186, end: 186, source: 'wiki' }]), pos([124, '187', { start: 187, end: 187 }]), 187)).toBe('earlier');
-    expect(researchedEdge(pos([121, '186-187', { start: 186, end: 186, source: 'manual' }]), pos([124, '187', { start: 188, end: 188 }]), 187)).toBeNull();
+    expect(researchedEdge(pos([81, '274-277', { start: 274, end: 277 }]), pos([82, '277-280', { start: 278, end: 280, source: 'wiki' }]), 277, [274, 275, 276, 277], [277, 278, 279, 280])).toBe('later');
+    expect(researchedEdge(pos([121, '186-187', { start: 186, end: 186, source: 'wiki' }]), pos([124, '187', { start: 187, end: 187 }]), 187, [186, 187], [187])).toBe('earlier');
+    // decision E: a derived neighbor agrees by listing the chapter at its facing edge, whatever its computed START
+    expect(researchedEdge(pos([121, '186-187', { start: 186, end: 186, source: 'manual' }]), pos([124, '187', { start: 188, end: 188 }]), 187, [186, 187], [187])).toBe('earlier');
+    expect(researchedEdge(pos([121, '186-187', { start: 186, end: 186, source: 'manual' }]), pos([124, '185, 187', { start: 188, end: 188 }]), 187, [186, 187], [185, 187])).toBeNull();
+    expect(researchedEdge(pos([121, '186-187', { start: 186, end: 186, source: 'manual' }]), pos([124, '187', { start: 188, end: 188, source: 'manual' }]), 187, [186, 187], [187])).toBeNull();
+  });
+  it('decision E: manual 8-10 END 9 then afg 10-12 (its computed START 11): 10 few_pages in the manual list, whole in the afg list', () => {
+    const series: P[] = [[1, '8-10', { start: 8, end: 9, source: 'manual' }], [3, '10-12', { start: 11, end: 12 }]];
+    expect(conv(series).lists.map((l) => l.wait)).toEqual(['outside_start_end', 'outside_start_end']);
+    const c = two(series);
+    expect(rowsAt(c, 1)).toEqual([[8, 'whole', 'researched'], [9, 'whole', 'researched'], [10, 'few_pages', 'worked_out']]);
+    expect(rowsAt(c, 3)).toEqual([[10, 'whole', 'derived'], [11, 'whole', 'derived'], [12, 'whole', 'derived']]);
   });
   it('neighbors sharing three chapters or more, not identical, both wait (cardcaptor-sakura 70/71)', () => {
     const c = two([[70, '47-50', { start: 47, end: 50, source: 'manual' }], [71, '46-50', { start: 46, end: 50, source: 'manual' }]]);
@@ -704,7 +719,7 @@ describe('the second round (rules 27 to 33)', () => {
     expect(c.rows).toEqual([]);
   });
   it('a shared chapter a sentence with words names stays held as the first round held it', () => {
-    const c = two([[11, '11-12', { start: 11, end: 11 }], [12, '12-13, 14 (first half)', { start: 12 }]]);
+    const c = two([[11, '11-12', { start: 12, end: 12 }], [12, '12-13, 14 (first half)', { start: 12 }]]);
     expect(at(c, 11)).toEqual(expect.objectContaining({ wait: 'shared_chapter', why: '12, named with words in ep 12', partners: [12] }));
     const held = conv([[11, '11-12', { start: 11 }], [13, '12-13, 14 (first half)']]);
     expect(at(two([[11, '11-12', { start: 11 }], [13, '12-13, 14 (first half)']]), 11)).toEqual({ ...at(held, 11), second: { first: 'shared_chapter', read: true, rules: [], sized: [] } });
@@ -775,6 +790,32 @@ describe('the second round (rules 27 to 33)', () => {
   it('a later position\'s stray mention never holds the earlier list, and an earlier stray never waits as stray_unheld', () => {
     expect(waits(two([[1, '10-12', { start: 10, end: 12 }], [2, '13-15', { start: 13, end: 15 }], [3, '11, 16', { start: 16, end: 16 }]]))).toEqual([[1, null], [2, null], [3, null]]);
   });
+  it('decision C: the edge by rank, the largest k of 2 and 1 (the blind read\'s 10, 12 then 10, 12-13)', () => {
+    expect(facingPair([10, 12], [10, 12, 13])).toEqual({ shared: [10, 12], edge: [10, 12], identical: false, facing: true });
+    expect(facingPair([25, 26, 27], [25, 27, 28, 29, 30]).edge).toEqual([27]);
+    expect(facingPair([100, 101, 102, 103, 104, 105], [104, 105, 106, 107, 108, 109]).edge).toEqual([104, 105]);
+    expect(facingPair([433, 434, 435], [358, 435]).edge).toEqual([435]);
+    expect(facingPair([61, 62, 63, 64, 64.5], [64, 65, 66]).edge).toEqual([64]);
+    const series: P[] = [[1, '10, 12', { start: 10, end: 12 }], [3, '10, 12-13', { start: 12, end: 13 }]];
+    expect(two(series).rows.map((r) => [r.episode, r.chapter, r.extent])).toEqual([[1, 10, 'partially_adapted'], [1, 12, 'partially_adapted'], [3, 10, 'partially_adapted'], [3, 12, 'partially_adapted'], [3, 13, 'whole']]);
+  });
+  it('decision D: a derived list with a whole-number chapter above its stored END waits before any rule sizes it', () => {
+    const c = two([[1, '8-10', { start: 8, end: 9 }], [3, '10-12', { start: 10, end: 12 }]]);
+    expect(at(c, 1)).toEqual(expect.objectContaining({ wait: 'outside_start_end', why: '10 outside 8 to 9' }));
+    const d = two([[1, '5-7', { start: 5, end: 7 }], [3, '20-22', { start: 20, end: 22 }], [5, '5, 7', { start: 1, end: 6 }]]);
+    expect(at(d, 5)).toEqual(expect.objectContaining({ wait: 'outside_start_end', why: '7 outside 1 to 6' }));
+  });
+  it('decision G: a filler row between two neighbors is skipped, and is never a position (the blind read\'s 8-10, filler 50, 10-12)', () => {
+    const series: P[] = [[1, '8-10', { end: 10 }], [2, '50', { start: 50, end: 50 }], [3, '10-12', { start: 10, end: 12 }]];
+    const f = facts(20, { 2: 'filler' });
+    expect(convertSeries('s', series.map(pos), f, 1).lists.map((l) => l.wait)).toEqual([null, null, null]);
+    const c = convertSeries('s', series.map(pos), f, 2);
+    expect(c).toEqual(convertSeries('s', series.map(pos), f, 1));
+    const later: P[] = [[1, '8-10', { start: 9, end: 10 }], [2, '50', { start: 50, end: 50 }], [3, '10-12', { start: 11, end: 12 }]];
+    expect(convertSeries('s', later.map(pos), f, 2).rows.filter((r) => r.chapter === 10).map((r) => [r.episode, r.extent])).toEqual([[1, 'partially_adapted'], [3, 'partially_adapted']]);
+    const named = convertSeries('s', [[1, '8-10', { start: 9, end: 10 }], [2, '10', { start: 10, end: 10 }], [3, '10-12', { start: 11, end: 12 }]].map((x) => pos(x as P)), f, 2);
+    expect(named.lists.map((l) => [l.episode, l.wait, l.why])).toEqual([[1, 'shared_chapter', '10, named in filler ep 2'], [2, 'shared_chapter', '10, also ep 1, 3'], [3, 'shared_chapter', '10, named in filler ep 2']]);
+  });
   it('reads only the first round\'s three reasons; every other list, and every converted one, is as the first round left it', () => {
     const series: P[] = [[1, '1-2', { end: 2 }], [2, '2-3', { start: 2 }], [3, '5 (first half)'], [4, 'NOT adapted'], [5, '9-10'], [7, '30, 30', { start: 30, end: 30 }]];
     const [a, b] = [conv(series), two(series)];
@@ -830,7 +871,7 @@ describe('the second round\'s checks: the rules by hand, each made to fail', () 
     expect(misses(CASES[0], two(CASES[0]))).toEqual([]);
     expect(misses(CASES[1], two(CASES[1]))).toEqual([]);
     const moved = setRow(two(CASES[0]), 36, 108, 'whole');
-    expect(misses(CASES[0], moved)).toEqual(expect.arrayContaining([expect.stringMatching(/^whole rows whose chapter another position/), expect.stringMatching(/^whole rows whose chapter any other/)]));
+    expect(proof(stored(CASES[0]), [moved], new Map([['s', 'manga']])).checks.filter((k) => !k.ok).map((k) => k.name)).toEqual(expect.arrayContaining([expect.stringMatching(/^second round: whole rows another position names plainly/), expect.stringMatching(/^second round: whole rows any other sentence/)]));
   });
   it('rule 31: two rows of one chapter fail, and a researched list naming a number twice', () => {
     const c = two(CASES[7]);
@@ -845,7 +886,7 @@ describe('the second round\'s checks: the rules by hand, each made to fail', () 
   });
   it('a second-round list converted beside a sentence with words fails', () => {
     const ps: P[] = [[11, '11-12', { start: 11, end: 11 }], [12, '12-13, 14 (first half)', { start: 12 }]];
-    expect(misses(ps, force(two(ps), 11, [[11, 'whole'], [12, 'partially_adapted']]))).toContain('second-round lists converted with a chapter a sentence with words names = 0');
+    expect(misses(ps, force(two(ps), 11, [[11, 'whole'], [12, 'partially_adapted']]))).toContain('second-round lists converted with a chapter a sentence with words or a filler row names = 0');
   });
   it('rule 30: an integer above END on a derived row fails; a decimal there, or a researched few pages below START, does not', () => {
     const above: P[] = [[1, '10-12', { start: 10, end: 11 }]];
@@ -853,4 +894,125 @@ describe('the second round\'s checks: the rules by hand, each made to fail', () 
     expect(misses(CASES[6], two(CASES[6]))).toEqual([]);
     expect(misses(CASES[1], two(CASES[1]))).toEqual([]);
   });
+});
+
+// the second fix round, decision H: the first round's checks over first-round lists as they stood at 51f9f909, the
+// second round's apart, the first round's rows held row for row, and each check made to fire by a forged fault
+describe('decision H: each check fires on the fault it guards', () => {
+  const f = facts(40);
+  const types = (ff: SeriesFacts) => new Map([['s', ff.episodeTypes]]);
+  const run = (ps: P[], ff = f) => ({ one: convertSeries('s', ps.map(pos), ff, 1), two: convertSeries('s', ps.map(pos), ff, 2) });
+  const names = (ps: P[], c: SeriesConversion, first: SeriesConversion, ff = f) => proof(ps.map((p) => ({ series_id: 's', ...pos(p) })), [c], new Map([['s', 'manga']]), { first: [first], episodeTypes: types(ff) }).checks.filter((k) => !k.ok).map((k) => k.name);
+  const row = (episode: number, seq: number, chapter: number, extent: SeriesConversion['rows'][number]['extent'] = 'whole', source = 'afg') => ({ ...one('1').rows[0], written_by: source as 'afg', certainty: (extent === 'whole' ? (source === 'afg' ? 'derived' : 'researched') : 'worked_out') as 'derived', episode, seq, chapter, extent });
+  const converted = (c: SeriesConversion, episode: number, rows: ReturnType<typeof row>[], second = true): SeriesConversion => ({
+    ...c,
+    lists: c.lists.map((l) => (l.episode === episode ? { ...l, wait: null, why: null, greedy: undefined, second: second ? { first: l.wait ?? 'shared_chapter', read: true, rules: [], sized: [] } : undefined } : l)),
+    rows: [...c.rows.filter((r) => r.episode !== episode), ...rows],
+  });
+  it('H1: a first-round list forged converted with 12 whole while a later plain list names 12 (the blind read\'s W)', () => {
+    const ps: P[] = [[1, '10-12', { start: 10, end: 12 }], [3, '13', { start: 13, end: 13 }], [5, '12, 14', { start: 14, end: 14 }]];
+    const { one: a, two: b } = run(ps);
+    expect(names(ps, b, a)).toEqual([]);
+    const forged = converted(b, 1, [row(1, 1, 10), row(1, 2, 11), row(1, 3, 12)], false);
+    expect(names(ps, forged, a)).toEqual(expect.arrayContaining(['whole rows whose chapter another position of the series names = 0', 'whole rows whose chapter any other position’s sentence names anywhere = 0']));
+  });
+  it('H2: a first-round list whose rows the second round changed, or left waiting, fires the row-for-row check', () => {
+    const ps: P[] = [[1, '1-2', { end: 2 }], [2, '2-3', { start: 2 }], [5, '9-10']];
+    const { one: a, two: b } = run(ps);
+    const moved = { ...b, rows: b.rows.map((r) => (r.episode === 5 && r.chapter === 10 ? { ...r, certainty: 'worked_out' as const } : r)) };
+    expect(names(ps, moved, a).some((n) => n.startsWith('first-round lists whose rows the second round changed'))).toBe(true);
+    const held = { ...b, lists: b.lists.map((l) => (l.episode === 5 ? { ...l, second: { first: 'shared_chapter' as const, read: true, rules: [], sized: [] } } : l)) };
+    expect(names(ps, held, a).some((n) => n.startsWith('first-round lists whose rows the second round changed'))).toBe(true);
+  });
+  it('H3: a second-round whole row another position names plainly, with no excuse, fails alone', () => {
+    const ps: P[] = [[11, '25-27', { start: 25, end: 27 }], [12, '25, 27-30', { start: 27, end: 30 }]];
+    const { one: a, two: b } = run(ps);
+    expect(names(ps, b, a)).toEqual([]);
+    const forged = { ...b, rows: b.rows.map((r) => (r.episode === 12 && r.chapter === 25 ? { ...r, extent: 'whole' as const, certainty: 'derived' as const } : r)) };
+    expect(names(ps, forged, a)).toEqual(expect.arrayContaining([expect.stringMatching(/^second round: whole rows another position names plainly/)]));
+  });
+  it('H4: rule 27 by rank: 10 written whole on the edge of 10, 12 then 10, 12-13 fires', () => {
+    const ps: P[] = [[1, '10, 12', { start: 10, end: 12 }], [3, '10, 12-13', { start: 12, end: 13 }]];
+    const { one: a, two: b } = run(ps);
+    expect(names(ps, b, a)).toEqual([]);
+    const forged = { ...b, rows: b.rows.map((r) => (r.episode === 1 && r.chapter === 10 ? { ...r, extent: 'whole' as const } : r)) };
+    expect(names(ps, forged, a).some((n) => n.startsWith('rule 27 by hand'))).toBe(true);
+  });
+  it('the stray check: 20-22 then 5, 23 forged converted with 5 whole (the blind read\'s S)', () => {
+    const ps: P[] = [[1, '20-22', { start: 20, end: 22 }], [3, '5, 23', { start: 23, end: 23 }]];
+    const { one: a, two: b } = run(ps);
+    expect(b.lists[1].wait).toBe('stray_unheld');
+    expect(names(ps, converted(b, 3, [row(3, 1, 5), row(3, 2, 23)]), a).some((n) => n.startsWith('rule 33: second-round derived whole rows'))).toBe(true);
+  });
+  it('decision D: a derived list above its END forged converted fires the outside check', () => {
+    const ps: P[] = [[1, '8-10', { start: 8, end: 9 }], [3, '10-12', { start: 10, end: 12 }]];
+    const { one: a, two: b } = run(ps);
+    expect(names(ps, b, a)).toEqual([]);
+    expect(names(ps, converted(b, 1, [row(1, 1, 8), row(1, 2, 9), row(1, 3, 10, 'partially_adapted')]), a).some((n) => n.startsWith('converted lists with a chapter outside their stored START to END (rule 30'))).toBe(true);
+  });
+  it('decision F: the two manual lists forged converted fire the pair\'s range check', () => {
+    const ps: P[] = [[1, '8-10', { start: 8, end: 11, source: 'manual' }], [3, '10-12', { start: 11, end: 12, source: 'manual' }]];
+    const { one: a, two: b } = run(ps);
+    const forged = converted(converted(b, 1, [row(1, 1, 8, 'whole', 'manual'), row(1, 2, 9, 'whole', 'manual'), row(1, 3, 10, 'partially_adapted', 'manual')]), 3, [row(3, 1, 10, 'partially_adapted', 'manual'), row(3, 2, 11, 'whole', 'manual'), row(3, 3, 12, 'whole', 'manual')]);
+    expect(names(ps, forged, a).some((n) => n.startsWith('rule 27 and decision F'))).toBe(true);
+  });
+  it('decision G: a list a filler row names, forged converted, fires; the filler row between neighbors is skipped by hand too', () => {
+    const ff = facts(20, { 2: 'filler' });
+    const ps: P[] = [[1, '8-10', { start: 9, end: 10 }], [2, '10', { start: 10, end: 10 }], [3, '10-12', { start: 11, end: 12 }]];
+    const { one: a, two: b } = run(ps, ff);
+    expect(names(ps, b, a, ff)).toEqual([]);
+    expect(names(ps, converted(b, 3, [row(3, 1, 10, 'partially_adapted'), row(3, 2, 11), row(3, 3, 12)]), a, ff).some((n) => n.startsWith('second-round lists converted with a chapter a sentence with words or a filler row'))).toBe(true);
+    const skip: P[] = [[1, '8-10', { end: 10 }], [2, '50', { start: 50, end: 50 }], [3, '10-12', { start: 10, end: 12 }]];
+    const r = run(skip, ff);
+    expect(names(skip, r.two, r.one, ff)).toEqual([]);
+  });
+
+  // the blind read's fuzz (fuzz.ts), two seeds: every list the lib converts passes every check of the proof, and every
+  // first-round list keeps its rows
+  const fuzz = (seed0: number, n: number) => {
+    let seed = seed0;
+    const rnd = () => { seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648; };
+    const pick = <T,>(xs: T[]) => xs[Math.floor(rnd() * xs.length)];
+    const missed: string[] = [];
+    for (let t = 0; t < n; t++) {
+      const ps: ConvertPosition[] = [];
+      const ty: [number, string][] = [];
+      let ep = 1, base = 1 + Math.floor(rnd() * 5);
+      const count = 3 + Math.floor(rnd() * 3);
+      for (let k = 0; k < count; k++) {
+        ty.push([ep, pick(['canon', 'canon', 'filler', 'mixed'])]);
+        const r = rnd();
+        let s: string | null;
+        let lo = base + Math.floor(rnd() * 3) - 1;
+        const hi0 = lo + Math.floor(rnd() * 3);
+        if (lo < 1) lo = 1;
+        const hi = Math.max(lo, hi0);
+        if (r < 0.1) s = null;
+        else if (r < 0.15) s = `${lo} (tail pages)`;
+        else {
+          const parts = [lo === hi ? `${lo}` : `${lo}-${hi}`];
+          if (rnd() < 0.25) parts.unshift(String(Math.max(1, lo - 1 - Math.floor(rnd() * 4))));
+          if (rnd() < 0.15) parts.push(`${hi}.5`);
+          if (rnd() < 0.05) parts.push(String(lo));
+          s = parts.join(', ');
+        }
+        const src = pick(['afg', 'afg', 'manual', 'wiki']);
+        const st = rnd() < 0.15 ? null : lo + pick([-1, 0, 0, 0, 1]);
+        let en = rnd() < 0.1 ? null : hi + pick([-1, 0, 0, 0, 1]);
+        if (en != null && st != null && en < st) en = st;
+        ps.push({ episode: ep, chapters_adapted: s, source: src, start_chapter: st, chapter: en });
+        if (rnd() < 0.3) { ep++; ty.push([ep, pick(['canon', 'filler'])]); }
+        ep++;
+        base = hi + pick([0, 0, 1, 1, -2]);
+      }
+      const ff = { workNotStored: false, episodeTypes: new Map(ty) };
+      const a = convertSeries('s', ps, ff, 1), b = convertSeries('s', ps, ff, 2);
+      const bad = proof(ps.map((p) => ({ series_id: 's', ...p })), [b], new Map([['s', 'manga']]), { first: [a], episodeTypes: new Map([['s', ff.episodeTypes]]) }).checks.filter((k) => !k.ok);
+      if (bad.length) missed.push(`${bad.map((k) => k.name.slice(0, 60)).join(' | ')} :: ${ps.map((p) => `ep${p.episode}/${p.source}/${p.start_chapter}-${p.chapter}/[${p.chapters_adapted}]`).join(' ; ')} types ${JSON.stringify(ty)}`);
+    }
+    return missed;
+  };
+  it.each([[1], [7]])('the fuzz, seed %i, 2,000 series: every converted list passes every check', (seed) => {
+    expect(fuzz(seed, 2000).slice(0, 5)).toEqual([]);
+  }, 120_000);
 });

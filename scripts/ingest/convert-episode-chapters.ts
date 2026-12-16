@@ -59,6 +59,7 @@ import {
   convertSeries,
   exampleText,
   proof,
+  oneSided,
   sizedRowsText,
   spread,
   tally,
@@ -105,6 +106,10 @@ function printSecondRound(all: SeriesConversion[], t: Tally) {
   line(`  still waiting ${sum(x.waiting)}: ${fmt(Object.fromEntries(Object.entries(x.waiting).filter(([k]) => !theirs.includes(k))))}`);
   line(`    the second round's own (RECORD.md rule 33, for research): ${SECOND_ROUND_WAITS.map((k) => `${k} ${x.waiting[k]}`).join(' · ')}`);
   line(`  neighbor pairs a rule 27 or 28 row is written across with a canon, mixed or unknown episode and no sentence between: ${x.gapPairs}`);
+  // decision F: a written list holding a rule 27 or 28 row whose partner list waits ("one-sided"); counted, never held
+  const sides = oneSided(all);
+  line(`  one-sided: ${sides.length} written lists hold a rule 27 or 28 row whose partner list waits (counted, never held: the session's call)`);
+  for (const o of spread(sides, 5)) line(`    ${o}`);
   line('\n  Every list the second round converts (each written whole by --top-up --apply)');
   for (const s of all) for (const l of s.lists) {
     if (!l.second || l.wait) continue;
@@ -181,10 +186,12 @@ async function main() {
   for (const e of episodes) types.set(e.series_id, (types.get(e.series_id) ?? new Map()).set(e.number, e.type));
   const bySeries = new Map<string, ConvertPosition[]>();
   for (const p of stored) bySeries.set(p.series_id, [...(bySeries.get(p.series_id) ?? []), p]);
-  const all: SeriesConversion[] = [...bySeries].map(([id, ps]) =>
-    convertSeries(id, ps, { workNotStored: workNotStored(sourceType.get(id)), episodeTypes: types.get(id) ?? new Map() }, 2));
+  const convert = (rounds: 1 | 2): SeriesConversion[] => [...bySeries].map(([id, ps]) =>
+    convertSeries(id, ps, { workNotStored: workNotStored(sourceType.get(id)), episodeTypes: types.get(id) ?? new Map() }, rounds));
+  const all = convert(2);
   const t = tally(all);
-  const pr = proof(stored, all, sourceType);
+  // the first round too: the proof holds every list it converts to the same rows in the second round's output (H2)
+  const pr = proof(stored, all, sourceType, { first: convert(1), episodeTypes: types });
   if (TOP_UP) return topUp(stored.length, bySeries.size, all, t, pr.checks);
 
   const classes = new Map<string, string[]>();
