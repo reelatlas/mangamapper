@@ -1107,6 +1107,22 @@ function secondRoundProof(
       if (anyOther.length) { anyBad++; offend('anywhere2', `${here()} → ${rowText(row)}${anyOther.map((o) => ` | ep ${o.episode}: ${o.chapters_adapted ?? 'null'}`).join('')}`); }
     }
   }
+  // decision I (the third fix round): who wrote each row and how sure, by hand, apart from WRITER_PROVENANCE: every
+  // row of every converted list, both rounds, is written by the position's own writer from its own place of reading;
+  // on a second-round list a row is worked_out exactly where a rule sized it (partially_adapted, few_pages,
+  // moved_scene), and on a first-round list exactly where the boundary case did (partially_adapted, the first round's
+  // rule at 51f9f909); every other row carries the writer's own certainty
+  const OWN: Record<string, [string, string | null]> = { afg: ['derived', 'anime_filler_guide'], 'afg-continua': ['derived', 'anime_filler_guide'], mu: ['derived', 'mangaupdates'], wiki: ['researched', 'a_fan_wiki'], manual: ['researched', null] };
+  let provenance = 0;
+  for (const s of all) for (const l of s.lists) {
+    if (l.wait) continue;
+    const q = at.get(key(s.seriesId, l.episode)), own = q?.source ? OWN[q.source] : undefined;
+    for (const row of s.rows.filter((x) => x.episode === l.episode)) {
+      const sized = l.second ? row.extent === 'partially_adapted' || row.extent === 'few_pages' || row.extent === 'moved_scene' : row.extent === 'partially_adapted';
+      const want = sized ? 'worked_out' : own?.[0];
+      if (!own || row.written_by !== q!.source || row.source_kind !== own[1] || row.certainty !== want) { provenance++; offend('provenance', `${s.seriesId}, ${l.episode}: ${l.sentence ?? 'null'} → ${rowText(row)} written_by ${row.written_by}, source_kind ${row.source_kind ?? 'null'}, certainty ${row.certainty} (by hand ${q?.source ?? '?'}, ${own?.[1] ?? 'null'}, ${want ?? '?'})`); }
+    }
+  }
   // H2: every list the first round converts keeps its rows in the second round's output, row for row
   let firstLists = 0;
   for (const f of extra.first ?? []) {
@@ -1120,10 +1136,10 @@ function secondRoundProof(
     }
   }
   const checks: (Omit<Check, 'ok' | 'offenders'> & { tag: string })[] = [
-    { name: 'second round: rows = its lists’ chapters (plain pass), a number named twice counted once', tag: 'none', left: rows, right: expected },
+    { name: 'second round: rows = its lists’ chapters (plain pass), a number named twice counted once (held also by the order check below: any count that differs differs on a list)', tag: 'none', left: rows, right: expected },
     { name: 'second round: lists whose rows are not the plain pass’s chapters in seq order, a repeat at its first place, seq 1..n = 0', tag: 'order2', left: order, right: 0 },
-    { name: 'second round: whole rows another position names plainly with no excuse found by hand (the earlier holder of a later stray, the untouched side of a rule 28 pair, the other list’s own stray) = 0', tag: 'whole2', left: wholeBad, right: 0 },
-    { name: 'second round: whole rows any other sentence names anywhere, but with that excuse from a plain sentence = 0', tag: 'anywhere2', left: anyBad, right: 0 },
+    { name: 'second round: whole rows another position names plainly with no excuse found by hand (the earlier holder of a later stray, the untouched side of a rule 28 pair, the other list’s own stray; held also by rule 27, 28 and 29 by hand, the stray, outside and words-or-filler checks) = 0', tag: 'whole2', left: wholeBad, right: 0 },
+    { name: 'second round: whole rows any other sentence names anywhere, but with that excuse from a plain sentence (held also by rule 27, 28 and 29 by hand, the stray, outside and words-or-filler checks) = 0', tag: 'anywhere2', left: anyBad, right: 0 },
     { name: 'converted lists with a chapter outside their stored START to END (rule 30: second-round lists; a derived list by any whole number above END, decision D; a researched row by its whole part, but a few pages or a moved scene) = 0', tag: 'outside2', left: outside, right: 0 },
     { name: 'rule 27 by hand: second-round rows partially_adapted on the edge by rank (decision C) of neighbors sharing one or two, or on identical neighbors, and nowhere else = 0', tag: 'r27', left: r27, right: 0 },
     { name: 'rule 28 by hand: second-round rows few_pages where a researched START or END leaves out the chapter its neighbor agrees on (decision E), and nowhere else = 0', tag: 'r28', left: r28, right: 0 },
@@ -1133,6 +1149,7 @@ function secondRoundProof(
     { name: 'rule 33: second-round derived whole rows below the previous position’s highest that no earlier position holds inside its run = 0', tag: 'stray', left: stray, right: 0 },
     { name: 'rule 33: second-round lists sharing three chapters or more with a neighbor, not identical = 0', tag: 'overlap', left: overlap, right: 0 },
     { name: 'second-round lists converted with a chapter a sentence with words or a filler row names = 0', tag: 'worded', left: worded, right: 0 },
+    { name: 'decision I: rows whose written_by, source_kind or certainty is not the position’s own by hand (worked_out exactly on a rule’s partially_adapted, few_pages or moved_scene row; on a first-round list on its partially_adapted row) = 0', tag: 'provenance', left: provenance, right: 0 },
     ...(extra.first ? [{ name: `first-round lists whose rows the second round changed, row for row (of ${firstLists}) = 0`, tag: 'firstSame', left: changed, right: 0 }] : []),
   ];
   return { rows, checks: checks.map(({ tag, ...c }) => ({ ...c, ok: c.left === c.right, offenders: offenders.get(tag) ?? [] })) };

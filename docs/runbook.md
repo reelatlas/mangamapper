@@ -189,7 +189,7 @@ it converts by rule with their rows by extent, those still waiting by reason
 (`overlap_three_or_more`, `stray_unheld` and `outside_researched_range` apart),
 the neighbor pairs a rule wrote across a canon, mixed or unknown episode with no
 sentence between, and every list it converts with its rows, each row a rule
-sized marked `[rule 27, ep 35]`, and the one-sided count (a written list holding a rule 27 or 28 row whose partner list waits, 42 on the dumps, with five examples and each partner's reason; counted, never held). The checks hold each rule a second way, and every first-round list's rows row for row against the first round, which the script runs too.
+sized marked `[rule 27, ep 35]`, and the one-sided count (a written list holding a rule 27 or 28 row whose partner list waits, 42 on the dumps, with five examples and each partner's reason; counted, never held). The checks hold each rule a second way, and every first-round list's rows row for row against the first round, which the script runs too. A check also holds who wrote each row and how sure it is, by hand (decision I). Three of the second round's checks are redundant on purpose, and say so in their labels: its rows count (held also by its order check), and its two whole-row checks (held also by rule 27, 28 and 29 by hand, the stray, outside and words-or-filler checks).
 
 The writer's database function has cases of its own that the gate never runs:
 `sh supabase/tests/replace-episode-chapters.sh`, by hand, against a throwaway
