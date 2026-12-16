@@ -9,6 +9,8 @@ import {
   checkFolders,
   checkReading,
   couldName,
+  stretchOf,
+  volumesWritten,
   readPacketSource,
   rowsFromReading,
   type Packet,
@@ -291,7 +293,7 @@ describe('the check: every rule, each broken copy fails', () => {
     expect(broken((l) => { l.rows.push(row(161, '160 (p.1-11)')); })).toContain('row 5 (chapter 161): the sentence does not name chapter 161; a row holds only a chapter its words name (a page span names no chapter)');
     const s = '78, 80-81 (ch 79 held back to ep 32)'; // 32 is an episode, set aside: never a row
     const rows = [row(78, '78'), row(79, 'ch 79'), row(80, '80-81'), row(81, '80-81'), row(32, 'ep 32')];
-    only(failuresOf(packet([list(1, s)]), { series_id: 'wt', lists: [answer(1, s, rows)] }), /the sentence does not name chapter 32/);
+    expect(failuresOf(packet([list(1, s)]), { series_id: 'wt', lists: [answer(1, s, rows)] })).toContain('row 5 (chapter 32): the sentence does not name chapter 32; a row holds only a chapter its words name (a page span names no chapter)');
   });
   it('the same chapter twice only where pages, extent, reshown, first_episode or work differ', () => {
     only(broken((l) => { l.rows.push({ ...l.rows[1] }); }), /rows 2 and 5 are chapter 158 twice with the same pages, extent, reshown, first_episode and work/);
@@ -310,25 +312,26 @@ describe('the check, tightened and loosened on the blind read (the session\'s de
   });
   it('1: a chapter inside a span of pages is no row', () => {
     expect(failuresOf(sp(), sr())).toEqual([]);
-    only(failuresOf(sp(), sr([row(15, 'p.10-19')])), /row 3 \(chapter 15\): the sentence does not name chapter 15/);
+    expect(failuresOf(sp(), sr([row(15, '157 (p.10-19)')]))).toContain('row 3 (chapter 15): the sentence does not name chapter 15; a row holds only a chapter its words name (a page span names no chapter)');
     const s = '24 (2nd half)-28';
     expect(failuresOf(packet([list(5, s)]), { series_id: 'wt', lists: [answer(5, s, [24, 25, 26, 27, 28].map((c) => row(c, s, { extent: c === 24 ? 'partially_adapted' : 'whole' })))] })).toEqual([]);
   });
   it('2: a chapter that is not whole only where the sentence writes it out', () => {
-    only(failuresOf(packet([list(5, '12-15')]), { series_id: 'wt', lists: [answer(5, '12-15', [12, 13, 13.7, 14, 15].map((c) => row(c, '12-15')))] }), /row 3 \(chapter 13.7\): the sentence does not write 13.7 out/);
+    expect(failuresOf(packet([list(5, '12-15')]), { series_id: 'wt', lists: [answer(5, '12-15', [12, 13, 13.7, 14, 15].map((c) => row(c, '12-15')))] })).toContain('row 3 (chapter 13.7): the sentence does not write 13.7 out; a chapter that is not a whole number is only one the sentence writes');
     expect(failuresOf(packet([list(5, '34.5, 60')]), { series_id: 'wt', lists: [answer(5, '34.5, 60', [row(34.5, '34.5'), row(60, '60')])] })).toEqual([]);
   });
   it('3: first_episode a whole number from 1 up to the episode before', () => {
-    only(failuresOf(sp(), sr([], { reshown: true, first_episode: 0 })), /first_episode must be a whole episode number from 1 up/);
+    only(failuresOf(sp(), sr([], { reshown: true, first_episode: -1 })), /first_episode must be a whole episode number from 0 up/);
+    expect(failuresOf(sp(), sr([], { reshown: true, first_episode: 0 }))).toEqual([]); // decision 4 of the third round: an episode 0 exists
     expect(failuresOf(sp(), sr([], { reshown: true, first_episode: 4 }))).toEqual([]);
-    only(failuresOf(sp(), sr([], { reshown: true, first_episode: 5 })), /first_episode 5 is not before this episode \(5\); it names an earlier episode, 1 to 4/);
+    only(failuresOf(sp(), sr([], { reshown: true, first_episode: 5 })), /first_episode 5 is not before this episode \(5\); it names an earlier episode, 0 to 4/);
   });
   it('4: read_from holds the row\'s own chapter, or its volume', () => {
-    only(failuresOf(sp(), sr([], { read_from: '157 (p.10-19)' })), /row 2 \(chapter 158\): read_from "157 \(p.10-19\)" does not hold chapter 158/);
-    only(failuresOf(sp(), sr([], { read_from: '1' })), /read_from "1" does not hold chapter 158/);
+    only(failuresOf(sp(), sr([], { read_from: '157 (p.10-19)' })), /row 2 \(chapter 158\): read_from "157 \(p.10-19\)" does not name chapter 158/);
+    only(failuresOf(sp(), sr([], { read_from: '1' })), /read_from "1" cuts a number of the sentence/);
     expect(failuresOf(packet([list(5, '158-160')]), { series_id: 'wt', lists: [answer(5, '158-160', [158, 159, 160].map((c) => row(c, '158-160')))] })).toEqual([]);
     const s = '677-678 + Itachi Shinden novel v1';
-    only(failuresOf(packet([list(5, s)]), { series_id: 'wt', lists: [answer(5, s, [row(677, '677-678'), row(678, '677-678'), row(null, 'Itachi Shinden novel', { volume: 1, work: 'Itachi Shinden novel' })])] }), /row 3 \(volume 1\): read_from "Itachi Shinden novel" does not hold volume 1/);
+    only(failuresOf(packet([list(5, s)]), { series_id: 'wt', lists: [answer(5, s, [row(677, '677-678'), row(678, '677-678'), row(null, 'Itachi Shinden novel', { volume: 1, work: 'Itachi Shinden novel' })])] }), /row 3 \(volume 1\): read_from "Itachi Shinden novel" does not hold volume 1 after a volume word/);
   });
   it('5: a field the contract does not name fails, at every level', () => {
     only(failuresOf(sp(), { ...sr(), confidence: 'high' }), /the reading: the field "confidence" is not in the contract/);
@@ -349,7 +352,7 @@ describe('the check, tightened and loosened on the blind read (the session\'s de
     only(failuresOf(sp(), sr([], { extent: 'few_pages', pages_from: big })), /pages_from must be a whole page number from 1 up, below 2,147,483,648/);
     only(failuresOf(sp(), sr([], { extent: 'few_pages', pages_to: big })), /pages_to must be a whole page number from 1 up, below 2,147,483,648/);
     only(failuresOf(sp(), sr([], { volume: big })), /volume must be a whole number below 2,147,483,648/);
-    only(failuresOf(sp(), sr([], { reshown: true, first_episode: big })), /first_episode must be a whole episode number from 1 up, below 2,147,483,648/);
+    only(failuresOf(sp(), sr([], { reshown: true, first_episode: big })), /first_episode must be a whole episode number from 0 up, below 2,147,483,648/);
     expect(failuresOf(sp(), sr([], { extent: 'few_pages', pages_from: big - 1, pages_to: big - 1, volume: big - 1 }))).toEqual([]);
     const r = sr(); r.lists[0].episode = big;
     expect(failuresOf(sp(), r)).toContain('answer 1: episode 2147483648 is not a whole number from 0 up, below 2,147,483,648');
@@ -377,6 +380,42 @@ describe('the check, tightened and loosened on the blind read (the session\'s de
     const two = (b: number) => [row(12, s, { reshown: true, first_episode: 3 }), row(12, s, { reshown: true, first_episode: b })];
     expect(failuresOf(packet([list(9, s)]), { series_id: 'wt', lists: [answer(9, s, two(4))] })).toEqual([]);
     only(failuresOf(packet([list(9, s)]), { series_id: 'wt', lists: [answer(9, s, two(3))] }), /rows 1 and 2 are chapter 12 twice/);
+  });
+});
+
+describe('the check, third round: one reading of spans, the converter\'s', () => {
+  const only = (fs: string[], words: RegExp) => { expect(fs.length, fs.join(' | ')).toBe(1); expect(fs[0]).toMatch(words); };
+  /** a reading of one list whose rows are the sentence's chapters, each read from the stretch given */
+  const read = (s: string, rows: [number, string][], o: Partial<ReadingRow> = {}) =>
+    failuresOf(packet([list(30, s)]), { series_id: 'wt', lists: [answer(30, s, rows.map(([c, from]) => row(c, from, o)))] });
+  it('1: a whole number passes only where the greedy reading names it, or inside a worded span', () => {
+    const named = (c: number) => `row 2 (chapter ${c}): the sentence does not name chapter ${c}; a row holds only a chapter its words name (a page span names no chapter)`;
+    expect(read('1 (p.1-20), 20', [[1, '1 (p.1-20)'], [15, '1 (p.1-20), 20'], [20, '20']])).toContain(named(15));
+    expect(read('3 (p.3-9), 9', [[3, '3 (p.3-9)'], [5, '3 (p.3-9), 9'], [9, '9']])).toContain(named(5));
+    expect(read('12 (anime original) — 20', [[12, '12'], [15, '12 (anime original) — 20'], [20, '20']])).toContain(named(15));
+    expect(read('20 (cont.)-23', [20, 21, 22, 23].map((c) => [c, '20 (cont.)-23'] as [number, string]))).toEqual([]);
+    expect(read('12 (recap)–15', [12, 13, 14, 15].map((c) => [c, '12 (recap)–15'] as [number, string]))).toEqual([]);
+    expect(couldName('12 (recap) - 15').could(13)).toBe(false); // a space at the dash: no worded span
+  });
+  it('2: read_from cuts no number, and names the row\'s chapter by the same reading', () => {
+    only(read('14 (p.10-19), 15', [[14, '14 (p.10-19)'], [15, '14 (p.10-19)']]), /row 2 \(chapter 15\): read_from "14 \(p.10-19\)" does not name chapter 15/);
+    only(read('5 (p.10), 10', [[5, '5'], [10, 'p.10']]), /row 2 \(chapter 10\): read_from "p.10" does not name chapter 10/);
+    only(read('157-160', [[157, '157-160'], [158, '7-160'], [159, '157-160'], [160, '157-160']]), /row 2 \(chapter 158\): read_from "7-160" cuts a number of the sentence/);
+    expect(read('157-160', [157, 158, 159, 160].map((c) => [c, '157-160'] as [number, string]))).toEqual([]);
+    expect(read('24 (2nd half)-28', [24, 25, 26, 27, 28].map((c) => [c, '24 (2nd half)-28'] as [number, string]))).toEqual([]);
+    expect(stretchOf('12.5, 13', '5, 13')).toBe(false); // a dot between digits
+    expect(stretchOf('12.5, 13', '12.5')).toBe(true);
+  });
+  it('3: volume words, and a span of volumes after one', () => {
+    expect([...volumesWritten('vol 1-3')]).toEqual([1, 2, 3]);
+    expect([...volumesWritten('Volumes 2-3')]).toEqual([2, 3]);
+    expect([...volumesWritten('vols. 4, vol.5, volume 6, v7')]).toEqual([4, 5, 6, 7]);
+    const s = '10, novel Volumes 2-3';
+    const vrow = (volume: number, read_from: string) => row(null, read_from, { volume, work: 'novel' });
+    const r = (rows: ReadingRow[]) => failuresOf(packet([list(30, s)]), { series_id: 'wt', lists: [answer(30, s, [row(10, '10'), ...rows])] });
+    expect(r([vrow(2, 'Volumes 2-3'), vrow(3, 'Volumes 2-3')])).toEqual([]);
+    only(r([vrow(2, 'Volumes 2-3'), vrow(3, 'novel')]), /row 3 \(volume 3\): read_from "novel" does not hold volume 3 after a volume word/);
+    expect(r([vrow(2, 'Volumes 2-3'), vrow(3, 'Volumes 2-3'), vrow(4, 'Volumes 2-3')])[0]).toMatch(/row 4 \(volume 4\): the sentence writes no volume 4/);
   });
 });
 

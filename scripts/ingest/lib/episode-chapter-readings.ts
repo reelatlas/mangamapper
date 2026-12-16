@@ -219,38 +219,73 @@ const LEFT_OUT_FIELDS = ['chapter', 'why', 'work'];
 const NUMBER = String.raw`\d+(?:\.\d+)?`;
 /** every number written, whole: `34.5` is one number, `p.10` writes 10 */
 const WRITTEN = new RegExp(NUMBER, 'g');
-/** a span written: two numbers joined by a hyphen, an en or an em dash, at most one parenthesis between the first and
- * the dash (`12-15`, `24 (2nd half)-28`); never starting inside a number */
-const SPAN = new RegExp(String.raw`(?<!\d)(?<!\d\.)(${NUMBER})(?:\s*\([^()]*\))?\s*[-–—]\s*(${NUMBER})`, 'g');
-/** a volume number written after a volume word: `vol 2`, `vol.2`, `volume 2`, or a `v` touching it (`v1`) */
-const VOLUME = /(?:\b(?:vol\.?|volume)\s*|\bv)(\d+)(?!\d)/gi;
+/** THE WORDED SPAN, the one span this file reads itself (every plain span is the converter's, read through
+ * chaptersNamedAnywhere): a number, one parenthesis, then a hyphen or an en dash touching both the closing parenthesis
+ * and the next number (`24 (2nd half)-28`, `20 (cont.)-23`, `12 (recap)–15`); never an em dash, never a space at the
+ * dash; both ends must be numbers the greedy reading names (the session's decision of 2026-12-16, third round) */
+const WORDED_SPAN = new RegExp(String.raw`(?<!\d)(?<!\d\.)(${NUMBER})\s*\([^()]*\)[-–](${NUMBER})(?![\d])`, 'g');
+/** a volume number written after a volume word (`vol`, `vol.`, `vols`, `vols.`, `volume`, `volumes`, or a `v` touching
+ * it), or a span of them (`vol 1-3` names 1, 2 and 3) */
+const VOLUME = /(?:\b(?:vols?\.?|volumes?)\s*|\bv)(\d+)(?:\s*[-–—]\s*(\d+))?(?!\d)/gi;
+/** the widest stretch between two written numbers whose whole numbers are tried, one by one, for the must-answer side
+ * (`named`); wider, nothing between them is asked for (it errs toward passing; `could` is never bounded) */
+const ENUMERATE_LIMIT = 10_000;
 
-const spansOf = (s: string) => [...s.matchAll(SPAN)].map((m) => [Number(m[1]), Number(m[2])] as const);
 const numbersOf = (s: string) => (s.match(WRITTEN) ?? []).map(Number);
-/** the volume numbers a sentence writes after a volume word */
-export const volumesWritten = (s: string): Set<number> => new Set([...s.matchAll(VOLUME)].map((m) => Number(m[1])));
-/** a stretch holds a chapter as the sentence writes it: the number itself, or a span whose ends enclose it */
-export const holdsNumber = (stretch: string, n: number): boolean =>
-  numbersOf(stretch).includes(n) || spansOf(stretch).some(([a, b]) => a <= n && n <= b);
+/** the volume numbers a stretch writes after a volume word, every one of a span */
+export function volumesWritten(s: string): Set<number> {
+  const out = new Set<number>();
+  for (const m of s.matchAll(VOLUME)) {
+    const a = Number(m[1]), b = m[2] === undefined ? a : Number(m[2]);
+    if (b < a || b - a > ENUMERATE_LIMIT) { out.add(a); out.add(b); continue; }
+    for (let n = a; n <= b; n++) out.add(n);
+  }
+  return out;
+}
 
-/** the chapters a sentence could name, the check's two sides (the session's decisions of 2026-12-16 on the blind read).
- * `could(c)`: a whole number is one chaptersNamedAnywhere names (the converter's greedy reading, imported, never
- * copied) or one inside a span both of whose ends it names, so a span of pages counts for nothing and
- * `24 (2nd half)-28` could name 25 to 27; a number that is not whole only where the sentence writes it out (`34.5`).
- * `named`: the numbers the sentence writes, and the whole numbers inside such spans, that the greedy reading names:
- * each must be a row or be left out with a why. So a number it names that is not a chapter (`last 5 pages`, `S1`)
- * must be answered */
+/** the chapters a sentence could name, the check's two sides (the session's decisions of 2026-12-16, third round).
+ * `could(c)`: a whole number passes where chaptersNamedAnywhere (the converter's greedy reading, imported, never
+ * copied) names it, which covers every plain span and leaves out a span of pages, or where it lies inside a worded
+ * span (WORDED_SPAN); a number that is not whole only where the sentence writes it out (`34.5`). `named`: the numbers
+ * the sentence writes, and the whole numbers between them, that `could` holds and the greedy reading names: each must
+ * be a row or be left out with a why. So a number it names that is not a chapter (`last 5 pages`, `S1`) is answered */
 export function couldName(sentence: string): { could: (chapter: number) => boolean; named: number[] } {
   const greedy = chaptersNamedAnywhere(sentence);
   const written = numbersOf(sentence);
   const decimals = new Set(written.filter((n) => !Number.isInteger(n)));
-  const inSpans = new Set<number>();
-  for (const [a, b] of spansOf(sentence)) {
-    if (!greedy.has(a) || !greedy.has(b)) continue;
-    for (let n = Math.ceil(a); n <= Math.floor(b); n++) inSpans.add(n);
+  const worded: [number, number][] = [];
+  for (const m of sentence.matchAll(WORDED_SPAN)) {
+    const a = Number(m[1]), b = Number(m[2]);
+    if (greedy.has(a) && greedy.has(b) && a <= b) worded.push([a, b]);
   }
-  const named = [...new Set([...written, ...inSpans])].filter((c) => greedy.has(c)).sort((x, y) => x - y);
-  return { could: (c) => (Number.isInteger(c) ? greedy.has(c) || inSpans.has(c) : decimals.has(c)), named };
+  const could = (c: number) => (Number.isInteger(c) ? greedy.has(c) || worded.some(([a, b]) => a <= c && c <= b) : decimals.has(c));
+  // the candidates for the must-answer side: every number written, and the whole numbers between two numbers written
+  // next to each other; which of them the sentence names is the greedy reading's word alone. A whole number the greedy
+  // reading names only as a decimal's integer part (`34.5` holds 34) is never asked for unless it is written itself
+  // (it errs toward passing: `30-40, 34.5` does not ask for 34)
+  const candidates = new Set(written);
+  for (let k = 0; k + 1 < written.length; k++) {
+    const lo = Math.min(written[k], written[k + 1]), hi = Math.max(written[k], written[k + 1]);
+    if (hi - lo <= ENUMERATE_LIMIT) for (let n = Math.ceil(lo); n <= Math.floor(hi); n++) candidates.add(n);
+  }
+  const writtenSet = new Set(written);
+  for (const d of decimals) if (!writtenSet.has(Math.floor(d))) candidates.delete(Math.floor(d));
+  const named = [...candidates].filter((c) => greedy.has(c)).sort((x, y) => x - y);
+  return { could, named };
+}
+
+/** a stretch of the sentence that cuts no number: some place it stands where the character before it and the character
+ * after it are neither digits nor a dot between digits (`7-160` cuts `157-160`) */
+export function stretchOf(sentence: string, stretch: string): boolean {
+  const digit = (ch: string | undefined) => ch !== undefined && ch >= '0' && ch <= '9';
+  for (let i = sentence.indexOf(stretch); i >= 0; i = sentence.indexOf(stretch, i + 1)) {
+    const j = i + stretch.length;
+    const before = sentence[i - 1], after = sentence[j];
+    const cutBefore = digit(before) || (before === '.' && digit(sentence[i - 2]) && digit(sentence[i]));
+    const cutAfter = digit(after) || (after === '.' && digit(sentence[j - 1]) && digit(sentence[j + 1]));
+    if (!cutBefore && !cutAfter) return true;
+  }
+  return false;
 }
 
 // ————————————————————————————————— the check
@@ -282,7 +317,7 @@ function rowFailures(row: unknown, n: number, list: PacketList): string[] {
   const out: string[] = extraFields(row, ROW_FIELDS, me);
   if (c === null) {
     if (!isWhole(v, 0)) out.push(`${at}: chapter is null, so the row is counted in volumes and needs its volume number`);
-    else if (!volumesWritten(list.sentence).has(v)) out.push(`${me}: the sentence writes no volume ${v} after a volume word (vol, vol., volume, v); a row counted in volumes holds only a volume its words name`);
+    else if (!volumesWritten(list.sentence).has(v)) out.push(`${me}: the sentence writes no volume ${v} after a volume word (vol, vol., vols, volume, volumes, v); a row counted in volumes holds only a volume its words name`);
   } else if (!isNum(c)) out.push(`${at}: chapter must be a number (10.5 is allowed), or null on a row counted in volumes, not ${JSON.stringify(c)}`);
   if (!isEpisodeChapterExtent(row.extent)) out.push(`${me}: extent ${JSON.stringify(row.extent)} is not one of ${EPISODE_CHAPTER_EXTENTS.join(', ')}`);
   for (const k of ['pages_from', 'pages_to'] as const) {
@@ -291,16 +326,17 @@ function rowFailures(row: unknown, n: number, list: PacketList): string[] {
   if (isWhole(row.pages_from, 1) && isWhole(row.pages_to, 1) && row.pages_from > row.pages_to) out.push(`${me}: pages_from ${row.pages_from} is after pages_to ${row.pages_to}; write the pages in order`);
   if (row.extent === 'whole' && (row.pages_from != null || row.pages_to != null)) out.push(`${me}: a row with pages is not whole; give the extent that says how much (partially_adapted, few_pages, shortened, moved_scene)`);
   if (typeof row.reshown !== 'boolean') out.push(`${me}: reshown must be true or false`);
-  if (!nullOr(row.first_episode, (x) => isWhole(x, 1))) out.push(`${me}: first_episode must be a whole episode number from 1 up, below ${BELOW}, or null`);
+  if (!nullOr(row.first_episode, (x) => isWhole(x, 0))) out.push(`${me}: first_episode must be a whole episode number from 0 up, below ${BELOW}, or null`);
   else if (row.first_episode !== null && row.reshown !== true) out.push(`${me}: first_episode is set but reshown is not true; a first episode is named only for a chapter shown again`);
-  else if (isInt(row.first_episode) && row.first_episode >= list.episode) out.push(`${me}: first_episode ${row.first_episode} is not before this episode (${list.episode}); it names an earlier episode, 1 to ${list.episode - 1}`);
+  else if (isInt(row.first_episode) && row.first_episode >= list.episode) out.push(`${me}: first_episode ${row.first_episode} is not before this episode (${list.episode}); it names an earlier episode, 0 to ${list.episode - 1}`);
   if (!nullOr(row.work, text)) out.push(`${me}: work must be the other work's name, or null for the series' own source (never an empty string)`);
   if (c !== null && !nullOr(v, (x) => isWhole(x, 0))) out.push(`${me}: volume must be a whole number below ${BELOW}, or null`);
   if (!nullOr(row.note, text)) out.push(`${me}: note must be words or null (never an empty string)`);
   if (!text(row.read_from)) out.push(`${me}: read_from must be the stretch of the sentence the row was read from`);
   else if (!list.sentence.includes(row.read_from)) out.push(`${me}: read_from ${JSON.stringify(row.read_from)} is not a stretch of the sentence; copy it from the sentence exactly`);
-  else if (isNum(c) && !holdsNumber(row.read_from, c)) out.push(`${me}: read_from ${JSON.stringify(row.read_from)} does not hold chapter ${c}; it is the stretch that writes the chapter, the number itself or a span that encloses it`);
-  else if (c === null && isInt(v) && !numbersOf(row.read_from).includes(v)) out.push(`${me}: read_from ${JSON.stringify(row.read_from)} does not hold volume ${v}; it is the stretch that writes the volume`);
+  else if (!stretchOf(list.sentence, row.read_from)) out.push(`${me}: read_from ${JSON.stringify(row.read_from)} cuts a number of the sentence; start and end it on whole numbers`);
+  else if (isNum(c) && !couldName(row.read_from).could(c)) out.push(`${me}: read_from ${JSON.stringify(row.read_from)} does not name chapter ${c}; it is the stretch that names the chapter, the number itself or a span that holds it (a page span names no chapter)`);
+  else if (c === null && isInt(v) && !volumesWritten(row.read_from).has(v)) out.push(`${me}: read_from ${JSON.stringify(row.read_from)} does not hold volume ${v} after a volume word; it is the stretch that writes the volume`);
   if (isNum(c) && !couldName(list.sentence).could(c)) {
     out.push(Number.isInteger(c)
       ? `${me}: the sentence does not name chapter ${c}; a row holds only a chapter its words name (a page span names no chapter)`
@@ -344,7 +380,10 @@ function listFailures(answer: Record<string, unknown>, list: PacketList): string
     if (asRows.some((r) => r.chapter === x.chapter && (r.work ?? null) === work)) out.push(`chapter ${x.chapter}${work === null ? '' : ` of ${work}`} is both a row and left out; it is one or the other`);
     leftChapters.add(x.chapter);
   });
-  const missing = named.filter((c) => !rowChapters.has(c) && !leftChapters.has(c));
+  // a row counted in volumes answers its volume's number: the greedy reading sets aside only `vol` and `volume` (and a
+  // touching `v`), so `Volumes 2-3` is named there as chapters 2 and 3, and the volume rows for 2 and 3 answer them
+  const rowVolumes = new Set(asRows.filter((r) => r.chapter === null).map((r) => r.volume).filter(isInt));
+  const missing = named.filter((c) => !rowChapters.has(c) && !leftChapters.has(c) && !rowVolumes.has(c));
   if (missing.length) out.push(`the sentence names ${missing.join(', ')}, neither a row nor left out; make each a row, or put it in left_out with a why (a page count, a season, an episode: say so)`);
   // the same chapter twice: only where the two rows differ in pages, extent, reshown, first_episode or work
   const seen = new Map<string, number>();
