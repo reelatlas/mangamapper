@@ -1,0 +1,746 @@
+{
+  "series_id": "vampire-knight",
+  "title": "Vampire Knight",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 4,
+      "episode_title": "Trigger of Condemnation",
+      "episode_type": "canon",
+      "sentence": "4-5 (5 partial, continues into ep 5)",
+      "wait": "worded_entry",
+      "why": "4-5 (5 partial, continues into ep 5)",
+      "writer": "manual",
+      "start": 4,
+      "end": 5,
+      "notes": [],
+      "before": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2",
+          "start": 2,
+          "end": 2
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3",
+          "start": 3,
+          "end": 3
+        }
+      ],
+      "after": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "5 (tail)-7 (7 partial)",
+          "start": 5,
+          "end": 7
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "7 (tail)-9",
+          "start": 7,
+          "end": 9
+        }
+      ],
+      "partners": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "5 (tail)-7 (7 partial)",
+          "start": 5,
+          "end": 7,
+          "common": [
+            5
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 5,
+      "episode_title": "Moonlight Festivities",
+      "episode_type": "canon",
+      "sentence": "5 (tail)-7 (7 partial)",
+      "wait": "uncountable_entry",
+      "why": "5 (tail)-7 (7 partial) (no chapter span)",
+      "writer": "manual",
+      "start": 5,
+      "end": 7,
+      "notes": [],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3",
+          "start": 3,
+          "end": 3
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "4-5 (5 partial, continues into ep 5)",
+          "start": 4,
+          "end": 5
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "7 (tail)-9",
+          "start": 7,
+          "end": 9
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "11-12",
+          "start": 11,
+          "end": 12
+        }
+      ],
+      "partners": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "4-5 (5 partial, continues into ep 5)",
+          "start": 4,
+          "end": 5,
+          "common": [
+            5
+          ]
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "7 (tail)-9",
+          "start": 7,
+          "end": 9,
+          "common": [
+            7
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 6,
+      "episode_title": "Their Choices",
+      "episode_type": "canon",
+      "sentence": "7 (tail)-9",
+      "wait": "uncountable_entry",
+      "why": "7 (tail)-9 (no chapter span)",
+      "writer": "manual",
+      "start": 7,
+      "end": 9,
+      "notes": [],
+      "before": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "4-5 (5 partial, continues into ep 5)",
+          "start": 4,
+          "end": 5
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "5 (tail)-7 (7 partial)",
+          "start": 5,
+          "end": 7
+        }
+      ],
+      "after": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "11-12",
+          "start": 11,
+          "end": 12
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "10, 13",
+          "start": 10,
+          "end": 13
+        }
+      ],
+      "partners": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "5 (tail)-7 (7 partial)",
+          "start": 5,
+          "end": 7,
+          "common": [
+            7
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 9,
+      "episode_title": "Crimson Gaze",
+      "episode_type": "canon",
+      "sentence": "14-15 (15 partial)",
+      "wait": "worded_entry",
+      "why": "14-15 (15 partial)",
+      "writer": "manual",
+      "start": 14,
+      "end": 15,
+      "notes": [],
+      "before": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "11-12",
+          "start": 11,
+          "end": 12
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "10, 13",
+          "start": 10,
+          "end": 13
+        }
+      ],
+      "after": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "15 (tail)-16",
+          "start": 15,
+          "end": 16
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "17-18",
+          "start": 17,
+          "end": 18
+        }
+      ],
+      "partners": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "15 (tail)-16",
+          "start": 15,
+          "end": 16,
+          "common": [
+            15
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 10,
+      "episode_title": "The Princess of Darkness",
+      "episode_type": "canon",
+      "sentence": "15 (tail)-16",
+      "wait": "uncountable_entry",
+      "why": "15 (tail)-16 (no chapter span)",
+      "writer": "manual",
+      "start": 15,
+      "end": 16,
+      "notes": [],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "10, 13",
+          "start": 10,
+          "end": 13
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "14-15 (15 partial)",
+          "start": 14,
+          "end": 15
+        }
+      ],
+      "after": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "17-18",
+          "start": 17,
+          "end": 18
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "19-20",
+          "start": 19,
+          "end": 20
+        }
+      ],
+      "partners": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "14-15 (15 partial)",
+          "start": 14,
+          "end": 15,
+          "common": [
+            15
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 13,
+      "episode_title": "Crimson Chains",
+      "episode_type": "canon",
+      "sentence": "21-22",
+      "wait": "shared_chapter",
+      "why": "21, also ep 14",
+      "writer": "manual",
+      "start": 21,
+      "end": 22,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "21-22",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Guilty opener (ep 14) re-treads the chs 21-22 aftermath (Maria wakes, Zero's dream) before adapting ch 24"
+        }
+      ],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "17-18",
+          "start": 17,
+          "end": 18
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "19-20",
+          "start": 19,
+          "end": 20
+        }
+      ],
+      "after": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "21 (recap sliver), 22 (partial re-tread: Maria wakes), 24",
+          "start": 22,
+          "end": 24
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "25-26",
+          "start": 25,
+          "end": 26
+        }
+      ],
+      "partners": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "21 (recap sliver), 22 (partial re-tread: Maria wakes), 24",
+          "start": 22,
+          "end": 24,
+          "common": [
+            21,
+            22
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 14,
+      "episode_title": "Burden of Sinners ~Guilty~",
+      "episode_type": "canon",
+      "sentence": "21 (recap sliver), 22 (partial re-tread: Maria wakes), 24",
+      "wait": "worded_entry",
+      "why": "21 (recap sliver)",
+      "writer": "manual",
+      "start": 22,
+      "end": 24,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "21-22",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Guilty opener (ep 14) re-treads the chs 21-22 aftermath (Maria wakes, Zero's dream) before adapting ch 24"
+        }
+      ],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "19-20",
+          "start": 19,
+          "end": 20
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "21-22",
+          "start": 21,
+          "end": 22
+        }
+      ],
+      "after": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "25-26",
+          "start": 25,
+          "end": 26
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "23, 28",
+          "start": 23,
+          "end": 28
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "21-22",
+          "start": 21,
+          "end": 22,
+          "common": [
+            21,
+            22
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 18,
+      "episode_title": "The Subordinate's Trap",
+      "episode_type": "canon",
+      "sentence": "30-31 (31 partial)",
+      "wait": "worded_entry",
+      "why": "30-31 (31 partial)",
+      "writer": "manual",
+      "start": 30,
+      "end": 31,
+      "notes": [],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "23, 28",
+          "start": 23,
+          "end": 28
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "27, 29",
+          "start": 27,
+          "end": 29
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "31 (tail), 33",
+          "start": 31,
+          "end": 33
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "34-35 (35 partial)",
+          "start": 34,
+          "end": 35
+        }
+      ],
+      "partners": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "31 (tail), 33",
+          "start": 31,
+          "end": 33,
+          "common": [
+            31
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 19,
+      "episode_title": "The Fake Lovers",
+      "episode_type": "canon",
+      "sentence": "31 (tail), 33",
+      "wait": "worded_entry",
+      "why": "31 (tail)",
+      "writer": "manual",
+      "start": 31,
+      "end": 33,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "32",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch 32 'The Make-Believe Sandbox' is never adapted by any episode"
+        }
+      ],
+      "before": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "27, 29",
+          "start": 27,
+          "end": 29
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "30-31 (31 partial)",
+          "start": 30,
+          "end": 31
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "34-35 (35 partial)",
+          "start": 34,
+          "end": 35
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "35 (tail)-36",
+          "start": 35,
+          "end": 36
+        }
+      ],
+      "partners": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "30-31 (31 partial)",
+          "start": 30,
+          "end": 31,
+          "common": [
+            31
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 20,
+      "episode_title": "The Kiss of Thorns",
+      "episode_type": "canon",
+      "sentence": "34-35 (35 partial)",
+      "wait": "worded_entry",
+      "why": "34-35 (35 partial)",
+      "writer": "manual",
+      "start": 34,
+      "end": 35,
+      "notes": [],
+      "before": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "30-31 (31 partial)",
+          "start": 30,
+          "end": 31
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "31 (tail), 33",
+          "start": 31,
+          "end": 33
+        }
+      ],
+      "after": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "35 (tail)-36",
+          "start": 35,
+          "end": 36
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "37-38",
+          "start": 37,
+          "end": 38
+        }
+      ],
+      "partners": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "35 (tail)-36",
+          "start": 35,
+          "end": 36,
+          "common": [
+            35
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 21,
+      "episode_title": "Spiraling Recollections",
+      "episode_type": "canon",
+      "sentence": "35 (tail)-36",
+      "wait": "uncountable_entry",
+      "why": "35 (tail)-36 (no chapter span)",
+      "writer": "manual",
+      "start": 35,
+      "end": 36,
+      "notes": [],
+      "before": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "31 (tail), 33",
+          "start": 31,
+          "end": 33
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "34-35 (35 partial)",
+          "start": 34,
+          "end": 35
+        }
+      ],
+      "after": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "37-38",
+          "start": 37,
+          "end": 38
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "39",
+          "start": 39,
+          "end": 39
+        }
+      ],
+      "partners": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "34-35 (35 partial)",
+          "start": 34,
+          "end": 35,
+          "common": [
+            35
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 25,
+      "episode_title": "World's End",
+      "episode_type": "canon",
+      "sentence": "41-43 (partial/rearranged: Artemis scythe ch 41, battle ch 42, senate destruction ch 43 grafted in)",
+      "wait": "worded_entry",
+      "why": "41-43 (partial/rearranged: Artemis scythe ch 41, battle ch 42, senate destruction ch 43 grafted in)",
+      "writer": "manual",
+      "start": 41,
+      "end": 43,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "41-46",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): climax compresses/rearranges chs 41-46 (senate destruction ch 43 grafted into ep 25 battle); ep 26 final scene almost anime-original per ja.wikipedia (manga unfinished at broadcast), paralleling chs 47-49 outcomes"
+        }
+      ],
+      "before": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "39",
+          "start": 39,
+          "end": 39
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "40",
+          "start": 40,
+          "end": 40
+        }
+      ],
+      "after": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "44-46 (heavily condensed; final scene near-anime-original, parallels chs 47-49 outcomes)",
+          "start": 44,
+          "end": 46
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 26,
+      "episode_title": "Vampire's Knight",
+      "episode_type": "canon",
+      "sentence": "44-46 (heavily condensed; final scene near-anime-original, parallels chs 47-49 outcomes)",
+      "wait": "worded_entry",
+      "why": "44-46 (heavily condensed; final scene near-anime-original, parallels chs 47-49 outcomes)",
+      "writer": "manual",
+      "start": 44,
+      "end": 46,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "41-46",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): climax compresses/rearranges chs 41-46 (senate destruction ch 43 grafted into ep 25 battle); ep 26 final scene almost anime-original per ja.wikipedia (manga unfinished at broadcast), paralleling chs 47-49 outcomes"
+        }
+      ],
+      "before": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "40",
+          "start": 40,
+          "end": 40
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "41-43 (partial/rearranged: Artemis scythe ch 41, battle ch 42, senate destruction ch 43 grafted in)",
+          "start": 41,
+          "end": 43
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

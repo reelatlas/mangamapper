@@ -1,0 +1,63 @@
+{
+  "series_id": "assassination-classroom",
+  "lists": [
+    {
+      "episode": 19,
+      "sentence": "61 (majority), 62, 63, 64",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 61,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "majority",
+          "read_from": "61 (majority)"
+        },
+        {
+          "chapter": 62,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "62"
+        },
+        {
+          "chapter": 63,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "63"
+        },
+        {
+          "chapter": 64,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "64"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": null
+    }
+  ]
+}

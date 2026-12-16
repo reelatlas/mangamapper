@@ -1,0 +1,223 @@
+{
+  "series_id": "gto-great-teacher-onizuka",
+  "title": "GTO: Great Teacher Onizuka",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 2,
+      "episode_title": "Enter Uchiyamada!",
+      "episode_type": "canon",
+      "sentence": "7-11 (eps 1-2 = 1-11)",
+      "wait": "worded_entry",
+      "why": "7-11 (eps 1-2 = 1-11)",
+      "writer": "manual",
+      "start": 7,
+      "end": 11,
+      "notes": [],
+      "before": [],
+      "after": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "34-36",
+          "start": 34,
+          "end": 36
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "39-41",
+          "start": 39,
+          "end": 41
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 39,
+      "episode_title": "Alone in the Dark",
+      "episode_type": "canon",
+      "sentence": "99-102",
+      "wait": "shared_chapter",
+      "why": "102, also ep 41",
+      "writer": "manual",
+      "start": 99,
+      "end": 102,
+      "notes": [],
+      "before": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "95-96",
+          "start": 95,
+          "end": 96
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "97-98",
+          "start": 97,
+          "end": 98
+        }
+      ],
+      "after": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "102 + 107 (graft)",
+          "start": 102,
+          "end": 102
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "102-105",
+          "start": 102,
+          "end": 105
+        }
+      ],
+      "partners": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "102 + 107 (graft)",
+          "start": 102,
+          "end": 102,
+          "common": [
+            102
+          ]
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "102-105",
+          "start": 102,
+          "end": 105,
+          "common": [
+            102
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 40,
+      "episode_title": "Matters of the Heart",
+      "episode_type": "canon",
+      "sentence": "102 + 107 (graft)",
+      "wait": "uncountable_entry",
+      "why": "102 + 107 (graft) (no chapter span)",
+      "writer": "manual",
+      "start": 102,
+      "end": 102,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "102 + 107",
+          "note": "research-tier batch 20 wave 1 (2026-08-27, the honest terminal; verified R24, Sean ruled): CONFIRMS STORED: the fandom's per-episode field is explicit ('102, 107') — an Uchiyamada strand from vol-14 Lesson 107 'White Collar Blues' transplanted into the Okinawa plot. Fragment only; position stays at 102/105, the post-series continue 106."
+        }
+      ],
+      "before": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "97-98",
+          "start": 97,
+          "end": 98
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "99-102",
+          "start": 99,
+          "end": 102
+        }
+      ],
+      "after": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "102-105",
+          "start": 102,
+          "end": 105
+        }
+      ],
+      "partners": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "99-102",
+          "start": 99,
+          "end": 102,
+          "common": [
+            102
+          ]
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "102-105",
+          "start": 102,
+          "end": 105,
+          "common": [
+            102
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 41,
+      "episode_title": "Confessions",
+      "episode_type": "canon",
+      "sentence": "102-105",
+      "wait": "shared_chapter",
+      "why": "102, also ep 39",
+      "writer": "manual",
+      "start": 102,
+      "end": 105,
+      "notes": [],
+      "before": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "99-102",
+          "start": 99,
+          "end": 102
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "102 + 107 (graft)",
+          "start": 102,
+          "end": 102
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "102 + 107 (graft)",
+          "start": 102,
+          "end": 102,
+          "common": [
+            102
+          ]
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "99-102",
+          "start": 99,
+          "end": 102,
+          "common": [
+            102
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

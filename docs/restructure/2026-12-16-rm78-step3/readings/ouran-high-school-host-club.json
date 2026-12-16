@@ -1,0 +1,94 @@
+{
+ "series_id": "ouran-high-school-host-club",
+ "lists": [
+  {
+   "episode": 16,
+   "sentence": "19 (part), 20",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 19,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "19 (part)"
+    },
+    {
+     "chapter": 20,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "20"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 26,
+   "sentence": "34-36 + anime-original finale (parallels vol-6 chs 25-26)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 34,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "34-36"
+    },
+    {
+     "chapter": 35,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "34-36"
+    },
+    {
+     "chapter": 36,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "34-36"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 25,
+     "why": "the anime-original finale only parallels it"
+    },
+    {
+     "chapter": 26,
+     "why": "the anime-original finale only parallels it"
+    }
+   ],
+   "question": null,
+   "remark": "chs 25-26 are named as what the anime-original finale parallels, not adapted here"
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+  "series_id": "tsugumomo",
+  "lists": [
+    {
+      "episode": 8,
+      "sentence": "19; + the unnumbered vol-5 extra (side_story)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 19,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "19"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "The unnumbered vol-5 extra (side_story) is adapted but has no chapter number, so no row; the note says noted, never numbered (N35)."
+    },
+    {
+      "episode": 12,
+      "sentence": "28 (tail; ep 11 covers 24-28), 29, 30, 32 (one relocated scene: Suzuri's ultimatum to Sunao), 35 (one relocated scene: Kiriha transfers into Kazuya's class)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 28,
+          "extent": "few_pages",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "tail; ep 11 covers 24-28",
+          "read_from": "28 (tail"
+        },
+        {
+          "chapter": 29,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "29"
+        },
+        {
+          "chapter": 30,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "30"
+        },
+        {
+          "chapter": 32,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "one relocated scene: Suzuri's ultimatum to Sunao",
+          "read_from": "32 (one relocated scene: Suzuri"
+        },
+        {
+          "chapter": 35,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "one relocated scene: Kiriha transfers into Kazuya's class",
+          "read_from": "35 (one relocated scene: Kiriha"
+        }
+      ],
+      "left_out": [
+        {
+          "chapter": 24,
+          "why": "ep 11's span, named only to say what ep 11 covers"
+        },
+        {
+          "chapter": 25,
+          "why": "ep 11's span, named only to say what ep 11 covers"
+        },
+        {
+          "chapter": 26,
+          "why": "ep 11's span, named only to say what ep 11 covers"
+        },
+        {
+          "chapter": 27,
+          "why": "ep 11's span, named only to say what ep 11 covers"
+        }
+      ],
+      "question": null,
+      "remark": null
+    }
+  ]
+}

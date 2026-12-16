@@ -1,0 +1,1581 @@
+{
+  "series_id": "yowamushi-pedal",
+  "title": "Yowamushi Pedal",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "Because I Can Go to Akiba for Free",
+      "episode_type": "canon",
+      "sentence": "1 (p.6-53), 2 (p.1-30), 3 (p.1-5)",
+      "wait": "worded_entry",
+      "why": "1 (p.6-53)",
+      "writer": "manual",
+      "start": 1,
+      "end": 2,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "3 (p.1-5)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 3 is ep 2's; END stays 2. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [],
+      "after": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "3 (from p.6), 4, 5, 6 (p.1-8)",
+          "start": 3,
+          "end": 6
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "6 (p.4-20), 7, 8 (p.4-20), 9 (p.9-20)",
+          "start": 6,
+          "end": 9
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "3 (from p.6), 4, 5, 6 (p.1-8)",
+          "start": 3,
+          "end": 6,
+          "common": [
+            3
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 2,
+      "episode_title": "To Recruit More Members",
+      "episode_type": "canon",
+      "sentence": "3 (from p.6), 4, 5, 6 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "3 (from p.6)",
+      "writer": "manual",
+      "start": 3,
+      "end": 6,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1 (p.6-53), 2 (p.1-30), 3 (p.1-5)",
+          "start": 1,
+          "end": 2
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "6 (p.4-20), 7, 8 (p.4-20), 9 (p.9-20)",
+          "start": 6,
+          "end": 9
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "9 (p.18 sliver), 10, 11, 12, 13",
+          "start": 10,
+          "end": 13
+        }
+      ],
+      "partners": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1 (p.6-53), 2 (p.1-30), 3 (p.1-5)",
+          "start": 1,
+          "end": 2,
+          "common": [
+            3
+          ]
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "6 (p.4-20), 7, 8 (p.4-20), 9 (p.9-20)",
+          "start": 6,
+          "end": 9,
+          "common": [
+            6
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 3,
+      "episode_title": "I Don't Have Any Friends",
+      "episode_type": "canon",
+      "sentence": "6 (p.4-20), 7, 8 (p.4-20), 9 (p.9-20)",
+      "wait": "worded_entry",
+      "why": "6 (p.4-20)",
+      "writer": "manual",
+      "start": 6,
+      "end": 9,
+      "notes": [
+        {
+          "kind": "side_story",
+          "chapters": "Special 1",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Special Chapter 1 p.4-5 borrowed (sliver, <=5 pages) alongside chs 6-9; kept out of mainline chapters"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1 (p.6-53), 2 (p.1-30), 3 (p.1-5)",
+          "start": 1,
+          "end": 2
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "3 (from p.6), 4, 5, 6 (p.1-8)",
+          "start": 3,
+          "end": 6
+        }
+      ],
+      "after": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "9 (p.18 sliver), 10, 11, 12, 13",
+          "start": 10,
+          "end": 13
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "14, 15, 16 (p.1-19)",
+          "start": 14,
+          "end": 16
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "3 (from p.6), 4, 5, 6 (p.1-8)",
+          "start": 3,
+          "end": 6,
+          "common": [
+            6
+          ]
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "9 (p.18 sliver), 10, 11, 12, 13",
+          "start": 10,
+          "end": 13,
+          "common": [
+            9
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 4,
+      "episode_title": "Naruko Shoukichi",
+      "episode_type": "canon",
+      "sentence": "9 (p.18 sliver), 10, 11, 12, 13",
+      "wait": "worded_entry",
+      "why": "9 (p.18 sliver)",
+      "writer": "manual",
+      "start": 10,
+      "end": 13,
+      "notes": [],
+      "before": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "3 (from p.6), 4, 5, 6 (p.1-8)",
+          "start": 3,
+          "end": 6
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "6 (p.4-20), 7, 8 (p.4-20), 9 (p.9-20)",
+          "start": 6,
+          "end": 9
+        }
+      ],
+      "after": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "14, 15, 16 (p.1-19)",
+          "start": 14,
+          "end": 16
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "17-20",
+          "start": 17,
+          "end": 20
+        }
+      ],
+      "partners": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "6 (p.4-20), 7, 8 (p.4-20), 9 (p.9-20)",
+          "start": 6,
+          "end": 9,
+          "common": [
+            9
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 5,
+      "episode_title": "The Sōhoku High School Bicycle Racing Team",
+      "episode_type": "canon",
+      "sentence": "14, 15, 16 (p.1-19)",
+      "wait": "worded_entry",
+      "why": "16 (p.1-19)",
+      "writer": "manual",
+      "start": 14,
+      "end": 16,
+      "notes": [],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "6 (p.4-20), 7, 8 (p.4-20), 9 (p.9-20)",
+          "start": 6,
+          "end": 9
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "9 (p.18 sliver), 10, 11, 12, 13",
+          "start": 10,
+          "end": 13
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "17-20",
+          "start": 17,
+          "end": 20
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "20 (conclusion), 21, 22, 23, 24 (lead-in)",
+          "start": 21,
+          "end": 24
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 6,
+      "episode_title": "Welcoming Race",
+      "episode_type": "canon",
+      "sentence": "17-20",
+      "wait": "shared_chapter",
+      "why": "20, also ep 7",
+      "writer": "manual",
+      "start": 17,
+      "end": 20,
+      "notes": [],
+      "before": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "9 (p.18 sliver), 10, 11, 12, 13",
+          "start": 10,
+          "end": 13
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "14, 15, 16 (p.1-19)",
+          "start": 14,
+          "end": 16
+        }
+      ],
+      "after": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "20 (conclusion), 21, 22, 23, 24 (lead-in)",
+          "start": 21,
+          "end": 24
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "24-30",
+          "start": 24,
+          "end": 30
+        }
+      ],
+      "partners": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "20 (conclusion), 21, 22, 23, 24 (lead-in)",
+          "start": 21,
+          "end": 24,
+          "common": [
+            20
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 7,
+      "episode_title": "I Want to Catch Up!",
+      "episode_type": "canon",
+      "sentence": "20 (conclusion), 21, 22, 23, 24 (lead-in)",
+      "wait": "worded_entry",
+      "why": "20 (conclusion)",
+      "writer": "manual",
+      "start": 21,
+      "end": 24,
+      "notes": [],
+      "before": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "14, 15, 16 (p.1-19)",
+          "start": 14,
+          "end": 16
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "17-20",
+          "start": 17,
+          "end": 20
+        }
+      ],
+      "after": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "24-30",
+          "start": 24,
+          "end": 30
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "31-35 (34-35 partial, concluded in ep10)",
+          "start": 31,
+          "end": 35
+        }
+      ],
+      "partners": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "17-20",
+          "start": 17,
+          "end": 20,
+          "common": [
+            20
+          ]
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "24-30",
+          "start": 24,
+          "end": 30,
+          "common": [
+            24
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 8,
+      "episode_title": "Sprint Climb!!",
+      "episode_type": "canon",
+      "sentence": "24-30",
+      "wait": "shared_chapter",
+      "why": "24, also ep 7",
+      "writer": "manual",
+      "start": 24,
+      "end": 30,
+      "notes": [],
+      "before": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "17-20",
+          "start": 17,
+          "end": 20
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "20 (conclusion), 21, 22, 23, 24 (lead-in)",
+          "start": 21,
+          "end": 24
+        }
+      ],
+      "after": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "31-35 (34-35 partial, concluded in ep10)",
+          "start": 31,
+          "end": 35
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "34 (conclusion), 35 (conclusion), 36, 37",
+          "start": 34,
+          "end": 37
+        }
+      ],
+      "partners": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "20 (conclusion), 21, 22, 23, 24 (lead-in)",
+          "start": 21,
+          "end": 24,
+          "common": [
+            24
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 9,
+      "episode_title": "Full Power vs. Full Power",
+      "episode_type": "canon",
+      "sentence": "31-35 (34-35 partial, concluded in ep10)",
+      "wait": "worded_entry",
+      "why": "31-35 (34-35 partial, concluded in ep10)",
+      "writer": "manual",
+      "start": 31,
+      "end": 35,
+      "notes": [],
+      "before": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "20 (conclusion), 21, 22, 23, 24 (lead-in)",
+          "start": 21,
+          "end": 24
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "24-30",
+          "start": 24,
+          "end": 30
+        }
+      ],
+      "after": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "34 (conclusion), 35 (conclusion), 36, 37",
+          "start": 34,
+          "end": 37
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "38, 39, 40 (partial)",
+          "start": 38,
+          "end": 40
+        }
+      ],
+      "partners": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "34 (conclusion), 35 (conclusion), 36, 37",
+          "start": 34,
+          "end": 37,
+          "common": [
+            34,
+            35
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 10,
+      "episode_title": "Peak Spider",
+      "episode_type": "canon",
+      "sentence": "34 (conclusion), 35 (conclusion), 36, 37",
+      "wait": "worded_entry",
+      "why": "34 (conclusion)",
+      "writer": "manual",
+      "start": 34,
+      "end": 37,
+      "notes": [],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "24-30",
+          "start": 24,
+          "end": 30
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "31-35 (34-35 partial, concluded in ep10)",
+          "start": 31,
+          "end": 35
+        }
+      ],
+      "after": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "38, 39, 40 (partial)",
+          "start": 38,
+          "end": 40
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "40 (conclusion), 41, 42, 43",
+          "start": 41,
+          "end": 43
+        }
+      ],
+      "partners": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "31-35 (34-35 partial, concluded in ep10)",
+          "start": 31,
+          "end": 35,
+          "common": [
+            34,
+            35
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 11,
+      "episode_title": "Human Bullet Train!!",
+      "episode_type": "canon",
+      "sentence": "38, 39, 40 (partial)",
+      "wait": "worded_entry",
+      "why": "40 (partial)",
+      "writer": "manual",
+      "start": 38,
+      "end": 40,
+      "notes": [],
+      "before": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "31-35 (34-35 partial, concluded in ep10)",
+          "start": 31,
+          "end": 35
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "34 (conclusion), 35 (conclusion), 36, 37",
+          "start": 34,
+          "end": 37
+        }
+      ],
+      "after": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "40 (conclusion), 41, 42, 43",
+          "start": 41,
+          "end": 43
+        },
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "44, 45 [+ ch135 graft]",
+          "start": 44,
+          "end": 45
+        }
+      ],
+      "partners": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "40 (conclusion), 41, 42, 43",
+          "start": 41,
+          "end": 43,
+          "common": [
+            40
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 12,
+      "episode_title": "First Day of Camp!",
+      "episode_type": "canon",
+      "sentence": "40 (conclusion), 41, 42, 43",
+      "wait": "worded_entry",
+      "why": "40 (conclusion)",
+      "writer": "manual",
+      "start": 41,
+      "end": 43,
+      "notes": [],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "34 (conclusion), 35 (conclusion), 36, 37",
+          "start": 34,
+          "end": 37
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "38, 39, 40 (partial)",
+          "start": 38,
+          "end": 40
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "44, 45 [+ ch135 graft]",
+          "start": 44,
+          "end": 45
+        },
+        {
+          "episode": 14,
+          "episode_type": "mixed",
+          "sentence": "46, 47",
+          "start": 46,
+          "end": 47
+        }
+      ],
+      "partners": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "38, 39, 40 (partial)",
+          "start": 38,
+          "end": 40,
+          "common": [
+            40
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 13,
+      "episode_title": "Imaizumi and Naruko's 1000km",
+      "episode_type": "mixed",
+      "sentence": "44, 45 [+ ch135 graft]",
+      "wait": "uncountable_entry",
+      "why": "45 [+ ch135 graft] (no chapter span)",
+      "writer": "manual",
+      "start": 44,
+      "end": 45,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "135",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Flashback to previous Inter-High (ch135 'Transfer of the Crown') grafted into the 1000km-ride episode; ch135 adapted properly in ep37"
+        }
+      ],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "38, 39, 40 (partial)",
+          "start": 38,
+          "end": 40
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "40 (conclusion), 41, 42, 43",
+          "start": 41,
+          "end": 43
+        }
+      ],
+      "after": [
+        {
+          "episode": 14,
+          "episode_type": "mixed",
+          "sentence": "46, 47",
+          "start": 46,
+          "end": 47
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "48, 49, 50",
+          "start": 48,
+          "end": 50
+        }
+      ],
+      "partners": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "133-136 (ch135 partly pre-shown in ep13)",
+          "start": 133,
+          "end": 136,
+          "common": [
+            135
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "Breakthrough",
+      "episode_type": "canon",
+      "sentence": "51-54 (53-54 partial, concluded in ep17)",
+      "wait": "worded_entry",
+      "why": "51-54 (53-54 partial, concluded in ep17)",
+      "writer": "manual",
+      "start": 51,
+      "end": 54,
+      "notes": [],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "mixed",
+          "sentence": "46, 47",
+          "start": 46,
+          "end": 47
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "48, 49, 50",
+          "start": 48,
+          "end": 50
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "53 (conclusion), 54 (conclusion), 55, 56, 57",
+          "start": 53,
+          "end": 57
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "58-62",
+          "start": 58,
+          "end": 62
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "53 (conclusion), 54 (conclusion), 55, 56, 57",
+          "start": 53,
+          "end": 57,
+          "common": [
+            53,
+            54
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "Onoda in Last Place",
+      "episode_type": "canon",
+      "sentence": "53 (conclusion), 54 (conclusion), 55, 56, 57",
+      "wait": "worded_entry",
+      "why": "53 (conclusion)",
+      "writer": "manual",
+      "start": 53,
+      "end": 57,
+      "notes": [],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "48, 49, 50",
+          "start": 48,
+          "end": 50
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "51-54 (53-54 partial, concluded in ep17)",
+          "start": 51,
+          "end": 54
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "58-62",
+          "start": 58,
+          "end": 62
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "63, 64",
+          "start": 63,
+          "end": 64
+        }
+      ],
+      "partners": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "51-54 (53-54 partial, concluded in ep17)",
+          "start": 51,
+          "end": 54,
+          "common": [
+            53,
+            54
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 21,
+      "episode_title": "Snake of the Stone Path",
+      "episode_type": "canon",
+      "sentence": "67-70 [+ ch149 graft]",
+      "wait": "uncountable_entry",
+      "why": "67-70 [+ ch149 graft] (no chapter span)",
+      "writer": "manual",
+      "start": 67,
+      "end": 70,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "149",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch149 'The Two Aces' flashback material grafted in; chapter belongs to the Grande Road range"
+        }
+      ],
+      "before": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "63, 64",
+          "start": 63,
+          "end": 64
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "65, 66",
+          "start": 65,
+          "end": 66
+        }
+      ],
+      "after": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "71-74",
+          "start": 71,
+          "end": 74
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "75-78",
+          "start": 75,
+          "end": 78
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 25,
+      "episode_title": "Loss",
+      "episode_type": "canon",
+      "sentence": "82-86 (85-86 partial, concluded in ep26)",
+      "wait": "worded_entry",
+      "why": "82-86 (85-86 partial, concluded in ep26)",
+      "writer": "manual",
+      "start": 82,
+      "end": 86,
+      "notes": [],
+      "before": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "75-78",
+          "start": 75,
+          "end": 78
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "79, 80, 81",
+          "start": 79,
+          "end": 81
+        }
+      ],
+      "after": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "85 (conclusion), 86 (conclusion), 87, 88 (partial)",
+          "start": 85,
+          "end": 88
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "88 (conclusion), 89, 91, 92, 93",
+          "start": 88,
+          "end": 93
+        }
+      ],
+      "partners": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "85 (conclusion), 86 (conclusion), 87, 88 (partial)",
+          "start": 85,
+          "end": 88,
+          "common": [
+            85,
+            86
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 26,
+      "episode_title": "I Can See The Sky",
+      "episode_type": "canon",
+      "sentence": "85 (conclusion), 86 (conclusion), 87, 88 (partial)",
+      "wait": "worded_entry",
+      "why": "85 (conclusion)",
+      "writer": "manual",
+      "start": 85,
+      "end": 88,
+      "notes": [],
+      "before": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "79, 80, 81",
+          "start": 79,
+          "end": 81
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "82-86 (85-86 partial, concluded in ep26)",
+          "start": 82,
+          "end": 86
+        }
+      ],
+      "after": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "88 (conclusion), 89, 91, 92, 93",
+          "start": 88,
+          "end": 93
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "89, 90, 91, 93, 94, 95, 96",
+          "start": 89,
+          "end": 96
+        }
+      ],
+      "partners": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "82-86 (85-86 partial, concluded in ep26)",
+          "start": 82,
+          "end": 86,
+          "common": [
+            85,
+            86
+          ]
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "88 (conclusion), 89, 91, 92, 93",
+          "start": 88,
+          "end": 93,
+          "common": [
+            88
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 27,
+      "episode_title": "Toudou, God of the Mountains",
+      "episode_type": "canon",
+      "sentence": "88 (conclusion), 89, 91, 92, 93",
+      "wait": "worded_entry",
+      "why": "88 (conclusion)",
+      "writer": "manual",
+      "start": 88,
+      "end": 93,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "88-96",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Interleaved adaptation: ep27 runs 88-89, 91-93 skipping 90; ep28 re-covers 89/91/93 and adds 90, 94-96"
+        }
+      ],
+      "before": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "82-86 (85-86 partial, concluded in ep26)",
+          "start": 82,
+          "end": 86
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "85 (conclusion), 86 (conclusion), 87, 88 (partial)",
+          "start": 85,
+          "end": 88
+        }
+      ],
+      "after": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "89, 90, 91, 93, 94, 95, 96",
+          "start": 89,
+          "end": 96
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "97-101 (101 concluded in ep30)",
+          "start": 97,
+          "end": 101
+        }
+      ],
+      "partners": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "85 (conclusion), 86 (conclusion), 87, 88 (partial)",
+          "start": 85,
+          "end": 88,
+          "common": [
+            88
+          ]
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "89, 90, 91, 93, 94, 95, 96",
+          "start": 89,
+          "end": 96,
+          "common": [
+            89,
+            91,
+            93
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 28,
+      "episode_title": "100 Man Barrier",
+      "episode_type": "canon",
+      "sentence": "89, 90, 91, 93, 94, 95, 96",
+      "wait": "shared_chapter",
+      "why": "89, also ep 27",
+      "writer": "manual",
+      "start": 89,
+      "end": 96,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "88-96",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Interleaved adaptation: ep27 runs 88-89, 91-93 skipping 90; ep28 re-covers 89/91/93 and adds 90, 94-96"
+        }
+      ],
+      "before": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "85 (conclusion), 86 (conclusion), 87, 88 (partial)",
+          "start": 85,
+          "end": 88
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "88 (conclusion), 89, 91, 92, 93",
+          "start": 88,
+          "end": 93
+        }
+      ],
+      "after": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "97-101 (101 concluded in ep30)",
+          "start": 97,
+          "end": 101
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "101 (conclusion), 102, 103, 104, 105 [+ chs 174-175 graft]",
+          "start": 102,
+          "end": 105
+        }
+      ],
+      "partners": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "88 (conclusion), 89, 91, 92, 93",
+          "start": 88,
+          "end": 93,
+          "common": [
+            89,
+            91,
+            93
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 29,
+      "episode_title": "The Summit",
+      "episode_type": "canon",
+      "sentence": "97-101 (101 concluded in ep30)",
+      "wait": "worded_entry",
+      "why": "97-101 (101 concluded in ep30)",
+      "writer": "manual",
+      "start": 97,
+      "end": 101,
+      "notes": [],
+      "before": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "88 (conclusion), 89, 91, 92, 93",
+          "start": 88,
+          "end": 93
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "89, 90, 91, 93, 94, 95, 96",
+          "start": 89,
+          "end": 96
+        }
+      ],
+      "after": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "101 (conclusion), 102, 103, 104, 105 [+ chs 174-175 graft]",
+          "start": 102,
+          "end": 105
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "106-110 (110 concluded in ep32)",
+          "start": 106,
+          "end": 110
+        }
+      ],
+      "partners": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "101 (conclusion), 102, 103, 104, 105 [+ chs 174-175 graft]",
+          "start": 102,
+          "end": 105,
+          "common": [
+            101
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 30,
+      "episode_title": "Arakita and Imaizumi",
+      "episode_type": "canon",
+      "sentence": "101 (conclusion), 102, 103, 104, 105 [+ chs 174-175 graft]",
+      "wait": "worded_entry",
+      "why": "101 (conclusion)",
+      "writer": "manual",
+      "start": 102,
+      "end": 105,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "174-175",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Arakita backstory grafted from chs 174-175 (Grande Road range) into the ep 'Arakita and Imaizumi'"
+        }
+      ],
+      "before": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "89, 90, 91, 93, 94, 95, 96",
+          "start": 89,
+          "end": 96
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "97-101 (101 concluded in ep30)",
+          "start": 97,
+          "end": 101
+        }
+      ],
+      "after": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "106-110 (110 concluded in ep32)",
+          "start": 106,
+          "end": 110
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "110 (conclusion), 111, 112, 113 (partial)",
+          "start": 111,
+          "end": 113
+        }
+      ],
+      "partners": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "97-101 (101 concluded in ep30)",
+          "start": 97,
+          "end": 101,
+          "common": [
+            101
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 31,
+      "episode_title": "The Strong Three",
+      "episode_type": "canon",
+      "sentence": "106-110 (110 concluded in ep32)",
+      "wait": "worded_entry",
+      "why": "106-110 (110 concluded in ep32)",
+      "writer": "manual",
+      "start": 106,
+      "end": 110,
+      "notes": [],
+      "before": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "97-101 (101 concluded in ep30)",
+          "start": 97,
+          "end": 101
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "101 (conclusion), 102, 103, 104, 105 [+ chs 174-175 graft]",
+          "start": 102,
+          "end": 105
+        }
+      ],
+      "after": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "110 (conclusion), 111, 112, 113 (partial)",
+          "start": 111,
+          "end": 113
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "113 (conclusion), 114-119",
+          "start": 114,
+          "end": 119
+        }
+      ],
+      "partners": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "110 (conclusion), 111, 112, 113 (partial)",
+          "start": 111,
+          "end": 113,
+          "common": [
+            110
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 32,
+      "episode_title": "Night of Hope",
+      "episode_type": "canon",
+      "sentence": "110 (conclusion), 111, 112, 113 (partial)",
+      "wait": "worded_entry",
+      "why": "110 (conclusion)",
+      "writer": "manual",
+      "start": 111,
+      "end": 113,
+      "notes": [],
+      "before": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "101 (conclusion), 102, 103, 104, 105 [+ chs 174-175 graft]",
+          "start": 102,
+          "end": 105
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "106-110 (110 concluded in ep32)",
+          "start": 106,
+          "end": 110
+        }
+      ],
+      "after": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "113 (conclusion), 114-119",
+          "start": 114,
+          "end": 119
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "120-123",
+          "start": 120,
+          "end": 123
+        }
+      ],
+      "partners": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "106-110 (110 concluded in ep32)",
+          "start": 106,
+          "end": 110,
+          "common": [
+            110
+          ]
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "113 (conclusion), 114-119",
+          "start": 114,
+          "end": 119,
+          "common": [
+            113
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 33,
+      "episode_title": "You Are the Princess",
+      "episode_type": "canon",
+      "sentence": "113 (conclusion), 114-119",
+      "wait": "worded_entry",
+      "why": "113 (conclusion)",
+      "writer": "manual",
+      "start": 114,
+      "end": 119,
+      "notes": [],
+      "before": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "106-110 (110 concluded in ep32)",
+          "start": 106,
+          "end": 110
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "110 (conclusion), 111, 112, 113 (partial)",
+          "start": 111,
+          "end": 113
+        }
+      ],
+      "after": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "120-123",
+          "start": 120,
+          "end": 123
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "124-128",
+          "start": 124,
+          "end": 128
+        }
+      ],
+      "partners": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "110 (conclusion), 111, 112, 113 (partial)",
+          "start": 111,
+          "end": 113,
+          "common": [
+            113
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 37,
+      "episode_title": "Passing the Crown",
+      "episode_type": "canon",
+      "sentence": "133-136 (ch135 partly pre-shown in ep13)",
+      "wait": "worded_entry",
+      "why": "133-136 (ch135 partly pre-shown in ep13)",
+      "writer": "manual",
+      "start": 133,
+      "end": 136,
+      "notes": [],
+      "before": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "124-128",
+          "start": 124,
+          "end": 128
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "129-132",
+          "start": 129,
+          "end": 132
+        }
+      ],
+      "after": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "137-140 (140 concluded in Grande Road ep1)",
+          "start": 137,
+          "end": 140
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "44, 45 [+ ch135 graft]",
+          "start": 44,
+          "end": 45,
+          "common": [
+            135
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 38,
+      "episode_title": "The Soul of Sohoku",
+      "episode_type": "canon",
+      "sentence": "137-140 (140 concluded in Grande Road ep1)",
+      "wait": "worded_entry",
+      "why": "137-140 (140 concluded in Grande Road ep1)",
+      "writer": "manual",
+      "start": 137,
+      "end": 140,
+      "notes": [],
+      "before": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "129-132",
+          "start": 129,
+          "end": 132
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "133-136 (ch135 partly pre-shown in ep13)",
+          "start": 133,
+          "end": 136
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

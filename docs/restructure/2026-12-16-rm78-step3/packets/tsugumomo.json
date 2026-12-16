@@ -1,0 +1,72 @@
+{
+  "series_id": "tsugumomo",
+  "title": "Tsugumomo",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 8,
+      "episode_title": "A Certain Day in the Kagami Household / The Super Popular Fragrance",
+      "episode_type": "canon",
+      "sentence": "19; + the unnumbered vol-5 extra (side_story)",
+      "wait": "uncountable_entry",
+      "why": "+ the unnumbered vol-5 extra (side_story) (no chapter span)",
+      "writer": "manual",
+      "start": 19,
+      "end": 19,
+      "notes": [
+        {
+          "kind": "side_story",
+          "chapters": "the unnumbered extra 「コミックハイ！出張版 モテモテフレグランス」 (printed in vol 5 between ch 29 and ch 30)",
+          "note": "Ep 8's second segment adapts the unnumbered extra (a side story serialized inside the source, printed as bonus matter in vol 5) — noted, never numbered (N35 / the Dai 61 convention); its first segment adapts ch 19 (the anchor). [scripts/ingest/research/batch20/out/tsugumomo.json (wave 9, structure.notes + flags_for_sean)] [batch 20 sidecar (2026-09-04; Sean ruled)]"
+        }
+      ],
+      "before": [],
+      "after": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "28 (tail; ep 11 covers 24-28), 29, 30, 32 (one relocated scene: Suzuri's ultimatum to Sunao), 35 (one relocated scene: Kiriha transfers into Kazuya's class)",
+          "start": 28,
+          "end": 30
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 12,
+      "episode_title": "Partner",
+      "episode_type": "canon",
+      "sentence": "28 (tail; ep 11 covers 24-28), 29, 30, 32 (one relocated scene: Suzuri's ultimatum to Sunao), 35 (one relocated scene: Kiriha transfers into Kazuya's class)",
+      "wait": "worded_entry",
+      "why": "28 (tail; ep 11 covers 24-28)",
+      "writer": "manual",
+      "start": 28,
+      "end": 30,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "28-30",
+          "note": "Anime-original connective material inside an otherwise faithful adaptation: Kasumi's fantasy about what happened to Kazuya, Kasumi bursting into the room, and a montage of short vignettes (Kokuyou telepathing Kukuri about money, Taguri with her photo album, Honoka fanning herself, Nakajima and Nanako, Hiroshi and Tatami, Tadataka in his office). Slivers well below the T28 materiality bar — the row stays canon; the closing beat is NOT anime-original (it is ch 35 relocated). [batch 20 wave 9 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "32, 35",
+          "note": "Two later scenes are pulled forward into the finale: Suzuri's ultimatum to Sunao (kill the winner or marry him — the うそこん setup the wiki files under ch 32) and Kiriha's transfer into Kazuya's class (the opening of ch 35 'Counselling Office 1', vol 7). Both chapters are adapted in the separate Tsugu Tsugumomo entry (ep 13 = 35-36, ep 14 = 31-33), whose own page states the Suzuri flashbacks were 'adapted earlier in Episode 12'. Neither fragment moves the position (A2/A47). [batch 20 wave 9 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "19; + the unnumbered vol-5 extra (side_story)",
+          "start": 19,
+          "end": 19
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

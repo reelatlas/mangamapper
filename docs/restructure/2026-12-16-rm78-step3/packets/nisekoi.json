@@ -1,0 +1,136 @@
+{
+  "series_id": "nisekoi",
+  "title": "Nisekoi",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 24,
+      "episode_title": "Mother",
+      "episode_type": "canon",
+      "sentence": "61-62 + part of 63",
+      "wait": "uncountable_entry",
+      "why": "61-62 + part of 63 (no chapter span)",
+      "writer": "manual",
+      "start": 61,
+      "end": 62,
+      "notes": [],
+      "before": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "51, 57",
+          "start": 51,
+          "end": 57
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "59-60",
+          "start": 59,
+          "end": 60
+        }
+      ],
+      "after": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "56, 104",
+          "start": 56,
+          "end": 56
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "67 (first half condensed to 45s cold open), 68-69",
+          "start": 67,
+          "end": 69
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 26,
+      "episode_title": "Delicious",
+      "episode_type": "canon",
+      "sentence": "67 (first half condensed to 45s cold open), 68-69",
+      "wait": "worded_entry",
+      "why": "67 (first half condensed to 45s cold open)",
+      "writer": "manual",
+      "start": 67,
+      "end": 69,
+      "notes": [],
+      "before": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "61-62 + part of 63",
+          "start": 61,
+          "end": 62
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "56, 104",
+          "start": 56,
+          "end": 56
+        }
+      ],
+      "after": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "75-76",
+          "start": 75,
+          "end": 76
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "107.5, 116.5, 125.5, 77",
+          "start": 107.5,
+          "end": 107.5
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 32,
+      "episode_title": "The Search / Just Testing",
+      "episode_type": "canon",
+      "sentence": "106, then 100 (aired in that order)",
+      "wait": "uncountable_entry",
+      "why": "then 100 (aired in that order) (no chapter span)",
+      "writer": "manual",
+      "start": 106,
+      "end": 106,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "106, 100",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): airs 106 before 100"
+        }
+      ],
+      "before": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "83-85",
+          "start": 83,
+          "end": 85
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "93, 98",
+          "start": 93,
+          "end": 98
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

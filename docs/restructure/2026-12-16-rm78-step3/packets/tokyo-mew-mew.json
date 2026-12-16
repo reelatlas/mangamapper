@@ -1,0 +1,1019 @@
+{
+  "series_id": "tokyo-mew-mew",
+  "title": "Tokyo Mew Mew",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 3,
+      "episode_title": "Ghost Story from School: Finding the Ghost's True Identity, ~Nya!",
+      "episode_type": "canon",
+      "sentence": "3-4",
+      "wait": "shared_chapter",
+      "why": "4, also ep 4",
+      "writer": "manual",
+      "start": 3,
+      "end": 4,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "1-10",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Eps 1-13 adapt chs 1-10 in order, but eps 5-6, 8-9 are wholly anime-original padding inserted between them (AFL types them filler and the fandom episode infoboxes record no manga counterpart)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2",
+          "start": 2,
+          "end": 2
+        }
+      ],
+      "after": [
+        {
+          "episode": 4,
+          "episode_type": "mixed",
+          "sentence": "4-5 (front half of ch 5)",
+          "start": 4,
+          "end": 5
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "5 (back half)",
+          "start": 5,
+          "end": 5
+        }
+      ],
+      "partners": [
+        {
+          "episode": 4,
+          "episode_type": "mixed",
+          "sentence": "4-5 (front half of ch 5)",
+          "start": 4,
+          "end": 5,
+          "common": [
+            4
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 4,
+      "episode_title": "A Tearful Date – the secret I can't tell Aoyama-kun ~Nya!",
+      "episode_type": "mixed",
+      "sentence": "4-5 (front half of ch 5)",
+      "wait": "worded_entry",
+      "why": "4-5 (front half of ch 5)",
+      "writer": "manual",
+      "start": 4,
+      "end": 5,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "1-10",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Eps 1-13 adapt chs 1-10 in order, but eps 5-6, 8-9 are wholly anime-original padding inserted between them (AFL types them filler and the fandom episode infoboxes record no manga counterpart)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2",
+          "start": 2,
+          "end": 2
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3-4",
+          "start": 3,
+          "end": 4
+        }
+      ],
+      "after": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "5 (back half)",
+          "start": 5,
+          "end": 5
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "7",
+          "start": 7,
+          "end": 7
+        }
+      ],
+      "partners": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3-4",
+          "start": 3,
+          "end": 4,
+          "common": [
+            4
+          ]
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "5 (back half)",
+          "start": 5,
+          "end": 5,
+          "common": [
+            5
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 7,
+      "episode_title": "Enter Pudding – The Ears and Tail are Part of the Act!",
+      "episode_type": "canon",
+      "sentence": "5 (back half)",
+      "wait": "worded_entry",
+      "why": "5 (back half)",
+      "writer": "manual",
+      "start": 5,
+      "end": 5,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "1-10",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Eps 1-13 adapt chs 1-10 in order, but eps 5-6, 8-9 are wholly anime-original padding inserted between them (AFL types them filler and the fandom episode infoboxes record no manga counterpart)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3-4",
+          "start": 3,
+          "end": 4
+        },
+        {
+          "episode": 4,
+          "episode_type": "mixed",
+          "sentence": "4-5 (front half of ch 5)",
+          "start": 4,
+          "end": 5
+        }
+      ],
+      "after": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "7",
+          "start": 7,
+          "end": 7
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "8",
+          "start": 8,
+          "end": 8
+        }
+      ],
+      "partners": [
+        {
+          "episode": 4,
+          "episode_type": "mixed",
+          "sentence": "4-5 (front half of ch 5)",
+          "start": 4,
+          "end": 5,
+          "common": [
+            5
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 13,
+      "episode_title": "Intersecting Hearts – Aoyama-kun is Targeted",
+      "episode_type": "canon",
+      "sentence": "10, plus the bell-ribbon beat grafted from ch 6",
+      "wait": "uncountable_entry",
+      "why": "plus the bell-ribbon beat grafted from ch 6 (no chapter span)",
+      "writer": "manual",
+      "start": 10,
+      "end": 10,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "6",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): The belled cat ribbon / 'all-time favourite kitty' beat from ch 6 is relocated from volume 2 to the closing scene of ep 13."
+        },
+        {
+          "kind": "partial",
+          "chapters": "1-10",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Eps 1-13 adapt chs 1-10 in order, but eps 5-6, 8-9 are wholly anime-original padding inserted between them (AFL types them filler and the fandom episode infoboxes record no manga counterpart)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "8",
+          "start": 8,
+          "end": 8
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "9",
+          "start": 9,
+          "end": 9
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "16 (Blue Knight debut only)",
+          "start": 16,
+          "end": 16
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "17",
+          "start": 17,
+          "end": 17
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "The Knight in Blue – I will protect you!",
+      "episode_type": "canon",
+      "sentence": "16 (Blue Knight debut only)",
+      "wait": "worded_entry",
+      "why": "16 (Blue Knight debut only)",
+      "writer": "manual",
+      "start": 16,
+      "end": 16,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "11",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 11 (TokyoPop 'Cruise Control' - Pie attacking a cruise ship) has no counterpart anywhere in the 52-episode run; no episode summary on en.wikipedia or the fandom wiki contains a ship attack. Treat it as permanently skipped."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "12-17",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): The anime front-loads ch 16's Blue Knight debut (ep 17) and ch 17's duel (ep 18), then goes back: eps 25-26 adapt the Tokyo Tower cocoon/waiburn arc (chs 14-15, with the cocoon planting borrowed from ch 13), ep 27 adapts ch 16's rain confession, and ep 28 adapts chs 12-13 (Ichigo trapped in cat form, taken in by Masaya, Alto's first appearance). These four episodes are recorded here rather than as anchors because their END chapters run BEHIND ep 18's ch 17 and would make the anchor series non-monotonic."
+        }
+      ],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "9",
+          "start": 9,
+          "end": 9
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "10, plus the bell-ribbon beat grafted from ch 6",
+          "start": 10,
+          "end": 10
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "17",
+          "start": 17,
+          "end": 17
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "14 (the cocoon planting relocated from ch 12-13 — see annotations)",
+          "start": 14,
+          "end": 14
+        }
+      ],
+      "partners": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "16 (the confession only; the first cat transformation restaged from ch 12)",
+          "start": 16,
+          "end": 16,
+          "common": [
+            16
+          ]
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "12-13 (Alto's self-introduction pulled back from ch 16)",
+          "start": 12,
+          "end": 13,
+          "common": [
+            16
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 25,
+      "episode_title": "Love's Hurdle – Many Obstacles to Ichigo's Love",
+      "episode_type": "canon",
+      "sentence": "14 (the cocoon planting relocated from ch 12-13 — see annotations)",
+      "wait": "worded_entry",
+      "why": "14 (the cocoon planting relocated from ch 12-13 — see annotations)",
+      "writer": "manual",
+      "start": 14,
+      "end": 14,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "11",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 11 (TokyoPop 'Cruise Control' - Pie attacking a cruise ship) has no counterpart anywhere in the 52-episode run; no episode summary on en.wikipedia or the fandom wiki contains a ship attack. Treat it as permanently skipped."
+        },
+        {
+          "kind": "graft",
+          "chapters": "12-13",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): The anime shows Quiche planting the cocoon at the top of Tokyo Tower and states its one-month timer; in the manga the cocoon is never seen being planted — it exists off-page while the other Mews 'investigate a strange cocoon near the town's radio tower' in chs 12-13, a scene the anime deletes from ep 28's cat arc and converts into this set-up. The archaeological-site rod that becomes the Mew Aqua Rod is anime-original."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "12-17",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): A41 SETTLED REORDER (Sean 2026-08-27): the anime front-loads ch 16's Blue Knight debut (ep 17) and ch 17 (ep 18), then backfills volume 4 and the vol-3 cat arc out of order — eps 25 → 14, 26 → 15, 27 → 16 (the confession pages, first-time), 28 → 12-13 — and later ch 19 at ep 38, ch 18 at ep 40; the END sequence is non-monotone by design (…17 → 16, 18 → 17, 25 → 14, 26 → 15, 27 → 16, 28 → 13, 36 → 21, 38 → 19, 40 → 18…). Ch 11 'Cruise Control' is never adapted. The verifier REFUTED demoting eps 17/18 to restore monotonicity: 28 → 13 is a back-jump regardless."
+        }
+      ],
+      "before": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "16 (Blue Knight debut only)",
+          "start": 16,
+          "end": 16
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "17",
+          "start": 17,
+          "end": 17
+        }
+      ],
+      "after": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "15",
+          "start": 15,
+          "end": 15
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "16 (the confession only; the first cat transformation restaged from ch 12)",
+          "start": 16,
+          "end": 16
+        }
+      ],
+      "partners": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "16 (the confession only; the first cat transformation restaged from ch 12)",
+          "start": 16,
+          "end": 16,
+          "common": [
+            12
+          ]
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "12-13 (Alto's self-introduction pulled back from ch 16)",
+          "start": 12,
+          "end": 13,
+          "common": [
+            12,
+            13
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 27,
+      "episode_title": "I Love You – Aoyama-kun's Shocking Declaration",
+      "episode_type": "canon",
+      "sentence": "16 (the confession only; the first cat transformation restaged from ch 12)",
+      "wait": "worded_entry",
+      "why": "16 (the confession only; the first cat transformation restaged from ch 12)",
+      "writer": "manual",
+      "start": 16,
+      "end": 16,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "11",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 11 (TokyoPop 'Cruise Control' - Pie attacking a cruise ship) has no counterpart anywhere in the 52-episode run; no episode summary on en.wikipedia or the fandom wiki contains a ship attack. Treat it as permanently skipped."
+        },
+        {
+          "kind": "divergence",
+          "chapters": "16",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Ep 27 keeps only ch 16's opening confession and replaces the chapter's back half (Alto naming himself, the Sunday date, Quiche's attack, the Blue Knight's debut — already spent at ep 17) with an original cafe raid in which the aliens steal the now-spent Mew Aqua Rod. The manga's rain and Masaya's jacket become a handkerchief."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "12-17",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): A41 SETTLED REORDER (Sean 2026-08-27): the anime front-loads ch 16's Blue Knight debut (ep 17) and ch 17 (ep 18), then backfills volume 4 and the vol-3 cat arc out of order — eps 25 → 14, 26 → 15, 27 → 16 (the confession pages, first-time), 28 → 12-13 — and later ch 19 at ep 38, ch 18 at ep 40; the END sequence is non-monotone by design (…17 → 16, 18 → 17, 25 → 14, 26 → 15, 27 → 16, 28 → 13, 36 → 21, 38 → 19, 40 → 18…). Ch 11 'Cruise Control' is never adapted. The verifier REFUTED demoting eps 17/18 to restore monotonicity: 28 → 13 is a back-jump regardless."
+        }
+      ],
+      "before": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "14 (the cocoon planting relocated from ch 12-13 — see annotations)",
+          "start": 14,
+          "end": 14
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "15",
+          "start": 15,
+          "end": 15
+        }
+      ],
+      "after": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "12-13 (Alto's self-introduction pulled back from ch 16)",
+          "start": 12,
+          "end": 13
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "20 (Alto = Ryou reveal), 21 (Mew Project history)",
+          "start": 20,
+          "end": 21
+        }
+      ],
+      "partners": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "12-13 (Alto's self-introduction pulled back from ch 16)",
+          "start": 12,
+          "end": 13,
+          "common": [
+            12,
+            16
+          ]
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "14 (the cocoon planting relocated from ch 12-13 — see annotations)",
+          "start": 14,
+          "end": 14,
+          "common": [
+            12
+          ]
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "16 (Blue Knight debut only)",
+          "start": 16,
+          "end": 16,
+          "common": [
+            16
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 28,
+      "episode_title": "Kitty Panic! The Key to the Mystery is Her Kiss",
+      "episode_type": "canon",
+      "sentence": "12-13 (Alto's self-introduction pulled back from ch 16)",
+      "wait": "worded_entry",
+      "why": "12-13 (Alto's self-introduction pulled back from ch 16)",
+      "writer": "manual",
+      "start": 12,
+      "end": 13,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "11",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 11 (TokyoPop 'Cruise Control' - Pie attacking a cruise ship) has no counterpart anywhere in the 52-episode run; no episode summary on en.wikipedia or the fandom wiki contains a ship attack. Treat it as permanently skipped."
+        },
+        {
+          "kind": "graft",
+          "chapters": "16",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): The grey cat introduces himself as 'Alto' here; in the manga he is unnamed when he first kisses Ichigo in ch 13 and only gives his name two chapters later, in ch 16, during the Sunday-date scene the anime never animates — ep 28 pulls the naming back into the ch 12-13 arc. The anime also swaps the stolen kiss on the sleeping Masaya for an accidental kiss on his dog."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "12-17",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): A41 SETTLED REORDER (Sean 2026-08-27): the anime front-loads ch 16's Blue Knight debut (ep 17) and ch 17 (ep 18), then backfills volume 4 and the vol-3 cat arc out of order — eps 25 → 14, 26 → 15, 27 → 16 (the confession pages, first-time), 28 → 12-13 — and later ch 19 at ep 38, ch 18 at ep 40; the END sequence is non-monotone by design (…17 → 16, 18 → 17, 25 → 14, 26 → 15, 27 → 16, 28 → 13, 36 → 21, 38 → 19, 40 → 18…). Ch 11 'Cruise Control' is never adapted. The verifier REFUTED demoting eps 17/18 to restore monotonicity: 28 → 13 is a back-jump regardless."
+        }
+      ],
+      "before": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "15",
+          "start": 15,
+          "end": 15
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "16 (the confession only; the first cat transformation restaged from ch 12)",
+          "start": 16,
+          "end": 16
+        }
+      ],
+      "after": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "20 (Alto = Ryou reveal), 21 (Mew Project history)",
+          "start": 20,
+          "end": 21
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "19 (closing beats, pp 102-107: Kish carried off, 'He saw all of it', Masaya's 'I knew you were a Mew Mew'), 20 (pp 108-121: the title page, 'I'd play along' / 'I LOVE YOU' pp 118-119, 'our little secret' pp 120-121)",
+          "start": 20,
+          "end": 20
+        }
+      ],
+      "partners": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "16 (the confession only; the first cat transformation restaged from ch 12)",
+          "start": 16,
+          "end": 16,
+          "common": [
+            12,
+            16
+          ]
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "14 (the cocoon planting relocated from ch 12-13 — see annotations)",
+          "start": 14,
+          "end": 14,
+          "common": [
+            12,
+            13
+          ]
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "16 (Blue Knight debut only)",
+          "start": 16,
+          "end": 16,
+          "common": [
+            16
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 36,
+      "episode_title": "Shirogane's Past: the Secret of the Mew Mews' Birth!",
+      "episode_type": "canon",
+      "sentence": "20 (Alto = Ryou reveal), 21 (Mew Project history)",
+      "wait": "worded_entry",
+      "why": "20 (Alto = Ryou reveal)",
+      "writer": "manual",
+      "start": 20,
+      "end": 21,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "11",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 11 (TokyoPop 'Cruise Control' - Pie attacking a cruise ship) has no counterpart anywhere in the 52-episode run; no episode summary on en.wikipedia or the fandom wiki contains a ship attack. Treat it as permanently skipped."
+        }
+      ],
+      "before": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "16 (the confession only; the first cat transformation restaged from ch 12)",
+          "start": 16,
+          "end": 16
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "12-13 (Alto's self-introduction pulled back from ch 16)",
+          "start": 12,
+          "end": 13
+        }
+      ],
+      "after": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "19 (closing beats, pp 102-107: Kish carried off, 'He saw all of it', Masaya's 'I knew you were a Mew Mew'), 20 (pp 108-121: the title page, 'I'd play along' / 'I LOVE YOU' pp 118-119, 'our little secret' pp 120-121)",
+          "start": 20,
+          "end": 20
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "18 (Rescue Mission — Pudding trapped under Tokyo Dome with Tart)",
+          "start": 18,
+          "end": 18
+        }
+      ],
+      "partners": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "19 (closing beats, pp 102-107: Kish carried off, 'He saw all of it', Masaya's 'I knew you were a Mew Mew'), 20 (pp 108-121: the title page, 'I'd play along' / 'I LOVE YOU' pp 118-119, 'our little secret' pp 120-121)",
+          "start": 20,
+          "end": 20,
+          "common": [
+            20
+          ]
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "21 (the Tokyo-harbour red-tide half of the chapter - Pie's pollution chimera anima, the Mew Mews fighting the fish monsters, Lettuce going underwater and the third mew aqua; the Mew Project history half of the same chapter was animated at ep 36)",
+          "start": 21,
+          "end": 21,
+          "common": [
+            21
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 38,
+      "episode_title": "Miracle of the Holy Night – No Secrets Anymore",
+      "episode_type": "canon",
+      "sentence": "19 (closing beats, pp 102-107: Kish carried off, 'He saw all of it', Masaya's 'I knew you were a Mew Mew'), 20 (pp 108-121: the title page, 'I'd play along' / 'I LOVE YOU' pp 118-119, 'our little secret' pp 120-121)",
+      "wait": "worded_entry",
+      "why": "19 (closing beats, pp 102-107: Kish carried off, 'He saw all of it', Masaya's 'I knew you were a Mew Mew')",
+      "writer": "manual",
+      "start": 20,
+      "end": 20,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "11",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 11 (TokyoPop 'Cruise Control' - Pie attacking a cruise ship) has no counterpart anywhere in the 52-episode run; no episode summary on en.wikipedia or the fandom wiki contains a ship attack. Treat it as permanently skipped."
+        },
+        {
+          "kind": "divergence",
+          "chapters": "19",
+          "note": "research-tier batch 20 wave 4 (2026-08-28, the standing lies; verified R24, Sean ruled): The reveal is relocated wholesale: in ch 19 Masaya learns the truth because Kish attacks their lunch date and Ichigo is forced to transform in front of him; the anime moves the confession to a hospital bedside (TV Aichi's synopsis: 'Kish's attack … Ichigo hospitalised … Masaya's confession … the two promise to keep it their secret') — the beats are ch 19's and ch 20's, the staging is the anime's."
+        },
+        {
+          "kind": "partial",
+          "chapters": "19-20",
+          "note": "research-tier batch 20 wave 4 (2026-08-28, the standing lies; verified R24, Sean ruled): REPLACES the stored `partial {19}`. Ep 38 takes only the closing pages of ch 19 (pp 102-107) and only the opening scene of ch 20 (pp 108-121). Ch 19's body - the lunch date, Kish's attack and the forced mid-fight transformation, pp 76-101 - is not animated as written (see the divergence note); ch 20's remainder - Ichigo's 'that's not my only secret' cat explanation and the hug (pp 122-124), the aliens' 'Deep Blue will be awake soon' (p 125), the lunch epilogue (pp 126-127), the date with Ichigo's parents (pp 128-133) and the cat/Alto tail (pp ~134-147) - is either at ep 36 or nowhere. Neither synopsis places pp 122-127 in ep 38, so they are left uncited."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "19-20",
+          "note": "research-tier batch 20 wave 4 (2026-08-28, the standing lies; verified R24, Sean ruled): REPLACES the stored rearranged {19} (batch 19). A41 settled reorder, 'pages, not numbers': ch 20 is split across two episodes in REVERSE order — ep 36 carries its TAIL (pp ~135-147: cat-Ichigo, Tart, Alto, 'Ryou?!'; pp 128-133, the parents' date, are in no episode) and ep 38 its opening (pp 108-121), first-time; ep 38 also closes ch 19 (pp 102-107). The anchor is 20 [20]."
+        }
+      ],
+      "before": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "12-13 (Alto's self-introduction pulled back from ch 16)",
+          "start": 12,
+          "end": 13
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "20 (Alto = Ryou reveal), 21 (Mew Project history)",
+          "start": 20,
+          "end": 21
+        }
+      ],
+      "after": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "18 (Rescue Mission — Pudding trapped under Tokyo Dome with Tart)",
+          "start": 18,
+          "end": 18
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "21 (the Tokyo-harbour red-tide half of the chapter - Pie's pollution chimera anima, the Mew Mews fighting the fish monsters, Lettuce going underwater and the third mew aqua; the Mew Project history half of the same chapter was animated at ep 36)",
+          "start": 21,
+          "end": 21
+        }
+      ],
+      "partners": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "20 (Alto = Ryou reveal), 21 (Mew Project history)",
+          "start": 20,
+          "end": 21,
+          "common": [
+            20
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 40,
+      "episode_title": "Two Becoming Friends? Pudding in Imminent Danger!",
+      "episode_type": "canon",
+      "sentence": "18 (Rescue Mission — Pudding trapped under Tokyo Dome with Tart)",
+      "wait": "worded_entry",
+      "why": "18 (Rescue Mission — Pudding trapped under Tokyo Dome with Tart)",
+      "writer": "manual",
+      "start": 18,
+      "end": 18,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "11",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 11 (TokyoPop 'Cruise Control' - Pie attacking a cruise ship) has no counterpart anywhere in the 52-episode run; no episode summary on en.wikipedia or the fandom wiki contains a ship attack. Treat it as permanently skipped."
+        },
+        {
+          "kind": "partial",
+          "chapters": "18",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 18 'Rescue Mission' - Pudding trapped under the Tokyo Dome with Tart, the candy, 'Taru-taru', and the trees grown to hold the dome up. Backfill behind ep 36's ch 21, hence an annotation rather than an anchor."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "18",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): A41 settled reorder (Sean 2026-08-27): ch 18 'Rescue Mission' (Pudding under the Tokyo Dome with Tart) lands at ep 40, the last of the vol-4/5 backfills behind ep 36's ch 21 (batch 17's parked value, anchored)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "20 (Alto = Ryou reveal), 21 (Mew Project history)",
+          "start": 20,
+          "end": 21
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "19 (closing beats, pp 102-107: Kish carried off, 'He saw all of it', Masaya's 'I knew you were a Mew Mew'), 20 (pp 108-121: the title page, 'I'd play along' / 'I LOVE YOU' pp 118-119, 'our little secret' pp 120-121)",
+          "start": 20,
+          "end": 20
+        }
+      ],
+      "after": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "21 (the Tokyo-harbour red-tide half of the chapter - Pie's pollution chimera anima, the Mew Mews fighting the fish monsters, Lettuce going underwater and the third mew aqua; the Mew Project history half of the same chapter was animated at ep 36)",
+          "start": 21,
+          "end": 21
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "22",
+          "start": 22,
+          "end": 22
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 41,
+      "episode_title": "The Winds Brings Happiness – A Heartfelt Prayer",
+      "episode_type": "canon",
+      "sentence": "21 (the Tokyo-harbour red-tide half of the chapter - Pie's pollution chimera anima, the Mew Mews fighting the fish monsters, Lettuce going underwater and the third mew aqua; the Mew Project history half of the same chapter was animated at ep 36)",
+      "wait": "worded_entry",
+      "why": "21 (the Tokyo-harbour red-tide half of the chapter - Pie's pollution chimera anima, the Mew Mews fighting the fish monsters, Lettuce going underwater and the third mew aqua; the Mew Project history half of the same chapter was animated at ep 36)",
+      "writer": "manual",
+      "start": 21,
+      "end": 21,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "11",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 11 (TokyoPop 'Cruise Control' - Pie attacking a cruise ship) has no counterpart anywhere in the 52-episode run; no episode summary on en.wikipedia or the fandom wiki contains a ship attack. Treat it as permanently skipped."
+        },
+        {
+          "kind": "divergence",
+          "chapters": "21",
+          "note": "research-tier batch 20 wave 3 (2026-08-27, narrow follow-ups; verified R24, Sean ruled): The rescue is rewritten around Ryou. In the manga Lettuce simply detects the mew aqua in the polluted water and uses it to clean the sea; in the anime the boat is destroyed, Ryou is thrown in and drowning, and it is Lettuce's emotion that activates the mew aqua hanging round HIS neck - which is also what turns her legs into the porpoise fin. ja-WP states the rule difference explicitly: in the 2002 anime Lettuce fights in human form underwater and only becomes a mermaid when reacting to mew aqua, where the manga and Nyu let her transform at will."
+        },
+        {
+          "kind": "partial",
+          "chapters": "21",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): The red-tide / Tokyo Bay pollution half of ch 21, with Lettuce's porpoise fin activating to save Ryou. Ch 21 was already reached at ep 36, so this adds no position. ja.wikipedia does not flag ep 41 as manga-based even though our row types it canon."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "21",
+          "note": "research-tier batch 20 wave 3 (2026-08-27, narrow follow-ups; verified R24, Sean ruled): A41 settled reorder, 'pages, not numbers': chapter 21 is split across two widely separated episodes. Ep 36 took its opening half (Keiichiro's account of the Mew Project and Ryou's self-experiment, ch 21 pp 5-12) as the payoff of the Alto = Ryou reveal; ep 41 takes its second half (Pie's Tokyo-harbour red tide and Lettuce's undersea mew aqua, pp 22-38) five episodes later, after the vol-4/5 backfills at eps 38 and 40. The chapter NUMBER was already an END at ep 36, but these are first-time pages, so the row anchors."
+        }
+      ],
+      "before": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "19 (closing beats, pp 102-107: Kish carried off, 'He saw all of it', Masaya's 'I knew you were a Mew Mew'), 20 (pp 108-121: the title page, 'I'd play along' / 'I LOVE YOU' pp 118-119, 'our little secret' pp 120-121)",
+          "start": 20,
+          "end": 20
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "18 (Rescue Mission — Pudding trapped under Tokyo Dome with Tart)",
+          "start": 18,
+          "end": 18
+        }
+      ],
+      "after": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "22",
+          "start": 22,
+          "end": 22
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "24",
+          "start": 24,
+          "end": 24
+        }
+      ],
+      "partners": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "20 (Alto = Ryou reveal), 21 (Mew Project history)",
+          "start": 20,
+          "end": 21,
+          "common": [
+            21
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 51,
+      "episode_title": "The Final Battle! I Believe in Your Smile",
+      "episode_type": "canon",
+      "sentence": "26",
+      "wait": "shared_chapter",
+      "why": "26, also ep 52",
+      "writer": "manual",
+      "start": 26,
+      "end": 26,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "11",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 11 (TokyoPop 'Cruise Control' - Pie attacking a cruise ship) has no counterpart anywhere in the 52-episode run; no episode summary on en.wikipedia or the fandom wiki contains a ship attack. Treat it as permanently skipped."
+        }
+      ],
+      "before": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "24",
+          "start": 24,
+          "end": 24
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "25",
+          "start": 25,
+          "end": 25
+        }
+      ],
+      "after": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "26 (tail) - 27",
+          "start": 26,
+          "end": 27
+        }
+      ],
+      "partners": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "26 (tail) - 27",
+          "start": 26,
+          "end": 27,
+          "common": [
+            26
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 52,
+      "episode_title": "For the Earth's Future, We'll Serve You ~Nyan!",
+      "episode_type": "canon",
+      "sentence": "26 (tail) - 27",
+      "wait": "uncountable_entry",
+      "why": "26 (tail) - 27 (no chapter span)",
+      "writer": "manual",
+      "start": 26,
+      "end": 27,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "11",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 11 (TokyoPop 'Cruise Control' - Pie attacking a cruise ship) has no counterpart anywhere in the 52-episode run; no episode summary on en.wikipedia or the fandom wiki contains a ship attack. Treat it as permanently skipped."
+        },
+        {
+          "kind": "divergence",
+          "chapters": "27",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ep 52 adapts ch 27 but swaps the manga's closing mock wedding and Masaya's study-abroad departure for a hook into Tokyo Mew Mew a la Mode."
+        },
+        {
+          "kind": "side_story",
+          "chapters": null,
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Sean 2026-08-25: the manga volumes include 5 bonus stories outside the 27-chapter mainline — Bonus Comic + Afterward (v3), Tokyo Black Cat Girl (v4), Petite Mew Mew (v5, v7), Sleeping Beauty of Berry Forest (v6). AniList/MangaDex count them (33/32); our chapter space and total (27) deliberately exclude them."
+        }
+      ],
+      "before": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "25",
+          "start": 25,
+          "end": 25
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "26",
+          "start": 26,
+          "end": 26
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "26",
+          "start": 26,
+          "end": 26,
+          "common": [
+            26
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

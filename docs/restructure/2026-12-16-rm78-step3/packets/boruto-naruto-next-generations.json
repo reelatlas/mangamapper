@@ -1,0 +1,517 @@
+{
+  "series_id": "boruto-naruto-next-generations",
+  "title": "Boruto: Naruto Next Generations",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 218,
+      "episode_title": "Partner",
+      "episode_type": "canon",
+      "sentence": "53-55",
+      "wait": "shared_chapter",
+      "why": "55, named in ep 287",
+      "writer": "afg",
+      "start": 53,
+      "end": 55,
+      "notes": [],
+      "before": [
+        {
+          "episode": 216,
+          "episode_type": "canon",
+          "sentence": "50, 52",
+          "start": 50,
+          "end": 52
+        },
+        {
+          "episode": 217,
+          "episode_type": "canon",
+          "sentence": "52-53",
+          "start": 52,
+          "end": 53
+        }
+      ],
+      "after": [
+        {
+          "episode": 220,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 55
+        },
+        {
+          "episode": 287,
+          "episode_type": "canon",
+          "sentence": "56 (+start of 57; ch-55 recap; ch-60 bit)",
+          "start": 56,
+          "end": 56
+        }
+      ],
+      "partners": [
+        {
+          "episode": 217,
+          "episode_type": "canon",
+          "sentence": "52-53",
+          "start": 52,
+          "end": 53,
+          "common": [
+            53
+          ]
+        },
+        {
+          "episode": 287,
+          "episode_type": "canon",
+          "sentence": "56 (+start of 57; ch-55 recap; ch-60 bit)",
+          "start": 56,
+          "end": 56,
+          "common": [
+            55
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 287,
+      "episode_title": "Claw Marks",
+      "episode_type": "canon",
+      "sentence": "56 (+start of 57; ch-55 recap; ch-60 bit)",
+      "wait": "worded_entry",
+      "why": "56 (+start of 57; ch-55 recap; ch-60 bit)",
+      "writer": "manual",
+      "start": 56,
+      "end": 56,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "56-67",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): 12 chs in 7 weekly eps; ENDs = last fully-completed chapter"
+        }
+      ],
+      "before": [
+        {
+          "episode": 218,
+          "episode_type": "canon",
+          "sentence": "53-55",
+          "start": 53,
+          "end": 55
+        },
+        {
+          "episode": 220,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 55
+        }
+      ],
+      "after": [
+        {
+          "episode": 288,
+          "episode_type": "canon",
+          "sentence": "57-58",
+          "start": 57,
+          "end": 58
+        },
+        {
+          "episode": 289,
+          "episode_type": "canon",
+          "sentence": "59-60",
+          "start": 59,
+          "end": 60
+        }
+      ],
+      "partners": [
+        {
+          "episode": 288,
+          "episode_type": "canon",
+          "sentence": "57-58",
+          "start": 57,
+          "end": 58,
+          "common": [
+            57
+          ]
+        },
+        {
+          "episode": 289,
+          "episode_type": "canon",
+          "sentence": "59-60",
+          "start": 59,
+          "end": 60,
+          "common": [
+            60
+          ]
+        },
+        {
+          "episode": 218,
+          "episode_type": "canon",
+          "sentence": "53-55",
+          "start": 53,
+          "end": 55,
+          "common": [
+            55
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 288,
+      "episode_title": "Captives",
+      "episode_type": "canon",
+      "sentence": "57-58",
+      "wait": "shared_chapter",
+      "why": "57, named in ep 287",
+      "writer": "manual",
+      "start": 57,
+      "end": 58,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "56-67",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): 12 chs in 7 weekly eps; ENDs = last fully-completed chapter"
+        }
+      ],
+      "before": [
+        {
+          "episode": 220,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 55
+        },
+        {
+          "episode": 287,
+          "episode_type": "canon",
+          "sentence": "56 (+start of 57; ch-55 recap; ch-60 bit)",
+          "start": 56,
+          "end": 56
+        }
+      ],
+      "after": [
+        {
+          "episode": 289,
+          "episode_type": "canon",
+          "sentence": "59-60",
+          "start": 59,
+          "end": 60
+        },
+        {
+          "episode": 290,
+          "episode_type": "canon",
+          "sentence": "61-63 (63 partial)",
+          "start": 61,
+          "end": 62
+        }
+      ],
+      "partners": [
+        {
+          "episode": 287,
+          "episode_type": "canon",
+          "sentence": "56 (+start of 57; ch-55 recap; ch-60 bit)",
+          "start": 56,
+          "end": 56,
+          "common": [
+            57
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 289,
+      "episode_title": "Qualification",
+      "episode_type": "canon",
+      "sentence": "59-60",
+      "wait": "shared_chapter",
+      "why": "60, named in ep 287",
+      "writer": "manual",
+      "start": 59,
+      "end": 60,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "56-67",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): 12 chs in 7 weekly eps; ENDs = last fully-completed chapter"
+        }
+      ],
+      "before": [
+        {
+          "episode": 287,
+          "episode_type": "canon",
+          "sentence": "56 (+start of 57; ch-55 recap; ch-60 bit)",
+          "start": 56,
+          "end": 56
+        },
+        {
+          "episode": 288,
+          "episode_type": "canon",
+          "sentence": "57-58",
+          "start": 57,
+          "end": 58
+        }
+      ],
+      "after": [
+        {
+          "episode": 290,
+          "episode_type": "canon",
+          "sentence": "61-63 (63 partial)",
+          "start": 61,
+          "end": 62
+        },
+        {
+          "episode": 291,
+          "episode_type": "canon",
+          "sentence": "63-65 (65 partial)",
+          "start": 63,
+          "end": 64
+        }
+      ],
+      "partners": [
+        {
+          "episode": 287,
+          "episode_type": "canon",
+          "sentence": "56 (+start of 57; ch-55 recap; ch-60 bit)",
+          "start": 56,
+          "end": 56,
+          "common": [
+            60
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 290,
+      "episode_title": "Presence",
+      "episode_type": "canon",
+      "sentence": "61-63 (63 partial)",
+      "wait": "worded_entry",
+      "why": "61-63 (63 partial)",
+      "writer": "manual",
+      "start": 61,
+      "end": 62,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "56-67",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): 12 chs in 7 weekly eps; ENDs = last fully-completed chapter"
+        }
+      ],
+      "before": [
+        {
+          "episode": 288,
+          "episode_type": "canon",
+          "sentence": "57-58",
+          "start": 57,
+          "end": 58
+        },
+        {
+          "episode": 289,
+          "episode_type": "canon",
+          "sentence": "59-60",
+          "start": 59,
+          "end": 60
+        }
+      ],
+      "after": [
+        {
+          "episode": 291,
+          "episode_type": "canon",
+          "sentence": "63-65 (65 partial)",
+          "start": 63,
+          "end": 64
+        },
+        {
+          "episode": 292,
+          "episode_type": "canon",
+          "sentence": "65-66",
+          "start": 65,
+          "end": 66
+        }
+      ],
+      "partners": [
+        {
+          "episode": 291,
+          "episode_type": "canon",
+          "sentence": "63-65 (65 partial)",
+          "start": 63,
+          "end": 64,
+          "common": [
+            63
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 291,
+      "episode_title": "Control",
+      "episode_type": "canon",
+      "sentence": "63-65 (65 partial)",
+      "wait": "worded_entry",
+      "why": "63-65 (65 partial)",
+      "writer": "manual",
+      "start": 63,
+      "end": 64,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "56-67",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): 12 chs in 7 weekly eps; ENDs = last fully-completed chapter"
+        }
+      ],
+      "before": [
+        {
+          "episode": 289,
+          "episode_type": "canon",
+          "sentence": "59-60",
+          "start": 59,
+          "end": 60
+        },
+        {
+          "episode": 290,
+          "episode_type": "canon",
+          "sentence": "61-63 (63 partial)",
+          "start": 61,
+          "end": 62
+        }
+      ],
+      "after": [
+        {
+          "episode": 292,
+          "episode_type": "canon",
+          "sentence": "65-66",
+          "start": 65,
+          "end": 66
+        },
+        {
+          "episode": 293,
+          "episode_type": "canon",
+          "sentence": "67 (+grafted scenes from 68, 70)",
+          "start": 67,
+          "end": 67
+        }
+      ],
+      "partners": [
+        {
+          "episode": 290,
+          "episode_type": "canon",
+          "sentence": "61-63 (63 partial)",
+          "start": 61,
+          "end": 62,
+          "common": [
+            63
+          ]
+        },
+        {
+          "episode": 292,
+          "episode_type": "canon",
+          "sentence": "65-66",
+          "start": 65,
+          "end": 66,
+          "common": [
+            65
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 292,
+      "episode_title": "Hunger",
+      "episode_type": "canon",
+      "sentence": "65-66",
+      "wait": "shared_chapter",
+      "why": "65, also ep 291",
+      "writer": "manual",
+      "start": 65,
+      "end": 66,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "56-67",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): 12 chs in 7 weekly eps; ENDs = last fully-completed chapter"
+        }
+      ],
+      "before": [
+        {
+          "episode": 290,
+          "episode_type": "canon",
+          "sentence": "61-63 (63 partial)",
+          "start": 61,
+          "end": 62
+        },
+        {
+          "episode": 291,
+          "episode_type": "canon",
+          "sentence": "63-65 (65 partial)",
+          "start": 63,
+          "end": 64
+        }
+      ],
+      "after": [
+        {
+          "episode": 293,
+          "episode_type": "canon",
+          "sentence": "67 (+grafted scenes from 68, 70)",
+          "start": 67,
+          "end": 67
+        }
+      ],
+      "partners": [
+        {
+          "episode": 291,
+          "episode_type": "canon",
+          "sentence": "63-65 (65 partial)",
+          "start": 63,
+          "end": 64,
+          "common": [
+            65
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 293,
+      "episode_title": "Farewell",
+      "episode_type": "canon",
+      "sentence": "67 (+grafted scenes from 68, 70)",
+      "wait": "worded_entry",
+      "why": "67 (+grafted scenes from 68, 70)",
+      "writer": "manual",
+      "start": 67,
+      "end": 67,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "68, 70",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): v18 Omnipotence scenes grafted forward; re-adapted in Part 2"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "56-67",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): 12 chs in 7 weekly eps; ENDs = last fully-completed chapter"
+        }
+      ],
+      "before": [
+        {
+          "episode": 291,
+          "episode_type": "canon",
+          "sentence": "63-65 (65 partial)",
+          "start": 63,
+          "end": 64
+        },
+        {
+          "episode": 292,
+          "episode_type": "canon",
+          "sentence": "65-66",
+          "start": 65,
+          "end": 66
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

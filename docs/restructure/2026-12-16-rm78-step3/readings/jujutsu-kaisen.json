@@ -1,0 +1,749 @@
+{
+ "series_id": "jujutsu-kaisen",
+ "lists": [
+  {
+   "episode": 30,
+   "sentence": "64, 79 (p.8-21), 80 (p.1-13)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 64,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "grafts the skipped S1-era ch 64",
+     "read_from": "64"
+    },
+    {
+     "chapter": 79,
+     "extent": "partially_adapted",
+     "pages_from": 8,
+     "pages_to": 21,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "79 (p.8-21)"
+    },
+    {
+     "chapter": 80,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 13,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "80 (p.1-13)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "64 lies outside the stored START 79 to END 80 and the note calls it a graft, so moved_scene. Ep 31 '80-83' takes the rest of 80."
+  },
+  {
+   "episode": 31,
+   "sentence": "80-83",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 80,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "80-83"
+    },
+    {
+     "chapter": 81,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "80-83"
+    },
+    {
+     "chapter": 82,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "80-83"
+    },
+    {
+     "chapter": 83,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "80-83"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 30 '64, 79 (p.8-21), 80 (p.1-13)' gives its share of 80 as pages 1-13 (not a scrap), so 80 is split here. Ep 32 '83-88' shares 83 bare."
+  },
+  {
+   "episode": 33,
+   "sentence": "85, 88-91",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 85,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "85"
+    },
+    {
+     "chapter": 88,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "88-91"
+    },
+    {
+     "chapter": 89,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "88-91"
+    },
+    {
+     "chapter": 90,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "88-91"
+    },
+    {
+     "chapter": 91,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "88-91"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "85 lies outside the stored START 88 to END 91; bare, so it stays whole (the list jumps). Ep 34 takes only '90 (p.21 tail)', a scrap, so 90 stays whole here."
+  },
+  {
+   "episode": 34,
+   "sentence": "90 (p.21 tail), 91-93",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 90,
+     "extent": "partially_adapted",
+     "pages_from": 21,
+     "pages_to": 21,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "90 (p.21 tail)"
+    },
+    {
+     "chapter": 91,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "91-93"
+    },
+    {
+     "chapter": 92,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "91-93"
+    },
+    {
+     "chapter": 93,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "91-93"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "90 just before stored START 91; it carries a page number so partial, not a scrap row. Ep 33 (85, 88-91) names 90 and 91 bare: overlap only."
+  },
+  {
+   "episode": 36,
+   "sentence": "98-99, 100 (p.2-17), 101 (p.1-13)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 98,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "98-99"
+    },
+    {
+     "chapter": 99,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "98-99"
+    },
+    {
+     "chapter": 100,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 17,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "100 (p.2-17)"
+    },
+    {
+     "chapter": 101,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 13,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "101 (p.1-13)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 37 takes 100 (p.17-21) and 101 (p.9-19); the page ranges overlap at 100 p.17 and 101 p.9-13, left as written."
+  },
+  {
+   "episode": 37,
+   "sentence": "100 (p.17-21), 101 (p.9-19), 102 (p.2-4), 103-105, 106 (p.1-7)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 100,
+     "extent": "partially_adapted",
+     "pages_from": 17,
+     "pages_to": 21,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "100 (p.17-21)"
+    },
+    {
+     "chapter": 101,
+     "extent": "partially_adapted",
+     "pages_from": 9,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "101 (p.9-19)"
+    },
+    {
+     "chapter": 102,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 4,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "102 (p.2-4)"
+    },
+    {
+     "chapter": 103,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "103-105"
+    },
+    {
+     "chapter": 104,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "103-105"
+    },
+    {
+     "chapter": 105,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "103-105"
+    },
+    {
+     "chapter": 106,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 7,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "106 (p.1-7)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Overlaps with ep 36 (100, 101) and ep 38 (102, 106), as written."
+  },
+  {
+   "episode": 38,
+   "sentence": "102 (p.5-21), 106 (p.8-19), 107, 111 (p.12-13), 108-109",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 102,
+     "extent": "partially_adapted",
+     "pages_from": 5,
+     "pages_to": 21,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "102 (p.5-21)"
+    },
+    {
+     "chapter": 106,
+     "extent": "partially_adapted",
+     "pages_from": 8,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "106 (p.8-19)"
+    },
+    {
+     "chapter": 107,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "107"
+    },
+    {
+     "chapter": 111,
+     "extent": "moved_scene",
+     "pages_from": 12,
+     "pages_to": 13,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "111 (p.12-13)"
+    },
+    {
+     "chapter": 108,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "108-109"
+    },
+    {
+     "chapter": 109,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "108-109"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "111 (p.12-13) lies outside the stored START 102 to END 109 (the note: ch 111 spliced between 107/108), so moved_scene. Ep 39 '109 (p.13-19), ...' gives its share of 109 as pages, so 109 is split here."
+  },
+  {
+   "episode": 39,
+   "sentence": "109 (p.13-19), 110, 111 (p.2-12, 14-21), 112",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 109,
+     "extent": "partially_adapted",
+     "pages_from": 13,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "109 (p.13-19)"
+    },
+    {
+     "chapter": 110,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "110"
+    },
+    {
+     "chapter": 111,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 12,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "111 (p.2-12, 14-21)"
+    },
+    {
+     "chapter": 111,
+     "extent": "partially_adapted",
+     "pages_from": 14,
+     "pages_to": 21,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "111 (p.2-12, 14-21)"
+    },
+    {
+     "chapter": 112,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "112"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 38 takes 111 (p.12-13), which overlaps p.12 here; left as written."
+  },
+  {
+   "episode": 41,
+   "sentence": "117-120",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 117,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "117-120"
+    },
+    {
+     "chapter": 118,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "117-120"
+    },
+    {
+     "chapter": 119,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "117-120"
+    },
+    {
+     "chapter": 120,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "117-120"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 42 '120 (p.7-19), 121-122' gives its share of 120 as pages (not a scrap), so 120 is split here."
+  },
+  {
+   "episode": 42,
+   "sentence": "120 (p.7-19), 121-122",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 120,
+     "extent": "partially_adapted",
+     "pages_from": 7,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "120 (p.7-19)"
+    },
+    {
+     "chapter": 121,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "121-122"
+    },
+    {
+     "chapter": 122,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "121-122"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 41 '117-120' has 120 bare, split at the boundary."
+  },
+  {
+   "episode": 44,
+   "sentence": "126, 133 (p.1-3), 127-128",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 126,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "126"
+    },
+    {
+     "chapter": 133,
+     "extent": "moved_scene",
+     "pages_from": 1,
+     "pages_to": 3,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "133 (p.1-3)"
+    },
+    {
+     "chapter": 127,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "127-128"
+    },
+    {
+     "chapter": 128,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "127-128"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "133 (p.1-3) lies outside the stored START 126 to END 128 (the note: grafts first pages of ch 133), so moved_scene. Ep 46 '133-135' has 133 bare; this is a scrap, so it stays whole there."
+  },
+  {
+   "episode": 46,
+   "sentence": "133-135",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 133,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "133-135"
+    },
+    {
+     "chapter": 134,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "133-135"
+    },
+    {
+     "chapter": 135,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "133-135"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 44 takes only 133 (p.1-3), a scrap, so 133 stays whole here."
+  }
+ ]
+}

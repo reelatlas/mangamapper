@@ -1,0 +1,155 @@
+{
+ "series_id": "beelzebub",
+ "lists": [
+  {
+   "episode": 34,
+   "sentence": "69 (the festival-opening and maid-cafe pages; ch 69's pre-match tail is ep 35's)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 69,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "69 (the festival-opening and maid-cafe pages; ch 69's pre-match tail is ep 35's)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 69 is split with ep 35 ('69-73'): pre-match tail is ep 35's."
+  },
+  {
+   "episode": 35,
+   "sentence": "69-73",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 69,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "69-73"
+    },
+    {
+     "chapter": 70,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "69-73"
+    },
+    {
+     "chapter": 71,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "69-73"
+    },
+    {
+     "chapter": 72,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "69-73"
+    },
+    {
+     "chapter": 73,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "69-73"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 69 split at the boundary; ep 34: \"69 (the festival-opening and maid-cafe pages; ch 69's pre-match tail is ep 35's)\"."
+  },
+  {
+   "episode": 58,
+   "sentence": "116-118, 123 (graft)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 116,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "116-118"
+    },
+    {
+     "chapter": 117,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "116-118"
+    },
+    {
+     "chapter": 118,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "116-118"
+    },
+    {
+     "chapter": 123,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "123 (graft)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "123 is a graft outside stored 116-118."
+  }
+ ]
+}

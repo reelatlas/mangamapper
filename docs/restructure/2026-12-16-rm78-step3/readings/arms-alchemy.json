@@ -1,0 +1,122 @@
+{
+ "series_id": "arms-alchemy",
+ "lists": [
+  {
+   "episode": 23,
+   "sentence": "79 (plus intercut opening material from ch 80 'Finale')",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 79,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "79"
+    },
+    {
+     "chapter": 80,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "intercut opening material",
+     "read_from": "intercut opening material from ch 80 'Finale'"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "80 is just after END 79 and ep 24 carries the bulk (80 whole), so read as the boundary part, not a moved scene; the note calls it a graft."
+  },
+  {
+   "episode": 24,
+   "sentence": "80 ('Buso Renkin Finale')",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 80,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "80 ('Buso Renkin Finale')"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 23 takes only intercut opening material of ch 80; a scrap elsewhere changes nothing here."
+  },
+  {
+   "episode": 25,
+   "sentence": "81 ('Buso Renkin Period', first half)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 81,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "first half",
+     "read_from": "81 ('Buso Renkin Period', first half)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 26: \"81 ('Period', second half)\"."
+  },
+  {
+   "episode": 26,
+   "sentence": "81 ('Period', second half), 83 ('After'); ch 82 = the unrelated 'Embalming' one-shot, NOT adapted",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 81,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "second half",
+     "read_from": "81 ('Period', second half)"
+    },
+    {
+     "chapter": 83,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "83 ('After')"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 82,
+     "why": "ch 82 = the unrelated 'Embalming' one-shot, NOT adapted"
+    }
+   ],
+   "question": null,
+   "remark": "Note on ep 26 says ch 83 is condensed into the closing montage; the sentence gives no such word, so whole."
+  }
+ ]
+}

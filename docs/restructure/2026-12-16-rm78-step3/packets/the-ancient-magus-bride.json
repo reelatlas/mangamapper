@@ -1,0 +1,1460 @@
+{
+  "series_id": "the-ancient-magus-bride",
+  "title": "The Ancient Magus' Bride",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 22,
+      "episode_title": "As you sow, so shall you reap.",
+      "episode_type": "canon",
+      "sentence": "41 (part: the Chise/Joseph hideout thread — the left-eye exchange and the dream's start; ch 41's Elias/Titania/Marielle thread is held back to ep 23), 42, 43 (part: Chise confronts her mother's memory, accepts the curse fragment, wakes and turns Joseph's own spell on him)",
+      "wait": "worded_entry",
+      "why": "41 (part: the Chise/Joseph hideout thread — the left-eye exchange and the dream's start; ch 41's Elias/Titania/Marielle thread is held back to ep 23)",
+      "writer": "manual",
+      "start": 41,
+      "end": 43,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "41-44",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): refined zone facts: chs 41 and 43 are each split by narrative thread (not by pages-in-order) across eps 22/23 — ep 22 = 41's Chise/Joseph half + 42 + 43's first half; ep 23 = 41's Elias/Titania/Marielle half (relocated below ep 22's end), 43's tail (Joseph/Cartaphilus backstory), then into 44. Ch 42 wholly in ep 22. Both fandom reverse maps and programming-cafe list 41 and 43 under both episodes."
+        }
+      ],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "18-20",
+          "start": 18,
+          "end": 20
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "30-32",
+          "start": 30,
+          "end": 32
+        }
+      ],
+      "after": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "41 (the Elias/Titania/Marielle thread, relocated: Spriggan pins Elias, Titania/Oberon lend aid, the tracking spell across England, Phyllis and Marielle), 43 (rest: Chise's counter-spell reveals Joseph's gravedigger past and his merge with Cartaphilus), 44 (part: Joseph wakes and attacks, the allies' chimera battle, the chase until Chise corners him)",
+          "start": 41,
+          "end": 44
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "44-45",
+          "start": 44,
+          "end": 45
+        }
+      ],
+      "partners": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "41 (the Elias/Titania/Marielle thread, relocated: Spriggan pins Elias, Titania/Oberon lend aid, the tracking spell across England, Phyllis and Marielle), 43 (rest: Chise's counter-spell reveals Joseph's gravedigger past and his merge with Cartaphilus), 44 (part: Joseph wakes and attacks, the allies' chimera battle, the chase until Chise corners him)",
+          "start": 41,
+          "end": 44,
+          "common": [
+            41,
+            43
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 23,
+      "episode_title": "Nothing to seek, nothing to find.",
+      "episode_type": "canon",
+      "sentence": "41 (the Elias/Titania/Marielle thread, relocated: Spriggan pins Elias, Titania/Oberon lend aid, the tracking spell across England, Phyllis and Marielle), 43 (rest: Chise's counter-spell reveals Joseph's gravedigger past and his merge with Cartaphilus), 44 (part: Joseph wakes and attacks, the allies' chimera battle, the chase until Chise corners him)",
+      "wait": "worded_entry",
+      "why": "41 (the Elias/Titania/Marielle thread, relocated: Spriggan pins Elias, Titania/Oberon lend aid, the tracking spell across England, Phyllis and Marielle)",
+      "writer": "manual",
+      "start": 41,
+      "end": 44,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "44-45",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): anime overtook serialization; execution differs"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "41-44",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): refined zone facts: chs 41 and 43 are each split by narrative thread (not by pages-in-order) across eps 22/23 — ep 22 = 41's Chise/Joseph half + 42 + 43's first half; ep 23 = 41's Elias/Titania/Marielle half (relocated below ep 22's end), 43's tail (Joseph/Cartaphilus backstory), then into 44. Ch 42 wholly in ep 22. Both fandom reverse maps and programming-cafe list 41 and 43 under both episodes."
+        }
+      ],
+      "before": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "30-32",
+          "start": 30,
+          "end": 32
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "41 (part: the Chise/Joseph hideout thread — the left-eye exchange and the dream's start; ch 41's Elias/Titania/Marielle thread is held back to ep 23), 42, 43 (part: Chise confronts her mother's memory, accepts the curse fragment, wakes and turns Joseph's own spell on him)",
+          "start": 41,
+          "end": 43
+        }
+      ],
+      "after": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "44-45",
+          "start": 44,
+          "end": 45
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "46-47, 48 (Alexandra examination scene pulled forward)",
+          "start": 46,
+          "end": 47
+        }
+      ],
+      "partners": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "41 (part: the Chise/Joseph hideout thread — the left-eye exchange and the dream's start; ch 41's Elias/Titania/Marielle thread is held back to ep 23), 42, 43 (part: Chise confronts her mother's memory, accepts the curse fragment, wakes and turns Joseph's own spell on him)",
+          "start": 41,
+          "end": 43,
+          "common": [
+            41,
+            43
+          ]
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "44-45",
+          "start": 44,
+          "end": 45,
+          "common": [
+            44
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "Live and let live.",
+      "episode_type": "canon",
+      "sentence": "44-45",
+      "wait": "shared_chapter",
+      "why": "44, also ep 23",
+      "writer": "manual",
+      "start": 44,
+      "end": 45,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "44-45",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): anime overtook serialization; execution differs"
+        }
+      ],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "41 (part: the Chise/Joseph hideout thread — the left-eye exchange and the dream's start; ch 41's Elias/Titania/Marielle thread is held back to ep 23), 42, 43 (part: Chise confronts her mother's memory, accepts the curse fragment, wakes and turns Joseph's own spell on him)",
+          "start": 41,
+          "end": 43
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "41 (the Elias/Titania/Marielle thread, relocated: Spriggan pins Elias, Titania/Oberon lend aid, the tracking spell across England, Phyllis and Marielle), 43 (rest: Chise's counter-spell reveals Joseph's gravedigger past and his merge with Cartaphilus), 44 (part: Joseph wakes and attacks, the allies' chimera battle, the chase until Chise corners him)",
+          "start": 41,
+          "end": 44
+        }
+      ],
+      "after": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "46-47, 48 (Alexandra examination scene pulled forward)",
+          "start": 46,
+          "end": 47
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "47 (tail: Alice's Will o' the Wisp contract, Narcisse's first class), 48",
+          "start": 47,
+          "end": 48
+        }
+      ],
+      "partners": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "41 (the Elias/Titania/Marielle thread, relocated: Spriggan pins Elias, Titania/Oberon lend aid, the tracking spell across England, Phyllis and Marielle), 43 (rest: Chise's counter-spell reveals Joseph's gravedigger past and his merge with Cartaphilus), 44 (part: Joseph wakes and attacks, the allies' chimera battle, the chase until Chise corners him)",
+          "start": 41,
+          "end": 44,
+          "common": [
+            44
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 25,
+      "episode_title": "Live and let live. II",
+      "episode_type": "canon",
+      "sentence": "46-47, 48 (Alexandra examination scene pulled forward)",
+      "wait": "worded_entry",
+      "why": "48 (Alexandra examination scene pulled forward)",
+      "writer": "manual",
+      "start": 46,
+      "end": 47,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "47-48",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 25 pulls ch 48's Alexandra examination scene forward and ends on ch 47's Philomela faint; ch 47's Alice-contract/Narcisse-class scene is held back to open ep 26 (Kvasir ep 1-2; programming-cafe reverse table 47 -> S2E1+S2E2, 48 -> S2E1)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "41 (the Elias/Titania/Marielle thread, relocated: Spriggan pins Elias, Titania/Oberon lend aid, the tracking spell across England, Phyllis and Marielle), 43 (rest: Chise's counter-spell reveals Joseph's gravedigger past and his merge with Cartaphilus), 44 (part: Joseph wakes and attacks, the allies' chimera battle, the chase until Chise corners him)",
+          "start": 41,
+          "end": 44
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "44-45",
+          "start": 44,
+          "end": 45
+        }
+      ],
+      "after": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "47 (tail: Alice's Will o' the Wisp contract, Narcisse's first class), 48",
+          "start": 47,
+          "end": 48
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "48 (repeated closing line only), 49, 50 (part: Chise's week at home, the fog)",
+          "start": 49,
+          "end": 50
+        }
+      ],
+      "partners": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "47 (tail: Alice's Will o' the Wisp contract, Narcisse's first class), 48",
+          "start": 47,
+          "end": 48,
+          "common": [
+            47,
+            48
+          ]
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "48 (repeated closing line only), 49, 50 (part: Chise's week at home, the fog)",
+          "start": 49,
+          "end": 50,
+          "common": [
+            48
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 26,
+      "episode_title": "Birds of a feather flock together. I",
+      "episode_type": "canon",
+      "sentence": "47 (tail: Alice's Will o' the Wisp contract, Narcisse's first class), 48",
+      "wait": "worded_entry",
+      "why": "47 (tail: Alice's Will o' the Wisp contract, Narcisse's first class)",
+      "writer": "manual",
+      "start": 47,
+      "end": 48,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "47-48",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 25 pulls ch 48's Alexandra examination scene forward and ends on ch 47's Philomela faint; ch 47's Alice-contract/Narcisse-class scene is held back to open ep 26 (Kvasir ep 1-2; programming-cafe reverse table 47 -> S2E1+S2E2, 48 -> S2E1)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "44-45",
+          "start": 44,
+          "end": 45
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "46-47, 48 (Alexandra examination scene pulled forward)",
+          "start": 46,
+          "end": 47
+        }
+      ],
+      "after": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "48 (repeated closing line only), 49, 50 (part: Chise's week at home, the fog)",
+          "start": 49,
+          "end": 50
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "50 (tail), 51-53",
+          "start": 51,
+          "end": 53
+        }
+      ],
+      "partners": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "46-47, 48 (Alexandra examination scene pulled forward)",
+          "start": 46,
+          "end": 47,
+          "common": [
+            47,
+            48
+          ]
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "48 (repeated closing line only), 49, 50 (part: Chise's week at home, the fog)",
+          "start": 49,
+          "end": 50,
+          "common": [
+            48
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 27,
+      "episode_title": "Birds of a feather flock together. II",
+      "episode_type": "canon",
+      "sentence": "48 (repeated closing line only), 49, 50 (part: Chise's week at home, the fog)",
+      "wait": "worded_entry",
+      "why": "48 (repeated closing line only)",
+      "writer": "manual",
+      "start": 49,
+      "end": 50,
+      "notes": [],
+      "before": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "46-47, 48 (Alexandra examination scene pulled forward)",
+          "start": 46,
+          "end": 47
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "47 (tail: Alice's Will o' the Wisp contract, Narcisse's first class), 48",
+          "start": 47,
+          "end": 48
+        }
+      ],
+      "after": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "50 (tail), 51-53",
+          "start": 51,
+          "end": 53
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "54-55, 56 (part: the pact to keep Zoe's secret)",
+          "start": 54,
+          "end": 56
+        }
+      ],
+      "partners": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "47 (tail: Alice's Will o' the Wisp contract, Narcisse's first class), 48",
+          "start": 47,
+          "end": 48,
+          "common": [
+            48
+          ]
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "50 (tail), 51-53",
+          "start": 51,
+          "end": 53,
+          "common": [
+            50
+          ]
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "46-47, 48 (Alexandra examination scene pulled forward)",
+          "start": 46,
+          "end": 47,
+          "common": [
+            48
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 28,
+      "episode_title": "The cowl does not make the monk.",
+      "episode_type": "canon",
+      "sentence": "50 (tail), 51-53",
+      "wait": "worded_entry",
+      "why": "50 (tail)",
+      "writer": "manual",
+      "start": 51,
+      "end": 53,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "50-52",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): 'Cowl' arc compressed into one episode; the church-auditor thread (Simon/Gabriella/Alonza) and the Stella/Ashen Eye contract are omitted (fandom Differences-from-Manga note; Kvasir ep 4)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "47 (tail: Alice's Will o' the Wisp contract, Narcisse's first class), 48",
+          "start": 47,
+          "end": 48
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "48 (repeated closing line only), 49, 50 (part: Chise's week at home, the fog)",
+          "start": 49,
+          "end": 50
+        }
+      ],
+      "after": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "54-55, 56 (part: the pact to keep Zoe's secret)",
+          "start": 54,
+          "end": 56
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "54 (Elias-Renfred conversation about Alice, relocated), 56 (rest), 57",
+          "start": 56,
+          "end": 57
+        }
+      ],
+      "partners": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "48 (repeated closing line only), 49, 50 (part: Chise's week at home, the fog)",
+          "start": 49,
+          "end": 50,
+          "common": [
+            50
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 29,
+      "episode_title": "First impressions are the most lasting.",
+      "episode_type": "canon",
+      "sentence": "54-55, 56 (part: the pact to keep Zoe's secret)",
+      "wait": "worded_entry",
+      "why": "56 (part: the pact to keep Zoe's secret)",
+      "writer": "manual",
+      "start": 54,
+      "end": 56,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "54-57",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): interleaved manga threads split by episode: ep 29 takes the Lucy/Zoe thread (54-55, opening of 56), ep 30 takes the Alice/Renfred thread incl. ch 54's Elias-Renfred conversation (Kvasir ep 5-6; programming-cafe lists ch 54 under both S2E5 and S2E6)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "48 (repeated closing line only), 49, 50 (part: Chise's week at home, the fog)",
+          "start": 49,
+          "end": 50
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "50 (tail), 51-53",
+          "start": 51,
+          "end": 53
+        }
+      ],
+      "after": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "54 (Elias-Renfred conversation about Alice, relocated), 56 (rest), 57",
+          "start": 56,
+          "end": 57
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "58-59, 60 (part: the bushcraft trip begins)",
+          "start": 58,
+          "end": 60
+        }
+      ],
+      "partners": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "54 (Elias-Renfred conversation about Alice, relocated), 56 (rest), 57",
+          "start": 56,
+          "end": 57,
+          "common": [
+            54,
+            56
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 30,
+      "episode_title": "Better bend than break.",
+      "episode_type": "canon",
+      "sentence": "54 (Elias-Renfred conversation about Alice, relocated), 56 (rest), 57",
+      "wait": "worded_entry",
+      "why": "54 (Elias-Renfred conversation about Alice, relocated)",
+      "writer": "manual",
+      "start": 56,
+      "end": 57,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "54-57",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): interleaved manga threads split by episode: ep 29 takes the Lucy/Zoe thread (54-55, opening of 56), ep 30 takes the Alice/Renfred thread incl. ch 54's Elias-Renfred conversation (Kvasir ep 5-6; programming-cafe lists ch 54 under both S2E5 and S2E6)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "50 (tail), 51-53",
+          "start": 51,
+          "end": 53
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "54-55, 56 (part: the pact to keep Zoe's secret)",
+          "start": 54,
+          "end": 56
+        }
+      ],
+      "after": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "58-59, 60 (part: the bushcraft trip begins)",
+          "start": 58,
+          "end": 60
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "60 (rest: Lucy attacked), 61",
+          "start": 60,
+          "end": 61
+        }
+      ],
+      "partners": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "54-55, 56 (part: the pact to keep Zoe's secret)",
+          "start": 54,
+          "end": 56,
+          "common": [
+            54,
+            56
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 31,
+      "episode_title": "Slow and sure. I",
+      "episode_type": "canon",
+      "sentence": "58-59, 60 (part: the bushcraft trip begins)",
+      "wait": "worded_entry",
+      "why": "60 (part: the bushcraft trip begins)",
+      "writer": "manual",
+      "start": 58,
+      "end": 60,
+      "notes": [],
+      "before": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "54-55, 56 (part: the pact to keep Zoe's secret)",
+          "start": 54,
+          "end": 56
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "54 (Elias-Renfred conversation about Alice, relocated), 56 (rest), 57",
+          "start": 56,
+          "end": 57
+        }
+      ],
+      "after": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "60 (rest: Lucy attacked), 61",
+          "start": 60,
+          "end": 61
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "62-63",
+          "start": 62,
+          "end": 63
+        }
+      ],
+      "partners": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "60 (rest: Lucy attacked), 61",
+          "start": 60,
+          "end": 61,
+          "common": [
+            60
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 32,
+      "episode_title": "Slow and sure. II",
+      "episode_type": "canon",
+      "sentence": "60 (rest: Lucy attacked), 61",
+      "wait": "worded_entry",
+      "why": "60 (rest: Lucy attacked)",
+      "writer": "manual",
+      "start": 60,
+      "end": 61,
+      "notes": [],
+      "before": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "54 (Elias-Renfred conversation about Alice, relocated), 56 (rest), 57",
+          "start": 56,
+          "end": 57
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "58-59, 60 (part: the bushcraft trip begins)",
+          "start": 58,
+          "end": 60
+        }
+      ],
+      "after": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "62-63",
+          "start": 62,
+          "end": 63
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "64-65",
+          "start": 64,
+          "end": 65
+        }
+      ],
+      "partners": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "58-59, 60 (part: the bushcraft trip begins)",
+          "start": 58,
+          "end": 60,
+          "common": [
+            60
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 35,
+      "episode_title": "A small leak will sink a great ship. I",
+      "episode_type": "canon",
+      "sentence": "66-67, 68 (part: Tower of Remnants)",
+      "wait": "worded_entry",
+      "why": "68 (part: Tower of Remnants)",
+      "writer": "manual",
+      "start": 66,
+      "end": 68,
+      "notes": [],
+      "before": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "62-63",
+          "start": 62,
+          "end": 63
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "64-65",
+          "start": 64,
+          "end": 65
+        }
+      ],
+      "after": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "68 (rest), 69, 70 (part)",
+          "start": 68,
+          "end": 70
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "70 (rest), 71",
+          "start": 70,
+          "end": 71
+        }
+      ],
+      "partners": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "68 (rest), 69, 70 (part)",
+          "start": 68,
+          "end": 70,
+          "common": [
+            68
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 36,
+      "episode_title": "A small leak will sink a great ship. II",
+      "episode_type": "canon",
+      "sentence": "68 (rest), 69, 70 (part)",
+      "wait": "worded_entry",
+      "why": "68 (rest)",
+      "writer": "manual",
+      "start": 68,
+      "end": 70,
+      "notes": [],
+      "before": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "64-65",
+          "start": 64,
+          "end": 65
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "66-67, 68 (part: Tower of Remnants)",
+          "start": 66,
+          "end": 68
+        }
+      ],
+      "after": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "70 (rest), 71",
+          "start": 70,
+          "end": 71
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "72-73",
+          "start": 72,
+          "end": 73
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "66-67, 68 (part: Tower of Remnants)",
+          "start": 66,
+          "end": 68,
+          "common": [
+            68
+          ]
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "70 (rest), 71",
+          "start": 70,
+          "end": 71,
+          "common": [
+            70
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 37,
+      "episode_title": "Nothing venture, nothing have. I",
+      "episode_type": "canon",
+      "sentence": "70 (rest), 71",
+      "wait": "worded_entry",
+      "why": "70 (rest)",
+      "writer": "manual",
+      "start": 70,
+      "end": 71,
+      "notes": [],
+      "before": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "66-67, 68 (part: Tower of Remnants)",
+          "start": 66,
+          "end": 68
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "68 (rest), 69, 70 (part)",
+          "start": 68,
+          "end": 70
+        }
+      ],
+      "after": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "72-73",
+          "start": 72,
+          "end": 73
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "74, 75 (part)",
+          "start": 74,
+          "end": 75
+        }
+      ],
+      "partners": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "68 (rest), 69, 70 (part)",
+          "start": 68,
+          "end": 70,
+          "common": [
+            70
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 39,
+      "episode_title": "Needs must when the devil drives. I",
+      "episode_type": "canon",
+      "sentence": "74, 75 (part)",
+      "wait": "worded_entry",
+      "why": "75 (part)",
+      "writer": "manual",
+      "start": 74,
+      "end": 75,
+      "notes": [],
+      "before": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "70 (rest), 71",
+          "start": 70,
+          "end": 71
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "72-73",
+          "start": 72,
+          "end": 73
+        }
+      ],
+      "after": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "75 (rest), 76",
+          "start": 75,
+          "end": 76
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "77-78, 79 (part)",
+          "start": 77,
+          "end": 79
+        }
+      ],
+      "partners": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "75 (rest), 76",
+          "start": 75,
+          "end": 76,
+          "common": [
+            75
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 40,
+      "episode_title": "Needs must when the devil drives. II",
+      "episode_type": "canon",
+      "sentence": "75 (rest), 76",
+      "wait": "worded_entry",
+      "why": "75 (rest)",
+      "writer": "manual",
+      "start": 75,
+      "end": 76,
+      "notes": [],
+      "before": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "72-73",
+          "start": 72,
+          "end": 73
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "74, 75 (part)",
+          "start": 74,
+          "end": 75
+        }
+      ],
+      "after": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "77-78, 79 (part)",
+          "start": 77,
+          "end": 79
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "79 (rest), 80",
+          "start": 80,
+          "end": 80
+        }
+      ],
+      "partners": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "74, 75 (part)",
+          "start": 74,
+          "end": 75,
+          "common": [
+            75
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 41,
+      "episode_title": "Gather ye rosebuds while ye may.",
+      "episode_type": "canon",
+      "sentence": "77-78, 79 (part)",
+      "wait": "worded_entry",
+      "why": "79 (part)",
+      "writer": "manual",
+      "start": 77,
+      "end": 79,
+      "notes": [],
+      "before": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "74, 75 (part)",
+          "start": 74,
+          "end": 75
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "75 (rest), 76",
+          "start": 75,
+          "end": 76
+        }
+      ],
+      "after": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "79 (rest), 80",
+          "start": 80,
+          "end": 80
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "81-82, 83 (part), 84 (part)",
+          "start": 81,
+          "end": 84
+        }
+      ],
+      "partners": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "79 (rest), 80",
+          "start": 80,
+          "end": 80,
+          "common": [
+            79
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 42,
+      "episode_title": "Coming events cast their shadows before.",
+      "episode_type": "canon",
+      "sentence": "79 (rest), 80",
+      "wait": "worded_entry",
+      "why": "79 (rest)",
+      "writer": "manual",
+      "start": 80,
+      "end": 80,
+      "notes": [],
+      "before": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "75 (rest), 76",
+          "start": 75,
+          "end": 76
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "77-78, 79 (part)",
+          "start": 77,
+          "end": 79
+        }
+      ],
+      "after": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "81-82, 83 (part), 84 (part)",
+          "start": 81,
+          "end": 84
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "83, 84 (rest)",
+          "start": 83,
+          "end": 84
+        }
+      ],
+      "partners": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "77-78, 79 (part)",
+          "start": 77,
+          "end": 79,
+          "common": [
+            79
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 43,
+      "episode_title": "Man's extremity is God's opportunity.",
+      "episode_type": "canon",
+      "sentence": "81-82, 83 (part), 84 (part)",
+      "wait": "worded_entry",
+      "why": "83 (part)",
+      "writer": "manual",
+      "start": 81,
+      "end": 84,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "83-84",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 43 skips most of ch 83 and runs into ch 84; ep 44 then adapts ch 83 (Alcyone/Philomela's childhood) before finishing 84 (Kvasir ep 19-20; programming-cafe puts 83 and 84 in both S2E19 and S2E20)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "77-78, 79 (part)",
+          "start": 77,
+          "end": 79
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "79 (rest), 80",
+          "start": 80,
+          "end": 80
+        }
+      ],
+      "after": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "83, 84 (rest)",
+          "start": 83,
+          "end": 84
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "85-86, 87 (part)",
+          "start": 85,
+          "end": 87
+        }
+      ],
+      "partners": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "83, 84 (rest)",
+          "start": 83,
+          "end": 84,
+          "common": [
+            83,
+            84
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 44,
+      "episode_title": "Even a worm will turn.",
+      "episode_type": "canon",
+      "sentence": "83, 84 (rest)",
+      "wait": "worded_entry",
+      "why": "84 (rest)",
+      "writer": "manual",
+      "start": 83,
+      "end": 84,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "83-84",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 43 skips most of ch 83 and runs into ch 84; ep 44 then adapts ch 83 (Alcyone/Philomela's childhood) before finishing 84 (Kvasir ep 19-20; programming-cafe puts 83 and 84 in both S2E19 and S2E20)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "79 (rest), 80",
+          "start": 80,
+          "end": 80
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "81-82, 83 (part), 84 (part)",
+          "start": 81,
+          "end": 84
+        }
+      ],
+      "after": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "85-86, 87 (part)",
+          "start": 85,
+          "end": 87
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "87 (rest), 88",
+          "start": 87,
+          "end": 88
+        }
+      ],
+      "partners": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "81-82, 83 (part), 84 (part)",
+          "start": 81,
+          "end": 84,
+          "common": [
+            83,
+            84
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 45,
+      "episode_title": "A burnt child dreads the fire.",
+      "episode_type": "canon",
+      "sentence": "85-86, 87 (part)",
+      "wait": "worded_entry",
+      "why": "87 (part)",
+      "writer": "manual",
+      "start": 85,
+      "end": 87,
+      "notes": [],
+      "before": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "81-82, 83 (part), 84 (part)",
+          "start": 81,
+          "end": 84
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "83, 84 (rest)",
+          "start": 83,
+          "end": 84
+        }
+      ],
+      "after": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "87 (rest), 88",
+          "start": 87,
+          "end": 88
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "85 (flashback material, per fandom only), 89-91",
+          "start": 89,
+          "end": 91
+        }
+      ],
+      "partners": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "87 (rest), 88",
+          "start": 87,
+          "end": 88,
+          "common": [
+            87
+          ]
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "85 (flashback material, per fandom only), 89-91",
+          "start": 89,
+          "end": 91,
+          "common": [
+            85
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 46,
+      "episode_title": "Give a thief enough rope and he'll hang himself.",
+      "episode_type": "canon",
+      "sentence": "87 (rest), 88",
+      "wait": "worded_entry",
+      "why": "87 (rest)",
+      "writer": "manual",
+      "start": 87,
+      "end": 88,
+      "notes": [],
+      "before": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "83, 84 (rest)",
+          "start": 83,
+          "end": 84
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "85-86, 87 (part)",
+          "start": 85,
+          "end": 87
+        }
+      ],
+      "after": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "85 (flashback material, per fandom only), 89-91",
+          "start": 89,
+          "end": 91
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "92-95",
+          "start": 92,
+          "end": 95
+        }
+      ],
+      "partners": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "85-86, 87 (part)",
+          "start": 85,
+          "end": 87,
+          "common": [
+            87
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 47,
+      "episode_title": "Of two evils choose the less.",
+      "episode_type": "canon",
+      "sentence": "85 (flashback material, per fandom only), 89-91",
+      "wait": "worded_entry",
+      "why": "85 (flashback material, per fandom only)",
+      "writer": "manual",
+      "start": 89,
+      "end": 91,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "85",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): fandom infobox lists ch 85 alongside 89-91 (flashback material); single source, not corroborated by Kvasir/programming-cafe"
+        }
+      ],
+      "before": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "85-86, 87 (part)",
+          "start": 85,
+          "end": 87
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "87 (rest), 88",
+          "start": 87,
+          "end": 88
+        }
+      ],
+      "after": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "92-95",
+          "start": 92,
+          "end": 95
+        }
+      ],
+      "partners": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "85-86, 87 (part)",
+          "start": 85,
+          "end": 87,
+          "common": [
+            85
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

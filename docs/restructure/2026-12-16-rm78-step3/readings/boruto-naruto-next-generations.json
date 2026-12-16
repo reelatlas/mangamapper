@@ -1,0 +1,349 @@
+{
+ "series_id": "boruto-naruto-next-generations",
+ "lists": [
+  {
+   "episode": 218,
+   "sentence": "53-55",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 53,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "53-55"
+    },
+    {
+     "chapter": 54,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "53-55"
+    },
+    {
+     "chapter": 55,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "53-55"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 287 names a ch-55 recap (a scrap elsewhere): 55 stays whole here."
+  },
+  {
+   "episode": 287,
+   "sentence": "56 (+start of 57; ch-55 recap; ch-60 bit)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 56,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "56"
+    },
+    {
+     "chapter": 57,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "start of 57"
+    },
+    {
+     "chapter": 55,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": true,
+     "first_episode": 218,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "ch-55 recap"
+    },
+    {
+     "chapter": 60,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "ch-60 bit"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Extent of the ch-55 recap is my reading: the words say only 'recap'; I took it as a scrap. Stored END is 56; 57, 55, 60 are outside it."
+  },
+  {
+   "episode": 288,
+   "sentence": "57-58",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 57,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "57-58"
+    },
+    {
+     "chapter": 58,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "57-58"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 287 takes only 'start of 57', a scrap: 57 stays whole."
+  },
+  {
+   "episode": 289,
+   "sentence": "59-60",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 59,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "59-60"
+    },
+    {
+     "chapter": 60,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "59-60"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 287 takes a 'ch-60 bit', a scrap: 60 stays whole."
+  },
+  {
+   "episode": 290,
+   "sentence": "61-63 (63 partial)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 61,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "61-63"
+    },
+    {
+     "chapter": 62,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "61-63"
+    },
+    {
+     "chapter": 63,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "61-63 (63 partial)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 291,
+   "sentence": "63-65 (65 partial)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 63,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "63-65"
+    },
+    {
+     "chapter": 64,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "63-65"
+    },
+    {
+     "chapter": 65,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "63-65 (65 partial)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "63 is split with ep 290: '61-63 (63 partial)'."
+  },
+  {
+   "episode": 292,
+   "sentence": "65-66",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 65,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "65-66"
+    },
+    {
+     "chapter": 66,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "65-66"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "65 is split with ep 291: '63-65 (65 partial)'."
+  },
+  {
+   "episode": 293,
+   "sentence": "67 (+grafted scenes from 68, 70)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 67,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "67"
+    },
+    {
+     "chapter": 68,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "grafted scenes",
+     "read_from": "grafted scenes from 68, 70"
+    },
+    {
+     "chapter": 70,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "grafted scenes",
+     "read_from": "grafted scenes from 68, 70"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "No pages given for the grafted scenes."
+  }
+ ]
+}

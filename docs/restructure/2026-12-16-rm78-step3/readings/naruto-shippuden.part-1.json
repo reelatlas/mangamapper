@@ -1,0 +1,2389 @@
+{
+ "series_id": "naruto-shippuden",
+ "lists": [
+  {
+   "episode": 54,
+   "sentence": "311-312 (Sai's nickname study (311) and the Akatsuki talk / new-training setup (312), inside filler framing — canon from ~3:35 to 18:33 per afg)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 311,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "311-312 (Sai's nickname study (311) and the Akatsuki talk / new-training setup (312), inside filler framing — canon from ~3:35 to 18:33 per afg)"
+    },
+    {
+     "chapter": 312,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "311-312 (Sai's nickname study (311) and the Akatsuki talk / new-training setup (312), inside filler framing — canon from ~3:35 to 18:33 per afg)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 3,
+     "why": "a timecode (~3:35)"
+    },
+    {
+     "chapter": 35,
+     "why": "a timecode (~3:35)"
+    },
+    {
+     "chapter": 18,
+     "why": "a timecode (18:33)"
+    },
+    {
+     "chapter": 33,
+     "why": "a timecode (18:33)"
+    }
+   ],
+   "question": null,
+   "remark": "Ep 72 re-covers 312 ('312-314 (re-cover pass ...)'); the stored note says ch 313 is skipped here."
+  },
+  {
+   "episode": 55,
+   "sentence": "314-316 (nature-transformation lecture, litmus paper, shadow-clone training method; ch titles 315 'Special Drills!!' and 316 'Let the Training Begin!!' match the content)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 314,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "314-316 (nature-transformation lecture, litmus paper, shadow-clone training method; ch titles 315 'Special Drills!!' and 316 'Let the Training Begin!!' match the content)"
+    },
+    {
+     "chapter": 315,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "314-316 (nature-transformation lecture, litmus paper, shadow-clone training method; ch titles 315 'Special Drills!!' and 316 'Let the Training Begin!!' match the content)"
+    },
+    {
+     "chapter": 316,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "314-316 (nature-transformation lecture, litmus paper, shadow-clone training method; ch titles 315 'Special Drills!!' and 316 'Let the Training Begin!!' match the content)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 72 ('312-314 re-cover pass') and ep 73 ('314, 318 interleaved') also touch 314."
+  },
+  {
+   "episode": 56,
+   "sentence": "317-318 (cumulative-fatigue beat, Asuma's chakra-blade advice, waterfall stage begun; canon only to ~11:40, then filler-arc introduction per afg)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 317,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "317-318 (cumulative-fatigue beat, Asuma's chakra-blade advice, waterfall stage begun; canon only to ~11:40, then filler-arc introduction per afg)"
+    },
+    {
+     "chapter": 318,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "317-318 (cumulative-fatigue beat, Asuma's chakra-blade advice, waterfall stage begun; canon only to ~11:40, then filler-arc introduction per afg)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 11,
+     "why": "a timecode (~11:40)"
+    },
+    {
+     "chapter": 40,
+     "why": "a timecode (~11:40)"
+    }
+   ],
+   "question": null,
+   "remark": "Sentence hedge 'canon only to ~11:40' sizes nothing. Ep 73 and 74 also touch 318 (74: '318 tail')."
+  },
+  {
+   "episode": 72,
+   "sentence": "312-314 (re-cover pass: Asuma at Hiruzen's grave, Kakashi's report (312), Hidan and Kakuzu vs Yugito (313), start of the Akatsuki push (314)); canon ~10:20-14:25 and 18:38-end per afg",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 312,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": true,
+     "first_episode": 54,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "312-314 (re-cover pass: Asuma at Hiruzen's grave, Kakashi's report (312), Hidan and Kakuzu vs Yugito (313), start of the Akatsuki push (314)); canon ~10:20-14:25 and 18:38-end per afg"
+    },
+    {
+     "chapter": 313,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "312-314 (re-cover pass: Asuma at Hiruzen's grave, Kakashi's report (312), Hidan and Kakuzu vs Yugito (313), start of the Akatsuki push (314)); canon ~10:20-14:25 and 18:38-end per afg"
+    },
+    {
+     "chapter": 314,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": true,
+     "first_episode": 55,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "312-314 (re-cover pass: Asuma at Hiruzen's grave, Kakashi's report (312), Hidan and Kakuzu vs Yugito (313), start of the Akatsuki push (314)); canon ~10:20-14:25 and 18:38-end per afg"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 10,
+     "why": "a timecode (10:20)"
+    },
+    {
+     "chapter": 20,
+     "why": "a timecode (10:20)"
+    },
+    {
+     "chapter": 14,
+     "why": "a timecode (14:25)"
+    },
+    {
+     "chapter": 25,
+     "why": "a timecode (14:25)"
+    },
+    {
+     "chapter": 18,
+     "why": "a timecode (18:38)"
+    },
+    {
+     "chapter": 38,
+     "why": "a timecode (18:38)"
+    }
+   ],
+   "question": null,
+   "remark": "Re-cover pass: 312 first in ep 54, 314 first in ep 55 (their START/END); the stored note on ep 54 says 313 is first adapted in this ep. 314 is 'start of the Akatsuki push'. Canon timing hedge sizes nothing."
+  },
+  {
+   "episode": 73,
+   "sentence": "314, 318 (interleaved: Zetsu collects Yugito and the Fire Temple raid / Chiriku's death (314) around the waterfall stage of the training (318); the ep closes on the temple massacre)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 314,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "314"
+    },
+    {
+     "chapter": 318,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "318 (interleaved: Zetsu collects Yugito and the Fire Temple raid / Chiriku's death (314) around the waterfall stage of the training (318); the ep closes on the temple massacre)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "314 is also in ep 55 and ep 72 ('start of the Akatsuki push'); 318 in ep 56 and 74."
+  },
+  {
+   "episode": 74,
+   "sentence": "318-319 (interleaved: the Nijū Shōtai mobilised and deployed, the starry-sky resolve (319 'Driving Force'), the waterfall severed by daybreak (318 tail))",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 318,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "318-319 (interleaved: the Nijū Shōtai mobilised and deployed, the starry-sky resolve (319 'Driving Force'), the waterfall severed by daybreak (318 tail))"
+    },
+    {
+     "chapter": 319,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "318-319 (interleaved: the Nijū Shōtai mobilised and deployed, the starry-sky resolve (319 'Driving Force'), the waterfall severed by daybreak (318 tail))"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 55/56 also touch 318; the entry gives 318 only as a tail."
+  },
+  {
+   "episode": 89,
+   "sentence": "342 (continuation: Ino heals Naruto, Kakashi's finishing Chidori on Kakuzu, the return to Konoha and report to Tsunade, Shikamaru at Asuma's grave with Kurenai, the shogi game and the 'king of Konoha' conversation - ep 88 animated 342's opening pages), 346 (graft: Tsunade's ruling that the Rasenshuriken is a kinjutsu, restaged as a coroner scene and pulled forward)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 342,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "342 (continuation: Ino heals Naruto, Kakashi's finishing Chidori on Kakuzu, the return to Konoha and report to Tsunade, Shikamaru at Asuma's grave with Kurenai, the shogi game and the 'king of Konoha' conversation - ep 88 animated 342's opening pages)"
+    },
+    {
+     "chapter": 346,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "346 (graft: Tsunade's ruling that the Rasenshuriken is a kinjutsu, restaged as a coroner scene and pulled forward)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "346 is outside START 342-342 and the words say graft/pulled forward."
+  },
+  {
+   "episode": 90,
+   "sentence": "343 (Konoha thread only: Team 7 at Ramen Ichiraku, Naruto's cast arm, Sai then Kakashi trying to feed him - 343's Sasuke thread opens ep 113), 346 (Konoha thread pulled forward: Kakashi relays Tsunade's ban on the Rasenshuriken - 346's Sasuke/Suigetsu thread is in ep 115), 347 (Konoha thread pulled forward: Konohamaru's new Sexy Technique outside the shop - 347's Sasuke/Suigetsu thread is in ep 115)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 343,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "343 (Konoha thread only: Team 7 at Ramen Ichiraku, Naruto's cast arm, Sai then Kakashi trying to feed him - 343's Sasuke thread opens ep 113)"
+    },
+    {
+     "chapter": 346,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "346 (Konoha thread pulled forward: Kakashi relays Tsunade's ban on the Rasenshuriken - 346's Sasuke/Suigetsu thread is in ep 115)"
+    },
+    {
+     "chapter": 347,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "347 (Konoha thread pulled forward: Konohamaru's new Sexy Technique outside the shop - 347's Sasuke/Suigetsu thread is in ep 115)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 7,
+     "why": "a name: Team 7, not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "346 and 347 are outside START 343-343 and are 'pulled forward'; their Sasuke/Suigetsu threads are in ep 115."
+  },
+  {
+   "episode": 112,
+   "sentence": "317 (Akatsuki thread only: Deidara and Tobi arrive at the lake for the Three-Tails, Tobi flees in fright and Deidara has to intervene), 318 (Akatsuki thread only: the Three-Tails knocked out with C1 and towed to the Akatsuki base on two clay birds)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 317,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "317 (Akatsuki thread only: Deidara and Tobi arrive at the lake for the Three-Tails, Tobi flees in fright and Deidara has to intervene)"
+    },
+    {
+     "chapter": 318,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "318 (Akatsuki thread only: the Three-Tails knocked out with C1 and towed to the Akatsuki base on two clay birds)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 1,
+     "why": "a name: C1, the clay bomb, not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "Both chapters are Akatsuki thread only; ep 73/74 touch 317-318 for the training thread."
+  },
+  {
+   "episode": 113,
+   "sentence": "343 (Sasuke thread only: Orochimaru's host body starts rejecting him and he coughs blood, Kabuto leaves to fetch stronger medicine, Sasuke finishes his training and drives a Chidori Sharp Spear through the door into Orochimaru's arms — 343's Konoha thread, Team 7 at Ramen Ichiraku, was animated in ep 90), 344 (through the snake-and-hawk speech: Sasuke's 'you have nothing left to teach me' takedown, the disgust at the human experiments, Orochimaru shedding his body into the giant white snake, the snakes sliced away, Cursed Seal stage two — the chapter's last two pages, the white-snake-at-the-grave memory, pp 16-17, are ep 114's leading share)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 343,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "343 (Sasuke thread only: Orochimaru's host body starts rejecting him and he coughs blood, Kabuto leaves to fetch stronger medicine, Sasuke finishes his training and drives a Chidori Sharp Spear through the door into Orochimaru's arms — 343's Konoha thread, Team 7 at Ramen Ichiraku, was animated in ep 90)"
+    },
+    {
+     "chapter": 344,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "344 (through the snake-and-hawk speech: Sasuke's 'you have nothing left to teach me' takedown, the disgust at the human experiments, Orochimaru shedding his body into the giant white snake, the snakes sliced away, Cursed Seal stage two — the chapter's last two pages, the white-snake-at-the-grave memory, pp 16-17, are ep 114's leading share)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 7,
+     "why": "a name: Team 7, not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "344: the chapter's last two pages (pp 16-17) are ep 114's per the sentence; no pages written for this ep."
+  },
+  {
+   "episode": 114,
+   "sentence": "344 (pp 16-17 only, the leading share: Orochimaru's memory of the white snake's shed skin near his parents' grave and Hiruzen's words on fortune and rebirth — Narutopedia cites ch 344 pp 16-17; A10: a two-page lead, START 345), 345 (the dismembered snake, the paralysing evaporating blood, Orochimaru swallowing Sasuke to start the Living Corpse Reincarnation, the mental plane, Sasuke's Sharingan reversing the technique, Kabuto returning to a finished ritual; the Akatsuki/Itachi arm-severing scene is ch 345's own material, cited as such by Narutopedia), 346 (the opening third, through Sasuke walking out of the hideout: Sasuke shows Kabuto the reversal with his Sharingan and Orochimaru is confirmed absorbed — 346's Suigetsu release is ep 115's and 346's Konoha thread, Kakashi relaying Tsunade's Rasenshuriken ban, was animated in ep 90)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 344,
+     "extent": "partially_adapted",
+     "pages_from": 16,
+     "pages_to": 17,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "344 (pp 16-17 only, the leading share: Orochimaru's memory of the white snake's shed skin near his parents' grave and Hiruzen's words on fortune and rebirth — Narutopedia cites ch 344 pp 16-17; A10: a two-page lead, START 345)"
+    },
+    {
+     "chapter": 345,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "345 (the dismembered snake, the paralysing evaporating blood, Orochimaru swallowing Sasuke to start the Living Corpse Reincarnation, the mental plane, Sasuke's Sharingan reversing the technique, Kabuto returning to a finished ritual; the Akatsuki/Itachi arm-severing scene is ch 345's own material, cited as such by Narutopedia)"
+    },
+    {
+     "chapter": 346,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "the opening third",
+     "read_from": "346 (the opening third, through Sasuke walking out of the hideout: Sasuke shows Kabuto the reversal with his Sharingan and Orochimaru is confirmed absorbed — 346's Suigetsu release is ep 115's and 346's Konoha thread, Kakashi relaying Tsunade's Rasenshuriken ban, was animated in ep 90)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 10,
+     "why": "'A10' in the sentence is a rule id (the sliver rule), not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "344 pp 16-17 lies just before START 345; 346 is read as the opening third (a part). Ep 115 takes the remainder of 346."
+  },
+  {
+   "episode": 115,
+   "sentence": "346 (remainder: Sasuke makes good on his promise and frees Suigetsu from his water tank, and names the team he is forming — Karin of the Southern Hideout and Jūgo of the Northern Hideout), 347 (Sasuke/Suigetsu thread: Suigetsu agrees only on condition that Sasuke help him recover Zabuza's Kubikiribōchō, the detour to the Land of Waves, and the approach to Karin's hideout with Karin sensing them coming — Narutopedia's ch-347 page ends on that same beat; 347's Konoha thread, Konohamaru's new technique outside Ichiraku, was animated in ep 90)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 346,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "346 (remainder: Sasuke makes good on his promise and frees Suigetsu from his water tank, and names the team he is forming — Karin of the Southern Hideout and Jūgo of the Northern Hideout)"
+    },
+    {
+     "chapter": 347,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "347 (Sasuke/Suigetsu thread: Suigetsu agrees only on condition that Sasuke help him recover Zabuza's Kubikiribōchō, the detour to the Land of Waves, and the approach to Karin's hideout with Karin sensing them coming — Narutopedia's ch-347 page ends on that same beat; 347's Konoha thread, Konohamaru's new technique outside Ichiraku, was animated in ep 90)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 114 gives 346 as 'the opening third'; ep 90 animated the Konoha threads of 346/347."
+  },
+  {
+   "episode": 116,
+   "sentence": "347 (re-shown close only: Karin sensing their chakra as they approach the Southern Hideout — animated at the end of ep 115), 348 (adapted whole: Suigetsu's objections, the Kubikiribōchō through the door, the prisoners debating the rumour, Karin's refusal, the freshly dug graves and the informer, the prisoners released on the promise to spread word of Orochimaru's death, Karin alone with Sasuke and her change of tone, and her joining 'for part of the way')",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 347,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": true,
+     "first_episode": 115,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "347 (re-shown close only: Karin sensing their chakra as they approach the Southern Hideout — animated at the end of ep 115)"
+    },
+    {
+     "chapter": 348,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "348 (adapted whole: Suigetsu's objections, the Kubikiribōchō through the door, the prisoners debating the rumour, Karin's refusal, the freshly dug graves and the informer, the prisoners released on the promise to spread word of Orochimaru's death, Karin alone with Sasuke and her change of tone, and her joining 'for part of the way')"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "347 is a re-shown close only (the sentence says it was animated at the end of ep 115); outside START 348-348."
+  },
+  {
+   "episode": 117,
+   "sentence": "349 (Karin's warning about Jūgo on the road — the willing prisoner, the enzyme the cursed seals were made from — and the first rampaging cursed-seal prisoner cut down at the gate), 350 (the horde of escaped prisoners put down without killing, the descent into the hideout, Jūgo in his cell remembering Kimimaro, Karin sending Suigetsu down the wrong corridor, the cell unlocked and Jūgo attacking as the door opens; plus the chapter's Konoha half, moved to the end of the episode — Naruto and Sakura summoned to Tsunade's office and told by her and Jiraiya that Sasuke has killed Orochimaru), 351 (opening pages only: Sasuke's own cursed-seal transformation shielding him from Jūgo's first strike and his 'I did not come to fight, I came to talk' — ep 118 starts here and carries the rest)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 349,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "349 (Karin's warning about Jūgo on the road — the willing prisoner, the enzyme the cursed seals were made from — and the first rampaging cursed-seal prisoner cut down at the gate)"
+    },
+    {
+     "chapter": 350,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "350 (the horde of escaped prisoners put down without killing, the descent into the hideout, Jūgo in his cell remembering Kimimaro, Karin sending Suigetsu down the wrong corridor, the cell unlocked and Jūgo attacking as the door opens; plus the chapter's Konoha half, moved to the end of the episode — Naruto and Sakura summoned to Tsunade's office and told by her and Jiraiya that Sasuke has killed Orochimaru)"
+    },
+    {
+     "chapter": 351,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "351 (opening pages only: Sasuke's own cursed-seal transformation shielding him from Jūgo's first strike and his 'I did not come to fight, I came to talk' — ep 118 starts here and carries the rest)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "351 'opening pages only' sits outside START 349-350; ep 118 carries the rest."
+  },
+  {
+   "episode": 118,
+   "sentence": "351-352",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 351,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "351-352"
+    },
+    {
+     "chapter": 352,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "351-352"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Bare 351-352. Ep 117 takes only 'opening pages only' of 351, a scrap, so 351 stays whole here."
+  },
+  {
+   "episode": 119,
+   "sentence": "239-241 (Kakashi Gaiden first half: the mission briefing, Mahiru, the Sakumo story, Rin's capture and Kakashi's rules-vs-comrades choice)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 239,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "239-241 (Kakashi Gaiden first half: the mission briefing, Mahiru, the Sakumo story, Rin's capture and Kakashi's rules-vs-comrades choice)"
+    },
+    {
+     "chapter": 240,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "239-241 (Kakashi Gaiden first half: the mission briefing, Mahiru, the Sakumo story, Rin's capture and Kakashi's rules-vs-comrades choice)"
+    },
+    {
+     "chapter": 241,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "239-241 (Kakashi Gaiden first half: the mission briefing, Mahiru, the Sakumo story, Rin's capture and Kakashi's rules-vs-comrades choice)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "'first half' describes the Kakashi Gaiden arc, not a chapter; no chapter is marked partial."
+  },
+  {
+   "episode": 120,
+   "sentence": "242-244 (Kakashi Gaiden second half: Obito's Sharingan, the cave-in and eye transplant, Kannabi Bridge destroyed)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 242,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "242-244 (Kakashi Gaiden second half: Obito's Sharingan, the cave-in and eye transplant, Kannabi Bridge destroyed)"
+    },
+    {
+     "chapter": 243,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "242-244 (Kakashi Gaiden second half: Obito's Sharingan, the cave-in and eye transplant, Kannabi Bridge destroyed)"
+    },
+    {
+     "chapter": 244,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "242-244 (Kakashi Gaiden second half: Obito's Sharingan, the cave-in and eye transplant, Kannabi Bridge destroyed)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "'second half' describes the Kakashi Gaiden arc, not a chapter."
+  },
+  {
+   "episode": 121,
+   "sentence": "353-354 (Akatsuki learns of Orochimaru's death and mobilises Deidara/Tobi (353 'The Akatsuki Assembles…!!', opening on the Four-Tails/Rōshi capture); Kakashi's Eight Man Squad formed and both hunts set out (354))",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 353,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "353-354 (Akatsuki learns of Orochimaru's death and mobilises Deidara/Tobi (353 'The Akatsuki Assembles…!!', opening on the Four-Tails/Rōshi capture); Kakashi's Eight Man Squad formed and both hunts set out (354))"
+    },
+    {
+     "chapter": 354,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "353-354 (Akatsuki learns of Orochimaru's death and mobilises Deidara/Tobi (353 'The Akatsuki Assembles…!!', opening on the Four-Tails/Rōshi capture); Kakashi's Eight Man Squad formed and both hunts set out (354))"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Parenthesis lists chapter titles/contents only; no part words."
+  },
+  {
+   "episode": 122,
+   "sentence": "355 ('Where to…?!': the tracking sub-teams and Hebi's individual searches; Karin/Sakura near-miss), 356 ('Collision…!!': the Kabuto ambush and the Akatsuki intel handover), 357 (first part: Kabuto's Orochimaru-graft reveal and escape; Deidara finds Sasuke, the C1 bombs and the Sharingan stare-down)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 355,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "355 ('Where to…?!': the tracking sub-teams and Hebi's individual searches; Karin/Sakura near-miss)"
+    },
+    {
+     "chapter": 356,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "356 ('Collision…!!': the Kabuto ambush and the Akatsuki intel handover)"
+    },
+    {
+     "chapter": 357,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "357 (first part: Kabuto's Orochimaru-graft reveal and escape; Deidara finds Sasuke, the C1 bombs and the Sharingan stare-down)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 1,
+     "why": "a name: C1, the clay bomb, not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "357 'first part'; ep 123 takes 357 whole ('Deidara vs. Sasuke!!')."
+  },
+  {
+   "episode": 123,
+   "sentence": "356 (tail share: the stare-down/confrontation-start panels re-covered from ep 122's ending), 357 ('Deidara vs. Sasuke!!': Tobi sliced through, C1 spiders and dolls), 358 ('Chasing C2!!': the C2 Clay Dragon, landmines, the dragon bisected), 359 ('Those Eyes…!!': Deidara pinned, his Itachi-coercion flashback and Sharingan hatred)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 356,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": true,
+     "first_episode": 122,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "356 (tail share: the stare-down/confrontation-start panels re-covered from ep 122's ending)"
+    },
+    {
+     "chapter": 357,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "357 ('Deidara vs. Sasuke!!': Tobi sliced through, C1 spiders and dolls)"
+    },
+    {
+     "chapter": 358,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "358 ('Chasing C2!!': the C2 Clay Dragon, landmines, the dragon bisected)"
+    },
+    {
+     "chapter": 359,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "359 ('Those Eyes…!!': Deidara pinned, his Itachi-coercion flashback and Sharingan hatred)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 1,
+     "why": "a name: C1, the clay bomb, not a chapter"
+    },
+    {
+     "chapter": 2,
+     "why": "a name: C2, the clay dragon, not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "357 is the boundary chapter: ep 122 says '357 (first part: ...)', so it is split here too. 356 'tail share ... re-covered from ep 122's ending' is outside START 357-359; ep 122 has 356 whole."
+  },
+  {
+   "episode": 124,
+   "sentence": "360 ('The C4 Karura': the microscopic-bomb gambit, Sasuke's apparent death), 361 ('Achilles' Heel…!!': the genjutsu reveal and Sasuke's counter through Deidara's blind spot), 362 ('The Ultimate Art!!': Deidara turns himself into a living bomb)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 360,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "360 ('The C4 Karura': the microscopic-bomb gambit, Sasuke's apparent death)"
+    },
+    {
+     "chapter": 361,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "361 ('Achilles' Heel…!!': the genjutsu reveal and Sasuke's counter through Deidara's blind spot)"
+    },
+    {
+     "chapter": 362,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "362 ('The Ultimate Art!!': Deidara turns himself into a living bomb)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 4,
+     "why": "a name: C4, the Karura bomb, not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 125,
+   "sentence": "363 ('Sasuke's Death…!!': Zetsu's report, Akatsuki mourns, Itachi knows Sasuke lives; the Manda escape revealed), 364 ('The Target…!!': the Hebi safehouse, the Eight Man Squad picks up the scent, Pain and Konan meet Tobi — the Nine-Tails made the priority target)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 363,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "363 ('Sasuke's Death…!!': Zetsu's report, Akatsuki mourns, Itachi knows Sasuke lives; the Manda escape revealed)"
+    },
+    {
+     "chapter": 364,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "364 ('The Target…!!': the Hebi safehouse, the Eight Man Squad picks up the scent, Pain and Konan meet Tobi — the Nine-Tails made the priority target)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 126,
+   "sentence": "365-367",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 365,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "365-367"
+    },
+    {
+     "chapter": 366,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "365-367"
+    },
+    {
+     "chapter": 367,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "365-367"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "367 is also touched by ep 129 ('367 (tail re-cover ...)', a scrap, so whole here) and ep 134 ('366-367 re-cover/expansion')."
+  },
+  {
+   "episode": 127,
+   "sentence": "376, 381 (Jiraiya's-past flashback panels: the bell test, Mount Myōboku and the Great Toad Sage's prophecy (376 'Child of Prophecy!!'), the encounters with the five future Pain paths (381 'True Identities...!!'); the bulk is anime-original expansion)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 376,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "the bulk is anime-original expansion",
+     "read_from": "376"
+    },
+    {
+     "chapter": 381,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "the bulk is anime-original expansion",
+     "read_from": "381 (Jiraiya's-past flashback panels: the bell test, Mount Myōboku and the Great Toad Sage's prophecy (376 'Child of Prophecy!!'), the encounters with the five future Pain paths (381 'True Identities...!!'); the bulk is anime-original expansion)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Words call 376 and 381 'flashback panels' of Jiraiya's past, so read as moved_scene. Ep 131 says 376's flashback panels were used here."
+  },
+  {
+   "episode": 128,
+   "sentence": "369, 372-373, 376, 382 (flashback panels: the Ame orphans (369 'Regarding Pain', 372 'The Weeping Land!!'), training them (373 'Back in the Day...!!'), Nagato as possible child of prophecy (376), Minato naming Naruto after the Gutsy Shinobi novel (382 'The True Choice!!'); bulk anime-original)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 369,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "369"
+    },
+    {
+     "chapter": 372,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "372-373"
+    },
+    {
+     "chapter": 373,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "372-373"
+    },
+    {
+     "chapter": 376,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "376"
+    },
+    {
+     "chapter": 382,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "bulk anime-original",
+     "read_from": "382 (flashback panels: the Ame orphans (369 'Regarding Pain', 372 'The Weeping Land!!'), training them (373 'Back in the Day...!!'), Nagato as possible child of prophecy (376), Minato naming Naruto after the Gutsy Shinobi novel (382 'The True Choice!!'); bulk anime-original)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Words call every listed chapter 'flashback panels'; read as moved_scene."
+  },
+  {
+   "episode": 129,
+   "sentence": "367 (tail re-cover: Jiraiya sets out for Ame), 368 ('Intel': the infiltration, Tezuna, the toad-shop interrogation), 369 (Pain learns of the intruder; the body-switch reveal; 369's Jiraiya's-past panels were used in ep 128)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 367,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": true,
+     "first_episode": 126,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "367 (tail re-cover: Jiraiya sets out for Ame)"
+    },
+    {
+     "chapter": 368,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "368 ('Intel': the infiltration, Tezuna, the toad-shop interrogation)"
+    },
+    {
+     "chapter": 369,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "369 (Pain learns of the intruder; the body-switch reveal; 369's Jiraiya's-past panels were used in ep 128)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "367 is a tail re-cover outside START 368-369 (ep 126 had 365-367). 369: the sentence says its Jiraiya's-past panels were used in ep 128."
+  },
+  {
+   "episode": 130,
+   "sentence": "370 ('Unease': Naruto's premonition, the Jiraiya/Tsunade farewell, Gerotora and the Eight Trigrams key), 371 ('Old Acquaintances!!': Konan confronts her former sensei; mainline half — its Tobi-on-Sasuke fragment is reused in ep 134), 372-373 (present-day halves: Pain arrives, Nagato confirmed, the god ideology and the orphans exchange — their Ame-orphan flashback panels were already used in ep 128), 374 ('Advancement!!' 神への成長: Pain's tailed-beast plan; Gamaken summoned, the summons battle begins)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 370,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "370 ('Unease': Naruto's premonition, the Jiraiya/Tsunade farewell, Gerotora and the Eight Trigrams key)"
+    },
+    {
+     "chapter": 371,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "371 ('Old Acquaintances!!': Konan confronts her former sensei; mainline half — its Tobi-on-Sasuke fragment is reused in ep 134)"
+    },
+    {
+     "chapter": 372,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "372-373 (present-day halves: Pain arrives, Nagato confirmed, the god ideology and the orphans exchange — their Ame-orphan flashback panels were already used in ep 128)"
+    },
+    {
+     "chapter": 373,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "372-373 (present-day halves: Pain arrives, Nagato confirmed, the god ideology and the orphans exchange — their Ame-orphan flashback panels were already used in ep 128)"
+    },
+    {
+     "chapter": 374,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "374 ('Advancement!!' 神への成長: Pain's tailed-beast plan; Gamaken summoned, the summons battle begins)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "371's Tobi-on-Sasuke fragment is reused in ep 134; 372-373 flashback panels were used in ep 128 (per the sentence)."
+  },
+  {
+   "episode": 131,
+   "sentence": "375 ('Two Great Sages…!!': the clasped-hands Sage-Mode preparation, Gamaken vs the multiplying dogs, the toad-stomach reverse summon, the drill-beaked bird — ending with Fukasaku and Shima summoned), 376 (mainline frame only: Sage Mode entered, the Rinnegan/child-of-prophecy discussion and the duty to kill Pain; 376's prophecy-flashback panels were already used in ep 127)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 375,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "375 ('Two Great Sages…!!': the clasped-hands Sage-Mode preparation, Gamaken vs the multiplying dogs, the toad-stomach reverse summon, the drill-beaked bird — ending with Fukasaku and Shima summoned)"
+    },
+    {
+     "chapter": 376,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "376 (mainline frame only: Sage Mode entered, the Rinnegan/child-of-prophecy discussion and the duty to kill Pain; 376's prophecy-flashback panels were already used in ep 127)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "376 prophecy-flashback panels were used in ep 127 (per the sentence)."
+  },
+  {
+   "episode": 132,
+   "sentence": "377 ('Sage Mode!!': Preta and Human Paths summoned, the blinding kick, Sage Art: Goemon, the Rasengan absorbed), 378 ('One to One…!!': the shared-vision deduction, the one-ability-per-Path theory proven), 379 ('Jiraiya's Decision!!': the Toad Confrontation Chant, the three Paths impaled, the ambush that takes Jiraiya's arm, the six Paths of Pain revealed)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 377,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "377 ('Sage Mode!!': Preta and Human Paths summoned, the blinding kick, Sage Art: Goemon, the Rasengan absorbed)"
+    },
+    {
+     "chapter": 378,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "378 ('One to One…!!': the shared-vision deduction, the one-ability-per-Path theory proven)"
+    },
+    {
+     "chapter": 379,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "379 ('Jiraiya's Decision!!': the Toad Confrontation Chant, the three Paths impaled, the ambush that takes Jiraiya's arm, the six Paths of Pain revealed)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 133,
+   "sentence": "381-383 (narutopedia adds 380)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 381,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "381-383 (narutopedia adds 380)"
+    },
+    {
+     "chapter": 382,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "381-383 (narutopedia adds 380)"
+    },
+    {
+     "chapter": 383,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "381-383 (narutopedia adds 380)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 380,
+     "why": "'narutopedia adds 380': a source's note, outside the stored START-END; not claimed as adapted here"
+    }
+   ],
+   "question": null,
+   "remark": "Ep 134 also lists 383 among fragments (its own list is sent to research)."
+  },
+  {
+   "episode": 134,
+   "sentence": "383, 371, 380, 366-367 (fragments re-interleaved: Pain honours the fallen Jiraiya and Zetsu emerges (383), Tobi on Sasuke shedding the snake's skin (371), the crow-clone Itachi and the summons to the Uchiha hideout (380 'Faces...!!'), re-cover/expansion of the Naruto-clone ambush, the Tobi roadblock and Kisame at the hideout gate (366-367))",
+   "outcome": "needs_research",
+   "rows": [],
+   "left_out": [],
+   "question": "Does 'fragments re-interleaved' size each of 383, 371, 380 and 366-367 as a part, and is 366-367 a re-showing of ep 126 (365-367)? The first item 383 is bare and the parenthesis sits on the last item.",
+   "remark": "Items sit outside START 383-383 (371, 380, 366-367); the extent of each depends on how the parenthesis attaches."
+  },
+  {
+   "episode": 135,
+   "sentence": "383-385",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 383,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "383-385"
+    },
+    {
+     "chapter": 384,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "383-385"
+    },
+    {
+     "chapter": 385,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "383-385"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Bare 383-385. Ep 134's words on 383 ('fragments re-interleaved') are unclear (its list is sent to research); ep 133 has 383 whole; stays whole."
+  },
+  {
+   "episode": 142,
+   "sentence": "403-404 (Taka/Akatsuki halves: the Eight Man Squad abandons the search, Kisame learns Tobi is 'Madara', Taka joins Akatsuki and is tasked with the Eight-Tails), 408 (Taka half: the Kumo interrogation of Kiyoi Yotsuki), 410-411 (Taka reaches the Valley of Clouds and Lightning; Killer B engaged)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 403,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "403-404 (Taka/Akatsuki halves: the Eight Man Squad abandons the search, Kisame learns Tobi is 'Madara', Taka joins Akatsuki and is tasked with the Eight-Tails)"
+    },
+    {
+     "chapter": 404,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "403-404 (Taka/Akatsuki halves: the Eight Man Squad abandons the search, Kisame learns Tobi is 'Madara', Taka joins Akatsuki and is tasked with the Eight-Tails)"
+    },
+    {
+     "chapter": 408,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "408 (Taka half: the Kumo interrogation of Kiyoi Yotsuki)"
+    },
+    {
+     "chapter": 410,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "410-411 (Taka reaches the Valley of Clouds and Lightning; Killer B engaged)"
+    },
+    {
+     "chapter": 411,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "ep 143: '411-415 (Taka vs. Killer B thread only'",
+     "read_from": "410-411 (Taka reaches the Valley of Clouds and Lightning; Killer B engaged)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "411: ep 143 words '411-415 (Taka vs. Killer B thread only ...)', so 411 is split at the boundary. Ep 155 says the Taka halves of 410 were adapted in eps 142-143, but 155 is not adjacent: 410 stays whole by its own words."
+  },
+  {
+   "episode": 143,
+   "sentence": "411-415 (Taka vs. Killer B thread only; the Naruto-training halves of 412, 414 and 415 are adapted in ep 155)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 411,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "411-415 (Taka vs. Killer B thread only; the Naruto-training halves of 412, 414 and 415 are adapted in ep 155)"
+    },
+    {
+     "chapter": 412,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "411-415 (Taka vs. Killer B thread only; the Naruto-training halves of 412, 414 and 415 are adapted in ep 155)"
+    },
+    {
+     "chapter": 413,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "411-415 (Taka vs. Killer B thread only; the Naruto-training halves of 412, 414 and 415 are adapted in ep 155)"
+    },
+    {
+     "chapter": 414,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "411-415 (Taka vs. Killer B thread only; the Naruto-training halves of 412, 414 and 415 are adapted in ep 155)"
+    },
+    {
+     "chapter": 415,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "411-415 (Taka vs. Killer B thread only; the Naruto-training halves of 412, 414 and 415 are adapted in ep 155)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Words 'thread only' sit on the whole span 411-415, applied to each chapter; 413 is not named in the training-halves note."
+  },
+  {
+   "episode": 152,
+   "sentence": "403-404 (Naruto's halves: Itachi's crow; Fukasaku brings news of Jiraiya's death), 405 (first third: the code on Fukasaku's back, Naruto blames Tsunade and storms out), 416 (Taka hands Killer B to Tobi; the Raikage learns of B's capture; pulled forward); the cold open (Six-Tails sealed) is an anime bridge from the filler arc",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 403,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "403-404 (Naruto's halves: Itachi's crow; Fukasaku brings news of Jiraiya's death)"
+    },
+    {
+     "chapter": 404,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "403-404 (Naruto's halves: Itachi's crow; Fukasaku brings news of Jiraiya's death)"
+    },
+    {
+     "chapter": 405,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "405 (first third: the code on Fukasaku's back, Naruto blames Tsunade and storms out)"
+    },
+    {
+     "chapter": 416,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "416 (Taka hands Killer B to Tobi; the Raikage learns of B's capture; pulled forward); the cold open (Six-Tails sealed) is an anime bridge from the filler arc"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "416 is outside START 403-405 and 'pulled forward'. The cold open (Six-Tails sealed) is an anime bridge, no chapter."
+  },
+  {
+   "episode": 153,
+   "sentence": "405 (remainder: Iruka and the popsicle bench; Shikamaru tasked with the code), 406",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 405,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "405 (remainder: Iruka and the popsicle bench; Shikamaru tasked with the code)"
+    },
+    {
+     "chapter": 406,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "406"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 152 took the first third of 405."
+  },
+  {
+   "episode": 154,
+   "sentence": "407 (the decryption), 408 (Naruto/Fukasaku half only; Taka's Kumo interrogation was adapted in ep 142), 409 (reverse-summoned to Mount Myoboku; 'you'd have to die first')",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 407,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "407 (the decryption)"
+    },
+    {
+     "chapter": 408,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "408 (Naruto/Fukasaku half only; Taka's Kumo interrogation was adapted in ep 142)"
+    },
+    {
+     "chapter": 409,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "409 (reverse-summoned to Mount Myoboku; 'you'd have to die first')"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 155 also lists 407 as a closing scene."
+  },
+  {
+   "episode": 155,
+   "sentence": "410, 412, 414-416 (Naruto's training thread; the Taka halves of these chapters were adapted in eps 142-143), 407 (closing scene: Pain declares the Six Paths head for Konoha), 417 (opening instruction: train without the oil), 419 (Akatsuki discover the 'Eight-Tails' is a severed tentacle; pulled forward); the statue-lifting test and the Jiraiya memory are anime expansions",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 410,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "410"
+    },
+    {
+     "chapter": 412,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "412"
+    },
+    {
+     "chapter": 414,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "414-416 (Naruto's training thread; the Taka halves of these chapters were adapted in eps 142-143)"
+    },
+    {
+     "chapter": 415,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "414-416 (Naruto's training thread; the Taka halves of these chapters were adapted in eps 142-143)"
+    },
+    {
+     "chapter": 416,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "414-416 (Naruto's training thread; the Taka halves of these chapters were adapted in eps 142-143)"
+    },
+    {
+     "chapter": 407,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "407 (closing scene: Pain declares the Six Paths head for Konoha)"
+    },
+    {
+     "chapter": 417,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "417 (opening instruction: train without the oil)"
+    },
+    {
+     "chapter": 419,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "419 (Akatsuki discover the 'Eight-Tails' is a severed tentacle; pulled forward); the statue-lifting test and the Jiraiya memory are anime expansions"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Words 'the Taka halves of these chapters were adapted in eps 142-143' sit on the parenthesis of 414-416 but name 'these chapters', read as 410, 412, 414, 415, 416 all partial. 413 and 411 are not named. 417 'opening instruction' read as few_pages; 407 'closing scene' and 419 'pulled forward' are outside START 410-416."
+  },
+  {
+   "episode": 156,
+   "sentence": "417 (training without oil; Taka kills the Kumo spy; the Raikage calls the Kage Summit and Team Samui), 418 (Sage Mode mastered; Frog Kata; secret Rasenshuriken practice), 419 (Team Samui dispatched; fragment), 420 (a training beat; fragment)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 417,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "417 (training without oil; Taka kills the Kumo spy; the Raikage calls the Kage Summit and Team Samui)"
+    },
+    {
+     "chapter": 418,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "418 (Sage Mode mastered; Frog Kata; secret Rasenshuriken practice)"
+    },
+    {
+     "chapter": 419,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "fragment",
+     "read_from": "419 (Team Samui dispatched; fragment)"
+    },
+    {
+     "chapter": 420,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "fragment",
+     "read_from": "420 (a training beat; fragment)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "419 and 420 are just after END 418; \"fragment\" read as part. Eps 157, 158, 159 also take 418/420 (overlap)."
+  },
+  {
+   "episode": 157,
+   "sentence": "418 (closing panels: the Six Paths arrive outside Konoha), 419, 420 (Fukasaku on fusing; Shizune finds the chakra receivers; Tsunade orders Naruto recalled; the Iruka/Kakashi scene is held for ep 158), 421 (opening beat: the village mobilises)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 418,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "418 (closing panels: the Six Paths arrive outside Konoha)"
+    },
+    {
+     "chapter": 419,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "419"
+    },
+    {
+     "chapter": 420,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "420 (Fukasaku on fusing; Shizune finds the chakra receivers; Tsunade orders Naruto recalled; the Iruka/Kakashi scene is held for ep 158)"
+    },
+    {
+     "chapter": 421,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "421 (opening beat: the village mobilises)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "420: 'the Iruka/Kakashi scene is held for ep 158', so a part. 418 'closing panels' and 421 'opening beat' are outside START 419-420."
+  },
+  {
+   "episode": 158,
+   "sentence": "420 (Deva Path interrogates Iruka, Kakashi intervenes; moved here as the episode's ending), 421 (council vs. Tsunade; Danzo kills Kosuke), 422 (Pain's interrogations; Tsunade deploys Katsuyu; the Kakashi fight continues in ep 159)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 420,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "moved here as the episode's ending",
+     "read_from": "420 (Deva Path interrogates Iruka, Kakashi intervenes; moved here as the episode's ending)"
+    },
+    {
+     "chapter": 421,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "421 (council vs. Tsunade; Danzo kills Kosuke)"
+    },
+    {
+     "chapter": 422,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "422 (Pain's interrogations; Tsunade deploys Katsuyu; the Kakashi fight continues in ep 159)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "420 is just before START 421 but the words say \"moved here as the episode's ending\", so moved_scene. Ep 159 also takes 420-421 (overlap)."
+  },
+  {
+   "episode": 159,
+   "sentence": "420-421 (Kakashi vs. Deva/Asura halves), 422 (Choza's team arrives), 423, 424 (second half: Choji sent to Tsunade; Kakashi's Kamui and death), 425 (opening: Kakashi meets Sakumo in the afterlife), 427 (Choji reaches Tsunade, Choza alive; pulled forward)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 420,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "420-421"
+    },
+    {
+     "chapter": 421,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "Kakashi vs. Deva/Asura halves",
+     "read_from": "420-421 (Kakashi vs. Deva/Asura halves)"
+    },
+    {
+     "chapter": 422,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "422 (Choza's team arrives)"
+    },
+    {
+     "chapter": 423,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "423"
+    },
+    {
+     "chapter": 424,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "second half",
+     "read_from": "424 (second half: Choji sent to Tsunade; Kakashi's Kamui and death)"
+    },
+    {
+     "chapter": 425,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "425 (opening: Kakashi meets Sakumo in the afterlife)"
+    },
+    {
+     "chapter": 427,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "pulled forward",
+     "read_from": "427 (Choji reaches Tsunade, Choza alive; pulled forward)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "The words \"(Kakashi vs. Deva/Asura halves)\" sit on 421 (the chapter they follow), so 420 is bare and whole though it lies just before START 421; read as a possible part of 420 too, which only research could settle. Ep 158 takes the Deva/Iruka scene of 420 as its ending (overlap). 425 (opening) lies just after END 424."
+  },
+  {
+   "episode": 160,
+   "sentence": "424 (first half: Danzo holds Root back; Inoichi's probe of Yudachi), 425 (fusion rejected by the Nine-Tails; receivers explained; the Animal Path attacks the T&I building), 426 (opening beat: Naruto refuses to give up); Ibiki's Iron Maiden fight is an anime expansion",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 424,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "424 (first half: Danzo holds Root back; Inoichi's probe of Yudachi)"
+    },
+    {
+     "chapter": 425,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "425 (fusion rejected by the Nine-Tails; receivers explained; the Animal Path attacks the T&I building)"
+    },
+    {
+     "chapter": 426,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "426 (opening beat: Naruto refuses to give up); Ibiki's Iron Maiden fight is an anime expansion"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "426 'opening beat' read as few_pages, outside START 424-425. Ep 161 has 425 as a fragment, a scrap elsewhere."
+  },
+  {
+   "episode": 161,
+   "sentence": "425 (fragment), 426 (Naraka Path interrogates two chunin; Ebisu buys time), 427 (Konohamaru engages the Naraka Path), 428 (opening scene: Konohamaru's Rasengan); Naruto's 'look left and right at once' realisation at Myoboku",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 425,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "fragment",
+     "read_from": "425 (fragment)"
+    },
+    {
+     "chapter": 426,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "426 (Naraka Path interrogates two chunin; Ebisu buys time)"
+    },
+    {
+     "chapter": 427,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "427 (Konohamaru engages the Naraka Path)"
+    },
+    {
+     "chapter": 428,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "428 (opening scene: Konohamaru's Rasengan)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "425 is just before START 426. \"Naruto's look left and right at once realisation at Myoboku\" names no chapter, so no row. Ep 162 takes 427 (tail) and 428 (remainder) (overlap)."
+  },
+  {
+   "episode": 162,
+   "sentence": "427 (tail: the Deva Path confronts Tsunade; clan skirmishes expanded), 428 (remainder: Tsunade recognises Yahiko; Shizune captured by the Human Path), 429 (Shizune killed; Kosuke's death learned at Myoboku; Shinra Tensei levels Konoha), 430 (opening panels: Naruto and the toads arrive; re-covered in ep 163)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 427,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "427 (tail: the Deva Path confronts Tsunade; clan skirmishes expanded)"
+    },
+    {
+     "chapter": 428,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "428 (remainder: Tsunade recognises Yahiko; Shizune captured by the Human Path)"
+    },
+    {
+     "chapter": 429,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "429 (Shizune killed; Kosuke's death learned at Myoboku; Shinra Tensei levels Konoha)"
+    },
+    {
+     "chapter": 430,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "430 (opening panels: Naruto and the toads arrive; re-covered in ep 163)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "427 'tail' and 430 'opening panels' are outside START 428-429; 430 is re-covered in ep 163 per the sentence."
+  },
+  {
+   "episode": 163,
+   "sentence": "430 (arrival; Tsunade; Asura Path destroyed), 431 (summons; Preta Path felled by Frog Kata; 'student siblings'), 432 (opening: the Rasenshuriken is formed and thrown)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 430,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "430 (arrival; Tsunade; Asura Path destroyed)"
+    },
+    {
+     "chapter": 431,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "431 (summons; Preta Path felled by Frog Kata; 'student siblings')"
+    },
+    {
+     "chapter": 432,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "432 (opening: the Rasenshuriken is formed and thrown)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 162 took only 'opening panels' of 430 (a scrap), so 430 stays whole; ep 162's words say it is 're-covered in ep 163' but this entry does not say re-shown."
+  },
+  {
+   "episode": 164,
+   "sentence": "432 (remainder: Human Path destroyed; Animal Path destroyed inside Gamabunta), 433 (clone-stored natural energy; Naraka Path destroyed), 434 (first half: Shinra Tensei repels Naruto and the toads; the capture is ep 165)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 432,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "432 (remainder: Human Path destroyed; Animal Path destroyed inside Gamabunta)"
+    },
+    {
+     "chapter": 433,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "433 (clone-stored natural energy; Naraka Path destroyed)"
+    },
+    {
+     "chapter": 434,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "434 (first half: Shinra Tensei repels Naruto and the toads; the capture is ep 165)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "432 'remainder' follows ep 163's 'opening: the Rasenshuriken is formed and thrown'; 434 'first half', the capture is ep 165."
+  },
+  {
+   "episode": 165,
+   "sentence": "434 (tail: Bansho Ten'in pulls Naruto into the Preta Path's grasp), 435 (Preta Path petrified; Fukasaku killed; Naruto pinned), 436 (Pain's speech on pain and peace; Konoha searches for the real Pain; Nagato revealed)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 434,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "434 (tail: Bansho Ten'in pulls Naruto into the Preta Path's grasp)"
+    },
+    {
+     "chapter": 435,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "435 (Preta Path petrified; Fukasaku killed; Naruto pinned)"
+    },
+    {
+     "chapter": 436,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "436 (Pain's speech on pain and peace; Konoha searches for the real Pain; Nagato revealed)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "434 'tail' is outside START 435-436; ep 164 has 434 'first half'."
+  },
+  {
+   "episode": 166,
+   "sentence": "437 (heavily expanded: Hinata's childhood flashback and an extended Hinata-vs-Deva Path fight are anime additions)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 437,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "heavily expanded",
+     "read_from": "437 (heavily expanded: Hinata's childhood flashback and an extended Hinata-vs-Deva Path fight are anime additions)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "'heavily expanded' is the whole of the entry; kept as note."
+  }
+ ]
+}

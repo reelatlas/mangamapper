@@ -1,0 +1,49 @@
+{
+  "series_id": "btooom",
+  "title": "BTOOOM!",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 12,
+      "episode_title": "Bonds",
+      "episode_type": "canon",
+      "sentence": "47 (closing pages ~86-98, relocated), 48 (from ~p 118), 49, 50 (complete, to its last page)",
+      "wait": "worded_entry",
+      "why": "47 (closing pages ~86-98, relocated)",
+      "writer": "manual",
+      "start": 47,
+      "end": 50,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "47",
+          "note": "btooom.fandom's Bonds page: 'compared to the manga, the anime did not reveal any flashbacks of Taira's family or scenes of his son fighting back Yakuza punks' — ch 47's Taira family flashback pages (vol 8 pp ~54-60) are dropped by both ep 11 and ep 12. [batch 20 wave 6 (2026-08-28; verified R24, Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "47 (closing pages ~86-98)",
+          "note": "The manga cross-cuts Taira's collapse into ch 47 between Ryota/Himiko's chip search (pp 61-81); the anime un-interleaves it and plays the whole Taira delirium as ep 12's opening, after ep 11 had already animated ch 47 pp ~52-81 and ch 48 pp 99-117. Same shape as the bleach 152-159 un-cross-cutting: a back-jump at the episode's head, not a recap. [batch 20 wave 6 (2026-08-28; verified R24, Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "41-42, 44",
+          "start": 41,
+          "end": 44
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "44-46",
+          "start": 44,
+          "end": 46
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

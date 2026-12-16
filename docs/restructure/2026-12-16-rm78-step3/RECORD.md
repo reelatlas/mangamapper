@@ -456,3 +456,53 @@ forced: the check holds a reading to its sentence, it does not know what is true
 **Reply,** as text, five lines: lists read; rows written; lists sent to research, with the commonest reason; the one
 list you were least sure of and why; your tool-call count. No footer, no recommendation.
 
+## The wave (2026-12-16, 03:1x UTC)
+
+### Builder Y, as it ran
+
+| piece | calls | tokens | what came back | then |
+|---|---|---|---|---|
+| Y, fourteen decisions in five commits | 74 | 0.26 M | `0dc42761` to `98fd501d`; both models' trial readings pass 278 of 278 once the page-count rule is the lib's (it agrees with the agents' `few_pages` on about half the rows they marked) | two blind reads (Opus, 17 and 19 calls, 0.22 M): merge after a fix. A duplicate row passed when its `read_from` started one character off; a number continuing a marker's list (`eps 5, 6`) could be a chapter row; a run where every list went to research exited ok without comparing its counts or writing the questions; a sentence rewritten after the packets were made went unnoticed |
+| Y's fix round, eight decisions, and one narrowing it raised itself | 20, then 8 | 0.05 M more | `51359c3d` to `6e803935`, `faa54eef`; merged `b2322411`; the bundles deployed 03:10:26 UTC, `ingest_runs` 4211 ok; `main` pushed | read by the session; the wave is its trial at scale, and no row is written from it before its dry run is mine |
+
+The top-up's dry run made again after the merge: the same 85 lists, 195 rows, the same plan `bb63d1f193d8`.
+
+### The card
+
+- **What:** the lists with words to read, by `episode-chapter-packets.ts` at `d292a6e5`: 2,056 lists on 133 series in 141 packet files (a worded entry 1,611; an entry that cannot be counted 182; a chapter another position names, with a worded partner, 233; outside START to END with a worded partner 24; its neighbor 5; listed twice 1)
+- **Left out, counted:** 603 plain lists with no worded partner (`plain.json`: outside START to END 274, a shared chapter 262, a neighbor 65, listed twice 2); 217 lists on three series not counted in chapters (RM80)
+- **Lineup:** 45 readers on Sonnet 5.5, one a batch of at most 60 lists (`manifest.json`), six at a time, by the Workflow tool (my standing yes for a wave of more than 20 pieces of one shape with a check a piece, and my words of the day on width); each holds its readings to the check before it replies
+- **Then:** the check over every reading by the session; a blind checker's sample of every extent, of re-shown rows, of other works' rows and of the lists sent to research (Opus); the apply's dry run, put to me
+- **Estimate:** 2 to 2.5 million tokens for the readers (45 agents at about 30 k before the first list, then under 1 k a list); 0.3 million for the checkers
+- **Stops:** an error rate above 1 row in 20 in the checkers' sample stops the apply for a better brief; no row is written before its dry run is mine
+
+### The wave, as it ran (2026-12-16, 03:13 to 03:30 UTC; nothing written to the database)
+
+| piece | agents | tokens | what came back |
+|---|---|---|---|
+| the readers | 45 on Sonnet, six at a time, 10 minutes | 2.50 M | 141 reading files, 2,056 lists, every one passing the check: 2,016 with rows, 40 sent to research |
+| 170 lists read again | 4 on Sonnet | 0.27 M | the session's rule 3 was wrong at the edge: the stored START to END leaves out a sliver on purpose, so a part of the chapter next to it is the episode's own boundary, and the readers had split (190 rows a moved scene, 169 partially adapted, on one shape). The brief corrected (`checks/READING-BRIEF-as-sent.md`), those lists read again and laid over the first reading: next to the range, 340 rows partially adapted, 120 a few pages, 14 a moved scene where the words say graft or flashback |
+| the check over all of it, by the session | | | `2056 lists: 2056 ok, 0 failed` |
+| the apply's dry run, read-only | | | 2,015 lists to 6,785 rows, every position new, none replaced, every packet's sentence still the stored one; whole 4,011, partially adapted 1,923, a few pages 510 (273 by the words, 237 by the lib's count of pages), moved scene 287, shortened 54; `manual` 6,597, `afg` 188. `wave-dry-2026-12-16.txt` (every list, its sentence and rows) and `wave-research-2026-12-16.txt` (41 lists with their questions) beside this file. The apply line it prints is not to be run: see below |
+| the blind check | 4 on Opus, a sample of 195 lists drawn across every extent, re-shown rows, other works' rows, left-out chapters, plain lists with a worded partner and the lists sent to research | 0.37 M | 154 right, 32 arguable, 9 wrong; 17 rows wrong of 566, 3.0% (`checks/verdicts-1.jsonl` to `-4.jsonl`) |
+
+**Under the stop line (1 row in 20), and still not put to me for the apply.** The errors have one cause: 1,127 of the
+2,056 lists carry stored notes (rearranged 541, partial 401, divergence 253, graft 134, abridged 90, side story 16,
+recap 9), the brief said "the words" and never said whether a note is among them, and the readers split: some set a
+bare chapter's extent from a note ("grafted", "condensed adaptation"), some did not. The design note says the notes
+that say how much are folded into the rows (`docs/restructure/2026-12-14-rm78/DESIGN.md` §2, "What stays, and what
+goes later"); how is not written. It is the next decision, with real rows on both sides, before these rows are mine
+to approve.
+
+**Also found by the checkers, for the same next round:** the check refuses the middle of a worded span written with
+a spaced dash (`36 (cont.; …) - 38`), so four sampled lists went to research that the words settle; words the brief's
+lists lack ("head", "sliver", "interlude", "merged", "partly pre-shown"); a bonus chapter named only by its title has
+no row shape; whether "recap" or "flashback to" sets `reshown`; which chapter the words after a plain span sit on.
+
+**Kept:** `packets/` (141 packet files, the index, the manifest, `plain.json` with the 603 plain lists), `readings/`
+(141 files, the readings as merged), `checks/` (the checkers' verdicts, the brief as sent, the session's three
+scripts). The scratchpad's per-batch folders are not kept.
+
+**Cost of the sitting's step 3, in agent tokens:** the builds 1.4 M (N, W, X, Y with their fix rounds), nine blind
+reads 0.9 M, the trial 1.45 M, the wave 2.8 M, the checkers 0.37 M.
+

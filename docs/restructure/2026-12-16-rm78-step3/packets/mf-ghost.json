@@ -1,0 +1,23 @@
+{
+  "series_id": "mf-ghost",
+  "title": "MF GHOST",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 12,
+      "episode_title": "Inherited Perception",
+      "episode_type": "canon",
+      "sentence": "52 (pp 14-16), 53, 54, 55, 56, 57 (pp 1-2)",
+      "wait": "worded_entry",
+      "why": "52 (pp 14-16)",
+      "writer": "manual",
+      "start": 53,
+      "end": 57,
+      "notes": [],
+      "before": [],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

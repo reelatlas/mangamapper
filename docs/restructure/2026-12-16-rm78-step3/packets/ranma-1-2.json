@@ -1,0 +1,392 @@
+{
+  "series_id": "ranma-1-2",
+  "title": "Ranma ½",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 16,
+      "episode_title": "Close Call! The Dance of Death... on Ice!",
+      "episode_type": "canon",
+      "sentence": "25-27 (ch 27 continues into ep 17)",
+      "wait": "worded_entry",
+      "why": "25-27 (ch 27 continues into ep 17)",
+      "writer": "manual",
+      "start": 25,
+      "end": 27,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "27, 30",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Two explicit page splits: ch 27 runs across eps 16-17 and ch 30 runs across eps 17-18. Both are marked as joint on the chapter pages / arc table, so they are recorded in chapters_adapted and as continue points rather than being assigned to one side."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "23-30",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): These three (production 14-16) were produced in the cancelled 1989 run but held back and broadcast on 1989-12-08/15/22, i.e. AFTER eps 18-27. Our row order follows production here while our air dates are the true broadcast dates - which is why an aired-order source lists them at 25/26/27."
+        }
+      ],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "23-24",
+          "start": 23,
+          "end": 24
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "mixed",
+          "sentence": "27-30 (ch 27 shared with ep 16; ch 30 continues into ep 18)",
+          "start": 27,
+          "end": 30
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "30-32 (ch 30 tail carried over from ep 17)",
+          "start": 30,
+          "end": 32
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "mixed",
+          "sentence": "27-30 (ch 27 shared with ep 16; ch 30 continues into ep 18)",
+          "start": 27,
+          "end": 30,
+          "common": [
+            27
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "P-Chan Explodes! The Icy Fountain of Love",
+      "episode_type": "mixed",
+      "sentence": "27-30 (ch 27 shared with ep 16; ch 30 continues into ep 18)",
+      "wait": "worded_entry",
+      "why": "27-30 (ch 27 shared with ep 16; ch 30 continues into ep 18)",
+      "writer": "manual",
+      "start": 27,
+      "end": 30,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "27, 30",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Two explicit page splits: ch 27 runs across eps 16-17 and ch 30 runs across eps 17-18. Both are marked as joint on the chapter pages / arc table, so they are recorded in chapters_adapted and as continue points rather than being assigned to one side."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "23-30",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): These three (production 14-16) were produced in the cancelled 1989 run but held back and broadcast on 1989-12-08/15/22, i.e. AFTER eps 18-27. Our row order follows production here while our air dates are the true broadcast dates - which is why an aired-order source lists them at 25/26/27."
+        }
+      ],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "23-24",
+          "start": 23,
+          "end": 24
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "25-27 (ch 27 continues into ep 17)",
+          "start": 25,
+          "end": 27
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "30-32 (ch 30 tail carried over from ep 17)",
+          "start": 30,
+          "end": 32
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "33-34",
+          "start": 33,
+          "end": 34
+        }
+      ],
+      "partners": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "25-27 (ch 27 continues into ep 17)",
+          "start": 25,
+          "end": 27,
+          "common": [
+            27
+          ]
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "30-32 (ch 30 tail carried over from ep 17)",
+          "start": 30,
+          "end": 32,
+          "common": [
+            30
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 18,
+      "episode_title": "Enter Shampoo, the Gung-Ho Girl! I Put Your Life in My Hands",
+      "episode_type": "canon",
+      "sentence": "30-32 (ch 30 tail carried over from ep 17)",
+      "wait": "worded_entry",
+      "why": "30-32 (ch 30 tail carried over from ep 17)",
+      "writer": "manual",
+      "start": 30,
+      "end": 32,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "27, 30",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Two explicit page splits: ch 27 runs across eps 16-17 and ch 30 runs across eps 17-18. Both are marked as joint on the chapter pages / arc table, so they are recorded in chapters_adapted and as continue points rather than being assigned to one side."
+        }
+      ],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "25-27 (ch 27 continues into ep 17)",
+          "start": 25,
+          "end": 27
+        },
+        {
+          "episode": 17,
+          "episode_type": "mixed",
+          "sentence": "27-30 (ch 27 shared with ep 16; ch 30 continues into ep 18)",
+          "start": 27,
+          "end": 30
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "33-34",
+          "start": 33,
+          "end": 34
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "35-36",
+          "start": 35,
+          "end": 36
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "mixed",
+          "sentence": "27-30 (ch 27 shared with ep 16; ch 30 continues into ep 18)",
+          "start": 27,
+          "end": 30,
+          "common": [
+            30
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "This Ol' Gal's the Leader of the Amazon Tribe!",
+      "episode_type": "canon",
+      "sentence": "41-43 (ch 43 continues into ep 26)",
+      "wait": "worded_entry",
+      "why": "41-43 (ch 43 continues into ep 26)",
+      "writer": "manual",
+      "start": 41,
+      "end": 43,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "43",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 43 ('Attack of the Wild Mousse') is split between ep 24 and ep 26 - the ch 43 page and the arc table both name the two episodes."
+        }
+      ],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "mixed",
+          "sentence": "59-62",
+          "start": 59,
+          "end": 62
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "37-40",
+          "start": 37,
+          "end": 40
+        }
+      ],
+      "after": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "46-47",
+          "start": 46,
+          "end": 47
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "43-45 (ch 43 shared with ep 24)",
+          "start": 43,
+          "end": 45
+        }
+      ],
+      "partners": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "43-45 (ch 43 shared with ep 24)",
+          "start": 43,
+          "end": 45,
+          "common": [
+            43
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 26,
+      "episode_title": "Enter Mousse! The Fist of the White Swan!",
+      "episode_type": "canon",
+      "sentence": "43-45 (ch 43 shared with ep 24)",
+      "wait": "worded_entry",
+      "why": "43-45 (ch 43 shared with ep 24)",
+      "writer": "manual",
+      "start": 43,
+      "end": 45,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "43",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 43 ('Attack of the Wild Mousse') is split between ep 24 and ep 26 - the ch 43 page and the arc table both name the two episodes."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "43-50, 59-62, 70-73",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): The 1989 anime adapted this stretch out of manga order in EVERY numbering (aired, production and ours): ep 22 = 59-62 (Takeout Race) lands before ep 23-24 = 37-43, ep 25 = 46-47 lands before ep 26 = 43-45, and ep 28 = 70-73 (Dojo Destroyer) lands before ep 29-30 = 51-55. Anchors here are non-monotonic by fact, not by defect."
+        }
+      ],
+      "before": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "41-43 (ch 43 continues into ep 26)",
+          "start": 41,
+          "end": 43
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "46-47",
+          "start": 46,
+          "end": 47
+        }
+      ],
+      "after": [
+        {
+          "episode": 27,
+          "episode_type": "mixed",
+          "sentence": "48-50",
+          "start": 48,
+          "end": 50
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "70-73",
+          "start": 70,
+          "end": 73
+        }
+      ],
+      "partners": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "41-43 (ch 43 continues into ep 26)",
+          "start": 41,
+          "end": 43,
+          "common": [
+            43
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 93,
+      "episode_title": "The Gentle Art of Martial Tea Ceremony",
+      "episode_type": "mixed",
+      "sentence": "56-58 (the Martial Arts Tea Ceremony arc; Satsuki and the monkey dropped — ch 58's closing pages air first-time at ep 130)",
+      "wait": "worded_entry",
+      "why": "56-58 (the Martial Arts Tea Ceremony arc; Satsuki and the monkey dropped — ch 58's closing pages air first-time at ep 130)",
+      "writer": "manual",
+      "start": 56,
+      "end": 58,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "56-58",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): A18/A41: the Martial Arts Tea Ceremony arc (vol 6, chs 56-58) is adapted at ep 93, far behind the running position (eps 92-95 sit in the 150s-160s — the ranma production/broadcast reorder regime, ruled 'all' under G54 and REORDER_REGIMES). Anchored 56-58; ch 58's closing pages (Satsuki's reveal) were dropped here and air first-time at ep 130."
+        }
+      ],
+      "before": [
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "154-155",
+          "start": 154,
+          "end": 155
+        },
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "156-157",
+          "start": 156,
+          "end": 157
+        }
+      ],
+      "after": [
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "180-183",
+          "start": 180,
+          "end": 183
+        },
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "184-188",
+          "start": 184,
+          "end": 188
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

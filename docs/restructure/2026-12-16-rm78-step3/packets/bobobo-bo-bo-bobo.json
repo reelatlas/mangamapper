@@ -1,0 +1,59 @@
+{
+  "series_id": "bobobo-bo-bo-bobo",
+  "title": "Bobobo-bo Bo-bobo",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 3,
+      "episode_title": "Wacky Quacker Cooks His Own Goose",
+      "episode_type": "canon",
+      "sentence": "2-3 (played in reverse inside the episode: ch 3 first, then ch 2)",
+      "wait": "worded_entry",
+      "why": "2-3 (played in reverse inside the episode: ch 3 first, then ch 2)",
+      "writer": "manual",
+      "start": 2,
+      "end": 3,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "2-3",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Refines the stored eps 2-3 'rearranged {2-5}' fact with the INTERNAL order: not only is the ch 2-3 block played after ch 4-5 (the fandom's ep-2 page: 'this happened after the events of episode 3'); inside ep 3 the two chapters are themselves reversed — en-WP's synopsis runs the Wig-Out Festival / giant burger / Dynamite Bros. (ch 3) FIRST and the duck-underwear Hair Hunter (ch 2) SECOND ('In the manga, Bo-bobo and Beauty meet Killalino before approaching Hajike Village'). Anchored END 3 / START 2 (A4 takes the furthest chapter in manga running order); a backwards END — the two parity continues carry the position."
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "4-5",
+          "start": 4,
+          "end": 5
+        }
+      ],
+      "after": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "6-8",
+          "start": 6,
+          "end": 8
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "9-10",
+          "start": 9,
+          "end": 10
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+ "series_id": "black-lagoon",
+ "lists": [
+  {
+   "episode": 1,
+   "sentence": "0 (part; stretched with original expansion)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 0,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "stretched with original expansion",
+     "read_from": "0 (part; stretched with original expansion)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 2 gives \"0 (end), 1 (start)\": the end of ch 0 is ep 2's"
+  },
+  {
+   "episode": 2,
+   "sentence": "0 (end), 1 (start)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 0,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "end",
+     "read_from": "0 (end)"
+    },
+    {
+     "chapter": 1,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "start",
+     "read_from": "1 (start)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ch 0 is split with ep 1 (\"0 (part; stretched with original expansion)\"), so partially_adapted; ep 3 \"1 (end)\" is the other share of ch 1"
+  },
+  {
+   "episode": 3,
+   "sentence": "1 (end)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 1,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "end",
+     "read_from": "1 (end)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 2 has \"1 (start)\""
+  },
+  {
+   "episode": 8,
+   "sentence": "2",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 2,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "2"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "note: vol-1 material moved after the Nazi and Calm Down arcs; stored START and END 2-2 agree"
+  },
+  {
+   "episode": 9,
+   "sentence": "3-4 (parts 2-3 split)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 3,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "parts 2-3 split",
+     "read_from": "3-4 (parts 2-3 split)"
+    },
+    {
+     "chapter": 4,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "parts 2-3 split",
+     "read_from": "3-4 (parts 2-3 split)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 2,
+     "why": "a part number of chapters 3-4 (\"parts 2-3 split\"), not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "worded \"(parts 2-3 split)\" applied to both chapters; ep 10 has \"3-4\" bare, overlap only"
+  },
+  {
+   "episode": 10,
+   "sentence": "3-4",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 3,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "3-4"
+    },
+    {
+     "chapter": 4,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "3-4"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 9 has \"3-4 (parts 2-3 split)\"; this list is bare, overlap only"
+  },
+  {
+   "episode": 28,
+   "sentence": "64-69 + 72-73 (interleaved)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 64,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "64-69"
+    },
+    {
+     "chapter": 65,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "64-69"
+    },
+    {
+     "chapter": 66,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "64-69"
+    },
+    {
+     "chapter": 67,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "64-69"
+    },
+    {
+     "chapter": 68,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "64-69"
+    },
+    {
+     "chapter": 69,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "64-69"
+    },
+    {
+     "chapter": 72,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "interleaved",
+     "read_from": "72-73 (interleaved)"
+    },
+    {
+     "chapter": 73,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "interleaved",
+     "read_from": "72-73 (interleaved)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "sentence skips 70-71 which stored END 73 spans; ep 29 takes 70-76 and so also 72-73 (overlap)"
+  },
+  {
+   "episode": 29,
+   "sentence": "70-76",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 70,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "70-76"
+    },
+    {
+     "chapter": 71,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "70-76"
+    },
+    {
+     "chapter": 72,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "70-76"
+    },
+    {
+     "chapter": 73,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "70-76"
+    },
+    {
+     "chapter": 74,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "70-76"
+    },
+    {
+     "chapter": 75,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "70-76"
+    },
+    {
+     "chapter": 76,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "70-76"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 28 has \"64-69 + 72-73 (interleaved)\": 72-73 overlap"
+  }
+ ]
+}

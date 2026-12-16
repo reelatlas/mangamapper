@@ -1,0 +1,29 @@
+{
+  "series_id": "ranking-of-kings-the-treasure-chest-of-courage",
+  "title": "Ranking of Kings: The Treasure Chest of Courage",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 10,
+      "episode_title": "Return of the Sword King",
+      "episode_type": "canon",
+      "sentence": "156-161 (vol 13, the opening of the manga's part two); the episode's closing act (Ouken at the Divine Treasure Vault) carries on into ch 162+ of the same volume, chapter boundary unverified",
+      "wait": "worded_entry",
+      "why": "156-161 (vol 13, the opening of the manga's part two)",
+      "writer": "manual",
+      "start": 156,
+      "end": 161,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "156-157",
+          "note": "The manga cross-cuts Bojji/Kage with Desha from ch 156; the episode front-loads the Desha/Ouken thread and moves ch 157's Kuhya-Kingdom inn scene (Bojji entrusting his gold to Kage) to the episode's closing minute. [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

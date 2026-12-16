@@ -1,0 +1,1220 @@
+{
+  "series_id": "black-butler",
+  "title": "Black Butler",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 48,
+      "episode_title": "His Butler, in Disguise",
+      "episode_type": "canon",
+      "sentence": "69-70",
+      "wait": "shared_chapter",
+      "why": "70, also ep 49",
+      "writer": "manual",
+      "start": 69,
+      "end": 70,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "70",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch70's Ciel-McMillan conversation is moved from ep48's block to ep49's opening (under-taker.com ep3 commentary)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "35-36",
+          "start": 35,
+          "end": 36
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "67-68",
+          "start": 67,
+          "end": 68
+        }
+      ],
+      "after": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "70 (one relocated scene), 71, 72 (p.1-5)",
+          "start": 71,
+          "end": 71
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "72 (p.6-end), 73",
+          "start": 72,
+          "end": 73
+        }
+      ],
+      "partners": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "70 (one relocated scene), 71, 72 (p.1-5)",
+          "start": 71,
+          "end": 71,
+          "common": [
+            70
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 49,
+      "episode_title": "His Butler, Plotting",
+      "episode_type": "canon",
+      "sentence": "70 (one relocated scene), 71, 72 (p.1-5)",
+      "wait": "worded_entry",
+      "why": "70 (one relocated scene)",
+      "writer": "manual",
+      "start": 71,
+      "end": 71,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "72 (p.1-5)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 72 is ep 50's; END stays 71. [A47 migrated 2026-09-02]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "70",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch70's Ciel-McMillan conversation is moved from ep48's block to ep49's opening (under-taker.com ep3 commentary)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "67-68",
+          "start": 67,
+          "end": 68
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "69-70",
+          "start": 69,
+          "end": 70
+        }
+      ],
+      "after": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "72 (p.6-end), 73",
+          "start": 72,
+          "end": 73
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "74, 75 (p.1-16)",
+          "start": 74,
+          "end": 75
+        }
+      ],
+      "partners": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "69-70",
+          "start": 69,
+          "end": 70,
+          "common": [
+            70
+          ]
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "72 (p.6-end), 73",
+          "start": 72,
+          "end": 73,
+          "common": [
+            72
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 50,
+      "episode_title": "His Butler, Colluding",
+      "episode_type": "canon",
+      "sentence": "72 (p.6-end), 73",
+      "wait": "worded_entry",
+      "why": "72 (p.6-end)",
+      "writer": "manual",
+      "start": 72,
+      "end": 73,
+      "notes": [],
+      "before": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "69-70",
+          "start": 69,
+          "end": 70
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "70 (one relocated scene), 71, 72 (p.1-5)",
+          "start": 71,
+          "end": 71
+        }
+      ],
+      "after": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "74, 75 (p.1-16)",
+          "start": 74,
+          "end": 75
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "75 (p.17-end), 76-77",
+          "start": 76,
+          "end": 77
+        }
+      ],
+      "partners": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "70 (one relocated scene), 71, 72 (p.1-5)",
+          "start": 71,
+          "end": 71,
+          "common": [
+            72
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 51,
+      "episode_title": "His Butler, Gaining Admittance",
+      "episode_type": "canon",
+      "sentence": "74, 75 (p.1-16)",
+      "wait": "worded_entry",
+      "why": "75 (p.1-16)",
+      "writer": "manual",
+      "start": 74,
+      "end": 75,
+      "notes": [],
+      "before": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "70 (one relocated scene), 71, 72 (p.1-5)",
+          "start": 71,
+          "end": 71
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "72 (p.6-end), 73",
+          "start": 72,
+          "end": 73
+        }
+      ],
+      "after": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "75 (p.17-end), 76-77",
+          "start": 76,
+          "end": 77
+        },
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "78-80 (ch80 all but its final pages)",
+          "start": 78,
+          "end": 80
+        }
+      ],
+      "partners": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "75 (p.17-end), 76-77",
+          "start": 76,
+          "end": 77,
+          "common": [
+            75
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 52,
+      "episode_title": "His Butler, Scheming",
+      "episode_type": "canon",
+      "sentence": "75 (p.17-end), 76-77",
+      "wait": "worded_entry",
+      "why": "75 (p.17-end)",
+      "writer": "manual",
+      "start": 76,
+      "end": 77,
+      "notes": [],
+      "before": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "72 (p.6-end), 73",
+          "start": 72,
+          "end": 73
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "74, 75 (p.1-16)",
+          "start": 74,
+          "end": 75
+        }
+      ],
+      "after": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "78-80 (ch80 all but its final pages)",
+          "start": 78,
+          "end": 80
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "80 (final pages), 81",
+          "start": 81,
+          "end": 81
+        }
+      ],
+      "partners": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "74, 75 (p.1-16)",
+          "start": 74,
+          "end": 75,
+          "common": [
+            75
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 53,
+      "episode_title": "His Butler, Final Match",
+      "episode_type": "canon",
+      "sentence": "78-80 (ch80 all but its final pages)",
+      "wait": "worded_entry",
+      "why": "78-80 (ch80 all but its final pages)",
+      "writer": "manual",
+      "start": 78,
+      "end": 80,
+      "notes": [],
+      "before": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "74, 75 (p.1-16)",
+          "start": 74,
+          "end": 75
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "75 (p.17-end), 76-77",
+          "start": 76,
+          "end": 77
+        }
+      ],
+      "after": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "80 (final pages), 81",
+          "start": 81,
+          "end": 81
+        },
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "82, 83 (first half)",
+          "start": 82,
+          "end": 83
+        }
+      ],
+      "partners": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "80 (final pages), 81",
+          "start": 81,
+          "end": 81,
+          "common": [
+            80
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 54,
+      "episode_title": "His Butler, Locking Up",
+      "episode_type": "canon",
+      "sentence": "80 (final pages), 81",
+      "wait": "worded_entry",
+      "why": "80 (final pages)",
+      "writer": "manual",
+      "start": 81,
+      "end": 81,
+      "notes": [],
+      "before": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "75 (p.17-end), 76-77",
+          "start": 76,
+          "end": 77
+        },
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "78-80 (ch80 all but its final pages)",
+          "start": 78,
+          "end": 80
+        }
+      ],
+      "after": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "82, 83 (first half)",
+          "start": 82,
+          "end": 83
+        },
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "83 (second half), 84",
+          "start": 83,
+          "end": 84
+        }
+      ],
+      "partners": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "78-80 (ch80 all but its final pages)",
+          "start": 78,
+          "end": 80,
+          "common": [
+            80
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 55,
+      "episode_title": "His Butler, Having a Laugh",
+      "episode_type": "canon",
+      "sentence": "82, 83 (first half)",
+      "wait": "worded_entry",
+      "why": "83 (first half)",
+      "writer": "manual",
+      "start": 82,
+      "end": 83,
+      "notes": [],
+      "before": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "78-80 (ch80 all but its final pages)",
+          "start": 78,
+          "end": 80
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "80 (final pages), 81",
+          "start": 81,
+          "end": 81
+        }
+      ],
+      "after": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "83 (second half), 84",
+          "start": 83,
+          "end": 84
+        },
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "85, 86 (opening pages: the German werewolf-forest prologue, as the closing/teaser scene)",
+          "start": 85,
+          "end": 85
+        }
+      ],
+      "partners": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "83 (second half), 84",
+          "start": 83,
+          "end": 84,
+          "common": [
+            83
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 56,
+      "episode_title": "His Butler, Assenting",
+      "episode_type": "canon",
+      "sentence": "83 (second half), 84",
+      "wait": "worded_entry",
+      "why": "83 (second half)",
+      "writer": "manual",
+      "start": 83,
+      "end": 84,
+      "notes": [],
+      "before": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "80 (final pages), 81",
+          "start": 81,
+          "end": 81
+        },
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "82, 83 (first half)",
+          "start": 82,
+          "end": 83
+        }
+      ],
+      "after": [
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "85, 86 (opening pages: the German werewolf-forest prologue, as the closing/teaser scene)",
+          "start": 85,
+          "end": 85
+        },
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "86-87, 88 (p.1-11)",
+          "start": 86,
+          "end": 88
+        }
+      ],
+      "partners": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "82, 83 (first half)",
+          "start": 82,
+          "end": 83,
+          "common": [
+            83
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 57,
+      "episode_title": "His Butler, Taking Off",
+      "episode_type": "canon",
+      "sentence": "85, 86 (opening pages: the German werewolf-forest prologue, as the closing/teaser scene)",
+      "wait": "worded_entry",
+      "why": "86 (opening pages: the German werewolf-forest prologue, as the closing/teaser scene)",
+      "writer": "manual",
+      "start": 85,
+      "end": 85,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "85, 86 (opening pages)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch85 standalone epilogue (shopping day in London) plus the ch86 werewolf-forest prologue as a season-ending teaser; ep58 restarts ch86 in full"
+        }
+      ],
+      "before": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "82, 83 (first half)",
+          "start": 82,
+          "end": 83
+        },
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "83 (second half), 84",
+          "start": 83,
+          "end": 84
+        }
+      ],
+      "after": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "86-87, 88 (p.1-11)",
+          "start": 86,
+          "end": 88
+        },
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "88 (p.12-27), 89 (p.1-32)",
+          "start": 88,
+          "end": 89
+        }
+      ],
+      "partners": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "86-87, 88 (p.1-11)",
+          "start": 86,
+          "end": 88,
+          "common": [
+            86
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 58,
+      "episode_title": "His Butler, Doing Fieldwork",
+      "episode_type": "canon",
+      "sentence": "86-87, 88 (p.1-11)",
+      "wait": "worded_entry",
+      "why": "88 (p.1-11)",
+      "writer": "manual",
+      "start": 86,
+      "end": 88,
+      "notes": [],
+      "before": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "83 (second half), 84",
+          "start": 83,
+          "end": 84
+        },
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "85, 86 (opening pages: the German werewolf-forest prologue, as the closing/teaser scene)",
+          "start": 85,
+          "end": 85
+        }
+      ],
+      "after": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "88 (p.12-27), 89 (p.1-32)",
+          "start": 88,
+          "end": 89
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "89 (p.33-37), 90, 91 (p.1-10)",
+          "start": 90,
+          "end": 91
+        }
+      ],
+      "partners": [
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "85, 86 (opening pages: the German werewolf-forest prologue, as the closing/teaser scene)",
+          "start": 85,
+          "end": 85,
+          "common": [
+            86
+          ]
+        },
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "88 (p.12-27), 89 (p.1-32)",
+          "start": 88,
+          "end": 89,
+          "common": [
+            88
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 59,
+      "episode_title": "His Butler, Sounding the Alarm",
+      "episode_type": "canon",
+      "sentence": "88 (p.12-27), 89 (p.1-32)",
+      "wait": "worded_entry",
+      "why": "88 (p.12-27)",
+      "writer": "manual",
+      "start": 88,
+      "end": 89,
+      "notes": [],
+      "before": [
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "85, 86 (opening pages: the German werewolf-forest prologue, as the closing/teaser scene)",
+          "start": 85,
+          "end": 85
+        },
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "86-87, 88 (p.1-11)",
+          "start": 86,
+          "end": 88
+        }
+      ],
+      "after": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "89 (p.33-37), 90, 91 (p.1-10)",
+          "start": 90,
+          "end": 91
+        },
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "91 (p.11-28), 92 (p.1-22)",
+          "start": 91,
+          "end": 92
+        }
+      ],
+      "partners": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "86-87, 88 (p.1-11)",
+          "start": 86,
+          "end": 88,
+          "common": [
+            88
+          ]
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "89 (p.33-37), 90, 91 (p.1-10)",
+          "start": 90,
+          "end": 91,
+          "common": [
+            89
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 60,
+      "episode_title": "His Butler, On Loan",
+      "episode_type": "canon",
+      "sentence": "89 (p.33-37), 90, 91 (p.1-10)",
+      "wait": "worded_entry",
+      "why": "89 (p.33-37)",
+      "writer": "manual",
+      "start": 90,
+      "end": 91,
+      "notes": [],
+      "before": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "86-87, 88 (p.1-11)",
+          "start": 86,
+          "end": 88
+        },
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "88 (p.12-27), 89 (p.1-32)",
+          "start": 88,
+          "end": 89
+        }
+      ],
+      "after": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "91 (p.11-28), 92 (p.1-22)",
+          "start": 91,
+          "end": 92
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "92 (p.22-35), 93",
+          "start": 92,
+          "end": 93
+        }
+      ],
+      "partners": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "88 (p.12-27), 89 (p.1-32)",
+          "start": 88,
+          "end": 89,
+          "common": [
+            89
+          ]
+        },
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "91 (p.11-28), 92 (p.1-22)",
+          "start": 91,
+          "end": 92,
+          "common": [
+            91
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 61,
+      "episode_title": "His Butler, Serving",
+      "episode_type": "canon",
+      "sentence": "91 (p.11-28), 92 (p.1-22)",
+      "wait": "worded_entry",
+      "why": "91 (p.11-28)",
+      "writer": "manual",
+      "start": 91,
+      "end": 92,
+      "notes": [],
+      "before": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "88 (p.12-27), 89 (p.1-32)",
+          "start": 88,
+          "end": 89
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "89 (p.33-37), 90, 91 (p.1-10)",
+          "start": 90,
+          "end": 91
+        }
+      ],
+      "after": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "92 (p.22-35), 93",
+          "start": 92,
+          "end": 93
+        },
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "94-95",
+          "start": 94,
+          "end": 95
+        }
+      ],
+      "partners": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "89 (p.33-37), 90, 91 (p.1-10)",
+          "start": 90,
+          "end": 91,
+          "common": [
+            91
+          ]
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "92 (p.22-35), 93",
+          "start": 92,
+          "end": 93,
+          "common": [
+            92
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 62,
+      "episode_title": "His Butler, Descending",
+      "episode_type": "canon",
+      "sentence": "92 (p.22-35), 93",
+      "wait": "worded_entry",
+      "why": "92 (p.22-35)",
+      "writer": "manual",
+      "start": 92,
+      "end": 93,
+      "notes": [],
+      "before": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "89 (p.33-37), 90, 91 (p.1-10)",
+          "start": 90,
+          "end": 91
+        },
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "91 (p.11-28), 92 (p.1-22)",
+          "start": 91,
+          "end": 92
+        }
+      ],
+      "after": [
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "94-95",
+          "start": 94,
+          "end": 95
+        },
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "96-97",
+          "start": 96,
+          "end": 97
+        }
+      ],
+      "partners": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "91 (p.11-28), 92 (p.1-22)",
+          "start": 91,
+          "end": 92,
+          "common": [
+            92
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 66,
+      "episode_title": "His Butler, Crossing Paths",
+      "episode_type": "canon",
+      "sentence": "100, 101 (p.1-15)",
+      "wait": "worded_entry",
+      "why": "101 (p.1-15)",
+      "writer": "manual",
+      "start": 100,
+      "end": 101,
+      "notes": [],
+      "before": [
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "96-97",
+          "start": 96,
+          "end": 97
+        },
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": "98-99",
+          "start": 98,
+          "end": 99
+        }
+      ],
+      "after": [
+        {
+          "episode": 67,
+          "episode_type": "canon",
+          "sentence": "101 (p.15-26), 102, 103 (C-part only: opening page(s) before the reaper-genealogy reveal)",
+          "start": 101,
+          "end": 103
+        },
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "103-104",
+          "start": 103,
+          "end": 104
+        }
+      ],
+      "partners": [
+        {
+          "episode": 67,
+          "episode_type": "canon",
+          "sentence": "101 (p.15-26), 102, 103 (C-part only: opening page(s) before the reaper-genealogy reveal)",
+          "start": 101,
+          "end": 103,
+          "common": [
+            101
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 67,
+      "episode_title": "His Butler, Mopping Up",
+      "episode_type": "canon",
+      "sentence": "101 (p.15-26), 102, 103 (C-part only: opening page(s) before the reaper-genealogy reveal)",
+      "wait": "worded_entry",
+      "why": "101 (p.15-26)",
+      "writer": "manual",
+      "start": 101,
+      "end": 103,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "103",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): C-part tease stops one page short of ch103's reaper-genealogy reveal; fandom lists 101-102 only, wiki.gg 101-103"
+        }
+      ],
+      "before": [
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": "98-99",
+          "start": 98,
+          "end": 99
+        },
+        {
+          "episode": 66,
+          "episode_type": "canon",
+          "sentence": "100, 101 (p.1-15)",
+          "start": 100,
+          "end": 101
+        }
+      ],
+      "after": [
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "103-104",
+          "start": 103,
+          "end": 104
+        },
+        {
+          "episode": 69,
+          "episode_type": "canon",
+          "sentence": "105-106, 107 (p.1-15)",
+          "start": 105,
+          "end": 107
+        }
+      ],
+      "partners": [
+        {
+          "episode": 66,
+          "episode_type": "canon",
+          "sentence": "100, 101 (p.1-15)",
+          "start": 100,
+          "end": 101,
+          "common": [
+            101
+          ]
+        },
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "103-104",
+          "start": 103,
+          "end": 104,
+          "common": [
+            103
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 68,
+      "episode_title": "His Butler, Much Unknown",
+      "episode_type": "canon",
+      "sentence": "103-104",
+      "wait": "shared_chapter",
+      "why": "103, also ep 67",
+      "writer": "manual",
+      "start": 103,
+      "end": 104,
+      "notes": [],
+      "before": [
+        {
+          "episode": 66,
+          "episode_type": "canon",
+          "sentence": "100, 101 (p.1-15)",
+          "start": 100,
+          "end": 101
+        },
+        {
+          "episode": 67,
+          "episode_type": "canon",
+          "sentence": "101 (p.15-26), 102, 103 (C-part only: opening page(s) before the reaper-genealogy reveal)",
+          "start": 101,
+          "end": 103
+        }
+      ],
+      "after": [
+        {
+          "episode": 69,
+          "episode_type": "canon",
+          "sentence": "105-106, 107 (p.1-15)",
+          "start": 105,
+          "end": 107
+        },
+        {
+          "episode": 70,
+          "episode_type": "canon",
+          "sentence": "107 (p.16-38), 108",
+          "start": 107,
+          "end": 108
+        }
+      ],
+      "partners": [
+        {
+          "episode": 67,
+          "episode_type": "canon",
+          "sentence": "101 (p.15-26), 102, 103 (C-part only: opening page(s) before the reaper-genealogy reveal)",
+          "start": 101,
+          "end": 103,
+          "common": [
+            103
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 69,
+      "episode_title": "His Butler, Calling",
+      "episode_type": "canon",
+      "sentence": "105-106, 107 (p.1-15)",
+      "wait": "worded_entry",
+      "why": "107 (p.1-15)",
+      "writer": "manual",
+      "start": 105,
+      "end": 107,
+      "notes": [],
+      "before": [
+        {
+          "episode": 67,
+          "episode_type": "canon",
+          "sentence": "101 (p.15-26), 102, 103 (C-part only: opening page(s) before the reaper-genealogy reveal)",
+          "start": 101,
+          "end": 103
+        },
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "103-104",
+          "start": 103,
+          "end": 104
+        }
+      ],
+      "after": [
+        {
+          "episode": 70,
+          "episode_type": "canon",
+          "sentence": "107 (p.16-38), 108",
+          "start": 107,
+          "end": 108
+        }
+      ],
+      "partners": [
+        {
+          "episode": 70,
+          "episode_type": "canon",
+          "sentence": "107 (p.16-38), 108",
+          "start": 107,
+          "end": 108,
+          "common": [
+            107
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 70,
+      "episode_title": "His Butler, Submerged",
+      "episode_type": "canon",
+      "sentence": "107 (p.16-38), 108",
+      "wait": "worded_entry",
+      "why": "107 (p.16-38)",
+      "writer": "manual",
+      "start": 107,
+      "end": 108,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "108 (+1 page of 109 per wiki.gg)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): finale runs past the Emerald Witch Arc proper (86-107) into ch108, which fandom files under the Blue Cult Arc; wiki.gg additionally claims a single page of ch109 was animated"
+        }
+      ],
+      "before": [
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "103-104",
+          "start": 103,
+          "end": 104
+        },
+        {
+          "episode": 69,
+          "episode_type": "canon",
+          "sentence": "105-106, 107 (p.1-15)",
+          "start": 105,
+          "end": 107
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 69,
+          "episode_type": "canon",
+          "sentence": "105-106, 107 (p.1-15)",
+          "start": 105,
+          "end": 107,
+          "common": [
+            107
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

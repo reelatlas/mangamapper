@@ -1,0 +1,173 @@
+{
+ "series_id": "fairy-tail",
+ "lists": [
+  {
+   "episode": 69,
+   "sentence": "165 (p.1-16)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 165,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 16,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "165 (p.1-16)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 76 (165-166) and ep 155 (165, 266) also name 165; ep 76 resumes the chapter, so pages 1-16 here are the share."
+  },
+  {
+   "episode": 76,
+   "sentence": "165-166",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 165,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "165-166"
+    },
+    {
+     "chapter": 166,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "165-166"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Split at the boundary: ep 69 reads '165 (p.1-16)', so 165 is partial here; pages left null since this sentence gives none (ep 69's notes say it resumes from p.17). Ep 155 also names 165."
+  },
+  {
+   "episode": 155,
+   "sentence": "165, 266",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 165,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "165"
+    },
+    {
+     "chapter": 266,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "266"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "165 is outside the stored START-END 266 to 266: the list jumps (165 sits far from 261-268). Chapter 165 is also in eps 69 and 76; possibly a typo for 265, unverified."
+  },
+  {
+   "episode": 245,
+   "sentence": "379-380",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 379,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "379-380"
+    },
+    {
+     "chapter": 380,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "379-380"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Split at the boundary: ep 246 reads '380 (p.22-end)', so 380 is partial here; pages left null since this sentence gives none (ep 246's notes say ep 245 stops at p.21)."
+  },
+  {
+   "episode": 246,
+   "sentence": "380 (p.22-end)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 380,
+     "extent": "partially_adapted",
+     "pages_from": 22,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "380 (p.22-end)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "'p.22-end' read as pages_from 22, to the end of the chapter."
+  },
+  {
+   "episode": 256,
+   "sentence": "398 (from p.12 to the end; ch 398 p.6-11 replaced by the anime-original Laxus vs Tempester fight)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 398,
+     "extent": "partially_adapted",
+     "pages_from": 12,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "398 (from p.12 to the end"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Pages 6-11 of ch 398 are replaced by an anime-original fight; the sentence's from p.12 is read as the row."
+  }
+ ]
+}

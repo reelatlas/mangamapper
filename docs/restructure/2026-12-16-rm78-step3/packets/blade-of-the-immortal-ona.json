@@ -1,0 +1,59 @@
+{
+  "series_id": "blade-of-the-immortal-ona",
+  "title": "Blade of the Immortal (ONA)",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 9,
+      "episode_title": "Act Nine – Gathering",
+      "episode_type": "canon",
+      "sentence": "32-45 (Rin thread only)",
+      "wait": "worded_entry",
+      "why": "32-45 (Rin thread only)",
+      "writer": "manual",
+      "start": 32,
+      "end": 45,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "32-57",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Four Dark Horse volumes (The Gathering I-II, Secrets, Beasts) in two episodes; Manji's dismemberment by the Itto-ryu trio is dropped entirely."
+        }
+      ],
+      "before": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "21-24",
+          "start": 21,
+          "end": 24
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "25-31",
+          "start": 25,
+          "end": 31
+        }
+      ],
+      "after": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "46-57",
+          "start": 46,
+          "end": 57
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "58-65",
+          "start": 58,
+          "end": 65
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

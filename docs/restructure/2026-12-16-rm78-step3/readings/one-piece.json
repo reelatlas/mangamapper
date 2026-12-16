@@ -1,0 +1,717 @@
+{
+ "series_id": "one-piece",
+ "lists": [
+  {
+   "episode": 93,
+   "sentence": "158 (p.2-3, 14-16)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 158,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 3,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "158 (p.2-3, 14-16)"
+    },
+    {
+     "chapter": 158,
+     "extent": "partially_adapted",
+     "pages_from": 14,
+     "pages_to": 16,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "158 (p.2-3, 14-16)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 94 has 157-158; the notes put the middle of ch 158 (p.4-13) in ep 94"
+  },
+  {
+   "episode": 94,
+   "sentence": "157-158",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 157,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "157-158"
+    },
+    {
+     "chapter": 158,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "157-158"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 93 has 158 (p.2-3, 14-16), a part of ch 158 that this sentence does not name as a part; 157 is outside START 158 to END 158 and is read as a jump of the list"
+  },
+  {
+   "episode": 195,
+   "sentence": "302, 303 (p.2-3, 10-11, 14)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 302,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "302"
+    },
+    {
+     "chapter": 303,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 3,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "303 (p.2-3, 10-11, 14)"
+    },
+    {
+     "chapter": 303,
+     "extent": "partially_adapted",
+     "pages_from": 10,
+     "pages_to": 11,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "303 (p.2-3, 10-11, 14)"
+    },
+    {
+     "chapter": 303,
+     "extent": "partially_adapted",
+     "pages_from": 14,
+     "pages_to": 14,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "303 (p.2-3, 10-11, 14)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ch 303 other pages are in ep 203 (p.16-18) and ep 207 (303-305)"
+  },
+  {
+   "episode": 203,
+   "sentence": "303 (p.16-18)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 303,
+     "extent": "partially_adapted",
+     "pages_from": 16,
+     "pages_to": 18,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "303 (p.16-18)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 195 and ep 207 also touch ch 303"
+  },
+  {
+   "episode": 207,
+   "sentence": "303-305",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 303,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "303-305"
+    },
+    {
+     "chapter": 304,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "303-305"
+    },
+    {
+     "chapter": 305,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "303-305"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ch 303 pages in ep 195 (p.2-3, 10-11, 14) and ep 203 (p.16-18) are scraps elsewhere; ep 208 has 305-306"
+  },
+  {
+   "episode": 208,
+   "sentence": "305-306",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 305,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "305-306"
+    },
+    {
+     "chapter": 306,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "305-306"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 209 has 306 (p.17-19), a three-page tail, read as a scrap elsewhere: 306 stays whole"
+  },
+  {
+   "episode": 209,
+   "sentence": "306 (p.17-19), 307",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 306,
+     "extent": "partially_adapted",
+     "pages_from": 17,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "306 (p.17-19)"
+    },
+    {
+     "chapter": 307,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "307"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 210,
+   "sentence": "308, 309 (p.2-17)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 308,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "308"
+    },
+    {
+     "chapter": 309,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 17,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "309 (p.2-17)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 211,
+   "sentence": "310 (p.2-19), 311 (p.2-19)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 310,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "310 (p.2-19)"
+    },
+    {
+     "chapter": 311,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "311 (p.2-19)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 212,
+   "sentence": "312 (p.2-19), 313 (p.2-11)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 312,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "312 (p.2-19)"
+    },
+    {
+     "chapter": 313,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 11,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "313 (p.2-11)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 217,
+   "sentence": "313 (p.12-19), 314",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 313,
+     "extent": "partially_adapted",
+     "pages_from": 12,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "313 (p.12-19)"
+    },
+    {
+     "chapter": 314,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "314"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 219,
+   "sentence": "317 (p.2-21), 318 (p.2-17)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 317,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 21,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "317 (p.2-21)"
+    },
+    {
+     "chapter": 318,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 17,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "318 (p.2-17)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 226,
+   "sentence": "318",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 318,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "318"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 219 has 317 (p.2-21), 318 (p.2-17): far-off overlap, 318 written as the sentence says"
+  },
+  {
+   "episode": 417,
+   "sentence": "522-523",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 522,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "522-523"
+    },
+    {
+     "chapter": 523,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "522-523"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 418 has 523 (p.14-17) and ep 419 has 523 (p.18-19), scraps elsewhere: 523 stays whole"
+  },
+  {
+   "episode": 418,
+   "sentence": "523 (p.14-17)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 523,
+     "extent": "partially_adapted",
+     "pages_from": 14,
+     "pages_to": 17,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "523 (p.14-17)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 419,
+   "sentence": "523 (p.18-19), 524 (p.8-9, 13-14)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 523,
+     "extent": "partially_adapted",
+     "pages_from": 18,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "523 (p.18-19)"
+    },
+    {
+     "chapter": 524,
+     "extent": "partially_adapted",
+     "pages_from": 8,
+     "pages_to": 9,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "524 (p.8-9, 13-14)"
+    },
+    {
+     "chapter": 524,
+     "extent": "partially_adapted",
+     "pages_from": 13,
+     "pages_to": 14,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "524 (p.8-9, 13-14)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "524 is just after END 523. Eps 420 and 421 also take 524 (overlap)."
+  },
+  {
+   "episode": 420,
+   "sentence": "524 (p.2-3, 6-7)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 524,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 3,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "524 (p.2-3, 6-7)"
+    },
+    {
+     "chapter": 524,
+     "extent": "partially_adapted",
+     "pages_from": 6,
+     "pages_to": 7,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "524 (p.2-3, 6-7)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 421,
+   "sentence": "524",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 524,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "524"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 419 and ep 420 take pages of ch 524"
+  },
+  {
+   "episode": 737,
+   "sentence": "794 (first half)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 794,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "794 (first half)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 738 has 794-795"
+  },
+  {
+   "episode": 738,
+   "sentence": "794-795",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 794,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "794-795"
+    },
+    {
+     "chapter": 795,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "794-795"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "split at the boundary: ep 737 has \"794 (first half)\", so 794 is partial here too"
+  },
+  {
+   "episode": 886,
+   "sentence": "907 (p.7-16)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 907,
+     "extent": "partially_adapted",
+     "pages_from": 7,
+     "pages_to": 16,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "907 (p.7-16)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 887 has 907 bare"
+  },
+  {
+   "episode": 887,
+   "sentence": "907",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 907,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "907"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "split at the boundary: ep 886 has \"907 (p.7-16)\", so 907 is partial here too, pages not written"
+  }
+ ]
+}

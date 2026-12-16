@@ -1,0 +1,219 @@
+{
+ "series_id": "black-clover",
+ "lists": [
+  {
+   "episode": 65,
+   "sentence": "101-102",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 101,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "101-102"
+    },
+    {
+     "chapter": 102,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "101-102"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 67 has \"102 (p.9-18), 103 (p.1-14)\": ch 102 is shared with a non-adjacent episode, overlap only"
+  },
+  {
+   "episode": 67,
+   "sentence": "102 (p.9-18), 103 (p.1-14)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 102,
+     "extent": "partially_adapted",
+     "pages_from": 9,
+     "pages_to": 18,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "102 (p.9-18)"
+    },
+    {
+     "chapter": 103,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 14,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "103 (p.1-14)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 65 has 101-102 bare and ep 69 has 103-104 bare: overlaps"
+  },
+  {
+   "episode": 69,
+   "sentence": "103-104",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 103,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "103-104"
+    },
+    {
+     "chapter": 104,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "103-104"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 67 has \"103 (p.1-14)\": overlap"
+  },
+  {
+   "episode": 84,
+   "sentence": "132-133",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 132,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "132-133"
+    },
+    {
+     "chapter": 133,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "132-133"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 85 has \"133 (p.6-9)\" (4 pages, a scrap by count), so ch 133 stays whole here"
+  },
+  {
+   "episode": 85,
+   "sentence": "133 (p.6-9)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 133,
+     "extent": "partially_adapted",
+     "pages_from": 6,
+     "pages_to": 9,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "133 (p.6-9)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 84 and ep 87 have ch 133 bare"
+  },
+  {
+   "episode": 87,
+   "sentence": "133-134",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 133,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "133-134"
+    },
+    {
+     "chapter": 134,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "133-134"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 85 has \"133 (p.6-9)\": overlap"
+  },
+  {
+   "episode": 88,
+   "sentence": "135 (p.1-17)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 135,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 17,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "135 (p.1-17)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "a note calls it the whole of ch 135 (17 pages); written as the sentence has it, with pages"
+  }
+ ]
+}

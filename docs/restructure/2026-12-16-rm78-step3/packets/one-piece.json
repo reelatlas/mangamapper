@@ -1,0 +1,1496 @@
+{
+  "series_id": "one-piece",
+  "title": "ONE PIECE",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 93,
+      "episode_title": "Off to the Desert Kingdom! The Rain-Summoning Powder and the Rebel Army!",
+      "episode_type": "mixed",
+      "sentence": "158 (p.2-3, 14-16)",
+      "wait": "worded_entry",
+      "why": "158 (p.2-3, 14-16)",
+      "writer": "manual",
+      "start": 158,
+      "end": 158,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "158 (p.2-3, 14-16)",
+          "note": "weight: significant — because these pages are a story-carrying scene and this episode is their SOLE adaptation: the crew waiting at Nanohana and spotting Mr. 3's ship (p.2-3) and the perfume-shop scene in which Vivi sets the arc's destination — reach Yuba, talk Koza out of the rebellion — followed by Usopp noticing the captain has vanished (p.14-16). NEW material, not a duplicate: ep 94 plays p.4-13 (Ace, Smoker, Luffy's rocket) and never restages the crew's Yuba decision. Roughly a third of the episode; the remainder (Luffy burning the Dance Powder with Kamonegi, Chopper's truck ride, the early introduction of Koza and Matsuge — Matsuge debuts in ch 162 in the manga) is anime-original, hence mixed under T28. [batch 21 wave 1 (2026-09-04; T4 contradictions by chapter accounting; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "158",
+          "note": "Ch 158 is un-cross-cut across two episodes: ep 93 takes the chapter's opening (p.2-3) and its late crew scene (p.14-16), ep 94 takes the middle (p.4-13) together with ch 157 p.12-17. The page partition is exact and comes from OPwiki's per-episode 'Umgesetzte Kapitel' fields, which partition each shared chapter exactly once across rows (the bleach 152-159 shape). [batch 21 wave 1 (2026-09-04; T4 contradictions by chapter accounting; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "142, 154-155",
+          "start": 154,
+          "end": 155
+        },
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "155-157",
+          "start": 155,
+          "end": 157
+        }
+      ],
+      "after": [
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "157-158",
+          "start": 158,
+          "end": 158
+        },
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "159",
+          "start": 159,
+          "end": 159
+        }
+      ],
+      "partners": [
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "157-158",
+          "start": 158,
+          "end": 158,
+          "common": [
+            158
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 94,
+      "episode_title": "The Heroes' Reunion! His Name Is Fire Fist Ace!",
+      "episode_type": "canon",
+      "sentence": "157-158",
+      "wait": "outside_start_end",
+      "why": "157 outside 158 to 158",
+      "writer": "afg",
+      "start": 158,
+      "end": 158,
+      "notes": [],
+      "before": [
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "155-157",
+          "start": 155,
+          "end": 157
+        },
+        {
+          "episode": 93,
+          "episode_type": "mixed",
+          "sentence": "158 (p.2-3, 14-16)",
+          "start": 158,
+          "end": 158
+        }
+      ],
+      "after": [
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "159",
+          "start": 159,
+          "end": 159
+        },
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "159-161",
+          "start": 159,
+          "end": 161
+        }
+      ],
+      "partners": [
+        {
+          "episode": 93,
+          "episode_type": "mixed",
+          "sentence": "158 (p.2-3, 14-16)",
+          "start": 158,
+          "end": 158,
+          "common": [
+            158
+          ]
+        },
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "155-157",
+          "start": 155,
+          "end": 157,
+          "common": [
+            157
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 195,
+      "episode_title": "Off to the Blue Sea!! A Heartfelt Finale!!",
+      "episode_type": "canon",
+      "sentence": "302, 303 (p.2-3, 10-11, 14)",
+      "wait": "worded_entry",
+      "why": "303 (p.2-3, 10-11, 14)",
+      "writer": "manual",
+      "start": 302,
+      "end": 303,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "303",
+          "note": "The studio replaces the source's own landing beat and hooks the next (anime-original) arc: in ch 303 the Merry lands in the Blue Sea and is met by a tsunami of sea monkeys; in ep 195 it lands inside the fortified waters of a Marine base, which starts the 11-episode G-8 arc (196-206). AFG states the substitution ('In the manga, the Going Merry falls directly into the middle of the Blue Sea, but in the anime, the Going Merry gets trapped in the closed and heavily fortified waters of a marine base') and sizes it: the manga runs 1:50-15:58, so the studio material is the closing ~5 minutes (plus the padded octopus-balloon descent). T28 faithfulness clause: a studio-made closing scene inside an otherwise faithful adaptation is a divergence, NEVER weighed toward mixed (the FotNS-130 Buron shape). Also note the omissions inside ch 303 — p.4-9, 13 (Doflamingo punishing Bellamy) go to ep 207 and p.16-19 to eps 203 and 225. [batch 21 wave 1 (2026-09-04; T4 contradictions by chapter accounting; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 193,
+          "episode_type": "canon",
+          "sentence": "299-300",
+          "start": 299,
+          "end": 300
+        },
+        {
+          "episode": 194,
+          "episode_type": "canon",
+          "sentence": "301",
+          "start": 301,
+          "end": 301
+        }
+      ],
+      "after": [
+        {
+          "episode": 203,
+          "episode_type": "mixed",
+          "sentence": "303 (p.16-18)",
+          "start": 303,
+          "end": 303
+        },
+        {
+          "episode": 207,
+          "episode_type": "canon",
+          "sentence": "303-305",
+          "start": 303,
+          "end": 305
+        }
+      ],
+      "partners": [
+        {
+          "episode": 203,
+          "episode_type": "mixed",
+          "sentence": "303 (p.16-18)",
+          "start": 303,
+          "end": 303,
+          "common": [
+            303
+          ]
+        },
+        {
+          "episode": 207,
+          "episode_type": "canon",
+          "sentence": "303-305",
+          "start": 303,
+          "end": 305,
+          "common": [
+            303
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 203,
+      "episode_title": "The Pirate Ship Disappears! Fortress Battle, Round #2!",
+      "episode_type": "mixed",
+      "sentence": "303 (p.16-18)",
+      "wait": "worded_entry",
+      "why": "303 (p.16-18)",
+      "writer": "manual",
+      "start": 303,
+      "end": 303,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "303 (p.16-18)",
+          "note": "weight: significant — because the pages are a full scene of the source, this episode is their sole adaptation, and they progress the story: the crew's division of the Skypiea gold, Nami claiming 80%, the realisation that the Merry needs a proper yard, and Luffy's decision that the next crewmate will be a shipwright (and then a musician) — the hinge into the Water 7 saga. AFG sizes it: 'we only watch from minute 13:35 to 19:58' ≈ 6m23s, about a third of the episode (part of that window is a recycled Merry flashback montage — Usopp joining, Nami leaving Cocoyasi, Reverse Mountain, Skypiea — which is recap and carries no weight). The scene is RESTAGED in the G-8 situation the manga does not have (AFG: 'In the manga, this also happens, but they are neither captured nor have they lost the gold'), which is why the row is mixed and not canon. Upgrades the stored graft{303}. [batch 21 wave 1 (2026-09-04; T4 contradictions by chapter accounting; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "303",
+          "note": "Ch 303 is split across four episodes out of page order: ep 195 (p.2-3, 10-11, 14), ep 203 (p.16-18), ep 207 (p.4-9, 13), ep 225 (p.19). p.1, 12 and 15 are unaccounted for in any source's map. The anchor on 203 is therefore a first-time-pages position on a chapter number already used as an END, per the catalog's 'pages, not numbers' line. [batch 21 wave 1 (2026-09-04; T4 contradictions by chapter accounting; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 194,
+          "episode_type": "canon",
+          "sentence": "301",
+          "start": 301,
+          "end": 301
+        },
+        {
+          "episode": 195,
+          "episode_type": "canon",
+          "sentence": "302, 303 (p.2-3, 10-11, 14)",
+          "start": 302,
+          "end": 303
+        }
+      ],
+      "after": [
+        {
+          "episode": 207,
+          "episode_type": "canon",
+          "sentence": "303-305",
+          "start": 303,
+          "end": 305
+        },
+        {
+          "episode": 208,
+          "episode_type": "canon",
+          "sentence": "305-306",
+          "start": 305,
+          "end": 306
+        }
+      ],
+      "partners": [
+        {
+          "episode": 207,
+          "episode_type": "canon",
+          "sentence": "303-305",
+          "start": 303,
+          "end": 305,
+          "common": [
+            303
+          ]
+        },
+        {
+          "episode": 195,
+          "episode_type": "canon",
+          "sentence": "302, 303 (p.2-3, 10-11, 14)",
+          "start": 302,
+          "end": 303,
+          "common": [
+            303
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 207,
+      "episode_title": "Great Adventure in Long Ring Long Land!",
+      "episode_type": "canon",
+      "sentence": "303-305",
+      "wait": "shared_chapter",
+      "why": "303, also ep 195, 203",
+      "writer": "afg",
+      "start": 303,
+      "end": 305,
+      "notes": [],
+      "before": [
+        {
+          "episode": 195,
+          "episode_type": "canon",
+          "sentence": "302, 303 (p.2-3, 10-11, 14)",
+          "start": 302,
+          "end": 303
+        },
+        {
+          "episode": 203,
+          "episode_type": "mixed",
+          "sentence": "303 (p.16-18)",
+          "start": 303,
+          "end": 303
+        }
+      ],
+      "after": [
+        {
+          "episode": 208,
+          "episode_type": "canon",
+          "sentence": "305-306",
+          "start": 305,
+          "end": 306
+        },
+        {
+          "episode": 209,
+          "episode_type": "canon",
+          "sentence": "306 (p.17-19), 307",
+          "start": 307,
+          "end": 307
+        }
+      ],
+      "partners": [
+        {
+          "episode": 208,
+          "episode_type": "canon",
+          "sentence": "305-306",
+          "start": 305,
+          "end": 306,
+          "common": [
+            305
+          ]
+        },
+        {
+          "episode": 203,
+          "episode_type": "mixed",
+          "sentence": "303 (p.16-18)",
+          "start": 303,
+          "end": 303,
+          "common": [
+            303
+          ]
+        },
+        {
+          "episode": 195,
+          "episode_type": "canon",
+          "sentence": "302, 303 (p.2-3, 10-11, 14)",
+          "start": 302,
+          "end": 303,
+          "common": [
+            303
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 208,
+      "episode_title": "A Davy Back With the Foxy Pirates!",
+      "episode_type": "canon",
+      "sentence": "305-306",
+      "wait": "shared_chapter",
+      "why": "306, also ep 209",
+      "writer": "afg",
+      "start": 305,
+      "end": 306,
+      "notes": [],
+      "before": [
+        {
+          "episode": 203,
+          "episode_type": "mixed",
+          "sentence": "303 (p.16-18)",
+          "start": 303,
+          "end": 303
+        },
+        {
+          "episode": 207,
+          "episode_type": "canon",
+          "sentence": "303-305",
+          "start": 303,
+          "end": 305
+        }
+      ],
+      "after": [
+        {
+          "episode": 209,
+          "episode_type": "canon",
+          "sentence": "306 (p.17-19), 307",
+          "start": 307,
+          "end": 307
+        },
+        {
+          "episode": 210,
+          "episode_type": "canon",
+          "sentence": "308, 309 (p.2-17)",
+          "start": 308,
+          "end": 309
+        }
+      ],
+      "partners": [
+        {
+          "episode": 207,
+          "episode_type": "canon",
+          "sentence": "303-305",
+          "start": 303,
+          "end": 305,
+          "common": [
+            305
+          ]
+        },
+        {
+          "episode": 209,
+          "episode_type": "canon",
+          "sentence": "306 (p.17-19), 307",
+          "start": 307,
+          "end": 307,
+          "common": [
+            306
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 209,
+      "episode_title": "Round 1! One Lap of the Donut Race!",
+      "episode_type": "canon",
+      "sentence": "306 (p.17-19), 307",
+      "wait": "worded_entry",
+      "why": "306 (p.17-19)",
+      "writer": "manual",
+      "start": 307,
+      "end": 307,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "307-308",
+          "note": "weight: the SOURCE segment is significant — ch 307 (ep 209) and ch 308 (ep 210) ARE these episodes' plot, adapted in running order; what diverges is the size of the field. In the manga the Donut Race is 3-on-3 (Nami, Usopp, Robin vs Porche, Capote, Monda) with the other Straw Hats watching; in the anime 'all of the Straw Hats and most of Foxy's crew participates' (onepiece.fandom, Long Ring Long Land Arc page), so ep 209 eliminates Zoro and Chopper's boat and ep 210 breaks the anime-only 'Well Whatever' on the Long Cape — boats and eliminations that exist nowhere in the source. This is an EXPANSION of the source's own event, not a second plot: every named beat of ch 307 (the shore ambush by the Foxy Pirates, the crew fighting them off, Usopp's Impact Dial taking the lead, arriving at the Long Coral) and of ch 308 (the currents, the smokescreen, the whirlpool, the Two-Fish Engine, the Fake Sign, the old-woman disguise, the fake finish line, the Noro Noro reveal) is in the episodes in the chapter's own order. T28 faithfulness clause -> the rows stay CANON and this is an annotation. HONEST GAP: no source sizes the added boats' screen time; AFG, which prints a minute window on every ro"
+        },
+        {
+          "kind": "partial",
+          "chapters": "306 (p.17-19)",
+          "note": "weight: sliver — because it is a THREE-page leading tail of ch 306 (the Davy Back Fight's first-event rules: three members per crew, a boat built from three barrels and two oars, one lap of the island, an Eternal Pose each) used as the episode's opening; ep 208 adapts ch 306 p.1-16, the bulk. The material is NEW here (ep 208 stops before it), not a duplicate, but at 3 pages it is under A10's <=5-page bar, which is why this verdict proposes moving ep 209's START to 307 and keeping these pages in chapters_adapted. Sources: OPwiki 'Episode 209 = Kapitel 306 (S. 17-19), Kapitel 307' against 'Episode 208 = Kapitel 305 (S. 6-19), Kapitel 306 (S. 1-16)'; the fandom arc page's {{Qref|name=c306|chap=306|ep=208|ep2=209}}. [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 207,
+          "episode_type": "canon",
+          "sentence": "303-305",
+          "start": 303,
+          "end": 305
+        },
+        {
+          "episode": 208,
+          "episode_type": "canon",
+          "sentence": "305-306",
+          "start": 305,
+          "end": 306
+        }
+      ],
+      "after": [
+        {
+          "episode": 210,
+          "episode_type": "canon",
+          "sentence": "308, 309 (p.2-17)",
+          "start": 308,
+          "end": 309
+        },
+        {
+          "episode": 211,
+          "episode_type": "canon",
+          "sentence": "310 (p.2-19), 311 (p.2-19)",
+          "start": 310,
+          "end": 311
+        }
+      ],
+      "partners": [
+        {
+          "episode": 208,
+          "episode_type": "canon",
+          "sentence": "305-306",
+          "start": 305,
+          "end": 306,
+          "common": [
+            306
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 210,
+      "episode_title": "Silver Fox Foxy! The Merciless Interference!",
+      "episode_type": "canon",
+      "sentence": "308, 309 (p.2-17)",
+      "wait": "worded_entry",
+      "why": "309 (p.2-17)",
+      "writer": "manual",
+      "start": 308,
+      "end": 309,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "307-308",
+          "note": "weight: the SOURCE segment is significant — ch 307 (ep 209) and ch 308 (ep 210) ARE these episodes' plot, adapted in running order; what diverges is the size of the field. In the manga the Donut Race is 3-on-3 (Nami, Usopp, Robin vs Porche, Capote, Monda) with the other Straw Hats watching; in the anime 'all of the Straw Hats and most of Foxy's crew participates' (onepiece.fandom, Long Ring Long Land Arc page), so ep 209 eliminates Zoro and Chopper's boat and ep 210 breaks the anime-only 'Well Whatever' on the Long Cape — boats and eliminations that exist nowhere in the source. This is an EXPANSION of the source's own event, not a second plot: every named beat of ch 307 (the shore ambush by the Foxy Pirates, the crew fighting them off, Usopp's Impact Dial taking the lead, arriving at the Long Coral) and of ch 308 (the currents, the smokescreen, the whirlpool, the Two-Fish Engine, the Fake Sign, the old-woman disguise, the fake finish line, the Noro Noro reveal) is in the episodes in the chapter's own order. T28 faithfulness clause -> the rows stay CANON and this is an annotation. HONEST GAP: no source sizes the added boats' screen time; AFG, which prints a minute window on every ro"
+        }
+      ],
+      "before": [
+        {
+          "episode": 208,
+          "episode_type": "canon",
+          "sentence": "305-306",
+          "start": 305,
+          "end": 306
+        },
+        {
+          "episode": 209,
+          "episode_type": "canon",
+          "sentence": "306 (p.17-19), 307",
+          "start": 307,
+          "end": 307
+        }
+      ],
+      "after": [
+        {
+          "episode": 211,
+          "episode_type": "canon",
+          "sentence": "310 (p.2-19), 311 (p.2-19)",
+          "start": 310,
+          "end": 311
+        },
+        {
+          "episode": 212,
+          "episode_type": "canon",
+          "sentence": "312 (p.2-19), 313 (p.2-11)",
+          "start": 312,
+          "end": 313
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 211,
+      "episode_title": "Round 2! Shoot It Into the Groggy Ring!",
+      "episode_type": "canon",
+      "sentence": "310 (p.2-19), 311 (p.2-19)",
+      "wait": "worded_entry",
+      "why": "310 (p.2-19)",
+      "writer": "manual",
+      "start": 310,
+      "end": 311,
+      "notes": [],
+      "before": [
+        {
+          "episode": 209,
+          "episode_type": "canon",
+          "sentence": "306 (p.17-19), 307",
+          "start": 307,
+          "end": 307
+        },
+        {
+          "episode": 210,
+          "episode_type": "canon",
+          "sentence": "308, 309 (p.2-17)",
+          "start": 308,
+          "end": 309
+        }
+      ],
+      "after": [
+        {
+          "episode": 212,
+          "episode_type": "canon",
+          "sentence": "312 (p.2-19), 313 (p.2-11)",
+          "start": 312,
+          "end": 313
+        },
+        {
+          "episode": 217,
+          "episode_type": "canon",
+          "sentence": "313 (p.12-19), 314",
+          "start": 313,
+          "end": 314
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 212,
+      "episode_title": "A Barrage of Red Cards in Groggy Ring!",
+      "episode_type": "canon",
+      "sentence": "312 (p.2-19), 313 (p.2-11)",
+      "wait": "worded_entry",
+      "why": "312 (p.2-19)",
+      "writer": "manual",
+      "start": 312,
+      "end": 313,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "313 (p.8-9)",
+          "note": "weight: the source segment is significant (ch 312 entire + ch 313 p.2-11 = the Groggy Ring's finish, the referee's whistle, the victory), and the divergence is a SINGLE beat inside it: at ch 313 p.8-9 Luffy names Chopper as his prize and takes him back to the crew; in ep 212 he names Tonjit's horse Shelly, who never competed. The reason is structural — the anime-original Roller Race block (eps 213-216) needs Chopper on Foxy's side — and the source beat is not lost, it is DEFERRED to ep 215, where it is already annotated graft{313 p.8-9}. onepiece.fandom's ch-313 reverse index encodes exactly this: 'Episode 212 (p. 2-11) (Some top and bottom sections are included in p. 8-9)' and 'Episode 215 (p. 8-9) (Getting Chopper back sections)'; the anime's own Anime Notes say 'In the manga, Chopper is chosen instead of Shelly'; AFG's blue note on this row says the same thing and nothing else ('the change that occurs with respect to the manga is Luffy's choice ... (You can check this in manga 313, pp. 8-9)'). T28 faithfulness clause -> canon + divergence. [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 210,
+          "episode_type": "canon",
+          "sentence": "308, 309 (p.2-17)",
+          "start": 308,
+          "end": 309
+        },
+        {
+          "episode": 211,
+          "episode_type": "canon",
+          "sentence": "310 (p.2-19), 311 (p.2-19)",
+          "start": 310,
+          "end": 311
+        }
+      ],
+      "after": [
+        {
+          "episode": 217,
+          "episode_type": "canon",
+          "sentence": "313 (p.12-19), 314",
+          "start": 313,
+          "end": 314
+        },
+        {
+          "episode": 218,
+          "episode_type": "canon",
+          "sentence": "315-316",
+          "start": 315,
+          "end": 316
+        }
+      ],
+      "partners": [
+        {
+          "episode": 217,
+          "episode_type": "canon",
+          "sentence": "313 (p.12-19), 314",
+          "start": 313,
+          "end": 314,
+          "common": [
+            313
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 217,
+      "episode_title": "The Captains Square Off! The Final Combat Round!",
+      "episode_type": "canon",
+      "sentence": "313 (p.12-19), 314",
+      "wait": "worded_entry",
+      "why": "313 (p.12-19)",
+      "writer": "manual",
+      "start": 313,
+      "end": 314,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "313-314",
+          "note": "weight: the source segment is significant (ch 313 p.12-19 + ch 314 = the Combat round: the venue moved to the Sexy Foxy, the afro, the Noro Noro Beam, the delayed barrage, the slowed cannonballs, the face bombs — this is what the episode is FOR); the anime-original share is a SLIVER of bridging: the opening scene in which Foxy reclaims Chopper, Nami bargains for Robin and Chopper, and Foxy raises the stake to 500 crewmates. It exists only because the anime-only Roller Race (213-216) cost the crew Robin, a loss the source never had — AFG's own note on this row spells the mechanism out. A second, smaller divergence from the fandom's Anime Notes: 'In the manga Usopp's speech on \"Afro Power\" happens in the dressing room before Luffy put on the afro wig. In the anime this happens while Usopp and Luffy are going to the fight' — a rearrangement inside an adapted scene. T28: the original share is a stitching scene, not a story-carrying plot of its own, and AFG prints no excision window for this row -> canon + divergence. HONEST GAP: no source times the opening negotiation; it is one scene by every summary's structure. [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix"
+        }
+      ],
+      "before": [
+        {
+          "episode": 211,
+          "episode_type": "canon",
+          "sentence": "310 (p.2-19), 311 (p.2-19)",
+          "start": 310,
+          "end": 311
+        },
+        {
+          "episode": 212,
+          "episode_type": "canon",
+          "sentence": "312 (p.2-19), 313 (p.2-11)",
+          "start": 312,
+          "end": 313
+        }
+      ],
+      "after": [
+        {
+          "episode": 218,
+          "episode_type": "canon",
+          "sentence": "315-316",
+          "start": 315,
+          "end": 316
+        },
+        {
+          "episode": 219,
+          "episode_type": "canon",
+          "sentence": "317 (p.2-21), 318 (p.2-17)",
+          "start": 317,
+          "end": 318
+        }
+      ],
+      "partners": [
+        {
+          "episode": 212,
+          "episode_type": "canon",
+          "sentence": "312 (p.2-19), 313 (p.2-11)",
+          "start": 312,
+          "end": 313,
+          "common": [
+            313
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 219,
+      "episode_title": "Epic, Heated Combat! The Fateful Final Conclusion!",
+      "episode_type": "canon",
+      "sentence": "317 (p.2-21), 318 (p.2-17)",
+      "wait": "worded_entry",
+      "why": "317 (p.2-21)",
+      "writer": "manual",
+      "start": 317,
+      "end": 318,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "318",
+          "note": "weight: the source segment is significant (ch 317 entire + ch 318 p.2-17 = Luffy reflecting the Noro Noro Beam with a mirror shard, the Gum-Gum Flail, Foxy out of bounds, the failed shoulder throw, the Jolly Roger claimed and redrawn, the Foxy Pirates' departure, the visit to Tonjit and Shelly); the anime-original share is TWO short codas. (1) The prize: in ch 318 Luffy declines to take any crewmate and takes only the flag; in the anime he also collects 497 Foxy Pirates from the anime-only 500-crew bet and immediately dismisses them — the arc page tags this passage {{Qref|name=e219|ep=219}}, i.e. sourced to the EPISODE with no chapter, and AFG's blue note describes the same swap. (2) The Tonjit coda: ch 318 ends the subplot unresolved ('Tonjit tells them that it's okay and that he can wait'); the anime resolves it with his grandson arriving on a giant mole and digging a tunnel to the clan. Both are short closers grafted onto a faithful adaptation. T28 faithfulness clause -> canon + divergence. [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 217,
+          "episode_type": "canon",
+          "sentence": "313 (p.12-19), 314",
+          "start": 313,
+          "end": 314
+        },
+        {
+          "episode": 218,
+          "episode_type": "canon",
+          "sentence": "315-316",
+          "start": 315,
+          "end": 316
+        }
+      ],
+      "after": [
+        {
+          "episode": 226,
+          "episode_type": "mixed",
+          "sentence": "318",
+          "start": 318,
+          "end": 318
+        },
+        {
+          "episode": 227,
+          "episode_type": "canon",
+          "sentence": "319-320",
+          "start": 319,
+          "end": 320
+        }
+      ],
+      "partners": [
+        {
+          "episode": 226,
+          "episode_type": "mixed",
+          "sentence": "318",
+          "start": 318,
+          "end": 318,
+          "common": [
+            318
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 226,
+      "episode_title": "The Guy Who’s the Closest To Invincible? And the Most Dangerous Man!",
+      "episode_type": "mixed",
+      "sentence": "318",
+      "wait": "shared_chapter",
+      "why": "318, also ep 219",
+      "writer": "afg",
+      "start": 318,
+      "end": 318,
+      "notes": [],
+      "before": [
+        {
+          "episode": 218,
+          "episode_type": "canon",
+          "sentence": "315-316",
+          "start": 315,
+          "end": 316
+        },
+        {
+          "episode": 219,
+          "episode_type": "canon",
+          "sentence": "317 (p.2-21), 318 (p.2-17)",
+          "start": 317,
+          "end": 318
+        }
+      ],
+      "after": [
+        {
+          "episode": 227,
+          "episode_type": "canon",
+          "sentence": "319-320",
+          "start": 319,
+          "end": 320
+        },
+        {
+          "episode": 228,
+          "episode_type": "canon",
+          "sentence": "320-322",
+          "start": 320,
+          "end": 322
+        }
+      ],
+      "partners": [
+        {
+          "episode": 219,
+          "episode_type": "canon",
+          "sentence": "317 (p.2-21), 318 (p.2-17)",
+          "start": 317,
+          "end": 318,
+          "common": [
+            318
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 417,
+      "episode_title": "Love Is a Hurricane! Hancock Madly in Love!",
+      "episode_type": "canon",
+      "sentence": "522-523",
+      "wait": "shared_chapter",
+      "why": "523, also ep 418, 419",
+      "writer": "afg",
+      "start": 522,
+      "end": 523,
+      "notes": [],
+      "before": [
+        {
+          "episode": 415,
+          "episode_type": "canon",
+          "sentence": "521",
+          "start": 521,
+          "end": 521
+        },
+        {
+          "episode": 416,
+          "episode_type": "canon",
+          "sentence": "522",
+          "start": 522,
+          "end": 522
+        }
+      ],
+      "after": [
+        {
+          "episode": 418,
+          "episode_type": "mixed",
+          "sentence": "523 (p.14-17)",
+          "start": 523,
+          "end": 523
+        },
+        {
+          "episode": 419,
+          "episode_type": "mixed",
+          "sentence": "523 (p.18-19), 524 (p.8-9, 13-14)",
+          "start": 523,
+          "end": 523
+        }
+      ],
+      "partners": [
+        {
+          "episode": 416,
+          "episode_type": "canon",
+          "sentence": "522",
+          "start": 522,
+          "end": 522,
+          "common": [
+            522
+          ]
+        },
+        {
+          "episode": 418,
+          "episode_type": "mixed",
+          "sentence": "523 (p.14-17)",
+          "start": 523,
+          "end": 523,
+          "common": [
+            523
+          ]
+        },
+        {
+          "episode": 419,
+          "episode_type": "mixed",
+          "sentence": "523 (p.18-19), 524 (p.8-9, 13-14)",
+          "start": 523,
+          "end": 523,
+          "common": [
+            523
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 418,
+      "episode_title": "The Friends' Whereabouts! The Science of Weather and the Mechanical Island!",
+      "episode_type": "mixed",
+      "sentence": "523 (p.14-17)",
+      "wait": "worded_entry",
+      "why": "523 (p.14-17)",
+      "writer": "manual",
+      "start": 523,
+      "end": 523,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "523 (p.14-17)",
+          "note": "weight: significant — because these four pages ARE the episode's plot: the source's own reveal of where Nami and Franky landed after Kuma scattered the crew (Weatheria; Karakuri Island, Vegapunk's birthplace), both load-bearing for the two-year timeskip. NEW and SOLE — ep 417 covers 522 p.15-19 + 523 p.2-13 and no other episode touches 523 p.14-17. Supersedes the batch-17 blanket partial{523-524} on 418/419/420 with the per-episode page split. [batch 21 wave 1 (2026-09-04; T4 contradictions by chapter accounting; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 416,
+          "episode_type": "canon",
+          "sentence": "522",
+          "start": 522,
+          "end": 522
+        },
+        {
+          "episode": 417,
+          "episode_type": "canon",
+          "sentence": "522-523",
+          "start": 522,
+          "end": 523
+        }
+      ],
+      "after": [
+        {
+          "episode": 419,
+          "episode_type": "mixed",
+          "sentence": "523 (p.18-19), 524 (p.8-9, 13-14)",
+          "start": 523,
+          "end": 523
+        },
+        {
+          "episode": 420,
+          "episode_type": "mixed",
+          "sentence": "524 (p.2-3, 6-7)",
+          "start": 524,
+          "end": 524
+        }
+      ],
+      "partners": [
+        {
+          "episode": 417,
+          "episode_type": "canon",
+          "sentence": "522-523",
+          "start": 522,
+          "end": 523,
+          "common": [
+            523
+          ]
+        },
+        {
+          "episode": 419,
+          "episode_type": "mixed",
+          "sentence": "523 (p.18-19), 524 (p.8-9, 13-14)",
+          "start": 523,
+          "end": 523,
+          "common": [
+            523
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 419,
+      "episode_title": "The Friends' Whereabouts! An Island of Giant Birds and a Pink Paradise!",
+      "episode_type": "mixed",
+      "sentence": "523 (p.18-19), 524 (p.8-9, 13-14)",
+      "wait": "worded_entry",
+      "why": "523 (p.18-19)",
+      "writer": "manual",
+      "start": 523,
+      "end": 523,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "523 (p.18-19), 524 (p.8-9, 13-14)",
+          "note": "weight: significant — because the source segments carry the episode's two strands (Sanji on Momoiro Island; Chopper on Torino Kingdom) and its framing scene (Hancock's 100-kilo meals on Momonga's ship). NEW and SOLE on every page. A separate small tie: onepiece.fandom's Tibany page also cites {{Qref|cover=544|ep=419}} for Sanji's okama conversion — i.e. the episode brushes Oda's Straw Hat's Separation Serial cover 544, the same cover-page serial Sean ruled side_story on eps 453-456; direction unresolved (the cover ran in 2009 alongside the episode), so no side_story annotation is claimed here. [batch 21 wave 1 (2026-09-04; T4 contradictions by chapter accounting; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "524",
+          "note": "The anime UN-CROSS-CUTS ch 524: Oda alternates the scattered crewmates page by page (Usopp p.2-3, Brook p.4-5, Robin p.6-7, Chopper p.8-9, Zoro/Perona p.10-12, Hancock p.13-14, Marineford/Warlords/Garp-Ace p.15-19); Toei re-pairs them one couple per episode — 419 takes p.8-9 + 13-14, 420 goes BACK to p.2-3 and 6-7, 421 takes p.4-5, 10-12 and 15-19. Ep 420's START is therefore a back-jump inside a chapter ep 419 already entered. The partition is exact — every page of 524 is claimed once across 419/420/421 — which is what makes the page-level anchors trustworthy. [batch 21 wave 1 (2026-09-04; T4 contradictions by chapter accounting; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 417,
+          "episode_type": "canon",
+          "sentence": "522-523",
+          "start": 522,
+          "end": 523
+        },
+        {
+          "episode": 418,
+          "episode_type": "mixed",
+          "sentence": "523 (p.14-17)",
+          "start": 523,
+          "end": 523
+        }
+      ],
+      "after": [
+        {
+          "episode": 420,
+          "episode_type": "mixed",
+          "sentence": "524 (p.2-3, 6-7)",
+          "start": 524,
+          "end": 524
+        },
+        {
+          "episode": 421,
+          "episode_type": "mixed",
+          "sentence": "524",
+          "start": 524,
+          "end": 524
+        }
+      ],
+      "partners": [
+        {
+          "episode": 418,
+          "episode_type": "mixed",
+          "sentence": "523 (p.14-17)",
+          "start": 523,
+          "end": 523,
+          "common": [
+            523
+          ]
+        },
+        {
+          "episode": 420,
+          "episode_type": "mixed",
+          "sentence": "524 (p.2-3, 6-7)",
+          "start": 524,
+          "end": 524,
+          "common": [
+            524
+          ]
+        },
+        {
+          "episode": 417,
+          "episode_type": "canon",
+          "sentence": "522-523",
+          "start": 522,
+          "end": 523,
+          "common": [
+            523
+          ]
+        },
+        {
+          "episode": 421,
+          "episode_type": "mixed",
+          "sentence": "524",
+          "start": 524,
+          "end": 524,
+          "common": [
+            524
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 420,
+      "episode_title": "The Friends' Whereabouts! Bridging the Islands and Vicious Vegetations!",
+      "episode_type": "mixed",
+      "sentence": "524 (p.2-3, 6-7)",
+      "wait": "worded_entry",
+      "why": "524 (p.2-3, 6-7)",
+      "writer": "manual",
+      "start": 524,
+      "end": 524,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "524 (p.2-3, 6-7)",
+          "note": "weight: significant — because the two source segments are the episode's plot: Usopp's landing on the Boin Archipelago and rescue by Heracles, and Robin's landing at Tequila Wolf and enslavement on the 700-year bridge, both the source's own whereabouts reveal and animated nowhere else. The Soran subplot and the officers' torture are invented around them. The Robin pages are cited page-exact by two wiki pages; the Usopp pages are positional (p.2-3). [batch 21 wave 1 (2026-09-04; T4 contradictions by chapter accounting; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "524",
+          "note": "The anime UN-CROSS-CUTS ch 524: Oda alternates the scattered crewmates page by page (Usopp p.2-3, Brook p.4-5, Robin p.6-7, Chopper p.8-9, Zoro/Perona p.10-12, Hancock p.13-14, Marineford/Warlords/Garp-Ace p.15-19); Toei re-pairs them one couple per episode — 419 takes p.8-9 + 13-14, 420 goes BACK to p.2-3 and 6-7, 421 takes p.4-5, 10-12 and 15-19. Ep 420's START is therefore a back-jump inside a chapter ep 419 already entered. The partition is exact — every page of 524 is claimed once across 419/420/421 — which is what makes the page-level anchors trustworthy. [batch 21 wave 1 (2026-09-04; T4 contradictions by chapter accounting; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 418,
+          "episode_type": "mixed",
+          "sentence": "523 (p.14-17)",
+          "start": 523,
+          "end": 523
+        },
+        {
+          "episode": 419,
+          "episode_type": "mixed",
+          "sentence": "523 (p.18-19), 524 (p.8-9, 13-14)",
+          "start": 523,
+          "end": 523
+        }
+      ],
+      "after": [
+        {
+          "episode": 421,
+          "episode_type": "mixed",
+          "sentence": "524",
+          "start": 524,
+          "end": 524
+        },
+        {
+          "episode": 422,
+          "episode_type": "canon",
+          "sentence": "525-526",
+          "start": 525,
+          "end": 526
+        }
+      ],
+      "partners": [
+        {
+          "episode": 419,
+          "episode_type": "mixed",
+          "sentence": "523 (p.18-19), 524 (p.8-9, 13-14)",
+          "start": 523,
+          "end": 523,
+          "common": [
+            524
+          ]
+        },
+        {
+          "episode": 421,
+          "episode_type": "mixed",
+          "sentence": "524",
+          "start": 524,
+          "end": 524,
+          "common": [
+            524
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 421,
+      "episode_title": "The Friends' Whereabouts! A Negative Princess and the King of Demons!",
+      "episode_type": "mixed",
+      "sentence": "524",
+      "wait": "shared_chapter",
+      "why": "524, also ep 419, 420",
+      "writer": "afg",
+      "start": 524,
+      "end": 524,
+      "notes": [],
+      "before": [
+        {
+          "episode": 419,
+          "episode_type": "mixed",
+          "sentence": "523 (p.18-19), 524 (p.8-9, 13-14)",
+          "start": 523,
+          "end": 523
+        },
+        {
+          "episode": 420,
+          "episode_type": "mixed",
+          "sentence": "524 (p.2-3, 6-7)",
+          "start": 524,
+          "end": 524
+        }
+      ],
+      "after": [
+        {
+          "episode": 422,
+          "episode_type": "canon",
+          "sentence": "525-526",
+          "start": 525,
+          "end": 526
+        },
+        {
+          "episode": 423,
+          "episode_type": "canon",
+          "sentence": "526",
+          "start": 526,
+          "end": 526
+        }
+      ],
+      "partners": [
+        {
+          "episode": 420,
+          "episode_type": "mixed",
+          "sentence": "524 (p.2-3, 6-7)",
+          "start": 524,
+          "end": 524,
+          "common": [
+            524
+          ]
+        },
+        {
+          "episode": 419,
+          "episode_type": "mixed",
+          "sentence": "523 (p.18-19), 524 (p.8-9, 13-14)",
+          "start": 523,
+          "end": 523,
+          "common": [
+            524
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 737,
+      "episode_title": "The Birth of the Legend! The Adventures of the Revolutionary Warrior Sabo!",
+      "episode_type": "mixed",
+      "sentence": "794 (first half)",
+      "wait": "worded_entry",
+      "why": "794 (first half)",
+      "writer": "manual",
+      "start": 794,
+      "end": 794,
+      "notes": [],
+      "before": [
+        {
+          "episode": 735,
+          "episode_type": "canon",
+          "sentence": "792",
+          "start": 792,
+          "end": 792
+        },
+        {
+          "episode": 736,
+          "episode_type": "canon",
+          "sentence": "793",
+          "start": 793,
+          "end": 793
+        }
+      ],
+      "after": [
+        {
+          "episode": 738,
+          "episode_type": "mixed",
+          "sentence": "794-795",
+          "start": 794,
+          "end": 795
+        },
+        {
+          "episode": 739,
+          "episode_type": "canon",
+          "sentence": "795",
+          "start": 795,
+          "end": 795
+        }
+      ],
+      "partners": [
+        {
+          "episode": 738,
+          "episode_type": "mixed",
+          "sentence": "794-795",
+          "start": 794,
+          "end": 795,
+          "common": [
+            794
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 738,
+      "episode_title": "The Brothers' Bond! The Untold Story Behind Luffy and Sabo's Reunion!",
+      "episode_type": "mixed",
+      "sentence": "794-795",
+      "wait": "shared_chapter",
+      "why": "794, also ep 737",
+      "writer": "afg",
+      "start": 794,
+      "end": 795,
+      "notes": [],
+      "before": [
+        {
+          "episode": 736,
+          "episode_type": "canon",
+          "sentence": "793",
+          "start": 793,
+          "end": 793
+        },
+        {
+          "episode": 737,
+          "episode_type": "mixed",
+          "sentence": "794 (first half)",
+          "start": 794,
+          "end": 794
+        }
+      ],
+      "after": [
+        {
+          "episode": 739,
+          "episode_type": "canon",
+          "sentence": "795",
+          "start": 795,
+          "end": 795
+        },
+        {
+          "episode": 740,
+          "episode_type": "canon",
+          "sentence": "796",
+          "start": 796,
+          "end": 796
+        }
+      ],
+      "partners": [
+        {
+          "episode": 737,
+          "episode_type": "mixed",
+          "sentence": "794 (first half)",
+          "start": 794,
+          "end": 794,
+          "common": [
+            794
+          ]
+        },
+        {
+          "episode": 739,
+          "episode_type": "canon",
+          "sentence": "795",
+          "start": 795,
+          "end": 795,
+          "common": [
+            795
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 886,
+      "episode_title": "The Holyland in Tumult! The Targeted Princess Shirahoshi!",
+      "episode_type": "canon",
+      "sentence": "907 (p.7-16)",
+      "wait": "worded_entry",
+      "why": "907 (p.7-16)",
+      "writer": "manual",
+      "start": 907,
+      "end": 907,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "907",
+          "note": "weight: sliver — the anime's own additions to the adapted pages, all of them beats rather than scenes, listed exhaustively by onepiece.fandom's Anime Notes: 'The anime adds the following: Neptune wishing he could bring Otohime to Mary Geoise; More scenes of Neptune seething with rage as he watches Shirahoshi being threatened; Mjosgard ordering CP0 to leave', plus two swaps — 'In the manga, Mansherry rushed to Leo's side after Lucci threw him to the ground. In the anime, it is Kabu instead' and 'In the manga, Charlos did notice Mjosgard before the latter struck him in the face. This however is not shown in the anime.' Nothing here is a story-carrying original share; under T28's faithfulness clause these are annotations on a canon row. Note the contrast that makes this row different from its stored-mixed neighbours: the same Anime Notes field on ep 885 lists SEVEN added conversations plus four newly animated scenes from Oda's cover serial, and on ep 887 lists six additions including an extended Garp conversation and a new narration on the Rocks Pirates. [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "907 (p.7-16)",
+          "note": "weight: significant — because these ten pages ARE the episode's plot and its arc-defining beat: Sterry brought before the Empty Throne and told never to sit on it, Charlos having Shirahoshi seized as a pet, Leo and Sai stopped by Rob Lucci and CP0, Neptune deciding to forsake Otohime's dream, and Donquixote Mjosgard clubbing Charlos and freeing her. The material is NEW in this episode, not a duplicate: OPwiki partitions ch 907 exactly, 'Episode 886 = Kapitel 907 (S. 7-16)' against 'Episode 887 = Kapitel 907 (S. 2-6, 16)' — 887 owns the Big Mom/Kaidou call, Garp and Rocks, and the Five Elders' visitor. ANN's contemporaneous review independently describes precisely this content as the episode's new material ('There's maybe twelve minutes of new story material to work with this week ... The Empty Throne is a killer piece of world-building ... the Mjosgard reveal is one of the most delightful payoffs in all of One Piece'). [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)]"
+        },
+        {
+          "kind": "recap",
+          "chapters": "Enies Lobby (already animated eps 264-336) and the Fish-Man Island / Otohime past (already animated in the Fish-Man Island arc)",
+          "note": "weight: none (weightless, T28 recap clause). This is the whole of AFG's excision on this row: AFG says 'we watch from minute 3:34 to 9:16 and from 17:26 to the end', i.e. it skips 9:16-17:26, 8m10s. That block is the episode's recap montage. onepiece.fandom's Anime Notes: 'This episode gives a recap of CP9 and the Straw Hats' declaration of war against the World Government at Enies Lobby and also recaps some of the events of the fish-men's past from the Fish-Man Island Arc.' ANN's review, written the week it aired: 'even with the usual amount of space allocated to recapping an old arc, this episode manages to feel significantly more substantial than the preceding weeks ... This connects us to our recap for the week, highlighting the battle against Lucci and company back when they were still known as CP9 ... Along with the Enies Lobby recap, this episode gets sprinkled with flashbacks to Fishman Island' and 'There's maybe twelve minutes of new story material to work with this week'. Under T28 the recap progresses nothing and counts for NOTHING in the standing; the remainder (~12 min = ch 907 p.7-16 plus three small added beats) decides the type, and it is source adaptation -> CANON."
+        }
+      ],
+      "before": [
+        {
+          "episode": 884,
+          "episode_type": "mixed",
+          "sentence": "906",
+          "start": 906,
+          "end": 906
+        },
+        {
+          "episode": 885,
+          "episode_type": "mixed",
+          "sentence": "906",
+          "start": 906,
+          "end": 906
+        }
+      ],
+      "after": [
+        {
+          "episode": 887,
+          "episode_type": "mixed",
+          "sentence": "907",
+          "start": 907,
+          "end": 907
+        },
+        {
+          "episode": 888,
+          "episode_type": "mixed",
+          "sentence": "908",
+          "start": 908,
+          "end": 908
+        }
+      ],
+      "partners": [
+        {
+          "episode": 887,
+          "episode_type": "mixed",
+          "sentence": "907",
+          "start": 907,
+          "end": 907,
+          "common": [
+            907
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 887,
+      "episode_title": "An Explosive Situation! Two Emperors of the Sea Going After Luffy!",
+      "episode_type": "mixed",
+      "sentence": "907",
+      "wait": "shared_chapter",
+      "why": "907, also ep 886",
+      "writer": "afg",
+      "start": 907,
+      "end": 907,
+      "notes": [],
+      "before": [
+        {
+          "episode": 885,
+          "episode_type": "mixed",
+          "sentence": "906",
+          "start": 906,
+          "end": 906
+        },
+        {
+          "episode": 886,
+          "episode_type": "canon",
+          "sentence": "907 (p.7-16)",
+          "start": 907,
+          "end": 907
+        }
+      ],
+      "after": [
+        {
+          "episode": 888,
+          "episode_type": "mixed",
+          "sentence": "908",
+          "start": 908,
+          "end": 908
+        },
+        {
+          "episode": 889,
+          "episode_type": "mixed",
+          "sentence": "908",
+          "start": 908,
+          "end": 908
+        }
+      ],
+      "partners": [
+        {
+          "episode": 886,
+          "episode_type": "canon",
+          "sentence": "907 (p.7-16)",
+          "start": 907,
+          "end": 907,
+          "common": [
+            907
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

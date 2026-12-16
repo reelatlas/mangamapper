@@ -1,0 +1,121 @@
+{
+  "series_id": "cells-at-work",
+  "title": "Cells at Work!",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 17,
+      "episode_title": "H. Pylori / Antigenic Shift",
+      "episode_type": "canon",
+      "sentence": "20, 21 (start)",
+      "wait": "worded_entry",
+      "why": "21 (start)",
+      "writer": "manual",
+      "start": 20,
+      "end": 21,
+      "notes": [],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "13, 19",
+          "start": 13,
+          "end": 19
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "16, 14",
+          "start": 14,
+          "end": 16
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "21 (cont. from ep 17), 22",
+          "start": 21,
+          "end": 22
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "23",
+          "start": 23,
+          "end": 23
+        }
+      ],
+      "partners": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "21 (cont. from ep 17), 22",
+          "start": 21,
+          "end": 22,
+          "common": [
+            21
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 18,
+      "episode_title": "Cytokines",
+      "episode_type": "canon",
+      "sentence": "21 (cont. from ep 17), 22",
+      "wait": "worded_entry",
+      "why": "21 (cont. from ep 17)",
+      "writer": "manual",
+      "start": 21,
+      "end": 22,
+      "notes": [],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "16, 14",
+          "start": 14,
+          "end": 16
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "20, 21 (start)",
+          "start": 20,
+          "end": 21
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "23",
+          "start": 23,
+          "end": 23
+        },
+        {
+          "episode": 20,
+          "episode_type": null,
+          "sentence": "24",
+          "start": 24,
+          "end": 24
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "20, 21 (start)",
+          "start": 20,
+          "end": 21,
+          "common": [
+            21
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

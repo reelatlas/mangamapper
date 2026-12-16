@@ -1,0 +1,604 @@
+{
+  "series_id": "blue-exorcist",
+  "title": "Blue Exorcist",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 15,
+      "episode_title": "Act of Kindness",
+      "episode_type": "canon",
+      "sentence": "12-14",
+      "wait": "shared_chapter",
+      "why": "14, also ep 16, 26, 29, 30",
+      "writer": "afg",
+      "start": 12,
+      "end": 14,
+      "notes": [],
+      "before": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "10-11",
+          "start": 10,
+          "end": 11
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "11-12",
+          "start": 11,
+          "end": 12
+        }
+      ],
+      "after": [
+        {
+          "episode": 16,
+          "episode_type": "mixed",
+          "sentence": "14",
+          "start": 14,
+          "end": 14
+        },
+        {
+          "episode": 17,
+          "episode_type": "mixed",
+          "sentence": "15",
+          "start": 15,
+          "end": 15
+        }
+      ],
+      "partners": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "11-12",
+          "start": 11,
+          "end": 12,
+          "common": [
+            12
+          ]
+        },
+        {
+          "episode": 16,
+          "episode_type": "mixed",
+          "sentence": "14",
+          "start": 14,
+          "end": 14,
+          "common": [
+            14
+          ]
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "16, 14 (p.21-24), 15 (p.10), 17 (p.1-2, 6-23, 33-37, 39-40)",
+          "start": 16,
+          "end": 17,
+          "common": [
+            14
+          ]
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "14, 21-22",
+          "start": 21,
+          "end": 22,
+          "common": [
+            14
+          ]
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "14, 22-23",
+          "start": 22,
+          "end": 23,
+          "common": [
+            14
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "The Wager",
+      "episode_type": "mixed",
+      "sentence": "14",
+      "wait": "shared_chapter",
+      "why": "14, also ep 15, 26, 29, 30",
+      "writer": "afg",
+      "start": 14,
+      "end": 14,
+      "notes": [],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "11-12",
+          "start": 11,
+          "end": 12
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "12-14",
+          "start": 12,
+          "end": 14
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "mixed",
+          "sentence": "15",
+          "start": 15,
+          "end": 15
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "16, 14 (p.21-24), 15 (p.10), 17 (p.1-2, 6-23, 33-37, 39-40)",
+          "start": 16,
+          "end": 17
+        }
+      ],
+      "partners": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "12-14",
+          "start": 12,
+          "end": 14,
+          "common": [
+            14
+          ]
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "16, 14 (p.21-24), 15 (p.10), 17 (p.1-2, 6-23, 33-37, 39-40)",
+          "start": 16,
+          "end": 17,
+          "common": [
+            14
+          ]
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "14, 21-22",
+          "start": 21,
+          "end": 22,
+          "common": [
+            14
+          ]
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "14, 22-23",
+          "start": 22,
+          "end": 23,
+          "common": [
+            14
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "Temptation",
+      "episode_type": "mixed",
+      "sentence": "15",
+      "wait": "shared_chapter",
+      "why": "15, also ep 26",
+      "writer": "afg",
+      "start": 15,
+      "end": 15,
+      "notes": [],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "12-14",
+          "start": 12,
+          "end": 14
+        },
+        {
+          "episode": 16,
+          "episode_type": "mixed",
+          "sentence": "14",
+          "start": 14,
+          "end": 14
+        }
+      ],
+      "after": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "16, 14 (p.21-24), 15 (p.10), 17 (p.1-2, 6-23, 33-37, 39-40)",
+          "start": 16,
+          "end": 17
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "17-19",
+          "start": 17,
+          "end": 19
+        }
+      ],
+      "partners": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "16, 14 (p.21-24), 15 (p.10), 17 (p.1-2, 6-23, 33-37, 39-40)",
+          "start": 16,
+          "end": 17,
+          "common": [
+            15
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 26,
+      "episode_title": "Small Beginnings",
+      "episode_type": "canon",
+      "sentence": "16, 14 (p.21-24), 15 (p.10), 17 (p.1-2, 6-23, 33-37, 39-40)",
+      "wait": "worded_entry",
+      "why": "14 (p.21-24)",
+      "writer": "manual",
+      "start": 16,
+      "end": 17,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "14-17",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Corrected zone facts: stored zone {ch 14 + 16} understates the episode. Ep 26 = ch 16 complete + ch 14 pp.21-24 + ch 15 p.10 + most of ch 17 (pp.1-2, 6-23, 33-37, 39-40). Also the ordering claim 'grabs skipped ch 14 before resuming from 16' is wrong: the episode cold-opens on ch 16's left-eye theft; the re-adapted ch-14/15 reaction scenes are interior/late fragments (aftermath and train sequence)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "mixed",
+          "sentence": "14",
+          "start": 14,
+          "end": 14
+        },
+        {
+          "episode": 17,
+          "episode_type": "mixed",
+          "sentence": "15",
+          "start": 15,
+          "end": 15
+        }
+      ],
+      "after": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "17-19",
+          "start": 17,
+          "end": 19
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "18, 20",
+          "start": 20,
+          "end": 20
+        }
+      ],
+      "partners": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "17-19",
+          "start": 17,
+          "end": 19,
+          "common": [
+            17
+          ]
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "14, 21-22",
+          "start": 21,
+          "end": 22,
+          "common": [
+            14
+          ]
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "14, 22-23",
+          "start": 22,
+          "end": 23,
+          "common": [
+            14
+          ]
+        },
+        {
+          "episode": 17,
+          "episode_type": "mixed",
+          "sentence": "15",
+          "start": 15,
+          "end": 15,
+          "common": [
+            15
+          ]
+        },
+        {
+          "episode": 16,
+          "episode_type": "mixed",
+          "sentence": "14",
+          "start": 14,
+          "end": 14,
+          "common": [
+            14
+          ]
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "12-14",
+          "start": 12,
+          "end": 14,
+          "common": [
+            14
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 27,
+      "episode_title": "Strange Bedfellows",
+      "episode_type": "canon",
+      "sentence": "17-19",
+      "wait": "shared_chapter",
+      "why": "17, also ep 26",
+      "writer": "afg",
+      "start": 17,
+      "end": 19,
+      "notes": [],
+      "before": [
+        {
+          "episode": 17,
+          "episode_type": "mixed",
+          "sentence": "15",
+          "start": 15,
+          "end": 15
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "16, 14 (p.21-24), 15 (p.10), 17 (p.1-2, 6-23, 33-37, 39-40)",
+          "start": 16,
+          "end": 17
+        }
+      ],
+      "after": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "18, 20",
+          "start": 20,
+          "end": 20
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "14, 21-22",
+          "start": 21,
+          "end": 22
+        }
+      ],
+      "partners": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "16, 14 (p.21-24), 15 (p.10), 17 (p.1-2, 6-23, 33-37, 39-40)",
+          "start": 16,
+          "end": 17,
+          "common": [
+            17
+          ]
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "18, 20",
+          "start": 20,
+          "end": 20,
+          "common": [
+            18
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 29,
+      "episode_title": "Act of Treachery",
+      "episode_type": "canon",
+      "sentence": "14, 21-22",
+      "wait": "outside_start_end",
+      "why": "14 outside 21 to 22",
+      "writer": "afg",
+      "start": 21,
+      "end": 22,
+      "notes": [],
+      "before": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "17-19",
+          "start": 17,
+          "end": 19
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "18, 20",
+          "start": 20,
+          "end": 20
+        }
+      ],
+      "after": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "14, 22-23",
+          "start": 22,
+          "end": 23
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "24-25",
+          "start": 24,
+          "end": 25
+        }
+      ],
+      "partners": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "14, 22-23",
+          "start": 22,
+          "end": 23,
+          "common": [
+            14,
+            22
+          ]
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "16, 14 (p.21-24), 15 (p.10), 17 (p.1-2, 6-23, 33-37, 39-40)",
+          "start": 16,
+          "end": 17,
+          "common": [
+            14
+          ]
+        },
+        {
+          "episode": 16,
+          "episode_type": "mixed",
+          "sentence": "14",
+          "start": 14,
+          "end": 14,
+          "common": [
+            14
+          ]
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "12-14",
+          "start": 12,
+          "end": 14,
+          "common": [
+            14
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 30,
+      "episode_title": "Mysterious Connections",
+      "episode_type": "canon",
+      "sentence": "14, 22-23",
+      "wait": "outside_start_end",
+      "why": "14 outside 22 to 23",
+      "writer": "afg",
+      "start": 22,
+      "end": 23,
+      "notes": [],
+      "before": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "18, 20",
+          "start": 20,
+          "end": 20
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "14, 21-22",
+          "start": 21,
+          "end": 22
+        }
+      ],
+      "after": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "24-25",
+          "start": 24,
+          "end": 25
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "25-26",
+          "start": 25,
+          "end": 26
+        }
+      ],
+      "partners": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "14, 21-22",
+          "start": 21,
+          "end": 22,
+          "common": [
+            14,
+            22
+          ]
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "16, 14 (p.21-24), 15 (p.10), 17 (p.1-2, 6-23, 33-37, 39-40)",
+          "start": 16,
+          "end": 17,
+          "common": [
+            14
+          ]
+        },
+        {
+          "episode": 16,
+          "episode_type": "mixed",
+          "sentence": "14",
+          "start": 14,
+          "end": 14,
+          "common": [
+            14
+          ]
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "12-14",
+          "start": 12,
+          "end": 14,
+          "common": [
+            14
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

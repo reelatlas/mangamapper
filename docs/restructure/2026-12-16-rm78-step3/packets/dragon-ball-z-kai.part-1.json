@@ -1,0 +1,2996 @@
+{
+  "series_id": "dragon-ball-z-kai",
+  "title": "Dragon Ball Z Kai",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 3,
+      "episode_title": "A Life or Death Battle! Goku and Piccolo's Desperate Attack!",
+      "episode_type": "canon",
+      "sentence": "200-203, 204 (p.1-13)",
+      "wait": "worded_entry",
+      "why": "204 (p.1-13)",
+      "writer": "manual",
+      "start": 200,
+      "end": 204,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "195-196",
+          "start": 195,
+          "end": 196
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "197-199",
+          "start": 197,
+          "end": 199
+        }
+      ],
+      "after": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "204 (p.14), 205-206",
+          "start": 205,
+          "end": 206
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "207-208, 209 (p.1-10)",
+          "start": 207,
+          "end": 209
+        }
+      ],
+      "partners": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "204 (p.14), 205-206",
+          "start": 205,
+          "end": 206,
+          "common": [
+            204
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 4,
+      "episode_title": "Run in the Afterlife, Goku! The One Million Mile Snake Way!",
+      "episode_type": "canon",
+      "sentence": "204 (p.14), 205-206",
+      "wait": "worded_entry",
+      "why": "204 (p.14)",
+      "writer": "manual",
+      "start": 205,
+      "end": 206,
+      "notes": [],
+      "before": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "197-199",
+          "start": 197,
+          "end": 199
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "200-203, 204 (p.1-13)",
+          "start": 200,
+          "end": 204
+        }
+      ],
+      "after": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "207-208, 209 (p.1-10)",
+          "start": 207,
+          "end": 209
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "209 (p.10-end), 210, 211 (p.1-5)",
+          "start": 210,
+          "end": 210
+        }
+      ],
+      "partners": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "200-203, 204 (p.1-13)",
+          "start": 200,
+          "end": 204,
+          "common": [
+            204
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 5,
+      "episode_title": "Wilderness Survival! A Moonlit Night Awakens Gohan!",
+      "episode_type": "canon",
+      "sentence": "207-208, 209 (p.1-10)",
+      "wait": "worded_entry",
+      "why": "209 (p.1-10)",
+      "writer": "manual",
+      "start": 207,
+      "end": 209,
+      "notes": [],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "200-203, 204 (p.1-13)",
+          "start": 200,
+          "end": 204
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "204 (p.14), 205-206",
+          "start": 205,
+          "end": 206
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "209 (p.10-end), 210, 211 (p.1-5)",
+          "start": 210,
+          "end": 210
+        },
+        {
+          "episode": 7,
+          "episode_type": "mixed",
+          "sentence": "211 (p.6-end)",
+          "start": 211,
+          "end": 211
+        }
+      ],
+      "partners": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "209 (p.10-end), 210, 211 (p.1-5)",
+          "start": 210,
+          "end": 210,
+          "common": [
+            209
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 6,
+      "episode_title": "The End of Snake Way! King Kai's Bizarre Test!",
+      "episode_type": "canon",
+      "sentence": "209 (p.10-end), 210, 211 (p.1-5)",
+      "wait": "worded_entry",
+      "why": "209 (p.10-end)",
+      "writer": "manual",
+      "start": 210,
+      "end": 210,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "211 (p.1-5)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 211 is ep 7's; END stays 210. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "204 (p.14), 205-206",
+          "start": 205,
+          "end": 206
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "207-208, 209 (p.1-10)",
+          "start": 207,
+          "end": 209
+        }
+      ],
+      "after": [
+        {
+          "episode": 7,
+          "episode_type": "mixed",
+          "sentence": "211 (p.6-end)",
+          "start": 211,
+          "end": 211
+        },
+        {
+          "episode": 8,
+          "episode_type": "mixed",
+          "sentence": "212, 213 (p.1-4)",
+          "start": 212,
+          "end": 213
+        }
+      ],
+      "partners": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "207-208, 209 (p.1-10)",
+          "start": 207,
+          "end": 209,
+          "common": [
+            209
+          ]
+        },
+        {
+          "episode": 7,
+          "episode_type": "mixed",
+          "sentence": "211 (p.6-end)",
+          "start": 211,
+          "end": 211,
+          "common": [
+            211
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 7,
+      "episode_title": "The Battle with Ten-Times Gravity! Goku's Race Against the Clock!",
+      "episode_type": "mixed",
+      "sentence": "211 (p.6-end)",
+      "wait": "worded_entry",
+      "why": "211 (p.6-end)",
+      "writer": "manual",
+      "start": 211,
+      "end": 211,
+      "notes": [],
+      "before": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "207-208, 209 (p.1-10)",
+          "start": 207,
+          "end": 209
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "209 (p.10-end), 210, 211 (p.1-5)",
+          "start": 210,
+          "end": 210
+        }
+      ],
+      "after": [
+        {
+          "episode": 8,
+          "episode_type": "mixed",
+          "sentence": "212, 213 (p.1-4)",
+          "start": 212,
+          "end": 213
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "213 (p.5-end), 214-215",
+          "start": 214,
+          "end": 215
+        }
+      ],
+      "partners": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "209 (p.10-end), 210, 211 (p.1-5)",
+          "start": 210,
+          "end": 210,
+          "common": [
+            211
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 8,
+      "episode_title": "Shenron Appears! The Saiyans Arrive Sooner than Expected!",
+      "episode_type": "mixed",
+      "sentence": "212, 213 (p.1-4)",
+      "wait": "worded_entry",
+      "why": "213 (p.1-4)",
+      "writer": "manual",
+      "start": 212,
+      "end": 213,
+      "notes": [],
+      "before": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "209 (p.10-end), 210, 211 (p.1-5)",
+          "start": 210,
+          "end": 210
+        },
+        {
+          "episode": 7,
+          "episode_type": "mixed",
+          "sentence": "211 (p.6-end)",
+          "start": 211,
+          "end": 211
+        }
+      ],
+      "after": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "213 (p.5-end), 214-215",
+          "start": 214,
+          "end": 215
+        },
+        {
+          "episode": 10,
+          "episode_type": "mixed",
+          "sentence": "216-218, 219 (p.1-12)",
+          "start": 216,
+          "end": 219
+        }
+      ],
+      "partners": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "213 (p.5-end), 214-215",
+          "start": 214,
+          "end": 215,
+          "common": [
+            213
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 9,
+      "episode_title": "Yamcha's Struggle! The Terrible Saibamen!",
+      "episode_type": "canon",
+      "sentence": "213 (p.5-end), 214-215",
+      "wait": "worded_entry",
+      "why": "213 (p.5-end)",
+      "writer": "manual",
+      "start": 214,
+      "end": 215,
+      "notes": [],
+      "before": [
+        {
+          "episode": 7,
+          "episode_type": "mixed",
+          "sentence": "211 (p.6-end)",
+          "start": 211,
+          "end": 211
+        },
+        {
+          "episode": 8,
+          "episode_type": "mixed",
+          "sentence": "212, 213 (p.1-4)",
+          "start": 212,
+          "end": 213
+        }
+      ],
+      "after": [
+        {
+          "episode": 10,
+          "episode_type": "mixed",
+          "sentence": "216-218, 219 (p.1-12)",
+          "start": 216,
+          "end": 219
+        },
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "219 (p.13-end), 220-222",
+          "start": 220,
+          "end": 222
+        }
+      ],
+      "partners": [
+        {
+          "episode": 8,
+          "episode_type": "mixed",
+          "sentence": "212, 213 (p.1-4)",
+          "start": 212,
+          "end": 213,
+          "common": [
+            213
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 10,
+      "episode_title": "Sit Tight, Chiaotzu! Tien's Screaming Tri-Beam!",
+      "episode_type": "mixed",
+      "sentence": "216-218, 219 (p.1-12)",
+      "wait": "worded_entry",
+      "why": "219 (p.1-12)",
+      "writer": "manual",
+      "start": 216,
+      "end": 219,
+      "notes": [],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "mixed",
+          "sentence": "212, 213 (p.1-4)",
+          "start": 212,
+          "end": 213
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "213 (p.5-end), 214-215",
+          "start": 214,
+          "end": 215
+        }
+      ],
+      "after": [
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "219 (p.13-end), 220-222",
+          "start": 220,
+          "end": 222
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "223-225, 226 (p.1-8)",
+          "start": 223,
+          "end": 226
+        }
+      ],
+      "partners": [
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "219 (p.13-end), 220-222",
+          "start": 220,
+          "end": 222,
+          "common": [
+            219
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 11,
+      "episode_title": "Will Goku Make it in Time?! Three Hours Until the Battle Resumes!",
+      "episode_type": "mixed",
+      "sentence": "219 (p.13-end), 220-222",
+      "wait": "worded_entry",
+      "why": "219 (p.13-end)",
+      "writer": "manual",
+      "start": 220,
+      "end": 222,
+      "notes": [],
+      "before": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "213 (p.5-end), 214-215",
+          "start": 214,
+          "end": 215
+        },
+        {
+          "episode": 10,
+          "episode_type": "mixed",
+          "sentence": "216-218, 219 (p.1-12)",
+          "start": 216,
+          "end": 219
+        }
+      ],
+      "after": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "223-225, 226 (p.1-8)",
+          "start": 223,
+          "end": 226
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "226 (p.9-end), 227-229, 230 (p.1-6)",
+          "start": 227,
+          "end": 230
+        }
+      ],
+      "partners": [
+        {
+          "episode": 10,
+          "episode_type": "mixed",
+          "sentence": "216-218, 219 (p.1-12)",
+          "start": 216,
+          "end": 219,
+          "common": [
+            219
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 12,
+      "episode_title": "Farewell, Piccolo! Goku's Furious Counterattack!",
+      "episode_type": "canon",
+      "sentence": "223-225, 226 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "226 (p.1-8)",
+      "writer": "manual",
+      "start": 223,
+      "end": 226,
+      "notes": [],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "mixed",
+          "sentence": "216-218, 219 (p.1-12)",
+          "start": 216,
+          "end": 219
+        },
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "219 (p.13-end), 220-222",
+          "start": 220,
+          "end": 222
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "226 (p.9-end), 227-229, 230 (p.1-6)",
+          "start": 227,
+          "end": 230
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "230 (p.7-end), 231-232, 233 (p.1-11)",
+          "start": 231,
+          "end": 233
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "226 (p.9-end), 227-229, 230 (p.1-6)",
+          "start": 227,
+          "end": 230,
+          "common": [
+            226
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 13,
+      "episode_title": "The Power of the Kaio-Ken! Goku vs. Vegeta!",
+      "episode_type": "canon",
+      "sentence": "226 (p.9-end), 227-229, 230 (p.1-6)",
+      "wait": "worded_entry",
+      "why": "226 (p.9-end)",
+      "writer": "manual",
+      "start": 227,
+      "end": 230,
+      "notes": [],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "219 (p.13-end), 220-222",
+          "start": 220,
+          "end": 222
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "223-225, 226 (p.1-8)",
+          "start": 223,
+          "end": 226
+        }
+      ],
+      "after": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "230 (p.7-end), 231-232, 233 (p.1-11)",
+          "start": 231,
+          "end": 233
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "233 (p.12-end), 234-236, 237 (p.1-4)",
+          "start": 234,
+          "end": 237
+        }
+      ],
+      "partners": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "223-225, 226 (p.1-8)",
+          "start": 223,
+          "end": 226,
+          "common": [
+            226
+          ]
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "230 (p.7-end), 231-232, 233 (p.1-11)",
+          "start": 231,
+          "end": 233,
+          "common": [
+            230
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 14,
+      "episode_title": "An All-Out Kamehame-Ha! Vegeta's Terrible Transformation!",
+      "episode_type": "canon",
+      "sentence": "230 (p.7-end), 231-232, 233 (p.1-11)",
+      "wait": "worded_entry",
+      "why": "230 (p.7-end)",
+      "writer": "manual",
+      "start": 231,
+      "end": 233,
+      "notes": [],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "223-225, 226 (p.1-8)",
+          "start": 223,
+          "end": 226
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "226 (p.9-end), 227-229, 230 (p.1-6)",
+          "start": 227,
+          "end": 230
+        }
+      ],
+      "after": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "233 (p.12-end), 234-236, 237 (p.1-4)",
+          "start": 234,
+          "end": 237
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "237 (p.4-end), 238-240, 241 (p.1-7)",
+          "start": 238,
+          "end": 241
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "226 (p.9-end), 227-229, 230 (p.1-6)",
+          "start": 227,
+          "end": 230,
+          "common": [
+            230
+          ]
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "233 (p.12-end), 234-236, 237 (p.1-4)",
+          "start": 234,
+          "end": 237,
+          "common": [
+            233
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 15,
+      "episode_title": "Goku on the Ropes! Pin Your Hopes on the Spirit Bomb!",
+      "episode_type": "canon",
+      "sentence": "233 (p.12-end), 234-236, 237 (p.1-4)",
+      "wait": "worded_entry",
+      "why": "233 (p.12-end)",
+      "writer": "manual",
+      "start": 234,
+      "end": 237,
+      "notes": [],
+      "before": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "226 (p.9-end), 227-229, 230 (p.1-6)",
+          "start": 227,
+          "end": 230
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "230 (p.7-end), 231-232, 233 (p.1-11)",
+          "start": 231,
+          "end": 233
+        }
+      ],
+      "after": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "237 (p.4-end), 238-240, 241 (p.1-7)",
+          "start": 238,
+          "end": 241
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "241 (p.8-end), 242, 243 (p.1-8)",
+          "start": 242,
+          "end": 243
+        }
+      ],
+      "partners": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "230 (p.7-end), 231-232, 233 (p.1-11)",
+          "start": 231,
+          "end": 233,
+          "common": [
+            233
+          ]
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "237 (p.4-end), 238-240, 241 (p.1-7)",
+          "start": 238,
+          "end": 241,
+          "common": [
+            237
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "Defeat the Invincible Vegeta! Work a Miracle, Gohan!",
+      "episode_type": "canon",
+      "sentence": "237 (p.4-end), 238-240, 241 (p.1-7)",
+      "wait": "worded_entry",
+      "why": "237 (p.4-end)",
+      "writer": "manual",
+      "start": 238,
+      "end": 241,
+      "notes": [],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "230 (p.7-end), 231-232, 233 (p.1-11)",
+          "start": 231,
+          "end": 233
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "233 (p.12-end), 234-236, 237 (p.1-4)",
+          "start": 234,
+          "end": 237
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "241 (p.8-end), 242, 243 (p.1-8)",
+          "start": 242,
+          "end": 243
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "243 (p.9-end), 244-245",
+          "start": 244,
+          "end": 245
+        }
+      ],
+      "partners": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "233 (p.12-end), 234-236, 237 (p.1-4)",
+          "start": 234,
+          "end": 237,
+          "common": [
+            237
+          ]
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "241 (p.8-end), 242, 243 (p.1-8)",
+          "start": 242,
+          "end": 243,
+          "common": [
+            241
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "Dawn of the Fierce Battle! The Star of Hope is Piccolo's Homeland!",
+      "episode_type": "canon",
+      "sentence": "241 (p.8-end), 242, 243 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "241 (p.8-end)",
+      "writer": "manual",
+      "start": 242,
+      "end": 243,
+      "notes": [],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "233 (p.12-end), 234-236, 237 (p.1-4)",
+          "start": 234,
+          "end": 237
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "237 (p.4-end), 238-240, 241 (p.1-7)",
+          "start": 238,
+          "end": 241
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "243 (p.9-end), 244-245",
+          "start": 244,
+          "end": 245
+        },
+        {
+          "episode": 19,
+          "episode_type": "mixed",
+          "sentence": "246, 247 (p.1-14)",
+          "start": 246,
+          "end": 247
+        }
+      ],
+      "partners": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "237 (p.4-end), 238-240, 241 (p.1-7)",
+          "start": 238,
+          "end": 241,
+          "common": [
+            241
+          ]
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "243 (p.9-end), 244-245",
+          "start": 244,
+          "end": 245,
+          "common": [
+            243
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 18,
+      "episode_title": "The Ship Resting in Yunzabit! Time to Blast Off for Planet Namek!",
+      "episode_type": "canon",
+      "sentence": "243 (p.9-end), 244-245",
+      "wait": "worded_entry",
+      "why": "243 (p.9-end)",
+      "writer": "manual",
+      "start": 244,
+      "end": 245,
+      "notes": [],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "237 (p.4-end), 238-240, 241 (p.1-7)",
+          "start": 238,
+          "end": 241
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "241 (p.8-end), 242, 243 (p.1-8)",
+          "start": 242,
+          "end": 243
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "mixed",
+          "sentence": "246, 247 (p.1-14)",
+          "start": 246,
+          "end": 247
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "247 (p.15), 248-250",
+          "start": 248,
+          "end": 250
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "241 (p.8-end), 242, 243 (p.1-8)",
+          "start": 242,
+          "end": 243,
+          "common": [
+            243
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 19,
+      "episode_title": "A Powerful New Foe! Frieza, Ruler of the Universe!",
+      "episode_type": "mixed",
+      "sentence": "246, 247 (p.1-14)",
+      "wait": "worded_entry",
+      "why": "247 (p.1-14)",
+      "writer": "manual",
+      "start": 246,
+      "end": 247,
+      "notes": [],
+      "before": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "241 (p.8-end), 242, 243 (p.1-8)",
+          "start": 242,
+          "end": 243
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "243 (p.9-end), 244-245",
+          "start": 244,
+          "end": 245
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "247 (p.15), 248-250",
+          "start": 248,
+          "end": 250
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "251-253, 254 (p.1-3)",
+          "start": 251,
+          "end": 253
+        }
+      ],
+      "partners": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "247 (p.15), 248-250",
+          "start": 248,
+          "end": 250,
+          "common": [
+            247
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 20,
+      "episode_title": "The Rebellion Against Frieza! Vegeta's Burning Ambition!",
+      "episode_type": "canon",
+      "sentence": "247 (p.15), 248-250",
+      "wait": "worded_entry",
+      "why": "247 (p.15)",
+      "writer": "manual",
+      "start": 248,
+      "end": 250,
+      "notes": [],
+      "before": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "243 (p.9-end), 244-245",
+          "start": 244,
+          "end": 245
+        },
+        {
+          "episode": 19,
+          "episode_type": "mixed",
+          "sentence": "246, 247 (p.1-14)",
+          "start": 246,
+          "end": 247
+        }
+      ],
+      "after": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "251-253, 254 (p.1-3)",
+          "start": 251,
+          "end": 253
+        },
+        {
+          "episode": 22,
+          "episode_type": "mixed",
+          "sentence": "254 (p.4-end), 255-257",
+          "start": 254,
+          "end": 257
+        }
+      ],
+      "partners": [
+        {
+          "episode": 19,
+          "episode_type": "mixed",
+          "sentence": "246, 247 (p.1-14)",
+          "start": 246,
+          "end": 247,
+          "common": [
+            247
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 21,
+      "episode_title": "Protect the Dragon Balls! The Namekians' All-Out Attack!",
+      "episode_type": "canon",
+      "sentence": "251-253, 254 (p.1-3)",
+      "wait": "worded_entry",
+      "why": "254 (p.1-3)",
+      "writer": "manual",
+      "start": 251,
+      "end": 253,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "254 (p.1-3)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 254 is ep 22's; END stays 253. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 19,
+          "episode_type": "mixed",
+          "sentence": "246, 247 (p.1-14)",
+          "start": 246,
+          "end": 247
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "247 (p.15), 248-250",
+          "start": 248,
+          "end": 250
+        }
+      ],
+      "after": [
+        {
+          "episode": 22,
+          "episode_type": "mixed",
+          "sentence": "254 (p.4-end), 255-257",
+          "start": 254,
+          "end": 257
+        },
+        {
+          "episode": 23,
+          "episode_type": "mixed",
+          "sentence": "258-259, 260 (p.1-11)",
+          "start": 258,
+          "end": 260
+        }
+      ],
+      "partners": [
+        {
+          "episode": 22,
+          "episode_type": "mixed",
+          "sentence": "254 (p.4-end), 255-257",
+          "start": 254,
+          "end": 257,
+          "common": [
+            254
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 22,
+      "episode_title": "Dodoria's Terrifying Chase! A Truth Revealed to Vegeta!",
+      "episode_type": "mixed",
+      "sentence": "254 (p.4-end), 255-257",
+      "wait": "worded_entry",
+      "why": "254 (p.4-end)",
+      "writer": "manual",
+      "start": 254,
+      "end": 257,
+      "notes": [],
+      "before": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "247 (p.15), 248-250",
+          "start": 248,
+          "end": 250
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "251-253, 254 (p.1-3)",
+          "start": 251,
+          "end": 253
+        }
+      ],
+      "after": [
+        {
+          "episode": 23,
+          "episode_type": "mixed",
+          "sentence": "258-259, 260 (p.1-11)",
+          "start": 258,
+          "end": 260
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "260 (p.12-end), 261-263",
+          "start": 261,
+          "end": 263
+        }
+      ],
+      "partners": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "251-253, 254 (p.1-3)",
+          "start": 251,
+          "end": 253,
+          "common": [
+            254
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 23,
+      "episode_title": "Vegeta's Covert Maneuvers! A Tragic Assault on the Namekians!",
+      "episode_type": "mixed",
+      "sentence": "258-259, 260 (p.1-11)",
+      "wait": "worded_entry",
+      "why": "260 (p.1-11)",
+      "writer": "manual",
+      "start": 258,
+      "end": 260,
+      "notes": [],
+      "before": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "251-253, 254 (p.1-3)",
+          "start": 251,
+          "end": 253
+        },
+        {
+          "episode": 22,
+          "episode_type": "mixed",
+          "sentence": "254 (p.4-end), 255-257",
+          "start": 254,
+          "end": 257
+        }
+      ],
+      "after": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "260 (p.12-end), 261-263",
+          "start": 261,
+          "end": 263
+        },
+        {
+          "episode": 25,
+          "episode_type": "mixed",
+          "sentence": "264 (p.11-end), 265 (p.1-8), 264 (p.1-9), 265 (p.9-11)",
+          "start": 264,
+          "end": 265
+        }
+      ],
+      "partners": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "260 (p.12-end), 261-263",
+          "start": 261,
+          "end": 263,
+          "common": [
+            260
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "Friends Reborn! Zarbon's Hideous Transformation!",
+      "episode_type": "canon",
+      "sentence": "260 (p.12-end), 261-263",
+      "wait": "worded_entry",
+      "why": "260 (p.12-end)",
+      "writer": "manual",
+      "start": 261,
+      "end": 263,
+      "notes": [],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "mixed",
+          "sentence": "254 (p.4-end), 255-257",
+          "start": 254,
+          "end": 257
+        },
+        {
+          "episode": 23,
+          "episode_type": "mixed",
+          "sentence": "258-259, 260 (p.1-11)",
+          "start": 258,
+          "end": 260
+        }
+      ],
+      "after": [
+        {
+          "episode": 25,
+          "episode_type": "mixed",
+          "sentence": "264 (p.11-end), 265 (p.1-8), 264 (p.1-9), 265 (p.9-11)",
+          "start": 264,
+          "end": 265
+        },
+        {
+          "episode": 26,
+          "episode_type": "mixed",
+          "sentence": "265 (p.12-end), 266 (altered form), 267, 268 (p.1-12)",
+          "start": 266,
+          "end": 268
+        }
+      ],
+      "partners": [
+        {
+          "episode": 23,
+          "episode_type": "mixed",
+          "sentence": "258-259, 260 (p.1-11)",
+          "start": 258,
+          "end": 260,
+          "common": [
+            260
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 25,
+      "episode_title": "Power Up, Krillin! Frieza's Mounting Apprehension!",
+      "episode_type": "mixed",
+      "sentence": "264 (p.11-end), 265 (p.1-8), 264 (p.1-9), 265 (p.9-11)",
+      "wait": "worded_entry",
+      "why": "264 (p.11-end)",
+      "writer": "manual",
+      "start": 264,
+      "end": 265,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "264-265",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Kanzenshuu page order: 264 p.11-end, 265 p.1-8, then 264 p.1-9, 265 p.9-11 - the Guru/Nail scenes are shown before the Krillin/Bulma scenes of the same chapters"
+        }
+      ],
+      "before": [
+        {
+          "episode": 23,
+          "episode_type": "mixed",
+          "sentence": "258-259, 260 (p.1-11)",
+          "start": 258,
+          "end": 260
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "260 (p.12-end), 261-263",
+          "start": 261,
+          "end": 263
+        }
+      ],
+      "after": [
+        {
+          "episode": 26,
+          "episode_type": "mixed",
+          "sentence": "265 (p.12-end), 266 (altered form), 267, 268 (p.1-12)",
+          "start": 266,
+          "end": 268
+        },
+        {
+          "episode": 27,
+          "episode_type": "mixed",
+          "sentence": "268 (p.13-end), 269, 270 (p.1-8)",
+          "start": 269,
+          "end": 270
+        }
+      ],
+      "partners": [
+        {
+          "episode": 26,
+          "episode_type": "mixed",
+          "sentence": "265 (p.12-end), 266 (altered form), 267, 268 (p.1-12)",
+          "start": 266,
+          "end": 268,
+          "common": [
+            265
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 26,
+      "episode_title": "The Scheme Is Shattered! Vegeta Strikes Back at Zarbon!",
+      "episode_type": "mixed",
+      "sentence": "265 (p.12-end), 266 (altered form), 267, 268 (p.1-12)",
+      "wait": "worded_entry",
+      "why": "265 (p.12-end)",
+      "writer": "manual",
+      "start": 266,
+      "end": 268,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "266",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Kanzenshuu marks ch 266 (Vegeta's Laughter, Freeza's Rage) as adapted only in altered form"
+        }
+      ],
+      "before": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "260 (p.12-end), 261-263",
+          "start": 261,
+          "end": 263
+        },
+        {
+          "episode": 25,
+          "episode_type": "mixed",
+          "sentence": "264 (p.11-end), 265 (p.1-8), 264 (p.1-9), 265 (p.9-11)",
+          "start": 264,
+          "end": 265
+        }
+      ],
+      "after": [
+        {
+          "episode": 27,
+          "episode_type": "mixed",
+          "sentence": "268 (p.13-end), 269, 270 (p.1-8)",
+          "start": 269,
+          "end": 270
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "270 (p.9-end), 271, 272 (p.1-8)",
+          "start": 271,
+          "end": 272
+        }
+      ],
+      "partners": [
+        {
+          "episode": 25,
+          "episode_type": "mixed",
+          "sentence": "264 (p.11-end), 265 (p.1-8), 264 (p.1-9), 265 (p.9-11)",
+          "start": 264,
+          "end": 265,
+          "common": [
+            265
+          ]
+        },
+        {
+          "episode": 27,
+          "episode_type": "mixed",
+          "sentence": "268 (p.13-end), 269, 270 (p.1-8)",
+          "start": 269,
+          "end": 270,
+          "common": [
+            268
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 27,
+      "episode_title": "A Touch-and-Go Situation! Gohan, Protect the Four-Star Ball!",
+      "episode_type": "mixed",
+      "sentence": "268 (p.13-end), 269, 270 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "268 (p.13-end)",
+      "writer": "manual",
+      "start": 269,
+      "end": 270,
+      "notes": [],
+      "before": [
+        {
+          "episode": 25,
+          "episode_type": "mixed",
+          "sentence": "264 (p.11-end), 265 (p.1-8), 264 (p.1-9), 265 (p.9-11)",
+          "start": 264,
+          "end": 265
+        },
+        {
+          "episode": 26,
+          "episode_type": "mixed",
+          "sentence": "265 (p.12-end), 266 (altered form), 267, 268 (p.1-12)",
+          "start": 266,
+          "end": 268
+        }
+      ],
+      "after": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "270 (p.9-end), 271, 272 (p.1-8)",
+          "start": 271,
+          "end": 272
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "272 (p.9-end), 273-274",
+          "start": 273,
+          "end": 274
+        }
+      ],
+      "partners": [
+        {
+          "episode": 26,
+          "episode_type": "mixed",
+          "sentence": "265 (p.12-end), 266 (altered form), 267, 268 (p.1-12)",
+          "start": 266,
+          "end": 268,
+          "common": [
+            268
+          ]
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "270 (p.9-end), 271, 272 (p.1-8)",
+          "start": 271,
+          "end": 272,
+          "common": [
+            270
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 28,
+      "episode_title": "The Countdown to Battle Begins! Enter, The Ginyu Force!",
+      "episode_type": "canon",
+      "sentence": "270 (p.9-end), 271, 272 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "270 (p.9-end)",
+      "writer": "manual",
+      "start": 271,
+      "end": 272,
+      "notes": [],
+      "before": [
+        {
+          "episode": 26,
+          "episode_type": "mixed",
+          "sentence": "265 (p.12-end), 266 (altered form), 267, 268 (p.1-12)",
+          "start": 266,
+          "end": 268
+        },
+        {
+          "episode": 27,
+          "episode_type": "mixed",
+          "sentence": "268 (p.13-end), 269, 270 (p.1-8)",
+          "start": 269,
+          "end": 270
+        }
+      ],
+      "after": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "272 (p.9-end), 273-274",
+          "start": 273,
+          "end": 274
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "275-278",
+          "start": 275,
+          "end": 278
+        }
+      ],
+      "partners": [
+        {
+          "episode": 27,
+          "episode_type": "mixed",
+          "sentence": "268 (p.13-end), 269, 270 (p.1-8)",
+          "start": 269,
+          "end": 270,
+          "common": [
+            270
+          ]
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "272 (p.9-end), 273-274",
+          "start": 273,
+          "end": 274,
+          "common": [
+            272
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 29,
+      "episode_title": "First Up for the Ginyu Force! Guldo’s Time Freeze!",
+      "episode_type": "canon",
+      "sentence": "272 (p.9-end), 273-274",
+      "wait": "worded_entry",
+      "why": "272 (p.9-end)",
+      "writer": "manual",
+      "start": 273,
+      "end": 274,
+      "notes": [],
+      "before": [
+        {
+          "episode": 27,
+          "episode_type": "mixed",
+          "sentence": "268 (p.13-end), 269, 270 (p.1-8)",
+          "start": 269,
+          "end": 270
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "270 (p.9-end), 271, 272 (p.1-8)",
+          "start": 271,
+          "end": 272
+        }
+      ],
+      "after": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "275-278",
+          "start": 275,
+          "end": 278
+        },
+        {
+          "episode": 31,
+          "episode_type": "mixed",
+          "sentence": "279-281, 282 (p.1-9)",
+          "start": 279,
+          "end": 282
+        }
+      ],
+      "partners": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "270 (p.9-end), 271, 272 (p.1-8)",
+          "start": 271,
+          "end": 272,
+          "common": [
+            272
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 31,
+      "episode_title": "Goku Arrives At Last! Take Down the Ginyu Force!",
+      "episode_type": "mixed",
+      "sentence": "279-281, 282 (p.1-9)",
+      "wait": "worded_entry",
+      "why": "282 (p.1-9)",
+      "writer": "manual",
+      "start": 279,
+      "end": 282,
+      "notes": [],
+      "before": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "272 (p.9-end), 273-274",
+          "start": 273,
+          "end": 274
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "275-278",
+          "start": 275,
+          "end": 278
+        }
+      ],
+      "after": [
+        {
+          "episode": 32,
+          "episode_type": "mixed",
+          "sentence": "282 (p.10-end), 283-284",
+          "start": 283,
+          "end": 284
+        },
+        {
+          "episode": 33,
+          "episode_type": "mixed",
+          "sentence": "285, 286 (p.1-13)",
+          "start": 285,
+          "end": 286
+        }
+      ],
+      "partners": [
+        {
+          "episode": 32,
+          "episode_type": "mixed",
+          "sentence": "282 (p.10-end), 283-284",
+          "start": 283,
+          "end": 284,
+          "common": [
+            282
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 32,
+      "episode_title": "The Star Player Appears! Ginyu vs. Goku!",
+      "episode_type": "mixed",
+      "sentence": "282 (p.10-end), 283-284",
+      "wait": "worded_entry",
+      "why": "282 (p.10-end)",
+      "writer": "manual",
+      "start": 283,
+      "end": 284,
+      "notes": [],
+      "before": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "275-278",
+          "start": 275,
+          "end": 278
+        },
+        {
+          "episode": 31,
+          "episode_type": "mixed",
+          "sentence": "279-281, 282 (p.1-9)",
+          "start": 279,
+          "end": 282
+        }
+      ],
+      "after": [
+        {
+          "episode": 33,
+          "episode_type": "mixed",
+          "sentence": "285, 286 (p.1-13)",
+          "start": 285,
+          "end": 286
+        },
+        {
+          "episode": 34,
+          "episode_type": "mixed",
+          "sentence": "286 (p.14), 287, 288 (p.1-8)",
+          "start": 287,
+          "end": 288
+        }
+      ],
+      "partners": [
+        {
+          "episode": 31,
+          "episode_type": "mixed",
+          "sentence": "279-281, 282 (p.1-9)",
+          "start": 279,
+          "end": 282,
+          "common": [
+            282
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 33,
+      "episode_title": "Full Power, Goku! Captain Ginyu’s Desperate Attack!",
+      "episode_type": "mixed",
+      "sentence": "285, 286 (p.1-13)",
+      "wait": "worded_entry",
+      "why": "286 (p.1-13)",
+      "writer": "manual",
+      "start": 285,
+      "end": 286,
+      "notes": [],
+      "before": [
+        {
+          "episode": 31,
+          "episode_type": "mixed",
+          "sentence": "279-281, 282 (p.1-9)",
+          "start": 279,
+          "end": 282
+        },
+        {
+          "episode": 32,
+          "episode_type": "mixed",
+          "sentence": "282 (p.10-end), 283-284",
+          "start": 283,
+          "end": 284
+        }
+      ],
+      "after": [
+        {
+          "episode": 34,
+          "episode_type": "mixed",
+          "sentence": "286 (p.14), 287, 288 (p.1-8)",
+          "start": 287,
+          "end": 288
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "288 (p.9-end), 289-291, 292 (p.1-11)",
+          "start": 289,
+          "end": 292
+        }
+      ],
+      "partners": [
+        {
+          "episode": 34,
+          "episode_type": "mixed",
+          "sentence": "286 (p.14), 287, 288 (p.1-8)",
+          "start": 287,
+          "end": 288,
+          "common": [
+            286
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 34,
+      "episode_title": "Surprise! Goku is Ginyu and Ginyu is Goku?!",
+      "episode_type": "mixed",
+      "sentence": "286 (p.14), 287, 288 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "286 (p.14)",
+      "writer": "manual",
+      "start": 287,
+      "end": 288,
+      "notes": [],
+      "before": [
+        {
+          "episode": 32,
+          "episode_type": "mixed",
+          "sentence": "282 (p.10-end), 283-284",
+          "start": 283,
+          "end": 284
+        },
+        {
+          "episode": 33,
+          "episode_type": "mixed",
+          "sentence": "285, 286 (p.1-13)",
+          "start": 285,
+          "end": 286
+        }
+      ],
+      "after": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "288 (p.9-end), 289-291, 292 (p.1-11)",
+          "start": 289,
+          "end": 292
+        },
+        {
+          "episode": 36,
+          "episode_type": "mixed",
+          "sentence": "292 (p.12-end), 293, 294 (p.1-11)",
+          "start": 293,
+          "end": 294
+        }
+      ],
+      "partners": [
+        {
+          "episode": 33,
+          "episode_type": "mixed",
+          "sentence": "285, 286 (p.1-13)",
+          "start": 285,
+          "end": 286,
+          "common": [
+            286
+          ]
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "288 (p.9-end), 289-291, 292 (p.1-11)",
+          "start": 289,
+          "end": 292,
+          "common": [
+            288
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 35,
+      "episode_title": "Goku’s Comeback! Call Forth Porunga!",
+      "episode_type": "canon",
+      "sentence": "288 (p.9-end), 289-291, 292 (p.1-11)",
+      "wait": "worded_entry",
+      "why": "288 (p.9-end)",
+      "writer": "manual",
+      "start": 289,
+      "end": 292,
+      "notes": [],
+      "before": [
+        {
+          "episode": 33,
+          "episode_type": "mixed",
+          "sentence": "285, 286 (p.1-13)",
+          "start": 285,
+          "end": 286
+        },
+        {
+          "episode": 34,
+          "episode_type": "mixed",
+          "sentence": "286 (p.14), 287, 288 (p.1-8)",
+          "start": 287,
+          "end": 288
+        }
+      ],
+      "after": [
+        {
+          "episode": 36,
+          "episode_type": "mixed",
+          "sentence": "292 (p.12-end), 293, 294 (p.1-11)",
+          "start": 293,
+          "end": 294
+        },
+        {
+          "episode": 37,
+          "episode_type": "mixed",
+          "sentence": "294 (p.12-end), 295-296",
+          "start": 295,
+          "end": 296
+        }
+      ],
+      "partners": [
+        {
+          "episode": 34,
+          "episode_type": "mixed",
+          "sentence": "286 (p.14), 287, 288 (p.1-8)",
+          "start": 287,
+          "end": 288,
+          "common": [
+            288
+          ]
+        },
+        {
+          "episode": 36,
+          "episode_type": "mixed",
+          "sentence": "292 (p.12-end), 293, 294 (p.1-11)",
+          "start": 293,
+          "end": 294,
+          "common": [
+            292
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 36,
+      "episode_title": "Frieza Closes In! Mighty Porunga, Grant Our Wish!",
+      "episode_type": "mixed",
+      "sentence": "292 (p.12-end), 293, 294 (p.1-11)",
+      "wait": "worded_entry",
+      "why": "292 (p.12-end)",
+      "writer": "manual",
+      "start": 293,
+      "end": 294,
+      "notes": [],
+      "before": [
+        {
+          "episode": 34,
+          "episode_type": "mixed",
+          "sentence": "286 (p.14), 287, 288 (p.1-8)",
+          "start": 287,
+          "end": 288
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "288 (p.9-end), 289-291, 292 (p.1-11)",
+          "start": 289,
+          "end": 292
+        }
+      ],
+      "after": [
+        {
+          "episode": 37,
+          "episode_type": "mixed",
+          "sentence": "294 (p.12-end), 295-296",
+          "start": 295,
+          "end": 296
+        },
+        {
+          "episode": 38,
+          "episode_type": "mixed",
+          "sentence": "297-299, 300 (p.1-5)",
+          "start": 297,
+          "end": 300
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "288 (p.9-end), 289-291, 292 (p.1-11)",
+          "start": 289,
+          "end": 292,
+          "common": [
+            292
+          ]
+        },
+        {
+          "episode": 37,
+          "episode_type": "mixed",
+          "sentence": "294 (p.12-end), 295-296",
+          "start": 295,
+          "end": 296,
+          "common": [
+            294
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 37,
+      "episode_title": "A Nightmare Transformation! Frieza's Power Level-One Million?!",
+      "episode_type": "mixed",
+      "sentence": "294 (p.12-end), 295-296",
+      "wait": "worded_entry",
+      "why": "294 (p.12-end)",
+      "writer": "manual",
+      "start": 295,
+      "end": 296,
+      "notes": [],
+      "before": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "288 (p.9-end), 289-291, 292 (p.1-11)",
+          "start": 289,
+          "end": 292
+        },
+        {
+          "episode": 36,
+          "episode_type": "mixed",
+          "sentence": "292 (p.12-end), 293, 294 (p.1-11)",
+          "start": 293,
+          "end": 294
+        }
+      ],
+      "after": [
+        {
+          "episode": 38,
+          "episode_type": "mixed",
+          "sentence": "297-299, 300 (p.1-5)",
+          "start": 297,
+          "end": 300
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "300 (p.6-end), 301-302",
+          "start": 301,
+          "end": 302
+        }
+      ],
+      "partners": [
+        {
+          "episode": 36,
+          "episode_type": "mixed",
+          "sentence": "292 (p.12-end), 293, 294 (p.1-11)",
+          "start": 293,
+          "end": 294,
+          "common": [
+            294
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 38,
+      "episode_title": "Frieza Bares His Fangs! Gohan's Overwhelming Attack!",
+      "episode_type": "mixed",
+      "sentence": "297-299, 300 (p.1-5)",
+      "wait": "worded_entry",
+      "why": "300 (p.1-5)",
+      "writer": "manual",
+      "start": 297,
+      "end": 300,
+      "notes": [],
+      "before": [
+        {
+          "episode": 36,
+          "episode_type": "mixed",
+          "sentence": "292 (p.12-end), 293, 294 (p.1-11)",
+          "start": 293,
+          "end": 294
+        },
+        {
+          "episode": 37,
+          "episode_type": "mixed",
+          "sentence": "294 (p.12-end), 295-296",
+          "start": 295,
+          "end": 296
+        }
+      ],
+      "after": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "300 (p.6-end), 301-302",
+          "start": 301,
+          "end": 302
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "303-304, 305 (p.1-8)",
+          "start": 303,
+          "end": 305
+        }
+      ],
+      "partners": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "300 (p.6-end), 301-302",
+          "start": 301,
+          "end": 302,
+          "common": [
+            300
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 39,
+      "episode_title": "Piccolo Reborn! Frieza's Second Transformation!",
+      "episode_type": "canon",
+      "sentence": "300 (p.6-end), 301-302",
+      "wait": "worded_entry",
+      "why": "300 (p.6-end)",
+      "writer": "manual",
+      "start": 301,
+      "end": 302,
+      "notes": [],
+      "before": [
+        {
+          "episode": 37,
+          "episode_type": "mixed",
+          "sentence": "294 (p.12-end), 295-296",
+          "start": 295,
+          "end": 296
+        },
+        {
+          "episode": 38,
+          "episode_type": "mixed",
+          "sentence": "297-299, 300 (p.1-5)",
+          "start": 297,
+          "end": 300
+        }
+      ],
+      "after": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "303-304, 305 (p.1-8)",
+          "start": 303,
+          "end": 305
+        },
+        {
+          "episode": 41,
+          "episode_type": "mixed",
+          "sentence": "305 (p.9-end), 306",
+          "start": 306,
+          "end": 306
+        }
+      ],
+      "partners": [
+        {
+          "episode": 38,
+          "episode_type": "mixed",
+          "sentence": "297-299, 300 (p.1-5)",
+          "start": 297,
+          "end": 300,
+          "common": [
+            300
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 40,
+      "episode_title": "Frieza's Final Transformation! The Ultimate Nightmare Begins!",
+      "episode_type": "canon",
+      "sentence": "303-304, 305 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "305 (p.1-8)",
+      "writer": "manual",
+      "start": 303,
+      "end": 305,
+      "notes": [],
+      "before": [
+        {
+          "episode": 38,
+          "episode_type": "mixed",
+          "sentence": "297-299, 300 (p.1-5)",
+          "start": 297,
+          "end": 300
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "300 (p.6-end), 301-302",
+          "start": 301,
+          "end": 302
+        }
+      ],
+      "after": [
+        {
+          "episode": 41,
+          "episode_type": "mixed",
+          "sentence": "305 (p.9-end), 306",
+          "start": 306,
+          "end": 306
+        },
+        {
+          "episode": 42,
+          "episode_type": "mixed",
+          "sentence": "307, 308 (p.1-7)",
+          "start": 307,
+          "end": 308
+        }
+      ],
+      "partners": [
+        {
+          "episode": 41,
+          "episode_type": "mixed",
+          "sentence": "305 (p.9-end), 306",
+          "start": 306,
+          "end": 306,
+          "common": [
+            305
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 41,
+      "episode_title": "The Moment of Truth Approaches! Goku Back in Action!",
+      "episode_type": "mixed",
+      "sentence": "305 (p.9-end), 306",
+      "wait": "worded_entry",
+      "why": "305 (p.9-end)",
+      "writer": "manual",
+      "start": 306,
+      "end": 306,
+      "notes": [],
+      "before": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "300 (p.6-end), 301-302",
+          "start": 301,
+          "end": 302
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "303-304, 305 (p.1-8)",
+          "start": 303,
+          "end": 305
+        }
+      ],
+      "after": [
+        {
+          "episode": 42,
+          "episode_type": "mixed",
+          "sentence": "307, 308 (p.1-7)",
+          "start": 307,
+          "end": 308
+        },
+        {
+          "episode": 43,
+          "episode_type": "mixed",
+          "sentence": "308 (p.8-end), 309-310",
+          "start": 309,
+          "end": 310
+        }
+      ],
+      "partners": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "303-304, 305 (p.1-8)",
+          "start": 303,
+          "end": 305,
+          "common": [
+            305
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 42,
+      "episode_title": "Defeat Frieza, Goku! The Tears of the Proud Saiyan Prince!",
+      "episode_type": "mixed",
+      "sentence": "307, 308 (p.1-7)",
+      "wait": "worded_entry",
+      "why": "308 (p.1-7)",
+      "writer": "manual",
+      "start": 307,
+      "end": 308,
+      "notes": [],
+      "before": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "303-304, 305 (p.1-8)",
+          "start": 303,
+          "end": 305
+        },
+        {
+          "episode": 41,
+          "episode_type": "mixed",
+          "sentence": "305 (p.9-end), 306",
+          "start": 306,
+          "end": 306
+        }
+      ],
+      "after": [
+        {
+          "episode": 43,
+          "episode_type": "mixed",
+          "sentence": "308 (p.8-end), 309-310",
+          "start": 309,
+          "end": 310
+        },
+        {
+          "episode": 44,
+          "episode_type": "mixed",
+          "sentence": "311-312",
+          "start": 311,
+          "end": 312
+        }
+      ],
+      "partners": [
+        {
+          "episode": 43,
+          "episode_type": "mixed",
+          "sentence": "308 (p.8-end), 309-310",
+          "start": 309,
+          "end": 310,
+          "common": [
+            308
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 43,
+      "episode_title": "Goku vs. Frieza! The Super Showdown Begins!",
+      "episode_type": "mixed",
+      "sentence": "308 (p.8-end), 309-310",
+      "wait": "worded_entry",
+      "why": "308 (p.8-end)",
+      "writer": "manual",
+      "start": 309,
+      "end": 310,
+      "notes": [],
+      "before": [
+        {
+          "episode": 41,
+          "episode_type": "mixed",
+          "sentence": "305 (p.9-end), 306",
+          "start": 306,
+          "end": 306
+        },
+        {
+          "episode": 42,
+          "episode_type": "mixed",
+          "sentence": "307, 308 (p.1-7)",
+          "start": 307,
+          "end": 308
+        }
+      ],
+      "after": [
+        {
+          "episode": 44,
+          "episode_type": "mixed",
+          "sentence": "311-312",
+          "start": 311,
+          "end": 312
+        },
+        {
+          "episode": 45,
+          "episode_type": "mixed",
+          "sentence": "313, 314 (p.1-11)",
+          "start": 313,
+          "end": 314
+        }
+      ],
+      "partners": [
+        {
+          "episode": 42,
+          "episode_type": "mixed",
+          "sentence": "307, 308 (p.1-7)",
+          "start": 307,
+          "end": 308,
+          "common": [
+            308
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 45,
+      "episode_title": "Kaio-Ken Times Twenty! An All-Or-Nothing Kamehame-Ha!",
+      "episode_type": "mixed",
+      "sentence": "313, 314 (p.1-11)",
+      "wait": "worded_entry",
+      "why": "314 (p.1-11)",
+      "writer": "manual",
+      "start": 313,
+      "end": 314,
+      "notes": [],
+      "before": [
+        {
+          "episode": 43,
+          "episode_type": "mixed",
+          "sentence": "308 (p.8-end), 309-310",
+          "start": 309,
+          "end": 310
+        },
+        {
+          "episode": 44,
+          "episode_type": "mixed",
+          "sentence": "311-312",
+          "start": 311,
+          "end": 312
+        }
+      ],
+      "after": [
+        {
+          "episode": 46,
+          "episode_type": "mixed",
+          "sentence": "314 (p.11-end), 315, 316 (p.1-2)",
+          "start": 315,
+          "end": 315
+        },
+        {
+          "episode": 47,
+          "episode_type": "mixed",
+          "sentence": "316 (p.2-end), 317",
+          "start": 316,
+          "end": 317
+        }
+      ],
+      "partners": [
+        {
+          "episode": 46,
+          "episode_type": "mixed",
+          "sentence": "314 (p.11-end), 315, 316 (p.1-2)",
+          "start": 315,
+          "end": 315,
+          "common": [
+            314
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 46,
+      "episode_title": "The Final Trump Card! Goku's Ultimate Spirit Bomb!",
+      "episode_type": "mixed",
+      "sentence": "314 (p.11-end), 315, 316 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "314 (p.11-end)",
+      "writer": "manual",
+      "start": 315,
+      "end": 315,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "316 (p.1-2)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 316 is ep 47's; END stays 315. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 44,
+          "episode_type": "mixed",
+          "sentence": "311-312",
+          "start": 311,
+          "end": 312
+        },
+        {
+          "episode": 45,
+          "episode_type": "mixed",
+          "sentence": "313, 314 (p.1-11)",
+          "start": 313,
+          "end": 314
+        }
+      ],
+      "after": [
+        {
+          "episode": 47,
+          "episode_type": "mixed",
+          "sentence": "316 (p.2-end), 317",
+          "start": 316,
+          "end": 317
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "318-319, 320 (p.1)",
+          "start": 318,
+          "end": 319
+        }
+      ],
+      "partners": [
+        {
+          "episode": 45,
+          "episode_type": "mixed",
+          "sentence": "313, 314 (p.1-11)",
+          "start": 313,
+          "end": 314,
+          "common": [
+            314
+          ]
+        },
+        {
+          "episode": 47,
+          "episode_type": "mixed",
+          "sentence": "316 (p.2-end), 317",
+          "start": 316,
+          "end": 317,
+          "common": [
+            316
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 47,
+      "episode_title": "Awaken, Legendary Warrior! Goku the Super Saiyan!",
+      "episode_type": "mixed",
+      "sentence": "316 (p.2-end), 317",
+      "wait": "worded_entry",
+      "why": "316 (p.2-end)",
+      "writer": "manual",
+      "start": 316,
+      "end": 317,
+      "notes": [],
+      "before": [
+        {
+          "episode": 45,
+          "episode_type": "mixed",
+          "sentence": "313, 314 (p.1-11)",
+          "start": 313,
+          "end": 314
+        },
+        {
+          "episode": 46,
+          "episode_type": "mixed",
+          "sentence": "314 (p.11-end), 315, 316 (p.1-2)",
+          "start": 315,
+          "end": 315
+        }
+      ],
+      "after": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "318-319, 320 (p.1)",
+          "start": 318,
+          "end": 319
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "320 (p.2-end), 321 (p.1-8)",
+          "start": 320,
+          "end": 321
+        }
+      ],
+      "partners": [
+        {
+          "episode": 46,
+          "episode_type": "mixed",
+          "sentence": "314 (p.11-end), 315, 316 (p.1-2)",
+          "start": 315,
+          "end": 315,
+          "common": [
+            316
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 48,
+      "episode_title": "The Angry Super Saiyan! Goku Throws Down the Gauntlet!",
+      "episode_type": "canon",
+      "sentence": "318-319, 320 (p.1)",
+      "wait": "worded_entry",
+      "why": "320 (p.1)",
+      "writer": "manual",
+      "start": 318,
+      "end": 319,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "320 (p.1)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 320 is ep 49's; END stays 319. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 46,
+          "episode_type": "mixed",
+          "sentence": "314 (p.11-end), 315, 316 (p.1-2)",
+          "start": 315,
+          "end": 315
+        },
+        {
+          "episode": 47,
+          "episode_type": "mixed",
+          "sentence": "316 (p.2-end), 317",
+          "start": 316,
+          "end": 317
+        }
+      ],
+      "after": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "320 (p.2-end), 321 (p.1-8)",
+          "start": 320,
+          "end": 321
+        },
+        {
+          "episode": 50,
+          "episode_type": "mixed",
+          "sentence": "321 (p.9-end), 322",
+          "start": 322,
+          "end": 322
+        }
+      ],
+      "partners": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "320 (p.2-end), 321 (p.1-8)",
+          "start": 320,
+          "end": 321,
+          "common": [
+            320
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 49,
+      "episode_title": "Avenge the Fallen, Goku! Countdown to the Planet's Destruction!",
+      "episode_type": "canon",
+      "sentence": "320 (p.2-end), 321 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "320 (p.2-end)",
+      "writer": "manual",
+      "start": 320,
+      "end": 321,
+      "notes": [],
+      "before": [
+        {
+          "episode": 47,
+          "episode_type": "mixed",
+          "sentence": "316 (p.2-end), 317",
+          "start": 316,
+          "end": 317
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "318-319, 320 (p.1)",
+          "start": 318,
+          "end": 319
+        }
+      ],
+      "after": [
+        {
+          "episode": 50,
+          "episode_type": "mixed",
+          "sentence": "321 (p.9-end), 322",
+          "start": 322,
+          "end": 322
+        },
+        {
+          "episode": 51,
+          "episode_type": "mixed",
+          "sentence": "323, 324 (p.1-11)",
+          "start": 323,
+          "end": 324
+        }
+      ],
+      "partners": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "318-319, 320 (p.1)",
+          "start": 318,
+          "end": 319,
+          "common": [
+            320
+          ]
+        },
+        {
+          "episode": 50,
+          "episode_type": "mixed",
+          "sentence": "321 (p.9-end), 322",
+          "start": 322,
+          "end": 322,
+          "common": [
+            321
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 50,
+      "episode_title": "Full Power Frieza! Shenron, Grant Our Wish!",
+      "episode_type": "mixed",
+      "sentence": "321 (p.9-end), 322",
+      "wait": "worded_entry",
+      "why": "321 (p.9-end)",
+      "writer": "manual",
+      "start": 322,
+      "end": 322,
+      "notes": [],
+      "before": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "318-319, 320 (p.1)",
+          "start": 318,
+          "end": 319
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "320 (p.2-end), 321 (p.1-8)",
+          "start": 320,
+          "end": 321
+        }
+      ],
+      "after": [
+        {
+          "episode": 51,
+          "episode_type": "mixed",
+          "sentence": "323, 324 (p.1-11)",
+          "start": 323,
+          "end": 324
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "324 (p.12-end), 325, 326 (p.1-11)",
+          "start": 325,
+          "end": 326
+        }
+      ],
+      "partners": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "320 (p.2-end), 321 (p.1-8)",
+          "start": 320,
+          "end": 321,
+          "common": [
+            321
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 51,
+      "episode_title": "Goku's Furious Roar! A Last-Minute Wish!",
+      "episode_type": "mixed",
+      "sentence": "323, 324 (p.1-11)",
+      "wait": "worded_entry",
+      "why": "324 (p.1-11)",
+      "writer": "manual",
+      "start": 323,
+      "end": 324,
+      "notes": [],
+      "before": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "320 (p.2-end), 321 (p.1-8)",
+          "start": 320,
+          "end": 321
+        },
+        {
+          "episode": 50,
+          "episode_type": "mixed",
+          "sentence": "321 (p.9-end), 322",
+          "start": 322,
+          "end": 322
+        }
+      ],
+      "after": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "324 (p.12-end), 325, 326 (p.1-11)",
+          "start": 325,
+          "end": 326
+        },
+        {
+          "episode": 53,
+          "episode_type": "mixed",
+          "sentence": "326 (p.12-end), 327, 328 (p.1-10)",
+          "start": 327,
+          "end": 328
+        }
+      ],
+      "partners": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "324 (p.12-end), 325, 326 (p.1-11)",
+          "start": 325,
+          "end": 326,
+          "common": [
+            324
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 52,
+      "episode_title": "Duel on a Vanishing Planet! The Final Showdown!",
+      "episode_type": "canon",
+      "sentence": "324 (p.12-end), 325, 326 (p.1-11)",
+      "wait": "worded_entry",
+      "why": "324 (p.12-end)",
+      "writer": "manual",
+      "start": 325,
+      "end": 326,
+      "notes": [],
+      "before": [
+        {
+          "episode": 50,
+          "episode_type": "mixed",
+          "sentence": "321 (p.9-end), 322",
+          "start": 322,
+          "end": 322
+        },
+        {
+          "episode": 51,
+          "episode_type": "mixed",
+          "sentence": "323, 324 (p.1-11)",
+          "start": 323,
+          "end": 324
+        }
+      ],
+      "after": [
+        {
+          "episode": 53,
+          "episode_type": "mixed",
+          "sentence": "326 (p.12-end), 327, 328 (p.1-10)",
+          "start": 327,
+          "end": 328
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "328 (p.11-end), 329 (p.1-10)",
+          "start": 329,
+          "end": 329
+        }
+      ],
+      "partners": [
+        {
+          "episode": 51,
+          "episode_type": "mixed",
+          "sentence": "323, 324 (p.1-11)",
+          "start": 323,
+          "end": 324,
+          "common": [
+            324
+          ]
+        },
+        {
+          "episode": 53,
+          "episode_type": "mixed",
+          "sentence": "326 (p.12-end), 327, 328 (p.1-10)",
+          "start": 327,
+          "end": 328,
+          "common": [
+            326
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 53,
+      "episode_title": "Goku's Final Attack! Countdown to Planet Namek's Destruction!",
+      "episode_type": "mixed",
+      "sentence": "326 (p.12-end), 327, 328 (p.1-10)",
+      "wait": "worded_entry",
+      "why": "326 (p.12-end)",
+      "writer": "manual",
+      "start": 327,
+      "end": 328,
+      "notes": [],
+      "before": [
+        {
+          "episode": 51,
+          "episode_type": "mixed",
+          "sentence": "323, 324 (p.1-11)",
+          "start": 323,
+          "end": 324
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "324 (p.12-end), 325, 326 (p.1-11)",
+          "start": 325,
+          "end": 326
+        }
+      ],
+      "after": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "328 (p.11-end), 329 (p.1-10)",
+          "start": 329,
+          "end": 329
+        },
+        {
+          "episode": 55,
+          "episode_type": "mixed",
+          "sentence": "329 (p.11-end), 330, 331 (p.1-2)",
+          "start": 330,
+          "end": 330
+        }
+      ],
+      "partners": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "324 (p.12-end), 325, 326 (p.1-11)",
+          "start": 325,
+          "end": 326,
+          "common": [
+            326
+          ]
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "328 (p.11-end), 329 (p.1-10)",
+          "start": 329,
+          "end": 329,
+          "common": [
+            328
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

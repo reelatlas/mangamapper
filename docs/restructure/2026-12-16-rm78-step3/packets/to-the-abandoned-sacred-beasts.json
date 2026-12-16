@@ -1,0 +1,29 @@
+{
+  "series_id": "to-the-abandoned-sacred-beasts",
+  "title": "To the Abandoned Sacred Beasts",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 12,
+      "episode_title": "Those Who Seek",
+      "episode_type": "canon",
+      "sentence": "28-30 (ch 30 partial — the episode stops before the chapter's closing beats)",
+      "wait": "worded_entry",
+      "why": "28-30 (ch 30 partial — the episode stops before the chapter's closing beats)",
+      "writer": "manual",
+      "start": 28,
+      "end": 30,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "28-30",
+          "note": "Adapts ch 28-30 but restages them: Hank fights Miles and Cain in werewolf form (human form in the manga) and at night/dawn (daytime in the manga); Miglieglia's undead are moved from the Bold Creek fortress to the assault on the Southern capital (with Ogre and Griffin Incarnates added there); the Bold Creek massacre and Cain's Newfort meeting with President Richard are dropped; Cain wounding Hank's hand becomes Hank piercing Cain's hand and a new awakened power; the closing Cain/Elaine's-corpse scene is lifted from much earlier in the manga. Substantial, story-carrying source content throughout — T28 keeps this canon, not mixed and not filler. [batch 20 wave 6 (2026-08-28; verified R24, Sean ruled)]"
+        }
+      ],
+      "before": [],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+ "series_id": "the-seven-deadly-sins",
+ "lists": [
+  {
+   "episode": 2,
+   "sentence": "2-3",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 2,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "2-3"
+    },
+    {
+     "chapter": 3,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "2-3"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 35 names 3 (\"126, Side Story 3\") but that is Side Story 3, a different work."
+  },
+  {
+   "episode": 3,
+   "sentence": "4-6",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 4,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "4-6"
+    },
+    {
+     "chapter": 5,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "4-6"
+    },
+    {
+     "chapter": 6,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "4-6"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 94 \"Side Story 5\" is another work; ch 5 is not shared."
+  },
+  {
+   "episode": 35,
+   "sentence": "126, Side Story 3",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 126,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "126"
+    },
+    {
+     "chapter": 3,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": "Side Story",
+     "volume": null,
+     "note": null,
+     "read_from": "Side Story 3"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Side Story 3 is read as the side story numbered 3 (work \"Side Story\"), not main ch 3 (ep 2)."
+  },
+  {
+   "episode": 80,
+   "sentence": "271-273, 289-292",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 271,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "271-273"
+    },
+    {
+     "chapter": 272,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "271-273"
+    },
+    {
+     "chapter": 273,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "271-273"
+    },
+    {
+     "chapter": 289,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "289-292"
+    },
+    {
+     "chapter": 290,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "289-292"
+    },
+    {
+     "chapter": 291,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "289-292"
+    },
+    {
+     "chapter": 292,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "289-292"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Overlaps: 271 also in eps 78 and 79; 272 in ep 83, 84; 292 in eps 83, 84 and ep 85 (\"292 (part)\"). Written as its own words say."
+  },
+  {
+   "episode": 83,
+   "sentence": "272, 281-282, 292, 294",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 272,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "272"
+    },
+    {
+     "chapter": 281,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "281-282"
+    },
+    {
+     "chapter": 282,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "281-282"
+    },
+    {
+     "chapter": 292,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "292"
+    },
+    {
+     "chapter": 294,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "294"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "272 is outside stored START 281 to END 294 and bare, so whole. Ep 85 has \"292 (part)\"; written as its own words say."
+  },
+  {
+   "episode": 84,
+   "sentence": "272, 282-284, 292-293",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 272,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "272"
+    },
+    {
+     "chapter": 282,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "282-284"
+    },
+    {
+     "chapter": 283,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "282-284"
+    },
+    {
+     "chapter": 284,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "282-284"
+    },
+    {
+     "chapter": 292,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "292-293"
+    },
+    {
+     "chapter": 293,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "292-293"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "272 is outside stored START 282 to END 293 and bare, so whole. Ep 85 has \"292 (part)\"."
+  },
+  {
+   "episode": 85,
+   "sentence": "292 (part), 294, 295, 296",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 292,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "part",
+     "read_from": "292 (part)"
+    },
+    {
+     "chapter": 294,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "294"
+    },
+    {
+     "chapter": 295,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "295"
+    },
+    {
+     "chapter": 296,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "296"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "292 is outside stored START 294 to END 296 but the words say part, not a move; kept partially_adapted."
+  },
+  {
+   "episode": 94,
+   "sentence": "327, Side Story 5",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 327,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "327"
+    },
+    {
+     "chapter": 5,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": "Side Story",
+     "volume": null,
+     "note": null,
+     "read_from": "Side Story 5"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Side Story 5 is read as the side story numbered 5 (work \"Side Story\"), not main ch 5 (ep 3)."
+  }
+ ]
+}

@@ -1,0 +1,517 @@
+{
+ "series_id": "zatch-bell",
+ "lists": [
+  {
+   "episode": 1,
+   "sentence": "1",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 1,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "1"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 51 names ch 1 as common but its sentence is ch 22 only; no effect here."
+  },
+  {
+   "episode": 8,
+   "sentence": "16-18",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 16,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "16-18"
+    },
+    {
+     "chapter": 17,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "16-18"
+    },
+    {
+     "chapter": 18,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "16-18"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 139 lists ch 212 (pp. 2-10 of 18); the \"common 18\" is a page count, not a chapter. No effect here."
+  },
+  {
+   "episode": 10,
+   "sentence": "22-25",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 22,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "22-25"
+    },
+    {
+     "chapter": 23,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "22-25"
+    },
+    {
+     "chapter": 24,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "22-25"
+    },
+    {
+     "chapter": 25,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "22-25"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 51 takes the Germany half of ch 22 (\"22 (Germany half...)\"); ep 51 is not a neighbor, so ch 22 stays as written here. Notes say this ep animates the Japan half."
+  },
+  {
+   "episode": 19,
+   "sentence": "40-43",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 40,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "40-43"
+    },
+    {
+     "chapter": 41,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "40-43"
+    },
+    {
+     "chapter": 42,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "40-43"
+    },
+    {
+     "chapter": 43,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "40-43"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 18 (\"40, 52-53\") and ep 20 (\"43-46\") share chs 40 and 43 with bare words; no part named, so whole. Stored note: record sits below ep 18 (reorder, rendered as stored). Ep 51 \"common 41\" is a held-back-41-episodes figure, not a chapter."
+  },
+  {
+   "episode": 51,
+   "sentence": "22 (Germany half — Brago vs Furigaro; first and only adaptation, held back 41 episodes from the S1 Germany arc)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 22,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "Germany half — Brago vs Furigaro; first and only adaptation, held back 41 episodes from the S1 Germany arc",
+     "read_from": "22 (Germany half"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 1,
+     "why": "a count of episodes in \"held back 41 episodes\", not a chapter (1 is the S1 arc word)"
+    },
+    {
+     "chapter": 41,
+     "why": "a count of episodes (\"held back 41 episodes\"), not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "Ep 10 animates the Japan half of ch 22 (notes); backfill, stored END 22 is inside START-END so not a moved scene."
+  },
+  {
+   "episode": 56,
+   "sentence": "107-109",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 107,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "107-109"
+    },
+    {
+     "chapter": 108,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "107-109"
+    },
+    {
+     "chapter": 109,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "107-109"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 57 says \"109-110 (both partial; 109 shared with ep 56, 110 shared with ep 58)\": ch 109 is split, so partially_adapted here."
+  },
+  {
+   "episode": 57,
+   "sentence": "109-110 (both partial; 109 shared with ep 56, 110 shared with ep 58)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 109,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "both partial; 109 shared with ep 56",
+     "read_from": "109-110"
+    },
+    {
+     "chapter": 110,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "both partial; 110 shared with ep 58",
+     "read_from": "109-110"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 58,
+   "sentence": "110",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 110,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "110"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 57 says \"109-110 (both partial; 109 shared with ep 56, 110 shared with ep 58)\": ch 110 is split, so partially_adapted here."
+  },
+  {
+   "episode": 103,
+   "sentence": "173 (opening beat only — partial)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 173,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "opening beat only — partial",
+     "read_from": "173 (opening beat only — partial)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 109 has 173 bare and is the full adaptation (note)."
+  },
+  {
+   "episode": 109,
+   "sentence": "173",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 173,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "173"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 103 takes only \"173 (opening beat only — partial)\", a scrap; ch 173 stays whole here."
+  },
+  {
+   "episode": 116,
+   "sentence": "182-183",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 182,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "182-183"
+    },
+    {
+     "chapter": 183,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "182-183"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 117 takes \"183 (closing scene only; ...)\", a scrap; ch 183 stays whole here. Stored note says ep 116 takes the Kyle/Jill resolution."
+  },
+  {
+   "episode": 117,
+   "sentence": "183 (closing scene only; ch 183 is otherwise adapted at ep 116)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 183,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "closing scene only; ch 183 is otherwise adapted at ep 116",
+     "read_from": "183 (closing scene only"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 136,
+   "sentence": "206, 207 (207 partial — its opening pages only: the return-device room and the 28-character keypad; finished at ep 137)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 206,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "206"
+    },
+    {
+     "chapter": 207,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "207 partial — its opening pages only: the return-device room and the 28-character keypad; finished at ep 137",
+     "read_from": "207 (207 partial — its opening pages only"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 137: \"207 opens at ep 136 and is completed here\". Stored note: pp. 1-2 here."
+  },
+  {
+   "episode": 137,
+   "sentence": "207-208 (207 opens at ep 136 and is completed here; 208 ends on the double-page spread of Faudo rising)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 207,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "207 opens at ep 136 and is completed here",
+     "read_from": "207-208 (207 opens at ep 136 and is completed here"
+    },
+    {
+     "chapter": 208,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "207-208 (207 opens at ep 136 and is completed here; 208 ends on the double-page spread of Faudo rising)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Own words call 207 completed here (partial); ep 136 takes only its opening pages."
+  },
+  {
+   "episode": 139,
+   "sentence": "212 (pp. 2-10 of 18 — first-time pages: Riou's order, Kiyomaro's re-entry resolve, the chase, the family/classmates montage, Riou/Zaruchim, Dikaporuku, the gulp of water; the schism is at p. 10 — the scanlators printed it on the page)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 212,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 10,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "pp. 2-10 of 18 — first-time pages",
+     "read_from": "212 (pp. 2-10 of 18"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 18,
+     "why": "a page count (\"pp. 2-10 of 18\"), not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "Ep 8 \"common 18\" is a page count, not a chapter."
+  }
+ ]
+}

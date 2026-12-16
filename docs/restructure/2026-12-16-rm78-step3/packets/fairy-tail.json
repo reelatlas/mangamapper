@@ -1,0 +1,401 @@
+{
+  "series_id": "fairy-tail",
+  "title": "Fairy Tail",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 69,
+      "episode_title": "Call of the Dragon",
+      "episode_type": "mixed",
+      "sentence": "165 (p.1-16)",
+      "wait": "worded_entry",
+      "why": "165 (p.1-16)",
+      "writer": "manual",
+      "start": 165,
+      "end": 165,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": null,
+          "note": "weight: n/a (this segment has NO source pages) — and it is what keeps the row out of plain canon. Roughly the back half of the episode opens the anime-original Daphne arc: Gray tells Natsu that a woman named Daphne has seen a Dragon; Erza is ambushed in an alley by a hooded copy of herself; Natsu, Wendy, Happy and Carla are sealed inside Daphne's illusory inn; Gray turns on Natsu. Daphne, the Lizardmen and the Dragonoid exist only in the anime (fairytail.fandom files ep 69 under Category:Anime Exclusive Episodes together with the rest of the arc, and the 'Daphne arc' page carries the same category). The episode's cold open — Ultear reporting the Oración Seis' defeat to Hades — is likewise not in ch 165 (neither appears in the chapter's Characters in Order of Appearance list; Grimoire Heart is not introduced in the manga at this point). Original plot of this weight, alongside a significant source act, is exactly T27's `mixed`. [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "165 (p.1-16)",
+          "note": "weight: SIGNIFICANT — because sixteen pages of ch 165 carry the whole close of the Oración Seis arc and a permanent change to the cast: Wendy Marvell and Carla formally join Fairy Tail, and Lucy receives the Gemini, Aries and Scorpio keys from Angel's broken contracts. Size is not the test, but size does not undercut it either: this is the episode's entire first act, and it is where Bandai Channel's own synopsis for 第69話 begins. The material is NEW, not a duplicate: ep 68 adapts ch 163-164 and stops (fandom infobox 'Adapted = Chapter 163 / Adapted 2 = Chapter 164'), and ep 76 resumes at 'Chapter 165 (from page 17)' with the Fairy Hills conversation and Gildarts' return — the only pages of ch 165 that ep 69 does not carry. No other episode animates pp.1-16. The tail (p.17-end) is adapted in full by ep 76, whose stored anchor already carries START 165, so nothing is left unread by this split. [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 67,
+          "episode_type": "canon",
+          "sentence": "161-162",
+          "start": 161,
+          "end": 162
+        },
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "163-164",
+          "start": 163,
+          "end": 164
+        }
+      ],
+      "after": [
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "165-166",
+          "start": 165,
+          "end": 166
+        },
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "167-168",
+          "start": 167,
+          "end": 168
+        }
+      ],
+      "partners": [
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "165-166",
+          "start": 165,
+          "end": 166,
+          "common": [
+            165
+          ]
+        },
+        {
+          "episode": 155,
+          "episode_type": "canon",
+          "sentence": "165, 266",
+          "start": 266,
+          "end": 266,
+          "common": [
+            165
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 76,
+      "episode_title": "Gildarts",
+      "episode_type": "canon",
+      "sentence": "165-166",
+      "wait": "shared_chapter",
+      "why": "165, also ep 69, 155",
+      "writer": "afg",
+      "start": 165,
+      "end": 166,
+      "notes": [],
+      "before": [
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "163-164",
+          "start": 163,
+          "end": 164
+        },
+        {
+          "episode": 69,
+          "episode_type": "mixed",
+          "sentence": "165 (p.1-16)",
+          "start": 165,
+          "end": 165
+        }
+      ],
+      "after": [
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "167-168",
+          "start": 167,
+          "end": 168
+        },
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "169",
+          "start": 169,
+          "end": 169
+        }
+      ],
+      "partners": [
+        {
+          "episode": 69,
+          "episode_type": "mixed",
+          "sentence": "165 (p.1-16)",
+          "start": 165,
+          "end": 165,
+          "common": [
+            165
+          ]
+        },
+        {
+          "episode": 155,
+          "episode_type": "canon",
+          "sentence": "165, 266",
+          "start": 266,
+          "end": 266,
+          "common": [
+            165
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 155,
+      "episode_title": "Crocus, the Flower-Blooming Capital",
+      "episode_type": "canon",
+      "sentence": "165, 266",
+      "wait": "outside_start_end",
+      "why": "165 outside 266 to 266",
+      "writer": "afg",
+      "start": 266,
+      "end": 266,
+      "notes": [],
+      "before": [
+        {
+          "episode": 153,
+          "episode_type": "canon",
+          "sentence": "261-262",
+          "start": 261,
+          "end": 262
+        },
+        {
+          "episode": 154,
+          "episode_type": "canon",
+          "sentence": "263-264",
+          "start": 263,
+          "end": 264
+        }
+      ],
+      "after": [
+        {
+          "episode": 156,
+          "episode_type": "canon",
+          "sentence": "266",
+          "start": 266,
+          "end": 266
+        },
+        {
+          "episode": 157,
+          "episode_type": "canon",
+          "sentence": "267-268",
+          "start": 267,
+          "end": 268
+        }
+      ],
+      "partners": [
+        {
+          "episode": 156,
+          "episode_type": "canon",
+          "sentence": "266",
+          "start": 266,
+          "end": 266,
+          "common": [
+            266
+          ]
+        },
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "165-166",
+          "start": 165,
+          "end": 166,
+          "common": [
+            165
+          ]
+        },
+        {
+          "episode": 69,
+          "episode_type": "mixed",
+          "sentence": "165 (p.1-16)",
+          "start": 165,
+          "end": 165,
+          "common": [
+            165
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 245,
+      "episode_title": "Tartaros Chapter - Hell's Core",
+      "episode_type": "canon",
+      "sentence": "379-380",
+      "wait": "shared_chapter",
+      "why": "380, also ep 246",
+      "writer": "afg",
+      "start": 379,
+      "end": 380,
+      "notes": [],
+      "before": [
+        {
+          "episode": 243,
+          "episode_type": "canon",
+          "sentence": "375-376",
+          "start": 375,
+          "end": 376
+        },
+        {
+          "episode": 244,
+          "episode_type": "canon",
+          "sentence": "377-378",
+          "start": 377,
+          "end": 378
+        }
+      ],
+      "after": [
+        {
+          "episode": 246,
+          "episode_type": "mixed",
+          "sentence": "380 (p.22-end)",
+          "start": 380,
+          "end": 380
+        },
+        {
+          "episode": 247,
+          "episode_type": "canon",
+          "sentence": "381-382",
+          "start": 381,
+          "end": 382
+        }
+      ],
+      "partners": [
+        {
+          "episode": 246,
+          "episode_type": "mixed",
+          "sentence": "380 (p.22-end)",
+          "start": 380,
+          "end": 380,
+          "common": [
+            380
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 246,
+      "episode_title": "Tartaros Chapter - Underworld King",
+      "episode_type": "mixed",
+      "sentence": "380 (p.22-end)",
+      "wait": "worded_entry",
+      "why": "380 (p.22-end)",
+      "writer": "manual",
+      "start": 380,
+      "end": 380,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "380 (p.22-end)",
+          "note": "weight: SIGNIFICANT — because this is the sole animation of Mard Geer Tartaros's debut (fandom character infobox: manga debut = Chapter 380, anime debut = Episode 246), the reveal that closes ch 380, and it is the episode's climax and namesake (冥府の門編 冥王 / 'Underworld King'). The material is NEW, not a duplicate: ep 245 stops at ch 380 p.21 and does not contain Mard Geer (he is absent from its Characters in Order of Appearance list), and ep 247 resumes at ch 381 — no other episode carries these pages. The rest of ch 380 (Franmalth, Mirajane vs Seilah, Hell's Core destroyed, Seilah's limiter release) is adapted in full by ep 245. This annotation REPLACES the stored 'partial {380 (from p.22)}' fact with the page-split wording the wiki actually uses on both rows and with the weight the sliver clause now requires; the stored note's substance is unchanged and correct. [batch 21 wave 1 (2026-09-04; T4 contradictions by chapter accounting; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 244,
+          "episode_type": "canon",
+          "sentence": "377-378",
+          "start": 377,
+          "end": 378
+        },
+        {
+          "episode": 245,
+          "episode_type": "canon",
+          "sentence": "379-380",
+          "start": 379,
+          "end": 380
+        }
+      ],
+      "after": [
+        {
+          "episode": 247,
+          "episode_type": "canon",
+          "sentence": "381-382",
+          "start": 381,
+          "end": 382
+        },
+        {
+          "episode": 248,
+          "episode_type": "canon",
+          "sentence": "383-384",
+          "start": 383,
+          "end": 384
+        }
+      ],
+      "partners": [
+        {
+          "episode": 245,
+          "episode_type": "canon",
+          "sentence": "379-380",
+          "start": 379,
+          "end": 380,
+          "common": [
+            380
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 256,
+      "episode_title": "Tartaros Chapter - Final Duels",
+      "episode_type": "mixed",
+      "sentence": "398 (from p.12 to the end; ch 398 p.6-11 replaced by the anime-original Laxus vs Tempester fight)",
+      "wait": "worded_entry",
+      "why": "398 (from p.12 to the end; ch 398 p.6-11 replaced by the anime-original Laxus vs Tempester fight)",
+      "writer": "manual",
+      "start": 398,
+      "end": 398,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "398 (p.6-11)",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Anime replaces Gray's single-strike kill on Tempester (ch 398 p.6-11) with a full-episode Laxus vs Tempester fight; Gray's role is reduced to freezing the Magical Barrier Particles. Those manga pages are not adapted anywhere."
+        }
+      ],
+      "before": [
+        {
+          "episode": 254,
+          "episode_type": "canon",
+          "sentence": "395-396",
+          "start": 395,
+          "end": 396
+        },
+        {
+          "episode": 255,
+          "episode_type": "mixed",
+          "sentence": "397",
+          "start": 397,
+          "end": 397
+        }
+      ],
+      "after": [
+        {
+          "episode": 257,
+          "episode_type": "canon",
+          "sentence": "399-400",
+          "start": 399,
+          "end": 400
+        },
+        {
+          "episode": 258,
+          "episode_type": "canon",
+          "sentence": "401-402",
+          "start": 401,
+          "end": 402
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

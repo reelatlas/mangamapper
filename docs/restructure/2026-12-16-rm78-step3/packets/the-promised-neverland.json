@@ -1,0 +1,111 @@
+{
+  "series_id": "the-promised-neverland",
+  "title": "The Promised Neverland",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 21,
+      "episode_title": "Episode 21",
+      "episode_type": "mixed",
+      "sentence": "153, 154 (opening)",
+      "wait": "worded_entry",
+      "why": "154 (opening)",
+      "writer": "manual",
+      "start": 153,
+      "end": 154,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "154, 161",
+          "note": "The episode's anime-original share, named so the mixed typing is auditable. All four are stated as anime-original by the fandom's Anime-and-Manga-Differences page: (a) Vylk, an anime-original character, gives Emma the pen cap, and it contains BOTH the Grace Field blueprint and the cure for the Lambda side effects -- 'which is not the case in the manga', where the cure is Adam's blood (154); (b) the escapees are lured back to Grace Field by news that Phil and the others are being shipped -- 'which was not the case in the manga', where Peter simply kidnaps the hideout children (161); (c) Vincent's call to Isabella -- 'nor was Vincent \"betraying\" Norman by contacting Peter Ratri'; (d) Vylk's 700-year survivor backstory. This share is story-carrying, which is why the row is mixed and not canon. [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)]"
+        },
+        {
+          "kind": "loose_parallel",
+          "chapters": "155, 156, 157, 158, 159",
+          "note": "weight: SLIVER -- because only the OUTCOME is carried. The manga's 155-159 is the Queen's second form, her true death, Sonju's and Mujika's origins and the aftermath, with Mujika and Sonju feeding the demons her blood so they stop degenerating (Imperial Capital Battle Arc page). The anime keeps only the blood-cure and the closing pivot 'the one remaining threat is Peter Ratri' (159), staged in the village with Vylk. AFG and the fandom both list '159' on this row; that is the tie, and it is not coverage -- ch 155-159 are never adapted. [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "165",
+          "note": "weight: SLIVER -- because it is one conversation pulled forward, not the chapter. Ch 165's second half is Peter Ratri telling Isabella that Lambda 7214 will rise again and the farms be converted to Lambda-style farms; the anime plays that conversation in ep 21, restaged with a demon superior instead of Isabella (the fandom: 'Ratri explains his plan to expand the Lambda drug-based development to other farms, demolishing the need for high-class farms such as Grace Field'; en-WP: 'Ratri plans to expand the Lambda model of drug-based brain development'). Ch 165's FIRST half -- Isabella's confinement, her acceptance of death, her promotion and her deal with Ratri -- is never adapted; the fandom's own ep-21 Research elements say 'Isabella became a grandma for unknown reasons'. The END therefore does not move to 165, and ep 22 starts at 166. [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "119-126",
+          "start": 119,
+          "end": 126
+        },
+        {
+          "episode": 19,
+          "episode_type": "mixed",
+          "sentence": "127-130",
+          "start": 127,
+          "end": 130
+        }
+      ],
+      "after": [
+        {
+          "episode": 22,
+          "episode_type": "mixed",
+          "sentence": "166, 167, 168, 169, 170",
+          "start": 166,
+          "end": 170
+        },
+        {
+          "episode": 23,
+          "episode_type": "mixed",
+          "sentence": "172-176, 178 (compressed; 177 not adapted - Isabella survives in the anime)",
+          "start": 172,
+          "end": 178
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 23,
+      "episode_title": "Episode 23",
+      "episode_type": "mixed",
+      "sentence": "172-176, 178 (compressed; 177 not adapted - Isabella survives in the anime)",
+      "wait": "worded_entry",
+      "why": "178 (compressed; 177 not adapted - Isabella survives in the anime)",
+      "writer": "manual",
+      "start": 172,
+      "end": 178,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "177, 179-181",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 177 (Isabella impaled and dying) is replaced - she is talked into leaving for the human world. The manga's epilogue (ch 179-181: Emma's memory loss as the price of the new promise, then the long search) is not adapted; the anime substitutes a montage in which Emma keeps her memories and Phil finds her years later."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "Seven Walls arc",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): The new promise at the Seven Walls, made before the return to Grace Field in the manga, is relocated into the finale's closing montage after the escape."
+        }
+      ],
+      "before": [
+        {
+          "episode": 21,
+          "episode_type": "mixed",
+          "sentence": "153, 154 (opening)",
+          "start": 153,
+          "end": 154
+        },
+        {
+          "episode": 22,
+          "episode_type": "mixed",
+          "sentence": "166, 167, 168, 169, 170",
+          "start": 166,
+          "end": 170
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

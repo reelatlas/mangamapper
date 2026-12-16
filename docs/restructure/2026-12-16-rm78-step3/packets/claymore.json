@@ -1,0 +1,908 @@
+{
+  "series_id": "claymore",
+  "title": "Claymore",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 2,
+      "episode_title": "The Black Card",
+      "episode_type": "canon",
+      "sentence": "2 (Strah suppression climax only, as cold open), 4",
+      "wait": "worded_entry",
+      "why": "2 (Strah suppression climax only, as cold open)",
+      "writer": "manual",
+      "start": 4,
+      "end": 4,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "2",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): cold open adapts only ch 2's Strah Yoma-suppression climax (winged Yoma, thrown sword) before ch 4; Shire village inn, Raki meeting Rubel and Elena-as-trainee flashbacks are anime additions (wiki: 'Shire village never appears, nor does Raki ever meet Rubel')."
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1, 3",
+          "start": 1,
+          "end": 3
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "5-6, 7 (opening cathedral fight only)",
+          "start": 5,
+          "end": 7
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "7-11",
+          "start": 7,
+          "end": 11
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 3,
+      "episode_title": "The Darkness in Paradise",
+      "episode_type": "canon",
+      "sentence": "5-6, 7 (opening cathedral fight only)",
+      "wait": "worded_entry",
+      "why": "7 (opening cathedral fight only)",
+      "writer": "manual",
+      "start": 5,
+      "end": 7,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "7",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 7 is split: its opening fight (Clare pierced saving Galk) ends ep 3; ep 4's cold open replays it and continues."
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1, 3",
+          "start": 1,
+          "end": 3
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (Strah suppression climax only, as cold open), 4",
+          "start": 4,
+          "end": 4
+        }
+      ],
+      "after": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "7-11",
+          "start": 7,
+          "end": 11
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "12-14",
+          "start": 12,
+          "end": 14
+        }
+      ],
+      "partners": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "7-11",
+          "start": 7,
+          "end": 11,
+          "common": [
+            7
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 4,
+      "episode_title": "Clare's Awakening",
+      "episode_type": "canon",
+      "sentence": "7-11",
+      "wait": "shared_chapter",
+      "why": "7, also ep 3",
+      "writer": "manual",
+      "start": 7,
+      "end": 11,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "7",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 7 is split: its opening fight (Clare pierced saving Galk) ends ep 3; ep 4's cold open replays it and continues."
+        }
+      ],
+      "before": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (Strah suppression climax only, as cold open), 4",
+          "start": 4,
+          "end": 4
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "5-6, 7 (opening cathedral fight only)",
+          "start": 5,
+          "end": 7
+        }
+      ],
+      "after": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "12-14",
+          "start": 12,
+          "end": 14
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "15-17",
+          "start": 15,
+          "end": 17
+        }
+      ],
+      "partners": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "5-6, 7 (opening cathedral fight only)",
+          "start": 5,
+          "end": 7,
+          "common": [
+            7
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 7,
+      "episode_title": "Marked for Death",
+      "episode_type": "canon",
+      "sentence": "18-20, 21 (through the four-on-one Yoki release)",
+      "wait": "worded_entry",
+      "why": "21 (through the four-on-one Yoki release)",
+      "writer": "manual",
+      "start": 18,
+      "end": 21,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "21",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 21 is split at the purge team's Yoki release: the surround/release ends ep 7, the four-on-one fight and defeat open ep 8."
+        }
+      ],
+      "before": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "12-14",
+          "start": 12,
+          "end": 14
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "15-17",
+          "start": 15,
+          "end": 17
+        }
+      ],
+      "after": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "21 (four-on-one fight, purge team defeated), 22-24 (to Clare cradling Teresa's head)",
+          "start": 22,
+          "end": 24
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "24 (closing scene: Clare brings Teresa's head to Rubel), 25-26",
+          "start": 25,
+          "end": 26
+        }
+      ],
+      "partners": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "21 (four-on-one fight, purge team defeated), 22-24 (to Clare cradling Teresa's head)",
+          "start": 22,
+          "end": 24,
+          "common": [
+            21
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 8,
+      "episode_title": "Awakening",
+      "episode_type": "canon",
+      "sentence": "21 (four-on-one fight, purge team defeated), 22-24 (to Clare cradling Teresa's head)",
+      "wait": "worded_entry",
+      "why": "21 (four-on-one fight, purge team defeated)",
+      "writer": "manual",
+      "start": 22,
+      "end": 24,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "24",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 24's closing scene (Clare finds Rubel, demands Teresa's flesh and blood) is shown as ep 9's cold open rather than in ep 8."
+        }
+      ],
+      "before": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "15-17",
+          "start": 15,
+          "end": 17
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "18-20, 21 (through the four-on-one Yoki release)",
+          "start": 18,
+          "end": 21
+        }
+      ],
+      "after": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "24 (closing scene: Clare brings Teresa's head to Rubel), 25-26",
+          "start": 25,
+          "end": 26
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "27-29 (29 through the awakened's death), 30 (Galatea/Ermita observation scene grafted in as cold open)",
+          "start": 27,
+          "end": 29
+        }
+      ],
+      "partners": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "18-20, 21 (through the four-on-one Yoki release)",
+          "start": 18,
+          "end": 21,
+          "common": [
+            21
+          ]
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "24 (closing scene: Clare brings Teresa's head to Rubel), 25-26",
+          "start": 25,
+          "end": 26,
+          "common": [
+            24
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 9,
+      "episode_title": "Those Who Rend Asunder (Part 1)",
+      "episode_type": "canon",
+      "sentence": "24 (closing scene: Clare brings Teresa's head to Rubel), 25-26",
+      "wait": "worded_entry",
+      "why": "24 (closing scene: Clare brings Teresa's head to Rubel)",
+      "writer": "manual",
+      "start": 25,
+      "end": 26,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "24",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 24's closing scene (Clare finds Rubel, demands Teresa's flesh and blood) is shown as ep 9's cold open rather than in ep 8."
+        }
+      ],
+      "before": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "18-20, 21 (through the four-on-one Yoki release)",
+          "start": 18,
+          "end": 21
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "21 (four-on-one fight, purge team defeated), 22-24 (to Clare cradling Teresa's head)",
+          "start": 22,
+          "end": 24
+        }
+      ],
+      "after": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "27-29 (29 through the awakened's death), 30 (Galatea/Ermita observation scene grafted in as cold open)",
+          "start": 27,
+          "end": 29
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "29 (closing scene: Helen/Clare/Deneve confess prior awakenings), 30, 31 (Miria's top-five warning + sword-touching oath, ch 31's opening flashback played as present action)",
+          "start": 30,
+          "end": 30
+        }
+      ],
+      "partners": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "21 (four-on-one fight, purge team defeated), 22-24 (to Clare cradling Teresa's head)",
+          "start": 22,
+          "end": 24,
+          "common": [
+            24
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 10,
+      "episode_title": "Those Who Rend Asunder (Part 2)",
+      "episode_type": "canon",
+      "sentence": "27-29 (29 through the awakened's death), 30 (Galatea/Ermita observation scene grafted in as cold open)",
+      "wait": "worded_entry",
+      "why": "27-29 (29 through the awakened's death)",
+      "writer": "manual",
+      "start": 27,
+      "end": 29,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "30",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Galatea/Ermita wide-area-sensing scene from ch 30 is pulled forward to open ep 10 and intercut through the ch 27-29 Paburo fight (Wikipedia: 'throughout the entirety of the battle, Galatea ... reads the Yoki')."
+        },
+        {
+          "kind": "partial",
+          "chapters": "29",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 29 is split at the awakened's death; the confession scene that closes it is ep 11's opening body."
+        }
+      ],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "21 (four-on-one fight, purge team defeated), 22-24 (to Clare cradling Teresa's head)",
+          "start": 22,
+          "end": 24
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "24 (closing scene: Clare brings Teresa's head to Rubel), 25-26",
+          "start": 25,
+          "end": 26
+        }
+      ],
+      "after": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "29 (closing scene: Helen/Clare/Deneve confess prior awakenings), 30, 31 (Miria's top-five warning + sword-touching oath, ch 31's opening flashback played as present action)",
+          "start": 30,
+          "end": 30
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "31-34",
+          "start": 31,
+          "end": 34
+        }
+      ],
+      "partners": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "29 (closing scene: Helen/Clare/Deneve confess prior awakenings), 30, 31 (Miria's top-five warning + sword-touching oath, ch 31's opening flashback played as present action)",
+          "start": 30,
+          "end": 30,
+          "common": [
+            29,
+            30
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 11,
+      "episode_title": "Those Who Rend Asunder (Part 3)",
+      "episode_type": "canon",
+      "sentence": "29 (closing scene: Helen/Clare/Deneve confess prior awakenings), 30, 31 (Miria's top-five warning + sword-touching oath, ch 31's opening flashback played as present action)",
+      "wait": "worded_entry",
+      "why": "29 (closing scene: Helen/Clare/Deneve confess prior awakenings)",
+      "writer": "manual",
+      "start": 30,
+      "end": 30,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "31",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Miria's warning to avoid Nos. 1-5 (Alicia, Beth, Galatea, Ophelia, Rafaela) and the sword-touching oath are ch 31's opening flashback, played in ep 11 as present-time action; ch 31's present-day material (Clare's Yoma kills, Gonahl assignment) opens ep 12."
+        },
+        {
+          "kind": "partial",
+          "chapters": "29",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 29 is split at the awakened's death; the confession scene that closes it is ep 11's opening body."
+        }
+      ],
+      "before": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "24 (closing scene: Clare brings Teresa's head to Rubel), 25-26",
+          "start": 25,
+          "end": 26
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "27-29 (29 through the awakened's death), 30 (Galatea/Ermita observation scene grafted in as cold open)",
+          "start": 27,
+          "end": 29
+        }
+      ],
+      "after": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "31-34",
+          "start": 31,
+          "end": 34
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "35-37",
+          "start": 35,
+          "end": 37
+        }
+      ],
+      "partners": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "27-29 (29 through the awakened's death), 30 (Galatea/Ermita observation scene grafted in as cold open)",
+          "start": 27,
+          "end": 29,
+          "common": [
+            29,
+            30
+          ]
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "31-34",
+          "start": 31,
+          "end": 34,
+          "common": [
+            31
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 12,
+      "episode_title": "The Endless Gravestones (Part 1)",
+      "episode_type": "canon",
+      "sentence": "31-34",
+      "wait": "shared_chapter",
+      "why": "31, also ep 11",
+      "writer": "manual",
+      "start": 31,
+      "end": 34,
+      "notes": [],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "27-29 (29 through the awakened's death), 30 (Galatea/Ermita observation scene grafted in as cold open)",
+          "start": 27,
+          "end": 29
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "29 (closing scene: Helen/Clare/Deneve confess prior awakenings), 30, 31 (Miria's top-five warning + sword-touching oath, ch 31's opening flashback played as present action)",
+          "start": 30,
+          "end": 30
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "35-37",
+          "start": 35,
+          "end": 37
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "38-40",
+          "start": 38,
+          "end": 40
+        }
+      ],
+      "partners": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "29 (closing scene: Helen/Clare/Deneve confess prior awakenings), 30, 31 (Miria's top-five warning + sword-touching oath, ch 31's opening flashback played as present action)",
+          "start": 30,
+          "end": 30,
+          "common": [
+            31
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "The Witch's Maw (Part 2)",
+      "episode_type": "canon",
+      "sentence": "43-46 (46 through Clare finding awakened Jean)",
+      "wait": "worded_entry",
+      "why": "43-46 (46 through Clare finding awakened Jean)",
+      "writer": "manual",
+      "start": 43,
+      "end": 46,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "46",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 46 is split: Clare finding awakened Jean ends ep 16; the hug/Yoki-realignment explosion opens ep 17."
+        }
+      ],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "38-40",
+          "start": 38,
+          "end": 40
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "41-42",
+          "start": 41,
+          "end": 42
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "46 (closing scene: Clare pulls Jean back), 47-49, 50 (cold open of ch 50 -- Eva's Pieta hunt routed -- as closing teaser)",
+          "start": 47,
+          "end": 49
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "50-52",
+          "start": 50,
+          "end": 52
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "46 (closing scene: Clare pulls Jean back), 47-49, 50 (cold open of ch 50 -- Eva's Pieta hunt routed -- as closing teaser)",
+          "start": 47,
+          "end": 49,
+          "common": [
+            46
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "The Witch's Maw (Part 3)",
+      "episode_type": "canon",
+      "sentence": "46 (closing scene: Clare pulls Jean back), 47-49, 50 (cold open of ch 50 -- Eva's Pieta hunt routed -- as closing teaser)",
+      "wait": "worded_entry",
+      "why": "46 (closing scene: Clare pulls Jean back)",
+      "writer": "manual",
+      "start": 47,
+      "end": 49,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "50",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 17 closes with ch 50's cold open (Eva's Pieta hunt routed in the Alfons blizzard) as a teaser; ep 18 replays it before continuing ch 50."
+        },
+        {
+          "kind": "partial",
+          "chapters": "46",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 46 is split: Clare finding awakened Jean ends ep 16; the hug/Yoki-realignment explosion opens ep 17."
+        }
+      ],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "41-42",
+          "start": 41,
+          "end": 42
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "43-46 (46 through Clare finding awakened Jean)",
+          "start": 43,
+          "end": 46
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "50-52",
+          "start": 50,
+          "end": 52
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "53-54, 55 (closing scene: Raki saves child Priscilla, Isley appears)",
+          "start": 53,
+          "end": 54
+        }
+      ],
+      "partners": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "43-46 (46 through Clare finding awakened Jean)",
+          "start": 43,
+          "end": 46,
+          "common": [
+            46
+          ]
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "50-52",
+          "start": 50,
+          "end": 52,
+          "common": [
+            50
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 18,
+      "episode_title": "The Carnage in the North (Part 1)",
+      "episode_type": "canon",
+      "sentence": "50-52",
+      "wait": "shared_chapter",
+      "why": "50, also ep 17",
+      "writer": "manual",
+      "start": 50,
+      "end": 52,
+      "notes": [],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "43-46 (46 through Clare finding awakened Jean)",
+          "start": 43,
+          "end": 46
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "46 (closing scene: Clare pulls Jean back), 47-49, 50 (cold open of ch 50 -- Eva's Pieta hunt routed -- as closing teaser)",
+          "start": 47,
+          "end": 49
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "53-54, 55 (closing scene: Raki saves child Priscilla, Isley appears)",
+          "start": 53,
+          "end": 54
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "54 (closing scene: Deneve discovers Undine's true form), 55-56",
+          "start": 55,
+          "end": 56
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "46 (closing scene: Clare pulls Jean back), 47-49, 50 (cold open of ch 50 -- Eva's Pieta hunt routed -- as closing teaser)",
+          "start": 47,
+          "end": 49,
+          "common": [
+            50
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 19,
+      "episode_title": "The Carnage in the North (Part 2)",
+      "episode_type": "canon",
+      "sentence": "53-54, 55 (closing scene: Raki saves child Priscilla, Isley appears)",
+      "wait": "worded_entry",
+      "why": "55 (closing scene: Raki saves child Priscilla, Isley appears)",
+      "writer": "manual",
+      "start": 53,
+      "end": 54,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "54-55",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): warrior-graveyard scene is anime-original (claymorenew: 'with the sequence in the graveyard, the anime storyline begins to diverge'; in the manga Clarice finds the graveyard after the 7-year timeskip); Raki meeting child Priscilla and Isley is ch 55's closing scene. Anime Raki travels north voluntarily; manga Raki is taken north by slave traders."
+        }
+      ],
+      "before": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "46 (closing scene: Clare pulls Jean back), 47-49, 50 (cold open of ch 50 -- Eva's Pieta hunt routed -- as closing teaser)",
+          "start": 47,
+          "end": 49
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "50-52",
+          "start": 50,
+          "end": 52
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "54 (closing scene: Deneve discovers Undine's true form), 55-56",
+          "start": 55,
+          "end": 56
+        },
+        {
+          "episode": 21,
+          "episode_type": "mixed",
+          "sentence": "57",
+          "start": 57,
+          "end": 57
+        }
+      ],
+      "partners": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "54 (closing scene: Deneve discovers Undine's true form), 55-56",
+          "start": 55,
+          "end": 56,
+          "common": [
+            54,
+            55
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 20,
+      "episode_title": "The Carnage in the North (Part 3)",
+      "episode_type": "canon",
+      "sentence": "54 (closing scene: Deneve discovers Undine's true form), 55-56",
+      "wait": "worded_entry",
+      "why": "54 (closing scene: Deneve discovers Undine's true form)",
+      "writer": "manual",
+      "start": 55,
+      "end": 56,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "54-56",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Raki/Isley meeting restaged on the road with horses (manga: Raki wakes at Isley's house, ch 56); Flora-Clare sword match is interrupted by Jean (manga ch 55 plays it to a draw; MAL 2007 viewers note the missing 'Windcutter vs Flashsword'); Clare tells Flora/Jean her life story (manga: only in ch 130); Isley's party heading to Pieta is anime-only (manga: heads south to Mucha after the battle) -- sets up the ep 21-26 divergence."
+        }
+      ],
+      "before": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "50-52",
+          "start": 50,
+          "end": 52
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "53-54, 55 (closing scene: Raki saves child Priscilla, Isley appears)",
+          "start": 53,
+          "end": 54
+        }
+      ],
+      "after": [
+        {
+          "episode": 21,
+          "episode_type": "mixed",
+          "sentence": "57",
+          "start": 57,
+          "end": 57
+        },
+        {
+          "episode": 22,
+          "episode_type": "mixed",
+          "sentence": "58",
+          "start": 58,
+          "end": 58
+        }
+      ],
+      "partners": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "53-54, 55 (closing scene: Raki saves child Priscilla, Isley appears)",
+          "start": 53,
+          "end": 54,
+          "common": [
+            54,
+            55
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

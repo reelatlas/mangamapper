@@ -1,0 +1,2010 @@
+{
+  "series_id": "edens-zero",
+  "title": "EDENS ZERO",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "Into the Sky Where Cherry Blossoms Flutter",
+      "episode_type": "canon",
+      "sentence": "1, 2 (p.1-3)",
+      "wait": "worded_entry",
+      "why": "2 (p.1-3)",
+      "writer": "manual",
+      "start": 1,
+      "end": 1,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "2 (p.1-3)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 2 is ep 2's; END stays 1. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [],
+      "after": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (from p.4), 3 (p.2, 5-11)",
+          "start": 2,
+          "end": 3
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3 (p.3-4, 12-30), 4",
+          "start": 3,
+          "end": 4
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (from p.4), 3 (p.2, 5-11)",
+          "start": 2,
+          "end": 3,
+          "common": [
+            2
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 2,
+      "episode_title": "A Girl and Her Blue Cat",
+      "episode_type": "canon",
+      "sentence": "2 (from p.4), 3 (p.2, 5-11)",
+      "wait": "worded_entry",
+      "why": "2 (from p.4)",
+      "writer": "manual",
+      "start": 2,
+      "end": 3,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "3",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 3's pages are split non-linearly: ep 2 shows p.2 and p.5-11, ep 3 shows p.3-4 and p.12-30 (fandom ep 2/3 + ch 3 pages)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1, 2 (p.1-3)",
+          "start": 1,
+          "end": 1
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3 (p.3-4, 12-30), 4",
+          "start": 3,
+          "end": 4
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "5-6, 7 (p.1-18)",
+          "start": 5,
+          "end": 7
+        }
+      ],
+      "partners": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1, 2 (p.1-3)",
+          "start": 1,
+          "end": 1,
+          "common": [
+            2
+          ]
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3 (p.3-4, 12-30), 4",
+          "start": 3,
+          "end": 4,
+          "common": [
+            3
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 3,
+      "episode_title": "Adventurers",
+      "episode_type": "canon",
+      "sentence": "3 (p.3-4, 12-30), 4",
+      "wait": "worded_entry",
+      "why": "3 (p.3-4, 12-30)",
+      "writer": "manual",
+      "start": 3,
+      "end": 4,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "3",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 3's pages are split non-linearly: ep 2 shows p.2 and p.5-11, ep 3 shows p.3-4 and p.12-30 (fandom ep 2/3 + ch 3 pages)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1, 2 (p.1-3)",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (from p.4), 3 (p.2, 5-11)",
+          "start": 2,
+          "end": 3
+        }
+      ],
+      "after": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "5-6, 7 (p.1-18)",
+          "start": 5,
+          "end": 7
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "7 (p.19-20), 8-9, 10 (p.1-12)",
+          "start": 8,
+          "end": 10
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (from p.4), 3 (p.2, 5-11)",
+          "start": 2,
+          "end": 3,
+          "common": [
+            3
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 4,
+      "episode_title": "A Man Named Weisz",
+      "episode_type": "canon",
+      "sentence": "5-6, 7 (p.1-18)",
+      "wait": "worded_entry",
+      "why": "7 (p.1-18)",
+      "writer": "manual",
+      "start": 5,
+      "end": 7,
+      "notes": [],
+      "before": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (from p.4), 3 (p.2, 5-11)",
+          "start": 2,
+          "end": 3
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3 (p.3-4, 12-30), 4",
+          "start": 3,
+          "end": 4
+        }
+      ],
+      "after": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "7 (p.19-20), 8-9, 10 (p.1-12)",
+          "start": 8,
+          "end": 10
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "10 (from p.12), 11-12",
+          "start": 11,
+          "end": 12
+        }
+      ],
+      "partners": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "7 (p.19-20), 8-9, 10 (p.1-12)",
+          "start": 8,
+          "end": 10,
+          "common": [
+            7
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 5,
+      "episode_title": "Clash!! The Sibir Family",
+      "episode_type": "canon",
+      "sentence": "7 (p.19-20), 8-9, 10 (p.1-12)",
+      "wait": "worded_entry",
+      "why": "7 (p.19-20)",
+      "writer": "manual",
+      "start": 8,
+      "end": 10,
+      "notes": [],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3 (p.3-4, 12-30), 4",
+          "start": 3,
+          "end": 4
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "5-6, 7 (p.1-18)",
+          "start": 5,
+          "end": 7
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "10 (from p.12), 11-12",
+          "start": 11,
+          "end": 12
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "13-14, 15 (p.1-19)",
+          "start": 13,
+          "end": 15
+        }
+      ],
+      "partners": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "5-6, 7 (p.1-18)",
+          "start": 5,
+          "end": 7,
+          "common": [
+            7
+          ]
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "10 (from p.12), 11-12",
+          "start": 11,
+          "end": 12,
+          "common": [
+            10
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 6,
+      "episode_title": "The Skull Fairy",
+      "episode_type": "canon",
+      "sentence": "10 (from p.12), 11-12",
+      "wait": "worded_entry",
+      "why": "10 (from p.12)",
+      "writer": "manual",
+      "start": 11,
+      "end": 12,
+      "notes": [],
+      "before": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "5-6, 7 (p.1-18)",
+          "start": 5,
+          "end": 7
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "7 (p.19-20), 8-9, 10 (p.1-12)",
+          "start": 8,
+          "end": 10
+        }
+      ],
+      "after": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "13-14, 15 (p.1-19)",
+          "start": 13,
+          "end": 15
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "15 (p.20), 16-17, 18 (p.1-18)",
+          "start": 16,
+          "end": 18
+        }
+      ],
+      "partners": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "7 (p.19-20), 8-9, 10 (p.1-12)",
+          "start": 8,
+          "end": 10,
+          "common": [
+            10
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 7,
+      "episode_title": "Warship of the Demon King",
+      "episode_type": "canon",
+      "sentence": "13-14, 15 (p.1-19)",
+      "wait": "worded_entry",
+      "why": "15 (p.1-19)",
+      "writer": "manual",
+      "start": 13,
+      "end": 15,
+      "notes": [],
+      "before": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "7 (p.19-20), 8-9, 10 (p.1-12)",
+          "start": 8,
+          "end": 10
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "10 (from p.12), 11-12",
+          "start": 11,
+          "end": 12
+        }
+      ],
+      "after": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "15 (p.20), 16-17, 18 (p.1-18)",
+          "start": 16,
+          "end": 18
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "18 (p.19-20), 19-20",
+          "start": 19,
+          "end": 20
+        }
+      ],
+      "partners": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "15 (p.20), 16-17, 18 (p.1-18)",
+          "start": 16,
+          "end": 18,
+          "common": [
+            15
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 8,
+      "episode_title": "Wind Howls on the Highway",
+      "episode_type": "canon",
+      "sentence": "15 (p.20), 16-17, 18 (p.1-18)",
+      "wait": "worded_entry",
+      "why": "15 (p.20)",
+      "writer": "manual",
+      "start": 16,
+      "end": 18,
+      "notes": [],
+      "before": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "10 (from p.12), 11-12",
+          "start": 11,
+          "end": 12
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "13-14, 15 (p.1-19)",
+          "start": 13,
+          "end": 15
+        }
+      ],
+      "after": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "18 (p.19-20), 19-20",
+          "start": 19,
+          "end": 20
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "21-23",
+          "start": 21,
+          "end": 23
+        }
+      ],
+      "partners": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "13-14, 15 (p.1-19)",
+          "start": 13,
+          "end": 15,
+          "common": [
+            15
+          ]
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "18 (p.19-20), 19-20",
+          "start": 19,
+          "end": 20,
+          "common": [
+            18
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 9,
+      "episode_title": "Planet Guilst",
+      "episode_type": "canon",
+      "sentence": "18 (p.19-20), 19-20",
+      "wait": "worded_entry",
+      "why": "18 (p.19-20)",
+      "writer": "manual",
+      "start": 19,
+      "end": 20,
+      "notes": [],
+      "before": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "13-14, 15 (p.1-19)",
+          "start": 13,
+          "end": 15
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "15 (p.20), 16-17, 18 (p.1-18)",
+          "start": 16,
+          "end": 18
+        }
+      ],
+      "after": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "21-23",
+          "start": 21,
+          "end": 23
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "24-26",
+          "start": 24,
+          "end": 26
+        }
+      ],
+      "partners": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "15 (p.20), 16-17, 18 (p.1-18)",
+          "start": 16,
+          "end": 18,
+          "common": [
+            18
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 12,
+      "episode_title": "New Friends",
+      "episode_type": "canon",
+      "sentence": "27-29, 31 (p.1-3)",
+      "wait": "worded_entry",
+      "why": "31 (p.1-3)",
+      "writer": "manual",
+      "start": 27,
+      "end": 29,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "31 (p.1-3)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Xiaomei's narrator interlude that opens ch 31 is moved earlier into ep 12 (fandom ep 12 'Manga & Anime Differences'); mainline ends at ch 29 and ep 13 resumes at ch 30"
+        }
+      ],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "21-23",
+          "start": 21,
+          "end": 23
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "24-26",
+          "start": 24,
+          "end": 26
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "30-32",
+          "start": 30,
+          "end": 32
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "33-35, 36 (p.1-9)",
+          "start": 33,
+          "end": 36
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "30-32",
+          "start": 30,
+          "end": 32,
+          "common": [
+            31
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 13,
+      "episode_title": "The Super Virtual Planet",
+      "episode_type": "canon",
+      "sentence": "30-32",
+      "wait": "shared_chapter",
+      "why": "31, also ep 12",
+      "writer": "manual",
+      "start": 30,
+      "end": 32,
+      "notes": [],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "24-26",
+          "start": 24,
+          "end": 26
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "27-29, 31 (p.1-3)",
+          "start": 27,
+          "end": 29
+        }
+      ],
+      "after": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "33-35, 36 (p.1-9)",
+          "start": 33,
+          "end": 36
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "36 (from p.10), 37-38, 39 (p.1-13)",
+          "start": 36,
+          "end": 39
+        }
+      ],
+      "partners": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "27-29, 31 (p.1-3)",
+          "start": 27,
+          "end": 29,
+          "common": [
+            31
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 14,
+      "episode_title": "The Girl on the Hill",
+      "episode_type": "canon",
+      "sentence": "33-35, 36 (p.1-9)",
+      "wait": "worded_entry",
+      "why": "36 (p.1-9)",
+      "writer": "manual",
+      "start": 33,
+      "end": 36,
+      "notes": [],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "27-29, 31 (p.1-3)",
+          "start": 27,
+          "end": 29
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "30-32",
+          "start": 30,
+          "end": 32
+        }
+      ],
+      "after": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "36 (from p.10), 37-38, 39 (p.1-13)",
+          "start": 36,
+          "end": 39
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "39 (from p.14), 40-41",
+          "start": 40,
+          "end": 41
+        }
+      ],
+      "partners": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "36 (from p.10), 37-38, 39 (p.1-13)",
+          "start": 36,
+          "end": 39,
+          "common": [
+            36
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 15,
+      "episode_title": "Great Kaiju Shiki",
+      "episode_type": "canon",
+      "sentence": "36 (from p.10), 37-38, 39 (p.1-13)",
+      "wait": "worded_entry",
+      "why": "36 (from p.10)",
+      "writer": "manual",
+      "start": 36,
+      "end": 39,
+      "notes": [],
+      "before": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "30-32",
+          "start": 30,
+          "end": 32
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "33-35, 36 (p.1-9)",
+          "start": 33,
+          "end": 36
+        }
+      ],
+      "after": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "39 (from p.14), 40-41",
+          "start": 40,
+          "end": 41
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "42-44, 45 (p.1-11)",
+          "start": 42,
+          "end": 45
+        }
+      ],
+      "partners": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "33-35, 36 (p.1-9)",
+          "start": 33,
+          "end": 36,
+          "common": [
+            36
+          ]
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "39 (from p.14), 40-41",
+          "start": 40,
+          "end": 41,
+          "common": [
+            39
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "Fireworks",
+      "episode_type": "canon",
+      "sentence": "39 (from p.14), 40-41",
+      "wait": "worded_entry",
+      "why": "39 (from p.14)",
+      "writer": "manual",
+      "start": 40,
+      "end": 41,
+      "notes": [],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "33-35, 36 (p.1-9)",
+          "start": 33,
+          "end": 36
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "36 (from p.10), 37-38, 39 (p.1-13)",
+          "start": 36,
+          "end": 39
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "42-44, 45 (p.1-11)",
+          "start": 42,
+          "end": 45
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "45 (from p.12), 46-47, 48 (p.2-16, 20)",
+          "start": 46,
+          "end": 48
+        }
+      ],
+      "partners": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "36 (from p.10), 37-38, 39 (p.1-13)",
+          "start": 36,
+          "end": 39,
+          "common": [
+            39
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "The Temple of Knowledge",
+      "episode_type": "canon",
+      "sentence": "42-44, 45 (p.1-11)",
+      "wait": "worded_entry",
+      "why": "45 (p.1-11)",
+      "writer": "manual",
+      "start": 42,
+      "end": 45,
+      "notes": [],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "36 (from p.10), 37-38, 39 (p.1-13)",
+          "start": 36,
+          "end": 39
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "39 (from p.14), 40-41",
+          "start": 40,
+          "end": 41
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "45 (from p.12), 46-47, 48 (p.2-16, 20)",
+          "start": 46,
+          "end": 48
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "48 (p.17-19), 49-50, 51 (p.1-6)",
+          "start": 49,
+          "end": 51
+        }
+      ],
+      "partners": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "45 (from p.12), 46-47, 48 (p.2-16, 20)",
+          "start": 46,
+          "end": 48,
+          "common": [
+            45
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 18,
+      "episode_title": "Words Will Give You Strength",
+      "episode_type": "canon",
+      "sentence": "45 (from p.12), 46-47, 48 (p.2-16, 20)",
+      "wait": "worded_entry",
+      "why": "45 (from p.12)",
+      "writer": "manual",
+      "start": 46,
+      "end": 48,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "48",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 18 adapts ch 48 p.2-16 and its final page p.20; the p.17-19 slice is deferred to ep 19 (chapter page paginates the same split as p.1-14,18 / p.15-17)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "39 (from p.14), 40-41",
+          "start": 40,
+          "end": 41
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "42-44, 45 (p.1-11)",
+          "start": 42,
+          "end": 45
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "48 (p.17-19), 49-50, 51 (p.1-6)",
+          "start": 49,
+          "end": 51
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "51 (from p.6), 52-53",
+          "start": 51,
+          "end": 53
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "42-44, 45 (p.1-11)",
+          "start": 42,
+          "end": 45,
+          "common": [
+            45
+          ]
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "48 (p.17-19), 49-50, 51 (p.1-6)",
+          "start": 49,
+          "end": 51,
+          "common": [
+            48
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 19,
+      "episode_title": "From the Planet of Eternity",
+      "episode_type": "canon",
+      "sentence": "48 (p.17-19), 49-50, 51 (p.1-6)",
+      "wait": "worded_entry",
+      "why": "48 (p.17-19)",
+      "writer": "manual",
+      "start": 49,
+      "end": 51,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "48",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 18 adapts ch 48 p.2-16 and its final page p.20; the p.17-19 slice is deferred to ep 19 (chapter page paginates the same split as p.1-14,18 / p.15-17)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "42-44, 45 (p.1-11)",
+          "start": 42,
+          "end": 45
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "45 (from p.12), 46-47, 48 (p.2-16, 20)",
+          "start": 46,
+          "end": 48
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "51 (from p.6), 52-53",
+          "start": 51,
+          "end": 53
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "54-56",
+          "start": 54,
+          "end": 56
+        }
+      ],
+      "partners": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "45 (from p.12), 46-47, 48 (p.2-16, 20)",
+          "start": 46,
+          "end": 48,
+          "common": [
+            48
+          ]
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "51 (from p.6), 52-53",
+          "start": 51,
+          "end": 53,
+          "common": [
+            51
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 20,
+      "episode_title": "Stones",
+      "episode_type": "canon",
+      "sentence": "51 (from p.6), 52-53",
+      "wait": "worded_entry",
+      "why": "51 (from p.6)",
+      "writer": "manual",
+      "start": 51,
+      "end": 53,
+      "notes": [],
+      "before": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "45 (from p.12), 46-47, 48 (p.2-16, 20)",
+          "start": 46,
+          "end": 48
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "48 (p.17-19), 49-50, 51 (p.1-6)",
+          "start": 49,
+          "end": 51
+        }
+      ],
+      "after": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "54-56",
+          "start": 54,
+          "end": 56
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "57-59",
+          "start": 57,
+          "end": 59
+        }
+      ],
+      "partners": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "48 (p.17-19), 49-50, 51 (p.1-6)",
+          "start": 49,
+          "end": 51,
+          "common": [
+            51
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 26,
+      "episode_title": "Belial Gore",
+      "episode_type": "canon",
+      "sentence": "69-70, 71 (p.1-4)",
+      "wait": "worded_entry",
+      "why": "71 (p.1-4)",
+      "writer": "manual",
+      "start": 69,
+      "end": 70,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "71 (p.1-4)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 71 is ep 27's; END stays 70. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "63-65",
+          "start": 63,
+          "end": 65
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "66-68",
+          "start": 66,
+          "end": 68
+        }
+      ],
+      "after": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "71 (from p.5), 72-73",
+          "start": 71,
+          "end": 73
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "74-76",
+          "start": 74,
+          "end": 76
+        }
+      ],
+      "partners": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "71 (from p.5), 72-73",
+          "start": 71,
+          "end": 73,
+          "common": [
+            71
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 27,
+      "episode_title": "Element 4",
+      "episode_type": "canon",
+      "sentence": "71 (from p.5), 72-73",
+      "wait": "worded_entry",
+      "why": "71 (from p.5)",
+      "writer": "manual",
+      "start": 71,
+      "end": 73,
+      "notes": [],
+      "before": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "66-68",
+          "start": 66,
+          "end": 68
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "69-70, 71 (p.1-4)",
+          "start": 69,
+          "end": 70
+        }
+      ],
+      "after": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "74-76",
+          "start": 74,
+          "end": 76
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "77-79, 80 (p.14-18)",
+          "start": 77,
+          "end": 79
+        }
+      ],
+      "partners": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "69-70, 71 (p.1-4)",
+          "start": 69,
+          "end": 70,
+          "common": [
+            71
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 29,
+      "episode_title": "No.29",
+      "episode_type": "canon",
+      "sentence": "77-79, 80 (p.14-18)",
+      "wait": "worded_entry",
+      "why": "80 (p.14-18)",
+      "writer": "manual",
+      "start": 77,
+      "end": 79,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "80 (p.14-18)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 80 is ep 30's; END stays 79. [A47 migrated 2026-09-02]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "80",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 29 pulls ch 80 p.14-18 forward; ep 30 then adapts p.2-13 followed by p.19-20"
+        }
+      ],
+      "before": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "71 (from p.5), 72-73",
+          "start": 71,
+          "end": 73
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "74-76",
+          "start": 74,
+          "end": 76
+        }
+      ],
+      "after": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "80 (p.2-13, 19-20), 81-83",
+          "start": 80,
+          "end": 83
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "84-86",
+          "start": 84,
+          "end": 86
+        }
+      ],
+      "partners": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "80 (p.2-13, 19-20), 81-83",
+          "start": 80,
+          "end": 83,
+          "common": [
+            80
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 30,
+      "episode_title": "Intercession",
+      "episode_type": "canon",
+      "sentence": "80 (p.2-13, 19-20), 81-83",
+      "wait": "worded_entry",
+      "why": "80 (p.2-13, 19-20)",
+      "writer": "manual",
+      "start": 80,
+      "end": 83,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "80",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 29 pulls ch 80 p.14-18 forward; ep 30 then adapts p.2-13 followed by p.19-20"
+        }
+      ],
+      "before": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "74-76",
+          "start": 74,
+          "end": 76
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "77-79, 80 (p.14-18)",
+          "start": 77,
+          "end": 79
+        }
+      ],
+      "after": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "84-86",
+          "start": 84,
+          "end": 86
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "87-89",
+          "start": 87,
+          "end": 89
+        }
+      ],
+      "partners": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "77-79, 80 (p.14-18)",
+          "start": 77,
+          "end": 79,
+          "common": [
+            80
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 36,
+      "episode_title": "Edens One",
+      "episode_type": "canon",
+      "sentence": "99-100, 101 (p.1-13)",
+      "wait": "worded_entry",
+      "why": "101 (p.1-13)",
+      "writer": "manual",
+      "start": 99,
+      "end": 101,
+      "notes": [],
+      "before": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "93-95",
+          "start": 93,
+          "end": 95
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "96-98",
+          "start": 96,
+          "end": 98
+        }
+      ],
+      "after": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "101 (from p.14), 102, 103 (p.1-17)",
+          "start": 102,
+          "end": 103
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "103 (p.18-20), 104-105, 106 (p.4-11)",
+          "start": 104,
+          "end": 106
+        }
+      ],
+      "partners": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "101 (from p.14), 102, 103 (p.1-17)",
+          "start": 102,
+          "end": 103,
+          "common": [
+            101
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 37,
+      "episode_title": "Clash of the Cosmos",
+      "episode_type": "canon",
+      "sentence": "101 (from p.14), 102, 103 (p.1-17)",
+      "wait": "worded_entry",
+      "why": "101 (from p.14)",
+      "writer": "manual",
+      "start": 102,
+      "end": 103,
+      "notes": [],
+      "before": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "96-98",
+          "start": 96,
+          "end": 98
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "99-100, 101 (p.1-13)",
+          "start": 99,
+          "end": 101
+        }
+      ],
+      "after": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "103 (p.18-20), 104-105, 106 (p.4-11)",
+          "start": 104,
+          "end": 106
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "106 (p.2-3, 12-20), 107-108",
+          "start": 106,
+          "end": 108
+        }
+      ],
+      "partners": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "99-100, 101 (p.1-13)",
+          "start": 99,
+          "end": 101,
+          "common": [
+            101
+          ]
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "103 (p.18-20), 104-105, 106 (p.4-11)",
+          "start": 104,
+          "end": 106,
+          "common": [
+            103
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 38,
+      "episode_title": "The Woman They Called Pirate",
+      "episode_type": "canon",
+      "sentence": "103 (p.18-20), 104-105, 106 (p.4-11)",
+      "wait": "worded_entry",
+      "why": "103 (p.18-20)",
+      "writer": "manual",
+      "start": 104,
+      "end": 106,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "106",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 38 adapts ch 106 p.4-11; ep 39 opens with p.2-3 and continues p.12-20"
+        }
+      ],
+      "before": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "99-100, 101 (p.1-13)",
+          "start": 99,
+          "end": 101
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "101 (from p.14), 102, 103 (p.1-17)",
+          "start": 102,
+          "end": 103
+        }
+      ],
+      "after": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "106 (p.2-3, 12-20), 107-108",
+          "start": 106,
+          "end": 108
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "109-111",
+          "start": 109,
+          "end": 111
+        }
+      ],
+      "partners": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "101 (from p.14), 102, 103 (p.1-17)",
+          "start": 102,
+          "end": 103,
+          "common": [
+            103
+          ]
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "106 (p.2-3, 12-20), 107-108",
+          "start": 106,
+          "end": 108,
+          "common": [
+            106
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 39,
+      "episode_title": "Nadia, Love of My Life",
+      "episode_type": "canon",
+      "sentence": "106 (p.2-3, 12-20), 107-108",
+      "wait": "worded_entry",
+      "why": "106 (p.2-3, 12-20)",
+      "writer": "manual",
+      "start": 106,
+      "end": 108,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "106",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 38 adapts ch 106 p.4-11; ep 39 opens with p.2-3 and continues p.12-20"
+        }
+      ],
+      "before": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "101 (from p.14), 102, 103 (p.1-17)",
+          "start": 102,
+          "end": 103
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "103 (p.18-20), 104-105, 106 (p.4-11)",
+          "start": 104,
+          "end": 106
+        }
+      ],
+      "after": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "109-111",
+          "start": 109,
+          "end": 111
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "112-113, 114 (p.1-6)",
+          "start": 112,
+          "end": 114
+        }
+      ],
+      "partners": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "103 (p.18-20), 104-105, 106 (p.4-11)",
+          "start": 104,
+          "end": 106,
+          "common": [
+            106
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 41,
+      "episode_title": "In the Doghouse",
+      "episode_type": "canon",
+      "sentence": "112-113, 114 (p.1-6)",
+      "wait": "worded_entry",
+      "why": "114 (p.1-6)",
+      "writer": "manual",
+      "start": 112,
+      "end": 114,
+      "notes": [],
+      "before": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "106 (p.2-3, 12-20), 107-108",
+          "start": 106,
+          "end": 108
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "109-111",
+          "start": 109,
+          "end": 111
+        }
+      ],
+      "after": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "114 (from p.7), 115-116, 117 (p.1-11)",
+          "start": 114,
+          "end": 117
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "117 (from p.12), 118-119, 120 (p.1-11)",
+          "start": 118,
+          "end": 120
+        }
+      ],
+      "partners": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "114 (from p.7), 115-116, 117 (p.1-11)",
+          "start": 114,
+          "end": 117,
+          "common": [
+            114
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 42,
+      "episode_title": "The Battle of Foresta",
+      "episode_type": "canon",
+      "sentence": "114 (from p.7), 115-116, 117 (p.1-11)",
+      "wait": "worded_entry",
+      "why": "114 (from p.7)",
+      "writer": "manual",
+      "start": 114,
+      "end": 117,
+      "notes": [],
+      "before": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "109-111",
+          "start": 109,
+          "end": 111
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "112-113, 114 (p.1-6)",
+          "start": 112,
+          "end": 114
+        }
+      ],
+      "after": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "117 (from p.12), 118-119, 120 (p.1-11)",
+          "start": 118,
+          "end": 120
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "120 (from p.12), 121-122",
+          "start": 121,
+          "end": 122
+        }
+      ],
+      "partners": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "112-113, 114 (p.1-6)",
+          "start": 112,
+          "end": 114,
+          "common": [
+            114
+          ]
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "117 (from p.12), 118-119, 120 (p.1-11)",
+          "start": 118,
+          "end": 120,
+          "common": [
+            117
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 43,
+      "episode_title": "Star Drain",
+      "episode_type": "canon",
+      "sentence": "117 (from p.12), 118-119, 120 (p.1-11)",
+      "wait": "worded_entry",
+      "why": "117 (from p.12)",
+      "writer": "manual",
+      "start": 118,
+      "end": 120,
+      "notes": [],
+      "before": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "112-113, 114 (p.1-6)",
+          "start": 112,
+          "end": 114
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "114 (from p.7), 115-116, 117 (p.1-11)",
+          "start": 114,
+          "end": 117
+        }
+      ],
+      "after": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "120 (from p.12), 121-122",
+          "start": 121,
+          "end": 122
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "123-125",
+          "start": 123,
+          "end": 125
+        }
+      ],
+      "partners": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "114 (from p.7), 115-116, 117 (p.1-11)",
+          "start": 114,
+          "end": 117,
+          "common": [
+            117
+          ]
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "120 (from p.12), 121-122",
+          "start": 121,
+          "end": 122,
+          "common": [
+            120
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 44,
+      "episode_title": "Darling Little Piece of Junk",
+      "episode_type": "canon",
+      "sentence": "120 (from p.12), 121-122",
+      "wait": "worded_entry",
+      "why": "120 (from p.12)",
+      "writer": "manual",
+      "start": 121,
+      "end": 122,
+      "notes": [],
+      "before": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "114 (from p.7), 115-116, 117 (p.1-11)",
+          "start": 114,
+          "end": 117
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "117 (from p.12), 118-119, 120 (p.1-11)",
+          "start": 118,
+          "end": 120
+        }
+      ],
+      "after": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "123-125",
+          "start": 123,
+          "end": 125
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "126-128",
+          "start": 126,
+          "end": 128
+        }
+      ],
+      "partners": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "117 (from p.12), 118-119, 120 (p.1-11)",
+          "start": 118,
+          "end": 120,
+          "common": [
+            120
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 48,
+      "episode_title": "Judgment Day",
+      "episode_type": "canon",
+      "sentence": "132-133, 134 (p.1-16)",
+      "wait": "worded_entry",
+      "why": "134 (p.1-16)",
+      "writer": "manual",
+      "start": 132,
+      "end": 134,
+      "notes": [],
+      "before": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "126-128",
+          "start": 126,
+          "end": 128
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "129-131",
+          "start": 129,
+          "end": 131
+        }
+      ],
+      "after": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "134 (from p.16), 135-136, 137 (from p.3)",
+          "start": 135,
+          "end": 137
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "138 (p.1-19), 139 (p.19-20), 140",
+          "start": 138,
+          "end": 140
+        }
+      ],
+      "partners": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "134 (from p.16), 135-136, 137 (from p.3)",
+          "start": 135,
+          "end": 137,
+          "common": [
+            134
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 49,
+      "episode_title": "Desert Oasis",
+      "episode_type": "canon",
+      "sentence": "134 (from p.16), 135-136, 137 (from p.3)",
+      "wait": "worded_entry",
+      "why": "134 (from p.16)",
+      "writer": "manual",
+      "start": 135,
+      "end": 137,
+      "notes": [],
+      "before": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "129-131",
+          "start": 129,
+          "end": 131
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "132-133, 134 (p.1-16)",
+          "start": 132,
+          "end": 134
+        }
+      ],
+      "after": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "138 (p.1-19), 139 (p.19-20), 140",
+          "start": 138,
+          "end": 140
+        }
+      ],
+      "partners": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "132-133, 134 (p.1-16)",
+          "start": 132,
+          "end": 134,
+          "common": [
+            134
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 50,
+      "episode_title": "Prelude to the Aoi War",
+      "episode_type": "canon",
+      "sentence": "138 (p.1-19), 139 (p.19-20), 140",
+      "wait": "worded_entry",
+      "why": "138 (p.1-19)",
+      "writer": "manual",
+      "start": 138,
+      "end": 140,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "138 (p.20), 139 (p.2-18)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 138's last page and ch 139 p.2-18 (Eraser's fleet vs the Nero Empire's Kraken-class ship) are not adapted; ep 50 covers 138 (to p.19), 139 (p.19-20), 140 and adds anime-original battle beats (Orc rematch, 'Maelstrom' bomb) per fandom ep 50 Differences; the wiki's commented-out mapping reserved those pages for an unmade ep 51. Public continue point stays ch 141."
+        }
+      ],
+      "before": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "132-133, 134 (p.1-16)",
+          "start": 132,
+          "end": 134
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "134 (from p.16), 135-136, 137 (from p.3)",
+          "start": 135,
+          "end": 137
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

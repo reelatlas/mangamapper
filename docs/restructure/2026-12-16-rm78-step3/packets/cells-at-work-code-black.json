@@ -1,0 +1,183 @@
+{
+  "series_id": "cells-at-work-code-black",
+  "title": "Cells at Work! CODE BLACK",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "Smoking, Bacteria, and the Beginning of the End",
+      "episode_type": "canon",
+      "sentence": "出張版 (the unnumbered prequel extra), 1",
+      "wait": "uncountable_entry",
+      "why": "出張版 (the unnumbered prequel extra) (no chapter span)",
+      "writer": "manual",
+      "start": 1,
+      "end": 1,
+      "notes": [
+        {
+          "kind": "side_story",
+          "chapters": "出張版 (prequel)",
+          "note": "The unnumbered 出張版 tankōbon extra (collected in vols 4/5) opens the anime — part of the SOURCE with no mainline number (the GTO/Toroko rule); position rests on ch 1. {wave 9 map} [batch 20 wave 9 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [],
+      "after": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (+ 出張版後編 per the fandom)",
+          "start": 2,
+          "end": 2
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3",
+          "start": 3,
+          "end": 3
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 2,
+      "episode_title": "The Liver, Alcohol, and Pride",
+      "episode_type": "canon",
+      "sentence": "2 (+ 出張版後編 per the fandom)",
+      "wait": "worded_entry",
+      "why": "2 (+ 出張版後編 per the fandom)",
+      "writer": "manual",
+      "start": 2,
+      "end": 2,
+      "notes": [
+        {
+          "kind": "side_story",
+          "chapters": "出張版後編",
+          "note": "The 出張版 extra's second half per the fandom; position rests on ch 2. {wave 9 map} [batch 20 wave 9 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "出張版 (the unnumbered prequel extra), 1",
+          "start": 1,
+          "end": 1
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3",
+          "start": 3,
+          "end": 3
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "4",
+          "start": 4,
+          "end": 4
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 7,
+      "episode_title": "Caffeine, Temptation, and Jealousy",
+      "episode_type": "canon",
+      "sentence": "15, 12 (a back-reach — rearranged)",
+      "wait": "worded_entry",
+      "why": "12 (a back-reach — rearranged)",
+      "writer": "manual",
+      "start": 15,
+      "end": 15,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "12",
+          "note": "Ch 12 is played after ch 13-15 (eps 6-7 pull part two's chapters into the first body in the order 13, 14, 15, 12); the END stays 15 in running order (A4). {wave 9 map} [batch 20 wave 9 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "5",
+          "start": 5,
+          "end": 5
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "13, 14",
+          "start": 13,
+          "end": 14
+        }
+      ],
+      "after": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "16, 17",
+          "start": 16,
+          "end": 17
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "6",
+          "start": 6,
+          "end": 6
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 13,
+      "episode_title": "Cardiac Arrest, Revival, and a Change",
+      "episode_type": "canon",
+      "sentence": "10; 11 (the syringe-and-waking beat only — ch 11 runs on past it, unadapted)",
+      "wait": "worded_entry",
+      "why": "11 (the syringe-and-waking beat only — ch 11 runs on past it, unadapted)",
+      "writer": "manual",
+      "start": 10,
+      "end": 11,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "11",
+          "note": "Only ch 11's closing pages are animated, as ep 13's post-credits epilogue (the syringe draws AA2153, U-1196 and the others into a new, dirtier body). Ch 11's own story — the returned peace and the benign colon polyp — is not animated. [batch 20 wave 9 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "10",
+          "note": "Ep 13's main body reaches BACK to ch 10: the series frontier was already ch 17 at ep 8, because eps 6-8 pulled vol 3's ch 12-17 forward and restaged them inside the first body before the anime returned to Part 1's ch 6-10 in eps 9-13 (ja-WP: アニメ版第9話からは原作第6話以降の各話に基づく). [batch 20 wave 9 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "8",
+          "start": 8,
+          "end": 8
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "9",
+          "start": 9,
+          "end": 9
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+ "series_id": "tokyo-mew-mew",
+ "lists": [
+  {
+   "episode": 3,
+   "sentence": "3-4",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 3,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "3-4"
+    },
+    {
+     "chapter": 4,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "3-4"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 4 writes \"4-5 (front half of ch 5)\": the words sit on ch 5, so ch 4 is whole in both."
+  },
+  {
+   "episode": 4,
+   "sentence": "4-5 (front half of ch 5)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 4,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "4-5"
+    },
+    {
+     "chapter": 5,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "5 (front half of ch 5)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 7 takes the back half of 5."
+  },
+  {
+   "episode": 7,
+   "sentence": "5 (back half)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 5,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "5 (back half)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 13,
+   "sentence": "10, plus the bell-ribbon beat grafted from ch 6",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 10,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "10"
+    },
+    {
+     "chapter": 6,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "the bell-ribbon beat grafted from ch 6"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 17,
+   "sentence": "16 (Blue Knight debut only)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 16,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "16 (Blue Knight debut only)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 27 takes only the confession of ch 16 and ep 28 the self-introduction; each in its own words."
+  },
+  {
+   "episode": 25,
+   "sentence": "14 (the cocoon planting relocated from ch 12-13 — see annotations)",
+   "outcome": "needs_research",
+   "rows": [],
+   "left_out": [],
+   "question": "Is the whole of ch 14 adapted here, with the cocoon-planting scene from ch 12-13 added as a moved scene, or is only part of ch 14 here? The sentence names ch 14 only, with a relocated scene whose chapter it does not settle.",
+   "remark": "Stored START and END are 14 to 14; the sentence gives no extent for ch 14 and no pages for the 12-13 scene."
+  },
+  {
+   "episode": 27,
+   "sentence": "16 (the confession only; the first cat transformation restaged from ch 12)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 16,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "16 (the confession only"
+    },
+    {
+     "chapter": 12,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "restaged from ch 12"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 12 is the first cat transformation, restaged; ep 28 has 12-13 in its own words."
+  },
+  {
+   "episode": 28,
+   "sentence": "12-13 (Alto's self-introduction pulled back from ch 16)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 12,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "12-13"
+    },
+    {
+     "chapter": 13,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "12-13"
+    },
+    {
+     "chapter": 16,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "Alto's self-introduction pulled back from ch 16"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 27 restages the cat transformation from ch 12."
+  },
+  {
+   "episode": 36,
+   "sentence": "20 (Alto = Ryou reveal), 21 (Mew Project history)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 20,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "20 (Alto = Ryou reveal)"
+    },
+    {
+     "chapter": 21,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "21 (Mew Project history)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 38 takes the opening of ch 20 and ep 41 the other half of 21."
+  },
+  {
+   "episode": 38,
+   "sentence": "19 (closing beats, pp 102-107: Kish carried off, 'He saw all of it', Masaya's 'I knew you were a Mew Mew'), 20 (pp 108-121: the title page, 'I'd play along' / 'I LOVE YOU' pp 118-119, 'our little secret' pp 120-121)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 19,
+     "extent": "partially_adapted",
+     "pages_from": 102,
+     "pages_to": 107,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "closing beats: Kish carried off, 'He saw all of it', Masaya's 'I knew you were a Mew Mew'",
+     "read_from": "19 (closing beats, pp 102-107: Kish carried off, 'He saw all of it', Masaya's 'I knew you were a Mew Mew')"
+    },
+    {
+     "chapter": 20,
+     "extent": "partially_adapted",
+     "pages_from": 108,
+     "pages_to": 121,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "the title page, 'I'd play along' / 'I LOVE YOU' pp 118-119, 'our little secret' pp 120-121",
+     "read_from": "20 (pp 108-121: the title page, 'I'd play along' / 'I LOVE YOU' pp 118-119, 'our little secret' pp 120-121)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 19 sits just before START 20, the episode's own boundary. Ep 36 has 20 (Alto = Ryou reveal), a different part of ch 20 per the notes."
+  },
+  {
+   "episode": 40,
+   "sentence": "18 (Rescue Mission — Pudding trapped under Tokyo Dome with Tart)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 18,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "18"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "\"Rescue Mission\" is the chapter title, not a part."
+  },
+  {
+   "episode": 41,
+   "sentence": "21 (the Tokyo-harbour red-tide half of the chapter - Pie's pollution chimera anima, the Mew Mews fighting the fish monsters, Lettuce going underwater and the third mew aqua; the Mew Project history half of the same chapter was animated at ep 36)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 21,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "21 (the Tokyo-harbour red-tide half of the chapter - Pie's pollution chimera anima, the Mew Mews fighting the fish monsters, Lettuce going underwater and the third mew aqua; the Mew Project history half of the same chapter was animated at ep 36)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 36 took the other half of ch 21."
+  },
+  {
+   "episode": 51,
+   "sentence": "26",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 26,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "26"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 52 writes \"26 (tail)\", a scrap, so ch 26 stays whole here."
+  },
+  {
+   "episode": 52,
+   "sentence": "26 (tail) - 27",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 26,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "26 (tail)"
+    },
+    {
+     "chapter": 27,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "26 (tail) - 27"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  }
+ ]
+}

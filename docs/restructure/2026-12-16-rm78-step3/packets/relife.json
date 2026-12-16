@@ -1,0 +1,204 @@
+{
+  "series_id": "relife",
+  "title": "ReLIFE",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 13,
+      "episode_title": "Confession",
+      "episode_type": "canon",
+      "sentence": "100-108 (aired 100-103, 105, 106, 104, 107, 108) + grafts 112, 123",
+      "wait": "uncountable_entry",
+      "why": "100-108 (aired 100-103, 105, 106, 104, 107, 108) + grafts 112 (no chapter span)",
+      "writer": "manual",
+      "start": 100,
+      "end": 108,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "100-108 + 112, 123",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): swaps 104 after 106; grafts 112/123 — wiki flags 'heavily modified'"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "2, 1, 3-11, 16, 12-13, 19",
+          "start": 2,
+          "end": 13
+        }
+      ],
+      "after": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "109-111, 116-128 (112-115 omitted/condensed)",
+          "start": 109,
+          "end": 128
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "129-156",
+          "start": 129,
+          "end": 156
+        }
+      ],
+      "partners": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "109-111, 116-128 (112-115 omitted/condensed)",
+          "start": 109,
+          "end": 128,
+          "common": [
+            112,
+            123
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 14,
+      "episode_title": "Seed",
+      "episode_type": "canon",
+      "sentence": "109-111, 116-128 (112-115 omitted/condensed)",
+      "wait": "worded_entry",
+      "why": "116-128 (112-115 omitted/condensed)",
+      "writer": "manual",
+      "start": 109,
+      "end": 128,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "2, 1, 3-11, 16, 12-13, 19",
+          "start": 2,
+          "end": 13
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "100-108 (aired 100-103, 105, 106, 104, 107, 108) + grafts 112, 123",
+          "start": 100,
+          "end": 108
+        }
+      ],
+      "after": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "129-156",
+          "start": 129,
+          "end": 156
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "189-198 (+condensed 184-186)",
+          "start": 189,
+          "end": 198
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "100-108 (aired 100-103, 105, 106, 104, 107, 108) + grafts 112, 123",
+          "start": 100,
+          "end": 108,
+          "common": [
+            112,
+            123
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "Date",
+      "episode_type": "canon",
+      "sentence": "189-198 (+condensed 184-186)",
+      "wait": "worded_entry",
+      "why": "189-198 (+condensed 184-186)",
+      "writer": "manual",
+      "start": 189,
+      "end": 198,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "157-188",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): whole arcs skipped between the OVA episodes"
+        }
+      ],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "109-111, 116-128 (112-115 omitted/condensed)",
+          "start": 109,
+          "end": 128
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "129-156",
+          "start": 129,
+          "end": 156
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "211-222 (199-210 skipped)",
+          "start": 211,
+          "end": 222
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "Life",
+      "episode_type": "canon",
+      "sentence": "211-222 (199-210 skipped)",
+      "wait": "worded_entry",
+      "why": "211-222 (199-210 skipped)",
+      "writer": "manual",
+      "start": 211,
+      "end": 222,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "199-210",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): shrine visit/third term/graduation trip skipped"
+        }
+      ],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "129-156",
+          "start": 129,
+          "end": 156
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "189-198 (+condensed 184-186)",
+          "start": 189,
+          "end": 198
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

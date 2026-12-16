@@ -1,0 +1,1797 @@
+{
+  "series_id": "record-of-ragnarok",
+  "title": "Record of Ragnarok",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 11,
+      "episode_title": "The Swallow Gazes into the Abyss",
+      "episode_type": "canon",
+      "sentence": "18-19",
+      "wait": "shared_chapter",
+      "why": "19, also ep 12",
+      "writer": "afg",
+      "start": 18,
+      "end": 19,
+      "notes": [],
+      "before": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "14-15",
+          "start": 14,
+          "end": 15
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "16-17",
+          "start": 16,
+          "end": 17
+        }
+      ],
+      "after": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "19 (pp.19-69), 20 (pp.1-16, 32-52)",
+          "start": 19,
+          "end": 20
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "20 (pp.17-31), 21, 22 (pp.1-13), 24 (pp.1-26)",
+          "start": 20,
+          "end": 22
+        }
+      ],
+      "partners": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "19 (pp.19-69), 20 (pp.1-16, 32-52)",
+          "start": 19,
+          "end": 20,
+          "common": [
+            19
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 12,
+      "episode_title": "And Ragnarok Goes On",
+      "episode_type": "canon",
+      "sentence": "19 (pp.19-69), 20 (pp.1-16, 32-52)",
+      "wait": "worded_entry",
+      "why": "19 (pp.19-69)",
+      "writer": "manual",
+      "start": 19,
+      "end": 20,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "20, 24",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Refined zone facts: ch 20 is split THREE ways — pp.1-16 + pp.32-52 in ep12 (the S1 finale aired more of ch 20 than just the cold open), pp.17-31 in ep13. Ch 24 ('The 12 Labors') is split pp.1-26 (ep13) / pp.27-54 (ep14); per the wiki's Differences section the Heracles flashback proper, Ares' 12-Labors explanation, and Loki's scene were moved into ep14 while William Shakespeare's debut (ch-24 material) was pulled into ep13. Ch 22 also splits pp.1-13 / pp.14-34 across eps 13/14 (ordinary mid-chapter break, no"
+        }
+      ],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "16-17",
+          "start": 16,
+          "end": 17
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "18-19",
+          "start": 18,
+          "end": 19
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "20 (pp.17-31), 21, 22 (pp.1-13), 24 (pp.1-26)",
+          "start": 20,
+          "end": 22
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "22 (pp.14-34), 23, 24 (pp.27-54), 25 (pp.1-3)",
+          "start": 22,
+          "end": 24
+        }
+      ],
+      "partners": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "18-19",
+          "start": 18,
+          "end": 19,
+          "common": [
+            19
+          ]
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "20 (pp.17-31), 21, 22 (pp.1-13), 24 (pp.1-26)",
+          "start": 20,
+          "end": 22,
+          "common": [
+            20
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 13,
+      "episode_title": "Good vs. Evil",
+      "episode_type": "canon",
+      "sentence": "20 (pp.17-31), 21, 22 (pp.1-13), 24 (pp.1-26)",
+      "wait": "worded_entry",
+      "why": "20 (pp.17-31)",
+      "writer": "manual",
+      "start": 20,
+      "end": 22,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "20, 24",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Refined zone facts: ch 20 is split THREE ways — pp.1-16 + pp.32-52 in ep12 (the S1 finale aired more of ch 20 than just the cold open), pp.17-31 in ep13. Ch 24 ('The 12 Labors') is split pp.1-26 (ep13) / pp.27-54 (ep14); per the wiki's Differences section the Heracles flashback proper, Ares' 12-Labors explanation, and Loki's scene were moved into ep14 while William Shakespeare's debut (ch-24 material) was pulled into ep13. Ch 22 also splits pp.1-13 / pp.14-34 across eps 13/14 (ordinary mid-chapter break, no"
+        }
+      ],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "18-19",
+          "start": 18,
+          "end": 19
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "19 (pp.19-69), 20 (pp.1-16, 32-52)",
+          "start": 19,
+          "end": 20
+        }
+      ],
+      "after": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "22 (pp.14-34), 23, 24 (pp.27-54), 25 (pp.1-3)",
+          "start": 22,
+          "end": 24
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "25 (pp.4-61), 26",
+          "start": 25,
+          "end": 26
+        }
+      ],
+      "partners": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "19 (pp.19-69), 20 (pp.1-16, 32-52)",
+          "start": 19,
+          "end": 20,
+          "common": [
+            20
+          ]
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "22 (pp.14-34), 23, 24 (pp.27-54), 25 (pp.1-3)",
+          "start": 22,
+          "end": 24,
+          "common": [
+            22,
+            24
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 14,
+      "episode_title": "The Indomitable War God",
+      "episode_type": "canon",
+      "sentence": "22 (pp.14-34), 23, 24 (pp.27-54), 25 (pp.1-3)",
+      "wait": "worded_entry",
+      "why": "22 (pp.14-34)",
+      "writer": "manual",
+      "start": 22,
+      "end": 24,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "25 (pp.1-3)",
+          "note": "weight: SLIVER — because it is a 3-page closing hook, not a scene the episode does anything with: Jack, ignoring Heracles, muses about what colour Heracles will be dyed in at the moment of his death and starts singing 'London Bridge'. CH 25 IS ADAPTED PROPERLY BY EP 15, which starts at p.4 and animates the chapter's whole 58-page body (Jack's London childhood). This is the A47 tail: 3 pages, at or under the 5-page floor, and the next anchored episode STARTS on the chapter — so the END stays 24, the pages stay in chapters_adapted, and this annotation names them. Material is NEW (never shown before) but carries no weight in the standing and no anchor. [batch 22 wave 3, verified R24, Sean ruled 2026-09-05 — WAVE3-RECOVERY.md]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "22 (pp.14-34), 23, 24 (pp.27-54)",
+          "note": "weight: SIGNIFICANT — this is the RETURN LEG of the reorder the stored eps-12/13 `rearranged {20, 24}` fact only records the outbound half of. Ep 13 played ch 20 pp.17-31, ch 21 and ch 22 pp.1-13, then SKIPPED ch 22's back half and the whole of ch 23 to close on ch 24 pp.1-26 (fight action as the cliffhanger). Ep 14 goes back to ch 22 p.14 (Loki and Ares on the price of the Twelve Divine Arts), plays ch 23 '不屈の闘神' entire — the Thebes 2000BC backstory the episode takes its title from — and only then completes ch 24 from p.27. Every page here is NEW, never shown before: the two episodes partition chs 22 and 24 exactly once each and nothing is duplicated. In mainline running order the row is still a clean forward step (ep 13's END is 22, ep 14 starts at 22 p.14), so this annotation records the PAGE-ORDER back-jump, not a chapter-number regression, and no anchor is disturbed. [batch 22 wave 3, verified R24, Sean ruled 2026-09-05 — WAVE3-RECOVERY.md]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "19 (pp.19-69), 20 (pp.1-16, 32-52)",
+          "start": 19,
+          "end": 20
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "20 (pp.17-31), 21, 22 (pp.1-13), 24 (pp.1-26)",
+          "start": 20,
+          "end": 22
+        }
+      ],
+      "after": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "25 (pp.4-61), 26",
+          "start": 25,
+          "end": 26
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "27, 28, 29 (pp.1-24)",
+          "start": 27,
+          "end": 29
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "20 (pp.17-31), 21, 22 (pp.1-13), 24 (pp.1-26)",
+          "start": 20,
+          "end": 22,
+          "common": [
+            22,
+            24
+          ]
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "25 (pp.4-61), 26",
+          "start": 25,
+          "end": 26,
+          "common": [
+            25
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 15,
+      "episode_title": "Birth of a Monster",
+      "episode_type": "canon",
+      "sentence": "25 (pp.4-61), 26",
+      "wait": "worded_entry",
+      "why": "25 (pp.4-61)",
+      "writer": "manual",
+      "start": 25,
+      "end": 26,
+      "notes": [],
+      "before": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "20 (pp.17-31), 21, 22 (pp.1-13), 24 (pp.1-26)",
+          "start": 20,
+          "end": 22
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "22 (pp.14-34), 23, 24 (pp.27-54), 25 (pp.1-3)",
+          "start": 22,
+          "end": 24
+        }
+      ],
+      "after": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "27, 28, 29 (pp.1-24)",
+          "start": 27,
+          "end": 29
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "29 (pp.25-50), 30, 32 (pp.6-8, 30-32), 33 (pp.27-60)",
+          "start": 29,
+          "end": 30
+        }
+      ],
+      "partners": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "22 (pp.14-34), 23, 24 (pp.27-54), 25 (pp.1-3)",
+          "start": 22,
+          "end": 24,
+          "common": [
+            25
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "The Final Labor",
+      "episode_type": "canon",
+      "sentence": "27, 28, 29 (pp.1-24)",
+      "wait": "worded_entry",
+      "why": "29 (pp.1-24)",
+      "writer": "manual",
+      "start": 27,
+      "end": 29,
+      "notes": [],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "22 (pp.14-34), 23, 24 (pp.27-54), 25 (pp.1-3)",
+          "start": 22,
+          "end": 24
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "25 (pp.4-61), 26",
+          "start": 25,
+          "end": 26
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "29 (pp.25-50), 30, 32 (pp.6-8, 30-32), 33 (pp.27-60)",
+          "start": 29,
+          "end": 30
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "31, 34 (pp.1-27)",
+          "start": 34,
+          "end": 34
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "29 (pp.25-50), 30, 32 (pp.6-8, 30-32), 33 (pp.27-60)",
+          "start": 29,
+          "end": 30,
+          "common": [
+            29
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "Requiem",
+      "episode_type": "canon",
+      "sentence": "29 (pp.25-50), 30, 32 (pp.6-8, 30-32), 33 (pp.27-60)",
+      "wait": "worded_entry",
+      "why": "29 (pp.25-50)",
+      "writer": "manual",
+      "start": 29,
+      "end": 30,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "32 (pp.6-8, 30-32), 33 (pp.27-60)",
+          "note": "ADJACENT TO THE ASK — proposed as the companion to this verdict's ep-17 repair, so the new chapters_adapted does not read as a plain range. weight: SIGNIFICANT (it is roughly the episode's last act, and it is the reason the stored round-level anchor was misleading). After finishing Round 4 with ch 29 pp.25-50 and ch 30 '鎮魂', ep 17 SKIPS ch 31 '第五回戦' entirely (ep 18 adapts it) and pulls forward Loki's fountain confrontation with Buddha, the Seven Lucky Gods and the arrival of Sasaki, Okita and Kondo from chs 32-33. The END therefore stays at 30 (A4: furthest mainline chapter in RUNNING order); 32-33 are out-of-order material, and the rest of both chapters is played in ep 19 '百閉' (= ch 33's own title), whose fandom field carries exactly the complementary pages (ch 32 pp.1-5, 9-29, 33-38 and ch 33 pp.1-26). Page-level detail is single-source (the fandom); the EXISTENCE of the pull-forward has a second witness in en-WP's ep-17 summary, which ends on the Buddha/Seven-Lucky-Gods/Sasaki sequence, and programming-cafe dissents only by its usual convention of programming-cafe books ch 32 to ep 19 alone and ch 33 to eps 18 AND 19 (2-6,7) — neither to ep 17; the pull-forward rests on ch 33's summary ending on ep 17's closing beat (Okita and Kondo arrive, Hoteison's warning) + en-WP's ep-17 summary — two witnesses for existence, one for pages. (verifier, verify/w3-*.md) [batch 22 wave 3, verified R24, Sean ruled 2026-09-05 — WAVE3-RECOVERY.md]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "25 (pp.4-61), 26",
+          "start": 25,
+          "end": 26
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "27, 28, 29 (pp.1-24)",
+          "start": 27,
+          "end": 29
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "31, 34 (pp.1-27)",
+          "start": 34,
+          "end": 34
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "32 (pp.1-5, 9-29, 33-38), 33 (pp.1-26), 34 (pp.28-30), 35, 36 (pp.1-14)",
+          "start": 32,
+          "end": 36
+        }
+      ],
+      "partners": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "27, 28, 29 (pp.1-24)",
+          "start": 27,
+          "end": 29,
+          "common": [
+            29
+          ]
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "32 (pp.1-5, 9-29, 33-38), 33 (pp.1-26), 34 (pp.28-30), 35, 36 (pp.1-14)",
+          "start": 32,
+          "end": 36,
+          "common": [
+            32,
+            33
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 18,
+      "episode_title": "Conflicting Motives",
+      "episode_type": "canon",
+      "sentence": "31, 34 (pp.1-27)",
+      "wait": "worded_entry",
+      "why": "34 (pp.1-27)",
+      "writer": "manual",
+      "start": 34,
+      "end": 34,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "31, 34 (pp.1-27)",
+          "note": "weight: SIGNIFICANT — this is the OUTBOUND half of an un-cross-cut and it is the reason ep 18's END (34) sits four chapters above ep 17's (30) while ep 19 then back-jumps to ch 32. The manga cross-cuts Round 5 (chs 32, 33, 35, 36) with the Loki-vs-Buddha subplot (ch 32's cutaways, ch 33's back half, ch 34); the anime separates the threads. Ep 18 therefore OPENS on ch 34 'それぞれの思惑' p.1 — the direct continuation of ep 17's last frame — plays it to p.27 (Zeus and Odin breaking up the standoff, Bishamonten's warning to Buddha, Odin's aura rotting the garden) and only then goes BACK to ch 31 '第五回戦' for the whole Round-5 card (Brunhilde waking Raiden, Thrud's Völundr, Heimdall introducing Raiden and Shiva), which is where the episode ends. Both segments are first-time material and neither is a sliver. The fandom's own 'Differences in Adaptations' states the reorder in one line: 'while in the anime this fight takes place right before round 5 begins, in the manga it takes place during the first minutes of the round.' [batch 23 wave 1 — the refuted-pin wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "27, 28, 29 (pp.1-24)",
+          "start": 27,
+          "end": 29
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "29 (pp.25-50), 30, 32 (pp.6-8, 30-32), 33 (pp.27-60)",
+          "start": 29,
+          "end": 30
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "32 (pp.1-5, 9-29, 33-38), 33 (pp.1-26), 34 (pp.28-30), 35, 36 (pp.1-14)",
+          "start": 32,
+          "end": 36
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "36 (pp.15-34), 37, 38",
+          "start": 36,
+          "end": 38
+        }
+      ],
+      "partners": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "32 (pp.1-5, 9-29, 33-38), 33 (pp.1-26), 34 (pp.28-30), 35, 36 (pp.1-14)",
+          "start": 32,
+          "end": 36,
+          "common": [
+            34
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 19,
+      "episode_title": "Hundred Seals",
+      "episode_type": "canon",
+      "sentence": "32 (pp.1-5, 9-29, 33-38), 33 (pp.1-26), 34 (pp.28-30), 35, 36 (pp.1-14)",
+      "wait": "worded_entry",
+      "why": "32 (pp.1-5, 9-29, 33-38)",
+      "writer": "manual",
+      "start": 32,
+      "end": 36,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "32 (pp.1-5, 9-29, 33-38), 33 (pp.1-26), 34 (pp.28-30), 35, 36 (pp.1-14)",
+          "note": "weight: SIGNIFICANT — the RETURN LEG. Ep 19 back-jumps from ep 18's END 34 to ch 32 p.1 and plays the match thread the anime had held back: ch 32 minus the two Loki/Buddha cutaways ep 17 took (pp.6-8 and 30-32), ch 33's front half (Raiden's 1767 birth, the Hundred Seals, the unsealing), then the three-page ch-34 remainder (the Indian gods' 1116 souls), then ch 35 and ch 36's first 14 pages. Every page is first-time: chs 32, 33 and 34 are each partitioned exactly once between eps 17/18/19 and the parts union to the chapter pages' own counts (38, 60, 30). One further within-chapter reorder sits inside ch 35 and is worth recording with it: the fandom's ep-18 Differences note says 'In the anime Raiden uses his Wild Boar technique to break Shiva's arm in real time, while in the manga it is shown as a flashback narrated by Hermes to Zeus' — the anime straightens the manga's flashback into present tense. The ch-34 share is the only SLIVER in the row (3 pages; ch 34 is adapted properly by ep 18, which carries pp.1-27). [batch 23 wave 1 — the refuted-pin wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "29 (pp.25-50), 30, 32 (pp.6-8, 30-32), 33 (pp.27-60)",
+          "start": 29,
+          "end": 30
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "31, 34 (pp.1-27)",
+          "start": 34,
+          "end": 34
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "36 (pp.15-34), 37, 38",
+          "start": 36,
+          "end": 38
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "39, 40",
+          "start": 39,
+          "end": 40
+        }
+      ],
+      "partners": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "31, 34 (pp.1-27)",
+          "start": 34,
+          "end": 34,
+          "common": [
+            34
+          ]
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "36 (pp.15-34), 37, 38",
+          "start": 36,
+          "end": 38,
+          "common": [
+            36
+          ]
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "29 (pp.25-50), 30, 32 (pp.6-8, 30-32), 33 (pp.27-60)",
+          "start": 29,
+          "end": 30,
+          "common": [
+            32,
+            33
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 20,
+      "episode_title": "The Pinnacle of 1116",
+      "episode_type": "canon",
+      "sentence": "36 (pp.15-34), 37, 38",
+      "wait": "worded_entry",
+      "why": "36 (pp.15-34)",
+      "writer": "manual",
+      "start": 36,
+      "end": 38,
+      "notes": [],
+      "before": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "31, 34 (pp.1-27)",
+          "start": 34,
+          "end": 34
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "32 (pp.1-5, 9-29, 33-38), 33 (pp.1-26), 34 (pp.28-30), 35, 36 (pp.1-14)",
+          "start": 32,
+          "end": 36
+        }
+      ],
+      "after": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "39, 40",
+          "start": 39,
+          "end": 40
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "41, 42, 43 (pp.1-15, 22-43)",
+          "start": 41,
+          "end": 43
+        }
+      ],
+      "partners": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "32 (pp.1-5, 9-29, 33-38), 33 (pp.1-26), 34 (pp.28-30), 35, 36 (pp.1-14)",
+          "start": 32,
+          "end": 36,
+          "common": [
+            36
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 22,
+      "episode_title": "The Brink",
+      "episode_type": "canon",
+      "sentence": "41, 42, 43 (pp.1-15, 22-43)",
+      "wait": "worded_entry",
+      "why": "43 (pp.1-15, 22-43)",
+      "writer": "manual",
+      "start": 41,
+      "end": 43,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "43 (pp.16-21)",
+          "note": "weight: SIGNIFICANT — the S2-part-1 finale (ep 22) plays ch 43 '第6回戦' pp.1-15 and then jumps to p.22, deferring the six-page Jack-the-Ripper / Göll scene (Jack in the doorway quoting Shakespeare and offering the Seven Lucky Gods black tea, Bishamonten standing Ebisu down, 'Assumption is mortals' chiefest enemy', Jack seeing Heracles' colour in Göll's aura). The S2-part-2 premiere (ep 23) OPENS on exactly those pages six months later, which is why ep 23's START is 43 and not 44. The fandom's ep-22 Differences records the outbound half — 'The confrontation of Jack and the Seven Lucky Gods is shortened' — and the two shares union to ch 43's own 43 pages with no gap and no overlap. Not a duplicate: the pages are first-time in ep 23. [batch 23 wave 1 — the refuted-pin wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "36 (pp.15-34), 37, 38",
+          "start": 36,
+          "end": 38
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "39, 40",
+          "start": 39,
+          "end": 40
+        }
+      ],
+      "after": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "43 (pp.16-21), 44, 45 (pp.1-12)",
+          "start": 43,
+          "end": 45
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "45 (pp.13-68), 46",
+          "start": 45,
+          "end": 46
+        }
+      ],
+      "partners": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "43 (pp.16-21), 44, 45 (pp.1-12)",
+          "start": 43,
+          "end": 45,
+          "common": [
+            43
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 23,
+      "episode_title": "Round Six",
+      "episode_type": "canon",
+      "sentence": "43 (pp.16-21), 44, 45 (pp.1-12)",
+      "wait": "worded_entry",
+      "why": "43 (pp.16-21)",
+      "writer": "manual",
+      "start": 43,
+      "end": 45,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "43 (pp.16-21)",
+          "note": "weight: SIGNIFICANT — the S2-part-1 finale (ep 22) plays ch 43 '第6回戦' pp.1-15 and then jumps to p.22, deferring the six-page Jack-the-Ripper / Göll scene (Jack in the doorway quoting Shakespeare and offering the Seven Lucky Gods black tea, Bishamonten standing Ebisu down, 'Assumption is mortals' chiefest enemy', Jack seeing Heracles' colour in Göll's aura). The S2-part-2 premiere (ep 23) OPENS on exactly those pages six months later, which is why ep 23's START is 43 and not 44. The fandom's ep-22 Differences records the outbound half — 'The confrontation of Jack and the Seven Lucky Gods is shortened' — and the two shares union to ch 43's own 43 pages with no gap and no overlap. Not a duplicate: the pages are first-time in ep 23. [batch 23 wave 1 — the refuted-pin wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        },
+        {
+          "kind": "recap",
+          "chapters": "43 (pp.22-43)",
+          "note": "weight: RECAP, therefore weightless in the standing (T28's recap clause, Sean 2026-09-02). The S2-part-2 premiere re-shows the Round-6 announcement and Buddha's declaration for humanity — Heimdall's introduction, Buddha walking past the gods' gate to the humans' side, taking the Gjallarhorn, crushing it and swearing to kill any god in his way — which ep 22 had already animated as its finale. The remainder of ep 23 is pure source adaptation (ch 43 pp.16-21 first-time, ch 44 entire, ch 45 pp.1-12), so the row stays CANON and the recap changes no anchor. Recorded because the fandom's ep-23 Plot narrates the re-shown block at full length, which could otherwise be read as a second adaptation of pages the position already counts in ep 22; en-WP's ep-23 summary omits it, consistent with recap. [batch 23 wave 1 — the refuted-pin wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "39, 40",
+          "start": 39,
+          "end": 40
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "41, 42, 43 (pp.1-15, 22-43)",
+          "start": 41,
+          "end": 43
+        }
+      ],
+      "after": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "45 (pp.13-68), 46",
+          "start": 45,
+          "end": 46
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "47, 48, 49 (pp.1-22)",
+          "start": 47,
+          "end": 49
+        }
+      ],
+      "partners": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "41, 42, 43 (pp.1-15, 22-43)",
+          "start": 41,
+          "end": 43,
+          "common": [
+            43
+          ]
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "45 (pp.13-68), 46",
+          "start": 45,
+          "end": 46,
+          "common": [
+            45
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "Zero",
+      "episode_type": "canon",
+      "sentence": "45 (pp.13-68), 46",
+      "wait": "worded_entry",
+      "why": "45 (pp.13-68)",
+      "writer": "manual",
+      "start": 45,
+      "end": 46,
+      "notes": [],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "41, 42, 43 (pp.1-15, 22-43)",
+          "start": 41,
+          "end": 43
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "43 (pp.16-21), 44, 45 (pp.1-12)",
+          "start": 43,
+          "end": 45
+        }
+      ],
+      "after": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "47, 48, 49 (pp.1-22)",
+          "start": 47,
+          "end": 49
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "50, 51",
+          "start": 50,
+          "end": 51
+        }
+      ],
+      "partners": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "43 (pp.16-21), 44, 45 (pp.1-12)",
+          "start": 43,
+          "end": 45,
+          "common": [
+            45
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 25,
+      "episode_title": "The Strongest Puberty in History",
+      "episode_type": "canon",
+      "sentence": "47, 48, 49 (pp.1-22)",
+      "wait": "worded_entry",
+      "why": "49 (pp.1-22)",
+      "writer": "manual",
+      "start": 47,
+      "end": 49,
+      "notes": [],
+      "before": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "43 (pp.16-21), 44, 45 (pp.1-12)",
+          "start": 43,
+          "end": 45
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "45 (pp.13-68), 46",
+          "start": 45,
+          "end": 46
+        }
+      ],
+      "after": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "50, 51",
+          "start": 50,
+          "end": 51
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "52, 53, 54, 55 (pp.21-23)",
+          "start": 52,
+          "end": 54
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 27,
+      "episode_title": "The Way of Light",
+      "episode_type": "canon",
+      "sentence": "52, 53, 54, 55 (pp.21-23)",
+      "wait": "worded_entry",
+      "why": "55 (pp.21-23)",
+      "writer": "manual",
+      "start": 52,
+      "end": 54,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "55 (pp.21-23)",
+          "note": "weight: SLIVER — a three-page closing tease, not a scene the episode does anything with: Brunhilde's phone shows that Hades is going up in Round 7, she selects 'King of All Beginnings', and a blindfolded man breaks through a wall looking for his waiting room. CH 55 IS ADAPTED PROPERLY LATER — pp.1-18 (Nostradamus and the Bifröst) by ep 28 and pp.19-34 (the arena rebuilt, Qin in Hades' seat) by ep 29, which between them cover the chapter's 34 pages. This is the A47 tail that holds ep 27's END at 54: three pages, at or under the five-page floor, with the batch-12 record already calling it a 'tease'. R3 before A47 is satisfied — both lineages credit ch 55 to this episode (the fandom's field; programming-cafe's '第14巻 53〜55'). [batch 23 wave 1 — the refuted-pin wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "55 (pp.1-18)",
+          "note": "weight: SIGNIFICANT — ep 27 SKIPPED the Nostradamus block of ch 55 (its own Differences note: 'Michel Nostradamus' introduction an his scenes with the valkyries are omitted') and the S3 prologue plays it: Brunhilde and Göll finding a second Brunhilde in her room, the fake prophecy, the threat to send him back to Helheim, and the whole Bifröst explanation. Those eighteen pages are the ONLY first-time source content in ep 28 and they are what its anchor rests on. The fandom's ep-29 Differences confirms the destination from the other side: 'The anime skips Michel Nostradamus since it took place in the previous episode.' [batch 23 wave 1 — the refuted-pin wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "47, 48, 49 (pp.1-22)",
+          "start": 47,
+          "end": 49
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "50, 51",
+          "start": 50,
+          "end": 51
+        }
+      ],
+      "after": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "55 (pp.1-18)",
+          "start": 55,
+          "end": 55
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "54 (pp.17-24, recap — re-shown from ep 27), 55 (pp.19-34), 56",
+          "start": 55,
+          "end": 56
+        }
+      ],
+      "partners": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "55 (pp.1-18)",
+          "start": 55,
+          "end": 55,
+          "common": [
+            55
+          ]
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "54 (pp.17-24, recap — re-shown from ep 27), 55 (pp.19-34), 56",
+          "start": 55,
+          "end": 56,
+          "common": [
+            54,
+            55
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 28,
+      "episode_title": "Prologue: Recollections",
+      "episode_type": "canon",
+      "sentence": "55 (pp.1-18)",
+      "wait": "worded_entry",
+      "why": "55 (pp.1-18)",
+      "writer": "manual",
+      "start": 55,
+      "end": 55,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "54-55",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): S3 opener largely recap; ep 29 re-covers"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "55 (pp.1-18)",
+          "note": "weight: SIGNIFICANT — ep 27 SKIPPED the Nostradamus block of ch 55 (its own Differences note: 'Michel Nostradamus' introduction an his scenes with the valkyries are omitted') and the S3 prologue plays it: Brunhilde and Göll finding a second Brunhilde in her room, the fake prophecy, the threat to send him back to Helheim, and the whole Bifröst explanation. Those eighteen pages are the ONLY first-time source content in ep 28 and they are what its anchor rests on. The fandom's ep-29 Differences confirms the destination from the other side: 'The anime skips Michel Nostradamus since it took place in the previous episode.' [batch 23 wave 1 — the refuted-pin wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        },
+        {
+          "kind": "recap",
+          "chapters": "54",
+          "note": "weight: RECAP, therefore weightless (T28's recap clause). en-WP states it on the row itself: 'This episode serves mostly as a quick recap of the featured matches portrayed in the first two seasons.' The re-shown material is (a) ch 54's beats that ep 27 already animated — Buddha carried to the sickbay asking for his cola lollipops, and Odin confronting Beelzebub as he burns his Hajun documents — and (b) Hermes' and Brunhilde's separate recollections of Rounds 1-6 (Lü Bu/Thor, Adam/Zeus, Kojiro/Poseidon, Jack/Heracles, Raiden/Shiva, Buddha/Zerofuku), which is footage from S1 and S2. Judge the remainder: it is ch 55 pp.1-18, pure source, so the row is CANON (confirmed as stored). The stored batch-12 annotation on this row is `partial {54-55}` with the note 'S3 opener largely recap; ep 29 re-covers' — this entry restates the same fact in the current vocabulary (`recap` for re-shown material, `rearranged` for the deferred Nostradamus block) and does not contradict it. | THE MONTAGE (moved out of chapters, a list never prose): plus a clip-show montage of Rounds 1-6 [batch 23 wave 1 — the refuted-pin wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "50, 51",
+          "start": 50,
+          "end": 51
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "52, 53, 54, 55 (pp.21-23)",
+          "start": 52,
+          "end": 54
+        }
+      ],
+      "after": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "54 (pp.17-24, recap — re-shown from ep 27), 55 (pp.19-34), 56",
+          "start": 55,
+          "end": 56
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "57, 58, 59 (pp.1-12)",
+          "start": 57,
+          "end": 59
+        }
+      ],
+      "partners": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "52, 53, 54, 55 (pp.21-23)",
+          "start": 52,
+          "end": 54,
+          "common": [
+            55
+          ]
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "54 (pp.17-24, recap — re-shown from ep 27), 55 (pp.19-34), 56",
+          "start": 55,
+          "end": 56,
+          "common": [
+            55
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 29,
+      "episode_title": "King vs. King",
+      "episode_type": "canon",
+      "sentence": "54 (pp.17-24, recap — re-shown from ep 27), 55 (pp.19-34), 56",
+      "wait": "worded_entry",
+      "why": "54 (pp.17-24, recap — re-shown from ep 27)",
+      "writer": "manual",
+      "start": 55,
+      "end": 56,
+      "notes": [
+        {
+          "kind": "recap",
+          "chapters": "54 (pp.17-24), 55 (pp.1-18 — only the door / disguise / prophecy beat is re-staged)",
+          "note": "weight: RECAP for the bulk, SLIVER for one first-time beat inside it. Ep 29 opens by restaging ch 54's hand-over (Hermes and Zeus on Buddha's empty slot, Hades taking the round to avenge Poseidon) which ep 27 animated, and then re-shows ch 55's Nostradamus scene which ep 28 animated, before its own first-time material begins at ch 55 p.19. The ONE new thing in the re-shown block is Ares' 0.25-second internal monologue about volunteering, which ep 27 dropped and this episode restores — the fandom records both halves ('Ares' internal monologue about wanting to fight in the seventh round is omitted' on ep 27; 'The ommited scenes from Episode 27 (Ares' monologue) are included in this episode' on ep 29). A single restored page is a sliver: it earns no position, which is why ep 29's START is 55 and not 54. | NARROWED (the verifier): the anchor's own citation says the anime skips Michel Nostradamus — only the door / disguise / prophecy beat of ch 55 pp.1-18 is re-staged [batch 23 wave 1 — the refuted-pin wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "52, 53, 54, 55 (pp.21-23)",
+          "start": 52,
+          "end": 54
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "55 (pp.1-18)",
+          "start": 55,
+          "end": 55
+        }
+      ],
+      "after": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "57, 58, 59 (pp.1-12)",
+          "start": 57,
+          "end": 59
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "59 (pp.13-77), 60",
+          "start": 59,
+          "end": 60
+        }
+      ],
+      "partners": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "55 (pp.1-18)",
+          "start": 55,
+          "end": 55,
+          "common": [
+            55
+          ]
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "52, 53, 54, 55 (pp.21-23)",
+          "start": 52,
+          "end": 54,
+          "common": [
+            54,
+            55
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 30,
+      "episode_title": "Chi You",
+      "episode_type": "canon",
+      "sentence": "57, 58, 59 (pp.1-12)",
+      "wait": "worded_entry",
+      "why": "59 (pp.1-12)",
+      "writer": "manual",
+      "start": 57,
+      "end": 59,
+      "notes": [],
+      "before": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "55 (pp.1-18)",
+          "start": 55,
+          "end": 55
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "54 (pp.17-24, recap — re-shown from ep 27), 55 (pp.19-34), 56",
+          "start": 55,
+          "end": 56
+        }
+      ],
+      "after": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "59 (pp.13-77), 60",
+          "start": 59,
+          "end": 60
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "61, 62, 63",
+          "start": 61,
+          "end": 63
+        }
+      ],
+      "partners": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "59 (pp.13-77), 60",
+          "start": 59,
+          "end": 60,
+          "common": [
+            59
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 31,
+      "episode_title": "A Promise and an Oath",
+      "episode_type": "canon",
+      "sentence": "59 (pp.13-77), 60",
+      "wait": "worded_entry",
+      "why": "59 (pp.13-77)",
+      "writer": "manual",
+      "start": 59,
+      "end": 60,
+      "notes": [],
+      "before": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "54 (pp.17-24, recap — re-shown from ep 27), 55 (pp.19-34), 56",
+          "start": 55,
+          "end": 56
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "57, 58, 59 (pp.1-12)",
+          "start": 57,
+          "end": 59
+        }
+      ],
+      "after": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "61, 62, 63",
+          "start": 61,
+          "end": 63
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "64, 65, 66 (pp.1-9, 27-32)",
+          "start": 64,
+          "end": 66
+        }
+      ],
+      "partners": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "57, 58, 59 (pp.1-12)",
+          "start": 57,
+          "end": 59,
+          "common": [
+            59
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 33,
+      "episode_title": "Return of the King",
+      "episode_type": "canon",
+      "sentence": "64, 65, 66 (pp.1-9, 27-32)",
+      "wait": "worded_entry",
+      "why": "66 (pp.1-9, 27-32)",
+      "writer": "manual",
+      "start": 64,
+      "end": 66,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "66 (pp.1-9, 27-32)",
+          "note": "weight: SIGNIFICANT — and it is the reason ep 33's END is 66 rather than 65. After ch 65's Kintoki/Siegfried scene the episode plays ch 66's CLOSING six pages first (Hermes' violin requiem for Hades, the shelf of books for every fallen fighter, Beelzebub telling Hermes he will go next) and then ch 66's OPENING nine pages (Brunhilde furious that Buddha has snuck out of the sickbay, the retinal scanner, the vault door, 'the only one in all of Human history that is a sorcerer'), ending there. Both blocks are first-time; the middle block, ch 66 pp.10-26 — Tesla's laboratory and the Völundr — is ep 34's, so the chapter is partitioned exactly once (15 + 17 = 32 pages). Two lineages narrate the same inverted order: the fandom's ep-33 Plot and en-WP's ep-33 summary, which ends 'Beelzebub states to Hermes his intention to fight next, while Brunhilde enters the chambers of Nikola Tesla.' [batch 23 wave 1 — the refuted-pin wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "59 (pp.13-77), 60",
+          "start": 59,
+          "end": 60
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "61, 62, 63",
+          "start": 61,
+          "end": 63
+        }
+      ],
+      "after": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "66 (pp.10-26), 67",
+          "start": 66,
+          "end": 67
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "68, 69, 70, 71 (pp.1-13)",
+          "start": 68,
+          "end": 71
+        }
+      ],
+      "partners": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "66 (pp.10-26), 67",
+          "start": 66,
+          "end": 67,
+          "common": [
+            66
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 34,
+      "episode_title": "Satan",
+      "episode_type": "canon",
+      "sentence": "66 (pp.10-26), 67",
+      "wait": "worded_entry",
+      "why": "66 (pp.10-26)",
+      "writer": "manual",
+      "start": 66,
+      "end": 67,
+      "notes": [],
+      "before": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "61, 62, 63",
+          "start": 61,
+          "end": 63
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "64, 65, 66 (pp.1-9, 27-32)",
+          "start": 64,
+          "end": 66
+        }
+      ],
+      "after": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "68, 69, 70, 71 (pp.1-13)",
+          "start": 68,
+          "end": 71
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "71 (pp.14-40), 72, 73 (pp.1-27)",
+          "start": 71,
+          "end": 73
+        }
+      ],
+      "partners": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "64, 65, 66 (pp.1-9, 27-32)",
+          "start": 64,
+          "end": 66,
+          "common": [
+            66
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 35,
+      "episode_title": "Light vs. Shadow",
+      "episode_type": "canon",
+      "sentence": "68, 69, 70, 71 (pp.1-13)",
+      "wait": "worded_entry",
+      "why": "71 (pp.1-13)",
+      "writer": "manual",
+      "start": 68,
+      "end": 71,
+      "notes": [],
+      "before": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "64, 65, 66 (pp.1-9, 27-32)",
+          "start": 64,
+          "end": 66
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "66 (pp.10-26), 67",
+          "start": 66,
+          "end": 67
+        }
+      ],
+      "after": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "71 (pp.14-40), 72, 73 (pp.1-27)",
+          "start": 71,
+          "end": 73
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "73 (pp.28-33), 74, 75, 76 (pp.1-7)",
+          "start": 73,
+          "end": 76
+        }
+      ],
+      "partners": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "71 (pp.14-40), 72, 73 (pp.1-27)",
+          "start": 71,
+          "end": 73,
+          "common": [
+            71
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 36,
+      "episode_title": "A Curse and a Prayer",
+      "episode_type": "canon",
+      "sentence": "71 (pp.14-40), 72, 73 (pp.1-27)",
+      "wait": "worded_entry",
+      "why": "71 (pp.14-40)",
+      "writer": "manual",
+      "start": 71,
+      "end": 73,
+      "notes": [],
+      "before": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "66 (pp.10-26), 67",
+          "start": 66,
+          "end": 67
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "68, 69, 70, 71 (pp.1-13)",
+          "start": 68,
+          "end": 71
+        }
+      ],
+      "after": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "73 (pp.28-33), 74, 75, 76 (pp.1-7)",
+          "start": 73,
+          "end": 76
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "76 (pp.8-46), 77",
+          "start": 76,
+          "end": 77
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "68, 69, 70, 71 (pp.1-13)",
+          "start": 68,
+          "end": 71,
+          "common": [
+            71
+          ]
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "73 (pp.28-33), 74, 75, 76 (pp.1-7)",
+          "start": 73,
+          "end": 76,
+          "common": [
+            73
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 37,
+      "episode_title": "The Torch Passed On",
+      "episode_type": "canon",
+      "sentence": "73 (pp.28-33), 74, 75, 76 (pp.1-7)",
+      "wait": "worded_entry",
+      "why": "73 (pp.28-33)",
+      "writer": "manual",
+      "start": 73,
+      "end": 76,
+      "notes": [],
+      "before": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "68, 69, 70, 71 (pp.1-13)",
+          "start": 68,
+          "end": 71
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "71 (pp.14-40), 72, 73 (pp.1-27)",
+          "start": 71,
+          "end": 73
+        }
+      ],
+      "after": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "76 (pp.8-46), 77",
+          "start": 76,
+          "end": 77
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "78, 79 (pp.1-14)",
+          "start": 78,
+          "end": 79
+        }
+      ],
+      "partners": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "71 (pp.14-40), 72, 73 (pp.1-27)",
+          "start": 71,
+          "end": 73,
+          "common": [
+            73
+          ]
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "76 (pp.8-46), 77",
+          "start": 76,
+          "end": 77,
+          "common": [
+            76
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 38,
+      "episode_title": "Progress",
+      "episode_type": "canon",
+      "sentence": "76 (pp.8-46), 77",
+      "wait": "worded_entry",
+      "why": "76 (pp.8-46)",
+      "writer": "manual",
+      "start": 76,
+      "end": 77,
+      "notes": [],
+      "before": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "71 (pp.14-40), 72, 73 (pp.1-27)",
+          "start": 71,
+          "end": 73
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "73 (pp.28-33), 74, 75, 76 (pp.1-7)",
+          "start": 73,
+          "end": 76
+        }
+      ],
+      "after": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "78, 79 (pp.1-14)",
+          "start": 78,
+          "end": 79
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "79 (pp.15-48), 80, 81",
+          "start": 79,
+          "end": 81
+        }
+      ],
+      "partners": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "73 (pp.28-33), 74, 75, 76 (pp.1-7)",
+          "start": 73,
+          "end": 76,
+          "common": [
+            76
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 39,
+      "episode_title": "The Sun God and the Rebellious Hero",
+      "episode_type": "canon",
+      "sentence": "78, 79 (pp.1-14)",
+      "wait": "worded_entry",
+      "why": "79 (pp.1-14)",
+      "writer": "manual",
+      "start": 78,
+      "end": 79,
+      "notes": [],
+      "before": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "73 (pp.28-33), 74, 75, 76 (pp.1-7)",
+          "start": 73,
+          "end": 76
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "76 (pp.8-46), 77",
+          "start": 76,
+          "end": 77
+        }
+      ],
+      "after": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "79 (pp.15-48), 80, 81",
+          "start": 79,
+          "end": 81
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "82, 83 (pp.1-28)",
+          "start": 82,
+          "end": 83
+        }
+      ],
+      "partners": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "79 (pp.15-48), 80, 81",
+          "start": 79,
+          "end": 81,
+          "common": [
+            79
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 40,
+      "episode_title": "Pride vs. Pride",
+      "episode_type": "canon",
+      "sentence": "79 (pp.15-48), 80, 81",
+      "wait": "worded_entry",
+      "why": "79 (pp.15-48)",
+      "writer": "manual",
+      "start": 79,
+      "end": 81,
+      "notes": [],
+      "before": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "76 (pp.8-46), 77",
+          "start": 76,
+          "end": 77
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "78, 79 (pp.1-14)",
+          "start": 78,
+          "end": 79
+        }
+      ],
+      "after": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "82, 83 (pp.1-28)",
+          "start": 82,
+          "end": 83
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 85
+        }
+      ],
+      "partners": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "78, 79 (pp.1-14)",
+          "start": 78,
+          "end": 79,
+          "common": [
+            79
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 41,
+      "episode_title": "Know Thyself",
+      "episode_type": "canon",
+      "sentence": "82, 83 (pp.1-28)",
+      "wait": "worded_entry",
+      "why": "83 (pp.1-28)",
+      "writer": "manual",
+      "start": 82,
+      "end": 83,
+      "notes": [],
+      "before": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "78, 79 (pp.1-14)",
+          "start": 78,
+          "end": 79
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "79 (pp.15-48), 80, 81",
+          "start": 79,
+          "end": 81
+        }
+      ],
+      "after": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 85
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "series_id": "komi-cant-communicate",
+  "title": "Komi Can’t Communicate",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "It's just, I wish I could speak",
+      "episode_type": "canon",
+      "sentence": "1-7, 12 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "12 (p.1-2)",
+      "writer": "manual",
+      "start": 1,
+      "end": 12,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-73 with gaps",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): S1 shuffles short chapters; never adapted: 15, 49, 61, 63, 74; 56/59-60/75-85 deferred to S2"
+        }
+      ],
+      "before": [],
+      "after": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "8-11, 12 (p.4-10), 13",
+          "start": 8,
+          "end": 13
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "14, 16-19",
+          "start": 14,
+          "end": 19
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "8-11, 12 (p.4-10), 13",
+          "start": 8,
+          "end": 13,
+          "common": [
+            12
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 2,
+      "episode_title": "It's just a childhood friend / I'm not a killer / It's just my first errand",
+      "episode_type": "canon",
+      "sentence": "8-11, 12 (p.4-10), 13",
+      "wait": "worded_entry",
+      "why": "12 (p.4-10)",
+      "writer": "manual",
+      "start": 8,
+      "end": 13,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-73 with gaps",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): S1 shuffles short chapters; never adapted: 15, 49, 61, 63, 74; 56/59-60/75-85 deferred to S2"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-7, 12 (p.1-2)",
+          "start": 1,
+          "end": 12
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "14, 16-19",
+          "start": 14,
+          "end": 19
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "20, 23-26",
+          "start": 20,
+          "end": 26
+        }
+      ],
+      "partners": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-7, 12 (p.1-2)",
+          "start": 1,
+          "end": 12,
+          "common": [
+            12
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 5,
+      "episode_title": "It's just my summer uniform / It's just a fitness test / It's just veggies. Garlic. Lots of lard. Soy sauce / It's just a blood pact.",
+      "episode_type": "canon",
+      "sentence": "27, 21-22, 28, 31-32, 30 (ED credits)",
+      "wait": "worded_entry",
+      "why": "30 (ED credits)",
+      "writer": "manual",
+      "start": 27,
+      "end": 30,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-73 with gaps",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): S1 shuffles short chapters; never adapted: 15, 49, 61, 63, 74; 56/59-60/75-85 deferred to S2"
+        }
+      ],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "14, 16-19",
+          "start": 14,
+          "end": 19
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "20, 23-26",
+          "start": 20,
+          "end": 26
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 37
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "38-40, 42, 41, 44, 47.5 (pool omake half)",
+          "start": 38,
+          "end": 44
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 7,
+      "episode_title": "It's just the pool / It's just shaved ice / It's just a library / It's just a park",
+      "episode_type": "canon",
+      "sentence": "38-40, 42, 41, 44, 47.5 (pool omake half)",
+      "wait": "worded_entry",
+      "why": "47.5 (pool omake half)",
+      "writer": "manual",
+      "start": 38,
+      "end": 44,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-73 with gaps",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): S1 shuffles short chapters; never adapted: 15, 49, 61, 63, 74; 56/59-60/75-85 deferred to S2"
+        }
+      ],
+      "before": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "27, 21-22, 28, 31-32, 30 (ED credits)",
+          "start": 27,
+          "end": 30
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 37
+        }
+      ],
+      "after": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "45-47, 50 (p.3-20)",
+          "start": 45,
+          "end": 50
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "51, 48, 43, 52-53",
+          "start": 51,
+          "end": 53
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 8,
+      "episode_title": "It's just Obon / It's just a festival / It's just the end of summer",
+      "episode_type": "canon",
+      "sentence": "45-47, 50 (p.3-20)",
+      "wait": "worded_entry",
+      "why": "50 (p.3-20)",
+      "writer": "manual",
+      "start": 45,
+      "end": 50,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-73 with gaps",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): S1 shuffles short chapters; never adapted: 15, 49, 61, 63, 74; 56/59-60/75-85 deferred to S2"
+        }
+      ],
+      "before": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 37
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "38-40, 42, 41, 44, 47.5 (pool omake half)",
+          "start": 38,
+          "end": 44
+        }
+      ],
+      "after": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "51, 48, 43, 52-53",
+          "start": 51,
+          "end": 53
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "54-55, 58, 57, 57.5 (ED credits)",
+          "start": 54,
+          "end": 57
+        }
+      ],
+      "partners": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "38-40, 42, 41, 44, 47.5 (pool omake half)",
+          "start": 38,
+          "end": 44,
+          "common": [
+            47
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 10,
+      "episode_title": "It's just sports day / It's just emotional pangs / It's just photo stickers",
+      "episode_type": "canon",
+      "sentence": "54-55, 58, 57, 57.5 (ED credits)",
+      "wait": "worded_entry",
+      "why": "57.5 (ED credits)",
+      "writer": "manual",
+      "start": 54,
+      "end": 57,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-73 with gaps",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): S1 shuffles short chapters; never adapted: 15, 49, 61, 63, 74; 56/59-60/75-85 deferred to S2"
+        }
+      ],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "45-47, 50 (p.3-20)",
+          "start": 45,
+          "end": 50
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "51, 48, 43, 52-53",
+          "start": 51,
+          "end": 53
+        }
+      ],
+      "after": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "62, 64-68",
+          "start": 62,
+          "end": 68
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 73
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 14,
+      "episode_title": "It's just a typhoon / It's just a fantasy / It's just a cat cafe / It's just the 'I love you' game",
+      "episode_type": "canon",
+      "sentence": "59-60, 75, 81, 83, 85.5 (p.2, post-credits)",
+      "wait": "worded_entry",
+      "why": "85.5 (p.2, post-credits)",
+      "writer": "manual",
+      "start": 59,
+      "end": 83,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "56, 59-60, 75-85",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): S2 openers = non-linear backfill (+omake 85.5) — never interpolate linearly"
+        }
+      ],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 73
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "78, 76, 79, 82",
+          "start": 78,
+          "end": 82
+        }
+      ],
+      "after": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 85
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 99
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 23,
+      "episode_title": "It's just tights./It's just an oni's metal club./It's just sweetness./It's just a fight",
+      "episode_type": "canon",
+      "sentence": "119-122, 124, 124.5, 128.5 (p.2)",
+      "wait": "worded_entry",
+      "why": "128.5 (p.2)",
+      "writer": "manual",
+      "start": 119,
+      "end": 124,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "114-129 with gaps",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): ch 115 deferred to ep 24; 123/125 skipped; omake 128.5 in ep 23"
+        }
+      ],
+      "before": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 113
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "114, 116-118",
+          "start": 114,
+          "end": 118
+        }
+      ],
+      "after": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 129
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

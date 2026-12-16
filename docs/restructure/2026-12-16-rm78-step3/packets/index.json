@@ -1,0 +1,1901 @@
+{
+  "series": 133,
+  "lists": 2056,
+  "by_reason": {
+    "worded_entry": 1611,
+    "uncountable_entry": 182,
+    "odd_number": 0,
+    "outside_start_end": 24,
+    "listed_twice": 1,
+    "shared_chapter": 233,
+    "neighbor_uncountable": 5
+  },
+  "every_series": [
+    {
+      "series_id": "a-certain-scientific-railgun",
+      "title": "A Certain Scientific Railgun",
+      "lists": 24,
+      "by_reason": {
+        "worded_entry": 23,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "ace-of-the-diamond-act-ii",
+      "title": "Ace of the Diamond act II",
+      "lists": 30,
+      "by_reason": {
+        "worded_entry": 29,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "ajin-demi-human",
+      "title": "AJIN: Demi-Human",
+      "lists": 11,
+      "by_reason": {
+        "worded_entry": 7,
+        "uncountable_entry": 2,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 2,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "arms-alchemy",
+      "title": "Arms Alchemy",
+      "lists": 4,
+      "by_reason": {
+        "worded_entry": 4,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "assassination-classroom",
+      "title": "Assassination Classroom",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "attack-on-titan",
+      "title": "Attack on Titan",
+      "lists": 14,
+      "by_reason": {
+        "worded_entry": 11,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 1,
+        "listed_twice": 0,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "ayakashi-triangle",
+      "title": "Ayakashi Triangle",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "beastars",
+      "title": "BEASTARS",
+      "lists": 34,
+      "by_reason": {
+        "worded_entry": 29,
+        "uncountable_entry": 2,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 3,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "beelzebub",
+      "title": "Beelzebub",
+      "lists": 3,
+      "by_reason": {
+        "worded_entry": 2,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "berserk",
+      "title": "Berserk",
+      "lists": 7,
+      "by_reason": {
+        "worded_entry": 4,
+        "uncountable_entry": 3,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "black-butler",
+      "title": "Black Butler",
+      "lists": 20,
+      "by_reason": {
+        "worded_entry": 18,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 2,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "black-clover",
+      "title": "Black Clover",
+      "lists": 7,
+      "by_reason": {
+        "worded_entry": 3,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 4,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "black-lagoon",
+      "title": "Black Lagoon",
+      "lists": 8,
+      "by_reason": {
+        "worded_entry": 4,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 3,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "blade-of-the-immortal-ona",
+      "title": "Blade of the Immortal (ONA)",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "bleach",
+      "title": "Bleach",
+      "lists": 38,
+      "by_reason": {
+        "worded_entry": 35,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 1,
+        "listed_twice": 0,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "bleach-thousand-year-blood-war",
+      "title": "BLEACH: Thousand-Year Blood War",
+      "lists": 11,
+      "by_reason": {
+        "worded_entry": 9,
+        "uncountable_entry": 2,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "blood-blockade-battlefront",
+      "title": "Blood Blockade Battlefront",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 0,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "blue-exorcist",
+      "title": "Blue Exorcist",
+      "lists": 7,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 2,
+        "listed_twice": 0,
+        "shared_chapter": 4,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "bobobo-bo-bo-bobo",
+      "title": "Bobobo-bo Bo-bobo",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "boruto-naruto-next-generations",
+      "title": "Boruto: Naruto Next Generations",
+      "lists": 8,
+      "by_reason": {
+        "worded_entry": 4,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 4,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "btooom",
+      "title": "BTOOOM!",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "cardcaptor-sakura",
+      "title": "Cardcaptor Sakura",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "cells-at-work",
+      "title": "Cells at Work!",
+      "lists": 2,
+      "by_reason": {
+        "worded_entry": 2,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "cells-at-work-code-black",
+      "title": "Cells at Work! CODE BLACK",
+      "lists": 4,
+      "by_reason": {
+        "worded_entry": 3,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "chrono-crusade",
+      "title": "Chrono Crusade",
+      "lists": 2,
+      "by_reason": {
+        "worded_entry": 2,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "claymore",
+      "title": "Claymore",
+      "lists": 14,
+      "by_reason": {
+        "worded_entry": 11,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 3,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "d-gray-man",
+      "title": "D.Gray-man",
+      "lists": 59,
+      "by_reason": {
+        "worded_entry": 58,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "dagashi-kashi",
+      "title": "Dagashi Kashi",
+      "lists": 5,
+      "by_reason": {
+        "worded_entry": 4,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 1,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "darwin-s-game",
+      "title": "Darwin's Game",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 0,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "detective-conan",
+      "title": "Detective Conan",
+      "lists": 8,
+      "by_reason": {
+        "worded_entry": 8,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "detective-school-q",
+      "title": "Detective School Q",
+      "lists": 2,
+      "by_reason": {
+        "worded_entry": 2,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "don-t-toy-with-me-miss-nagatoro",
+      "title": "DON'T TOY WITH ME, MISS NAGATORO",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 0,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "dragon-ball-z",
+      "title": "Dragon Ball Z",
+      "lists": 8,
+      "by_reason": {
+        "worded_entry": 4,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 4,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "dragon-ball-z-kai",
+      "title": "Dragon Ball Z Kai",
+      "lists": 147,
+      "by_reason": {
+        "worded_entry": 147,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "dragon-quest-the-adventure-of-dai",
+      "title": "Dragon Quest: The Adventure of Dai",
+      "lists": 90,
+      "by_reason": {
+        "worded_entry": 88,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 2,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "drifters",
+      "title": "DRIFTERS",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "edens-zero",
+      "title": "EDENS ZERO",
+      "lists": 33,
+      "by_reason": {
+        "worded_entry": 32,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "elfen-lied",
+      "title": "Elfen Lied",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 0,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "emma-a-victorian-romance",
+      "title": "Emma: A Victorian Romance",
+      "lists": 2,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "erased",
+      "title": "ERASED",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "eyeshield-21",
+      "title": "Eyeshield 21",
+      "lists": 20,
+      "by_reason": {
+        "worded_entry": 13,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 5,
+        "neighbor_uncountable": 1
+      }
+    },
+    {
+      "series_id": "fairy-tail",
+      "title": "Fairy Tail",
+      "lists": 6,
+      "by_reason": {
+        "worded_entry": 3,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 1,
+        "listed_twice": 0,
+        "shared_chapter": 2,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "fate-kaleid-liner-prisma-illya",
+      "title": "Fate/kaleid liner Prisma☆Illya",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 0,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "fire-force",
+      "title": "Fire Force",
+      "lists": 2,
+      "by_reason": {
+        "worded_entry": 2,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "fist-of-the-blue-sky-regenesis",
+      "title": "Fist of the Blue Sky: Regenesis",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 0,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "fist-of-the-north-star",
+      "title": "Fist of the North Star",
+      "lists": 67,
+      "by_reason": {
+        "worded_entry": 34,
+        "uncountable_entry": 27,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 6,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "food-wars",
+      "title": "Food Wars!",
+      "lists": 14,
+      "by_reason": {
+        "worded_entry": 11,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 2,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "gangsta",
+      "title": "GANGSTA.",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "gantz",
+      "title": "Gantz",
+      "lists": 21,
+      "by_reason": {
+        "worded_entry": 5,
+        "uncountable_entry": 16,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "ghost-in-the-shell-2026",
+      "title": "THE GHOST IN THE SHELL",
+      "lists": 9,
+      "by_reason": {
+        "worded_entry": 9,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "gintama",
+      "title": "Gintama",
+      "lists": 108,
+      "by_reason": {
+        "worded_entry": 105,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 2,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "golden-kamuy",
+      "title": "Golden Kamuy",
+      "lists": 37,
+      "by_reason": {
+        "worded_entry": 28,
+        "uncountable_entry": 2,
+        "odd_number": 0,
+        "outside_start_end": 1,
+        "listed_twice": 0,
+        "shared_chapter": 6,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "gto-great-teacher-onizuka",
+      "title": "GTO: Great Teacher Onizuka",
+      "lists": 4,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 2,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "hajime-no-ippo-the-fighting",
+      "title": "Hajime no Ippo: The Fighting!",
+      "lists": 25,
+      "by_reason": {
+        "worded_entry": 19,
+        "uncountable_entry": 4,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 2,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "hayate-the-combat-butler",
+      "title": "Hayate the Combat Butler",
+      "lists": 4,
+      "by_reason": {
+        "worded_entry": 2,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 2,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "heavens-lost-property",
+      "title": "Heaven's Lost Property",
+      "lists": 13,
+      "by_reason": {
+        "worded_entry": 12,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "hells-paradise",
+      "title": "Hell’s Paradise",
+      "lists": 2,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 1,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "hellsing",
+      "title": "Hellsing",
+      "lists": 4,
+      "by_reason": {
+        "worded_entry": 4,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "hunter-x-hunter",
+      "title": "Hunter x Hunter",
+      "lists": 59,
+      "by_reason": {
+        "worded_entry": 52,
+        "uncountable_entry": 5,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 2,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "hunter-x-hunter-2011",
+      "title": "Hunter x Hunter (2011)",
+      "lists": 4,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 1,
+        "listed_twice": 0,
+        "shared_chapter": 2,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "inuyasha",
+      "title": "InuYasha",
+      "lists": 7,
+      "by_reason": {
+        "worded_entry": 2,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 3,
+        "listed_twice": 0,
+        "shared_chapter": 2,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "jujutsu-kaisen",
+      "title": "JUJUTSU KAISEN",
+      "lists": 12,
+      "by_reason": {
+        "worded_entry": 8,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 1,
+        "listed_twice": 0,
+        "shared_chapter": 3,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "kamisama-kiss",
+      "title": "Kamisama Kiss",
+      "lists": 28,
+      "by_reason": {
+        "worded_entry": 17,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 10,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "kenichi-the-mightiest-disciple",
+      "title": "Kenichi: The Mightiest Disciple",
+      "lists": 10,
+      "by_reason": {
+        "worded_entry": 10,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "killing-bites",
+      "title": "Killing Bites",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 0,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "kimi-ni-todoke-from-me-to-you",
+      "title": "Kimi ni Todoke: From Me to You",
+      "lists": 5,
+      "by_reason": {
+        "worded_entry": 3,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 2,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "kingdom",
+      "title": "Kingdom",
+      "lists": 110,
+      "by_reason": {
+        "worded_entry": 98,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 1,
+        "listed_twice": 0,
+        "shared_chapter": 11,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "kinnikuman",
+      "title": "Kinnikuman",
+      "lists": 15,
+      "by_reason": {
+        "worded_entry": 11,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 4,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "komi-cant-communicate",
+      "title": "Komi Can’t Communicate",
+      "lists": 8,
+      "by_reason": {
+        "worded_entry": 8,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "made-in-abyss",
+      "title": "Made in Abyss",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "magic-knight-rayearth",
+      "title": "Magic Knight Rayearth",
+      "lists": 3,
+      "by_reason": {
+        "worded_entry": 2,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "masamune-kun-s-revenge",
+      "title": "Masamune-kun's Revenge",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "mashle-magic-and-muscles",
+      "title": "MASHLE: MAGIC AND MUSCLES",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 0,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "mf-ghost",
+      "title": "MF GHOST",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "miss-kobayashis-dragon-maid",
+      "title": "Miss Kobayashi's Dragon Maid",
+      "lists": 5,
+      "by_reason": {
+        "worded_entry": 2,
+        "uncountable_entry": 2,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "my-hero-academia",
+      "title": "My Hero Academia",
+      "lists": 78,
+      "by_reason": {
+        "worded_entry": 66,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 12,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "naruto-shippuden",
+      "title": "Naruto: Shippuden",
+      "lists": 98,
+      "by_reason": {
+        "worded_entry": 67,
+        "uncountable_entry": 11,
+        "odd_number": 0,
+        "outside_start_end": 2,
+        "listed_twice": 0,
+        "shared_chapter": 18,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "nisekoi",
+      "title": "Nisekoi",
+      "lists": 3,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 2,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "noragami",
+      "title": "Noragami",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "one-piece",
+      "title": "ONE PIECE",
+      "lists": 22,
+      "by_reason": {
+        "worded_entry": 14,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 1,
+        "listed_twice": 0,
+        "shared_chapter": 7,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "one-piece-log-fish-man-island-saga",
+      "title": "One Piece Log: Fish-Man Island Saga",
+      "lists": 21,
+      "by_reason": {
+        "worded_entry": 21,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "orange",
+      "title": "Orange",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "orient",
+      "title": "ORIENT",
+      "lists": 2,
+      "by_reason": {
+        "worded_entry": 2,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "oshi-no-ko",
+      "title": "OSHI NO KO",
+      "lists": 14,
+      "by_reason": {
+        "worded_entry": 13,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "ouran-high-school-host-club",
+      "title": "Ouran High School Host Club",
+      "lists": 2,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "platinum-end",
+      "title": "Platinum End",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "project-arms",
+      "title": "Project ARMS",
+      "lists": 7,
+      "by_reason": {
+        "worded_entry": 3,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 4,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "ranking-of-kings",
+      "title": "Ranking of Kings",
+      "lists": 8,
+      "by_reason": {
+        "worded_entry": 2,
+        "uncountable_entry": 6,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "ranking-of-kings-the-treasure-chest-of-courage",
+      "title": "Ranking of Kings: The Treasure Chest of Courage",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "ranma-1-2",
+      "title": "Ranma ½",
+      "lists": 6,
+      "by_reason": {
+        "worded_entry": 6,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "rave-master",
+      "title": "Rave Master",
+      "lists": 23,
+      "by_reason": {
+        "worded_entry": 22,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "reborn",
+      "title": "REBORN!",
+      "lists": 35,
+      "by_reason": {
+        "worded_entry": 18,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 17,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "record-of-ragnarok",
+      "title": "Record of Ragnarok",
+      "lists": 28,
+      "by_reason": {
+        "worded_entry": 27,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "relife",
+      "title": "ReLIFE",
+      "lists": 4,
+      "by_reason": {
+        "worded_entry": 3,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "rent-a-girlfriend",
+      "title": "Rent-a-Girlfriend",
+      "lists": 8,
+      "by_reason": {
+        "worded_entry": 8,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "rosario-vampire",
+      "title": "Rosario + Vampire",
+      "lists": 4,
+      "by_reason": {
+        "worded_entry": 2,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "rurouni-kenshin",
+      "title": "Rurouni Kenshin",
+      "lists": 12,
+      "by_reason": {
+        "worded_entry": 11,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "rurouni-kenshin-2023",
+      "title": "Rurouni Kenshin (2023)",
+      "lists": 12,
+      "by_reason": {
+        "worded_entry": 9,
+        "uncountable_entry": 3,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "sailor-moon",
+      "title": "Sailor Moon",
+      "lists": 35,
+      "by_reason": {
+        "worded_entry": 29,
+        "uncountable_entry": 6,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "sailor-moon-crystal",
+      "title": "Pretty Guardian Sailor Moon Crystal: Seasons 1-2",
+      "lists": 2,
+      "by_reason": {
+        "worded_entry": 2,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "saint-seiya-knights-of-the-zodiac",
+      "title": "Saint Seiya: Knights of the Zodiac",
+      "lists": 23,
+      "by_reason": {
+        "worded_entry": 17,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 4,
+        "listed_twice": 0,
+        "shared_chapter": 2,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "shadows-house",
+      "title": "SHADOWS HOUSE",
+      "lists": 15,
+      "by_reason": {
+        "worded_entry": 9,
+        "uncountable_entry": 5,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "shugo-chara",
+      "title": "Shugo Chara!",
+      "lists": 10,
+      "by_reason": {
+        "worded_entry": 4,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 6,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "sket-dance",
+      "title": "SKET Dance",
+      "lists": 15,
+      "by_reason": {
+        "worded_entry": 11,
+        "uncountable_entry": 3,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "skip-beat",
+      "title": "Skip Beat!",
+      "lists": 5,
+      "by_reason": {
+        "worded_entry": 2,
+        "uncountable_entry": 2,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "soul-eater",
+      "title": "Soul Eater",
+      "lists": 3,
+      "by_reason": {
+        "worded_entry": 2,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "soul-eater-not",
+      "title": "Soul Eater Not!",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "summer-time-rendering",
+      "title": "Summer Time Rendering",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 0,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "the-ancient-magus-bride",
+      "title": "The Ancient Magus' Bride",
+      "lists": 23,
+      "by_reason": {
+        "worded_entry": 22,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "the-heroic-legend-of-arslan",
+      "title": "The Heroic Legend of Arslan",
+      "lists": 2,
+      "by_reason": {
+        "worded_entry": 2,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "the-prince-of-tennis-national-tournament",
+      "title": "Tennis no Ouji-sama: Zenkoku Taikai-hen",
+      "lists": 12,
+      "by_reason": {
+        "worded_entry": 6,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 6,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "the-promised-neverland",
+      "title": "The Promised Neverland",
+      "lists": 2,
+      "by_reason": {
+        "worded_entry": 2,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "the-seven-deadly-sins",
+      "title": "The Seven Deadly Sins",
+      "lists": 8,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 2,
+        "odd_number": 0,
+        "outside_start_end": 2,
+        "listed_twice": 0,
+        "shared_chapter": 3,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "the-seven-deadly-sins-four-knights-of-the-apocalypse",
+      "title": "The Seven Deadly Sins: Four Knights of the Apocalypse",
+      "lists": 18,
+      "by_reason": {
+        "worded_entry": 18,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "to-love-ru",
+      "title": "To Love Ru",
+      "lists": 13,
+      "by_reason": {
+        "worded_entry": 3,
+        "uncountable_entry": 6,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 4
+      }
+    },
+    {
+      "series_id": "to-love-ru-darkness",
+      "title": "To Love Ru Darkness",
+      "lists": 16,
+      "by_reason": {
+        "worded_entry": 11,
+        "uncountable_entry": 4,
+        "odd_number": 0,
+        "outside_start_end": 1,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "to-the-abandoned-sacred-beasts",
+      "title": "To the Abandoned Sacred Beasts",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "to-your-eternity",
+      "title": "To Your Eternity",
+      "lists": 3,
+      "by_reason": {
+        "worded_entry": 2,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "tokyo-ghoul-re",
+      "title": "Tokyo Ghoul:re",
+      "lists": 6,
+      "by_reason": {
+        "worded_entry": 5,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "tokyo-mew-mew",
+      "title": "Tokyo Mew Mew",
+      "lists": 14,
+      "by_reason": {
+        "worded_entry": 10,
+        "uncountable_entry": 2,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 2,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "tokyo-revengers",
+      "title": "Tokyo Revengers",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 0,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "toriko",
+      "title": "Toriko",
+      "lists": 41,
+      "by_reason": {
+        "worded_entry": 5,
+        "uncountable_entry": 21,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 15,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "trigun",
+      "title": "Trigun",
+      "lists": 6,
+      "by_reason": {
+        "worded_entry": 4,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "tsugumomo",
+      "title": "Tsugumomo",
+      "lists": 2,
+      "by_reason": {
+        "worded_entry": 1,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "uq-holder",
+      "title": "UQ Holder!",
+      "lists": 1,
+      "by_reason": {
+        "worded_entry": 0,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "vampire-knight",
+      "title": "Vampire Knight",
+      "lists": 13,
+      "by_reason": {
+        "worded_entry": 8,
+        "uncountable_entry": 4,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "we-never-learn-bokuben",
+      "title": "We Never Learn: BOKUBEN",
+      "lists": 3,
+      "by_reason": {
+        "worded_entry": 2,
+        "uncountable_entry": 1,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "welcome-to-demon-school-iruma-kun",
+      "title": "Welcome to Demon School! Iruma-kun",
+      "lists": 22,
+      "by_reason": {
+        "worded_entry": 12,
+        "uncountable_entry": 2,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 8,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "world-trigger",
+      "title": "World Trigger",
+      "lists": 25,
+      "by_reason": {
+        "worded_entry": 23,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 1,
+        "shared_chapter": 1,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "x",
+      "title": "X (TV)",
+      "lists": 2,
+      "by_reason": {
+        "worded_entry": 2,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 0,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "yowamushi-pedal",
+      "title": "Yowamushi Pedal",
+      "lists": 27,
+      "by_reason": {
+        "worded_entry": 22,
+        "uncountable_entry": 2,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 3,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "yu-yu-hakusho-ghostfiles",
+      "title": "Yu Yu Hakusho: Ghostfiles",
+      "lists": 55,
+      "by_reason": {
+        "worded_entry": 45,
+        "uncountable_entry": 8,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 2,
+        "neighbor_uncountable": 0
+      }
+    },
+    {
+      "series_id": "zatch-bell",
+      "title": "Zatch Bell!",
+      "lists": 15,
+      "by_reason": {
+        "worded_entry": 7,
+        "uncountable_entry": 0,
+        "odd_number": 0,
+        "outside_start_end": 0,
+        "listed_twice": 0,
+        "shared_chapter": 8,
+        "neighbor_uncountable": 0
+      }
+    }
+  ],
+  "left_out_work_not_stored": [
+    {
+      "series_id": "re-zero-starting-life-in-another-world",
+      "lists": 79
+    },
+    {
+      "series_id": "that-time-i-got-reincarnated-as-a-slime",
+      "lists": 90
+    },
+    {
+      "series_id": "the-apothecary-diaries",
+      "lists": 48
+    }
+  ],
+  "left_out_unknown_writer": 0,
+  "left_out_plain": {
+    "worded_entry": 0,
+    "uncountable_entry": 0,
+    "odd_number": 0,
+    "outside_start_end": 274,
+    "listed_twice": 2,
+    "shared_chapter": 262,
+    "neighbor_uncountable": 65
+  }
+}

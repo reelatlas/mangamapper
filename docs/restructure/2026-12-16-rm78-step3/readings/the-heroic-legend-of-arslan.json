@@ -1,0 +1,85 @@
+{
+ "series_id": "the-heroic-legend-of-arslan",
+ "lists": [
+  {
+   "episode": 10,
+   "sentence": "20 (Kashan arrival, tail), 21-23",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 20,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "Kashan arrival, tail",
+     "read_from": "20 (Kashan arrival, tail"
+    },
+    {
+     "chapter": 21,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "21-23"
+    },
+    {
+     "chapter": 22,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "21-23"
+    },
+    {
+     "chapter": 23,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "21-23"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 20 lies before the stored START 21."
+  },
+  {
+   "episode": 25,
+   "sentence": "71 (part)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 71,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "part",
+     "read_from": "71 (part"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  }
+ ]
+}

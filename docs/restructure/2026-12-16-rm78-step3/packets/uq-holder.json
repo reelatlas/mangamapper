@@ -1,0 +1,34 @@
+{
+  "series_id": "uq-holder",
+  "title": "UQ Holder!",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 12,
+      "episode_title": "Adeat! Everlasting Love!",
+      "episode_type": "canon",
+      "sentence": "132-134; + ch 96 relocated as the closing scene",
+      "wait": "uncountable_entry",
+      "why": "+ ch 96 relocated as the closing scene (no chapter span)",
+      "writer": "manual",
+      "start": 132,
+      "end": 134,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "133-134",
+          "note": "The phantasmagoria in which Negi's former students confront him is in the source, but the anime enlarges it into a full Negima! class-3-A set piece (every 3-A girl gets a line/attack) and drops Albireo Imma from the fight. An expansion of a source beat, not a separate original plot — the episode's job is still ch 132-134, so the row stays canon under T28. [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "96",
+          "note": "The finale's closing scene is manga ch 96 'Touta's Shout' (vol 9, immediately after the Dana arc): Touta's proposal to Yukihime and her rejection. First-time pages (no other episode carries ch 96 — ep 9 took 95/98/100/110), but ~38 chapters behind the frontier, so they are chapters_adapted + `rearranged`, not the END (A4) and not the START (A12). AstroNerdBoy names the insertion explicitly ('the anime brings in the Touta confession to Eva (as Yukihime) from after the Dana arc and inserts it'); the ja-language episode recap describes the same beat (プロポーズ → だが断る). [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

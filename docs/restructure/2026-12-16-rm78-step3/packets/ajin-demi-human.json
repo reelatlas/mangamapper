@@ -1,0 +1,667 @@
+{
+  "series_id": "ajin-demi-human",
+  "title": "AJIN: Demi-Human",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "What's that stuff have to do with us?",
+      "episode_type": "canon",
+      "sentence": "1 (minus torture panels)",
+      "wait": "worded_entry",
+      "why": "1 (minus torture panels)",
+      "writer": "manual",
+      "start": 1,
+      "end": 1,
+      "notes": [],
+      "before": [],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3, 4 (most) + minor ch-5 pulls",
+          "start": 3,
+          "end": 4
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "6 (final scenes), 7, 8 (one scene), 9",
+          "start": 7,
+          "end": 9
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 3,
+      "episode_title": "Maybe this is the end?",
+      "episode_type": "canon",
+      "sentence": "3, 4 (most) + minor ch-5 pulls",
+      "wait": "uncountable_entry",
+      "why": "4 (most) + minor ch-5 pulls (no chapter span)",
+      "writer": "manual",
+      "start": 3,
+      "end": 4,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1 (minus torture panels)",
+          "start": 1,
+          "end": 1
+        }
+      ],
+      "after": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "6 (final scenes), 7, 8 (one scene), 9",
+          "start": 7,
+          "end": 9
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "10-12 + partial 14 pulled forward",
+          "start": 10,
+          "end": 12
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 5,
+      "episode_title": "But when it comes down to it, you still want them to help you... You're the worst kind of trash...",
+      "episode_type": "canon",
+      "sentence": "6 (final scenes), 7, 8 (one scene), 9",
+      "wait": "worded_entry",
+      "why": "6 (final scenes)",
+      "writer": "manual",
+      "start": 7,
+      "end": 9,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1 (minus torture panels)",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3, 4 (most) + minor ch-5 pulls",
+          "start": 3,
+          "end": 4
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "10-12 + partial 14 pulled forward",
+          "start": 10,
+          "end": 12
+        },
+        {
+          "episode": 12,
+          "episode_type": "mixed",
+          "sentence": "20-21, 22 (opening beat, grafted)",
+          "start": 20,
+          "end": 21
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 6,
+      "episode_title": "I'm gonna kill you too",
+      "episode_type": "canon",
+      "sentence": "10-12 + partial 14 pulled forward",
+      "wait": "uncountable_entry",
+      "why": "10-12 + partial 14 pulled forward (no chapter span)",
+      "writer": "manual",
+      "start": 10,
+      "end": 12,
+      "notes": [],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3, 4 (most) + minor ch-5 pulls",
+          "start": 3,
+          "end": 4
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "6 (final scenes), 7, 8 (one scene), 9",
+          "start": 7,
+          "end": 9
+        }
+      ],
+      "after": [
+        {
+          "episode": 12,
+          "episode_type": "mixed",
+          "sentence": "20-21, 22 (opening beat, grafted)",
+          "start": 20,
+          "end": 21
+        },
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "22, 22.5 (escape heavily altered), 23 (opening beat: the second-wave video)",
+          "start": 22,
+          "end": 22.5
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 12,
+      "episode_title": "Whew, I'm beat",
+      "episode_type": "mixed",
+      "sentence": "20-21, 22 (opening beat, grafted)",
+      "wait": "worded_entry",
+      "why": "22 (opening beat, grafted)",
+      "writer": "manual",
+      "start": 20,
+      "end": 21,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "22 (opening beat)",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): narrowed from '22-24 + later-manga material': ep 12's only manga graft is ch 22's opening beat (Kita recognizing Kei via the news; Kita's bankruptcy motivation also pulled forward from its later manga reveal). The village-arc 22-24 compression belongs to ep 13; the early Ko Nakano scenes in eps 10-12 (captivity, mini-TV) are anime-original, not adapted chapters - manga Nakano is still a stranger watching the news in ch 20 and only joins Kei around chs 22.5-23"
+        }
+      ],
+      "before": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "6 (final scenes), 7, 8 (one scene), 9",
+          "start": 7,
+          "end": 9
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "10-12 + partial 14 pulled forward",
+          "start": 10,
+          "end": 12
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "22, 22.5 (escape heavily altered), 23 (opening beat: the second-wave video)",
+          "start": 22,
+          "end": 22.5
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "23, 24",
+          "start": 23,
+          "end": 24
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "22, 22.5 (escape heavily altered), 23 (opening beat: the second-wave video)",
+          "start": 22,
+          "end": 22.5,
+          "common": [
+            22
+          ]
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "25 (+ Sakurai's airliner assassination: ch 23's off-page kill dramatised with ch 19-20's hijack material)",
+          "start": 25,
+          "end": 25,
+          "common": [
+            20
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 13,
+      "episode_title": "Sato, it's all your fault!",
+      "episode_type": "mixed",
+      "sentence": "22, 22.5 (escape heavily altered), 23 (opening beat: the second-wave video)",
+      "wait": "worded_entry",
+      "why": "22.5 (escape heavily altered)",
+      "writer": "manual",
+      "start": 22,
+      "end": 22.5,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "22-24 + later-manga material",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): village arc compressed into S1 end; Kō Nakano introduced early"
+        }
+      ],
+      "before": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "10-12 + partial 14 pulled forward",
+          "start": 10,
+          "end": 12
+        },
+        {
+          "episode": 12,
+          "episode_type": "mixed",
+          "sentence": "20-21, 22 (opening beat, grafted)",
+          "start": 20,
+          "end": 21
+        }
+      ],
+      "after": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "23, 24",
+          "start": 23,
+          "end": 24
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "25 (+ Sakurai's airliner assassination: ch 23's off-page kill dramatised with ch 19-20's hijack material)",
+          "start": 25,
+          "end": 25
+        }
+      ],
+      "partners": [
+        {
+          "episode": 12,
+          "episode_type": "mixed",
+          "sentence": "20-21, 22 (opening beat, grafted)",
+          "start": 20,
+          "end": 21,
+          "common": [
+            22
+          ]
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "23, 24",
+          "start": 23,
+          "end": 24,
+          "common": [
+            23
+          ]
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "25 (+ Sakurai's airliner assassination: ch 23's off-page kill dramatised with ch 19-20's hijack material)",
+          "start": 25,
+          "end": 25,
+          "common": [
+            23
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 14,
+      "episode_title": "I'm getting sick of this",
+      "episode_type": "canon",
+      "sentence": "23, 24",
+      "wait": "shared_chapter",
+      "why": "23, also ep 13",
+      "writer": "manual",
+      "start": 23,
+      "end": 24,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": null,
+          "note": "Season-wide, systematic divergence inside otherwise adapted episodes. The single biggest change is a renaming rather than a replacement: ja.wikipedia's plot summary states that the second-wave ambush target is 'フォージ安全の甲斐と李' in the manga and '武蔵重工の橋口' in the anime, and Kai and Li are written off in a news report at ep 17 (原作 9巻41話). Other systematic changes, all sourced from ja.wikipedia's per-character 原作/アニメ版 tables: the hit list carries 15 numbered names killed in order instead of 11 unnumbered ones (5巻23話); Tosaki is removed from the list; Wakai's death (7巻29話) is moved forward to ep 14 and Kishi's (5巻24話) to ep 16; the Health Minister is killed at ep 20 where the manga's ryotei ambush leaves him alive; the Anti-Ajin Special Force is legalised and deployed at eps 20-22 where the manga withholds it until the final wave ; Tosaki's fiancee Ai never dies (manga 10巻45話); Sato acquires 10+ extra anime-original Ajin followers (第2期21話)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "mixed",
+          "sentence": "20-21, 22 (opening beat, grafted)",
+          "start": 20,
+          "end": 21
+        },
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "22, 22.5 (escape heavily altered), 23 (opening beat: the second-wave video)",
+          "start": 22,
+          "end": 22.5
+        }
+      ],
+      "after": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "25 (+ Sakurai's airliner assassination: ch 23's off-page kill dramatised with ch 19-20's hijack material)",
+          "start": 25,
+          "end": 25
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "26, 28 (opening scene only, pulled forward)",
+          "start": 26,
+          "end": 26
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "22, 22.5 (escape heavily altered), 23 (opening beat: the second-wave video)",
+          "start": 22,
+          "end": 22.5,
+          "common": [
+            23
+          ]
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "25 (+ Sakurai's airliner assassination: ch 23's off-page kill dramatised with ch 19-20's hijack material)",
+          "start": 25,
+          "end": 25,
+          "common": [
+            23
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 15,
+      "episode_title": "I'm surrounded by idiots",
+      "episode_type": "canon",
+      "sentence": "25 (+ Sakurai's airliner assassination: ch 23's off-page kill dramatised with ch 19-20's hijack material)",
+      "wait": "worded_entry",
+      "why": "25 (+ Sakurai's airliner assassination: ch 23's off-page kill dramatised with ch 19-20's hijack material)",
+      "writer": "manual",
+      "start": 25,
+      "end": 25,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": null,
+          "note": "Season-wide, systematic divergence inside otherwise adapted episodes. The single biggest change is a renaming rather than a replacement: ja.wikipedia's plot summary states that the second-wave ambush target is 'フォージ安全の甲斐と李' in the manga and '武蔵重工の橋口' in the anime, and Kai and Li are written off in a news report at ep 17 (原作 9巻41話). Other systematic changes, all sourced from ja.wikipedia's per-character 原作/アニメ版 tables: the hit list carries 15 numbered names killed in order instead of 11 unnumbered ones (5巻23話); Tosaki is removed from the list; Wakai's death (7巻29話) is moved forward to ep 14 and Kishi's (5巻24話) to ep 16; the Health Minister is killed at ep 20 where the manga's ryotei ambush leaves him alive; the Anti-Ajin Special Force is legalised and deployed at eps 20-22 where the manga withholds it until the final wave ; Tosaki's fiancee Ai never dies (manga 10巻45話); Sato acquires 10+ extra anime-original Ajin followers (第2期21話)."
+        },
+        {
+          "kind": "graft",
+          "chapters": "23 (Kazuo Sakurai)",
+          "note": "The airliner assassination re-uses manga material the anime had skipped: ja.wikipedia's 桜井和夫 entry notes that the method of smuggling the weapon aboard and the cabin conversation 'は、原作の第1ウェーブのグラント製薬への旅客機墜落テロの時と一部同じ描写がされている' — i.e. the manga's first-wave airliner attack on Grant Pharmaceutical (ch 19-20), which S1 ep 11 had replaced with a collapsing building (ja.wikipedia plot footnote, 第1期11話). AllYourAnime independently: 'aspects of his terrorist activity have been adapted from earlier chapters of the manga, specifically the plane terrorist attack that the show replaced with the bombing in the 1st season.'"
+        }
+      ],
+      "before": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "22, 22.5 (escape heavily altered), 23 (opening beat: the second-wave video)",
+          "start": 22,
+          "end": 22.5
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "23, 24",
+          "start": 23,
+          "end": 24
+        }
+      ],
+      "after": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "26, 28 (opening scene only, pulled forward)",
+          "start": 26,
+          "end": 26
+        },
+        {
+          "episode": 17,
+          "episode_type": "mixed",
+          "sentence": "28",
+          "start": 28,
+          "end": 28
+        }
+      ],
+      "partners": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "23, 24",
+          "start": 23,
+          "end": 24,
+          "common": [
+            23
+          ]
+        },
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "22, 22.5 (escape heavily altered), 23 (opening beat: the second-wave video)",
+          "start": 22,
+          "end": 22.5,
+          "common": [
+            23
+          ]
+        },
+        {
+          "episode": 12,
+          "episode_type": "mixed",
+          "sentence": "20-21, 22 (opening beat, grafted)",
+          "start": 20,
+          "end": 21,
+          "common": [
+            20
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "But I'm always scared",
+      "episode_type": "canon",
+      "sentence": "26, 28 (opening scene only, pulled forward)",
+      "wait": "worded_entry",
+      "why": "28 (opening scene only, pulled forward)",
+      "writer": "manual",
+      "start": 26,
+      "end": 26,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": null,
+          "note": "Season-wide, systematic divergence inside otherwise adapted episodes. The single biggest change is a renaming rather than a replacement: ja.wikipedia's plot summary states that the second-wave ambush target is 'フォージ安全の甲斐と李' in the manga and '武蔵重工の橋口' in the anime, and Kai and Li are written off in a news report at ep 17 (原作 9巻41話). Other systematic changes, all sourced from ja.wikipedia's per-character 原作/アニメ版 tables: the hit list carries 15 numbered names killed in order instead of 11 unnumbered ones (5巻23話); Tosaki is removed from the list; Wakai's death (7巻29話) is moved forward to ep 14 and Kishi's (5巻24話) to ep 16; the Health Minister is killed at ep 20 where the manga's ryotei ambush leaves him alive; the Anti-Ajin Special Force is legalised and deployed at eps 20-22 where the manga withholds it until the final wave ; Tosaki's fiancee Ai never dies (manga 10巻45話); Sato acquires 10+ extra anime-original Ajin followers (第2期21話)."
+        },
+        {
+          "kind": "graft",
+          "chapters": "28 (opening scene, pulled forward)",
+          "note": "research-tier batch 19 wave 1 (2026-08-26, verified R24, Sean ruled): Ep 16 closes by pulling ch 28's opening scene forward (Kaito meeting his new cellmate) — the same graft shape as the ep-12 ruling."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "28 before 27/27.5",
+          "note": "The anime adapts ch 28 (Kotobuki and Kaito in juvenile hall) BEFORE ch 27/27.5 (Shimomura's origin): ep 16 pulls ch 28's opening forward, ep 17 adapts ch 28's body, and only ep 19 doubles back for ch 27/27.5. AllYourAnime states it twice — 'the anime skips a couple flashback chapters for Shimomura' (ep 16 article) and 'this means the anime jumps over chapters 27 and 27.5. Instead we open with content from Chapter 28' (ep 17 article), then 'it does utilize a few chapters that were initially skipped over' (ep 19 article). Ordering matters for anchors: the covered set across eps 16-19 is 26, 28, 27, 27.5, not a monotone run."
+        }
+      ],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "23, 24",
+          "start": 23,
+          "end": 24
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "25 (+ Sakurai's airliner assassination: ch 23's off-page kill dramatised with ch 19-20's hijack material)",
+          "start": 25,
+          "end": 25
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "mixed",
+          "sentence": "28",
+          "start": 28,
+          "end": 28
+        },
+        {
+          "episode": 19,
+          "episode_type": "mixed",
+          "sentence": "27 (hospital opening scene only), 27.5 (abridged)",
+          "start": 27,
+          "end": 27.5
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "mixed",
+          "sentence": "28",
+          "start": 28,
+          "end": 28,
+          "common": [
+            28
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "They make me sick",
+      "episode_type": "mixed",
+      "sentence": "28",
+      "wait": "shared_chapter",
+      "why": "28, also ep 16",
+      "writer": "manual",
+      "start": 28,
+      "end": 28,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": null,
+          "note": "Season-wide, systematic divergence inside otherwise adapted episodes. The single biggest change is a renaming rather than a replacement: ja.wikipedia's plot summary states that the second-wave ambush target is 'フォージ安全の甲斐と李' in the manga and '武蔵重工の橋口' in the anime, and Kai and Li are written off in a news report at ep 17 (原作 9巻41話). Other systematic changes, all sourced from ja.wikipedia's per-character 原作/アニメ版 tables: the hit list carries 15 numbered names killed in order instead of 11 unnumbered ones (5巻23話); Tosaki is removed from the list; Wakai's death (7巻29話) is moved forward to ep 14 and Kishi's (5巻24話) to ep 16; the Health Minister is killed at ep 20 where the manga's ryotei ambush leaves him alive; the Anti-Ajin Special Force is legalised and deployed at eps 20-22 where the manga withholds it until the final wave ; Tosaki's fiancee Ai never dies (manga 10巻45話); Sato acquires 10+ extra anime-original Ajin followers (第2期21話)."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "28 before 27/27.5",
+          "note": "The anime adapts ch 28 (Kotobuki and Kaito in juvenile hall) BEFORE ch 27/27.5 (Shimomura's origin): ep 16 pulls ch 28's opening forward, ep 17 adapts ch 28's body, and only ep 19 doubles back for ch 27/27.5. AllYourAnime states it twice — 'the anime skips a couple flashback chapters for Shimomura' (ep 16 article) and 'this means the anime jumps over chapters 27 and 27.5. Instead we open with content from Chapter 28' (ep 17 article), then 'it does utilize a few chapters that were initially skipped over' (ep 19 article). Ordering matters for anchors: the covered set across eps 16-19 is 26, 28, 27, 27.5, not a monotone run."
+        }
+      ],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "25 (+ Sakurai's airliner assassination: ch 23's off-page kill dramatised with ch 19-20's hijack material)",
+          "start": 25,
+          "end": 25
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "26, 28 (opening scene only, pulled forward)",
+          "start": 26,
+          "end": 26
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "mixed",
+          "sentence": "27 (hospital opening scene only), 27.5 (abridged)",
+          "start": 27,
+          "end": 27.5
+        }
+      ],
+      "partners": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "26, 28 (opening scene only, pulled forward)",
+          "start": 26,
+          "end": 26,
+          "common": [
+            28
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 19,
+      "episode_title": "Must be tough being a lapdog",
+      "episode_type": "mixed",
+      "sentence": "27 (hospital opening scene only), 27.5 (abridged)",
+      "wait": "worded_entry",
+      "why": "27 (hospital opening scene only)",
+      "writer": "manual",
+      "start": 27,
+      "end": 27.5,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "27, 27.5",
+          "note": "Ch 27/27.5 are severely truncated. ja.wikipedia's 下村泉 アニメ版 note enumerates the cuts and changes: '彼女の過去のエピソードは大幅に省略・変更されている。変更点は戸崎と初めて会った時に亜人の存在を知らないこと、実父は彼女が15歳の時に事故死したこと。省略されたのはバイト先・家庭内・学校での出来事や自殺未遂、義父の強姦未遂など'. AllYourAnime lists the same omissions (the convenience-store job, the drained bank account, the cheating boyfriend, the graveyard scene replaced with an apartment visit)."
+        },
+        {
+          "kind": "divergence",
+          "chapters": null,
+          "note": "Season-wide, systematic divergence inside otherwise adapted episodes. The single biggest change is a renaming rather than a replacement: ja.wikipedia's plot summary states that the second-wave ambush target is 'フォージ安全の甲斐と李' in the manga and '武蔵重工の橋口' in the anime, and Kai and Li are written off in a news report at ep 17 (原作 9巻41話). Other systematic changes, all sourced from ja.wikipedia's per-character 原作/アニメ版 tables: the hit list carries 15 numbered names killed in order instead of 11 unnumbered ones (5巻23話); Tosaki is removed from the list; Wakai's death (7巻29話) is moved forward to ep 14 and Kishi's (5巻24話) to ep 16; the Health Minister is killed at ep 20 where the manga's ryotei ambush leaves him alive; the Anti-Ajin Special Force is legalised and deployed at eps 20-22 where the manga withholds it until the final wave ; Tosaki's fiancee Ai never dies (manga 10巻45話); Sato acquires 10+ extra anime-original Ajin followers (第2期21話)."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "28 before 27/27.5",
+          "note": "The anime adapts ch 28 (Kotobuki and Kaito in juvenile hall) BEFORE ch 27/27.5 (Shimomura's origin): ep 16 pulls ch 28's opening forward, ep 17 adapts ch 28's body, and only ep 19 doubles back for ch 27/27.5. AllYourAnime states it twice — 'the anime skips a couple flashback chapters for Shimomura' (ep 16 article) and 'this means the anime jumps over chapters 27 and 27.5. Instead we open with content from Chapter 28' (ep 17 article), then 'it does utilize a few chapters that were initially skipped over' (ep 19 article). Ordering matters for anchors: the covered set across eps 16-19 is 26, 28, 27, 27.5, not a monotone run."
+        }
+      ],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "26, 28 (opening scene only, pulled forward)",
+          "start": 26,
+          "end": 26
+        },
+        {
+          "episode": 17,
+          "episode_type": "mixed",
+          "sentence": "28",
+          "start": 28,
+          "end": 28
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

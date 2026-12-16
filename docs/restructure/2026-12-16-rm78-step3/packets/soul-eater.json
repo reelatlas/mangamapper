@@ -1,0 +1,167 @@
+{
+  "series_id": "soul-eater",
+  "title": "Soul Eater",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 35,
+      "episode_title": "Mosquito's Storm! Ten Minutes to Fight in the World of the Past?",
+      "episode_type": "canon",
+      "sentence": "35-36",
+      "wait": "shared_chapter",
+      "why": "36, also ep 36",
+      "writer": "afg",
+      "start": 35,
+      "end": 36,
+      "notes": [],
+      "before": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "33",
+          "start": 33,
+          "end": 33
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "34-35",
+          "start": 34,
+          "end": 35
+        }
+      ],
+      "after": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "36-37 (ch 37 only through ~p.30 — the chapter's closing Death Room scene, Shinigami calling in Internal Investigation and Joe Buttataki's manga debut, is NOT adapted)",
+          "start": 36,
+          "end": 37
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "38-39 (partial: Joe's arrival at the DWMA and the coffee running gag, Naigus's Uncanny-Sword ban relayed via Tsubaki, and the spire-smash challenge to Kid from ch 38; the Black☆Star vs Kid duel from ch 39; all heavily altered — ch 39's climax, Joe's murder, is never adapted)",
+          "start": 38,
+          "end": 39
+        }
+      ],
+      "partners": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "34-35",
+          "start": 34,
+          "end": 35,
+          "common": [
+            35
+          ]
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "36-37 (ch 37 only through ~p.30 — the chapter's closing Death Room scene, Shinigami calling in Internal Investigation and Joe Buttataki's manga debut, is NOT adapted)",
+          "start": 36,
+          "end": 37,
+          "common": [
+            36
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 36,
+      "episode_title": "Unleash the Seven's Resonance Link! A Recital of Destruction and Creation?",
+      "episode_type": "canon",
+      "sentence": "36-37 (ch 37 only through ~p.30 — the chapter's closing Death Room scene, Shinigami calling in Internal Investigation and Joe Buttataki's manga debut, is NOT adapted)",
+      "wait": "worded_entry",
+      "why": "36-37 (ch 37 only through ~p.30 — the chapter's closing Death Room scene, Shinigami calling in Internal Investigation and Joe Buttataki's manga debut, is NOT adapted)",
+      "writer": "manual",
+      "start": 36,
+      "end": 37,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "37 (from p.18 onward)",
+          "note": "ENRICHMENT of the stored divergence{37} fact with animefillerguide's page-level note, read directly off the live page: 'During the fight between Maka, Black Star, and Kid against Mosquito, Maka attacks and splits him in half. This does not happen in the manga: Maka never attacks, and instead Mosquito undergoes a more powerful transformation, forcing the three students to flee. (You can verify this in chapter 37 of the manga, from page 18 onward.)' souleater.fandom's own 'Manga and Anime Differences' section states the same two facts from the other side — Maka unleashes Genie Hunter / Majin Hunt here, whereas in ch 37 Soul stops the battle on the 20-minute magnetic-field deadline and Maka does not first use Majin Hunt until ch 42; and Mosquito is seemingly destroyed here, whereas in ch 37 he escapes by threatening his form from 200 years ago. weight: these are ALTERATIONS OF THE SOURCE'S OWN EVENTS, which under T28's faithfulness clause keep the row CANON — they are not an original story share and carry no weight toward mixed. The stored fact (ep 36 stops one scene short of the end of ch 37, ~p.30, substituting an anime-original outcome for the chapter's closing Death Room / Interna"
+        }
+      ],
+      "before": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "34-35",
+          "start": 34,
+          "end": 35
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "35-36",
+          "start": 35,
+          "end": 36
+        }
+      ],
+      "after": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "38-39 (partial: Joe's arrival at the DWMA and the coffee running gag, Naigus's Uncanny-Sword ban relayed via Tsubaki, and the spire-smash challenge to Kid from ch 38; the Black☆Star vs Kid duel from ch 39; all heavily altered — ch 39's climax, Joe's murder, is never adapted)",
+          "start": 38,
+          "end": 39
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "35-36",
+          "start": 35,
+          "end": 36,
+          "common": [
+            36
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 38,
+      "episode_title": "Asura's Temptation – The Big Man's Uncontainable Irritation?",
+      "episode_type": "canon",
+      "sentence": "38-39 (partial: Joe's arrival at the DWMA and the coffee running gag, Naigus's Uncanny-Sword ban relayed via Tsubaki, and the spire-smash challenge to Kid from ch 38; the Black☆Star vs Kid duel from ch 39; all heavily altered — ch 39's climax, Joe's murder, is never adapted)",
+      "wait": "worded_entry",
+      "why": "38-39 (partial: Joe's arrival at the DWMA and the coffee running gag, Naigus's Uncanny-Sword ban relayed via Tsubaki, and the spire-smash challenge to Kid from ch 38; the Black☆Star vs Kid duel from ch 39; all heavily altered — ch 39's climax, Joe's murder, is never adapted)",
+      "writer": "manual",
+      "start": 38,
+      "end": 39,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "38-39",
+          "note": "ENRICHMENT of the stored divergence{38-39} fact with the per-segment accounting the ask requires. SOURCE segments, weight SIGNIFICANT because together they are the episode's spine and its centrepiece: (a) Joe Buttataki's arrival at the DWMA and the Death Room meeting with Lord Death — ch 38's opening, recast (in the manga Joe arrives as an internal investigator hunting a mole; here he arrives to build weapons from demon tools); (b) Naigus's ban on the Uncanny/Enchanted Sword mode relayed to Black Star through Tsubaki — ch 38; (c) Black Star's balcony rumination on his losses to Mifune and Mosquito and the Will of the Nakatsukasa — ch 38; (d) Medusa and Eruka concluding that Crona's loyalty is unstable and that Crona may have to be disposed of — ch 38-39; (e) the spire smash, the challenge, and the full Black Star vs Death the Kid duel refereed by Sid and Naigus, ending in the madness-wavelength reveal (Black Star's wavelength matches his father White Star) and Kid putting him down — ch 39, and by far the longest sequence in the episode. ORIGINAL segments, weight NOT story-carrying: Kid's underground confrontation with Joe and Joe reaching the Secret Vault; the Uncle Bob's Rumba Cof"
+        }
+      ],
+      "before": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "35-36",
+          "start": 35,
+          "end": 36
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "36-37 (ch 37 only through ~p.30 — the chapter's closing Death Room scene, Shinigami calling in Internal Investigation and Joe Buttataki's manga debut, is NOT adapted)",
+          "start": 36,
+          "end": 37
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

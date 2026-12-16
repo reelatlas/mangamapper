@@ -1,0 +1,51 @@
+{
+ "series_id": "soul-eater-not",
+ "lists": [
+  {
+   "episode": 12,
+   "sentence": "40-42 (ch 40 from the Anya-vs-Meme fight onward; ep 11 already carried ch 40's opening arrival at the bell tower)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 40,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "from the Anya-vs-Meme fight onward",
+     "read_from": "ch 40 from the Anya-vs-Meme fight onward"
+    },
+    {
+     "chapter": 41,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "40-42"
+    },
+    {
+     "chapter": 42,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "40-42"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 11 already carried ch 40's opening arrival at the bell tower (sentence's own words)."
+  }
+ ]
+}

@@ -1,0 +1,704 @@
+{
+  "series_id": "rurouni-kenshin",
+  "title": "Rurouni Kenshin",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 29,
+      "episode_title": "Strongest Opponent From the Past: Merciless Fangs Strike!",
+      "episode_type": "canon",
+      "sentence": "49 (tail), 50-52",
+      "wait": "worded_entry",
+      "why": "49 (tail)",
+      "writer": "manual",
+      "start": 50,
+      "end": 52,
+      "notes": [],
+      "before": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "46-47",
+          "start": 46,
+          "end": 47
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 48
+        }
+      ],
+      "after": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "53-55",
+          "start": 53,
+          "end": 55
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "56-57",
+          "start": 56,
+          "end": 57
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 43,
+      "episode_title": "Between Life and Death: Master the Ultimate Technique, Amakakeru Ryu no Hikameki!",
+      "episode_type": "canon",
+      "sentence": "95 (flashback, cold open), 94-96",
+      "wait": "worded_entry",
+      "why": "95 (flashback, cold open)",
+      "writer": "manual",
+      "start": 94,
+      "end": 96,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "95",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Act 95's childhood-massacre flashback is moved to the cold open, ahead of Act 94's training; the anime also adds the young-Kenshin sword grab, rain, eye-colour change and a Tokyo cut-in"
+        }
+      ],
+      "before": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "83-86",
+          "start": 83,
+          "end": 86
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "87-91",
+          "start": 87,
+          "end": 91
+        }
+      ],
+      "after": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "92-93, 97",
+          "start": 92,
+          "end": 97
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "98-101",
+          "start": 98,
+          "end": 101
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 49,
+      "episode_title": "The Wolf Destroys the Eye of the Heart: The Fierce Attack of the Zero Stance Gatotsu",
+      "episode_type": "canon",
+      "sentence": "112-115",
+      "wait": "shared_chapter",
+      "why": "115, also ep 50",
+      "writer": "manual",
+      "start": 112,
+      "end": 115,
+      "notes": [],
+      "before": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "106-109",
+          "start": 106,
+          "end": 109
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "110-111",
+          "start": 110,
+          "end": 111
+        }
+      ],
+      "after": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "115 (tail), 116-119 (to the telegraph reveal)",
+          "start": 116,
+          "end": 119
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "119 (tail), 120, 121 (opening only)",
+          "start": 120,
+          "end": 121
+        }
+      ],
+      "partners": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "115 (tail), 116-119 (to the telegraph reveal)",
+          "start": 116,
+          "end": 119,
+          "common": [
+            115
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 50,
+      "episode_title": "The Promised Time Has Come: Aoshi and Kenshin Fight Again",
+      "episode_type": "canon",
+      "sentence": "115 (tail), 116-119 (to the telegraph reveal)",
+      "wait": "worded_entry",
+      "why": "115 (tail)",
+      "writer": "manual",
+      "start": 116,
+      "end": 119,
+      "notes": [],
+      "before": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "110-111",
+          "start": 110,
+          "end": 111
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "112-115",
+          "start": 112,
+          "end": 115
+        }
+      ],
+      "after": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "119 (tail), 120, 121 (opening only)",
+          "start": 120,
+          "end": 121
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "121 (bulk), 122-124",
+          "start": 121,
+          "end": 124
+        }
+      ],
+      "partners": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "112-115",
+          "start": 112,
+          "end": 115,
+          "common": [
+            115
+          ]
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "119 (tail), 120, 121 (opening only)",
+          "start": 120,
+          "end": 121,
+          "common": [
+            119
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 51,
+      "episode_title": "Wake Up Now! Ignore Your Wounds and Fight to the Finish",
+      "episode_type": "canon",
+      "sentence": "119 (tail), 120, 121 (opening only)",
+      "wait": "worded_entry",
+      "why": "119 (tail)",
+      "writer": "manual",
+      "start": 120,
+      "end": 121,
+      "notes": [],
+      "before": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "112-115",
+          "start": 112,
+          "end": 115
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "115 (tail), 116-119 (to the telegraph reveal)",
+          "start": 116,
+          "end": 119
+        }
+      ],
+      "after": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "121 (bulk), 122-124",
+          "start": 121,
+          "end": 124
+        },
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "125-127",
+          "start": 125,
+          "end": 127
+        }
+      ],
+      "partners": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "115 (tail), 116-119 (to the telegraph reveal)",
+          "start": 116,
+          "end": 119,
+          "common": [
+            119
+          ]
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "121 (bulk), 122-124",
+          "start": 121,
+          "end": 124,
+          "common": [
+            121
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 52,
+      "episode_title": "To Make a Miracle: The Battle at the Aoiya",
+      "episode_type": "canon",
+      "sentence": "121 (bulk), 122-124",
+      "wait": "worded_entry",
+      "why": "121 (bulk)",
+      "writer": "manual",
+      "start": 121,
+      "end": 124,
+      "notes": [],
+      "before": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "115 (tail), 116-119 (to the telegraph reveal)",
+          "start": 116,
+          "end": 119
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "119 (tail), 120, 121 (opening only)",
+          "start": 120,
+          "end": 121
+        }
+      ],
+      "after": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "125-127",
+          "start": 125,
+          "end": 127
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "128-130 (130 to the fight pause)",
+          "start": 128,
+          "end": 130
+        }
+      ],
+      "partners": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "119 (tail), 120, 121 (opening only)",
+          "start": 120,
+          "end": 121,
+          "common": [
+            121
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 54,
+      "episode_title": "Hiten versus Shukuchi",
+      "episode_type": "canon",
+      "sentence": "128-130 (130 to the fight pause)",
+      "wait": "worded_entry",
+      "why": "128-130 (130 to the fight pause)",
+      "writer": "manual",
+      "start": 128,
+      "end": 130,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "128-130",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Sojiro killing Senkaku at the river is anime-original"
+        }
+      ],
+      "before": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "121 (bulk), 122-124",
+          "start": 121,
+          "end": 124
+        },
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "125-127",
+          "start": 125,
+          "end": 127
+        }
+      ],
+      "after": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "130 (tail), 131-133 (first half)",
+          "start": 131,
+          "end": 133
+        },
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "133 (tail), 134-135",
+          "start": 134,
+          "end": 135
+        }
+      ],
+      "partners": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "130 (tail), 131-133 (first half)",
+          "start": 131,
+          "end": 133,
+          "common": [
+            130
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 55,
+      "episode_title": "The Tragedy of a Stormy Night",
+      "episode_type": "canon",
+      "sentence": "130 (tail), 131-133 (first half)",
+      "wait": "worded_entry",
+      "why": "130 (tail)",
+      "writer": "manual",
+      "start": 131,
+      "end": 133,
+      "notes": [],
+      "before": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "125-127",
+          "start": 125,
+          "end": 127
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "128-130 (130 to the fight pause)",
+          "start": 128,
+          "end": 130
+        }
+      ],
+      "after": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "133 (tail), 134-135",
+          "start": 134,
+          "end": 135
+        },
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "136-137",
+          "start": 136,
+          "end": 137
+        }
+      ],
+      "partners": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "128-130 (130 to the fight pause)",
+          "start": 128,
+          "end": 130,
+          "common": [
+            130
+          ]
+        },
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "133 (tail), 134-135",
+          "start": 134,
+          "end": 135,
+          "common": [
+            133
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 56,
+      "episode_title": "A Duel With an Extreme Moment",
+      "episode_type": "canon",
+      "sentence": "133 (tail), 134-135",
+      "wait": "worded_entry",
+      "why": "133 (tail)",
+      "writer": "manual",
+      "start": 134,
+      "end": 135,
+      "notes": [],
+      "before": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "128-130 (130 to the fight pause)",
+          "start": 128,
+          "end": 130
+        },
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "130 (tail), 131-133 (first half)",
+          "start": 131,
+          "end": 133
+        }
+      ],
+      "after": [
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "136-137",
+          "start": 136,
+          "end": 137
+        },
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "138-139",
+          "start": 138,
+          "end": 139
+        }
+      ],
+      "partners": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "130 (tail), 131-133 (first half)",
+          "start": 131,
+          "end": 133,
+          "common": [
+            133
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 60,
+      "episode_title": "The Man Who is Chosen for Victory",
+      "episode_type": "canon",
+      "sentence": "143-146 (146 to the lock-in)",
+      "wait": "worded_entry",
+      "why": "143-146 (146 to the lock-in)",
+      "writer": "manual",
+      "start": 143,
+      "end": 146,
+      "notes": [],
+      "before": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "138-139",
+          "start": 138,
+          "end": 139
+        },
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "140-142",
+          "start": 140,
+          "end": 142
+        }
+      ],
+      "after": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "146 (tail), 147-148",
+          "start": 147,
+          "end": 148
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 151
+        }
+      ],
+      "partners": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "146 (tail), 147-148",
+          "start": 147,
+          "end": 148,
+          "common": [
+            146
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 61,
+      "episode_title": "The Juppongatana Who Remain (aka The Choice for Life)",
+      "episode_type": "canon",
+      "sentence": "146 (tail), 147-148",
+      "wait": "worded_entry",
+      "why": "146 (tail)",
+      "writer": "manual",
+      "start": 147,
+      "end": 148,
+      "notes": [],
+      "before": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "140-142",
+          "start": 140,
+          "end": 142
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "143-146 (146 to the lock-in)",
+          "start": 143,
+          "end": 146
+        }
+      ],
+      "after": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 151
+        },
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "165-167",
+          "start": 165,
+          "end": 167
+        }
+      ],
+      "partners": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "143-146 (146 to the lock-in)",
+          "start": 143,
+          "end": 146,
+          "common": [
+            146
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 97,
+      "episode_title": "The Previous Night at the Mountain Home",
+      "episode_type": "canon",
+      "sentence": "172-174 (171 skipped - present-day interlude)",
+      "wait": "worded_entry",
+      "why": "172-174 (171 skipped - present-day interlude)",
+      "writer": "manual",
+      "start": 172,
+      "end": 174,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "171",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Act 171 'Brief Intermission' is skipped: it is a present-day Jinchu-arc pause (Kenshin's listeners at the Kamiya dojo, Enishi's ten-day ultimatum) and the OVA has no frame story. The flashback runs 170 -> 172 without it."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "179",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): the episode ends with I'izuka telling Kenshin that Tomoe is the spy and that Kiyosato was her fiance; in the manga Kenshin only learns this after her death, from Tomoe's diary in Act 179. The reveal is pulled forward so that ep 98's Kenshin fights in a state of shock."
+        }
+      ],
+      "before": [
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "165-167",
+          "start": 165,
+          "end": 167
+        },
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "168-170",
+          "start": 168,
+          "end": 170
+        }
+      ],
+      "after": [
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "175-179",
+          "start": 175,
+          "end": 179
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

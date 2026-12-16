@@ -1,0 +1,73 @@
+{
+ "series_id": "cells-at-work",
+ "lists": [
+  {
+   "episode": 17,
+   "sentence": "20, 21 (start)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 20,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "20"
+    },
+    {
+     "chapter": 21,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "21 (start)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 18 says '21 (cont. from ep 17)'; ep 17's own word 'start' kept it a scrap."
+  },
+  {
+   "episode": 18,
+   "sentence": "21 (cont. from ep 17), 22",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 21,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "21 (cont. from ep 17)"
+    },
+    {
+     "chapter": 22,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "22"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 17: '20, 21 (start)'."
+  }
+ ]
+}

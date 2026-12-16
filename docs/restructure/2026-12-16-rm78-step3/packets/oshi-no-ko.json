@@ -1,0 +1,957 @@
+{
+  "series_id": "oshi-no-ko",
+  "title": "OSHI NO KO",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 12,
+      "episode_title": "Tokyo Blade",
+      "episode_type": "canon",
+      "sentence": "41 (p.1, 6-8), 42 (p.5-18), 43 (p.1-15), 44 (p.4-18)",
+      "wait": "worded_entry",
+      "why": "41 (p.1, 6-8)",
+      "writer": "manual",
+      "start": 41,
+      "end": 44,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "41-46",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): S2 opener told nonlinearly from multiple perspectives; linear from ep 15"
+        }
+      ],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "35-37",
+          "start": 35,
+          "end": 37
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "38-40",
+          "start": 38,
+          "end": 40
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "41 (p.8-18), 42 (p.1-4), 43 (p.16-18), 44 (p.1-3, 15-18), 45, 46 (p.1-4)",
+          "start": 45,
+          "end": 45
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "41 (p.1-3), 46 (p.4-18), 47, 48, 49 (p.1)",
+          "start": 46,
+          "end": 48
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "41 (p.8-18), 42 (p.1-4), 43 (p.16-18), 44 (p.1-3, 15-18), 45, 46 (p.1-4)",
+          "start": 45,
+          "end": 45,
+          "common": [
+            41,
+            42,
+            43,
+            44
+          ]
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "41 (p.1-3), 46 (p.4-18), 47, 48, 49 (p.1)",
+          "start": 46,
+          "end": 48,
+          "common": [
+            41
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 13,
+      "episode_title": "Game of Telephone",
+      "episode_type": "canon",
+      "sentence": "41 (p.8-18), 42 (p.1-4), 43 (p.16-18), 44 (p.1-3, 15-18), 45, 46 (p.1-4)",
+      "wait": "worded_entry",
+      "why": "41 (p.8-18)",
+      "writer": "manual",
+      "start": 45,
+      "end": 45,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "46 (p.1-4)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 46 is ep 14's; END stays 45. [A47 migrated 2026-09-02]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "41-46",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): S2 opener told nonlinearly from multiple perspectives; linear from ep 15"
+        }
+      ],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "38-40",
+          "start": 38,
+          "end": 40
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "41 (p.1, 6-8), 42 (p.5-18), 43 (p.1-15), 44 (p.4-18)",
+          "start": 41,
+          "end": 44
+        }
+      ],
+      "after": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "41 (p.1-3), 46 (p.4-18), 47, 48, 49 (p.1)",
+          "start": 46,
+          "end": 48
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "49 (p.2-18), 50-51",
+          "start": 49,
+          "end": 51
+        }
+      ],
+      "partners": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "41 (p.1, 6-8), 42 (p.5-18), 43 (p.1-15), 44 (p.4-18)",
+          "start": 41,
+          "end": 44,
+          "common": [
+            41,
+            42,
+            43,
+            44
+          ]
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "41 (p.1-3), 46 (p.4-18), 47, 48, 49 (p.1)",
+          "start": 46,
+          "end": 48,
+          "common": [
+            41,
+            46
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 14,
+      "episode_title": "Rewriting",
+      "episode_type": "canon",
+      "sentence": "41 (p.1-3), 46 (p.4-18), 47, 48, 49 (p.1)",
+      "wait": "worded_entry",
+      "why": "41 (p.1-3)",
+      "writer": "manual",
+      "start": 46,
+      "end": 48,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "41-46",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): S2 opener told nonlinearly from multiple perspectives; linear from ep 15"
+        }
+      ],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "41 (p.1, 6-8), 42 (p.5-18), 43 (p.1-15), 44 (p.4-18)",
+          "start": 41,
+          "end": 44
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "41 (p.8-18), 42 (p.1-4), 43 (p.16-18), 44 (p.1-3, 15-18), 45, 46 (p.1-4)",
+          "start": 45,
+          "end": 45
+        }
+      ],
+      "after": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "49 (p.2-18), 50-51",
+          "start": 49,
+          "end": 51
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "52-55",
+          "start": 52,
+          "end": 55
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "41 (p.8-18), 42 (p.1-4), 43 (p.16-18), 44 (p.1-3, 15-18), 45, 46 (p.1-4)",
+          "start": 45,
+          "end": 45,
+          "common": [
+            41,
+            46
+          ]
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "49 (p.2-18), 50-51",
+          "start": 49,
+          "end": 51,
+          "common": [
+            49
+          ]
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "41 (p.1, 6-8), 42 (p.5-18), 43 (p.1-15), 44 (p.4-18)",
+          "start": 41,
+          "end": 44,
+          "common": [
+            41
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 15,
+      "episode_title": "Emotional Acting",
+      "episode_type": "canon",
+      "sentence": "49 (p.2-18), 50-51",
+      "wait": "worded_entry",
+      "why": "49 (p.2-18)",
+      "writer": "manual",
+      "start": 49,
+      "end": 51,
+      "notes": [],
+      "before": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "41 (p.8-18), 42 (p.1-4), 43 (p.16-18), 44 (p.1-3, 15-18), 45, 46 (p.1-4)",
+          "start": 45,
+          "end": 45
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "41 (p.1-3), 46 (p.4-18), 47, 48, 49 (p.1)",
+          "start": 46,
+          "end": 48
+        }
+      ],
+      "after": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "52-55",
+          "start": 52,
+          "end": 55
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "56-58",
+          "start": 56,
+          "end": 58
+        }
+      ],
+      "partners": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "41 (p.1-3), 46 (p.4-18), 47, 48, 49 (p.1)",
+          "start": 46,
+          "end": 48,
+          "common": [
+            49
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 21,
+      "episode_title": "Liberation",
+      "episode_type": "canon",
+      "sentence": "68-70, 71 (p.1-3)",
+      "wait": "worded_entry",
+      "why": "71 (p.1-3)",
+      "writer": "manual",
+      "start": 68,
+      "end": 70,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "71 (p.1-3)",
+          "note": "research batch 13 (2026-08-23, oshi interiors — fandom ep+ch pages, Wikipedia, CBR/ButWhyTho/TheReviewGeek/leisurebyte; reddit ratio thread REFUTED): ends mid-ch 71 (3-page cliffhanger); ep 22 carries p.3-18"
+        }
+      ],
+      "before": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "62-64",
+          "start": 62,
+          "end": 64
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "65-67",
+          "start": 65,
+          "end": 67
+        }
+      ],
+      "after": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "71 (p.3-18), 72-73",
+          "start": 71,
+          "end": 73
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "74-77",
+          "start": 74,
+          "end": 77
+        }
+      ],
+      "partners": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "71 (p.3-18), 72-73",
+          "start": 71,
+          "end": 73,
+          "common": [
+            71
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 22,
+      "episode_title": "Freedom",
+      "episode_type": "canon",
+      "sentence": "71 (p.3-18), 72-73",
+      "wait": "worded_entry",
+      "why": "71 (p.3-18)",
+      "writer": "manual",
+      "start": 71,
+      "end": 73,
+      "notes": [],
+      "before": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "65-67",
+          "start": 65,
+          "end": 67
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "68-70, 71 (p.1-3)",
+          "start": 68,
+          "end": 70
+        }
+      ],
+      "after": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "74-77",
+          "start": 74,
+          "end": 77
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "78-80 (+109 graft)",
+          "start": 78,
+          "end": 80
+        }
+      ],
+      "partners": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "68-70, 71 (p.1-3)",
+          "start": 68,
+          "end": 70,
+          "common": [
+            71
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "Wish",
+      "episode_type": "canon",
+      "sentence": "78-80 (+109 graft)",
+      "wait": "worded_entry",
+      "why": "78-80 (+109 graft)",
+      "writer": "manual",
+      "start": 78,
+      "end": 80,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "109 p.13-18",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): S2 finale grafts a ch-109 flash-forward; 109 proper re-adapted in ep 32"
+        }
+      ],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "71 (p.3-18), 72-73",
+          "start": 71,
+          "end": 73
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "74-77",
+          "start": 74,
+          "end": 77
+        }
+      ],
+      "after": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "81-83, 84 (p.1-16)",
+          "start": 81,
+          "end": 84
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "84 (p.17-18), 85-88",
+          "start": 85,
+          "end": 88
+        }
+      ],
+      "partners": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "106 (p.5-18), 107 (p.1-5, 13-15), 108 (p.10-18), 110 (p.1-17), 109",
+          "start": 106,
+          "end": 110,
+          "common": [
+            109
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 25,
+      "episode_title": "Down Bad",
+      "episode_type": "canon",
+      "sentence": "81-83, 84 (p.1-16)",
+      "wait": "worded_entry",
+      "why": "84 (p.1-16)",
+      "writer": "manual",
+      "start": 81,
+      "end": 84,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "84 (p.1-16)",
+          "note": "research batch 13 (2026-08-23, oshi interiors — fandom ep+ch pages, Wikipedia, CBR/ButWhyTho/TheReviewGeek/leisurebyte; reddit ratio thread REFUTED): ends mid-ch 84; ep 26 opens with p.17-18"
+        }
+      ],
+      "before": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "74-77",
+          "start": 74,
+          "end": 77
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "78-80 (+109 graft)",
+          "start": 78,
+          "end": 80
+        }
+      ],
+      "after": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "84 (p.17-18), 85-88",
+          "start": 85,
+          "end": 88
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "89-92",
+          "start": 89,
+          "end": 92
+        }
+      ],
+      "partners": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "84 (p.17-18), 85-88",
+          "start": 85,
+          "end": 88,
+          "common": [
+            84
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 26,
+      "episode_title": "Calculating",
+      "episode_type": "canon",
+      "sentence": "84 (p.17-18), 85-88",
+      "wait": "worded_entry",
+      "why": "84 (p.17-18)",
+      "writer": "manual",
+      "start": 85,
+      "end": 88,
+      "notes": [],
+      "before": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "78-80 (+109 graft)",
+          "start": 78,
+          "end": 80
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "81-83, 84 (p.1-16)",
+          "start": 81,
+          "end": 84
+        }
+      ],
+      "after": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "89-92",
+          "start": 89,
+          "end": 92
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "93-96",
+          "start": 93,
+          "end": 96
+        }
+      ],
+      "partners": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "81-83, 84 (p.1-16)",
+          "start": 81,
+          "end": 84,
+          "common": [
+            84
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 29,
+      "episode_title": "Casting",
+      "episode_type": "canon",
+      "sentence": "97 (p.1-15), 99 (p.2-18), 100, 101 — ch 98 SKIPPED (backfilled in ep 31)",
+      "wait": "worded_entry",
+      "why": "97 (p.1-15)",
+      "writer": "manual",
+      "start": 97,
+      "end": 101,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "97-101, 104-106",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): ep 29 skips ch 98; ep 31 backfills it — non-monotonic between"
+        }
+      ],
+      "before": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "89-92",
+          "start": 89,
+          "end": 92
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "93-96",
+          "start": 93,
+          "end": 96
+        }
+      ],
+      "after": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "102-103",
+          "start": 102,
+          "end": 103
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "104, 105, 106 (p.1-4) + backfills 97 (p.15-18), 98",
+          "start": 104,
+          "end": 106
+        }
+      ],
+      "partners": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "104, 105, 106 (p.1-4) + backfills 97 (p.15-18), 98",
+          "start": 104,
+          "end": 106,
+          "common": [
+            97,
+            98
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 31,
+      "episode_title": "Breakdown",
+      "episode_type": "canon",
+      "sentence": "104, 105, 106 (p.1-4) + backfills 97 (p.15-18), 98",
+      "wait": "uncountable_entry",
+      "why": "106 (p.1-4) + backfills 97 (p.15-18) (no chapter span)",
+      "writer": "manual",
+      "start": 104,
+      "end": 106,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "97-101, 104-106",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): ep 29 skips ch 98; ep 31 backfills it — non-monotonic between"
+        }
+      ],
+      "before": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "97 (p.1-15), 99 (p.2-18), 100, 101 — ch 98 SKIPPED (backfilled in ep 31)",
+          "start": 97,
+          "end": 101
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "102-103",
+          "start": 102,
+          "end": 103
+        }
+      ],
+      "after": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "106 (p.5-18), 107 (p.1-5, 13-15), 108 (p.10-18), 110 (p.1-17), 109",
+          "start": 106,
+          "end": 110
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "111, 108 (p.1-9), 107 (p.15-18), 110 (p.18), 112, 113 (p.1-17), 114 (start)",
+          "start": 111,
+          "end": 114
+        }
+      ],
+      "partners": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "106 (p.5-18), 107 (p.1-5, 13-15), 108 (p.10-18), 110 (p.1-17), 109",
+          "start": 106,
+          "end": 110,
+          "common": [
+            106
+          ]
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "97 (p.1-15), 99 (p.2-18), 100, 101 — ch 98 SKIPPED (backfilled in ep 31)",
+          "start": 97,
+          "end": 101,
+          "common": [
+            97,
+            98
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 32,
+      "episode_title": "Plan",
+      "episode_type": "canon",
+      "sentence": "106 (p.5-18), 107 (p.1-5, 13-15), 108 (p.10-18), 110 (p.1-17), 109",
+      "wait": "worded_entry",
+      "why": "106 (p.5-18)",
+      "writer": "manual",
+      "start": 106,
+      "end": 110,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "106-114",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): scandal→movie transition interleaved (109 after 110); chapter granularity only"
+        }
+      ],
+      "before": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "102-103",
+          "start": 102,
+          "end": 103
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "104, 105, 106 (p.1-4) + backfills 97 (p.15-18), 98",
+          "start": 104,
+          "end": 106
+        }
+      ],
+      "after": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "111, 108 (p.1-9), 107 (p.15-18), 110 (p.18), 112, 113 (p.1-17), 114 (start)",
+          "start": 111,
+          "end": 114
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "114 (p.18 tail), 115-118",
+          "start": 115,
+          "end": 118
+        }
+      ],
+      "partners": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "104, 105, 106 (p.1-4) + backfills 97 (p.15-18), 98",
+          "start": 104,
+          "end": 106,
+          "common": [
+            106
+          ]
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "111, 108 (p.1-9), 107 (p.15-18), 110 (p.18), 112, 113 (p.1-17), 114 (start)",
+          "start": 111,
+          "end": 114,
+          "common": [
+            107,
+            108,
+            110
+          ]
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "78-80 (+109 graft)",
+          "start": 78,
+          "end": 80,
+          "common": [
+            109
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 33,
+      "episode_title": "Greed and Passion",
+      "episode_type": "canon",
+      "sentence": "111, 108 (p.1-9), 107 (p.15-18), 110 (p.18), 112, 113 (p.1-17), 114 (start)",
+      "wait": "worded_entry",
+      "why": "108 (p.1-9)",
+      "writer": "manual",
+      "start": 111,
+      "end": 114,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "106-114",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): scandal→movie transition interleaved (109 after 110); chapter granularity only"
+        }
+      ],
+      "before": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "104, 105, 106 (p.1-4) + backfills 97 (p.15-18), 98",
+          "start": 104,
+          "end": 106
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "106 (p.5-18), 107 (p.1-5, 13-15), 108 (p.10-18), 110 (p.1-17), 109",
+          "start": 106,
+          "end": 110
+        }
+      ],
+      "after": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "114 (p.18 tail), 115-118",
+          "start": 115,
+          "end": 118
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "119-127",
+          "start": 119,
+          "end": 127
+        }
+      ],
+      "partners": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "106 (p.5-18), 107 (p.1-5, 13-15), 108 (p.10-18), 110 (p.1-17), 109",
+          "start": 106,
+          "end": 110,
+          "common": [
+            107,
+            108,
+            110
+          ]
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "114 (p.18 tail), 115-118",
+          "start": 115,
+          "end": 118,
+          "common": [
+            114
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 34,
+      "episode_title": "Private Audition",
+      "episode_type": "canon",
+      "sentence": "114 (p.18 tail), 115-118",
+      "wait": "worded_entry",
+      "why": "114 (p.18 tail)",
+      "writer": "manual",
+      "start": 115,
+      "end": 118,
+      "notes": [],
+      "before": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "106 (p.5-18), 107 (p.1-5, 13-15), 108 (p.10-18), 110 (p.1-17), 109",
+          "start": 106,
+          "end": 110
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "111, 108 (p.1-9), 107 (p.15-18), 110 (p.18), 112, 113 (p.1-17), 114 (start)",
+          "start": 111,
+          "end": 114
+        }
+      ],
+      "after": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "119-127",
+          "start": 119,
+          "end": 127
+        }
+      ],
+      "partners": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "111, 108 (p.1-9), 107 (p.15-18), 110 (p.18), 112, 113 (p.1-17), 114 (start)",
+          "start": 111,
+          "end": 114,
+          "common": [
+            114
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

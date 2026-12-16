@@ -1,0 +1,555 @@
+{
+ "series_id": "rent-a-girlfriend",
+ "lists": [
+  {
+   "episode": 35,
+   "sentence": "158 (p.5-19), 159-162",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 158,
+     "extent": "partially_adapted",
+     "pages_from": 5,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "158 (p.5-19)"
+    },
+    {
+     "chapter": 159,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "159-162"
+    },
+    {
+     "chapter": 160,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "159-162"
+    },
+    {
+     "chapter": 161,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "159-162"
+    },
+    {
+     "chapter": 162,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "159-162"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 41,
+   "sentence": "183-186, 187 (p.1-12)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 183,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "183-186"
+    },
+    {
+     "chapter": 184,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "183-186"
+    },
+    {
+     "chapter": 185,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "183-186"
+    },
+    {
+     "chapter": 186,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "183-186"
+    },
+    {
+     "chapter": 187,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 12,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "187 (p.1-12)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 42,
+   "sentence": "187 (p.13-19), 188-190",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 187,
+     "extent": "partially_adapted",
+     "pages_from": 13,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "187 (p.13-19)"
+    },
+    {
+     "chapter": 188,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "188-190"
+    },
+    {
+     "chapter": 189,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "188-190"
+    },
+    {
+     "chapter": 190,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "188-190"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 45,
+   "sentence": "199-201, 202 (p.6-21)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 199,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "199-201"
+    },
+    {
+     "chapter": 200,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "199-201"
+    },
+    {
+     "chapter": 201,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "199-201"
+    },
+    {
+     "chapter": 202,
+     "extent": "partially_adapted",
+     "pages_from": 6,
+     "pages_to": 21,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "202 (p.6-21)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 47,
+   "sentence": "207-209, 210 (p.1-14 & 19-20), 212 (p.1-3)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 207,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "207-209"
+    },
+    {
+     "chapter": 208,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "207-209"
+    },
+    {
+     "chapter": 209,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "207-209"
+    },
+    {
+     "chapter": 210,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 14,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "210 (p.1-14 & 19-20)"
+    },
+    {
+     "chapter": 210,
+     "extent": "partially_adapted",
+     "pages_from": 19,
+     "pages_to": 20,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "210 (p.1-14 & 19-20)"
+    },
+    {
+     "chapter": 212,
+     "extent": "moved_scene",
+     "pages_from": 1,
+     "pages_to": 3,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "212 (p.1-3)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 19,
+     "why": "a page number in '210 (p.1-14 & 19-20)', not a chapter"
+    },
+    {
+     "chapter": 20,
+     "why": "a page number in '210 (p.1-14 & 19-20)', not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "Ch 212 p.1-3 lies outside stored END 210, so moved_scene."
+  },
+  {
+   "episode": 48,
+   "sentence": "211, 212 (p.1-10 & 19), 213-214",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 211,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "211"
+    },
+    {
+     "chapter": 212,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 10,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "212 (p.1-10 & 19)"
+    },
+    {
+     "chapter": 212,
+     "extent": "partially_adapted",
+     "pages_from": 19,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "212 (p.1-10 & 19)"
+    },
+    {
+     "chapter": 213,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "213-214"
+    },
+    {
+     "chapter": 214,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "213-214"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 19,
+     "why": "a page number in '212 (p.1-10 & 19)', not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "Ep 47 shows a 3-page preview of 212 (p.1-3) that this episode re-adapts; the sentence does not say re-shown, so reshown false."
+  },
+  {
+   "episode": 49,
+   "sentence": "210 (p.15-18), 212 (p.11-18), 215-217",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 210,
+     "extent": "moved_scene",
+     "pages_from": 15,
+     "pages_to": 18,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "210 (p.15-18)"
+    },
+    {
+     "chapter": 212,
+     "extent": "moved_scene",
+     "pages_from": 11,
+     "pages_to": 18,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "212 (p.11-18)"
+    },
+    {
+     "chapter": 215,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "215-217"
+    },
+    {
+     "chapter": 216,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "215-217"
+    },
+    {
+     "chapter": 217,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "215-217"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "210 and 212 pages lie outside stored START-END 215-217, so moved_scene."
+  },
+  {
+   "episode": 55,
+   "sentence": "236-237, 238 (p.3-19), 239",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 236,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "236-237"
+    },
+    {
+     "chapter": 237,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "236-237"
+    },
+    {
+     "chapter": 238,
+     "extent": "partially_adapted",
+     "pages_from": 3,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "238 (p.3-19)"
+    },
+    {
+     "chapter": 239,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "239"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  }
+ ]
+}

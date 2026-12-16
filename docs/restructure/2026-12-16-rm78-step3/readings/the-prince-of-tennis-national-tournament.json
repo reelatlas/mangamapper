@@ -1,0 +1,940 @@
+{
+ "series_id": "the-prince-of-tennis-national-tournament",
+ "lists": [
+  {
+   "episode": 1,
+   "sentence": "248-253; 249 (sliver)",
+   "outcome": "needs_research",
+   "rows": [],
+   "left_out": [],
+   "question": "Does 249 appear once (as a sliver of it) or twice (whole in the span and again as a sliver)? The sentence writes 249 twice.",
+   "remark": null
+  },
+  {
+   "episode": 2,
+   "sentence": "253-259; 245 (interlude, first-time)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 253,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "253-259"
+    },
+    {
+     "chapter": 254,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "253-259"
+    },
+    {
+     "chapter": 255,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "253-259"
+    },
+    {
+     "chapter": 256,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "253-259"
+    },
+    {
+     "chapter": 257,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "253-259"
+    },
+    {
+     "chapter": 258,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "253-259"
+    },
+    {
+     "chapter": 259,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "253-259"
+    },
+    {
+     "chapter": 245,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "interlude, first-time",
+     "read_from": "245 (interlude, first-time)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "245 is outside stored START 253 to END 259; the words call it an interlude, not a part or graft, so it stays whole. 253 is bare in ep 1 too; 259 bare in ep 3."
+  },
+  {
+   "episode": 3,
+   "sentence": "259-264",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 259,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "259-264"
+    },
+    {
+     "chapter": 260,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "259-264"
+    },
+    {
+     "chapter": 261,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "259-264"
+    },
+    {
+     "chapter": 262,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "259-264"
+    },
+    {
+     "chapter": 263,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "259-264"
+    },
+    {
+     "chapter": 264,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "259-264"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 4,
+   "sentence": "264-268",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 264,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "264-268"
+    },
+    {
+     "chapter": 265,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "264-268"
+    },
+    {
+     "chapter": 266,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "264-268"
+    },
+    {
+     "chapter": 267,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "264-268"
+    },
+    {
+     "chapter": 268,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "264-268"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 5,
+   "sentence": "268-269; 240 (interlude, first-time)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 268,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "268-269"
+    },
+    {
+     "chapter": 269,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "268-269"
+    },
+    {
+     "chapter": 240,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "interlude, first-time",
+     "read_from": "240 (interlude, first-time)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "240 is far outside stored START 268 to END 269; the words call it an interlude, not a part, so it stays whole."
+  },
+  {
+   "episode": 6,
+   "sentence": "269-272",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 269,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "269-272"
+    },
+    {
+     "chapter": 270,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "269-272"
+    },
+    {
+     "chapter": 271,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "269-272"
+    },
+    {
+     "chapter": 272,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "269-272"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 8,
+   "sentence": "272-273; 242 (interlude, first-time); 247-248 (interlude, first-time)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 272,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "272-273"
+    },
+    {
+     "chapter": 273,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "272-273"
+    },
+    {
+     "chapter": 242,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "interlude, first-time",
+     "read_from": "242 (interlude, first-time)"
+    },
+    {
+     "chapter": 247,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "interlude, first-time",
+     "read_from": "247-248 (interlude, first-time)"
+    },
+    {
+     "chapter": 248,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "interlude, first-time",
+     "read_from": "247-248 (interlude, first-time)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "242, 247 and 248 are outside stored START 272 to END 273; the words call them interludes, not parts, so they stay whole. Ep 1 also has 248 (bare)."
+  },
+  {
+   "episode": 13,
+   "sentence": "296-305",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 296,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "296-305"
+    },
+    {
+     "chapter": 297,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "296-305"
+    },
+    {
+     "chapter": 298,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "296-305"
+    },
+    {
+     "chapter": 299,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "296-305"
+    },
+    {
+     "chapter": 300,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "296-305"
+    },
+    {
+     "chapter": 301,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "296-305"
+    },
+    {
+     "chapter": 302,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "296-305"
+    },
+    {
+     "chapter": 303,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "296-305"
+    },
+    {
+     "chapter": 304,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "296-305"
+    },
+    {
+     "chapter": 305,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "296-305"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 14 takes only \"305 (sliver)\": a scrap elsewhere, 305 stays whole here."
+  },
+  {
+   "episode": 14,
+   "sentence": "306-313; 305 (sliver)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 306,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "306-313"
+    },
+    {
+     "chapter": 307,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "306-313"
+    },
+    {
+     "chapter": 308,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "306-313"
+    },
+    {
+     "chapter": 309,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "306-313"
+    },
+    {
+     "chapter": 310,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "306-313"
+    },
+    {
+     "chapter": 311,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "306-313"
+    },
+    {
+     "chapter": 312,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "306-313"
+    },
+    {
+     "chapter": 313,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "306-313"
+    },
+    {
+     "chapter": 305,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "305 (sliver)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "305 is outside stored START 306 to END 313; \"sliver\" is the scrap word and decides first. Ep 13 has 305 bare."
+  },
+  {
+   "episode": 17,
+   "sentence": "327-332",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 327,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "327-332"
+    },
+    {
+     "chapter": 328,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "327-332"
+    },
+    {
+     "chapter": 329,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "327-332"
+    },
+    {
+     "chapter": 330,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "327-332"
+    },
+    {
+     "chapter": 331,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "327-332"
+    },
+    {
+     "chapter": 332,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "327-332"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 18 has 331-336 bare; no part named."
+  },
+  {
+   "episode": 18,
+   "sentence": "331-336; 338 (sliver)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 331,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "331-336"
+    },
+    {
+     "chapter": 332,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "331-336"
+    },
+    {
+     "chapter": 333,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "331-336"
+    },
+    {
+     "chapter": 334,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "331-336"
+    },
+    {
+     "chapter": 335,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "331-336"
+    },
+    {
+     "chapter": 336,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "331-336"
+    },
+    {
+     "chapter": 338,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "338 (sliver)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "338 is outside stored START 331 to END 336; \"sliver\" is the scrap word. Ep 19 has 336-340 bare (includes 338)."
+  },
+  {
+   "episode": 19,
+   "sentence": "336-340",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 336,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "336-340"
+    },
+    {
+     "chapter": 337,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "336-340"
+    },
+    {
+     "chapter": 338,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "336-340"
+    },
+    {
+     "chapter": 339,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "336-340"
+    },
+    {
+     "chapter": 340,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "336-340"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 18 takes only \"338 (sliver)\" and 336 bare; 338 stays whole here."
+  }
+ ]
+}

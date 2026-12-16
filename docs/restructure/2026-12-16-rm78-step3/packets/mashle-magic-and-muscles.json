@@ -1,0 +1,44 @@
+{
+  "series_id": "mashle-magic-and-muscles",
+  "title": "MASHLE: MAGIC AND MUSCLES",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 24,
+      "episode_title": "Mash Burnedead and His Good Friends",
+      "episode_type": "canon",
+      "sentence": "73-74 + graft: 81 (mob-reveal epilogue pulled forward from the Tri-Magic-Athalon arc; episode title = ch 81's title)",
+      "wait": "uncountable_entry",
+      "why": "73-74 + graft: 81 (mob-reveal epilogue pulled forward from the Tri-Magic-Athalon arc; episode title = ch 81's title) (no chapter span)",
+      "writer": "manual",
+      "start": 73,
+      "end": 72,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "81",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Season-finale closer adapts ch 81's reveal scene (mob learns Mash has no magic) well ahead of manga order; wiki's differences section notes the scene 'appears earlier than it does in the Manga'."
+        }
+      ],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "69-70",
+          "start": 69,
+          "end": 70
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 72
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

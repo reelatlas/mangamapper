@@ -1,0 +1,506 @@
+{
+  "series_id": "detective-conan",
+  "title": "Detective Conan",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 510,
+      "episode_title": "Conan vs. Double Code Mystery",
+      "episode_type": "canon",
+      "sentence": "624 (conclusion of the 622-624 arson case), 638 (opening of the 638-640 paper-airplane case)",
+      "wait": "worded_entry",
+      "why": "624 (conclusion of the 622-624 arson case)",
+      "writer": "manual",
+      "start": 624,
+      "end": 638,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "624, 638",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Two-block episode: A-part concludes the 622-624 Red/White/Yellow arson case begun in ep 509; B-part opens the 638-640 paper-airplane case finished in ep 511. DCW and ja-WP AGREE (the batch-17 'sources disagree' note was a rowspan misreading: ep 509's 'File.622 - 624' cell has rowspan=2 over ep 510's first physical row; ep 510's second row opens 'File.638 - 640' rowspan=2 over 511; DCW Volume 60/61 label the cases First Half / Latter Half). The title コナンvsW暗号ミステリー names the two codes, one per half."
+        },
+        {
+          "kind": "partial",
+          "chapters": "638",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): File 638 straddles the 510/511 boundary: ep 510's B-part ends on the SOS decode and ep 511's ytv synopsis re-opens on it. Listed in chapters_adapted on both rows; only ep 510's first-time coverage moves position."
+        }
+      ],
+      "before": [
+        {
+          "episode": 496,
+          "episode_type": "canon",
+          "sentence": "597-598",
+          "start": 597,
+          "end": 598
+        },
+        {
+          "episode": 504,
+          "episode_type": "canon",
+          "sentence": "608-609",
+          "start": 608,
+          "end": 609
+        }
+      ],
+      "after": [
+        {
+          "episode": 511,
+          "episode_type": "canon",
+          "sentence": "638-640 (638 straddled with ep 510's B-part)",
+          "start": 638,
+          "end": 640
+        },
+        {
+          "episode": 513,
+          "episode_type": "canon",
+          "sentence": "628-629 (629 straddled with ep 514)",
+          "start": 628,
+          "end": 629
+        }
+      ],
+      "partners": [
+        {
+          "episode": 511,
+          "episode_type": "canon",
+          "sentence": "638-640 (638 straddled with ep 510's B-part)",
+          "start": 638,
+          "end": 640,
+          "common": [
+            638,
+            639,
+            640
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 511,
+      "episode_title": "Deduction Showdown! Shinichi vs. Subaru Okiya",
+      "episode_type": "canon",
+      "sentence": "638-640 (638 straddled with ep 510's B-part)",
+      "wait": "worded_entry",
+      "why": "638-640 (638 straddled with ep 510's B-part)",
+      "writer": "manual",
+      "start": 638,
+      "end": 640,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "638-640",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Corrected from the batch-17 text (which listed both of ep 510's blocks on this row): ep 511 is the paper-airplane case's own conclusion (638-640), 638 straddled with ep 510's B-part. Kept as the record of the two-block 510/511 shape."
+        },
+        {
+          "kind": "partial",
+          "chapters": "638",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): File 638 straddles the 510/511 boundary: ep 510's B-part ends on the SOS decode and ep 511's ytv synopsis re-opens on it. Listed in chapters_adapted on both rows; only ep 510's first-time coverage moves position."
+        }
+      ],
+      "before": [
+        {
+          "episode": 504,
+          "episode_type": "canon",
+          "sentence": "608-609",
+          "start": 608,
+          "end": 609
+        },
+        {
+          "episode": 510,
+          "episode_type": "canon",
+          "sentence": "624 (conclusion of the 622-624 arson case), 638 (opening of the 638-640 paper-airplane case)",
+          "start": 624,
+          "end": 638
+        }
+      ],
+      "after": [
+        {
+          "episode": 513,
+          "episode_type": "canon",
+          "sentence": "628-629 (629 straddled with ep 514)",
+          "start": 628,
+          "end": 629
+        },
+        {
+          "episode": 514,
+          "episode_type": "canon",
+          "sentence": "629-630 (629 straddled with ep 513)",
+          "start": 629,
+          "end": 630
+        }
+      ],
+      "partners": [
+        {
+          "episode": 510,
+          "episode_type": "canon",
+          "sentence": "624 (conclusion of the 622-624 arson case), 638 (opening of the 638-640 paper-airplane case)",
+          "start": 624,
+          "end": 638,
+          "common": [
+            638,
+            639,
+            640
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 513,
+      "episode_title": "Coffee Aroma with Murderous Intention (Part 1)",
+      "episode_type": "canon",
+      "sentence": "628-629 (629 straddled with ep 514)",
+      "wait": "worded_entry",
+      "why": "628-629 (629 straddled with ep 514)",
+      "writer": "manual",
+      "start": 628,
+      "end": 629,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "629",
+          "note": "research-tier batch 19 wave 2 close (2026-08-27, strict A4 — Sean's line; sources ConanWiki per-chapter pages via web.archive.org, ytv archive, DCW, ja-WP) <scripts/ingest/research/batch19/out/detective-conan-513-584.json>: File 629 不可能犯罪 straddles the 513/514 boundary: ep 513 stops after Conan shows the floor stains do not match the chair legs and calls the crime impossible; ep 514 resumes inside the same file with Megure ordering the flat searched and Takagi checking Somei's alibi. Only ep 513's coverage is first-time for 628-629."
+        }
+      ],
+      "before": [
+        {
+          "episode": 510,
+          "episode_type": "canon",
+          "sentence": "624 (conclusion of the 622-624 arson case), 638 (opening of the 638-640 paper-airplane case)",
+          "start": 624,
+          "end": 638
+        },
+        {
+          "episode": 511,
+          "episode_type": "canon",
+          "sentence": "638-640 (638 straddled with ep 510's B-part)",
+          "start": 638,
+          "end": 640
+        }
+      ],
+      "after": [
+        {
+          "episode": 514,
+          "episode_type": "canon",
+          "sentence": "629-630 (629 straddled with ep 513)",
+          "start": 629,
+          "end": 630
+        },
+        {
+          "episode": 517,
+          "episode_type": "canon",
+          "sentence": "617-618",
+          "start": 617,
+          "end": 618
+        }
+      ],
+      "partners": [
+        {
+          "episode": 514,
+          "episode_type": "canon",
+          "sentence": "629-630 (629 straddled with ep 513)",
+          "start": 629,
+          "end": 630,
+          "common": [
+            629
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 514,
+      "episode_title": "Coffee Aroma with Murderous Intention (Part 2)",
+      "episode_type": "canon",
+      "sentence": "629-630 (629 straddled with ep 513)",
+      "wait": "worded_entry",
+      "why": "629-630 (629 straddled with ep 513)",
+      "writer": "manual",
+      "start": 629,
+      "end": 630,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "629",
+          "note": "research-tier batch 19 wave 2 close (2026-08-27, strict A4 — Sean's line; sources ConanWiki per-chapter pages via web.archive.org, ytv archive, DCW, ja-WP) <scripts/ingest/research/batch19/out/detective-conan-513-584.json>: File 629 不可能犯罪 straddles the 513/514 boundary: ep 513 stops after Conan shows the floor stains do not match the chair legs and calls the crime impossible; ep 514 resumes inside the same file with Megure ordering the flat searched and Takagi checking Somei's alibi. Only ep 513's coverage is first-time for 628-629."
+        }
+      ],
+      "before": [
+        {
+          "episode": 511,
+          "episode_type": "canon",
+          "sentence": "638-640 (638 straddled with ep 510's B-part)",
+          "start": 638,
+          "end": 640
+        },
+        {
+          "episode": 513,
+          "episode_type": "canon",
+          "sentence": "628-629 (629 straddled with ep 514)",
+          "start": 628,
+          "end": 629
+        }
+      ],
+      "after": [
+        {
+          "episode": 517,
+          "episode_type": "canon",
+          "sentence": "617-618",
+          "start": 617,
+          "end": 618
+        },
+        {
+          "episode": 521,
+          "episode_type": "canon",
+          "sentence": "646-649",
+          "start": 646,
+          "end": 649
+        }
+      ],
+      "partners": [
+        {
+          "episode": 513,
+          "episode_type": "canon",
+          "sentence": "628-629 (629 straddled with ep 514)",
+          "start": 628,
+          "end": 629,
+          "common": [
+            629
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 524,
+      "episode_title": "The Blue Spark of Hate (Part 1)",
+      "episode_type": "canon",
+      "sentence": "654 (closing pages, grafted cold open — A12: neither START nor END), 635-636",
+      "wait": "worded_entry",
+      "why": "654 (closing pages, grafted cold open — A12: neither START nor END)",
+      "writer": "manual",
+      "start": 635,
+      "end": 636,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "654 (closing pages)",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): The cold open — the antidote wearing off, Ran holding Shinichi's hand, Haibara tranquillising her — is a relocated fragment from the 654/655 junction: ja-WP 'File.635 - 637、654終盤', DCW per-episode 'V63 - F2 (part)' (its combined infobox writes 654-655 and attributes the scene to the manga version of the Revolving Sushi case's first chapter = 655). Relocated (A12): neither START nor END. The episode's own material is 635-636 (strict A4; 637 = ep 525)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 517,
+          "episode_type": "canon",
+          "sentence": "617-618",
+          "start": 617,
+          "end": 618
+        },
+        {
+          "episode": 521,
+          "episode_type": "canon",
+          "sentence": "646-649",
+          "start": 646,
+          "end": 649
+        }
+      ],
+      "after": [
+        {
+          "episode": 525,
+          "episode_type": "canon",
+          "sentence": "637 (the static-electricity trick — the case's last file)",
+          "start": 637,
+          "end": 637
+        },
+        {
+          "episode": 530,
+          "episode_type": "canon",
+          "sentence": "625-627",
+          "start": 625,
+          "end": 627
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 525,
+      "episode_title": "The Blue Spark of Hate (Part 2)",
+      "episode_type": "canon",
+      "sentence": "637 (the static-electricity trick — the case's last file)",
+      "wait": "worded_entry",
+      "why": "637 (the static-electricity trick — the case's last file)",
+      "writer": "manual",
+      "start": 637,
+      "end": 637,
+      "notes": [],
+      "before": [
+        {
+          "episode": 521,
+          "episode_type": "canon",
+          "sentence": "646-649",
+          "start": 646,
+          "end": 649
+        },
+        {
+          "episode": 524,
+          "episode_type": "canon",
+          "sentence": "654 (closing pages, grafted cold open — A12: neither START nor END), 635-636",
+          "start": 635,
+          "end": 636
+        }
+      ],
+      "after": [
+        {
+          "episode": 530,
+          "episode_type": "canon",
+          "sentence": "625-627",
+          "start": 625,
+          "end": 627
+        },
+        {
+          "episode": 542,
+          "episode_type": "canon",
+          "sentence": "664-666",
+          "start": 664,
+          "end": 666
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 584,
+      "episode_title": "Inspector Shiratori's Lost Love",
+      "episode_type": "canon",
+      "sentence": "706-708 (706 straddled with ep 583; 708 straddled with ep 585)",
+      "wait": "worded_entry",
+      "why": "706-708 (706 straddled with ep 583; 708 straddled with ep 585)",
+      "writer": "manual",
+      "start": 706,
+      "end": 708,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "708",
+          "note": "research-tier batch 19 wave 2 close (2026-08-27, strict A4 — Sean's line; sources ConanWiki per-chapter pages via web.archive.org, ytv archive, DCW, ja-WP) <scripts/ingest/research/batch19/out/detective-conan-513-584.json>: File 708 桜、満開 straddles the 584/585 boundary: ep 584 carries its opening (the Detective Boys stopping Shiratori, the fake-policeman call, the walk to the music room, the attack from behind); ep 585 re-opens on the walk and plays the ambush, Sato's reveal, the solution and Shiratori's confession. Confirms the batch-19 ep-585 anchor 712 [708]."
+        }
+      ],
+      "before": [
+        {
+          "episode": 563,
+          "episode_type": "canon",
+          "sentence": "677-679",
+          "start": 677,
+          "end": 679
+        },
+        {
+          "episode": 575,
+          "episode_type": "canon",
+          "sentence": "696-698",
+          "start": 696,
+          "end": 698
+        }
+      ],
+      "after": [
+        {
+          "episode": 585,
+          "episode_type": "canon",
+          "sentence": "708 (conclusion of the 705-708 purse-snatcher case, straddled with ep 584), 712 (opening of the Kirin's Horn case, straddled with ep 586)",
+          "start": 708,
+          "end": 712
+        },
+        {
+          "episode": 597,
+          "episode_type": "canon",
+          "sentence": "722-724",
+          "start": 722,
+          "end": 724
+        }
+      ],
+      "partners": [
+        {
+          "episode": 585,
+          "episode_type": "canon",
+          "sentence": "708 (conclusion of the 705-708 purse-snatcher case, straddled with ep 584), 712 (opening of the Kirin's Horn case, straddled with ep 586)",
+          "start": 708,
+          "end": 712,
+          "common": [
+            706,
+            707,
+            708
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 585,
+      "episode_title": "Timeless Sakura's Love",
+      "episode_type": "canon",
+      "sentence": "708 (conclusion of the 705-708 purse-snatcher case, straddled with ep 584), 712 (opening of the Kirin's Horn case, straddled with ep 586)",
+      "wait": "worded_entry",
+      "why": "708 (conclusion of the 705-708 purse-snatcher case, straddled with ep 584)",
+      "writer": "manual",
+      "start": 708,
+      "end": 712,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "708, 712",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Two halves: first = file 708 (the purse-snatcher case's conclusion, straddled with ep 584), latter = file 712 (the Kirin's Horn opening, straddled with ep 586 — DCW: 'the latter half of 585 being dedicated to The Kirin's Horn'). File 712 is pulled forward past 709-711, which eps 589-590 adapt a month later."
+        },
+        {
+          "kind": "partial",
+          "chapters": "708",
+          "note": "research-tier batch 19 wave 2 close (2026-08-27, strict A4 — Sean's line; sources ConanWiki per-chapter pages via web.archive.org, ytv archive, DCW, ja-WP) <scripts/ingest/research/batch19/out/detective-conan-513-584.json>: File 708 桜、満開 straddles the 584/585 boundary: ep 584 carries its opening (the Detective Boys stopping Shiratori, the fake-policeman call, the walk to the music room, the attack from behind); ep 585 re-opens on the walk and plays the ambush, Sato's reveal, the solution and Shiratori's confession. Confirms the batch-19 ep-585 anchor 712 [708]."
+        }
+      ],
+      "before": [
+        {
+          "episode": 575,
+          "episode_type": "canon",
+          "sentence": "696-698",
+          "start": 696,
+          "end": 698
+        },
+        {
+          "episode": 584,
+          "episode_type": "canon",
+          "sentence": "706-708 (706 straddled with ep 583; 708 straddled with ep 585)",
+          "start": 706,
+          "end": 708
+        }
+      ],
+      "after": [
+        {
+          "episode": 597,
+          "episode_type": "canon",
+          "sentence": "722-724",
+          "start": 722,
+          "end": 724
+        },
+        {
+          "episode": 601,
+          "episode_type": "canon",
+          "sentence": "719-721",
+          "start": 719,
+          "end": 721
+        }
+      ],
+      "partners": [
+        {
+          "episode": 584,
+          "episode_type": "canon",
+          "sentence": "706-708 (706 straddled with ep 583; 708 straddled with ep 585)",
+          "start": 706,
+          "end": 708,
+          "common": [
+            706,
+            707,
+            708
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

@@ -1,0 +1,745 @@
+{
+ "series_id": "claymore",
+ "lists": [
+  {
+   "episode": 2,
+   "sentence": "2 (Strah suppression climax only, as cold open), 4",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 2,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "2 (Strah suppression climax only, as cold open)"
+    },
+    {
+     "chapter": 4,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "4"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 2 is outside stored START-END 4-4; read as a cold-open scrap."
+  },
+  {
+   "episode": 3,
+   "sentence": "5-6, 7 (opening cathedral fight only)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 5,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "5-6"
+    },
+    {
+     "chapter": 6,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "5-6"
+    },
+    {
+     "chapter": 7,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7 (opening cathedral fight only)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 4,
+   "sentence": "7-11",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 7,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7-11"
+    },
+    {
+     "chapter": 8,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7-11"
+    },
+    {
+     "chapter": 9,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7-11"
+    },
+    {
+     "chapter": 10,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7-11"
+    },
+    {
+     "chapter": 11,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7-11"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "7 is split with ep 3: '5-6, 7 (opening cathedral fight only)'. Notes say the cold open replays it; the sentence does not, so reshown false."
+  },
+  {
+   "episode": 7,
+   "sentence": "18-20, 21 (through the four-on-one Yoki release)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 18,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "18-20"
+    },
+    {
+     "chapter": 19,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "18-20"
+    },
+    {
+     "chapter": 20,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "18-20"
+    },
+    {
+     "chapter": 21,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "21 (through the four-on-one Yoki release)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 8,
+   "sentence": "21 (four-on-one fight, purge team defeated), 22-24 (to Clare cradling Teresa's head)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 21,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "21 (four-on-one fight, purge team defeated)"
+    },
+    {
+     "chapter": 22,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "22-24"
+    },
+    {
+     "chapter": 23,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "22-24"
+    },
+    {
+     "chapter": 24,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "22-24 (to Clare cradling Teresa's head)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "21 is outside stored START 22 but is the split with ep 7 ('21 (through the four-on-one Yoki release)')."
+  },
+  {
+   "episode": 9,
+   "sentence": "24 (closing scene: Clare brings Teresa's head to Rubel), 25-26",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 24,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "24 (closing scene: Clare brings Teresa's head to Rubel)"
+    },
+    {
+     "chapter": 25,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "25-26"
+    },
+    {
+     "chapter": 26,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "25-26"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "24 is outside stored START 25 but is the split with ep 8 ('22-24 (to Clare cradling Teresa's head)')."
+  },
+  {
+   "episode": 10,
+   "sentence": "27-29 (29 through the awakened's death), 30 (Galatea/Ermita observation scene grafted in as cold open)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 27,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "27-29 (29 through the awakened's death)"
+    },
+    {
+     "chapter": 28,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "27-29 (29 through the awakened's death)"
+    },
+    {
+     "chapter": 29,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "29 through the awakened's death",
+     "read_from": "27-29 (29 through the awakened's death)"
+    },
+    {
+     "chapter": 30,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "observation scene grafted in as cold open",
+     "read_from": "30 (Galatea/Ermita observation scene grafted in as cold open)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 11 opens with the rest of 29 (closing scene)."
+  },
+  {
+   "episode": 11,
+   "sentence": "29 (closing scene: Helen/Clare/Deneve confess prior awakenings), 30, 31 (Miria's top-five warning + sword-touching oath, ch 31's opening flashback played as present action)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 29,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "29 (closing scene: Helen/Clare/Deneve confess prior awakenings)"
+    },
+    {
+     "chapter": 30,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "30"
+    },
+    {
+     "chapter": 31,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "31 (Miria's top-five warning + sword-touching oath, ch 31's opening flashback played as present action)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "29 split with ep 10 ('29 through the awakened's death'); stored START-END is 30-30. Ep 10 also grafts a scene of 30."
+  },
+  {
+   "episode": 12,
+   "sentence": "31-34",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 31,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "31-34"
+    },
+    {
+     "chapter": 32,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "31-34"
+    },
+    {
+     "chapter": 33,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "31-34"
+    },
+    {
+     "chapter": 34,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "31-34"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "31 is split with ep 11: '31 (Miria's top-five warning + sword-touching oath, ...)'."
+  },
+  {
+   "episode": 16,
+   "sentence": "43-46 (46 through Clare finding awakened Jean)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 43,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "43-46"
+    },
+    {
+     "chapter": 44,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "43-46"
+    },
+    {
+     "chapter": 45,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "43-46"
+    },
+    {
+     "chapter": 46,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "43-46 (46 through Clare finding awakened Jean)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 17,
+   "sentence": "46 (closing scene: Clare pulls Jean back), 47-49, 50 (cold open of ch 50 -- Eva's Pieta hunt routed -- as closing teaser)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 46,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "46 (closing scene: Clare pulls Jean back)"
+    },
+    {
+     "chapter": 47,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "47-49"
+    },
+    {
+     "chapter": 48,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "47-49"
+    },
+    {
+     "chapter": 49,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "47-49"
+    },
+    {
+     "chapter": 50,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "50 (cold open of ch 50 -- Eva's Pieta hunt routed -- as closing teaser)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "46 split with ep 16; outside stored START 47."
+  },
+  {
+   "episode": 18,
+   "sentence": "50-52",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 50,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "50-52"
+    },
+    {
+     "chapter": 51,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "50-52"
+    },
+    {
+     "chapter": 52,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "50-52"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 17 takes only a cold open of 50, a scrap: 50 stays whole."
+  },
+  {
+   "episode": 19,
+   "sentence": "53-54, 55 (closing scene: Raki saves child Priscilla, Isley appears)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 53,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "53-54"
+    },
+    {
+     "chapter": 54,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "53-54"
+    },
+    {
+     "chapter": 55,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "closing scene: Raki saves child Priscilla, Isley appears",
+     "read_from": "55 (closing scene: Raki saves child Priscilla, Isley appears)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 20 takes 54 (closing scene), a scrap, so 54 stays whole here."
+  },
+  {
+   "episode": 20,
+   "sentence": "54 (closing scene: Deneve discovers Undine's true form), 55-56",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 54,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "closing scene: Deneve discovers Undine's true form",
+     "read_from": "54 (closing scene: Deneve discovers Undine's true form)"
+    },
+    {
+     "chapter": 55,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "55-56"
+    },
+    {
+     "chapter": 56,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "55-56"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 19 takes 55 (closing scene), a scrap, so 55 stays whole here."
+  }
+ ]
+}

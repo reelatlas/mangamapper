@@ -1,0 +1,1956 @@
+{
+  "series_id": "kamisama-kiss",
+  "title": "Kamisama Kiss",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "Nanami Becomes a God",
+      "episode_type": "canon",
+      "sentence": "1-3",
+      "wait": "shared_chapter",
+      "why": "1, also ep 13",
+      "writer": "manual",
+      "start": 1,
+      "end": 3,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-30",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): S1 out of manga order; boundary ch 30 clean"
+        }
+      ],
+      "before": [],
+      "after": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "4, 7-8",
+          "start": 4,
+          "end": 8
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "5-6",
+          "start": 5,
+          "end": 6
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "1-30 (vols 1-5) reordered; finale = 26-30",
+          "start": 1,
+          "end": 30,
+          "common": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "39-40 (chs 37-38 skipped here - already grafted into S1 ep11)",
+          "start": 39,
+          "end": 40,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "49, 51 (49 altered: the Kayako farewell chat is restaged as the Himemiko town outing and Ookuninushi's love-isn't-taboo stance is inverted; ch 50's group date skipped - its beats were pulled into S1 ep10)",
+          "start": 49,
+          "end": 51,
+          "common": [
+            1
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 2,
+      "episode_title": "The God Becomes a Target",
+      "episode_type": "canon",
+      "sentence": "4, 7-8",
+      "wait": "shared_chapter",
+      "why": "4, also ep 13",
+      "writer": "manual",
+      "start": 4,
+      "end": 8,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-30",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): S1 out of manga order; boundary ch 30 clean"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-3",
+          "start": 1,
+          "end": 3
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "5-6",
+          "start": 5,
+          "end": 6
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "14-16",
+          "start": 14,
+          "end": 16
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "1-30 (vols 1-5) reordered; finale = 26-30",
+          "start": 1,
+          "end": 30,
+          "common": [
+            4,
+            7,
+            8
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 3,
+      "episode_title": "The God Makes a Match",
+      "episode_type": "canon",
+      "sentence": "5-6",
+      "wait": "shared_chapter",
+      "why": "5, also ep 13",
+      "writer": "manual",
+      "start": 5,
+      "end": 6,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-30",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): S1 out of manga order; boundary ch 30 clean"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-3",
+          "start": 1,
+          "end": 3
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "4, 7-8",
+          "start": 4,
+          "end": 8
+        }
+      ],
+      "after": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "14-16",
+          "start": 14,
+          "end": 16
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "9-12",
+          "start": 9,
+          "end": 12
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "1-30 (vols 1-5) reordered; finale = 26-30",
+          "start": 1,
+          "end": 30,
+          "common": [
+            5,
+            6
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 4,
+      "episode_title": "The God Is Kidnapped",
+      "episode_type": "canon",
+      "sentence": "14-16",
+      "wait": "shared_chapter",
+      "why": "14, also ep 13",
+      "writer": "manual",
+      "start": 14,
+      "end": 16,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-30",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): S1 out of manga order; boundary ch 30 clean"
+        }
+      ],
+      "before": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "4, 7-8",
+          "start": 4,
+          "end": 8
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "5-6",
+          "start": 5,
+          "end": 6
+        }
+      ],
+      "after": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "9-12",
+          "start": 9,
+          "end": 12
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "17-18",
+          "start": 17,
+          "end": 18
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "1-30 (vols 1-5) reordered; finale = 26-30",
+          "start": 1,
+          "end": 30,
+          "common": [
+            14,
+            15,
+            16
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 5,
+      "episode_title": "The God Loses Her Home",
+      "episode_type": "canon",
+      "sentence": "9-12",
+      "wait": "shared_chapter",
+      "why": "9, also ep 13",
+      "writer": "manual",
+      "start": 9,
+      "end": 12,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-30",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): S1 out of manga order; boundary ch 30 clean"
+        }
+      ],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "5-6",
+          "start": 5,
+          "end": 6
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "14-16",
+          "start": 14,
+          "end": 16
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "17-18",
+          "start": 17,
+          "end": 18
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "19-20",
+          "start": 19,
+          "end": 20
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "1-30 (vols 1-5) reordered; finale = 26-30",
+          "start": 1,
+          "end": 30,
+          "common": [
+            9,
+            10,
+            11,
+            12
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 6,
+      "episode_title": "The God Catches a Cold",
+      "episode_type": "canon",
+      "sentence": "17-18",
+      "wait": "shared_chapter",
+      "why": "17, also ep 13",
+      "writer": "manual",
+      "start": 17,
+      "end": 18,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-30",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): S1 out of manga order; boundary ch 30 clean"
+        }
+      ],
+      "before": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "14-16",
+          "start": 14,
+          "end": 16
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "9-12",
+          "start": 9,
+          "end": 12
+        }
+      ],
+      "after": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "19-20",
+          "start": 19,
+          "end": 20
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "21-22",
+          "start": 21,
+          "end": 22
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "1-30 (vols 1-5) reordered; finale = 26-30",
+          "start": 1,
+          "end": 30,
+          "common": [
+            17,
+            18
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 7,
+      "episode_title": "The God Asks a Boy Out On a Date",
+      "episode_type": "canon",
+      "sentence": "19-20",
+      "wait": "shared_chapter",
+      "why": "19, also ep 13",
+      "writer": "manual",
+      "start": 19,
+      "end": 20,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-30",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): S1 out of manga order; boundary ch 30 clean"
+        }
+      ],
+      "before": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "9-12",
+          "start": 9,
+          "end": 12
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "17-18",
+          "start": 17,
+          "end": 18
+        }
+      ],
+      "after": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "21-22",
+          "start": 21,
+          "end": 22
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "23-24",
+          "start": 23,
+          "end": 24
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "1-30 (vols 1-5) reordered; finale = 26-30",
+          "start": 1,
+          "end": 30,
+          "common": [
+            19,
+            20
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 8,
+      "episode_title": "The God Goes to the Beach",
+      "episode_type": "canon",
+      "sentence": "21-22",
+      "wait": "shared_chapter",
+      "why": "21, also ep 13",
+      "writer": "manual",
+      "start": 21,
+      "end": 22,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-30",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): S1 out of manga order; boundary ch 30 clean"
+        }
+      ],
+      "before": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "17-18",
+          "start": 17,
+          "end": 18
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "19-20",
+          "start": 19,
+          "end": 20
+        }
+      ],
+      "after": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "23-24",
+          "start": 23,
+          "end": 24
+        },
+        {
+          "episode": 10,
+          "episode_type": "mixed",
+          "sentence": "25, 50 (goukon merges ch 50's group date - Kohiruimaki, Tanaka, Sato, Yamada, Tomoe's jealous kick, snake-Mizuki scare - with ch 25's beats, restaged at Christmas; flashback half grafts ~chs 96-101 past-arc material)",
+          "start": 25,
+          "end": 50
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "1-30 (vols 1-5) reordered; finale = 26-30",
+          "start": 1,
+          "end": 30,
+          "common": [
+            21,
+            22
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 9,
+      "episode_title": "The God Goes to the Dragon King's Palace",
+      "episode_type": "canon",
+      "sentence": "23-24",
+      "wait": "shared_chapter",
+      "why": "23, also ep 13",
+      "writer": "manual",
+      "start": 23,
+      "end": 24,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-30",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): S1 out of manga order; boundary ch 30 clean"
+        }
+      ],
+      "before": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "19-20",
+          "start": 19,
+          "end": 20
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "21-22",
+          "start": 21,
+          "end": 22
+        }
+      ],
+      "after": [
+        {
+          "episode": 10,
+          "episode_type": "mixed",
+          "sentence": "25, 50 (goukon merges ch 50's group date - Kohiruimaki, Tanaka, Sato, Yamada, Tomoe's jealous kick, snake-Mizuki scare - with ch 25's beats, restaged at Christmas; flashback half grafts ~chs 96-101 past-arc material)",
+          "start": 25,
+          "end": 50
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "37-38 (vol 7 graft: Mizuki-in-town = ch 37; amusement-park date + hairpin gift = ch 38)",
+          "start": 37,
+          "end": 38
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "1-30 (vols 1-5) reordered; finale = 26-30",
+          "start": 1,
+          "end": 30,
+          "common": [
+            23,
+            24
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 10,
+      "episode_title": "Tomoe Becomes a Familiar / The God Goes to the Mixer",
+      "episode_type": "mixed",
+      "sentence": "25, 50 (goukon merges ch 50's group date - Kohiruimaki, Tanaka, Sato, Yamada, Tomoe's jealous kick, snake-Mizuki scare - with ch 25's beats, restaged at Christmas; flashback half grafts ~chs 96-101 past-arc material)",
+      "wait": "worded_entry",
+      "why": "50 (goukon merges ch 50's group date - Kohiruimaki, Tanaka, Sato, Yamada, Tomoe's jealous kick, snake-Mizuki scare - with ch 25's beats, restaged at Christmas; flashback half grafts ~chs 96-101 past-arc material)",
+      "writer": "manual",
+      "start": 25,
+      "end": 50,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "25, 50",
+          "note": "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): corrected zone facts: the Christmas goukon half of S1 ep10 adapts ch 50 (vol 9) pulled forward - Kohiruimaki and the date boys (Tanaka/Sato/Yamada) are ch 50 characters and Tomoe's jealous intervention + snake-Mizuki scare are ch 50 beats - merged with ch 25's beats; batch 15's 'Kohirui Maki exists nowhere in the manga' was wrong. The flashback half still grafts ~96-101 past-arc material."
+        }
+      ],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "21-22",
+          "start": 21,
+          "end": 22
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "23-24",
+          "start": 23,
+          "end": 24
+        }
+      ],
+      "after": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "37-38 (vol 7 graft: Mizuki-in-town = ch 37; amusement-park date + hairpin gift = ch 38)",
+          "start": 37,
+          "end": 38
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "26, 29, 27-28 (interleaved; Otohiko's test and the despair/leaving heavily altered)",
+          "start": 26,
+          "end": 28
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "1-30 (vols 1-5) reordered; finale = 26-30",
+          "start": 1,
+          "end": 30,
+          "common": [
+            25
+          ]
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "49, 51 (49 altered: the Kayako farewell chat is restaged as the Himemiko town outing and Ookuninushi's love-isn't-taboo stance is inverted; ch 50's group date skipped - its beats were pulled into S1 ep10)",
+          "start": 49,
+          "end": 51,
+          "common": [
+            50
+          ]
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "96-101 (vol 17)",
+          "start": 96,
+          "end": 101,
+          "common": [
+            96,
+            97,
+            98,
+            99,
+            100,
+            101
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 11,
+      "episode_title": "The Familiar Goes Into Town",
+      "episode_type": "canon",
+      "sentence": "37-38 (vol 7 graft: Mizuki-in-town = ch 37; amusement-park date + hairpin gift = ch 38)",
+      "wait": "worded_entry",
+      "why": "37-38 (vol 7 graft: Mizuki-in-town = ch 37; amusement-park date + hairpin gift = ch 38)",
+      "writer": "manual",
+      "start": 37,
+      "end": 38,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "37-38",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): corrected zone facts: ep11 adapts vol 7 chs 37-38 grafted into S1, NOT material inside chs 1-30; the 'S1 inside chs 1-30' zone statement holds for eps 1-10 and 12-13 only. The ch30/31 season boundary itself stays clean (ch31 opens the morning after the ch30 festival)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "23-24",
+          "start": 23,
+          "end": 24
+        },
+        {
+          "episode": 10,
+          "episode_type": "mixed",
+          "sentence": "25, 50 (goukon merges ch 50's group date - Kohiruimaki, Tanaka, Sato, Yamada, Tomoe's jealous kick, snake-Mizuki scare - with ch 25's beats, restaged at Christmas; flashback half grafts ~chs 96-101 past-arc material)",
+          "start": 25,
+          "end": 50
+        }
+      ],
+      "after": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "26, 29, 27-28 (interleaved; Otohiko's test and the despair/leaving heavily altered)",
+          "start": 26,
+          "end": 28
+        },
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "1-30 (vols 1-5) reordered; finale = 26-30",
+          "start": 1,
+          "end": 30
+        }
+      ],
+      "partners": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "39-40 (chs 37-38 skipped here - already grafted into S1 ep11)",
+          "start": 39,
+          "end": 40,
+          "common": [
+            37,
+            38
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 12,
+      "episode_title": "Nanami Quits Being a God",
+      "episode_type": "canon",
+      "sentence": "26, 29, 27-28 (interleaved; Otohiko's test and the despair/leaving heavily altered)",
+      "wait": "worded_entry",
+      "why": "27-28 (interleaved; Otohiko's test and the despair/leaving heavily altered)",
+      "writer": "manual",
+      "start": 26,
+      "end": 28,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-30",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): S1 out of manga order; boundary ch 30 clean"
+        }
+      ],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "mixed",
+          "sentence": "25, 50 (goukon merges ch 50's group date - Kohiruimaki, Tanaka, Sato, Yamada, Tomoe's jealous kick, snake-Mizuki scare - with ch 25's beats, restaged at Christmas; flashback half grafts ~chs 96-101 past-arc material)",
+          "start": 25,
+          "end": 50
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "37-38 (vol 7 graft: Mizuki-in-town = ch 37; amusement-park date + hairpin gift = ch 38)",
+          "start": 37,
+          "end": 38
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "1-30 (vols 1-5) reordered; finale = 26-30",
+          "start": 1,
+          "end": 30
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "31-34 (compressed; Kayako-rival thread cut, chs 35-36's egg-contest resolution dropped and replaced by an anime library-purification finish built from ch 33-34 beats)",
+          "start": 31,
+          "end": 34
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "1-30 (vols 1-5) reordered; finale = 26-30",
+          "start": 1,
+          "end": 30,
+          "common": [
+            26,
+            27,
+            28,
+            29
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 13,
+      "episode_title": "I've Started the 'Being a God' Thing (Kamisama Kiss)",
+      "episode_type": "mixed",
+      "sentence": "1-30 (vols 1-5) reordered; finale = 26-30",
+      "wait": "uncountable_entry",
+      "why": "1-30 (vols 1-5) reordered (no chapter span)",
+      "writer": "manual",
+      "start": 1,
+      "end": 30,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-30",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): S1 out of manga order; boundary ch 30 clean"
+        }
+      ],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "37-38 (vol 7 graft: Mizuki-in-town = ch 37; amusement-park date + hairpin gift = ch 38)",
+          "start": 37,
+          "end": 38
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "26, 29, 27-28 (interleaved; Otohiko's test and the despair/leaving heavily altered)",
+          "start": 26,
+          "end": 28
+        }
+      ],
+      "after": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "31-34 (compressed; Kayako-rival thread cut, chs 35-36's egg-contest resolution dropped and replaced by an anime library-purification finish built from ch 33-34 beats)",
+          "start": 31,
+          "end": 34
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "39-40 (chs 37-38 skipped here - already grafted into S1 ep11)",
+          "start": 39,
+          "end": 40
+        }
+      ],
+      "partners": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "26, 29, 27-28 (interleaved; Otohiko's test and the despair/leaving heavily altered)",
+          "start": 26,
+          "end": 28,
+          "common": [
+            26,
+            27,
+            28,
+            29
+          ]
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "39-40 (chs 37-38 skipped here - already grafted into S1 ep11)",
+          "start": 39,
+          "end": 40,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 10,
+          "episode_type": "mixed",
+          "sentence": "25, 50 (goukon merges ch 50's group date - Kohiruimaki, Tanaka, Sato, Yamada, Tomoe's jealous kick, snake-Mizuki scare - with ch 25's beats, restaged at Christmas; flashback half grafts ~chs 96-101 past-arc material)",
+          "start": 25,
+          "end": 50,
+          "common": [
+            25
+          ]
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "23-24",
+          "start": 23,
+          "end": 24,
+          "common": [
+            23,
+            24
+          ]
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "21-22",
+          "start": 21,
+          "end": 22,
+          "common": [
+            21,
+            22
+          ]
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "19-20",
+          "start": 19,
+          "end": 20,
+          "common": [
+            19,
+            20
+          ]
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "49, 51 (49 altered: the Kayako farewell chat is restaged as the Himemiko town outing and Ookuninushi's love-isn't-taboo stance is inverted; ch 50's group date skipped - its beats were pulled into S1 ep10)",
+          "start": 49,
+          "end": 51,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "17-18",
+          "start": 17,
+          "end": 18,
+          "common": [
+            17,
+            18
+          ]
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "9-12",
+          "start": 9,
+          "end": 12,
+          "common": [
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "14-16",
+          "start": 14,
+          "end": 16,
+          "common": [
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "5-6",
+          "start": 5,
+          "end": 6,
+          "common": [
+            5,
+            6
+          ]
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "4, 7-8",
+          "start": 4,
+          "end": 8,
+          "common": [
+            4,
+            7,
+            8
+          ]
+        }
+      ],
+      "partners_more": 1
+    },
+    {
+      "episode": 14,
+      "episode_title": "I've Started the 'Being a God' Thing Again",
+      "episode_type": "canon",
+      "sentence": "31-34 (compressed; Kayako-rival thread cut, chs 35-36's egg-contest resolution dropped and replaced by an anime library-purification finish built from ch 33-34 beats)",
+      "wait": "worded_entry",
+      "why": "31-34 (compressed; Kayako-rival thread cut, chs 35-36's egg-contest resolution dropped and replaced by an anime library-purification finish built from ch 33-34 beats)",
+      "writer": "manual",
+      "start": 31,
+      "end": 34,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "31-64",
+          "note": "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): S2 zone statement superseding the ep25 season envelope: near-linear run 31-63 with chs 37-38 and 50 pre-consumed by S1 (eps 11 and 10), chs 35-36 dropped entirely (Kayako resolution), and ch 64 grafted forward into ep 24 ahead of 61-63; chs 65-66 (New Year demon market) adapted nowhere."
+        }
+      ],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "26, 29, 27-28 (interleaved; Otohiko's test and the despair/leaving heavily altered)",
+          "start": 26,
+          "end": 28
+        },
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "1-30 (vols 1-5) reordered; finale = 26-30",
+          "start": 1,
+          "end": 30
+        }
+      ],
+      "after": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "39-40 (chs 37-38 skipped here - already grafted into S1 ep11)",
+          "start": 39,
+          "end": 40
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "41-42, 43 (opening only: Yomi food-temptation/caveman mob + Izanami's summons)",
+          "start": 41,
+          "end": 42
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 15,
+      "episode_title": "The God Goes to Izumo",
+      "episode_type": "canon",
+      "sentence": "39-40 (chs 37-38 skipped here - already grafted into S1 ep11)",
+      "wait": "worded_entry",
+      "why": "39-40 (chs 37-38 skipped here - already grafted into S1 ep11)",
+      "writer": "manual",
+      "start": 39,
+      "end": 40,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "31-64",
+          "note": "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): S2 zone statement superseding the ep25 season envelope: near-linear run 31-63 with chs 37-38 and 50 pre-consumed by S1 (eps 11 and 10), chs 35-36 dropped entirely (Kayako resolution), and ch 64 grafted forward into ep 24 ahead of 61-63; chs 65-66 (New Year demon market) adapted nowhere."
+        }
+      ],
+      "before": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "1-30 (vols 1-5) reordered; finale = 26-30",
+          "start": 1,
+          "end": 30
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "31-34 (compressed; Kayako-rival thread cut, chs 35-36's egg-contest resolution dropped and replaced by an anime library-purification finish built from ch 33-34 beats)",
+          "start": 31,
+          "end": 34
+        }
+      ],
+      "after": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "41-42, 43 (opening only: Yomi food-temptation/caveman mob + Izanami's summons)",
+          "start": 41,
+          "end": 42
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "43-45, 46 (opening only: Kirihito-Tomoe standoff and departure)",
+          "start": 43,
+          "end": 45
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "1-30 (vols 1-5) reordered; finale = 26-30",
+          "start": 1,
+          "end": 30,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "37-38 (vol 7 graft: Mizuki-in-town = ch 37; amusement-park date + hairpin gift = ch 38)",
+          "start": 37,
+          "end": 38,
+          "common": [
+            37,
+            38
+          ]
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "49, 51 (49 altered: the Kayako farewell chat is restaged as the Himemiko town outing and Ookuninushi's love-isn't-taboo stance is inverted; ch 50's group date skipped - its beats were pulled into S1 ep10)",
+          "start": 49,
+          "end": 51,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-3",
+          "start": 1,
+          "end": 3,
+          "common": [
+            1
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "The God Falls Into the Netherworld",
+      "episode_type": "canon",
+      "sentence": "41-42, 43 (opening only: Yomi food-temptation/caveman mob + Izanami's summons)",
+      "wait": "worded_entry",
+      "why": "43 (opening only: Yomi food-temptation/caveman mob + Izanami's summons)",
+      "writer": "manual",
+      "start": 41,
+      "end": 42,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "31-64",
+          "note": "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): S2 zone statement superseding the ep25 season envelope: near-linear run 31-63 with chs 37-38 and 50 pre-consumed by S1 (eps 11 and 10), chs 35-36 dropped entirely (Kayako resolution), and ch 64 grafted forward into ep 24 ahead of 61-63; chs 65-66 (New Year demon market) adapted nowhere."
+        }
+      ],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "31-34 (compressed; Kayako-rival thread cut, chs 35-36's egg-contest resolution dropped and replaced by an anime library-purification finish built from ch 33-34 beats)",
+          "start": 31,
+          "end": 34
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "39-40 (chs 37-38 skipped here - already grafted into S1 ep11)",
+          "start": 39,
+          "end": 40
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "43-45, 46 (opening only: Kirihito-Tomoe standoff and departure)",
+          "start": 43,
+          "end": 45
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "46-48",
+          "start": 46,
+          "end": 48
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "43-45, 46 (opening only: Kirihito-Tomoe standoff and departure)",
+          "start": 43,
+          "end": 45,
+          "common": [
+            43
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "The God Races Across the Netherworld",
+      "episode_type": "canon",
+      "sentence": "43-45, 46 (opening only: Kirihito-Tomoe standoff and departure)",
+      "wait": "worded_entry",
+      "why": "46 (opening only: Kirihito-Tomoe standoff and departure)",
+      "writer": "manual",
+      "start": 43,
+      "end": 45,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "31-64",
+          "note": "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): S2 zone statement superseding the ep25 season envelope: near-linear run 31-63 with chs 37-38 and 50 pre-consumed by S1 (eps 11 and 10), chs 35-36 dropped entirely (Kayako resolution), and ch 64 grafted forward into ep 24 ahead of 61-63; chs 65-66 (New Year demon market) adapted nowhere."
+        }
+      ],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "39-40 (chs 37-38 skipped here - already grafted into S1 ep11)",
+          "start": 39,
+          "end": 40
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "41-42, 43 (opening only: Yomi food-temptation/caveman mob + Izanami's summons)",
+          "start": 41,
+          "end": 42
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "46-48",
+          "start": 46,
+          "end": 48
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "49, 51 (49 altered: the Kayako farewell chat is restaged as the Himemiko town outing and Ookuninushi's love-isn't-taboo stance is inverted; ch 50's group date skipped - its beats were pulled into S1 ep10)",
+          "start": 49,
+          "end": 51
+        }
+      ],
+      "partners": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "41-42, 43 (opening only: Yomi food-temptation/caveman mob + Izanami's summons)",
+          "start": 41,
+          "end": 42,
+          "common": [
+            43
+          ]
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "46-48",
+          "start": 46,
+          "end": 48,
+          "common": [
+            46
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 18,
+      "episode_title": "The God Makes Her Second Romantic Confession",
+      "episode_type": "canon",
+      "sentence": "46-48",
+      "wait": "shared_chapter",
+      "why": "46, also ep 17",
+      "writer": "manual",
+      "start": 46,
+      "end": 48,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "31-64",
+          "note": "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): S2 zone statement superseding the ep25 season envelope: near-linear run 31-63 with chs 37-38 and 50 pre-consumed by S1 (eps 11 and 10), chs 35-36 dropped entirely (Kayako resolution), and ch 64 grafted forward into ep 24 ahead of 61-63; chs 65-66 (New Year demon market) adapted nowhere."
+        }
+      ],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "41-42, 43 (opening only: Yomi food-temptation/caveman mob + Izanami's summons)",
+          "start": 41,
+          "end": 42
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "43-45, 46 (opening only: Kirihito-Tomoe standoff and departure)",
+          "start": 43,
+          "end": 45
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "49, 51 (49 altered: the Kayako farewell chat is restaged as the Himemiko town outing and Ookuninushi's love-isn't-taboo stance is inverted; ch 50's group date skipped - its beats were pulled into S1 ep10)",
+          "start": 49,
+          "end": 51
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "52-53 (plus ch 51's tail: Botanmaru's mountain-trouble plea)",
+          "start": 52,
+          "end": 53
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "43-45, 46 (opening only: Kirihito-Tomoe standoff and departure)",
+          "start": 43,
+          "end": 45,
+          "common": [
+            46
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 19,
+      "episode_title": "The God Meets a Little Tengu",
+      "episode_type": "canon",
+      "sentence": "49, 51 (49 altered: the Kayako farewell chat is restaged as the Himemiko town outing and Ookuninushi's love-isn't-taboo stance is inverted; ch 50's group date skipped - its beats were pulled into S1 ep10)",
+      "wait": "worded_entry",
+      "why": "51 (49 altered: the Kayako farewell chat is restaged as the Himemiko town outing and Ookuninushi's love-isn't-taboo stance is inverted; ch 50's group date skipped - its beats were pulled into S1 ep10)",
+      "writer": "manual",
+      "start": 49,
+      "end": 51,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "31-64",
+          "note": "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): S2 zone statement superseding the ep25 season envelope: near-linear run 31-63 with chs 37-38 and 50 pre-consumed by S1 (eps 11 and 10), chs 35-36 dropped entirely (Kayako resolution), and ch 64 grafted forward into ep 24 ahead of 61-63; chs 65-66 (New Year demon market) adapted nowhere."
+        }
+      ],
+      "before": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "43-45, 46 (opening only: Kirihito-Tomoe standoff and departure)",
+          "start": 43,
+          "end": 45
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "46-48",
+          "start": 46,
+          "end": 48
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "52-53 (plus ch 51's tail: Botanmaru's mountain-trouble plea)",
+          "start": 52,
+          "end": 53
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "54-55, 56 (opening only: the grand entrance past the front gate)",
+          "start": 54,
+          "end": 55
+        }
+      ],
+      "partners": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "52-53 (plus ch 51's tail: Botanmaru's mountain-trouble plea)",
+          "start": 52,
+          "end": 53,
+          "common": [
+            51
+          ]
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "39-40 (chs 37-38 skipped here - already grafted into S1 ep11)",
+          "start": 39,
+          "end": 40,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "1-30 (vols 1-5) reordered; finale = 26-30",
+          "start": 1,
+          "end": 30,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 10,
+          "episode_type": "mixed",
+          "sentence": "25, 50 (goukon merges ch 50's group date - Kohiruimaki, Tanaka, Sato, Yamada, Tomoe's jealous kick, snake-Mizuki scare - with ch 25's beats, restaged at Christmas; flashback half grafts ~chs 96-101 past-arc material)",
+          "start": 25,
+          "end": 50,
+          "common": [
+            50
+          ]
+        },
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-3",
+          "start": 1,
+          "end": 3,
+          "common": [
+            1
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 20,
+      "episode_title": "The God Goes to Mount Kurama",
+      "episode_type": "canon",
+      "sentence": "52-53 (plus ch 51's tail: Botanmaru's mountain-trouble plea)",
+      "wait": "worded_entry",
+      "why": "52-53 (plus ch 51's tail: Botanmaru's mountain-trouble plea)",
+      "writer": "manual",
+      "start": 52,
+      "end": 53,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "31-64",
+          "note": "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): S2 zone statement superseding the ep25 season envelope: near-linear run 31-63 with chs 37-38 and 50 pre-consumed by S1 (eps 11 and 10), chs 35-36 dropped entirely (Kayako resolution), and ch 64 grafted forward into ep 24 ahead of 61-63; chs 65-66 (New Year demon market) adapted nowhere."
+        }
+      ],
+      "before": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "46-48",
+          "start": 46,
+          "end": 48
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "49, 51 (49 altered: the Kayako farewell chat is restaged as the Himemiko town outing and Ookuninushi's love-isn't-taboo stance is inverted; ch 50's group date skipped - its beats were pulled into S1 ep10)",
+          "start": 49,
+          "end": 51
+        }
+      ],
+      "after": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "54-55, 56 (opening only: the grand entrance past the front gate)",
+          "start": 54,
+          "end": 55
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "56-58 (58 only through the ward-break/compound purification; its cavern tail opens ep 23)",
+          "start": 56,
+          "end": 58
+        }
+      ],
+      "partners": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "49, 51 (49 altered: the Kayako farewell chat is restaged as the Himemiko town outing and Ookuninushi's love-isn't-taboo stance is inverted; ch 50's group date skipped - its beats were pulled into S1 ep10)",
+          "start": 49,
+          "end": 51,
+          "common": [
+            51
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 21,
+      "episode_title": "The God Sneaks In",
+      "episode_type": "canon",
+      "sentence": "54-55, 56 (opening only: the grand entrance past the front gate)",
+      "wait": "worded_entry",
+      "why": "56 (opening only: the grand entrance past the front gate)",
+      "writer": "manual",
+      "start": 54,
+      "end": 55,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "31-64",
+          "note": "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): S2 zone statement superseding the ep25 season envelope: near-linear run 31-63 with chs 37-38 and 50 pre-consumed by S1 (eps 11 and 10), chs 35-36 dropped entirely (Kayako resolution), and ch 64 grafted forward into ep 24 ahead of 61-63; chs 65-66 (New Year demon market) adapted nowhere."
+        }
+      ],
+      "before": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "49, 51 (49 altered: the Kayako farewell chat is restaged as the Himemiko town outing and Ookuninushi's love-isn't-taboo stance is inverted; ch 50's group date skipped - its beats were pulled into S1 ep10)",
+          "start": 49,
+          "end": 51
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "52-53 (plus ch 51's tail: Botanmaru's mountain-trouble plea)",
+          "start": 52,
+          "end": 53
+        }
+      ],
+      "after": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "56-58 (58 only through the ward-break/compound purification; its cavern tail opens ep 23)",
+          "start": 56,
+          "end": 58
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "58 (tail: soul hunt, Raijiuyuu cavern, Jiro shields Nanami), 59-60",
+          "start": 59,
+          "end": 60
+        }
+      ],
+      "partners": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "56-58 (58 only through the ward-break/compound purification; its cavern tail opens ep 23)",
+          "start": 56,
+          "end": 58,
+          "common": [
+            56
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 22,
+      "episode_title": "The God Is Blindsided",
+      "episode_type": "canon",
+      "sentence": "56-58 (58 only through the ward-break/compound purification; its cavern tail opens ep 23)",
+      "wait": "worded_entry",
+      "why": "56-58 (58 only through the ward-break/compound purification; its cavern tail opens ep 23)",
+      "writer": "manual",
+      "start": 56,
+      "end": 58,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "31-64",
+          "note": "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): S2 zone statement superseding the ep25 season envelope: near-linear run 31-63 with chs 37-38 and 50 pre-consumed by S1 (eps 11 and 10), chs 35-36 dropped entirely (Kayako resolution), and ch 64 grafted forward into ep 24 ahead of 61-63; chs 65-66 (New Year demon market) adapted nowhere."
+        }
+      ],
+      "before": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "52-53 (plus ch 51's tail: Botanmaru's mountain-trouble plea)",
+          "start": 52,
+          "end": 53
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "54-55, 56 (opening only: the grand entrance past the front gate)",
+          "start": 54,
+          "end": 55
+        }
+      ],
+      "after": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "58 (tail: soul hunt, Raijiuyuu cavern, Jiro shields Nanami), 59-60",
+          "start": 59,
+          "end": 60
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "64 (Kirihito's stone-mirror Yomi expedition with Yatori - body on the flame mountain, forced retreat, mirror smashed - pulled forward from the vol-11 side story), 61",
+          "start": 64,
+          "end": 64
+        }
+      ],
+      "partners": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "54-55, 56 (opening only: the grand entrance past the front gate)",
+          "start": 54,
+          "end": 55,
+          "common": [
+            56
+          ]
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "58 (tail: soul hunt, Raijiuyuu cavern, Jiro shields Nanami), 59-60",
+          "start": 59,
+          "end": 60,
+          "common": [
+            58
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 23,
+      "episode_title": "The God Receives a Romantic Confession",
+      "episode_type": "canon",
+      "sentence": "58 (tail: soul hunt, Raijiuyuu cavern, Jiro shields Nanami), 59-60",
+      "wait": "worded_entry",
+      "why": "58 (tail: soul hunt, Raijiuyuu cavern, Jiro shields Nanami)",
+      "writer": "manual",
+      "start": 59,
+      "end": 60,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "31-64",
+          "note": "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): S2 zone statement superseding the ep25 season envelope: near-linear run 31-63 with chs 37-38 and 50 pre-consumed by S1 (eps 11 and 10), chs 35-36 dropped entirely (Kayako resolution), and ch 64 grafted forward into ep 24 ahead of 61-63; chs 65-66 (New Year demon market) adapted nowhere."
+        }
+      ],
+      "before": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "54-55, 56 (opening only: the grand entrance past the front gate)",
+          "start": 54,
+          "end": 55
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "56-58 (58 only through the ward-break/compound purification; its cavern tail opens ep 23)",
+          "start": 56,
+          "end": 58
+        }
+      ],
+      "after": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "64 (Kirihito's stone-mirror Yomi expedition with Yatori - body on the flame mountain, forced retreat, mirror smashed - pulled forward from the vol-11 side story), 61",
+          "start": 64,
+          "end": 64
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "62-63 (memory dive resolution + Toshigami; zodiac dragon changed to a sheep for 2015)",
+          "start": 62,
+          "end": 63
+        }
+      ],
+      "partners": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "56-58 (58 only through the ward-break/compound purification; its cavern tail opens ep 23)",
+          "start": 56,
+          "end": 58,
+          "common": [
+            58
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "The God Goes Back to Being a Child",
+      "episode_type": "canon",
+      "sentence": "64 (Kirihito's stone-mirror Yomi expedition with Yatori - body on the flame mountain, forced retreat, mirror smashed - pulled forward from the vol-11 side story), 61",
+      "wait": "worded_entry",
+      "why": "64 (Kirihito's stone-mirror Yomi expedition with Yatori - body on the flame mountain, forced retreat, mirror smashed - pulled forward from the vol-11 side story)",
+      "writer": "manual",
+      "start": 64,
+      "end": 64,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "31-64",
+          "note": "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): S2 zone statement superseding the ep25 season envelope: near-linear run 31-63 with chs 37-38 and 50 pre-consumed by S1 (eps 11 and 10), chs 35-36 dropped entirely (Kayako resolution), and ch 64 grafted forward into ep 24 ahead of 61-63; chs 65-66 (New Year demon market) adapted nowhere."
+        }
+      ],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "56-58 (58 only through the ward-break/compound purification; its cavern tail opens ep 23)",
+          "start": 56,
+          "end": 58
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "58 (tail: soul hunt, Raijiuyuu cavern, Jiro shields Nanami), 59-60",
+          "start": 59,
+          "end": 60
+        }
+      ],
+      "after": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "62-63 (memory dive resolution + Toshigami; zodiac dragon changed to a sheep for 2015)",
+          "start": 62,
+          "end": 63
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "80-85 (vol 14)",
+          "start": 80,
+          "end": 85
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 25,
+      "episode_title": "The God Receives a Marriage Proposal",
+      "episode_type": "canon",
+      "sentence": "62-63 (memory dive resolution + Toshigami; zodiac dragon changed to a sheep for 2015)",
+      "wait": "worded_entry",
+      "why": "62-63 (memory dive resolution + Toshigami; zodiac dragon changed to a sheep for 2015)",
+      "writer": "manual",
+      "start": 62,
+      "end": 63,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "31-64",
+          "note": "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): S2 zone statement superseding the ep25 season envelope: near-linear run 31-63 with chs 37-38 and 50 pre-consumed by S1 (eps 11 and 10), chs 35-36 dropped entirely (Kayako resolution), and ch 64 grafted forward into ep 24 ahead of 61-63; chs 65-66 (New Year demon market) adapted nowhere."
+        }
+      ],
+      "before": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "58 (tail: soul hunt, Raijiuyuu cavern, Jiro shields Nanami), 59-60",
+          "start": 59,
+          "end": 60
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "64 (Kirihito's stone-mirror Yomi expedition with Yatori - body on the flame mountain, forced retreat, mirror smashed - pulled forward from the vol-11 side story), 61",
+          "start": 64,
+          "end": 64
+        }
+      ],
+      "after": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "80-85 (vol 14)",
+          "start": 80,
+          "end": 85
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "96-101 (vol 17)",
+          "start": 96,
+          "end": 101
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 26,
+      "episode_title": "The God Leaps Into the Past",
+      "episode_type": "canon",
+      "sentence": "80-85 (vol 14)",
+      "wait": "worded_entry",
+      "why": "80-85 (vol 14)",
+      "writer": "manual",
+      "start": 80,
+      "end": 85,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "80-101",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): past arc (22 chs) in 4 OADs; OAD2≈86-89, OAD3≈90-95 inferred"
+        }
+      ],
+      "before": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "64 (Kirihito's stone-mirror Yomi expedition with Yatori - body on the flame mountain, forced retreat, mirror smashed - pulled forward from the vol-11 side story), 61",
+          "start": 64,
+          "end": 64
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "62-63 (memory dive resolution + Toshigami; zodiac dragon changed to a sheep for 2015)",
+          "start": 62,
+          "end": 63
+        }
+      ],
+      "after": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "96-101 (vol 17)",
+          "start": 96,
+          "end": 101
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "146-149 (vol 25, timeskip)",
+          "start": 146,
+          "end": 149
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 29,
+      "episode_title": "The God Meets Someone",
+      "episode_type": "canon",
+      "sentence": "96-101 (vol 17)",
+      "wait": "worded_entry",
+      "why": "96-101 (vol 17)",
+      "writer": "manual",
+      "start": 96,
+      "end": 101,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "80-101",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): past arc (22 chs) in 4 OADs; OAD2≈86-89, OAD3≈90-95 inferred"
+        }
+      ],
+      "before": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "62-63 (memory dive resolution + Toshigami; zodiac dragon changed to a sheep for 2015)",
+          "start": 62,
+          "end": 63
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "80-85 (vol 14)",
+          "start": 80,
+          "end": 85
+        }
+      ],
+      "after": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "146-149 (vol 25, timeskip)",
+          "start": 146,
+          "end": 149
+        }
+      ],
+      "partners": [
+        {
+          "episode": 10,
+          "episode_type": "mixed",
+          "sentence": "25, 50 (goukon merges ch 50's group date - Kohiruimaki, Tanaka, Sato, Yamada, Tomoe's jealous kick, snake-Mizuki scare - with ch 25's beats, restaged at Christmas; flashback half grafts ~chs 96-101 past-arc material)",
+          "start": 25,
+          "end": 50,
+          "common": [
+            96,
+            97,
+            98,
+            99,
+            100,
+            101
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 30,
+      "episode_title": "The God at the Eve of Marriage",
+      "episode_type": "canon",
+      "sentence": "146-149 (vol 25, timeskip)",
+      "wait": "worded_entry",
+      "why": "146-149 (vol 25, timeskip)",
+      "writer": "manual",
+      "start": 146,
+      "end": 149,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "146-149",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): manga shows the shrine return with their son; OVA only a glimpse"
+        }
+      ],
+      "before": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "80-85 (vol 14)",
+          "start": 80,
+          "end": 85
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "96-101 (vol 17)",
+          "start": 96,
+          "end": 101
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

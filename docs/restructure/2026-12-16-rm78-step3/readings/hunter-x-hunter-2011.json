@@ -1,0 +1,237 @@
+{
+ "series_id": "hunter-x-hunter-2011",
+ "lists": [
+  {
+   "episode": 82,
+   "sentence": "192-194",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 192,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "192-194"
+    },
+    {
+     "chapter": 193,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "192-194"
+    },
+    {
+     "chapter": 194,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "192-194"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 83 reads '288 (p.9-10), 194 (p.6-7, 10-15), 195-196': 194 is split at the boundary, so partially_adapted here. Ep 81 '191-192' shares 192 bare, so it stays whole."
+  },
+  {
+   "episode": 83,
+   "sentence": "288 (p.9-10), 194 (p.6-7, 10-15), 195-196",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 288,
+     "extent": "moved_scene",
+     "pages_from": 9,
+     "pages_to": 10,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "a flash-forward",
+     "read_from": "288 (p.9-10)"
+    },
+    {
+     "chapter": 194,
+     "extent": "partially_adapted",
+     "pages_from": 6,
+     "pages_to": 7,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "194 (p.6-7, 10-15)"
+    },
+    {
+     "chapter": 194,
+     "extent": "partially_adapted",
+     "pages_from": 10,
+     "pages_to": 15,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "194 (p.6-7, 10-15)"
+    },
+    {
+     "chapter": 195,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "195-196"
+    },
+    {
+     "chapter": 196,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "195-196"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "288 is far from the 194-196 run and the note calls it a graft (flash-forward), so moved scene; its linear adaptation is eps 121-122 (they list 288), a later episode, so not reshown. 194 just before stored START 195, partial; ep 82 has 194 bare."
+  },
+  {
+   "episode": 121,
+   "sentence": "286-290",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 286,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "286-290"
+    },
+    {
+     "chapter": 287,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "286-290"
+    },
+    {
+     "chapter": 288,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "286-290"
+    },
+    {
+     "chapter": 289,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "286-290"
+    },
+    {
+     "chapter": 290,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "286-290"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 122 '287-288, 290', ep 125 '290-291, ...' and ep 127 share chapters bare; ep 83 takes 288 (p.9-10), a scrap. Nothing changes here."
+  },
+  {
+   "episode": 122,
+   "sentence": "287-288, 290",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 287,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "287-288"
+    },
+    {
+     "chapter": 288,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "287-288"
+    },
+    {
+     "chapter": 290,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "290"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "287 and 288 lie outside the stored START 290 to END 290; bare, so they stay whole. Ep 121 '286-290' lists the same chapters bare."
+  }
+ ]
+}

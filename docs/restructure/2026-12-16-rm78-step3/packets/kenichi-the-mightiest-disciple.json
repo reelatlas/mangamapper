@@ -1,0 +1,533 @@
+{
+  "series_id": "kenichi-the-mightiest-disciple",
+  "title": "Kenichi: The Mightiest Disciple",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 51,
+      "episode_title": "Attack on Ryozanpaku",
+      "episode_type": "mixed",
+      "sentence": "144, 145 (elements only; bulk of 145 in ep 53)",
+      "wait": "worded_entry",
+      "why": "145 (elements only; bulk of 145 in ep 53)",
+      "writer": "manual",
+      "start": 144,
+      "end": 145,
+      "notes": [],
+      "before": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "101-103",
+          "start": 101,
+          "end": 103
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "103-105",
+          "start": 103,
+          "end": 105
+        }
+      ],
+      "after": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "158-166 (Spark arc; wiki marks 157, the arc opening, as unadapted — OVA page says 'most of the Spark arc')",
+          "start": 158,
+          "end": 166
+        },
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "145-146, 148-150 (147 unmarked on wiki chapter page but inside the Eclair arc 144-150 — presumed covered)",
+          "start": 145,
+          "end": 150
+        }
+      ],
+      "partners": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "145-146, 148-150 (147 unmarked on wiki chapter page but inside the Eclair arc 144-150 — presumed covered)",
+          "start": 145,
+          "end": 150,
+          "common": [
+            144,
+            145
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 52,
+      "episode_title": "The girl that came from China",
+      "episode_type": "canon",
+      "sentence": "158-166 (Spark arc; wiki marks 157, the arc opening, as unadapted — OVA page says 'most of the Spark arc')",
+      "wait": "worded_entry",
+      "why": "158-166 (Spark arc; wiki marks 157, the arc opening, as unadapted — OVA page says 'most of the Spark arc')",
+      "writer": "manual",
+      "start": 158,
+      "end": 166,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "145-150, 158-166",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): airing order swaps the arcs: ep 52 adapts Spark (158-166) before ep 53 returns to finish the Christopher Eclair arc (145-150)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "103-105",
+          "start": 103,
+          "end": 105
+        },
+        {
+          "episode": 51,
+          "episode_type": "mixed",
+          "sentence": "144, 145 (elements only; bulk of 145 in ep 53)",
+          "start": 144,
+          "end": 145
+        }
+      ],
+      "after": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "145-146, 148-150 (147 unmarked on wiki chapter page but inside the Eclair arc 144-150 — presumed covered)",
+          "start": 145,
+          "end": 150
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "167, 170-172 (168-169 unmarked on wiki chapter pages — possibly compressed or skipped)",
+          "start": 167,
+          "end": 172
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 53,
+      "episode_title": "The Gorgeous Assassin",
+      "episode_type": "canon",
+      "sentence": "145-146, 148-150 (147 unmarked on wiki chapter page but inside the Eclair arc 144-150 — presumed covered)",
+      "wait": "worded_entry",
+      "why": "148-150 (147 unmarked on wiki chapter page but inside the Eclair arc 144-150 — presumed covered)",
+      "writer": "manual",
+      "start": 145,
+      "end": 150,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "145-150, 158-166",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): airing order swaps the arcs: ep 52 adapts Spark (158-166) before ep 53 returns to finish the Christopher Eclair arc (145-150)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 51,
+          "episode_type": "mixed",
+          "sentence": "144, 145 (elements only; bulk of 145 in ep 53)",
+          "start": 144,
+          "end": 145
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "158-166 (Spark arc; wiki marks 157, the arc opening, as unadapted — OVA page says 'most of the Spark arc')",
+          "start": 158,
+          "end": 166
+        }
+      ],
+      "after": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "167, 170-172 (168-169 unmarked on wiki chapter pages — possibly compressed or skipped)",
+          "start": 167,
+          "end": 172
+        },
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "106-109 (Apachai Flashback arc — the exact chapters the 2006 TV series skipped between our eps 39-40)",
+          "start": 106,
+          "end": 109
+        }
+      ],
+      "partners": [
+        {
+          "episode": 51,
+          "episode_type": "mixed",
+          "sentence": "144, 145 (elements only; bulk of 145 in ep 53)",
+          "start": 144,
+          "end": 145,
+          "common": [
+            144,
+            145
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 54,
+      "episode_title": "Beautiful Wings",
+      "episode_type": "canon",
+      "sentence": "167, 170-172 (168-169 unmarked on wiki chapter pages — possibly compressed or skipped)",
+      "wait": "worded_entry",
+      "why": "170-172 (168-169 unmarked on wiki chapter pages — possibly compressed or skipped)",
+      "writer": "manual",
+      "start": 167,
+      "end": 172,
+      "notes": [],
+      "before": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "158-166 (Spark arc; wiki marks 157, the arc opening, as unadapted — OVA page says 'most of the Spark arc')",
+          "start": 158,
+          "end": 166
+        },
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "145-146, 148-150 (147 unmarked on wiki chapter page but inside the Eclair arc 144-150 — presumed covered)",
+          "start": 145,
+          "end": 150
+        }
+      ],
+      "after": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "106-109 (Apachai Flashback arc — the exact chapters the 2006 TV series skipped between our eps 39-40)",
+          "start": 106,
+          "end": 109
+        },
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "175-177",
+          "start": 175,
+          "end": 177
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 55,
+      "episode_title": "Reaper vs. Devil",
+      "episode_type": "canon",
+      "sentence": "106-109 (Apachai Flashback arc — the exact chapters the 2006 TV series skipped between our eps 39-40)",
+      "wait": "worded_entry",
+      "why": "106-109 (Apachai Flashback arc — the exact chapters the 2006 TV series skipped between our eps 39-40)",
+      "writer": "manual",
+      "start": 106,
+      "end": 109,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "106-109",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): backfills the Apachai Flashback arc the 2006 TV series skipped (our ep 39 continue->110); sits mid-Yami-saga in the OAD run"
+        }
+      ],
+      "before": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "145-146, 148-150 (147 unmarked on wiki chapter page but inside the Eclair arc 144-150 — presumed covered)",
+          "start": 145,
+          "end": 150
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "167, 170-172 (168-169 unmarked on wiki chapter pages — possibly compressed or skipped)",
+          "start": 167,
+          "end": 172
+        }
+      ],
+      "after": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "175-177",
+          "start": 175,
+          "end": 177
+        },
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "178-179, 180 (first half only per Battle 180 infobox)",
+          "start": 178,
+          "end": 180
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 57,
+      "episode_title": "Conviction concentrated in one's Fist",
+      "episode_type": "canon",
+      "sentence": "178-179, 180 (first half only per Battle 180 infobox)",
+      "wait": "worded_entry",
+      "why": "180 (first half only per Battle 180 infobox)",
+      "writer": "manual",
+      "start": 178,
+      "end": 180,
+      "notes": [],
+      "before": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "106-109 (Apachai Flashback arc — the exact chapters the 2006 TV series skipped between our eps 39-40)",
+          "start": 106,
+          "end": 109
+        },
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "175-177",
+          "start": 175,
+          "end": 177
+        }
+      ],
+      "after": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "173-174 (Takeda finds James Shiba — deferred from earlier in the YOMI Introduction arc)",
+          "start": 173,
+          "end": 174
+        },
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "193-195 (Bankruptcy-arc underground-arena core; arc opening 189-192 skipped)",
+          "start": 193,
+          "end": 195
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 58,
+      "episode_title": "The God of Destruction Under the Tracks",
+      "episode_type": "canon",
+      "sentence": "173-174 (Takeda finds James Shiba — deferred from earlier in the YOMI Introduction arc)",
+      "wait": "worded_entry",
+      "why": "173-174 (Takeda finds James Shiba — deferred from earlier in the YOMI Introduction arc)",
+      "writer": "manual",
+      "start": 173,
+      "end": 174,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "173-174",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Takeda/Shiba chapters precede eps 56-57's Boris material (175-180) in the manga but air after it"
+        }
+      ],
+      "before": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "175-177",
+          "start": 175,
+          "end": 177
+        },
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "178-179, 180 (first half only per Battle 180 infobox)",
+          "start": 178,
+          "end": 180
+        }
+      ],
+      "after": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "193-195 (Bankruptcy-arc underground-arena core; arc opening 189-192 skipped)",
+          "start": 193,
+          "end": 195
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "181-184 (184 concludes in ep 61)",
+          "start": 181,
+          "end": 184
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 59,
+      "episode_title": "Anonymous (18 years)",
+      "episode_type": "canon",
+      "sentence": "193-195 (Bankruptcy-arc underground-arena core; arc opening 189-192 skipped)",
+      "wait": "worded_entry",
+      "why": "193-195 (Bankruptcy-arc underground-arena core; arc opening 189-192 skipped)",
+      "writer": "manual",
+      "start": 193,
+      "end": 195,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "193-195",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Bankruptcy-arc material aired before the Snow Summit chapters (181-188, eps 60-61) that precede it in the manga; arc opening 189-192 skipped"
+        }
+      ],
+      "before": [
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "178-179, 180 (first half only per Battle 180 infobox)",
+          "start": 178,
+          "end": 180
+        },
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "173-174 (Takeda finds James Shiba — deferred from earlier in the YOMI Introduction arc)",
+          "start": 173,
+          "end": 174
+        }
+      ],
+      "after": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "181-184 (184 concludes in ep 61)",
+          "start": 181,
+          "end": 184
+        },
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "184 (conclusion), 185-188, 196 (first half — epilogue graft: the DofD invitation)",
+          "start": 184,
+          "end": 188
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 60,
+      "episode_title": "The King of Tidat, Part 1",
+      "episode_type": "canon",
+      "sentence": "181-184 (184 concludes in ep 61)",
+      "wait": "worded_entry",
+      "why": "181-184 (184 concludes in ep 61)",
+      "writer": "manual",
+      "start": 181,
+      "end": 184,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "181-184 after 195",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): reorder regime (batch 17): the OAD block (rows 51-61) adapts the Yami/YOMI saga out of manga order — Spark 158-166 before Eclair 145-150, a backfill of TV-skipped 106-109, then Boris 175-180 before 173-174 | this episode's record sits below ep 59 (ch 195) — reorder, rendered as stored"
+        }
+      ],
+      "before": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "173-174 (Takeda finds James Shiba — deferred from earlier in the YOMI Introduction arc)",
+          "start": 173,
+          "end": 174
+        },
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "193-195 (Bankruptcy-arc underground-arena core; arc opening 189-192 skipped)",
+          "start": 193,
+          "end": 195
+        }
+      ],
+      "after": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "184 (conclusion), 185-188, 196 (first half — epilogue graft: the DofD invitation)",
+          "start": 184,
+          "end": 188
+        }
+      ],
+      "partners": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "184 (conclusion), 185-188, 196 (first half — epilogue graft: the DofD invitation)",
+          "start": 184,
+          "end": 188,
+          "common": [
+            184
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 61,
+      "episode_title": "The King of Tidat, Part 2",
+      "episode_type": "canon",
+      "sentence": "184 (conclusion), 185-188, 196 (first half — epilogue graft: the DofD invitation)",
+      "wait": "worded_entry",
+      "why": "184 (conclusion)",
+      "writer": "manual",
+      "start": 184,
+      "end": 188,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "196 (first half)",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): finale epilogue grafts the first half of Battle 196 (DofD invitation) onto the Snow Summit conclusion"
+        }
+      ],
+      "before": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "193-195 (Bankruptcy-arc underground-arena core; arc opening 189-192 skipped)",
+          "start": 193,
+          "end": 195
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "181-184 (184 concludes in ep 61)",
+          "start": 181,
+          "end": 184
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "181-184 (184 concludes in ep 61)",
+          "start": 181,
+          "end": 184,
+          "common": [
+            184
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

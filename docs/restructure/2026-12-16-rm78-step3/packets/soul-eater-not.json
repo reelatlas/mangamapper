@@ -1,0 +1,29 @@
+{
+  "series_id": "soul-eater-not",
+  "title": "Soul Eater Not!",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 12,
+      "episode_title": "Soul Resonance!",
+      "episode_type": "canon",
+      "sentence": "40-42 (ch 40 from the Anya-vs-Meme fight onward; ep 11 already carried ch 40's opening arrival at the bell tower)",
+      "wait": "worded_entry",
+      "why": "40-42 (ch 40 from the Anya-vs-Meme fight onward; ep 11 already carried ch 40's opening arrival at the bell tower)",
+      "writer": "manual",
+      "start": 40,
+      "end": 42,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "40-42",
+          "note": "Same climax, heavily restaged. Anime-exclusive: Tsugumi's Flying Halberd form (in the manga the trio borrow Master's moped and have no flight), Clay fighting in human form with a bladed forearm, a Traitor stabbing himself, the Liz/Patty-with-Kid spring scene, and Sid Barrett's post-credit resurrection (never shown in the manga; also cut from Funimation's US release). Cut from the anime: Death, Death the Kid and all eight Death Scythes arriving to collect Shaula's soul, Akane+Clay's assist in the final fight, the EAT meister Tom, Meme's Texas Mask alias, and Tsugumi's interim third meister Ao Hoshino. Changed: Meme is freed by Tsugumi singing 'Kimi ga Ireba' instead of by her apology. ja-WP's own 'differences from the original' list names the same two headline items (the soul-resonance flight; no Death / Death Scythes on screen). [batch 20 wave 7 (2026-08-28; Sean ruled)]"
+        }
+      ],
+      "before": [],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

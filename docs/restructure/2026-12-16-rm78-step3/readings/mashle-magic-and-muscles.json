@@ -1,0 +1,51 @@
+{
+ "series_id": "mashle-magic-and-muscles",
+ "lists": [
+  {
+   "episode": 24,
+   "sentence": "73-74 + graft: 81 (mob-reveal epilogue pulled forward from the Tri-Magic-Athalon arc; episode title = ch 81's title)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 73,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "73-74"
+    },
+    {
+     "chapter": 74,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "73-74"
+    },
+    {
+     "chapter": 81,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "mob-reveal epilogue pulled forward from the Tri-Magic-Athalon arc",
+     "read_from": "graft: 81"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Stored START 73 and END 72 disagree with the sentence's 73-74; the graft of 81 is the sentence's own words."
+  }
+ ]
+}

@@ -1,0 +1,735 @@
+{
+ "series_id": "relife",
+ "lists": [
+  {
+   "episode": 13,
+   "sentence": "100-108 (aired 100-103, 105, 106, 104, 107, 108) + grafts 112, 123",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 100,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "aired 100-103, 105, 106, 104, 107, 108"
+    },
+    {
+     "chapter": 101,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "aired 100-103, 105, 106, 104, 107, 108"
+    },
+    {
+     "chapter": 102,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "aired 100-103, 105, 106, 104, 107, 108"
+    },
+    {
+     "chapter": 103,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "aired 100-103, 105, 106, 104, 107, 108"
+    },
+    {
+     "chapter": 105,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "aired 100-103, 105, 106, 104, 107, 108"
+    },
+    {
+     "chapter": 106,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "aired 100-103, 105, 106, 104, 107, 108"
+    },
+    {
+     "chapter": 104,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "aired 100-103, 105, 106, 104, 107, 108"
+    },
+    {
+     "chapter": 107,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "aired 100-103, 105, 106, 104, 107, 108"
+    },
+    {
+     "chapter": 108,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "aired 100-103, 105, 106, 104, 107, 108"
+    },
+    {
+     "chapter": 112,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "grafts 112, 123"
+    },
+    {
+     "chapter": 123,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "grafts 112, 123"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Rows follow the aired order in the parentheses. Grafts 112 and 123 lie outside stored START-END 100-108, so moved_scene."
+  },
+  {
+   "episode": 14,
+   "sentence": "109-111, 116-128 (112-115 omitted/condensed)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 109,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "109-111"
+    },
+    {
+     "chapter": 110,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "109-111"
+    },
+    {
+     "chapter": 111,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "109-111"
+    },
+    {
+     "chapter": 116,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "116-128"
+    },
+    {
+     "chapter": 117,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "116-128"
+    },
+    {
+     "chapter": 118,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "116-128"
+    },
+    {
+     "chapter": 119,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "116-128"
+    },
+    {
+     "chapter": 120,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "116-128"
+    },
+    {
+     "chapter": 121,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "116-128"
+    },
+    {
+     "chapter": 122,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "116-128"
+    },
+    {
+     "chapter": 123,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "116-128"
+    },
+    {
+     "chapter": 124,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "116-128"
+    },
+    {
+     "chapter": 125,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "116-128"
+    },
+    {
+     "chapter": 126,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "116-128"
+    },
+    {
+     "chapter": 127,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "116-128"
+    },
+    {
+     "chapter": 128,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "116-128"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 112,
+     "why": "omitted/condensed"
+    },
+    {
+     "chapter": 113,
+     "why": "omitted/condensed"
+    },
+    {
+     "chapter": 114,
+     "why": "omitted/condensed"
+    },
+    {
+     "chapter": 115,
+     "why": "omitted/condensed"
+    }
+   ],
+   "question": null,
+   "remark": "112-115 are 'omitted/condensed' (ambiguous); left out as the words put them away."
+  },
+  {
+   "episode": 16,
+   "sentence": "189-198 (+condensed 184-186)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 189,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "189-198"
+    },
+    {
+     "chapter": 190,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "189-198"
+    },
+    {
+     "chapter": 191,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "189-198"
+    },
+    {
+     "chapter": 192,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "189-198"
+    },
+    {
+     "chapter": 193,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "189-198"
+    },
+    {
+     "chapter": 194,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "189-198"
+    },
+    {
+     "chapter": 195,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "189-198"
+    },
+    {
+     "chapter": 196,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "189-198"
+    },
+    {
+     "chapter": 197,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "189-198"
+    },
+    {
+     "chapter": 198,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "189-198"
+    },
+    {
+     "chapter": 184,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "+condensed 184-186"
+    },
+    {
+     "chapter": 185,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "+condensed 184-186"
+    },
+    {
+     "chapter": 186,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "+condensed 184-186"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "184-186 lie outside stored START-END 189-198 (list jumps); bare so not moved_scene; extent from 'condensed'."
+  },
+  {
+   "episode": 17,
+   "sentence": "211-222 (199-210 skipped)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 211,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "211-222"
+    },
+    {
+     "chapter": 212,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "211-222"
+    },
+    {
+     "chapter": 213,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "211-222"
+    },
+    {
+     "chapter": 214,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "211-222"
+    },
+    {
+     "chapter": 215,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "211-222"
+    },
+    {
+     "chapter": 216,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "211-222"
+    },
+    {
+     "chapter": 217,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "211-222"
+    },
+    {
+     "chapter": 218,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "211-222"
+    },
+    {
+     "chapter": 219,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "211-222"
+    },
+    {
+     "chapter": 220,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "211-222"
+    },
+    {
+     "chapter": 221,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "211-222"
+    },
+    {
+     "chapter": 222,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "211-222"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 199,
+     "why": "skipped"
+    },
+    {
+     "chapter": 200,
+     "why": "skipped"
+    },
+    {
+     "chapter": 201,
+     "why": "skipped"
+    },
+    {
+     "chapter": 202,
+     "why": "skipped"
+    },
+    {
+     "chapter": 203,
+     "why": "skipped"
+    },
+    {
+     "chapter": 204,
+     "why": "skipped"
+    },
+    {
+     "chapter": 205,
+     "why": "skipped"
+    },
+    {
+     "chapter": 206,
+     "why": "skipped"
+    },
+    {
+     "chapter": 207,
+     "why": "skipped"
+    },
+    {
+     "chapter": 208,
+     "why": "skipped"
+    },
+    {
+     "chapter": 209,
+     "why": "skipped"
+    },
+    {
+     "chapter": 210,
+     "why": "skipped"
+    }
+   ],
+   "question": null,
+   "remark": null
+  }
+ ]
+}

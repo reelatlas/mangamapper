@@ -1,0 +1,34 @@
+{
+  "series_id": "don-t-toy-with-me-miss-nagatoro",
+  "title": "DON'T TOY WITH ME, MISS NAGATORO",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 12,
+      "episode_title": "Has Spring Finally Come for Senpai, The Unpopular Lone Louse?!/She Said Something About Love, Didn't She, Senpai?",
+      "episode_type": "canon",
+      "sentence": "43-46; ch 8 epilogue (post-credits scene, first animated here)",
+      "wait": "uncountable_entry",
+      "why": "ch 8 epilogue (post-credits scene, first animated here) (no chapter span)",
+      "writer": "manual",
+      "start": 43,
+      "end": 46,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "46",
+          "note": "Ch 46's Public Morals Committee confrontation is a short corridor scene in the manga in which Senpai and the girls do not intervene; the anime relocates it to the disciplinary room and adds a defence of the President's painting (Yoshi's speech is anime-original). Anime-original padding only — the episode's plot is the source's throughout, so the row stays canon under T28. [batch 20 wave 9 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "8 (epilogue), 43",
+          "note": "Two reorderings. (1) The post-credits scene animates the EPILOGUE of ch 8 — Nagatoro's real kiss on the cheek — for the first time: ep 4 adapted ch 8 but swapped that ending for an anime-original doll gag, so these are first-time pages reached out of order 38 chapters behind the END (they do not move it, A4). (2) Ch 43 opens in the manga with the panel-decorating walk and tells the art-room scene as Senpai's flashback; the episode plays the same material chronologically. [batch 20 wave 9 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

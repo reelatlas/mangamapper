@@ -1,0 +1,244 @@
+{
+ "series_id": "trigun",
+ "lists": [
+  {
+   "episode": 7,
+   "sentence": "4-6",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 4,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "4-6"
+    },
+    {
+     "chapter": 5,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "4-6"
+    },
+    {
+     "chapter": 6,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "4-6"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 8 takes only 'closing pages' of 6, a scrap: 6 stays whole here. Ep 12 re-uses ch5's Rem dream as a flashback, a scrap: 5 stays whole."
+  },
+  {
+   "episode": 8,
+   "sentence": "6 (closing pages) - 9",
+   "outcome": "needs_research",
+   "rows": [],
+   "left_out": [],
+   "question": "Does ep 8 adapt 7 and 8 whole between the closing pages of 6 and 9 (stored START-END 7-9)? The sentence '6 (closing pages) - 9' names only 6 and 9.",
+   "remark": "Check refused rows 7 and 8: 'the sentence does not name chapter 7'. Reading would be 6 few_pages, 7-9 whole."
+  },
+  {
+   "episode": 9,
+   "sentence": "18-19 (bus sequence only)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 18,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "bus sequence only",
+     "read_from": "18-19 (bus sequence only)"
+    },
+    {
+     "chapter": 19,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "bus sequence only",
+     "read_from": "18-19 (bus sequence only)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 19 sits just after END 18, the episode's own boundary; the words 'bus sequence only' size both chapters as parts. Notes: the sequence is pulled forward on purpose."
+  },
+  {
+   "episode": 12,
+   "sentence": "13-15 (+ ch5's Rem dream re-used as the climax flashback)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 13,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "13-15"
+    },
+    {
+     "chapter": 14,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "13-15"
+    },
+    {
+     "chapter": 15,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "13-15"
+    },
+    {
+     "chapter": 5,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": true,
+     "first_episode": 7,
+     "work": null,
+     "volume": null,
+     "note": "Rem dream re-used as the climax flashback",
+     "read_from": "ch5's Rem dream re-used as the climax flashback"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 5 is a scene outside START-END 13-15, re-used; first_episode 7 from the partner (ep 7 = 4-6)."
+  },
+  {
+   "episode": 15,
+   "sentence": "17-20 (stops partway into ch20, at Dominique's defeat)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 17,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "17-20"
+    },
+    {
+     "chapter": 18,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "17-20"
+    },
+    {
+     "chapter": 19,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "17-20"
+    },
+    {
+     "chapter": 20,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "stops partway into ch20, at Dominique's defeat",
+     "read_from": "17-20 (stops partway into ch20"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 9 adapts the bus sequence of 18-19 (pulled forward); ep 16 takes the later part of 20. Both change nothing here."
+  },
+  {
+   "episode": 16,
+   "sentence": "16 (E.G. Mine confrontation only, re-staged mid-episode), 20 (the Angel Arm / Fifth Moon climax through the chapter's closing 'the news spreads' beat; ch 20's middle — Knives' resurrection, the brothers, Wolfwood's assignment — is never animated)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 16,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "E.G. Mine confrontation only, re-staged mid-episode",
+     "read_from": "16 (E.G. Mine confrontation only, re-staged mid-episode)"
+    },
+    {
+     "chapter": 20,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "chapter's middle never animated",
+     "read_from": "20 (the Angel Arm / Fifth Moon climax through the chapter's closing 'the news spreads' beat; ch 20's middle — Knives' resurrection, the brothers, Wolfwood's assignment — is never animated)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "16 is outside stored START-END 20 and the words call it re-staged: moved_scene. Ep 15 also ends partway into 20."
+  }
+ ]
+}

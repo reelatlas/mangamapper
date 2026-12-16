@@ -1,0 +1,2297 @@
+{
+  "series_id": "fist-of-the-north-star",
+  "title": "Fist of the North Star",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 114,
+      "episode_title": "Another Art of Assassination! The Imperial Fist of the Source Star is the Name!!",
+      "episode_type": "canon",
+      "sentence": "145-149, all partial and all restaged: the Harn brothers freed from their concrete block (145, freed by Bat and the Hokuto Army instead of Ein and Kenshiro, at a captured county capital instead of the A-class rebel prison), Kenshiro at Mamiya's village and the elder's death (146, told in the manga as a flashback of Falco's kill, restaged here as Solia killing him in the present), and the whole Kenshiro vs Solia duel to Solia's death (147-149). Falco's own thread through 146-149 is held back for eps 115-116",
+      "wait": "uncountable_entry",
+      "why": "all partial and all restaged: the Harn brothers freed from their concrete block (145, freed by Bat and the Hokuto Army instead of Ein and Kenshiro, at a captured county capital instead of the A-class rebel prison) (no chapter span)",
+      "writer": "manual",
+      "start": 145,
+      "end": 149,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "145-149",
+          "note": "Every one of the three adapted sequences is restaged. The Harn brothers are freed by Bat and a Hokuto Army man at the last western county capital instead of by Kenshiro and Ein under the A-class rebel prison, and the concrete block is dragged away instead of split (so the brothers never tell Kenshiro about Falco). Kenshiro reaches Mamiya's village because he sees smoke on the march, not to leave Asuka there (Asuka has not been introduced yet in the anime), the village is attacked to lure him out, and the elder is killed on screen by Solia rather than in a Falco flashback; Mamiya and Airi pray at Rei's grave instead of the elder's. Solia fights Kenshiro at the village instead of on the road to Bat and Lin, Falco is never mentioned (no lost-eye story, no life-offered-to-Falco line), and the destroyed arm is switched from left to right. The four-generals coda (Boltz, Taiga, Shoki as Gento masters) is anime-original — Boltz and Taiga exist only in the anime, and Shoki is not a Gento Kō Ken user in the manga. [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "145-149",
+          "note": "Toei un-cross-cuts the manga: Hara alternates Kenshiro-vs-Solia with Falco-vs-the-Hokuto-Army across ch 145-149, and the anime plays the Kenshiro thread whole in this episode, leaving Falco's thread for eps 115-116. Consequence: ep 114's END (149) runs ahead of ep 115's START, and ep 115 back-jumps — one END advance and one START regression, both `rearranged`. hokutosite marks the change at exactly this row: '今回から帝都編は、原作と比べてえらくイベントの順番がかわります'. [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 112,
+          "episode_type": "canon",
+          "sentence": "138-139 (ch 139 to its last pages — the reunion with Bat, Lin and Rihaku)",
+          "start": 138,
+          "end": 139
+        },
+        {
+          "episode": 113,
+          "episode_type": "canon",
+          "sentence": "140-142 (ch 142 to Geira's death only; its closing pages — bounty hunters going after Asuka, Ein racing home to save her, and Ein meeting Kenshiro's army with her — are held back, and arrive at ep 117)",
+          "start": 140,
+          "end": 142
+        }
+      ],
+      "after": [
+        {
+          "episode": 115,
+          "episode_type": "canon",
+          "sentence": "145 (Falco's debut -- the fleeing governor executed with Gento Ko Ken; the manga's 市都/city is demoted to a 郡都/county), 146 (closing pages: Falco's unit reaches the captured city -- restaged as a canyon ambush) - 147 (Falco's ultimatum to the beaten Hokuto Army: Bat spared, Lin identified, the fist raised over her). Ch 146's main body -- the Mamiya's-village assassination -- is animated in ep 114 with Solia put in Falco's place; ch 151's Shoki/Yuria village flashback is lifted forward into this episode (see the graft annotation)",
+          "start": 145,
+          "end": 147
+        },
+        {
+          "episode": 116,
+          "episode_type": "canon",
+          "sentence": "147 (cont.: the Harn brothers blast out of their concrete, raise the Nanto banner and declare themselves the Nanto Soyoken successors -- the chapter's title event) - 148 (Buzz Harn's death) - 149 (the mortar explosion and Falco's men making a wall of their bodies; 'Lord Falco has already cried for them, until his tears dried up' = 涙枯れし猛将)",
+          "start": 147,
+          "end": 149
+        }
+      ],
+      "partners": [
+        {
+          "episode": 115,
+          "episode_type": "canon",
+          "sentence": "145 (Falco's debut -- the fleeing governor executed with Gento Ko Ken; the manga's 市都/city is demoted to a 郡都/county), 146 (closing pages: Falco's unit reaches the captured city -- restaged as a canyon ambush) - 147 (Falco's ultimatum to the beaten Hokuto Army: Bat spared, Lin identified, the fist raised over her). Ch 146's main body -- the Mamiya's-village assassination -- is animated in ep 114 with Solia put in Falco's place; ch 151's Shoki/Yuria village flashback is lifted forward into this episode (see the graft annotation)",
+          "start": 145,
+          "end": 147,
+          "common": [
+            145,
+            146,
+            147
+          ]
+        },
+        {
+          "episode": 116,
+          "episode_type": "canon",
+          "sentence": "147 (cont.: the Harn brothers blast out of their concrete, raise the Nanto banner and declare themselves the Nanto Soyoken successors -- the chapter's title event) - 148 (Buzz Harn's death) - 149 (the mortar explosion and Falco's men making a wall of their bodies; 'Lord Falco has already cried for them, until his tears dried up' = 涙枯れし猛将)",
+          "start": 147,
+          "end": 149,
+          "common": [
+            147,
+            148,
+            149
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 115,
+      "episode_title": "Rage of the Celestial Emperor! Falco, Obliterate the North Star from Earth!!",
+      "episode_type": "canon",
+      "sentence": "145 (Falco's debut -- the fleeing governor executed with Gento Ko Ken; the manga's 市都/city is demoted to a 郡都/county), 146 (closing pages: Falco's unit reaches the captured city -- restaged as a canyon ambush) - 147 (Falco's ultimatum to the beaten Hokuto Army: Bat spared, Lin identified, the fist raised over her). Ch 146's main body -- the Mamiya's-village assassination -- is animated in ep 114 with Solia put in Falco's place; ch 151's Shoki/Yuria village flashback is lifted forward into this episode (see the graft annotation)",
+      "wait": "worded_entry",
+      "why": "145 (Falco's debut -- the fleeing governor executed with Gento Ko Ken; the manga's 市都/city is demoted to a 郡都/county)",
+      "writer": "manual",
+      "start": 145,
+      "end": 147,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "145-147",
+          "note": "Two anime-original blocks around the manga spine: the Hokuto Army's charge down the canyon onto Falco's resting legion (in the manga Falco's unit simply arrives as reinforcements at the city the army has taken, and the army is already beaten), and the entire Kenshiro vs Shoki duel -- Shoki is not a Gento Ko Ken practitioner in the manga and does not appear until ch 150, so the anime made him the Red Light general to replace Solia, whom it had already killed in ep 114. Falco's flashback of the infant Lin is also an anime insertion here (the manga keeps it for ch 156). [batch 20 wave 10b] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "graft",
+          "chapters": "151",
+          "note": "The flashback in which Kenshiro and Yuria are given a home by Shoki after the Raoh fight belongs to ch 151, where the manga plays it over the dying Shoki in the canal. The anime lifts it forward to Kenshiro unmasking the Red Light general here and does NOT replay it in ep 118 -- RQ87: 'The flashback where Kenshiro and Yuria enter Shoki's village is shown when Kenshiro and the rest of the North Star army find the fatally wounded Shoki in the manga. In the anime, it was shown earlier, in the episode where Shoki and Kenshiro fight each other.' Not counted toward the END (the series' ep 30 / ep 43 / ep 102 graft precedent). [batch 20 wave 10b] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "145-149",
+          "note": "The manga cross-cuts two threads through ch 146-149: Kenshiro delayed on the road by the purple general Solia, and Falco wiping out the Hokuto Army. Toei un-cross-cut them -- ep 114 plays the whole Solia thread (Solia's index is 'Manga (ch. 147-149), Anime (ep. 114)'), so ep 115 re-opens on ch 145 for Falco's own debut and eps 115-116 run the Falco thread of 145-149 straight through. Ep 115's ch-145 pages and ep 116's 147-149 are first-time coverage, not re-shown pages. [batch 20 wave 10b] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 113,
+          "episode_type": "canon",
+          "sentence": "140-142 (ch 142 to Geira's death only; its closing pages — bounty hunters going after Asuka, Ein racing home to save her, and Ein meeting Kenshiro's army with her — are held back, and arrive at ep 117)",
+          "start": 140,
+          "end": 142
+        },
+        {
+          "episode": 114,
+          "episode_type": "canon",
+          "sentence": "145-149, all partial and all restaged: the Harn brothers freed from their concrete block (145, freed by Bat and the Hokuto Army instead of Ein and Kenshiro, at a captured county capital instead of the A-class rebel prison), Kenshiro at Mamiya's village and the elder's death (146, told in the manga as a flashback of Falco's kill, restaged here as Solia killing him in the present), and the whole Kenshiro vs Solia duel to Solia's death (147-149). Falco's own thread through 146-149 is held back for eps 115-116",
+          "start": 145,
+          "end": 149
+        }
+      ],
+      "after": [
+        {
+          "episode": 116,
+          "episode_type": "canon",
+          "sentence": "147 (cont.: the Harn brothers blast out of their concrete, raise the Nanto banner and declare themselves the Nanto Soyoken successors -- the chapter's title event) - 148 (Buzz Harn's death) - 149 (the mortar explosion and Falco's men making a wall of their bodies; 'Lord Falco has already cried for them, until his tears dried up' = 涙枯れし猛将)",
+          "start": 147,
+          "end": 149
+        },
+        {
+          "episode": 117,
+          "episode_type": "canon",
+          "sentence": "143 (Bat recruits Ein and the two take Beron's county -- 反逆の蒼き狼たち, 'The Revolt of the Young Wolves') - 144 (Beron's revenge: Ren kidnaps Asuka, Kenshiro kills Ren, Ein kills Beron; Asuka is revealed to be a small child). Ein's past and Joseph are anime-original (the manga only mentions the past, and Goru is the guardian)",
+          "start": 143,
+          "end": 144
+        }
+      ],
+      "partners": [
+        {
+          "episode": 114,
+          "episode_type": "canon",
+          "sentence": "145-149, all partial and all restaged: the Harn brothers freed from their concrete block (145, freed by Bat and the Hokuto Army instead of Ein and Kenshiro, at a captured county capital instead of the A-class rebel prison), Kenshiro at Mamiya's village and the elder's death (146, told in the manga as a flashback of Falco's kill, restaged here as Solia killing him in the present), and the whole Kenshiro vs Solia duel to Solia's death (147-149). Falco's own thread through 146-149 is held back for eps 115-116",
+          "start": 145,
+          "end": 149,
+          "common": [
+            145,
+            146,
+            147
+          ]
+        },
+        {
+          "episode": 116,
+          "episode_type": "canon",
+          "sentence": "147 (cont.: the Harn brothers blast out of their concrete, raise the Nanto banner and declare themselves the Nanto Soyoken successors -- the chapter's title event) - 148 (Buzz Harn's death) - 149 (the mortar explosion and Falco's men making a wall of their bodies; 'Lord Falco has already cried for them, until his tears dried up' = 涙枯れし猛将)",
+          "start": 147,
+          "end": 149,
+          "common": [
+            147
+          ]
+        },
+        {
+          "episode": 118,
+          "episode_type": "canon",
+          "sentence": "150 (Falco lifts the collapsed slave; Rihaku tells the Raoh story -- Falco severing his own right leg to spare the Gento village; Falco summoned before Jakoh, where Sheeno and Jask make their manga debut (Boltz and Taiga in the anime); Shoki's revolt and Falco's mercy-kill; Shoki floated out down the canal and speared) - 151 (Kenshiro's group find the dying Shoki, he dies, Kenshiro hurls the spear back -- in the manga it goes through Sheeno's throat and kills him)",
+          "start": 150,
+          "end": 151,
+          "common": [
+            151
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 116,
+      "episode_title": "The Wrath of the South Star! The Illustrious Harn Brothers!",
+      "episode_type": "canon",
+      "sentence": "147 (cont.: the Harn brothers blast out of their concrete, raise the Nanto banner and declare themselves the Nanto Soyoken successors -- the chapter's title event) - 148 (Buzz Harn's death) - 149 (the mortar explosion and Falco's men making a wall of their bodies; 'Lord Falco has already cried for them, until his tears dried up' = 涙枯れし猛将)",
+      "wait": "uncountable_entry",
+      "why": "147 (cont.: the Harn brothers blast out of their concrete, raise the Nanto banner and declare themselves the Nanto Soyoken successors -- the chapter's title event) - 148 (Buzz Harn's death) - 149 (the mortar explosion and Falco's men making a wall of their bodies; 'Lord Falco has already cried for them, until his tears dried up' = 涙枯れし猛将) (no chapter span)",
+      "writer": "manual",
+      "start": 147,
+      "end": 149,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "147-149",
+          "note": "Jakoh's Raoh nightmare and the Ein-vs-Kenshiro spear traps are anime additions; the concrete block is blown open with dynamite by a Hokuto soldier instead of the brothers arriving on a falling boulder; and the ending is changed outright -- in the manga Gil Harn survives the mortar blast (he is in the manga to ch 160), in the anime he detonates it himself and dies with his brother. [batch 20 wave 10b] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "145-149",
+          "note": "The manga cross-cuts two threads through ch 146-149: Kenshiro delayed on the road by the purple general Solia, and Falco wiping out the Hokuto Army. Toei un-cross-cut them -- ep 114 plays the whole Solia thread (Solia's index is 'Manga (ch. 147-149), Anime (ep. 114)'), so ep 115 re-opens on ch 145 for Falco's own debut and eps 115-116 run the Falco thread of 145-149 straight through. Ep 115's ch-145 pages and ep 116's 147-149 are first-time coverage, not re-shown pages. [batch 20 wave 10b] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 114,
+          "episode_type": "canon",
+          "sentence": "145-149, all partial and all restaged: the Harn brothers freed from their concrete block (145, freed by Bat and the Hokuto Army instead of Ein and Kenshiro, at a captured county capital instead of the A-class rebel prison), Kenshiro at Mamiya's village and the elder's death (146, told in the manga as a flashback of Falco's kill, restaged here as Solia killing him in the present), and the whole Kenshiro vs Solia duel to Solia's death (147-149). Falco's own thread through 146-149 is held back for eps 115-116",
+          "start": 145,
+          "end": 149
+        },
+        {
+          "episode": 115,
+          "episode_type": "canon",
+          "sentence": "145 (Falco's debut -- the fleeing governor executed with Gento Ko Ken; the manga's 市都/city is demoted to a 郡都/county), 146 (closing pages: Falco's unit reaches the captured city -- restaged as a canyon ambush) - 147 (Falco's ultimatum to the beaten Hokuto Army: Bat spared, Lin identified, the fist raised over her). Ch 146's main body -- the Mamiya's-village assassination -- is animated in ep 114 with Solia put in Falco's place; ch 151's Shoki/Yuria village flashback is lifted forward into this episode (see the graft annotation)",
+          "start": 145,
+          "end": 147
+        }
+      ],
+      "after": [
+        {
+          "episode": 117,
+          "episode_type": "canon",
+          "sentence": "143 (Bat recruits Ein and the two take Beron's county -- 反逆の蒼き狼たち, 'The Revolt of the Young Wolves') - 144 (Beron's revenge: Ren kidnaps Asuka, Kenshiro kills Ren, Ein kills Beron; Asuka is revealed to be a small child). Ein's past and Joseph are anime-original (the manga only mentions the past, and Goru is the guardian)",
+          "start": 143,
+          "end": 144
+        },
+        {
+          "episode": 118,
+          "episode_type": "canon",
+          "sentence": "150 (Falco lifts the collapsed slave; Rihaku tells the Raoh story -- Falco severing his own right leg to spare the Gento village; Falco summoned before Jakoh, where Sheeno and Jask make their manga debut (Boltz and Taiga in the anime); Shoki's revolt and Falco's mercy-kill; Shoki floated out down the canal and speared) - 151 (Kenshiro's group find the dying Shoki, he dies, Kenshiro hurls the spear back -- in the manga it goes through Sheeno's throat and kills him)",
+          "start": 150,
+          "end": 151
+        }
+      ],
+      "partners": [
+        {
+          "episode": 115,
+          "episode_type": "canon",
+          "sentence": "145 (Falco's debut -- the fleeing governor executed with Gento Ko Ken; the manga's 市都/city is demoted to a 郡都/county), 146 (closing pages: Falco's unit reaches the captured city -- restaged as a canyon ambush) - 147 (Falco's ultimatum to the beaten Hokuto Army: Bat spared, Lin identified, the fist raised over her). Ch 146's main body -- the Mamiya's-village assassination -- is animated in ep 114 with Solia put in Falco's place; ch 151's Shoki/Yuria village flashback is lifted forward into this episode (see the graft annotation)",
+          "start": 145,
+          "end": 147,
+          "common": [
+            147
+          ]
+        },
+        {
+          "episode": 114,
+          "episode_type": "canon",
+          "sentence": "145-149, all partial and all restaged: the Harn brothers freed from their concrete block (145, freed by Bat and the Hokuto Army instead of Ein and Kenshiro, at a captured county capital instead of the A-class rebel prison), Kenshiro at Mamiya's village and the elder's death (146, told in the manga as a flashback of Falco's kill, restaged here as Solia killing him in the present), and the whole Kenshiro vs Solia duel to Solia's death (147-149). Falco's own thread through 146-149 is held back for eps 115-116",
+          "start": 145,
+          "end": 149,
+          "common": [
+            147,
+            148,
+            149
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 117,
+      "episode_title": "Ein in Danger! Hands of Evil Reach for His Love!!",
+      "episode_type": "canon",
+      "sentence": "143 (Bat recruits Ein and the two take Beron's county -- 反逆の蒼き狼たち, 'The Revolt of the Young Wolves') - 144 (Beron's revenge: Ren kidnaps Asuka, Kenshiro kills Ren, Ein kills Beron; Asuka is revealed to be a small child). Ein's past and Joseph are anime-original (the manga only mentions the past, and Goru is the guardian)",
+      "wait": "uncountable_entry",
+      "why": "143 (Bat recruits Ein and the two take Beron's county -- 反逆の蒼き狼たち, 'The Revolt of the Young Wolves') - 144 (Beron's revenge: Ren kidnaps Asuka, Kenshiro kills Ren, Ein kills Beron; Asuka is revealed to be a small child). Ein's past and Joseph are anime-original (the manga only mentions the past, and Goru is the guardian) (no chapter span)",
+      "writer": "manual",
+      "start": 143,
+      "end": 144,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "143-144",
+          "note": "Ch 143-144 are held back four episodes. hokutosite prints both running orders: manga = all counties and cities fall -> Falco cripples the Hokuto Army -> on to the capital; anime = Falco cripples the Hokuto Army -> Beron's county falls -> on to the capital. Beron's post changes from warden of the Class-A rebel camp to lord of the county Bat and Ein take, Asuka's kidnapping succeeds (it fails in the manga), Goru is replaced by the anime-original Joseph, and Ein's past with Asuka's mother is dramatised (the manga only mentions it). [batch 20 wave 10b] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 115,
+          "episode_type": "canon",
+          "sentence": "145 (Falco's debut -- the fleeing governor executed with Gento Ko Ken; the manga's 市都/city is demoted to a 郡都/county), 146 (closing pages: Falco's unit reaches the captured city -- restaged as a canyon ambush) - 147 (Falco's ultimatum to the beaten Hokuto Army: Bat spared, Lin identified, the fist raised over her). Ch 146's main body -- the Mamiya's-village assassination -- is animated in ep 114 with Solia put in Falco's place; ch 151's Shoki/Yuria village flashback is lifted forward into this episode (see the graft annotation)",
+          "start": 145,
+          "end": 147
+        },
+        {
+          "episode": 116,
+          "episode_type": "canon",
+          "sentence": "147 (cont.: the Harn brothers blast out of their concrete, raise the Nanto banner and declare themselves the Nanto Soyoken successors -- the chapter's title event) - 148 (Buzz Harn's death) - 149 (the mortar explosion and Falco's men making a wall of their bodies; 'Lord Falco has already cried for them, until his tears dried up' = 涙枯れし猛将)",
+          "start": 147,
+          "end": 149
+        }
+      ],
+      "after": [
+        {
+          "episode": 118,
+          "episode_type": "canon",
+          "sentence": "150 (Falco lifts the collapsed slave; Rihaku tells the Raoh story -- Falco severing his own right leg to spare the Gento village; Falco summoned before Jakoh, where Sheeno and Jask make their manga debut (Boltz and Taiga in the anime); Shoki's revolt and Falco's mercy-kill; Shoki floated out down the canal and speared) - 151 (Kenshiro's group find the dying Shoki, he dies, Kenshiro hurls the spear back -- in the manga it goes through Sheeno's throat and kills him)",
+          "start": 150,
+          "end": 151
+        },
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "152 (Jakoh's Raoh nightmare; the first gate; Myu's manga debut) - 153 (the electrified second gate, the blackout and Jakoh stabbing his own general's leg, the nunchaku at the last gate, Falco's flashback of Raoh telling him to kill Jakoh and of his mother's prayer, Saiya's debut with the detonator, Falco taking the ancestor's cape) + the opening exchange of ch 154 (Rihaku on the two stars, Falco's blast destroying the nunchaku, the heavens splitting) -- that tail is ep 120's under A47",
+          "start": 152,
+          "end": 153
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 118,
+      "episode_title": "Falco, the Brave General of the Source Star! There Lies the Shadow of Raoh...",
+      "episode_type": "canon",
+      "sentence": "150 (Falco lifts the collapsed slave; Rihaku tells the Raoh story -- Falco severing his own right leg to spare the Gento village; Falco summoned before Jakoh, where Sheeno and Jask make their manga debut (Boltz and Taiga in the anime); Shoki's revolt and Falco's mercy-kill; Shoki floated out down the canal and speared) - 151 (Kenshiro's group find the dying Shoki, he dies, Kenshiro hurls the spear back -- in the manga it goes through Sheeno's throat and kills him)",
+      "wait": "uncountable_entry",
+      "why": "150 (Falco lifts the collapsed slave (no chapter span)",
+      "writer": "manual",
+      "start": 150,
+      "end": 151,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "150-153",
+          "note": "Jakoh's sons Sheeno and Jask are replaced throughout by the anime-original generals Boltz (Blue Light) and Taiga (Green Light), created by Masami Suda in pre-production. Consequences: Boltz spears Shoki from dry land with Jakoh and Taiga watching (Sheeno does it from under the water, alone); Kenshiro's thrown spear kills Sheeno in the manga but only pins Boltz's cape in the anime, so ep 119 adds a whole Kenshiro vs Boltz duel at the first gate in place of ch 152's scene of Jask presenting his brother's corpse; and Myu is introduced one episode early, seated beside Jakoh in ep 118 (manga: ch 152). [batch 20 wave 10b] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 116,
+          "episode_type": "canon",
+          "sentence": "147 (cont.: the Harn brothers blast out of their concrete, raise the Nanto banner and declare themselves the Nanto Soyoken successors -- the chapter's title event) - 148 (Buzz Harn's death) - 149 (the mortar explosion and Falco's men making a wall of their bodies; 'Lord Falco has already cried for them, until his tears dried up' = 涙枯れし猛将)",
+          "start": 147,
+          "end": 149
+        },
+        {
+          "episode": 117,
+          "episode_type": "canon",
+          "sentence": "143 (Bat recruits Ein and the two take Beron's county -- 反逆の蒼き狼たち, 'The Revolt of the Young Wolves') - 144 (Beron's revenge: Ren kidnaps Asuka, Kenshiro kills Ren, Ein kills Beron; Asuka is revealed to be a small child). Ein's past and Joseph are anime-original (the manga only mentions the past, and Goru is the guardian)",
+          "start": 143,
+          "end": 144
+        }
+      ],
+      "after": [
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "152 (Jakoh's Raoh nightmare; the first gate; Myu's manga debut) - 153 (the electrified second gate, the blackout and Jakoh stabbing his own general's leg, the nunchaku at the last gate, Falco's flashback of Raoh telling him to kill Jakoh and of his mother's prayer, Saiya's debut with the detonator, Falco taking the ancestor's cape) + the opening exchange of ch 154 (Rihaku on the two stars, Falco's blast destroying the nunchaku, the heavens splitting) -- that tail is ep 120's under A47",
+          "start": 152,
+          "end": 153
+        },
+        {
+          "episode": 120,
+          "episode_type": "canon",
+          "sentence": "154 (cont.: the Kenshiro/Falco duel -- Gento Hakuka Dan, Shou no Rin, Tenshou Bu, and Kenshiro sealing his own right leg at the Jouketsukai point) - 155 (Bat, Lin and Ein inside the capital; Myu and Saiya exposed and beaten; Jakoh's tear gas and the trapdoor) - 156 (Lui revealed at the bottom of the pit, Falco's flashback of being ordered to kill one of the twin heiresses, and the sisters reunited)",
+          "start": 154,
+          "end": 156
+        }
+      ],
+      "partners": [
+        {
+          "episode": 115,
+          "episode_type": "canon",
+          "sentence": "145 (Falco's debut -- the fleeing governor executed with Gento Ko Ken; the manga's 市都/city is demoted to a 郡都/county), 146 (closing pages: Falco's unit reaches the captured city -- restaged as a canyon ambush) - 147 (Falco's ultimatum to the beaten Hokuto Army: Bat spared, Lin identified, the fist raised over her). Ch 146's main body -- the Mamiya's-village assassination -- is animated in ep 114 with Solia put in Falco's place; ch 151's Shoki/Yuria village flashback is lifted forward into this episode (see the graft annotation)",
+          "start": 145,
+          "end": 147,
+          "common": [
+            151
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 119,
+      "episode_title": "The Emperor's Cries Echoes Through the Imperial Capital. Falco, Where Have You Gone?",
+      "episode_type": "canon",
+      "sentence": "152 (Jakoh's Raoh nightmare; the first gate; Myu's manga debut) - 153 (the electrified second gate, the blackout and Jakoh stabbing his own general's leg, the nunchaku at the last gate, Falco's flashback of Raoh telling him to kill Jakoh and of his mother's prayer, Saiya's debut with the detonator, Falco taking the ancestor's cape) + the opening exchange of ch 154 (Rihaku on the two stars, Falco's blast destroying the nunchaku, the heavens splitting) -- that tail is ep 120's under A47",
+      "wait": "uncountable_entry",
+      "why": "152 (Jakoh's Raoh nightmare; the first gate; Myu's manga debut) - 153 (the electrified second gate, the blackout and Jakoh stabbing his own general's leg, the nunchaku at the last gate, Falco's flashback of Raoh telling him to kill Jakoh and of his mother's prayer, Saiya's debut with the detonator, Falco taking the ancestor's cape) + the opening exchange of ch 154 (Rihaku on the two stars, Falco's blast destroying the nunchaku, the heavens splitting) -- that tail is ep 120's under A47 (no chapter span)",
+      "writer": "manual",
+      "start": 152,
+      "end": 153,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "150-153",
+          "note": "Jakoh's sons Sheeno and Jask are replaced throughout by the anime-original generals Boltz (Blue Light) and Taiga (Green Light), created by Masami Suda in pre-production. Consequences: Boltz spears Shoki from dry land with Jakoh and Taiga watching (Sheeno does it from under the water, alone); Kenshiro's thrown spear kills Sheeno in the manga but only pins Boltz's cape in the anime, so ep 119 adds a whole Kenshiro vs Boltz duel at the first gate in place of ch 152's scene of Jask presenting his brother's corpse; and Myu is introduced one episode early, seated beside Jakoh in ep 118 (manga: ch 152). [batch 20 wave 10b] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "154 (the duel's opening pages)",
+          "note": "A47: ep 119's closing pages are ch 154's opening, which ep 120 starts on and replays — the tail is ep 120's; END stays 153 (Rihaku absent from ch 153's cast; ch 154 opens with the observers). Added at curation — the verdict applied A47 but omitted the tie annotation. [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 117,
+          "episode_type": "canon",
+          "sentence": "143 (Bat recruits Ein and the two take Beron's county -- 反逆の蒼き狼たち, 'The Revolt of the Young Wolves') - 144 (Beron's revenge: Ren kidnaps Asuka, Kenshiro kills Ren, Ein kills Beron; Asuka is revealed to be a small child). Ein's past and Joseph are anime-original (the manga only mentions the past, and Goru is the guardian)",
+          "start": 143,
+          "end": 144
+        },
+        {
+          "episode": 118,
+          "episode_type": "canon",
+          "sentence": "150 (Falco lifts the collapsed slave; Rihaku tells the Raoh story -- Falco severing his own right leg to spare the Gento village; Falco summoned before Jakoh, where Sheeno and Jask make their manga debut (Boltz and Taiga in the anime); Shoki's revolt and Falco's mercy-kill; Shoki floated out down the canal and speared) - 151 (Kenshiro's group find the dying Shoki, he dies, Kenshiro hurls the spear back -- in the manga it goes through Sheeno's throat and kills him)",
+          "start": 150,
+          "end": 151
+        }
+      ],
+      "after": [
+        {
+          "episode": 120,
+          "episode_type": "canon",
+          "sentence": "154 (cont.: the Kenshiro/Falco duel -- Gento Hakuka Dan, Shou no Rin, Tenshou Bu, and Kenshiro sealing his own right leg at the Jouketsukai point) - 155 (Bat, Lin and Ein inside the capital; Myu and Saiya exposed and beaten; Jakoh's tear gas and the trapdoor) - 156 (Lui revealed at the bottom of the pit, Falco's flashback of being ordered to kill one of the twin heiresses, and the sisters reunited)",
+          "start": 154,
+          "end": 156
+        },
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "157-158",
+          "start": 157,
+          "end": 158
+        }
+      ],
+      "partners": [
+        {
+          "episode": 120,
+          "episode_type": "canon",
+          "sentence": "154 (cont.: the Kenshiro/Falco duel -- Gento Hakuka Dan, Shou no Rin, Tenshou Bu, and Kenshiro sealing his own right leg at the Jouketsukai point) - 155 (Bat, Lin and Ein inside the capital; Myu and Saiya exposed and beaten; Jakoh's tear gas and the trapdoor) - 156 (Lui revealed at the bottom of the pit, Falco's flashback of being ordered to kill one of the twin heiresses, and the sisters reunited)",
+          "start": 154,
+          "end": 156,
+          "common": [
+            154
+          ]
+        },
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "169-171 + ch 172 pp 3-6 (the Shachi/Lin exchange at the shore, played mid-episode — A47 leaves it out of the END)",
+          "start": 169,
+          "end": 171,
+          "common": [
+            47
+          ]
+        },
+        {
+          "episode": 133,
+          "episode_type": "mixed",
+          "sentence": "179 (Jūkei's revelation to Leia and Tao that Hyoh is Kenshiro's brother + the 20-odd-years-ago flashback — the pages ep 131 left behind when it took only ch 179's Xie fight and Han's-corpse-reaching-Hyoh scenes); 180 closing pages only (Kaioh's debut before the two patrol Asuras — a closing teaser; A47 holds the END back because ep 134 starts on ch 180); + a forward-grafted cold open from ch 181-182 (the two boys who mistake Kenshiro for Hyoh)",
+          "start": 179,
+          "end": 179,
+          "common": [
+            47
+          ]
+        },
+        {
+          "episode": 144,
+          "episode_type": "canon",
+          "sentence": "194 (the duel continues, Hyoh cuts out the struck pressure point; Kaioh unmasks before Lin and names himself Raoh's elder brother) - 195 (Kaioh calls Raoh a fool, admits HE sealed Hyoh's memory; Hyoh's scar burns and the Hokuto Soke aura rises) + ch 196's opening bedroom pages (Lin thrown onto Kaioh's bed, 'the last one alive will be evil') which ep 145 continues — A47 holds the END at 195",
+          "start": 194,
+          "end": 195,
+          "common": [
+            47
+          ]
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "46-47",
+          "start": 46,
+          "end": 47,
+          "common": [
+            47
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 120,
+      "episode_title": "The Celestial Emperor is Finally Revealed",
+      "episode_type": "canon",
+      "sentence": "154 (cont.: the Kenshiro/Falco duel -- Gento Hakuka Dan, Shou no Rin, Tenshou Bu, and Kenshiro sealing his own right leg at the Jouketsukai point) - 155 (Bat, Lin and Ein inside the capital; Myu and Saiya exposed and beaten; Jakoh's tear gas and the trapdoor) - 156 (Lui revealed at the bottom of the pit, Falco's flashback of being ordered to kill one of the twin heiresses, and the sisters reunited)",
+      "wait": "uncountable_entry",
+      "why": "154 (cont.: the Kenshiro/Falco duel -- Gento Hakuka Dan, Shou no Rin, Tenshou Bu, and Kenshiro sealing his own right leg at the Jouketsukai point) - 155 (Bat, Lin and Ein inside the capital; Myu and Saiya exposed and beaten; Jakoh's tear gas and the trapdoor) - 156 (Lui revealed at the bottom of the pit, Falco's flashback of being ordered to kill one of the twin heiresses, and the sisters reunited) (no chapter span)",
+      "writer": "manual",
+      "start": 154,
+      "end": 156,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "154-156",
+          "note": "The duel's choreography is reordered -- the Shou no Rin into Jouketsukai sequence comes immediately after the fight starts in the manga and is moved to after Falco cuts off Kenshiro's questions here (which leaves Falco praising a blow he has not yet received). Inside the capital, Jakoh's tear-gas throne and a Bat/Ein vs Taiga fight are added, Taiga stands in for Jask beating Myu and Saiya, and Bat and Lin fall through the trapdoor with Ein instead of finding a hidden switch of their own. [batch 20 wave 10b] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 118,
+          "episode_type": "canon",
+          "sentence": "150 (Falco lifts the collapsed slave; Rihaku tells the Raoh story -- Falco severing his own right leg to spare the Gento village; Falco summoned before Jakoh, where Sheeno and Jask make their manga debut (Boltz and Taiga in the anime); Shoki's revolt and Falco's mercy-kill; Shoki floated out down the canal and speared) - 151 (Kenshiro's group find the dying Shoki, he dies, Kenshiro hurls the spear back -- in the manga it goes through Sheeno's throat and kills him)",
+          "start": 150,
+          "end": 151
+        },
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "152 (Jakoh's Raoh nightmare; the first gate; Myu's manga debut) - 153 (the electrified second gate, the blackout and Jakoh stabbing his own general's leg, the nunchaku at the last gate, Falco's flashback of Raoh telling him to kill Jakoh and of his mother's prayer, Saiya's debut with the detonator, Falco taking the ancestor's cape) + the opening exchange of ch 154 (Rihaku on the two stars, Falco's blast destroying the nunchaku, the heavens splitting) -- that tail is ep 120's under A47",
+          "start": 152,
+          "end": 153
+        }
+      ],
+      "after": [
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "157-158",
+          "start": 157,
+          "end": 158
+        },
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "159-160",
+          "start": 159,
+          "end": 160
+        }
+      ],
+      "partners": [
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "152 (Jakoh's Raoh nightmare; the first gate; Myu's manga debut) - 153 (the electrified second gate, the blackout and Jakoh stabbing his own general's leg, the nunchaku at the last gate, Falco's flashback of Raoh telling him to kill Jakoh and of his mother's prayer, Saiya's debut with the detonator, Falco taking the ancestor's cape) + the opening exchange of ch 154 (Rihaku on the two stars, Falco's blast destroying the nunchaku, the heavens splitting) -- that tail is ep 120's under A47",
+          "start": 152,
+          "end": 153,
+          "common": [
+            154
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 123,
+      "episode_title": "The Ordeal Never Ends! Kenshiro Crosses the Ocean!!",
+      "episode_type": "canon",
+      "sentence": "161-163 (ch 163 pp 1-12 of 19: the landing, the two masked Asura, finding Falco, the Nameless Asura's appearance; the duel from p 13 is ep 124's)",
+      "wait": "worded_entry",
+      "why": "161-163 (ch 163 pp 1-12 of 19: the landing, the two masked Asura, finding Falco, the Nameless Asura's appearance; the duel from p 13 is ep 124's)",
+      "writer": "manual",
+      "start": 161,
+      "end": 163,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "162",
+          "note": "Two manga sequences are cut: the fishermen killed by Akashachi's crew, and the shipboard duel in which an Asura boards the pirate ship at the sea border ('those who cross it without permission die') and Kenshiro defeats him — ch 162's middle pages. The anime also gives Rihaku the Land-of-Asura exposition the manga delivers through Falco. [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "divergence",
+          "chapters": "159-162",
+          "note": "The anime-original general Taiga replaces the manga's Jask across both rows: he abducts Lin and strikes Saiya in ep 122 (ch 160, where the manga has Jask do it with a club) and he is the dying man Falco finds on the Asura shore in ep 123 (ch 162, Jask {{Death}}). Ein's funeral is moved out of Mamiya's village — Mamiya and Airi are in ch 160's cast but not in the episode — and Jakoh is washed away by an arrow Kenshiro throws rather than by the water bursting on its own. The slaves' release, the wall demolition, Taiga showing Lin the Sea of Death and Kenshiro's departure scene are anime-original. [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "157-158",
+          "start": 157,
+          "end": 158
+        },
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "159-160",
+          "start": 159,
+          "end": 160
+        }
+      ],
+      "after": [
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "163 (cont., pp 13-19 — the Ken/Asura clash, compressed) - 165",
+          "start": 163,
+          "end": 165
+        },
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "166-168",
+          "start": 166,
+          "end": 168
+        }
+      ],
+      "partners": [
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "163 (cont., pp 13-19 — the Ken/Asura clash, compressed) - 165",
+          "start": 163,
+          "end": 165,
+          "common": [
+            163
+          ]
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "17-20 (ch 20 to Toyo's death)",
+          "start": 17,
+          "end": 20,
+          "common": [
+            19
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 124,
+      "episode_title": "What Awaits on the Continent of Darkness? There Lies the Legendary Land of Asura!!",
+      "episode_type": "canon",
+      "sentence": "163 (cont., pp 13-19 — the Ken/Asura clash, compressed) - 165",
+      "wait": "uncountable_entry",
+      "why": "163 (cont., pp 13-19 — the Ken/Asura clash, compressed) - 165 (no chapter span)",
+      "writer": "manual",
+      "start": 163,
+      "end": 165,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "165",
+          "note": "The manga kills Falco at the TOP of ch 165, before the rag takes Lin to Kaiser's arena; the anime plays the arena first and holds Falco's death — with Myu's carrier pigeon — for the episode's last minutes. RQ87 states the swap outright ('In the manga, Falco dies before the rag takes Lin to the arena, in the anime, it's the other way around'). [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "159-160",
+          "start": 159,
+          "end": 160
+        },
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "161-163 (ch 163 pp 1-12 of 19: the landing, the two masked Asura, finding Falco, the Nameless Asura's appearance; the duel from p 13 is ep 124's)",
+          "start": 161,
+          "end": 163
+        }
+      ],
+      "after": [
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "166-168",
+          "start": 166,
+          "end": 168
+        },
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "169-171 + ch 172 pp 3-6 (the Shachi/Lin exchange at the shore, played mid-episode — A47 leaves it out of the END)",
+          "start": 169,
+          "end": 171
+        }
+      ],
+      "partners": [
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "161-163 (ch 163 pp 1-12 of 19: the landing, the two masked Asura, finding Falco, the Nameless Asura's appearance; the duel from p 13 is ep 124's)",
+          "start": 161,
+          "end": 163,
+          "common": [
+            163
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 126,
+      "episode_title": "Love is Preached in the Century's End! Her Name is Leia!!",
+      "episode_type": "canon",
+      "sentence": "169-171 + ch 172 pp 3-6 (the Shachi/Lin exchange at the shore, played mid-episode — A47 leaves it out of the END)",
+      "wait": "uncountable_entry",
+      "why": "169-171 + ch 172 pp 3-6 (the Shachi/Lin exchange at the shore, played mid-episode — A47 leaves it out of the END) (no chapter span)",
+      "writer": "manual",
+      "start": 169,
+      "end": 171,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "172",
+          "note": "A47 tail: four pages of ch 172 (pp 3-6 — Shachi and Lin at the shore, Lin's faith in Kenshiro, Shachi's dawning 'Love?!') are played in the middle of this episode, while the episode closes on ch 171's last page. Episode 127 starts on ch 172 pp 1-2, so the END stays 171 and these pages are annotated rather than anchored. [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "163 (cont., pp 13-19 — the Ken/Asura clash, compressed) - 165",
+          "start": 163,
+          "end": 165
+        },
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "166-168",
+          "start": 166,
+          "end": 168
+        }
+      ],
+      "after": [
+        {
+          "episode": 127,
+          "episode_type": "canon",
+          "sentence": "172-173 (the fight's opening exchange closes the row; the Shachi/Leia boat flashback is played early — see the rearranged annotation)",
+          "start": 172,
+          "end": 173
+        },
+        {
+          "episode": 128,
+          "episode_type": "canon",
+          "sentence": "174-176 (176 up to the Tensho Honretsu and the rag pulling the red-water lever; ch 176's closing pages open ep 129)",
+          "start": 174,
+          "end": 176
+        }
+      ],
+      "partners": [
+        {
+          "episode": 127,
+          "episode_type": "canon",
+          "sentence": "172-173 (the fight's opening exchange closes the row; the Shachi/Leia boat flashback is played early — see the rearranged annotation)",
+          "start": 172,
+          "end": 173,
+          "common": [
+            172
+          ]
+        },
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "152 (Jakoh's Raoh nightmare; the first gate; Myu's manga debut) - 153 (the electrified second gate, the blackout and Jakoh stabbing his own general's leg, the nunchaku at the last gate, Falco's flashback of Raoh telling him to kill Jakoh and of his mother's prayer, Saiya's debut with the detonator, Falco taking the ancestor's cape) + the opening exchange of ch 154 (Rihaku on the two stars, Falco's blast destroying the nunchaku, the heavens splitting) -- that tail is ep 120's under A47",
+          "start": 152,
+          "end": 153,
+          "common": [
+            47
+          ]
+        },
+        {
+          "episode": 133,
+          "episode_type": "mixed",
+          "sentence": "179 (Jūkei's revelation to Leia and Tao that Hyoh is Kenshiro's brother + the 20-odd-years-ago flashback — the pages ep 131 left behind when it took only ch 179's Xie fight and Han's-corpse-reaching-Hyoh scenes); 180 closing pages only (Kaioh's debut before the two patrol Asuras — a closing teaser; A47 holds the END back because ep 134 starts on ch 180); + a forward-grafted cold open from ch 181-182 (the two boys who mistake Kenshiro for Hyoh)",
+          "start": 179,
+          "end": 179,
+          "common": [
+            47
+          ]
+        },
+        {
+          "episode": 144,
+          "episode_type": "canon",
+          "sentence": "194 (the duel continues, Hyoh cuts out the struck pressure point; Kaioh unmasks before Lin and names himself Raoh's elder brother) - 195 (Kaioh calls Raoh a fool, admits HE sealed Hyoh's memory; Hyoh's scar burns and the Hokuto Soke aura rises) + ch 196's opening bedroom pages (Lin thrown onto Kaioh's bed, 'the last one alive will be evil') which ep 145 continues — A47 holds the END at 195",
+          "start": 194,
+          "end": 195,
+          "common": [
+            47
+          ]
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "46-47",
+          "start": 46,
+          "end": 47,
+          "common": [
+            47
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 127,
+      "episode_title": "The General of Asura, Han! The Man Who Stains White Snow into Crimson!!",
+      "episode_type": "canon",
+      "sentence": "172-173 (the fight's opening exchange closes the row; the Shachi/Leia boat flashback is played early — see the rearranged annotation)",
+      "wait": "worded_entry",
+      "why": "172-173 (the fight's opening exchange closes the row; the Shachi/Leia boat flashback is played early — see the rearranged annotation)",
+      "writer": "manual",
+      "start": 172,
+      "end": 173,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "172-173",
+          "note": "Anime additions around the manga's spine: the Asura in the jeep is made a local ruler who tries to run Kenshiro down and attacks with two swords (in the manga Kenshiro simply smashes an unarmed Asura's head against a cliff until he talks); Han drinks the poisoned cup himself after the dog dies; and Kenshiro cuts a path through the castle guards on the way in. Han's would-be poisoner is never explained in either version. [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "173",
+          "note": "The Shachi/Leia boat flashback (Leia secretly building the boat that would take Shachi home, her blistered hands, Shachi turning back for her) is played before Shachi and Lin reach Han's castle; in the manga it sits later — RQ87 places it after Shachi kills the two rags travelling with Lin, hokutosite says ' 原作はハンvsケンの時' (in the manga it is during the Han/Ken fight). [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "166-168",
+          "start": 166,
+          "end": 168
+        },
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "169-171 + ch 172 pp 3-6 (the Shachi/Lin exchange at the shore, played mid-episode — A47 leaves it out of the END)",
+          "start": 169,
+          "end": 171
+        }
+      ],
+      "after": [
+        {
+          "episode": 128,
+          "episode_type": "canon",
+          "sentence": "174-176 (176 up to the Tensho Honretsu and the rag pulling the red-water lever; ch 176's closing pages open ep 129)",
+          "start": 174,
+          "end": 176
+        },
+        {
+          "episode": 129,
+          "episode_type": "canon",
+          "sentence": "176 (cont.: Leia and Tao reach Jukei at the holy marsh) - 177",
+          "start": 176,
+          "end": 177
+        }
+      ],
+      "partners": [
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "169-171 + ch 172 pp 3-6 (the Shachi/Lin exchange at the shore, played mid-episode — A47 leaves it out of the END)",
+          "start": 169,
+          "end": 171,
+          "common": [
+            172
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 128,
+      "episode_title": "The Legend of the Savior of Asura! His Name is Raoh!!",
+      "episode_type": "canon",
+      "sentence": "174-176 (176 up to the Tensho Honretsu and the rag pulling the red-water lever; ch 176's closing pages open ep 129)",
+      "wait": "worded_entry",
+      "why": "174-176 (176 up to the Tensho Honretsu and the rag pulling the red-water lever; ch 176's closing pages open ep 129)",
+      "writer": "manual",
+      "start": 174,
+      "end": 176,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "174-176",
+          "note": "Cuts and one change of agency: the manga's giant lion statue falling on the duellists and crushing the watching Asuras is dropped, as is Shachi cloaking Lin before his story; and where the manga has a rag deduce on his own that Kenshiro is Raoh from the Tensho Honretsu, the anime has Shachi tell the crowd so — his lie, not their inference. [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "169-171 + ch 172 pp 3-6 (the Shachi/Lin exchange at the shore, played mid-episode — A47 leaves it out of the END)",
+          "start": 169,
+          "end": 171
+        },
+        {
+          "episode": 127,
+          "episode_type": "canon",
+          "sentence": "172-173 (the fight's opening exchange closes the row; the Shachi/Leia boat flashback is played early — see the rearranged annotation)",
+          "start": 172,
+          "end": 173
+        }
+      ],
+      "after": [
+        {
+          "episode": 129,
+          "episode_type": "canon",
+          "sentence": "176 (cont.: Leia and Tao reach Jukei at the holy marsh) - 177",
+          "start": 176,
+          "end": 177
+        },
+        {
+          "episode": 130,
+          "episode_type": "canon",
+          "sentence": "178 (Kosem's Raoh-pendant flashback, the Boro night raid on the training camp, Chain's reunion, Buron's massacre and Kenshiro killing him; ch 178's closing beat — Kosem's death at Buron's hands — is withheld and restaged in ep 131)",
+          "start": 178,
+          "end": 178
+        }
+      ],
+      "partners": [
+        {
+          "episode": 129,
+          "episode_type": "canon",
+          "sentence": "176 (cont.: Leia and Tao reach Jukei at the holy marsh) - 177",
+          "start": 176,
+          "end": 177,
+          "common": [
+            176
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 129,
+      "episode_title": "Kenshiro's Secret is Revealed! The Land of Asura is His Motherland!!",
+      "episode_type": "canon",
+      "sentence": "176 (cont.: Leia and Tao reach Jukei at the holy marsh) - 177",
+      "wait": "uncountable_entry",
+      "why": "176 (cont.: Leia and Tao reach Jukei at the holy marsh) - 177 (no chapter span)",
+      "writer": "manual",
+      "start": 176,
+      "end": 177,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "177",
+          "note": "The twenty-years-ago flashback is moved: in the manga the dying Han tells it after his defeat, and the anime deletes that telling (hokutosite: '原作ではハンが死ぬ間際に、２０数年前の出来事を話すが、アニメでは削除') and plays it earlier in the episode as Jukei's explanation to Leia and Tao, while the fight is still running. The farewell to Lin and Shachi is also relocated to the beach in sight of Akashachi's ship. [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 127,
+          "episode_type": "canon",
+          "sentence": "172-173 (the fight's opening exchange closes the row; the Shachi/Leia boat flashback is played early — see the rearranged annotation)",
+          "start": 172,
+          "end": 173
+        },
+        {
+          "episode": 128,
+          "episode_type": "canon",
+          "sentence": "174-176 (176 up to the Tensho Honretsu and the rag pulling the red-water lever; ch 176's closing pages open ep 129)",
+          "start": 174,
+          "end": 176
+        }
+      ],
+      "after": [
+        {
+          "episode": 130,
+          "episode_type": "canon",
+          "sentence": "178 (Kosem's Raoh-pendant flashback, the Boro night raid on the training camp, Chain's reunion, Buron's massacre and Kenshiro killing him; ch 178's closing beat — Kosem's death at Buron's hands — is withheld and restaged in ep 131)",
+          "start": 178,
+          "end": 178
+        },
+        {
+          "episode": 131,
+          "episode_type": "mixed",
+          "sentence": "179 (two segments only: Kenshiro killing Xie — restaged from the manga's Valley of No Return to the anime's prison camp — and Han's body reaching Hyoh's castle, Hyoh's manga debut and his vow of vengeance. Everything else in the row is anime-original.)",
+          "start": 179,
+          "end": 179
+        }
+      ],
+      "partners": [
+        {
+          "episode": 128,
+          "episode_type": "canon",
+          "sentence": "174-176 (176 up to the Tensho Honretsu and the rag pulling the red-water lever; ch 176's closing pages open ep 129)",
+          "start": 174,
+          "end": 176,
+          "common": [
+            176
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 130,
+      "episode_title": "A Cruel Prophecy! Kenshiro, You Cannot Be the Savior!",
+      "episode_type": "canon",
+      "sentence": "178 (Kosem's Raoh-pendant flashback, the Boro night raid on the training camp, Chain's reunion, Buron's massacre and Kenshiro killing him; ch 178's closing beat — Kosem's death at Buron's hands — is withheld and restaged in ep 131)",
+      "wait": "worded_entry",
+      "why": "178 (Kosem's Raoh-pendant flashback, the Boro night raid on the training camp, Chain's reunion, Buron's massacre and Kenshiro killing him; ch 178's closing beat — Kosem's death at Buron's hands — is withheld and restaged in ep 131)",
+      "writer": "manual",
+      "start": 178,
+      "end": 178,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "178",
+          "note": "Padding and softening around a complete chapter: 09:03-18:31 is a clip show of eps 123-129 framed as Kenshiro reflecting (fandom Filler page; hokutosite lists the montage's shots); Kenshiro travels alone where the manga has Lin and Shachi with him; the Jukei/Leia/Tao visit to the destroyed village is cut; Buron is given an added massacre of his own deserters and survives his returned boomerang to die on a pressure point; and Kosem is kept alive past the death the chapter gives him. [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 128,
+          "episode_type": "canon",
+          "sentence": "174-176 (176 up to the Tensho Honretsu and the rag pulling the red-water lever; ch 176's closing pages open ep 129)",
+          "start": 174,
+          "end": 176
+        },
+        {
+          "episode": 129,
+          "episode_type": "canon",
+          "sentence": "176 (cont.: Leia and Tao reach Jukei at the holy marsh) - 177",
+          "start": 176,
+          "end": 177
+        }
+      ],
+      "after": [
+        {
+          "episode": 131,
+          "episode_type": "mixed",
+          "sentence": "179 (two segments only: Kenshiro killing Xie — restaged from the manga's Valley of No Return to the anime's prison camp — and Han's body reaching Hyoh's castle, Hyoh's manga debut and his vow of vengeance. Everything else in the row is anime-original.)",
+          "start": 179,
+          "end": 179
+        },
+        {
+          "episode": 133,
+          "episode_type": "mixed",
+          "sentence": "179 (Jūkei's revelation to Leia and Tao that Hyoh is Kenshiro's brother + the 20-odd-years-ago flashback — the pages ep 131 left behind when it took only ch 179's Xie fight and Han's-corpse-reaching-Hyoh scenes); 180 closing pages only (Kaioh's debut before the two patrol Asuras — a closing teaser; A47 holds the END back because ep 134 starts on ch 180); + a forward-grafted cold open from ch 181-182 (the two boys who mistake Kenshiro for Hyoh)",
+          "start": 179,
+          "end": 179
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 131,
+      "episode_title": "Rock, The Hero on Horseback! I Don't Believe in Kenshiro!!",
+      "episode_type": "mixed",
+      "sentence": "179 (two segments only: Kenshiro killing Xie — restaged from the manga's Valley of No Return to the anime's prison camp — and Han's body reaching Hyoh's castle, Hyoh's manga debut and his vow of vengeance. Everything else in the row is anime-original.)",
+      "wait": "worded_entry",
+      "why": "179 (two segments only: Kenshiro killing Xie — restaged from the manga's Valley of No Return to the anime's prison camp — and Han's body reaching Hyoh's castle, Hyoh's manga debut and his vow of vengeance. Everything else in the row is anime-original.)",
+      "writer": "manual",
+      "start": 179,
+      "end": 179,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "179",
+          "note": "Only two segments of ch 179 are adapted — Kenshiro killing Xie (moved from the manga's Valley of No Return to the prison camp, and killed by a pressure point instead of his own ground trap) and Han's corpse reaching Hyoh's castle, which is Hyoh's manga debut and his vow to avenge Han. Everything else — Rock and his seven riders, Onyudo, Johann, Kosem's rewritten death, Shachi rescuing Leia and Tao in disguise — is anime-original. [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 129,
+          "episode_type": "canon",
+          "sentence": "176 (cont.: Leia and Tao reach Jukei at the holy marsh) - 177",
+          "start": 176,
+          "end": 177
+        },
+        {
+          "episode": 130,
+          "episode_type": "canon",
+          "sentence": "178 (Kosem's Raoh-pendant flashback, the Boro night raid on the training camp, Chain's reunion, Buron's massacre and Kenshiro killing him; ch 178's closing beat — Kosem's death at Buron's hands — is withheld and restaged in ep 131)",
+          "start": 178,
+          "end": 178
+        }
+      ],
+      "after": [
+        {
+          "episode": 133,
+          "episode_type": "mixed",
+          "sentence": "179 (Jūkei's revelation to Leia and Tao that Hyoh is Kenshiro's brother + the 20-odd-years-ago flashback — the pages ep 131 left behind when it took only ch 179's Xie fight and Han's-corpse-reaching-Hyoh scenes); 180 closing pages only (Kaioh's debut before the two patrol Asuras — a closing teaser; A47 holds the END back because ep 134 starts on ch 180); + a forward-grafted cold open from ch 181-182 (the two boys who mistake Kenshiro for Hyoh)",
+          "start": 179,
+          "end": 179
+        },
+        {
+          "episode": 134,
+          "episode_type": "canon",
+          "sentence": "180 (from its opening — Jūkei leaving Leia and Tao to go to Hyoh's palace, then Shachi and Lin at the razed village; its closing Kaioh-debut pages were played at the end of ep 133) - 181 (Kaioh riding off with Lin on Hayabusamaru, his declaration in the castle, Jūkei reaching Hyoh)",
+          "start": 180,
+          "end": 181
+        }
+      ],
+      "partners": [
+        {
+          "episode": 133,
+          "episode_type": "mixed",
+          "sentence": "179 (Jūkei's revelation to Leia and Tao that Hyoh is Kenshiro's brother + the 20-odd-years-ago flashback — the pages ep 131 left behind when it took only ch 179's Xie fight and Han's-corpse-reaching-Hyoh scenes); 180 closing pages only (Kaioh's debut before the two patrol Asuras — a closing teaser; A47 holds the END back because ep 134 starts on ch 180); + a forward-grafted cold open from ch 181-182 (the two boys who mistake Kenshiro for Hyoh)",
+          "start": 179,
+          "end": 179,
+          "common": [
+            179
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 133,
+      "episode_title": "Rock's Message of Death! Kenshiro, Hang on to Your Friend's Life!!",
+      "episode_type": "mixed",
+      "sentence": "179 (Jūkei's revelation to Leia and Tao that Hyoh is Kenshiro's brother + the 20-odd-years-ago flashback — the pages ep 131 left behind when it took only ch 179's Xie fight and Han's-corpse-reaching-Hyoh scenes); 180 closing pages only (Kaioh's debut before the two patrol Asuras — a closing teaser; A47 holds the END back because ep 134 starts on ch 180); + a forward-grafted cold open from ch 181-182 (the two boys who mistake Kenshiro for Hyoh)",
+      "wait": "worded_entry",
+      "why": "179 (Jūkei's revelation to Leia and Tao that Hyoh is Kenshiro's brother + the 20-odd-years-ago flashback — the pages ep 131 left behind when it took only ch 179's Xie fight and Han's-corpse-reaching-Hyoh scenes)",
+      "writer": "manual",
+      "start": 179,
+      "end": 179,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "179",
+          "note": "The rest of the episode has no manga counterpart at all: Rock, José and the seven riders do not exist in the source, nor does Hyoh's 親衛機甲団 armoured guard corps, and Nagato — a single-chapter manga character (ch 191) — is introduced here, 58 chapters early. hokutosite: everything except the children scene, the Jūkei revelation and the Kaioh meeting is anime-original; rq87: 'Most of this episode is filler.' [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "graft",
+          "chapters": "181-182 (the scene the manga plays just after Kaioh abducts Lin)",
+          "note": "The cold open — two boys mistaking Kenshiro for Hyoh and fleeing — sits much later in the manga. rq87 (ep 134): 'In the manga, after Kaioh gets Lin, there is a scene where two boys mistake Kenshiro for Hyo and run away from him. This was used earlier in the anime, in the previous episode.' A fragment lifted forward, not a position. [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "180",
+          "note": "Only ch 180's closing pages are here: Kaioh appearing before two patrolling Asuras as an episode-closing teaser, with two of the scene's beats cut (hokutosite: '見回り修羅がリン達の姿を発見するシーン削除', 'カイオウが見回り修羅達を飛び越えていくシーン削除') and Kaioh's line to them dropped (rq87). A47: the END stays at 179 because ep 134 starts on ch 180. [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "179-180",
+          "note": "Two reorders in one episode. Ch 179's Jūkei pages (the Hyoh-is-your-brother revelation and the flashback of the three boys sent across the sea, with young Hyoh swimming after the ship to ask Raoh to protect the baby) are held back two episodes — ep 131 animated only ch 179's Xie fight and Han's corpse reaching Hyoh — and are staged here with Rock's anime-original band listening in place of Leia and Tao alone. In the other direction ch 180's closing Kaioh debut is pulled forward ahead of ch 180's opening, which ep 134 plays. [batch 20 wave 10, sub-block E] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 130,
+          "episode_type": "canon",
+          "sentence": "178 (Kosem's Raoh-pendant flashback, the Boro night raid on the training camp, Chain's reunion, Buron's massacre and Kenshiro killing him; ch 178's closing beat — Kosem's death at Buron's hands — is withheld and restaged in ep 131)",
+          "start": 178,
+          "end": 178
+        },
+        {
+          "episode": 131,
+          "episode_type": "mixed",
+          "sentence": "179 (two segments only: Kenshiro killing Xie — restaged from the manga's Valley of No Return to the anime's prison camp — and Han's body reaching Hyoh's castle, Hyoh's manga debut and his vow of vengeance. Everything else in the row is anime-original.)",
+          "start": 179,
+          "end": 179
+        }
+      ],
+      "after": [
+        {
+          "episode": 134,
+          "episode_type": "canon",
+          "sentence": "180 (from its opening — Jūkei leaving Leia and Tao to go to Hyoh's palace, then Shachi and Lin at the razed village; its closing Kaioh-debut pages were played at the end of ep 133) - 181 (Kaioh riding off with Lin on Hayabusamaru, his declaration in the castle, Jūkei reaching Hyoh)",
+          "start": 180,
+          "end": 181
+        },
+        {
+          "episode": 135,
+          "episode_type": "canon",
+          "sentence": "182 (Jūkei's pressure-point on Hyoh, his Hokuto Ryūken past and the Ryūken duel — ch 182 carries Ryūken {{Flash}}) - 183 (the guards at Kaioh's castle, Kenshiro reaching Kaioh and Lin, Hyoh's first memory of Raoh handing him the baby, Kaioh's blast — ch 183 carries Raoh {{Flash}} and Toki {{Flash}})",
+          "start": 182,
+          "end": 183
+        }
+      ],
+      "partners": [
+        {
+          "episode": 134,
+          "episode_type": "canon",
+          "sentence": "180 (from its opening — Jūkei leaving Leia and Tao to go to Hyoh's palace, then Shachi and Lin at the razed village; its closing Kaioh-debut pages were played at the end of ep 133) - 181 (Kaioh riding off with Lin on Hayabusamaru, his declaration in the castle, Jūkei reaching Hyoh)",
+          "start": 180,
+          "end": 181,
+          "common": [
+            180,
+            181
+          ]
+        },
+        {
+          "episode": 131,
+          "episode_type": "mixed",
+          "sentence": "179 (two segments only: Kenshiro killing Xie — restaged from the manga's Valley of No Return to the anime's prison camp — and Han's body reaching Hyoh's castle, Hyoh's manga debut and his vow of vengeance. Everything else in the row is anime-original.)",
+          "start": 179,
+          "end": 179,
+          "common": [
+            179
+          ]
+        },
+        {
+          "episode": 135,
+          "episode_type": "canon",
+          "sentence": "182 (Jūkei's pressure-point on Hyoh, his Hokuto Ryūken past and the Ryūken duel — ch 182 carries Ryūken {{Flash}}) - 183 (the guards at Kaioh's castle, Kenshiro reaching Kaioh and Lin, Hyoh's first memory of Raoh handing him the baby, Kaioh's blast — ch 183 carries Raoh {{Flash}} and Toki {{Flash}})",
+          "start": 182,
+          "end": 183,
+          "common": [
+            182
+          ]
+        },
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "169-171 + ch 172 pp 3-6 (the Shachi/Lin exchange at the shore, played mid-episode — A47 leaves it out of the END)",
+          "start": 169,
+          "end": 171,
+          "common": [
+            47
+          ]
+        },
+        {
+          "episode": 144,
+          "episode_type": "canon",
+          "sentence": "194 (the duel continues, Hyoh cuts out the struck pressure point; Kaioh unmasks before Lin and names himself Raoh's elder brother) - 195 (Kaioh calls Raoh a fool, admits HE sealed Hyoh's memory; Hyoh's scar burns and the Hokuto Soke aura rises) + ch 196's opening bedroom pages (Lin thrown onto Kaioh's bed, 'the last one alive will be evil') which ep 145 continues — A47 holds the END at 195",
+          "start": 194,
+          "end": 195,
+          "common": [
+            47
+          ]
+        },
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "152 (Jakoh's Raoh nightmare; the first gate; Myu's manga debut) - 153 (the electrified second gate, the blackout and Jakoh stabbing his own general's leg, the nunchaku at the last gate, Falco's flashback of Raoh telling him to kill Jakoh and of his mother's prayer, Saiya's debut with the detonator, Falco taking the ancestor's cape) + the opening exchange of ch 154 (Rihaku on the two stars, Falco's blast destroying the nunchaku, the heavens splitting) -- that tail is ep 120's under A47",
+          "start": 152,
+          "end": 153,
+          "common": [
+            47
+          ]
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "46-47",
+          "start": 46,
+          "end": 47,
+          "common": [
+            47
+          ]
+        },
+        {
+          "episode": 12,
+          "episode_type": "mixed",
+          "sentence": "20 (cont.)-23 (ch 23 up to Jackal executing his own frightened men)",
+          "start": 20,
+          "end": 23,
+          "common": [
+            20
+          ]
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "17-20 (ch 20 to Toyo's death)",
+          "start": 17,
+          "end": 20,
+          "common": [
+            20
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 134,
+      "episode_title": "Announcing the Creator of the New Century! My Name is Demon Kaioh!!",
+      "episode_type": "canon",
+      "sentence": "180 (from its opening — Jūkei leaving Leia and Tao to go to Hyoh's palace, then Shachi and Lin at the razed village; its closing Kaioh-debut pages were played at the end of ep 133) - 181 (Kaioh riding off with Lin on Hayabusamaru, his declaration in the castle, Jūkei reaching Hyoh)",
+      "wait": "uncountable_entry",
+      "why": "180 (from its opening — Jūkei leaving Leia and Tao to go to Hyoh's palace, then Shachi and Lin at the razed village; its closing Kaioh-debut pages were played at the end of ep 133) - 181 (Kaioh riding off with Lin on Hayabusamaru, his declaration in the castle, Jūkei reaching Hyoh) (no chapter span)",
+      "writer": "manual",
+      "start": 180,
+      "end": 181,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "180-181",
+          "note": "The spine is the manga's (Jūkei goes to Hyoh's palace; Kaioh takes Lin and declares himself at his castle) inside a rebuilt frame: the anime has Shachi hand Lin over instead of Kaioh seizing her in front of Leia and Tao, adds a whole Kenshiro vs Gameleo fight (Gameleo is anime-only), meets Jūkei and Hyoh at the gate rather than the throne, and drops the manga passage in which Leia catches up with Shachi, tells him Kenshiro and Hyoh are brothers and he decides not to pass it on — that passage is never animated. [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 131,
+          "episode_type": "mixed",
+          "sentence": "179 (two segments only: Kenshiro killing Xie — restaged from the manga's Valley of No Return to the anime's prison camp — and Han's body reaching Hyoh's castle, Hyoh's manga debut and his vow of vengeance. Everything else in the row is anime-original.)",
+          "start": 179,
+          "end": 179
+        },
+        {
+          "episode": 133,
+          "episode_type": "mixed",
+          "sentence": "179 (Jūkei's revelation to Leia and Tao that Hyoh is Kenshiro's brother + the 20-odd-years-ago flashback — the pages ep 131 left behind when it took only ch 179's Xie fight and Han's-corpse-reaching-Hyoh scenes); 180 closing pages only (Kaioh's debut before the two patrol Asuras — a closing teaser; A47 holds the END back because ep 134 starts on ch 180); + a forward-grafted cold open from ch 181-182 (the two boys who mistake Kenshiro for Hyoh)",
+          "start": 179,
+          "end": 179
+        }
+      ],
+      "after": [
+        {
+          "episode": 135,
+          "episode_type": "canon",
+          "sentence": "182 (Jūkei's pressure-point on Hyoh, his Hokuto Ryūken past and the Ryūken duel — ch 182 carries Ryūken {{Flash}}) - 183 (the guards at Kaioh's castle, Kenshiro reaching Kaioh and Lin, Hyoh's first memory of Raoh handing him the baby, Kaioh's blast — ch 183 carries Raoh {{Flash}} and Toki {{Flash}})",
+          "start": 182,
+          "end": 183
+        },
+        {
+          "episode": 136,
+          "episode_type": "canon",
+          "sentence": "184 (Kenshiro's Musou Tensei stopped by Kaioh, 'the North Star seal has not been lifted') - 185 (Jūkei's last strike restores a fragment of Hyoh's memory, Hyoh turns demon and kills Jūkei, Leia and Tao find him dying, Kenshiro crucified on the Big-Dipper stand)",
+          "start": 184,
+          "end": 185
+        }
+      ],
+      "partners": [
+        {
+          "episode": 133,
+          "episode_type": "mixed",
+          "sentence": "179 (Jūkei's revelation to Leia and Tao that Hyoh is Kenshiro's brother + the 20-odd-years-ago flashback — the pages ep 131 left behind when it took only ch 179's Xie fight and Han's-corpse-reaching-Hyoh scenes); 180 closing pages only (Kaioh's debut before the two patrol Asuras — a closing teaser; A47 holds the END back because ep 134 starts on ch 180); + a forward-grafted cold open from ch 181-182 (the two boys who mistake Kenshiro for Hyoh)",
+          "start": 179,
+          "end": 179,
+          "common": [
+            180,
+            181
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 135,
+      "episode_title": "The Seal of the Devil! 2000 Year Tragedy of the North Star Clan is Revealed!!",
+      "episode_type": "canon",
+      "sentence": "182 (Jūkei's pressure-point on Hyoh, his Hokuto Ryūken past and the Ryūken duel — ch 182 carries Ryūken {{Flash}}) - 183 (the guards at Kaioh's castle, Kenshiro reaching Kaioh and Lin, Hyoh's first memory of Raoh handing him the baby, Kaioh's blast — ch 183 carries Raoh {{Flash}} and Toki {{Flash}})",
+      "wait": "uncountable_entry",
+      "why": "182 (Jūkei's pressure-point on Hyoh, his Hokuto Ryūken past and the Ryūken duel — ch 182 carries Ryūken {{Flash}}) - 183 (the guards at Kaioh's castle, Kenshiro reaching Kaioh and Lin, Hyoh's first memory of Raoh handing him the baby, Kaioh's blast — ch 183 carries Raoh {{Flash}} and Toki {{Flash}}) (no chapter span)",
+      "writer": "manual",
+      "start": 182,
+      "end": 183,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "182-183",
+          "note": "Close to the manga; the substitutions are Kaioh's guard (the manga's centipede Kaioh Messatsu-Tai is replaced by the anime-only gold-armoured Kaioh Shuō-Tai, the Messatsu-Tai having been spent on Gamon's men back in ep 132) plus three inserted scenes: Jūkei's family dying in his aura, Shachi slipping into Kaioh's castle, and Akashachi reading the hundred candles. [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 133,
+          "episode_type": "mixed",
+          "sentence": "179 (Jūkei's revelation to Leia and Tao that Hyoh is Kenshiro's brother + the 20-odd-years-ago flashback — the pages ep 131 left behind when it took only ch 179's Xie fight and Han's-corpse-reaching-Hyoh scenes); 180 closing pages only (Kaioh's debut before the two patrol Asuras — a closing teaser; A47 holds the END back because ep 134 starts on ch 180); + a forward-grafted cold open from ch 181-182 (the two boys who mistake Kenshiro for Hyoh)",
+          "start": 179,
+          "end": 179
+        },
+        {
+          "episode": 134,
+          "episode_type": "canon",
+          "sentence": "180 (from its opening — Jūkei leaving Leia and Tao to go to Hyoh's palace, then Shachi and Lin at the razed village; its closing Kaioh-debut pages were played at the end of ep 133) - 181 (Kaioh riding off with Lin on Hayabusamaru, his declaration in the castle, Jūkei reaching Hyoh)",
+          "start": 180,
+          "end": 181
+        }
+      ],
+      "after": [
+        {
+          "episode": 136,
+          "episode_type": "canon",
+          "sentence": "184 (Kenshiro's Musou Tensei stopped by Kaioh, 'the North Star seal has not been lifted') - 185 (Jūkei's last strike restores a fragment of Hyoh's memory, Hyoh turns demon and kills Jūkei, Leia and Tao find him dying, Kenshiro crucified on the Big-Dipper stand)",
+          "start": 184,
+          "end": 185
+        },
+        {
+          "episode": 137,
+          "episode_type": "canon",
+          "sentence": "186 in full (Kaioh's execution of the crucified Kenshiro, Shachi's suicidal charge, Akashachi and his pirates arriving with the acid, Kaioh's arrow, Akashachi's death in his son's arms)",
+          "start": 186,
+          "end": 186
+        }
+      ],
+      "partners": [
+        {
+          "episode": 133,
+          "episode_type": "mixed",
+          "sentence": "179 (Jūkei's revelation to Leia and Tao that Hyoh is Kenshiro's brother + the 20-odd-years-ago flashback — the pages ep 131 left behind when it took only ch 179's Xie fight and Han's-corpse-reaching-Hyoh scenes); 180 closing pages only (Kaioh's debut before the two patrol Asuras — a closing teaser; A47 holds the END back because ep 134 starts on ch 180); + a forward-grafted cold open from ch 181-182 (the two boys who mistake Kenshiro for Hyoh)",
+          "start": 179,
+          "end": 179,
+          "common": [
+            182
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 136,
+      "episode_title": "Little Brother Ken in Danger! Hyoh, Open Up Your Kind Soul!",
+      "episode_type": "canon",
+      "sentence": "184 (Kenshiro's Musou Tensei stopped by Kaioh, 'the North Star seal has not been lifted') - 185 (Jūkei's last strike restores a fragment of Hyoh's memory, Hyoh turns demon and kills Jūkei, Leia and Tao find him dying, Kenshiro crucified on the Big-Dipper stand)",
+      "wait": "uncountable_entry",
+      "why": "184 (Kenshiro's Musou Tensei stopped by Kaioh, 'the North Star seal has not been lifted') - 185 (Jūkei's last strike restores a fragment of Hyoh's memory, Hyoh turns demon and kills Jūkei, Leia and Tao find him dying, Kenshiro crucified on the Big-Dipper stand) (no chapter span)",
+      "writer": "manual",
+      "start": 184,
+      "end": 185,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "184-185",
+          "note": "Manga order throughout, with anime additions around Hyoh: Kaioh's Anma Makakyoku Ha torture of the beaten Kenshiro, Hyoh coming to his senses with no memory of killing Jūkei, Hyoh asking Leia to bury his master, and the execution postponed to sunset so Kaioh can work his troops. [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 134,
+          "episode_type": "canon",
+          "sentence": "180 (from its opening — Jūkei leaving Leia and Tao to go to Hyoh's palace, then Shachi and Lin at the razed village; its closing Kaioh-debut pages were played at the end of ep 133) - 181 (Kaioh riding off with Lin on Hayabusamaru, his declaration in the castle, Jūkei reaching Hyoh)",
+          "start": 180,
+          "end": 181
+        },
+        {
+          "episode": 135,
+          "episode_type": "canon",
+          "sentence": "182 (Jūkei's pressure-point on Hyoh, his Hokuto Ryūken past and the Ryūken duel — ch 182 carries Ryūken {{Flash}}) - 183 (the guards at Kaioh's castle, Kenshiro reaching Kaioh and Lin, Hyoh's first memory of Raoh handing him the baby, Kaioh's blast — ch 183 carries Raoh {{Flash}} and Toki {{Flash}})",
+          "start": 182,
+          "end": 183
+        }
+      ],
+      "after": [
+        {
+          "episode": 137,
+          "episode_type": "canon",
+          "sentence": "186 in full (Kaioh's execution of the crucified Kenshiro, Shachi's suicidal charge, Akashachi and his pirates arriving with the acid, Kaioh's arrow, Akashachi's death in his son's arms)",
+          "start": 186,
+          "end": 186
+        },
+        {
+          "episode": 138,
+          "episode_type": "canon",
+          "sentence": "187 in full (Kaioh returns, the pirates buy Shachi time, the flight down the channel, Kaioh cornering Shachi and Kenshiro, the fighting-god phantom rising behind the unconscious Kenshiro and Kaioh's aura turning back on him)",
+          "start": 187,
+          "end": 187
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 137,
+      "episode_title": "Kenshiro on the Execution Stand! The Heavens Unleash the God of the Sea!",
+      "episode_type": "canon",
+      "sentence": "186 in full (Kaioh's execution of the crucified Kenshiro, Shachi's suicidal charge, Akashachi and his pirates arriving with the acid, Kaioh's arrow, Akashachi's death in his son's arms)",
+      "wait": "uncountable_entry",
+      "why": "186 in full (Kaioh's execution of the crucified Kenshiro, Shachi's suicidal charge, Akashachi and his pirates arriving with the acid, Kaioh's arrow, Akashachi's death in his son's arms) (no chapter span)",
+      "writer": "manual",
+      "start": 186,
+      "end": 186,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "186",
+          "note": "The chapter is intact but padded and re-timed: Leia and Tao are attacked during Jūkei's water burial and rescued by Akashachi (added), Kaioh is driven into the water and revives only in the next episode (the manga has him back at once), Kenshiro falls into the pit so Akashachi has to climb back up into the arrow, and Shachi's confession that his madness was feigned is moved here from the Han fight. [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 135,
+          "episode_type": "canon",
+          "sentence": "182 (Jūkei's pressure-point on Hyoh, his Hokuto Ryūken past and the Ryūken duel — ch 182 carries Ryūken {{Flash}}) - 183 (the guards at Kaioh's castle, Kenshiro reaching Kaioh and Lin, Hyoh's first memory of Raoh handing him the baby, Kaioh's blast — ch 183 carries Raoh {{Flash}} and Toki {{Flash}})",
+          "start": 182,
+          "end": 183
+        },
+        {
+          "episode": 136,
+          "episode_type": "canon",
+          "sentence": "184 (Kenshiro's Musou Tensei stopped by Kaioh, 'the North Star seal has not been lifted') - 185 (Jūkei's last strike restores a fragment of Hyoh's memory, Hyoh turns demon and kills Jūkei, Leia and Tao find him dying, Kenshiro crucified on the Big-Dipper stand)",
+          "start": 184,
+          "end": 185
+        }
+      ],
+      "after": [
+        {
+          "episode": 138,
+          "episode_type": "canon",
+          "sentence": "187 in full (Kaioh returns, the pirates buy Shachi time, the flight down the channel, Kaioh cornering Shachi and Kenshiro, the fighting-god phantom rising behind the unconscious Kenshiro and Kaioh's aura turning back on him)",
+          "start": 187,
+          "end": 187
+        },
+        {
+          "episode": 139,
+          "episode_type": "mixed",
+          "sentence": "188 (Hyoh stops Shachi in the village, the coffin is opened, Shachi tears out his left eye and offers it, Hyoh rides on and his scar flashes; the jeweller scene — ch 188's closing pages — is played FIRST, see the rearranged annotation)",
+          "start": 188,
+          "end": 188
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 138,
+      "episode_title": "Kaioh's Declaration of Victory! The Phantom of the North Star Attacks!!",
+      "episode_type": "canon",
+      "sentence": "187 in full (Kaioh returns, the pirates buy Shachi time, the flight down the channel, Kaioh cornering Shachi and Kenshiro, the fighting-god phantom rising behind the unconscious Kenshiro and Kaioh's aura turning back on him)",
+      "wait": "uncountable_entry",
+      "why": "187 in full (Kaioh returns, the pirates buy Shachi time, the flight down the channel, Kaioh cornering Shachi and Kenshiro, the fighting-god phantom rising behind the unconscious Kenshiro and Kaioh's aura turning back on him) (no chapter span)",
+      "writer": "manual",
+      "start": 187,
+      "end": 187,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "187",
+          "note": "One 20-page chapter stretched over a full episode by anime-original material: the ship's doctor finding no heartbeat, Akashachi's sea burial (2m20s by hokutosite's count), the crew asking Shachi to lead them, his vow to Leia, Kaioh wrecking the pirate ship, Leia staying behind at the channel, and the Asuras stopping Shachi to look inside the coffin. [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 136,
+          "episode_type": "canon",
+          "sentence": "184 (Kenshiro's Musou Tensei stopped by Kaioh, 'the North Star seal has not been lifted') - 185 (Jūkei's last strike restores a fragment of Hyoh's memory, Hyoh turns demon and kills Jūkei, Leia and Tao find him dying, Kenshiro crucified on the Big-Dipper stand)",
+          "start": 184,
+          "end": 185
+        },
+        {
+          "episode": 137,
+          "episode_type": "canon",
+          "sentence": "186 in full (Kaioh's execution of the crucified Kenshiro, Shachi's suicidal charge, Akashachi and his pirates arriving with the acid, Kaioh's arrow, Akashachi's death in his son's arms)",
+          "start": 186,
+          "end": 186
+        }
+      ],
+      "after": [
+        {
+          "episode": 139,
+          "episode_type": "mixed",
+          "sentence": "188 (Hyoh stops Shachi in the village, the coffin is opened, Shachi tears out his left eye and offers it, Hyoh rides on and his scar flashes; the jeweller scene — ch 188's closing pages — is played FIRST, see the rearranged annotation)",
+          "start": 188,
+          "end": 188
+        },
+        {
+          "episode": 140,
+          "episode_type": "mixed",
+          "sentence": "189 (the shelter by the falls; Kaioh enters Sayaka's room and kills her) + 190 (opening only: Kenshiro wakes, reverses the waterfall, and Shachi names Kaioh's death as his one wish) — the ch-190 opening is played BEFORE the ch-189 murder",
+          "start": 189,
+          "end": 190
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 139,
+      "episode_title": "A Destined Encounter of Hyoh and Ken! Both Are Yet to Know Their Secrets!!",
+      "episode_type": "mixed",
+      "sentence": "188 (Hyoh stops Shachi in the village, the coffin is opened, Shachi tears out his left eye and offers it, Hyoh rides on and his scar flashes; the jeweller scene — ch 188's closing pages — is played FIRST, see the rearranged annotation)",
+      "wait": "worded_entry",
+      "why": "188 (Hyoh stops Shachi in the village, the coffin is opened, Shachi tears out his left eye and offers it, Hyoh rides on and his scar flashes; the jeweller scene — ch 188's closing pages — is played FIRST, see the rearranged annotation)",
+      "writer": "manual",
+      "start": 188,
+      "end": 188,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "188",
+          "note": "Everything outside the eye scene and the jeweller scene is anime-original (hokutosite: 'ヒョウが宝石細工の老人を訪ねるシーンと、シャチが目を差し出すエピソード以外はほぼアニメオリジナル'): Lin's escape through the sewers and her rescue by Sayaka (Sayaka is a ch-189-only character), the checkpoint battle, and Kuroyasha's rescue — his manga debut is ch 192. Kenshiro travels in a coffin instead of on Shachi's back. [batch 20 wave 10f] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "188",
+          "note": "The anime swaps the halves of ch 188: Hyoh collects Sayaka's jewellery from the old craftsman BEFORE he meets Shachi (and in a different village), where the manga has him visit the jeweller after the encounter, in the same village. hokutosite: '原作のヒョウはシャチに会った後に宝石細工の老人を訪ねる（同じ村）が、アニメではシャチに会う前（別の村）'; RQ87 says the same. [batch 20 wave 10f] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 137,
+          "episode_type": "canon",
+          "sentence": "186 in full (Kaioh's execution of the crucified Kenshiro, Shachi's suicidal charge, Akashachi and his pirates arriving with the acid, Kaioh's arrow, Akashachi's death in his son's arms)",
+          "start": 186,
+          "end": 186
+        },
+        {
+          "episode": 138,
+          "episode_type": "canon",
+          "sentence": "187 in full (Kaioh returns, the pirates buy Shachi time, the flight down the channel, Kaioh cornering Shachi and Kenshiro, the fighting-god phantom rising behind the unconscious Kenshiro and Kaioh's aura turning back on him)",
+          "start": 187,
+          "end": 187
+        }
+      ],
+      "after": [
+        {
+          "episode": 140,
+          "episode_type": "mixed",
+          "sentence": "189 (the shelter by the falls; Kaioh enters Sayaka's room and kills her) + 190 (opening only: Kenshiro wakes, reverses the waterfall, and Shachi names Kaioh's death as his one wish) — the ch-190 opening is played BEFORE the ch-189 murder",
+          "start": 189,
+          "end": 190
+        },
+        {
+          "episode": 141,
+          "episode_type": "canon",
+          "sentence": "189 (closing pages, deferred from ep 140: Hyoh reaches the castle, is shown Sayaka's body and told Kenshiro killed her, and his matouki rises) - 190 (the cremation; Gyoko's hunt for Kenshiro and his death)",
+          "start": 189,
+          "end": 190
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 140,
+      "episode_title": "Kaioh's Evil Decision! Cold Blood Runs Through My Body!!",
+      "episode_type": "mixed",
+      "sentence": "189 (the shelter by the falls; Kaioh enters Sayaka's room and kills her) + 190 (opening only: Kenshiro wakes, reverses the waterfall, and Shachi names Kaioh's death as his one wish) — the ch-190 opening is played BEFORE the ch-189 murder",
+      "wait": "uncountable_entry",
+      "why": "189 (the shelter by the falls; Kaioh enters Sayaka's room and kills her) + 190 (opening only: Kenshiro wakes, reverses the waterfall, and Shachi names Kaioh's death as his one wish) — the ch-190 opening is played BEFORE the ch-189 murder (no chapter span)",
+      "writer": "manual",
+      "start": 189,
+      "end": 190,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "189-190",
+          "note": "Apart from the revival/waterfall and Sayaka's murder the episode is anime-original (hokutosite: 'ケンが復活して滝を逆流させるのと、サヤカが殺されるシーン以外はほぼアニメオリジナル'): Coyote's hut replaces the manga's tent and Leia, the general Cain and his assault are invented (both hokuto.fandom and hokutosite list Cain and Coyote as anime-only), Lin witnesses the murder and Sayaka shields her, and Kaioh's first blow is given an invented pressure-point rationale. [batch 20 wave 10f] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "189-190",
+          "note": "The two threads are swapped: ch 190's opening (Kenshiro waking, the reversed waterfall, Shachi naming Kaioh's death as his wish) is played FIRST and ch 189's murder of Sayaka second, where the manga runs murder → Hyoh's discovery → revival. [batch 20 wave 10f] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 138,
+          "episode_type": "canon",
+          "sentence": "187 in full (Kaioh returns, the pirates buy Shachi time, the flight down the channel, Kaioh cornering Shachi and Kenshiro, the fighting-god phantom rising behind the unconscious Kenshiro and Kaioh's aura turning back on him)",
+          "start": 187,
+          "end": 187
+        },
+        {
+          "episode": 139,
+          "episode_type": "mixed",
+          "sentence": "188 (Hyoh stops Shachi in the village, the coffin is opened, Shachi tears out his left eye and offers it, Hyoh rides on and his scar flashes; the jeweller scene — ch 188's closing pages — is played FIRST, see the rearranged annotation)",
+          "start": 188,
+          "end": 188
+        }
+      ],
+      "after": [
+        {
+          "episode": 141,
+          "episode_type": "canon",
+          "sentence": "189 (closing pages, deferred from ep 140: Hyoh reaches the castle, is shown Sayaka's body and told Kenshiro killed her, and his matouki rises) - 190 (the cremation; Gyoko's hunt for Kenshiro and his death)",
+          "start": 189,
+          "end": 190
+        },
+        {
+          "episode": 142,
+          "episode_type": "canon",
+          "sentence": "191 (Nagato and his four retainers renounce Hyoh; Hyoh kills all five; Hyoh's army burns Nagato's village; Shachi tells Kenshiro that Hyoh is his real brother)",
+          "start": 191,
+          "end": 191
+        }
+      ],
+      "partners": [
+        {
+          "episode": 141,
+          "episode_type": "canon",
+          "sentence": "189 (closing pages, deferred from ep 140: Hyoh reaches the castle, is shown Sayaka's body and told Kenshiro killed her, and his matouki rises) - 190 (the cremation; Gyoko's hunt for Kenshiro and his death)",
+          "start": 189,
+          "end": 190,
+          "common": [
+            189,
+            190
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 141,
+      "episode_title": "Kenshiro's Challenge! Never Be Defeated Twice!!",
+      "episode_type": "canon",
+      "sentence": "189 (closing pages, deferred from ep 140: Hyoh reaches the castle, is shown Sayaka's body and told Kenshiro killed her, and his matouki rises) - 190 (the cremation; Gyoko's hunt for Kenshiro and his death)",
+      "wait": "uncountable_entry",
+      "why": "189 (closing pages, deferred from ep 140: Hyoh reaches the castle, is shown Sayaka's body and told Kenshiro killed her, and his matouki rises) - 190 (the cremation; Gyoko's hunt for Kenshiro and his death) (no chapter span)",
+      "writer": "manual",
+      "start": 189,
+      "end": 190,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "190",
+          "note": "Gyoko's whole sequence is restaged: the manga has his train reach Kenshiro's hiding place and Kenshiro tear his arms off and impale him, sending his men back with the message; the anime has the train plough into a village, Kenshiro stop it barehanded, and Gyoko survive to carry the message himself into Sayaka's funeral, where Hyoh's matouki destroys him. Lin's imprisonment and Hyoh placing a ring on Sayaka's finger are added. [batch 20 wave 10f] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "189",
+          "note": "Ch 189's closing scene — Hyoh at the castle, Sayaka's body, Kaioh's lie that Kenshiro killed her — is held back one episode: the manga plays it before Kenshiro's revival, the anime after. RQ87: 'The scene where Hyoh finds out that Sayaka has died happens before Kenshiro revives in the manga. The anime has this the other way around.' [batch 20 wave 10f] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 139,
+          "episode_type": "mixed",
+          "sentence": "188 (Hyoh stops Shachi in the village, the coffin is opened, Shachi tears out his left eye and offers it, Hyoh rides on and his scar flashes; the jeweller scene — ch 188's closing pages — is played FIRST, see the rearranged annotation)",
+          "start": 188,
+          "end": 188
+        },
+        {
+          "episode": 140,
+          "episode_type": "mixed",
+          "sentence": "189 (the shelter by the falls; Kaioh enters Sayaka's room and kills her) + 190 (opening only: Kenshiro wakes, reverses the waterfall, and Shachi names Kaioh's death as his one wish) — the ch-190 opening is played BEFORE the ch-189 murder",
+          "start": 189,
+          "end": 190
+        }
+      ],
+      "after": [
+        {
+          "episode": 142,
+          "episode_type": "canon",
+          "sentence": "191 (Nagato and his four retainers renounce Hyoh; Hyoh kills all five; Hyoh's army burns Nagato's village; Shachi tells Kenshiro that Hyoh is his real brother)",
+          "start": 191,
+          "end": 191
+        },
+        {
+          "episode": 143,
+          "episode_type": "canon",
+          "sentence": "192 (the drained river and the Raiseiden, the graves of the Hokuto Ryuken; Kuroyasha's manga debut) - 193 (Kuroyasha attacks Hyoh and loses an arm; Kenshiro intervenes and breaks the Ankyu Tenha)",
+          "start": 192,
+          "end": 193
+        }
+      ],
+      "partners": [
+        {
+          "episode": 140,
+          "episode_type": "mixed",
+          "sentence": "189 (the shelter by the falls; Kaioh enters Sayaka's room and kills her) + 190 (opening only: Kenshiro wakes, reverses the waterfall, and Shachi names Kaioh's death as his one wish) — the ch-190 opening is played BEFORE the ch-189 murder",
+          "start": 189,
+          "end": 190,
+          "common": [
+            189,
+            190
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 142,
+      "episode_title": "The Tyrant Hyoh and His Sorrowful Aide! Who Will Stop Him Now?!",
+      "episode_type": "canon",
+      "sentence": "191 (Nagato and his four retainers renounce Hyoh; Hyoh kills all five; Hyoh's army burns Nagato's village; Shachi tells Kenshiro that Hyoh is his real brother)",
+      "wait": "worded_entry",
+      "why": "191 (Nagato and his four retainers renounce Hyoh; Hyoh kills all five; Hyoh's army burns Nagato's village; Shachi tells Kenshiro that Hyoh is his real brother)",
+      "writer": "manual",
+      "start": 191,
+      "end": 191,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "191",
+          "note": "Ch 191's spine is intact but padded on both ends: the five retainers' despair, Nagato's flashback to the day he chose to follow Hyoh, and Kenshiro and Shachi being taken into Nagato's house are anime additions; Nagato's father Petero is invented; Hyoh cuts Nagato in half instead of beheading him; and Yom survives where the manga kills him. [batch 20 wave 10f] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 140,
+          "episode_type": "mixed",
+          "sentence": "189 (the shelter by the falls; Kaioh enters Sayaka's room and kills her) + 190 (opening only: Kenshiro wakes, reverses the waterfall, and Shachi names Kaioh's death as his one wish) — the ch-190 opening is played BEFORE the ch-189 murder",
+          "start": 189,
+          "end": 190
+        },
+        {
+          "episode": 141,
+          "episode_type": "canon",
+          "sentence": "189 (closing pages, deferred from ep 140: Hyoh reaches the castle, is shown Sayaka's body and told Kenshiro killed her, and his matouki rises) - 190 (the cremation; Gyoko's hunt for Kenshiro and his death)",
+          "start": 189,
+          "end": 190
+        }
+      ],
+      "after": [
+        {
+          "episode": 143,
+          "episode_type": "canon",
+          "sentence": "192 (the drained river and the Raiseiden, the graves of the Hokuto Ryuken; Kuroyasha's manga debut) - 193 (Kuroyasha attacks Hyoh and loses an arm; Kenshiro intervenes and breaks the Ankyu Tenha)",
+          "start": 192,
+          "end": 193
+        },
+        {
+          "episode": 144,
+          "episode_type": "canon",
+          "sentence": "194 (the duel continues, Hyoh cuts out the struck pressure point; Kaioh unmasks before Lin and names himself Raoh's elder brother) - 195 (Kaioh calls Raoh a fool, admits HE sealed Hyoh's memory; Hyoh's scar burns and the Hokuto Soke aura rises) + ch 196's opening bedroom pages (Lin thrown onto Kaioh's bed, 'the last one alive will be evil') which ep 145 continues — A47 holds the END at 195",
+          "start": 194,
+          "end": 195
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 143,
+      "episode_title": "The Battle Of The Blood Brothers! Tears Will Never Return To Hyoh",
+      "episode_type": "canon",
+      "sentence": "192 (the drained river and the Raiseiden, the graves of the Hokuto Ryuken; Kuroyasha's manga debut) - 193 (Kuroyasha attacks Hyoh and loses an arm; Kenshiro intervenes and breaks the Ankyu Tenha)",
+      "wait": "uncountable_entry",
+      "why": "192 (the drained river and the Raiseiden, the graves of the Hokuto Ryuken; Kuroyasha's manga debut) - 193 (Kuroyasha attacks Hyoh and loses an arm; Kenshiro intervenes and breaks the Ankyu Tenha) (no chapter span)",
+      "writer": "manual",
+      "start": 192,
+      "end": 193,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "192-193",
+          "note": "The guillotine victims are spared (the manga kills several), Tao's guiding of Kenshiro to the Raiseiden is cut and replaced by Leia's hand-made protector, and Kuroyasha's first attack on Hyoh — an illusion in the manga, staged before Kenshiro arrives — is deleted so the fight starts only once Kenshiro and Shachi are present. [batch 20 wave 10f] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 141,
+          "episode_type": "canon",
+          "sentence": "189 (closing pages, deferred from ep 140: Hyoh reaches the castle, is shown Sayaka's body and told Kenshiro killed her, and his matouki rises) - 190 (the cremation; Gyoko's hunt for Kenshiro and his death)",
+          "start": 189,
+          "end": 190
+        },
+        {
+          "episode": 142,
+          "episode_type": "canon",
+          "sentence": "191 (Nagato and his four retainers renounce Hyoh; Hyoh kills all five; Hyoh's army burns Nagato's village; Shachi tells Kenshiro that Hyoh is his real brother)",
+          "start": 191,
+          "end": 191
+        }
+      ],
+      "after": [
+        {
+          "episode": 144,
+          "episode_type": "canon",
+          "sentence": "194 (the duel continues, Hyoh cuts out the struck pressure point; Kaioh unmasks before Lin and names himself Raoh's elder brother) - 195 (Kaioh calls Raoh a fool, admits HE sealed Hyoh's memory; Hyoh's scar burns and the Hokuto Soke aura rises) + ch 196's opening bedroom pages (Lin thrown onto Kaioh's bed, 'the last one alive will be evil') which ep 145 continues — A47 holds the END at 195",
+          "start": 194,
+          "end": 195
+        },
+        {
+          "episode": 145,
+          "episode_type": "canon",
+          "sentence": "195-196",
+          "start": 195,
+          "end": 196
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 144,
+      "episode_title": "The North Star on the Brink of Death! Kaioh Reaches Out for the Celestial Emperor!!",
+      "episode_type": "canon",
+      "sentence": "194 (the duel continues, Hyoh cuts out the struck pressure point; Kaioh unmasks before Lin and names himself Raoh's elder brother) - 195 (Kaioh calls Raoh a fool, admits HE sealed Hyoh's memory; Hyoh's scar burns and the Hokuto Soke aura rises) + ch 196's opening bedroom pages (Lin thrown onto Kaioh's bed, 'the last one alive will be evil') which ep 145 continues — A47 holds the END at 195",
+      "wait": "uncountable_entry",
+      "why": "194 (the duel continues, Hyoh cuts out the struck pressure point; Kaioh unmasks before Lin and names himself Raoh's elder brother) - 195 (Kaioh calls Raoh a fool, admits HE sealed Hyoh's memory; Hyoh's scar burns and the Hokuto Soke aura rises) + ch 196's opening bedroom pages (Lin thrown onto Kaioh's bed, 'the last one alive will be evil') which ep 145 continues — A47 holds the END at 195 (no chapter span)",
+      "writer": "manual",
+      "start": 194,
+      "end": 195,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "196 (the Jūkei flashback)",
+          "note": "The Jūkei flashback sits LAST in ch 196's cast (at the reunion) and RQ87 states the relocation on both episode pages — ep 144 grafts it forward; END stays 195 (Kaioh's \"Raoh was a fool\" speech is ch 195's title beat). Added at curation (the f+g verifier). [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "196",
+          "note": "A47: the episode's closing bedroom scene (Lin thrown onto the bed, Kaioh's 'the last one alive will be evil', the new-century child) is ch 196's opening, which ep 145 continues without re-showing; the END stays at 195 and the tail is recorded here. Kaioh's line is cited to HnK Chapter 196 on hokuto.fandom's Kaioh page. [batch 20 wave 10f] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 142,
+          "episode_type": "canon",
+          "sentence": "191 (Nagato and his four retainers renounce Hyoh; Hyoh kills all five; Hyoh's army burns Nagato's village; Shachi tells Kenshiro that Hyoh is his real brother)",
+          "start": 191,
+          "end": 191
+        },
+        {
+          "episode": 143,
+          "episode_type": "canon",
+          "sentence": "192 (the drained river and the Raiseiden, the graves of the Hokuto Ryuken; Kuroyasha's manga debut) - 193 (Kuroyasha attacks Hyoh and loses an arm; Kenshiro intervenes and breaks the Ankyu Tenha)",
+          "start": 192,
+          "end": 193
+        }
+      ],
+      "after": [
+        {
+          "episode": 145,
+          "episode_type": "canon",
+          "sentence": "195-196",
+          "start": 195,
+          "end": 196
+        },
+        {
+          "episode": 146,
+          "episode_type": "canon",
+          "sentence": "197-198 (198 to the statue's tears and Shachi rising)",
+          "start": 197,
+          "end": 198
+        }
+      ],
+      "partners": [
+        {
+          "episode": 145,
+          "episode_type": "canon",
+          "sentence": "195-196",
+          "start": 195,
+          "end": 196,
+          "common": [
+            195,
+            196
+          ]
+        },
+        {
+          "episode": 133,
+          "episode_type": "mixed",
+          "sentence": "179 (Jūkei's revelation to Leia and Tao that Hyoh is Kenshiro's brother + the 20-odd-years-ago flashback — the pages ep 131 left behind when it took only ch 179's Xie fight and Han's-corpse-reaching-Hyoh scenes); 180 closing pages only (Kaioh's debut before the two patrol Asuras — a closing teaser; A47 holds the END back because ep 134 starts on ch 180); + a forward-grafted cold open from ch 181-182 (the two boys who mistake Kenshiro for Hyoh)",
+          "start": 179,
+          "end": 179,
+          "common": [
+            47
+          ]
+        },
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "169-171 + ch 172 pp 3-6 (the Shachi/Lin exchange at the shore, played mid-episode — A47 leaves it out of the END)",
+          "start": 169,
+          "end": 171,
+          "common": [
+            47
+          ]
+        },
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "152 (Jakoh's Raoh nightmare; the first gate; Myu's manga debut) - 153 (the electrified second gate, the blackout and Jakoh stabbing his own general's leg, the nunchaku at the last gate, Falco's flashback of Raoh telling him to kill Jakoh and of his mother's prayer, Saiya's debut with the detonator, Falco taking the ancestor's cape) + the opening exchange of ch 154 (Rihaku on the two stars, Falco's blast destroying the nunchaku, the heavens splitting) -- that tail is ep 120's under A47",
+          "start": 152,
+          "end": 153,
+          "common": [
+            47
+          ]
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "46-47",
+          "start": 46,
+          "end": 47,
+          "common": [
+            47
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 145,
+      "episode_title": "Tearful Reunion of the Brothers! Kenshiro, I've Been Waiting for You!!",
+      "episode_type": "canon",
+      "sentence": "195-196",
+      "wait": "shared_chapter",
+      "why": "195, named in ep 144",
+      "writer": "manual",
+      "start": 195,
+      "end": 196,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "195-196",
+          "note": "The duel's close follows the manga but is re-dressed: Hyoh's flashback of the infant Kenshiro being put on the boat is anime-original, Lin finds the knife herself under the pillow (Kaioh hands it to her in the manga, unarmoured and much closer, in far less clothing), extra rounds of the fight and Kenshiro tearing his own jacket are added, and Hyoh's final technique is never named on screen (Manju Maon Ken in the manga). [batch 20 wave 10g] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 143,
+          "episode_type": "canon",
+          "sentence": "192 (the drained river and the Raiseiden, the graves of the Hokuto Ryuken; Kuroyasha's manga debut) - 193 (Kuroyasha attacks Hyoh and loses an arm; Kenshiro intervenes and breaks the Ankyu Tenha)",
+          "start": 192,
+          "end": 193
+        },
+        {
+          "episode": 144,
+          "episode_type": "canon",
+          "sentence": "194 (the duel continues, Hyoh cuts out the struck pressure point; Kaioh unmasks before Lin and names himself Raoh's elder brother) - 195 (Kaioh calls Raoh a fool, admits HE sealed Hyoh's memory; Hyoh's scar burns and the Hokuto Soke aura rises) + ch 196's opening bedroom pages (Lin thrown onto Kaioh's bed, 'the last one alive will be evil') which ep 145 continues — A47 holds the END at 195",
+          "start": 194,
+          "end": 195
+        }
+      ],
+      "after": [
+        {
+          "episode": 146,
+          "episode_type": "canon",
+          "sentence": "197-198 (198 to the statue's tears and Shachi rising)",
+          "start": 197,
+          "end": 198
+        },
+        {
+          "episode": 147,
+          "episode_type": "canon",
+          "sentence": "199-200",
+          "start": 199,
+          "end": 200
+        }
+      ],
+      "partners": [
+        {
+          "episode": 144,
+          "episode_type": "canon",
+          "sentence": "194 (the duel continues, Hyoh cuts out the struck pressure point; Kaioh unmasks before Lin and names himself Raoh's elder brother) - 195 (Kaioh calls Raoh a fool, admits HE sealed Hyoh's memory; Hyoh's scar burns and the Hokuto Soke aura rises) + ch 196's opening bedroom pages (Lin thrown onto Kaioh's bed, 'the last one alive will be evil') which ep 145 continues — A47 holds the END at 195",
+          "start": 194,
+          "end": 195,
+          "common": [
+            195,
+            196
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 146,
+      "episode_title": "Shachi's Battle for Love! Kaioh Will Ridicule With Laughter",
+      "episode_type": "canon",
+      "sentence": "197-198 (198 to the statue's tears and Shachi rising)",
+      "wait": "worded_entry",
+      "why": "197-198 (198 to the statue's tears and Shachi rising)",
+      "writer": "manual",
+      "start": 197,
+      "end": 198,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "197-198",
+          "note": "The Taiseiden ambush keeps the manga's spine inside a rebuilt frame: an Asura manhunt for Shachi is added, Leia joins him by collapsing in the wasteland instead of meeting the group, Tao rather than Kuroyasha brings Kenshiro the news, Kaioh keeps his helmet on, the floor gives way because Shachi pulls at the glowing stone rather than from Kaioh's missed blow, and Shachi only loses the use of his limbs where the manga tears them off. [batch 20 wave 10g] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 144,
+          "episode_type": "canon",
+          "sentence": "194 (the duel continues, Hyoh cuts out the struck pressure point; Kaioh unmasks before Lin and names himself Raoh's elder brother) - 195 (Kaioh calls Raoh a fool, admits HE sealed Hyoh's memory; Hyoh's scar burns and the Hokuto Soke aura rises) + ch 196's opening bedroom pages (Lin thrown onto Kaioh's bed, 'the last one alive will be evil') which ep 145 continues — A47 holds the END at 195",
+          "start": 194,
+          "end": 195
+        },
+        {
+          "episode": 145,
+          "episode_type": "canon",
+          "sentence": "195-196",
+          "start": 195,
+          "end": 196
+        }
+      ],
+      "after": [
+        {
+          "episode": 147,
+          "episode_type": "canon",
+          "sentence": "199-200",
+          "start": 199,
+          "end": 200
+        },
+        {
+          "episode": 148,
+          "episode_type": "canon",
+          "sentence": "201 (the Mashou swamp, the grave marker, the Shikanhaku strike and Lin sent off on Kaioh's horse) + 202's Kaioh-mother flashback, played out of order — see the rearranged annotation",
+          "start": 201,
+          "end": 202
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 148,
+      "episode_title": "Tragic Victim of Love! Kaioh's Foundation of Evil!!",
+      "episode_type": "canon",
+      "sentence": "201 (the Mashou swamp, the grave marker, the Shikanhaku strike and Lin sent off on Kaioh's horse) + 202's Kaioh-mother flashback, played out of order — see the rearranged annotation",
+      "wait": "uncountable_entry",
+      "why": "201 (the Mashou swamp, the grave marker, the Shikanhaku strike and Lin sent off on Kaioh's horse) + 202's Kaioh-mother flashback (no chapter span)",
+      "writer": "manual",
+      "start": 201,
+      "end": 202,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "201-202",
+          "note": "The order inside the episode is inverted against the manga. Manga: Kenshiro arrives, Kaioh strikes Lin's Shikanhaku almost at once (ch 201), the fight starts, and only later, when a stray blast hits his mother's grave marker, does Kaioh tell her story (ch 202). Anime: the mother's story comes first, then an anime-original exchange (a revived Muso Tensei and 'Raoh's fist' — Muso Tensei is used against Kaioh only in ch 184 in the manga), and the Shikanhaku strike closes the episode. The ch-202 flashback pages air here and nowhere else. [batch 20 wave 10g] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 146,
+          "episode_type": "canon",
+          "sentence": "197-198 (198 to the statue's tears and Shachi rising)",
+          "start": 197,
+          "end": 198
+        },
+        {
+          "episode": 147,
+          "episode_type": "canon",
+          "sentence": "199-200",
+          "start": 199,
+          "end": 200
+        }
+      ],
+      "after": [
+        {
+          "episode": 149,
+          "episode_type": "canon",
+          "sentence": "203-205 (205 = Zebra's death, pulled forward past the descent into the cavern; ch 203's Raoh-in-Asura flashback is dropped)",
+          "start": 203,
+          "end": 205
+        },
+        {
+          "episode": 150,
+          "episode_type": "canon",
+          "sentence": "205 (cont.: the fall into the depths, the Ryuma-Ouen gas and the Hokuto Gyakushiso — pages the manga plays BEFORE Zebra's death, which ep 149 pulled forward) - 207",
+          "start": 205,
+          "end": 207
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 149,
+      "episode_title": "Kaioh's Disgraceful Past! The Heavens Recreate Lin's Destiny!!",
+      "episode_type": "canon",
+      "sentence": "203-205 (205 = Zebra's death, pulled forward past the descent into the cavern; ch 203's Raoh-in-Asura flashback is dropped)",
+      "wait": "worded_entry",
+      "why": "203-205 (205 = Zebra's death, pulled forward past the descent into the cavern; ch 203's Raoh-in-Asura flashback is dropped)",
+      "writer": "manual",
+      "start": 203,
+      "end": 205,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "203-206",
+          "note": "Samoto and Numeri are fused into one character — Numeri's design, Samoto's name and manner — so the manga's chain (Numeri kills Samoto's men, then Samoto, then takes Lin, then Hyoh kills him) collapses into a single Asura whom Hyoh kills. Ep 150 also adds an adult Ryuo, who never appears grown in the manga, and gives him the founding of Hokuto Ryuken, and adds Oka's plea that Ryuo be spared. [batch 20 wave 10g] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "204-205",
+          "note": "Two moves. Kenshiro speaks Raoh's request — that his brother be beaten as a hero rather than left to rot as a demon — on the surface here; the manga stages that conversation down in the cavern. And Zebra's defeat, which the manga plays after Kenshiro has already been dropped into the depths, is pulled forward to before the descent. The episode also drops ch 203's flashback of Raoh crossing to the Land of Asura and confronting Kaioh, which is never animated. [batch 20 wave 10g] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 147,
+          "episode_type": "canon",
+          "sentence": "199-200",
+          "start": 199,
+          "end": 200
+        },
+        {
+          "episode": 148,
+          "episode_type": "canon",
+          "sentence": "201 (the Mashou swamp, the grave marker, the Shikanhaku strike and Lin sent off on Kaioh's horse) + 202's Kaioh-mother flashback, played out of order — see the rearranged annotation",
+          "start": 201,
+          "end": 202
+        }
+      ],
+      "after": [
+        {
+          "episode": 150,
+          "episode_type": "canon",
+          "sentence": "205 (cont.: the fall into the depths, the Ryuma-Ouen gas and the Hokuto Gyakushiso — pages the manga plays BEFORE Zebra's death, which ep 149 pulled forward) - 207",
+          "start": 205,
+          "end": 207
+        },
+        {
+          "episode": 151,
+          "episode_type": "canon",
+          "sentence": "208-209 (209 to Kuroyasha's death and Bat's unmasking; ep 152 finishes the chapter)",
+          "start": 208,
+          "end": 209
+        }
+      ],
+      "partners": [
+        {
+          "episode": 150,
+          "episode_type": "canon",
+          "sentence": "205 (cont.: the fall into the depths, the Ryuma-Ouen gas and the Hokuto Gyakushiso — pages the manga plays BEFORE Zebra's death, which ep 149 pulled forward) - 207",
+          "start": 205,
+          "end": 207,
+          "common": [
+            205
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 150,
+      "episode_title": "The Final Chapter: Three Episodes Remaining! Here is the 2,000 Year-old History of the North Star Clan!!",
+      "episode_type": "canon",
+      "sentence": "205 (cont.: the fall into the depths, the Ryuma-Ouen gas and the Hokuto Gyakushiso — pages the manga plays BEFORE Zebra's death, which ep 149 pulled forward) - 207",
+      "wait": "uncountable_entry",
+      "why": "205 (cont.: the fall into the depths, the Ryuma-Ouen gas and the Hokuto Gyakushiso — pages the manga plays BEFORE Zebra's death, which ep 149 pulled forward) - 207 (no chapter span)",
+      "writer": "manual",
+      "start": 205,
+      "end": 207,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "203-206",
+          "note": "Samoto and Numeri are fused into one character — Numeri's design, Samoto's name and manner — so the manga's chain (Numeri kills Samoto's men, then Samoto, then takes Lin, then Hyoh kills him) collapses into a single Asura whom Hyoh kills. Ep 150 also adds an adult Ryuo, who never appears grown in the manga, and gives him the founding of Hokuto Ryuken, and adds Oka's plea that Ryuo be spared. [batch 20 wave 10g] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 148,
+          "episode_type": "canon",
+          "sentence": "201 (the Mashou swamp, the grave marker, the Shikanhaku strike and Lin sent off on Kaioh's horse) + 202's Kaioh-mother flashback, played out of order — see the rearranged annotation",
+          "start": 201,
+          "end": 202
+        },
+        {
+          "episode": 149,
+          "episode_type": "canon",
+          "sentence": "203-205 (205 = Zebra's death, pulled forward past the descent into the cavern; ch 203's Raoh-in-Asura flashback is dropped)",
+          "start": 203,
+          "end": 205
+        }
+      ],
+      "after": [
+        {
+          "episode": 151,
+          "episode_type": "canon",
+          "sentence": "208-209 (209 to Kuroyasha's death and Bat's unmasking; ep 152 finishes the chapter)",
+          "start": 208,
+          "end": 209
+        },
+        {
+          "episode": 152,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 210
+        }
+      ],
+      "partners": [
+        {
+          "episode": 149,
+          "episode_type": "canon",
+          "sentence": "203-205 (205 = Zebra's death, pulled forward past the descent into the cavern; ch 203's Raoh-in-Asura flashback is dropped)",
+          "start": 203,
+          "end": 205,
+          "common": [
+            205
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 151,
+      "episode_title": "Prologue to the Final Episode! A Third Man Appears to Determine Lin's Fate!!",
+      "episode_type": "canon",
+      "sentence": "208-209 (209 to Kuroyasha's death and Bat's unmasking; ep 152 finishes the chapter)",
+      "wait": "worded_entry",
+      "why": "208-209 (209 to Kuroyasha's death and Bat's unmasking; ep 152 finishes the chapter)",
+      "writer": "manual",
+      "start": 208,
+      "end": 209,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "208-209",
+          "note": "Bat crosses the sea alone in the manga; the anime lands him with the whole Hokuto Army and Rihaku. Kuroyasha dies only after Lin's safety is confirmed (in the manga immediately, buried under the corpses), the fresh Asura wave is dozens of men instead of one, no Asura carries Lin off, and Kaioh shatters his armour later than he does on the page. [batch 20 wave 10g] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 149,
+          "episode_type": "canon",
+          "sentence": "203-205 (205 = Zebra's death, pulled forward past the descent into the cavern; ch 203's Raoh-in-Asura flashback is dropped)",
+          "start": 203,
+          "end": 205
+        },
+        {
+          "episode": 150,
+          "episode_type": "canon",
+          "sentence": "205 (cont.: the fall into the depths, the Ryuma-Ouen gas and the Hokuto Gyakushiso — pages the manga plays BEFORE Zebra's death, which ep 149 pulled forward) - 207",
+          "start": 205,
+          "end": 207
+        }
+      ],
+      "after": [
+        {
+          "episode": 152,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 210
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

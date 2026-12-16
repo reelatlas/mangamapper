@@ -1,0 +1,1715 @@
+{
+ "series_id": "edens-zero",
+ "lists": [
+  {
+   "episode": 1,
+   "sentence": "1, 2 (p.1-3)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 1,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "1"
+    },
+    {
+     "chapter": 2,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 3,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "2 (p.1-3)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+  },
+  {
+   "episode": 2,
+   "sentence": "2 (from p.4), 3 (p.2, 5-11)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 2,
+     "extent": "partially_adapted",
+     "pages_from": 4,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "2 (from p.4)"
+    },
+    {
+     "chapter": 3,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 2,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "3 (p.2, 5-11)"
+    },
+    {
+     "chapter": 3,
+     "extent": "partially_adapted",
+     "pages_from": 5,
+     "pages_to": 11,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "3 (p.2, 5-11)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 3,
+   "sentence": "3 (p.3-4, 12-30), 4",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 3,
+     "extent": "partially_adapted",
+     "pages_from": 3,
+     "pages_to": 4,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "3 (p.3-4, 12-30)"
+    },
+    {
+     "chapter": 3,
+     "extent": "partially_adapted",
+     "pages_from": 12,
+     "pages_to": 30,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "3 (p.3-4, 12-30)"
+    },
+    {
+     "chapter": 4,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "4"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 4,
+   "sentence": "5-6, 7 (p.1-18)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 5,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "5-6"
+    },
+    {
+     "chapter": 6,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "5-6"
+    },
+    {
+     "chapter": 7,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 18,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7 (p.1-18)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 5,
+   "sentence": "7 (p.19-20), 8-9, 10 (p.1-12)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 7,
+     "extent": "partially_adapted",
+     "pages_from": 19,
+     "pages_to": 20,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7 (p.19-20)"
+    },
+    {
+     "chapter": 8,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "8-9"
+    },
+    {
+     "chapter": 9,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "8-9"
+    },
+    {
+     "chapter": 10,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 12,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "10 (p.1-12)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+  },
+  {
+   "episode": 6,
+   "sentence": "10 (from p.12), 11-12",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 10,
+     "extent": "partially_adapted",
+     "pages_from": 12,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "10 (from p.12)"
+    },
+    {
+     "chapter": 11,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "11-12"
+    },
+    {
+     "chapter": 12,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "11-12"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+  },
+  {
+   "episode": 7,
+   "sentence": "13-14, 15 (p.1-19)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 13,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "13-14"
+    },
+    {
+     "chapter": 14,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "13-14"
+    },
+    {
+     "chapter": 15,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "15 (p.1-19)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 8,
+   "sentence": "15 (p.20), 16-17, 18 (p.1-18)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 15,
+     "extent": "partially_adapted",
+     "pages_from": 20,
+     "pages_to": 20,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "15 (p.20)"
+    },
+    {
+     "chapter": 16,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "16-17"
+    },
+    {
+     "chapter": 17,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "16-17"
+    },
+    {
+     "chapter": 18,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 18,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "18 (p.1-18)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+  },
+  {
+   "episode": 9,
+   "sentence": "18 (p.19-20), 19-20",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 18,
+     "extent": "partially_adapted",
+     "pages_from": 19,
+     "pages_to": 20,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "18 (p.19-20)"
+    },
+    {
+     "chapter": 19,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "19-20"
+    },
+    {
+     "chapter": 20,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "19-20"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+  },
+  {
+   "episode": 12,
+   "sentence": "27-29, 31 (p.1-3)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 27,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "27-29"
+    },
+    {
+     "chapter": 28,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "27-29"
+    },
+    {
+     "chapter": 29,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "27-29"
+    },
+    {
+     "chapter": 31,
+     "extent": "moved_scene",
+     "pages_from": 1,
+     "pages_to": 3,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "31 (p.1-3)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 31 p.1-3 sits past stored END 27-29 and the note calls it Xiaomei interlude moved earlier into this ep: moved_scene. Ep 13 lists 30-32 bare."
+  },
+  {
+   "episode": 13,
+   "sentence": "30-32",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 30,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "30-32"
+    },
+    {
+     "chapter": 31,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "30-32"
+    },
+    {
+     "chapter": 32,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "30-32"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 12 takes only p.1-3 of ch 31 (a scrap elsewhere); ch 31 stays whole here."
+  },
+  {
+   "episode": 14,
+   "sentence": "33-35, 36 (p.1-9)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 33,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "33-35"
+    },
+    {
+     "chapter": 34,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "33-35"
+    },
+    {
+     "chapter": 35,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "33-35"
+    },
+    {
+     "chapter": 36,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 9,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "36 (p.1-9)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 15,
+   "sentence": "36 (from p.10), 37-38, 39 (p.1-13)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 36,
+     "extent": "partially_adapted",
+     "pages_from": 10,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "36 (from p.10)"
+    },
+    {
+     "chapter": 37,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "37-38"
+    },
+    {
+     "chapter": 38,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "37-38"
+    },
+    {
+     "chapter": 39,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 13,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "39 (p.1-13)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 16,
+   "sentence": "39 (from p.14), 40-41",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 39,
+     "extent": "partially_adapted",
+     "pages_from": 14,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "39 (from p.14)"
+    },
+    {
+     "chapter": 40,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "40-41"
+    },
+    {
+     "chapter": 41,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "40-41"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+  },
+  {
+   "episode": 17,
+   "sentence": "42-44, 45 (p.1-11)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 42,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "42-44"
+    },
+    {
+     "chapter": 43,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "42-44"
+    },
+    {
+     "chapter": 44,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "42-44"
+    },
+    {
+     "chapter": 45,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 11,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "45 (p.1-11)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 18,
+   "sentence": "45 (from p.12), 46-47, 48 (p.2-16, 20)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 45,
+     "extent": "partially_adapted",
+     "pages_from": 12,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "45 (from p.12)"
+    },
+    {
+     "chapter": 46,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "46-47"
+    },
+    {
+     "chapter": 47,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "46-47"
+    },
+    {
+     "chapter": 48,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 16,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "48 (p.2-16, 20)"
+    },
+    {
+     "chapter": 48,
+     "extent": "partially_adapted",
+     "pages_from": 20,
+     "pages_to": 20,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "48 (p.2-16, 20)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+  },
+  {
+   "episode": 19,
+   "sentence": "48 (p.17-19), 49-50, 51 (p.1-6)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 48,
+     "extent": "partially_adapted",
+     "pages_from": 17,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "48 (p.17-19)"
+    },
+    {
+     "chapter": 49,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "49-50"
+    },
+    {
+     "chapter": 50,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "49-50"
+    },
+    {
+     "chapter": 51,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 6,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "51 (p.1-6)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+  },
+  {
+   "episode": 20,
+   "sentence": "51 (from p.6), 52-53",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 51,
+     "extent": "partially_adapted",
+     "pages_from": 6,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "51 (from p.6)"
+    },
+    {
+     "chapter": 52,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "52-53"
+    },
+    {
+     "chapter": 53,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "52-53"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 26,
+   "sentence": "69-70, 71 (p.1-4)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 69,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "69-70"
+    },
+    {
+     "chapter": 70,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "69-70"
+    },
+    {
+     "chapter": 71,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 4,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "71 (p.1-4)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+  },
+  {
+   "episode": 27,
+   "sentence": "71 (from p.5), 72-73",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 71,
+     "extent": "partially_adapted",
+     "pages_from": 5,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "71 (from p.5)"
+    },
+    {
+     "chapter": 72,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "72-73"
+    },
+    {
+     "chapter": 73,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "72-73"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 29,
+   "sentence": "77-79, 80 (p.14-18)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 77,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "77-79"
+    },
+    {
+     "chapter": 78,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "77-79"
+    },
+    {
+     "chapter": 79,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "77-79"
+    },
+    {
+     "chapter": 80,
+     "extent": "partially_adapted",
+     "pages_from": 14,
+     "pages_to": 18,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "80 (p.14-18)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 30,
+   "sentence": "80 (p.2-13, 19-20), 81-83",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 80,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 13,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "80 (p.2-13, 19-20)"
+    },
+    {
+     "chapter": 80,
+     "extent": "partially_adapted",
+     "pages_from": 19,
+     "pages_to": 20,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "80 (p.2-13, 19-20)"
+    },
+    {
+     "chapter": 81,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "81-83"
+    },
+    {
+     "chapter": 82,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "81-83"
+    },
+    {
+     "chapter": 83,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "81-83"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 36,
+   "sentence": "99-100, 101 (p.1-13)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 99,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "99-100"
+    },
+    {
+     "chapter": 100,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "99-100"
+    },
+    {
+     "chapter": 101,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 13,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "101 (p.1-13)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 37,
+   "sentence": "101 (from p.14), 102, 103 (p.1-17)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 101,
+     "extent": "partially_adapted",
+     "pages_from": 14,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "101 (from p.14)"
+    },
+    {
+     "chapter": 102,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "102"
+    },
+    {
+     "chapter": 103,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 17,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "103 (p.1-17)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+  },
+  {
+   "episode": 38,
+   "sentence": "103 (p.18-20), 104-105, 106 (p.4-11)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 103,
+     "extent": "partially_adapted",
+     "pages_from": 18,
+     "pages_to": 20,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "103 (p.18-20)"
+    },
+    {
+     "chapter": 104,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "104-105"
+    },
+    {
+     "chapter": 105,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "104-105"
+    },
+    {
+     "chapter": 106,
+     "extent": "partially_adapted",
+     "pages_from": 4,
+     "pages_to": 11,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "106 (p.4-11)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+  },
+  {
+   "episode": 39,
+   "sentence": "106 (p.2-3, 12-20), 107-108",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 106,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 3,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "106 (p.2-3, 12-20)"
+    },
+    {
+     "chapter": 106,
+     "extent": "partially_adapted",
+     "pages_from": 12,
+     "pages_to": 20,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "106 (p.2-3, 12-20)"
+    },
+    {
+     "chapter": 107,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "107-108"
+    },
+    {
+     "chapter": 108,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "107-108"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 41,
+   "sentence": "112-113, 114 (p.1-6)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 112,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "112-113"
+    },
+    {
+     "chapter": 113,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "112-113"
+    },
+    {
+     "chapter": 114,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 6,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "114 (p.1-6)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 42,
+   "sentence": "114 (from p.7), 115-116, 117 (p.1-11)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 114,
+     "extent": "partially_adapted",
+     "pages_from": 7,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "114 (from p.7)"
+    },
+    {
+     "chapter": 115,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "115-116"
+    },
+    {
+     "chapter": 116,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "115-116"
+    },
+    {
+     "chapter": 117,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 11,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "117 (p.1-11)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 43,
+   "sentence": "117 (from p.12), 118-119, 120 (p.1-11)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 117,
+     "extent": "partially_adapted",
+     "pages_from": 12,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "117 (from p.12)"
+    },
+    {
+     "chapter": 118,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "118-119"
+    },
+    {
+     "chapter": 119,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "118-119"
+    },
+    {
+     "chapter": 120,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 11,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "120 (p.1-11)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+  },
+  {
+   "episode": 44,
+   "sentence": "120 (from p.12), 121-122",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 120,
+     "extent": "partially_adapted",
+     "pages_from": 12,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "120 (from p.12)"
+    },
+    {
+     "chapter": 121,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "121-122"
+    },
+    {
+     "chapter": 122,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "121-122"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+  },
+  {
+   "episode": 48,
+   "sentence": "132-133, 134 (p.1-16)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 132,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "132-133"
+    },
+    {
+     "chapter": 133,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "132-133"
+    },
+    {
+     "chapter": 134,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 16,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "134 (p.1-16)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 49,
+   "sentence": "134 (from p.16), 135-136, 137 (from p.3)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 134,
+     "extent": "partially_adapted",
+     "pages_from": 16,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "134 (from p.16)"
+    },
+    {
+     "chapter": 135,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "135-136"
+    },
+    {
+     "chapter": 136,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "135-136"
+    },
+    {
+     "chapter": 137,
+     "extent": "partially_adapted",
+     "pages_from": 3,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "137 (from p.3)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Partial chapter just past stored START/END is the boundary split with the neighbor episode, whose words give the other pages."
+  },
+  {
+   "episode": 50,
+   "sentence": "138 (p.1-19), 139 (p.19-20), 140",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 138,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "138 (p.1-19)"
+    },
+    {
+     "chapter": 139,
+     "extent": "partially_adapted",
+     "pages_from": 19,
+     "pages_to": 20,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "139 (p.19-20)"
+    },
+    {
+     "chapter": 140,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "140"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  }
+ ]
+}

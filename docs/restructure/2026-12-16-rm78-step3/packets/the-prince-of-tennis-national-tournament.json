@@ -1,0 +1,773 @@
+{
+  "series_id": "the-prince-of-tennis-national-tournament",
+  "title": "Tennis no Ouji-sama: Zenkoku Taikai-hen",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "Kaettekita Ouji-sama",
+      "episode_type": "canon",
+      "sentence": "248-253; 249 (sliver)",
+      "wait": "worded_entry",
+      "why": "249 (sliver)",
+      "writer": "manual",
+      "start": 248,
+      "end": 253,
+      "notes": [],
+      "before": [],
+      "after": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "253-259; 245 (interlude, first-time)",
+          "start": 253,
+          "end": 259
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "259-264",
+          "start": 259,
+          "end": 264
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "253-259; 245 (interlude, first-time)",
+          "start": 253,
+          "end": 259,
+          "common": [
+            253
+          ]
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "272-273; 242 (interlude, first-time); 247-248 (interlude, first-time)",
+          "start": 272,
+          "end": 273,
+          "common": [
+            248
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 2,
+      "episode_title": "Hot & Cool",
+      "episode_type": "canon",
+      "sentence": "253-259; 245 (interlude, first-time)",
+      "wait": "worded_entry",
+      "why": "245 (interlude, first-time)",
+      "writer": "manual",
+      "start": 253,
+      "end": 259,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "248-253; 249 (sliver)",
+          "start": 248,
+          "end": 253
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "259-264",
+          "start": 259,
+          "end": 264
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "264-268",
+          "start": 264,
+          "end": 268
+        }
+      ],
+      "partners": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "248-253; 249 (sliver)",
+          "start": 248,
+          "end": 253,
+          "common": [
+            253
+          ]
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "259-264",
+          "start": 259,
+          "end": 264,
+          "common": [
+            259
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 3,
+      "episode_title": "The fourth counter",
+      "episode_type": "canon",
+      "sentence": "259-264",
+      "wait": "shared_chapter",
+      "why": "259, also ep 2",
+      "writer": "manual",
+      "start": 259,
+      "end": 264,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "248-253; 249 (sliver)",
+          "start": 248,
+          "end": 253
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "253-259; 245 (interlude, first-time)",
+          "start": 253,
+          "end": 259
+        }
+      ],
+      "after": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "264-268",
+          "start": 264,
+          "end": 268
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "268-269; 240 (interlude, first-time)",
+          "start": 268,
+          "end": 269
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "253-259; 245 (interlude, first-time)",
+          "start": 253,
+          "end": 259,
+          "common": [
+            259
+          ]
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "264-268",
+          "start": 264,
+          "end": 268,
+          "common": [
+            264
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 4,
+      "episode_title": "Kikumaru Hitoribocchi",
+      "episode_type": "canon",
+      "sentence": "264-268",
+      "wait": "shared_chapter",
+      "why": "268, also ep 5",
+      "writer": "manual",
+      "start": 264,
+      "end": 268,
+      "notes": [],
+      "before": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "253-259; 245 (interlude, first-time)",
+          "start": 253,
+          "end": 259
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "259-264",
+          "start": 259,
+          "end": 264
+        }
+      ],
+      "after": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "268-269; 240 (interlude, first-time)",
+          "start": 268,
+          "end": 269
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "269-272",
+          "start": 269,
+          "end": 272
+        }
+      ],
+      "partners": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "259-264",
+          "start": 259,
+          "end": 264,
+          "common": [
+            264
+          ]
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "268-269; 240 (interlude, first-time)",
+          "start": 268,
+          "end": 269,
+          "common": [
+            268
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 5,
+      "episode_title": "Ichiban Nagai Natsu",
+      "episode_type": "canon",
+      "sentence": "268-269; 240 (interlude, first-time)",
+      "wait": "worded_entry",
+      "why": "240 (interlude, first-time)",
+      "writer": "manual",
+      "start": 268,
+      "end": 269,
+      "notes": [],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "259-264",
+          "start": 259,
+          "end": 264
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "264-268",
+          "start": 264,
+          "end": 268
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "269-272",
+          "start": 269,
+          "end": 272
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "237-239",
+          "start": 237,
+          "end": 239
+        }
+      ],
+      "partners": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "264-268",
+          "start": 264,
+          "end": 268,
+          "common": [
+            268
+          ]
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "269-272",
+          "start": 269,
+          "end": 272,
+          "common": [
+            269
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 6,
+      "episode_title": "Koroshiya to Yobareru Otoko",
+      "episode_type": "canon",
+      "sentence": "269-272",
+      "wait": "shared_chapter",
+      "why": "269, also ep 5",
+      "writer": "manual",
+      "start": 269,
+      "end": 272,
+      "notes": [],
+      "before": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "264-268",
+          "start": 264,
+          "end": 268
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "268-269; 240 (interlude, first-time)",
+          "start": 268,
+          "end": 269
+        }
+      ],
+      "after": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "237-239",
+          "start": 237,
+          "end": 239
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "272-273; 242 (interlude, first-time); 247-248 (interlude, first-time)",
+          "start": 272,
+          "end": 273
+        }
+      ],
+      "partners": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "268-269; 240 (interlude, first-time)",
+          "start": 268,
+          "end": 269,
+          "common": [
+            269
+          ]
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "272-273; 242 (interlude, first-time); 247-248 (interlude, first-time)",
+          "start": 272,
+          "end": 273,
+          "common": [
+            272
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 8,
+      "episode_title": "Arashi no Yokan",
+      "episode_type": "canon",
+      "sentence": "272-273; 242 (interlude, first-time); 247-248 (interlude, first-time)",
+      "wait": "worded_entry",
+      "why": "242 (interlude, first-time)",
+      "writer": "manual",
+      "start": 272,
+      "end": 273,
+      "notes": [],
+      "before": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "269-272",
+          "start": 269,
+          "end": 272
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "237-239",
+          "start": 237,
+          "end": 239
+        }
+      ],
+      "after": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "274-278",
+          "start": 274,
+          "end": 278
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "278-282",
+          "start": 278,
+          "end": 282
+        }
+      ],
+      "partners": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "269-272",
+          "start": 269,
+          "end": 272,
+          "common": [
+            272
+          ]
+        },
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "248-253; 249 (sliver)",
+          "start": 248,
+          "end": 253,
+          "common": [
+            248
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 13,
+      "episode_title": "Shitou - Teiou VS Ouji-sama",
+      "episode_type": "canon",
+      "sentence": "296-305",
+      "wait": "shared_chapter",
+      "why": "305, also ep 14",
+      "writer": "manual",
+      "start": 296,
+      "end": 305,
+      "notes": [],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "282-289",
+          "start": 282,
+          "end": 289
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "289-296",
+          "start": 289,
+          "end": 296
+        }
+      ],
+      "after": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "306-313; 305 (sliver)",
+          "start": 306,
+          "end": 313
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "314-321",
+          "start": 314,
+          "end": 321
+        }
+      ],
+      "partners": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "289-296",
+          "start": 289,
+          "end": 296,
+          "common": [
+            296
+          ]
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "306-313; 305 (sliver)",
+          "start": 306,
+          "end": 313,
+          "common": [
+            305
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 14,
+      "episode_title": "Shitenhouji VS Fudoumine",
+      "episode_type": "canon",
+      "sentence": "306-313; 305 (sliver)",
+      "wait": "worded_entry",
+      "why": "305 (sliver)",
+      "writer": "manual",
+      "start": 306,
+      "end": 313,
+      "notes": [],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "289-296",
+          "start": 289,
+          "end": 296
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "296-305",
+          "start": 296,
+          "end": 305
+        }
+      ],
+      "after": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "314-321",
+          "start": 314,
+          "end": 321
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "321-327",
+          "start": 321,
+          "end": 327
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "296-305",
+          "start": 296,
+          "end": 305,
+          "common": [
+            305
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "Seigaku no Onimotsu",
+      "episode_type": "canon",
+      "sentence": "327-332",
+      "wait": "shared_chapter",
+      "why": "331, also ep 18",
+      "writer": "manual",
+      "start": 327,
+      "end": 332,
+      "notes": [],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "314-321",
+          "start": 314,
+          "end": 321
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "321-327",
+          "start": 321,
+          "end": 327
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "331-336; 338 (sliver)",
+          "start": 331,
+          "end": 336
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "336-340",
+          "start": 336,
+          "end": 340
+        }
+      ],
+      "partners": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "321-327",
+          "start": 321,
+          "end": 327,
+          "common": [
+            327
+          ]
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "331-336; 338 (sliver)",
+          "start": 331,
+          "end": 336,
+          "common": [
+            331,
+            332
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 18,
+      "episode_title": "Futatsu no Tobira",
+      "episode_type": "canon",
+      "sentence": "331-336; 338 (sliver)",
+      "wait": "worded_entry",
+      "why": "338 (sliver)",
+      "writer": "manual",
+      "start": 331,
+      "end": 336,
+      "notes": [],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "321-327",
+          "start": 321,
+          "end": 327
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "327-332",
+          "start": 327,
+          "end": 332
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "336-340",
+          "start": 336,
+          "end": 340
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "341-344",
+          "start": 341,
+          "end": 344
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "327-332",
+          "start": 327,
+          "end": 332,
+          "common": [
+            331,
+            332
+          ]
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "336-340",
+          "start": 336,
+          "end": 340,
+          "common": [
+            336,
+            338
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 19,
+      "episode_title": "Ikkyuu Shoubu!",
+      "episode_type": "canon",
+      "sentence": "336-340",
+      "wait": "shared_chapter",
+      "why": "336, also ep 18",
+      "writer": "manual",
+      "start": 336,
+      "end": 340,
+      "notes": [],
+      "before": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "327-332",
+          "start": 327,
+          "end": 332
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "331-336; 338 (sliver)",
+          "start": 331,
+          "end": 336
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "341-344",
+          "start": 341,
+          "end": 344
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "345-353",
+          "start": 345,
+          "end": 353
+        }
+      ],
+      "partners": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "331-336; 338 (sliver)",
+          "start": 331,
+          "end": 336,
+          "common": [
+            336,
+            338
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

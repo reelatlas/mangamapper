@@ -1,0 +1,109 @@
+{
+  "series_id": "the-heroic-legend-of-arslan",
+  "title": "The Heroic Legend of Arslan",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 10,
+      "episode_title": "The Lord and Master of Kashan Fortress",
+      "episode_type": "canon",
+      "sentence": "20 (Kashan arrival, tail), 21-23",
+      "wait": "worded_entry",
+      "why": "20 (Kashan arrival, tail)",
+      "writer": "manual",
+      "start": 21,
+      "end": 23,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "19-20",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Silver Mask's confrontation with the imprisoned Andragoras (end of ep8) sits at the end of ch19 / opening of ch20 in the manga (novel 1's closing scene); ep10 then adapts only ch20's Kashan-arrival tail."
+        }
+      ],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "13-15",
+          "start": 13,
+          "end": 15
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "16-19",
+          "start": 16,
+          "end": 19
+        }
+      ],
+      "after": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "24-27",
+          "start": 24,
+          "end": 27
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "28, 30-32, 34",
+          "start": 28,
+          "end": 34
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 25,
+      "episode_title": "The Highway of Blood and Sweat",
+      "episode_type": "canon",
+      "sentence": "71 (part)",
+      "wait": "worded_entry",
+      "why": "71 (part)",
+      "writer": "manual",
+      "start": 71,
+      "end": 71,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "24-71",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Novel-sourced stretch: the manga had reached only ch24 when ep11 aired; the anime staff scripted eps 11-25 from novels 2-4 'imagining' the Arakawa version (ja.wikipedia, Newtype 2015-08 director interview; chiebukuro: overtaken 'around ep13'; stackexchange). The manga later covered the same novel material in v4-12 with more detail and some different events, so correspondences here are event-level, not page-level."
+        },
+        {
+          "kind": "partial",
+          "chapters": "71",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Ep25 adapts only part of ch71; ch72 'The Return of the King' (Andragoras takes Guiscard hostage, end of novel 4) is adapted in S2 ep1-2."
+        }
+      ],
+      "before": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "69",
+          "start": 69,
+          "end": 69
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "70",
+          "start": 70,
+          "end": 70
+        }
+      ],
+      "after": [
+        {
+          "episode": 33,
+          "episode_type": null,
+          "sentence": null,
+          "start": null,
+          "end": 107
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

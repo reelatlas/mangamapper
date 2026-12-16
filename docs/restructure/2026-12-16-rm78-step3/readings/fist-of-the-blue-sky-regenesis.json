@@ -1,0 +1,14 @@
+{
+ "series_id": "fist-of-the-blue-sky-regenesis",
+ "lists": [
+  {
+   "episode": 9,
+   "sentence": "≈254 (vol 22 — Yasaka before Fei Yan's grave, Erika's mercy and the magatama's history; the episode's other half, Guise's burn marks and the Nahash, is anime-original)",
+   "outcome": "needs_research",
+   "rows": [],
+   "left_out": [],
+   "question": "Which chapter or volume does ep 9 adapt? The sentence gives only an approximate '≈254' (vol 22), no span, and its stored START and END are 254 to 254.",
+   "remark": "Approximate chapter number."
+  }
+ ]
+}

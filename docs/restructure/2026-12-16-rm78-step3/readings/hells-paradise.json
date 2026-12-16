@@ -1,0 +1,169 @@
+{
+ "series_id": "hells-paradise",
+ "lists": [
+  {
+   "episode": 20,
+   "sentence": "66-67, 71-74",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 66,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "66-67"
+    },
+    {
+     "chapter": 67,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "66-67"
+    },
+    {
+     "chapter": 71,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "71-74"
+    },
+    {
+     "chapter": 72,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "71-74"
+    },
+    {
+     "chapter": 73,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "71-74"
+    },
+    {
+     "chapter": 74,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "71-74"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "66 is outside stored START 67 to END 74 but bare, so whole: the list jumps. Eps 19 and 21 also name 66; ep 25 takes a 3-page sliver of 71 (a scrap)."
+  },
+  {
+   "episode": 25,
+   "sentence": "86-89 (plus a 3-page relocated sliver of ch 71 and a 4-page peek at ch 94 — see annotations)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 86,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "86-89"
+    },
+    {
+     "chapter": 87,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "86-89"
+    },
+    {
+     "chapter": 88,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "86-89"
+    },
+    {
+     "chapter": 89,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "86-89"
+    },
+    {
+     "chapter": 71,
+     "extent": "moved_scene",
+     "pages_from": 1,
+     "pages_to": 3,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "3-page relocated sliver",
+     "read_from": "3-page relocated sliver of ch 71"
+    },
+    {
+     "chapter": 94,
+     "extent": "moved_scene",
+     "pages_from": 11,
+     "pages_to": 14,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "4-page peek, pulled forward",
+     "read_from": "4-page peek at ch 94"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Pages for 71 (p.1-3) and 94 (p.11-14) come from the entry's annotation, not the sentence; neither moves position."
+  }
+ ]
+}

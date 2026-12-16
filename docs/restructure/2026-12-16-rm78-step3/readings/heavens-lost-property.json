@@ -1,0 +1,443 @@
+{
+ "series_id": "heavens-lost-property",
+ "lists": [
+  {
+   "episode": 1,
+   "sentence": "1-2",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 1,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "1-2"
+    },
+    {
+     "chapter": 2,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "1-2"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Packet says 2 is 'named in ep 27', but ep 27's sentence ('34-38 ...') names no chapter 2; its words mention a recap of S1/S2 only."
+  },
+  {
+   "episode": 3,
+   "sentence": "5-6 (5 confirmed; 6 inferred)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 5,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "5 confirmed",
+     "read_from": "5-6"
+    },
+    {
+     "chapter": 6,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "6 inferred",
+     "read_from": "5-6"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "The hedge 'inferred' sizes nothing."
+  },
+  {
+   "episode": 5,
+   "sentence": "7-8 (island-survival half possibly ch 17 'Camp' pulled forward)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 7,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7-8"
+    },
+    {
+     "chapter": 8,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7-8"
+    },
+    {
+     "chapter": 17,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "possibly ch 17 'Camp' pulled forward",
+     "read_from": "ch 17 'Camp' pulled forward"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 17 rests on the hedge 'possibly'; row kept per the hedge rule, note carries it."
+  },
+  {
+   "episode": 10,
+   "sentence": "21 (relocated from vol 5)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 21,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "relocated from vol 5",
+     "read_from": "21 (relocated from vol 5)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 12,
+   "sentence": "14 (+capture-arc setup from 13/15; double-date segment possibly ch 20 'Date')",
+   "outcome": "needs_research",
+   "rows": [],
+   "left_out": [],
+   "question": "Which chapters give the capture-arc setup (13, 15 or both), and how much of each? Is ch 20 'Date' in the episode at all?",
+   "remark": "The sentence writes 13/15 as alternatives and ch 20 only as 'possibly'; 14 alone is whole."
+  },
+  {
+   "episode": 13,
+   "sentence": "15 (+13 elements; Christmas party ending anime-original)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 15,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "Christmas party ending anime-original",
+     "read_from": "15"
+    },
+    {
+     "chapter": 13,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "13 elements",
+     "read_from": "13 elements"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "13 is outside stored START 15 to END 15; no pages given."
+  },
+  {
+   "episode": 14,
+   "sentence": "27 (partial; Chaos-debut tail omitted)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 27,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "Chaos-debut tail omitted",
+     "read_from": "27 (partial; Chaos-debut tail omitted)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 19,
+   "sentence": "24 (first half; second half anime-original)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 24,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "first half; second half anime-original",
+     "read_from": "24 (first half; second half anime-original)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 21,
+   "sentence": "25 (+Daedalus/Chaos warning dream as arc setup)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 25,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "+Daedalus/Chaos warning dream as arc setup",
+     "read_from": "25"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 21 plays 26 before 25 per notes."
+  },
+  {
+   "episode": 22,
+   "sentence": "28-30 (Uranus mecha battle anime-original)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 28,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "28-30"
+    },
+    {
+     "chapter": 29,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "28-30"
+    },
+    {
+     "chapter": 30,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "28-30"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Uranus mecha battle is anime-original."
+  },
+  {
+   "episode": 25,
+   "sentence": "31 (partial graft: Tomoki claims Nymph/Astraea, Nymph's wings regrow; the Chaos-return battle itself is anime-original)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 31,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "partial graft",
+     "read_from": "31 (partial graft: Tomoki claims Nymph/Astraea, Nymph's wings regrow"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Called a partial graft; read as moved_scene (rule 3), no pages given."
+  },
+  {
+   "episode": 26,
+   "sentence": "33 (+anime-original wrap-up: Chaos returned to Daedalus, memory restore, wedding-chapel ending)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 33,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "+anime-original wrap-up",
+     "read_from": "33"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 27,
+   "sentence": "34-38 (+~40min recap of S1/S2 from Hiyori's POV; climax loosely parallels 39-45 with a divergent ending)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 34,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "34-38"
+    },
+    {
+     "chapter": 35,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "34-38"
+    },
+    {
+     "chapter": 36,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "34-38"
+    },
+    {
+     "chapter": 37,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "34-38"
+    },
+    {
+     "chapter": 38,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "34-38"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 2,
+     "why": "S2 is a season name, not a chapter"
+    },
+    {
+     "chapter": 39,
+     "why": "loosely parallels 39-45 with a divergent ending; not adapted"
+    },
+    {
+     "chapter": 40,
+     "why": "loosely parallels 39-45 with a divergent ending; not adapted"
+    },
+    {
+     "chapter": 41,
+     "why": "loosely parallels 39-45 with a divergent ending; not adapted"
+    },
+    {
+     "chapter": 42,
+     "why": "loosely parallels 39-45 with a divergent ending; not adapted"
+    },
+    {
+     "chapter": 43,
+     "why": "loosely parallels 39-45 with a divergent ending; not adapted"
+    },
+    {
+     "chapter": 44,
+     "why": "loosely parallels 39-45 with a divergent ending; not adapted"
+    },
+    {
+     "chapter": 45,
+     "why": "loosely parallels 39-45 with a divergent ending; not adapted"
+    }
+   ],
+   "question": null,
+   "remark": "The recap and the loose parallel with 39-45 name no chapters and size nothing."
+  }
+ ]
+}

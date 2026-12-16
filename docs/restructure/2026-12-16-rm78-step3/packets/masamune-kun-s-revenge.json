@@ -1,0 +1,29 @@
+{
+  "series_id": "masamune-kun-s-revenge",
+  "title": "Masamune-kun's Revenge",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 12,
+      "episode_title": "Don't Let Go of the Mic, Even if You Die",
+      "episode_type": "canon",
+      "sentence": "26-27, 29 (ch 28 not adapted)",
+      "wait": "worded_entry",
+      "why": "29 (ch 28 not adapted)",
+      "writer": "manual",
+      "start": 26,
+      "end": 29,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "26-29",
+          "note": "The episode adapts ch 26-27 (Yasaka Fest's Snow White Parts 4-5) then jumps straight to ch 29 (the karaoke contest): ch 28 「宴の終わり、後の祭」 — the 後夜祭 the ep-11 official synopsis sets up as the prize (後夜祭で愛姫と踊れるという勝負) — is not animated. es.fandom lists ep 12 = ch 26, 27, 29; the official and Bandai Channel synopses for ep 12 describe only the after-party karaoke, with the play results announced there instead of at the ball. Medium confidence on the exact skipped-page extent; the type stays canon (no anime-original block, T27/T28). [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

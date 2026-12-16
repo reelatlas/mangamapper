@@ -1,0 +1,185 @@
+{
+  "series_id": "to-your-eternity",
+  "title": "To Your Eternity",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 23,
+      "episode_title": "The Awaited",
+      "episode_type": "canon",
+      "sentence": "62-63, 65",
+      "wait": "shared_chapter",
+      "why": "65, named in ep 24",
+      "writer": "manual",
+      "start": 62,
+      "end": 65,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "62-66",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): order shuffled around the Uralis arrival"
+        }
+      ],
+      "before": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "55-57",
+          "start": 55,
+          "end": 57
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "58, 59, 60, 61",
+          "start": 58,
+          "end": 61
+        }
+      ],
+      "after": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "64, 66 (65 pulled into ep 23)",
+          "start": 64,
+          "end": 66
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "73, 74, 75",
+          "start": 73,
+          "end": 75
+        }
+      ],
+      "partners": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "64, 66 (65 pulled into ep 23)",
+          "start": 64,
+          "end": 66,
+          "common": [
+            65
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "The Young Man Who Can See",
+      "episode_type": "canon",
+      "sentence": "64, 66 (65 pulled into ep 23)",
+      "wait": "worded_entry",
+      "why": "66 (65 pulled into ep 23)",
+      "writer": "manual",
+      "start": 64,
+      "end": 66,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "62-66",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): order shuffled around the Uralis arrival"
+        }
+      ],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "58, 59, 60, 61",
+          "start": 58,
+          "end": 61
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "62-63, 65",
+          "start": 62,
+          "end": 65
+        }
+      ],
+      "after": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "73, 74, 75",
+          "start": 73,
+          "end": 75
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "82, 83, 84",
+          "start": 82,
+          "end": 84
+        }
+      ],
+      "partners": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "62-63, 65",
+          "start": 62,
+          "end": 65,
+          "common": [
+            65
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 48,
+      "episode_title": "Trouble",
+      "episode_type": "canon",
+      "sentence": "132 (opening pages, cold-open flashback), 135",
+      "wait": "worded_entry",
+      "why": "132 (opening pages, cold-open flashback)",
+      "writer": "manual",
+      "start": 135,
+      "end": 135,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "132",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Confirmed and sharpened: ch 132's opening scene (Mizuha heading to the beach), cut from ep 46 (wiki ep-46 differences section notes the omission), is ep 48's cold-open flashback placed right before the date-ask. Rest of ep 48 is ch 135 only."
+        }
+      ],
+      "before": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 117
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 132
+        }
+      ],
+      "after": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 138
+        },
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 146
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

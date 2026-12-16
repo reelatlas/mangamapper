@@ -1,0 +1,1687 @@
+{
+  "series_id": "saint-seiya-knights-of-the-zodiac",
+  "title": "Saint Seiya: Knights of the Zodiac",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 25,
+      "episode_title": "Fight! The Rise of Athena",
+      "episode_type": "mixed",
+      "sentence": "23-24",
+      "wait": "shared_chapter",
+      "why": "24, also ep 29, 30, 31",
+      "writer": "manual",
+      "start": 23,
+      "end": 24,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "22",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 22 (Mu's illusion of the buried bodies, Babel vs Hyoga) is deferred: ep 24 uses only its Moses-attacks-Marin tail, the Babel duel starts at the end of ep 25 and finishes in the filler-typed ep 26."
+        }
+      ],
+      "before": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "20",
+          "start": 20,
+          "end": 20
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "21-23",
+          "start": 21,
+          "end": 23
+        }
+      ],
+      "after": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "25",
+          "start": 25,
+          "end": 25
+        },
+        {
+          "episode": 28,
+          "episode_type": "mixed",
+          "sentence": "25",
+          "start": 25,
+          "end": 25
+        }
+      ],
+      "partners": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "21-23",
+          "start": 21,
+          "end": 23,
+          "common": [
+            23
+          ]
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "24 (back half — Jamian's crows take Saori, Seiya's pursuit; first-time pages)",
+          "start": 24,
+          "end": 24,
+          "common": [
+            24
+          ]
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "24 (back half — Shaina arrives, the cliff jump, Saori's cosmo turns the crows, Capella / Dante / Algol arrive; first-time pages)",
+          "start": 24,
+          "end": 24,
+          "common": [
+            24
+          ]
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "24-25",
+          "start": 24,
+          "end": 25,
+          "common": [
+            24
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 29,
+      "episode_title": "Kidnapped! Corvus' Army Calls Unexpectedly on Saori",
+      "episode_type": "canon",
+      "sentence": "24 (back half — Jamian's crows take Saori, Seiya's pursuit; first-time pages)",
+      "wait": "worded_entry",
+      "why": "24 (back half — Jamian's crows take Saori, Seiya's pursuit; first-time pages)",
+      "writer": "manual",
+      "start": 24,
+      "end": 24,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "24-25",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): The anime swaps the manga order inside chs 24-25 (the batch-17 regime over eps 27-31): eps 27-28 play ch 25 (Shiryu / the forced landing) before eps 29-30 play ch 24's BACK HALF — the Jamian abduction, Shaina, the cliff, Saori's cosmo, Capella / Dante / Algol arriving (ES wiki Capítulo 24; en-WP vol 6) — whose pages air here for the FIRST time although ch 24's number was already ep 25's END. Anchored at 24 under 'pages, not numbers' (Sean 2026-08-27), not hostile; ep 31 then opens on ch 24's closing beat (its stored START 24)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "25",
+          "start": 25,
+          "end": 25
+        },
+        {
+          "episode": 28,
+          "episode_type": "mixed",
+          "sentence": "25",
+          "start": 25,
+          "end": 25
+        }
+      ],
+      "after": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "24 (back half — Shaina arrives, the cliff jump, Saori's cosmo turns the crows, Capella / Dante / Algol arrive; first-time pages)",
+          "start": 24,
+          "end": 24
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "24-25",
+          "start": 24,
+          "end": 25
+        }
+      ],
+      "partners": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "24 (back half — Shaina arrives, the cliff jump, Saori's cosmo turns the crows, Capella / Dante / Algol arrive; first-time pages)",
+          "start": 24,
+          "end": 24,
+          "common": [
+            24
+          ]
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "24-25",
+          "start": 24,
+          "end": 25,
+          "common": [
+            24
+          ]
+        },
+        {
+          "episode": 25,
+          "episode_type": "mixed",
+          "sentence": "23-24",
+          "start": 23,
+          "end": 24,
+          "common": [
+            24
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 30,
+      "episode_title": "Burn! Cosmo of Love",
+      "episode_type": "canon",
+      "sentence": "24 (back half — Shaina arrives, the cliff jump, Saori's cosmo turns the crows, Capella / Dante / Algol arrive; first-time pages)",
+      "wait": "worded_entry",
+      "why": "24 (back half — Shaina arrives, the cliff jump, Saori's cosmo turns the crows, Capella / Dante / Algol arrive; first-time pages)",
+      "writer": "manual",
+      "start": 24,
+      "end": 24,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "24-25",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): The anime swaps the manga order inside chs 24-25 (the batch-17 regime over eps 27-31): eps 27-28 play ch 25 (Shiryu / the forced landing) before eps 29-30 play ch 24's BACK HALF — the Jamian abduction, Shaina, the cliff, Saori's cosmo, Capella / Dante / Algol arriving (ES wiki Capítulo 24; en-WP vol 6) — whose pages air here for the FIRST time although ch 24's number was already ep 25's END. Anchored at 24 under 'pages, not numbers' (Sean 2026-08-27), not hostile; ep 31 then opens on ch 24's closing beat (its stored START 24)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 28,
+          "episode_type": "mixed",
+          "sentence": "25",
+          "start": 25,
+          "end": 25
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "24 (back half — Jamian's crows take Saori, Seiya's pursuit; first-time pages)",
+          "start": 24,
+          "end": 24
+        }
+      ],
+      "after": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "24-25",
+          "start": 24,
+          "end": 25
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "26",
+          "start": 26,
+          "end": 26
+        }
+      ],
+      "partners": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "24 (back half — Jamian's crows take Saori, Seiya's pursuit; first-time pages)",
+          "start": 24,
+          "end": 24,
+          "common": [
+            24
+          ]
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "24-25",
+          "start": 24,
+          "end": 25,
+          "common": [
+            24
+          ]
+        },
+        {
+          "episode": 25,
+          "episode_type": "mixed",
+          "sentence": "23-24",
+          "start": 23,
+          "end": 24,
+          "common": [
+            24
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 31,
+      "episode_title": "Evil Apparitions! Deadline of Life or Death",
+      "episode_type": "canon",
+      "sentence": "24-25",
+      "wait": "shared_chapter",
+      "why": "24, also ep 25, 29, 30",
+      "writer": "manual",
+      "start": 24,
+      "end": 25,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "24-25",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): The anime swaps the manga order. Manga: Jamian abducts Saori (ch 24 tail) -> Ikki destroys Capella and Dante (ch 25) -> Perseus Algol (ch 25). Anime: Algol (eps 27-28) -> Jamian (eps 29-30) -> Capella/Dante (ep 31). Eps 29-30 therefore revisit ch 24 material after eps 27-28 already reached ch 25 and are deliberately left unanchored so position never runs backwards."
+        }
+      ],
+      "before": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "24 (back half — Jamian's crows take Saori, Seiya's pursuit; first-time pages)",
+          "start": 24,
+          "end": 24
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "24 (back half — Shaina arrives, the cliff jump, Saori's cosmo turns the crows, Capella / Dante / Algol arrive; first-time pages)",
+          "start": 24,
+          "end": 24
+        }
+      ],
+      "after": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "26",
+          "start": 26,
+          "end": 26
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "26",
+          "start": 26,
+          "end": 26
+        }
+      ],
+      "partners": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "24 (back half — Shaina arrives, the cliff jump, Saori's cosmo turns the crows, Capella / Dante / Algol arrive; first-time pages)",
+          "start": 24,
+          "end": 24,
+          "common": [
+            24
+          ]
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "24 (back half — Jamian's crows take Saori, Seiya's pursuit; first-time pages)",
+          "start": 24,
+          "end": 24,
+          "common": [
+            24
+          ]
+        },
+        {
+          "episode": 28,
+          "episode_type": "mixed",
+          "sentence": "25",
+          "start": 25,
+          "end": 25,
+          "common": [
+            25
+          ]
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "25",
+          "start": 25,
+          "end": 25,
+          "common": [
+            25
+          ]
+        },
+        {
+          "episode": 25,
+          "episode_type": "mixed",
+          "sentence": "23-24",
+          "start": 23,
+          "end": 24,
+          "common": [
+            24
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 43,
+      "episode_title": "Big Bang! Battle of Taurus Temple",
+      "episode_type": "canon",
+      "sentence": "30",
+      "wait": "outside_start_end",
+      "why": "30 outside 29 to 29",
+      "writer": "manual",
+      "start": 29,
+      "end": 29,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "29",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): In the tankobon the Taurus duel is not a chapter of its own - it sits inside ch 29 (聖域！十二の宮殿, pp. 64-144 of vol 8). The stored numbering follows Wikipedia, which splits it out as ch 30 using this episode's own title. | space migration −1 (phantom ch 30 removed, Sean 2026-08-25)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "28-29",
+          "start": 28,
+          "end": 29
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "29",
+          "start": 29,
+          "end": 29
+        }
+      ],
+      "after": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "30-31",
+          "start": 29,
+          "end": 30
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "31-32",
+          "start": 30,
+          "end": 31
+        }
+      ],
+      "partners": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "30-31",
+          "start": 29,
+          "end": 30,
+          "common": [
+            30
+          ]
+        },
+        {
+          "episode": 100,
+          "episode_type": "mixed",
+          "sentence": "46 (opening - Julian Solo's 16th-birthday party and Saori's refused proposal, replayed as her flashback; first-time pages), 48 (Athena's audience with Poseidon: the 30-day deluge, the 150-day flood, his offer to take the whole rainfall on her alone, her acceptance). Ch 47 not adapted; ch 46's Kido-mansion raid not adapted",
+          "start": 46,
+          "end": 48,
+          "common": [
+            30
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 44,
+      "episode_title": "Gemini! Maze of Light and Dark",
+      "episode_type": "canon",
+      "sentence": "30-31",
+      "wait": "outside_start_end",
+      "why": "31 outside 29 to 30",
+      "writer": "manual",
+      "start": 29,
+      "end": 30,
+      "notes": [],
+      "before": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "29",
+          "start": 29,
+          "end": 29
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "30",
+          "start": 29,
+          "end": 29
+        }
+      ],
+      "after": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "31-32",
+          "start": 30,
+          "end": 31
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "32",
+          "start": 31,
+          "end": 31
+        }
+      ],
+      "partners": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "30",
+          "start": 29,
+          "end": 29,
+          "common": [
+            30
+          ]
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "31-32",
+          "start": 30,
+          "end": 31,
+          "common": [
+            31
+          ]
+        },
+        {
+          "episode": 100,
+          "episode_type": "mixed",
+          "sentence": "46 (opening - Julian Solo's 16th-birthday party and Saori's refused proposal, replayed as her flashback; first-time pages), 48 (Athena's audience with Poseidon: the 30-day deluge, the 150-day flood, his offer to take the whole rainfall on her alone, her acceptance). Ch 47 not adapted; ch 46's Kido-mansion raid not adapted",
+          "start": 46,
+          "end": 48,
+          "common": [
+            30
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 62,
+      "episode_title": "Forge Ahead Hyoga! Proud and Brave",
+      "episode_type": "canon",
+      "sentence": "38",
+      "wait": "outside_start_end",
+      "why": "38 outside 37 to 37",
+      "writer": "manual",
+      "start": 37,
+      "end": 37,
+      "notes": [],
+      "before": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "36-37",
+          "start": 35,
+          "end": 36
+        },
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "37",
+          "start": 36,
+          "end": 36
+        }
+      ],
+      "after": [
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "38-39",
+          "start": 37,
+          "end": 38
+        },
+        {
+          "episode": 64,
+          "episode_type": "mixed",
+          "sentence": "38 (the arrow strikes the wall, Aiolos's testament revealed in Greek, Hyoga rejoins the party; the trial gauntlet between those beats is anime-original)",
+          "start": 38,
+          "end": 38
+        }
+      ],
+      "partners": [
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "38-39",
+          "start": 37,
+          "end": 38,
+          "common": [
+            38
+          ]
+        },
+        {
+          "episode": 64,
+          "episode_type": "mixed",
+          "sentence": "38 (the arrow strikes the wall, Aiolos's testament revealed in Greek, Hyoga rejoins the party; the trial gauntlet between those beats is anime-original)",
+          "start": 38,
+          "end": 38,
+          "common": [
+            38
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 63,
+      "episode_title": "Be Heard! Sanctuary's Gold Cloth",
+      "episode_type": "canon",
+      "sentence": "38-39",
+      "wait": "outside_start_end",
+      "why": "39 outside 37 to 38",
+      "writer": "manual",
+      "start": 37,
+      "end": 38,
+      "notes": [],
+      "before": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "37",
+          "start": 36,
+          "end": 36
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "38",
+          "start": 37,
+          "end": 37
+        }
+      ],
+      "after": [
+        {
+          "episode": 64,
+          "episode_type": "mixed",
+          "sentence": "38 (the arrow strikes the wall, Aiolos's testament revealed in Greek, Hyoga rejoins the party; the trial gauntlet between those beats is anime-original)",
+          "start": 38,
+          "end": 38
+        },
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": "40",
+          "start": 38,
+          "end": 39
+        }
+      ],
+      "partners": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "38",
+          "start": 37,
+          "end": 37,
+          "common": [
+            38
+          ]
+        },
+        {
+          "episode": 64,
+          "episode_type": "mixed",
+          "sentence": "38 (the arrow strikes the wall, Aiolos's testament revealed in Greek, Hyoga rejoins the party; the trial gauntlet between those beats is anime-original)",
+          "start": 38,
+          "end": 38,
+          "common": [
+            38
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 64,
+      "episode_title": "Young Men! You are worthy of Athena",
+      "episode_type": "mixed",
+      "sentence": "38 (the arrow strikes the wall, Aiolos's testament revealed in Greek, Hyoga rejoins the party; the trial gauntlet between those beats is anime-original)",
+      "wait": "worded_entry",
+      "why": "38 (the arrow strikes the wall, Aiolos's testament revealed in Greek, Hyoga rejoins the party; the trial gauntlet between those beats is anime-original)",
+      "writer": "manual",
+      "start": 38,
+      "end": 38,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "38",
+          "note": "The whole middle of the episode — the second arrow-hole passage, the crushing roof Shiryu holds back, the flooded cavern Hyoga stops, the cliff-swing Shun gives up to Seiya, the warm Cosmos that restores all four, the teleport back to the temple — is Toei's own; the manga has the arrow strike the wall and expose the testament directly, with Hyoga simply walking in from Scorpio. Anime-original material inserted INSIDE an adapted chapter; it is what makes the row mixed rather than canon, and it moves no position. [batch 20 wave 16 (2026-09-04; T28 sliver clause; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "38 (close — the arrow's impact, the Greek inscription, Aiolos's testament, Hyoga rejoins)",
+          "note": "DISCLOSED (verifier): animefillerlist types ep 64 FILLER — the sole-adaptation exception overrules it (the Aiolos testament pages appear in no other episode: fandom ep 64 + ch 38, en-WP eps 63/65); the T6 map pins mixed (P8). weight: significant — because it is a resolution, not a fragment: the Aiolos testament is ch 38's own title beat (ep 64's JP title 少年よ！君たちにアテナを託す is the chapter title 少年たちよ！女神を託す, ja-WP + en-WP chapter list), it closes the Sagittarius house, it restores the four Saints and it reunites Hyoga with the party for the rest of the Twelve Houses. NEW material, not a duplicate: ep 63 ends on the arrow being fired and ep 65 opens inside Capricorn, so these pages are adapted NOWHERE else in the run. SOLE-ADAPTATION EXCEPTION, both halves stated: (1) the pages appear in no other episode — checked against every stored anchor around it (ep 63 -> 38 [37], ep 65 -> 39 [39]); (2) the beat is a major plot point of the source — the reveal of Aiolos's dying message and the arc-node it closes. Mixed therefore stands and the row carries the anchor. Refines the stored partial {38}, whose batch-17 note still reads 'ch 39' in Wikipedia's pre-N22 phantom +1 space. [batch 20 wave 16 (2"
+        }
+      ],
+      "before": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "38",
+          "start": 37,
+          "end": 37
+        },
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "38-39",
+          "start": 37,
+          "end": 38
+        }
+      ],
+      "after": [
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": "40",
+          "start": 38,
+          "end": 39
+        },
+        {
+          "episode": 66,
+          "episode_type": "canon",
+          "sentence": "40",
+          "start": 39,
+          "end": 39
+        }
+      ],
+      "partners": [
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "38-39",
+          "start": 37,
+          "end": 38,
+          "common": [
+            38
+          ]
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "38",
+          "start": 37,
+          "end": 37,
+          "common": [
+            38
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 100,
+      "episode_title": "The Emperor of the seas, Poseidon! Holy War Once Again",
+      "episode_type": "mixed",
+      "sentence": "46 (opening - Julian Solo's 16th-birthday party and Saori's refused proposal, replayed as her flashback; first-time pages), 48 (Athena's audience with Poseidon: the 30-day deluge, the 150-day flood, his offer to take the whole rainfall on her alone, her acceptance). Ch 47 not adapted; ch 46's Kido-mansion raid not adapted",
+      "wait": "worded_entry",
+      "why": "46 (opening - Julian Solo's 16th-birthday party and Saori's refused proposal, replayed as her flashback; first-time pages)",
+      "writer": "manual",
+      "start": 46,
+      "end": 48,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "46-49",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): The anime replaces the manga's three abduction attempts (a Marina, then Thetis, then Sorrento) and the Rozan challenge with the Asgard bridge: Saori is carried off from Asgard at the close of the filler arc, Hilda and Freya point Seiya and Shun at the whirlpool entrance, and an invented Thetis Death-Trap-Coral duel fills the arrival (SSP fight #154, no manga counterpart). In the manga all four Bronze Saints arrive together via the Rozan waterfall; in the anime Seiya and Shun go first and Shiryu, Hyoga and Kiki follow separately. | space migration −1 (phantom ch 30 removed, Sean 2026-08-25)"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "46",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): Chapter 46 is SPLIT across two flashbacks and is never shown whole. Ep 100 plays its opening (Julian Solo's 16th-birthday party and Saori's refused proposal) as Saori's memory; ep 104 plays the rest (the light at Cape Sounion, the trident, Thetis, the descent to the undersea temple and Julian donning the Scale) as a second flashback intercut with the Shun vs Io duel. SaintSeiyaPedia's ep-100 sheet states the awakening and the Thetis meeting are events 'que la serie TV ne montrera que plus tard'. Ch 46's remaining strand - the night raid on the Kido mansion, repelled by Aiolia and Seiya - is never animated at all (the ES wiki's Marina-soldier fight index gives StS 46 with no episode). | space migration −1 (phantom ch 30 removed, Sean 2026-08-25)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 72,
+          "episode_type": "canon",
+          "sentence": "44-45",
+          "start": 43,
+          "end": 44
+        },
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 45
+        }
+      ],
+      "after": [
+        {
+          "episode": 101,
+          "episode_type": "mixed",
+          "sentence": "48 (tail - the seven Mammoth Pillars and the Main Breadwinner, Athena sealed inside as the human pillar; Thetis's Rozan challenge restaged as Kiki's report to Shiryu), 49 (Sea Dragon's 'you should have sent the Gold Saints', the Marina soldiers, Thetis's explanation of the seven pillars, the split-up, Seiya vs Baian's God Breath)",
+          "start": 48,
+          "end": 49
+        },
+        {
+          "episode": 102,
+          "episode_type": "canon",
+          "sentence": "49 (tail - Rising Billows hurls Seiya to the surface, his return and first landed Ryusei Ken), 50 (the Pegasus Cloth turns gold, Baian's Scale pulverised; Shun reaches the South Pacific pillar and is met by Io of Scylla; Shiryu and Kiki arrive, Kiki stays on Thetis)",
+          "start": 49,
+          "end": 50
+        }
+      ],
+      "partners": [
+        {
+          "episode": 101,
+          "episode_type": "mixed",
+          "sentence": "48 (tail - the seven Mammoth Pillars and the Main Breadwinner, Athena sealed inside as the human pillar; Thetis's Rozan challenge restaged as Kiki's report to Shiryu), 49 (Sea Dragon's 'you should have sent the Gold Saints', the Marina soldiers, Thetis's explanation of the seven pillars, the split-up, Seiya vs Baian's God Breath)",
+          "start": 48,
+          "end": 49,
+          "common": [
+            48
+          ]
+        },
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "51 (rest - Casting Net, Spiral Duct, the last beasts destroyed, Great Capture, Io's Big Tornado), 52 (Shun's seventh sense, the chain and Cloth turn gold), 53 (opening - Shiryu reaches the Indian Ocean pillar and is cut by Krishna's golden lance); plus ch 46's Poseidon-awakening pages (Cape Sounion, the trident, Thetis, the undersea temple) carried as a second flashback - first-time material, see the 'rearranged' annotation",
+          "start": 51,
+          "end": 53,
+          "common": [
+            46
+          ]
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "30-31",
+          "start": 29,
+          "end": 30,
+          "common": [
+            30
+          ]
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "30",
+          "start": 29,
+          "end": 29,
+          "common": [
+            30
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 101,
+      "episode_title": "Smash! Mammoth Pillars of the Seven Seas",
+      "episode_type": "mixed",
+      "sentence": "48 (tail - the seven Mammoth Pillars and the Main Breadwinner, Athena sealed inside as the human pillar; Thetis's Rozan challenge restaged as Kiki's report to Shiryu), 49 (Sea Dragon's 'you should have sent the Gold Saints', the Marina soldiers, Thetis's explanation of the seven pillars, the split-up, Seiya vs Baian's God Breath)",
+      "wait": "worded_entry",
+      "why": "48 (tail - the seven Mammoth Pillars and the Main Breadwinner, Athena sealed inside as the human pillar; Thetis's Rozan challenge restaged as Kiki's report to Shiryu)",
+      "writer": "manual",
+      "start": 48,
+      "end": 49,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "46-49",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): The anime replaces the manga's three abduction attempts (a Marina, then Thetis, then Sorrento) and the Rozan challenge with the Asgard bridge: Saori is carried off from Asgard at the close of the filler arc, Hilda and Freya point Seiya and Shun at the whirlpool entrance, and an invented Thetis Death-Trap-Coral duel fills the arrival (SSP fight #154, no manga counterpart). In the manga all four Bronze Saints arrive together via the Rozan waterfall; in the anime Seiya and Shun go first and Shiryu, Hyoga and Kiki follow separately. | space migration −1 (phantom ch 30 removed, Sean 2026-08-25)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 45
+        },
+        {
+          "episode": 100,
+          "episode_type": "mixed",
+          "sentence": "46 (opening - Julian Solo's 16th-birthday party and Saori's refused proposal, replayed as her flashback; first-time pages), 48 (Athena's audience with Poseidon: the 30-day deluge, the 150-day flood, his offer to take the whole rainfall on her alone, her acceptance). Ch 47 not adapted; ch 46's Kido-mansion raid not adapted",
+          "start": 46,
+          "end": 48
+        }
+      ],
+      "after": [
+        {
+          "episode": 102,
+          "episode_type": "canon",
+          "sentence": "49 (tail - Rising Billows hurls Seiya to the surface, his return and first landed Ryusei Ken), 50 (the Pegasus Cloth turns gold, Baian's Scale pulverised; Shun reaches the South Pacific pillar and is met by Io of Scylla; Shiryu and Kiki arrive, Kiki stays on Thetis)",
+          "start": 49,
+          "end": 50
+        },
+        {
+          "episode": 103,
+          "episode_type": "canon",
+          "sentence": "50 (Seiya cannot dent the North Pacific pillar; Shaina rescues Kiki and hands over the Libra Cloth; the shield brings the pillar down and the sea ceiling drops), 51 (Io's six beasts - Eagle Clutch, Wolf's Fang, Queen Bee's Stinger, Serpent Strangler, Vampire Inhale, Grizzly Slap - and Shun's Spider Net)",
+          "start": 50,
+          "end": 51
+        }
+      ],
+      "partners": [
+        {
+          "episode": 100,
+          "episode_type": "mixed",
+          "sentence": "46 (opening - Julian Solo's 16th-birthday party and Saori's refused proposal, replayed as her flashback; first-time pages), 48 (Athena's audience with Poseidon: the 30-day deluge, the 150-day flood, his offer to take the whole rainfall on her alone, her acceptance). Ch 47 not adapted; ch 46's Kido-mansion raid not adapted",
+          "start": 46,
+          "end": 48,
+          "common": [
+            48
+          ]
+        },
+        {
+          "episode": 102,
+          "episode_type": "canon",
+          "sentence": "49 (tail - Rising Billows hurls Seiya to the surface, his return and first landed Ryusei Ken), 50 (the Pegasus Cloth turns gold, Baian's Scale pulverised; Shun reaches the South Pacific pillar and is met by Io of Scylla; Shiryu and Kiki arrive, Kiki stays on Thetis)",
+          "start": 49,
+          "end": 50,
+          "common": [
+            49
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 102,
+      "episode_title": "Mysterious Shine! Golden Bronze Cloths",
+      "episode_type": "canon",
+      "sentence": "49 (tail - Rising Billows hurls Seiya to the surface, his return and first landed Ryusei Ken), 50 (the Pegasus Cloth turns gold, Baian's Scale pulverised; Shun reaches the South Pacific pillar and is met by Io of Scylla; Shiryu and Kiki arrive, Kiki stays on Thetis)",
+      "wait": "worded_entry",
+      "why": "49 (tail - Rising Billows hurls Seiya to the surface, his return and first landed Ryusei Ken)",
+      "writer": "manual",
+      "start": 49,
+      "end": 50,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "49-53",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): The anime runs the Marina General duels in PARALLEL where the manga runs them consecutively: Baian dies in the middle of Shun vs Io (ep 103), and Shiryu vs Krishna opens before Shun vs Io ends (ep 104). This is why each of these episodes carries one chapter's tail plus the next chapter's head instead of a clean 1:1 block. SaintSeiyaPedia states it on both the ep-103 and ep-104 sheets ('Dans le manga, les affrontements contre ces Generaux sont successifs'). | space migration −1 (phantom ch 30 removed, Sean 2026-08-25)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 100,
+          "episode_type": "mixed",
+          "sentence": "46 (opening - Julian Solo's 16th-birthday party and Saori's refused proposal, replayed as her flashback; first-time pages), 48 (Athena's audience with Poseidon: the 30-day deluge, the 150-day flood, his offer to take the whole rainfall on her alone, her acceptance). Ch 47 not adapted; ch 46's Kido-mansion raid not adapted",
+          "start": 46,
+          "end": 48
+        },
+        {
+          "episode": 101,
+          "episode_type": "mixed",
+          "sentence": "48 (tail - the seven Mammoth Pillars and the Main Breadwinner, Athena sealed inside as the human pillar; Thetis's Rozan challenge restaged as Kiki's report to Shiryu), 49 (Sea Dragon's 'you should have sent the Gold Saints', the Marina soldiers, Thetis's explanation of the seven pillars, the split-up, Seiya vs Baian's God Breath)",
+          "start": 48,
+          "end": 49
+        }
+      ],
+      "after": [
+        {
+          "episode": 103,
+          "episode_type": "canon",
+          "sentence": "50 (Seiya cannot dent the North Pacific pillar; Shaina rescues Kiki and hands over the Libra Cloth; the shield brings the pillar down and the sea ceiling drops), 51 (Io's six beasts - Eagle Clutch, Wolf's Fang, Queen Bee's Stinger, Serpent Strangler, Vampire Inhale, Grizzly Slap - and Shun's Spider Net)",
+          "start": 50,
+          "end": 51
+        },
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "51 (rest - Casting Net, Spiral Duct, the last beasts destroyed, Great Capture, Io's Big Tornado), 52 (Shun's seventh sense, the chain and Cloth turn gold), 53 (opening - Shiryu reaches the Indian Ocean pillar and is cut by Krishna's golden lance); plus ch 46's Poseidon-awakening pages (Cape Sounion, the trident, Thetis, the undersea temple) carried as a second flashback - first-time material, see the 'rearranged' annotation",
+          "start": 51,
+          "end": 53
+        }
+      ],
+      "partners": [
+        {
+          "episode": 101,
+          "episode_type": "mixed",
+          "sentence": "48 (tail - the seven Mammoth Pillars and the Main Breadwinner, Athena sealed inside as the human pillar; Thetis's Rozan challenge restaged as Kiki's report to Shiryu), 49 (Sea Dragon's 'you should have sent the Gold Saints', the Marina soldiers, Thetis's explanation of the seven pillars, the split-up, Seiya vs Baian's God Breath)",
+          "start": 48,
+          "end": 49,
+          "common": [
+            49
+          ]
+        },
+        {
+          "episode": 103,
+          "episode_type": "canon",
+          "sentence": "50 (Seiya cannot dent the North Pacific pillar; Shaina rescues Kiki and hands over the Libra Cloth; the shield brings the pillar down and the sea ceiling drops), 51 (Io's six beasts - Eagle Clutch, Wolf's Fang, Queen Bee's Stinger, Serpent Strangler, Vampire Inhale, Grizzly Slap - and Shun's Spider Net)",
+          "start": 50,
+          "end": 51,
+          "common": [
+            50
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 103,
+      "episode_title": "Dangerous Shun! Dreadful Fangs of the Demon Beast",
+      "episode_type": "canon",
+      "sentence": "50 (Seiya cannot dent the North Pacific pillar; Shaina rescues Kiki and hands over the Libra Cloth; the shield brings the pillar down and the sea ceiling drops), 51 (Io's six beasts - Eagle Clutch, Wolf's Fang, Queen Bee's Stinger, Serpent Strangler, Vampire Inhale, Grizzly Slap - and Shun's Spider Net)",
+      "wait": "worded_entry",
+      "why": "50 (Seiya cannot dent the North Pacific pillar; Shaina rescues Kiki and hands over the Libra Cloth; the shield brings the pillar down and the sea ceiling drops)",
+      "writer": "manual",
+      "start": 50,
+      "end": 51,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "49-53",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): The anime runs the Marina General duels in PARALLEL where the manga runs them consecutively: Baian dies in the middle of Shun vs Io (ep 103), and Shiryu vs Krishna opens before Shun vs Io ends (ep 104). This is why each of these episodes carries one chapter's tail plus the next chapter's head instead of a clean 1:1 block. SaintSeiyaPedia states it on both the ep-103 and ep-104 sheets ('Dans le manga, les affrontements contre ces Generaux sont successifs'). | space migration −1 (phantom ch 30 removed, Sean 2026-08-25)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 101,
+          "episode_type": "mixed",
+          "sentence": "48 (tail - the seven Mammoth Pillars and the Main Breadwinner, Athena sealed inside as the human pillar; Thetis's Rozan challenge restaged as Kiki's report to Shiryu), 49 (Sea Dragon's 'you should have sent the Gold Saints', the Marina soldiers, Thetis's explanation of the seven pillars, the split-up, Seiya vs Baian's God Breath)",
+          "start": 48,
+          "end": 49
+        },
+        {
+          "episode": 102,
+          "episode_type": "canon",
+          "sentence": "49 (tail - Rising Billows hurls Seiya to the surface, his return and first landed Ryusei Ken), 50 (the Pegasus Cloth turns gold, Baian's Scale pulverised; Shun reaches the South Pacific pillar and is met by Io of Scylla; Shiryu and Kiki arrive, Kiki stays on Thetis)",
+          "start": 49,
+          "end": 50
+        }
+      ],
+      "after": [
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "51 (rest - Casting Net, Spiral Duct, the last beasts destroyed, Great Capture, Io's Big Tornado), 52 (Shun's seventh sense, the chain and Cloth turn gold), 53 (opening - Shiryu reaches the Indian Ocean pillar and is cut by Krishna's golden lance); plus ch 46's Poseidon-awakening pages (Cape Sounion, the trident, Thetis, the undersea temple) carried as a second flashback - first-time material, see the 'rearranged' annotation",
+          "start": 51,
+          "end": 53
+        },
+        {
+          "episode": 105,
+          "episode_type": "canon",
+          "sentence": "52 (tail - Kiki brings the Libra Cloth, Shun's nunchaku, Io impales himself, the South Pacific pillar falls), 53 (Shiryu vs Krishna: the Dragon shield cut, Shura's Excalibur in his right arm, the golden lance and the upper Chrysaor Scale severed). The closing shot - Krishna crouching and levitating - is ch 54's opening panel and is left to ep 106",
+          "start": 52,
+          "end": 53
+        }
+      ],
+      "partners": [
+        {
+          "episode": 102,
+          "episode_type": "canon",
+          "sentence": "49 (tail - Rising Billows hurls Seiya to the surface, his return and first landed Ryusei Ken), 50 (the Pegasus Cloth turns gold, Baian's Scale pulverised; Shun reaches the South Pacific pillar and is met by Io of Scylla; Shiryu and Kiki arrive, Kiki stays on Thetis)",
+          "start": 49,
+          "end": 50,
+          "common": [
+            50
+          ]
+        },
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "51 (rest - Casting Net, Spiral Duct, the last beasts destroyed, Great Capture, Io's Big Tornado), 52 (Shun's seventh sense, the chain and Cloth turn gold), 53 (opening - Shiryu reaches the Indian Ocean pillar and is cut by Krishna's golden lance); plus ch 46's Poseidon-awakening pages (Cape Sounion, the trident, Thetis, the undersea temple) carried as a second flashback - first-time material, see the 'rearranged' annotation",
+          "start": 51,
+          "end": 53,
+          "common": [
+            51
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 104,
+      "episode_title": "Death of the Demon Beast! Indestructible Golden Chains",
+      "episode_type": "canon",
+      "sentence": "51 (rest - Casting Net, Spiral Duct, the last beasts destroyed, Great Capture, Io's Big Tornado), 52 (Shun's seventh sense, the chain and Cloth turn gold), 53 (opening - Shiryu reaches the Indian Ocean pillar and is cut by Krishna's golden lance); plus ch 46's Poseidon-awakening pages (Cape Sounion, the trident, Thetis, the undersea temple) carried as a second flashback - first-time material, see the 'rearranged' annotation",
+      "wait": "worded_entry",
+      "why": "51 (rest - Casting Net, Spiral Duct, the last beasts destroyed, Great Capture, Io's Big Tornado)",
+      "writer": "manual",
+      "start": 51,
+      "end": 53,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "49-53",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): The anime runs the Marina General duels in PARALLEL where the manga runs them consecutively: Baian dies in the middle of Shun vs Io (ep 103), and Shiryu vs Krishna opens before Shun vs Io ends (ep 104). This is why each of these episodes carries one chapter's tail plus the next chapter's head instead of a clean 1:1 block. SaintSeiyaPedia states it on both the ep-103 and ep-104 sheets ('Dans le manga, les affrontements contre ces Generaux sont successifs'). | space migration −1 (phantom ch 30 removed, Sean 2026-08-25)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 102,
+          "episode_type": "canon",
+          "sentence": "49 (tail - Rising Billows hurls Seiya to the surface, his return and first landed Ryusei Ken), 50 (the Pegasus Cloth turns gold, Baian's Scale pulverised; Shun reaches the South Pacific pillar and is met by Io of Scylla; Shiryu and Kiki arrive, Kiki stays on Thetis)",
+          "start": 49,
+          "end": 50
+        },
+        {
+          "episode": 103,
+          "episode_type": "canon",
+          "sentence": "50 (Seiya cannot dent the North Pacific pillar; Shaina rescues Kiki and hands over the Libra Cloth; the shield brings the pillar down and the sea ceiling drops), 51 (Io's six beasts - Eagle Clutch, Wolf's Fang, Queen Bee's Stinger, Serpent Strangler, Vampire Inhale, Grizzly Slap - and Shun's Spider Net)",
+          "start": 50,
+          "end": 51
+        }
+      ],
+      "after": [
+        {
+          "episode": 105,
+          "episode_type": "canon",
+          "sentence": "52 (tail - Kiki brings the Libra Cloth, Shun's nunchaku, Io impales himself, the South Pacific pillar falls), 53 (Shiryu vs Krishna: the Dragon shield cut, Shura's Excalibur in his right arm, the golden lance and the upper Chrysaor Scale severed). The closing shot - Krishna crouching and levitating - is ch 54's opening panel and is left to ep 106",
+          "start": 52,
+          "end": 53
+        },
+        {
+          "episode": 106,
+          "episode_type": "canon",
+          "sentence": "54 (Krishna's Kundalini and Maha Roshini, Shiryu blinded, the star life points cut with Excalibur, Kiki guides him and the Indian Ocean pillar falls), 55 (Hyoga meets 'Camus' at the Antarctic pillar and is felled; Seiya meets 'Marin' who claims to be Seika; Shun finds them both and is attacked by 'Ikki')",
+          "start": 54,
+          "end": 55
+        }
+      ],
+      "partners": [
+        {
+          "episode": 103,
+          "episode_type": "canon",
+          "sentence": "50 (Seiya cannot dent the North Pacific pillar; Shaina rescues Kiki and hands over the Libra Cloth; the shield brings the pillar down and the sea ceiling drops), 51 (Io's six beasts - Eagle Clutch, Wolf's Fang, Queen Bee's Stinger, Serpent Strangler, Vampire Inhale, Grizzly Slap - and Shun's Spider Net)",
+          "start": 50,
+          "end": 51,
+          "common": [
+            51
+          ]
+        },
+        {
+          "episode": 105,
+          "episode_type": "canon",
+          "sentence": "52 (tail - Kiki brings the Libra Cloth, Shun's nunchaku, Io impales himself, the South Pacific pillar falls), 53 (Shiryu vs Krishna: the Dragon shield cut, Shura's Excalibur in his right arm, the golden lance and the upper Chrysaor Scale severed). The closing shot - Krishna crouching and levitating - is ch 54's opening panel and is left to ep 106",
+          "start": 52,
+          "end": 53,
+          "common": [
+            52,
+            53
+          ]
+        },
+        {
+          "episode": 100,
+          "episode_type": "mixed",
+          "sentence": "46 (opening - Julian Solo's 16th-birthday party and Saori's refused proposal, replayed as her flashback; first-time pages), 48 (Athena's audience with Poseidon: the 30-day deluge, the 150-day flood, his offer to take the whole rainfall on her alone, her acceptance). Ch 47 not adapted; ch 46's Kido-mansion raid not adapted",
+          "start": 46,
+          "end": 48,
+          "common": [
+            46
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 105,
+      "episode_title": "Excalibur! In the right arm lies Shura's Spirit",
+      "episode_type": "canon",
+      "sentence": "52 (tail - Kiki brings the Libra Cloth, Shun's nunchaku, Io impales himself, the South Pacific pillar falls), 53 (Shiryu vs Krishna: the Dragon shield cut, Shura's Excalibur in his right arm, the golden lance and the upper Chrysaor Scale severed). The closing shot - Krishna crouching and levitating - is ch 54's opening panel and is left to ep 106",
+      "wait": "worded_entry",
+      "why": "52 (tail - Kiki brings the Libra Cloth, Shun's nunchaku, Io impales himself, the South Pacific pillar falls)",
+      "writer": "manual",
+      "start": 52,
+      "end": 53,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "49-53",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): The anime runs the Marina General duels in PARALLEL where the manga runs them consecutively: Baian dies in the middle of Shun vs Io (ep 103), and Shiryu vs Krishna opens before Shun vs Io ends (ep 104). This is why each of these episodes carries one chapter's tail plus the next chapter's head instead of a clean 1:1 block. SaintSeiyaPedia states it on both the ep-103 and ep-104 sheets ('Dans le manga, les affrontements contre ces Generaux sont successifs'). | space migration −1 (phantom ch 30 removed, Sean 2026-08-25)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 103,
+          "episode_type": "canon",
+          "sentence": "50 (Seiya cannot dent the North Pacific pillar; Shaina rescues Kiki and hands over the Libra Cloth; the shield brings the pillar down and the sea ceiling drops), 51 (Io's six beasts - Eagle Clutch, Wolf's Fang, Queen Bee's Stinger, Serpent Strangler, Vampire Inhale, Grizzly Slap - and Shun's Spider Net)",
+          "start": 50,
+          "end": 51
+        },
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "51 (rest - Casting Net, Spiral Duct, the last beasts destroyed, Great Capture, Io's Big Tornado), 52 (Shun's seventh sense, the chain and Cloth turn gold), 53 (opening - Shiryu reaches the Indian Ocean pillar and is cut by Krishna's golden lance); plus ch 46's Poseidon-awakening pages (Cape Sounion, the trident, Thetis, the undersea temple) carried as a second flashback - first-time material, see the 'rearranged' annotation",
+          "start": 51,
+          "end": 53
+        }
+      ],
+      "after": [
+        {
+          "episode": 106,
+          "episode_type": "canon",
+          "sentence": "54 (Krishna's Kundalini and Maha Roshini, Shiryu blinded, the star life points cut with Excalibur, Kiki guides him and the Indian Ocean pillar falls), 55 (Hyoga meets 'Camus' at the Antarctic pillar and is felled; Seiya meets 'Marin' who claims to be Seika; Shun finds them both and is attacked by 'Ikki')",
+          "start": 54,
+          "end": 55
+        },
+        {
+          "episode": 107,
+          "episode_type": "canon",
+          "sentence": "55 (tail - Kasa of Lyumnades unmasked, the Thunder Wave and Great Capture, Shun felled by the Salamander Shock), 56 (Ikki's Hoo Genma Ken, Kasa's death on the memory of Esmeralda, the Antarctic pillar destroyed with a Libra weapon)",
+          "start": 55,
+          "end": 56
+        }
+      ],
+      "partners": [
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "51 (rest - Casting Net, Spiral Duct, the last beasts destroyed, Great Capture, Io's Big Tornado), 52 (Shun's seventh sense, the chain and Cloth turn gold), 53 (opening - Shiryu reaches the Indian Ocean pillar and is cut by Krishna's golden lance); plus ch 46's Poseidon-awakening pages (Cape Sounion, the trident, Thetis, the undersea temple) carried as a second flashback - first-time material, see the 'rearranged' annotation",
+          "start": 51,
+          "end": 53,
+          "common": [
+            52,
+            53
+          ]
+        },
+        {
+          "episode": 106,
+          "episode_type": "canon",
+          "sentence": "54 (Krishna's Kundalini and Maha Roshini, Shiryu blinded, the star life points cut with Excalibur, Kiki guides him and the Indian Ocean pillar falls), 55 (Hyoga meets 'Camus' at the Antarctic pillar and is felled; Seiya meets 'Marin' who claims to be Seika; Shun finds them both and is attacked by 'Ikki')",
+          "start": 54,
+          "end": 55,
+          "common": [
+            54
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 106,
+      "episode_title": "The Dream Was in Vain! The Was the Scent of Death",
+      "episode_type": "canon",
+      "sentence": "54 (Krishna's Kundalini and Maha Roshini, Shiryu blinded, the star life points cut with Excalibur, Kiki guides him and the Indian Ocean pillar falls), 55 (Hyoga meets 'Camus' at the Antarctic pillar and is felled; Seiya meets 'Marin' who claims to be Seika; Shun finds them both and is attacked by 'Ikki')",
+      "wait": "worded_entry",
+      "why": "54 (Krishna's Kundalini and Maha Roshini, Shiryu blinded, the star life points cut with Excalibur, Kiki guides him and the Indian Ocean pillar falls)",
+      "writer": "manual",
+      "start": 54,
+      "end": 55,
+      "notes": [],
+      "before": [
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "51 (rest - Casting Net, Spiral Duct, the last beasts destroyed, Great Capture, Io's Big Tornado), 52 (Shun's seventh sense, the chain and Cloth turn gold), 53 (opening - Shiryu reaches the Indian Ocean pillar and is cut by Krishna's golden lance); plus ch 46's Poseidon-awakening pages (Cape Sounion, the trident, Thetis, the undersea temple) carried as a second flashback - first-time material, see the 'rearranged' annotation",
+          "start": 51,
+          "end": 53
+        },
+        {
+          "episode": 105,
+          "episode_type": "canon",
+          "sentence": "52 (tail - Kiki brings the Libra Cloth, Shun's nunchaku, Io impales himself, the South Pacific pillar falls), 53 (Shiryu vs Krishna: the Dragon shield cut, Shura's Excalibur in his right arm, the golden lance and the upper Chrysaor Scale severed). The closing shot - Krishna crouching and levitating - is ch 54's opening panel and is left to ep 106",
+          "start": 52,
+          "end": 53
+        }
+      ],
+      "after": [
+        {
+          "episode": 107,
+          "episode_type": "canon",
+          "sentence": "55 (tail - Kasa of Lyumnades unmasked, the Thunder Wave and Great Capture, Shun felled by the Salamander Shock), 56 (Ikki's Hoo Genma Ken, Kasa's death on the memory of Esmeralda, the Antarctic pillar destroyed with a Libra weapon)",
+          "start": 55,
+          "end": 56
+        },
+        {
+          "episode": 108,
+          "episode_type": "canon",
+          "sentence": "57 (Hyoga staunches the wound at Kasa's pillar and walks to the Arctic pillar; Isaac of Kraken; the Siberian training flashback and the lost eye; the Aurora Borealis knocks Hyoga out)",
+          "start": 57,
+          "end": 57
+        }
+      ],
+      "partners": [
+        {
+          "episode": 105,
+          "episode_type": "canon",
+          "sentence": "52 (tail - Kiki brings the Libra Cloth, Shun's nunchaku, Io impales himself, the South Pacific pillar falls), 53 (Shiryu vs Krishna: the Dragon shield cut, Shura's Excalibur in his right arm, the golden lance and the upper Chrysaor Scale severed). The closing shot - Krishna crouching and levitating - is ch 54's opening panel and is left to ep 106",
+          "start": 52,
+          "end": 53,
+          "common": [
+            54
+          ]
+        },
+        {
+          "episode": 107,
+          "episode_type": "canon",
+          "sentence": "55 (tail - Kasa of Lyumnades unmasked, the Thunder Wave and Great Capture, Shun felled by the Salamander Shock), 56 (Ikki's Hoo Genma Ken, Kasa's death on the memory of Esmeralda, the Antarctic pillar destroyed with a Libra weapon)",
+          "start": 55,
+          "end": 56,
+          "common": [
+            55
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 107,
+      "episode_title": "Hunter of Hearts! Heartless Lymnades",
+      "episode_type": "canon",
+      "sentence": "55 (tail - Kasa of Lyumnades unmasked, the Thunder Wave and Great Capture, Shun felled by the Salamander Shock), 56 (Ikki's Hoo Genma Ken, Kasa's death on the memory of Esmeralda, the Antarctic pillar destroyed with a Libra weapon)",
+      "wait": "worded_entry",
+      "why": "55 (tail - Kasa of Lyumnades unmasked, the Thunder Wave and Great Capture, Shun felled by the Salamander Shock)",
+      "writer": "manual",
+      "start": 55,
+      "end": 56,
+      "notes": [],
+      "before": [
+        {
+          "episode": 105,
+          "episode_type": "canon",
+          "sentence": "52 (tail - Kiki brings the Libra Cloth, Shun's nunchaku, Io impales himself, the South Pacific pillar falls), 53 (Shiryu vs Krishna: the Dragon shield cut, Shura's Excalibur in his right arm, the golden lance and the upper Chrysaor Scale severed). The closing shot - Krishna crouching and levitating - is ch 54's opening panel and is left to ep 106",
+          "start": 52,
+          "end": 53
+        },
+        {
+          "episode": 106,
+          "episode_type": "canon",
+          "sentence": "54 (Krishna's Kundalini and Maha Roshini, Shiryu blinded, the star life points cut with Excalibur, Kiki guides him and the Indian Ocean pillar falls), 55 (Hyoga meets 'Camus' at the Antarctic pillar and is felled; Seiya meets 'Marin' who claims to be Seika; Shun finds them both and is attacked by 'Ikki')",
+          "start": 54,
+          "end": 55
+        }
+      ],
+      "after": [
+        {
+          "episode": 108,
+          "episode_type": "canon",
+          "sentence": "57 (Hyoga staunches the wound at Kasa's pillar and walks to the Arctic pillar; Isaac of Kraken; the Siberian training flashback and the lost eye; the Aurora Borealis knocks Hyoga out)",
+          "start": 57,
+          "end": 57
+        },
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "58 (Kiki arrives with the Libra Cloth and is attacked, Hyoga's Aurora Execution defeats Isaac, the Arctic pillar falls, Isaac's dying revelation that Sea Dragon is behind the war; Ikki is intercepted by Sea Dragon)",
+          "start": 58,
+          "end": 58
+        }
+      ],
+      "partners": [
+        {
+          "episode": 106,
+          "episode_type": "canon",
+          "sentence": "54 (Krishna's Kundalini and Maha Roshini, Shiryu blinded, the star life points cut with Excalibur, Kiki guides him and the Indian Ocean pillar falls), 55 (Hyoga meets 'Camus' at the Antarctic pillar and is felled; Seiya meets 'Marin' who claims to be Seika; Shun finds them both and is attacked by 'Ikki')",
+          "start": 54,
+          "end": 55,
+          "common": [
+            55
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 108,
+      "episode_title": "Isaac! A Cold Hearted Man",
+      "episode_type": "canon",
+      "sentence": "57 (Hyoga staunches the wound at Kasa's pillar and walks to the Arctic pillar; Isaac of Kraken; the Siberian training flashback and the lost eye; the Aurora Borealis knocks Hyoga out)",
+      "wait": "worded_entry",
+      "why": "57 (Hyoga staunches the wound at Kasa's pillar and walks to the Arctic pillar; Isaac of Kraken; the Siberian training flashback and the lost eye; the Aurora Borealis knocks Hyoga out)",
+      "writer": "manual",
+      "start": 57,
+      "end": 57,
+      "notes": [],
+      "before": [
+        {
+          "episode": 106,
+          "episode_type": "canon",
+          "sentence": "54 (Krishna's Kundalini and Maha Roshini, Shiryu blinded, the star life points cut with Excalibur, Kiki guides him and the Indian Ocean pillar falls), 55 (Hyoga meets 'Camus' at the Antarctic pillar and is felled; Seiya meets 'Marin' who claims to be Seika; Shun finds them both and is attacked by 'Ikki')",
+          "start": 54,
+          "end": 55
+        },
+        {
+          "episode": 107,
+          "episode_type": "canon",
+          "sentence": "55 (tail - Kasa of Lyumnades unmasked, the Thunder Wave and Great Capture, Shun felled by the Salamander Shock), 56 (Ikki's Hoo Genma Ken, Kasa's death on the memory of Esmeralda, the Antarctic pillar destroyed with a Libra weapon)",
+          "start": 55,
+          "end": 56
+        }
+      ],
+      "after": [
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "58 (Kiki arrives with the Libra Cloth and is attacked, Hyoga's Aurora Execution defeats Isaac, the Arctic pillar falls, Isaac's dying revelation that Sea Dragon is behind the war; Ikki is intercepted by Sea Dragon)",
+          "start": 58,
+          "end": 58
+        },
+        {
+          "episode": 110,
+          "episode_type": "canon",
+          "sentence": "58 (tail - the Galaxian Explosion and the removed helmet), 59 (Kanon of Gemini revealed, Ikki sent off by the Golden Triangle; Shaina finishes Thetis and is beaten by Poseidon; the Kanon/Sorrento exchange; Shun at the South Atlantic pillar, the Dead End Symphony cut off by Athena's song)",
+          "start": 58,
+          "end": 59
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 109,
+      "episode_title": "Hang in There Kiki! A Sorrowful Death Battle",
+      "episode_type": "canon",
+      "sentence": "58 (Kiki arrives with the Libra Cloth and is attacked, Hyoga's Aurora Execution defeats Isaac, the Arctic pillar falls, Isaac's dying revelation that Sea Dragon is behind the war; Ikki is intercepted by Sea Dragon)",
+      "wait": "worded_entry",
+      "why": "58 (Kiki arrives with the Libra Cloth and is attacked, Hyoga's Aurora Execution defeats Isaac, the Arctic pillar falls, Isaac's dying revelation that Sea Dragon is behind the war; Ikki is intercepted by Sea Dragon)",
+      "writer": "manual",
+      "start": 58,
+      "end": 58,
+      "notes": [],
+      "before": [
+        {
+          "episode": 107,
+          "episode_type": "canon",
+          "sentence": "55 (tail - Kasa of Lyumnades unmasked, the Thunder Wave and Great Capture, Shun felled by the Salamander Shock), 56 (Ikki's Hoo Genma Ken, Kasa's death on the memory of Esmeralda, the Antarctic pillar destroyed with a Libra weapon)",
+          "start": 55,
+          "end": 56
+        },
+        {
+          "episode": 108,
+          "episode_type": "canon",
+          "sentence": "57 (Hyoga staunches the wound at Kasa's pillar and walks to the Arctic pillar; Isaac of Kraken; the Siberian training flashback and the lost eye; the Aurora Borealis knocks Hyoga out)",
+          "start": 57,
+          "end": 57
+        }
+      ],
+      "after": [
+        {
+          "episode": 110,
+          "episode_type": "canon",
+          "sentence": "58 (tail - the Galaxian Explosion and the removed helmet), 59 (Kanon of Gemini revealed, Ikki sent off by the Golden Triangle; Shaina finishes Thetis and is beaten by Poseidon; the Kanon/Sorrento exchange; Shun at the South Atlantic pillar, the Dead End Symphony cut off by Athena's song)",
+          "start": 58,
+          "end": 59
+        },
+        {
+          "episode": 111,
+          "episode_type": "canon",
+          "sentence": "60 (Seiya finds Shaina fallen and attacks Poseidon, his Cloth destroyed; Shiryu and Hyoga come to help and are struck down; the Gold Saints held back at the Sanctuary by Dohko; the Sagittarius Cloth flies to the undersea sanctuary and clads Seiya), 61 (opening - Shun's Nebula Stream and Nebula Storm against Sorrento's Dead End Climax)",
+          "start": 60,
+          "end": 61
+        }
+      ],
+      "partners": [
+        {
+          "episode": 110,
+          "episode_type": "canon",
+          "sentence": "58 (tail - the Galaxian Explosion and the removed helmet), 59 (Kanon of Gemini revealed, Ikki sent off by the Golden Triangle; Shaina finishes Thetis and is beaten by Poseidon; the Kanon/Sorrento exchange; Shun at the South Atlantic pillar, the Dead End Symphony cut off by Athena's song)",
+          "start": 58,
+          "end": 59,
+          "common": [
+            58
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 110,
+      "episode_title": "Listen! The Beautiful Singing of Athena",
+      "episode_type": "canon",
+      "sentence": "58 (tail - the Galaxian Explosion and the removed helmet), 59 (Kanon of Gemini revealed, Ikki sent off by the Golden Triangle; Shaina finishes Thetis and is beaten by Poseidon; the Kanon/Sorrento exchange; Shun at the South Atlantic pillar, the Dead End Symphony cut off by Athena's song)",
+      "wait": "worded_entry",
+      "why": "58 (tail - the Galaxian Explosion and the removed helmet)",
+      "writer": "manual",
+      "start": 58,
+      "end": 59,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "58-59",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): An anime-original flashback showing how Sorrento of Siren survived Siegfried's suicide dive is inserted into otherwise faithful ch 58-59 material; it exists only because the Asgard arc is filler. Shun also recognises Sorrento here, which is impossible in the manga where they have never met. | space migration −1 (phantom ch 30 removed, Sean 2026-08-25)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 108,
+          "episode_type": "canon",
+          "sentence": "57 (Hyoga staunches the wound at Kasa's pillar and walks to the Arctic pillar; Isaac of Kraken; the Siberian training flashback and the lost eye; the Aurora Borealis knocks Hyoga out)",
+          "start": 57,
+          "end": 57
+        },
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "58 (Kiki arrives with the Libra Cloth and is attacked, Hyoga's Aurora Execution defeats Isaac, the Arctic pillar falls, Isaac's dying revelation that Sea Dragon is behind the war; Ikki is intercepted by Sea Dragon)",
+          "start": 58,
+          "end": 58
+        }
+      ],
+      "after": [
+        {
+          "episode": 111,
+          "episode_type": "canon",
+          "sentence": "60 (Seiya finds Shaina fallen and attacks Poseidon, his Cloth destroyed; Shiryu and Hyoga come to help and are struck down; the Gold Saints held back at the Sanctuary by Dohko; the Sagittarius Cloth flies to the undersea sanctuary and clads Seiya), 61 (opening - Shun's Nebula Stream and Nebula Storm against Sorrento's Dead End Climax)",
+          "start": 60,
+          "end": 61
+        },
+        {
+          "episode": 112,
+          "episode_type": "canon",
+          "sentence": "61 (tail - Sorrento felled by the Nebula Storm, Kiki brings the Libra Cloth and the South Atlantic pillar falls; Ikki returns from the Golden Triangle and lands the Hoo Genma Ken), 62 (Kanon's Cape Sounion flashback: Saga's twin, the prison, the trident, Athena's urn, Poseidon freed and the plan to keep him asleep in Julian Solo). Ch 62's three Golden Arrow shots are held back to ep 113",
+          "start": 61,
+          "end": 61
+        }
+      ],
+      "partners": [
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "58 (Kiki arrives with the Libra Cloth and is attacked, Hyoga's Aurora Execution defeats Isaac, the Arctic pillar falls, Isaac's dying revelation that Sea Dragon is behind the war; Ikki is intercepted by Sea Dragon)",
+          "start": 58,
+          "end": 58,
+          "common": [
+            58
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 111,
+      "episode_title": "Friends! Until Death Do Us Part",
+      "episode_type": "canon",
+      "sentence": "60 (Seiya finds Shaina fallen and attacks Poseidon, his Cloth destroyed; Shiryu and Hyoga come to help and are struck down; the Gold Saints held back at the Sanctuary by Dohko; the Sagittarius Cloth flies to the undersea sanctuary and clads Seiya), 61 (opening - Shun's Nebula Stream and Nebula Storm against Sorrento's Dead End Climax)",
+      "wait": "worded_entry",
+      "why": "60 (Seiya finds Shaina fallen and attacks Poseidon, his Cloth destroyed; Shiryu and Hyoga come to help and are struck down; the Gold Saints held back at the Sanctuary by Dohko; the Sagittarius Cloth flies to the undersea sanctuary and clads Seiya)",
+      "writer": "manual",
+      "start": 60,
+      "end": 61,
+      "notes": [],
+      "before": [
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "58 (Kiki arrives with the Libra Cloth and is attacked, Hyoga's Aurora Execution defeats Isaac, the Arctic pillar falls, Isaac's dying revelation that Sea Dragon is behind the war; Ikki is intercepted by Sea Dragon)",
+          "start": 58,
+          "end": 58
+        },
+        {
+          "episode": 110,
+          "episode_type": "canon",
+          "sentence": "58 (tail - the Galaxian Explosion and the removed helmet), 59 (Kanon of Gemini revealed, Ikki sent off by the Golden Triangle; Shaina finishes Thetis and is beaten by Poseidon; the Kanon/Sorrento exchange; Shun at the South Atlantic pillar, the Dead End Symphony cut off by Athena's song)",
+          "start": 58,
+          "end": 59
+        }
+      ],
+      "after": [
+        {
+          "episode": 112,
+          "episode_type": "canon",
+          "sentence": "61 (tail - Sorrento felled by the Nebula Storm, Kiki brings the Libra Cloth and the South Atlantic pillar falls; Ikki returns from the Golden Triangle and lands the Hoo Genma Ken), 62 (Kanon's Cape Sounion flashback: Saga's twin, the prison, the trident, Athena's urn, Poseidon freed and the plan to keep him asleep in Julian Solo). Ch 62's three Golden Arrow shots are held back to ep 113",
+          "start": 61,
+          "end": 61
+        },
+        {
+          "episode": 113,
+          "episode_type": "canon",
+          "sentence": "62 (the first two Golden Arrow shots - back into Seiya's chest, then into Shaina's back), 63 (Shiryu takes the third, the five Saints pour their cosmo into the arrow and it strikes Poseidon's brow; Ikki, Sorrento and Kiki fell the North Atlantic pillar; Poseidon fully awakens and the Aquarius Cloth reaches Hyoga), 64 (opening - Hyoga's Aurora Execution turned aside by the trident, Shiryu blocks it with a Libra shield and dons the Libra Cloth)",
+          "start": 62,
+          "end": 64
+        }
+      ],
+      "partners": [
+        {
+          "episode": 112,
+          "episode_type": "canon",
+          "sentence": "61 (tail - Sorrento felled by the Nebula Storm, Kiki brings the Libra Cloth and the South Atlantic pillar falls; Ikki returns from the Golden Triangle and lands the Hoo Genma Ken), 62 (Kanon's Cape Sounion flashback: Saga's twin, the prison, the trident, Athena's urn, Poseidon freed and the plan to keep him asleep in Julian Solo). Ch 62's three Golden Arrow shots are held back to ep 113",
+          "start": 61,
+          "end": 61,
+          "common": [
+            61
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 112,
+      "episode_title": "Two Souls! Mystery of Poseidon's Resurrection",
+      "episode_type": "canon",
+      "sentence": "61 (tail - Sorrento felled by the Nebula Storm, Kiki brings the Libra Cloth and the South Atlantic pillar falls; Ikki returns from the Golden Triangle and lands the Hoo Genma Ken), 62 (Kanon's Cape Sounion flashback: Saga's twin, the prison, the trident, Athena's urn, Poseidon freed and the plan to keep him asleep in Julian Solo). Ch 62's three Golden Arrow shots are held back to ep 113",
+      "wait": "worded_entry",
+      "why": "61 (tail - Sorrento felled by the Nebula Storm, Kiki brings the Libra Cloth and the South Atlantic pillar falls; Ikki returns from the Golden Triangle and lands the Hoo Genma Ken)",
+      "writer": "manual",
+      "start": 61,
+      "end": 61,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "62 (Kanon's Cape Sounion flashback: Saga's twin, the prison, the trident, Athena's urn, Poseidon freed and the plan to k",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 62 is ep 113's; END stays 61. [A47 migrated 2026-09-02]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "62",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): The anime unpicks ch 62's two interleaved threads: ep 112 takes the whole Kanon / Cape Sounion flashback, ep 113 takes the two Golden Arrow shots that the manga intercuts with it. Ep 112 therefore ends on Seiya merely raising the Sagittarius bow. | space migration −1 (phantom ch 30 removed, Sean 2026-08-25)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 110,
+          "episode_type": "canon",
+          "sentence": "58 (tail - the Galaxian Explosion and the removed helmet), 59 (Kanon of Gemini revealed, Ikki sent off by the Golden Triangle; Shaina finishes Thetis and is beaten by Poseidon; the Kanon/Sorrento exchange; Shun at the South Atlantic pillar, the Dead End Symphony cut off by Athena's song)",
+          "start": 58,
+          "end": 59
+        },
+        {
+          "episode": 111,
+          "episode_type": "canon",
+          "sentence": "60 (Seiya finds Shaina fallen and attacks Poseidon, his Cloth destroyed; Shiryu and Hyoga come to help and are struck down; the Gold Saints held back at the Sanctuary by Dohko; the Sagittarius Cloth flies to the undersea sanctuary and clads Seiya), 61 (opening - Shun's Nebula Stream and Nebula Storm against Sorrento's Dead End Climax)",
+          "start": 60,
+          "end": 61
+        }
+      ],
+      "after": [
+        {
+          "episode": 113,
+          "episode_type": "canon",
+          "sentence": "62 (the first two Golden Arrow shots - back into Seiya's chest, then into Shaina's back), 63 (Shiryu takes the third, the five Saints pour their cosmo into the arrow and it strikes Poseidon's brow; Ikki, Sorrento and Kiki fell the North Atlantic pillar; Poseidon fully awakens and the Aquarius Cloth reaches Hyoga), 64 (opening - Hyoga's Aurora Execution turned aside by the trident, Shiryu blocks it with a Libra shield and dons the Libra Cloth)",
+          "start": 62,
+          "end": 64
+        },
+        {
+          "episode": 114,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 66
+        }
+      ],
+      "partners": [
+        {
+          "episode": 111,
+          "episode_type": "canon",
+          "sentence": "60 (Seiya finds Shaina fallen and attacks Poseidon, his Cloth destroyed; Shiryu and Hyoga come to help and are struck down; the Gold Saints held back at the Sanctuary by Dohko; the Sagittarius Cloth flies to the undersea sanctuary and clads Seiya), 61 (opening - Shun's Nebula Stream and Nebula Storm against Sorrento's Dead End Climax)",
+          "start": 60,
+          "end": 61,
+          "common": [
+            61
+          ]
+        },
+        {
+          "episode": 113,
+          "episode_type": "canon",
+          "sentence": "62 (the first two Golden Arrow shots - back into Seiya's chest, then into Shaina's back), 63 (Shiryu takes the third, the five Saints pour their cosmo into the arrow and it strikes Poseidon's brow; Ikki, Sorrento and Kiki fell the North Atlantic pillar; Poseidon fully awakens and the Aquarius Cloth reaches Hyoga), 64 (opening - Hyoga's Aurora Execution turned aside by the trident, Shiryu blocks it with a Libra shield and dons the Libra Cloth)",
+          "start": 62,
+          "end": 64,
+          "common": [
+            62
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 113,
+      "episode_title": "Shoot Poseidon! The Golden Arrow",
+      "episode_type": "canon",
+      "sentence": "62 (the first two Golden Arrow shots - back into Seiya's chest, then into Shaina's back), 63 (Shiryu takes the third, the five Saints pour their cosmo into the arrow and it strikes Poseidon's brow; Ikki, Sorrento and Kiki fell the North Atlantic pillar; Poseidon fully awakens and the Aquarius Cloth reaches Hyoga), 64 (opening - Hyoga's Aurora Execution turned aside by the trident, Shiryu blocks it with a Libra shield and dons the Libra Cloth)",
+      "wait": "worded_entry",
+      "why": "62 (the first two Golden Arrow shots - back into Seiya's chest, then into Shaina's back)",
+      "writer": "manual",
+      "start": 62,
+      "end": 64,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "62",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): The anime unpicks ch 62's two interleaved threads: ep 112 takes the whole Kanon / Cape Sounion flashback, ep 113 takes the two Golden Arrow shots that the manga intercuts with it. Ep 112 therefore ends on Seiya merely raising the Sagittarius bow. | space migration −1 (phantom ch 30 removed, Sean 2026-08-25)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 111,
+          "episode_type": "canon",
+          "sentence": "60 (Seiya finds Shaina fallen and attacks Poseidon, his Cloth destroyed; Shiryu and Hyoga come to help and are struck down; the Gold Saints held back at the Sanctuary by Dohko; the Sagittarius Cloth flies to the undersea sanctuary and clads Seiya), 61 (opening - Shun's Nebula Stream and Nebula Storm against Sorrento's Dead End Climax)",
+          "start": 60,
+          "end": 61
+        },
+        {
+          "episode": 112,
+          "episode_type": "canon",
+          "sentence": "61 (tail - Sorrento felled by the Nebula Storm, Kiki brings the Libra Cloth and the South Atlantic pillar falls; Ikki returns from the Golden Triangle and lands the Hoo Genma Ken), 62 (Kanon's Cape Sounion flashback: Saga's twin, the prison, the trident, Athena's urn, Poseidon freed and the plan to keep him asleep in Julian Solo). Ch 62's three Golden Arrow shots are held back to ep 113",
+          "start": 61,
+          "end": 61
+        }
+      ],
+      "after": [
+        {
+          "episode": 114,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 66
+        }
+      ],
+      "partners": [
+        {
+          "episode": 112,
+          "episode_type": "canon",
+          "sentence": "61 (tail - Sorrento felled by the Nebula Storm, Kiki brings the Libra Cloth and the South Atlantic pillar falls; Ikki returns from the Golden Triangle and lands the Hoo Genma Ken), 62 (Kanon's Cape Sounion flashback: Saga's twin, the prison, the trident, Athena's urn, Poseidon freed and the plan to keep him asleep in Julian Solo). Ch 62's three Golden Arrow shots are held back to ep 113",
+          "start": 61,
+          "end": 61,
+          "common": [
+            62
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

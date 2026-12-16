@@ -1,0 +1,110 @@
+ajin-demi-human, episode 15 (ajin-demi-human.json): 25 (+ Sakurai's airliner assassination: ch 23's off-page kill dramatised with ch 19-20's hijack material)
+  question: Which chapters besides 25 does ep 15 adapt: does 'ch 23's off-page kill' and 'ch 19-20's hijack material' make rows for 23, 19 and 20, and with what extent?
+  remark: The sentence names 25 plus material from chapters outside stored START-END 25-25 without saying how much; guessing would be a plausible row.
+blood-blockade-battlefront, episode 12 (blood-blockade-battlefront.json): S1 out of order: 1 (+2-3 elem.), 4, 5, 6, 8, 11, 9, 12, 13, 14; 11-12 anime-original
+  question: Which chapters does ep 12 adapt? The sentence lists 1 (+2-3 elem.) and 4-14 out of order yet also says "11-12 anime-original", and stored START 1 to END 14 does not say which of 11-12 it covers or how "+2-3 elem." is counted.
+  remark: Contradiction inside the sentence: 11 and 12 are listed as chapters and called anime-original.
+btooom, episode 12 (btooom.json): 47 (closing pages ~86-98, relocated), 48 (from ~p 118), 49, 50 (complete, to its last page)
+  question: What are the exact pages of ch 47's closing pages and the exact first page of ch 48's part? The sentence gives only approximate pages (~86-98, ~p 118).
+cells-at-work-code-black, episode 1 (cells-at-work-code-black.json): 出張版 (the unnumbered prequel extra), 1
+  question: How is the unnumbered 出張版 extra recorded as a row, since it has no chapter number? Ch 1 is plain.
+  remark: uncountable: the shape has no row for an unnumbered extra.
+cells-at-work-code-black, episode 2 (cells-at-work-code-black.json): 2 (+ 出張版後編 per the fandom)
+  question: How is the unnumbered 出張版後編 recorded as a row, and is 'per the fandom' enough to count it? Ch 2 is plain.
+  remark: uncountable: the shape has no row for an unnumbered extra.
+fist-of-the-blue-sky-regenesis, episode 9 (fist-of-the-blue-sky-regenesis.json): ≈254 (vol 22 — Yasaka before Fei Yan's grave, Erika's mercy and the magatama's history; the episode's other half, Guise's burn marks and the Nahash, is anime-original)
+  question: Which chapter or volume does ep 9 adapt? The sentence gives only an approximate '≈254' (vol 22), no span, and its stored START and END are 254 to 254.
+  remark: Approximate chapter number.
+fist-of-the-north-star, episode 29 (fist-of-the-north-star.part-1.json): 36 (cont.; includes the Gojiba fight, which the manga plays BEFORE ep 28's Ken/Rei duel) - 38
+  question: Does ep 29 include chapter 37 between 36 (cont.) and 38? The sentence is a dash span with parenthetical words and does not write 37 out.
+  remark: Check: the sentence does not name chapter 37; a row holds only a chapter its words name. Ch 36 is also in ep 28.
+fist-of-the-north-star, episode 124 (fist-of-the-north-star.part-2.json): 163 (cont., pp 13-19 — the Ken/Asura clash, compressed) - 165
+  question: Does the span 163 - 165 include chapter 164 (the sentence writes only 163 and 165)?
+  remark: The check refuses a row for 164: the sentence does not name it. 163 is pp 13-19, compressed.
+fist-of-the-north-star, episode 150 (fist-of-the-north-star.part-2.json): 205 (cont.: the fall into the depths, the Ryuma-Ouen gas and the Hokuto Gyakushiso — pages the manga plays BEFORE Zebra's death, which ep 149 pulled forward) - 207
+  question: Does the span 205 - 207 include chapter 206 (the sentence writes only 205 and 207)?
+  remark: The check refuses a row for 206: the sentence does not name it. 205 is cont. (split with ep 149 which pulled Zebra death forward).
+gantz, episode 6 (gantz.json): 25 (tail) + 26; intro scenes grafted forward from chs 27/29 (Kato's brother, Tetsuo, Ryota+grandmother)
+  question: Which chapters does the episode touch: 25 (tail), 26, and the grafted intro scenes from 'chs 27/29' (which scene from which chapter, and how many pages)?
+  remark: The check would not accept rows for chs 27 and 29 (the sentence writes them as 'chs 27/29'): the sentence does not name chapter 27; the sentence does not name chapter 29.
+gantz, episode 21 (gantz.json): 80 (all but its opening page or two — ch 80 split with ep 20) - 90, heavily compressed: eleven chapters in one episode; ch 90 is carried to its final page (Kurono alone in the Gantz room, 8 pts / 46 total, then leaving)
+  question: Chapters 80 to 90 are one episode ('80 ... - 90, heavily compressed: eleven chapters'); which chapters does it carry and in what extent each, given ch 80 is all but its opening page or two and ch 90 is carried to its final page?
+  remark: The check would not accept rows for chs 81-89 (the span is written with ' - ' and names no chapter between 80 and 90) and wants 8 and 46 ('8 pts / 46 total') as left_out; the sentence itself reads 80 (all but opening) to 90.
+golden-kamuy, episode 12 (golden-kamuy.json): 55-62 rearranged (56-59 → OVA 1; 63-69 → OVA 3)
+  question: Does ep 12 adapt any of chapter 56, as the stored note says ('+partial 56'), when the sentence sends 56-59 to OVA 1, and are 55 and 60-62 shown whole or only partly ('rearranged')?
+  remark: Sentence: 55-62 rearranged, 56-59 to OVA 1, 63-69 to OVA 3; note says '55-62 (+partial 56)'. They disagree on 56.
+golden-kamuy, episode 24 (golden-kamuy.json): ~135-139 (through 138 'Loss' + 139 as cliffhanger)
+  question: What chapters does ep 24 adapt? The sentence gives an approximate span (~135-139, 'through 138 Loss + 139 as cliffhanger'); is 139 shown in full or as a closing cliffhanger scrap, and does it start at 135?
+heavens-lost-property, episode 12 (heavens-lost-property.json): 14 (+capture-arc setup from 13/15; double-date segment possibly ch 20 'Date')
+  question: Which chapters give the capture-arc setup (13, 15 or both), and how much of each? Is ch 20 'Date' in the episode at all?
+  remark: The sentence writes 13/15 as alternatives and ch 20 only as 'possibly'; 14 alone is whole.
+inuyasha, episode 168 (inuyasha.json): 361-362, 392, 411, 378, 359-361, 367-373, 375, 417 (p.5)
+  question: Chapter 361 is written twice ('361-362' and '359-361') with no word to tell the two apart: is it shown twice (two stretches, which pages) or is one a slip for 360?
+kamisama-kiss, episode 10 (kamisama-kiss.json): 25, 50 (goukon merges ch 50's group date - Kohiruimaki, Tanaka, Sato, Yamada, Tomoe's jealous kick, snake-Mizuki scare - with ch 25's beats, restaged at Christmas; flashback half grafts ~chs 96-101 past-arc material)
+  question: The sentence says the flashback half 'grafts ~chs 96-101 past-arc material': which chapters or pages of 96-101 does ep 10 show? Also how much of ch 25 and of ch 50 is shown.
+  remark: Approximate span ('~chs 96-101'), so no rows; ep 29 '96-101 (vol 17)' lists the same chapters.
+kamisama-kiss, episode 13 (kamisama-kiss.json): 1-30 (vols 1-5) reordered; finale = 26-30
+  question: '1-30 (vols 1-5) reordered' has no chapter list: which chapters does this mixed episode show and in what extent (the other S1 episodes already take 1-12 and 14-30 in part)?
+  remark: Uncountable entry: a span that overlaps most other episodes' lists, 'reordered', no way to tell what it adds.
+naruto-shippuden, episode 134 (naruto-shippuden.part-1.json): 383, 371, 380, 366-367 (fragments re-interleaved: Pain honours the fallen Jiraiya and Zetsu emerges (383), Tobi on Sasuke shedding the snake's skin (371), the crow-clone Itachi and the summons to the Uchiha hideout (380 'Faces...!!'), re-cover/expansion of the Naruto-clone ambush, the Tobi roadblock and Kisame at the hideout gate (366-367))
+  question: Does 'fragments re-interleaved' size each of 383, 371, 380 and 366-367 as a part, and is 366-367 a re-showing of ep 126 (365-367)? The first item 383 is bare and the parenthesis sits on the last item.
+  remark: Items sit outside START 383-383 (371, 380, 366-367); the extent of each depends on how the parenthesis attaches.
+naruto-shippuden, episode 206 (naruto-shippuden.part-2.json): 468-470
+  question: The sentence is "468-470" but the stored START and END are 470 to 470, with no word to explain it (ep 204 grafts 470 forward from here). Which chapters does ep 206 adapt: 468, 469 and 470, or only 470?
+  remark: Sentence contradicts stored START/END with no explaining word.
+naruto-shippuden, episode 455 (naruto-shippuden.part-2.json): 678 (Infinite-Tsukuyomi frame cutback only: Team 7 waiting under Susanoo, Sasuke pondering Itachi's memories) + Itachi Shinden novel (the massacre night: Shisui's eye, the coup, Tobi's help)
+  question: The sentence gives 678 as a frame cutback only plus Itachi Shinden novel material, but names no novel volume. Which volume (or part) of the Itachi Shinden novel does ep 455 adapt?
+  remark: A novel row is counted in volumes and the sentence names none; 678 (frame cutback only) would be a few_pages row.
+project-arms, episode 48 (project-arms.json): ~178-185, 191-192 (186-190 relocated to ep 44)
+  question: What are the exact chapters of the approximate span ~178-185 that ep 48 adapts? (191-192 are plain; 186-190 are relocated to ep 44.)
+ranking-of-kings, episode 2 (ranking-of-kings.json): ~6-13 (Kage backstory 11-13; deathbed ch 8 rearranged)
+  question: What exact chapters between about 6 and 13 does ep 2 adapt, and where does ch 8 sit? The span is approximate (~).
+ranking-of-kings, episode 11 (ranking-of-kings.json): ~63-68
+  question: What exact chapters between about 63 and 68 does ep 11 adapt? The span is approximate (~).
+ranking-of-kings, episode 18 (ranking-of-kings.json): ~106-117
+  question: What exact chapters between about 106 and 117 does ep 18 adapt? The span is approximate (~).
+ranking-of-kings, episode 20 (ranking-of-kings.json): ~131-143
+  question: What exact chapters between about 131 and 143 does ep 20 adapt? The span is approximate (~).
+ranking-of-kings, episode 23 (ranking-of-kings.json): ~150-155
+  question: What exact chapters between about 150 and 155 does ep 23 adapt? The span is approximate (~).
+rurouni-kenshin, episode 43 (rurouni-kenshin.json): 95 (flashback, cold open), 94-96
+  question: Ch 95 is written twice: '95 (flashback, cold open)' and inside '94-96'. Is the rest of ch 95 adapted in this episode after its cold-open flashback, or is the cold open all of 95's share?
+sket-dance, episode 18 (sket-dance.json): 54; vol-3 omake
+  question: Which volume-3 omake is meant, and does it count as a row? The check does not read "vol-3" as a volume word, so no volume row can be held to the sentence.
+  remark: Check: the sentence writes no volume 3 after a volume word (vol, vol., vols, volume, volumes, v). Ch 54 itself is bare and whole.
+sket-dance, episode 21 (sket-dance.json): 39; vol-5 special 'Resort Dance'
+  question: Which volume-5 special 'Resort Dance' is meant, and does it count as a row? The check does not read "vol-5" as a volume word, so no volume row can be held to the sentence.
+  remark: Check: the sentence writes no volume 5 after a volume word (vol, vol., vols, volume, volumes, v). Ch 39 itself is bare and whole; stored note: 39 rearranged after 66.
+sket-dance, episode 40 (sket-dance.json): 74; Biscuit Dance omake
+  question: Which volume holds the "Biscuit Dance" omake? The sentence names it without a chapter or a volume number, so no row can be written for it (ch 74 itself is bare and whole).
+the-prince-of-tennis-national-tournament, episode 1 (the-prince-of-tennis-national-tournament.json): 248-253; 249 (sliver)
+  question: Does 249 appear once (as a sliver of it) or twice (whole in the span and again as a sliver)? The sentence writes 249 twice.
+to-love-ru-darkness, episode 8 (to-love-ru-darkness.json): 12, First Love (vol 3 bonus chapter)
+  question: Which chapter number does the vol 3 bonus chapter "First Love" take, and is it a whole chapter in this episode? The sentence names it only by title, so it cannot be a row.
+  remark: Ch 12 alone reads as whole; the bonus chapter has no number in the sentence.
+to-love-ru-darkness, episode 12 (to-love-ru-darkness.json): Room (vol 4 bonus chapter), 17
+  question: Which chapter number does the vol 4 bonus chapter "Room" take, and how much of it does the episode use? The sentence names it only by title.
+  remark: Ch 17 alone reads as whole; the bonus chapter has no number in the sentence.
+to-love-ru-darkness, episode 17 (to-love-ru-darkness.json): Adhesion Panic (vol 12 bonus chapter), 25
+  question: Which chapter number does the vol 12 bonus chapter "Adhesion Panic" take, and how much of it does the episode use? The sentence names it only by title.
+  remark: Ch 25 alone reads as whole; the bonus chapter has no number in the sentence.
+to-love-ru-darkness, episode 18 (to-love-ru-darkness.json): 29, Bath (vol 12 bonus chapter)
+  question: Which chapter number does the vol 12 bonus chapter "Bath" take, and how much of it does the episode use? The sentence names it only by title.
+  remark: Ch 29 alone reads as whole; the bonus chapter has no number in the sentence.
+to-love-ru, episode 44 (to-love-ru.json): 119+122 (merged opening); 159-162
+  question: Does "merged opening" mean 119 and 122 are each only an opening scrap, or that the episode opens on the merged chapters whole? 119 and 122 are also outside stored START 159 to END 162.
+tokyo-mew-mew, episode 25 (tokyo-mew-mew.json): 14 (the cocoon planting relocated from ch 12-13 — see annotations)
+  question: Is the whole of ch 14 adapted here, with the cocoon-planting scene from ch 12-13 added as a moved scene, or is only part of ch 14 here? The sentence names ch 14 only, with a relocated scene whose chapter it does not settle.
+  remark: Stored START and END are 14 to 14; the sentence gives no extent for ch 14 and no pages for the 12-13 scene.
+tokyo-revengers, episode 6 (tokyo-revengers.json): Extra: Zero, 13-14
+  question: "Extra: Zero" is a bonus chapter outside the main numbering: which chapter number or volume does it take, and is it whole in this episode? The sentence gives no number for it.
+  remark: 13-14 alone read as whole, stored 13-14.
+trigun, episode 8 (trigun.json): 6 (closing pages) - 9
+  question: Does ep 8 adapt 7 and 8 whole between the closing pages of 6 and 9 (stored START-END 7-9)? The sentence '6 (closing pages) - 9' names only 6 and 9.
+  remark: Check refused rows 7 and 8: 'the sentence does not name chapter 7'. Reading would be 6 few_pages, 7-9 whole.
+world-trigger, episode 73 (world-trigger.json): 121, 121, 123-124
+  question: Ep 73 writes 121 twice ('121, 121, 123-124') with no word to tell the two apart: are they two stretches of ch 121 (which pages) or a repeat?
+  remark: Notes say ep 73 pulled forward ch 121 p.15-19, all of 122, 123 p.1-8/12-13/17-19 and 124 p.1-2/6-18; the sentence itself names no pages and no 122.
+x, episode 19 (x.json): 51-53 (volume 13's back half, the Yamanote Line block; Karen's flashback = bonus 53.5; Nataku's cloning reveal grafted from vol 12)
+  question: Which vol-12 chapter holds Nataku's cloning reveal grafted into ep 19, and is 51-53 whole or only volume 13's back half?
+  remark: The sentence grafts a scene from vol 12 without naming a chapter, so a row cannot be written.

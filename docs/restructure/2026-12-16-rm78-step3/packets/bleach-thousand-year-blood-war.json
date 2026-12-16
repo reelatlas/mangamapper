@@ -1,0 +1,756 @@
+{
+  "series_id": "bleach-thousand-year-blood-war",
+  "title": "BLEACH: Thousand-Year Blood War",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 27,
+      "episode_title": "A",
+      "episode_type": "canon",
+      "sentence": "608 (pp.14-17 overlap), 609-611 + Kubo-original Royal Guard material",
+      "wait": "worded_entry",
+      "why": "608 (pp.14-17 overlap)",
+      "writer": "manual",
+      "start": 610,
+      "end": 611,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "608-611",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): Royal Guard vs Schutzstaffel largely Kubo-original around brief manga material"
+        }
+      ],
+      "before": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 542
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 609
+        }
+      ],
+      "after": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "617 (pp.8-9), 618-620 + 625 p.17",
+          "start": 617,
+          "end": 620
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "612-614 flashback pages + 621-624",
+          "start": 621,
+          "end": 624
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 30,
+      "episode_title": "THE BETRAYER",
+      "episode_type": "canon",
+      "sentence": "617 (pp.8-9), 618-620 + 625 p.17",
+      "wait": "worded_entry",
+      "why": "617 (pp.8-9)",
+      "writer": "manual",
+      "start": 617,
+      "end": 620,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "620",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): ~12 min original Uryu-vs-Ichigo footage"
+        }
+      ],
+      "before": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 609
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "608 (pp.14-17 overlap), 609-611 + Kubo-original Royal Guard material",
+          "start": 610,
+          "end": 611
+        }
+      ],
+      "after": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "612-614 flashback pages + 621-624",
+          "start": 621,
+          "end": 624
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "625-628 + fragments",
+          "start": 625,
+          "end": 628
+        }
+      ],
+      "partners": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "625-628 + fragments",
+          "start": 625,
+          "end": 628,
+          "common": [
+            625
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 31,
+      "episode_title": "AGAINST THE JUDGEMENT",
+      "episode_type": "canon",
+      "sentence": "612-614 flashback pages + 621-624",
+      "wait": "uncountable_entry",
+      "why": "612-614 flashback pages + 621-624 (no chapter span)",
+      "writer": "manual",
+      "start": 621,
+      "end": 624,
+      "notes": [],
+      "before": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "608 (pp.14-17 overlap), 609-611 + Kubo-original Royal Guard material",
+          "start": 610,
+          "end": 611
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "617 (pp.8-9), 618-620 + 625 p.17",
+          "start": 617,
+          "end": 620
+        }
+      ],
+      "after": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "625-628 + fragments",
+          "start": 625,
+          "end": 628
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "629 (pp.4-17), 630 (pp.1-5), 635 (pp.6-12)",
+          "start": 629,
+          "end": 635
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 32,
+      "episode_title": "THE HOLY NEWBORN",
+      "episode_type": "canon",
+      "sentence": "625-628 + fragments",
+      "wait": "uncountable_entry",
+      "why": "625-628 + fragments (no chapter span)",
+      "writer": "manual",
+      "start": 625,
+      "end": 628,
+      "notes": [],
+      "before": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "617 (pp.8-9), 618-620 + 625 p.17",
+          "start": 617,
+          "end": 620
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "612-614 flashback pages + 621-624",
+          "start": 621,
+          "end": 624
+        }
+      ],
+      "after": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "629 (pp.4-17), 630 (pp.1-5), 635 (pp.6-12)",
+          "start": 629,
+          "end": 635
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "635 (pp.13-17), 636-639",
+          "start": 635,
+          "end": 639
+        }
+      ],
+      "partners": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "617 (pp.8-9), 618-620 + 625 p.17",
+          "start": 617,
+          "end": 620,
+          "common": [
+            625
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 33,
+      "episode_title": "GATE OF THE SUN",
+      "episode_type": "canon",
+      "sentence": "629 (pp.4-17), 630 (pp.1-5), 635 (pp.6-12)",
+      "wait": "worded_entry",
+      "why": "629 (pp.4-17)",
+      "writer": "manual",
+      "start": 629,
+      "end": 635,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "630-654",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Page-precise interleave (refines the stored block description): ep33 = 629 pp.4-17 + 630 pp.1-5 + 635 pp.6-12 (+anime-original Renji/Uryu); ep34 = 635 pp.13-17 + 636-639 (+640 p.4 single-page fragment); ep35 = 644 pp.10-17 + 645-646 + 647 pp.1-7,14-17 + 648 pp.4-17 + 649 pp.1-15; ep36 = 630 pp.6-9 + 640-643 + 644 pp.1-9; ep37 = 649 pp.15-17 + 650-653 + 654 pp.1-5; ep38 = 630 pp.10-17 + 631-634. Corrections to the stored gloss: the 644 tail airs in ep35 BEFORE ep36's 640-644a block, and '630a' is itself spli"
+        }
+      ],
+      "before": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "612-614 flashback pages + 621-624",
+          "start": 621,
+          "end": 624
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "625-628 + fragments",
+          "start": 625,
+          "end": 628
+        }
+      ],
+      "after": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "635 (pp.13-17), 636-639",
+          "start": 635,
+          "end": 639
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "644 (pp.10-17), 645-646, 647 (pp.1-7, 14-17), 648 (pp.4-17), 649 (pp.1-15)",
+          "start": 644,
+          "end": 649
+        }
+      ],
+      "partners": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "635 (pp.13-17), 636-639",
+          "start": 635,
+          "end": 639,
+          "common": [
+            635
+          ]
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "630 (pp.6-9), 640-643, 644 (pp.1-9)",
+          "start": 640,
+          "end": 644,
+          "common": [
+            630
+          ]
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "630 (pp.10-17), 631-634",
+          "start": 630,
+          "end": 634,
+          "common": [
+            630
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 34,
+      "episode_title": "BABY, HOLD YOUR HAND",
+      "episode_type": "canon",
+      "sentence": "635 (pp.13-17), 636-639",
+      "wait": "worded_entry",
+      "why": "635 (pp.13-17)",
+      "writer": "manual",
+      "start": 635,
+      "end": 639,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "630-654",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Page-precise interleave (refines the stored block description): ep33 = 629 pp.4-17 + 630 pp.1-5 + 635 pp.6-12 (+anime-original Renji/Uryu); ep34 = 635 pp.13-17 + 636-639 (+640 p.4 single-page fragment); ep35 = 644 pp.10-17 + 645-646 + 647 pp.1-7,14-17 + 648 pp.4-17 + 649 pp.1-15; ep36 = 630 pp.6-9 + 640-643 + 644 pp.1-9; ep37 = 649 pp.15-17 + 650-653 + 654 pp.1-5; ep38 = 630 pp.10-17 + 631-634. Corrections to the stored gloss: the 644 tail airs in ep35 BEFORE ep36's 640-644a block, and '630a' is itself spli"
+        }
+      ],
+      "before": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "625-628 + fragments",
+          "start": 625,
+          "end": 628
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "629 (pp.4-17), 630 (pp.1-5), 635 (pp.6-12)",
+          "start": 629,
+          "end": 635
+        }
+      ],
+      "after": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "644 (pp.10-17), 645-646, 647 (pp.1-7, 14-17), 648 (pp.4-17), 649 (pp.1-15)",
+          "start": 644,
+          "end": 649
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "630 (pp.6-9), 640-643, 644 (pp.1-9)",
+          "start": 640,
+          "end": 644
+        }
+      ],
+      "partners": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "629 (pp.4-17), 630 (pp.1-5), 635 (pp.6-12)",
+          "start": 629,
+          "end": 635,
+          "common": [
+            635
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 35,
+      "episode_title": "DON'T CHASE A SHADOW",
+      "episode_type": "canon",
+      "sentence": "644 (pp.10-17), 645-646, 647 (pp.1-7, 14-17), 648 (pp.4-17), 649 (pp.1-15)",
+      "wait": "worded_entry",
+      "why": "644 (pp.10-17)",
+      "writer": "manual",
+      "start": 644,
+      "end": 649,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "630-654",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Page-precise interleave (refines the stored block description): ep33 = 629 pp.4-17 + 630 pp.1-5 + 635 pp.6-12 (+anime-original Renji/Uryu); ep34 = 635 pp.13-17 + 636-639 (+640 p.4 single-page fragment); ep35 = 644 pp.10-17 + 645-646 + 647 pp.1-7,14-17 + 648 pp.4-17 + 649 pp.1-15; ep36 = 630 pp.6-9 + 640-643 + 644 pp.1-9; ep37 = 649 pp.15-17 + 650-653 + 654 pp.1-5; ep38 = 630 pp.10-17 + 631-634. Corrections to the stored gloss: the 644 tail airs in ep35 BEFORE ep36's 640-644a block, and '630a' is itself spli"
+        }
+      ],
+      "before": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "629 (pp.4-17), 630 (pp.1-5), 635 (pp.6-12)",
+          "start": 629,
+          "end": 635
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "635 (pp.13-17), 636-639",
+          "start": 635,
+          "end": 639
+        }
+      ],
+      "after": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "630 (pp.6-9), 640-643, 644 (pp.1-9)",
+          "start": 640,
+          "end": 644
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "649 (pp.15-17), 650-654 (pp.1-5)",
+          "start": 649,
+          "end": 654
+        }
+      ],
+      "partners": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "630 (pp.6-9), 640-643, 644 (pp.1-9)",
+          "start": 640,
+          "end": 644,
+          "common": [
+            644
+          ]
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "649 (pp.15-17), 650-654 (pp.1-5)",
+          "start": 649,
+          "end": 654,
+          "common": [
+            649
+          ]
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "647 (pp.7-14), 654 (pp.16-17), 655, 656 (pp.2-17), 657, 658 (pp.1-8), 659 (pp.10-12, 14-17)",
+          "start": 655,
+          "end": 659,
+          "common": [
+            647
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 36,
+      "episode_title": "BABY, HOLD YOUR HAND 2 [NEVER ENDING MY DREAM]",
+      "episode_type": "canon",
+      "sentence": "630 (pp.6-9), 640-643, 644 (pp.1-9)",
+      "wait": "worded_entry",
+      "why": "630 (pp.6-9)",
+      "writer": "manual",
+      "start": 640,
+      "end": 644,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "630-654",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Page-precise interleave (refines the stored block description): ep33 = 629 pp.4-17 + 630 pp.1-5 + 635 pp.6-12 (+anime-original Renji/Uryu); ep34 = 635 pp.13-17 + 636-639 (+640 p.4 single-page fragment); ep35 = 644 pp.10-17 + 645-646 + 647 pp.1-7,14-17 + 648 pp.4-17 + 649 pp.1-15; ep36 = 630 pp.6-9 + 640-643 + 644 pp.1-9; ep37 = 649 pp.15-17 + 650-653 + 654 pp.1-5; ep38 = 630 pp.10-17 + 631-634. Corrections to the stored gloss: the 644 tail airs in ep35 BEFORE ep36's 640-644a block, and '630a' is itself spli"
+        }
+      ],
+      "before": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "635 (pp.13-17), 636-639",
+          "start": 635,
+          "end": 639
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "644 (pp.10-17), 645-646, 647 (pp.1-7, 14-17), 648 (pp.4-17), 649 (pp.1-15)",
+          "start": 644,
+          "end": 649
+        }
+      ],
+      "after": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "649 (pp.15-17), 650-654 (pp.1-5)",
+          "start": 649,
+          "end": 654
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "630 (pp.10-17), 631-634",
+          "start": 630,
+          "end": 634
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "644 (pp.10-17), 645-646, 647 (pp.1-7, 14-17), 648 (pp.4-17), 649 (pp.1-15)",
+          "start": 644,
+          "end": 649,
+          "common": [
+            644
+          ]
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "630 (pp.10-17), 631-634",
+          "start": 630,
+          "end": 634,
+          "common": [
+            630
+          ]
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "629 (pp.4-17), 630 (pp.1-5), 635 (pp.6-12)",
+          "start": 629,
+          "end": 635,
+          "common": [
+            630
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 37,
+      "episode_title": "SHADOWS GONE",
+      "episode_type": "canon",
+      "sentence": "649 (pp.15-17), 650-654 (pp.1-5)",
+      "wait": "worded_entry",
+      "why": "649 (pp.15-17)",
+      "writer": "manual",
+      "start": 649,
+      "end": 654,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "630-654",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Page-precise interleave (refines the stored block description): ep33 = 629 pp.4-17 + 630 pp.1-5 + 635 pp.6-12 (+anime-original Renji/Uryu); ep34 = 635 pp.13-17 + 636-639 (+640 p.4 single-page fragment); ep35 = 644 pp.10-17 + 645-646 + 647 pp.1-7,14-17 + 648 pp.4-17 + 649 pp.1-15; ep36 = 630 pp.6-9 + 640-643 + 644 pp.1-9; ep37 = 649 pp.15-17 + 650-653 + 654 pp.1-5; ep38 = 630 pp.10-17 + 631-634. Corrections to the stored gloss: the 644 tail airs in ep35 BEFORE ep36's 640-644a block, and '630a' is itself spli"
+        }
+      ],
+      "before": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "644 (pp.10-17), 645-646, 647 (pp.1-7, 14-17), 648 (pp.4-17), 649 (pp.1-15)",
+          "start": 644,
+          "end": 649
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "630 (pp.6-9), 640-643, 644 (pp.1-9)",
+          "start": 640,
+          "end": 644
+        }
+      ],
+      "after": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "630 (pp.10-17), 631-634",
+          "start": 630,
+          "end": 634
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "647 (pp.7-14), 654 (pp.16-17), 655, 656 (pp.2-17), 657, 658 (pp.1-8), 659 (pp.10-12, 14-17)",
+          "start": 655,
+          "end": 659
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "644 (pp.10-17), 645-646, 647 (pp.1-7, 14-17), 648 (pp.4-17), 649 (pp.1-15)",
+          "start": 644,
+          "end": 649,
+          "common": [
+            649
+          ]
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "647 (pp.7-14), 654 (pp.16-17), 655, 656 (pp.2-17), 657, 658 (pp.1-8), 659 (pp.10-12, 14-17)",
+          "start": 655,
+          "end": 659,
+          "common": [
+            654
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 38,
+      "episode_title": "FRIEND",
+      "episode_type": "canon",
+      "sentence": "630 (pp.10-17), 631-634",
+      "wait": "worded_entry",
+      "why": "630 (pp.10-17)",
+      "writer": "manual",
+      "start": 630,
+      "end": 634,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "630-654",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Page-precise interleave (refines the stored block description): ep33 = 629 pp.4-17 + 630 pp.1-5 + 635 pp.6-12 (+anime-original Renji/Uryu); ep34 = 635 pp.13-17 + 636-639 (+640 p.4 single-page fragment); ep35 = 644 pp.10-17 + 645-646 + 647 pp.1-7,14-17 + 648 pp.4-17 + 649 pp.1-15; ep36 = 630 pp.6-9 + 640-643 + 644 pp.1-9; ep37 = 649 pp.15-17 + 650-653 + 654 pp.1-5; ep38 = 630 pp.10-17 + 631-634. Corrections to the stored gloss: the 644 tail airs in ep35 BEFORE ep36's 640-644a block, and '630a' is itself spli"
+        }
+      ],
+      "before": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "630 (pp.6-9), 640-643, 644 (pp.1-9)",
+          "start": 640,
+          "end": 644
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "649 (pp.15-17), 650-654 (pp.1-5)",
+          "start": 649,
+          "end": 654
+        }
+      ],
+      "after": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "647 (pp.7-14), 654 (pp.16-17), 655, 656 (pp.2-17), 657, 658 (pp.1-8), 659 (pp.10-12, 14-17)",
+          "start": 655,
+          "end": 659
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 661
+        }
+      ],
+      "partners": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "630 (pp.6-9), 640-643, 644 (pp.1-9)",
+          "start": 640,
+          "end": 644,
+          "common": [
+            630
+          ]
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "629 (pp.4-17), 630 (pp.1-5), 635 (pp.6-12)",
+          "start": 629,
+          "end": 635,
+          "common": [
+            630
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 39,
+      "episode_title": "THE VISIBLE ANSWER",
+      "episode_type": "canon",
+      "sentence": "647 (pp.7-14), 654 (pp.16-17), 655, 656 (pp.2-17), 657, 658 (pp.1-8), 659 (pp.10-12, 14-17)",
+      "wait": "worded_entry",
+      "why": "647 (pp.7-14)",
+      "writer": "manual",
+      "start": 655,
+      "end": 659,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "655-659",
+          "note": "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): Refines the stored batch-11 gloss (titled after 660 but stops at 659; 660-661 open ep40 — confirmed): ep39 also carries the zone-closing fragments 647 pp.7-14 (completing ep35's deferral) and 654 pp.16-17 (ep37's cliffhanger tail; 654 pp.6-15 never animated), plus a 1-page 615 flashback sliver (Mimihagi recall — sliver, not a chapter credit). Page-partial coverage inside the block: 656 pp.2-17, 658 pp.1-8, 659 pp.10-12 & 14-17; the remainders air in ep40. Second half of the Gerard material is heavily rearrang"
+        }
+      ],
+      "before": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "649 (pp.15-17), 650-654 (pp.1-5)",
+          "start": 649,
+          "end": 654
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "630 (pp.10-17), 631-634",
+          "start": 630,
+          "end": 634
+        }
+      ],
+      "after": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 661
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 686
+        }
+      ],
+      "partners": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "649 (pp.15-17), 650-654 (pp.1-5)",
+          "start": 649,
+          "end": 654,
+          "common": [
+            654
+          ]
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "644 (pp.10-17), 645-646, 647 (pp.1-7, 14-17), 648 (pp.4-17), 649 (pp.1-15)",
+          "start": 644,
+          "end": 649,
+          "common": [
+            647
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

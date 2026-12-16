@@ -1,0 +1,1887 @@
+{
+ "series_id": "dragon-ball-z-kai",
+ "lists": [
+  {
+   "episode": 116,
+   "sentence": "449 (p.6-end), 450, 451 (p.1-10)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 449,
+     "extent": "partially_adapted",
+     "pages_from": 6,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "449 (p.6-end)"
+    },
+    {
+     "chapter": 450,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "450"
+    },
+    {
+     "chapter": 451,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 10,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "451 (p.1-10)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "449 lies just outside stored START-END 450-451: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 117,
+   "sentence": "451 (p.10-end), 452 (p.4-end), 453 (p.1-6)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 451,
+     "extent": "partially_adapted",
+     "pages_from": 10,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "451 (p.10-end)"
+    },
+    {
+     "chapter": 452,
+     "extent": "partially_adapted",
+     "pages_from": 4,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "452 (p.4-end)"
+    },
+    {
+     "chapter": 453,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 6,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "453 (p.1-6)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "451 lies just outside stored START-END 452-453: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 118,
+   "sentence": "453 (p.6-end), 454 (p.1-2)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 453,
+     "extent": "partially_adapted",
+     "pages_from": 6,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "453 (p.6-end)"
+    },
+    {
+     "chapter": 454,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 2,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "454 (p.1-2)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "454 lies just outside stored START-END 453-453: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 119,
+   "sentence": "452 (p.1-3), 454 (p.3-end), 455 (p.1-5)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 452,
+     "extent": "moved_scene",
+     "pages_from": 1,
+     "pages_to": 3,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "452 (p.1-3)"
+    },
+    {
+     "chapter": 454,
+     "extent": "partially_adapted",
+     "pages_from": 3,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "454 (p.3-end)"
+    },
+    {
+     "chapter": 455,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 5,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "455 (p.1-5)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "452 lies outside stored START-END 454-454, not adjacent: moved scene (see notes); 455 lies just outside stored START-END 454-454: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 120,
+   "sentence": "455 (p.6-7,10,8-end), 456 (p.1-8)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 455,
+     "extent": "partially_adapted",
+     "pages_from": 6,
+     "pages_to": 7,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "455 (p.6-7,10,8-end)"
+    },
+    {
+     "chapter": 455,
+     "extent": "partially_adapted",
+     "pages_from": 10,
+     "pages_to": 10,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "455 (p.6-7,10,8-end)"
+    },
+    {
+     "chapter": 455,
+     "extent": "partially_adapted",
+     "pages_from": 8,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "455 (p.6-7,10,8-end)"
+    },
+    {
+     "chapter": 456,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 8,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "456 (p.1-8)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "page order reshuffled within the chapter, per the notes; rows in the order written"
+  },
+  {
+   "episode": 121,
+   "sentence": "456 (p.9-end), 457, 458 (p.1-5,8-9)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 456,
+     "extent": "partially_adapted",
+     "pages_from": 9,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "456 (p.9-end)"
+    },
+    {
+     "chapter": 457,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "457"
+    },
+    {
+     "chapter": 458,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 5,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "458 (p.1-5,8-9)"
+    },
+    {
+     "chapter": 458,
+     "extent": "partially_adapted",
+     "pages_from": 8,
+     "pages_to": 9,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "458 (p.1-5,8-9)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "456 lies just outside stored START-END 457-458: boundary share split with the neighbor episode, as the notes/neighbor words show; page order reshuffled within the chapter, per the notes; rows in the order written"
+  },
+  {
+   "episode": 122,
+   "sentence": "458 (p.5-7,10-end), 459 (p.1-3,7-8,4-6)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 458,
+     "extent": "partially_adapted",
+     "pages_from": 5,
+     "pages_to": 7,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "458 (p.5-7,10-end)"
+    },
+    {
+     "chapter": 458,
+     "extent": "partially_adapted",
+     "pages_from": 10,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "458 (p.5-7,10-end)"
+    },
+    {
+     "chapter": 459,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 3,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "459 (p.1-3,7-8,4-6)"
+    },
+    {
+     "chapter": 459,
+     "extent": "partially_adapted",
+     "pages_from": 7,
+     "pages_to": 8,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "459 (p.1-3,7-8,4-6)"
+    },
+    {
+     "chapter": 459,
+     "extent": "partially_adapted",
+     "pages_from": 4,
+     "pages_to": 6,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "459 (p.1-3,7-8,4-6)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "page order reshuffled within the chapter, per the notes; rows in the order written"
+  },
+  {
+   "episode": 123,
+   "sentence": "459 (p.9-end), 460, 461 (p.1-2)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 459,
+     "extent": "partially_adapted",
+     "pages_from": 9,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "459 (p.9-end)"
+    },
+    {
+     "chapter": 460,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "460"
+    },
+    {
+     "chapter": 461,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 2,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "461 (p.1-2)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "459 lies just outside stored START-END 460-460: boundary share split with the neighbor episode, as the notes/neighbor words show; 461 lies just outside stored START-END 460-460: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 124,
+   "sentence": "461 (p.2-end), 462",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 461,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "461 (p.2-end)"
+    },
+    {
+     "chapter": 462,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "462"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 125,
+   "sentence": "463, 464 (p.1-8)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 463,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "463"
+    },
+    {
+     "chapter": 464,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 8,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "464 (p.1-8)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 126,
+   "sentence": "464 (p.8-end), 465, 466 (p.1-2)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 464,
+     "extent": "partially_adapted",
+     "pages_from": 8,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "464 (p.8-end)"
+    },
+    {
+     "chapter": 465,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "465"
+    },
+    {
+     "chapter": 466,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 2,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "466 (p.1-2)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "464 lies just outside stored START-END 465-465: boundary share split with the neighbor episode, as the notes/neighbor words show; 466 lies just outside stored START-END 465-465: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 127,
+   "sentence": "466 (p.2-end), 467",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 466,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "466 (p.2-end)"
+    },
+    {
+     "chapter": 467,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "467"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 128,
+   "sentence": "468, 469 (p.1-2)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 468,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "468"
+    },
+    {
+     "chapter": 469,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 2,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "469 (p.1-2)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "469 lies just outside stored START-END 468-468: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 129,
+   "sentence": "469 (p.2-8)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 469,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 8,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "469 (p.2-8)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 130,
+   "sentence": "469 (p.8-end), 470 (p.1-8)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 469,
+     "extent": "partially_adapted",
+     "pages_from": 8,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "469 (p.8-end)"
+    },
+    {
+     "chapter": 470,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 8,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "470 (p.1-8)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "469 lies just outside stored START-END 470-470: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 131,
+   "sentence": "470 (p.9-end), 471",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 470,
+     "extent": "partially_adapted",
+     "pages_from": 9,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "470 (p.9-end)"
+    },
+    {
+     "chapter": 471,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "471"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "470 lies just outside stored START-END 471-471: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 132,
+   "sentence": "472, 473 (p.1-4)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 472,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "472"
+    },
+    {
+     "chapter": 473,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 4,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "473 (p.1-4)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "473 lies just outside stored START-END 472-472: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 133,
+   "sentence": "473 (p.5-end), 474 (p.1-9)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 473,
+     "extent": "partially_adapted",
+     "pages_from": 5,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "473 (p.5-end)"
+    },
+    {
+     "chapter": 474,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 9,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "474 (p.1-9)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 134,
+   "sentence": "474 (p.10-end), 475",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 474,
+     "extent": "partially_adapted",
+     "pages_from": 10,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "474 (p.10-end)"
+    },
+    {
+     "chapter": 475,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "475"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "474 lies just outside stored START-END 475-475: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 135,
+   "sentence": "476, 477 (p.1-5)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 476,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "476"
+    },
+    {
+     "chapter": 477,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 5,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "477 (p.1-5)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "477 lies just outside stored START-END 476-476: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 136,
+   "sentence": "477 (p.5-end), 478 (p.1-3)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 477,
+     "extent": "partially_adapted",
+     "pages_from": 5,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "477 (p.5-end)"
+    },
+    {
+     "chapter": 478,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 3,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "478 (p.1-3)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "478 lies just outside stored START-END 477-477: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 137,
+   "sentence": "478 (p.3-end), 479 (p.1-6)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 478,
+     "extent": "partially_adapted",
+     "pages_from": 3,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "478 (p.3-end)"
+    },
+    {
+     "chapter": 479,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 6,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "479 (p.1-6)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 138,
+   "sentence": "479 (p.6-end), 480 (p.1-12)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 479,
+     "extent": "partially_adapted",
+     "pages_from": 6,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "479 (p.6-end)"
+    },
+    {
+     "chapter": 480,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 12,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "480 (p.1-12)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "479 lies just outside stored START-END 480-480: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 139,
+   "sentence": "480 (p.12-end), 481",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 480,
+     "extent": "partially_adapted",
+     "pages_from": 12,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "480 (p.12-end)"
+    },
+    {
+     "chapter": 481,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "481"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "480 lies just outside stored START-END 481-481: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 141,
+   "sentence": "484, 485 (p.1-6)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 484,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "484"
+    },
+    {
+     "chapter": 485,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 6,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "485 (p.1-6)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 142,
+   "sentence": "485 (p.6-end), 486, 487 (p.1-5)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 485,
+     "extent": "partially_adapted",
+     "pages_from": 6,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "485 (p.6-end)"
+    },
+    {
+     "chapter": 486,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "486"
+    },
+    {
+     "chapter": 487,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 5,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "487 (p.1-5)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "485 lies just outside stored START-END 486-487: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 143,
+   "sentence": "487 (p.6-end), 488",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 487,
+     "extent": "partially_adapted",
+     "pages_from": 6,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "487 (p.6-end)"
+    },
+    {
+     "chapter": 488,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "488"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "487 lies just outside stored START-END 488-488: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 144,
+   "sentence": "489, 490 (p.1-8)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 489,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "489"
+    },
+    {
+     "chapter": 490,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 8,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "490 (p.1-8)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 145,
+   "sentence": "490 (p.8-end), 491, 492 (p.1-10)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 490,
+     "extent": "partially_adapted",
+     "pages_from": 8,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "490 (p.8-end)"
+    },
+    {
+     "chapter": 491,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "491"
+    },
+    {
+     "chapter": 492,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 10,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "492 (p.1-10)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "490 lies just outside stored START-END 491-492: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 146,
+   "sentence": "492 (p.11-end), 493",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 492,
+     "extent": "partially_adapted",
+     "pages_from": 11,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "492 (p.11-end)"
+    },
+    {
+     "chapter": 493,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "493"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "492 lies just outside stored START-END 493-493: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 148,
+   "sentence": "496, 497 (p.1-6)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 496,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "496"
+    },
+    {
+     "chapter": 497,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 6,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "497 (p.1-6)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 149,
+   "sentence": "497 (p.6-end), 498",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 497,
+     "extent": "partially_adapted",
+     "pages_from": 6,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "497 (p.6-end)"
+    },
+    {
+     "chapter": 498,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "498"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "497 lies just outside stored START-END 498-498: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 150,
+   "sentence": "499, 500 (p.1-7)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 499,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "499"
+    },
+    {
+     "chapter": 500,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 7,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "500 (p.1-7)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 151,
+   "sentence": "500 (p.7-end), 501, 502 (p.1-5)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 500,
+     "extent": "partially_adapted",
+     "pages_from": 7,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "500 (p.7-end)"
+    },
+    {
+     "chapter": 501,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "501"
+    },
+    {
+     "chapter": 502,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 5,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "502 (p.1-5)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "500 lies just outside stored START-END 501-502: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 152,
+   "sentence": "502 (p.5-end), 503",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 502,
+     "extent": "partially_adapted",
+     "pages_from": 5,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "502 (p.5-end)"
+    },
+    {
+     "chapter": 503,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "503"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "502 lies just outside stored START-END 503-503: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 153,
+   "sentence": "504 (p.1-11)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 504,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 11,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "504 (p.1-11)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 154,
+   "sentence": "504 (p.12-end), 505",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 504,
+     "extent": "partially_adapted",
+     "pages_from": 12,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "504 (p.12-end)"
+    },
+    {
+     "chapter": 505,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "505"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "504 lies just outside stored START-END 505-505: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 155,
+   "sentence": "506, 507 (p.1-6)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 506,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "506"
+    },
+    {
+     "chapter": 507,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 6,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "507 (p.1-6)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 156,
+   "sentence": "507 (p.6-end), 508 (p.1-3,5)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 507,
+     "extent": "partially_adapted",
+     "pages_from": 6,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "507 (p.6-end)"
+    },
+    {
+     "chapter": 508,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 3,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "508 (p.1-3,5)"
+    },
+    {
+     "chapter": 508,
+     "extent": "partially_adapted",
+     "pages_from": 5,
+     "pages_to": 5,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "508 (p.1-3,5)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "508 lies just outside stored START-END 507-507: boundary share split with the neighbor episode, as the notes/neighbor words show; page order reshuffled within the chapter, per the notes; rows in the order written"
+  },
+  {
+   "episode": 157,
+   "sentence": "508 (p.4,6-end), 509 (p.1-6)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 508,
+     "extent": "partially_adapted",
+     "pages_from": 4,
+     "pages_to": 4,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "508 (p.4,6-end)"
+    },
+    {
+     "chapter": 508,
+     "extent": "partially_adapted",
+     "pages_from": 6,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "508 (p.4,6-end)"
+    },
+    {
+     "chapter": 509,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 6,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "509 (p.1-6)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "page order reshuffled within the chapter, per the notes; rows in the order written"
+  },
+  {
+   "episode": 158,
+   "sentence": "509 (p.6-end)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 509,
+     "extent": "partially_adapted",
+     "pages_from": 6,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "509 (p.6-end)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 159,
+   "sentence": "510 (p.1-4 alt), 510 (p.8-9,4-7,10-11)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 510,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 4,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "alt",
+     "read_from": "510 (p.1-4 alt)"
+    },
+    {
+     "chapter": 510,
+     "extent": "partially_adapted",
+     "pages_from": 8,
+     "pages_to": 9,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "510 (p.8-9,4-7,10-11)"
+    },
+    {
+     "chapter": 510,
+     "extent": "partially_adapted",
+     "pages_from": 4,
+     "pages_to": 7,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "510 (p.8-9,4-7,10-11)"
+    },
+    {
+     "chapter": 510,
+     "extent": "partially_adapted",
+     "pages_from": 10,
+     "pages_to": 11,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "510 (p.8-9,4-7,10-11)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "510 is written twice; the two entries carry different page ranges, read as separate stretches in order written; page order reshuffled within the chapter, per the notes; rows in the order written"
+  },
+  {
+   "episode": 160,
+   "sentence": "510 (p.11-end), 511 (p.1-11)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 510,
+     "extent": "partially_adapted",
+     "pages_from": 11,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "510 (p.11-end)"
+    },
+    {
+     "chapter": 511,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 11,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "511 (p.1-11)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "510 lies just outside stored START-END 511-511: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 161,
+   "sentence": "511 (p.12-end), 512, 513 (p.1-12)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 511,
+     "extent": "partially_adapted",
+     "pages_from": 12,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "511 (p.12-end)"
+    },
+    {
+     "chapter": 512,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "512"
+    },
+    {
+     "chapter": 513,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 12,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "513 (p.1-12)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "511 lies just outside stored START-END 512-513: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 162,
+   "sentence": "513 (p.13), 514, 515 (p.1)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 513,
+     "extent": "partially_adapted",
+     "pages_from": 13,
+     "pages_to": 13,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "513 (p.13)"
+    },
+    {
+     "chapter": 514,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "514"
+    },
+    {
+     "chapter": 515,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 1,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "515 (p.1)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "513 lies just outside stored START-END 514-514: boundary share split with the neighbor episode, as the notes/neighbor words show; 515 lies just outside stored START-END 514-514: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 163,
+   "sentence": "515 (p.2-end), 516 (p.1-7)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 515,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "515 (p.2-end)"
+    },
+    {
+     "chapter": 516,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 7,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "516 (p.1-7)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 164,
+   "sentence": "516 (p.7-end), 517 (p.1-10)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 516,
+     "extent": "partially_adapted",
+     "pages_from": 7,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "516 (p.7-end)"
+    },
+    {
+     "chapter": 517,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 10,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "517 (p.1-10)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "516 lies just outside stored START-END 517-517: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 166,
+   "sentence": "517 (p.11-end), 518, 519 (p.1-3)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 517,
+     "extent": "partially_adapted",
+     "pages_from": 11,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "517 (p.11-end)"
+    },
+    {
+     "chapter": 518,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "518"
+    },
+    {
+     "chapter": 519,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 3,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "519 (p.1-3)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "517 lies just outside stored START-END 518-518: boundary share split with the neighbor episode, as the notes/neighbor words show; 519 lies just outside stored START-END 518-518: boundary share split with the neighbor episode, as the notes/neighbor words show"
+  },
+  {
+   "episode": 167,
+   "sentence": "519 (p.3-end)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 519,
+     "extent": "partially_adapted",
+     "pages_from": 3,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "519 (p.3-end)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  }
+ ]
+}

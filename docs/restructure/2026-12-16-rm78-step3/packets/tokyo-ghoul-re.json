@@ -1,0 +1,378 @@
+{
+  "series_id": "tokyo-ghoul-re",
+  "title": "Tokyo Ghoul:re",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 14,
+      "episode_title": "VOLT: White Darkness",
+      "episode_type": "canon",
+      "sentence": "69-76, 81-82",
+      "wait": "shared_chapter",
+      "why": "73, also ep 15",
+      "writer": "manual",
+      "start": 69,
+      "end": 82,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "63, 69-98",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Refined: 78-79 are FULLY unadapted (appear in no episode's list), not just 'largely skipped'. Interleave is now exactly split: ep 14 = Cochlea thread 69-76+81-82; ep 15 = Rushima thread 63, 73, 77, 80-81, 87-93; ep 16 = 74 p.1 + 83-86 fragments + 94-98. 84-86 and 94 only page-fragments (splits recorded in anchors)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 58
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 68
+        }
+      ],
+      "after": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "63, 73, 77, 80-81, 87-93",
+          "start": 63,
+          "end": 93
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "74 (p.1), 83, 84 (p.16-18), 85 (p.6-8, 15), 86 (p.3, 12-13), 94 (p.1-8, 18), 95-98",
+          "start": 83,
+          "end": 98
+        }
+      ],
+      "partners": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "63, 73, 77, 80-81, 87-93",
+          "start": 63,
+          "end": 93,
+          "common": [
+            73,
+            81
+          ]
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "74 (p.1), 83, 84 (p.16-18), 85 (p.6-8, 15), 86 (p.3, 12-13), 94 (p.1-8, 18), 95-98",
+          "start": 83,
+          "end": 98,
+          "common": [
+            74
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "vive: Those Left Behind",
+      "episode_type": "canon",
+      "sentence": "74 (p.1), 83, 84 (p.16-18), 85 (p.6-8, 15), 86 (p.3, 12-13), 94 (p.1-8, 18), 95-98",
+      "wait": "worded_entry",
+      "why": "74 (p.1)",
+      "writer": "manual",
+      "start": 83,
+      "end": 98,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "63, 69-98",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Refined: 78-79 are FULLY unadapted (appear in no episode's list), not just 'largely skipped'. Interleave is now exactly split: ep 14 = Cochlea thread 69-76+81-82; ep 15 = Rushima thread 63, 73, 77, 80-81, 87-93; ep 16 = 74 p.1 + 83-86 fragments + 94-98. 84-86 and 94 only page-fragments (splits recorded in anchors)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "69-76, 81-82",
+          "start": 69,
+          "end": 82
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "63, 73, 77, 80-81, 87-93",
+          "start": 63,
+          "end": 93
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "99 (p.1-3, 11-14, 16-18), 101 (p.10-13, 17-18), 102, 103 (p.4-7, 9), 116 (p.15-17), 117 (p.1-4), 118 (p.17-18), 119-120",
+          "start": 99,
+          "end": 120
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "100, 103 (p.10-18), 105-106, 107 (p.1-4), 108 (p.16-18), 109-110, 111 (p.12-18), 112, 114 (p.1-5), 117 (p.17-18), 118 (p.1-8)",
+          "start": 100,
+          "end": 118
+        }
+      ],
+      "partners": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "69-76, 81-82",
+          "start": 69,
+          "end": 82,
+          "common": [
+            74
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "MovE: Confluence, Confusion",
+      "episode_type": "canon",
+      "sentence": "99 (p.1-3, 11-14, 16-18), 101 (p.10-13, 17-18), 102, 103 (p.4-7, 9), 116 (p.15-17), 117 (p.1-4), 118 (p.17-18), 119-120",
+      "wait": "worded_entry",
+      "why": "99 (p.1-3, 11-14, 16-18)",
+      "writer": "manual",
+      "start": 99,
+      "end": 120,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "99-120",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Skip set corrected: 104, 113 AND 115 are adapted in no episode (stored annotation said only 104/115). Both fandom and animefillerguide omit 113 from every episode; ep 18 uses 114 p.1-5 (fandom trivia's [[Chapter 113|Chapter 114]] wikilink is a link-target typo — ch 114 'Dear' p.1-5 content matches ep 18's Mutsuki scenes, ch 113 'I Am' Matsuri/Nico scenes were cut per ep 18's listed anime/manga differences)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "63, 73, 77, 80-81, 87-93",
+          "start": 63,
+          "end": 93
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "74 (p.1), 83, 84 (p.16-18), 85 (p.6-8, 15), 86 (p.3, 12-13), 94 (p.1-8, 18), 95-98",
+          "start": 83,
+          "end": 98
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "100, 103 (p.10-18), 105-106, 107 (p.1-4), 108 (p.16-18), 109-110, 111 (p.12-18), 112, 114 (p.1-5), 117 (p.17-18), 118 (p.1-8)",
+          "start": 100,
+          "end": 118
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "121 (p.7-11, 18), 122-125, 126 (p.1-5, 17-19), 128 (p.16-19), 129 (p.4-6, 18), 130 (p.2-10), 131 (p.16-18), 132",
+          "start": 121,
+          "end": 132
+        }
+      ],
+      "partners": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "100, 103 (p.10-18), 105-106, 107 (p.1-4), 108 (p.16-18), 109-110, 111 (p.12-18), 112, 114 (p.1-5), 117 (p.17-18), 118 (p.1-8)",
+          "start": 100,
+          "end": 118,
+          "common": [
+            103,
+            117,
+            118
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 18,
+      "episode_title": "FACE: Effulgence",
+      "episode_type": "canon",
+      "sentence": "100, 103 (p.10-18), 105-106, 107 (p.1-4), 108 (p.16-18), 109-110, 111 (p.12-18), 112, 114 (p.1-5), 117 (p.17-18), 118 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "103 (p.10-18)",
+      "writer": "manual",
+      "start": 100,
+      "end": 118,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "99-120",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Skip set corrected: 104, 113 AND 115 are adapted in no episode (stored annotation said only 104/115). Both fandom and animefillerguide omit 113 from every episode; ep 18 uses 114 p.1-5 (fandom trivia's [[Chapter 113|Chapter 114]] wikilink is a link-target typo — ch 114 'Dear' p.1-5 content matches ep 18's Mutsuki scenes, ch 113 'I Am' Matsuri/Nico scenes were cut per ep 18's listed anime/manga differences)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "74 (p.1), 83, 84 (p.16-18), 85 (p.6-8, 15), 86 (p.3, 12-13), 94 (p.1-8, 18), 95-98",
+          "start": 83,
+          "end": 98
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "99 (p.1-3, 11-14, 16-18), 101 (p.10-13, 17-18), 102, 103 (p.4-7, 9), 116 (p.15-17), 117 (p.1-4), 118 (p.17-18), 119-120",
+          "start": 99,
+          "end": 120
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "121 (p.7-11, 18), 122-125, 126 (p.1-5, 17-19), 128 (p.16-19), 129 (p.4-6, 18), 130 (p.2-10), 131 (p.16-18), 132",
+          "start": 121,
+          "end": 132
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "133-134, 135 (p.8-11), 136-137, 138 (p.18-19), 139 (p.11-16), 143 (p.5-11), 144 (p.6, 13-19)",
+          "start": 133,
+          "end": 144
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "99 (p.1-3, 11-14, 16-18), 101 (p.10-13, 17-18), 102, 103 (p.4-7, 9), 116 (p.15-17), 117 (p.1-4), 118 (p.17-18), 119-120",
+          "start": 99,
+          "end": 120,
+          "common": [
+            103,
+            117,
+            118
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 19,
+      "episode_title": "proof: Bonds",
+      "episode_type": "canon",
+      "sentence": "121 (p.7-11, 18), 122-125, 126 (p.1-5, 17-19), 128 (p.16-19), 129 (p.4-6, 18), 130 (p.2-10), 131 (p.16-18), 132",
+      "wait": "worded_entry",
+      "why": "121 (p.7-11, 18)",
+      "writer": "manual",
+      "start": 121,
+      "end": 132,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "121-164",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): whole chapters cut inside linear runs (127, 140-142, 145, 147, 154, 161)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "99 (p.1-3, 11-14, 16-18), 101 (p.10-13, 17-18), 102, 103 (p.4-7, 9), 116 (p.15-17), 117 (p.1-4), 118 (p.17-18), 119-120",
+          "start": 99,
+          "end": 120
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "100, 103 (p.10-18), 105-106, 107 (p.1-4), 108 (p.16-18), 109-110, 111 (p.12-18), 112, 114 (p.1-5), 117 (p.17-18), 118 (p.1-8)",
+          "start": 100,
+          "end": 118
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "133-134, 135 (p.8-11), 136-137, 138 (p.18-19), 139 (p.11-16), 143 (p.5-11), 144 (p.6, 13-19)",
+          "start": 133,
+          "end": 144
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "146, 148-153, 155-156",
+          "start": 146,
+          "end": 156
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 20,
+      "episode_title": "incarnation: Awakened Child",
+      "episode_type": "canon",
+      "sentence": "133-134, 135 (p.8-11), 136-137, 138 (p.18-19), 139 (p.11-16), 143 (p.5-11), 144 (p.6, 13-19)",
+      "wait": "worded_entry",
+      "why": "135 (p.8-11)",
+      "writer": "manual",
+      "start": 133,
+      "end": 144,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "121-164",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): whole chapters cut inside linear runs (127, 140-142, 145, 147, 154, 161)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "100, 103 (p.10-18), 105-106, 107 (p.1-4), 108 (p.16-18), 109-110, 111 (p.12-18), 112, 114 (p.1-5), 117 (p.17-18), 118 (p.1-8)",
+          "start": 100,
+          "end": 118
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "121 (p.7-11, 18), 122-125, 126 (p.1-5, 17-19), 128 (p.16-19), 129 (p.4-6, 18), 130 (p.2-10), 131 (p.16-18), 132",
+          "start": 121,
+          "end": 132
+        }
+      ],
+      "after": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "146, 148-153, 155-156",
+          "start": 146,
+          "end": 156
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "157-160, 162-164",
+          "start": 157,
+          "end": 164
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

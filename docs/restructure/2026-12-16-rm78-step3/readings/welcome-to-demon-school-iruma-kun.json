@@ -1,0 +1,1122 @@
+{
+ "series_id": "welcome-to-demon-school-iruma-kun",
+ "lists": [
+  {
+   "episode": 1,
+   "sentence": "1",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 1,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "1"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 35 names 'Kalego Gaiden 1', another work's chapter 1; unrelated to this row."
+  },
+  {
+   "episode": 26,
+   "sentence": "49-51",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 49,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "49-51"
+    },
+    {
+     "chapter": 50,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "49-51"
+    },
+    {
+     "chapter": 51,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "49-51"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 27 gives '51 (p.4-19) + 52-53': a share of 51 that is not a scrap, so 51 is split here too."
+  },
+  {
+   "episode": 27,
+   "sentence": "51 (p.4-19) + 52-53",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 51,
+     "extent": "partially_adapted",
+     "pages_from": 4,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "51 (p.4-19)"
+    },
+    {
+     "chapter": 52,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "52-53"
+    },
+    {
+     "chapter": 53,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "52-53"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 35,
+   "sentence": "68, 69 (p.2, 4, 6-8, 10, 11), Kalego Gaiden 1",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 68,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "68"
+    },
+    {
+     "chapter": 69,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 2,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "69 (p.2, 4, 6-8, 10, 11)"
+    },
+    {
+     "chapter": 69,
+     "extent": "partially_adapted",
+     "pages_from": 4,
+     "pages_to": 4,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "69 (p.2, 4, 6-8, 10, 11)"
+    },
+    {
+     "chapter": 69,
+     "extent": "partially_adapted",
+     "pages_from": 6,
+     "pages_to": 8,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "69 (p.2, 4, 6-8, 10, 11)"
+    },
+    {
+     "chapter": 69,
+     "extent": "partially_adapted",
+     "pages_from": 10,
+     "pages_to": 10,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "69 (p.2, 4, 6-8, 10, 11)"
+    },
+    {
+     "chapter": 69,
+     "extent": "partially_adapted",
+     "pages_from": 11,
+     "pages_to": 11,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "69 (p.2, 4, 6-8, 10, 11)"
+    },
+    {
+     "chapter": 1,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": "Kalego Gaiden",
+     "volume": null,
+     "note": null,
+     "read_from": "Kalego Gaiden 1"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Stored note: Kalego Gaiden 1 is a spin-off chapter woven in. Ep 36 takes 69 (p.1, 12-20)."
+  },
+  {
+   "episode": 36,
+   "sentence": "69 (p.1, 12-20), 70, 73 (p.4-20)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 69,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 1,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "69 (p.1"
+    },
+    {
+     "chapter": 69,
+     "extent": "partially_adapted",
+     "pages_from": 12,
+     "pages_to": 20,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "69 (p.1, 12-20)"
+    },
+    {
+     "chapter": 70,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "70"
+    },
+    {
+     "chapter": 73,
+     "extent": "partially_adapted",
+     "pages_from": 4,
+     "pages_to": 20,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "73 (p.4-20)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Stored note: ch 73 pulled ahead of 71-72 (they are ep 37's)."
+  },
+  {
+   "episode": 38,
+   "sentence": "75, 76 (p.1-11), 77 (p.1-10, 20), 78",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 75,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "75"
+    },
+    {
+     "chapter": 76,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 11,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "76 (p.1-11)"
+    },
+    {
+     "chapter": 77,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 10,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "77 (p.1-10, 20)"
+    },
+    {
+     "chapter": 77,
+     "extent": "partially_adapted",
+     "pages_from": 20,
+     "pages_to": 20,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "77 (p.1-10, 20)"
+    },
+    {
+     "chapter": 78,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "78"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Stored note: 76/77 split to interleave three battles; ep 39 has 76 (p.12-20), 77 (p.11-19)."
+  },
+  {
+   "episode": 39,
+   "sentence": "76 (p.12-20), 77 (p.11-19), 79-81, 82 (p.1-2)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 76,
+     "extent": "partially_adapted",
+     "pages_from": 12,
+     "pages_to": 20,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "76 (p.12-20)"
+    },
+    {
+     "chapter": 77,
+     "extent": "partially_adapted",
+     "pages_from": 11,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "77 (p.11-19)"
+    },
+    {
+     "chapter": 79,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "79-81"
+    },
+    {
+     "chapter": 80,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "79-81"
+    },
+    {
+     "chapter": 81,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "79-81"
+    },
+    {
+     "chapter": 82,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 2,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "82 (p.1-2)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "76, 77 and 82 lie outside stored START 79 to END 81 but are the other halves of the 76/77 split (note: 'split to interleave three battles') and A47's note says the tail of 82 is ep 40's; read as partial, not moved. Ep 40 gives 82 (p.3-20)."
+  },
+  {
+   "episode": 40,
+   "sentence": "82 (p.3-20) + 83-85",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 82,
+     "extent": "partially_adapted",
+     "pages_from": 3,
+     "pages_to": 20,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "82 (p.3-20)"
+    },
+    {
+     "chapter": 83,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "83-85"
+    },
+    {
+     "chapter": 84,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "83-85"
+    },
+    {
+     "chapter": 85,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "83-85"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 41,
+   "sentence": "86-89",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 86,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "86-89"
+    },
+    {
+     "chapter": 87,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "86-89"
+    },
+    {
+     "chapter": 88,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "86-89"
+    },
+    {
+     "chapter": 89,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "86-89"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 42 gives '89 (p.4-20, one chapter expanded)', not a scrap: 89 is split here too."
+  },
+  {
+   "episode": 42,
+   "sentence": "89 (p.4-20, one chapter expanded)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 89,
+     "extent": "partially_adapted",
+     "pages_from": 4,
+     "pages_to": 20,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "one chapter expanded",
+     "read_from": "89 (p.4-20, one chapter expanded)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 44,
+   "sentence": "92, 93 (p.1-19), 95 (p.1-4, 8-13)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 92,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "92"
+    },
+    {
+     "chapter": 93,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "93 (p.1-19)"
+    },
+    {
+     "chapter": 95,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 4,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "95 (p.1-4, 8-13)"
+    },
+    {
+     "chapter": 95,
+     "extent": "partially_adapted",
+     "pages_from": 8,
+     "pages_to": 13,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "95 (p.1-4, 8-13)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 45,
+   "sentence": "95-97",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 95,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "95-97"
+    },
+    {
+     "chapter": 96,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "95-97"
+    },
+    {
+     "chapter": 97,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "95-97"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 44: '95 (p.1-4, 8-13)', not a scrap, so 95 is split here. Ep 46 starts with 97 bare."
+  },
+  {
+   "episode": 46,
+   "sentence": "97-99",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 97,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "97-99"
+    },
+    {
+     "chapter": 98,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "97-99"
+    },
+    {
+     "chapter": 99,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "97-99"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 47 takes 99 (p.17-20), four pages, a scrap; 99 stays whole here. Ep 45 also has 97."
+  },
+  {
+   "episode": 47,
+   "sentence": "99 (p.17-20), 100, 101",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 99,
+     "extent": "partially_adapted",
+     "pages_from": 17,
+     "pages_to": 20,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "99 (p.17-20)"
+    },
+    {
+     "chapter": 100,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "100"
+    },
+    {
+     "chapter": 101,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "101"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 49,
+   "sentence": "104-106",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 104,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "104-106"
+    },
+    {
+     "chapter": 105,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "104-106"
+    },
+    {
+     "chapter": 106,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "104-106"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 50 takes 106 (p.18-19), two pages, a scrap; 106 stays whole. Ep 48 ends with 104."
+  },
+  {
+   "episode": 50,
+   "sentence": "106 (p.18-19), 107, 90, 108",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 106,
+     "extent": "partially_adapted",
+     "pages_from": 18,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "106 (p.18-19)"
+    },
+    {
+     "chapter": 107,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "107"
+    },
+    {
+     "chapter": 90,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "woven in as a mid-episode flashback",
+     "read_from": "90"
+    },
+    {
+     "chapter": 108,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "108"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "106 is outside stored START 107 but is the tail of ep 49's chapter (ep 49 ends '104-106'); read as partial. 90 is a flashback graft per the stored note."
+  },
+  {
+   "episode": 52,
+   "sentence": "111-112",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 111,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "111-112"
+    },
+    {
+     "chapter": 112,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "111-112"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 53 takes 112 (p.18-19), a scrap; 112 stays whole."
+  },
+  {
+   "episode": 53,
+   "sentence": "112 (p.18-19), 113, 114, 115",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 112,
+     "extent": "partially_adapted",
+     "pages_from": 18,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "112 (p.18-19)"
+    },
+    {
+     "chapter": 113,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "113"
+    },
+    {
+     "chapter": 114,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "114"
+    },
+    {
+     "chapter": 115,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "115"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 61,
+   "sentence": "136, 137, 138 (p.1-15)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 136,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "136"
+    },
+    {
+     "chapter": 137,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "137"
+    },
+    {
+     "chapter": 138,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 15,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "138 (p.1-15)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 62 has 138 (p.14-22); pages 14-15 overlap."
+  },
+  {
+   "episode": 62,
+   "sentence": "138 (p.14-22), 139, 140",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 138,
+     "extent": "partially_adapted",
+     "pages_from": 14,
+     "pages_to": 22,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "138 (p.14-22)"
+    },
+    {
+     "chapter": 139,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "139"
+    },
+    {
+     "chapter": 140,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "140"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 61 has 138 (p.1-15); pages 14-15 overlap."
+  },
+  {
+   "episode": 63,
+   "sentence": "142 (the Ocho / Baal / Kiriwo half), 145 (教師陣の宴 — the bar party, the bulk; airs here FIRST, ahead of 143-144)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 142,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "the Ocho / Baal / Kiriwo half",
+     "read_from": "142 (the Ocho / Baal / Kiriwo half)"
+    },
+    {
+     "chapter": 145,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "the bulk; airs here FIRST",
+     "read_from": "145 (教師陣の宴 — the bar party, the bulk; airs here FIRST, ahead of 143-144)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 143,
+     "why": "named only as coming after; ep 64 adapts 143-144"
+    },
+    {
+     "chapter": 144,
+     "why": "named only as coming after; ep 64 adapts 143-144"
+    }
+   ],
+   "question": null,
+   "remark": "Stored note: ch 145 animated here ahead of 143-144 (A41 reorder); 145 is within START to END so partial, not moved."
+  },
+  {
+   "episode": 64,
+   "sentence": "143, 144",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 143,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "143"
+    },
+    {
+     "chapter": 144,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "144"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Stored note: two-part episode airs 144 first, then 143. Ep 63 names 143-144 as coming after its 145."
+  }
+ ]
+}

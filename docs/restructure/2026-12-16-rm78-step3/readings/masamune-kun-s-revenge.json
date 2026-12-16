@@ -1,0 +1,56 @@
+{
+ "series_id": "masamune-kun-s-revenge",
+ "lists": [
+  {
+   "episode": 12,
+   "sentence": "26-27, 29 (ch 28 not adapted)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 26,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "26-27"
+    },
+    {
+     "chapter": 27,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "26-27"
+    },
+    {
+     "chapter": 29,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "29"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 28,
+     "why": "ch 28 not adapted"
+    }
+   ],
+   "question": null,
+   "remark": null
+  }
+ ]
+}

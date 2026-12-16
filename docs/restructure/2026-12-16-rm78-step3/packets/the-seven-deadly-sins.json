@@ -1,0 +1,618 @@
+{
+  "series_id": "the-seven-deadly-sins",
+  "title": "The Seven Deadly Sins",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 2,
+      "episode_title": "The Sword of the Holy Knight",
+      "episode_type": "canon",
+      "sentence": "2-3",
+      "wait": "shared_chapter",
+      "why": "3, named in ep 35",
+      "writer": "afg",
+      "start": 2,
+      "end": 3,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1",
+          "start": 1,
+          "end": 1
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "4-6",
+          "start": 4,
+          "end": 6
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "7-9",
+          "start": 7,
+          "end": 9
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "126, Side Story 3",
+          "start": 126,
+          "end": 126,
+          "common": [
+            3
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 3,
+      "episode_title": "The Sin in the Sleeping Forest",
+      "episode_type": "canon",
+      "sentence": "4-6",
+      "wait": "shared_chapter",
+      "why": "5, named in ep 94",
+      "writer": "afg",
+      "start": 4,
+      "end": 6,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2-3",
+          "start": 2,
+          "end": 3
+        }
+      ],
+      "after": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "7-9",
+          "start": 7,
+          "end": 9
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "9-13",
+          "start": 9,
+          "end": 13
+        }
+      ],
+      "partners": [
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "327, Side Story 5",
+          "start": 327,
+          "end": 327,
+          "common": [
+            5
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 35,
+      "episode_title": "Where Memories Lead",
+      "episode_type": "canon",
+      "sentence": "126, Side Story 3",
+      "wait": "uncountable_entry",
+      "why": "Side Story 3 (no chapter span)",
+      "writer": "manual",
+      "start": 126,
+      "end": 126,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "126 + Side Story 3",
+          "note": "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): pairs ch 126 with Gowther Side Story 3 (non-main chapter)"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "120-146",
+          "note": "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Istar arc interleaved with Ravens arc out of manga order; resolves at ep 42"
+        }
+      ],
+      "before": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "120-122, 139",
+          "start": 120,
+          "end": 139
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "123-125",
+          "start": 123,
+          "end": 125
+        }
+      ],
+      "after": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "127-130",
+          "start": 127,
+          "end": 130
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "130-131, 138-139",
+          "start": 131,
+          "end": 139
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2-3",
+          "start": 2,
+          "end": 3,
+          "common": [
+            3
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 80,
+      "episode_title": "The Victims of the Holy War",
+      "episode_type": "canon",
+      "sentence": "271-273, 289-292",
+      "wait": "shared_chapter",
+      "why": "271, also ep 78, 79",
+      "writer": "manual",
+      "start": 271,
+      "end": 292,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "268-296",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): Purgatory (268-284) interleaved scene-by-scene with Britannia/Mael (285-293); no anchor inside 77-84"
+        }
+      ],
+      "before": [
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "269-271, 286-287",
+          "start": 269,
+          "end": 287
+        },
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "271, 287-289",
+          "start": 271,
+          "end": 289
+        }
+      ],
+      "after": [
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "274-277",
+          "start": 274,
+          "end": 277
+        },
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "277-280",
+          "start": 278,
+          "end": 280
+        }
+      ],
+      "partners": [
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "271, 287-289",
+          "start": 271,
+          "end": 289,
+          "common": [
+            271,
+            289
+          ]
+        },
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "269-271, 286-287",
+          "start": 269,
+          "end": 287,
+          "common": [
+            271
+          ]
+        },
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "268, 273, 285-286",
+          "start": 268,
+          "end": 286,
+          "common": [
+            273
+          ]
+        },
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "272, 281-282, 292, 294",
+          "start": 281,
+          "end": 294,
+          "common": [
+            272,
+            292
+          ]
+        },
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "272, 282-284, 292-293",
+          "start": 282,
+          "end": 293,
+          "common": [
+            272,
+            292
+          ]
+        },
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "292 (part), 294, 295, 296",
+          "start": 294,
+          "end": 296,
+          "common": [
+            292
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 83,
+      "episode_title": "Hope, Conflict, and Despair",
+      "episode_type": "canon",
+      "sentence": "272, 281-282, 292, 294",
+      "wait": "outside_start_end",
+      "why": "272 outside 281 to 294",
+      "writer": "manual",
+      "start": 281,
+      "end": 294,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "268-296",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): Purgatory (268-284) interleaved scene-by-scene with Britannia/Mael (285-293); no anchor inside 77-84"
+        }
+      ],
+      "before": [
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "274-277",
+          "start": 274,
+          "end": 277
+        },
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "277-280",
+          "start": 278,
+          "end": 280
+        }
+      ],
+      "after": [
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "272, 282-284, 292-293",
+          "start": 282,
+          "end": 293
+        },
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "292 (part), 294, 295, 296",
+          "start": 294,
+          "end": 296
+        }
+      ],
+      "partners": [
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "272, 282-284, 292-293",
+          "start": 282,
+          "end": 293,
+          "common": [
+            272,
+            282,
+            292
+          ]
+        },
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "292 (part), 294, 295, 296",
+          "start": 294,
+          "end": 296,
+          "common": [
+            292,
+            294
+          ]
+        },
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "271-273, 289-292",
+          "start": 271,
+          "end": 292,
+          "common": [
+            272,
+            292
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 84,
+      "episode_title": "The Doorway to Hope",
+      "episode_type": "canon",
+      "sentence": "272, 282-284, 292-293",
+      "wait": "outside_start_end",
+      "why": "272 outside 282 to 293",
+      "writer": "manual",
+      "start": 282,
+      "end": 293,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "268-296",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): Purgatory (268-284) interleaved scene-by-scene with Britannia/Mael (285-293); no anchor inside 77-84"
+        }
+      ],
+      "before": [
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "277-280",
+          "start": 278,
+          "end": 280
+        },
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "272, 281-282, 292, 294",
+          "start": 281,
+          "end": 294
+        }
+      ],
+      "after": [
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "292 (part), 294, 295, 296",
+          "start": 294,
+          "end": 296
+        },
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "297-299",
+          "start": 297,
+          "end": 299
+        }
+      ],
+      "partners": [
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "272, 281-282, 292, 294",
+          "start": 281,
+          "end": 294,
+          "common": [
+            272,
+            282,
+            292
+          ]
+        },
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "292 (part), 294, 295, 296",
+          "start": 294,
+          "end": 296,
+          "common": [
+            292
+          ]
+        },
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "271-273, 289-292",
+          "start": 271,
+          "end": 292,
+          "common": [
+            272,
+            292
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 85,
+      "episode_title": "That Which Gathers",
+      "episode_type": "canon",
+      "sentence": "292 (part), 294, 295, 296",
+      "wait": "worded_entry",
+      "why": "292 (part)",
+      "writer": "manual",
+      "start": 294,
+      "end": 296,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "268-296",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): Purgatory (268-284) interleaved scene-by-scene with Britannia/Mael (285-293); no anchor inside 77-84"
+        }
+      ],
+      "before": [
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "272, 281-282, 292, 294",
+          "start": 281,
+          "end": 294
+        },
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "272, 282-284, 292-293",
+          "start": 282,
+          "end": 293
+        }
+      ],
+      "after": [
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "297-299",
+          "start": 297,
+          "end": 299
+        },
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "300-302",
+          "start": 300,
+          "end": 302
+        }
+      ],
+      "partners": [
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "272, 282-284, 292-293",
+          "start": 282,
+          "end": 293,
+          "common": [
+            292
+          ]
+        },
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "272, 281-282, 292, 294",
+          "start": 281,
+          "end": 294,
+          "common": [
+            292,
+            294
+          ]
+        },
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "271-273, 289-292",
+          "start": 271,
+          "end": 292,
+          "common": [
+            292
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 94,
+      "episode_title": "The King Sings Alone",
+      "episode_type": "canon",
+      "sentence": "327, Side Story 5",
+      "wait": "uncountable_entry",
+      "why": "Side Story 5 (no chapter span)",
+      "writer": "manual",
+      "start": 327,
+      "end": 327,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "327 + Side Story 5",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): one chapter padded with Escanor side story"
+        }
+      ],
+      "before": [
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "315-320",
+          "start": 315,
+          "end": 320
+        },
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "321-326",
+          "start": 321,
+          "end": 326
+        }
+      ],
+      "after": [
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "328-330",
+          "start": 328,
+          "end": 330
+        },
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "331, 332, 333",
+          "start": 331,
+          "end": 333
+        }
+      ],
+      "partners": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "4-6",
+          "start": 4,
+          "end": 6,
+          "common": [
+            5
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

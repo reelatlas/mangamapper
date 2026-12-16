@@ -1,0 +1,126 @@
+{
+ "series_id": "the-promised-neverland",
+ "lists": [
+  {
+   "episode": 21,
+   "sentence": "153, 154 (opening)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 153,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "153"
+    },
+    {
+     "chapter": 154,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "154 (opening)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 23,
+   "sentence": "172-176, 178 (compressed; 177 not adapted - Isabella survives in the anime)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 172,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "172-176"
+    },
+    {
+     "chapter": 173,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "172-176"
+    },
+    {
+     "chapter": 174,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "172-176"
+    },
+    {
+     "chapter": 175,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "172-176"
+    },
+    {
+     "chapter": 176,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "172-176"
+    },
+    {
+     "chapter": 178,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "compressed",
+     "read_from": "178 (compressed; 177 not adapted - Isabella survives in the anime)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 177,
+     "why": "not adapted - Isabella survives in the anime"
+    }
+   ],
+   "question": null,
+   "remark": null
+  }
+ ]
+}

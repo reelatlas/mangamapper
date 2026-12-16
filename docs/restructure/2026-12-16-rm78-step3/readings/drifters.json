@@ -1,0 +1,92 @@
+{
+ "series_id": "drifters",
+ "lists": [
+  {
+   "episode": 12,
+   "sentence": "40-45 (Act 45 pp 1-9 of 18 only)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 40,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "40-45"
+    },
+    {
+     "chapter": 41,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "40-45"
+    },
+    {
+     "chapter": 42,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "40-45"
+    },
+    {
+     "chapter": 43,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "40-45"
+    },
+    {
+     "chapter": 44,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "40-45"
+    },
+    {
+     "chapter": 45,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 9,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "40-45 (Act 45 pp 1-9 of 18 only)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 18,
+     "why": "a page count (\"of 18\"), not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": null
+  }
+ ]
+}

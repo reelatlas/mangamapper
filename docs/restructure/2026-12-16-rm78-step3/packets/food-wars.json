@@ -1,0 +1,1030 @@
+{
+  "series_id": "food-wars",
+  "title": "Food Wars!",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 3,
+      "episode_title": "That Chef That Doesn’t Smile",
+      "episode_type": "canon",
+      "sentence": "4-5, 9 (fragment), 17 (fragment)",
+      "wait": "worded_entry",
+      "why": "9 (fragment)",
+      "writer": "manual",
+      "start": 4,
+      "end": 5,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "9, 17",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): grafts Ice Queen (ch 9) + ch 17 material pulled far forward"
+        }
+      ],
+      "before": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 3
+        }
+      ],
+      "after": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 13
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 21
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 15,
+      "episode_title": "The Man Who was Called an \"Asura\"",
+      "episode_type": "canon",
+      "sentence": "34, 40-41",
+      "wait": "shared_chapter",
+      "why": "40, also ep 19",
+      "writer": "manual",
+      "start": 34,
+      "end": 41,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "34, 40-44 (+102 graft)",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): anime swaps arc order: father-son cookoff (40-44) airs BEFORE Karaage Wars; eps 17-18 step back to 35-39"
+        }
+      ],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 27
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 33
+        }
+      ],
+      "after": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "41 (tail), 42-44, 102 (fragment)",
+          "start": 42,
+          "end": 44
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "35-37",
+          "start": 35,
+          "end": 37
+        }
+      ],
+      "partners": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "41 (tail), 42-44, 102 (fragment)",
+          "start": 42,
+          "end": 44,
+          "common": [
+            41
+          ]
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "40 (fragment), 44 (tail), 45-46, 50 (fragment)",
+          "start": 45,
+          "end": 46,
+          "common": [
+            40
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "The Cook Who Has Traveled Thousands of Miles",
+      "episode_type": "canon",
+      "sentence": "41 (tail), 42-44, 102 (fragment)",
+      "wait": "worded_entry",
+      "why": "41 (tail)",
+      "writer": "manual",
+      "start": 42,
+      "end": 44,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "34, 40-44 (+102 graft)",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): anime swaps arc order: father-son cookoff (40-44) airs BEFORE Karaage Wars; eps 17-18 step back to 35-39"
+        }
+      ],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 33
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "34, 40-41",
+          "start": 34,
+          "end": 41
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "35-37",
+          "start": 35,
+          "end": 37
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 39
+        }
+      ],
+      "partners": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "34, 40-41",
+          "start": 34,
+          "end": 41,
+          "common": [
+            41
+          ]
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "40 (fragment), 44 (tail), 45-46, 50 (fragment)",
+          "start": 45,
+          "end": 46,
+          "common": [
+            44
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 19,
+      "episode_title": "The Chosen Ones",
+      "episode_type": "canon",
+      "sentence": "40 (fragment), 44 (tail), 45-46, 50 (fragment)",
+      "wait": "worded_entry",
+      "why": "40 (fragment)",
+      "writer": "manual",
+      "start": 45,
+      "end": 46,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "44-58 interleaved",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): Autumn Election prelims non-linear (presentations reordered); converges at ep 24 = 58-60"
+        }
+      ],
+      "before": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "35-37",
+          "start": 35,
+          "end": 37
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 39
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "46-48, 49-50 (fragments), 54 (fragment), 56 (fragment)",
+          "start": 46,
+          "end": 48
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "49-52, 55 (fragment), 57 (fragment)",
+          "start": 49,
+          "end": 52
+        }
+      ],
+      "partners": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "46-48, 49-50 (fragments), 54 (fragment), 56 (fragment)",
+          "start": 46,
+          "end": 48,
+          "common": [
+            46,
+            50
+          ]
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "49-52, 55 (fragment), 57 (fragment)",
+          "start": 49,
+          "end": 52,
+          "common": [
+            50
+          ]
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "41 (tail), 42-44, 102 (fragment)",
+          "start": 42,
+          "end": 44,
+          "common": [
+            44
+          ]
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "34, 40-41",
+          "start": 34,
+          "end": 41,
+          "common": [
+            40
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 20,
+      "episode_title": "The Dragon Lies Down and Ascends the Skies",
+      "episode_type": "canon",
+      "sentence": "46-48, 49-50 (fragments), 54 (fragment), 56 (fragment)",
+      "wait": "worded_entry",
+      "why": "49-50 (fragments)",
+      "writer": "manual",
+      "start": 46,
+      "end": 48,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "44-58 interleaved",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): Autumn Election prelims non-linear (presentations reordered); converges at ep 24 = 58-60"
+        }
+      ],
+      "before": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 39
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "40 (fragment), 44 (tail), 45-46, 50 (fragment)",
+          "start": 45,
+          "end": 46
+        }
+      ],
+      "after": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "49-52, 55 (fragment), 57 (fragment)",
+          "start": 49,
+          "end": 52
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "48 (fragment), 53, 55-57",
+          "start": 53,
+          "end": 57
+        }
+      ],
+      "partners": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "40 (fragment), 44 (tail), 45-46, 50 (fragment)",
+          "start": 45,
+          "end": 46,
+          "common": [
+            46,
+            50
+          ]
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "49-52, 55 (fragment), 57 (fragment)",
+          "start": 49,
+          "end": 52,
+          "common": [
+            49,
+            50
+          ]
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "48 (fragment), 53, 55-57",
+          "start": 53,
+          "end": 57,
+          "common": [
+            48,
+            56
+          ]
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "53 (fragment), 54, 55 (fragment), 58",
+          "start": 54,
+          "end": 58,
+          "common": [
+            54
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 21,
+      "episode_title": "The Unknown Known",
+      "episode_type": "canon",
+      "sentence": "49-52, 55 (fragment), 57 (fragment)",
+      "wait": "worded_entry",
+      "why": "55 (fragment)",
+      "writer": "manual",
+      "start": 49,
+      "end": 52,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "44-58 interleaved",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): Autumn Election prelims non-linear (presentations reordered); converges at ep 24 = 58-60"
+        }
+      ],
+      "before": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "40 (fragment), 44 (tail), 45-46, 50 (fragment)",
+          "start": 45,
+          "end": 46
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "46-48, 49-50 (fragments), 54 (fragment), 56 (fragment)",
+          "start": 46,
+          "end": 48
+        }
+      ],
+      "after": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "48 (fragment), 53, 55-57",
+          "start": 53,
+          "end": 57
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "53 (fragment), 54, 55 (fragment), 58",
+          "start": 54,
+          "end": 58
+        }
+      ],
+      "partners": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "46-48, 49-50 (fragments), 54 (fragment), 56 (fragment)",
+          "start": 46,
+          "end": 48,
+          "common": [
+            49,
+            50
+          ]
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "48 (fragment), 53, 55-57",
+          "start": 53,
+          "end": 57,
+          "common": [
+            55,
+            57
+          ]
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "40 (fragment), 44 (tail), 45-46, 50 (fragment)",
+          "start": 45,
+          "end": 46,
+          "common": [
+            50
+          ]
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "53 (fragment), 54, 55 (fragment), 58",
+          "start": 54,
+          "end": 58,
+          "common": [
+            55
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 22,
+      "episode_title": "Those Beyond Ordinary",
+      "episode_type": "canon",
+      "sentence": "48 (fragment), 53, 55-57",
+      "wait": "worded_entry",
+      "why": "48 (fragment)",
+      "writer": "manual",
+      "start": 53,
+      "end": 57,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "44-58 interleaved",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): Autumn Election prelims non-linear (presentations reordered); converges at ep 24 = 58-60"
+        }
+      ],
+      "before": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "46-48, 49-50 (fragments), 54 (fragment), 56 (fragment)",
+          "start": 46,
+          "end": 48
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "49-52, 55 (fragment), 57 (fragment)",
+          "start": 49,
+          "end": 52
+        }
+      ],
+      "after": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "53 (fragment), 54, 55 (fragment), 58",
+          "start": 54,
+          "end": 58
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 60
+        }
+      ],
+      "partners": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "49-52, 55 (fragment), 57 (fragment)",
+          "start": 49,
+          "end": 52,
+          "common": [
+            55,
+            57
+          ]
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "53 (fragment), 54, 55 (fragment), 58",
+          "start": 54,
+          "end": 58,
+          "common": [
+            53,
+            55
+          ]
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "46-48, 49-50 (fragments), 54 (fragment), 56 (fragment)",
+          "start": 46,
+          "end": 48,
+          "common": [
+            48,
+            56
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 23,
+      "episode_title": "A Recital of Blossoming Individuals",
+      "episode_type": "canon",
+      "sentence": "53 (fragment), 54, 55 (fragment), 58",
+      "wait": "worded_entry",
+      "why": "53 (fragment)",
+      "writer": "manual",
+      "start": 54,
+      "end": 58,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "44-58 interleaved",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): Autumn Election prelims non-linear (presentations reordered); converges at ep 24 = 58-60"
+        }
+      ],
+      "before": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "49-52, 55 (fragment), 57 (fragment)",
+          "start": 49,
+          "end": 52
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "48 (fragment), 53, 55-57",
+          "start": 53,
+          "end": 57
+        }
+      ],
+      "after": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 60
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 104
+        }
+      ],
+      "partners": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "48 (fragment), 53, 55-57",
+          "start": 53,
+          "end": 57,
+          "common": [
+            53,
+            55
+          ]
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "49-52, 55 (fragment), 57 (fragment)",
+          "start": 49,
+          "end": 52,
+          "common": [
+            55
+          ]
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "46-48, 49-50 (fragments), 54 (fragment), 56 (fragment)",
+          "start": 46,
+          "end": 48,
+          "common": [
+            54
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 46,
+      "episode_title": "Hunting the Survivors",
+      "episode_type": "canon",
+      "sentence": "149 (final reveal scene skipped), 152-155",
+      "wait": "worded_entry",
+      "why": "149 (final reveal scene skipped)",
+      "writer": "manual",
+      "start": 149,
+      "end": 155,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "149-151",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Corrected wording: what ep 46 skips is the Azami-Joichiro reveal/takeover material (end of ch 149 + chs 150-151), NOT the survivor-hunt matches - the survivor hunt (152-155) airs in ep 46 itself; the skipped reveal is backfilled in ep 49 (MAL ep-46 thread: 'skipped the Big Reveal and went straight for the Survivor's Hunt')."
+        }
+      ],
+      "before": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "131, 132, 133, 134",
+          "start": 131,
+          "end": 134
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "143-148",
+          "start": 143,
+          "end": 148
+        }
+      ],
+      "after": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "164-166, then 149-151 backfilled",
+          "start": 164,
+          "end": 166
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "172-175",
+          "start": 172,
+          "end": 175
+        }
+      ],
+      "partners": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "164-166, then 149-151 backfilled",
+          "start": 164,
+          "end": 166,
+          "common": [
+            149
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 49,
+      "episode_title": "The One Who Aims for the Summit",
+      "episode_type": "canon",
+      "sentence": "164-166, then 149-151 backfilled",
+      "wait": "uncountable_entry",
+      "why": "then 149-151 backfilled (no chapter span)",
+      "writer": "manual",
+      "start": 164,
+      "end": 166,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "149-151",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Corrected wording: what ep 46 skips is the Azami-Joichiro reveal/takeover material (end of ch 149 + chs 150-151), NOT the survivor-hunt matches - the survivor hunt (152-155) airs in ep 46 itself; the skipped reveal is backfilled in ep 49 (MAL ep-46 thread: 'skipped the Big Reveal and went straight for the Survivor's Hunt')."
+        }
+      ],
+      "before": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "143-148",
+          "start": 143,
+          "end": 148
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "149 (final reveal scene skipped), 152-155",
+          "start": 149,
+          "end": 155
+        }
+      ],
+      "after": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "172-175",
+          "start": 172,
+          "end": 175
+        },
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "188-192",
+          "start": 188,
+          "end": 192
+        }
+      ],
+      "partners": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "149 (final reveal scene skipped), 152-155",
+          "start": 149,
+          "end": 155,
+          "common": [
+            149
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 56,
+      "episode_title": "Declaration of War",
+      "episode_type": "canon",
+      "sentence": "193-194, 200-201",
+      "wait": "shared_chapter",
+      "why": "201, also ep 57",
+      "writer": "manual",
+      "start": 193,
+      "end": 201,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "195-199",
+          "note": "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): Zone membership: ep 57 sits inside the Joichiro-backstory lift (its 200-205 content airs BEFORE the 195-199 chapters, which follow as ep 58) - stored annotation tagged only eps 56 and 58; include 57 like the prelims zone tags every member episode. Zone facts otherwise unchanged."
+        }
+      ],
+      "before": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "172-175",
+          "start": 172,
+          "end": 175
+        },
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "188-192",
+          "start": 188,
+          "end": 192
+        }
+      ],
+      "after": [
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "201 (tail), 202-205",
+          "start": 202,
+          "end": 205
+        },
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "195-199, 205 (tail)",
+          "start": 195,
+          "end": 199
+        }
+      ],
+      "partners": [
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "201 (tail), 202-205",
+          "start": 202,
+          "end": 205,
+          "common": [
+            201
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 57,
+      "episode_title": "Erina's Diligent Studies",
+      "episode_type": "canon",
+      "sentence": "201 (tail), 202-205",
+      "wait": "worded_entry",
+      "why": "201 (tail)",
+      "writer": "manual",
+      "start": 202,
+      "end": 205,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "195-199",
+          "note": "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): Zone membership: ep 57 sits inside the Joichiro-backstory lift (its 200-205 content airs BEFORE the 195-199 chapters, which follow as ep 58) - stored annotation tagged only eps 56 and 58; include 57 like the prelims zone tags every member episode. Zone facts otherwise unchanged."
+        }
+      ],
+      "before": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "188-192",
+          "start": 188,
+          "end": 192
+        },
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "193-194, 200-201",
+          "start": 193,
+          "end": 201
+        }
+      ],
+      "after": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "195-199, 205 (tail)",
+          "start": 195,
+          "end": 199
+        },
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "206-209",
+          "start": 206,
+          "end": 209
+        }
+      ],
+      "partners": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "193-194, 200-201",
+          "start": 193,
+          "end": 201,
+          "common": [
+            201
+          ]
+        },
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "195-199, 205 (tail)",
+          "start": 195,
+          "end": 199,
+          "common": [
+            205
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 58,
+      "episode_title": "The Pioneer of the Wastelands",
+      "episode_type": "canon",
+      "sentence": "195-199, 205 (tail)",
+      "wait": "worded_entry",
+      "why": "205 (tail)",
+      "writer": "manual",
+      "start": 195,
+      "end": 199,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "195-199",
+          "note": "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): Zone membership: ep 57 sits inside the Joichiro-backstory lift (its 200-205 content airs BEFORE the 195-199 chapters, which follow as ep 58) - stored annotation tagged only eps 56 and 58; include 57 like the prelims zone tags every member episode. Zone facts otherwise unchanged."
+        }
+      ],
+      "before": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "193-194, 200-201",
+          "start": 193,
+          "end": 201
+        },
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "201 (tail), 202-205",
+          "start": 202,
+          "end": 205
+        }
+      ],
+      "after": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "206-209",
+          "start": 206,
+          "end": 209
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "210-211 (211 partial), 215-216",
+          "start": 210,
+          "end": 216
+        }
+      ],
+      "partners": [
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "201 (tail), 202-205",
+          "start": 202,
+          "end": 205,
+          "common": [
+            205
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 60,
+      "episode_title": "Bearing Polar Star Dormitory",
+      "episode_type": "canon",
+      "sentence": "210-211 (211 partial), 215-216",
+      "wait": "worded_entry",
+      "why": "210-211 (211 partial)",
+      "writer": "manual",
+      "start": 210,
+      "end": 216,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "210-217",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Refined: ep 60 covers 210 + first part of 211, then jumps to 215-216; ep 61 resumes 211 (not from scratch), covers 211-214, closes 217. Stored zone said ep 60 = 215-216 only and omitted 210/211-part."
+        }
+      ],
+      "before": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "195-199, 205 (tail)",
+          "start": 195,
+          "end": 199
+        },
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "206-209",
+          "start": 206,
+          "end": 209
+        }
+      ],
+      "after": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 217
+        },
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 264
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

@@ -1,0 +1,1354 @@
+{
+  "series_id": "gantz",
+  "title": "Gantz",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "It's the Beginning of a Brand New Day",
+      "episode_type": "mixed",
+      "sentence": "1-4 (ch 4 split with ep 2); plus anime-only Bum Hunter (Muroto) closing scene",
+      "wait": "worded_entry",
+      "why": "1-4 (ch 4 split with ep 2)",
+      "writer": "manual",
+      "start": 1,
+      "end": 4,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "n/a",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): anime-only closing scene introduces Bum Hunter Hajime Muroto (seed of the filler ending) — reason for the 'mixed' typing"
+        }
+      ],
+      "before": [],
+      "after": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "4 (tail)-10 (ch 10 split with ep 3)",
+          "start": 4,
+          "end": 10
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "10 (tail)-17",
+          "start": 10,
+          "end": 17
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "4 (tail)-10 (ch 10 split with ep 3)",
+          "start": 4,
+          "end": 10,
+          "common": [
+            4
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 2,
+      "episode_title": "They Aren't Human",
+      "episode_type": "canon",
+      "sentence": "4 (tail)-10 (ch 10 split with ep 3)",
+      "wait": "uncountable_entry",
+      "why": "4 (tail)-10 (ch 10 split with ep 3) (no chapter span)",
+      "writer": "manual",
+      "start": 4,
+      "end": 10,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "mixed",
+          "sentence": "1-4 (ch 4 split with ep 2); plus anime-only Bum Hunter (Muroto) closing scene",
+          "start": 1,
+          "end": 4
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "10 (tail)-17",
+          "start": 10,
+          "end": 17
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "18-22 (chs 21-22 interleaved with ep 5)",
+          "start": 18,
+          "end": 22
+        }
+      ],
+      "partners": [
+        {
+          "episode": 1,
+          "episode_type": "mixed",
+          "sentence": "1-4 (ch 4 split with ep 2); plus anime-only Bum Hunter (Muroto) closing scene",
+          "start": 1,
+          "end": 4,
+          "common": [
+            4
+          ]
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "10 (tail)-17",
+          "start": 10,
+          "end": 17,
+          "common": [
+            10
+          ]
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "80 (all but its opening page or two — ch 80 split with ep 20) - 90, heavily compressed: eleven chapters in one episode; ch 90 is carried to its final page (Kurono alone in the Gantz room, 8 pts / 46 total, then leaving)",
+          "start": 80,
+          "end": 90,
+          "common": [
+            8
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 3,
+      "episode_title": "Kei, You're Awesome!",
+      "episode_type": "canon",
+      "sentence": "10 (tail)-17",
+      "wait": "uncountable_entry",
+      "why": "10 (tail)-17 (no chapter span)",
+      "writer": "manual",
+      "start": 10,
+      "end": 17,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "mixed",
+          "sentence": "1-4 (ch 4 split with ep 2); plus anime-only Bum Hunter (Muroto) closing scene",
+          "start": 1,
+          "end": 4
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "4 (tail)-10 (ch 10 split with ep 3)",
+          "start": 4,
+          "end": 10
+        }
+      ],
+      "after": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "18-22 (chs 21-22 interleaved with ep 5)",
+          "start": 18,
+          "end": 22
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "21-22 (tails) + 23-25 (ch 25 split with ep 6)",
+          "start": 21,
+          "end": 25
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "4 (tail)-10 (ch 10 split with ep 3)",
+          "start": 4,
+          "end": 10,
+          "common": [
+            10
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 4,
+      "episode_title": "OK, Here Are Your Scores",
+      "episode_type": "canon",
+      "sentence": "18-22 (chs 21-22 interleaved with ep 5)",
+      "wait": "worded_entry",
+      "why": "18-22 (chs 21-22 interleaved with ep 5)",
+      "writer": "manual",
+      "start": 18,
+      "end": 22,
+      "notes": [],
+      "before": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "4 (tail)-10 (ch 10 split with ep 3)",
+          "start": 4,
+          "end": 10
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "10 (tail)-17",
+          "start": 10,
+          "end": 17
+        }
+      ],
+      "after": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "21-22 (tails) + 23-25 (ch 25 split with ep 6)",
+          "start": 21,
+          "end": 25
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "25 (tail) + 26; intro scenes grafted forward from chs 27/29 (Kato's brother, Tetsuo, Ryota+grandmother)",
+          "start": 26,
+          "end": 26
+        }
+      ],
+      "partners": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "21-22 (tails) + 23-25 (ch 25 split with ep 6)",
+          "start": 21,
+          "end": 25,
+          "common": [
+            21,
+            22
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 5,
+      "episode_title": "Then That Means, at That Time...",
+      "episode_type": "canon",
+      "sentence": "21-22 (tails) + 23-25 (ch 25 split with ep 6)",
+      "wait": "uncountable_entry",
+      "why": "21-22 (tails) + 23-25 (ch 25 split with ep 6) (no chapter span)",
+      "writer": "manual",
+      "start": 21,
+      "end": 25,
+      "notes": [],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "10 (tail)-17",
+          "start": 10,
+          "end": 17
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "18-22 (chs 21-22 interleaved with ep 5)",
+          "start": 18,
+          "end": 22
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "25 (tail) + 26; intro scenes grafted forward from chs 27/29 (Kato's brother, Tetsuo, Ryota+grandmother)",
+          "start": 26,
+          "end": 26
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "27-28 (Kato vs bullies, Kishimoto clone/old home) + slivers of 29-30 (Hojo/stalker intro)",
+          "start": 27,
+          "end": 28
+        }
+      ],
+      "partners": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "18-22 (chs 21-22 interleaved with ep 5)",
+          "start": 18,
+          "end": 22,
+          "common": [
+            21,
+            22
+          ]
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "25 (tail) + 26; intro scenes grafted forward from chs 27/29 (Kato's brother, Tetsuo, Ryota+grandmother)",
+          "start": 26,
+          "end": 26,
+          "common": [
+            25
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 6,
+      "episode_title": "All Right!",
+      "episode_type": "canon",
+      "sentence": "25 (tail) + 26; intro scenes grafted forward from chs 27/29 (Kato's brother, Tetsuo, Ryota+grandmother)",
+      "wait": "uncountable_entry",
+      "why": "25 (tail) + 26 (no chapter span)",
+      "writer": "manual",
+      "start": 26,
+      "end": 26,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "27-30",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): character-intro scenes (Kato's brother/aunt, Tetsuo's gang, Ryota+grandmother, Hojo/stalker) redistributed across eps 6-7 ahead of their manga order"
+        }
+      ],
+      "before": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "18-22 (chs 21-22 interleaved with ep 5)",
+          "start": 18,
+          "end": 22
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "21-22 (tails) + 23-25 (ch 25 split with ep 6)",
+          "start": 21,
+          "end": 25
+        }
+      ],
+      "after": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "27-28 (Kato vs bullies, Kishimoto clone/old home) + slivers of 29-30 (Hojo/stalker intro)",
+          "start": 27,
+          "end": 28
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "29-31 (biker gang / Hojo deaths, second summons; ch 31 split with ep 9)",
+          "start": 29,
+          "end": 31
+        }
+      ],
+      "partners": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "21-22 (tails) + 23-25 (ch 25 split with ep 6)",
+          "start": 21,
+          "end": 25,
+          "common": [
+            25
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 7,
+      "episode_title": "We're After You",
+      "episode_type": "canon",
+      "sentence": "27-28 (Kato vs bullies, Kishimoto clone/old home) + slivers of 29-30 (Hojo/stalker intro)",
+      "wait": "uncountable_entry",
+      "why": "27-28 (Kato vs bullies, Kishimoto clone/old home) + slivers of 29-30 (Hojo/stalker intro) (no chapter span)",
+      "writer": "manual",
+      "start": 27,
+      "end": 28,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "27-30",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): character-intro scenes (Kato's brother/aunt, Tetsuo's gang, Ryota+grandmother, Hojo/stalker) redistributed across eps 6-7 ahead of their manga order"
+        }
+      ],
+      "before": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "21-22 (tails) + 23-25 (ch 25 split with ep 6)",
+          "start": 21,
+          "end": 25
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "25 (tail) + 26; intro scenes grafted forward from chs 27/29 (Kato's brother, Tetsuo, Ryota+grandmother)",
+          "start": 26,
+          "end": 26
+        }
+      ],
+      "after": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "29-31 (biker gang / Hojo deaths, second summons; ch 31 split with ep 9)",
+          "start": 29,
+          "end": 31
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "31 (tail)-34 (ch 34 split with ep 10); opens with ch 32 'Forgotten' content",
+          "start": 31,
+          "end": 34
+        }
+      ],
+      "partners": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "29-31 (biker gang / Hojo deaths, second summons; ch 31 split with ep 9)",
+          "start": 29,
+          "end": 31,
+          "common": [
+            29,
+            30
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 8,
+      "episode_title": "Uh-oh!",
+      "episode_type": "canon",
+      "sentence": "29-31 (biker gang / Hojo deaths, second summons; ch 31 split with ep 9)",
+      "wait": "worded_entry",
+      "why": "29-31 (biker gang / Hojo deaths, second summons; ch 31 split with ep 9)",
+      "writer": "manual",
+      "start": 29,
+      "end": 31,
+      "notes": [],
+      "before": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "25 (tail) + 26; intro scenes grafted forward from chs 27/29 (Kato's brother, Tetsuo, Ryota+grandmother)",
+          "start": 26,
+          "end": 26
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "27-28 (Kato vs bullies, Kishimoto clone/old home) + slivers of 29-30 (Hojo/stalker intro)",
+          "start": 27,
+          "end": 28
+        }
+      ],
+      "after": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "31 (tail)-34 (ch 34 split with ep 10); opens with ch 32 'Forgotten' content",
+          "start": 31,
+          "end": 34
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "34 (tail)-38 (ch 38 split with ep 11)",
+          "start": 34,
+          "end": 38
+        }
+      ],
+      "partners": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "27-28 (Kato vs bullies, Kishimoto clone/old home) + slivers of 29-30 (Hojo/stalker intro)",
+          "start": 27,
+          "end": 28,
+          "common": [
+            29,
+            30
+          ]
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "31 (tail)-34 (ch 34 split with ep 10); opens with ch 32 'Forgotten' content",
+          "start": 31,
+          "end": 34,
+          "common": [
+            31
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 9,
+      "episode_title": "Kill It There!",
+      "episode_type": "canon",
+      "sentence": "31 (tail)-34 (ch 34 split with ep 10); opens with ch 32 'Forgotten' content",
+      "wait": "uncountable_entry",
+      "why": "31 (tail)-34 (ch 34 split with ep 10) (no chapter span)",
+      "writer": "manual",
+      "start": 31,
+      "end": 34,
+      "notes": [],
+      "before": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "27-28 (Kato vs bullies, Kishimoto clone/old home) + slivers of 29-30 (Hojo/stalker intro)",
+          "start": 27,
+          "end": 28
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "29-31 (biker gang / Hojo deaths, second summons; ch 31 split with ep 9)",
+          "start": 29,
+          "end": 31
+        }
+      ],
+      "after": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "34 (tail)-38 (ch 38 split with ep 11)",
+          "start": 34,
+          "end": 38
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "38 (tail)-41 (clean boundary with ep 12)",
+          "start": 38,
+          "end": 41
+        }
+      ],
+      "partners": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "29-31 (biker gang / Hojo deaths, second summons; ch 31 split with ep 9)",
+          "start": 29,
+          "end": 31,
+          "common": [
+            31
+          ]
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "34 (tail)-38 (ch 38 split with ep 11)",
+          "start": 34,
+          "end": 38,
+          "common": [
+            34
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 10,
+      "episode_title": "Yuuzou-kun?",
+      "episode_type": "canon",
+      "sentence": "34 (tail)-38 (ch 38 split with ep 11)",
+      "wait": "uncountable_entry",
+      "why": "34 (tail)-38 (ch 38 split with ep 11) (no chapter span)",
+      "writer": "manual",
+      "start": 34,
+      "end": 38,
+      "notes": [],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "29-31 (biker gang / Hojo deaths, second summons; ch 31 split with ep 9)",
+          "start": 29,
+          "end": 31
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "31 (tail)-34 (ch 34 split with ep 10); opens with ch 32 'Forgotten' content",
+          "start": 31,
+          "end": 34
+        }
+      ],
+      "after": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "38 (tail)-41 (clean boundary with ep 12)",
+          "start": 38,
+          "end": 41
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "42-46 (ch 46 split with ep 13)",
+          "start": 42,
+          "end": 46
+        }
+      ],
+      "partners": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "31 (tail)-34 (ch 34 split with ep 10); opens with ch 32 'Forgotten' content",
+          "start": 31,
+          "end": 34,
+          "common": [
+            34
+          ]
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "38 (tail)-41 (clean boundary with ep 12)",
+          "start": 38,
+          "end": 41,
+          "common": [
+            38
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 11,
+      "episode_title": "I Can't Shoot Him",
+      "episode_type": "canon",
+      "sentence": "38 (tail)-41 (clean boundary with ep 12)",
+      "wait": "uncountable_entry",
+      "why": "38 (tail)-41 (clean boundary with ep 12) (no chapter span)",
+      "writer": "manual",
+      "start": 38,
+      "end": 41,
+      "notes": [],
+      "before": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "31 (tail)-34 (ch 34 split with ep 10); opens with ch 32 'Forgotten' content",
+          "start": 31,
+          "end": 34
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "34 (tail)-38 (ch 38 split with ep 11)",
+          "start": 34,
+          "end": 38
+        }
+      ],
+      "after": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "42-46 (ch 46 split with ep 13)",
+          "start": 42,
+          "end": 46
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "46 (tail)-53 (Tanaka boss defeated)",
+          "start": 46,
+          "end": 53
+        }
+      ],
+      "partners": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "34 (tail)-38 (ch 38 split with ep 11)",
+          "start": 34,
+          "end": 38,
+          "common": [
+            38
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 12,
+      "episode_title": "Please stay here, Katou-kun",
+      "episode_type": "canon",
+      "sentence": "42-46 (ch 46 split with ep 13)",
+      "wait": "worded_entry",
+      "why": "42-46 (ch 46 split with ep 13)",
+      "writer": "manual",
+      "start": 42,
+      "end": 46,
+      "notes": [],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "34 (tail)-38 (ch 38 split with ep 11)",
+          "start": 34,
+          "end": 38
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "38 (tail)-41 (clean boundary with ep 12)",
+          "start": 38,
+          "end": 41
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "46 (tail)-53 (Tanaka boss defeated)",
+          "start": 46,
+          "end": 53
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "54-55 (Tanaka aftermath; ch 55 split with ep 15)",
+          "start": 54,
+          "end": 55
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "46 (tail)-53 (Tanaka boss defeated)",
+          "start": 46,
+          "end": 53,
+          "common": [
+            46
+          ]
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "80 (all but its opening page or two — ch 80 split with ep 20) - 90, heavily compressed: eleven chapters in one episode; ch 90 is carried to its final page (Kurono alone in the Gantz room, 8 pts / 46 total, then leaving)",
+          "start": 80,
+          "end": 90,
+          "common": [
+            46
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 13,
+      "episode_title": "Please Die...",
+      "episode_type": "canon",
+      "sentence": "46 (tail)-53 (Tanaka boss defeated)",
+      "wait": "uncountable_entry",
+      "why": "46 (tail)-53 (Tanaka boss defeated) (no chapter span)",
+      "writer": "manual",
+      "start": 46,
+      "end": 53,
+      "notes": [],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "38 (tail)-41 (clean boundary with ep 12)",
+          "start": 38,
+          "end": 41
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "42-46 (ch 46 split with ep 13)",
+          "start": 42,
+          "end": 46
+        }
+      ],
+      "after": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "54-55 (Tanaka aftermath; ch 55 split with ep 15)",
+          "start": 54,
+          "end": 55
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "55 (tail)-59 (ch 59 split with ep 16)",
+          "start": 55,
+          "end": 59
+        }
+      ],
+      "partners": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "42-46 (ch 46 split with ep 13)",
+          "start": 42,
+          "end": 46,
+          "common": [
+            46
+          ]
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "80 (all but its opening page or two — ch 80 split with ep 20) - 90, heavily compressed: eleven chapters in one episode; ch 90 is carried to its final page (Kurono alone in the Gantz room, 8 pts / 46 total, then leaving)",
+          "start": 80,
+          "end": 90,
+          "common": [
+            46
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 14,
+      "episode_title": "Goodbye...",
+      "episode_type": "canon",
+      "sentence": "54-55 (Tanaka aftermath; ch 55 split with ep 15)",
+      "wait": "worded_entry",
+      "why": "54-55 (Tanaka aftermath; ch 55 split with ep 15)",
+      "writer": "manual",
+      "start": 54,
+      "end": 55,
+      "notes": [],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "42-46 (ch 46 split with ep 13)",
+          "start": 42,
+          "end": 46
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "46 (tail)-53 (Tanaka boss defeated)",
+          "start": 46,
+          "end": 53
+        }
+      ],
+      "after": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "55 (tail)-59 (ch 59 split with ep 16)",
+          "start": 55,
+          "end": 59
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "59 (tail)-62 (ch 62 split with ep 17)",
+          "start": 59,
+          "end": 62
+        }
+      ],
+      "partners": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "55 (tail)-59 (ch 59 split with ep 16)",
+          "start": 55,
+          "end": 59,
+          "common": [
+            55
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 15,
+      "episode_title": "Go Fast!",
+      "episode_type": "canon",
+      "sentence": "55 (tail)-59 (ch 59 split with ep 16)",
+      "wait": "uncountable_entry",
+      "why": "55 (tail)-59 (ch 59 split with ep 16) (no chapter span)",
+      "writer": "manual",
+      "start": 55,
+      "end": 59,
+      "notes": [],
+      "before": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "46 (tail)-53 (Tanaka boss defeated)",
+          "start": 46,
+          "end": 53
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "54-55 (Tanaka aftermath; ch 55 split with ep 15)",
+          "start": 54,
+          "end": 55
+        }
+      ],
+      "after": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "59 (tail)-62 (ch 62 split with ep 17)",
+          "start": 59,
+          "end": 62
+        },
+        {
+          "episode": 17,
+          "episode_type": "mixed",
+          "sentence": "62 (tail)-64; plus anime-only Bum Hunter (Kajiura) intro scene",
+          "start": 62,
+          "end": 64
+        }
+      ],
+      "partners": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "54-55 (Tanaka aftermath; ch 55 split with ep 15)",
+          "start": 54,
+          "end": 55,
+          "common": [
+            55
+          ]
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "59 (tail)-62 (ch 62 split with ep 17)",
+          "start": 59,
+          "end": 62,
+          "common": [
+            59
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "It's Me!",
+      "episode_type": "canon",
+      "sentence": "59 (tail)-62 (ch 62 split with ep 17)",
+      "wait": "uncountable_entry",
+      "why": "59 (tail)-62 (ch 62 split with ep 17) (no chapter span)",
+      "writer": "manual",
+      "start": 59,
+      "end": 62,
+      "notes": [],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "54-55 (Tanaka aftermath; ch 55 split with ep 15)",
+          "start": 54,
+          "end": 55
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "55 (tail)-59 (ch 59 split with ep 16)",
+          "start": 55,
+          "end": 59
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "mixed",
+          "sentence": "62 (tail)-64; plus anime-only Bum Hunter (Kajiura) intro scene",
+          "start": 62,
+          "end": 64
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "64 (tail)-68 (ch 68 split with ep 19)",
+          "start": 64,
+          "end": 68
+        }
+      ],
+      "partners": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "55 (tail)-59 (ch 59 split with ep 16)",
+          "start": 55,
+          "end": 59,
+          "common": [
+            59
+          ]
+        },
+        {
+          "episode": 17,
+          "episode_type": "mixed",
+          "sentence": "62 (tail)-64; plus anime-only Bum Hunter (Kajiura) intro scene",
+          "start": 62,
+          "end": 64,
+          "common": [
+            62
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "Is It OK to Shoot Them?",
+      "episode_type": "mixed",
+      "sentence": "62 (tail)-64; plus anime-only Bum Hunter (Kajiura) intro scene",
+      "wait": "uncountable_entry",
+      "why": "62 (tail)-64 (no chapter span)",
+      "writer": "manual",
+      "start": 62,
+      "end": 64,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "n/a",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): anime-only scene introduces second Bum Hunter Ryuji Kajiura — reason for the 'mixed' typing"
+        }
+      ],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "55 (tail)-59 (ch 59 split with ep 16)",
+          "start": 55,
+          "end": 59
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "59 (tail)-62 (ch 62 split with ep 17)",
+          "start": 59,
+          "end": 62
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "64 (tail)-68 (ch 68 split with ep 19)",
+          "start": 64,
+          "end": 68
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "68 (tail)-74 (ch 74 split with ep 20)",
+          "start": 68,
+          "end": 74
+        }
+      ],
+      "partners": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "59 (tail)-62 (ch 62 split with ep 17)",
+          "start": 59,
+          "end": 62,
+          "common": [
+            62
+          ]
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "64 (tail)-68 (ch 68 split with ep 19)",
+          "start": 64,
+          "end": 68,
+          "common": [
+            64
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 18,
+      "episode_title": "Welcome Back",
+      "episode_type": "canon",
+      "sentence": "64 (tail)-68 (ch 68 split with ep 19)",
+      "wait": "uncountable_entry",
+      "why": "64 (tail)-68 (ch 68 split with ep 19) (no chapter span)",
+      "writer": "manual",
+      "start": 64,
+      "end": 68,
+      "notes": [],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "59 (tail)-62 (ch 62 split with ep 17)",
+          "start": 59,
+          "end": 62
+        },
+        {
+          "episode": 17,
+          "episode_type": "mixed",
+          "sentence": "62 (tail)-64; plus anime-only Bum Hunter (Kajiura) intro scene",
+          "start": 62,
+          "end": 64
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "68 (tail)-74 (ch 74 split with ep 20)",
+          "start": 68,
+          "end": 74
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "74 (tail)-80 (ch 80 split with ep 21)",
+          "start": 74,
+          "end": 80
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "mixed",
+          "sentence": "62 (tail)-64; plus anime-only Bum Hunter (Kajiura) intro scene",
+          "start": 62,
+          "end": 64,
+          "common": [
+            64
+          ]
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "68 (tail)-74 (ch 74 split with ep 20)",
+          "start": 68,
+          "end": 74,
+          "common": [
+            68
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 19,
+      "episode_title": "What the Hell is This?",
+      "episode_type": "canon",
+      "sentence": "68 (tail)-74 (ch 74 split with ep 20)",
+      "wait": "uncountable_entry",
+      "why": "68 (tail)-74 (ch 74 split with ep 20) (no chapter span)",
+      "writer": "manual",
+      "start": 68,
+      "end": 74,
+      "notes": [],
+      "before": [
+        {
+          "episode": 17,
+          "episode_type": "mixed",
+          "sentence": "62 (tail)-64; plus anime-only Bum Hunter (Kajiura) intro scene",
+          "start": 62,
+          "end": 64
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "64 (tail)-68 (ch 68 split with ep 19)",
+          "start": 64,
+          "end": 68
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "74 (tail)-80 (ch 80 split with ep 21)",
+          "start": 74,
+          "end": 80
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "80 (all but its opening page or two — ch 80 split with ep 20) - 90, heavily compressed: eleven chapters in one episode; ch 90 is carried to its final page (Kurono alone in the Gantz room, 8 pts / 46 total, then leaving)",
+          "start": 80,
+          "end": 90
+        }
+      ],
+      "partners": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "64 (tail)-68 (ch 68 split with ep 19)",
+          "start": 64,
+          "end": 68,
+          "common": [
+            68
+          ]
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "74 (tail)-80 (ch 80 split with ep 21)",
+          "start": 74,
+          "end": 80,
+          "common": [
+            74
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 20,
+      "episode_title": "Shoot Me!",
+      "episode_type": "canon",
+      "sentence": "74 (tail)-80 (ch 80 split with ep 21)",
+      "wait": "uncountable_entry",
+      "why": "74 (tail)-80 (ch 80 split with ep 21) (no chapter span)",
+      "writer": "manual",
+      "start": 74,
+      "end": 80,
+      "notes": [],
+      "before": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "64 (tail)-68 (ch 68 split with ep 19)",
+          "start": 64,
+          "end": 68
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "68 (tail)-74 (ch 74 split with ep 20)",
+          "start": 68,
+          "end": 74
+        }
+      ],
+      "after": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "80 (all but its opening page or two — ch 80 split with ep 20) - 90, heavily compressed: eleven chapters in one episode; ch 90 is carried to its final page (Kurono alone in the Gantz room, 8 pts / 46 total, then leaving)",
+          "start": 80,
+          "end": 90
+        }
+      ],
+      "partners": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "68 (tail)-74 (ch 74 split with ep 20)",
+          "start": 68,
+          "end": 74,
+          "common": [
+            74
+          ]
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "80 (all but its opening page or two — ch 80 split with ep 20) - 90, heavily compressed: eleven chapters in one episode; ch 90 is carried to its final page (Kurono alone in the Gantz room, 8 pts / 46 total, then leaving)",
+          "start": 80,
+          "end": 90,
+          "common": [
+            80
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 21,
+      "episode_title": "Brother?",
+      "episode_type": "canon",
+      "sentence": "80 (all but its opening page or two — ch 80 split with ep 20) - 90, heavily compressed: eleven chapters in one episode; ch 90 is carried to its final page (Kurono alone in the Gantz room, 8 pts / 46 total, then leaving)",
+      "wait": "uncountable_entry",
+      "why": "80 (all but its opening page or two — ch 80 split with ep 20) - 90 (no chapter span)",
+      "writer": "manual",
+      "start": 80,
+      "end": 90,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "80-90",
+          "note": "research-tier batch 20 wave 1 (2026-08-27, the honest terminal; verified R24, Sean ruled): Eleven chapters compressed into one episode (the deaths of Tomashiro/Yuta, Sakuraoka, Togo and Kato in ~22 minutes). Refines the stored wording: the MISSION's ending is faithful — Kato kills the Kannon and is run through by its tail (chs 88-89), Kurono returns alone (90); the ALTERATION begins after ch 90, with the anime-original 玄野星人篇."
+        }
+      ],
+      "before": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "68 (tail)-74 (ch 74 split with ep 20)",
+          "start": 68,
+          "end": 74
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "74 (tail)-80 (ch 80 split with ep 21)",
+          "start": 74,
+          "end": 80
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "74 (tail)-80 (ch 80 split with ep 21)",
+          "start": 74,
+          "end": 80,
+          "common": [
+            80
+          ]
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "46 (tail)-53 (Tanaka boss defeated)",
+          "start": 46,
+          "end": 53,
+          "common": [
+            46
+          ]
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "42-46 (ch 46 split with ep 13)",
+          "start": 42,
+          "end": 46,
+          "common": [
+            46
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

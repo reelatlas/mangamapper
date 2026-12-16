@@ -1,0 +1,654 @@
+{
+ "series_id": "kenichi-the-mightiest-disciple",
+ "lists": [
+  {
+   "episode": 51,
+   "sentence": "144, 145 (elements only; bulk of 145 in ep 53)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 144,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "144"
+    },
+    {
+     "chapter": 145,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "145 (elements only; bulk of 145 in ep 53)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 53 lists 145 bare; this list's words say bulk is in ep 53."
+  },
+  {
+   "episode": 52,
+   "sentence": "158-166 (Spark arc; wiki marks 157, the arc opening, as unadapted — OVA page says 'most of the Spark arc')",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 158,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "158-166"
+    },
+    {
+     "chapter": 159,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "158-166"
+    },
+    {
+     "chapter": 160,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "158-166"
+    },
+    {
+     "chapter": 161,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "158-166"
+    },
+    {
+     "chapter": 162,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "158-166"
+    },
+    {
+     "chapter": 163,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "158-166"
+    },
+    {
+     "chapter": 164,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "158-166"
+    },
+    {
+     "chapter": 165,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "158-166"
+    },
+    {
+     "chapter": 166,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "158-166"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 157,
+     "why": "wiki marks 157, the arc opening, as unadapted"
+    }
+   ],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 53,
+   "sentence": "145-146, 148-150 (147 unmarked on wiki chapter page but inside the Eclair arc 144-150 — presumed covered)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 145,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "145-146"
+    },
+    {
+     "chapter": 146,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "145-146"
+    },
+    {
+     "chapter": 148,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "148-150"
+    },
+    {
+     "chapter": 149,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "148-150"
+    },
+    {
+     "chapter": 150,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "148-150"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 144,
+     "why": "named only as the start of the Eclair arc 144-150; ep 51 has it"
+    },
+    {
+     "chapter": 147,
+     "why": "unmarked on wiki chapter page, only 'presumed covered'"
+    }
+   ],
+   "question": null,
+   "remark": "Ep 51 says only elements of 145 are there, so 145 stays whole here. 147 is inside START-END but the sentence only presumes it."
+  },
+  {
+   "episode": 54,
+   "sentence": "167, 170-172 (168-169 unmarked on wiki chapter pages — possibly compressed or skipped)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 167,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "167"
+    },
+    {
+     "chapter": 170,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "170-172"
+    },
+    {
+     "chapter": 171,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "170-172"
+    },
+    {
+     "chapter": 172,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "170-172"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 168,
+     "why": "unmarked, possibly compressed or skipped"
+    },
+    {
+     "chapter": 169,
+     "why": "unmarked, possibly compressed or skipped"
+    }
+   ],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 55,
+   "sentence": "106-109 (Apachai Flashback arc — the exact chapters the 2006 TV series skipped between our eps 39-40)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 106,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "106-109"
+    },
+    {
+     "chapter": 107,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "106-109"
+    },
+    {
+     "chapter": 108,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "106-109"
+    },
+    {
+     "chapter": 109,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "106-109"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 2006,
+     "why": "a year (the 2006 TV series), not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 57,
+   "sentence": "178-179, 180 (first half only per Battle 180 infobox)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 178,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "178-179"
+    },
+    {
+     "chapter": 179,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "178-179"
+    },
+    {
+     "chapter": 180,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "180 (first half only per Battle 180 infobox)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 58,
+   "sentence": "173-174 (Takeda finds James Shiba — deferred from earlier in the YOMI Introduction arc)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 173,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "173-174"
+    },
+    {
+     "chapter": 174,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "173-174"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Words say 'deferred from earlier'; within START-END, no scene named."
+  },
+  {
+   "episode": 59,
+   "sentence": "193-195 (Bankruptcy-arc underground-arena core; arc opening 189-192 skipped)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 193,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "193-195"
+    },
+    {
+     "chapter": 194,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "193-195"
+    },
+    {
+     "chapter": 195,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "193-195"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 189,
+     "why": "arc opening 189-192 skipped"
+    },
+    {
+     "chapter": 190,
+     "why": "arc opening 189-192 skipped"
+    },
+    {
+     "chapter": 191,
+     "why": "arc opening 189-192 skipped"
+    },
+    {
+     "chapter": 192,
+     "why": "arc opening 189-192 skipped"
+    }
+   ],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 60,
+   "sentence": "181-184 (184 concludes in ep 61)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 181,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "181-184"
+    },
+    {
+     "chapter": 182,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "181-184"
+    },
+    {
+     "chapter": 183,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "181-184"
+    },
+    {
+     "chapter": 184,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "181-184"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "'184 concludes in ep 61': 184 is split; ep 61 has '184 (conclusion)'."
+  },
+  {
+   "episode": 61,
+   "sentence": "184 (conclusion), 185-188, 196 (first half — epilogue graft: the DofD invitation)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 184,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "184 (conclusion)"
+    },
+    {
+     "chapter": 185,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "185-188"
+    },
+    {
+     "chapter": 186,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "185-188"
+    },
+    {
+     "chapter": 187,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "185-188"
+    },
+    {
+     "chapter": 188,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "185-188"
+    },
+    {
+     "chapter": 196,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "196 (first half — epilogue graft: the DofD invitation)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  }
+ ]
+}

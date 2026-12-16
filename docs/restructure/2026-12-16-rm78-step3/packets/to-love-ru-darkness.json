@@ -1,0 +1,914 @@
+{
+  "series_id": "to-love-ru-darkness",
+  "title": "To Love Ru Darkness",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 2,
+      "episode_title": "Doubt and Dish",
+      "episode_type": "canon",
+      "sentence": "2, 3 (first half)",
+      "wait": "worded_entry",
+      "why": "3 (first half)",
+      "writer": "manual",
+      "start": 2,
+      "end": 3,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1",
+          "start": 1,
+          "end": 1
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3 (second half: Psycho Dive dream, Mea learns of the harem plan), 4",
+          "start": 3,
+          "end": 4
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "5-6",
+          "start": 5,
+          "end": 6
+        }
+      ],
+      "partners": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3 (second half: Psycho Dive dream, Mea learns of the harem plan), 4",
+          "start": 3,
+          "end": 4,
+          "common": [
+            3
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 3,
+      "episode_title": "Each Speculation",
+      "episode_type": "canon",
+      "sentence": "3 (second half: Psycho Dive dream, Mea learns of the harem plan), 4",
+      "wait": "worded_entry",
+      "why": "3 (second half: Psycho Dive dream, Mea learns of the harem plan)",
+      "writer": "manual",
+      "start": 3,
+      "end": 4,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2, 3 (first half)",
+          "start": 2,
+          "end": 3
+        }
+      ],
+      "after": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "5-6",
+          "start": 5,
+          "end": 6
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "7, 8 (most)",
+          "start": 7,
+          "end": 8
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2, 3 (first half)",
+          "start": 2,
+          "end": 3,
+          "common": [
+            3
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 5,
+      "episode_title": "A Man? Woman ~The Changing Ones~",
+      "episode_type": "canon",
+      "sentence": "7, 8 (most)",
+      "wait": "worded_entry",
+      "why": "8 (most)",
+      "writer": "manual",
+      "start": 7,
+      "end": 8,
+      "notes": [],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3 (second half: Psycho Dive dream, Mea learns of the harem plan), 4",
+          "start": 3,
+          "end": 4
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "5-6",
+          "start": 5,
+          "end": 6
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "8 (tail: Momo's lesson to Riko, Mea joins the harem plan), 9",
+          "start": 9,
+          "end": 9
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "10",
+          "start": 10,
+          "end": 10
+        }
+      ],
+      "partners": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "8 (tail: Momo's lesson to Riko, Mea joins the harem plan), 9",
+          "start": 9,
+          "end": 9,
+          "common": [
+            8
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 6,
+      "episode_title": "Metamorphose ~Time for a Change...~",
+      "episode_type": "canon",
+      "sentence": "8 (tail: Momo's lesson to Riko, Mea joins the harem plan), 9",
+      "wait": "worded_entry",
+      "why": "8 (tail: Momo's lesson to Riko, Mea joins the harem plan)",
+      "writer": "manual",
+      "start": 9,
+      "end": 9,
+      "notes": [],
+      "before": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "5-6",
+          "start": 5,
+          "end": 6
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "7, 8 (most)",
+          "start": 7,
+          "end": 8
+        }
+      ],
+      "after": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "10",
+          "start": 10,
+          "end": 10
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "12, First Love (vol 3 bonus chapter)",
+          "start": 12,
+          "end": 12
+        }
+      ],
+      "partners": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "7, 8 (most)",
+          "start": 7,
+          "end": 8,
+          "common": [
+            8
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 8,
+      "episode_title": "Bad Mood ~Bonds of Happiness~",
+      "episode_type": "canon",
+      "sentence": "12, First Love (vol 3 bonus chapter)",
+      "wait": "uncountable_entry",
+      "why": "First Love (vol 3 bonus chapter) (no chapter span)",
+      "writer": "manual",
+      "start": 12,
+      "end": 12,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "First Love (vol 3 bonus)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Yui/Haruna/Risa cosplay-cafe segment from the vol-3 bonus chapter"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "11",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch11 'True Self' (Oshizu enters Mea's mind) is skipped in ep8 (ch12) and placed at the end of ep9 after ch13; ch11's final pages (Mea's apartment) are reused in ep11's remodel scene"
+        }
+      ],
+      "before": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "8 (tail: Momo's lesson to Riko, Mea joins the harem plan), 9",
+          "start": 9,
+          "end": 9
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "10",
+          "start": 10,
+          "end": 10
+        }
+      ],
+      "after": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "13, 11",
+          "start": 13,
+          "end": 13
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "14, 15 (most)",
+          "start": 14,
+          "end": 15
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 9,
+      "episode_title": "True Self ~True Face in the Darkness~",
+      "episode_type": "canon",
+      "sentence": "13, 11",
+      "wait": "outside_start_end",
+      "why": "11 outside 13 to 13",
+      "writer": "manual",
+      "start": 13,
+      "end": 13,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "11",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch11 'True Self' (Oshizu enters Mea's mind) is skipped in ep8 (ch12) and placed at the end of ep9 after ch13; ch11's final pages (Mea's apartment) are reused in ep11's remodel scene"
+        }
+      ],
+      "before": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "10",
+          "start": 10,
+          "end": 10
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "12, First Love (vol 3 bonus chapter)",
+          "start": 12,
+          "end": 12
+        }
+      ],
+      "after": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "14, 15 (most)",
+          "start": 14,
+          "end": 15
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "15 (tail), 16 (with ch11's final pages at Mea's apartment grafted into the apartment-remodel scene)",
+          "start": 16,
+          "end": 16
+        }
+      ],
+      "partners": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "15 (tail), 16 (with ch11's final pages at Mea's apartment grafted into the apartment-remodel scene)",
+          "start": 16,
+          "end": 16,
+          "common": [
+            11
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 10,
+      "episode_title": "Past ~Memories Leading to Tomorrow~",
+      "episode_type": "canon",
+      "sentence": "14, 15 (most)",
+      "wait": "worded_entry",
+      "why": "15 (most)",
+      "writer": "manual",
+      "start": 14,
+      "end": 15,
+      "notes": [],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "12, First Love (vol 3 bonus chapter)",
+          "start": 12,
+          "end": 12
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "13, 11",
+          "start": 13,
+          "end": 13
+        }
+      ],
+      "after": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "15 (tail), 16 (with ch11's final pages at Mea's apartment grafted into the apartment-remodel scene)",
+          "start": 16,
+          "end": 16
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "Room (vol 4 bonus chapter), 17",
+          "start": 17,
+          "end": 17
+        }
+      ],
+      "partners": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "15 (tail), 16 (with ch11's final pages at Mea's apartment grafted into the apartment-remodel scene)",
+          "start": 16,
+          "end": 16,
+          "common": [
+            15
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 11,
+      "episode_title": "The Right Thing ~What is a Way of Life?~",
+      "episode_type": "canon",
+      "sentence": "15 (tail), 16 (with ch11's final pages at Mea's apartment grafted into the apartment-remodel scene)",
+      "wait": "worded_entry",
+      "why": "15 (tail)",
+      "writer": "manual",
+      "start": 16,
+      "end": 16,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "16",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): anime-original Nana scenes (Mea's apartment remodel) merged with ch11's final pages"
+        }
+      ],
+      "before": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "13, 11",
+          "start": 13,
+          "end": 13
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "14, 15 (most)",
+          "start": 14,
+          "end": 15
+        }
+      ],
+      "after": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "Room (vol 4 bonus chapter), 17",
+          "start": 17,
+          "end": 17
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "26",
+          "start": 26,
+          "end": 26
+        }
+      ],
+      "partners": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "14, 15 (most)",
+          "start": 14,
+          "end": 15,
+          "common": [
+            15
+          ]
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "13, 11",
+          "start": 13,
+          "end": 13,
+          "common": [
+            11
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 12,
+      "episode_title": "Room ~A Maiden's Feelings~",
+      "episode_type": "canon",
+      "sentence": "Room (vol 4 bonus chapter), 17",
+      "wait": "uncountable_entry",
+      "why": "Room (vol 4 bonus chapter) (no chapter span)",
+      "writer": "manual",
+      "start": 17,
+      "end": 17,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "Room (vol 4 bonus), 17",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): anime-original bonus scenes between Rito and the girls; Momo's memories of Celine's arc replaced with a fantasy (that arc was never animated); ends with Rito waking to Momo in his bed"
+        },
+        {
+          "kind": "graft",
+          "chapters": "Room (vol 4 bonus), 17",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): season finale merges the vol-4 bonus chapter 'Room' with ch17 'Trigger'"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "18-19, 26",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): S1 ends at ch17; chs 18 'Exchange' and 19 'Nostalgia' are only animated in Darkness OVA 3 and OVA 2 (AniList 13851); S2 opens with ch26 pulled forward, then returns to ch20 in ep14"
+        }
+      ],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "14, 15 (most)",
+          "start": 14,
+          "end": 15
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "15 (tail), 16 (with ch11's final pages at Mea's apartment grafted into the apartment-remodel scene)",
+          "start": 16,
+          "end": 16
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "26",
+          "start": 26,
+          "end": 26
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "20 (first half), 27, 20 (second half)",
+          "start": 20,
+          "end": 20
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 14,
+      "episode_title": "Uneasy ~Hesitant Heart~",
+      "episode_type": "canon",
+      "sentence": "20 (first half), 27, 20 (second half)",
+      "wait": "worded_entry",
+      "why": "20 (first half)",
+      "writer": "manual",
+      "start": 20,
+      "end": 20,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "27",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch27 'Adventure' (Rito as a mouse, vol 7) inserted mid-episode between the two halves of ch20"
+        }
+      ],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "Room (vol 4 bonus chapter), 17",
+          "start": 17,
+          "end": 17
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "26",
+          "start": 26,
+          "end": 26
+        }
+      ],
+      "after": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "21-22",
+          "start": 21,
+          "end": 22
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "23-24",
+          "start": 23,
+          "end": 24
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "New Move～Two of a Kind?～",
+      "episode_type": "canon",
+      "sentence": "Adhesion Panic (vol 12 bonus chapter), 25",
+      "wait": "uncountable_entry",
+      "why": "Adhesion Panic (vol 12 bonus chapter) (no chapter span)",
+      "writer": "manual",
+      "start": 25,
+      "end": 25,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "Adhesion Panic (vol 12 bonus)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Yui train segment pulled forward from the vol-12 bonus chapter and merged with ch25"
+        }
+      ],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "21-22",
+          "start": 21,
+          "end": 22
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "23-24",
+          "start": 23,
+          "end": 24
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "29, Bath (vol 12 bonus chapter)",
+          "start": 29,
+          "end": 29
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "30",
+          "start": 30,
+          "end": 30
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 18,
+      "episode_title": "Manservant～Competition～",
+      "episode_type": "canon",
+      "sentence": "29, Bath (vol 12 bonus chapter)",
+      "wait": "uncountable_entry",
+      "why": "Bath (vol 12 bonus chapter) (no chapter span)",
+      "writer": "manual",
+      "start": 29,
+      "end": 29,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "Bath (vol 12 bonus)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Mikan-in-the-bath segment pulled forward from the vol-12 bonus chapter and merged with ch29"
+        }
+      ],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "23-24",
+          "start": 23,
+          "end": 24
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "Adhesion Panic (vol 12 bonus chapter), 25",
+          "start": 25,
+          "end": 25
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "30",
+          "start": 30,
+          "end": 30
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "31-32, 33 (most)",
+          "start": 31,
+          "end": 33
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 20,
+      "episode_title": "Danger 〜Danger 〜",
+      "episode_type": "canon",
+      "sentence": "31-32, 33 (most)",
+      "wait": "worded_entry",
+      "why": "33 (most)",
+      "writer": "manual",
+      "start": 31,
+      "end": 33,
+      "notes": [],
+      "before": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "29, Bath (vol 12 bonus chapter)",
+          "start": 29,
+          "end": 29
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "30",
+          "start": 30,
+          "end": 30
+        }
+      ],
+      "after": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "33 (tail: Rin thanks Rito), 34-35",
+          "start": 34,
+          "end": 35
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "36-37",
+          "start": 36,
+          "end": 37
+        }
+      ],
+      "partners": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "33 (tail: Rin thanks Rito), 34-35",
+          "start": 34,
+          "end": 35,
+          "common": [
+            33
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 21,
+      "episode_title": "Kiss 〜What Lies Beyond a Kiss〜",
+      "episode_type": "canon",
+      "sentence": "33 (tail: Rin thanks Rito), 34-35",
+      "wait": "worded_entry",
+      "why": "33 (tail: Rin thanks Rito)",
+      "writer": "manual",
+      "start": 34,
+      "end": 35,
+      "notes": [],
+      "before": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "30",
+          "start": 30,
+          "end": 30
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "31-32, 33 (most)",
+          "start": 31,
+          "end": 33
+        }
+      ],
+      "after": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "36-37",
+          "start": 36,
+          "end": 37
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "39, 38 (fragments: school scene and the Mikado/Yami first-meeting dialogue, relocated to the nurse's office), 40 (first third)",
+          "start": 39,
+          "end": 40
+        }
+      ],
+      "partners": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "31-32, 33 (most)",
+          "start": 31,
+          "end": 33,
+          "common": [
+            33
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 23,
+      "episode_title": "The beginning of darkness 〜That Time〜",
+      "episode_type": "canon",
+      "sentence": "39, 38 (fragments: school scene and the Mikado/Yami first-meeting dialogue, relocated to the nurse's office), 40 (first third)",
+      "wait": "worded_entry",
+      "why": "38 (fragments: school scene and the Mikado/Yami first-meeting dialogue, relocated to the nurse's office)",
+      "writer": "manual",
+      "start": 39,
+      "end": 40,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "38",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): only ch38's opening school scene and the Mikado/Yami first-meeting dialogue are used; the clinic story of ch38 is adapted in 2nd OVA 1 (2016, AniList 21853)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "33 (tail: Rin thanks Rito), 34-35",
+          "start": 34,
+          "end": 35
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "36-37",
+          "start": 36,
+          "end": 37
+        }
+      ],
+      "after": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "40 (rest: Darkness's rampage at the pool, principal to Antarctica), 41-42",
+          "start": 40,
+          "end": 42
+        }
+      ],
+      "partners": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "40 (rest: Darkness's rampage at the pool, principal to Antarctica), 41-42",
+          "start": 40,
+          "end": 42,
+          "common": [
+            40
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "Prediction is impossible 〜Rampaging Darkness〜",
+      "episode_type": "canon",
+      "sentence": "40 (rest: Darkness's rampage at the pool, principal to Antarctica), 41-42",
+      "wait": "worded_entry",
+      "why": "40 (rest: Darkness's rampage at the pool, principal to Antarctica)",
+      "writer": "manual",
+      "start": 40,
+      "end": 42,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "42",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): TV finale ends mid-arc at ch42; the Darkness arc's conclusion (chs 43-47) is only in the two specials (AniList 21852); ch48 'Re-starting ~Harem Plan~' is never animated"
+        }
+      ],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "36-37",
+          "start": 36,
+          "end": 37
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "39, 38 (fragments: school scene and the Mikado/Yami first-meeting dialogue, relocated to the nurse's office), 40 (first third)",
+          "start": 39,
+          "end": 40
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "39, 38 (fragments: school scene and the Mikado/Yami first-meeting dialogue, relocated to the nurse's office), 40 (first third)",
+          "start": 39,
+          "end": 40,
+          "common": [
+            40
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

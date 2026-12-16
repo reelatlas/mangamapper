@@ -1,0 +1,44 @@
+{
+  "series_id": "summer-time-rendering",
+  "title": "Summer Time Rendering",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 25,
+      "episode_title": "I'm Home",
+      "episode_type": "canon",
+      "sentence": "138 (final pages) + 139 + original epilogue",
+      "wait": "uncountable_entry",
+      "why": "138 (final pages) + 139 + original epilogue (no chapter span)",
+      "writer": "manual",
+      "start": 138,
+      "end": 139,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "139",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): anime-original epilogue scenes around the final chapter"
+        }
+      ],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "58-63",
+          "start": 58,
+          "end": 63
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "100-106",
+          "start": 100,
+          "end": 106
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

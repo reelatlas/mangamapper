@@ -1,0 +1,553 @@
+{
+  "series_id": "ghost-in-the-shell-2026",
+  "title": "THE GHOST IN THE SHELL",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "Prologue + Super Spartan i",
+      "episode_type": "canon",
+      "sentence": "1 (complete — pp.2-9), 2 (pp.10-~43 — the Relief Center raid through the remote punch on the Home Minister)",
+      "wait": "worded_entry",
+      "why": "1 (complete — pp.2-9)",
+      "writer": "manual",
+      "start": 1,
+      "end": 2,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "2",
+          "note": "weight: SLIVER (T28 faithfulness clause — cuts of the source's own material keep the row CANON and are noted, never weighed toward mixed). Real Sound's しげる lists what ep 1 drops from SUPER SPARTAN: 「「SUPER SPARTAN」で有名な「トグサがマンホールを閉めた時に周囲の草を挟んだことで作戦が危機に陥る」場面が削られていたり、素子が他のメンバーを脳に入れた際にノイズの多さを指摘されて「生理なんだよ」と答える場面もなかった」. Both are omissions of manga beats, not additions; the same column's verdict on the episode as a whole is 「原作コミックほぼそのままの内容でのアニメ化となった」. [batch 24 wave 1 — the typing wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "2 (pp.10-~43 of a chapter running pp.10-49)",
+          "note": "weight: SIGNIFICANT — ch 2 is the bulk of the episode (the whole 聖庶民救済センター case), not a sliver; the row's END is 2 by A4. What is deferred is the chapter's last ~5-6 pages (Aramaki telling Kusanagi the unit is dissolved and then announcing the 攻殻機動隊), which open ep 2. Ch 1 is adapted complete. [batch 24 wave 1 — the typing wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        }
+      ],
+      "before": [],
+      "after": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (final 5 pp, pp.45-49 — the disbandment order and the founding of the 攻殻機動隊), 3 (opening — ~pp.50-77; Batou's stakeout through the culprit's discovery)",
+          "start": 3,
+          "end": 3
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3 (~pp.78-94 — the alley fight; the market chase; the Malles mansion and the 'every Puppet Master was itself a puppet' reveal), 4 (complete), 5 (complete)",
+          "start": 3,
+          "end": 5
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (final 5 pp, pp.45-49 — the disbandment order and the founding of the 攻殻機動隊), 3 (opening — ~pp.50-77; Batou's stakeout through the culprit's discovery)",
+          "start": 3,
+          "end": 3,
+          "common": [
+            2
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 2,
+      "episode_title": "Super Spartan ii + Junk Jungle i",
+      "episode_type": "canon",
+      "sentence": "2 (final 5 pp, pp.45-49 — the disbandment order and the founding of the 攻殻機動隊), 3 (opening — ~pp.50-77; Batou's stakeout through the culprit's discovery)",
+      "wait": "worded_entry",
+      "why": "2 (final 5 pp, pp.45-49 — the disbandment order and the founding of the 攻殻機動隊)",
+      "writer": "manual",
+      "start": 3,
+      "end": 3,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "2, 3",
+          "note": "weight: SLIVER — three small studio changes inside an otherwise faithful adaptation, all reported by the one column that read the pages alongside. (i) An ADDED clarifying scene: 「アニメでは駐車場で荒巻の車を発見するシーンが追加されており、多少説明が追加された形となっている」 (the manga has Batou simply walk into the bar). (ii) A SIMPLIFIED beat: the manga's Batou cocks and then thumb-decocks his pistol as Aramaki approaches under thermoptic camouflage; the anime reduces it to 「荒巻が後ろから近づく→バトーが気付く」. (iii) The 'endorphin' recording scene is toned down to 「ちょっと前のアニメっぽいお色気要素」 and the swimsuits added. None is a story-carrying original share, so T28's materiality bar is not met and the row stays CANON. [batch 24 wave 1 — the typing wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "2 (final 5 pp, pp.45-49), 3 (~pp.50-77)",
+          "note": "weight: SIGNIFICANT on both segments — the ch-2 tail is the founding of Section 9 (the series' premise, and the licensor bills it in the episode title as 'SUPER SPARTAN ii'), and the ch-3 opening is the bulk of the episode. Neither is a tease. This annotation is what carries the page split A10 could otherwise hide: しげる measured the ch-2 share as 「ラスト5ページ目前後から」 and the per-chapter walkthrough places the two beats at pp.44/45 and pp.46/47/49. [decision 7: START 3 — the ch-2 tail (pp.45-49) is A10 scraps at five pages and stays visible here] [batch 24 wave 1 — the typing wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1 (complete — pp.2-9), 2 (pp.10-~43 — the Relief Center raid through the remote punch on the Home Minister)",
+          "start": 1,
+          "end": 2
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3 (~pp.78-94 — the alley fight; the market chase; the Malles mansion and the 'every Puppet Master was itself a puppet' reveal), 4 (complete), 5 (complete)",
+          "start": 3,
+          "end": 5
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "6 (complete — pp.106-146)",
+          "start": 6,
+          "end": 6
+        }
+      ],
+      "partners": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1 (complete — pp.2-9), 2 (pp.10-~43 — the Relief Center raid through the remote punch on the Home Minister)",
+          "start": 1,
+          "end": 2,
+          "common": [
+            2
+          ]
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3 (~pp.78-94 — the alley fight; the market chase; the Malles mansion and the 'every Puppet Master was itself a puppet' reveal), 4 (complete), 5 (complete)",
+          "start": 3,
+          "end": 5,
+          "common": [
+            3,
+            5
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 3,
+      "episode_title": "Junk Jungle ii + Megatech Machine i + ii",
+      "episode_type": "canon",
+      "sentence": "3 (~pp.78-94 — the alley fight; the market chase; the Malles mansion and the 'every Puppet Master was itself a puppet' reveal), 4 (complete), 5 (complete)",
+      "wait": "worded_entry",
+      "why": "3 (~pp.78-94 — the alley fight; the market chase; the Malles mansion and the 'every Puppet Master was itself a puppet' reveal)",
+      "writer": "manual",
+      "start": 3,
+      "end": 5,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "3 (~pp.78-94)",
+          "note": "weight: SIGNIFICANT — the back half of ch 3 (the invisible-man alley fight, the market chase, the Malles mansion raid and the 'everyone was a puppet' reveal) is the episode's whole A-part. Chs 4 and 5 are adapted complete in the B-part. NEW pages throughout: ep 2 stopped before the pursuit, so nothing here duplicates it. [batch 24 wave 1 — the typing wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1 (complete — pp.2-9), 2 (pp.10-~43 — the Relief Center raid through the remote punch on the Home Minister)",
+          "start": 1,
+          "end": 2
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (final 5 pp, pp.45-49 — the disbandment order and the founding of the 攻殻機動隊), 3 (opening — ~pp.50-77; Batou's stakeout through the culprit's discovery)",
+          "start": 3,
+          "end": 3
+        }
+      ],
+      "after": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "6 (complete — pp.106-146)",
+          "start": 6,
+          "end": 6
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "7 (complete — from p.148)",
+          "start": 7,
+          "end": 7
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (final 5 pp, pp.45-49 — the disbandment order and the founding of the 攻殻機動隊), 3 (opening — ~pp.50-77; Batou's stakeout through the culprit's discovery)",
+          "start": 3,
+          "end": 3,
+          "common": [
+            3,
+            5
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 4,
+      "episode_title": "Robot Rondo",
+      "episode_type": "canon",
+      "sentence": "6 (complete — pp.106-146)",
+      "wait": "worded_entry",
+      "why": "6 (complete — pp.106-146)",
+      "writer": "manual",
+      "start": 6,
+      "end": 6,
+      "notes": [],
+      "before": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (final 5 pp, pp.45-49 — the disbandment order and the founding of the 攻殻機動隊), 3 (opening — ~pp.50-77; Batou's stakeout through the culprit's discovery)",
+          "start": 3,
+          "end": 3
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3 (~pp.78-94 — the alley fight; the market chase; the Malles mansion and the 'every Puppet Master was itself a puppet' reveal), 4 (complete), 5 (complete)",
+          "start": 3,
+          "end": 5
+        }
+      ],
+      "after": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "7 (complete — from p.148)",
+          "start": 7,
+          "end": 7
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "8 (complete)",
+          "start": 8,
+          "end": 8
+        }
+      ],
+      "partners": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "9 (most of the chapter — the Megatech runaway body; the Puppet Master's self-declaration and asylum demand before Aramaki; Section 6's snatch; the recovery and Kusanagi's dive. The chapter's closing pages are ep 8's)",
+          "start": 9,
+          "end": 9,
+          "common": [
+            6
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 5,
+      "episode_title": "Phantom Fund",
+      "episode_type": "canon",
+      "sentence": "7 (complete — from p.148)",
+      "wait": "worded_entry",
+      "why": "7 (complete — from p.148)",
+      "writer": "manual",
+      "start": 7,
+      "end": 7,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "7",
+          "note": "weight: SLIVER — setting and nomenclature only, inside a complete and faithful adaptation of ch 7. ANN: 'In the original manga, the advanced northern city is built on one of the Kuril Islands north of Hokkaido, though in the real world they remain disputed territory between Japan and Russia, so the adaptation fudges the details a little.' The USSR of the manga is renamed Volgarena throughout the anime (en-WP footnotes it on this episode: 'USSR in the original manga'). Renames are not original story material; the row stays CANON. [batch 24 wave 1 — the typing wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3 (~pp.78-94 — the alley fight; the market chase; the Malles mansion and the 'every Puppet Master was itself a puppet' reveal), 4 (complete), 5 (complete)",
+          "start": 3,
+          "end": 5
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "6 (complete — pp.106-146)",
+          "start": 6,
+          "end": 6
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "8 (complete)",
+          "start": 8,
+          "end": 8
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "9 (most of the chapter — the Megatech runaway body; the Puppet Master's self-declaration and asylum demand before Aramaki; Section 6's snatch; the recovery and Kusanagi's dive. The chapter's closing pages are ep 8's)",
+          "start": 9,
+          "end": 9
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 6,
+      "episode_title": "Dumb Barter",
+      "episode_type": "canon",
+      "sentence": "8 (complete)",
+      "wait": "worded_entry",
+      "why": "8 (complete)",
+      "writer": "manual",
+      "start": 8,
+      "end": 8,
+      "notes": [],
+      "before": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "6 (complete — pp.106-146)",
+          "start": 6,
+          "end": 6
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "7 (complete — from p.148)",
+          "start": 7,
+          "end": 7
+        }
+      ],
+      "after": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "9 (most of the chapter — the Megatech runaway body; the Puppet Master's self-declaration and asylum demand before Aramaki; Section 6's snatch; the recovery and Kusanagi's dive. The chapter's closing pages are ep 8's)",
+          "start": 9,
+          "end": 9
+        },
+        {
+          "episode": 8,
+          "episode_type": "mixed",
+          "sentence": "9 (closing pages — Batou pulls Kusanagi's ghost out of the dying Puppet Master; Nakamura arrested; the case tied off), 10 (opening — the September-2030 shipboard raid; the misfire on the leader; the drone evidence against Foreign Minister Hidaka; the broadcast that exposes her)",
+          "start": 9,
+          "end": 10
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 7,
+      "episode_title": "Bye Bye Clay",
+      "episode_type": "canon",
+      "sentence": "9 (most of the chapter — the Megatech runaway body; the Puppet Master's self-declaration and asylum demand before Aramaki; Section 6's snatch; the recovery and Kusanagi's dive. The chapter's closing pages are ep 8's)",
+      "wait": "worded_entry",
+      "why": "9 (most of the chapter — the Megatech runaway body; the Puppet Master's self-declaration and asylum demand before Aramaki; Section 6's snatch; the recovery and Kusanagi's dive. The chapter's closing pages are ep 8's)",
+      "writer": "manual",
+      "start": 9,
+      "end": 9,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "9 (most of the chapter)",
+          "note": "weight: SIGNIFICANT — ch 9 is the entire episode. ANN states the split in as many words: 'Episode seven adapts most of manga chapter nine.' The remainder (the dive's resolution) lands in ep 8; nothing is skipped and no other episode revisits these pages. [batch 24 wave 1 — the typing wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "7 (complete — from p.148)",
+          "start": 7,
+          "end": 7
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "8 (complete)",
+          "start": 8,
+          "end": 8
+        }
+      ],
+      "after": [
+        {
+          "episode": 8,
+          "episode_type": "mixed",
+          "sentence": "9 (closing pages — Batou pulls Kusanagi's ghost out of the dying Puppet Master; Nakamura arrested; the case tied off), 10 (opening — the September-2030 shipboard raid; the misfire on the leader; the drone evidence against Foreign Minister Hidaka; the broadcast that exposes her)",
+          "start": 9,
+          "end": 10
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "10 (middle third — the Diet debate and the Justice Ministry's squeeze on Aramaki; the leak investigation and the Ghorantl/Mesamia false flags; Togusa hospitalised; the trial and Kusanagi's speech; the recess; the escape; the hostage and the helicopter demand)",
+          "start": 10,
+          "end": 10
+        }
+      ],
+      "partners": [
+        {
+          "episode": 8,
+          "episode_type": "mixed",
+          "sentence": "9 (closing pages — Batou pulls Kusanagi's ghost out of the dying Puppet Master; Nakamura arrested; the case tied off), 10 (opening — the September-2030 shipboard raid; the misfire on the leader; the drone evidence against Foreign Minister Hidaka; the broadcast that exposes her)",
+          "start": 9,
+          "end": 10,
+          "common": [
+            9
+          ]
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "6 (complete — pp.106-146)",
+          "start": 6,
+          "end": 6,
+          "common": [
+            6
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 8,
+      "episode_title": "Intermission + Brain Drain i",
+      "episode_type": "mixed",
+      "sentence": "9 (closing pages — Batou pulls Kusanagi's ghost out of the dying Puppet Master; Nakamura arrested; the case tied off), 10 (opening — the September-2030 shipboard raid; the misfire on the leader; the drone evidence against Foreign Minister Hidaka; the broadcast that exposes her)",
+      "wait": "worded_entry",
+      "why": "9 (closing pages — Batou pulls Kusanagi's ghost out of the dying Puppet Master; Nakamura arrested; the case tied off)",
+      "writer": "manual",
+      "start": 9,
+      "end": 10,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": null,
+          "note": "weight: SIGNIFICANT — THIS IS WHY THE ROW IS MIXED (T25/T27 + T28). The segment the licensor titles 'INTERMISSION' is not a manga chapter (Kodansha's 目次 and マガポケ both run 01-12 with no such piece) but anime-original material, on four independent lineages. (1) THE STUDIO ITSELF, in Science SARU's post-broadcast comment from the episode's storyboard/direction lead 山田加余仲: 「第08話はオリジナル要素が含まれた話数になっております。原作にはなかったやりとり等に注目していただけると、より攻殻機動隊の世界が楽しめるのではないかと思います！」 (2) animatetimes: 「第8話冒頭は、2025年を舞台にしたアニメオリジナルシーンからスタート」 and 「原作コミックスでは描かれなかったエピソード」; the Poseidon Industrial meeting that follows is 「こちらもアニメオリジナルのシーンであり」. (3) animeanime: 「プロジェクト2501、人形使い目線の前日譚から始まった第08話。そのアニメオリジナルのエピソードを経て、第07話のワンシーンにつながる。」 (4) ANN: 'this episode's first half ... surprisingly features this adaptation's most prominent anime-original material so far ... a whole bunch of fascinating new scenes that intelligently expand on the origins of Project 2501', plus 'Some extra non-manga additions to this part of the episode include some references to the artificial island Poseidon ... A character from that story arc even briefly appears on screen' (Lee, Poseidon's security chief — animatetimes: 「リーは原作コミックス第2巻に登場する人物であり」). MATERIALITY (T28): this is roughly the episode's first half and it is story-carrying, not a quote — it establishes the antagonist's origin (Section 6 built Project 2501 as an autonomous hacking tool; it acquired self-awareness; Nakamura moved to erase it; it fled), the single largest unexplained thing in the series. THE RECAP BOUNDARY (Sean 2026-09-02, shippuden 388) rather than the recap clause governs the retelling inside it: viewers describe it as 「人形使いの視点から、これまでの話が分かりやすく再話されている」, but it is NEWLY DRAWN, of significant length, and contains scenes the source lacks (the 2025 lab, the switch-on, the board games, the escape onto the wider net) — so it is anime production that shapes the episode, weighs toward filler, and with a real canon share (BRAIN DRAIN i) in the same episode makes the row MIXED. NOT `side_source`: the Poseidon/Lee elements are a cameo and a reference to Ghost in the Shell 2: Man-Machine Interface, not an adaptation of it (T26 — a second licensed work is side_source only where the episode ADAPTS it), and no source claims any GitS-2 chapter is animated here. [batch 24 wave 1 — the typing wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "9 (closing pages), 10 (opening)",
+          "note": "weight: SIGNIFICANT for the ch-10 opening (the whole B-part: the shipboard raid, the misfire, the exposure) — that is the share the anchor rests on. The ch-9 closing pages are the smaller, INFERRED segment (see the anchor's why): ANN says ep 7 adapts 'most of' ch 9 and en-WP puts the case's wrap (Batou pulling Kusanagi out, Nakamura's arrest, the loose ends) inside this episode's INTERMISSION frame; no source gives its page count, and no source calls it original. [batch 24 wave 1 — the typing wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        },
+        {
+          "kind": "unverified",
+          "chapters": "9",
+          "note": "weight: unsized — the ch-9 closing pages (the case's wrap: Batou pulling Kusanagi's ghost out of the dying Puppet Master; Nakamura arrested; the loose ends) are in the episode on three lineages (the licensor's synopsis, animatetimes' 「人形使いへのダイブから目覚めた素子…」, en-WP's INTERMISSION segment) but no page counts the share — T28's unverified-share shape: the anchor's START 9 stands on A10's default and this row is the census's queue (unverified_share) [decision 8; verifier w1-gits item 2] [batch 24 wave 1 — the typing wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "8 (complete)",
+          "start": 8,
+          "end": 8
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "9 (most of the chapter — the Megatech runaway body; the Puppet Master's self-declaration and asylum demand before Aramaki; Section 6's snatch; the recovery and Kusanagi's dive. The chapter's closing pages are ep 8's)",
+          "start": 9,
+          "end": 9
+        }
+      ],
+      "after": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "10 (middle third — the Diet debate and the Justice Ministry's squeeze on Aramaki; the leak investigation and the Ghorantl/Mesamia false flags; Togusa hospitalised; the trial and Kusanagi's speech; the recess; the escape; the hostage and the helicopter demand)",
+          "start": 10,
+          "end": 10
+        }
+      ],
+      "partners": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "9 (most of the chapter — the Megatech runaway body; the Puppet Master's self-declaration and asylum demand before Aramaki; Section 6's snatch; the recovery and Kusanagi's dive. The chapter's closing pages are ep 8's)",
+          "start": 9,
+          "end": 9,
+          "common": [
+            9
+          ]
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "10 (middle third — the Diet debate and the Justice Ministry's squeeze on Aramaki; the leak investigation and the Ghorantl/Mesamia false flags; Togusa hospitalised; the trial and Kusanagi's speech; the recess; the escape; the hostage and the helicopter demand)",
+          "start": 10,
+          "end": 10,
+          "common": [
+            10
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 9,
+      "episode_title": "Brain Drain ii",
+      "episode_type": "canon",
+      "sentence": "10 (middle third — the Diet debate and the Justice Ministry's squeeze on Aramaki; the leak investigation and the Ghorantl/Mesamia false flags; Togusa hospitalised; the trial and Kusanagi's speech; the recess; the escape; the hostage and the helicopter demand)",
+      "wait": "worded_entry",
+      "why": "10 (middle third — the Diet debate and the Justice Ministry's squeeze on Aramaki; the leak investigation and the Ghorantl/Mesamia false flags; Togusa hospitalised; the trial and Kusanagi's speech; the recess; the escape; the hostage and the helicopter demand)",
+      "writer": "manual",
+      "start": 10,
+      "end": 10,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "10",
+          "note": "weight: SLIVER — nomenclature only, inside a faithful adaptation. ANN, comparing to the book: 'In the original manga, written in the late 1980s and early 1990s, the main aggressor country is Israel (renamed Gerantl here), while Kusanagi has contacts with agents in Russia (Volgarena) and Mossad'; en-WP footnotes the same two renames on this row ('Israel in the original manga', 'Syria in the original manga' for Mesamia). animeanime records one line-level change: the anime keeps Kusanagi's courtroom sentence but drops Shirow's ruby gloss — 「原作では「でも悪夢《ルビ：プログラム》から醒めたことは確かです」となっている」. Renames and a dropped ruby are not original story material; the row stays CANON. [batch 24 wave 1 — the typing wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "10 (middle third)",
+          "note": "weight: SIGNIFICANT — ch 10 is the entire episode; this row is the middle of the three parts the anime cuts BRAIN DRAIN into (ep 8 = i, ep 9 = ii, ep 10 = iii). It opens where ep 8 stopped and breaks off mid-scene in the park (the reaction round-up records the audience's 「あれ、ここで終わり？」), so the reader continues IN ch 10. [batch 24 wave 1 — the typing wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "9 (most of the chapter — the Megatech runaway body; the Puppet Master's self-declaration and asylum demand before Aramaki; Section 6's snatch; the recovery and Kusanagi's dive. The chapter's closing pages are ep 8's)",
+          "start": 9,
+          "end": 9
+        },
+        {
+          "episode": 8,
+          "episode_type": "mixed",
+          "sentence": "9 (closing pages — Batou pulls Kusanagi's ghost out of the dying Puppet Master; Nakamura arrested; the case tied off), 10 (opening — the September-2030 shipboard raid; the misfire on the leader; the drone evidence against Foreign Minister Hidaka; the broadcast that exposes her)",
+          "start": 9,
+          "end": 10
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 8,
+          "episode_type": "mixed",
+          "sentence": "9 (closing pages — Batou pulls Kusanagi's ghost out of the dying Puppet Master; Nakamura arrested; the case tied off), 10 (opening — the September-2030 shipboard raid; the misfire on the leader; the drone evidence against Foreign Minister Hidaka; the broadcast that exposes her)",
+          "start": 9,
+          "end": 10,
+          "common": [
+            10
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

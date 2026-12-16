@@ -1,0 +1,203 @@
+{
+  "series_id": "rosario-vampire",
+  "title": "Rosario + Vampire",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 12,
+      "episode_title": "Security Committee and a Vampire",
+      "episode_type": "mixed",
+      "sentence": "9",
+      "wait": "shared_chapter",
+      "why": "9, also ep 13",
+      "writer": "manual",
+      "start": 9,
+      "end": 9,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "8-19",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): S1's back half runs out of manga order: ep 7 = 18-19 (Mizore moved up), ep 8 = 12, eps 9-10 = 13-16 (Witch's Knoll), then eps 11-13 drop back to the Security Committee arc, chs 8-10. Ch 11 'Blood' (Tsukune's memory loss and the troll) is not adapted in S1 at all."
+        }
+      ],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "14-16",
+          "start": 14,
+          "end": 16
+        },
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "8",
+          "start": 8,
+          "end": 8
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "9 (2nd half)-10 (heavily altered)",
+          "start": 9,
+          "end": 10
+        },
+        {
+          "episode": 20,
+          "episode_type": "mixed",
+          "sentence": "39 (with Kokoa inserted)",
+          "start": 39,
+          "end": 39
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "9 (2nd half)-10 (heavily altered)",
+          "start": 9,
+          "end": 10,
+          "common": [
+            9
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 13,
+      "episode_title": "Tsukune and a Vampire",
+      "episode_type": "mixed",
+      "sentence": "9 (2nd half)-10 (heavily altered)",
+      "wait": "uncountable_entry",
+      "why": "9 (2nd half)-10 (heavily altered) (no chapter span)",
+      "writer": "manual",
+      "start": 9,
+      "end": 10,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "8-19",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): S1's back half runs out of manga order: ep 7 = 18-19 (Mizore moved up), ep 8 = 12, eps 9-10 = 13-16 (Witch's Knoll), then eps 11-13 drop back to the Security Committee arc, chs 8-10. Ch 11 'Blood' (Tsukune's memory loss and the troll) is not adapted in S1 at all."
+        }
+      ],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "8",
+          "start": 8,
+          "end": 8
+        },
+        {
+          "episode": 12,
+          "episode_type": "mixed",
+          "sentence": "9",
+          "start": 9,
+          "end": 9
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": "mixed",
+          "sentence": "39 (with Kokoa inserted)",
+          "start": 39,
+          "end": 39
+        },
+        {
+          "episode": 24,
+          "episode_type": "mixed",
+          "sentence": "37-38 (very loose)",
+          "start": 37,
+          "end": 38
+        }
+      ],
+      "partners": [
+        {
+          "episode": 12,
+          "episode_type": "mixed",
+          "sentence": "9",
+          "start": 9,
+          "end": 9,
+          "common": [
+            9
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 20,
+      "episode_title": "Bathroom and a Vampire",
+      "episode_type": "mixed",
+      "sentence": "39 (with Kokoa inserted)",
+      "wait": "worded_entry",
+      "why": "39 (with Kokoa inserted)",
+      "writer": "manual",
+      "start": 39,
+      "end": 39,
+      "notes": [],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "mixed",
+          "sentence": "9",
+          "start": 9,
+          "end": 9
+        },
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "9 (2nd half)-10 (heavily altered)",
+          "start": 9,
+          "end": 10
+        }
+      ],
+      "after": [
+        {
+          "episode": 24,
+          "episode_type": "mixed",
+          "sentence": "37-38 (very loose)",
+          "start": 37,
+          "end": 38
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "Lilith's Mirror and a Vampire",
+      "episode_type": "mixed",
+      "sentence": "37-38 (very loose)",
+      "wait": "worded_entry",
+      "why": "37-38 (very loose)",
+      "writer": "manual",
+      "start": 37,
+      "end": 38,
+      "notes": [],
+      "before": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "9 (2nd half)-10 (heavily altered)",
+          "start": 9,
+          "end": 10
+        },
+        {
+          "episode": 20,
+          "episode_type": "mixed",
+          "sentence": "39 (with Kokoa inserted)",
+          "start": 39,
+          "end": 39
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

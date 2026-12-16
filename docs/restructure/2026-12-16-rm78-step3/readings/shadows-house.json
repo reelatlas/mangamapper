@@ -1,0 +1,947 @@
+{
+ "series_id": "shadows-house",
+ "lists": [
+  {
+   "episode": 1,
+   "sentence": "1-7 (7 partial, concluded in ep 2)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 1,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "1-7"
+    },
+    {
+     "chapter": 2,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "1-7"
+    },
+    {
+     "chapter": 3,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "1-7"
+    },
+    {
+     "chapter": 4,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "1-7"
+    },
+    {
+     "chapter": 5,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "1-7"
+    },
+    {
+     "chapter": 6,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "1-7"
+    },
+    {
+     "chapter": 7,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "concluded in ep 2",
+     "read_from": "7 partial, concluded in ep 2"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 2,
+   "sentence": "7 (tail)-12",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 7,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail",
+     "read_from": "7 (tail)-12"
+    },
+    {
+     "chapter": 8,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7 (tail)-12"
+    },
+    {
+     "chapter": 9,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7 (tail)-12"
+    },
+    {
+     "chapter": 10,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7 (tail)-12"
+    },
+    {
+     "chapter": 11,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7 (tail)-12"
+    },
+    {
+     "chapter": 12,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7 (tail)-12"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 1: \"1-7 (7 partial, concluded in ep 2)\" - ch 7 is split; own word 'tail' read as a scrap. Notes: ch 9 reportedly omitted/condensed (scanlator page) and a graft of ch 20-21 elements (fandom trivia); neither is in the sentence."
+  },
+  {
+   "episode": 4,
+   "sentence": "17-20 (20 partial, concluded in ep 5)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 17,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "17-20"
+    },
+    {
+     "chapter": 18,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "17-20"
+    },
+    {
+     "chapter": 19,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "17-20"
+    },
+    {
+     "chapter": 20,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "concluded in ep 5",
+     "read_from": "20 partial, concluded in ep 5"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 5,
+   "sentence": "20 (tail)-24 (24 partial, concluded in ep 6)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 20,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail",
+     "read_from": "20 (tail)-24"
+    },
+    {
+     "chapter": 21,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "20 (tail)-24"
+    },
+    {
+     "chapter": 22,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "20 (tail)-24"
+    },
+    {
+     "chapter": 23,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "20 (tail)-24"
+    },
+    {
+     "chapter": 24,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "concluded in ep 6",
+     "read_from": "24 partial, concluded in ep 6"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 4 ends 20 partial; 'tail' read as a scrap from words only."
+  },
+  {
+   "episode": 6,
+   "sentence": "24 (tail)-28",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 24,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail",
+     "read_from": "24 (tail)-28"
+    },
+    {
+     "chapter": 25,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "24 (tail)-28"
+    },
+    {
+     "chapter": 26,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "24 (tail)-28"
+    },
+    {
+     "chapter": 27,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "24 (tail)-28"
+    },
+    {
+     "chapter": 28,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "24 (tail)-28"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 10,
+   "sentence": "42-46 (46 partial, concluded in ep 11)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 42,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "42-46"
+    },
+    {
+     "chapter": 43,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "42-46"
+    },
+    {
+     "chapter": 44,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "42-46"
+    },
+    {
+     "chapter": 45,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "42-46"
+    },
+    {
+     "chapter": 46,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "concluded in ep 11",
+     "read_from": "46 partial, concluded in ep 11"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 11,
+   "sentence": "46 (tail)-48 (48 sliver, bulk in ep 14), 51 (condensed; readapted fully in ep 15)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 46,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail",
+     "read_from": "46 (tail)-48"
+    },
+    {
+     "chapter": 47,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "46 (tail)-48"
+    },
+    {
+     "chapter": 48,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "sliver, bulk in ep 14",
+     "read_from": "48 sliver, bulk in ep 14"
+    },
+    {
+     "chapter": 51,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "condensed; readapted fully in ep 15",
+     "read_from": "51 (condensed; readapted fully in ep 15)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Chapters 49-50 are skipped (jump the list shows; note: ep 11 skips 49-50, ep 14 rewinds to 48). 'sliver' read as a scrap (few_pages). 51 'condensed' = shortened; not reshown (ep 15's re-adaptation is later)."
+  },
+  {
+   "episode": 14,
+   "sentence": "48-50 (50 partial, concluded in ep 15), 75 (post-credits flashforward)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 48,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "48-50"
+    },
+    {
+     "chapter": 49,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "48-50"
+    },
+    {
+     "chapter": 50,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "concluded in ep 15",
+     "read_from": "50 partial, concluded in ep 15"
+    },
+    {
+     "chapter": 75,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "post-credits flashforward",
+     "read_from": "75 (post-credits flashforward)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 11 took only a sliver of 48 (scrap), so 48 stays whole. Ch 75 is outside stored START-END 48-50 and called a flashforward: moved_scene (could be read as a few_pages closing teaser)."
+  },
+  {
+   "episode": 15,
+   "sentence": "50 (tail)-54 (54 partial, concluded in ep 16), 75 (flashbacks)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 50,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail",
+     "read_from": "50 (tail)-54"
+    },
+    {
+     "chapter": 51,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "50 (tail)-54"
+    },
+    {
+     "chapter": 52,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "50 (tail)-54"
+    },
+    {
+     "chapter": 53,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "50 (tail)-54"
+    },
+    {
+     "chapter": 54,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "concluded in ep 16",
+     "read_from": "54 partial, concluded in ep 16"
+    },
+    {
+     "chapter": 75,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "flashbacks",
+     "read_from": "75 (flashbacks)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 75 flashbacks are outside stored 50-54; ch 75 also shown early in ep 14 post-credits and properly adapted in ep 24."
+  },
+  {
+   "episode": 16,
+   "sentence": "54 (tail)-57 (57 partial, concluded in ep 17), 76 (flashbacks)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 54,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail",
+     "read_from": "54 (tail)-57"
+    },
+    {
+     "chapter": 55,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "54 (tail)-57"
+    },
+    {
+     "chapter": 56,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "54 (tail)-57"
+    },
+    {
+     "chapter": 57,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "concluded in ep 17",
+     "read_from": "57 partial, concluded in ep 17"
+    },
+    {
+     "chapter": 76,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "flashbacks",
+     "read_from": "76 (flashbacks)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 76 flashbacks outside stored 54-57; properly adapted in ep 24."
+  },
+  {
+   "episode": 17,
+   "sentence": "57 (tail)-60 (60 partial, concluded in ep 18)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 57,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail",
+     "read_from": "57 (tail)-60"
+    },
+    {
+     "chapter": 58,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "57 (tail)-60"
+    },
+    {
+     "chapter": 59,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "57 (tail)-60"
+    },
+    {
+     "chapter": 60,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "concluded in ep 18",
+     "read_from": "60 partial, concluded in ep 18"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 18,
+   "sentence": "60 (tail)-61",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 60,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail",
+     "read_from": "60 (tail)-61"
+    },
+    {
+     "chapter": 61,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "60 (tail)-61"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 20,
+   "sentence": "65-66, 67 (post-credits opening only)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 65,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "65-66"
+    },
+    {
+     "chapter": 66,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "65-66"
+    },
+    {
+     "chapter": 67,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "post-credits opening only",
+     "read_from": "67 (post-credits opening only)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 21 carries the bulk of ch 67."
+  },
+  {
+   "episode": 21,
+   "sentence": "67-68",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 67,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "67-68"
+    },
+    {
+     "chapter": 68,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "67-68"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 20 takes only the post-credits opening of 67 (a scrap), so 67 stays whole."
+  },
+  {
+   "episode": 24,
+   "sentence": "75-78 (75-76 partly pre-shown as flashbacks in eps 14-16)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 75,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": true,
+     "first_episode": 14,
+     "work": null,
+     "volume": null,
+     "note": "partly pre-shown as flashbacks in eps 14-16",
+     "read_from": "75-76 partly pre-shown as flashbacks in eps 14-16"
+    },
+    {
+     "chapter": 76,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": true,
+     "first_episode": 16,
+     "work": null,
+     "volume": null,
+     "note": "partly pre-shown as flashbacks in eps 14-16",
+     "read_from": "75-76 partly pre-shown as flashbacks in eps 14-16"
+    },
+    {
+     "chapter": 77,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "75-78"
+    },
+    {
+     "chapter": 78,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "75-78"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "first_episode 14 for 75 and 16 for 76 from the partners (ep 14 post-credits 75; ep 16 flashback 76; ep 15 also shows 75)."
+  }
+ ]
+}

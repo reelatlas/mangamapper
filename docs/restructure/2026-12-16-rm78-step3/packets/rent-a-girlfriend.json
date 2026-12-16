@@ -1,0 +1,516 @@
+{
+  "series_id": "rent-a-girlfriend",
+  "title": "Rent-a-Girlfriend",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 35,
+      "episode_title": "Girlfriend and Boyfriend",
+      "episode_type": "canon",
+      "sentence": "158 (p.5-19), 159-162",
+      "wait": "worded_entry",
+      "why": "158 (p.5-19)",
+      "writer": "manual",
+      "start": 158,
+      "end": 162,
+      "notes": [],
+      "before": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 102
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 138
+        }
+      ],
+      "after": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 167
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "168-171",
+          "start": 168,
+          "end": 171
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 41,
+      "episode_title": "Promised Time and Girlfriend",
+      "episode_type": "canon",
+      "sentence": "183-186, 187 (p.1-12)",
+      "wait": "worded_entry",
+      "why": "187 (p.1-12)",
+      "writer": "manual",
+      "start": 183,
+      "end": 187,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "187",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 187 split across the episode boundary: p.1-12 close ep 41, p.13-19 open ep 42 (fandom page-level; chapter order still monotonic)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "176-179",
+          "start": 176,
+          "end": 179
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "180-182",
+          "start": 180,
+          "end": 182
+        }
+      ],
+      "after": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "187 (p.13-19), 188-190",
+          "start": 187,
+          "end": 190
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "191-194",
+          "start": 191,
+          "end": 194
+        }
+      ],
+      "partners": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "187 (p.13-19), 188-190",
+          "start": 187,
+          "end": 190,
+          "common": [
+            187
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 42,
+      "episode_title": "Family Trip and Girlfriend",
+      "episode_type": "canon",
+      "sentence": "187 (p.13-19), 188-190",
+      "wait": "worded_entry",
+      "why": "187 (p.13-19)",
+      "writer": "manual",
+      "start": 187,
+      "end": 190,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "187",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 187 split across the episode boundary: p.1-12 close ep 41, p.13-19 open ep 42 (fandom page-level; chapter order still monotonic)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "180-182",
+          "start": 180,
+          "end": 182
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "183-186, 187 (p.1-12)",
+          "start": 183,
+          "end": 187
+        }
+      ],
+      "after": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "191-194",
+          "start": 191,
+          "end": 194
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "195-198",
+          "start": 195,
+          "end": 198
+        }
+      ],
+      "partners": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "183-186, 187 (p.1-12)",
+          "start": 183,
+          "end": 187,
+          "common": [
+            187
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 45,
+      "episode_title": "For My First Time and Girlfriend",
+      "episode_type": "canon",
+      "sentence": "199-201, 202 (p.6-21)",
+      "wait": "worded_entry",
+      "why": "202 (p.6-21)",
+      "writer": "manual",
+      "start": 199,
+      "end": 202,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "202",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): only p.6-21 of ch 202 adapted; p.1-5 skipped (fandom)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "191-194",
+          "start": 191,
+          "end": 194
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "195-198",
+          "start": 195,
+          "end": 198
+        }
+      ],
+      "after": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "203-206",
+          "start": 203,
+          "end": 206
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "207-209, 210 (p.1-14 & 19-20), 212 (p.1-3)",
+          "start": 207,
+          "end": 210
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 47,
+      "episode_title": "Guilt and Girlfriend",
+      "episode_type": "canon",
+      "sentence": "207-209, 210 (p.1-14 & 19-20), 212 (p.1-3)",
+      "wait": "worded_entry",
+      "why": "210 (p.1-14 & 19-20)",
+      "writer": "manual",
+      "start": 207,
+      "end": 210,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "212",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 47 ends with a 3-page preview of ch 212 (p.1-3), re-adapted in ep 48 as 212 p.1-10 & 19; ep 47's END stays at mainline ch 210"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "210",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 210 p.15-18 (Mami-side pages) held back from ep 47 and used in the S5 premiere (ep 49) ahead of 215-217"
+        }
+      ],
+      "before": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "199-201, 202 (p.6-21)",
+          "start": 199,
+          "end": 202
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "203-206",
+          "start": 203,
+          "end": 206
+        }
+      ],
+      "after": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "211, 212 (p.1-10 & 19), 213-214",
+          "start": 211,
+          "end": 214
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "210 (p.15-18), 212 (p.11-18), 215-217",
+          "start": 215,
+          "end": 217
+        }
+      ],
+      "partners": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "211, 212 (p.1-10 & 19), 213-214",
+          "start": 211,
+          "end": 214,
+          "common": [
+            19,
+            212
+          ]
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "210 (p.15-18), 212 (p.11-18), 215-217",
+          "start": 215,
+          "end": 217,
+          "common": [
+            210,
+            212
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 48,
+      "episode_title": "Paradise and Girlfriend",
+      "episode_type": "canon",
+      "sentence": "211, 212 (p.1-10 & 19), 213-214",
+      "wait": "worded_entry",
+      "why": "212 (p.1-10 & 19)",
+      "writer": "manual",
+      "start": 211,
+      "end": 214,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "212",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 47 ends with a 3-page preview of ch 212 (p.1-3), re-adapted in ep 48 as 212 p.1-10 & 19; ep 47's END stays at mainline ch 210"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "212",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 212 p.11-18 held back from ep 48 (which adapts 212 p.1-10 & 19) and used in ep 49; ep 48's END 214 is the honest S4 stopping point (WDTALO: resume at 215)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "203-206",
+          "start": 203,
+          "end": 206
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "207-209, 210 (p.1-14 & 19-20), 212 (p.1-3)",
+          "start": 207,
+          "end": 210
+        }
+      ],
+      "after": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "210 (p.15-18), 212 (p.11-18), 215-217",
+          "start": 215,
+          "end": 217
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "218-220",
+          "start": 218,
+          "end": 220
+        }
+      ],
+      "partners": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "207-209, 210 (p.1-14 & 19-20), 212 (p.1-3)",
+          "start": 207,
+          "end": 210,
+          "common": [
+            19,
+            212
+          ]
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "210 (p.15-18), 212 (p.11-18), 215-217",
+          "start": 215,
+          "end": 217,
+          "common": [
+            212
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 49,
+      "episode_title": "Ex-Girlfriend, Nanami Mami",
+      "episode_type": "canon",
+      "sentence": "210 (p.15-18), 212 (p.11-18), 215-217",
+      "wait": "worded_entry",
+      "why": "210 (p.15-18)",
+      "writer": "manual",
+      "start": 215,
+      "end": 217,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "210, 212, 215-217",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): S5 premiere opens on relocated pages from 210 and 212 (both < S4's end 214) before Mami's backstory 215-217; chapter-level non-monotonic at the S4/S5 seam, START recorded as first full chapter 215"
+        }
+      ],
+      "before": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "207-209, 210 (p.1-14 & 19-20), 212 (p.1-3)",
+          "start": 207,
+          "end": 210
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "211, 212 (p.1-10 & 19), 213-214",
+          "start": 211,
+          "end": 214
+        }
+      ],
+      "after": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "218-220",
+          "start": 218,
+          "end": 220
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "221-223",
+          "start": 221,
+          "end": 223
+        }
+      ],
+      "partners": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "211, 212 (p.1-10 & 19), 213-214",
+          "start": 211,
+          "end": 214,
+          "common": [
+            212
+          ]
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "207-209, 210 (p.1-14 & 19-20), 212 (p.1-3)",
+          "start": 207,
+          "end": 210,
+          "common": [
+            210,
+            212
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 55,
+      "episode_title": "Valentine's and Girlfriend",
+      "episode_type": "canon",
+      "sentence": "236-237, 238 (p.3-19), 239",
+      "wait": "worded_entry",
+      "why": "238 (p.3-19)",
+      "writer": "manual",
+      "start": 236,
+      "end": 239,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "238",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 238 adapted from p.3; p.1-2 skipped (fandom)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "227-231",
+          "start": 227,
+          "end": 231
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "232-235",
+          "start": 232,
+          "end": 235
+        }
+      ],
+      "after": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "240-242",
+          "start": 240,
+          "end": 242
+        },
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "243-245",
+          "start": 243,
+          "end": 245
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

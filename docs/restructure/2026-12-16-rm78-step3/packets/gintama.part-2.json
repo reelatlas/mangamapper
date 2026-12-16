@@ -1,0 +1,3147 @@
+{
+  "series_id": "gintama",
+  "title": "Gintama",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 242,
+      "episode_title": "Girls like Vegeta, Guys like Piccolo",
+      "episode_type": "canon",
+      "sentence": "363(1/2), 364",
+      "wait": "worded_entry",
+      "why": "363(1/2)",
+      "writer": "manual",
+      "start": 363,
+      "end": 364,
+      "notes": [],
+      "before": [
+        {
+          "episode": 240,
+          "episode_type": "canon",
+          "sentence": "338, 339",
+          "start": 338,
+          "end": 339
+        },
+        {
+          "episode": 241,
+          "episode_type": "canon",
+          "sentence": "362, 363(1/2)",
+          "start": 362,
+          "end": 363
+        }
+      ],
+      "after": [
+        {
+          "episode": 243,
+          "episode_type": "canon",
+          "sentence": "361",
+          "start": 361,
+          "end": 361
+        },
+        {
+          "episode": 244,
+          "episode_type": "canon",
+          "sentence": "365, 366(2/4)",
+          "start": 365,
+          "end": 366
+        }
+      ],
+      "partners": [
+        {
+          "episode": 241,
+          "episode_type": "canon",
+          "sentence": "362, 363(1/2)",
+          "start": 362,
+          "end": 363,
+          "common": [
+            363
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 244,
+      "episode_title": "Check It Out!!",
+      "episode_type": "canon",
+      "sentence": "365, 366(2/4)",
+      "wait": "worded_entry",
+      "why": "366(2/4)",
+      "writer": "manual",
+      "start": 365,
+      "end": 366,
+      "notes": [],
+      "before": [
+        {
+          "episode": 242,
+          "episode_type": "canon",
+          "sentence": "363(1/2), 364",
+          "start": 363,
+          "end": 364
+        },
+        {
+          "episode": 243,
+          "episode_type": "canon",
+          "sentence": "361",
+          "start": 361,
+          "end": 361
+        }
+      ],
+      "after": [
+        {
+          "episode": 245,
+          "episode_type": "canon",
+          "sentence": "366(2/4), 367",
+          "start": 366,
+          "end": 367
+        },
+        {
+          "episode": 246,
+          "episode_type": "canon",
+          "sentence": "368, 369(3/4)",
+          "start": 368,
+          "end": 369
+        }
+      ],
+      "partners": [
+        {
+          "episode": 245,
+          "episode_type": "canon",
+          "sentence": "366(2/4), 367",
+          "start": 366,
+          "end": 367,
+          "common": [
+            366
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 245,
+      "episode_title": "Thorny and Rosy",
+      "episode_type": "canon",
+      "sentence": "366(2/4), 367",
+      "wait": "worded_entry",
+      "why": "366(2/4)",
+      "writer": "manual",
+      "start": 366,
+      "end": 367,
+      "notes": [],
+      "before": [
+        {
+          "episode": 243,
+          "episode_type": "canon",
+          "sentence": "361",
+          "start": 361,
+          "end": 361
+        },
+        {
+          "episode": 244,
+          "episode_type": "canon",
+          "sentence": "365, 366(2/4)",
+          "start": 365,
+          "end": 366
+        }
+      ],
+      "after": [
+        {
+          "episode": 246,
+          "episode_type": "canon",
+          "sentence": "368, 369(3/4)",
+          "start": 368,
+          "end": 369
+        },
+        {
+          "episode": 247,
+          "episode_type": "canon",
+          "sentence": "369(1/4), 370",
+          "start": 369,
+          "end": 370
+        }
+      ],
+      "partners": [
+        {
+          "episode": 244,
+          "episode_type": "canon",
+          "sentence": "365, 366(2/4)",
+          "start": 365,
+          "end": 366,
+          "common": [
+            366
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 246,
+      "episode_title": "Festival of Thornies",
+      "episode_type": "canon",
+      "sentence": "368, 369(3/4)",
+      "wait": "worded_entry",
+      "why": "369(3/4)",
+      "writer": "manual",
+      "start": 368,
+      "end": 369,
+      "notes": [],
+      "before": [
+        {
+          "episode": 244,
+          "episode_type": "canon",
+          "sentence": "365, 366(2/4)",
+          "start": 365,
+          "end": 366
+        },
+        {
+          "episode": 245,
+          "episode_type": "canon",
+          "sentence": "366(2/4), 367",
+          "start": 366,
+          "end": 367
+        }
+      ],
+      "after": [
+        {
+          "episode": 247,
+          "episode_type": "canon",
+          "sentence": "369(1/4), 370",
+          "start": 369,
+          "end": 370
+        },
+        {
+          "episode": 248,
+          "episode_type": "canon",
+          "sentence": "371",
+          "start": 371,
+          "end": 371
+        }
+      ],
+      "partners": [
+        {
+          "episode": 247,
+          "episode_type": "canon",
+          "sentence": "369(1/4), 370",
+          "start": 369,
+          "end": 370,
+          "common": [
+            369
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 247,
+      "episode_title": "Letter from Thorny",
+      "episode_type": "canon",
+      "sentence": "369(1/4), 370",
+      "wait": "worded_entry",
+      "why": "369(1/4)",
+      "writer": "manual",
+      "start": 369,
+      "end": 370,
+      "notes": [],
+      "before": [
+        {
+          "episode": 245,
+          "episode_type": "canon",
+          "sentence": "366(2/4), 367",
+          "start": 366,
+          "end": 367
+        },
+        {
+          "episode": 246,
+          "episode_type": "canon",
+          "sentence": "368, 369(3/4)",
+          "start": 368,
+          "end": 369
+        }
+      ],
+      "after": [
+        {
+          "episode": 248,
+          "episode_type": "canon",
+          "sentence": "371",
+          "start": 371,
+          "end": 371
+        },
+        {
+          "episode": 249,
+          "episode_type": "canon",
+          "sentence": "381",
+          "start": 381,
+          "end": 381
+        }
+      ],
+      "partners": [
+        {
+          "episode": 246,
+          "episode_type": "canon",
+          "sentence": "368, 369(3/4)",
+          "start": 368,
+          "end": 369,
+          "common": [
+            369
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 254,
+      "episode_title": "Kintoki and Gintoki",
+      "episode_type": "canon",
+      "sentence": "374, 375(1/2)",
+      "wait": "worded_entry",
+      "why": "375(1/2)",
+      "writer": "manual",
+      "start": 374,
+      "end": 375,
+      "notes": [],
+      "before": [
+        {
+          "episode": 251,
+          "episode_type": "canon",
+          "sentence": "383",
+          "start": 383,
+          "end": 383
+        },
+        {
+          "episode": 253,
+          "episode_type": "canon",
+          "sentence": "372, 373",
+          "start": 372,
+          "end": 373
+        }
+      ],
+      "after": [
+        {
+          "episode": 255,
+          "episode_type": "canon",
+          "sentence": "375(1/2), 376, 377",
+          "start": 375,
+          "end": 377
+        },
+        {
+          "episode": 256,
+          "episode_type": "canon",
+          "sentence": "378-380",
+          "start": 378,
+          "end": 380
+        }
+      ],
+      "partners": [
+        {
+          "episode": 255,
+          "episode_type": "canon",
+          "sentence": "375(1/2), 376, 377",
+          "start": 375,
+          "end": 377,
+          "common": [
+            375
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 255,
+      "episode_title": "Kin-san's Kintama",
+      "episode_type": "canon",
+      "sentence": "375(1/2), 376, 377",
+      "wait": "worded_entry",
+      "why": "375(1/2)",
+      "writer": "manual",
+      "start": 375,
+      "end": 377,
+      "notes": [],
+      "before": [
+        {
+          "episode": 253,
+          "episode_type": "canon",
+          "sentence": "372, 373",
+          "start": 372,
+          "end": 373
+        },
+        {
+          "episode": 254,
+          "episode_type": "canon",
+          "sentence": "374, 375(1/2)",
+          "start": 374,
+          "end": 375
+        }
+      ],
+      "after": [
+        {
+          "episode": 256,
+          "episode_type": "canon",
+          "sentence": "378-380",
+          "start": 378,
+          "end": 380
+        },
+        {
+          "episode": 257,
+          "episode_type": "canon",
+          "sentence": "386, 387",
+          "start": 386,
+          "end": 387
+        }
+      ],
+      "partners": [
+        {
+          "episode": 254,
+          "episode_type": "canon",
+          "sentence": "374, 375(1/2)",
+          "start": 374,
+          "end": 375,
+          "common": [
+            375
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 260,
+      "episode_title": "Pinky Swear",
+      "episode_type": "canon",
+      "sentence": "394-396, 397(1/2)",
+      "wait": "worded_entry",
+      "why": "397(1/2)",
+      "writer": "manual",
+      "start": 394,
+      "end": 397,
+      "notes": [],
+      "before": [
+        {
+          "episode": 258,
+          "episode_type": "canon",
+          "sentence": "388, 389",
+          "start": 388,
+          "end": 389
+        },
+        {
+          "episode": 259,
+          "episode_type": "canon",
+          "sentence": "390-393",
+          "start": 390,
+          "end": 393
+        }
+      ],
+      "after": [
+        {
+          "episode": 261,
+          "episode_type": "canon",
+          "sentence": "397(1/2), 398, 399",
+          "start": 397,
+          "end": 399
+        },
+        {
+          "episode": 262,
+          "episode_type": "canon",
+          "sentence": "403, 404",
+          "start": 403,
+          "end": 404
+        }
+      ],
+      "partners": [
+        {
+          "episode": 261,
+          "episode_type": "canon",
+          "sentence": "397(1/2), 398, 399",
+          "start": 397,
+          "end": 399,
+          "common": [
+            397
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 261,
+      "episode_title": "Unsetting Moon",
+      "episode_type": "canon",
+      "sentence": "397(1/2), 398, 399",
+      "wait": "worded_entry",
+      "why": "397(1/2)",
+      "writer": "manual",
+      "start": 397,
+      "end": 399,
+      "notes": [],
+      "before": [
+        {
+          "episode": 259,
+          "episode_type": "canon",
+          "sentence": "390-393",
+          "start": 390,
+          "end": 393
+        },
+        {
+          "episode": 260,
+          "episode_type": "canon",
+          "sentence": "394-396, 397(1/2)",
+          "start": 394,
+          "end": 397
+        }
+      ],
+      "after": [
+        {
+          "episode": 262,
+          "episode_type": "canon",
+          "sentence": "403, 404",
+          "start": 403,
+          "end": 404
+        },
+        {
+          "episode": 263,
+          "episode_type": "canon",
+          "sentence": "405-407",
+          "start": 405,
+          "end": 407
+        }
+      ],
+      "partners": [
+        {
+          "episode": 260,
+          "episode_type": "canon",
+          "sentence": "394-396, 397(1/2)",
+          "start": 394,
+          "end": 397,
+          "common": [
+            397
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 271,
+      "episode_title": "Arriving Late to a Reunion Makes it Hard to Enter",
+      "episode_type": "canon",
+      "sentence": "452, 453(1/2)",
+      "wait": "worded_entry",
+      "why": "453(1/2)",
+      "writer": "manual",
+      "start": 452,
+      "end": 453,
+      "notes": [],
+      "before": [
+        {
+          "episode": 269,
+          "episode_type": "canon",
+          "sentence": "417",
+          "start": 417,
+          "end": 417
+        },
+        {
+          "episode": 270,
+          "episode_type": "canon",
+          "sentence": "418",
+          "start": 418,
+          "end": 418
+        }
+      ],
+      "after": [
+        {
+          "episode": 272,
+          "episode_type": "canon",
+          "sentence": "453(1/2), 454",
+          "start": 453,
+          "end": 454
+        },
+        {
+          "episode": 273,
+          "episode_type": "canon",
+          "sentence": "450, 451",
+          "start": 450,
+          "end": 451
+        }
+      ],
+      "partners": [
+        {
+          "episode": 272,
+          "episode_type": "canon",
+          "sentence": "453(1/2), 454",
+          "start": 453,
+          "end": 454,
+          "common": [
+            453
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 272,
+      "episode_title": "A Reunion Also Brings to the Surface Things You Don't Want to Remember",
+      "episode_type": "canon",
+      "sentence": "453(1/2), 454",
+      "wait": "worded_entry",
+      "why": "453(1/2)",
+      "writer": "manual",
+      "start": 453,
+      "end": 454,
+      "notes": [],
+      "before": [
+        {
+          "episode": 270,
+          "episode_type": "canon",
+          "sentence": "418",
+          "start": 418,
+          "end": 418
+        },
+        {
+          "episode": 271,
+          "episode_type": "canon",
+          "sentence": "452, 453(1/2)",
+          "start": 452,
+          "end": 453
+        }
+      ],
+      "after": [
+        {
+          "episode": 273,
+          "episode_type": "canon",
+          "sentence": "450, 451",
+          "start": 450,
+          "end": 451
+        },
+        {
+          "episode": 274,
+          "episode_type": "canon",
+          "sentence": "416",
+          "start": 416,
+          "end": 416
+        }
+      ],
+      "partners": [
+        {
+          "episode": 271,
+          "episode_type": "canon",
+          "sentence": "452, 453(1/2)",
+          "start": 452,
+          "end": 453,
+          "common": [
+            453
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 276,
+      "episode_title": "Calories Come Back to Bite You Just When You've Forgotten About Them",
+      "episode_type": "canon",
+      "sentence": "439, 440(1/2)",
+      "wait": "worded_entry",
+      "why": "440(1/2)",
+      "writer": "manual",
+      "start": 439,
+      "end": 440,
+      "notes": [],
+      "before": [
+        {
+          "episode": 274,
+          "episode_type": "canon",
+          "sentence": "416",
+          "start": 416,
+          "end": 416
+        },
+        {
+          "episode": 275,
+          "episode_type": "canon",
+          "sentence": "437, 438",
+          "start": 437,
+          "end": 438
+        }
+      ],
+      "after": [
+        {
+          "episode": 277,
+          "episode_type": "canon",
+          "sentence": "440(1/2), 441",
+          "start": 440,
+          "end": 441
+        },
+        {
+          "episode": 278,
+          "episode_type": "canon",
+          "sentence": "443",
+          "start": 443,
+          "end": 443
+        }
+      ],
+      "partners": [
+        {
+          "episode": 277,
+          "episode_type": "canon",
+          "sentence": "440(1/2), 441",
+          "start": 440,
+          "end": 441,
+          "common": [
+            440
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 277,
+      "episode_title": "10-1=",
+      "episode_type": "canon",
+      "sentence": "440(1/2), 441",
+      "wait": "worded_entry",
+      "why": "440(1/2)",
+      "writer": "manual",
+      "start": 440,
+      "end": 441,
+      "notes": [],
+      "before": [
+        {
+          "episode": 275,
+          "episode_type": "canon",
+          "sentence": "437, 438",
+          "start": 437,
+          "end": 438
+        },
+        {
+          "episode": 276,
+          "episode_type": "canon",
+          "sentence": "439, 440(1/2)",
+          "start": 439,
+          "end": 440
+        }
+      ],
+      "after": [
+        {
+          "episode": 278,
+          "episode_type": "canon",
+          "sentence": "443",
+          "start": 443,
+          "end": 443
+        },
+        {
+          "episode": 279,
+          "episode_type": "canon",
+          "sentence": "463, 464",
+          "start": 463,
+          "end": 464
+        }
+      ],
+      "partners": [
+        {
+          "episode": 276,
+          "episode_type": "canon",
+          "sentence": "439, 440(1/2)",
+          "start": 439,
+          "end": 440,
+          "common": [
+            440
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 280,
+      "episode_title": "Human or Demon",
+      "episode_type": "canon",
+      "sentence": "465, 466, 467(1/4)",
+      "wait": "worded_entry",
+      "why": "467(1/4)",
+      "writer": "manual",
+      "start": 465,
+      "end": 467,
+      "notes": [],
+      "before": [
+        {
+          "episode": 278,
+          "episode_type": "canon",
+          "sentence": "443",
+          "start": 443,
+          "end": 443
+        },
+        {
+          "episode": 279,
+          "episode_type": "canon",
+          "sentence": "463, 464",
+          "start": 463,
+          "end": 464
+        }
+      ],
+      "after": [
+        {
+          "episode": 281,
+          "episode_type": "canon",
+          "sentence": "467(3/4), 468, 469",
+          "start": 467,
+          "end": 469
+        },
+        {
+          "episode": 282,
+          "episode_type": "canon",
+          "sentence": "456",
+          "start": 456,
+          "end": 456
+        }
+      ],
+      "partners": [
+        {
+          "episode": 281,
+          "episode_type": "canon",
+          "sentence": "467(3/4), 468, 469",
+          "start": 467,
+          "end": 469,
+          "common": [
+            467
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 281,
+      "episode_title": "Farewell, Reaper",
+      "episode_type": "canon",
+      "sentence": "467(3/4), 468, 469",
+      "wait": "worded_entry",
+      "why": "467(3/4)",
+      "writer": "manual",
+      "start": 467,
+      "end": 469,
+      "notes": [],
+      "before": [
+        {
+          "episode": 279,
+          "episode_type": "canon",
+          "sentence": "463, 464",
+          "start": 463,
+          "end": 464
+        },
+        {
+          "episode": 280,
+          "episode_type": "canon",
+          "sentence": "465, 466, 467(1/4)",
+          "start": 465,
+          "end": 467
+        }
+      ],
+      "after": [
+        {
+          "episode": 282,
+          "episode_type": "canon",
+          "sentence": "456",
+          "start": 456,
+          "end": 456
+        },
+        {
+          "episode": 283,
+          "episode_type": "canon",
+          "sentence": "412, 413",
+          "start": 412,
+          "end": 413
+        }
+      ],
+      "partners": [
+        {
+          "episode": 280,
+          "episode_type": "canon",
+          "sentence": "465, 466, 467(1/4)",
+          "start": 465,
+          "end": 467,
+          "common": [
+            467
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 287,
+      "episode_title": "He's the Sweet Tooth, and I'm the Mayo Guy",
+      "episode_type": "canon",
+      "sentence": "470, 471, 472(1/3)",
+      "wait": "worded_entry",
+      "why": "472(1/3)",
+      "writer": "manual",
+      "start": 470,
+      "end": 472,
+      "notes": [],
+      "before": [
+        {
+          "episode": 285,
+          "episode_type": "canon",
+          "sentence": "460, 461",
+          "start": 460,
+          "end": 461
+        },
+        {
+          "episode": 286,
+          "episode_type": "canon",
+          "sentence": "411",
+          "start": 411,
+          "end": 411
+        }
+      ],
+      "after": [
+        {
+          "episode": 288,
+          "episode_type": "canon",
+          "sentence": "472(2/3), 473, 474(1/2)",
+          "start": 472,
+          "end": 474
+        },
+        {
+          "episode": 289,
+          "episode_type": "canon",
+          "sentence": "474(1/2), 475, 476",
+          "start": 474,
+          "end": 476
+        }
+      ],
+      "partners": [
+        {
+          "episode": 288,
+          "episode_type": "canon",
+          "sentence": "472(2/3), 473, 474(1/2)",
+          "start": 472,
+          "end": 474,
+          "common": [
+            472
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 288,
+      "episode_title": "I'm a Failure as a Leader and He's Also a Failure as a Leader",
+      "episode_type": "canon",
+      "sentence": "472(2/3), 473, 474(1/2)",
+      "wait": "worded_entry",
+      "why": "472(2/3)",
+      "writer": "manual",
+      "start": 472,
+      "end": 474,
+      "notes": [],
+      "before": [
+        {
+          "episode": 286,
+          "episode_type": "canon",
+          "sentence": "411",
+          "start": 411,
+          "end": 411
+        },
+        {
+          "episode": 287,
+          "episode_type": "canon",
+          "sentence": "470, 471, 472(1/3)",
+          "start": 470,
+          "end": 472
+        }
+      ],
+      "after": [
+        {
+          "episode": 289,
+          "episode_type": "canon",
+          "sentence": "474(1/2), 475, 476",
+          "start": 474,
+          "end": 476
+        },
+        {
+          "episode": 290,
+          "episode_type": "canon",
+          "sentence": "477, 478",
+          "start": 477,
+          "end": 478
+        }
+      ],
+      "partners": [
+        {
+          "episode": 287,
+          "episode_type": "canon",
+          "sentence": "470, 471, 472(1/3)",
+          "start": 470,
+          "end": 472,
+          "common": [
+            472
+          ]
+        },
+        {
+          "episode": 289,
+          "episode_type": "canon",
+          "sentence": "474(1/2), 475, 476",
+          "start": 474,
+          "end": 476,
+          "common": [
+            474
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 289,
+      "episode_title": "I'm Yorozuya and He's Shinsengumi",
+      "episode_type": "canon",
+      "sentence": "474(1/2), 475, 476",
+      "wait": "worded_entry",
+      "why": "474(1/2)",
+      "writer": "manual",
+      "start": 474,
+      "end": 476,
+      "notes": [],
+      "before": [
+        {
+          "episode": 287,
+          "episode_type": "canon",
+          "sentence": "470, 471, 472(1/3)",
+          "start": 470,
+          "end": 472
+        },
+        {
+          "episode": 288,
+          "episode_type": "canon",
+          "sentence": "472(2/3), 473, 474(1/2)",
+          "start": 472,
+          "end": 474
+        }
+      ],
+      "after": [
+        {
+          "episode": 290,
+          "episode_type": "canon",
+          "sentence": "477, 478",
+          "start": 477,
+          "end": 478
+        },
+        {
+          "episode": 291,
+          "episode_type": "canon",
+          "sentence": "479, 480",
+          "start": 479,
+          "end": 480
+        }
+      ],
+      "partners": [
+        {
+          "episode": 288,
+          "episode_type": "canon",
+          "sentence": "472(2/3), 473, 474(1/2)",
+          "start": 472,
+          "end": 474,
+          "common": [
+            474
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 296,
+      "episode_title": "Take the Initial Premise Lightly, and It'll Cost You",
+      "episode_type": "canon",
+      "sentence": "457, 458(1/2)",
+      "wait": "worded_entry",
+      "why": "458(1/2)",
+      "writer": "manual",
+      "start": 457,
+      "end": 458,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "457-458 after 491",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): reorder regime (batch 17): Gintama adapts Lessons far out of publication order across its whole run — S1 shuffles vols 1-34 (ep 25 = L100 pulled ~60 chapters forward), Gintama' opens on post-timeskip L324-326 then rewinds, Gintama° interleaves the skipped L384-465 backlog, and Porori-hen (329-341) is pure backlog slotted between Rakuyou and Silver Soul | this episode's record sits below ep 295 (ch 491) — reorder, rendered as stored"
+        }
+      ],
+      "before": [
+        {
+          "episode": 294,
+          "episode_type": "canon",
+          "sentence": "488, 489",
+          "start": 488,
+          "end": 489
+        },
+        {
+          "episode": 295,
+          "episode_type": "canon",
+          "sentence": "490, 491",
+          "start": 490,
+          "end": 491
+        }
+      ],
+      "after": [
+        {
+          "episode": 297,
+          "episode_type": "canon",
+          "sentence": "458(1/2), 459",
+          "start": 458,
+          "end": 459
+        },
+        {
+          "episode": 298,
+          "episode_type": "canon",
+          "sentence": "400",
+          "start": 400,
+          "end": 400
+        }
+      ],
+      "partners": [
+        {
+          "episode": 297,
+          "episode_type": "canon",
+          "sentence": "458(1/2), 459",
+          "start": 458,
+          "end": 459,
+          "common": [
+            458
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 297,
+      "episode_title": "Keep Your Farewells Short",
+      "episode_type": "canon",
+      "sentence": "458(1/2), 459",
+      "wait": "worded_entry",
+      "why": "458(1/2)",
+      "writer": "manual",
+      "start": 458,
+      "end": 459,
+      "notes": [],
+      "before": [
+        {
+          "episode": 295,
+          "episode_type": "canon",
+          "sentence": "490, 491",
+          "start": 490,
+          "end": 491
+        },
+        {
+          "episode": 296,
+          "episode_type": "canon",
+          "sentence": "457, 458(1/2)",
+          "start": 457,
+          "end": 458
+        }
+      ],
+      "after": [
+        {
+          "episode": 298,
+          "episode_type": "canon",
+          "sentence": "400",
+          "start": 400,
+          "end": 400
+        },
+        {
+          "episode": 299,
+          "episode_type": "canon",
+          "sentence": "497",
+          "start": 497,
+          "end": 497
+        }
+      ],
+      "partners": [
+        {
+          "episode": 296,
+          "episode_type": "canon",
+          "sentence": "457, 458(1/2)",
+          "start": 457,
+          "end": 458,
+          "common": [
+            458
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 305,
+      "episode_title": "Shogun Assassination Arc Part Six: Sworn Enemy",
+      "episode_type": "canon",
+      "sentence": "518-520, 521(1/6)",
+      "wait": "worded_entry",
+      "why": "521(1/6)",
+      "writer": "manual",
+      "start": 518,
+      "end": 521,
+      "notes": [],
+      "before": [
+        {
+          "episode": 303,
+          "episode_type": "canon",
+          "sentence": "510-513",
+          "start": 510,
+          "end": 513
+        },
+        {
+          "episode": 304,
+          "episode_type": "canon",
+          "sentence": "514-517",
+          "start": 514,
+          "end": 517
+        }
+      ],
+      "after": [
+        {
+          "episode": 306,
+          "episode_type": "canon",
+          "sentence": "521(5/6), 522, 523(1/3)",
+          "start": 521,
+          "end": 523
+        },
+        {
+          "episode": 307,
+          "episode_type": "canon",
+          "sentence": "523(2/3), 524",
+          "start": 523,
+          "end": 524
+        }
+      ],
+      "partners": [
+        {
+          "episode": 306,
+          "episode_type": "canon",
+          "sentence": "521(5/6), 522, 523(1/3)",
+          "start": 521,
+          "end": 523,
+          "common": [
+            521
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 306,
+      "episode_title": "Shogun Assassination Arc Part Seven: The Crows Caw After the Battle Ends",
+      "episode_type": "canon",
+      "sentence": "521(5/6), 522, 523(1/3)",
+      "wait": "worded_entry",
+      "why": "521(5/6)",
+      "writer": "manual",
+      "start": 521,
+      "end": 523,
+      "notes": [],
+      "before": [
+        {
+          "episode": 304,
+          "episode_type": "canon",
+          "sentence": "514-517",
+          "start": 514,
+          "end": 517
+        },
+        {
+          "episode": 305,
+          "episode_type": "canon",
+          "sentence": "518-520, 521(1/6)",
+          "start": 518,
+          "end": 521
+        }
+      ],
+      "after": [
+        {
+          "episode": 307,
+          "episode_type": "canon",
+          "sentence": "523(2/3), 524",
+          "start": 523,
+          "end": 524
+        },
+        {
+          "episode": 308,
+          "episode_type": "canon",
+          "sentence": "525, 526",
+          "start": 525,
+          "end": 526
+        }
+      ],
+      "partners": [
+        {
+          "episode": 305,
+          "episode_type": "canon",
+          "sentence": "518-520, 521(1/6)",
+          "start": 518,
+          "end": 521,
+          "common": [
+            521
+          ]
+        },
+        {
+          "episode": 307,
+          "episode_type": "canon",
+          "sentence": "523(2/3), 524",
+          "start": 523,
+          "end": 524,
+          "common": [
+            523
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 307,
+      "episode_title": "Shogun Assassination Arc Part Eight: Farewell, Buddy",
+      "episode_type": "canon",
+      "sentence": "523(2/3), 524",
+      "wait": "worded_entry",
+      "why": "523(2/3)",
+      "writer": "manual",
+      "start": 523,
+      "end": 524,
+      "notes": [],
+      "before": [
+        {
+          "episode": 305,
+          "episode_type": "canon",
+          "sentence": "518-520, 521(1/6)",
+          "start": 518,
+          "end": 521
+        },
+        {
+          "episode": 306,
+          "episode_type": "canon",
+          "sentence": "521(5/6), 522, 523(1/3)",
+          "start": 521,
+          "end": 523
+        }
+      ],
+      "after": [
+        {
+          "episode": 308,
+          "episode_type": "canon",
+          "sentence": "525, 526",
+          "start": 525,
+          "end": 526
+        },
+        {
+          "episode": 309,
+          "episode_type": "canon",
+          "sentence": "527, 528",
+          "start": 527,
+          "end": 528
+        }
+      ],
+      "partners": [
+        {
+          "episode": 306,
+          "episode_type": "canon",
+          "sentence": "521(5/6), 522, 523(1/3)",
+          "start": 521,
+          "end": 523,
+          "common": [
+            523
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 310,
+      "episode_title": "Farewell Shinsengumi Arc Part Three: Lost and Found",
+      "episode_type": "canon",
+      "sentence": "529, 530, 531(1/3)",
+      "wait": "worded_entry",
+      "why": "531(1/3)",
+      "writer": "manual",
+      "start": 529,
+      "end": 531,
+      "notes": [],
+      "before": [
+        {
+          "episode": 308,
+          "episode_type": "canon",
+          "sentence": "525, 526",
+          "start": 525,
+          "end": 526
+        },
+        {
+          "episode": 309,
+          "episode_type": "canon",
+          "sentence": "527, 528",
+          "start": 527,
+          "end": 528
+        }
+      ],
+      "after": [
+        {
+          "episode": 311,
+          "episode_type": "canon",
+          "sentence": "531(2/3), 532",
+          "start": 531,
+          "end": 532
+        },
+        {
+          "episode": 312,
+          "episode_type": "canon",
+          "sentence": "533-536",
+          "start": 533,
+          "end": 536
+        }
+      ],
+      "partners": [
+        {
+          "episode": 311,
+          "episode_type": "canon",
+          "sentence": "531(2/3), 532",
+          "start": 531,
+          "end": 532,
+          "common": [
+            531
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 311,
+      "episode_title": "Farewell Shinsengumi Arc Part Four: Prison Break",
+      "episode_type": "canon",
+      "sentence": "531(2/3), 532",
+      "wait": "worded_entry",
+      "why": "531(2/3)",
+      "writer": "manual",
+      "start": 531,
+      "end": 532,
+      "notes": [],
+      "before": [
+        {
+          "episode": 309,
+          "episode_type": "canon",
+          "sentence": "527, 528",
+          "start": 527,
+          "end": 528
+        },
+        {
+          "episode": 310,
+          "episode_type": "canon",
+          "sentence": "529, 530, 531(1/3)",
+          "start": 529,
+          "end": 531
+        }
+      ],
+      "after": [
+        {
+          "episode": 312,
+          "episode_type": "canon",
+          "sentence": "533-536",
+          "start": 533,
+          "end": 536
+        },
+        {
+          "episode": 313,
+          "episode_type": "canon",
+          "sentence": "537-540",
+          "start": 537,
+          "end": 540
+        }
+      ],
+      "partners": [
+        {
+          "episode": 310,
+          "episode_type": "canon",
+          "sentence": "529, 530, 531(1/3)",
+          "start": 529,
+          "end": 531,
+          "common": [
+            531
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 314,
+      "episode_title": "Farewell Shinsengumi Arc Part Seven: Karma",
+      "episode_type": "canon",
+      "sentence": "541-544, 545(1/2)",
+      "wait": "worded_entry",
+      "why": "545(1/2)",
+      "writer": "manual",
+      "start": 541,
+      "end": 545,
+      "notes": [],
+      "before": [
+        {
+          "episode": 312,
+          "episode_type": "canon",
+          "sentence": "533-536",
+          "start": 533,
+          "end": 536
+        },
+        {
+          "episode": 313,
+          "episode_type": "canon",
+          "sentence": "537-540",
+          "start": 537,
+          "end": 540
+        }
+      ],
+      "after": [
+        {
+          "episode": 315,
+          "episode_type": "canon",
+          "sentence": "545(1/2), 546-549",
+          "start": 545,
+          "end": 549
+        },
+        {
+          "episode": 316,
+          "episode_type": "canon",
+          "sentence": "550, 551",
+          "start": 550,
+          "end": 551
+        }
+      ],
+      "partners": [
+        {
+          "episode": 315,
+          "episode_type": "canon",
+          "sentence": "545(1/2), 546-549",
+          "start": 545,
+          "end": 549,
+          "common": [
+            545
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 315,
+      "episode_title": "Farewell Shinsengumi Arc Part Eight: Nobume",
+      "episode_type": "canon",
+      "sentence": "545(1/2), 546-549",
+      "wait": "worded_entry",
+      "why": "545(1/2)",
+      "writer": "manual",
+      "start": 545,
+      "end": 549,
+      "notes": [],
+      "before": [
+        {
+          "episode": 313,
+          "episode_type": "canon",
+          "sentence": "537-540",
+          "start": 537,
+          "end": 540
+        },
+        {
+          "episode": 314,
+          "episode_type": "canon",
+          "sentence": "541-544, 545(1/2)",
+          "start": 541,
+          "end": 545
+        }
+      ],
+      "after": [
+        {
+          "episode": 316,
+          "episode_type": "canon",
+          "sentence": "550, 551",
+          "start": 550,
+          "end": 551
+        },
+        {
+          "episode": 317,
+          "episode_type": "canon",
+          "sentence": "552-554",
+          "start": 552,
+          "end": 554
+        }
+      ],
+      "partners": [
+        {
+          "episode": 314,
+          "episode_type": "canon",
+          "sentence": "541-544, 545(1/2)",
+          "start": 541,
+          "end": 545,
+          "common": [
+            545
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 319,
+      "episode_title": "The Song of Samurai",
+      "episode_type": "canon",
+      "sentence": "559-561, 562(1/3)",
+      "wait": "worded_entry",
+      "why": "562(1/3)",
+      "writer": "manual",
+      "start": 559,
+      "end": 562,
+      "notes": [],
+      "before": [
+        {
+          "episode": 317,
+          "episode_type": "canon",
+          "sentence": "552-554",
+          "start": 552,
+          "end": 554
+        },
+        {
+          "episode": 318,
+          "episode_type": "canon",
+          "sentence": "555-558",
+          "start": 555,
+          "end": 558
+        }
+      ],
+      "after": [
+        {
+          "episode": 320,
+          "episode_type": "canon",
+          "sentence": "562(2/3), 563-565",
+          "start": 562,
+          "end": 565
+        },
+        {
+          "episode": 321,
+          "episode_type": "canon",
+          "sentence": "566-569",
+          "start": 566,
+          "end": 569
+        }
+      ],
+      "partners": [
+        {
+          "episode": 320,
+          "episode_type": "canon",
+          "sentence": "562(2/3), 563-565",
+          "start": 562,
+          "end": 565,
+          "common": [
+            562
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 320,
+      "episode_title": "Zura",
+      "episode_type": "canon",
+      "sentence": "562(2/3), 563-565",
+      "wait": "worded_entry",
+      "why": "562(2/3)",
+      "writer": "manual",
+      "start": 562,
+      "end": 565,
+      "notes": [],
+      "before": [
+        {
+          "episode": 318,
+          "episode_type": "canon",
+          "sentence": "555-558",
+          "start": 555,
+          "end": 558
+        },
+        {
+          "episode": 319,
+          "episode_type": "canon",
+          "sentence": "559-561, 562(1/3)",
+          "start": 559,
+          "end": 562
+        }
+      ],
+      "after": [
+        {
+          "episode": 321,
+          "episode_type": "canon",
+          "sentence": "566-569",
+          "start": 566,
+          "end": 569
+        },
+        {
+          "episode": 322,
+          "episode_type": "canon",
+          "sentence": "570-573",
+          "start": 570,
+          "end": 573
+        }
+      ],
+      "partners": [
+        {
+          "episode": 319,
+          "episode_type": "canon",
+          "sentence": "559-561, 562(1/3)",
+          "start": 559,
+          "end": 562,
+          "common": [
+            562
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 324,
+      "episode_title": "Master of Kouan",
+      "episode_type": "canon",
+      "sentence": "578, 579, 580(1/2)",
+      "wait": "worded_entry",
+      "why": "580(1/2)",
+      "writer": "manual",
+      "start": 578,
+      "end": 580,
+      "notes": [],
+      "before": [
+        {
+          "episode": 322,
+          "episode_type": "canon",
+          "sentence": "570-573",
+          "start": 570,
+          "end": 573
+        },
+        {
+          "episode": 323,
+          "episode_type": "canon",
+          "sentence": "574-577",
+          "start": 574,
+          "end": 577
+        }
+      ],
+      "after": [
+        {
+          "episode": 325,
+          "episode_type": "canon",
+          "sentence": "580(1/2), 581-584",
+          "start": 580,
+          "end": 584
+        },
+        {
+          "episode": 326,
+          "episode_type": "canon",
+          "sentence": "585-589",
+          "start": 585,
+          "end": 589
+        }
+      ],
+      "partners": [
+        {
+          "episode": 325,
+          "episode_type": "canon",
+          "sentence": "580(1/2), 581-584",
+          "start": 580,
+          "end": 584,
+          "common": [
+            580
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 325,
+      "episode_title": "The Lost Rabbit",
+      "episode_type": "canon",
+      "sentence": "580(1/2), 581-584",
+      "wait": "worded_entry",
+      "why": "580(1/2)",
+      "writer": "manual",
+      "start": 580,
+      "end": 584,
+      "notes": [],
+      "before": [
+        {
+          "episode": 323,
+          "episode_type": "canon",
+          "sentence": "574-577",
+          "start": 574,
+          "end": 577
+        },
+        {
+          "episode": 324,
+          "episode_type": "canon",
+          "sentence": "578, 579, 580(1/2)",
+          "start": 578,
+          "end": 580
+        }
+      ],
+      "after": [
+        {
+          "episode": 326,
+          "episode_type": "canon",
+          "sentence": "585-589",
+          "start": 585,
+          "end": 589
+        },
+        {
+          "episode": 327,
+          "episode_type": "canon",
+          "sentence": "590-592, 593(1/6)",
+          "start": 590,
+          "end": 593
+        }
+      ],
+      "partners": [
+        {
+          "episode": 324,
+          "episode_type": "canon",
+          "sentence": "578, 579, 580(1/2)",
+          "start": 578,
+          "end": 580,
+          "common": [
+            580
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 327,
+      "episode_title": "First Student",
+      "episode_type": "canon",
+      "sentence": "590-592, 593(1/6)",
+      "wait": "worded_entry",
+      "why": "593(1/6)",
+      "writer": "manual",
+      "start": 590,
+      "end": 593,
+      "notes": [],
+      "before": [
+        {
+          "episode": 325,
+          "episode_type": "canon",
+          "sentence": "580(1/2), 581-584",
+          "start": 580,
+          "end": 584
+        },
+        {
+          "episode": 326,
+          "episode_type": "canon",
+          "sentence": "585-589",
+          "start": 585,
+          "end": 589
+        }
+      ],
+      "after": [
+        {
+          "episode": 328,
+          "episode_type": "canon",
+          "sentence": "593(5/6), 594, 595",
+          "start": 593,
+          "end": 595
+        },
+        {
+          "episode": 329,
+          "episode_type": "canon",
+          "sentence": "419, 420(3/4)",
+          "start": 419,
+          "end": 420
+        }
+      ],
+      "partners": [
+        {
+          "episode": 328,
+          "episode_type": "canon",
+          "sentence": "593(5/6), 594, 595",
+          "start": 593,
+          "end": 595,
+          "common": [
+            593
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 328,
+      "episode_title": "Hope",
+      "episode_type": "canon",
+      "sentence": "593(5/6), 594, 595",
+      "wait": "worded_entry",
+      "why": "593(5/6)",
+      "writer": "manual",
+      "start": 593,
+      "end": 595,
+      "notes": [],
+      "before": [
+        {
+          "episode": 326,
+          "episode_type": "canon",
+          "sentence": "585-589",
+          "start": 585,
+          "end": 589
+        },
+        {
+          "episode": 327,
+          "episode_type": "canon",
+          "sentence": "590-592, 593(1/6)",
+          "start": 590,
+          "end": 593
+        }
+      ],
+      "after": [
+        {
+          "episode": 329,
+          "episode_type": "canon",
+          "sentence": "419, 420(3/4)",
+          "start": 419,
+          "end": 420
+        },
+        {
+          "episode": 330,
+          "episode_type": "canon",
+          "sentence": "420(1/4), 421, 422",
+          "start": 420,
+          "end": 422
+        }
+      ],
+      "partners": [
+        {
+          "episode": 327,
+          "episode_type": "canon",
+          "sentence": "590-592, 593(1/6)",
+          "start": 590,
+          "end": 593,
+          "common": [
+            593
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 329,
+      "episode_title": "The Stairs to Adulthood May Not Always Lead Up",
+      "episode_type": "canon",
+      "sentence": "419, 420(3/4)",
+      "wait": "worded_entry",
+      "why": "420(3/4)",
+      "writer": "manual",
+      "start": 419,
+      "end": 420,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "419-501",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Porori-hen (eps 329-341) adapts previously skipped backlog chapters (L419-501 range) between Rakuyou (ep328 ends L595) and Silver Soul (ep342 starts L596)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 327,
+          "episode_type": "canon",
+          "sentence": "590-592, 593(1/6)",
+          "start": 590,
+          "end": 593
+        },
+        {
+          "episode": 328,
+          "episode_type": "canon",
+          "sentence": "593(5/6), 594, 595",
+          "start": 593,
+          "end": 595
+        }
+      ],
+      "after": [
+        {
+          "episode": 330,
+          "episode_type": "canon",
+          "sentence": "420(1/4), 421, 422",
+          "start": 420,
+          "end": 422
+        },
+        {
+          "episode": 331,
+          "episode_type": "canon",
+          "sentence": "431, 432(1/2)",
+          "start": 431,
+          "end": 432
+        }
+      ],
+      "partners": [
+        {
+          "episode": 330,
+          "episode_type": "canon",
+          "sentence": "420(1/4), 421, 422",
+          "start": 420,
+          "end": 422,
+          "common": [
+            420
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 330,
+      "episode_title": "My Bald Dad, My Light-Haired Dad, and My Dad's Glasses",
+      "episode_type": "canon",
+      "sentence": "420(1/4), 421, 422",
+      "wait": "worded_entry",
+      "why": "420(1/4)",
+      "writer": "manual",
+      "start": 420,
+      "end": 422,
+      "notes": [],
+      "before": [
+        {
+          "episode": 328,
+          "episode_type": "canon",
+          "sentence": "593(5/6), 594, 595",
+          "start": 593,
+          "end": 595
+        },
+        {
+          "episode": 329,
+          "episode_type": "canon",
+          "sentence": "419, 420(3/4)",
+          "start": 419,
+          "end": 420
+        }
+      ],
+      "after": [
+        {
+          "episode": 331,
+          "episode_type": "canon",
+          "sentence": "431, 432(1/2)",
+          "start": 431,
+          "end": 432
+        },
+        {
+          "episode": 332,
+          "episode_type": "canon",
+          "sentence": "432(1/2), 433",
+          "start": 432,
+          "end": 433
+        }
+      ],
+      "partners": [
+        {
+          "episode": 329,
+          "episode_type": "canon",
+          "sentence": "419, 420(3/4)",
+          "start": 419,
+          "end": 420,
+          "common": [
+            420
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 331,
+      "episode_title": "A Bowl of Ramen",
+      "episode_type": "canon",
+      "sentence": "431, 432(1/2)",
+      "wait": "worded_entry",
+      "why": "432(1/2)",
+      "writer": "manual",
+      "start": 431,
+      "end": 432,
+      "notes": [],
+      "before": [
+        {
+          "episode": 329,
+          "episode_type": "canon",
+          "sentence": "419, 420(3/4)",
+          "start": 419,
+          "end": 420
+        },
+        {
+          "episode": 330,
+          "episode_type": "canon",
+          "sentence": "420(1/4), 421, 422",
+          "start": 420,
+          "end": 422
+        }
+      ],
+      "after": [
+        {
+          "episode": 332,
+          "episode_type": "canon",
+          "sentence": "432(1/2), 433",
+          "start": 432,
+          "end": 433
+        },
+        {
+          "episode": 333,
+          "episode_type": "canon",
+          "sentence": "444",
+          "start": 444,
+          "end": 444
+        }
+      ],
+      "partners": [
+        {
+          "episode": 332,
+          "episode_type": "canon",
+          "sentence": "432(1/2), 433",
+          "start": 432,
+          "end": 433,
+          "common": [
+            432
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 332,
+      "episode_title": "A Family",
+      "episode_type": "canon",
+      "sentence": "432(1/2), 433",
+      "wait": "worded_entry",
+      "why": "432(1/2)",
+      "writer": "manual",
+      "start": 432,
+      "end": 433,
+      "notes": [],
+      "before": [
+        {
+          "episode": 330,
+          "episode_type": "canon",
+          "sentence": "420(1/4), 421, 422",
+          "start": 420,
+          "end": 422
+        },
+        {
+          "episode": 331,
+          "episode_type": "canon",
+          "sentence": "431, 432(1/2)",
+          "start": 431,
+          "end": 432
+        }
+      ],
+      "after": [
+        {
+          "episode": 333,
+          "episode_type": "canon",
+          "sentence": "444",
+          "start": 444,
+          "end": 444
+        },
+        {
+          "episode": 334,
+          "episode_type": "canon",
+          "sentence": "424, 425",
+          "start": 424,
+          "end": 425
+        }
+      ],
+      "partners": [
+        {
+          "episode": 331,
+          "episode_type": "canon",
+          "sentence": "431, 432(1/2)",
+          "start": 431,
+          "end": 432,
+          "common": [
+            432
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 337,
+      "episode_title": "Wash Your Hands Before a Handshake",
+      "episode_type": "canon",
+      "sentence": "445, 446(1/2)",
+      "wait": "worded_entry",
+      "why": "446(1/2)",
+      "writer": "manual",
+      "start": 445,
+      "end": 446,
+      "notes": [],
+      "before": [
+        {
+          "episode": 335,
+          "episode_type": "canon",
+          "sentence": "426, 427",
+          "start": 426,
+          "end": 427
+        },
+        {
+          "episode": 336,
+          "episode_type": "canon",
+          "sentence": "428, 429",
+          "start": 428,
+          "end": 429
+        }
+      ],
+      "after": [
+        {
+          "episode": 338,
+          "episode_type": "canon",
+          "sentence": "446(1/2), 447, 448(1/3)",
+          "start": 446,
+          "end": 448
+        },
+        {
+          "episode": 339,
+          "episode_type": "canon",
+          "sentence": "448(2/3), 449",
+          "start": 448,
+          "end": 449
+        }
+      ],
+      "partners": [
+        {
+          "episode": 338,
+          "episode_type": "canon",
+          "sentence": "446(1/2), 447, 448(1/3)",
+          "start": 446,
+          "end": 448,
+          "common": [
+            446
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 338,
+      "episode_title": "Diamonds are Unscratchable",
+      "episode_type": "canon",
+      "sentence": "446(1/2), 447, 448(1/3)",
+      "wait": "worded_entry",
+      "why": "446(1/2)",
+      "writer": "manual",
+      "start": 446,
+      "end": 448,
+      "notes": [],
+      "before": [
+        {
+          "episode": 336,
+          "episode_type": "canon",
+          "sentence": "428, 429",
+          "start": 428,
+          "end": 429
+        },
+        {
+          "episode": 337,
+          "episode_type": "canon",
+          "sentence": "445, 446(1/2)",
+          "start": 445,
+          "end": 446
+        }
+      ],
+      "after": [
+        {
+          "episode": 339,
+          "episode_type": "canon",
+          "sentence": "448(2/3), 449",
+          "start": 448,
+          "end": 449
+        },
+        {
+          "episode": 340,
+          "episode_type": "canon",
+          "sentence": "430",
+          "start": 430,
+          "end": 430
+        }
+      ],
+      "partners": [
+        {
+          "episode": 337,
+          "episode_type": "canon",
+          "sentence": "445, 446(1/2)",
+          "start": 445,
+          "end": 446,
+          "common": [
+            446
+          ]
+        },
+        {
+          "episode": 339,
+          "episode_type": "canon",
+          "sentence": "448(2/3), 449",
+          "start": 448,
+          "end": 449,
+          "common": [
+            448
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 339,
+      "episode_title": "An Idol's Badge of Honor",
+      "episode_type": "canon",
+      "sentence": "448(2/3), 449",
+      "wait": "worded_entry",
+      "why": "448(2/3)",
+      "writer": "manual",
+      "start": 448,
+      "end": 449,
+      "notes": [],
+      "before": [
+        {
+          "episode": 337,
+          "episode_type": "canon",
+          "sentence": "445, 446(1/2)",
+          "start": 445,
+          "end": 446
+        },
+        {
+          "episode": 338,
+          "episode_type": "canon",
+          "sentence": "446(1/2), 447, 448(1/3)",
+          "start": 446,
+          "end": 448
+        }
+      ],
+      "after": [
+        {
+          "episode": 340,
+          "episode_type": "canon",
+          "sentence": "430",
+          "start": 430,
+          "end": 430
+        },
+        {
+          "episode": 341,
+          "episode_type": "canon",
+          "sentence": "500, 501",
+          "start": 500,
+          "end": 501
+        }
+      ],
+      "partners": [
+        {
+          "episode": 338,
+          "episode_type": "canon",
+          "sentence": "446(1/2), 447, 448(1/3)",
+          "start": 446,
+          "end": 448,
+          "common": [
+            448
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 346,
+      "episode_title": "Geezers Carve the Things They Shouldn't Forget into Their Wrinkles",
+      "episode_type": "canon",
+      "sentence": "607-609, 610(1/3)",
+      "wait": "worded_entry",
+      "why": "610(1/3)",
+      "writer": "manual",
+      "start": 607,
+      "end": 610,
+      "notes": [],
+      "before": [
+        {
+          "episode": 344,
+          "episode_type": "canon",
+          "sentence": "601-603",
+          "start": 601,
+          "end": 603
+        },
+        {
+          "episode": 345,
+          "episode_type": "canon",
+          "sentence": "604-606",
+          "start": 604,
+          "end": 606
+        }
+      ],
+      "after": [
+        {
+          "episode": 347,
+          "episode_type": "canon",
+          "sentence": "610(2/3), 611, 612",
+          "start": 610,
+          "end": 612
+        },
+        {
+          "episode": 348,
+          "episode_type": "canon",
+          "sentence": "613, 614, 615(1/3)",
+          "start": 613,
+          "end": 615
+        }
+      ],
+      "partners": [
+        {
+          "episode": 347,
+          "episode_type": "canon",
+          "sentence": "610(2/3), 611, 612",
+          "start": 610,
+          "end": 612,
+          "common": [
+            610
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 347,
+      "episode_title": "Machine that Pick Up Useless Habits are Called People",
+      "episode_type": "canon",
+      "sentence": "610(2/3), 611, 612",
+      "wait": "worded_entry",
+      "why": "610(2/3)",
+      "writer": "manual",
+      "start": 610,
+      "end": 612,
+      "notes": [],
+      "before": [
+        {
+          "episode": 345,
+          "episode_type": "canon",
+          "sentence": "604-606",
+          "start": 604,
+          "end": 606
+        },
+        {
+          "episode": 346,
+          "episode_type": "canon",
+          "sentence": "607-609, 610(1/3)",
+          "start": 607,
+          "end": 610
+        }
+      ],
+      "after": [
+        {
+          "episode": 348,
+          "episode_type": "canon",
+          "sentence": "613, 614, 615(1/3)",
+          "start": 613,
+          "end": 615
+        },
+        {
+          "episode": 349,
+          "episode_type": "canon",
+          "sentence": "615(1/3), 616-619",
+          "start": 615,
+          "end": 619
+        }
+      ],
+      "partners": [
+        {
+          "episode": 346,
+          "episode_type": "canon",
+          "sentence": "607-609, 610(1/3)",
+          "start": 607,
+          "end": 610,
+          "common": [
+            610
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 348,
+      "episode_title": "Men Must Live Not Long Nor Thick, but Hard",
+      "episode_type": "canon",
+      "sentence": "613, 614, 615(1/3)",
+      "wait": "worded_entry",
+      "why": "615(1/3)",
+      "writer": "manual",
+      "start": 613,
+      "end": 615,
+      "notes": [],
+      "before": [
+        {
+          "episode": 346,
+          "episode_type": "canon",
+          "sentence": "607-609, 610(1/3)",
+          "start": 607,
+          "end": 610
+        },
+        {
+          "episode": 347,
+          "episode_type": "canon",
+          "sentence": "610(2/3), 611, 612",
+          "start": 610,
+          "end": 612
+        }
+      ],
+      "after": [
+        {
+          "episode": 349,
+          "episode_type": "canon",
+          "sentence": "615(1/3), 616-619",
+          "start": 615,
+          "end": 619
+        },
+        {
+          "episode": 350,
+          "episode_type": "canon",
+          "sentence": "620-623",
+          "start": 620,
+          "end": 623
+        }
+      ],
+      "partners": [
+        {
+          "episode": 349,
+          "episode_type": "canon",
+          "sentence": "615(1/3), 616-619",
+          "start": 615,
+          "end": 619,
+          "common": [
+            615
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 349,
+      "episode_title": "Ogres Are Weak Against Tiny Heroes Like the Inch-High Samurai",
+      "episode_type": "canon",
+      "sentence": "615(1/3), 616-619",
+      "wait": "worded_entry",
+      "why": "615(1/3)",
+      "writer": "manual",
+      "start": 615,
+      "end": 619,
+      "notes": [],
+      "before": [
+        {
+          "episode": 347,
+          "episode_type": "canon",
+          "sentence": "610(2/3), 611, 612",
+          "start": 610,
+          "end": 612
+        },
+        {
+          "episode": 348,
+          "episode_type": "canon",
+          "sentence": "613, 614, 615(1/3)",
+          "start": 613,
+          "end": 615
+        }
+      ],
+      "after": [
+        {
+          "episode": 350,
+          "episode_type": "canon",
+          "sentence": "620-623",
+          "start": 620,
+          "end": 623
+        },
+        {
+          "episode": 351,
+          "episode_type": "canon",
+          "sentence": "624-626",
+          "start": 624,
+          "end": 626
+        }
+      ],
+      "partners": [
+        {
+          "episode": 348,
+          "episode_type": "canon",
+          "sentence": "613, 614, 615(1/3)",
+          "start": 613,
+          "end": 615,
+          "common": [
+            615
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 352,
+      "episode_title": "Peace and Destruction are Two Sides of the Same Coin",
+      "episode_type": "canon",
+      "sentence": "627, 628, 629(Partly)",
+      "wait": "worded_entry",
+      "why": "629(Partly)",
+      "writer": "manual",
+      "start": 627,
+      "end": 629,
+      "notes": [],
+      "before": [
+        {
+          "episode": 350,
+          "episode_type": "canon",
+          "sentence": "620-623",
+          "start": 620,
+          "end": 623
+        },
+        {
+          "episode": 351,
+          "episode_type": "canon",
+          "sentence": "624-626",
+          "start": 624,
+          "end": 626
+        }
+      ],
+      "after": [
+        {
+          "episode": 353,
+          "episode_type": "canon",
+          "sentence": "629(1/2), 630, 631",
+          "start": 629,
+          "end": 631
+        },
+        {
+          "episode": 354,
+          "episode_type": "canon",
+          "sentence": "632, 633",
+          "start": 632,
+          "end": 633
+        }
+      ],
+      "partners": [
+        {
+          "episode": 353,
+          "episode_type": "canon",
+          "sentence": "629(1/2), 630, 631",
+          "start": 629,
+          "end": 631,
+          "common": [
+            629
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 353,
+      "episode_title": "Bushido is Found One Second Before Death",
+      "episode_type": "canon",
+      "sentence": "629(1/2), 630, 631",
+      "wait": "worded_entry",
+      "why": "629(1/2)",
+      "writer": "manual",
+      "start": 629,
+      "end": 631,
+      "notes": [],
+      "before": [
+        {
+          "episode": 351,
+          "episode_type": "canon",
+          "sentence": "624-626",
+          "start": 624,
+          "end": 626
+        },
+        {
+          "episode": 352,
+          "episode_type": "canon",
+          "sentence": "627, 628, 629(Partly)",
+          "start": 627,
+          "end": 629
+        }
+      ],
+      "after": [
+        {
+          "episode": 354,
+          "episode_type": "canon",
+          "sentence": "632, 633",
+          "start": 632,
+          "end": 633
+        },
+        {
+          "episode": 355,
+          "episode_type": "canon",
+          "sentence": "634-637",
+          "start": 634,
+          "end": 637
+        }
+      ],
+      "partners": [
+        {
+          "episode": 352,
+          "episode_type": "canon",
+          "sentence": "627, 628, 629(Partly)",
+          "start": 627,
+          "end": 629,
+          "common": [
+            629
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 356,
+      "episode_title": "Making a Dull World Interesting",
+      "episode_type": "canon",
+      "sentence": "638-642, 643(1/2)",
+      "wait": "worded_entry",
+      "why": "643(1/2)",
+      "writer": "manual",
+      "start": 638,
+      "end": 643,
+      "notes": [],
+      "before": [
+        {
+          "episode": 354,
+          "episode_type": "canon",
+          "sentence": "632, 633",
+          "start": 632,
+          "end": 633
+        },
+        {
+          "episode": 355,
+          "episode_type": "canon",
+          "sentence": "634-637",
+          "start": 634,
+          "end": 637
+        }
+      ],
+      "after": [
+        {
+          "episode": 357,
+          "episode_type": "canon",
+          "sentence": "643(1/2), 644-647, 648(beginning)",
+          "start": 643,
+          "end": 648
+        },
+        {
+          "episode": 358,
+          "episode_type": "canon",
+          "sentence": "648-651, 652(1/2)",
+          "start": 648,
+          "end": 652
+        }
+      ],
+      "partners": [
+        {
+          "episode": 357,
+          "episode_type": "canon",
+          "sentence": "643(1/2), 644-647, 648(beginning)",
+          "start": 643,
+          "end": 648,
+          "common": [
+            643
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 357,
+      "episode_title": "Do Something Uncharacteristic, and Something Uncharacteristic Will Happen",
+      "episode_type": "canon",
+      "sentence": "643(1/2), 644-647, 648(beginning)",
+      "wait": "worded_entry",
+      "why": "643(1/2)",
+      "writer": "manual",
+      "start": 643,
+      "end": 648,
+      "notes": [],
+      "before": [
+        {
+          "episode": 355,
+          "episode_type": "canon",
+          "sentence": "634-637",
+          "start": 634,
+          "end": 637
+        },
+        {
+          "episode": 356,
+          "episode_type": "canon",
+          "sentence": "638-642, 643(1/2)",
+          "start": 638,
+          "end": 643
+        }
+      ],
+      "after": [
+        {
+          "episode": 358,
+          "episode_type": "canon",
+          "sentence": "648-651, 652(1/2)",
+          "start": 648,
+          "end": 652
+        },
+        {
+          "episode": 359,
+          "episode_type": "canon",
+          "sentence": "652(1/2), 653-656",
+          "start": 652,
+          "end": 656
+        }
+      ],
+      "partners": [
+        {
+          "episode": 356,
+          "episode_type": "canon",
+          "sentence": "638-642, 643(1/2)",
+          "start": 638,
+          "end": 643,
+          "common": [
+            643
+          ]
+        },
+        {
+          "episode": 358,
+          "episode_type": "canon",
+          "sentence": "648-651, 652(1/2)",
+          "start": 648,
+          "end": 652,
+          "common": [
+            648
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 358,
+      "episode_title": "Countless Kings",
+      "episode_type": "canon",
+      "sentence": "648-651, 652(1/2)",
+      "wait": "worded_entry",
+      "why": "652(1/2)",
+      "writer": "manual",
+      "start": 648,
+      "end": 652,
+      "notes": [],
+      "before": [
+        {
+          "episode": 356,
+          "episode_type": "canon",
+          "sentence": "638-642, 643(1/2)",
+          "start": 638,
+          "end": 643
+        },
+        {
+          "episode": 357,
+          "episode_type": "canon",
+          "sentence": "643(1/2), 644-647, 648(beginning)",
+          "start": 643,
+          "end": 648
+        }
+      ],
+      "after": [
+        {
+          "episode": 359,
+          "episode_type": "canon",
+          "sentence": "652(1/2), 653-656",
+          "start": 652,
+          "end": 656
+        },
+        {
+          "episode": 360,
+          "episode_type": "canon",
+          "sentence": "657-663",
+          "start": 657,
+          "end": 663
+        }
+      ],
+      "partners": [
+        {
+          "episode": 357,
+          "episode_type": "canon",
+          "sentence": "643(1/2), 644-647, 648(beginning)",
+          "start": 643,
+          "end": 648,
+          "common": [
+            648
+          ]
+        },
+        {
+          "episode": 359,
+          "episode_type": "canon",
+          "sentence": "652(1/2), 653-656",
+          "start": 652,
+          "end": 656,
+          "common": [
+            652
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 359,
+      "episode_title": "The Unemployed Cannot Be Stained By Anything",
+      "episode_type": "canon",
+      "sentence": "652(1/2), 653-656",
+      "wait": "worded_entry",
+      "why": "652(1/2)",
+      "writer": "manual",
+      "start": 652,
+      "end": 656,
+      "notes": [],
+      "before": [
+        {
+          "episode": 357,
+          "episode_type": "canon",
+          "sentence": "643(1/2), 644-647, 648(beginning)",
+          "start": 643,
+          "end": 648
+        },
+        {
+          "episode": 358,
+          "episode_type": "canon",
+          "sentence": "648-651, 652(1/2)",
+          "start": 648,
+          "end": 652
+        }
+      ],
+      "after": [
+        {
+          "episode": 360,
+          "episode_type": "canon",
+          "sentence": "657-663",
+          "start": 657,
+          "end": 663
+        },
+        {
+          "episode": 361,
+          "episode_type": "canon",
+          "sentence": "664-668, 669(1/2)",
+          "start": 664,
+          "end": 669
+        }
+      ],
+      "partners": [
+        {
+          "episode": 358,
+          "episode_type": "canon",
+          "sentence": "648-651, 652(1/2)",
+          "start": 648,
+          "end": 652,
+          "common": [
+            652
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 361,
+      "episode_title": "The Creatures Known as Humanity",
+      "episode_type": "canon",
+      "sentence": "664-668, 669(1/2)",
+      "wait": "worded_entry",
+      "why": "669(1/2)",
+      "writer": "manual",
+      "start": 664,
+      "end": 669,
+      "notes": [],
+      "before": [
+        {
+          "episode": 359,
+          "episode_type": "canon",
+          "sentence": "652(1/2), 653-656",
+          "start": 652,
+          "end": 656
+        },
+        {
+          "episode": 360,
+          "episode_type": "canon",
+          "sentence": "657-663",
+          "start": 657,
+          "end": 663
+        }
+      ],
+      "after": [
+        {
+          "episode": 362,
+          "episode_type": "canon",
+          "sentence": "669(1/2), 670, 671",
+          "start": 669,
+          "end": 671
+        },
+        {
+          "episode": 363,
+          "episode_type": "canon",
+          "sentence": "672-674, 675(beginning)",
+          "start": 672,
+          "end": 675
+        }
+      ],
+      "partners": [
+        {
+          "episode": 362,
+          "episode_type": "canon",
+          "sentence": "669(1/2), 670, 671",
+          "start": 669,
+          "end": 671,
+          "common": [
+            669
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 362,
+      "episode_title": "Sign",
+      "episode_type": "canon",
+      "sentence": "669(1/2), 670, 671",
+      "wait": "worded_entry",
+      "why": "669(1/2)",
+      "writer": "manual",
+      "start": 669,
+      "end": 671,
+      "notes": [],
+      "before": [
+        {
+          "episode": 360,
+          "episode_type": "canon",
+          "sentence": "657-663",
+          "start": 657,
+          "end": 663
+        },
+        {
+          "episode": 361,
+          "episode_type": "canon",
+          "sentence": "664-668, 669(1/2)",
+          "start": 664,
+          "end": 669
+        }
+      ],
+      "after": [
+        {
+          "episode": 363,
+          "episode_type": "canon",
+          "sentence": "672-674, 675(beginning)",
+          "start": 672,
+          "end": 675
+        },
+        {
+          "episode": 364,
+          "episode_type": "canon",
+          "sentence": "675(remaining), 676-678",
+          "start": 675,
+          "end": 678
+        }
+      ],
+      "partners": [
+        {
+          "episode": 361,
+          "episode_type": "canon",
+          "sentence": "664-668, 669(1/2)",
+          "start": 664,
+          "end": 669,
+          "common": [
+            669
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 363,
+      "episode_title": "Specter",
+      "episode_type": "canon",
+      "sentence": "672-674, 675(beginning)",
+      "wait": "worded_entry",
+      "why": "675(beginning)",
+      "writer": "manual",
+      "start": 672,
+      "end": 675,
+      "notes": [],
+      "before": [
+        {
+          "episode": 361,
+          "episode_type": "canon",
+          "sentence": "664-668, 669(1/2)",
+          "start": 664,
+          "end": 669
+        },
+        {
+          "episode": 362,
+          "episode_type": "canon",
+          "sentence": "669(1/2), 670, 671",
+          "start": 669,
+          "end": 671
+        }
+      ],
+      "after": [
+        {
+          "episode": 364,
+          "episode_type": "canon",
+          "sentence": "675(remaining), 676-678",
+          "start": 675,
+          "end": 678
+        },
+        {
+          "episode": 365,
+          "episode_type": "canon",
+          "sentence": "679-682",
+          "start": 679,
+          "end": 682
+        }
+      ],
+      "partners": [
+        {
+          "episode": 364,
+          "episode_type": "canon",
+          "sentence": "675(remaining), 676-678",
+          "start": 675,
+          "end": 678,
+          "common": [
+            675
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 364,
+      "episode_title": "Two in Girl Years Is Equal to Ten in Man Years",
+      "episode_type": "canon",
+      "sentence": "675(remaining), 676-678",
+      "wait": "worded_entry",
+      "why": "675(remaining)",
+      "writer": "manual",
+      "start": 675,
+      "end": 678,
+      "notes": [],
+      "before": [
+        {
+          "episode": 362,
+          "episode_type": "canon",
+          "sentence": "669(1/2), 670, 671",
+          "start": 669,
+          "end": 671
+        },
+        {
+          "episode": 363,
+          "episode_type": "canon",
+          "sentence": "672-674, 675(beginning)",
+          "start": 672,
+          "end": 675
+        }
+      ],
+      "after": [
+        {
+          "episode": 365,
+          "episode_type": "canon",
+          "sentence": "679-682",
+          "start": 679,
+          "end": 682
+        },
+        {
+          "episode": 366,
+          "episode_type": "canon",
+          "sentence": "683-685",
+          "start": 683,
+          "end": 685
+        }
+      ],
+      "partners": [
+        {
+          "episode": 363,
+          "episode_type": "canon",
+          "sentence": "672-674, 675(beginning)",
+          "start": 672,
+          "end": 675,
+          "common": [
+            675
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

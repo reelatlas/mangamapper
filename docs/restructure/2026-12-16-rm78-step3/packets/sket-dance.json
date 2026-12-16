@@ -1,0 +1,886 @@
+{
+  "series_id": "sket-dance",
+  "title": "SKET Dance",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 5,
+      "episode_title": "The Ghost of the Incinerator",
+      "episode_type": "canon",
+      "sentence": "3, 10 (p.1-2, 6-7), 23",
+      "wait": "worded_entry",
+      "why": "10 (p.1-2, 6-7)",
+      "writer": "manual",
+      "start": 3,
+      "end": 23,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "3-23 after 13",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): reorder regime (batch 17, Sean's END=max ruling 2026-08-25, verifier-confirmed): the adaptation is deliberately NON-LINEAR — near-exhaustive as a set through ch 157 (only 68/106/139/151 skipped) then cherry-picking, with episodes freely pairing early and late chapters (ep 28 = ch 102 alone, ep 74 = 182+196) — verified by fandom forward+reverse links, ja-WP subtitle splices, and en-WP summaries | this episode's record sits below ep 4 (ch 13) — reorder, rendered as stored"
+        }
+      ],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "5-6",
+          "start": 5,
+          "end": 6
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "7, 13",
+          "start": 7,
+          "end": 13
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "10 (p.3-5, 8-19), 11-12",
+          "start": 10,
+          "end": 12
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "8-9",
+          "start": 8,
+          "end": 9
+        }
+      ],
+      "partners": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "10 (p.3-5, 8-19), 11-12",
+          "start": 10,
+          "end": 12,
+          "common": [
+            10
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 6,
+      "episode_title": "Even Onihime Has Tears in Her Eyes (Devil Princess May Cry)",
+      "episode_type": "canon",
+      "sentence": "10 (p.3-5, 8-19), 11-12",
+      "wait": "worded_entry",
+      "why": "10 (p.3-5, 8-19)",
+      "writer": "manual",
+      "start": 10,
+      "end": 12,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "10-12 after 23",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): reorder regime (batch 17, Sean's END=max ruling 2026-08-25, verifier-confirmed): the adaptation is deliberately NON-LINEAR — near-exhaustive as a set through ch 157 (only 68/106/139/151 skipped) then cherry-picking, with episodes freely pairing early and late chapters (ep 28 = ch 102 alone, ep 74 = 182+196) — verified by fandom forward+reverse links, ja-WP subtitle splices, and en-WP summaries | this episode's record sits below ep 5 (ch 23) — reorder, rendered as stored"
+        }
+      ],
+      "before": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "7, 13",
+          "start": 7,
+          "end": 13
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "3, 10 (p.1-2, 6-7), 23",
+          "start": 3,
+          "end": 23
+        }
+      ],
+      "after": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "8-9",
+          "start": 8,
+          "end": 9
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "19-20",
+          "start": 19,
+          "end": 20
+        }
+      ],
+      "partners": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "3, 10 (p.1-2, 6-7), 23",
+          "start": 3,
+          "end": 23,
+          "common": [
+            10
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 11,
+      "episode_title": "Real-deal Bibage Battle",
+      "episode_type": "canon",
+      "sentence": "25-27, 28 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "28 (p.1-8)",
+      "writer": "manual",
+      "start": 25,
+      "end": 28,
+      "notes": [],
+      "before": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "14, 24",
+          "start": 14,
+          "end": 24
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "15-17",
+          "start": 15,
+          "end": 17
+        }
+      ],
+      "after": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "28 (p.9-19), 29-31",
+          "start": 28,
+          "end": 31
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "32-35",
+          "start": 32,
+          "end": 35
+        }
+      ],
+      "partners": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "28 (p.9-19), 29-31",
+          "start": 28,
+          "end": 31,
+          "common": [
+            28
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 12,
+      "episode_title": "Shooting Gang Star Etc...",
+      "episode_type": "canon",
+      "sentence": "28 (p.9-19), 29-31",
+      "wait": "worded_entry",
+      "why": "28 (p.9-19)",
+      "writer": "manual",
+      "start": 28,
+      "end": 31,
+      "notes": [],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "15-17",
+          "start": 15,
+          "end": 17
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "25-27, 28 (p.1-8)",
+          "start": 25,
+          "end": 28
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "32-35",
+          "start": 32,
+          "end": 35
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "21-22",
+          "start": 21,
+          "end": 22
+        }
+      ],
+      "partners": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "25-27, 28 (p.1-8)",
+          "start": 25,
+          "end": 28,
+          "common": [
+            28
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "Kaimei Rock Festival",
+      "episode_type": "canon",
+      "sentence": "49, 50 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "50 (p.1-2)",
+      "writer": "manual",
+      "start": 49,
+      "end": 49,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "50 (p.1-2)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 50 is ep 17's; END stays 49. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "21-22",
+          "start": 21,
+          "end": 22
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "36, 48",
+          "start": 36,
+          "end": 48
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "50 (p.3-19), 51",
+          "start": 50,
+          "end": 51
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "54; vol-3 omake",
+          "start": 54,
+          "end": 54
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "50 (p.3-19), 51",
+          "start": 50,
+          "end": 51,
+          "common": [
+            50
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "Sketchbook",
+      "episode_type": "canon",
+      "sentence": "50 (p.3-19), 51",
+      "wait": "worded_entry",
+      "why": "50 (p.3-19)",
+      "writer": "manual",
+      "start": 50,
+      "end": 51,
+      "notes": [],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "36, 48",
+          "start": 36,
+          "end": 48
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "49, 50 (p.1-2)",
+          "start": 49,
+          "end": 49
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "54; vol-3 omake",
+          "start": 54,
+          "end": 54
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "46, 64",
+          "start": 46,
+          "end": 64
+        }
+      ],
+      "partners": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "49, 50 (p.1-2)",
+          "start": 49,
+          "end": 49,
+          "common": [
+            50
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 18,
+      "episode_title": "This is How a Man Plays Hyperion",
+      "episode_type": "canon",
+      "sentence": "54; vol-3 omake",
+      "wait": "uncountable_entry",
+      "why": "vol-3 omake (no chapter span)",
+      "writer": "manual",
+      "start": 54,
+      "end": 54,
+      "notes": [
+        {
+          "kind": "side_story",
+          "chapters": "unnumbered volume specials",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): B-segments drawn from unnumbered volume omake, which en.wikipedia lists as 'Special' bullets outside the chapter numbering: ep 18 = a vol-3 omake, ep 21 = vol-5 special 'Resort Dance', ep 40 = a 'Biscuit Dance' chibi omake. Never convert these to mainline numbers."
+        }
+      ],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "49, 50 (p.1-2)",
+          "start": 49,
+          "end": 49
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "50 (p.3-19), 51",
+          "start": 50,
+          "end": 51
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "46, 64",
+          "start": 46,
+          "end": 64
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "66",
+          "start": 66,
+          "end": 66
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 21,
+      "episode_title": "Otaku & Occult",
+      "episode_type": "canon",
+      "sentence": "39; vol-5 special 'Resort Dance'",
+      "wait": "uncountable_entry",
+      "why": "vol-5 special 'Resort Dance' (no chapter span)",
+      "writer": "manual",
+      "start": 39,
+      "end": 39,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "39-39 after 66",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): reorder regime (batch 17, Sean's END=max ruling 2026-08-25, verifier-confirmed): the adaptation is deliberately NON-LINEAR — near-exhaustive as a set through ch 157 (only 68/106/139/151 skipped) then cherry-picking, with episodes freely pairing early and late chapters (ep 28 = ch 102 alone, ep 74 = 182+196) — verified by fandom forward+reverse links, ja-WP subtitle splices, and en-WP summaries | this episode's record sits below ep 20 (ch 66) — reorder, rendered as stored"
+        },
+        {
+          "kind": "side_story",
+          "chapters": "unnumbered volume specials",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): B-segments drawn from unnumbered volume omake, which en.wikipedia lists as 'Special' bullets outside the chapter numbering: ep 18 = a vol-3 omake, ep 21 = vol-5 special 'Resort Dance', ep 40 = a 'Biscuit Dance' chibi omake. Never convert these to mainline numbers."
+        }
+      ],
+      "before": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "46, 64",
+          "start": 46,
+          "end": 64
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "66",
+          "start": 66,
+          "end": 66
+        }
+      ],
+      "after": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "38, 40",
+          "start": 38,
+          "end": 40
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "37",
+          "start": 37,
+          "end": 37
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "Older Brother, Younger Brother",
+      "episode_type": "canon",
+      "sentence": "41, 42 (opening portion)",
+      "wait": "worded_entry",
+      "why": "42 (opening portion)",
+      "writer": "manual",
+      "start": 41,
+      "end": 42,
+      "notes": [],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "38, 40",
+          "start": 38,
+          "end": 40
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "37",
+          "start": 37,
+          "end": 37
+        }
+      ],
+      "after": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "42-44",
+          "start": 42,
+          "end": 44
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "63, 65",
+          "start": 63,
+          "end": 65
+        }
+      ],
+      "partners": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "42-44",
+          "start": 42,
+          "end": 44,
+          "common": [
+            42
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 25,
+      "episode_title": "Switch Off",
+      "episode_type": "canon",
+      "sentence": "42-44",
+      "wait": "shared_chapter",
+      "why": "42, also ep 24",
+      "writer": "manual",
+      "start": 42,
+      "end": 44,
+      "notes": [],
+      "before": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "37",
+          "start": 37,
+          "end": 37
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "41, 42 (opening portion)",
+          "start": 41,
+          "end": 42
+        }
+      ],
+      "after": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "63, 65",
+          "start": 63,
+          "end": 65
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "102",
+          "start": 102,
+          "end": 102
+        }
+      ],
+      "partners": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "41, 42 (opening portion)",
+          "start": 41,
+          "end": 42,
+          "common": [
+            42
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 36,
+      "episode_title": "Ogress",
+      "episode_type": "canon",
+      "sentence": "56-58, 59 (p.1-3)",
+      "wait": "worded_entry",
+      "why": "59 (p.1-3)",
+      "writer": "manual",
+      "start": 56,
+      "end": 58,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "59 (p.1-3)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 59 is ep 37's; END stays 58. [A47 migrated 2026-09-02]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "56-59 after 121",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): reorder regime (batch 17, Sean's END=max ruling 2026-08-25, verifier-confirmed): the adaptation is deliberately NON-LINEAR — near-exhaustive as a set through ch 157 (only 68/106/139/151 skipped) then cherry-picking, with episodes freely pairing early and late chapters (ep 28 = ch 102 alone, ep 74 = 182+196) — verified by fandom forward+reverse links, ja-WP subtitle splices, and en-WP summaries | this episode's record sits below ep 35 (ch 121) — reorder, rendered as stored"
+        }
+      ],
+      "before": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "55, 73",
+          "start": 55,
+          "end": 73
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "53, 121",
+          "start": 53,
+          "end": 121
+        }
+      ],
+      "after": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "59 (p.4-19), 60-62",
+          "start": 59,
+          "end": 62
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "76-77",
+          "start": 76,
+          "end": 77
+        }
+      ],
+      "partners": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "59 (p.4-19), 60-62",
+          "start": 59,
+          "end": 62,
+          "common": [
+            59
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 37,
+      "episode_title": "Kunpuu, Pleasant Breeze",
+      "episode_type": "canon",
+      "sentence": "59 (p.4-19), 60-62",
+      "wait": "worded_entry",
+      "why": "59 (p.4-19)",
+      "writer": "manual",
+      "start": 59,
+      "end": 62,
+      "notes": [],
+      "before": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "53, 121",
+          "start": 53,
+          "end": 121
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "56-58, 59 (p.1-3)",
+          "start": 56,
+          "end": 58
+        }
+      ],
+      "after": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "76-77",
+          "start": 76,
+          "end": 77
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "91",
+          "start": 91,
+          "end": 91
+        }
+      ],
+      "partners": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "56-58, 59 (p.1-3)",
+          "start": 56,
+          "end": 58,
+          "common": [
+            59
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 40,
+      "episode_title": "Stakeout Blues",
+      "episode_type": "canon",
+      "sentence": "74; Biscuit Dance omake",
+      "wait": "uncountable_entry",
+      "why": "Biscuit Dance omake (no chapter span)",
+      "writer": "manual",
+      "start": 74,
+      "end": 74,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "74-74 after 91",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): reorder regime (batch 17, Sean's END=max ruling 2026-08-25, verifier-confirmed): the adaptation is deliberately NON-LINEAR — near-exhaustive as a set through ch 157 (only 68/106/139/151 skipped) then cherry-picking, with episodes freely pairing early and late chapters (ep 28 = ch 102 alone, ep 74 = 182+196) — verified by fandom forward+reverse links, ja-WP subtitle splices, and en-WP summaries | this episode's record sits below ep 39 (ch 91) — reorder, rendered as stored"
+        },
+        {
+          "kind": "side_story",
+          "chapters": "unnumbered volume specials",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): B-segments drawn from unnumbered volume omake, which en.wikipedia lists as 'Special' bullets outside the chapter numbering: ep 18 = a vol-3 omake, ep 21 = vol-5 special 'Resort Dance', ep 40 = a 'Biscuit Dance' chibi omake. Never convert these to mainline numbers."
+        }
+      ],
+      "before": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "76-77",
+          "start": 76,
+          "end": 77
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "91",
+          "start": 91,
+          "end": 91
+        }
+      ],
+      "after": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "113, 144",
+          "start": 113,
+          "end": 144
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "78, 99",
+          "start": 78,
+          "end": 99
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 63,
+      "episode_title": "School Trip Rhapsody Part 1",
+      "episode_type": "canon",
+      "sentence": "133-135, 136 (p.1-9)",
+      "wait": "worded_entry",
+      "why": "136 (p.1-9)",
+      "writer": "manual",
+      "start": 133,
+      "end": 136,
+      "notes": [],
+      "before": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "115, 125",
+          "start": 115,
+          "end": 125
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "131, 132",
+          "start": 131,
+          "end": 132
+        }
+      ],
+      "after": [
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "136 (p.10-21), 137-138, 145",
+          "start": 136,
+          "end": 145
+        },
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": "142, 174",
+          "start": 142,
+          "end": 174
+        }
+      ],
+      "partners": [
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "136 (p.10-21), 137-138, 145",
+          "start": 136,
+          "end": 145,
+          "common": [
+            136
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 64,
+      "episode_title": "School Trip Rhapsody Part 2",
+      "episode_type": "canon",
+      "sentence": "136 (p.10-21), 137-138, 145",
+      "wait": "worded_entry",
+      "why": "136 (p.10-21)",
+      "writer": "manual",
+      "start": 136,
+      "end": 145,
+      "notes": [],
+      "before": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "131, 132",
+          "start": 131,
+          "end": 132
+        },
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "133-135, 136 (p.1-9)",
+          "start": 133,
+          "end": 136
+        }
+      ],
+      "after": [
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": "142, 174",
+          "start": 142,
+          "end": 174
+        },
+        {
+          "episode": 66,
+          "episode_type": "canon",
+          "sentence": "143, 155",
+          "start": 143,
+          "end": 155
+        }
+      ],
+      "partners": [
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "133-135, 136 (p.1-9)",
+          "start": 133,
+          "end": 136,
+          "common": [
+            136
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

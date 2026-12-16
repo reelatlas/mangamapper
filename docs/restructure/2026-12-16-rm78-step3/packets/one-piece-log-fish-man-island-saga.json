@@ -1,0 +1,1125 @@
+{
+  "series_id": "one-piece-log-fish-man-island-saga",
+  "title": "One Piece Log: Fish-Man Island Saga",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "The New Beginning! The Straw Hats Reunite",
+      "episode_type": "canon",
+      "sentence": "598 (pp. 1-3, 6-18, 20-24), 599 (pp. 2, 4-19)",
+      "wait": "worded_entry",
+      "why": "598 (pp. 1-3, 6-18, 20-24)",
+      "writer": "manual",
+      "start": 598,
+      "end": 599,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "598-653",
+          "note": "The whole entry is a condensation: 57 parent TV episodes re-cut into 21, with scenes trimmed and a handful of manga pages dropped inside otherwise complete chapters (e.g. 604 p.14, 630 p.9, 642 pp.2-5, 648 pp.9-10). Chapter COVERAGE is nevertheless continuous 598 → 653 with no gap. New music, new SFX, Dolby Atmos re-dub and new next-episode previews are presentation, not story — T28: no new anime-original segment exists in any of the 21 episodes, so no row is mixed or filler. [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [],
+      "after": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "600 (pp. 2-19), 601 (pp. 2-19)",
+          "start": 600,
+          "end": 601
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "602 (pp. 2-17), 603 (pp. 2-17)",
+          "start": 602,
+          "end": 603
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 2,
+      "episode_title": "Setting Sail! The Dawn of Adventure to the New World",
+      "episode_type": "canon",
+      "sentence": "600 (pp. 2-19), 601 (pp. 2-19)",
+      "wait": "worded_entry",
+      "why": "600 (pp. 2-19)",
+      "writer": "manual",
+      "start": 600,
+      "end": 601,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "598-653",
+          "note": "The whole entry is a condensation: 57 parent TV episodes re-cut into 21, with scenes trimmed and a handful of manga pages dropped inside otherwise complete chapters (e.g. 604 p.14, 630 p.9, 642 pp.2-5, 648 pp.9-10). Chapter COVERAGE is nevertheless continuous 598 → 653 with no gap. New music, new SFX, Dolby Atmos re-dub and new next-episode previews are presentation, not story — T28: no new anime-original segment exists in any of the 21 episodes, so no row is mixed or filler. [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "598 (pp. 1-3, 6-18, 20-24), 599 (pp. 2, 4-19)",
+          "start": 598,
+          "end": 599
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "602 (pp. 2-17), 603 (pp. 2-17)",
+          "start": 602,
+          "end": 603
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "604 (pp. 3-13, 15-19), 605 (pp. 2-19)",
+          "start": 604,
+          "end": 605
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 3,
+      "episode_title": "A Shocking Revelation - A Great Benefactor, Kuma",
+      "episode_type": "canon",
+      "sentence": "602 (pp. 2-17), 603 (pp. 2-17)",
+      "wait": "worded_entry",
+      "why": "602 (pp. 2-17)",
+      "writer": "manual",
+      "start": 602,
+      "end": 603,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "598-653",
+          "note": "The whole entry is a condensation: 57 parent TV episodes re-cut into 21, with scenes trimmed and a handful of manga pages dropped inside otherwise complete chapters (e.g. 604 p.14, 630 p.9, 642 pp.2-5, 648 pp.9-10). Chapter COVERAGE is nevertheless continuous 598 → 653 with no gap. New music, new SFX, Dolby Atmos re-dub and new next-episode previews are presentation, not story — T28: no new anime-original segment exists in any of the 21 episodes, so no row is mixed or filler. [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "598 (pp. 1-3, 6-18, 20-24), 599 (pp. 2, 4-19)",
+          "start": 598,
+          "end": 599
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "600 (pp. 2-19), 601 (pp. 2-19)",
+          "start": 600,
+          "end": 601
+        }
+      ],
+      "after": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "604 (pp. 3-13, 15-19), 605 (pp. 2-19)",
+          "start": 604,
+          "end": 605
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "606 (pp. 2-17), 607 (pp. 2-17)",
+          "start": 606,
+          "end": 607
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 4,
+      "episode_title": "A Deep Sea Adventure! A Looming Undersea Threat",
+      "episode_type": "canon",
+      "sentence": "604 (pp. 3-13, 15-19), 605 (pp. 2-19)",
+      "wait": "worded_entry",
+      "why": "604 (pp. 3-13, 15-19)",
+      "writer": "manual",
+      "start": 604,
+      "end": 605,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "598-653",
+          "note": "The whole entry is a condensation: 57 parent TV episodes re-cut into 21, with scenes trimmed and a handful of manga pages dropped inside otherwise complete chapters (e.g. 604 p.14, 630 p.9, 642 pp.2-5, 648 pp.9-10). Chapter COVERAGE is nevertheless continuous 598 → 653 with no gap. New music, new SFX, Dolby Atmos re-dub and new next-episode previews are presentation, not story — T28: no new anime-original segment exists in any of the 21 episodes, so no row is mixed or filler. [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "600 (pp. 2-19), 601 (pp. 2-19)",
+          "start": 600,
+          "end": 601
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "602 (pp. 2-17), 603 (pp. 2-17)",
+          "start": 602,
+          "end": 603
+        }
+      ],
+      "after": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "606 (pp. 2-17), 607 (pp. 2-17)",
+          "start": 606,
+          "end": 607
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "608 (pp. 2-17), 609 (pp. 3-19)",
+          "start": 608,
+          "end": 609
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 5,
+      "episode_title": "Undersea Volcanic Eruption! The Straw Hats in Turmoil",
+      "episode_type": "canon",
+      "sentence": "606 (pp. 2-17), 607 (pp. 2-17)",
+      "wait": "worded_entry",
+      "why": "606 (pp. 2-17)",
+      "writer": "manual",
+      "start": 606,
+      "end": 607,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "598-653",
+          "note": "The whole entry is a condensation: 57 parent TV episodes re-cut into 21, with scenes trimmed and a handful of manga pages dropped inside otherwise complete chapters (e.g. 604 p.14, 630 p.9, 642 pp.2-5, 648 pp.9-10). Chapter COVERAGE is nevertheless continuous 598 → 653 with no gap. New music, new SFX, Dolby Atmos re-dub and new next-episode previews are presentation, not story — T28: no new anime-original segment exists in any of the 21 episodes, so no row is mixed or filler. [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "602 (pp. 2-17), 603 (pp. 2-17)",
+          "start": 602,
+          "end": 603
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "604 (pp. 3-13, 15-19), 605 (pp. 2-19)",
+          "start": 604,
+          "end": 605
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "608 (pp. 2-17), 609 (pp. 3-19)",
+          "start": 608,
+          "end": 609
+        },
+        {
+          "episode": 7,
+          "episode_type": null,
+          "sentence": "610 (pp. 2-15), 611 (pp. 2-17)",
+          "start": 610,
+          "end": 611
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 6,
+      "episode_title": "Mermaids' Paradise! Landing at Fish-Man Island",
+      "episode_type": "canon",
+      "sentence": "608 (pp. 2-17), 609 (pp. 3-19)",
+      "wait": "worded_entry",
+      "why": "608 (pp. 2-17)",
+      "writer": "manual",
+      "start": 608,
+      "end": 609,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "598-653",
+          "note": "The whole entry is a condensation: 57 parent TV episodes re-cut into 21, with scenes trimmed and a handful of manga pages dropped inside otherwise complete chapters (e.g. 604 p.14, 630 p.9, 642 pp.2-5, 648 pp.9-10). Chapter COVERAGE is nevertheless continuous 598 → 653 with no gap. New music, new SFX, Dolby Atmos re-dub and new next-episode previews are presentation, not story — T28: no new anime-original segment exists in any of the 21 episodes, so no row is mixed or filler. [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "604 (pp. 3-13, 15-19), 605 (pp. 2-19)",
+          "start": 604,
+          "end": 605
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "606 (pp. 2-17), 607 (pp. 2-17)",
+          "start": 606,
+          "end": 607
+        }
+      ],
+      "after": [
+        {
+          "episode": 7,
+          "episode_type": null,
+          "sentence": "610 (pp. 2-15), 611 (pp. 2-17)",
+          "start": 610,
+          "end": 611
+        },
+        {
+          "episode": 8,
+          "episode_type": null,
+          "sentence": "612 (pp. 3-19), 613 (pp. 2-17)",
+          "start": 612,
+          "end": 613
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 7,
+      "episode_title": null,
+      "episode_type": null,
+      "sentence": "610 (pp. 2-15), 611 (pp. 2-17)",
+      "wait": "worded_entry",
+      "why": "610 (pp. 2-15)",
+      "writer": "manual",
+      "start": 610,
+      "end": 611,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "598-653",
+          "note": "The whole entry is a condensation: 57 parent TV episodes re-cut into 21, with scenes trimmed and a handful of manga pages dropped inside otherwise complete chapters (e.g. 604 p.14, 630 p.9, 642 pp.2-5, 648 pp.9-10). Chapter COVERAGE is nevertheless continuous 598 → 653 with no gap. New music, new SFX, Dolby Atmos re-dub and new next-episode previews are presentation, not story — T28: no new anime-original segment exists in any of the 21 episodes, so no row is mixed or filler. [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "606 (pp. 2-17), 607 (pp. 2-17)",
+          "start": 606,
+          "end": 607
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "608 (pp. 2-17), 609 (pp. 3-19)",
+          "start": 608,
+          "end": 609
+        }
+      ],
+      "after": [
+        {
+          "episode": 8,
+          "episode_type": null,
+          "sentence": "612 (pp. 3-19), 613 (pp. 2-17)",
+          "start": 612,
+          "end": 613
+        },
+        {
+          "episode": 9,
+          "episode_type": null,
+          "sentence": "614 (pp. 2-17), 615 (pp. 2-17)",
+          "start": 614,
+          "end": 615
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 8,
+      "episode_title": null,
+      "episode_type": null,
+      "sentence": "612 (pp. 3-19), 613 (pp. 2-17)",
+      "wait": "worded_entry",
+      "why": "612 (pp. 3-19)",
+      "writer": "manual",
+      "start": 612,
+      "end": 613,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "598-653",
+          "note": "The whole entry is a condensation: 57 parent TV episodes re-cut into 21, with scenes trimmed and a handful of manga pages dropped inside otherwise complete chapters (e.g. 604 p.14, 630 p.9, 642 pp.2-5, 648 pp.9-10). Chapter COVERAGE is nevertheless continuous 598 → 653 with no gap. New music, new SFX, Dolby Atmos re-dub and new next-episode previews are presentation, not story — T28: no new anime-original segment exists in any of the 21 episodes, so no row is mixed or filler. [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "608 (pp. 2-17), 609 (pp. 3-19)",
+          "start": 608,
+          "end": 609
+        },
+        {
+          "episode": 7,
+          "episode_type": null,
+          "sentence": "610 (pp. 2-15), 611 (pp. 2-17)",
+          "start": 610,
+          "end": 611
+        }
+      ],
+      "after": [
+        {
+          "episode": 9,
+          "episode_type": null,
+          "sentence": "614 (pp. 2-17), 615 (pp. 2-17)",
+          "start": 614,
+          "end": 615
+        },
+        {
+          "episode": 10,
+          "episode_type": null,
+          "sentence": "616 (pp. 2-17), 617 (pp. 2-17), 618 (pp. 3-4)",
+          "start": 616,
+          "end": 617
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 9,
+      "episode_title": null,
+      "episode_type": null,
+      "sentence": "614 (pp. 2-17), 615 (pp. 2-17)",
+      "wait": "worded_entry",
+      "why": "614 (pp. 2-17)",
+      "writer": "manual",
+      "start": 614,
+      "end": 615,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "598-653",
+          "note": "The whole entry is a condensation: 57 parent TV episodes re-cut into 21, with scenes trimmed and a handful of manga pages dropped inside otherwise complete chapters (e.g. 604 p.14, 630 p.9, 642 pp.2-5, 648 pp.9-10). Chapter COVERAGE is nevertheless continuous 598 → 653 with no gap. New music, new SFX, Dolby Atmos re-dub and new next-episode previews are presentation, not story — T28: no new anime-original segment exists in any of the 21 episodes, so no row is mixed or filler. [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 7,
+          "episode_type": null,
+          "sentence": "610 (pp. 2-15), 611 (pp. 2-17)",
+          "start": 610,
+          "end": 611
+        },
+        {
+          "episode": 8,
+          "episode_type": null,
+          "sentence": "612 (pp. 3-19), 613 (pp. 2-17)",
+          "start": 612,
+          "end": 613
+        }
+      ],
+      "after": [
+        {
+          "episode": 10,
+          "episode_type": null,
+          "sentence": "616 (pp. 2-17), 617 (pp. 2-17), 618 (pp. 3-4)",
+          "start": 616,
+          "end": 617
+        },
+        {
+          "episode": 11,
+          "episode_type": null,
+          "sentence": "618 (pp. 4-19), 619 (pp. 2-17), 620 (pp. 2-16)",
+          "start": 618,
+          "end": 620
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 10,
+      "episode_title": null,
+      "episode_type": null,
+      "sentence": "616 (pp. 2-17), 617 (pp. 2-17), 618 (pp. 3-4)",
+      "wait": "worded_entry",
+      "why": "616 (pp. 2-17)",
+      "writer": "manual",
+      "start": 616,
+      "end": 617,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "598-653",
+          "note": "The whole entry is a condensation: 57 parent TV episodes re-cut into 21, with scenes trimmed and a handful of manga pages dropped inside otherwise complete chapters (e.g. 604 p.14, 630 p.9, 642 pp.2-5, 648 pp.9-10). Chapter COVERAGE is nevertheless continuous 598 → 653 with no gap. New music, new SFX, Dolby Atmos re-dub and new next-episode previews are presentation, not story — T28: no new anime-original segment exists in any of the 21 episodes, so no row is mixed or filler. [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "618 (pp. 3-4)",
+          "note": "A47 (Sean 2026-09-02): the episode's last two pages are ch 618 pp 3-4; ep 11 starts on 618 and re-shows them — the tail is ep 11's chapter, END stays 617 (the continue is IN 618, C1). [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": null,
+          "sentence": "612 (pp. 3-19), 613 (pp. 2-17)",
+          "start": 612,
+          "end": 613
+        },
+        {
+          "episode": 9,
+          "episode_type": null,
+          "sentence": "614 (pp. 2-17), 615 (pp. 2-17)",
+          "start": 614,
+          "end": 615
+        }
+      ],
+      "after": [
+        {
+          "episode": 11,
+          "episode_type": null,
+          "sentence": "618 (pp. 4-19), 619 (pp. 2-17), 620 (pp. 2-16)",
+          "start": 618,
+          "end": 620
+        },
+        {
+          "episode": 12,
+          "episode_type": null,
+          "sentence": "620 (p. 17), 621 (pp. 2-17), 622 (pp. 3-19)",
+          "start": 621,
+          "end": 622
+        }
+      ],
+      "partners": [
+        {
+          "episode": 11,
+          "episode_type": null,
+          "sentence": "618 (pp. 4-19), 619 (pp. 2-17), 620 (pp. 2-16)",
+          "start": 618,
+          "end": 620,
+          "common": [
+            618
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 11,
+      "episode_title": null,
+      "episode_type": null,
+      "sentence": "618 (pp. 4-19), 619 (pp. 2-17), 620 (pp. 2-16)",
+      "wait": "worded_entry",
+      "why": "618 (pp. 4-19)",
+      "writer": "manual",
+      "start": 618,
+      "end": 620,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "598-653",
+          "note": "The whole entry is a condensation: 57 parent TV episodes re-cut into 21, with scenes trimmed and a handful of manga pages dropped inside otherwise complete chapters (e.g. 604 p.14, 630 p.9, 642 pp.2-5, 648 pp.9-10). Chapter COVERAGE is nevertheless continuous 598 → 653 with no gap. New music, new SFX, Dolby Atmos re-dub and new next-episode previews are presentation, not story — T28: no new anime-original segment exists in any of the 21 episodes, so no row is mixed or filler. [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 9,
+          "episode_type": null,
+          "sentence": "614 (pp. 2-17), 615 (pp. 2-17)",
+          "start": 614,
+          "end": 615
+        },
+        {
+          "episode": 10,
+          "episode_type": null,
+          "sentence": "616 (pp. 2-17), 617 (pp. 2-17), 618 (pp. 3-4)",
+          "start": 616,
+          "end": 617
+        }
+      ],
+      "after": [
+        {
+          "episode": 12,
+          "episode_type": null,
+          "sentence": "620 (p. 17), 621 (pp. 2-17), 622 (pp. 3-19)",
+          "start": 621,
+          "end": 622
+        },
+        {
+          "episode": 13,
+          "episode_type": null,
+          "sentence": "623 (pp. 2-19), 624 (pp. 2-17), 625 (pp. 2-19)",
+          "start": 623,
+          "end": 625
+        }
+      ],
+      "partners": [
+        {
+          "episode": 10,
+          "episode_type": null,
+          "sentence": "616 (pp. 2-17), 617 (pp. 2-17), 618 (pp. 3-4)",
+          "start": 616,
+          "end": 617,
+          "common": [
+            618
+          ]
+        },
+        {
+          "episode": 12,
+          "episode_type": null,
+          "sentence": "620 (p. 17), 621 (pp. 2-17), 622 (pp. 3-19)",
+          "start": 621,
+          "end": 622,
+          "common": [
+            620
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 12,
+      "episode_title": null,
+      "episode_type": null,
+      "sentence": "620 (p. 17), 621 (pp. 2-17), 622 (pp. 3-19)",
+      "wait": "worded_entry",
+      "why": "620 (p. 17)",
+      "writer": "manual",
+      "start": 621,
+      "end": 622,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "598-653",
+          "note": "The whole entry is a condensation: 57 parent TV episodes re-cut into 21, with scenes trimmed and a handful of manga pages dropped inside otherwise complete chapters (e.g. 604 p.14, 630 p.9, 642 pp.2-5, 648 pp.9-10). Chapter COVERAGE is nevertheless continuous 598 → 653 with no gap. New music, new SFX, Dolby Atmos re-dub and new next-episode previews are presentation, not story — T28: no new anime-original segment exists in any of the 21 episodes, so no row is mixed or filler. [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": null,
+          "sentence": "616 (pp. 2-17), 617 (pp. 2-17), 618 (pp. 3-4)",
+          "start": 616,
+          "end": 617
+        },
+        {
+          "episode": 11,
+          "episode_type": null,
+          "sentence": "618 (pp. 4-19), 619 (pp. 2-17), 620 (pp. 2-16)",
+          "start": 618,
+          "end": 620
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": null,
+          "sentence": "623 (pp. 2-19), 624 (pp. 2-17), 625 (pp. 2-19)",
+          "start": 623,
+          "end": 625
+        },
+        {
+          "episode": 14,
+          "episode_type": null,
+          "sentence": "626 (pp. 4-19), 627 (pp. 3-19), 628 (pp. 3-13, 15-19)",
+          "start": 626,
+          "end": 628
+        }
+      ],
+      "partners": [
+        {
+          "episode": 11,
+          "episode_type": null,
+          "sentence": "618 (pp. 4-19), 619 (pp. 2-17), 620 (pp. 2-16)",
+          "start": 618,
+          "end": 620,
+          "common": [
+            620
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 13,
+      "episode_title": null,
+      "episode_type": null,
+      "sentence": "623 (pp. 2-19), 624 (pp. 2-17), 625 (pp. 2-19)",
+      "wait": "worded_entry",
+      "why": "623 (pp. 2-19)",
+      "writer": "manual",
+      "start": 623,
+      "end": 625,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "598-653",
+          "note": "The whole entry is a condensation: 57 parent TV episodes re-cut into 21, with scenes trimmed and a handful of manga pages dropped inside otherwise complete chapters (e.g. 604 p.14, 630 p.9, 642 pp.2-5, 648 pp.9-10). Chapter COVERAGE is nevertheless continuous 598 → 653 with no gap. New music, new SFX, Dolby Atmos re-dub and new next-episode previews are presentation, not story — T28: no new anime-original segment exists in any of the 21 episodes, so no row is mixed or filler. [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": null,
+          "sentence": "618 (pp. 4-19), 619 (pp. 2-17), 620 (pp. 2-16)",
+          "start": 618,
+          "end": 620
+        },
+        {
+          "episode": 12,
+          "episode_type": null,
+          "sentence": "620 (p. 17), 621 (pp. 2-17), 622 (pp. 3-19)",
+          "start": 621,
+          "end": 622
+        }
+      ],
+      "after": [
+        {
+          "episode": 14,
+          "episode_type": null,
+          "sentence": "626 (pp. 4-19), 627 (pp. 3-19), 628 (pp. 3-13, 15-19)",
+          "start": 626,
+          "end": 628
+        },
+        {
+          "episode": 15,
+          "episode_type": null,
+          "sentence": "629 (pp. 2-16, 18-19), 630 (pp. 2-8, 10-19), 631 (pp. 2-19)",
+          "start": 629,
+          "end": 631
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 14,
+      "episode_title": null,
+      "episode_type": null,
+      "sentence": "626 (pp. 4-19), 627 (pp. 3-19), 628 (pp. 3-13, 15-19)",
+      "wait": "worded_entry",
+      "why": "626 (pp. 4-19)",
+      "writer": "manual",
+      "start": 626,
+      "end": 628,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "598-653",
+          "note": "The whole entry is a condensation: 57 parent TV episodes re-cut into 21, with scenes trimmed and a handful of manga pages dropped inside otherwise complete chapters (e.g. 604 p.14, 630 p.9, 642 pp.2-5, 648 pp.9-10). Chapter COVERAGE is nevertheless continuous 598 → 653 with no gap. New music, new SFX, Dolby Atmos re-dub and new next-episode previews are presentation, not story — T28: no new anime-original segment exists in any of the 21 episodes, so no row is mixed or filler. [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": null,
+          "sentence": "620 (p. 17), 621 (pp. 2-17), 622 (pp. 3-19)",
+          "start": 621,
+          "end": 622
+        },
+        {
+          "episode": 13,
+          "episode_type": null,
+          "sentence": "623 (pp. 2-19), 624 (pp. 2-17), 625 (pp. 2-19)",
+          "start": 623,
+          "end": 625
+        }
+      ],
+      "after": [
+        {
+          "episode": 15,
+          "episode_type": null,
+          "sentence": "629 (pp. 2-16, 18-19), 630 (pp. 2-8, 10-19), 631 (pp. 2-19)",
+          "start": 629,
+          "end": 631
+        },
+        {
+          "episode": 16,
+          "episode_type": null,
+          "sentence": "632 (pp. 2-19), 633 (pp. 2-19)",
+          "start": 632,
+          "end": 633
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 15,
+      "episode_title": null,
+      "episode_type": null,
+      "sentence": "629 (pp. 2-16, 18-19), 630 (pp. 2-8, 10-19), 631 (pp. 2-19)",
+      "wait": "worded_entry",
+      "why": "629 (pp. 2-16, 18-19)",
+      "writer": "manual",
+      "start": 629,
+      "end": 631,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "598-653",
+          "note": "The whole entry is a condensation: 57 parent TV episodes re-cut into 21, with scenes trimmed and a handful of manga pages dropped inside otherwise complete chapters (e.g. 604 p.14, 630 p.9, 642 pp.2-5, 648 pp.9-10). Chapter COVERAGE is nevertheless continuous 598 → 653 with no gap. New music, new SFX, Dolby Atmos re-dub and new next-episode previews are presentation, not story — T28: no new anime-original segment exists in any of the 21 episodes, so no row is mixed or filler. [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 13,
+          "episode_type": null,
+          "sentence": "623 (pp. 2-19), 624 (pp. 2-17), 625 (pp. 2-19)",
+          "start": 623,
+          "end": 625
+        },
+        {
+          "episode": 14,
+          "episode_type": null,
+          "sentence": "626 (pp. 4-19), 627 (pp. 3-19), 628 (pp. 3-13, 15-19)",
+          "start": 626,
+          "end": 628
+        }
+      ],
+      "after": [
+        {
+          "episode": 16,
+          "episode_type": null,
+          "sentence": "632 (pp. 2-19), 633 (pp. 2-19)",
+          "start": 632,
+          "end": 633
+        },
+        {
+          "episode": 17,
+          "episode_type": null,
+          "sentence": "634 (pp. 3-4, 7-19), 635 (pp. 2-19), 636 (pp. 2-17)",
+          "start": 634,
+          "end": 636
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": null,
+      "episode_type": null,
+      "sentence": "632 (pp. 2-19), 633 (pp. 2-19)",
+      "wait": "worded_entry",
+      "why": "632 (pp. 2-19)",
+      "writer": "manual",
+      "start": 632,
+      "end": 633,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "598-653",
+          "note": "The whole entry is a condensation: 57 parent TV episodes re-cut into 21, with scenes trimmed and a handful of manga pages dropped inside otherwise complete chapters (e.g. 604 p.14, 630 p.9, 642 pp.2-5, 648 pp.9-10). Chapter COVERAGE is nevertheless continuous 598 → 653 with no gap. New music, new SFX, Dolby Atmos re-dub and new next-episode previews are presentation, not story — T28: no new anime-original segment exists in any of the 21 episodes, so no row is mixed or filler. [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": null,
+          "sentence": "626 (pp. 4-19), 627 (pp. 3-19), 628 (pp. 3-13, 15-19)",
+          "start": 626,
+          "end": 628
+        },
+        {
+          "episode": 15,
+          "episode_type": null,
+          "sentence": "629 (pp. 2-16, 18-19), 630 (pp. 2-8, 10-19), 631 (pp. 2-19)",
+          "start": 629,
+          "end": 631
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": null,
+          "sentence": "634 (pp. 3-4, 7-19), 635 (pp. 2-19), 636 (pp. 2-17)",
+          "start": 634,
+          "end": 636
+        },
+        {
+          "episode": 18,
+          "episode_type": null,
+          "sentence": "636 (pp. 18-19), 637 (pp. 2-19), 638 (pp. 2-19), 639 (pp. 2-10, 12-19), 640 (pp. 2-11, 13-19)",
+          "start": 637,
+          "end": 640
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": null,
+      "episode_type": null,
+      "sentence": "634 (pp. 3-4, 7-19), 635 (pp. 2-19), 636 (pp. 2-17)",
+      "wait": "worded_entry",
+      "why": "634 (pp. 3-4, 7-19)",
+      "writer": "manual",
+      "start": 634,
+      "end": 636,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "598-653",
+          "note": "The whole entry is a condensation: 57 parent TV episodes re-cut into 21, with scenes trimmed and a handful of manga pages dropped inside otherwise complete chapters (e.g. 604 p.14, 630 p.9, 642 pp.2-5, 648 pp.9-10). Chapter COVERAGE is nevertheless continuous 598 → 653 with no gap. New music, new SFX, Dolby Atmos re-dub and new next-episode previews are presentation, not story — T28: no new anime-original segment exists in any of the 21 episodes, so no row is mixed or filler. [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": null,
+          "sentence": "629 (pp. 2-16, 18-19), 630 (pp. 2-8, 10-19), 631 (pp. 2-19)",
+          "start": 629,
+          "end": 631
+        },
+        {
+          "episode": 16,
+          "episode_type": null,
+          "sentence": "632 (pp. 2-19), 633 (pp. 2-19)",
+          "start": 632,
+          "end": 633
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": null,
+          "sentence": "636 (pp. 18-19), 637 (pp. 2-19), 638 (pp. 2-19), 639 (pp. 2-10, 12-19), 640 (pp. 2-11, 13-19)",
+          "start": 637,
+          "end": 640
+        },
+        {
+          "episode": 19,
+          "episode_type": null,
+          "sentence": "641 (pp. 2-14, 16-19), 642 (pp. 6-9, 11-19), 643 (pp. 2-14, 16-19), 644 (pp. 4-6, 8-19)",
+          "start": 641,
+          "end": 644
+        }
+      ],
+      "partners": [
+        {
+          "episode": 18,
+          "episode_type": null,
+          "sentence": "636 (pp. 18-19), 637 (pp. 2-19), 638 (pp. 2-19), 639 (pp. 2-10, 12-19), 640 (pp. 2-11, 13-19)",
+          "start": 637,
+          "end": 640,
+          "common": [
+            636
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 18,
+      "episode_title": null,
+      "episode_type": null,
+      "sentence": "636 (pp. 18-19), 637 (pp. 2-19), 638 (pp. 2-19), 639 (pp. 2-10, 12-19), 640 (pp. 2-11, 13-19)",
+      "wait": "worded_entry",
+      "why": "636 (pp. 18-19)",
+      "writer": "manual",
+      "start": 637,
+      "end": 640,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "598-653",
+          "note": "The whole entry is a condensation: 57 parent TV episodes re-cut into 21, with scenes trimmed and a handful of manga pages dropped inside otherwise complete chapters (e.g. 604 p.14, 630 p.9, 642 pp.2-5, 648 pp.9-10). Chapter COVERAGE is nevertheless continuous 598 → 653 with no gap. New music, new SFX, Dolby Atmos re-dub and new next-episode previews are presentation, not story — T28: no new anime-original segment exists in any of the 21 episodes, so no row is mixed or filler. [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": null,
+          "sentence": "632 (pp. 2-19), 633 (pp. 2-19)",
+          "start": 632,
+          "end": 633
+        },
+        {
+          "episode": 17,
+          "episode_type": null,
+          "sentence": "634 (pp. 3-4, 7-19), 635 (pp. 2-19), 636 (pp. 2-17)",
+          "start": 634,
+          "end": 636
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": null,
+          "sentence": "641 (pp. 2-14, 16-19), 642 (pp. 6-9, 11-19), 643 (pp. 2-14, 16-19), 644 (pp. 4-6, 8-19)",
+          "start": 641,
+          "end": 644
+        },
+        {
+          "episode": 20,
+          "episode_type": null,
+          "sentence": "645 (pp. 2-15, 17-19), 646 (pp. 2-19), 647 (pp. 2-19), 648 (pp. 2-8, 11-19)",
+          "start": 645,
+          "end": 648
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": null,
+          "sentence": "634 (pp. 3-4, 7-19), 635 (pp. 2-19), 636 (pp. 2-17)",
+          "start": 634,
+          "end": 636,
+          "common": [
+            636
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 19,
+      "episode_title": null,
+      "episode_type": null,
+      "sentence": "641 (pp. 2-14, 16-19), 642 (pp. 6-9, 11-19), 643 (pp. 2-14, 16-19), 644 (pp. 4-6, 8-19)",
+      "wait": "worded_entry",
+      "why": "641 (pp. 2-14, 16-19)",
+      "writer": "manual",
+      "start": 641,
+      "end": 644,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "598-653",
+          "note": "The whole entry is a condensation: 57 parent TV episodes re-cut into 21, with scenes trimmed and a handful of manga pages dropped inside otherwise complete chapters (e.g. 604 p.14, 630 p.9, 642 pp.2-5, 648 pp.9-10). Chapter COVERAGE is nevertheless continuous 598 → 653 with no gap. New music, new SFX, Dolby Atmos re-dub and new next-episode previews are presentation, not story — T28: no new anime-original segment exists in any of the 21 episodes, so no row is mixed or filler. [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 17,
+          "episode_type": null,
+          "sentence": "634 (pp. 3-4, 7-19), 635 (pp. 2-19), 636 (pp. 2-17)",
+          "start": 634,
+          "end": 636
+        },
+        {
+          "episode": 18,
+          "episode_type": null,
+          "sentence": "636 (pp. 18-19), 637 (pp. 2-19), 638 (pp. 2-19), 639 (pp. 2-10, 12-19), 640 (pp. 2-11, 13-19)",
+          "start": 637,
+          "end": 640
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": null,
+          "sentence": "645 (pp. 2-15, 17-19), 646 (pp. 2-19), 647 (pp. 2-19), 648 (pp. 2-8, 11-19)",
+          "start": 645,
+          "end": 648
+        },
+        {
+          "episode": 21,
+          "episode_type": null,
+          "sentence": "649 (pp. 4-19), 650 (pp. 2-8, 10-17), 651 (pp. 3-5, 12-13, 15-19), 652 (pp. 7-9, 15-17), 653 (pp. 4, 6-19)",
+          "start": 649,
+          "end": 653
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 20,
+      "episode_title": null,
+      "episode_type": null,
+      "sentence": "645 (pp. 2-15, 17-19), 646 (pp. 2-19), 647 (pp. 2-19), 648 (pp. 2-8, 11-19)",
+      "wait": "worded_entry",
+      "why": "645 (pp. 2-15, 17-19)",
+      "writer": "manual",
+      "start": 645,
+      "end": 648,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "598-653",
+          "note": "The whole entry is a condensation: 57 parent TV episodes re-cut into 21, with scenes trimmed and a handful of manga pages dropped inside otherwise complete chapters (e.g. 604 p.14, 630 p.9, 642 pp.2-5, 648 pp.9-10). Chapter COVERAGE is nevertheless continuous 598 → 653 with no gap. New music, new SFX, Dolby Atmos re-dub and new next-episode previews are presentation, not story — T28: no new anime-original segment exists in any of the 21 episodes, so no row is mixed or filler. [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 18,
+          "episode_type": null,
+          "sentence": "636 (pp. 18-19), 637 (pp. 2-19), 638 (pp. 2-19), 639 (pp. 2-10, 12-19), 640 (pp. 2-11, 13-19)",
+          "start": 637,
+          "end": 640
+        },
+        {
+          "episode": 19,
+          "episode_type": null,
+          "sentence": "641 (pp. 2-14, 16-19), 642 (pp. 6-9, 11-19), 643 (pp. 2-14, 16-19), 644 (pp. 4-6, 8-19)",
+          "start": 641,
+          "end": 644
+        }
+      ],
+      "after": [
+        {
+          "episode": 21,
+          "episode_type": null,
+          "sentence": "649 (pp. 4-19), 650 (pp. 2-8, 10-17), 651 (pp. 3-5, 12-13, 15-19), 652 (pp. 7-9, 15-17), 653 (pp. 4, 6-19)",
+          "start": 649,
+          "end": 653
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 21,
+      "episode_title": null,
+      "episode_type": null,
+      "sentence": "649 (pp. 4-19), 650 (pp. 2-8, 10-17), 651 (pp. 3-5, 12-13, 15-19), 652 (pp. 7-9, 15-17), 653 (pp. 4, 6-19)",
+      "wait": "worded_entry",
+      "why": "649 (pp. 4-19)",
+      "writer": "manual",
+      "start": 649,
+      "end": 653,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "598-653",
+          "note": "The whole entry is a condensation: 57 parent TV episodes re-cut into 21, with scenes trimmed and a handful of manga pages dropped inside otherwise complete chapters (e.g. 604 p.14, 630 p.9, 642 pp.2-5, 648 pp.9-10). Chapter COVERAGE is nevertheless continuous 598 → 653 with no gap. New music, new SFX, Dolby Atmos re-dub and new next-episode previews are presentation, not story — T28: no new anime-original segment exists in any of the 21 episodes, so no row is mixed or filler. [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 19,
+          "episode_type": null,
+          "sentence": "641 (pp. 2-14, 16-19), 642 (pp. 6-9, 11-19), 643 (pp. 2-14, 16-19), 644 (pp. 4-6, 8-19)",
+          "start": 641,
+          "end": 644
+        },
+        {
+          "episode": 20,
+          "episode_type": null,
+          "sentence": "645 (pp. 2-15, 17-19), 646 (pp. 2-19), 647 (pp. 2-19), 648 (pp. 2-8, 11-19)",
+          "start": 645,
+          "end": 648
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "series_id": "sailor-moon-crystal",
+  "title": "Pretty Guardian Sailor Moon Crystal: Seasons 1-2",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 27,
+      "episode_title": "Infinity 1 Premonition - Part 1",
+      "episode_type": "canon",
+      "sentence": "27 (first half)",
+      "wait": "worded_entry",
+      "why": "27 (first half)",
+      "writer": "manual",
+      "start": 27,
+      "end": 27,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "27",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Act 27 Infinity 1 Premonition split into Part 1 (ep27) / Part 2 (ep28) — fandom: 'the only story based on a single manga chapter that is split into two parts'"
+        }
+      ],
+      "before": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "25",
+          "start": 25,
+          "end": 25
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "26",
+          "start": 26,
+          "end": 26
+        }
+      ],
+      "after": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "27 (second half)",
+          "start": 27,
+          "end": 27
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "28",
+          "start": 28,
+          "end": 28
+        }
+      ],
+      "partners": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "27 (second half)",
+          "start": 27,
+          "end": 27,
+          "common": [
+            27
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 28,
+      "episode_title": "Infinity 1 Premonition - Part 2",
+      "episode_type": "canon",
+      "sentence": "27 (second half)",
+      "wait": "worded_entry",
+      "why": "27 (second half)",
+      "writer": "manual",
+      "start": 27,
+      "end": 27,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "27",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Act 27 Infinity 1 Premonition split into Part 1 (ep27) / Part 2 (ep28) — fandom: 'the only story based on a single manga chapter that is split into two parts'"
+        }
+      ],
+      "before": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "26",
+          "start": 26,
+          "end": 26
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "27 (first half)",
+          "start": 27,
+          "end": 27
+        }
+      ],
+      "after": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "28",
+          "start": 28,
+          "end": 28
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "29",
+          "start": 29,
+          "end": 29
+        }
+      ],
+      "partners": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "27 (first half)",
+          "start": 27,
+          "end": 27,
+          "common": [
+            27
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

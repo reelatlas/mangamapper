@@ -1,0 +1,314 @@
+{
+  "series_id": "dagashi-kashi",
+  "title": "Dagashi Kashi",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 5,
+      "episode_title": "Bottle Ramune, Baby-Star Ramen, and... / Yatta Men, Watch Out for the Sour Grape, and...",
+      "episode_type": "canon",
+      "sentence": "16, 40, 24, 29",
+      "wait": "outside_start_end",
+      "why": "40 outside 16 to 29",
+      "writer": "manual",
+      "start": 16,
+      "end": 29,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "16, 40, 24, 29",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Vol-1/2/3 chapters interleaved; ch 40 (Baby-Star vlog) disputed - bastek66 counts it unadapted."
+        }
+      ],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "9-10, 25, 20",
+          "start": 9,
+          "end": 20
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "39, 48",
+          "start": 39,
+          "end": 48
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "27, 43, 45, 42",
+          "start": 27,
+          "end": 42
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "53-55",
+          "start": 53,
+          "end": 55
+        }
+      ],
+      "partners": [
+        {
+          "episode": 10,
+          "episode_type": "mixed",
+          "sentence": "6, 26, 31, 16 (gag fragments only; episode is otherwise anime-original)",
+          "start": 6,
+          "end": 26,
+          "common": [
+            16
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 10,
+      "episode_title": "That's Dagashi!",
+      "episode_type": "mixed",
+      "sentence": "6, 26, 31, 16 (gag fragments only; episode is otherwise anime-original)",
+      "wait": "worded_entry",
+      "why": "16 (gag fragments only; episode is otherwise anime-original)",
+      "writer": "manual",
+      "start": 6,
+      "end": 26,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "6, 26, 31, 16",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Anime-original episode (sick Hotaru at the mansion) extending ep 9's ulcer; only gag fragments come from the manga (26 = American Cola mix per fandom '*' and WDTALO; 16 per bastek66; 6, 31 per WDTALO only)."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "1-68 (sampled)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): S1 is a non-linear sampler of vols 1-4: each half-episode is a standalone dagashi chapter, taken out of order (e.g. ep 3 uses 9,10 then 25,20; ep 8 uses 58,32,15; ep 12 uses 65,64,68,49). Skipped within 1-68: 6(fragment),14,17,19,22-23,30,33-38,41,44,46-47,57,59-63,66-67 (+40, 52, 56 disputed). Sources: MAL bastek66 skipped lists, WDTALO fan list, fandom reverse-links."
+        }
+      ],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "58, 32, 15",
+          "start": 58,
+          "end": 58
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "28, 51, 21, 18",
+          "start": 28,
+          "end": 51
+        }
+      ],
+      "after": [
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "50, 52, 13",
+          "start": 50,
+          "end": 52
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "65, 64, 68, 49",
+          "start": 65,
+          "end": 68
+        }
+      ],
+      "partners": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "16, 40, 24, 29",
+          "start": 16,
+          "end": 29,
+          "common": [
+            16
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "Ambulance, Get a Move On, You Cod!, and...",
+      "episode_type": "canon",
+      "sentence": "109-110, 113 (Taratara scene grafted)",
+      "wait": "worded_entry",
+      "why": "113 (Taratara scene grafted)",
+      "writer": "manual",
+      "start": 109,
+      "end": 110,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "113",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Confirmed genuine graft (was graft-vs-skip dispute): rf-zwei's ch-113 review shows the manga scene is Saya+Kokonotsu during the shop reopening with タラタラしてんじゃね〜よ (warning-label gag) — the same scene ep 17 plays inside the 109-110 cleanup story; the anime pulled it forward from its native post-112 slot. WDTALO's '113 skipped' counts the chapter as a unit; its scene is adapted here."
+        }
+      ],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "84",
+          "start": 84,
+          "end": 84
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "106-108",
+          "start": 106,
+          "end": 108
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "111-112",
+          "start": 111,
+          "end": 112
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "114-115",
+          "start": 114,
+          "end": 115
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 22,
+      "episode_title": "Monjiro Squid, Manga Manuscript, and...",
+      "episode_type": "canon",
+      "sentence": "120, 123 (first part)",
+      "wait": "worded_entry",
+      "why": "123 (first part)",
+      "writer": "manual",
+      "start": 120,
+      "end": 123,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "118, 122",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Ch 118 (Nikki-gai) and 122 (takosenbei) skipped (WDTALO skipped list; both are dagashi chapters absent from titles)."
+        },
+        {
+          "kind": "partial",
+          "chapters": "123",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Ch 123 (manga manuscript) split across ep 22's second half and ep 23's opening (WDTALO list lists 123 in both)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "116, 121",
+          "start": 116,
+          "end": 121
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "117, 119",
+          "start": 117,
+          "end": 119
+        }
+      ],
+      "after": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "123 (rest), 124",
+          "start": 123,
+          "end": 124
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "125-126",
+          "start": 125,
+          "end": 126
+        }
+      ],
+      "partners": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "123 (rest), 124",
+          "start": 123,
+          "end": 124,
+          "common": [
+            123
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 23,
+      "episode_title": "Homerun Bar Winning Stick, Snow, and...",
+      "episode_type": "canon",
+      "sentence": "123 (rest), 124",
+      "wait": "worded_entry",
+      "why": "123 (rest)",
+      "writer": "manual",
+      "start": 123,
+      "end": 124,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "123",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Ch 123 (manga manuscript) split across ep 22's second half and ep 23's opening (WDTALO list lists 123 in both)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "117, 119",
+          "start": 117,
+          "end": 119
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "120, 123 (first part)",
+          "start": 120,
+          "end": 123
+        }
+      ],
+      "after": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "125-126",
+          "start": 125,
+          "end": 126
+        }
+      ],
+      "partners": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "120, 123 (first part)",
+          "start": 120,
+          "end": 123,
+          "common": [
+            123
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

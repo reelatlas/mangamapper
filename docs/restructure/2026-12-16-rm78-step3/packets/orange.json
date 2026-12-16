@@ -1,0 +1,23 @@
+{
+  "series_id": "orange",
+  "title": "Orange",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 13,
+      "episode_title": "LAST LETTER",
+      "episode_type": "canon",
+      "sentence": "21-22 (ch 21 = the Valentine's Day chapter, from its opening letter page; ch 22 = LAST LETTER, complete, through the time capsule burial)",
+      "wait": "worded_entry",
+      "why": "21-22 (ch 21 = the Valentine's Day chapter, from its opening letter page; ch 22 = LAST LETTER, complete, through the time capsule burial)",
+      "writer": "manual",
+      "start": 21,
+      "end": 22,
+      "notes": [],
+      "before": [],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

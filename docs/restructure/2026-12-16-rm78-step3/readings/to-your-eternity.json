@@ -1,0 +1,124 @@
+{
+ "series_id": "to-your-eternity",
+ "lists": [
+  {
+   "episode": 23,
+   "sentence": "62-63, 65",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 62,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "62-63"
+    },
+    {
+     "chapter": 63,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "62-63"
+    },
+    {
+     "chapter": 65,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "65"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Stored 62-65 and the sentence agree; ep 24 says \"65 pulled into ep 23\", so 65 is here."
+  },
+  {
+   "episode": 24,
+   "sentence": "64, 66 (65 pulled into ep 23)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 64,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "64"
+    },
+    {
+     "chapter": 66,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "66"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 65,
+     "why": "65 pulled into ep 23"
+    }
+   ],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 48,
+   "sentence": "132 (opening pages, cold-open flashback), 135",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 132,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "132 (opening pages, cold-open flashback)"
+    },
+    {
+     "chapter": 135,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "135"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 132 is outside the stored 135-135; the words (opening pages, cold-open) name a scrap, which comes first in the order."
+  }
+ ]
+}

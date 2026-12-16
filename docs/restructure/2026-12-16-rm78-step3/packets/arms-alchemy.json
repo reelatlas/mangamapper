@@ -1,0 +1,247 @@
+{
+  "series_id": "arms-alchemy",
+  "title": "Arms Alchemy",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 23,
+      "episode_title": "Boy meets Battle Girl",
+      "episode_type": "canon",
+      "sentence": "79 (plus intercut opening material from ch 80 'Finale')",
+      "wait": "worded_entry",
+      "why": "79 (plus intercut opening material from ch 80 'Finale')",
+      "writer": "manual",
+      "start": 79,
+      "end": 79,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "80",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch80 'Finale' (65 pp) straddles two episodes: its opening Victor-battle material is intercut into ep23 around ch79, with the bulk of the chapter carried by ep24."
+        }
+      ],
+      "before": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "71-73",
+          "start": 71,
+          "end": 73
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "74-78",
+          "start": 74,
+          "end": 78
+        }
+      ],
+      "after": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "80 ('Buso Renkin Finale')",
+          "start": 80,
+          "end": 80
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "81 ('Buso Renkin Period', first half)",
+          "start": 81,
+          "end": 81
+        }
+      ],
+      "partners": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "80 ('Buso Renkin Finale')",
+          "start": 80,
+          "end": 80,
+          "common": [
+            80
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "When You Die, I'll Die With You",
+      "episode_type": "canon",
+      "sentence": "80 ('Buso Renkin Finale')",
+      "wait": "worded_entry",
+      "why": "80 ('Buso Renkin Finale')",
+      "writer": "manual",
+      "start": 80,
+      "end": 80,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "80",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch80 'Finale' (65 pp) straddles two episodes: its opening Victor-battle material is intercut into ep23 around ch79, with the bulk of the chapter carried by ep24."
+        }
+      ],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "74-78",
+          "start": 74,
+          "end": 78
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "79 (plus intercut opening material from ch 80 'Finale')",
+          "start": 79,
+          "end": 79
+        }
+      ],
+      "after": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "81 ('Buso Renkin Period', first half)",
+          "start": 81,
+          "end": 81
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "81 ('Period', second half), 83 ('After'); ch 82 = the unrelated 'Embalming' one-shot, NOT adapted",
+          "start": 81,
+          "end": 83
+        }
+      ],
+      "partners": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "79 (plus intercut opening material from ch 80 'Finale')",
+          "start": 79,
+          "end": 79,
+          "common": [
+            80
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 25,
+      "episode_title": "No One Could Ever Take His Place",
+      "episode_type": "canon",
+      "sentence": "81 ('Buso Renkin Period', first half)",
+      "wait": "worded_entry",
+      "why": "81 ('Buso Renkin Period', first half)",
+      "writer": "manual",
+      "start": 81,
+      "end": 81,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "81",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): The single 86-page tankobon-only chapter 'Buso Renkin Period' is split across two episodes (25 = grief + challenge to Papillon, 26 = white kakugane, rescue, duel, Victor's fate)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "79 (plus intercut opening material from ch 80 'Finale')",
+          "start": 79,
+          "end": 79
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "80 ('Buso Renkin Finale')",
+          "start": 80,
+          "end": 80
+        }
+      ],
+      "after": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "81 ('Period', second half), 83 ('After'); ch 82 = the unrelated 'Embalming' one-shot, NOT adapted",
+          "start": 81,
+          "end": 83
+        }
+      ],
+      "partners": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "81 ('Period', second half), 83 ('After'); ch 82 = the unrelated 'Embalming' one-shot, NOT adapted",
+          "start": 81,
+          "end": 83,
+          "common": [
+            81
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 26,
+      "episode_title": "Period",
+      "episode_type": "canon",
+      "sentence": "81 ('Period', second half), 83 ('After'); ch 82 = the unrelated 'Embalming' one-shot, NOT adapted",
+      "wait": "worded_entry",
+      "why": "81 ('Period', second half)",
+      "writer": "manual",
+      "start": 81,
+      "end": 83,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "83",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch83 'Buso Renkin After' (39 pp, drawn for vol 10) is condensed into the finale's closing/ED montage - Papillon as urban legend, Kazuki and Tokiko back to daily life."
+        },
+        {
+          "kind": "partial",
+          "chapters": "81",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): The single 86-page tankobon-only chapter 'Buso Renkin Period' is split across two episodes (25 = grief + challenge to Papillon, 26 = white kakugane, rescue, duel, Victor's fate)."
+        },
+        {
+          "kind": "side_story",
+          "chapters": "82",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Chapter 82 in the 83-unit numbering is the 'Embalming -Dead Body and Bride-' one-shot printed in vol 10; it is not Buso Renkin story content and is not adapted anywhere in the anime."
+        }
+      ],
+      "before": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "80 ('Buso Renkin Finale')",
+          "start": 80,
+          "end": 80
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "81 ('Buso Renkin Period', first half)",
+          "start": 81,
+          "end": 81
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "81 ('Buso Renkin Period', first half)",
+          "start": 81,
+          "end": 81,
+          "common": [
+            81
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

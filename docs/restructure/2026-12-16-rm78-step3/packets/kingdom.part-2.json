@@ -1,0 +1,3439 @@
+{
+  "series_id": "kingdom",
+  "title": "Kingdom",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 82,
+      "episode_title": "Rise of a Young General",
+      "episode_type": "canon",
+      "sentence": "276 (tail, re-entered), 277-280",
+      "wait": "worded_entry",
+      "why": "276 (tail, re-entered)",
+      "writer": "manual",
+      "start": 277,
+      "end": 280,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "276",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ch 276 straddles the 2020/2021 hiatus boundary: its climax (Go Hou Mei's tower reaching the wall) closes ep 81, and ep 82 re-enters on the same beat before moving into 277."
+        }
+      ],
+      "before": [
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "268 (p.14-18), 269-271, 272 (p.1-15)",
+          "start": 269,
+          "end": 272
+        },
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "272 (p.16-18), 273-275, 276 (to the tower reaching the wall)",
+          "start": 273,
+          "end": 276
+        }
+      ],
+      "after": [
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "281-284",
+          "start": 281,
+          "end": 284
+        },
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "285-287, 288 (p.1-10)",
+          "start": 285,
+          "end": 288
+        }
+      ],
+      "partners": [
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "272 (p.16-18), 273-275, 276 (to the tower reaching the wall)",
+          "start": 273,
+          "end": 276,
+          "common": [
+            276
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 84,
+      "episode_title": "A Wasteland Riddled with Holes",
+      "episode_type": "canon",
+      "sentence": "285-287, 288 (p.1-10)",
+      "wait": "worded_entry",
+      "why": "288 (p.1-10)",
+      "writer": "manual",
+      "start": 285,
+      "end": 288,
+      "notes": [],
+      "before": [
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "276 (tail, re-entered), 277-280",
+          "start": 277,
+          "end": 280
+        },
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "281-284",
+          "start": 281,
+          "end": 284
+        }
+      ],
+      "after": [
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "288 (p.11-18), 289-291, 292 (p.1-12)",
+          "start": 288,
+          "end": 292
+        },
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "292 (p.13-18), 293-296",
+          "start": 292,
+          "end": 296
+        }
+      ],
+      "partners": [
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "288 (p.11-18), 289-291, 292 (p.1-12)",
+          "start": 288,
+          "end": 292,
+          "common": [
+            288
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 85,
+      "episode_title": "Wa Lin, the Military Genius",
+      "episode_type": "canon",
+      "sentence": "288 (p.11-18), 289-291, 292 (p.1-12)",
+      "wait": "worded_entry",
+      "why": "288 (p.11-18)",
+      "writer": "manual",
+      "start": 288,
+      "end": 292,
+      "notes": [],
+      "before": [
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "281-284",
+          "start": 281,
+          "end": 284
+        },
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "285-287, 288 (p.1-10)",
+          "start": 285,
+          "end": 288
+        }
+      ],
+      "after": [
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "292 (p.13-18), 293-296",
+          "start": 292,
+          "end": 296
+        },
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "297-300",
+          "start": 297,
+          "end": 300
+        }
+      ],
+      "partners": [
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "285-287, 288 (p.1-10)",
+          "start": 285,
+          "end": 288,
+          "common": [
+            288
+          ]
+        },
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "292 (p.13-18), 293-296",
+          "start": 292,
+          "end": 296,
+          "common": [
+            292
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 86,
+      "episode_title": "Meng Wu's Proclamation",
+      "episode_type": "canon",
+      "sentence": "292 (p.13-18), 293-296",
+      "wait": "worded_entry",
+      "why": "292 (p.13-18)",
+      "writer": "manual",
+      "start": 292,
+      "end": 296,
+      "notes": [],
+      "before": [
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "285-287, 288 (p.1-10)",
+          "start": 285,
+          "end": 288
+        },
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "288 (p.11-18), 289-291, 292 (p.1-12)",
+          "start": 288,
+          "end": 292
+        }
+      ],
+      "after": [
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "297-300",
+          "start": 297,
+          "end": 300
+        },
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "301-303, 304 (p.1-4)",
+          "start": 301,
+          "end": 304
+        }
+      ],
+      "partners": [
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "288 (p.11-18), 289-291, 292 (p.1-12)",
+          "start": 288,
+          "end": 292,
+          "common": [
+            292
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 88,
+      "episode_title": "A General's Pride",
+      "episode_type": "canon",
+      "sentence": "301-303, 304 (p.1-4)",
+      "wait": "worded_entry",
+      "why": "304 (p.1-4)",
+      "writer": "manual",
+      "start": 301,
+      "end": 304,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "304",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): 304 p.5-13 (the Hi Shin Unit's rest; Duke Hyou and Shin agreeing the bait attack on Kei Sha) is claimed by neither episode page - ep 88 takes p.1-4 and ep 89 opens at p.14; likely trimmed."
+        }
+      ],
+      "before": [
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "292 (p.13-18), 293-296",
+          "start": 292,
+          "end": 296
+        },
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "297-300",
+          "start": 297,
+          "end": 300
+        }
+      ],
+      "after": [
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "304 (p.14-17), 305-307, 308 (p.1-16)",
+          "start": 305,
+          "end": 308
+        },
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "308 (p.17-20), 309-312, 313 (p.1-4)",
+          "start": 309,
+          "end": 312
+        }
+      ],
+      "partners": [
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "304 (p.14-17), 305-307, 308 (p.1-16)",
+          "start": 305,
+          "end": 308,
+          "common": [
+            304
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 89,
+      "episode_title": "The Wa Lin Army's Charge",
+      "episode_type": "canon",
+      "sentence": "304 (p.14-17), 305-307, 308 (p.1-16)",
+      "wait": "worded_entry",
+      "why": "304 (p.14-17)",
+      "writer": "manual",
+      "start": 305,
+      "end": 308,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "304",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): 304 p.5-13 (the Hi Shin Unit's rest; Duke Hyou and Shin agreeing the bait attack on Kei Sha) is claimed by neither episode page - ep 88 takes p.1-4 and ep 89 opens at p.14; likely trimmed."
+        }
+      ],
+      "before": [
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "297-300",
+          "start": 297,
+          "end": 300
+        },
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "301-303, 304 (p.1-4)",
+          "start": 301,
+          "end": 304
+        }
+      ],
+      "after": [
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "308 (p.17-20), 309-312, 313 (p.1-4)",
+          "start": 309,
+          "end": 312
+        },
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "313 (p.5-17), 314-316",
+          "start": 313,
+          "end": 316
+        }
+      ],
+      "partners": [
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "301-303, 304 (p.1-4)",
+          "start": 301,
+          "end": 304,
+          "common": [
+            304
+          ]
+        },
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "308 (p.17-20), 309-312, 313 (p.1-4)",
+          "start": 309,
+          "end": 312,
+          "common": [
+            308
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 90,
+      "episode_title": "The Strongest",
+      "episode_type": "canon",
+      "sentence": "308 (p.17-20), 309-312, 313 (p.1-4)",
+      "wait": "worded_entry",
+      "why": "308 (p.17-20)",
+      "writer": "manual",
+      "start": 309,
+      "end": 312,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "313 (p.1-4)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 313 is ep 91's; END stays 312. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "301-303, 304 (p.1-4)",
+          "start": 301,
+          "end": 304
+        },
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "304 (p.14-17), 305-307, 308 (p.1-16)",
+          "start": 305,
+          "end": 308
+        }
+      ],
+      "after": [
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "313 (p.5-17), 314-316",
+          "start": 313,
+          "end": 316
+        },
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "317-319",
+          "start": 317,
+          "end": 319
+        }
+      ],
+      "partners": [
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "304 (p.14-17), 305-307, 308 (p.1-16)",
+          "start": 305,
+          "end": 308,
+          "common": [
+            308
+          ]
+        },
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "313 (p.5-17), 314-316",
+          "start": 313,
+          "end": 316,
+          "common": [
+            313
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 91,
+      "episode_title": "The Mightiest Man",
+      "episode_type": "canon",
+      "sentence": "313 (p.5-17), 314-316",
+      "wait": "worded_entry",
+      "why": "313 (p.5-17)",
+      "writer": "manual",
+      "start": 313,
+      "end": 316,
+      "notes": [],
+      "before": [
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "304 (p.14-17), 305-307, 308 (p.1-16)",
+          "start": 305,
+          "end": 308
+        },
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "308 (p.17-20), 309-312, 313 (p.1-4)",
+          "start": 309,
+          "end": 312
+        }
+      ],
+      "after": [
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "317-319",
+          "start": 317,
+          "end": 319
+        },
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "320-322",
+          "start": 320,
+          "end": 322
+        }
+      ],
+      "partners": [
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "308 (p.17-20), 309-312, 313 (p.1-4)",
+          "start": 309,
+          "end": 312,
+          "common": [
+            313
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 94,
+      "episode_title": "The Ultimate Instinctive Type",
+      "episode_type": "canon",
+      "sentence": "323-325, 326 (p.1-15)",
+      "wait": "worded_entry",
+      "why": "326 (p.1-15)",
+      "writer": "manual",
+      "start": 323,
+      "end": 326,
+      "notes": [],
+      "before": [
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "317-319",
+          "start": 317,
+          "end": 319
+        },
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "320-322",
+          "start": 320,
+          "end": 322
+        }
+      ],
+      "after": [
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "326 (p.15-end), 327-329",
+          "start": 327,
+          "end": 329
+        },
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "330-332, 333 (p.1-5)",
+          "start": 330,
+          "end": 332
+        }
+      ],
+      "partners": [
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "326 (p.15-end), 327-329",
+          "start": 327,
+          "end": 329,
+          "common": [
+            326
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 95,
+      "episode_title": "Zheng's Decision",
+      "episode_type": "canon",
+      "sentence": "326 (p.15-end), 327-329",
+      "wait": "worded_entry",
+      "why": "326 (p.15-end)",
+      "writer": "manual",
+      "start": 327,
+      "end": 329,
+      "notes": [],
+      "before": [
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "320-322",
+          "start": 320,
+          "end": 322
+        },
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "323-325, 326 (p.1-15)",
+          "start": 323,
+          "end": 326
+        }
+      ],
+      "after": [
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "330-332, 333 (p.1-5)",
+          "start": 330,
+          "end": 332
+        },
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "333 (p.6-15), 334-336, 337 (p.1-13)",
+          "start": 333,
+          "end": 337
+        }
+      ],
+      "partners": [
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "323-325, 326 (p.1-15)",
+          "start": 323,
+          "end": 326,
+          "common": [
+            326
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 96,
+      "episode_title": "Zheng Speaks",
+      "episode_type": "canon",
+      "sentence": "330-332, 333 (p.1-5)",
+      "wait": "worded_entry",
+      "why": "333 (p.1-5)",
+      "writer": "manual",
+      "start": 330,
+      "end": 332,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "333",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): 333 p.16-18 unaccounted: ep 96 takes p.1-5 and ep 97 p.6-15."
+        }
+      ],
+      "before": [
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "323-325, 326 (p.1-15)",
+          "start": 323,
+          "end": 326
+        },
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "326 (p.15-end), 327-329",
+          "start": 327,
+          "end": 329
+        }
+      ],
+      "after": [
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "333 (p.6-15), 334-336, 337 (p.1-13)",
+          "start": 333,
+          "end": 337
+        },
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "337 (p.14-end), 338-341",
+          "start": 337,
+          "end": 341
+        }
+      ],
+      "partners": [
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "333 (p.6-15), 334-336, 337 (p.1-13)",
+          "start": 333,
+          "end": 337,
+          "common": [
+            333
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 97,
+      "episode_title": "The First Night",
+      "episode_type": "canon",
+      "sentence": "333 (p.6-15), 334-336, 337 (p.1-13)",
+      "wait": "worded_entry",
+      "why": "333 (p.6-15)",
+      "writer": "manual",
+      "start": 333,
+      "end": 337,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "333",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): 333 p.16-18 unaccounted: ep 96 takes p.1-5 and ep 97 p.6-15."
+        }
+      ],
+      "before": [
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "326 (p.15-end), 327-329",
+          "start": 327,
+          "end": 329
+        },
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "330-332, 333 (p.1-5)",
+          "start": 330,
+          "end": 332
+        }
+      ],
+      "after": [
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "337 (p.14-end), 338-341",
+          "start": 337,
+          "end": 341
+        },
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "342-345",
+          "start": 342,
+          "end": 345
+        }
+      ],
+      "partners": [
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "330-332, 333 (p.1-5)",
+          "start": 330,
+          "end": 332,
+          "common": [
+            333
+          ]
+        },
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "337 (p.14-end), 338-341",
+          "start": 337,
+          "end": 341,
+          "common": [
+            337
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 98,
+      "episode_title": "A Secret Revealed",
+      "episode_type": "canon",
+      "sentence": "337 (p.14-end), 338-341",
+      "wait": "worded_entry",
+      "why": "337 (p.14-end)",
+      "writer": "manual",
+      "start": 337,
+      "end": 341,
+      "notes": [],
+      "before": [
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "330-332, 333 (p.1-5)",
+          "start": 330,
+          "end": 332
+        },
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "333 (p.6-15), 334-336, 337 (p.1-13)",
+          "start": 333,
+          "end": 337
+        }
+      ],
+      "after": [
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "342-345",
+          "start": 342,
+          "end": 345
+        },
+        {
+          "episode": 100,
+          "episode_type": "canon",
+          "sentence": "346-349",
+          "start": 346,
+          "end": 349
+        }
+      ],
+      "partners": [
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "333 (p.6-15), 334-336, 337 (p.1-13)",
+          "start": 333,
+          "end": 337,
+          "common": [
+            337
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 101,
+      "episode_title": "Deepest Gratitude",
+      "episode_type": "canon",
+      "sentence": "350-353, 354 (p.1-15)",
+      "wait": "worded_entry",
+      "why": "354 (p.1-15)",
+      "writer": "manual",
+      "start": 350,
+      "end": 354,
+      "notes": [],
+      "before": [
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "342-345",
+          "start": 342,
+          "end": 345
+        },
+        {
+          "episode": 100,
+          "episode_type": "canon",
+          "sentence": "346-349",
+          "start": 346,
+          "end": 349
+        }
+      ],
+      "after": [
+        {
+          "episode": 102,
+          "episode_type": "canon",
+          "sentence": "354 (p.16-18), 355-358, 359 (p.1-13)",
+          "start": 355,
+          "end": 359
+        },
+        {
+          "episode": 103,
+          "episode_type": "canon",
+          "sentence": "359 (p.14-18), 360-363, 364 (p.1-5)",
+          "start": 360,
+          "end": 363
+        }
+      ],
+      "partners": [
+        {
+          "episode": 102,
+          "episode_type": "canon",
+          "sentence": "354 (p.16-18), 355-358, 359 (p.1-13)",
+          "start": 355,
+          "end": 359,
+          "common": [
+            354
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 102,
+      "episode_title": "The Difference Between Dances",
+      "episode_type": "canon",
+      "sentence": "354 (p.16-18), 355-358, 359 (p.1-13)",
+      "wait": "worded_entry",
+      "why": "354 (p.16-18)",
+      "writer": "manual",
+      "start": 355,
+      "end": 359,
+      "notes": [],
+      "before": [
+        {
+          "episode": 100,
+          "episode_type": "canon",
+          "sentence": "346-349",
+          "start": 346,
+          "end": 349
+        },
+        {
+          "episode": 101,
+          "episode_type": "canon",
+          "sentence": "350-353, 354 (p.1-15)",
+          "start": 350,
+          "end": 354
+        }
+      ],
+      "after": [
+        {
+          "episode": 103,
+          "episode_type": "canon",
+          "sentence": "359 (p.14-18), 360-363, 364 (p.1-5)",
+          "start": 360,
+          "end": 363
+        },
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "364 (p.6-17), 365-366, 367 (p.1-5)",
+          "start": 364,
+          "end": 366
+        }
+      ],
+      "partners": [
+        {
+          "episode": 101,
+          "episode_type": "canon",
+          "sentence": "350-353, 354 (p.1-15)",
+          "start": 350,
+          "end": 354,
+          "common": [
+            354
+          ]
+        },
+        {
+          "episode": 103,
+          "episode_type": "canon",
+          "sentence": "359 (p.14-18), 360-363, 364 (p.1-5)",
+          "start": 360,
+          "end": 363,
+          "common": [
+            359
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 103,
+      "episode_title": "Another Path",
+      "episode_type": "canon",
+      "sentence": "359 (p.14-18), 360-363, 364 (p.1-5)",
+      "wait": "worded_entry",
+      "why": "359 (p.14-18)",
+      "writer": "manual",
+      "start": 360,
+      "end": 363,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "364",
+          "note": "A47: ch 364's opening 5 pages (Kyou Kai rejoining the Hi Shin Unit, Ka Ryo Ten calling out to her) close the S3 finale; ep 104 opens at p.6 with the snow training and her two goals - the chapter's title beat. The scrap is ep 104's, so ep 103's END stays 363. p.18 of 364 is claimed by neither episode page. [batch 20 wave 11 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 101,
+          "episode_type": "canon",
+          "sentence": "350-353, 354 (p.1-15)",
+          "start": 350,
+          "end": 354
+        },
+        {
+          "episode": 102,
+          "episode_type": "canon",
+          "sentence": "354 (p.16-18), 355-358, 359 (p.1-13)",
+          "start": 355,
+          "end": 359
+        }
+      ],
+      "after": [
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "364 (p.6-17), 365-366, 367 (p.1-5)",
+          "start": 364,
+          "end": 366
+        },
+        {
+          "episode": 105,
+          "episode_type": "canon",
+          "sentence": "367 (p.6-18), 368-369, 370 (p.1-7)",
+          "start": 367,
+          "end": 370
+        }
+      ],
+      "partners": [
+        {
+          "episode": 102,
+          "episode_type": "canon",
+          "sentence": "354 (p.16-18), 355-358, 359 (p.1-13)",
+          "start": 355,
+          "end": 359,
+          "common": [
+            359
+          ]
+        },
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "364 (p.6-17), 365-366, 367 (p.1-5)",
+          "start": 364,
+          "end": 366,
+          "common": [
+            364
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 104,
+      "episode_title": "Seven Nations, After the War",
+      "episode_type": "canon",
+      "sentence": "364 (p.6-17), 365-366, 367 (p.1-5)",
+      "wait": "worded_entry",
+      "why": "364 (p.6-17)",
+      "writer": "manual",
+      "start": 364,
+      "end": 366,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "367",
+          "note": "A47: ch 367's first 5 pages (the Ei Sei faction overtaking Ryo Fui's after the Battle of Sai) close ep 104; ep 105 opens at p.6 on Ri Shi's unease and finishes the chapter. The END of ep 104 stays 366. [batch 20 wave 11 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 102,
+          "episode_type": "canon",
+          "sentence": "354 (p.16-18), 355-358, 359 (p.1-13)",
+          "start": 355,
+          "end": 359
+        },
+        {
+          "episode": 103,
+          "episode_type": "canon",
+          "sentence": "359 (p.14-18), 360-363, 364 (p.1-5)",
+          "start": 360,
+          "end": 363
+        }
+      ],
+      "after": [
+        {
+          "episode": 105,
+          "episode_type": "canon",
+          "sentence": "367 (p.6-18), 368-369, 370 (p.1-7)",
+          "start": 367,
+          "end": 370
+        },
+        {
+          "episode": 106,
+          "episode_type": "canon",
+          "sentence": "370 (p.8-18), 371-372, 373 (p.1-13)",
+          "start": 370,
+          "end": 373
+        }
+      ],
+      "partners": [
+        {
+          "episode": 103,
+          "episode_type": "canon",
+          "sentence": "359 (p.14-18), 360-363, 364 (p.1-5)",
+          "start": 360,
+          "end": 363,
+          "common": [
+            364
+          ]
+        },
+        {
+          "episode": 105,
+          "episode_type": "canon",
+          "sentence": "367 (p.6-18), 368-369, 370 (p.1-7)",
+          "start": 367,
+          "end": 370,
+          "common": [
+            367
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 105,
+      "episode_title": "Ominous Shadow",
+      "episode_type": "canon",
+      "sentence": "367 (p.6-18), 368-369, 370 (p.1-7)",
+      "wait": "worded_entry",
+      "why": "367 (p.6-18)",
+      "writer": "manual",
+      "start": 367,
+      "end": 370,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "367",
+          "note": "A47: ch 367's first 5 pages (the Ei Sei faction overtaking Ryo Fui's after the Battle of Sai) close ep 104; ep 105 opens at p.6 on Ri Shi's unease and finishes the chapter. The END of ep 104 stays 366. [batch 20 wave 11 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 103,
+          "episode_type": "canon",
+          "sentence": "359 (p.14-18), 360-363, 364 (p.1-5)",
+          "start": 360,
+          "end": 363
+        },
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "364 (p.6-17), 365-366, 367 (p.1-5)",
+          "start": 364,
+          "end": 366
+        }
+      ],
+      "after": [
+        {
+          "episode": 106,
+          "episode_type": "canon",
+          "sentence": "370 (p.8-18), 371-372, 373 (p.1-13)",
+          "start": 370,
+          "end": 373
+        },
+        {
+          "episode": 107,
+          "episode_type": "canon",
+          "sentence": "373 (p.14-18), 374-375, 376 (p.1-15)",
+          "start": 374,
+          "end": 376
+        }
+      ],
+      "partners": [
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "364 (p.6-17), 365-366, 367 (p.1-5)",
+          "start": 364,
+          "end": 366,
+          "common": [
+            367
+          ]
+        },
+        {
+          "episode": 106,
+          "episode_type": "canon",
+          "sentence": "370 (p.8-18), 371-372, 373 (p.1-13)",
+          "start": 370,
+          "end": 373,
+          "common": [
+            370
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 106,
+      "episode_title": "The Punitive Force Moves Out",
+      "episode_type": "canon",
+      "sentence": "370 (p.8-18), 371-372, 373 (p.1-13)",
+      "wait": "worded_entry",
+      "why": "370 (p.8-18)",
+      "writer": "manual",
+      "start": 370,
+      "end": 373,
+      "notes": [],
+      "before": [
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "364 (p.6-17), 365-366, 367 (p.1-5)",
+          "start": 364,
+          "end": 366
+        },
+        {
+          "episode": 105,
+          "episode_type": "canon",
+          "sentence": "367 (p.6-18), 368-369, 370 (p.1-7)",
+          "start": 367,
+          "end": 370
+        }
+      ],
+      "after": [
+        {
+          "episode": 107,
+          "episode_type": "canon",
+          "sentence": "373 (p.14-18), 374-375, 376 (p.1-15)",
+          "start": 374,
+          "end": 376
+        },
+        {
+          "episode": 108,
+          "episode_type": "canon",
+          "sentence": "376 (p.16-18), 377-378",
+          "start": 377,
+          "end": 378
+        }
+      ],
+      "partners": [
+        {
+          "episode": 105,
+          "episode_type": "canon",
+          "sentence": "367 (p.6-18), 368-369, 370 (p.1-7)",
+          "start": 367,
+          "end": 370,
+          "common": [
+            370
+          ]
+        },
+        {
+          "episode": 107,
+          "episode_type": "canon",
+          "sentence": "373 (p.14-18), 374-375, 376 (p.1-15)",
+          "start": 374,
+          "end": 376,
+          "common": [
+            373
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 107,
+      "episode_title": "Assault on Tunliu",
+      "episode_type": "canon",
+      "sentence": "373 (p.14-18), 374-375, 376 (p.1-15)",
+      "wait": "worded_entry",
+      "why": "373 (p.14-18)",
+      "writer": "manual",
+      "start": 374,
+      "end": 376,
+      "notes": [],
+      "before": [
+        {
+          "episode": 105,
+          "episode_type": "canon",
+          "sentence": "367 (p.6-18), 368-369, 370 (p.1-7)",
+          "start": 367,
+          "end": 370
+        },
+        {
+          "episode": 106,
+          "episode_type": "canon",
+          "sentence": "370 (p.8-18), 371-372, 373 (p.1-13)",
+          "start": 370,
+          "end": 373
+        }
+      ],
+      "after": [
+        {
+          "episode": 108,
+          "episode_type": "canon",
+          "sentence": "376 (p.16-18), 377-378",
+          "start": 377,
+          "end": 378
+        },
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "379-381, 382 (p.1-11)",
+          "start": 379,
+          "end": 382
+        }
+      ],
+      "partners": [
+        {
+          "episode": 106,
+          "episode_type": "canon",
+          "sentence": "370 (p.8-18), 371-372, 373 (p.1-13)",
+          "start": 370,
+          "end": 373,
+          "common": [
+            373
+          ]
+        },
+        {
+          "episode": 108,
+          "episode_type": "canon",
+          "sentence": "376 (p.16-18), 377-378",
+          "start": 377,
+          "end": 378,
+          "common": [
+            376
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 108,
+      "episode_title": "Sword and Shield",
+      "episode_type": "canon",
+      "sentence": "376 (p.16-18), 377-378",
+      "wait": "worded_entry",
+      "why": "376 (p.16-18)",
+      "writer": "manual",
+      "start": 377,
+      "end": 378,
+      "notes": [],
+      "before": [
+        {
+          "episode": 106,
+          "episode_type": "canon",
+          "sentence": "370 (p.8-18), 371-372, 373 (p.1-13)",
+          "start": 370,
+          "end": 373
+        },
+        {
+          "episode": 107,
+          "episode_type": "canon",
+          "sentence": "373 (p.14-18), 374-375, 376 (p.1-15)",
+          "start": 374,
+          "end": 376
+        }
+      ],
+      "after": [
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "379-381, 382 (p.1-11)",
+          "start": 379,
+          "end": 382
+        },
+        {
+          "episode": 110,
+          "episode_type": "canon",
+          "sentence": "382 (p.12-18), 383-385",
+          "start": 382,
+          "end": 385
+        }
+      ],
+      "partners": [
+        {
+          "episode": 107,
+          "episode_type": "canon",
+          "sentence": "373 (p.14-18), 374-375, 376 (p.1-15)",
+          "start": 374,
+          "end": 376,
+          "common": [
+            376
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 109,
+      "episode_title": "A New Strategic Base",
+      "episode_type": "canon",
+      "sentence": "379-381, 382 (p.1-11)",
+      "wait": "worded_entry",
+      "why": "382 (p.1-11)",
+      "writer": "manual",
+      "start": 379,
+      "end": 382,
+      "notes": [],
+      "before": [
+        {
+          "episode": 107,
+          "episode_type": "canon",
+          "sentence": "373 (p.14-18), 374-375, 376 (p.1-15)",
+          "start": 374,
+          "end": 376
+        },
+        {
+          "episode": 108,
+          "episode_type": "canon",
+          "sentence": "376 (p.16-18), 377-378",
+          "start": 377,
+          "end": 378
+        }
+      ],
+      "after": [
+        {
+          "episode": 110,
+          "episode_type": "canon",
+          "sentence": "382 (p.12-18), 383-385",
+          "start": 382,
+          "end": 385
+        },
+        {
+          "episode": 111,
+          "episode_type": "canon",
+          "sentence": "386, 387, 388 (p.1-17)",
+          "start": 386,
+          "end": 388
+        }
+      ],
+      "partners": [
+        {
+          "episode": 110,
+          "episode_type": "canon",
+          "sentence": "382 (p.12-18), 383-385",
+          "start": 382,
+          "end": 385,
+          "common": [
+            382
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 110,
+      "episode_title": "The Call",
+      "episode_type": "canon",
+      "sentence": "382 (p.12-18), 383-385",
+      "wait": "worded_entry",
+      "why": "382 (p.12-18)",
+      "writer": "manual",
+      "start": 382,
+      "end": 385,
+      "notes": [],
+      "before": [
+        {
+          "episode": 108,
+          "episode_type": "canon",
+          "sentence": "376 (p.16-18), 377-378",
+          "start": 377,
+          "end": 378
+        },
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "379-381, 382 (p.1-11)",
+          "start": 379,
+          "end": 382
+        }
+      ],
+      "after": [
+        {
+          "episode": 111,
+          "episode_type": "canon",
+          "sentence": "386, 387, 388 (p.1-17)",
+          "start": 386,
+          "end": 388
+        },
+        {
+          "episode": 112,
+          "episode_type": "canon",
+          "sentence": "388 (p.18), 389, 390, 391",
+          "start": 389,
+          "end": 391
+        }
+      ],
+      "partners": [
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "379-381, 382 (p.1-11)",
+          "start": 379,
+          "end": 382,
+          "common": [
+            382
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 111,
+      "episode_title": "Ten's Existence",
+      "episode_type": "canon",
+      "sentence": "386, 387, 388 (p.1-17)",
+      "wait": "worded_entry",
+      "why": "388 (p.1-17)",
+      "writer": "manual",
+      "start": 386,
+      "end": 388,
+      "notes": [],
+      "before": [
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "379-381, 382 (p.1-11)",
+          "start": 379,
+          "end": 382
+        },
+        {
+          "episode": 110,
+          "episode_type": "canon",
+          "sentence": "382 (p.12-18), 383-385",
+          "start": 382,
+          "end": 385
+        }
+      ],
+      "after": [
+        {
+          "episode": 112,
+          "episode_type": "canon",
+          "sentence": "388 (p.18), 389, 390, 391",
+          "start": 389,
+          "end": 391
+        },
+        {
+          "episode": 113,
+          "episode_type": "canon",
+          "sentence": "392, 393, 394",
+          "start": 392,
+          "end": 394
+        }
+      ],
+      "partners": [
+        {
+          "episode": 112,
+          "episode_type": "canon",
+          "sentence": "388 (p.18), 389, 390, 391",
+          "start": 389,
+          "end": 391,
+          "common": [
+            388
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 112,
+      "episode_title": "Zi Bai's Name",
+      "episode_type": "canon",
+      "sentence": "388 (p.18), 389, 390, 391",
+      "wait": "worded_entry",
+      "why": "388 (p.18)",
+      "writer": "manual",
+      "start": 389,
+      "end": 391,
+      "notes": [],
+      "before": [
+        {
+          "episode": 110,
+          "episode_type": "canon",
+          "sentence": "382 (p.12-18), 383-385",
+          "start": 382,
+          "end": 385
+        },
+        {
+          "episode": 111,
+          "episode_type": "canon",
+          "sentence": "386, 387, 388 (p.1-17)",
+          "start": 386,
+          "end": 388
+        }
+      ],
+      "after": [
+        {
+          "episode": 113,
+          "episode_type": "canon",
+          "sentence": "392, 393, 394",
+          "start": 392,
+          "end": 394
+        },
+        {
+          "episode": 114,
+          "episode_type": "canon",
+          "sentence": "395, 396, 397 (p.1-16)",
+          "start": 395,
+          "end": 397
+        }
+      ],
+      "partners": [
+        {
+          "episode": 111,
+          "episode_type": "canon",
+          "sentence": "386, 387, 388 (p.1-17)",
+          "start": 386,
+          "end": 388,
+          "common": [
+            388
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 114,
+      "episode_title": "Training Days",
+      "episode_type": "canon",
+      "sentence": "395, 396, 397 (p.1-16)",
+      "wait": "worded_entry",
+      "why": "397 (p.1-16)",
+      "writer": "manual",
+      "start": 395,
+      "end": 397,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "397",
+          "note": "ch 397 (22 pages) straddles the boundary: ep 114 takes p.1-16 and ep 115 opens on the remainder (Ten's morning flashback, Den Yuu and Taku Kei wounded, Ryuu Koku's army arriving). fandom writes ep 115's share as 'p.16-20', which would leave p.21-22 unaccounted and make the lead-in a 5-page sliver; the chapter's own page count makes it p.17-22 = 6 pages, which is why START 397 is delivered at medium. [batch 20 wave 11 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 112,
+          "episode_type": "canon",
+          "sentence": "388 (p.18), 389, 390, 391",
+          "start": 389,
+          "end": 391
+        },
+        {
+          "episode": 113,
+          "episode_type": "canon",
+          "sentence": "392, 393, 394",
+          "start": 392,
+          "end": 394
+        }
+      ],
+      "after": [
+        {
+          "episode": 115,
+          "episode_type": "canon",
+          "sentence": "397 (p.17-22), 398, 399, 400 (p.1-18)",
+          "start": 397,
+          "end": 400
+        },
+        {
+          "episode": 116,
+          "episode_type": "canon",
+          "sentence": "400 (p.19-20), 401, 402, 403",
+          "start": 401,
+          "end": 403
+        }
+      ],
+      "partners": [
+        {
+          "episode": 115,
+          "episode_type": "canon",
+          "sentence": "397 (p.17-22), 398, 399, 400 (p.1-18)",
+          "start": 397,
+          "end": 400,
+          "common": [
+            397
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 115,
+      "episode_title": "Age of Giants",
+      "episode_type": "canon",
+      "sentence": "397 (p.17-22), 398, 399, 400 (p.1-18)",
+      "wait": "worded_entry",
+      "why": "397 (p.17-22)",
+      "writer": "manual",
+      "start": 397,
+      "end": 400,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "397",
+          "note": "ch 397 (22 pages) straddles the boundary: ep 114 takes p.1-16 and ep 115 opens on the remainder (Ten's morning flashback, Den Yuu and Taku Kei wounded, Ryuu Koku's army arriving). fandom writes ep 115's share as 'p.16-20', which would leave p.21-22 unaccounted and make the lead-in a 5-page sliver; the chapter's own page count makes it p.17-22 = 6 pages, which is why START 397 is delivered at medium. [batch 20 wave 11 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 113,
+          "episode_type": "canon",
+          "sentence": "392, 393, 394",
+          "start": 392,
+          "end": 394
+        },
+        {
+          "episode": 114,
+          "episode_type": "canon",
+          "sentence": "395, 396, 397 (p.1-16)",
+          "start": 395,
+          "end": 397
+        }
+      ],
+      "after": [
+        {
+          "episode": 116,
+          "episode_type": "canon",
+          "sentence": "400 (p.19-20), 401, 402, 403",
+          "start": 401,
+          "end": 403
+        },
+        {
+          "episode": 117,
+          "episode_type": "canon",
+          "sentence": "404-406",
+          "start": 404,
+          "end": 406
+        }
+      ],
+      "partners": [
+        {
+          "episode": 114,
+          "episode_type": "canon",
+          "sentence": "395, 396, 397 (p.1-16)",
+          "start": 395,
+          "end": 397,
+          "common": [
+            397
+          ]
+        },
+        {
+          "episode": 116,
+          "episode_type": "canon",
+          "sentence": "400 (p.19-20), 401, 402, 403",
+          "start": 401,
+          "end": 403,
+          "common": [
+            400
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 116,
+      "episode_title": "Movement in Xianyang",
+      "episode_type": "canon",
+      "sentence": "400 (p.19-20), 401, 402, 403",
+      "wait": "worded_entry",
+      "why": "400 (p.19-20)",
+      "writer": "manual",
+      "start": 401,
+      "end": 403,
+      "notes": [],
+      "before": [
+        {
+          "episode": 114,
+          "episode_type": "canon",
+          "sentence": "395, 396, 397 (p.1-16)",
+          "start": 395,
+          "end": 397
+        },
+        {
+          "episode": 115,
+          "episode_type": "canon",
+          "sentence": "397 (p.17-22), 398, 399, 400 (p.1-18)",
+          "start": 397,
+          "end": 400
+        }
+      ],
+      "after": [
+        {
+          "episode": 117,
+          "episode_type": "canon",
+          "sentence": "404-406",
+          "start": 404,
+          "end": 406
+        },
+        {
+          "episode": 118,
+          "episode_type": "canon",
+          "sentence": "407-409",
+          "start": 407,
+          "end": 409
+        }
+      ],
+      "partners": [
+        {
+          "episode": 115,
+          "episode_type": "canon",
+          "sentence": "397 (p.17-22), 398, 399, 400 (p.1-18)",
+          "start": 397,
+          "end": 400,
+          "common": [
+            400
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 119,
+      "episode_title": "The Crowning Ceremony",
+      "episode_type": "canon",
+      "sentence": "410-411, 412 (p.1-15)",
+      "wait": "worded_entry",
+      "why": "412 (p.1-15)",
+      "writer": "manual",
+      "start": 410,
+      "end": 412,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "412",
+          "note": "ch 412 (18 pages) is split across the boundary: ep 119 takes p.1-15 (the elder's talk with Ei Sei, the officials and foreign envoys gathering at Kinen Temple, the Queen Mother's entrance) and ep 120 re-enters on p.16-18 (the king enters, the Ai army massed at Kankoku Pass) before moving into 413. Sourced by kingdom.fandom's page-level fields on both episode pages and by somanystars.net's range for S4 ep 17 (412-415); programming-cafe's index assigns 412 wholly to S4 ep 16 - split evidence, flagged. [batch 20 wave 11 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 117,
+          "episode_type": "canon",
+          "sentence": "404-406",
+          "start": 404,
+          "end": 406
+        },
+        {
+          "episode": 118,
+          "episode_type": "canon",
+          "sentence": "407-409",
+          "start": 407,
+          "end": 409
+        }
+      ],
+      "after": [
+        {
+          "episode": 120,
+          "episode_type": "canon",
+          "sentence": "412 (p.16-18), 413-415",
+          "start": 413,
+          "end": 415
+        },
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "416-418",
+          "start": 416,
+          "end": 418
+        }
+      ],
+      "partners": [
+        {
+          "episode": 120,
+          "episode_type": "canon",
+          "sentence": "412 (p.16-18), 413-415",
+          "start": 413,
+          "end": 415,
+          "common": [
+            412
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 120,
+      "episode_title": "Three Sides, Unyielding",
+      "episode_type": "canon",
+      "sentence": "412 (p.16-18), 413-415",
+      "wait": "worded_entry",
+      "why": "412 (p.16-18)",
+      "writer": "manual",
+      "start": 413,
+      "end": 415,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "412",
+          "note": "ch 412 (18 pages) is split across the boundary: ep 119 takes p.1-15 (the elder's talk with Ei Sei, the officials and foreign envoys gathering at Kinen Temple, the Queen Mother's entrance) and ep 120 re-enters on p.16-18 (the king enters, the Ai army massed at Kankoku Pass) before moving into 413. Sourced by kingdom.fandom's page-level fields on both episode pages and by somanystars.net's range for S4 ep 17 (412-415); programming-cafe's index assigns 412 wholly to S4 ep 16 - split evidence, flagged. [batch 20 wave 11 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 118,
+          "episode_type": "canon",
+          "sentence": "407-409",
+          "start": 407,
+          "end": 409
+        },
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "410-411, 412 (p.1-15)",
+          "start": 410,
+          "end": 412
+        }
+      ],
+      "after": [
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "416-418",
+          "start": 416,
+          "end": 418
+        },
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "419-421",
+          "start": 419,
+          "end": 421
+        }
+      ],
+      "partners": [
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "410-411, 412 (p.1-15)",
+          "start": 410,
+          "end": 412,
+          "common": [
+            412
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 123,
+      "episode_title": "A Dream Nation",
+      "episode_type": "canon",
+      "sentence": "422, 423, 424 (p.1-12)",
+      "wait": "worded_entry",
+      "why": "424 (p.1-12)",
+      "writer": "manual",
+      "start": 422,
+      "end": 424,
+      "notes": [],
+      "before": [
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "416-418",
+          "start": 416,
+          "end": 418
+        },
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "419-421",
+          "start": 419,
+          "end": 421
+        }
+      ],
+      "after": [
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "424 (p.13-19), 425, 426, 427 (p.1-14)",
+          "start": 424,
+          "end": 427
+        },
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "427 (p.15-end), 428, 429, 430",
+          "start": 428,
+          "end": 430
+        }
+      ],
+      "partners": [
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "424 (p.13-19), 425, 426, 427 (p.1-14)",
+          "start": 424,
+          "end": 427,
+          "common": [
+            424
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 124,
+      "episode_title": "Our Only Shot at Victory",
+      "episode_type": "canon",
+      "sentence": "424 (p.13-19), 425, 426, 427 (p.1-14)",
+      "wait": "worded_entry",
+      "why": "424 (p.13-19)",
+      "writer": "manual",
+      "start": 424,
+      "end": 427,
+      "notes": [],
+      "before": [
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "419-421",
+          "start": 419,
+          "end": 421
+        },
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "422, 423, 424 (p.1-12)",
+          "start": 422,
+          "end": 424
+        }
+      ],
+      "after": [
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "427 (p.15-end), 428, 429, 430",
+          "start": 428,
+          "end": 430
+        },
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "431, 432, 433",
+          "start": 431,
+          "end": 433
+        }
+      ],
+      "partners": [
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "422, 423, 424 (p.1-12)",
+          "start": 422,
+          "end": 424,
+          "common": [
+            424
+          ]
+        },
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "427 (p.15-end), 428, 429, 430",
+          "start": 428,
+          "end": 430,
+          "common": [
+            427
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 125,
+      "episode_title": "Running For Your Lives",
+      "episode_type": "canon",
+      "sentence": "427 (p.15-end), 428, 429, 430",
+      "wait": "worded_entry",
+      "why": "427 (p.15-end)",
+      "writer": "manual",
+      "start": 428,
+      "end": 430,
+      "notes": [],
+      "before": [
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "422, 423, 424 (p.1-12)",
+          "start": 422,
+          "end": 424
+        },
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "424 (p.13-19), 425, 426, 427 (p.1-14)",
+          "start": 424,
+          "end": 427
+        }
+      ],
+      "after": [
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "431, 432, 433",
+          "start": 431,
+          "end": 433
+        },
+        {
+          "episode": 127,
+          "episode_type": "canon",
+          "sentence": "434, 435, 436 (p.1-9)",
+          "start": 434,
+          "end": 436
+        }
+      ],
+      "partners": [
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "424 (p.13-19), 425, 426, 427 (p.1-14)",
+          "start": 424,
+          "end": 427,
+          "common": [
+            427
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 127,
+      "episode_title": "The Rebellion's Conclusion",
+      "episode_type": "canon",
+      "sentence": "434, 435, 436 (p.1-9)",
+      "wait": "worded_entry",
+      "why": "436 (p.1-9)",
+      "writer": "manual",
+      "start": 434,
+      "end": 436,
+      "notes": [],
+      "before": [
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "427 (p.15-end), 428, 429, 430",
+          "start": 428,
+          "end": 430
+        },
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "431, 432, 433",
+          "start": 431,
+          "end": 433
+        }
+      ],
+      "after": [
+        {
+          "episode": 128,
+          "episode_type": "canon",
+          "sentence": "436 (p.10-20), 437, 438",
+          "start": 436,
+          "end": 438
+        },
+        {
+          "episode": 129,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 441
+        }
+      ],
+      "partners": [
+        {
+          "episode": 128,
+          "episode_type": "canon",
+          "sentence": "436 (p.10-20), 437, 438",
+          "start": 436,
+          "end": 438,
+          "common": [
+            436
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 128,
+      "episode_title": "A Time for Venturing Forth",
+      "episode_type": "canon",
+      "sentence": "436 (p.10-20), 437, 438",
+      "wait": "worded_entry",
+      "why": "436 (p.10-20)",
+      "writer": "manual",
+      "start": 436,
+      "end": 438,
+      "notes": [],
+      "before": [
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "431, 432, 433",
+          "start": 431,
+          "end": 433
+        },
+        {
+          "episode": 127,
+          "episode_type": "canon",
+          "sentence": "434, 435, 436 (p.1-9)",
+          "start": 434,
+          "end": 436
+        }
+      ],
+      "after": [
+        {
+          "episode": 129,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 441
+        },
+        {
+          "episode": 130,
+          "episode_type": "canon",
+          "sentence": "441 (p.12-19), 442-444, 445 (p.1-12)",
+          "start": 441,
+          "end": 445
+        }
+      ],
+      "partners": [
+        {
+          "episode": 127,
+          "episode_type": "canon",
+          "sentence": "434, 435, 436 (p.1-9)",
+          "start": 434,
+          "end": 436,
+          "common": [
+            436
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 130,
+      "episode_title": "Take the Field",
+      "episode_type": "canon",
+      "sentence": "441 (p.12-19), 442-444, 445 (p.1-12)",
+      "wait": "worded_entry",
+      "why": "441 (p.12-19)",
+      "writer": "manual",
+      "start": 441,
+      "end": 445,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "441",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): 441 p.1-11 closed S4 (ep129); 441 p.12-19 opens S5 (ep130) - S5 effectively starts at 442 (MAL: 'adapts 442-489')."
+        }
+      ],
+      "before": [
+        {
+          "episode": 128,
+          "episode_type": "canon",
+          "sentence": "436 (p.10-20), 437, 438",
+          "start": 436,
+          "end": 438
+        },
+        {
+          "episode": 129,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 441
+        }
+      ],
+      "after": [
+        {
+          "episode": 131,
+          "episode_type": "canon",
+          "sentence": "445 (p.13-18), 446-448, 449 (p.1-11)",
+          "start": 445,
+          "end": 449
+        },
+        {
+          "episode": 132,
+          "episode_type": "canon",
+          "sentence": "449 (p.13-18), 450-452, 453 (p.1-2)",
+          "start": 449,
+          "end": 452
+        }
+      ],
+      "partners": [
+        {
+          "episode": 131,
+          "episode_type": "canon",
+          "sentence": "445 (p.13-18), 446-448, 449 (p.1-11)",
+          "start": 445,
+          "end": 449,
+          "common": [
+            445
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 131,
+      "episode_title": "The Stench of the Battlefield",
+      "episode_type": "canon",
+      "sentence": "445 (p.13-18), 446-448, 449 (p.1-11)",
+      "wait": "worded_entry",
+      "why": "445 (p.13-18)",
+      "writer": "manual",
+      "start": 445,
+      "end": 449,
+      "notes": [],
+      "before": [
+        {
+          "episode": 129,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 441
+        },
+        {
+          "episode": 130,
+          "episode_type": "canon",
+          "sentence": "441 (p.12-19), 442-444, 445 (p.1-12)",
+          "start": 441,
+          "end": 445
+        }
+      ],
+      "after": [
+        {
+          "episode": 132,
+          "episode_type": "canon",
+          "sentence": "449 (p.13-18), 450-452, 453 (p.1-2)",
+          "start": 449,
+          "end": 452
+        },
+        {
+          "episode": 133,
+          "episode_type": "canon",
+          "sentence": "453 (p.3-18), 454-455, 456 (p.1-12)",
+          "start": 453,
+          "end": 456
+        }
+      ],
+      "partners": [
+        {
+          "episode": 130,
+          "episode_type": "canon",
+          "sentence": "441 (p.12-19), 442-444, 445 (p.1-12)",
+          "start": 441,
+          "end": 445,
+          "common": [
+            445
+          ]
+        },
+        {
+          "episode": 132,
+          "episode_type": "canon",
+          "sentence": "449 (p.13-18), 450-452, 453 (p.1-2)",
+          "start": 449,
+          "end": 452,
+          "common": [
+            449
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 132,
+      "episode_title": "Heiyong at Night",
+      "episode_type": "canon",
+      "sentence": "449 (p.13-18), 450-452, 453 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "449 (p.13-18)",
+      "writer": "manual",
+      "start": 449,
+      "end": 452,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "453 (p.1-2)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 453 is ep 133's; END stays 452. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 130,
+          "episode_type": "canon",
+          "sentence": "441 (p.12-19), 442-444, 445 (p.1-12)",
+          "start": 441,
+          "end": 445
+        },
+        {
+          "episode": 131,
+          "episode_type": "canon",
+          "sentence": "445 (p.13-18), 446-448, 449 (p.1-11)",
+          "start": 445,
+          "end": 449
+        }
+      ],
+      "after": [
+        {
+          "episode": 133,
+          "episode_type": "canon",
+          "sentence": "453 (p.3-18), 454-455, 456 (p.1-12)",
+          "start": 453,
+          "end": 456
+        },
+        {
+          "episode": 134,
+          "episode_type": "canon",
+          "sentence": "456 (p.13-18), 457-459",
+          "start": 456,
+          "end": 459
+        }
+      ],
+      "partners": [
+        {
+          "episode": 131,
+          "episode_type": "canon",
+          "sentence": "445 (p.13-18), 446-448, 449 (p.1-11)",
+          "start": 445,
+          "end": 449,
+          "common": [
+            449
+          ]
+        },
+        {
+          "episode": 133,
+          "episode_type": "canon",
+          "sentence": "453 (p.3-18), 454-455, 456 (p.1-12)",
+          "start": 453,
+          "end": 456,
+          "common": [
+            453
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 133,
+      "episode_title": "A Lieutenant's Responsibility",
+      "episode_type": "canon",
+      "sentence": "453 (p.3-18), 454-455, 456 (p.1-12)",
+      "wait": "worded_entry",
+      "why": "453 (p.3-18)",
+      "writer": "manual",
+      "start": 453,
+      "end": 456,
+      "notes": [],
+      "before": [
+        {
+          "episode": 131,
+          "episode_type": "canon",
+          "sentence": "445 (p.13-18), 446-448, 449 (p.1-11)",
+          "start": 445,
+          "end": 449
+        },
+        {
+          "episode": 132,
+          "episode_type": "canon",
+          "sentence": "449 (p.13-18), 450-452, 453 (p.1-2)",
+          "start": 449,
+          "end": 452
+        }
+      ],
+      "after": [
+        {
+          "episode": 134,
+          "episode_type": "canon",
+          "sentence": "456 (p.13-18), 457-459",
+          "start": 456,
+          "end": 459
+        },
+        {
+          "episode": 135,
+          "episode_type": "canon",
+          "sentence": "460-462, 463 (p.1-2)",
+          "start": 460,
+          "end": 462
+        }
+      ],
+      "partners": [
+        {
+          "episode": 132,
+          "episode_type": "canon",
+          "sentence": "449 (p.13-18), 450-452, 453 (p.1-2)",
+          "start": 449,
+          "end": 452,
+          "common": [
+            453
+          ]
+        },
+        {
+          "episode": 134,
+          "episode_type": "canon",
+          "sentence": "456 (p.13-18), 457-459",
+          "start": 456,
+          "end": 459,
+          "common": [
+            456
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 134,
+      "episode_title": "A Determined Crossing",
+      "episode_type": "canon",
+      "sentence": "456 (p.13-18), 457-459",
+      "wait": "worded_entry",
+      "why": "456 (p.13-18)",
+      "writer": "manual",
+      "start": 456,
+      "end": 459,
+      "notes": [],
+      "before": [
+        {
+          "episode": 132,
+          "episode_type": "canon",
+          "sentence": "449 (p.13-18), 450-452, 453 (p.1-2)",
+          "start": 449,
+          "end": 452
+        },
+        {
+          "episode": 133,
+          "episode_type": "canon",
+          "sentence": "453 (p.3-18), 454-455, 456 (p.1-12)",
+          "start": 453,
+          "end": 456
+        }
+      ],
+      "after": [
+        {
+          "episode": 135,
+          "episode_type": "canon",
+          "sentence": "460-462, 463 (p.1-2)",
+          "start": 460,
+          "end": 462
+        },
+        {
+          "episode": 136,
+          "episode_type": "canon",
+          "sentence": "463 (p.3-19), 464-465",
+          "start": 463,
+          "end": 465
+        }
+      ],
+      "partners": [
+        {
+          "episode": 133,
+          "episode_type": "canon",
+          "sentence": "453 (p.3-18), 454-455, 456 (p.1-12)",
+          "start": 453,
+          "end": 456,
+          "common": [
+            456
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 135,
+      "episode_title": "Heiyong's Crucial Moment",
+      "episode_type": "canon",
+      "sentence": "460-462, 463 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "463 (p.1-2)",
+      "writer": "manual",
+      "start": 460,
+      "end": 462,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "463 (p.1-2)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 463 is ep 136's; END stays 462. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 133,
+          "episode_type": "canon",
+          "sentence": "453 (p.3-18), 454-455, 456 (p.1-12)",
+          "start": 453,
+          "end": 456
+        },
+        {
+          "episode": 134,
+          "episode_type": "canon",
+          "sentence": "456 (p.13-18), 457-459",
+          "start": 456,
+          "end": 459
+        }
+      ],
+      "after": [
+        {
+          "episode": 136,
+          "episode_type": "canon",
+          "sentence": "463 (p.3-19), 464-465",
+          "start": 463,
+          "end": 465
+        },
+        {
+          "episode": 137,
+          "episode_type": "canon",
+          "sentence": "466-469",
+          "start": 466,
+          "end": 469
+        }
+      ],
+      "partners": [
+        {
+          "episode": 136,
+          "episode_type": "canon",
+          "sentence": "463 (p.3-19), 464-465",
+          "start": 463,
+          "end": 465,
+          "common": [
+            463
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 136,
+      "episode_title": "The Tragedy of Liyan",
+      "episode_type": "canon",
+      "sentence": "463 (p.3-19), 464-465",
+      "wait": "worded_entry",
+      "why": "463 (p.3-19)",
+      "writer": "manual",
+      "start": 463,
+      "end": 465,
+      "notes": [],
+      "before": [
+        {
+          "episode": 134,
+          "episode_type": "canon",
+          "sentence": "456 (p.13-18), 457-459",
+          "start": 456,
+          "end": 459
+        },
+        {
+          "episode": 135,
+          "episode_type": "canon",
+          "sentence": "460-462, 463 (p.1-2)",
+          "start": 460,
+          "end": 462
+        }
+      ],
+      "after": [
+        {
+          "episode": 137,
+          "episode_type": "canon",
+          "sentence": "466-469",
+          "start": 466,
+          "end": 469
+        },
+        {
+          "episode": 138,
+          "episode_type": "canon",
+          "sentence": "470-473, 474 (p.1-9)",
+          "start": 470,
+          "end": 474
+        }
+      ],
+      "partners": [
+        {
+          "episode": 135,
+          "episode_type": "canon",
+          "sentence": "460-462, 463 (p.1-2)",
+          "start": 460,
+          "end": 462,
+          "common": [
+            463
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 138,
+      "episode_title": "Misfortune",
+      "episode_type": "canon",
+      "sentence": "470-473, 474 (p.1-9)",
+      "wait": "worded_entry",
+      "why": "474 (p.1-9)",
+      "writer": "manual",
+      "start": 470,
+      "end": 474,
+      "notes": [],
+      "before": [
+        {
+          "episode": 136,
+          "episode_type": "canon",
+          "sentence": "463 (p.3-19), 464-465",
+          "start": 463,
+          "end": 465
+        },
+        {
+          "episode": 137,
+          "episode_type": "canon",
+          "sentence": "466-469",
+          "start": 466,
+          "end": 469
+        }
+      ],
+      "after": [
+        {
+          "episode": 139,
+          "episode_type": "canon",
+          "sentence": "474 (p.10-19), 475-476, 477 (p.1-18)",
+          "start": 474,
+          "end": 477
+        },
+        {
+          "episode": 140,
+          "episode_type": "canon",
+          "sentence": "477 (p.19), 478-479, 480 (p.1-18)",
+          "start": 478,
+          "end": 480
+        }
+      ],
+      "partners": [
+        {
+          "episode": 139,
+          "episode_type": "canon",
+          "sentence": "474 (p.10-19), 475-476, 477 (p.1-18)",
+          "start": 474,
+          "end": 477,
+          "common": [
+            474
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 139,
+      "episode_title": "Roar of Pride",
+      "episode_type": "canon",
+      "sentence": "474 (p.10-19), 475-476, 477 (p.1-18)",
+      "wait": "worded_entry",
+      "why": "474 (p.10-19)",
+      "writer": "manual",
+      "start": 474,
+      "end": 477,
+      "notes": [],
+      "before": [
+        {
+          "episode": 137,
+          "episode_type": "canon",
+          "sentence": "466-469",
+          "start": 466,
+          "end": 469
+        },
+        {
+          "episode": 138,
+          "episode_type": "canon",
+          "sentence": "470-473, 474 (p.1-9)",
+          "start": 470,
+          "end": 474
+        }
+      ],
+      "after": [
+        {
+          "episode": 140,
+          "episode_type": "canon",
+          "sentence": "477 (p.19), 478-479, 480 (p.1-18)",
+          "start": 478,
+          "end": 480
+        },
+        {
+          "episode": 141,
+          "episode_type": "canon",
+          "sentence": "480 (p.19), 481-484",
+          "start": 481,
+          "end": 484
+        }
+      ],
+      "partners": [
+        {
+          "episode": 138,
+          "episode_type": "canon",
+          "sentence": "470-473, 474 (p.1-9)",
+          "start": 470,
+          "end": 474,
+          "common": [
+            474
+          ]
+        },
+        {
+          "episode": 140,
+          "episode_type": "canon",
+          "sentence": "477 (p.19), 478-479, 480 (p.1-18)",
+          "start": 478,
+          "end": 480,
+          "common": [
+            477
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 140,
+      "episode_title": "Wei Ping and the Fei Xin Force",
+      "episode_type": "canon",
+      "sentence": "477 (p.19), 478-479, 480 (p.1-18)",
+      "wait": "worded_entry",
+      "why": "477 (p.19)",
+      "writer": "manual",
+      "start": 478,
+      "end": 480,
+      "notes": [],
+      "before": [
+        {
+          "episode": 138,
+          "episode_type": "canon",
+          "sentence": "470-473, 474 (p.1-9)",
+          "start": 470,
+          "end": 474
+        },
+        {
+          "episode": 139,
+          "episode_type": "canon",
+          "sentence": "474 (p.10-19), 475-476, 477 (p.1-18)",
+          "start": 474,
+          "end": 477
+        }
+      ],
+      "after": [
+        {
+          "episode": 141,
+          "episode_type": "canon",
+          "sentence": "480 (p.19), 481-484",
+          "start": 481,
+          "end": 484
+        },
+        {
+          "episode": 142,
+          "episode_type": "canon",
+          "sentence": "485 (p.14-17), 486-489",
+          "start": 486,
+          "end": 489
+        }
+      ],
+      "partners": [
+        {
+          "episode": 139,
+          "episode_type": "canon",
+          "sentence": "474 (p.10-19), 475-476, 477 (p.1-18)",
+          "start": 474,
+          "end": 477,
+          "common": [
+            477
+          ]
+        },
+        {
+          "episode": 141,
+          "episode_type": "canon",
+          "sentence": "480 (p.19), 481-484",
+          "start": 481,
+          "end": 484,
+          "common": [
+            480
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 141,
+      "episode_title": "The Small Hours Before a Showdown",
+      "episode_type": "canon",
+      "sentence": "480 (p.19), 481-484",
+      "wait": "worded_entry",
+      "why": "480 (p.19)",
+      "writer": "manual",
+      "start": 481,
+      "end": 484,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "485",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): 485 p.1-13 (Mou Ten's visit; Hi Shin relieved by Gaku Ka) not listed by fandom for either episode; ep142 opens at 485 p.14 (news of the truce)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 139,
+          "episode_type": "canon",
+          "sentence": "474 (p.10-19), 475-476, 477 (p.1-18)",
+          "start": 474,
+          "end": 477
+        },
+        {
+          "episode": 140,
+          "episode_type": "canon",
+          "sentence": "477 (p.19), 478-479, 480 (p.1-18)",
+          "start": 478,
+          "end": 480
+        }
+      ],
+      "after": [
+        {
+          "episode": 142,
+          "episode_type": "canon",
+          "sentence": "485 (p.14-17), 486-489",
+          "start": 486,
+          "end": 489
+        },
+        {
+          "episode": 143,
+          "episode_type": "canon",
+          "sentence": "490-493",
+          "start": 490,
+          "end": 493
+        }
+      ],
+      "partners": [
+        {
+          "episode": 140,
+          "episode_type": "canon",
+          "sentence": "477 (p.19), 478-479, 480 (p.1-18)",
+          "start": 478,
+          "end": 480,
+          "common": [
+            480
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 142,
+      "episode_title": "Cai Ze's Honor",
+      "episode_type": "canon",
+      "sentence": "485 (p.14-17), 486-489",
+      "wait": "worded_entry",
+      "why": "485 (p.14-17)",
+      "writer": "manual",
+      "start": 486,
+      "end": 489,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "485",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): 485 p.1-13 (Mou Ten's visit; Hi Shin relieved by Gaku Ka) not listed by fandom for either episode; ep142 opens at 485 p.14 (news of the truce)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 140,
+          "episode_type": "canon",
+          "sentence": "477 (p.19), 478-479, 480 (p.1-18)",
+          "start": 478,
+          "end": 480
+        },
+        {
+          "episode": 141,
+          "episode_type": "canon",
+          "sentence": "480 (p.19), 481-484",
+          "start": 481,
+          "end": 484
+        }
+      ],
+      "after": [
+        {
+          "episode": 143,
+          "episode_type": "canon",
+          "sentence": "490-493",
+          "start": 490,
+          "end": 493
+        },
+        {
+          "episode": 144,
+          "episode_type": "canon",
+          "sentence": "494-497",
+          "start": 494,
+          "end": 497
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 146,
+      "episode_title": "Zhao's National Gate",
+      "episode_type": "canon",
+      "sentence": "502-504, 505 (p.1-11)",
+      "wait": "worded_entry",
+      "why": "505 (p.1-11)",
+      "writer": "manual",
+      "start": 502,
+      "end": 505,
+      "notes": [],
+      "before": [
+        {
+          "episode": 144,
+          "episode_type": "canon",
+          "sentence": "494-497",
+          "start": 494,
+          "end": 497
+        },
+        {
+          "episode": 145,
+          "episode_type": "canon",
+          "sentence": "498-501",
+          "start": 498,
+          "end": 501
+        }
+      ],
+      "after": [
+        {
+          "episode": 147,
+          "episode_type": "canon",
+          "sentence": "505 (p.12-end), 506-509",
+          "start": 506,
+          "end": 509
+        },
+        {
+          "episode": 148,
+          "episode_type": "canon",
+          "sentence": "510-513",
+          "start": 510,
+          "end": 513
+        }
+      ],
+      "partners": [
+        {
+          "episode": 147,
+          "episode_type": "canon",
+          "sentence": "505 (p.12-end), 506-509",
+          "start": 506,
+          "end": 509,
+          "common": [
+            505
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 147,
+      "episode_title": "Storming Retsubi",
+      "episode_type": "canon",
+      "sentence": "505 (p.12-end), 506-509",
+      "wait": "worded_entry",
+      "why": "505 (p.12-end)",
+      "writer": "manual",
+      "start": 506,
+      "end": 509,
+      "notes": [],
+      "before": [
+        {
+          "episode": 145,
+          "episode_type": "canon",
+          "sentence": "498-501",
+          "start": 498,
+          "end": 501
+        },
+        {
+          "episode": 146,
+          "episode_type": "canon",
+          "sentence": "502-504, 505 (p.1-11)",
+          "start": 502,
+          "end": 505
+        }
+      ],
+      "after": [
+        {
+          "episode": 148,
+          "episode_type": "canon",
+          "sentence": "510-513",
+          "start": 510,
+          "end": 513
+        },
+        {
+          "episode": 149,
+          "episode_type": "canon",
+          "sentence": "514-517",
+          "start": 514,
+          "end": 517
+        }
+      ],
+      "partners": [
+        {
+          "episode": 146,
+          "episode_type": "canon",
+          "sentence": "502-504, 505 (p.1-11)",
+          "start": 502,
+          "end": 505,
+          "common": [
+            505
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 150,
+      "episode_title": "The Battle Begins",
+      "episode_type": "canon",
+      "sentence": "518-521, 522 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "522 (p.1-2)",
+      "writer": "manual",
+      "start": 518,
+      "end": 521,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "522 (p.1-2)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 522 is ep 151's; END stays 521. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 148,
+          "episode_type": "canon",
+          "sentence": "510-513",
+          "start": 510,
+          "end": 513
+        },
+        {
+          "episode": 149,
+          "episode_type": "canon",
+          "sentence": "514-517",
+          "start": 514,
+          "end": 517
+        }
+      ],
+      "after": [
+        {
+          "episode": 151,
+          "episode_type": "canon",
+          "sentence": "522 (p.3-end), 523-524, 525 (p.1-9)",
+          "start": 522,
+          "end": 525
+        },
+        {
+          "episode": 152,
+          "episode_type": "canon",
+          "sentence": "525 (p.10-end), 526-528, 529 (p.1-15)",
+          "start": 526,
+          "end": 529
+        }
+      ],
+      "partners": [
+        {
+          "episode": 151,
+          "episode_type": "canon",
+          "sentence": "522 (p.3-end), 523-524, 525 (p.1-9)",
+          "start": 522,
+          "end": 525,
+          "common": [
+            522
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 151,
+      "episode_title": "The Weight of Resolve",
+      "episode_type": "canon",
+      "sentence": "522 (p.3-end), 523-524, 525 (p.1-9)",
+      "wait": "worded_entry",
+      "why": "522 (p.3-end)",
+      "writer": "manual",
+      "start": 522,
+      "end": 525,
+      "notes": [],
+      "before": [
+        {
+          "episode": 149,
+          "episode_type": "canon",
+          "sentence": "514-517",
+          "start": 514,
+          "end": 517
+        },
+        {
+          "episode": 150,
+          "episode_type": "canon",
+          "sentence": "518-521, 522 (p.1-2)",
+          "start": 518,
+          "end": 521
+        }
+      ],
+      "after": [
+        {
+          "episode": 152,
+          "episode_type": "canon",
+          "sentence": "525 (p.10-end), 526-528, 529 (p.1-15)",
+          "start": 526,
+          "end": 529
+        },
+        {
+          "episode": 153,
+          "episode_type": "canon",
+          "sentence": "529 (p.16-end), 530-532, 533 (p.1-7)",
+          "start": 530,
+          "end": 533
+        }
+      ],
+      "partners": [
+        {
+          "episode": 150,
+          "episode_type": "canon",
+          "sentence": "518-521, 522 (p.1-2)",
+          "start": 518,
+          "end": 521,
+          "common": [
+            522
+          ]
+        },
+        {
+          "episode": 152,
+          "episode_type": "canon",
+          "sentence": "525 (p.10-end), 526-528, 529 (p.1-15)",
+          "start": 526,
+          "end": 529,
+          "common": [
+            525
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 152,
+      "episode_title": "Descendants of the Quanrong",
+      "episode_type": "canon",
+      "sentence": "525 (p.10-end), 526-528, 529 (p.1-15)",
+      "wait": "worded_entry",
+      "why": "525 (p.10-end)",
+      "writer": "manual",
+      "start": 526,
+      "end": 529,
+      "notes": [],
+      "before": [
+        {
+          "episode": 150,
+          "episode_type": "canon",
+          "sentence": "518-521, 522 (p.1-2)",
+          "start": 518,
+          "end": 521
+        },
+        {
+          "episode": 151,
+          "episode_type": "canon",
+          "sentence": "522 (p.3-end), 523-524, 525 (p.1-9)",
+          "start": 522,
+          "end": 525
+        }
+      ],
+      "after": [
+        {
+          "episode": 153,
+          "episode_type": "canon",
+          "sentence": "529 (p.16-end), 530-532, 533 (p.1-7)",
+          "start": 530,
+          "end": 533
+        },
+        {
+          "episode": 154,
+          "episode_type": "canon",
+          "sentence": "533 (p.8-end), 534-536",
+          "start": 533,
+          "end": 536
+        }
+      ],
+      "partners": [
+        {
+          "episode": 151,
+          "episode_type": "canon",
+          "sentence": "522 (p.3-end), 523-524, 525 (p.1-9)",
+          "start": 522,
+          "end": 525,
+          "common": [
+            525
+          ]
+        },
+        {
+          "episode": 153,
+          "episode_type": "canon",
+          "sentence": "529 (p.16-end), 530-532, 533 (p.1-7)",
+          "start": 530,
+          "end": 533,
+          "common": [
+            529
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 153,
+      "episode_title": "The One-Hit-Kill Detached Force",
+      "episode_type": "canon",
+      "sentence": "529 (p.16-end), 530-532, 533 (p.1-7)",
+      "wait": "worded_entry",
+      "why": "529 (p.16-end)",
+      "writer": "manual",
+      "start": 530,
+      "end": 533,
+      "notes": [],
+      "before": [
+        {
+          "episode": 151,
+          "episode_type": "canon",
+          "sentence": "522 (p.3-end), 523-524, 525 (p.1-9)",
+          "start": 522,
+          "end": 525
+        },
+        {
+          "episode": 152,
+          "episode_type": "canon",
+          "sentence": "525 (p.10-end), 526-528, 529 (p.1-15)",
+          "start": 526,
+          "end": 529
+        }
+      ],
+      "after": [
+        {
+          "episode": 154,
+          "episode_type": "canon",
+          "sentence": "533 (p.8-end), 534-536",
+          "start": 533,
+          "end": 536
+        },
+        {
+          "episode": 155,
+          "episode_type": "canon",
+          "sentence": "536 (p.20), 537, 538 (p.1-12), 539 (p.1-13), 540 (p.11-19)",
+          "start": 537,
+          "end": 540
+        }
+      ],
+      "partners": [
+        {
+          "episode": 152,
+          "episode_type": "canon",
+          "sentence": "525 (p.10-end), 526-528, 529 (p.1-15)",
+          "start": 526,
+          "end": 529,
+          "common": [
+            529
+          ]
+        },
+        {
+          "episode": 154,
+          "episode_type": "canon",
+          "sentence": "533 (p.8-end), 534-536",
+          "start": 533,
+          "end": 536,
+          "common": [
+            533
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 154,
+      "episode_title": "Insufficient Rank",
+      "episode_type": "canon",
+      "sentence": "533 (p.8-end), 534-536",
+      "wait": "worded_entry",
+      "why": "533 (p.8-end)",
+      "writer": "manual",
+      "start": 533,
+      "end": 536,
+      "notes": [],
+      "before": [
+        {
+          "episode": 152,
+          "episode_type": "canon",
+          "sentence": "525 (p.10-end), 526-528, 529 (p.1-15)",
+          "start": 526,
+          "end": 529
+        },
+        {
+          "episode": 153,
+          "episode_type": "canon",
+          "sentence": "529 (p.16-end), 530-532, 533 (p.1-7)",
+          "start": 530,
+          "end": 533
+        }
+      ],
+      "after": [
+        {
+          "episode": 155,
+          "episode_type": "canon",
+          "sentence": "536 (p.20), 537, 538 (p.1-12), 539 (p.1-13), 540 (p.11-19)",
+          "start": 537,
+          "end": 540
+        }
+      ],
+      "partners": [
+        {
+          "episode": 153,
+          "episode_type": "canon",
+          "sentence": "529 (p.16-end), 530-532, 533 (p.1-7)",
+          "start": 530,
+          "end": 533,
+          "common": [
+            533
+          ]
+        },
+        {
+          "episode": 155,
+          "episode_type": "canon",
+          "sentence": "536 (p.20), 537, 538 (p.1-12), 539 (p.1-13), 540 (p.11-19)",
+          "start": 537,
+          "end": 540,
+          "common": [
+            536
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 155,
+      "episode_title": "A Great General's View",
+      "episode_type": "canon",
+      "sentence": "536 (p.20), 537, 538 (p.1-12), 539 (p.1-13), 540 (p.11-19)",
+      "wait": "worded_entry",
+      "why": "536 (p.20)",
+      "writer": "manual",
+      "start": 537,
+      "end": 540,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "538-540",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Part-1 finale skips 538 p.13-18, 539 p.14-18 and 540 p.1-10 - the Ryouyou front (Heki's provisions burned, Rozo's escape tunnel, Heki's day-3 blunder). MAL manga readers: 'only thing anime skipped was some pages from Yo Tan Wa's fight'. Expect Part 2 (AniList 204688) to open there."
+        }
+      ],
+      "before": [
+        {
+          "episode": 153,
+          "episode_type": "canon",
+          "sentence": "529 (p.16-end), 530-532, 533 (p.1-7)",
+          "start": 530,
+          "end": 533
+        },
+        {
+          "episode": 154,
+          "episode_type": "canon",
+          "sentence": "533 (p.8-end), 534-536",
+          "start": 533,
+          "end": 536
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 154,
+          "episode_type": "canon",
+          "sentence": "533 (p.8-end), 534-536",
+          "start": 533,
+          "end": 536,
+          "common": [
+            536
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

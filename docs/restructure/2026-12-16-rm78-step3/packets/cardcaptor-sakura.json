@@ -1,0 +1,59 @@
+{
+  "series_id": "cardcaptor-sakura",
+  "title": "Cardcaptor Sakura",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 39,
+      "episode_title": "Sakura's Dizzy Fever Day",
+      "episode_type": "mixed",
+      "sentence": "33 (premise graft; Cloud capture anime-only)",
+      "wait": "worded_entry",
+      "why": "33 (premise graft; Cloud capture anime-only)",
+      "writer": "manual",
+      "start": 33,
+      "end": 33,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "33",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 33's premise (sick Sakura, Mirror substitutes, Touya plays along; Mirror and Windy transformed in Eriol's fog) reused in a Clow-arc episode with the anime-only Cloud card; the anime never shows Mirror's transformation"
+        }
+      ],
+      "before": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "11, 14-15",
+          "start": 11,
+          "end": 15
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "23",
+          "start": 23,
+          "end": 23
+        }
+      ],
+      "after": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "20",
+          "start": 20,
+          "end": 20
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "21",
+          "start": 21,
+          "end": 21
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

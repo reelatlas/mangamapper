@@ -1,0 +1,1082 @@
+{
+  "series_id": "kinnikuman",
+  "title": "Kinnikuman",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 9,
+      "episode_title": "Natsuko Becomes Giant / The Hidden Secret",
+      "episode_type": "canon",
+      "sentence": "23, 33",
+      "wait": "shared_chapter",
+      "why": "33, named in ep 33",
+      "writer": "manual",
+      "start": 23,
+      "end": 33,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "23",
+          "note": "Ep 9A adapts ch 23 (巨人ナツコ) from the Kaiju arc, dropped into the middle of the 20th Chojin Olympics run; ep 9B resumes the arc at ch 33. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch17/out/kinnikuman.json"
+        }
+      ],
+      "before": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "29-30",
+          "start": 29,
+          "end": 30
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "31-32",
+          "start": 31,
+          "end": 32
+        }
+      ],
+      "after": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "34-35",
+          "start": 34,
+          "end": 35
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "36-37",
+          "start": 36,
+          "end": 37
+        }
+      ],
+      "partners": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "98 (second half; ep 32B animates the wax-hold opening - the existing eps 32,33 partial{98} fact)",
+          "start": 98,
+          "end": 98,
+          "common": [
+            33
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "Let's Go! Fighting Style / It's Here! The Human Rocket",
+      "episode_type": "canon",
+      "sentence": "46-47",
+      "wait": "shared_chapter",
+      "why": "46, named in ep 45",
+      "writer": "manual",
+      "start": 46,
+      "end": 47,
+      "notes": [],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "9, 42",
+          "start": 9,
+          "end": 42
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "43-45",
+          "start": 43,
+          "end": 45
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "48-49",
+          "start": 48,
+          "end": 49
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "49-51",
+          "start": 49,
+          "end": 51
+        }
+      ],
+      "partners": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "117 (finished from ep 44B), 118 (118 straddled with ep 46A - the stored eps 45,46,47 partial{118-119} fact)",
+          "start": 117,
+          "end": 118,
+          "common": [
+            46,
+            47
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 32,
+      "episode_title": "Warsman: The Iron Claw / Behold! The Killer Wax Lock",
+      "episode_type": "canon",
+      "sentence": "97-98 (98 straddled with ep 33, which finishes the King Cobra match)",
+      "wait": "worded_entry",
+      "why": "97-98 (98 straddled with ep 33, which finishes the King Cobra match)",
+      "writer": "manual",
+      "start": 97,
+      "end": 98,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "95-120",
+          "note": "REPLACES the stored 'eps 32,46 rearranged {96-118}' fact. The 21st Chojin Olympics block runs in publication order and is EXPANDED, not reordered: 26 chapters (95-120) across 21 episodes / 42 A-B segments, roughly 1.6 segments per chapter. Verified checkpoints: 31A=95, 31B=96, 32A=97, 32B/33=98, 35=101, 36A=102, 36B=103, 37=104-105, 38-40=106-108, 42A=111, 42B=113, 43=114, 45B/46A=118, 46B/47A=119, 47B=120. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch19/out/kinnikuman.json"
+        },
+        {
+          "kind": "partial",
+          "chapters": "98",
+          "note": "Chapter 98 straddles the 32/33 boundary: ep 32B animates the wax-hold sequence, eps 33A/33B the escape and Brocken Jr. vs Watchman. Listed in chapters_adapted on ep 32. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch19/out/kinnikuman.json"
+        }
+      ],
+      "before": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "94",
+          "start": 94,
+          "end": 94
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "95",
+          "start": 95,
+          "end": 95
+        }
+      ],
+      "after": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "98 (second half; ep 32B animates the wax-hold opening - the existing eps 32,33 partial{98} fact)",
+          "start": 98,
+          "end": 98
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "99, 100 (100 straddled with ep 35A, which finishes the Ramenman vs Brocken Jr. match)",
+          "start": 99,
+          "end": 100
+        }
+      ],
+      "partners": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "98 (second half; ep 32B animates the wax-hold opening - the existing eps 32,33 partial{98} fact)",
+          "start": 98,
+          "end": 98,
+          "common": [
+            98
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 33,
+      "episode_title": "Brocken Jr.'s Challenge / Here is Kinnikuman's Special Move!",
+      "episode_type": "canon",
+      "sentence": "98 (second half; ep 32B animates the wax-hold opening - the existing eps 32,33 partial{98} fact)",
+      "wait": "worded_entry",
+      "why": "98 (second half; ep 32B animates the wax-hold opening - the existing eps 32,33 partial{98} fact)",
+      "writer": "manual",
+      "start": 98,
+      "end": 98,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "95-120",
+          "note": "REPLACES the stored 'eps 32,46 rearranged {96-118}' fact. The 21st Chojin Olympics block runs in publication order and is EXPANDED, not reordered: 26 chapters (95-120) across 21 episodes / 42 A-B segments, roughly 1.6 segments per chapter. Verified checkpoints: 31A=95, 31B=96, 32A=97, 32B/33=98, 35=101, 36A=102, 36B=103, 37=104-105, 38-40=106-108, 42A=111, 42B=113, 43=114, 45B/46A=118, 46B/47A=119, 47B=120. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch19/out/kinnikuman.json"
+        },
+        {
+          "kind": "partial",
+          "chapters": "98",
+          "note": "Chapter 98 straddles the 32/33 boundary: ep 32B animates the wax-hold sequence, eps 33A/33B the escape and Brocken Jr. vs Watchman. Listed in chapters_adapted on ep 32. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch19/out/kinnikuman.json"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "96-118",
+          "note": "The 21st Chojin Olympics is reordered: Warsman debuts in ep 32A whereas his manga debut is ch 107 (コンピューター超人), while the fandom Chapter pages map ch 101-103 to eps 35-36. Per-episode chapters between eps 32-35 and 38-46 could not be verified and are deliberately left unanchored. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch17/out/kinnikuman.json"
+        }
+      ],
+      "before": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "95",
+          "start": 95,
+          "end": 95
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "97-98 (98 straddled with ep 33, which finishes the King Cobra match)",
+          "start": 97,
+          "end": 98
+        }
+      ],
+      "after": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "99, 100 (100 straddled with ep 35A, which finishes the Ramenman vs Brocken Jr. match)",
+          "start": 99,
+          "end": 100
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "100 (finished from ep 34B), 101",
+          "start": 100,
+          "end": 101
+        }
+      ],
+      "partners": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "97-98 (98 straddled with ep 33, which finishes the King Cobra match)",
+          "start": 97,
+          "end": 98,
+          "common": [
+            98
+          ]
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "23, 33",
+          "start": 23,
+          "end": 33,
+          "common": [
+            33
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 34,
+      "episode_title": "The Concrete Deathmatch / Brocken Jr.'s Fierce Assault",
+      "episode_type": "canon",
+      "sentence": "99, 100 (100 straddled with ep 35A, which finishes the Ramenman vs Brocken Jr. match)",
+      "wait": "worded_entry",
+      "why": "100 (100 straddled with ep 35A, which finishes the Ramenman vs Brocken Jr. match)",
+      "writer": "manual",
+      "start": 99,
+      "end": 100,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "95-120",
+          "note": "REPLACES the stored 'eps 32,46 rearranged {96-118}' fact. The 21st Chojin Olympics block runs in publication order and is EXPANDED, not reordered: 26 chapters (95-120) across 21 episodes / 42 A-B segments, roughly 1.6 segments per chapter. Verified checkpoints: 31A=95, 31B=96, 32A=97, 32B/33=98, 35=101, 36A=102, 36B=103, 37=104-105, 38-40=106-108, 42A=111, 42B=113, 43=114, 45B/46A=118, 46B/47A=119, 47B=120. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch19/out/kinnikuman.json"
+        },
+        {
+          "kind": "partial",
+          "chapters": "100",
+          "note": "Chapter 100 傷だらけの勝利の巻 straddles the 34/35 boundary: ep 34B animates the opening bell and the Wolfman/Cubeman decision, ep 35A the Ramenman reversal and the win. Listed in both rows' chapters_adapted. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch20/out/kinnikuman-w3.json"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "96-118",
+          "note": "The 21st Chojin Olympics is reordered: Warsman debuts in ep 32A whereas his manga debut is ch 107 (コンピューター超人), while the fandom Chapter pages map ch 101-103 to eps 35-36. Per-episode chapters between eps 32-35 and 38-46 could not be verified and are deliberately left unanchored. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch17/out/kinnikuman.json"
+        }
+      ],
+      "before": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "97-98 (98 straddled with ep 33, which finishes the King Cobra match)",
+          "start": 97,
+          "end": 98
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "98 (second half; ep 32B animates the wax-hold opening - the existing eps 32,33 partial{98} fact)",
+          "start": 98,
+          "end": 98
+        }
+      ],
+      "after": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "100 (finished from ep 34B), 101",
+          "start": 100,
+          "end": 101
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "102-103",
+          "start": 102,
+          "end": 103
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "100 (finished from ep 34B), 101",
+          "start": 100,
+          "end": 101,
+          "common": [
+            100
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 35,
+      "episode_title": "Secret Technique: Great Wall of China / Battle of the American-Soviet Choujin",
+      "episode_type": "canon",
+      "sentence": "100 (finished from ep 34B), 101",
+      "wait": "worded_entry",
+      "why": "100 (finished from ep 34B)",
+      "writer": "manual",
+      "start": 100,
+      "end": 101,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "95-120",
+          "note": "REPLACES the stored 'eps 32,46 rearranged {96-118}' fact. The 21st Chojin Olympics block runs in publication order and is EXPANDED, not reordered: 26 chapters (95-120) across 21 episodes / 42 A-B segments, roughly 1.6 segments per chapter. Verified checkpoints: 31A=95, 31B=96, 32A=97, 32B/33=98, 35=101, 36A=102, 36B=103, 37=104-105, 38-40=106-108, 42A=111, 42B=113, 43=114, 45B/46A=118, 46B/47A=119, 47B=120. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch19/out/kinnikuman.json"
+        },
+        {
+          "kind": "divergence",
+          "chapters": "100",
+          "note": "Ramenman finishes Brocken Jr. with the Romero Special in ch 100; the anime substitutes an anime-only technique, 秘技・万里の長城, which becomes ep 35A's title (ja-WP ラーメンマン's match record: 「○ブロッケンJr.（ロメロスペシャル ※アニメでは秘技・万里の長城）」; its technique list marks 万里の長城 「アニメのみの使用であり、この技でブロッケンJr.をKOしている」). Same chapter, different finish. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch20/out/kinnikuman-w3.json"
+        },
+        {
+          "kind": "partial",
+          "chapters": "100",
+          "note": "Chapter 100 傷だらけの勝利の巻 straddles the 34/35 boundary: ep 34B animates the opening bell and the Wolfman/Cubeman decision, ep 35A the Ramenman reversal and the win. Listed in both rows' chapters_adapted. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch20/out/kinnikuman-w3.json"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "96-118",
+          "note": "The 21st Chojin Olympics is reordered: Warsman debuts in ep 32A whereas his manga debut is ch 107 (コンピューター超人), while the fandom Chapter pages map ch 101-103 to eps 35-36. Per-episode chapters between eps 32-35 and 38-46 could not be verified and are deliberately left unanchored. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch17/out/kinnikuman.json"
+        }
+      ],
+      "before": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "98 (second half; ep 32B animates the wax-hold opening - the existing eps 32,33 partial{98} fact)",
+          "start": 98,
+          "end": 98
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "99, 100 (100 straddled with ep 35A, which finishes the Ramenman vs Brocken Jr. match)",
+          "start": 99,
+          "end": 100
+        }
+      ],
+      "after": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "102-103",
+          "start": 102,
+          "end": 103
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "104-105",
+          "start": 104,
+          "end": 105
+        }
+      ],
+      "partners": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "99, 100 (100 straddled with ep 35A, which finishes the Ramenman vs Brocken Jr. match)",
+          "start": 99,
+          "end": 100,
+          "common": [
+            100
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 40,
+      "episode_title": "The Mask Removal Deathmatch / Ramenman's Oath",
+      "episode_type": "canon",
+      "sentence": "110 (ep 40A; ep 40B ラーメンマンとの誓いの巻 has no identified manga counterpart - see flags)",
+      "wait": "worded_entry",
+      "why": "110 (ep 40A; ep 40B ラーメンマンとの誓いの巻 has no identified manga counterpart - see flags)",
+      "writer": "manual",
+      "start": 110,
+      "end": 110,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "95-120",
+          "note": "REPLACES the stored 'eps 32,46 rearranged {96-118}' fact. The 21st Chojin Olympics block runs in publication order and is EXPANDED, not reordered: 26 chapters (95-120) across 21 episodes / 42 A-B segments, roughly 1.6 segments per chapter. Verified checkpoints: 31A=95, 31B=96, 32A=97, 32B/33=98, 35=101, 36A=102, 36B=103, 37=104-105, 38-40=106-108, 42A=111, 42B=113, 43=114, 45B/46A=118, 46B/47A=119, 47B=120. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch19/out/kinnikuman.json"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "96-118",
+          "note": "The 21st Chojin Olympics is reordered: Warsman debuts in ep 32A whereas his manga debut is ch 107 (コンピューター超人), while the fandom Chapter pages map ch 101-103 to eps 35-36. Per-episode chapters between eps 32-35 and 38-46 could not be verified and are deliberately left unanchored. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch17/out/kinnikuman.json"
+        }
+      ],
+      "before": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "106-107",
+          "start": 106,
+          "end": 107
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "108-109",
+          "start": 108,
+          "end": 109
+        }
+      ],
+      "after": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "111-113",
+          "start": 111,
+          "end": 113
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "114-115",
+          "start": 114,
+          "end": 115
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 44,
+      "episode_title": "The Crucial Technique: Kinniku Guard / The Greatest Crisis!",
+      "episode_type": "canon",
+      "sentence": "116-117 (ch 117 only its opening beat)",
+      "wait": "worded_entry",
+      "why": "116-117 (ch 117 only its opening beat)",
+      "writer": "manual",
+      "start": 116,
+      "end": 116,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "95-120",
+          "note": "REPLACES the stored 'eps 32,46 rearranged {96-118}' fact. The 21st Chojin Olympics block runs in publication order and is EXPANDED, not reordered: 26 chapters (95-120) across 21 episodes / 42 A-B segments, roughly 1.6 segments per chapter. Verified checkpoints: 31A=95, 31B=96, 32A=97, 32B/33=98, 35=101, 36A=102, 36B=103, 37=104-105, 38-40=106-108, 42A=111, 42B=113, 43=114, 45B/46A=118, 46B/47A=119, 47B=120. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch19/out/kinnikuman.json"
+        },
+        {
+          "kind": "divergence",
+          "chapters": "116",
+          "note": "Name conversion, not a content change: the anime's 極意・キン肉ガード (ep 44A's title) is the manga's 肉のカーテン (ch 116's title) - ja-WP キン肉マンの技一覧 「アニメでは名前がキン肉ガードに変更された」, ja fandom 「肉のカーテン→キン肉ガード」. Recorded so a later reader does not treat the segment title as evidence of an anime-original technique. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch20/out/kinnikuman-w3.json"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "96-118",
+          "note": "The 21st Chojin Olympics is reordered: Warsman debuts in ep 32A whereas his manga debut is ch 107 (コンピューター超人), while the fandom Chapter pages map ch 101-103 to eps 35-36. Per-episode chapters between eps 32-35 and 38-46 could not be verified and are deliberately left unanchored. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch17/out/kinnikuman.json"
+        }
+      ],
+      "before": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "111-113",
+          "start": 111,
+          "end": 113
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "114-115",
+          "start": 114,
+          "end": 115
+        }
+      ],
+      "after": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "117 (finished from ep 44B), 118 (118 straddled with ep 46A - the stored eps 45,46,47 partial{118-119} fact)",
+          "start": 117,
+          "end": 118
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "118-119 (118 straddled with ep 45, 119 straddled with ep 47)",
+          "start": 118,
+          "end": 119
+        }
+      ],
+      "partners": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "117 (finished from ep 44B), 118 (118 straddled with ep 46A - the stored eps 45,46,47 partial{118-119} fact)",
+          "start": 117,
+          "end": 118,
+          "common": [
+            117
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 45,
+      "episode_title": "Robin Mask's Revenge / Burning Inner Strength!",
+      "episode_type": "canon",
+      "sentence": "117 (finished from ep 44B), 118 (118 straddled with ep 46A - the stored eps 45,46,47 partial{118-119} fact)",
+      "wait": "worded_entry",
+      "why": "117 (finished from ep 44B)",
+      "writer": "manual",
+      "start": 117,
+      "end": 118,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "95-120",
+          "note": "REPLACES the stored 'eps 32,46 rearranged {96-118}' fact. The 21st Chojin Olympics block runs in publication order and is EXPANDED, not reordered: 26 chapters (95-120) across 21 episodes / 42 A-B segments, roughly 1.6 segments per chapter. Verified checkpoints: 31A=95, 31B=96, 32A=97, 32B/33=98, 35=101, 36A=102, 36B=103, 37=104-105, 38-40=106-108, 42A=111, 42B=113, 43=114, 45B/46A=118, 46B/47A=119, 47B=120. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch19/out/kinnikuman.json"
+        },
+        {
+          "kind": "divergence",
+          "chapters": "111-120",
+          "note": "Staging of the 21st Chojin Olympics FINAL: the anime moves the venue from the manga's 国立競技場 to an original 東京グレートプレイランド (ja fandom キン肉マン (テレビアニメ) 原作との主な相違点: 「超人オリンピックザ・ビッグファイト決勝戦の会場が国立競技場ではなく東京グレートプレイランドに変更されている」), and throughout the arc the manga's ビビンバ is replaced by 翔野ナツコ (ja-WP ウォーズマン: 「ビビンバ（アニメでは翔野ナツコ）」), who in the anime is given a tie to Robin Mask's dead wife. The match beats themselves are chs 111-120. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch20/out/kinnikuman-w3.json"
+        },
+        {
+          "kind": "partial",
+          "chapters": "118-119",
+          "note": "Both of ep 46's chapters are shared: ch 118 with ep 45B (Robin Mask turning on Warsman) and ch 119 with ep 47A (the 30-minute overheat limit). Only first-time coverage moves position. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch19/out/kinnikuman.json"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "96-118",
+          "note": "The 21st Chojin Olympics is reordered: Warsman debuts in ep 32A whereas his manga debut is ch 107 (コンピューター超人), while the fandom Chapter pages map ch 101-103 to eps 35-36. Per-episode chapters between eps 32-35 and 38-46 could not be verified and are deliberately left unanchored. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch17/out/kinnikuman.json"
+        }
+      ],
+      "before": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "114-115",
+          "start": 114,
+          "end": 115
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "116-117 (ch 117 only its opening beat)",
+          "start": 116,
+          "end": 116
+        }
+      ],
+      "after": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "118-119 (118 straddled with ep 45, 119 straddled with ep 47)",
+          "start": 118,
+          "end": 119
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "119-120",
+          "start": 119,
+          "end": 120
+        }
+      ],
+      "partners": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "116-117 (ch 117 only its opening beat)",
+          "start": 116,
+          "end": 116,
+          "common": [
+            117
+          ]
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "118-119 (118 straddled with ep 45, 119 straddled with ep 47)",
+          "start": 118,
+          "end": 119,
+          "common": [
+            118,
+            119
+          ]
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "119-120",
+          "start": 119,
+          "end": 120,
+          "common": [
+            119
+          ]
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "46-47",
+          "start": 46,
+          "end": 47,
+          "common": [
+            46,
+            47
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 46,
+      "episode_title": "A Fierce 90 Minute! One Round Match / Kinnikuman Gives Up!?",
+      "episode_type": "canon",
+      "sentence": "118-119 (118 straddled with ep 45, 119 straddled with ep 47)",
+      "wait": "worded_entry",
+      "why": "118-119 (118 straddled with ep 45, 119 straddled with ep 47)",
+      "writer": "manual",
+      "start": 118,
+      "end": 119,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "95-120",
+          "note": "REPLACES the stored 'eps 32,46 rearranged {96-118}' fact. The 21st Chojin Olympics block runs in publication order and is EXPANDED, not reordered: 26 chapters (95-120) across 21 episodes / 42 A-B segments, roughly 1.6 segments per chapter. Verified checkpoints: 31A=95, 31B=96, 32A=97, 32B/33=98, 35=101, 36A=102, 36B=103, 37=104-105, 38-40=106-108, 42A=111, 42B=113, 43=114, 45B/46A=118, 46B/47A=119, 47B=120. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch19/out/kinnikuman.json"
+        },
+        {
+          "kind": "divergence",
+          "chapters": "111-120",
+          "note": "Staging of the 21st Chojin Olympics FINAL: the anime moves the venue from the manga's 国立競技場 to an original 東京グレートプレイランド (ja fandom キン肉マン (テレビアニメ) 原作との主な相違点: 「超人オリンピックザ・ビッグファイト決勝戦の会場が国立競技場ではなく東京グレートプレイランドに変更されている」), and throughout the arc the manga's ビビンバ is replaced by 翔野ナツコ (ja-WP ウォーズマン: 「ビビンバ（アニメでは翔野ナツコ）」), who in the anime is given a tie to Robin Mask's dead wife. The match beats themselves are chs 111-120. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch20/out/kinnikuman-w3.json"
+        },
+        {
+          "kind": "partial",
+          "chapters": "118-119",
+          "note": "Both of ep 46's chapters are shared: ch 118 with ep 45B (Robin Mask turning on Warsman) and ch 119 with ep 47A (the 30-minute overheat limit). Only first-time coverage moves position. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch19/out/kinnikuman.json"
+        }
+      ],
+      "before": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "116-117 (ch 117 only its opening beat)",
+          "start": 116,
+          "end": 116
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "117 (finished from ep 44B), 118 (118 straddled with ep 46A - the stored eps 45,46,47 partial{118-119} fact)",
+          "start": 117,
+          "end": 118
+        }
+      ],
+      "after": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "119-120",
+          "start": 119,
+          "end": 120
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "122-123",
+          "start": 122,
+          "end": 123
+        }
+      ],
+      "partners": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "117 (finished from ep 44B), 118 (118 straddled with ep 46A - the stored eps 45,46,47 partial{118-119} fact)",
+          "start": 117,
+          "end": 118,
+          "common": [
+            118,
+            119
+          ]
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "119-120",
+          "start": 119,
+          "end": 120,
+          "common": [
+            119
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 47,
+      "episode_title": "|airdate= |episodes=",
+      "episode_type": "canon",
+      "sentence": "119-120",
+      "wait": "shared_chapter",
+      "why": "119, also ep 46",
+      "writer": "manual",
+      "start": 119,
+      "end": 120,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "95-120",
+          "note": "REPLACES the stored 'eps 32,46 rearranged {96-118}' fact. The 21st Chojin Olympics block runs in publication order and is EXPANDED, not reordered: 26 chapters (95-120) across 21 episodes / 42 A-B segments, roughly 1.6 segments per chapter. Verified checkpoints: 31A=95, 31B=96, 32A=97, 32B/33=98, 35=101, 36A=102, 36B=103, 37=104-105, 38-40=106-108, 42A=111, 42B=113, 43=114, 45B/46A=118, 46B/47A=119, 47B=120. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch19/out/kinnikuman.json"
+        },
+        {
+          "kind": "divergence",
+          "chapters": "111-120",
+          "note": "Staging of the 21st Chojin Olympics FINAL: the anime moves the venue from the manga's 国立競技場 to an original 東京グレートプレイランド (ja fandom キン肉マン (テレビアニメ) 原作との主な相違点: 「超人オリンピックザ・ビッグファイト決勝戦の会場が国立競技場ではなく東京グレートプレイランドに変更されている」), and throughout the arc the manga's ビビンバ is replaced by 翔野ナツコ (ja-WP ウォーズマン: 「ビビンバ（アニメでは翔野ナツコ）」), who in the anime is given a tie to Robin Mask's dead wife. The match beats themselves are chs 111-120. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch20/out/kinnikuman-w3.json"
+        },
+        {
+          "kind": "partial",
+          "chapters": "118-119",
+          "note": "Both of ep 46's chapters are shared: ch 118 with ep 45B (Robin Mask turning on Warsman) and ch 119 with ep 47A (the 30-minute overheat limit). Only first-time coverage moves position. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch19/out/kinnikuman.json"
+        }
+      ],
+      "before": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "117 (finished from ep 44B), 118 (118 straddled with ep 46A - the stored eps 45,46,47 partial{118-119} fact)",
+          "start": 117,
+          "end": 118
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "118-119 (118 straddled with ep 45, 119 straddled with ep 47)",
+          "start": 118,
+          "end": 119
+        }
+      ],
+      "after": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "122-123",
+          "start": 122,
+          "end": 123
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "125-126",
+          "start": 125,
+          "end": 126
+        }
+      ],
+      "partners": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "118-119 (118 straddled with ep 45, 119 straddled with ep 47)",
+          "start": 118,
+          "end": 119,
+          "common": [
+            119
+          ]
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "117 (finished from ep 44B), 118 (118 straddled with ep 46A - the stored eps 45,46,47 partial{118-119} fact)",
+          "start": 117,
+          "end": 118,
+          "common": [
+            119
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 115,
+      "episode_title": "The Machineguns are Back! / Mask The End",
+      "episode_type": "canon",
+      "sentence": "261-263",
+      "wait": "shared_chapter",
+      "why": "263, also ep 116",
+      "writer": "manual",
+      "start": 261,
+      "end": 263,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "263",
+          "note": "Ch 263 マスク・ジ・エンド!!の巻 straddles the boundary: ep 115B carries the hold and the declaration, ep 116A the peeling and the astonishing face beneath (Toei ep 116). Listed in ep 116's chapters_adapted; it does not move ep 115's stored END (263). [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch20/out/kinnikuman.json"
+        }
+      ],
+      "before": [
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "243-244",
+          "start": 243,
+          "end": 244
+        },
+        {
+          "episode": 111,
+          "episode_type": "canon",
+          "sentence": "255-256",
+          "start": 255,
+          "end": 256
+        }
+      ],
+      "after": [
+        {
+          "episode": 116,
+          "episode_type": "canon",
+          "sentence": "263 (tail, straddled from ep 115B), 264-265",
+          "start": 263,
+          "end": 265
+        },
+        {
+          "episode": 117,
+          "episode_type": "canon",
+          "sentence": "266-267",
+          "start": 266,
+          "end": 267
+        }
+      ],
+      "partners": [
+        {
+          "episode": 116,
+          "episode_type": "canon",
+          "sentence": "263 (tail, straddled from ep 115B), 264-265",
+          "start": 263,
+          "end": 265,
+          "common": [
+            263
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 116,
+      "episode_title": "Look! Kinnikuman's Real Face / Neptune King Appears",
+      "episode_type": "canon",
+      "sentence": "263 (tail, straddled from ep 115B), 264-265",
+      "wait": "worded_entry",
+      "why": "263 (tail, straddled from ep 115B)",
+      "writer": "manual",
+      "start": 263,
+      "end": 265,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "264-273",
+          "note": "Dream-Tag PART 2 (eps 107-119) re-stages the manga's final match inside an anime-original frame: the competitors and crowd warp from Tournament Mountain to a Pyramid Ring that appears in Hokkaido, and Hokkaido then flies into space toward the planet holding the trophy (ja fandom 相違点; Toei ep 119 verbatim 「ピラミッドリングのある北海道は、現在宇宙空間に浮かんでいる」). The match beats themselves are chs 264-273 — MangaUpdates' own note on the pin reads 'Some differences'. Canon with divergent staging (T27/T26), not a retype. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch20/out/kinnikuman.json"
+        },
+        {
+          "kind": "partial",
+          "chapters": "263",
+          "note": "Ch 263 マスク・ジ・エンド!!の巻 straddles the boundary: ep 115B carries the hold and the declaration, ep 116A the peeling and the astonishing face beneath (Toei ep 116). Listed in ep 116's chapters_adapted; it does not move ep 115's stored END (263). [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch20/out/kinnikuman.json"
+        }
+      ],
+      "before": [
+        {
+          "episode": 111,
+          "episode_type": "canon",
+          "sentence": "255-256",
+          "start": 255,
+          "end": 256
+        },
+        {
+          "episode": 115,
+          "episode_type": "canon",
+          "sentence": "261-263",
+          "start": 261,
+          "end": 263
+        }
+      ],
+      "after": [
+        {
+          "episode": 117,
+          "episode_type": "canon",
+          "sentence": "266-267",
+          "start": 266,
+          "end": 267
+        },
+        {
+          "episode": 118,
+          "episode_type": "canon",
+          "sentence": "268-270 (270 straddled with ep 119A, which carries the keyhole's secret)",
+          "start": 268,
+          "end": 270
+        }
+      ],
+      "partners": [
+        {
+          "episode": 115,
+          "episode_type": "canon",
+          "sentence": "261-263",
+          "start": 261,
+          "end": 263,
+          "common": [
+            263
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 118,
+      "episode_title": "Burning Uneven Parallel Bars / The Mystery of the Apollo Window",
+      "episode_type": "canon",
+      "sentence": "268-270 (270 straddled with ep 119A, which carries the keyhole's secret)",
+      "wait": "worded_entry",
+      "why": "268-270 (270 straddled with ep 119A, which carries the keyhole's secret)",
+      "writer": "manual",
+      "start": 268,
+      "end": 270,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "264-273",
+          "note": "Dream-Tag PART 2 (eps 107-119) re-stages the manga's final match inside an anime-original frame: the competitors and crowd warp from Tournament Mountain to a Pyramid Ring that appears in Hokkaido, and Hokkaido then flies into space toward the planet holding the trophy (ja fandom 相違点; Toei ep 119 verbatim 「ピラミッドリングのある北海道は、現在宇宙空間に浮かんでいる」). The match beats themselves are chs 264-273 — MangaUpdates' own note on the pin reads 'Some differences'. Canon with divergent staging (T27/T26), not a retype. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch20/out/kinnikuman.json"
+        },
+        {
+          "kind": "partial",
+          "chapters": "270",
+          "note": "Ch 270 鍵穴の秘密!!の巻 straddles: ep 118B shows the Apollon Window surfacing on the Hell Missionaries' chests, ep 119A gives its secret (the 前方後円墳 keyhole that shuts off Magnet Power). Listed in both rows' chapters_adapted; ep 118's continue sits inside 270 (C1). [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch20/out/kinnikuman.json"
+        }
+      ],
+      "before": [
+        {
+          "episode": 116,
+          "episode_type": "canon",
+          "sentence": "263 (tail, straddled from ep 115B), 264-265",
+          "start": 263,
+          "end": 265
+        },
+        {
+          "episode": 117,
+          "episode_type": "canon",
+          "sentence": "266-267",
+          "start": 266,
+          "end": 267
+        }
+      ],
+      "after": [
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "270 (finished from ep 118B), 271-273",
+          "start": 270,
+          "end": 273
+        }
+      ],
+      "partners": [
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "270 (finished from ep 118B), 271-273",
+          "start": 270,
+          "end": 273,
+          "common": [
+            270
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 119,
+      "episode_title": "Lock the Key-Shaped Ancient Graveyard / The Shining Trophy!",
+      "episode_type": "canon",
+      "sentence": "270 (finished from ep 118B), 271-273",
+      "wait": "worded_entry",
+      "why": "270 (finished from ep 118B)",
+      "writer": "manual",
+      "start": 270,
+      "end": 273,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "264-273",
+          "note": "Dream-Tag PART 2 (eps 107-119) re-stages the manga's final match inside an anime-original frame: the competitors and crowd warp from Tournament Mountain to a Pyramid Ring that appears in Hokkaido, and Hokkaido then flies into space toward the planet holding the trophy (ja fandom 相違点; Toei ep 119 verbatim 「ピラミッドリングのある北海道は、現在宇宙空間に浮かんでいる」). The match beats themselves are chs 264-273 — MangaUpdates' own note on the pin reads 'Some differences'. Canon with divergent staging (T27/T26), not a retype. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch20/out/kinnikuman.json"
+        },
+        {
+          "kind": "partial",
+          "chapters": "270",
+          "note": "Ch 270 鍵穴の秘密!!の巻 straddles: ep 118B shows the Apollon Window surfacing on the Hell Missionaries' chests, ep 119A gives its secret (the 前方後円墳 keyhole that shuts off Magnet Power). Listed in both rows' chapters_adapted; ep 118's continue sits inside 270 (C1). [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch20/out/kinnikuman.json"
+        }
+      ],
+      "before": [
+        {
+          "episode": 117,
+          "episode_type": "canon",
+          "sentence": "266-267",
+          "start": 266,
+          "end": 267
+        },
+        {
+          "episode": 118,
+          "episode_type": "canon",
+          "sentence": "268-270 (270 straddled with ep 119A, which carries the keyhole's secret)",
+          "start": 268,
+          "end": 270
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 118,
+          "episode_type": "canon",
+          "sentence": "268-270 (270 straddled with ep 119A, which carries the keyhole's secret)",
+          "start": 268,
+          "end": 270,
+          "common": [
+            270
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

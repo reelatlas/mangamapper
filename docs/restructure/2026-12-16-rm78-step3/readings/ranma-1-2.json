@@ -1,0 +1,293 @@
+{
+ "series_id": "ranma-1-2",
+ "lists": [
+  {
+   "episode": 16,
+   "sentence": "25-27 (ch 27 continues into ep 17)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 25,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "25-27"
+    },
+    {
+     "chapter": 26,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "25-27"
+    },
+    {
+     "chapter": 27,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "25-27 (ch 27 continues into ep 17)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 17: 'ch 27 shared with ep 16'"
+  },
+  {
+   "episode": 17,
+   "sentence": "27-30 (ch 27 shared with ep 16; ch 30 continues into ep 18)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 27,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "27-30 (ch 27 shared with ep 16; ch 30 continues into ep 18)"
+    },
+    {
+     "chapter": 28,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "27-30"
+    },
+    {
+     "chapter": 29,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "27-30"
+    },
+    {
+     "chapter": 30,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "27-30 (ch 27 shared with ep 16; ch 30 continues into ep 18)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 18,
+   "sentence": "30-32 (ch 30 tail carried over from ep 17)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 30,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "30-32 (ch 30 tail carried over from ep 17)"
+    },
+    {
+     "chapter": 31,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "30-32"
+    },
+    {
+     "chapter": 32,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "30-32"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ch 30 is read as its 'tail' (words name a tail at the episode's edge); ep 17 gives its own share as 'continues into ep 18'"
+  },
+  {
+   "episode": 24,
+   "sentence": "41-43 (ch 43 continues into ep 26)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 41,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "41-43"
+    },
+    {
+     "chapter": 42,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "41-43"
+    },
+    {
+     "chapter": 43,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "41-43 (ch 43 continues into ep 26)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 26,
+   "sentence": "43-45 (ch 43 shared with ep 24)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 43,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "43-45 (ch 43 shared with ep 24)"
+    },
+    {
+     "chapter": 44,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "43-45"
+    },
+    {
+     "chapter": 45,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "43-45"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 93,
+   "sentence": "56-58 (the Martial Arts Tea Ceremony arc; Satsuki and the monkey dropped — ch 58's closing pages air first-time at ep 130)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 56,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "56-58"
+    },
+    {
+     "chapter": 57,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "56-58"
+    },
+    {
+     "chapter": 58,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "ch 58's closing pages air first-time at ep 130",
+     "read_from": "56-58 (the Martial Arts Tea Ceremony arc; Satsuki and the monkey dropped — ch 58's closing pages air first-time at ep 130)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "'Satsuki and the monkey dropped' names no chapter, so 56 and 57 stay whole; 58 is partial because its closing pages air at ep 130. The stored position sits far behind the running order (episode note: reorder regime)."
+  }
+ ]
+}

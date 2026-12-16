@@ -1,0 +1,34 @@
+{
+  "series_id": "elfen-lied",
+  "title": "Elfen Lied",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 13,
+      "episode_title": "No Return: Erleuchtung",
+      "episode_type": "mixed",
+      "sentence": "64, 67, 69, 71 (loose, non-contiguous beats of the Mariko confrontation) + grafts: 72, 84, 98, 99",
+      "wait": "uncountable_entry",
+      "why": "71 (loose, non-contiguous beats of the Mariko confrontation) + grafts: 72 (no chapter span)",
+      "writer": "manual",
+      "start": 64,
+      "end": 71,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "64-71",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Anime-original ending loosely re-staging vol-7 Mariko-arc beats; director Kanbe condensed the story knowing no continuation was planned. Manga continues to ch 107(+bonus) with a different back half."
+        },
+        {
+          "kind": "graft",
+          "chapters": "72, 84, 98-99",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Isolated elements pulled forward from much later manga chapters (Anna; Broken Angel; The Ocean to the Past; Memories That Can't Be Killed) per the fandom finale page's counterpart list — not positional adaptation."
+        }
+      ],
+      "before": [],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

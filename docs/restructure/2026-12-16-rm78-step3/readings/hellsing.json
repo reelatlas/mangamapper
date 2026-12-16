@@ -1,0 +1,141 @@
+{
+ "series_id": "hellsing",
+ "lists": [
+  {
+   "episode": 5,
+   "sentence": "7 (first half; concludes in ep 6)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 7,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "first half; concludes in ep 6",
+     "read_from": "7 (first half; concludes in ep 6)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 6,
+   "sentence": "8-10 (+ tail of 7)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 8,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "8-10"
+    },
+    {
+     "chapter": 9,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "8-10"
+    },
+    {
+     "chapter": 10,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "8-10"
+    },
+    {
+     "chapter": 7,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail of 7",
+     "read_from": "tail of 7"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "7 is outside stored START 8 to END 10; ep 5 has its first half."
+  },
+  {
+   "episode": 7,
+   "sentence": "11-12 (both partial)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 11,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "11-12"
+    },
+    {
+     "chapter": 12,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "11-12"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Notes say the anime-original duel recycles ch 5-6 beats from ep 3; the sentence names no 5-6, so no rows for them."
+  },
+  {
+   "episode": 10,
+   "sentence": "2 (Order 02 relocated: the succession flashback inside anime-original surgery framing)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 2,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "relocated: the succession flashback",
+     "read_from": "2 (Order 02 relocated"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Notes also say a prologue of Order 19 is transplanted; the sentence does not name 19, so no row."
+  }
+ ]
+}

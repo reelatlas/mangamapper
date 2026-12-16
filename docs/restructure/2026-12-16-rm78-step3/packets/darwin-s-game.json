@@ -1,0 +1,29 @@
+{
+  "series_id": "darwin-s-game",
+  "title": "Darwin's Game",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 11,
+      "episode_title": "Sunset Ravens",
+      "episode_type": "canon",
+      "sentence": "29-30 in full; 31 partial (the chapter's opening ~18 pp: the 'case D' report frame, the Sunset Ravens D-Game-ban notice, the Shibuya flag-planting suppression, the member profiles, Kotori's reaction and the Danjou Boxing Club follow-up). Remainder of 31 (the analyst's assassination, Suzune/Amagasa) not animated.",
+      "wait": "uncountable_entry",
+      "why": "29-30 in full (no chapter span)",
+      "writer": "manual",
+      "start": 29,
+      "end": 31,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "29-31",
+          "note": "Close but compressed adaptation with anime-original inserts: Kaname's Darwin's-Game speech is extended, more of the Inukai/Keiichi fight is shown, Shuka arrives during the Kaname-Ryuuji confrontation with Wang, the ch-31 flag-suppression sequence is expanded to include every member (all in black, raven-themed), and two short anime-original scenes close the episode (Kaname & Shuka; the Ravens discussing the clan). The source still carries the episode's whole plot, so the standing stays canon under T27/T28 — the inserts are not a story-carrying original share. [batch 20 wave 6 (2026-08-28; verified R24, Sean ruled)]"
+        }
+      ],
+      "before": [],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

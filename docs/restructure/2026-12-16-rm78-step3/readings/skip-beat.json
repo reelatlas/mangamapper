@@ -1,0 +1,268 @@
+{
+ "series_id": "skip-beat",
+ "lists": [
+  {
+   "episode": 2,
+   "sentence": "2-3 + opening of 4 (daikon reveal cliffhanger)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 2,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "2-3"
+    },
+    {
+     "chapter": 3,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "2-3"
+    },
+    {
+     "chapter": 4,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "daikon reveal cliffhanger",
+     "read_from": "opening of 4"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 4 lies past the stored END 3; ep 3 has \"4-5\" bare, so no split is read."
+  },
+  {
+   "episode": 3,
+   "sentence": "4-5",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 4,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "4-5"
+    },
+    {
+     "chapter": 5,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "4-5"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 2 takes only the \"opening of 4\", a scrap; ch 4 stays whole."
+  },
+  {
+   "episode": 10,
+   "sentence": "19 + opening of 20 (Bo gig + Sho guest reveal)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 19,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "19"
+    },
+    {
+     "chapter": 20,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "Bo gig + Sho guest reveal",
+     "read_from": "opening of 20"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 20 lies past the stored END 19. Ep 11 has \"20-24 (compressed)\" with ch 20 bare."
+  },
+  {
+   "episode": 11,
+   "sentence": "20-24 (compressed)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 20,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "compressed",
+     "read_from": "20-24 (compressed)"
+    },
+    {
+     "chapter": 21,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "compressed",
+     "read_from": "20-24 (compressed)"
+    },
+    {
+     "chapter": 22,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "compressed",
+     "read_from": "20-24 (compressed)"
+    },
+    {
+     "chapter": 23,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "compressed",
+     "read_from": "20-24 (compressed)"
+    },
+    {
+     "chapter": 24,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "compressed",
+     "read_from": "20-24 (compressed)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 10 takes only the opening of 20, a scrap."
+  },
+  {
+   "episode": 20,
+   "sentence": "51-54 (Ren/Lory thread of 51 only; chs 46-50 skipped)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 51,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "Ren/Lory thread of 51 only",
+     "read_from": "51-54 (Ren/Lory thread of 51 only"
+    },
+    {
+     "chapter": 52,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "51-54"
+    },
+    {
+     "chapter": 53,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "51-54"
+    },
+    {
+     "chapter": 54,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "51-54"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 46,
+     "why": "skipped (\"chs 46-50 skipped\")"
+    },
+    {
+     "chapter": 47,
+     "why": "skipped (\"chs 46-50 skipped\")"
+    },
+    {
+     "chapter": 48,
+     "why": "skipped (\"chs 46-50 skipped\")"
+    },
+    {
+     "chapter": 49,
+     "why": "skipped (\"chs 46-50 skipped\")"
+    },
+    {
+     "chapter": 50,
+     "why": "skipped (\"chs 46-50 skipped\")"
+    }
+   ],
+   "question": null,
+   "remark": null
+  }
+ ]
+}

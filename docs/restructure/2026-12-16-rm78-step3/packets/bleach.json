@@ -1,0 +1,2535 @@
+{
+  "series_id": "bleach",
+  "title": "Bleach",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 32,
+      "episode_title": "Stars and the Stray",
+      "episode_type": "mixed",
+      "sentence": "98 (p.3-end)",
+      "wait": "worded_entry",
+      "why": "98 (p.3-end)",
+      "writer": "manual",
+      "start": 98,
+      "end": 98,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "98",
+          "note": "The non-source share is anime-original EXPANSION of the same flashback, roughly a third of the running time in four invented sequences: the candy-sharing scene in the children's hut with Rukia lecturing the older boy; the marketplace rickshaw scene where a passing Shinigami gives the starving Rukia onigiri; the river fishing / flower scene at sunset; and the academy classroom scenes where Renji raises his hand and Rukia later encourages him. Ch 98 narrates these ideas in Renji's monologue but shows none of these scenes. That original share is what keeps the row MIXED rather than canon-with-divergence (T28: mixed needs a story-carrying original share; the faithfulness clause covers only a SMALL studio-made beat). [batch 20 wave 16 (2026-09-04; T28 sliver clause; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "98 (p.3-end)",
+          "note": "weight: SIGNIFICANT — ch 98 is split exactly once and ep 32 carries the whole of it from p.3 on (the entire Renji/Rukia flashback and the closing plea); ep 31 carries only p.1-3 (Renji's defeat and scream). NEW material, not a duplicate: nothing of p.3-end is shown in any other episode (ch 98's own page lists eps 31 and 32 only). The material is not adapted 'properly later' — this IS the proper adaptation, and it is the episode's spine, so the row takes the anchor (98, vol 11). [batch 20 wave 16 (2026-09-04; T28 sliver clause; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 70
+        },
+        {
+          "episode": 27,
+          "episode_type": "mixed",
+          "sentence": null,
+          "start": null,
+          "end": 89
+        }
+      ],
+      "after": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 117
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 152
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 110,
+      "episode_title": "Reopening of the Substitute Business! The Terrifying Transfer Student",
+      "episode_type": "canon",
+      "sentence": "183-186",
+      "wait": "shared_chapter",
+      "why": "186, also ep 111",
+      "writer": "manual",
+      "start": 183,
+      "end": 186,
+      "notes": [],
+      "before": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 167
+        },
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 183
+        }
+      ],
+      "after": [
+        {
+          "episode": 111,
+          "episode_type": "mixed",
+          "sentence": "186 (p.4-21), 187",
+          "start": 186,
+          "end": 187
+        },
+        {
+          "episode": 112,
+          "episode_type": "canon",
+          "sentence": "188-189, 190 (p.1-5)",
+          "start": 188,
+          "end": 189
+        }
+      ],
+      "partners": [
+        {
+          "episode": 111,
+          "episode_type": "mixed",
+          "sentence": "186 (p.4-21), 187",
+          "start": 186,
+          "end": 187,
+          "common": [
+            186
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 111,
+      "episode_title": "Shock! The Father's True Identity",
+      "episode_type": "mixed",
+      "sentence": "186 (p.4-21), 187",
+      "wait": "worded_entry",
+      "why": "186 (p.4-21)",
+      "writer": "manual",
+      "start": 186,
+      "end": 187,
+      "notes": [],
+      "before": [
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 183
+        },
+        {
+          "episode": 110,
+          "episode_type": "canon",
+          "sentence": "183-186",
+          "start": 183,
+          "end": 186
+        }
+      ],
+      "after": [
+        {
+          "episode": 112,
+          "episode_type": "canon",
+          "sentence": "188-189, 190 (p.1-5)",
+          "start": 188,
+          "end": 189
+        },
+        {
+          "episode": 113,
+          "episode_type": "canon",
+          "sentence": "190 (p.7-19), 191, 192 (p.1-17)",
+          "start": 190,
+          "end": 192
+        }
+      ],
+      "partners": [
+        {
+          "episode": 110,
+          "episode_type": "canon",
+          "sentence": "183-186",
+          "start": 183,
+          "end": 186,
+          "common": [
+            186
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 112,
+      "episode_title": "The Commencement of War, Visoreds and the Arrancars",
+      "episode_type": "canon",
+      "sentence": "188-189, 190 (p.1-5)",
+      "wait": "worded_entry",
+      "why": "190 (p.1-5)",
+      "writer": "manual",
+      "start": 188,
+      "end": 189,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "190 (p.1-5)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 190 is ep 113's; END stays 189. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 110,
+          "episode_type": "canon",
+          "sentence": "183-186",
+          "start": 183,
+          "end": 186
+        },
+        {
+          "episode": 111,
+          "episode_type": "mixed",
+          "sentence": "186 (p.4-21), 187",
+          "start": 186,
+          "end": 187
+        }
+      ],
+      "after": [
+        {
+          "episode": 113,
+          "episode_type": "canon",
+          "sentence": "190 (p.7-19), 191, 192 (p.1-17)",
+          "start": 190,
+          "end": 192
+        },
+        {
+          "episode": 114,
+          "episode_type": "canon",
+          "sentence": "192 (p.18-19), 193-195",
+          "start": 193,
+          "end": 195
+        }
+      ],
+      "partners": [
+        {
+          "episode": 113,
+          "episode_type": "canon",
+          "sentence": "190 (p.7-19), 191, 192 (p.1-17)",
+          "start": 190,
+          "end": 192,
+          "common": [
+            190
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 113,
+      "episode_title": "Prelude to the Apocalypse, The Arrancar's Offensive",
+      "episode_type": "canon",
+      "sentence": "190 (p.7-19), 191, 192 (p.1-17)",
+      "wait": "worded_entry",
+      "why": "190 (p.7-19)",
+      "writer": "manual",
+      "start": 190,
+      "end": 192,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "190",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): fandom page fields skip ch 190 p.6 entirely (ep 112 takes p.1-5, ep 113 takes p.7-19) — likely a spread counted once"
+        }
+      ],
+      "before": [
+        {
+          "episode": 111,
+          "episode_type": "mixed",
+          "sentence": "186 (p.4-21), 187",
+          "start": 186,
+          "end": 187
+        },
+        {
+          "episode": 112,
+          "episode_type": "canon",
+          "sentence": "188-189, 190 (p.1-5)",
+          "start": 188,
+          "end": 189
+        }
+      ],
+      "after": [
+        {
+          "episode": 114,
+          "episode_type": "canon",
+          "sentence": "192 (p.18-19), 193-195",
+          "start": 193,
+          "end": 195
+        },
+        {
+          "episode": 115,
+          "episode_type": "canon",
+          "sentence": "196-197",
+          "start": 196,
+          "end": 197
+        }
+      ],
+      "partners": [
+        {
+          "episode": 112,
+          "episode_type": "canon",
+          "sentence": "188-189, 190 (p.1-5)",
+          "start": 188,
+          "end": 189,
+          "common": [
+            190
+          ]
+        },
+        {
+          "episode": 114,
+          "episode_type": "canon",
+          "sentence": "192 (p.18-19), 193-195",
+          "start": 193,
+          "end": 195,
+          "common": [
+            192
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 114,
+      "episode_title": "Reunion, Ichigo and Rukia and Soul Reapers",
+      "episode_type": "canon",
+      "sentence": "192 (p.18-19), 193-195",
+      "wait": "worded_entry",
+      "why": "192 (p.18-19)",
+      "writer": "manual",
+      "start": 193,
+      "end": 195,
+      "notes": [],
+      "before": [
+        {
+          "episode": 112,
+          "episode_type": "canon",
+          "sentence": "188-189, 190 (p.1-5)",
+          "start": 188,
+          "end": 189
+        },
+        {
+          "episode": 113,
+          "episode_type": "canon",
+          "sentence": "190 (p.7-19), 191, 192 (p.1-17)",
+          "start": 190,
+          "end": 192
+        }
+      ],
+      "after": [
+        {
+          "episode": 115,
+          "episode_type": "canon",
+          "sentence": "196-197",
+          "start": 196,
+          "end": 197
+        },
+        {
+          "episode": 116,
+          "episode_type": "mixed",
+          "sentence": "198-199, 200 (p.1-6)",
+          "start": 198,
+          "end": 200
+        }
+      ],
+      "partners": [
+        {
+          "episode": 113,
+          "episode_type": "canon",
+          "sentence": "190 (p.7-19), 191, 192 (p.1-17)",
+          "start": 190,
+          "end": 192,
+          "common": [
+            192
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 116,
+      "episode_title": "The Evil Eye, Aizen Returns",
+      "episode_type": "mixed",
+      "sentence": "198-199, 200 (p.1-6)",
+      "wait": "worded_entry",
+      "why": "200 (p.1-6)",
+      "writer": "manual",
+      "start": 198,
+      "end": 200,
+      "notes": [],
+      "before": [
+        {
+          "episode": 114,
+          "episode_type": "canon",
+          "sentence": "192 (p.18-19), 193-195",
+          "start": 193,
+          "end": 195
+        },
+        {
+          "episode": 115,
+          "episode_type": "canon",
+          "sentence": "196-197",
+          "start": 196,
+          "end": 197
+        }
+      ],
+      "after": [
+        {
+          "episode": 117,
+          "episode_type": "canon",
+          "sentence": "200 (p.7-19), 201-202",
+          "start": 200,
+          "end": 202
+        },
+        {
+          "episode": 118,
+          "episode_type": "canon",
+          "sentence": "203-205",
+          "start": 203,
+          "end": 205
+        }
+      ],
+      "partners": [
+        {
+          "episode": 117,
+          "episode_type": "canon",
+          "sentence": "200 (p.7-19), 201-202",
+          "start": 200,
+          "end": 202,
+          "common": [
+            200
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 117,
+      "episode_title": "Rukia's Battle Commences! The Freezing White Blade",
+      "episode_type": "canon",
+      "sentence": "200 (p.7-19), 201-202",
+      "wait": "worded_entry",
+      "why": "200 (p.7-19)",
+      "writer": "manual",
+      "start": 200,
+      "end": 202,
+      "notes": [],
+      "before": [
+        {
+          "episode": 115,
+          "episode_type": "canon",
+          "sentence": "196-197",
+          "start": 196,
+          "end": 197
+        },
+        {
+          "episode": 116,
+          "episode_type": "mixed",
+          "sentence": "198-199, 200 (p.1-6)",
+          "start": 198,
+          "end": 200
+        }
+      ],
+      "after": [
+        {
+          "episode": 118,
+          "episode_type": "canon",
+          "sentence": "203-205",
+          "start": 203,
+          "end": 205
+        },
+        {
+          "episode": 119,
+          "episode_type": "mixed",
+          "sentence": "206 (p.1-16)",
+          "start": 206,
+          "end": 206
+        }
+      ],
+      "partners": [
+        {
+          "episode": 116,
+          "episode_type": "mixed",
+          "sentence": "198-199, 200 (p.1-6)",
+          "start": 198,
+          "end": 200,
+          "common": [
+            200
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 119,
+      "episode_title": "Zaraki Division's Secret Story! The Lucky Men",
+      "episode_type": "mixed",
+      "sentence": "206 (p.1-16)",
+      "wait": "worded_entry",
+      "why": "206 (p.1-16)",
+      "writer": "manual",
+      "start": 206,
+      "end": 206,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "206-209",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): 206 stretched with padding"
+        }
+      ],
+      "before": [
+        {
+          "episode": 117,
+          "episode_type": "canon",
+          "sentence": "200 (p.7-19), 201-202",
+          "start": 200,
+          "end": 202
+        },
+        {
+          "episode": 118,
+          "episode_type": "canon",
+          "sentence": "203-205",
+          "start": 203,
+          "end": 205
+        }
+      ],
+      "after": [
+        {
+          "episode": 120,
+          "episode_type": "mixed",
+          "sentence": "206 (p.17-19), 207-209",
+          "start": 207,
+          "end": 209
+        },
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "210-212, 213 (p.1-9)",
+          "start": 210,
+          "end": 213
+        }
+      ],
+      "partners": [
+        {
+          "episode": 120,
+          "episode_type": "mixed",
+          "sentence": "206 (p.17-19), 207-209",
+          "start": 207,
+          "end": 209,
+          "common": [
+            206
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 120,
+      "episode_title": "Hitsugaya Scatters! The Broken Hyōrinmaru",
+      "episode_type": "mixed",
+      "sentence": "206 (p.17-19), 207-209",
+      "wait": "worded_entry",
+      "why": "206 (p.17-19)",
+      "writer": "manual",
+      "start": 207,
+      "end": 209,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "206-209",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): 206 stretched with padding"
+        }
+      ],
+      "before": [
+        {
+          "episode": 118,
+          "episode_type": "canon",
+          "sentence": "203-205",
+          "start": 203,
+          "end": 205
+        },
+        {
+          "episode": 119,
+          "episode_type": "mixed",
+          "sentence": "206 (p.1-16)",
+          "start": 206,
+          "end": 206
+        }
+      ],
+      "after": [
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "210-212, 213 (p.1-9)",
+          "start": 210,
+          "end": 213
+        },
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "213 (p.10-end), 214-215, 216 (p.1-4)",
+          "start": 213,
+          "end": 215
+        }
+      ],
+      "partners": [
+        {
+          "episode": 119,
+          "episode_type": "mixed",
+          "sentence": "206 (p.1-16)",
+          "start": 206,
+          "end": 206,
+          "common": [
+            206
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 121,
+      "episode_title": "Clash! The Protector vs. The Bearer",
+      "episode_type": "canon",
+      "sentence": "210-212, 213 (p.1-9)",
+      "wait": "worded_entry",
+      "why": "213 (p.1-9)",
+      "writer": "manual",
+      "start": 210,
+      "end": 213,
+      "notes": [],
+      "before": [
+        {
+          "episode": 119,
+          "episode_type": "mixed",
+          "sentence": "206 (p.1-16)",
+          "start": 206,
+          "end": 206
+        },
+        {
+          "episode": 120,
+          "episode_type": "mixed",
+          "sentence": "206 (p.17-19), 207-209",
+          "start": 207,
+          "end": 209
+        }
+      ],
+      "after": [
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "213 (p.10-end), 214-215, 216 (p.1-4)",
+          "start": 213,
+          "end": 215
+        },
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "216 (p.5-19), 217-218",
+          "start": 216,
+          "end": 218
+        }
+      ],
+      "partners": [
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "213 (p.10-end), 214-215, 216 (p.1-4)",
+          "start": 213,
+          "end": 215,
+          "common": [
+            213
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 122,
+      "episode_title": "Visored! The Power of the Awakened",
+      "episode_type": "canon",
+      "sentence": "213 (p.10-end), 214-215, 216 (p.1-4)",
+      "wait": "worded_entry",
+      "why": "213 (p.10-end)",
+      "writer": "manual",
+      "start": 213,
+      "end": 215,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "216 (p.1-4)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 216 is ep 123's; END stays 215. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 120,
+          "episode_type": "mixed",
+          "sentence": "206 (p.17-19), 207-209",
+          "start": 207,
+          "end": 209
+        },
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "210-212, 213 (p.1-9)",
+          "start": 210,
+          "end": 213
+        }
+      ],
+      "after": [
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "216 (p.5-19), 217-218",
+          "start": 216,
+          "end": 218
+        },
+        {
+          "episode": 124,
+          "episode_type": "mixed",
+          "sentence": "219-220, 221 (p.3 sliver)",
+          "start": 219,
+          "end": 220
+        }
+      ],
+      "partners": [
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "210-212, 213 (p.1-9)",
+          "start": 210,
+          "end": 213,
+          "common": [
+            213
+          ]
+        },
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "216 (p.5-19), 217-218",
+          "start": 216,
+          "end": 218,
+          "common": [
+            216
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 123,
+      "episode_title": "Ichigo, Complete Hollowification!?",
+      "episode_type": "canon",
+      "sentence": "216 (p.5-19), 217-218",
+      "wait": "worded_entry",
+      "why": "216 (p.5-19)",
+      "writer": "manual",
+      "start": 216,
+      "end": 218,
+      "notes": [],
+      "before": [
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "210-212, 213 (p.1-9)",
+          "start": 210,
+          "end": 213
+        },
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "213 (p.10-end), 214-215, 216 (p.1-4)",
+          "start": 213,
+          "end": 215
+        }
+      ],
+      "after": [
+        {
+          "episode": 124,
+          "episode_type": "mixed",
+          "sentence": "219-220, 221 (p.3 sliver)",
+          "start": 219,
+          "end": 220
+        },
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "221 (p.4-19), 222-223",
+          "start": 221,
+          "end": 223
+        }
+      ],
+      "partners": [
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "213 (p.10-end), 214-215, 216 (p.1-4)",
+          "start": 213,
+          "end": 215,
+          "common": [
+            216
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 124,
+      "episode_title": "Collision! Black Bankai and the White Bankai",
+      "episode_type": "mixed",
+      "sentence": "219-220, 221 (p.3 sliver)",
+      "wait": "worded_entry",
+      "why": "221 (p.3 sliver)",
+      "writer": "manual",
+      "start": 219,
+      "end": 220,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "221",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): only p.3 of ch 221 appears (single-page sliver/flash-forward); the chapter proper is adapted in ep 125 — END held at 220"
+        }
+      ],
+      "before": [
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "213 (p.10-end), 214-215, 216 (p.1-4)",
+          "start": 213,
+          "end": 215
+        },
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "216 (p.5-19), 217-218",
+          "start": 216,
+          "end": 218
+        }
+      ],
+      "after": [
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "221 (p.4-19), 222-223",
+          "start": 221,
+          "end": 223
+        },
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "224-226",
+          "start": 224,
+          "end": 226
+        }
+      ],
+      "partners": [
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "221 (p.4-19), 222-223",
+          "start": 221,
+          "end": 223,
+          "common": [
+            221
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 125,
+      "episode_title": "Urgent Report! Aizen's Terrifying Plan!",
+      "episode_type": "canon",
+      "sentence": "221 (p.4-19), 222-223",
+      "wait": "worded_entry",
+      "why": "221 (p.4-19)",
+      "writer": "manual",
+      "start": 221,
+      "end": 223,
+      "notes": [],
+      "before": [
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "216 (p.5-19), 217-218",
+          "start": 216,
+          "end": 218
+        },
+        {
+          "episode": 124,
+          "episode_type": "mixed",
+          "sentence": "219-220, 221 (p.3 sliver)",
+          "start": 219,
+          "end": 220
+        }
+      ],
+      "after": [
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "224-226",
+          "start": 224,
+          "end": 226
+        },
+        {
+          "episode": 127,
+          "episode_type": "canon",
+          "sentence": "227-229",
+          "start": 227,
+          "end": 229
+        }
+      ],
+      "partners": [
+        {
+          "episode": 124,
+          "episode_type": "mixed",
+          "sentence": "219-220, 221 (p.3 sliver)",
+          "start": 219,
+          "end": 220,
+          "common": [
+            221
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 138,
+      "episode_title": "Hueco Mundo moves again! Hitsugaya vs. Yammy",
+      "episode_type": "canon",
+      "sentence": "229-230, 231 (p.1-10, 19)",
+      "wait": "worded_entry",
+      "why": "231 (p.1-10, 19)",
+      "writer": "manual",
+      "start": 229,
+      "end": 231,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "229",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): straddles the 128-137 filler; ep 138 reopens with it"
+        }
+      ],
+      "before": [
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "224-226",
+          "start": 224,
+          "end": 226
+        },
+        {
+          "episode": 127,
+          "episode_type": "canon",
+          "sentence": "227-229",
+          "start": 227,
+          "end": 229
+        }
+      ],
+      "after": [
+        {
+          "episode": 143,
+          "episode_type": "mixed",
+          "sentence": "240-241",
+          "start": 240,
+          "end": 241
+        },
+        {
+          "episode": 146,
+          "episode_type": "mixed",
+          "sentence": "246, 247 (p.1-15)",
+          "start": 246,
+          "end": 247
+        }
+      ],
+      "partners": [
+        {
+          "episode": 127,
+          "episode_type": "canon",
+          "sentence": "227-229",
+          "start": 227,
+          "end": 229,
+          "common": [
+            229
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 146,
+      "episode_title": "The Name's Nel! The Appearance of a Strange Arrancar",
+      "episode_type": "mixed",
+      "sentence": "246, 247 (p.1-15)",
+      "wait": "worded_entry",
+      "why": "247 (p.1-15)",
+      "writer": "manual",
+      "start": 246,
+      "end": 247,
+      "notes": [],
+      "before": [
+        {
+          "episode": 138,
+          "episode_type": "canon",
+          "sentence": "229-230, 231 (p.1-10, 19)",
+          "start": 229,
+          "end": 231
+        },
+        {
+          "episode": 143,
+          "episode_type": "mixed",
+          "sentence": "240-241",
+          "start": 240,
+          "end": 241
+        }
+      ],
+      "after": [
+        {
+          "episode": 149,
+          "episode_type": "mixed",
+          "sentence": "247 (p.16-end)",
+          "start": 247,
+          "end": 247
+        },
+        {
+          "episode": 151,
+          "episode_type": "canon",
+          "sentence": "250-251",
+          "start": 250,
+          "end": 251
+        }
+      ],
+      "partners": [
+        {
+          "episode": 149,
+          "episode_type": "mixed",
+          "sentence": "247 (p.16-end)",
+          "start": 247,
+          "end": 247,
+          "common": [
+            247
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 149,
+      "episode_title": "Through the Crumbling Forest, a Million Menos",
+      "episode_type": "mixed",
+      "sentence": "247 (p.16-end)",
+      "wait": "worded_entry",
+      "why": "247 (p.16-end)",
+      "writer": "manual",
+      "start": 247,
+      "end": 247,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "between 247 and 248",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): anime-original Forest of Menos/Ashido arc; 149 mixed"
+        },
+        {
+          "kind": "partial",
+          "chapters": "247",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Ep 149 is the mixed tail of the graft: mostly anime-original, but its closing minutes adapt ch 247 p.16-end (Ashido farewell / forest escape), closing the chapter the graft interrupted."
+        }
+      ],
+      "before": [
+        {
+          "episode": 143,
+          "episode_type": "mixed",
+          "sentence": "240-241",
+          "start": 240,
+          "end": 241
+        },
+        {
+          "episode": 146,
+          "episode_type": "mixed",
+          "sentence": "246, 247 (p.1-15)",
+          "start": 246,
+          "end": 247
+        }
+      ],
+      "after": [
+        {
+          "episode": 151,
+          "episode_type": "canon",
+          "sentence": "250-251",
+          "start": 250,
+          "end": 251
+        },
+        {
+          "episode": 152,
+          "episode_type": "canon",
+          "sentence": "252-253, 254 (p.1-9)",
+          "start": 252,
+          "end": 254
+        }
+      ],
+      "partners": [
+        {
+          "episode": 146,
+          "episode_type": "mixed",
+          "sentence": "246, 247 (p.1-15)",
+          "start": 246,
+          "end": 247,
+          "common": [
+            247
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 152,
+      "episode_title": "Ichigo Strikes Back! This Is My Bankai",
+      "episode_type": "canon",
+      "sentence": "252-253, 254 (p.1-9)",
+      "wait": "worded_entry",
+      "why": "254 (p.1-9)",
+      "writer": "manual",
+      "start": 252,
+      "end": 254,
+      "notes": [],
+      "before": [
+        {
+          "episode": 149,
+          "episode_type": "mixed",
+          "sentence": "247 (p.16-end)",
+          "start": 247,
+          "end": 247
+        },
+        {
+          "episode": 151,
+          "episode_type": "canon",
+          "sentence": "250-251",
+          "start": 250,
+          "end": 251
+        }
+      ],
+      "after": [
+        {
+          "episode": 153,
+          "episode_type": "canon",
+          "sentence": "254 (p.10-19), 255, 256 (p.1-4), 262 (p.15-19), 263 (p.1-2)",
+          "start": 254,
+          "end": 262
+        },
+        {
+          "episode": 154,
+          "episode_type": "canon",
+          "sentence": "263 (p.11-19), 264",
+          "start": 263,
+          "end": 264
+        }
+      ],
+      "partners": [
+        {
+          "episode": 153,
+          "episode_type": "canon",
+          "sentence": "254 (p.10-19), 255, 256 (p.1-4), 262 (p.15-19), 263 (p.1-2)",
+          "start": 254,
+          "end": 262,
+          "common": [
+            254
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 153,
+      "episode_title": "The Devilish Research! Szayel Aporro's Plan",
+      "episode_type": "canon",
+      "sentence": "254 (p.10-19), 255, 256 (p.1-4), 262 (p.15-19), 263 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "254 (p.10-19)",
+      "writer": "manual",
+      "start": 254,
+      "end": 262,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "263 (p.1-2)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 263 is ep 154's; END stays 262. [A47 migrated 2026-09-02]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "262-263",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ep 153 closes on 262 p.15-19 + 263 p.1-2 (Rukia on the bridge; Aaroniero unmasks as Kaien) ahead of those chapters' bodies; ep 159 returns for 262 p.1-14 (Chad's defeat) and 263 p.3-10, and ep 154 takes 263 p.11-19. END for 153 held at 262 (AFG's last chapter for the row; the 263 tail is a 2-page end-sliver, the ep-124 precedent)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 151,
+          "episode_type": "canon",
+          "sentence": "250-251",
+          "start": 250,
+          "end": 251
+        },
+        {
+          "episode": 152,
+          "episode_type": "canon",
+          "sentence": "252-253, 254 (p.1-9)",
+          "start": 252,
+          "end": 254
+        }
+      ],
+      "after": [
+        {
+          "episode": 154,
+          "episode_type": "canon",
+          "sentence": "263 (p.11-19), 264",
+          "start": 263,
+          "end": 264
+        },
+        {
+          "episode": 155,
+          "episode_type": "canon",
+          "sentence": "265 (p.16-20), 266, 267",
+          "start": 266,
+          "end": 267
+        }
+      ],
+      "partners": [
+        {
+          "episode": 152,
+          "episode_type": "canon",
+          "sentence": "252-253, 254 (p.1-9)",
+          "start": 252,
+          "end": 254,
+          "common": [
+            254
+          ]
+        },
+        {
+          "episode": 154,
+          "episode_type": "canon",
+          "sentence": "263 (p.11-19), 264",
+          "start": 263,
+          "end": 264,
+          "common": [
+            263
+          ]
+        },
+        {
+          "episode": 156,
+          "episode_type": "mixed",
+          "sentence": "256 (p.5-19), 257",
+          "start": 256,
+          "end": 257,
+          "common": [
+            256
+          ]
+        },
+        {
+          "episode": 159,
+          "episode_type": "canon",
+          "sentence": "262 (p.1-14), 263 (p.3-10), 264 (p.19-21), 265 (p.1-10), 267 (p.9-15)",
+          "start": 262,
+          "end": 267,
+          "common": [
+            262,
+            263
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 154,
+      "episode_title": "Rukia and Kaien, the Sorrowful Reunion",
+      "episode_type": "canon",
+      "sentence": "263 (p.11-19), 264",
+      "wait": "worded_entry",
+      "why": "263 (p.11-19)",
+      "writer": "manual",
+      "start": 263,
+      "end": 264,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "264",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ch 264 is split across the reorder: ep 154 carries the chapter (its field states 264 unqualified) and ep 159 states 264 p.19-21 — either a p.1-18 / p.19-21 split or a short re-show in 159; END is 264 for ep 154 either way"
+        }
+      ],
+      "before": [
+        {
+          "episode": 152,
+          "episode_type": "canon",
+          "sentence": "252-253, 254 (p.1-9)",
+          "start": 252,
+          "end": 254
+        },
+        {
+          "episode": 153,
+          "episode_type": "canon",
+          "sentence": "254 (p.10-19), 255, 256 (p.1-4), 262 (p.15-19), 263 (p.1-2)",
+          "start": 254,
+          "end": 262
+        }
+      ],
+      "after": [
+        {
+          "episode": 155,
+          "episode_type": "canon",
+          "sentence": "265 (p.16-20), 266, 267",
+          "start": 266,
+          "end": 267
+        },
+        {
+          "episode": 156,
+          "episode_type": "mixed",
+          "sentence": "256 (p.5-19), 257",
+          "start": 256,
+          "end": 257
+        }
+      ],
+      "partners": [
+        {
+          "episode": 153,
+          "episode_type": "canon",
+          "sentence": "254 (p.10-19), 255, 256 (p.1-4), 262 (p.15-19), 263 (p.1-2)",
+          "start": 254,
+          "end": 262,
+          "common": [
+            263
+          ]
+        },
+        {
+          "episode": 159,
+          "episode_type": "canon",
+          "sentence": "262 (p.1-14), 263 (p.3-10), 264 (p.19-21), 265 (p.1-10), 267 (p.9-15)",
+          "start": 262,
+          "end": 267,
+          "common": [
+            263,
+            264
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 155,
+      "episode_title": "Rukia Retaliates! Release the Desperate Kidō",
+      "episode_type": "canon",
+      "sentence": "265 (p.16-20), 266, 267",
+      "wait": "worded_entry",
+      "why": "265 (p.16-20)",
+      "writer": "manual",
+      "start": 266,
+      "end": 267,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "267",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ch 267 'Legions of the Reglets' is split in episode order but across the reorder: ep 155 carries roughly p.1-8 (by complement — its field states 267 unqualified), ep 159 p.9-15, ep 160 p.16-19"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "265",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ch 265 'Bang The Bore' is split three ways OUT of order: ep 155 takes p.16-20, ep 159 p.1-10, ep 161 p.11-15 (the relocated Renji/Yylfordt fragment that opens ep 161 and is never its START, A12)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 153,
+          "episode_type": "canon",
+          "sentence": "254 (p.10-19), 255, 256 (p.1-4), 262 (p.15-19), 263 (p.1-2)",
+          "start": 254,
+          "end": 262
+        },
+        {
+          "episode": 154,
+          "episode_type": "canon",
+          "sentence": "263 (p.11-19), 264",
+          "start": 263,
+          "end": 264
+        }
+      ],
+      "after": [
+        {
+          "episode": 156,
+          "episode_type": "mixed",
+          "sentence": "256 (p.5-19), 257",
+          "start": 256,
+          "end": 257
+        },
+        {
+          "episode": 157,
+          "episode_type": "canon",
+          "sentence": "258-259",
+          "start": 258,
+          "end": 259
+        }
+      ],
+      "partners": [
+        {
+          "episode": 159,
+          "episode_type": "canon",
+          "sentence": "262 (p.1-14), 263 (p.3-10), 264 (p.19-21), 265 (p.1-10), 267 (p.9-15)",
+          "start": 262,
+          "end": 267,
+          "common": [
+            265,
+            267
+          ]
+        },
+        {
+          "episode": 160,
+          "episode_type": "mixed",
+          "sentence": "267 (p.16-19), 268, 269 (p.1-7)",
+          "start": 268,
+          "end": 269,
+          "common": [
+            267
+          ]
+        },
+        {
+          "episode": 161,
+          "episode_type": "mixed",
+          "sentence": "265 (p.11-15), 269 (p.8-19), 270 (p.1-16)",
+          "start": 269,
+          "end": 270,
+          "common": [
+            265
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 156,
+      "episode_title": "Ishida & Pesche, the United Attack of Friendship",
+      "episode_type": "mixed",
+      "sentence": "256 (p.5-19), 257",
+      "wait": "worded_entry",
+      "why": "256 (p.5-19)",
+      "writer": "manual",
+      "start": 256,
+      "end": 257,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "256-257, 267-270",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): the three AFL 'mixed' rows: the non-source share is padding and expanded flashback (Pesche/Uryu gag beats; Rukia's academy and first-meeting-with-Kaien flashbacks stretched around the canon Kaien panels; Renji-vs-Yylfordt and Ichigo-vs-Ulquiorra recall montages), not a separate anime-original storyline — animefillerguide types all three plain canon. Anchored on the canon share (A4)"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "256-267",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): the anime un-cross-cuts the manga and regroups the parallel Hueco Mundo fights by combatant: eps 152-155 run the Ichigo/Dordoni and Rukia/Aaroniero threads forward to ch 267, then eps 156-158 go BACK to 256 p.5 for the Uryu/Cirucci and Chad/Gantenbainne threads, and ep 159 rejoins by filling 262 p.1-14, 263 p.3-10, 264 p.19-21, 265 p.1-10 and 267 p.9-15. This is the single END regression in the block (155 -> 267, then 156 -> 257)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 154,
+          "episode_type": "canon",
+          "sentence": "263 (p.11-19), 264",
+          "start": 263,
+          "end": 264
+        },
+        {
+          "episode": 155,
+          "episode_type": "canon",
+          "sentence": "265 (p.16-20), 266, 267",
+          "start": 266,
+          "end": 267
+        }
+      ],
+      "after": [
+        {
+          "episode": 157,
+          "episode_type": "canon",
+          "sentence": "258-259",
+          "start": 258,
+          "end": 259
+        },
+        {
+          "episode": 158,
+          "episode_type": "canon",
+          "sentence": "260-261",
+          "start": 260,
+          "end": 261
+        }
+      ],
+      "partners": [
+        {
+          "episode": 153,
+          "episode_type": "canon",
+          "sentence": "254 (p.10-19), 255, 256 (p.1-4), 262 (p.15-19), 263 (p.1-2)",
+          "start": 254,
+          "end": 262,
+          "common": [
+            256
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 159,
+      "episode_title": "Yasutora Sado Dies! Orihime's Tears",
+      "episode_type": "canon",
+      "sentence": "262 (p.1-14), 263 (p.3-10), 264 (p.19-21), 265 (p.1-10), 267 (p.9-15)",
+      "wait": "worded_entry",
+      "why": "262 (p.1-14)",
+      "writer": "manual",
+      "start": 262,
+      "end": 267,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "267",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ch 267 'Legions of the Reglets' is split in episode order but across the reorder: ep 155 carries roughly p.1-8 (by complement — its field states 267 unqualified), ep 159 p.9-15, ep 160 p.16-19"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "265",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ch 265 'Bang The Bore' is split three ways OUT of order: ep 155 takes p.16-20, ep 159 p.1-10, ep 161 p.11-15 (the relocated Renji/Yylfordt fragment that opens ep 161 and is never its START, A12)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 157,
+          "episode_type": "canon",
+          "sentence": "258-259",
+          "start": 258,
+          "end": 259
+        },
+        {
+          "episode": 158,
+          "episode_type": "canon",
+          "sentence": "260-261",
+          "start": 260,
+          "end": 261
+        }
+      ],
+      "after": [
+        {
+          "episode": 160,
+          "episode_type": "mixed",
+          "sentence": "267 (p.16-19), 268, 269 (p.1-7)",
+          "start": 268,
+          "end": 269
+        },
+        {
+          "episode": 161,
+          "episode_type": "mixed",
+          "sentence": "265 (p.11-15), 269 (p.8-19), 270 (p.1-16)",
+          "start": 269,
+          "end": 270
+        }
+      ],
+      "partners": [
+        {
+          "episode": 160,
+          "episode_type": "mixed",
+          "sentence": "267 (p.16-19), 268, 269 (p.1-7)",
+          "start": 268,
+          "end": 269,
+          "common": [
+            267
+          ]
+        },
+        {
+          "episode": 161,
+          "episode_type": "mixed",
+          "sentence": "265 (p.11-15), 269 (p.8-19), 270 (p.1-16)",
+          "start": 269,
+          "end": 270,
+          "common": [
+            265
+          ]
+        },
+        {
+          "episode": 155,
+          "episode_type": "canon",
+          "sentence": "265 (p.16-20), 266, 267",
+          "start": 266,
+          "end": 267,
+          "common": [
+            265,
+            267
+          ]
+        },
+        {
+          "episode": 154,
+          "episode_type": "canon",
+          "sentence": "263 (p.11-19), 264",
+          "start": 263,
+          "end": 264,
+          "common": [
+            263,
+            264
+          ]
+        },
+        {
+          "episode": 153,
+          "episode_type": "canon",
+          "sentence": "254 (p.10-19), 255, 256 (p.1-4), 262 (p.15-19), 263 (p.1-2)",
+          "start": 254,
+          "end": 262,
+          "common": [
+            262,
+            263
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 160,
+      "episode_title": "Testament, Your Heart is Right Here...",
+      "episode_type": "mixed",
+      "sentence": "267 (p.16-19), 268, 269 (p.1-7)",
+      "wait": "worded_entry",
+      "why": "267 (p.16-19)",
+      "writer": "manual",
+      "start": 268,
+      "end": 269,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "256-257, 267-270",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): the three AFL 'mixed' rows: the non-source share is padding and expanded flashback (Pesche/Uryu gag beats; Rukia's academy and first-meeting-with-Kaien flashbacks stretched around the canon Kaien panels; Renji-vs-Yylfordt and Ichigo-vs-Ulquiorra recall montages), not a separate anime-original storyline — animefillerguide types all three plain canon. Anchored on the canon share (A4)"
+        },
+        {
+          "kind": "partial",
+          "chapters": "267",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ch 267 'Legions of the Reglets' is split in episode order but across the reorder: ep 155 carries roughly p.1-8 (by complement — its field states 267 unqualified), ep 159 p.9-15, ep 160 p.16-19"
+        }
+      ],
+      "before": [
+        {
+          "episode": 158,
+          "episode_type": "canon",
+          "sentence": "260-261",
+          "start": 260,
+          "end": 261
+        },
+        {
+          "episode": 159,
+          "episode_type": "canon",
+          "sentence": "262 (p.1-14), 263 (p.3-10), 264 (p.19-21), 265 (p.1-10), 267 (p.9-15)",
+          "start": 262,
+          "end": 267
+        }
+      ],
+      "after": [
+        {
+          "episode": 161,
+          "episode_type": "mixed",
+          "sentence": "265 (p.11-15), 269 (p.8-19), 270 (p.1-16)",
+          "start": 269,
+          "end": 270
+        },
+        {
+          "episode": 162,
+          "episode_type": "canon",
+          "sentence": "270 (p.17-23), 271, 272 (p.1-15)",
+          "start": 270,
+          "end": 272
+        }
+      ],
+      "partners": [
+        {
+          "episode": 159,
+          "episode_type": "canon",
+          "sentence": "262 (p.1-14), 263 (p.3-10), 264 (p.19-21), 265 (p.1-10), 267 (p.9-15)",
+          "start": 262,
+          "end": 267,
+          "common": [
+            267
+          ]
+        },
+        {
+          "episode": 161,
+          "episode_type": "mixed",
+          "sentence": "265 (p.11-15), 269 (p.8-19), 270 (p.1-16)",
+          "start": 269,
+          "end": 270,
+          "common": [
+            269
+          ]
+        },
+        {
+          "episode": 155,
+          "episode_type": "canon",
+          "sentence": "265 (p.16-20), 266, 267",
+          "start": 266,
+          "end": 267,
+          "common": [
+            267
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 161,
+      "episode_title": "The Cruel Arrancar, Ulquiorra's Provocation",
+      "episode_type": "mixed",
+      "sentence": "265 (p.11-15), 269 (p.8-19), 270 (p.1-16)",
+      "wait": "worded_entry",
+      "why": "265 (p.11-15)",
+      "writer": "manual",
+      "start": 269,
+      "end": 270,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "256-257, 267-270",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): the three AFL 'mixed' rows: the non-source share is padding and expanded flashback (Pesche/Uryu gag beats; Rukia's academy and first-meeting-with-Kaien flashbacks stretched around the canon Kaien panels; Renji-vs-Yylfordt and Ichigo-vs-Ulquiorra recall montages), not a separate anime-original storyline — animefillerguide types all three plain canon. Anchored on the canon share (A4)"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "265",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ch 265 'Bang The Bore' is split three ways OUT of order: ep 155 takes p.16-20, ep 159 p.1-10, ep 161 p.11-15 (the relocated Renji/Yylfordt fragment that opens ep 161 and is never its START, A12)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 159,
+          "episode_type": "canon",
+          "sentence": "262 (p.1-14), 263 (p.3-10), 264 (p.19-21), 265 (p.1-10), 267 (p.9-15)",
+          "start": 262,
+          "end": 267
+        },
+        {
+          "episode": 160,
+          "episode_type": "mixed",
+          "sentence": "267 (p.16-19), 268, 269 (p.1-7)",
+          "start": 268,
+          "end": 269
+        }
+      ],
+      "after": [
+        {
+          "episode": 162,
+          "episode_type": "canon",
+          "sentence": "270 (p.17-23), 271, 272 (p.1-15)",
+          "start": 270,
+          "end": 272
+        },
+        {
+          "episode": 163,
+          "episode_type": "canon",
+          "sentence": "272 (p.16-19), 273-274",
+          "start": 273,
+          "end": 274
+        }
+      ],
+      "partners": [
+        {
+          "episode": 160,
+          "episode_type": "mixed",
+          "sentence": "267 (p.16-19), 268, 269 (p.1-7)",
+          "start": 268,
+          "end": 269,
+          "common": [
+            269
+          ]
+        },
+        {
+          "episode": 162,
+          "episode_type": "canon",
+          "sentence": "270 (p.17-23), 271, 272 (p.1-15)",
+          "start": 270,
+          "end": 272,
+          "common": [
+            270
+          ]
+        },
+        {
+          "episode": 159,
+          "episode_type": "canon",
+          "sentence": "262 (p.1-14), 263 (p.3-10), 264 (p.19-21), 265 (p.1-10), 267 (p.9-15)",
+          "start": 262,
+          "end": 267,
+          "common": [
+            265
+          ]
+        },
+        {
+          "episode": 155,
+          "episode_type": "canon",
+          "sentence": "265 (p.16-20), 266, 267",
+          "start": 266,
+          "end": 267,
+          "common": [
+            265
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 162,
+      "episode_title": "Szayel Aporro Laughs, The Net Trapping Renji is Complete",
+      "episode_type": "canon",
+      "sentence": "270 (p.17-23), 271, 272 (p.1-15)",
+      "wait": "worded_entry",
+      "why": "270 (p.17-23)",
+      "writer": "manual",
+      "start": 270,
+      "end": 272,
+      "notes": [],
+      "before": [
+        {
+          "episode": 160,
+          "episode_type": "mixed",
+          "sentence": "267 (p.16-19), 268, 269 (p.1-7)",
+          "start": 268,
+          "end": 269
+        },
+        {
+          "episode": 161,
+          "episode_type": "mixed",
+          "sentence": "265 (p.11-15), 269 (p.8-19), 270 (p.1-16)",
+          "start": 269,
+          "end": 270
+        }
+      ],
+      "after": [
+        {
+          "episode": 163,
+          "episode_type": "canon",
+          "sentence": "272 (p.16-19), 273-274",
+          "start": 273,
+          "end": 274
+        },
+        {
+          "episode": 164,
+          "episode_type": "canon",
+          "sentence": "275-277, Colorful Bleach omake Part 21",
+          "start": 275,
+          "end": 277
+        }
+      ],
+      "partners": [
+        {
+          "episode": 161,
+          "episode_type": "mixed",
+          "sentence": "265 (p.11-15), 269 (p.8-19), 270 (p.1-16)",
+          "start": 269,
+          "end": 270,
+          "common": [
+            270
+          ]
+        },
+        {
+          "episode": 163,
+          "episode_type": "canon",
+          "sentence": "272 (p.16-19), 273-274",
+          "start": 273,
+          "end": 274,
+          "common": [
+            272
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 163,
+      "episode_title": "Shinigami and Quincy, The Battle with Madness",
+      "episode_type": "canon",
+      "sentence": "272 (p.16-19), 273-274",
+      "wait": "worded_entry",
+      "why": "272 (p.16-19)",
+      "writer": "manual",
+      "start": 273,
+      "end": 274,
+      "notes": [],
+      "before": [
+        {
+          "episode": 161,
+          "episode_type": "mixed",
+          "sentence": "265 (p.11-15), 269 (p.8-19), 270 (p.1-16)",
+          "start": 269,
+          "end": 270
+        },
+        {
+          "episode": 162,
+          "episode_type": "canon",
+          "sentence": "270 (p.17-23), 271, 272 (p.1-15)",
+          "start": 270,
+          "end": 272
+        }
+      ],
+      "after": [
+        {
+          "episode": 164,
+          "episode_type": "canon",
+          "sentence": "275-277, Colorful Bleach omake Part 21",
+          "start": 275,
+          "end": 277
+        },
+        {
+          "episode": 165,
+          "episode_type": "canon",
+          "sentence": "278-280",
+          "start": 278,
+          "end": 280
+        }
+      ],
+      "partners": [
+        {
+          "episode": 162,
+          "episode_type": "canon",
+          "sentence": "270 (p.17-23), 271, 272 (p.1-15)",
+          "start": 270,
+          "end": 272,
+          "common": [
+            272
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 164,
+      "episode_title": "Ishida's Strategy, 20-Second Offense and Defense",
+      "episode_type": "canon",
+      "sentence": "275-277, Colorful Bleach omake Part 21",
+      "wait": "uncountable_entry",
+      "why": "Colorful Bleach omake Part 21 (no chapter span)",
+      "writer": "manual",
+      "start": 275,
+      "end": 277,
+      "notes": [
+        {
+          "kind": "side_story",
+          "chapters": "(Colorful Bleach omake Part 21)",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): Ep 164 also animates 'Tedious Everyday Tales Colorful Bleach' Part 21 — Kubo's V Jump side series (KaraBuri+), not a mainline chapter: labelled, never converted to a mainline number; END stays 277. Parenthesised so no parser reads its '21' as a chapter."
+        }
+      ],
+      "before": [
+        {
+          "episode": 162,
+          "episode_type": "canon",
+          "sentence": "270 (p.17-23), 271, 272 (p.1-15)",
+          "start": 270,
+          "end": 272
+        },
+        {
+          "episode": 163,
+          "episode_type": "canon",
+          "sentence": "272 (p.16-19), 273-274",
+          "start": 273,
+          "end": 274
+        }
+      ],
+      "after": [
+        {
+          "episode": 165,
+          "episode_type": "canon",
+          "sentence": "278-280",
+          "start": 278,
+          "end": 280
+        },
+        {
+          "episode": 166,
+          "episode_type": "canon",
+          "sentence": "281-283",
+          "start": 281,
+          "end": 283
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 167,
+      "episode_title": "The Moment of Conclusion, The End of Grimmjow",
+      "episode_type": "canon",
+      "sentence": "284, 285, 286 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "286 (p.1-8)",
+      "writer": "manual",
+      "start": 284,
+      "end": 286,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "286",
+          "note": "ch 286 'Guillotine You Standing' is split in RUNNING order across the 22-episode Amagai filler arc: ep 167 animates p.1-8 (its field says so verbatim), ep 190 animates p.9-21 after its recap. Each page appears exactly once. Labelled partial rather than rearranged because nothing is out of order — the split is a straddle of the filler block (the ep 127/138 -> ch 229 shape, which the store labels rearranged because ep 138 REOPENS with it) [batch 20 wave 11 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 165,
+          "episode_type": "canon",
+          "sentence": "278-280",
+          "start": 278,
+          "end": 280
+        },
+        {
+          "episode": 166,
+          "episode_type": "canon",
+          "sentence": "281-283",
+          "start": 281,
+          "end": 283
+        }
+      ],
+      "after": [
+        {
+          "episode": 190,
+          "episode_type": "canon",
+          "sentence": "286 (p.9-21), 287",
+          "start": 286,
+          "end": 287
+        },
+        {
+          "episode": 191,
+          "episode_type": "canon",
+          "sentence": "288, 289",
+          "start": 288,
+          "end": 289
+        }
+      ],
+      "partners": [
+        {
+          "episode": 190,
+          "episode_type": "canon",
+          "sentence": "286 (p.9-21), 287",
+          "start": 286,
+          "end": 287,
+          "common": [
+            286
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 190,
+      "episode_title": "Hueco Mundo Chapter Restart!",
+      "episode_type": "canon",
+      "sentence": "286 (p.9-21), 287",
+      "wait": "worded_entry",
+      "why": "286 (p.9-21)",
+      "writer": "manual",
+      "start": 286,
+      "end": 287,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": null,
+          "note": "every row in the block closes with a ~1-minute anime-original gag corner — 'Shinigami Illustrated Picture Book' (190, 191, 192, 194) or 'Arrancar Encyclopedia' (193, 195, 196). They sit on the five AFL-canon rows as well as the two AFL-mixed ones, so they cannot explain either mixed label, and they are not a story-carrying share under T28. Recorded once for the block; they move no position [batch 20 wave 11 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "286",
+          "note": "ch 286 'Guillotine You Standing' is split in RUNNING order across the 22-episode Amagai filler arc: ep 167 animates p.1-8 (its field says so verbatim), ep 190 animates p.9-21 after its recap. Each page appears exactly once. Labelled partial rather than rearranged because nothing is out of order — the split is a straddle of the filler block (the ep 127/138 -> ch 229 shape, which the store labels rearranged because ep 138 REOPENS with it) [batch 20 wave 11 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 166,
+          "episode_type": "canon",
+          "sentence": "281-283",
+          "start": 281,
+          "end": 283
+        },
+        {
+          "episode": 167,
+          "episode_type": "canon",
+          "sentence": "284, 285, 286 (p.1-8)",
+          "start": 284,
+          "end": 286
+        }
+      ],
+      "after": [
+        {
+          "episode": 191,
+          "episode_type": "canon",
+          "sentence": "288, 289",
+          "start": 288,
+          "end": 289
+        },
+        {
+          "episode": 192,
+          "episode_type": "canon",
+          "sentence": "290, 291, 292 (p.1-8)",
+          "start": 290,
+          "end": 292
+        }
+      ],
+      "partners": [
+        {
+          "episode": 167,
+          "episode_type": "canon",
+          "sentence": "284, 285, 286 (p.1-8)",
+          "start": 284,
+          "end": 286,
+          "common": [
+            286
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 192,
+      "episode_title": "Nel's Secret, A Busty Beauty Joins the Battle!?",
+      "episode_type": "canon",
+      "sentence": "290, 291, 292 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "292 (p.1-8)",
+      "writer": "manual",
+      "start": 290,
+      "end": 292,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": null,
+          "note": "every row in the block closes with a ~1-minute anime-original gag corner — 'Shinigami Illustrated Picture Book' (190, 191, 192, 194) or 'Arrancar Encyclopedia' (193, 195, 196). They sit on the five AFL-canon rows as well as the two AFL-mixed ones, so they cannot explain either mixed label, and they are not a story-carrying share under T28. Recorded once for the block; they move no position [batch 20 wave 11 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "292",
+          "note": "ch 292 'Rupture My Replica' is split exactly once: ep 192 takes p.1-8 (the tail of a 46-page row), ep 193 takes p.9-19. Both fandom fields state the page ranges; A47 does not apply (8 pages > the 5-page bar, no teaser wording), so ep 192's END is 292 and ep 193's START is 292 [batch 20 wave 11 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 190,
+          "episode_type": "canon",
+          "sentence": "286 (p.9-21), 287",
+          "start": 286,
+          "end": 287
+        },
+        {
+          "episode": 191,
+          "episode_type": "canon",
+          "sentence": "288, 289",
+          "start": 288,
+          "end": 289
+        }
+      ],
+      "after": [
+        {
+          "episode": 193,
+          "episode_type": "canon",
+          "sentence": "292 (p.9-19), 293",
+          "start": 292,
+          "end": 293
+        },
+        {
+          "episode": 194,
+          "episode_type": "canon",
+          "sentence": "294, 295",
+          "start": 294,
+          "end": 295
+        }
+      ],
+      "partners": [
+        {
+          "episode": 193,
+          "episode_type": "canon",
+          "sentence": "292 (p.9-19), 293",
+          "start": 292,
+          "end": 293,
+          "common": [
+            292
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 193,
+      "episode_title": "Irresistible, Puppet Show of Terror",
+      "episode_type": "canon",
+      "sentence": "292 (p.9-19), 293",
+      "wait": "worded_entry",
+      "why": "292 (p.9-19)",
+      "writer": "manual",
+      "start": 292,
+      "end": 293,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": null,
+          "note": "every row in the block closes with a ~1-minute anime-original gag corner — 'Shinigami Illustrated Picture Book' (190, 191, 192, 194) or 'Arrancar Encyclopedia' (193, 195, 196). They sit on the five AFL-canon rows as well as the two AFL-mixed ones, so they cannot explain either mixed label, and they are not a story-carrying share under T28. Recorded once for the block; they move no position [batch 20 wave 11 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "292",
+          "note": "ch 292 'Rupture My Replica' is split exactly once: ep 192 takes p.1-8 (the tail of a 46-page row), ep 193 takes p.9-19. Both fandom fields state the page ranges; A47 does not apply (8 pages > the 5-page bar, no teaser wording), so ep 192's END is 292 and ep 193's START is 292 [batch 20 wave 11 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 191,
+          "episode_type": "canon",
+          "sentence": "288, 289",
+          "start": 288,
+          "end": 289
+        },
+        {
+          "episode": 192,
+          "episode_type": "canon",
+          "sentence": "290, 291, 292 (p.1-8)",
+          "start": 290,
+          "end": 292
+        }
+      ],
+      "after": [
+        {
+          "episode": 194,
+          "episode_type": "canon",
+          "sentence": "294, 295",
+          "start": 294,
+          "end": 295
+        },
+        {
+          "episode": 195,
+          "episode_type": "canon",
+          "sentence": "296, 297",
+          "start": 296,
+          "end": 297
+        }
+      ],
+      "partners": [
+        {
+          "episode": 192,
+          "episode_type": "canon",
+          "sentence": "290, 291, 292 (p.1-8)",
+          "start": 290,
+          "end": 292,
+          "common": [
+            292
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 200,
+      "episode_title": "The Hardest Body!? Cut Down Nnoitra",
+      "episode_type": "canon",
+      "sentence": "306-307, 308 (p.1-3)",
+      "wait": "worded_entry",
+      "why": "308 (p.1-3)",
+      "writer": "manual",
+      "start": 306,
+      "end": 307,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "308",
+          "note": "ch 308 'SATAN FROM ORBIT' is split once: ep 200 closes on p.1-3 (Nnoitra reveals the Hollow hole under his eyepatch) and ep 201 carries p.4-19. A47 — because ep 201 STARTS on 308, ep 200's END stays 307 and the 3-page tail is labelled in its chapters_adapted; ep 201's cold open restages ch 307's close and 308 p.1-3, which is a re-show and moves no position. This is the block's only page split: fandom's fields partition 308 exactly once (3 + 16) [batch 20 wave 11 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 198,
+          "episode_type": "canon",
+          "sentence": "302-303",
+          "start": 302,
+          "end": 303
+        },
+        {
+          "episode": 199,
+          "episode_type": "canon",
+          "sentence": "304-305",
+          "start": 304,
+          "end": 305
+        }
+      ],
+      "after": [
+        {
+          "episode": 201,
+          "episode_type": "canon",
+          "sentence": "308 (p.4-19), 309-310",
+          "start": 308,
+          "end": 310
+        },
+        {
+          "episode": 202,
+          "episode_type": "canon",
+          "sentence": "311-312",
+          "start": 311,
+          "end": 312
+        }
+      ],
+      "partners": [
+        {
+          "episode": 201,
+          "episode_type": "canon",
+          "sentence": "308 (p.4-19), 309-310",
+          "start": 308,
+          "end": 310,
+          "common": [
+            308
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 201,
+      "episode_title": "Nnoitra Released! Multiplying Arms",
+      "episode_type": "canon",
+      "sentence": "308 (p.4-19), 309-310",
+      "wait": "worded_entry",
+      "why": "308 (p.4-19)",
+      "writer": "manual",
+      "start": 308,
+      "end": 310,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "308",
+          "note": "ch 308 'SATAN FROM ORBIT' is split once: ep 200 closes on p.1-3 (Nnoitra reveals the Hollow hole under his eyepatch) and ep 201 carries p.4-19. A47 — because ep 201 STARTS on 308, ep 200's END stays 307 and the 3-page tail is labelled in its chapters_adapted; ep 201's cold open restages ch 307's close and 308 p.1-3, which is a re-show and moves no position. This is the block's only page split: fandom's fields partition 308 exactly once (3 + 16) [batch 20 wave 11 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 199,
+          "episode_type": "canon",
+          "sentence": "304-305",
+          "start": 304,
+          "end": 305
+        },
+        {
+          "episode": 200,
+          "episode_type": "canon",
+          "sentence": "306-307, 308 (p.1-3)",
+          "start": 306,
+          "end": 307
+        }
+      ],
+      "after": [
+        {
+          "episode": 202,
+          "episode_type": "canon",
+          "sentence": "311-312",
+          "start": 311,
+          "end": 312
+        },
+        {
+          "episode": 203,
+          "episode_type": "canon",
+          "sentence": "313, 314, 315",
+          "start": 313,
+          "end": 315
+        }
+      ],
+      "partners": [
+        {
+          "episode": 200,
+          "episode_type": "canon",
+          "sentence": "306-307, 308 (p.1-3)",
+          "start": 306,
+          "end": 307,
+          "common": [
+            308
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 284,
+      "episode_title": "Chain of Sacrifice, Harribel's Past",
+      "episode_type": "mixed",
+      "sentence": "376 (p.1-7)",
+      "wait": "worded_entry",
+      "why": "376 (p.1-7)",
+      "writer": "manual",
+      "start": 376,
+      "end": 376,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "376",
+          "note": "The remaining three quarters of the episode is an anime-original flashback with no chapter behind it: Harribel as a Vasto Lorde saving Apacci, gathering Mila Rose and Sung-Sun, the confrontation with Baraggan's court, the Hammerhead Arrancar's ambush, the Tres Bestias' sacrifice and Aizen's intervention and offer. bleach.fandom files the whole of it on Tier Harribel's page under the heading 'Fake Karakura Town arc (anime only)', sourced to Episode 284 alone, and no chapter of vol 43 contains it; AFL and AFG both type the row Mixed. This is the original share that keeps the row MIXED. [batch 20 wave 16 (2026-09-04; T28 sliver clause; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "376 (p.1-7)",
+          "note": "Verifier: the fandom's Aizen page says ch 376 pp 1-7, its Harribel page pp 1-5 for the same scene — the share is 5-7 pages; END 376 holds either way (376 is the row's only record). weight: SIGNIFICANT — ch 376 is split exactly once: ep 284 takes p.1-7 (Aizen cuts down Harribel and turns on the Gotei 13 and the Visored), ep 285 takes p.8-19 (Mashiro and Kensei vs Wonderweiss). NEW, not a duplicate, and the SOLE adaptation of those pages — an arc pivot (the last Espada removed, Aizen facing the captains himself), which is why the row keeps its type and takes the anchor even though the segment is roughly a quarter of the running time. A47 does not apply: 7 pages, above the 5-page bar, with no teaser or cold-open wording. [batch 20 wave 16 (2026-09-04; T28 sliver clause; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 272,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 354
+        },
+        {
+          "episode": 283,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 375
+        }
+      ],
+      "after": [
+        {
+          "episode": 293,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 392
+        },
+        {
+          "episode": 300,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 404
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 364,
+      "episode_title": "Desperate Struggle!? Byakuya's Troubled Memories",
+      "episode_type": "canon",
+      "sentence": "468 (p.5-19), 469, 470 (p.1-5, 17-19), 471, 472",
+      "wait": "worded_entry",
+      "why": "468 (p.5-19)",
+      "writer": "manual",
+      "start": 468,
+      "end": 472,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "468-476",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Refined: ch 470 is SPLIT, not merely re-used — ep 364 animates its frame pages (p.1-5, 17-19) in order, and ep 365 goes back for the Ginjo-backstory bulk (p.6-16) out of order."
+        }
+      ],
+      "before": [
+        {
+          "episode": 356,
+          "episode_type": "canon",
+          "sentence": "449-451",
+          "start": 449,
+          "end": 451
+        },
+        {
+          "episode": 360,
+          "episode_type": "canon",
+          "sentence": "456-458",
+          "start": 456,
+          "end": 458
+        }
+      ],
+      "after": [
+        {
+          "episode": 365,
+          "episode_type": "canon",
+          "sentence": "470, 473-476",
+          "start": 473,
+          "end": 476
+        },
+        {
+          "episode": 366,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 479
+        }
+      ],
+      "partners": [
+        {
+          "episode": 365,
+          "episode_type": "canon",
+          "sentence": "470, 473-476",
+          "start": 473,
+          "end": 476,
+          "common": [
+            470
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 365,
+      "episode_title": "Ichigo vs. Ginjō! Secret of the Substitute Badge",
+      "episode_type": "canon",
+      "sentence": "470, 473-476",
+      "wait": "outside_start_end",
+      "why": "470 outside 473 to 476",
+      "writer": "manual",
+      "start": 473,
+      "end": 476,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "468-476",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Refined: ch 470 is SPLIT, not merely re-used — ep 364 animates its frame pages (p.1-5, 17-19) in order, and ep 365 goes back for the Ginjo-backstory bulk (p.6-16) out of order."
+        }
+      ],
+      "before": [
+        {
+          "episode": 360,
+          "episode_type": "canon",
+          "sentence": "456-458",
+          "start": 456,
+          "end": 458
+        },
+        {
+          "episode": 364,
+          "episode_type": "canon",
+          "sentence": "468 (p.5-19), 469, 470 (p.1-5, 17-19), 471, 472",
+          "start": 468,
+          "end": 472
+        }
+      ],
+      "after": [
+        {
+          "episode": 366,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 479
+        }
+      ],
+      "partners": [
+        {
+          "episode": 364,
+          "episode_type": "canon",
+          "sentence": "468 (p.5-19), 469, 470 (p.1-5, 17-19), 471, 472",
+          "start": 468,
+          "end": 472,
+          "common": [
+            470
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

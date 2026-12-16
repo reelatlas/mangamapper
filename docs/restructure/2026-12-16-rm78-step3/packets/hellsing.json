@@ -1,0 +1,225 @@
+{
+  "series_id": "hellsing",
+  "title": "Hellsing",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 5,
+      "episode_title": "Brotherhood",
+      "episode_type": "canon",
+      "sentence": "7 (first half; concludes in ep 6)",
+      "wait": "worded_entry",
+      "why": "7 (first half; concludes in ep 6)",
+      "writer": "manual",
+      "start": 7,
+      "end": 7,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "7",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): front half (FREAK-chip dealer nightclub, warehouse bomb raid) is anime-original; manga content is ch 7's Round Table + new-weapons delivery + attack launch"
+        }
+      ],
+      "before": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "3",
+          "start": 3,
+          "end": 3
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "4-6",
+          "start": 4,
+          "end": 6
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "8-10 (+ tail of 7)",
+          "start": 8,
+          "end": 10
+        },
+        {
+          "episode": 7,
+          "episode_type": "mixed",
+          "sentence": "11-12 (both partial)",
+          "start": 11,
+          "end": 12
+        }
+      ],
+      "partners": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "8-10 (+ tail of 7)",
+          "start": 8,
+          "end": 10,
+          "common": [
+            7
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 6,
+      "episode_title": "Dead Zone",
+      "episode_type": "canon",
+      "sentence": "8-10 (+ tail of 7)",
+      "wait": "worded_entry",
+      "why": "8-10 (+ tail of 7)",
+      "writer": "manual",
+      "start": 8,
+      "end": 10,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "10",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Jan Valentine's end rewritten (mercury-round suicide, no burning) and his Millennium name-drop cut — the Millennium storyline never enters the TV series"
+        }
+      ],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "4-6",
+          "start": 4,
+          "end": 6
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "7 (first half; concludes in ep 6)",
+          "start": 7,
+          "end": 7
+        }
+      ],
+      "after": [
+        {
+          "episode": 7,
+          "episode_type": "mixed",
+          "sentence": "11-12 (both partial)",
+          "start": 11,
+          "end": 12
+        },
+        {
+          "episode": 10,
+          "episode_type": "mixed",
+          "sentence": "2 (Order 02 relocated: the succession flashback inside anime-original surgery framing)",
+          "start": 2,
+          "end": 2
+        }
+      ],
+      "partners": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "7 (first half; concludes in ep 6)",
+          "start": 7,
+          "end": 7,
+          "common": [
+            7
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 7,
+      "episode_title": "Duel",
+      "episode_type": "mixed",
+      "sentence": "11-12 (both partial)",
+      "wait": "worded_entry",
+      "why": "11-12 (both partial)",
+      "writer": "manual",
+      "start": 11,
+      "end": 12,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "5-6",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ep 7's anime-original duel recycles Anderson-fight beats from Sword Dancer 2-3 already adapted in ep 3 — fandom ch-5/ch-6 pages tag both episodes; no new chapter content"
+        },
+        {
+          "kind": "partial",
+          "chapters": "11-12",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch 11's Millennium research + Wild Geese recruitment cut; ch 12 ends before the cafe Millennium briefing; museum standoff (defused by Seras in manga, no fight) replaced by anime-original Underground ghoul battle + full Alucard-Anderson train duel"
+        }
+      ],
+      "before": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "7 (first half; concludes in ep 6)",
+          "start": 7,
+          "end": 7
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "8-10 (+ tail of 7)",
+          "start": 8,
+          "end": 10
+        }
+      ],
+      "after": [
+        {
+          "episode": 10,
+          "episode_type": "mixed",
+          "sentence": "2 (Order 02 relocated: the succession flashback inside anime-original surgery framing)",
+          "start": 2,
+          "end": 2
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 10,
+      "episode_title": "Master of Monster",
+      "episode_type": "mixed",
+      "sentence": "2 (Order 02 relocated: the succession flashback inside anime-original surgery framing)",
+      "wait": "worded_entry",
+      "why": "2 (Order 02 relocated: the succession flashback inside anime-original surgery framing)",
+      "writer": "manual",
+      "start": 2,
+      "end": 2,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "19 (prologue)",
+          "note": "research-tier batch 20 wave 1 (2026-08-27, the honest terminal; verified R24, Sean ruled): Arthur Hellsing teaching a young Integra the nature of vampires — the 1-2 page prologue of Order 19 'Elevator Action (6)' — is transplanted into ep 10's flashback (the anime adds Integra's mother's photo on the desk). Position-less (A12/A4): fandom Order 19 synopsis + 'Integra's Mother' page (medium — content-level corroboration, one wiki family)."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "2",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Order 02 'Master of Monster' skipped at its running-order slot (between eps 1-2) and relocated to ep 10 as Integra's flashback"
+        }
+      ],
+      "before": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "8-10 (+ tail of 7)",
+          "start": 8,
+          "end": 10
+        },
+        {
+          "episode": 7,
+          "episode_type": "mixed",
+          "sentence": "11-12 (both partial)",
+          "start": 11,
+          "end": 12
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

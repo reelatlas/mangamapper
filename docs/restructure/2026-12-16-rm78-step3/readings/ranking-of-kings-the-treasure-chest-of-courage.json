@@ -1,0 +1,92 @@
+{
+ "series_id": "ranking-of-kings-the-treasure-chest-of-courage",
+ "lists": [
+  {
+   "episode": 10,
+   "sentence": "156-161 (vol 13, the opening of the manga's part two); the episode's closing act (Ouken at the Divine Treasure Vault) carries on into ch 162+ of the same volume, chapter boundary unverified",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 156,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "156-161"
+    },
+    {
+     "chapter": 157,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "156-161"
+    },
+    {
+     "chapter": 158,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "156-161"
+    },
+    {
+     "chapter": 159,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "156-161"
+    },
+    {
+     "chapter": 160,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "156-161"
+    },
+    {
+     "chapter": 161,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "156-161"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 162,
+     "why": "the closing act carries on into ch 162+, chapter boundary unverified"
+    }
+   ],
+   "question": null,
+   "remark": "the sentence says the closing act carries on into ch 162+, boundary unverified; no row is made for 162+ and 161 stays whole as written. Note: ch 157's inn scene is moved within the episode (rearranged), not out of the chapter."
+  }
+ ]
+}

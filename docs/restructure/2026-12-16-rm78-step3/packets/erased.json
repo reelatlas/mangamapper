@@ -1,0 +1,49 @@
+{
+  "series_id": "erased",
+  "title": "ERASED",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 11,
+      "episode_title": "Future",
+      "episode_type": "mixed",
+      "sentence": "33-35 (34 and 35 abridged; ch 32 cut entirely)",
+      "wait": "worded_entry",
+      "why": "33-35 (34 and 35 abridged; ch 32 cut entirely)",
+      "writer": "manual",
+      "start": 33,
+      "end": 35,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "33-35",
+          "note": "The 2003 wake-up arc is compressed: ch 34 and 35 are abridged (MU's own start string names 34 and 35 as skipped/abridged), ch 35's April-2004 material is relocated to autumn 2003, and the chance meeting with Airi that ends ch 35/36 in the manga is dropped. [batch 20 wave 9 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "divergence",
+          "chapters": "36-37",
+          "note": "From partway through the episode the anime departs the source: Yashiro re-enters as 西園 at Satoru's hospital in autumn 2003 and the memory reveal happens on the roof, where the manga keeps him away until ch 37 「足音」 (July 2005) and restores Satoru's memory at the station after a second one-year coma. Official interview basis (ja-WP): 「第十一話の途中からは原作とはやや違うオリジナルストーリー」. [batch 20 wave 9 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "7-9",
+          "start": 7,
+          "end": 9
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "9-10",
+          "start": 9,
+          "end": 10
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

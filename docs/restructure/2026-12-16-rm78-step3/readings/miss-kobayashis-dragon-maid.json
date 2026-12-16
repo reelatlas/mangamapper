@@ -1,0 +1,271 @@
+{
+ "series_id": "miss-kobayashis-dragon-maid",
+ "lists": [
+  {
+   "episode": 3,
+   "sentence": "11, 22, 8, 40 (elements)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 11,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "11"
+    },
+    {
+     "chapter": 22,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "22"
+    },
+    {
+     "chapter": 8,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "8"
+    },
+    {
+     "chapter": 40,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "elements",
+     "read_from": "40 (elements)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 8 lies before stored START 11 and is bare, so whole; the list jumps. Ep 25 also has 40."
+  },
+  {
+   "episode": 12,
+   "sentence": "12, 28, 32",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 12,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "12"
+    },
+    {
+     "chapter": 28,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "28"
+    },
+    {
+     "chapter": 32,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "32"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Note calls 28 and 32 a commute-dream flashback, but the sentence is bare and they sit inside stored START 12 to END 32, so whole. Ep 16 'Kanna ch 12' is another work's chapter."
+  },
+  {
+   "episode": 16,
+   "sentence": "45, 53, Kanna ch 12, 60",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 45,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "45"
+    },
+    {
+     "chapter": 53,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "53"
+    },
+    {
+     "chapter": 12,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": "Kanna",
+     "volume": null,
+     "note": null,
+     "read_from": "Kanna ch 12"
+    },
+    {
+     "chapter": 60,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "60"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 24,
+   "sentence": "49, 56 (partial), 57-58",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 49,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "49"
+    },
+    {
+     "chapter": 56,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "partial",
+     "read_from": "56 (partial)"
+    },
+    {
+     "chapter": 57,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "57-58"
+    },
+    {
+     "chapter": 58,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "57-58"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 25,
+   "sentence": "40, 48, Elma OL ch 6",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 40,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "40"
+    },
+    {
+     "chapter": 48,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "48"
+    },
+    {
+     "chapter": 6,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": "Elma OL",
+     "volume": null,
+     "note": null,
+     "read_from": "Elma OL ch 6"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 3 takes only elements of ch 40 ('40 (elements)'); this list's own words are bare."
+  }
+ ]
+}

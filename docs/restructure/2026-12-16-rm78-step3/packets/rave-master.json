@@ -1,0 +1,1480 @@
+{
+  "series_id": "rave-master",
+  "title": "Rave Master",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "The Rave Master, Part 1",
+      "episode_type": "canon",
+      "sentence": "1 (partial graft: p6, 40-44 flashback), 5, 6, 7, 8 (p1-19)",
+      "wait": "worded_entry",
+      "why": "1 (partial graft: p6, 40-44 flashback)",
+      "writer": "manual",
+      "start": 5,
+      "end": 8,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-4",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): anime opens in medias res at ch 5 (Hip Hop Town); the Garage Island prologue (chs 1-4) is dispersed as flashback grafts: ch 1 pieces in eps 1/2/3/4/35, ch 2 in ep 5, ch 3 in ep 2, ch 4 in ep 16"
+        }
+      ],
+      "before": [],
+      "after": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "1 (partial graft: p66-73 flashback), 3 (p10-26), 8 (p20 sliver)",
+          "start": 3,
+          "end": 3
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "1 (partial graft: p10-14), 9, 10",
+          "start": 9,
+          "end": 10
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "1 (partial graft: p66-73 flashback), 3 (p10-26), 8 (p20 sliver)",
+          "start": 3,
+          "end": 3,
+          "common": [
+            1,
+            8
+          ]
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "1 (partial graft: p10-14), 9, 10",
+          "start": 9,
+          "end": 10,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "1 (graft: p25, 36, 44-65 — bulk of ch 1 backstory as flashback), 11",
+          "start": 11,
+          "end": 11,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "1 (p20 sliver), 66, 67",
+          "start": 66,
+          "end": 67,
+          "common": [
+            1
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 2,
+      "episode_title": "The Rave Master, Part 2",
+      "episode_type": "canon",
+      "sentence": "1 (partial graft: p66-73 flashback), 3 (p10-26), 8 (p20 sliver)",
+      "wait": "worded_entry",
+      "why": "1 (partial graft: p66-73 flashback)",
+      "writer": "manual",
+      "start": 3,
+      "end": 3,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-4",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): anime opens in medias res at ch 5 (Hip Hop Town); the Garage Island prologue (chs 1-4) is dispersed as flashback grafts: ch 1 pieces in eps 1/2/3/4/35, ch 2 in ep 5, ch 3 in ep 2, ch 4 in ep 16"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1 (partial graft: p6, 40-44 flashback), 5, 6, 7, 8 (p1-19)",
+          "start": 5,
+          "end": 8
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "1 (partial graft: p10-14), 9, 10",
+          "start": 9,
+          "end": 10
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "1 (graft: p25, 36, 44-65 — bulk of ch 1 backstory as flashback), 11",
+          "start": 11,
+          "end": 11
+        }
+      ],
+      "partners": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1 (partial graft: p6, 40-44 flashback), 5, 6, 7, 8 (p1-19)",
+          "start": 5,
+          "end": 8,
+          "common": [
+            1,
+            8
+          ]
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "1 (partial graft: p10-14), 9, 10",
+          "start": 9,
+          "end": 10,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "1 (graft: p25, 36, 44-65 — bulk of ch 1 backstory as flashback), 11",
+          "start": 11,
+          "end": 11,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "1 (p20 sliver), 66, 67",
+          "start": 66,
+          "end": 67,
+          "common": [
+            1
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 3,
+      "episode_title": "Release the Beasts, Part 1",
+      "episode_type": "canon",
+      "sentence": "1 (partial graft: p10-14), 9, 10",
+      "wait": "worded_entry",
+      "why": "1 (partial graft: p10-14)",
+      "writer": "manual",
+      "start": 9,
+      "end": 10,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-4",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): anime opens in medias res at ch 5 (Hip Hop Town); the Garage Island prologue (chs 1-4) is dispersed as flashback grafts: ch 1 pieces in eps 1/2/3/4/35, ch 2 in ep 5, ch 3 in ep 2, ch 4 in ep 16"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1 (partial graft: p6, 40-44 flashback), 5, 6, 7, 8 (p1-19)",
+          "start": 5,
+          "end": 8
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "1 (partial graft: p66-73 flashback), 3 (p10-26), 8 (p20 sliver)",
+          "start": 3,
+          "end": 3
+        }
+      ],
+      "after": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "1 (graft: p25, 36, 44-65 — bulk of ch 1 backstory as flashback), 11",
+          "start": 11,
+          "end": 11
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "2 (graft: full, flashback), 12, 13",
+          "start": 12,
+          "end": 13
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "1 (partial graft: p66-73 flashback), 3 (p10-26), 8 (p20 sliver)",
+          "start": 3,
+          "end": 3,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "1 (graft: p25, 36, 44-65 — bulk of ch 1 backstory as flashback), 11",
+          "start": 11,
+          "end": 11,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1 (partial graft: p6, 40-44 flashback), 5, 6, 7, 8 (p1-19)",
+          "start": 5,
+          "end": 8,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "1 (p20 sliver), 66, 67",
+          "start": 66,
+          "end": 67,
+          "common": [
+            1
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 4,
+      "episode_title": "Release the Beasts, Part 2",
+      "episode_type": "canon",
+      "sentence": "1 (graft: p25, 36, 44-65 — bulk of ch 1 backstory as flashback), 11",
+      "wait": "worded_entry",
+      "why": "1 (graft: p25, 36, 44-65 — bulk of ch 1 backstory as flashback)",
+      "writer": "manual",
+      "start": 11,
+      "end": 11,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-4",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): anime opens in medias res at ch 5 (Hip Hop Town); the Garage Island prologue (chs 1-4) is dispersed as flashback grafts: ch 1 pieces in eps 1/2/3/4/35, ch 2 in ep 5, ch 3 in ep 2, ch 4 in ep 16"
+        }
+      ],
+      "before": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "1 (partial graft: p66-73 flashback), 3 (p10-26), 8 (p20 sliver)",
+          "start": 3,
+          "end": 3
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "1 (partial graft: p10-14), 9, 10",
+          "start": 9,
+          "end": 10
+        }
+      ],
+      "after": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "2 (graft: full, flashback), 12, 13",
+          "start": 12,
+          "end": 13
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "14-15",
+          "start": 14,
+          "end": 15
+        }
+      ],
+      "partners": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "1 (partial graft: p10-14), 9, 10",
+          "start": 9,
+          "end": 10,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "1 (partial graft: p66-73 flashback), 3 (p10-26), 8 (p20 sliver)",
+          "start": 3,
+          "end": 3,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1 (partial graft: p6, 40-44 flashback), 5, 6, 7, 8 (p1-19)",
+          "start": 5,
+          "end": 8,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "1 (p20 sliver), 66, 67",
+          "start": 66,
+          "end": 67,
+          "common": [
+            1
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 5,
+      "episode_title": "Release the Beasts, Part 3",
+      "episode_type": "canon",
+      "sentence": "2 (graft: full, flashback), 12, 13",
+      "wait": "worded_entry",
+      "why": "2 (graft: full, flashback)",
+      "writer": "manual",
+      "start": 12,
+      "end": 13,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-4",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): anime opens in medias res at ch 5 (Hip Hop Town); the Garage Island prologue (chs 1-4) is dispersed as flashback grafts: ch 1 pieces in eps 1/2/3/4/35, ch 2 in ep 5, ch 3 in ep 2, ch 4 in ep 16"
+        }
+      ],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "1 (partial graft: p10-14), 9, 10",
+          "start": 9,
+          "end": 10
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "1 (graft: p25, 36, 44-65 — bulk of ch 1 backstory as flashback), 11",
+          "start": 11,
+          "end": 11
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "14-15",
+          "start": 14,
+          "end": 15
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "15 (last pages), 16, 17 (p1-16)",
+          "start": 16,
+          "end": 17
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 6,
+      "episode_title": "Release the Beasts, Part 4",
+      "episode_type": "canon",
+      "sentence": "14-15",
+      "wait": "shared_chapter",
+      "why": "15, also ep 7",
+      "writer": "manual",
+      "start": 14,
+      "end": 15,
+      "notes": [],
+      "before": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "1 (graft: p25, 36, 44-65 — bulk of ch 1 backstory as flashback), 11",
+          "start": 11,
+          "end": 11
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "2 (graft: full, flashback), 12, 13",
+          "start": 12,
+          "end": 13
+        }
+      ],
+      "after": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "15 (last pages), 16, 17 (p1-16)",
+          "start": 16,
+          "end": 17
+        },
+        {
+          "episode": 8,
+          "episode_type": "mixed",
+          "sentence": "17 (p17-20), 18 (p1-19)",
+          "start": 18,
+          "end": 18
+        }
+      ],
+      "partners": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "15 (last pages), 16, 17 (p1-16)",
+          "start": 16,
+          "end": 17,
+          "common": [
+            15
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 7,
+      "episode_title": "Release the Beasts, Part 5",
+      "episode_type": "canon",
+      "sentence": "15 (last pages), 16, 17 (p1-16)",
+      "wait": "worded_entry",
+      "why": "15 (last pages)",
+      "writer": "manual",
+      "start": 16,
+      "end": 17,
+      "notes": [],
+      "before": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "2 (graft: full, flashback), 12, 13",
+          "start": 12,
+          "end": 13
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "14-15",
+          "start": 14,
+          "end": 15
+        }
+      ],
+      "after": [
+        {
+          "episode": 8,
+          "episode_type": "mixed",
+          "sentence": "17 (p17-20), 18 (p1-19)",
+          "start": 18,
+          "end": 18
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "18 (p20 sliver), 19",
+          "start": 19,
+          "end": 19
+        }
+      ],
+      "partners": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "14-15",
+          "start": 14,
+          "end": 15,
+          "common": [
+            15
+          ]
+        },
+        {
+          "episode": 8,
+          "episode_type": "mixed",
+          "sentence": "17 (p17-20), 18 (p1-19)",
+          "start": 18,
+          "end": 18,
+          "common": [
+            17
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 8,
+      "episode_title": "Breaking Out",
+      "episode_type": "mixed",
+      "sentence": "17 (p17-20), 18 (p1-19)",
+      "wait": "worded_entry",
+      "why": "17 (p17-20)",
+      "writer": "manual",
+      "start": 18,
+      "end": 18,
+      "notes": [],
+      "before": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "14-15",
+          "start": 14,
+          "end": 15
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "15 (last pages), 16, 17 (p1-16)",
+          "start": 16,
+          "end": 17
+        }
+      ],
+      "after": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "18 (p20 sliver), 19",
+          "start": 19,
+          "end": 19
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "20-21",
+          "start": 20,
+          "end": 21
+        }
+      ],
+      "partners": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "15 (last pages), 16, 17 (p1-16)",
+          "start": 16,
+          "end": 17,
+          "common": [
+            17
+          ]
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "18 (p20 sliver), 19",
+          "start": 19,
+          "end": 19,
+          "common": [
+            18
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 9,
+      "episode_title": "A Bite to Eat",
+      "episode_type": "canon",
+      "sentence": "18 (p20 sliver), 19",
+      "wait": "worded_entry",
+      "why": "18 (p20 sliver)",
+      "writer": "manual",
+      "start": 19,
+      "end": 19,
+      "notes": [],
+      "before": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "15 (last pages), 16, 17 (p1-16)",
+          "start": 16,
+          "end": 17
+        },
+        {
+          "episode": 8,
+          "episode_type": "mixed",
+          "sentence": "17 (p17-20), 18 (p1-19)",
+          "start": 18,
+          "end": 18
+        }
+      ],
+      "after": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "20-21",
+          "start": 20,
+          "end": 21
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "22-23",
+          "start": 22,
+          "end": 23
+        }
+      ],
+      "partners": [
+        {
+          "episode": 8,
+          "episode_type": "mixed",
+          "sentence": "17 (p17-20), 18 (p1-19)",
+          "start": 18,
+          "end": 18,
+          "common": [
+            18
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "Fortress in Flight, Part 1",
+      "episode_type": "canon",
+      "sentence": "4 (graft: full, flashback), 32, 33",
+      "wait": "worded_entry",
+      "why": "4 (graft: full, flashback)",
+      "writer": "manual",
+      "start": 32,
+      "end": 33,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-4",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): anime opens in medias res at ch 5 (Hip Hop Town); the Garage Island prologue (chs 1-4) is dispersed as flashback grafts: ch 1 pieces in eps 1/2/3/4/35, ch 2 in ep 5, ch 3 in ep 2, ch 4 in ep 16"
+        }
+      ],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "28-29",
+          "start": 28,
+          "end": 29
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "30-31",
+          "start": 30,
+          "end": 31
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "34-35",
+          "start": 34,
+          "end": 35
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "36-37",
+          "start": 36,
+          "end": 37
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 20,
+      "episode_title": "Out of Time, Part 2",
+      "episode_type": "canon",
+      "sentence": "40, 41 (p1-12)",
+      "wait": "worded_entry",
+      "why": "41 (p1-12)",
+      "writer": "manual",
+      "start": 40,
+      "end": 41,
+      "notes": [],
+      "before": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "36-37",
+          "start": 36,
+          "end": 37
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "38-39",
+          "start": 38,
+          "end": 39
+        }
+      ],
+      "after": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "41 (p13-20), 42, 43 (p1-15)",
+          "start": 41,
+          "end": 43
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "43 (p16-19), 44",
+          "start": 44,
+          "end": 44
+        }
+      ],
+      "partners": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "41 (p13-20), 42, 43 (p1-15)",
+          "start": 41,
+          "end": 43,
+          "common": [
+            41
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 21,
+      "episode_title": "Out of Time, Part 3",
+      "episode_type": "canon",
+      "sentence": "41 (p13-20), 42, 43 (p1-15)",
+      "wait": "worded_entry",
+      "why": "41 (p13-20)",
+      "writer": "manual",
+      "start": 41,
+      "end": 43,
+      "notes": [],
+      "before": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "38-39",
+          "start": 38,
+          "end": 39
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "40, 41 (p1-12)",
+          "start": 40,
+          "end": 41
+        }
+      ],
+      "after": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "43 (p16-19), 44",
+          "start": 44,
+          "end": 44
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "45-46",
+          "start": 45,
+          "end": 46
+        }
+      ],
+      "partners": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "40, 41 (p1-12)",
+          "start": 40,
+          "end": 41,
+          "common": [
+            41
+          ]
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "43 (p16-19), 44",
+          "start": 44,
+          "end": 44,
+          "common": [
+            43
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 22,
+      "episode_title": "Out of Time, Part 4",
+      "episode_type": "canon",
+      "sentence": "43 (p16-19), 44",
+      "wait": "worded_entry",
+      "why": "43 (p16-19)",
+      "writer": "manual",
+      "start": 44,
+      "end": 44,
+      "notes": [],
+      "before": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "40, 41 (p1-12)",
+          "start": 40,
+          "end": 41
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "41 (p13-20), 42, 43 (p1-15)",
+          "start": 41,
+          "end": 43
+        }
+      ],
+      "after": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "45-46",
+          "start": 45,
+          "end": 46
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "47",
+          "start": 47,
+          "end": 47
+        }
+      ],
+      "partners": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "41 (p13-20), 42, 43 (p1-15)",
+          "start": 41,
+          "end": 43,
+          "common": [
+            43
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 33,
+      "episode_title": "In the Tower of Din, Part 4",
+      "episode_type": "canon",
+      "sentence": "62, 63 (p1-13)",
+      "wait": "worded_entry",
+      "why": "63 (p1-13)",
+      "writer": "manual",
+      "start": 62,
+      "end": 63,
+      "notes": [],
+      "before": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "58-59",
+          "start": 58,
+          "end": 59
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "60-61",
+          "start": 60,
+          "end": 61
+        }
+      ],
+      "after": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "63 (p14-19), 64, 65",
+          "start": 63,
+          "end": 65
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "1 (p20 sliver), 66, 67",
+          "start": 66,
+          "end": 67
+        }
+      ],
+      "partners": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "63 (p14-19), 64, 65",
+          "start": 63,
+          "end": 65,
+          "common": [
+            63
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 34,
+      "episode_title": "The Enclaim, Part 1",
+      "episode_type": "canon",
+      "sentence": "63 (p14-19), 64, 65",
+      "wait": "worded_entry",
+      "why": "63 (p14-19)",
+      "writer": "manual",
+      "start": 63,
+      "end": 65,
+      "notes": [],
+      "before": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "60-61",
+          "start": 60,
+          "end": 61
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "62, 63 (p1-13)",
+          "start": 62,
+          "end": 63
+        }
+      ],
+      "after": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "1 (p20 sliver), 66, 67",
+          "start": 66,
+          "end": 67
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "68-69",
+          "start": 68,
+          "end": 69
+        }
+      ],
+      "partners": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "62, 63 (p1-13)",
+          "start": 62,
+          "end": 63,
+          "common": [
+            63
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 35,
+      "episode_title": "The Enclaim, Part 2",
+      "episode_type": "canon",
+      "sentence": "1 (p20 sliver), 66, 67",
+      "wait": "worded_entry",
+      "why": "1 (p20 sliver)",
+      "writer": "manual",
+      "start": 66,
+      "end": 67,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-4",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): anime opens in medias res at ch 5 (Hip Hop Town); the Garage Island prologue (chs 1-4) is dispersed as flashback grafts: ch 1 pieces in eps 1/2/3/4/35, ch 2 in ep 5, ch 3 in ep 2, ch 4 in ep 16"
+        }
+      ],
+      "before": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "62, 63 (p1-13)",
+          "start": 62,
+          "end": 63
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "63 (p14-19), 64, 65",
+          "start": 63,
+          "end": 65
+        }
+      ],
+      "after": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "68-69",
+          "start": 68,
+          "end": 69
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "70-71",
+          "start": 70,
+          "end": 71
+        }
+      ],
+      "partners": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "1 (graft: p25, 36, 44-65 — bulk of ch 1 backstory as flashback), 11",
+          "start": 11,
+          "end": 11,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "1 (partial graft: p10-14), 9, 10",
+          "start": 9,
+          "end": 10,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "1 (partial graft: p66-73 flashback), 3 (p10-26), 8 (p20 sliver)",
+          "start": 3,
+          "end": 3,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1 (partial graft: p6, 40-44 flashback), 5, 6, 7, 8 (p1-19)",
+          "start": 5,
+          "end": 8,
+          "common": [
+            1
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 43,
+      "episode_title": "All Aboard, Part 2",
+      "episode_type": "canon",
+      "sentence": "76, 77, 78 (p1-15)",
+      "wait": "worded_entry",
+      "why": "78 (p1-15)",
+      "writer": "manual",
+      "start": 76,
+      "end": 78,
+      "notes": [],
+      "before": [
+        {
+          "episode": 41,
+          "episode_type": "mixed",
+          "sentence": "74",
+          "start": 74,
+          "end": 74
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "75",
+          "start": 75,
+          "end": 75
+        }
+      ],
+      "after": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "78 (p16-20), 79, 80",
+          "start": 79,
+          "end": 80
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "81, 82, 83 (p1-3 sliver cold-close)",
+          "start": 81,
+          "end": 82
+        }
+      ],
+      "partners": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "78 (p16-20), 79, 80",
+          "start": 79,
+          "end": 80,
+          "common": [
+            78
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 44,
+      "episode_title": "All Aboard, Part 3",
+      "episode_type": "canon",
+      "sentence": "78 (p16-20), 79, 80",
+      "wait": "worded_entry",
+      "why": "78 (p16-20)",
+      "writer": "manual",
+      "start": 79,
+      "end": 80,
+      "notes": [],
+      "before": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "75",
+          "start": 75,
+          "end": 75
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "76, 77, 78 (p1-15)",
+          "start": 76,
+          "end": 78
+        }
+      ],
+      "after": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "81, 82, 83 (p1-3 sliver cold-close)",
+          "start": 81,
+          "end": 82
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "83 (p4-22), 84, 85",
+          "start": 83,
+          "end": 85
+        }
+      ],
+      "partners": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "76, 77, 78 (p1-15)",
+          "start": 76,
+          "end": 78,
+          "common": [
+            78
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 45,
+      "episode_title": "The Shadow Master",
+      "episode_type": "canon",
+      "sentence": "81, 82, 83 (p1-3 sliver cold-close)",
+      "wait": "worded_entry",
+      "why": "83 (p1-3 sliver cold-close)",
+      "writer": "manual",
+      "start": 81,
+      "end": 82,
+      "notes": [],
+      "before": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "76, 77, 78 (p1-15)",
+          "start": 76,
+          "end": 78
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "78 (p16-20), 79, 80",
+          "start": 79,
+          "end": 80
+        }
+      ],
+      "after": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "83 (p4-22), 84, 85",
+          "start": 83,
+          "end": 85
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "86, 87 (p1-22)",
+          "start": 86,
+          "end": 87
+        }
+      ],
+      "partners": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "83 (p4-22), 84, 85",
+          "start": 83,
+          "end": 85,
+          "common": [
+            83
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 46,
+      "episode_title": "Return of the Oracion Six, Part 1",
+      "episode_type": "canon",
+      "sentence": "83 (p4-22), 84, 85",
+      "wait": "worded_entry",
+      "why": "83 (p4-22)",
+      "writer": "manual",
+      "start": 83,
+      "end": 85,
+      "notes": [],
+      "before": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "78 (p16-20), 79, 80",
+          "start": 79,
+          "end": 80
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "81, 82, 83 (p1-3 sliver cold-close)",
+          "start": 81,
+          "end": 82
+        }
+      ],
+      "after": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "86, 87 (p1-22)",
+          "start": 86,
+          "end": 87
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "87 (p23 sliver), 88, 89",
+          "start": 88,
+          "end": 89
+        }
+      ],
+      "partners": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "81, 82, 83 (p1-3 sliver cold-close)",
+          "start": 81,
+          "end": 82,
+          "common": [
+            83
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 47,
+      "episode_title": "Return of the Oracion Six, Part 2",
+      "episode_type": "canon",
+      "sentence": "86, 87 (p1-22)",
+      "wait": "worded_entry",
+      "why": "87 (p1-22)",
+      "writer": "manual",
+      "start": 86,
+      "end": 87,
+      "notes": [],
+      "before": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "81, 82, 83 (p1-3 sliver cold-close)",
+          "start": 81,
+          "end": 82
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "83 (p4-22), 84, 85",
+          "start": 83,
+          "end": 85
+        }
+      ],
+      "after": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "87 (p23 sliver), 88, 89",
+          "start": 88,
+          "end": 89
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "90-91",
+          "start": 90,
+          "end": 91
+        }
+      ],
+      "partners": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "87 (p23 sliver), 88, 89",
+          "start": 88,
+          "end": 89,
+          "common": [
+            87
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 48,
+      "episode_title": "Return of the Oracion Six, Part 3",
+      "episode_type": "canon",
+      "sentence": "87 (p23 sliver), 88, 89",
+      "wait": "worded_entry",
+      "why": "87 (p23 sliver)",
+      "writer": "manual",
+      "start": 88,
+      "end": 89,
+      "notes": [],
+      "before": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "83 (p4-22), 84, 85",
+          "start": 83,
+          "end": 85
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "86, 87 (p1-22)",
+          "start": 86,
+          "end": 87
+        }
+      ],
+      "after": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "90-91",
+          "start": 90,
+          "end": 91
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "92, 93, 94 (p1-13)",
+          "start": 92,
+          "end": 94
+        }
+      ],
+      "partners": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "86, 87 (p1-22)",
+          "start": 86,
+          "end": 87,
+          "common": [
+            87
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 50,
+      "episode_title": "Further Mysteries, Part 1",
+      "episode_type": "canon",
+      "sentence": "92, 93, 94 (p1-13)",
+      "wait": "worded_entry",
+      "why": "94 (p1-13)",
+      "writer": "manual",
+      "start": 92,
+      "end": 94,
+      "notes": [],
+      "before": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "87 (p23 sliver), 88, 89",
+          "start": 88,
+          "end": 89
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "90-91",
+          "start": 90,
+          "end": 91
+        }
+      ],
+      "after": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 95
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

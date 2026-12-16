@@ -1,0 +1,133 @@
+{
+ "series_id": "fire-force",
+ "lists": [
+  {
+   "episode": 59,
+   "sentence": "211-212, 213-215 (Titanic Infernal thread; the Shō/Arrow vs Faerie pages of 213-215 are deferred to ep 60)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 211,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "211-212"
+    },
+    {
+     "chapter": 212,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "211-212"
+    },
+    {
+     "chapter": 213,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "213-215 (Titanic Infernal thread; the Shō/Arrow vs Faerie pages of 213-215 are deferred to ep 60)"
+    },
+    {
+     "chapter": 214,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "213-215 (Titanic Infernal thread; the Shō/Arrow vs Faerie pages of 213-215 are deferred to ep 60)"
+    },
+    {
+     "chapter": 215,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "213-215 (Titanic Infernal thread; the Shō/Arrow vs Faerie pages of 213-215 are deferred to ep 60)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "213-215 are a thread of each chapter, no page numbers given. Ep 60 takes the other thread of 213-215."
+  },
+  {
+   "episode": 60,
+   "sentence": "213-215 (Shō/Arrow vs Faerie thread — re-tread of chapters already partially shown in ep 59), 216",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 213,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "213-215 (Shō/Arrow vs Faerie thread — re-tread of chapters already partially shown in ep 59)"
+    },
+    {
+     "chapter": 214,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "213-215 (Shō/Arrow vs Faerie thread — re-tread of chapters already partially shown in ep 59)"
+    },
+    {
+     "chapter": 215,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "213-215 (Shō/Arrow vs Faerie thread — re-tread of chapters already partially shown in ep 59)"
+    },
+    {
+     "chapter": 216,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "216"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "The words call 213-215 a re-tread of chapters partly shown in ep 59, but the thread is ep 59's other half, so not marked reshown."
+  }
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "series_id": "shugo-chara",
+ "lists": [
+  {
+   "episode": 1,
+   "sentence": "1-2",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 1,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "1-2"
+    },
+    {
+     "chapter": 2,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "1-2"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Partner eps 43/44 are '26 (pt.1)'/'26 (pt.2)', yet their 'common' lists name 1 and 2; the words give no overlap with 1-2, so nothing changes. Ep 2 names ch 2 bare."
+  },
+  {
+   "episode": 2,
+   "sentence": "2",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 2,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "2"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 1 '1-2' also names ch 2, bare."
+  },
+  {
+   "episode": 43,
+   "sentence": "26 (pt.1)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 26,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "pt.1",
+     "read_from": "26 (pt.1)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 1,
+     "why": "part number (pt.1), not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "Ep 44 has 26 (pt.2)."
+  },
+  {
+   "episode": 44,
+   "sentence": "26 (pt.2)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 26,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "pt.2",
+     "read_from": "26 (pt.2)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 2,
+     "why": "part number (pt.2), not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "Ep 43 has 26 (pt.1)."
+  },
+  {
+   "episode": 75,
+   "sentence": "29",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 29,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "29"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Chs 29 also in eps 76 and 77 (bare / part-worded in 77 only for ch 30)."
+  },
+  {
+   "episode": 76,
+   "sentence": "29-30",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 29,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "29-30"
+    },
+    {
+     "chapter": 30,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "29-30"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 77 '29-30 (bulk 30)' also names 29 and 30; its words do not make 29 or 30 a share of this list's boundary."
+  },
+  {
+   "episode": 77,
+   "sentence": "29-30 (bulk 30)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 29,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "29-30"
+    },
+    {
+     "chapter": 30,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "bulk 30",
+     "read_from": "bulk 30"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "'(bulk 30)' read as the bulk of ch 30: partially_adapted on 30; 29 bare. Ep 79 follows with ch 30."
+  },
+  {
+   "episode": 79,
+   "sentence": "30-31",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 30,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "30-31"
+    },
+    {
+     "chapter": 31,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "30-31"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Split at the boundary: ep 77 (before) has \"29-30 (bulk 30)\", so 30 is partially_adapted here too."
+  },
+  {
+   "episode": 80,
+   "sentence": "31-32 (32 first part)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 31,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "31-32"
+    },
+    {
+     "chapter": 32,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "first part",
+     "read_from": "32 first part"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Note on this list: ch 32 split, remainder in ep 97."
+  },
+  {
+   "episode": 97,
+   "sentence": "32-33",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 32,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "32-33"
+    },
+    {
+     "chapter": 33,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "32-33"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Split at the boundary: ep 80 (before) has \"31-32 (32 first part)\", so 32 is partially_adapted here (remainder)."
+  }
+ ]
+}

@@ -1,0 +1,3429 @@
+{
+  "series_id": "kingdom",
+  "title": "Kingdom",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "The Nameless Boy",
+      "episode_type": "canon",
+      "sentence": "1-2, 5 (p.13-19)",
+      "wait": "worded_entry",
+      "why": "5 (p.13-19)",
+      "writer": "manual",
+      "start": 1,
+      "end": 2,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "5",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch 5 p.13-19 (Sei Kyou intro) pulled forward into ep1; ep3 shows p.1-11 (fandom episode pages; pcafe dual-lists 5 only via ep3)"
+        }
+      ],
+      "before": [],
+      "after": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "3-4 (p.1-16)",
+          "start": 3,
+          "end": 4
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "4 (p.17), 5 (p.1-11), 6-7, 8 (p.4-8)",
+          "start": 5,
+          "end": 7
+        }
+      ],
+      "partners": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "4 (p.17), 5 (p.1-11), 6-7, 8 (p.4-8)",
+          "start": 5,
+          "end": 7,
+          "common": [
+            5
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 2,
+      "episode_title": "An Encounter With Destiny",
+      "episode_type": "canon",
+      "sentence": "3-4 (p.1-16)",
+      "wait": "worded_entry",
+      "why": "3-4 (p.1-16)",
+      "writer": "manual",
+      "start": 3,
+      "end": 4,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-2, 5 (p.13-19)",
+          "start": 1,
+          "end": 2
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "4 (p.17), 5 (p.1-11), 6-7, 8 (p.4-8)",
+          "start": 5,
+          "end": 7
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "8 (p.9-18), 9, 10 (p.1-13)",
+          "start": 8,
+          "end": 10
+        }
+      ],
+      "partners": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "4 (p.17), 5 (p.1-11), 6-7, 8 (p.4-8)",
+          "start": 5,
+          "end": 7,
+          "common": [
+            4
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 3,
+      "episode_title": "For a Friend",
+      "episode_type": "canon",
+      "sentence": "4 (p.17), 5 (p.1-11), 6-7, 8 (p.4-8)",
+      "wait": "worded_entry",
+      "why": "4 (p.17)",
+      "writer": "manual",
+      "start": 5,
+      "end": 7,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "5",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch 5 p.13-19 (Sei Kyou intro) pulled forward into ep1; ep3 shows p.1-11 (fandom episode pages; pcafe dual-lists 5 only via ep3)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-2, 5 (p.13-19)",
+          "start": 1,
+          "end": 2
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "3-4 (p.1-16)",
+          "start": 3,
+          "end": 4
+        }
+      ],
+      "after": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "8 (p.9-18), 9, 10 (p.1-13)",
+          "start": 8,
+          "end": 10
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "10 (p.13-18), 11-12, 13 (p.5-16)",
+          "start": 10,
+          "end": 13
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "3-4 (p.1-16)",
+          "start": 3,
+          "end": 4,
+          "common": [
+            4
+          ]
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "8 (p.9-18), 9, 10 (p.1-13)",
+          "start": 8,
+          "end": 10,
+          "common": [
+            8
+          ]
+        },
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-2, 5 (p.13-19)",
+          "start": 1,
+          "end": 2,
+          "common": [
+            5
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 4,
+      "episode_title": "The King And The Sword",
+      "episode_type": "canon",
+      "sentence": "8 (p.9-18), 9, 10 (p.1-13)",
+      "wait": "worded_entry",
+      "why": "8 (p.9-18)",
+      "writer": "manual",
+      "start": 8,
+      "end": 10,
+      "notes": [],
+      "before": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "3-4 (p.1-16)",
+          "start": 3,
+          "end": 4
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "4 (p.17), 5 (p.1-11), 6-7, 8 (p.4-8)",
+          "start": 5,
+          "end": 7
+        }
+      ],
+      "after": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "10 (p.13-18), 11-12, 13 (p.5-16)",
+          "start": 10,
+          "end": 13
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "13 (p.1-5), 14-15",
+          "start": 14,
+          "end": 15
+        }
+      ],
+      "partners": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "4 (p.17), 5 (p.1-11), 6-7, 8 (p.4-8)",
+          "start": 5,
+          "end": 7,
+          "common": [
+            8
+          ]
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "10 (p.13-18), 11-12, 13 (p.5-16)",
+          "start": 10,
+          "end": 13,
+          "common": [
+            10
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 5,
+      "episode_title": "Unbroken Heart",
+      "episode_type": "canon",
+      "sentence": "10 (p.13-18), 11-12, 13 (p.5-16)",
+      "wait": "worded_entry",
+      "why": "10 (p.13-18)",
+      "writer": "manual",
+      "start": 10,
+      "end": 13,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "13",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): fandom splits ch 13 oddly: p.5-16 in ep5, p.1-5 opening ep6; pcafe assigns 13 wholly to ep6 — unresolved page ordering"
+        }
+      ],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "4 (p.17), 5 (p.1-11), 6-7, 8 (p.4-8)",
+          "start": 5,
+          "end": 7
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "8 (p.9-18), 9, 10 (p.1-13)",
+          "start": 8,
+          "end": 10
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "13 (p.1-5), 14-15",
+          "start": 14,
+          "end": 15
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "16-18, 19 (p.9-10)",
+          "start": 16,
+          "end": 18
+        }
+      ],
+      "partners": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "8 (p.9-18), 9, 10 (p.1-13)",
+          "start": 8,
+          "end": 10,
+          "common": [
+            10
+          ]
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "13 (p.1-5), 14-15",
+          "start": 14,
+          "end": 15,
+          "common": [
+            13
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 6,
+      "episode_title": "The Path To Becoming A General",
+      "episode_type": "canon",
+      "sentence": "13 (p.1-5), 14-15",
+      "wait": "worded_entry",
+      "why": "13 (p.1-5)",
+      "writer": "manual",
+      "start": 14,
+      "end": 15,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "13",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): fandom splits ch 13 oddly: p.5-16 in ep5, p.1-5 opening ep6; pcafe assigns 13 wholly to ep6 — unresolved page ordering"
+        }
+      ],
+      "before": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "8 (p.9-18), 9, 10 (p.1-13)",
+          "start": 8,
+          "end": 10
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "10 (p.13-18), 11-12, 13 (p.5-16)",
+          "start": 10,
+          "end": 13
+        }
+      ],
+      "after": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "16-18, 19 (p.9-10)",
+          "start": 16,
+          "end": 18
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "19 (p.1-8), 20-21, 22 (p.11-18)",
+          "start": 19,
+          "end": 22
+        }
+      ],
+      "partners": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "10 (p.13-18), 11-12, 13 (p.5-16)",
+          "start": 10,
+          "end": 13,
+          "common": [
+            13
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 7,
+      "episode_title": "The Fearsome Folk Of The Mountains",
+      "episode_type": "canon",
+      "sentence": "16-18, 19 (p.9-10)",
+      "wait": "worded_entry",
+      "why": "19 (p.9-10)",
+      "writer": "manual",
+      "start": 16,
+      "end": 18,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "19",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch 19 p.9-10 shown as a 2-page flashforward closing ep7; ep8 opens with 19 p.1-8 (fandom)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "10 (p.13-18), 11-12, 13 (p.5-16)",
+          "start": 10,
+          "end": 13
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "13 (p.1-5), 14-15",
+          "start": 14,
+          "end": 15
+        }
+      ],
+      "after": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "19 (p.1-8), 20-21, 22 (p.11-18)",
+          "start": 19,
+          "end": 22
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "23-25",
+          "start": 23,
+          "end": 25
+        }
+      ],
+      "partners": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "19 (p.1-8), 20-21, 22 (p.11-18)",
+          "start": 19,
+          "end": 22,
+          "common": [
+            19
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 8,
+      "episode_title": "Each One's Great General",
+      "episode_type": "canon",
+      "sentence": "19 (p.1-8), 20-21, 22 (p.11-18)",
+      "wait": "worded_entry",
+      "why": "19 (p.1-8)",
+      "writer": "manual",
+      "start": 19,
+      "end": 22,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "19",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch 19 p.9-10 shown as a 2-page flashforward closing ep7; ep8 opens with 19 p.1-8 (fandom)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "13 (p.1-5), 14-15",
+          "start": 14,
+          "end": 15
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "16-18, 19 (p.9-10)",
+          "start": 16,
+          "end": 18
+        }
+      ],
+      "after": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "23-25",
+          "start": 23,
+          "end": 25
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "26-29",
+          "start": 26,
+          "end": 29
+        }
+      ],
+      "partners": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "16-18, 19 (p.9-10)",
+          "start": 16,
+          "end": 18,
+          "common": [
+            19
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 11,
+      "episode_title": "A Fierce Battle Begins",
+      "episode_type": "canon",
+      "sentence": "30-33 (33 part)",
+      "wait": "worded_entry",
+      "why": "30-33 (33 part)",
+      "writer": "manual",
+      "start": 30,
+      "end": 33,
+      "notes": [],
+      "before": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "23-25",
+          "start": 23,
+          "end": 25
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "26-29",
+          "start": 26,
+          "end": 29
+        }
+      ],
+      "after": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "33 (tail), 34-36",
+          "start": 34,
+          "end": 36
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "37-40 (40 part)",
+          "start": 37,
+          "end": 40
+        }
+      ],
+      "partners": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "33 (tail), 34-36",
+          "start": 34,
+          "end": 36,
+          "common": [
+            33
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 12,
+      "episode_title": "The Ultimate Sword-Blow",
+      "episode_type": "canon",
+      "sentence": "33 (tail), 34-36",
+      "wait": "worded_entry",
+      "why": "33 (tail)",
+      "writer": "manual",
+      "start": 34,
+      "end": 36,
+      "notes": [],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "26-29",
+          "start": 26,
+          "end": 29
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "30-33 (33 part)",
+          "start": 30,
+          "end": 33
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "37-40 (40 part)",
+          "start": 37,
+          "end": 40
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "40 (tail), 41-44 (44 part)",
+          "start": 41,
+          "end": 44
+        }
+      ],
+      "partners": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "30-33 (33 part)",
+          "start": 30,
+          "end": 33,
+          "common": [
+            33
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 13,
+      "episode_title": "Ran Kai Roars",
+      "episode_type": "canon",
+      "sentence": "37-40 (40 part)",
+      "wait": "worded_entry",
+      "why": "37-40 (40 part)",
+      "writer": "manual",
+      "start": 37,
+      "end": 40,
+      "notes": [],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "30-33 (33 part)",
+          "start": 30,
+          "end": 33
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "33 (tail), 34-36",
+          "start": 34,
+          "end": 36
+        }
+      ],
+      "after": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "40 (tail), 41-44 (44 part)",
+          "start": 41,
+          "end": 44
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "44 (tail), 45-47",
+          "start": 45,
+          "end": 47
+        }
+      ],
+      "partners": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "40 (tail), 41-44 (44 part)",
+          "start": 41,
+          "end": 44,
+          "common": [
+            40
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 14,
+      "episode_title": "The Strength Of The Sword",
+      "episode_type": "canon",
+      "sentence": "40 (tail), 41-44 (44 part)",
+      "wait": "worded_entry",
+      "why": "40 (tail)",
+      "writer": "manual",
+      "start": 41,
+      "end": 44,
+      "notes": [],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "33 (tail), 34-36",
+          "start": 34,
+          "end": 36
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "37-40 (40 part)",
+          "start": 37,
+          "end": 40
+        }
+      ],
+      "after": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "44 (tail), 45-47",
+          "start": 45,
+          "end": 47
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "48, 96-100",
+          "start": 48,
+          "end": 100
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "37-40 (40 part)",
+          "start": 37,
+          "end": 40,
+          "common": [
+            40
+          ]
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "44 (tail), 45-47",
+          "start": 45,
+          "end": 47,
+          "common": [
+            44
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 15,
+      "episode_title": "The Qualities Of A King",
+      "episode_type": "canon",
+      "sentence": "44 (tail), 45-47",
+      "wait": "worded_entry",
+      "why": "44 (tail)",
+      "writer": "manual",
+      "start": 45,
+      "end": 47,
+      "notes": [],
+      "before": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "37-40 (40 part)",
+          "start": 37,
+          "end": 40
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "40 (tail), 41-44 (44 part)",
+          "start": 41,
+          "end": 44
+        }
+      ],
+      "after": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "48, 96-100",
+          "start": 48,
+          "end": 100
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "49-52",
+          "start": 49,
+          "end": 52
+        }
+      ],
+      "partners": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "40 (tail), 41-44 (44 part)",
+          "start": 41,
+          "end": 44,
+          "common": [
+            44
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "Ryo Fui",
+      "episode_type": "canon",
+      "sentence": "48, 96-100",
+      "wait": "shared_chapter",
+      "why": "96, also ep 23",
+      "writer": "manual",
+      "start": 48,
+      "end": 100,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "48, 96-100",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ryo Fui-faction intro (96-100, manga-later) grafted onto ch 48 aftermath ahead of the campaign arc (49-73); mainline resumes at 49 in ep17"
+        }
+      ],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "40 (tail), 41-44 (44 part)",
+          "start": 41,
+          "end": 44
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "44 (tail), 45-47",
+          "start": 45,
+          "end": 47
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "49-52",
+          "start": 49,
+          "end": 52
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "53-58",
+          "start": 53,
+          "end": 58
+        }
+      ],
+      "partners": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "94-96 (per fandom), 104 (part)",
+          "start": 104,
+          "end": 104,
+          "common": [
+            96
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 19,
+      "episode_title": "Raging Battle",
+      "episode_type": "canon",
+      "sentence": "59-63 (63 part)",
+      "wait": "worded_entry",
+      "why": "59-63 (63 part)",
+      "writer": "manual",
+      "start": 59,
+      "end": 63,
+      "notes": [],
+      "before": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "49-52",
+          "start": 49,
+          "end": 52
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "53-58",
+          "start": 53,
+          "end": 58
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "63 (tail), 64-67 (67 part)",
+          "start": 64,
+          "end": 67
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "67 (tail), 68-70",
+          "start": 68,
+          "end": 70
+        }
+      ],
+      "partners": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "63 (tail), 64-67 (67 part)",
+          "start": 64,
+          "end": 67,
+          "common": [
+            63
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 20,
+      "episode_title": "Ou Ki Intrudes",
+      "episode_type": "canon",
+      "sentence": "63 (tail), 64-67 (67 part)",
+      "wait": "worded_entry",
+      "why": "63 (tail)",
+      "writer": "manual",
+      "start": 64,
+      "end": 67,
+      "notes": [],
+      "before": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "53-58",
+          "start": 53,
+          "end": 58
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "59-63 (63 part)",
+          "start": 59,
+          "end": 63
+        }
+      ],
+      "after": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "67 (tail), 68-70",
+          "start": 68,
+          "end": 70
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "71-73, 82",
+          "start": 71,
+          "end": 82
+        }
+      ],
+      "partners": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "59-63 (63 part)",
+          "start": 59,
+          "end": 63,
+          "common": [
+            63
+          ]
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "67 (tail), 68-70",
+          "start": 68,
+          "end": 70,
+          "common": [
+            67
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 21,
+      "episode_title": "The Meaning Of General",
+      "episode_type": "canon",
+      "sentence": "67 (tail), 68-70",
+      "wait": "worded_entry",
+      "why": "67 (tail)",
+      "writer": "manual",
+      "start": 68,
+      "end": 70,
+      "notes": [],
+      "before": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "59-63 (63 part)",
+          "start": 59,
+          "end": 63
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "63 (tail), 64-67 (67 part)",
+          "start": 64,
+          "end": 67
+        }
+      ],
+      "after": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "71-73, 82",
+          "start": 71,
+          "end": 82
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "94-96 (per fandom), 104 (part)",
+          "start": 104,
+          "end": 104
+        }
+      ],
+      "partners": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "63 (tail), 64-67 (67 part)",
+          "start": 64,
+          "end": 67,
+          "common": [
+            67
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 22,
+      "episode_title": "Strategical General Vs Instinctual General",
+      "episode_type": "canon",
+      "sentence": "71-73, 82",
+      "wait": "shared_chapter",
+      "why": "82, also ep 48",
+      "writer": "manual",
+      "start": 71,
+      "end": 82,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "82",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ep22 caps the campaign (71-73) with ch 82's return-to-present, skipping the 74-81 flashback that S2 eps 44-48 later graft in (matches existing S2 graft annotations)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "63 (tail), 64-67 (67 part)",
+          "start": 64,
+          "end": 67
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "67 (tail), 68-70",
+          "start": 68,
+          "end": 70
+        }
+      ],
+      "after": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "94-96 (per fandom), 104 (part)",
+          "start": 104,
+          "end": 104
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "104 (tail), 105-107",
+          "start": 105,
+          "end": 107
+        }
+      ],
+      "partners": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "82 (wrap), 185 (tail), 186-187",
+          "start": 186,
+          "end": 187,
+          "common": [
+            82
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 23,
+      "episode_title": "Night Tale",
+      "episode_type": "canon",
+      "sentence": "94-96 (per fandom), 104 (part)",
+      "wait": "worded_entry",
+      "why": "94-96 (per fandom)",
+      "writer": "manual",
+      "start": 104,
+      "end": 104,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "94-96",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): fandom credits fragments of 94-96 to ep23 (mainline is 104); pcafe leaves 94-95 unmapped — assassination-plot body chs 83-95 and 101-103 otherwise unadapted by the anime"
+        }
+      ],
+      "before": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "67 (tail), 68-70",
+          "start": 68,
+          "end": 70
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "71-73, 82",
+          "start": 71,
+          "end": 82
+        }
+      ],
+      "after": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "104 (tail), 105-107",
+          "start": 105,
+          "end": 107
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "108-112 (pcafe leaves 109 unmapped)",
+          "start": 108,
+          "end": 112
+        }
+      ],
+      "partners": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "104 (tail), 105-107",
+          "start": 105,
+          "end": 107,
+          "common": [
+            104
+          ]
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "48, 96-100",
+          "start": 48,
+          "end": 100,
+          "common": [
+            96
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "A New Trial",
+      "episode_type": "canon",
+      "sentence": "104 (tail), 105-107",
+      "wait": "worded_entry",
+      "why": "104 (tail)",
+      "writer": "manual",
+      "start": 105,
+      "end": 107,
+      "notes": [],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "71-73, 82",
+          "start": 71,
+          "end": 82
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "94-96 (per fandom), 104 (part)",
+          "start": 104,
+          "end": 104
+        }
+      ],
+      "after": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "108-112 (pcafe leaves 109 unmapped)",
+          "start": 108,
+          "end": 112
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "112 (tail), 113-118",
+          "start": 113,
+          "end": 118
+        }
+      ],
+      "partners": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "94-96 (per fandom), 104 (part)",
+          "start": 104,
+          "end": 104,
+          "common": [
+            104
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 25,
+      "episode_title": "Appointment",
+      "episode_type": "canon",
+      "sentence": "108-112 (pcafe leaves 109 unmapped)",
+      "wait": "worded_entry",
+      "why": "108-112 (pcafe leaves 109 unmapped)",
+      "writer": "manual",
+      "start": 108,
+      "end": 112,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "109",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): pcafe leaves ch 109 unmapped within ep25's 108-112 span (fandom includes it) — possibly trimmed"
+        }
+      ],
+      "before": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "94-96 (per fandom), 104 (part)",
+          "start": 104,
+          "end": 104
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "104 (tail), 105-107",
+          "start": 105,
+          "end": 107
+        }
+      ],
+      "after": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "112 (tail), 113-118",
+          "start": 113,
+          "end": 118
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "119-124",
+          "start": 119,
+          "end": 124
+        }
+      ],
+      "partners": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "112 (tail), 113-118",
+          "start": 113,
+          "end": 118,
+          "common": [
+            112
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 26,
+      "episode_title": "War God Hou Ken",
+      "episode_type": "canon",
+      "sentence": "112 (tail), 113-118",
+      "wait": "worded_entry",
+      "why": "112 (tail)",
+      "writer": "manual",
+      "start": 113,
+      "end": 118,
+      "notes": [],
+      "before": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "104 (tail), 105-107",
+          "start": 105,
+          "end": 107
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "108-112 (pcafe leaves 109 unmapped)",
+          "start": 108,
+          "end": 112
+        }
+      ],
+      "after": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "119-124",
+          "start": 119,
+          "end": 124
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "124 (tail), 125-129",
+          "start": 125,
+          "end": 129
+        }
+      ],
+      "partners": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "108-112 (pcafe leaves 109 unmapped)",
+          "start": 108,
+          "end": 112,
+          "common": [
+            112
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 27,
+      "episode_title": "Birth Of The Hi Shin Unit",
+      "episode_type": "canon",
+      "sentence": "119-124",
+      "wait": "shared_chapter",
+      "why": "124, also ep 28",
+      "writer": "manual",
+      "start": 119,
+      "end": 124,
+      "notes": [],
+      "before": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "108-112 (pcafe leaves 109 unmapped)",
+          "start": 108,
+          "end": 112
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "112 (tail), 113-118",
+          "start": 113,
+          "end": 118
+        }
+      ],
+      "after": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "124 (tail), 125-129",
+          "start": 125,
+          "end": 129
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "130-135",
+          "start": 130,
+          "end": 135
+        }
+      ],
+      "partners": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "124 (tail), 125-129",
+          "start": 125,
+          "end": 129,
+          "common": [
+            124
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 28,
+      "episode_title": "Ou Ki's Flying Arrow",
+      "episode_type": "canon",
+      "sentence": "124 (tail), 125-129",
+      "wait": "worded_entry",
+      "why": "124 (tail)",
+      "writer": "manual",
+      "start": 125,
+      "end": 129,
+      "notes": [],
+      "before": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "112 (tail), 113-118",
+          "start": 113,
+          "end": 118
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "119-124",
+          "start": 119,
+          "end": 124
+        }
+      ],
+      "after": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "130-135",
+          "start": 130,
+          "end": 135
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "136-139",
+          "start": 136,
+          "end": 139
+        }
+      ],
+      "partners": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "119-124",
+          "start": 119,
+          "end": 124,
+          "common": [
+            124
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 32,
+      "episode_title": "The Hi Shin Unit Flees",
+      "episode_type": "canon",
+      "sentence": "146-149",
+      "wait": "shared_chapter",
+      "why": "149, also ep 33",
+      "writer": "manual",
+      "start": 146,
+      "end": 149,
+      "notes": [],
+      "before": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "136-139",
+          "start": 136,
+          "end": 139
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "140-145",
+          "start": 140,
+          "end": 145
+        }
+      ],
+      "after": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "149 (tail), 150-154",
+          "start": 150,
+          "end": 154
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "155-158",
+          "start": 155,
+          "end": 158
+        }
+      ],
+      "partners": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "149 (tail), 150-154",
+          "start": 150,
+          "end": 154,
+          "common": [
+            149
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 33,
+      "episode_title": "Ou Ki Takes To The Field!",
+      "episode_type": "canon",
+      "sentence": "149 (tail), 150-154",
+      "wait": "worded_entry",
+      "why": "149 (tail)",
+      "writer": "manual",
+      "start": 150,
+      "end": 154,
+      "notes": [],
+      "before": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "140-145",
+          "start": 140,
+          "end": 145
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "146-149",
+          "start": 146,
+          "end": 149
+        }
+      ],
+      "after": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "155-158",
+          "start": 155,
+          "end": 158
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "159-162",
+          "start": 159,
+          "end": 162
+        }
+      ],
+      "partners": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "146-149",
+          "start": 146,
+          "end": 149,
+          "common": [
+            149
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 37,
+      "episode_title": "I Am At The Verge Of Death",
+      "episode_type": "canon",
+      "sentence": "167-170 (170 part)",
+      "wait": "worded_entry",
+      "why": "167-170 (170 part)",
+      "writer": "manual",
+      "start": 167,
+      "end": 170,
+      "notes": [],
+      "before": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "159-162",
+          "start": 159,
+          "end": 162
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "163-166",
+          "start": 163,
+          "end": 166
+        }
+      ],
+      "after": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 173
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "174",
+          "start": 174,
+          "end": 174
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 43,
+      "episode_title": "A Third Force",
+      "episode_type": "canon",
+      "sentence": "182-183, 184 (head)",
+      "wait": "worded_entry",
+      "why": "184 (head)",
+      "writer": "manual",
+      "start": 182,
+      "end": 184,
+      "notes": [],
+      "before": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "178-179",
+          "start": 178,
+          "end": 179
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "180-181",
+          "start": 180,
+          "end": 181
+        }
+      ],
+      "after": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "74, 184-185",
+          "start": 184,
+          "end": 185
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "75-76",
+          "start": 75,
+          "end": 76
+        }
+      ],
+      "partners": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "74, 184-185",
+          "start": 184,
+          "end": 185,
+          "common": [
+            184
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 44,
+      "episode_title": "Beautiful Venom",
+      "episode_type": "canon",
+      "sentence": "74, 184-185",
+      "wait": "outside_start_end",
+      "why": "74 outside 184 to 185",
+      "writer": "manual",
+      "start": 184,
+      "end": 185,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "74-82",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Sei's Kantan-childhood / Escape-from-Zhao flashback (vol 7-8), skipped by S1, is grafted into the Third Faction arc: 74 in ep44 (intro), 75-76 ep45, 77-79 ep46, 80-81 ep47, 82 wrap in ep48; mainline holds at ch 185 across eps 45-47 (subculview: 'Sei's Past 7巻74話〜8巻81話 -> S2 eps 7-9')."
+        }
+      ],
+      "before": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "180-181",
+          "start": 180,
+          "end": 181
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "182-183, 184 (head)",
+          "start": 182,
+          "end": 184
+        }
+      ],
+      "after": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "75-76",
+          "start": 75,
+          "end": 76
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "77-79",
+          "start": 77,
+          "end": 79
+        }
+      ],
+      "partners": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "182-183, 184 (head)",
+          "start": 182,
+          "end": 184,
+          "common": [
+            184
+          ]
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "82 (wrap), 185 (tail), 186-187",
+          "start": 186,
+          "end": 187,
+          "common": [
+            185
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 46,
+      "episode_title": "Ei Sei and Shika",
+      "episode_type": "canon",
+      "sentence": "77-79",
+      "wait": "shared_chapter",
+      "why": "79, also ep 47",
+      "writer": "manual",
+      "start": 77,
+      "end": 79,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "74-82",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Sei's Kantan-childhood / Escape-from-Zhao flashback (vol 7-8), skipped by S1, is grafted into the Third Faction arc: 74 in ep44 (intro), 75-76 ep45, 77-79 ep46, 80-81 ep47, 82 wrap in ep48; mainline holds at ch 185 across eps 45-47 (subculview: 'Sei's Past 7巻74話〜8巻81話 -> S2 eps 7-9')."
+        }
+      ],
+      "before": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "74, 184-185",
+          "start": 184,
+          "end": 185
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "75-76",
+          "start": 75,
+          "end": 76
+        }
+      ],
+      "after": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "79 (tail), 80-81",
+          "start": 80,
+          "end": 81
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "82 (wrap), 185 (tail), 186-187",
+          "start": 186,
+          "end": 187
+        }
+      ],
+      "partners": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "79 (tail), 80-81",
+          "start": 80,
+          "end": 81,
+          "common": [
+            79
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 47,
+      "episode_title": "Binding Wish",
+      "episode_type": "canon",
+      "sentence": "79 (tail), 80-81",
+      "wait": "worded_entry",
+      "why": "79 (tail)",
+      "writer": "manual",
+      "start": 80,
+      "end": 81,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "74-82",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Sei's Kantan-childhood / Escape-from-Zhao flashback (vol 7-8), skipped by S1, is grafted into the Third Faction arc: 74 in ep44 (intro), 75-76 ep45, 77-79 ep46, 80-81 ep47, 82 wrap in ep48; mainline holds at ch 185 across eps 45-47 (subculview: 'Sei's Past 7巻74話〜8巻81話 -> S2 eps 7-9')."
+        }
+      ],
+      "before": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "75-76",
+          "start": 75,
+          "end": 76
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "77-79",
+          "start": 77,
+          "end": 79
+        }
+      ],
+      "after": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "82 (wrap), 185 (tail), 186-187",
+          "start": 186,
+          "end": 187
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "187-189, 190 (head)",
+          "start": 187,
+          "end": 190
+        }
+      ],
+      "partners": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "77-79",
+          "start": 77,
+          "end": 79,
+          "common": [
+            79
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 48,
+      "episode_title": "Broken Love",
+      "episode_type": "canon",
+      "sentence": "82 (wrap), 185 (tail), 186-187",
+      "wait": "worded_entry",
+      "why": "82 (wrap)",
+      "writer": "manual",
+      "start": 186,
+      "end": 187,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "74-82",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Sei's Kantan-childhood / Escape-from-Zhao flashback (vol 7-8), skipped by S1, is grafted into the Third Faction arc: 74 in ep44 (intro), 75-76 ep45, 77-79 ep46, 80-81 ep47, 82 wrap in ep48; mainline holds at ch 185 across eps 45-47 (subculview: 'Sei's Past 7巻74話〜8巻81話 -> S2 eps 7-9')."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "185-191",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): palace thread (Kou/You, Queen Mother-Ryo Fui, 185-188) interleaved with the Sanyou opening (189-191): sources split 188/189 across eps 48-50 (fandom 48: 185-187, 49: 187-190, 50: 189-191; pcafe 186->48, 187->49, 188->50, 189->48 (sic), 190-191->50)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "77-79",
+          "start": 77,
+          "end": 79
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "79 (tail), 80-81",
+          "start": 80,
+          "end": 81
+        }
+      ],
+      "after": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "187-189, 190 (head)",
+          "start": 187,
+          "end": 190
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "188 (palace: Ryo Fui-Queen Mother exposed), 189 (tail), 190-191",
+          "start": 190,
+          "end": 191
+        }
+      ],
+      "partners": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "187-189, 190 (head)",
+          "start": 187,
+          "end": 190,
+          "common": [
+            187
+          ]
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "74, 184-185",
+          "start": 184,
+          "end": 185,
+          "common": [
+            185
+          ]
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "71-73, 82",
+          "start": 71,
+          "end": 82,
+          "common": [
+            82
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 49,
+      "episode_title": "Assemblage",
+      "episode_type": "canon",
+      "sentence": "187-189, 190 (head)",
+      "wait": "worded_entry",
+      "why": "190 (head)",
+      "writer": "manual",
+      "start": 187,
+      "end": 190,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "185-191",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): palace thread (Kou/You, Queen Mother-Ryo Fui, 185-188) interleaved with the Sanyou opening (189-191): sources split 188/189 across eps 48-50 (fandom 48: 185-187, 49: 187-190, 50: 189-191; pcafe 186->48, 187->49, 188->50, 189->48 (sic), 190-191->50)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "79 (tail), 80-81",
+          "start": 80,
+          "end": 81
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "82 (wrap), 185 (tail), 186-187",
+          "start": 186,
+          "end": 187
+        }
+      ],
+      "after": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "188 (palace: Ryo Fui-Queen Mother exposed), 189 (tail), 190-191",
+          "start": 190,
+          "end": 191
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "191 (tail), 192-193",
+          "start": 192,
+          "end": 193
+        }
+      ],
+      "partners": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "82 (wrap), 185 (tail), 186-187",
+          "start": 186,
+          "end": 187,
+          "common": [
+            187
+          ]
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "188 (palace: Ryo Fui-Queen Mother exposed), 189 (tail), 190-191",
+          "start": 190,
+          "end": 191,
+          "common": [
+            188,
+            189,
+            190
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 50,
+      "episode_title": "Siege of Kourou Castle",
+      "episode_type": "canon",
+      "sentence": "188 (palace: Ryo Fui-Queen Mother exposed), 189 (tail), 190-191",
+      "wait": "worded_entry",
+      "why": "188 (palace: Ryo Fui-Queen Mother exposed)",
+      "writer": "manual",
+      "start": 190,
+      "end": 191,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "185-191",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): palace thread (Kou/You, Queen Mother-Ryo Fui, 185-188) interleaved with the Sanyou opening (189-191): sources split 188/189 across eps 48-50 (fandom 48: 185-187, 49: 187-190, 50: 189-191; pcafe 186->48, 187->49, 188->50, 189->48 (sic), 190-191->50)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "82 (wrap), 185 (tail), 186-187",
+          "start": 186,
+          "end": 187
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "187-189, 190 (head)",
+          "start": 187,
+          "end": 190
+        }
+      ],
+      "after": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "191 (tail), 192-193",
+          "start": 192,
+          "end": 193
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "194-195",
+          "start": 194,
+          "end": 195
+        }
+      ],
+      "partners": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "187-189, 190 (head)",
+          "start": 187,
+          "end": 190,
+          "common": [
+            188,
+            189,
+            190
+          ]
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "191 (tail), 192-193",
+          "start": 192,
+          "end": 193,
+          "common": [
+            191
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 51,
+      "episode_title": "My Way of Fighting",
+      "episode_type": "canon",
+      "sentence": "191 (tail), 192-193",
+      "wait": "worded_entry",
+      "why": "191 (tail)",
+      "writer": "manual",
+      "start": 192,
+      "end": 193,
+      "notes": [],
+      "before": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "187-189, 190 (head)",
+          "start": 187,
+          "end": 190
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "188 (palace: Ryo Fui-Queen Mother exposed), 189 (tail), 190-191",
+          "start": 190,
+          "end": 191
+        }
+      ],
+      "after": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "194-195",
+          "start": 194,
+          "end": 195
+        },
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "196-197",
+          "start": 196,
+          "end": 197
+        }
+      ],
+      "partners": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "188 (palace: Ryo Fui-Queen Mother exposed), 189 (tail), 190-191",
+          "start": 190,
+          "end": 191,
+          "common": [
+            191
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 53,
+      "episode_title": "Air of a Military Commander",
+      "episode_type": "canon",
+      "sentence": "196-197",
+      "wait": "shared_chapter",
+      "why": "197, also ep 54",
+      "writer": "manual",
+      "start": 196,
+      "end": 197,
+      "notes": [],
+      "before": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "191 (tail), 192-193",
+          "start": 192,
+          "end": 193
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "194-195",
+          "start": 194,
+          "end": 195
+        }
+      ],
+      "after": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "197 (tail), 198-200",
+          "start": 198,
+          "end": 200
+        },
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "201-202",
+          "start": 201,
+          "end": 202
+        }
+      ],
+      "partners": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "197 (tail), 198-200",
+          "start": 198,
+          "end": 200,
+          "common": [
+            197
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 54,
+      "episode_title": "Midnight Great General",
+      "episode_type": "canon",
+      "sentence": "197 (tail), 198-200",
+      "wait": "worded_entry",
+      "why": "197 (tail)",
+      "writer": "manual",
+      "start": 198,
+      "end": 200,
+      "notes": [],
+      "before": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "194-195",
+          "start": 194,
+          "end": 195
+        },
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "196-197",
+          "start": 196,
+          "end": 197
+        }
+      ],
+      "after": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "201-202",
+          "start": 201,
+          "end": 202
+        },
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "203-204",
+          "start": 203,
+          "end": 204
+        }
+      ],
+      "partners": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "196-197",
+          "start": 196,
+          "end": 197,
+          "common": [
+            197
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 59,
+      "episode_title": "The Thief vs. The Strategist",
+      "episode_type": "canon",
+      "sentence": "211-213",
+      "wait": "shared_chapter",
+      "why": "213, also ep 60",
+      "writer": "manual",
+      "start": 211,
+      "end": 213,
+      "notes": [],
+      "before": [
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "205-207",
+          "start": 205,
+          "end": 207
+        },
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "208-210",
+          "start": 208,
+          "end": 210
+        }
+      ],
+      "after": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "213 (tail), 214, 215 (head)",
+          "start": 214,
+          "end": 215
+        },
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "215-217",
+          "start": 215,
+          "end": 217
+        }
+      ],
+      "partners": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "213 (tail), 214, 215 (head)",
+          "start": 214,
+          "end": 215,
+          "common": [
+            213
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 60,
+      "episode_title": "Mou Ten's Proposal",
+      "episode_type": "canon",
+      "sentence": "213 (tail), 214, 215 (head)",
+      "wait": "worded_entry",
+      "why": "213 (tail)",
+      "writer": "manual",
+      "start": 214,
+      "end": 215,
+      "notes": [],
+      "before": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "208-210",
+          "start": 208,
+          "end": 210
+        },
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "211-213",
+          "start": 211,
+          "end": 213
+        }
+      ],
+      "after": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "215-217",
+          "start": 215,
+          "end": 217
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "218-219, 220 (head)",
+          "start": 218,
+          "end": 220
+        }
+      ],
+      "partners": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "211-213",
+          "start": 211,
+          "end": 213,
+          "common": [
+            213
+          ]
+        },
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "215-217",
+          "start": 215,
+          "end": 217,
+          "common": [
+            215
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 61,
+      "episode_title": "United Front of Three Units",
+      "episode_type": "canon",
+      "sentence": "215-217",
+      "wait": "shared_chapter",
+      "why": "215, also ep 60",
+      "writer": "manual",
+      "start": 215,
+      "end": 217,
+      "notes": [],
+      "before": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "211-213",
+          "start": 211,
+          "end": 213
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "213 (tail), 214, 215 (head)",
+          "start": 214,
+          "end": 215
+        }
+      ],
+      "after": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "218-219, 220 (head)",
+          "start": 218,
+          "end": 220
+        },
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "220-221, 222 (head)",
+          "start": 220,
+          "end": 222
+        }
+      ],
+      "partners": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "213 (tail), 214, 215 (head)",
+          "start": 214,
+          "end": 215,
+          "common": [
+            215
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 62,
+      "episode_title": "A Wall That Must be Overcome",
+      "episode_type": "canon",
+      "sentence": "218-219, 220 (head)",
+      "wait": "worded_entry",
+      "why": "220 (head)",
+      "writer": "manual",
+      "start": 218,
+      "end": 220,
+      "notes": [],
+      "before": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "213 (tail), 214, 215 (head)",
+          "start": 214,
+          "end": 215
+        },
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "215-217",
+          "start": 215,
+          "end": 217
+        }
+      ],
+      "after": [
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "220-221, 222 (head)",
+          "start": 220,
+          "end": 222
+        },
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "222-224",
+          "start": 222,
+          "end": 224
+        }
+      ],
+      "partners": [
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "220-221, 222 (head)",
+          "start": 220,
+          "end": 222,
+          "common": [
+            220
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 63,
+      "episode_title": "Double Bluff",
+      "episode_type": "canon",
+      "sentence": "220-221, 222 (head)",
+      "wait": "worded_entry",
+      "why": "222 (head)",
+      "writer": "manual",
+      "start": 220,
+      "end": 222,
+      "notes": [],
+      "before": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "215-217",
+          "start": 215,
+          "end": 217
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "218-219, 220 (head)",
+          "start": 218,
+          "end": 220
+        }
+      ],
+      "after": [
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "222-224",
+          "start": 222,
+          "end": 224
+        },
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": "224 (tail), 225, 226 (p.1-8)",
+          "start": 225,
+          "end": 226
+        }
+      ],
+      "partners": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "218-219, 220 (head)",
+          "start": 218,
+          "end": 220,
+          "common": [
+            220
+          ]
+        },
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "222-224",
+          "start": 222,
+          "end": 224,
+          "common": [
+            222
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 64,
+      "episode_title": "The Caliber of a General",
+      "episode_type": "canon",
+      "sentence": "222-224",
+      "wait": "shared_chapter",
+      "why": "222, also ep 63",
+      "writer": "manual",
+      "start": 222,
+      "end": 224,
+      "notes": [],
+      "before": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "218-219, 220 (head)",
+          "start": 218,
+          "end": 220
+        },
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "220-221, 222 (head)",
+          "start": 220,
+          "end": 222
+        }
+      ],
+      "after": [
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": "224 (tail), 225, 226 (p.1-8)",
+          "start": 225,
+          "end": 226
+        },
+        {
+          "episode": 66,
+          "episode_type": "canon",
+          "sentence": "227-229",
+          "start": 227,
+          "end": 229
+        }
+      ],
+      "partners": [
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "220-221, 222 (head)",
+          "start": 220,
+          "end": 222,
+          "common": [
+            222
+          ]
+        },
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": "224 (tail), 225, 226 (p.1-8)",
+          "start": 225,
+          "end": 226,
+          "common": [
+            224
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 65,
+      "episode_title": "The Hour of Conclusion",
+      "episode_type": "canon",
+      "sentence": "224 (tail), 225, 226 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "224 (tail)",
+      "writer": "manual",
+      "start": 225,
+      "end": 226,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "226",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): fandom lists 226 p.1-8 in ep65 and 227-229 in ep66; 226 p.9-18 (Ren Pa / Mou Gou banter) unaccounted - likely trimmed."
+        }
+      ],
+      "before": [
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "220-221, 222 (head)",
+          "start": 220,
+          "end": 222
+        },
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "222-224",
+          "start": 222,
+          "end": 224
+        }
+      ],
+      "after": [
+        {
+          "episode": 66,
+          "episode_type": "canon",
+          "sentence": "227-229",
+          "start": 227,
+          "end": 229
+        },
+        {
+          "episode": 67,
+          "episode_type": "canon",
+          "sentence": "230-231",
+          "start": 230,
+          "end": 231
+        }
+      ],
+      "partners": [
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "222-224",
+          "start": 222,
+          "end": 224,
+          "common": [
+            224
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 67,
+      "episode_title": "A Single Moment",
+      "episode_type": "canon",
+      "sentence": "230-231",
+      "wait": "shared_chapter",
+      "why": "231, also ep 68",
+      "writer": "manual",
+      "start": 230,
+      "end": 231,
+      "notes": [],
+      "before": [
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": "224 (tail), 225, 226 (p.1-8)",
+          "start": 225,
+          "end": 226
+        },
+        {
+          "episode": 66,
+          "episode_type": "canon",
+          "sentence": "227-229",
+          "start": 227,
+          "end": 229
+        }
+      ],
+      "after": [
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "231 (tail), 232-233",
+          "start": 232,
+          "end": 233
+        },
+        {
+          "episode": 69,
+          "episode_type": "canon",
+          "sentence": "233 (tail), 234-236",
+          "start": 234,
+          "end": 236
+        }
+      ],
+      "partners": [
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "231 (tail), 232-233",
+          "start": 232,
+          "end": 233,
+          "common": [
+            231
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 68,
+      "episode_title": "Precious Comrades",
+      "episode_type": "canon",
+      "sentence": "231 (tail), 232-233",
+      "wait": "worded_entry",
+      "why": "231 (tail)",
+      "writer": "manual",
+      "start": 232,
+      "end": 233,
+      "notes": [],
+      "before": [
+        {
+          "episode": 66,
+          "episode_type": "canon",
+          "sentence": "227-229",
+          "start": 227,
+          "end": 229
+        },
+        {
+          "episode": 67,
+          "episode_type": "canon",
+          "sentence": "230-231",
+          "start": 230,
+          "end": 231
+        }
+      ],
+      "after": [
+        {
+          "episode": 69,
+          "episode_type": "canon",
+          "sentence": "233 (tail), 234-236",
+          "start": 234,
+          "end": 236
+        },
+        {
+          "episode": 70,
+          "episode_type": "canon",
+          "sentence": "236 (tail), 237-239, 240 (head)",
+          "start": 237,
+          "end": 240
+        }
+      ],
+      "partners": [
+        {
+          "episode": 67,
+          "episode_type": "canon",
+          "sentence": "230-231",
+          "start": 230,
+          "end": 231,
+          "common": [
+            231
+          ]
+        },
+        {
+          "episode": 69,
+          "episode_type": "canon",
+          "sentence": "233 (tail), 234-236",
+          "start": 234,
+          "end": 236,
+          "common": [
+            233
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 69,
+      "episode_title": "Mou Gou, Standing Firm",
+      "episode_type": "canon",
+      "sentence": "233 (tail), 234-236",
+      "wait": "worded_entry",
+      "why": "233 (tail)",
+      "writer": "manual",
+      "start": 234,
+      "end": 236,
+      "notes": [],
+      "before": [
+        {
+          "episode": 67,
+          "episode_type": "canon",
+          "sentence": "230-231",
+          "start": 230,
+          "end": 231
+        },
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "231 (tail), 232-233",
+          "start": 232,
+          "end": 233
+        }
+      ],
+      "after": [
+        {
+          "episode": 70,
+          "episode_type": "canon",
+          "sentence": "236 (tail), 237-239, 240 (head)",
+          "start": 237,
+          "end": 240
+        },
+        {
+          "episode": 71,
+          "episode_type": "canon",
+          "sentence": "240-242",
+          "start": 240,
+          "end": 242
+        }
+      ],
+      "partners": [
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "231 (tail), 232-233",
+          "start": 232,
+          "end": 233,
+          "common": [
+            233
+          ]
+        },
+        {
+          "episode": 70,
+          "episode_type": "canon",
+          "sentence": "236 (tail), 237-239, 240 (head)",
+          "start": 237,
+          "end": 240,
+          "common": [
+            236
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 70,
+      "episode_title": "Unfading Era",
+      "episode_type": "canon",
+      "sentence": "236 (tail), 237-239, 240 (head)",
+      "wait": "worded_entry",
+      "why": "236 (tail)",
+      "writer": "manual",
+      "start": 237,
+      "end": 240,
+      "notes": [],
+      "before": [
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "231 (tail), 232-233",
+          "start": 232,
+          "end": 233
+        },
+        {
+          "episode": 69,
+          "episode_type": "canon",
+          "sentence": "233 (tail), 234-236",
+          "start": 234,
+          "end": 236
+        }
+      ],
+      "after": [
+        {
+          "episode": 71,
+          "episode_type": "canon",
+          "sentence": "240-242",
+          "start": 240,
+          "end": 242
+        },
+        {
+          "episode": 72,
+          "episode_type": "canon",
+          "sentence": "243-245",
+          "start": 243,
+          "end": 245
+        }
+      ],
+      "partners": [
+        {
+          "episode": 69,
+          "episode_type": "canon",
+          "sentence": "233 (tail), 234-236",
+          "start": 234,
+          "end": 236,
+          "common": [
+            236
+          ]
+        },
+        {
+          "episode": 71,
+          "episode_type": "canon",
+          "sentence": "240-242",
+          "start": 240,
+          "end": 242,
+          "common": [
+            240
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 71,
+      "episode_title": "Victory... And...",
+      "episode_type": "canon",
+      "sentence": "240-242",
+      "wait": "shared_chapter",
+      "why": "240, also ep 70",
+      "writer": "manual",
+      "start": 240,
+      "end": 242,
+      "notes": [],
+      "before": [
+        {
+          "episode": 69,
+          "episode_type": "canon",
+          "sentence": "233 (tail), 234-236",
+          "start": 234,
+          "end": 236
+        },
+        {
+          "episode": 70,
+          "episode_type": "canon",
+          "sentence": "236 (tail), 237-239, 240 (head)",
+          "start": 237,
+          "end": 240
+        }
+      ],
+      "after": [
+        {
+          "episode": 72,
+          "episode_type": "canon",
+          "sentence": "243-245",
+          "start": 243,
+          "end": 245
+        },
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "246-247",
+          "start": 246,
+          "end": 247
+        }
+      ],
+      "partners": [
+        {
+          "episode": 70,
+          "episode_type": "canon",
+          "sentence": "236 (tail), 237-239, 240 (head)",
+          "start": 237,
+          "end": 240,
+          "common": [
+            240
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 75,
+      "episode_title": "Distant Thunder",
+      "episode_type": "canon",
+      "sentence": "250-253, 255 (part), 257 (part)",
+      "wait": "worded_entry",
+      "why": "255 (part)",
+      "writer": "manual",
+      "start": 250,
+      "end": 257,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "250-261",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): post-Sanyou threads interleaved: ep75 = 250-253 (Tougun, Yan war) + 255 (Rou Ai) + 257 (Jo, opening); ep76 = 255-256 (Sei Kyou freed, chancellors) + 257-258 (Jo) + 259 (Chu-Zhao meeting); ep77 = 256 (part), 259-261 (261 p.1-14; p.15-17 opens S3 ep78). ch 254 is absent from fandom's lists (pcafe: ep75)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "246-247",
+          "start": 246,
+          "end": 247
+        },
+        {
+          "episode": 74,
+          "episode_type": "canon",
+          "sentence": "248-249",
+          "start": 248,
+          "end": 249
+        }
+      ],
+      "after": [
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "255 (part), 256, 257 (part), 258-259",
+          "start": 256,
+          "end": 259
+        },
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 261
+        }
+      ],
+      "partners": [
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "255 (part), 256, 257 (part), 258-259",
+          "start": 256,
+          "end": 259,
+          "common": [
+            255,
+            257
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 76,
+      "episode_title": "Stage of Strategy",
+      "episode_type": "canon",
+      "sentence": "255 (part), 256, 257 (part), 258-259",
+      "wait": "worded_entry",
+      "why": "255 (part)",
+      "writer": "manual",
+      "start": 256,
+      "end": 259,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "250-261",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): post-Sanyou threads interleaved: ep75 = 250-253 (Tougun, Yan war) + 255 (Rou Ai) + 257 (Jo, opening); ep76 = 255-256 (Sei Kyou freed, chancellors) + 257-258 (Jo) + 259 (Chu-Zhao meeting); ep77 = 256 (part), 259-261 (261 p.1-14; p.15-17 opens S3 ep78). ch 254 is absent from fandom's lists (pcafe: ep75)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 74,
+          "episode_type": "canon",
+          "sentence": "248-249",
+          "start": 248,
+          "end": 249
+        },
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "250-253, 255 (part), 257 (part)",
+          "start": 250,
+          "end": 257
+        }
+      ],
+      "after": [
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 261
+        },
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "261 (p.15-17), 262-264",
+          "start": 262,
+          "end": 264
+        }
+      ],
+      "partners": [
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "250-253, 255 (part), 257 (part)",
+          "start": 250,
+          "end": 257,
+          "common": [
+            255,
+            257
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 78,
+      "episode_title": "The Encroaching Coalition Army",
+      "episode_type": "canon",
+      "sentence": "261 (p.15-17), 262-264",
+      "wait": "worded_entry",
+      "why": "261 (p.15-17)",
+      "writer": "manual",
+      "start": 262,
+      "end": 264,
+      "notes": [],
+      "before": [
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "255 (part), 256, 257 (part), 258-259",
+          "start": 256,
+          "end": 259
+        },
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 261
+        }
+      ],
+      "after": [
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "265-267, 268 (p.1-13)",
+          "start": 265,
+          "end": 268
+        },
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "268 (p.14-18), 269-271, 272 (p.1-15)",
+          "start": 269,
+          "end": 272
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 79,
+      "episode_title": "A Coming Together",
+      "episode_type": "canon",
+      "sentence": "265-267, 268 (p.1-13)",
+      "wait": "worded_entry",
+      "why": "268 (p.1-13)",
+      "writer": "manual",
+      "start": 265,
+      "end": 268,
+      "notes": [],
+      "before": [
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 261
+        },
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "261 (p.15-17), 262-264",
+          "start": 262,
+          "end": 264
+        }
+      ],
+      "after": [
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "268 (p.14-18), 269-271, 272 (p.1-15)",
+          "start": 269,
+          "end": 272
+        },
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "272 (p.16-18), 273-275, 276 (to the tower reaching the wall)",
+          "start": 273,
+          "end": 276
+        }
+      ],
+      "partners": [
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "268 (p.14-18), 269-271, 272 (p.1-15)",
+          "start": 269,
+          "end": 272,
+          "common": [
+            268
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 80,
+      "episode_title": "The Battle of Hangu Pass",
+      "episode_type": "canon",
+      "sentence": "268 (p.14-18), 269-271, 272 (p.1-15)",
+      "wait": "worded_entry",
+      "why": "268 (p.14-18)",
+      "writer": "manual",
+      "start": 269,
+      "end": 272,
+      "notes": [],
+      "before": [
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "261 (p.15-17), 262-264",
+          "start": 262,
+          "end": 264
+        },
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "265-267, 268 (p.1-13)",
+          "start": 265,
+          "end": 268
+        }
+      ],
+      "after": [
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "272 (p.16-18), 273-275, 276 (to the tower reaching the wall)",
+          "start": 273,
+          "end": 276
+        },
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "276 (tail, re-entered), 277-280",
+          "start": 277,
+          "end": 280
+        }
+      ],
+      "partners": [
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "265-267, 268 (p.1-13)",
+          "start": 265,
+          "end": 268,
+          "common": [
+            268
+          ]
+        },
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "272 (p.16-18), 273-275, 276 (to the tower reaching the wall)",
+          "start": 273,
+          "end": 276,
+          "common": [
+            272
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 81,
+      "episode_title": "Two Battlefields",
+      "episode_type": "canon",
+      "sentence": "272 (p.16-18), 273-275, 276 (to the tower reaching the wall)",
+      "wait": "worded_entry",
+      "why": "272 (p.16-18)",
+      "writer": "manual",
+      "start": 273,
+      "end": 276,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "276",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ch 276 straddles the 2020/2021 hiatus boundary: its climax (Go Hou Mei's tower reaching the wall) closes ep 81, and ep 82 re-enters on the same beat before moving into 277."
+        }
+      ],
+      "before": [
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "265-267, 268 (p.1-13)",
+          "start": 265,
+          "end": 268
+        },
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "268 (p.14-18), 269-271, 272 (p.1-15)",
+          "start": 269,
+          "end": 272
+        }
+      ],
+      "after": [
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "276 (tail, re-entered), 277-280",
+          "start": 277,
+          "end": 280
+        },
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "281-284",
+          "start": 281,
+          "end": 284
+        }
+      ],
+      "partners": [
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "268 (p.14-18), 269-271, 272 (p.1-15)",
+          "start": 269,
+          "end": 272,
+          "common": [
+            272
+          ]
+        },
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "276 (tail, re-entered), 277-280",
+          "start": 277,
+          "end": 280,
+          "common": [
+            276
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

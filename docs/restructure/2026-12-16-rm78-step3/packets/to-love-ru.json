@@ -1,0 +1,630 @@
+{
+  "series_id": "to-love-ru",
+  "title": "To Love Ru",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 27,
+      "episode_title": "Tick Tock Tick Tock, the Sound of Love♡",
+      "episode_type": "canon",
+      "sentence": "100-102 (Riko arc)",
+      "wait": "worded_entry",
+      "why": "100-102 (Riko arc)",
+      "writer": "manual",
+      "start": 100,
+      "end": 102,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "mixed",
+          "sentence": "1",
+          "start": 1,
+          "end": 1
+        }
+      ],
+      "after": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "73 + 104 (merged)",
+          "start": 73,
+          "end": 104
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "93-98 (Trouble Quest)",
+          "start": 93,
+          "end": 98
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 28,
+      "episode_title": "Welcome to the Yuuki Household!",
+      "episode_type": "canon",
+      "sentence": "73 + 104 (merged)",
+      "wait": "uncountable_entry",
+      "why": "73 + 104 (merged) (no chapter span)",
+      "writer": "manual",
+      "start": 73,
+      "end": 104,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "mixed",
+          "sentence": "1",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "100-102 (Riko arc)",
+          "start": 100,
+          "end": 102
+        }
+      ],
+      "after": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "93-98 (Trouble Quest)",
+          "start": 93,
+          "end": 98
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "121, 142, 143",
+          "start": 121,
+          "end": 143
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 30,
+      "episode_title": "Yami-Yami Fashion",
+      "episode_type": "canon",
+      "sentence": "93-98 (Trouble Quest)",
+      "wait": "worded_entry",
+      "why": "93-98 (Trouble Quest)",
+      "writer": "manual",
+      "start": 93,
+      "end": 98,
+      "notes": [],
+      "before": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "100-102 (Riko arc)",
+          "start": 100,
+          "end": 102
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "73 + 104 (merged)",
+          "start": 73,
+          "end": 104
+        }
+      ],
+      "after": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "121, 142, 143",
+          "start": 121,
+          "end": 143
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "49; 87-88; 74+107 (merged)",
+          "start": 49,
+          "end": 107
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 33,
+      "episode_title": "Hostile Feelings",
+      "episode_type": "canon",
+      "sentence": "49; 87-88; 74+107 (merged)",
+      "wait": "uncountable_entry",
+      "why": "74+107 (merged) (no chapter span)",
+      "writer": "manual",
+      "start": 49,
+      "end": 107,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "43-158 scattered",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Motto = 3 segments/ep in mostly random order; anchor = max touched"
+        }
+      ],
+      "before": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "93-98 (Trouble Quest)",
+          "start": 93,
+          "end": 98
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "121, 142, 143",
+          "start": 121,
+          "end": 143
+        }
+      ],
+      "after": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "146; 54; 76",
+          "start": 54,
+          "end": 146
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "120; 109; 106",
+          "start": 106,
+          "end": 120
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 34,
+      "episode_title": "Grow Bigger ♪",
+      "episode_type": "canon",
+      "sentence": "146; 54; 76",
+      "wait": "neighbor_uncountable",
+      "why": "ep 33: 74+107 (merged)",
+      "writer": "manual",
+      "start": 54,
+      "end": 146,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "43-158 scattered",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Motto = 3 segments/ep in mostly random order; anchor = max touched"
+        }
+      ],
+      "before": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "121, 142, 143",
+          "start": 121,
+          "end": 143
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "49; 87-88; 74+107 (merged)",
+          "start": 49,
+          "end": 107
+        }
+      ],
+      "after": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "120; 109; 106",
+          "start": 106,
+          "end": 120
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "61; 105; 108",
+          "start": 61,
+          "end": 108
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 37,
+      "episode_title": "All Quiet on the \"Sister\" Front",
+      "episode_type": "canon",
+      "sentence": "81 (+59 scenes); 85; 136-137",
+      "wait": "worded_entry",
+      "why": "81 (+59 scenes)",
+      "writer": "manual",
+      "start": 81,
+      "end": 137,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "43-158 scattered",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Motto = 3 segments/ep in mostly random order; anchor = max touched"
+        }
+      ],
+      "before": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "120; 109; 106",
+          "start": 106,
+          "end": 120
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "61; 105; 108",
+          "start": 61,
+          "end": 108
+        }
+      ],
+      "after": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "113-114; 70; 80",
+          "start": 70,
+          "end": 114
+        },
+        {
+          "episode": 39,
+          "episode_type": null,
+          "sentence": "45; 123; 64 + 65 (partial)",
+          "start": 45,
+          "end": 123
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 38,
+      "episode_title": "I Love You♡",
+      "episode_type": "canon",
+      "sentence": "113-114; 70; 80",
+      "wait": "neighbor_uncountable",
+      "why": "ep 39: 64 + 65 (partial)",
+      "writer": "manual",
+      "start": 70,
+      "end": 114,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "43-158 scattered",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Motto = 3 segments/ep in mostly random order; anchor = max touched"
+        }
+      ],
+      "before": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "61; 105; 108",
+          "start": 61,
+          "end": 108
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "81 (+59 scenes); 85; 136-137",
+          "start": 81,
+          "end": 137
+        }
+      ],
+      "after": [
+        {
+          "episode": 39,
+          "episode_type": null,
+          "sentence": "45; 123; 64 + 65 (partial)",
+          "start": 45,
+          "end": 123
+        },
+        {
+          "episode": 40,
+          "episode_type": null,
+          "sentence": "115a+156 (merged); 43-44; 139",
+          "start": 43,
+          "end": 156
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 39,
+      "episode_title": null,
+      "episode_type": null,
+      "sentence": "45; 123; 64 + 65 (partial)",
+      "wait": "uncountable_entry",
+      "why": "64 + 65 (partial) (no chapter span)",
+      "writer": "manual",
+      "start": 45,
+      "end": 123,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "43-158 scattered",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Motto = 3 segments/ep in mostly random order; anchor = max touched"
+        }
+      ],
+      "before": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "81 (+59 scenes); 85; 136-137",
+          "start": 81,
+          "end": 137
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "113-114; 70; 80",
+          "start": 70,
+          "end": 114
+        }
+      ],
+      "after": [
+        {
+          "episode": 40,
+          "episode_type": null,
+          "sentence": "115a+156 (merged); 43-44; 139",
+          "start": 43,
+          "end": 156
+        },
+        {
+          "episode": 41,
+          "episode_type": null,
+          "sentence": "130; 152-153; 154",
+          "start": 130,
+          "end": 154
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 40,
+      "episode_title": null,
+      "episode_type": null,
+      "sentence": "115a+156 (merged); 43-44; 139",
+      "wait": "uncountable_entry",
+      "why": "115a+156 (merged) (no chapter span)",
+      "writer": "manual",
+      "start": 43,
+      "end": 156,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "43-158 scattered",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Motto = 3 segments/ep in mostly random order; anchor = max touched"
+        }
+      ],
+      "before": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "113-114; 70; 80",
+          "start": 70,
+          "end": 114
+        },
+        {
+          "episode": 39,
+          "episode_type": null,
+          "sentence": "45; 123; 64 + 65 (partial)",
+          "start": 45,
+          "end": 123
+        }
+      ],
+      "after": [
+        {
+          "episode": 41,
+          "episode_type": null,
+          "sentence": "130; 152-153; 154",
+          "start": 130,
+          "end": 154
+        },
+        {
+          "episode": 42,
+          "episode_type": null,
+          "sentence": "129; 147; 155",
+          "start": 129,
+          "end": 155
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 41,
+      "episode_title": null,
+      "episode_type": null,
+      "sentence": "130; 152-153; 154",
+      "wait": "neighbor_uncountable",
+      "why": "ep 40: 115a+156 (merged)",
+      "writer": "manual",
+      "start": 130,
+      "end": 154,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "43-158 scattered",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Motto = 3 segments/ep in mostly random order; anchor = max touched"
+        }
+      ],
+      "before": [
+        {
+          "episode": 39,
+          "episode_type": null,
+          "sentence": "45; 123; 64 + 65 (partial)",
+          "start": 45,
+          "end": 123
+        },
+        {
+          "episode": 40,
+          "episode_type": null,
+          "sentence": "115a+156 (merged); 43-44; 139",
+          "start": 43,
+          "end": 156
+        }
+      ],
+      "after": [
+        {
+          "episode": 42,
+          "episode_type": null,
+          "sentence": "129; 147; 155",
+          "start": 129,
+          "end": 155
+        },
+        {
+          "episode": 43,
+          "episode_type": null,
+          "sentence": "157; 158; 116-117 + 118 (last part)",
+          "start": 116,
+          "end": 158
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 42,
+      "episode_title": null,
+      "episode_type": null,
+      "sentence": "129; 147; 155",
+      "wait": "neighbor_uncountable",
+      "why": "ep 43: 116-117 + 118 (last part)",
+      "writer": "manual",
+      "start": 129,
+      "end": 155,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "43-158 scattered",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Motto = 3 segments/ep in mostly random order; anchor = max touched"
+        }
+      ],
+      "before": [
+        {
+          "episode": 40,
+          "episode_type": null,
+          "sentence": "115a+156 (merged); 43-44; 139",
+          "start": 43,
+          "end": 156
+        },
+        {
+          "episode": 41,
+          "episode_type": null,
+          "sentence": "130; 152-153; 154",
+          "start": 130,
+          "end": 154
+        }
+      ],
+      "after": [
+        {
+          "episode": 43,
+          "episode_type": null,
+          "sentence": "157; 158; 116-117 + 118 (last part)",
+          "start": 116,
+          "end": 158
+        },
+        {
+          "episode": 44,
+          "episode_type": null,
+          "sentence": "119+122 (merged opening); 159-162",
+          "start": 159,
+          "end": 162
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 43,
+      "episode_title": null,
+      "episode_type": null,
+      "sentence": "157; 158; 116-117 + 118 (last part)",
+      "wait": "uncountable_entry",
+      "why": "116-117 + 118 (last part) (no chapter span)",
+      "writer": "manual",
+      "start": 116,
+      "end": 158,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "43-158 scattered",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Motto = 3 segments/ep in mostly random order; anchor = max touched"
+        }
+      ],
+      "before": [
+        {
+          "episode": 41,
+          "episode_type": null,
+          "sentence": "130; 152-153; 154",
+          "start": 130,
+          "end": 154
+        },
+        {
+          "episode": 42,
+          "episode_type": null,
+          "sentence": "129; 147; 155",
+          "start": 129,
+          "end": 155
+        }
+      ],
+      "after": [
+        {
+          "episode": 44,
+          "episode_type": null,
+          "sentence": "119+122 (merged opening); 159-162",
+          "start": 159,
+          "end": 162
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 44,
+      "episode_title": null,
+      "episode_type": null,
+      "sentence": "119+122 (merged opening); 159-162",
+      "wait": "uncountable_entry",
+      "why": "119+122 (merged opening) (no chapter span)",
+      "writer": "manual",
+      "start": 159,
+      "end": 162,
+      "notes": [],
+      "before": [
+        {
+          "episode": 42,
+          "episode_type": null,
+          "sentence": "129; 147; 155",
+          "start": 129,
+          "end": 155
+        },
+        {
+          "episode": 43,
+          "episode_type": null,
+          "sentence": "157; 158; 116-117 + 118 (last part)",
+          "start": 116,
+          "end": 158
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

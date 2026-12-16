@@ -1,0 +1,609 @@
+{
+ "series_id": "rurouni-kenshin",
+ "lists": [
+  {
+   "episode": 29,
+   "sentence": "49 (tail), 50-52",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 49,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail",
+     "read_from": "49 (tail)"
+    },
+    {
+     "chapter": 50,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "50-52"
+    },
+    {
+     "chapter": 51,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "50-52"
+    },
+    {
+     "chapter": 52,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "50-52"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 49 tail lies outside stored START-END 50-52; a scrap by words, so few_pages."
+  },
+  {
+   "episode": 43,
+   "sentence": "95 (flashback, cold open), 94-96",
+   "outcome": "needs_research",
+   "rows": [],
+   "left_out": [],
+   "question": "Ch 95 is written twice: '95 (flashback, cold open)' and inside '94-96'. Is the rest of ch 95 adapted in this episode after its cold-open flashback, or is the cold open all of 95's share?",
+   "remark": null
+  },
+  {
+   "episode": 49,
+   "sentence": "112-115",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 112,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "112-115"
+    },
+    {
+     "chapter": 113,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "112-115"
+    },
+    {
+     "chapter": 114,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "112-115"
+    },
+    {
+     "chapter": 115,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "112-115"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 50 takes '115 (tail)', a scrap, so 115 stays whole here."
+  },
+  {
+   "episode": 50,
+   "sentence": "115 (tail), 116-119 (to the telegraph reveal)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 115,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail",
+     "read_from": "115 (tail)"
+    },
+    {
+     "chapter": 116,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "116-119"
+    },
+    {
+     "chapter": 117,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "116-119"
+    },
+    {
+     "chapter": 118,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "116-119"
+    },
+    {
+     "chapter": 119,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "to the telegraph reveal",
+     "read_from": "116-119 (to the telegraph reveal)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 51 takes '119 (tail)', consistent with 119 partial here."
+  },
+  {
+   "episode": 51,
+   "sentence": "119 (tail), 120, 121 (opening only)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 119,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail",
+     "read_from": "119 (tail)"
+    },
+    {
+     "chapter": 120,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "120"
+    },
+    {
+     "chapter": 121,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "opening only",
+     "read_from": "121 (opening only)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 52,
+   "sentence": "121 (bulk), 122-124",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 121,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "bulk",
+     "read_from": "121 (bulk)"
+    },
+    {
+     "chapter": 122,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "122-124"
+    },
+    {
+     "chapter": 123,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "122-124"
+    },
+    {
+     "chapter": 124,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "122-124"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 54,
+   "sentence": "128-130 (130 to the fight pause)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 128,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "128-130"
+    },
+    {
+     "chapter": 129,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "128-130"
+    },
+    {
+     "chapter": 130,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "130 to the fight pause",
+     "read_from": "130 to the fight pause"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 55 takes '130 (tail)'."
+  },
+  {
+   "episode": 55,
+   "sentence": "130 (tail), 131-133 (first half)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 130,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail",
+     "read_from": "130 (tail)"
+    },
+    {
+     "chapter": 131,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "131-133"
+    },
+    {
+     "chapter": 132,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "131-133"
+    },
+    {
+     "chapter": 133,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "first half",
+     "read_from": "131-133 (first half)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "'first half' applied to ch 133, the last chapter of the span."
+  },
+  {
+   "episode": 56,
+   "sentence": "133 (tail), 134-135",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 133,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail",
+     "read_from": "133 (tail)"
+    },
+    {
+     "chapter": 134,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "134-135"
+    },
+    {
+     "chapter": 135,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "134-135"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 60,
+   "sentence": "143-146 (146 to the lock-in)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 143,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "143-146"
+    },
+    {
+     "chapter": 144,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "143-146"
+    },
+    {
+     "chapter": 145,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "143-146"
+    },
+    {
+     "chapter": 146,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "146 to the lock-in",
+     "read_from": "146 to the lock-in"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 61 takes '146 (tail)'."
+  },
+  {
+   "episode": 61,
+   "sentence": "146 (tail), 147-148",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 146,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail",
+     "read_from": "146 (tail)"
+    },
+    {
+     "chapter": 147,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "147-148"
+    },
+    {
+     "chapter": 148,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "147-148"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 97,
+   "sentence": "172-174 (171 skipped - present-day interlude)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 172,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "172-174"
+    },
+    {
+     "chapter": 173,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "172-174"
+    },
+    {
+     "chapter": 174,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "172-174"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 171,
+     "why": "skipped - present-day interlude"
+    }
+   ],
+   "question": null,
+   "remark": "Notes say the reveal of 179 is pulled forward; the sentence does not name 179, so no row."
+  }
+ ]
+}

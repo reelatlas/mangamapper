@@ -1,0 +1,59 @@
+{
+  "series_id": "platinum-end",
+  "title": "Platinum End",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 17,
+      "episode_title": "The Other Five",
+      "episode_type": "canon",
+      "sentence": "31 (pp.33-39), 32, 33, 34 (pp.2-9)",
+      "wait": "worded_entry",
+      "why": "31 (pp.33-39)",
+      "writer": "manual",
+      "start": 31,
+      "end": 33,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "28-58",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): second half condensed (~3.1 ch/ep)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "22-23",
+          "start": 22,
+          "end": 23
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "24-27",
+          "start": 24,
+          "end": 27
+        }
+      ],
+      "after": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "53-55",
+          "start": 53,
+          "end": 55
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "56-58",
+          "start": 56,
+          "end": 58
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+ "series_id": "emma-a-victorian-romance",
+ "lists": [
+  {
+   "episode": 3,
+   "sentence": "3",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 3,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "3"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 24 names Further Tales chs 3-4 (another work), not main ch 3; this list stays bare."
+  },
+  {
+   "episode": 24,
+   "sentence": "51-52 (+ anime-original epilogue; Further Tales chs 3-4 'Brighton by the Sea' material and Ernest appear in the ending montage)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 51,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "51-52"
+    },
+    {
+     "chapter": 52,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "51-52"
+    },
+    {
+     "chapter": 3,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": "Further Tales",
+     "volume": null,
+     "note": "appear in the ending montage",
+     "read_from": "Further Tales chs 3-4 'Brighton by the Sea' material and Ernest appear in the ending montage"
+    },
+    {
+     "chapter": 4,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": "Further Tales",
+     "volume": null,
+     "note": "appear in the ending montage",
+     "read_from": "Further Tales chs 3-4 'Brighton by the Sea' material and Ernest appear in the ending montage"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Anime-original epilogue is not a chapter. Ep 3 lists main ch 3, a different work from Further Tales ch 3."
+  }
+ ]
+}

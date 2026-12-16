@@ -1,0 +1,788 @@
+{
+  "series_id": "jujutsu-kaisen",
+  "title": "JUJUTSU KAISEN",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 30,
+      "episode_title": "It's Like That",
+      "episode_type": "canon",
+      "sentence": "64, 79 (p.8-21), 80 (p.1-13)",
+      "wait": "worded_entry",
+      "why": "79 (p.8-21)",
+      "writer": "manual",
+      "start": 79,
+      "end": 80,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "64, 79-80",
+          "note": "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): grafts the skipped S1-era ch 64 before the return-to-present; ends mid-80"
+        }
+      ],
+      "before": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "73-76",
+          "start": 76,
+          "end": 76
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 79
+        }
+      ],
+      "after": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "80-83",
+          "start": 80,
+          "end": 83
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "83-88",
+          "start": 83,
+          "end": 88
+        }
+      ],
+      "partners": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "80-83",
+          "start": 80,
+          "end": 83,
+          "common": [
+            80
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 31,
+      "episode_title": "Evening Festival",
+      "episode_type": "canon",
+      "sentence": "80-83",
+      "wait": "shared_chapter",
+      "why": "80, also ep 30",
+      "writer": "afg",
+      "start": 80,
+      "end": 83,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "80-91",
+          "note": "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Shibuya onset boundaries page-split; nearest safe anchor = ep 34"
+        }
+      ],
+      "before": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 79
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "64, 79 (p.8-21), 80 (p.1-13)",
+          "start": 79,
+          "end": 80
+        }
+      ],
+      "after": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "83-88",
+          "start": 83,
+          "end": 88
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "85, 88-91",
+          "start": 88,
+          "end": 91
+        }
+      ],
+      "partners": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "64, 79 (p.8-21), 80 (p.1-13)",
+          "start": 79,
+          "end": 80,
+          "common": [
+            80
+          ]
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "83-88",
+          "start": 83,
+          "end": 88,
+          "common": [
+            83
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 33,
+      "episode_title": "The Shibuya Incident - Gate Open",
+      "episode_type": "canon",
+      "sentence": "85, 88-91",
+      "wait": "outside_start_end",
+      "why": "85 outside 88 to 91",
+      "writer": "afg",
+      "start": 88,
+      "end": 91,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "80-91",
+          "note": "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Shibuya onset boundaries page-split; nearest safe anchor = ep 34"
+        }
+      ],
+      "before": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "80-83",
+          "start": 80,
+          "end": 83
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "83-88",
+          "start": 83,
+          "end": 88
+        }
+      ],
+      "after": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "90 (p.21 tail), 91-93",
+          "start": 91,
+          "end": 93
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "94-97",
+          "start": 94,
+          "end": 97
+        }
+      ],
+      "partners": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "83-88",
+          "start": 83,
+          "end": 88,
+          "common": [
+            85,
+            88
+          ]
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "90 (p.21 tail), 91-93",
+          "start": 91,
+          "end": 93,
+          "common": [
+            90,
+            91
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 34,
+      "episode_title": "Pandemonium",
+      "episode_type": "canon",
+      "sentence": "90 (p.21 tail), 91-93",
+      "wait": "worded_entry",
+      "why": "90 (p.21 tail)",
+      "writer": "manual",
+      "start": 91,
+      "end": 93,
+      "notes": [],
+      "before": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "83-88",
+          "start": 83,
+          "end": 88
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "85, 88-91",
+          "start": 88,
+          "end": 91
+        }
+      ],
+      "after": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "94-97",
+          "start": 94,
+          "end": 97
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "98-99, 100 (p.2-17), 101 (p.1-13)",
+          "start": 98,
+          "end": 101
+        }
+      ],
+      "partners": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "85, 88-91",
+          "start": 88,
+          "end": 91,
+          "common": [
+            90,
+            91
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 36,
+      "episode_title": "Dull Knife",
+      "episode_type": "canon",
+      "sentence": "98-99, 100 (p.2-17), 101 (p.1-13)",
+      "wait": "worded_entry",
+      "why": "100 (p.2-17)",
+      "writer": "manual",
+      "start": 98,
+      "end": 101,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "98-112",
+          "note": "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): heavy page-level reordering (ch 111 spliced between 107/108); only ep 39 ends clean (112)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "90 (p.21 tail), 91-93",
+          "start": 91,
+          "end": 93
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "94-97",
+          "start": 94,
+          "end": 97
+        }
+      ],
+      "after": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "100 (p.17-21), 101 (p.9-19), 102 (p.2-4), 103-105, 106 (p.1-7)",
+          "start": 100,
+          "end": 106
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "102 (p.5-21), 106 (p.8-19), 107, 111 (p.12-13), 108-109",
+          "start": 102,
+          "end": 109
+        }
+      ],
+      "partners": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "100 (p.17-21), 101 (p.9-19), 102 (p.2-4), 103-105, 106 (p.1-7)",
+          "start": 100,
+          "end": 106,
+          "common": [
+            100,
+            101
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 37,
+      "episode_title": "Red Scale",
+      "episode_type": "canon",
+      "sentence": "100 (p.17-21), 101 (p.9-19), 102 (p.2-4), 103-105, 106 (p.1-7)",
+      "wait": "worded_entry",
+      "why": "100 (p.17-21)",
+      "writer": "manual",
+      "start": 100,
+      "end": 106,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "98-112",
+          "note": "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): heavy page-level reordering (ch 111 spliced between 107/108); only ep 39 ends clean (112)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "94-97",
+          "start": 94,
+          "end": 97
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "98-99, 100 (p.2-17), 101 (p.1-13)",
+          "start": 98,
+          "end": 101
+        }
+      ],
+      "after": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "102 (p.5-21), 106 (p.8-19), 107, 111 (p.12-13), 108-109",
+          "start": 102,
+          "end": 109
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "109 (p.13-19), 110, 111 (p.2-12, 14-21), 112",
+          "start": 109,
+          "end": 112
+        }
+      ],
+      "partners": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "98-99, 100 (p.2-17), 101 (p.1-13)",
+          "start": 98,
+          "end": 101,
+          "common": [
+            100,
+            101
+          ]
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "102 (p.5-21), 106 (p.8-19), 107, 111 (p.12-13), 108-109",
+          "start": 102,
+          "end": 109,
+          "common": [
+            102,
+            106
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 38,
+      "episode_title": "Fluctuations",
+      "episode_type": "canon",
+      "sentence": "102 (p.5-21), 106 (p.8-19), 107, 111 (p.12-13), 108-109",
+      "wait": "worded_entry",
+      "why": "102 (p.5-21)",
+      "writer": "manual",
+      "start": 102,
+      "end": 109,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "98-112",
+          "note": "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): heavy page-level reordering (ch 111 spliced between 107/108); only ep 39 ends clean (112)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "98-99, 100 (p.2-17), 101 (p.1-13)",
+          "start": 98,
+          "end": 101
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "100 (p.17-21), 101 (p.9-19), 102 (p.2-4), 103-105, 106 (p.1-7)",
+          "start": 100,
+          "end": 106
+        }
+      ],
+      "after": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "109 (p.13-19), 110, 111 (p.2-12, 14-21), 112",
+          "start": 109,
+          "end": 112
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "113-116",
+          "start": 113,
+          "end": 116
+        }
+      ],
+      "partners": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "100 (p.17-21), 101 (p.9-19), 102 (p.2-4), 103-105, 106 (p.1-7)",
+          "start": 100,
+          "end": 106,
+          "common": [
+            102,
+            106
+          ]
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "109 (p.13-19), 110, 111 (p.2-12, 14-21), 112",
+          "start": 109,
+          "end": 112,
+          "common": [
+            109,
+            111
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 39,
+      "episode_title": "Fluctuations, Part 2",
+      "episode_type": "canon",
+      "sentence": "109 (p.13-19), 110, 111 (p.2-12, 14-21), 112",
+      "wait": "worded_entry",
+      "why": "109 (p.13-19)",
+      "writer": "manual",
+      "start": 109,
+      "end": 112,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "98-112",
+          "note": "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): heavy page-level reordering (ch 111 spliced between 107/108); only ep 39 ends clean (112)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "100 (p.17-21), 101 (p.9-19), 102 (p.2-4), 103-105, 106 (p.1-7)",
+          "start": 100,
+          "end": 106
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "102 (p.5-21), 106 (p.8-19), 107, 111 (p.12-13), 108-109",
+          "start": 102,
+          "end": 109
+        }
+      ],
+      "after": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "113-116",
+          "start": 113,
+          "end": 116
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "117-120",
+          "start": 117,
+          "end": 120
+        }
+      ],
+      "partners": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "102 (p.5-21), 106 (p.8-19), 107, 111 (p.12-13), 108-109",
+          "start": 102,
+          "end": 109,
+          "common": [
+            109,
+            111
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 41,
+      "episode_title": "Thunderclap, Part 2",
+      "episode_type": "canon",
+      "sentence": "117-120",
+      "wait": "shared_chapter",
+      "why": "120, also ep 42",
+      "writer": "afg",
+      "start": 117,
+      "end": 120,
+      "notes": [],
+      "before": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "109 (p.13-19), 110, 111 (p.2-12, 14-21), 112",
+          "start": 109,
+          "end": 112
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "113-116",
+          "start": 113,
+          "end": 116
+        }
+      ],
+      "after": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "120 (p.7-19), 121-122",
+          "start": 120,
+          "end": 122
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "123-125",
+          "start": 123,
+          "end": 125
+        }
+      ],
+      "partners": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "120 (p.7-19), 121-122",
+          "start": 120,
+          "end": 122,
+          "common": [
+            120
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 42,
+      "episode_title": "Right and Wrong",
+      "episode_type": "canon",
+      "sentence": "120 (p.7-19), 121-122",
+      "wait": "worded_entry",
+      "why": "120 (p.7-19)",
+      "writer": "manual",
+      "start": 120,
+      "end": 122,
+      "notes": [],
+      "before": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "113-116",
+          "start": 113,
+          "end": 116
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "117-120",
+          "start": 117,
+          "end": 120
+        }
+      ],
+      "after": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "123-125",
+          "start": 123,
+          "end": 125
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "126, 133 (p.1-3), 127-128",
+          "start": 126,
+          "end": 128
+        }
+      ],
+      "partners": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "117-120",
+          "start": 117,
+          "end": 120,
+          "common": [
+            120
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 44,
+      "episode_title": "Right and Wrong, Part 3",
+      "episode_type": "canon",
+      "sentence": "126, 133 (p.1-3), 127-128",
+      "wait": "worded_entry",
+      "why": "133 (p.1-3)",
+      "writer": "manual",
+      "start": 126,
+      "end": 128,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "126-128 + 133 p.1-3",
+          "note": "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): grafts first pages of ch 133 between 126/127; ends at 128"
+        }
+      ],
+      "before": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "120 (p.7-19), 121-122",
+          "start": 120,
+          "end": 122
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "123-125",
+          "start": 123,
+          "end": 125
+        }
+      ],
+      "after": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "129-132",
+          "start": 129,
+          "end": 132
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "133-135",
+          "start": 133,
+          "end": 135
+        }
+      ],
+      "partners": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "133-135",
+          "start": 133,
+          "end": 135,
+          "common": [
+            133
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 46,
+      "episode_title": "Transformation, Part 2",
+      "episode_type": "canon",
+      "sentence": "133-135",
+      "wait": "shared_chapter",
+      "why": "133, also ep 44",
+      "writer": "afg",
+      "start": 133,
+      "end": 135,
+      "notes": [],
+      "before": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "126, 133 (p.1-3), 127-128",
+          "start": 126,
+          "end": 128
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "129-132",
+          "start": 129,
+          "end": 132
+        }
+      ],
+      "after": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 136
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "138-141",
+          "start": 139,
+          "end": 141
+        }
+      ],
+      "partners": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "126, 133 (p.1-3), 127-128",
+          "start": 126,
+          "end": 128,
+          "common": [
+            133
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

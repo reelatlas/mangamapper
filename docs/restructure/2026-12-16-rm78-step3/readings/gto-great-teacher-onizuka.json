@@ -1,0 +1,250 @@
+{
+ "series_id": "gto-great-teacher-onizuka",
+ "lists": [
+  {
+   "episode": 2,
+   "sentence": "7-11 (eps 1-2 = 1-11)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 7,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7-11"
+    },
+    {
+     "chapter": 8,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7-11"
+    },
+    {
+     "chapter": 9,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7-11"
+    },
+    {
+     "chapter": 10,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7-11"
+    },
+    {
+     "chapter": 11,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7-11"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 1,
+     "why": "named only in the parenthesis (eps 1-2 = 1-11), the span of both episodes together; this episode is 7-11"
+    },
+    {
+     "chapter": 2,
+     "why": "named only in the parenthesis (eps 1-2 = 1-11), the span of both episodes together; this episode is 7-11"
+    },
+    {
+     "chapter": 3,
+     "why": "named only in the parenthesis (eps 1-2 = 1-11), the span of both episodes together; this episode is 7-11"
+    },
+    {
+     "chapter": 4,
+     "why": "named only in the parenthesis (eps 1-2 = 1-11), the span of both episodes together; this episode is 7-11"
+    },
+    {
+     "chapter": 5,
+     "why": "named only in the parenthesis (eps 1-2 = 1-11), the span of both episodes together; this episode is 7-11"
+    },
+    {
+     "chapter": 6,
+     "why": "named only in the parenthesis (eps 1-2 = 1-11), the span of both episodes together; this episode is 7-11"
+    }
+   ],
+   "question": null,
+   "remark": "Parenthesis '(eps 1-2 = 1-11)' gives the pair's total; this episode is stored 7-11."
+  },
+  {
+   "episode": 39,
+   "sentence": "99-102",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 99,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "99-102"
+    },
+    {
+     "chapter": 100,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "99-102"
+    },
+    {
+     "chapter": 101,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "99-102"
+    },
+    {
+     "chapter": 102,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "99-102"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "102 is also in ep 40 ('102 + 107 (graft)') and ep 41 ('102-105'); neither gives it as a part."
+  },
+  {
+   "episode": 40,
+   "sentence": "102 + 107 (graft)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 102,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "102"
+    },
+    {
+     "chapter": 107,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "graft",
+     "read_from": "107 (graft)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "107 is outside stored START-END 102-102; stored note: Lesson 107 transplanted into the Okinawa plot, fragment only."
+  },
+  {
+   "episode": 41,
+   "sentence": "102-105",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 102,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "102-105"
+    },
+    {
+     "chapter": 103,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "102-105"
+    },
+    {
+     "chapter": 104,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "102-105"
+    },
+    {
+     "chapter": 105,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "102-105"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "102 is also in ep 39 and ep 40, bare."
+  }
+ ]
+}

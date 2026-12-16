@@ -1,0 +1,34 @@
+{
+  "series_id": "made-in-abyss",
+  "title": "Made in Abyss",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 13,
+      "episode_title": "The Challengers",
+      "episode_type": "canon",
+      "sentence": "23-26 (ch 23 pp 1-18, ch 24 pp 1-16 with pp 15-16 relocated to after the credits, ch 25 pp 1-20, ch 26 pp 1-11 of 16)",
+      "wait": "worded_entry",
+      "why": "23-26 (ch 23 pp 1-18, ch 24 pp 1-16 with pp 15-16 relocated to after the credits, ch 25 pp 1-20, ch 26 pp 1-11 of 16)",
+      "writer": "manual",
+      "start": 23,
+      "end": 26,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "26",
+          "note": "Anime-original epilogue: after the departure the Mail Balloon's ascent through every layer the party has crossed, Nat and Shiggy retrieving it in the 1st Layer, and Orth carpeted in Eternal Fortune petals — listed under 'Anime-only Content / Season 1 / Episode 13' on the wiki's Series Continuity page. (The episode page instead cites ch 26 pp 8-11 for the release itself, so only the balloon's journey and the surface scenes are certainly original.) A ~2-3 minute coda in a ~47-minute one-hour special that otherwise adapts ch 23-26 straight: below the T28 materiality bar, so the row stays canon. Also anime-original in this episode: the book Nanachi reads in Sereny shows the updated Map of the Abyss rather than the manga's old map (ch 23 p 2). [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "24",
+          "note": "Ch 24 pp 15-16 (Bondrewd noticing Mitty's life signature has vanished and thanking Nanachi) is moved from immediately after Mitty's release to a post-credits scene at the end of the episode; the pages themselves are adapted, so the END is unaffected (A4, running order). [batch 20 wave 8 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

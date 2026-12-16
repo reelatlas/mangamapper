@@ -1,0 +1,1267 @@
+{
+ "series_id": "kamisama-kiss",
+ "lists": [
+  {
+   "episode": 1,
+   "sentence": "1-3",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 1,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "1-3"
+    },
+    {
+     "chapter": 2,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "1-3"
+    },
+    {
+     "chapter": 3,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "1-3"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 13 '1-30 (vols 1-5) reordered; finale = 26-30' overlaps these chapters; it is its own list."
+  },
+  {
+   "episode": 2,
+   "sentence": "4, 7-8",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 4,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "4"
+    },
+    {
+     "chapter": 7,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7-8"
+    },
+    {
+     "chapter": 8,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7-8"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 13 '1-30 (vols 1-5) reordered; finale = 26-30' overlaps these chapters; it is its own list."
+  },
+  {
+   "episode": 3,
+   "sentence": "5-6",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 5,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "5-6"
+    },
+    {
+     "chapter": 6,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "5-6"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 13 '1-30 (vols 1-5) reordered; finale = 26-30' overlaps these chapters; it is its own list."
+  },
+  {
+   "episode": 4,
+   "sentence": "14-16",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 14,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "14-16"
+    },
+    {
+     "chapter": 15,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "14-16"
+    },
+    {
+     "chapter": 16,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "14-16"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 13 '1-30 (vols 1-5) reordered; finale = 26-30' overlaps these chapters; it is its own list."
+  },
+  {
+   "episode": 5,
+   "sentence": "9-12",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 9,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "9-12"
+    },
+    {
+     "chapter": 10,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "9-12"
+    },
+    {
+     "chapter": 11,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "9-12"
+    },
+    {
+     "chapter": 12,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "9-12"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 13 '1-30 (vols 1-5) reordered; finale = 26-30' overlaps these chapters; it is its own list."
+  },
+  {
+   "episode": 6,
+   "sentence": "17-18",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 17,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "17-18"
+    },
+    {
+     "chapter": 18,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "17-18"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 13 '1-30 (vols 1-5) reordered; finale = 26-30' overlaps these chapters; it is its own list."
+  },
+  {
+   "episode": 7,
+   "sentence": "19-20",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 19,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "19-20"
+    },
+    {
+     "chapter": 20,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "19-20"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 13 '1-30 (vols 1-5) reordered; finale = 26-30' overlaps these chapters; it is its own list."
+  },
+  {
+   "episode": 8,
+   "sentence": "21-22",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 21,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "21-22"
+    },
+    {
+     "chapter": 22,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "21-22"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 13 '1-30 (vols 1-5) reordered; finale = 26-30' overlaps these chapters; it is its own list."
+  },
+  {
+   "episode": 9,
+   "sentence": "23-24",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 23,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "23-24"
+    },
+    {
+     "chapter": 24,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "23-24"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 13 '1-30 (vols 1-5) reordered; finale = 26-30' overlaps these chapters; it is its own list."
+  },
+  {
+   "episode": 10,
+   "sentence": "25, 50 (goukon merges ch 50's group date - Kohiruimaki, Tanaka, Sato, Yamada, Tomoe's jealous kick, snake-Mizuki scare - with ch 25's beats, restaged at Christmas; flashback half grafts ~chs 96-101 past-arc material)",
+   "outcome": "needs_research",
+   "rows": [],
+   "left_out": [],
+   "question": "The sentence says the flashback half 'grafts ~chs 96-101 past-arc material': which chapters or pages of 96-101 does ep 10 show? Also how much of ch 25 and of ch 50 is shown.",
+   "remark": "Approximate span ('~chs 96-101'), so no rows; ep 29 '96-101 (vol 17)' lists the same chapters."
+  },
+  {
+   "episode": 11,
+   "sentence": "37-38 (vol 7 graft: Mizuki-in-town = ch 37; amusement-park date + hairpin gift = ch 38)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 37,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "vol 7 graft: Mizuki-in-town",
+     "read_from": "37-38 (vol 7 graft: Mizuki-in-town = ch 37; amusement-park date + hairpin gift = ch 38)"
+    },
+    {
+     "chapter": 38,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "vol 7 graft: amusement-park date + hairpin gift",
+     "read_from": "37-38 (vol 7 graft: Mizuki-in-town = ch 37; amusement-park date + hairpin gift = ch 38)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "The words call both a graft, so moved_scene though inside the stored START 37 to END 38. Ep 15 says chs 37-38 were already grafted into S1 ep 11."
+  },
+  {
+   "episode": 12,
+   "sentence": "26, 29, 27-28 (interleaved; Otohiko's test and the despair/leaving heavily altered)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 26,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "26"
+    },
+    {
+     "chapter": 29,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "29"
+    },
+    {
+     "chapter": 27,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "interleaved; heavily altered",
+     "read_from": "27-28 (interleaved; Otohiko's test and the despair/leaving heavily altered)"
+    },
+    {
+     "chapter": 28,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "interleaved; heavily altered",
+     "read_from": "27-28 (interleaved; Otohiko's test and the despair/leaving heavily altered)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "29 lies outside the stored START 26 to END 28; bare, so it stays whole. 'interleaved' read as the order of the list."
+  },
+  {
+   "episode": 13,
+   "sentence": "1-30 (vols 1-5) reordered; finale = 26-30",
+   "outcome": "needs_research",
+   "rows": [],
+   "left_out": [],
+   "question": "'1-30 (vols 1-5) reordered' has no chapter list: which chapters does this mixed episode show and in what extent (the other S1 episodes already take 1-12 and 14-30 in part)?",
+   "remark": "Uncountable entry: a span that overlaps most other episodes' lists, 'reordered', no way to tell what it adds."
+  },
+  {
+   "episode": 14,
+   "sentence": "31-34 (compressed; Kayako-rival thread cut, chs 35-36's egg-contest resolution dropped and replaced by an anime library-purification finish built from ch 33-34 beats)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 31,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "compressed",
+     "read_from": "31-34 (compressed; Kayako-rival thread cut, chs 35-36's egg-contest resolution dropped and replaced by an anime library-purification finish built from ch 33-34 beats)"
+    },
+    {
+     "chapter": 32,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "compressed",
+     "read_from": "31-34 (compressed; Kayako-rival thread cut, chs 35-36's egg-contest resolution dropped and replaced by an anime library-purification finish built from ch 33-34 beats)"
+    },
+    {
+     "chapter": 33,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "compressed",
+     "read_from": "31-34 (compressed; Kayako-rival thread cut, chs 35-36's egg-contest resolution dropped and replaced by an anime library-purification finish built from ch 33-34 beats)"
+    },
+    {
+     "chapter": 34,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "compressed",
+     "read_from": "31-34 (compressed; Kayako-rival thread cut, chs 35-36's egg-contest resolution dropped and replaced by an anime library-purification finish built from ch 33-34 beats)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 35,
+     "why": "egg-contest resolution dropped and replaced by an anime library-purification finish"
+    },
+    {
+     "chapter": 36,
+     "why": "egg-contest resolution dropped and replaced by an anime library-purification finish"
+    }
+   ],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 15,
+   "sentence": "39-40 (chs 37-38 skipped here - already grafted into S1 ep11)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 39,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "39-40 (chs 37-38 skipped here - already grafted into S1 ep11)"
+    },
+    {
+     "chapter": 40,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "39-40 (chs 37-38 skipped here - already grafted into S1 ep11)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 37,
+     "why": "skipped here - already grafted into S1 ep11"
+    },
+    {
+     "chapter": 38,
+     "why": "skipped here - already grafted into S1 ep11"
+    },
+    {
+     "chapter": 1,
+     "why": "the 1 in 'S1' is a season, not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 16,
+   "sentence": "41-42, 43 (opening only: Yomi food-temptation/caveman mob + Izanami's summons)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 41,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "41-42"
+    },
+    {
+     "chapter": 42,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "41-42"
+    },
+    {
+     "chapter": 43,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "opening only",
+     "read_from": "43 (opening only: Yomi food-temptation/caveman mob + Izanami's summons)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 17 '43-45, ...' has 43 bare; this is a scrap, so it stays whole there."
+  },
+  {
+   "episode": 17,
+   "sentence": "43-45, 46 (opening only: Kirihito-Tomoe standoff and departure)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 43,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "43-45"
+    },
+    {
+     "chapter": 44,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "43-45"
+    },
+    {
+     "chapter": 45,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "43-45"
+    },
+    {
+     "chapter": 46,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "opening only",
+     "read_from": "46 (opening only: Kirihito-Tomoe standoff and departure)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 16 takes 43 (opening only) and ep 18 has 46 bare; the scraps change nothing here."
+  },
+  {
+   "episode": 18,
+   "sentence": "46-48",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 46,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "46-48"
+    },
+    {
+     "chapter": 47,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "46-48"
+    },
+    {
+     "chapter": 48,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "46-48"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 17 takes only 46 (opening only), a scrap, so 46 stays whole here."
+  },
+  {
+   "episode": 19,
+   "sentence": "49, 51 (49 altered: the Kayako farewell chat is restaged as the Himemiko town outing and Ookuninushi's love-isn't-taboo stance is inverted; ch 50's group date skipped - its beats were pulled into S1 ep10)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 49,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "altered: Kayako farewell chat restaged as the Himemiko town outing",
+     "read_from": "49, 51 (49 altered: the Kayako farewell chat is restaged as the Himemiko town outing and Ookuninushi's love-isn't-taboo stance is inverted; ch 50's group date skipped - its beats were pulled into S1 ep10)"
+    },
+    {
+     "chapter": 51,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "51"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 50,
+     "why": "group date skipped - its beats were pulled into S1 ep10"
+    },
+    {
+     "chapter": 1,
+     "why": "the 1 in 'S1' is a season, not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "Ep 20 takes only ch 51's tail, a scrap, so 51 stays whole."
+  },
+  {
+   "episode": 20,
+   "sentence": "52-53 (plus ch 51's tail: Botanmaru's mountain-trouble plea)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 52,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "52-53"
+    },
+    {
+     "chapter": 53,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "52-53"
+    },
+    {
+     "chapter": 51,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail: Botanmaru's mountain-trouble plea",
+     "read_from": "ch 51's tail: Botanmaru's mountain-trouble plea"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "51 lies outside the stored START 52 to END 53; the words name a scrap (tail), which comes first."
+  },
+  {
+   "episode": 21,
+   "sentence": "54-55, 56 (opening only: the grand entrance past the front gate)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 54,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "54-55"
+    },
+    {
+     "chapter": 55,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "54-55"
+    },
+    {
+     "chapter": 56,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "opening only",
+     "read_from": "56 (opening only: the grand entrance past the front gate)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 22,
+   "sentence": "56-58 (58 only through the ward-break/compound purification; its cavern tail opens ep 23)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 56,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "56-58 (58 only through the ward-break/compound purification; its cavern tail opens ep 23)"
+    },
+    {
+     "chapter": 57,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "56-58 (58 only through the ward-break/compound purification; its cavern tail opens ep 23)"
+    },
+    {
+     "chapter": 58,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "only through the ward-break/compound purification",
+     "read_from": "56-58 (58 only through the ward-break/compound purification; its cavern tail opens ep 23)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 21 takes only 56's opening, a scrap, so 56 stays whole. Ep 23 takes the tail of 58."
+  },
+  {
+   "episode": 23,
+   "sentence": "58 (tail: soul hunt, Raijiuyuu cavern, Jiro shields Nanami), 59-60",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 58,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail: soul hunt, Raijiuyuu cavern, Jiro shields Nanami",
+     "read_from": "58 (tail: soul hunt, Raijiuyuu cavern, Jiro shields Nanami)"
+    },
+    {
+     "chapter": 59,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "59-60"
+    },
+    {
+     "chapter": 60,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "59-60"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "58 lies outside the stored START 59 to END 60; the words name a scrap (tail), which comes first. Ep 22 gives 58 only through the ward-break."
+  },
+  {
+   "episode": 24,
+   "sentence": "64 (Kirihito's stone-mirror Yomi expedition with Yatori - body on the flame mountain, forced retreat, mirror smashed - pulled forward from the vol-11 side story), 61",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 64,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "pulled forward from the vol-11 side story",
+     "read_from": "64 (Kirihito's stone-mirror Yomi expedition with Yatori - body on the flame mountain, forced retreat, mirror smashed - pulled forward from the vol-11 side story)"
+    },
+    {
+     "chapter": 61,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "61"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "64 is 'pulled forward', so moved_scene. No stored START to END was in the sentence's neighborhood to compare; 61 bare is whole."
+  },
+  {
+   "episode": 25,
+   "sentence": "62-63 (memory dive resolution + Toshigami; zodiac dragon changed to a sheep for 2015)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 62,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "62-63 (memory dive resolution + Toshigami; zodiac dragon changed to a sheep for 2015)"
+    },
+    {
+     "chapter": 63,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "62-63 (memory dive resolution + Toshigami; zodiac dragon changed to a sheep for 2015)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 2015,
+     "why": "a year, not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 26,
+   "sentence": "80-85 (vol 14)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 80,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "80-85 (vol 14)"
+    },
+    {
+     "chapter": 81,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "80-85 (vol 14)"
+    },
+    {
+     "chapter": 82,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "80-85 (vol 14)"
+    },
+    {
+     "chapter": 83,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "80-85 (vol 14)"
+    },
+    {
+     "chapter": 84,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "80-85 (vol 14)"
+    },
+    {
+     "chapter": 85,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "80-85 (vol 14)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "'vol 14' read as where the chapters sit, not a count."
+  },
+  {
+   "episode": 29,
+   "sentence": "96-101 (vol 17)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 96,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "96-101 (vol 17)"
+    },
+    {
+     "chapter": 97,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "96-101 (vol 17)"
+    },
+    {
+     "chapter": 98,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "96-101 (vol 17)"
+    },
+    {
+     "chapter": 99,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "96-101 (vol 17)"
+    },
+    {
+     "chapter": 100,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "96-101 (vol 17)"
+    },
+    {
+     "chapter": 101,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "96-101 (vol 17)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "'vol 17' read as where the chapters sit. Ep 10 says its flashback half grafts ~chs 96-101; it is its own list."
+  },
+  {
+   "episode": 30,
+   "sentence": "146-149 (vol 25, timeskip)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 146,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "146-149 (vol 25, timeskip)"
+    },
+    {
+     "chapter": 147,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "146-149 (vol 25, timeskip)"
+    },
+    {
+     "chapter": 148,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "146-149 (vol 25, timeskip)"
+    },
+    {
+     "chapter": 149,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "146-149 (vol 25, timeskip)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "'vol 25, timeskip' read as description."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "series_id": "killing-bites",
+ "lists": [
+  {
+   "episode": 12,
+   "sentence": "29 (from the chameleon assassins being put down / Ui declared champion) - 30",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 29,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "29 (from the chameleon assassins being put down / Ui declared champion)"
+    },
+    {
+     "chapter": 30,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "30"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  }
+ ]
+}

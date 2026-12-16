@@ -1,0 +1,89 @@
+{
+  "series_id": "chrono-crusade",
+  "title": "Chrono Crusade",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 18,
+      "episode_title": "Four People",
+      "episode_type": "mixed",
+      "sentence": "27-28 (loose, divergent retelling)",
+      "wait": "worded_entry",
+      "why": "27-28 (loose, divergent retelling)",
+      "writer": "manual",
+      "start": 27,
+      "end": 28,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "27-30",
+          "note": "Carnival battle / ritual of atonement retold divergently: tropedia places the ep-19 battle ~mid-v5, MU bounds the adaptation at ch 30, and ja.wikipedia details anime-only outcomes (Joshua's horns ripped off, Chrono time-frozen/stone, Joshua's mental collapse) [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch17/out/chrono-crusade.json"
+        }
+      ],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "10-11",
+          "start": 10,
+          "end": 11
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "19-21",
+          "start": 19,
+          "end": 21
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": "mixed",
+          "sentence": "29-30 (loose; adaptation bound)",
+          "start": 29,
+          "end": 30
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 20,
+      "episode_title": "Poison",
+      "episode_type": "mixed",
+      "sentence": "29-30 (loose; adaptation bound)",
+      "wait": "worded_entry",
+      "why": "29-30 (loose; adaptation bound)",
+      "writer": "manual",
+      "start": 29,
+      "end": 30,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "27-30",
+          "note": "Carnival battle / ritual of atonement retold divergently: tropedia places the ep-19 battle ~mid-v5, MU bounds the adaptation at ch 30, and ja.wikipedia details anime-only outcomes (Joshua's horns ripped off, Chrono time-frozen/stone, Joshua's mental collapse) [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch17/out/chrono-crusade.json"
+        }
+      ],
+      "before": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "19-21",
+          "start": 19,
+          "end": 21
+        },
+        {
+          "episode": 18,
+          "episode_type": "mixed",
+          "sentence": "27-28 (loose, divergent retelling)",
+          "start": 27,
+          "end": 28
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

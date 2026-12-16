@@ -1,0 +1,29 @@
+{
+  "series_id": "fist-of-the-blue-sky-regenesis",
+  "title": "Fist of the Blue Sky: Regenesis",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 9,
+      "episode_title": "Forgiver",
+      "episode_type": "mixed",
+      "sentence": "≈254 (vol 22 — Yasaka before Fei Yan's grave, Erika's mercy and the magatama's history; the episode's other half, Guise's burn marks and the Nahash, is anime-original)",
+      "wait": "uncountable_entry",
+      "why": "≈254 (vol 22 — Yasaka before Fei Yan's grave, Erika's mercy and the magatama's history; the episode's other half, Guise's burn marks and the Nahash, is anime-original) (no chapter span)",
+      "writer": "manual",
+      "start": 254,
+      "end": 254,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "≈246-254 reached over the never-adapted 190-243",
+          "note": "Eps 7-9 relocate the manga's closing Kenshiro-Yasaka resolution: the COAMIX synopses put ep 7 at Ningbo's 泰聖院 with the 鎮魂の塔 broken open and the 勾玉 revealed (Coamix's chapter index: 233 鎮魂の塔, 251 勾玉の思い), ep 8 on Yasaka learning Hokuto blood runs in him (246 北斗の末裔) and ep 9 on the grave forgiveness (≈254) — all of which the manga places AFTER the 天授の儀 (243 天授の儀 終焉) that the anime never animates. [batch 20 wave 6 (2026-08-28; verified R24, Sean ruled)]"
+        }
+      ],
+      "before": [],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

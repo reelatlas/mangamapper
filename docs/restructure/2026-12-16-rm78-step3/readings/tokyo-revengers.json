@@ -1,0 +1,14 @@
+{
+ "series_id": "tokyo-revengers",
+ "lists": [
+  {
+   "episode": 6,
+   "sentence": "Extra: Zero, 13-14",
+   "outcome": "needs_research",
+   "rows": [],
+   "left_out": [],
+   "question": "\"Extra: Zero\" is a bonus chapter outside the main numbering: which chapter number or volume does it take, and is it whole in this episode? The sentence gives no number for it.",
+   "remark": "13-14 alone read as whole, stored 13-14."
+  }
+ ]
+}

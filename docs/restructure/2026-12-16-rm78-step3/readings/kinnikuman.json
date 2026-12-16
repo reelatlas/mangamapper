@@ -1,0 +1,569 @@
+{
+ "series_id": "kinnikuman",
+ "lists": [
+  {
+   "episode": 9,
+   "sentence": "23, 33",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 23,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "23"
+    },
+    {
+     "chapter": 33,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "33"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Note calls 23 a graft from the Kaiju arc, but it sits inside the stored START 23 to END 33 and the sentence is bare, so whole; the list jumps 23 to 33."
+  },
+  {
+   "episode": 16,
+   "sentence": "46-47",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 46,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "46-47"
+    },
+    {
+     "chapter": 47,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "46-47"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 32,
+   "sentence": "97-98 (98 straddled with ep 33, which finishes the King Cobra match)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 97,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "97-98"
+    },
+    {
+     "chapter": 98,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "98 straddled with ep 33",
+     "read_from": "98 (98 straddled with ep 33, which finishes the King Cobra match)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 33 words: '98 (second half; ep 32B animates the wax-hold opening ...)'."
+  },
+  {
+   "episode": 33,
+   "sentence": "98 (second half; ep 32B animates the wax-hold opening - the existing eps 32,33 partial{98} fact)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 98,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "second half",
+     "read_from": "98 (second half; ep 32B animates the wax-hold opening - the existing eps 32,33 partial{98} fact)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 33,
+     "why": "33 is an episode number (ep 33, ep 32 and 33 in the parenthesis), not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "Ep 32 words: '97-98 (98 straddled with ep 33, ...)'. Ep 9 partner shares only the number 33 as an episode named in its reason, not this chapter."
+  },
+  {
+   "episode": 34,
+   "sentence": "99, 100 (100 straddled with ep 35A, which finishes the Ramenman vs Brocken Jr. match)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 99,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "99"
+    },
+    {
+     "chapter": 100,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "100 straddled with ep 35A",
+     "read_from": "100 (100 straddled with ep 35A, which finishes the Ramenman vs Brocken Jr. match)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 35,
+   "sentence": "100 (finished from ep 34B), 101",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 100,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "finished from ep 34B",
+     "read_from": "100 (finished from ep 34B)"
+    },
+    {
+     "chapter": 101,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "101"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 34 words: '100 straddled with ep 35A'."
+  },
+  {
+   "episode": 40,
+   "sentence": "110 (ep 40A; ep 40B ラーメンマンとの誓いの巻 has no identified manga counterpart - see flags)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 110,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "110"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 40B has no identified manga counterpart (the sentence's own words); not a chapter, so no row."
+  },
+  {
+   "episode": 44,
+   "sentence": "116-117 (ch 117 only its opening beat)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 116,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "116-117"
+    },
+    {
+     "chapter": 117,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "ch 117 only its opening beat",
+     "read_from": "116-117 (ch 117 only its opening beat)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 45 finishes 117 ('117 (finished from ep 44B)'); this list's own words call its share an opening beat, a scrap."
+  },
+  {
+   "episode": 45,
+   "sentence": "117 (finished from ep 44B), 118 (118 straddled with ep 46A - the stored eps 45,46,47 partial{118-119} fact)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 117,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "finished from ep 44B",
+     "read_from": "117 (finished from ep 44B)"
+    },
+    {
+     "chapter": 118,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "118 straddled with ep 46A",
+     "read_from": "118 (118 straddled with ep 46A - the stored eps 45,46,47 partial{118-119} fact)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 46,
+     "why": "episode number (ep 46A)"
+    },
+    {
+     "chapter": 47,
+     "why": "episode number (eps 45,46,47)"
+    },
+    {
+     "chapter": 119,
+     "why": "part of the label partial{118-119} of the stored fact, not a chapter this episode names as its own"
+    }
+   ],
+   "question": null,
+   "remark": "Ep 44 words: '116-117 (ch 117 only its opening beat)'."
+  },
+  {
+   "episode": 46,
+   "sentence": "118-119 (118 straddled with ep 45, 119 straddled with ep 47)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 118,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "118 straddled with ep 45",
+     "read_from": "118-119 (118 straddled with ep 45, 119 straddled with ep 47)"
+    },
+    {
+     "chapter": 119,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "119 straddled with ep 47",
+     "read_from": "118-119 (118 straddled with ep 45, 119 straddled with ep 47)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 47,
+   "sentence": "119-120",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 119,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "shared with ep 46",
+     "read_from": "119-120"
+    },
+    {
+     "chapter": 120,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "119-120"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Split at the boundary: ep 46 words '118-119 (118 straddled with ep 45, 119 straddled with ep 47)'; this list's own words are bare."
+  },
+  {
+   "episode": 115,
+   "sentence": "261-263",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 261,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "261-263"
+    },
+    {
+     "chapter": 262,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "261-263"
+    },
+    {
+     "chapter": 263,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "261-263"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 116 takes only '263 (tail, straddled from ep 115B)', a scrap, so 263 stays whole here."
+  },
+  {
+   "episode": 116,
+   "sentence": "263 (tail, straddled from ep 115B), 264-265",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 263,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail, straddled from ep 115B",
+     "read_from": "263 (tail, straddled from ep 115B)"
+    },
+    {
+     "chapter": 264,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "264-265"
+    },
+    {
+     "chapter": 265,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "264-265"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 118,
+   "sentence": "268-270 (270 straddled with ep 119A, which carries the keyhole's secret)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 268,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "268-270"
+    },
+    {
+     "chapter": 269,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "268-270"
+    },
+    {
+     "chapter": 270,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "270 straddled with ep 119A",
+     "read_from": "270 straddled with ep 119A, which carries the keyhole's secret"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 119,
+   "sentence": "270 (finished from ep 118B), 271-273",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 270,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "finished from ep 118B",
+     "read_from": "270 (finished from ep 118B)"
+    },
+    {
+     "chapter": 271,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "271-273"
+    },
+    {
+     "chapter": 272,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "271-273"
+    },
+    {
+     "chapter": 273,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "271-273"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  }
+ ]
+}

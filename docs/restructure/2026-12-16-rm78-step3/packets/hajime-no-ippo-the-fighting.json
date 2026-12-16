@@ -1,0 +1,1510 @@
+{
+  "series_id": "hajime-no-ippo-the-fighting",
+  "title": "Hajime no Ippo: The Fighting!",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 83,
+      "episode_title": "The Devil's Advent",
+      "episode_type": "canon",
+      "sentence": "334-337",
+      "wait": "shared_chapter",
+      "why": "337, also ep 84",
+      "writer": "afg",
+      "start": 334,
+      "end": 337,
+      "notes": [],
+      "before": [
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "327-330",
+          "start": 327,
+          "end": 330
+        },
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "330-334",
+          "start": 330,
+          "end": 334
+        }
+      ],
+      "after": [
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "337 (p.9)-340",
+          "start": 337,
+          "end": 340
+        },
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "341-343",
+          "start": 341,
+          "end": 343
+        }
+      ],
+      "partners": [
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "330-334",
+          "start": 330,
+          "end": 334,
+          "common": [
+            334
+          ]
+        },
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "337 (p.9)-340",
+          "start": 337,
+          "end": 340,
+          "common": [
+            337
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 84,
+      "episode_title": "A Blow from the Soul",
+      "episode_type": "canon",
+      "sentence": "337 (p.9)-340",
+      "wait": "uncountable_entry",
+      "why": "337 (p.9)-340 (no chapter span)",
+      "writer": "manual",
+      "start": 337,
+      "end": 340,
+      "notes": [],
+      "before": [
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "330-334",
+          "start": 330,
+          "end": 334
+        },
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "334-337",
+          "start": 334,
+          "end": 337
+        }
+      ],
+      "after": [
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "341-343",
+          "start": 341,
+          "end": 343
+        },
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "344-347",
+          "start": 344,
+          "end": 347
+        }
+      ],
+      "partners": [
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "334-337",
+          "start": 334,
+          "end": 337,
+          "common": [
+            337
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 87,
+      "episode_title": "Ippo VS. Hammer Nao",
+      "episode_type": "canon",
+      "sentence": "347-351",
+      "wait": "shared_chapter",
+      "why": "351, also ep 88",
+      "writer": "afg",
+      "start": 347,
+      "end": 351,
+      "notes": [],
+      "before": [
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "341-343",
+          "start": 341,
+          "end": 343
+        },
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "344-347",
+          "start": 344,
+          "end": 347
+        }
+      ],
+      "after": [
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "351 (p.8)-354",
+          "start": 351,
+          "end": 354
+        },
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "355, 356 (p.2-18), 357 (p.1-17)",
+          "start": 355,
+          "end": 357
+        }
+      ],
+      "partners": [
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "344-347",
+          "start": 344,
+          "end": 347,
+          "common": [
+            347
+          ]
+        },
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "351 (p.8)-354",
+          "start": 351,
+          "end": 354,
+          "common": [
+            351
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 88,
+      "episode_title": "The Conditions for Being a Pro",
+      "episode_type": "canon",
+      "sentence": "351 (p.8)-354",
+      "wait": "uncountable_entry",
+      "why": "351 (p.8)-354 (no chapter span)",
+      "writer": "manual",
+      "start": 351,
+      "end": 354,
+      "notes": [],
+      "before": [
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "344-347",
+          "start": 344,
+          "end": 347
+        },
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "347-351",
+          "start": 347,
+          "end": 351
+        }
+      ],
+      "after": [
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "355, 356 (p.2-18), 357 (p.1-17)",
+          "start": 355,
+          "end": 357
+        },
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "357 (p.18-19), 358, 359 (p.1-13, 15-19), 360 (p.1-16), 361 (p.1-15)",
+          "start": 358,
+          "end": 361
+        }
+      ],
+      "partners": [
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "347-351",
+          "start": 347,
+          "end": 351,
+          "common": [
+            351
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 89,
+      "episode_title": "Ippo on the Beach 2",
+      "episode_type": "canon",
+      "sentence": "355, 356 (p.2-18), 357 (p.1-17)",
+      "wait": "worded_entry",
+      "why": "356 (p.2-18)",
+      "writer": "manual",
+      "start": 355,
+      "end": 357,
+      "notes": [],
+      "before": [
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "347-351",
+          "start": 347,
+          "end": 351
+        },
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "351 (p.8)-354",
+          "start": 351,
+          "end": 354
+        }
+      ],
+      "after": [
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "357 (p.18-19), 358, 359 (p.1-13, 15-19), 360 (p.1-16), 361 (p.1-15)",
+          "start": 358,
+          "end": 361
+        },
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "362-364, 365 (p.1-6)",
+          "start": 362,
+          "end": 365
+        }
+      ],
+      "partners": [
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "357 (p.18-19), 358, 359 (p.1-13, 15-19), 360 (p.1-16), 361 (p.1-15)",
+          "start": 358,
+          "end": 361,
+          "common": [
+            357
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 90,
+      "episode_title": "Two Sparring",
+      "episode_type": "canon",
+      "sentence": "357 (p.18-19), 358, 359 (p.1-13, 15-19), 360 (p.1-16), 361 (p.1-15)",
+      "wait": "worded_entry",
+      "why": "357 (p.18-19)",
+      "writer": "manual",
+      "start": 358,
+      "end": 361,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "359-361",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): 359 p.14, 360 p.17-19, 361 p.16-19 not animated (typhoon/Nekota-shop article, Hamada mention, etc. per fandom differences)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "351 (p.8)-354",
+          "start": 351,
+          "end": 354
+        },
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "355, 356 (p.2-18), 357 (p.1-17)",
+          "start": 355,
+          "end": 357
+        }
+      ],
+      "after": [
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "362-364, 365 (p.1-6)",
+          "start": 362,
+          "end": 365
+        },
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "365 (p.7-19), 366-367, 368 (p.2-11)",
+          "start": 365,
+          "end": 368
+        }
+      ],
+      "partners": [
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "355, 356 (p.2-18), 357 (p.1-17)",
+          "start": 355,
+          "end": 357,
+          "common": [
+            357
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 91,
+      "episode_title": "Itagaki, Debut Match",
+      "episode_type": "canon",
+      "sentence": "362-364, 365 (p.1-6)",
+      "wait": "worded_entry",
+      "why": "365 (p.1-6)",
+      "writer": "manual",
+      "start": 362,
+      "end": 365,
+      "notes": [],
+      "before": [
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "355, 356 (p.2-18), 357 (p.1-17)",
+          "start": 355,
+          "end": 357
+        },
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "357 (p.18-19), 358, 359 (p.1-13, 15-19), 360 (p.1-16), 361 (p.1-15)",
+          "start": 358,
+          "end": 361
+        }
+      ],
+      "after": [
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "365 (p.7-19), 366-367, 368 (p.2-11)",
+          "start": 365,
+          "end": 368
+        },
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "368 (p.11-19), 369-370",
+          "start": 368,
+          "end": 370
+        }
+      ],
+      "partners": [
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "365 (p.7-19), 366-367, 368 (p.2-11)",
+          "start": 365,
+          "end": 368,
+          "common": [
+            365
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 92,
+      "episode_title": "The Two Hawks",
+      "episode_type": "canon",
+      "sentence": "365 (p.7-19), 366-367, 368 (p.2-11)",
+      "wait": "worded_entry",
+      "why": "365 (p.7-19)",
+      "writer": "manual",
+      "start": 365,
+      "end": 368,
+      "notes": [],
+      "before": [
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "357 (p.18-19), 358, 359 (p.1-13, 15-19), 360 (p.1-16), 361 (p.1-15)",
+          "start": 358,
+          "end": 361
+        },
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "362-364, 365 (p.1-6)",
+          "start": 362,
+          "end": 365
+        }
+      ],
+      "after": [
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "368 (p.11-19), 369-370",
+          "start": 368,
+          "end": 370
+        },
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "371 (p.2-4, 6-19), 372-373",
+          "start": 371,
+          "end": 373
+        }
+      ],
+      "partners": [
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "362-364, 365 (p.1-6)",
+          "start": 362,
+          "end": 365,
+          "common": [
+            365
+          ]
+        },
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "368 (p.11-19), 369-370",
+          "start": 368,
+          "end": 370,
+          "common": [
+            368
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 93,
+      "episode_title": "Wild Child",
+      "episode_type": "canon",
+      "sentence": "368 (p.11-19), 369-370",
+      "wait": "worded_entry",
+      "why": "368 (p.11-19)",
+      "writer": "manual",
+      "start": 368,
+      "end": 370,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "370",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): intra-chapter only: the Takamura-Suguru conversation is split and interleaved with the Kyoka/Wataru scene; no effect on chapter position"
+        }
+      ],
+      "before": [
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "362-364, 365 (p.1-6)",
+          "start": 362,
+          "end": 365
+        },
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "365 (p.7-19), 366-367, 368 (p.2-11)",
+          "start": 365,
+          "end": 368
+        }
+      ],
+      "after": [
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "371 (p.2-4, 6-19), 372-373",
+          "start": 371,
+          "end": 373
+        },
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "374-375, 376 (p.1-13, 16-19), 377 (p.1-9)",
+          "start": 374,
+          "end": 377
+        }
+      ],
+      "partners": [
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "365 (p.7-19), 366-367, 368 (p.2-11)",
+          "start": 365,
+          "end": 368,
+          "common": [
+            368
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 94,
+      "episode_title": "Extreme Weight Loss",
+      "episode_type": "canon",
+      "sentence": "371 (p.2-4, 6-19), 372-373",
+      "wait": "worded_entry",
+      "why": "371 (p.2-4, 6-19)",
+      "writer": "manual",
+      "start": 371,
+      "end": 373,
+      "notes": [],
+      "before": [
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "365 (p.7-19), 366-367, 368 (p.2-11)",
+          "start": 365,
+          "end": 368
+        },
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "368 (p.11-19), 369-370",
+          "start": 368,
+          "end": 370
+        }
+      ],
+      "after": [
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "374-375, 376 (p.1-13, 16-19), 377 (p.1-9)",
+          "start": 374,
+          "end": 377
+        },
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "377 (p.10-21), 378 (p.5-19), 379",
+          "start": 377,
+          "end": 379
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 95,
+      "episode_title": "Critical Situation",
+      "episode_type": "canon",
+      "sentence": "374-375, 376 (p.1-13, 16-19), 377 (p.1-9)",
+      "wait": "worded_entry",
+      "why": "376 (p.1-13, 16-19)",
+      "writer": "manual",
+      "start": 374,
+      "end": 377,
+      "notes": [],
+      "before": [
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "368 (p.11-19), 369-370",
+          "start": 368,
+          "end": 370
+        },
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "371 (p.2-4, 6-19), 372-373",
+          "start": 371,
+          "end": 373
+        }
+      ],
+      "after": [
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "377 (p.10-21), 378 (p.5-19), 379",
+          "start": 377,
+          "end": 379
+        },
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "380-383, 384 (p.1-4)",
+          "start": 380,
+          "end": 383
+        }
+      ],
+      "partners": [
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "377 (p.10-21), 378 (p.5-19), 379",
+          "start": 377,
+          "end": 379,
+          "common": [
+            377
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 96,
+      "episode_title": "World J. Middleweight Title Match",
+      "episode_type": "canon",
+      "sentence": "377 (p.10-21), 378 (p.5-19), 379",
+      "wait": "worded_entry",
+      "why": "377 (p.10-21)",
+      "writer": "manual",
+      "start": 377,
+      "end": 379,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "378",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): 378 p.1-4 (the champions' 'dry out' conversation) dropped; fandom differences list confirms the scene removal"
+        }
+      ],
+      "before": [
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "371 (p.2-4, 6-19), 372-373",
+          "start": 371,
+          "end": 373
+        },
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "374-375, 376 (p.1-13, 16-19), 377 (p.1-9)",
+          "start": 374,
+          "end": 377
+        }
+      ],
+      "after": [
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "380-383, 384 (p.1-4)",
+          "start": 380,
+          "end": 383
+        },
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "384 (p.5-19), 385-388",
+          "start": 384,
+          "end": 388
+        }
+      ],
+      "partners": [
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "374-375, 376 (p.1-13, 16-19), 377 (p.1-9)",
+          "start": 374,
+          "end": 377,
+          "common": [
+            377
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 97,
+      "episode_title": "BATTLE OF HAWK!",
+      "episode_type": "canon",
+      "sentence": "380-383, 384 (p.1-4)",
+      "wait": "worded_entry",
+      "why": "384 (p.1-4)",
+      "writer": "manual",
+      "start": 380,
+      "end": 383,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "384 (p.1-4)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 384 is ep 98's; END stays 383. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "374-375, 376 (p.1-13, 16-19), 377 (p.1-9)",
+          "start": 374,
+          "end": 377
+        },
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "377 (p.10-21), 378 (p.5-19), 379",
+          "start": 377,
+          "end": 379
+        }
+      ],
+      "after": [
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "384 (p.5-19), 385-388",
+          "start": 384,
+          "end": 388
+        },
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "389-390, 391 (p.1-24), 392 (p.1-10)",
+          "start": 389,
+          "end": 392
+        }
+      ],
+      "partners": [
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "384 (p.5-19), 385-388",
+          "start": 384,
+          "end": 388,
+          "common": [
+            384
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 98,
+      "episode_title": "Brawling Battle",
+      "episode_type": "canon",
+      "sentence": "384 (p.5-19), 385-388",
+      "wait": "worded_entry",
+      "why": "384 (p.5-19)",
+      "writer": "manual",
+      "start": 384,
+      "end": 388,
+      "notes": [],
+      "before": [
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "377 (p.10-21), 378 (p.5-19), 379",
+          "start": 377,
+          "end": 379
+        },
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "380-383, 384 (p.1-4)",
+          "start": 380,
+          "end": 383
+        }
+      ],
+      "after": [
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "389-390, 391 (p.1-24), 392 (p.1-10)",
+          "start": 389,
+          "end": 392
+        },
+        {
+          "episode": 100,
+          "episode_type": "canon",
+          "sentence": "392 (p.10-19), 393-394, 395 (p.1-10), 396",
+          "start": 392,
+          "end": 396
+        }
+      ],
+      "partners": [
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "380-383, 384 (p.1-4)",
+          "start": 380,
+          "end": 383,
+          "common": [
+            384
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 99,
+      "episode_title": "Supporting Hand",
+      "episode_type": "canon",
+      "sentence": "389-390, 391 (p.1-24), 392 (p.1-10)",
+      "wait": "worded_entry",
+      "why": "391 (p.1-24)",
+      "writer": "manual",
+      "start": 389,
+      "end": 392,
+      "notes": [],
+      "before": [
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "380-383, 384 (p.1-4)",
+          "start": 380,
+          "end": 383
+        },
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "384 (p.5-19), 385-388",
+          "start": 384,
+          "end": 388
+        }
+      ],
+      "after": [
+        {
+          "episode": 100,
+          "episode_type": "canon",
+          "sentence": "392 (p.10-19), 393-394, 395 (p.1-10), 396",
+          "start": 392,
+          "end": 396
+        },
+        {
+          "episode": 101,
+          "episode_type": "canon",
+          "sentence": "397-398, 415 (p.1-2, 4-19)",
+          "start": 397,
+          "end": 415
+        }
+      ],
+      "partners": [
+        {
+          "episode": 100,
+          "episode_type": "canon",
+          "sentence": "392 (p.10-19), 393-394, 395 (p.1-10), 396",
+          "start": 392,
+          "end": 396,
+          "common": [
+            392
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 100,
+      "episode_title": "King",
+      "episode_type": "canon",
+      "sentence": "392 (p.10-19), 393-394, 395 (p.1-10), 396",
+      "wait": "worded_entry",
+      "why": "392 (p.10-19)",
+      "writer": "manual",
+      "start": 392,
+      "end": 396,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "395",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): only p.1-10 of 395 'Unknown Animal' animated; p.11-19 dropped (fandom forward + reverse mapping)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "384 (p.5-19), 385-388",
+          "start": 384,
+          "end": 388
+        },
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "389-390, 391 (p.1-24), 392 (p.1-10)",
+          "start": 389,
+          "end": 392
+        }
+      ],
+      "after": [
+        {
+          "episode": 101,
+          "episode_type": "canon",
+          "sentence": "397-398, 415 (p.1-2, 4-19)",
+          "start": 397,
+          "end": 415
+        },
+        {
+          "episode": 102,
+          "episode_type": "canon",
+          "sentence": "416-420 (page-split)",
+          "start": 416,
+          "end": 420
+        }
+      ],
+      "partners": [
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "389-390, 391 (p.1-24), 392 (p.1-10)",
+          "start": 389,
+          "end": 392,
+          "common": [
+            392
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 101,
+      "episode_title": "Please Accept This Bronze Statue",
+      "episode_type": "canon",
+      "sentence": "397-398, 415 (p.1-2, 4-19)",
+      "wait": "worded_entry",
+      "why": "415 (p.1-2, 4-19)",
+      "writer": "manual",
+      "start": 397,
+      "end": 415,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "399",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 399 'Delicious Moment' (Hawk retired / Takamura's eye epilogue) is not adapted in any episode: fandom chapter page has no anime field and afg lists 397, 398, 415 for ep 101"
+        },
+        {
+          "kind": "graft",
+          "chapters": "415",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Submarine Wars Arc opener (ch 415) grafted onto the Battle of Hawk finale: episode goes 397-398 -> 415; existing 'rearranged 400-414' annotation on eps 101/102/124-127 stands"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "400-414",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Post-War Arc skipped; adapted out of order as the final eps 124-127"
+        }
+      ],
+      "before": [
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "389-390, 391 (p.1-24), 392 (p.1-10)",
+          "start": 389,
+          "end": 392
+        },
+        {
+          "episode": 100,
+          "episode_type": "canon",
+          "sentence": "392 (p.10-19), 393-394, 395 (p.1-10), 396",
+          "start": 392,
+          "end": 396
+        }
+      ],
+      "after": [
+        {
+          "episode": 102,
+          "episode_type": "canon",
+          "sentence": "416-420 (page-split)",
+          "start": 416,
+          "end": 420
+        },
+        {
+          "episode": 103,
+          "episode_type": "canon",
+          "sentence": "418 (p.7-8), 419 (p.11-14), 425 (p.5-11), 426 (p.3, 10-19), 427-430, 503 (p.16-19), 504 (p.2-16)",
+          "start": 425,
+          "end": 430
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 102,
+      "episode_title": "NEW CHALLENGER",
+      "episode_type": "canon",
+      "sentence": "416-420 (page-split)",
+      "wait": "worded_entry",
+      "why": "416-420 (page-split)",
+      "writer": "manual",
+      "start": 416,
+      "end": 420,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "400-414",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Post-War Arc skipped; adapted out of order as the final eps 124-127"
+        }
+      ],
+      "before": [
+        {
+          "episode": 100,
+          "episode_type": "canon",
+          "sentence": "392 (p.10-19), 393-394, 395 (p.1-10), 396",
+          "start": 392,
+          "end": 396
+        },
+        {
+          "episode": 101,
+          "episode_type": "canon",
+          "sentence": "397-398, 415 (p.1-2, 4-19)",
+          "start": 397,
+          "end": 415
+        }
+      ],
+      "after": [
+        {
+          "episode": 103,
+          "episode_type": "canon",
+          "sentence": "418 (p.7-8), 419 (p.11-14), 425 (p.5-11), 426 (p.3, 10-19), 427-430, 503 (p.16-19), 504 (p.2-16)",
+          "start": 425,
+          "end": 430
+        },
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "431-439",
+          "start": 431,
+          "end": 439
+        }
+      ],
+      "partners": [
+        {
+          "episode": 103,
+          "episode_type": "canon",
+          "sentence": "418 (p.7-8), 419 (p.11-14), 425 (p.5-11), 426 (p.3, 10-19), 427-430, 503 (p.16-19), 504 (p.2-16)",
+          "start": 425,
+          "end": 430,
+          "common": [
+            418,
+            419
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 103,
+      "episode_title": "The Strongest Challenger",
+      "episode_type": "canon",
+      "sentence": "418 (p.7-8), 419 (p.11-14), 425 (p.5-11), 426 (p.3, 10-19), 427-430, 503 (p.16-19), 504 (p.2-16)",
+      "wait": "worded_entry",
+      "why": "418 (p.7-8)",
+      "writer": "manual",
+      "start": 425,
+      "end": 430,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "421-424",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): new fact from the reverse-map walk: chapters 421-424 (vol 47) are 'Not Adapted into the Anime' per their fandom chapter pages — the Rising opener jumps from ep 102's end (420) to 425 p.5. Reader following ep 102's stored continue→421 reads 421-424 before ep 103's new content."
+        },
+        {
+          "kind": "graft",
+          "chapters": "418-419 + 425-430 + 503-504",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): Rising opener stitches recap + restart + flash-forward"
+        }
+      ],
+      "before": [
+        {
+          "episode": 101,
+          "episode_type": "canon",
+          "sentence": "397-398, 415 (p.1-2, 4-19)",
+          "start": 397,
+          "end": 415
+        },
+        {
+          "episode": 102,
+          "episode_type": "canon",
+          "sentence": "416-420 (page-split)",
+          "start": 416,
+          "end": 420
+        }
+      ],
+      "after": [
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "431-439",
+          "start": 431,
+          "end": 439
+        },
+        {
+          "episode": 115,
+          "episode_type": "canon",
+          "sentence": "497 (p.6)-502",
+          "start": 497,
+          "end": 502
+        }
+      ],
+      "partners": [
+        {
+          "episode": 102,
+          "episode_type": "canon",
+          "sentence": "416-420 (page-split)",
+          "start": 416,
+          "end": 420,
+          "common": [
+            418,
+            419
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 115,
+      "episode_title": "Life-Saving Fists",
+      "episode_type": "canon",
+      "sentence": "497 (p.6)-502",
+      "wait": "uncountable_entry",
+      "why": "497 (p.6)-502 (no chapter span)",
+      "writer": "manual",
+      "start": 497,
+      "end": 502,
+      "notes": [],
+      "before": [
+        {
+          "episode": 103,
+          "episode_type": "canon",
+          "sentence": "418 (p.7-8), 419 (p.11-14), 425 (p.5-11), 426 (p.3, 10-19), 427-430, 503 (p.16-19), 504 (p.2-16)",
+          "start": 425,
+          "end": 430
+        },
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "431-439",
+          "start": 431,
+          "end": 439
+        }
+      ],
+      "after": [
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "542 (p.6)-551",
+          "start": 542,
+          "end": 551
+        },
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 557
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 122,
+      "episode_title": "Unforgettable Teachings",
+      "episode_type": "canon",
+      "sentence": "542 (p.6)-551",
+      "wait": "uncountable_entry",
+      "why": "542 (p.6)-551 (no chapter span)",
+      "writer": "manual",
+      "start": 542,
+      "end": 551,
+      "notes": [],
+      "before": [
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "431-439",
+          "start": 431,
+          "end": 439
+        },
+        {
+          "episode": 115,
+          "episode_type": "canon",
+          "sentence": "497 (p.6)-502",
+          "start": 497,
+          "end": 502
+        }
+      ],
+      "after": [
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 557
+        },
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "400 (p.4-19), 401, 402 (p.2-15)",
+          "start": 400,
+          "end": 402
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 124,
+      "episode_title": "Flower of Hope",
+      "episode_type": "canon",
+      "sentence": "400 (p.4-19), 401, 402 (p.2-15)",
+      "wait": "worded_entry",
+      "why": "400 (p.4-19)",
+      "writer": "manual",
+      "start": 400,
+      "end": 402,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "400-414",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): series-ending block = the earlier Post-War Arc — resume after 127 = 558"
+        }
+      ],
+      "before": [
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "542 (p.6)-551",
+          "start": 542,
+          "end": 551
+        },
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 557
+        }
+      ],
+      "after": [
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "402 (p.16-19), 403-404, 405 (p.1, 3, 5-19), 406 (p.2-5)",
+          "start": 403,
+          "end": 405
+        },
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "406 (p.6-19), 407 (p.2-19), 408 (p.2-9, 11-19), 409 (p.1-16), 410 (p.1-12)",
+          "start": 406,
+          "end": 410
+        }
+      ],
+      "partners": [
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "402 (p.16-19), 403-404, 405 (p.1, 3, 5-19), 406 (p.2-5)",
+          "start": 403,
+          "end": 405,
+          "common": [
+            402
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 125,
+      "episode_title": "The Courage to Live",
+      "episode_type": "canon",
+      "sentence": "402 (p.16-19), 403-404, 405 (p.1, 3, 5-19), 406 (p.2-5)",
+      "wait": "worded_entry",
+      "why": "402 (p.16-19)",
+      "writer": "manual",
+      "start": 403,
+      "end": 405,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "406 (p.2-5)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 406 is ep 126's; END stays 405. [A47 migrated 2026-09-02]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "400-414",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): series-ending block = the earlier Post-War Arc — resume after 127 = 558"
+        }
+      ],
+      "before": [
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 557
+        },
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "400 (p.4-19), 401, 402 (p.2-15)",
+          "start": 400,
+          "end": 402
+        }
+      ],
+      "after": [
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "406 (p.6-19), 407 (p.2-19), 408 (p.2-9, 11-19), 409 (p.1-16), 410 (p.1-12)",
+          "start": 406,
+          "end": 410
+        },
+        {
+          "episode": 127,
+          "episode_type": "canon",
+          "sentence": "410 (p.13-16), 411, 412 (p.1-17), 413-414",
+          "start": 411,
+          "end": 414
+        }
+      ],
+      "partners": [
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "400 (p.4-19), 401, 402 (p.2-15)",
+          "start": 400,
+          "end": 402,
+          "common": [
+            402
+          ]
+        },
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "406 (p.6-19), 407 (p.2-19), 408 (p.2-9, 11-19), 409 (p.1-16), 410 (p.1-12)",
+          "start": 406,
+          "end": 410,
+          "common": [
+            406
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 126,
+      "episode_title": "Iron Fist",
+      "episode_type": "canon",
+      "sentence": "406 (p.6-19), 407 (p.2-19), 408 (p.2-9, 11-19), 409 (p.1-16), 410 (p.1-12)",
+      "wait": "worded_entry",
+      "why": "406 (p.6-19)",
+      "writer": "manual",
+      "start": 406,
+      "end": 410,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "400-414",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): series-ending block = the earlier Post-War Arc — resume after 127 = 558"
+        }
+      ],
+      "before": [
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "400 (p.4-19), 401, 402 (p.2-15)",
+          "start": 400,
+          "end": 402
+        },
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "402 (p.16-19), 403-404, 405 (p.1, 3, 5-19), 406 (p.2-5)",
+          "start": 403,
+          "end": 405
+        }
+      ],
+      "after": [
+        {
+          "episode": 127,
+          "episode_type": "canon",
+          "sentence": "410 (p.13-16), 411, 412 (p.1-17), 413-414",
+          "start": 411,
+          "end": 414
+        }
+      ],
+      "partners": [
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "402 (p.16-19), 403-404, 405 (p.1, 3, 5-19), 406 (p.2-5)",
+          "start": 403,
+          "end": 405,
+          "common": [
+            406
+          ]
+        },
+        {
+          "episode": 127,
+          "episode_type": "canon",
+          "sentence": "410 (p.13-16), 411, 412 (p.1-17), 413-414",
+          "start": 411,
+          "end": 414,
+          "common": [
+            410
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 127,
+      "episode_title": "Vow",
+      "episode_type": "canon",
+      "sentence": "410 (p.13-16), 411, 412 (p.1-17), 413-414",
+      "wait": "worded_entry",
+      "why": "410 (p.13-16)",
+      "writer": "manual",
+      "start": 411,
+      "end": 414,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "400-414",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): series-ending block = the earlier Post-War Arc — resume after 127 = 558"
+        }
+      ],
+      "before": [
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "402 (p.16-19), 403-404, 405 (p.1, 3, 5-19), 406 (p.2-5)",
+          "start": 403,
+          "end": 405
+        },
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "406 (p.6-19), 407 (p.2-19), 408 (p.2-9, 11-19), 409 (p.1-16), 410 (p.1-12)",
+          "start": 406,
+          "end": 410
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "406 (p.6-19), 407 (p.2-19), 408 (p.2-9, 11-19), 409 (p.1-16), 410 (p.1-12)",
+          "start": 406,
+          "end": 410,
+          "common": [
+            410
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

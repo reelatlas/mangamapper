@@ -1,0 +1,638 @@
+{
+  "series_id": "heavens-lost-property",
+  "title": "Heaven's Lost Property",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "A Full-frontal Hero Arises in the World!",
+      "episode_type": "mixed",
+      "sentence": "1-2",
+      "wait": "shared_chapter",
+      "why": "2, named in ep 27",
+      "writer": "manual",
+      "start": 1,
+      "end": 2,
+      "notes": [],
+      "before": [],
+      "after": [
+        {
+          "episode": 2,
+          "episode_type": "mixed",
+          "sentence": "3",
+          "start": 3,
+          "end": 3
+        },
+        {
+          "episode": 3,
+          "episode_type": "mixed",
+          "sentence": "5-6 (5 confirmed; 6 inferred)",
+          "start": 5,
+          "end": 6
+        }
+      ],
+      "partners": [
+        {
+          "episode": 27,
+          "episode_type": "mixed",
+          "sentence": "34-38 (+~40min recap of S1/S2 from Hiyori's POV; climax loosely parallels 39-45 with a divergent ending)",
+          "start": 34,
+          "end": 38,
+          "common": [
+            2
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 3,
+      "episode_title": "Angeloid Directive Zero",
+      "episode_type": "mixed",
+      "sentence": "5-6 (5 confirmed; 6 inferred)",
+      "wait": "worded_entry",
+      "why": "5-6 (5 confirmed; 6 inferred)",
+      "writer": "manual",
+      "start": 5,
+      "end": 6,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "4-6",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ep 3 adapts chs 5-6, then ep 4 backtracks to ch 4"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "mixed",
+          "sentence": "1-2",
+          "start": 1,
+          "end": 2
+        },
+        {
+          "episode": 2,
+          "episode_type": "mixed",
+          "sentence": "3",
+          "start": 3,
+          "end": 3
+        }
+      ],
+      "after": [
+        {
+          "episode": 4,
+          "episode_type": "mixed",
+          "sentence": "4",
+          "start": 4,
+          "end": 4
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "7-8 (island-survival half possibly ch 17 'Camp' pulled forward)",
+          "start": 7,
+          "end": 8
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 5,
+      "episode_title": "Hot Night With the Big Fish",
+      "episode_type": "canon",
+      "sentence": "7-8 (island-survival half possibly ch 17 'Camp' pulled forward)",
+      "wait": "worded_entry",
+      "why": "7-8 (island-survival half possibly ch 17 'Camp' pulled forward)",
+      "writer": "manual",
+      "start": 7,
+      "end": 8,
+      "notes": [],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "mixed",
+          "sentence": "5-6 (5 confirmed; 6 inferred)",
+          "start": 5,
+          "end": 6
+        },
+        {
+          "episode": 4,
+          "episode_type": "mixed",
+          "sentence": "4",
+          "start": 4,
+          "end": 4
+        }
+      ],
+      "after": [
+        {
+          "episode": 7,
+          "episode_type": "mixed",
+          "sentence": "12",
+          "start": 12,
+          "end": 12
+        },
+        {
+          "episode": 8,
+          "episode_type": "mixed",
+          "sentence": "10",
+          "start": 10,
+          "end": 10
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 10,
+      "episode_title": "Where the Melodious Words Of an Angel Go",
+      "episode_type": "mixed",
+      "sentence": "21 (relocated from vol 5)",
+      "wait": "worded_entry",
+      "why": "21 (relocated from vol 5)",
+      "writer": "manual",
+      "start": 21,
+      "end": 21,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "21",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): vol-5 culture-festival chapter pulled into mid-S1; manga's rival-school gym-defeat scene cut (MAL ep-10 thread)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "mixed",
+          "sentence": "10",
+          "start": 10,
+          "end": 10
+        },
+        {
+          "episode": 9,
+          "episode_type": "mixed",
+          "sentence": "9",
+          "start": 9,
+          "end": 9
+        }
+      ],
+      "after": [
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "11",
+          "start": 11,
+          "end": 11
+        },
+        {
+          "episode": 12,
+          "episode_type": "mixed",
+          "sentence": "14 (+capture-arc setup from 13/15; double-date segment possibly ch 20 'Date')",
+          "start": 14,
+          "end": 14
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 12,
+      "episode_title": "Chains of No Escape",
+      "episode_type": "mixed",
+      "sentence": "14 (+capture-arc setup from 13/15; double-date segment possibly ch 20 'Date')",
+      "wait": "worded_entry",
+      "why": "14 (+capture-arc setup from 13/15; double-date segment possibly ch 20 'Date')",
+      "writer": "manual",
+      "start": 14,
+      "end": 14,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "13-15",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): manga's spring cherry-tree capture/Harpies climax becomes the Christmas-set S1 finale, expanded with anime-original drama and party ending"
+        }
+      ],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "mixed",
+          "sentence": "21 (relocated from vol 5)",
+          "start": 21,
+          "end": 21
+        },
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "11",
+          "start": 11,
+          "end": 11
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "15 (+13 elements; Christmas party ending anime-original)",
+          "start": 15,
+          "end": 15
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "27 (partial; Chaos-debut tail omitted)",
+          "start": 27,
+          "end": 27
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 13,
+      "episode_title": "Queen of the Sky",
+      "episode_type": "mixed",
+      "sentence": "15 (+13 elements; Christmas party ending anime-original)",
+      "wait": "worded_entry",
+      "why": "15 (+13 elements; Christmas party ending anime-original)",
+      "writer": "manual",
+      "start": 15,
+      "end": 15,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "13-15",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): manga's spring cherry-tree capture/Harpies climax becomes the Christmas-set S1 finale, expanded with anime-original drama and party ending"
+        }
+      ],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "11",
+          "start": 11,
+          "end": 11
+        },
+        {
+          "episode": 12,
+          "episode_type": "mixed",
+          "sentence": "14 (+capture-arc setup from 13/15; double-date segment possibly ch 20 'Date')",
+          "start": 14,
+          "end": 14
+        }
+      ],
+      "after": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "27 (partial; Chaos-debut tail omitted)",
+          "start": 27,
+          "end": 27
+        },
+        {
+          "episode": 15,
+          "episode_type": "mixed",
+          "sentence": "18",
+          "start": 18,
+          "end": 18
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 14,
+      "episode_title": "Project Pink",
+      "episode_type": "canon",
+      "sentence": "27 (partial; Chaos-debut tail omitted)",
+      "wait": "worded_entry",
+      "why": "27 (partial; Chaos-debut tail omitted)",
+      "writer": "manual",
+      "start": 27,
+      "end": 27,
+      "notes": [],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "mixed",
+          "sentence": "14 (+capture-arc setup from 13/15; double-date segment possibly ch 20 'Date')",
+          "start": 14,
+          "end": 14
+        },
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "15 (+13 elements; Christmas party ending anime-original)",
+          "start": 15,
+          "end": 15
+        }
+      ],
+      "after": [
+        {
+          "episode": 15,
+          "episode_type": "mixed",
+          "sentence": "18",
+          "start": 18,
+          "end": 18
+        },
+        {
+          "episode": 16,
+          "episode_type": "mixed",
+          "sentence": "22",
+          "start": 22,
+          "end": 22
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 19,
+      "episode_title": "The Brother Who Came From Heaven",
+      "episode_type": "mixed",
+      "sentence": "24 (first half; second half anime-original)",
+      "wait": "worded_entry",
+      "why": "24 (first half; second half anime-original)",
+      "writer": "manual",
+      "start": 24,
+      "end": 24,
+      "notes": [],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "mixed",
+          "sentence": "22",
+          "start": 22,
+          "end": 22
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "23",
+          "start": 23,
+          "end": 23
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": "mixed",
+          "sentence": "26",
+          "start": 26,
+          "end": 26
+        },
+        {
+          "episode": 21,
+          "episode_type": "mixed",
+          "sentence": "25 (+Daedalus/Chaos warning dream as arc setup)",
+          "start": 25,
+          "end": 25
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 21,
+      "episode_title": "Eating Watermelon Tomoki",
+      "episode_type": "mixed",
+      "sentence": "25 (+Daedalus/Chaos warning dream as arc setup)",
+      "wait": "worded_entry",
+      "why": "25 (+Daedalus/Chaos warning dream as arc setup)",
+      "writer": "manual",
+      "start": 25,
+      "end": 25,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "25-26",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): anime plays ch 26 (quiz/remedial) before ch 25 (watermelon/out-of-money)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 19,
+          "episode_type": "mixed",
+          "sentence": "24 (first half; second half anime-original)",
+          "start": 24,
+          "end": 24
+        },
+        {
+          "episode": 20,
+          "episode_type": "mixed",
+          "sentence": "26",
+          "start": 26,
+          "end": 26
+        }
+      ],
+      "after": [
+        {
+          "episode": 22,
+          "episode_type": "mixed",
+          "sentence": "28-30 (Uranus mecha battle anime-original)",
+          "start": 28,
+          "end": 30
+        },
+        {
+          "episode": 23,
+          "episode_type": "mixed",
+          "sentence": "32",
+          "start": 32,
+          "end": 32
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 22,
+      "episode_title": "The Song of the Angels Echoes in the Sky",
+      "episode_type": "mixed",
+      "sentence": "28-30 (Uranus mecha battle anime-original)",
+      "wait": "worded_entry",
+      "why": "28-30 (Uranus mecha battle anime-original)",
+      "writer": "manual",
+      "start": 28,
+      "end": 30,
+      "notes": [],
+      "before": [
+        {
+          "episode": 20,
+          "episode_type": "mixed",
+          "sentence": "26",
+          "start": 26,
+          "end": 26
+        },
+        {
+          "episode": 21,
+          "episode_type": "mixed",
+          "sentence": "25 (+Daedalus/Chaos warning dream as arc setup)",
+          "start": 25,
+          "end": 25
+        }
+      ],
+      "after": [
+        {
+          "episode": 23,
+          "episode_type": "mixed",
+          "sentence": "32",
+          "start": 32,
+          "end": 32
+        },
+        {
+          "episode": 25,
+          "episode_type": "mixed",
+          "sentence": "31 (partial graft: Tomoki claims Nymph/Astraea, Nymph's wings regrow; the Chaos-return battle itself is anime-original)",
+          "start": 31,
+          "end": 31
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 25,
+      "episode_title": "The Edge of an Indiscriminate Requiem",
+      "episode_type": "mixed",
+      "sentence": "31 (partial graft: Tomoki claims Nymph/Astraea, Nymph's wings regrow; the Chaos-return battle itself is anime-original)",
+      "wait": "worded_entry",
+      "why": "31 (partial graft: Tomoki claims Nymph/Astraea, Nymph's wings regrow; the Chaos-return battle itself is anime-original)",
+      "writer": "manual",
+      "start": 31,
+      "end": 31,
+      "notes": [
+        {
+          "kind": "loose_parallel",
+          "chapters": "46-53",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Chaos returning grown from the sea, final battle and reform/adoption are anime-original (aired before the manga's Chaos Return arc, chs 46-53, which resolves it differently - MAL ep-11 thread)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "mixed",
+          "sentence": "28-30 (Uranus mecha battle anime-original)",
+          "start": 28,
+          "end": 30
+        },
+        {
+          "episode": 23,
+          "episode_type": "mixed",
+          "sentence": "32",
+          "start": 32,
+          "end": 32
+        }
+      ],
+      "after": [
+        {
+          "episode": 26,
+          "episode_type": "mixed",
+          "sentence": "33 (+anime-original wrap-up: Chaos returned to Daedalus, memory restore, wedding-chapel ending)",
+          "start": 33,
+          "end": 33
+        },
+        {
+          "episode": 27,
+          "episode_type": "mixed",
+          "sentence": "34-38 (+~40min recap of S1/S2 from Hiyori's POV; climax loosely parallels 39-45 with a divergent ending)",
+          "start": 34,
+          "end": 38
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 26,
+      "episode_title": "Forte Wings Soaring for Tomorrow",
+      "episode_type": "mixed",
+      "sentence": "33 (+anime-original wrap-up: Chaos returned to Daedalus, memory restore, wedding-chapel ending)",
+      "wait": "worded_entry",
+      "why": "33 (+anime-original wrap-up: Chaos returned to Daedalus, memory restore, wedding-chapel ending)",
+      "writer": "manual",
+      "start": 33,
+      "end": 33,
+      "notes": [
+        {
+          "kind": "loose_parallel",
+          "chapters": "46-53",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Chaos returning grown from the sea, final battle and reform/adoption are anime-original (aired before the manga's Chaos Return arc, chs 46-53, which resolves it differently - MAL ep-11 thread)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 23,
+          "episode_type": "mixed",
+          "sentence": "32",
+          "start": 32,
+          "end": 32
+        },
+        {
+          "episode": 25,
+          "episode_type": "mixed",
+          "sentence": "31 (partial graft: Tomoki claims Nymph/Astraea, Nymph's wings regrow; the Chaos-return battle itself is anime-original)",
+          "start": 31,
+          "end": 31
+        }
+      ],
+      "after": [
+        {
+          "episode": 27,
+          "episode_type": "mixed",
+          "sentence": "34-38 (+~40min recap of S1/S2 from Hiyori's POV; climax loosely parallels 39-45 with a divergent ending)",
+          "start": 34,
+          "end": 38
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 27,
+      "episode_title": "The Angeloid of Clockwork",
+      "episode_type": "mixed",
+      "sentence": "34-38 (+~40min recap of S1/S2 from Hiyori's POV; climax loosely parallels 39-45 with a divergent ending)",
+      "wait": "worded_entry",
+      "why": "34-38 (+~40min recap of S1/S2 from Hiyori's POV; climax loosely parallels 39-45 with a divergent ending)",
+      "writer": "manual",
+      "start": 34,
+      "end": 38,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "39-45",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): movie climax converts Hiyori to an Angeloid and kills her; manga chs 39-45 (Zeta storyline) has her survive and return to school - unadapted in any anime"
+        }
+      ],
+      "before": [
+        {
+          "episode": 25,
+          "episode_type": "mixed",
+          "sentence": "31 (partial graft: Tomoki claims Nymph/Astraea, Nymph's wings regrow; the Chaos-return battle itself is anime-original)",
+          "start": 31,
+          "end": 31
+        },
+        {
+          "episode": 26,
+          "episode_type": "mixed",
+          "sentence": "33 (+anime-original wrap-up: Chaos returned to Daedalus, memory restore, wedding-chapel ending)",
+          "start": 33,
+          "end": 33
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 1,
+          "episode_type": "mixed",
+          "sentence": "1-2",
+          "start": 1,
+          "end": 2,
+          "common": [
+            2
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

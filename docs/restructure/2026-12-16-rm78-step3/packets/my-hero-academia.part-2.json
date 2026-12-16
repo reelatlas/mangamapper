@@ -1,0 +1,2586 @@
+{
+  "series_id": "my-hero-academia",
+  "title": "My Hero Academia",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 118,
+      "episode_title": "The Thrill of Destruction",
+      "episode_type": "canon",
+      "sentence": "267 (p.19), 269 (p.15-16), 270 (p.2, 19), 271-272, 273 (p.1-11)",
+      "wait": "worded_entry",
+      "why": "267 (p.19)",
+      "writer": "manual",
+      "start": 271,
+      "end": 273,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "267-273",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): exact interleave (supersedes 'no anchors inside the pair'): ep 117 = 267 (p.1-18, 20), 268, 269 (p.1-14, 17), 270 (p.1-18); ep 118 = 267 (p.19), 269 (p.15-16), 270 (p.2, 19), 271-272, 273 (p.1-11). Anchors 117->270, 118->273 are safe"
+        }
+      ],
+      "before": [
+        {
+          "episode": 116,
+          "episode_type": "canon",
+          "sentence": "263 (p.18-19), 264-266",
+          "start": 264,
+          "end": 266
+        },
+        {
+          "episode": 117,
+          "episode_type": "canon",
+          "sentence": "267 (p.1-18, 20), 268, 269 (p.1-14, 17), 270 (p.1-18)",
+          "start": 267,
+          "end": 270
+        }
+      ],
+      "after": [
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "273 (p.12-19), 274-275, 276 (p.4-13)",
+          "start": 273,
+          "end": 276
+        },
+        {
+          "episode": 120,
+          "episode_type": "canon",
+          "sentence": "276 (p.1-3, 14-21), 277-278",
+          "start": 276,
+          "end": 278
+        }
+      ],
+      "partners": [
+        {
+          "episode": 117,
+          "episode_type": "canon",
+          "sentence": "267 (p.1-18, 20), 268, 269 (p.1-14, 17), 270 (p.1-18)",
+          "start": 267,
+          "end": 270,
+          "common": [
+            267,
+            269,
+            270
+          ]
+        },
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "273 (p.12-19), 274-275, 276 (p.4-13)",
+          "start": 273,
+          "end": 276,
+          "common": [
+            273
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 119,
+      "episode_title": "Encounter, Part 2",
+      "episode_type": "canon",
+      "sentence": "273 (p.12-19), 274-275, 276 (p.4-13)",
+      "wait": "worded_entry",
+      "why": "273 (p.12-19)",
+      "writer": "manual",
+      "start": 273,
+      "end": 276,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "276",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 276 split non-linearly: ep 119 p.4-13; ep 120 p.1-3, 14-21"
+        }
+      ],
+      "before": [
+        {
+          "episode": 117,
+          "episode_type": "canon",
+          "sentence": "267 (p.1-18, 20), 268, 269 (p.1-14, 17), 270 (p.1-18)",
+          "start": 267,
+          "end": 270
+        },
+        {
+          "episode": 118,
+          "episode_type": "canon",
+          "sentence": "267 (p.19), 269 (p.15-16), 270 (p.2, 19), 271-272, 273 (p.1-11)",
+          "start": 271,
+          "end": 273
+        }
+      ],
+      "after": [
+        {
+          "episode": 120,
+          "episode_type": "canon",
+          "sentence": "276 (p.1-3, 14-21), 277-278",
+          "start": 276,
+          "end": 278
+        },
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "279-281, 282 (p.1-4)",
+          "start": 279,
+          "end": 281
+        }
+      ],
+      "partners": [
+        {
+          "episode": 118,
+          "episode_type": "canon",
+          "sentence": "267 (p.19), 269 (p.15-16), 270 (p.2, 19), 271-272, 273 (p.1-11)",
+          "start": 271,
+          "end": 273,
+          "common": [
+            273
+          ]
+        },
+        {
+          "episode": 120,
+          "episode_type": "canon",
+          "sentence": "276 (p.1-3, 14-21), 277-278",
+          "start": 276,
+          "end": 278,
+          "common": [
+            276
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 120,
+      "episode_title": "Disaster Walker",
+      "episode_type": "canon",
+      "sentence": "276 (p.1-3, 14-21), 277-278",
+      "wait": "worded_entry",
+      "why": "276 (p.1-3, 14-21)",
+      "writer": "manual",
+      "start": 276,
+      "end": 278,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "276",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 276 split non-linearly: ep 119 p.4-13; ep 120 p.1-3, 14-21"
+        }
+      ],
+      "before": [
+        {
+          "episode": 118,
+          "episode_type": "canon",
+          "sentence": "267 (p.19), 269 (p.15-16), 270 (p.2, 19), 271-272, 273 (p.1-11)",
+          "start": 271,
+          "end": 273
+        },
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "273 (p.12-19), 274-275, 276 (p.4-13)",
+          "start": 273,
+          "end": 276
+        }
+      ],
+      "after": [
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "279-281, 282 (p.1-4)",
+          "start": 279,
+          "end": 281
+        },
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "282 (p.5-17), 283-285",
+          "start": 282,
+          "end": 285
+        }
+      ],
+      "partners": [
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "273 (p.12-19), 274-275, 276 (p.4-13)",
+          "start": 273,
+          "end": 276,
+          "common": [
+            276
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 121,
+      "episode_title": "League of Villains vs. U.A. Students",
+      "episode_type": "canon",
+      "sentence": "279-281, 282 (p.1-4)",
+      "wait": "worded_entry",
+      "why": "282 (p.1-4)",
+      "writer": "manual",
+      "start": 279,
+      "end": 281,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "282",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 282 split: ep 121 p.1-4 (head fragment, does not set END); ep 122 p.5-17"
+        }
+      ],
+      "before": [
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "273 (p.12-19), 274-275, 276 (p.4-13)",
+          "start": 273,
+          "end": 276
+        },
+        {
+          "episode": 120,
+          "episode_type": "canon",
+          "sentence": "276 (p.1-3, 14-21), 277-278",
+          "start": 276,
+          "end": 278
+        }
+      ],
+      "after": [
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "282 (p.5-17), 283-285",
+          "start": 282,
+          "end": 285
+        },
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "286-287, 288 (p.2-17), 289 (p.1)",
+          "start": 286,
+          "end": 288
+        }
+      ],
+      "partners": [
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "282 (p.5-17), 283-285",
+          "start": 282,
+          "end": 285,
+          "common": [
+            282
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 122,
+      "episode_title": "Katsuki Bakugo: Rising",
+      "episode_type": "canon",
+      "sentence": "282 (p.5-17), 283-285",
+      "wait": "worded_entry",
+      "why": "282 (p.5-17)",
+      "writer": "manual",
+      "start": 282,
+      "end": 285,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "282",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 282 split: ep 121 p.1-4 (head fragment, does not set END); ep 122 p.5-17"
+        }
+      ],
+      "before": [
+        {
+          "episode": 120,
+          "episode_type": "canon",
+          "sentence": "276 (p.1-3, 14-21), 277-278",
+          "start": 276,
+          "end": 278
+        },
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "279-281, 282 (p.1-4)",
+          "start": 279,
+          "end": 281
+        }
+      ],
+      "after": [
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "286-287, 288 (p.2-17), 289 (p.1)",
+          "start": 286,
+          "end": 288
+        },
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "288 (p.1), 289 (p.2-19), 290-291",
+          "start": 289,
+          "end": 291
+        }
+      ],
+      "partners": [
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "279-281, 282 (p.1-4)",
+          "start": 279,
+          "end": 281,
+          "common": [
+            282
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 123,
+      "episode_title": "The Ones Within Us",
+      "episode_type": "canon",
+      "sentence": "286-287, 288 (p.2-17), 289 (p.1)",
+      "wait": "worded_entry",
+      "why": "288 (p.2-17)",
+      "writer": "manual",
+      "start": 286,
+      "end": 288,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "288-289",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 123 = 288 (p.2-17) + 289 (p.1); ep 124 = 288 (p.1) + 289 (p.2-19); single-page swaps"
+        }
+      ],
+      "before": [
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "279-281, 282 (p.1-4)",
+          "start": 279,
+          "end": 281
+        },
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "282 (p.5-17), 283-285",
+          "start": 282,
+          "end": 285
+        }
+      ],
+      "after": [
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "288 (p.1), 289 (p.2-19), 290-291",
+          "start": 289,
+          "end": 291
+        },
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "292-293, 294 (p.1-8)",
+          "start": 292,
+          "end": 294
+        }
+      ],
+      "partners": [
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "288 (p.1), 289 (p.2-19), 290-291",
+          "start": 289,
+          "end": 291,
+          "common": [
+            288,
+            289
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 124,
+      "episode_title": "Dabi's Dance",
+      "episode_type": "canon",
+      "sentence": "288 (p.1), 289 (p.2-19), 290-291",
+      "wait": "worded_entry",
+      "why": "288 (p.1)",
+      "writer": "manual",
+      "start": 289,
+      "end": 291,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "288-289",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 123 = 288 (p.2-17) + 289 (p.1); ep 124 = 288 (p.1) + 289 (p.2-19); single-page swaps"
+        }
+      ],
+      "before": [
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "282 (p.5-17), 283-285",
+          "start": 282,
+          "end": 285
+        },
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "286-287, 288 (p.2-17), 289 (p.1)",
+          "start": 286,
+          "end": 288
+        }
+      ],
+      "after": [
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "292-293, 294 (p.1-8)",
+          "start": 292,
+          "end": 294
+        },
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "220 (p.1-11), 294 (p.8-17), 295",
+          "start": 294,
+          "end": 295
+        }
+      ],
+      "partners": [
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "286-287, 288 (p.2-17), 289 (p.1)",
+          "start": 286,
+          "end": 288,
+          "common": [
+            288,
+            289
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 125,
+      "episode_title": "Threads of Hope",
+      "episode_type": "canon",
+      "sentence": "292-293, 294 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "294 (p.1-8)",
+      "writer": "manual",
+      "start": 292,
+      "end": 294,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "294",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 294 split: ep 125 p.1-8; ep 126 p.8-17 (after the ch 220 graft)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "286-287, 288 (p.2-17), 289 (p.1)",
+          "start": 286,
+          "end": 288
+        },
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "288 (p.1), 289 (p.2-19), 290-291",
+          "start": 289,
+          "end": 291
+        }
+      ],
+      "after": [
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "220 (p.1-11), 294 (p.8-17), 295",
+          "start": 294,
+          "end": 295
+        },
+        {
+          "episode": 127,
+          "episode_type": "mixed",
+          "sentence": "296, 298 (p.1-3), 300 (p.8)",
+          "start": 296,
+          "end": 296
+        }
+      ],
+      "partners": [
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "220 (p.1-11), 294 (p.8-17), 295",
+          "start": 294,
+          "end": 295,
+          "common": [
+            294
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 126,
+      "episode_title": "Final Performance",
+      "episode_type": "canon",
+      "sentence": "220 (p.1-11), 294 (p.8-17), 295",
+      "wait": "worded_entry",
+      "why": "220 (p.1-11)",
+      "writer": "manual",
+      "start": 294,
+      "end": 295,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "220 + 294-295",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): ch 220 p.1-11 (Twice backstory) grafted into the war climax"
+        },
+        {
+          "kind": "partial",
+          "chapters": "294",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 294 split: ep 125 p.1-8; ep 126 p.8-17 (after the ch 220 graft)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "288 (p.1), 289 (p.2-19), 290-291",
+          "start": 289,
+          "end": 291
+        },
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "292-293, 294 (p.1-8)",
+          "start": 292,
+          "end": 294
+        }
+      ],
+      "after": [
+        {
+          "episode": 127,
+          "episode_type": "mixed",
+          "sentence": "296, 298 (p.1-3), 300 (p.8)",
+          "start": 296,
+          "end": 296
+        },
+        {
+          "episode": 128,
+          "episode_type": "canon",
+          "sentence": "297, 298 (p.4-19)",
+          "start": 297,
+          "end": 298
+        }
+      ],
+      "partners": [
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "292-293, 294 (p.1-8)",
+          "start": 292,
+          "end": 294,
+          "common": [
+            294
+          ]
+        },
+        {
+          "episode": 108,
+          "episode_type": "canon",
+          "sentence": "220 (p.8, 12-15), 221-223, 224 (p.1-6)",
+          "start": 221,
+          "end": 224,
+          "common": [
+            220
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 127,
+      "episode_title": "Hellish Hell",
+      "episode_type": "mixed",
+      "sentence": "296, 298 (p.1-3), 300 (p.8)",
+      "wait": "worded_entry",
+      "why": "298 (p.1-3)",
+      "writer": "manual",
+      "start": 296,
+      "end": 296,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "296",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): substantial anime-original war-aftermath material (HPSC ambush & Madam President's death, Edgeshot/Cementoss vs Re-Destro/Geten, Izuku narrating the Commission report, Kyudai interrogation); type mixed confirmed"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "296-300",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): exact map: ep 127 = 296 + 298 (p.1-3) + 300 (p.8); ep 128 = 297 + 298 (p.4-19); ep 129 = 299-300. Ends 296/298/300 are safe anchors"
+        }
+      ],
+      "before": [
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "292-293, 294 (p.1-8)",
+          "start": 292,
+          "end": 294
+        },
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "220 (p.1-11), 294 (p.8-17), 295",
+          "start": 294,
+          "end": 295
+        }
+      ],
+      "after": [
+        {
+          "episode": 128,
+          "episode_type": "canon",
+          "sentence": "297, 298 (p.4-19)",
+          "start": 297,
+          "end": 298
+        },
+        {
+          "episode": 129,
+          "episode_type": "canon",
+          "sentence": "299-300",
+          "start": 299,
+          "end": 300
+        }
+      ],
+      "partners": [
+        {
+          "episode": 128,
+          "episode_type": "canon",
+          "sentence": "297, 298 (p.4-19)",
+          "start": 297,
+          "end": 298,
+          "common": [
+            298
+          ]
+        },
+        {
+          "episode": 129,
+          "episode_type": "canon",
+          "sentence": "299-300",
+          "start": 299,
+          "end": 300,
+          "common": [
+            300
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 128,
+      "episode_title": "Tartarus",
+      "episode_type": "canon",
+      "sentence": "297, 298 (p.4-19)",
+      "wait": "worded_entry",
+      "why": "298 (p.4-19)",
+      "writer": "manual",
+      "start": 297,
+      "end": 298,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "296-300",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): exact map: ep 127 = 296 + 298 (p.1-3) + 300 (p.8); ep 128 = 297 + 298 (p.4-19); ep 129 = 299-300. Ends 296/298/300 are safe anchors"
+        }
+      ],
+      "before": [
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "220 (p.1-11), 294 (p.8-17), 295",
+          "start": 294,
+          "end": 295
+        },
+        {
+          "episode": 127,
+          "episode_type": "mixed",
+          "sentence": "296, 298 (p.1-3), 300 (p.8)",
+          "start": 296,
+          "end": 296
+        }
+      ],
+      "after": [
+        {
+          "episode": 129,
+          "episode_type": "canon",
+          "sentence": "299-300",
+          "start": 299,
+          "end": 300
+        },
+        {
+          "episode": 130,
+          "episode_type": "canon",
+          "sentence": "301-303",
+          "start": 301,
+          "end": 303
+        }
+      ],
+      "partners": [
+        {
+          "episode": 127,
+          "episode_type": "mixed",
+          "sentence": "296, 298 (p.1-3), 300 (p.8)",
+          "start": 296,
+          "end": 296,
+          "common": [
+            298
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 129,
+      "episode_title": "The Hellish Todoroki Family, Part 2",
+      "episode_type": "canon",
+      "sentence": "299-300",
+      "wait": "shared_chapter",
+      "why": "300, also ep 127",
+      "writer": "manual",
+      "start": 299,
+      "end": 300,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "296-300",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): exact map: ep 127 = 296 + 298 (p.1-3) + 300 (p.8); ep 128 = 297 + 298 (p.4-19); ep 129 = 299-300. Ends 296/298/300 are safe anchors"
+        }
+      ],
+      "before": [
+        {
+          "episode": 127,
+          "episode_type": "mixed",
+          "sentence": "296, 298 (p.1-3), 300 (p.8)",
+          "start": 296,
+          "end": 296
+        },
+        {
+          "episode": 128,
+          "episode_type": "canon",
+          "sentence": "297, 298 (p.4-19)",
+          "start": 297,
+          "end": 298
+        }
+      ],
+      "after": [
+        {
+          "episode": 130,
+          "episode_type": "canon",
+          "sentence": "301-303",
+          "start": 301,
+          "end": 303
+        },
+        {
+          "episode": 131,
+          "episode_type": "canon",
+          "sentence": "304-306",
+          "start": 304,
+          "end": 306
+        }
+      ],
+      "partners": [
+        {
+          "episode": 127,
+          "episode_type": "mixed",
+          "sentence": "296, 298 (p.1-3), 300 (p.8)",
+          "start": 296,
+          "end": 296,
+          "common": [
+            300
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 134,
+      "episode_title": "The Lovely Lady Nagant",
+      "episode_type": "canon",
+      "sentence": "313-315, 316 (p.1-11)",
+      "wait": "worded_entry",
+      "why": "316 (p.1-11)",
+      "writer": "manual",
+      "start": 313,
+      "end": 316,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "316",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 316 split: ep 134 p.1-11; ep 135 p.12-17"
+        }
+      ],
+      "before": [
+        {
+          "episode": 132,
+          "episode_type": "canon",
+          "sentence": "307-309",
+          "start": 307,
+          "end": 309
+        },
+        {
+          "episode": 133,
+          "episode_type": "canon",
+          "sentence": "310-312",
+          "start": 310,
+          "end": 312
+        }
+      ],
+      "after": [
+        {
+          "episode": 135,
+          "episode_type": "canon",
+          "sentence": "316 (p.12-17), 317-319",
+          "start": 316,
+          "end": 319
+        },
+        {
+          "episode": 136,
+          "episode_type": "canon",
+          "sentence": "320-322",
+          "start": 320,
+          "end": 322
+        }
+      ],
+      "partners": [
+        {
+          "episode": 135,
+          "episode_type": "canon",
+          "sentence": "316 (p.12-17), 317-319",
+          "start": 316,
+          "end": 319,
+          "common": [
+            316
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 135,
+      "episode_title": "Friend",
+      "episode_type": "canon",
+      "sentence": "316 (p.12-17), 317-319",
+      "wait": "worded_entry",
+      "why": "316 (p.12-17)",
+      "writer": "manual",
+      "start": 316,
+      "end": 319,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "316",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 316 split: ep 134 p.1-11; ep 135 p.12-17"
+        }
+      ],
+      "before": [
+        {
+          "episode": 133,
+          "episode_type": "canon",
+          "sentence": "310-312",
+          "start": 310,
+          "end": 312
+        },
+        {
+          "episode": 134,
+          "episode_type": "canon",
+          "sentence": "313-315, 316 (p.1-11)",
+          "start": 313,
+          "end": 316
+        }
+      ],
+      "after": [
+        {
+          "episode": 136,
+          "episode_type": "canon",
+          "sentence": "320-322",
+          "start": 320,
+          "end": 322
+        },
+        {
+          "episode": 137,
+          "episode_type": "canon",
+          "sentence": "323-325, 326 (p.1)",
+          "start": 323,
+          "end": 325
+        }
+      ],
+      "partners": [
+        {
+          "episode": 134,
+          "episode_type": "canon",
+          "sentence": "313-315, 316 (p.1-11)",
+          "start": 313,
+          "end": 316,
+          "common": [
+            316
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 137,
+      "episode_title": "A Young Woman's Declaration",
+      "episode_type": "canon",
+      "sentence": "323-325, 326 (p.1)",
+      "wait": "worded_entry",
+      "why": "326 (p.1)",
+      "writer": "manual",
+      "start": 323,
+      "end": 325,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "326",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 326 p.1 is ep 137's last shot; ep 138 adapts p.2-17"
+        }
+      ],
+      "before": [
+        {
+          "episode": 135,
+          "episode_type": "canon",
+          "sentence": "316 (p.12-17), 317-319",
+          "start": 316,
+          "end": 319
+        },
+        {
+          "episode": 136,
+          "episode_type": "canon",
+          "sentence": "320-322",
+          "start": 320,
+          "end": 322
+        }
+      ],
+      "after": [
+        {
+          "episode": 138,
+          "episode_type": "canon",
+          "sentence": "326 (p.2-17), 327-328",
+          "start": 326,
+          "end": 328
+        },
+        {
+          "episode": 139,
+          "episode_type": "canon",
+          "sentence": "329-331",
+          "start": 329,
+          "end": 331
+        }
+      ],
+      "partners": [
+        {
+          "episode": 138,
+          "episode_type": "canon",
+          "sentence": "326 (p.2-17), 327-328",
+          "start": 326,
+          "end": 328,
+          "common": [
+            326
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 138,
+      "episode_title": "No Man Is an Island",
+      "episode_type": "canon",
+      "sentence": "326 (p.2-17), 327-328",
+      "wait": "worded_entry",
+      "why": "326 (p.2-17)",
+      "writer": "manual",
+      "start": 326,
+      "end": 328,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "326",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 326 p.1 is ep 137's last shot; ep 138 adapts p.2-17"
+        }
+      ],
+      "before": [
+        {
+          "episode": 136,
+          "episode_type": "canon",
+          "sentence": "320-322",
+          "start": 320,
+          "end": 322
+        },
+        {
+          "episode": 137,
+          "episode_type": "canon",
+          "sentence": "323-325, 326 (p.1)",
+          "start": 323,
+          "end": 325
+        }
+      ],
+      "after": [
+        {
+          "episode": 139,
+          "episode_type": "canon",
+          "sentence": "329-331",
+          "start": 329,
+          "end": 331
+        },
+        {
+          "episode": 140,
+          "episode_type": "canon",
+          "sentence": "332-334, 335 (p.1-10)",
+          "start": 332,
+          "end": 335
+        }
+      ],
+      "partners": [
+        {
+          "episode": 137,
+          "episode_type": "canon",
+          "sentence": "323-325, 326 (p.1)",
+          "start": 323,
+          "end": 325,
+          "common": [
+            326
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 140,
+      "episode_title": "Specter",
+      "episode_type": "canon",
+      "sentence": "332-334, 335 (p.1-10)",
+      "wait": "worded_entry",
+      "why": "335 (p.1-10)",
+      "writer": "manual",
+      "start": 332,
+      "end": 335,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "335",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 335 split p.1-10 | p.11-15 across the pair"
+        }
+      ],
+      "before": [
+        {
+          "episode": 138,
+          "episode_type": "canon",
+          "sentence": "326 (p.2-17), 327-328",
+          "start": 326,
+          "end": 328
+        },
+        {
+          "episode": 139,
+          "episode_type": "canon",
+          "sentence": "329-331",
+          "start": 329,
+          "end": 331
+        }
+      ],
+      "after": [
+        {
+          "episode": 141,
+          "episode_type": "canon",
+          "sentence": "335 (p.11-15), 336-337, 338 (p.1-5)",
+          "start": 336,
+          "end": 337
+        },
+        {
+          "episode": 142,
+          "episode_type": "canon",
+          "sentence": "338 (p.5-15), 339-340",
+          "start": 338,
+          "end": 340
+        }
+      ],
+      "partners": [
+        {
+          "episode": 141,
+          "episode_type": "canon",
+          "sentence": "335 (p.11-15), 336-337, 338 (p.1-5)",
+          "start": 336,
+          "end": 337,
+          "common": [
+            335
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 141,
+      "episode_title": "Villain",
+      "episode_type": "canon",
+      "sentence": "335 (p.11-15), 336-337, 338 (p.1-5)",
+      "wait": "worded_entry",
+      "why": "335 (p.11-15)",
+      "writer": "manual",
+      "start": 336,
+      "end": 337,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "338",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 338 split p.1-5 | p.5-15; ep 142's title covers 338-340"
+        }
+      ],
+      "before": [
+        {
+          "episode": 139,
+          "episode_type": "canon",
+          "sentence": "329-331",
+          "start": 329,
+          "end": 331
+        },
+        {
+          "episode": 140,
+          "episode_type": "canon",
+          "sentence": "332-334, 335 (p.1-10)",
+          "start": 332,
+          "end": 335
+        }
+      ],
+      "after": [
+        {
+          "episode": 142,
+          "episode_type": "canon",
+          "sentence": "338 (p.5-15), 339-340",
+          "start": 338,
+          "end": 340
+        },
+        {
+          "episode": 143,
+          "episode_type": "canon",
+          "sentence": "341-343",
+          "start": 341,
+          "end": 343
+        }
+      ],
+      "partners": [
+        {
+          "episode": 140,
+          "episode_type": "canon",
+          "sentence": "332-334, 335 (p.1-10)",
+          "start": 332,
+          "end": 335,
+          "common": [
+            335
+          ]
+        },
+        {
+          "episode": 142,
+          "episode_type": "canon",
+          "sentence": "338 (p.5-15), 339-340",
+          "start": 338,
+          "end": 340,
+          "common": [
+            338
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 142,
+      "episode_title": "The Story of How We All Became Heroes",
+      "episode_type": "canon",
+      "sentence": "338 (p.5-15), 339-340",
+      "wait": "worded_entry",
+      "why": "338 (p.5-15)",
+      "writer": "manual",
+      "start": 338,
+      "end": 340,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "338",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 338 split p.1-5 | p.5-15; ep 142's title covers 338-340"
+        }
+      ],
+      "before": [
+        {
+          "episode": 140,
+          "episode_type": "canon",
+          "sentence": "332-334, 335 (p.1-10)",
+          "start": 332,
+          "end": 335
+        },
+        {
+          "episode": 141,
+          "episode_type": "canon",
+          "sentence": "335 (p.11-15), 336-337, 338 (p.1-5)",
+          "start": 336,
+          "end": 337
+        }
+      ],
+      "after": [
+        {
+          "episode": 143,
+          "episode_type": "canon",
+          "sentence": "341-343",
+          "start": 341,
+          "end": 343
+        },
+        {
+          "episode": 144,
+          "episode_type": "canon",
+          "sentence": "344-346",
+          "start": 344,
+          "end": 346
+        }
+      ],
+      "partners": [
+        {
+          "episode": 141,
+          "episode_type": "canon",
+          "sentence": "335 (p.11-15), 336-337, 338 (p.1-5)",
+          "start": 336,
+          "end": 337,
+          "common": [
+            338
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 147,
+      "episode_title": "Extras",
+      "episode_type": "canon",
+      "sentence": "353-354, 355 (p.1-9)",
+      "wait": "worded_entry",
+      "why": "355 (p.1-9)",
+      "writer": "manual",
+      "start": 353,
+      "end": 355,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "355",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 355 split p.1-9 | p.9-15"
+        }
+      ],
+      "before": [
+        {
+          "episode": 145,
+          "episode_type": "canon",
+          "sentence": "347-349",
+          "start": 347,
+          "end": 349
+        },
+        {
+          "episode": 146,
+          "episode_type": "canon",
+          "sentence": "350-352",
+          "start": 350,
+          "end": 352
+        }
+      ],
+      "after": [
+        {
+          "episode": 148,
+          "episode_type": "canon",
+          "sentence": "355 (p.9-15), 356, 357 (p.1-14), 358, 359 (p.4-14)",
+          "start": 355,
+          "end": 359
+        },
+        {
+          "episode": 149,
+          "episode_type": "canon",
+          "sentence": "359 (p.15-18), 360-362",
+          "start": 360,
+          "end": 362
+        }
+      ],
+      "partners": [
+        {
+          "episode": 148,
+          "episode_type": "canon",
+          "sentence": "355 (p.9-15), 356, 357 (p.1-14), 358, 359 (p.4-14)",
+          "start": 355,
+          "end": 359,
+          "common": [
+            355
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 148,
+      "episode_title": "Wounded Hero, Burning Bright and True!!",
+      "episode_type": "canon",
+      "sentence": "355 (p.9-15), 356, 357 (p.1-14), 358, 359 (p.4-14)",
+      "wait": "worded_entry",
+      "why": "355 (p.9-15)",
+      "writer": "manual",
+      "start": 355,
+      "end": 359,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "359",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 359: p.1-3 not animated, p.4-14 in ep 148, p.15-18 opens ep 149"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "357 (p.15)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 357's last page held back from ep 148 and grafted into ep 150"
+        }
+      ],
+      "before": [
+        {
+          "episode": 146,
+          "episode_type": "canon",
+          "sentence": "350-352",
+          "start": 350,
+          "end": 352
+        },
+        {
+          "episode": 147,
+          "episode_type": "canon",
+          "sentence": "353-354, 355 (p.1-9)",
+          "start": 353,
+          "end": 355
+        }
+      ],
+      "after": [
+        {
+          "episode": 149,
+          "episode_type": "canon",
+          "sentence": "359 (p.15-18), 360-362",
+          "start": 360,
+          "end": 362
+        },
+        {
+          "episode": 150,
+          "episode_type": "canon",
+          "sentence": "357 (p.15), 363-366",
+          "start": 363,
+          "end": 366
+        }
+      ],
+      "partners": [
+        {
+          "episode": 147,
+          "episode_type": "canon",
+          "sentence": "353-354, 355 (p.1-9)",
+          "start": 353,
+          "end": 355,
+          "common": [
+            355
+          ]
+        },
+        {
+          "episode": 149,
+          "episode_type": "canon",
+          "sentence": "359 (p.15-18), 360-362",
+          "start": 360,
+          "end": 362,
+          "common": [
+            359
+          ]
+        },
+        {
+          "episode": 150,
+          "episode_type": "canon",
+          "sentence": "357 (p.15), 363-366",
+          "start": 363,
+          "end": 366,
+          "common": [
+            357
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 149,
+      "episode_title": "Light Fades To Rain",
+      "episode_type": "canon",
+      "sentence": "359 (p.15-18), 360-362",
+      "wait": "worded_entry",
+      "why": "359 (p.15-18)",
+      "writer": "manual",
+      "start": 360,
+      "end": 362,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "359",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 359: p.1-3 not animated, p.4-14 in ep 148, p.15-18 opens ep 149"
+        }
+      ],
+      "before": [
+        {
+          "episode": 147,
+          "episode_type": "canon",
+          "sentence": "353-354, 355 (p.1-9)",
+          "start": 353,
+          "end": 355
+        },
+        {
+          "episode": 148,
+          "episode_type": "canon",
+          "sentence": "355 (p.9-15), 356, 357 (p.1-14), 358, 359 (p.4-14)",
+          "start": 355,
+          "end": 359
+        }
+      ],
+      "after": [
+        {
+          "episode": 150,
+          "episode_type": "canon",
+          "sentence": "357 (p.15), 363-366",
+          "start": 363,
+          "end": 366
+        },
+        {
+          "episode": 151,
+          "episode_type": "canon",
+          "sentence": "367-369",
+          "start": 367,
+          "end": 369
+        }
+      ],
+      "partners": [
+        {
+          "episode": 148,
+          "episode_type": "canon",
+          "sentence": "355 (p.9-15), 356, 357 (p.1-14), 358, 359 (p.4-14)",
+          "start": 355,
+          "end": 359,
+          "common": [
+            359
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 150,
+      "episode_title": "Those Who Defend, Those Who Violate",
+      "episode_type": "canon",
+      "sentence": "357 (p.15), 363-366",
+      "wait": "worded_entry",
+      "why": "357 (p.15)",
+      "writer": "manual",
+      "start": 363,
+      "end": 366,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "357 (p.15)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 357's last page held back from ep 148 and grafted into ep 150"
+        }
+      ],
+      "before": [
+        {
+          "episode": 148,
+          "episode_type": "canon",
+          "sentence": "355 (p.9-15), 356, 357 (p.1-14), 358, 359 (p.4-14)",
+          "start": 355,
+          "end": 359
+        },
+        {
+          "episode": 149,
+          "episode_type": "canon",
+          "sentence": "359 (p.15-18), 360-362",
+          "start": 360,
+          "end": 362
+        }
+      ],
+      "after": [
+        {
+          "episode": 151,
+          "episode_type": "canon",
+          "sentence": "367-369",
+          "start": 367,
+          "end": 369
+        },
+        {
+          "episode": 152,
+          "episode_type": "canon",
+          "sentence": "370-371, 372 (p.1-10)",
+          "start": 370,
+          "end": 372
+        }
+      ],
+      "partners": [
+        {
+          "episode": 148,
+          "episode_type": "canon",
+          "sentence": "355 (p.9-15), 356, 357 (p.1-14), 358, 359 (p.4-14)",
+          "start": 355,
+          "end": 359,
+          "common": [
+            357
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 152,
+      "episode_title": "Together With Shoji",
+      "episode_type": "canon",
+      "sentence": "370-371, 372 (p.1-10)",
+      "wait": "worded_entry",
+      "why": "372 (p.1-10)",
+      "writer": "manual",
+      "start": 370,
+      "end": 372,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "372",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 372 split p.1-10 | p.11-15"
+        }
+      ],
+      "before": [
+        {
+          "episode": 150,
+          "episode_type": "canon",
+          "sentence": "357 (p.15), 363-366",
+          "start": 363,
+          "end": 366
+        },
+        {
+          "episode": 151,
+          "episode_type": "canon",
+          "sentence": "367-369",
+          "start": 367,
+          "end": 369
+        }
+      ],
+      "after": [
+        {
+          "episode": 153,
+          "episode_type": "canon",
+          "sentence": "372 (p.11-15), 373-374, 375 (p.1-13)",
+          "start": 373,
+          "end": 375
+        },
+        {
+          "episode": 154,
+          "episode_type": "canon",
+          "sentence": "375 (p.14-15), 376, 377 (p.2-11), 378",
+          "start": 376,
+          "end": 378
+        }
+      ],
+      "partners": [
+        {
+          "episode": 153,
+          "episode_type": "canon",
+          "sentence": "372 (p.11-15), 373-374, 375 (p.1-13)",
+          "start": 373,
+          "end": 375,
+          "common": [
+            372
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 153,
+      "episode_title": "Butterfly Effect",
+      "episode_type": "canon",
+      "sentence": "372 (p.11-15), 373-374, 375 (p.1-13)",
+      "wait": "worded_entry",
+      "why": "372 (p.11-15)",
+      "writer": "manual",
+      "start": 373,
+      "end": 375,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "375",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 375 split p.1-13 | p.14-15"
+        }
+      ],
+      "before": [
+        {
+          "episode": 151,
+          "episode_type": "canon",
+          "sentence": "367-369",
+          "start": 367,
+          "end": 369
+        },
+        {
+          "episode": 152,
+          "episode_type": "canon",
+          "sentence": "370-371, 372 (p.1-10)",
+          "start": 370,
+          "end": 372
+        }
+      ],
+      "after": [
+        {
+          "episode": 154,
+          "episode_type": "canon",
+          "sentence": "375 (p.14-15), 376, 377 (p.2-11), 378",
+          "start": 376,
+          "end": 378
+        },
+        {
+          "episode": 155,
+          "episode_type": "canon",
+          "sentence": "379-381, 382 (p.1-7)",
+          "start": 379,
+          "end": 382
+        }
+      ],
+      "partners": [
+        {
+          "episode": 152,
+          "episode_type": "canon",
+          "sentence": "370-371, 372 (p.1-10)",
+          "start": 370,
+          "end": 372,
+          "common": [
+            372
+          ]
+        },
+        {
+          "episode": 154,
+          "episode_type": "canon",
+          "sentence": "375 (p.14-15), 376, 377 (p.2-11), 378",
+          "start": 376,
+          "end": 378,
+          "common": [
+            375
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 154,
+      "episode_title": "The Chain Thus Far",
+      "episode_type": "canon",
+      "sentence": "375 (p.14-15), 376, 377 (p.2-11), 378",
+      "wait": "worded_entry",
+      "why": "375 (p.14-15)",
+      "writer": "manual",
+      "start": 376,
+      "end": 378,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "375",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 375 split p.1-13 | p.14-15"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "377 (p.1)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 377 p.1 skipped in ep 154 and used as the cold open of ep 160 (Final Season premiere)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 152,
+          "episode_type": "canon",
+          "sentence": "370-371, 372 (p.1-10)",
+          "start": 370,
+          "end": 372
+        },
+        {
+          "episode": 153,
+          "episode_type": "canon",
+          "sentence": "372 (p.11-15), 373-374, 375 (p.1-13)",
+          "start": 373,
+          "end": 375
+        }
+      ],
+      "after": [
+        {
+          "episode": 155,
+          "episode_type": "canon",
+          "sentence": "379-381, 382 (p.1-7)",
+          "start": 379,
+          "end": 382
+        },
+        {
+          "episode": 156,
+          "episode_type": "canon",
+          "sentence": "382 (p.8-17), 383-384, 385 (p.1-11)",
+          "start": 382,
+          "end": 385
+        }
+      ],
+      "partners": [
+        {
+          "episode": 153,
+          "episode_type": "canon",
+          "sentence": "372 (p.11-15), 373-374, 375 (p.1-13)",
+          "start": 373,
+          "end": 375,
+          "common": [
+            375
+          ]
+        },
+        {
+          "episode": 160,
+          "episode_type": "canon",
+          "sentence": "377 (p.1), 399-400",
+          "start": 399,
+          "end": 400,
+          "common": [
+            377
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 155,
+      "episode_title": "Hopes",
+      "episode_type": "canon",
+      "sentence": "379-381, 382 (p.1-7)",
+      "wait": "worded_entry",
+      "why": "382 (p.1-7)",
+      "writer": "manual",
+      "start": 379,
+      "end": 382,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "382",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 382 split p.1-7 | p.8-17"
+        }
+      ],
+      "before": [
+        {
+          "episode": 153,
+          "episode_type": "canon",
+          "sentence": "372 (p.11-15), 373-374, 375 (p.1-13)",
+          "start": 373,
+          "end": 375
+        },
+        {
+          "episode": 154,
+          "episode_type": "canon",
+          "sentence": "375 (p.14-15), 376, 377 (p.2-11), 378",
+          "start": 376,
+          "end": 378
+        }
+      ],
+      "after": [
+        {
+          "episode": 156,
+          "episode_type": "canon",
+          "sentence": "382 (p.8-17), 383-384, 385 (p.1-11)",
+          "start": 382,
+          "end": 385
+        },
+        {
+          "episode": 157,
+          "episode_type": "canon",
+          "sentence": "385 (p.12-17), 386, 387 (p.4-17), 388-389, 390 (p.1-12)",
+          "start": 385,
+          "end": 390
+        }
+      ],
+      "partners": [
+        {
+          "episode": 156,
+          "episode_type": "canon",
+          "sentence": "382 (p.8-17), 383-384, 385 (p.1-11)",
+          "start": 382,
+          "end": 385,
+          "common": [
+            382
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 156,
+      "episode_title": "It's a Small World",
+      "episode_type": "canon",
+      "sentence": "382 (p.8-17), 383-384, 385 (p.1-11)",
+      "wait": "worded_entry",
+      "why": "382 (p.8-17)",
+      "writer": "manual",
+      "start": 382,
+      "end": 385,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "385",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 385 split p.1-11 | p.12-17"
+        }
+      ],
+      "before": [
+        {
+          "episode": 154,
+          "episode_type": "canon",
+          "sentence": "375 (p.14-15), 376, 377 (p.2-11), 378",
+          "start": 376,
+          "end": 378
+        },
+        {
+          "episode": 155,
+          "episode_type": "canon",
+          "sentence": "379-381, 382 (p.1-7)",
+          "start": 379,
+          "end": 382
+        }
+      ],
+      "after": [
+        {
+          "episode": 157,
+          "episode_type": "canon",
+          "sentence": "385 (p.12-17), 386, 387 (p.4-17), 388-389, 390 (p.1-12)",
+          "start": 385,
+          "end": 390
+        },
+        {
+          "episode": 158,
+          "episode_type": "canon",
+          "sentence": "390 (p.13), 391-394",
+          "start": 391,
+          "end": 394
+        }
+      ],
+      "partners": [
+        {
+          "episode": 155,
+          "episode_type": "canon",
+          "sentence": "379-381, 382 (p.1-7)",
+          "start": 379,
+          "end": 382,
+          "common": [
+            382
+          ]
+        },
+        {
+          "episode": 157,
+          "episode_type": "canon",
+          "sentence": "385 (p.12-17), 386, 387 (p.4-17), 388-389, 390 (p.1-12)",
+          "start": 385,
+          "end": 390,
+          "common": [
+            385
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 157,
+      "episode_title": "I Am Here",
+      "episode_type": "canon",
+      "sentence": "385 (p.12-17), 386, 387 (p.4-17), 388-389, 390 (p.1-12)",
+      "wait": "worded_entry",
+      "why": "385 (p.12-17)",
+      "writer": "manual",
+      "start": 385,
+      "end": 390,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "390",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 390 split p.1-12 | p.13 (final page opens ep 158); 387 p.1-3 not animated in ep 157"
+        }
+      ],
+      "before": [
+        {
+          "episode": 155,
+          "episode_type": "canon",
+          "sentence": "379-381, 382 (p.1-7)",
+          "start": 379,
+          "end": 382
+        },
+        {
+          "episode": 156,
+          "episode_type": "canon",
+          "sentence": "382 (p.8-17), 383-384, 385 (p.1-11)",
+          "start": 382,
+          "end": 385
+        }
+      ],
+      "after": [
+        {
+          "episode": 158,
+          "episode_type": "canon",
+          "sentence": "390 (p.13), 391-394",
+          "start": 391,
+          "end": 394
+        },
+        {
+          "episode": 159,
+          "episode_type": "canon",
+          "sentence": "395-398",
+          "start": 395,
+          "end": 398
+        }
+      ],
+      "partners": [
+        {
+          "episode": 156,
+          "episode_type": "canon",
+          "sentence": "382 (p.8-17), 383-384, 385 (p.1-11)",
+          "start": 382,
+          "end": 385,
+          "common": [
+            385
+          ]
+        },
+        {
+          "episode": 158,
+          "episode_type": "canon",
+          "sentence": "390 (p.13), 391-394",
+          "start": 391,
+          "end": 394,
+          "common": [
+            390
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 158,
+      "episode_title": "A Girl's Ego",
+      "episode_type": "canon",
+      "sentence": "390 (p.13), 391-394",
+      "wait": "worded_entry",
+      "why": "390 (p.13)",
+      "writer": "manual",
+      "start": 391,
+      "end": 394,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "390",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 390 split p.1-12 | p.13 (final page opens ep 158); 387 p.1-3 not animated in ep 157"
+        }
+      ],
+      "before": [
+        {
+          "episode": 156,
+          "episode_type": "canon",
+          "sentence": "382 (p.8-17), 383-384, 385 (p.1-11)",
+          "start": 382,
+          "end": 385
+        },
+        {
+          "episode": 157,
+          "episode_type": "canon",
+          "sentence": "385 (p.12-17), 386, 387 (p.4-17), 388-389, 390 (p.1-12)",
+          "start": 385,
+          "end": 390
+        }
+      ],
+      "after": [
+        {
+          "episode": 159,
+          "episode_type": "canon",
+          "sentence": "395-398",
+          "start": 395,
+          "end": 398
+        },
+        {
+          "episode": 160,
+          "episode_type": "canon",
+          "sentence": "377 (p.1), 399-400",
+          "start": 399,
+          "end": 400
+        }
+      ],
+      "partners": [
+        {
+          "episode": 157,
+          "episode_type": "canon",
+          "sentence": "385 (p.12-17), 386, 387 (p.4-17), 388-389, 390 (p.1-12)",
+          "start": 385,
+          "end": 390,
+          "common": [
+            390
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 160,
+      "episode_title": "Toshinori Yagi: Rising/Origin",
+      "episode_type": "canon",
+      "sentence": "377 (p.1), 399-400",
+      "wait": "worded_entry",
+      "why": "377 (p.1)",
+      "writer": "manual",
+      "start": 399,
+      "end": 400,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "396-398 (recap) + 399-400",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): first half of the Final Season premiere re-runs the S7 finale's All Might vs AFO material (CBR); title reuses ch 398's title although new content is 399-400 — do not title-match this episode to 398"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "377 (p.1)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 377 p.1 skipped in ep 154 and used as the cold open of ep 160 (Final Season premiere)"
+        },
+        {
+          "kind": "recap",
+          "chapters": "396-398",
+          "note": "batch 14: \"396-398 (recap) + 399-400\" — the recap half becomes `recap`{396-398}; the abridged note stays for 399-400 (condensed adaptation). THE RECAP CLAUSE (T28): weightless in the standing; the remainder decides the type. Original note: research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): first half of the Final Season premiere re-runs the S7 finale's All Might vs AFO material (CBR); title reuses ch 398's title although new content is 399-400 — do not title-match this episode to 398 [deep consolidate 2026-09-04 (T28 recap kind)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 158,
+          "episode_type": "canon",
+          "sentence": "390 (p.13), 391-394",
+          "start": 391,
+          "end": 394
+        },
+        {
+          "episode": 159,
+          "episode_type": "canon",
+          "sentence": "395-398",
+          "start": 395,
+          "end": 398
+        }
+      ],
+      "after": [
+        {
+          "episode": 161,
+          "episode_type": "canon",
+          "sentence": "401, 402 (p.2-15), 403",
+          "start": 401,
+          "end": 403
+        },
+        {
+          "episode": 162,
+          "episode_type": "canon",
+          "sentence": "404-406",
+          "start": 404,
+          "end": 406
+        }
+      ],
+      "partners": [
+        {
+          "episode": 154,
+          "episode_type": "canon",
+          "sentence": "375 (p.14-15), 376, 377 (p.2-11), 378",
+          "start": 376,
+          "end": 378,
+          "common": [
+            377
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 161,
+      "episode_title": "The End of an Era, and the Beginning",
+      "episode_type": "canon",
+      "sentence": "401, 402 (p.2-15), 403",
+      "wait": "worded_entry",
+      "why": "402 (p.2-15)",
+      "writer": "manual",
+      "start": 401,
+      "end": 403,
+      "notes": [],
+      "before": [
+        {
+          "episode": 159,
+          "episode_type": "canon",
+          "sentence": "395-398",
+          "start": 395,
+          "end": 398
+        },
+        {
+          "episode": 160,
+          "episode_type": "canon",
+          "sentence": "377 (p.1), 399-400",
+          "start": 399,
+          "end": 400
+        }
+      ],
+      "after": [
+        {
+          "episode": 162,
+          "episode_type": "canon",
+          "sentence": "404-406",
+          "start": 404,
+          "end": 406
+        },
+        {
+          "episode": 163,
+          "episode_type": "canon",
+          "sentence": "407-409, 410 (p.1-8)",
+          "start": 407,
+          "end": 410
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 163,
+      "episode_title": "Quirk: Explosion!!",
+      "episode_type": "canon",
+      "sentence": "407-409, 410 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "410 (p.1-8)",
+      "writer": "manual",
+      "start": 407,
+      "end": 410,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "410",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 410 split p.1-8 | p.9-15"
+        }
+      ],
+      "before": [
+        {
+          "episode": 161,
+          "episode_type": "canon",
+          "sentence": "401, 402 (p.2-15), 403",
+          "start": 401,
+          "end": 403
+        },
+        {
+          "episode": 162,
+          "episode_type": "canon",
+          "sentence": "404-406",
+          "start": 404,
+          "end": 406
+        }
+      ],
+      "after": [
+        {
+          "episode": 164,
+          "episode_type": "canon",
+          "sentence": "410 (p.9-15), 411-413",
+          "start": 410,
+          "end": 413
+        },
+        {
+          "episode": 165,
+          "episode_type": "canon",
+          "sentence": "414-416, 417 (p.1-10)",
+          "start": 414,
+          "end": 417
+        }
+      ],
+      "partners": [
+        {
+          "episode": 164,
+          "episode_type": "canon",
+          "sentence": "410 (p.9-15), 411-413",
+          "start": 410,
+          "end": 413,
+          "common": [
+            410
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 164,
+      "episode_title": "History's Greatest Villain",
+      "episode_type": "canon",
+      "sentence": "410 (p.9-15), 411-413",
+      "wait": "worded_entry",
+      "why": "410 (p.9-15)",
+      "writer": "manual",
+      "start": 410,
+      "end": 413,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "410",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 410 split p.1-8 | p.9-15"
+        }
+      ],
+      "before": [
+        {
+          "episode": 162,
+          "episode_type": "canon",
+          "sentence": "404-406",
+          "start": 404,
+          "end": 406
+        },
+        {
+          "episode": 163,
+          "episode_type": "canon",
+          "sentence": "407-409, 410 (p.1-8)",
+          "start": 407,
+          "end": 410
+        }
+      ],
+      "after": [
+        {
+          "episode": 165,
+          "episode_type": "canon",
+          "sentence": "414-416, 417 (p.1-10)",
+          "start": 414,
+          "end": 417
+        },
+        {
+          "episode": 166,
+          "episode_type": "canon",
+          "sentence": "417 (p.11-15), 418-420",
+          "start": 418,
+          "end": 420
+        }
+      ],
+      "partners": [
+        {
+          "episode": 163,
+          "episode_type": "canon",
+          "sentence": "407-409, 410 (p.1-8)",
+          "start": 407,
+          "end": 410,
+          "common": [
+            410
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 165,
+      "episode_title": "Wrench It Open, Izuku Midoriya!!",
+      "episode_type": "canon",
+      "sentence": "414-416, 417 (p.1-10)",
+      "wait": "worded_entry",
+      "why": "417 (p.1-10)",
+      "writer": "manual",
+      "start": 414,
+      "end": 417,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "417",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 417 split p.1-10 | p.11-15; ep 165 also swaps the order of Nana's rejection and Deku's vestige entry within 414-417"
+        }
+      ],
+      "before": [
+        {
+          "episode": 163,
+          "episode_type": "canon",
+          "sentence": "407-409, 410 (p.1-8)",
+          "start": 407,
+          "end": 410
+        },
+        {
+          "episode": 164,
+          "episode_type": "canon",
+          "sentence": "410 (p.9-15), 411-413",
+          "start": 410,
+          "end": 413
+        }
+      ],
+      "after": [
+        {
+          "episode": 166,
+          "episode_type": "canon",
+          "sentence": "417 (p.11-15), 418-420",
+          "start": 418,
+          "end": 420
+        },
+        {
+          "episode": 167,
+          "episode_type": "canon",
+          "sentence": "421-423",
+          "start": 421,
+          "end": 423
+        }
+      ],
+      "partners": [
+        {
+          "episode": 166,
+          "episode_type": "canon",
+          "sentence": "417 (p.11-15), 418-420",
+          "start": 418,
+          "end": 420,
+          "common": [
+            417
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 166,
+      "episode_title": "From Aizawa",
+      "episode_type": "canon",
+      "sentence": "417 (p.11-15), 418-420",
+      "wait": "worded_entry",
+      "why": "417 (p.11-15)",
+      "writer": "manual",
+      "start": 418,
+      "end": 420,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "417",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 417 split p.1-10 | p.11-15; ep 165 also swaps the order of Nana's rejection and Deku's vestige entry within 414-417"
+        }
+      ],
+      "before": [
+        {
+          "episode": 164,
+          "episode_type": "canon",
+          "sentence": "410 (p.9-15), 411-413",
+          "start": 410,
+          "end": 413
+        },
+        {
+          "episode": 165,
+          "episode_type": "canon",
+          "sentence": "414-416, 417 (p.1-10)",
+          "start": 414,
+          "end": 417
+        }
+      ],
+      "after": [
+        {
+          "episode": 167,
+          "episode_type": "canon",
+          "sentence": "421-423",
+          "start": 421,
+          "end": 423
+        },
+        {
+          "episode": 168,
+          "episode_type": "canon",
+          "sentence": "424-425, 426 (p.1-13, 15)",
+          "start": 424,
+          "end": 426
+        }
+      ],
+      "partners": [
+        {
+          "episode": 165,
+          "episode_type": "canon",
+          "sentence": "414-416, 417 (p.1-10)",
+          "start": 414,
+          "end": 417,
+          "common": [
+            417
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 168,
+      "episode_title": "Epilogue / The Hellish Todoroki Family: Final",
+      "episode_type": "canon",
+      "sentence": "424-425, 426 (p.1-13, 15)",
+      "wait": "worded_entry",
+      "why": "426 (p.1-13, 15)",
+      "writer": "manual",
+      "start": 424,
+      "end": 426,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "425 (p.13-14), 426 (p.13-14)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): two-page fragments of 425/426 (426 p.14 absent from ep 168) replayed at ep 169's open to pair with 427-428; end/continue of ep 168 stays 426/427"
+        }
+      ],
+      "before": [
+        {
+          "episode": 166,
+          "episode_type": "canon",
+          "sentence": "417 (p.11-15), 418-420",
+          "start": 418,
+          "end": 420
+        },
+        {
+          "episode": 167,
+          "episode_type": "canon",
+          "sentence": "421-423",
+          "start": 421,
+          "end": 423
+        }
+      ],
+      "after": [
+        {
+          "episode": 169,
+          "episode_type": "canon",
+          "sentence": "425 (p.13-14), 426 (p.13-14), 427-428, 429 (p.3, 5-14)",
+          "start": 427,
+          "end": 429
+        },
+        {
+          "episode": 170,
+          "episode_type": "canon",
+          "sentence": "429 (p.3-4, 14-19), 430",
+          "start": 429,
+          "end": 430
+        }
+      ],
+      "partners": [
+        {
+          "episode": 169,
+          "episode_type": "canon",
+          "sentence": "425 (p.13-14), 426 (p.13-14), 427-428, 429 (p.3, 5-14)",
+          "start": 427,
+          "end": 429,
+          "common": [
+            425,
+            426
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 169,
+      "episode_title": "The Girl Who Loves Smiles",
+      "episode_type": "canon",
+      "sentence": "425 (p.13-14), 426 (p.13-14), 427-428, 429 (p.3, 5-14)",
+      "wait": "worded_entry",
+      "why": "425 (p.13-14)",
+      "writer": "manual",
+      "start": 427,
+      "end": 429,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "429",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 429 split: p.3, 5-14 in ep 169; p.3-4, 14-19 in ep 170 (p.3 and p.14 shown in both)"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "425 (p.13-14), 426 (p.13-14)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): two-page fragments of 425/426 (426 p.14 absent from ep 168) replayed at ep 169's open to pair with 427-428; end/continue of ep 168 stays 426/427"
+        }
+      ],
+      "before": [
+        {
+          "episode": 167,
+          "episode_type": "canon",
+          "sentence": "421-423",
+          "start": 421,
+          "end": 423
+        },
+        {
+          "episode": 168,
+          "episode_type": "canon",
+          "sentence": "424-425, 426 (p.1-13, 15)",
+          "start": 424,
+          "end": 426
+        }
+      ],
+      "after": [
+        {
+          "episode": 170,
+          "episode_type": "canon",
+          "sentence": "429 (p.3-4, 14-19), 430",
+          "start": 429,
+          "end": 430
+        }
+      ],
+      "partners": [
+        {
+          "episode": 168,
+          "episode_type": "canon",
+          "sentence": "424-425, 426 (p.1-13, 15)",
+          "start": 424,
+          "end": 426,
+          "common": [
+            425,
+            426
+          ]
+        },
+        {
+          "episode": 170,
+          "episode_type": "canon",
+          "sentence": "429 (p.3-4, 14-19), 430",
+          "start": 429,
+          "end": 430,
+          "common": [
+            429
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 170,
+      "episode_title": "My Hero Academia",
+      "episode_type": "canon",
+      "sentence": "429 (p.3-4, 14-19), 430",
+      "wait": "worded_entry",
+      "why": "429 (p.3-4, 14-19)",
+      "writer": "manual",
+      "start": 429,
+      "end": 430,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "429",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 429 split: p.3, 5-14 in ep 169; p.3-4, 14-19 in ep 170 (p.3 and p.14 shown in both)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 168,
+          "episode_type": "canon",
+          "sentence": "424-425, 426 (p.1-13, 15)",
+          "start": 424,
+          "end": 426
+        },
+        {
+          "episode": 169,
+          "episode_type": "canon",
+          "sentence": "425 (p.13-14), 426 (p.13-14), 427-428, 429 (p.3, 5-14)",
+          "start": 427,
+          "end": 429
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 169,
+          "episode_type": "canon",
+          "sentence": "425 (p.13-14), 426 (p.13-14), 427-428, 429 (p.3, 5-14)",
+          "start": 427,
+          "end": 429,
+          "common": [
+            429
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

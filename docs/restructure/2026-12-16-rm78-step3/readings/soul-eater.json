@@ -1,0 +1,107 @@
+{
+ "series_id": "soul-eater",
+ "lists": [
+  {
+   "episode": 35,
+   "sentence": "35-36",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 35,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "35-36"
+    },
+    {
+     "chapter": 36,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "35-36"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 36 has \"36-37 (ch 37 only ...)\" with ch 36 bare."
+  },
+  {
+   "episode": 36,
+   "sentence": "36-37 (ch 37 only through ~p.30 — the chapter's closing Death Room scene, Shinigami calling in Internal Investigation and Joe Buttataki's manga debut, is NOT adapted)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 36,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "36-37"
+    },
+    {
+     "chapter": 37,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "ch 37 only through ~p.30; closing Death Room scene not adapted",
+     "read_from": "ch 37 only through ~p.30"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Page end given only as \"~p.30\", so no pages are written."
+  },
+  {
+   "episode": 38,
+   "sentence": "38-39 (partial: Joe's arrival at the DWMA and the coffee running gag, Naigus's Uncanny-Sword ban relayed via Tsubaki, and the spire-smash challenge to Kid from ch 38; the Black☆Star vs Kid duel from ch 39; all heavily altered — ch 39's climax, Joe's murder, is never adapted)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 38,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "38-39 (partial"
+    },
+    {
+     "chapter": 39,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "38-39 (partial"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "The sentence says \"partial\" over both chapters (ch 38 part: Joe's arrival, Naigus's ban, spire-smash challenge; ch 39 part: the Black Star vs Kid duel) and \"all heavily altered\"; ch 39's climax is never adapted."
+  }
+ ]
+}

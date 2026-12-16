@@ -1,0 +1,521 @@
+{
+  "series_id": "dragon-ball-z",
+  "title": "Dragon Ball Z",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 17,
+      "episode_title": "Pendulum Room Peril",
+      "episode_type": "mixed",
+      "sentence": "210 (p.1-4)",
+      "wait": "worded_entry",
+      "why": "210 (p.1-4)",
+      "writer": "manual",
+      "start": 210,
+      "end": 210,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "210 (p.1-4)",
+          "note": "weight: SIGNIFICANT — because it is a scene that carries the story forward, not a fragment quoted inside someone else's plot: the six-month survival is over and Piccolo starts Gohan's real training, blasting him with eye lasers and telling him there is time for nothing but eating, sleeping and fighting, and that if he thinks he will die then he had better get stronger than Piccolo and the Saiyans. It opens the episode (Kanzenshuu lists the chapter segment FIRST), it is the source's own next scene in running order, and it is NEW and SOLE — Kanzenshuu's ch-210 reverse index is eps 17/18/19 with disjoint ranges p.1-4 / p.5-9 / p.10-End, and eps 12-16 are all filler, so nothing of ch 210 has been shown before. Size is four of the chapter's fourteen pages; size is not the test. The remainder of the episode — Mr. Popo taking Krillin, Tien, Yamcha and Chaozu into the Pendulum Room to fight Shorty and Scarface — is anime-original: dragonball.fandom's Differences from the manga says 'Krillin and the others entering the Pendulum Room where they are transported to an alien city and battle two Saiyans is exclusive to the anime.' [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG par"
+        }
+      ],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "208-209",
+          "start": 208,
+          "end": 209
+        },
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "209",
+          "start": 209,
+          "end": 209
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "mixed",
+          "sentence": "210",
+          "start": 210,
+          "end": 210
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "210-211",
+          "start": 210,
+          "end": 211
+        }
+      ],
+      "partners": [
+        {
+          "episode": 18,
+          "episode_type": "mixed",
+          "sentence": "210",
+          "start": 210,
+          "end": 210,
+          "common": [
+            210
+          ]
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "210-211",
+          "start": 210,
+          "end": 211,
+          "common": [
+            210
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 18,
+      "episode_title": "The End of Snake Way",
+      "episode_type": "mixed",
+      "sentence": "210",
+      "wait": "shared_chapter",
+      "why": "210, also ep 17, 19",
+      "writer": "afg",
+      "start": 210,
+      "end": 210,
+      "notes": [],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "209",
+          "start": 209,
+          "end": 209
+        },
+        {
+          "episode": 17,
+          "episode_type": "mixed",
+          "sentence": "210 (p.1-4)",
+          "start": 210,
+          "end": 210
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "210-211",
+          "start": 210,
+          "end": 211
+        },
+        {
+          "episode": 20,
+          "episode_type": "mixed",
+          "sentence": "211",
+          "start": 211,
+          "end": 211
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "mixed",
+          "sentence": "210 (p.1-4)",
+          "start": 210,
+          "end": 210,
+          "common": [
+            210
+          ]
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "210-211",
+          "start": 210,
+          "end": 211,
+          "common": [
+            210
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 19,
+      "episode_title": "Defying Gravity",
+      "episode_type": "canon",
+      "sentence": "210-211",
+      "wait": "shared_chapter",
+      "why": "210, also ep 17, 18",
+      "writer": "afg",
+      "start": 210,
+      "end": 211,
+      "notes": [],
+      "before": [
+        {
+          "episode": 17,
+          "episode_type": "mixed",
+          "sentence": "210 (p.1-4)",
+          "start": 210,
+          "end": 210
+        },
+        {
+          "episode": 18,
+          "episode_type": "mixed",
+          "sentence": "210",
+          "start": 210,
+          "end": 210
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": "mixed",
+          "sentence": "211",
+          "start": 211,
+          "end": 211
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "212-213",
+          "start": 212,
+          "end": 213
+        }
+      ],
+      "partners": [
+        {
+          "episode": 18,
+          "episode_type": "mixed",
+          "sentence": "210",
+          "start": 210,
+          "end": 210,
+          "common": [
+            210
+          ]
+        },
+        {
+          "episode": 20,
+          "episode_type": "mixed",
+          "sentence": "211",
+          "start": 211,
+          "end": 211,
+          "common": [
+            211
+          ]
+        },
+        {
+          "episode": 17,
+          "episode_type": "mixed",
+          "sentence": "210 (p.1-4)",
+          "start": 210,
+          "end": 210,
+          "common": [
+            210
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 43,
+      "episode_title": "A Friendly Surprise",
+      "episode_type": "mixed",
+      "sentence": "246 (p.10-14)",
+      "wait": "worded_entry",
+      "why": "246 (p.10-14)",
+      "writer": "manual",
+      "start": 246,
+      "end": 246,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "246 (p.10-14)",
+          "note": "weight: SIGNIFICANT — the episode adapts ch 246's last five pages: the doctor's report that Freeza has left and Kewi wants him (p.10), then Kewi's revelation that Freeza learned of the Namekian Dragon Balls through Vegeta's own scouter, is already headed there for immortality and will then wipe out the Namekians, and Vegeta seizing his scouter and launching for Namek (p.11-End). NEW and SOLE (Kanzenshuu's ch-246 reverse index: eps 39/40/42/43 only, disjoint page ranges) and a major plot point of the source — the reveal that sets up the Namek race. The rest of the episode (the ice cave, the illusion reveal, Raiti/Zaacro) is anime-original, so the row is mixed, not canon. Replaces the batch-17 graft{246} record on this row (see repairs). [batch 21 wave 1 (2026-09-04; T4 contradictions by chapter accounting; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "243-244",
+          "start": 243,
+          "end": 244
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "245",
+          "start": 245,
+          "end": 245
+        }
+      ],
+      "after": [
+        {
+          "episode": 44,
+          "episode_type": "mixed",
+          "sentence": "247",
+          "start": 247,
+          "end": 247
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "247-249",
+          "start": 247,
+          "end": 249
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 100,
+      "episode_title": "Gohan Returns",
+      "episode_type": "mixed",
+      "sentence": "323 (p.1-11, altered form)",
+      "wait": "worded_entry",
+      "why": "323 (p.1-11, altered form)",
+      "writer": "manual",
+      "start": 323,
+      "end": 323,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "323",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Kanzenshuu marks ch 323 p.1-11 as adapted in ALTERED FORM: in the manga Frieza's Nova Strike drives Goku into the sea, in the anime it drives him underground, which is what sends Gohan back to the battlefield for the anime-original Gohan-vs-Frieza fight that fills the episode's second half."
+        }
+      ],
+      "before": [
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "320-321",
+          "start": 320,
+          "end": 321
+        },
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "321-322",
+          "start": 321,
+          "end": 322
+        }
+      ],
+      "after": [
+        {
+          "episode": 101,
+          "episode_type": "canon",
+          "sentence": "323-324",
+          "start": 323,
+          "end": 324
+        },
+        {
+          "episode": 103,
+          "episode_type": "canon",
+          "sentence": "325",
+          "start": 325,
+          "end": 325
+        }
+      ],
+      "partners": [
+        {
+          "episode": 101,
+          "episode_type": "canon",
+          "sentence": "323-324",
+          "start": 323,
+          "end": 324,
+          "common": [
+            323
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 101,
+      "episode_title": "The Last Wish",
+      "episode_type": "canon",
+      "sentence": "323-324",
+      "wait": "shared_chapter",
+      "why": "323, also ep 100",
+      "writer": "afg",
+      "start": 323,
+      "end": 324,
+      "notes": [],
+      "before": [
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "321-322",
+          "start": 321,
+          "end": 322
+        },
+        {
+          "episode": 100,
+          "episode_type": "mixed",
+          "sentence": "323 (p.1-11, altered form)",
+          "start": 323,
+          "end": 323
+        }
+      ],
+      "after": [
+        {
+          "episode": 103,
+          "episode_type": "canon",
+          "sentence": "325",
+          "start": 325,
+          "end": 325
+        },
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "326",
+          "start": 326,
+          "end": 326
+        }
+      ],
+      "partners": [
+        {
+          "episode": 100,
+          "episode_type": "mixed",
+          "sentence": "323 (p.1-11, altered form)",
+          "start": 323,
+          "end": 323,
+          "common": [
+            323
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 107,
+      "episode_title": "Goku's Alive!!",
+      "episode_type": "canon",
+      "sentence": "329",
+      "wait": "shared_chapter",
+      "why": "329, also ep 118",
+      "writer": "afg",
+      "start": 329,
+      "end": 329,
+      "notes": [],
+      "before": [
+        {
+          "episode": 105,
+          "episode_type": "canon",
+          "sentence": "327",
+          "start": 327,
+          "end": 327
+        },
+        {
+          "episode": 106,
+          "episode_type": "canon",
+          "sentence": "328",
+          "start": 328,
+          "end": 328
+        }
+      ],
+      "after": [
+        {
+          "episode": 118,
+          "episode_type": "mixed",
+          "sentence": "329 (p.11-14)",
+          "start": 329,
+          "end": 329
+        },
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "330-331",
+          "start": 330,
+          "end": 331
+        }
+      ],
+      "partners": [
+        {
+          "episode": 118,
+          "episode_type": "mixed",
+          "sentence": "329 (p.11-14)",
+          "start": 329,
+          "end": 329,
+          "common": [
+            329
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 118,
+      "episode_title": "Frieza's Counterattack",
+      "episode_type": "mixed",
+      "sentence": "329 (p.11-14)",
+      "wait": "worded_entry",
+      "why": "329 (p.11-14)",
+      "writer": "manual",
+      "start": 329,
+      "end": 329,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "329",
+          "note": "The anime-original share of ep 118, named so the mixed typing is auditable: roughly the first eighteen minutes have no chapter behind them — Chi-Chi hiring the private tutor Shuu Sai'aku, who whips Gohan for wrong answers and blames Goku, until Chi-Chi throws him out; Gohan's dream of Goku returning; Vegeta coming back from space and being annoyed Goku is not there; Bulma inviting him to stay; Yamcha's cat-food song. dragonball.fandom names the whole of it: 'All events prior to Gohan and the others sensing Frieza's presence are exclusive to the anime.' In the manga, Vegeta has been living at Capsule Corporation since ch 329 p.1-10 (adapted in ep 107), so even 'Vegeta returns to Earth' is a studio invention needed to undo the Garlic Jr. filler arc. [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "329 (p.11-14)",
+          "note": "weight: SIGNIFICANT — because it is the source's own arc-opening reveal, adapted in order and first time: a year has passed with Goku still missing when Gohan and Kuririn each feel a huge, evil ki approaching; Kaio, Piccolo, Vegeta, Tenshinhan and Chaozu feel it too, and two of them; a ship exactly like Freeza's comes in and Freeza, rebuilt with robotic parts, tells his father that this is Earth and that they have beaten the Super Saiyan to it; Gohan suits up and flies off. Four of the chapter's fourteen pages, roughly 18:37 to the end by AFG's own window (~3 minutes). NEW and SOLE: Kanzenshuu's ch-329 page lists its corresponding DBZ episodes as exactly 107 and 118, and ep 107's segments are p.1-4 and p.5-10, disjoint from these. The rest of ep 118 is anime-original — dragonball.fandom's Differences section: 'All events prior to Gohan and the others sensing Frieza's presence are exclusive to the anime.' [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 106,
+          "episode_type": "canon",
+          "sentence": "328",
+          "start": 328,
+          "end": 328
+        },
+        {
+          "episode": 107,
+          "episode_type": "canon",
+          "sentence": "329",
+          "start": 329,
+          "end": 329
+        }
+      ],
+      "after": [
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "330-331",
+          "start": 330,
+          "end": 331
+        },
+        {
+          "episode": 120,
+          "episode_type": "canon",
+          "sentence": "331",
+          "start": 331,
+          "end": 331
+        }
+      ],
+      "partners": [
+        {
+          "episode": 107,
+          "episode_type": "canon",
+          "sentence": "329",
+          "start": 329,
+          "end": 329,
+          "common": [
+            329
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

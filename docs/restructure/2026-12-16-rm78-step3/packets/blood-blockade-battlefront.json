@@ -1,0 +1,44 @@
+{
+  "series_id": "blood-blockade-battlefront",
+  "title": "Blood Blockade Battlefront",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 12,
+      "episode_title": "Hello, World",
+      "episode_type": "filler",
+      "sentence": "S1 out of order: 1 (+2-3 elem.), 4, 5, 6, 8, 11, 9, 12, 13, 14; 11-12 anime-original",
+      "wait": "uncountable_entry",
+      "why": "S1 out of order: 1 (+2-3 elem.) (no chapter span)",
+      "writer": "manual",
+      "start": 1,
+      "end": 14,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": null,
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): White/Black storyline = anime-original, woven through every S1 episode"
+        }
+      ],
+      "before": [],
+      "after": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "25",
+          "start": 25,
+          "end": 25
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "26-28",
+          "start": 26,
+          "end": 28
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

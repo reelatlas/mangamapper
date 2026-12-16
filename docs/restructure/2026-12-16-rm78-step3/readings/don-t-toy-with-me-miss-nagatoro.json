@@ -1,0 +1,75 @@
+{
+  "series_id": "don-t-toy-with-me-miss-nagatoro",
+  "lists": [
+    {
+      "episode": 12,
+      "sentence": "43-46; ch 8 epilogue (post-credits scene, first animated here)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 43,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "43-46"
+        },
+        {
+          "chapter": 44,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "43-46"
+        },
+        {
+          "chapter": 45,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "43-46"
+        },
+        {
+          "chapter": 46,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "43-46"
+        },
+        {
+          "chapter": 8,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "post-credits scene, first animated here",
+          "read_from": "ch 8 epilogue (post-credits scene, first animated here)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Ch 8 epilogue is outside START 43 to END 46, so moved_scene."
+    }
+  ]
+}

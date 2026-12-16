@@ -1,0 +1,3303 @@
+{
+  "series_id": "dragon-quest-the-adventure-of-dai",
+  "title": "Dragon Quest: The Adventure of Dai",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 53,
+      "episode_title": "Hadlar's Challenge",
+      "episode_type": "canon",
+      "sentence": "187 (completion), 188, 189 (remainder; its Hyunckel scenes ran in ep 52), 190, 191, 192 (partial)",
+      "wait": "worded_entry",
+      "why": "187 (completion)",
+      "writer": "manual",
+      "start": 187,
+      "end": 192,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "169-192",
+          "note": "faithfulness-clause divergences only: each episode's page lists a long block of line-level alterations (cut internal monologue spoken aloud, added flashbacks, an added Fenbren report in ep 51, Popp's game-status page shown in ep 52). No anime-original plot; all six rows stay canon (T27/T28 faithfulness clause). [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "189",
+          "note": "Hyunckel's Field-of-Death scenes from ch 190 戦火の告白 are 'added much earlier than his appearance' in ep 52; the rest of 190 runs in ep 53. The ch-190 page credits '52 (partial), 53 (partial)'. [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "181 (completion), 182, 183, 184 (partial); cold-open graft: 188 (partial)",
+          "start": 181,
+          "end": 183
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "184 (completion), 185, 186, 187 (partial); grafts: 189 (partial), 193 (1 panel)",
+          "start": 184,
+          "end": 187
+        }
+      ],
+      "after": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "192 (tail), 193, 194, 195, 196",
+          "start": 193,
+          "end": 196
+        },
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "197, 198, 199, 200",
+          "start": 197,
+          "end": 200
+        }
+      ],
+      "partners": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "184 (completion), 185, 186, 187 (partial); grafts: 189 (partial), 193 (1 panel)",
+          "start": 184,
+          "end": 187,
+          "common": [
+            187,
+            189
+          ]
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "192 (tail), 193, 194, 195, 196",
+          "start": 193,
+          "end": 196,
+          "common": [
+            192
+          ]
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "181 (completion), 182, 183, 184 (partial); cold-open graft: 188 (partial)",
+          "start": 181,
+          "end": 183,
+          "common": [
+            188
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 54,
+      "episode_title": "Hadlar Versus Baran",
+      "episode_type": "canon",
+      "sentence": "192 (tail), 193, 194, 195, 196",
+      "wait": "worded_entry",
+      "why": "192 (tail)",
+      "writer": "manual",
+      "start": 193,
+      "end": 196,
+      "notes": [],
+      "before": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "184 (completion), 185, 186, 187 (partial); grafts: 189 (partial), 193 (1 panel)",
+          "start": 184,
+          "end": 187
+        },
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "187 (completion), 188, 189 (remainder; its Hyunckel scenes ran in ep 52), 190, 191, 192 (partial)",
+          "start": 187,
+          "end": 192
+        }
+      ],
+      "after": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "197, 198, 199, 200",
+          "start": 197,
+          "end": 200
+        },
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "201, 202, 203, 204 (partial)",
+          "start": 201,
+          "end": 204
+        }
+      ],
+      "partners": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "187 (completion), 188, 189 (remainder; its Hyunckel scenes ran in ep 52), 190, 191, 192 (partial)",
+          "start": 187,
+          "end": 192,
+          "common": [
+            192
+          ]
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "184 (completion), 185, 186, 187 (partial); grafts: 189 (partial), 193 (1 panel)",
+          "start": 184,
+          "end": 187,
+          "common": [
+            193
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 56,
+      "episode_title": "The Inherited Heart",
+      "episode_type": "canon",
+      "sentence": "201, 202, 203, 204 (partial)",
+      "wait": "worded_entry",
+      "why": "204 (partial)",
+      "writer": "manual",
+      "start": 201,
+      "end": 204,
+      "notes": [],
+      "before": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "192 (tail), 193, 194, 195, 196",
+          "start": 193,
+          "end": 196
+        },
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "197, 198, 199, 200",
+          "start": 197,
+          "end": 200
+        }
+      ],
+      "after": [
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "204 (bulk), 205, 206, 207, 208, 209 (1 panel)",
+          "start": 204,
+          "end": 208
+        },
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "209, 210, 211, 212, 213 (partial)",
+          "start": 209,
+          "end": 213
+        }
+      ],
+      "partners": [
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "204 (bulk), 205, 206, 207, 208, 209 (1 panel)",
+          "start": 204,
+          "end": 208,
+          "common": [
+            204
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 57,
+      "episode_title": "The God of The Underworld",
+      "episode_type": "canon",
+      "sentence": "204 (bulk), 205, 206, 207, 208, 209 (1 panel)",
+      "wait": "worded_entry",
+      "why": "204 (bulk)",
+      "writer": "manual",
+      "start": 204,
+      "end": 208,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "209 (1 panel)",
+          "note": "A47: the closing panel is ch 209 恐怖の切り札's first panel, which ep 58 opens on — END stays 208 (re-keyed from {208}: the phantom fandom shift). [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "197, 198, 199, 200",
+          "start": 197,
+          "end": 200
+        },
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "201, 202, 203, 204 (partial)",
+          "start": 201,
+          "end": 204
+        }
+      ],
+      "after": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "209, 210, 211, 212, 213 (partial)",
+          "start": 209,
+          "end": 213
+        },
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "213 (from midway), 214, 215, 216, 217 (opening)",
+          "start": 213,
+          "end": 217
+        }
+      ],
+      "partners": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "201, 202, 203, 204 (partial)",
+          "start": 201,
+          "end": 204,
+          "common": [
+            204
+          ]
+        },
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "209, 210, 211, 212, 213 (partial)",
+          "start": 209,
+          "end": 213,
+          "common": [
+            209
+          ]
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "184 (completion), 185, 186, 187 (partial); grafts: 189 (partial), 193 (1 panel)",
+          "start": 184,
+          "end": 187,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-3 (3: first ~6 pages); cold open grafts: 183 (partial), 99 (partial), 6 (1 panel)",
+          "start": 1,
+          "end": 3,
+          "common": [
+            1
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 58,
+      "episode_title": "The Unlikely Savior",
+      "episode_type": "canon",
+      "sentence": "209, 210, 211, 212, 213 (partial)",
+      "wait": "worded_entry",
+      "why": "213 (partial)",
+      "writer": "manual",
+      "start": 209,
+      "end": 213,
+      "notes": [],
+      "before": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "201, 202, 203, 204 (partial)",
+          "start": 201,
+          "end": 204
+        },
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "204 (bulk), 205, 206, 207, 208, 209 (1 panel)",
+          "start": 204,
+          "end": 208
+        }
+      ],
+      "after": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "213 (from midway), 214, 215, 216, 217 (opening)",
+          "start": 213,
+          "end": 217
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "217 (from midway), 218, 219, 220 (opening)",
+          "start": 217,
+          "end": 220
+        }
+      ],
+      "partners": [
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "204 (bulk), 205, 206, 207, 208, 209 (1 panel)",
+          "start": 204,
+          "end": 208,
+          "common": [
+            209
+          ]
+        },
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "213 (from midway), 214, 215, 216, 217 (opening)",
+          "start": 213,
+          "end": 217,
+          "common": [
+            213
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 59,
+      "episode_title": "The Survivors",
+      "episode_type": "canon",
+      "sentence": "213 (from midway), 214, 215, 216, 217 (opening)",
+      "wait": "worded_entry",
+      "why": "213 (from midway)",
+      "writer": "manual",
+      "start": 213,
+      "end": 217,
+      "notes": [],
+      "before": [
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "204 (bulk), 205, 206, 207, 208, 209 (1 panel)",
+          "start": 204,
+          "end": 208
+        },
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "209, 210, 211, 212, 213 (partial)",
+          "start": 209,
+          "end": 213
+        }
+      ],
+      "after": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "217 (from midway), 218, 219, 220 (opening)",
+          "start": 217,
+          "end": 220
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "221, 222, 223 (first half)",
+          "start": 221,
+          "end": 223
+        }
+      ],
+      "partners": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "209, 210, 211, 212, 213 (partial)",
+          "start": 209,
+          "end": 213,
+          "common": [
+            213
+          ]
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "217 (from midway), 218, 219, 220 (opening)",
+          "start": 217,
+          "end": 220,
+          "common": [
+            217
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 60,
+      "episode_title": "Dai and Popp",
+      "episode_type": "canon",
+      "sentence": "217 (from midway), 218, 219, 220 (opening)",
+      "wait": "worded_entry",
+      "why": "217 (from midway)",
+      "writer": "manual",
+      "start": 217,
+      "end": 220,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "217-220",
+          "note": "Faithfulness clause (T28, Sean 2026-09-02): small cuts and alterations inside adapted chapters only — Hyunckel's cell memory of Eimi redrawn in tears rather than calm, Gome reporting Dai's flight to Chiu cut, Dai only watching the praying Teran child instead of speaking to him, and Leona's and Maam's reactions to Popp also leaving cut wholesale (coco13's 変更点 list). Canon stands. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "217, 220 (opening)",
+          "note": "Two page-splits on this row. Printed ch 217 処刑宣告の罠!!! straddles eps 59/60 — ep 59 has only its 序盤 (Toei ep 59 closes 'そこに魔王軍からの通告が届き――？'), ep 60 carries the rest from midway (coco13: '217話…の途中から'). Printed ch 220 五つめのしるし...!!! is only OPENED here (Flora naming Leona the fifth apostle); its remainder is animated nowhere — ep 62 starts on 221. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "209, 210, 211, 212, 213 (partial)",
+          "start": 209,
+          "end": 213
+        },
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "213 (from midway), 214, 215, 216, 217 (opening)",
+          "start": 213,
+          "end": 217
+        }
+      ],
+      "after": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "221, 222, 223 (first half)",
+          "start": 221,
+          "end": 223
+        },
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "223 (second half), 224, 225, 226 (first half)",
+          "start": 223,
+          "end": 226
+        }
+      ],
+      "partners": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "213 (from midway), 214, 215, 216, 217 (opening)",
+          "start": 213,
+          "end": 217,
+          "common": [
+            217
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 62,
+      "episode_title": "The Cave of Trials",
+      "episode_type": "canon",
+      "sentence": "221, 222, 223 (first half)",
+      "wait": "worded_entry",
+      "why": "223 (first half)",
+      "writer": "manual",
+      "start": 221,
+      "end": 223,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "221-223",
+          "note": "Faithfulness clause: the manga's narration explaining the Evil-Dispelling Cave is given to General Bowson on screen, and the Maam/Merle changing scene is toned down from the manga's (coco13's 変更点 list). Canon stands. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "223 (first half)",
+          "note": "Printed ch 223 希望への前進!!! is split at its middle across eps 62/63 (coco13: ep 62 '…の途中まで', ep 63 '…の途中から'); the fandom marks '223 (partial)' on both rows. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "213 (from midway), 214, 215, 216, 217 (opening)",
+          "start": 213,
+          "end": 217
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "217 (from midway), 218, 219, 220 (opening)",
+          "start": 217,
+          "end": 220
+        }
+      ],
+      "after": [
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "223 (second half), 224, 225, 226 (first half)",
+          "start": 223,
+          "end": 226
+        },
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "226 (second half), 227, 228, 229 (first half)",
+          "start": 226,
+          "end": 229
+        }
+      ],
+      "partners": [
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "223 (second half), 224, 225, 226 (first half)",
+          "start": 223,
+          "end": 226,
+          "common": [
+            223
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 63,
+      "episode_title": "The Sacred Inheritance",
+      "episode_type": "canon",
+      "sentence": "223 (second half), 224, 225, 226 (first half)",
+      "wait": "worded_entry",
+      "why": "223 (second half)",
+      "writer": "manual",
+      "start": 223,
+      "end": 226,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "223-226",
+          "note": "Faithfulness clause: the Minakatoul pillar of light appears somewhat later relative to Dai perfecting his new technique than in the manga, where it follows immediately (coco13). A timing reorder inside adapted chapters — canon stands. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "223 (second half), 226 (first half)",
+          "note": "Ep 63 opens on printed ch 223's second half (ep 62 took the first) and stops midway through printed ch 226 見参! 最新装備, whose second half opens ep 64. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "217 (from midway), 218, 219, 220 (opening)",
+          "start": 217,
+          "end": 220
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "221, 222, 223 (first half)",
+          "start": 221,
+          "end": 223
+        }
+      ],
+      "after": [
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "226 (second half), 227, 228, 229 (first half)",
+          "start": 226,
+          "end": 229
+        },
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": "229 (second half), 230, 231, 232",
+          "start": 229,
+          "end": 232
+        }
+      ],
+      "partners": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "221, 222, 223 (first half)",
+          "start": 221,
+          "end": 223,
+          "common": [
+            223
+          ]
+        },
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "226 (second half), 227, 228, 229 (first half)",
+          "start": 226,
+          "end": 229,
+          "common": [
+            226
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 64,
+      "episode_title": "The Night Before the Battle",
+      "episode_type": "canon",
+      "sentence": "226 (second half), 227, 228, 229 (first half)",
+      "wait": "worded_entry",
+      "why": "226 (second half)",
+      "writer": "manual",
+      "start": 226,
+      "end": 229,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "226-229",
+          "note": "Faithfulness clause: small studio beats inside adapted chapters — the party noticing Popp's absence when Ron Berk hands out the weapons (the manga passes over it), an added Ron Berk line ('最後まで付き合ってやろうと思ってな' for the manga's '用心棒がいるじゃないか'), and Merle sorting equipment rather than washing dishes when Dai finds her (coco13). Canon stands. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "226 (second half), 229 (first half)",
+          "note": "Ep 64 opens on printed ch 226's second half and stops midway through printed ch 229 邪悪の杯...!!!, whose second half opens ep 65. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "221, 222, 223 (first half)",
+          "start": 221,
+          "end": 223
+        },
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "223 (second half), 224, 225, 226 (first half)",
+          "start": 223,
+          "end": 226
+        }
+      ],
+      "after": [
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": "229 (second half), 230, 231, 232",
+          "start": 229,
+          "end": 232
+        },
+        {
+          "episode": 66,
+          "episode_type": "canon",
+          "sentence": "233, 234, 235, 236 (opening)",
+          "start": 233,
+          "end": 236
+        }
+      ],
+      "partners": [
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "223 (second half), 224, 225, 226 (first half)",
+          "start": 223,
+          "end": 226,
+          "common": [
+            226
+          ]
+        },
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": "229 (second half), 230, 231, 232",
+          "start": 229,
+          "end": 232,
+          "common": [
+            229
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 65,
+      "episode_title": "The Dark Hyunckel",
+      "episode_type": "canon",
+      "sentence": "229 (second half), 230, 231, 232",
+      "wait": "worded_entry",
+      "why": "229 (second half)",
+      "writer": "manual",
+      "start": 229,
+      "end": 232,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "229-232",
+          "note": "Faithfulness clause: Mistvearn only watches where the manga has him clap Hyunckel's shoulder at the moment of his darkening, and Maam freeing the still-chained Crocodine is a studio-made addition (coco13 calls it 'ナイスなアニオリ'). Small beats inside adapted chapters — canon stands. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "229 (second half)",
+          "note": "Ep 65 opens on printed ch 229's second half (ep 64 took the first). Its END, printed ch 232 結集!! 5人の使徒, is adapted whole — ep 66 starts clean on 233. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "223 (second half), 224, 225, 226 (first half)",
+          "start": 223,
+          "end": 226
+        },
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "226 (second half), 227, 228, 229 (first half)",
+          "start": 226,
+          "end": 229
+        }
+      ],
+      "after": [
+        {
+          "episode": 66,
+          "episode_type": "canon",
+          "sentence": "233, 234, 235, 236 (opening)",
+          "start": 233,
+          "end": 236
+        },
+        {
+          "episode": 67,
+          "episode_type": "canon",
+          "sentence": "236 (bulk), 237, 238, 239",
+          "start": 236,
+          "end": 239
+        }
+      ],
+      "partners": [
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "226 (second half), 227, 228, 229 (first half)",
+          "start": 226,
+          "end": 229,
+          "common": [
+            229
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 66,
+      "episode_title": "The Five Colors of Light",
+      "episode_type": "canon",
+      "sentence": "233, 234, 235, 236 (opening)",
+      "wait": "worded_entry",
+      "why": "236 (opening)",
+      "writer": "manual",
+      "start": 233,
+      "end": 236,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "233-236",
+          "note": "Faithfulness clause (T28): studio beats inside adapted chapters only — Lon Berk's past moved from 90 to nearly 100 years ago; an added Hyunckel line recognising Lon Berk; an added Badack gag; Hyunckel's added surprise at Eimi handing him the reforged Armour Spear; Flora and Merle added to Eimi's approach; Garuda given a re-appearance. Canon stands (coco13's 原作との変更点 list). [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "236",
+          "note": "Ch 236 魔界軍団包囲網!!! straddles eps 66/67 — ep 66 has only its 序盤 (Zaboera commits the Makai army), ep 67 the bulk (coco13 gives both sides the same boundary). PRINTED numbering. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "226 (second half), 227, 228, 229 (first half)",
+          "start": 226,
+          "end": 229
+        },
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": "229 (second half), 230, 231, 232",
+          "start": 229,
+          "end": 232
+        }
+      ],
+      "after": [
+        {
+          "episode": 67,
+          "episode_type": "canon",
+          "sentence": "236 (bulk), 237, 238, 239",
+          "start": 236,
+          "end": 239
+        },
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "240, 241, 242 (partial)",
+          "start": 240,
+          "end": 242
+        }
+      ],
+      "partners": [
+        {
+          "episode": 67,
+          "episode_type": "canon",
+          "sentence": "236 (bulk), 237, 238, 239",
+          "start": 236,
+          "end": 239,
+          "common": [
+            236
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 67,
+      "episode_title": "The Peril of the Great Purification Spell",
+      "episode_type": "canon",
+      "sentence": "236 (bulk), 237, 238, 239",
+      "wait": "worded_entry",
+      "why": "236 (bulk)",
+      "writer": "manual",
+      "start": 236,
+      "end": 239,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "236-239",
+          "note": "Faithfulness clause (T28): Zaboera explains the Makai monsters unprompted instead of answering Nova; DQ11 monsters mixed into the manga's DQ4/5 line-up; Dai's fake-heroes flashback cut with the monsters that cued it; Chiu's fight with the two 裏切り小僧 cut; an added Chiu-stands-firm beat; Beast-kun given a kick. Canon stands. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "236",
+          "note": "Ch 236 魔界軍団包囲網!!! straddles eps 66/67 — ep 66 has only its 序盤 (Zaboera commits the Makai army), ep 67 the bulk (coco13 gives both sides the same boundary). PRINTED numbering. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": "229 (second half), 230, 231, 232",
+          "start": 229,
+          "end": 232
+        },
+        {
+          "episode": 66,
+          "episode_type": "canon",
+          "sentence": "233, 234, 235, 236 (opening)",
+          "start": 233,
+          "end": 236
+        }
+      ],
+      "after": [
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "240, 241, 242 (partial)",
+          "start": 240,
+          "end": 242
+        },
+        {
+          "episode": 69,
+          "episode_type": "canon",
+          "sentence": "242 (bulk), 243, 244, 245, 246 (partial)",
+          "start": 242,
+          "end": 246
+        }
+      ],
+      "partners": [
+        {
+          "episode": 66,
+          "episode_type": "canon",
+          "sentence": "233, 234, 235, 236 (opening)",
+          "start": 233,
+          "end": 236,
+          "common": [
+            236
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 68,
+      "episode_title": "The Last Challenge",
+      "episode_type": "canon",
+      "sentence": "240, 241, 242 (partial)",
+      "wait": "worded_entry",
+      "why": "242 (partial)",
+      "writer": "manual",
+      "start": 240,
+      "end": 242,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "240-242",
+          "note": "Faithfulness clause (T28): added Dai line praising Popp; Avan's silent smile given dialogue; an added Zaboera reaction to Minakatoru succeeding; the Chiu / 裏切り小僧 exchange cut again; an added Popp line about Vearn Palace being repaired; the Dai-vs-Hadlar bare-handed exchange expanded well beyond the manga's single clash. Canon stands. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "242",
+          "note": "Ch 242 女王!!秘めたる決意 straddles eps 68/69 — ep 68 closes on the hint that Albinass has her own purpose, ep 69 opens with the reveal and carries the chapter. PRINTED numbering. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 66,
+          "episode_type": "canon",
+          "sentence": "233, 234, 235, 236 (opening)",
+          "start": 233,
+          "end": 236
+        },
+        {
+          "episode": 67,
+          "episode_type": "canon",
+          "sentence": "236 (bulk), 237, 238, 239",
+          "start": 236,
+          "end": 239
+        }
+      ],
+      "after": [
+        {
+          "episode": 69,
+          "episode_type": "canon",
+          "sentence": "242 (bulk), 243, 244, 245, 246 (partial)",
+          "start": 242,
+          "end": 246
+        },
+        {
+          "episode": 70,
+          "episode_type": "canon",
+          "sentence": "246 (remainder), 247, 248, 249, 250 (tail)",
+          "start": 246,
+          "end": 249
+        }
+      ],
+      "partners": [
+        {
+          "episode": 69,
+          "episode_type": "canon",
+          "sentence": "242 (bulk), 243, 244, 245, 246 (partial)",
+          "start": 242,
+          "end": 246,
+          "common": [
+            242
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 69,
+      "episode_title": "The Clash of Love",
+      "episode_type": "canon",
+      "sentence": "242 (bulk), 243, 244, 245, 246 (partial)",
+      "wait": "worded_entry",
+      "why": "242 (bulk)",
+      "writer": "manual",
+      "start": 242,
+      "end": 246,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "242-246",
+          "note": "Faithfulness clause (T28): the manga's father-and-elder chess scene that gives Maam the idea for beating Albinass is cut entirely (she reasons it out unaided); Albinass's 'even if this body is destroyed' line, Maam's Bagirugon/Vearn-class assessment and the queen-piece explanation are cut or simplified; the Hyunckel-vs-Him finish is shortened (the knee-blade beat dropped). Cuts only — canon stands. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "246",
+          "note": "Ch 246 逆転… / 想いよ走れ…!! straddles eps 69/70 at its 終盤 (coco13 uses the same words on both episodes). PRINTED numbering. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 67,
+          "episode_type": "canon",
+          "sentence": "236 (bulk), 237, 238, 239",
+          "start": 236,
+          "end": 239
+        },
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "240, 241, 242 (partial)",
+          "start": 240,
+          "end": 242
+        }
+      ],
+      "after": [
+        {
+          "episode": 70,
+          "episode_type": "canon",
+          "sentence": "246 (remainder), 247, 248, 249, 250 (tail)",
+          "start": 246,
+          "end": 249
+        },
+        {
+          "episode": 71,
+          "episode_type": "canon",
+          "sentence": "250 (bulk), 251, 252, 253 (opening)",
+          "start": 250,
+          "end": 253
+        }
+      ],
+      "partners": [
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "240, 241, 242 (partial)",
+          "start": 240,
+          "end": 242,
+          "common": [
+            242
+          ]
+        },
+        {
+          "episode": 70,
+          "episode_type": "canon",
+          "sentence": "246 (remainder), 247, 248, 249, 250 (tail)",
+          "start": 246,
+          "end": 249,
+          "common": [
+            246
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 70,
+      "episode_title": "Victory or Annihilation",
+      "episode_type": "canon",
+      "sentence": "246 (remainder), 247, 248, 249, 250 (tail)",
+      "wait": "worded_entry",
+      "why": "246 (remainder)",
+      "writer": "manual",
+      "start": 246,
+      "end": 249,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "246-249",
+          "note": "Faithfulness clause (T28): Sigma's 'zombie' line changed to 魔族; Lightning Buster restaged as a delayed strike; Sigma's dying line given Popp the title 大魔導士 (absent from the manga); an added cutaway to Crocodine and Nova seeing the Medroa flash from the ground. Canon stands. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "250",
+          "note": "A47 tail: dragonquest.fandom alone records an unquantified share of ch 250 真竜の闘い!!! at the end of ep 70; coco13 and Toei both stop the episode at ch 249. Ep 71 STARTS on 250 and owns it, so ep 70's END stays 249 and the tail is recorded here. PRINTED numbering. SINGLE-SOURCE (Sean ruled HOLD 2026-09-03, R3 before A47): only the fandom's straddle mark credits a share of ch 250; coco13 and Toei stop at 249 — END holds at 249, the continue is 250 either way. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "240, 241, 242 (partial)",
+          "start": 240,
+          "end": 242
+        },
+        {
+          "episode": 69,
+          "episode_type": "canon",
+          "sentence": "242 (bulk), 243, 244, 245, 246 (partial)",
+          "start": 242,
+          "end": 246
+        }
+      ],
+      "after": [
+        {
+          "episode": 71,
+          "episode_type": "canon",
+          "sentence": "250 (bulk), 251, 252, 253 (opening)",
+          "start": 250,
+          "end": 253
+        },
+        {
+          "episode": 72,
+          "episode_type": "canon",
+          "sentence": "253 (from its opening), 254, 255, 256 (partial)",
+          "start": 253,
+          "end": 256
+        }
+      ],
+      "partners": [
+        {
+          "episode": 69,
+          "episode_type": "canon",
+          "sentence": "242 (bulk), 243, 244, 245, 246 (partial)",
+          "start": 242,
+          "end": 246,
+          "common": [
+            246
+          ]
+        },
+        {
+          "episode": 71,
+          "episode_type": "canon",
+          "sentence": "250 (bulk), 251, 252, 253 (opening)",
+          "start": 250,
+          "end": 253,
+          "common": [
+            250
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 71,
+      "episode_title": "Battle of True Dragons",
+      "episode_type": "canon",
+      "sentence": "250 (bulk), 251, 252, 253 (opening)",
+      "wait": "worded_entry",
+      "why": "250 (bulk)",
+      "writer": "manual",
+      "start": 250,
+      "end": 253,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "250-253",
+          "note": "Faithfulness clause (T28): the manga beat of Popp unable to see the Dai/Hadlar clash through the energy storm cut; Nova added on the ground reacting to Avan Strash X; Hyunckel's explanatory lines about the technique trimmed. Canon stands. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "253",
+          "note": "Ch 253 最後の一太刀!!! straddles eps 71/72 — ep 71 has its opening (Hadlar's final stance), ep 72 (another sub-block's row) carries it from the 序盤. PRINTED numbering. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 69,
+          "episode_type": "canon",
+          "sentence": "242 (bulk), 243, 244, 245, 246 (partial)",
+          "start": 242,
+          "end": 246
+        },
+        {
+          "episode": 70,
+          "episode_type": "canon",
+          "sentence": "246 (remainder), 247, 248, 249, 250 (tail)",
+          "start": 246,
+          "end": 249
+        }
+      ],
+      "after": [
+        {
+          "episode": 72,
+          "episode_type": "canon",
+          "sentence": "253 (from its opening), 254, 255, 256 (partial)",
+          "start": 253,
+          "end": 256
+        },
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "256 (partial), 257, 258, 259 (bulk)",
+          "start": 256,
+          "end": 259
+        }
+      ],
+      "partners": [
+        {
+          "episode": 70,
+          "episode_type": "canon",
+          "sentence": "246 (remainder), 247, 248, 249, 250 (tail)",
+          "start": 246,
+          "end": 249,
+          "common": [
+            250
+          ]
+        },
+        {
+          "episode": 72,
+          "episode_type": "canon",
+          "sentence": "253 (from its opening), 254, 255, 256 (partial)",
+          "start": 253,
+          "end": 256,
+          "common": [
+            253
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 72,
+      "episode_title": "The Last Attack",
+      "episode_type": "canon",
+      "sentence": "253 (from its opening), 254, 255, 256 (partial)",
+      "wait": "worded_entry",
+      "why": "253 (from its opening)",
+      "writer": "manual",
+      "start": 253,
+      "end": 256,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "253-271",
+          "note": "Faithfulness clause (T28, Sean 2026-09-02): every row is a faithful adaptation with only line-level alterations and small studio beats, listed per episode by coco13's 原作との変更点 sections - ep 72: an added Kilburn line during the Raidein, the manga's post-trap Kilburn/Vearn conversation cut; ep 73: the manga's narration replaced by staging, an added Kilburn reaction and a Hadlar-POV shot; ep 74: added Avan lines on how his pupils have grown, an added Hyunckel inner monologue, an added Flora beat; ep 75: Avan's training account, told over two chapters in the manga, merged into one telling, plus an added Vearn/Mistvearn scene and a changed Hyunckel farewell sign; ep 76: the Chiu / Onikozou exchange cut (so the Onikozou die and become Chouma Zombie parts) and a Popp/Maam gag toned down; ep 77: Nova breaking his father's sword changed to a fallen sword, and Ron Berk's 'mastered the strongest swordsmanship within ten years' line cut. No original plot in any row - canon stands (T27/T28). [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "256",
+          "note": "Ch 256 炎の中の希望!!! straddles eps 72/73: ep 72 has its first stretch (the flames closing on Dai, Popp and Hadlar), ep 73 its bulk (Hadlar rousing them, the escape plan). Both sources credit both episodes. [printed space] [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 70,
+          "episode_type": "canon",
+          "sentence": "246 (remainder), 247, 248, 249, 250 (tail)",
+          "start": 246,
+          "end": 249
+        },
+        {
+          "episode": 71,
+          "episode_type": "canon",
+          "sentence": "250 (bulk), 251, 252, 253 (opening)",
+          "start": 250,
+          "end": 253
+        }
+      ],
+      "after": [
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "256 (partial), 257, 258, 259 (bulk)",
+          "start": 256,
+          "end": 259
+        },
+        {
+          "episode": 74,
+          "episode_type": "canon",
+          "sentence": "259 (終盤), 260, 261, 262 (closing hook only)",
+          "start": 259,
+          "end": 261
+        }
+      ],
+      "partners": [
+        {
+          "episode": 71,
+          "episode_type": "canon",
+          "sentence": "250 (bulk), 251, 252, 253 (opening)",
+          "start": 250,
+          "end": 253,
+          "common": [
+            253
+          ]
+        },
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "256 (partial), 257, 258, 259 (bulk)",
+          "start": 256,
+          "end": 259,
+          "common": [
+            256
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 73,
+      "episode_title": "The Hope in the Flames",
+      "episode_type": "canon",
+      "sentence": "256 (partial), 257, 258, 259 (bulk)",
+      "wait": "worded_entry",
+      "why": "256 (partial)",
+      "writer": "manual",
+      "start": 256,
+      "end": 259,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "253-271",
+          "note": "Faithfulness clause (T28, Sean 2026-09-02): every row is a faithful adaptation with only line-level alterations and small studio beats, listed per episode by coco13's 原作との変更点 sections - ep 72: an added Kilburn line during the Raidein, the manga's post-trap Kilburn/Vearn conversation cut; ep 73: the manga's narration replaced by staging, an added Kilburn reaction and a Hadlar-POV shot; ep 74: added Avan lines on how his pupils have grown, an added Hyunckel inner monologue, an added Flora beat; ep 75: Avan's training account, told over two chapters in the manga, merged into one telling, plus an added Vearn/Mistvearn scene and a changed Hyunckel farewell sign; ep 76: the Chiu / Onikozou exchange cut (so the Onikozou die and become Chouma Zombie parts) and a Popp/Maam gag toned down; ep 77: Nova breaking his father's sword changed to a fallen sword, and Ron Berk's 'mastered the strongest swordsmanship within ten years' line cut. No original plot in any row - canon stands (T27/T28). [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "259",
+          "note": "Ch 259 復活!!!大勇者 straddles eps 73/74: ep 73 carries its bulk (Avan revealed, Hadlar's death), ep 74 opens on its 終盤 (the send-off and the reunion). [printed space] [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 71,
+          "episode_type": "canon",
+          "sentence": "250 (bulk), 251, 252, 253 (opening)",
+          "start": 250,
+          "end": 253
+        },
+        {
+          "episode": 72,
+          "episode_type": "canon",
+          "sentence": "253 (from its opening), 254, 255, 256 (partial)",
+          "start": 253,
+          "end": 256
+        }
+      ],
+      "after": [
+        {
+          "episode": 74,
+          "episode_type": "canon",
+          "sentence": "259 (終盤), 260, 261, 262 (closing hook only)",
+          "start": 259,
+          "end": 261
+        },
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "262, 263, 264 (to its 終盤), 265 (relocated fragment - the Vearn/Mistvearn exchange)",
+          "start": 262,
+          "end": 264
+        }
+      ],
+      "partners": [
+        {
+          "episode": 72,
+          "episode_type": "canon",
+          "sentence": "253 (from its opening), 254, 255, 256 (partial)",
+          "start": 253,
+          "end": 256,
+          "common": [
+            256
+          ]
+        },
+        {
+          "episode": 74,
+          "episode_type": "canon",
+          "sentence": "259 (終盤), 260, 261, 262 (closing hook only)",
+          "start": 259,
+          "end": 261,
+          "common": [
+            259
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 74,
+      "episode_title": "Return of the Great Hero",
+      "episode_type": "canon",
+      "sentence": "259 (終盤), 260, 261, 262 (closing hook only)",
+      "wait": "worded_entry",
+      "why": "259 (終盤)",
+      "writer": "manual",
+      "start": 259,
+      "end": 261,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "253-271",
+          "note": "Faithfulness clause (T28, Sean 2026-09-02): every row is a faithful adaptation with only line-level alterations and small studio beats, listed per episode by coco13's 原作との変更点 sections - ep 72: an added Kilburn line during the Raidein, the manga's post-trap Kilburn/Vearn conversation cut; ep 73: the manga's narration replaced by staging, an added Kilburn reaction and a Hadlar-POV shot; ep 74: added Avan lines on how his pupils have grown, an added Hyunckel inner monologue, an added Flora beat; ep 75: Avan's training account, told over two chapters in the manga, merged into one telling, plus an added Vearn/Mistvearn scene and a changed Hyunckel farewell sign; ep 76: the Chiu / Onikozou exchange cut (so the Onikozou die and become Chouma Zombie parts) and a Popp/Maam gag toned down; ep 77: Nova breaking his father's sword changed to a fallen sword, and Ron Berk's 'mastered the strongest swordsmanship within ten years' line cut. No original plot in any row - canon stands (T27/T28). [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "262",
+          "note": "A47 - only ch 262 反逆児ヒュンケル!!!'s opening hook (Hyunckel's unexpected words, Toei's '……' closing line) ends ep 74; ep 75 STARTS on 262 and owns it, so ep 74's END stays 261. coco13 does not count 262 in ep 74 at all. [printed space] [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 72,
+          "episode_type": "canon",
+          "sentence": "253 (from its opening), 254, 255, 256 (partial)",
+          "start": 253,
+          "end": 256
+        },
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "256 (partial), 257, 258, 259 (bulk)",
+          "start": 256,
+          "end": 259
+        }
+      ],
+      "after": [
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "262, 263, 264 (to its 終盤), 265 (relocated fragment - the Vearn/Mistvearn exchange)",
+          "start": 262,
+          "end": 264
+        },
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "264 (終盤), 265, 266, 267",
+          "start": 264,
+          "end": 267
+        }
+      ],
+      "partners": [
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "256 (partial), 257, 258, 259 (bulk)",
+          "start": 256,
+          "end": 259,
+          "common": [
+            259
+          ]
+        },
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "262, 263, 264 (to its 終盤), 265 (relocated fragment - the Vearn/Mistvearn exchange)",
+          "start": 262,
+          "end": 264,
+          "common": [
+            262
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 75,
+      "episode_title": "The Secret of Breach",
+      "episode_type": "canon",
+      "sentence": "262, 263, 264 (to its 終盤), 265 (relocated fragment - the Vearn/Mistvearn exchange)",
+      "wait": "worded_entry",
+      "why": "264 (to its 終盤)",
+      "writer": "manual",
+      "start": 262,
+      "end": 264,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "253-271",
+          "note": "Faithfulness clause (T28, Sean 2026-09-02): every row is a faithful adaptation with only line-level alterations and small studio beats, listed per episode by coco13's 原作との変更点 sections - ep 72: an added Kilburn line during the Raidein, the manga's post-trap Kilburn/Vearn conversation cut; ep 73: the manga's narration replaced by staging, an added Kilburn reaction and a Hadlar-POV shot; ep 74: added Avan lines on how his pupils have grown, an added Hyunckel inner monologue, an added Flora beat; ep 75: Avan's training account, told over two chapters in the manga, merged into one telling, plus an added Vearn/Mistvearn scene and a changed Hyunckel farewell sign; ep 76: the Chiu / Onikozou exchange cut (so the Onikozou die and become Chouma Zombie parts) and a Popp/Maam gag toned down; ep 77: Nova breaking his father's sword changed to a fallen sword, and Ron Berk's 'mastered the strongest swordsmanship within ten years' line cut. No original plot in any row - canon stands (T27/T28). [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "264",
+          "note": "Ch 264 輝け!!!破邪の秘法 straddles eps 75/76: ep 75 runs to its 終盤 (the Abakam, the gate beginning to open), ep 76 opens on the remainder (the gate open, the party entering). [printed space] [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "265 (partial)",
+          "note": "The Vearn -> Mistvearn 'Avan is alive' exchange from ch 265 ゆれる大魔宮...!!! is played EARLIER than its manga position (coco13's ep-75 difference list: 'バーンがミストバーンにアバンが生きていると伝える場面が、原作より早い段階で描かれている'; the fandom lists '265 (partial)' on both eps 75 and 76). A relocated fragment - the END is not advanced (A4/A12); ep 76 carries 265 in running order. [printed space] [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "256 (partial), 257, 258, 259 (bulk)",
+          "start": 256,
+          "end": 259
+        },
+        {
+          "episode": 74,
+          "episode_type": "canon",
+          "sentence": "259 (終盤), 260, 261, 262 (closing hook only)",
+          "start": 259,
+          "end": 261
+        }
+      ],
+      "after": [
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "264 (終盤), 265, 266, 267",
+          "start": 264,
+          "end": 267
+        },
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "268, 269, 270, 271 (to its 終盤)",
+          "start": 268,
+          "end": 271
+        }
+      ],
+      "partners": [
+        {
+          "episode": 74,
+          "episode_type": "canon",
+          "sentence": "259 (終盤), 260, 261, 262 (closing hook only)",
+          "start": 259,
+          "end": 261,
+          "common": [
+            262
+          ]
+        },
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "264 (終盤), 265, 266, 267",
+          "start": 264,
+          "end": 267,
+          "common": [
+            264,
+            265
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 76,
+      "episode_title": "Justice's March",
+      "episode_type": "canon",
+      "sentence": "264 (終盤), 265, 266, 267",
+      "wait": "worded_entry",
+      "why": "264 (終盤)",
+      "writer": "manual",
+      "start": 264,
+      "end": 267,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "253-271",
+          "note": "Faithfulness clause (T28, Sean 2026-09-02): every row is a faithful adaptation with only line-level alterations and small studio beats, listed per episode by coco13's 原作との変更点 sections - ep 72: an added Kilburn line during the Raidein, the manga's post-trap Kilburn/Vearn conversation cut; ep 73: the manga's narration replaced by staging, an added Kilburn reaction and a Hadlar-POV shot; ep 74: added Avan lines on how his pupils have grown, an added Hyunckel inner monologue, an added Flora beat; ep 75: Avan's training account, told over two chapters in the manga, merged into one telling, plus an added Vearn/Mistvearn scene and a changed Hyunckel farewell sign; ep 76: the Chiu / Onikozou exchange cut (so the Onikozou die and become Chouma Zombie parts) and a Popp/Maam gag toned down; ep 77: Nova breaking his father's sword changed to a fallen sword, and Ron Berk's 'mastered the strongest swordsmanship within ten years' line cut. No original plot in any row - canon stands (T27/T28). [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "264",
+          "note": "Ch 264 輝け!!!破邪の秘法 straddles eps 75/76: ep 75 runs to its 終盤 (the Abakam, the gate beginning to open), ep 76 opens on the remainder (the gate open, the party entering). [printed space] [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 74,
+          "episode_type": "canon",
+          "sentence": "259 (終盤), 260, 261, 262 (closing hook only)",
+          "start": 259,
+          "end": 261
+        },
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "262, 263, 264 (to its 終盤), 265 (relocated fragment - the Vearn/Mistvearn exchange)",
+          "start": 262,
+          "end": 264
+        }
+      ],
+      "after": [
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "268, 269, 270, 271 (to its 終盤)",
+          "start": 268,
+          "end": 271
+        },
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "271 (completion), 272, 273, 274 (bulk)",
+          "start": 271,
+          "end": 274
+        }
+      ],
+      "partners": [
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "262, 263, 264 (to its 終盤), 265 (relocated fragment - the Vearn/Mistvearn exchange)",
+          "start": 262,
+          "end": 264,
+          "common": [
+            264,
+            265
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 77,
+      "episode_title": "Another Hero",
+      "episode_type": "canon",
+      "sentence": "268, 269, 270, 271 (to its 終盤)",
+      "wait": "worded_entry",
+      "why": "271 (to its 終盤)",
+      "writer": "manual",
+      "start": 268,
+      "end": 271,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "253-271",
+          "note": "Faithfulness clause (T28, Sean 2026-09-02): every row is a faithful adaptation with only line-level alterations and small studio beats, listed per episode by coco13's 原作との変更点 sections - ep 72: an added Kilburn line during the Raidein, the manga's post-trap Kilburn/Vearn conversation cut; ep 73: the manga's narration replaced by staging, an added Kilburn reaction and a Hadlar-POV shot; ep 74: added Avan lines on how his pupils have grown, an added Hyunckel inner monologue, an added Flora beat; ep 75: Avan's training account, told over two chapters in the manga, merged into one telling, plus an added Vearn/Mistvearn scene and a changed Hyunckel farewell sign; ep 76: the Chiu / Onikozou exchange cut (so the Onikozou die and become Chouma Zombie parts) and a Popp/Maam gag toned down; ep 77: Nova breaking his father's sword changed to a fallen sword, and Ron Berk's 'mastered the strongest swordsmanship within ten years' line cut. No original plot in any row - canon stands (T27/T28). [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "271",
+          "note": "Ch 271 未完の究極剣 straddles eps 77/78: ep 77 runs to its 終盤 (Ron Berk's arms, Nova's promise), ep 78 carries the remainder. [printed space] [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "262, 263, 264 (to its 終盤), 265 (relocated fragment - the Vearn/Mistvearn exchange)",
+          "start": 262,
+          "end": 264
+        },
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "264 (終盤), 265, 266, 267",
+          "start": 264,
+          "end": 267
+        }
+      ],
+      "after": [
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "271 (completion), 272, 273, 274 (bulk)",
+          "start": 271,
+          "end": 274
+        },
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "274 (completion), 275, 276, 277, 278 (opening)",
+          "start": 274,
+          "end": 278
+        }
+      ],
+      "partners": [
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "271 (completion), 272, 273, 274 (bulk)",
+          "start": 271,
+          "end": 274,
+          "common": [
+            271
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 78,
+      "episode_title": "The Survivor from Hell",
+      "episode_type": "canon",
+      "sentence": "271 (completion), 272, 273, 274 (bulk)",
+      "wait": "worded_entry",
+      "why": "271 (completion)",
+      "writer": "manual",
+      "start": 271,
+      "end": 274,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "271-274",
+          "note": "Faithfulness clause (T28, Sean 2026-09-02): a set of short studio-made connective scenes inside adapted chapters - Crocodine thanking Garuda, Chiu collecting recovery items from everyone, Crocodine talking with Lon Berk while the surface party prepares, the Crocodine/Chiu/Beast-kun arrival at Vearn Palace, Chiu thanking the three flying monsters - plus Hym's transformation given red 魔炎気 and his two-page mob-clearing expanded into a full sequence. coco13 calls the anime-original share conspicuous, but it is connective padding inside adapted chapters, not a story-carrying original plot: canon stands. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "274",
+          "note": "Printed ch 274 銀髪鬼ヒム!!! straddles eps 78/79 - the fandom marks it partial on both. Ep 78 has the transformation and the mob-clearing (its story-carrying share); ep 79 the remainder into the duel. coco13 instead ends ep 78 at 274 and starts ep 79 at 275 - the dissent is recorded in flags_for_sean. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "264 (終盤), 265, 266, 267",
+          "start": 264,
+          "end": 267
+        },
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "268, 269, 270, 271 (to its 終盤)",
+          "start": 268,
+          "end": 271
+        }
+      ],
+      "after": [
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "274 (completion), 275, 276, 277, 278 (opening)",
+          "start": 274,
+          "end": 278
+        },
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "278 (rest), 279, 280, 281 (opening)",
+          "start": 278,
+          "end": 280
+        }
+      ],
+      "partners": [
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "268, 269, 270, 271 (to its 終盤)",
+          "start": 268,
+          "end": 271,
+          "common": [
+            271
+          ]
+        },
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "274 (completion), 275, 276, 277, 278 (opening)",
+          "start": 274,
+          "end": 278,
+          "common": [
+            274
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 79,
+      "episode_title": "The Silver Hair Hym",
+      "episode_type": "canon",
+      "sentence": "274 (completion), 275, 276, 277, 278 (opening)",
+      "wait": "worded_entry",
+      "why": "274 (completion)",
+      "writer": "manual",
+      "start": 274,
+      "end": 278,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "274-278",
+          "note": "Faithfulness clause: cuts only - Hyunckel crushing a stone (the moment he realises the fist is his last weapon) is dropped, and the manga's uneasy narration over his last charge is played straight. coco13: '79話は原作通り'. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "278",
+          "note": "Printed ch 278 最後の闘志燃ゆ!! straddles eps 79/80; coco13 states the split explicitly on both sides ('278の序盤まで' / '278の序盤から') and the fandom marks it partial on both. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "268, 269, 270, 271 (to its 終盤)",
+          "start": 268,
+          "end": 271
+        },
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "271 (completion), 272, 273, 274 (bulk)",
+          "start": 271,
+          "end": 274
+        }
+      ],
+      "after": [
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "278 (rest), 279, 280, 281 (opening)",
+          "start": 278,
+          "end": 280
+        },
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "281, 282, 283",
+          "start": 281,
+          "end": 283
+        }
+      ],
+      "partners": [
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "271 (completion), 272, 273, 274 (bulk)",
+          "start": 271,
+          "end": 274,
+          "common": [
+            274
+          ]
+        },
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "278 (rest), 279, 280, 281 (opening)",
+          "start": 278,
+          "end": 280,
+          "common": [
+            278
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 80,
+      "episode_title": "Checkmate",
+      "episode_type": "canon",
+      "sentence": "278 (rest), 279, 280, 281 (opening)",
+      "wait": "worded_entry",
+      "why": "278 (rest)",
+      "writer": "manual",
+      "start": 278,
+      "end": 280,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "278-281",
+          "note": "Faithfulness clause: an added scene of Mystvearn explaining Maximum to Dai's party (with the Popp/Maam exchange about the Orichalcon King), Maximum given an added line about carrying combat records, and two of his/Hym's manga lines cut. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "281",
+          "note": "Printed ch 281 さらば!闘いの日々よ is marked partial on the fandom's ep-80 AND ep-81 pages (its straddle convention); coco13 assigns the chapter wholly to ep 81. The END on ep 80 rests on A47's unproven-tail convention. SINGLE-SOURCE (Sean ruled HOLD 2026-09-03, R3 before A47): only the fandom's straddle mark credits a share of ch 281; coco13 and Toei stop at 280 — END held at 280 (delivered 281), the continue is 281 either way. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "271 (completion), 272, 273, 274 (bulk)",
+          "start": 271,
+          "end": 274
+        },
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "274 (completion), 275, 276, 277, 278 (opening)",
+          "start": 274,
+          "end": 278
+        }
+      ],
+      "after": [
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "281, 282, 283",
+          "start": 281,
+          "end": 283
+        },
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "284, 285, 286",
+          "start": 284,
+          "end": 286
+        }
+      ],
+      "partners": [
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "274 (completion), 275, 276, 277, 278 (opening)",
+          "start": 274,
+          "end": 278,
+          "common": [
+            278
+          ]
+        },
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "281, 282, 283",
+          "start": 281,
+          "end": 283,
+          "common": [
+            281
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 81,
+      "episode_title": "The Duel in the White Garden",
+      "episode_type": "canon",
+      "sentence": "281, 282, 283",
+      "wait": "shared_chapter",
+      "why": "281, also ep 80",
+      "writer": "manual",
+      "start": 281,
+      "end": 283,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "281-283",
+          "note": "Faithfulness clause: Mystvearn's '自称最強' softened to 'ただの自惚れや', an added Avan line with the Mieru glasses, and Kill'vearn's swordplay - abbreviated in the manga - fully animated. coco13: '原作と大きな変更はなし'. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "281",
+          "note": "Printed ch 281 さらば!闘いの日々よ is marked partial on the fandom's ep-80 AND ep-81 pages (its straddle convention); coco13 assigns the chapter wholly to ep 81. The END on ep 80 rests on A47's unproven-tail convention. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "274 (completion), 275, 276, 277, 278 (opening)",
+          "start": 274,
+          "end": 278
+        },
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "278 (rest), 279, 280, 281 (opening)",
+          "start": 278,
+          "end": 280
+        }
+      ],
+      "after": [
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "284, 285, 286",
+          "start": 284,
+          "end": 286
+        },
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "287, 288, 289, 290 (opening)",
+          "start": 287,
+          "end": 289
+        }
+      ],
+      "partners": [
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "278 (rest), 279, 280, 281 (opening)",
+          "start": 278,
+          "end": 280,
+          "common": [
+            281
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 83,
+      "episode_title": "Baran's Testament",
+      "episode_type": "canon",
+      "sentence": "287, 288, 289, 290 (opening)",
+      "wait": "worded_entry",
+      "why": "290 (opening)",
+      "writer": "manual",
+      "start": 287,
+      "end": 289,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "287-290",
+          "note": "Faithfulness clause: a newly animated Larhart childhood scene inside his account of Baran (absent from the manga), the allies who helped so far shown as Dai heads for the Tenma Tower, and Leona drawn wearing Feather. Short studio beats inside adapted chapters - canon stands. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "290",
+          "note": "Printed ch 290 魔宮の心臓 is marked partial on the fandom's ep-83 AND ep-84 pages; coco13 assigns it to ep 84 only. Same A47 unproven-tail basis as ep 80. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "281, 282, 283",
+          "start": 281,
+          "end": 283
+        },
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "284, 285, 286",
+          "start": 284,
+          "end": 286
+        }
+      ],
+      "after": [
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "290 (bulk), 291, 292, 293",
+          "start": 290,
+          "end": 293
+        },
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "294, 295, 296, 299 (partial, rearranged - the White Garden half pulled forward), 300 (partial, rearranged - Him's arrival pulled forward)",
+          "start": 294,
+          "end": 296
+        }
+      ],
+      "partners": [
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "290 (bulk), 291, 292, 293",
+          "start": 290,
+          "end": 293,
+          "common": [
+            290
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 84,
+      "episode_title": "Stand Up, The Fate of Knight",
+      "episode_type": "canon",
+      "sentence": "290 (bulk), 291, 292, 293",
+      "wait": "worded_entry",
+      "why": "290 (bulk)",
+      "writer": "manual",
+      "start": 290,
+      "end": 293,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "290-293",
+          "note": "Faithfulness clause (T28): cuts only - Goroa's Makai folk-tale of the 'immortal swordsman' is dropped, Vearn's long explanation of the Soryumon is heavily trimmed, and Leona's clothes are far less ruined than in the manga (coco13's ep-84 change list). Canon stands. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "284, 285, 286",
+          "start": 284,
+          "end": 286
+        },
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "287, 288, 289, 290 (opening)",
+          "start": 287,
+          "end": 289
+        }
+      ],
+      "after": [
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "294, 295, 296, 299 (partial, rearranged - the White Garden half pulled forward), 300 (partial, rearranged - Him's arrival pulled forward)",
+          "start": 294,
+          "end": 296
+        },
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "297, 298, 299 (partial - the White Garden half, split with ep 85), 300, 301 (partial)",
+          "start": 297,
+          "end": 300
+        }
+      ],
+      "partners": [
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "287, 288, 289, 290 (opening)",
+          "start": 287,
+          "end": 289,
+          "common": [
+            290
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 85,
+      "episode_title": "The Dark King Vearn",
+      "episode_type": "canon",
+      "sentence": "294, 295, 296, 299 (partial, rearranged - the White Garden half pulled forward), 300 (partial, rearranged - Him's arrival pulled forward)",
+      "wait": "worded_entry",
+      "why": "299 (partial, rearranged - the White Garden half pulled forward)",
+      "writer": "manual",
+      "start": 294,
+      "end": 296,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "294-296",
+          "note": "Faithfulness clause (T28): the Dai/Vearn and Mistvearn fights are EXPANDED beyond the manga's pages (an arrow version of Daichizan, Popp's Begirama and Merazoma, Maam's spinning bird kick) - studio-made beats inside adapted chapters, noted, never weighed toward mixed (coco13's ep-85 change list). [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "299, 300",
+          "note": "The anime un-cross-cuts in reverse: the manga tells the three simultaneous battles one after another, the anime interleaves them, so the White Garden half of ch 299 (Larhart's blows failing) and the opening of ch 300 (Him's rescue) are pulled FORWARD into ep 85 - in the manga Him's rescue comes only after Vearn's Kaiser-Phoenix double attack (coco13, ep 85: 'jikeiretsu ga henko sare, gensaku yori hayai dankai de Him ga tojo'; ep 86: 'Baan-sen, Mistbaan-sen, Killbaan-sen ga gensaku to chigai, doji shinko de egakarete iru') - and the rest of both chapters runs in ep 86. Ep 86's START 297 is therefore a back-jump behind ep 85's furthest pages. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "287, 288, 289, 290 (opening)",
+          "start": 287,
+          "end": 289
+        },
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "290 (bulk), 291, 292, 293",
+          "start": 290,
+          "end": 293
+        }
+      ],
+      "after": [
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "297, 298, 299 (partial - the White Garden half, split with ep 85), 300, 301 (partial)",
+          "start": 297,
+          "end": 300
+        },
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "301, 302, 299 (remainder, rearranged - the Kaiser-Phoenix/Komma-no-Tsue double attack, played after 302), 303, 304 (partial - the closing Douloura impact; ep 88 owns 304)",
+          "start": 301,
+          "end": 303
+        }
+      ],
+      "partners": [
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "297, 298, 299 (partial - the White Garden half, split with ep 85), 300, 301 (partial)",
+          "start": 297,
+          "end": 300,
+          "common": [
+            299,
+            300
+          ]
+        },
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "301, 302, 299 (remainder, rearranged - the Kaiser-Phoenix/Komma-no-Tsue double attack, played after 302), 303, 304 (partial - the closing Douloura impact; ep 88 owns 304)",
+          "start": 301,
+          "end": 303,
+          "common": [
+            299
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 86,
+      "episode_title": "Killvearn's Trap",
+      "episode_type": "canon",
+      "sentence": "297, 298, 299 (partial - the White Garden half, split with ep 85), 300, 301 (partial)",
+      "wait": "worded_entry",
+      "why": "299 (partial - the White Garden half, split with ep 85)",
+      "writer": "manual",
+      "start": 297,
+      "end": 300,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "297",
+          "note": "Faithfulness clause (T28): studio additions inside adapted chapters - the Bengarna scenes are cut in when Vearn warns Dai he will be persecuted, a montage of the people Dai has met is added to his decision, and Popp gains a line when Him's light aura is revealed (coco13's ep-86 change list). [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "301",
+          "note": "Ch 301 Hakugin no Moi!! straddles eps 86/87: ep 86 has only its opening (Him's first light-aura blows), ep 87 carries the bulk and the settlement. The END advances onto it under the wave-14 unproven-tail convention (no page count, no teaser wording); coco13 bounds ep 86 at ch 300 instead - flagged. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "299, 300",
+          "note": "The anime un-cross-cuts in reverse: the manga tells the three simultaneous battles one after another, the anime interleaves them, so the White Garden half of ch 299 (Larhart's blows failing) and the opening of ch 300 (Him's rescue) are pulled FORWARD into ep 85 - in the manga Him's rescue comes only after Vearn's Kaiser-Phoenix double attack (coco13, ep 85: 'jikeiretsu ga henko sare, gensaku yori hayai dankai de Him ga tojo'; ep 86: 'Baan-sen, Mistbaan-sen, Killbaan-sen ga gensaku to chigai, doji shinko de egakarete iru') - and the rest of both chapters runs in ep 86. Ep 86's START 297 is therefore a back-jump behind ep 85's furthest pages. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "290 (bulk), 291, 292, 293",
+          "start": 290,
+          "end": 293
+        },
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "294, 295, 296, 299 (partial, rearranged - the White Garden half pulled forward), 300 (partial, rearranged - Him's arrival pulled forward)",
+          "start": 294,
+          "end": 296
+        }
+      ],
+      "after": [
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "301, 302, 299 (remainder, rearranged - the Kaiser-Phoenix/Komma-no-Tsue double attack, played after 302), 303, 304 (partial - the closing Douloura impact; ep 88 owns 304)",
+          "start": 301,
+          "end": 303
+        },
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "304 (bulk), 305, 306",
+          "start": 304,
+          "end": 306
+        }
+      ],
+      "partners": [
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "294, 295, 296, 299 (partial, rearranged - the White Garden half pulled forward), 300 (partial, rearranged - Him's arrival pulled forward)",
+          "start": 294,
+          "end": 296,
+          "common": [
+            299,
+            300
+          ]
+        },
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "301, 302, 299 (remainder, rearranged - the Kaiser-Phoenix/Komma-no-Tsue double attack, played after 302), 303, 304 (partial - the closing Douloura impact; ep 88 owns 304)",
+          "start": 301,
+          "end": 303,
+          "common": [
+            299,
+            301
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 87,
+      "episode_title": "The Decisive Attack",
+      "episode_type": "canon",
+      "sentence": "301, 302, 299 (remainder, rearranged - the Kaiser-Phoenix/Komma-no-Tsue double attack, played after 302), 303, 304 (partial - the closing Douloura impact; ep 88 owns 304)",
+      "wait": "worded_entry",
+      "why": "299 (remainder, rearranged - the Kaiser-Phoenix/Komma-no-Tsue double attack, played after 302)",
+      "writer": "manual",
+      "start": 301,
+      "end": 303,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "304",
+          "note": "A47 tail: ep 87 closes on the second Douloura being fired (ch 303's last beat) and shows at most the impact flash of ch 304 Daimao Kiyu...!!; ep 88 STARTS on 304 and owns it, so ep 87's END stays 303. SINGLE-SOURCE (Sean ruled HOLD 2026-09-03, R3 before A47): only the fandom's straddle mark credits a share of ch 304; coco13 and Toei stop at 303 — END holds at 303, the continue is 304 either way. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "299",
+          "note": "Ch 299 Fuan na Yusei is split NON-CONTIGUOUSLY and out of order: its White Garden half ran in eps 85-86, and its Dai-vs-Vearn half (Dai's uneasy advantage, Vearn's Kaiser Phoenix + Komma-no-Tsue simultaneous attack) is played in ep 87 AFTER ch 301-302 - a back-jump inside the episode, per Toei's paragraph order against morisan3rd's per-chapter content. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "294, 295, 296, 299 (partial, rearranged - the White Garden half pulled forward), 300 (partial, rearranged - Him's arrival pulled forward)",
+          "start": 294,
+          "end": 296
+        },
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "297, 298, 299 (partial - the White Garden half, split with ep 85), 300, 301 (partial)",
+          "start": 297,
+          "end": 300
+        }
+      ],
+      "after": [
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "304 (bulk), 305, 306",
+          "start": 304,
+          "end": 306
+        },
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "307, 308, 309, 310 (first third - the Phoenix Wing deflection and Popp and Brokeena consumed by their own Medroa)",
+          "start": 307,
+          "end": 310
+        }
+      ],
+      "partners": [
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "297, 298, 299 (partial - the White Garden half, split with ep 85), 300, 301 (partial)",
+          "start": 297,
+          "end": 300,
+          "common": [
+            299,
+            301
+          ]
+        },
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "304 (bulk), 305, 306",
+          "start": 304,
+          "end": 306,
+          "common": [
+            304
+          ]
+        },
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "294, 295, 296, 299 (partial, rearranged - the White Garden half pulled forward), 300 (partial, rearranged - Him's arrival pulled forward)",
+          "start": 294,
+          "end": 296,
+          "common": [
+            299
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 88,
+      "episode_title": "The Dark Clothing",
+      "episode_type": "canon",
+      "sentence": "304 (bulk), 305, 306",
+      "wait": "worded_entry",
+      "why": "304 (bulk)",
+      "writer": "manual",
+      "start": 304,
+      "end": 306,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "304-306",
+          "note": "Faithfulness clause (T28): staging changes and one added beat inside adapted chapters - Mistvearn holds Larhart's face while landing the body blow (the manga simply blows him away), and Larhart, who left before Medroa existed, is given a short beat of not understanding what everyone is hoping for (coco13's ep-88 change list). [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "297, 298, 299 (partial - the White Garden half, split with ep 85), 300, 301 (partial)",
+          "start": 297,
+          "end": 300
+        },
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "301, 302, 299 (remainder, rearranged - the Kaiser-Phoenix/Komma-no-Tsue double attack, played after 302), 303, 304 (partial - the closing Douloura impact; ep 88 owns 304)",
+          "start": 301,
+          "end": 303
+        }
+      ],
+      "after": [
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "307, 308, 309, 310 (first third - the Phoenix Wing deflection and Popp and Brokeena consumed by their own Medroa)",
+          "start": 307,
+          "end": 310
+        },
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "310, 311, 312, 313",
+          "start": 310,
+          "end": 313
+        }
+      ],
+      "partners": [
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "301, 302, 299 (remainder, rearranged - the Kaiser-Phoenix/Komma-no-Tsue double attack, played after 302), 303, 304 (partial - the closing Douloura impact; ep 88 owns 304)",
+          "start": 301,
+          "end": 303,
+          "common": [
+            304
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 89,
+      "episode_title": "The Secret Method of Freezing Time",
+      "episode_type": "canon",
+      "sentence": "307, 308, 309, 310 (first third - the Phoenix Wing deflection and Popp and Brokeena consumed by their own Medroa)",
+      "wait": "worded_entry",
+      "why": "310 (first third - the Phoenix Wing deflection and Popp and Brokeena consumed by their own Medroa)",
+      "writer": "manual",
+      "start": 307,
+      "end": 310,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "307-309",
+          "note": "Faithfulness clause (T28): an added reaction (Brokeena surprised that Him and Larhart are combatants) and cosmetic substitutions inside Brokeena's flashback - Papirus and Sabertiger become Hikuidori and Killer Panther, and Matriv's spells are named (Begirama, Bagicross) where the manga leaves them generic (coco13's ep-89 change list). [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "310",
+          "note": "Ch 310 Senritsu no Jijitsu...!!! straddles eps 89/90: ep 89 takes its first third (the Phoenix Wing deflection, Popp and Brokeena consumed), ep 90 the remainder (Hyunckel's deduction that Mistvearn is Vearn himself, Killvearn's arrival). Not an A47 hold - the tail is the episode's climax and a major plot beat, not a scrap. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "301, 302, 299 (remainder, rearranged - the Kaiser-Phoenix/Komma-no-Tsue double attack, played after 302), 303, 304 (partial - the closing Douloura impact; ep 88 owns 304)",
+          "start": 301,
+          "end": 303
+        },
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "304 (bulk), 305, 306",
+          "start": 304,
+          "end": 306
+        }
+      ],
+      "after": [
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "310, 311, 312, 313",
+          "start": 310,
+          "end": 313
+        },
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "314, 315, 316, 317 (序盤)",
+          "start": 314,
+          "end": 317
+        }
+      ],
+      "partners": [
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "310, 311, 312, 313",
+          "start": 310,
+          "end": 313,
+          "common": [
+            310
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 90,
+      "episode_title": "Mist and Kill",
+      "episode_type": "canon",
+      "sentence": "310, 311, 312, 313",
+      "wait": "shared_chapter",
+      "why": "310, also ep 89",
+      "writer": "manual",
+      "start": 310,
+      "end": 313,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "310-332",
+          "note": "Faithfulness clause (T28, Sean 2026-09-02): all six rows are faithful adaptations — coco13 records only line-level alterations and small studio beats, e.g. ep 90 (Hyunckel's deduction drops the manga's 'same speech and pronunciation as Vearn' reasoning), ep 91 (Him's '話が見えねえ' line cut to an expression), ep 92 (the manga's unattributed 'せっかく回復したのに' line given to Brokeena on screen), ep 93 (Calamity End drawn as an aura blade rather than a bare hand-chop; Him's line changed; the three fighters turn to Dai's voice before charging), ep 94 (Vearn's dropped-stance normal attacks, cut in the manga, are shown; 'pain' → 'fear'), ep 95 (the hexagram redrawn as a hexagon; the countdown changed from 5 to 10 minutes). No anime-original story share — every row stays canon. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "310",
+          "note": "Ch 310 戦慄の事実…!!! is marked '(partial)' on BOTH ep 89's and ep 90's fandom fields — ep 89 takes its opening pages, ep 90 its bulk (coco13 assigns the chapter to ep 90: '戦慄の事実…！から'). START 310 stands under A10. [printed space] [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "304 (bulk), 305, 306",
+          "start": 304,
+          "end": 306
+        },
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "307, 308, 309, 310 (first third - the Phoenix Wing deflection and Popp and Brokeena consumed by their own Medroa)",
+          "start": 307,
+          "end": 310
+        }
+      ],
+      "after": [
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "314, 315, 316, 317 (序盤)",
+          "start": 314,
+          "end": 317
+        },
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "317 (remainder), 318, 319, 320, 321 (序盤)",
+          "start": 317,
+          "end": 320
+        }
+      ],
+      "partners": [
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "307, 308, 309, 310 (first third - the Phoenix Wing deflection and Popp and Brokeena consumed by their own Medroa)",
+          "start": 307,
+          "end": 310,
+          "common": [
+            310
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 91,
+      "episode_title": "Vearn's Truth",
+      "episode_type": "canon",
+      "sentence": "314, 315, 316, 317 (序盤)",
+      "wait": "worded_entry",
+      "why": "317 (序盤)",
+      "writer": "manual",
+      "start": 314,
+      "end": 317,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "310-332",
+          "note": "Faithfulness clause (T28, Sean 2026-09-02): all six rows are faithful adaptations — coco13 records only line-level alterations and small studio beats, e.g. ep 90 (Hyunckel's deduction drops the manga's 'same speech and pronunciation as Vearn' reasoning), ep 91 (Him's '話が見えねえ' line cut to an expression), ep 92 (the manga's unattributed 'せっかく回復したのに' line given to Brokeena on screen), ep 93 (Calamity End drawn as an aura blade rather than a bare hand-chop; Him's line changed; the three fighters turn to Dai's voice before charging), ep 94 (Vearn's dropped-stance normal attacks, cut in the manga, are shown; 'pain' → 'fear'), ep 95 (the hexagram redrawn as a hexagon; the countdown changed from 5 to 10 minutes). No anime-original story share — every row stays canon. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "317",
+          "note": "Ch 317 宿命の終焉 straddles eps 91/92: ep 91 has only its 序盤 (Myst choosing Hyunckel), ep 92 the bulk (the possession, Hyunckel's light-闘気 soul, Myst's end). [printed space] [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "307, 308, 309, 310 (first third - the Phoenix Wing deflection and Popp and Brokeena consumed by their own Medroa)",
+          "start": 307,
+          "end": 310
+        },
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "310, 311, 312, 313",
+          "start": 310,
+          "end": 313
+        }
+      ],
+      "after": [
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "317 (remainder), 318, 319, 320, 321 (序盤)",
+          "start": 317,
+          "end": 320
+        },
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "321 (remainder), 322, 323, 324 (序盤)",
+          "start": 321,
+          "end": 324
+        }
+      ],
+      "partners": [
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "317 (remainder), 318, 319, 320, 321 (序盤)",
+          "start": 317,
+          "end": 320,
+          "common": [
+            317
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 92,
+      "episode_title": "The Attitude of Heaven and Earth Battle",
+      "episode_type": "canon",
+      "sentence": "317 (remainder), 318, 319, 320, 321 (序盤)",
+      "wait": "worded_entry",
+      "why": "317 (remainder)",
+      "writer": "manual",
+      "start": 317,
+      "end": 320,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "310-332",
+          "note": "Faithfulness clause (T28, Sean 2026-09-02): all six rows are faithful adaptations — coco13 records only line-level alterations and small studio beats, e.g. ep 90 (Hyunckel's deduction drops the manga's 'same speech and pronunciation as Vearn' reasoning), ep 91 (Him's '話が見えねえ' line cut to an expression), ep 92 (the manga's unattributed 'せっかく回復したのに' line given to Brokeena on screen), ep 93 (Calamity End drawn as an aura blade rather than a bare hand-chop; Him's line changed; the three fighters turn to Dai's voice before charging), ep 94 (Vearn's dropped-stance normal attacks, cut in the manga, are shown; 'pain' → 'fear'), ep 95 (the hexagram redrawn as a hexagon; the countdown changed from 5 to 10 minutes). No anime-original story share — every row stays canon. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "321",
+          "note": "Ch 321 魔界への誘い straddles eps 92/93: ep 92 closes on Vearn's proposal to Leona, ep 93 opens on her refusal. [printed space] [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "310, 311, 312, 313",
+          "start": 310,
+          "end": 313
+        },
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "314, 315, 316, 317 (序盤)",
+          "start": 314,
+          "end": 317
+        }
+      ],
+      "after": [
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "321 (remainder), 322, 323, 324 (序盤)",
+          "start": 321,
+          "end": 324
+        },
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "324 (remainder), 325, 326, 327",
+          "start": 324,
+          "end": 327
+        }
+      ],
+      "partners": [
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "314, 315, 316, 317 (序盤)",
+          "start": 314,
+          "end": 317,
+          "common": [
+            317
+          ]
+        },
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "321 (remainder), 322, 323, 324 (序盤)",
+          "start": 321,
+          "end": 324,
+          "common": [
+            321
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 93,
+      "episode_title": "The Jewel of the Eye",
+      "episode_type": "canon",
+      "sentence": "321 (remainder), 322, 323, 324 (序盤)",
+      "wait": "worded_entry",
+      "why": "321 (remainder)",
+      "writer": "manual",
+      "start": 321,
+      "end": 324,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "310-332",
+          "note": "Faithfulness clause (T28, Sean 2026-09-02): all six rows are faithful adaptations — coco13 records only line-level alterations and small studio beats, e.g. ep 90 (Hyunckel's deduction drops the manga's 'same speech and pronunciation as Vearn' reasoning), ep 91 (Him's '話が見えねえ' line cut to an expression), ep 92 (the manga's unattributed 'せっかく回復したのに' line given to Brokeena on screen), ep 93 (Calamity End drawn as an aura blade rather than a bare hand-chop; Him's line changed; the three fighters turn to Dai's voice before charging), ep 94 (Vearn's dropped-stance normal attacks, cut in the manga, are shown; 'pain' → 'fear'), ep 95 (the hexagram redrawn as a hexagon; the countdown changed from 5 to 10 minutes). No anime-original story share — every row stays canon. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "324",
+          "note": "Ch 324 天地魔闘の死角…!!? straddles eps 93/94 (coco13 marks 'の序盤まで' on 93 and 'の序盤から' on 94). [printed space] [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "314, 315, 316, 317 (序盤)",
+          "start": 314,
+          "end": 317
+        },
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "317 (remainder), 318, 319, 320, 321 (序盤)",
+          "start": 317,
+          "end": 320
+        }
+      ],
+      "after": [
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "324 (remainder), 325, 326, 327",
+          "start": 324,
+          "end": 327
+        },
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "328, 329, 330, 331, 332 (序盤)",
+          "start": 328,
+          "end": 332
+        }
+      ],
+      "partners": [
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "317 (remainder), 318, 319, 320, 321 (序盤)",
+          "start": 317,
+          "end": 320,
+          "common": [
+            321
+          ]
+        },
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "324 (remainder), 325, 326, 327",
+          "start": 324,
+          "end": 327,
+          "common": [
+            324
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 94,
+      "episode_title": "Running on Bonds",
+      "episode_type": "canon",
+      "sentence": "324 (remainder), 325, 326, 327",
+      "wait": "worded_entry",
+      "why": "324 (remainder)",
+      "writer": "manual",
+      "start": 324,
+      "end": 327,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "310-332",
+          "note": "Faithfulness clause (T28, Sean 2026-09-02): all six rows are faithful adaptations — coco13 records only line-level alterations and small studio beats, e.g. ep 90 (Hyunckel's deduction drops the manga's 'same speech and pronunciation as Vearn' reasoning), ep 91 (Him's '話が見えねえ' line cut to an expression), ep 92 (the manga's unattributed 'せっかく回復したのに' line given to Brokeena on screen), ep 93 (Calamity End drawn as an aura blade rather than a bare hand-chop; Him's line changed; the three fighters turn to Dai's voice before charging), ep 94 (Vearn's dropped-stance normal attacks, cut in the manga, are shown; 'pain' → 'fear'), ep 95 (the hexagram redrawn as a hexagon; the countdown changed from 5 to 10 minutes). No anime-original story share — every row stays canon. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "324",
+          "note": "Ch 324 天地魔闘の死角…!!? straddles eps 93/94 (coco13 marks 'の序盤まで' on 93 and 'の序盤から' on 94). [printed space] [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "317 (remainder), 318, 319, 320, 321 (序盤)",
+          "start": 317,
+          "end": 320
+        },
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "321 (remainder), 322, 323, 324 (序盤)",
+          "start": 321,
+          "end": 324
+        }
+      ],
+      "after": [
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "328, 329, 330, 331, 332 (序盤)",
+          "start": 328,
+          "end": 332
+        },
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "332 (bulk; ep 95 took its opening), 333, 334, 335 (closing sliver — ep 97 starts on it)",
+          "start": 332,
+          "end": 334
+        }
+      ],
+      "partners": [
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "321 (remainder), 322, 323, 324 (序盤)",
+          "start": 321,
+          "end": 324,
+          "common": [
+            324
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 95,
+      "episode_title": "The Biggest and Last Reversal",
+      "episode_type": "canon",
+      "sentence": "328, 329, 330, 331, 332 (序盤)",
+      "wait": "worded_entry",
+      "why": "332 (序盤)",
+      "writer": "manual",
+      "start": 328,
+      "end": 332,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "310-332",
+          "note": "Faithfulness clause (T28, Sean 2026-09-02): all six rows are faithful adaptations — coco13 records only line-level alterations and small studio beats, e.g. ep 90 (Hyunckel's deduction drops the manga's 'same speech and pronunciation as Vearn' reasoning), ep 91 (Him's '話が見えねえ' line cut to an expression), ep 92 (the manga's unattributed 'せっかく回復したのに' line given to Brokeena on screen), ep 93 (Calamity End drawn as an aura blade rather than a bare hand-chop; Him's line changed; the three fighters turn to Dai's voice before charging), ep 94 (Vearn's dropped-stance normal attacks, cut in the manga, are shown; 'pain' → 'fear'), ep 95 (the hexagram redrawn as a hexagon; the countdown changed from 5 to 10 minutes). No anime-original story share — every row stays canon. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "332",
+          "note": "Ch 332 響く闇からの声 straddles eps 95/96: ep 95 has only its 序盤, ep 96 (another sub-block's row) carries the rest. [printed space] [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "321 (remainder), 322, 323, 324 (序盤)",
+          "start": 321,
+          "end": 324
+        },
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "324 (remainder), 325, 326, 327",
+          "start": 324,
+          "end": 327
+        }
+      ],
+      "after": [
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "332 (bulk; ep 95 took its opening), 333, 334, 335 (closing sliver — ep 97 starts on it)",
+          "start": 332,
+          "end": 334
+        },
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "335, 336, 337, 338 (opening)",
+          "start": 335,
+          "end": 338
+        }
+      ],
+      "partners": [
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "332 (bulk; ep 95 took its opening), 333, 334, 335 (closing sliver — ep 97 starts on it)",
+          "start": 332,
+          "end": 334,
+          "common": [
+            332
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 96,
+      "episode_title": "Like a Flash",
+      "episode_type": "canon",
+      "sentence": "332 (bulk; ep 95 took its opening), 333, 334, 335 (closing sliver — ep 97 starts on it)",
+      "wait": "worded_entry",
+      "why": "332 (bulk; ep 95 took its opening)",
+      "writer": "manual",
+      "start": 332,
+      "end": 334,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "332-334",
+          "note": "Faithfulness clause (T28): studio-made beats inside adapted chapters — an added flashback of Verzer defeated by Baran and sealed by the celestial spirits; an added scene of Ron Berk telling Flora the black cores can be frozen with Hyado; Barn's explicit 'under five minutes' softened to an abstract phrase; the Rura-lament reassigned from Eimi to Badack. coco13: 'ほぼ原作通り進みました'. Canon stands. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "332",
+          "note": "Two tie chapters on this row. Printed 332 響く闇からの声 straddles eps 95/96 — ep 95 stops in its opening pages (coco13 marks both sides 序盤; the fandom marks '332 (partial)' on both), ep 96 carries the bulk, so ep 96's START is inside 332. Printed 335 瞳の中の奇蹟 is an A47 TAIL: the fandom credits ep 96 with a closing sliver of it, coco13 does not see it at all, and ep 97 STARTS on 335 and owns the chapter — so ep 96's END stays 334 and the sliver is recorded here. [PRINTED space, N35] [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "335 (the Gomez-at-Romos / Nova-to-Ozam scenes, pulled forward)",
+          "note": "Inside adapted chapter 334: the manga plays Gomez's rally at Romos castle and Nova heading for Ozam AFTER Dai stands up; the anime plays them BEFORE (coco13's ep-96 変更点 list). A reorder within the chapter, not a coverage change. [PRINTED space] [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "324 (remainder), 325, 326, 327",
+          "start": 324,
+          "end": 327
+        },
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "328, 329, 330, 331, 332 (序盤)",
+          "start": 328,
+          "end": 332
+        }
+      ],
+      "after": [
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "335, 336, 337, 338 (opening)",
+          "start": 335,
+          "end": 338
+        },
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "338 (bulk), 339, 340, 341, 342 (opening)",
+          "start": 338,
+          "end": 342
+        }
+      ],
+      "partners": [
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "328, 329, 330, 331, 332 (序盤)",
+          "start": 328,
+          "end": 332,
+          "common": [
+            332
+          ]
+        },
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "335, 336, 337, 338 (opening)",
+          "start": 335,
+          "end": 338,
+          "common": [
+            335
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 97,
+      "episode_title": "The Tear of God",
+      "episode_type": "canon",
+      "sentence": "335, 336, 337, 338 (opening)",
+      "wait": "worded_entry",
+      "why": "338 (opening)",
+      "writer": "manual",
+      "start": 335,
+      "end": 338,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "335-338",
+          "note": "Faithfulness clause: cuts and small studio changes only — Chiu's miracle in the flashback montage replaced by Popp's revival from the Baran fight, Marin's destination renamed (ベルナの森 → パプニカ西部), Delmurin Island's monsters added to the hearts-as-one sequence, a fanservice panel cut. coco13: 'ほぼ原作通り進みました'. Canon stands. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "338",
+          "note": "A47 tail: ep 97 plays only the opening of printed 338 心をひとつに...!!; ep 98 STARTS on 338 and carries its bulk. The unquantified '序盤' advances ep 97's END to 338 with this partial (wave-14 convention). [PRINTED space] [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "328, 329, 330, 331, 332 (序盤)",
+          "start": 328,
+          "end": 332
+        },
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "332 (bulk; ep 95 took its opening), 333, 334, 335 (closing sliver — ep 97 starts on it)",
+          "start": 332,
+          "end": 334
+        }
+      ],
+      "after": [
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "338 (bulk), 339, 340, 341, 342 (opening)",
+          "start": 338,
+          "end": 342
+        },
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "342 (bulk), 343, 344, 345 (opening)",
+          "start": 342,
+          "end": 345
+        }
+      ],
+      "partners": [
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "332 (bulk; ep 95 took its opening), 333, 334, 335 (closing sliver — ep 97 starts on it)",
+          "start": 332,
+          "end": 334,
+          "common": [
+            335
+          ]
+        },
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "338 (bulk), 339, 340, 341, 342 (opening)",
+          "start": 338,
+          "end": 342,
+          "common": [
+            338
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 98,
+      "episode_title": "Dai's Decision",
+      "episode_type": "canon",
+      "sentence": "338 (bulk), 339, 340, 341, 342 (opening)",
+      "wait": "worded_entry",
+      "why": "338 (bulk)",
+      "writer": "manual",
+      "start": 338,
+      "end": 342,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "338-341",
+          "note": "Faithfulness clause: a run of line-level cuts inside adapted chapters (Matoriv's joke to Mazottsu, the Gome-memory montage for Leona/Popp/Maam, Leona asking Popp their odds, Dai's crest-resonance and Goroa flashbacks before opening the twin crests, two fanservice beats), offset by an expanded battle. coco13: 'ところどころカットが目立ちましたが、その分バトルは原作以上に'. Canon stands. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "342",
+          "note": "A47 tail: ep 98 plays only the opening of printed 342 咆哮!!!; ep 99 STARTS on 342. Both per-episode sources mark the same straddle point. [PRINTED space] [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "332 (bulk; ep 95 took its opening), 333, 334, 335 (closing sliver — ep 97 starts on it)",
+          "start": 332,
+          "end": 334
+        },
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "335, 336, 337, 338 (opening)",
+          "start": 335,
+          "end": 338
+        }
+      ],
+      "after": [
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "342 (bulk), 343, 344, 345 (opening)",
+          "start": 342,
+          "end": 345
+        },
+        {
+          "episode": 100,
+          "episode_type": "canon",
+          "sentence": "345 (bulk), 346, 347, 348",
+          "start": 345,
+          "end": 348
+        }
+      ],
+      "partners": [
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "335, 336, 337, 338 (opening)",
+          "start": 335,
+          "end": 338,
+          "common": [
+            338
+          ]
+        },
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "342 (bulk), 343, 344, 345 (opening)",
+          "start": 342,
+          "end": 345,
+          "common": [
+            342
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 99,
+      "episode_title": "Victory with These Arms",
+      "episode_type": "canon",
+      "sentence": "342 (bulk), 343, 344, 345 (opening)",
+      "wait": "worded_entry",
+      "why": "342 (bulk)",
+      "writer": "manual",
+      "start": 342,
+      "end": 345,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "342-345",
+          "note": "Faithfulness clause: added beats (Merle losing her link to Popp as the palace falls; an added Barn line crediting Hadlar; a shoulder-laser attack style invented for the 鬼眼王) and a few cut lines. Canon stands. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "345",
+          "note": "A47 tail: ep 99 plays only the opening of printed 345 この腕で勝利を; the finale carries the rest. [PRINTED space] [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "335, 336, 337, 338 (opening)",
+          "start": 335,
+          "end": 338
+        },
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "338 (bulk), 339, 340, 341, 342 (opening)",
+          "start": 338,
+          "end": 342
+        }
+      ],
+      "after": [
+        {
+          "episode": 100,
+          "episode_type": "canon",
+          "sentence": "345 (bulk), 346, 347, 348",
+          "start": 345,
+          "end": 348
+        }
+      ],
+      "partners": [
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "338 (bulk), 339, 340, 341, 342 (opening)",
+          "start": 338,
+          "end": 342,
+          "common": [
+            342
+          ]
+        },
+        {
+          "episode": 100,
+          "episode_type": "canon",
+          "sentence": "345 (bulk), 346, 347, 348",
+          "start": 345,
+          "end": 348,
+          "common": [
+            345
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 100,
+      "episode_title": "Farewell! The Beloved Earth",
+      "episode_type": "canon",
+      "sentence": "345 (bulk), 346, 347, 348",
+      "wait": "worded_entry",
+      "why": "345 (bulk)",
+      "writer": "manual",
+      "start": 345,
+      "end": 348,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "348",
+          "note": "Faithfulness clause on the finale: the manga's post-escape narration about Killvearn is replaced by a ~5-second montage staging exactly what that narration described (Avan's Gold Feather, Dai and Popp lifting the doll skyward, Maam's punch); Leona left alone in shock on the cliff is a studio addition; more of the cast is gathered at the cape where Dai's sword stands; the end roll adds the Beast King squad. Small studio beats inside a full adaptation of the source's last chapter — canon stands (T28). [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "338 (bulk), 339, 340, 341, 342 (opening)",
+          "start": 338,
+          "end": 342
+        },
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "342 (bulk), 343, 344, 345 (opening)",
+          "start": 342,
+          "end": 345
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "342 (bulk), 343, 344, 345 (opening)",
+          "start": 342,
+          "end": 345,
+          "common": [
+            345
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

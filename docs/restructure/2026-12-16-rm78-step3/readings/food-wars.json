@@ -1,0 +1,973 @@
+{
+ "series_id": "food-wars",
+ "lists": [
+  {
+   "episode": 3,
+   "sentence": "4-5, 9 (fragment), 17 (fragment)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 4,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "4-5"
+    },
+    {
+     "chapter": 5,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "4-5"
+    },
+    {
+     "chapter": 9,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "fragment",
+     "read_from": "9 (fragment)"
+    },
+    {
+     "chapter": 17,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "fragment",
+     "read_from": "17 (fragment)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "9 and 17 lie outside START 4 to END 5; the stored graft note says they are pulled far forward, so moved_scene."
+  },
+  {
+   "episode": 15,
+   "sentence": "34, 40-41",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 34,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "34"
+    },
+    {
+     "chapter": 40,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "40-41"
+    },
+    {
+     "chapter": 41,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "40-41"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Jump 34 to 40 inside START 34 - END 41. Ep 16 has 41 (tail) and ep 19 has 40 (fragment): scraps elsewhere, 40 and 41 stay whole."
+  },
+  {
+   "episode": 16,
+   "sentence": "41 (tail), 42-44, 102 (fragment)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 41,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail",
+     "read_from": "41 (tail)"
+    },
+    {
+     "chapter": 42,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "42-44"
+    },
+    {
+     "chapter": 43,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "42-44"
+    },
+    {
+     "chapter": 44,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "42-44"
+    },
+    {
+     "chapter": 102,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "fragment",
+     "read_from": "102 (fragment)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "41 (tail) is the end of ep 15's chapter, outside START 42; ep 15 has 41 bare. 102 is the graft in the stored note."
+  },
+  {
+   "episode": 19,
+   "sentence": "40 (fragment), 44 (tail), 45-46, 50 (fragment)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 40,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "fragment",
+     "read_from": "40 (fragment)"
+    },
+    {
+     "chapter": 44,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail",
+     "read_from": "44 (tail)"
+    },
+    {
+     "chapter": 45,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "45-46"
+    },
+    {
+     "chapter": 46,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "45-46"
+    },
+    {
+     "chapter": 50,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "fragment",
+     "read_from": "50 (fragment)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "40, 44 (tail) and 50 sit outside START 45 - END 46; the stored note says the 44-58 presentations are interleaved. 40 and 50 fragments read as moved_scene for lying outside; 44 is a tail (few_pages by its word)."
+  },
+  {
+   "episode": 20,
+   "sentence": "46-48, 49-50 (fragments), 54 (fragment), 56 (fragment)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 46,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "46-48"
+    },
+    {
+     "chapter": 47,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "46-48"
+    },
+    {
+     "chapter": 48,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "46-48"
+    },
+    {
+     "chapter": 49,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "49-50 (fragments)"
+    },
+    {
+     "chapter": 50,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "49-50 (fragments)"
+    },
+    {
+     "chapter": 54,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "54 (fragment)"
+    },
+    {
+     "chapter": 56,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "56 (fragment)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "49-50 sit just after stored END 48 (the episode's own edge, partial); 54 and 56 are away from the 46-50 run, so moved scenes (note: 44-58 interleaved). Ep 19 has 46 and 50 (fragment), ep 21 has 49-50 bare, ep 22 has 56 and 48 (fragment): overlaps named, nothing changed."
+  },
+  {
+   "episode": 21,
+   "sentence": "49-52, 55 (fragment), 57 (fragment)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 49,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "49-52"
+    },
+    {
+     "chapter": 50,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "49-52"
+    },
+    {
+     "chapter": 51,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "49-52"
+    },
+    {
+     "chapter": 52,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "49-52"
+    },
+    {
+     "chapter": 55,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "fragment",
+     "read_from": "55 (fragment)"
+    },
+    {
+     "chapter": 57,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "fragment",
+     "read_from": "57 (fragment)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "55 and 57 lie outside START 49 - END 52; interleaved per the stored note."
+  },
+  {
+   "episode": 22,
+   "sentence": "48 (fragment), 53, 55-57",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 48,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "fragment",
+     "read_from": "48 (fragment)"
+    },
+    {
+     "chapter": 53,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "53"
+    },
+    {
+     "chapter": 55,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "55-57"
+    },
+    {
+     "chapter": 56,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "55-57"
+    },
+    {
+     "chapter": 57,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "55-57"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "48 lies outside START 53 - END 57. Ep 21 takes 55 and 57 as fragments (scraps elsewhere), so they stay whole here. Jump 53 to 55."
+  },
+  {
+   "episode": 23,
+   "sentence": "53 (fragment), 54, 55 (fragment), 58",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 53,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "53 (fragment)"
+    },
+    {
+     "chapter": 54,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "54"
+    },
+    {
+     "chapter": 55,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "55 (fragment)"
+    },
+    {
+     "chapter": 58,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "58"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "53 just before stored START 54, so partial. Jump 54, 55 to 58 inside the range (56-57 not written). Ep 20 takes a fragment of 54; ep 22 has 53 and 55-57; ep 21 a fragment of 55: overlaps only."
+  },
+  {
+   "episode": 46,
+   "sentence": "149 (final reveal scene skipped), 152-155",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 149,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "final reveal scene skipped",
+     "read_from": "149 (final reveal scene skipped)"
+    },
+    {
+     "chapter": 152,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "152-155"
+    },
+    {
+     "chapter": 153,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "152-155"
+    },
+    {
+     "chapter": 154,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "152-155"
+    },
+    {
+     "chapter": 155,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "152-155"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 49 backfills 149-151 (the skipped material)."
+  },
+  {
+   "episode": 49,
+   "sentence": "164-166, then 149-151 backfilled",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 164,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "164-166"
+    },
+    {
+     "chapter": 165,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "164-166"
+    },
+    {
+     "chapter": 166,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "164-166"
+    },
+    {
+     "chapter": 149,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "backfilled",
+     "read_from": "then 149-151 backfilled"
+    },
+    {
+     "chapter": 150,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "backfilled",
+     "read_from": "then 149-151 backfilled"
+    },
+    {
+     "chapter": 151,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "backfilled",
+     "read_from": "then 149-151 backfilled"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "149-151 are outside START 164 - END 166 and the words say backfilled; ep 46 skipped the final reveal scene of 149, which is what is backfilled. Whether all of 149 is shown is unstated."
+  },
+  {
+   "episode": 56,
+   "sentence": "193-194, 200-201",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 193,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "193-194"
+    },
+    {
+     "chapter": 194,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "193-194"
+    },
+    {
+     "chapter": 200,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "200-201"
+    },
+    {
+     "chapter": 201,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "200-201"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Jump 194 to 200 inside START 193 - END 201. Ep 57 has 201 (tail): a scrap elsewhere, 201 stays whole."
+  },
+  {
+   "episode": 57,
+   "sentence": "201 (tail), 202-205",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 201,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail",
+     "read_from": "201 (tail)"
+    },
+    {
+     "chapter": 202,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "202-205"
+    },
+    {
+     "chapter": 203,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "202-205"
+    },
+    {
+     "chapter": 204,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "202-205"
+    },
+    {
+     "chapter": 205,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "202-205"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "201 (tail) is outside START 202. Ep 58 has 205 (tail), a scrap elsewhere, so 205 stays whole."
+  },
+  {
+   "episode": 58,
+   "sentence": "195-199, 205 (tail)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 195,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "195-199"
+    },
+    {
+     "chapter": 196,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "195-199"
+    },
+    {
+     "chapter": 197,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "195-199"
+    },
+    {
+     "chapter": 198,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "195-199"
+    },
+    {
+     "chapter": 199,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "195-199"
+    },
+    {
+     "chapter": 205,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail",
+     "read_from": "205 (tail)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "205 (tail) lies outside START 195 - END 199; ep 57 has 205 whole."
+  },
+  {
+   "episode": 60,
+   "sentence": "210-211 (211 partial), 215-216",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 210,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "210-211 (211 partial)"
+    },
+    {
+     "chapter": 211,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "211 partial",
+     "read_from": "210-211 (211 partial)"
+    },
+    {
+     "chapter": 215,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "215-216"
+    },
+    {
+     "chapter": 216,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "215-216"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Jump 211 to 215 inside START 210 - END 216; the stored note says ep 61 resumes 211."
+  }
+ ]
+}

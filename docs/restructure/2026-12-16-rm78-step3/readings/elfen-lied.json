@@ -1,0 +1,111 @@
+{
+ "series_id": "elfen-lied",
+ "lists": [
+  {
+   "episode": 13,
+   "sentence": "64, 67, 69, 71 (loose, non-contiguous beats of the Mariko confrontation) + grafts: 72, 84, 98, 99",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 64,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose, non-contiguous beats of the Mariko confrontation",
+     "read_from": "64"
+    },
+    {
+     "chapter": 67,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose, non-contiguous beats",
+     "read_from": "67"
+    },
+    {
+     "chapter": 69,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose, non-contiguous beats",
+     "read_from": "69"
+    },
+    {
+     "chapter": 71,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose, non-contiguous beats",
+     "read_from": "71 (loose, non-contiguous beats of the Mariko confrontation)"
+    },
+    {
+     "chapter": 72,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "graft",
+     "read_from": "grafts: 72, 84, 98, 99"
+    },
+    {
+     "chapter": 84,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "graft",
+     "read_from": "grafts: 72, 84, 98, 99"
+    },
+    {
+     "chapter": 98,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "graft",
+     "read_from": "grafts: 72, 84, 98, 99"
+    },
+    {
+     "chapter": 99,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "graft",
+     "read_from": "grafts: 72, 84, 98, 99"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "The parenthetical calls 64-71 beats, so parts; \"loose\" is a hedge and sizes nothing."
+  }
+ ]
+}

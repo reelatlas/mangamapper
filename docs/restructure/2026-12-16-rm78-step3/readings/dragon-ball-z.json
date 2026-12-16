@@ -1,0 +1,205 @@
+{
+  "series_id": "dragon-ball-z",
+  "lists": [
+    {
+      "episode": 17,
+      "sentence": "210 (p.1-4)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 210,
+          "extent": "partially_adapted",
+          "pages_from": 1,
+          "pages_to": 4,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "210 (p.1-4)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Eps 18 and 19 also list 210."
+    },
+    {
+      "episode": 18,
+      "sentence": "210",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 210,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "210"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Ep 17 takes only p.1-4 of 210, a scrap, so bare 210 stays whole; ep 19 also lists 210."
+    },
+    {
+      "episode": 19,
+      "sentence": "210-211",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 210,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "210-211"
+        },
+        {
+          "chapter": 211,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "210-211"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Eps 17 (p.1-4) and 18 also list 210."
+    },
+    {
+      "episode": 43,
+      "sentence": "246 (p.10-14)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 246,
+          "extent": "partially_adapted",
+          "pages_from": 10,
+          "pages_to": 14,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "246 (p.10-14)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": null
+    },
+    {
+      "episode": 100,
+      "sentence": "323 (p.1-11, altered form)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 323,
+          "extent": "partially_adapted",
+          "pages_from": 1,
+          "pages_to": 11,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "altered form",
+          "read_from": "323 (p.1-11, altered form)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Ep 101 also lists 323."
+    },
+    {
+      "episode": 101,
+      "sentence": "323-324",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 323,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "323-324"
+        },
+        {
+          "chapter": 324,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "323-324"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Ep 100's words: '323 (p.1-11, altered form)', pages that are not a scrap, so 323 is split here; pages left null."
+    },
+    {
+      "episode": 107,
+      "sentence": "329",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 329,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "329"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Ep 118 takes only p.11-14 of 329, a scrap, so bare 329 stays whole."
+    },
+    {
+      "episode": 118,
+      "sentence": "329 (p.11-14)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 329,
+          "extent": "partially_adapted",
+          "pages_from": 11,
+          "pages_to": 14,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "329 (p.11-14)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Ep 107 also lists 329."
+    }
+  ]
+}

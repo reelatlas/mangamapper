@@ -1,0 +1,63 @@
+{
+ "series_id": "platinum-end",
+ "lists": [
+  {
+   "episode": 17,
+   "sentence": "31 (pp.33-39), 32, 33, 34 (pp.2-9)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 31,
+     "extent": "partially_adapted",
+     "pages_from": 33,
+     "pages_to": 39,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "31 (pp.33-39)"
+    },
+    {
+     "chapter": 32,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "32"
+    },
+    {
+     "chapter": 33,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "33"
+    },
+    {
+     "chapter": 34,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 9,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "34 (pp.2-9)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "34 pp.2-9 lies just after stored END 33."
+  }
+ ]
+}

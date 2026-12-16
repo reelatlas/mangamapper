@@ -1,0 +1,59 @@
+{
+  "series_id": "tokyo-revengers",
+  "title": "Tokyo Revengers",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 6,
+      "episode_title": "Regret",
+      "episode_type": "canon",
+      "sentence": "Extra: Zero, 13-14",
+      "wait": "uncountable_entry",
+      "why": "Extra: Zero (no chapter span)",
+      "writer": "manual",
+      "start": 13,
+      "end": 14,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "Extra: Zero + ch 13-14",
+          "note": "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): opens with bonus chapter 'Extra: Zero' (Draken backstory) outside the main numbering"
+        }
+      ],
+      "before": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "6-8",
+          "start": 6,
+          "end": 8
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 12
+        }
+      ],
+      "after": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "15-17",
+          "start": 15,
+          "end": 17
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "18-21",
+          "start": 18,
+          "end": 21
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

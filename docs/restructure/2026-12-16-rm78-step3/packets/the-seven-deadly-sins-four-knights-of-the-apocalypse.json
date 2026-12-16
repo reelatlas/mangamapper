@@ -1,0 +1,1258 @@
+{
+  "series_id": "the-seven-deadly-sins-four-knights-of-the-apocalypse",
+  "title": "The Seven Deadly Sins: Four Knights of the Apocalypse",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "The Boy Sets Out on Adventure",
+      "episode_type": "canon",
+      "sentence": "1, 2 (p.2-9)",
+      "wait": "worded_entry",
+      "why": "2 (p.2-9)",
+      "writer": "manual",
+      "start": 1,
+      "end": 2,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "2 (p.2-9)",
+          "note": "Ch 2 is split across two rows: p.2-9 here (the descent from God's Finger and the meeting with the fox), p.10-40 in ep 2. Named per A10/A47 so the boundary is visible; the split does not move the END (8 pages, above the scrap bar). [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [],
+      "after": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (p.10-40), 3, 4 (p.2-3)",
+          "start": 2,
+          "end": 3
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "4 (p.4-20), 5, 6, 7",
+          "start": 4,
+          "end": 7
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (p.10-40), 3, 4 (p.2-3)",
+          "start": 2,
+          "end": 3,
+          "common": [
+            2
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 2,
+      "episode_title": "Unknown Power",
+      "episode_type": "canon",
+      "sentence": "2 (p.10-40), 3, 4 (p.2-3)",
+      "wait": "worded_entry",
+      "why": "2 (p.10-40)",
+      "writer": "manual",
+      "start": 2,
+      "end": 3,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "2-3",
+          "note": "Faithfulness-clause alterations only (T28 as amended 2026-09-02): a flashback of Varghese's death added when Percival is asked about Ironside, Percival's back scar shown, an added beat of Elva struggling to fit the helmet on him, and the manga's Elva groping gag cut/censored. Small studio beats inside adapted chapters — the row stays canon, nothing weighs toward mixed. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "2 (p.10-40), 4 (p.2-3)",
+          "note": "Both ends of the episode are page splits: the leading partial is ch 2 p.10-40 (p.2-9 played in ep 1) and the trailing scrap is ch 4 p.2-3, which under A47 belongs to ep 3 (it starts on ch 4 p.4) — hence END 3, not 4. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1, 2 (p.2-9)",
+          "start": 1,
+          "end": 2
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "4 (p.4-20), 5, 6, 7",
+          "start": 4,
+          "end": 7
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "8, 9, 10",
+          "start": 8,
+          "end": 10
+        }
+      ],
+      "partners": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1, 2 (p.2-9)",
+          "start": 1,
+          "end": 2,
+          "common": [
+            2
+          ]
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "4 (p.4-20), 5, 6, 7",
+          "start": 4,
+          "end": 7,
+          "common": [
+            4
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 3,
+      "episode_title": "The Four Knights of the Apocalypse",
+      "episode_type": "canon",
+      "sentence": "4 (p.4-20), 5, 6, 7",
+      "wait": "worded_entry",
+      "why": "4 (p.4-20)",
+      "writer": "manual",
+      "start": 4,
+      "end": 7,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "4-7",
+          "note": "Faithfulness-clause alterations: Pellegarde's post-escape search scene omitted, one Camelot knight design swapped, a red crystal added to the conference room, the hooded figure's four prophecy lines illustrated with added imagery. Elaborations and cuts within adapted chapters — canon. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "4 (p.4-20)",
+          "note": "Leading partial: ch 4 p.2-3 played at the end of ep 2, so this row opens on p.4. 17 of 20 pages — the START is 4 under A10. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1, 2 (p.2-9)",
+          "start": 1,
+          "end": 2
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (p.10-40), 3, 4 (p.2-3)",
+          "start": 2,
+          "end": 3
+        }
+      ],
+      "after": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "8, 9, 10",
+          "start": 8,
+          "end": 10
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "11, 12, 13",
+          "start": 11,
+          "end": 13
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (p.10-40), 3, 4 (p.2-3)",
+          "start": 2,
+          "end": 3,
+          "common": [
+            4
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 6,
+      "episode_title": "Sistana Shaken",
+      "episode_type": "canon",
+      "sentence": "14, 15, 16, 17 (p.2-7)",
+      "wait": "worded_entry",
+      "why": "17 (p.2-7)",
+      "writer": "manual",
+      "start": 14,
+      "end": 17,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "14-17",
+          "note": "Faithfulness-clause alterations, including one within-chapter reorder: the 'what do we do next' talk moved to before the meal (after it in the manga), the fish gags cut, Percival made to want the confrontation on sighting Ironside at the townspeople's gathering, and an added beat of Duke Calden trying to strike Ironside before his familiar stops him. Order and detail changes inside adapted chapters — canon, not rearranged at chapter level. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "17 (p.2-7)",
+          "note": "Trailing partial: ch 17 is split with ep 7 (p.2-7 here, p.7-20 there). 6 pages, above A47's scrap bar and carrying the episode's cliffhanger, so the END advances to 17. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "8, 9, 10",
+          "start": 8,
+          "end": 10
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "11, 12, 13",
+          "start": 11,
+          "end": 13
+        }
+      ],
+      "after": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "17 (p.7-20), 18, 19, 20, 21 (p.1-2)",
+          "start": 17,
+          "end": 20
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "20 (p.20), 21 (p.3-20), 22, 23",
+          "start": 21,
+          "end": 23
+        }
+      ],
+      "partners": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "17 (p.7-20), 18, 19, 20, 21 (p.1-2)",
+          "start": 17,
+          "end": 20,
+          "common": [
+            17
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 7,
+      "episode_title": "The Name of the Magic",
+      "episode_type": "canon",
+      "sentence": "17 (p.7-20), 18, 19, 20, 21 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "17 (p.7-20)",
+      "writer": "manual",
+      "start": 17,
+      "end": 20,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "17-20",
+          "note": "Two small studio-made beats inside adapted chapters: during the Chaos monsters' attack an unnamed watcher (Lancelot) is shown on a rooftop, and a vision of Varghese is inserted before Percival names his Power. Faithfulness clause (T28): noted, never weighed toward mixed — the row is canon. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "17 (p.7-20), 21 (p.1-2)",
+          "note": "Both ends are page splits: ch 17 is shared with ep 6 (p.2-7 there, p.7-20 here) and ch 21 is shared with ep 8 (p.1-2 here, p.3-20 there). The ch 21 tail is A47-held — 2 pages of the chapter ep 8 STARTS on, so it does not advance the END past 20. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "11, 12, 13",
+          "start": 11,
+          "end": 13
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "14, 15, 16, 17 (p.2-7)",
+          "start": 14,
+          "end": 17
+        }
+      ],
+      "after": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "20 (p.20), 21 (p.3-20), 22, 23",
+          "start": 21,
+          "end": 23
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "24, 25 (p.1-16, p.20), 26",
+          "start": 24,
+          "end": 26
+        }
+      ],
+      "partners": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "14, 15, 16, 17 (p.2-7)",
+          "start": 14,
+          "end": 17,
+          "common": [
+            17
+          ]
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "20 (p.20), 21 (p.3-20), 22, 23",
+          "start": 21,
+          "end": 23,
+          "common": [
+            20,
+            21
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 8,
+      "episode_title": "Young Heroes",
+      "episode_type": "canon",
+      "sentence": "20 (p.20), 21 (p.3-20), 22, 23",
+      "wait": "worded_entry",
+      "why": "20 (p.20)",
+      "writer": "manual",
+      "start": 21,
+      "end": 23,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "22",
+          "note": "The anime shows on screen WHO destroyed the Chaos monsters (Lancelot), a reveal the manga withholds at this point. An alteration inside an adapted chapter — canon under the faithfulness clause. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "20 (p.20), 21 (p.3-20)",
+          "note": "A single leading page of ch 20 (p.20) opens the episode — an A10 sliver, so the START is 21, not 20; ch 21 is shared with ep 7 (p.1-2 there). programming-cafe assigns ch 20 wholly to ep 7 and ch 21 wholly to ep 8, which is the same boundary read at chapter granularity. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "14, 15, 16, 17 (p.2-7)",
+          "start": 14,
+          "end": 17
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "17 (p.7-20), 18, 19, 20, 21 (p.1-2)",
+          "start": 17,
+          "end": 20
+        }
+      ],
+      "after": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "24, 25 (p.1-16, p.20), 26",
+          "start": 24,
+          "end": 26
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "27, 28, 29",
+          "start": 27,
+          "end": 29
+        }
+      ],
+      "partners": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "17 (p.7-20), 18, 19, 20, 21 (p.1-2)",
+          "start": 17,
+          "end": 20,
+          "common": [
+            20,
+            21
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 9,
+      "episode_title": "Master and Pupil",
+      "episode_type": "canon",
+      "sentence": "24, 25 (p.1-16, p.20), 26",
+      "wait": "worded_entry",
+      "why": "25 (p.1-16, p.20)",
+      "writer": "manual",
+      "start": 24,
+      "end": 26,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "25 (p.17-19)",
+          "note": "The run's only intra-chapter omission: ep 9 animates ch 25 p.1-16 and p.20 and drops p.17-19 — the gouren tournament match Anghalhad bets on (the wiki's own differences list: 'In the anime, the Gouren match where Anghalhad bets on is not shown'; the Cant location page places the gouren tournament in this stretch). MEDIUM: only nanatsu-no-taizai.fandom carries page-level data for this series, so the three-page range rests on one wiki (two separate fields of it); programming-cafe has no page column and can neither confirm nor deny. It moves no position — ep 9's END is 26 either way. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "divergence",
+          "chapters": "24-26",
+          "note": "Studio additions and reorders inside adapted chapters: an added Anghalhad scene about her Power, an ADDED Donny/Edlin training flashback under Howzer (which is why the episode borrows ch 27's title 師と弟子 while its content stops at ch 26), Taizoo's face shown rather than obscured, a minion rather than Taizoo informing Edlin, and the Dragon Handle beat restaged. Canon under the faithfulness clause. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "17 (p.7-20), 18, 19, 20, 21 (p.1-2)",
+          "start": 17,
+          "end": 20
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "20 (p.20), 21 (p.3-20), 22, 23",
+          "start": 21,
+          "end": 23
+        }
+      ],
+      "after": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "27, 28, 29",
+          "start": 27,
+          "end": 29
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "30, 31",
+          "start": 30,
+          "end": 31
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 12,
+      "episode_title": "A Sinister Endeavor",
+      "episode_type": "canon",
+      "sentence": "32, 33, 34, 35 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "35 (p.1-8)",
+      "writer": "manual",
+      "start": 32,
+      "end": 35,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "32-35",
+          "note": "Opening reorder and small studio beats: the manga's short mountain-travel scene before the campfire is dropped and the episode opens on the party bedding down; Sin's Dalflare Range lore is cut; Sin questions his vision immediately instead of the next day; an added shot of Ardbeg watching from a hill; Ardbeg's stated motive changed to his daughter; Anghalhad needs two attempts at the idol stone. Cuts and alterations of the source's own events — canon. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "35 (p.1-8)",
+          "note": "The closing page split: ch 35 is shared with ep 13 (p.1-8 here, p.9-20 there). Named per A47 so the boundary is visible; at 8 pages it is above the scrap bar and does not demote the END. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "27, 28, 29",
+          "start": 27,
+          "end": 29
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "30, 31",
+          "start": 30,
+          "end": 31
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "35 (p.9-20), 36, 37, 38 (p.1-15)",
+          "start": 35,
+          "end": 38
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "38 (p.16-21), 39, 40, 41 (p.1-3)",
+          "start": 38,
+          "end": 40
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "35 (p.9-20), 36, 37, 38 (p.1-15)",
+          "start": 35,
+          "end": 38,
+          "common": [
+            35
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 13,
+      "episode_title": "The Cornered",
+      "episode_type": "canon",
+      "sentence": "35 (p.9-20), 36, 37, 38 (p.1-15)",
+      "wait": "worded_entry",
+      "why": "35 (p.9-20)",
+      "writer": "manual",
+      "start": 35,
+      "end": 38,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "38",
+          "note": "Faithfulness clause: only censorship differs in the baby-Percival sequence (his body covered; poking Ardbeg's eye instead of urinating on him; a stomach press instead of a choke). Canon. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "35 (p.9-20), 38 (p.1-15)",
+          "note": "Both ends are page splits: ch 35 is shared with ep 12 (p.1-8 there, p.9-20 here) and ch 38 with ep 14 (p.1-15 here, p.16-21 there). Named per A10/A47 so the boundary is visible; neither split moves the anchor (12 and 15 pages, both far above the scrap bar). [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "30, 31",
+          "start": 30,
+          "end": 31
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "32, 33, 34, 35 (p.1-8)",
+          "start": 32,
+          "end": 35
+        }
+      ],
+      "after": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "38 (p.16-21), 39, 40, 41 (p.1-3)",
+          "start": 38,
+          "end": 40
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "41 (p.4-20), 42, 43, 44, 45, 46 (p.1-16)",
+          "start": 41,
+          "end": 46
+        }
+      ],
+      "partners": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "32, 33, 34, 35 (p.1-8)",
+          "start": 32,
+          "end": 35,
+          "common": [
+            35
+          ]
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "38 (p.16-21), 39, 40, 41 (p.1-3)",
+          "start": 38,
+          "end": 40,
+          "common": [
+            38
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 14,
+      "episode_title": "The Goat Sin",
+      "episode_type": "canon",
+      "sentence": "38 (p.16-21), 39, 40, 41 (p.1-3)",
+      "wait": "worded_entry",
+      "why": "38 (p.16-21)",
+      "writer": "manual",
+      "start": 38,
+      "end": 40,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "39-40",
+          "note": "Faithfulness clause: gore reduced (Fiddich dismembers Tamdhu into many pieces rather than three, less blood), and one small studio-made beat — Gowther shown revealing Ardbeg's circumstances to Anghalhad through his power. Noted, never weighed toward mixed. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "38 (p.16-21), 41 (p.1-3)",
+          "note": "The 6-page opener of ch 38 sets the START (A10); the 3-page tail of ch 41 does NOT set the END (A47) — ep 15 starts on ch 41 p.4, so the tail is ep 15's and ep 14's END stays 40. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "32, 33, 34, 35 (p.1-8)",
+          "start": 32,
+          "end": 35
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "35 (p.9-20), 36, 37, 38 (p.1-15)",
+          "start": 35,
+          "end": 38
+        }
+      ],
+      "after": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "41 (p.4-20), 42, 43, 44, 45, 46 (p.1-16)",
+          "start": 41,
+          "end": 46
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "46 (p.17-20), 47, 48, 49, 50",
+          "start": 47,
+          "end": 50
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "35 (p.9-20), 36, 37, 38 (p.1-15)",
+          "start": 35,
+          "end": 38,
+          "common": [
+            38
+          ]
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "41 (p.4-20), 42, 43, 44, 45, 46 (p.1-16)",
+          "start": 41,
+          "end": 46,
+          "common": [
+            41
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 15,
+      "episode_title": "The Dark Talismans",
+      "episode_type": "canon",
+      "sentence": "41 (p.4-20), 42, 43, 44, 45, 46 (p.1-16)",
+      "wait": "worded_entry",
+      "why": "41 (p.4-20)",
+      "writer": "manual",
+      "start": 41,
+      "end": 46,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "41-46",
+          "note": "Faithfulness clause (T28, Sean 2026-09-02): several source beats are cut or re-staged inside the adapted chapters — Sin's Dark-Talisman briefing and strategy, Elgin's name and epithet, the opening sword exchange with Nasiens, Percival's group-healing moved into a flashback, Sleipnir left unnamed. Alterations of the source's own events, no original story share; the row stays canon. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "41 (p.4-20), 46 (p.1-16)",
+          "note": "Ch 41 is shared with ep 14 (p.1-3 there) and ch 46 with ep 16 (p.17-20 there). Ep 15 holds the bulk of both, so it owns the START (41) and the END (46). [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "35 (p.9-20), 36, 37, 38 (p.1-15)",
+          "start": 35,
+          "end": 38
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "38 (p.16-21), 39, 40, 41 (p.1-3)",
+          "start": 38,
+          "end": 40
+        }
+      ],
+      "after": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "46 (p.17-20), 47, 48, 49, 50",
+          "start": 47,
+          "end": 50
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "51, 52, 53, 54, 55 (p.1)",
+          "start": 51,
+          "end": 54
+        }
+      ],
+      "partners": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "38 (p.16-21), 39, 40, 41 (p.1-3)",
+          "start": 38,
+          "end": 40,
+          "common": [
+            41
+          ]
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "46 (p.17-20), 47, 48, 49, 50",
+          "start": 47,
+          "end": 50,
+          "common": [
+            46
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "Departing from Sin",
+      "episode_type": "canon",
+      "sentence": "46 (p.17-20), 47, 48, 49, 50",
+      "wait": "worded_entry",
+      "why": "46 (p.17-20)",
+      "writer": "manual",
+      "start": 47,
+      "end": 50,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "47-50",
+          "note": "Faithfulness clause: censorship only (Doronach's bisection cut; Fiddich's and Sleipnir's disintegration under Shining Road not shown; Nasiens does not identify Lancelot's arrows). Canon. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "46 (p.17-20)",
+          "note": "A 4-page leading scrap of ch 46 opens the episode. Below the A10 sliver bar, so it does NOT set the START (which is 47); it is carried here so the ch-46 split (p.1-16 in ep 15) stays visible. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "38 (p.16-21), 39, 40, 41 (p.1-3)",
+          "start": 38,
+          "end": 40
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "41 (p.4-20), 42, 43, 44, 45, 46 (p.1-16)",
+          "start": 41,
+          "end": 46
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "51, 52, 53, 54, 55 (p.1)",
+          "start": 51,
+          "end": 54
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "55 (p.2-21), 56, 57, 58 (p.15-20)",
+          "start": 55,
+          "end": 58
+        }
+      ],
+      "partners": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "41 (p.4-20), 42, 43, 44, 45, 46 (p.1-16)",
+          "start": 41,
+          "end": 46,
+          "common": [
+            46
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "The King of Liones",
+      "episode_type": "canon",
+      "sentence": "51, 52, 53, 54, 55 (p.1)",
+      "wait": "worded_entry",
+      "why": "55 (p.1)",
+      "writer": "manual",
+      "start": 51,
+      "end": 54,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "51-54",
+          "note": "Faithfulness clause: a long list of source details is omitted — the guards stopping Donny, Nasiens and Anne before Lancelot intervenes; Dreyfus talking with Hendrickson; Meliodas explaining the Boar Hat, the Coffin fragment and the pudding. Cuts inside adapted chapters; canon. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "55 (p.1)",
+          "note": "A single page of ch 55 (the Tristan splash) closes the episode. A47: the next episode starts on ch 55, and one page is far below the scrap bar, so the END stays 54. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "41 (p.4-20), 42, 43, 44, 45, 46 (p.1-16)",
+          "start": 41,
+          "end": 46
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "46 (p.17-20), 47, 48, 49, 50",
+          "start": 47,
+          "end": 50
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "55 (p.2-21), 56, 57, 58 (p.15-20)",
+          "start": 55,
+          "end": 58
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "58 (p.1-14), 59, 60, 61",
+          "start": 58,
+          "end": 61
+        }
+      ],
+      "partners": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "55 (p.2-21), 56, 57, 58 (p.15-20)",
+          "start": 55,
+          "end": 58,
+          "common": [
+            55
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 18,
+      "episode_title": "Knights of Prophecy Meet",
+      "episode_type": "canon",
+      "sentence": "55 (p.2-21), 56, 57, 58 (p.15-20)",
+      "wait": "worded_entry",
+      "why": "55 (p.2-21)",
+      "writer": "manual",
+      "start": 55,
+      "end": 58,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "55 (p.2-21), 58 (p.15-20)",
+          "note": "Ch 55 is shared with ep 17 (p.1 there, p.2-21 here — 20 of 21 pages, so ep 18 owns the START) and ch 58 with ep 19 (p.15-20 here, p.1-14 there). [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "58 (p.15-20)",
+          "note": "An un-cross-cutting reorder inside one chapter: Suzuki cuts ch 58 between the hunt for Gawain (p.1-14) and Lancelot's meeting with the mysterious girl (p.15-20); the anime separates the threads, running the Lancelot thread as ep 18's closing cliffhanger and holding the hunt for ep 19's opening. Ep 18's 6 pages are exclusive first-time content, so the END advances to 58 (A47's page bar not met, and the pages are not ep 19's), while the continue is C1 back at ch 58 p.1. A second, smaller reorder in the same episode: the anime also plays Bartra's new prophecy before the OP, which the manga places later in the span (noted by the review blog). [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "46 (p.17-20), 47, 48, 49, 50",
+          "start": 47,
+          "end": 50
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "51, 52, 53, 54, 55 (p.1)",
+          "start": 51,
+          "end": 54
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "58 (p.1-14), 59, 60, 61",
+          "start": 58,
+          "end": 61
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "62, 63, 64",
+          "start": 62,
+          "end": 64
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "51, 52, 53, 54, 55 (p.1)",
+          "start": 51,
+          "end": 54,
+          "common": [
+            55
+          ]
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "58 (p.1-14), 59, 60, 61",
+          "start": 58,
+          "end": 61,
+          "common": [
+            58
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 19,
+      "episode_title": "Liones in Flames",
+      "episode_type": "canon",
+      "sentence": "58 (p.1-14), 59, 60, 61",
+      "wait": "worded_entry",
+      "why": "58 (p.1-14)",
+      "writer": "manual",
+      "start": 58,
+      "end": 61,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "58-59",
+          "note": "Two small studio-made beats inside adapted chapters, both noted rather than weighed (T28 faithfulness clause): an anime-only exchange between Tristan and the Holy Knight Pelliot during the Gawain search, and Chion visibly summoning Sylph and Gnome before attacking Tantal (the manga does not show the summons). No original story share; the row stays canon. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "58 (p.1-14)",
+          "note": "Ch 58 (20 pages) is split exactly once across two rows: p.1-14 here, p.15-20 in ep 18. Named per A10/A47 so the boundary is visible; the split moves neither END. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "58",
+          "note": "A page-level un-cross-cut at the 18/19 seam: ep 18 closed on ch 58 p.15-20 (Guinevere kissing Lancelot — the episode's cliffhanger and ch 58's last pages), and ep 19 continues that scene into ch 59's head before going BACK to ch 58 p.1-14 (the search for Gawain). Same chapter number on both rows, inverted page order across them; ep 19's ch-58 pages are first-time content and take the START (A10). [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "51, 52, 53, 54, 55 (p.1)",
+          "start": 51,
+          "end": 54
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "55 (p.2-21), 56, 57, 58 (p.15-20)",
+          "start": 55,
+          "end": 58
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "62, 63, 64",
+          "start": 62,
+          "end": 64
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "65, 66, 67, 68",
+          "start": 65,
+          "end": 68
+        }
+      ],
+      "partners": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "55 (p.2-21), 56, 57, 58 (p.15-20)",
+          "start": 55,
+          "end": 58,
+          "common": [
+            58
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 22,
+      "episode_title": "A Freezing, Burning Heart",
+      "episode_type": "canon",
+      "sentence": "69 (p.1-7, p.14-20), 70, 71, 72",
+      "wait": "worded_entry",
+      "why": "69 (p.1-7, p.14-20)",
+      "writer": "manual",
+      "start": 69,
+      "end": 72,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "70-72",
+          "note": "Anime-added material inside adapted chapters (T28 faithfulness clause): a flashback of Gustaf's body while Guila speaks of Jericho's oath; flashbacks of Ban removing Jericho's demon seed and Gowther helping Guila; and an added scene in which Jericho kills the captured Chaos Knight before Lancelot arrives, so Camelot's secrets are not spilled (the manga leaves the death off-page). Elaborations of the source's own beats, not an original plot line. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "69 (p.1-7, p.14-20)",
+          "note": "Ch 69 (20 pages) is page-partitioned across eps 22 and 23 because the anime un-cross-cuts its three threads: p.1-7 (the post-battle party) and p.14-20 (the dungeon — Chion, Jade, the Star-Visor Knight) here, p.8-13 (the Chaos Staff and Melagaland's birth) at the head of ep 23. The C-part of this episode closes on the staff activating — the first beat of that block, a teaser tail which under A47 stays ep 23's (it is played there in full). [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "62, 63, 64",
+          "start": 62,
+          "end": 64
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "65, 66, 67, 68",
+          "start": 65,
+          "end": 68
+        }
+      ],
+      "after": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "69 (p.8-13), 73, 74, 75 (p.1-13)",
+          "start": 69,
+          "end": 75
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "75 (p.13-20), 76, 77 (p.1-7), 80 (p.14-15 — relocated 2-page beat, out of running order)",
+          "start": 75,
+          "end": 77
+        }
+      ],
+      "partners": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "69 (p.8-13), 73, 74, 75 (p.1-13)",
+          "start": 69,
+          "end": 75,
+          "common": [
+            69
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 23,
+      "episode_title": "Royal Holy Knights vs. Melagaland",
+      "episode_type": "canon",
+      "sentence": "69 (p.8-13), 73, 74, 75 (p.1-13)",
+      "wait": "worded_entry",
+      "why": "69 (p.8-13)",
+      "writer": "manual",
+      "start": 69,
+      "end": 75,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "73-75",
+          "note": "An anime-original bridging scene opens the B-part — Chion and Jade reporting that Jericho is a Camelot knight and that Guila is safe, and Lancelot brooding in the castle dungeon (a coda to ep 22's arc that the manga does not draw). Plus small alterations inside the adapted chapters: Percival and Tristan attack Melagaland in sequence rather than all three at once, an added Hendrickson/Dreyfus poison flashback, and a mini-Percival healing Golgius where the manga uses two unnamed knights. Short, non-story-carrying studio beats — noted, never weighed toward mixed (T28 faithfulness clause); the row stays canon. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "69 (p.8-13), 75 (p.1-13)",
+          "note": "Both ends are page splits: ch 69 is shared with ep 22 (p.1-7 + 14-20 there) and ch 75 is shared with ep 24 (p.13-20 there, per the stored ep-24 anchor). Named per A10/A47 so the boundaries are visible. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "69 (p.8-13)",
+          "note": "The START back-jump of the 22/23 un-cross-cut: this episode opens six chapters' worth of running order BEHIND its body, on ch 69 p.8-13 (the Chaos Staff, the fusion, Melagaland's birth seen by Pelliot and Golgius), then runs 73, 74, 75 (p.1-13). The pages are first-time — ep 22 only teased the staff in its C-part — so the position instrument must show 69 or those pages would read as never adapted. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "65, 66, 67, 68",
+          "start": 65,
+          "end": 68
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "69 (p.1-7, p.14-20), 70, 71, 72",
+          "start": 69,
+          "end": 72
+        }
+      ],
+      "after": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "75 (p.13-20), 76, 77 (p.1-7), 80 (p.14-15 — relocated 2-page beat, out of running order)",
+          "start": 75,
+          "end": 77
+        }
+      ],
+      "partners": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "69 (p.1-7, p.14-20), 70, 71, 72",
+          "start": 69,
+          "end": 72,
+          "common": [
+            69
+          ]
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "75 (p.13-20), 76, 77 (p.1-7), 80 (p.14-15 — relocated 2-page beat, out of running order)",
+          "start": 75,
+          "end": 77,
+          "common": [
+            75
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "Advent",
+      "episode_type": "canon",
+      "sentence": "75 (p.13-20), 76, 77 (p.1-7), 80 (p.14-15 — relocated 2-page beat, out of running order)",
+      "wait": "worded_entry",
+      "why": "75 (p.13-20)",
+      "writer": "manual",
+      "start": 75,
+      "end": 77,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "75-76",
+          "note": "The Melagaland battle is materially EXTENDED for the finale — anime-added exchanges (Meian no Ori, the stretching arms, Deadly Poison at Percival and Isolde, Isolde's mini-Percival bombs, Critical Over, Tristan's kill). These are elaborations of the source's own beats inside adapted chapters, not an original plot line, so the row stays canon under T28; no anime-original story share. [batch 20 wave 9 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "graft",
+          "chapters": "80 (p.14-15)",
+          "note": "A 2-page beat lifted forward out of running order — the distant characters (Pellegarde, Gowther, Howzer, Edlin, Dolchomonte) reacting to Arthur's advent, which in the manga sits inside ch 80 'King Arthur vs. Lancelot'. MEDIUM: only the fandom episode field carries it, its own Manga/Anime Differences section describes the same beat as an anime addition, and programming-cafe's reverse index assigns ch 80 solely to ep 25. Position-irrelevant either way — ep 25 adapts ch 80 in full, so these are not sole-adaptation pages and the END stays 77 (A4). [batch 20 wave 9 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "75 (p.13-20), 77 (p.1-7)",
+          "note": "Both ends of the episode are page splits: ch 75 is shared with ep 23 (p.1-13 there, p.13-20 here) and ch 77 is shared with S2 ep 25 (p.1-7 here, p.7-20 there). Named per A47/A10 so the boundary is visible; neither split moves the anchor. [batch 20 wave 9 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "69 (p.1-7, p.14-20), 70, 71, 72",
+          "start": 69,
+          "end": 72
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "69 (p.8-13), 73, 74, 75 (p.1-13)",
+          "start": 69,
+          "end": 75
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "69 (p.8-13), 73, 74, 75 (p.1-13)",
+          "start": 69,
+          "end": 75,
+          "common": [
+            75
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

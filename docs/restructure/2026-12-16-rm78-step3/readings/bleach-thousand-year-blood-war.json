@@ -1,0 +1,835 @@
+{
+ "series_id": "bleach-thousand-year-blood-war",
+ "lists": [
+  {
+   "episode": 27,
+   "sentence": "608 (pp.14-17 overlap), 609-611 + Kubo-original Royal Guard material",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 608,
+     "extent": "partially_adapted",
+     "pages_from": 14,
+     "pages_to": 17,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "overlap",
+     "read_from": "608 (pp.14-17 overlap)"
+    },
+    {
+     "chapter": 609,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "609-611"
+    },
+    {
+     "chapter": 610,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "609-611"
+    },
+    {
+     "chapter": 611,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "609-611"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "608 continues the run written at the start edge; 609 is just outside START 610 and is bare so whole. \"Kubo-original Royal Guard material\" is not a chapter."
+  },
+  {
+   "episode": 30,
+   "sentence": "617 (pp.8-9), 618-620 + 625 p.17",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 617,
+     "extent": "partially_adapted",
+     "pages_from": 8,
+     "pages_to": 9,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "617 (pp.8-9)"
+    },
+    {
+     "chapter": 618,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "618-620"
+    },
+    {
+     "chapter": 619,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "618-620"
+    },
+    {
+     "chapter": 620,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "618-620"
+    },
+    {
+     "chapter": 625,
+     "extent": "moved_scene",
+     "pages_from": 17,
+     "pages_to": 17,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "625 p.17"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "625 p.17 lies outside stored START 617 to END 620: moved scene, one page. Ep 32 has 625-628."
+  },
+  {
+   "episode": 31,
+   "sentence": "612-614 flashback pages + 621-624",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 612,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "flashback pages",
+     "read_from": "612-614 flashback pages"
+    },
+    {
+     "chapter": 613,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "flashback pages",
+     "read_from": "612-614 flashback pages"
+    },
+    {
+     "chapter": 614,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "flashback pages",
+     "read_from": "612-614 flashback pages"
+    },
+    {
+     "chapter": 621,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "621-624"
+    },
+    {
+     "chapter": 622,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "621-624"
+    },
+    {
+     "chapter": 623,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "621-624"
+    },
+    {
+     "chapter": 624,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "621-624"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "612-614 \"flashback pages\" lie outside stored START 621 to END 624: moved scenes, no pages named."
+  },
+  {
+   "episode": 32,
+   "sentence": "625-628 + fragments",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 625,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "625-628"
+    },
+    {
+     "chapter": 626,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "625-628"
+    },
+    {
+     "chapter": 627,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "625-628"
+    },
+    {
+     "chapter": 628,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "625-628"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "\"fragments\" names no chapter and is not read. Ep 30 has 625 p.17, a one-page scrap that changes nothing here."
+  },
+  {
+   "episode": 33,
+   "sentence": "629 (pp.4-17), 630 (pp.1-5), 635 (pp.6-12)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 629,
+     "extent": "partially_adapted",
+     "pages_from": 4,
+     "pages_to": 17,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "629 (pp.4-17)"
+    },
+    {
+     "chapter": 630,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 5,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "630 (pp.1-5)"
+    },
+    {
+     "chapter": 635,
+     "extent": "partially_adapted",
+     "pages_from": 6,
+     "pages_to": 12,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "635 (pp.6-12)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Interleave with eps 34, 36, 38 (630 pp.6-9, pp.10-17; 635 pp.13-17). All three chapters are inside stored START 629 to END 635."
+  },
+  {
+   "episode": 34,
+   "sentence": "635 (pp.13-17), 636-639",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 635,
+     "extent": "partially_adapted",
+     "pages_from": 13,
+     "pages_to": 17,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "635 (pp.13-17)"
+    },
+    {
+     "chapter": 636,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "636-639"
+    },
+    {
+     "chapter": 637,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "636-639"
+    },
+    {
+     "chapter": 638,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "636-639"
+    },
+    {
+     "chapter": 639,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "636-639"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 33 has 635 (pp.6-12)."
+  },
+  {
+   "episode": 35,
+   "sentence": "644 (pp.10-17), 645-646, 647 (pp.1-7, 14-17), 648 (pp.4-17), 649 (pp.1-15)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 644,
+     "extent": "partially_adapted",
+     "pages_from": 10,
+     "pages_to": 17,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "644 (pp.10-17)"
+    },
+    {
+     "chapter": 645,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "645-646"
+    },
+    {
+     "chapter": 646,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "645-646"
+    },
+    {
+     "chapter": 647,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 7,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "647 (pp.1-7, 14-17)"
+    },
+    {
+     "chapter": 647,
+     "extent": "partially_adapted",
+     "pages_from": 14,
+     "pages_to": 17,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "647 (pp.1-7, 14-17)"
+    },
+    {
+     "chapter": 648,
+     "extent": "partially_adapted",
+     "pages_from": 4,
+     "pages_to": 17,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "648 (pp.4-17)"
+    },
+    {
+     "chapter": 649,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 15,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "649 (pp.1-15)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "647 (pp.7-14) is ep 39's and 649 (pp.15-17) ep 37's."
+  },
+  {
+   "episode": 36,
+   "sentence": "630 (pp.6-9), 640-643, 644 (pp.1-9)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 630,
+     "extent": "moved_scene",
+     "pages_from": 6,
+     "pages_to": 9,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "630 (pp.6-9)"
+    },
+    {
+     "chapter": 640,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "640-643"
+    },
+    {
+     "chapter": 641,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "640-643"
+    },
+    {
+     "chapter": 642,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "640-643"
+    },
+    {
+     "chapter": 643,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "640-643"
+    },
+    {
+     "chapter": 644,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 9,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "644 (pp.1-9)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "630 (pp.6-9) lies outside stored START 640 to END 644: moved scene. Ep 33 has 630 (pp.1-5), ep 38 630 (pp.10-17); ep 35 has 644 (pp.10-17)."
+  },
+  {
+   "episode": 37,
+   "sentence": "649 (pp.15-17), 650-654 (pp.1-5)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 649,
+     "extent": "partially_adapted",
+     "pages_from": 15,
+     "pages_to": 17,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "649 (pp.15-17)"
+    },
+    {
+     "chapter": 650,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "650-654 (pp.1-5)"
+    },
+    {
+     "chapter": 651,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "650-654 (pp.1-5)"
+    },
+    {
+     "chapter": 652,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "650-654 (pp.1-5)"
+    },
+    {
+     "chapter": 653,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "650-654 (pp.1-5)"
+    },
+    {
+     "chapter": 654,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 5,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "650-654 (pp.1-5)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "650-654 (pp.1-5) read as 650-653 whole and 654 pp.1-5: the parenthesis sits on the last number; ep 39 has 654 (pp.16-17). The words do not say whether the pages apply to every chapter of the span."
+  },
+  {
+   "episode": 38,
+   "sentence": "630 (pp.10-17), 631-634",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 630,
+     "extent": "partially_adapted",
+     "pages_from": 10,
+     "pages_to": 17,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "630 (pp.10-17)"
+    },
+    {
+     "chapter": 631,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "631-634"
+    },
+    {
+     "chapter": 632,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "631-634"
+    },
+    {
+     "chapter": 633,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "631-634"
+    },
+    {
+     "chapter": 634,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "631-634"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 33 has 630 (pp.1-5), ep 36 630 (pp.6-9)."
+  },
+  {
+   "episode": 39,
+   "sentence": "647 (pp.7-14), 654 (pp.16-17), 655, 656 (pp.2-17), 657, 658 (pp.1-8), 659 (pp.10-12, 14-17)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 647,
+     "extent": "moved_scene",
+     "pages_from": 7,
+     "pages_to": 14,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "647 (pp.7-14)"
+    },
+    {
+     "chapter": 654,
+     "extent": "partially_adapted",
+     "pages_from": 16,
+     "pages_to": 17,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "654 (pp.16-17)"
+    },
+    {
+     "chapter": 655,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "655"
+    },
+    {
+     "chapter": 656,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 17,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "656 (pp.2-17)"
+    },
+    {
+     "chapter": 657,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "657"
+    },
+    {
+     "chapter": 658,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 8,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "658 (pp.1-8)"
+    },
+    {
+     "chapter": 659,
+     "extent": "partially_adapted",
+     "pages_from": 10,
+     "pages_to": 12,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "659 (pp.10-12, 14-17)"
+    },
+    {
+     "chapter": 659,
+     "extent": "partially_adapted",
+     "pages_from": 14,
+     "pages_to": 17,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "659 (pp.10-12, 14-17)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "647 is far from the run (ep 35 also takes 647 pp.1-7, 14-17)."
+  }
+ ]
+}

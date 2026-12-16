@@ -1,0 +1,83 @@
+{
+  "series_id": "ouran-high-school-host-club",
+  "title": "Ouran High School Host Club",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 16,
+      "episode_title": "Operation Haruhi and Hikaru's First Date!",
+      "episode_type": "canon",
+      "sentence": "19 (part), 20",
+      "wait": "worded_entry",
+      "why": "19 (part)",
+      "writer": "manual",
+      "start": 19,
+      "end": 20,
+      "notes": [],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "8-9",
+          "start": 8,
+          "end": 9
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "10",
+          "start": 10,
+          "end": 10
+        }
+      ],
+      "after": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "34-36 + anime-original finale (parallels vol-6 chs 25-26)",
+          "start": 34,
+          "end": 36
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 26,
+      "episode_title": "This is Our Ouran Fair!",
+      "episode_type": "canon",
+      "sentence": "34-36 + anime-original finale (parallels vol-6 chs 25-26)",
+      "wait": "uncountable_entry",
+      "why": "34-36 + anime-original finale (parallels vol-6 chs 25-26) (no chapter span)",
+      "writer": "manual",
+      "start": 34,
+      "end": 36,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "anime-original (parallels 25-26)",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): Ouran Fair + Éclair are anime-only; Éclair does not exist in the manga"
+        }
+      ],
+      "before": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "10",
+          "start": 10,
+          "end": 10
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "19 (part), 20",
+          "start": 19,
+          "end": 20
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

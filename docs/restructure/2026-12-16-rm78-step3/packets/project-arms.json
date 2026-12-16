@@ -1,0 +1,414 @@
+{
+  "series_id": "project-arms",
+  "title": "Project ARMS",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "Vibrations",
+      "episode_type": "canon",
+      "sentence": "1-3",
+      "wait": "shared_chapter",
+      "why": "3, also ep 2",
+      "writer": "manual",
+      "start": 1,
+      "end": 3,
+      "notes": [],
+      "before": [],
+      "after": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "3-4 (bulk = 4)",
+          "start": 3,
+          "end": 4
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "5-7",
+          "start": 5,
+          "end": 7
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "3-4 (bulk = 4)",
+          "start": 3,
+          "end": 4,
+          "common": [
+            3
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 2,
+      "episode_title": "Trance",
+      "episode_type": "canon",
+      "sentence": "3-4 (bulk = 4)",
+      "wait": "worded_entry",
+      "why": "3-4 (bulk = 4)",
+      "writer": "manual",
+      "start": 3,
+      "end": 4,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-3",
+          "start": 1,
+          "end": 3
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "5-7",
+          "start": 5,
+          "end": 7
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "8-11",
+          "start": 8,
+          "end": 11
+        }
+      ],
+      "partners": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-3",
+          "start": 1,
+          "end": 3,
+          "common": [
+            3
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 42,
+      "episode_title": "Alice",
+      "episode_type": "canon",
+      "sentence": "139-154",
+      "wait": "shared_chapter",
+      "why": "154, named in ep 43",
+      "writer": "manual",
+      "start": 139,
+      "end": 154,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "121-154",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Roughly 34 chapters (v12-v14: Tillinghast's exposition, Takeshi's journey through Alice's world, the full Alice backstory) are compressed into three episodes and partly re-ordered. Interior chapter boundaries in this stretch are not individually attestable."
+        }
+      ],
+      "before": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "121-127",
+          "start": 121,
+          "end": 127
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "128-138",
+          "start": 128,
+          "end": 138
+        }
+      ],
+      "after": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "155-161 (by closure between ep 42's 154 and ep 45's 162; en-WP synopsis)",
+          "start": 155,
+          "end": 161
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "186-190",
+          "start": 186,
+          "end": 190
+        }
+      ],
+      "partners": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "155-161 (by closure between ep 42's 154 and ep 45's 162; en-WP synopsis)",
+          "start": 155,
+          "end": 161,
+          "common": [
+            154
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 43,
+      "episode_title": "Turn",
+      "episode_type": "canon",
+      "sentence": "155-161 (by closure between ep 42's 154 and ep 45's 162; en-WP synopsis)",
+      "wait": "worded_entry",
+      "why": "155-161 (by closure between ep 42's 154 and ep 45's 162; en-WP synopsis)",
+      "writer": "manual",
+      "start": 155,
+      "end": 161,
+      "notes": [],
+      "before": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "128-138",
+          "start": 128,
+          "end": 138
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "139-154",
+          "start": 139,
+          "end": 154
+        }
+      ],
+      "after": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "186-190",
+          "start": 186,
+          "end": 190
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "162-166",
+          "start": 162,
+          "end": 166
+        }
+      ],
+      "partners": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "139-154",
+          "start": 139,
+          "end": 154,
+          "common": [
+            154
+          ]
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "162-166",
+          "start": 162,
+          "end": 166,
+          "common": [
+            162
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 44,
+      "episode_title": "Arcadia",
+      "episode_type": "canon",
+      "sentence": "186-190",
+      "wait": "shared_chapter",
+      "why": "186, named in ep 48",
+      "writer": "manual",
+      "start": 186,
+      "end": 190,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "186-190",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Sharpened from the stored '~186-190': exactly 186-190 (Kinokuniya's Shogakukan v17/v18 TOCs + the MangaDex feed give the five titles; en-WP's ep-44 synopsis matches all five in order). In the manga the Keith Violet / March Hare fight happens LATE inside the Karion Tower (ja-WP ARMSの登場人物: Violet's defeat at カリヨンタワーの決戦終盤; Shogakukan's v18 blurb places it right after Keith Silver's defeat); the anime stages the identical fight on the BRIDGE before the island, so eps 45-47 go back to 162-177 and ep 48 resumes at ~178 with 186-190 already spent. The A18 regime: anchored 186-190 with parity continues on 43/44 (162)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "139-154",
+          "start": 139,
+          "end": 154
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "155-161 (by closure between ep 42's 154 and ep 45's 162; en-WP synopsis)",
+          "start": 155,
+          "end": 161
+        }
+      ],
+      "after": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "162-166",
+          "start": 162,
+          "end": 166
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "167-177",
+          "start": 167,
+          "end": 177
+        }
+      ],
+      "partners": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "~178-185, 191-192 (186-190 relocated to ep 44)",
+          "start": 178,
+          "end": 192,
+          "common": [
+            186,
+            187,
+            188,
+            189,
+            190
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 45,
+      "episode_title": "Killing Field",
+      "episode_type": "canon",
+      "sentence": "162-166",
+      "wait": "shared_chapter",
+      "why": "162, named in ep 43",
+      "writer": "manual",
+      "start": 162,
+      "end": 166,
+      "notes": [],
+      "before": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "155-161 (by closure between ep 42's 154 and ep 45's 162; en-WP synopsis)",
+          "start": 155,
+          "end": 161
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "186-190",
+          "start": 186,
+          "end": 190
+        }
+      ],
+      "after": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "167-177",
+          "start": 167,
+          "end": 177
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "~178-185, 191-192 (186-190 relocated to ep 44)",
+          "start": 178,
+          "end": 192
+        }
+      ],
+      "partners": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "155-161 (by closure between ep 42's 154 and ep 45's 162; en-WP synopsis)",
+          "start": 155,
+          "end": 161,
+          "common": [
+            162
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 48,
+      "episode_title": "Humans",
+      "episode_type": "canon",
+      "sentence": "~178-185, 191-192 (186-190 relocated to ep 44)",
+      "wait": "worded_entry",
+      "why": "191-192 (186-190 relocated to ep 44)",
+      "writer": "manual",
+      "start": 178,
+      "end": 192,
+      "notes": [],
+      "before": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "162-166",
+          "start": 162,
+          "end": 166
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "167-177",
+          "start": 167,
+          "end": 177
+        }
+      ],
+      "after": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "193-198",
+          "start": 193,
+          "end": 198
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "199-205",
+          "start": 199,
+          "end": 205
+        }
+      ],
+      "partners": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "186-190",
+          "start": 186,
+          "end": 190,
+          "common": [
+            186,
+            187,
+            188,
+            189,
+            190
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

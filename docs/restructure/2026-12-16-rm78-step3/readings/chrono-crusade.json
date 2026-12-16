@@ -1,0 +1,73 @@
+{
+ "series_id": "chrono-crusade",
+ "lists": [
+  {
+   "episode": 18,
+   "sentence": "27-28 (loose, divergent retelling)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 27,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose, divergent retelling",
+     "read_from": "27-28"
+    },
+    {
+     "chapter": 28,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose, divergent retelling",
+     "read_from": "27-28"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Hedge sizes nothing."
+  },
+  {
+   "episode": 20,
+   "sentence": "29-30 (loose; adaptation bound)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 29,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose; adaptation bound",
+     "read_from": "29-30"
+    },
+    {
+     "chapter": 30,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose; adaptation bound",
+     "read_from": "29-30"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Hedge sizes nothing."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "series_id": "sailor-moon-crystal",
+ "lists": [
+  {
+   "episode": 27,
+   "sentence": "27 (first half)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 27,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "first half",
+     "read_from": "27 (first half)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 28 takes the second half"
+  },
+  {
+   "episode": 28,
+   "sentence": "27 (second half)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 27,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "second half",
+     "read_from": "27 (second half)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 27 takes the first half"
+  }
+ ]
+}

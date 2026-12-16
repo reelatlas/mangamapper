@@ -1,0 +1,463 @@
+{
+  "series_id": "black-clover",
+  "title": "Black Clover",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 65,
+      "episode_title": "I'm Home",
+      "episode_type": "canon",
+      "sentence": "101-102",
+      "wait": "shared_chapter",
+      "why": "102, also ep 67",
+      "writer": "afg",
+      "start": 101,
+      "end": 102,
+      "notes": [],
+      "before": [
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "97-98",
+          "start": 97,
+          "end": 98
+        },
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "99-100",
+          "start": 99,
+          "end": 100
+        }
+      ],
+      "after": [
+        {
+          "episode": 67,
+          "episode_type": "canon",
+          "sentence": "102 (p.9-18), 103 (p.1-14)",
+          "start": 102,
+          "end": 103
+        },
+        {
+          "episode": 69,
+          "episode_type": "mixed",
+          "sentence": "103-104",
+          "start": 103,
+          "end": 104
+        }
+      ],
+      "partners": [
+        {
+          "episode": 67,
+          "episode_type": "canon",
+          "sentence": "102 (p.9-18), 103 (p.1-14)",
+          "start": 102,
+          "end": 103,
+          "common": [
+            102
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 67,
+      "episode_title": "A Fun Festival Double Date",
+      "episode_type": "canon",
+      "sentence": "102 (p.9-18), 103 (p.1-14)",
+      "wait": "worded_entry",
+      "why": "102 (p.9-18)",
+      "writer": "manual",
+      "start": 102,
+      "end": 103,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "102-103",
+          "note": "weight: the SOURCE segment is SIGNIFICANT and it is the episode — ch 102 p.9-18 (Yami announcing the Star Awards Festival, the squads' star standings, the Black Bulls at minus fifty) and ch 103 p.1-14 (the double date with Kahono and Kiato, the crying girl Emma, Noelle acting as a royal for a commoner) run from 0:34 to 20:46 by AFG's own window and account for 24 manga pages. The studio-made material is (a) a Fuhha haunted-house gag inserted inside the date sequence and (b) a ~1-minute tag after 20:46 in which Captains Yami and Jack square off — a confrontation that does not happen in the manga and that exists to set up ep 68, which is filler. Under T28's FAITHFULNESS clause a small studio-made beat inside an adapted chapter is noted as divergence and never weighed toward mixed, so the row stays CANON. AFG's blue 'Mixed' class here is a viewing-guide overread of a one-minute tag. The Japanese fan recap (anibu) sums the episode up as '原作のシーンにアニオリを多くはさんだ回' — an episode with anime-original material inserted into the manga's scenes, which is the definition of divergence, not of a mix. [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "99-100",
+          "start": 99,
+          "end": 100
+        },
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": "101-102",
+          "start": 101,
+          "end": 102
+        }
+      ],
+      "after": [
+        {
+          "episode": 69,
+          "episode_type": "mixed",
+          "sentence": "103-104",
+          "start": 103,
+          "end": 104
+        },
+        {
+          "episode": 70,
+          "episode_type": "canon",
+          "sentence": "105-107",
+          "start": 105,
+          "end": 107
+        }
+      ],
+      "partners": [
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": "101-102",
+          "start": 101,
+          "end": 102,
+          "common": [
+            102
+          ]
+        },
+        {
+          "episode": 69,
+          "episode_type": "mixed",
+          "sentence": "103-104",
+          "start": 103,
+          "end": 104,
+          "common": [
+            103
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 69,
+      "episode_title": "The Briar Maiden's Melancholy",
+      "episode_type": "mixed",
+      "sentence": "103-104",
+      "wait": "shared_chapter",
+      "why": "103, also ep 67",
+      "writer": "afg",
+      "start": 103,
+      "end": 104,
+      "notes": [],
+      "before": [
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": "101-102",
+          "start": 101,
+          "end": 102
+        },
+        {
+          "episode": 67,
+          "episode_type": "canon",
+          "sentence": "102 (p.9-18), 103 (p.1-14)",
+          "start": 102,
+          "end": 103
+        }
+      ],
+      "after": [
+        {
+          "episode": 70,
+          "episode_type": "canon",
+          "sentence": "105-107",
+          "start": 105,
+          "end": 107
+        },
+        {
+          "episode": 71,
+          "episode_type": "canon",
+          "sentence": "108-109",
+          "start": 108,
+          "end": 109
+        }
+      ],
+      "partners": [
+        {
+          "episode": 67,
+          "episode_type": "canon",
+          "sentence": "102 (p.9-18), 103 (p.1-14)",
+          "start": 102,
+          "end": 103,
+          "common": [
+            103
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 84,
+      "episode_title": "The Victors",
+      "episode_type": "canon",
+      "sentence": "132-133",
+      "wait": "shared_chapter",
+      "why": "133, also ep 85, 87",
+      "writer": "afg",
+      "start": 132,
+      "end": 133,
+      "notes": [],
+      "before": [
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "127-129",
+          "start": 127,
+          "end": 129
+        },
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "129-131",
+          "start": 129,
+          "end": 131
+        }
+      ],
+      "after": [
+        {
+          "episode": 85,
+          "episode_type": "mixed",
+          "sentence": "133 (p.6-9)",
+          "start": 133,
+          "end": 133
+        },
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "133-134",
+          "start": 133,
+          "end": 134
+        }
+      ],
+      "partners": [
+        {
+          "episode": 85,
+          "episode_type": "mixed",
+          "sentence": "133 (p.6-9)",
+          "start": 133,
+          "end": 133,
+          "common": [
+            133
+          ]
+        },
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "133-134",
+          "start": 133,
+          "end": 134,
+          "common": [
+            133
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 85,
+      "episode_title": "Together in the Bath",
+      "episode_type": "mixed",
+      "sentence": "133 (p.6-9)",
+      "wait": "worded_entry",
+      "why": "133 (p.6-9)",
+      "writer": "manual",
+      "start": 133,
+      "end": 133,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "133",
+          "note": "The anime-original share of ep 85, named so the mixed typing is auditable: from 08:18 to the end (~13m30s) Yami tells the squad about an incident during his 武者修行 as a rank-and-file Magic Knight — fishing in the mountains, being hired by a village for three meals and a napping spot, wiping out the bandit gang at night, and meeting a not-yet-captain William Vangeance for the first time, after which the two acknowledge each other as rivals. None of this is in the manga: blackclover.fandom's own William Vangeance biography sources the Yami/William first meeting to a single manga panel, {{Ref|ch=79|p=2|ep=53}} plus ch 142 p.8, and cites NO episode in the 85-86 range for it. The setting is a bathhouse the manga does not have. [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "133 (p.6-9)",
+          "note": "weight: SIGNIFICANT — because it is a scene that progresses the story, not a fragment: the Black Bulls in the days after the Royal Knights Selection Exam, Asta still zoned out at having missed Yuno, Vanessa trying to cheer him, Magna nervous about the results, Charmy unable to eat since Yuno's display, Noelle turning over the fact that Langris's mana felt like the Eye of the Midnight Sun's. It is NEW material (ch 133 p.6 and p.7-8 are cited to this episode alone by the Vanessa and Charmy pages) and it is the source's own next scene in running order. The anime RELOCATES it from the base to a bathhouse — the episode's title 裸の付き合い and TV Tokyo's synopsis ('ヤミ団長のひとことで、なぜか黒の暴牛団の仲間たちが、そろって大浴場で汗を流すことになった') — which is a divergence in staging, not a change of standing. Share: AFG times the segment at 03:08-08:18, about five minutes. [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "129-131",
+          "start": 129,
+          "end": 131
+        },
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "132-133",
+          "start": 132,
+          "end": 133
+        }
+      ],
+      "after": [
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "133-134",
+          "start": 133,
+          "end": 134
+        },
+        {
+          "episode": 88,
+          "episode_type": "mixed",
+          "sentence": "135 (p.1-17)",
+          "start": 135,
+          "end": 135
+        }
+      ],
+      "partners": [
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "132-133",
+          "start": 132,
+          "end": 133,
+          "common": [
+            133
+          ]
+        },
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "133-134",
+          "start": 133,
+          "end": 134,
+          "common": [
+            133
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 87,
+      "episode_title": "Formation of the Royal Knights",
+      "episode_type": "canon",
+      "sentence": "133-134",
+      "wait": "shared_chapter",
+      "why": "133, also ep 84, 85",
+      "writer": "afg",
+      "start": 133,
+      "end": 134,
+      "notes": [],
+      "before": [
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "132-133",
+          "start": 132,
+          "end": 133
+        },
+        {
+          "episode": 85,
+          "episode_type": "mixed",
+          "sentence": "133 (p.6-9)",
+          "start": 133,
+          "end": 133
+        }
+      ],
+      "after": [
+        {
+          "episode": 88,
+          "episode_type": "mixed",
+          "sentence": "135 (p.1-17)",
+          "start": 135,
+          "end": 135
+        },
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "138-139",
+          "start": 138,
+          "end": 139
+        }
+      ],
+      "partners": [
+        {
+          "episode": 85,
+          "episode_type": "mixed",
+          "sentence": "133 (p.6-9)",
+          "start": 133,
+          "end": 133,
+          "common": [
+            133
+          ]
+        },
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "132-133",
+          "start": 132,
+          "end": 133,
+          "common": [
+            133
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 88,
+      "episode_title": "Storming the Eye of the Midnight Sun's Hideout!!!",
+      "episode_type": "mixed",
+      "sentence": "135 (p.1-17)",
+      "wait": "worded_entry",
+      "why": "135 (p.1-17)",
+      "writer": "manual",
+      "start": 135,
+      "end": 135,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "135",
+          "note": "The anime-original share of ep 88, named so the mixed typing is auditable: the first ~12 minutes (everything before 13:20, minus the OP) is an eve-of-battle act with no chapter behind it — Nero perched by the comatose Fuegoleon; Asta and Noelle resolving to avenge him; Leopold entrusting the fight to them; Asta turning over Vetto's words about the elves' hatred and then giving up and doing push-ups; Yuno arriving; a dinner with the assembled Royal Knights in the royal capital; and Mereoleona and Nozel catching and beating an Eye of the Midnight Sun SPY who had infiltrated, learning from him that the enemy does not know the raid is coming, which is why Mereoleona sets the assault for the next morning. CHAPTER ACCOUNTING is what proves it original: ch 134 is adapted entirely by ep 87 (Zora page: ch=134 p.6-8, p.12-13, p.16-17 -> ep 87; Mereoleona page: ch=134 p.7-8 and p.11-17 -> ep 87), and ch 135 opens at the Gravito Rock Zone — so those twelve minutes correspond to no manga pages at all. Structural corroboration from the fandom's own ep-88 infobox: its character list includes Fuegoleon, Leopold and Nero, none of whom appear in ch 135. [batch 21 wave 2 (2026-09-04; T4 contradiction"
+        },
+        {
+          "kind": "partial",
+          "chapters": "135 (p.1-17)",
+          "note": "weight: SIGNIFICANT — the whole of ch 135 in running order, from 13:20 to the end by AFG's window (~8m30s for 17 pages, the series' normal pace of roughly one chapter per nine to eleven minutes). Content: the Royal Knights reach the floating dungeon in the Gravito Rock Zone, Nozel explains how it was found, Siren Tium's Stone Model of the World maps the interior, Mereoleona splits the squad into five teams and takes Asta and Zora herself ('I don't care about royals or commoners — I respect strength'), and the teams break in. NEW, not a duplicate: the Chapter 135 page's six inline refs all read ep=88 and its episode field is 'Episode 88' alone. This is the segment the anchor rests on. [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 85,
+          "episode_type": "mixed",
+          "sentence": "133 (p.6-9)",
+          "start": 133,
+          "end": 133
+        },
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "133-134",
+          "start": 133,
+          "end": 134
+        }
+      ],
+      "after": [
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "138-139",
+          "start": 138,
+          "end": 139
+        },
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "140-142",
+          "start": 140,
+          "end": 142
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

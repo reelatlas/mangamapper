@@ -1,0 +1,153 @@
+{
+ "series_id": "hayate-the-combat-butler",
+ "lists": [
+  {
+   "episode": 2,
+   "sentence": "3-5",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 3,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "3-5"
+    },
+    {
+     "chapter": 4,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "3-5"
+    },
+    {
+     "chapter": 5,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "3-5"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 3 re-uses ch 4's Klaus/Maria material from this episode; its words give no part or pages, so 4 stays whole here."
+  },
+  {
+   "episode": 3,
+   "sentence": "4 (Klaus/Maria material re-used from ep 2), 6-7",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 4,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": true,
+     "first_episode": 2,
+     "work": null,
+     "volume": null,
+     "note": "Klaus/Maria material re-used from ep 2",
+     "read_from": "4 (Klaus/Maria material re-used from ep 2)"
+    },
+    {
+     "chapter": 6,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "6-7"
+    },
+    {
+     "chapter": 7,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "6-7"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "4 is outside stored START 6 to END 7, so a moved_scene (a part); re-used from ep 2 per the words."
+  },
+  {
+   "episode": 17,
+   "sentence": "68 (+ ch 100 cold-open gag only)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 68,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "68"
+    },
+    {
+     "chapter": 100,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "cold-open gag only",
+     "read_from": "ch 100 cold-open gag only"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 44 has 100 bare; a scrap elsewhere changes nothing there."
+  },
+  {
+   "episode": 44,
+   "sentence": "100",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 100,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "100"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 17 names a cold-open gag of ch 100 only (a scrap); this list stays whole."
+  }
+ ]
+}

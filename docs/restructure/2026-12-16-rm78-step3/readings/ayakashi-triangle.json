@@ -1,0 +1,51 @@
+{
+  "series_id": "ayakashi-triangle",
+  "lists": [
+    {
+      "episode": 9,
+      "sentence": "17 (p.2-7), 26-27",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 17,
+          "extent": "partially_adapted",
+          "pages_from": 2,
+          "pages_to": 7,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "17 (p.2-7)"
+        },
+        {
+          "chapter": 26,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "26-27"
+        },
+        {
+          "chapter": 27,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "26-27"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "The list jumps from ch 17 to 26-27 (rearranged: early-played chs 26-27); ep 8 holds 15-16, ep 12 ends at 24."
+    }
+  ]
+}

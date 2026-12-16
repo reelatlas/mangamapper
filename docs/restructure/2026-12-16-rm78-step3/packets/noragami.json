@@ -1,0 +1,31 @@
+{
+  "series_id": "noragami",
+  "title": "Noragami",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 10,
+      "episode_title": "Regarded With Hate",
+      "episode_type": "mixed",
+      "sentence": "9 (part), 12 (part)",
+      "wait": "worded_entry",
+      "why": "9 (part)",
+      "writer": "manual",
+      "start": 9,
+      "end": 12,
+      "notes": [],
+      "before": [],
+      "after": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 39
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

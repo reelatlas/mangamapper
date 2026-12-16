@@ -1,0 +1,2338 @@
+{
+  "series_id": "golden-kamuy",
+  "title": "Golden Kamuy",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 12,
+      "episode_title": "Trickster Fox",
+      "episode_type": "canon",
+      "sentence": "55-62 rearranged (56-59 → OVA 1; 63-69 → OVA 3)",
+      "wait": "uncountable_entry",
+      "why": "55-62 rearranged (56-59 → OVA 1; 63-69 → OVA 3) (no chapter span)",
+      "writer": "manual",
+      "start": 55,
+      "end": 62,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "55-62 (+partial 56)",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): finale stitches three arc openings; bulk offloaded to OVAs"
+        }
+      ],
+      "before": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "18-21",
+          "start": 18,
+          "end": 21
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "44-49",
+          "start": 44,
+          "end": 49
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "70-74, 75-76 (present-day frames)",
+          "start": 70,
+          "end": 76
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "77 (p.2-3, 16-18), 78-80, 81 (p.2-13)",
+          "start": 77,
+          "end": 81
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 13,
+      "episode_title": "Edogai-kun",
+      "episode_type": "canon",
+      "sentence": "70-74, 75-76 (present-day frames)",
+      "wait": "worded_entry",
+      "why": "75-76 (present-day frames)",
+      "writer": "manual",
+      "start": 70,
+      "end": 76,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "75-76",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Chs 75-76 are split: present-day frames (Inkarmat's arrival/prophecy, Tanigaki's departure) in ep13, the Tanigaki Matagi flashback bulk in ep18 behind a ch 102 (p.2-5) frame. Page split undocumented (fandom lists 75-76 unqualified on both pages). Replaces the generic {70-114} zone marker."
+        }
+      ],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "44-49",
+          "start": 44,
+          "end": 49
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "55-62 rearranged (56-59 → OVA 1; 63-69 → OVA 3)",
+          "start": 55,
+          "end": 62
+        }
+      ],
+      "after": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "77 (p.2-3, 16-18), 78-80, 81 (p.2-13)",
+          "start": 77,
+          "end": 81
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "81 (p.16-19), 82, 83 (p.1-10), 85 (p.17-18), 86 (p.1-11), 87 (p.3-6), 90 (p.3-6, 17-22)",
+          "start": 82,
+          "end": 90
+        }
+      ],
+      "partners": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "102 (p.2-5), 75-76 (flashback bulk)",
+          "start": 102,
+          "end": 102,
+          "common": [
+            75,
+            76
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 14,
+      "episode_title": "Fakes",
+      "episode_type": "canon",
+      "sentence": "77 (p.2-3, 16-18), 78-80, 81 (p.2-13)",
+      "wait": "worded_entry",
+      "why": "77 (p.2-3, 16-18)",
+      "writer": "manual",
+      "start": 77,
+      "end": 81,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "70-114",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): S2 front reordered/compressed; arcs split with OVAs 2/4/5 — anchor at 21"
+        }
+      ],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "55-62 rearranged (56-59 → OVA 1; 63-69 → OVA 3)",
+          "start": 55,
+          "end": 62
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "70-74, 75-76 (present-day frames)",
+          "start": 70,
+          "end": 76
+        }
+      ],
+      "after": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "81 (p.16-19), 82, 83 (p.1-10), 85 (p.17-18), 86 (p.1-11), 87 (p.3-6), 90 (p.3-6, 17-22)",
+          "start": 82,
+          "end": 90
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "91 (p.17-21), 92 (p.2-6, 8, 11-18), 93 (p.1-6, 10-18), 94, 95 (p.9-14), 97 (p.5-12)",
+          "start": 91,
+          "end": 95
+        }
+      ],
+      "partners": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "81 (p.16-19), 82, 83 (p.1-10), 85 (p.17-18), 86 (p.1-11), 87 (p.3-6), 90 (p.3-6, 17-22)",
+          "start": 82,
+          "end": 90,
+          "common": [
+            81
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 15,
+      "episode_title": "Let's Talk About the Past",
+      "episode_type": "canon",
+      "sentence": "81 (p.16-19), 82, 83 (p.1-10), 85 (p.17-18), 86 (p.1-11), 87 (p.3-6), 90 (p.3-6, 17-22)",
+      "wait": "worded_entry",
+      "why": "81 (p.16-19)",
+      "writer": "manual",
+      "start": 82,
+      "end": 90,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "83 (p.11-18), 84-85, 88-89",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): TV compression: OVA 2 carries 83 p.15-16, 84, 85 p.1-14; chs 88-89 are adapted nowhere (TV or OVA)."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "70-114",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): S2 front reordered/compressed; arcs split with OVAs 2/4/5 — anchor at 21"
+        }
+      ],
+      "before": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "70-74, 75-76 (present-day frames)",
+          "start": 70,
+          "end": 76
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "77 (p.2-3, 16-18), 78-80, 81 (p.2-13)",
+          "start": 77,
+          "end": 81
+        }
+      ],
+      "after": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "91 (p.17-21), 92 (p.2-6, 8, 11-18), 93 (p.1-6, 10-18), 94, 95 (p.9-14), 97 (p.5-12)",
+          "start": 91,
+          "end": 95
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "97-100",
+          "start": 97,
+          "end": 100
+        }
+      ],
+      "partners": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "77 (p.2-3, 16-18), 78-80, 81 (p.2-13)",
+          "start": 77,
+          "end": 81,
+          "common": [
+            81
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "The Great Plan to Infiltrate the Asahikawa 7th Division!!",
+      "episode_type": "canon",
+      "sentence": "91 (p.17-21), 92 (p.2-6, 8, 11-18), 93 (p.1-6, 10-18), 94, 95 (p.9-14), 97 (p.5-12)",
+      "wait": "worded_entry",
+      "why": "91 (p.17-21)",
+      "writer": "manual",
+      "start": 91,
+      "end": 95,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "96, 97 (p.5-12)",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Ch 96 'Clairvoyance' adapted nowhere; 97 p.5-12 shown as a look-ahead (episode is titled after ch 97) with ep17 adapting 97 in full - END kept at 95."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "70-114",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): S2 front reordered/compressed; arcs split with OVAs 2/4/5 — anchor at 21"
+        }
+      ],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "77 (p.2-3, 16-18), 78-80, 81 (p.2-13)",
+          "start": 77,
+          "end": 81
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "81 (p.16-19), 82, 83 (p.1-10), 85 (p.17-18), 86 (p.1-11), 87 (p.3-6), 90 (p.3-6, 17-22)",
+          "start": 82,
+          "end": 90
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "97-100",
+          "start": 97,
+          "end": 100
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "102 (p.2-5), 75-76 (flashback bulk)",
+          "start": 102,
+          "end": 102
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "97-100",
+          "start": 97,
+          "end": 100,
+          "common": [
+            97
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "Inside the Belly",
+      "episode_type": "canon",
+      "sentence": "97-100",
+      "wait": "shared_chapter",
+      "why": "97, also ep 16",
+      "writer": "manual",
+      "start": 97,
+      "end": 100,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "70-114",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): S2 front reordered/compressed; arcs split with OVAs 2/4/5 — anchor at 21"
+        }
+      ],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "81 (p.16-19), 82, 83 (p.1-10), 85 (p.17-18), 86 (p.1-11), 87 (p.3-6), 90 (p.3-6, 17-22)",
+          "start": 82,
+          "end": 90
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "91 (p.17-21), 92 (p.2-6, 8, 11-18), 93 (p.1-6, 10-18), 94, 95 (p.9-14), 97 (p.5-12)",
+          "start": 91,
+          "end": 95
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "102 (p.2-5), 75-76 (flashback bulk)",
+          "start": 102,
+          "end": 102
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "108 (p.11-12), 113 (p.11-19), 114 (p.4-6), 101 (p.10-18), 103 (p.5-15)",
+          "start": 113,
+          "end": 114
+        }
+      ],
+      "partners": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "91 (p.17-21), 92 (p.2-6, 8, 11-18), 93 (p.1-6, 10-18), 94, 95 (p.9-14), 97 (p.5-12)",
+          "start": 91,
+          "end": 95,
+          "common": [
+            97
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 18,
+      "episode_title": "Ani Nekko",
+      "episode_type": "canon",
+      "sentence": "102 (p.2-5), 75-76 (flashback bulk)",
+      "wait": "worded_entry",
+      "why": "102 (p.2-5)",
+      "writer": "manual",
+      "start": 102,
+      "end": 102,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "102 (p.2-5)",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Present-day frame only; the Lightning Bandit/O-Gin bulk (102, 104-107) is OVA 5 material."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "75-76",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Chs 75-76 are split: present-day frames (Inkarmat's arrival/prophecy, Tanigaki's departure) in ep13, the Tanigaki Matagi flashback bulk in ep18 behind a ch 102 (p.2-5) frame. Page split undocumented (fandom lists 75-76 unqualified on both pages). Replaces the generic {70-114} zone marker."
+        }
+      ],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "91 (p.17-21), 92 (p.2-6, 8, 11-18), 93 (p.1-6, 10-18), 94, 95 (p.9-14), 97 (p.5-12)",
+          "start": 91,
+          "end": 95
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "97-100",
+          "start": 97,
+          "end": 100
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "108 (p.11-12), 113 (p.11-19), 114 (p.4-6), 101 (p.10-18), 103 (p.5-15)",
+          "start": 113,
+          "end": 114
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "118 (p.16-18), 119 (p.1-3, 9), 120-124",
+          "start": 120,
+          "end": 124
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "70-74, 75-76 (present-day frames)",
+          "start": 70,
+          "end": 76,
+          "common": [
+            75,
+            76
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 19,
+      "episode_title": "Kamuy Hopunire",
+      "episode_type": "canon",
+      "sentence": "108 (p.11-12), 113 (p.11-19), 114 (p.4-6), 101 (p.10-18), 103 (p.5-15)",
+      "wait": "worded_entry",
+      "why": "108 (p.11-12)",
+      "writer": "manual",
+      "start": 113,
+      "end": 114,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "101 (p.10-18), 103 (p.5-15), 108 (p.11-12), 113 (p.11-19), 114 (p.4-6)",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Stitches Shiton-arc fragments (bulk 108-113 -> OVA 4) with non-monotonic backfill of 101/103 (Koito thread); 102 + 104-107 -> OVA 5. Everything page-level; nothing adapted in full."
+        }
+      ],
+      "before": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "97-100",
+          "start": 97,
+          "end": 100
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "102 (p.2-5), 75-76 (flashback bulk)",
+          "start": 102,
+          "end": 102
+        }
+      ],
+      "after": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "118 (p.16-18), 119 (p.1-3, 9), 120-124",
+          "start": 120,
+          "end": 124
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "~135-139 (through 138 'Loss' + 139 as cliffhanger)",
+          "start": 135,
+          "end": 139
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 21,
+      "episode_title": "The Sound of an Ambush",
+      "episode_type": "canon",
+      "sentence": "118 (p.16-18), 119 (p.1-3, 9), 120-124",
+      "wait": "worded_entry",
+      "why": "118 (p.16-18)",
+      "writer": "manual",
+      "start": 120,
+      "end": 124,
+      "notes": [],
+      "before": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "102 (p.2-5), 75-76 (flashback bulk)",
+          "start": 102,
+          "end": 102
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "108 (p.11-12), 113 (p.11-19), 114 (p.4-6), 101 (p.10-18), 103 (p.5-15)",
+          "start": 113,
+          "end": 114
+        }
+      ],
+      "after": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "~135-139 (through 138 'Loss' + 139 as cliffhanger)",
+          "start": 135,
+          "end": 139
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "140-143",
+          "start": 140,
+          "end": 143
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "Call Out",
+      "episode_type": "canon",
+      "sentence": "~135-139 (through 138 'Loss' + 139 as cliffhanger)",
+      "wait": "uncountable_entry",
+      "why": "~135-139 (through 138 'Loss' + 139 as cliffhanger) (no chapter span)",
+      "writer": "manual",
+      "start": 135,
+      "end": 139,
+      "notes": [],
+      "before": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "108 (p.11-12), 113 (p.11-19), 114 (p.4-6), 101 (p.10-18), 103 (p.5-15)",
+          "start": 113,
+          "end": 114
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "118 (p.16-18), 119 (p.1-3, 9), 120-124",
+          "start": 120,
+          "end": 124
+        }
+      ],
+      "after": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "140-143",
+          "start": 140,
+          "end": 143
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "144-147",
+          "start": 144,
+          "end": 147
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 28,
+      "episode_title": "The Immortal Sugimoto Harakiri Show",
+      "episode_type": "canon",
+      "sentence": "151 (p.2-10), 154 (p.8-19), 155-158",
+      "wait": "worded_entry",
+      "why": "151 (p.2-10)",
+      "writer": "manual",
+      "start": 151,
+      "end": 158,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "151 (p.11-18), 152-153, 154 (p.1-7)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): The Manslayer (Youichirou) block is lifted out of ep28's chapter run and aired as ep32 after the border-crossing arc; ep32's Karafuto-side frame is the tail of 170 (programming-cafe/Wikipedia summary)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "144-147",
+          "start": 144,
+          "end": 147
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "148-150",
+          "start": 148,
+          "end": 150
+        }
+      ],
+      "after": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "159-162",
+          "start": 159,
+          "end": 162
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "163-166",
+          "start": 163,
+          "end": 166
+        }
+      ],
+      "partners": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "151 (p.11-18), 152-153, 154 (p.1-7); frame: 170 (tail) [+171 (part) per programming-cafe]",
+          "start": 151,
+          "end": 170,
+          "common": [
+            151,
+            154
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 30,
+      "episode_title": "Bad Sign",
+      "episode_type": "canon",
+      "sentence": "163-166",
+      "wait": "shared_chapter",
+      "why": "166, also ep 31",
+      "writer": "manual",
+      "start": 163,
+      "end": 166,
+      "notes": [],
+      "before": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "151 (p.2-10), 154 (p.8-19), 155-158",
+          "start": 151,
+          "end": 158
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "159-162",
+          "start": 159,
+          "end": 162
+        }
+      ],
+      "after": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "166 (part), 167-170",
+          "start": 167,
+          "end": 170
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "151 (p.11-18), 152-153, 154 (p.1-7); frame: 170 (tail) [+171 (part) per programming-cafe]",
+          "start": 151,
+          "end": 170
+        }
+      ],
+      "partners": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "166 (part), 167-170",
+          "start": 167,
+          "end": 170,
+          "common": [
+            166
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 31,
+      "episode_title": "Meko Oyasi",
+      "episode_type": "canon",
+      "sentence": "166 (part), 167-170",
+      "wait": "worded_entry",
+      "why": "166 (part)",
+      "writer": "manual",
+      "start": 167,
+      "end": 170,
+      "notes": [],
+      "before": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "159-162",
+          "start": 159,
+          "end": 162
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "163-166",
+          "start": 163,
+          "end": 166
+        }
+      ],
+      "after": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "151 (p.11-18), 152-153, 154 (p.1-7); frame: 170 (tail) [+171 (part) per programming-cafe]",
+          "start": 151,
+          "end": 170
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "176 (p.8-20), 177-179",
+          "start": 176,
+          "end": 179
+        }
+      ],
+      "partners": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "163-166",
+          "start": 163,
+          "end": 166,
+          "common": [
+            166
+          ]
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "151 (p.11-18), 152-153, 154 (p.1-7); frame: 170 (tail) [+171 (part) per programming-cafe]",
+          "start": 151,
+          "end": 170,
+          "common": [
+            170
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 32,
+      "episode_title": "Manslayer",
+      "episode_type": "canon",
+      "sentence": "151 (p.11-18), 152-153, 154 (p.1-7); frame: 170 (tail) [+171 (part) per programming-cafe]",
+      "wait": "worded_entry",
+      "why": "151 (p.11-18)",
+      "writer": "manual",
+      "start": 151,
+      "end": 170,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "151 (p.11-18), 152-153, 154 (p.1-7)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): The Manslayer (Youichirou) block is lifted out of ep28's chapter run and aired as ep32 after the border-crossing arc; ep32's Karafuto-side frame is the tail of 170 (programming-cafe/Wikipedia summary)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "163-166",
+          "start": 163,
+          "end": 166
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "166 (part), 167-170",
+          "start": 167,
+          "end": 170
+        }
+      ],
+      "after": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "176 (p.8-20), 177-179",
+          "start": 176,
+          "end": 179
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "180-184",
+          "start": 180,
+          "end": 184
+        }
+      ],
+      "partners": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "166 (part), 167-170",
+          "start": 167,
+          "end": 170,
+          "common": [
+            170
+          ]
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "151 (p.2-10), 154 (p.8-19), 155-158",
+          "start": 151,
+          "end": 158,
+          "common": [
+            151,
+            154
+          ]
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "201-203, 171-172",
+          "start": 201,
+          "end": 203,
+          "common": [
+            171
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 33,
+      "episode_title": "Revolutionary",
+      "episode_type": "canon",
+      "sentence": "176 (p.8-20), 177-179",
+      "wait": "worded_entry",
+      "why": "176 (p.8-20)",
+      "writer": "manual",
+      "start": 176,
+      "end": 179,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "171-175, 176 (p.1-7)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): S3 skips the Hokkaido-side Sekiya ('Pet Monster') arc, vol 18; S4 eps 37-38 adapt it as a B-plot/backfill."
+        }
+      ],
+      "before": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "166 (part), 167-170",
+          "start": 167,
+          "end": 170
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "151 (p.11-18), 152-153, 154 (p.1-7); frame: 170 (tail) [+171 (part) per programming-cafe]",
+          "start": 151,
+          "end": 170
+        }
+      ],
+      "after": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "180-184",
+          "start": 180,
+          "end": 184
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "184 (part), 185-189",
+          "start": 185,
+          "end": 189
+        }
+      ],
+      "partners": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "173-175, 176 (p.1-7)",
+          "start": 173,
+          "end": 176,
+          "common": [
+            176
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 34,
+      "episode_title": "Catching Up to the Wolf",
+      "episode_type": "canon",
+      "sentence": "180-184",
+      "wait": "shared_chapter",
+      "why": "184, also ep 35",
+      "writer": "manual",
+      "start": 180,
+      "end": 184,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "171-175, 176 (p.1-7)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): S3 skips the Hokkaido-side Sekiya ('Pet Monster') arc, vol 18; S4 eps 37-38 adapt it as a B-plot/backfill."
+        }
+      ],
+      "before": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "151 (p.11-18), 152-153, 154 (p.1-7); frame: 170 (tail) [+171 (part) per programming-cafe]",
+          "start": 151,
+          "end": 170
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "176 (p.8-20), 177-179",
+          "start": 176,
+          "end": 179
+        }
+      ],
+      "after": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "184 (part), 185-189",
+          "start": 185,
+          "end": 189
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "189 (part), 190, 191 (p.1-12), 192 (p.8-18), 196 (p.1-8, 14-18), 197 (p.1-9), 200 (p.16-20), 201 (p.1-2)",
+          "start": 190,
+          "end": 200
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "184 (part), 185-189",
+          "start": 185,
+          "end": 189,
+          "common": [
+            184
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 35,
+      "episode_title": "Sin and Impurity",
+      "episode_type": "canon",
+      "sentence": "184 (part), 185-189",
+      "wait": "worded_entry",
+      "why": "184 (part)",
+      "writer": "manual",
+      "start": 185,
+      "end": 189,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "171-175, 176 (p.1-7)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): S3 skips the Hokkaido-side Sekiya ('Pet Monster') arc, vol 18; S4 eps 37-38 adapt it as a B-plot/backfill."
+        }
+      ],
+      "before": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "176 (p.8-20), 177-179",
+          "start": 176,
+          "end": 179
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "180-184",
+          "start": 180,
+          "end": 184
+        }
+      ],
+      "after": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "189 (part), 190, 191 (p.1-12), 192 (p.8-18), 196 (p.1-8, 14-18), 197 (p.1-9), 200 (p.16-20), 201 (p.1-2)",
+          "start": 190,
+          "end": 200
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "201-203, 171-172",
+          "start": 201,
+          "end": 203
+        }
+      ],
+      "partners": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "180-184",
+          "start": 180,
+          "end": 184,
+          "common": [
+            184
+          ]
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "189 (part), 190, 191 (p.1-12), 192 (p.8-18), 196 (p.1-8, 14-18), 197 (p.1-9), 200 (p.16-20), 201 (p.1-2)",
+          "start": 190,
+          "end": 200,
+          "common": [
+            189
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 36,
+      "episode_title": "To Live",
+      "episode_type": "canon",
+      "sentence": "189 (part), 190, 191 (p.1-12), 192 (p.8-18), 196 (p.1-8, 14-18), 197 (p.1-9), 200 (p.16-20), 201 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "189 (part)",
+      "writer": "manual",
+      "start": 190,
+      "end": 200,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "191 (p.1-12), 192 (p.8-18), 196 (p.1-8, 14-18), 197 (p.1-9), 200 (p.16-20), 201 (p.1-2)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): S3-finale epilogue montage skims vol 20; S4 eps 39-40 adapt 191-200 in full and ep37 opens with 201."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "171-175, 176 (p.1-7)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): S3 skips the Hokkaido-side Sekiya ('Pet Monster') arc, vol 18; S4 eps 37-38 adapt it as a B-plot/backfill."
+        }
+      ],
+      "before": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "180-184",
+          "start": 180,
+          "end": 184
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "184 (part), 185-189",
+          "start": 185,
+          "end": 189
+        }
+      ],
+      "after": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "201-203, 171-172",
+          "start": 201,
+          "end": 203
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "173-175, 176 (p.1-7)",
+          "start": 173,
+          "end": 176
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "184 (part), 185-189",
+          "start": 185,
+          "end": 189,
+          "common": [
+            189
+          ]
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "201-203, 171-172",
+          "start": 201,
+          "end": 203,
+          "common": [
+            201
+          ]
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "191-196, 201 (part)",
+          "start": 191,
+          "end": 196,
+          "common": [
+            191,
+            192,
+            196,
+            201
+          ]
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "197 (p.10-17), 198-200, 281 (graft)",
+          "start": 197,
+          "end": 200,
+          "common": [
+            197,
+            200
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 37,
+      "episode_title": "Rushin' Outta Russia",
+      "episode_type": "canon",
+      "sentence": "201-203, 171-172",
+      "wait": "outside_start_end",
+      "why": "171 outside 201 to 203",
+      "writer": "manual",
+      "start": 201,
+      "end": 203,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "171-172",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Vol-18 Kadokura/Kirawus vs Sekiya chapters interleaved with the mainline 201-203 (Wikipedia S4: 'chapters 171-172; 201-244')."
+        }
+      ],
+      "before": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "184 (part), 185-189",
+          "start": 185,
+          "end": 189
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "189 (part), 190, 191 (p.1-12), 192 (p.8-18), 196 (p.1-8, 14-18), 197 (p.1-9), 200 (p.16-20), 201 (p.1-2)",
+          "start": 190,
+          "end": 200
+        }
+      ],
+      "after": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "173-175, 176 (p.1-7)",
+          "start": 173,
+          "end": 176
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "191-196, 201 (part)",
+          "start": 191,
+          "end": 196
+        }
+      ],
+      "partners": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "189 (part), 190, 191 (p.1-12), 192 (p.8-18), 196 (p.1-8, 14-18), 197 (p.1-9), 200 (p.16-20), 201 (p.1-2)",
+          "start": 190,
+          "end": 200,
+          "common": [
+            201
+          ]
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "191-196, 201 (part)",
+          "start": 191,
+          "end": 196,
+          "common": [
+            201
+          ]
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "151 (p.11-18), 152-153, 154 (p.1-7); frame: 170 (tail) [+171 (part) per programming-cafe]",
+          "start": 151,
+          "end": 170,
+          "common": [
+            171
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 38,
+      "episode_title": "Cocoon",
+      "episode_type": "canon",
+      "sentence": "173-175, 176 (p.1-7)",
+      "wait": "worded_entry",
+      "why": "176 (p.1-7)",
+      "writer": "manual",
+      "start": 173,
+      "end": 176,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "173-175, 176 (p.1-7)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Backfill of the S3 skip; mainline position stays 203 (ep37)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "189 (part), 190, 191 (p.1-12), 192 (p.8-18), 196 (p.1-8, 14-18), 197 (p.1-9), 200 (p.16-20), 201 (p.1-2)",
+          "start": 190,
+          "end": 200
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "201-203, 171-172",
+          "start": 201,
+          "end": 203
+        }
+      ],
+      "after": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "191-196, 201 (part)",
+          "start": 191,
+          "end": 196
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "197 (p.10-17), 198-200, 281 (graft)",
+          "start": 197,
+          "end": 200
+        }
+      ],
+      "partners": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "176 (p.8-20), 177-179",
+          "start": 176,
+          "end": 179,
+          "common": [
+            176
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 39,
+      "episode_title": "The Smell of Sulfur",
+      "episode_type": "canon",
+      "sentence": "191-196, 201 (part)",
+      "wait": "worded_entry",
+      "why": "201 (part)",
+      "writer": "manual",
+      "start": 191,
+      "end": 196,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "191-196, 201 (part)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Backfill of the vol-20 chapters skimmed in ep36; mainline position stays 203."
+        }
+      ],
+      "before": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "201-203, 171-172",
+          "start": 201,
+          "end": 203
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "173-175, 176 (p.1-7)",
+          "start": 173,
+          "end": 176
+        }
+      ],
+      "after": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "197 (p.10-17), 198-200, 281 (graft)",
+          "start": 197,
+          "end": 200
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "204-206",
+          "start": 204,
+          "end": 206
+        }
+      ],
+      "partners": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "201-203, 171-172",
+          "start": 201,
+          "end": 203,
+          "common": [
+            201
+          ]
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "189 (part), 190, 191 (p.1-12), 192 (p.8-18), 196 (p.1-8, 14-18), 197 (p.1-9), 200 (p.16-20), 201 (p.1-2)",
+          "start": 190,
+          "end": 200,
+          "common": [
+            191,
+            192,
+            196,
+            201
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 40,
+      "episode_title": "Spoiled Rich Kid",
+      "episode_type": "canon",
+      "sentence": "197 (p.10-17), 198-200, 281 (graft)",
+      "wait": "worded_entry",
+      "why": "197 (p.10-17)",
+      "writer": "manual",
+      "start": 197,
+      "end": 200,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "281",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): A scene from ch 281 'The Person From Hakodate' (Heiji Koito with Tsurumi at the Hakodate consulate, vol 29) pulled forward into the Koito flashback (fandom ep40 page only; consistent with the chapter's content)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "173-175, 176 (p.1-7)",
+          "start": 173,
+          "end": 176
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "191-196, 201 (part)",
+          "start": 191,
+          "end": 196
+        }
+      ],
+      "after": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "204-206",
+          "start": 204,
+          "end": 206
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "207-210, 211 (p.1-5)",
+          "start": 207,
+          "end": 210
+        }
+      ],
+      "partners": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "189 (part), 190, 191 (p.1-12), 192 (p.8-18), 196 (p.1-8, 14-18), 197 (p.1-9), 200 (p.16-20), 201 (p.1-2)",
+          "start": 190,
+          "end": 200,
+          "common": [
+            197,
+            200
+          ]
+        },
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "278-282",
+          "start": 278,
+          "end": 282,
+          "common": [
+            281
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 42,
+      "episode_title": "Sweet Lies",
+      "episode_type": "canon",
+      "sentence": "207-210, 211 (p.1-5)",
+      "wait": "worded_entry",
+      "why": "211 (p.1-5)",
+      "writer": "manual",
+      "start": 207,
+      "end": 210,
+      "notes": [],
+      "before": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "197 (p.10-17), 198-200, 281 (graft)",
+          "start": 197,
+          "end": 200
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "204-206",
+          "start": 204,
+          "end": 206
+        }
+      ],
+      "after": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "211 (p.6-17), 212, 213 (p.2-17), 214 (p.1-15), 215 (p.3-15), 216 (p.15, 18), 217 (p.2-3)",
+          "start": 211,
+          "end": 215
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "217 (p.4, 9-17), 218-221",
+          "start": 217,
+          "end": 221
+        }
+      ],
+      "partners": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "211 (p.6-17), 212, 213 (p.2-17), 214 (p.1-15), 215 (p.3-15), 216 (p.15, 18), 217 (p.2-3)",
+          "start": 211,
+          "end": 215,
+          "common": [
+            211
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 43,
+      "episode_title": "Fleeing Karafuto",
+      "episode_type": "canon",
+      "sentence": "211 (p.6-17), 212, 213 (p.2-17), 214 (p.1-15), 215 (p.3-15), 216 (p.15, 18), 217 (p.2-3)",
+      "wait": "worded_entry",
+      "why": "211 (p.6-17)",
+      "writer": "manual",
+      "start": 211,
+      "end": 215,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "216",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Ch 216 'Mysterious White Bear' reduced to two pages (p.15, 18); 217 p.2-3 shown as a teaser."
+        }
+      ],
+      "before": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "204-206",
+          "start": 204,
+          "end": 206
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "207-210, 211 (p.1-5)",
+          "start": 207,
+          "end": 210
+        }
+      ],
+      "after": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "217 (p.4, 9-17), 218-221",
+          "start": 217,
+          "end": 221
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "222, 224 (p.5-18), 225, 226 (p.3-18), 227 (p.1-12)",
+          "start": 222,
+          "end": 227
+        }
+      ],
+      "partners": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "207-210, 211 (p.1-5)",
+          "start": 207,
+          "end": 210,
+          "common": [
+            211
+          ]
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "217 (p.4, 9-17), 218-221",
+          "start": 217,
+          "end": 221,
+          "common": [
+            217
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 44,
+      "episode_title": "Brown Bear Man",
+      "episode_type": "canon",
+      "sentence": "217 (p.4, 9-17), 218-221",
+      "wait": "worded_entry",
+      "why": "217 (p.4, 9-17)",
+      "writer": "manual",
+      "start": 217,
+      "end": 221,
+      "notes": [],
+      "before": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "207-210, 211 (p.1-5)",
+          "start": 207,
+          "end": 210
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "211 (p.6-17), 212, 213 (p.2-17), 214 (p.1-15), 215 (p.3-15), 216 (p.15, 18), 217 (p.2-3)",
+          "start": 211,
+          "end": 215
+        }
+      ],
+      "after": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "222, 224 (p.5-18), 225, 226 (p.3-18), 227 (p.1-12)",
+          "start": 222,
+          "end": 227
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "227 (p.13-17), 229-231, 232 (p.1-10)",
+          "start": 229,
+          "end": 232
+        }
+      ],
+      "partners": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "211 (p.6-17), 212, 213 (p.2-17), 214 (p.1-15), 215 (p.3-15), 216 (p.15, 18), 217 (p.2-3)",
+          "start": 211,
+          "end": 215,
+          "common": [
+            217
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 45,
+      "episode_title": "Partner in Crime",
+      "episode_type": "canon",
+      "sentence": "222, 224 (p.5-18), 225, 226 (p.3-18), 227 (p.1-12)",
+      "wait": "worded_entry",
+      "why": "224 (p.5-18)",
+      "writer": "manual",
+      "start": 222,
+      "end": 227,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "223, 228",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Ch 223 'Nikaidou Cheers Up' skipped by TV; ch 228 'Shima-enaga' skipped by TV and adapted in OVA 5 (AniList 194872)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "211 (p.6-17), 212, 213 (p.2-17), 214 (p.1-15), 215 (p.3-15), 216 (p.15, 18), 217 (p.2-3)",
+          "start": 211,
+          "end": 215
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "217 (p.4, 9-17), 218-221",
+          "start": 217,
+          "end": 221
+        }
+      ],
+      "after": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "227 (p.13-17), 229-231, 232 (p.1-10)",
+          "start": 229,
+          "end": 232
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "232 (p.11-18), 233-236",
+          "start": 232,
+          "end": 236
+        }
+      ],
+      "partners": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "227 (p.13-17), 229-231, 232 (p.1-10)",
+          "start": 229,
+          "end": 232,
+          "common": [
+            227
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 46,
+      "episode_title": "Perfect Mother",
+      "episode_type": "canon",
+      "sentence": "227 (p.13-17), 229-231, 232 (p.1-10)",
+      "wait": "worded_entry",
+      "why": "227 (p.13-17)",
+      "writer": "manual",
+      "start": 229,
+      "end": 232,
+      "notes": [],
+      "before": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "217 (p.4, 9-17), 218-221",
+          "start": 217,
+          "end": 221
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "222, 224 (p.5-18), 225, 226 (p.3-18), 227 (p.1-12)",
+          "start": 222,
+          "end": 227
+        }
+      ],
+      "after": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "232 (p.11-18), 233-236",
+          "start": 232,
+          "end": 236
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "237-240",
+          "start": 237,
+          "end": 240
+        }
+      ],
+      "partners": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "222, 224 (p.5-18), 225, 226 (p.3-18), 227 (p.1-12)",
+          "start": 222,
+          "end": 227,
+          "common": [
+            227
+          ]
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "232 (p.11-18), 233-236",
+          "start": 232,
+          "end": 236,
+          "common": [
+            232
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 47,
+      "episode_title": "Steamship",
+      "episode_type": "canon",
+      "sentence": "232 (p.11-18), 233-236",
+      "wait": "worded_entry",
+      "why": "232 (p.11-18)",
+      "writer": "manual",
+      "start": 232,
+      "end": 236,
+      "notes": [],
+      "before": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "222, 224 (p.5-18), 225, 226 (p.3-18), 227 (p.1-12)",
+          "start": 222,
+          "end": 227
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "227 (p.13-17), 229-231, 232 (p.1-10)",
+          "start": 229,
+          "end": 232
+        }
+      ],
+      "after": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "237-240",
+          "start": 237,
+          "end": 240
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "241-243, 244 (p.4-8)",
+          "start": 241,
+          "end": 243
+        }
+      ],
+      "partners": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "227 (p.13-17), 229-231, 232 (p.1-10)",
+          "start": 229,
+          "end": 232,
+          "common": [
+            232
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 49,
+      "episode_title": "The Vanished Kamuy",
+      "episode_type": "canon",
+      "sentence": "241-243, 244 (p.4-8)",
+      "wait": "worded_entry",
+      "why": "244 (p.4-8)",
+      "writer": "manual",
+      "start": 241,
+      "end": 243,
+      "notes": [],
+      "before": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "232 (p.11-18), 233-236",
+          "start": 232,
+          "end": 236
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "237-240",
+          "start": 237,
+          "end": 240
+        }
+      ],
+      "after": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "244-248",
+          "start": 244,
+          "end": 248
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "249-253",
+          "start": 249,
+          "end": 253
+        }
+      ],
+      "partners": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "244-248",
+          "start": 244,
+          "end": 248,
+          "common": [
+            244
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 50,
+      "episode_title": "Town of Reunions",
+      "episode_type": "canon",
+      "sentence": "244-248",
+      "wait": "shared_chapter",
+      "why": "244, also ep 49",
+      "writer": "manual",
+      "start": 244,
+      "end": 248,
+      "notes": [],
+      "before": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "237-240",
+          "start": 237,
+          "end": 240
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "241-243, 244 (p.4-8)",
+          "start": 241,
+          "end": 243
+        }
+      ],
+      "after": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "249-253",
+          "start": 249,
+          "end": 253
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "254-258 (first half)",
+          "start": 254,
+          "end": 258
+        }
+      ],
+      "partners": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "241-243, 244 (p.4-8)",
+          "start": 241,
+          "end": 243,
+          "common": [
+            244
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 52,
+      "episode_title": "Tokushirou-san's Number One",
+      "episode_type": "canon",
+      "sentence": "254-258 (first half)",
+      "wait": "worded_entry",
+      "why": "254-258 (first half)",
+      "writer": "manual",
+      "start": 254,
+      "end": 258,
+      "notes": [],
+      "before": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "244-248",
+          "start": 244,
+          "end": 248
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "249-253",
+          "start": 249,
+          "end": 253
+        }
+      ],
+      "after": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "258 (latter half), 259-263",
+          "start": 258,
+          "end": 263
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "264-267",
+          "start": 264,
+          "end": 267
+        }
+      ],
+      "partners": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "258 (latter half), 259-263",
+          "start": 258,
+          "end": 263,
+          "common": [
+            258
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 53,
+      "episode_title": "Making a Homeland",
+      "episode_type": "canon",
+      "sentence": "258 (latter half), 259-263",
+      "wait": "worded_entry",
+      "why": "258 (latter half)",
+      "writer": "manual",
+      "start": 258,
+      "end": 263,
+      "notes": [],
+      "before": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "249-253",
+          "start": 249,
+          "end": 253
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "254-258 (first half)",
+          "start": 254,
+          "end": 258
+        }
+      ],
+      "after": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "264-267",
+          "start": 264,
+          "end": 267
+        },
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "268-271 (271 split with ep56)",
+          "start": 268,
+          "end": 271
+        }
+      ],
+      "partners": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "254-258 (first half)",
+          "start": 254,
+          "end": 258,
+          "common": [
+            258
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 55,
+      "episode_title": "The Cause of Everything",
+      "episode_type": "canon",
+      "sentence": "268-271 (271 split with ep56)",
+      "wait": "worded_entry",
+      "why": "268-271 (271 split with ep56)",
+      "writer": "manual",
+      "start": 268,
+      "end": 271,
+      "notes": [],
+      "before": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "258 (latter half), 259-263",
+          "start": 258,
+          "end": 263
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "264-267",
+          "start": 264,
+          "end": 267
+        }
+      ],
+      "after": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "271 (part), 272-274",
+          "start": 272,
+          "end": 274
+        },
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "275-277",
+          "start": 275,
+          "end": 277
+        }
+      ],
+      "partners": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "271 (part), 272-274",
+          "start": 272,
+          "end": 274,
+          "common": [
+            271
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 56,
+      "episode_title": "Ipopte",
+      "episode_type": "canon",
+      "sentence": "271 (part), 272-274",
+      "wait": "worded_entry",
+      "why": "271 (part)",
+      "writer": "manual",
+      "start": 272,
+      "end": 274,
+      "notes": [],
+      "before": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "264-267",
+          "start": 264,
+          "end": 267
+        },
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "268-271 (271 split with ep56)",
+          "start": 268,
+          "end": 271
+        }
+      ],
+      "after": [
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "275-277",
+          "start": 275,
+          "end": 277
+        },
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "278-282",
+          "start": 278,
+          "end": 282
+        }
+      ],
+      "partners": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "268-271 (271 split with ep56)",
+          "start": 268,
+          "end": 271,
+          "common": [
+            271
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 58,
+      "episode_title": "Starting Gun of Resolve",
+      "episode_type": "canon",
+      "sentence": "278-282",
+      "wait": "shared_chapter",
+      "why": "281, also ep 40",
+      "writer": "manual",
+      "start": 278,
+      "end": 282,
+      "notes": [],
+      "before": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "271 (part), 272-274",
+          "start": 272,
+          "end": 274
+        },
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "275-277",
+          "start": 275,
+          "end": 277
+        }
+      ],
+      "after": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "283-287",
+          "start": 283,
+          "end": 287
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "288-292",
+          "start": 288,
+          "end": 292
+        }
+      ],
+      "partners": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "197 (p.10-17), 198-200, 281 (graft)",
+          "start": 197,
+          "end": 200,
+          "common": [
+            281
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 61,
+      "episode_title": "Bushido",
+      "episode_type": "canon",
+      "sentence": "293-298 (298 split with ep62)",
+      "wait": "worded_entry",
+      "why": "293-298 (298 split with ep62)",
+      "writer": "manual",
+      "start": 293,
+      "end": 298,
+      "notes": [],
+      "before": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "283-287",
+          "start": 283,
+          "end": 287
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "288-292",
+          "start": 288,
+          "end": 292
+        }
+      ],
+      "after": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "298-302",
+          "start": 298,
+          "end": 302
+        }
+      ],
+      "partners": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "298-302",
+          "start": 298,
+          "end": 302,
+          "common": [
+            298
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 62,
+      "episode_title": "Daughter of Wilk",
+      "episode_type": "canon",
+      "sentence": "298-302",
+      "wait": "shared_chapter",
+      "why": "298, also ep 61",
+      "writer": "manual",
+      "start": 298,
+      "end": 302,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "303-314",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Not a divergence: the Final Season stops at ch 302; chapters 303-314 are reserved for the announced 'Golden Kamuy: Saishuushou - Bousou Ressha-hen' (AniList 210073, winter 2026/27)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "288-292",
+          "start": 288,
+          "end": 292
+        },
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "293-298 (298 split with ep62)",
+          "start": 293,
+          "end": 298
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "293-298 (298 split with ep62)",
+          "start": 293,
+          "end": 298,
+          "common": [
+            298
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

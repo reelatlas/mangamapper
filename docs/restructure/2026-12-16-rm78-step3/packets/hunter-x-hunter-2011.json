@@ -1,0 +1,325 @@
+{
+  "series_id": "hunter-x-hunter-2011",
+  "title": "Hunter x Hunter (2011)",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 82,
+      "episode_title": "Kite × And × Slots",
+      "episode_type": "canon",
+      "sentence": "192-194",
+      "wait": "shared_chapter",
+      "why": "194, also ep 83",
+      "writer": "afg",
+      "start": 192,
+      "end": 194,
+      "notes": [],
+      "before": [
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 190
+        },
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "191-192",
+          "start": 191,
+          "end": 192
+        }
+      ],
+      "after": [
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "288 (p.9-10), 194 (p.6-7, 10-15), 195-196",
+          "start": 195,
+          "end": 196
+        },
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "197-198",
+          "start": 197,
+          "end": 198
+        }
+      ],
+      "partners": [
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "191-192",
+          "start": 191,
+          "end": 192,
+          "common": [
+            192
+          ]
+        },
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "288 (p.9-10), 194 (p.6-7, 10-15), 195-196",
+          "start": 195,
+          "end": 196,
+          "common": [
+            194
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 83,
+      "episode_title": "Inspiration × To × Evolve",
+      "episode_type": "canon",
+      "sentence": "288 (p.9-10), 194 (p.6-7, 10-15), 195-196",
+      "wait": "worded_entry",
+      "why": "288 (p.9-10)",
+      "writer": "manual",
+      "start": 195,
+      "end": 196,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "288 (p.9-10)",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): page-level refinement of the stored {288} graft annotation: exactly ch 288 p.9-10 (Netero's phone call with the world leaders), a flash-forward of material whose linear adaptation is eps 121-122; ch 288's reverse map accordingly lists only eps 121-122"
+        }
+      ],
+      "before": [
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "191-192",
+          "start": 191,
+          "end": 192
+        },
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "192-194",
+          "start": 192,
+          "end": 194
+        }
+      ],
+      "after": [
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "197-198",
+          "start": 197,
+          "end": 198
+        },
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "198-199",
+          "start": 198,
+          "end": 199
+        }
+      ],
+      "partners": [
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "192-194",
+          "start": 192,
+          "end": 194,
+          "common": [
+            194
+          ]
+        },
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "286-290",
+          "start": 286,
+          "end": 290,
+          "common": [
+            288
+          ]
+        },
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "287-288, 290",
+          "start": 290,
+          "end": 290,
+          "common": [
+            288
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 121,
+      "episode_title": "Defeat × And × Dignity",
+      "episode_type": "canon",
+      "sentence": "286-290",
+      "wait": "shared_chapter",
+      "why": "287, also ep 122",
+      "writer": "afg",
+      "start": 286,
+      "end": 290,
+      "notes": [],
+      "before": [
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "281-283",
+          "start": 281,
+          "end": 283
+        },
+        {
+          "episode": 120,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 286
+        }
+      ],
+      "after": [
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "287-288, 290",
+          "start": 290,
+          "end": 290
+        },
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "293-294",
+          "start": 293,
+          "end": 294
+        }
+      ],
+      "partners": [
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "287-288, 290",
+          "start": 290,
+          "end": 290,
+          "common": [
+            287,
+            288,
+            290
+          ]
+        },
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "290-291, 293-295",
+          "start": 294,
+          "end": 295,
+          "common": [
+            290
+          ]
+        },
+        {
+          "episode": 127,
+          "episode_type": "canon",
+          "sentence": "289, 299-300",
+          "start": 299,
+          "end": 300,
+          "common": [
+            289
+          ]
+        },
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "288 (p.9-10), 194 (p.6-7, 10-15), 195-196",
+          "start": 195,
+          "end": 196,
+          "common": [
+            288
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 122,
+      "episode_title": "Pose × And × Name",
+      "episode_type": "canon",
+      "sentence": "287-288, 290",
+      "wait": "outside_start_end",
+      "why": "287 outside 290 to 290",
+      "writer": "afg",
+      "start": 290,
+      "end": 290,
+      "notes": [],
+      "before": [
+        {
+          "episode": 120,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 286
+        },
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "286-290",
+          "start": 286,
+          "end": 290
+        }
+      ],
+      "after": [
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "293-294",
+          "start": 293,
+          "end": 294
+        },
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "290-291, 293-295",
+          "start": 294,
+          "end": 295
+        }
+      ],
+      "partners": [
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "286-290",
+          "start": 286,
+          "end": 290,
+          "common": [
+            287,
+            288,
+            290
+          ]
+        },
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "290-291, 293-295",
+          "start": 294,
+          "end": 295,
+          "common": [
+            290
+          ]
+        },
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "288 (p.9-10), 194 (p.6-7, 10-15), 195-196",
+          "start": 195,
+          "end": 196,
+          "common": [
+            288
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

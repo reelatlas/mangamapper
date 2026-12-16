@@ -1,0 +1,182 @@
+{
+  "series_id": "beelzebub",
+  "title": "Beelzebub",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 34,
+      "episode_title": "Maids Completely Rustling",
+      "episode_type": "mixed",
+      "sentence": "69 (the festival-opening and maid-cafe pages; ch 69's pre-match tail is ep 35's)",
+      "wait": "worded_entry",
+      "why": "69 (the festival-opening and maid-cafe pages; ch 69's pre-match tail is ep 35's)",
+      "writer": "manual",
+      "start": 69,
+      "end": 69,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "69",
+          "note": "weight: SIGNIFICANT (this is the ORIGINAL half, recorded so the mixed typing is auditable) — the episode's own plot is not in the manga. Bandai Channel: Yamamura arrives to report how packed the Rokkisei's rival cafe is, whereupon the 知将 Furuichi rises and 「メイド喫茶プレゼンテッドバイ古市」 opens for business; en-WP adds that Azusa and her friends obey Furuichi blindly, that he press-gangs the Red Tails into maid uniforms by calling it a preliminary battle against the Six Holy Knights' cafe, and that Hilda remodels the place and personally disciplines the rowdy Teimo High guests. In ch 69 the cafe is simply a place Furuichi is loitering, and it is Shinjo and the Rokkisei — not Hilda — who deal with the Teimo thug. ja-Wikipedia bolds バブ34 under its stated legend for anime-original subtitles while leaving 33 and 35-38 unbold, and animefillerguide appends '*Filler' to the row. Story-carrying original share + a significant source share in one episode = mixed under T28. [batch 21 wave 3 (2026-09-04; the ep-112 holes + the last STRONG type rows; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "69 (the festival-opening and maid-cafe pages; the pre-match tail is ep 35's)",
+          "note": "weight: SIGNIFICANT — because it is a scene, it is FIRST-TIME, and it is adapted in this episode and no other. The fandom's Rokkisei-Arc page footnotes the beats to '<ref>Beelzebub manga; Chapter 69</ref>': the festival begins, Teimo Tech thugs turn up, Aoi and the Red Tail wait in their PE kit for the late boys, Furuichi is found holed up at the Saint Ishiyama Maid Cafe with female students and Hilda around him, a Teimo thug harasses one of the cafe's girls, and the Rokkisei put the thugs down. Bandai Channel's official synopsis for ep 34 opens on the identical situation ('聖石矢魔学園祭当日…古市に至っては山村のクラスが出展しているメイド喫茶に入り浸る始末'). Ep 35 does not re-show any of it — b-ch's ep 35 text and en-WP's summary both start on the volleyball match — so ep 35's share of ch 69 is the chapter's pre-match tail. Material is NEW. This is the segment that makes the row mixed rather than filler and that carries the anchor; ch 69 straddles the episode boundary and ep 35 finishes it. [batch 21 wave 3 (2026-09-04; the ep-112 holes + the last STRONG type rows; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "61-64",
+          "start": 61,
+          "end": 64
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "64-68",
+          "start": 64,
+          "end": 68
+        }
+      ],
+      "after": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "69-73",
+          "start": 69,
+          "end": 73
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "77-80",
+          "start": 77,
+          "end": 80
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "69-73",
+          "start": 69,
+          "end": 73,
+          "common": [
+            69
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 35,
+      "episode_title": "The Time to Start the Match",
+      "episode_type": "canon",
+      "sentence": "69-73",
+      "wait": "shared_chapter",
+      "why": "69, also ep 34",
+      "writer": "afg",
+      "start": 69,
+      "end": 73,
+      "notes": [],
+      "before": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "64-68",
+          "start": 64,
+          "end": 68
+        },
+        {
+          "episode": 34,
+          "episode_type": "mixed",
+          "sentence": "69 (the festival-opening and maid-cafe pages; ch 69's pre-match tail is ep 35's)",
+          "start": 69,
+          "end": 69
+        }
+      ],
+      "after": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "77-80",
+          "start": 77,
+          "end": 80
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "79-82",
+          "start": 80,
+          "end": 82
+        }
+      ],
+      "partners": [
+        {
+          "episode": 34,
+          "episode_type": "mixed",
+          "sentence": "69 (the festival-opening and maid-cafe pages; ch 69's pre-match tail is ep 35's)",
+          "start": 69,
+          "end": 69,
+          "common": [
+            69
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 58,
+      "episode_title": "Akumano Academy Has Opened",
+      "episode_type": "canon",
+      "sentence": "116-118, 123 (graft)",
+      "wait": "worded_entry",
+      "why": "123 (graft)",
+      "writer": "manual",
+      "start": 116,
+      "end": 118,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "116",
+          "note": "weight: WEIGHTLESS under T28's faithfulness clause — cuts and small additions inside an adapted chapter, recorded for audit only. ch 116 opens with Furuichi training on a cliff under Lamia and Alaindelon and fantasising about girls (arc page + the chapter's cast list); the episode's cast list contains neither Lamia nor Alaindelon, so that opening is CUT and ep 58 starts from ch 116's Oga's-house scene. The anime also adds an exposition line for Hilda after six filler episodes — the review blog records it as 「長いこと名前が出てないから忘れてるかもしれんが、貴様はベヘモット３４柱師団に狙われてるんだぞ！」 (his paraphrase) and thanks her for the 'polite explanation' — and puts Oga's mother in the house scene. The episode also opens on a short flashback (its cast list marks Oga, Nāga, Beelzebub and Hilda '(flashback)') to the ep-48 battle: re-shown material of a chapter already covered, weightless in the standing. None of this touches the canon typing; the episode's plot is chs 116-118. [batch 22 wave 3, verified R24, Sean ruled 2026-09-05 — WAVE3-RECOVERY.md]"
+        },
+        {
+          "kind": "graft",
+          "chapters": "123",
+          "note": "weight: SLIVER — because it is a roster scene pulled forward out of order that does not carry this episode's plot, and it is FIRST-TIME material, not a duplicate. ch 123 「悪魔野HR」 (19 pp) is the Akumano Academy homeroom: Takahashi in front of a class of Pillar Generals — Kne, Labed, Basilisk, Salamander, Yata, Vritra, Ananta, Lindworm, Agiel, Odonel, Quetzalcoatl — with En, Jabberwock and Behemoth. Ep 58's own cast list carries Takahashi, Kne, Labed, Basilisk, Salamander, Yata, Ananta and Quetzalcoatl, and NONE of those characters appears in chs 116, 117, 118, 119, 120 or 121; the fandom's ch 123 page returns the tie in the other direction with `episode = [[Akumano Academy Has Opened|58]]`. The episode is named for the school opening, and this is the scene that shows it. NO EPISODE ADAPTS CH 123 PROPERLY — the anime stops at ep 60 (an original finale) and ch 122 and chs 124+ are never adapted at all — so the note cannot name a later home for these pages; that is the honest state, not an omission. IT DOES NOT MOVE THE END: chs 119-122 sit between this graft and the episode's running-order END of 118, and 119-121 are ep 59's while 122 is adapted nowhere, so positioning ep 58 at 123 would mark four chapters read that are not (A4; A44 — a fragment is position-less). MangaUpdates independently ends this entry's coverage at 'Vol 14, Chap 121'. SOURCE HONESTY: the chapter NUMBER 123 comes from one lineage (beelzebub.fandom's chapter page and episode infobox; animefillerguide's row 58 prints '116, 117, 118, 123' but AFG on this series is the fandom's field copied verbatim, so it is not a second source). What corroborates it independently of the number is the cast list's ch-123-exclusive roster, which no other adapted chapter can supply. Neither Bandai Channel's nor thetv.jp's synopsis mentions the classroom — but both are three-sentence teasers, and the episode's 55 adapted pages (116+117+118 = 19+18+18) match ep 59's 52 (119+120+121) exactly, so there is room in ep 58 for an extra scene of modest size. Size not measured; flagged. (verifier, verify/w3-*.md) [batch 22 wave 3, verified R24, Sean ruled 2026-09-05 — WAVE3-RECOVERY.md]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "110-113",
+          "start": 110,
+          "end": 113
+        },
+        {
+          "episode": 51,
+          "episode_type": "mixed",
+          "sentence": "114-115",
+          "start": 114,
+          "end": 115
+        }
+      ],
+      "after": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "119, 120, 121",
+          "start": 119,
+          "end": 121
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

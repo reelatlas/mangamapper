@@ -1,0 +1,371 @@
+{
+  "series_id": "trigun",
+  "title": "Trigun",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 7,
+      "episode_title": "B. D. N.",
+      "episode_type": "canon",
+      "sentence": "4-6",
+      "wait": "shared_chapter",
+      "why": "6, also ep 8",
+      "writer": "manual",
+      "start": 4,
+      "end": 6,
+      "notes": [],
+      "before": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "1-3",
+          "start": 1,
+          "end": 3
+        }
+      ],
+      "after": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "6 (closing pages) - 9",
+          "start": 7,
+          "end": 9
+        },
+        {
+          "episode": 9,
+          "episode_type": "mixed",
+          "sentence": "18-19 (bus sequence only)",
+          "start": 18,
+          "end": 18
+        }
+      ],
+      "partners": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "6 (closing pages) - 9",
+          "start": 7,
+          "end": 9,
+          "common": [
+            6
+          ]
+        },
+        {
+          "episode": 12,
+          "episode_type": "mixed",
+          "sentence": "13-15 (+ ch5's Rem dream re-used as the climax flashback)",
+          "start": 13,
+          "end": 15,
+          "common": [
+            5
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 8,
+      "episode_title": "And Between the Wasteland and Sky",
+      "episode_type": "canon",
+      "sentence": "6 (closing pages) - 9",
+      "wait": "uncountable_entry",
+      "why": "6 (closing pages) - 9 (no chapter span)",
+      "writer": "manual",
+      "start": 7,
+      "end": 9,
+      "notes": [],
+      "before": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "1-3",
+          "start": 1,
+          "end": 3
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "4-6",
+          "start": 4,
+          "end": 6
+        }
+      ],
+      "after": [
+        {
+          "episode": 9,
+          "episode_type": "mixed",
+          "sentence": "18-19 (bus sequence only)",
+          "start": 18,
+          "end": 18
+        },
+        {
+          "episode": 12,
+          "episode_type": "mixed",
+          "sentence": "13-15 (+ ch5's Rem dream re-used as the climax flashback)",
+          "start": 13,
+          "end": 15
+        }
+      ],
+      "partners": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "4-6",
+          "start": 4,
+          "end": 6,
+          "common": [
+            6
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 9,
+      "episode_title": "Murder Machine",
+      "episode_type": "mixed",
+      "sentence": "18-19 (bus sequence only)",
+      "wait": "worded_entry",
+      "why": "18-19 (bus sequence only)",
+      "writer": "manual",
+      "start": 18,
+      "end": 18,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "17-19",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Wolfwood's manga introduction (the bus sequence spanning ch18 into ch19) is pulled forward to ep9, roughly nine chapters ahead of where the anime actually stands; the scene running concurrently with it in the manga (Legato and the Roderick Thieves, ch17) is deferred to ep15. NO anchor on ep9 deliberately: an END of 18 there would push position past ch10-15, which the anime has not yet adapted. Interpolating ep9 between ep8 (ch9) and ep12 (ch15) yields roughly ch11, which is closer to the truth."
+        }
+      ],
+      "before": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "4-6",
+          "start": 4,
+          "end": 6
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "6 (closing pages) - 9",
+          "start": 7,
+          "end": 9
+        }
+      ],
+      "after": [
+        {
+          "episode": 12,
+          "episode_type": "mixed",
+          "sentence": "13-15 (+ ch5's Rem dream re-used as the climax flashback)",
+          "start": 13,
+          "end": 15
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "10-12",
+          "start": 10,
+          "end": 12
+        }
+      ],
+      "partners": [
+        {
+          "episode": 15,
+          "episode_type": "mixed",
+          "sentence": "17-20 (stops partway into ch20, at Dominique's defeat)",
+          "start": 17,
+          "end": 20,
+          "common": [
+            18,
+            19
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 12,
+      "episode_title": "Diablo",
+      "episode_type": "mixed",
+      "sentence": "13-15 (+ ch5's Rem dream re-used as the climax flashback)",
+      "wait": "worded_entry",
+      "why": "13-15 (+ ch5's Rem dream re-used as the climax flashback)",
+      "writer": "manual",
+      "start": 13,
+      "end": 15,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "10-15",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Arc order swapped against the manga: the anime runs Legato/Monev (ch13-15) at ep12 and only then returns to the Little Arcadia arc (ch10-12) at ep14. In the manga Little Arcadia comes first. Position must not regress at ep14 -- see continue_points."
+        }
+      ],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "6 (closing pages) - 9",
+          "start": 7,
+          "end": 9
+        },
+        {
+          "episode": 9,
+          "episode_type": "mixed",
+          "sentence": "18-19 (bus sequence only)",
+          "start": 18,
+          "end": 18
+        }
+      ],
+      "after": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "10-12",
+          "start": 10,
+          "end": 12
+        },
+        {
+          "episode": 15,
+          "episode_type": "mixed",
+          "sentence": "17-20 (stops partway into ch20, at Dominique's defeat)",
+          "start": 17,
+          "end": 20
+        }
+      ],
+      "partners": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "4-6",
+          "start": 4,
+          "end": 6,
+          "common": [
+            5
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 15,
+      "episode_title": "Demon's Eye",
+      "episode_type": "mixed",
+      "sentence": "17-20 (stops partway into ch20, at Dominique's defeat)",
+      "wait": "worded_entry",
+      "why": "17-20 (stops partway into ch20, at Dominique's defeat)",
+      "writer": "manual",
+      "start": 17,
+      "end": 20,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "17-19",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Wolfwood's manga introduction (the bus sequence spanning ch18 into ch19) is pulled forward to ep9, roughly nine chapters ahead of where the anime actually stands; the scene running concurrently with it in the manga (Legato and the Roderick Thieves, ch17) is deferred to ep15. NO anchor on ep9 deliberately: an END of 18 there would push position past ch10-15, which the anime has not yet adapted. Interpolating ep9 between ep8 (ch9) and ep12 (ch15) yields roughly ch11, which is closer to the truth."
+        }
+      ],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "mixed",
+          "sentence": "13-15 (+ ch5's Rem dream re-used as the climax flashback)",
+          "start": 13,
+          "end": 15
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "10-12",
+          "start": 10,
+          "end": 12
+        }
+      ],
+      "after": [
+        {
+          "episode": 16,
+          "episode_type": "mixed",
+          "sentence": "16 (E.G. Mine confrontation only, re-staged mid-episode), 20 (the Angel Arm / Fifth Moon climax through the chapter's closing 'the news spreads' beat; ch 20's middle — Knives' resurrection, the brothers, Wolfwood's assignment — is never animated)",
+          "start": 20,
+          "end": 20
+        }
+      ],
+      "partners": [
+        {
+          "episode": 16,
+          "episode_type": "mixed",
+          "sentence": "16 (E.G. Mine confrontation only, re-staged mid-episode), 20 (the Angel Arm / Fifth Moon climax through the chapter's closing 'the news spreads' beat; ch 20's middle — Knives' resurrection, the brothers, Wolfwood's assignment — is never animated)",
+          "start": 20,
+          "end": 20,
+          "common": [
+            20
+          ]
+        },
+        {
+          "episode": 9,
+          "episode_type": "mixed",
+          "sentence": "18-19 (bus sequence only)",
+          "start": 18,
+          "end": 18,
+          "common": [
+            18,
+            19
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "Fifth Moon",
+      "episode_type": "mixed",
+      "sentence": "16 (E.G. Mine confrontation only, re-staged mid-episode), 20 (the Angel Arm / Fifth Moon climax through the chapter's closing 'the news spreads' beat; ch 20's middle — Knives' resurrection, the brothers, Wolfwood's assignment — is never animated)",
+      "wait": "worded_entry",
+      "why": "16 (E.G. Mine confrontation only, re-staged mid-episode)",
+      "writer": "manual",
+      "start": 20,
+      "end": 20,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "20",
+          "note": "research-tier batch 19 wave 1 (2026-08-26, verified R24, Sean ruled): trigunwiki: the Fifth Moon in the manga is Vash's Angel Arm forcibly activated by Knives with the brothers' confrontation; the anime restages the activation without ch 20's middle (Knives' resurrection, the brothers' confrontation, Wolfwood's reassignment) — and relocates ch 16's E.G. Mine confrontation into this episode."
+        },
+        {
+          "kind": "partial",
+          "chapters": "16",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch16 'Scars' is split across two episodes the anime types as filler: the girls discovering Vash's scars lands in ep13, and the E.G. Mine duel is relocated to ep16's Augusta setting. Neither row can be anchored while typed filler (A1)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "10-12",
+          "start": 10,
+          "end": 12
+        },
+        {
+          "episode": 15,
+          "episode_type": "mixed",
+          "sentence": "17-20 (stops partway into ch20, at Dominique's defeat)",
+          "start": 17,
+          "end": 20
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 15,
+          "episode_type": "mixed",
+          "sentence": "17-20 (stops partway into ch20, at Dominique's defeat)",
+          "start": 17,
+          "end": 20,
+          "common": [
+            20
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

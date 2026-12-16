@@ -1,0 +1,1133 @@
+{
+ "series_id": "sailor-moon",
+ "lists": [
+  {
+   "episode": 22,
+   "sentence": "4 (loose)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 4,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose",
+     "read_from": "4 (loose)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 25,
+   "sentence": "5 (loose)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 5,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose",
+     "read_from": "5 (loose)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 33,
+   "sentence": "7 (closing beat: Venus's debut), 8 (loose)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 7,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "closing beat: Venus's debut",
+     "read_from": "7 (closing beat: Venus's debut)"
+    },
+    {
+     "chapter": 8,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose",
+     "read_from": "8 (loose)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 34,
+   "sentence": "9 (princess reveal)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 9,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "princess reveal",
+     "read_from": "9 (princess reveal)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "a named scene, no pages; ep 35 opens with 9 (end)"
+  },
+  {
+   "episode": 35,
+   "sentence": "9 (end)-10 (loose: Silver Millennium exposition)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 9,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "end",
+     "read_from": "9 (end)"
+    },
+    {
+     "chapter": 10,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose: Silver Millennium exposition",
+     "read_from": "10 (loose: Silver Millennium exposition)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 34 has 9 (princess reveal); ep 44 takes the Moon-ruins part of 10; both overlaps named, this list read on its own words"
+  },
+  {
+   "episode": 44,
+   "sentence": "10 (Moon Kingdom ruins + Queen Serenity's message; rearranged)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 10,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "Moon Kingdom ruins + Queen Serenity's message; rearranged",
+     "read_from": "10 (Moon Kingdom ruins + Queen Serenity's message; rearranged)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 35 also has 10 (loose); \"rearranged\" is not one of the graft words, so not moved_scene"
+  },
+  {
+   "episode": 45,
+   "sentence": "11-12 (loose: assault toward the Dark Kingdom)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 11,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose: assault toward the Dark Kingdom",
+     "read_from": "11-12 (loose: assault toward the Dark Kingdom)"
+    },
+    {
+     "chapter": 12,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose: assault toward the Dark Kingdom",
+     "read_from": "11-12 (loose: assault toward the Dark Kingdom)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 46 also starts at 12"
+  },
+  {
+   "episode": 46,
+   "sentence": "12-13 (heavily altered: Beryl/Metalia destroyed, reincarnation), 14 (daily-life reset echoed)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 12,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "heavily altered",
+     "read_from": "12-13 (heavily altered: Beryl/Metalia destroyed, reincarnation)"
+    },
+    {
+     "chapter": 13,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "heavily altered",
+     "read_from": "12-13 (heavily altered: Beryl/Metalia destroyed, reincarnation)"
+    },
+    {
+     "chapter": 14,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "daily-life reset echoed",
+     "read_from": "14 (daily-life reset echoed)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "14 is bare and outside stored START-END 12-13: the list jumps; ep 60 takes only closing pages of 14"
+  },
+  {
+   "episode": 60,
+   "sentence": "14 (closing pages: Chibiusa's arrival)-15 (opening)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 14,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "closing pages: Chibiusa's arrival",
+     "read_from": "14 (closing pages: Chibiusa's arrival)"
+    },
+    {
+     "chapter": 15,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "opening",
+     "read_from": "15 (opening)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 68,
+   "sentence": "15 (loose: Black Moon vs Guardians over Chibiusa)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 15,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose: Black Moon vs Guardians over Chibiusa",
+     "read_from": "15 (loose: Black Moon vs Guardians over Chibiusa)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 60 has 15 (opening), ep 73 has 15-17 condensed"
+  },
+  {
+   "episode": 71,
+   "sentence": "16 (loose: Berthier vs Mercury chess duel)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 16,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose: Berthier vs Mercury chess duel",
+     "read_from": "16 (loose: Berthier vs Mercury chess duel)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 73 has 16 condensed"
+  },
+  {
+   "episode": 73,
+   "sentence": "15-17 (abduction motif condensed), 18 (opening: Chibiusa steals the Crystal Star brooch with the Silver Crystal inside, fails to return to the future, and is found by Rubeus)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 15,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "abduction motif condensed",
+     "read_from": "15-17 (abduction motif condensed)"
+    },
+    {
+     "chapter": 16,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "abduction motif condensed",
+     "read_from": "15-17 (abduction motif condensed)"
+    },
+    {
+     "chapter": 17,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "abduction motif condensed",
+     "read_from": "15-17 (abduction motif condensed)"
+    },
+    {
+     "chapter": 18,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "opening: Chibiusa steals the Crystal Star brooch with the Silver Crystal inside, fails to return to the future, and is found by Rubeus",
+     "read_from": "18 (opening: Chibiusa steals the Crystal Star brooch with the Silver Crystal inside, fails to return to the future, and is found by Rubeus)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "15-17 lie outside stored START-END 18-18 and are bare of any part word, so kept as the sentence has them (shortened for \"condensed\"); eps 60, 68, 71 also name 15 and 16"
+  },
+  {
+   "episode": 82,
+   "sentence": "19 (time warp, Space-Time Door, Pluto in person)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 19,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "time warp, Space-Time Door, Pluto in person",
+     "read_from": "19 (time warp, Space-Time Door, Pluto in person)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "named scenes, no pages"
+  },
+  {
+   "episode": 83,
+   "sentence": "20 (Crystal Tokyo, King Endymion, Chibiusa's parentage)-21 elements",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 20,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "20 (Crystal Tokyo, King Endymion, Chibiusa's parentage)"
+    },
+    {
+     "chapter": 21,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "elements",
+     "read_from": "21 elements"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "20 is read as bare with a description of its content; 21 as a part (\"elements\"), it lies just after END 20."
+  },
+  {
+   "episode": 85,
+   "sentence": "22-23 (loose: Wiseman corrupts Chibiusa; Black Lady debuts)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 22,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose: Wiseman corrupts Chibiusa; Black Lady debuts",
+     "read_from": "22-23 (loose: Wiseman corrupts Chibiusa; Black Lady debuts)"
+    },
+    {
+     "chapter": 23,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose: Wiseman corrupts Chibiusa; Black Lady debuts",
+     "read_from": "22-23 (loose: Wiseman corrupts Chibiusa; Black Lady debuts)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 88,
+   "sentence": "24-26 (condensed and altered)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 24,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "condensed and altered",
+     "read_from": "24-26 (condensed and altered)"
+    },
+    {
+     "chapter": 25,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "condensed and altered",
+     "read_from": "24-26 (condensed and altered)"
+    },
+    {
+     "chapter": 26,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "condensed and altered",
+     "read_from": "24-26 (condensed and altered)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 90,
+   "sentence": "27 (loose: omens of ruin, first Daimon fights, Uranus/Neptune glimpsed)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 27,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose: omens of ruin, first Daimon fights, Uranus/Neptune glimpsed",
+     "read_from": "27 (loose: omens of ruin, first Daimon fights, Uranus/Neptune glimpsed)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 92,
+   "sentence": "28-29 (loose: the Haruka/Michiru enigma)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 28,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose: the Haruka/Michiru enigma",
+     "read_from": "28-29 (loose: the Haruka/Michiru enigma)"
+    },
+    {
+     "chapter": 29,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose: the Haruka/Michiru enigma",
+     "read_from": "28-29 (loose: the Haruka/Michiru enigma)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 111,
+   "sentence": "33 (Holy Grail; Super Sailor Moon's first transformation)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 33,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "Holy Grail; Super Sailor Moon's first transformation",
+     "read_from": "33 (Holy Grail; Super Sailor Moon's first transformation)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "named scenes, no pages; ep 119 also names 33 (loose)"
+  },
+  {
+   "episode": 119,
+   "sentence": "33-34 (loose: standoff over Hotaru/Saturn)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 33,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose: standoff over Hotaru/Saturn",
+     "read_from": "33-34 (loose: standoff over Hotaru/Saturn)"
+    },
+    {
+     "chapter": 34,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose: standoff over Hotaru/Saturn",
+     "read_from": "33-34 (loose: standoff over Hotaru/Saturn)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 111 names scenes of 33 and ep 123 names 34-35; overlaps only"
+  },
+  {
+   "episode": 123,
+   "sentence": "34-35 (loose: Mistress 9 fully emerges)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 34,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose: Mistress 9 fully emerges",
+     "read_from": "34-35 (loose: Mistress 9 fully emerges)"
+    },
+    {
+     "chapter": 35,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose: Mistress 9 fully emerges",
+     "read_from": "34-35 (loose: Mistress 9 fully emerges)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 9,
+     "why": "\"Mistress 9\" is a name, not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "ep 119 also has 34; \"Mistress 9\" is a name, not a chapter"
+  },
+  {
+   "episode": 125,
+   "sentence": "36-37 (Saturn awakens; Pharaoh 90 destroyed - mechanism altered)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 36,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "Saturn awakens; Pharaoh 90 destroyed - mechanism altered",
+     "read_from": "36-37 (Saturn awakens; Pharaoh 90 destroyed - mechanism altered)"
+    },
+    {
+     "chapter": 37,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "Saturn awakens; Pharaoh 90 destroyed - mechanism altered",
+     "read_from": "36-37 (Saturn awakens; Pharaoh 90 destroyed - mechanism altered)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 90,
+     "why": "\"Pharaoh 90\" is a name, not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 126,
+   "sentence": "38 (epilogue: infant Hotaru, outers' departure)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 38,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "epilogue: infant Hotaru, outers' departure",
+     "read_from": "38 (epilogue: infant Hotaru, outers' departure)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "epilogue read as an edge scrap; ep 167 also takes the tail of 38"
+  },
+  {
+   "episode": 128,
+   "sentence": "39 (solar eclipse; Dead Moon Circus arrives; Pegasus meets Chibiusa in her dream)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 39,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "solar eclipse; Dead Moon Circus arrives; Pegasus meets Chibiusa in her dream",
+     "read_from": "39 (solar eclipse; Dead Moon Circus arrives; Pegasus meets Chibiusa in her dream)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "named scenes, no pages"
+  },
+  {
+   "episode": 143,
+   "sentence": "40-43 (motif condensation: the four inners' Super forms)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 40,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "motif condensation: the four inners' Super forms",
+     "read_from": "40-43 (motif condensation: the four inners' Super forms)"
+    },
+    {
+     "chapter": 41,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "motif condensation: the four inners' Super forms",
+     "read_from": "40-43 (motif condensation: the four inners' Super forms)"
+    },
+    {
+     "chapter": 42,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "motif condensation: the four inners' Super forms",
+     "read_from": "40-43 (motif condensation: the four inners' Super forms)"
+    },
+    {
+     "chapter": 43,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "motif condensation: the four inners' Super forms",
+     "read_from": "40-43 (motif condensation: the four inners' Super forms)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 158 takes a part of 43"
+  },
+  {
+   "episode": 158,
+   "sentence": "43 (Helios's origins), 46 (Elysion exposition) - loose",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 43,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "Helios's origins; loose",
+     "read_from": "43 (Helios's origins)"
+    },
+    {
+     "chapter": 46,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "Elysion exposition; loose",
+     "read_from": "46 (Elysion exposition)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "stored START-END 43-46 but the list jumps 43 to 46; the trailing \"loose\" is a hedge and sized nothing; ep 143 also has 43"
+  },
+  {
+   "episode": 166,
+   "sentence": "48-49 (Act 49's OUTCOME — the Nehelenia defeat; the Eternal attainment of 48-49 lands at ep 168)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 48,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "the Eternal attainment of 48-49 lands at ep 168",
+     "read_from": "48-49 (Act 49's OUTCOME — the Nehelenia defeat; the Eternal attainment of 48-49 lands at ep 168)"
+    },
+    {
+     "chapter": 49,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "Act 49's OUTCOME — the Nehelenia defeat",
+     "read_from": "48-49 (Act 49's OUTCOME — the Nehelenia defeat; the Eternal attainment of 48-49 lands at ep 168)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "the sentence says only Act 49 is the outcome here and that the Eternal beat of 48-49 lands at ep 168 (which names 48-49 (the Eternal beat)); 48 kept whole since the words give it no part, unsure"
+  },
+  {
+   "episode": 167,
+   "sentence": "38 (tail: high-school entry, Chibiusa's aborted departure, the Outers taking in Hotaru), 44 (opening: the Outers' household, Hotaru's growth, Uranus/Neptune/Pluto powered up)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 38,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail: high-school entry, Chibiusa's aborted departure, the Outers taking in Hotaru",
+     "read_from": "38 (tail: high-school entry, Chibiusa's aborted departure, the Outers taking in Hotaru)"
+    },
+    {
+     "chapter": 44,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "opening: the Outers' household, Hotaru's growth, Uranus/Neptune/Pluto powered up",
+     "read_from": "44 (opening: the Outers' household, Hotaru's growth, Uranus/Neptune/Pluto powered up)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 126 also names the end of 38; ep 168 takes the core of 44"
+  },
+  {
+   "episode": 168,
+   "sentence": "44 (core: Saturn re-awakens Hotaru, Super Sailor Saturn, the ten guardians unite), 48-49 (the Eternal beat: the nine pour their power into Sailor Moon — Eternal Sailor Moon, the Eternal Tiare, Starlight Honeymoon Therapy Kiss)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 44,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "core: Saturn re-awakens Hotaru, Super Sailor Saturn, the ten guardians unite",
+     "read_from": "44 (core: Saturn re-awakens Hotaru, Super Sailor Saturn, the ten guardians unite)"
+    },
+    {
+     "chapter": 48,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "the Eternal beat",
+     "read_from": "48-49 (the Eternal beat: the nine pour their power into Sailor Moon — Eternal Sailor Moon, the Eternal Tiare, Starlight Honeymoon Therapy Kiss)"
+    },
+    {
+     "chapter": 49,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "the Eternal beat",
+     "read_from": "48-49 (the Eternal beat: the nine pour their power into Sailor Moon — Eternal Sailor Moon, the Eternal Tiare, Starlight Honeymoon Therapy Kiss)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "stored START-END 44-49; ep 166 has 49 outcome and says the Eternal beat lands here; ep 167 has the opening of 44"
+  },
+  {
+   "episode": 173,
+   "sentence": "50 (Mamoru's airport departure; Starlights debut)-51 elements",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 50,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "50 (Mamoru's airport departure; Starlights debut)"
+    },
+    {
+     "chapter": 51,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "elements",
+     "read_from": "51 elements"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "51 is just after END 50; ep 180 also takes 51."
+  },
+  {
+   "episode": 180,
+   "sentence": "51-53 elements (loose: outers' hard line against the Starlights)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 51,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose",
+     "read_from": "51-53 elements (loose: outers' hard line against the Starlights)"
+    },
+    {
+     "chapter": 52,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose",
+     "read_from": "51-53 elements (loose: outers' hard line against the Starlights)"
+    },
+    {
+     "chapter": 53,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose",
+     "read_from": "51-53 elements (loose: outers' hard line against the Starlights)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "\"elements\" applied to 53 (the chapter it sits on); 51 is split with ep 173 (\"50 (...)-51 elements\"), partial here too. Ep 187 has 53 as an arc-span checkpoint (overlap). Hedge \"loose\" in note only."
+  },
+  {
+   "episode": 187,
+   "sentence": "53 (arc-span checkpoint: Galaxia/Animamates campaign)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 53,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "arc-span checkpoint: Galaxia/Animamates campaign",
+     "read_from": "53 (arc-span checkpoint: Galaxia/Animamates campaign)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "the words name a checkpoint, no part; ep 180 also has 53 elements"
+  },
+  {
+   "episode": 193,
+   "sentence": "54 (Princess Kakyuu emerges from the incense burner)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 54,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "Princess Kakyuu emerges from the incense burner",
+     "read_from": "54 (Princess Kakyuu emerges from the incense burner)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "named scene, no pages"
+  },
+  {
+   "episode": 196,
+   "sentence": "55 (loose: the Guardians fall to Galaxia)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 55,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loose: the Guardians fall to Galaxia",
+     "read_from": "55 (loose: the Guardians fall to Galaxia)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 199,
+   "sentence": "58-59 elements (very loose: endgame vs Galaxia/Chaos)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 58,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "elements; very loose: endgame vs Galaxia/Chaos",
+     "read_from": "58-59 elements (very loose: endgame vs Galaxia/Chaos)"
+    },
+    {
+     "chapter": 59,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "elements; very loose: endgame vs Galaxia/Chaos",
+     "read_from": "58-59 elements (very loose: endgame vs Galaxia/Chaos)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  }
+ ]
+}

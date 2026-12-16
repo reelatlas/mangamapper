@@ -1,0 +1,14 @@
+{
+ "series_id": "btooom",
+ "lists": [
+  {
+   "episode": 12,
+   "sentence": "47 (closing pages ~86-98, relocated), 48 (from ~p 118), 49, 50 (complete, to its last page)",
+   "outcome": "needs_research",
+   "rows": [],
+   "left_out": [],
+   "question": "What are the exact pages of ch 47's closing pages and the exact first page of ch 48's part? The sentence gives only approximate pages (~86-98, ~p 118).",
+   "remark": null
+  }
+ ]
+}

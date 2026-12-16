@@ -1,0 +1,246 @@
+{
+ "series_id": "kimi-ni-todoke-from-me-to-you",
+ "lists": [
+  {
+   "episode": 24,
+   "sentence": "26-27",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 26,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "26-27"
+    },
+    {
+     "chapter": 27,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "26-27"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 25 says '27 (26 + front of 27 in ep 24)': the front of 27 is here, so 27 is split."
+  },
+  {
+   "episode": 25,
+   "sentence": "27 (26 + front of 27 in ep 24)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 27,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "27 (26 + front of 27 in ep 24)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 26,
+     "why": "26 + front of 27 in ep 24"
+    }
+   ],
+   "question": null,
+   "remark": "Ep 24 takes 26 and the front of 27; this episode has the rest of 27. Ep 24 sentence '26-27'."
+  },
+  {
+   "episode": 37,
+   "sentence": "41-42",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 41,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "41-42"
+    },
+    {
+     "chapter": 42,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "41-42"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 38 takes only '42 (tail)', a scrap, so 42 stays whole here."
+  },
+  {
+   "episode": 38,
+   "sentence": "42 (tail), 43, 46 — 44-45 skipped",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 42,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "42 (tail)"
+    },
+    {
+     "chapter": 43,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "43"
+    },
+    {
+     "chapter": 46,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "46"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 44,
+     "why": "44-45 skipped"
+    },
+    {
+     "chapter": 45,
+     "why": "44-45 skipped"
+    }
+   ],
+   "question": null,
+   "remark": "Ep 39 has '46 (reprise)'; this is 46's first showing."
+  },
+  {
+   "episode": 39,
+   "sentence": "46 (reprise), 47-49, 52, 53 — 50-51 skipped",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 46,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": true,
+     "first_episode": 38,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "46 (reprise)"
+    },
+    {
+     "chapter": 47,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "47-49"
+    },
+    {
+     "chapter": 48,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "47-49"
+    },
+    {
+     "chapter": 49,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "47-49"
+    },
+    {
+     "chapter": 52,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "grafts 52-53 onto 49",
+     "read_from": "52"
+    },
+    {
+     "chapter": 53,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "grafts 52-53 onto 49",
+     "read_from": "53"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 50,
+     "why": "50-51 skipped"
+    },
+    {
+     "chapter": 51,
+     "why": "50-51 skipped"
+    }
+   ],
+   "question": null,
+   "remark": "Graft of 52-53 from the entry's notes."
+  }
+ ]
+}

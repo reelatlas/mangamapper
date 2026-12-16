@@ -1,0 +1,110 @@
+{
+  "series_id": "emma-a-victorian-romance",
+  "title": "Emma: A Victorian Romance",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 3,
+      "episode_title": "The Confession",
+      "episode_type": "canon",
+      "sentence": "3",
+      "wait": "shared_chapter",
+      "why": "3, named in ep 24",
+      "writer": "manual",
+      "start": 3,
+      "end": 3,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1",
+          "start": 1,
+          "end": 1
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "7",
+          "start": 7,
+          "end": 7
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "8",
+          "start": 8,
+          "end": 8
+        }
+      ],
+      "partners": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "51-52 (+ anime-original epilogue; Further Tales chs 3-4 'Brighton by the Sea' material and Ernest appear in the ending montage)",
+          "start": 51,
+          "end": 52,
+          "common": [
+            3
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "Flower",
+      "episode_type": "canon",
+      "sentence": "51-52 (+ anime-original epilogue; Further Tales chs 3-4 'Brighton by the Sea' material and Ernest appear in the ending montage)",
+      "wait": "worded_entry",
+      "why": "51-52 (+ anime-original epilogue; Further Tales chs 3-4 'Brighton by the Sea' material and Ernest appear in the ending montage)",
+      "writer": "manual",
+      "start": 51,
+      "end": 52,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "37-46",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): The entire 'Worst State of Affairs' arc is cut: ja.wikipedia states the O'Donnell gang never appears, hence no kidnapping of Emma and no American scenes — that is chs 38-43 (vol 6) plus chs 44-46 (曙光 / 新大陸 / 手に手を). In its place the anime invents Viscount Campbell sabotaging the Jones company's railway-construction financing, which drives eps 22-24."
+        },
+        {
+          "kind": "side_story",
+          "chapters": "Further Tales ch 3-4 ('Brighton by the Sea', vol 8)",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ja.wikipedia states the ending incorporates vol-8 (Further Tales) content — Eleanor's stay at the Brighton health resort and Ernest — into the epilogue. Labelled as Further Tales chapters, never converted to mainline numbers. The married-with-four-children epilogue itself has no manga source: vol 7 ends with William only declaring his intent to marry."
+        }
+      ],
+      "before": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "26-28",
+          "start": 26,
+          "end": 28
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "29-31",
+          "start": 29,
+          "end": 31
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3",
+          "start": 3,
+          "end": 3,
+          "common": [
+            3
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

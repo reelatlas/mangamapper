@@ -1,0 +1,117 @@
+{
+ "series_id": "rosario-vampire",
+ "lists": [
+  {
+   "episode": 12,
+   "sentence": "9",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 9,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "9"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 13 says '9 (2nd half)-10 (heavily altered)': ch 9 is split at the boundary, so partial here (first half implied, not stated)."
+  },
+  {
+   "episode": 13,
+   "sentence": "9 (2nd half)-10 (heavily altered)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 9,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "2nd half",
+     "read_from": "9 (2nd half)"
+    },
+    {
+     "chapter": 10,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "heavily altered",
+     "read_from": "10 (heavily altered)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 20,
+   "sentence": "39 (with Kokoa inserted)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 39,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "with Kokoa inserted",
+     "read_from": "39 (with Kokoa inserted)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 24,
+   "sentence": "37-38 (very loose)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 37,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "very loose",
+     "read_from": "37-38 (very loose)"
+    },
+    {
+     "chapter": 38,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "very loose",
+     "read_from": "37-38 (very loose)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Hedge 'very loose' sizes nothing; noted."
+  }
+ ]
+}

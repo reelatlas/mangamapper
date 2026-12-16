@@ -1,0 +1,34 @@
+{
+  "series_id": "gangsta",
+  "title": "GANGSTA.",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 12,
+      "episode_title": "Odds and Ends",
+      "episode_type": "canon",
+      "sentence": "26 (from Alex's dream/flashback to the chapter's end — the chapter's opening Yang & Delico search pages are in ep 11), 27 (the Striker / Monroe-mansion thread; ch 27's Delico–Heather beats were animated in ep 11), 28 (in full, to its final story page)",
+      "wait": "worded_entry",
+      "why": "26 (from Alex's dream/flashback to the chapter's end — the chapter's opening Yang & Delico search pages are in ep 11)",
+      "writer": "manual",
+      "start": 26,
+      "end": 28,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "26, 27",
+          "note": "Both bracketing chapters are shared with ep 11: ch 26's opening pages (Yang and Delico's street search, Loretta's car) and ch 27's Delico–Heather beats were animated in ep 11 (fandom ep 11 field = 24, 25, 26; Heather's first appearance is bolded on both the ep 11 page and the ch 27 page), while ep 12 carries the remainder of 26 and 27's Monroe-mansion thread. The page split is in chapters_adapted; the END is unaffected. [batch 20 wave 9 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "26-28",
+          "note": "The finale interleaves the three chapters' threads rather than playing them in serialized order: the JP scene-by-scene recap has Worick thrown from the window (ch 28 mid), Delico glimpsing Erica across the rooftops (ch 28 late), THEN Monroe and Ivan leaving for their meeting (ch 27's closing scene), and only then ch 28's final page. ANN's contemporaneous review describes the same close (Worick bleeding outside while Monroe overlooks Ergastulum). [batch 20 wave 9 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

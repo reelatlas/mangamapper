@@ -1,0 +1,129 @@
+{
+  "series_id": "magic-knight-rayearth",
+  "title": "Magic Knight Rayearth",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 3,
+      "episode_title": "Ferio, the Handsome, Mysterious Swordsman",
+      "episode_type": "mixed",
+      "sentence": "5 (closing pages) - 6 (partial)",
+      "wait": "uncountable_entry",
+      "why": "5 (closing pages) - 6 (partial) (no chapter span)",
+      "writer": "manual",
+      "start": 6,
+      "end": 6,
+      "notes": [],
+      "before": [],
+      "after": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "10 - 11 (partial)",
+          "start": 10,
+          "end": 11
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "11-15 (vol 3)",
+          "start": null,
+          "end": 15
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 10,
+      "episode_title": "Revival of Selece, the Legendary Rune-God",
+      "episode_type": "canon",
+      "sentence": "10 - 11 (partial)",
+      "wait": "worded_entry",
+      "why": "10 - 11 (partial)",
+      "writer": "manual",
+      "start": 10,
+      "end": 11,
+      "notes": [],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "mixed",
+          "sentence": "5 (closing pages) - 6 (partial)",
+          "start": 6,
+          "end": 6
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "11-15 (vol 3)",
+          "start": null,
+          "end": 15
+        }
+      ],
+      "partners": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "11-15 (vol 3)",
+          "start": null,
+          "end": 15,
+          "common": [
+            11
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 20,
+      "episode_title": "The Unbelievable Truth About the Legendary Magic Knights",
+      "episode_type": "canon",
+      "sentence": "11-15 (vol 3)",
+      "wait": "worded_entry",
+      "why": "11-15 (vol 3)",
+      "writer": "manual",
+      "start": null,
+      "end": 15,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "1-14",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Season 1 compresses all three MKR I volumes into ~11 adapting episodes and pads with 6 filler episodes (7, 8, 9, 11, 14, 17) plus the anime-original antagonist Inouva; Ferio recurs throughout the anime but vanishes from the manga after the Forest of Silence until part 2."
+        }
+      ],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "mixed",
+          "sentence": "5 (closing pages) - 6 (partial)",
+          "start": 6,
+          "end": 6
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "10 - 11 (partial)",
+          "start": 10,
+          "end": 11
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "10 - 11 (partial)",
+          "start": 10,
+          "end": 11,
+          "common": [
+            11
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

@@ -1,0 +1,942 @@
+{
+  "series_id": "attack-on-titan",
+  "title": "Attack on Titan",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 61,
+      "episode_title": "Midnight Train",
+      "episode_type": "canon",
+      "sentence": "93, 94 (present-day part: Liberio arrival, family reunions, Braun dinner), 95 (present-day part: internment-zone walk, Zeke's HQ briefing on the festival/Tybur plan)",
+      "wait": "worded_entry",
+      "why": "94 (present-day part: Liberio arrival, family reunions, Braun dinner)",
+      "writer": "manual",
+      "start": 93,
+      "end": 95,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "93-98",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Zone chapter set corrected from 92-98 to 93-98: ch 92 (Marley's Soldiers) is adapted entirely by ep 60 per its fandom infobox (91+92) and AFG ('60: 91, 92'). The interleave is timeline-based: present-day halves of 94-95 in ep 61, flashback halves of 94-95 + 96-97 in ep 62, 97/95 slivers + 98 in ep 63; per-episode exact records now exist for all three."
+        }
+      ],
+      "before": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 90
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "91-92",
+          "start": 91,
+          "end": 92
+        }
+      ],
+      "after": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "94 (flashback part: Reiner's childhood, Warrior-candidate years), 95 (flashback part: selection, parade, father, journey to the Wall, Marcel's death), 96, 97 (Annie/104th flashbacks, present-day suicide-attempt frame, Falco meets 'Kruger' — through ch 97's final scene)",
+          "start": 94,
+          "end": 97
+        },
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "97 (leftover sliver: Falco's letter-errand frame for Kruger), 95 (fragment: Warrior HQ discussion beats, likely relocated from ch 95's meeting), 98",
+          "start": 98,
+          "end": 98
+        }
+      ],
+      "partners": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "94 (flashback part: Reiner's childhood, Warrior-candidate years), 95 (flashback part: selection, parade, father, journey to the Wall, Marcel's death), 96, 97 (Annie/104th flashbacks, present-day suicide-attempt frame, Falco meets 'Kruger' — through ch 97's final scene)",
+          "start": 94,
+          "end": 97,
+          "common": [
+            94,
+            95
+          ]
+        },
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "97 (leftover sliver: Falco's letter-errand frame for Kruger), 95 (fragment: Warrior HQ discussion beats, likely relocated from ch 95's meeting), 98",
+          "start": 98,
+          "end": 98,
+          "common": [
+            95
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 62,
+      "episode_title": "The Door of Hope",
+      "episode_type": "canon",
+      "sentence": "94 (flashback part: Reiner's childhood, Warrior-candidate years), 95 (flashback part: selection, parade, father, journey to the Wall, Marcel's death), 96, 97 (Annie/104th flashbacks, present-day suicide-attempt frame, Falco meets 'Kruger' — through ch 97's final scene)",
+      "wait": "worded_entry",
+      "why": "94 (flashback part: Reiner's childhood, Warrior-candidate years)",
+      "writer": "manual",
+      "start": 94,
+      "end": 97,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "93-98",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Zone chapter set corrected from 92-98 to 93-98: ch 92 (Marley's Soldiers) is adapted entirely by ep 60 per its fandom infobox (91+92) and AFG ('60: 91, 92'). The interleave is timeline-based: present-day halves of 94-95 in ep 61, flashback halves of 94-95 + 96-97 in ep 62, 97/95 slivers + 98 in ep 63; per-episode exact records now exist for all three."
+        }
+      ],
+      "before": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "91-92",
+          "start": 91,
+          "end": 92
+        },
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "93, 94 (present-day part: Liberio arrival, family reunions, Braun dinner), 95 (present-day part: internment-zone walk, Zeke's HQ briefing on the festival/Tybur plan)",
+          "start": 93,
+          "end": 95
+        }
+      ],
+      "after": [
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "97 (leftover sliver: Falco's letter-errand frame for Kruger), 95 (fragment: Warrior HQ discussion beats, likely relocated from ch 95's meeting), 98",
+          "start": 98,
+          "end": 98
+        },
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "99-100",
+          "start": 99,
+          "end": 100
+        }
+      ],
+      "partners": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "93, 94 (present-day part: Liberio arrival, family reunions, Braun dinner), 95 (present-day part: internment-zone walk, Zeke's HQ briefing on the festival/Tybur plan)",
+          "start": 93,
+          "end": 95,
+          "common": [
+            94,
+            95
+          ]
+        },
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "97 (leftover sliver: Falco's letter-errand frame for Kruger), 95 (fragment: Warrior HQ discussion beats, likely relocated from ch 95's meeting), 98",
+          "start": 98,
+          "end": 98,
+          "common": [
+            95,
+            97
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 63,
+      "episode_title": "From One Hand to Another",
+      "episode_type": "canon",
+      "sentence": "97 (leftover sliver: Falco's letter-errand frame for Kruger), 95 (fragment: Warrior HQ discussion beats, likely relocated from ch 95's meeting), 98",
+      "wait": "worded_entry",
+      "why": "97 (leftover sliver: Falco's letter-errand frame for Kruger)",
+      "writer": "manual",
+      "start": 98,
+      "end": 98,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "93-98",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Zone chapter set corrected from 92-98 to 93-98: ch 92 (Marley's Soldiers) is adapted entirely by ep 60 per its fandom infobox (91+92) and AFG ('60: 91, 92'). The interleave is timeline-based: present-day halves of 94-95 in ep 61, flashback halves of 94-95 + 96-97 in ep 62, 97/95 slivers + 98 in ep 63; per-episode exact records now exist for all three."
+        }
+      ],
+      "before": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "93, 94 (present-day part: Liberio arrival, family reunions, Braun dinner), 95 (present-day part: internment-zone walk, Zeke's HQ briefing on the festival/Tybur plan)",
+          "start": 93,
+          "end": 95
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "94 (flashback part: Reiner's childhood, Warrior-candidate years), 95 (flashback part: selection, parade, father, journey to the Wall, Marcel's death), 96, 97 (Annie/104th flashbacks, present-day suicide-attempt frame, Falco meets 'Kruger' — through ch 97's final scene)",
+          "start": 94,
+          "end": 97
+        }
+      ],
+      "after": [
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "99-100",
+          "start": 99,
+          "end": 100
+        },
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": "100-102",
+          "start": 100,
+          "end": 102
+        }
+      ],
+      "partners": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "94 (flashback part: Reiner's childhood, Warrior-candidate years), 95 (flashback part: selection, parade, father, journey to the Wall, Marcel's death), 96, 97 (Annie/104th flashbacks, present-day suicide-attempt frame, Falco meets 'Kruger' — through ch 97's final scene)",
+          "start": 94,
+          "end": 97,
+          "common": [
+            95,
+            97
+          ]
+        },
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "93, 94 (present-day part: Liberio arrival, family reunions, Braun dinner), 95 (present-day part: internment-zone walk, Zeke's HQ briefing on the festival/Tybur plan)",
+          "start": 93,
+          "end": 95,
+          "common": [
+            95
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 72,
+      "episode_title": "Children of the Forest",
+      "episode_type": "canon",
+      "sentence": "110-112",
+      "wait": "outside_start_end",
+      "why": "110 outside 111 to 112",
+      "writer": "afg",
+      "start": 111,
+      "end": 112,
+      "notes": [],
+      "before": [
+        {
+          "episode": 70,
+          "episode_type": "canon",
+          "sentence": "107-109",
+          "start": 108,
+          "end": 109
+        },
+        {
+          "episode": 71,
+          "episode_type": "canon",
+          "sentence": "110-111",
+          "start": 110,
+          "end": 111
+        }
+      ],
+      "after": [
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "112 (half), 113",
+          "start": 112,
+          "end": 113
+        },
+        {
+          "episode": 74,
+          "episode_type": "canon",
+          "sentence": "114",
+          "start": 114,
+          "end": 114
+        }
+      ],
+      "partners": [
+        {
+          "episode": 71,
+          "episode_type": "canon",
+          "sentence": "110-111",
+          "start": 110,
+          "end": 111,
+          "common": [
+            110,
+            111
+          ]
+        },
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "112 (half), 113",
+          "start": 112,
+          "end": 113,
+          "common": [
+            112
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 73,
+      "episode_title": "Savagery",
+      "episode_type": "canon",
+      "sentence": "112 (half), 113",
+      "wait": "worded_entry",
+      "why": "112 (half)",
+      "writer": "manual",
+      "start": 112,
+      "end": 113,
+      "notes": [],
+      "before": [
+        {
+          "episode": 71,
+          "episode_type": "canon",
+          "sentence": "110-111",
+          "start": 110,
+          "end": 111
+        },
+        {
+          "episode": 72,
+          "episode_type": "canon",
+          "sentence": "110-112",
+          "start": 111,
+          "end": 112
+        }
+      ],
+      "after": [
+        {
+          "episode": 74,
+          "episode_type": "canon",
+          "sentence": "114",
+          "start": 114,
+          "end": 114
+        },
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 116
+        }
+      ],
+      "partners": [
+        {
+          "episode": 72,
+          "episode_type": "canon",
+          "sentence": "110-112",
+          "start": 111,
+          "end": 112,
+          "common": [
+            112
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 76,
+      "episode_title": "Judgment",
+      "episode_type": "canon",
+      "sentence": "115 (paths flashback), 117-118",
+      "wait": "worded_entry",
+      "why": "115 (paths flashback)",
+      "writer": "manual",
+      "start": 117,
+      "end": 118,
+      "notes": [],
+      "before": [
+        {
+          "episode": 74,
+          "episode_type": "canon",
+          "sentence": "114",
+          "start": 114,
+          "end": 114
+        },
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 116
+        }
+      ],
+      "after": [
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "117 (tail sliver), 118, 119 (part)",
+          "start": 118,
+          "end": 119
+        },
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "119, 120 (first half), 115 (fragment)",
+          "start": 119,
+          "end": 120
+        }
+      ],
+      "partners": [
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "117 (tail sliver), 118, 119 (part)",
+          "start": 118,
+          "end": 119,
+          "common": [
+            117,
+            118
+          ]
+        },
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "119, 120 (first half), 115 (fragment)",
+          "start": 119,
+          "end": 120,
+          "common": [
+            115
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 77,
+      "episode_title": "Sneak Attack",
+      "episode_type": "canon",
+      "sentence": "117 (tail sliver), 118, 119 (part)",
+      "wait": "worded_entry",
+      "why": "117 (tail sliver)",
+      "writer": "manual",
+      "start": 118,
+      "end": 119,
+      "notes": [],
+      "before": [
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 116
+        },
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "115 (paths flashback), 117-118",
+          "start": 117,
+          "end": 118
+        }
+      ],
+      "after": [
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "119, 120 (first half), 115 (fragment)",
+          "start": 119,
+          "end": 120
+        },
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "120 (second half), 121 (most)",
+          "start": 120,
+          "end": 121
+        }
+      ],
+      "partners": [
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "115 (paths flashback), 117-118",
+          "start": 117,
+          "end": 118,
+          "common": [
+            117,
+            118
+          ]
+        },
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "119, 120 (first half), 115 (fragment)",
+          "start": 119,
+          "end": 120,
+          "common": [
+            119
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 78,
+      "episode_title": "Two Brothers",
+      "episode_type": "canon",
+      "sentence": "119, 120 (first half), 115 (fragment)",
+      "wait": "worded_entry",
+      "why": "120 (first half)",
+      "writer": "manual",
+      "start": 119,
+      "end": 120,
+      "notes": [],
+      "before": [
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "115 (paths flashback), 117-118",
+          "start": 117,
+          "end": 118
+        },
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "117 (tail sliver), 118, 119 (part)",
+          "start": 118,
+          "end": 119
+        }
+      ],
+      "after": [
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "120 (second half), 121 (most)",
+          "start": 120,
+          "end": 121
+        },
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "121 (end), 122, 123 (second half), 124 (opening)",
+          "start": 121,
+          "end": 124
+        }
+      ],
+      "partners": [
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "117 (tail sliver), 118, 119 (part)",
+          "start": 118,
+          "end": 119,
+          "common": [
+            119
+          ]
+        },
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "120 (second half), 121 (most)",
+          "start": 120,
+          "end": 121,
+          "common": [
+            120
+          ]
+        },
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "115 (paths flashback), 117-118",
+          "start": 117,
+          "end": 118,
+          "common": [
+            115
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 79,
+      "episode_title": "Memories of the Future",
+      "episode_type": "canon",
+      "sentence": "120 (second half), 121 (most)",
+      "wait": "worded_entry",
+      "why": "120 (second half)",
+      "writer": "manual",
+      "start": 120,
+      "end": 121,
+      "notes": [],
+      "before": [
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "117 (tail sliver), 118, 119 (part)",
+          "start": 118,
+          "end": 119
+        },
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "119, 120 (first half), 115 (fragment)",
+          "start": 119,
+          "end": 120
+        }
+      ],
+      "after": [
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "121 (end), 122, 123 (second half), 124 (opening)",
+          "start": 121,
+          "end": 124
+        },
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "124",
+          "start": 124,
+          "end": 124
+        }
+      ],
+      "partners": [
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "119, 120 (first half), 115 (fragment)",
+          "start": 119,
+          "end": 120,
+          "common": [
+            120
+          ]
+        },
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "121 (end), 122, 123 (second half), 124 (opening)",
+          "start": 121,
+          "end": 124,
+          "common": [
+            121
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 80,
+      "episode_title": "From You, 2000 Years Ago",
+      "episode_type": "canon",
+      "sentence": "121 (end), 122, 123 (second half), 124 (opening)",
+      "wait": "worded_entry",
+      "why": "121 (end)",
+      "writer": "manual",
+      "start": 121,
+      "end": 124,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "123 (second half only)",
+          "note": "research: AoT S4P2 map (2026-08-23, Sean report — fandom ep+ch pages, animefillerguide, doublesama reviews): adapts 123's second half; first half deferred to ep 87's cold open"
+        }
+      ],
+      "before": [
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "119, 120 (first half), 115 (fragment)",
+          "start": 119,
+          "end": 120
+        },
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "120 (second half), 121 (most)",
+          "start": 120,
+          "end": 121
+        }
+      ],
+      "after": [
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "124",
+          "start": 124,
+          "end": 124
+        },
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "125",
+          "start": 125,
+          "end": 125
+        }
+      ],
+      "partners": [
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "120 (second half), 121 (most)",
+          "start": 120,
+          "end": 121,
+          "common": [
+            121
+          ]
+        },
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "124",
+          "start": 124,
+          "end": 124,
+          "common": [
+            124
+          ]
+        },
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "123 (first half, relocated flashback), 130 (remainder)",
+          "start": 130,
+          "end": 130,
+          "common": [
+            123
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 81,
+      "episode_title": "Thaw",
+      "episode_type": "canon",
+      "sentence": "124",
+      "wait": "shared_chapter",
+      "why": "124, also ep 80",
+      "writer": "manual",
+      "start": 124,
+      "end": 124,
+      "notes": [],
+      "before": [
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "120 (second half), 121 (most)",
+          "start": 120,
+          "end": 121
+        },
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "121 (end), 122, 123 (second half), 124 (opening)",
+          "start": 121,
+          "end": 124
+        }
+      ],
+      "after": [
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "125",
+          "start": 125,
+          "end": 125
+        },
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "126",
+          "start": 126,
+          "end": 126
+        }
+      ],
+      "partners": [
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "121 (end), 122, 123 (second half), 124 (opening)",
+          "start": 121,
+          "end": 124,
+          "common": [
+            124
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 86,
+      "episode_title": "Retrospective",
+      "episode_type": "canon",
+      "sentence": "129, 130 (first part)",
+      "wait": "worded_entry",
+      "why": "130 (first part)",
+      "writer": "manual",
+      "start": 129,
+      "end": 130,
+      "notes": [],
+      "before": [
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "127",
+          "start": 127,
+          "end": 127
+        },
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "128",
+          "start": 128,
+          "end": 128
+        }
+      ],
+      "after": [
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "123 (first half, relocated flashback), 130 (remainder)",
+          "start": 130,
+          "end": 130
+        },
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "131-134",
+          "start": 131,
+          "end": 134
+        }
+      ],
+      "partners": [
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "123 (first half, relocated flashback), 130 (remainder)",
+          "start": 130,
+          "end": 130,
+          "common": [
+            130
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 87,
+      "episode_title": "The Dawn of Humanity",
+      "episode_type": "canon",
+      "sentence": "123 (first half, relocated flashback), 130 (remainder)",
+      "wait": "worded_entry",
+      "why": "123 (first half, relocated flashback)",
+      "writer": "manual",
+      "start": 130,
+      "end": 130,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "123 (first half) + 130 (remainder)",
+          "note": "research: AoT S4P2 map (2026-08-23, Sean report — fandom ep+ch pages, animefillerguide, doublesama reviews): finale opens with ch 123's relocated first half before finishing 130"
+        }
+      ],
+      "before": [
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "128",
+          "start": 128,
+          "end": 128
+        },
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "129, 130 (first part)",
+          "start": 129,
+          "end": 130
+        }
+      ],
+      "after": [
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "131-134",
+          "start": 131,
+          "end": 134
+        },
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "135-139 + vol-34 extended-ending pages",
+          "start": 135,
+          "end": 139
+        }
+      ],
+      "partners": [
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "129, 130 (first part)",
+          "start": 129,
+          "end": 130,
+          "common": [
+            130
+          ]
+        },
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "121 (end), 122, 123 (second half), 124 (opening)",
+          "start": 121,
+          "end": 124,
+          "common": [
+            123
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 89,
+      "episode_title": "The Final Chapters (Part Two)",
+      "episode_type": "canon",
+      "sentence": "135-139 + vol-34 extended-ending pages",
+      "wait": "uncountable_entry",
+      "why": "135-139 + vol-34 extended-ending pages (no chapter span)",
+      "writer": "manual",
+      "start": 135,
+      "end": 139,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "139 + vol-34 extended-ending pages",
+          "note": "research: AoT finale specials (2026-08-23, Sean report — GamesRadar + mangashed + doublesama/cyphype + fandom Special_2 + vol-34 extras coverage): finale grafts the vol-34 extra pages (Ymir silhouette, grave visit, future flash-forward) beyond ch 139's magazine version"
+        }
+      ],
+      "before": [
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "123 (first half, relocated flashback), 130 (remainder)",
+          "start": 130,
+          "end": 130
+        },
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "131-134",
+          "start": 131,
+          "end": 134
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

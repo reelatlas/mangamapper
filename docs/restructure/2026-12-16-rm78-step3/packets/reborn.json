@@ -1,0 +1,2370 @@
+{
+  "series_id": "reborn",
+  "title": "REBORN!",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 2,
+      "episode_title": "The End of the School?!",
+      "episode_type": "canon",
+      "sentence": "2-3 (+ Yamamoto's intro grafted from 5)",
+      "wait": "worded_entry",
+      "why": "2-3 (+ Yamamoto's intro grafted from 5)",
+      "writer": "manual",
+      "start": 2,
+      "end": 3,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "5",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Yamamoto's manga introduction (ch 5 'Takeshi Yamamoto') is folded into ep 2 alongside ch 2-3 (fandom Daily Life Arc page)."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "1-61",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Daily Life gag chapters are adapted out of order and split into blocks: eps 1-19, then 27-33 (after Kokuyo), 38-39 (inside the Varia arc), 66-73 (after Varia). Anime order of chapters: 1 | 2-3(+5) | 7-10 | 11-12 | 16 | 23-24 | 14 | 27-28 | 15 | 21 | 25 | 32,39 | 31 | 42 | 37-38 | 30 | 29 | 36 | 34-35 || 20 | 19 | 41? | 48 | 49-50 | 54 | 57-58 || 56,59 | 52-53 || 60 | 33 | 51 | 26 | 13 | 40 | 4 | 22+55. Never adapted: 5 (merged into ep 2), 6, 17-18, 43-47 (Longchamp Naito / Tomaso Family chapters), 61 (fandom episod"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1",
+          "start": 1,
+          "end": 1
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "7-10",
+          "start": 7,
+          "end": 10
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "11-12",
+          "start": 11,
+          "end": 12
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 10,
+      "episode_title": "Gahaha! The Exploding Lunch Box!",
+      "episode_type": "mixed",
+      "sentence": "21 (+ anime-original)",
+      "wait": "worded_entry",
+      "why": "21 (+ anime-original)",
+      "writer": "manual",
+      "start": 21,
+      "end": 21,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-61",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Daily Life gag chapters are adapted out of order and split into blocks: eps 1-19, then 27-33 (after Kokuyo), 38-39 (inside the Varia arc), 66-73 (after Varia). Anime order of chapters: 1 | 2-3(+5) | 7-10 | 11-12 | 16 | 23-24 | 14 | 27-28 | 15 | 21 | 25 | 32,39 | 31 | 42 | 37-38 | 30 | 29 | 36 | 34-35 || 20 | 19 | 41? | 48 | 49-50 | 54 | 57-58 || 56,59 | 52-53 || 60 | 33 | 51 | 26 | 13 | 40 | 4 | 22+55. Never adapted: 5 (merged into ep 2), 6, 17-18, 43-47 (Longchamp Naito / Tomaso Family chapters), 61 (fandom episod"
+        }
+      ],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "27-28",
+          "start": 27,
+          "end": 28
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "15",
+          "start": 15,
+          "end": 15
+        }
+      ],
+      "after": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "25",
+          "start": 25,
+          "end": 25
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "32, 39",
+          "start": 32,
+          "end": 39
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "Escape From Death Mountain!",
+      "episode_type": "canon",
+      "sentence": "30 (+ Enzio scene from 29)",
+      "wait": "worded_entry",
+      "why": "30 (+ Enzio scene from 29)",
+      "writer": "manual",
+      "start": 30,
+      "end": 30,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "29-30",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Ch 30 'Lost' is shown (ep 16) before ch 29 'Hospitalized' (ep 17); the Enzio-crushing scene from ch 29 is moved into ep 16 (fandom ep 16/17 trivia)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "42",
+          "start": 42,
+          "end": 42
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "37-38",
+          "start": 37,
+          "end": 38
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "29",
+          "start": 29,
+          "end": 29
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "36",
+          "start": 36,
+          "end": 36
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "29",
+          "start": 29,
+          "end": 29,
+          "common": [
+            29
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "Don't Make a Noise When You're Hospitalized",
+      "episode_type": "canon",
+      "sentence": "29",
+      "wait": "shared_chapter",
+      "why": "29, named in ep 16",
+      "writer": "manual",
+      "start": 29,
+      "end": 29,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "29-30",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Ch 30 'Lost' is shown (ep 16) before ch 29 'Hospitalized' (ep 17); the Enzio-crushing scene from ch 29 is moved into ep 16 (fandom ep 16/17 trivia)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "37-38",
+          "start": 37,
+          "end": 38
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "30 (+ Enzio scene from 29)",
+          "start": 30,
+          "end": 30
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "36",
+          "start": 36,
+          "end": 36
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "34-35",
+          "start": 34,
+          "end": 35
+        }
+      ],
+      "partners": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "30 (+ Enzio scene from 29)",
+          "start": 30,
+          "end": 30,
+          "common": [
+            29
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 27,
+      "episode_title": "Eat Sushi to Celebrate Moving Up a Grade",
+      "episode_type": "canon",
+      "sentence": "20 (+ anime-original grade-promotion framing)",
+      "wait": "worded_entry",
+      "why": "20 (+ anime-original grade-promotion framing)",
+      "writer": "manual",
+      "start": 20,
+      "end": 20,
+      "notes": [
+        {
+          "kind": "loose_parallel",
+          "chapters": "20",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Ch 20 'Eat and Run' wrapped in an anime-original grade-promotion / class-roster contest; ch 61 'Promotion' (Gokudera/Dino) is not adapted despite the episode title."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "1-61",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Daily Life gag chapters are adapted out of order and split into blocks: eps 1-19, then 27-33 (after Kokuyo), 38-39 (inside the Varia arc), 66-73 (after Varia). Anime order of chapters: 1 | 2-3(+5) | 7-10 | 11-12 | 16 | 23-24 | 14 | 27-28 | 15 | 21 | 25 | 32,39 | 31 | 42 | 37-38 | 30 | 29 | 36 | 34-35 || 20 | 19 | 41? | 48 | 49-50 | 54 | 57-58 || 56,59 | 52-53 || 60 | 33 | 51 | 26 | 13 | 40 | 4 | 22+55. Never adapted: 5 (merged into ep 2), 6, 17-18, 43-47 (Longchamp Naito / Tomaso Family chapters), 61 (fandom episod"
+        }
+      ],
+      "before": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "75-78",
+          "start": 75,
+          "end": 78
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "79-81",
+          "start": 79,
+          "end": 81
+        }
+      ],
+      "after": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "19",
+          "start": 19,
+          "end": 19
+        },
+        {
+          "episode": 29,
+          "episode_type": "mixed",
+          "sentence": "41 (loosely, per fandom 'possibly')",
+          "start": 41,
+          "end": 41
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 29,
+      "episode_title": "Her Lover is Broccoli?",
+      "episode_type": "mixed",
+      "sentence": "41 (loosely, per fandom 'possibly')",
+      "wait": "worded_entry",
+      "why": "41 (loosely, per fandom 'possibly')",
+      "writer": "manual",
+      "start": 41,
+      "end": 41,
+      "notes": [
+        {
+          "kind": "loose_parallel",
+          "chapters": "41; 22, 55",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Mixed episodes with only loose manga basis: ep 29 'possibly ch 41' (fandom), ep 73 combines ch 22 'Birthday Party' and ch 55 'The Tanabata Contest' with the party host, judge, winners and cast all changed (fandom Manga & Anime Differences)."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "1-61",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Daily Life gag chapters are adapted out of order and split into blocks: eps 1-19, then 27-33 (after Kokuyo), 38-39 (inside the Varia arc), 66-73 (after Varia). Anime order of chapters: 1 | 2-3(+5) | 7-10 | 11-12 | 16 | 23-24 | 14 | 27-28 | 15 | 21 | 25 | 32,39 | 31 | 42 | 37-38 | 30 | 29 | 36 | 34-35 || 20 | 19 | 41? | 48 | 49-50 | 54 | 57-58 || 56,59 | 52-53 || 60 | 33 | 51 | 26 | 13 | 40 | 4 | 22+55. Never adapted: 5 (merged into ep 2), 6, 17-18, 43-47 (Longchamp Naito / Tomaso Family chapters), 61 (fandom episod"
+        }
+      ],
+      "before": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "20 (+ anime-original grade-promotion framing)",
+          "start": 20,
+          "end": 20
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "19",
+          "start": 19,
+          "end": 19
+        }
+      ],
+      "after": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "48",
+          "start": 48,
+          "end": 48
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "49-50",
+          "start": 49,
+          "end": 50
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 43,
+      "episode_title": "Thunder Strike from Twenty Years Later",
+      "episode_type": "canon",
+      "sentence": "97-98",
+      "wait": "shared_chapter",
+      "why": "98, named in ep 44",
+      "writer": "manual",
+      "start": 97,
+      "end": 98,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "97-99",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Ep 44 opens on the tail of ch 98 (Tsuna's intervention) before covering 99; fandom lists 97-99 for ep 44 because of the recap."
+        }
+      ],
+      "before": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "93-94",
+          "start": 93,
+          "end": 94
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "95-96",
+          "start": 95,
+          "end": 96
+        }
+      ],
+      "after": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "99 (opens on the tail of 98)",
+          "start": 99,
+          "end": 99
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "100-102",
+          "start": 100,
+          "end": 102
+        }
+      ],
+      "partners": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "99 (opens on the tail of 98)",
+          "start": 99,
+          "end": 99,
+          "common": [
+            98
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 44,
+      "episode_title": "The Stolen Sky Ring",
+      "episode_type": "canon",
+      "sentence": "99 (opens on the tail of 98)",
+      "wait": "worded_entry",
+      "why": "99 (opens on the tail of 98)",
+      "writer": "manual",
+      "start": 99,
+      "end": 99,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "97-99",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Ep 44 opens on the tail of ch 98 (Tsuna's intervention) before covering 99; fandom lists 97-99 for ep 44 because of the recap."
+        }
+      ],
+      "before": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "95-96",
+          "start": 95,
+          "end": 96
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "97-98",
+          "start": 97,
+          "end": 98
+        }
+      ],
+      "after": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "100-102",
+          "start": 100,
+          "end": 102
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "103-104",
+          "start": 103,
+          "end": 104
+        }
+      ],
+      "partners": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "97-98",
+          "start": 97,
+          "end": 98,
+          "common": [
+            98
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 71,
+      "episode_title": "Fighting Spirit! Absolute Evil Fist",
+      "episode_type": "canon",
+      "sentence": "40 (loosely)",
+      "wait": "worded_entry",
+      "why": "40 (loosely)",
+      "writer": "manual",
+      "start": 40,
+      "end": 40,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "40",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): The 'Absolute Evil Fist' technique is anime-original (ja.wikipedia: アニメオリジナル, 標的71); the dojo-buster premise is ch 40."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "1-61",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Daily Life gag chapters are adapted out of order and split into blocks: eps 1-19, then 27-33 (after Kokuyo), 38-39 (inside the Varia arc), 66-73 (after Varia). Anime order of chapters: 1 | 2-3(+5) | 7-10 | 11-12 | 16 | 23-24 | 14 | 27-28 | 15 | 21 | 25 | 32,39 | 31 | 42 | 37-38 | 30 | 29 | 36 | 34-35 || 20 | 19 | 41? | 48 | 49-50 | 54 | 57-58 || 56,59 | 52-53 || 60 | 33 | 51 | 26 | 13 | 40 | 4 | 22+55. Never adapted: 5 (merged into ep 2), 6, 17-18, 43-47 (Longchamp Naito / Tomaso Family chapters), 61 (fandom episod"
+        }
+      ],
+      "before": [
+        {
+          "episode": 69,
+          "episode_type": "canon",
+          "sentence": "26",
+          "start": 26,
+          "end": 26
+        },
+        {
+          "episode": 70,
+          "episode_type": "canon",
+          "sentence": "13",
+          "start": 13,
+          "end": 13
+        }
+      ],
+      "after": [
+        {
+          "episode": 72,
+          "episode_type": "canon",
+          "sentence": "4",
+          "start": 4,
+          "end": 4
+        },
+        {
+          "episode": 73,
+          "episode_type": "mixed",
+          "sentence": "22, 55 (loosely)",
+          "start": 22,
+          "end": 55
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 73,
+      "episode_title": "Mother's Day Vongola-style",
+      "episode_type": "mixed",
+      "sentence": "22, 55 (loosely)",
+      "wait": "worded_entry",
+      "why": "55 (loosely)",
+      "writer": "manual",
+      "start": 22,
+      "end": 55,
+      "notes": [
+        {
+          "kind": "loose_parallel",
+          "chapters": "41; 22, 55",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Mixed episodes with only loose manga basis: ep 29 'possibly ch 41' (fandom), ep 73 combines ch 22 'Birthday Party' and ch 55 'The Tanabata Contest' with the party host, judge, winners and cast all changed (fandom Manga & Anime Differences)."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "1-61",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Daily Life gag chapters are adapted out of order and split into blocks: eps 1-19, then 27-33 (after Kokuyo), 38-39 (inside the Varia arc), 66-73 (after Varia). Anime order of chapters: 1 | 2-3(+5) | 7-10 | 11-12 | 16 | 23-24 | 14 | 27-28 | 15 | 21 | 25 | 32,39 | 31 | 42 | 37-38 | 30 | 29 | 36 | 34-35 || 20 | 19 | 41? | 48 | 49-50 | 54 | 57-58 || 56,59 | 52-53 || 60 | 33 | 51 | 26 | 13 | 40 | 4 | 22+55. Never adapted: 5 (merged into ep 2), 6, 17-18, 43-47 (Longchamp Naito / Tomaso Family chapters), 61 (fandom episod"
+        }
+      ],
+      "before": [
+        {
+          "episode": 71,
+          "episode_type": "canon",
+          "sentence": "40 (loosely)",
+          "start": 40,
+          "end": 40
+        },
+        {
+          "episode": 72,
+          "episode_type": "canon",
+          "sentence": "4",
+          "start": 4,
+          "end": 4
+        }
+      ],
+      "after": [
+        {
+          "episode": 74,
+          "episode_type": "canon",
+          "sentence": "136-138",
+          "start": 136,
+          "end": 138
+        },
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "138-140",
+          "start": 138,
+          "end": 140
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 92,
+      "episode_title": "Your Choice",
+      "episode_type": "canon",
+      "sentence": "166-167",
+      "wait": "shared_chapter",
+      "why": "167, also ep 93",
+      "writer": "manual",
+      "start": 166,
+      "end": 167,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "164-167",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Ep 91 ends on the first appearance of 10-years-later Ryohei (opening of 166); ep 92 covers 166-167. Fandom infoboxes ('164, 166' / '165-166') run one chapter behind the episode and chapter synopses."
+        }
+      ],
+      "before": [
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "163-164",
+          "start": 163,
+          "end": 164
+        },
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "164-166",
+          "start": 164,
+          "end": 166
+        }
+      ],
+      "after": [
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "167-168 (mostly anime-original)",
+          "start": 167,
+          "end": 168
+        },
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "168 (+ opening of 169)",
+          "start": 168,
+          "end": 168
+        }
+      ],
+      "partners": [
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "164-166",
+          "start": 164,
+          "end": 166,
+          "common": [
+            166
+          ]
+        },
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "167-168 (mostly anime-original)",
+          "start": 167,
+          "end": 168,
+          "common": [
+            167
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 93,
+      "episode_title": "Level D Security Alert",
+      "episode_type": "canon",
+      "sentence": "167-168 (mostly anime-original)",
+      "wait": "worded_entry",
+      "why": "167-168 (mostly anime-original)",
+      "writer": "manual",
+      "start": 167,
+      "end": 168,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "167-168",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Dellinger-phenomenon / Lambo-and-I-Pin-trapped plot is anime-original padding around the Lal Mirch sickness and Leonardo Lippi threads of ch 167-168 (single source: fandom synopses; typed canon in our rows)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "164-166",
+          "start": 164,
+          "end": 166
+        },
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "166-167",
+          "start": 166,
+          "end": 167
+        }
+      ],
+      "after": [
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "168 (+ opening of 169)",
+          "start": 168,
+          "end": 168
+        },
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "169",
+          "start": 169,
+          "end": 169
+        }
+      ],
+      "partners": [
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "166-167",
+          "start": 166,
+          "end": 167,
+          "common": [
+            167
+          ]
+        },
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "168 (+ opening of 169)",
+          "start": 168,
+          "end": 168,
+          "common": [
+            168
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 94,
+      "episode_title": "Identity Revealed",
+      "episode_type": "canon",
+      "sentence": "168 (+ opening of 169)",
+      "wait": "worded_entry",
+      "why": "168 (+ opening of 169)",
+      "writer": "manual",
+      "start": 168,
+      "end": 168,
+      "notes": [],
+      "before": [
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "166-167",
+          "start": 166,
+          "end": 167
+        },
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "167-168 (mostly anime-original)",
+          "start": 167,
+          "end": 168
+        }
+      ],
+      "after": [
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "169",
+          "start": 169,
+          "end": 169
+        },
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "170-171",
+          "start": 170,
+          "end": 171
+        }
+      ],
+      "partners": [
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "167-168 (mostly anime-original)",
+          "start": 167,
+          "end": 168,
+          "common": [
+            168
+          ]
+        },
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "169",
+          "start": 169,
+          "end": 169,
+          "common": [
+            169
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 95,
+      "episode_title": "Determination",
+      "episode_type": "canon",
+      "sentence": "169",
+      "wait": "shared_chapter",
+      "why": "169, named in ep 94",
+      "writer": "manual",
+      "start": 169,
+      "end": 169,
+      "notes": [],
+      "before": [
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "167-168 (mostly anime-original)",
+          "start": 167,
+          "end": 168
+        },
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "168 (+ opening of 169)",
+          "start": 168,
+          "end": 168
+        }
+      ],
+      "after": [
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "170-171",
+          "start": 170,
+          "end": 171
+        },
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "172-173",
+          "start": 172,
+          "end": 173
+        }
+      ],
+      "partners": [
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "168 (+ opening of 169)",
+          "start": 168,
+          "end": 168,
+          "common": [
+            169
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 98,
+      "episode_title": "Declaration of War",
+      "episode_type": "canon",
+      "sentence": "172-173",
+      "wait": "shared_chapter",
+      "why": "173, also ep 99",
+      "writer": "manual",
+      "start": 172,
+      "end": 173,
+      "notes": [],
+      "before": [
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "169",
+          "start": 169,
+          "end": 169
+        },
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "170-171",
+          "start": 170,
+          "end": 171
+        }
+      ],
+      "after": [
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "173 (second half, expanded)",
+          "start": 173,
+          "end": 173
+        },
+        {
+          "episode": 100,
+          "episode_type": "canon",
+          "sentence": "174",
+          "start": 174,
+          "end": 174
+        }
+      ],
+      "partners": [
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "173 (second half, expanded)",
+          "start": 173,
+          "end": 173,
+          "common": [
+            173
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 99,
+      "episode_title": "The Final Trial",
+      "episode_type": "canon",
+      "sentence": "173 (second half, expanded)",
+      "wait": "worded_entry",
+      "why": "173 (second half, expanded)",
+      "writer": "manual",
+      "start": 173,
+      "end": 173,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "173-176",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Training-completion material of ch 173 is stretched over eps 98-99; ep 102 straddles 175/176 (Hibari's lure, then the duct entry and laser trap of ch 176) although fandom lists only 175 for it."
+        }
+      ],
+      "before": [
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "170-171",
+          "start": 170,
+          "end": 171
+        },
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "172-173",
+          "start": 172,
+          "end": 173
+        }
+      ],
+      "after": [
+        {
+          "episode": 100,
+          "episode_type": "canon",
+          "sentence": "174",
+          "start": 174,
+          "end": 174
+        },
+        {
+          "episode": 101,
+          "episode_type": "canon",
+          "sentence": "175",
+          "start": 175,
+          "end": 175
+        }
+      ],
+      "partners": [
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "172-173",
+          "start": 172,
+          "end": 173,
+          "common": [
+            173
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 110,
+      "episode_title": "The Secret of Merone Base",
+      "episode_type": "canon",
+      "sentence": "188-189",
+      "wait": "shared_chapter",
+      "why": "189, also ep 111, 112",
+      "writer": "manual",
+      "start": 188,
+      "end": 189,
+      "notes": [],
+      "before": [
+        {
+          "episode": 108,
+          "episode_type": "canon",
+          "sentence": "185-186",
+          "start": 185,
+          "end": 186
+        },
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "186-188",
+          "start": 186,
+          "end": 188
+        }
+      ],
+      "after": [
+        {
+          "episode": 111,
+          "episode_type": "mixed",
+          "sentence": "189 (+ anime-original Cappuccino / Octopus Head fight)",
+          "start": 189,
+          "end": 189
+        },
+        {
+          "episode": 112,
+          "episode_type": "mixed",
+          "sentence": "189-190 (+ anime-original Arachide Brothers fight)",
+          "start": 189,
+          "end": 190
+        }
+      ],
+      "partners": [
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "186-188",
+          "start": 186,
+          "end": 188,
+          "common": [
+            188
+          ]
+        },
+        {
+          "episode": 111,
+          "episode_type": "mixed",
+          "sentence": "189 (+ anime-original Cappuccino / Octopus Head fight)",
+          "start": 189,
+          "end": 189,
+          "common": [
+            189
+          ]
+        },
+        {
+          "episode": 112,
+          "episode_type": "mixed",
+          "sentence": "189-190 (+ anime-original Arachide Brothers fight)",
+          "start": 189,
+          "end": 190,
+          "common": [
+            189
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 111,
+      "episode_title": "The Enemy is Octopus Head",
+      "episode_type": "mixed",
+      "sentence": "189 (+ anime-original Cappuccino / Octopus Head fight)",
+      "wait": "worded_entry",
+      "why": "189 (+ anime-original Cappuccino / Octopus Head fight)",
+      "writer": "manual",
+      "start": 189,
+      "end": 189,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "189-190",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Anime-original Millefiore opponents Ape (ep 84), Giaggiolo (ep 85), Cappuccino / Octopus Head (ep 111) and the Arachide Brothers / Storm Boomerang (ep 112): ja.wikipedia marks their box weapons アニメオリジナル匣 and the fandom Future Arc page lists all four as filler characters. Eps 111-112 keep only slivers of ch 189-190 (base rearrangement; Gokudera and Ryohei meet Gamma)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "186-188",
+          "start": 186,
+          "end": 188
+        },
+        {
+          "episode": 110,
+          "episode_type": "canon",
+          "sentence": "188-189",
+          "start": 188,
+          "end": 189
+        }
+      ],
+      "after": [
+        {
+          "episode": 112,
+          "episode_type": "mixed",
+          "sentence": "189-190 (+ anime-original Arachide Brothers fight)",
+          "start": 189,
+          "end": 190
+        },
+        {
+          "episode": 113,
+          "episode_type": "canon",
+          "sentence": "190-191",
+          "start": 190,
+          "end": 191
+        }
+      ],
+      "partners": [
+        {
+          "episode": 110,
+          "episode_type": "canon",
+          "sentence": "188-189",
+          "start": 188,
+          "end": 189,
+          "common": [
+            189
+          ]
+        },
+        {
+          "episode": 112,
+          "episode_type": "mixed",
+          "sentence": "189-190 (+ anime-original Arachide Brothers fight)",
+          "start": 189,
+          "end": 190,
+          "common": [
+            189
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 112,
+      "episode_title": "Boomerang Trap",
+      "episode_type": "mixed",
+      "sentence": "189-190 (+ anime-original Arachide Brothers fight)",
+      "wait": "worded_entry",
+      "why": "189-190 (+ anime-original Arachide Brothers fight)",
+      "writer": "manual",
+      "start": 189,
+      "end": 190,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "189-190",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Anime-original Millefiore opponents Ape (ep 84), Giaggiolo (ep 85), Cappuccino / Octopus Head (ep 111) and the Arachide Brothers / Storm Boomerang (ep 112): ja.wikipedia marks their box weapons アニメオリジナル匣 and the fandom Future Arc page lists all four as filler characters. Eps 111-112 keep only slivers of ch 189-190 (base rearrangement; Gokudera and Ryohei meet Gamma)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 110,
+          "episode_type": "canon",
+          "sentence": "188-189",
+          "start": 188,
+          "end": 189
+        },
+        {
+          "episode": 111,
+          "episode_type": "mixed",
+          "sentence": "189 (+ anime-original Cappuccino / Octopus Head fight)",
+          "start": 189,
+          "end": 189
+        }
+      ],
+      "after": [
+        {
+          "episode": 113,
+          "episode_type": "canon",
+          "sentence": "190-191",
+          "start": 190,
+          "end": 191
+        },
+        {
+          "episode": 114,
+          "episode_type": "canon",
+          "sentence": "191-192",
+          "start": 191,
+          "end": 192
+        }
+      ],
+      "partners": [
+        {
+          "episode": 111,
+          "episode_type": "mixed",
+          "sentence": "189 (+ anime-original Cappuccino / Octopus Head fight)",
+          "start": 189,
+          "end": 189,
+          "common": [
+            189
+          ]
+        },
+        {
+          "episode": 113,
+          "episode_type": "canon",
+          "sentence": "190-191",
+          "start": 190,
+          "end": 191,
+          "common": [
+            190
+          ]
+        },
+        {
+          "episode": 110,
+          "episode_type": "canon",
+          "sentence": "188-189",
+          "start": 188,
+          "end": 189,
+          "common": [
+            189
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 113,
+      "episode_title": "Lightning Strikes Again",
+      "episode_type": "canon",
+      "sentence": "190-191",
+      "wait": "shared_chapter",
+      "why": "190, also ep 112",
+      "writer": "manual",
+      "start": 190,
+      "end": 191,
+      "notes": [],
+      "before": [
+        {
+          "episode": 111,
+          "episode_type": "mixed",
+          "sentence": "189 (+ anime-original Cappuccino / Octopus Head fight)",
+          "start": 189,
+          "end": 189
+        },
+        {
+          "episode": 112,
+          "episode_type": "mixed",
+          "sentence": "189-190 (+ anime-original Arachide Brothers fight)",
+          "start": 189,
+          "end": 190
+        }
+      ],
+      "after": [
+        {
+          "episode": 114,
+          "episode_type": "canon",
+          "sentence": "191-192",
+          "start": 191,
+          "end": 192
+        },
+        {
+          "episode": 115,
+          "episode_type": "canon",
+          "sentence": "192-193",
+          "start": 192,
+          "end": 193
+        }
+      ],
+      "partners": [
+        {
+          "episode": 112,
+          "episode_type": "mixed",
+          "sentence": "189-190 (+ anime-original Arachide Brothers fight)",
+          "start": 189,
+          "end": 190,
+          "common": [
+            190
+          ]
+        },
+        {
+          "episode": 114,
+          "episode_type": "canon",
+          "sentence": "191-192",
+          "start": 191,
+          "end": 192,
+          "common": [
+            191
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 118,
+      "episode_title": "The Princess's Conviction",
+      "episode_type": "canon",
+      "sentence": "196-197",
+      "wait": "shared_chapter",
+      "why": "197, also ep 119",
+      "writer": "manual",
+      "start": 196,
+      "end": 197,
+      "notes": [],
+      "before": [
+        {
+          "episode": 116,
+          "episode_type": "canon",
+          "sentence": "193-194",
+          "start": 193,
+          "end": 194
+        },
+        {
+          "episode": 117,
+          "episode_type": "canon",
+          "sentence": "195-196",
+          "start": 195,
+          "end": 196
+        }
+      ],
+      "after": [
+        {
+          "episode": 119,
+          "episode_type": "mixed",
+          "sentence": "197 (recap-heavy)",
+          "start": 197,
+          "end": 197
+        },
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "198 (+ threads pulled forward from 199, 201)",
+          "start": 198,
+          "end": 198
+        }
+      ],
+      "partners": [
+        {
+          "episode": 117,
+          "episode_type": "canon",
+          "sentence": "195-196",
+          "start": 195,
+          "end": 196,
+          "common": [
+            196
+          ]
+        },
+        {
+          "episode": 119,
+          "episode_type": "mixed",
+          "sentence": "197 (recap-heavy)",
+          "start": 197,
+          "end": 197,
+          "common": [
+            197
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 119,
+      "episode_title": "Interval Between Battles",
+      "episode_type": "mixed",
+      "sentence": "197 (recap-heavy)",
+      "wait": "worded_entry",
+      "why": "197 (recap-heavy)",
+      "writer": "manual",
+      "start": 197,
+      "end": 197,
+      "notes": [
+        {
+          "kind": "recap",
+          "chapters": null,
+          "note": "batch 14: a blanket \"recap-heavy episodes\" note copied onto 119 / 154 / 177 / 189 — 119 is recap-heavy (mixed, anchor 197 stands); the retold chapters were not itemized. THE RECAP CLAUSE (T28): weightless in the standing; the remainder decides the type. Original note: research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Recap-heavy episodes: 119 (mixed), 154 (recap), 177 (Reborn recaps the Choice arc to Lal Mirch; typed canon in our rows), 189 (mixed recap). [deep consolidate 2026-09-04 (T28 recap kind)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 117,
+          "episode_type": "canon",
+          "sentence": "195-196",
+          "start": 195,
+          "end": 196
+        },
+        {
+          "episode": 118,
+          "episode_type": "canon",
+          "sentence": "196-197",
+          "start": 196,
+          "end": 197
+        }
+      ],
+      "after": [
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "198 (+ threads pulled forward from 199, 201)",
+          "start": 198,
+          "end": 198
+        },
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "198-200",
+          "start": 198,
+          "end": 200
+        }
+      ],
+      "partners": [
+        {
+          "episode": 118,
+          "episode_type": "canon",
+          "sentence": "196-197",
+          "start": 196,
+          "end": 197,
+          "common": [
+            197
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 122,
+      "episode_title": "The Ultimate Swordsman",
+      "episode_type": "canon",
+      "sentence": "198 (+ threads pulled forward from 199, 201)",
+      "wait": "worded_entry",
+      "why": "198 (+ threads pulled forward from 199, 201)",
+      "writer": "manual",
+      "start": 198,
+      "end": 198,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "201",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): The Ginger Bread / Iris search for Spanner (ch 201) is pulled forward into ep 122 alongside the start of Yamamoto vs Genkishi (198)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 118,
+          "episode_type": "canon",
+          "sentence": "196-197",
+          "start": 196,
+          "end": 197
+        },
+        {
+          "episode": 119,
+          "episode_type": "mixed",
+          "sentence": "197 (recap-heavy)",
+          "start": 197,
+          "end": 197
+        }
+      ],
+      "after": [
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "198-200",
+          "start": 198,
+          "end": 200
+        },
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "200-201",
+          "start": 200,
+          "end": 201
+        }
+      ],
+      "partners": [
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "198-200",
+          "start": 198,
+          "end": 200,
+          "common": [
+            198,
+            199
+          ]
+        },
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "200-201",
+          "start": 200,
+          "end": 201,
+          "common": [
+            201
+          ]
+        },
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "201-202",
+          "start": 201,
+          "end": 202,
+          "common": [
+            201
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 123,
+      "episode_title": "Teachings of the Sword Emperor",
+      "episode_type": "canon",
+      "sentence": "198-200",
+      "wait": "shared_chapter",
+      "why": "198, also ep 122",
+      "writer": "manual",
+      "start": 198,
+      "end": 200,
+      "notes": [],
+      "before": [
+        {
+          "episode": 119,
+          "episode_type": "mixed",
+          "sentence": "197 (recap-heavy)",
+          "start": 197,
+          "end": 197
+        },
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "198 (+ threads pulled forward from 199, 201)",
+          "start": 198,
+          "end": 198
+        }
+      ],
+      "after": [
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "200-201",
+          "start": 200,
+          "end": 201
+        },
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "201-202",
+          "start": 201,
+          "end": 202
+        }
+      ],
+      "partners": [
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "198 (+ threads pulled forward from 199, 201)",
+          "start": 198,
+          "end": 198,
+          "common": [
+            198,
+            199
+          ]
+        },
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "200-201",
+          "start": 200,
+          "end": 201,
+          "common": [
+            200
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 124,
+      "episode_title": "Obstructing Mist",
+      "episode_type": "canon",
+      "sentence": "200-201",
+      "wait": "shared_chapter",
+      "why": "201, named in ep 122",
+      "writer": "manual",
+      "start": 200,
+      "end": 201,
+      "notes": [],
+      "before": [
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "198 (+ threads pulled forward from 199, 201)",
+          "start": 198,
+          "end": 198
+        },
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "198-200",
+          "start": 198,
+          "end": 200
+        }
+      ],
+      "after": [
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "201-202",
+          "start": 201,
+          "end": 202
+        },
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "203-204",
+          "start": 203,
+          "end": 204
+        }
+      ],
+      "partners": [
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "198-200",
+          "start": 198,
+          "end": 200,
+          "common": [
+            200
+          ]
+        },
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "201-202",
+          "start": 201,
+          "end": 202,
+          "common": [
+            201
+          ]
+        },
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "198 (+ threads pulled forward from 199, 201)",
+          "start": 198,
+          "end": 198,
+          "common": [
+            201
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 125,
+      "episode_title": "More Intruders",
+      "episode_type": "canon",
+      "sentence": "201-202",
+      "wait": "shared_chapter",
+      "why": "201, named in ep 122",
+      "writer": "manual",
+      "start": 201,
+      "end": 202,
+      "notes": [],
+      "before": [
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "198-200",
+          "start": 198,
+          "end": 200
+        },
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "200-201",
+          "start": 200,
+          "end": 201
+        }
+      ],
+      "after": [
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "203-204",
+          "start": 203,
+          "end": 204
+        },
+        {
+          "episode": 127,
+          "episode_type": "canon",
+          "sentence": "204-205",
+          "start": 204,
+          "end": 205
+        }
+      ],
+      "partners": [
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "200-201",
+          "start": 200,
+          "end": 201,
+          "common": [
+            201
+          ]
+        },
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "198 (+ threads pulled forward from 199, 201)",
+          "start": 198,
+          "end": 198,
+          "common": [
+            201
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 140,
+      "episode_title": "Another Sky",
+      "episode_type": "canon",
+      "sentence": "226-228",
+      "wait": "shared_chapter",
+      "why": "227, also ep 141, 155",
+      "writer": "manual",
+      "start": 226,
+      "end": 228,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "227-229",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): The Real Six Funeral Wreaths reveal (227-228) is shown in ep 140, padded in ep 141, and re-adapted in ep 155 after the anime-only Arcobaleno Trials before the story continues at 229."
+        }
+      ],
+      "before": [
+        {
+          "episode": 138,
+          "episode_type": "canon",
+          "sentence": "222-223",
+          "start": 222,
+          "end": 223
+        },
+        {
+          "episode": 139,
+          "episode_type": "canon",
+          "sentence": "224-225",
+          "start": 224,
+          "end": 225
+        }
+      ],
+      "after": [
+        {
+          "episode": 141,
+          "episode_type": "mixed",
+          "sentence": "227-228 (mostly anime-original)",
+          "start": 227,
+          "end": 228
+        },
+        {
+          "episode": 155,
+          "episode_type": "canon",
+          "sentence": "227-229",
+          "start": 227,
+          "end": 229
+        }
+      ],
+      "partners": [
+        {
+          "episode": 141,
+          "episode_type": "mixed",
+          "sentence": "227-228 (mostly anime-original)",
+          "start": 227,
+          "end": 228,
+          "common": [
+            227,
+            228
+          ]
+        },
+        {
+          "episode": 155,
+          "episode_type": "canon",
+          "sentence": "227-229",
+          "start": 227,
+          "end": 229,
+          "common": [
+            227,
+            228
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 141,
+      "episode_title": "Reunion",
+      "episode_type": "mixed",
+      "sentence": "227-228 (mostly anime-original)",
+      "wait": "worded_entry",
+      "why": "227-228 (mostly anime-original)",
+      "writer": "manual",
+      "start": 227,
+      "end": 228,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "227-229",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): The Real Six Funeral Wreaths reveal (227-228) is shown in ep 140, padded in ep 141, and re-adapted in ep 155 after the anime-only Arcobaleno Trials before the story continues at 229."
+        }
+      ],
+      "before": [
+        {
+          "episode": 139,
+          "episode_type": "canon",
+          "sentence": "224-225",
+          "start": 224,
+          "end": 225
+        },
+        {
+          "episode": 140,
+          "episode_type": "canon",
+          "sentence": "226-228",
+          "start": 226,
+          "end": 228
+        }
+      ],
+      "after": [
+        {
+          "episode": 155,
+          "episode_type": "canon",
+          "sentence": "227-229",
+          "start": 227,
+          "end": 229
+        },
+        {
+          "episode": 156,
+          "episode_type": "canon",
+          "sentence": "229-231",
+          "start": 229,
+          "end": 231
+        }
+      ],
+      "partners": [
+        {
+          "episode": 140,
+          "episode_type": "canon",
+          "sentence": "226-228",
+          "start": 226,
+          "end": 228,
+          "common": [
+            227,
+            228
+          ]
+        },
+        {
+          "episode": 155,
+          "episode_type": "canon",
+          "sentence": "227-229",
+          "start": 227,
+          "end": 229,
+          "common": [
+            227,
+            228
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 155,
+      "episode_title": "The Real Six Funeral Wreaths",
+      "episode_type": "canon",
+      "sentence": "227-229",
+      "wait": "shared_chapter",
+      "why": "227, also ep 140, 141",
+      "writer": "manual",
+      "start": 227,
+      "end": 229,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "227-229",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): The Real Six Funeral Wreaths reveal (227-228) is shown in ep 140, padded in ep 141, and re-adapted in ep 155 after the anime-only Arcobaleno Trials before the story continues at 229."
+        }
+      ],
+      "before": [
+        {
+          "episode": 140,
+          "episode_type": "canon",
+          "sentence": "226-228",
+          "start": 226,
+          "end": 228
+        },
+        {
+          "episode": 141,
+          "episode_type": "mixed",
+          "sentence": "227-228 (mostly anime-original)",
+          "start": 227,
+          "end": 228
+        }
+      ],
+      "after": [
+        {
+          "episode": 156,
+          "episode_type": "canon",
+          "sentence": "229-231",
+          "start": 229,
+          "end": 231
+        },
+        {
+          "episode": 157,
+          "episode_type": "canon",
+          "sentence": "231",
+          "start": 231,
+          "end": 231
+        }
+      ],
+      "partners": [
+        {
+          "episode": 156,
+          "episode_type": "canon",
+          "sentence": "229-231",
+          "start": 229,
+          "end": 231,
+          "common": [
+            229
+          ]
+        },
+        {
+          "episode": 141,
+          "episode_type": "mixed",
+          "sentence": "227-228 (mostly anime-original)",
+          "start": 227,
+          "end": 228,
+          "common": [
+            227,
+            228
+          ]
+        },
+        {
+          "episode": 140,
+          "episode_type": "canon",
+          "sentence": "226-228",
+          "start": 226,
+          "end": 228,
+          "common": [
+            227,
+            228
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 176,
+      "episode_title": "Escape",
+      "episode_type": "canon",
+      "sentence": "254, 255, 256, 257 (opening block)",
+      "wait": "worded_entry",
+      "why": "257 (opening block)",
+      "writer": "manual",
+      "start": 254,
+      "end": 257,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "254, 255, 256, 257 (opening block)",
+          "note": "Ep 176 runs past ch 256 into ch 257's opening block (the shrine arrival, Shoichi's order, Gokudera's Flame Missile, Byakuran recalling the system, Hibari peeling off, the group reaching the base) and stops there — END 256 → 257 (verified medium: two content witnesses + TV Tokyo 190's tell; the fandom Choice_Arc box 240-257 / 154-177). Ch 257's closing block is ep 190's. [out/reborn-slivers.json + verify/reborn-slivers.md] [batch 20 sidecar (2026-09-04; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 174,
+          "episode_type": "canon",
+          "sentence": "252-253",
+          "start": 252,
+          "end": 253
+        },
+        {
+          "episode": 175,
+          "episode_type": "canon",
+          "sentence": "253-254",
+          "start": 253,
+          "end": 254
+        }
+      ],
+      "after": [
+        {
+          "episode": 190,
+          "episode_type": "canon",
+          "sentence": "257-258",
+          "start": 257,
+          "end": 258
+        },
+        {
+          "episode": 191,
+          "episode_type": "canon",
+          "sentence": "258-260",
+          "start": 258,
+          "end": 260
+        }
+      ],
+      "partners": [
+        {
+          "episode": 175,
+          "episode_type": "canon",
+          "sentence": "253-254",
+          "start": 253,
+          "end": 254,
+          "common": [
+            254
+          ]
+        },
+        {
+          "episode": 190,
+          "episode_type": "canon",
+          "sentence": "257-258",
+          "start": 257,
+          "end": 258,
+          "common": [
+            257
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 190,
+      "episode_title": "The Real Six Funeral Wreaths Attack!",
+      "episode_type": "canon",
+      "sentence": "257-258",
+      "wait": "shared_chapter",
+      "why": "257, also ep 176",
+      "writer": "manual",
+      "start": 257,
+      "end": 258,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "257 (closing block), 258",
+          "note": "Ep 190 adapts the remainder of ch 257 (Squalo's call to Lussuria, the system's return and crash, six lights, the wall, Zakuro) and ch 258; ch 257's opening block is ep 176's. [out/reborn-slivers.json + verify/reborn-slivers.md] [batch 20 sidecar (2026-09-04; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 175,
+          "episode_type": "canon",
+          "sentence": "253-254",
+          "start": 253,
+          "end": 254
+        },
+        {
+          "episode": 176,
+          "episode_type": "canon",
+          "sentence": "254, 255, 256, 257 (opening block)",
+          "start": 254,
+          "end": 257
+        }
+      ],
+      "after": [
+        {
+          "episode": 191,
+          "episode_type": "canon",
+          "sentence": "258-260",
+          "start": 258,
+          "end": 260
+        },
+        {
+          "episode": 192,
+          "episode_type": "canon",
+          "sentence": "261-262",
+          "start": 261,
+          "end": 262
+        }
+      ],
+      "partners": [
+        {
+          "episode": 191,
+          "episode_type": "canon",
+          "sentence": "258-260",
+          "start": 258,
+          "end": 260,
+          "common": [
+            258
+          ]
+        },
+        {
+          "episode": 176,
+          "episode_type": "canon",
+          "sentence": "254, 255, 256, 257 (opening block)",
+          "start": 254,
+          "end": 257,
+          "common": [
+            257
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 192,
+      "episode_title": "Alaude's Handcuffs",
+      "episode_type": "canon",
+      "sentence": "261-262",
+      "wait": "shared_chapter",
+      "why": "262, named in ep 198",
+      "writer": "manual",
+      "start": 261,
+      "end": 262,
+      "notes": [],
+      "before": [
+        {
+          "episode": 190,
+          "episode_type": "canon",
+          "sentence": "257-258",
+          "start": 257,
+          "end": 258
+        },
+        {
+          "episode": 191,
+          "episode_type": "canon",
+          "sentence": "258-260",
+          "start": 258,
+          "end": 260
+        }
+      ],
+      "after": [
+        {
+          "episode": 193,
+          "episode_type": "canon",
+          "sentence": "262-264",
+          "start": 262,
+          "end": 264
+        },
+        {
+          "episode": 194,
+          "episode_type": "canon",
+          "sentence": "264-265",
+          "start": 264,
+          "end": 265
+        }
+      ],
+      "partners": [
+        {
+          "episode": 193,
+          "episode_type": "canon",
+          "sentence": "262-264",
+          "start": 262,
+          "end": 264,
+          "common": [
+            262
+          ]
+        },
+        {
+          "episode": 198,
+          "episode_type": "canon",
+          "sentence": "270-271 (+ flashback to 262)",
+          "start": 270,
+          "end": 271,
+          "common": [
+            262
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 193,
+      "episode_title": "Daemon Spade's Devil Lens",
+      "episode_type": "canon",
+      "sentence": "262-264",
+      "wait": "shared_chapter",
+      "why": "262, named in ep 198",
+      "writer": "manual",
+      "start": 262,
+      "end": 264,
+      "notes": [],
+      "before": [
+        {
+          "episode": 191,
+          "episode_type": "canon",
+          "sentence": "258-260",
+          "start": 258,
+          "end": 260
+        },
+        {
+          "episode": 192,
+          "episode_type": "canon",
+          "sentence": "261-262",
+          "start": 261,
+          "end": 262
+        }
+      ],
+      "after": [
+        {
+          "episode": 194,
+          "episode_type": "canon",
+          "sentence": "264-265",
+          "start": 264,
+          "end": 265
+        },
+        {
+          "episode": 195,
+          "episode_type": "canon",
+          "sentence": "266-267",
+          "start": 266,
+          "end": 267
+        }
+      ],
+      "partners": [
+        {
+          "episode": 192,
+          "episode_type": "canon",
+          "sentence": "261-262",
+          "start": 261,
+          "end": 262,
+          "common": [
+            262
+          ]
+        },
+        {
+          "episode": 194,
+          "episode_type": "canon",
+          "sentence": "264-265",
+          "start": 264,
+          "end": 265,
+          "common": [
+            264
+          ]
+        },
+        {
+          "episode": 198,
+          "episode_type": "canon",
+          "sentence": "270-271 (+ flashback to 262)",
+          "start": 270,
+          "end": 271,
+          "common": [
+            262
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 197,
+      "episode_title": "Knuckle's Maximum Break",
+      "episode_type": "canon",
+      "sentence": "269-270",
+      "wait": "shared_chapter",
+      "why": "270, also ep 198",
+      "writer": "manual",
+      "start": 269,
+      "end": 270,
+      "notes": [],
+      "before": [
+        {
+          "episode": 195,
+          "episode_type": "canon",
+          "sentence": "266-267",
+          "start": 266,
+          "end": 267
+        },
+        {
+          "episode": 196,
+          "episode_type": "canon",
+          "sentence": "267-268",
+          "start": 267,
+          "end": 268
+        }
+      ],
+      "after": [
+        {
+          "episode": 198,
+          "episode_type": "canon",
+          "sentence": "270-271 (+ flashback to 262)",
+          "start": 270,
+          "end": 271
+        },
+        {
+          "episode": 199,
+          "episode_type": "canon",
+          "sentence": "272-273",
+          "start": 272,
+          "end": 273
+        }
+      ],
+      "partners": [
+        {
+          "episode": 198,
+          "episode_type": "canon",
+          "sentence": "270-271 (+ flashback to 262)",
+          "start": 270,
+          "end": 271,
+          "common": [
+            270
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 198,
+      "episode_title": "The Last Real Funeral Wreath",
+      "episode_type": "canon",
+      "sentence": "270-271 (+ flashback to 262)",
+      "wait": "worded_entry",
+      "why": "270-271 (+ flashback to 262)",
+      "writer": "manual",
+      "start": 270,
+      "end": 271,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "262",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Ep 198 inserts a flashback to ch 262 (Uni / Torikabuto) while covering 270-271 (fandom infobox: 262, 270, 271)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 196,
+          "episode_type": "canon",
+          "sentence": "267-268",
+          "start": 267,
+          "end": 268
+        },
+        {
+          "episode": 197,
+          "episode_type": "canon",
+          "sentence": "269-270",
+          "start": 269,
+          "end": 270
+        }
+      ],
+      "after": [
+        {
+          "episode": 199,
+          "episode_type": "canon",
+          "sentence": "272-273",
+          "start": 272,
+          "end": 273
+        },
+        {
+          "episode": 200,
+          "episode_type": "canon",
+          "sentence": "274-276",
+          "start": 274,
+          "end": 276
+        }
+      ],
+      "partners": [
+        {
+          "episode": 197,
+          "episode_type": "canon",
+          "sentence": "269-270",
+          "start": 269,
+          "end": 270,
+          "common": [
+            270
+          ]
+        },
+        {
+          "episode": 193,
+          "episode_type": "canon",
+          "sentence": "262-264",
+          "start": 262,
+          "end": 264,
+          "common": [
+            262
+          ]
+        },
+        {
+          "episode": 192,
+          "episode_type": "canon",
+          "sentence": "261-262",
+          "start": 261,
+          "end": 262,
+          "common": [
+            262
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

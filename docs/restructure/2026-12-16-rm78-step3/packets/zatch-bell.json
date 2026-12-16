@@ -1,0 +1,957 @@
+{
+  "series_id": "zatch-bell",
+  "title": "Zatch Bell!",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "The Lightning Boy from Another World!",
+      "episode_type": "canon",
+      "sentence": "1",
+      "wait": "shared_chapter",
+      "why": "1, named in ep 51",
+      "writer": "manual",
+      "start": 1,
+      "end": 1,
+      "notes": [],
+      "before": [],
+      "after": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2-3",
+          "start": 2,
+          "end": 3
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "4-6",
+          "start": 4,
+          "end": 6
+        }
+      ],
+      "partners": [
+        {
+          "episode": 51,
+          "episode_type": "mixed",
+          "sentence": "22 (Germany half — Brago vs Furigaro; first and only adaptation, held back 41 episodes from the S1 Germany arc)",
+          "start": 22,
+          "end": 22,
+          "common": [
+            1
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 8,
+      "episode_title": "A Kind Mamodo, Kolulu",
+      "episode_type": "canon",
+      "sentence": "16-18",
+      "wait": "shared_chapter",
+      "why": "18, named in ep 139",
+      "writer": "manual",
+      "start": 16,
+      "end": 18,
+      "notes": [],
+      "before": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "11-12",
+          "start": 11,
+          "end": 12
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "13-15",
+          "start": 13,
+          "end": 15
+        }
+      ],
+      "after": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "19-20",
+          "start": 19,
+          "end": 20
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "22-25",
+          "start": 22,
+          "end": 25
+        }
+      ],
+      "partners": [
+        {
+          "episode": 139,
+          "episode_type": "mixed",
+          "sentence": "212 (pp. 2-10 of 18 — first-time pages: Riou's order, Kiyomaro's re-entry resolve, the chase, the family/classmates montage, Riou/Zaruchim, Dikaporuku, the gulp of water; the schism is at p. 10 — the scanlators printed it on the page)",
+          "start": 212,
+          "end": 212,
+          "common": [
+            18
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 10,
+      "episode_title": "The Elite Mamodo",
+      "episode_type": "canon",
+      "sentence": "22-25",
+      "wait": "shared_chapter",
+      "why": "22, also ep 51",
+      "writer": "manual",
+      "start": 22,
+      "end": 25,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "22",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 22 'A Pointless Fight' is split across two episodes 41 apart: ep 10 animates its Japan half (Naomi, Shin Akiyama, Eshros), ep 51 animates its Germany half (Brago and Sherry vs Furigaro and Gerhart by the Rhine). Furigaro's only anime appearance is ep 51. Legitimate sharing, not a rehash - each episode animates material the other does not."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "21",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 21 \"The Curry of Friendship\" is skipped when ep 10 animates 22-25 and is finally animated as the first half of ep 17."
+        }
+      ],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "16-18",
+          "start": 16,
+          "end": 18
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "19-20",
+          "start": 19,
+          "end": 20
+        }
+      ],
+      "after": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "26-28",
+          "start": 26,
+          "end": 28
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "54-55",
+          "start": 54,
+          "end": 55
+        }
+      ],
+      "partners": [
+        {
+          "episode": 51,
+          "episode_type": "mixed",
+          "sentence": "22 (Germany half — Brago vs Furigaro; first and only adaptation, held back 41 episodes from the S1 Germany arc)",
+          "start": 22,
+          "end": 22,
+          "common": [
+            22
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 19,
+      "episode_title": "The Dark Lord of the Cursed Castle",
+      "episode_type": "canon",
+      "sentence": "40-43",
+      "wait": "shared_chapter",
+      "why": "40, also ep 18",
+      "writer": "manual",
+      "start": 40,
+      "end": 43,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "40-43 after 53",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): reorder regime (batch 17): S1 is heavily resequenced (ep 12 → ch 54-55, ep 14/16/19 back-jumps, ep 17 picks up skipped ch 21, ep 39 → 80-82 before eps 42-43 return to 75-79) and S3 resequences again (Ted arc 169-172 at eps 101-102, Koral Q 164-167 backfilled at 105-107) — per the zatchbell.fandom Story_Arcs table + en-WP season summaries | this episode's record sits below ep 18 (ch 53) — reorder, rendered as stored"
+        }
+      ],
+      "before": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "21, 39",
+          "start": 21,
+          "end": 39
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "40, 52-53",
+          "start": 40,
+          "end": 53
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "43-46",
+          "start": 43,
+          "end": 46
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "47-48",
+          "start": 47,
+          "end": 48
+        }
+      ],
+      "partners": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "40, 52-53",
+          "start": 40,
+          "end": 53,
+          "common": [
+            40
+          ]
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "43-46",
+          "start": 43,
+          "end": 46,
+          "common": [
+            43
+          ]
+        },
+        {
+          "episode": 51,
+          "episode_type": "mixed",
+          "sentence": "22 (Germany half — Brago vs Furigaro; first and only adaptation, held back 41 episodes from the S1 Germany arc)",
+          "start": 22,
+          "end": 22,
+          "common": [
+            41
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 51,
+      "episode_title": "The Masked Mamodo",
+      "episode_type": "mixed",
+      "sentence": "22 (Germany half — Brago vs Furigaro; first and only adaptation, held back 41 episodes from the S1 Germany arc)",
+      "wait": "worded_entry",
+      "why": "22 (Germany half — Brago vs Furigaro; first and only adaptation, held back 41 episodes from the S1 Germany arc)",
+      "writer": "manual",
+      "start": 22,
+      "end": 22,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "22",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ep 51's ch 22 material is a BACKFILL, ~77 chapters behind the running order (ep 50 ends at ch 98). No END anchor is issued: a reader at ep 51 has seen through ch 98/99, so END = 22 would misstate position. Recorded as fact only."
+        },
+        {
+          "kind": "graft",
+          "chapters": "22",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 22 'A Pointless Fight' is split across two episodes 41 apart: ep 10 animates its Japan half (Naomi, Shin Akiyama, Eshros), ep 51 animates its Germany half (Brago and Sherry vs Furigaro and Gerhart by the Rhine). Furigaro's only anime appearance is ep 51. Legitimate sharing, not a rehash - each episode animates material the other does not."
+        }
+      ],
+      "before": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "95-96",
+          "start": 95,
+          "end": 96
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "97-98",
+          "start": 97,
+          "end": 98
+        }
+      ],
+      "after": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "100-101",
+          "start": 100,
+          "end": 101
+        },
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "102-103",
+          "start": 102,
+          "end": 103
+        }
+      ],
+      "partners": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "40-43",
+          "start": 40,
+          "end": 43,
+          "common": [
+            41
+          ]
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "22-25",
+          "start": 22,
+          "end": 25,
+          "common": [
+            22
+          ]
+        },
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1",
+          "start": 1,
+          "end": 1,
+          "common": [
+            1
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 56,
+      "episode_title": "The Light of Hope, Saifogeo!",
+      "episode_type": "canon",
+      "sentence": "107-109",
+      "wait": "shared_chapter",
+      "why": "109, also ep 57",
+      "writer": "manual",
+      "start": 107,
+      "end": 109,
+      "notes": [],
+      "before": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "104",
+          "start": 104,
+          "end": 104
+        },
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "105-106",
+          "start": 105,
+          "end": 106
+        }
+      ],
+      "after": [
+        {
+          "episode": 57,
+          "episode_type": "mixed",
+          "sentence": "109-110 (both partial; 109 shared with ep 56, 110 shared with ep 58)",
+          "start": 109,
+          "end": 110
+        },
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "110",
+          "start": 110,
+          "end": 110
+        }
+      ],
+      "partners": [
+        {
+          "episode": 57,
+          "episode_type": "mixed",
+          "sentence": "109-110 (both partial; 109 shared with ep 56, 110 shared with ep 58)",
+          "start": 109,
+          "end": 110,
+          "common": [
+            109
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 57,
+      "episode_title": "Battle on the Sands: Brago vs. The Silent Rulers!",
+      "episode_type": "mixed",
+      "sentence": "109-110 (both partial; 109 shared with ep 56, 110 shared with ep 58)",
+      "wait": "worded_entry",
+      "why": "109-110 (both partial; 109 shared with ep 56, 110 shared with ep 58)",
+      "writer": "manual",
+      "start": 109,
+      "end": 110,
+      "notes": [],
+      "before": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "105-106",
+          "start": 105,
+          "end": 106
+        },
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "107-109",
+          "start": 107,
+          "end": 109
+        }
+      ],
+      "after": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "110",
+          "start": 110,
+          "end": 110
+        },
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "111-112",
+          "start": 111,
+          "end": 112
+        }
+      ],
+      "partners": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "107-109",
+          "start": 107,
+          "end": 109,
+          "common": [
+            109
+          ]
+        },
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "110",
+          "start": 110,
+          "end": 110,
+          "common": [
+            110
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 58,
+      "episode_title": "Defeat Milordo-Z! Each Person's Resolve!",
+      "episode_type": "canon",
+      "sentence": "110",
+      "wait": "shared_chapter",
+      "why": "110, also ep 57",
+      "writer": "manual",
+      "start": 110,
+      "end": 110,
+      "notes": [],
+      "before": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "107-109",
+          "start": 107,
+          "end": 109
+        },
+        {
+          "episode": 57,
+          "episode_type": "mixed",
+          "sentence": "109-110 (both partial; 109 shared with ep 56, 110 shared with ep 58)",
+          "start": 109,
+          "end": 110
+        }
+      ],
+      "after": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "111-112",
+          "start": 111,
+          "end": 112
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "113-114",
+          "start": 113,
+          "end": 114
+        }
+      ],
+      "partners": [
+        {
+          "episode": 57,
+          "episode_type": "mixed",
+          "sentence": "109-110 (both partial; 109 shared with ep 56, 110 shared with ep 58)",
+          "start": 109,
+          "end": 110,
+          "common": [
+            110
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 103,
+      "episode_title": "Ted's Blues: The Girl in the Wind",
+      "episode_type": "mixed",
+      "sentence": "173 (opening beat only — partial)",
+      "wait": "worded_entry",
+      "why": "173 (opening beat only — partial)",
+      "writer": "manual",
+      "start": 173,
+      "end": 173,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "173",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ep 103's only manga content is the opening of ch 173 - Ted and Gide's breakfast with Kiyo and Zatch and their departure from Mochinoki; everything after the motorcycle breakdown is anime-original. Ch 173 is properly adapted at ep 109. No END anchor on ep 103: eps 104-107 then backfill ch 164-168, so after ep 103 the reader's honest resume is ch 164, not 174."
+        }
+      ],
+      "before": [
+        {
+          "episode": 101,
+          "episode_type": "canon",
+          "sentence": "169-170",
+          "start": 169,
+          "end": 170
+        },
+        {
+          "episode": 102,
+          "episode_type": "canon",
+          "sentence": "171-172",
+          "start": 171,
+          "end": 172
+        }
+      ],
+      "after": [
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "168",
+          "start": 168,
+          "end": 168
+        },
+        {
+          "episode": 105,
+          "episode_type": "canon",
+          "sentence": "164",
+          "start": 164,
+          "end": 164
+        }
+      ],
+      "partners": [
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "173",
+          "start": 173,
+          "end": 173,
+          "common": [
+            173
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 109,
+      "episode_title": "Duel in the Northern Country. Fated Rival. Umagon Frozen!!",
+      "episode_type": "canon",
+      "sentence": "173",
+      "wait": "shared_chapter",
+      "why": "173, also ep 103",
+      "writer": "manual",
+      "start": 173,
+      "end": 173,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "173",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ep 103's only manga content is the opening of ch 173 - Ted and Gide's breakfast with Kiyo and Zatch and their departure from Mochinoki; everything after the motorcycle breakdown is anime-original. Ch 173 is properly adapted at ep 109. No END anchor on ep 103: eps 104-107 then backfill ch 164-168, so after ep 103 the reader's honest resume is ch 164, not 174."
+        }
+      ],
+      "before": [
+        {
+          "episode": 106,
+          "episode_type": "canon",
+          "sentence": "165-166",
+          "start": 165,
+          "end": 166
+        },
+        {
+          "episode": 107,
+          "episode_type": "canon",
+          "sentence": "166-167",
+          "start": 166,
+          "end": 167
+        }
+      ],
+      "after": [
+        {
+          "episode": 110,
+          "episode_type": "canon",
+          "sentence": "174-175",
+          "start": 174,
+          "end": 175
+        },
+        {
+          "episode": 111,
+          "episode_type": "canon",
+          "sentence": "176",
+          "start": 176,
+          "end": 176
+        }
+      ],
+      "partners": [
+        {
+          "episode": 103,
+          "episode_type": "mixed",
+          "sentence": "173 (opening beat only — partial)",
+          "start": 173,
+          "end": 173,
+          "common": [
+            173
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 116,
+      "episode_title": "Ultimate Spell Explosion! Garubadosu Aborodio. Rein's Dream",
+      "episode_type": "canon",
+      "sentence": "182-183",
+      "wait": "shared_chapter",
+      "why": "183, also ep 117",
+      "writer": "manual",
+      "start": 182,
+      "end": 183,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "183",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 183 'Kyle's Shout' is split: ep 116 takes the Kyle/Jill resolution, ep 117 takes the chapter's closing Riou/Rodeux scene (Riou's manga and anime debut). Ep 117 makes no forward progress, so its END equals ep 116's."
+        }
+      ],
+      "before": [
+        {
+          "episode": 114,
+          "episode_type": "canon",
+          "sentence": "179",
+          "start": 179,
+          "end": 179
+        },
+        {
+          "episode": 115,
+          "episode_type": "canon",
+          "sentence": "180-181",
+          "start": 180,
+          "end": 181
+        }
+      ],
+      "after": [
+        {
+          "episode": 117,
+          "episode_type": "mixed",
+          "sentence": "183 (closing scene only; ch 183 is otherwise adapted at ep 116)",
+          "start": 183,
+          "end": 183
+        },
+        {
+          "episode": 120,
+          "episode_type": "canon",
+          "sentence": "184-185",
+          "start": 184,
+          "end": 184
+        }
+      ],
+      "partners": [
+        {
+          "episode": 117,
+          "episode_type": "mixed",
+          "sentence": "183 (closing scene only; ch 183 is otherwise adapted at ep 116)",
+          "start": 183,
+          "end": 183,
+          "common": [
+            183
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 117,
+      "episode_title": "Kung Fu of Passion. Wonrei's Tragedy. Last Chapter of a Love Song",
+      "episode_type": "mixed",
+      "sentence": "183 (closing scene only; ch 183 is otherwise adapted at ep 116)",
+      "wait": "worded_entry",
+      "why": "183 (closing scene only; ch 183 is otherwise adapted at ep 116)",
+      "writer": "manual",
+      "start": 183,
+      "end": 183,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "183",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 183 'Kyle's Shout' is split: ep 116 takes the Kyle/Jill resolution, ep 117 takes the chapter's closing Riou/Rodeux scene (Riou's manga and anime debut). Ep 117 makes no forward progress, so its END equals ep 116's."
+        }
+      ],
+      "before": [
+        {
+          "episode": 115,
+          "episode_type": "canon",
+          "sentence": "180-181",
+          "start": 180,
+          "end": 181
+        },
+        {
+          "episode": 116,
+          "episode_type": "canon",
+          "sentence": "182-183",
+          "start": 182,
+          "end": 183
+        }
+      ],
+      "after": [
+        {
+          "episode": 120,
+          "episode_type": "canon",
+          "sentence": "184-185",
+          "start": 184,
+          "end": 184
+        },
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "186-187",
+          "start": 186,
+          "end": 186
+        }
+      ],
+      "partners": [
+        {
+          "episode": 116,
+          "episode_type": "canon",
+          "sentence": "182-183",
+          "start": 182,
+          "end": 183,
+          "common": [
+            183
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 136,
+      "episode_title": "Faudo's Revival Draws Near. Return Device Activated. Rivals Stand in the Way",
+      "episode_type": "canon",
+      "sentence": "206, 207 (207 partial — its opening pages only: the return-device room and the 28-character keypad; finished at ep 137)",
+      "wait": "worded_entry",
+      "why": "207 (207 partial — its opening pages only: the return-device room and the 28-character keypad; finished at ep 137)",
+      "writer": "manual",
+      "start": 206,
+      "end": 207,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "207",
+          "note": "research-tier batch 20 wave 1 (2026-08-27, the honest terminal; verified R24, Sean ruled): Ch 207 'Offense and Defense' is split across the episode boundary: ep 136's closing scene animates its opening pages (the return-device room, the 28-character keypad), ep 137 carries the rest (Kiyomaro mastering the writing, the 90-minute timer). Listed in both rows' chapters_adapted."
+        }
+      ],
+      "before": [
+        {
+          "episode": 134,
+          "episode_type": "canon",
+          "sentence": "203",
+          "start": 203,
+          "end": 203
+        },
+        {
+          "episode": 135,
+          "episode_type": "canon",
+          "sentence": "204-205",
+          "start": 204,
+          "end": 205
+        }
+      ],
+      "after": [
+        {
+          "episode": 137,
+          "episode_type": "canon",
+          "sentence": "207-208 (207 opens at ep 136 and is completed here; 208 ends on the double-page spread of Faudo rising)",
+          "start": 207,
+          "end": 208
+        },
+        {
+          "episode": 138,
+          "episode_type": "canon",
+          "sentence": "209-211",
+          "start": 209,
+          "end": 211
+        }
+      ],
+      "partners": [
+        {
+          "episode": 137,
+          "episode_type": "canon",
+          "sentence": "207-208 (207 opens at ep 136 and is completed here; 208 ends on the double-page spread of Faudo rising)",
+          "start": 207,
+          "end": 208,
+          "common": [
+            207
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 137,
+      "episode_title": "The Curse's Time Limit. Crush the Seal! Reach, Gash's Feelings",
+      "episode_type": "canon",
+      "sentence": "207-208 (207 opens at ep 136 and is completed here; 208 ends on the double-page spread of Faudo rising)",
+      "wait": "worded_entry",
+      "why": "207-208 (207 opens at ep 136 and is completed here; 208 ends on the double-page spread of Faudo rising)",
+      "writer": "manual",
+      "start": 207,
+      "end": 208,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "207",
+          "note": "research-tier batch 20 wave 1 (2026-08-27, the honest terminal; verified R24, Sean ruled): Ch 207 'Offense and Defense' is split: ep 136's closing scene animates pp. 1-2, ep 137 carries the rest. Listed in both rows' chapters_adapted."
+        }
+      ],
+      "before": [
+        {
+          "episode": 135,
+          "episode_type": "canon",
+          "sentence": "204-205",
+          "start": 204,
+          "end": 205
+        },
+        {
+          "episode": 136,
+          "episode_type": "canon",
+          "sentence": "206, 207 (207 partial — its opening pages only: the return-device room and the 28-character keypad; finished at ep 137)",
+          "start": 206,
+          "end": 207
+        }
+      ],
+      "after": [
+        {
+          "episode": 138,
+          "episode_type": "canon",
+          "sentence": "209-211",
+          "start": 209,
+          "end": 211
+        },
+        {
+          "episode": 139,
+          "episode_type": "mixed",
+          "sentence": "212 (pp. 2-10 of 18 — first-time pages: Riou's order, Kiyomaro's re-entry resolve, the chase, the family/classmates montage, Riou/Zaruchim, Dikaporuku, the gulp of water; the schism is at p. 10 — the scanlators printed it on the page)",
+          "start": 212,
+          "end": 212
+        }
+      ],
+      "partners": [
+        {
+          "episode": 136,
+          "episode_type": "canon",
+          "sentence": "206, 207 (207 partial — its opening pages only: the return-device room and the 28-character keypad; finished at ep 137)",
+          "start": 206,
+          "end": 207,
+          "common": [
+            207
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 139,
+      "episode_title": "Aim for the brain! Roaring Faudo. Desperate re-entry",
+      "episode_type": "mixed",
+      "sentence": "212 (pp. 2-10 of 18 — first-time pages: Riou's order, Kiyomaro's re-entry resolve, the chase, the family/classmates montage, Riou/Zaruchim, Dikaporuku, the gulp of water; the schism is at p. 10 — the scanlators printed it on the page)",
+      "wait": "worded_entry",
+      "why": "212 (pp. 2-10 of 18 — first-time pages: Riou's order, Kiyomaro's re-entry resolve, the chase, the family/classmates montage, Riou/Zaruchim, Dikaporuku, the gulp of water; the schism is at p. 10 — the scanlators printed it on the page)",
+      "writer": "manual",
+      "start": 212,
+      "end": 212,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "212-323",
+          "note": "research-tier batch 20 wave 1 (2026-08-27, the honest terminal; verified R24, Sean ruled): REWRITTEN (batch 20): the anime's last full adaptation is ch 211 (ep 138); ep 139 animates ch 212 pp. 2-10 (the re-entry into Faudo) before diverging permanently at p. 10; ch 212's second half and chs 213-323 are never animated — the studio ending (eps 140-150) is Toei's own. Verified against the chapter itself (MangaDex), konjikinogash's per-episode field ('Chapter 212 (Partially)') and Toei's ep-139 synopsis."
+        },
+        {
+          "kind": "partial",
+          "chapters": "212 (pp. 2-10 of 18)",
+          "note": "research-tier batch 20 wave 1 (2026-08-27, the honest terminal; verified R24, Sean ruled): Sean 2026-08-27 (mixed + anchored): ep 139's first act restages ch 212 pp. 2-10 for the first time — Riou's 'destroy Japan' order, Kiyomaro's re-entry resolve, the chase, the family/classmates montage, Riou/Zaruchim's unease, Dikaporuku, the entry and the gulp of seawater — and leaves the manga at p. 10 (Riou's Fanon Doron; the scanlators printed 'BETWEEN THESE TWO PANELS IS THE MAIN SCHISM' on the page). pp. 11-18 (the cough, Riou vs Kiyomaro, Zeon/Dufort outside) are never animated; eps 140-150 are the studio ending."
+        }
+      ],
+      "before": [
+        {
+          "episode": 137,
+          "episode_type": "canon",
+          "sentence": "207-208 (207 opens at ep 136 and is completed here; 208 ends on the double-page spread of Faudo rising)",
+          "start": 207,
+          "end": 208
+        },
+        {
+          "episode": 138,
+          "episode_type": "canon",
+          "sentence": "209-211",
+          "start": 209,
+          "end": 211
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "16-18",
+          "start": 16,
+          "end": 18,
+          "common": [
+            18
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

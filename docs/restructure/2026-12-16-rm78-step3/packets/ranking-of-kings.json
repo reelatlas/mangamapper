@@ -1,0 +1,464 @@
+{
+  "series_id": "ranking-of-kings",
+  "title": "Ranking of Kings",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "The Prince's New Clothes",
+      "episode_type": "canon",
+      "sentence": "1-5 (start of 5) + grafted Bebin/Kage from 8-9; Domas 3-4 cut",
+      "wait": "uncountable_entry",
+      "why": "1-5 (start of 5) + grafted Bebin/Kage from 8-9 (no chapter span)",
+      "writer": "manual",
+      "start": 1,
+      "end": 5,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "8-9 (partial)",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): Bebin-catches-Kage pulled forward; Domas 3-4 cut"
+        }
+      ],
+      "before": [],
+      "after": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "~6-13 (Kage backstory 11-13; deathbed ch 8 rearranged)",
+          "start": 6,
+          "end": 13
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "9-10, 13 (tail), 14-17",
+          "start": 14,
+          "end": 17
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "~6-13 (Kage backstory 11-13; deathbed ch 8 rearranged)",
+          "start": 6,
+          "end": 13,
+          "common": [
+            8,
+            9
+          ]
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "9-10, 13 (tail), 14-17",
+          "start": 14,
+          "end": 17,
+          "common": [
+            9
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 2,
+      "episode_title": "The Prince and Kage",
+      "episode_type": "canon",
+      "sentence": "~6-13 (Kage backstory 11-13; deathbed ch 8 rearranged)",
+      "wait": "uncountable_entry",
+      "why": "~6-13 (Kage backstory 11-13; deathbed ch 8 rearranged) (no chapter span)",
+      "writer": "manual",
+      "start": 6,
+      "end": 13,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "8-13",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): deathbed/succession flashback linearized"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-5 (start of 5) + grafted Bebin/Kage from 8-9; Domas 3-4 cut",
+          "start": 1,
+          "end": 5
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "9-10, 13 (tail), 14-17",
+          "start": 14,
+          "end": 17
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "~63-68",
+          "start": 63,
+          "end": 68
+        }
+      ],
+      "partners": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-5 (start of 5) + grafted Bebin/Kage from 8-9; Domas 3-4 cut",
+          "start": 1,
+          "end": 5,
+          "common": [
+            8,
+            9
+          ]
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "9-10, 13 (tail), 14-17",
+          "start": 14,
+          "end": 17,
+          "common": [
+            9,
+            10,
+            13
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 3,
+      "episode_title": "The New King",
+      "episode_type": "canon",
+      "sentence": "9-10, 13 (tail), 14-17",
+      "wait": "worded_entry",
+      "why": "13 (tail)",
+      "writer": "manual",
+      "start": 14,
+      "end": 17,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "8-13",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): deathbed/succession flashback linearized"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-5 (start of 5) + grafted Bebin/Kage from 8-9; Domas 3-4 cut",
+          "start": 1,
+          "end": 5
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "~6-13 (Kage backstory 11-13; deathbed ch 8 rearranged)",
+          "start": 6,
+          "end": 13
+        }
+      ],
+      "after": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "~63-68",
+          "start": 63,
+          "end": 68
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "~106-117",
+          "start": 106,
+          "end": 117
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "~6-13 (Kage backstory 11-13; deathbed ch 8 rearranged)",
+          "start": 6,
+          "end": 13,
+          "common": [
+            9,
+            10,
+            13
+          ]
+        },
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-5 (start of 5) + grafted Bebin/Kage from 8-9; Domas 3-4 cut",
+          "start": 1,
+          "end": 5,
+          "common": [
+            9
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 11,
+      "episode_title": "Older and Younger Brothers",
+      "episode_type": "canon",
+      "sentence": "~63-68",
+      "wait": "uncountable_entry",
+      "why": "~63-68 (no chapter span)",
+      "writer": "manual",
+      "start": 63,
+      "end": 68,
+      "notes": [],
+      "before": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "~6-13 (Kage backstory 11-13; deathbed ch 8 rearranged)",
+          "start": 6,
+          "end": 13
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "9-10, 13 (tail), 14-17",
+          "start": 14,
+          "end": 17
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "~106-117",
+          "start": 106,
+          "end": 117
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "118-130, 131-134 (young-Miranjo/Bosse backstory fragments grafted into the flashback block; sub-bounds approximate)",
+          "start": 118,
+          "end": 130
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 18,
+      "episode_title": "Battle with the Gods",
+      "episode_type": "canon",
+      "sentence": "~106-117",
+      "wait": "uncountable_entry",
+      "why": "~106-117 (no chapter span)",
+      "writer": "manual",
+      "start": 106,
+      "end": 117,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "110-117 + ~131-138",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Zone firmed: ep 18's Miranjo/Bosse backstory is its own mainline ~110-117 (v9, 'sinful past revealed': Houma/Gyakuza, Miranjo's mother, the old gods); ep 19 grafts the early-v11 continuation (~131-134: adventurer Bosse finds/raises young Miranjo, they set off adventuring) into the same continuous flashback; the devil-deal beats (~135-138) surface in ep 20, so the interleave block actually tails into ep 20 even though eps 18-19 carry the annotation."
+        }
+      ],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "9-10, 13 (tail), 14-17",
+          "start": 14,
+          "end": 17
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "~63-68",
+          "start": 63,
+          "end": 68
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "118-130, 131-134 (young-Miranjo/Bosse backstory fragments grafted into the flashback block; sub-bounds approximate)",
+          "start": 118,
+          "end": 130
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "~131-143",
+          "start": 131,
+          "end": 143
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 19,
+      "episode_title": "The Last Bastion",
+      "episode_type": "canon",
+      "sentence": "118-130, 131-134 (young-Miranjo/Bosse backstory fragments grafted into the flashback block; sub-bounds approximate)",
+      "wait": "worded_entry",
+      "why": "131-134 (young-Miranjo/Bosse backstory fragments grafted into the flashback block; sub-bounds approximate)",
+      "writer": "manual",
+      "start": 118,
+      "end": 130,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "110-117 + ~131-138",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Zone firmed: ep 18's Miranjo/Bosse backstory is its own mainline ~110-117 (v9, 'sinful past revealed': Houma/Gyakuza, Miranjo's mother, the old gods); ep 19 grafts the early-v11 continuation (~131-134: adventurer Bosse finds/raises young Miranjo, they set off adventuring) into the same continuous flashback; the devil-deal beats (~135-138) surface in ep 20, so the interleave block actually tails into ep 20 even though eps 18-19 carry the annotation."
+        }
+      ],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "~63-68",
+          "start": 63,
+          "end": 68
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "~106-117",
+          "start": 106,
+          "end": 117
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "~131-143",
+          "start": 131,
+          "end": 143
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "~150-155",
+          "start": 150,
+          "end": 155
+        }
+      ],
+      "partners": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "~131-143",
+          "start": 131,
+          "end": 143,
+          "common": [
+            131,
+            132,
+            133,
+            134
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 20,
+      "episode_title": "Immortal vs. Invincible",
+      "episode_type": "canon",
+      "sentence": "~131-143",
+      "wait": "uncountable_entry",
+      "why": "~131-143 (no chapter span)",
+      "writer": "manual",
+      "start": 131,
+      "end": 143,
+      "notes": [],
+      "before": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "~106-117",
+          "start": 106,
+          "end": 117
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "118-130, 131-134 (young-Miranjo/Bosse backstory fragments grafted into the flashback block; sub-bounds approximate)",
+          "start": 118,
+          "end": 130
+        }
+      ],
+      "after": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "~150-155",
+          "start": 150,
+          "end": 155
+        }
+      ],
+      "partners": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "118-130, 131-134 (young-Miranjo/Bosse backstory fragments grafted into the flashback block; sub-bounds approximate)",
+          "start": 118,
+          "end": 130,
+          "common": [
+            131,
+            132,
+            133,
+            134
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 23,
+      "episode_title": "The King and the Sun",
+      "episode_type": "canon",
+      "sentence": "~150-155",
+      "wait": "uncountable_entry",
+      "why": "~150-155 (no chapter span)",
+      "writer": "manual",
+      "start": 150,
+      "end": 155,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "150-155",
+          "note": "The finale has an original epilogue expansion. HANDOFF: the manga's part one ends here (vol 12 / ch 155 — ja-WP 「第一部（1巻1話〜12巻155話）」); part two (vol 13 / ch 156 →) is adapted by Ranking of Kings: The Treasure Chest of Courage, whose finale (ep 10) covers 156-161 and continues at 162 (C5 from a proven END — the earlier \"post-TCoC continue = 165\" was a single uncited research note). [scripts/ingest/research/batch20/out/ranking-of-kings-the-treasure-chest-of-courage-scope.json] [batch 20 sidecar (2026-09-04; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "118-130, 131-134 (young-Miranjo/Bosse backstory fragments grafted into the flashback block; sub-bounds approximate)",
+          "start": 118,
+          "end": 130
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "~131-143",
+          "start": 131,
+          "end": 143
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

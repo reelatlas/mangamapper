@@ -1,0 +1,140 @@
+{
+  "series_id": "detective-school-q",
+  "title": "Detective School Q",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 16,
+      "episode_title": "Class Rivalry! Battle of the Vanishing Person",
+      "episode_type": "canon",
+      "sentence": "14-16 (+ grafted material from 38-39)",
+      "wait": "worded_entry",
+      "why": "14-16 (+ grafted material from 38-39)",
+      "writer": "manual",
+      "start": 14,
+      "end": 16,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "38-39",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): The manga's Q-vs-A duel block (ch 38-39, five deduction duels) is dismantled: ep 16 keeps a single duel and restages it on the Kamikakushi diorama, ep 22 replays one duel case as a present-day murder, and ep 5 is a heavily rewritten version of another (ep 5 is typed filler)."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "14-37",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Order inverted vs the manga: the anime airs the Séance Murder case (ch 34-37) at eps 12-14 and only then goes back to ch 14-30 (class placement + Kamikakushi Village) at eps 16-21."
+        }
+      ],
+      "before": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "36",
+          "start": 36,
+          "end": 36
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "37",
+          "start": 37,
+          "end": 37
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "17-19",
+          "start": 17,
+          "end": 19
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "20-22",
+          "start": 20,
+          "end": 22
+        }
+      ],
+      "partners": [
+        {
+          "episode": 22,
+          "episode_type": "mixed",
+          "sentence": "38-39 (one of the five Q-vs-A duel cases, restaged in the present)",
+          "start": 38,
+          "end": 39,
+          "common": [
+            38,
+            39
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 22,
+      "episode_title": "Dinner of the Dead",
+      "episode_type": "mixed",
+      "sentence": "38-39 (one of the five Q-vs-A duel cases, restaged in the present)",
+      "wait": "worded_entry",
+      "why": "38-39 (one of the five Q-vs-A duel cases, restaged in the present)",
+      "writer": "manual",
+      "start": 38,
+      "end": 39,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "38-39",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): The manga's Q-vs-A duel block (ch 38-39, five deduction duels) is dismantled: ep 16 keeps a single duel and restages it on the Kamikakushi diorama, ep 22 replays one duel case as a present-day murder, and ep 5 is a heavily rewritten version of another (ep 5 is typed filler)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "26-27",
+          "start": 26,
+          "end": 27
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "28-30",
+          "start": 28,
+          "end": 30
+        }
+      ],
+      "after": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "62-63",
+          "start": 62,
+          "end": 63
+        },
+        {
+          "episode": 24,
+          "episode_type": "mixed",
+          "sentence": "40-41",
+          "start": 40,
+          "end": 41
+        }
+      ],
+      "partners": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "14-16 (+ grafted material from 38-39)",
+          "start": 14,
+          "end": 16,
+          "common": [
+            38,
+            39
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

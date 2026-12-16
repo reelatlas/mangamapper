@@ -1,0 +1,72 @@
+{
+ "series_id": "x",
+ "lists": [
+  {
+   "episode": 15,
+   "sentence": "39-41 (volume 11 whole; the cold open is the vol-12 bonus 48.5 Seiichiro Aoki — see annotations)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 39,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "39-41"
+    },
+    {
+     "chapter": 40,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "39-41"
+    },
+    {
+     "chapter": 41,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "39-41"
+    },
+    {
+     "chapter": 48.5,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "cold open",
+     "read_from": "the cold open is the vol-12 bonus 48.5"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Cold open is the vol-12 bonus 48.5, outside START 39 to END 41; read as a cold open (few_pages by the words)."
+  },
+  {
+   "episode": 19,
+   "sentence": "51-53 (volume 13's back half, the Yamanote Line block; Karen's flashback = bonus 53.5; Nataku's cloning reveal grafted from vol 12)",
+   "outcome": "needs_research",
+   "rows": [],
+   "left_out": [],
+   "question": "Which vol-12 chapter holds Nataku's cloning reveal grafted into ep 19, and is 51-53 whole or only volume 13's back half?",
+   "remark": "The sentence grafts a scene from vol 12 without naming a chapter, so a row cannot be written."
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+  "series_id": "darwin-s-game",
+  "lists": [
+    {
+      "episode": 11,
+      "sentence": "29-30 in full; 31 partial (the chapter's opening ~18 pp: the 'case D' report frame, the Sunset Ravens D-Game-ban notice, the Shibuya flag-planting suppression, the member profiles, Kotori's reaction and the Danjou Boxing Club follow-up). Remainder of 31 (the analyst's assassination, Suzune/Amagasa) not animated.",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 29,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "29-30 in full"
+        },
+        {
+          "chapter": 30,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "29-30 in full"
+        },
+        {
+          "chapter": 31,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "the chapter's opening ~18 pp",
+          "read_from": "31 partial (the chapter's opening ~18 pp: the 'case D' report frame, the Sunset Ravens D-Game-ban notice, the Shibuya flag-planting suppression, the member profiles, Kotori's reaction and the Danjou Boxing Club follow-up)"
+        }
+      ],
+      "left_out": [
+        {
+          "chapter": 18,
+          "why": "a page count (~18 pp), not a chapter"
+        }
+      ],
+      "question": null,
+      "remark": "Pages left null: '~18 pp' is approximate. Remainder of 31 not animated."
+    }
+  ]
+}

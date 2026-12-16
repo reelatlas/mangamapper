@@ -1,0 +1,87 @@
+{
+ "series_id": "mf-ghost",
+ "lists": [
+  {
+   "episode": 12,
+   "sentence": "52 (pp 14-16), 53, 54, 55, 56, 57 (pp 1-2)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 52,
+     "extent": "partially_adapted",
+     "pages_from": 14,
+     "pages_to": 16,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "52 (pp 14-16)"
+    },
+    {
+     "chapter": 53,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "53"
+    },
+    {
+     "chapter": 54,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "54"
+    },
+    {
+     "chapter": 55,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "55"
+    },
+    {
+     "chapter": 56,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "56"
+    },
+    {
+     "chapter": 57,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 2,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "57 (pp 1-2)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "52 just before stored START 53, partial."
+  }
+ ]
+}

@@ -1,0 +1,1365 @@
+{
+  "series_id": "welcome-to-demon-school-iruma-kun",
+  "title": "Welcome to Demon School! Iruma-kun",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "Iruma-kun from Demon School",
+      "episode_type": "canon",
+      "sentence": "1",
+      "wait": "shared_chapter",
+      "why": "1, named in ep 35",
+      "writer": "afg",
+      "start": 1,
+      "end": 1,
+      "notes": [],
+      "before": [],
+      "after": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2-3",
+          "start": 2,
+          "end": 3
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3-4",
+          "start": 3,
+          "end": 4
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "68, 69 (p.2, 4, 6-8, 10, 11), Kalego Gaiden 1",
+          "start": 68,
+          "end": 69,
+          "common": [
+            1
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 26,
+      "episode_title": "A Lovely Demoness",
+      "episode_type": "canon",
+      "sentence": "49-51",
+      "wait": "shared_chapter",
+      "why": "51, also ep 27",
+      "writer": "afg",
+      "start": 49,
+      "end": 51,
+      "notes": [],
+      "before": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "44-45",
+          "start": 44,
+          "end": 45
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "46-48",
+          "start": 46,
+          "end": 48
+        }
+      ],
+      "after": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "51 (p.4-19) + 52-53",
+          "start": 51,
+          "end": 53
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "54",
+          "start": 54,
+          "end": 54
+        }
+      ],
+      "partners": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "51 (p.4-19) + 52-53",
+          "start": 51,
+          "end": 53,
+          "common": [
+            51
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 27,
+      "episode_title": "The Student Council President's Gaze",
+      "episode_type": "canon",
+      "sentence": "51 (p.4-19) + 52-53",
+      "wait": "uncountable_entry",
+      "why": "51 (p.4-19) + 52-53 (no chapter span)",
+      "writer": "manual",
+      "start": 51,
+      "end": 53,
+      "notes": [],
+      "before": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "46-48",
+          "start": 46,
+          "end": 48
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "49-51",
+          "start": 49,
+          "end": 51
+        }
+      ],
+      "after": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "54",
+          "start": 54,
+          "end": 54
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "54-56",
+          "start": 54,
+          "end": 56
+        }
+      ],
+      "partners": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "49-51",
+          "start": 49,
+          "end": 51,
+          "common": [
+            51
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 35,
+      "episode_title": "Kalego-sensei's Home Visit",
+      "episode_type": "canon",
+      "sentence": "68, 69 (p.2, 4, 6-8, 10, 11), Kalego Gaiden 1",
+      "wait": "worded_entry",
+      "why": "69 (p.2, 4, 6-8, 10, 11)",
+      "writer": "manual",
+      "start": 68,
+      "end": 69,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "Kalego Gaiden 1",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): spin-off chapter woven in"
+        }
+      ],
+      "before": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "63-65",
+          "start": 63,
+          "end": 65
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "66-67",
+          "start": 66,
+          "end": 67
+        }
+      ],
+      "after": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "69 (p.1, 12-20), 70, 73 (p.4-20)",
+          "start": 69,
+          "end": 73
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "71, 72, 74",
+          "start": 71,
+          "end": 74
+        }
+      ],
+      "partners": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "69 (p.1, 12-20), 70, 73 (p.4-20)",
+          "start": 69,
+          "end": 73,
+          "common": [
+            69
+          ]
+        },
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1",
+          "start": 1,
+          "end": 1,
+          "common": [
+            1
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 36,
+      "episode_title": "Walter Park",
+      "episode_type": "canon",
+      "sentence": "69 (p.1, 12-20), 70, 73 (p.4-20)",
+      "wait": "worded_entry",
+      "why": "69 (p.1, 12-20)",
+      "writer": "manual",
+      "start": 69,
+      "end": 73,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "69-74",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): ch 73 pulled ahead of 71-72"
+        }
+      ],
+      "before": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "66-67",
+          "start": 66,
+          "end": 67
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "68, 69 (p.2, 4, 6-8, 10, 11), Kalego Gaiden 1",
+          "start": 68,
+          "end": 69
+        }
+      ],
+      "after": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "71, 72, 74",
+          "start": 71,
+          "end": 74
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "75, 76 (p.1-11), 77 (p.1-10, 20), 78",
+          "start": 75,
+          "end": 78
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "68, 69 (p.2, 4, 6-8, 10, 11), Kalego Gaiden 1",
+          "start": 68,
+          "end": 69,
+          "common": [
+            69
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 38,
+      "episode_title": "Magical Beasts Attack",
+      "episode_type": "canon",
+      "sentence": "75, 76 (p.1-11), 77 (p.1-10, 20), 78",
+      "wait": "worded_entry",
+      "why": "76 (p.1-11)",
+      "writer": "manual",
+      "start": 75,
+      "end": 78,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "75-82",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): 76/77 split to interleave three battles"
+        }
+      ],
+      "before": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "69 (p.1, 12-20), 70, 73 (p.4-20)",
+          "start": 69,
+          "end": 73
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "71, 72, 74",
+          "start": 71,
+          "end": 74
+        }
+      ],
+      "after": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "76 (p.12-20), 77 (p.11-19), 79-81, 82 (p.1-2)",
+          "start": 79,
+          "end": 81
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "82 (p.3-20) + 83-85",
+          "start": 82,
+          "end": 85
+        }
+      ],
+      "partners": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "76 (p.12-20), 77 (p.11-19), 79-81, 82 (p.1-2)",
+          "start": 79,
+          "end": 81,
+          "common": [
+            76,
+            77
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 39,
+      "episode_title": "The Name of This Feeling",
+      "episode_type": "canon",
+      "sentence": "76 (p.12-20), 77 (p.11-19), 79-81, 82 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "76 (p.12-20)",
+      "writer": "manual",
+      "start": 79,
+      "end": 81,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "82 (p.1-2)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 82 is ep 40's; END stays 81. [A47 migrated 2026-09-02]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "75-82",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): 76/77 split to interleave three battles"
+        }
+      ],
+      "before": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "71, 72, 74",
+          "start": 71,
+          "end": 74
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "75, 76 (p.1-11), 77 (p.1-10, 20), 78",
+          "start": 75,
+          "end": 78
+        }
+      ],
+      "after": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "82 (p.3-20) + 83-85",
+          "start": 82,
+          "end": 85
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "86-89",
+          "start": 86,
+          "end": 89
+        }
+      ],
+      "partners": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "75, 76 (p.1-11), 77 (p.1-10, 20), 78",
+          "start": 75,
+          "end": 78,
+          "common": [
+            76,
+            77
+          ]
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "82 (p.3-20) + 83-85",
+          "start": 82,
+          "end": 85,
+          "common": [
+            82
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 40,
+      "episode_title": "The Ultimate Halberd",
+      "episode_type": "canon",
+      "sentence": "82 (p.3-20) + 83-85",
+      "wait": "uncountable_entry",
+      "why": "82 (p.3-20) + 83-85 (no chapter span)",
+      "writer": "manual",
+      "start": 82,
+      "end": 85,
+      "notes": [],
+      "before": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "75, 76 (p.1-11), 77 (p.1-10, 20), 78",
+          "start": 75,
+          "end": 78
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "76 (p.12-20), 77 (p.11-19), 79-81, 82 (p.1-2)",
+          "start": 79,
+          "end": 81
+        }
+      ],
+      "after": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "86-89",
+          "start": 86,
+          "end": 89
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "89 (p.4-20, one chapter expanded)",
+          "start": 89,
+          "end": 89
+        }
+      ],
+      "partners": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "76 (p.12-20), 77 (p.11-19), 79-81, 82 (p.1-2)",
+          "start": 79,
+          "end": 81,
+          "common": [
+            82
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 41,
+      "episode_title": "My Desire",
+      "episode_type": "canon",
+      "sentence": "86-89",
+      "wait": "shared_chapter",
+      "why": "89, also ep 42",
+      "writer": "afg",
+      "start": 86,
+      "end": 89,
+      "notes": [],
+      "before": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "76 (p.12-20), 77 (p.11-19), 79-81, 82 (p.1-2)",
+          "start": 79,
+          "end": 81
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "82 (p.3-20) + 83-85",
+          "start": 82,
+          "end": 85
+        }
+      ],
+      "after": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "89 (p.4-20, one chapter expanded)",
+          "start": 89,
+          "end": 89
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "94",
+          "start": 94,
+          "end": 94
+        }
+      ],
+      "partners": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "89 (p.4-20, one chapter expanded)",
+          "start": 89,
+          "end": 89,
+          "common": [
+            89
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 42,
+      "episode_title": "Clara's House",
+      "episode_type": "canon",
+      "sentence": "89 (p.4-20, one chapter expanded)",
+      "wait": "worded_entry",
+      "why": "89 (p.4-20, one chapter expanded)",
+      "writer": "manual",
+      "start": 89,
+      "end": 89,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "90-91",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): ch 90 'Sabbath' + 91 unadapted in S2"
+        }
+      ],
+      "before": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "82 (p.3-20) + 83-85",
+          "start": 82,
+          "end": 85
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "86-89",
+          "start": 86,
+          "end": 89
+        }
+      ],
+      "after": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "94",
+          "start": 94,
+          "end": 94
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "92, 93 (p.1-19), 95 (p.1-4, 8-13)",
+          "start": 92,
+          "end": 95
+        }
+      ],
+      "partners": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "86-89",
+          "start": 86,
+          "end": 89,
+          "common": [
+            89
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 44,
+      "episode_title": "The One Who Rules Over the Netherworld",
+      "episode_type": "canon",
+      "sentence": "92, 93 (p.1-19), 95 (p.1-4, 8-13)",
+      "wait": "worded_entry",
+      "why": "93 (p.1-19)",
+      "writer": "manual",
+      "start": 92,
+      "end": 95,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "92-95",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): finale order swapped (43 = 94; 44 = 92+93+95 partial)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "89 (p.4-20, one chapter expanded)",
+          "start": 89,
+          "end": 89
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "94",
+          "start": 94,
+          "end": 94
+        }
+      ],
+      "after": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "95-97",
+          "start": 95,
+          "end": 97
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "97-99",
+          "start": 97,
+          "end": 99
+        }
+      ],
+      "partners": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "95-97",
+          "start": 95,
+          "end": 97,
+          "common": [
+            95
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 45,
+      "episode_title": "The Misfit Class's New Term",
+      "episode_type": "canon",
+      "sentence": "95-97",
+      "wait": "shared_chapter",
+      "why": "95, also ep 44",
+      "writer": "afg",
+      "start": 95,
+      "end": 97,
+      "notes": [],
+      "before": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "94",
+          "start": 94,
+          "end": 94
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "92, 93 (p.1-19), 95 (p.1-4, 8-13)",
+          "start": 92,
+          "end": 95
+        }
+      ],
+      "after": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "97-99",
+          "start": 97,
+          "end": 99
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "99 (p.17-20), 100, 101",
+          "start": 99,
+          "end": 101
+        }
+      ],
+      "partners": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "92, 93 (p.1-19), 95 (p.1-4, 8-13)",
+          "start": 92,
+          "end": 95,
+          "common": [
+            95
+          ]
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "97-99",
+          "start": 97,
+          "end": 99,
+          "common": [
+            97
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 46,
+      "episode_title": "Master Bachiko",
+      "episode_type": "canon",
+      "sentence": "97-99",
+      "wait": "shared_chapter",
+      "why": "99, also ep 47",
+      "writer": "afg",
+      "start": 97,
+      "end": 99,
+      "notes": [],
+      "before": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "92, 93 (p.1-19), 95 (p.1-4, 8-13)",
+          "start": 92,
+          "end": 95
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "95-97",
+          "start": 95,
+          "end": 97
+        }
+      ],
+      "after": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "99 (p.17-20), 100, 101",
+          "start": 99,
+          "end": 101
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "102-104",
+          "start": 102,
+          "end": 104
+        }
+      ],
+      "partners": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "95-97",
+          "start": 95,
+          "end": 97,
+          "common": [
+            97
+          ]
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "99 (p.17-20), 100, 101",
+          "start": 99,
+          "end": 101,
+          "common": [
+            99
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 47,
+      "episode_title": "Iruma's True Feelings",
+      "episode_type": "canon",
+      "sentence": "99 (p.17-20), 100, 101",
+      "wait": "worded_entry",
+      "why": "99 (p.17-20)",
+      "writer": "manual",
+      "start": 99,
+      "end": 101,
+      "notes": [],
+      "before": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "95-97",
+          "start": 95,
+          "end": 97
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "97-99",
+          "start": 97,
+          "end": 99
+        }
+      ],
+      "after": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "102-104",
+          "start": 102,
+          "end": 104
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "104-106",
+          "start": 104,
+          "end": 106
+        }
+      ],
+      "partners": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "97-99",
+          "start": 97,
+          "end": 99,
+          "common": [
+            99
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 49,
+      "episode_title": "Cunning Demons",
+      "episode_type": "canon",
+      "sentence": "104-106",
+      "wait": "shared_chapter",
+      "why": "106, also ep 50",
+      "writer": "afg",
+      "start": 104,
+      "end": 106,
+      "notes": [],
+      "before": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "99 (p.17-20), 100, 101",
+          "start": 99,
+          "end": 101
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "102-104",
+          "start": 102,
+          "end": 104
+        }
+      ],
+      "after": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "106 (p.18-19), 107, 90, 108",
+          "start": 107,
+          "end": 108
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "109, 110",
+          "start": 109,
+          "end": 110
+        }
+      ],
+      "partners": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "102-104",
+          "start": 102,
+          "end": 104,
+          "common": [
+            104
+          ]
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "106 (p.18-19), 107, 90, 108",
+          "start": 107,
+          "end": 108,
+          "common": [
+            106
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 50,
+      "episode_title": "Devilishly Pure",
+      "episode_type": "canon",
+      "sentence": "106 (p.18-19), 107, 90, 108",
+      "wait": "worded_entry",
+      "why": "106 (p.18-19)",
+      "writer": "manual",
+      "start": 107,
+      "end": 108,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "90",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): refined: ch 90 (skipped in S2) is woven in as a MID-EPISODE flashback during the Iruma/Lied eating scene (fandom Differences note: 'When Iruma and Lied are eating, there is a scene added of when Lied threw a sabbath party... flashback to what was originally the events of Chapter 90'), not a cold open before 106-108 as previously stored"
+        }
+      ],
+      "before": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "102-104",
+          "start": 102,
+          "end": 104
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "104-106",
+          "start": 104,
+          "end": 106
+        }
+      ],
+      "after": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "109, 110",
+          "start": 109,
+          "end": 110
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "111-112",
+          "start": 111,
+          "end": 112
+        }
+      ],
+      "partners": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "104-106",
+          "start": 104,
+          "end": 106,
+          "common": [
+            106
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 52,
+      "episode_title": "Can We Make 100 Friends? / The Students I'm Proud Of",
+      "episode_type": "canon",
+      "sentence": "111-112",
+      "wait": "shared_chapter",
+      "why": "112, also ep 53",
+      "writer": "afg",
+      "start": 111,
+      "end": 112,
+      "notes": [],
+      "before": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "106 (p.18-19), 107, 90, 108",
+          "start": 107,
+          "end": 108
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "109, 110",
+          "start": 109,
+          "end": 110
+        }
+      ],
+      "after": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "112 (p.18-19), 113, 114, 115",
+          "start": 112,
+          "end": 115
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "116-118",
+          "start": 116,
+          "end": 118
+        }
+      ],
+      "partners": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "112 (p.18-19), 113, 114, 115",
+          "start": 112,
+          "end": 115,
+          "common": [
+            112
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 53,
+      "episode_title": "The Dorodoro Brothers' Provocation",
+      "episode_type": "canon",
+      "sentence": "112 (p.18-19), 113, 114, 115",
+      "wait": "worded_entry",
+      "why": "112 (p.18-19)",
+      "writer": "manual",
+      "start": 112,
+      "end": 115,
+      "notes": [],
+      "before": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "109, 110",
+          "start": 109,
+          "end": 110
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "111-112",
+          "start": 111,
+          "end": 112
+        }
+      ],
+      "after": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "116-118",
+          "start": 116,
+          "end": 118
+        },
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "118-121",
+          "start": 118,
+          "end": 121
+        }
+      ],
+      "partners": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "111-112",
+          "start": 111,
+          "end": 112,
+          "common": [
+            112
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 61,
+      "episode_title": "Legend Leaf",
+      "episode_type": "canon",
+      "sentence": "136, 137, 138 (p.1-15)",
+      "wait": "worded_entry",
+      "why": "138 (p.1-15)",
+      "writer": "manual",
+      "start": 136,
+      "end": 138,
+      "notes": [],
+      "before": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "131-133",
+          "start": 131,
+          "end": 133
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "134, 135",
+          "start": 134,
+          "end": 135
+        }
+      ],
+      "after": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "138 (p.14-22), 139, 140",
+          "start": 138,
+          "end": 140
+        },
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "142 (the Ocho / Baal / Kiriwo half), 145 (教師陣の宴 — the bar party, the bulk; airs here FIRST, ahead of 143-144)",
+          "start": 142,
+          "end": 145
+        }
+      ],
+      "partners": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "138 (p.14-22), 139, 140",
+          "start": 138,
+          "end": 140,
+          "common": [
+            138
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 62,
+      "episode_title": "Welcome Back",
+      "episode_type": "canon",
+      "sentence": "138 (p.14-22), 139, 140",
+      "wait": "worded_entry",
+      "why": "138 (p.14-22)",
+      "writer": "manual",
+      "start": 138,
+      "end": 140,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "141-147",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): S3's post-Harvest-Festival tail is shuffled: ep 62 = 138(p.14-22)-140, ep 63 = 145 then 142, ep 64 = 144 then 143, ep 65 = 146, 141, 147(part). Ch 141 'Between Friends' is held back to ep 65, whose title is that chapter's title; ch 147 continues into S4 ep 1 per its chapter infobox."
+        }
+      ],
+      "before": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "134, 135",
+          "start": 134,
+          "end": 135
+        },
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "136, 137, 138 (p.1-15)",
+          "start": 136,
+          "end": 138
+        }
+      ],
+      "after": [
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "142 (the Ocho / Baal / Kiriwo half), 145 (教師陣の宴 — the bar party, the bulk; airs here FIRST, ahead of 143-144)",
+          "start": 142,
+          "end": 145
+        },
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "143, 144",
+          "start": 143,
+          "end": 144
+        }
+      ],
+      "partners": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "136, 137, 138 (p.1-15)",
+          "start": 136,
+          "end": 138,
+          "common": [
+            138
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 63,
+      "episode_title": "The Instructors Banquet",
+      "episode_type": "canon",
+      "sentence": "142 (the Ocho / Baal / Kiriwo half), 145 (教師陣の宴 — the bar party, the bulk; airs here FIRST, ahead of 143-144)",
+      "wait": "worded_entry",
+      "why": "142 (the Ocho / Baal / Kiriwo half)",
+      "writer": "manual",
+      "start": 142,
+      "end": 145,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "145",
+          "note": "Sean 2026-08-27: ch 145 (the teachers' bar party) is animated at ep 63, ahead of chs 143-144 (ep 64) — first-time pages, so it carries the END (A41 settled reorder); ep 64 then steps back to 143-144."
+        }
+      ],
+      "before": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "136, 137, 138 (p.1-15)",
+          "start": 136,
+          "end": 138
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "138 (p.14-22), 139, 140",
+          "start": 138,
+          "end": 140
+        }
+      ],
+      "after": [
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "143, 144",
+          "start": 143,
+          "end": 144
+        },
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 147
+        }
+      ],
+      "partners": [
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "143, 144",
+          "start": 143,
+          "end": 144,
+          "common": [
+            143,
+            144
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 64,
+      "episode_title": "Bad Company / Heartfelt Cooking Class",
+      "episode_type": "canon",
+      "sentence": "143, 144",
+      "wait": "shared_chapter",
+      "why": "143, named in ep 63",
+      "writer": "manual",
+      "start": 143,
+      "end": 144,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "144, 143",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Two-part episode airs its segments in reverse manga order: 'Bad Company' = ch 144 first, 'Heartfelt Cooking Class' = ch 143 second. Wiki trivia: 'The events of this episode originally take place before The Instructors' Banquet.'"
+        }
+      ],
+      "before": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "138 (p.14-22), 139, 140",
+          "start": 138,
+          "end": 140
+        },
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "142 (the Ocho / Baal / Kiriwo half), 145 (教師陣の宴 — the bar party, the bulk; airs here FIRST, ahead of 143-144)",
+          "start": 142,
+          "end": 145
+        }
+      ],
+      "after": [
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 147
+        },
+        {
+          "episode": 66,
+          "episode_type": "canon",
+          "sentence": "147-150",
+          "start": 147,
+          "end": 150
+        }
+      ],
+      "partners": [
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "142 (the Ocho / Baal / Kiriwo half), 145 (教師陣の宴 — the bar party, the bulk; airs here FIRST, ahead of 143-144)",
+          "start": 142,
+          "end": 145,
+          "common": [
+            143,
+            144
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

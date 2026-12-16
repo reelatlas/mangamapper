@@ -1,0 +1,29 @@
+{
+  "series_id": "killing-bites",
+  "title": "Killing Bites",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 12,
+      "episode_title": "Thanks for Everything",
+      "episode_type": "canon",
+      "sentence": "29 (from the chameleon assassins being put down / Ui declared champion) - 30",
+      "wait": "uncountable_entry",
+      "why": "29 (from the chameleon assassins being put down / Ui declared champion) - 30 (no chapter span)",
+      "writer": "manual",
+      "start": 29,
+      "end": 30,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "30",
+          "note": "Faithful adaptation of ch 29-30 with an anime-original closing coda: the flash-forward montage (therianthrope special zone, non-lethal Killing Bites as mainstream entertainment, Nomoto training two young female brutes) compresses the premise the manga only sets up at the end of ch 30 and develops in ch 31-34. ja-WP records that Kuroi Tasuku — a 第2章 character — appears in the TV anime's final episode in one cut, in the scene where Pure comes to the special zone; that cameo exists only in the anime. Sliver share of the episode, so the row stays canon under T28, not mixed. [batch 20 wave 7 (2026-08-28; Sean ruled)]"
+        }
+      ],
+      "before": [],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

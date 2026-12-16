@@ -1,0 +1,124 @@
+{
+  "series_id": "x",
+  "title": "X (TV)",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 15,
+      "episode_title": "Guardian",
+      "episode_type": "canon",
+      "sentence": "39-41 (volume 11 whole; the cold open is the vol-12 bonus 48.5 Seiichiro Aoki — see annotations)",
+      "wait": "worded_entry",
+      "why": "39-41 (volume 11 whole; the cold open is the vol-12 bonus 48.5 Seiichiro Aoki — see annotations)",
+      "writer": "manual",
+      "start": 39,
+      "end": 41,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "39-41",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Corrected by the verifier: the barrier-stone site is a NAMING difference only — ja-WP places 塔城製薬's facility UNDER Sunshine 60 (ja-WP lists TEN barrier sites, not thirteen) and en-WP's vol-11 summary already has Nataku hesitating to kill his creator there, so the 'barrier stone changed so Tojo can be present' claim collapses. What the anime does move: Kamui's barrier lesson at Hinoto's (mid vol 12) to BEFORE the attack."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "49-50",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Saiki's death is relocated: in the manga Fuma decapitates Saiki in volume 13 AFTER Beast kills Inuki; the anime fires it inside the vol-11 attack at the end of ep 15 and holds Inuki's death back to ep 18, inverting the two. Ep 15's closing image (Subaru wounded, Aoki holding Saiki's corpse) fuses vol 11's close, vol 12's opening and vol 13's second beat. Anchored 39-41 (vol 11 whole) — the relocated beat carries no position."
+        },
+        {
+          "kind": "side_story",
+          "chapters": "48.5",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Ep 15's cold open — Saiki remembering training with Aoki and telling Hinoto that, though not a Dragon of Heaven, he is happy to be destined to protect her — is volume 12's bonus chapter 'X/1999 — Seiichiro Aoki' (ch 48.5; en-WP: 'how Aoki, before he was married, trained Saiki, who wished to protect Hinoto'). Pulled forward as the framing device; not mainline, excluded from the START (A12)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "32-34",
+          "start": 32,
+          "end": 34
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "35-38",
+          "start": 35,
+          "end": 38
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "51-53 (volume 13's back half, the Yamanote Line block; Karen's flashback = bonus 53.5; Nataku's cloning reveal grafted from vol 12)",
+          "start": 51,
+          "end": 53
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 94
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 19,
+      "episode_title": "Inferno",
+      "episode_type": "canon",
+      "sentence": "51-53 (volume 13's back half, the Yamanote Line block; Karen's flashback = bonus 53.5; Nataku's cloning reveal grafted from vol 12)",
+      "wait": "worded_entry",
+      "why": "51-53 (volume 13's back half, the Yamanote Line block; Karen's flashback = bonus 53.5; Nataku's cloning reveal grafted from vol 12)",
+      "writer": "manual",
+      "start": 51,
+      "end": 53,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": null,
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Ep 19's cold open — Aoki asking his wife for a divorce so his family will not be dragged into the battles — is anime-only (ja-WP's Aoki entry: 離縁, TV-only; the movie gives him a different fate). The Nataku-learns-he-was-cloned-from-Tojo's-granddaughter scene is also moved: in the manga it is KAMUI who learns this, from Nataku's creator, in vol 12."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "39-95",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): From ep 15 the adaptation stops being linear and remixes vols 11-18: ep 15 = Sunshine 60 / Tojo Pharmaceuticals attack and Subaru's rescue (vol 11, ch 39-41) + the barrier lesson (vol 12) + Saiki's death pulled forward from vol 13 (~ch 50); ep 16 = Subaru losing his right eye (vol 12, ch 42-43) + the Rainbow Bridge duel and Seishiro's death (vol 16, ch 71-78); ep 17 = Kakyo material (vol 14-15 plus bonus ch 70.5) and a recap; ep 18 = Inuki's death (vol 13, ch 49) + Yuzuriha, Kusanagi and the second inugami (vol 15, ch 63"
+        },
+        {
+          "kind": "side_story",
+          "chapters": "53.5",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Karen's flashback — her mother calling her a demon for manipulating fire, and a priest telling her afterwards not to believe it — is volume 13's bonus chapter 'X/1999 — Karen Kasumi' (ch 53.5), animated inside the Yamanote Line block rather than as a separate unit."
+        }
+      ],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "35-38",
+          "start": 35,
+          "end": 38
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "39-41 (volume 11 whole; the cold open is the vol-12 bonus 48.5 Seiichiro Aoki — see annotations)",
+          "start": 39,
+          "end": 41
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 94
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

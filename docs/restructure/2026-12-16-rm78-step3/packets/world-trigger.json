@@ -1,0 +1,1603 @@
+{
+  "series_id": "world-trigger",
+  "title": "World Trigger",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 72,
+      "episode_title": "An Evolving Mikumo Squad",
+      "episode_type": "canon",
+      "sentence": "119-121",
+      "wait": "shared_chapter",
+      "why": "120, also ep 74",
+      "writer": "afg",
+      "start": 119,
+      "end": 121,
+      "notes": [],
+      "before": [
+        {
+          "episode": 70,
+          "episode_type": "canon",
+          "sentence": "115-116",
+          "start": 115,
+          "end": 116
+        },
+        {
+          "episode": 71,
+          "episode_type": "canon",
+          "sentence": "117-118",
+          "start": 117,
+          "end": 118
+        }
+      ],
+      "after": [
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "121, 121, 123-124",
+          "start": 121,
+          "end": 124
+        },
+        {
+          "episode": 74,
+          "episode_type": "canon",
+          "sentence": "120 (p.17-19), 121 (p.1-11), 123 (p.9-19), 124-125",
+          "start": 121,
+          "end": 125
+        }
+      ],
+      "partners": [
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "121, 121, 123-124",
+          "start": 121,
+          "end": 124,
+          "common": [
+            121
+          ]
+        },
+        {
+          "episode": 74,
+          "episode_type": "canon",
+          "sentence": "120 (p.17-19), 121 (p.1-11), 123 (p.9-19), 124-125",
+          "start": 121,
+          "end": 125,
+          "common": [
+            120,
+            121
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 73,
+      "episode_title": "To the Future",
+      "episode_type": "canon",
+      "sentence": "121, 121, 123-124",
+      "wait": "listed_twice",
+      "why": "121",
+      "writer": "afg",
+      "start": 121,
+      "end": 124,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "136",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): S1 finale grafted ch 136 p.12 and 18-19 (post-invasion 'Round 5 begins' beat) twelve chapters ahead of its place; ep 78 later adapts 136 p.12-19 in sequence."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "120-125",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): S1 finale (ep 73) pulled forward ch 121 p.15-19, all of 122, 123 p.1-8/12-13/17-19 and 124 p.1-2/6-18 to close S1; S2 premiere (ep 74, five years later) re-adapts ch 120 p.17-19, 121 p.1-11, 123 p.9-19 and 124 in full before advancing to 125. Ch 122 appears only in ep 73."
+        }
+      ],
+      "before": [
+        {
+          "episode": 71,
+          "episode_type": "canon",
+          "sentence": "117-118",
+          "start": 117,
+          "end": 118
+        },
+        {
+          "episode": 72,
+          "episode_type": "canon",
+          "sentence": "119-121",
+          "start": 119,
+          "end": 121
+        }
+      ],
+      "after": [
+        {
+          "episode": 74,
+          "episode_type": "canon",
+          "sentence": "120 (p.17-19), 121 (p.1-11), 123 (p.9-19), 124-125",
+          "start": 121,
+          "end": 125
+        },
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "126-128, 129 (p.1-9)",
+          "start": 126,
+          "end": 129
+        }
+      ],
+      "partners": [
+        {
+          "episode": 72,
+          "episode_type": "canon",
+          "sentence": "119-121",
+          "start": 119,
+          "end": 121,
+          "common": [
+            121
+          ]
+        },
+        {
+          "episode": 74,
+          "episode_type": "canon",
+          "sentence": "120 (p.17-19), 121 (p.1-11), 123 (p.9-19), 124-125",
+          "start": 121,
+          "end": 125,
+          "common": [
+            121,
+            123,
+            124
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 74,
+      "episode_title": "The Attack",
+      "episode_type": "canon",
+      "sentence": "120 (p.17-19), 121 (p.1-11), 123 (p.9-19), 124-125",
+      "wait": "worded_entry",
+      "why": "120 (p.17-19)",
+      "writer": "manual",
+      "start": 121,
+      "end": 125,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "120-125",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): S1 finale (ep 73) pulled forward ch 121 p.15-19, all of 122, 123 p.1-8/12-13/17-19 and 124 p.1-2/6-18 to close S1; S2 premiere (ep 74, five years later) re-adapts ch 120 p.17-19, 121 p.1-11, 123 p.9-19 and 124 in full before advancing to 125. Ch 122 appears only in ep 73."
+        }
+      ],
+      "before": [
+        {
+          "episode": 72,
+          "episode_type": "canon",
+          "sentence": "119-121",
+          "start": 119,
+          "end": 121
+        },
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "121, 121, 123-124",
+          "start": 121,
+          "end": 124
+        }
+      ],
+      "after": [
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "126-128, 129 (p.1-9)",
+          "start": 126,
+          "end": 129
+        },
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "129 (p.10-19), 130-132",
+          "start": 129,
+          "end": 132
+        }
+      ],
+      "partners": [
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "121, 121, 123-124",
+          "start": 121,
+          "end": 124,
+          "common": [
+            121,
+            123,
+            124
+          ]
+        },
+        {
+          "episode": 72,
+          "episode_type": "canon",
+          "sentence": "119-121",
+          "start": 119,
+          "end": 121,
+          "common": [
+            120,
+            121
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 75,
+      "episode_title": "Collision",
+      "episode_type": "canon",
+      "sentence": "126-128, 129 (p.1-9)",
+      "wait": "worded_entry",
+      "why": "129 (p.1-9)",
+      "writer": "manual",
+      "start": 126,
+      "end": 129,
+      "notes": [],
+      "before": [
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "121, 121, 123-124",
+          "start": 121,
+          "end": 124
+        },
+        {
+          "episode": 74,
+          "episode_type": "canon",
+          "sentence": "120 (p.17-19), 121 (p.1-11), 123 (p.9-19), 124-125",
+          "start": 121,
+          "end": 125
+        }
+      ],
+      "after": [
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "129 (p.10-19), 130-132",
+          "start": 129,
+          "end": 132
+        },
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "133-135, 136 (p.1-12, 19)",
+          "start": 133,
+          "end": 136
+        }
+      ],
+      "partners": [
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "129 (p.10-19), 130-132",
+          "start": 129,
+          "end": 132,
+          "common": [
+            129
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 76,
+      "episode_title": "Battle",
+      "episode_type": "canon",
+      "sentence": "129 (p.10-19), 130-132",
+      "wait": "worded_entry",
+      "why": "129 (p.10-19)",
+      "writer": "manual",
+      "start": 129,
+      "end": 132,
+      "notes": [],
+      "before": [
+        {
+          "episode": 74,
+          "episode_type": "canon",
+          "sentence": "120 (p.17-19), 121 (p.1-11), 123 (p.9-19), 124-125",
+          "start": 121,
+          "end": 125
+        },
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "126-128, 129 (p.1-9)",
+          "start": 126,
+          "end": 129
+        }
+      ],
+      "after": [
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "133-135, 136 (p.1-12, 19)",
+          "start": 133,
+          "end": 136
+        },
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "136 (p.12-19), 137-138, 139 (p.1-18)",
+          "start": 136,
+          "end": 139
+        }
+      ],
+      "partners": [
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "126-128, 129 (p.1-9)",
+          "start": 126,
+          "end": 129,
+          "common": [
+            129
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 77,
+      "episode_title": "Destiny",
+      "episode_type": "canon",
+      "sentence": "133-135, 136 (p.1-12, 19)",
+      "wait": "worded_entry",
+      "why": "136 (p.1-12, 19)",
+      "writer": "manual",
+      "start": 133,
+      "end": 136,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "136",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 77 shows ch 136 p.1-12 and jumps to the final page 19; ep 78 opens by covering p.12-19 in order."
+        }
+      ],
+      "before": [
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "126-128, 129 (p.1-9)",
+          "start": 126,
+          "end": 129
+        },
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "129 (p.10-19), 130-132",
+          "start": 129,
+          "end": 132
+        }
+      ],
+      "after": [
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "136 (p.12-19), 137-138, 139 (p.1-18)",
+          "start": 136,
+          "end": 139
+        },
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "139 (p.19), 140-142",
+          "start": 140,
+          "end": 142
+        }
+      ],
+      "partners": [
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "136 (p.12-19), 137-138, 139 (p.1-18)",
+          "start": 136,
+          "end": 139,
+          "common": [
+            136
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 78,
+      "episode_title": "New Technique",
+      "episode_type": "canon",
+      "sentence": "136 (p.12-19), 137-138, 139 (p.1-18)",
+      "wait": "worded_entry",
+      "why": "136 (p.12-19)",
+      "writer": "manual",
+      "start": 136,
+      "end": 139,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "136",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 77 shows ch 136 p.1-12 and jumps to the final page 19; ep 78 opens by covering p.12-19 in order."
+        }
+      ],
+      "before": [
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "129 (p.10-19), 130-132",
+          "start": 129,
+          "end": 132
+        },
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "133-135, 136 (p.1-12, 19)",
+          "start": 133,
+          "end": 136
+        }
+      ],
+      "after": [
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "139 (p.19), 140-142",
+          "start": 140,
+          "end": 142
+        },
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "143-145",
+          "start": 143,
+          "end": 145
+        }
+      ],
+      "partners": [
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "133-135, 136 (p.1-12, 19)",
+          "start": 133,
+          "end": 136,
+          "common": [
+            136
+          ]
+        },
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "139 (p.19), 140-142",
+          "start": 140,
+          "end": 142,
+          "common": [
+            139
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 79,
+      "episode_title": "Strong Will",
+      "episode_type": "canon",
+      "sentence": "139 (p.19), 140-142",
+      "wait": "worded_entry",
+      "why": "139 (p.19)",
+      "writer": "manual",
+      "start": 140,
+      "end": 142,
+      "notes": [],
+      "before": [
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "133-135, 136 (p.1-12, 19)",
+          "start": 133,
+          "end": 136
+        },
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "136 (p.12-19), 137-138, 139 (p.1-18)",
+          "start": 136,
+          "end": 139
+        }
+      ],
+      "after": [
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "143-145",
+          "start": 143,
+          "end": 145
+        },
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "146-147, 148 (p.1-7)",
+          "start": 146,
+          "end": 148
+        }
+      ],
+      "partners": [
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "136 (p.12-19), 137-138, 139 (p.1-18)",
+          "start": 136,
+          "end": 139,
+          "common": [
+            139
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 81,
+      "episode_title": "Negotiation",
+      "episode_type": "canon",
+      "sentence": "146-147, 148 (p.1-7)",
+      "wait": "worded_entry",
+      "why": "148 (p.1-7)",
+      "writer": "manual",
+      "start": 146,
+      "end": 148,
+      "notes": [],
+      "before": [
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "139 (p.19), 140-142",
+          "start": 140,
+          "end": 142
+        },
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "143-145",
+          "start": 143,
+          "end": 145
+        }
+      ],
+      "after": [
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "148 (p.7-19), 149, 150 (p.1-17)",
+          "start": 148,
+          "end": 150
+        },
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "150 (p.17-19), 151-152, 153 (p.1-13)",
+          "start": 151,
+          "end": 153
+        }
+      ],
+      "partners": [
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "148 (p.7-19), 149, 150 (p.1-17)",
+          "start": 148,
+          "end": 150,
+          "common": [
+            148
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 82,
+      "episode_title": "Captain",
+      "episode_type": "canon",
+      "sentence": "148 (p.7-19), 149, 150 (p.1-17)",
+      "wait": "worded_entry",
+      "why": "148 (p.7-19)",
+      "writer": "manual",
+      "start": 148,
+      "end": 150,
+      "notes": [],
+      "before": [
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "143-145",
+          "start": 143,
+          "end": 145
+        },
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "146-147, 148 (p.1-7)",
+          "start": 146,
+          "end": 148
+        }
+      ],
+      "after": [
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "150 (p.17-19), 151-152, 153 (p.1-13)",
+          "start": 151,
+          "end": 153
+        },
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "153 (p.13-19), 154-156, 157 (p.1-10)",
+          "start": 153,
+          "end": 157
+        }
+      ],
+      "partners": [
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "146-147, 148 (p.1-7)",
+          "start": 146,
+          "end": 148,
+          "common": [
+            148
+          ]
+        },
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "150 (p.17-19), 151-152, 153 (p.1-13)",
+          "start": 151,
+          "end": 153,
+          "common": [
+            150
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 83,
+      "episode_title": "The Upper Ranks",
+      "episode_type": "canon",
+      "sentence": "150 (p.17-19), 151-152, 153 (p.1-13)",
+      "wait": "worded_entry",
+      "why": "150 (p.17-19)",
+      "writer": "manual",
+      "start": 151,
+      "end": 153,
+      "notes": [],
+      "before": [
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "146-147, 148 (p.1-7)",
+          "start": 146,
+          "end": 148
+        },
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "148 (p.7-19), 149, 150 (p.1-17)",
+          "start": 148,
+          "end": 150
+        }
+      ],
+      "after": [
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "153 (p.13-19), 154-156, 157 (p.1-10)",
+          "start": 153,
+          "end": 157
+        },
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "157 (p.10-19), 158-159, 160 (p.1-11, 14-16)",
+          "start": 157,
+          "end": 160
+        }
+      ],
+      "partners": [
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "148 (p.7-19), 149, 150 (p.1-17)",
+          "start": 148,
+          "end": 150,
+          "common": [
+            150
+          ]
+        },
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "153 (p.13-19), 154-156, 157 (p.1-10)",
+          "start": 153,
+          "end": 157,
+          "common": [
+            153
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 84,
+      "episode_title": "The Strong Ones",
+      "episode_type": "canon",
+      "sentence": "153 (p.13-19), 154-156, 157 (p.1-10)",
+      "wait": "worded_entry",
+      "why": "153 (p.13-19)",
+      "writer": "manual",
+      "start": 153,
+      "end": 157,
+      "notes": [],
+      "before": [
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "148 (p.7-19), 149, 150 (p.1-17)",
+          "start": 148,
+          "end": 150
+        },
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "150 (p.17-19), 151-152, 153 (p.1-13)",
+          "start": 151,
+          "end": 153
+        }
+      ],
+      "after": [
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "157 (p.10-19), 158-159, 160 (p.1-11, 14-16)",
+          "start": 157,
+          "end": 160
+        },
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "160 (p.12-19), 161-162",
+          "start": 160,
+          "end": 162
+        }
+      ],
+      "partners": [
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "150 (p.17-19), 151-152, 153 (p.1-13)",
+          "start": 151,
+          "end": 153,
+          "common": [
+            153
+          ]
+        },
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "157 (p.10-19), 158-159, 160 (p.1-11, 14-16)",
+          "start": 157,
+          "end": 160,
+          "common": [
+            157
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 85,
+      "episode_title": "New Face",
+      "episode_type": "canon",
+      "sentence": "157 (p.10-19), 158-159, 160 (p.1-11, 14-16)",
+      "wait": "worded_entry",
+      "why": "157 (p.10-19)",
+      "writer": "manual",
+      "start": 157,
+      "end": 160,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "160",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): S2 finale adapts ch 160 p.1-11 and 14-16 (skipping p.12-13, 17-19); S3 premiere re-covers p.12-19, so the 160 seam straddles the season break."
+        }
+      ],
+      "before": [
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "150 (p.17-19), 151-152, 153 (p.1-13)",
+          "start": 151,
+          "end": 153
+        },
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "153 (p.13-19), 154-156, 157 (p.1-10)",
+          "start": 153,
+          "end": 157
+        }
+      ],
+      "after": [
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "160 (p.12-19), 161-162",
+          "start": 160,
+          "end": 162
+        },
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "163-164, 165 (p.1-11)",
+          "start": 163,
+          "end": 165
+        }
+      ],
+      "partners": [
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "153 (p.13-19), 154-156, 157 (p.1-10)",
+          "start": 153,
+          "end": 157,
+          "common": [
+            157
+          ]
+        },
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "160 (p.12-19), 161-162",
+          "start": 160,
+          "end": 162,
+          "common": [
+            160
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 86,
+      "episode_title": "New Start",
+      "episode_type": "canon",
+      "sentence": "160 (p.12-19), 161-162",
+      "wait": "worded_entry",
+      "why": "160 (p.12-19)",
+      "writer": "manual",
+      "start": 160,
+      "end": 162,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "160",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): S2 finale adapts ch 160 p.1-11 and 14-16 (skipping p.12-13, 17-19); S3 premiere re-covers p.12-19, so the 160 seam straddles the season break."
+        }
+      ],
+      "before": [
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "153 (p.13-19), 154-156, 157 (p.1-10)",
+          "start": 153,
+          "end": 157
+        },
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "157 (p.10-19), 158-159, 160 (p.1-11, 14-16)",
+          "start": 157,
+          "end": 160
+        }
+      ],
+      "after": [
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "163-164, 165 (p.1-11)",
+          "start": 163,
+          "end": 165
+        },
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "165 (p.12-19), 166-167, 168 (p.1)",
+          "start": 165,
+          "end": 167
+        }
+      ],
+      "partners": [
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "157 (p.10-19), 158-159, 160 (p.1-11, 14-16)",
+          "start": 157,
+          "end": 160,
+          "common": [
+            160
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 87,
+      "episode_title": "Choice",
+      "episode_type": "canon",
+      "sentence": "163-164, 165 (p.1-11)",
+      "wait": "worded_entry",
+      "why": "165 (p.1-11)",
+      "writer": "manual",
+      "start": 163,
+      "end": 165,
+      "notes": [],
+      "before": [
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "157 (p.10-19), 158-159, 160 (p.1-11, 14-16)",
+          "start": 157,
+          "end": 160
+        },
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "160 (p.12-19), 161-162",
+          "start": 160,
+          "end": 162
+        }
+      ],
+      "after": [
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "165 (p.12-19), 166-167, 168 (p.1)",
+          "start": 165,
+          "end": 167
+        },
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "168-170, 171 (p.1-10)",
+          "start": 168,
+          "end": 171
+        }
+      ],
+      "partners": [
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "165 (p.12-19), 166-167, 168 (p.1)",
+          "start": 165,
+          "end": 167,
+          "common": [
+            165
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 88,
+      "episode_title": "Strategy",
+      "episode_type": "canon",
+      "sentence": "165 (p.12-19), 166-167, 168 (p.1)",
+      "wait": "worded_entry",
+      "why": "165 (p.12-19)",
+      "writer": "manual",
+      "start": 165,
+      "end": 167,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "168",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 88 adapts only p.1 of ch 168 (the combat kickoff); ep 89 adapts 168 in full - START of ep 89 is 168."
+        }
+      ],
+      "before": [
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "160 (p.12-19), 161-162",
+          "start": 160,
+          "end": 162
+        },
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "163-164, 165 (p.1-11)",
+          "start": 163,
+          "end": 165
+        }
+      ],
+      "after": [
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "168-170, 171 (p.1-10)",
+          "start": 168,
+          "end": 171
+        },
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "171 (p.10-19), 172-173",
+          "start": 171,
+          "end": 173
+        }
+      ],
+      "partners": [
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "163-164, 165 (p.1-11)",
+          "start": 163,
+          "end": 165,
+          "common": [
+            165
+          ]
+        },
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "168-170, 171 (p.1-10)",
+          "start": 168,
+          "end": 171,
+          "common": [
+            168
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 89,
+      "episode_title": "Secret Plan",
+      "episode_type": "canon",
+      "sentence": "168-170, 171 (p.1-10)",
+      "wait": "worded_entry",
+      "why": "171 (p.1-10)",
+      "writer": "manual",
+      "start": 168,
+      "end": 171,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "168",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 88 adapts only p.1 of ch 168 (the combat kickoff); ep 89 adapts 168 in full - START of ep 89 is 168."
+        }
+      ],
+      "before": [
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "163-164, 165 (p.1-11)",
+          "start": 163,
+          "end": 165
+        },
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "165 (p.12-19), 166-167, 168 (p.1)",
+          "start": 165,
+          "end": 167
+        }
+      ],
+      "after": [
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "171 (p.10-19), 172-173",
+          "start": 171,
+          "end": 173
+        },
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "174-175",
+          "start": 174,
+          "end": 175
+        }
+      ],
+      "partners": [
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "165 (p.12-19), 166-167, 168 (p.1)",
+          "start": 165,
+          "end": 167,
+          "common": [
+            168
+          ]
+        },
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "171 (p.10-19), 172-173",
+          "start": 171,
+          "end": 173,
+          "common": [
+            171
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 90,
+      "episode_title": "Unrivaled",
+      "episode_type": "canon",
+      "sentence": "171 (p.10-19), 172-173",
+      "wait": "worded_entry",
+      "why": "171 (p.10-19)",
+      "writer": "manual",
+      "start": 171,
+      "end": 173,
+      "notes": [],
+      "before": [
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "165 (p.12-19), 166-167, 168 (p.1)",
+          "start": 165,
+          "end": 167
+        },
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "168-170, 171 (p.1-10)",
+          "start": 168,
+          "end": 171
+        }
+      ],
+      "after": [
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "174-175",
+          "start": 174,
+          "end": 175
+        },
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "176-177",
+          "start": 176,
+          "end": 177
+        }
+      ],
+      "partners": [
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "168-170, 171 (p.1-10)",
+          "start": 168,
+          "end": 171,
+          "common": [
+            171
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 93,
+      "episode_title": "Will",
+      "episode_type": "canon",
+      "sentence": "178, 179 (p.1-19)",
+      "wait": "worded_entry",
+      "why": "179 (p.1-19)",
+      "writer": "manual",
+      "start": 178,
+      "end": 179,
+      "notes": [],
+      "before": [
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "174-175",
+          "start": 174,
+          "end": 175
+        },
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "176-177",
+          "start": 176,
+          "end": 177
+        }
+      ],
+      "after": [
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "179 (p.20-21), 180-181",
+          "start": 180,
+          "end": 181
+        },
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "182-183, 184 (p.1-9)",
+          "start": 182,
+          "end": 184
+        }
+      ],
+      "partners": [
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "179 (p.20-21), 180-181",
+          "start": 180,
+          "end": 181,
+          "common": [
+            179
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 94,
+      "episode_title": "Formidable Opponent",
+      "episode_type": "canon",
+      "sentence": "179 (p.20-21), 180-181",
+      "wait": "worded_entry",
+      "why": "179 (p.20-21)",
+      "writer": "manual",
+      "start": 180,
+      "end": 181,
+      "notes": [],
+      "before": [
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "176-177",
+          "start": 176,
+          "end": 177
+        },
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "178, 179 (p.1-19)",
+          "start": 178,
+          "end": 179
+        }
+      ],
+      "after": [
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "182-183, 184 (p.1-9)",
+          "start": 182,
+          "end": 184
+        },
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "184 (p.9-23), 185-186, 187 (p.1-3)",
+          "start": 184,
+          "end": 186
+        }
+      ],
+      "partners": [
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "178, 179 (p.1-19)",
+          "start": 178,
+          "end": 179,
+          "common": [
+            179
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 95,
+      "episode_title": "Change of Plans",
+      "episode_type": "canon",
+      "sentence": "182-183, 184 (p.1-9)",
+      "wait": "worded_entry",
+      "why": "184 (p.1-9)",
+      "writer": "manual",
+      "start": 182,
+      "end": 184,
+      "notes": [],
+      "before": [
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "178, 179 (p.1-19)",
+          "start": 178,
+          "end": 179
+        },
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "179 (p.20-21), 180-181",
+          "start": 180,
+          "end": 181
+        }
+      ],
+      "after": [
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "184 (p.9-23), 185-186, 187 (p.1-3)",
+          "start": 184,
+          "end": 186
+        },
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "187 (p.3-23), 188-189",
+          "start": 187,
+          "end": 189
+        }
+      ],
+      "partners": [
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "184 (p.9-23), 185-186, 187 (p.1-3)",
+          "start": 184,
+          "end": 186,
+          "common": [
+            184
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 96,
+      "episode_title": "Final Round",
+      "episode_type": "canon",
+      "sentence": "184 (p.9-23), 185-186, 187 (p.1-3)",
+      "wait": "worded_entry",
+      "why": "184 (p.9-23)",
+      "writer": "manual",
+      "start": 184,
+      "end": 186,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "187",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 96 ends on ch 187 p.1-3; ep 97 adapts 187 p.3-23 - START of ep 97 is 187."
+        }
+      ],
+      "before": [
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "179 (p.20-21), 180-181",
+          "start": 180,
+          "end": 181
+        },
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "182-183, 184 (p.1-9)",
+          "start": 182,
+          "end": 184
+        }
+      ],
+      "after": [
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "187 (p.3-23), 188-189",
+          "start": 187,
+          "end": 189
+        },
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "190-192, 193 (p.1)",
+          "start": 190,
+          "end": 192
+        }
+      ],
+      "partners": [
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "182-183, 184 (p.1-9)",
+          "start": 182,
+          "end": 184,
+          "common": [
+            184
+          ]
+        },
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "187 (p.3-23), 188-189",
+          "start": 187,
+          "end": 189,
+          "common": [
+            187
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 97,
+      "episode_title": "Melee",
+      "episode_type": "canon",
+      "sentence": "187 (p.3-23), 188-189",
+      "wait": "worded_entry",
+      "why": "187 (p.3-23)",
+      "writer": "manual",
+      "start": 187,
+      "end": 189,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "187",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 96 ends on ch 187 p.1-3; ep 97 adapts 187 p.3-23 - START of ep 97 is 187."
+        }
+      ],
+      "before": [
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "182-183, 184 (p.1-9)",
+          "start": 182,
+          "end": 184
+        },
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "184 (p.9-23), 185-186, 187 (p.1-3)",
+          "start": 184,
+          "end": 186
+        }
+      ],
+      "after": [
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "190-192, 193 (p.1)",
+          "start": 190,
+          "end": 192
+        },
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "193 (p.2-17), 194-195, 196 (p.1-4)",
+          "start": 193,
+          "end": 196
+        }
+      ],
+      "partners": [
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "184 (p.9-23), 185-186, 187 (p.1-3)",
+          "start": 184,
+          "end": 186,
+          "common": [
+            187
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 98,
+      "episode_title": "One-on-One",
+      "episode_type": "canon",
+      "sentence": "190-192, 193 (p.1)",
+      "wait": "worded_entry",
+      "why": "193 (p.1)",
+      "writer": "manual",
+      "start": 190,
+      "end": 192,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "193",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 98 adapts only p.1 of ch 193 (Yuba bails out); ep 99 adapts 193 p.2-17 - START of ep 99 is 193."
+        }
+      ],
+      "before": [
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "184 (p.9-23), 185-186, 187 (p.1-3)",
+          "start": 184,
+          "end": 186
+        },
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "187 (p.3-23), 188-189",
+          "start": 187,
+          "end": 189
+        }
+      ],
+      "after": [
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "193 (p.2-17), 194-195, 196 (p.1-4)",
+          "start": 193,
+          "end": 196
+        }
+      ],
+      "partners": [
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "193 (p.2-17), 194-195, 196 (p.1-4)",
+          "start": 193,
+          "end": 196,
+          "common": [
+            193
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 99,
+      "episode_title": "Resolution",
+      "episode_type": "canon",
+      "sentence": "193 (p.2-17), 194-195, 196 (p.1-4)",
+      "wait": "worded_entry",
+      "why": "193 (p.2-17)",
+      "writer": "manual",
+      "start": 193,
+      "end": 196,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "193",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 98 adapts only p.1 of ch 193 (Yuba bails out); ep 99 adapts 193 p.2-17 - START of ep 99 is 193."
+        }
+      ],
+      "before": [
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "187 (p.3-23), 188-189",
+          "start": 187,
+          "end": 189
+        },
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "190-192, 193 (p.1)",
+          "start": 190,
+          "end": 192
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "190-192, 193 (p.1)",
+          "start": 190,
+          "end": 192,
+          "common": [
+            193
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

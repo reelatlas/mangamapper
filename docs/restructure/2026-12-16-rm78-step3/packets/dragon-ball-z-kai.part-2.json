@@ -1,0 +1,3056 @@
+{
+  "series_id": "dragon-ball-z-kai",
+  "title": "Dragon Ball Z Kai",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 54,
+      "episode_title": "Goku Vanishes Into Space! Welcome Home, Super Warriors!",
+      "episode_type": "canon",
+      "sentence": "328 (p.11-end), 329 (p.1-10)",
+      "wait": "worded_entry",
+      "why": "328 (p.11-end)",
+      "writer": "manual",
+      "start": 329,
+      "end": 329,
+      "notes": [],
+      "before": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "324 (p.12-end), 325, 326 (p.1-11)",
+          "start": 325,
+          "end": 326
+        },
+        {
+          "episode": 53,
+          "episode_type": "mixed",
+          "sentence": "326 (p.12-end), 327, 328 (p.1-10)",
+          "start": 327,
+          "end": 328
+        }
+      ],
+      "after": [
+        {
+          "episode": 55,
+          "episode_type": "mixed",
+          "sentence": "329 (p.11-end), 330, 331 (p.1-2)",
+          "start": 330,
+          "end": 330
+        },
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "331 (p.3-end), 332, 333 (p.1-2)",
+          "start": 331,
+          "end": 332
+        }
+      ],
+      "partners": [
+        {
+          "episode": 53,
+          "episode_type": "mixed",
+          "sentence": "326 (p.12-end), 327, 328 (p.1-10)",
+          "start": 327,
+          "end": 328,
+          "common": [
+            328
+          ]
+        },
+        {
+          "episode": 55,
+          "episode_type": "mixed",
+          "sentence": "329 (p.11-end), 330, 331 (p.1-2)",
+          "start": 330,
+          "end": 330,
+          "common": [
+            329
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 55,
+      "episode_title": "There Is Planet Earth, Father! Frieza and King Cold Strike Back!",
+      "episode_type": "mixed",
+      "sentence": "329 (p.11-end), 330, 331 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "329 (p.11-end)",
+      "writer": "manual",
+      "start": 330,
+      "end": 330,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "331 (p.1-2)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 331 is ep 56's; END stays 330. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 53,
+          "episode_type": "mixed",
+          "sentence": "326 (p.12-end), 327, 328 (p.1-10)",
+          "start": 327,
+          "end": 328
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "328 (p.11-end), 329 (p.1-10)",
+          "start": 329,
+          "end": 329
+        }
+      ],
+      "after": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "331 (p.3-end), 332, 333 (p.1-2)",
+          "start": 331,
+          "end": 332
+        },
+        {
+          "episode": 57,
+          "episode_type": "mixed",
+          "sentence": "333 (p.3-end), 334-335",
+          "start": 333,
+          "end": 335
+        }
+      ],
+      "partners": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "328 (p.11-end), 329 (p.1-10)",
+          "start": 329,
+          "end": 329,
+          "common": [
+            329
+          ]
+        },
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "331 (p.3-end), 332, 333 (p.1-2)",
+          "start": 331,
+          "end": 332,
+          "common": [
+            331
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 56,
+      "episode_title": "I Will Defeat Frieza! Another Super Saiyan!",
+      "episode_type": "canon",
+      "sentence": "331 (p.3-end), 332, 333 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "331 (p.3-end)",
+      "writer": "manual",
+      "start": 331,
+      "end": 332,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "333 (p.1-2)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 333 is ep 57's; END stays 332. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "328 (p.11-end), 329 (p.1-10)",
+          "start": 329,
+          "end": 329
+        },
+        {
+          "episode": 55,
+          "episode_type": "mixed",
+          "sentence": "329 (p.11-end), 330, 331 (p.1-2)",
+          "start": 330,
+          "end": 330
+        }
+      ],
+      "after": [
+        {
+          "episode": 57,
+          "episode_type": "mixed",
+          "sentence": "333 (p.3-end), 334-335",
+          "start": 333,
+          "end": 335
+        },
+        {
+          "episode": 58,
+          "episode_type": "mixed",
+          "sentence": "336",
+          "start": 336,
+          "end": 336
+        }
+      ],
+      "partners": [
+        {
+          "episode": 55,
+          "episode_type": "mixed",
+          "sentence": "329 (p.11-end), 330, 331 (p.1-2)",
+          "start": 330,
+          "end": 330,
+          "common": [
+            331
+          ]
+        },
+        {
+          "episode": 57,
+          "episode_type": "mixed",
+          "sentence": "333 (p.3-end), 334-335",
+          "start": 333,
+          "end": 335,
+          "common": [
+            333
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 57,
+      "episode_title": "Welcome Back, Goku! Confessions of the Mysterious Youth, Trunks!",
+      "episode_type": "mixed",
+      "sentence": "333 (p.3-end), 334-335",
+      "wait": "worded_entry",
+      "why": "333 (p.3-end)",
+      "writer": "manual",
+      "start": 333,
+      "end": 335,
+      "notes": [],
+      "before": [
+        {
+          "episode": 55,
+          "episode_type": "mixed",
+          "sentence": "329 (p.11-end), 330, 331 (p.1-2)",
+          "start": 330,
+          "end": 330
+        },
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "331 (p.3-end), 332, 333 (p.1-2)",
+          "start": 331,
+          "end": 332
+        }
+      ],
+      "after": [
+        {
+          "episode": 58,
+          "episode_type": "mixed",
+          "sentence": "336",
+          "start": 336,
+          "end": 336
+        },
+        {
+          "episode": 59,
+          "episode_type": "mixed",
+          "sentence": "337-339, 340 (p.1-2)",
+          "start": 337,
+          "end": 339
+        }
+      ],
+      "partners": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "331 (p.3-end), 332, 333 (p.1-2)",
+          "start": 331,
+          "end": 332,
+          "common": [
+            333
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 59,
+      "episode_title": "Undetectable Monsters! The Androids Appear!",
+      "episode_type": "mixed",
+      "sentence": "337-339, 340 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "340 (p.1-2)",
+      "writer": "manual",
+      "start": 337,
+      "end": 339,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "340 (p.1-2)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 340 is ep 60's; END stays 339. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 57,
+          "episode_type": "mixed",
+          "sentence": "333 (p.3-end), 334-335",
+          "start": 333,
+          "end": 335
+        },
+        {
+          "episode": 58,
+          "episode_type": "mixed",
+          "sentence": "336",
+          "start": 336,
+          "end": 336
+        }
+      ],
+      "after": [
+        {
+          "episode": 60,
+          "episode_type": "mixed",
+          "sentence": "340 (p.2-end), 341, 342 (p.1-13)",
+          "start": 340,
+          "end": 342
+        },
+        {
+          "episode": 61,
+          "episode_type": "mixed",
+          "sentence": "342 (p.14), 343-344, 345 (p.1-7)",
+          "start": 343,
+          "end": 345
+        }
+      ],
+      "partners": [
+        {
+          "episode": 60,
+          "episode_type": "mixed",
+          "sentence": "340 (p.2-end), 341, 342 (p.1-13)",
+          "start": 340,
+          "end": 342,
+          "common": [
+            340
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 60,
+      "episode_title": "The Unbeatable Enemy Within! Goku vs. Android 19!",
+      "episode_type": "mixed",
+      "sentence": "340 (p.2-end), 341, 342 (p.1-13)",
+      "wait": "worded_entry",
+      "why": "340 (p.2-end)",
+      "writer": "manual",
+      "start": 340,
+      "end": 342,
+      "notes": [],
+      "before": [
+        {
+          "episode": 58,
+          "episode_type": "mixed",
+          "sentence": "336",
+          "start": 336,
+          "end": 336
+        },
+        {
+          "episode": 59,
+          "episode_type": "mixed",
+          "sentence": "337-339, 340 (p.1-2)",
+          "start": 337,
+          "end": 339
+        }
+      ],
+      "after": [
+        {
+          "episode": 61,
+          "episode_type": "mixed",
+          "sentence": "342 (p.14), 343-344, 345 (p.1-7)",
+          "start": 343,
+          "end": 345
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "345 (p.8-end), 346, 347 (p.1-12)",
+          "start": 346,
+          "end": 347
+        }
+      ],
+      "partners": [
+        {
+          "episode": 59,
+          "episode_type": "mixed",
+          "sentence": "337-339, 340 (p.1-2)",
+          "start": 337,
+          "end": 339,
+          "common": [
+            340
+          ]
+        },
+        {
+          "episode": 61,
+          "episode_type": "mixed",
+          "sentence": "342 (p.14), 343-344, 345 (p.1-7)",
+          "start": 343,
+          "end": 345,
+          "common": [
+            342
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 61,
+      "episode_title": "No Victory for Android 19! Enter Super Vegeta!",
+      "episode_type": "mixed",
+      "sentence": "342 (p.14), 343-344, 345 (p.1-7)",
+      "wait": "worded_entry",
+      "why": "342 (p.14)",
+      "writer": "manual",
+      "start": 343,
+      "end": 345,
+      "notes": [],
+      "before": [
+        {
+          "episode": 59,
+          "episode_type": "mixed",
+          "sentence": "337-339, 340 (p.1-2)",
+          "start": 337,
+          "end": 339
+        },
+        {
+          "episode": 60,
+          "episode_type": "mixed",
+          "sentence": "340 (p.2-end), 341, 342 (p.1-13)",
+          "start": 340,
+          "end": 342
+        }
+      ],
+      "after": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "345 (p.8-end), 346, 347 (p.1-12)",
+          "start": 346,
+          "end": 347
+        },
+        {
+          "episode": 63,
+          "episode_type": "mixed",
+          "sentence": "347 (p.13-end), 348, 349 (p.1-6)",
+          "start": 348,
+          "end": 349
+        }
+      ],
+      "partners": [
+        {
+          "episode": 60,
+          "episode_type": "mixed",
+          "sentence": "340 (p.2-end), 341, 342 (p.1-13)",
+          "start": 340,
+          "end": 342,
+          "common": [
+            342
+          ]
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "345 (p.8-end), 346, 347 (p.1-12)",
+          "start": 346,
+          "end": 347,
+          "common": [
+            345
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 62,
+      "episode_title": "Piccolo's Assault! Android 20 and the Twisted Future!",
+      "episode_type": "canon",
+      "sentence": "345 (p.8-end), 346, 347 (p.1-12)",
+      "wait": "worded_entry",
+      "why": "345 (p.8-end)",
+      "writer": "manual",
+      "start": 346,
+      "end": 347,
+      "notes": [],
+      "before": [
+        {
+          "episode": 60,
+          "episode_type": "mixed",
+          "sentence": "340 (p.2-end), 341, 342 (p.1-13)",
+          "start": 340,
+          "end": 342
+        },
+        {
+          "episode": 61,
+          "episode_type": "mixed",
+          "sentence": "342 (p.14), 343-344, 345 (p.1-7)",
+          "start": 343,
+          "end": 345
+        }
+      ],
+      "after": [
+        {
+          "episode": 63,
+          "episode_type": "mixed",
+          "sentence": "347 (p.13-end), 348, 349 (p.1-6)",
+          "start": 348,
+          "end": 349
+        },
+        {
+          "episode": 64,
+          "episode_type": "mixed",
+          "sentence": "349 (p.7-end), 350-351",
+          "start": 350,
+          "end": 351
+        }
+      ],
+      "partners": [
+        {
+          "episode": 61,
+          "episode_type": "mixed",
+          "sentence": "342 (p.14), 343-344, 345 (p.1-7)",
+          "start": 343,
+          "end": 345,
+          "common": [
+            345
+          ]
+        },
+        {
+          "episode": 63,
+          "episode_type": "mixed",
+          "sentence": "347 (p.13-end), 348, 349 (p.1-6)",
+          "start": 348,
+          "end": 349,
+          "common": [
+            347
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 63,
+      "episode_title": "The Hunt for Doctor Gero! Discover the Hidden Laboratory!",
+      "episode_type": "mixed",
+      "sentence": "347 (p.13-end), 348, 349 (p.1-6)",
+      "wait": "worded_entry",
+      "why": "347 (p.13-end)",
+      "writer": "manual",
+      "start": 348,
+      "end": 349,
+      "notes": [],
+      "before": [
+        {
+          "episode": 61,
+          "episode_type": "mixed",
+          "sentence": "342 (p.14), 343-344, 345 (p.1-7)",
+          "start": 343,
+          "end": 345
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "345 (p.8-end), 346, 347 (p.1-12)",
+          "start": 346,
+          "end": 347
+        }
+      ],
+      "after": [
+        {
+          "episode": 64,
+          "episode_type": "mixed",
+          "sentence": "349 (p.7-end), 350-351",
+          "start": 350,
+          "end": 351
+        },
+        {
+          "episode": 65,
+          "episode_type": "mixed",
+          "sentence": "352-354, 355 (p.1-5)",
+          "start": 352,
+          "end": 355
+        }
+      ],
+      "partners": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "345 (p.8-end), 346, 347 (p.1-12)",
+          "start": 346,
+          "end": 347,
+          "common": [
+            347
+          ]
+        },
+        {
+          "episode": 64,
+          "episode_type": "mixed",
+          "sentence": "349 (p.7-end), 350-351",
+          "start": 350,
+          "end": 351,
+          "common": [
+            349
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 64,
+      "episode_title": "Number 17 and Number 18! The Androids Awaken!",
+      "episode_type": "mixed",
+      "sentence": "349 (p.7-end), 350-351",
+      "wait": "worded_entry",
+      "why": "349 (p.7-end)",
+      "writer": "manual",
+      "start": 350,
+      "end": 351,
+      "notes": [],
+      "before": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "345 (p.8-end), 346, 347 (p.1-12)",
+          "start": 346,
+          "end": 347
+        },
+        {
+          "episode": 63,
+          "episode_type": "mixed",
+          "sentence": "347 (p.13-end), 348, 349 (p.1-6)",
+          "start": 348,
+          "end": 349
+        }
+      ],
+      "after": [
+        {
+          "episode": 65,
+          "episode_type": "mixed",
+          "sentence": "352-354, 355 (p.1-5)",
+          "start": 352,
+          "end": 355
+        },
+        {
+          "episode": 66,
+          "episode_type": "canon",
+          "sentence": "355 (p.5-end), 356",
+          "start": 356,
+          "end": 356
+        }
+      ],
+      "partners": [
+        {
+          "episode": 63,
+          "episode_type": "mixed",
+          "sentence": "347 (p.13-end), 348, 349 (p.1-6)",
+          "start": 348,
+          "end": 349,
+          "common": [
+            349
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 65,
+      "episode_title": "A Sweet Face and Super Power? Android 18 vs. Vegeta!",
+      "episode_type": "mixed",
+      "sentence": "352-354, 355 (p.1-5)",
+      "wait": "worded_entry",
+      "why": "355 (p.1-5)",
+      "writer": "manual",
+      "start": 352,
+      "end": 355,
+      "notes": [],
+      "before": [
+        {
+          "episode": 63,
+          "episode_type": "mixed",
+          "sentence": "347 (p.13-end), 348, 349 (p.1-6)",
+          "start": 348,
+          "end": 349
+        },
+        {
+          "episode": 64,
+          "episode_type": "mixed",
+          "sentence": "349 (p.7-end), 350-351",
+          "start": 350,
+          "end": 351
+        }
+      ],
+      "after": [
+        {
+          "episode": 66,
+          "episode_type": "canon",
+          "sentence": "355 (p.5-end), 356",
+          "start": 356,
+          "end": 356
+        },
+        {
+          "episode": 67,
+          "episode_type": "mixed",
+          "sentence": "357-358",
+          "start": 357,
+          "end": 358
+        }
+      ],
+      "partners": [
+        {
+          "episode": 66,
+          "episode_type": "canon",
+          "sentence": "355 (p.5-end), 356",
+          "start": 356,
+          "end": 356,
+          "common": [
+            355
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 66,
+      "episode_title": "The Time for Reunification Has Come! Piccolo's Unshakable Resolve!",
+      "episode_type": "canon",
+      "sentence": "355 (p.5-end), 356",
+      "wait": "worded_entry",
+      "why": "355 (p.5-end)",
+      "writer": "manual",
+      "start": 356,
+      "end": 356,
+      "notes": [],
+      "before": [
+        {
+          "episode": 64,
+          "episode_type": "mixed",
+          "sentence": "349 (p.7-end), 350-351",
+          "start": 350,
+          "end": 351
+        },
+        {
+          "episode": 65,
+          "episode_type": "mixed",
+          "sentence": "352-354, 355 (p.1-5)",
+          "start": 352,
+          "end": 355
+        }
+      ],
+      "after": [
+        {
+          "episode": 67,
+          "episode_type": "mixed",
+          "sentence": "357-358",
+          "start": 357,
+          "end": 358
+        },
+        {
+          "episode": 68,
+          "episode_type": "mixed",
+          "sentence": "359-360, 361 (p.1-2)",
+          "start": 359,
+          "end": 360
+        }
+      ],
+      "partners": [
+        {
+          "episode": 65,
+          "episode_type": "mixed",
+          "sentence": "352-354, 355 (p.1-5)",
+          "start": 352,
+          "end": 355,
+          "common": [
+            355
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 68,
+      "episode_title": "The Monster Goes into Motion... Strike of the Super Namekian!",
+      "episode_type": "mixed",
+      "sentence": "359-360, 361 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "361 (p.1-2)",
+      "writer": "manual",
+      "start": 359,
+      "end": 360,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "361 (p.1-2)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 361 is ep 69's; END stays 360. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 66,
+          "episode_type": "canon",
+          "sentence": "355 (p.5-end), 356",
+          "start": 356,
+          "end": 356
+        },
+        {
+          "episode": 67,
+          "episode_type": "mixed",
+          "sentence": "357-358",
+          "start": 357,
+          "end": 358
+        }
+      ],
+      "after": [
+        {
+          "episode": 69,
+          "episode_type": "mixed",
+          "sentence": "361 (p.3-end), 362, 363 (p.1-8)",
+          "start": 361,
+          "end": 363
+        },
+        {
+          "episode": 70,
+          "episode_type": "mixed",
+          "sentence": "363 (p.8-end), 364",
+          "start": 364,
+          "end": 364
+        }
+      ],
+      "partners": [
+        {
+          "episode": 69,
+          "episode_type": "mixed",
+          "sentence": "361 (p.3-end), 362, 363 (p.1-8)",
+          "start": 361,
+          "end": 363,
+          "common": [
+            361
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 69,
+      "episode_title": "I Am Your Brother! The Monster With Goku's Energy!",
+      "episode_type": "mixed",
+      "sentence": "361 (p.3-end), 362, 363 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "361 (p.3-end)",
+      "writer": "manual",
+      "start": 361,
+      "end": 363,
+      "notes": [],
+      "before": [
+        {
+          "episode": 67,
+          "episode_type": "mixed",
+          "sentence": "357-358",
+          "start": 357,
+          "end": 358
+        },
+        {
+          "episode": 68,
+          "episode_type": "mixed",
+          "sentence": "359-360, 361 (p.1-2)",
+          "start": 359,
+          "end": 360
+        }
+      ],
+      "after": [
+        {
+          "episode": 70,
+          "episode_type": "mixed",
+          "sentence": "363 (p.8-end), 364",
+          "start": 364,
+          "end": 364
+        },
+        {
+          "episode": 71,
+          "episode_type": "mixed",
+          "sentence": "365",
+          "start": 365,
+          "end": 365
+        }
+      ],
+      "partners": [
+        {
+          "episode": 68,
+          "episode_type": "mixed",
+          "sentence": "359-360, 361 (p.1-2)",
+          "start": 359,
+          "end": 360,
+          "common": [
+            361
+          ]
+        },
+        {
+          "episode": 70,
+          "episode_type": "mixed",
+          "sentence": "363 (p.8-end), 364",
+          "start": 364,
+          "end": 364,
+          "common": [
+            363
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 70,
+      "episode_title": "The Dizzying Deception and the Daring Escape! Defeat the Android Cell!",
+      "episode_type": "mixed",
+      "sentence": "363 (p.8-end), 364",
+      "wait": "worded_entry",
+      "why": "363 (p.8-end)",
+      "writer": "manual",
+      "start": 364,
+      "end": 364,
+      "notes": [],
+      "before": [
+        {
+          "episode": 68,
+          "episode_type": "mixed",
+          "sentence": "359-360, 361 (p.1-2)",
+          "start": 359,
+          "end": 360
+        },
+        {
+          "episode": 69,
+          "episode_type": "mixed",
+          "sentence": "361 (p.3-end), 362, 363 (p.1-8)",
+          "start": 361,
+          "end": 363
+        }
+      ],
+      "after": [
+        {
+          "episode": 71,
+          "episode_type": "mixed",
+          "sentence": "365",
+          "start": 365,
+          "end": 365
+        },
+        {
+          "episode": 72,
+          "episode_type": "mixed",
+          "sentence": "366, 367 (p.1-8)",
+          "start": 366,
+          "end": 367
+        }
+      ],
+      "partners": [
+        {
+          "episode": 69,
+          "episode_type": "mixed",
+          "sentence": "361 (p.3-end), 362, 363 (p.1-8)",
+          "start": 361,
+          "end": 363,
+          "common": [
+            363
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 72,
+      "episode_title": "Break the Super Saiyan Barrier! Into the Hyperbolic Time Chamber!",
+      "episode_type": "mixed",
+      "sentence": "366, 367 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "367 (p.1-8)",
+      "writer": "manual",
+      "start": 366,
+      "end": 367,
+      "notes": [],
+      "before": [
+        {
+          "episode": 70,
+          "episode_type": "mixed",
+          "sentence": "363 (p.8-end), 364",
+          "start": 364,
+          "end": 364
+        },
+        {
+          "episode": 71,
+          "episode_type": "mixed",
+          "sentence": "365",
+          "start": 365,
+          "end": 365
+        }
+      ],
+      "after": [
+        {
+          "episode": 73,
+          "episode_type": "mixed",
+          "sentence": "367 (p.9-end), 368",
+          "start": 368,
+          "end": 368
+        },
+        {
+          "episode": 74,
+          "episode_type": "mixed",
+          "sentence": "369, 370 (p.1-14)",
+          "start": 369,
+          "end": 370
+        }
+      ],
+      "partners": [
+        {
+          "episode": 73,
+          "episode_type": "mixed",
+          "sentence": "367 (p.9-end), 368",
+          "start": 368,
+          "end": 368,
+          "common": [
+            367
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 73,
+      "episode_title": "The Super Namekian Powers Up! Piccolo vs. Android 17!",
+      "episode_type": "mixed",
+      "sentence": "367 (p.9-end), 368",
+      "wait": "worded_entry",
+      "why": "367 (p.9-end)",
+      "writer": "manual",
+      "start": 368,
+      "end": 368,
+      "notes": [],
+      "before": [
+        {
+          "episode": 71,
+          "episode_type": "mixed",
+          "sentence": "365",
+          "start": 365,
+          "end": 365
+        },
+        {
+          "episode": 72,
+          "episode_type": "mixed",
+          "sentence": "366, 367 (p.1-8)",
+          "start": 366,
+          "end": 367
+        }
+      ],
+      "after": [
+        {
+          "episode": 74,
+          "episode_type": "mixed",
+          "sentence": "369, 370 (p.1-14)",
+          "start": 369,
+          "end": 370
+        },
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "370 (p.14), 371-372, 373 (p.1-13)",
+          "start": 371,
+          "end": 373
+        }
+      ],
+      "partners": [
+        {
+          "episode": 72,
+          "episode_type": "mixed",
+          "sentence": "366, 367 (p.1-8)",
+          "start": 366,
+          "end": 367,
+          "common": [
+            367
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 74,
+      "episode_title": "Run Android 17! Piccolo's All-or-Nothing Struggle!",
+      "episode_type": "mixed",
+      "sentence": "369, 370 (p.1-14)",
+      "wait": "worded_entry",
+      "why": "370 (p.1-14)",
+      "writer": "manual",
+      "start": 369,
+      "end": 370,
+      "notes": [],
+      "before": [
+        {
+          "episode": 72,
+          "episode_type": "mixed",
+          "sentence": "366, 367 (p.1-8)",
+          "start": 366,
+          "end": 367
+        },
+        {
+          "episode": 73,
+          "episode_type": "mixed",
+          "sentence": "367 (p.9-end), 368",
+          "start": 368,
+          "end": 368
+        }
+      ],
+      "after": [
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "370 (p.14), 371-372, 373 (p.1-13)",
+          "start": 371,
+          "end": 373
+        },
+        {
+          "episode": 76,
+          "episode_type": "mixed",
+          "sentence": "373 (p.14), 374-375, 376 (p.1-4)",
+          "start": 374,
+          "end": 376
+        }
+      ],
+      "partners": [
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "370 (p.14), 371-372, 373 (p.1-13)",
+          "start": 371,
+          "end": 373,
+          "common": [
+            370
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 75,
+      "episode_title": "Power Unknown! Android 16 Breaks His Silence!",
+      "episode_type": "canon",
+      "sentence": "370 (p.14), 371-372, 373 (p.1-13)",
+      "wait": "worded_entry",
+      "why": "370 (p.14)",
+      "writer": "manual",
+      "start": 371,
+      "end": 373,
+      "notes": [],
+      "before": [
+        {
+          "episode": 73,
+          "episode_type": "mixed",
+          "sentence": "367 (p.9-end), 368",
+          "start": 368,
+          "end": 368
+        },
+        {
+          "episode": 74,
+          "episode_type": "mixed",
+          "sentence": "369, 370 (p.1-14)",
+          "start": 369,
+          "end": 370
+        }
+      ],
+      "after": [
+        {
+          "episode": 76,
+          "episode_type": "mixed",
+          "sentence": "373 (p.14), 374-375, 376 (p.1-4)",
+          "start": 374,
+          "end": 376
+        },
+        {
+          "episode": 77,
+          "episode_type": "mixed",
+          "sentence": "376 (p.5-end), 377-378",
+          "start": 377,
+          "end": 378
+        }
+      ],
+      "partners": [
+        {
+          "episode": 74,
+          "episode_type": "mixed",
+          "sentence": "369, 370 (p.1-14)",
+          "start": 369,
+          "end": 370,
+          "common": [
+            370
+          ]
+        },
+        {
+          "episode": 76,
+          "episode_type": "mixed",
+          "sentence": "373 (p.14), 374-375, 376 (p.1-4)",
+          "start": 374,
+          "end": 376,
+          "common": [
+            373
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 76,
+      "episode_title": "Tien's Desperate Attack! Save Your Friends, Goku!",
+      "episode_type": "mixed",
+      "sentence": "373 (p.14), 374-375, 376 (p.1-4)",
+      "wait": "worded_entry",
+      "why": "373 (p.14)",
+      "writer": "manual",
+      "start": 374,
+      "end": 376,
+      "notes": [],
+      "before": [
+        {
+          "episode": 74,
+          "episode_type": "mixed",
+          "sentence": "369, 370 (p.1-14)",
+          "start": 369,
+          "end": 370
+        },
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "370 (p.14), 371-372, 373 (p.1-13)",
+          "start": 371,
+          "end": 373
+        }
+      ],
+      "after": [
+        {
+          "episode": 77,
+          "episode_type": "mixed",
+          "sentence": "376 (p.5-end), 377-378",
+          "start": 377,
+          "end": 378
+        },
+        {
+          "episode": 78,
+          "episode_type": "mixed",
+          "sentence": "379, 380 (p.1-10)",
+          "start": 379,
+          "end": 380
+        }
+      ],
+      "partners": [
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "370 (p.14), 371-372, 373 (p.1-13)",
+          "start": 371,
+          "end": 373,
+          "common": [
+            373
+          ]
+        },
+        {
+          "episode": 77,
+          "episode_type": "mixed",
+          "sentence": "376 (p.5-end), 377-378",
+          "start": 377,
+          "end": 378,
+          "common": [
+            376
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 77,
+      "episode_title": "Beyond Super Saiyan! Vegeta Confronts the Monster Cell!",
+      "episode_type": "mixed",
+      "sentence": "376 (p.5-end), 377-378",
+      "wait": "worded_entry",
+      "why": "376 (p.5-end)",
+      "writer": "manual",
+      "start": 377,
+      "end": 378,
+      "notes": [],
+      "before": [
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "370 (p.14), 371-372, 373 (p.1-13)",
+          "start": 371,
+          "end": 373
+        },
+        {
+          "episode": 76,
+          "episode_type": "mixed",
+          "sentence": "373 (p.14), 374-375, 376 (p.1-4)",
+          "start": 374,
+          "end": 376
+        }
+      ],
+      "after": [
+        {
+          "episode": 78,
+          "episode_type": "mixed",
+          "sentence": "379, 380 (p.1-10)",
+          "start": 379,
+          "end": 380
+        },
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "380 (p.11-end), 381, 382 (p.1-10)",
+          "start": 381,
+          "end": 382
+        }
+      ],
+      "partners": [
+        {
+          "episode": 76,
+          "episode_type": "mixed",
+          "sentence": "373 (p.14), 374-375, 376 (p.1-4)",
+          "start": 374,
+          "end": 376,
+          "common": [
+            376
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 78,
+      "episode_title": "Cell on the Verge of Defeat! Krillin, Destroy Android 18!",
+      "episode_type": "mixed",
+      "sentence": "379, 380 (p.1-10)",
+      "wait": "worded_entry",
+      "why": "380 (p.1-10)",
+      "writer": "manual",
+      "start": 379,
+      "end": 380,
+      "notes": [],
+      "before": [
+        {
+          "episode": 76,
+          "episode_type": "mixed",
+          "sentence": "373 (p.14), 374-375, 376 (p.1-4)",
+          "start": 374,
+          "end": 376
+        },
+        {
+          "episode": 77,
+          "episode_type": "mixed",
+          "sentence": "376 (p.5-end), 377-378",
+          "start": 377,
+          "end": 378
+        }
+      ],
+      "after": [
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "380 (p.11-end), 381, 382 (p.1-10)",
+          "start": 381,
+          "end": 382
+        },
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "382 (p.11-end), 383",
+          "start": 383,
+          "end": 383
+        }
+      ],
+      "partners": [
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "380 (p.11-end), 381, 382 (p.1-10)",
+          "start": 381,
+          "end": 382,
+          "common": [
+            380
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 79,
+      "episode_title": "The Battle Turns for the Worst... Cell Attacks Android 18!",
+      "episode_type": "canon",
+      "sentence": "380 (p.11-end), 381, 382 (p.1-10)",
+      "wait": "worded_entry",
+      "why": "380 (p.11-end)",
+      "writer": "manual",
+      "start": 381,
+      "end": 382,
+      "notes": [],
+      "before": [
+        {
+          "episode": 77,
+          "episode_type": "mixed",
+          "sentence": "376 (p.5-end), 377-378",
+          "start": 377,
+          "end": 378
+        },
+        {
+          "episode": 78,
+          "episode_type": "mixed",
+          "sentence": "379, 380 (p.1-10)",
+          "start": 379,
+          "end": 380
+        }
+      ],
+      "after": [
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "382 (p.11-end), 383",
+          "start": 383,
+          "end": 383
+        },
+        {
+          "episode": 81,
+          "episode_type": "mixed",
+          "sentence": "384-386",
+          "start": 384,
+          "end": 386
+        }
+      ],
+      "partners": [
+        {
+          "episode": 78,
+          "episode_type": "mixed",
+          "sentence": "379, 380 (p.1-10)",
+          "start": 379,
+          "end": 380,
+          "common": [
+            380
+          ]
+        },
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "382 (p.11-end), 383",
+          "start": 383,
+          "end": 383,
+          "common": [
+            382
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 80,
+      "episode_title": "The Tables Are Turned! Witness the Power of Perfection!",
+      "episode_type": "canon",
+      "sentence": "382 (p.11-end), 383",
+      "wait": "worded_entry",
+      "why": "382 (p.11-end)",
+      "writer": "manual",
+      "start": 383,
+      "end": 383,
+      "notes": [],
+      "before": [
+        {
+          "episode": 78,
+          "episode_type": "mixed",
+          "sentence": "379, 380 (p.1-10)",
+          "start": 379,
+          "end": 380
+        },
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "380 (p.11-end), 381, 382 (p.1-10)",
+          "start": 381,
+          "end": 382
+        }
+      ],
+      "after": [
+        {
+          "episode": 81,
+          "episode_type": "mixed",
+          "sentence": "384-386",
+          "start": 384,
+          "end": 386
+        },
+        {
+          "episode": 82,
+          "episode_type": "mixed",
+          "sentence": "387, 388 (p.1-10)",
+          "start": 387,
+          "end": 388
+        }
+      ],
+      "partners": [
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "380 (p.11-end), 381, 382 (p.1-10)",
+          "start": 381,
+          "end": 382,
+          "common": [
+            382
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 82,
+      "episode_title": "The Strongest Super Saiyan! Trunks' Power Unleashed!",
+      "episode_type": "mixed",
+      "sentence": "387, 388 (p.1-10)",
+      "wait": "worded_entry",
+      "why": "388 (p.1-10)",
+      "writer": "manual",
+      "start": 387,
+      "end": 388,
+      "notes": [],
+      "before": [
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "382 (p.11-end), 383",
+          "start": 383,
+          "end": 383
+        },
+        {
+          "episode": 81,
+          "episode_type": "mixed",
+          "sentence": "384-386",
+          "start": 384,
+          "end": 386
+        }
+      ],
+      "after": [
+        {
+          "episode": 83,
+          "episode_type": "mixed",
+          "sentence": "388 (p.11-end), 389",
+          "start": 389,
+          "end": 389
+        },
+        {
+          "episode": 84,
+          "episode_type": "mixed",
+          "sentence": "390-391",
+          "start": 390,
+          "end": 391
+        }
+      ],
+      "partners": [
+        {
+          "episode": 83,
+          "episode_type": "mixed",
+          "sentence": "388 (p.11-end), 389",
+          "start": 389,
+          "end": 389,
+          "common": [
+            388
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 83,
+      "episode_title": "Cell Invades the Airwaves! Announcing,\"The Cell Games!\".",
+      "episode_type": "mixed",
+      "sentence": "388 (p.11-end), 389",
+      "wait": "worded_entry",
+      "why": "388 (p.11-end)",
+      "writer": "manual",
+      "start": 389,
+      "end": 389,
+      "notes": [],
+      "before": [
+        {
+          "episode": 81,
+          "episode_type": "mixed",
+          "sentence": "384-386",
+          "start": 384,
+          "end": 386
+        },
+        {
+          "episode": 82,
+          "episode_type": "mixed",
+          "sentence": "387, 388 (p.1-10)",
+          "start": 387,
+          "end": 388
+        }
+      ],
+      "after": [
+        {
+          "episode": 84,
+          "episode_type": "mixed",
+          "sentence": "390-391",
+          "start": 390,
+          "end": 391
+        },
+        {
+          "episode": 85,
+          "episode_type": "mixed",
+          "sentence": "392, 393 (p.1-4)",
+          "start": 392,
+          "end": 392
+        }
+      ],
+      "partners": [
+        {
+          "episode": 82,
+          "episode_type": "mixed",
+          "sentence": "387, 388 (p.1-10)",
+          "start": 387,
+          "end": 388,
+          "common": [
+            388
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 85,
+      "episode_title": "The Truce is Broken! The Defense Force Strikes Back at Cell!",
+      "episode_type": "mixed",
+      "sentence": "392, 393 (p.1-4)",
+      "wait": "worded_entry",
+      "why": "393 (p.1-4)",
+      "writer": "manual",
+      "start": 392,
+      "end": 392,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "393 (p.1-4)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 393 is ep 86's; END stays 392. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 83,
+          "episode_type": "mixed",
+          "sentence": "388 (p.11-end), 389",
+          "start": 389,
+          "end": 389
+        },
+        {
+          "episode": 84,
+          "episode_type": "mixed",
+          "sentence": "390-391",
+          "start": 390,
+          "end": 391
+        }
+      ],
+      "after": [
+        {
+          "episode": 86,
+          "episode_type": "mixed",
+          "sentence": "393 (p.4-end), 394 (p.1-11)",
+          "start": 393,
+          "end": 394
+        },
+        {
+          "episode": 87,
+          "episode_type": "mixed",
+          "sentence": "394 (p.12-end), 395-396",
+          "start": 395,
+          "end": 396
+        }
+      ],
+      "partners": [
+        {
+          "episode": 86,
+          "episode_type": "mixed",
+          "sentence": "393 (p.4-end), 394 (p.1-11)",
+          "start": 393,
+          "end": 394,
+          "common": [
+            393
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 86,
+      "episode_title": "A New Guardian! The Return of the Dragon Balls!",
+      "episode_type": "mixed",
+      "sentence": "393 (p.4-end), 394 (p.1-11)",
+      "wait": "worded_entry",
+      "why": "393 (p.4-end)",
+      "writer": "manual",
+      "start": 393,
+      "end": 394,
+      "notes": [],
+      "before": [
+        {
+          "episode": 84,
+          "episode_type": "mixed",
+          "sentence": "390-391",
+          "start": 390,
+          "end": 391
+        },
+        {
+          "episode": 85,
+          "episode_type": "mixed",
+          "sentence": "392, 393 (p.1-4)",
+          "start": 392,
+          "end": 392
+        }
+      ],
+      "after": [
+        {
+          "episode": 87,
+          "episode_type": "mixed",
+          "sentence": "394 (p.12-end), 395-396",
+          "start": 395,
+          "end": 396
+        },
+        {
+          "episode": 88,
+          "episode_type": "mixed",
+          "sentence": "397-399",
+          "start": 397,
+          "end": 399
+        }
+      ],
+      "partners": [
+        {
+          "episode": 85,
+          "episode_type": "mixed",
+          "sentence": "392, 393 (p.1-4)",
+          "start": 392,
+          "end": 392,
+          "common": [
+            393
+          ]
+        },
+        {
+          "episode": 87,
+          "episode_type": "mixed",
+          "sentence": "394 (p.12-end), 395-396",
+          "start": 395,
+          "end": 396,
+          "common": [
+            394
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 87,
+      "episode_title": "Mr. Satan Takes the Stage! The Curtain Rises on the Cell Games!",
+      "episode_type": "mixed",
+      "sentence": "394 (p.12-end), 395-396",
+      "wait": "worded_entry",
+      "why": "394 (p.12-end)",
+      "writer": "manual",
+      "start": 395,
+      "end": 396,
+      "notes": [],
+      "before": [
+        {
+          "episode": 85,
+          "episode_type": "mixed",
+          "sentence": "392, 393 (p.1-4)",
+          "start": 392,
+          "end": 392
+        },
+        {
+          "episode": 86,
+          "episode_type": "mixed",
+          "sentence": "393 (p.4-end), 394 (p.1-11)",
+          "start": 393,
+          "end": 394
+        }
+      ],
+      "after": [
+        {
+          "episode": 88,
+          "episode_type": "mixed",
+          "sentence": "397-399",
+          "start": 397,
+          "end": 399
+        },
+        {
+          "episode": 89,
+          "episode_type": "mixed",
+          "sentence": "400-401, 402 (p.1-3)",
+          "start": 400,
+          "end": 401
+        }
+      ],
+      "partners": [
+        {
+          "episode": 86,
+          "episode_type": "mixed",
+          "sentence": "393 (p.4-end), 394 (p.1-11)",
+          "start": 393,
+          "end": 394,
+          "common": [
+            394
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 89,
+      "episode_title": "Battle at the Highest Level! Goku Goes All Out!",
+      "episode_type": "mixed",
+      "sentence": "400-401, 402 (p.1-3)",
+      "wait": "worded_entry",
+      "why": "402 (p.1-3)",
+      "writer": "manual",
+      "start": 400,
+      "end": 401,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "402 (p.1-3)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 402 is ep 90's; END stays 401. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 87,
+          "episode_type": "mixed",
+          "sentence": "394 (p.12-end), 395-396",
+          "start": 395,
+          "end": 396
+        },
+        {
+          "episode": 88,
+          "episode_type": "mixed",
+          "sentence": "397-399",
+          "start": 397,
+          "end": 399
+        }
+      ],
+      "after": [
+        {
+          "episode": 90,
+          "episode_type": "mixed",
+          "sentence": "402 (p.4-end), 403, 404 (p.1-8)",
+          "start": 402,
+          "end": 404
+        },
+        {
+          "episode": 91,
+          "episode_type": "mixed",
+          "sentence": "404 (p.8-end), 405, 406 (p.1-7)",
+          "start": 405,
+          "end": 406
+        }
+      ],
+      "partners": [
+        {
+          "episode": 90,
+          "episode_type": "mixed",
+          "sentence": "402 (p.4-end), 403, 404 (p.1-8)",
+          "start": 402,
+          "end": 404,
+          "common": [
+            402
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 90,
+      "episode_title": "The Opening Round Is Concluded! Goku's Moment of Decision!",
+      "episode_type": "mixed",
+      "sentence": "402 (p.4-end), 403, 404 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "402 (p.4-end)",
+      "writer": "manual",
+      "start": 402,
+      "end": 404,
+      "notes": [],
+      "before": [
+        {
+          "episode": 88,
+          "episode_type": "mixed",
+          "sentence": "397-399",
+          "start": 397,
+          "end": 399
+        },
+        {
+          "episode": 89,
+          "episode_type": "mixed",
+          "sentence": "400-401, 402 (p.1-3)",
+          "start": 400,
+          "end": 401
+        }
+      ],
+      "after": [
+        {
+          "episode": 91,
+          "episode_type": "mixed",
+          "sentence": "404 (p.8-end), 405, 406 (p.1-7)",
+          "start": 405,
+          "end": 406
+        },
+        {
+          "episode": 92,
+          "episode_type": "mixed",
+          "sentence": "406 (p.8-end), 407",
+          "start": 407,
+          "end": 407
+        }
+      ],
+      "partners": [
+        {
+          "episode": 89,
+          "episode_type": "mixed",
+          "sentence": "400-401, 402 (p.1-3)",
+          "start": 400,
+          "end": 401,
+          "common": [
+            402
+          ]
+        },
+        {
+          "episode": 91,
+          "episode_type": "mixed",
+          "sentence": "404 (p.8-end), 405, 406 (p.1-7)",
+          "start": 405,
+          "end": 406,
+          "common": [
+            404
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 91,
+      "episode_title": "Get Angry, Gohan! Release Your Hidden Power!",
+      "episode_type": "mixed",
+      "sentence": "404 (p.8-end), 405, 406 (p.1-7)",
+      "wait": "worded_entry",
+      "why": "404 (p.8-end)",
+      "writer": "manual",
+      "start": 405,
+      "end": 406,
+      "notes": [],
+      "before": [
+        {
+          "episode": 89,
+          "episode_type": "mixed",
+          "sentence": "400-401, 402 (p.1-3)",
+          "start": 400,
+          "end": 401
+        },
+        {
+          "episode": 90,
+          "episode_type": "mixed",
+          "sentence": "402 (p.4-end), 403, 404 (p.1-8)",
+          "start": 402,
+          "end": 404
+        }
+      ],
+      "after": [
+        {
+          "episode": 92,
+          "episode_type": "mixed",
+          "sentence": "406 (p.8-end), 407",
+          "start": 407,
+          "end": 407
+        },
+        {
+          "episode": 93,
+          "episode_type": "mixed",
+          "sentence": "408, 409 (p.1-2)",
+          "start": 408,
+          "end": 408
+        }
+      ],
+      "partners": [
+        {
+          "episode": 90,
+          "episode_type": "mixed",
+          "sentence": "402 (p.4-end), 403, 404 (p.1-8)",
+          "start": 402,
+          "end": 404,
+          "common": [
+            404
+          ]
+        },
+        {
+          "episode": 92,
+          "episode_type": "mixed",
+          "sentence": "406 (p.8-end), 407",
+          "start": 407,
+          "end": 407,
+          "common": [
+            406
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 92,
+      "episode_title": "Tears For An Android! Gohan's Inner Rage Bursts Forth!",
+      "episode_type": "mixed",
+      "sentence": "406 (p.8-end), 407",
+      "wait": "worded_entry",
+      "why": "406 (p.8-end)",
+      "writer": "manual",
+      "start": 407,
+      "end": 407,
+      "notes": [],
+      "before": [
+        {
+          "episode": 90,
+          "episode_type": "mixed",
+          "sentence": "402 (p.4-end), 403, 404 (p.1-8)",
+          "start": 402,
+          "end": 404
+        },
+        {
+          "episode": 91,
+          "episode_type": "mixed",
+          "sentence": "404 (p.8-end), 405, 406 (p.1-7)",
+          "start": 405,
+          "end": 406
+        }
+      ],
+      "after": [
+        {
+          "episode": 93,
+          "episode_type": "mixed",
+          "sentence": "408, 409 (p.1-2)",
+          "start": 408,
+          "end": 408
+        },
+        {
+          "episode": 94,
+          "episode_type": "mixed",
+          "sentence": "409 (p.3-end), 410-411",
+          "start": 409,
+          "end": 411
+        }
+      ],
+      "partners": [
+        {
+          "episode": 91,
+          "episode_type": "mixed",
+          "sentence": "404 (p.8-end), 405, 406 (p.1-7)",
+          "start": 405,
+          "end": 406,
+          "common": [
+            406
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 93,
+      "episode_title": "Unleash the Warrior Within! Gohan Takes the Offensive!",
+      "episode_type": "mixed",
+      "sentence": "408, 409 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "409 (p.1-2)",
+      "writer": "manual",
+      "start": 408,
+      "end": 408,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "409 (p.1-2)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 409 is ep 94's; END stays 408. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 91,
+          "episode_type": "mixed",
+          "sentence": "404 (p.8-end), 405, 406 (p.1-7)",
+          "start": 405,
+          "end": 406
+        },
+        {
+          "episode": 92,
+          "episode_type": "mixed",
+          "sentence": "406 (p.8-end), 407",
+          "start": 407,
+          "end": 407
+        }
+      ],
+      "after": [
+        {
+          "episode": 94,
+          "episode_type": "mixed",
+          "sentence": "409 (p.3-end), 410-411",
+          "start": 409,
+          "end": 411
+        },
+        {
+          "episode": 95,
+          "episode_type": "mixed",
+          "sentence": "412-414",
+          "start": 412,
+          "end": 414
+        }
+      ],
+      "partners": [
+        {
+          "episode": 94,
+          "episode_type": "mixed",
+          "sentence": "409 (p.3-end), 410-411",
+          "start": 409,
+          "end": 411,
+          "common": [
+            409
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 94,
+      "episode_title": "Perfection's End! A Fury Beyond Super Saiyan!",
+      "episode_type": "mixed",
+      "sentence": "409 (p.3-end), 410-411",
+      "wait": "worded_entry",
+      "why": "409 (p.3-end)",
+      "writer": "manual",
+      "start": 409,
+      "end": 411,
+      "notes": [],
+      "before": [
+        {
+          "episode": 92,
+          "episode_type": "mixed",
+          "sentence": "406 (p.8-end), 407",
+          "start": 407,
+          "end": 407
+        },
+        {
+          "episode": 93,
+          "episode_type": "mixed",
+          "sentence": "408, 409 (p.1-2)",
+          "start": 408,
+          "end": 408
+        }
+      ],
+      "after": [
+        {
+          "episode": 95,
+          "episode_type": "mixed",
+          "sentence": "412-414",
+          "start": 412,
+          "end": 414
+        },
+        {
+          "episode": 96,
+          "episode_type": "mixed",
+          "sentence": "415-416",
+          "start": 415,
+          "end": 416
+        }
+      ],
+      "partners": [
+        {
+          "episode": 93,
+          "episode_type": "mixed",
+          "sentence": "408, 409 (p.1-2)",
+          "start": 408,
+          "end": 408,
+          "common": [
+            409
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 99,
+      "episode_title": "Seven Years Later! Starting Today, Gohan Is a High School Student",
+      "episode_type": "canon",
+      "sentence": "421-423, 424 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "424 (p.1-2)",
+      "writer": "manual",
+      "start": 421,
+      "end": 423,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "424 (p.1-2)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 424 is ep 100's; END stays 423. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 97,
+          "episode_type": "mixed",
+          "sentence": "417-418",
+          "start": 417,
+          "end": 418
+        },
+        {
+          "episode": 98,
+          "episode_type": "mixed",
+          "sentence": "419-420",
+          "start": 419,
+          "end": 420
+        }
+      ],
+      "after": [
+        {
+          "episode": 100,
+          "episode_type": "mixed",
+          "sentence": "424 (p.3-8)",
+          "start": 424,
+          "end": 424
+        },
+        {
+          "episode": 102,
+          "episode_type": "mixed",
+          "sentence": "426 (p.1-8)",
+          "start": 426,
+          "end": 426
+        }
+      ],
+      "partners": [
+        {
+          "episode": 100,
+          "episode_type": "mixed",
+          "sentence": "424 (p.3-8)",
+          "start": 424,
+          "end": 424,
+          "common": [
+            424
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 100,
+      "episode_title": "A New Hero, Great Saiyaman, Is Born!",
+      "episode_type": "mixed",
+      "sentence": "424 (p.3-8)",
+      "wait": "worded_entry",
+      "why": "424 (p.3-8)",
+      "writer": "manual",
+      "start": 424,
+      "end": 424,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "424-426",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): International cut only: DBZ 201B-205A footage re-inserted (Great Saiyaman bus rescue alt-form of 424 p.3-8, the filler date/Videl-kidnap/Chobi episodes 202-204, then 426 p.1-8). Ch 425 (Videl unmasks Gohan) has no direct counterpart - covered loosely by the DBZ 204 filler footage in ep 102"
+        }
+      ],
+      "before": [
+        {
+          "episode": 98,
+          "episode_type": "mixed",
+          "sentence": "419-420",
+          "start": 419,
+          "end": 420
+        },
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "421-423, 424 (p.1-2)",
+          "start": 421,
+          "end": 423
+        }
+      ],
+      "after": [
+        {
+          "episode": 102,
+          "episode_type": "mixed",
+          "sentence": "426 (p.1-8)",
+          "start": 426,
+          "end": 426
+        },
+        {
+          "episode": 103,
+          "episode_type": "mixed",
+          "sentence": "426 (p.8-end), 427",
+          "start": 427,
+          "end": 427
+        }
+      ],
+      "partners": [
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "421-423, 424 (p.1-2)",
+          "start": 421,
+          "end": 423,
+          "common": [
+            424
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 102,
+      "episode_title": "A Monster is Taken Away! The Culprit is Great Saiyaman?",
+      "episode_type": "mixed",
+      "sentence": "426 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "426 (p.1-8)",
+      "writer": "manual",
+      "start": 426,
+      "end": 426,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "424-426",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): International cut only: DBZ 201B-205A footage re-inserted (Great Saiyaman bus rescue alt-form of 424 p.3-8, the filler date/Videl-kidnap/Chobi episodes 202-204, then 426 p.1-8). Ch 425 (Videl unmasks Gohan) has no direct counterpart - covered loosely by the DBZ 204 filler footage in ep 102"
+        }
+      ],
+      "before": [
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "421-423, 424 (p.1-2)",
+          "start": 421,
+          "end": 423
+        },
+        {
+          "episode": 100,
+          "episode_type": "mixed",
+          "sentence": "424 (p.3-8)",
+          "start": 424,
+          "end": 424
+        }
+      ],
+      "after": [
+        {
+          "episode": 103,
+          "episode_type": "mixed",
+          "sentence": "426 (p.8-end), 427",
+          "start": 427,
+          "end": 427
+        },
+        {
+          "episode": 104,
+          "episode_type": "mixed",
+          "sentence": "428, 429 (p.1-9)",
+          "start": 428,
+          "end": 429
+        }
+      ],
+      "partners": [
+        {
+          "episode": 103,
+          "episode_type": "mixed",
+          "sentence": "426 (p.8-end), 427",
+          "start": 427,
+          "end": 427,
+          "common": [
+            426
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 103,
+      "episode_title": "Entering the World Martial Arts Tournament! Goten Shows Off His Explosive Power During Training!",
+      "episode_type": "mixed",
+      "sentence": "426 (p.8-end), 427",
+      "wait": "worded_entry",
+      "why": "426 (p.8-end)",
+      "writer": "manual",
+      "start": 427,
+      "end": 427,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "426-427, 431-432, 434-437, 440-441, 443-445",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): International-only episodes (never broadcast in Japan) built from DBZ footage cut from the Japanese Kai edit; they carry manga material that the Japanese eps 100-106 had condensed, so the neighbouring \"JP-counterpart\" episodes (100, 104, 105, 107, 109, 110, 112) cover less than their Japanese namesakes"
+        }
+      ],
+      "before": [
+        {
+          "episode": 100,
+          "episode_type": "mixed",
+          "sentence": "424 (p.3-8)",
+          "start": 424,
+          "end": 424
+        },
+        {
+          "episode": 102,
+          "episode_type": "mixed",
+          "sentence": "426 (p.1-8)",
+          "start": 426,
+          "end": 426
+        }
+      ],
+      "after": [
+        {
+          "episode": 104,
+          "episode_type": "mixed",
+          "sentence": "428, 429 (p.1-9)",
+          "start": 428,
+          "end": 429
+        },
+        {
+          "episode": 105,
+          "episode_type": "mixed",
+          "sentence": "429 (p.9-end), 430, 431 (first half, approx.)",
+          "start": 430,
+          "end": 431
+        }
+      ],
+      "partners": [
+        {
+          "episode": 102,
+          "episode_type": "mixed",
+          "sentence": "426 (p.1-8)",
+          "start": 426,
+          "end": 426,
+          "common": [
+            426
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 104,
+      "episode_title": "Gohan the Teacher! Videl's Flying Technique Tutorial",
+      "episode_type": "mixed",
+      "sentence": "428, 429 (p.1-9)",
+      "wait": "worded_entry",
+      "why": "429 (p.1-9)",
+      "writer": "manual",
+      "start": 428,
+      "end": 429,
+      "notes": [],
+      "before": [
+        {
+          "episode": 102,
+          "episode_type": "mixed",
+          "sentence": "426 (p.1-8)",
+          "start": 426,
+          "end": 426
+        },
+        {
+          "episode": 103,
+          "episode_type": "mixed",
+          "sentence": "426 (p.8-end), 427",
+          "start": 427,
+          "end": 427
+        }
+      ],
+      "after": [
+        {
+          "episode": 105,
+          "episode_type": "mixed",
+          "sentence": "429 (p.9-end), 430, 431 (first half, approx.)",
+          "start": 430,
+          "end": 431
+        },
+        {
+          "episode": 106,
+          "episode_type": "mixed",
+          "sentence": "431 (second half, approx.), 432",
+          "start": 431,
+          "end": 432
+        }
+      ],
+      "partners": [
+        {
+          "episode": 105,
+          "episode_type": "mixed",
+          "sentence": "429 (p.9-end), 430, 431 (first half, approx.)",
+          "start": 430,
+          "end": 431,
+          "common": [
+            429
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 105,
+      "episode_title": "The Dragon Team Fully Assembled! Goku Has Come Back!",
+      "episode_type": "mixed",
+      "sentence": "429 (p.9-end), 430, 431 (first half, approx.)",
+      "wait": "worded_entry",
+      "why": "429 (p.9-end)",
+      "writer": "manual",
+      "start": 430,
+      "end": 431,
+      "notes": [],
+      "before": [
+        {
+          "episode": 103,
+          "episode_type": "mixed",
+          "sentence": "426 (p.8-end), 427",
+          "start": 427,
+          "end": 427
+        },
+        {
+          "episode": 104,
+          "episode_type": "mixed",
+          "sentence": "428, 429 (p.1-9)",
+          "start": 428,
+          "end": 429
+        }
+      ],
+      "after": [
+        {
+          "episode": 106,
+          "episode_type": "mixed",
+          "sentence": "431 (second half, approx.), 432",
+          "start": 431,
+          "end": 432
+        },
+        {
+          "episode": 107,
+          "episode_type": "mixed",
+          "sentence": "433",
+          "start": 433,
+          "end": 433
+        }
+      ],
+      "partners": [
+        {
+          "episode": 104,
+          "episode_type": "mixed",
+          "sentence": "428, 429 (p.1-9)",
+          "start": 428,
+          "end": 429,
+          "common": [
+            429
+          ]
+        },
+        {
+          "episode": 106,
+          "episode_type": "mixed",
+          "sentence": "431 (second half, approx.), 432",
+          "start": 431,
+          "end": 432,
+          "common": [
+            431
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 106,
+      "episode_title": "Who Is the World's Greatest? The Tournament Preliminaries Begin!",
+      "episode_type": "mixed",
+      "sentence": "431 (second half, approx.), 432",
+      "wait": "worded_entry",
+      "why": "431 (second half, approx.)",
+      "writer": "manual",
+      "start": 431,
+      "end": 432,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "426-427, 431-432, 434-437, 440-441, 443-445",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): International-only episodes (never broadcast in Japan) built from DBZ footage cut from the Japanese Kai edit; they carry manga material that the Japanese eps 100-106 had condensed, so the neighbouring \"JP-counterpart\" episodes (100, 104, 105, 107, 109, 110, 112) cover less than their Japanese namesakes"
+        }
+      ],
+      "before": [
+        {
+          "episode": 104,
+          "episode_type": "mixed",
+          "sentence": "428, 429 (p.1-9)",
+          "start": 428,
+          "end": 429
+        },
+        {
+          "episode": 105,
+          "episode_type": "mixed",
+          "sentence": "429 (p.9-end), 430, 431 (first half, approx.)",
+          "start": 430,
+          "end": 431
+        }
+      ],
+      "after": [
+        {
+          "episode": 107,
+          "episode_type": "mixed",
+          "sentence": "433",
+          "start": 433,
+          "end": 433
+        },
+        {
+          "episode": 108,
+          "episode_type": "canon",
+          "sentence": "434-436, 437 (p.1-2,7-end)",
+          "start": 434,
+          "end": 437
+        }
+      ],
+      "partners": [
+        {
+          "episode": 105,
+          "episode_type": "mixed",
+          "sentence": "429 (p.9-end), 430, 431 (first half, approx.)",
+          "start": 430,
+          "end": 431,
+          "common": [
+            431
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 108,
+      "episode_title": "The Junior Champ Is Finally Decided! Who Will Fight Against Mr. Satan?",
+      "episode_type": "canon",
+      "sentence": "434-436, 437 (p.1-2,7-end)",
+      "wait": "worded_entry",
+      "why": "437 (p.1-2,7-end)",
+      "writer": "manual",
+      "start": 434,
+      "end": 437,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "426-427, 431-432, 434-437, 440-441, 443-445",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): International-only episodes (never broadcast in Japan) built from DBZ footage cut from the Japanese Kai edit; they carry manga material that the Japanese eps 100-106 had condensed, so the neighbouring \"JP-counterpart\" episodes (100, 104, 105, 107, 109, 110, 112) cover less than their Japanese namesakes"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "437",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 437 p.3-6 (Trunks & Goten mug Mighty Mask) is held back from ep 108 and inserted in ep 109 after 438 p.1-2 (DBZ 214 structure)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 106,
+          "episode_type": "mixed",
+          "sentence": "431 (second half, approx.), 432",
+          "start": 431,
+          "end": 432
+        },
+        {
+          "episode": 107,
+          "episode_type": "mixed",
+          "sentence": "433",
+          "start": 433,
+          "end": 433
+        }
+      ],
+      "after": [
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "438 (p.1-2), 437 (p.3-6), 438 (p.2-end)",
+          "start": 438,
+          "end": 438
+        },
+        {
+          "episode": 110,
+          "episode_type": "mixed",
+          "sentence": "439",
+          "start": 439,
+          "end": 439
+        }
+      ],
+      "partners": [
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "438 (p.1-2), 437 (p.3-6), 438 (p.2-end)",
+          "start": 438,
+          "end": 438,
+          "common": [
+            437
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 109,
+      "episode_title": "Restless Foreboding; A Mysterious Warrior Appears!",
+      "episode_type": "canon",
+      "sentence": "438 (p.1-2), 437 (p.3-6), 438 (p.2-end)",
+      "wait": "worded_entry",
+      "why": "438 (p.1-2)",
+      "writer": "manual",
+      "start": 438,
+      "end": 438,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "437",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 437 p.3-6 (Trunks & Goten mug Mighty Mask) is held back from ep 108 and inserted in ep 109 after 438 p.1-2 (DBZ 214 structure)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 107,
+          "episode_type": "mixed",
+          "sentence": "433",
+          "start": 433,
+          "end": 433
+        },
+        {
+          "episode": 108,
+          "episode_type": "canon",
+          "sentence": "434-436, 437 (p.1-2,7-end)",
+          "start": 434,
+          "end": 437
+        }
+      ],
+      "after": [
+        {
+          "episode": 110,
+          "episode_type": "mixed",
+          "sentence": "439",
+          "start": 439,
+          "end": 439
+        },
+        {
+          "episode": 111,
+          "episode_type": "mixed",
+          "sentence": "440, 441 (p.1-8)",
+          "start": 440,
+          "end": 441
+        }
+      ],
+      "partners": [
+        {
+          "episode": 108,
+          "episode_type": "canon",
+          "sentence": "434-436, 437 (p.1-2,7-end)",
+          "start": 434,
+          "end": 437,
+          "common": [
+            437
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 111,
+      "episode_title": "An Eerie Entity; Who Exactly Is Spopovich?",
+      "episode_type": "mixed",
+      "sentence": "440, 441 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "441 (p.1-8)",
+      "writer": "manual",
+      "start": 440,
+      "end": 441,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "426-427, 431-432, 434-437, 440-441, 443-445",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): International-only episodes (never broadcast in Japan) built from DBZ footage cut from the Japanese Kai edit; they carry manga material that the Japanese eps 100-106 had condensed, so the neighbouring \"JP-counterpart\" episodes (100, 104, 105, 107, 109, 110, 112) cover less than their Japanese namesakes"
+        }
+      ],
+      "before": [
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "438 (p.1-2), 437 (p.3-6), 438 (p.2-end)",
+          "start": 438,
+          "end": 438
+        },
+        {
+          "episode": 110,
+          "episode_type": "mixed",
+          "sentence": "439",
+          "start": 439,
+          "end": 439
+        }
+      ],
+      "after": [
+        {
+          "episode": 112,
+          "episode_type": "mixed",
+          "sentence": "441 (p.9-end), 442",
+          "start": 442,
+          "end": 442
+        },
+        {
+          "episode": 113,
+          "episode_type": "mixed",
+          "sentence": "443-444, 445 (p.1-2)",
+          "start": 443,
+          "end": 444
+        }
+      ],
+      "partners": [
+        {
+          "episode": 112,
+          "episode_type": "mixed",
+          "sentence": "441 (p.9-end), 442",
+          "start": 442,
+          "end": 442,
+          "common": [
+            441
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 112,
+      "episode_title": "Videl Battered! Gohan's Fury Reaches Its Limit!",
+      "episode_type": "mixed",
+      "sentence": "441 (p.9-end), 442",
+      "wait": "worded_entry",
+      "why": "441 (p.9-end)",
+      "writer": "manual",
+      "start": 442,
+      "end": 442,
+      "notes": [],
+      "before": [
+        {
+          "episode": 110,
+          "episode_type": "mixed",
+          "sentence": "439",
+          "start": 439,
+          "end": 439
+        },
+        {
+          "episode": 111,
+          "episode_type": "mixed",
+          "sentence": "440, 441 (p.1-8)",
+          "start": 440,
+          "end": 441
+        }
+      ],
+      "after": [
+        {
+          "episode": 113,
+          "episode_type": "mixed",
+          "sentence": "443-444, 445 (p.1-2)",
+          "start": 443,
+          "end": 444
+        },
+        {
+          "episode": 114,
+          "episode_type": "mixed",
+          "sentence": "445 (p.3-end), 446",
+          "start": 445,
+          "end": 446
+        }
+      ],
+      "partners": [
+        {
+          "episode": 111,
+          "episode_type": "mixed",
+          "sentence": "440, 441 (p.1-8)",
+          "start": 440,
+          "end": 441,
+          "common": [
+            441
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 113,
+      "episode_title": "A Creeping Conspiracy! The Target is Gohan",
+      "episode_type": "mixed",
+      "sentence": "443-444, 445 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "445 (p.1-2)",
+      "writer": "manual",
+      "start": 443,
+      "end": 444,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "426-427, 431-432, 434-437, 440-441, 443-445",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): International-only episodes (never broadcast in Japan) built from DBZ footage cut from the Japanese Kai edit; they carry manga material that the Japanese eps 100-106 had condensed, so the neighbouring \"JP-counterpart\" episodes (100, 104, 105, 107, 109, 110, 112) cover less than their Japanese namesakes"
+        },
+        {
+          "kind": "partial",
+          "chapters": "445 (p.1-2)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 445 is ep 114's; END stays 444. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 111,
+          "episode_type": "mixed",
+          "sentence": "440, 441 (p.1-8)",
+          "start": 440,
+          "end": 441
+        },
+        {
+          "episode": 112,
+          "episode_type": "mixed",
+          "sentence": "441 (p.9-end), 442",
+          "start": 442,
+          "end": 442
+        }
+      ],
+      "after": [
+        {
+          "episode": 114,
+          "episode_type": "mixed",
+          "sentence": "445 (p.3-end), 446",
+          "start": 445,
+          "end": 446
+        },
+        {
+          "episode": 115,
+          "episode_type": "mixed",
+          "sentence": "447-448, 449 (p.1-6)",
+          "start": 447,
+          "end": 449
+        }
+      ],
+      "partners": [
+        {
+          "episode": 114,
+          "episode_type": "mixed",
+          "sentence": "445 (p.3-end), 446",
+          "start": 445,
+          "end": 446,
+          "common": [
+            445
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 114,
+      "episode_title": "Terrifying Secret of the Majin; The Mastermind Revealed!",
+      "episode_type": "mixed",
+      "sentence": "445 (p.3-end), 446",
+      "wait": "worded_entry",
+      "why": "445 (p.3-end)",
+      "writer": "manual",
+      "start": 445,
+      "end": 446,
+      "notes": [],
+      "before": [
+        {
+          "episode": 112,
+          "episode_type": "mixed",
+          "sentence": "441 (p.9-end), 442",
+          "start": 442,
+          "end": 442
+        },
+        {
+          "episode": 113,
+          "episode_type": "mixed",
+          "sentence": "443-444, 445 (p.1-2)",
+          "start": 443,
+          "end": 444
+        }
+      ],
+      "after": [
+        {
+          "episode": 115,
+          "episode_type": "mixed",
+          "sentence": "447-448, 449 (p.1-6)",
+          "start": 447,
+          "end": 449
+        },
+        {
+          "episode": 116,
+          "episode_type": "canon",
+          "sentence": "449 (p.6-end), 450, 451 (p.1-10)",
+          "start": 450,
+          "end": 451
+        }
+      ],
+      "partners": [
+        {
+          "episode": 113,
+          "episode_type": "mixed",
+          "sentence": "443-444, 445 (p.1-2)",
+          "start": 443,
+          "end": 444,
+          "common": [
+            445
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 115,
+      "episode_title": "The Nefarious Wizard Babidi And Demon King Dabura's Trap",
+      "episode_type": "mixed",
+      "sentence": "447-448, 449 (p.1-6)",
+      "wait": "worded_entry",
+      "why": "449 (p.1-6)",
+      "writer": "manual",
+      "start": 447,
+      "end": 449,
+      "notes": [],
+      "before": [
+        {
+          "episode": 113,
+          "episode_type": "mixed",
+          "sentence": "443-444, 445 (p.1-2)",
+          "start": 443,
+          "end": 444
+        },
+        {
+          "episode": 114,
+          "episode_type": "mixed",
+          "sentence": "445 (p.3-end), 446",
+          "start": 445,
+          "end": 446
+        }
+      ],
+      "after": [
+        {
+          "episode": 116,
+          "episode_type": "canon",
+          "sentence": "449 (p.6-end), 450, 451 (p.1-10)",
+          "start": 450,
+          "end": 451
+        },
+        {
+          "episode": 117,
+          "episode_type": "mixed",
+          "sentence": "451 (p.10-end), 452 (p.4-end), 453 (p.1-6)",
+          "start": 452,
+          "end": 453
+        }
+      ],
+      "partners": [
+        {
+          "episode": 116,
+          "episode_type": "canon",
+          "sentence": "449 (p.6-end), 450, 451 (p.1-10)",
+          "start": 450,
+          "end": 451,
+          "common": [
+            449
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

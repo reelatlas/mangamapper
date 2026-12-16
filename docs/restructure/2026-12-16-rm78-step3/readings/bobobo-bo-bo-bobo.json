@@ -1,0 +1,39 @@
+{
+ "series_id": "bobobo-bo-bo-bobo",
+ "lists": [
+  {
+   "episode": 3,
+   "sentence": "2-3 (played in reverse inside the episode: ch 3 first, then ch 2)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 3,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "2-3 (played in reverse inside the episode: ch 3 first, then ch 2)"
+    },
+    {
+     "chapter": 2,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "2-3 (played in reverse inside the episode: ch 3 first, then ch 2)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Rows in played order: ch 3 first, then ch 2, per the sentence. Ep 2 has 4-5 before it (ch 2-3 block played after 4-5), per the note."
+  }
+ ]
+}

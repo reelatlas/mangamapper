@@ -1,0 +1,109 @@
+{
+  "series_id": "detective-school-q",
+  "lists": [
+    {
+      "episode": 16,
+      "sentence": "14-16 (+ grafted material from 38-39)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 14,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "14-16"
+        },
+        {
+          "chapter": 15,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "14-16"
+        },
+        {
+          "chapter": 16,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "14-16"
+        },
+        {
+          "chapter": 38,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "grafted material",
+          "read_from": "+ grafted material from 38-39"
+        },
+        {
+          "chapter": 39,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "grafted material",
+          "read_from": "+ grafted material from 38-39"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Ep 22 also lists 38-39 (one duel case restaged in the present); overlap changes nothing here."
+    },
+    {
+      "episode": 22,
+      "sentence": "38-39 (one of the five Q-vs-A duel cases, restaged in the present)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 38,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "38-39"
+        },
+        {
+          "chapter": 39,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "38-39"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Bare span read whole; the parenthesis says one duel case is restaged. Ep 16 also grafts material from 38-39; overlap changes nothing here."
+    }
+  ]
+}

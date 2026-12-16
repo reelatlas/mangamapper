@@ -1,0 +1,3169 @@
+{
+  "series_id": "dragon-quest-the-adventure-of-dai",
+  "title": "Dragon Quest: The Adventure of Dai",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "Dai, the Tiny Hero",
+      "episode_type": "canon",
+      "sentence": "1-3 (3: first ~6 pages); cold open grafts: 183 (partial), 99 (partial), 6 (1 panel)",
+      "wait": "worded_entry",
+      "why": "1-3 (3: first ~6 pages)",
+      "writer": "manual",
+      "start": 1,
+      "end": 3,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "99, 183 (partials); 6 (1 panel)",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): cold-open/prologue material pulled forward from much later chapters per fandom ep-1 page; mainline coverage is ch 1-3, END not inflated"
+        }
+      ],
+      "before": [],
+      "after": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "3 (bulk), 4, 5, 6 (partial)",
+          "start": 3,
+          "end": 6
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "6 (completion), 7, 8 (partial)",
+          "start": 6,
+          "end": 8
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "3 (bulk), 4, 5, 6 (partial)",
+          "start": 3,
+          "end": 6,
+          "common": [
+            3,
+            6
+          ]
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "6 (completion), 7, 8 (partial)",
+          "start": 6,
+          "end": 8,
+          "common": [
+            6
+          ]
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "98, 99, 100, 101 (opening)",
+          "start": 98,
+          "end": 101,
+          "common": [
+            99
+          ]
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "181 (completion), 182, 183, 184 (partial); cold-open graft: 188 (partial)",
+          "start": 181,
+          "end": 183,
+          "common": [
+            183
+          ]
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "184 (completion), 185, 186, 187 (partial); grafts: 189 (partial), 193 (1 panel)",
+          "start": 184,
+          "end": 187,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "204 (bulk), 205, 206, 207, 208, 209 (1 panel)",
+          "start": 204,
+          "end": 208,
+          "common": [
+            1
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 2,
+      "episode_title": "Dai and Princess Leona",
+      "episode_type": "canon",
+      "sentence": "3 (bulk), 4, 5, 6 (partial)",
+      "wait": "worded_entry",
+      "why": "3 (bulk)",
+      "writer": "manual",
+      "start": 3,
+      "end": 6,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-3 (3: first ~6 pages); cold open grafts: 183 (partial), 99 (partial), 6 (1 panel)",
+          "start": 1,
+          "end": 3
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "6 (completion), 7, 8 (partial)",
+          "start": 6,
+          "end": 8
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "8 (tail), 9-12 (12: partial)",
+          "start": 9,
+          "end": 12
+        }
+      ],
+      "partners": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-3 (3: first ~6 pages); cold open grafts: 183 (partial), 99 (partial), 6 (1 panel)",
+          "start": 1,
+          "end": 3,
+          "common": [
+            3,
+            6
+          ]
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "6 (completion), 7, 8 (partial)",
+          "start": 6,
+          "end": 8,
+          "common": [
+            6
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 3,
+      "episode_title": "The Hero's Tutor",
+      "episode_type": "canon",
+      "sentence": "6 (completion), 7, 8 (partial)",
+      "wait": "worded_entry",
+      "why": "6 (completion)",
+      "writer": "manual",
+      "start": 6,
+      "end": 8,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-3 (3: first ~6 pages); cold open grafts: 183 (partial), 99 (partial), 6 (1 panel)",
+          "start": 1,
+          "end": 3
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "3 (bulk), 4, 5, 6 (partial)",
+          "start": 3,
+          "end": 6
+        }
+      ],
+      "after": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "8 (tail), 9-12 (12: partial)",
+          "start": 9,
+          "end": 12
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "12 (bulk), 13, 14, 15 (partial)",
+          "start": 12,
+          "end": 15
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "3 (bulk), 4, 5, 6 (partial)",
+          "start": 3,
+          "end": 6,
+          "common": [
+            6
+          ]
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "8 (tail), 9-12 (12: partial)",
+          "start": 9,
+          "end": 12,
+          "common": [
+            8
+          ]
+        },
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-3 (3: first ~6 pages); cold open grafts: 183 (partial), 99 (partial), 6 (1 panel)",
+          "start": 1,
+          "end": 3,
+          "common": [
+            6
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 4,
+      "episode_title": "The Dark Lord Hadlar's Return",
+      "episode_type": "canon",
+      "sentence": "8 (tail), 9-12 (12: partial)",
+      "wait": "worded_entry",
+      "why": "8 (tail)",
+      "writer": "manual",
+      "start": 9,
+      "end": 12,
+      "notes": [],
+      "before": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "3 (bulk), 4, 5, 6 (partial)",
+          "start": 3,
+          "end": 6
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "6 (completion), 7, 8 (partial)",
+          "start": 6,
+          "end": 8
+        }
+      ],
+      "after": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "12 (bulk), 13, 14, 15 (partial)",
+          "start": 12,
+          "end": 15
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "15 (tail), 16-20 (20: partial)",
+          "start": 16,
+          "end": 20
+        }
+      ],
+      "partners": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "6 (completion), 7, 8 (partial)",
+          "start": 6,
+          "end": 8,
+          "common": [
+            8
+          ]
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "12 (bulk), 13, 14, 15 (partial)",
+          "start": 12,
+          "end": 15,
+          "common": [
+            12
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 5,
+      "episode_title": "The Insignia of Avan",
+      "episode_type": "canon",
+      "sentence": "12 (bulk), 13, 14, 15 (partial)",
+      "wait": "worded_entry",
+      "why": "12 (bulk)",
+      "writer": "manual",
+      "start": 12,
+      "end": 15,
+      "notes": [],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "6 (completion), 7, 8 (partial)",
+          "start": 6,
+          "end": 8
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "8 (tail), 9-12 (12: partial)",
+          "start": 9,
+          "end": 12
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "15 (tail), 16-20 (20: partial)",
+          "start": 16,
+          "end": 20
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "17 (partial, rearranged), 20 (bulk), 21, 22",
+          "start": 20,
+          "end": 22
+        }
+      ],
+      "partners": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "8 (tail), 9-12 (12: partial)",
+          "start": 9,
+          "end": 12,
+          "common": [
+            12
+          ]
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "15 (tail), 16-20 (20: partial)",
+          "start": 16,
+          "end": 20,
+          "common": [
+            15
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 6,
+      "episode_title": "Crocodine, The Beast King",
+      "episode_type": "canon",
+      "sentence": "15 (tail), 16-20 (20: partial)",
+      "wait": "worded_entry",
+      "why": "15 (tail)",
+      "writer": "manual",
+      "start": 16,
+      "end": 20,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "17",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): part of ch 17 (Crocodine/Maam material) re-used in ep 7; fandom lists '17 (partial)' on both episodes and the ch-17 page credits eps 6 and 7"
+        }
+      ],
+      "before": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "8 (tail), 9-12 (12: partial)",
+          "start": 9,
+          "end": 12
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "12 (bulk), 13, 14, 15 (partial)",
+          "start": 12,
+          "end": 15
+        }
+      ],
+      "after": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "17 (partial, rearranged), 20 (bulk), 21, 22",
+          "start": 20,
+          "end": 22
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "23-26",
+          "start": 23,
+          "end": 26
+        }
+      ],
+      "partners": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "12 (bulk), 13, 14, 15 (partial)",
+          "start": 12,
+          "end": 15,
+          "common": [
+            15
+          ]
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "17 (partial, rearranged), 20 (bulk), 21, 22",
+          "start": 20,
+          "end": 22,
+          "common": [
+            17,
+            20
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 7,
+      "episode_title": "Maam's Turmoil",
+      "episode_type": "canon",
+      "sentence": "17 (partial, rearranged), 20 (bulk), 21, 22",
+      "wait": "worded_entry",
+      "why": "17 (partial, rearranged)",
+      "writer": "manual",
+      "start": 20,
+      "end": 22,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "17",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): part of ch 17 (Crocodine/Maam material) re-used in ep 7; fandom lists '17 (partial)' on both episodes and the ch-17 page credits eps 6 and 7"
+        }
+      ],
+      "before": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "12 (bulk), 13, 14, 15 (partial)",
+          "start": 12,
+          "end": 15
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "15 (tail), 16-20 (20: partial)",
+          "start": 16,
+          "end": 20
+        }
+      ],
+      "after": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "23-26",
+          "start": 23,
+          "end": 26
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "27-31 (31: bulk)",
+          "start": 27,
+          "end": 31
+        }
+      ],
+      "partners": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "15 (tail), 16-20 (20: partial)",
+          "start": 16,
+          "end": 20,
+          "common": [
+            17,
+            20
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 9,
+      "episode_title": "A Single Shard of Courage",
+      "episode_type": "canon",
+      "sentence": "27-31 (31: bulk)",
+      "wait": "worded_entry",
+      "why": "27-31 (31: bulk)",
+      "writer": "manual",
+      "start": 27,
+      "end": 31,
+      "notes": [],
+      "before": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "17 (partial, rearranged), 20 (bulk), 21, 22",
+          "start": 20,
+          "end": 22
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "23-26",
+          "start": 23,
+          "end": 26
+        }
+      ],
+      "after": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "31 (tail), 32-35 (35: partial)",
+          "start": 32,
+          "end": 35
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "35 (tail), 36-39",
+          "start": 36,
+          "end": 39
+        }
+      ],
+      "partners": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "31 (tail), 32-35 (35: partial)",
+          "start": 32,
+          "end": 35,
+          "common": [
+            31
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 10,
+      "episode_title": "Onto Papnica Kingdom",
+      "episode_type": "canon",
+      "sentence": "31 (tail), 32-35 (35: partial)",
+      "wait": "worded_entry",
+      "why": "31 (tail)",
+      "writer": "manual",
+      "start": 32,
+      "end": 35,
+      "notes": [],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "23-26",
+          "start": 23,
+          "end": 26
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "27-31 (31: bulk)",
+          "start": 27,
+          "end": 31
+        }
+      ],
+      "after": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "35 (tail), 36-39",
+          "start": 36,
+          "end": 39
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "40-44 (44: opening only)",
+          "start": 40,
+          "end": 44
+        }
+      ],
+      "partners": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "27-31 (31: bulk)",
+          "start": 27,
+          "end": 31,
+          "common": [
+            31
+          ]
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "35 (tail), 36-39",
+          "start": 36,
+          "end": 39,
+          "common": [
+            35
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 11,
+      "episode_title": "Hyunckel, the Dark Swordsman",
+      "episode_type": "canon",
+      "sentence": "35 (tail), 36-39",
+      "wait": "worded_entry",
+      "why": "35 (tail)",
+      "writer": "manual",
+      "start": 36,
+      "end": 39,
+      "notes": [],
+      "before": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "27-31 (31: bulk)",
+          "start": 27,
+          "end": 31
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "31 (tail), 32-35 (35: partial)",
+          "start": 32,
+          "end": 35
+        }
+      ],
+      "after": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "40-44 (44: opening only)",
+          "start": 40,
+          "end": 44
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "44 (bulk), 45, 46, 47",
+          "start": 44,
+          "end": 47
+        }
+      ],
+      "partners": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "31 (tail), 32-35 (35: partial)",
+          "start": 32,
+          "end": 35,
+          "common": [
+            35
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 12,
+      "episode_title": "The Collaborative Zapple",
+      "episode_type": "canon",
+      "sentence": "40-44 (44: opening only)",
+      "wait": "worded_entry",
+      "why": "40-44 (44: opening only)",
+      "writer": "manual",
+      "start": 40,
+      "end": 44,
+      "notes": [],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "31 (tail), 32-35 (35: partial)",
+          "start": 32,
+          "end": 35
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "35 (tail), 36-39",
+          "start": 36,
+          "end": 39
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "44 (bulk), 45, 46, 47",
+          "start": 44,
+          "end": 47
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "48-50",
+          "start": 48,
+          "end": 50
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "44 (bulk), 45, 46, 47",
+          "start": 44,
+          "end": 47,
+          "common": [
+            44
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 13,
+      "episode_title": "The Deciding Moment",
+      "episode_type": "canon",
+      "sentence": "44 (bulk), 45, 46, 47",
+      "wait": "worded_entry",
+      "why": "44 (bulk)",
+      "writer": "manual",
+      "start": 44,
+      "end": 47,
+      "notes": [],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "35 (tail), 36-39",
+          "start": 36,
+          "end": 39
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "40-44 (44: opening only)",
+          "start": 40,
+          "end": 44
+        }
+      ],
+      "after": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "48-50",
+          "start": 48,
+          "end": 50
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "51-54 (54: partial)",
+          "start": 51,
+          "end": 54
+        }
+      ],
+      "partners": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "40-44 (44: opening only)",
+          "start": 40,
+          "end": 44,
+          "common": [
+            44
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 15,
+      "episode_title": "The Terrifying Curse Field",
+      "episode_type": "canon",
+      "sentence": "51-54 (54: partial)",
+      "wait": "worded_entry",
+      "why": "51-54 (54: partial)",
+      "writer": "manual",
+      "start": 51,
+      "end": 54,
+      "notes": [],
+      "before": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "44 (bulk), 45, 46, 47",
+          "start": 44,
+          "end": 47
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "48-50",
+          "start": 48,
+          "end": 50
+        }
+      ],
+      "after": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "54 (bulk), 55, 56, 57 (partial)",
+          "start": 54,
+          "end": 57
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "57 (bulk), 58, 59, 60 (the relocated Crocodine-sends-Dai beat — a scrap; ep 18 owns ch 60)",
+          "start": 57,
+          "end": 59
+        }
+      ],
+      "partners": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "54 (bulk), 55, 56, 57 (partial)",
+          "start": 54,
+          "end": 57,
+          "common": [
+            54
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "The Grand Sorcerer Matoriv",
+      "episode_type": "canon",
+      "sentence": "54 (bulk), 55, 56, 57 (partial)",
+      "wait": "worded_entry",
+      "why": "54 (bulk)",
+      "writer": "manual",
+      "start": 54,
+      "end": 57,
+      "notes": [],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "48-50",
+          "start": 48,
+          "end": 50
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "51-54 (54: partial)",
+          "start": 51,
+          "end": 54
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "57 (bulk), 58, 59, 60 (the relocated Crocodine-sends-Dai beat — a scrap; ep 18 owns ch 60)",
+          "start": 57,
+          "end": 59
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "60 (completion/bulk), 61, 62, 63",
+          "start": 60,
+          "end": 63
+        }
+      ],
+      "partners": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "51-54 (54: partial)",
+          "start": 51,
+          "end": 54,
+          "common": [
+            54
+          ]
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "57 (bulk), 58, 59, 60 (the relocated Crocodine-sends-Dai beat — a scrap; ep 18 owns ch 60)",
+          "start": 57,
+          "end": 59,
+          "common": [
+            57
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "The Death-Defying Savior",
+      "episode_type": "canon",
+      "sentence": "57 (bulk), 58, 59, 60 (the relocated Crocodine-sends-Dai beat — a scrap; ep 18 owns ch 60)",
+      "wait": "worded_entry",
+      "why": "57 (bulk)",
+      "writer": "manual",
+      "start": 57,
+      "end": 59,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "60",
+          "note": "The a-c verifier: ep 17's ch-60 share is the relocated Crocodine-sends-Dai beat (the fandom ep-17 差分 verbatim) — a relocation, not first-time coverage; END 59 (A47). [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "51-54 (54: partial)",
+          "start": 51,
+          "end": 54
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "54 (bulk), 55, 56, 57 (partial)",
+          "start": 54,
+          "end": 57
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "60 (completion/bulk), 61, 62, 63",
+          "start": 60,
+          "end": 63
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "64, 65, 66, 67, 68",
+          "start": 64,
+          "end": 68
+        }
+      ],
+      "partners": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "54 (bulk), 55, 56, 57 (partial)",
+          "start": 54,
+          "end": 57,
+          "common": [
+            57
+          ]
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "60 (completion/bulk), 61, 62, 63",
+          "start": 60,
+          "end": 63,
+          "common": [
+            60
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 18,
+      "episode_title": "Hyunckel Versus Hadlar",
+      "episode_type": "canon",
+      "sentence": "60 (completion/bulk), 61, 62, 63",
+      "wait": "worded_entry",
+      "why": "60 (completion/bulk)",
+      "writer": "manual",
+      "start": 60,
+      "end": 63,
+      "notes": [],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "54 (bulk), 55, 56, 57 (partial)",
+          "start": 54,
+          "end": 57
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "57 (bulk), 58, 59, 60 (the relocated Crocodine-sends-Dai beat — a scrap; ep 18 owns ch 60)",
+          "start": 57,
+          "end": 59
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "64, 65, 66, 67, 68",
+          "start": 64,
+          "end": 68
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "69, 70, 71, 72",
+          "start": 69,
+          "end": 72
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "57 (bulk), 58, 59, 60 (the relocated Crocodine-sends-Dai beat — a scrap; ep 18 owns ch 60)",
+          "start": 57,
+          "end": 59,
+          "common": [
+            60
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 23,
+      "episode_title": "The Dragon Knight",
+      "episode_type": "canon",
+      "sentence": "79, 80, 81, 82 (partial)",
+      "wait": "worded_entry",
+      "why": "82 (partial)",
+      "writer": "manual",
+      "start": 79,
+      "end": 82,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "82",
+          "note": "A47 tie: ch 82's pages in ep 23 are a scrap (the Hyunckel/Horkins Carl-survivor interlude + Baran's arrival lines); the chapter's story-carrying content opens ep 24, which STARTS on 82. END stays 81. [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "82",
+          "note": "The Hyunckel/Horkins Carl-survivor scene is played earlier in ep 23 than its position in ch 82 (fandom ep-23 'Manga differences': 'Hyunckel finding a Carl survivor is shown sooner'). [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "73, 74, 75",
+          "start": 73,
+          "end": 75
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "76, 77, 78",
+          "start": 76,
+          "end": 78
+        }
+      ],
+      "after": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "82, 83, 84, 85, 86 (first half)",
+          "start": 82,
+          "end": 86
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "86 (second half), 87, 88, 89, 90 (opening)",
+          "start": 86,
+          "end": 90
+        }
+      ],
+      "partners": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "82, 83, 84, 85, 86 (first half)",
+          "start": 82,
+          "end": 86,
+          "common": [
+            82
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "Dragon Master General Baran",
+      "episode_type": "canon",
+      "sentence": "82, 83, 84, 85, 86 (first half)",
+      "wait": "worded_entry",
+      "why": "86 (first half)",
+      "writer": "manual",
+      "start": 82,
+      "end": 86,
+      "notes": [],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "76, 77, 78",
+          "start": 76,
+          "end": 78
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "79, 80, 81, 82 (partial)",
+          "start": 79,
+          "end": 82
+        }
+      ],
+      "after": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "86 (second half), 87, 88, 89, 90 (opening)",
+          "start": 86,
+          "end": 90
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "90 (rest), 91, 92, 93, 94",
+          "start": 90,
+          "end": 94
+        }
+      ],
+      "partners": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "79, 80, 81, 82 (partial)",
+          "start": 79,
+          "end": 82,
+          "common": [
+            82
+          ]
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "86 (second half), 87, 88, 89, 90 (opening)",
+          "start": 86,
+          "end": 90,
+          "common": [
+            86
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 25,
+      "episode_title": "The Terrifying Draconic Aura",
+      "episode_type": "canon",
+      "sentence": "86 (second half), 87, 88, 89, 90 (opening)",
+      "wait": "worded_entry",
+      "why": "86 (second half)",
+      "writer": "manual",
+      "start": 86,
+      "end": 90,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "90 (opening)",
+          "note": "A47 tail: ep 25 plays only ch 90's opening summoning beat; ch 90 belongs to ep 26, whose START it is. [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "79, 80, 81, 82 (partial)",
+          "start": 79,
+          "end": 82
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "82, 83, 84, 85, 86 (first half)",
+          "start": 82,
+          "end": 86
+        }
+      ],
+      "after": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "90 (rest), 91, 92, 93, 94",
+          "start": 90,
+          "end": 94
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "95, 96, 97, 98 (opening fragment, rearranged)",
+          "start": 95,
+          "end": 97
+        }
+      ],
+      "partners": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "82, 83, 84, 85, 86 (first half)",
+          "start": 82,
+          "end": 86,
+          "common": [
+            86
+          ]
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "90 (rest), 91, 92, 93, 94",
+          "start": 90,
+          "end": 94,
+          "common": [
+            90
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 26,
+      "episode_title": "The Dragon Masters Approach",
+      "episode_type": "canon",
+      "sentence": "90 (rest), 91, 92, 93, 94",
+      "wait": "worded_entry",
+      "why": "90 (rest)",
+      "writer": "manual",
+      "start": 90,
+      "end": 94,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "91, 93, 94",
+          "note": "Cuts and softenings only (Galdandy's Bengarna rampage dropped, the gore of Ruud's death and Popp's beating toned down, added dialogue for the King of Teran). Faithfulness clause — canon stands. [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "82, 83, 84, 85, 86 (first half)",
+          "start": 82,
+          "end": 86
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "86 (second half), 87, 88, 89, 90 (opening)",
+          "start": 86,
+          "end": 90
+        }
+      ],
+      "after": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "95, 96, 97, 98 (opening fragment, rearranged)",
+          "start": 95,
+          "end": 97
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "98, 99, 100, 101 (opening)",
+          "start": 98,
+          "end": 101
+        }
+      ],
+      "partners": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "86 (second half), 87, 88, 89, 90 (opening)",
+          "start": 86,
+          "end": 90,
+          "common": [
+            90
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 27,
+      "episode_title": "Land Rider Larhart",
+      "episode_type": "canon",
+      "sentence": "95, 96, 97, 98 (opening fragment, rearranged)",
+      "wait": "worded_entry",
+      "why": "98 (opening fragment, rearranged)",
+      "writer": "manual",
+      "start": 95,
+      "end": 97,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "98 (opening)",
+          "note": "A47 tail: the ch-98 fragment does not advance ep 27's END; ep 28 starts on ch 98 and carries its bulk. [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "98 (opening)",
+          "note": "Ch 98's Teran-castle opening (Merle senses Baran; the father/son crest resonance) is moved FORWARD into ep 27 — the manga draws it after Hyunckel falls, the anime plays it right after Borahorn's defeat and again as the episode's closing beat (coco13; fandom ep-27 'Baran's arrival is put early on'). [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "86 (second half), 87, 88, 89, 90 (opening)",
+          "start": 86,
+          "end": 90
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "90 (rest), 91, 92, 93, 94",
+          "start": 90,
+          "end": 94
+        }
+      ],
+      "after": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "98, 99, 100, 101 (opening)",
+          "start": 98,
+          "end": 101
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "101, 102, 103, 104 (opening)",
+          "start": 101,
+          "end": 104
+        }
+      ],
+      "partners": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "98, 99, 100, 101 (opening)",
+          "start": 98,
+          "end": 101,
+          "common": [
+            98
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 28,
+      "episode_title": "Dai's Secret",
+      "episode_type": "canon",
+      "sentence": "98, 99, 100, 101 (opening)",
+      "wait": "worded_entry",
+      "why": "101 (opening)",
+      "writer": "manual",
+      "start": 98,
+      "end": 101,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "196 (pp 10, 12)",
+          "note": "Two pages of ch 196 'さらば我が子よ…!!' (vol 21, mainline-adapted in ep 54) are pulled forward into Larhart's account of Baran and Soala. Per the fandom ep-28 field only (page-level, single source); END is not inflated (A4). Ep 28's trivia also notes the ep-1 cold open is re-used inside the same flashback — re-shown footage, cited nowhere. [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "101 (opening)",
+          "note": "A47 tail: ep 28 plays only ch 101's first beat (Borahorn rising behind Hyunckel); ep 29 starts on ch 101. [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "90 (rest), 91, 92, 93, 94",
+          "start": 90,
+          "end": 94
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "95, 96, 97, 98 (opening fragment, rearranged)",
+          "start": 95,
+          "end": 97
+        }
+      ],
+      "after": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "101, 102, 103, 104 (opening)",
+          "start": 101,
+          "end": 104
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "104 (bulk), 105, 106, 107, 108 (partial)",
+          "start": 104,
+          "end": 108
+        }
+      ],
+      "partners": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "95, 96, 97, 98 (opening fragment, rearranged)",
+          "start": 95,
+          "end": 97,
+          "common": [
+            98
+          ]
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "101, 102, 103, 104 (opening)",
+          "start": 101,
+          "end": 104,
+          "common": [
+            101
+          ]
+        },
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-3 (3: first ~6 pages); cold open grafts: 183 (partial), 99 (partial), 6 (1 panel)",
+          "start": 1,
+          "end": 3,
+          "common": [
+            99
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 29,
+      "episode_title": "Baran's Rage",
+      "episode_type": "canon",
+      "sentence": "101, 102, 103, 104 (opening)",
+      "wait": "worded_entry",
+      "why": "104 (opening)",
+      "writer": "manual",
+      "start": 101,
+      "end": 104,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "101, 103",
+          "note": "Faithfulness clause (T28, Sean 2026-09-02): Larhart's childhood/first-meeting flashback is newly animated where the manga carried only narration text, and short Heyedra / Zaboera / Hadlar cutaways are added. Small studio beats inside adapted chapters — noted, never weighed toward mixed; the row stays canon. [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "104 (opening)",
+          "note": "A47 tail: ep 29 plays only ch 104's opening 竜魔人 transformation — 原作では一瞬 (coco13) — which the anime expands; ep 30 starts on ch 104. [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "95, 96, 97, 98 (opening fragment, rearranged)",
+          "start": 95,
+          "end": 97
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "98, 99, 100, 101 (opening)",
+          "start": 98,
+          "end": 101
+        }
+      ],
+      "after": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "104 (bulk), 105, 106, 107, 108 (partial)",
+          "start": 104,
+          "end": 108
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "108 (bulk), 109, 110, 111 (partial)",
+          "start": 108,
+          "end": 111
+        }
+      ],
+      "partners": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "98, 99, 100, 101 (opening)",
+          "start": 98,
+          "end": 101,
+          "common": [
+            101
+          ]
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "104 (bulk), 105, 106, 107, 108 (partial)",
+          "start": 104,
+          "end": 108,
+          "common": [
+            104
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 30,
+      "episode_title": "Popp's Resolve",
+      "episode_type": "canon",
+      "sentence": "104 (bulk), 105, 106, 107, 108 (partial)",
+      "wait": "worded_entry",
+      "why": "104 (bulk)",
+      "writer": "manual",
+      "start": 104,
+      "end": 108,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "104-124",
+          "note": "faithfulness clause (T28, 2026-09-02): every row is a faithful adaptation with only small studio beats and extensions listed on the fandom's per-episode 'Manga differences' sections (added Avan Megante flashback in ep 30; extended Dai/Baran aerial fight in ep 31; extended fistfight and added Dai/Popp flashbacks in ep 32; Maam's training with Brokeena shown in ep 34; extended Zamza fight in ep 35) — noted, never weighed toward mixed [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "98, 99, 100, 101 (opening)",
+          "start": 98,
+          "end": 101
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "101, 102, 103, 104 (opening)",
+          "start": 101,
+          "end": 104
+        }
+      ],
+      "after": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "108 (bulk), 109, 110, 111 (partial)",
+          "start": 108,
+          "end": 111
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "111 (partial), 112, 113, 114 (partial)",
+          "start": 111,
+          "end": 114
+        }
+      ],
+      "partners": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "101, 102, 103, 104 (opening)",
+          "start": 101,
+          "end": 104,
+          "common": [
+            104
+          ]
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "108 (bulk), 109, 110, 111 (partial)",
+          "start": 108,
+          "end": 111,
+          "common": [
+            108
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 31,
+      "episode_title": "A Father and Son Clash",
+      "episode_type": "canon",
+      "sentence": "108 (bulk), 109, 110, 111 (partial)",
+      "wait": "worded_entry",
+      "why": "108 (bulk)",
+      "writer": "manual",
+      "start": 108,
+      "end": 111,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "104-124",
+          "note": "faithfulness clause (T28, 2026-09-02): every row is a faithful adaptation with only small studio beats and extensions listed on the fandom's per-episode 'Manga differences' sections (added Avan Megante flashback in ep 30; extended Dai/Baran aerial fight in ep 31; extended fistfight and added Dai/Popp flashbacks in ep 32; Maam's training with Brokeena shown in ep 34; extended Zamza fight in ep 35) — noted, never weighed toward mixed [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "101, 102, 103, 104 (opening)",
+          "start": 101,
+          "end": 104
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "104 (bulk), 105, 106, 107, 108 (partial)",
+          "start": 104,
+          "end": 108
+        }
+      ],
+      "after": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "111 (partial), 112, 113, 114 (partial)",
+          "start": 111,
+          "end": 114
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "114 (partial), 115, 116, 117",
+          "start": 114,
+          "end": 117
+        }
+      ],
+      "partners": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "104 (bulk), 105, 106, 107, 108 (partial)",
+          "start": 104,
+          "end": 108,
+          "common": [
+            108
+          ]
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "111 (partial), 112, 113, 114 (partial)",
+          "start": 111,
+          "end": 114,
+          "common": [
+            111
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 32,
+      "episode_title": "Farewell to the Father",
+      "episode_type": "canon",
+      "sentence": "111 (partial), 112, 113, 114 (partial)",
+      "wait": "worded_entry",
+      "why": "111 (partial)",
+      "writer": "manual",
+      "start": 111,
+      "end": 114,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "104-124",
+          "note": "faithfulness clause (T28, 2026-09-02): every row is a faithful adaptation with only small studio beats and extensions listed on the fandom's per-episode 'Manga differences' sections (added Avan Megante flashback in ep 30; extended Dai/Baran aerial fight in ep 31; extended fistfight and added Dai/Popp flashbacks in ep 32; Maam's training with Brokeena shown in ep 34; extended Zamza fight in ep 35) — noted, never weighed toward mixed [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "104 (bulk), 105, 106, 107, 108 (partial)",
+          "start": 104,
+          "end": 108
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "108 (bulk), 109, 110, 111 (partial)",
+          "start": 108,
+          "end": 111
+        }
+      ],
+      "after": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "114 (partial), 115, 116, 117",
+          "start": 114,
+          "end": 117
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "118, 119, 120",
+          "start": 118,
+          "end": 120
+        }
+      ],
+      "partners": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "108 (bulk), 109, 110, 111 (partial)",
+          "start": 108,
+          "end": 111,
+          "common": [
+            111
+          ]
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "114 (partial), 115, 116, 117",
+          "start": 114,
+          "end": 117,
+          "common": [
+            114
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 33,
+      "episode_title": "Zaboera's Scheme",
+      "episode_type": "canon",
+      "sentence": "114 (partial), 115, 116, 117",
+      "wait": "worded_entry",
+      "why": "114 (partial)",
+      "writer": "manual",
+      "start": 114,
+      "end": 117,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "104-124",
+          "note": "faithfulness clause (T28, 2026-09-02): every row is a faithful adaptation with only small studio beats and extensions listed on the fandom's per-episode 'Manga differences' sections (added Avan Megante flashback in ep 30; extended Dai/Baran aerial fight in ep 31; extended fistfight and added Dai/Popp flashbacks in ep 32; Maam's training with Brokeena shown in ep 34; extended Zamza fight in ep 35) — noted, never weighed toward mixed [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "108 (bulk), 109, 110, 111 (partial)",
+          "start": 108,
+          "end": 111
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "111 (partial), 112, 113, 114 (partial)",
+          "start": 111,
+          "end": 114
+        }
+      ],
+      "after": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "118, 119, 120",
+          "start": 118,
+          "end": 120
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "121, 122, 123, 124 (partial)",
+          "start": 121,
+          "end": 124
+        }
+      ],
+      "partners": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "111 (partial), 112, 113, 114 (partial)",
+          "start": 111,
+          "end": 114,
+          "common": [
+            114
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 35,
+      "episode_title": "The Incident at the Finals",
+      "episode_type": "canon",
+      "sentence": "121, 122, 123, 124 (partial)",
+      "wait": "worded_entry",
+      "why": "124 (partial)",
+      "writer": "manual",
+      "start": 121,
+      "end": 124,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "104-124",
+          "note": "faithfulness clause (T28, 2026-09-02): every row is a faithful adaptation with only small studio beats and extensions listed on the fandom's per-episode 'Manga differences' sections (added Avan Megante flashback in ep 30; extended Dai/Baran aerial fight in ep 31; extended fistfight and added Dai/Popp flashbacks in ep 32; Maam's training with Brokeena shown in ep 34; extended Zamza fight in ep 35) — noted, never weighed toward mixed [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "side_story",
+          "chapters": "the unnumbered 番外編「勇者アバン」 (vol 13 back matter, between printed ch 121 and 122; NOT adapted here)",
+          "note": "N35 (Sean 2026-09-02): the 番外編 \"The Hero Avan\" (V Jump, Nov 1991) is printed as unnumbered bonus matter at the end of tankobon vol 13 — the catalog's chapter space is the PRINTED 348, so it carries no number (en-WP / AniList / MU / MangaDex count it as their 122 and run +1 from there). The 2020 series skips it at this point (ep 35 runs printed 121 → 122 with no story gap); it is adapted out of order later (queued for the 60-99 block — ep 61) and will be noted there. [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "114 (partial), 115, 116, 117",
+          "start": 114,
+          "end": 117
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "118, 119, 120",
+          "start": 118,
+          "end": 120
+        }
+      ],
+      "after": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "124, 125, 126, 127, 128 (partial)",
+          "start": 124,
+          "end": 128
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "128 (from midway), 129, 130, 131",
+          "start": 128,
+          "end": 131
+        }
+      ],
+      "partners": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "124, 125, 126, 127, 128 (partial)",
+          "start": 124,
+          "end": 128,
+          "common": [
+            124
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 36,
+      "episode_title": "The Superior Being Versus Chiu",
+      "episode_type": "canon",
+      "sentence": "124, 125, 126, 127, 128 (partial)",
+      "wait": "worded_entry",
+      "why": "128 (partial)",
+      "writer": "manual",
+      "start": 124,
+      "end": 128,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "128",
+          "note": "Ch 129 閃光の大逆襲 straddles eps 36/37 at its midpoint (coco13: '途中まで' / '途中から'). Ep 36 carries Maam's arrival and first strike; ep 37 carries the rescue of Dai. [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "118, 119, 120",
+          "start": 118,
+          "end": 120
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "121, 122, 123, 124 (partial)",
+          "start": 121,
+          "end": 124
+        }
+      ],
+      "after": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "128 (from midway), 129, 130, 131",
+          "start": 128,
+          "end": 131
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "132, 133, 134 (partial), 135, 136",
+          "start": 132,
+          "end": 136
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "121, 122, 123, 124 (partial)",
+          "start": 121,
+          "end": 124,
+          "common": [
+            124
+          ]
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "128 (from midway), 129, 130, 131",
+          "start": 128,
+          "end": 131,
+          "common": [
+            128
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 37,
+      "episode_title": "All in an Instant",
+      "episode_type": "canon",
+      "sentence": "128 (from midway), 129, 130, 131",
+      "wait": "worded_entry",
+      "why": "128 (from midway)",
+      "writer": "manual",
+      "start": 128,
+      "end": 131,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "128",
+          "note": "Ch 129 閃光の大逆襲 straddles eps 36/37 at its midpoint (coco13: '途中まで' / '途中から'). Ep 36 carries Maam's arrival and first strike; ep 37 carries the rescue of Dai. [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "121, 122, 123, 124 (partial)",
+          "start": 121,
+          "end": 124
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "124, 125, 126, 127, 128 (partial)",
+          "start": 124,
+          "end": 128
+        }
+      ],
+      "after": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "132, 133, 134 (partial), 135, 136",
+          "start": 132,
+          "end": 136
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "134 (remainder, rearranged), 137, 138, 139, 140 (partial)",
+          "start": 137,
+          "end": 140
+        }
+      ],
+      "partners": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "124, 125, 126, 127, 128 (partial)",
+          "start": 124,
+          "end": 128,
+          "common": [
+            128
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 38,
+      "episode_title": "The World Summit",
+      "episode_type": "canon",
+      "sentence": "132, 133, 134 (partial), 135, 136",
+      "wait": "worded_entry",
+      "why": "134 (partial)",
+      "writer": "manual",
+      "start": 132,
+      "end": 136,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "132-136",
+          "note": "Five chapters in one episode: coco13 lists a run of cuts (Popp refusing to enter Lankarks village, the Nabara/Merle double return reduced to Merle, the Popp-mother reunion simplified, the Brass chess scene changed). Faithfulness clause — cuts and compressions keep the row canon. [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "134",
+          "note": "OUR ch 135 世界会議開催 is split NON-CONTIGUOUSLY: ep 38 plays its opening (the summit being called) and then jumps to 136-137 (Lankarks, Lon Berk); ep 39 returns to ch 135's remainder (the summit in session, Leona unable to move the kings) alongside 138-141. Both fandom directions mark 135 '(partial)' on both episodes; coco13 records ep 38 as five chapters '一部次回へ繰り越し'; TV Tokyo's two synopses show the summit called in ep 38 and in session in ep 39. First-time pages in ep 39 → 'pages, not numbers'. [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "124, 125, 126, 127, 128 (partial)",
+          "start": 124,
+          "end": 128
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "128 (from midway), 129, 130, 131",
+          "start": 128,
+          "end": 131
+        }
+      ],
+      "after": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "134 (remainder, rearranged), 137, 138, 139, 140 (partial)",
+          "start": 137,
+          "end": 140
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "140 (bulk), 141, 142, 143, 144",
+          "start": 140,
+          "end": 144
+        }
+      ],
+      "partners": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "134 (remainder, rearranged), 137, 138, 139, 140 (partial)",
+          "start": 137,
+          "end": 140,
+          "common": [
+            134
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 39,
+      "episode_title": "The Landing of Sovereign Rock Castle",
+      "episode_type": "canon",
+      "sentence": "134 (remainder, rearranged), 137, 138, 139, 140 (partial)",
+      "wait": "worded_entry",
+      "why": "134 (remainder, rearranged)",
+      "writer": "manual",
+      "start": 137,
+      "end": 140,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "140",
+          "note": "Ch 141 魔影軍団の猛威 straddles eps 39/40; ep 39 has only its 序盤 (Mystvearn's appearance and declaration), ep 40 the bulk. [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "134",
+          "note": "OUR ch 135 世界会議開催 is split NON-CONTIGUOUSLY: ep 38 plays its opening (the summit being called) and then jumps to 136-137 (Lankarks, Lon Berk); ep 39 returns to ch 135's remainder (the summit in session, Leona unable to move the kings) alongside 138-141. Both fandom directions mark 135 '(partial)' on both episodes; coco13 records ep 38 as five chapters '一部次回へ繰り越し'; TV Tokyo's two synopses show the summit called in ep 38 and in session in ep 39. First-time pages in ep 39 → 'pages, not numbers'. [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "128 (from midway), 129, 130, 131",
+          "start": 128,
+          "end": 131
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "132, 133, 134 (partial), 135, 136",
+          "start": 132,
+          "end": 136
+        }
+      ],
+      "after": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "140 (bulk), 141, 142, 143, 144",
+          "start": 140,
+          "end": 144
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "145, 146, 147, 148, 149 (partial)",
+          "start": 145,
+          "end": 149
+        }
+      ],
+      "partners": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "132, 133, 134 (partial), 135, 136",
+          "start": 132,
+          "end": 136,
+          "common": [
+            134
+          ]
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "140 (bulk), 141, 142, 143, 144",
+          "start": 140,
+          "end": 144,
+          "common": [
+            140
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 40,
+      "episode_title": "Master of Darkness Against His Pupil",
+      "episode_type": "canon",
+      "sentence": "140 (bulk), 141, 142, 143, 144",
+      "wait": "worded_entry",
+      "why": "140 (bulk)",
+      "writer": "manual",
+      "start": 140,
+      "end": 144,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "140",
+          "note": "Ch 141 魔影軍団の猛威 straddles eps 39/40; ep 39 has only its 序盤 (Mystvearn's appearance and declaration), ep 40 the bulk. [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "132, 133, 134 (partial), 135, 136",
+          "start": 132,
+          "end": 136
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "134 (remainder, rearranged), 137, 138, 139, 140 (partial)",
+          "start": 137,
+          "end": 140
+        }
+      ],
+      "after": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "145, 146, 147, 148, 149 (partial)",
+          "start": 145,
+          "end": 149
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "146 (partial, out of running order — the Lankarks smithy), 149 (bulk), 150, 151, 152",
+          "start": 149,
+          "end": 152
+        }
+      ],
+      "partners": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "134 (remainder, rearranged), 137, 138, 139, 140 (partial)",
+          "start": 137,
+          "end": 140,
+          "common": [
+            140
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 41,
+      "episode_title": "The Strongest Sword",
+      "episode_type": "canon",
+      "sentence": "145, 146, 147, 148, 149 (partial)",
+      "wait": "worded_entry",
+      "why": "149 (partial)",
+      "writer": "manual",
+      "start": 145,
+      "end": 149,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "145-149",
+          "note": "One studio-made beat inside adapted chapters: the anime adds Mystvearn sealing the Papnica sages' spells with Mahotoon (absent from the manga), plus Merle spotting the Shadow overhead rather than in the Bengarna king's shadow. Small additions inside an otherwise faithful adaptation — noted, never weighed toward mixed (T28 faithfulness clause). [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "149",
+          "note": "Ch 150 暗黒の怒り straddles eps 41/42; ep 41 has only its 序盤, ep 42 (another sub-block's row) carries the bulk. [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "134 (remainder, rearranged), 137, 138, 139, 140 (partial)",
+          "start": 137,
+          "end": 140
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "140 (bulk), 141, 142, 143, 144",
+          "start": 140,
+          "end": 144
+        }
+      ],
+      "after": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "146 (partial, out of running order — the Lankarks smithy), 149 (bulk), 150, 151, 152",
+          "start": 149,
+          "end": 152
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "153, 154, 155, 156 (partial)",
+          "start": 153,
+          "end": 156
+        }
+      ],
+      "partners": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "146 (partial, out of running order — the Lankarks smithy), 149 (bulk), 150, 151, 152",
+          "start": 149,
+          "end": 152,
+          "common": [
+            146,
+            149
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 42,
+      "episode_title": "The Field of Death",
+      "episode_type": "canon",
+      "sentence": "146 (partial, out of running order — the Lankarks smithy), 149 (bulk), 150, 151, 152",
+      "wait": "worded_entry",
+      "why": "146 (partial, out of running order — the Lankarks smithy)",
+      "writer": "manual",
+      "start": 149,
+      "end": 152,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "146, 149",
+          "note": "The anime un-cross-cuts the manga's two parallel threads: chs 147 (ダイの剣) and 150 (暗黒の怒り) are each split across eps 41 and 42 (the fandom marks both '(partial)' on ep 41 and credits both episodes on each chapter page). Ep 42 OPENS on ch 147's remaining Lankarks-smithy pages — a non-adjacent relocated opener, so the START stays 150 (A10/A12). [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "140 (bulk), 141, 142, 143, 144",
+          "start": 140,
+          "end": 144
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "145, 146, 147, 148, 149 (partial)",
+          "start": 145,
+          "end": 149
+        }
+      ],
+      "after": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "153, 154, 155, 156 (partial)",
+          "start": 153,
+          "end": 156
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "156 (partial), 157, 158, 159",
+          "start": 156,
+          "end": 159
+        }
+      ],
+      "partners": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "145, 146, 147, 148, 149 (partial)",
+          "start": 145,
+          "end": 149,
+          "common": [
+            146,
+            149
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 43,
+      "episode_title": "The Clash of Powerful Swords",
+      "episode_type": "canon",
+      "sentence": "153, 154, 155, 156 (partial)",
+      "wait": "worded_entry",
+      "why": "156 (partial)",
+      "writer": "manual",
+      "start": 153,
+      "end": 156,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "156",
+          "note": "Ch 157 (勇気ある撤退) is split across the two episodes: ep 43 takes its opening (Popp diving to search for Dai), ep 44 the remainder (Matoriv's flashback, the Garuda, Crocodine's Redemption Blast). Both sides are credited on the fandom's ch-157 page — a real split, not an A47 scrap. [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "145, 146, 147, 148, 149 (partial)",
+          "start": 145,
+          "end": 149
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "146 (partial, out of running order — the Lankarks smithy), 149 (bulk), 150, 151, 152",
+          "start": 149,
+          "end": 152
+        }
+      ],
+      "after": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "156 (partial), 157, 158, 159",
+          "start": 156,
+          "end": 159
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "160, 161, 162, 158 (graft — Chiu's nose boast, cut from ep 44), 165 (partial — Zaboera's imprisonment, pulled forward from ep 46's block)",
+          "start": 160,
+          "end": 162
+        }
+      ],
+      "partners": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "156 (partial), 157, 158, 159",
+          "start": 156,
+          "end": 159,
+          "common": [
+            156
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 44,
+      "episode_title": "The Hero Lost in the Glacier",
+      "episode_type": "canon",
+      "sentence": "156 (partial), 157, 158, 159",
+      "wait": "worded_entry",
+      "why": "156 (partial)",
+      "writer": "manual",
+      "start": 156,
+      "end": 159,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "156",
+          "note": "Ch 157 (勇気ある撤退) is split across the two episodes: ep 43 takes its opening (Popp diving to search for Dai), ep 44 the remainder (Matoriv's flashback, the Garuda, Crocodine's Redemption Blast). Both sides are credited on the fandom's ch-157 page — a real split, not an A47 scrap. [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "146 (partial, out of running order — the Lankarks smithy), 149 (bulk), 150, 151, 152",
+          "start": 149,
+          "end": 152
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "153, 154, 155, 156 (partial)",
+          "start": 153,
+          "end": 156
+        }
+      ],
+      "after": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "160, 161, 162, 158 (graft — Chiu's nose boast, cut from ep 44), 165 (partial — Zaboera's imprisonment, pulled forward from ep 46's block)",
+          "start": 160,
+          "end": 162
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "163, 164, 165, 166 (p. 15 only)",
+          "start": 163,
+          "end": 165
+        }
+      ],
+      "partners": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "153, 154, 155, 156 (partial)",
+          "start": 153,
+          "end": 156,
+          "common": [
+            156
+          ]
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "160, 161, 162, 158 (graft — Chiu's nose boast, cut from ep 44), 165 (partial — Zaboera's imprisonment, pulled forward from ep 46's block)",
+          "start": 160,
+          "end": 162,
+          "common": [
+            158
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 45,
+      "episode_title": "The Orichalcum Warrior",
+      "episode_type": "canon",
+      "sentence": "160, 161, 162, 158 (graft — Chiu's nose boast, cut from ep 44), 165 (partial — Zaboera's imprisonment, pulled forward from ep 46's block)",
+      "wait": "worded_entry",
+      "why": "158 (graft — Chiu's nose boast, cut from ep 44)",
+      "writer": "manual",
+      "start": 160,
+      "end": 162,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "158, 165",
+          "note": "Two fragments air out of running order in ep 45: Chiu's nose boast, cut from ep 44's ch-159 coverage, and the Zaboera-imprisonment pages of ch 166 pulled forward from ep 46's block (ep 46's own Manga-differences list records the move). Neither inflates the END (A4). [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "153, 154, 155, 156 (partial)",
+          "start": 153,
+          "end": 156
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "156 (partial), 157, 158, 159",
+          "start": 156,
+          "end": 159
+        }
+      ],
+      "after": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "163, 164, 165, 166 (p. 15 only)",
+          "start": 163,
+          "end": 165
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "166, 167, 168, 169 (partial)",
+          "start": 166,
+          "end": 169
+        }
+      ],
+      "partners": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "156 (partial), 157, 158, 159",
+          "start": 156,
+          "end": 159,
+          "common": [
+            158
+          ]
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "163, 164, 165, 166 (p. 15 only)",
+          "start": 163,
+          "end": 165,
+          "common": [
+            165
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 46,
+      "episode_title": "The Extreme Annihilation Spell, Medroa",
+      "episode_type": "canon",
+      "sentence": "163, 164, 165, 166 (p. 15 only)",
+      "wait": "worded_entry",
+      "why": "166 (p. 15 only)",
+      "writer": "manual",
+      "start": 163,
+      "end": 165,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "163-165",
+          "note": "Faithfulness clause: the episode inserts studio-made connective scenes inside adapted chapters (Dai and Hyunckel before the Lon Beruk visit; Maam/Crocodine/Chiu shown travelling to their training sites; Leona asking to train; an added Avan flashback). Small added beats inside adapted material — noted, never weighed toward mixed. [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "166",
+          "note": "A47 — a single page (p. 15) of ch 167 closes the episode as its last shot; ep 47 STARTS on 167 and owns the chapter, so the END stays 166. The fandom's ch-167 page credits ep 47 only. [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "156 (partial), 157, 158, 159",
+          "start": 156,
+          "end": 159
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "160, 161, 162, 158 (graft — Chiu's nose boast, cut from ep 44), 165 (partial — Zaboera's imprisonment, pulled forward from ep 46's block)",
+          "start": 160,
+          "end": 162
+        }
+      ],
+      "after": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "166, 167, 168, 169 (partial)",
+          "start": 166,
+          "end": 169
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "169 (bulk; ep 47 took only its opening), 170, 171, 172",
+          "start": 169,
+          "end": 172
+        }
+      ],
+      "partners": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "160, 161, 162, 158 (graft — Chiu's nose boast, cut from ep 44), 165 (partial — Zaboera's imprisonment, pulled forward from ep 46's block)",
+          "start": 160,
+          "end": 162,
+          "common": [
+            165
+          ]
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "166, 167, 168, 169 (partial)",
+          "start": 166,
+          "end": 169,
+          "common": [
+            166
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 47,
+      "episode_title": "To the Final Battleground",
+      "episode_type": "canon",
+      "sentence": "166, 167, 168, 169 (partial)",
+      "wait": "worded_entry",
+      "why": "169 (partial)",
+      "writer": "manual",
+      "start": 166,
+      "end": 169,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "169",
+          "note": "Ch 170 (北の勇者) is split with ep 48: ep 47 introduces Nova and the Royal Guard's assault on the Romos finalists; ep 48 carries the chapter's bulk. Both episodes are credited on the fandom's ch-170 page. [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "160, 161, 162, 158 (graft — Chiu's nose boast, cut from ep 44), 165 (partial — Zaboera's imprisonment, pulled forward from ep 46's block)",
+          "start": 160,
+          "end": 162
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "163, 164, 165, 166 (p. 15 only)",
+          "start": 163,
+          "end": 165
+        }
+      ],
+      "after": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "169 (bulk; ep 47 took only its opening), 170, 171, 172",
+          "start": 169,
+          "end": 172
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "173, 174, 175, 176, 177 (partial)",
+          "start": 173,
+          "end": 177
+        }
+      ],
+      "partners": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "163, 164, 165, 166 (p. 15 only)",
+          "start": 163,
+          "end": 165,
+          "common": [
+            166
+          ]
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "169 (bulk; ep 47 took only its opening), 170, 171, 172",
+          "start": 169,
+          "end": 172,
+          "common": [
+            169
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 48,
+      "episode_title": "The Hadlar Royal Guard",
+      "episode_type": "canon",
+      "sentence": "169 (bulk; ep 47 took only its opening), 170, 171, 172",
+      "wait": "worded_entry",
+      "why": "169 (bulk; ep 47 took only its opening)",
+      "writer": "manual",
+      "start": 169,
+      "end": 172,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "169-192",
+          "note": "faithfulness-clause divergences only: each episode's page lists a long block of line-level alterations (cut internal monologue spoken aloud, added flashbacks, an added Fenbren report in ep 51, Popp's game-status page shown in ep 52). No anime-original plot; all six rows stay canon (T27/T28 faithfulness clause). [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "163, 164, 165, 166 (p. 15 only)",
+          "start": 163,
+          "end": 165
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "166, 167, 168, 169 (partial)",
+          "start": 166,
+          "end": 169
+        }
+      ],
+      "after": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "173, 174, 175, 176, 177 (partial)",
+          "start": 173,
+          "end": 177
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "177 (completion), 178, 179, 180, 181 (partial)",
+          "start": 177,
+          "end": 181
+        }
+      ],
+      "partners": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "166, 167, 168, 169 (partial)",
+          "start": 166,
+          "end": 169,
+          "common": [
+            169
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 49,
+      "episode_title": "The Team Battle Begins",
+      "episode_type": "canon",
+      "sentence": "173, 174, 175, 176, 177 (partial)",
+      "wait": "worded_entry",
+      "why": "177 (partial)",
+      "writer": "manual",
+      "start": 173,
+      "end": 177,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "169-192",
+          "note": "faithfulness-clause divergences only: each episode's page lists a long block of line-level alterations (cut internal monologue spoken aloud, added flashbacks, an added Fenbren report in ep 51, Popp's game-status page shown in ep 52). No anime-original plot; all six rows stay canon (T27/T28 faithfulness clause). [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "166, 167, 168, 169 (partial)",
+          "start": 166,
+          "end": 169
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "169 (bulk; ep 47 took only its opening), 170, 171, 172",
+          "start": 169,
+          "end": 172
+        }
+      ],
+      "after": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "177 (completion), 178, 179, 180, 181 (partial)",
+          "start": 177,
+          "end": 181
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "181 (completion), 182, 183, 184 (partial); cold-open graft: 188 (partial)",
+          "start": 181,
+          "end": 183
+        }
+      ],
+      "partners": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "177 (completion), 178, 179, 180, 181 (partial)",
+          "start": 177,
+          "end": 181,
+          "common": [
+            177
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 50,
+      "episode_title": "We're the Beast King Commandos",
+      "episode_type": "canon",
+      "sentence": "177 (completion), 178, 179, 180, 181 (partial)",
+      "wait": "worded_entry",
+      "why": "177 (completion)",
+      "writer": "manual",
+      "start": 177,
+      "end": 181,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "169-192",
+          "note": "faithfulness-clause divergences only: each episode's page lists a long block of line-level alterations (cut internal monologue spoken aloud, added flashbacks, an added Fenbren report in ep 51, Popp's game-status page shown in ep 52). No anime-original plot; all six rows stay canon (T27/T28 faithfulness clause). [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "169 (bulk; ep 47 took only its opening), 170, 171, 172",
+          "start": 169,
+          "end": 172
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "173, 174, 175, 176, 177 (partial)",
+          "start": 173,
+          "end": 177
+        }
+      ],
+      "after": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "181 (completion), 182, 183, 184 (partial); cold-open graft: 188 (partial)",
+          "start": 181,
+          "end": 183
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "184 (completion), 185, 186, 187 (partial); grafts: 189 (partial), 193 (1 panel)",
+          "start": 184,
+          "end": 187
+        }
+      ],
+      "partners": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "173, 174, 175, 176, 177 (partial)",
+          "start": 173,
+          "end": 177,
+          "common": [
+            177
+          ]
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "181 (completion), 182, 183, 184 (partial); cold-open graft: 188 (partial)",
+          "start": 181,
+          "end": 183,
+          "common": [
+            181
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 51,
+      "episode_title": "The Avan Style Ultimate Technique",
+      "episode_type": "canon",
+      "sentence": "181 (completion), 182, 183, 184 (partial); cold-open graft: 188 (partial)",
+      "wait": "worded_entry",
+      "why": "181 (completion)",
+      "writer": "manual",
+      "start": 181,
+      "end": 183,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "169-192",
+          "note": "faithfulness-clause divergences only: each episode's page lists a long block of line-level alterations (cut internal monologue spoken aloud, added flashbacks, an added Fenbren report in ep 51, Popp's game-status page shown in ep 52). No anime-original plot; all six rows stay canon (T27/T28 faithfulness clause). [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "188",
+          "note": "ch 189 開かれし扉!!! is split across two episodes out of order: ep 51 cold-opens with Hadlar coughing blood and Hym's pledge (the manga carries them as a flashback inside 189) played straight, and ep 53 adapts 189 in running order. The ch-189 page credits both episodes ('51 (partial), 53'); the graft never advances ep 51's END (A4). [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "173, 174, 175, 176, 177 (partial)",
+          "start": 173,
+          "end": 177
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "177 (completion), 178, 179, 180, 181 (partial)",
+          "start": 177,
+          "end": 181
+        }
+      ],
+      "after": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "184 (completion), 185, 186, 187 (partial); grafts: 189 (partial), 193 (1 panel)",
+          "start": 184,
+          "end": 187
+        },
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "187 (completion), 188, 189 (remainder; its Hyunckel scenes ran in ep 52), 190, 191, 192 (partial)",
+          "start": 187,
+          "end": 192
+        }
+      ],
+      "partners": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "177 (completion), 178, 179, 180, 181 (partial)",
+          "start": 177,
+          "end": 181,
+          "common": [
+            181
+          ]
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "184 (completion), 185, 186, 187 (partial); grafts: 189 (partial), 193 (1 panel)",
+          "start": 184,
+          "end": 187,
+          "common": [
+            184
+          ]
+        },
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "187 (completion), 188, 189 (remainder; its Hyunckel scenes ran in ep 52), 190, 191, 192 (partial)",
+          "start": 187,
+          "end": 192,
+          "common": [
+            188
+          ]
+        },
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-3 (3: first ~6 pages); cold open grafts: 183 (partial), 99 (partial), 6 (1 panel)",
+          "start": 1,
+          "end": 3,
+          "common": [
+            183
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 52,
+      "episode_title": "Father and Son Dragons Set Out",
+      "episode_type": "canon",
+      "sentence": "184 (completion), 185, 186, 187 (partial); grafts: 189 (partial), 193 (1 panel)",
+      "wait": "worded_entry",
+      "why": "184 (completion)",
+      "writer": "manual",
+      "start": 184,
+      "end": 187,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "169-192",
+          "note": "faithfulness-clause divergences only: each episode's page lists a long block of line-level alterations (cut internal monologue spoken aloud, added flashbacks, an added Fenbren report in ep 51, Popp's game-status page shown in ep 52). No anime-original plot; all six rows stay canon (T27/T28 faithfulness clause). [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "graft",
+          "chapters": "193 (1 panel)",
+          "note": "a single panel of ch 194 攻撃不能...!? appears in ep 52; ch 194 itself is adapted in ep 54. The chapter page credits ep 54 only — the panel is recorded on the episode page's forward field. [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "189",
+          "note": "Hyunckel's Field-of-Death scenes from ch 190 戦火の告白 are 'added much earlier than his appearance' in ep 52; the rest of 190 runs in ep 53. The ch-190 page credits '52 (partial), 53 (partial)'. [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "177 (completion), 178, 179, 180, 181 (partial)",
+          "start": 177,
+          "end": 181
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "181 (completion), 182, 183, 184 (partial); cold-open graft: 188 (partial)",
+          "start": 181,
+          "end": 183
+        }
+      ],
+      "after": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "187 (completion), 188, 189 (remainder; its Hyunckel scenes ran in ep 52), 190, 191, 192 (partial)",
+          "start": 187,
+          "end": 192
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "192 (tail), 193, 194, 195, 196",
+          "start": 193,
+          "end": 196
+        }
+      ],
+      "partners": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "181 (completion), 182, 183, 184 (partial); cold-open graft: 188 (partial)",
+          "start": 181,
+          "end": 183,
+          "common": [
+            184
+          ]
+        },
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "187 (completion), 188, 189 (remainder; its Hyunckel scenes ran in ep 52), 190, 191, 192 (partial)",
+          "start": 187,
+          "end": 192,
+          "common": [
+            187,
+            189
+          ]
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "192 (tail), 193, 194, 195, 196",
+          "start": 193,
+          "end": 196,
+          "common": [
+            193
+          ]
+        },
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "204 (bulk), 205, 206, 207, 208, 209 (1 panel)",
+          "start": 204,
+          "end": 208,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-3 (3: first ~6 pages); cold open grafts: 183 (partial), 99 (partial), 6 (1 panel)",
+          "start": 1,
+          "end": 3,
+          "common": [
+            1
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

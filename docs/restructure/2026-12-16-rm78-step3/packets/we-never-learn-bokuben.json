@@ -1,0 +1,119 @@
+{
+  "series_id": "we-never-learn-bokuben",
+  "title": "We Never Learn: BOKUBEN",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 6,
+      "episode_title": "Thus, [X] Geniuses Never Learn",
+      "episode_type": "canon",
+      "sentence": "16 (2nd half), 18, 19",
+      "wait": "worded_entry",
+      "why": "16 (2nd half)",
+      "writer": "manual",
+      "start": 16,
+      "end": 19,
+      "notes": [],
+      "before": [],
+      "after": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "27, 28",
+          "start": 27,
+          "end": 28
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "35, 42, 43",
+          "start": 35,
+          "end": 43
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 15,
+      "episode_title": "At Times, an Elder's Pride Is in Direct Opposition to [X]'s Circumstances",
+      "episode_type": "canon",
+      "sentence": "54, 56 (heavy skipping)",
+      "wait": "worded_entry",
+      "why": "56 (heavy skipping)",
+      "writer": "manual",
+      "start": 44,
+      "end": 56,
+      "notes": [],
+      "before": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "27, 28",
+          "start": 27,
+          "end": 28
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "35, 42, 43",
+          "start": 35,
+          "end": 43
+        }
+      ],
+      "after": [
+        {
+          "episode": 26,
+          "episode_type": null,
+          "sentence": "68 + ch-149 graft; carries ch 69's title, resolution anime-original",
+          "start": 68,
+          "end": 69
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 26,
+      "episode_title": null,
+      "episode_type": null,
+      "sentence": "68 + ch-149 graft; carries ch 69's title, resolution anime-original",
+      "wait": "uncountable_entry",
+      "why": "68 + ch-149 graft (no chapter span)",
+      "writer": "manual",
+      "start": 68,
+      "end": 69,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "149",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): vol-17 route scene grafted into the ending"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "64-68",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): festival arc moved to close the season"
+        }
+      ],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "35, 42, 43",
+          "start": 35,
+          "end": 43
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "54, 56 (heavy skipping)",
+          "start": 44,
+          "end": 56
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

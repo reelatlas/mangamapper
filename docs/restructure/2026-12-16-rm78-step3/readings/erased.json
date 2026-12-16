@@ -1,0 +1,56 @@
+{
+ "series_id": "erased",
+ "lists": [
+  {
+   "episode": 11,
+   "sentence": "33-35 (34 and 35 abridged; ch 32 cut entirely)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 33,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "33-35"
+    },
+    {
+     "chapter": 34,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "34 and 35 abridged"
+    },
+    {
+     "chapter": 35,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "34 and 35 abridged"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 32,
+     "why": "cut entirely"
+    }
+   ],
+   "question": null,
+   "remark": "Note says the episode departs the source partway through; the sentence does not size that."
+  }
+ ]
+}

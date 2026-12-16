@@ -1,0 +1,991 @@
+{
+ "series_id": "the-ancient-magus-bride",
+ "lists": [
+  {
+   "episode": 22,
+   "sentence": "41 (part: the Chise/Joseph hideout thread — the left-eye exchange and the dream's start; ch 41's Elias/Titania/Marielle thread is held back to ep 23), 42, 43 (part: Chise confronts her mother's memory, accepts the curse fragment, wakes and turns Joseph's own spell on him)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 41,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "the Chise/Joseph hideout thread",
+     "read_from": "41 (part: the Chise/Joseph hideout thread"
+    },
+    {
+     "chapter": 42,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "42"
+    },
+    {
+     "chapter": 43,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "Chise confronts her mother's memory, accepts the curse fragment, wakes and turns Joseph's own spell on him",
+     "read_from": "43 (part: Chise confronts"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 41's Elias/Titania/Marielle thread is held back to ep 23 (sentence's own words)."
+  },
+  {
+   "episode": 23,
+   "sentence": "41 (the Elias/Titania/Marielle thread, relocated: Spriggan pins Elias, Titania/Oberon lend aid, the tracking spell across England, Phyllis and Marielle), 43 (rest: Chise's counter-spell reveals Joseph's gravedigger past and his merge with Cartaphilus), 44 (part: Joseph wakes and attacks, the allies' chimera battle, the chase until Chise corners him)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 41,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "the Elias/Titania/Marielle thread, relocated",
+     "read_from": "41 (the Elias/Titania/Marielle thread, relocated"
+    },
+    {
+     "chapter": 43,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "rest: Chise's counter-spell reveals Joseph's gravedigger past and his merge with Cartaphilus",
+     "read_from": "43 (rest"
+    },
+    {
+     "chapter": 44,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "part: Joseph wakes and attacks, the allies' chimera battle, the chase until Chise corners him",
+     "read_from": "44 (part"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 22 has \"41 (part ...)\" and \"43 (part ...)\": the two split 41 and 43. Ep 24 has \"44-45\" with 44 bare."
+  },
+  {
+   "episode": 24,
+   "sentence": "44-45",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 44,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "44-45"
+    },
+    {
+     "chapter": 45,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "44-45"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 23's words give a non-scrap part of ch 44 (\"44 (part: Joseph wakes and attacks, the allies' chimera battle, the chase until Chise corners him)\"), so ch 44 is split at the boundary and partially_adapted here too."
+  },
+  {
+   "episode": 25,
+   "sentence": "46-47, 48 (Alexandra examination scene pulled forward)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 46,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "46-47"
+    },
+    {
+     "chapter": 47,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "46-47"
+    },
+    {
+     "chapter": 48,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "48 (Alexandra examination scene pulled forward)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 26 takes 47 (tail ...) and ep 27 48 (repeated closing line only): scraps elsewhere, so 47 stays whole here. The stored note says part of 47 is held back; the sentence writes 47 bare."
+  },
+  {
+   "episode": 26,
+   "sentence": "47 (tail: Alice's Will o' the Wisp contract, Narcisse's first class), 48",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 47,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail: Alice's Will o' the Wisp contract, Narcisse's first class",
+     "read_from": "47 (tail"
+    },
+    {
+     "chapter": 48,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "48"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 25 pulls the Alexandra examination scene of 48 forward and ep 27 has only 48's repeated closing line; neither moves the chapter here, so 48 stays whole."
+  },
+  {
+   "episode": 27,
+   "sentence": "48 (repeated closing line only), 49, 50 (part: Chise's week at home, the fog)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 48,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "repeated closing line only",
+     "read_from": "48 (repeated closing line only"
+    },
+    {
+     "chapter": 49,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "49"
+    },
+    {
+     "chapter": 50,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "part: Chise's week at home, the fog",
+     "read_from": "50 (part: Chise"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 48 lies past the stored START 49; \"repeated\" is not tied to an earlier episode by the words, so reshown is left false."
+  },
+  {
+   "episode": 28,
+   "sentence": "50 (tail), 51-53",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 50,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "tail",
+     "read_from": "50 (tail"
+    },
+    {
+     "chapter": 51,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "51-53"
+    },
+    {
+     "chapter": 52,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "51-53"
+    },
+    {
+     "chapter": 53,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "51-53"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 50 lies past the stored START 51. Ep 27 has \"50 (part ...)\" (not a scrap) so ch 50 is split at the boundary. Stored note: 50-52 abridged (\"Cowl\" arc compressed); the sentence itself says nothing of it, so no row is shortened."
+  },
+  {
+   "episode": 29,
+   "sentence": "54-55, 56 (part: the pact to keep Zoe's secret)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 54,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "54-55"
+    },
+    {
+     "chapter": 55,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "54-55"
+    },
+    {
+     "chapter": 56,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "the pact to keep Zoe's secret",
+     "read_from": "56 (part: the pact"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 30 has \"54 (Elias-Renfred conversation about Alice, relocated)\": a scene of ch 54 shown there; 54 stays whole here as written."
+  },
+  {
+   "episode": 30,
+   "sentence": "54 (Elias-Renfred conversation about Alice, relocated), 56 (rest), 57",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 54,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "Elias-Renfred conversation about Alice, relocated",
+     "read_from": "54 (Elias-Renfred conversation about Alice, relocated"
+    },
+    {
+     "chapter": 56,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "rest",
+     "read_from": "56 (rest"
+    },
+    {
+     "chapter": 57,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "57"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 54 lies before the stored START 56. Ep 29 has \"56 (part: the pact to keep Zoe's secret)\"."
+  },
+  {
+   "episode": 31,
+   "sentence": "58-59, 60 (part: the bushcraft trip begins)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 58,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "58-59"
+    },
+    {
+     "chapter": 59,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "58-59"
+    },
+    {
+     "chapter": 60,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "the bushcraft trip begins",
+     "read_from": "60 (part: the bushcraft trip begins"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 32 has \"60 (rest: Lucy attacked)\": the two split ch 60."
+  },
+  {
+   "episode": 32,
+   "sentence": "60 (rest: Lucy attacked), 61",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 60,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "rest: Lucy attacked",
+     "read_from": "60 (rest: Lucy attacked"
+    },
+    {
+     "chapter": 61,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "61"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 31 has \"60 (part: the bushcraft trip begins)\": the two split ch 60."
+  },
+  {
+   "episode": 35,
+   "sentence": "66-67, 68 (part: Tower of Remnants)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 66,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "66-67"
+    },
+    {
+     "chapter": 67,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "66-67"
+    },
+    {
+     "chapter": 68,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "part: Tower of Remnants",
+     "read_from": "68 (part: Tower of Remnants"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 36 has \"68 (rest)\": the two split ch 68."
+  },
+  {
+   "episode": 36,
+   "sentence": "68 (rest), 69, 70 (part)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 68,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "rest",
+     "read_from": "68 (rest"
+    },
+    {
+     "chapter": 69,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "69"
+    },
+    {
+     "chapter": 70,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "part",
+     "read_from": "70 (part"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 35 has \"68 (part ...)\" and ep 37 has \"70 (rest)\": the two pairs split 68 and 70."
+  },
+  {
+   "episode": 37,
+   "sentence": "70 (rest), 71",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 70,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "rest",
+     "read_from": "70 (rest"
+    },
+    {
+     "chapter": 71,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "71"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 36 has \"70 (part)\": the two split ch 70."
+  },
+  {
+   "episode": 39,
+   "sentence": "74, 75 (part)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 74,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "74"
+    },
+    {
+     "chapter": 75,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "part",
+     "read_from": "75 (part"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 40 has \"75 (rest)\": the two split ch 75."
+  },
+  {
+   "episode": 40,
+   "sentence": "75 (rest), 76",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 75,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "rest",
+     "read_from": "75 (rest"
+    },
+    {
+     "chapter": 76,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "76"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 39 has \"75 (part)\": the two split ch 75."
+  },
+  {
+   "episode": 41,
+   "sentence": "77-78, 79 (part)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 77,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "77-78"
+    },
+    {
+     "chapter": 78,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "77-78"
+    },
+    {
+     "chapter": 79,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "part",
+     "read_from": "79 (part"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 42 has \"79 (rest)\": the two split ch 79."
+  },
+  {
+   "episode": 42,
+   "sentence": "79 (rest), 80",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 79,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "rest",
+     "read_from": "79 (rest"
+    },
+    {
+     "chapter": 80,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "80"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 79 lies before the stored START 80; ep 41 has \"79 (part)\", so ch 79 is split at the boundary and read as partially_adapted."
+  },
+  {
+   "episode": 43,
+   "sentence": "81-82, 83 (part), 84 (part)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 81,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "81-82"
+    },
+    {
+     "chapter": 82,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "81-82"
+    },
+    {
+     "chapter": 83,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "part",
+     "read_from": "83 (part"
+    },
+    {
+     "chapter": 84,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "part",
+     "read_from": "84 (part"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 44 has \"83\" bare and \"84 (rest)\"; stored note: ep 43 skips most of ch 83."
+  },
+  {
+   "episode": 44,
+   "sentence": "83, 84 (rest)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 83,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "83"
+    },
+    {
+     "chapter": 84,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "rest",
+     "read_from": "84 (rest"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 43 has \"83 (part)\": the sentence here has 83 bare, so it is written as its own words say; 84 is split with ep 43's \"84 (part)\"."
+  },
+  {
+   "episode": 45,
+   "sentence": "85-86, 87 (part)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 85,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "85-86"
+    },
+    {
+     "chapter": 86,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "85-86"
+    },
+    {
+     "chapter": 87,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "part",
+     "read_from": "87 (part"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 47 has \"85 (flashback material, per fandom only)\", a far-off overlap on ch 85. Ep 46 has \"87 (rest)\"."
+  },
+  {
+   "episode": 46,
+   "sentence": "87 (rest), 88",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 87,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "rest",
+     "read_from": "87 (rest"
+    },
+    {
+     "chapter": 88,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "88"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 45 has \"87 (part)\": the two split ch 87."
+  },
+  {
+   "episode": 47,
+   "sentence": "85 (flashback material, per fandom only), 89-91",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 85,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "flashback material, per fandom only",
+     "read_from": "85 (flashback material, per fandom only"
+    },
+    {
+     "chapter": 89,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "89-91"
+    },
+    {
+     "chapter": 90,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "89-91"
+    },
+    {
+     "chapter": 91,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "89-91"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 85 lies before the stored START 89 and is a flashback to it; ep 45 has \"85-86\". The words do not say the material is re-shown, so reshown is false."
+  }
+ ]
+}

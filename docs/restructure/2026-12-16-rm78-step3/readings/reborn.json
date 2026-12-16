@@ -1,0 +1,1195 @@
+{
+ "series_id": "reborn",
+ "lists": [
+  {
+   "episode": 2,
+   "sentence": "2-3 (+ Yamamoto's intro grafted from 5)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 2,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "2-3"
+    },
+    {
+     "chapter": 3,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "2-3"
+    },
+    {
+     "chapter": 5,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "Yamamoto's intro grafted from 5"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 5 is a graft outside START 2 to END 3."
+  },
+  {
+   "episode": 10,
+   "sentence": "21 (+ anime-original)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 21,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "+ anime-original",
+     "read_from": "21"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Anime-original content is not a chapter; no row for it."
+  },
+  {
+   "episode": 16,
+   "sentence": "30 (+ Enzio scene from 29)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 30,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "30"
+    },
+    {
+     "chapter": 29,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "Enzio scene from 29"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 29 is just before START 30, so its scene is partially_adapted; ep 17 has 29 bare (overlap, the Enzio scene is shown here first)."
+  },
+  {
+   "episode": 17,
+   "sentence": "29",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 29,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "29"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 16's words '30 (+ Enzio scene from 29)' take a scene of 29; per the brief that is ep 16's row and 29 stays whole here."
+  },
+  {
+   "episode": 27,
+   "sentence": "20 (+ anime-original grade-promotion framing)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 20,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "+ anime-original grade-promotion framing",
+     "read_from": "20"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 29,
+   "sentence": "41 (loosely, per fandom 'possibly')",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 41,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loosely, per fandom 'possibly'",
+     "read_from": "41"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Hedge on the episode sizes nothing; row is the bare 41."
+  },
+  {
+   "episode": 43,
+   "sentence": "97-98",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 97,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "97-98"
+    },
+    {
+     "chapter": 98,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "97-98"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 44: '99 (opens on the tail of 98)': a scrap, so 98 stays whole here."
+  },
+  {
+   "episode": 44,
+   "sentence": "99 (opens on the tail of 98)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 99,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "99"
+    },
+    {
+     "chapter": 98,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "opens on the tail of 98"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 43 has 97-98; overlap on 98 named."
+  },
+  {
+   "episode": 71,
+   "sentence": "40 (loosely)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 40,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loosely",
+     "read_from": "40"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 73,
+   "sentence": "22, 55 (loosely)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 22,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "22"
+    },
+    {
+     "chapter": 55,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "loosely",
+     "read_from": "55 (loosely)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 92,
+   "sentence": "166-167",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 166,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "166-167"
+    },
+    {
+     "chapter": 167,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "166-167"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 91 '164-166' and ep 93 '167-168 (mostly anime-original)' give bare numbers; overlaps on 166 and 167 named, nothing split."
+  },
+  {
+   "episode": 93,
+   "sentence": "167-168 (mostly anime-original)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 167,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "mostly anime-original",
+     "read_from": "167-168"
+    },
+    {
+     "chapter": 168,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "mostly anime-original",
+     "read_from": "167-168"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 92 '166-167' overlaps on 167; ep 94 '168 (+ opening of 169)' overlaps on 168."
+  },
+  {
+   "episode": 94,
+   "sentence": "168 (+ opening of 169)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 168,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "168"
+    },
+    {
+     "chapter": 169,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "opening of 169"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 93 also has 168 (bare); ep 95 has 169."
+  },
+  {
+   "episode": 95,
+   "sentence": "169",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 169,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "169"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 94 takes only 'opening of 169', a scrap; 169 stays whole."
+  },
+  {
+   "episode": 98,
+   "sentence": "172-173",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 172,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "172-173"
+    },
+    {
+     "chapter": 173,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "172-173"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 99 says '173 (second half, expanded)': 173 is split, so partially_adapted here too."
+  },
+  {
+   "episode": 99,
+   "sentence": "173 (second half, expanded)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 173,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "second half, expanded",
+     "read_from": "173 (second half, expanded)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 98 '172-173' also has 173."
+  },
+  {
+   "episode": 110,
+   "sentence": "188-189",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 188,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "188-189"
+    },
+    {
+     "chapter": 189,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "188-189"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 109 '186-188' overlaps on 188; ep 111 and 112 have 189, bare numbers."
+  },
+  {
+   "episode": 111,
+   "sentence": "189 (+ anime-original Cappuccino / Octopus Head fight)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 189,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "+ anime-original Cappuccino / Octopus Head fight",
+     "read_from": "189"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Overlaps on 189 with eps 110 and 112, bare numbers."
+  },
+  {
+   "episode": 112,
+   "sentence": "189-190 (+ anime-original Arachide Brothers fight)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 189,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "+ anime-original Arachide Brothers fight",
+     "read_from": "189-190"
+    },
+    {
+     "chapter": 190,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "+ anime-original Arachide Brothers fight",
+     "read_from": "189-190"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Overlaps: 189 with 110 and 111, 190 with 113."
+  },
+  {
+   "episode": 113,
+   "sentence": "190-191",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 190,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "190-191"
+    },
+    {
+     "chapter": 191,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "190-191"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Overlaps: 190 with ep 112, 191 with ep 114."
+  },
+  {
+   "episode": 118,
+   "sentence": "196-197",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 196,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "196-197"
+    },
+    {
+     "chapter": 197,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "196-197"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 117 '195-196' and ep 119 '197 (recap-heavy)': bare numbers, overlaps named."
+  },
+  {
+   "episode": 119,
+   "sentence": "197 (recap-heavy)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 197,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "recap-heavy",
+     "read_from": "197"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 118 '196-197' overlaps on 197."
+  },
+  {
+   "episode": 122,
+   "sentence": "198 (+ threads pulled forward from 199, 201)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 198,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "198"
+    },
+    {
+     "chapter": 199,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "pulled forward from 199, 201"
+    },
+    {
+     "chapter": 201,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "pulled forward from 199, 201"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 123 (198-200) and eps 124/125 (201) name 199 and 201 too (overlap only)."
+  },
+  {
+   "episode": 123,
+   "sentence": "198-200",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 198,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "198-200"
+    },
+    {
+     "chapter": 199,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "198-200"
+    },
+    {
+     "chapter": 200,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "198-200"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Overlaps: 198 with ep 122, 200 with ep 124."
+  },
+  {
+   "episode": 124,
+   "sentence": "200-201",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 200,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "200-201"
+    },
+    {
+     "chapter": 201,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "200-201"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Overlaps: 200 with ep 123, 201 with ep 125 and ep 122's pulled-forward threads."
+  },
+  {
+   "episode": 125,
+   "sentence": "201-202",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 201,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "201-202"
+    },
+    {
+     "chapter": 202,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "201-202"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "201 overlaps ep 124 and ep 122's threads pulled forward from 201 (a scene elsewhere, changes nothing here)."
+  },
+  {
+   "episode": 140,
+   "sentence": "226-228",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 226,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "226-228"
+    },
+    {
+     "chapter": 227,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "226-228"
+    },
+    {
+     "chapter": 228,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "226-228"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 141 '227-228 (mostly anime-original)' and ep 155 '227-229' overlap on 227-228."
+  },
+  {
+   "episode": 141,
+   "sentence": "227-228 (mostly anime-original)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 227,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "mostly anime-original",
+     "read_from": "227-228"
+    },
+    {
+     "chapter": 228,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "mostly anime-original",
+     "read_from": "227-228"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Overlaps ep 140 '226-228' and ep 155 '227-229'."
+  },
+  {
+   "episode": 155,
+   "sentence": "227-229",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 227,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": true,
+     "first_episode": 140,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "227-229"
+    },
+    {
+     "chapter": 228,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": true,
+     "first_episode": 140,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "227-229"
+    },
+    {
+     "chapter": 229,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "227-229"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Packet note: reveal of 227-228 is 're-adapted in ep 155' after shown in ep 140 (padded in 141); 229 also in ep 156 '229-231', bare."
+  },
+  {
+   "episode": 176,
+   "sentence": "254, 255, 256, 257 (opening block)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 254,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "254, 255, 256"
+    },
+    {
+     "chapter": 255,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "254, 255, 256"
+    },
+    {
+     "chapter": 256,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "254, 255, 256"
+    },
+    {
+     "chapter": 257,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "opening block",
+     "read_from": "257 (opening block)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 175 '253-254' overlaps on 254; ep 190 takes the rest of 257."
+  },
+  {
+   "episode": 190,
+   "sentence": "257-258",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 257,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "257-258"
+    },
+    {
+     "chapter": 258,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "257-258"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 176 says '254, 255, 256, 257 (opening block)': 257 is split, so partially_adapted here. Ep 191 '258-260' overlaps on 258, bare."
+  },
+  {
+   "episode": 192,
+   "sentence": "261-262",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 261,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "261-262"
+    },
+    {
+     "chapter": 262,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "261-262"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 193 '262-264' and ep 198's flashback to 262 overlap on 262."
+  },
+  {
+   "episode": 193,
+   "sentence": "262-264",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 262,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "262-264"
+    },
+    {
+     "chapter": 263,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "262-264"
+    },
+    {
+     "chapter": 264,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "262-264"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Overlaps: 262 with ep 192 and ep 198's flashback, 264 with ep 194."
+  },
+  {
+   "episode": 197,
+   "sentence": "269-270",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 269,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "269-270"
+    },
+    {
+     "chapter": 270,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "269-270"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 198 '270-271 (+ flashback to 262)' overlaps on 270, bare."
+  },
+  {
+   "episode": 198,
+   "sentence": "270-271 (+ flashback to 262)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 270,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "270-271"
+    },
+    {
+     "chapter": 271,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "270-271"
+    },
+    {
+     "chapter": 262,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": true,
+     "first_episode": 192,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "flashback to 262"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "262 first appears in ep 192 '261-262' and ep 193 '262-264'; first_episode is the earlier. Ep 197 overlaps on 270."
+  }
+ ]
+}

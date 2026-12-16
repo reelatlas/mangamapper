@@ -1,0 +1,520 @@
+{
+ "series_id": "vampire-knight",
+ "lists": [
+  {
+   "episode": 4,
+   "sentence": "4-5 (5 partial, continues into ep 5)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 4,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "4-5"
+    },
+    {
+     "chapter": 5,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "continues into ep 5",
+     "read_from": "5 partial"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 5 begins '5 (tail)-7'."
+  },
+  {
+   "episode": 5,
+   "sentence": "5 (tail)-7 (7 partial)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 5,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "5 (tail)"
+    },
+    {
+     "chapter": 6,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "5 (tail)-7"
+    },
+    {
+     "chapter": 7,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7 (7 partial)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 4 has 5 as '5 partial, continues into ep 5'; ep 6 starts '7 (tail)'."
+  },
+  {
+   "episode": 6,
+   "sentence": "7 (tail)-9",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 7,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7 (tail)"
+    },
+    {
+     "chapter": 8,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7 (tail)-9"
+    },
+    {
+     "chapter": 9,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7 (tail)-9"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 9,
+   "sentence": "14-15 (15 partial)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 14,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "14-15"
+    },
+    {
+     "chapter": 15,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "15 partial"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 10,
+   "sentence": "15 (tail)-16",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 15,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "15 (tail)"
+    },
+    {
+     "chapter": 16,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "15 (tail)-16"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 13,
+   "sentence": "21-22",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 21,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "21-22"
+    },
+    {
+     "chapter": 22,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "21-22"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 14 re-treads 21 ('recap sliver') and 22 ('partial re-tread: Maria wakes'); the stored note says the ep 14 opener re-treads the aftermath of 21-22. Written as this list's own words say."
+  },
+  {
+   "episode": 14,
+   "sentence": "21 (recap sliver), 22 (partial re-tread: Maria wakes), 24",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 21,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": true,
+     "first_episode": 13,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "21 (recap sliver)"
+    },
+    {
+     "chapter": 22,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": true,
+     "first_episode": 13,
+     "work": null,
+     "volume": null,
+     "note": "partial re-tread: Maria wakes",
+     "read_from": "22 (partial re-tread: Maria wakes)"
+    },
+    {
+     "chapter": 24,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "24"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "21 is outside stored START 22 to END 24 but is a recap sliver (a scrap by its words), so few_pages. 23 is ep 16's."
+  },
+  {
+   "episode": 18,
+   "sentence": "30-31 (31 partial)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 30,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "30-31"
+    },
+    {
+     "chapter": 31,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "31 partial"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 19,
+   "sentence": "31 (tail), 33",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 31,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "31 (tail)"
+    },
+    {
+     "chapter": 33,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "33"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Stored note says ch 32 is never adapted by any episode; the sentence does not name 32."
+  },
+  {
+   "episode": 20,
+   "sentence": "34-35 (35 partial)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 34,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "34-35"
+    },
+    {
+     "chapter": 35,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "35 partial"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 21,
+   "sentence": "35 (tail)-36",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 35,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "35 (tail)"
+    },
+    {
+     "chapter": 36,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "35 (tail)-36"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 25,
+   "sentence": "41-43 (partial/rearranged: Artemis scythe ch 41, battle ch 42, senate destruction ch 43 grafted in)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 41,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "partial/rearranged",
+     "read_from": "Artemis scythe ch 41"
+    },
+    {
+     "chapter": 42,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "partial/rearranged",
+     "read_from": "battle ch 42"
+    },
+    {
+     "chapter": 43,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "grafted in",
+     "read_from": "senate destruction ch 43 grafted in"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "'partial/rearranged' stands before the three chapters; read as applying to 41 and 42, 43 a graft (moved_scene) by its words. Sean's eye on whether 41-42 are all partial."
+  },
+  {
+   "episode": 26,
+   "sentence": "44-46 (heavily condensed; final scene near-anime-original, parallels chs 47-49 outcomes)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 44,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "heavily condensed",
+     "read_from": "44-46 (heavily condensed"
+    },
+    {
+     "chapter": 45,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "heavily condensed",
+     "read_from": "44-46 (heavily condensed"
+    },
+    {
+     "chapter": 46,
+     "extent": "shortened",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "heavily condensed",
+     "read_from": "44-46 (heavily condensed"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 47,
+     "why": "named only as parallel to the near-anime-original final scene"
+    },
+    {
+     "chapter": 48,
+     "why": "named only as parallel to the near-anime-original final scene"
+    },
+    {
+     "chapter": 49,
+     "why": "named only as parallel to the near-anime-original final scene"
+    }
+   ],
+   "question": null,
+   "remark": null
+  }
+ ]
+}

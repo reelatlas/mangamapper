@@ -1,0 +1,1002 @@
+{
+  "series_id": "shadows-house",
+  "title": "SHADOWS HOUSE",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "The Shadow and Her Doll",
+      "episode_type": "canon",
+      "sentence": "1-7 (7 partial, concluded in ep 2)",
+      "wait": "worded_entry",
+      "why": "1-7 (7 partial, concluded in ep 2)",
+      "writer": "manual",
+      "start": 1,
+      "end": 7,
+      "notes": [],
+      "before": [],
+      "after": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "7 (tail)-12",
+          "start": 7,
+          "end": 12
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "13-16",
+          "start": 13,
+          "end": 16
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "7 (tail)-12",
+          "start": 7,
+          "end": 12,
+          "common": [
+            7
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 2,
+      "episode_title": "Outside the Room",
+      "episode_type": "canon",
+      "sentence": "7 (tail)-12",
+      "wait": "uncountable_entry",
+      "why": "7 (tail)-12 (no chapter span)",
+      "writer": "manual",
+      "start": 7,
+      "end": 12,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "20-21",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): fandom ep2 trivia: episode borrows elements from ch 20-21 ahead of their proper adaptation in eps 4-5"
+        },
+        {
+          "kind": "partial",
+          "chapters": "9",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): shadowscans (scanlator differences page) says ch 9 'The Desooting Room' was omitted/condensed in the anime even though the wiki assigns it to ep 2"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-7 (7 partial, concluded in ep 2)",
+          "start": 1,
+          "end": 7
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "13-16",
+          "start": 13,
+          "end": 16
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "17-20 (20 partial, concluded in ep 5)",
+          "start": 17,
+          "end": 20
+        }
+      ],
+      "partners": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-7 (7 partial, concluded in ep 2)",
+          "start": 1,
+          "end": 7,
+          "common": [
+            7
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 4,
+      "episode_title": "Watchers in the Night",
+      "episode_type": "canon",
+      "sentence": "17-20 (20 partial, concluded in ep 5)",
+      "wait": "worded_entry",
+      "why": "17-20 (20 partial, concluded in ep 5)",
+      "writer": "manual",
+      "start": 17,
+      "end": 20,
+      "notes": [],
+      "before": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "7 (tail)-12",
+          "start": 7,
+          "end": 12
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "13-16",
+          "start": 13,
+          "end": 16
+        }
+      ],
+      "after": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "20 (tail)-24 (24 partial, concluded in ep 6)",
+          "start": 20,
+          "end": 24
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "24 (tail)-28",
+          "start": 24,
+          "end": 28
+        }
+      ],
+      "partners": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "20 (tail)-24 (24 partial, concluded in ep 6)",
+          "start": 20,
+          "end": 24,
+          "common": [
+            20
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 5,
+      "episode_title": "The Debut",
+      "episode_type": "canon",
+      "sentence": "20 (tail)-24 (24 partial, concluded in ep 6)",
+      "wait": "uncountable_entry",
+      "why": "20 (tail)-24 (24 partial, concluded in ep 6) (no chapter span)",
+      "writer": "manual",
+      "start": 20,
+      "end": 24,
+      "notes": [],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "13-16",
+          "start": 13,
+          "end": 16
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "17-20 (20 partial, concluded in ep 5)",
+          "start": 17,
+          "end": 20
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "24 (tail)-28",
+          "start": 24,
+          "end": 28
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "29-32",
+          "start": 29,
+          "end": 32
+        }
+      ],
+      "partners": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "17-20 (20 partial, concluded in ep 5)",
+          "start": 17,
+          "end": 20,
+          "common": [
+            20
+          ]
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "24 (tail)-28",
+          "start": 24,
+          "end": 28,
+          "common": [
+            24
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 6,
+      "episode_title": "The Garden Labyrinth",
+      "episode_type": "canon",
+      "sentence": "24 (tail)-28",
+      "wait": "uncountable_entry",
+      "why": "24 (tail)-28 (no chapter span)",
+      "writer": "manual",
+      "start": 24,
+      "end": 28,
+      "notes": [],
+      "before": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "17-20 (20 partial, concluded in ep 5)",
+          "start": 17,
+          "end": 20
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "20 (tail)-24 (24 partial, concluded in ep 6)",
+          "start": 20,
+          "end": 24
+        }
+      ],
+      "after": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "29-32",
+          "start": 29,
+          "end": 32
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "33-36",
+          "start": 33,
+          "end": 36
+        }
+      ],
+      "partners": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "20 (tail)-24 (24 partial, concluded in ep 6)",
+          "start": 20,
+          "end": 24,
+          "common": [
+            24
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 10,
+      "episode_title": "The Final Pair",
+      "episode_type": "canon",
+      "sentence": "42-46 (46 partial, concluded in ep 11)",
+      "wait": "worded_entry",
+      "why": "42-46 (46 partial, concluded in ep 11)",
+      "writer": "manual",
+      "start": 42,
+      "end": 46,
+      "notes": [],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "33-36",
+          "start": 33,
+          "end": 36
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "37-41",
+          "start": 37,
+          "end": 41
+        }
+      ],
+      "after": [
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "46 (tail)-48 (48 sliver, bulk in ep 14), 51 (condensed; readapted fully in ep 15)",
+          "start": 46,
+          "end": 51
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "48-50 (50 partial, concluded in ep 15), 75 (post-credits flashforward)",
+          "start": 48,
+          "end": 50
+        }
+      ],
+      "partners": [
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "46 (tail)-48 (48 sliver, bulk in ep 14), 51 (condensed; readapted fully in ep 15)",
+          "start": 46,
+          "end": 51,
+          "common": [
+            46
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 11,
+      "episode_title": "The Dark Drink",
+      "episode_type": "mixed",
+      "sentence": "46 (tail)-48 (48 sliver, bulk in ep 14), 51 (condensed; readapted fully in ep 15)",
+      "wait": "worded_entry",
+      "why": "51 (condensed; readapted fully in ep 15)",
+      "writer": "manual",
+      "start": 46,
+      "end": 51,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "48-51",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ep 11 slivers ch 48, skips 49-50, condenses 51, then ends on anime-original scenes; S2 ep 14 rewinds to ch 48 and readapts 48-50 (ch 51 fully in ep 15)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "37-41",
+          "start": 37,
+          "end": 41
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "42-46 (46 partial, concluded in ep 11)",
+          "start": 42,
+          "end": 46
+        }
+      ],
+      "after": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "48-50 (50 partial, concluded in ep 15), 75 (post-credits flashforward)",
+          "start": 48,
+          "end": 50
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "50 (tail)-54 (54 partial, concluded in ep 16), 75 (flashbacks)",
+          "start": 50,
+          "end": 54
+        }
+      ],
+      "partners": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "42-46 (46 partial, concluded in ep 11)",
+          "start": 42,
+          "end": 46,
+          "common": [
+            46
+          ]
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "48-50 (50 partial, concluded in ep 15), 75 (post-credits flashforward)",
+          "start": 48,
+          "end": 50,
+          "common": [
+            48
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 14,
+      "episode_title": "Those Newly Come of Age",
+      "episode_type": "canon",
+      "sentence": "48-50 (50 partial, concluded in ep 15), 75 (post-credits flashforward)",
+      "wait": "worded_entry",
+      "why": "48-50 (50 partial, concluded in ep 15)",
+      "writer": "manual",
+      "start": 48,
+      "end": 50,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "75",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch 75 'The Promise' shown early as ep 14 post-credits and ep 15 flashbacks; properly adapted in ep 24"
+        }
+      ],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "42-46 (46 partial, concluded in ep 11)",
+          "start": 42,
+          "end": 46
+        },
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "46 (tail)-48 (48 sliver, bulk in ep 14), 51 (condensed; readapted fully in ep 15)",
+          "start": 46,
+          "end": 51
+        }
+      ],
+      "after": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "50 (tail)-54 (54 partial, concluded in ep 16), 75 (flashbacks)",
+          "start": 50,
+          "end": 54
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "54 (tail)-57 (57 partial, concluded in ep 17), 76 (flashbacks)",
+          "start": 54,
+          "end": 57
+        }
+      ],
+      "partners": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "50 (tail)-54 (54 partial, concluded in ep 16), 75 (flashbacks)",
+          "start": 50,
+          "end": 54,
+          "common": [
+            50,
+            75
+          ]
+        },
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "46 (tail)-48 (48 sliver, bulk in ep 14), 51 (condensed; readapted fully in ep 15)",
+          "start": 46,
+          "end": 51,
+          "common": [
+            48
+          ]
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "75-78 (75-76 partly pre-shown as flashbacks in eps 14-16)",
+          "start": 75,
+          "end": 78,
+          "common": [
+            75
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 15,
+      "episode_title": "The Best Star Bearer",
+      "episode_type": "canon",
+      "sentence": "50 (tail)-54 (54 partial, concluded in ep 16), 75 (flashbacks)",
+      "wait": "worded_entry",
+      "why": "75 (flashbacks)",
+      "writer": "manual",
+      "start": 50,
+      "end": 54,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "75",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch 75 'The Promise' shown early as ep 14 post-credits and ep 15 flashbacks; properly adapted in ep 24"
+        }
+      ],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "46 (tail)-48 (48 sliver, bulk in ep 14), 51 (condensed; readapted fully in ep 15)",
+          "start": 46,
+          "end": 51
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "48-50 (50 partial, concluded in ep 15), 75 (post-credits flashforward)",
+          "start": 48,
+          "end": 50
+        }
+      ],
+      "after": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "54 (tail)-57 (57 partial, concluded in ep 17), 76 (flashbacks)",
+          "start": 54,
+          "end": 57
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "57 (tail)-60 (60 partial, concluded in ep 18)",
+          "start": 57,
+          "end": 60
+        }
+      ],
+      "partners": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "48-50 (50 partial, concluded in ep 15), 75 (post-credits flashforward)",
+          "start": 48,
+          "end": 50,
+          "common": [
+            50,
+            75
+          ]
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "54 (tail)-57 (57 partial, concluded in ep 17), 76 (flashbacks)",
+          "start": 54,
+          "end": 57,
+          "common": [
+            54
+          ]
+        },
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "46 (tail)-48 (48 sliver, bulk in ep 14), 51 (condensed; readapted fully in ep 15)",
+          "start": 46,
+          "end": 51,
+          "common": [
+            51
+          ]
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "75-78 (75-76 partly pre-shown as flashbacks in eps 14-16)",
+          "start": 75,
+          "end": 78,
+          "common": [
+            75
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "A Great Cleaning",
+      "episode_type": "canon",
+      "sentence": "54 (tail)-57 (57 partial, concluded in ep 17), 76 (flashbacks)",
+      "wait": "worded_entry",
+      "why": "76 (flashbacks)",
+      "writer": "manual",
+      "start": 54,
+      "end": 57,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "76",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch 76 'Unfading Scars' shown early as ep 16 flashbacks; properly adapted in ep 24"
+        }
+      ],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "48-50 (50 partial, concluded in ep 15), 75 (post-credits flashforward)",
+          "start": 48,
+          "end": 50
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "50 (tail)-54 (54 partial, concluded in ep 16), 75 (flashbacks)",
+          "start": 50,
+          "end": 54
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "57 (tail)-60 (60 partial, concluded in ep 18)",
+          "start": 57,
+          "end": 60
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "60 (tail)-61",
+          "start": 60,
+          "end": 61
+        }
+      ],
+      "partners": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "50 (tail)-54 (54 partial, concluded in ep 16), 75 (flashbacks)",
+          "start": 50,
+          "end": 54,
+          "common": [
+            54
+          ]
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "57 (tail)-60 (60 partial, concluded in ep 18)",
+          "start": 57,
+          "end": 60,
+          "common": [
+            57
+          ]
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "75-78 (75-76 partly pre-shown as flashbacks in eps 14-16)",
+          "start": 75,
+          "end": 78,
+          "common": [
+            76
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "Potential Suspects",
+      "episode_type": "canon",
+      "sentence": "57 (tail)-60 (60 partial, concluded in ep 18)",
+      "wait": "uncountable_entry",
+      "why": "57 (tail)-60 (60 partial, concluded in ep 18) (no chapter span)",
+      "writer": "manual",
+      "start": 57,
+      "end": 60,
+      "notes": [],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "50 (tail)-54 (54 partial, concluded in ep 16), 75 (flashbacks)",
+          "start": 50,
+          "end": 54
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "54 (tail)-57 (57 partial, concluded in ep 17), 76 (flashbacks)",
+          "start": 54,
+          "end": 57
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "60 (tail)-61",
+          "start": 60,
+          "end": 61
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "62-64",
+          "start": 62,
+          "end": 64
+        }
+      ],
+      "partners": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "54 (tail)-57 (57 partial, concluded in ep 17), 76 (flashbacks)",
+          "start": 54,
+          "end": 57,
+          "common": [
+            57
+          ]
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "60 (tail)-61",
+          "start": 60,
+          "end": 61,
+          "common": [
+            60
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 18,
+      "episode_title": "A Midnight Meeting of Peers",
+      "episode_type": "canon",
+      "sentence": "60 (tail)-61",
+      "wait": "uncountable_entry",
+      "why": "60 (tail)-61 (no chapter span)",
+      "writer": "manual",
+      "start": 60,
+      "end": 61,
+      "notes": [],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "54 (tail)-57 (57 partial, concluded in ep 17), 76 (flashbacks)",
+          "start": 54,
+          "end": 57
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "57 (tail)-60 (60 partial, concluded in ep 18)",
+          "start": 57,
+          "end": 60
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "62-64",
+          "start": 62,
+          "end": 64
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "65-66, 67 (post-credits opening only)",
+          "start": 65,
+          "end": 66
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "57 (tail)-60 (60 partial, concluded in ep 18)",
+          "start": 57,
+          "end": 60,
+          "common": [
+            60
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 20,
+      "episode_title": "Individual Investigations",
+      "episode_type": "canon",
+      "sentence": "65-66, 67 (post-credits opening only)",
+      "wait": "worded_entry",
+      "why": "67 (post-credits opening only)",
+      "writer": "manual",
+      "start": 65,
+      "end": 66,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "67",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch 67 split: ep 20 post-credits opens it, ep 21 (title = ch 67 title) carries the bulk"
+        }
+      ],
+      "before": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "60 (tail)-61",
+          "start": 60,
+          "end": 61
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "62-64",
+          "start": 62,
+          "end": 64
+        }
+      ],
+      "after": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "67-68",
+          "start": 67,
+          "end": 68
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "69-71",
+          "start": 69,
+          "end": 71
+        }
+      ],
+      "partners": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "67-68",
+          "start": 67,
+          "end": 68,
+          "common": [
+            67
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 21,
+      "episode_title": "The Identity of Master Robe",
+      "episode_type": "canon",
+      "sentence": "67-68",
+      "wait": "shared_chapter",
+      "why": "67, also ep 20",
+      "writer": "manual",
+      "start": 67,
+      "end": 68,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "67",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch 67 split: ep 20 post-credits opens it, ep 21 (title = ch 67 title) carries the bulk"
+        }
+      ],
+      "before": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "62-64",
+          "start": 62,
+          "end": 64
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "65-66, 67 (post-credits opening only)",
+          "start": 65,
+          "end": 66
+        }
+      ],
+      "after": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "69-71",
+          "start": 69,
+          "end": 71
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "72-74",
+          "start": 72,
+          "end": 74
+        }
+      ],
+      "partners": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "65-66, 67 (post-credits opening only)",
+          "start": 65,
+          "end": 66,
+          "common": [
+            67
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "The Answer of the Two",
+      "episode_type": "canon",
+      "sentence": "75-78 (75-76 partly pre-shown as flashbacks in eps 14-16)",
+      "wait": "worded_entry",
+      "why": "75-78 (75-76 partly pre-shown as flashbacks in eps 14-16)",
+      "writer": "manual",
+      "start": 75,
+      "end": 78,
+      "notes": [],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "69-71",
+          "start": 69,
+          "end": 71
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "72-74",
+          "start": 72,
+          "end": 74
+        }
+      ],
+      "after": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "79-82",
+          "start": 79,
+          "end": 82
+        }
+      ],
+      "partners": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "54 (tail)-57 (57 partial, concluded in ep 17), 76 (flashbacks)",
+          "start": 54,
+          "end": 57,
+          "common": [
+            76
+          ]
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "50 (tail)-54 (54 partial, concluded in ep 16), 75 (flashbacks)",
+          "start": 50,
+          "end": 54,
+          "common": [
+            75
+          ]
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "48-50 (50 partial, concluded in ep 15), 75 (post-credits flashforward)",
+          "start": 48,
+          "end": 50,
+          "common": [
+            75
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

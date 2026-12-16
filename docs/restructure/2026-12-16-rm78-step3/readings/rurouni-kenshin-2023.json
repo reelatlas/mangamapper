@@ -1,0 +1,593 @@
+{
+ "series_id": "rurouni-kenshin-2023",
+ "lists": [
+  {
+   "episode": 25,
+   "sentence": "58, 59, 60 (p1-16); graft: 62 (p1-5)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 58,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "58"
+    },
+    {
+     "chapter": 59,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "59"
+    },
+    {
+     "chapter": 60,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 16,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "60 (p1-16)"
+    },
+    {
+     "chapter": 62,
+     "extent": "moved_scene",
+     "pages_from": 1,
+     "pages_to": 5,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "graft",
+     "read_from": "graft: 62 (p1-5)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "62 is outside stored START-END 58-60; read as a graft"
+  },
+  {
+   "episode": 26,
+   "sentence": "60 (p17-19 tail), 61, 62 (p6-17), 63; sliver: 64 (p1)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 60,
+     "extent": "partially_adapted",
+     "pages_from": 17,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "60 (p17-19 tail)"
+    },
+    {
+     "chapter": 61,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "61"
+    },
+    {
+     "chapter": 62,
+     "extent": "partially_adapted",
+     "pages_from": 6,
+     "pages_to": 17,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "62 (p6-17)"
+    },
+    {
+     "chapter": 63,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "63"
+    },
+    {
+     "chapter": 64,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 1,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "64 (p1)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "60 pp.17-19 is just before START 61; 64 p1 (the \"sliver\") is just after END 63. Ep 25 takes graft 62 (p1-5) (overlap)."
+  },
+  {
+   "episode": 27,
+   "sentence": "64 (p2-19), 65, 66",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 64,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "64 (p2-19)"
+    },
+    {
+     "chapter": 65,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "65"
+    },
+    {
+     "chapter": 66,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "66"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 26 takes 64 p1 as a sliver"
+  },
+  {
+   "episode": 31,
+   "sentence": "74, 75; graft: 76 (p6-8)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 74,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "74"
+    },
+    {
+     "chapter": 75,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "75"
+    },
+    {
+     "chapter": 76,
+     "extent": "moved_scene",
+     "pages_from": 6,
+     "pages_to": 8,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "graft",
+     "read_from": "76 (p6-8)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "76 p6-8 is a graft (moved_scene); ep 32 takes the rest of 76."
+  },
+  {
+   "episode": 32,
+   "sentence": "76 (p1-5, 9-18), 77, 78",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 76,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 5,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "76 (p1-5, 9-18)"
+    },
+    {
+     "chapter": 76,
+     "extent": "partially_adapted",
+     "pages_from": 9,
+     "pages_to": 18,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "76 (p1-5, 9-18)"
+    },
+    {
+     "chapter": 77,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "77"
+    },
+    {
+     "chapter": 78,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "78"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 31 grafts 76 p6-8"
+  },
+  {
+   "episode": 37,
+   "sentence": "88-90; graft: 91 (p3-5)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 88,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "88-90"
+    },
+    {
+     "chapter": 89,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "88-90"
+    },
+    {
+     "chapter": 90,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "88-90"
+    },
+    {
+     "chapter": 91,
+     "extent": "moved_scene",
+     "pages_from": 3,
+     "pages_to": 5,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "graft",
+     "read_from": "91 (p3-5)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "91 p3-5 is a graft (moved_scene); ep 38 takes the rest of 91."
+  },
+  {
+   "episode": 38,
+   "sentence": "91 (p1-2, 6-19), 92, 93",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 91,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 2,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "91 (p1-2, 6-19)"
+    },
+    {
+     "chapter": 91,
+     "extent": "partially_adapted",
+     "pages_from": 6,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "91 (p1-2, 6-19)"
+    },
+    {
+     "chapter": 92,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "92"
+    },
+    {
+     "chapter": 93,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "93"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 37 grafts 91 p3-5"
+  },
+  {
+   "episode": 39,
+   "sentence": "94, 95, 96 (p3-18)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 94,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "94"
+    },
+    {
+     "chapter": 95,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "95"
+    },
+    {
+     "chapter": 96,
+     "extent": "partially_adapted",
+     "pages_from": 3,
+     "pages_to": 18,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "96 (p3-18)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 40 opens on 96 p1-2"
+  },
+  {
+   "episode": 40,
+   "sentence": "96 (p1-2 cold open), 97, 98 (p1-6)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 96,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 2,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "cold open",
+     "read_from": "96 (p1-2 cold open)"
+    },
+    {
+     "chapter": 97,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "97"
+    },
+    {
+     "chapter": 98,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 6,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "98 (p1-6)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "96 p1-2 is just before START 97 (the cold-open words are kept in note; a row with pages is never few_pages)."
+  },
+  {
+   "episode": 41,
+   "sentence": "98 (p7-19)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 98,
+     "extent": "partially_adapted",
+     "pages_from": 7,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "98 (p7-19)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 40 takes 98 p1-6"
+  },
+  {
+   "episode": 45,
+   "sentence": "102; sliver: 103 (p9-12)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 102,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "102"
+    },
+    {
+     "chapter": 103,
+     "extent": "partially_adapted",
+     "pages_from": 9,
+     "pages_to": 12,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "103 (p9-12)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "103 p9-12 (the \"sliver\") is just after END 102."
+  },
+  {
+   "episode": 46,
+   "sentence": "103 (p1-9, 12-17), 104",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 103,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 9,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "103 (p1-9, 12-17)"
+    },
+    {
+     "chapter": 103,
+     "extent": "partially_adapted",
+     "pages_from": 12,
+     "pages_to": 17,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "103 (p1-9, 12-17)"
+    },
+    {
+     "chapter": 104,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "104"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 45 shows 103 p9-12; p9 is named by both"
+  }
+ ]
+}

@@ -1,0 +1,782 @@
+{
+  "series_id": "rurouni-kenshin-2023",
+  "title": "Rurouni Kenshin (2023)",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 25,
+      "episode_title": "To Kyoto",
+      "episode_type": "canon",
+      "sentence": "58, 59, 60 (p1-16); graft: 62 (p1-5)",
+      "wait": "worded_entry",
+      "why": "60 (p1-16)",
+      "writer": "manual",
+      "start": 58,
+      "end": 60,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "60-62",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Act 62 p1-5 (Tokaido-road opening) grafted into ep 25 ahead of order; ep 26 then runs 60 p17-19, 61, 62 p6-17, 63 and a 1-page Act 64 sliver"
+        }
+      ],
+      "before": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "50-54",
+          "start": 50,
+          "end": 54
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "55-57",
+          "start": 55,
+          "end": 57
+        }
+      ],
+      "after": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "60 (p17-19 tail), 61, 62 (p6-17), 63; sliver: 64 (p1)",
+          "start": 61,
+          "end": 63
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "64 (p2-19), 65, 66",
+          "start": 64,
+          "end": 66
+        }
+      ],
+      "partners": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "60 (p17-19 tail), 61, 62 (p6-17), 63; sliver: 64 (p1)",
+          "start": 61,
+          "end": 63,
+          "common": [
+            60,
+            62
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 26,
+      "episode_title": "On the East Sea Road",
+      "episode_type": "canon",
+      "sentence": "60 (p17-19 tail), 61, 62 (p6-17), 63; sliver: 64 (p1)",
+      "wait": "worded_entry",
+      "why": "60 (p17-19 tail)",
+      "writer": "manual",
+      "start": 61,
+      "end": 63,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "60-62",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Act 62 p1-5 (Tokaido-road opening) grafted into ep 25 ahead of order; ep 26 then runs 60 p17-19, 61, 62 p6-17, 63 and a 1-page Act 64 sliver"
+        }
+      ],
+      "before": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "55-57",
+          "start": 55,
+          "end": 57
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "58, 59, 60 (p1-16); graft: 62 (p1-5)",
+          "start": 58,
+          "end": 60
+        }
+      ],
+      "after": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "64 (p2-19), 65, 66",
+          "start": 64,
+          "end": 66
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "67-69",
+          "start": 67,
+          "end": 69
+        }
+      ],
+      "partners": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "58, 59, 60 (p1-16); graft: 62 (p1-5)",
+          "start": 58,
+          "end": 60,
+          "common": [
+            60,
+            62
+          ]
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "64 (p2-19), 65, 66",
+          "start": 64,
+          "end": 66,
+          "common": [
+            64
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 27,
+      "episode_title": "The Abandoned Village",
+      "episode_type": "canon",
+      "sentence": "64 (p2-19), 65, 66",
+      "wait": "worded_entry",
+      "why": "64 (p2-19)",
+      "writer": "manual",
+      "start": 64,
+      "end": 66,
+      "notes": [],
+      "before": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "58, 59, 60 (p1-16); graft: 62 (p1-5)",
+          "start": 58,
+          "end": 60
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "60 (p17-19 tail), 61, 62 (p6-17), 63; sliver: 64 (p1)",
+          "start": 61,
+          "end": 63
+        }
+      ],
+      "after": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "67-69",
+          "start": 67,
+          "end": 69
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "70-71",
+          "start": 70,
+          "end": 71
+        }
+      ],
+      "partners": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "60 (p17-19 tail), 61, 62 (p6-17), 63; sliver: 64 (p1)",
+          "start": 61,
+          "end": 63,
+          "common": [
+            64
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 31,
+      "episode_title": "Arrival in Kyoto",
+      "episode_type": "canon",
+      "sentence": "74, 75; graft: 76 (p6-8)",
+      "wait": "uncountable_entry",
+      "why": "graft: 76 (p6-8) (no chapter span)",
+      "writer": "manual",
+      "start": 74,
+      "end": 75,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "76",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Act 76 p6-8 pulled forward into ep 31; ep 32 adapts the rest of 76 (p1-5, 9-18)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "70-71",
+          "start": 70,
+          "end": 71
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "72-73",
+          "start": 72,
+          "end": 73
+        }
+      ],
+      "after": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "76 (p1-5, 9-18), 77, 78",
+          "start": 76,
+          "end": 78
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "79-81",
+          "start": 79,
+          "end": 81
+        }
+      ],
+      "partners": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "76 (p1-5, 9-18), 77, 78",
+          "start": 76,
+          "end": 78,
+          "common": [
+            76
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 32,
+      "episode_title": "Chō of the Ten Swords",
+      "episode_type": "canon",
+      "sentence": "76 (p1-5, 9-18), 77, 78",
+      "wait": "worded_entry",
+      "why": "76 (p1-5, 9-18)",
+      "writer": "manual",
+      "start": 76,
+      "end": 78,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "76",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Act 76 p6-8 pulled forward into ep 31; ep 32 adapts the rest of 76 (p1-5, 9-18)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "72-73",
+          "start": 72,
+          "end": 73
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "74, 75; graft: 76 (p6-8)",
+          "start": 74,
+          "end": 75
+        }
+      ],
+      "after": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "79-81",
+          "start": 79,
+          "end": 81
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "81",
+          "start": 81,
+          "end": 81
+        }
+      ],
+      "partners": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "74, 75; graft: 76 (p6-8)",
+          "start": 74,
+          "end": 75,
+          "common": [
+            76
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 37,
+      "episode_title": "Aoshi vs. Okina",
+      "episode_type": "canon",
+      "sentence": "88-90; graft: 91 (p3-5)",
+      "wait": "uncountable_entry",
+      "why": "graft: 91 (p3-5) (no chapter span)",
+      "writer": "manual",
+      "start": 88,
+      "end": 90,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "91",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Act 91 p3-5 pulled forward into ep 37; ep 38 adapts 91 p1-2, 6-19"
+        }
+      ],
+      "before": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "82-84",
+          "start": 82,
+          "end": 84
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "85-87",
+          "start": 85,
+          "end": 87
+        }
+      ],
+      "after": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "91 (p1-2, 6-19), 92, 93",
+          "start": 91,
+          "end": 93
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "94, 95, 96 (p3-18)",
+          "start": 94,
+          "end": 96
+        }
+      ],
+      "partners": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "91 (p1-2, 6-19), 92, 93",
+          "start": 91,
+          "end": 93,
+          "common": [
+            91
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 38,
+      "episode_title": "Misao's Decision",
+      "episode_type": "canon",
+      "sentence": "91 (p1-2, 6-19), 92, 93",
+      "wait": "worded_entry",
+      "why": "91 (p1-2, 6-19)",
+      "writer": "manual",
+      "start": 91,
+      "end": 93,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "91",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Act 91 p3-5 pulled forward into ep 37; ep 38 adapts 91 p1-2, 6-19"
+        }
+      ],
+      "before": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "85-87",
+          "start": 85,
+          "end": 87
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "88-90; graft: 91 (p3-5)",
+          "start": 88,
+          "end": 90
+        }
+      ],
+      "after": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "94, 95, 96 (p3-18)",
+          "start": 94,
+          "end": 96
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "96 (p1-2 cold open), 97, 98 (p1-6)",
+          "start": 97,
+          "end": 98
+        }
+      ],
+      "partners": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "88-90; graft: 91 (p3-5)",
+          "start": 88,
+          "end": 90,
+          "common": [
+            91
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 39,
+      "episode_title": "Between Life and Death",
+      "episode_type": "canon",
+      "sentence": "94, 95, 96 (p3-18)",
+      "wait": "worded_entry",
+      "why": "96 (p3-18)",
+      "writer": "manual",
+      "start": 94,
+      "end": 96,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "96",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Act 96 p1-2 held back to open ep 40; ep 39 adapts 96 p3-18"
+        }
+      ],
+      "before": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "88-90; graft: 91 (p3-5)",
+          "start": 88,
+          "end": 90
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "91 (p1-2, 6-19), 92, 93",
+          "start": 91,
+          "end": 93
+        }
+      ],
+      "after": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "96 (p1-2 cold open), 97, 98 (p1-6)",
+          "start": 97,
+          "end": 98
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "98 (p7-19)",
+          "start": 98,
+          "end": 98
+        }
+      ],
+      "partners": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "96 (p1-2 cold open), 97, 98 (p1-6)",
+          "start": 97,
+          "end": 98,
+          "common": [
+            96
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 40,
+      "episode_title": "The Ten Swords Summoned",
+      "episode_type": "canon",
+      "sentence": "96 (p1-2 cold open), 97, 98 (p1-6)",
+      "wait": "worded_entry",
+      "why": "96 (p1-2 cold open)",
+      "writer": "manual",
+      "start": 97,
+      "end": 98,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "98",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Act 98 split across two episodes (ep 40 p1-6, ep 41 p7-19); ep 41 padded with anime-original police-station and Shishio-army scenes"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "96",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Act 96 p1-2 held back to open ep 40; ep 39 adapts 96 p3-18"
+        }
+      ],
+      "before": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "91 (p1-2, 6-19), 92, 93",
+          "start": 91,
+          "end": 93
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "94, 95, 96 (p3-18)",
+          "start": 94,
+          "end": 96
+        }
+      ],
+      "after": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "98 (p7-19)",
+          "start": 98,
+          "end": 98
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "99",
+          "start": 99,
+          "end": 99
+        }
+      ],
+      "partners": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "94, 95, 96 (p3-18)",
+          "start": 94,
+          "end": 96,
+          "common": [
+            96
+          ]
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "98 (p7-19)",
+          "start": 98,
+          "end": 98,
+          "common": [
+            98
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 41,
+      "episode_title": "The Other Objective",
+      "episode_type": "canon",
+      "sentence": "98 (p7-19)",
+      "wait": "worded_entry",
+      "why": "98 (p7-19)",
+      "writer": "manual",
+      "start": 98,
+      "end": 98,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "98",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Act 98 split across two episodes (ep 40 p1-6, ep 41 p7-19); ep 41 padded with anime-original police-station and Shishio-army scenes"
+        }
+      ],
+      "before": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "94, 95, 96 (p3-18)",
+          "start": 94,
+          "end": 96
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "96 (p1-2 cold open), 97, 98 (p1-6)",
+          "start": 97,
+          "end": 98
+        }
+      ],
+      "after": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "99",
+          "start": 99,
+          "end": 99
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "100-101",
+          "start": 100,
+          "end": 101
+        }
+      ],
+      "partners": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "96 (p1-2 cold open), 97, 98 (p1-6)",
+          "start": 97,
+          "end": 98,
+          "common": [
+            98
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 45,
+      "episode_title": "",
+      "episode_type": "canon",
+      "sentence": "102; sliver: 103 (p9-12)",
+      "wait": "uncountable_entry",
+      "why": "sliver: 103 (p9-12) (no chapter span)",
+      "writer": "manual",
+      "start": 102,
+      "end": 102,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "100-102",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Great Kyoto Fire trilogy heavily expands Acts 100-102 with anime-original battles (Aoshi boards the Rengoku and duels Kenshin under Shishio's eyes — a major manga deviation); ep 44 adapts no chapters at all"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "103",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Act 103 p9-12 (morning-after coda) shown in ep 45; ep 46 adapts 103 p1-9, 12-17 plus 104"
+        }
+      ],
+      "before": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "99",
+          "start": 99,
+          "end": 99
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "100-101",
+          "start": 100,
+          "end": 101
+        }
+      ],
+      "after": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "103 (p1-9, 12-17), 104",
+          "start": 103,
+          "end": 104
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "105-106",
+          "start": 105,
+          "end": 106
+        }
+      ],
+      "partners": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "103 (p1-9, 12-17), 104",
+          "start": 103,
+          "end": 104,
+          "common": [
+            103
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 46,
+      "episode_title": "Tears",
+      "episode_type": "canon",
+      "sentence": "103 (p1-9, 12-17), 104",
+      "wait": "worded_entry",
+      "why": "103 (p1-9, 12-17)",
+      "writer": "manual",
+      "start": 103,
+      "end": 104,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "103",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Act 103 p9-12 (morning-after coda) shown in ep 45; ep 46 adapts 103 p1-9, 12-17 plus 104"
+        }
+      ],
+      "before": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "100-101",
+          "start": 100,
+          "end": 101
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "102; sliver: 103 (p9-12)",
+          "start": 102,
+          "end": 102
+        }
+      ],
+      "after": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "105-106",
+          "start": 105,
+          "end": 106
+        }
+      ],
+      "partners": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "102; sliver: 103 (p9-12)",
+          "start": 102,
+          "end": 102,
+          "common": [
+            103
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

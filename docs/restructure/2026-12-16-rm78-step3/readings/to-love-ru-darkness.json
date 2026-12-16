@@ -1,0 +1,521 @@
+{
+ "series_id": "to-love-ru-darkness",
+ "lists": [
+  {
+   "episode": 2,
+   "sentence": "2, 3 (first half)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 2,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "2"
+    },
+    {
+     "chapter": 3,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "3 (first half)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 3,
+   "sentence": "3 (second half: Psycho Dive dream, Mea learns of the harem plan), 4",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 3,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "3 (second half: Psycho Dive dream, Mea learns of the harem plan)"
+    },
+    {
+     "chapter": 4,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "4"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 2 takes 3 (first half), so ch 3 is split."
+  },
+  {
+   "episode": 5,
+   "sentence": "7, 8 (most)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 7,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7"
+    },
+    {
+     "chapter": 8,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "8 (most)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 6 takes the tail of 8."
+  },
+  {
+   "episode": 6,
+   "sentence": "8 (tail: Momo's lesson to Riko, Mea joins the harem plan), 9",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 8,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "8 (tail: Momo's lesson to Riko, Mea joins the harem plan)"
+    },
+    {
+     "chapter": 9,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "9"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 8,
+   "sentence": "12, First Love (vol 3 bonus chapter)",
+   "outcome": "needs_research",
+   "rows": [],
+   "left_out": [],
+   "question": "Which chapter number does the vol 3 bonus chapter \"First Love\" take, and is it a whole chapter in this episode? The sentence names it only by title, so it cannot be a row.",
+   "remark": "Ch 12 alone reads as whole; the bonus chapter has no number in the sentence."
+  },
+  {
+   "episode": 9,
+   "sentence": "13, 11",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 13,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "13"
+    },
+    {
+     "chapter": 11,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "11"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 11 is outside the stored 13-13 and the sentence writes it bare, so it stays whole: the list jumps. The notes say it is placed at the end of ep 9."
+  },
+  {
+   "episode": 10,
+   "sentence": "14, 15 (most)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 14,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "14"
+    },
+    {
+     "chapter": 15,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "15 (most)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 11 takes the tail of 15."
+  },
+  {
+   "episode": 11,
+   "sentence": "15 (tail), 16 (with ch11's final pages at Mea's apartment grafted into the apartment-remodel scene)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 15,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "15 (tail)"
+    },
+    {
+     "chapter": 16,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "16"
+    },
+    {
+     "chapter": 11,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "ch11's final pages at Mea's apartment grafted into the apartment-remodel scene"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 9 shows ch 11 whole; the final pages are reused here as a graft."
+  },
+  {
+   "episode": 12,
+   "sentence": "Room (vol 4 bonus chapter), 17",
+   "outcome": "needs_research",
+   "rows": [],
+   "left_out": [],
+   "question": "Which chapter number does the vol 4 bonus chapter \"Room\" take, and how much of it does the episode use? The sentence names it only by title.",
+   "remark": "Ch 17 alone reads as whole; the bonus chapter has no number in the sentence."
+  },
+  {
+   "episode": 14,
+   "sentence": "20 (first half), 27, 20 (second half)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 20,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "20 (first half)"
+    },
+    {
+     "chapter": 27,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "27"
+    },
+    {
+     "chapter": 20,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "20 (second half)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 27 is outside the stored 20-20 and written bare, so it stays whole (the notes call it a graft between the two halves of 20)."
+  },
+  {
+   "episode": 17,
+   "sentence": "Adhesion Panic (vol 12 bonus chapter), 25",
+   "outcome": "needs_research",
+   "rows": [],
+   "left_out": [],
+   "question": "Which chapter number does the vol 12 bonus chapter \"Adhesion Panic\" take, and how much of it does the episode use? The sentence names it only by title.",
+   "remark": "Ch 25 alone reads as whole; the bonus chapter has no number in the sentence."
+  },
+  {
+   "episode": 18,
+   "sentence": "29, Bath (vol 12 bonus chapter)",
+   "outcome": "needs_research",
+   "rows": [],
+   "left_out": [],
+   "question": "Which chapter number does the vol 12 bonus chapter \"Bath\" take, and how much of it does the episode use? The sentence names it only by title.",
+   "remark": "Ch 29 alone reads as whole; the bonus chapter has no number in the sentence."
+  },
+  {
+   "episode": 20,
+   "sentence": "31-32, 33 (most)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 31,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "31-32"
+    },
+    {
+     "chapter": 32,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "31-32"
+    },
+    {
+     "chapter": 33,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "33 (most)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 21 takes the tail of 33."
+  },
+  {
+   "episode": 21,
+   "sentence": "33 (tail: Rin thanks Rito), 34-35",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 33,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "33 (tail: Rin thanks Rito)"
+    },
+    {
+     "chapter": 34,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "34-35"
+    },
+    {
+     "chapter": 35,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "34-35"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 23,
+   "sentence": "39, 38 (fragments: school scene and the Mikado/Yami first-meeting dialogue, relocated to the nurse's office), 40 (first third)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 39,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "39"
+    },
+    {
+     "chapter": 38,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "fragments: school scene and the Mikado/Yami first-meeting dialogue, relocated to the nurse's office",
+     "read_from": "38 (fragments: school scene and the Mikado/Yami first-meeting dialogue, relocated to the nurse's office)"
+    },
+    {
+     "chapter": 40,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "first third",
+     "read_from": "40 (first third)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 38 sits just before START 39, the episode's own boundary; the relocation is of the scenes inside the nurse's office, not of the chapter. Ep 24 has 40 (rest ...)."
+  },
+  {
+   "episode": 24,
+   "sentence": "40 (rest: Darkness's rampage at the pool, principal to Antarctica), 41-42",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 40,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "40 (rest: Darkness's rampage at the pool, principal to Antarctica)"
+    },
+    {
+     "chapter": 41,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "41-42"
+    },
+    {
+     "chapter": 42,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "41-42"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  }
+ ]
+}

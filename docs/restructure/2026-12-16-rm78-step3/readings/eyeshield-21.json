@@ -1,0 +1,857 @@
+{
+ "series_id": "eyeshield-21",
+ "lists": [
+  {
+   "episode": 5,
+   "sentence": "10-12",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 10,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "10-12"
+    },
+    {
+     "chapter": 11,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "10-12"
+    },
+    {
+     "chapter": 12,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "10-12"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 12 is bare in ep 6 (12-15) as well; both lists write it whole."
+  },
+  {
+   "episode": 6,
+   "sentence": "12-15",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 12,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "12-15"
+    },
+    {
+     "chapter": 13,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "12-15"
+    },
+    {
+     "chapter": 14,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "12-15"
+    },
+    {
+     "chapter": 15,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "12-15"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 12 is bare in ep 5 (10-12) as well."
+  },
+  {
+   "episode": 9,
+   "sentence": "21-24",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 21,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "21-24"
+    },
+    {
+     "chapter": 22,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "21-24"
+    },
+    {
+     "chapter": 23,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "21-24"
+    },
+    {
+     "chapter": 24,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "21-24"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 23,
+   "sentence": "53, 58-60 (chs 54-57 skipped here - Musashi's introduction - and backfilled whole at ep 43)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 53,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "53"
+    },
+    {
+     "chapter": 58,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "58-60"
+    },
+    {
+     "chapter": 59,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "58-60"
+    },
+    {
+     "chapter": 60,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "58-60"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 54,
+     "why": "skipped here, backfilled whole at ep 43"
+    },
+    {
+     "chapter": 55,
+     "why": "skipped here, backfilled whole at ep 43"
+    },
+    {
+     "chapter": 56,
+     "why": "skipped here, backfilled whole at ep 43"
+    },
+    {
+     "chapter": 57,
+     "why": "skipped here, backfilled whole at ep 43"
+    }
+   ],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 26,
+   "sentence": "68-71 (ch 71 only its opening: the torn passports and the decision to fly to the USA)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 68,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "68-71"
+    },
+    {
+     "chapter": 69,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "68-71"
+    },
+    {
+     "chapter": 70,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "68-71"
+    },
+    {
+     "chapter": 71,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "68-71 (ch 71 only its opening: the torn passports and the decision to fly to the USA)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 31,
+   "sentence": "78, 80-81 (ch 79 held back to ep 32)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 78,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "78"
+    },
+    {
+     "chapter": 80,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "80-81"
+    },
+    {
+     "chapter": 81,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "80-81"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 79,
+     "why": "held back to ep 32"
+    }
+   ],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 32,
+   "sentence": "79",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 79,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "79"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 31 says ch 79 was held back to ep 32."
+  },
+  {
+   "episode": 34,
+   "sentence": "84-85 (ch 85 shared with ep 35)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 84,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "84-85"
+    },
+    {
+     "chapter": 85,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "84-85 (ch 85 shared with ep 35)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 85 split at the boundary; ep 35 words: \"ch 85's closing pages - the march restarting with Taki and Suzuna added - open this episode\"."
+  },
+  {
+   "episode": 35,
+   "sentence": "85-86 (ch 85's closing pages - the march restarting with Taki and Suzuna added - open this episode)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 85,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "85-86 (ch 85's closing pages - the march restarting with Taki and Suzuna added - open this episode)"
+    },
+    {
+     "chapter": 86,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "85-86"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 34 says \"ch 85 shared with ep 35\"; here only the closing pages, a scrap, so few_pages."
+  },
+  {
+   "episode": 38,
+   "sentence": "89-90 (ch 89 shared with ep 39, which carries Suzuna's cheer-captain appointment)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 89,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "89-90 (ch 89 shared with ep 39, which carries Suzuna's cheer-captain appointment)"
+    },
+    {
+     "chapter": 90,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "89-90"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 89 shared with ep 39 by its own words; note also says the anime shows ch 91 in ep 37, inverting manga order."
+  },
+  {
+   "episode": 43,
+   "sentence": "54-57 (backfill of chapters skipped at eps 22-24; anime-original Fall-Tournament framing and a Bando/Kotaro appearance added)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 54,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "54-57"
+    },
+    {
+     "chapter": 55,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "54-57"
+    },
+    {
+     "chapter": 56,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "54-57"
+    },
+    {
+     "chapter": 57,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "54-57"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 23 says chs 54-57 were skipped there and backfilled whole here."
+  },
+  {
+   "episode": 55,
+   "sentence": "112 (pp.20-24, the closing pages: Mizumachi's taunt about Komusubi, restaged as a street meeting after the Dokubari game), 113",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 112,
+     "extent": "partially_adapted",
+     "pages_from": 20,
+     "pages_to": 24,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "the closing pages: restaged as a street meeting",
+     "read_from": "112 (pp.20-24, the closing pages: Mizumachi's taunt about Komusubi, restaged as a street meeting after the Dokubari game)"
+    },
+    {
+     "chapter": 113,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "113"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "112 is just before START 113; ep 57 takes 112 (pp.5-19)."
+  },
+  {
+   "episode": 57,
+   "sentence": "111 (pp.6-19), 112 (pp.5-19)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 111,
+     "extent": "partially_adapted",
+     "pages_from": 6,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "111 (pp.6-19)"
+    },
+    {
+     "chapter": 112,
+     "extent": "partially_adapted",
+     "pages_from": 5,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "112 (pp.5-19)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 55 takes ch 112 pp.20-24; the pages here do not overlap."
+  },
+  {
+   "episode": 60,
+   "sentence": "122-123 (ch 123's game beats only: Kakei's 'block everyone but Eyeshield 21' counter, Hiruma's long pass to Taki, Monta's touchdown for the 12-10 first lead; ch 123's Mizumachi flashback pages are held back to ep 61)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 122,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "122-123"
+    },
+    {
+     "chapter": 123,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "122-123 (ch 123's game beats only: Kakei's 'block everyone but Eyeshield 21' counter, Hiruma's long pass to Taki, Monta's touchdown for the 12-10 first lead; ch 123's Mizumachi flashback pages are held back to ep 61)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 10,
+     "why": "a score (12-10), not a chapter"
+    },
+    {
+     "chapter": 12,
+     "why": "a score (12-10), not a chapter"
+    },
+    {
+     "chapter": 21,
+     "why": "part of the name Eyeshield 21, not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "Ch 123 game beats only; ep 61 carries the flashback pages (manga pp 13-21)."
+  },
+  {
+   "episode": 61,
+   "sentence": "123 (the 'And One Year Later' pages: Mizumachi's middle-school swimming past and the team-mates who abandoned his standard - manga pp 13-21 of the chapter, played here AFTER the comeback the manga puts them before; the post-comeback stalemate that frames them is ch 124's opening)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 123,
+     "extent": "partially_adapted",
+     "pages_from": 13,
+     "pages_to": 21,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "123 (the 'And One Year Later' pages: Mizumachi's middle-school swimming past and the team-mates who abandoned his standard - manga pp 13-21 of the chapter, played here AFTER the comeback the manga puts them before; the post-comeback stalemate that frames them is ch 124's opening)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 124,
+     "why": "named as the opening of the stalemate that frames the flashback; ch 124 is ep 62's"
+    }
+   ],
+   "question": null,
+   "remark": "Pages 13-21 taken from the words 'manga pp 13-21 of the chapter'. Ep 60 has the game beats of ch 123; the framing stalemate is ch 124's opening (ep 62 lists 124)."
+  },
+  {
+   "episode": 62,
+   "sentence": "124",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 124,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "124"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 61 words say the stalemate framing its flashback is ch 124's opening; a scrap elsewhere, so 124 stays whole."
+  },
+  {
+   "episode": 70,
+   "sentence": "140-142 (Musashi's return removed)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 140,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "140-142"
+    },
+    {
+     "chapter": 141,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "140-142"
+    },
+    {
+     "chapter": 142,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "140-142"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Words: Musashi's return removed (relocated to eps 82-83 per the note); chs 141-142 still listed."
+  },
+  {
+   "episode": 88,
+   "sentence": "100 (partial - selected 4-koma strips only)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 100,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "selected 4-koma strips only",
+     "read_from": "100 (partial - selected 4-koma strips only)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 101,
+   "sentence": "168-169",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 168,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "168-169"
+    },
+    {
+     "chapter": 169,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "168-169"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 106 lists ch 169 bare too."
+  },
+  {
+   "episode": 106,
+   "sentence": "169-170; flashback 50-51",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 169,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "169-170"
+    },
+    {
+     "chapter": 170,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "169-170"
+    },
+    {
+     "chapter": 50,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "flashback 50-51"
+    },
+    {
+     "chapter": 51,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "flashback 50-51"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Chs 50-51 are a flashback (outside START 169 to END 170); words do not say it re-shows an earlier episode. Ep 101 lists 169 bare too."
+  }
+ ]
+}

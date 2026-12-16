@@ -1,0 +1,51 @@
+{
+ "series_id": "to-the-abandoned-sacred-beasts",
+ "lists": [
+  {
+   "episode": 12,
+   "sentence": "28-30 (ch 30 partial — the episode stops before the chapter's closing beats)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 28,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "28-30"
+    },
+    {
+     "chapter": 29,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "28-30"
+    },
+    {
+     "chapter": 30,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "ch 30 partial — the episode stops before the chapter's closing beats"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "The notes say the closing scene is lifted from much earlier in the manga; the sentence names no such chapter, so it is not a row."
+  }
+ ]
+}

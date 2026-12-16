@@ -1,0 +1,769 @@
+{
+ "series_id": "black-butler",
+ "lists": [
+  {
+   "episode": 48,
+   "sentence": "69-70",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 69,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "69-70"
+    },
+    {
+     "chapter": 70,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "69-70"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 49 has \"70 (one relocated scene)\" and the note says the Ciel-McMillan conversation of ch 70 moved from ep 48 to ep 49: ch 70 is split, partially_adapted here"
+  },
+  {
+   "episode": 49,
+   "sentence": "70 (one relocated scene), 71, 72 (p.1-5)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 70,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "one relocated scene",
+     "read_from": "70 (one relocated scene)"
+    },
+    {
+     "chapter": 71,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "71"
+    },
+    {
+     "chapter": 72,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 5,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "72 (p.1-5)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "70 is next to START 71 but the words say relocated (note: moved from ep 48 block), so a moved scene."
+  },
+  {
+   "episode": 50,
+   "sentence": "72 (p.6-end), 73",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 72,
+     "extent": "partially_adapted",
+     "pages_from": 6,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "72 (p.6-end)"
+    },
+    {
+     "chapter": 73,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "73"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 49 has \"72 (p.1-5)\"; \"p.6-end\" read as from p.6"
+  },
+  {
+   "episode": 51,
+   "sentence": "74, 75 (p.1-16)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 74,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "74"
+    },
+    {
+     "chapter": 75,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 16,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "75 (p.1-16)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 52,
+   "sentence": "75 (p.17-end), 76-77",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 75,
+     "extent": "partially_adapted",
+     "pages_from": 17,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "75 (p.17-end)"
+    },
+    {
+     "chapter": 76,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "76-77"
+    },
+    {
+     "chapter": 77,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "76-77"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 53,
+   "sentence": "78-80 (ch80 all but its final pages)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 78,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "78-80"
+    },
+    {
+     "chapter": 79,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "78-80"
+    },
+    {
+     "chapter": 80,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "all but its final pages",
+     "read_from": "78-80 (ch80 all but its final pages)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 54 has \"80 (final pages)\""
+  },
+  {
+   "episode": 54,
+   "sentence": "80 (final pages), 81",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 80,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "final pages",
+     "read_from": "80 (final pages)"
+    },
+    {
+     "chapter": 81,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "81"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ch 80 lies outside stored START-END 81-81; read as a scrap by its words; ep 53 has the rest"
+  },
+  {
+   "episode": 55,
+   "sentence": "82, 83 (first half)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 82,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "82"
+    },
+    {
+     "chapter": 83,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "first half",
+     "read_from": "83 (first half)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 56,
+   "sentence": "83 (second half), 84",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 83,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "second half",
+     "read_from": "83 (second half)"
+    },
+    {
+     "chapter": 84,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "84"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 57,
+   "sentence": "85, 86 (opening pages: the German werewolf-forest prologue, as the closing/teaser scene)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 85,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "85"
+    },
+    {
+     "chapter": 86,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "opening pages: the German werewolf-forest prologue, as the closing/teaser scene",
+     "read_from": "86 (opening pages: the German werewolf-forest prologue, as the closing/teaser scene)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ch 86 lies outside stored START-END 85-85; ep 58 has 86 in full"
+  },
+  {
+   "episode": 58,
+   "sentence": "86-87, 88 (p.1-11)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 86,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "86-87"
+    },
+    {
+     "chapter": 87,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "86-87"
+    },
+    {
+     "chapter": 88,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 11,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "88 (p.1-11)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 57 takes only the opening pages of 86 as a teaser"
+  },
+  {
+   "episode": 59,
+   "sentence": "88 (p.12-27), 89 (p.1-32)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 88,
+     "extent": "partially_adapted",
+     "pages_from": 12,
+     "pages_to": 27,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "88 (p.12-27)"
+    },
+    {
+     "chapter": 89,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 32,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "89 (p.1-32)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 60,
+   "sentence": "89 (p.33-37), 90, 91 (p.1-10)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 89,
+     "extent": "partially_adapted",
+     "pages_from": 33,
+     "pages_to": 37,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "89 (p.33-37)"
+    },
+    {
+     "chapter": 90,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "90"
+    },
+    {
+     "chapter": 91,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 10,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "91 (p.1-10)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 61,
+   "sentence": "91 (p.11-28), 92 (p.1-22)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 91,
+     "extent": "partially_adapted",
+     "pages_from": 11,
+     "pages_to": 28,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "91 (p.11-28)"
+    },
+    {
+     "chapter": 92,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 22,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "92 (p.1-22)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 62,
+   "sentence": "92 (p.22-35), 93",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 92,
+     "extent": "partially_adapted",
+     "pages_from": 22,
+     "pages_to": 35,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "92 (p.22-35)"
+    },
+    {
+     "chapter": 93,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "93"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "p.22 of ch 92 is also the last page of ep 61's stretch"
+  },
+  {
+   "episode": 66,
+   "sentence": "100, 101 (p.1-15)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 100,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "100"
+    },
+    {
+     "chapter": 101,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 15,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "101 (p.1-15)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "p.15 of ch 101 is also the first page of ep 67's stretch"
+  },
+  {
+   "episode": 67,
+   "sentence": "101 (p.15-26), 102, 103 (C-part only: opening page(s) before the reaper-genealogy reveal)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 101,
+     "extent": "partially_adapted",
+     "pages_from": 15,
+     "pages_to": 26,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "101 (p.15-26)"
+    },
+    {
+     "chapter": 102,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "102"
+    },
+    {
+     "chapter": 103,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "C-part only: opening page(s) before the reaper-genealogy reveal",
+     "read_from": "103 (C-part only: opening page(s) before the reaper-genealogy reveal)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 68 has \"103-104\" bare; the scrap of 103 here changes nothing there"
+  },
+  {
+   "episode": 68,
+   "sentence": "103-104",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 103,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "103-104"
+    },
+    {
+     "chapter": 104,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "103-104"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "ep 67 takes only opening page(s) of 103"
+  },
+  {
+   "episode": 69,
+   "sentence": "105-106, 107 (p.1-15)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 105,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "105-106"
+    },
+    {
+     "chapter": 106,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "105-106"
+    },
+    {
+     "chapter": 107,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 15,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "107 (p.1-15)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 70,
+   "sentence": "107 (p.16-38), 108",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 107,
+     "extent": "partially_adapted",
+     "pages_from": 16,
+     "pages_to": 38,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "107 (p.16-38)"
+    },
+    {
+     "chapter": 108,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "108"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "note: wiki.gg claims a single page of ch 109 was animated; not in the sentence"
+  }
+ ]
+}

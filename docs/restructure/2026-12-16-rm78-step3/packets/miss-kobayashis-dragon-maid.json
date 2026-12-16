@@ -1,0 +1,282 @@
+{
+  "series_id": "miss-kobayashis-dragon-maid",
+  "title": "Miss Kobayashi's Dragon Maid",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 3,
+      "episode_title": "Start of a New Life! (That Doesn't Go Well, Of Course)",
+      "episode_type": "mixed",
+      "sentence": "11, 22, 8, 40 (elements)",
+      "wait": "worded_entry",
+      "why": "40 (elements)",
+      "writer": "manual",
+      "start": 11,
+      "end": 40,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "8, 11, 22, 40 (elements)",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Batch-9 ambiguous three-list zone resolved: this list belongs to ep3. In-episode order 11 → 22 → 8(party) with ch-40 elements woven in; ch 40 proper is finale material."
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 1
+        }
+      ],
+      "after": [
+        {
+          "episode": 4,
+          "episode_type": "mixed",
+          "sentence": "13, 21",
+          "start": 13,
+          "end": 21
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "14-15, 18",
+          "start": 14,
+          "end": 18
+        }
+      ],
+      "partners": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "40, 48, Elma OL ch 6",
+          "start": 40,
+          "end": 48,
+          "common": [
+            40
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 12,
+      "episode_title": "Tohru and Kobayashi's Impactful Meeting! (We're Raising the Bar on Ourselves)",
+      "episode_type": "canon",
+      "sentence": "12, 28, 32",
+      "wait": "shared_chapter",
+      "why": "12, named in ep 16",
+      "writer": "manual",
+      "start": 12,
+      "end": 32,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "12, 28, 32",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Batch-9 ambiguous zone resolved: this list belongs to ep12 (28/32 as commute-dream flashback)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "16-17",
+          "start": 16,
+          "end": 17
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 26
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": null,
+          "start": null,
+          "end": 34
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "47, 30-31, 36",
+          "start": 47,
+          "end": 47
+        }
+      ],
+      "partners": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "45, 53, Kanna ch 12, 60",
+          "start": 45,
+          "end": 60,
+          "common": [
+            12
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "Extracurricular Activities (Of Course They're Not Normal)",
+      "episode_type": "canon",
+      "sentence": "45, 53, Kanna ch 12, 60",
+      "wait": "uncountable_entry",
+      "why": "Kanna ch 12 (no chapter span)",
+      "writer": "manual",
+      "start": 45,
+      "end": 60,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "vols 4-7 interleave + spinoff grafts",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): 'Only season endpoints reliable' is superseded: per-episode exact records now exist (see anchors), each 2-sourced with in-episode segment order. Spinoff involvement: Kanna ch 12 adapted (ep16); Elma OL ch 1 referenced only (ep18); Kanna chs 19/67 inspiration only (ep23); Elma OL ch 6 in the finale. Anime-original segments in eps 19, 20, 21, 23."
+        }
+      ],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "47, 30-31, 36",
+          "start": 47,
+          "end": 47
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 39
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "35, 43, 50",
+          "start": 35,
+          "end": 50
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "44, 51-52",
+          "start": 44,
+          "end": 52
+        }
+      ],
+      "partners": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "12, 28, 32",
+          "start": 12,
+          "end": 32,
+          "common": [
+            12
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "Premium Seat (No Extra Charge)",
+      "episode_type": "canon",
+      "sentence": "49, 56 (partial), 57-58",
+      "wait": "worded_entry",
+      "why": "56 (partial)",
+      "writer": "manual",
+      "start": 49,
+      "end": 58,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "vols 4-7 interleave + spinoff grafts",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): 'Only season endpoints reliable' is superseded: per-episode exact records now exist (see anchors), each 2-sourced with in-episode segment order. Spinoff involvement: Kanna ch 12 adapted (ep16); Elma OL ch 1 referenced only (ep18); Kanna chs 19/67 inspiration only (ep23); Elma OL ch 6 in the finale. Anime-original segments in eps 19, 20, 21, 23."
+        }
+      ],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "55, 59, 64",
+          "start": 55,
+          "end": 64
+        },
+        {
+          "episode": 23,
+          "episode_type": "mixed",
+          "sentence": "62",
+          "start": 62,
+          "end": 62
+        }
+      ],
+      "after": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "40, 48, Elma OL ch 6",
+          "start": 40,
+          "end": 48
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 25,
+      "episode_title": "Life is Constant Change (But It's Okay To Stop And Appreciate It)",
+      "episode_type": "canon",
+      "sentence": "40, 48, Elma OL ch 6",
+      "wait": "uncountable_entry",
+      "why": "Elma OL ch 6 (no chapter span)",
+      "writer": "manual",
+      "start": 40,
+      "end": 48,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "vols 4-7 shuffled + spinoff grafts",
+          "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): S2 interleaves non-sequentially (Kanna/Elma spinoff chapters); only season endpoints reliable"
+        }
+      ],
+      "before": [
+        {
+          "episode": 23,
+          "episode_type": "mixed",
+          "sentence": "62",
+          "start": 62,
+          "end": 62
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "49, 56 (partial), 57-58",
+          "start": 49,
+          "end": 58
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 3,
+          "episode_type": "mixed",
+          "sentence": "11, 22, 8, 40 (elements)",
+          "start": 11,
+          "end": 40,
+          "common": [
+            40
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

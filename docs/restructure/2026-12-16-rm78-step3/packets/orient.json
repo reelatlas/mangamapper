@@ -1,0 +1,72 @@
+{
+  "series_id": "orient",
+  "title": "ORIENT",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 12,
+      "episode_title": "Where This Road Leads",
+      "episode_type": "canon",
+      "sentence": "43-46 (+ ch 47 pp. 1-5 as a trailing teaser, not the END — see note)",
+      "wait": "worded_entry",
+      "why": "43-46 (+ ch 47 pp. 1-5 as a trailing teaser, not the END — see note)",
+      "writer": "manual",
+      "start": 43,
+      "end": 46,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "43-46",
+          "note": "orient.fandom's 'Differences from the manga' for ep 12: the anime ADDS scenes introducing Tatsuomi Uesugi, Kanetatsu Naoe, Masaki Amakasu, the Amako and Shimazu bands and Kijinosuke Noguchi ahead of their manga entrances — expansion inside a canon episode, not a second source. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch20/out/orient.json"
+        },
+        {
+          "kind": "partial",
+          "chapters": "47 (pp. 1-5)",
+          "note": "Trailing 5-page teaser of ch 47 (the bands gathering at Harima / Shiryu Castle) closes the cour; pp. 2-4 are re-staged and pp. 6-18 adapted in ep 13. Sliver at the A10 threshold — annotated, never the END. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch20/out/orient.json"
+        }
+      ],
+      "before": [],
+      "after": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "111 (pp. 17-18), 112-115",
+          "start": 112,
+          "end": 115
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "A Vow",
+      "episode_type": "canon",
+      "sentence": "111 (pp. 17-18), 112-115",
+      "wait": "worded_entry",
+      "why": "111 (pp. 17-18)",
+      "writer": "manual",
+      "start": 112,
+      "end": 115,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "111 (pp. 17-18)",
+          "note": "Two-page carry-over of ep 23's cliffhanger (ch 111 ends at p. 18); excluded from START by A10's <=5-page sliver rule. [restored 2026-09-05 after INCIDENT-2026-09-05 from the verdict file] batch20/out/orient.json"
+        }
+      ],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "43-46 (+ ch 47 pp. 1-5 as a trailing teaser, not the END — see note)",
+          "start": 43,
+          "end": 46
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

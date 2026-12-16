@@ -1,0 +1,278 @@
+{
+ "series_id": "ghost-in-the-shell-2026",
+ "lists": [
+  {
+   "episode": 1,
+   "sentence": "1 (complete — pp.2-9), 2 (pp.10-~43 — the Relief Center raid through the remote punch on the Home Minister)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 1,
+     "extent": "whole",
+     "pages_from": 2,
+     "pages_to": 9,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "1 (complete — pp.2-9)"
+    },
+    {
+     "chapter": 2,
+     "extent": "partially_adapted",
+     "pages_from": 10,
+     "pages_to": 43,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "pp.10-~43",
+     "read_from": "2 (pp.10-~43 — the Relief Center raid through the remote punch on the Home Minister)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "The page end is written approximate (~43); read as 43. Ep 2 takes ch 2 pp.45-49."
+  },
+  {
+   "episode": 2,
+   "sentence": "2 (final 5 pp, pp.45-49 — the disbandment order and the founding of the 攻殻機動隊), 3 (opening — ~pp.50-77; Batou's stakeout through the culprit's discovery)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 2,
+     "extent": "partially_adapted",
+     "pages_from": 45,
+     "pages_to": 49,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "2 (final 5 pp, pp.45-49"
+    },
+    {
+     "chapter": 3,
+     "extent": "partially_adapted",
+     "pages_from": 50,
+     "pages_to": 77,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "~pp.50-77",
+     "read_from": "3 (opening — ~pp.50-77"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 5,
+     "why": "a page count ('final 5 pp'), not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "Page start of ch 3 written approximate (~pp.50-77)."
+  },
+  {
+   "episode": 3,
+   "sentence": "3 (~pp.78-94 — the alley fight; the market chase; the Malles mansion and the 'every Puppet Master was itself a puppet' reveal), 4 (complete), 5 (complete)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 3,
+     "extent": "partially_adapted",
+     "pages_from": 78,
+     "pages_to": 94,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "~pp.78-94",
+     "read_from": "3 (~pp.78-94"
+    },
+    {
+     "chapter": 4,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "4 (complete)"
+    },
+    {
+     "chapter": 5,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "5 (complete)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 4,
+   "sentence": "6 (complete — pp.106-146)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 6,
+     "extent": "whole",
+     "pages_from": 106,
+     "pages_to": 146,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "6 (complete — pp.106-146)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 5,
+   "sentence": "7 (complete — from p.148)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 7,
+     "extent": "whole",
+     "pages_from": 148,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "7 (complete — from p.148)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 6,
+   "sentence": "8 (complete)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 8,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "8 (complete)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 7,
+   "sentence": "9 (most of the chapter — the Megatech runaway body; the Puppet Master's self-declaration and asylum demand before Aramaki; Section 6's snatch; the recovery and Kusanagi's dive. The chapter's closing pages are ep 8's)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 9,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "9 (most of the chapter"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 6,
+     "why": "'Section 6' is a name, not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "The closing pages are ep 8's."
+  },
+  {
+   "episode": 8,
+   "sentence": "9 (closing pages — Batou pulls Kusanagi's ghost out of the dying Puppet Master; Nakamura arrested; the case tied off), 10 (opening — the September-2030 shipboard raid; the misfire on the leader; the drone evidence against Foreign Minister Hidaka; the broadcast that exposes her)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 9,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "closing pages",
+     "read_from": "9 (closing pages"
+    },
+    {
+     "chapter": 10,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "opening: the shipboard raid to the broadcast",
+     "read_from": "10 (opening"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 2030,
+     "why": "the year (September 2030), not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "Ep 7: 'The chapter's closing pages are ep 8's' (ch 9 split); ep 9 takes the 'middle third' of ch 10, so ch 10 is split here too."
+  },
+  {
+   "episode": 9,
+   "sentence": "10 (middle third — the Diet debate and the Justice Ministry's squeeze on Aramaki; the leak investigation and the Ghorantl/Mesamia false flags; Togusa hospitalised; the trial and Kusanagi's speech; the recess; the escape; the hostage and the helicopter demand)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 10,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "middle third",
+     "read_from": "10 (middle third"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 8 takes the opening of ch 10."
+  }
+ ]
+}

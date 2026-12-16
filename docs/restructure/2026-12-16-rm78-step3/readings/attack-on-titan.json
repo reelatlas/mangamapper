@@ -1,0 +1,625 @@
+{
+  "series_id": "attack-on-titan",
+  "lists": [
+    {
+      "episode": 61,
+      "sentence": "93, 94 (present-day part: Liberio arrival, family reunions, Braun dinner), 95 (present-day part: internment-zone walk, Zeke's HQ briefing on the festival/Tybur plan)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 93,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "93"
+        },
+        {
+          "chapter": 94,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "present-day part: Liberio arrival, family reunions, Braun dinner",
+          "read_from": "94 (present-day part: Liberio arrival, family reunions, Braun dinner)"
+        },
+        {
+          "chapter": 95,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "present-day part: internment-zone walk, Zeke's HQ briefing on the festival/Tybur plan",
+          "read_from": "95 (present-day part: internment-zone walk, Zeke's HQ briefing on the festival/Tybur plan)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Ep 62 takes the flashback parts of 94 and 95; ep 63 a fragment of 95."
+    },
+    {
+      "episode": 62,
+      "sentence": "94 (flashback part: Reiner's childhood, Warrior-candidate years), 95 (flashback part: selection, parade, father, journey to the Wall, Marcel's death), 96, 97 (Annie/104th flashbacks, present-day suicide-attempt frame, Falco meets 'Kruger' — through ch 97's final scene)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 94,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "flashback part: Reiner's childhood, Warrior-candidate years",
+          "read_from": "94 (flashback part: Reiner's childhood, Warrior-candidate years)"
+        },
+        {
+          "chapter": 95,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "flashback part: selection, parade, father, journey to the Wall, Marcel's death",
+          "read_from": "95 (flashback part: selection, parade, father, journey to the Wall, Marcel's death)"
+        },
+        {
+          "chapter": 96,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "96"
+        },
+        {
+          "chapter": 97,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "Annie/104th flashbacks, present-day suicide-attempt frame, Falco meets 'Kruger'",
+          "read_from": "97 (Annie/104th flashbacks, present-day suicide-attempt frame, Falco meets 'Kruger' — through ch 97's final scene)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Ep 63: \"97 (leftover sliver: Falco's letter-errand frame for Kruger)\" is a scrap, so 97 is read from this list's named scenes."
+    },
+    {
+      "episode": 63,
+      "sentence": "97 (leftover sliver: Falco's letter-errand frame for Kruger), 95 (fragment: Warrior HQ discussion beats, likely relocated from ch 95's meeting), 98",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 97,
+          "extent": "few_pages",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "leftover sliver: Falco's letter-errand frame for Kruger",
+          "read_from": "97 (leftover sliver: Falco's letter-errand frame for Kruger)"
+        },
+        {
+          "chapter": 95,
+          "extent": "few_pages",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "fragment: Warrior HQ discussion beats, likely relocated from ch 95's meeting",
+          "read_from": "95 (fragment: Warrior HQ discussion beats, likely relocated from ch 95's meeting)"
+        },
+        {
+          "chapter": 98,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "98"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": null
+    },
+    {
+      "episode": 72,
+      "sentence": "110-112",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 110,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "110-112"
+        },
+        {
+          "chapter": 111,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "110-112"
+        },
+        {
+          "chapter": 112,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "half",
+          "read_from": "110-112"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Ch 110 lies outside stored START-END 111-112 (bare, so whole); the list reaches back to 110, which ep 71 also has ('110-111'). Ep 73: \"112 (half), 113\" gives a part of 112, so 112 is split here too."
+    },
+    {
+      "episode": 73,
+      "sentence": "112 (half), 113",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 112,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "half",
+          "read_from": "112 (half)"
+        },
+        {
+          "chapter": 113,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "113"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Ep 72 ('110-112') ends on 112; overlap noted."
+    },
+    {
+      "episode": 76,
+      "sentence": "115 (paths flashback), 117-118",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 115,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "paths flashback",
+          "read_from": "115 (paths flashback)"
+        },
+        {
+          "chapter": 117,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "117-118"
+        },
+        {
+          "chapter": 118,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "117-118"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Ep 77 takes 117 as a tail sliver (scrap, no change here); ep 78 has a fragment of 115."
+    },
+    {
+      "episode": 77,
+      "sentence": "117 (tail sliver), 118, 119 (part)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 117,
+          "extent": "few_pages",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "tail sliver",
+          "read_from": "117 (tail sliver)"
+        },
+        {
+          "chapter": 118,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "118"
+        },
+        {
+          "chapter": 119,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "part",
+          "read_from": "119 (part)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Ep 76 has 117-118 bare; ep 78 has 119 whole-listed."
+    },
+    {
+      "episode": 78,
+      "sentence": "119, 120 (first half), 115 (fragment)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 119,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "ep 77 gives 119 (part)",
+          "read_from": "119"
+        },
+        {
+          "chapter": 120,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "first half",
+          "read_from": "120 (first half)"
+        },
+        {
+          "chapter": 115,
+          "extent": "few_pages",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "fragment",
+          "read_from": "115 (fragment)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Ep 77: \"117 (tail sliver), 118, 119 (part)\" gives 119 as a part, so 119 is split here. Ep 76 holds 115 (paths flashback)."
+    },
+    {
+      "episode": 79,
+      "sentence": "120 (second half), 121 (most)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 120,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "second half",
+          "read_from": "120 (second half)"
+        },
+        {
+          "chapter": 121,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "most",
+          "read_from": "121 (most)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": null
+    },
+    {
+      "episode": 80,
+      "sentence": "121 (end), 122, 123 (second half), 124 (opening)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 121,
+          "extent": "few_pages",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "end",
+          "read_from": "121 (end)"
+        },
+        {
+          "chapter": 122,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "122"
+        },
+        {
+          "chapter": 123,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "second half",
+          "read_from": "123 (second half)"
+        },
+        {
+          "chapter": 124,
+          "extent": "few_pages",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "opening",
+          "read_from": "124 (opening)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Ep 79: \"120 (second half), 121 (most)\" gives 121 as a part; here only its end. Ep 81 has 124 bare. Ep 87 takes the first half of 123."
+    },
+    {
+      "episode": 81,
+      "sentence": "124",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 124,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "124"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Ep 80 takes only the opening of 124 (scrap, no change)."
+    },
+    {
+      "episode": 86,
+      "sentence": "129, 130 (first part)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 129,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "129"
+        },
+        {
+          "chapter": 130,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "first part",
+          "read_from": "130 (first part)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Ep 87: \"130 (remainder)\"."
+    },
+    {
+      "episode": 87,
+      "sentence": "123 (first half, relocated flashback), 130 (remainder)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 123,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "first half, relocated flashback",
+          "read_from": "123 (first half, relocated flashback)"
+        },
+        {
+          "chapter": 130,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "remainder",
+          "read_from": "130 (remainder)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Ep 80 adapts the second half of 123."
+    },
+    {
+      "episode": 89,
+      "sentence": "135-139 + vol-34 extended-ending pages",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 135,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "135-139"
+        },
+        {
+          "chapter": 136,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "135-139"
+        },
+        {
+          "chapter": 137,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "135-139"
+        },
+        {
+          "chapter": 138,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "135-139"
+        },
+        {
+          "chapter": 139,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "135-139"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "'vol-34 extended-ending pages' is not a chapter and its volume is written 'vol-34', which the check does not take as a volume word; left without a row, to be sized by hand."
+    }
+  ]
+}

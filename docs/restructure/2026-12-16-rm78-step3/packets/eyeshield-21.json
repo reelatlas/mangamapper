@@ -1,0 +1,1295 @@
+{
+  "series_id": "eyeshield-21",
+  "title": "Eyeshield 21",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 5,
+      "episode_title": "Half-Second Body Guards!",
+      "episode_type": "canon",
+      "sentence": "10-12",
+      "wait": "shared_chapter",
+      "why": "10, named in ep 60",
+      "writer": "afg",
+      "start": 10,
+      "end": 12,
+      "notes": [],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "3-7",
+          "start": 3,
+          "end": 7
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "7-9",
+          "start": 7,
+          "end": 9
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "12-15",
+          "start": 12,
+          "end": 15
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "16-17",
+          "start": 16,
+          "end": 17
+        }
+      ],
+      "partners": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "12-15",
+          "start": 12,
+          "end": 15,
+          "common": [
+            12
+          ]
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "122-123 (ch 123's game beats only: Kakei's 'block everyone but Eyeshield 21' counter, Hiruma's long pass to Taki, Monta's touchdown for the 12-10 first lead; ch 123's Mizumachi flashback pages are held back to ep 61)",
+          "start": 122,
+          "end": 123,
+          "common": [
+            10,
+            12
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 6,
+      "episode_title": "The Pierce Of The Spear Tackle!",
+      "episode_type": "canon",
+      "sentence": "12-15",
+      "wait": "shared_chapter",
+      "why": "12, named in ep 60",
+      "writer": "afg",
+      "start": 12,
+      "end": 15,
+      "notes": [],
+      "before": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "7-9",
+          "start": 7,
+          "end": 9
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "10-12",
+          "start": 10,
+          "end": 12
+        }
+      ],
+      "after": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "16-17",
+          "start": 16,
+          "end": 17
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "18-20",
+          "start": 18,
+          "end": 20
+        }
+      ],
+      "partners": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "10-12",
+          "start": 10,
+          "end": 12,
+          "common": [
+            12
+          ]
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "122-123 (ch 123's game beats only: Kakei's 'block everyone but Eyeshield 21' counter, Hiruma's long pass to Taki, Monta's touchdown for the 12-10 first lead; ch 123's Mizumachi flashback pages are held back to ep 61)",
+          "start": 122,
+          "end": 123,
+          "common": [
+            12
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 9,
+      "episode_title": "The Catching Master!",
+      "episode_type": "canon",
+      "sentence": "21-24",
+      "wait": "shared_chapter",
+      "why": "21, named in ep 60",
+      "writer": "afg",
+      "start": 21,
+      "end": 24,
+      "notes": [],
+      "before": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "16-17",
+          "start": 16,
+          "end": 17
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "18-20",
+          "start": 18,
+          "end": 20
+        }
+      ],
+      "after": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "25-26",
+          "start": 25,
+          "end": 26
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "27-30",
+          "start": 27,
+          "end": 30
+        }
+      ],
+      "partners": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "122-123 (ch 123's game beats only: Kakei's 'block everyone but Eyeshield 21' counter, Hiruma's long pass to Taki, Monta's touchdown for the 12-10 first lead; ch 123's Mizumachi flashback pages are held back to ep 61)",
+          "start": 122,
+          "end": 123,
+          "common": [
+            21
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 23,
+      "episode_title": "The Weightless Man",
+      "episode_type": "canon",
+      "sentence": "53, 58-60 (chs 54-57 skipped here - Musashi's introduction - and backfilled whole at ep 43)",
+      "wait": "worded_entry",
+      "why": "58-60 (chs 54-57 skipped here - Musashi's introduction - and backfilled whole at ep 43)",
+      "writer": "manual",
+      "start": 53,
+      "end": 60,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "53, 58-60",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): The NASA Aliens arc is entered by skipping four chapters: ep 23 takes ch 53 (Apollo cancels then stakes the game) and jumps straight to ch 58-60 (Panther, the Shuttle Pass, the party at Kurita's temple), leaving chs 54-57 - Musashi's introduction - unanimated until ep 43."
+        }
+      ],
+      "before": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "45-46",
+          "start": 45,
+          "end": 46
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "47-49",
+          "start": 47,
+          "end": 49
+        }
+      ],
+      "after": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "61-64",
+          "start": 61,
+          "end": 64
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "65-67",
+          "start": 65,
+          "end": 67
+        }
+      ],
+      "partners": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "54-57 (backfill of chapters skipped at eps 22-24; anime-original Fall-Tournament framing and a Bando/Kotaro appearance added)",
+          "start": 54,
+          "end": 57,
+          "common": [
+            54,
+            55,
+            56,
+            57
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 26,
+      "episode_title": "A Real Beast",
+      "episode_type": "canon",
+      "sentence": "68-71 (ch 71 only its opening: the torn passports and the decision to fly to the USA)",
+      "wait": "worded_entry",
+      "why": "68-71 (ch 71 only its opening: the torn passports and the decision to fly to the USA)",
+      "writer": "manual",
+      "start": 68,
+      "end": 71,
+      "notes": [],
+      "before": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "61-64",
+          "start": 61,
+          "end": 64
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "65-67",
+          "start": 65,
+          "end": 67
+        }
+      ],
+      "after": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "72-74",
+          "start": 72,
+          "end": 74
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "75-77",
+          "start": 75,
+          "end": 77
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 31,
+      "episode_title": "Minds Made Up!",
+      "episode_type": "canon",
+      "sentence": "78, 80-81 (ch 79 held back to ep 32)",
+      "wait": "worded_entry",
+      "why": "80-81 (ch 79 held back to ep 32)",
+      "writer": "manual",
+      "start": 78,
+      "end": 81,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "78-81",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): The Death March's opening is re-ordered. Manga order is 78 (the march announced) -> 79 (day two, the Ha-Ha Brothers desert and come back) -> 80-81 (the Japan cutaway: Shin on Mt Fuji, Panther's challenge). The anime plays 78 then 80-81 in ep 31 and gives ch 79 its own episode at ep 32, which additionally borrows its TITLE (負け犬はいるか) from ch 86 - a chapter whose content is ep 35."
+        }
+      ],
+      "before": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "72-74",
+          "start": 72,
+          "end": 74
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "75-77",
+          "start": 75,
+          "end": 77
+        }
+      ],
+      "after": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "79",
+          "start": 79,
+          "end": 79
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "82-83",
+          "start": 82,
+          "end": 83
+        }
+      ],
+      "partners": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "79",
+          "start": 79,
+          "end": 79,
+          "common": [
+            79
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 32,
+      "episode_title": "Quitters?",
+      "episode_type": "canon",
+      "sentence": "79",
+      "wait": "shared_chapter",
+      "why": "79, named in ep 31",
+      "writer": "manual",
+      "start": 79,
+      "end": 79,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "78-81",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): The Death March's opening is re-ordered. Manga order is 78 (the march announced) -> 79 (day two, the Ha-Ha Brothers desert and come back) -> 80-81 (the Japan cutaway: Shin on Mt Fuji, Panther's challenge). The anime plays 78 then 80-81 in ep 31 and gives ch 79 its own episode at ep 32, which additionally borrows its TITLE (負け犬はいるか) from ch 86 - a chapter whose content is ep 35."
+        }
+      ],
+      "before": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "75-77",
+          "start": 75,
+          "end": 77
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "78, 80-81 (ch 79 held back to ep 32)",
+          "start": 78,
+          "end": 81
+        }
+      ],
+      "after": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "82-83",
+          "start": 82,
+          "end": 83
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "84-85 (ch 85 shared with ep 35)",
+          "start": 84,
+          "end": 85
+        }
+      ],
+      "partners": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "78, 80-81 (ch 79 held back to ep 32)",
+          "start": 78,
+          "end": 81,
+          "common": [
+            79
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 34,
+      "episode_title": "Signs Of A Ghost!",
+      "episode_type": "canon",
+      "sentence": "84-85 (ch 85 shared with ep 35)",
+      "wait": "worded_entry",
+      "why": "84-85 (ch 85 shared with ep 35)",
+      "writer": "manual",
+      "start": 84,
+      "end": 85,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "85",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): Chapter 85 ダイヤの原石たち is split across the boundary: ep 34 takes the tryout result (Taki rejected, Sena's name called after he has gone), ep 35 opens on the march restarting with Taki and Suzuna added. Listed in chapters_adapted on both."
+        }
+      ],
+      "before": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "79",
+          "start": 79,
+          "end": 79
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "82-83",
+          "start": 82,
+          "end": 83
+        }
+      ],
+      "after": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "85-86 (ch 85's closing pages - the march restarting with Taki and Suzuna added - open this episode)",
+          "start": 85,
+          "end": 86
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "87-88",
+          "start": 87,
+          "end": 88
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "85-86 (ch 85's closing pages - the march restarting with Taki and Suzuna added - open this episode)",
+          "start": 85,
+          "end": 86,
+          "common": [
+            85
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 35,
+      "episode_title": "A Solitary Death March!",
+      "episode_type": "canon",
+      "sentence": "85-86 (ch 85's closing pages - the march restarting with Taki and Suzuna added - open this episode)",
+      "wait": "worded_entry",
+      "why": "85-86 (ch 85's closing pages - the march restarting with Taki and Suzuna added - open this episode)",
+      "writer": "manual",
+      "start": 85,
+      "end": 86,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "85",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): Chapter 85 ダイヤの原石たち is split across the boundary: ep 34 takes the tryout result (Taki rejected, Sena's name called after he has gone), ep 35 opens on the march restarting with Taki and Suzuna added. Listed in chapters_adapted on both."
+        }
+      ],
+      "before": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "82-83",
+          "start": 82,
+          "end": 83
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "84-85 (ch 85 shared with ep 35)",
+          "start": 84,
+          "end": 85
+        }
+      ],
+      "after": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "87-88",
+          "start": 87,
+          "end": 88
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 91
+        }
+      ],
+      "partners": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "84-85 (ch 85 shared with ep 35)",
+          "start": 84,
+          "end": 85,
+          "common": [
+            85
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 38,
+      "episode_title": "The New Starting Lineup",
+      "episode_type": "canon",
+      "sentence": "89-90 (ch 89 shared with ep 39, which carries Suzuna's cheer-captain appointment)",
+      "wait": "worded_entry",
+      "why": "89-90 (ch 89 shared with ep 39, which carries Suzuna's cheer-captain appointment)",
+      "writer": "manual",
+      "start": 89,
+      "end": 90,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "89",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Chapter 89 決戦は日曜日 is split: ep 38 takes the roster / Sunday-match beat, ep 39 (the clip show) takes Suzuna's appointment as the Devil Bats' 盛り上げ隊長. Listed in chapters_adapted on ep 38; ep 39 stays unanchored."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "89-91",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Anime shows Sakuraba's breakdown (ch 91 'Reach for the Stars') in ep 37 and the roster decision / 'The Player Who Was Too Slow' (ch 89-90) in ep 38, inverting manga order; no anchor issued for ep 38 because it adds nothing beyond ep 37's furthest chapter."
+        }
+      ],
+      "before": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "87-88",
+          "start": 87,
+          "end": 88
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 91
+        }
+      ],
+      "after": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "92-93",
+          "start": 92,
+          "end": 93
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "94-96",
+          "start": 94,
+          "end": 96
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 43,
+      "episode_title": "The Legendary 60-Yard Magnum!",
+      "episode_type": "canon",
+      "sentence": "54-57 (backfill of chapters skipped at eps 22-24; anime-original Fall-Tournament framing and a Bando/Kotaro appearance added)",
+      "wait": "worded_entry",
+      "why": "54-57 (backfill of chapters skipped at eps 22-24; anime-original Fall-Tournament framing and a Bando/Kotaro appearance added)",
+      "writer": "manual",
+      "start": 54,
+      "end": 57,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "54-57",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Confirmed with a per-episode source: eyeshield21.fandom's Episode 43 page lists 54th-57th Down. The whole episode is the backfill (Musashi's introduction, skipped when the anime ran the NASA Aliens arc at eps 22-24); the running-order Fall-Tournament framing around it and the Bando kicker's appearance are anime-original. Anchored 54-57 (A41 backfill)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "94-96",
+          "start": 94,
+          "end": 96
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "97-98",
+          "start": 97,
+          "end": 98
+        }
+      ],
+      "after": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "101",
+          "start": 101,
+          "end": 101
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "102-103",
+          "start": 102,
+          "end": 103
+        }
+      ],
+      "partners": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "53, 58-60 (chs 54-57 skipped here - Musashi's introduction - and backfilled whole at ep 43)",
+          "start": 53,
+          "end": 60,
+          "common": [
+            54,
+            55,
+            56,
+            57
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 55,
+      "episode_title": "Wall Of The Physique Difference",
+      "episode_type": "canon",
+      "sentence": "112 (pp.20-24, the closing pages: Mizumachi's taunt about Komusubi, restaged as a street meeting after the Dokubari game), 113",
+      "wait": "worded_entry",
+      "why": "112 (pp.20-24, the closing pages: Mizumachi's taunt about Komusubi, restaged as a street meeting after the Dokubari game)",
+      "writer": "manual",
+      "start": 113,
+      "end": 113,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "112",
+          "note": "The scene is RESTAGED, not relocated only in order. In the manga Mizumachi's taunt happens at the Kyoshin pool during the same visit in which Sena delivers the cleats and meets Kakei (ch 111 images 12-19 into ch 112 images 20-24). The anime pulls the taunt out of that visit and stages it as a chance meeting on the way home from the Dokubari game — 'On the way back after the match, Mizumachi and Kakei met Sena, Monta and Komusubi and exchange some words' — so that the Kyoshin visit itself can be kept whole for ep 57. T28 faithfulness clause: a restaging of the source's own event, annotated, not weighed toward mixed; the row stays canon. [batch 23 wave 1 — the refuted-pin wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "112",
+          "note": "The page split, named so neither row is read as covering the whole chapter: ch 112 images 20-24 (the closing pages, Mizumachi's taunt) are EP 55's and open that episode; ch 112 images 2-19 (Kakei's America story: Phoenix Middle School, the coach's 'You aren't using your height at all!', the single play against Notre Dame's Eyeshield 21, 'WHEN WE NEXT MEET IN A MATCH, I WANT TO FACE YOU PROPERLY!' / 'THAT'S A PROMISE!', the search that finds nobody by that description) are EP 57's. Union = the whole chapter, in reverse order. The ep-57 share is the weaker of the two evidentially (two synopsis-level lineages, no frame-level source) and is the reason that anchor is medium. [batch 23 wave 1 — the refuted-pin wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "112",
+          "note": "weight: SIGNIFICANT — because it is the episode's inciting incident and everything the episode then does follows from it. Chapter 112 is split in REVERSE order across two episodes: its CLOSING pages (images 20-24 — Mizumachi's 'Since your team has a lot of shrimps, our tall team has a great advantage. So I'm sorry, but we'll have to win.', then 'That guy called Omusubi or something! ... If you take him out of the team for the next match, it'll be better for you ... He's so short, he's practically begging me, \"Please blow me away with your great height.\"', Komusubi bolting, Sena's 'We'll prove to Kakei-kun ... in this match', Kakei's 'even kids like us can be the best!!') open EP 55, while the chapter's BODY (images 2-19, Kakei's America story) is not animated until EP 57. The material is NEW here (no earlier episode shows Mizumachi taunting Komusubi) — this is not a duplicate. [batch 23 wave 1 — the refuted-pin wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "110",
+          "start": 110,
+          "end": 110
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "109",
+          "start": 109,
+          "end": 109
+        }
+      ],
+      "after": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "114",
+          "start": 114,
+          "end": 114
+        },
+        {
+          "episode": 57,
+          "episode_type": "mixed",
+          "sentence": "111 (pp.6-19), 112 (pp.5-19)",
+          "start": 111,
+          "end": 112
+        }
+      ],
+      "partners": [
+        {
+          "episode": 57,
+          "episode_type": "mixed",
+          "sentence": "111 (pp.6-19), 112 (pp.5-19)",
+          "start": 111,
+          "end": 112,
+          "common": [
+            112
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 57,
+      "episode_title": "The Man Who Knows 21",
+      "episode_type": "mixed",
+      "sentence": "111 (pp.6-19), 112 (pp.5-19)",
+      "wait": "worded_entry",
+      "why": "111 (pp.6-19)",
+      "writer": "manual",
+      "start": 111,
+      "end": 112,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "111",
+          "note": "THE EPISODE'S CLOSING ACT IS THE ANIME'S OWN, and it exists in no chapter I read (109, 111, 112, 113, 114, 115, 116 all read image by image): Sena and Monta go BACK to Kyoshin, Sena challenges Kakei one-on-one, fails at the first attempt against Kakei's arm defence, asks for a retry, and gets past him with the Devil Bat Ghost, after which Hiruma — who has been watching and recording — tells him it was not Kakei's true strength he ran against. The source only ISSUES the challenge, on ch 111 image 17: 'IF YOU REALLY HAVE THE SAME AMOUNT OF POWER AS EYESHIELD, TRY AND TAKE ME DOWN! ... Go and tell the fake.' — the duel itself does not happen until the match. This is NOT a mis-filed ep-60 beat: TV Tokyo's 第60話 synopsis is the in-game duel, 「後半、筧は自分とアイシールド21が１対１で勝負することに勝機を見出し、フィールドへと向かう。筧ｖｓアイシールド21！」 with the Moby Dick Anchor, and the watch-along's ep 60 has Kakei stopping the Devil Bat Ghost 'for the first time' there — the opposite outcome to ep 57's. Under T28's faithfulness clause this is annotated, not weighed toward mixed, because the episode's job (Kyoshin scouted, Kakei introduced as the man who knows the real Eyeshield 21) is the source's and is told in the source's order. I could NOT size the original act in minutes — no source carries a runtime or a timestamp for this series (AFG prints no note and no minute range) — so the canon/mixed fork is flagged for Sean rather than asserted. | chapters narrowed to 111 (the verifier; the ep-53 precedent divergence{109}) [batch 23 wave 1 — the refuted-pin wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        },
+        {
+          "kind": "partial",
+          "chapters": "111",
+          "note": "weight: significant — Ep 57 takes ch 111 from image 6. Images 2-4 (the Ojo White Knights finishing off the Sengoku Samurais, 'Only the truly strong have advanced to the final gateway!', 'Get a stretcher-!!') and image 5 (the four-matchup double spread) are NOT in this episode on any account of it; the anime's nearest equivalent is the one-line results round-up the 2009 watch-along records at the head of EP 53 ('Seibu Wild Gunmen, Ojo White Knights, Bando Spiders & Kyoshin Poseidons have all made the best of 8 teams with respective wins'), which batch 22 wave 3 already flagged as a results line rather than an adaptation. Named so the chapter is not booked as fully animated. [batch 23 wave 1 — the refuted-pin wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "111-112",
+          "note": "weight: SIGNIFICANT — the episode's whole first three acts. A back-jump: ep 55 jumped from ch 109/110 straight to ch 112's closing pages and ep 56 ran ch 114, so ch 111 and ch 112's body sit UNANIMATED behind the frontier until this episode brings them in, two weeks late. The anime also RE-TIMES them: ch 111's scouting happens in mid-week in the source (ch 114 image 9 is already 'The quarter-finals start tomorrow'), whereas en-WP records the anime placing it at 'the Poseidons' final practice before the game'. First-time coverage, not a duplicate — no earlier episode carries Kobanzame's spying, the stilt practice, Kimidori Sports, the cleat delivery, Kakei's capture of Sena or Kakei's America story. [batch 23 wave 1 — the refuted-pin wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "112 (pp.20-24, the closing pages: Mizumachi's taunt about Komusubi, restaged as a street meeting after the Dokubari game), 113",
+          "start": 113,
+          "end": 113
+        },
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "114",
+          "start": 114,
+          "end": 114
+        }
+      ],
+      "after": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "116",
+          "start": 116,
+          "end": 116
+        },
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "119-121",
+          "start": 119,
+          "end": 121
+        }
+      ],
+      "partners": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "112 (pp.20-24, the closing pages: Mizumachi's taunt about Komusubi, restaged as a street meeting after the Dokubari game), 113",
+          "start": 113,
+          "end": 113,
+          "common": [
+            112
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 60,
+      "episode_title": "Promise On The Field!",
+      "episode_type": "canon",
+      "sentence": "122-123 (ch 123's game beats only: Kakei's 'block everyone but Eyeshield 21' counter, Hiruma's long pass to Taki, Monta's touchdown for the 12-10 first lead; ch 123's Mizumachi flashback pages are held back to ep 61)",
+      "wait": "worded_entry",
+      "why": "122-123 (ch 123's game beats only: Kakei's 'block everyone but Eyeshield 21' counter, Hiruma's long pass to Taki, Monta's touchdown for the 12-10 first lead; ch 123's Mizumachi flashback pages are held back to ep 61)",
+      "writer": "manual",
+      "start": 122,
+      "end": 123,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "116-126",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): REFUTES the retired 120/121 swap (A45): the Kyoshin Poseidons game runs strictly forward across six episodes — ep 58 = 116-118 (Komusubi vs Mizumachi), ep 59 = 119-121 (泥門チビーズ = ch 119, the High Wave reveal = ch 120, the hidden ace Ishimaru = ch 121, the title), ep 60 = 122 (Kakei vs Sena, Moby Dick Anchor), ep 61 = 123 そして一年後 (Mizumachi's flashback), ep 62 = 124 (Poseidon Formation, 18 seconds left), ep 63 = 125-126 (the 30 cm stop and the Devil Bat Dive). Source: Bandai Channel's per-episode official synopses (b-ch.com/titles/8777/058-063). Eps 60-61 are anchorable at 122 / 123 (a narrow follow-up)."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "123",
+          "note": "research-tier batch 20 wave 3 (2026-08-27, narrow follow-ups; verified R24, Sean ruled): Chapter 123 そして一年後 is split and re-ordered. In the manga the chapter runs: Kakei's 'block everyone but Eyeshield 21' plan -> Hiruma's long pass to Taki -> Mizumachi's one-year-ago swimming flashback -> Monta's touchdown for the 12-10 comeback on its last page. The anime plays the game beats and the comeback at the end of ep 60 and holds the flashback back to ep 61, where it is the episode's payload (Bandai 060 / 061; en-WP ep 60 'they score another touchdown, putting the Devil Bats in the lead', ep 61 'the game continues with a stalemate'). A18 reorder regime; both rows carry END 123."
+        }
+      ],
+      "before": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "116",
+          "start": 116,
+          "end": 116
+        },
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "119-121",
+          "start": 119,
+          "end": 121
+        }
+      ],
+      "after": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "123 (the 'And One Year Later' pages: Mizumachi's middle-school swimming past and the team-mates who abandoned his standard - manga pp 13-21 of the chapter, played here AFTER the comeback the manga puts them before; the post-comeback stalemate that frames them is ch 124's opening)",
+          "start": 123,
+          "end": 123
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "124",
+          "start": 124,
+          "end": 124
+        }
+      ],
+      "partners": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "123 (the 'And One Year Later' pages: Mizumachi's middle-school swimming past and the team-mates who abandoned his standard - manga pp 13-21 of the chapter, played here AFTER the comeback the manga puts them before; the post-comeback stalemate that frames them is ch 124's opening)",
+          "start": 123,
+          "end": 123,
+          "common": [
+            123
+          ]
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "21-24",
+          "start": 21,
+          "end": 24,
+          "common": [
+            21
+          ]
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "12-15",
+          "start": 12,
+          "end": 15,
+          "common": [
+            12
+          ]
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "10-12",
+          "start": 10,
+          "end": 12,
+          "common": [
+            10,
+            12
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 61,
+      "episode_title": "Determination To Win!",
+      "episode_type": "canon",
+      "sentence": "123 (the 'And One Year Later' pages: Mizumachi's middle-school swimming past and the team-mates who abandoned his standard - manga pp 13-21 of the chapter, played here AFTER the comeback the manga puts them before; the post-comeback stalemate that frames them is ch 124's opening)",
+      "wait": "worded_entry",
+      "why": "123 (the 'And One Year Later' pages: Mizumachi's middle-school swimming past and the team-mates who abandoned his standard - manga pp 13-21 of the chapter, played here AFTER the comeback the manga puts them before; the post-comeback stalemate that frames them is ch 124's opening)",
+      "writer": "manual",
+      "start": 123,
+      "end": 123,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "116-126",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): REFUTES the retired 120/121 swap (A45): the Kyoshin Poseidons game runs strictly forward across six episodes — ep 58 = 116-118 (Komusubi vs Mizumachi), ep 59 = 119-121 (泥門チビーズ = ch 119, the High Wave reveal = ch 120, the hidden ace Ishimaru = ch 121, the title), ep 60 = 122 (Kakei vs Sena, Moby Dick Anchor), ep 61 = 123 そして一年後 (Mizumachi's flashback), ep 62 = 124 (Poseidon Formation, 18 seconds left), ep 63 = 125-126 (the 30 cm stop and the Devil Bat Dive). Source: Bandai Channel's per-episode official synopses (b-ch.com/titles/8777/058-063). Eps 60-61 are anchorable at 122 / 123 (a narrow follow-up)."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "123",
+          "note": "research-tier batch 20 wave 3 (2026-08-27, narrow follow-ups; verified R24, Sean ruled): Chapter 123 そして一年後 is split and re-ordered. In the manga the chapter runs: Kakei's 'block everyone but Eyeshield 21' plan -> Hiruma's long pass to Taki -> Mizumachi's one-year-ago swimming flashback -> Monta's touchdown for the 12-10 comeback on its last page. The anime plays the game beats and the comeback at the end of ep 60 and holds the flashback back to ep 61, where it is the episode's payload (Bandai 060 / 061; en-WP ep 60 'they score another touchdown, putting the Devil Bats in the lead', ep 61 'the game continues with a stalemate'). A18 reorder regime; both rows carry END 123."
+        }
+      ],
+      "before": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "119-121",
+          "start": 119,
+          "end": 121
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "122-123 (ch 123's game beats only: Kakei's 'block everyone but Eyeshield 21' counter, Hiruma's long pass to Taki, Monta's touchdown for the 12-10 first lead; ch 123's Mizumachi flashback pages are held back to ep 61)",
+          "start": 122,
+          "end": 123
+        }
+      ],
+      "after": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "124",
+          "start": 124,
+          "end": 124
+        },
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "125-126",
+          "start": 125,
+          "end": 126
+        }
+      ],
+      "partners": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "122-123 (ch 123's game beats only: Kakei's 'block everyone but Eyeshield 21' counter, Hiruma's long pass to Taki, Monta's touchdown for the 12-10 first lead; ch 123's Mizumachi flashback pages are held back to ep 61)",
+          "start": 122,
+          "end": 123,
+          "common": [
+            123
+          ]
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "124",
+          "start": 124,
+          "end": 124,
+          "common": [
+            124
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 62,
+      "episode_title": "Terror! Moby Dick Anchor",
+      "episode_type": "canon",
+      "sentence": "124",
+      "wait": "shared_chapter",
+      "why": "124, named in ep 61",
+      "writer": "manual",
+      "start": 124,
+      "end": 124,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "116-126",
+          "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): REFUTES the retired 120/121 swap (A45): the Kyoshin Poseidons game runs strictly forward across six episodes — ep 58 = 116-118 (Komusubi vs Mizumachi), ep 59 = 119-121 (泥門チビーズ = ch 119, the High Wave reveal = ch 120, the hidden ace Ishimaru = ch 121, the title), ep 60 = 122 (Kakei vs Sena, Moby Dick Anchor), ep 61 = 123 そして一年後 (Mizumachi's flashback), ep 62 = 124 (Poseidon Formation, 18 seconds left), ep 63 = 125-126 (the 30 cm stop and the Devil Bat Dive). Source: Bandai Channel's per-episode official synopses (b-ch.com/titles/8777/058-063). Eps 60-61 are anchorable at 122 / 123 (a narrow follow-up)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "122-123 (ch 123's game beats only: Kakei's 'block everyone but Eyeshield 21' counter, Hiruma's long pass to Taki, Monta's touchdown for the 12-10 first lead; ch 123's Mizumachi flashback pages are held back to ep 61)",
+          "start": 122,
+          "end": 123
+        },
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "123 (the 'And One Year Later' pages: Mizumachi's middle-school swimming past and the team-mates who abandoned his standard - manga pp 13-21 of the chapter, played here AFTER the comeback the manga puts them before; the post-comeback stalemate that frames them is ch 124's opening)",
+          "start": 123,
+          "end": 123
+        }
+      ],
+      "after": [
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "125-126",
+          "start": 125,
+          "end": 126
+        },
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "127-128",
+          "start": 127,
+          "end": 128
+        }
+      ],
+      "partners": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "123 (the 'And One Year Later' pages: Mizumachi's middle-school swimming past and the team-mates who abandoned his standard - manga pp 13-21 of the chapter, played here AFTER the comeback the manga puts them before; the post-comeback stalemate that frames them is ch 124's opening)",
+          "start": 123,
+          "end": 123,
+          "common": [
+            124
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 70,
+      "episode_title": "Musashi Is Here",
+      "episode_type": "canon",
+      "sentence": "140-142 (Musashi's return removed)",
+      "wait": "worded_entry",
+      "why": "140-142 (Musashi's return removed)",
+      "writer": "manual",
+      "start": 140,
+      "end": 142,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "141-142",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): In the manga Musashi returns mid-Seibu-game (ch 141-142) and kicks a field goal on the last play of the first half. The anime removes this from ep 70 (Hiruma attempts the kick himself and misses) and relocates Musashi's return to eps 82-83 during the BANDO game; fandom's ep-82/83 pages still cite 141st/142nd Down."
+        }
+      ],
+      "before": [
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "134-135",
+          "start": 134,
+          "end": 135
+        },
+        {
+          "episode": 69,
+          "episode_type": "canon",
+          "sentence": "136-139",
+          "start": 136,
+          "end": 139
+        }
+      ],
+      "after": [
+        {
+          "episode": 72,
+          "episode_type": "canon",
+          "sentence": "143-148",
+          "start": 143,
+          "end": 148
+        },
+        {
+          "episode": 74,
+          "episode_type": "mixed",
+          "sentence": "149-150",
+          "start": 149,
+          "end": 150
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 88,
+      "episode_title": "Deimon’s Halftime Show",
+      "episode_type": "mixed",
+      "sentence": "100 (partial - selected 4-koma strips only)",
+      "wait": "worded_entry",
+      "why": "100 (partial - selected 4-koma strips only)",
+      "writer": "manual",
+      "start": 100,
+      "end": 100,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "100",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): First-time coverage of a chapter the anime had skipped, 45 episodes out of order and only partially: the fandom page states 'While the plot outline is original in the anime, the intervals are adapted from the 100th Down with some of the 4-koma adapted into the following' and then itemises them (1st Down adapted with Sakuraba's hair changed, 2nd Down original, 3rd Down bread swapped for fruit). So: real ch-100 material inside original school-day framing - mixed, not a faithful adaptation, and position-neutral."
+        },
+        {
+          "kind": "side_story",
+          "chapters": "100",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch 100 'ハーフタイム4コマショー' (The Comic Strip Halftime Show), skipped when the anime ran ch 98-103 across eps 42-47, is animated here as ep 88 '泥門ハーフタイムショー' - a chibi gag interlude that advances no plot. Treated as position-neutral; see flags."
+        }
+      ],
+      "before": [
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "163-165",
+          "start": 163,
+          "end": 165
+        },
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "131, 166-167",
+          "start": 166,
+          "end": 167
+        }
+      ],
+      "after": [
+        {
+          "episode": 101,
+          "episode_type": "canon",
+          "sentence": "168-169",
+          "start": 168,
+          "end": 169
+        },
+        {
+          "episode": 106,
+          "episode_type": "canon",
+          "sentence": "169-170; flashback 50-51",
+          "start": 169,
+          "end": 170
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 101,
+      "episode_title": "Strongest Evil",
+      "episode_type": "canon",
+      "sentence": "168-169",
+      "wait": "neighbor_uncountable",
+      "why": "ep 106: flashback 50-51",
+      "writer": "manual",
+      "start": 168,
+      "end": 169,
+      "notes": [],
+      "before": [
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "131, 166-167",
+          "start": 166,
+          "end": 167
+        },
+        {
+          "episode": 88,
+          "episode_type": "mixed",
+          "sentence": "100 (partial - selected 4-koma strips only)",
+          "start": 100,
+          "end": 100
+        }
+      ],
+      "after": [
+        {
+          "episode": 106,
+          "episode_type": "canon",
+          "sentence": "169-170; flashback 50-51",
+          "start": 169,
+          "end": 170
+        },
+        {
+          "episode": 107,
+          "episode_type": "canon",
+          "sentence": "171",
+          "start": 171,
+          "end": 171
+        }
+      ],
+      "partners": [
+        {
+          "episode": 106,
+          "episode_type": "canon",
+          "sentence": "169-170; flashback 50-51",
+          "start": 169,
+          "end": 170,
+          "common": [
+            169
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 106,
+      "episode_title": "Fieresome God, Kongou Agon",
+      "episode_type": "canon",
+      "sentence": "169-170; flashback 50-51",
+      "wait": "uncountable_entry",
+      "why": "flashback 50-51 (no chapter span)",
+      "writer": "manual",
+      "start": 169,
+      "end": 170,
+      "notes": [],
+      "before": [
+        {
+          "episode": 88,
+          "episode_type": "mixed",
+          "sentence": "100 (partial - selected 4-koma strips only)",
+          "start": 100,
+          "end": 100
+        },
+        {
+          "episode": 101,
+          "episode_type": "canon",
+          "sentence": "168-169",
+          "start": 168,
+          "end": 169
+        }
+      ],
+      "after": [
+        {
+          "episode": 107,
+          "episode_type": "canon",
+          "sentence": "171",
+          "start": 171,
+          "end": 171
+        },
+        {
+          "episode": 111,
+          "episode_type": "canon",
+          "sentence": "172",
+          "start": 172,
+          "end": 172
+        }
+      ],
+      "partners": [
+        {
+          "episode": 101,
+          "episode_type": "canon",
+          "sentence": "168-169",
+          "start": 168,
+          "end": 169,
+          "common": [
+            169
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

@@ -1,0 +1,3315 @@
+{
+  "series_id": "yu-yu-hakusho-ghostfiles",
+  "title": "Yu Yu Hakusho: Ghostfiles",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "Surprised to be Dead",
+      "episode_type": "canon",
+      "sentence": "1, 2 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "2 (p.1-2)",
+      "writer": "manual",
+      "start": 1,
+      "end": 1,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "2 (p.1-2)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): cold-close with the first two pages of ch 2; ep 2 re-covers ch 2 p.1-6, so END stays 1"
+        }
+      ],
+      "before": [],
+      "after": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (p.1-6, 12-23), 3 (p.7-20)",
+          "start": 2,
+          "end": 3
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "7",
+          "start": 7,
+          "end": 7
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (p.1-6, 12-23), 3 (p.7-20)",
+          "start": 2,
+          "end": 3,
+          "common": [
+            2
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 2,
+      "episode_title": "Koenma Appears",
+      "episode_type": "canon",
+      "sentence": "2 (p.1-6, 12-23), 3 (p.7-20)",
+      "wait": "worded_entry",
+      "why": "2 (p.1-6, 12-23)",
+      "writer": "manual",
+      "start": 2,
+      "end": 3,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "2 (p.7-11), 3 (p.1-6)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): pages dropped inside the adapted chapters (fandom page splits)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1, 2 (p.1-2)",
+          "start": 1,
+          "end": 1
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "7",
+          "start": 7,
+          "end": 7
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "13, 14 (p.1-11, 16-17), 17 (p.1-2)",
+          "start": 13,
+          "end": 14
+        }
+      ],
+      "partners": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1, 2 (p.1-2)",
+          "start": 1,
+          "end": 1,
+          "common": [
+            2
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 4,
+      "episode_title": "Requirements for Lovers",
+      "episode_type": "canon",
+      "sentence": "13, 14 (p.1-11, 16-17), 17 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "14 (p.1-11, 16-17)",
+      "writer": "manual",
+      "start": 13,
+      "end": 14,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "8-12",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): skipped ('The Temporary Resurrection' pts 1-2, 'The Forbidden Games!!', 'The Fractured Friendship', 'The Hand of Evil'); only ch 8 p.11 survives, grafted into ep 5"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "14 (p.12-15)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Shizuru's manga debut (ch 14) dropped from ep 4 - the post-rescue scene became Keiko comforting Atsuko - and relocated to ep 22 (ja-WP 原作との相違点)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (p.1-6, 12-23), 3 (p.7-20)",
+          "start": 2,
+          "end": 3
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "7",
+          "start": 7,
+          "end": 7
+        }
+      ],
+      "after": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "17 (p.3-19), 8 (p.11), 18",
+          "start": 17,
+          "end": 18
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "19-20",
+          "start": 19,
+          "end": 20
+        }
+      ],
+      "partners": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "17 (p.3-19), 8 (p.11), 18",
+          "start": 17,
+          "end": 18,
+          "common": [
+            17
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 5,
+      "episode_title": "Yusuke's Back",
+      "episode_type": "canon",
+      "sentence": "17 (p.3-19), 8 (p.11), 18",
+      "wait": "worded_entry",
+      "why": "17 (p.3-19)",
+      "writer": "manual",
+      "start": 17,
+      "end": 18,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "15-16",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): skipped ('Just One Win!!', 'Finding the Guts for Glory!!')"
+        },
+        {
+          "kind": "graft",
+          "chapters": "8 (p.11)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): one page of the otherwise-unadapted ch 8 spliced into the resurrection episode"
+        }
+      ],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "7",
+          "start": 7,
+          "end": 7
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "13, 14 (p.1-11, 16-17), 17 (p.1-2)",
+          "start": 13,
+          "end": 14
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "19-20",
+          "start": 19,
+          "end": 20
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "21-22",
+          "start": 21,
+          "end": 22
+        }
+      ],
+      "partners": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "13, 14 (p.1-11, 16-17), 17 (p.1-2)",
+          "start": 13,
+          "end": 14,
+          "common": [
+            17
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 10,
+      "episode_title": "Kuwabara's Spirit Sword",
+      "episode_type": "canon",
+      "sentence": "27, 28 (first half)",
+      "wait": "worded_entry",
+      "why": "28 (first half)",
+      "writer": "manual",
+      "start": 27,
+      "end": 28,
+      "notes": [],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "23-24",
+          "start": 23,
+          "end": 24
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "25-26",
+          "start": 25,
+          "end": 26
+        }
+      ],
+      "after": [
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "28 (second half), 29",
+          "start": 28,
+          "end": 29
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "30, 31 (first half)",
+          "start": 30,
+          "end": 31
+        }
+      ],
+      "partners": [
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "28 (second half), 29",
+          "start": 28,
+          "end": 29,
+          "common": [
+            28
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 11,
+      "episode_title": "Hard Fights for Yusuke",
+      "episode_type": "mixed",
+      "sentence": "28 (second half), 29",
+      "wait": "worded_entry",
+      "why": "28 (second half)",
+      "writer": "manual",
+      "start": 28,
+      "end": 29,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "28-32",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): animefillerlist types both as Mixed Canon/Filler: anime-original fight padding inside otherwise faithful chapters; no manga content displaced"
+        }
+      ],
+      "before": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "25-26",
+          "start": 25,
+          "end": 26
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "27, 28 (first half)",
+          "start": 27,
+          "end": 28
+        }
+      ],
+      "after": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "30, 31 (first half)",
+          "start": 30,
+          "end": 31
+        },
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "31 (second half), 32",
+          "start": 31,
+          "end": 32
+        }
+      ],
+      "partners": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "27, 28 (first half)",
+          "start": 27,
+          "end": 28,
+          "common": [
+            28
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 12,
+      "episode_title": "Rando Rises, Kuwabara Falls",
+      "episode_type": "canon",
+      "sentence": "30, 31 (first half)",
+      "wait": "worded_entry",
+      "why": "31 (first half)",
+      "writer": "manual",
+      "start": 30,
+      "end": 31,
+      "notes": [],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "27, 28 (first half)",
+          "start": 27,
+          "end": 28
+        },
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "28 (second half), 29",
+          "start": 28,
+          "end": 29
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "31 (second half), 32",
+          "start": 31,
+          "end": 32
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "33, 34 (first half)",
+          "start": 33,
+          "end": 34
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "31 (second half), 32",
+          "start": 31,
+          "end": 32,
+          "common": [
+            31
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 13,
+      "episode_title": "Yusuke vs. Rando: 99 Attacks",
+      "episode_type": "mixed",
+      "sentence": "31 (second half), 32",
+      "wait": "worded_entry",
+      "why": "31 (second half)",
+      "writer": "manual",
+      "start": 31,
+      "end": 32,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "28-32",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): animefillerlist types both as Mixed Canon/Filler: anime-original fight padding inside otherwise faithful chapters; no manga content displaced"
+        }
+      ],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "28 (second half), 29",
+          "start": 28,
+          "end": 29
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "30, 31 (first half)",
+          "start": 30,
+          "end": 31
+        }
+      ],
+      "after": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "33, 34 (first half)",
+          "start": 33,
+          "end": 34
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "34 (second half), 35",
+          "start": 34,
+          "end": 35
+        }
+      ],
+      "partners": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "30, 31 (first half)",
+          "start": 30,
+          "end": 31,
+          "common": [
+            31
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 14,
+      "episode_title": "The Beasts of Maze Castle",
+      "episode_type": "canon",
+      "sentence": "33, 34 (first half)",
+      "wait": "worded_entry",
+      "why": "34 (first half)",
+      "writer": "manual",
+      "start": 33,
+      "end": 34,
+      "notes": [],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "30, 31 (first half)",
+          "start": 30,
+          "end": 31
+        },
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "31 (second half), 32",
+          "start": 31,
+          "end": 32
+        }
+      ],
+      "after": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "34 (second half), 35",
+          "start": 34,
+          "end": 35
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "36-37",
+          "start": 36,
+          "end": 37
+        }
+      ],
+      "partners": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "34 (second half), 35",
+          "start": 34,
+          "end": 35,
+          "common": [
+            34
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 15,
+      "episode_title": "Genbu, the Stone Beast",
+      "episode_type": "canon",
+      "sentence": "34 (second half), 35",
+      "wait": "worded_entry",
+      "why": "34 (second half)",
+      "writer": "manual",
+      "start": 34,
+      "end": 35,
+      "notes": [],
+      "before": [
+        {
+          "episode": 13,
+          "episode_type": "mixed",
+          "sentence": "31 (second half), 32",
+          "start": 31,
+          "end": 32
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "33, 34 (first half)",
+          "start": 33,
+          "end": 34
+        }
+      ],
+      "after": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "36-37",
+          "start": 36,
+          "end": 37
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "38",
+          "start": 38,
+          "end": 38
+        }
+      ],
+      "partners": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "33, 34 (first half)",
+          "start": 33,
+          "end": 34,
+          "common": [
+            34
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 18,
+      "episode_title": "Seiryu, the Blue Dragon",
+      "episode_type": "canon",
+      "sentence": "39, 40 (first half)",
+      "wait": "worded_entry",
+      "why": "40 (first half)",
+      "writer": "manual",
+      "start": 39,
+      "end": 40,
+      "notes": [],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "36-37",
+          "start": 36,
+          "end": 37
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "38",
+          "start": 38,
+          "end": 38
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "40 (second half), 41",
+          "start": 40,
+          "end": 41
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "42, 43 (first half)",
+          "start": 42,
+          "end": 43
+        }
+      ],
+      "partners": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "40 (second half), 41",
+          "start": 40,
+          "end": 41,
+          "common": [
+            40
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 19,
+      "episode_title": "Suzaku, Leader of the Beasts",
+      "episode_type": "canon",
+      "sentence": "40 (second half), 41",
+      "wait": "worded_entry",
+      "why": "40 (second half)",
+      "writer": "manual",
+      "start": 40,
+      "end": 41,
+      "notes": [],
+      "before": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "38",
+          "start": 38,
+          "end": 38
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "39, 40 (first half)",
+          "start": 39,
+          "end": 40
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "42, 43 (first half)",
+          "start": 42,
+          "end": 43
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "43 (second half), 44",
+          "start": 43,
+          "end": 44
+        }
+      ],
+      "partners": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "39, 40 (first half)",
+          "start": 39,
+          "end": 40,
+          "common": [
+            40
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 20,
+      "episode_title": "Seven Ways to Die",
+      "episode_type": "canon",
+      "sentence": "42, 43 (first half)",
+      "wait": "worded_entry",
+      "why": "43 (first half)",
+      "writer": "manual",
+      "start": 42,
+      "end": 43,
+      "notes": [],
+      "before": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "39, 40 (first half)",
+          "start": 39,
+          "end": 40
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "40 (second half), 41",
+          "start": 40,
+          "end": 41
+        }
+      ],
+      "after": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "43 (second half), 44",
+          "start": 43,
+          "end": 44
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "46, 47 (first half)",
+          "start": 46,
+          "end": 47
+        }
+      ],
+      "partners": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "43 (second half), 44",
+          "start": 43,
+          "end": 44,
+          "common": [
+            43
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 21,
+      "episode_title": "Yusuke's Sacrifice",
+      "episode_type": "canon",
+      "sentence": "43 (second half), 44",
+      "wait": "worded_entry",
+      "why": "43 (second half)",
+      "writer": "manual",
+      "start": 43,
+      "end": 44,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "45",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 45 'Battle at Hell Housing Development!!' (Yusuke's team vs half-breed demons; Okubo/Sawamura/Kirishima) never animated - fandom ch 45 has no episode, ja-WP lists act.45 among the cuts"
+        }
+      ],
+      "before": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "40 (second half), 41",
+          "start": 40,
+          "end": 41
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "42, 43 (first half)",
+          "start": 42,
+          "end": 43
+        }
+      ],
+      "after": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "46, 47 (first half)",
+          "start": 46,
+          "end": 47
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "47 (second half), 48 (first half)",
+          "start": 47,
+          "end": 48
+        }
+      ],
+      "partners": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "42, 43 (first half)",
+          "start": 42,
+          "end": 43,
+          "common": [
+            43
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 22,
+      "episode_title": "Lamenting Beauty",
+      "episode_type": "canon",
+      "sentence": "46, 47 (first half)",
+      "wait": "worded_entry",
+      "why": "47 (first half)",
+      "writer": "manual",
+      "start": 46,
+      "end": 47,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "45",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 45 'Battle at Hell Housing Development!!' (Yusuke's team vs half-breed demons; Okubo/Sawamura/Kirishima) never animated - fandom ch 45 has no episode, ja-WP lists act.45 among the cuts"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "14 (p.12-15)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Shizuru's manga debut (ch 14) dropped from ep 4 - the post-rescue scene became Keiko comforting Atsuko - and relocated to ep 22 (ja-WP 原作との相違点)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "42, 43 (first half)",
+          "start": 42,
+          "end": 43
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "43 (second half), 44",
+          "start": 43,
+          "end": 44
+        }
+      ],
+      "after": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "47 (second half), 48 (first half)",
+          "start": 47,
+          "end": 48
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "48 (second half), 49 (first half)",
+          "start": 48,
+          "end": 49
+        }
+      ],
+      "partners": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "47 (second half), 48 (first half)",
+          "start": 47,
+          "end": 48,
+          "common": [
+            47
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 23,
+      "episode_title": "The Toguro Brothers Gang",
+      "episode_type": "canon",
+      "sentence": "47 (second half), 48 (first half)",
+      "wait": "worded_entry",
+      "why": "47 (second half)",
+      "writer": "manual",
+      "start": 47,
+      "end": 48,
+      "notes": [],
+      "before": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "43 (second half), 44",
+          "start": 43,
+          "end": 44
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "46, 47 (first half)",
+          "start": 46,
+          "end": 47
+        }
+      ],
+      "after": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "48 (second half), 49 (first half)",
+          "start": 48,
+          "end": 49
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "49 (2nd half)-50",
+          "start": 49,
+          "end": 50
+        }
+      ],
+      "partners": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "46, 47 (first half)",
+          "start": 46,
+          "end": 47,
+          "common": [
+            47
+          ]
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "48 (second half), 49 (first half)",
+          "start": 48,
+          "end": 49,
+          "common": [
+            48
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "The Deadly Triad",
+      "episode_type": "canon",
+      "sentence": "48 (second half), 49 (first half)",
+      "wait": "worded_entry",
+      "why": "48 (second half)",
+      "writer": "manual",
+      "start": 48,
+      "end": 49,
+      "notes": [],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "46, 47 (first half)",
+          "start": 46,
+          "end": 47
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "47 (second half), 48 (first half)",
+          "start": 47,
+          "end": 48
+        }
+      ],
+      "after": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "49 (2nd half)-50",
+          "start": 49,
+          "end": 50
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "51, 52 (first half)",
+          "start": 51,
+          "end": 52
+        }
+      ],
+      "partners": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "47 (second half), 48 (first half)",
+          "start": 47,
+          "end": 48,
+          "common": [
+            48
+          ]
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "49 (2nd half)-50",
+          "start": 49,
+          "end": 50,
+          "common": [
+            49
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 25,
+      "episode_title": "Kuwabara's Fight of Love",
+      "episode_type": "canon",
+      "sentence": "49 (2nd half)-50",
+      "wait": "uncountable_entry",
+      "why": "49 (2nd half)-50 (no chapter span)",
+      "writer": "manual",
+      "start": 49,
+      "end": 50,
+      "notes": [],
+      "before": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "47 (second half), 48 (first half)",
+          "start": 47,
+          "end": 48
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "48 (second half), 49 (first half)",
+          "start": 48,
+          "end": 49
+        }
+      ],
+      "after": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "51, 52 (first half)",
+          "start": 51,
+          "end": 52
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "52 (second half)-53, 54 (p.1)",
+          "start": 52,
+          "end": 53
+        }
+      ],
+      "partners": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "48 (second half), 49 (first half)",
+          "start": 48,
+          "end": 49,
+          "common": [
+            49
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 26,
+      "episode_title": "Toguro Returns",
+      "episode_type": "canon",
+      "sentence": "51, 52 (first half)",
+      "wait": "worded_entry",
+      "why": "52 (first half)",
+      "writer": "manual",
+      "start": 51,
+      "end": 52,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "51-52 (first half)",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): saga-final ch 51 opens the next season"
+        }
+      ],
+      "before": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "48 (second half), 49 (first half)",
+          "start": 48,
+          "end": 49
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "49 (2nd half)-50",
+          "start": 49,
+          "end": 50
+        }
+      ],
+      "after": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "52 (second half)-53, 54 (p.1)",
+          "start": 52,
+          "end": 53
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "54, 55 (first half)",
+          "start": 54,
+          "end": 55
+        }
+      ],
+      "partners": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "52 (second half)-53, 54 (p.1)",
+          "start": 52,
+          "end": 53,
+          "common": [
+            52
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 27,
+      "episode_title": "The Dark Tournament Begins",
+      "episode_type": "canon",
+      "sentence": "52 (second half)-53, 54 (p.1)",
+      "wait": "worded_entry",
+      "why": "54 (p.1)",
+      "writer": "manual",
+      "start": 52,
+      "end": 53,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "52-76",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ~1.5 chapters per episode across the block: most rows open and/or close mid-chapter, so the anchors sit at the fandom page splits and six rows carry an in-chapter continue point (eps 28, 30, 34, 38, 40, 42)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "49 (2nd half)-50",
+          "start": 49,
+          "end": 50
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "51, 52 (first half)",
+          "start": 51,
+          "end": 52
+        }
+      ],
+      "after": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "54, 55 (first half)",
+          "start": 54,
+          "end": 55
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "55 (second half), 56",
+          "start": 55,
+          "end": 56
+        }
+      ],
+      "partners": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "51, 52 (first half)",
+          "start": 51,
+          "end": 52,
+          "common": [
+            52
+          ]
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "54, 55 (first half)",
+          "start": 54,
+          "end": 55,
+          "common": [
+            54
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 28,
+      "episode_title": "First Fight",
+      "episode_type": "canon",
+      "sentence": "54, 55 (first half)",
+      "wait": "worded_entry",
+      "why": "55 (first half)",
+      "writer": "manual",
+      "start": 54,
+      "end": 55,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "52-76",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ~1.5 chapters per episode across the block: most rows open and/or close mid-chapter, so the anchors sit at the fandom page splits and six rows carry an in-chapter continue point (eps 28, 30, 34, 38, 40, 42)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "51, 52 (first half)",
+          "start": 51,
+          "end": 52
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "52 (second half)-53, 54 (p.1)",
+          "start": 52,
+          "end": 53
+        }
+      ],
+      "after": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "55 (second half), 56",
+          "start": 55,
+          "end": 56
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "57, 58 (first half)",
+          "start": 57,
+          "end": 58
+        }
+      ],
+      "partners": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "52 (second half)-53, 54 (p.1)",
+          "start": 52,
+          "end": 53,
+          "common": [
+            54
+          ]
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "55 (second half), 56",
+          "start": 55,
+          "end": 56,
+          "common": [
+            55
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 29,
+      "episode_title": "Flowers of Blood",
+      "episode_type": "canon",
+      "sentence": "55 (second half), 56",
+      "wait": "worded_entry",
+      "why": "55 (second half)",
+      "writer": "manual",
+      "start": 55,
+      "end": 56,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "52-76",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ~1.5 chapters per episode across the block: most rows open and/or close mid-chapter, so the anchors sit at the fandom page splits and six rows carry an in-chapter continue point (eps 28, 30, 34, 38, 40, 42)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "52 (second half)-53, 54 (p.1)",
+          "start": 52,
+          "end": 53
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "54, 55 (first half)",
+          "start": 54,
+          "end": 55
+        }
+      ],
+      "after": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "57, 58 (first half)",
+          "start": 57,
+          "end": 58
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "58 (second half), 59",
+          "start": 58,
+          "end": 59
+        }
+      ],
+      "partners": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "54, 55 (first half)",
+          "start": 54,
+          "end": 55,
+          "common": [
+            55
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 30,
+      "episode_title": "Dragon of the Darkness Flame",
+      "episode_type": "canon",
+      "sentence": "57, 58 (first half)",
+      "wait": "worded_entry",
+      "why": "58 (first half)",
+      "writer": "manual",
+      "start": 57,
+      "end": 58,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "52-76",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ~1.5 chapters per episode across the block: most rows open and/or close mid-chapter, so the anchors sit at the fandom page splits and six rows carry an in-chapter continue point (eps 28, 30, 34, 38, 40, 42)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "54, 55 (first half)",
+          "start": 54,
+          "end": 55
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "55 (second half), 56",
+          "start": 55,
+          "end": 56
+        }
+      ],
+      "after": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "58 (second half), 59",
+          "start": 58,
+          "end": 59
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "60",
+          "start": 60,
+          "end": 60
+        }
+      ],
+      "partners": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "58 (second half), 59",
+          "start": 58,
+          "end": 59,
+          "common": [
+            58
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 31,
+      "episode_title": "Stumbling Warrior",
+      "episode_type": "canon",
+      "sentence": "58 (second half), 59",
+      "wait": "worded_entry",
+      "why": "58 (second half)",
+      "writer": "manual",
+      "start": 58,
+      "end": 59,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "52-76",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ~1.5 chapters per episode across the block: most rows open and/or close mid-chapter, so the anchors sit at the fandom page splits and six rows carry an in-chapter continue point (eps 28, 30, 34, 38, 40, 42)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "55 (second half), 56",
+          "start": 55,
+          "end": 56
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "57, 58 (first half)",
+          "start": 57,
+          "end": 58
+        }
+      ],
+      "after": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "60",
+          "start": 60,
+          "end": 60
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "61",
+          "start": 61,
+          "end": 61
+        }
+      ],
+      "partners": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "57, 58 (first half)",
+          "start": 57,
+          "end": 58,
+          "common": [
+            58
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 34,
+      "episode_title": "Percentage of Victory",
+      "episode_type": "canon",
+      "sentence": "62, 63 (first half)",
+      "wait": "worded_entry",
+      "why": "63 (first half)",
+      "writer": "manual",
+      "start": 62,
+      "end": 63,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "52-76",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ~1.5 chapters per episode across the block: most rows open and/or close mid-chapter, so the anchors sit at the fandom page splits and six rows carry an in-chapter continue point (eps 28, 30, 34, 38, 40, 42)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "60",
+          "start": 60,
+          "end": 60
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "61",
+          "start": 61,
+          "end": 61
+        }
+      ],
+      "after": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "63 (second half), 64",
+          "start": 63,
+          "end": 64
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "64 (end only), 65, 66 (start only)",
+          "start": 65,
+          "end": 65
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "63 (second half), 64",
+          "start": 63,
+          "end": 64,
+          "common": [
+            63
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 35,
+      "episode_title": "Glimpse Beneath the Mask",
+      "episode_type": "canon",
+      "sentence": "63 (second half), 64",
+      "wait": "worded_entry",
+      "why": "63 (second half)",
+      "writer": "manual",
+      "start": 63,
+      "end": 64,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "52-76",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ~1.5 chapters per episode across the block: most rows open and/or close mid-chapter, so the anchors sit at the fandom page splits and six rows carry an in-chapter continue point (eps 28, 30, 34, 38, 40, 42)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "61",
+          "start": 61,
+          "end": 61
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "62, 63 (first half)",
+          "start": 62,
+          "end": 63
+        }
+      ],
+      "after": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "64 (end only), 65, 66 (start only)",
+          "start": 65,
+          "end": 65
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "66-67",
+          "start": 66,
+          "end": 67
+        }
+      ],
+      "partners": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "62, 63 (first half)",
+          "start": 62,
+          "end": 63,
+          "common": [
+            63
+          ]
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "64 (end only), 65, 66 (start only)",
+          "start": 65,
+          "end": 65,
+          "common": [
+            64
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 36,
+      "episode_title": "Ambition Destroyed: A Trial of Light",
+      "episode_type": "canon",
+      "sentence": "64 (end only), 65, 66 (start only)",
+      "wait": "worded_entry",
+      "why": "64 (end only)",
+      "writer": "manual",
+      "start": 65,
+      "end": 65,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "52-76",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ~1.5 chapters per episode across the block: most rows open and/or close mid-chapter, so the anchors sit at the fandom page splits and six rows carry an in-chapter continue point (eps 28, 30, 34, 38, 40, 42)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "62, 63 (first half)",
+          "start": 62,
+          "end": 63
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "63 (second half), 64",
+          "start": 63,
+          "end": 64
+        }
+      ],
+      "after": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "66-67",
+          "start": 66,
+          "end": 67
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "68, 69 (first half)",
+          "start": 68,
+          "end": 69
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "63 (second half), 64",
+          "start": 63,
+          "end": 64,
+          "common": [
+            64
+          ]
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "66-67",
+          "start": 66,
+          "end": 67,
+          "common": [
+            66
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 37,
+      "episode_title": "Master of Disguise",
+      "episode_type": "canon",
+      "sentence": "66-67",
+      "wait": "shared_chapter",
+      "why": "66, also ep 36",
+      "writer": "manual",
+      "start": 66,
+      "end": 67,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "66, 72-73",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ja-WP (citing eps 37 and 41): Ruka appears as a nurse and her barrier actively damages Hiei and the Masked Fighter inside it — an expansion of act 66's setup — and ep 41 adds her binding ropes peeling away as Hiei's demon energy returns. No manga content displaced."
+        }
+      ],
+      "before": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "63 (second half), 64",
+          "start": 63,
+          "end": 64
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "64 (end only), 65, 66 (start only)",
+          "start": 65,
+          "end": 65
+        }
+      ],
+      "after": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "68, 69 (first half)",
+          "start": 68,
+          "end": 69
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "69 (second half), 70",
+          "start": 69,
+          "end": 70
+        }
+      ],
+      "partners": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "64 (end only), 65, 66 (start only)",
+          "start": 65,
+          "end": 65,
+          "common": [
+            66
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 38,
+      "episode_title": "Kurama's Stand",
+      "episode_type": "canon",
+      "sentence": "68, 69 (first half)",
+      "wait": "worded_entry",
+      "why": "69 (first half)",
+      "writer": "manual",
+      "start": 68,
+      "end": 69,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "52-76",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ~1.5 chapters per episode across the block: most rows open and/or close mid-chapter, so the anchors sit at the fandom page splits and six rows carry an in-chapter continue point (eps 28, 30, 34, 38, 40, 42)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "64 (end only), 65, 66 (start only)",
+          "start": 65,
+          "end": 65
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "66-67",
+          "start": 66,
+          "end": 67
+        }
+      ],
+      "after": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "69 (second half), 70",
+          "start": 69,
+          "end": 70
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "71, 72 (first half)",
+          "start": 71,
+          "end": 72
+        }
+      ],
+      "partners": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "69 (second half), 70",
+          "start": 69,
+          "end": 70,
+          "common": [
+            69
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 39,
+      "episode_title": "Crushing Revenge",
+      "episode_type": "canon",
+      "sentence": "69 (second half), 70",
+      "wait": "worded_entry",
+      "why": "69 (second half)",
+      "writer": "manual",
+      "start": 69,
+      "end": 70,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "52-76",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ~1.5 chapters per episode across the block: most rows open and/or close mid-chapter, so the anchors sit at the fandom page splits and six rows carry an in-chapter continue point (eps 28, 30, 34, 38, 40, 42)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "66-67",
+          "start": 66,
+          "end": 67
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "68, 69 (first half)",
+          "start": 68,
+          "end": 69
+        }
+      ],
+      "after": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "71, 72 (first half)",
+          "start": 71,
+          "end": 72
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "72 (second half), 73",
+          "start": 72,
+          "end": 73
+        }
+      ],
+      "partners": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "68, 69 (first half)",
+          "start": 68,
+          "end": 69,
+          "common": [
+            69
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 40,
+      "episode_title": "Jin, the Wind Master",
+      "episode_type": "canon",
+      "sentence": "71, 72 (first half)",
+      "wait": "worded_entry",
+      "why": "72 (first half)",
+      "writer": "manual",
+      "start": 71,
+      "end": 72,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "52-76",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ~1.5 chapters per episode across the block: most rows open and/or close mid-chapter, so the anchors sit at the fandom page splits and six rows carry an in-chapter continue point (eps 28, 30, 34, 38, 40, 42)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "68, 69 (first half)",
+          "start": 68,
+          "end": 69
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "69 (second half), 70",
+          "start": 69,
+          "end": 70
+        }
+      ],
+      "after": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "72 (second half), 73",
+          "start": 72,
+          "end": 73
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "74, 75 (first half)",
+          "start": 74,
+          "end": 75
+        }
+      ],
+      "partners": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "72 (second half), 73",
+          "start": 72,
+          "end": 73,
+          "common": [
+            72
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 41,
+      "episode_title": "Reverse Decisions",
+      "episode_type": "canon",
+      "sentence": "72 (second half), 73",
+      "wait": "worded_entry",
+      "why": "72 (second half)",
+      "writer": "manual",
+      "start": 72,
+      "end": 73,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "66, 72-73",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ja-WP (citing eps 37 and 41): Ruka appears as a nurse and her barrier actively damages Hiei and the Masked Fighter inside it — an expansion of act 66's setup — and ep 41 adds her binding ropes peeling away as Hiei's demon energy returns. No manga content displaced."
+        },
+        {
+          "kind": "partial",
+          "chapters": "52-76",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ~1.5 chapters per episode across the block: most rows open and/or close mid-chapter, so the anchors sit at the fandom page splits and six rows carry an in-chapter continue point (eps 28, 30, 34, 38, 40, 42)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "69 (second half), 70",
+          "start": 69,
+          "end": 70
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "71, 72 (first half)",
+          "start": 71,
+          "end": 72
+        }
+      ],
+      "after": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "74, 75 (first half)",
+          "start": 74,
+          "end": 75
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "75 (second half), 76",
+          "start": 75,
+          "end": 76
+        }
+      ],
+      "partners": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "71, 72 (first half)",
+          "start": 71,
+          "end": 72,
+          "common": [
+            72
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 42,
+      "episode_title": "A Matter of Love and Death",
+      "episode_type": "canon",
+      "sentence": "74, 75 (first half)",
+      "wait": "worded_entry",
+      "why": "75 (first half)",
+      "writer": "manual",
+      "start": 74,
+      "end": 75,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "74-76",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ja-WP (citing eps 42 and 43): the Sakyo/Shizuru lighter scene (ep 42) and Genkai baiting Yusuke out before handing over the Spirit Orb (ep 43) are anime additions to acts 74-76."
+        },
+        {
+          "kind": "partial",
+          "chapters": "52-76",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ~1.5 chapters per episode across the block: most rows open and/or close mid-chapter, so the anchors sit at the fandom page splits and six rows carry an in-chapter continue point (eps 28, 30, 34, 38, 40, 42)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "71, 72 (first half)",
+          "start": 71,
+          "end": 72
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "72 (second half), 73",
+          "start": 72,
+          "end": 73
+        }
+      ],
+      "after": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "75 (second half), 76",
+          "start": 75,
+          "end": 76
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "77-78",
+          "start": 77,
+          "end": 78
+        }
+      ],
+      "partners": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "75 (second half), 76",
+          "start": 75,
+          "end": 76,
+          "common": [
+            75
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 43,
+      "episode_title": "The Masked Fighter Revealed",
+      "episode_type": "canon",
+      "sentence": "75 (second half), 76",
+      "wait": "worded_entry",
+      "why": "75 (second half)",
+      "writer": "manual",
+      "start": 75,
+      "end": 76,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "74-76",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ja-WP (citing eps 42 and 43): the Sakyo/Shizuru lighter scene (ep 42) and Genkai baiting Yusuke out before handing over the Spirit Orb (ep 43) are anime additions to acts 74-76."
+        },
+        {
+          "kind": "partial",
+          "chapters": "52-76",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): ~1.5 chapters per episode across the block: most rows open and/or close mid-chapter, so the anchors sit at the fandom page splits and six rows carry an in-chapter continue point (eps 28, 30, 34, 38, 40, 42)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "72 (second half), 73",
+          "start": 72,
+          "end": 73
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "74, 75 (first half)",
+          "start": 74,
+          "end": 75
+        }
+      ],
+      "after": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "77-78",
+          "start": 77,
+          "end": 78
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "79, 80 (first half)",
+          "start": 79,
+          "end": 80
+        }
+      ],
+      "partners": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "74, 75 (first half)",
+          "start": 74,
+          "end": 75,
+          "common": [
+            75
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 45,
+      "episode_title": "Hiei Battles On",
+      "episode_type": "canon",
+      "sentence": "79, 80 (first half)",
+      "wait": "worded_entry",
+      "why": "80 (first half)",
+      "writer": "manual",
+      "start": 79,
+      "end": 80,
+      "notes": [],
+      "before": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "75 (second half), 76",
+          "start": 75,
+          "end": 76
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "77-78",
+          "start": 77,
+          "end": 78
+        }
+      ],
+      "after": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "80 (second half), 81",
+          "start": 80,
+          "end": 81
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "82, 83 (first half)",
+          "start": 82,
+          "end": 83
+        }
+      ],
+      "partners": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "80 (second half), 81",
+          "start": 80,
+          "end": 81,
+          "common": [
+            80
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 46,
+      "episode_title": "Many Faces, Many Forms",
+      "episode_type": "canon",
+      "sentence": "80 (second half), 81",
+      "wait": "worded_entry",
+      "why": "80 (second half)",
+      "writer": "manual",
+      "start": 80,
+      "end": 81,
+      "notes": [],
+      "before": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "77-78",
+          "start": 77,
+          "end": 78
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "79, 80 (first half)",
+          "start": 79,
+          "end": 80
+        }
+      ],
+      "after": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "82, 83 (first half)",
+          "start": 82,
+          "end": 83
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "83 (second half), 84",
+          "start": 83,
+          "end": 84
+        }
+      ],
+      "partners": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "79, 80 (first half)",
+          "start": 79,
+          "end": 80,
+          "common": [
+            80
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 47,
+      "episode_title": "Legendary Bandit: Yoko Kurama",
+      "episode_type": "canon",
+      "sentence": "82, 83 (first half)",
+      "wait": "worded_entry",
+      "why": "83 (first half)",
+      "writer": "manual",
+      "start": 82,
+      "end": 83,
+      "notes": [],
+      "before": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "79, 80 (first half)",
+          "start": 79,
+          "end": 80
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "80 (second half), 81",
+          "start": 80,
+          "end": 81
+        }
+      ],
+      "after": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "83 (second half), 84",
+          "start": 83,
+          "end": 84
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "85, 86 (first half)",
+          "start": 85,
+          "end": 86
+        }
+      ],
+      "partners": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "83 (second half), 84",
+          "start": 83,
+          "end": 84,
+          "common": [
+            83
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 48,
+      "episode_title": "The Cape of No Return",
+      "episode_type": "canon",
+      "sentence": "83 (second half), 84",
+      "wait": "worded_entry",
+      "why": "83 (second half)",
+      "writer": "manual",
+      "start": 83,
+      "end": 84,
+      "notes": [],
+      "before": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "80 (second half), 81",
+          "start": 80,
+          "end": 81
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "82, 83 (first half)",
+          "start": 82,
+          "end": 83
+        }
+      ],
+      "after": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "85, 86 (first half)",
+          "start": 85,
+          "end": 86
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "86 (second half), 87",
+          "start": 86,
+          "end": 87
+        }
+      ],
+      "partners": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "82, 83 (first half)",
+          "start": 82,
+          "end": 83,
+          "common": [
+            83
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 49,
+      "episode_title": "Genkai's Strength",
+      "episode_type": "canon",
+      "sentence": "85, 86 (first half)",
+      "wait": "worded_entry",
+      "why": "86 (first half)",
+      "writer": "manual",
+      "start": 85,
+      "end": 86,
+      "notes": [],
+      "before": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "82, 83 (first half)",
+          "start": 82,
+          "end": 83
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "83 (second half), 84",
+          "start": 83,
+          "end": 84
+        }
+      ],
+      "after": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "86 (second half), 87",
+          "start": 86,
+          "end": 87
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "88-89",
+          "start": 88,
+          "end": 89
+        }
+      ],
+      "partners": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "86 (second half), 87",
+          "start": 86,
+          "end": 87,
+          "common": [
+            86
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 50,
+      "episode_title": "Suzuka's Challenge",
+      "episode_type": "canon",
+      "sentence": "86 (second half), 87",
+      "wait": "worded_entry",
+      "why": "86 (second half)",
+      "writer": "manual",
+      "start": 86,
+      "end": 87,
+      "notes": [],
+      "before": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "83 (second half), 84",
+          "start": 83,
+          "end": 84
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "85, 86 (first half)",
+          "start": 85,
+          "end": 86
+        }
+      ],
+      "after": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "88-89",
+          "start": 88,
+          "end": 89
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "89 (end only), 90-91",
+          "start": 90,
+          "end": 91
+        }
+      ],
+      "partners": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "85, 86 (first half)",
+          "start": 85,
+          "end": 86,
+          "common": [
+            86
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 51,
+      "episode_title": "Arch-Rivals",
+      "episode_type": "canon",
+      "sentence": "88-89",
+      "wait": "shared_chapter",
+      "why": "89, also ep 52",
+      "writer": "manual",
+      "start": 88,
+      "end": 89,
+      "notes": [],
+      "before": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "85, 86 (first half)",
+          "start": 85,
+          "end": 86
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "86 (second half), 87",
+          "start": 86,
+          "end": 87
+        }
+      ],
+      "after": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "89 (end only), 90-91",
+          "start": 90,
+          "end": 91
+        },
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "92, 93 (first half)",
+          "start": 92,
+          "end": 93
+        }
+      ],
+      "partners": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "89 (end only), 90-91",
+          "start": 90,
+          "end": 91,
+          "common": [
+            89
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 52,
+      "episode_title": "The Death of Genkai",
+      "episode_type": "canon",
+      "sentence": "89 (end only), 90-91",
+      "wait": "worded_entry",
+      "why": "89 (end only)",
+      "writer": "manual",
+      "start": 90,
+      "end": 91,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "89-91",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): minor: manga's Dark Tournament invitation flashback shows the Demon Triad; anime substitutes two generic emissaries (fandom ep 52 trivia)"
+        },
+        {
+          "kind": "partial",
+          "chapters": "89 (end only)",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): cold-open re-covers only the ending of ch 89 (already anchored to ep 51); start counted at 90 per majority rule"
+        }
+      ],
+      "before": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "86 (second half), 87",
+          "start": 86,
+          "end": 87
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "88-89",
+          "start": 88,
+          "end": 89
+        }
+      ],
+      "after": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "92, 93 (first half)",
+          "start": 92,
+          "end": 93
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "93 (second half), 94",
+          "start": 93,
+          "end": 94
+        }
+      ],
+      "partners": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "88-89",
+          "start": 88,
+          "end": 89,
+          "common": [
+            89
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 53,
+      "episode_title": "Overcoming Grief",
+      "episode_type": "canon",
+      "sentence": "92, 93 (first half)",
+      "wait": "worded_entry",
+      "why": "93 (first half)",
+      "writer": "manual",
+      "start": 92,
+      "end": 93,
+      "notes": [],
+      "before": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "88-89",
+          "start": 88,
+          "end": 89
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "89 (end only), 90-91",
+          "start": 90,
+          "end": 91
+        }
+      ],
+      "after": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "93 (second half), 94",
+          "start": 93,
+          "end": 94
+        },
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "95, 96 (first half)",
+          "start": 95,
+          "end": 96
+        }
+      ],
+      "partners": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "93 (second half), 94",
+          "start": 93,
+          "end": 94,
+          "common": [
+            93
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 54,
+      "episode_title": "The Beginning of the End",
+      "episode_type": "canon",
+      "sentence": "93 (second half), 94",
+      "wait": "worded_entry",
+      "why": "93 (second half)",
+      "writer": "manual",
+      "start": 93,
+      "end": 94,
+      "notes": [],
+      "before": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "89 (end only), 90-91",
+          "start": 90,
+          "end": 91
+        },
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "92, 93 (first half)",
+          "start": 92,
+          "end": 93
+        }
+      ],
+      "after": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "95, 96 (first half)",
+          "start": 95,
+          "end": 96
+        },
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "96 (second half), 97",
+          "start": 96,
+          "end": 97
+        }
+      ],
+      "partners": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "92, 93 (first half)",
+          "start": 92,
+          "end": 93,
+          "common": [
+            93
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 55,
+      "episode_title": "The Beast Within the Dark",
+      "episode_type": "canon",
+      "sentence": "95, 96 (first half)",
+      "wait": "worded_entry",
+      "why": "96 (first half)",
+      "writer": "manual",
+      "start": 95,
+      "end": 96,
+      "notes": [],
+      "before": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "92, 93 (first half)",
+          "start": 92,
+          "end": 93
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "93 (second half), 94",
+          "start": 93,
+          "end": 94
+        }
+      ],
+      "after": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "96 (second half), 97",
+          "start": 96,
+          "end": 97
+        },
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "98",
+          "start": 98,
+          "end": 98
+        }
+      ],
+      "partners": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "96 (second half), 97",
+          "start": 96,
+          "end": 97,
+          "common": [
+            96
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 56,
+      "episode_title": "Yoko's Magic",
+      "episode_type": "canon",
+      "sentence": "96 (second half), 97",
+      "wait": "worded_entry",
+      "why": "96 (second half)",
+      "writer": "manual",
+      "start": 96,
+      "end": 97,
+      "notes": [],
+      "before": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "93 (second half), 94",
+          "start": 93,
+          "end": 94
+        },
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "95, 96 (first half)",
+          "start": 95,
+          "end": 96
+        }
+      ],
+      "after": [
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "98",
+          "start": 98,
+          "end": 98
+        },
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "99",
+          "start": 99,
+          "end": 99
+        }
+      ],
+      "partners": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "95, 96 (first half)",
+          "start": 95,
+          "end": 96,
+          "common": [
+            96
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 59,
+      "episode_title": "The Shadow of Elder Toguro",
+      "episode_type": "canon",
+      "sentence": "100, 101 (first half)",
+      "wait": "worded_entry",
+      "why": "101 (first half)",
+      "writer": "manual",
+      "start": 100,
+      "end": 101,
+      "notes": [],
+      "before": [
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "98",
+          "start": 98,
+          "end": 98
+        },
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "99",
+          "start": 99,
+          "end": 99
+        }
+      ],
+      "after": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "101 (second half), 102",
+          "start": 101,
+          "end": 102
+        },
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "103-104",
+          "start": 103,
+          "end": 104
+        }
+      ],
+      "partners": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "101 (second half), 102",
+          "start": 101,
+          "end": 102,
+          "common": [
+            101
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 60,
+      "episode_title": "Sakyo's Proposal",
+      "episode_type": "canon",
+      "sentence": "101 (second half), 102",
+      "wait": "worded_entry",
+      "why": "101 (second half)",
+      "writer": "manual",
+      "start": 101,
+      "end": 102,
+      "notes": [],
+      "before": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "99",
+          "start": 99,
+          "end": 99
+        },
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "100, 101 (first half)",
+          "start": 100,
+          "end": 101
+        }
+      ],
+      "after": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "103-104",
+          "start": 103,
+          "end": 104
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "105-106",
+          "start": 105,
+          "end": 106
+        }
+      ],
+      "partners": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "100, 101 (first half)",
+          "start": 100,
+          "end": 101,
+          "common": [
+            101
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 69,
+      "episode_title": "The Power of Taboo",
+      "episode_type": "canon",
+      "sentence": "115 (2nd half)-116",
+      "wait": "uncountable_entry",
+      "why": "115 (2nd half)-116 (no chapter span)",
+      "writer": "manual",
+      "start": 115,
+      "end": 116,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "113-149",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): ~1.5 ch/ep — nearly every ep ends mid-chapter; anchors sit at clean completions"
+        }
+      ],
+      "before": [
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": "111",
+          "start": 111,
+          "end": 111
+        },
+        {
+          "episode": 66,
+          "episode_type": "canon",
+          "sentence": "112",
+          "start": 112,
+          "end": 112
+        }
+      ],
+      "after": [
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "121 (2nd half)-122",
+          "start": 121,
+          "end": 122
+        },
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "128 (2nd half)-129",
+          "start": 128,
+          "end": 129
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 73,
+      "episode_title": "The Doctor's Disease",
+      "episode_type": "canon",
+      "sentence": "121 (2nd half)-122",
+      "wait": "uncountable_entry",
+      "why": "121 (2nd half)-122 (no chapter span)",
+      "writer": "manual",
+      "start": 121,
+      "end": 122,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "113-149",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): ~1.5 ch/ep — nearly every ep ends mid-chapter; anchors sit at clean completions"
+        }
+      ],
+      "before": [
+        {
+          "episode": 66,
+          "episode_type": "canon",
+          "sentence": "112",
+          "start": 112,
+          "end": 112
+        },
+        {
+          "episode": 69,
+          "episode_type": "canon",
+          "sentence": "115 (2nd half)-116",
+          "start": 115,
+          "end": 116
+        }
+      ],
+      "after": [
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "128 (2nd half)-129",
+          "start": 128,
+          "end": 129
+        },
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "134 (2nd half)-135",
+          "start": 134,
+          "end": 135
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 78,
+      "episode_title": "Divide and Conquer",
+      "episode_type": "canon",
+      "sentence": "128 (2nd half)-129",
+      "wait": "uncountable_entry",
+      "why": "128 (2nd half)-129 (no chapter span)",
+      "writer": "manual",
+      "start": 128,
+      "end": 129,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "113-149",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): ~1.5 ch/ep — nearly every ep ends mid-chapter; anchors sit at clean completions"
+        }
+      ],
+      "before": [
+        {
+          "episode": 69,
+          "episode_type": "canon",
+          "sentence": "115 (2nd half)-116",
+          "start": 115,
+          "end": 116
+        },
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "121 (2nd half)-122",
+          "start": 121,
+          "end": 122
+        }
+      ],
+      "after": [
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "134 (2nd half)-135",
+          "start": 134,
+          "end": 135
+        },
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "140 (2nd half)-141",
+          "start": 140,
+          "end": 141
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 82,
+      "episode_title": "If You Could Play Forever",
+      "episode_type": "canon",
+      "sentence": "134 (2nd half)-135",
+      "wait": "uncountable_entry",
+      "why": "134 (2nd half)-135 (no chapter span)",
+      "writer": "manual",
+      "start": 134,
+      "end": 135,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "113-149",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): ~1.5 ch/ep — nearly every ep ends mid-chapter; anchors sit at clean completions"
+        }
+      ],
+      "before": [
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "121 (2nd half)-122",
+          "start": 121,
+          "end": 122
+        },
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "128 (2nd half)-129",
+          "start": 128,
+          "end": 129
+        }
+      ],
+      "after": [
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "140 (2nd half)-141",
+          "start": 140,
+          "end": 141
+        },
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "146 (2nd half)-147",
+          "start": 146,
+          "end": 147
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 86,
+      "episode_title": "The Difference Maker",
+      "episode_type": "canon",
+      "sentence": "140 (2nd half)-141",
+      "wait": "uncountable_entry",
+      "why": "140 (2nd half)-141 (no chapter span)",
+      "writer": "manual",
+      "start": 140,
+      "end": 141,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "113-149",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): ~1.5 ch/ep — nearly every ep ends mid-chapter; anchors sit at clean completions"
+        }
+      ],
+      "before": [
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "128 (2nd half)-129",
+          "start": 128,
+          "end": 129
+        },
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "134 (2nd half)-135",
+          "start": 134,
+          "end": 135
+        }
+      ],
+      "after": [
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "146 (2nd half)-147",
+          "start": 146,
+          "end": 147
+        },
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "153",
+          "start": 153,
+          "end": 153
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 90,
+      "episode_title": "Attempting Revenge",
+      "episode_type": "canon",
+      "sentence": "146 (2nd half)-147",
+      "wait": "uncountable_entry",
+      "why": "146 (2nd half)-147 (no chapter span)",
+      "writer": "manual",
+      "start": 146,
+      "end": 147,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "113-149",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): ~1.5 ch/ep — nearly every ep ends mid-chapter; anchors sit at clean completions"
+        }
+      ],
+      "before": [
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "134 (2nd half)-135",
+          "start": 134,
+          "end": 135
+        },
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "140 (2nd half)-141",
+          "start": 140,
+          "end": 141
+        }
+      ],
+      "after": [
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "153",
+          "start": 153,
+          "end": 153
+        },
+        {
+          "episode": 105,
+          "episode_type": "canon",
+          "sentence": "166-168",
+          "start": 166,
+          "end": 168
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 112,
+      "episode_title": "To the Future",
+      "episode_type": "canon",
+      "sentence": "170 + 172 + 175 (graft; 171/173-174 not on TV)",
+      "wait": "uncountable_entry",
+      "why": "170 + 172 + 175 (graft; 171/173-174 not on TV) (no chapter span)",
+      "writer": "manual",
+      "start": 170,
+      "end": 175,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "170, 172, 175",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): three non-contiguous epilogue chapters stitched"
+        }
+      ],
+      "before": [
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "153",
+          "start": 153,
+          "end": 153
+        },
+        {
+          "episode": 105,
+          "episode_type": "canon",
+          "sentence": "166-168",
+          "start": 166,
+          "end": 168
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

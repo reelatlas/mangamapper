@@ -1,0 +1,124 @@
+{
+ "series_id": "we-never-learn-bokuben",
+ "lists": [
+  {
+   "episode": 6,
+   "sentence": "16 (2nd half), 18, 19",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 16,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "2nd half",
+     "read_from": "16 (2nd half)"
+    },
+    {
+     "chapter": 18,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "18"
+    },
+    {
+     "chapter": 19,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "19"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 15,
+   "sentence": "54, 56 (heavy skipping)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 54,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "54"
+    },
+    {
+     "chapter": 56,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "heavy skipping",
+     "read_from": "56 (heavy skipping)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Read 'heavy skipping' as only part of 56 shown; the sentence names no pages, so this is a judgment on the words."
+  },
+  {
+   "episode": 26,
+   "sentence": "68 + ch-149 graft; carries ch 69's title, resolution anime-original",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 68,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "68"
+    },
+    {
+     "chapter": 149,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "ch-149 graft"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 69,
+     "why": "only its title is carried; the resolution is anime-original"
+    }
+   ],
+   "question": null,
+   "remark": "Stored END is 69; 69 is not adapted per the words. 149 is a graft, so moved_scene."
+  }
+ ]
+}

@@ -1,0 +1,658 @@
+{
+  "series_id": "inuyasha",
+  "title": "InuYasha",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 168,
+      "episode_title": "Naraku's Heart",
+      "episode_type": "canon",
+      "sentence": "361-362, 392, 411, 378, 359-361, 367-373, 375, 417 (p.5)",
+      "wait": "worded_entry",
+      "why": "417 (p.5)",
+      "writer": "manual",
+      "start": 359,
+      "end": 375,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "356-558",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): ~203 chs in 26 eps; anchors mark position, not full coverage"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "356-448 non-linear",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): FA opening heavily rearranged; read-along = continue 357+ after 167"
+        }
+      ],
+      "before": [
+        {
+          "episode": 166,
+          "episode_type": "canon",
+          "sentence": "346-350",
+          "start": 346,
+          "end": 350
+        },
+        {
+          "episode": 167,
+          "episode_type": "canon",
+          "sentence": "351-356",
+          "start": 351,
+          "end": 356
+        }
+      ],
+      "after": [
+        {
+          "episode": 169,
+          "episode_type": "canon",
+          "sentence": "375-377, 380-382, 400, 403, 371-372, 374, 404, 365-366, 405-407",
+          "start": 376,
+          "end": 407
+        },
+        {
+          "episode": 170,
+          "episode_type": "canon",
+          "sentence": "409, 411, 380, 512, 505-506, 383-385, 410",
+          "start": 383,
+          "end": 411
+        }
+      ],
+      "partners": [
+        {
+          "episode": 169,
+          "episode_type": "canon",
+          "sentence": "375-377, 380-382, 400, 403, 371-372, 374, 404, 365-366, 405-407",
+          "start": 376,
+          "end": 407,
+          "common": [
+            371,
+            372,
+            375
+          ]
+        },
+        {
+          "episode": 170,
+          "episode_type": "canon",
+          "sentence": "409, 411, 380, 512, 505-506, 383-385, 410",
+          "start": 383,
+          "end": 411,
+          "common": [
+            411
+          ]
+        },
+        {
+          "episode": 186,
+          "episode_type": "canon",
+          "sentence": "392, 521-525",
+          "start": 521,
+          "end": 525,
+          "common": [
+            392
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 169,
+      "episode_title": "Kagura's Wind",
+      "episode_type": "canon",
+      "sentence": "375-377, 380-382, 400, 403, 371-372, 374, 404, 365-366, 405-407",
+      "wait": "outside_start_end",
+      "why": "375 outside 376 to 407",
+      "writer": "manual",
+      "start": 376,
+      "end": 407,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "356-558",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): ~203 chs in 26 eps; anchors mark position, not full coverage"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "356-448 non-linear",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): FA opening heavily rearranged; read-along = continue 357+ after 167"
+        }
+      ],
+      "before": [
+        {
+          "episode": 167,
+          "episode_type": "canon",
+          "sentence": "351-356",
+          "start": 351,
+          "end": 356
+        },
+        {
+          "episode": 168,
+          "episode_type": "canon",
+          "sentence": "361-362, 392, 411, 378, 359-361, 367-373, 375, 417 (p.5)",
+          "start": 359,
+          "end": 375
+        }
+      ],
+      "after": [
+        {
+          "episode": 170,
+          "episode_type": "canon",
+          "sentence": "409, 411, 380, 512, 505-506, 383-385, 410",
+          "start": 383,
+          "end": 411
+        },
+        {
+          "episode": 171,
+          "episode_type": "canon",
+          "sentence": "422, 410, 386-391, 432-436, 403, 406-408, 397-399",
+          "start": 386,
+          "end": 436
+        }
+      ],
+      "partners": [
+        {
+          "episode": 168,
+          "episode_type": "canon",
+          "sentence": "361-362, 392, 411, 378, 359-361, 367-373, 375, 417 (p.5)",
+          "start": 359,
+          "end": 375,
+          "common": [
+            371,
+            372,
+            375
+          ]
+        },
+        {
+          "episode": 170,
+          "episode_type": "canon",
+          "sentence": "409, 411, 380, 512, 505-506, 383-385, 410",
+          "start": 383,
+          "end": 411,
+          "common": [
+            380
+          ]
+        },
+        {
+          "episode": 171,
+          "episode_type": "canon",
+          "sentence": "422, 410, 386-391, 432-436, 403, 406-408, 397-399",
+          "start": 386,
+          "end": 436,
+          "common": [
+            403,
+            406,
+            407
+          ]
+        },
+        {
+          "episode": 172,
+          "episode_type": "canon",
+          "sentence": "409, 438-439, 416, 418-420, 403, 401, 399, 425-431 (non-linear)",
+          "start": 425,
+          "end": 438,
+          "common": [
+            403
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 170,
+      "episode_title": "Meido Zangetsuha",
+      "episode_type": "canon",
+      "sentence": "409, 411, 380, 512, 505-506, 383-385, 410",
+      "wait": "outside_start_end",
+      "why": "380 outside 383 to 411",
+      "writer": "manual",
+      "start": 383,
+      "end": 411,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "356-558",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): ~203 chs in 26 eps; anchors mark position, not full coverage"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "356-448 non-linear",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): FA opening heavily rearranged; read-along = continue 357+ after 167"
+        }
+      ],
+      "before": [
+        {
+          "episode": 168,
+          "episode_type": "canon",
+          "sentence": "361-362, 392, 411, 378, 359-361, 367-373, 375, 417 (p.5)",
+          "start": 359,
+          "end": 375
+        },
+        {
+          "episode": 169,
+          "episode_type": "canon",
+          "sentence": "375-377, 380-382, 400, 403, 371-372, 374, 404, 365-366, 405-407",
+          "start": 376,
+          "end": 407
+        }
+      ],
+      "after": [
+        {
+          "episode": 171,
+          "episode_type": "canon",
+          "sentence": "422, 410, 386-391, 432-436, 403, 406-408, 397-399",
+          "start": 386,
+          "end": 436
+        },
+        {
+          "episode": 172,
+          "episode_type": "canon",
+          "sentence": "409, 438-439, 416, 418-420, 403, 401, 399, 425-431 (non-linear)",
+          "start": 425,
+          "end": 438
+        }
+      ],
+      "partners": [
+        {
+          "episode": 169,
+          "episode_type": "canon",
+          "sentence": "375-377, 380-382, 400, 403, 371-372, 374, 404, 365-366, 405-407",
+          "start": 376,
+          "end": 407,
+          "common": [
+            380
+          ]
+        },
+        {
+          "episode": 171,
+          "episode_type": "canon",
+          "sentence": "422, 410, 386-391, 432-436, 403, 406-408, 397-399",
+          "start": 386,
+          "end": 436,
+          "common": [
+            410
+          ]
+        },
+        {
+          "episode": 168,
+          "episode_type": "canon",
+          "sentence": "361-362, 392, 411, 378, 359-361, 367-373, 375, 417 (p.5)",
+          "start": 359,
+          "end": 375,
+          "common": [
+            411
+          ]
+        },
+        {
+          "episode": 172,
+          "episode_type": "canon",
+          "sentence": "409, 438-439, 416, 418-420, 403, 401, 399, 425-431 (non-linear)",
+          "start": 425,
+          "end": 438,
+          "common": [
+            409
+          ]
+        },
+        {
+          "episode": 184,
+          "episode_type": "canon",
+          "sentence": "494, 512, 513-518",
+          "start": 513,
+          "end": 518,
+          "common": [
+            512
+          ]
+        },
+        {
+          "episode": 185,
+          "episode_type": "canon",
+          "sentence": "494, 512, 519-520",
+          "start": 519,
+          "end": 520,
+          "common": [
+            512
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 171,
+      "episode_title": "Dragon-Scaled Tessaiga",
+      "episode_type": "canon",
+      "sentence": "422, 410, 386-391, 432-436, 403, 406-408, 397-399",
+      "wait": "shared_chapter",
+      "why": "410, also ep 170",
+      "writer": "manual",
+      "start": 386,
+      "end": 436,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "356-558",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): ~203 chs in 26 eps; anchors mark position, not full coverage"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "356-448 non-linear",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): FA opening heavily rearranged; read-along = continue 357+ after 167"
+        }
+      ],
+      "before": [
+        {
+          "episode": 169,
+          "episode_type": "canon",
+          "sentence": "375-377, 380-382, 400, 403, 371-372, 374, 404, 365-366, 405-407",
+          "start": 376,
+          "end": 407
+        },
+        {
+          "episode": 170,
+          "episode_type": "canon",
+          "sentence": "409, 411, 380, 512, 505-506, 383-385, 410",
+          "start": 383,
+          "end": 411
+        }
+      ],
+      "after": [
+        {
+          "episode": 172,
+          "episode_type": "canon",
+          "sentence": "409, 438-439, 416, 418-420, 403, 401, 399, 425-431 (non-linear)",
+          "start": 425,
+          "end": 438
+        },
+        {
+          "episode": 173,
+          "episode_type": "canon",
+          "sentence": "439-448",
+          "start": 439,
+          "end": 448
+        }
+      ],
+      "partners": [
+        {
+          "episode": 170,
+          "episode_type": "canon",
+          "sentence": "409, 411, 380, 512, 505-506, 383-385, 410",
+          "start": 383,
+          "end": 411,
+          "common": [
+            410
+          ]
+        },
+        {
+          "episode": 172,
+          "episode_type": "canon",
+          "sentence": "409, 438-439, 416, 418-420, 403, 401, 399, 425-431 (non-linear)",
+          "start": 425,
+          "end": 438,
+          "common": [
+            399,
+            403
+          ]
+        },
+        {
+          "episode": 169,
+          "episode_type": "canon",
+          "sentence": "375-377, 380-382, 400, 403, 371-372, 374, 404, 365-366, 405-407",
+          "start": 376,
+          "end": 407,
+          "common": [
+            403,
+            406,
+            407
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 172,
+      "episode_title": "The Great Holy Demon Spirit’s Test",
+      "episode_type": "canon",
+      "sentence": "409, 438-439, 416, 418-420, 403, 401, 399, 425-431 (non-linear)",
+      "wait": "worded_entry",
+      "why": "425-431 (non-linear)",
+      "writer": "manual",
+      "start": 425,
+      "end": 438,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "356-558",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): ~203 chs in 26 eps; anchors mark position, not full coverage"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "356-448 non-linear",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): FA opening heavily rearranged; read-along = continue 357+ after 167"
+        }
+      ],
+      "before": [
+        {
+          "episode": 170,
+          "episode_type": "canon",
+          "sentence": "409, 411, 380, 512, 505-506, 383-385, 410",
+          "start": 383,
+          "end": 411
+        },
+        {
+          "episode": 171,
+          "episode_type": "canon",
+          "sentence": "422, 410, 386-391, 432-436, 403, 406-408, 397-399",
+          "start": 386,
+          "end": 436
+        }
+      ],
+      "after": [
+        {
+          "episode": 173,
+          "episode_type": "canon",
+          "sentence": "439-448",
+          "start": 439,
+          "end": 448
+        },
+        {
+          "episode": 174,
+          "episode_type": "canon",
+          "sentence": "448-449, 452-458",
+          "start": 448,
+          "end": 458
+        }
+      ],
+      "partners": [
+        {
+          "episode": 171,
+          "episode_type": "canon",
+          "sentence": "422, 410, 386-391, 432-436, 403, 406-408, 397-399",
+          "start": 386,
+          "end": 436,
+          "common": [
+            399,
+            403
+          ]
+        },
+        {
+          "episode": 173,
+          "episode_type": "canon",
+          "sentence": "439-448",
+          "start": 439,
+          "end": 448,
+          "common": [
+            439
+          ]
+        },
+        {
+          "episode": 170,
+          "episode_type": "canon",
+          "sentence": "409, 411, 380, 512, 505-506, 383-385, 410",
+          "start": 383,
+          "end": 411,
+          "common": [
+            409
+          ]
+        },
+        {
+          "episode": 169,
+          "episode_type": "canon",
+          "sentence": "375-377, 380-382, 400, 403, 371-372, 374, 404, 365-366, 405-407",
+          "start": 376,
+          "end": 407,
+          "common": [
+            403
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 173,
+      "episode_title": "The End of Moryomaru",
+      "episode_type": "canon",
+      "sentence": "439-448",
+      "wait": "shared_chapter",
+      "why": "439, also ep 172",
+      "writer": "manual",
+      "start": 439,
+      "end": 448,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "356-558",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): ~203 chs in 26 eps; anchors mark position, not full coverage"
+        }
+      ],
+      "before": [
+        {
+          "episode": 171,
+          "episode_type": "canon",
+          "sentence": "422, 410, 386-391, 432-436, 403, 406-408, 397-399",
+          "start": 386,
+          "end": 436
+        },
+        {
+          "episode": 172,
+          "episode_type": "canon",
+          "sentence": "409, 438-439, 416, 418-420, 403, 401, 399, 425-431 (non-linear)",
+          "start": 425,
+          "end": 438
+        }
+      ],
+      "after": [
+        {
+          "episode": 174,
+          "episode_type": "canon",
+          "sentence": "448-449, 452-458",
+          "start": 448,
+          "end": 458
+        },
+        {
+          "episode": 175,
+          "episode_type": "canon",
+          "sentence": "459-465",
+          "start": 459,
+          "end": 465
+        }
+      ],
+      "partners": [
+        {
+          "episode": 172,
+          "episode_type": "canon",
+          "sentence": "409, 438-439, 416, 418-420, 403, 401, 399, 425-431 (non-linear)",
+          "start": 425,
+          "end": 438,
+          "common": [
+            439
+          ]
+        },
+        {
+          "episode": 174,
+          "episode_type": "canon",
+          "sentence": "448-449, 452-458",
+          "start": 448,
+          "end": 458,
+          "common": [
+            448
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 186,
+      "episode_title": "Kohaku's Shard",
+      "episode_type": "canon",
+      "sentence": "392, 521-525",
+      "wait": "outside_start_end",
+      "why": "392 outside 521 to 525",
+      "writer": "manual",
+      "start": 521,
+      "end": 525,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "356-558",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): ~203 chs in 26 eps; anchors mark position, not full coverage"
+        },
+        {
+          "kind": "graft",
+          "chapters": "392 + 521-525",
+          "note": "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): Kohaku's-shard flashback"
+        }
+      ],
+      "before": [
+        {
+          "episode": 184,
+          "episode_type": "canon",
+          "sentence": "494, 512, 513-518",
+          "start": 513,
+          "end": 518
+        },
+        {
+          "episode": 185,
+          "episode_type": "canon",
+          "sentence": "494, 512, 519-520",
+          "start": 519,
+          "end": 520
+        }
+      ],
+      "after": [
+        {
+          "episode": 187,
+          "episode_type": "canon",
+          "sentence": "525-529",
+          "start": 525,
+          "end": 529
+        },
+        {
+          "episode": 188,
+          "episode_type": "canon",
+          "sentence": "530-534",
+          "start": 530,
+          "end": 534
+        }
+      ],
+      "partners": [
+        {
+          "episode": 187,
+          "episode_type": "canon",
+          "sentence": "525-529",
+          "start": 525,
+          "end": 529,
+          "common": [
+            525
+          ]
+        },
+        {
+          "episode": 168,
+          "episode_type": "canon",
+          "sentence": "361-362, 392, 411, 378, 359-361, 367-373, 375, 417 (p.5)",
+          "start": 359,
+          "end": 375,
+          "common": [
+            392
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

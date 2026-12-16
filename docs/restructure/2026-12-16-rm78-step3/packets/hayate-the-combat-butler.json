@@ -1,0 +1,267 @@
+{
+  "series_id": "hayate-the-combat-butler",
+  "title": "Hayate the Combat Butler",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 2,
+      "episode_title": "A New Beginning with Nagi Sanzenin's Estate",
+      "episode_type": "canon",
+      "sentence": "3-5",
+      "wait": "shared_chapter",
+      "why": "4, also ep 3",
+      "writer": "manual",
+      "start": 3,
+      "end": 5,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "1-51 plus 65, 68-71, 73, 85, 90, 99-104, 107, 128, 129",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Season 1 adapts the manga out of publication order throughout; anchor END chapters are non-monotonic and must not be interpolated between."
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-2",
+          "start": 1,
+          "end": 2
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "4 (Klaus/Maria material re-used from ep 2), 6-7",
+          "start": 6,
+          "end": 7
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "34-36",
+          "start": 34,
+          "end": 36
+        }
+      ],
+      "partners": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "4 (Klaus/Maria material re-used from ep 2), 6-7",
+          "start": 6,
+          "end": 7,
+          "common": [
+            4
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 3,
+      "episode_title": "The Beast, the Robot, and the Butler that Shouted, or Maybe Didn't Shout, Love at the Heart of the World",
+      "episode_type": "canon",
+      "sentence": "4 (Klaus/Maria material re-used from ep 2), 6-7",
+      "wait": "worded_entry",
+      "why": "4 (Klaus/Maria material re-used from ep 2)",
+      "writer": "manual",
+      "start": 6,
+      "end": 7,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "4",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch 4's Klaus/Maria 'fire him' material is split across eps 2 and 3; ep 3's first NEW chapter is 6."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "1-51 plus 65, 68-71, 73, 85, 90, 99-104, 107, 128, 129",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Season 1 adapts the manga out of publication order throughout; anchor END chapters are non-monotonic and must not be interpolated between."
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1-2",
+          "start": 1,
+          "end": 2
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "3-5",
+          "start": 3,
+          "end": 5
+        }
+      ],
+      "after": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "34-36",
+          "start": 34,
+          "end": 36
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "11, 16",
+          "start": 11,
+          "end": 16
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "3-5",
+          "start": 3,
+          "end": 5,
+          "common": [
+            4
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "For You, I Will Mow Them Down with Every Ounce of My Being!",
+      "episode_type": "canon",
+      "sentence": "68 (+ ch 100 cold-open gag only)",
+      "wait": "worded_entry",
+      "why": "68 (+ ch 100 cold-open gag only)",
+      "writer": "manual",
+      "start": 68,
+      "end": 68,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "100",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch 100's Britney magical-girl manga is used as a short cold-open gag in ep 17 and adapted in full in ep 44; only ep 44 carries it as END."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "1-51 plus 65, 68-71, 73, 85, 90, 99-104, 107, 128, 129",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Season 1 adapts the manga out of publication order throughout; anchor END chapters are non-monotonic and must not be interpolated between."
+        }
+      ],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "40-41",
+          "start": 40,
+          "end": 41
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "42",
+          "start": 42,
+          "end": 42
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "47-48",
+          "start": 47,
+          "end": 48
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "10, 25",
+          "start": 10,
+          "end": 25
+        }
+      ],
+      "partners": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "100",
+          "start": 100,
+          "end": 100,
+          "common": [
+            100
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 44,
+      "episode_title": "Mystery Behind the 120% Acceptance Rate (Temp.)",
+      "episode_type": "canon",
+      "sentence": "100",
+      "wait": "shared_chapter",
+      "why": "100, named in ep 17",
+      "writer": "manual",
+      "start": 100,
+      "end": 100,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "100",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch 100's Britney magical-girl manga is used as a short cold-open gag in ep 17 and adapted in full in ep 44; only ep 44 carries it as END."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "1-51 plus 65, 68-71, 73, 85, 90, 99-104, 107, 128, 129",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Season 1 adapts the manga out of publication order throughout; anchor END chapters are non-monotonic and must not be interpolated between."
+        }
+      ],
+      "before": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "90, 129",
+          "start": 90,
+          "end": 129
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "50-51",
+          "start": 50,
+          "end": 51
+        }
+      ],
+      "after": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "102-103",
+          "start": 102,
+          "end": 103
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "104, 128",
+          "start": 104,
+          "end": 128
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "68 (+ ch 100 cold-open gag only)",
+          "start": 68,
+          "end": 68,
+          "common": [
+            100
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

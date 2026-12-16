@@ -1,0 +1,309 @@
+{
+  "series_id": "skip-beat",
+  "title": "Skip Beat!",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 2,
+      "episode_title": "Feast of Horror",
+      "episode_type": "canon",
+      "sentence": "2-3 + opening of 4 (daikon reveal cliffhanger)",
+      "wait": "uncountable_entry",
+      "why": "2-3 + opening of 4 (daikon reveal cliffhanger) (no chapter span)",
+      "writer": "manual",
+      "start": 2,
+      "end": 3,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "4",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 4 split: ep 2 ends on the daikon stage entrance, the performance and aftermath open ep 3"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1",
+          "start": 1,
+          "end": 1
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "4-5",
+          "start": 4,
+          "end": 5
+        },
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "6-7",
+          "start": 6,
+          "end": 7
+        }
+      ],
+      "partners": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "4-5",
+          "start": 4,
+          "end": 5,
+          "common": [
+            4
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 3,
+      "episode_title": "The Emotion She Lacks",
+      "episode_type": "canon",
+      "sentence": "4-5",
+      "wait": "shared_chapter",
+      "why": "4, named in ep 2",
+      "writer": "manual",
+      "start": 4,
+      "end": 5,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "4",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 4 split: ep 2 ends on the daikon stage entrance, the performance and aftermath open ep 3"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2-3 + opening of 4 (daikon reveal cliffhanger)",
+          "start": 2,
+          "end": 3
+        }
+      ],
+      "after": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "6-7",
+          "start": 6,
+          "end": 7
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "8-9",
+          "start": 8,
+          "end": 9
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2-3 + opening of 4 (daikon reveal cliffhanger)",
+          "start": 2,
+          "end": 3,
+          "common": [
+            4
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 10,
+      "episode_title": "The Blue in her Palm",
+      "episode_type": "canon",
+      "sentence": "19 + opening of 20 (Bo gig + Sho guest reveal)",
+      "wait": "uncountable_entry",
+      "why": "19 + opening of 20 (Bo gig + Sho guest reveal) (no chapter span)",
+      "writer": "manual",
+      "start": 19,
+      "end": 19,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "20",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 20 split: ep 10 ends on its opening beats (Bo mascot gig + Sho guest reveal), bulk in ep 11"
+        }
+      ],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "15-16",
+          "start": 15,
+          "end": 16
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "17-18",
+          "start": 17,
+          "end": 18
+        }
+      ],
+      "after": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "20-24 (compressed)",
+          "start": 20,
+          "end": 24
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "25-26",
+          "start": 25,
+          "end": 26
+        }
+      ],
+      "partners": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "20-24 (compressed)",
+          "start": 20,
+          "end": 24,
+          "common": [
+            20
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 11,
+      "episode_title": "The True Face of the Storm",
+      "episode_type": "canon",
+      "sentence": "20-24 (compressed)",
+      "wait": "worded_entry",
+      "why": "20-24 (compressed)",
+      "writer": "manual",
+      "start": 20,
+      "end": 24,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "20-24",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Entire Bo's arc (5 chapters) compressed into a single episode"
+        },
+        {
+          "kind": "partial",
+          "chapters": "20",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Ch 20 split: ep 10 ends on its opening beats (Bo mascot gig + Sho guest reveal), bulk in ep 11"
+        }
+      ],
+      "before": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "17-18",
+          "start": 17,
+          "end": 18
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "19 + opening of 20 (Bo gig + Sho guest reveal)",
+          "start": 19,
+          "end": 19
+        }
+      ],
+      "after": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "25-26",
+          "start": 25,
+          "end": 26
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "27-28",
+          "start": 27,
+          "end": 28
+        }
+      ],
+      "partners": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "19 + opening of 20 (Bo gig + Sho guest reveal)",
+          "start": 19,
+          "end": 19,
+          "common": [
+            20
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 20,
+      "episode_title": "Invitation to the Moon",
+      "episode_type": "canon",
+      "sentence": "51-54 (Ren/Lory thread of 51 only; chs 46-50 skipped)",
+      "wait": "worded_entry",
+      "why": "51-54 (Ren/Lory thread of 51 only; chs 46-50 skipped)",
+      "writer": "manual",
+      "start": 51,
+      "end": 54,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "46-50",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Kanae's arc (Kanae vs child star Hiou, chs 46-50) never adapted; ep 20 jumps from ch 45 to ch 51 and uses only ch 51's Ren/Lory thread (its Kanae/Hiou resolution half is dropped); Hiou appears only as a teaser cameo in ep 25's closing"
+        }
+      ],
+      "before": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "40-42",
+          "start": 40,
+          "end": 42
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "43-45",
+          "start": 43,
+          "end": 45
+        }
+      ],
+      "after": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "55-56",
+          "start": 55,
+          "end": 56
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "57-59",
+          "start": 57,
+          "end": 59
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

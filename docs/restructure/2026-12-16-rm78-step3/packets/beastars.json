@@ -1,0 +1,2649 @@
+{
+  "series_id": "beastars",
+  "title": "BEASTARS",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 10,
+      "episode_title": "A Wolf in Sheep's Clothing",
+      "episode_type": "canon",
+      "sentence": "37, 39, 40 (part), 38, 40 (end)",
+      "wait": "worded_entry",
+      "why": "40 (part)",
+      "writer": "manual",
+      "start": 37,
+      "end": 40,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "38 after 39-40",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Refined zone facts: ch 38 (Haru's farewell-letter backstory) is not simply appended after 40 — it is interleaved inside ch 40, between the mansion fight and ch 40's closing rescue scene (fandom Anime/Manga Differences: in the manga the letter precedes the discovery; in the anime it plays right before Legoshi finds Haru). Chapters otherwise adapted whole; no page-level splits documented."
+        }
+      ],
+      "before": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "21, 22, 23, 24, 25",
+          "start": 21,
+          "end": 25
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "33, 34, 35, 36",
+          "start": 33,
+          "end": 36
+        }
+      ],
+      "after": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "44 (2nd half), 45-48, + ending of 53 grafted",
+          "start": 44,
+          "end": 48
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "50, 52, 54",
+          "start": 50,
+          "end": 54
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 12,
+      "episode_title": "In the Storm's Wake",
+      "episode_type": "canon",
+      "sentence": "44 (2nd half), 45-48, + ending of 53 grafted",
+      "wait": "worded_entry",
+      "why": "44 (2nd half)",
+      "writer": "manual",
+      "start": 44,
+      "end": 48,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "ending of 53",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): S1 finale grafts ch-53 ending as an S2 tease"
+        }
+      ],
+      "before": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "33, 34, 35, 36",
+          "start": 33,
+          "end": 36
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "37, 39, 40 (part), 38, 40 (end)",
+          "start": 37,
+          "end": 40
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "50, 52, 54",
+          "start": 50,
+          "end": 54
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "53, 54 (end), 55, 56 (a), 50 (end)",
+          "start": 50,
+          "end": 56
+        }
+      ],
+      "partners": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "53, 54 (end), 55, 56 (a), 50 (end)",
+          "start": 50,
+          "end": 56,
+          "common": [
+            53
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 13,
+      "episode_title": "A Teen's Never-Ending Alarm",
+      "episode_type": "canon",
+      "sentence": "50, 52, 54",
+      "wait": "shared_chapter",
+      "why": "50, also ep 14",
+      "writer": "manual",
+      "start": 50,
+      "end": 54,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "50-64 (49 skipped)",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): S2 opening heavily reorders v6-v7; bracket with eps 12/18"
+        }
+      ],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "37, 39, 40 (part), 38, 40 (end)",
+          "start": 37,
+          "end": 40
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "44 (2nd half), 45-48, + ending of 53 grafted",
+          "start": 44,
+          "end": 48
+        }
+      ],
+      "after": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "53, 54 (end), 55, 56 (a), 50 (end)",
+          "start": 50,
+          "end": 56
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "58, 51, 59",
+          "start": 51,
+          "end": 59
+        }
+      ],
+      "partners": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "53, 54 (end), 55, 56 (a), 50 (end)",
+          "start": 50,
+          "end": 56,
+          "common": [
+            50,
+            54
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 14,
+      "episode_title": "The Gray Police Hound Runs",
+      "episode_type": "canon",
+      "sentence": "53, 54 (end), 55, 56 (a), 50 (end)",
+      "wait": "worded_entry",
+      "why": "54 (end)",
+      "writer": "manual",
+      "start": 50,
+      "end": 56,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "50-64 (49 skipped)",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): S2 opening heavily reorders v6-v7; bracket with eps 12/18"
+        }
+      ],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "44 (2nd half), 45-48, + ending of 53 grafted",
+          "start": 44,
+          "end": 48
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "50, 52, 54",
+          "start": 50,
+          "end": 54
+        }
+      ],
+      "after": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "58, 51, 59",
+          "start": 51,
+          "end": 59
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "60, 61, 62 (half), 64, 56 (b)",
+          "start": 56,
+          "end": 64
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "50, 52, 54",
+          "start": 50,
+          "end": 54,
+          "common": [
+            50,
+            54
+          ]
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "44 (2nd half), 45-48, + ending of 53 grafted",
+          "start": 44,
+          "end": 48,
+          "common": [
+            53
+          ]
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "60, 61, 62 (half), 64, 56 (b)",
+          "start": 56,
+          "end": 64,
+          "common": [
+            56
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "Entangled",
+      "episode_type": "canon",
+      "sentence": "60, 61, 62 (half), 64, 56 (b)",
+      "wait": "worded_entry",
+      "why": "62 (half)",
+      "writer": "manual",
+      "start": 56,
+      "end": 64,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "50-64 (49 skipped)",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): S2 opening heavily reorders v6-v7; bracket with eps 12/18"
+        }
+      ],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "53, 54 (end), 55, 56 (a), 50 (end)",
+          "start": 50,
+          "end": 56
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "58, 51, 59",
+          "start": 51,
+          "end": 59
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "57, 62 (half), 63, 65 (a)",
+          "start": 57,
+          "end": 65
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "65b, 66b, 67, 68a, 69b",
+          "start": 65,
+          "end": 69
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "57, 62 (half), 63, 65 (a)",
+          "start": 57,
+          "end": 65,
+          "common": [
+            62
+          ]
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "53, 54 (end), 55, 56 (a), 50 (end)",
+          "start": 50,
+          "end": 56,
+          "common": [
+            56
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "Call it Like it is",
+      "episode_type": "canon",
+      "sentence": "57, 62 (half), 63, 65 (a)",
+      "wait": "worded_entry",
+      "why": "62 (half)",
+      "writer": "manual",
+      "start": 57,
+      "end": 65,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "50-64 (49 skipped)",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): S2 opening heavily reorders v6-v7; bracket with eps 12/18"
+        }
+      ],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "58, 51, 59",
+          "start": 51,
+          "end": 59
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "60, 61, 62 (half), 64, 56 (b)",
+          "start": 56,
+          "end": 64
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "65b, 66b, 67, 68a, 69b",
+          "start": 65,
+          "end": 69
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "71, 72, 78, 77",
+          "start": 71,
+          "end": 78
+        }
+      ],
+      "partners": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "60, 61, 62 (half), 64, 56 (b)",
+          "start": 56,
+          "end": 64,
+          "common": [
+            62
+          ]
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "65b, 66b, 67, 68a, 69b",
+          "start": 65,
+          "end": 69,
+          "common": [
+            65
+          ]
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "74, 81, 69 (part), 65 (end), 66 (start), 75, 76",
+          "start": 65,
+          "end": 81,
+          "common": [
+            65
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 18,
+      "episode_title": "Fly, O Corrupt One",
+      "episode_type": "canon",
+      "sentence": "65b, 66b, 67, 68a, 69b",
+      "wait": "uncountable_entry",
+      "why": "65b (no chapter span)",
+      "writer": "manual",
+      "start": 65,
+      "end": 69,
+      "notes": [],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "60, 61, 62 (half), 64, 56 (b)",
+          "start": 56,
+          "end": 64
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "57, 62 (half), 63, 65 (a)",
+          "start": 57,
+          "end": 65
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "71, 72, 78, 77",
+          "start": 71,
+          "end": 78
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "70, 68, 79, 80",
+          "start": 68,
+          "end": 80
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "57, 62 (half), 63, 65 (a)",
+          "start": 57,
+          "end": 65,
+          "common": [
+            65
+          ]
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "70, 68, 79, 80",
+          "start": 68,
+          "end": 80,
+          "common": [
+            68
+          ]
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "74, 81, 69 (part), 65 (end), 66 (start), 75, 76",
+          "start": 65,
+          "end": 81,
+          "common": [
+            65,
+            66,
+            69
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 20,
+      "episode_title": "Laughing at the Shadows We Cast",
+      "episode_type": "canon",
+      "sentence": "70, 68, 79, 80",
+      "wait": "shared_chapter",
+      "why": "68, named in ep 18",
+      "writer": "manual",
+      "start": 68,
+      "end": 80,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "65-93 (73, 86 skipped)",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): second half of S2 jumbled; only 18 and 24 safe"
+        }
+      ],
+      "before": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "65b, 66b, 67, 68a, 69b",
+          "start": 65,
+          "end": 69
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "71, 72, 78, 77",
+          "start": 71,
+          "end": 78
+        }
+      ],
+      "after": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "74, 81, 69 (part), 65 (end), 66 (start), 75, 76",
+          "start": 65,
+          "end": 81
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "89 (a), 83, 87, 93 (part), 84, 85",
+          "start": 83,
+          "end": 89
+        }
+      ],
+      "partners": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "65b, 66b, 67, 68a, 69b",
+          "start": 65,
+          "end": 69,
+          "common": [
+            68
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 21,
+      "episode_title": "A Busted Electric Fan",
+      "episode_type": "canon",
+      "sentence": "74, 81, 69 (part), 65 (end), 66 (start), 75, 76",
+      "wait": "worded_entry",
+      "why": "69 (part)",
+      "writer": "manual",
+      "start": 65,
+      "end": 81,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "65-93 (73, 86 skipped)",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): second half of S2 jumbled; only 18 and 24 safe"
+        }
+      ],
+      "before": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "71, 72, 78, 77",
+          "start": 71,
+          "end": 78
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "70, 68, 79, 80",
+          "start": 68,
+          "end": 80
+        }
+      ],
+      "after": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "89 (a), 83, 87, 93 (part), 84, 85",
+          "start": 83,
+          "end": 89
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "82, 89 (b), 88, 90 (parts), 91 (b), 92 (a)",
+          "start": 82,
+          "end": 92
+        }
+      ],
+      "partners": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "65b, 66b, 67, 68a, 69b",
+          "start": 65,
+          "end": 69,
+          "common": [
+            65,
+            66,
+            69
+          ]
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "57, 62 (half), 63, 65 (a)",
+          "start": 57,
+          "end": 65,
+          "common": [
+            65
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 22,
+      "episode_title": "The Chef's Suspense",
+      "episode_type": "canon",
+      "sentence": "89 (a), 83, 87, 93 (part), 84, 85",
+      "wait": "worded_entry",
+      "why": "89 (a)",
+      "writer": "manual",
+      "start": 83,
+      "end": 89,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "65-93 (73, 86 skipped)",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): second half of S2 jumbled; only 18 and 24 safe"
+        }
+      ],
+      "before": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "70, 68, 79, 80",
+          "start": 68,
+          "end": 80
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "74, 81, 69 (part), 65 (end), 66 (start), 75, 76",
+          "start": 65,
+          "end": 81
+        }
+      ],
+      "after": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "82, 89 (b), 88, 90 (parts), 91 (b), 92 (a)",
+          "start": 82,
+          "end": 92
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "91-99 (91b/92a in ep 23)",
+          "start": 91,
+          "end": 99
+        }
+      ],
+      "partners": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "82, 89 (b), 88, 90 (parts), 91 (b), 92 (a)",
+          "start": 82,
+          "end": 92,
+          "common": [
+            89
+          ]
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "91-99 (91b/92a in ep 23)",
+          "start": 91,
+          "end": 99,
+          "common": [
+            93
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 23,
+      "episode_title": "Scatter Your Scales",
+      "episode_type": "canon",
+      "sentence": "82, 89 (b), 88, 90 (parts), 91 (b), 92 (a)",
+      "wait": "worded_entry",
+      "why": "89 (b)",
+      "writer": "manual",
+      "start": 82,
+      "end": 92,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "65-93 (73, 86 skipped)",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): second half of S2 jumbled; only 18 and 24 safe"
+        }
+      ],
+      "before": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "74, 81, 69 (part), 65 (end), 66 (start), 75, 76",
+          "start": 65,
+          "end": 81
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "89 (a), 83, 87, 93 (part), 84, 85",
+          "start": 83,
+          "end": 89
+        }
+      ],
+      "after": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "91-99 (91b/92a in ep 23)",
+          "start": 91,
+          "end": 99
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "99 (part), 98 (part), 100 (part), 101, 104 (part), 119 (part), 73 (part), 156 (part)",
+          "start": 101,
+          "end": 104
+        }
+      ],
+      "partners": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "89 (a), 83, 87, 93 (part), 84, 85",
+          "start": 83,
+          "end": 89,
+          "common": [
+            89
+          ]
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "91-99 (91b/92a in ep 23)",
+          "start": 91,
+          "end": 99,
+          "common": [
+            91,
+            92
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "A Revolutionary Feast",
+      "episode_type": "canon",
+      "sentence": "91-99 (91b/92a in ep 23)",
+      "wait": "worded_entry",
+      "why": "91-99 (91b/92a in ep 23)",
+      "writer": "manual",
+      "start": 91,
+      "end": 99,
+      "notes": [],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "89 (a), 83, 87, 93 (part), 84, 85",
+          "start": 83,
+          "end": 89
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "82, 89 (b), 88, 90 (parts), 91 (b), 92 (a)",
+          "start": 82,
+          "end": 92
+        }
+      ],
+      "after": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "99 (part), 98 (part), 100 (part), 101, 104 (part), 119 (part), 73 (part), 156 (part)",
+          "start": 101,
+          "end": 104
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "101 (tail), 105 (part), 143 (part), 110, 138 (part), 113 (part)",
+          "start": 110,
+          "end": 113
+        }
+      ],
+      "partners": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "82, 89 (b), 88, 90 (parts), 91 (b), 92 (a)",
+          "start": 82,
+          "end": 92,
+          "common": [
+            91,
+            92
+          ]
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "99 (part), 98 (part), 100 (part), 101, 104 (part), 119 (part), 73 (part), 156 (part)",
+          "start": 101,
+          "end": 104,
+          "common": [
+            98,
+            99
+          ]
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "89 (a), 83, 87, 93 (part), 84, 85",
+          "start": 83,
+          "end": 89,
+          "common": [
+            93
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 25,
+      "episode_title": "An Itchy Collar",
+      "episode_type": "canon",
+      "sentence": "99 (part), 98 (part), 100 (part), 101, 104 (part), 119 (part), 73 (part), 156 (part)",
+      "wait": "worded_entry",
+      "why": "99 (part)",
+      "writer": "manual",
+      "start": 101,
+      "end": 104,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "119, 156, 73",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Haru's college thread (119), Meat-Loving Day gang intro (156) and Gosha's silhouette (73) pulled forward into the S3 premiere."
+        }
+      ],
+      "before": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "82, 89 (b), 88, 90 (parts), 91 (b), 92 (a)",
+          "start": 82,
+          "end": 92
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "91-99 (91b/92a in ep 23)",
+          "start": 91,
+          "end": 99
+        }
+      ],
+      "after": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "101 (tail), 105 (part), 143 (part), 110, 138 (part), 113 (part)",
+          "start": 110,
+          "end": 113
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "114 (part), 125 (part), 102 (part), 103 (part), 104 (end), 106, 107 (start)",
+          "start": 114,
+          "end": 114
+        }
+      ],
+      "partners": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "91-99 (91b/92a in ep 23)",
+          "start": 91,
+          "end": 99,
+          "common": [
+            98,
+            99
+          ]
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "101 (tail), 105 (part), 143 (part), 110, 138 (part), 113 (part)",
+          "start": 110,
+          "end": 113,
+          "common": [
+            101
+          ]
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "114 (part), 125 (part), 102 (part), 103 (part), 104 (end), 106, 107 (start)",
+          "start": 114,
+          "end": 114,
+          "common": [
+            104
+          ]
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "118, 120 (part), 86 (part), 119 (part), 124, 120 (end)",
+          "start": 118,
+          "end": 124,
+          "common": [
+            119
+          ]
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "158 (part), 156 (part)",
+          "start": 158,
+          "end": 158,
+          "common": [
+            156
+          ]
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "181 (part), 156 (part), 172-176 (abridged)",
+          "start": 172,
+          "end": 176,
+          "common": [
+            156
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 26,
+      "episode_title": "The Shiny Black Nose Before Me",
+      "episode_type": "canon",
+      "sentence": "101 (tail), 105 (part), 143 (part), 110, 138 (part), 113 (part)",
+      "wait": "worded_entry",
+      "why": "101 (tail)",
+      "writer": "manual",
+      "start": 110,
+      "end": 113,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "105, 143, 138, 110, 113",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Graduation kiss (105) and Louis's meat-drunk-lion scene (143) as flashback/graft; rats' origin (138) pulled forward; 110 plays before 104-109."
+        }
+      ],
+      "before": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "91-99 (91b/92a in ep 23)",
+          "start": 91,
+          "end": 99
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "99 (part), 98 (part), 100 (part), 101, 104 (part), 119 (part), 73 (part), 156 (part)",
+          "start": 101,
+          "end": 104
+        }
+      ],
+      "after": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "114 (part), 125 (part), 102 (part), 103 (part), 104 (end), 106, 107 (start)",
+          "start": 114,
+          "end": 114
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "107 (part), 136 (part), 143 (part), 111 (part), 103 (part), 108, 109, 115 (part)",
+          "start": 107,
+          "end": 109
+        }
+      ],
+      "partners": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "99 (part), 98 (part), 100 (part), 101, 104 (part), 119 (part), 73 (part), 156 (part)",
+          "start": 101,
+          "end": 104,
+          "common": [
+            101
+          ]
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "107 (part), 136 (part), 143 (part), 111 (part), 103 (part), 108, 109, 115 (part)",
+          "start": 107,
+          "end": 109,
+          "common": [
+            143
+          ]
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "145 (part), 147 (part), 138 (part), 141 (part), 139",
+          "start": 139,
+          "end": 139,
+          "common": [
+            138
+          ]
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "149, 143 (part), 144 (part)",
+          "start": 149,
+          "end": 149,
+          "common": [
+            143
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 27,
+      "episode_title": "An Old Dragon's Wrath",
+      "episode_type": "canon",
+      "sentence": "114 (part), 125 (part), 102 (part), 103 (part), 104 (end), 106, 107 (start)",
+      "wait": "worded_entry",
+      "why": "114 (part)",
+      "writer": "manual",
+      "start": 114,
+      "end": 114,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "113-114 before 104-109; 103/111-112; 136",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): KINES pusher fight (113-114) plays before Gosha's introduction (104-107) and Sagwan (108-109); Yahya-Gosha history (103, 111-112) told in ep 28; Louis/Azuki hotel night (136) pulled forward."
+        }
+      ],
+      "before": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "99 (part), 98 (part), 100 (part), 101, 104 (part), 119 (part), 73 (part), 156 (part)",
+          "start": 101,
+          "end": 104
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "101 (tail), 105 (part), 143 (part), 110, 138 (part), 113 (part)",
+          "start": 110,
+          "end": 113
+        }
+      ],
+      "after": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "107 (part), 136 (part), 143 (part), 111 (part), 103 (part), 108, 109, 115 (part)",
+          "start": 107,
+          "end": 109
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "124 (part), 158 (photo), 114 (part), 155 (part), 145 (part), 116, 117, 118 (start)",
+          "start": 116,
+          "end": 117
+        }
+      ],
+      "partners": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "107 (part), 136 (part), 143 (part), 111 (part), 103 (part), 108, 109, 115 (part)",
+          "start": 107,
+          "end": 109,
+          "common": [
+            103,
+            107
+          ]
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "99 (part), 98 (part), 100 (part), 101, 104 (part), 119 (part), 73 (part), 156 (part)",
+          "start": 101,
+          "end": 104,
+          "common": [
+            104
+          ]
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "124 (part), 158 (photo), 114 (part), 155 (part), 145 (part), 116, 117, 118 (start)",
+          "start": 116,
+          "end": 117,
+          "common": [
+            114
+          ]
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "126, 107 (part), 145 (part)",
+          "start": 126,
+          "end": 126,
+          "common": [
+            107
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 28,
+      "episode_title": "The Gravity of Being a Land Dweller",
+      "episode_type": "canon",
+      "sentence": "107 (part), 136 (part), 143 (part), 111 (part), 103 (part), 108, 109, 115 (part)",
+      "wait": "worded_entry",
+      "why": "107 (part)",
+      "writer": "manual",
+      "start": 107,
+      "end": 109,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "113-114 before 104-109; 103/111-112; 136",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): KINES pusher fight (113-114) plays before Gosha's introduction (104-107) and Sagwan (108-109); Yahya-Gosha history (103, 111-112) told in ep 28; Louis/Azuki hotel night (136) pulled forward."
+        }
+      ],
+      "before": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "101 (tail), 105 (part), 143 (part), 110, 138 (part), 113 (part)",
+          "start": 110,
+          "end": 113
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "114 (part), 125 (part), 102 (part), 103 (part), 104 (end), 106, 107 (start)",
+          "start": 114,
+          "end": 114
+        }
+      ],
+      "after": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "124 (part), 158 (photo), 114 (part), 155 (part), 145 (part), 116, 117, 118 (start)",
+          "start": 116,
+          "end": 117
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "118, 120 (part), 86 (part), 119 (part), 124, 120 (end)",
+          "start": 118,
+          "end": 124
+        }
+      ],
+      "partners": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "114 (part), 125 (part), 102 (part), 103 (part), 104 (end), 106, 107 (start)",
+          "start": 114,
+          "end": 114,
+          "common": [
+            103,
+            107
+          ]
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "101 (tail), 105 (part), 143 (part), 110, 138 (part), 113 (part)",
+          "start": 110,
+          "end": 113,
+          "common": [
+            143
+          ]
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "121, 122, 136 (part), 137 (part)",
+          "start": 121,
+          "end": 122,
+          "common": [
+            136
+          ]
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "126, 107 (part), 145 (part)",
+          "start": 126,
+          "end": 126,
+          "common": [
+            107
+          ]
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "149, 143 (part), 144 (part)",
+          "start": 149,
+          "end": 149,
+          "common": [
+            143
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 29,
+      "episode_title": "In the Food Chain",
+      "episode_type": "canon",
+      "sentence": "124 (part), 158 (photo), 114 (part), 155 (part), 145 (part), 116, 117, 118 (start)",
+      "wait": "worded_entry",
+      "why": "124 (part)",
+      "writer": "manual",
+      "start": 116,
+      "end": 117,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "124, 145, 158",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Yahya's ivory briefing (124) with Kyuu's photo (158), and the Shishigumi's Kopi Luwak maze visit (145), pulled forward ahead of the Yahya dinner (116-117)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "114 (part), 125 (part), 102 (part), 103 (part), 104 (end), 106, 107 (start)",
+          "start": 114,
+          "end": 114
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "107 (part), 136 (part), 143 (part), 111 (part), 103 (part), 108, 109, 115 (part)",
+          "start": 107,
+          "end": 109
+        }
+      ],
+      "after": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "118, 120 (part), 86 (part), 119 (part), 124, 120 (end)",
+          "start": 118,
+          "end": 124
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "121, 122, 136 (part), 137 (part)",
+          "start": 121,
+          "end": 122
+        }
+      ],
+      "partners": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "118, 120 (part), 86 (part), 119 (part), 124, 120 (end)",
+          "start": 118,
+          "end": 124,
+          "common": [
+            118,
+            124
+          ]
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "114 (part), 125 (part), 102 (part), 103 (part), 104 (end), 106, 107 (start)",
+          "start": 114,
+          "end": 114,
+          "common": [
+            114
+          ]
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "126, 107 (part), 145 (part)",
+          "start": 126,
+          "end": 126,
+          "common": [
+            145
+          ]
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "145 (part), 147 (part), 138 (part), 141 (part), 139",
+          "start": 139,
+          "end": 139,
+          "common": [
+            145
+          ]
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "140, 157 (part), 141 (part), 145 (part)",
+          "start": 140,
+          "end": 140,
+          "common": [
+            145
+          ]
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "158 (part), 156 (part)",
+          "start": 158,
+          "end": 158,
+          "common": [
+            158
+          ]
+        },
+        {
+          "episode": 42,
+          "episode_type": "mixed",
+          "sentence": "155",
+          "start": 155,
+          "end": 155,
+          "common": [
+            155
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 30,
+      "episode_title": "The Guy Born in Spring",
+      "episode_type": "canon",
+      "sentence": "118, 120 (part), 86 (part), 119 (part), 124, 120 (end)",
+      "wait": "worded_entry",
+      "why": "120 (part)",
+      "writer": "manual",
+      "start": 118,
+      "end": 124,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "86, 118-120, 124",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Ai's arc (86) relocated to Gohin's clinic; Yahya vs Melon (124) precedes Legoshi's 121-122 date."
+        }
+      ],
+      "before": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "107 (part), 136 (part), 143 (part), 111 (part), 103 (part), 108, 109, 115 (part)",
+          "start": 107,
+          "end": 109
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "124 (part), 158 (photo), 114 (part), 155 (part), 145 (part), 116, 117, 118 (start)",
+          "start": 116,
+          "end": 117
+        }
+      ],
+      "after": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "121, 122, 136 (part), 137 (part)",
+          "start": 121,
+          "end": 122
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "126, 107 (part), 145 (part)",
+          "start": 126,
+          "end": 126
+        }
+      ],
+      "partners": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "124 (part), 158 (photo), 114 (part), 155 (part), 145 (part), 116, 117, 118 (start)",
+          "start": 116,
+          "end": 117,
+          "common": [
+            118,
+            124
+          ]
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "99 (part), 98 (part), 100 (part), 101, 104 (part), 119 (part), 73 (part), 156 (part)",
+          "start": 101,
+          "end": 104,
+          "common": [
+            119
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 31,
+      "episode_title": "Eat My Vow",
+      "episode_type": "canon",
+      "sentence": "121, 122, 136 (part), 137 (part)",
+      "wait": "worded_entry",
+      "why": "136 (part)",
+      "writer": "manual",
+      "start": 121,
+      "end": 122,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "136-137",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Louis-Juno tea (136) and Juno's breakdown at Legoshi's (137) pulled forward; Chloe (anime-only) introduced."
+        }
+      ],
+      "before": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "124 (part), 158 (photo), 114 (part), 155 (part), 145 (part), 116, 117, 118 (start)",
+          "start": 116,
+          "end": 117
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "118, 120 (part), 86 (part), 119 (part), 124, 120 (end)",
+          "start": 118,
+          "end": 124
+        }
+      ],
+      "after": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "126, 107 (part), 145 (part)",
+          "start": 126,
+          "end": 126
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "127, 128, 129",
+          "start": 127,
+          "end": 129
+        }
+      ],
+      "partners": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "107 (part), 136 (part), 143 (part), 111 (part), 103 (part), 108, 109, 115 (part)",
+          "start": 107,
+          "end": 109,
+          "common": [
+            136
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 32,
+      "episode_title": "What Lies at the End of the Melon Patch",
+      "episode_type": "canon",
+      "sentence": "126, 107 (part), 145 (part)",
+      "wait": "worded_entry",
+      "why": "107 (part)",
+      "writer": "manual",
+      "start": 126,
+      "end": 126,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "145, 107",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): MELDA hand-off at Deshico's (145) pulled forward; Gosha overhearing the rabbit confession (107) relocated to the grave."
+        }
+      ],
+      "before": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "118, 120 (part), 86 (part), 119 (part), 124, 120 (end)",
+          "start": 118,
+          "end": 124
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "121, 122, 136 (part), 137 (part)",
+          "start": 121,
+          "end": 122
+        }
+      ],
+      "after": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "127, 128, 129",
+          "start": 127,
+          "end": 129
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "130, 131, 132, 133, 134, 135 (part)",
+          "start": 130,
+          "end": 135
+        }
+      ],
+      "partners": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "124 (part), 158 (photo), 114 (part), 155 (part), 145 (part), 116, 117, 118 (start)",
+          "start": 116,
+          "end": 117,
+          "common": [
+            145
+          ]
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "145 (part), 147 (part), 138 (part), 141 (part), 139",
+          "start": 139,
+          "end": 139,
+          "common": [
+            145
+          ]
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "107 (part), 136 (part), 143 (part), 111 (part), 103 (part), 108, 109, 115 (part)",
+          "start": 107,
+          "end": 109,
+          "common": [
+            107
+          ]
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "140, 157 (part), 141 (part), 145 (part)",
+          "start": 140,
+          "end": 140,
+          "common": [
+            145
+          ]
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "114 (part), 125 (part), 102 (part), 103 (part), 104 (end), 106, 107 (start)",
+          "start": 114,
+          "end": 114,
+          "common": [
+            107
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 34,
+      "episode_title": "Bambi is Alive and Well",
+      "episode_type": "canon",
+      "sentence": "130, 131, 132, 133, 134, 135 (part)",
+      "wait": "worded_entry",
+      "why": "135 (part)",
+      "writer": "manual",
+      "start": 130,
+      "end": 135,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "130-135",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Gosha-Yahya hospital fight (135) cut; Leano's rooftop talk moved to the childhood dinner table."
+        }
+      ],
+      "before": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "126, 107 (part), 145 (part)",
+          "start": 126,
+          "end": 126
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "127, 128, 129",
+          "start": 127,
+          "end": 129
+        }
+      ],
+      "after": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "145 (part), 147 (part), 138 (part), 141 (part), 139",
+          "start": 139,
+          "end": 139
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "140, 157 (part), 141 (part), 145 (part)",
+          "start": 140,
+          "end": 140
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 35,
+      "episode_title": "Peeling Back the Layers",
+      "episode_type": "canon",
+      "sentence": "145 (part), 147 (part), 138 (part), 141 (part), 139",
+      "wait": "worded_entry",
+      "why": "145 (part)",
+      "writer": "manual",
+      "start": 139,
+      "end": 139,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "145, 147, 138, 141",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Louis's solo Kopi Luwak visit replaces the Legoshi+Louis+Shishigumi visit (144-147); bathhouse memory (141) shown live; Melon's mask (138)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "127, 128, 129",
+          "start": 127,
+          "end": 129
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "130, 131, 132, 133, 134, 135 (part)",
+          "start": 130,
+          "end": 135
+        }
+      ],
+      "after": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "140, 157 (part), 141 (part), 145 (part)",
+          "start": 140,
+          "end": 140
+        },
+        {
+          "episode": 37,
+          "episode_type": "mixed",
+          "sentence": "141 (part) + anime-original",
+          "start": 141,
+          "end": 141
+        }
+      ],
+      "partners": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "140, 157 (part), 141 (part), 145 (part)",
+          "start": 140,
+          "end": 140,
+          "common": [
+            141,
+            145
+          ]
+        },
+        {
+          "episode": 37,
+          "episode_type": "mixed",
+          "sentence": "141 (part) + anime-original",
+          "start": 141,
+          "end": 141,
+          "common": [
+            141
+          ]
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "126, 107 (part), 145 (part)",
+          "start": 126,
+          "end": 126,
+          "common": [
+            145
+          ]
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "153, 154 (part), 150 (part), 146 (part), 147 (part), 148",
+          "start": 146,
+          "end": 148,
+          "common": [
+            147
+          ]
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "124 (part), 158 (photo), 114 (part), 155 (part), 145 (part), 116, 117, 118 (start)",
+          "start": 116,
+          "end": 117,
+          "common": [
+            145
+          ]
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "101 (tail), 105 (part), 143 (part), 110, 138 (part), 113 (part)",
+          "start": 110,
+          "end": 113,
+          "common": [
+            138
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 36,
+      "episode_title": "Tragedy on the Waves",
+      "episode_type": "canon",
+      "sentence": "140, 157 (part), 141 (part), 145 (part)",
+      "wait": "worded_entry",
+      "why": "157 (part)",
+      "writer": "manual",
+      "start": 140,
+      "end": 140,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "157, 145",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Ogma's '10 million yen' dinner (157) pulled forward; Melon-as-lecturer reveal (145). Louis's live-TV KINES expose is anime-original."
+        }
+      ],
+      "before": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "130, 131, 132, 133, 134, 135 (part)",
+          "start": 130,
+          "end": 135
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "145 (part), 147 (part), 138 (part), 141 (part), 139",
+          "start": 139,
+          "end": 139
+        }
+      ],
+      "after": [
+        {
+          "episode": 37,
+          "episode_type": "mixed",
+          "sentence": "141 (part) + anime-original",
+          "start": 141,
+          "end": 141
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "146 (part), 123, 153 (start)",
+          "start": 146,
+          "end": 146
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "145 (part), 147 (part), 138 (part), 141 (part), 139",
+          "start": 139,
+          "end": 139,
+          "common": [
+            141,
+            145
+          ]
+        },
+        {
+          "episode": 37,
+          "episode_type": "mixed",
+          "sentence": "141 (part) + anime-original",
+          "start": 141,
+          "end": 141,
+          "common": [
+            141
+          ]
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "126, 107 (part), 145 (part)",
+          "start": 126,
+          "end": 126,
+          "common": [
+            145
+          ]
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "124 (part), 158 (photo), 114 (part), 155 (part), 145 (part), 116, 117, 118 (start)",
+          "start": 116,
+          "end": 117,
+          "common": [
+            145
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 37,
+      "episode_title": "A Threefold Dilemma",
+      "episode_type": "mixed",
+      "sentence": "141 (part) + anime-original",
+      "wait": "uncountable_entry",
+      "why": "141 (part) + anime-original (no chapter span)",
+      "writer": "manual",
+      "start": 141,
+      "end": 141,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "141; 142-145 skipped",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Dorin's rooftop death and Haru's suspicion are anime-original (es-fandom: 'Material original'); Gosha's daycare/Kopi Luwak org (142), Louis's alliance (143-144) skipped."
+        }
+      ],
+      "before": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "145 (part), 147 (part), 138 (part), 141 (part), 139",
+          "start": 139,
+          "end": 139
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "140, 157 (part), 141 (part), 145 (part)",
+          "start": 140,
+          "end": 140
+        }
+      ],
+      "after": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "146 (part), 123, 153 (start)",
+          "start": 146,
+          "end": 146
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "153, 154 (part), 150 (part), 146 (part), 147 (part), 148",
+          "start": 146,
+          "end": 148
+        }
+      ],
+      "partners": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "140, 157 (part), 141 (part), 145 (part)",
+          "start": 140,
+          "end": 140,
+          "common": [
+            141
+          ]
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "145 (part), 147 (part), 138 (part), 141 (part), 139",
+          "start": 139,
+          "end": 139,
+          "common": [
+            141
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 38,
+      "episode_title": "Six Tails in a Row",
+      "episode_type": "canon",
+      "sentence": "146 (part), 123, 153 (start)",
+      "wait": "worded_entry",
+      "why": "146 (part)",
+      "writer": "manual",
+      "start": 146,
+      "end": 146,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "123",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): B-Strike canine reunion (123) relocated after 141."
+        }
+      ],
+      "before": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "140, 157 (part), 141 (part), 145 (part)",
+          "start": 140,
+          "end": 140
+        },
+        {
+          "episode": 37,
+          "episode_type": "mixed",
+          "sentence": "141 (part) + anime-original",
+          "start": 141,
+          "end": 141
+        }
+      ],
+      "after": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "153, 154 (part), 150 (part), 146 (part), 147 (part), 148",
+          "start": 146,
+          "end": 148
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "149, 143 (part), 144 (part)",
+          "start": 149,
+          "end": 149
+        }
+      ],
+      "partners": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "153, 154 (part), 150 (part), 146 (part), 147 (part), 148",
+          "start": 146,
+          "end": 148,
+          "common": [
+            146,
+            153
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 39,
+      "episode_title": "In a Dusty Universe",
+      "episode_type": "canon",
+      "sentence": "153, 154 (part), 150 (part), 146 (part), 147 (part), 148",
+      "wait": "worded_entry",
+      "why": "154 (part)",
+      "writer": "manual",
+      "start": 146,
+      "end": 148,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "152-154, 150",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Jack's depression chapters (152-154) moved here without the Cherryton-hideout framing; Melon's school flashback (150) told early."
+        }
+      ],
+      "before": [
+        {
+          "episode": 37,
+          "episode_type": "mixed",
+          "sentence": "141 (part) + anime-original",
+          "start": 141,
+          "end": 141
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "146 (part), 123, 153 (start)",
+          "start": 146,
+          "end": 146
+        }
+      ],
+      "after": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "149, 143 (part), 144 (part)",
+          "start": 149,
+          "end": 149
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "158 (part), 156 (part)",
+          "start": 158,
+          "end": 158
+        }
+      ],
+      "partners": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "146 (part), 123, 153 (start)",
+          "start": 146,
+          "end": 146,
+          "common": [
+            146,
+            153
+          ]
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "145 (part), 147 (part), 138 (part), 141 (part), 139",
+          "start": 139,
+          "end": 139,
+          "common": [
+            147
+          ]
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "166 (part, festival exposition), 150 (part), 151 (part)",
+          "start": 150,
+          "end": 151,
+          "common": [
+            150
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 40,
+      "episode_title": "The Red In Our Lives",
+      "episode_type": "canon",
+      "sentence": "149, 143 (part), 144 (part)",
+      "wait": "worded_entry",
+      "why": "143 (part)",
+      "writer": "manual",
+      "start": 149,
+      "end": 149,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "149, 143-144",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): White-fur transformation (149) skipped; Zoolympics/artificial-meat plot anime-original; Shishigumi bait scheme reworks 143-144."
+        }
+      ],
+      "before": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "146 (part), 123, 153 (start)",
+          "start": 146,
+          "end": 146
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "153, 154 (part), 150 (part), 146 (part), 147 (part), 148",
+          "start": 146,
+          "end": 148
+        }
+      ],
+      "after": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "158 (part), 156 (part)",
+          "start": 158,
+          "end": 158
+        },
+        {
+          "episode": 42,
+          "episode_type": "mixed",
+          "sentence": "155",
+          "start": 155,
+          "end": 155
+        }
+      ],
+      "partners": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "107 (part), 136 (part), 143 (part), 111 (part), 103 (part), 108, 109, 115 (part)",
+          "start": 107,
+          "end": 109,
+          "common": [
+            143
+          ]
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "101 (tail), 105 (part), 143 (part), 110, 138 (part), 113 (part)",
+          "start": 110,
+          "end": 113,
+          "common": [
+            143
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 41,
+      "episode_title": "Sweet Hunger",
+      "episode_type": "canon",
+      "sentence": "158 (part), 156 (part)",
+      "wait": "worded_entry",
+      "why": "158 (part)",
+      "writer": "manual",
+      "start": 158,
+      "end": 158,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "158, 156",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Louis's for-sale walk (158) without the basement; Kyuu (159-161) cut entirely; Ten (156) debuts."
+        }
+      ],
+      "before": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "153, 154 (part), 150 (part), 146 (part), 147 (part), 148",
+          "start": 146,
+          "end": 148
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "149, 143 (part), 144 (part)",
+          "start": 149,
+          "end": 149
+        }
+      ],
+      "after": [
+        {
+          "episode": 42,
+          "episode_type": "mixed",
+          "sentence": "155",
+          "start": 155,
+          "end": 155
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "166 (part, festival exposition), 150 (part), 151 (part)",
+          "start": 150,
+          "end": 151
+        }
+      ],
+      "partners": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "181 (part), 156 (part), 172-176 (abridged)",
+          "start": 172,
+          "end": 176,
+          "common": [
+            156
+          ]
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "124 (part), 158 (photo), 114 (part), 155 (part), 145 (part), 116, 117, 118 (start)",
+          "start": 116,
+          "end": 117,
+          "common": [
+            158
+          ]
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "99 (part), 98 (part), 100 (part), 101, 104 (part), 119 (part), 73 (part), 156 (part)",
+          "start": 101,
+          "end": 104,
+          "common": [
+            156
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 42,
+      "episode_title": "Upon a Nest of Dried Noodles",
+      "episode_type": "mixed",
+      "sentence": "155",
+      "wait": "shared_chapter",
+      "why": "155, also ep 29",
+      "writer": "manual",
+      "start": 155,
+      "end": 155,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "155",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Bill/chick chapter relocated; interspecies-murder plot and Haru's pinky-swear are anime-original."
+        }
+      ],
+      "before": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "149, 143 (part), 144 (part)",
+          "start": 149,
+          "end": 149
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "158 (part), 156 (part)",
+          "start": 158,
+          "end": 158
+        }
+      ],
+      "after": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "166 (part, festival exposition), 150 (part), 151 (part)",
+          "start": 150,
+          "end": 151
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "189 (part), 162 (part), 163 (part)",
+          "start": 162,
+          "end": 163
+        }
+      ],
+      "partners": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "124 (part), 158 (photo), 114 (part), 155 (part), 145 (part), 116, 117, 118 (start)",
+          "start": 116,
+          "end": 117,
+          "common": [
+            155
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 43,
+      "episode_title": "Feline Fall",
+      "episode_type": "canon",
+      "sentence": "166 (part, festival exposition), 150 (part), 151 (part)",
+      "wait": "worded_entry",
+      "why": "166 (part, festival exposition)",
+      "writer": "manual",
+      "start": 150,
+      "end": 151,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "150-151",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Capture/escape reworked at the Festival of Odd Souls; Melon's jump and the tattoo-parlour frame-up are anime-original."
+        },
+        {
+          "kind": "graft",
+          "chapters": "166 (part)",
+          "note": "ep-44 followup research 2026-08-24: the episode OPENS with ch-166 Festival of Odd Souls exposition (Brachiosaurus-bone worship on screen; fandom Holidays page cites ch 166, es-fandom Capitulo 166 corroborates) grafted ahead of the mainline 150-151 material. Graft rule: listed in chapters_adapted, never stretches position or the section envelope; surfaced by the future any-manga-content UI."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "150-151",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): re-covers 150-151 after ep 42 reached 155 (Final Season restructure) — added at batch-14 review so the back-step is ruled, not a formula hole"
+        }
+      ],
+      "before": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "158 (part), 156 (part)",
+          "start": 158,
+          "end": 158
+        },
+        {
+          "episode": 42,
+          "episode_type": "mixed",
+          "sentence": "155",
+          "start": 155,
+          "end": 155
+        }
+      ],
+      "after": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "189 (part), 162 (part), 163 (part)",
+          "start": 162,
+          "end": 163
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "164 (part), 167, 168",
+          "start": 164,
+          "end": 168
+        }
+      ],
+      "partners": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "153, 154 (part), 150 (part), 146 (part), 147 (part), 148",
+          "start": 146,
+          "end": 148,
+          "common": [
+            150
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 45,
+      "episode_title": "The Demon King of Beasts",
+      "episode_type": "canon",
+      "sentence": "189 (part), 162 (part), 163 (part)",
+      "wait": "worded_entry",
+      "why": "189 (part)",
+      "writer": "manual",
+      "start": 162,
+      "end": 163,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "189, 162-163",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Gosha/Toki story (189) pulled far forward; Melon's mother (162) and the Shishigumi's submission (163, Agata's hand shot instead of Dolph's throat)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 42,
+          "episode_type": "mixed",
+          "sentence": "155",
+          "start": 155,
+          "end": 155
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "166 (part, festival exposition), 150 (part), 151 (part)",
+          "start": 150,
+          "end": 151
+        }
+      ],
+      "after": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "164 (part), 167, 168",
+          "start": 164,
+          "end": 168
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "181 (part), 156 (part), 172-176 (abridged)",
+          "start": 172,
+          "end": 176
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 46,
+      "episode_title": "Words That Slipped Out",
+      "episode_type": "canon",
+      "sentence": "164 (part), 167, 168",
+      "wait": "worded_entry",
+      "why": "164 (part)",
+      "writer": "manual",
+      "start": 164,
+      "end": 168,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "164-168; 165",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Ogma survives (manga: dies in a car crash, 165, Louis becomes head); quiz (167-168) kept; Deshico's weakness subplot placement unverified."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "chs 164-168 (with 165's Ogma death diverged)",
+          "note": "zone-acknowledged (batch 15): Stored batch-14 medium anchor stands as the best per-episode record: 164 (part), 167-168 (quiz — 'Crazy Party Quiz Show' / 'The Final Answer for Both' title pins are solid); Ogma-survives divergence vs manga 165 confirmed. Nothing found that raises it to high; the Deshico-drowning placement stays unverified (chs 165-166/183 have no synopses). | tried: fandom Episode_46 still 'adapted_from = TBA' (checked 2026-08-24); es-fandom Episodio_46 does not exist; chapter pag"
+        }
+      ],
+      "before": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "166 (part, festival exposition), 150 (part), 151 (part)",
+          "start": 150,
+          "end": 151
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "189 (part), 162 (part), 163 (part)",
+          "start": 162,
+          "end": 163
+        }
+      ],
+      "after": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "181 (part), 156 (part), 172-176 (abridged)",
+          "start": 172,
+          "end": 176
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "176-179 (abridged), 187 (part), 190-196 (abridged)",
+          "start": 176,
+          "end": 196
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 47,
+      "episode_title": "Blood In the Disco Ball",
+      "episode_type": "canon",
+      "sentence": "181 (part), 156 (part), 172-176 (abridged)",
+      "wait": "worded_entry",
+      "why": "181 (part)",
+      "writer": "manual",
+      "start": 172,
+      "end": 176,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "172-196",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Turf war compressed; Agata killed at the pyres (manga: Dolph's throat, 156, survives; Agata surrenders in 186); Melon's father (188), Kyuu/Free rescue (186), Black Market demolition detail (193) omitted; Mayor's Melda rampage and Haru's public kiss anime-original; Melon survives in both (193 / post-credits)."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "chs 172-176 abridged + 156/181 grafts",
+          "note": "zone-acknowledged (batch 15): Stored batch-14 medium anchor stands: 181 (part, Melon's spots), 156 (part, Day-of-Depravity pyres with Agata substituted for Dolph), 172-176 (Rexmas turf-war fight, abridged). No source raises it to high; the exact 47/48 boundary inside the Savon fight (176 vs 178) remains scene-correlated only — MAL's finale thread places the Komodo tail-bomb (ch 178) in ep 48, consistent with the stored split. | tried: fandom Episode_47 'adapted_from = TBA'; es page absent; chapt"
+        }
+      ],
+      "before": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "189 (part), 162 (part), 163 (part)",
+          "start": 162,
+          "end": 163
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "164 (part), 167, 168",
+          "start": 164,
+          "end": 168
+        }
+      ],
+      "after": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "176-179 (abridged), 187 (part), 190-196 (abridged)",
+          "start": 176,
+          "end": 196
+        }
+      ],
+      "partners": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "176-179 (abridged), 187 (part), 190-196 (abridged)",
+          "start": 176,
+          "end": 196,
+          "common": [
+            176
+          ]
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "158 (part), 156 (part)",
+          "start": 158,
+          "end": 158,
+          "common": [
+            156
+          ]
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "99 (part), 98 (part), 100 (part), 101, 104 (part), 119 (part), 73 (part), 156 (part)",
+          "start": 101,
+          "end": 104,
+          "common": [
+            156
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 48,
+      "episode_title": "Interspecies Exchange",
+      "episode_type": "canon",
+      "sentence": "176-179 (abridged), 187 (part), 190-196 (abridged)",
+      "wait": "worded_entry",
+      "why": "176-179 (abridged)",
+      "writer": "manual",
+      "start": 176,
+      "end": 196,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "172-196",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Turf war compressed; Agata killed at the pyres (manga: Dolph's throat, 156, survives; Agata surrenders in 186); Melon's father (188), Kyuu/Free rescue (186), Black Market demolition detail (193) omitted; Mayor's Melda rampage and Haru's public kiss anime-original; Melon survives in both (193 / post-credits)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "164 (part), 167, 168",
+          "start": 164,
+          "end": 168
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "181 (part), 156 (part), 172-176 (abridged)",
+          "start": 172,
+          "end": 176
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "181 (part), 156 (part), 172-176 (abridged)",
+          "start": 172,
+          "end": 176,
+          "common": [
+            176
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

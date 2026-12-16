@@ -1,0 +1,2454 @@
+{
+  "series_id": "toriko",
+  "title": "Toriko",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 22,
+      "episode_title": "Pressure of Madness! Grinpatch vs. Toriko!",
+      "episode_type": "canon",
+      "sentence": "62-63",
+      "wait": "shared_chapter",
+      "why": "63, also ep 23",
+      "writer": "manual",
+      "start": 62,
+      "end": 63,
+      "notes": [],
+      "before": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "58-59",
+          "start": 58,
+          "end": 59
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "60-61",
+          "start": 60,
+          "end": 61
+        }
+      ],
+      "after": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "63(cont)-65",
+          "start": 63,
+          "end": 65
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "65(cont)-67",
+          "start": 65,
+          "end": 67
+        }
+      ],
+      "partners": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "63(cont)-65",
+          "start": 63,
+          "end": 65,
+          "common": [
+            63
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 23,
+      "episode_title": "The Amusement Park of Eating! The Bellyfull City, Gourmet Town!",
+      "episode_type": "canon",
+      "sentence": "63(cont)-65",
+      "wait": "uncountable_entry",
+      "why": "63(cont)-65 (no chapter span)",
+      "writer": "manual",
+      "start": 63,
+      "end": 65,
+      "notes": [],
+      "before": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "60-61",
+          "start": 60,
+          "end": 61
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "62-63",
+          "start": 62,
+          "end": 63
+        }
+      ],
+      "after": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "65(cont)-67",
+          "start": 65,
+          "end": 67
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "68-69",
+          "start": 68,
+          "end": 69
+        }
+      ],
+      "partners": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "62-63",
+          "start": 62,
+          "end": 63,
+          "common": [
+            63
+          ]
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "65(cont)-67",
+          "start": 65,
+          "end": 67,
+          "common": [
+            65
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "The Moment of Truth! Setsuno's Century Soup!",
+      "episode_type": "canon",
+      "sentence": "65(cont)-67",
+      "wait": "uncountable_entry",
+      "why": "65(cont)-67 (no chapter span)",
+      "writer": "manual",
+      "start": 65,
+      "end": 67,
+      "notes": [],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "62-63",
+          "start": 62,
+          "end": 63
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "63(cont)-65",
+          "start": 63,
+          "end": 65
+        }
+      ],
+      "after": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "68-69",
+          "start": 68,
+          "end": 69
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "70-71",
+          "start": 70,
+          "end": 71
+        }
+      ],
+      "partners": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "63(cont)-65",
+          "start": 63,
+          "end": 65,
+          "common": [
+            65
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 30,
+      "episode_title": "Gratitude and Pride! Takimaru's Full-Out Corkscrew Shot!",
+      "episode_type": "canon",
+      "sentence": "78-80",
+      "wait": "shared_chapter",
+      "why": "80, also ep 31",
+      "writer": "manual",
+      "start": 78,
+      "end": 80,
+      "notes": [],
+      "before": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "74-75",
+          "start": 74,
+          "end": 75
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "76-77",
+          "start": 76,
+          "end": 77
+        }
+      ],
+      "after": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "80(cont)-82",
+          "start": 80,
+          "end": 82
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "83-84",
+          "start": 83,
+          "end": 84
+        }
+      ],
+      "partners": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "80(cont)-82",
+          "start": 80,
+          "end": 82,
+          "common": [
+            80
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 31,
+      "episode_title": "Settled! Match and Takimaru's Desperate Attacks!",
+      "episode_type": "canon",
+      "sentence": "80(cont)-82",
+      "wait": "uncountable_entry",
+      "why": "80(cont)-82 (no chapter span)",
+      "writer": "manual",
+      "start": 80,
+      "end": 82,
+      "notes": [],
+      "before": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "76-77",
+          "start": 76,
+          "end": 77
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "78-80",
+          "start": 78,
+          "end": 80
+        }
+      ],
+      "after": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "83-84",
+          "start": 83,
+          "end": 84
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "85-86",
+          "start": 85,
+          "end": 86
+        }
+      ],
+      "partners": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "78-80",
+          "start": 78,
+          "end": 80,
+          "common": [
+            80
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 37,
+      "episode_title": "Farewell, Ice Hell! Granny Setsu's Hidden Power!",
+      "episode_type": "canon",
+      "sentence": "93-94",
+      "wait": "shared_chapter",
+      "why": "94, also ep 38",
+      "writer": "manual",
+      "start": 93,
+      "end": 94,
+      "notes": [],
+      "before": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "89-90",
+          "start": 89,
+          "end": 90
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "91-92",
+          "start": 91,
+          "end": 92
+        }
+      ],
+      "after": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "94(cont)-95",
+          "start": 94,
+          "end": 95
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "96-97",
+          "start": 96,
+          "end": 97
+        }
+      ],
+      "partners": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "94(cont)-95",
+          "start": 94,
+          "end": 95,
+          "common": [
+            94
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 38,
+      "episode_title": "Splendid Healing! Here Comes the Gourmet Reviver, Yosaku!",
+      "episode_type": "canon",
+      "sentence": "94(cont)-95",
+      "wait": "uncountable_entry",
+      "why": "94(cont)-95 (no chapter span)",
+      "writer": "manual",
+      "start": 94,
+      "end": 95,
+      "notes": [],
+      "before": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "91-92",
+          "start": 91,
+          "end": 92
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "93-94",
+          "start": 93,
+          "end": 94
+        }
+      ],
+      "after": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "96-97",
+          "start": 96,
+          "end": 97
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "98-99",
+          "start": 98,
+          "end": 99
+        }
+      ],
+      "partners": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "93-94",
+          "start": 93,
+          "end": 94,
+          "common": [
+            94
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 60,
+      "episode_title": "Unleash the Roar! The Release of the Condemned Criminal, Zebra!",
+      "episode_type": "canon",
+      "sentence": "128-129",
+      "wait": "shared_chapter",
+      "why": "129, also ep 61",
+      "writer": "manual",
+      "start": 128,
+      "end": 129,
+      "notes": [],
+      "before": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "125",
+          "start": 125,
+          "end": 125
+        },
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "126-127",
+          "start": 126,
+          "end": 127
+        }
+      ],
+      "after": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "129(cont)",
+          "start": 129,
+          "end": 129
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "130-131",
+          "start": 130,
+          "end": 131
+        }
+      ],
+      "partners": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "129(cont)",
+          "start": 129,
+          "end": 129,
+          "common": [
+            129
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 61,
+      "episode_title": "Warning Issued! Zebra Lands on Sand Garden!",
+      "episode_type": "canon",
+      "sentence": "129(cont)",
+      "wait": "worded_entry",
+      "why": "129(cont)",
+      "writer": "manual",
+      "start": 129,
+      "end": 129,
+      "notes": [],
+      "before": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "126-127",
+          "start": 126,
+          "end": 127
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "128-129",
+          "start": 128,
+          "end": 129
+        }
+      ],
+      "after": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "130-131",
+          "start": 130,
+          "end": 131
+        },
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "132-133",
+          "start": 132,
+          "end": 133
+        }
+      ],
+      "partners": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "128-129",
+          "start": 128,
+          "end": 129,
+          "common": [
+            129
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 75,
+      "episode_title": "Glittering Crystal! Shining Gourami!",
+      "episode_type": "canon",
+      "sentence": "148-149",
+      "wait": "shared_chapter",
+      "why": "149, also ep 76",
+      "writer": "manual",
+      "start": 148,
+      "end": 149,
+      "notes": [],
+      "before": [
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "146",
+          "start": 146,
+          "end": 146
+        },
+        {
+          "episode": 74,
+          "episode_type": "canon",
+          "sentence": "147",
+          "start": 147,
+          "end": 147
+        }
+      ],
+      "after": [
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "149(cont)-150",
+          "start": 149,
+          "end": 150
+        },
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "151-152",
+          "start": 151,
+          "end": 152
+        }
+      ],
+      "partners": [
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "149(cont)-150",
+          "start": 149,
+          "end": 150,
+          "common": [
+            149
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 76,
+      "episode_title": "Shocking Rapids! Giant Waterfall, Death Falls!",
+      "episode_type": "canon",
+      "sentence": "149(cont)-150",
+      "wait": "uncountable_entry",
+      "why": "149(cont)-150 (no chapter span)",
+      "writer": "manual",
+      "start": 149,
+      "end": 150,
+      "notes": [],
+      "before": [
+        {
+          "episode": 74,
+          "episode_type": "canon",
+          "sentence": "147",
+          "start": 147,
+          "end": 147
+        },
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "148-149",
+          "start": 148,
+          "end": 149
+        }
+      ],
+      "after": [
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "151-152",
+          "start": 151,
+          "end": 152
+        },
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "153-154",
+          "start": 153,
+          "end": 154
+        }
+      ],
+      "partners": [
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "148-149",
+          "start": 148,
+          "end": 149,
+          "common": [
+            149
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 78,
+      "episode_title": "Thirty Times Combo! Thirty-Six-Fold Twin Spiked Punch!",
+      "episode_type": "canon",
+      "sentence": "153-154",
+      "wait": "shared_chapter",
+      "why": "154, also ep 79",
+      "writer": "manual",
+      "start": 153,
+      "end": 154,
+      "notes": [],
+      "before": [
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "149(cont)-150",
+          "start": 149,
+          "end": 150
+        },
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "151-152",
+          "start": 151,
+          "end": 152
+        }
+      ],
+      "after": [
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "154(cont)-155",
+          "start": 154,
+          "end": 155
+        },
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "156-157",
+          "start": 156,
+          "end": 157
+        }
+      ],
+      "partners": [
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "154(cont)-155",
+          "start": 154,
+          "end": 155,
+          "common": [
+            154
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 79,
+      "episode_title": "Cooking by Intuition! Komatsu and the Shining Gourami!",
+      "episode_type": "canon",
+      "sentence": "154(cont)-155",
+      "wait": "uncountable_entry",
+      "why": "154(cont)-155 (no chapter span)",
+      "writer": "manual",
+      "start": 154,
+      "end": 155,
+      "notes": [],
+      "before": [
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "151-152",
+          "start": 151,
+          "end": 152
+        },
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "153-154",
+          "start": 153,
+          "end": 154
+        }
+      ],
+      "after": [
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "156-157",
+          "start": 156,
+          "end": 157
+        },
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "157(cont)-158",
+          "start": 157,
+          "end": 158
+        }
+      ],
+      "partners": [
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "153-154",
+          "start": 153,
+          "end": 154,
+          "common": [
+            154
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 83,
+      "episode_title": "Reunion! Take-chan of Fairytale Castle!",
+      "episode_type": "canon",
+      "sentence": "156-157",
+      "wait": "shared_chapter",
+      "why": "157, also ep 84",
+      "writer": "manual",
+      "start": 156,
+      "end": 157,
+      "notes": [],
+      "before": [
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "153-154",
+          "start": 153,
+          "end": 154
+        },
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "154(cont)-155",
+          "start": 154,
+          "end": 155
+        }
+      ],
+      "after": [
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "157(cont)-158",
+          "start": 157,
+          "end": 158
+        },
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "159",
+          "start": 159,
+          "end": 159
+        }
+      ],
+      "partners": [
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "157(cont)-158",
+          "start": 157,
+          "end": 158,
+          "common": [
+            157
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 84,
+      "episode_title": "Crossroads! A Chef's Destination!",
+      "episode_type": "canon",
+      "sentence": "157(cont)-158",
+      "wait": "uncountable_entry",
+      "why": "157(cont)-158 (no chapter span)",
+      "writer": "manual",
+      "start": 157,
+      "end": 158,
+      "notes": [],
+      "before": [
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "154(cont)-155",
+          "start": 154,
+          "end": 155
+        },
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "156-157",
+          "start": 156,
+          "end": 157
+        }
+      ],
+      "after": [
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "159",
+          "start": 159,
+          "end": 159
+        },
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "173",
+          "start": 173,
+          "end": 173
+        }
+      ],
+      "partners": [
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "156-157",
+          "start": 156,
+          "end": 157,
+          "common": [
+            157
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 88,
+      "episode_title": "Heaven or Hell!? Storming Into the Gourmet Casino!",
+      "episode_type": "canon",
+      "sentence": "160-161",
+      "wait": "shared_chapter",
+      "why": "161, also ep 89",
+      "writer": "manual",
+      "start": 160,
+      "end": 161,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "160-161 after 173",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): reorder regime (batch 17): ch 173 \"Gourmet Santa\" is pulled forward to the Christmas episode, and the war chapters 218-232 are regrouped per-fighter across eps 133-140 | this episode's record sits below ep 87 (ch 173) — reorder, rendered as stored"
+        }
+      ],
+      "before": [
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "159",
+          "start": 159,
+          "end": 159
+        },
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "173",
+          "start": 173,
+          "end": 173
+        }
+      ],
+      "after": [
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "161(cont)-162",
+          "start": 161,
+          "end": 162
+        },
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "163-164",
+          "start": 163,
+          "end": 164
+        }
+      ],
+      "partners": [
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "161(cont)-162",
+          "start": 161,
+          "end": 162,
+          "common": [
+            161
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 89,
+      "episode_title": "Appearance! The Boss of the Underground Cooking World, Livebearer!",
+      "episode_type": "canon",
+      "sentence": "161(cont)-162",
+      "wait": "uncountable_entry",
+      "why": "161(cont)-162 (no chapter span)",
+      "writer": "manual",
+      "start": 161,
+      "end": 162,
+      "notes": [],
+      "before": [
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "173",
+          "start": 173,
+          "end": 173
+        },
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "160-161",
+          "start": 160,
+          "end": 161
+        }
+      ],
+      "after": [
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "163-164",
+          "start": 163,
+          "end": 164
+        },
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "165",
+          "start": 165,
+          "end": 165
+        }
+      ],
+      "partners": [
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "160-161",
+          "start": 160,
+          "end": 161,
+          "common": [
+            161
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 94,
+      "episode_title": "Climax! The Remaining Worst Ingredients!",
+      "episode_type": "canon",
+      "sentence": "168",
+      "wait": "shared_chapter",
+      "why": "168, also ep 95",
+      "writer": "manual",
+      "start": 168,
+      "end": 168,
+      "notes": [],
+      "before": [
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "166",
+          "start": 166,
+          "end": 166
+        },
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "167",
+          "start": 167,
+          "end": 167
+        }
+      ],
+      "after": [
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "168(cont)-169",
+          "start": 168,
+          "end": 169
+        },
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "169(cont)-171",
+          "start": 169,
+          "end": 171
+        }
+      ],
+      "partners": [
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "168(cont)-169",
+          "start": 168,
+          "end": 169,
+          "common": [
+            168
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 95,
+      "episode_title": "The Decisive Moment! Coco's Grand Scenario!",
+      "episode_type": "canon",
+      "sentence": "168(cont)-169",
+      "wait": "uncountable_entry",
+      "why": "168(cont)-169 (no chapter span)",
+      "writer": "manual",
+      "start": 168,
+      "end": 169,
+      "notes": [],
+      "before": [
+        {
+          "episode": 93,
+          "episode_type": "canon",
+          "sentence": "167",
+          "start": 167,
+          "end": 167
+        },
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "168",
+          "start": 168,
+          "end": 168
+        }
+      ],
+      "after": [
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "169(cont)-171",
+          "start": 169,
+          "end": 171
+        },
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "171(cont)-172",
+          "start": 171,
+          "end": 172
+        }
+      ],
+      "partners": [
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "168",
+          "start": 168,
+          "end": 168,
+          "common": [
+            168
+          ]
+        },
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "169(cont)-171",
+          "start": 169,
+          "end": 171,
+          "common": [
+            169
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 96,
+      "episode_title": "A Taste that's Out of this World! The Actual Eating of the Meteor Garlic!",
+      "episode_type": "canon",
+      "sentence": "169(cont)-171",
+      "wait": "uncountable_entry",
+      "why": "169(cont)-171 (no chapter span)",
+      "writer": "manual",
+      "start": 169,
+      "end": 171,
+      "notes": [],
+      "before": [
+        {
+          "episode": 94,
+          "episode_type": "canon",
+          "sentence": "168",
+          "start": 168,
+          "end": 168
+        },
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "168(cont)-169",
+          "start": 168,
+          "end": 169
+        }
+      ],
+      "after": [
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "171(cont)-172",
+          "start": 171,
+          "end": 172
+        },
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "174",
+          "start": 174,
+          "end": 174
+        }
+      ],
+      "partners": [
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "168(cont)-169",
+          "start": 168,
+          "end": 169,
+          "common": [
+            169
+          ]
+        },
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "171(cont)-172",
+          "start": 171,
+          "end": 172,
+          "common": [
+            171
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 97,
+      "episode_title": "Pinnacle Showdown! Ichiryuu vs. the Bishokukai's Midora!",
+      "episode_type": "canon",
+      "sentence": "171(cont)-172",
+      "wait": "uncountable_entry",
+      "why": "171(cont)-172 (no chapter span)",
+      "writer": "manual",
+      "start": 171,
+      "end": 172,
+      "notes": [],
+      "before": [
+        {
+          "episode": 95,
+          "episode_type": "canon",
+          "sentence": "168(cont)-169",
+          "start": 168,
+          "end": 169
+        },
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "169(cont)-171",
+          "start": 169,
+          "end": 171
+        }
+      ],
+      "after": [
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "174",
+          "start": 174,
+          "end": 174
+        },
+        {
+          "episode": 100,
+          "episode_type": "canon",
+          "sentence": "174(cont)-175",
+          "start": 174,
+          "end": 175
+        }
+      ],
+      "partners": [
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "169(cont)-171",
+          "start": 169,
+          "end": 171,
+          "common": [
+            171
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 98,
+      "episode_title": "The Hidden Training Ingredient! Emergency Instructions from Ichiryuu!",
+      "episode_type": "canon",
+      "sentence": "174",
+      "wait": "shared_chapter",
+      "why": "174, also ep 100",
+      "writer": "manual",
+      "start": 174,
+      "end": 174,
+      "notes": [],
+      "before": [
+        {
+          "episode": 96,
+          "episode_type": "canon",
+          "sentence": "169(cont)-171",
+          "start": 169,
+          "end": 171
+        },
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "171(cont)-172",
+          "start": 171,
+          "end": 172
+        }
+      ],
+      "after": [
+        {
+          "episode": 100,
+          "episode_type": "canon",
+          "sentence": "174(cont)-175",
+          "start": 174,
+          "end": 175
+        },
+        {
+          "episode": 101,
+          "episode_type": "canon",
+          "sentence": "176-177",
+          "start": 176,
+          "end": 177
+        }
+      ],
+      "partners": [
+        {
+          "episode": 100,
+          "episode_type": "canon",
+          "sentence": "174(cont)-175",
+          "start": 174,
+          "end": 175,
+          "common": [
+            174
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 100,
+      "episode_title": "Commemorating the Hundredth Episode, All Four Heavenly Kings Assemble!",
+      "episode_type": "canon",
+      "sentence": "174(cont)-175",
+      "wait": "uncountable_entry",
+      "why": "174(cont)-175 (no chapter span)",
+      "writer": "manual",
+      "start": 174,
+      "end": 175,
+      "notes": [],
+      "before": [
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "171(cont)-172",
+          "start": 171,
+          "end": 172
+        },
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "174",
+          "start": 174,
+          "end": 174
+        }
+      ],
+      "after": [
+        {
+          "episode": 101,
+          "episode_type": "canon",
+          "sentence": "176-177",
+          "start": 176,
+          "end": 177
+        },
+        {
+          "episode": 102,
+          "episode_type": "canon",
+          "sentence": "178-179",
+          "start": 178,
+          "end": 179
+        }
+      ],
+      "partners": [
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "174",
+          "start": 174,
+          "end": 174,
+          "common": [
+            174
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 102,
+      "episode_title": "Too Huge! With Pro Wrestling Moves, the Completion of the Ehou Maki",
+      "episode_type": "canon",
+      "sentence": "178-179",
+      "wait": "shared_chapter",
+      "why": "179, also ep 103",
+      "writer": "manual",
+      "start": 178,
+      "end": 179,
+      "notes": [],
+      "before": [
+        {
+          "episode": 100,
+          "episode_type": "canon",
+          "sentence": "174(cont)-175",
+          "start": 174,
+          "end": 175
+        },
+        {
+          "episode": 101,
+          "episode_type": "canon",
+          "sentence": "176-177",
+          "start": 176,
+          "end": 177
+        }
+      ],
+      "after": [
+        {
+          "episode": 103,
+          "episode_type": "canon",
+          "sentence": "179(cont)-180",
+          "start": 179,
+          "end": 180
+        },
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "181-182",
+          "start": 181,
+          "end": 182
+        }
+      ],
+      "partners": [
+        {
+          "episode": 103,
+          "episode_type": "canon",
+          "sentence": "179(cont)-180",
+          "start": 179,
+          "end": 180,
+          "common": [
+            179
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 103,
+      "episode_title": "Hands Together and Bow! Gourmet Human National Treasure Chin Chinchin Appears!",
+      "episode_type": "canon",
+      "sentence": "179(cont)-180",
+      "wait": "uncountable_entry",
+      "why": "179(cont)-180 (no chapter span)",
+      "writer": "manual",
+      "start": 179,
+      "end": 180,
+      "notes": [],
+      "before": [
+        {
+          "episode": 101,
+          "episode_type": "canon",
+          "sentence": "176-177",
+          "start": 176,
+          "end": 177
+        },
+        {
+          "episode": 102,
+          "episode_type": "canon",
+          "sentence": "178-179",
+          "start": 178,
+          "end": 179
+        }
+      ],
+      "after": [
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "181-182",
+          "start": 181,
+          "end": 182
+        },
+        {
+          "episode": 105,
+          "episode_type": "canon",
+          "sentence": "182(cont)-183",
+          "start": 182,
+          "end": 183
+        }
+      ],
+      "partners": [
+        {
+          "episode": 102,
+          "episode_type": "canon",
+          "sentence": "178-179",
+          "start": 178,
+          "end": 179,
+          "common": [
+            179
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 104,
+      "episode_title": "Those Without Gratitude Should Not Enter! The Fearsome Shokurin Temple!",
+      "episode_type": "canon",
+      "sentence": "181-182",
+      "wait": "shared_chapter",
+      "why": "182, also ep 105",
+      "writer": "manual",
+      "start": 181,
+      "end": 182,
+      "notes": [],
+      "before": [
+        {
+          "episode": 102,
+          "episode_type": "canon",
+          "sentence": "178-179",
+          "start": 178,
+          "end": 179
+        },
+        {
+          "episode": 103,
+          "episode_type": "canon",
+          "sentence": "179(cont)-180",
+          "start": 179,
+          "end": 180
+        }
+      ],
+      "after": [
+        {
+          "episode": 105,
+          "episode_type": "canon",
+          "sentence": "182(cont)-183",
+          "start": 182,
+          "end": 183
+        },
+        {
+          "episode": 106,
+          "episode_type": "canon",
+          "sentence": "184",
+          "start": 184,
+          "end": 184
+        }
+      ],
+      "partners": [
+        {
+          "episode": 105,
+          "episode_type": "canon",
+          "sentence": "182(cont)-183",
+          "start": 182,
+          "end": 183,
+          "common": [
+            182
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 105,
+      "episode_title": "Toriko, Completely Defeated?! The Delicate and Uninhibited Power of Food Honor!",
+      "episode_type": "canon",
+      "sentence": "182(cont)-183",
+      "wait": "uncountable_entry",
+      "why": "182(cont)-183 (no chapter span)",
+      "writer": "manual",
+      "start": 182,
+      "end": 183,
+      "notes": [],
+      "before": [
+        {
+          "episode": 103,
+          "episode_type": "canon",
+          "sentence": "179(cont)-180",
+          "start": 179,
+          "end": 180
+        },
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "181-182",
+          "start": 181,
+          "end": 182
+        }
+      ],
+      "after": [
+        {
+          "episode": 106,
+          "episode_type": "canon",
+          "sentence": "184",
+          "start": 184,
+          "end": 184
+        },
+        {
+          "episode": 107,
+          "episode_type": "canon",
+          "sentence": "185-186",
+          "start": 185,
+          "end": 186
+        }
+      ],
+      "partners": [
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "181-182",
+          "start": 181,
+          "end": 182,
+          "common": [
+            182
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 107,
+      "episode_title": "An Approaching Threat! Hurry, Toriko! The Road to the Bubble Fruits!",
+      "episode_type": "canon",
+      "sentence": "185-186",
+      "wait": "shared_chapter",
+      "why": "186, also ep 108",
+      "writer": "manual",
+      "start": 185,
+      "end": 186,
+      "notes": [],
+      "before": [
+        {
+          "episode": 105,
+          "episode_type": "canon",
+          "sentence": "182(cont)-183",
+          "start": 182,
+          "end": 183
+        },
+        {
+          "episode": 106,
+          "episode_type": "canon",
+          "sentence": "184",
+          "start": 184,
+          "end": 184
+        }
+      ],
+      "after": [
+        {
+          "episode": 108,
+          "episode_type": "canon",
+          "sentence": "186(cont)-188",
+          "start": 186,
+          "end": 188
+        },
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "188(cont)-190",
+          "start": 188,
+          "end": 190
+        }
+      ],
+      "partners": [
+        {
+          "episode": 108,
+          "episode_type": "canon",
+          "sentence": "186(cont)-188",
+          "start": 186,
+          "end": 188,
+          "common": [
+            186
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 108,
+      "episode_title": "Tradgedy! The Demise of Shokurin Temple... Farewell Komatsu!",
+      "episode_type": "canon",
+      "sentence": "186(cont)-188",
+      "wait": "uncountable_entry",
+      "why": "186(cont)-188 (no chapter span)",
+      "writer": "manual",
+      "start": 186,
+      "end": 188,
+      "notes": [],
+      "before": [
+        {
+          "episode": 106,
+          "episode_type": "canon",
+          "sentence": "184",
+          "start": 184,
+          "end": 184
+        },
+        {
+          "episode": 107,
+          "episode_type": "canon",
+          "sentence": "185-186",
+          "start": 185,
+          "end": 186
+        }
+      ],
+      "after": [
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "188(cont)-190",
+          "start": 188,
+          "end": 190
+        },
+        {
+          "episode": 110,
+          "episode_type": "canon",
+          "sentence": "190(cont)-191",
+          "start": 190,
+          "end": 191
+        }
+      ],
+      "partners": [
+        {
+          "episode": 107,
+          "episode_type": "canon",
+          "sentence": "185-186",
+          "start": 185,
+          "end": 186,
+          "common": [
+            186
+          ]
+        },
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "188(cont)-190",
+          "start": 188,
+          "end": 190,
+          "common": [
+            188
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 109,
+      "episode_title": "Mighty and Unrivaled! One Who Has Mastered Food Honor!",
+      "episode_type": "canon",
+      "sentence": "188(cont)-190",
+      "wait": "uncountable_entry",
+      "why": "188(cont)-190 (no chapter span)",
+      "writer": "manual",
+      "start": 188,
+      "end": 190,
+      "notes": [],
+      "before": [
+        {
+          "episode": 107,
+          "episode_type": "canon",
+          "sentence": "185-186",
+          "start": 185,
+          "end": 186
+        },
+        {
+          "episode": 108,
+          "episode_type": "canon",
+          "sentence": "186(cont)-188",
+          "start": 186,
+          "end": 188
+        }
+      ],
+      "after": [
+        {
+          "episode": 110,
+          "episode_type": "canon",
+          "sentence": "190(cont)-191",
+          "start": 190,
+          "end": 191
+        },
+        {
+          "episode": 111,
+          "episode_type": "canon",
+          "sentence": "192-193",
+          "start": 192,
+          "end": 193
+        }
+      ],
+      "partners": [
+        {
+          "episode": 108,
+          "episode_type": "canon",
+          "sentence": "186(cont)-188",
+          "start": 186,
+          "end": 188,
+          "common": [
+            188
+          ]
+        },
+        {
+          "episode": 110,
+          "episode_type": "canon",
+          "sentence": "190(cont)-191",
+          "start": 190,
+          "end": 191,
+          "common": [
+            190
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 110,
+      "episode_title": "National Treasure Class One-Swing 100 Million Yen Techniques! Toriko VS Granny Chiyo",
+      "episode_type": "canon",
+      "sentence": "190(cont)-191",
+      "wait": "uncountable_entry",
+      "why": "190(cont)-191 (no chapter span)",
+      "writer": "manual",
+      "start": 190,
+      "end": 191,
+      "notes": [],
+      "before": [
+        {
+          "episode": 108,
+          "episode_type": "canon",
+          "sentence": "186(cont)-188",
+          "start": 186,
+          "end": 188
+        },
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "188(cont)-190",
+          "start": 188,
+          "end": 190
+        }
+      ],
+      "after": [
+        {
+          "episode": 111,
+          "episode_type": "canon",
+          "sentence": "192-193",
+          "start": 192,
+          "end": 193
+        },
+        {
+          "episode": 114,
+          "episode_type": "canon",
+          "sentence": "194-195",
+          "start": 194,
+          "end": 195
+        }
+      ],
+      "partners": [
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "188(cont)-190",
+          "start": 188,
+          "end": 190,
+          "common": [
+            190
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 129,
+      "episode_title": "Sneaky! Stormy! Buranchi, Pulling Ahead!!",
+      "episode_type": "canon",
+      "sentence": "216",
+      "wait": "shared_chapter",
+      "why": "216, also ep 132",
+      "writer": "manual",
+      "start": 216,
+      "end": 216,
+      "notes": [],
+      "before": [
+        {
+          "episode": 127,
+          "episode_type": "canon",
+          "sentence": "213-214",
+          "start": 213,
+          "end": 214
+        },
+        {
+          "episode": 128,
+          "episode_type": "canon",
+          "sentence": "215",
+          "start": 215,
+          "end": 215
+        }
+      ],
+      "after": [
+        {
+          "episode": 132,
+          "episode_type": "canon",
+          "sentence": "216(tail)-218",
+          "start": 217,
+          "end": 218
+        },
+        {
+          "episode": 133,
+          "episode_type": "canon",
+          "sentence": "218(cont)-220",
+          "start": 218,
+          "end": 220
+        }
+      ],
+      "partners": [
+        {
+          "episode": 132,
+          "episode_type": "canon",
+          "sentence": "216(tail)-218",
+          "start": 217,
+          "end": 218,
+          "common": [
+            216
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 132,
+      "episode_title": "Outbreak of War! Bishokukai's Furious All-out Attack!!",
+      "episode_type": "canon",
+      "sentence": "216(tail)-218",
+      "wait": "uncountable_entry",
+      "why": "216(tail)-218 (no chapter span)",
+      "writer": "manual",
+      "start": 217,
+      "end": 218,
+      "notes": [],
+      "before": [
+        {
+          "episode": 128,
+          "episode_type": "canon",
+          "sentence": "215",
+          "start": 215,
+          "end": 215
+        },
+        {
+          "episode": 129,
+          "episode_type": "canon",
+          "sentence": "216",
+          "start": 216,
+          "end": 216
+        }
+      ],
+      "after": [
+        {
+          "episode": 133,
+          "episode_type": "canon",
+          "sentence": "218(cont)-220",
+          "start": 218,
+          "end": 220
+        },
+        {
+          "episode": 134,
+          "episode_type": "canon",
+          "sentence": "220(cont)-221",
+          "start": 220,
+          "end": 221
+        }
+      ],
+      "partners": [
+        {
+          "episode": 133,
+          "episode_type": "canon",
+          "sentence": "218(cont)-220",
+          "start": 218,
+          "end": 220,
+          "common": [
+            218
+          ]
+        },
+        {
+          "episode": 129,
+          "episode_type": "canon",
+          "sentence": "216",
+          "start": 216,
+          "end": 216,
+          "common": [
+            216
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 133,
+      "episode_title": "Protect Komatsu! Toriko vs. Starjun!!",
+      "episode_type": "canon",
+      "sentence": "218(cont)-220",
+      "wait": "uncountable_entry",
+      "why": "218(cont)-220 (no chapter span)",
+      "writer": "manual",
+      "start": 218,
+      "end": 220,
+      "notes": [],
+      "before": [
+        {
+          "episode": 129,
+          "episode_type": "canon",
+          "sentence": "216",
+          "start": 216,
+          "end": 216
+        },
+        {
+          "episode": 132,
+          "episode_type": "canon",
+          "sentence": "216(tail)-218",
+          "start": 217,
+          "end": 218
+        }
+      ],
+      "after": [
+        {
+          "episode": 134,
+          "episode_type": "canon",
+          "sentence": "220(cont)-221",
+          "start": 220,
+          "end": 221
+        },
+        {
+          "episode": 135,
+          "episode_type": "canon",
+          "sentence": "221(cont)",
+          "start": 221,
+          "end": 221
+        }
+      ],
+      "partners": [
+        {
+          "episode": 132,
+          "episode_type": "canon",
+          "sentence": "216(tail)-218",
+          "start": 217,
+          "end": 218,
+          "common": [
+            218
+          ]
+        },
+        {
+          "episode": 134,
+          "episode_type": "canon",
+          "sentence": "220(cont)-221",
+          "start": 220,
+          "end": 221,
+          "common": [
+            220
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 134,
+      "episode_title": "Wild Battle! Toriko's Strongest Attack!!",
+      "episode_type": "canon",
+      "sentence": "220(cont)-221",
+      "wait": "uncountable_entry",
+      "why": "220(cont)-221 (no chapter span)",
+      "writer": "manual",
+      "start": 220,
+      "end": 221,
+      "notes": [],
+      "before": [
+        {
+          "episode": 132,
+          "episode_type": "canon",
+          "sentence": "216(tail)-218",
+          "start": 217,
+          "end": 218
+        },
+        {
+          "episode": 133,
+          "episode_type": "canon",
+          "sentence": "218(cont)-220",
+          "start": 218,
+          "end": 220
+        }
+      ],
+      "after": [
+        {
+          "episode": 135,
+          "episode_type": "canon",
+          "sentence": "221(cont)",
+          "start": 221,
+          "end": 221
+        },
+        {
+          "episode": 136,
+          "episode_type": "canon",
+          "sentence": "222-223",
+          "start": 222,
+          "end": 223
+        }
+      ],
+      "partners": [
+        {
+          "episode": 133,
+          "episode_type": "canon",
+          "sentence": "218(cont)-220",
+          "start": 218,
+          "end": 220,
+          "common": [
+            220
+          ]
+        },
+        {
+          "episode": 135,
+          "episode_type": "canon",
+          "sentence": "221(cont)",
+          "start": 221,
+          "end": 221,
+          "common": [
+            221
+          ]
+        },
+        {
+          "episode": 140,
+          "episode_type": "canon",
+          "sentence": "230-232 (+parts of 221-222)",
+          "start": 230,
+          "end": 232,
+          "common": [
+            221
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 135,
+      "episode_title": "Top Showdown! IGO vs. Bishokukai",
+      "episode_type": "canon",
+      "sentence": "221(cont)",
+      "wait": "worded_entry",
+      "why": "221(cont)",
+      "writer": "manual",
+      "start": 221,
+      "end": 221,
+      "notes": [],
+      "before": [
+        {
+          "episode": 133,
+          "episode_type": "canon",
+          "sentence": "218(cont)-220",
+          "start": 218,
+          "end": 220
+        },
+        {
+          "episode": 134,
+          "episode_type": "canon",
+          "sentence": "220(cont)-221",
+          "start": 220,
+          "end": 221
+        }
+      ],
+      "after": [
+        {
+          "episode": 136,
+          "episode_type": "canon",
+          "sentence": "222-223",
+          "start": 222,
+          "end": 223
+        },
+        {
+          "episode": 137,
+          "episode_type": "canon",
+          "sentence": "223(cont)-224",
+          "start": 223,
+          "end": 224
+        }
+      ],
+      "partners": [
+        {
+          "episode": 134,
+          "episode_type": "canon",
+          "sentence": "220(cont)-221",
+          "start": 220,
+          "end": 221,
+          "common": [
+            221
+          ]
+        },
+        {
+          "episode": 140,
+          "episode_type": "canon",
+          "sentence": "230-232 (+parts of 221-222)",
+          "start": 230,
+          "end": 232,
+          "common": [
+            221
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 136,
+      "episode_title": "A Catastrophic Joker Card! Gourmet World Monster Nitro",
+      "episode_type": "canon",
+      "sentence": "222-223",
+      "wait": "shared_chapter",
+      "why": "223, also ep 137",
+      "writer": "manual",
+      "start": 222,
+      "end": 223,
+      "notes": [],
+      "before": [
+        {
+          "episode": 134,
+          "episode_type": "canon",
+          "sentence": "220(cont)-221",
+          "start": 220,
+          "end": 221
+        },
+        {
+          "episode": 135,
+          "episode_type": "canon",
+          "sentence": "221(cont)",
+          "start": 221,
+          "end": 221
+        }
+      ],
+      "after": [
+        {
+          "episode": 137,
+          "episode_type": "canon",
+          "sentence": "223(cont)-224",
+          "start": 223,
+          "end": 224
+        },
+        {
+          "episode": 138,
+          "episode_type": "canon",
+          "sentence": "225-226",
+          "start": 225,
+          "end": 226
+        }
+      ],
+      "partners": [
+        {
+          "episode": 137,
+          "episode_type": "canon",
+          "sentence": "223(cont)-224",
+          "start": 223,
+          "end": 224,
+          "common": [
+            223
+          ]
+        },
+        {
+          "episode": 140,
+          "episode_type": "canon",
+          "sentence": "230-232 (+parts of 221-222)",
+          "start": 230,
+          "end": 232,
+          "common": [
+            222
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 137,
+      "episode_title": "Struggle to the Death! Coco vs. Grinpatch",
+      "episode_type": "canon",
+      "sentence": "223(cont)-224",
+      "wait": "uncountable_entry",
+      "why": "223(cont)-224 (no chapter span)",
+      "writer": "manual",
+      "start": 223,
+      "end": 224,
+      "notes": [],
+      "before": [
+        {
+          "episode": 135,
+          "episode_type": "canon",
+          "sentence": "221(cont)",
+          "start": 221,
+          "end": 221
+        },
+        {
+          "episode": 136,
+          "episode_type": "canon",
+          "sentence": "222-223",
+          "start": 222,
+          "end": 223
+        }
+      ],
+      "after": [
+        {
+          "episode": 138,
+          "episode_type": "canon",
+          "sentence": "225-226",
+          "start": 225,
+          "end": 226
+        },
+        {
+          "episode": 139,
+          "episode_type": "canon",
+          "sentence": "227-229",
+          "start": 227,
+          "end": 229
+        }
+      ],
+      "partners": [
+        {
+          "episode": 136,
+          "episode_type": "canon",
+          "sentence": "222-223",
+          "start": 222,
+          "end": 223,
+          "common": [
+            223
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 140,
+      "episode_title": "Counterattack! Zebra Gets Moving!!",
+      "episode_type": "canon",
+      "sentence": "230-232 (+parts of 221-222)",
+      "wait": "worded_entry",
+      "why": "230-232 (+parts of 221-222)",
+      "writer": "manual",
+      "start": 230,
+      "end": 232,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "221-222",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Zebra's war beats from chs 221-222 grafted into ep 140 alongside its main 230-232 content (anime groups the war per-fighter; manga interleaves)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 138,
+          "episode_type": "canon",
+          "sentence": "225-226",
+          "start": 225,
+          "end": 226
+        },
+        {
+          "episode": 139,
+          "episode_type": "canon",
+          "sentence": "227-229",
+          "start": 227,
+          "end": 229
+        }
+      ],
+      "after": [
+        {
+          "episode": 141,
+          "episode_type": "canon",
+          "sentence": "233-236",
+          "start": 233,
+          "end": 236
+        },
+        {
+          "episode": 142,
+          "episode_type": "canon",
+          "sentence": "237-242",
+          "start": 237,
+          "end": 242
+        }
+      ],
+      "partners": [
+        {
+          "episode": 136,
+          "episode_type": "canon",
+          "sentence": "222-223",
+          "start": 222,
+          "end": 223,
+          "common": [
+            222
+          ]
+        },
+        {
+          "episode": 135,
+          "episode_type": "canon",
+          "sentence": "221(cont)",
+          "start": 221,
+          "end": 221,
+          "common": [
+            221
+          ]
+        },
+        {
+          "episode": 134,
+          "episode_type": "canon",
+          "sentence": "220(cont)-221",
+          "start": 220,
+          "end": 221,
+          "common": [
+            221
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 144,
+      "episode_title": "The Beginning of the End! Toriko vs. Joa!!",
+      "episode_type": "mixed",
+      "sentence": "248-253 (248-250 heavily compressed; the Hungry Space wound is replayed after the 251-253 flashback)",
+      "wait": "worded_entry",
+      "why": "248-253 (248-250 heavily compressed; the Hungry Space wound is replayed after the 251-253 flashback)",
+      "writer": "manual",
+      "start": 248,
+      "end": 253,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "248-250",
+          "note": "research-tier batch 20 wave 1 (2026-08-27, the honest terminal; verified R24, Sean ruled): The present-day Ichiryu vs Midora duel (Hungry Tongue, Minority World, the Emperor's Ring) is compressed almost out of the episode in favour of the 251-253 flashback (toriko.fandom's Ichiryu page: the anime's version of the fight 'were significantly shortened')."
+        }
+      ],
+      "before": [
+        {
+          "episode": 142,
+          "episode_type": "canon",
+          "sentence": "237-242",
+          "start": 237,
+          "end": 242
+        },
+        {
+          "episode": 143,
+          "episode_type": "canon",
+          "sentence": "243-244, 246-247",
+          "start": 243,
+          "end": 247
+        }
+      ],
+      "after": [
+        {
+          "episode": 146,
+          "episode_type": "mixed",
+          "sentence": "254 (abridged; the Ichiryu-Midora conclusion and the Meteor Spice launch)",
+          "start": 254,
+          "end": 254
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 146,
+      "episode_title": "Reach him, Komatsu's Yells! Toriko Awakens!!",
+      "episode_type": "mixed",
+      "sentence": "254 (abridged; the Ichiryu-Midora conclusion and the Meteor Spice launch)",
+      "wait": "worded_entry",
+      "why": "254 (abridged; the Ichiryu-Midora conclusion and the Meteor Spice launch)",
+      "writer": "manual",
+      "start": 254,
+      "end": 254,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "254",
+          "note": "research-tier batch 20 wave 1 (2026-08-27, the honest terminal; verified R24, Sean ruled): REPLACES the stored eps 142,146 divergence {243-253} on this row (146 now ends at 254): Gourmet 254 is adapted with its outcome changed — in the anime Ichiryu's secret technique lands (dodged in the manga) and Midora does not kill him (toriko.fandom's Ichiryu page: 'the most important change… Ichiryu still lives'); ep 147's studio ending follows from that."
+        }
+      ],
+      "before": [
+        {
+          "episode": 143,
+          "episode_type": "canon",
+          "sentence": "243-244, 246-247",
+          "start": 243,
+          "end": 247
+        },
+        {
+          "episode": 144,
+          "episode_type": "mixed",
+          "sentence": "248-253 (248-250 heavily compressed; the Hungry Space wound is replayed after the 251-253 flashback)",
+          "start": 248,
+          "end": 253
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

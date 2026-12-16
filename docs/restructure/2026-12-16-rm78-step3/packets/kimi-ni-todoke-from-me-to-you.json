@@ -1,0 +1,321 @@
+{
+  "series_id": "kimi-ni-todoke-from-me-to-you",
+  "title": "Kimi ni Todoke: From Me to You",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 24,
+      "episode_title": "Birthday",
+      "episode_type": "canon",
+      "sentence": "26-27",
+      "wait": "shared_chapter",
+      "why": "27, also ep 25",
+      "writer": "afg",
+      "start": 26,
+      "end": 27,
+      "notes": [],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "24",
+          "start": 24,
+          "end": 24
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "25",
+          "start": 25,
+          "end": 25
+        }
+      ],
+      "after": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "27 (26 + front of 27 in ep 24)",
+          "start": 27,
+          "end": 27
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "28",
+          "start": 28,
+          "end": 28
+        }
+      ],
+      "partners": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "27 (26 + front of 27 in ep 24)",
+          "start": 27,
+          "end": 27,
+          "common": [
+            26,
+            27
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 25,
+      "episode_title": "New Year",
+      "episode_type": "canon",
+      "sentence": "27 (26 + front of 27 in ep 24)",
+      "wait": "worded_entry",
+      "why": "27 (26 + front of 27 in ep 24)",
+      "writer": "manual",
+      "start": 27,
+      "end": 27,
+      "notes": [],
+      "before": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "25",
+          "start": 25,
+          "end": 25
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "26-27",
+          "start": 26,
+          "end": 27
+        }
+      ],
+      "after": [
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "28",
+          "start": 28,
+          "end": 28
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "29",
+          "start": 29,
+          "end": 29
+        }
+      ],
+      "partners": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "26-27",
+          "start": 26,
+          "end": 27,
+          "common": [
+            26,
+            27
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 37,
+      "episode_title": "After the Festival",
+      "episode_type": "canon",
+      "sentence": "41-42",
+      "wait": "shared_chapter",
+      "why": "42, also ep 38",
+      "writer": "afg",
+      "start": 41,
+      "end": 42,
+      "notes": [],
+      "before": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "39",
+          "start": 39,
+          "end": 39
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "40",
+          "start": 40,
+          "end": 40
+        }
+      ],
+      "after": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "42 (tail), 43, 46 — 44-45 skipped",
+          "start": 42,
+          "end": 46
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "46 (reprise), 47-49, 52, 53 — 50-51 skipped",
+          "start": 46,
+          "end": 53
+        }
+      ],
+      "partners": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "42 (tail), 43, 46 — 44-45 skipped",
+          "start": 42,
+          "end": 46,
+          "common": [
+            42
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 38,
+      "episode_title": "Important Person",
+      "episode_type": "canon",
+      "sentence": "42 (tail), 43, 46 — 44-45 skipped",
+      "wait": "worded_entry",
+      "why": "42 (tail)",
+      "writer": "manual",
+      "start": 42,
+      "end": 46,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "42-46",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): compresses; 44-45 dropped"
+        }
+      ],
+      "before": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "40",
+          "start": 40,
+          "end": 40
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "41-42",
+          "start": 41,
+          "end": 42
+        }
+      ],
+      "after": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "46 (reprise), 47-49, 52, 53 — 50-51 skipped",
+          "start": 46,
+          "end": 53
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "54-59",
+          "start": 54,
+          "end": 59
+        }
+      ],
+      "partners": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "41-42",
+          "start": 41,
+          "end": 42,
+          "common": [
+            42
+          ]
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "46 (reprise), 47-49, 52, 53 — 50-51 skipped",
+          "start": 46,
+          "end": 53,
+          "common": [
+            46
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 39,
+      "episode_title": "There's No Way I Would Hate You",
+      "episode_type": "canon",
+      "sentence": "46 (reprise), 47-49, 52, 53 — 50-51 skipped",
+      "wait": "worded_entry",
+      "why": "46 (reprise)",
+      "writer": "manual",
+      "start": 46,
+      "end": 53,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "46 + 47-49 + 52-53",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): re-adapts 46 as a bridge; grafts 52-53 onto 49"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "46-75 (minus 50-51)",
+          "note": "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): five 1-hr Netflix eps at 5-6 ch/ep"
+        }
+      ],
+      "before": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "41-42",
+          "start": 41,
+          "end": 42
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "42 (tail), 43, 46 — 44-45 skipped",
+          "start": 42,
+          "end": 46
+        }
+      ],
+      "after": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "54-59",
+          "start": 54,
+          "end": 59
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "60-64",
+          "start": 60,
+          "end": 64
+        }
+      ],
+      "partners": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "42 (tail), 43, 46 — 44-45 skipped",
+          "start": 42,
+          "end": 46,
+          "common": [
+            46
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

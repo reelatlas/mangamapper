@@ -1,0 +1,39 @@
+{
+ "series_id": "summer-time-rendering",
+ "lists": [
+  {
+   "episode": 25,
+   "sentence": "138 (final pages) + 139 + original epilogue",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 138,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "final pages",
+     "read_from": "138 (final pages)"
+    },
+    {
+     "chapter": 139,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "139"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "\"original epilogue\" is anime-original with no chapter number, so it has no row."
+  }
+ ]
+}

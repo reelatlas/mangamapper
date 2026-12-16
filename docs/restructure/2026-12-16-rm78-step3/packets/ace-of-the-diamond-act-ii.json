@@ -1,0 +1,1911 @@
+{
+  "series_id": "ace-of-the-diamond-act-ii",
+  "title": "Ace of the Diamond act II",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "Beyond the Dream",
+      "episode_type": "mixed",
+      "sentence": "1-2 (first half of 2)",
+      "wait": "worded_entry",
+      "why": "1-2 (first half of 2)",
+      "writer": "manual",
+      "start": 1,
+      "end": 2,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "Act I recap material (separate Act I chapter space, not converted)",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): premiere opens with recap/scenes 'from the original manga' per fandom ep page; ep typed mixed"
+        }
+      ],
+      "before": [],
+      "after": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (second half), 3-4",
+          "start": 2,
+          "end": 4
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "5-7",
+          "start": 5,
+          "end": 7
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (second half), 3-4",
+          "start": 2,
+          "end": 4,
+          "common": [
+            2
+          ]
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "92 (last 2 pages), 93-97",
+          "start": 93,
+          "end": 97,
+          "common": [
+            2
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 2,
+      "episode_title": "Wanna Take the Mound",
+      "episode_type": "canon",
+      "sentence": "2 (second half), 3-4",
+      "wait": "worded_entry",
+      "why": "2 (second half)",
+      "writer": "manual",
+      "start": 2,
+      "end": 4,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "mixed",
+          "sentence": "1-2 (first half of 2)",
+          "start": 1,
+          "end": 2
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "5-7",
+          "start": 5,
+          "end": 7
+        },
+        {
+          "episode": 4,
+          "episode_type": "mixed",
+          "sentence": "8-9 (9 partial)",
+          "start": 8,
+          "end": 9
+        }
+      ],
+      "partners": [
+        {
+          "episode": 1,
+          "episode_type": "mixed",
+          "sentence": "1-2 (first half of 2)",
+          "start": 1,
+          "end": 2,
+          "common": [
+            2
+          ]
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "55 (last 4 pages), 56-58 (to 6th-to-last page)",
+          "start": 56,
+          "end": 58,
+          "common": [
+            4
+          ]
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "63 (last 3 pages), 64-66",
+          "start": 64,
+          "end": 66,
+          "common": [
+            3
+          ]
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "92 (last 2 pages), 93-97",
+          "start": 93,
+          "end": 97,
+          "common": [
+            2
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 3,
+      "episode_title": "Blessed by the Baseball Gods",
+      "episode_type": "canon",
+      "sentence": "5-7",
+      "wait": "shared_chapter",
+      "why": "5, named in ep 21, 25",
+      "writer": "manual",
+      "start": 5,
+      "end": 7,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "mixed",
+          "sentence": "1-2 (first half of 2)",
+          "start": 1,
+          "end": 2
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (second half), 3-4",
+          "start": 2,
+          "end": 4
+        }
+      ],
+      "after": [
+        {
+          "episode": 4,
+          "episode_type": "mixed",
+          "sentence": "8-9 (9 partial)",
+          "start": 8,
+          "end": 9
+        },
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "9 (remainder), 10-12",
+          "start": 9,
+          "end": 12
+        }
+      ],
+      "partners": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "58 (last 5 pages), 59-60",
+          "start": 59,
+          "end": 60,
+          "common": [
+            5
+          ]
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "70 (last ~5 pages), 71-73",
+          "start": 71,
+          "end": 73,
+          "common": [
+            5
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 4,
+      "episode_title": "The Day It Began",
+      "episode_type": "mixed",
+      "sentence": "8-9 (9 partial)",
+      "wait": "worded_entry",
+      "why": "8-9 (9 partial)",
+      "writer": "manual",
+      "start": 8,
+      "end": 9,
+      "notes": [],
+      "before": [
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (second half), 3-4",
+          "start": 2,
+          "end": 4
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "5-7",
+          "start": 5,
+          "end": 7
+        }
+      ],
+      "after": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "9 (remainder), 10-12",
+          "start": 9,
+          "end": 12
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "13-15",
+          "start": 13,
+          "end": 15
+        }
+      ],
+      "partners": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "9 (remainder), 10-12",
+          "start": 9,
+          "end": 12,
+          "common": [
+            9
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 5,
+      "episode_title": "Joining",
+      "episode_type": "canon",
+      "sentence": "9 (remainder), 10-12",
+      "wait": "worded_entry",
+      "why": "9 (remainder)",
+      "writer": "manual",
+      "start": 9,
+      "end": 12,
+      "notes": [],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "5-7",
+          "start": 5,
+          "end": 7
+        },
+        {
+          "episode": 4,
+          "episode_type": "mixed",
+          "sentence": "8-9 (9 partial)",
+          "start": 8,
+          "end": 9
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "13-15",
+          "start": 13,
+          "end": 15
+        },
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "16-19",
+          "start": 16,
+          "end": 19
+        }
+      ],
+      "partners": [
+        {
+          "episode": 4,
+          "episode_type": "mixed",
+          "sentence": "8-9 (9 partial)",
+          "start": 8,
+          "end": 9,
+          "common": [
+            9
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 11,
+      "episode_title": "Where You Look",
+      "episode_type": "canon",
+      "sentence": "29-32 (first half of 32)",
+      "wait": "worded_entry",
+      "why": "29-32 (first half of 32)",
+      "writer": "manual",
+      "start": 29,
+      "end": 32,
+      "notes": [],
+      "before": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "23-25",
+          "start": 23,
+          "end": 25
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "26-28",
+          "start": 26,
+          "end": 28
+        }
+      ],
+      "after": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "32 (second half), 33-35 (first half of 35)",
+          "start": 32,
+          "end": 35
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "35 (second half), 36-37",
+          "start": 35,
+          "end": 37
+        }
+      ],
+      "partners": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "32 (second half), 33-35 (first half of 35)",
+          "start": 32,
+          "end": 35,
+          "common": [
+            32
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 12,
+      "episode_title": "Selfish",
+      "episode_type": "canon",
+      "sentence": "32 (second half), 33-35 (first half of 35)",
+      "wait": "worded_entry",
+      "why": "32 (second half)",
+      "writer": "manual",
+      "start": 32,
+      "end": 35,
+      "notes": [],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "26-28",
+          "start": 26,
+          "end": 28
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "29-32 (first half of 32)",
+          "start": 29,
+          "end": 32
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "35 (second half), 36-37",
+          "start": 35,
+          "end": 37
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "38-40",
+          "start": 38,
+          "end": 40
+        }
+      ],
+      "partners": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "29-32 (first half of 32)",
+          "start": 29,
+          "end": 32,
+          "common": [
+            32
+          ]
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "35 (second half), 36-37",
+          "start": 35,
+          "end": 37,
+          "common": [
+            35
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 13,
+      "episode_title": "Batting First",
+      "episode_type": "canon",
+      "sentence": "35 (second half), 36-37",
+      "wait": "worded_entry",
+      "why": "35 (second half)",
+      "writer": "manual",
+      "start": 35,
+      "end": 37,
+      "notes": [],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "29-32 (first half of 32)",
+          "start": 29,
+          "end": 32
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "32 (second half), 33-35 (first half of 35)",
+          "start": 32,
+          "end": 35
+        }
+      ],
+      "after": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "38-40",
+          "start": 38,
+          "end": 40
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "41-43",
+          "start": 41,
+          "end": 43
+        }
+      ],
+      "partners": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "32 (second half), 33-35 (first half of 35)",
+          "start": 32,
+          "end": 35,
+          "common": [
+            35
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "Three Months",
+      "episode_type": "canon",
+      "sentence": "47-49 (to penultimate page of 49)",
+      "wait": "worded_entry",
+      "why": "47-49 (to penultimate page of 49)",
+      "writer": "manual",
+      "start": 47,
+      "end": 49,
+      "notes": [],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "41-43",
+          "start": 41,
+          "end": 43
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "44-46",
+          "start": 44,
+          "end": 46
+        }
+      ],
+      "after": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "49 (last page), 50-52 (to penultimate page of 52)",
+          "start": 50,
+          "end": 52
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "52 (last page), 53-55 (to 5th-to-last page)",
+          "start": 53,
+          "end": 55
+        }
+      ],
+      "partners": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "49 (last page), 50-52 (to penultimate page of 52)",
+          "start": 50,
+          "end": 52,
+          "common": [
+            49
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 18,
+      "episode_title": "Something to Find Out",
+      "episode_type": "canon",
+      "sentence": "49 (last page), 50-52 (to penultimate page of 52)",
+      "wait": "worded_entry",
+      "why": "49 (last page)",
+      "writer": "manual",
+      "start": 50,
+      "end": 52,
+      "notes": [],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "44-46",
+          "start": 44,
+          "end": 46
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "47-49 (to penultimate page of 49)",
+          "start": 47,
+          "end": 49
+        }
+      ],
+      "after": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "52 (last page), 53-55 (to 5th-to-last page)",
+          "start": 53,
+          "end": 55
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "55 (last 4 pages), 56-58 (to 6th-to-last page)",
+          "start": 56,
+          "end": 58
+        }
+      ],
+      "partners": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "47-49 (to penultimate page of 49)",
+          "start": 47,
+          "end": 49,
+          "common": [
+            49
+          ]
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "52 (last page), 53-55 (to 5th-to-last page)",
+          "start": 53,
+          "end": 55,
+          "common": [
+            52
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 19,
+      "episode_title": "Competitive Streak",
+      "episode_type": "canon",
+      "sentence": "52 (last page), 53-55 (to 5th-to-last page)",
+      "wait": "worded_entry",
+      "why": "52 (last page)",
+      "writer": "manual",
+      "start": 53,
+      "end": 55,
+      "notes": [],
+      "before": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "47-49 (to penultimate page of 49)",
+          "start": 47,
+          "end": 49
+        },
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "49 (last page), 50-52 (to penultimate page of 52)",
+          "start": 50,
+          "end": 52
+        }
+      ],
+      "after": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "55 (last 4 pages), 56-58 (to 6th-to-last page)",
+          "start": 56,
+          "end": 58
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "58 (last 5 pages), 59-60",
+          "start": 59,
+          "end": 60
+        }
+      ],
+      "partners": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "49 (last page), 50-52 (to penultimate page of 52)",
+          "start": 50,
+          "end": 52,
+          "common": [
+            52
+          ]
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "55 (last 4 pages), 56-58 (to 6th-to-last page)",
+          "start": 56,
+          "end": 58,
+          "common": [
+            55
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 20,
+      "episode_title": "Self-Assertive",
+      "episode_type": "canon",
+      "sentence": "55 (last 4 pages), 56-58 (to 6th-to-last page)",
+      "wait": "worded_entry",
+      "why": "55 (last 4 pages)",
+      "writer": "manual",
+      "start": 56,
+      "end": 58,
+      "notes": [],
+      "before": [
+        {
+          "episode": 18,
+          "episode_type": "canon",
+          "sentence": "49 (last page), 50-52 (to penultimate page of 52)",
+          "start": 50,
+          "end": 52
+        },
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "52 (last page), 53-55 (to 5th-to-last page)",
+          "start": 53,
+          "end": 55
+        }
+      ],
+      "after": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "58 (last 5 pages), 59-60",
+          "start": 59,
+          "end": 60
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "61-63 (to 4th-to-last page of 63)",
+          "start": 61,
+          "end": 63
+        }
+      ],
+      "partners": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "52 (last page), 53-55 (to 5th-to-last page)",
+          "start": 53,
+          "end": 55,
+          "common": [
+            55
+          ]
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "58 (last 5 pages), 59-60",
+          "start": 59,
+          "end": 60,
+          "common": [
+            58
+          ]
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (second half), 3-4",
+          "start": 2,
+          "end": 4,
+          "common": [
+            4
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 21,
+      "episode_title": "Out of Time",
+      "episode_type": "canon",
+      "sentence": "58 (last 5 pages), 59-60",
+      "wait": "worded_entry",
+      "why": "58 (last 5 pages)",
+      "writer": "manual",
+      "start": 59,
+      "end": 60,
+      "notes": [],
+      "before": [
+        {
+          "episode": 19,
+          "episode_type": "canon",
+          "sentence": "52 (last page), 53-55 (to 5th-to-last page)",
+          "start": 53,
+          "end": 55
+        },
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "55 (last 4 pages), 56-58 (to 6th-to-last page)",
+          "start": 56,
+          "end": 58
+        }
+      ],
+      "after": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "61-63 (to 4th-to-last page of 63)",
+          "start": 61,
+          "end": 63
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "63 (last 3 pages), 64-66",
+          "start": 64,
+          "end": 66
+        }
+      ],
+      "partners": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "55 (last 4 pages), 56-58 (to 6th-to-last page)",
+          "start": 56,
+          "end": 58,
+          "common": [
+            58
+          ]
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "70 (last ~5 pages), 71-73",
+          "start": 71,
+          "end": 73,
+          "common": [
+            5
+          ]
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "5-7",
+          "start": 5,
+          "end": 7,
+          "common": [
+            5
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 22,
+      "episode_title": "Chosen",
+      "episode_type": "canon",
+      "sentence": "61-63 (to 4th-to-last page of 63)",
+      "wait": "worded_entry",
+      "why": "61-63 (to 4th-to-last page of 63)",
+      "writer": "manual",
+      "start": 61,
+      "end": 63,
+      "notes": [],
+      "before": [
+        {
+          "episode": 20,
+          "episode_type": "canon",
+          "sentence": "55 (last 4 pages), 56-58 (to 6th-to-last page)",
+          "start": 56,
+          "end": 58
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "58 (last 5 pages), 59-60",
+          "start": 59,
+          "end": 60
+        }
+      ],
+      "after": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "63 (last 3 pages), 64-66",
+          "start": 64,
+          "end": 66
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "67-70 (to mid 6th-to-last page of 70)",
+          "start": 67,
+          "end": 70
+        }
+      ],
+      "partners": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "63 (last 3 pages), 64-66",
+          "start": 64,
+          "end": 66,
+          "common": [
+            63
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 23,
+      "episode_title": "One Pitch, One Second",
+      "episode_type": "canon",
+      "sentence": "63 (last 3 pages), 64-66",
+      "wait": "worded_entry",
+      "why": "63 (last 3 pages)",
+      "writer": "manual",
+      "start": 64,
+      "end": 66,
+      "notes": [],
+      "before": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "58 (last 5 pages), 59-60",
+          "start": 59,
+          "end": 60
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "61-63 (to 4th-to-last page of 63)",
+          "start": 61,
+          "end": 63
+        }
+      ],
+      "after": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "67-70 (to mid 6th-to-last page of 70)",
+          "start": 67,
+          "end": 70
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "70 (last ~5 pages), 71-73",
+          "start": 71,
+          "end": 73
+        }
+      ],
+      "partners": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "61-63 (to 4th-to-last page of 63)",
+          "start": 61,
+          "end": 63,
+          "common": [
+            63
+          ]
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (second half), 3-4",
+          "start": 2,
+          "end": 4,
+          "common": [
+            3
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "Incomplete",
+      "episode_type": "canon",
+      "sentence": "67-70 (to mid 6th-to-last page of 70)",
+      "wait": "worded_entry",
+      "why": "67-70 (to mid 6th-to-last page of 70)",
+      "writer": "manual",
+      "start": 67,
+      "end": 70,
+      "notes": [],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "61-63 (to 4th-to-last page of 63)",
+          "start": 61,
+          "end": 63
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "63 (last 3 pages), 64-66",
+          "start": 64,
+          "end": 66
+        }
+      ],
+      "after": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "70 (last ~5 pages), 71-73",
+          "start": 71,
+          "end": 73
+        },
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "74-76",
+          "start": 74,
+          "end": 76
+        }
+      ],
+      "partners": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "70 (last ~5 pages), 71-73",
+          "start": 71,
+          "end": 73,
+          "common": [
+            70
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 25,
+      "episode_title": "Unleashed",
+      "episode_type": "canon",
+      "sentence": "70 (last ~5 pages), 71-73",
+      "wait": "worded_entry",
+      "why": "70 (last ~5 pages)",
+      "writer": "manual",
+      "start": 71,
+      "end": 73,
+      "notes": [],
+      "before": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "63 (last 3 pages), 64-66",
+          "start": 64,
+          "end": 66
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "67-70 (to mid 6th-to-last page of 70)",
+          "start": 67,
+          "end": 70
+        }
+      ],
+      "after": [
+        {
+          "episode": 26,
+          "episode_type": "canon",
+          "sentence": "74-76",
+          "start": 74,
+          "end": 76
+        },
+        {
+          "episode": 27,
+          "episode_type": "canon",
+          "sentence": "77-79",
+          "start": 77,
+          "end": 79
+        }
+      ],
+      "partners": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "67-70 (to mid 6th-to-last page of 70)",
+          "start": 67,
+          "end": 70,
+          "common": [
+            70
+          ]
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "58 (last 5 pages), 59-60",
+          "start": 59,
+          "end": 60,
+          "common": [
+            5
+          ]
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "5-7",
+          "start": 5,
+          "end": 7,
+          "common": [
+            5
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 32,
+      "episode_title": "Hunger",
+      "episode_type": "canon",
+      "sentence": "89-92 (to 3rd-to-last page of 92)",
+      "wait": "worded_entry",
+      "why": "89-92 (to 3rd-to-last page of 92)",
+      "writer": "manual",
+      "start": 89,
+      "end": 92,
+      "notes": [],
+      "before": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "83-85",
+          "start": 83,
+          "end": 85
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "86-88",
+          "start": 86,
+          "end": 88
+        }
+      ],
+      "after": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "92 (last 2 pages), 93-97",
+          "start": 93,
+          "end": 97
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "98-100 (to p.13 of 100)",
+          "start": 98,
+          "end": 100
+        }
+      ],
+      "partners": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "92 (last 2 pages), 93-97",
+          "start": 93,
+          "end": 97,
+          "common": [
+            92
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 33,
+      "episode_title": "Heat Transfer",
+      "episode_type": "canon",
+      "sentence": "92 (last 2 pages), 93-97",
+      "wait": "worded_entry",
+      "why": "92 (last 2 pages)",
+      "writer": "manual",
+      "start": 93,
+      "end": 97,
+      "notes": [],
+      "before": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "86-88",
+          "start": 86,
+          "end": 88
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "89-92 (to 3rd-to-last page of 92)",
+          "start": 89,
+          "end": 92
+        }
+      ],
+      "after": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "98-100 (to p.13 of 100)",
+          "start": 98,
+          "end": 100
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "100 (from p.14), 101-105 (to p.7 of 105)",
+          "start": 101,
+          "end": 105
+        }
+      ],
+      "partners": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "89-92 (to 3rd-to-last page of 92)",
+          "start": 89,
+          "end": 92,
+          "common": [
+            92
+          ]
+        },
+        {
+          "episode": 2,
+          "episode_type": "canon",
+          "sentence": "2 (second half), 3-4",
+          "start": 2,
+          "end": 4,
+          "common": [
+            2
+          ]
+        },
+        {
+          "episode": 1,
+          "episode_type": "mixed",
+          "sentence": "1-2 (first half of 2)",
+          "start": 1,
+          "end": 2,
+          "common": [
+            2
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 34,
+      "episode_title": "Competition",
+      "episode_type": "canon",
+      "sentence": "98-100 (to p.13 of 100)",
+      "wait": "worded_entry",
+      "why": "98-100 (to p.13 of 100)",
+      "writer": "manual",
+      "start": 98,
+      "end": 100,
+      "notes": [],
+      "before": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "89-92 (to 3rd-to-last page of 92)",
+          "start": 89,
+          "end": 92
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "92 (last 2 pages), 93-97",
+          "start": 93,
+          "end": 97
+        }
+      ],
+      "after": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "100 (from p.14), 101-105 (to p.7 of 105)",
+          "start": 101,
+          "end": 105
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "105 (from p.8), 106-110 (to p.17 of 110)",
+          "start": 105,
+          "end": 110
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "100 (from p.14), 101-105 (to p.7 of 105)",
+          "start": 101,
+          "end": 105,
+          "common": [
+            100
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 35,
+      "episode_title": "Because He's Awesome",
+      "episode_type": "canon",
+      "sentence": "100 (from p.14), 101-105 (to p.7 of 105)",
+      "wait": "worded_entry",
+      "why": "100 (from p.14)",
+      "writer": "manual",
+      "start": 101,
+      "end": 105,
+      "notes": [],
+      "before": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "92 (last 2 pages), 93-97",
+          "start": 93,
+          "end": 97
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "98-100 (to p.13 of 100)",
+          "start": 98,
+          "end": 100
+        }
+      ],
+      "after": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "105 (from p.8), 106-110 (to p.17 of 110)",
+          "start": 105,
+          "end": 110
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "110 (from p.18), 111-113 (to p.14 of 113)",
+          "start": 111,
+          "end": 113
+        }
+      ],
+      "partners": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "98-100 (to p.13 of 100)",
+          "start": 98,
+          "end": 100,
+          "common": [
+            100
+          ]
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "105 (from p.8), 106-110 (to p.17 of 110)",
+          "start": 105,
+          "end": 110,
+          "common": [
+            105
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 36,
+      "episode_title": "As a Catcher",
+      "episode_type": "canon",
+      "sentence": "105 (from p.8), 106-110 (to p.17 of 110)",
+      "wait": "worded_entry",
+      "why": "105 (from p.8)",
+      "writer": "manual",
+      "start": 105,
+      "end": 110,
+      "notes": [],
+      "before": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "98-100 (to p.13 of 100)",
+          "start": 98,
+          "end": 100
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "100 (from p.14), 101-105 (to p.7 of 105)",
+          "start": 101,
+          "end": 105
+        }
+      ],
+      "after": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "110 (from p.18), 111-113 (to p.14 of 113)",
+          "start": 111,
+          "end": 113
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "113 (from p.14), 114-117 (to p.15 of 117)",
+          "start": 114,
+          "end": 117
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "100 (from p.14), 101-105 (to p.7 of 105)",
+          "start": 101,
+          "end": 105,
+          "common": [
+            105
+          ]
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "110 (from p.18), 111-113 (to p.14 of 113)",
+          "start": 111,
+          "end": 113,
+          "common": [
+            110
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 37,
+      "episode_title": "Invincible Mentality",
+      "episode_type": "canon",
+      "sentence": "110 (from p.18), 111-113 (to p.14 of 113)",
+      "wait": "worded_entry",
+      "why": "110 (from p.18)",
+      "writer": "manual",
+      "start": 111,
+      "end": 113,
+      "notes": [],
+      "before": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "100 (from p.14), 101-105 (to p.7 of 105)",
+          "start": 101,
+          "end": 105
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "105 (from p.8), 106-110 (to p.17 of 110)",
+          "start": 105,
+          "end": 110
+        }
+      ],
+      "after": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "113 (from p.14), 114-117 (to p.15 of 117)",
+          "start": 114,
+          "end": 117
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "117 (from p.15), 118-121",
+          "start": 118,
+          "end": 121
+        }
+      ],
+      "partners": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "105 (from p.8), 106-110 (to p.17 of 110)",
+          "start": 105,
+          "end": 110,
+          "common": [
+            110
+          ]
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "113 (from p.14), 114-117 (to p.15 of 117)",
+          "start": 114,
+          "end": 117,
+          "common": [
+            113
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 38,
+      "episode_title": "Fragile",
+      "episode_type": "canon",
+      "sentence": "113 (from p.14), 114-117 (to p.15 of 117)",
+      "wait": "worded_entry",
+      "why": "113 (from p.14)",
+      "writer": "manual",
+      "start": 114,
+      "end": 117,
+      "notes": [],
+      "before": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "105 (from p.8), 106-110 (to p.17 of 110)",
+          "start": 105,
+          "end": 110
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "110 (from p.18), 111-113 (to p.14 of 113)",
+          "start": 111,
+          "end": 113
+        }
+      ],
+      "after": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "117 (from p.15), 118-121",
+          "start": 118,
+          "end": 121
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "122-125",
+          "start": 122,
+          "end": 125
+        }
+      ],
+      "partners": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "110 (from p.18), 111-113 (to p.14 of 113)",
+          "start": 111,
+          "end": 113,
+          "common": [
+            113
+          ]
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "117 (from p.15), 118-121",
+          "start": 118,
+          "end": 121,
+          "common": [
+            117
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 39,
+      "episode_title": "I'm Counting on You",
+      "episode_type": "canon",
+      "sentence": "117 (from p.15), 118-121",
+      "wait": "worded_entry",
+      "why": "117 (from p.15)",
+      "writer": "manual",
+      "start": 118,
+      "end": 121,
+      "notes": [],
+      "before": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "110 (from p.18), 111-113 (to p.14 of 113)",
+          "start": 111,
+          "end": 113
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "113 (from p.14), 114-117 (to p.15 of 117)",
+          "start": 114,
+          "end": 117
+        }
+      ],
+      "after": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "122-125",
+          "start": 122,
+          "end": 125
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "126-129",
+          "start": 126,
+          "end": 129
+        }
+      ],
+      "partners": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "113 (from p.14), 114-117 (to p.15 of 117)",
+          "start": 114,
+          "end": 117,
+          "common": [
+            117
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 47,
+      "episode_title": "Under the Feet",
+      "episode_type": "canon",
+      "sentence": "146-149 (149 partial)",
+      "wait": "worded_entry",
+      "why": "146-149 (149 partial)",
+      "writer": "manual",
+      "start": 146,
+      "end": 149,
+      "notes": [],
+      "before": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "140-142",
+          "start": 140,
+          "end": 142
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "143-145",
+          "start": 143,
+          "end": 145
+        }
+      ],
+      "after": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "149 (remainder), 150-153",
+          "start": 149,
+          "end": 153
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "154-158 (158 partial)",
+          "start": 154,
+          "end": 158
+        }
+      ],
+      "partners": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "149 (remainder), 150-153",
+          "start": 149,
+          "end": 153,
+          "common": [
+            149
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 48,
+      "episode_title": "Get Back",
+      "episode_type": "canon",
+      "sentence": "149 (remainder), 150-153",
+      "wait": "worded_entry",
+      "why": "149 (remainder)",
+      "writer": "manual",
+      "start": 149,
+      "end": 153,
+      "notes": [],
+      "before": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "143-145",
+          "start": 143,
+          "end": 145
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "146-149 (149 partial)",
+          "start": 146,
+          "end": 149
+        }
+      ],
+      "after": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "154-158 (158 partial)",
+          "start": 154,
+          "end": 158
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "158 (remainder), 159-161",
+          "start": 158,
+          "end": 161
+        }
+      ],
+      "partners": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "146-149 (149 partial)",
+          "start": 146,
+          "end": 149,
+          "common": [
+            149
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 49,
+      "episode_title": "Seido Goes All Out",
+      "episode_type": "canon",
+      "sentence": "154-158 (158 partial)",
+      "wait": "worded_entry",
+      "why": "154-158 (158 partial)",
+      "writer": "manual",
+      "start": 154,
+      "end": 158,
+      "notes": [],
+      "before": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "146-149 (149 partial)",
+          "start": 146,
+          "end": 149
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "149 (remainder), 150-153",
+          "start": 149,
+          "end": 153
+        }
+      ],
+      "after": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "158 (remainder), 159-161",
+          "start": 158,
+          "end": 161
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "162-165",
+          "start": 162,
+          "end": 165
+        }
+      ],
+      "partners": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "158 (remainder), 159-161",
+          "start": 158,
+          "end": 161,
+          "common": [
+            158
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 50,
+      "episode_title": "FIRE AGE",
+      "episode_type": "canon",
+      "sentence": "158 (remainder), 159-161",
+      "wait": "worded_entry",
+      "why": "158 (remainder)",
+      "writer": "manual",
+      "start": 158,
+      "end": 161,
+      "notes": [],
+      "before": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "149 (remainder), 150-153",
+          "start": 149,
+          "end": 153
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "154-158 (158 partial)",
+          "start": 154,
+          "end": 158
+        }
+      ],
+      "after": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "162-165",
+          "start": 162,
+          "end": 165
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "166-169",
+          "start": 166,
+          "end": 169
+        }
+      ],
+      "partners": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "154-158 (158 partial)",
+          "start": 154,
+          "end": 158,
+          "common": [
+            158
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 54,
+      "episode_title": "For The Team",
+      "episode_type": "canon",
+      "sentence": "170-171 (the pre-game lead-in), 172-180",
+      "wait": "worded_entry",
+      "why": "170-171 (the pre-game lead-in)",
+      "writer": "manual",
+      "start": 170,
+      "end": 180,
+      "notes": [
+        {
+          "kind": "abridged",
+          "chapters": "170-216",
+          "note": "weight: SIGNIFICANT — this is condensed SOURCE, not original material, and it does not touch the typing. The first four rows of the cour carry 47 chapters (170-216) in four episodes — 11.75 chapters per episode — against the 3.25 per episode the act II run averaged over its first 52 rows and the 4.8 per episode this cour settles into from ep 57 (217-259 over nine rows). The extremes: ep 56 compresses the entire Seidou vs Sousei quarter-final (204-216, thirteen chapters) plus the other three quarter-final blocks (198-202) into one episode, and ep 53 plays the whole nine-chapter Norikane game — a five-inning 13-0 called game — end to end. The catch-up is structural: the season had to clear two 5th-round games and a quarter-final round before reaching the Ichidaisan semi-final, which is then adapted at normal pace across eps 58-64 (224-253, thirty chapters, seven episodes). Recorded so a later reader knows the coverage is real but compressed, never so a row is downgraded. [batch 24 wave 1 — the typing wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "170-171, 172-180, 181-187",
+          "note": "weight: SIGNIFICANT — because these two episodes ARE the reordered block, not a fragment of one. THE UN-CROSS-CUT: the manga runs 170-171 (the day before Ichidaisan vs Yakushi), 172-187 (that 5th-round game), 188 (Seidou's team meeting the night before their own 5th-round game), 189-197 (Seidou vs Norikane). The anime opens its new season with SEIDOU'S game (ep 53 = 189-197) and only then goes back for the rival game (ep 54 = 170-180, ep 55 = 181-187) — a premiere-first reorder, and the reason ep 54's END (180) regresses below ep 53's (197). Every page in these two rows is NEW: nothing here was shown in ep 53 or in the act II run that ended at ch 169. Three lineages fix the direction: MangaUpdates' start pin for this part is ch 170 while the first episode adapts 189-197; the fandom's match records date the Yakushi vs Ichidaisan game July 19 and Seidou vs Norikane July 20, i.e. the rival game is first in story time; and the act II finale (our ep 52) already carried a stored graft naming ch 189 as its closing teaser, which the fandom's Norikane match page independently records as anime = 'Episode 52, Season 3'. The rows stay CANON — a reorder of the SOURCE's own material is a faithfulness annotation, never a typing question (T28's faithfulness clause). [batch 24 wave 1 — the typing wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "166-169",
+          "start": 166,
+          "end": 169
+        },
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "189-197",
+          "start": 189,
+          "end": 197
+        }
+      ],
+      "after": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "181-187",
+          "start": 181,
+          "end": 187
+        },
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "198-216",
+          "start": 198,
+          "end": 216
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

@@ -1,0 +1,719 @@
+{
+  "series_id": "shugo-chara",
+  "title": "Shugo Chara!",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "A Guardian Character is Born!",
+      "episode_type": "mixed",
+      "sentence": "1-2",
+      "wait": "shared_chapter",
+      "why": "1, named in ep 43",
+      "writer": "manual",
+      "start": 1,
+      "end": 2,
+      "notes": [],
+      "before": [],
+      "after": [
+        {
+          "episode": 2,
+          "episode_type": "mixed",
+          "sentence": "2",
+          "start": 2,
+          "end": 2
+        },
+        {
+          "episode": 3,
+          "episode_type": "mixed",
+          "sentence": "3-4",
+          "start": 3,
+          "end": 4
+        }
+      ],
+      "partners": [
+        {
+          "episode": 2,
+          "episode_type": "mixed",
+          "sentence": "2",
+          "start": 2,
+          "end": 2,
+          "common": [
+            2
+          ]
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "26 (pt.1)",
+          "start": 26,
+          "end": 26,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "26 (pt.2)",
+          "start": 26,
+          "end": 26,
+          "common": [
+            2
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 2,
+      "episode_title": "The Heart's Egg!",
+      "episode_type": "mixed",
+      "sentence": "2",
+      "wait": "shared_chapter",
+      "why": "2, named in ep 44",
+      "writer": "manual",
+      "start": 2,
+      "end": 2,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "mixed",
+          "sentence": "1-2",
+          "start": 1,
+          "end": 2
+        }
+      ],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "mixed",
+          "sentence": "3-4",
+          "start": 3,
+          "end": 4
+        },
+        {
+          "episode": 4,
+          "episode_type": "mixed",
+          "sentence": "6",
+          "start": 6,
+          "end": 6
+        }
+      ],
+      "partners": [
+        {
+          "episode": 1,
+          "episode_type": "mixed",
+          "sentence": "1-2",
+          "start": 1,
+          "end": 2,
+          "common": [
+            2
+          ]
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "26 (pt.2)",
+          "start": 26,
+          "end": 26,
+          "common": [
+            2
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 43,
+      "episode_title": "Character Transformation! Amulet Diamond!",
+      "episode_type": "canon",
+      "sentence": "26 (pt.1)",
+      "wait": "worded_entry",
+      "why": "26 (pt.1)",
+      "writer": "manual",
+      "start": 26,
+      "end": 26,
+      "notes": [],
+      "before": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "24",
+          "start": 24,
+          "end": 24
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "25",
+          "start": 25,
+          "end": 25
+        }
+      ],
+      "after": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "26 (pt.2)",
+          "start": 26,
+          "end": 26
+        },
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "27",
+          "start": 27,
+          "end": 27
+        }
+      ],
+      "partners": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "26 (pt.2)",
+          "start": 26,
+          "end": 26,
+          "common": [
+            26
+          ]
+        },
+        {
+          "episode": 1,
+          "episode_type": "mixed",
+          "sentence": "1-2",
+          "start": 1,
+          "end": 2,
+          "common": [
+            1
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 44,
+      "episode_title": "Sparkle of the Heart!",
+      "episode_type": "canon",
+      "sentence": "26 (pt.2)",
+      "wait": "worded_entry",
+      "why": "26 (pt.2)",
+      "writer": "manual",
+      "start": 26,
+      "end": 26,
+      "notes": [],
+      "before": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "25",
+          "start": 25,
+          "end": 25
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "26 (pt.1)",
+          "start": 26,
+          "end": 26
+        }
+      ],
+      "after": [
+        {
+          "episode": 64,
+          "episode_type": "canon",
+          "sentence": "27",
+          "start": 27,
+          "end": 27
+        },
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": "27-28",
+          "start": 27,
+          "end": 28
+        }
+      ],
+      "partners": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "26 (pt.1)",
+          "start": 26,
+          "end": 26,
+          "common": [
+            26
+          ]
+        },
+        {
+          "episode": 2,
+          "episode_type": "mixed",
+          "sentence": "2",
+          "start": 2,
+          "end": 2,
+          "common": [
+            2
+          ]
+        },
+        {
+          "episode": 1,
+          "episode_type": "mixed",
+          "sentence": "1-2",
+          "start": 1,
+          "end": 2,
+          "common": [
+            2
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 75,
+      "episode_title": "The Jig is Up!? Utau Pays a Visit",
+      "episode_type": "canon",
+      "sentence": "29",
+      "wait": "shared_chapter",
+      "why": "29, also ep 76, 77",
+      "writer": "manual",
+      "start": 29,
+      "end": 29,
+      "notes": [],
+      "before": [
+        {
+          "episode": 65,
+          "episode_type": "canon",
+          "sentence": "27-28",
+          "start": 27,
+          "end": 28
+        },
+        {
+          "episode": 74,
+          "episode_type": "canon",
+          "sentence": "28",
+          "start": 28,
+          "end": 28
+        }
+      ],
+      "after": [
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "29-30",
+          "start": 29,
+          "end": 30
+        },
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "29-30 (bulk 30)",
+          "start": 29,
+          "end": 30
+        }
+      ],
+      "partners": [
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "29-30",
+          "start": 29,
+          "end": 30,
+          "common": [
+            29
+          ]
+        },
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "29-30 (bulk 30)",
+          "start": 29,
+          "end": 30,
+          "common": [
+            29
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 76,
+      "episode_title": "New Enemy!? Battle On Moonlight!",
+      "episode_type": "canon",
+      "sentence": "29-30",
+      "wait": "shared_chapter",
+      "why": "29, also ep 75, 77",
+      "writer": "manual",
+      "start": 29,
+      "end": 30,
+      "notes": [],
+      "before": [
+        {
+          "episode": 74,
+          "episode_type": "canon",
+          "sentence": "28",
+          "start": 28,
+          "end": 28
+        },
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "29",
+          "start": 29,
+          "end": 29
+        }
+      ],
+      "after": [
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "29-30 (bulk 30)",
+          "start": 29,
+          "end": 30
+        },
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "30-31",
+          "start": 30,
+          "end": 31
+        }
+      ],
+      "partners": [
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "29",
+          "start": 29,
+          "end": 29,
+          "common": [
+            29
+          ]
+        },
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "29-30 (bulk 30)",
+          "start": 29,
+          "end": 30,
+          "common": [
+            29,
+            30
+          ]
+        },
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "30-31",
+          "start": 30,
+          "end": 31,
+          "common": [
+            30
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 77,
+      "episode_title": "Shocking! First Date, Busted!?",
+      "episode_type": "canon",
+      "sentence": "29-30 (bulk 30)",
+      "wait": "worded_entry",
+      "why": "29-30 (bulk 30)",
+      "writer": "manual",
+      "start": 29,
+      "end": 30,
+      "notes": [],
+      "before": [
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "29",
+          "start": 29,
+          "end": 29
+        },
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "29-30",
+          "start": 29,
+          "end": 30
+        }
+      ],
+      "after": [
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "30-31",
+          "start": 30,
+          "end": 31
+        },
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "31-32 (32 first part)",
+          "start": 31,
+          "end": 32
+        }
+      ],
+      "partners": [
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "29-30",
+          "start": 29,
+          "end": 30,
+          "common": [
+            29,
+            30
+          ]
+        },
+        {
+          "episode": 75,
+          "episode_type": "canon",
+          "sentence": "29",
+          "start": 29,
+          "end": 29,
+          "common": [
+            29
+          ]
+        },
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "30-31",
+          "start": 30,
+          "end": 31,
+          "common": [
+            30
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 79,
+      "episode_title": "Ikuto and Amu Sorrowful Battle!",
+      "episode_type": "canon",
+      "sentence": "30-31",
+      "wait": "shared_chapter",
+      "why": "30, also ep 76, 77",
+      "writer": "manual",
+      "start": 30,
+      "end": 31,
+      "notes": [],
+      "before": [
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "29-30",
+          "start": 29,
+          "end": 30
+        },
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "29-30 (bulk 30)",
+          "start": 29,
+          "end": 30
+        }
+      ],
+      "after": [
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "31-32 (32 first part)",
+          "start": 31,
+          "end": 32
+        },
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "32-33",
+          "start": 32,
+          "end": 33
+        }
+      ],
+      "partners": [
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "31-32 (32 first part)",
+          "start": 31,
+          "end": 32,
+          "common": [
+            31
+          ]
+        },
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "29-30 (bulk 30)",
+          "start": 29,
+          "end": 30,
+          "common": [
+            30
+          ]
+        },
+        {
+          "episode": 76,
+          "episode_type": "canon",
+          "sentence": "29-30",
+          "start": 29,
+          "end": 30,
+          "common": [
+            30
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 80,
+      "episode_title": "Believe in Each Other! Platinum Heart!",
+      "episode_type": "canon",
+      "sentence": "31-32 (32 first part)",
+      "wait": "worded_entry",
+      "why": "31-32 (32 first part)",
+      "writer": "manual",
+      "start": 31,
+      "end": 32,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "32",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch32 split: first part in ep81 (broadcast 80), remainder in ep97 after the 15-episode anime-original Lulu stretch"
+        }
+      ],
+      "before": [
+        {
+          "episode": 77,
+          "episode_type": "canon",
+          "sentence": "29-30 (bulk 30)",
+          "start": 29,
+          "end": 30
+        },
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "30-31",
+          "start": 30,
+          "end": 31
+        }
+      ],
+      "after": [
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "32-33",
+          "start": 32,
+          "end": 33
+        },
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "33-34",
+          "start": 33,
+          "end": 34
+        }
+      ],
+      "partners": [
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "30-31",
+          "start": 30,
+          "end": 31,
+          "common": [
+            31
+          ]
+        },
+        {
+          "episode": 97,
+          "episode_type": "canon",
+          "sentence": "32-33",
+          "start": 32,
+          "end": 33,
+          "common": [
+            32
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 97,
+      "episode_title": "Tadase and Ikuto, the Horoscope of Fate!",
+      "episode_type": "canon",
+      "sentence": "32-33",
+      "wait": "shared_chapter",
+      "why": "32, also ep 80",
+      "writer": "manual",
+      "start": 32,
+      "end": 33,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "32",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch32 split: first part in ep81 (broadcast 80), remainder in ep97 after the 15-episode anime-original Lulu stretch"
+        }
+      ],
+      "before": [
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "30-31",
+          "start": 30,
+          "end": 31
+        },
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "31-32 (32 first part)",
+          "start": 31,
+          "end": 32
+        }
+      ],
+      "after": [
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "33-34",
+          "start": 33,
+          "end": 34
+        },
+        {
+          "episode": 99,
+          "episode_type": "canon",
+          "sentence": "35-36",
+          "start": 35,
+          "end": 36
+        }
+      ],
+      "partners": [
+        {
+          "episode": 98,
+          "episode_type": "canon",
+          "sentence": "33-34",
+          "start": 33,
+          "end": 34,
+          "common": [
+            33
+          ]
+        },
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "31-32 (32 first part)",
+          "start": 31,
+          "end": 32,
+          "common": [
+            32
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

@@ -1,0 +1,3201 @@
+{
+  "series_id": "dragon-ball-z-kai",
+  "title": "Dragon Ball Z Kai",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 116,
+      "episode_title": "Don't Sell Super Saiyans Short! Vegeta and Goku's Full-Bore Power!",
+      "episode_type": "canon",
+      "sentence": "449 (p.6-end), 450, 451 (p.1-10)",
+      "wait": "worded_entry",
+      "why": "449 (p.6-end)",
+      "writer": "manual",
+      "start": 450,
+      "end": 451,
+      "notes": [],
+      "before": [
+        {
+          "episode": 114,
+          "episode_type": "mixed",
+          "sentence": "445 (p.3-end), 446",
+          "start": 445,
+          "end": 446
+        },
+        {
+          "episode": 115,
+          "episode_type": "mixed",
+          "sentence": "447-448, 449 (p.1-6)",
+          "start": 447,
+          "end": 449
+        }
+      ],
+      "after": [
+        {
+          "episode": 117,
+          "episode_type": "mixed",
+          "sentence": "451 (p.10-end), 452 (p.4-end), 453 (p.1-6)",
+          "start": 452,
+          "end": 453
+        },
+        {
+          "episode": 118,
+          "episode_type": "mixed",
+          "sentence": "453 (p.6-end), 454 (p.1-2)",
+          "start": 453,
+          "end": 453
+        }
+      ],
+      "partners": [
+        {
+          "episode": 115,
+          "episode_type": "mixed",
+          "sentence": "447-448, 449 (p.1-6)",
+          "start": 447,
+          "end": 449,
+          "common": [
+            449
+          ]
+        },
+        {
+          "episode": 117,
+          "episode_type": "mixed",
+          "sentence": "451 (p.10-end), 452 (p.4-end), 453 (p.1-6)",
+          "start": 452,
+          "end": 453,
+          "common": [
+            451
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 117,
+      "episode_title": "Whither Victory? A Battle Royal Championship Match!",
+      "episode_type": "mixed",
+      "sentence": "451 (p.10-end), 452 (p.4-end), 453 (p.1-6)",
+      "wait": "worded_entry",
+      "why": "451 (p.10-end)",
+      "writer": "manual",
+      "start": 452,
+      "end": 453,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "452",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 452 p.1-3 (Dabura enters) is skipped in ep 117 (which uses 452 p.4-end) and shown at the top of ep 119 before 454 p.3"
+        }
+      ],
+      "before": [
+        {
+          "episode": 115,
+          "episode_type": "mixed",
+          "sentence": "447-448, 449 (p.1-6)",
+          "start": 447,
+          "end": 449
+        },
+        {
+          "episode": 116,
+          "episode_type": "canon",
+          "sentence": "449 (p.6-end), 450, 451 (p.1-10)",
+          "start": 450,
+          "end": 451
+        }
+      ],
+      "after": [
+        {
+          "episode": 118,
+          "episode_type": "mixed",
+          "sentence": "453 (p.6-end), 454 (p.1-2)",
+          "start": 453,
+          "end": 453
+        },
+        {
+          "episode": 119,
+          "episode_type": "mixed",
+          "sentence": "452 (p.1-3), 454 (p.3-end), 455 (p.1-5)",
+          "start": 454,
+          "end": 454
+        }
+      ],
+      "partners": [
+        {
+          "episode": 116,
+          "episode_type": "canon",
+          "sentence": "449 (p.6-end), 450, 451 (p.1-10)",
+          "start": 450,
+          "end": 451,
+          "common": [
+            451
+          ]
+        },
+        {
+          "episode": 118,
+          "episode_type": "mixed",
+          "sentence": "453 (p.6-end), 454 (p.1-2)",
+          "start": 453,
+          "end": 453,
+          "common": [
+            453
+          ]
+        },
+        {
+          "episode": 119,
+          "episode_type": "mixed",
+          "sentence": "452 (p.1-3), 454 (p.3-end), 455 (p.1-5)",
+          "start": 454,
+          "end": 454,
+          "common": [
+            452
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 118,
+      "episode_title": "Stunning Youngsters! No. 18's Uphill Battle",
+      "episode_type": "mixed",
+      "sentence": "453 (p.6-end), 454 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "453 (p.6-end)",
+      "writer": "manual",
+      "start": 453,
+      "end": 453,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "454 (p.1-2)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 454 is ep 119's; END stays 453. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 116,
+          "episode_type": "canon",
+          "sentence": "449 (p.6-end), 450, 451 (p.1-10)",
+          "start": 450,
+          "end": 451
+        },
+        {
+          "episode": 117,
+          "episode_type": "mixed",
+          "sentence": "451 (p.10-end), 452 (p.4-end), 453 (p.1-6)",
+          "start": 452,
+          "end": 453
+        }
+      ],
+      "after": [
+        {
+          "episode": 119,
+          "episode_type": "mixed",
+          "sentence": "452 (p.1-3), 454 (p.3-end), 455 (p.1-5)",
+          "start": 454,
+          "end": 454
+        },
+        {
+          "episode": 120,
+          "episode_type": "mixed",
+          "sentence": "455 (p.6-7,10,8-end), 456 (p.1-8)",
+          "start": 455,
+          "end": 456
+        }
+      ],
+      "partners": [
+        {
+          "episode": 117,
+          "episode_type": "mixed",
+          "sentence": "451 (p.10-end), 452 (p.4-end), 453 (p.1-6)",
+          "start": 452,
+          "end": 453,
+          "common": [
+            453
+          ]
+        },
+        {
+          "episode": 119,
+          "episode_type": "mixed",
+          "sentence": "452 (p.1-3), 454 (p.3-end), 455 (p.1-5)",
+          "start": 454,
+          "end": 454,
+          "common": [
+            454
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 119,
+      "episode_title": "Enter the Headliner! The Looming Demon King!",
+      "episode_type": "mixed",
+      "sentence": "452 (p.1-3), 454 (p.3-end), 455 (p.1-5)",
+      "wait": "worded_entry",
+      "why": "452 (p.1-3)",
+      "writer": "manual",
+      "start": 454,
+      "end": 454,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "455 (p.1-5)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 455 is ep 120's; END stays 454. [A47 migrated 2026-09-02]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "452",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 452 p.1-3 (Dabura enters) is skipped in ep 117 (which uses 452 p.4-end) and shown at the top of ep 119 before 454 p.3"
+        }
+      ],
+      "before": [
+        {
+          "episode": 117,
+          "episode_type": "mixed",
+          "sentence": "451 (p.10-end), 452 (p.4-end), 453 (p.1-6)",
+          "start": 452,
+          "end": 453
+        },
+        {
+          "episode": 118,
+          "episode_type": "mixed",
+          "sentence": "453 (p.6-end), 454 (p.1-2)",
+          "start": 453,
+          "end": 453
+        }
+      ],
+      "after": [
+        {
+          "episode": 120,
+          "episode_type": "mixed",
+          "sentence": "455 (p.6-7,10,8-end), 456 (p.1-8)",
+          "start": 455,
+          "end": 456
+        },
+        {
+          "episode": 121,
+          "episode_type": "mixed",
+          "sentence": "456 (p.9-end), 457, 458 (p.1-5,8-9)",
+          "start": 457,
+          "end": 458
+        }
+      ],
+      "partners": [
+        {
+          "episode": 118,
+          "episode_type": "mixed",
+          "sentence": "453 (p.6-end), 454 (p.1-2)",
+          "start": 453,
+          "end": 453,
+          "common": [
+            454
+          ]
+        },
+        {
+          "episode": 120,
+          "episode_type": "mixed",
+          "sentence": "455 (p.6-7,10,8-end), 456 (p.1-8)",
+          "start": 455,
+          "end": 456,
+          "common": [
+            455
+          ]
+        },
+        {
+          "episode": 117,
+          "episode_type": "mixed",
+          "sentence": "451 (p.10-end), 452 (p.4-end), 453 (p.1-6)",
+          "start": 452,
+          "end": 453,
+          "common": [
+            452
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 120,
+      "episode_title": "A Heart of Evil Awakened; Vegeta, Prince of Destruction",
+      "episode_type": "mixed",
+      "sentence": "455 (p.6-7,10,8-end), 456 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "455 (p.6-7,10,8-end)",
+      "writer": "manual",
+      "start": 455,
+      "end": 456,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "455, 458-459",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): page-level reshuffles inside the Vegeta/Babidi sequence: ep 120 = 455 p.6-7, 10, 8-end; ep 121 = 458 p.1-5, 8-9; ep 122 = 458 p.5-7, 10-end and 459 p.1-3, 7-8, 4-6 (Kanzenshuu page breakdown)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 118,
+          "episode_type": "mixed",
+          "sentence": "453 (p.6-end), 454 (p.1-2)",
+          "start": 453,
+          "end": 453
+        },
+        {
+          "episode": 119,
+          "episode_type": "mixed",
+          "sentence": "452 (p.1-3), 454 (p.3-end), 455 (p.1-5)",
+          "start": 454,
+          "end": 454
+        }
+      ],
+      "after": [
+        {
+          "episode": 121,
+          "episode_type": "mixed",
+          "sentence": "456 (p.9-end), 457, 458 (p.1-5,8-9)",
+          "start": 457,
+          "end": 458
+        },
+        {
+          "episode": 122,
+          "episode_type": "mixed",
+          "sentence": "458 (p.5-7,10-end), 459 (p.1-3,7-8,4-6)",
+          "start": 458,
+          "end": 459
+        }
+      ],
+      "partners": [
+        {
+          "episode": 119,
+          "episode_type": "mixed",
+          "sentence": "452 (p.1-3), 454 (p.3-end), 455 (p.1-5)",
+          "start": 454,
+          "end": 454,
+          "common": [
+            455
+          ]
+        },
+        {
+          "episode": 121,
+          "episode_type": "mixed",
+          "sentence": "456 (p.9-end), 457, 458 (p.1-5,8-9)",
+          "start": 457,
+          "end": 458,
+          "common": [
+            456
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 121,
+      "episode_title": "I am the Strongest! The Clash of Goku vs. Vegeta",
+      "episode_type": "mixed",
+      "sentence": "456 (p.9-end), 457, 458 (p.1-5,8-9)",
+      "wait": "worded_entry",
+      "why": "456 (p.9-end)",
+      "writer": "manual",
+      "start": 457,
+      "end": 458,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "455, 458-459",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): page-level reshuffles inside the Vegeta/Babidi sequence: ep 120 = 455 p.6-7, 10, 8-end; ep 121 = 458 p.1-5, 8-9; ep 122 = 458 p.5-7, 10-end and 459 p.1-3, 7-8, 4-6 (Kanzenshuu page breakdown)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 119,
+          "episode_type": "mixed",
+          "sentence": "452 (p.1-3), 454 (p.3-end), 455 (p.1-5)",
+          "start": 454,
+          "end": 454
+        },
+        {
+          "episode": 120,
+          "episode_type": "mixed",
+          "sentence": "455 (p.6-7,10,8-end), 456 (p.1-8)",
+          "start": 455,
+          "end": 456
+        }
+      ],
+      "after": [
+        {
+          "episode": 122,
+          "episode_type": "mixed",
+          "sentence": "458 (p.5-7,10-end), 459 (p.1-3,7-8,4-6)",
+          "start": 458,
+          "end": 459
+        },
+        {
+          "episode": 123,
+          "episode_type": "mixed",
+          "sentence": "459 (p.9-end), 460, 461 (p.1-2)",
+          "start": 460,
+          "end": 460
+        }
+      ],
+      "partners": [
+        {
+          "episode": 120,
+          "episode_type": "mixed",
+          "sentence": "455 (p.6-7,10,8-end), 456 (p.1-8)",
+          "start": 455,
+          "end": 456,
+          "common": [
+            456
+          ]
+        },
+        {
+          "episode": 122,
+          "episode_type": "mixed",
+          "sentence": "458 (p.5-7,10-end), 459 (p.1-3,7-8,4-6)",
+          "start": 458,
+          "end": 459,
+          "common": [
+            458
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 122,
+      "episode_title": "Countdown to Revival: Crush Babidi’s Ambitions!",
+      "episode_type": "mixed",
+      "sentence": "458 (p.5-7,10-end), 459 (p.1-3,7-8,4-6)",
+      "wait": "worded_entry",
+      "why": "458 (p.5-7,10-end)",
+      "writer": "manual",
+      "start": 458,
+      "end": 459,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "455, 458-459",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): page-level reshuffles inside the Vegeta/Babidi sequence: ep 120 = 455 p.6-7, 10, 8-end; ep 121 = 458 p.1-5, 8-9; ep 122 = 458 p.5-7, 10-end and 459 p.1-3, 7-8, 4-6 (Kanzenshuu page breakdown)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 120,
+          "episode_type": "mixed",
+          "sentence": "455 (p.6-7,10,8-end), 456 (p.1-8)",
+          "start": 455,
+          "end": 456
+        },
+        {
+          "episode": 121,
+          "episode_type": "mixed",
+          "sentence": "456 (p.9-end), 457, 458 (p.1-5,8-9)",
+          "start": 457,
+          "end": 458
+        }
+      ],
+      "after": [
+        {
+          "episode": 123,
+          "episode_type": "mixed",
+          "sentence": "459 (p.9-end), 460, 461 (p.1-2)",
+          "start": 460,
+          "end": 460
+        },
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "461 (p.2-end), 462",
+          "start": 461,
+          "end": 462
+        }
+      ],
+      "partners": [
+        {
+          "episode": 121,
+          "episode_type": "mixed",
+          "sentence": "456 (p.9-end), 457, 458 (p.1-5,8-9)",
+          "start": 457,
+          "end": 458,
+          "common": [
+            458
+          ]
+        },
+        {
+          "episode": 123,
+          "episode_type": "mixed",
+          "sentence": "459 (p.9-end), 460, 461 (p.1-2)",
+          "start": 460,
+          "end": 460,
+          "common": [
+            459
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 123,
+      "episode_title": "The Seal is Released? Gohan's Kamehame-Ha of Resistance",
+      "episode_type": "mixed",
+      "sentence": "459 (p.9-end), 460, 461 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "459 (p.9-end)",
+      "writer": "manual",
+      "start": 460,
+      "end": 460,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "461 (p.1-2)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 461 is ep 124's; END stays 460. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 121,
+          "episode_type": "mixed",
+          "sentence": "456 (p.9-end), 457, 458 (p.1-5,8-9)",
+          "start": 457,
+          "end": 458
+        },
+        {
+          "episode": 122,
+          "episode_type": "mixed",
+          "sentence": "458 (p.5-7,10-end), 459 (p.1-3,7-8,4-6)",
+          "start": 458,
+          "end": 459
+        }
+      ],
+      "after": [
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "461 (p.2-end), 462",
+          "start": 461,
+          "end": 462
+        },
+        {
+          "episode": 125,
+          "episode_type": "mixed",
+          "sentence": "463, 464 (p.1-8)",
+          "start": 463,
+          "end": 464
+        }
+      ],
+      "partners": [
+        {
+          "episode": 122,
+          "episode_type": "mixed",
+          "sentence": "458 (p.5-7,10-end), 459 (p.1-3,7-8,4-6)",
+          "start": 458,
+          "end": 459,
+          "common": [
+            459
+          ]
+        },
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "461 (p.2-end), 462",
+          "start": 461,
+          "end": 462,
+          "common": [
+            461
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 124,
+      "episode_title": "Straightaway Into Despair? The Terror of Majin Buu",
+      "episode_type": "canon",
+      "sentence": "461 (p.2-end), 462",
+      "wait": "worded_entry",
+      "why": "461 (p.2-end)",
+      "writer": "manual",
+      "start": 461,
+      "end": 462,
+      "notes": [],
+      "before": [
+        {
+          "episode": 122,
+          "episode_type": "mixed",
+          "sentence": "458 (p.5-7,10-end), 459 (p.1-3,7-8,4-6)",
+          "start": 458,
+          "end": 459
+        },
+        {
+          "episode": 123,
+          "episode_type": "mixed",
+          "sentence": "459 (p.9-end), 460, 461 (p.1-2)",
+          "start": 460,
+          "end": 460
+        }
+      ],
+      "after": [
+        {
+          "episode": 125,
+          "episode_type": "mixed",
+          "sentence": "463, 464 (p.1-8)",
+          "start": 463,
+          "end": 464
+        },
+        {
+          "episode": 126,
+          "episode_type": "mixed",
+          "sentence": "464 (p.8-end), 465, 466 (p.1-2)",
+          "start": 465,
+          "end": 465
+        }
+      ],
+      "partners": [
+        {
+          "episode": 123,
+          "episode_type": "mixed",
+          "sentence": "459 (p.9-end), 460, 461 (p.1-2)",
+          "start": 460,
+          "end": 460,
+          "common": [
+            461
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 125,
+      "episode_title": "Turn Into Candy! A Hungry Majin's Bizarre Power!",
+      "episode_type": "mixed",
+      "sentence": "463, 464 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "464 (p.1-8)",
+      "writer": "manual",
+      "start": 463,
+      "end": 464,
+      "notes": [],
+      "before": [
+        {
+          "episode": 123,
+          "episode_type": "mixed",
+          "sentence": "459 (p.9-end), 460, 461 (p.1-2)",
+          "start": 460,
+          "end": 460
+        },
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "461 (p.2-end), 462",
+          "start": 461,
+          "end": 462
+        }
+      ],
+      "after": [
+        {
+          "episode": 126,
+          "episode_type": "mixed",
+          "sentence": "464 (p.8-end), 465, 466 (p.1-2)",
+          "start": 465,
+          "end": 465
+        },
+        {
+          "episode": 127,
+          "episode_type": "mixed",
+          "sentence": "466 (p.2-end), 467",
+          "start": 466,
+          "end": 467
+        }
+      ],
+      "partners": [
+        {
+          "episode": 126,
+          "episode_type": "mixed",
+          "sentence": "464 (p.8-end), 465, 466 (p.1-2)",
+          "start": 465,
+          "end": 465,
+          "common": [
+            464
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 126,
+      "episode_title": "I Will Deal With the Majin! Vegeta's Final Mortal Combat!",
+      "episode_type": "mixed",
+      "sentence": "464 (p.8-end), 465, 466 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "464 (p.8-end)",
+      "writer": "manual",
+      "start": 465,
+      "end": 465,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "466 (p.1-2)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 466 is ep 127's; END stays 465. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 124,
+          "episode_type": "canon",
+          "sentence": "461 (p.2-end), 462",
+          "start": 461,
+          "end": 462
+        },
+        {
+          "episode": 125,
+          "episode_type": "mixed",
+          "sentence": "463, 464 (p.1-8)",
+          "start": 463,
+          "end": 464
+        }
+      ],
+      "after": [
+        {
+          "episode": 127,
+          "episode_type": "mixed",
+          "sentence": "466 (p.2-end), 467",
+          "start": 466,
+          "end": 467
+        },
+        {
+          "episode": 128,
+          "episode_type": "mixed",
+          "sentence": "468, 469 (p.1-2)",
+          "start": 468,
+          "end": 468
+        }
+      ],
+      "partners": [
+        {
+          "episode": 125,
+          "episode_type": "mixed",
+          "sentence": "463, 464 (p.1-8)",
+          "start": 463,
+          "end": 464,
+          "common": [
+            464
+          ]
+        },
+        {
+          "episode": 127,
+          "episode_type": "mixed",
+          "sentence": "466 (p.2-end), 467",
+          "start": 466,
+          "end": 467,
+          "common": [
+            466
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 127,
+      "episode_title": "For His Beloved Ones... The End of the Proud Warrior!",
+      "episode_type": "mixed",
+      "sentence": "466 (p.2-end), 467",
+      "wait": "worded_entry",
+      "why": "466 (p.2-end)",
+      "writer": "manual",
+      "start": 466,
+      "end": 467,
+      "notes": [],
+      "before": [
+        {
+          "episode": 125,
+          "episode_type": "mixed",
+          "sentence": "463, 464 (p.1-8)",
+          "start": 463,
+          "end": 464
+        },
+        {
+          "episode": 126,
+          "episode_type": "mixed",
+          "sentence": "464 (p.8-end), 465, 466 (p.1-2)",
+          "start": 465,
+          "end": 465
+        }
+      ],
+      "after": [
+        {
+          "episode": 128,
+          "episode_type": "mixed",
+          "sentence": "468, 469 (p.1-2)",
+          "start": 468,
+          "end": 468
+        },
+        {
+          "episode": 129,
+          "episode_type": "mixed",
+          "sentence": "469 (p.2-8)",
+          "start": 469,
+          "end": 469
+        }
+      ],
+      "partners": [
+        {
+          "episode": 126,
+          "episode_type": "mixed",
+          "sentence": "464 (p.8-end), 465, 466 (p.1-2)",
+          "start": 465,
+          "end": 465,
+          "common": [
+            466
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 128,
+      "episode_title": "The Nightmare Returns; The Immortal Monster, Majin Buu!",
+      "episode_type": "mixed",
+      "sentence": "468, 469 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "469 (p.1-2)",
+      "writer": "manual",
+      "start": 468,
+      "end": 468,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "469 (p.1-2)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 469 is ep 129's; END stays 468. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 126,
+          "episode_type": "mixed",
+          "sentence": "464 (p.8-end), 465, 466 (p.1-2)",
+          "start": 465,
+          "end": 465
+        },
+        {
+          "episode": 127,
+          "episode_type": "mixed",
+          "sentence": "466 (p.2-end), 467",
+          "start": 466,
+          "end": 467
+        }
+      ],
+      "after": [
+        {
+          "episode": 129,
+          "episode_type": "mixed",
+          "sentence": "469 (p.2-8)",
+          "start": 469,
+          "end": 469
+        },
+        {
+          "episode": 130,
+          "episode_type": "mixed",
+          "sentence": "469 (p.8-end), 470 (p.1-8)",
+          "start": 470,
+          "end": 470
+        }
+      ],
+      "partners": [
+        {
+          "episode": 129,
+          "episode_type": "mixed",
+          "sentence": "469 (p.2-8)",
+          "start": 469,
+          "end": 469,
+          "common": [
+            469
+          ]
+        },
+        {
+          "episode": 130,
+          "episode_type": "mixed",
+          "sentence": "469 (p.8-end), 470 (p.1-8)",
+          "start": 470,
+          "end": 470,
+          "common": [
+            469
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 129,
+      "episode_title": "A Secret Plan to Defeat Buu! Its Name is Fusion",
+      "episode_type": "mixed",
+      "sentence": "469 (p.2-8)",
+      "wait": "worded_entry",
+      "why": "469 (p.2-8)",
+      "writer": "manual",
+      "start": 469,
+      "end": 469,
+      "notes": [],
+      "before": [
+        {
+          "episode": 127,
+          "episode_type": "mixed",
+          "sentence": "466 (p.2-end), 467",
+          "start": 466,
+          "end": 467
+        },
+        {
+          "episode": 128,
+          "episode_type": "mixed",
+          "sentence": "468, 469 (p.1-2)",
+          "start": 468,
+          "end": 468
+        }
+      ],
+      "after": [
+        {
+          "episode": 130,
+          "episode_type": "mixed",
+          "sentence": "469 (p.8-end), 470 (p.1-8)",
+          "start": 470,
+          "end": 470
+        },
+        {
+          "episode": 131,
+          "episode_type": "mixed",
+          "sentence": "470 (p.9-end), 471",
+          "start": 471,
+          "end": 471
+        }
+      ],
+      "partners": [
+        {
+          "episode": 128,
+          "episode_type": "mixed",
+          "sentence": "468, 469 (p.1-2)",
+          "start": 468,
+          "end": 468,
+          "common": [
+            469
+          ]
+        },
+        {
+          "episode": 130,
+          "episode_type": "mixed",
+          "sentence": "469 (p.8-end), 470 (p.1-8)",
+          "start": 470,
+          "end": 470,
+          "common": [
+            469
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 130,
+      "episode_title": "Found! A Faint Ray of Hope - Awaken, Warriors!",
+      "episode_type": "mixed",
+      "sentence": "469 (p.8-end), 470 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "469 (p.8-end)",
+      "writer": "manual",
+      "start": 470,
+      "end": 470,
+      "notes": [],
+      "before": [
+        {
+          "episode": 128,
+          "episode_type": "mixed",
+          "sentence": "468, 469 (p.1-2)",
+          "start": 468,
+          "end": 468
+        },
+        {
+          "episode": 129,
+          "episode_type": "mixed",
+          "sentence": "469 (p.2-8)",
+          "start": 469,
+          "end": 469
+        }
+      ],
+      "after": [
+        {
+          "episode": 131,
+          "episode_type": "mixed",
+          "sentence": "470 (p.9-end), 471",
+          "start": 471,
+          "end": 471
+        },
+        {
+          "episode": 132,
+          "episode_type": "mixed",
+          "sentence": "472, 473 (p.1-4)",
+          "start": 472,
+          "end": 472
+        }
+      ],
+      "partners": [
+        {
+          "episode": 129,
+          "episode_type": "mixed",
+          "sentence": "469 (p.2-8)",
+          "start": 469,
+          "end": 469,
+          "common": [
+            469
+          ]
+        },
+        {
+          "episode": 131,
+          "episode_type": "mixed",
+          "sentence": "470 (p.9-end), 471",
+          "start": 471,
+          "end": 471,
+          "common": [
+            470
+          ]
+        },
+        {
+          "episode": 128,
+          "episode_type": "mixed",
+          "sentence": "468, 469 (p.1-2)",
+          "start": 468,
+          "end": 468,
+          "common": [
+            469
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 131,
+      "episode_title": "Find the Nuisances: Babidi's Retaliation Begins!",
+      "episode_type": "mixed",
+      "sentence": "470 (p.9-end), 471",
+      "wait": "worded_entry",
+      "why": "470 (p.9-end)",
+      "writer": "manual",
+      "start": 471,
+      "end": 471,
+      "notes": [],
+      "before": [
+        {
+          "episode": 129,
+          "episode_type": "mixed",
+          "sentence": "469 (p.2-8)",
+          "start": 469,
+          "end": 469
+        },
+        {
+          "episode": 130,
+          "episode_type": "mixed",
+          "sentence": "469 (p.8-end), 470 (p.1-8)",
+          "start": 470,
+          "end": 470
+        }
+      ],
+      "after": [
+        {
+          "episode": 132,
+          "episode_type": "mixed",
+          "sentence": "472, 473 (p.1-4)",
+          "start": 472,
+          "end": 472
+        },
+        {
+          "episode": 133,
+          "episode_type": "mixed",
+          "sentence": "473 (p.5-end), 474 (p.1-9)",
+          "start": 473,
+          "end": 474
+        }
+      ],
+      "partners": [
+        {
+          "episode": 130,
+          "episode_type": "mixed",
+          "sentence": "469 (p.8-end), 470 (p.1-8)",
+          "start": 470,
+          "end": 470,
+          "common": [
+            470
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 132,
+      "episode_title": "A Time of Trials! Lay Hold of Legendary Powers!",
+      "episode_type": "mixed",
+      "sentence": "472, 473 (p.1-4)",
+      "wait": "worded_entry",
+      "why": "473 (p.1-4)",
+      "writer": "manual",
+      "start": 472,
+      "end": 472,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "473 (p.1-4)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 473 is ep 133's; END stays 472. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 130,
+          "episode_type": "mixed",
+          "sentence": "469 (p.8-end), 470 (p.1-8)",
+          "start": 470,
+          "end": 470
+        },
+        {
+          "episode": 131,
+          "episode_type": "mixed",
+          "sentence": "470 (p.9-end), 471",
+          "start": 471,
+          "end": 471
+        }
+      ],
+      "after": [
+        {
+          "episode": 133,
+          "episode_type": "mixed",
+          "sentence": "473 (p.5-end), 474 (p.1-9)",
+          "start": 473,
+          "end": 474
+        },
+        {
+          "episode": 134,
+          "episode_type": "mixed",
+          "sentence": "474 (p.10-end), 475",
+          "start": 475,
+          "end": 475
+        }
+      ],
+      "partners": [
+        {
+          "episode": 133,
+          "episode_type": "mixed",
+          "sentence": "473 (p.5-end), 474 (p.1-9)",
+          "start": 473,
+          "end": 474,
+          "common": [
+            473
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 133,
+      "episode_title": "Hold Majin Buu in Check! Limit — Super Saiyan 3!",
+      "episode_type": "mixed",
+      "sentence": "473 (p.5-end), 474 (p.1-9)",
+      "wait": "worded_entry",
+      "why": "473 (p.5-end)",
+      "writer": "manual",
+      "start": 473,
+      "end": 474,
+      "notes": [],
+      "before": [
+        {
+          "episode": 131,
+          "episode_type": "mixed",
+          "sentence": "470 (p.9-end), 471",
+          "start": 471,
+          "end": 471
+        },
+        {
+          "episode": 132,
+          "episode_type": "mixed",
+          "sentence": "472, 473 (p.1-4)",
+          "start": 472,
+          "end": 472
+        }
+      ],
+      "after": [
+        {
+          "episode": 134,
+          "episode_type": "mixed",
+          "sentence": "474 (p.10-end), 475",
+          "start": 475,
+          "end": 475
+        },
+        {
+          "episode": 135,
+          "episode_type": "mixed",
+          "sentence": "476, 477 (p.1-5)",
+          "start": 476,
+          "end": 476
+        }
+      ],
+      "partners": [
+        {
+          "episode": 132,
+          "episode_type": "mixed",
+          "sentence": "472, 473 (p.1-4)",
+          "start": 472,
+          "end": 472,
+          "common": [
+            473
+          ]
+        },
+        {
+          "episode": 134,
+          "episode_type": "mixed",
+          "sentence": "474 (p.10-end), 475",
+          "start": 475,
+          "end": 475,
+          "common": [
+            474
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 134,
+      "episode_title": "True Worth Beginning to Show - The Treacherous Buu!",
+      "episode_type": "mixed",
+      "sentence": "474 (p.10-end), 475",
+      "wait": "worded_entry",
+      "why": "474 (p.10-end)",
+      "writer": "manual",
+      "start": 475,
+      "end": 475,
+      "notes": [],
+      "before": [
+        {
+          "episode": 132,
+          "episode_type": "mixed",
+          "sentence": "472, 473 (p.1-4)",
+          "start": 472,
+          "end": 472
+        },
+        {
+          "episode": 133,
+          "episode_type": "mixed",
+          "sentence": "473 (p.5-end), 474 (p.1-9)",
+          "start": 473,
+          "end": 474
+        }
+      ],
+      "after": [
+        {
+          "episode": 135,
+          "episode_type": "mixed",
+          "sentence": "476, 477 (p.1-5)",
+          "start": 476,
+          "end": 476
+        },
+        {
+          "episode": 136,
+          "episode_type": "mixed",
+          "sentence": "477 (p.5-end), 478 (p.1-3)",
+          "start": 477,
+          "end": 477
+        }
+      ],
+      "partners": [
+        {
+          "episode": 133,
+          "episode_type": "mixed",
+          "sentence": "473 (p.5-end), 474 (p.1-9)",
+          "start": 473,
+          "end": 474,
+          "common": [
+            474
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 135,
+      "episode_title": "Silly Looking? Drilling the Fusion Pose!",
+      "episode_type": "mixed",
+      "sentence": "476, 477 (p.1-5)",
+      "wait": "worded_entry",
+      "why": "477 (p.1-5)",
+      "writer": "manual",
+      "start": 476,
+      "end": 476,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "477 (p.1-5)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 477 is ep 136's; END stays 476. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 133,
+          "episode_type": "mixed",
+          "sentence": "473 (p.5-end), 474 (p.1-9)",
+          "start": 473,
+          "end": 474
+        },
+        {
+          "episode": 134,
+          "episode_type": "mixed",
+          "sentence": "474 (p.10-end), 475",
+          "start": 475,
+          "end": 475
+        }
+      ],
+      "after": [
+        {
+          "episode": 136,
+          "episode_type": "mixed",
+          "sentence": "477 (p.5-end), 478 (p.1-3)",
+          "start": 477,
+          "end": 477
+        },
+        {
+          "episode": 137,
+          "episode_type": "mixed",
+          "sentence": "478 (p.3-end), 479 (p.1-6)",
+          "start": 478,
+          "end": 479
+        }
+      ],
+      "partners": [
+        {
+          "episode": 136,
+          "episode_type": "mixed",
+          "sentence": "477 (p.5-end), 478 (p.1-3)",
+          "start": 477,
+          "end": 477,
+          "common": [
+            477
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 136,
+      "episode_title": "Bye-bye, Everyone! Goku Returns to the Next World",
+      "episode_type": "mixed",
+      "sentence": "477 (p.5-end), 478 (p.1-3)",
+      "wait": "worded_entry",
+      "why": "477 (p.5-end)",
+      "writer": "manual",
+      "start": 477,
+      "end": 477,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "478 (p.1-3)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 478 is ep 137's; END stays 477. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 134,
+          "episode_type": "mixed",
+          "sentence": "474 (p.10-end), 475",
+          "start": 475,
+          "end": 475
+        },
+        {
+          "episode": 135,
+          "episode_type": "mixed",
+          "sentence": "476, 477 (p.1-5)",
+          "start": 476,
+          "end": 476
+        }
+      ],
+      "after": [
+        {
+          "episode": 137,
+          "episode_type": "mixed",
+          "sentence": "478 (p.3-end), 479 (p.1-6)",
+          "start": 478,
+          "end": 479
+        },
+        {
+          "episode": 138,
+          "episode_type": "mixed",
+          "sentence": "479 (p.6-end), 480 (p.1-12)",
+          "start": 480,
+          "end": 480
+        }
+      ],
+      "partners": [
+        {
+          "episode": 135,
+          "episode_type": "mixed",
+          "sentence": "476, 477 (p.1-5)",
+          "start": 476,
+          "end": 476,
+          "common": [
+            477
+          ]
+        },
+        {
+          "episode": 137,
+          "episode_type": "mixed",
+          "sentence": "478 (p.3-end), 479 (p.1-6)",
+          "start": 478,
+          "end": 479,
+          "common": [
+            478
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 137,
+      "episode_title": "Gohan Located! Intensive Training in the World of the Kais!",
+      "episode_type": "mixed",
+      "sentence": "478 (p.3-end), 479 (p.1-6)",
+      "wait": "worded_entry",
+      "why": "478 (p.3-end)",
+      "writer": "manual",
+      "start": 478,
+      "end": 479,
+      "notes": [],
+      "before": [
+        {
+          "episode": 135,
+          "episode_type": "mixed",
+          "sentence": "476, 477 (p.1-5)",
+          "start": 476,
+          "end": 476
+        },
+        {
+          "episode": 136,
+          "episode_type": "mixed",
+          "sentence": "477 (p.5-end), 478 (p.1-3)",
+          "start": 477,
+          "end": 477
+        }
+      ],
+      "after": [
+        {
+          "episode": 138,
+          "episode_type": "mixed",
+          "sentence": "479 (p.6-end), 480 (p.1-12)",
+          "start": 480,
+          "end": 480
+        },
+        {
+          "episode": 139,
+          "episode_type": "canon",
+          "sentence": "480 (p.12-end), 481",
+          "start": 481,
+          "end": 481
+        }
+      ],
+      "partners": [
+        {
+          "episode": 136,
+          "episode_type": "mixed",
+          "sentence": "477 (p.5-end), 478 (p.1-3)",
+          "start": 477,
+          "end": 477,
+          "common": [
+            478
+          ]
+        },
+        {
+          "episode": 138,
+          "episode_type": "mixed",
+          "sentence": "479 (p.6-end), 480 (p.1-12)",
+          "start": 480,
+          "end": 480,
+          "common": [
+            479
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 138,
+      "episode_title": "Birth of a Merged Superwarrior His Name is Gotenks!",
+      "episode_type": "mixed",
+      "sentence": "479 (p.6-end), 480 (p.1-12)",
+      "wait": "worded_entry",
+      "why": "479 (p.6-end)",
+      "writer": "manual",
+      "start": 480,
+      "end": 480,
+      "notes": [],
+      "before": [
+        {
+          "episode": 136,
+          "episode_type": "mixed",
+          "sentence": "477 (p.5-end), 478 (p.1-3)",
+          "start": 477,
+          "end": 477
+        },
+        {
+          "episode": 137,
+          "episode_type": "mixed",
+          "sentence": "478 (p.3-end), 479 (p.1-6)",
+          "start": 478,
+          "end": 479
+        }
+      ],
+      "after": [
+        {
+          "episode": 139,
+          "episode_type": "canon",
+          "sentence": "480 (p.12-end), 481",
+          "start": 481,
+          "end": 481
+        },
+        {
+          "episode": 140,
+          "episode_type": "mixed",
+          "sentence": "482-483",
+          "start": 482,
+          "end": 483
+        }
+      ],
+      "partners": [
+        {
+          "episode": 137,
+          "episode_type": "mixed",
+          "sentence": "478 (p.3-end), 479 (p.1-6)",
+          "start": 478,
+          "end": 479,
+          "common": [
+            479
+          ]
+        },
+        {
+          "episode": 139,
+          "episode_type": "canon",
+          "sentence": "480 (p.12-end), 481",
+          "start": 481,
+          "end": 481,
+          "common": [
+            480
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 139,
+      "episode_title": "Who Will Be the One to Defeat the Majin? The Beginning of the Strongest Man!!",
+      "episode_type": "canon",
+      "sentence": "480 (p.12-end), 481",
+      "wait": "worded_entry",
+      "why": "480 (p.12-end)",
+      "writer": "manual",
+      "start": 481,
+      "end": 481,
+      "notes": [],
+      "before": [
+        {
+          "episode": 137,
+          "episode_type": "mixed",
+          "sentence": "478 (p.3-end), 479 (p.1-6)",
+          "start": 478,
+          "end": 479
+        },
+        {
+          "episode": 138,
+          "episode_type": "mixed",
+          "sentence": "479 (p.6-end), 480 (p.1-12)",
+          "start": 480,
+          "end": 480
+        }
+      ],
+      "after": [
+        {
+          "episode": 140,
+          "episode_type": "mixed",
+          "sentence": "482-483",
+          "start": 482,
+          "end": 483
+        },
+        {
+          "episode": 141,
+          "episode_type": "mixed",
+          "sentence": "484, 485 (p.1-6)",
+          "start": 484,
+          "end": 485
+        }
+      ],
+      "partners": [
+        {
+          "episode": 138,
+          "episode_type": "mixed",
+          "sentence": "479 (p.6-end), 480 (p.1-12)",
+          "start": 480,
+          "end": 480,
+          "common": [
+            480
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 141,
+      "episode_title": "What Anger Gives Rise To Another Majin!",
+      "episode_type": "mixed",
+      "sentence": "484, 485 (p.1-6)",
+      "wait": "worded_entry",
+      "why": "485 (p.1-6)",
+      "writer": "manual",
+      "start": 484,
+      "end": 485,
+      "notes": [],
+      "before": [
+        {
+          "episode": 139,
+          "episode_type": "canon",
+          "sentence": "480 (p.12-end), 481",
+          "start": 481,
+          "end": 481
+        },
+        {
+          "episode": 140,
+          "episode_type": "mixed",
+          "sentence": "482-483",
+          "start": 482,
+          "end": 483
+        }
+      ],
+      "after": [
+        {
+          "episode": 142,
+          "episode_type": "mixed",
+          "sentence": "485 (p.6-end), 486, 487 (p.1-5)",
+          "start": 486,
+          "end": 487
+        },
+        {
+          "episode": 143,
+          "episode_type": "mixed",
+          "sentence": "487 (p.6-end), 488",
+          "start": 488,
+          "end": 488
+        }
+      ],
+      "partners": [
+        {
+          "episode": 142,
+          "episode_type": "mixed",
+          "sentence": "485 (p.6-end), 486, 487 (p.1-5)",
+          "start": 486,
+          "end": 487,
+          "common": [
+            485
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 142,
+      "episode_title": "Buu Gobbles Up Buu! Onslaught of a New Majin!",
+      "episode_type": "mixed",
+      "sentence": "485 (p.6-end), 486, 487 (p.1-5)",
+      "wait": "worded_entry",
+      "why": "485 (p.6-end)",
+      "writer": "manual",
+      "start": 486,
+      "end": 487,
+      "notes": [],
+      "before": [
+        {
+          "episode": 140,
+          "episode_type": "mixed",
+          "sentence": "482-483",
+          "start": 482,
+          "end": 483
+        },
+        {
+          "episode": 141,
+          "episode_type": "mixed",
+          "sentence": "484, 485 (p.1-6)",
+          "start": 484,
+          "end": 485
+        }
+      ],
+      "after": [
+        {
+          "episode": 143,
+          "episode_type": "mixed",
+          "sentence": "487 (p.6-end), 488",
+          "start": 488,
+          "end": 488
+        },
+        {
+          "episode": 144,
+          "episode_type": "mixed",
+          "sentence": "489, 490 (p.1-8)",
+          "start": 489,
+          "end": 490
+        }
+      ],
+      "partners": [
+        {
+          "episode": 141,
+          "episode_type": "mixed",
+          "sentence": "484, 485 (p.1-6)",
+          "start": 484,
+          "end": 485,
+          "common": [
+            485
+          ]
+        },
+        {
+          "episode": 143,
+          "episode_type": "mixed",
+          "sentence": "487 (p.6-end), 488",
+          "start": 488,
+          "end": 488,
+          "common": [
+            487
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 143,
+      "episode_title": "Headlong Rush Into Catastrophe! A One-Hour Time Limit!",
+      "episode_type": "mixed",
+      "sentence": "487 (p.6-end), 488",
+      "wait": "worded_entry",
+      "why": "487 (p.6-end)",
+      "writer": "manual",
+      "start": 488,
+      "end": 488,
+      "notes": [],
+      "before": [
+        {
+          "episode": 141,
+          "episode_type": "mixed",
+          "sentence": "484, 485 (p.1-6)",
+          "start": 484,
+          "end": 485
+        },
+        {
+          "episode": 142,
+          "episode_type": "mixed",
+          "sentence": "485 (p.6-end), 486, 487 (p.1-5)",
+          "start": 486,
+          "end": 487
+        }
+      ],
+      "after": [
+        {
+          "episode": 144,
+          "episode_type": "mixed",
+          "sentence": "489, 490 (p.1-8)",
+          "start": 489,
+          "end": 490
+        },
+        {
+          "episode": 145,
+          "episode_type": "mixed",
+          "sentence": "490 (p.8-end), 491, 492 (p.1-10)",
+          "start": 491,
+          "end": 492
+        }
+      ],
+      "partners": [
+        {
+          "episode": 142,
+          "episode_type": "mixed",
+          "sentence": "485 (p.6-end), 486, 487 (p.1-5)",
+          "start": 486,
+          "end": 487,
+          "common": [
+            487
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 144,
+      "episode_title": "Training Complete! You're Finished Now, Majin Buu!",
+      "episode_type": "mixed",
+      "sentence": "489, 490 (p.1-8)",
+      "wait": "worded_entry",
+      "why": "490 (p.1-8)",
+      "writer": "manual",
+      "start": 489,
+      "end": 490,
+      "notes": [],
+      "before": [
+        {
+          "episode": 142,
+          "episode_type": "mixed",
+          "sentence": "485 (p.6-end), 486, 487 (p.1-5)",
+          "start": 486,
+          "end": 487
+        },
+        {
+          "episode": 143,
+          "episode_type": "mixed",
+          "sentence": "487 (p.6-end), 488",
+          "start": 488,
+          "end": 488
+        }
+      ],
+      "after": [
+        {
+          "episode": 145,
+          "episode_type": "mixed",
+          "sentence": "490 (p.8-end), 491, 492 (p.1-10)",
+          "start": 491,
+          "end": 492
+        },
+        {
+          "episode": 146,
+          "episode_type": "mixed",
+          "sentence": "492 (p.11-end), 493",
+          "start": 493,
+          "end": 493
+        }
+      ],
+      "partners": [
+        {
+          "episode": 145,
+          "episode_type": "mixed",
+          "sentence": "490 (p.8-end), 491, 492 (p.1-10)",
+          "start": 491,
+          "end": 492,
+          "common": [
+            490
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 145,
+      "episode_title": "Eliminating Buu with Ghosts: A Knockout Kamikaze Attack!",
+      "episode_type": "mixed",
+      "sentence": "490 (p.8-end), 491, 492 (p.1-10)",
+      "wait": "worded_entry",
+      "why": "490 (p.8-end)",
+      "writer": "manual",
+      "start": 491,
+      "end": 492,
+      "notes": [],
+      "before": [
+        {
+          "episode": 143,
+          "episode_type": "mixed",
+          "sentence": "487 (p.6-end), 488",
+          "start": 488,
+          "end": 488
+        },
+        {
+          "episode": 144,
+          "episode_type": "mixed",
+          "sentence": "489, 490 (p.1-8)",
+          "start": 489,
+          "end": 490
+        }
+      ],
+      "after": [
+        {
+          "episode": 146,
+          "episode_type": "mixed",
+          "sentence": "492 (p.11-end), 493",
+          "start": 493,
+          "end": 493
+        },
+        {
+          "episode": 147,
+          "episode_type": "mixed",
+          "sentence": "494-495",
+          "start": 494,
+          "end": 495
+        }
+      ],
+      "partners": [
+        {
+          "episode": 144,
+          "episode_type": "mixed",
+          "sentence": "489, 490 (p.1-8)",
+          "start": 489,
+          "end": 490,
+          "common": [
+            490
+          ]
+        },
+        {
+          "episode": 146,
+          "episode_type": "mixed",
+          "sentence": "492 (p.11-end), 493",
+          "start": 493,
+          "end": 493,
+          "common": [
+            492
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 146,
+      "episode_title": "Gotenks' Ace in the Hole! Transformation! Super Gotenks 3!",
+      "episode_type": "mixed",
+      "sentence": "492 (p.11-end), 493",
+      "wait": "worded_entry",
+      "why": "492 (p.11-end)",
+      "writer": "manual",
+      "start": 493,
+      "end": 493,
+      "notes": [],
+      "before": [
+        {
+          "episode": 144,
+          "episode_type": "mixed",
+          "sentence": "489, 490 (p.1-8)",
+          "start": 489,
+          "end": 490
+        },
+        {
+          "episode": 145,
+          "episode_type": "mixed",
+          "sentence": "490 (p.8-end), 491, 492 (p.1-10)",
+          "start": 491,
+          "end": 492
+        }
+      ],
+      "after": [
+        {
+          "episode": 147,
+          "episode_type": "mixed",
+          "sentence": "494-495",
+          "start": 494,
+          "end": 495
+        },
+        {
+          "episode": 148,
+          "episode_type": "mixed",
+          "sentence": "496, 497 (p.1-6)",
+          "start": 496,
+          "end": 497
+        }
+      ],
+      "partners": [
+        {
+          "episode": 145,
+          "episode_type": "mixed",
+          "sentence": "490 (p.8-end), 491, 492 (p.1-10)",
+          "start": 491,
+          "end": 492,
+          "common": [
+            492
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 148,
+      "episode_title": "Thanks for Waiting, Everyone! A Reborn Gohan Heads for Earth!",
+      "episode_type": "mixed",
+      "sentence": "496, 497 (p.1-6)",
+      "wait": "worded_entry",
+      "why": "497 (p.1-6)",
+      "writer": "manual",
+      "start": 496,
+      "end": 497,
+      "notes": [],
+      "before": [
+        {
+          "episode": 146,
+          "episode_type": "mixed",
+          "sentence": "492 (p.11-end), 493",
+          "start": 493,
+          "end": 493
+        },
+        {
+          "episode": 147,
+          "episode_type": "mixed",
+          "sentence": "494-495",
+          "start": 494,
+          "end": 495
+        }
+      ],
+      "after": [
+        {
+          "episode": 149,
+          "episode_type": "mixed",
+          "sentence": "497 (p.6-end), 498",
+          "start": 498,
+          "end": 498
+        },
+        {
+          "episode": 150,
+          "episode_type": "mixed",
+          "sentence": "499, 500 (p.1-7)",
+          "start": 499,
+          "end": 500
+        }
+      ],
+      "partners": [
+        {
+          "episode": 149,
+          "episode_type": "mixed",
+          "sentence": "497 (p.6-end), 498",
+          "start": 498,
+          "end": 498,
+          "common": [
+            497
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 149,
+      "episode_title": "Buu Overwhelmed! Ultimate Gohan's Super Power!",
+      "episode_type": "mixed",
+      "sentence": "497 (p.6-end), 498",
+      "wait": "worded_entry",
+      "why": "497 (p.6-end)",
+      "writer": "manual",
+      "start": 498,
+      "end": 498,
+      "notes": [],
+      "before": [
+        {
+          "episode": 147,
+          "episode_type": "mixed",
+          "sentence": "494-495",
+          "start": 494,
+          "end": 495
+        },
+        {
+          "episode": 148,
+          "episode_type": "mixed",
+          "sentence": "496, 497 (p.1-6)",
+          "start": 496,
+          "end": 497
+        }
+      ],
+      "after": [
+        {
+          "episode": 150,
+          "episode_type": "mixed",
+          "sentence": "499, 500 (p.1-7)",
+          "start": 499,
+          "end": 500
+        },
+        {
+          "episode": 151,
+          "episode_type": "mixed",
+          "sentence": "500 (p.7-end), 501, 502 (p.1-5)",
+          "start": 501,
+          "end": 502
+        }
+      ],
+      "partners": [
+        {
+          "episode": 148,
+          "episode_type": "mixed",
+          "sentence": "496, 497 (p.1-6)",
+          "start": 496,
+          "end": 497,
+          "common": [
+            497
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 150,
+      "episode_title": "Buu's Sinister Scheme: Gotenks is Absorbed",
+      "episode_type": "mixed",
+      "sentence": "499, 500 (p.1-7)",
+      "wait": "worded_entry",
+      "why": "500 (p.1-7)",
+      "writer": "manual",
+      "start": 499,
+      "end": 500,
+      "notes": [],
+      "before": [
+        {
+          "episode": 148,
+          "episode_type": "mixed",
+          "sentence": "496, 497 (p.1-6)",
+          "start": 496,
+          "end": 497
+        },
+        {
+          "episode": 149,
+          "episode_type": "mixed",
+          "sentence": "497 (p.6-end), 498",
+          "start": 498,
+          "end": 498
+        }
+      ],
+      "after": [
+        {
+          "episode": 151,
+          "episode_type": "mixed",
+          "sentence": "500 (p.7-end), 501, 502 (p.1-5)",
+          "start": 501,
+          "end": 502
+        },
+        {
+          "episode": 152,
+          "episode_type": "mixed",
+          "sentence": "502 (p.5-end), 503",
+          "start": 503,
+          "end": 503
+        }
+      ],
+      "partners": [
+        {
+          "episode": 151,
+          "episode_type": "mixed",
+          "sentence": "500 (p.7-end), 501, 502 (p.1-5)",
+          "start": 501,
+          "end": 502,
+          "common": [
+            500
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 151,
+      "episode_title": "The Elder Kai's Brainstorm! Return to Life, Goku!",
+      "episode_type": "mixed",
+      "sentence": "500 (p.7-end), 501, 502 (p.1-5)",
+      "wait": "worded_entry",
+      "why": "500 (p.7-end)",
+      "writer": "manual",
+      "start": 501,
+      "end": 502,
+      "notes": [],
+      "before": [
+        {
+          "episode": 149,
+          "episode_type": "mixed",
+          "sentence": "497 (p.6-end), 498",
+          "start": 498,
+          "end": 498
+        },
+        {
+          "episode": 150,
+          "episode_type": "mixed",
+          "sentence": "499, 500 (p.1-7)",
+          "start": 499,
+          "end": 500
+        }
+      ],
+      "after": [
+        {
+          "episode": 152,
+          "episode_type": "mixed",
+          "sentence": "502 (p.5-end), 503",
+          "start": 503,
+          "end": 503
+        },
+        {
+          "episode": 153,
+          "episode_type": "mixed",
+          "sentence": "504 (p.1-11)",
+          "start": 504,
+          "end": 504
+        }
+      ],
+      "partners": [
+        {
+          "episode": 150,
+          "episode_type": "mixed",
+          "sentence": "499, 500 (p.1-7)",
+          "start": 499,
+          "end": 500,
+          "common": [
+            500
+          ]
+        },
+        {
+          "episode": 152,
+          "episode_type": "mixed",
+          "sentence": "502 (p.5-end), 503",
+          "start": 503,
+          "end": 503,
+          "common": [
+            502
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 152,
+      "episode_title": "Miracles Happen Once... Will Goku and He Make the Ultimate Combination?",
+      "episode_type": "mixed",
+      "sentence": "502 (p.5-end), 503",
+      "wait": "worded_entry",
+      "why": "502 (p.5-end)",
+      "writer": "manual",
+      "start": 503,
+      "end": 503,
+      "notes": [],
+      "before": [
+        {
+          "episode": 150,
+          "episode_type": "mixed",
+          "sentence": "499, 500 (p.1-7)",
+          "start": 499,
+          "end": 500
+        },
+        {
+          "episode": 151,
+          "episode_type": "mixed",
+          "sentence": "500 (p.7-end), 501, 502 (p.1-5)",
+          "start": 501,
+          "end": 502
+        }
+      ],
+      "after": [
+        {
+          "episode": 153,
+          "episode_type": "mixed",
+          "sentence": "504 (p.1-11)",
+          "start": 504,
+          "end": 504
+        },
+        {
+          "episode": 154,
+          "episode_type": "mixed",
+          "sentence": "504 (p.12-end), 505",
+          "start": 505,
+          "end": 505
+        }
+      ],
+      "partners": [
+        {
+          "episode": 151,
+          "episode_type": "mixed",
+          "sentence": "500 (p.7-end), 501, 502 (p.1-5)",
+          "start": 501,
+          "end": 502,
+          "common": [
+            502
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 153,
+      "episode_title": "Invincible! The Ultimate Warrior Vegito!",
+      "episode_type": "mixed",
+      "sentence": "504 (p.1-11)",
+      "wait": "worded_entry",
+      "why": "504 (p.1-11)",
+      "writer": "manual",
+      "start": 504,
+      "end": 504,
+      "notes": [],
+      "before": [
+        {
+          "episode": 151,
+          "episode_type": "mixed",
+          "sentence": "500 (p.7-end), 501, 502 (p.1-5)",
+          "start": 501,
+          "end": 502
+        },
+        {
+          "episode": 152,
+          "episode_type": "mixed",
+          "sentence": "502 (p.5-end), 503",
+          "start": 503,
+          "end": 503
+        }
+      ],
+      "after": [
+        {
+          "episode": 154,
+          "episode_type": "mixed",
+          "sentence": "504 (p.12-end), 505",
+          "start": 505,
+          "end": 505
+        },
+        {
+          "episode": 155,
+          "episode_type": "mixed",
+          "sentence": "506, 507 (p.1-6)",
+          "start": 506,
+          "end": 507
+        }
+      ],
+      "partners": [
+        {
+          "episode": 154,
+          "episode_type": "mixed",
+          "sentence": "504 (p.12-end), 505",
+          "start": 505,
+          "end": 505,
+          "common": [
+            504
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 154,
+      "episode_title": "Buu's Ace in the Hole! The Warriors Are Absorbed!",
+      "episode_type": "mixed",
+      "sentence": "504 (p.12-end), 505",
+      "wait": "worded_entry",
+      "why": "504 (p.12-end)",
+      "writer": "manual",
+      "start": 505,
+      "end": 505,
+      "notes": [],
+      "before": [
+        {
+          "episode": 152,
+          "episode_type": "mixed",
+          "sentence": "502 (p.5-end), 503",
+          "start": 503,
+          "end": 503
+        },
+        {
+          "episode": 153,
+          "episode_type": "mixed",
+          "sentence": "504 (p.1-11)",
+          "start": 504,
+          "end": 504
+        }
+      ],
+      "after": [
+        {
+          "episode": 155,
+          "episode_type": "mixed",
+          "sentence": "506, 507 (p.1-6)",
+          "start": 506,
+          "end": 507
+        },
+        {
+          "episode": 156,
+          "episode_type": "mixed",
+          "sentence": "507 (p.6-end), 508 (p.1-3,5)",
+          "start": 507,
+          "end": 507
+        }
+      ],
+      "partners": [
+        {
+          "episode": 153,
+          "episode_type": "mixed",
+          "sentence": "504 (p.1-11)",
+          "start": 504,
+          "end": 504,
+          "common": [
+            504
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 155,
+      "episode_title": "Rescue Gohan and the Others! Goku and Vegeta's Infiltration Mission!",
+      "episode_type": "mixed",
+      "sentence": "506, 507 (p.1-6)",
+      "wait": "worded_entry",
+      "why": "507 (p.1-6)",
+      "writer": "manual",
+      "start": 506,
+      "end": 507,
+      "notes": [],
+      "before": [
+        {
+          "episode": 153,
+          "episode_type": "mixed",
+          "sentence": "504 (p.1-11)",
+          "start": 504,
+          "end": 504
+        },
+        {
+          "episode": 154,
+          "episode_type": "mixed",
+          "sentence": "504 (p.12-end), 505",
+          "start": 505,
+          "end": 505
+        }
+      ],
+      "after": [
+        {
+          "episode": 156,
+          "episode_type": "mixed",
+          "sentence": "507 (p.6-end), 508 (p.1-3,5)",
+          "start": 507,
+          "end": 507
+        },
+        {
+          "episode": 157,
+          "episode_type": "mixed",
+          "sentence": "508 (p.4,6-end), 509 (p.1-6)",
+          "start": 508,
+          "end": 509
+        }
+      ],
+      "partners": [
+        {
+          "episode": 156,
+          "episode_type": "mixed",
+          "sentence": "507 (p.6-end), 508 (p.1-3,5)",
+          "start": 507,
+          "end": 507,
+          "common": [
+            507
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 156,
+      "episode_title": "Emergency Escape from the Body! Buu's Retrogression Into Evil!",
+      "episode_type": "mixed",
+      "sentence": "507 (p.6-end), 508 (p.1-3,5)",
+      "wait": "worded_entry",
+      "why": "507 (p.6-end)",
+      "writer": "manual",
+      "start": 507,
+      "end": 507,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "508 (p.1-3,5)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 508 is ep 157's; END stays 507. [A47 migrated 2026-09-02]"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "508",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 508 split out of order: ep 156 = p.1-3, 5; ep 157 = p.4, 6-end"
+        }
+      ],
+      "before": [
+        {
+          "episode": 154,
+          "episode_type": "mixed",
+          "sentence": "504 (p.12-end), 505",
+          "start": 505,
+          "end": 505
+        },
+        {
+          "episode": 155,
+          "episode_type": "mixed",
+          "sentence": "506, 507 (p.1-6)",
+          "start": 506,
+          "end": 507
+        }
+      ],
+      "after": [
+        {
+          "episode": 157,
+          "episode_type": "mixed",
+          "sentence": "508 (p.4,6-end), 509 (p.1-6)",
+          "start": 508,
+          "end": 509
+        },
+        {
+          "episode": 158,
+          "episode_type": "mixed",
+          "sentence": "509 (p.6-end)",
+          "start": 509,
+          "end": 509
+        }
+      ],
+      "partners": [
+        {
+          "episode": 155,
+          "episode_type": "mixed",
+          "sentence": "506, 507 (p.1-6)",
+          "start": 506,
+          "end": 507,
+          "common": [
+            507
+          ]
+        },
+        {
+          "episode": 157,
+          "episode_type": "mixed",
+          "sentence": "508 (p.4,6-end), 509 (p.1-6)",
+          "start": 508,
+          "end": 509,
+          "common": [
+            508
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 157,
+      "episode_title": "Earth Destroyed! The Initial Buu's Nefarious Strike",
+      "episode_type": "mixed",
+      "sentence": "508 (p.4,6-end), 509 (p.1-6)",
+      "wait": "worded_entry",
+      "why": "508 (p.4,6-end)",
+      "writer": "manual",
+      "start": 508,
+      "end": 509,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "508",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 508 split out of order: ep 156 = p.1-3, 5; ep 157 = p.4, 6-end"
+        }
+      ],
+      "before": [
+        {
+          "episode": 155,
+          "episode_type": "mixed",
+          "sentence": "506, 507 (p.1-6)",
+          "start": 506,
+          "end": 507
+        },
+        {
+          "episode": 156,
+          "episode_type": "mixed",
+          "sentence": "507 (p.6-end), 508 (p.1-3,5)",
+          "start": 507,
+          "end": 507
+        }
+      ],
+      "after": [
+        {
+          "episode": 158,
+          "episode_type": "mixed",
+          "sentence": "509 (p.6-end)",
+          "start": 509,
+          "end": 509
+        },
+        {
+          "episode": 159,
+          "episode_type": "mixed",
+          "sentence": "510 (p.1-4 alt), 510 (p.8-9,4-7,10-11)",
+          "start": 510,
+          "end": 510
+        }
+      ],
+      "partners": [
+        {
+          "episode": 156,
+          "episode_type": "mixed",
+          "sentence": "507 (p.6-end), 508 (p.1-3,5)",
+          "start": 507,
+          "end": 507,
+          "common": [
+            508
+          ]
+        },
+        {
+          "episode": 158,
+          "episode_type": "mixed",
+          "sentence": "509 (p.6-end)",
+          "start": 509,
+          "end": 509,
+          "common": [
+            509
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 158,
+      "episode_title": "A Final Showdown at the Summit! Face-Off in the World of the Kais!",
+      "episode_type": "mixed",
+      "sentence": "509 (p.6-end)",
+      "wait": "worded_entry",
+      "why": "509 (p.6-end)",
+      "writer": "manual",
+      "start": 509,
+      "end": 509,
+      "notes": [],
+      "before": [
+        {
+          "episode": 156,
+          "episode_type": "mixed",
+          "sentence": "507 (p.6-end), 508 (p.1-3,5)",
+          "start": 507,
+          "end": 507
+        },
+        {
+          "episode": 157,
+          "episode_type": "mixed",
+          "sentence": "508 (p.4,6-end), 509 (p.1-6)",
+          "start": 508,
+          "end": 509
+        }
+      ],
+      "after": [
+        {
+          "episode": 159,
+          "episode_type": "mixed",
+          "sentence": "510 (p.1-4 alt), 510 (p.8-9,4-7,10-11)",
+          "start": 510,
+          "end": 510
+        },
+        {
+          "episode": 160,
+          "episode_type": "mixed",
+          "sentence": "510 (p.11-end), 511 (p.1-11)",
+          "start": 511,
+          "end": 511
+        }
+      ],
+      "partners": [
+        {
+          "episode": 157,
+          "episode_type": "mixed",
+          "sentence": "508 (p.4,6-end), 509 (p.1-6)",
+          "start": 508,
+          "end": 509,
+          "common": [
+            509
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 159,
+      "episode_title": "Hang In There, Kakarot! You Are No. 1!",
+      "episode_type": "mixed",
+      "sentence": "510 (p.1-4 alt), 510 (p.8-9,4-7,10-11)",
+      "wait": "worded_entry",
+      "why": "510 (p.1-4 alt)",
+      "writer": "manual",
+      "start": 510,
+      "end": 510,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "510",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 510 p.1-4 adapted in altered form, then p.8-9, 4-7, 10-11 reordered; ep 160 resumes at 510 p.11"
+        }
+      ],
+      "before": [
+        {
+          "episode": 157,
+          "episode_type": "mixed",
+          "sentence": "508 (p.4,6-end), 509 (p.1-6)",
+          "start": 508,
+          "end": 509
+        },
+        {
+          "episode": 158,
+          "episode_type": "mixed",
+          "sentence": "509 (p.6-end)",
+          "start": 509,
+          "end": 509
+        }
+      ],
+      "after": [
+        {
+          "episode": 160,
+          "episode_type": "mixed",
+          "sentence": "510 (p.11-end), 511 (p.1-11)",
+          "start": 511,
+          "end": 511
+        },
+        {
+          "episode": 161,
+          "episode_type": "canon",
+          "sentence": "511 (p.12-end), 512, 513 (p.1-12)",
+          "start": 512,
+          "end": 513
+        }
+      ],
+      "partners": [
+        {
+          "episode": 160,
+          "episode_type": "mixed",
+          "sentence": "510 (p.11-end), 511 (p.1-11)",
+          "start": 511,
+          "end": 511,
+          "common": [
+            510
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 160,
+      "episode_title": "A One-Minute Match-Up! Vegeta's Life-Threatening Stall for Time!",
+      "episode_type": "mixed",
+      "sentence": "510 (p.11-end), 511 (p.1-11)",
+      "wait": "worded_entry",
+      "why": "510 (p.11-end)",
+      "writer": "manual",
+      "start": 511,
+      "end": 511,
+      "notes": [],
+      "before": [
+        {
+          "episode": 158,
+          "episode_type": "mixed",
+          "sentence": "509 (p.6-end)",
+          "start": 509,
+          "end": 509
+        },
+        {
+          "episode": 159,
+          "episode_type": "mixed",
+          "sentence": "510 (p.1-4 alt), 510 (p.8-9,4-7,10-11)",
+          "start": 510,
+          "end": 510
+        }
+      ],
+      "after": [
+        {
+          "episode": 161,
+          "episode_type": "canon",
+          "sentence": "511 (p.12-end), 512, 513 (p.1-12)",
+          "start": 512,
+          "end": 513
+        },
+        {
+          "episode": 162,
+          "episode_type": "mixed",
+          "sentence": "513 (p.13), 514, 515 (p.1)",
+          "start": 514,
+          "end": 514
+        }
+      ],
+      "partners": [
+        {
+          "episode": 159,
+          "episode_type": "mixed",
+          "sentence": "510 (p.1-4 alt), 510 (p.8-9,4-7,10-11)",
+          "start": 510,
+          "end": 510,
+          "common": [
+            510
+          ]
+        },
+        {
+          "episode": 161,
+          "episode_type": "canon",
+          "sentence": "511 (p.12-end), 512, 513 (p.1-12)",
+          "start": 512,
+          "end": 513,
+          "common": [
+            511
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 161,
+      "episode_title": "An Inspired Strategy - Make Two Wishes Come True!",
+      "episode_type": "canon",
+      "sentence": "511 (p.12-end), 512, 513 (p.1-12)",
+      "wait": "worded_entry",
+      "why": "511 (p.12-end)",
+      "writer": "manual",
+      "start": 512,
+      "end": 513,
+      "notes": [],
+      "before": [
+        {
+          "episode": 159,
+          "episode_type": "mixed",
+          "sentence": "510 (p.1-4 alt), 510 (p.8-9,4-7,10-11)",
+          "start": 510,
+          "end": 510
+        },
+        {
+          "episode": 160,
+          "episode_type": "mixed",
+          "sentence": "510 (p.11-end), 511 (p.1-11)",
+          "start": 511,
+          "end": 511
+        }
+      ],
+      "after": [
+        {
+          "episode": 162,
+          "episode_type": "mixed",
+          "sentence": "513 (p.13), 514, 515 (p.1)",
+          "start": 514,
+          "end": 514
+        },
+        {
+          "episode": 163,
+          "episode_type": "mixed",
+          "sentence": "515 (p.2-end), 516 (p.1-7)",
+          "start": 515,
+          "end": 516
+        }
+      ],
+      "partners": [
+        {
+          "episode": 160,
+          "episode_type": "mixed",
+          "sentence": "510 (p.11-end), 511 (p.1-11)",
+          "start": 511,
+          "end": 511,
+          "common": [
+            511
+          ]
+        },
+        {
+          "episode": 162,
+          "episode_type": "mixed",
+          "sentence": "513 (p.13), 514, 515 (p.1)",
+          "start": 514,
+          "end": 514,
+          "common": [
+            513
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 162,
+      "episode_title": "Share Your Spirit Energy with Me! I'm Making a Huge Spirit Bomb!",
+      "episode_type": "mixed",
+      "sentence": "513 (p.13), 514, 515 (p.1)",
+      "wait": "worded_entry",
+      "why": "513 (p.13)",
+      "writer": "manual",
+      "start": 514,
+      "end": 514,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "515 (p.1)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 515 is ep 163's; END stays 514. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 160,
+          "episode_type": "mixed",
+          "sentence": "510 (p.11-end), 511 (p.1-11)",
+          "start": 511,
+          "end": 511
+        },
+        {
+          "episode": 161,
+          "episode_type": "canon",
+          "sentence": "511 (p.12-end), 512, 513 (p.1-12)",
+          "start": 512,
+          "end": 513
+        }
+      ],
+      "after": [
+        {
+          "episode": 163,
+          "episode_type": "mixed",
+          "sentence": "515 (p.2-end), 516 (p.1-7)",
+          "start": 515,
+          "end": 516
+        },
+        {
+          "episode": 164,
+          "episode_type": "mixed",
+          "sentence": "516 (p.7-end), 517 (p.1-10)",
+          "start": 517,
+          "end": 517
+        }
+      ],
+      "partners": [
+        {
+          "episode": 161,
+          "episode_type": "canon",
+          "sentence": "511 (p.12-end), 512, 513 (p.1-12)",
+          "start": 512,
+          "end": 513,
+          "common": [
+            513
+          ]
+        },
+        {
+          "episode": 163,
+          "episode_type": "mixed",
+          "sentence": "515 (p.2-end), 516 (p.1-7)",
+          "start": 515,
+          "end": 516,
+          "common": [
+            515
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 163,
+      "episode_title": "You Are the Savior of the World! Everybody's Spirit Bomb Completed!",
+      "episode_type": "mixed",
+      "sentence": "515 (p.2-end), 516 (p.1-7)",
+      "wait": "worded_entry",
+      "why": "515 (p.2-end)",
+      "writer": "manual",
+      "start": 515,
+      "end": 516,
+      "notes": [],
+      "before": [
+        {
+          "episode": 161,
+          "episode_type": "canon",
+          "sentence": "511 (p.12-end), 512, 513 (p.1-12)",
+          "start": 512,
+          "end": 513
+        },
+        {
+          "episode": 162,
+          "episode_type": "mixed",
+          "sentence": "513 (p.13), 514, 515 (p.1)",
+          "start": 514,
+          "end": 514
+        }
+      ],
+      "after": [
+        {
+          "episode": 164,
+          "episode_type": "mixed",
+          "sentence": "516 (p.7-end), 517 (p.1-10)",
+          "start": 517,
+          "end": 517
+        },
+        {
+          "episode": 166,
+          "episode_type": "mixed",
+          "sentence": "517 (p.11-end), 518, 519 (p.1-3)",
+          "start": 518,
+          "end": 518
+        }
+      ],
+      "partners": [
+        {
+          "episode": 162,
+          "episode_type": "mixed",
+          "sentence": "513 (p.13), 514, 515 (p.1)",
+          "start": 514,
+          "end": 514,
+          "common": [
+            515
+          ]
+        },
+        {
+          "episode": 164,
+          "episode_type": "mixed",
+          "sentence": "516 (p.7-end), 517 (p.1-10)",
+          "start": 517,
+          "end": 517,
+          "common": [
+            516
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 164,
+      "episode_title": "You Really Are the Greatest, Goku!! The Demise of Majin Buu",
+      "episode_type": "mixed",
+      "sentence": "516 (p.7-end), 517 (p.1-10)",
+      "wait": "worded_entry",
+      "why": "516 (p.7-end)",
+      "writer": "manual",
+      "start": 517,
+      "end": 517,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "517",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 164 ends at 517 p.10; the international-only ep 165 is the DBZ 287B-288 filler (party at Satan's); ep 166 resumes at 517 p.11"
+        }
+      ],
+      "before": [
+        {
+          "episode": 162,
+          "episode_type": "mixed",
+          "sentence": "513 (p.13), 514, 515 (p.1)",
+          "start": 514,
+          "end": 514
+        },
+        {
+          "episode": 163,
+          "episode_type": "mixed",
+          "sentence": "515 (p.2-end), 516 (p.1-7)",
+          "start": 515,
+          "end": 516
+        }
+      ],
+      "after": [
+        {
+          "episode": 166,
+          "episode_type": "mixed",
+          "sentence": "517 (p.11-end), 518, 519 (p.1-3)",
+          "start": 518,
+          "end": 518
+        },
+        {
+          "episode": 167,
+          "episode_type": "mixed",
+          "sentence": "519 (p.3-end)",
+          "start": 519,
+          "end": 519
+        }
+      ],
+      "partners": [
+        {
+          "episode": 163,
+          "episode_type": "mixed",
+          "sentence": "515 (p.2-end), 516 (p.1-7)",
+          "start": 515,
+          "end": 516,
+          "common": [
+            516
+          ]
+        },
+        {
+          "episode": 166,
+          "episode_type": "mixed",
+          "sentence": "517 (p.11-end), 518, 519 (p.1-3)",
+          "start": 518,
+          "end": 518,
+          "common": [
+            517
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 166,
+      "episode_title": "And So, Ten Years Later... A Long-Awaited World Martial Arts Tournament!",
+      "episode_type": "mixed",
+      "sentence": "517 (p.11-end), 518, 519 (p.1-3)",
+      "wait": "worded_entry",
+      "why": "517 (p.11-end)",
+      "writer": "manual",
+      "start": 518,
+      "end": 518,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "517",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 164 ends at 517 p.10; the international-only ep 165 is the DBZ 287B-288 filler (party at Satan's); ep 166 resumes at 517 p.11"
+        },
+        {
+          "kind": "partial",
+          "chapters": "519 (p.1-3)",
+          "note": "A47 (Sean 2026-09-02): the tail of ch 519 is ep 167's; END stays 518. [A47 migrated 2026-09-02]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 163,
+          "episode_type": "mixed",
+          "sentence": "515 (p.2-end), 516 (p.1-7)",
+          "start": 515,
+          "end": 516
+        },
+        {
+          "episode": 164,
+          "episode_type": "mixed",
+          "sentence": "516 (p.7-end), 517 (p.1-10)",
+          "start": 517,
+          "end": 517
+        }
+      ],
+      "after": [
+        {
+          "episode": 167,
+          "episode_type": "mixed",
+          "sentence": "519 (p.3-end)",
+          "start": 519,
+          "end": 519
+        }
+      ],
+      "partners": [
+        {
+          "episode": 167,
+          "episode_type": "mixed",
+          "sentence": "519 (p.3-end)",
+          "start": 519,
+          "end": 519,
+          "common": [
+            519
+          ]
+        },
+        {
+          "episode": 164,
+          "episode_type": "mixed",
+          "sentence": "516 (p.7-end), 517 (p.1-10)",
+          "start": 517,
+          "end": 517,
+          "common": [
+            517
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 167,
+      "episode_title": "Even Stronger! Goku's Dream is Never-Ending!",
+      "episode_type": "mixed",
+      "sentence": "519 (p.3-end)",
+      "wait": "worded_entry",
+      "why": "519 (p.3-end)",
+      "writer": "manual",
+      "start": 519,
+      "end": 519,
+      "notes": [],
+      "before": [
+        {
+          "episode": 164,
+          "episode_type": "mixed",
+          "sentence": "516 (p.7-end), 517 (p.1-10)",
+          "start": 517,
+          "end": 517
+        },
+        {
+          "episode": 166,
+          "episode_type": "mixed",
+          "sentence": "517 (p.11-end), 518, 519 (p.1-3)",
+          "start": 518,
+          "end": 518
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 166,
+          "episode_type": "mixed",
+          "sentence": "517 (p.11-end), 518, 519 (p.1-3)",
+          "start": 518,
+          "end": 518,
+          "common": [
+            519
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

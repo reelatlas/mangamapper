@@ -1,0 +1,53 @@
+{
+  "series_id": "assassination-classroom",
+  "title": "Assassination Classroom",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 19,
+      "episode_title": "Pandemonium Time",
+      "episode_type": "canon",
+      "sentence": "61 (majority), 62, 63, 64",
+      "wait": "worded_entry",
+      "why": "61 (majority)",
+      "writer": "manual",
+      "start": 61,
+      "end": 64,
+      "notes": [],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "29, 30, 31, 32",
+          "start": 29,
+          "end": 32
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "53, 54, 55",
+          "start": 53,
+          "end": 55
+        }
+      ],
+      "after": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 73
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": null,
+          "start": null,
+          "end": 87
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

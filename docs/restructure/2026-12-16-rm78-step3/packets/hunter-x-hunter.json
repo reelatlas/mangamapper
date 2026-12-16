@@ -1,0 +1,3813 @@
+{
+  "series_id": "hunter-x-hunter",
+  "title": "Hunter x Hunter",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 1,
+      "episode_title": "A Boy Setting Out for a Journey × Leaving Behind the Sound of the Wind",
+      "episode_type": "canon",
+      "sentence": "1 (p.4-22, 25-30)",
+      "wait": "worded_entry",
+      "why": "1 (p.4-22, 25-30)",
+      "writer": "manual",
+      "start": 1,
+      "end": 1,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "1-38",
+          "note": "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): 1999 stretches 38 chs across 31 eps with substantial original Exam content"
+        }
+      ],
+      "before": [],
+      "after": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "2 (p.2-23)",
+          "start": 2,
+          "end": 2
+        },
+        {
+          "episode": 4,
+          "episode_type": "mixed",
+          "sentence": "3 (p.2-19)",
+          "start": 3,
+          "end": 3
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 3,
+      "episode_title": "Pride × Stormy Water × Duel",
+      "episode_type": "canon",
+      "sentence": "2 (p.2-23)",
+      "wait": "worded_entry",
+      "why": "2 (p.2-23)",
+      "writer": "manual",
+      "start": 2,
+      "end": 2,
+      "notes": [],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1 (p.4-22, 25-30)",
+          "start": 1,
+          "end": 1
+        }
+      ],
+      "after": [
+        {
+          "episode": 4,
+          "episode_type": "mixed",
+          "sentence": "3 (p.2-19)",
+          "start": 3,
+          "end": 3
+        },
+        {
+          "episode": 5,
+          "episode_type": "mixed",
+          "sentence": "4 (p.1-21)",
+          "start": 4,
+          "end": 4
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 4,
+      "episode_title": "Decision × Shortcut × Detour",
+      "episode_type": "mixed",
+      "sentence": "3 (p.2-19)",
+      "wait": "worded_entry",
+      "why": "3 (p.2-19)",
+      "writer": "manual",
+      "start": 3,
+      "end": 3,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "3",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Matthew (named only in 1999) and Leorio's bus laps are anime-original; manga Leorio overhears that the bus is a trap"
+        }
+      ],
+      "before": [
+        {
+          "episode": 1,
+          "episode_type": "canon",
+          "sentence": "1 (p.4-22, 25-30)",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "2 (p.2-23)",
+          "start": 2,
+          "end": 2
+        }
+      ],
+      "after": [
+        {
+          "episode": 5,
+          "episode_type": "mixed",
+          "sentence": "4 (p.1-21)",
+          "start": 4,
+          "end": 4
+        },
+        {
+          "episode": 6,
+          "episode_type": "mixed",
+          "sentence": "5 (p.2-17), 6 (p.4, 7-19), 7 (p.1-2)",
+          "start": 5,
+          "end": 6
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 5,
+      "episode_title": "Lies × Truth? × Kiriko",
+      "episode_type": "mixed",
+      "sentence": "4 (p.1-21)",
+      "wait": "worded_entry",
+      "why": "4 (p.1-21)",
+      "writer": "manual",
+      "start": 4,
+      "end": 4,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "4",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Kiriko-family segment padded with an original second half (Hunterpedia lists Filler after ch 4)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "2 (p.2-23)",
+          "start": 2,
+          "end": 2
+        },
+        {
+          "episode": 4,
+          "episode_type": "mixed",
+          "sentence": "3 (p.2-19)",
+          "start": 3,
+          "end": 3
+        }
+      ],
+      "after": [
+        {
+          "episode": 6,
+          "episode_type": "mixed",
+          "sentence": "5 (p.2-17), 6 (p.4, 7-19), 7 (p.1-2)",
+          "start": 5,
+          "end": 6
+        },
+        {
+          "episode": 7,
+          "episode_type": "mixed",
+          "sentence": "7 (p.3-9, 12-19), 8 (p.2-4)",
+          "start": 7,
+          "end": 7
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 6,
+      "episode_title": "Steak × Marathon × The Exam Starts",
+      "episode_type": "mixed",
+      "sentence": "5 (p.2-17), 6 (p.4, 7-19), 7 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "5 (p.2-17)",
+      "writer": "manual",
+      "start": 5,
+      "end": 6,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "5-8",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Phase 1 padded: Tonpa's laxative gag replaced by an original hallucinogenic-sap trap on Leorio; the manga's tunnel run (chs 5-8) stretched over two episodes"
+        }
+      ],
+      "before": [
+        {
+          "episode": 4,
+          "episode_type": "mixed",
+          "sentence": "3 (p.2-19)",
+          "start": 3,
+          "end": 3
+        },
+        {
+          "episode": 5,
+          "episode_type": "mixed",
+          "sentence": "4 (p.1-21)",
+          "start": 4,
+          "end": 4
+        }
+      ],
+      "after": [
+        {
+          "episode": 7,
+          "episode_type": "mixed",
+          "sentence": "7 (p.3-9, 12-19), 8 (p.2-4)",
+          "start": 7,
+          "end": 7
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "8 (p.5-19), 9, 10 (p.1-10)",
+          "start": 8,
+          "end": 10
+        }
+      ],
+      "partners": [
+        {
+          "episode": 7,
+          "episode_type": "mixed",
+          "sentence": "7 (p.3-9, 12-19), 8 (p.2-4)",
+          "start": 7,
+          "end": 7,
+          "common": [
+            7
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 7,
+      "episode_title": "Trauma × Limit × Sweet Trap",
+      "episode_type": "mixed",
+      "sentence": "7 (p.3-9, 12-19), 8 (p.2-4)",
+      "wait": "worded_entry",
+      "why": "7 (p.3-9, 12-19)",
+      "writer": "manual",
+      "start": 7,
+      "end": 7,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "5-8",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Phase 1 padded: Tonpa's laxative gag replaced by an original hallucinogenic-sap trap on Leorio; the manga's tunnel run (chs 5-8) stretched over two episodes"
+        },
+        {
+          "kind": "graft",
+          "chapters": "7 (p.9-11)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Kurapika telling Leorio about the Phantom Troupe and the Scarlet Eyes moved from the Phase 1 tunnel run (ch 7) to filler ep 18 (island shipwrecks)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 5,
+          "episode_type": "mixed",
+          "sentence": "4 (p.1-21)",
+          "start": 4,
+          "end": 4
+        },
+        {
+          "episode": 6,
+          "episode_type": "mixed",
+          "sentence": "5 (p.2-17), 6 (p.4, 7-19), 7 (p.1-2)",
+          "start": 5,
+          "end": 6
+        }
+      ],
+      "after": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "8 (p.5-19), 9, 10 (p.1-10)",
+          "start": 8,
+          "end": 10
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "10 (p.11-19), 11",
+          "start": 10,
+          "end": 11
+        }
+      ],
+      "partners": [
+        {
+          "episode": 6,
+          "episode_type": "mixed",
+          "sentence": "5 (p.2-17), 6 (p.4, 7-19), 7 (p.1-2)",
+          "start": 5,
+          "end": 6,
+          "common": [
+            7
+          ]
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "8 (p.5-19), 9, 10 (p.1-10)",
+          "start": 8,
+          "end": 10,
+          "common": [
+            8
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 8,
+      "episode_title": "Conjurer × Smile × Beasts Beware",
+      "episode_type": "canon",
+      "sentence": "8 (p.5-19), 9, 10 (p.1-10)",
+      "wait": "worded_entry",
+      "why": "8 (p.5-19)",
+      "writer": "manual",
+      "start": 8,
+      "end": 10,
+      "notes": [],
+      "before": [
+        {
+          "episode": 6,
+          "episode_type": "mixed",
+          "sentence": "5 (p.2-17), 6 (p.4, 7-19), 7 (p.1-2)",
+          "start": 5,
+          "end": 6
+        },
+        {
+          "episode": 7,
+          "episode_type": "mixed",
+          "sentence": "7 (p.3-9, 12-19), 8 (p.2-4)",
+          "start": 7,
+          "end": 7
+        }
+      ],
+      "after": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "10 (p.11-19), 11",
+          "start": 10,
+          "end": 11
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "12 (p.2-19)",
+          "start": 12,
+          "end": 12
+        }
+      ],
+      "partners": [
+        {
+          "episode": 7,
+          "episode_type": "mixed",
+          "sentence": "7 (p.3-9, 12-19), 8 (p.2-4)",
+          "start": 7,
+          "end": 7,
+          "common": [
+            8
+          ]
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "10 (p.11-19), 11",
+          "start": 10,
+          "end": 11,
+          "common": [
+            10
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 9,
+      "episode_title": "Menchi × Furious × Second Phase?",
+      "episode_type": "canon",
+      "sentence": "10 (p.11-19), 11",
+      "wait": "worded_entry",
+      "why": "10 (p.11-19)",
+      "writer": "manual",
+      "start": 10,
+      "end": 11,
+      "notes": [],
+      "before": [
+        {
+          "episode": 7,
+          "episode_type": "mixed",
+          "sentence": "7 (p.3-9, 12-19), 8 (p.2-4)",
+          "start": 7,
+          "end": 7
+        },
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "8 (p.5-19), 9, 10 (p.1-10)",
+          "start": 8,
+          "end": 10
+        }
+      ],
+      "after": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "12 (p.2-19)",
+          "start": 12,
+          "end": 12
+        },
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "13 (p.2-18)",
+          "start": 13,
+          "end": 13
+        }
+      ],
+      "partners": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "8 (p.5-19), 9, 10 (p.1-10)",
+          "start": 8,
+          "end": 10,
+          "common": [
+            10
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 10,
+      "episode_title": "Failing × Panic × Heavenly Voice",
+      "episode_type": "canon",
+      "sentence": "12 (p.2-19)",
+      "wait": "worded_entry",
+      "why": "12 (p.2-19)",
+      "writer": "manual",
+      "start": 12,
+      "end": 12,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "12",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Todo jumping into Split Mountain and spider eagles attacking the examinees are original additions; Todo/Buhara scuffle changed"
+        }
+      ],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "8 (p.5-19), 9, 10 (p.1-10)",
+          "start": 8,
+          "end": 10
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "10 (p.11-19), 11",
+          "start": 10,
+          "end": 11
+        }
+      ],
+      "after": [
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "13 (p.2-18)",
+          "start": 13,
+          "end": 13
+        },
+        {
+          "episode": 12,
+          "episode_type": "mixed",
+          "sentence": "13 (p.18-19), 14",
+          "start": 14,
+          "end": 14
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 11,
+      "episode_title": "Exploration × Guts × Stowaway",
+      "episode_type": "mixed",
+      "sentence": "13 (p.2-18)",
+      "wait": "worded_entry",
+      "why": "13 (p.2-18)",
+      "writer": "manual",
+      "start": 13,
+      "end": 13,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "13-14",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Anita stowaway revenge subplot is anime-original; Killua's Rhythm Echo replaced; ball game moved to the outer deck"
+        }
+      ],
+      "before": [
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "10 (p.11-19), 11",
+          "start": 10,
+          "end": 11
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "12 (p.2-19)",
+          "start": 12,
+          "end": 12
+        }
+      ],
+      "after": [
+        {
+          "episode": 12,
+          "episode_type": "mixed",
+          "sentence": "13 (p.18-19), 14",
+          "start": 14,
+          "end": 14
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "15 (p.2-19), 16, 17 (p.1-3)",
+          "start": 15,
+          "end": 16
+        }
+      ],
+      "partners": [
+        {
+          "episode": 12,
+          "episode_type": "mixed",
+          "sentence": "13 (p.18-19), 14",
+          "start": 14,
+          "end": 14,
+          "common": [
+            13
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 12,
+      "episode_title": "Good Boy? × Bad Boy? × Killua",
+      "episode_type": "mixed",
+      "sentence": "13 (p.18-19), 14",
+      "wait": "worded_entry",
+      "why": "13 (p.18-19)",
+      "writer": "manual",
+      "start": 14,
+      "end": 14,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "13-14",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Anita stowaway revenge subplot is anime-original; Killua's Rhythm Echo replaced; ball game moved to the outer deck"
+        }
+      ],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "12 (p.2-19)",
+          "start": 12,
+          "end": 12
+        },
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "13 (p.2-18)",
+          "start": 13,
+          "end": 13
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "15 (p.2-19), 16, 17 (p.1-3)",
+          "start": 15,
+          "end": 16
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "17 (p.4-19), 18 (p.1, 3-19), 19 (p.1, 3-10)",
+          "start": 17,
+          "end": 19
+        }
+      ],
+      "partners": [
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "13 (p.2-18)",
+          "start": 13,
+          "end": 13,
+          "common": [
+            13
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 13,
+      "episode_title": "Pro × Con × Trap",
+      "episode_type": "canon",
+      "sentence": "15 (p.2-19), 16, 17 (p.1-3)",
+      "wait": "worded_entry",
+      "why": "15 (p.2-19)",
+      "writer": "manual",
+      "start": 15,
+      "end": 16,
+      "notes": [],
+      "before": [
+        {
+          "episode": 11,
+          "episode_type": "mixed",
+          "sentence": "13 (p.2-18)",
+          "start": 13,
+          "end": 13
+        },
+        {
+          "episode": 12,
+          "episode_type": "mixed",
+          "sentence": "13 (p.18-19), 14",
+          "start": 14,
+          "end": 14
+        }
+      ],
+      "after": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "17 (p.4-19), 18 (p.1, 3-19), 19 (p.1, 3-10)",
+          "start": 17,
+          "end": 19
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "19 (p.11-19), 20 (p.2-14)",
+          "start": 19,
+          "end": 20
+        }
+      ],
+      "partners": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "17 (p.4-19), 18 (p.1, 3-19), 19 (p.1, 3-10)",
+          "start": 17,
+          "end": 19,
+          "common": [
+            17
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 14,
+      "episode_title": "Candles × Policy × Dispute",
+      "episode_type": "canon",
+      "sentence": "17 (p.4-19), 18 (p.1, 3-19), 19 (p.1, 3-10)",
+      "wait": "worded_entry",
+      "why": "17 (p.4-19)",
+      "writer": "manual",
+      "start": 17,
+      "end": 19,
+      "notes": [],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "mixed",
+          "sentence": "13 (p.18-19), 14",
+          "start": 14,
+          "end": 14
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "15 (p.2-19), 16, 17 (p.1-3)",
+          "start": 15,
+          "end": 16
+        }
+      ],
+      "after": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "19 (p.11-19), 20 (p.2-14)",
+          "start": 19,
+          "end": 20
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "20 (p.15-19), 21 (p.1-18)",
+          "start": 21,
+          "end": 21
+        }
+      ],
+      "partners": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "15 (p.2-19), 16, 17 (p.1-3)",
+          "start": 15,
+          "end": 16,
+          "common": [
+            17
+          ]
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "19 (p.11-19), 20 (p.2-14)",
+          "start": 19,
+          "end": 20,
+          "common": [
+            19
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 15,
+      "episode_title": "Fleeting × Life × Majitani",
+      "episode_type": "canon",
+      "sentence": "19 (p.11-19), 20 (p.2-14)",
+      "wait": "worded_entry",
+      "why": "19 (p.11-19)",
+      "writer": "manual",
+      "start": 19,
+      "end": 20,
+      "notes": [],
+      "before": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "15 (p.2-19), 16, 17 (p.1-3)",
+          "start": 15,
+          "end": 16
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "17 (p.4-19), 18 (p.1, 3-19), 19 (p.1, 3-10)",
+          "start": 17,
+          "end": 19
+        }
+      ],
+      "after": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "20 (p.15-19), 21 (p.1-18)",
+          "start": 21,
+          "end": 21
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "21 (p.19), 22 (p.2-18)",
+          "start": 22,
+          "end": 22
+        }
+      ],
+      "partners": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "17 (p.4-19), 18 (p.1, 3-19), 19 (p.1, 3-10)",
+          "start": 17,
+          "end": 19,
+          "common": [
+            19
+          ]
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "20 (p.15-19), 21 (p.1-18)",
+          "start": 21,
+          "end": 21,
+          "common": [
+            20
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 16,
+      "episode_title": "Rock × Scissors × Heart",
+      "episode_type": "canon",
+      "sentence": "20 (p.15-19), 21 (p.1-18)",
+      "wait": "worded_entry",
+      "why": "20 (p.15-19)",
+      "writer": "manual",
+      "start": 21,
+      "end": 21,
+      "notes": [],
+      "before": [
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "17 (p.4-19), 18 (p.1, 3-19), 19 (p.1, 3-10)",
+          "start": 17,
+          "end": 19
+        },
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "19 (p.11-19), 20 (p.2-14)",
+          "start": 19,
+          "end": 20
+        }
+      ],
+      "after": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "21 (p.19), 22 (p.2-18)",
+          "start": 22,
+          "end": 22
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "22 (p.18-19), 23 (p.1, 4-19), 24 (p.1, 3-19), 25 (p.10)",
+          "start": 23,
+          "end": 24
+        }
+      ],
+      "partners": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "19 (p.11-19), 20 (p.2-14)",
+          "start": 19,
+          "end": 20,
+          "common": [
+            20
+          ]
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "21 (p.19), 22 (p.2-18)",
+          "start": 22,
+          "end": 22,
+          "common": [
+            21
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 17,
+      "episode_title": "Three People? × Five People? × Last Choice",
+      "episode_type": "canon",
+      "sentence": "21 (p.19), 22 (p.2-18)",
+      "wait": "worded_entry",
+      "why": "21 (p.19)",
+      "writer": "manual",
+      "start": 22,
+      "end": 22,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "22 (p.18-19)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Fourth Phase lot drawing moved from outside Trick Tower (end of ch 22) to the ship en route to Zevil Island, after the wholly original island-hotel/storm arc (filler eps 18-20)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "19 (p.11-19), 20 (p.2-14)",
+          "start": 19,
+          "end": 20
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "20 (p.15-19), 21 (p.1-18)",
+          "start": 21,
+          "end": 21
+        }
+      ],
+      "after": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "22 (p.18-19), 23 (p.1, 4-19), 24 (p.1, 3-19), 25 (p.10)",
+          "start": 23,
+          "end": 24
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "25 (p.1-9, 11-19), 26 (p.2-3, 6-19)",
+          "start": 25,
+          "end": 26
+        }
+      ],
+      "partners": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "20 (p.15-19), 21 (p.1-18)",
+          "start": 21,
+          "end": 21,
+          "common": [
+            21
+          ]
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "22 (p.18-19), 23 (p.1, 4-19), 24 (p.1, 3-19), 25 (p.10)",
+          "start": 23,
+          "end": 24,
+          "common": [
+            22
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 21,
+      "episode_title": "Fourth Phase × Forty-Four × Number of Death",
+      "episode_type": "canon",
+      "sentence": "22 (p.18-19), 23 (p.1, 4-19), 24 (p.1, 3-19), 25 (p.10)",
+      "wait": "worded_entry",
+      "why": "22 (p.18-19)",
+      "writer": "manual",
+      "start": 23,
+      "end": 24,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "22 (p.18-19)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Fourth Phase lot drawing moved from outside Trick Tower (end of ch 22) to the ship en route to Zevil Island, after the wholly original island-hotel/storm arc (filler eps 18-20)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "20 (p.15-19), 21 (p.1-18)",
+          "start": 21,
+          "end": 21
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "21 (p.19), 22 (p.2-18)",
+          "start": 22,
+          "end": 22
+        }
+      ],
+      "after": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "25 (p.1-9, 11-19), 26 (p.2-3, 6-19)",
+          "start": 25,
+          "end": 26
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "27 (p.1, 3-19), 28 (p.1-18)",
+          "start": 27,
+          "end": 28
+        }
+      ],
+      "partners": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "25 (p.1-9, 11-19), 26 (p.2-3, 6-19)",
+          "start": 25,
+          "end": 26,
+          "common": [
+            25
+          ]
+        },
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "21 (p.19), 22 (p.2-18)",
+          "start": 22,
+          "end": 22,
+          "common": [
+            22
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 22,
+      "episode_title": "Found × Hide × Caught Up",
+      "episode_type": "canon",
+      "sentence": "25 (p.1-9, 11-19), 26 (p.2-3, 6-19)",
+      "wait": "worded_entry",
+      "why": "25 (p.1-9, 11-19)",
+      "writer": "manual",
+      "start": 25,
+      "end": 26,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "26 (p.4-5)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): two pages of ch 26 relocated into ep 24 (Hunterpedia page-level field)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 17,
+          "episode_type": "canon",
+          "sentence": "21 (p.19), 22 (p.2-18)",
+          "start": 22,
+          "end": 22
+        },
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "22 (p.18-19), 23 (p.1, 4-19), 24 (p.1, 3-19), 25 (p.10)",
+          "start": 23,
+          "end": 24
+        }
+      ],
+      "after": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "27 (p.1, 3-19), 28 (p.1-18)",
+          "start": 27,
+          "end": 28
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "26 (p.4-5), 28 (p.19), 29 (p.2-19), 30 (p.2-16)",
+          "start": 29,
+          "end": 30
+        }
+      ],
+      "partners": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "22 (p.18-19), 23 (p.1, 4-19), 24 (p.1, 3-19), 25 (p.10)",
+          "start": 23,
+          "end": 24,
+          "common": [
+            25
+          ]
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "26 (p.4-5), 28 (p.19), 29 (p.2-19), 30 (p.2-16)",
+          "start": 29,
+          "end": 30,
+          "common": [
+            26
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 23,
+      "episode_title": "Hisoka × Crash × Gon",
+      "episode_type": "canon",
+      "sentence": "27 (p.1, 3-19), 28 (p.1-18)",
+      "wait": "worded_entry",
+      "why": "27 (p.1, 3-19)",
+      "writer": "manual",
+      "start": 27,
+      "end": 28,
+      "notes": [],
+      "before": [
+        {
+          "episode": 21,
+          "episode_type": "canon",
+          "sentence": "22 (p.18-19), 23 (p.1, 4-19), 24 (p.1, 3-19), 25 (p.10)",
+          "start": 23,
+          "end": 24
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "25 (p.1-9, 11-19), 26 (p.2-3, 6-19)",
+          "start": 25,
+          "end": 26
+        }
+      ],
+      "after": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "26 (p.4-5), 28 (p.19), 29 (p.2-19), 30 (p.2-16)",
+          "start": 29,
+          "end": 30
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "30 (p.16-19), 31 (p.2-19), 32 (p.1-2)",
+          "start": 31,
+          "end": 31
+        }
+      ],
+      "partners": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "26 (p.4-5), 28 (p.19), 29 (p.2-19), 30 (p.2-16)",
+          "start": 29,
+          "end": 30,
+          "common": [
+            28
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 24,
+      "episode_title": "Damage × Reunion × Courage",
+      "episode_type": "canon",
+      "sentence": "26 (p.4-5), 28 (p.19), 29 (p.2-19), 30 (p.2-16)",
+      "wait": "worded_entry",
+      "why": "26 (p.4-5)",
+      "writer": "manual",
+      "start": 29,
+      "end": 30,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "29-30",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Gon's multi-day recovery from Geretta's dart (Mito dreams, Hisoka nightmares, the rabbit, abandoning both badges) is original padding"
+        },
+        {
+          "kind": "graft",
+          "chapters": "26 (p.4-5)",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): two pages of ch 26 relocated into ep 24 (Hunterpedia page-level field)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "25 (p.1-9, 11-19), 26 (p.2-3, 6-19)",
+          "start": 25,
+          "end": 26
+        },
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "27 (p.1, 3-19), 28 (p.1-18)",
+          "start": 27,
+          "end": 28
+        }
+      ],
+      "after": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "30 (p.16-19), 31 (p.2-19), 32 (p.1-2)",
+          "start": 31,
+          "end": 31
+        },
+        {
+          "episode": 26,
+          "episode_type": "mixed",
+          "sentence": "32 (p.3-19), 33 (p.1-3)",
+          "start": 32,
+          "end": 32
+        }
+      ],
+      "partners": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "27 (p.1, 3-19), 28 (p.1-18)",
+          "start": 27,
+          "end": 28,
+          "common": [
+            28
+          ]
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "30 (p.16-19), 31 (p.2-19), 32 (p.1-2)",
+          "start": 31,
+          "end": 31,
+          "common": [
+            30
+          ]
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "25 (p.1-9, 11-19), 26 (p.2-3, 6-19)",
+          "start": 25,
+          "end": 26,
+          "common": [
+            26
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 25,
+      "episode_title": "Slither × Stinger × In The Cave",
+      "episode_type": "canon",
+      "sentence": "30 (p.16-19), 31 (p.2-19), 32 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "30 (p.16-19)",
+      "writer": "manual",
+      "start": 31,
+      "end": 31,
+      "notes": [],
+      "before": [
+        {
+          "episode": 23,
+          "episode_type": "canon",
+          "sentence": "27 (p.1, 3-19), 28 (p.1-18)",
+          "start": 27,
+          "end": 28
+        },
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "26 (p.4-5), 28 (p.19), 29 (p.2-19), 30 (p.2-16)",
+          "start": 29,
+          "end": 30
+        }
+      ],
+      "after": [
+        {
+          "episode": 26,
+          "episode_type": "mixed",
+          "sentence": "32 (p.3-19), 33 (p.1-3)",
+          "start": 32,
+          "end": 32
+        },
+        {
+          "episode": 27,
+          "episode_type": "mixed",
+          "sentence": "33 (p.4-8), 35 (p.13, 16)",
+          "start": 33,
+          "end": 33
+        }
+      ],
+      "partners": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "26 (p.4-5), 28 (p.19), 29 (p.2-19), 30 (p.2-16)",
+          "start": 29,
+          "end": 30,
+          "common": [
+            30
+          ]
+        },
+        {
+          "episode": 26,
+          "episode_type": "mixed",
+          "sentence": "32 (p.3-19), 33 (p.1-3)",
+          "start": 32,
+          "end": 32,
+          "common": [
+            32
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 26,
+      "episode_title": "Chairman × Interview × Written Exam",
+      "episode_type": "mixed",
+      "sentence": "32 (p.3-19), 33 (p.1-3)",
+      "wait": "worded_entry",
+      "why": "32 (p.3-19)",
+      "writer": "manual",
+      "start": 32,
+      "end": 32,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "32-33",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): written 'paper test' and Killua lying in his Netero interview are original"
+        }
+      ],
+      "before": [
+        {
+          "episode": 24,
+          "episode_type": "canon",
+          "sentence": "26 (p.4-5), 28 (p.19), 29 (p.2-19), 30 (p.2-16)",
+          "start": 29,
+          "end": 30
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "30 (p.16-19), 31 (p.2-19), 32 (p.1-2)",
+          "start": 31,
+          "end": 31
+        }
+      ],
+      "after": [
+        {
+          "episode": 27,
+          "episode_type": "mixed",
+          "sentence": "33 (p.4-8), 35 (p.13, 16)",
+          "start": 33,
+          "end": 33
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "33 (p.9-19), 34 (p.1-15)",
+          "start": 33,
+          "end": 34
+        }
+      ],
+      "partners": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "30 (p.16-19), 31 (p.2-19), 32 (p.1-2)",
+          "start": 31,
+          "end": 31,
+          "common": [
+            32
+          ]
+        },
+        {
+          "episode": 27,
+          "episode_type": "mixed",
+          "sentence": "33 (p.4-8), 35 (p.13, 16)",
+          "start": 33,
+          "end": 33,
+          "common": [
+            33
+          ]
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "33 (p.9-19), 34 (p.1-15)",
+          "start": 33,
+          "end": 34,
+          "common": [
+            33
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 27,
+      "episode_title": "Hisoka × Kurapika × Spider's Whisper",
+      "episode_type": "mixed",
+      "sentence": "33 (p.4-8), 35 (p.13, 16)",
+      "wait": "worded_entry",
+      "why": "33 (p.4-8)",
+      "writer": "manual",
+      "start": 33,
+      "end": 33,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "33-35",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Final Phase order changed: Kurapika vs Hisoka (manga: declared ch 33 p.4-8, resolved only in Satotz's recap ch 35) fought first and extended, so Kurapika is the first to pass and Gon watches it; recap match order altered; Hisoka vs Bodoro extended"
+        }
+      ],
+      "before": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "30 (p.16-19), 31 (p.2-19), 32 (p.1-2)",
+          "start": 31,
+          "end": 31
+        },
+        {
+          "episode": 26,
+          "episode_type": "mixed",
+          "sentence": "32 (p.3-19), 33 (p.1-3)",
+          "start": 32,
+          "end": 32
+        }
+      ],
+      "after": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "33 (p.9-19), 34 (p.1-15)",
+          "start": 33,
+          "end": 34
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "34 (p.15-19), 35 (p.2-13, 17-19)",
+          "start": 35,
+          "end": 35
+        }
+      ],
+      "partners": [
+        {
+          "episode": 26,
+          "episode_type": "mixed",
+          "sentence": "32 (p.3-19), 33 (p.1-3)",
+          "start": 32,
+          "end": 32,
+          "common": [
+            33
+          ]
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "33 (p.9-19), 34 (p.1-15)",
+          "start": 33,
+          "end": 34,
+          "common": [
+            33
+          ]
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "34 (p.15-19), 35 (p.2-13, 17-19)",
+          "start": 35,
+          "end": 35,
+          "common": [
+            35
+          ]
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "35 (p.14-15), 36 (p.2-19), 37 (p.2-15, 18-19)",
+          "start": 36,
+          "end": 37,
+          "common": [
+            35
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 28,
+      "episode_title": "Chatting × Excuses × Endurance",
+      "episode_type": "canon",
+      "sentence": "33 (p.9-19), 34 (p.1-15)",
+      "wait": "worded_entry",
+      "why": "33 (p.9-19)",
+      "writer": "manual",
+      "start": 33,
+      "end": 34,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "33-35",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Final Phase order changed: Kurapika vs Hisoka (manga: declared ch 33 p.4-8, resolved only in Satotz's recap ch 35) fought first and extended, so Kurapika is the first to pass and Gon watches it; recap match order altered; Hisoka vs Bodoro extended"
+        }
+      ],
+      "before": [
+        {
+          "episode": 26,
+          "episode_type": "mixed",
+          "sentence": "32 (p.3-19), 33 (p.1-3)",
+          "start": 32,
+          "end": 32
+        },
+        {
+          "episode": 27,
+          "episode_type": "mixed",
+          "sentence": "33 (p.4-8), 35 (p.13, 16)",
+          "start": 33,
+          "end": 33
+        }
+      ],
+      "after": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "34 (p.15-19), 35 (p.2-13, 17-19)",
+          "start": 35,
+          "end": 35
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "35 (p.14-15), 36 (p.2-19), 37 (p.2-15, 18-19)",
+          "start": 36,
+          "end": 37
+        }
+      ],
+      "partners": [
+        {
+          "episode": 27,
+          "episode_type": "mixed",
+          "sentence": "33 (p.4-8), 35 (p.13, 16)",
+          "start": 33,
+          "end": 33,
+          "common": [
+            33
+          ]
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "34 (p.15-19), 35 (p.2-13, 17-19)",
+          "start": 35,
+          "end": 35,
+          "common": [
+            34
+          ]
+        },
+        {
+          "episode": 26,
+          "episode_type": "mixed",
+          "sentence": "32 (p.3-19), 33 (p.1-3)",
+          "start": 32,
+          "end": 32,
+          "common": [
+            33
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 29,
+      "episode_title": "Pass! × Fail? × Exam Over",
+      "episode_type": "canon",
+      "sentence": "34 (p.15-19), 35 (p.2-13, 17-19)",
+      "wait": "worded_entry",
+      "why": "34 (p.15-19)",
+      "writer": "manual",
+      "start": 35,
+      "end": 35,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "33-35",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Final Phase order changed: Kurapika vs Hisoka (manga: declared ch 33 p.4-8, resolved only in Satotz's recap ch 35) fought first and extended, so Kurapika is the first to pass and Gon watches it; recap match order altered; Hisoka vs Bodoro extended"
+        }
+      ],
+      "before": [
+        {
+          "episode": 27,
+          "episode_type": "mixed",
+          "sentence": "33 (p.4-8), 35 (p.13, 16)",
+          "start": 33,
+          "end": 33
+        },
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "33 (p.9-19), 34 (p.1-15)",
+          "start": 33,
+          "end": 34
+        }
+      ],
+      "after": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "35 (p.14-15), 36 (p.2-19), 37 (p.2-15, 18-19)",
+          "start": 36,
+          "end": 37
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "38",
+          "start": 38,
+          "end": 38
+        }
+      ],
+      "partners": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "33 (p.9-19), 34 (p.1-15)",
+          "start": 33,
+          "end": 34,
+          "common": [
+            34
+          ]
+        },
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "35 (p.14-15), 36 (p.2-19), 37 (p.2-15, 18-19)",
+          "start": 36,
+          "end": 37,
+          "common": [
+            35
+          ]
+        },
+        {
+          "episode": 27,
+          "episode_type": "mixed",
+          "sentence": "33 (p.4-8), 35 (p.13, 16)",
+          "start": 33,
+          "end": 33,
+          "common": [
+            35
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 30,
+      "episode_title": "Killua × Disqualified × Forced Out",
+      "episode_type": "canon",
+      "sentence": "35 (p.14-15), 36 (p.2-19), 37 (p.2-15, 18-19)",
+      "wait": "worded_entry",
+      "why": "35 (p.14-15)",
+      "writer": "manual",
+      "start": 36,
+      "end": 37,
+      "notes": [],
+      "before": [
+        {
+          "episode": 28,
+          "episode_type": "canon",
+          "sentence": "33 (p.9-19), 34 (p.1-15)",
+          "start": 33,
+          "end": 34
+        },
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "34 (p.15-19), 35 (p.2-13, 17-19)",
+          "start": 35,
+          "end": 35
+        }
+      ],
+      "after": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "38",
+          "start": 38,
+          "end": 38
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "43 + 44 p.1-9",
+          "start": 43,
+          "end": 43
+        }
+      ],
+      "partners": [
+        {
+          "episode": 29,
+          "episode_type": "canon",
+          "sentence": "34 (p.15-19), 35 (p.2-13, 17-19)",
+          "start": 35,
+          "end": 35,
+          "common": [
+            35
+          ]
+        },
+        {
+          "episode": 27,
+          "episode_type": "mixed",
+          "sentence": "33 (p.4-8), 35 (p.13, 16)",
+          "start": 33,
+          "end": 33,
+          "common": [
+            35
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 36,
+      "episode_title": "Coin Toss × Reunion × Change of Clothes",
+      "episode_type": "canon",
+      "sentence": "43 + 44 p.1-9",
+      "wait": "uncountable_entry",
+      "why": "43 + 44 p.1-9 (no chapter span)",
+      "writer": "manual",
+      "start": 43,
+      "end": 43,
+      "notes": [],
+      "before": [
+        {
+          "episode": 30,
+          "episode_type": "canon",
+          "sentence": "35 (p.14-15), 36 (p.2-19), 37 (p.2-15, 18-19)",
+          "start": 36,
+          "end": 37
+        },
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "38",
+          "start": 38,
+          "end": 38
+        }
+      ],
+      "after": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "53-54, 55 (part), 56 (part), 60-61, 62 (p.1-6)",
+          "start": 53,
+          "end": 62
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "62 (p.7-), 55 (part), 63 (part)",
+          "start": 62,
+          "end": 63
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 41,
+      "episode_title": "Bungee × Punch × One Round Battle",
+      "episode_type": "canon",
+      "sentence": "53-54, 55 (part), 56 (part), 60-61, 62 (p.1-6)",
+      "wait": "worded_entry",
+      "why": "55 (part)",
+      "writer": "manual",
+      "start": 53,
+      "end": 62,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "53-63",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): refined split: Gon vs Hisoka moved ahead of the manga's extortion-trio chapters — ep 41 = 53-55(part) + 56(part) + 60-61 + 62 p.1-6, ep 42 = 62(rest) + 55 ability-flashback + 63(part), then eps 43-44 backtrack to 56(tail)-58 and 59 + 63(rest). Zone boundaries {53-63} confirmed correct."
+        }
+      ],
+      "before": [
+        {
+          "episode": 31,
+          "episode_type": "canon",
+          "sentence": "38",
+          "start": 38,
+          "end": 38
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "43 + 44 p.1-9",
+          "start": 43,
+          "end": 43
+        }
+      ],
+      "after": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "62 (p.7-), 55 (part), 63 (part)",
+          "start": 62,
+          "end": 63
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "56-58 (extortion-trio backtrack)",
+          "start": 56,
+          "end": 58
+        }
+      ],
+      "partners": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "62 (p.7-), 55 (part), 63 (part)",
+          "start": 62,
+          "end": 63,
+          "common": [
+            55,
+            62
+          ]
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "56-58 (extortion-trio backtrack)",
+          "start": 56,
+          "end": 58,
+          "common": [
+            56
+          ]
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "59 + 63 (60-62 in eps 41-42)",
+          "start": 59,
+          "end": 63,
+          "common": [
+            60,
+            61,
+            62
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 42,
+      "episode_title": "Hisoka's Love × Showdown × Gon's Resolve",
+      "episode_type": "canon",
+      "sentence": "62 (p.7-), 55 (part), 63 (part)",
+      "wait": "worded_entry",
+      "why": "62 (p.7-)",
+      "writer": "manual",
+      "start": 62,
+      "end": 63,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "53-63",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): refined split: Gon vs Hisoka moved ahead of the manga's extortion-trio chapters — ep 41 = 53-55(part) + 56(part) + 60-61 + 62 p.1-6, ep 42 = 62(rest) + 55 ability-flashback + 63(part), then eps 43-44 backtrack to 56(tail)-58 and 59 + 63(rest). Zone boundaries {53-63} confirmed correct."
+        }
+      ],
+      "before": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "43 + 44 p.1-9",
+          "start": 43,
+          "end": 43
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "53-54, 55 (part), 56 (part), 60-61, 62 (p.1-6)",
+          "start": 53,
+          "end": 62
+        }
+      ],
+      "after": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "56-58 (extortion-trio backtrack)",
+          "start": 56,
+          "end": 58
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "59 + 63 (60-62 in eps 41-42)",
+          "start": 59,
+          "end": 63
+        }
+      ],
+      "partners": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "53-54, 55 (part), 56 (part), 60-61, 62 (p.1-6)",
+          "start": 53,
+          "end": 62,
+          "common": [
+            55,
+            62
+          ]
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "59 + 63 (60-62 in eps 41-42)",
+          "start": 59,
+          "end": 63,
+          "common": [
+            62,
+            63
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 43,
+      "episode_title": "Talent × Agony × Killer Instinct",
+      "episode_type": "canon",
+      "sentence": "56-58 (extortion-trio backtrack)",
+      "wait": "worded_entry",
+      "why": "56-58 (extortion-trio backtrack)",
+      "writer": "manual",
+      "start": 56,
+      "end": 58,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "53-63",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): refined split: Gon vs Hisoka moved ahead of the manga's extortion-trio chapters — ep 41 = 53-55(part) + 56(part) + 60-61 + 62 p.1-6, ep 42 = 62(rest) + 55 ability-flashback + 63(part), then eps 43-44 backtrack to 56(tail)-58 and 59 + 63(rest). Zone boundaries {53-63} confirmed correct."
+        }
+      ],
+      "before": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "53-54, 55 (part), 56 (part), 60-61, 62 (p.1-6)",
+          "start": 53,
+          "end": 62
+        },
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "62 (p.7-), 55 (part), 63 (part)",
+          "start": 62,
+          "end": 63
+        }
+      ],
+      "after": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "59 + 63 (60-62 in eps 41-42)",
+          "start": 59,
+          "end": 63
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "83 (p.4-11, 16-18)",
+          "start": 83,
+          "end": 83
+        }
+      ],
+      "partners": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "53-54, 55 (part), 56 (part), 60-61, 62 (p.1-6)",
+          "start": 53,
+          "end": 62,
+          "common": [
+            56
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 44,
+      "episode_title": "Small Fry × Clean Up × Exam Over!?",
+      "episode_type": "canon",
+      "sentence": "59 + 63 (60-62 in eps 41-42)",
+      "wait": "uncountable_entry",
+      "why": "59 + 63 (60-62 in eps 41-42) (no chapter span)",
+      "writer": "manual",
+      "start": 59,
+      "end": 63,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "53-63",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): refined split: Gon vs Hisoka moved ahead of the manga's extortion-trio chapters — ep 41 = 53-55(part) + 56(part) + 60-61 + 62 p.1-6, ep 42 = 62(rest) + 55 ability-flashback + 63(part), then eps 43-44 backtrack to 56(tail)-58 and 59 + 63(rest). Zone boundaries {53-63} confirmed correct."
+        }
+      ],
+      "before": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "62 (p.7-), 55 (part), 63 (part)",
+          "start": 62,
+          "end": 63
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "56-58 (extortion-trio backtrack)",
+          "start": 56,
+          "end": 58
+        }
+      ],
+      "after": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "83 (p.4-11, 16-18)",
+          "start": 83,
+          "end": 83
+        },
+        {
+          "episode": 46,
+          "episode_type": "mixed",
+          "sentence": "64",
+          "start": 64,
+          "end": 64
+        }
+      ],
+      "partners": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "62 (p.7-), 55 (part), 63 (part)",
+          "start": 62,
+          "end": 63,
+          "common": [
+            62,
+            63
+          ]
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "53-54, 55 (part), 56 (part), 60-61, 62 (p.1-6)",
+          "start": 53,
+          "end": 62,
+          "common": [
+            60,
+            61,
+            62
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 45,
+      "episode_title": "Limitation × Vow × Chain of Judgment",
+      "episode_type": "canon",
+      "sentence": "83 (p.4-11, 16-18)",
+      "wait": "worded_entry",
+      "why": "83 (p.4-11, 16-18)",
+      "writer": "manual",
+      "start": 83,
+      "end": 83,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "83 (p.4-11, 16-18)",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): confirmed exactly: Hunterpedia's page-level field and ch 83's reverse map both give ch 83 p.4-11, 16-18 grafted into ep 45 with original training and the anime-original Melody train meeting; stored annotation stands unchanged"
+        }
+      ],
+      "before": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "56-58 (extortion-trio backtrack)",
+          "start": 56,
+          "end": 58
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "59 + 63 (60-62 in eps 41-42)",
+          "start": 59,
+          "end": 63
+        }
+      ],
+      "after": [
+        {
+          "episode": 46,
+          "episode_type": "mixed",
+          "sentence": "64",
+          "start": 64,
+          "end": 64
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "65, 66 (p.1-12)",
+          "start": 65,
+          "end": 66
+        }
+      ],
+      "partners": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "80 (p.18-19), 81, 82, 83, 84",
+          "start": 81,
+          "end": 84,
+          "common": [
+            83
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 47,
+      "episode_title": "Dad × Top Secret × Confession",
+      "episode_type": "canon",
+      "sentence": "65, 66 (p.1-12)",
+      "wait": "worded_entry",
+      "why": "66 (p.1-12)",
+      "writer": "manual",
+      "start": 65,
+      "end": 66,
+      "notes": [],
+      "before": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "83 (p.4-11, 16-18)",
+          "start": 83,
+          "end": 83
+        },
+        {
+          "episode": 46,
+          "episode_type": "mixed",
+          "sentence": "64",
+          "start": 64,
+          "end": 64
+        }
+      ],
+      "after": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "66 (p.13-18), 67, 68 (p.1-3)",
+          "start": 66,
+          "end": 67
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "68 (p.4-19), 69",
+          "start": 68,
+          "end": 69
+        }
+      ],
+      "partners": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "66 (p.13-18), 67, 68 (p.1-3)",
+          "start": 66,
+          "end": 67,
+          "common": [
+            66
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 48,
+      "episode_title": "Kurapika × Black Eyes × First Job",
+      "episode_type": "canon",
+      "sentence": "66 (p.13-18), 67, 68 (p.1-3)",
+      "wait": "worded_entry",
+      "why": "66 (p.13-18)",
+      "writer": "manual",
+      "start": 66,
+      "end": 67,
+      "notes": [],
+      "before": [
+        {
+          "episode": 46,
+          "episode_type": "mixed",
+          "sentence": "64",
+          "start": 64,
+          "end": 64
+        },
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "65, 66 (p.1-12)",
+          "start": 65,
+          "end": 66
+        }
+      ],
+      "after": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "68 (p.4-19), 69",
+          "start": 68,
+          "end": 69
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "70, 72 (p.1-3, graft)",
+          "start": 70,
+          "end": 70
+        }
+      ],
+      "partners": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "65, 66 (p.1-12)",
+          "start": 65,
+          "end": 66,
+          "common": [
+            66
+          ]
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "68 (p.4-19), 69",
+          "start": 68,
+          "end": 69,
+          "common": [
+            68
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 49,
+      "episode_title": "Heart Tone × Kurapika × Dowsing",
+      "episode_type": "canon",
+      "sentence": "68 (p.4-19), 69",
+      "wait": "worded_entry",
+      "why": "68 (p.4-19)",
+      "writer": "manual",
+      "start": 68,
+      "end": 69,
+      "notes": [],
+      "before": [
+        {
+          "episode": 47,
+          "episode_type": "canon",
+          "sentence": "65, 66 (p.1-12)",
+          "start": 65,
+          "end": 66
+        },
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "66 (p.13-18), 67, 68 (p.1-3)",
+          "start": 66,
+          "end": 67
+        }
+      ],
+      "after": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "70, 72 (p.1-3, graft)",
+          "start": 70,
+          "end": 70
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "71, 72",
+          "start": 71,
+          "end": 72
+        }
+      ],
+      "partners": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "66 (p.13-18), 67, 68 (p.1-3)",
+          "start": 66,
+          "end": 67,
+          "common": [
+            68
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 50,
+      "episode_title": "Killua × Big Fortune × Hunter's Tavern",
+      "episode_type": "canon",
+      "sentence": "70, 72 (p.1-3, graft)",
+      "wait": "worded_entry",
+      "why": "72 (p.1-3, graft)",
+      "writer": "manual",
+      "start": 70,
+      "end": 70,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "72 (p.1-3)",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): opening 3 pages of ch 72 (Troupe intro) pulled ahead into ep 50's close, then ch 72 adapted in full in ep 51"
+        }
+      ],
+      "before": [
+        {
+          "episode": 48,
+          "episode_type": "canon",
+          "sentence": "66 (p.13-18), 67, 68 (p.1-3)",
+          "start": 66,
+          "end": 67
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "68 (p.4-19), 69",
+          "start": 68,
+          "end": 69
+        }
+      ],
+      "after": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "71, 72",
+          "start": 71,
+          "end": 72
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "73, 74",
+          "start": 73,
+          "end": 74
+        }
+      ],
+      "partners": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "71, 72",
+          "start": 71,
+          "end": 72,
+          "common": [
+            72
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 51,
+      "episode_title": "Spider × Yorknew × Assemble",
+      "episode_type": "canon",
+      "sentence": "71, 72",
+      "wait": "shared_chapter",
+      "why": "72, also ep 50",
+      "writer": "manual",
+      "start": 71,
+      "end": 72,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "72 (p.1-3)",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): opening 3 pages of ch 72 (Troupe intro) pulled ahead into ep 50's close, then ch 72 adapted in full in ep 51"
+        }
+      ],
+      "before": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "68 (p.4-19), 69",
+          "start": 68,
+          "end": 69
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "70, 72 (p.1-3, graft)",
+          "start": 70,
+          "end": 70
+        }
+      ],
+      "after": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "73, 74",
+          "start": 73,
+          "end": 74
+        },
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "75, 76 (p.1-18), 77 (p.1-6)",
+          "start": 75,
+          "end": 77
+        }
+      ],
+      "partners": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "70, 72 (p.1-3, graft)",
+          "start": 70,
+          "end": 70,
+          "common": [
+            72
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 53,
+      "episode_title": "Phantom Troupe × The Shadow Beasts × Community",
+      "episode_type": "canon",
+      "sentence": "75, 76 (p.1-18), 77 (p.1-6)",
+      "wait": "worded_entry",
+      "why": "76 (p.1-18)",
+      "writer": "manual",
+      "start": 75,
+      "end": 77,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "76-80",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Uvogin fight stretched with overlapping page splits: 77 p.1-6 previewed in ep 53 then re-adapted whole in ep 54; 79 split p.1-6/p.6-19 across 54-55; 80 split p.1 / p.3-17 / p.18-19 across 54-56"
+        }
+      ],
+      "before": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "71, 72",
+          "start": 71,
+          "end": 72
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "73, 74",
+          "start": 73,
+          "end": 74
+        }
+      ],
+      "after": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "76 (p.19), 77, 78, 79 (p.1-6), 80 (p.1)",
+          "start": 77,
+          "end": 79
+        },
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "79 (p.6-19), 80 (p.3-17)",
+          "start": 79,
+          "end": 80
+        }
+      ],
+      "partners": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "76 (p.19), 77, 78, 79 (p.1-6), 80 (p.1)",
+          "start": 77,
+          "end": 79,
+          "common": [
+            76,
+            77
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 54,
+      "episode_title": "Hisoka × Alliance × Spider Hunting",
+      "episode_type": "canon",
+      "sentence": "76 (p.19), 77, 78, 79 (p.1-6), 80 (p.1)",
+      "wait": "worded_entry",
+      "why": "76 (p.19)",
+      "writer": "manual",
+      "start": 77,
+      "end": 79,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "76-80",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Uvogin fight stretched with overlapping page splits: 77 p.1-6 previewed in ep 53 then re-adapted whole in ep 54; 79 split p.1-6/p.6-19 across 54-55; 80 split p.1 / p.3-17 / p.18-19 across 54-56"
+        }
+      ],
+      "before": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "73, 74",
+          "start": 73,
+          "end": 74
+        },
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "75, 76 (p.1-18), 77 (p.1-6)",
+          "start": 75,
+          "end": 77
+        }
+      ],
+      "after": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "79 (p.6-19), 80 (p.3-17)",
+          "start": 79,
+          "end": 80
+        },
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "80 (p.18-19), 81, 82, 83, 84",
+          "start": 81,
+          "end": 84
+        }
+      ],
+      "partners": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "75, 76 (p.1-18), 77 (p.1-6)",
+          "start": 75,
+          "end": 77,
+          "common": [
+            76,
+            77
+          ]
+        },
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "79 (p.6-19), 80 (p.3-17)",
+          "start": 79,
+          "end": 80,
+          "common": [
+            79,
+            80
+          ]
+        },
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "80 (p.18-19), 81, 82, 83, 84",
+          "start": 81,
+          "end": 84,
+          "common": [
+            80
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 55,
+      "episode_title": "Uvo × Kurapika × Melody of Determination",
+      "episode_type": "canon",
+      "sentence": "79 (p.6-19), 80 (p.3-17)",
+      "wait": "worded_entry",
+      "why": "79 (p.6-19)",
+      "writer": "manual",
+      "start": 79,
+      "end": 80,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "76-80",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Uvogin fight stretched with overlapping page splits: 77 p.1-6 previewed in ep 53 then re-adapted whole in ep 54; 79 split p.1-6/p.6-19 across 54-55; 80 split p.1 / p.3-17 / p.18-19 across 54-56"
+        }
+      ],
+      "before": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "75, 76 (p.1-18), 77 (p.1-6)",
+          "start": 75,
+          "end": 77
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "76 (p.19), 77, 78, 79 (p.1-6), 80 (p.1)",
+          "start": 77,
+          "end": 79
+        }
+      ],
+      "after": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "80 (p.18-19), 81, 82, 83, 84",
+          "start": 81,
+          "end": 84
+        },
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "85, 86, 87, 88, 89 (p.1-2)",
+          "start": 85,
+          "end": 88
+        }
+      ],
+      "partners": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "76 (p.19), 77, 78, 79 (p.1-6), 80 (p.1)",
+          "start": 77,
+          "end": 79,
+          "common": [
+            79,
+            80
+          ]
+        },
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "80 (p.18-19), 81, 82, 83, 84",
+          "start": 81,
+          "end": 84,
+          "common": [
+            80
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 56,
+      "episode_title": "Scarlet Eyes × Duel × Cost of Life",
+      "episode_type": "canon",
+      "sentence": "80 (p.18-19), 81, 82, 83, 84",
+      "wait": "worded_entry",
+      "why": "80 (p.18-19)",
+      "writer": "manual",
+      "start": 81,
+      "end": 84,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "76-80",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Uvogin fight stretched with overlapping page splits: 77 p.1-6 previewed in ep 53 then re-adapted whole in ep 54; 79 split p.1-6/p.6-19 across 54-55; 80 split p.1 / p.3-17 / p.18-19 across 54-56"
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "83",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch 83 adapted in mainline position here; its p.4-11, 16-18 (Kurapika's vow/chain) were pre-grafted into ep 45 (stored ep-45 graft annotation stands)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "76 (p.19), 77, 78, 79 (p.1-6), 80 (p.1)",
+          "start": 77,
+          "end": 79
+        },
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "79 (p.6-19), 80 (p.3-17)",
+          "start": 79,
+          "end": 80
+        }
+      ],
+      "after": [
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "85, 86, 87, 88, 89 (p.1-2)",
+          "start": 85,
+          "end": 88
+        },
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "89, 90",
+          "start": 89,
+          "end": 90
+        }
+      ],
+      "partners": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "79 (p.6-19), 80 (p.3-17)",
+          "start": 79,
+          "end": 80,
+          "common": [
+            80
+          ]
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "76 (p.19), 77, 78, 79 (p.1-6), 80 (p.1)",
+          "start": 77,
+          "end": 79,
+          "common": [
+            80
+          ]
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "83 (p.4-11, 16-18)",
+          "start": 83,
+          "end": 83,
+          "common": [
+            83
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 57,
+      "episode_title": "Gon × Treasure × Dangerous Man",
+      "episode_type": "canon",
+      "sentence": "85, 86, 87, 88, 89 (p.1-2)",
+      "wait": "worded_entry",
+      "why": "89 (p.1-2)",
+      "writer": "manual",
+      "start": 85,
+      "end": 88,
+      "notes": [],
+      "before": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "79 (p.6-19), 80 (p.3-17)",
+          "start": 79,
+          "end": 80
+        },
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "80 (p.18-19), 81, 82, 83, 84",
+          "start": 81,
+          "end": 84
+        }
+      ],
+      "after": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "89, 90",
+          "start": 89,
+          "end": 90
+        },
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "91, 92, 93",
+          "start": 91,
+          "end": 93
+        }
+      ],
+      "partners": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "89, 90",
+          "start": 89,
+          "end": 90,
+          "common": [
+            89
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 58,
+      "episode_title": "Gon × Killua × Deadly Chase",
+      "episode_type": "canon",
+      "sentence": "89, 90",
+      "wait": "shared_chapter",
+      "why": "89, also ep 57",
+      "writer": "manual",
+      "start": 89,
+      "end": 90,
+      "notes": [],
+      "before": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "80 (p.18-19), 81, 82, 83, 84",
+          "start": 81,
+          "end": 84
+        },
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "85, 86, 87, 88, 89 (p.1-2)",
+          "start": 85,
+          "end": 88
+        }
+      ],
+      "after": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "91, 92, 93",
+          "start": 91,
+          "end": 93
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "94, 95, 96 (p.1-6)",
+          "start": 94,
+          "end": 96
+        }
+      ],
+      "partners": [
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "85, 86, 87, 88, 89 (p.1-2)",
+          "start": 85,
+          "end": 88,
+          "common": [
+            89
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 60,
+      "episode_title": "Kurapika × Assassination Team × Zoldyck",
+      "episode_type": "canon",
+      "sentence": "94, 95, 96 (p.1-6)",
+      "wait": "worded_entry",
+      "why": "96 (p.1-6)",
+      "writer": "manual",
+      "start": 94,
+      "end": 96,
+      "notes": [],
+      "before": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "89, 90",
+          "start": 89,
+          "end": 90
+        },
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "91, 92, 93",
+          "start": 91,
+          "end": 93
+        }
+      ],
+      "after": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "96 (p.7-15), 97, 98 (p.1-13)",
+          "start": 96,
+          "end": 98
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "98 p.13-19, 99-101 + graft 102 p.16-18",
+          "start": 98,
+          "end": 101
+        }
+      ],
+      "partners": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "96 (p.7-15), 97, 98 (p.1-13)",
+          "start": 96,
+          "end": 98,
+          "common": [
+            96
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 61,
+      "episode_title": "Spider Rendezvous × Zoldyck Family × Final Battle",
+      "episode_type": "canon",
+      "sentence": "96 (p.7-15), 97, 98 (p.1-13)",
+      "wait": "worded_entry",
+      "why": "96 (p.7-15)",
+      "writer": "manual",
+      "start": 96,
+      "end": 98,
+      "notes": [],
+      "before": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "91, 92, 93",
+          "start": 91,
+          "end": 93
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "94, 95, 96 (p.1-6)",
+          "start": 94,
+          "end": 96
+        }
+      ],
+      "after": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "98 p.13-19, 99-101 + graft 102 p.16-18",
+          "start": 98,
+          "end": 101
+        },
+        {
+          "episode": 70,
+          "episode_type": "canon",
+          "sentence": "118 p.10-15, 119",
+          "start": 118,
+          "end": 119
+        }
+      ],
+      "partners": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "94, 95, 96 (p.1-6)",
+          "start": 94,
+          "end": 96,
+          "common": [
+            96
+          ]
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "98 p.13-19, 99-101 + graft 102 p.16-18",
+          "start": 98,
+          "end": 101,
+          "common": [
+            98
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 62,
+      "episode_title": "Kurapika × Friends × End of Spiders",
+      "episode_type": "canon",
+      "sentence": "98 p.13-19, 99-101 + graft 102 p.16-18",
+      "wait": "uncountable_entry",
+      "why": "98 p.13-19 (no chapter span)",
+      "writer": "manual",
+      "start": 98,
+      "end": 101,
+      "notes": [],
+      "before": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "94, 95, 96 (p.1-6)",
+          "start": 94,
+          "end": 96
+        },
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "96 (p.7-15), 97, 98 (p.1-13)",
+          "start": 96,
+          "end": 98
+        }
+      ],
+      "after": [
+        {
+          "episode": 70,
+          "episode_type": "canon",
+          "sentence": "118 p.10-15, 119",
+          "start": 118,
+          "end": 119
+        },
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "138 (part) + 139",
+          "start": 138,
+          "end": 139
+        }
+      ],
+      "partners": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "96 (p.7-15), 97, 98 (p.1-13)",
+          "start": 96,
+          "end": 98,
+          "common": [
+            98
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 70,
+      "episode_title": "Feelings × Hopelessness × The Spider's Downfall",
+      "episode_type": "canon",
+      "sentence": "118 p.10-15, 119",
+      "wait": "uncountable_entry",
+      "why": "118 p.10-15 (no chapter span)",
+      "writer": "manual",
+      "start": 118,
+      "end": 119,
+      "notes": [],
+      "before": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "96 (p.7-15), 97, 98 (p.1-13)",
+          "start": 96,
+          "end": 98
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "98 p.13-19, 99-101 + graft 102 p.16-18",
+          "start": 98,
+          "end": 101
+        }
+      ],
+      "after": [
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "138 (part) + 139",
+          "start": 138,
+          "end": 139
+        },
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "140, 141, 142 (part), 144 (part), 145 (part)",
+          "start": 140,
+          "end": 145
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 78,
+      "episode_title": "Training × Raw Ore × Scissor Hands",
+      "episode_type": "canon",
+      "sentence": "138 (part) + 139",
+      "wait": "uncountable_entry",
+      "why": "138 (part) + 139 (no chapter span)",
+      "writer": "manual",
+      "start": 138,
+      "end": 139,
+      "notes": [],
+      "before": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "98 p.13-19, 99-101 + graft 102 p.16-18",
+          "start": 98,
+          "end": 101
+        },
+        {
+          "episode": 70,
+          "episode_type": "canon",
+          "sentence": "118 p.10-15, 119",
+          "start": 118,
+          "end": 119
+        }
+      ],
+      "after": [
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "140, 141, 142 (part), 144 (part), 145 (part)",
+          "start": 140,
+          "end": 145
+        },
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "142 (tail — Jispa's death), 143, 144, 145 (tail), 146, 147, 148",
+          "start": 143,
+          "end": 148
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 79,
+      "episode_title": "Masadora × Big Strides × Bomb Devil",
+      "episode_type": "canon",
+      "sentence": "140, 141, 142 (part), 144 (part), 145 (part)",
+      "wait": "worded_entry",
+      "why": "142 (part)",
+      "writer": "manual",
+      "start": 140,
+      "end": 145,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "142-145",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): The G.I. Final opener regroups vol 15: ep 79 collects the badlands training from ch 142 (Ken/Ryu), 144 (Ryu sparring, the Troupe's boat) and 145 (Enhancement, the janken lecture, Razor's Eliminate) and then closes on ch 142's Bomber reveal, leaving ch 143 (Countdown) and ch 144's 'Release' massacre to open ep 80. Both hunterpedia directions carry the split (ep 79 Adapted = 140,141,142,144,145; ch 143 = ep 80 only)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 70,
+          "episode_type": "canon",
+          "sentence": "118 p.10-15, 119",
+          "start": 118,
+          "end": 119
+        },
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "138 (part) + 139",
+          "start": 138,
+          "end": 139
+        }
+      ],
+      "after": [
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "142 (tail — Jispa's death), 143, 144, 145 (tail), 146, 147, 148",
+          "start": 143,
+          "end": 148
+        },
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "149, 150, 151",
+          "start": 149,
+          "end": 151
+        }
+      ],
+      "partners": [
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "142 (tail — Jispa's death), 143, 144, 145 (tail), 146, 147, 148",
+          "start": 143,
+          "end": 148,
+          "common": [
+            142,
+            144,
+            145
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 80,
+      "episode_title": "Without Nen × New Year × Hunter Exam",
+      "episode_type": "canon",
+      "sentence": "142 (tail — Jispa's death), 143, 144, 145 (tail), 146, 147, 148",
+      "wait": "worded_entry",
+      "why": "142 (tail — Jispa's death)",
+      "writer": "manual",
+      "start": 143,
+      "end": 148,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "142-145",
+          "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): The G.I. Final opener regroups vol 15: ep 79 collects the badlands training from ch 142 (Ken/Ryu), 144 (Ryu sparring, the Troupe's boat) and 145 (Enhancement, the janken lecture, Razor's Eliminate) and then closes on ch 142's Bomber reveal, leaving ch 143 (Countdown) and ch 144's 'Release' massacre to open ep 80. Both hunterpedia directions carry the split (ep 79 Adapted = 140,141,142,144,145; ch 143 = ep 80 only)."
+        }
+      ],
+      "before": [
+        {
+          "episode": 78,
+          "episode_type": "canon",
+          "sentence": "138 (part) + 139",
+          "start": 138,
+          "end": 139
+        },
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "140, 141, 142 (part), 144 (part), 145 (part)",
+          "start": 140,
+          "end": 145
+        }
+      ],
+      "after": [
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "149, 150, 151",
+          "start": 149,
+          "end": 151
+        },
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "152, 153, 154, 155, 156 (part — through Killua's sumo win over Bopobo and the walk to the lighthouse)",
+          "start": 152,
+          "end": 156
+        }
+      ],
+      "partners": [
+        {
+          "episode": 79,
+          "episode_type": "canon",
+          "sentence": "140, 141, 142 (part), 144 (part), 145 (part)",
+          "start": 140,
+          "end": 145,
+          "common": [
+            142,
+            144,
+            145
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 82,
+      "episode_title": "Contact × Razor × A United Front",
+      "episode_type": "canon",
+      "sentence": "152, 153, 154, 155, 156 (part — through Killua's sumo win over Bopobo and the walk to the lighthouse)",
+      "wait": "worded_entry",
+      "why": "156 (part — through Killua's sumo win over Bopobo and the walk to the lighthouse)",
+      "writer": "manual",
+      "start": 152,
+      "end": 156,
+      "notes": [],
+      "before": [
+        {
+          "episode": 80,
+          "episode_type": "canon",
+          "sentence": "142 (tail — Jispa's death), 143, 144, 145 (tail), 146, 147, 148",
+          "start": 143,
+          "end": 148
+        },
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "149, 150, 151",
+          "start": 149,
+          "end": 151
+        }
+      ],
+      "after": [
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "156 (part), 157, 158, 159, 160 (part — the Tsezguerra alliance and the sports list)",
+          "start": 156,
+          "end": 160
+        },
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "160 (part — Bopobo's revolt and death), 161, 162, 163 (part)",
+          "start": 160,
+          "end": 163
+        }
+      ],
+      "partners": [
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "156 (part), 157, 158, 159, 160 (part — the Tsezguerra alliance and the sports list)",
+          "start": 156,
+          "end": 160,
+          "common": [
+            156
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 83,
+      "episode_title": "Meeting Again × Hisoka × Sporting Event",
+      "episode_type": "canon",
+      "sentence": "156 (part), 157, 158, 159, 160 (part — the Tsezguerra alliance and the sports list)",
+      "wait": "worded_entry",
+      "why": "156 (part)",
+      "writer": "manual",
+      "start": 156,
+      "end": 160,
+      "notes": [],
+      "before": [
+        {
+          "episode": 81,
+          "episode_type": "canon",
+          "sentence": "149, 150, 151",
+          "start": 149,
+          "end": 151
+        },
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "152, 153, 154, 155, 156 (part — through Killua's sumo win over Bopobo and the walk to the lighthouse)",
+          "start": 152,
+          "end": 156
+        }
+      ],
+      "after": [
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "160 (part — Bopobo's revolt and death), 161, 162, 163 (part)",
+          "start": 160,
+          "end": 163
+        },
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "163 (part), 164, 165, 166 (part — through Killua's hands being revealed)",
+          "start": 163,
+          "end": 166
+        }
+      ],
+      "partners": [
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "152, 153, 154, 155, 156 (part — through Killua's sumo win over Bopobo and the walk to the lighthouse)",
+          "start": 152,
+          "end": 156,
+          "common": [
+            156
+          ]
+        },
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "160 (part — Bopobo's revolt and death), 161, 162, 163 (part)",
+          "start": 160,
+          "end": 163,
+          "common": [
+            160
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 84,
+      "episode_title": "Lighthouse × 8 People × Game Master",
+      "episode_type": "canon",
+      "sentence": "160 (part — Bopobo's revolt and death), 161, 162, 163 (part)",
+      "wait": "worded_entry",
+      "why": "160 (part — Bopobo's revolt and death)",
+      "writer": "manual",
+      "start": 160,
+      "end": 163,
+      "notes": [],
+      "before": [
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "152, 153, 154, 155, 156 (part — through Killua's sumo win over Bopobo and the walk to the lighthouse)",
+          "start": 152,
+          "end": 156
+        },
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "156 (part), 157, 158, 159, 160 (part — the Tsezguerra alliance and the sports list)",
+          "start": 156,
+          "end": 160
+        }
+      ],
+      "after": [
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "163 (part), 164, 165, 166 (part — through Killua's hands being revealed)",
+          "start": 163,
+          "end": 166
+        },
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "166 (part), 167, 168, 169 (part — Razor's answer about Ging, Hisoka's exit, Genthru's call)",
+          "start": 166,
+          "end": 169
+        }
+      ],
+      "partners": [
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "156 (part), 157, 158, 159, 160 (part — the Tsezguerra alliance and the sports list)",
+          "start": 156,
+          "end": 160,
+          "common": [
+            160
+          ]
+        },
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "163 (part), 164, 165, 166 (part — through Killua's hands being revealed)",
+          "start": 163,
+          "end": 166,
+          "common": [
+            163
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 85,
+      "episode_title": "Jan × Ken × Rock",
+      "episode_type": "canon",
+      "sentence": "163 (part), 164, 165, 166 (part — through Killua's hands being revealed)",
+      "wait": "worded_entry",
+      "why": "163 (part)",
+      "writer": "manual",
+      "start": 163,
+      "end": 166,
+      "notes": [],
+      "before": [
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "156 (part), 157, 158, 159, 160 (part — the Tsezguerra alliance and the sports list)",
+          "start": 156,
+          "end": 160
+        },
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "160 (part — Bopobo's revolt and death), 161, 162, 163 (part)",
+          "start": 160,
+          "end": 163
+        }
+      ],
+      "after": [
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "166 (part), 167, 168, 169 (part — Razor's answer about Ging, Hisoka's exit, Genthru's call)",
+          "start": 166,
+          "end": 169
+        },
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "169 (part), 170, 171, 172, 173",
+          "start": 169,
+          "end": 173
+        }
+      ],
+      "partners": [
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "160 (part — Bopobo's revolt and death), 161, 162, 163 (part)",
+          "start": 160,
+          "end": 163,
+          "common": [
+            163
+          ]
+        },
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "166 (part), 167, 168, 169 (part — Razor's answer about Ging, Hisoka's exit, Genthru's call)",
+          "start": 166,
+          "end": 169,
+          "common": [
+            166
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 86,
+      "episode_title": "Unite × Impact × Bungee Gum",
+      "episode_type": "canon",
+      "sentence": "166 (part), 167, 168, 169 (part — Razor's answer about Ging, Hisoka's exit, Genthru's call)",
+      "wait": "worded_entry",
+      "why": "166 (part)",
+      "writer": "manual",
+      "start": 166,
+      "end": 169,
+      "notes": [],
+      "before": [
+        {
+          "episode": 84,
+          "episode_type": "canon",
+          "sentence": "160 (part — Bopobo's revolt and death), 161, 162, 163 (part)",
+          "start": 160,
+          "end": 163
+        },
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "163 (part), 164, 165, 166 (part — through Killua's hands being revealed)",
+          "start": 163,
+          "end": 166
+        }
+      ],
+      "after": [
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "169 (part), 170, 171, 172, 173",
+          "start": 169,
+          "end": 173
+        },
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "174, 175",
+          "start": 174,
+          "end": 175
+        }
+      ],
+      "partners": [
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "163 (part), 164, 165, 166 (part — through Killua's hands being revealed)",
+          "start": 163,
+          "end": 166,
+          "common": [
+            166
+          ]
+        },
+        {
+          "episode": 87,
+          "episode_type": "canon",
+          "sentence": "169 (part), 170, 171, 172, 173",
+          "start": 169,
+          "end": 173,
+          "common": [
+            169
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 87,
+      "episode_title": "Struggle × Pinch × War Declaration",
+      "episode_type": "canon",
+      "sentence": "169 (part), 170, 171, 172, 173",
+      "wait": "worded_entry",
+      "why": "169 (part)",
+      "writer": "manual",
+      "start": 169,
+      "end": 173,
+      "notes": [],
+      "before": [
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "163 (part), 164, 165, 166 (part — through Killua's hands being revealed)",
+          "start": 163,
+          "end": 166
+        },
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "166 (part), 167, 168, 169 (part — Razor's answer about Ging, Hisoka's exit, Genthru's call)",
+          "start": 166,
+          "end": 169
+        }
+      ],
+      "after": [
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "174, 175",
+          "start": 174,
+          "end": 175
+        },
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "176, 177, 178",
+          "start": 176,
+          "end": 178
+        }
+      ],
+      "partners": [
+        {
+          "episode": 86,
+          "episode_type": "canon",
+          "sentence": "166 (part), 167, 168, 169 (part — Razor's answer about Ging, Hisoka's exit, Genthru's call)",
+          "start": 166,
+          "end": 169,
+          "common": [
+            169
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 90,
+      "episode_title": "Energy × Gyo × Little Flower",
+      "episode_type": "canon",
+      "sentence": "179, 180, 181 (part)",
+      "wait": "worded_entry",
+      "why": "181 (part)",
+      "writer": "manual",
+      "start": 179,
+      "end": 181,
+      "notes": [],
+      "before": [
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "174, 175",
+          "start": 174,
+          "end": 175
+        },
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "176, 177, 178",
+          "start": 176,
+          "end": 178
+        }
+      ],
+      "after": [
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "181 (part), 182, 183 (part — through the quiz announcement and the cloaked man disarming Genthru's Countdown)",
+          "start": 181,
+          "end": 183
+        },
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "183 (part), 184, 185 p.1-11",
+          "start": 183,
+          "end": 185
+        }
+      ],
+      "partners": [
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "181 (part), 182, 183 (part — through the quiz announcement and the cloaked man disarming Genthru's Countdown)",
+          "start": 181,
+          "end": 183,
+          "common": [
+            181
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 91,
+      "episode_title": "Cruelty × Determination × Climax",
+      "episode_type": "canon",
+      "sentence": "181 (part), 182, 183 (part — through the quiz announcement and the cloaked man disarming Genthru's Countdown)",
+      "wait": "worded_entry",
+      "why": "181 (part)",
+      "writer": "manual",
+      "start": 181,
+      "end": 183,
+      "notes": [],
+      "before": [
+        {
+          "episode": 89,
+          "episode_type": "canon",
+          "sentence": "176, 177, 178",
+          "start": 176,
+          "end": 178
+        },
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "179, 180, 181 (part)",
+          "start": 179,
+          "end": 181
+        }
+      ],
+      "after": [
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "183 (part), 184, 185 p.1-11",
+          "start": 183,
+          "end": 185
+        }
+      ],
+      "partners": [
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "179, 180, 181 (part)",
+          "start": 179,
+          "end": 181,
+          "common": [
+            181
+          ]
+        },
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "183 (part), 184, 185 p.1-11",
+          "start": 183,
+          "end": 185,
+          "common": [
+            183
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 92,
+      "episode_title": "Game × Everything Cleared × Finale",
+      "episode_type": "canon",
+      "sentence": "183 (part), 184, 185 p.1-11",
+      "wait": "worded_entry",
+      "why": "183 (part)",
+      "writer": "manual",
+      "start": 183,
+      "end": 185,
+      "notes": [],
+      "before": [
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "179, 180, 181 (part)",
+          "start": 179,
+          "end": 181
+        },
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "181 (part), 182, 183 (part — through the quiz announcement and the cloaked man disarming Genthru's Countdown)",
+          "start": 181,
+          "end": 183
+        }
+      ],
+      "after": [],
+      "partners": [
+        {
+          "episode": 91,
+          "episode_type": "canon",
+          "sentence": "181 (part), 182, 183 (part — through the quiz announcement and the cloaked man disarming Genthru's Countdown)",
+          "start": 181,
+          "end": 183,
+          "common": [
+            183
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

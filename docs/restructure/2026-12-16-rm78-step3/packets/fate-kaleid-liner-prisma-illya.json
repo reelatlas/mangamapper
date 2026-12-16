@@ -1,0 +1,38 @@
+{
+  "series_id": "fate-kaleid-liner-prisma-illya",
+  "title": "Fate/kaleid liner Prisma☆Illya",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 10,
+      "episode_title": "Kaleidoscope",
+      "episode_type": "canon",
+      "sentence": "13, Epilogue (13.5; counted as AniList's 14th chapter)",
+      "wait": "uncountable_entry",
+      "why": "Epilogue (13.5; counted as AniList's 14th chapter) (no chapter span)",
+      "writer": "manual",
+      "start": 13,
+      "end": 13,
+      "notes": [],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "mixed",
+          "sentence": "11",
+          "start": 11,
+          "end": 11
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "12",
+          "start": 12,
+          "end": 12
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

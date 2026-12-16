@@ -1,0 +1,39 @@
+{
+ "series_id": "fate-kaleid-liner-prisma-illya",
+ "lists": [
+  {
+   "episode": 10,
+   "sentence": "13, Epilogue (13.5; counted as AniList's 14th chapter)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 13,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "13"
+    },
+    {
+     "chapter": 13.5,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "counted as AniList's 14th chapter",
+     "read_from": "Epilogue (13.5; counted as AniList's 14th chapter)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Epilogue is written out as 13.5 in the sentence; stored START and END are both 13."
+  }
+ ]
+}

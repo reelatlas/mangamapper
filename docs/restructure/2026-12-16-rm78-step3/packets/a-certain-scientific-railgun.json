@@ -1,0 +1,1914 @@
+{
+  "series_id": "a-certain-scientific-railgun",
+  "title": "A Certain Scientific Railgun",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 12,
+      "episode_title": "AIM Burst",
+      "episode_type": "canon",
+      "sentence": "1-16 (Level Upper main story)",
+      "wait": "worded_entry",
+      "why": "1-16 (Level Upper main story)",
+      "writer": "manual",
+      "start": 1,
+      "end": 16,
+      "notes": [],
+      "before": [],
+      "after": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "25 (tail pages), 26-27, 28 (first pages + a couple of mid pages)",
+          "start": 26,
+          "end": 28
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "28 (bulk: remaining pages), 29 (most; last few pages left for ep 34)",
+          "start": 28,
+          "end": 29
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "31, 32 (first half), 37 (~6 pages, Touma-side pulled forward)",
+          "start": 31,
+          "end": 32,
+          "common": [
+            6
+          ]
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "34 (first half), 37 (11 pages: Accelerator's Misaka-1 flashback, tankobon version)",
+          "start": 34,
+          "end": 34,
+          "common": [
+            1,
+            11
+          ]
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "63 (Exterior-codes explanation, referenced only), 64 (second half), 65 (Parts 1-3 bulk: Gensei/Misaki traps, Kuroko blinds the puppet; Kuroko-thread tail deferred to ep 61)",
+          "start": 64,
+          "end": 65,
+          "common": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 32,
+      "episode_title": "ITEM",
+      "episode_type": "canon",
+      "sentence": "25 (tail pages), 26-27, 28 (first pages + a couple of mid pages)",
+      "wait": "worded_entry",
+      "why": "25 (tail pages)",
+      "writer": "manual",
+      "start": 26,
+      "end": 28,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "25-37",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Corrected zone facts: the Sisters retell zone for eps 32-39 spans ch 25 (tail) through ch 37 — NOT 27-39 as stored. Chs 38-39 belong to ep 40 (S16; fandom ch-38/39 reverse maps list E16 only for the mainline content, and ANB S16: 'This episode adapts original manga chapters 38 & 39 from volume 7'). Ch 37 ('August 21, Part 5', the Touma/Mikoto bridge chapter) is interleaved as fragments across eps 35, 36, 37 and 39 rather than adapted in one place. The Index-side material is Index light novel vol 3 (Touma/Ac"
+        }
+      ],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "1-16 (Level Upper main story)",
+          "start": 1,
+          "end": 16
+        }
+      ],
+      "after": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "28 (bulk: remaining pages), 29 (most; last few pages left for ep 34)",
+          "start": 28,
+          "end": 29
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "29 (tail: last few pages), 30",
+          "start": 30,
+          "end": 30
+        }
+      ],
+      "partners": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "28 (bulk: remaining pages), 29 (most; last few pages left for ep 34)",
+          "start": 28,
+          "end": 29,
+          "common": [
+            28
+          ]
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "18-39 (Sisters arc complete)",
+          "start": 18,
+          "end": 39,
+          "common": [
+            25,
+            26,
+            27,
+            28
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 33,
+      "episode_title": "AIM Stalker",
+      "episode_type": "canon",
+      "sentence": "28 (bulk: remaining pages), 29 (most; last few pages left for ep 34)",
+      "wait": "worded_entry",
+      "why": "28 (bulk: remaining pages)",
+      "writer": "manual",
+      "start": 28,
+      "end": 29,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "25-37",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Corrected zone facts: the Sisters retell zone for eps 32-39 spans ch 25 (tail) through ch 37 — NOT 27-39 as stored. Chs 38-39 belong to ep 40 (S16; fandom ch-38/39 reverse maps list E16 only for the mainline content, and ANB S16: 'This episode adapts original manga chapters 38 & 39 from volume 7'). Ch 37 ('August 21, Part 5', the Touma/Mikoto bridge chapter) is interleaved as fragments across eps 35, 36, 37 and 39 rather than adapted in one place. The Index-side material is Index light novel vol 3 (Touma/Ac"
+        }
+      ],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "1-16 (Level Upper main story)",
+          "start": 1,
+          "end": 16
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "25 (tail pages), 26-27, 28 (first pages + a couple of mid pages)",
+          "start": 26,
+          "end": 28
+        }
+      ],
+      "after": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "29 (tail: last few pages), 30",
+          "start": 30,
+          "end": 30
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "31, 32 (first half), 37 (~6 pages, Touma-side pulled forward)",
+          "start": 31,
+          "end": 32
+        }
+      ],
+      "partners": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "25 (tail pages), 26-27, 28 (first pages + a couple of mid pages)",
+          "start": 26,
+          "end": 28,
+          "common": [
+            28
+          ]
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "29 (tail: last few pages), 30",
+          "start": 30,
+          "end": 30,
+          "common": [
+            29
+          ]
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "18-39 (Sisters arc complete)",
+          "start": 18,
+          "end": 39,
+          "common": [
+            28,
+            29
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 34,
+      "episode_title": "Meltdowner",
+      "episode_type": "canon",
+      "sentence": "29 (tail: last few pages), 30",
+      "wait": "worded_entry",
+      "why": "29 (tail: last few pages)",
+      "writer": "manual",
+      "start": 30,
+      "end": 30,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "25-37",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Corrected zone facts: the Sisters retell zone for eps 32-39 spans ch 25 (tail) through ch 37 — NOT 27-39 as stored. Chs 38-39 belong to ep 40 (S16; fandom ch-38/39 reverse maps list E16 only for the mainline content, and ANB S16: 'This episode adapts original manga chapters 38 & 39 from volume 7'). Ch 37 ('August 21, Part 5', the Touma/Mikoto bridge chapter) is interleaved as fragments across eps 35, 36, 37 and 39 rather than adapted in one place. The Index-side material is Index light novel vol 3 (Touma/Ac"
+        }
+      ],
+      "before": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "25 (tail pages), 26-27, 28 (first pages + a couple of mid pages)",
+          "start": 26,
+          "end": 28
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "28 (bulk: remaining pages), 29 (most; last few pages left for ep 34)",
+          "start": 28,
+          "end": 29
+        }
+      ],
+      "after": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "31, 32 (first half), 37 (~6 pages, Touma-side pulled forward)",
+          "start": 31,
+          "end": 32
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "32 (second half), 33, 37 (fragment)",
+          "start": 32,
+          "end": 33
+        }
+      ],
+      "partners": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "28 (bulk: remaining pages), 29 (most; last few pages left for ep 34)",
+          "start": 28,
+          "end": 29,
+          "common": [
+            29
+          ]
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "18-39 (Sisters arc complete)",
+          "start": 18,
+          "end": 39,
+          "common": [
+            29,
+            30
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 35,
+      "episode_title": "The Vending Machine",
+      "episode_type": "canon",
+      "sentence": "31, 32 (first half), 37 (~6 pages, Touma-side pulled forward)",
+      "wait": "worded_entry",
+      "why": "32 (first half)",
+      "writer": "manual",
+      "start": 31,
+      "end": 32,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "25-37",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Corrected zone facts: the Sisters retell zone for eps 32-39 spans ch 25 (tail) through ch 37 — NOT 27-39 as stored. Chs 38-39 belong to ep 40 (S16; fandom ch-38/39 reverse maps list E16 only for the mainline content, and ANB S16: 'This episode adapts original manga chapters 38 & 39 from volume 7'). Ch 37 ('August 21, Part 5', the Touma/Mikoto bridge chapter) is interleaved as fragments across eps 35, 36, 37 and 39 rather than adapted in one place. The Index-side material is Index light novel vol 3 (Touma/Ac"
+        }
+      ],
+      "before": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "28 (bulk: remaining pages), 29 (most; last few pages left for ep 34)",
+          "start": 28,
+          "end": 29
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "29 (tail: last few pages), 30",
+          "start": 30,
+          "end": 30
+        }
+      ],
+      "after": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "32 (second half), 33, 37 (fragment)",
+          "start": 32,
+          "end": 33
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "34 (first half), 37 (11 pages: Accelerator's Misaka-1 flashback, tankobon version)",
+          "start": 34,
+          "end": 34
+        }
+      ],
+      "partners": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "32 (second half), 33, 37 (fragment)",
+          "start": 32,
+          "end": 33,
+          "common": [
+            32,
+            37
+          ]
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "34 (first half), 37 (11 pages: Accelerator's Misaka-1 flashback, tankobon version)",
+          "start": 34,
+          "end": 34,
+          "common": [
+            37
+          ]
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "35 (tail: last few pages), 36, 37 (remainder: all but the Accelerator-flashback pages used in ep 37)",
+          "start": 36,
+          "end": 37,
+          "common": [
+            37
+          ]
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "18-39 (Sisters arc complete)",
+          "start": 18,
+          "end": 39,
+          "common": [
+            31,
+            32,
+            37
+          ]
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "1-16 (Level Upper main story)",
+          "start": 1,
+          "end": 16,
+          "common": [
+            6
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 36,
+      "episode_title": "Tree Diagram",
+      "episode_type": "canon",
+      "sentence": "32 (second half), 33, 37 (fragment)",
+      "wait": "worded_entry",
+      "why": "32 (second half)",
+      "writer": "manual",
+      "start": 32,
+      "end": 33,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "25-37",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Corrected zone facts: the Sisters retell zone for eps 32-39 spans ch 25 (tail) through ch 37 — NOT 27-39 as stored. Chs 38-39 belong to ep 40 (S16; fandom ch-38/39 reverse maps list E16 only for the mainline content, and ANB S16: 'This episode adapts original manga chapters 38 & 39 from volume 7'). Ch 37 ('August 21, Part 5', the Touma/Mikoto bridge chapter) is interleaved as fragments across eps 35, 36, 37 and 39 rather than adapted in one place. The Index-side material is Index light novel vol 3 (Touma/Ac"
+        }
+      ],
+      "before": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "29 (tail: last few pages), 30",
+          "start": 30,
+          "end": 30
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "31, 32 (first half), 37 (~6 pages, Touma-side pulled forward)",
+          "start": 31,
+          "end": 32
+        }
+      ],
+      "after": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "34 (first half), 37 (11 pages: Accelerator's Misaka-1 flashback, tankobon version)",
+          "start": 34,
+          "end": 34
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "34 (second half), 35 (most; last few pages left for ep 39)",
+          "start": 34,
+          "end": 35
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "31, 32 (first half), 37 (~6 pages, Touma-side pulled forward)",
+          "start": 31,
+          "end": 32,
+          "common": [
+            32,
+            37
+          ]
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "34 (first half), 37 (11 pages: Accelerator's Misaka-1 flashback, tankobon version)",
+          "start": 34,
+          "end": 34,
+          "common": [
+            37
+          ]
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "35 (tail: last few pages), 36, 37 (remainder: all but the Accelerator-flashback pages used in ep 37)",
+          "start": 36,
+          "end": 37,
+          "common": [
+            37
+          ]
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "18-39 (Sisters arc complete)",
+          "start": 18,
+          "end": 39,
+          "common": [
+            32,
+            33,
+            37
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 37,
+      "episode_title": "Accelerator",
+      "episode_type": "canon",
+      "sentence": "34 (first half), 37 (11 pages: Accelerator's Misaka-1 flashback, tankobon version)",
+      "wait": "worded_entry",
+      "why": "34 (first half)",
+      "writer": "manual",
+      "start": 34,
+      "end": 34,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "25-37",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Corrected zone facts: the Sisters retell zone for eps 32-39 spans ch 25 (tail) through ch 37 — NOT 27-39 as stored. Chs 38-39 belong to ep 40 (S16; fandom ch-38/39 reverse maps list E16 only for the mainline content, and ANB S16: 'This episode adapts original manga chapters 38 & 39 from volume 7'). Ch 37 ('August 21, Part 5', the Touma/Mikoto bridge chapter) is interleaved as fragments across eps 35, 36, 37 and 39 rather than adapted in one place. The Index-side material is Index light novel vol 3 (Touma/Ac"
+        }
+      ],
+      "before": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "31, 32 (first half), 37 (~6 pages, Touma-side pulled forward)",
+          "start": 31,
+          "end": 32
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "32 (second half), 33, 37 (fragment)",
+          "start": 32,
+          "end": 33
+        }
+      ],
+      "after": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "34 (second half), 35 (most; last few pages left for ep 39)",
+          "start": 34,
+          "end": 35
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "35 (tail: last few pages), 36, 37 (remainder: all but the Accelerator-flashback pages used in ep 37)",
+          "start": 36,
+          "end": 37
+        }
+      ],
+      "partners": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "32 (second half), 33, 37 (fragment)",
+          "start": 32,
+          "end": 33,
+          "common": [
+            37
+          ]
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "34 (second half), 35 (most; last few pages left for ep 39)",
+          "start": 34,
+          "end": 35,
+          "common": [
+            34
+          ]
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "31, 32 (first half), 37 (~6 pages, Touma-side pulled forward)",
+          "start": 31,
+          "end": 32,
+          "common": [
+            37
+          ]
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "35 (tail: last few pages), 36, 37 (remainder: all but the Accelerator-flashback pages used in ep 37)",
+          "start": 36,
+          "end": 37,
+          "common": [
+            37
+          ]
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "18-39 (Sisters arc complete)",
+          "start": 18,
+          "end": 39,
+          "common": [
+            34,
+            37
+          ]
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "63 (Exterior-codes explanation, referenced only), 64 (second half), 65 (Parts 1-3 bulk: Gensei/Misaki traps, Kuroko blinds the puppet; Kuroko-thread tail deferred to ep 61)",
+          "start": 64,
+          "end": 65,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "1-16 (Level Upper main story)",
+          "start": 1,
+          "end": 16,
+          "common": [
+            1,
+            11
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 38,
+      "episode_title": "The Promise",
+      "episode_type": "canon",
+      "sentence": "34 (second half), 35 (most; last few pages left for ep 39)",
+      "wait": "worded_entry",
+      "why": "34 (second half)",
+      "writer": "manual",
+      "start": 34,
+      "end": 35,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "25-37",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Corrected zone facts: the Sisters retell zone for eps 32-39 spans ch 25 (tail) through ch 37 — NOT 27-39 as stored. Chs 38-39 belong to ep 40 (S16; fandom ch-38/39 reverse maps list E16 only for the mainline content, and ANB S16: 'This episode adapts original manga chapters 38 & 39 from volume 7'). Ch 37 ('August 21, Part 5', the Touma/Mikoto bridge chapter) is interleaved as fragments across eps 35, 36, 37 and 39 rather than adapted in one place. The Index-side material is Index light novel vol 3 (Touma/Ac"
+        }
+      ],
+      "before": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "32 (second half), 33, 37 (fragment)",
+          "start": 32,
+          "end": 33
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "34 (first half), 37 (11 pages: Accelerator's Misaka-1 flashback, tankobon version)",
+          "start": 34,
+          "end": 34
+        }
+      ],
+      "after": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "35 (tail: last few pages), 36, 37 (remainder: all but the Accelerator-flashback pages used in ep 37)",
+          "start": 36,
+          "end": 37
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "18-39 (Sisters arc complete)",
+          "start": 18,
+          "end": 39
+        }
+      ],
+      "partners": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "34 (first half), 37 (11 pages: Accelerator's Misaka-1 flashback, tankobon version)",
+          "start": 34,
+          "end": 34,
+          "common": [
+            34
+          ]
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "35 (tail: last few pages), 36, 37 (remainder: all but the Accelerator-flashback pages used in ep 37)",
+          "start": 36,
+          "end": 37,
+          "common": [
+            35
+          ]
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "18-39 (Sisters arc complete)",
+          "start": 18,
+          "end": 39,
+          "common": [
+            34,
+            35
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 39,
+      "episode_title": "Kamijou Touma",
+      "episode_type": "canon",
+      "sentence": "35 (tail: last few pages), 36, 37 (remainder: all but the Accelerator-flashback pages used in ep 37)",
+      "wait": "worded_entry",
+      "why": "35 (tail: last few pages)",
+      "writer": "manual",
+      "start": 36,
+      "end": 37,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "25-37",
+          "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Corrected zone facts: the Sisters retell zone for eps 32-39 spans ch 25 (tail) through ch 37 — NOT 27-39 as stored. Chs 38-39 belong to ep 40 (S16; fandom ch-38/39 reverse maps list E16 only for the mainline content, and ANB S16: 'This episode adapts original manga chapters 38 & 39 from volume 7'). Ch 37 ('August 21, Part 5', the Touma/Mikoto bridge chapter) is interleaved as fragments across eps 35, 36, 37 and 39 rather than adapted in one place. The Index-side material is Index light novel vol 3 (Touma/Ac"
+        }
+      ],
+      "before": [
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "34 (first half), 37 (11 pages: Accelerator's Misaka-1 flashback, tankobon version)",
+          "start": 34,
+          "end": 34
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "34 (second half), 35 (most; last few pages left for ep 39)",
+          "start": 34,
+          "end": 35
+        }
+      ],
+      "after": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "18-39 (Sisters arc complete)",
+          "start": 18,
+          "end": 39
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "43",
+          "start": 43,
+          "end": 43
+        }
+      ],
+      "partners": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "34 (second half), 35 (most; last few pages left for ep 39)",
+          "start": 34,
+          "end": 35,
+          "common": [
+            35
+          ]
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "18-39 (Sisters arc complete)",
+          "start": 18,
+          "end": 39,
+          "common": [
+            35,
+            36,
+            37
+          ]
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "34 (first half), 37 (11 pages: Accelerator's Misaka-1 flashback, tankobon version)",
+          "start": 34,
+          "end": 34,
+          "common": [
+            37
+          ]
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "32 (second half), 33, 37 (fragment)",
+          "start": 32,
+          "end": 33,
+          "common": [
+            37
+          ]
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "31, 32 (first half), 37 (~6 pages, Touma-side pulled forward)",
+          "start": 31,
+          "end": 32,
+          "common": [
+            37
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 40,
+      "episode_title": "Sisterhood",
+      "episode_type": "canon",
+      "sentence": "18-39 (Sisters arc complete)",
+      "wait": "worded_entry",
+      "why": "18-39 (Sisters arc complete)",
+      "writer": "manual",
+      "start": 18,
+      "end": 39,
+      "notes": [],
+      "before": [
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "34 (second half), 35 (most; last few pages left for ep 39)",
+          "start": 34,
+          "end": 35
+        },
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "35 (tail: last few pages), 36, 37 (remainder: all but the Accelerator-flashback pages used in ep 37)",
+          "start": 36,
+          "end": 37
+        }
+      ],
+      "after": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "43",
+          "start": 43,
+          "end": 43
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "44, 45 (first half: Misuzu arrives, Kinuho/Maaya, 10032 substitutes)",
+          "start": 44,
+          "end": 45
+        }
+      ],
+      "partners": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "35 (tail: last few pages), 36, 37 (remainder: all but the Accelerator-flashback pages used in ep 37)",
+          "start": 36,
+          "end": 37,
+          "common": [
+            35,
+            36,
+            37
+          ]
+        },
+        {
+          "episode": 38,
+          "episode_type": "canon",
+          "sentence": "34 (second half), 35 (most; last few pages left for ep 39)",
+          "start": 34,
+          "end": 35,
+          "common": [
+            34,
+            35
+          ]
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "34 (first half), 37 (11 pages: Accelerator's Misaka-1 flashback, tankobon version)",
+          "start": 34,
+          "end": 34,
+          "common": [
+            34,
+            37
+          ]
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "32 (second half), 33, 37 (fragment)",
+          "start": 32,
+          "end": 33,
+          "common": [
+            32,
+            33,
+            37
+          ]
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "31, 32 (first half), 37 (~6 pages, Touma-side pulled forward)",
+          "start": 31,
+          "end": 32,
+          "common": [
+            31,
+            32,
+            37
+          ]
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "29 (tail: last few pages), 30",
+          "start": 30,
+          "end": 30,
+          "common": [
+            29,
+            30
+          ]
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "28 (bulk: remaining pages), 29 (most; last few pages left for ep 34)",
+          "start": 28,
+          "end": 29,
+          "common": [
+            28,
+            29
+          ]
+        },
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "25 (tail pages), 26-27, 28 (first pages + a couple of mid pages)",
+          "start": 26,
+          "end": 28,
+          "common": [
+            25,
+            26,
+            27,
+            28
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 50,
+      "episode_title": "The Daihasei Festival",
+      "episode_type": "canon",
+      "sentence": "44, 45 (first half: Misuzu arrives, Kinuho/Maaya, 10032 substitutes)",
+      "wait": "worded_entry",
+      "why": "45 (first half: Misuzu arrives, Kinuho/Maaya, 10032 substitutes)",
+      "writer": "manual",
+      "start": 44,
+      "end": 45,
+      "notes": [],
+      "before": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "18-39 (Sisters arc complete)",
+          "start": 18,
+          "end": 39
+        },
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "43",
+          "start": 43,
+          "end": 43
+        }
+      ],
+      "after": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "45 (Balloon Hunter half), 46, 47 (first half: Misuzu lunch, Touma drink line, Shadow Metal search)",
+          "start": 45,
+          "end": 47
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "47 (second half: Uiharu finds DNA-computer article, 'File Deleted', night parade), 48, 49 (opening beat only)",
+          "start": 47,
+          "end": 49
+        }
+      ],
+      "partners": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "45 (Balloon Hunter half), 46, 47 (first half: Misuzu lunch, Touma drink line, Shadow Metal search)",
+          "start": 45,
+          "end": 47,
+          "common": [
+            45
+          ]
+        },
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "56 (tail: Kuroko/Saten Bank list), 57, 58, 59 (first half: Xochitl vs Kouzaku's puppet), 61 (opening beat as cold close: Keitz/10032, alarm)",
+          "start": 57,
+          "end": 59,
+          "common": [
+            10032
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 51,
+      "episode_title": "Balloon Hunter",
+      "episode_type": "canon",
+      "sentence": "45 (Balloon Hunter half), 46, 47 (first half: Misuzu lunch, Touma drink line, Shadow Metal search)",
+      "wait": "worded_entry",
+      "why": "45 (Balloon Hunter half)",
+      "writer": "manual",
+      "start": 45,
+      "end": 47,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "46-47",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 47's Misuzu lunch / Touma drink-line scene is placed before ch 46's ending (10032 collapses), which closes the episode."
+        }
+      ],
+      "before": [
+        {
+          "episode": 49,
+          "episode_type": "canon",
+          "sentence": "43",
+          "start": 43,
+          "end": 43
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "44, 45 (first half: Misuzu arrives, Kinuho/Maaya, 10032 substitutes)",
+          "start": 44,
+          "end": 45
+        }
+      ],
+      "after": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "47 (second half: Uiharu finds DNA-computer article, 'File Deleted', night parade), 48, 49 (opening beat only)",
+          "start": 47,
+          "end": 49
+        },
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "49, 50",
+          "start": 49,
+          "end": 50
+        }
+      ],
+      "partners": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "44, 45 (first half: Misuzu arrives, Kinuho/Maaya, 10032 substitutes)",
+          "start": 44,
+          "end": 45,
+          "common": [
+            45
+          ]
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "47 (second half: Uiharu finds DNA-computer article, 'File Deleted', night parade), 48, 49 (opening beat only)",
+          "start": 47,
+          "end": 49,
+          "common": [
+            47
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 52,
+      "episode_title": "Tampering",
+      "episode_type": "canon",
+      "sentence": "47 (second half: Uiharu finds DNA-computer article, 'File Deleted', night parade), 48, 49 (opening beat only)",
+      "wait": "worded_entry",
+      "why": "47 (second half: Uiharu finds DNA-computer article, 'File Deleted', night parade)",
+      "writer": "manual",
+      "start": 47,
+      "end": 49,
+      "notes": [],
+      "before": [
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "44, 45 (first half: Misuzu arrives, Kinuho/Maaya, 10032 substitutes)",
+          "start": 44,
+          "end": 45
+        },
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "45 (Balloon Hunter half), 46, 47 (first half: Misuzu lunch, Touma drink line, Shadow Metal search)",
+          "start": 45,
+          "end": 47
+        }
+      ],
+      "after": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "49, 50",
+          "start": 49,
+          "end": 50
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "51, 52",
+          "start": 51,
+          "end": 52
+        }
+      ],
+      "partners": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "45 (Balloon Hunter half), 46, 47 (first half: Misuzu lunch, Touma drink line, Shadow Metal search)",
+          "start": 45,
+          "end": 47,
+          "common": [
+            47
+          ]
+        },
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "49, 50",
+          "start": 49,
+          "end": 50,
+          "common": [
+            49
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 53,
+      "episode_title": "Trust",
+      "episode_type": "canon",
+      "sentence": "49, 50",
+      "wait": "shared_chapter",
+      "why": "49, also ep 52",
+      "writer": "manual",
+      "start": 49,
+      "end": 50,
+      "notes": [],
+      "before": [
+        {
+          "episode": 51,
+          "episode_type": "canon",
+          "sentence": "45 (Balloon Hunter half), 46, 47 (first half: Misuzu lunch, Touma drink line, Shadow Metal search)",
+          "start": 45,
+          "end": 47
+        },
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "47 (second half: Uiharu finds DNA-computer article, 'File Deleted', night parade), 48, 49 (opening beat only)",
+          "start": 47,
+          "end": 49
+        }
+      ],
+      "after": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "51, 52",
+          "start": 51,
+          "end": 52
+        },
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "53, 54, 55 (opening beat only: restored data reveals Misaki's photo)",
+          "start": 53,
+          "end": 55
+        }
+      ],
+      "partners": [
+        {
+          "episode": 52,
+          "episode_type": "canon",
+          "sentence": "47 (second half: Uiharu finds DNA-computer article, 'File Deleted', night parade), 48, 49 (opening beat only)",
+          "start": 47,
+          "end": 49,
+          "common": [
+            49
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 55,
+      "episode_title": "Auribus oculi fideliores sunt.",
+      "episode_type": "canon",
+      "sentence": "53, 54, 55 (opening beat only: restored data reveals Misaki's photo)",
+      "wait": "worded_entry",
+      "why": "55 (opening beat only: restored data reveals Misaki's photo)",
+      "writer": "manual",
+      "start": 53,
+      "end": 55,
+      "notes": [],
+      "before": [
+        {
+          "episode": 53,
+          "episode_type": "canon",
+          "sentence": "49, 50",
+          "start": 49,
+          "end": 50
+        },
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "51, 52",
+          "start": 51,
+          "end": 52
+        }
+      ],
+      "after": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "55, 56, 57 (opening scene only: Uiharu wakes in the infirmary and is told the truth)",
+          "start": 55,
+          "end": 57
+        },
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "56 (tail: Kuroko/Saten Bank list), 57, 58, 59 (first half: Xochitl vs Kouzaku's puppet), 61 (opening beat as cold close: Keitz/10032, alarm)",
+          "start": 57,
+          "end": 59
+        }
+      ],
+      "partners": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "55, 56, 57 (opening scene only: Uiharu wakes in the infirmary and is told the truth)",
+          "start": 55,
+          "end": 57,
+          "common": [
+            55
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 56,
+      "episode_title": "Railgun ✕ Mental Out",
+      "episode_type": "canon",
+      "sentence": "55, 56, 57 (opening scene only: Uiharu wakes in the infirmary and is told the truth)",
+      "wait": "worded_entry",
+      "why": "57 (opening scene only: Uiharu wakes in the infirmary and is told the truth)",
+      "writer": "manual",
+      "start": 55,
+      "end": 57,
+      "notes": [],
+      "before": [
+        {
+          "episode": 54,
+          "episode_type": "canon",
+          "sentence": "51, 52",
+          "start": 51,
+          "end": 52
+        },
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "53, 54, 55 (opening beat only: restored data reveals Misaki's photo)",
+          "start": 53,
+          "end": 55
+        }
+      ],
+      "after": [
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "56 (tail: Kuroko/Saten Bank list), 57, 58, 59 (first half: Xochitl vs Kouzaku's puppet), 61 (opening beat as cold close: Keitz/10032, alarm)",
+          "start": 57,
+          "end": 59
+        },
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "59 (second half: Misaki/Dolly flashback), 60, 61",
+          "start": 59,
+          "end": 61
+        }
+      ],
+      "partners": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "53, 54, 55 (opening beat only: restored data reveals Misaki's photo)",
+          "start": 53,
+          "end": 55,
+          "common": [
+            55
+          ]
+        },
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "56 (tail: Kuroko/Saten Bank list), 57, 58, 59 (first half: Xochitl vs Kouzaku's puppet), 61 (opening beat as cold close: Keitz/10032, alarm)",
+          "start": 57,
+          "end": 59,
+          "common": [
+            56,
+            57
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 57,
+      "episode_title": "Kozaku Mitori",
+      "episode_type": "canon",
+      "sentence": "56 (tail: Kuroko/Saten Bank list), 57, 58, 59 (first half: Xochitl vs Kouzaku's puppet), 61 (opening beat as cold close: Keitz/10032, alarm)",
+      "wait": "worded_entry",
+      "why": "56 (tail: Kuroko/Saten Bank list)",
+      "writer": "manual",
+      "start": 57,
+      "end": 59,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "61",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 61's opening (Keitz with 10032, facility alarm) is pulled forward as the episode's cold close; the rest of 61 is in ep 58."
+        }
+      ],
+      "before": [
+        {
+          "episode": 55,
+          "episode_type": "canon",
+          "sentence": "53, 54, 55 (opening beat only: restored data reveals Misaki's photo)",
+          "start": 53,
+          "end": 55
+        },
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "55, 56, 57 (opening scene only: Uiharu wakes in the infirmary and is told the truth)",
+          "start": 55,
+          "end": 57
+        }
+      ],
+      "after": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "59 (second half: Misaki/Dolly flashback), 60, 61",
+          "start": 59,
+          "end": 61
+        },
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "61 (tail: Touma/Saten beats, expanded), 62, 63, 64 (first part: Touma's plan, Gunha throws him, partial negation; Misaki finds Gensei)",
+          "start": 62,
+          "end": 64
+        }
+      ],
+      "partners": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "55, 56, 57 (opening scene only: Uiharu wakes in the infirmary and is told the truth)",
+          "start": 55,
+          "end": 57,
+          "common": [
+            56,
+            57
+          ]
+        },
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "59 (second half: Misaki/Dolly flashback), 60, 61",
+          "start": 59,
+          "end": 61,
+          "common": [
+            59,
+            61
+          ]
+        },
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "61 (tail: Touma/Saten beats, expanded), 62, 63, 64 (first part: Touma's plan, Gunha throws him, partial negation; Misaki finds Gensei)",
+          "start": 62,
+          "end": 64,
+          "common": [
+            61
+          ]
+        },
+        {
+          "episode": 50,
+          "episode_type": "canon",
+          "sentence": "44, 45 (first half: Misuzu arrives, Kinuho/Maaya, 10032 substitutes)",
+          "start": 44,
+          "end": 45,
+          "common": [
+            10032
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 58,
+      "episode_title": "Clone Dolly",
+      "episode_type": "canon",
+      "sentence": "59 (second half: Misaki/Dolly flashback), 60, 61",
+      "wait": "worded_entry",
+      "why": "59 (second half: Misaki/Dolly flashback)",
+      "writer": "manual",
+      "start": 59,
+      "end": 61,
+      "notes": [],
+      "before": [
+        {
+          "episode": 56,
+          "episode_type": "canon",
+          "sentence": "55, 56, 57 (opening scene only: Uiharu wakes in the infirmary and is told the truth)",
+          "start": 55,
+          "end": 57
+        },
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "56 (tail: Kuroko/Saten Bank list), 57, 58, 59 (first half: Xochitl vs Kouzaku's puppet), 61 (opening beat as cold close: Keitz/10032, alarm)",
+          "start": 57,
+          "end": 59
+        }
+      ],
+      "after": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "61 (tail: Touma/Saten beats, expanded), 62, 63, 64 (first part: Touma's plan, Gunha throws him, partial negation; Misaki finds Gensei)",
+          "start": 62,
+          "end": 64
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "63 (Exterior-codes explanation, referenced only), 64 (second half), 65 (Parts 1-3 bulk: Gensei/Misaki traps, Kuroko blinds the puppet; Kuroko-thread tail deferred to ep 61)",
+          "start": 64,
+          "end": 65
+        }
+      ],
+      "partners": [
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "56 (tail: Kuroko/Saten Bank list), 57, 58, 59 (first half: Xochitl vs Kouzaku's puppet), 61 (opening beat as cold close: Keitz/10032, alarm)",
+          "start": 57,
+          "end": 59,
+          "common": [
+            59,
+            61
+          ]
+        },
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "61 (tail: Touma/Saten beats, expanded), 62, 63, 64 (first part: Touma's plan, Gunha throws him, partial negation; Misaki finds Gensei)",
+          "start": 62,
+          "end": 64,
+          "common": [
+            61
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 59,
+      "episode_title": "Joining the Battle",
+      "episode_type": "canon",
+      "sentence": "61 (tail: Touma/Saten beats, expanded), 62, 63, 64 (first part: Touma's plan, Gunha throws him, partial negation; Misaki finds Gensei)",
+      "wait": "worded_entry",
+      "why": "61 (tail: Touma/Saten beats, expanded)",
+      "writer": "manual",
+      "start": 62,
+      "end": 64,
+      "notes": [],
+      "before": [
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "56 (tail: Kuroko/Saten Bank list), 57, 58, 59 (first half: Xochitl vs Kouzaku's puppet), 61 (opening beat as cold close: Keitz/10032, alarm)",
+          "start": 57,
+          "end": 59
+        },
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "59 (second half: Misaki/Dolly flashback), 60, 61",
+          "start": 59,
+          "end": 61
+        }
+      ],
+      "after": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "63 (Exterior-codes explanation, referenced only), 64 (second half), 65 (Parts 1-3 bulk: Gensei/Misaki traps, Kuroko blinds the puppet; Kuroko-thread tail deferred to ep 61)",
+          "start": 64,
+          "end": 65
+        },
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "65 (tail: relay camera, dead-end corridor, vent/knife ambush; Gunha knocked out), 66, 67 (opening beat only: Mikoto's subconscious wakes)",
+          "start": 65,
+          "end": 67
+        }
+      ],
+      "partners": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "59 (second half: Misaki/Dolly flashback), 60, 61",
+          "start": 59,
+          "end": 61,
+          "common": [
+            61
+          ]
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "63 (Exterior-codes explanation, referenced only), 64 (second half), 65 (Parts 1-3 bulk: Gensei/Misaki traps, Kuroko blinds the puppet; Kuroko-thread tail deferred to ep 61)",
+          "start": 64,
+          "end": 65,
+          "common": [
+            63,
+            64
+          ]
+        },
+        {
+          "episode": 57,
+          "episode_type": "canon",
+          "sentence": "56 (tail: Kuroko/Saten Bank list), 57, 58, 59 (first half: Xochitl vs Kouzaku's puppet), 61 (opening beat as cold close: Keitz/10032, alarm)",
+          "start": 57,
+          "end": 59,
+          "common": [
+            61
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 60,
+      "episode_title": "Exterior",
+      "episode_type": "canon",
+      "sentence": "63 (Exterior-codes explanation, referenced only), 64 (second half), 65 (Parts 1-3 bulk: Gensei/Misaki traps, Kuroko blinds the puppet; Kuroko-thread tail deferred to ep 61)",
+      "wait": "worded_entry",
+      "why": "63 (Exterior-codes explanation, referenced only)",
+      "writer": "manual",
+      "start": 64,
+      "end": 65,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "63",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 63's explanation of Exterior's boost/limiter/self-destruct codes appears here (codes referenced, not shown), after ch 63 proper was adapted in ep 59."
+        }
+      ],
+      "before": [
+        {
+          "episode": 58,
+          "episode_type": "canon",
+          "sentence": "59 (second half: Misaki/Dolly flashback), 60, 61",
+          "start": 59,
+          "end": 61
+        },
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "61 (tail: Touma/Saten beats, expanded), 62, 63, 64 (first part: Touma's plan, Gunha throws him, partial negation; Misaki finds Gensei)",
+          "start": 62,
+          "end": 64
+        }
+      ],
+      "after": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "65 (tail: relay camera, dead-end corridor, vent/knife ambush; Gunha knocked out), 66, 67 (opening beat only: Mikoto's subconscious wakes)",
+          "start": 65,
+          "end": 67
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "67, 68 (glimpsed only: Misaki reaches the restrained Kouzaku), 69",
+          "start": 67,
+          "end": 69
+        }
+      ],
+      "partners": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "61 (tail: Touma/Saten beats, expanded), 62, 63, 64 (first part: Touma's plan, Gunha throws him, partial negation; Misaki finds Gensei)",
+          "start": 62,
+          "end": 64,
+          "common": [
+            63,
+            64
+          ]
+        },
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "65 (tail: relay camera, dead-end corridor, vent/knife ambush; Gunha knocked out), 66, 67 (opening beat only: Mikoto's subconscious wakes)",
+          "start": 65,
+          "end": 67,
+          "common": [
+            65
+          ]
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "34 (first half), 37 (11 pages: Accelerator's Misaka-1 flashback, tankobon version)",
+          "start": 34,
+          "end": 34,
+          "common": [
+            1
+          ]
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "1-16 (Level Upper main story)",
+          "start": 1,
+          "end": 16,
+          "common": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 61,
+      "episode_title": "SYSTEM (Those Who Arrive at Heaven's Will in an Only Human Body)",
+      "episode_type": "canon",
+      "sentence": "65 (tail: relay camera, dead-end corridor, vent/knife ambush; Gunha knocked out), 66, 67 (opening beat only: Mikoto's subconscious wakes)",
+      "wait": "worded_entry",
+      "why": "65 (tail: relay camera, dead-end corridor, vent/knife ambush; Gunha knocked out)",
+      "writer": "manual",
+      "start": 65,
+      "end": 67,
+      "notes": [
+        {
+          "kind": "partial",
+          "chapters": "65, 67",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): opens by finishing ch 65 (Kuroko's hunt: relay camera, corridor, vent/knife ambush; Gunha KO'd) and closes on ch 67's first page; core is ch 66."
+        }
+      ],
+      "before": [
+        {
+          "episode": 59,
+          "episode_type": "canon",
+          "sentence": "61 (tail: Touma/Saten beats, expanded), 62, 63, 64 (first part: Touma's plan, Gunha throws him, partial negation; Misaki finds Gensei)",
+          "start": 62,
+          "end": 64
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "63 (Exterior-codes explanation, referenced only), 64 (second half), 65 (Parts 1-3 bulk: Gensei/Misaki traps, Kuroko blinds the puppet; Kuroko-thread tail deferred to ep 61)",
+          "start": 64,
+          "end": 65
+        }
+      ],
+      "after": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "67, 68 (glimpsed only: Misaki reaches the restrained Kouzaku), 69",
+          "start": 67,
+          "end": 69
+        },
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "68 (Kouzaku's Dolly backstory; Misaki frees Kouzaku), 70",
+          "start": 68,
+          "end": 70
+        }
+      ],
+      "partners": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "63 (Exterior-codes explanation, referenced only), 64 (second half), 65 (Parts 1-3 bulk: Gensei/Misaki traps, Kuroko blinds the puppet; Kuroko-thread tail deferred to ep 61)",
+          "start": 64,
+          "end": 65,
+          "common": [
+            65
+          ]
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "67, 68 (glimpsed only: Misaki reaches the restrained Kouzaku), 69",
+          "start": 67,
+          "end": 69,
+          "common": [
+            67
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 62,
+      "episode_title": "Dragon Strike (Jaw of the Dragon King)",
+      "episode_type": "canon",
+      "sentence": "67, 68 (glimpsed only: Misaki reaches the restrained Kouzaku), 69",
+      "wait": "worded_entry",
+      "why": "68 (glimpsed only: Misaki reaches the restrained Kouzaku)",
+      "writer": "manual",
+      "start": 67,
+      "end": 69,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "67-70",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 62 adapts ch 67 then ch 69 (skipping 68 apart from a glimpse of Misaki reaching Kouzaku); ep 63 then adapts ch 68 (Kouzaku/Dolly backstory, Misaki frees her) followed by ch 70. Ep 62's Misaki-reads-Gensei, handcuff, 10032 hospital and fireworks scenes are anime-original (alluded to in ch 68/69); Kongou's hospital visit re-timed from ch 69's fireworks."
+        }
+      ],
+      "before": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "63 (Exterior-codes explanation, referenced only), 64 (second half), 65 (Parts 1-3 bulk: Gensei/Misaki traps, Kuroko blinds the puppet; Kuroko-thread tail deferred to ep 61)",
+          "start": 64,
+          "end": 65
+        },
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "65 (tail: relay camera, dead-end corridor, vent/knife ambush; Gunha knocked out), 66, 67 (opening beat only: Mikoto's subconscious wakes)",
+          "start": 65,
+          "end": 67
+        }
+      ],
+      "after": [
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "68 (Kouzaku's Dolly backstory; Misaki frees Kouzaku), 70",
+          "start": 68,
+          "end": 70
+        },
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "71-96 (Dream Ranker incl. 73.5)",
+          "start": 71,
+          "end": 96
+        }
+      ],
+      "partners": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "65 (tail: relay camera, dead-end corridor, vent/knife ambush; Gunha knocked out), 66, 67 (opening beat only: Mikoto's subconscious wakes)",
+          "start": 65,
+          "end": 67,
+          "common": [
+            67
+          ]
+        },
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "68 (Kouzaku's Dolly backstory; Misaki frees Kouzaku), 70",
+          "start": 68,
+          "end": 70,
+          "common": [
+            68
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 63,
+      "episode_title": "Promise",
+      "episode_type": "canon",
+      "sentence": "68 (Kouzaku's Dolly backstory; Misaki frees Kouzaku), 70",
+      "wait": "worded_entry",
+      "why": "68 (Kouzaku's Dolly backstory; Misaki frees Kouzaku)",
+      "writer": "manual",
+      "start": 68,
+      "end": 70,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "67-70",
+          "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 62 adapts ch 67 then ch 69 (skipping 68 apart from a glimpse of Misaki reaching Kouzaku); ep 63 then adapts ch 68 (Kouzaku/Dolly backstory, Misaki frees her) followed by ch 70. Ep 62's Misaki-reads-Gensei, handcuff, 10032 hospital and fireworks scenes are anime-original (alluded to in ch 68/69); Kongou's hospital visit re-timed from ch 69's fireworks."
+        }
+      ],
+      "before": [
+        {
+          "episode": 61,
+          "episode_type": "canon",
+          "sentence": "65 (tail: relay camera, dead-end corridor, vent/knife ambush; Gunha knocked out), 66, 67 (opening beat only: Mikoto's subconscious wakes)",
+          "start": 65,
+          "end": 67
+        },
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "67, 68 (glimpsed only: Misaki reaches the restrained Kouzaku), 69",
+          "start": 67,
+          "end": 69
+        }
+      ],
+      "after": [
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "71-96 (Dream Ranker incl. 73.5)",
+          "start": 71,
+          "end": 96
+        }
+      ],
+      "partners": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "67, 68 (glimpsed only: Misaki reaches the restrained Kouzaku), 69",
+          "start": 67,
+          "end": 69,
+          "common": [
+            68
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 73,
+      "episode_title": "My Dear Friends",
+      "episode_type": "canon",
+      "sentence": "71-96 (Dream Ranker incl. 73.5)",
+      "wait": "worded_entry",
+      "why": "71-96 (Dream Ranker incl. 73.5)",
+      "writer": "manual",
+      "start": 71,
+      "end": 96,
+      "notes": [],
+      "before": [
+        {
+          "episode": 62,
+          "episode_type": "canon",
+          "sentence": "67, 68 (glimpsed only: Misaki reaches the restrained Kouzaku), 69",
+          "start": 67,
+          "end": 69
+        },
+        {
+          "episode": 63,
+          "episode_type": "canon",
+          "sentence": "68 (Kouzaku's Dolly backstory; Misaki frees Kouzaku), 70",
+          "start": 68,
+          "end": 70
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

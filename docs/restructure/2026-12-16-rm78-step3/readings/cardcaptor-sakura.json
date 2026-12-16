@@ -1,0 +1,27 @@
+{
+ "series_id": "cardcaptor-sakura",
+ "lists": [
+  {
+   "episode": 39,
+   "sentence": "33 (premise graft; Cloud capture anime-only)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 33,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "Cloud capture anime-only",
+     "read_from": "33 (premise graft"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ch 33 is inside stored START-END but the words call it a graft."
+  }
+ ]
+}

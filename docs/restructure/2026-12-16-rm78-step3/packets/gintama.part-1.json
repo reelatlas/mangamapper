@@ -1,0 +1,3150 @@
+{
+  "series_id": "gintama",
+  "title": "Gintama",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 4,
+      "episode_title": "Watch Out! Weekly Shonen Jump Sometimes Comes Out on Saturdays!",
+      "episode_type": "canon",
+      "sentence": "2(beginning part only), 3, 4(beginning part only)",
+      "wait": "worded_entry",
+      "why": "2(beginning part only)",
+      "writer": "manual",
+      "start": 2,
+      "end": 4,
+      "notes": [],
+      "before": [
+        {
+          "episode": 3,
+          "episode_type": "canon",
+          "sentence": "1",
+          "start": 1,
+          "end": 1
+        }
+      ],
+      "after": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "5, 6",
+          "start": 5,
+          "end": 6
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "7",
+          "start": 7,
+          "end": 7
+        }
+      ],
+      "partners": [
+        {
+          "episode": 7,
+          "episode_type": "canon",
+          "sentence": "2(3/4)",
+          "start": 2,
+          "end": 2,
+          "common": [
+            2
+          ]
+        },
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "4(3/4)",
+          "start": 4,
+          "end": 4,
+          "common": [
+            4
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 7,
+      "episode_title": "Responsible Owners Should Clean Up After Their Pets",
+      "episode_type": "canon",
+      "sentence": "2(3/4)",
+      "wait": "worded_entry",
+      "why": "2(3/4)",
+      "writer": "manual",
+      "start": 2,
+      "end": 2,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "2-2 after 7",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): reorder regime (batch 17): Gintama adapts Lessons far out of publication order across its whole run — S1 shuffles vols 1-34 (ep 25 = L100 pulled ~60 chapters forward), Gintama' opens on post-timeskip L324-326 then rewinds, Gintama° interleaves the skipped L384-465 backlog, and Porori-hen (329-341) is pure backlog slotted between Rakuyou and Silver Soul | this episode's record sits below ep 6 (ch 7) — reorder, rendered as stored"
+        }
+      ],
+      "before": [
+        {
+          "episode": 5,
+          "episode_type": "canon",
+          "sentence": "5, 6",
+          "start": 5,
+          "end": 6
+        },
+        {
+          "episode": 6,
+          "episode_type": "canon",
+          "sentence": "7",
+          "start": 7,
+          "end": 7
+        }
+      ],
+      "after": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "8",
+          "start": 8,
+          "end": 8
+        },
+        {
+          "episode": 9,
+          "episode_type": "canon",
+          "sentence": "9",
+          "start": 9,
+          "end": 9
+        }
+      ],
+      "partners": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "2(beginning part only), 3, 4(beginning part only)",
+          "start": 2,
+          "end": 4,
+          "common": [
+            2
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 12,
+      "episode_title": "People Who Make Good First Impressions Usually Suck",
+      "episode_type": "canon",
+      "sentence": "4(3/4)",
+      "wait": "worded_entry",
+      "why": "4(3/4)",
+      "writer": "manual",
+      "start": 4,
+      "end": 4,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "4-4 after 11",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): reorder regime (batch 17): Gintama adapts Lessons far out of publication order across its whole run — S1 shuffles vols 1-34 (ep 25 = L100 pulled ~60 chapters forward), Gintama' opens on post-timeskip L324-326 then rewinds, Gintama° interleaves the skipped L384-465 backlog, and Porori-hen (329-341) is pure backlog slotted between Rakuyou and Silver Soul | this episode's record sits below ep 11 (ch 11) — reorder, rendered as stored"
+        }
+      ],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "10",
+          "start": 10,
+          "end": 10
+        },
+        {
+          "episode": 11,
+          "episode_type": "canon",
+          "sentence": "11",
+          "start": 11,
+          "end": 11
+        }
+      ],
+      "after": [
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "12-14",
+          "start": 12,
+          "end": 14
+        },
+        {
+          "episode": 14,
+          "episode_type": "canon",
+          "sentence": "15, 23(part B, graft)",
+          "start": 15,
+          "end": 23
+        }
+      ],
+      "partners": [
+        {
+          "episode": 4,
+          "episode_type": "canon",
+          "sentence": "2(beginning part only), 3, 4(beginning part only)",
+          "start": 2,
+          "end": 4,
+          "common": [
+            4
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 14,
+      "episode_title": "You Only Gotta Wash Under Your Armpits - Just the Armpits",
+      "episode_type": "canon",
+      "sentence": "15, 23(part B, graft)",
+      "wait": "worded_entry",
+      "why": "23(part B, graft)",
+      "writer": "manual",
+      "start": 15,
+      "end": 23,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "23",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Part B adapts L23 pulled forward from v3; fandom episode infobox lists only L15 — L23 confirmed by Lesson 23 page reverse mapping and exact title match"
+        }
+      ],
+      "before": [
+        {
+          "episode": 12,
+          "episode_type": "canon",
+          "sentence": "4(3/4)",
+          "start": 4,
+          "end": 4
+        },
+        {
+          "episode": 13,
+          "episode_type": "canon",
+          "sentence": "12-14",
+          "start": 12,
+          "end": 14
+        }
+      ],
+      "after": [
+        {
+          "episode": 15,
+          "episode_type": "canon",
+          "sentence": "20",
+          "start": 20,
+          "end": 20
+        },
+        {
+          "episode": 16,
+          "episode_type": "canon",
+          "sentence": "16",
+          "start": 16,
+          "end": 16
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 34,
+      "episode_title": "Love Doesn't Require A Manual",
+      "episode_type": "canon",
+      "sentence": "85, 86(1/2)",
+      "wait": "worded_entry",
+      "why": "86(1/2)",
+      "writer": "manual",
+      "start": 85,
+      "end": 86,
+      "notes": [],
+      "before": [
+        {
+          "episode": 32,
+          "episode_type": "canon",
+          "sentence": "51, 52",
+          "start": 51,
+          "end": 52
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "54",
+          "start": 54,
+          "end": 54
+        }
+      ],
+      "after": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "86(1/2)",
+          "start": 86,
+          "end": 86
+        },
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "48, 49",
+          "start": 48,
+          "end": 49
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "86(1/2)",
+          "start": 86,
+          "end": 86,
+          "common": [
+            86
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 35,
+      "episode_title": "Love Doesn't Require A Manual (Continued)",
+      "episode_type": "canon",
+      "sentence": "86(1/2)",
+      "wait": "worded_entry",
+      "why": "86(1/2)",
+      "writer": "manual",
+      "start": 86,
+      "end": 86,
+      "notes": [],
+      "before": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "54",
+          "start": 54,
+          "end": 54
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "85, 86(1/2)",
+          "start": 85,
+          "end": 86
+        }
+      ],
+      "after": [
+        {
+          "episode": 36,
+          "episode_type": "canon",
+          "sentence": "48, 49",
+          "start": 48,
+          "end": 49
+        },
+        {
+          "episode": 37,
+          "episode_type": "canon",
+          "sentence": "99",
+          "start": 99,
+          "end": 99
+        }
+      ],
+      "partners": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "85, 86(1/2)",
+          "start": 85,
+          "end": 86,
+          "common": [
+            86
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 41,
+      "episode_title": "You Can't Judge A Movie By Its Title",
+      "episode_type": "canon",
+      "sentence": "59, 60, 61(1/2)",
+      "wait": "worded_entry",
+      "why": "61(1/2)",
+      "writer": "manual",
+      "start": 59,
+      "end": 61,
+      "notes": [],
+      "before": [
+        {
+          "episode": 39,
+          "episode_type": "canon",
+          "sentence": "55",
+          "start": 55,
+          "end": 55
+        },
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "57, 58",
+          "start": 57,
+          "end": 58
+        }
+      ],
+      "after": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "61(1/2), 62, 63",
+          "start": 61,
+          "end": 63
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "64",
+          "start": 64,
+          "end": 64
+        }
+      ],
+      "partners": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "61(1/2), 62, 63",
+          "start": 61,
+          "end": 63,
+          "common": [
+            61
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 42,
+      "episode_title": "You Know What Happens If You Pee On A Worm",
+      "episode_type": "canon",
+      "sentence": "61(1/2), 62, 63",
+      "wait": "worded_entry",
+      "why": "61(1/2)",
+      "writer": "manual",
+      "start": 61,
+      "end": 63,
+      "notes": [],
+      "before": [
+        {
+          "episode": 40,
+          "episode_type": "canon",
+          "sentence": "57, 58",
+          "start": 57,
+          "end": 58
+        },
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "59, 60, 61(1/2)",
+          "start": 59,
+          "end": 61
+        }
+      ],
+      "after": [
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "64",
+          "start": 64,
+          "end": 64
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "67(1/2), 68, 69",
+          "start": 67,
+          "end": 69
+        }
+      ],
+      "partners": [
+        {
+          "episode": 41,
+          "episode_type": "canon",
+          "sentence": "59, 60, 61(1/2)",
+          "start": 59,
+          "end": 61,
+          "common": [
+            61
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 44,
+      "episode_title": "Mom's Busy, Too, So Quit Complaining About What's For Dinner",
+      "episode_type": "canon",
+      "sentence": "67(1/2), 68, 69",
+      "wait": "worded_entry",
+      "why": "67(1/2)",
+      "writer": "manual",
+      "start": 67,
+      "end": 69,
+      "notes": [],
+      "before": [
+        {
+          "episode": 42,
+          "episode_type": "canon",
+          "sentence": "61(1/2), 62, 63",
+          "start": 61,
+          "end": 63
+        },
+        {
+          "episode": 43,
+          "episode_type": "canon",
+          "sentence": "64",
+          "start": 64,
+          "end": 64
+        }
+      ],
+      "after": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "71-73",
+          "start": 71,
+          "end": 73
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "74",
+          "start": 74,
+          "end": 74
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 107,
+      "episode_title": "Kids Don't Understand How Their Parents Feel",
+      "episode_type": "canon",
+      "sentence": "184, 185(1/2)",
+      "wait": "worded_entry",
+      "why": "185(1/2)",
+      "writer": "manual",
+      "start": 184,
+      "end": 185,
+      "notes": [],
+      "before": [
+        {
+          "episode": 104,
+          "episode_type": "canon",
+          "sentence": "164-166",
+          "start": 164,
+          "end": 166
+        },
+        {
+          "episode": 105,
+          "episode_type": "canon",
+          "sentence": "167, 168",
+          "start": 167,
+          "end": 168
+        }
+      ],
+      "after": [
+        {
+          "episode": 108,
+          "episode_type": "canon",
+          "sentence": "185, 186",
+          "start": 185,
+          "end": 186
+        },
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "173",
+          "start": 173,
+          "end": 173
+        }
+      ],
+      "partners": [
+        {
+          "episode": 108,
+          "episode_type": "canon",
+          "sentence": "185, 186",
+          "start": 185,
+          "end": 186,
+          "common": [
+            185
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 108,
+      "episode_title": "Some Things are Better Left Unsaid",
+      "episode_type": "canon",
+      "sentence": "185, 186",
+      "wait": "shared_chapter",
+      "why": "185, also ep 107",
+      "writer": "manual",
+      "start": 185,
+      "end": 186,
+      "notes": [],
+      "before": [
+        {
+          "episode": 105,
+          "episode_type": "canon",
+          "sentence": "167, 168",
+          "start": 167,
+          "end": 168
+        },
+        {
+          "episode": 107,
+          "episode_type": "canon",
+          "sentence": "184, 185(1/2)",
+          "start": 184,
+          "end": 185
+        }
+      ],
+      "after": [
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "173",
+          "start": 173,
+          "end": 173
+        },
+        {
+          "episode": 110,
+          "episode_type": "canon",
+          "sentence": "193, 194",
+          "start": 193,
+          "end": 194
+        }
+      ],
+      "partners": [
+        {
+          "episode": 107,
+          "episode_type": "canon",
+          "sentence": "184, 185(1/2)",
+          "start": 184,
+          "end": 185,
+          "common": [
+            185
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 111,
+      "episode_title": "Definitely Do Not Let Your Girlfriend See The Things You Use For Cross-Dressing",
+      "episode_type": "mixed",
+      "sentence": "172 (Part B; Part A anime-original)",
+      "wait": "worded_entry",
+      "why": "172 (Part B; Part A anime-original)",
+      "writer": "manual",
+      "start": 172,
+      "end": 172,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "172-172 after 194",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): reorder regime (batch 17): Gintama adapts Lessons far out of publication order across its whole run — S1 shuffles vols 1-34 (ep 25 = L100 pulled ~60 chapters forward), Gintama' opens on post-timeskip L324-326 then rewinds, Gintama° interleaves the skipped L384-465 backlog, and Porori-hen (329-341) is pure backlog slotted between Rakuyou and Silver Soul | this episode's record sits below ep 110 (ch 194) — reorder, rendered as stored"
+        }
+      ],
+      "before": [
+        {
+          "episode": 109,
+          "episode_type": "canon",
+          "sentence": "173",
+          "start": 173,
+          "end": 173
+        },
+        {
+          "episode": 110,
+          "episode_type": "canon",
+          "sentence": "193, 194",
+          "start": 193,
+          "end": 194
+        }
+      ],
+      "after": [
+        {
+          "episode": 112,
+          "episode_type": "canon",
+          "sentence": "183",
+          "start": 183,
+          "end": 183
+        },
+        {
+          "episode": 113,
+          "episode_type": "canon",
+          "sentence": "188",
+          "start": 188,
+          "end": 188
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 120,
+      "episode_title": "Japanese Restaurants Abroad Taste Pretty Much Like School Cafeteria Lunches",
+      "episode_type": "mixed",
+      "sentence": "187 (Part B; Part A anime-original)",
+      "wait": "worded_entry",
+      "why": "187 (Part B; Part A anime-original)",
+      "writer": "manual",
+      "start": 187,
+      "end": 187,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "187-187 after 202",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): reorder regime (batch 17): Gintama adapts Lessons far out of publication order across its whole run — S1 shuffles vols 1-34 (ep 25 = L100 pulled ~60 chapters forward), Gintama' opens on post-timeskip L324-326 then rewinds, Gintama° interleaves the skipped L384-465 backlog, and Porori-hen (329-341) is pure backlog slotted between Rakuyou and Silver Soul | this episode's record sits below ep 119 (ch 202) — reorder, rendered as stored"
+        }
+      ],
+      "before": [
+        {
+          "episode": 118,
+          "episode_type": "canon",
+          "sentence": "180-182",
+          "start": 180,
+          "end": 182
+        },
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "202",
+          "start": 202,
+          "end": 202
+        }
+      ],
+      "after": [
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "189, 190(2/5)",
+          "start": 189,
+          "end": 190
+        },
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "190(3/5), 191",
+          "start": 190,
+          "end": 191
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 121,
+      "episode_title": "Novices Only Need A Flathead And A Phillips",
+      "episode_type": "canon",
+      "sentence": "189, 190(2/5)",
+      "wait": "worded_entry",
+      "why": "190(2/5)",
+      "writer": "manual",
+      "start": 189,
+      "end": 190,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "189-190 after 202",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): reorder regime (batch 17): Gintama adapts Lessons far out of publication order across its whole run — S1 shuffles vols 1-34 (ep 25 = L100 pulled ~60 chapters forward), Gintama' opens on post-timeskip L324-326 then rewinds, Gintama° interleaves the skipped L384-465 backlog, and Porori-hen (329-341) is pure backlog slotted between Rakuyou and Silver Soul | this episode's record sits below ep 119 (ch 202) — reorder, rendered as stored"
+        }
+      ],
+      "before": [
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "202",
+          "start": 202,
+          "end": 202
+        },
+        {
+          "episode": 120,
+          "episode_type": "mixed",
+          "sentence": "187 (Part B; Part A anime-original)",
+          "start": 187,
+          "end": 187
+        }
+      ],
+      "after": [
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "190(3/5), 191",
+          "start": 190,
+          "end": 191
+        },
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "192",
+          "start": 192,
+          "end": 192
+        }
+      ],
+      "partners": [
+        {
+          "episode": 122,
+          "episode_type": "canon",
+          "sentence": "190(3/5), 191",
+          "start": 190,
+          "end": 191,
+          "common": [
+            190
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 122,
+      "episode_title": "Imagination Is Nurtured In The 8th Grade",
+      "episode_type": "canon",
+      "sentence": "190(3/5), 191",
+      "wait": "worded_entry",
+      "why": "190(3/5)",
+      "writer": "manual",
+      "start": 190,
+      "end": 191,
+      "notes": [],
+      "before": [
+        {
+          "episode": 120,
+          "episode_type": "mixed",
+          "sentence": "187 (Part B; Part A anime-original)",
+          "start": 187,
+          "end": 187
+        },
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "189, 190(2/5)",
+          "start": 189,
+          "end": 190
+        }
+      ],
+      "after": [
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "192",
+          "start": 192,
+          "end": 192
+        },
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "203",
+          "start": 203,
+          "end": 203
+        }
+      ],
+      "partners": [
+        {
+          "episode": 121,
+          "episode_type": "canon",
+          "sentence": "189, 190(2/5)",
+          "start": 189,
+          "end": 190,
+          "common": [
+            190
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 127,
+      "episode_title": "Sometimes You Must Meet To Understand",
+      "episode_type": "canon",
+      "sentence": "204, 205(1/2)",
+      "wait": "worded_entry",
+      "why": "205(1/2)",
+      "writer": "manual",
+      "start": 204,
+      "end": 205,
+      "notes": [],
+      "before": [
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "192",
+          "start": 192,
+          "end": 192
+        },
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "203",
+          "start": 203,
+          "end": 203
+        }
+      ],
+      "after": [
+        {
+          "episode": 128,
+          "episode_type": "canon",
+          "sentence": "205(1/2), 206",
+          "start": 205,
+          "end": 206
+        },
+        {
+          "episode": 129,
+          "episode_type": "canon",
+          "sentence": "207, 208(1/2)",
+          "start": 207,
+          "end": 208
+        }
+      ],
+      "partners": [
+        {
+          "episode": 128,
+          "episode_type": "canon",
+          "sentence": "205(1/2), 206",
+          "start": 205,
+          "end": 206,
+          "common": [
+            205
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 128,
+      "episode_title": "Sometimes You Can't Tell Just By Meeting Someone",
+      "episode_type": "canon",
+      "sentence": "205(1/2), 206",
+      "wait": "worded_entry",
+      "why": "205(1/2)",
+      "writer": "manual",
+      "start": 205,
+      "end": 206,
+      "notes": [],
+      "before": [
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "203",
+          "start": 203,
+          "end": 203
+        },
+        {
+          "episode": 127,
+          "episode_type": "canon",
+          "sentence": "204, 205(1/2)",
+          "start": 204,
+          "end": 205
+        }
+      ],
+      "after": [
+        {
+          "episode": 129,
+          "episode_type": "canon",
+          "sentence": "207, 208(1/2)",
+          "start": 207,
+          "end": 208
+        },
+        {
+          "episode": 130,
+          "episode_type": "canon",
+          "sentence": "208, 209",
+          "start": 208,
+          "end": 209
+        }
+      ],
+      "partners": [
+        {
+          "episode": 127,
+          "episode_type": "canon",
+          "sentence": "204, 205(1/2)",
+          "start": 204,
+          "end": 205,
+          "common": [
+            205
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 129,
+      "episode_title": "Beware Of Food You Pick Up Off The Ground",
+      "episode_type": "canon",
+      "sentence": "207, 208(1/2)",
+      "wait": "worded_entry",
+      "why": "208(1/2)",
+      "writer": "manual",
+      "start": 207,
+      "end": 208,
+      "notes": [],
+      "before": [
+        {
+          "episode": 127,
+          "episode_type": "canon",
+          "sentence": "204, 205(1/2)",
+          "start": 204,
+          "end": 205
+        },
+        {
+          "episode": 128,
+          "episode_type": "canon",
+          "sentence": "205(1/2), 206",
+          "start": 205,
+          "end": 206
+        }
+      ],
+      "after": [
+        {
+          "episode": 130,
+          "episode_type": "canon",
+          "sentence": "208, 209",
+          "start": 208,
+          "end": 209
+        },
+        {
+          "episode": 131,
+          "episode_type": "canon",
+          "sentence": "196, 197(1/2)",
+          "start": 196,
+          "end": 197
+        }
+      ],
+      "partners": [
+        {
+          "episode": 130,
+          "episode_type": "canon",
+          "sentence": "208, 209",
+          "start": 208,
+          "end": 209,
+          "common": [
+            208
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 130,
+      "episode_title": "Cat Lovers And Dog Lovers Are Mutually Exclusive",
+      "episode_type": "canon",
+      "sentence": "208, 209",
+      "wait": "shared_chapter",
+      "why": "208, also ep 129",
+      "writer": "manual",
+      "start": 208,
+      "end": 209,
+      "notes": [],
+      "before": [
+        {
+          "episode": 128,
+          "episode_type": "canon",
+          "sentence": "205(1/2), 206",
+          "start": 205,
+          "end": 206
+        },
+        {
+          "episode": 129,
+          "episode_type": "canon",
+          "sentence": "207, 208(1/2)",
+          "start": 207,
+          "end": 208
+        }
+      ],
+      "after": [
+        {
+          "episode": 131,
+          "episode_type": "canon",
+          "sentence": "196, 197(1/2)",
+          "start": 196,
+          "end": 197
+        },
+        {
+          "episode": 132,
+          "episode_type": "canon",
+          "sentence": "197(1/2), 198",
+          "start": 197,
+          "end": 198
+        }
+      ],
+      "partners": [
+        {
+          "episode": 129,
+          "episode_type": "canon",
+          "sentence": "207, 208(1/2)",
+          "start": 207,
+          "end": 208,
+          "common": [
+            208
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 131,
+      "episode_title": "Fights Often Ensue During Trips",
+      "episode_type": "canon",
+      "sentence": "196, 197(1/2)",
+      "wait": "worded_entry",
+      "why": "197(1/2)",
+      "writer": "manual",
+      "start": 196,
+      "end": 197,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "196-197 after 209",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): reorder regime (batch 17): Gintama adapts Lessons far out of publication order across its whole run — S1 shuffles vols 1-34 (ep 25 = L100 pulled ~60 chapters forward), Gintama' opens on post-timeskip L324-326 then rewinds, Gintama° interleaves the skipped L384-465 backlog, and Porori-hen (329-341) is pure backlog slotted between Rakuyou and Silver Soul | this episode's record sits below ep 130 (ch 209) — reorder, rendered as stored"
+        }
+      ],
+      "before": [
+        {
+          "episode": 129,
+          "episode_type": "canon",
+          "sentence": "207, 208(1/2)",
+          "start": 207,
+          "end": 208
+        },
+        {
+          "episode": 130,
+          "episode_type": "canon",
+          "sentence": "208, 209",
+          "start": 208,
+          "end": 209
+        }
+      ],
+      "after": [
+        {
+          "episode": 132,
+          "episode_type": "canon",
+          "sentence": "197(1/2), 198",
+          "start": 197,
+          "end": 198
+        },
+        {
+          "episode": 133,
+          "episode_type": "canon",
+          "sentence": "199, 200(1/2)",
+          "start": 199,
+          "end": 200
+        }
+      ],
+      "partners": [
+        {
+          "episode": 132,
+          "episode_type": "canon",
+          "sentence": "197(1/2), 198",
+          "start": 197,
+          "end": 198,
+          "common": [
+            197
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 132,
+      "episode_title": "Briefs Will Unavoidably Get Skidmarks",
+      "episode_type": "canon",
+      "sentence": "197(1/2), 198",
+      "wait": "worded_entry",
+      "why": "197(1/2)",
+      "writer": "manual",
+      "start": 197,
+      "end": 198,
+      "notes": [],
+      "before": [
+        {
+          "episode": 130,
+          "episode_type": "canon",
+          "sentence": "208, 209",
+          "start": 208,
+          "end": 209
+        },
+        {
+          "episode": 131,
+          "episode_type": "canon",
+          "sentence": "196, 197(1/2)",
+          "start": 196,
+          "end": 197
+        }
+      ],
+      "after": [
+        {
+          "episode": 133,
+          "episode_type": "canon",
+          "sentence": "199, 200(1/2)",
+          "start": 199,
+          "end": 200
+        },
+        {
+          "episode": 134,
+          "episode_type": "canon",
+          "sentence": "200(1/2), 201",
+          "start": 200,
+          "end": 201
+        }
+      ],
+      "partners": [
+        {
+          "episode": 131,
+          "episode_type": "canon",
+          "sentence": "196, 197(1/2)",
+          "start": 196,
+          "end": 197,
+          "common": [
+            197
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 133,
+      "episode_title": "Gin And His Excellency's Good-For-Nothings",
+      "episode_type": "canon",
+      "sentence": "199, 200(1/2)",
+      "wait": "worded_entry",
+      "why": "200(1/2)",
+      "writer": "manual",
+      "start": 199,
+      "end": 200,
+      "notes": [],
+      "before": [
+        {
+          "episode": 131,
+          "episode_type": "canon",
+          "sentence": "196, 197(1/2)",
+          "start": 196,
+          "end": 197
+        },
+        {
+          "episode": 132,
+          "episode_type": "canon",
+          "sentence": "197(1/2), 198",
+          "start": 197,
+          "end": 198
+        }
+      ],
+      "after": [
+        {
+          "episode": 134,
+          "episode_type": "canon",
+          "sentence": "200(1/2), 201",
+          "start": 200,
+          "end": 201
+        },
+        {
+          "episode": 136,
+          "episode_type": "canon",
+          "sentence": "230",
+          "start": 230,
+          "end": 230
+        }
+      ],
+      "partners": [
+        {
+          "episode": 134,
+          "episode_type": "canon",
+          "sentence": "200(1/2), 201",
+          "start": 200,
+          "end": 201,
+          "common": [
+            200
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 134,
+      "episode_title": "Be Very Careful When Using Ghost Stories",
+      "episode_type": "canon",
+      "sentence": "200(1/2), 201",
+      "wait": "worded_entry",
+      "why": "200(1/2)",
+      "writer": "manual",
+      "start": 200,
+      "end": 201,
+      "notes": [],
+      "before": [
+        {
+          "episode": 132,
+          "episode_type": "canon",
+          "sentence": "197(1/2), 198",
+          "start": 197,
+          "end": 198
+        },
+        {
+          "episode": 133,
+          "episode_type": "canon",
+          "sentence": "199, 200(1/2)",
+          "start": 199,
+          "end": 200
+        }
+      ],
+      "after": [
+        {
+          "episode": 136,
+          "episode_type": "canon",
+          "sentence": "230",
+          "start": 230,
+          "end": 230
+        },
+        {
+          "episode": 138,
+          "episode_type": "canon",
+          "sentence": "195",
+          "start": 195,
+          "end": 195
+        }
+      ],
+      "partners": [
+        {
+          "episode": 133,
+          "episode_type": "canon",
+          "sentence": "199, 200(1/2)",
+          "start": 199,
+          "end": 200,
+          "common": [
+            200
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 145,
+      "episode_title": "The Color For Each Person's Bond Comes In Various Colors",
+      "episode_type": "canon",
+      "sentence": "225, 226, 227(2/4)",
+      "wait": "worded_entry",
+      "why": "227(2/4)",
+      "writer": "manual",
+      "start": 225,
+      "end": 227,
+      "notes": [],
+      "before": [
+        {
+          "episode": 143,
+          "episode_type": "canon",
+          "sentence": "220-222",
+          "start": 220,
+          "end": 222
+        },
+        {
+          "episode": 144,
+          "episode_type": "canon",
+          "sentence": "223, 224",
+          "start": 223,
+          "end": 224
+        }
+      ],
+      "after": [
+        {
+          "episode": 146,
+          "episode_type": "canon",
+          "sentence": "227(2/4), 228",
+          "start": 227,
+          "end": 228
+        },
+        {
+          "episode": 147,
+          "episode_type": "canon",
+          "sentence": "229",
+          "start": 229,
+          "end": 229
+        }
+      ],
+      "partners": [
+        {
+          "episode": 146,
+          "episode_type": "canon",
+          "sentence": "227(2/4), 228",
+          "start": 227,
+          "end": 228,
+          "common": [
+            227
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 146,
+      "episode_title": "The Taste Of Drinking Under Broad Daylight Is Something Special",
+      "episode_type": "canon",
+      "sentence": "227(2/4), 228",
+      "wait": "worded_entry",
+      "why": "227(2/4)",
+      "writer": "manual",
+      "start": 227,
+      "end": 228,
+      "notes": [],
+      "before": [
+        {
+          "episode": 144,
+          "episode_type": "canon",
+          "sentence": "223, 224",
+          "start": 223,
+          "end": 224
+        },
+        {
+          "episode": 145,
+          "episode_type": "canon",
+          "sentence": "225, 226, 227(2/4)",
+          "start": 225,
+          "end": 227
+        }
+      ],
+      "after": [
+        {
+          "episode": 147,
+          "episode_type": "canon",
+          "sentence": "229",
+          "start": 229,
+          "end": 229
+        },
+        {
+          "episode": 148,
+          "episode_type": "canon",
+          "sentence": "233, 234(2/3)",
+          "start": 233,
+          "end": 234
+        }
+      ],
+      "partners": [
+        {
+          "episode": 145,
+          "episode_type": "canon",
+          "sentence": "225, 226, 227(2/4)",
+          "start": 225,
+          "end": 227,
+          "common": [
+            227
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 148,
+      "episode_title": "Zip Up Your Fly Nice And Slowly",
+      "episode_type": "canon",
+      "sentence": "233, 234(2/3)",
+      "wait": "worded_entry",
+      "why": "234(2/3)",
+      "writer": "manual",
+      "start": 233,
+      "end": 234,
+      "notes": [],
+      "before": [
+        {
+          "episode": 146,
+          "episode_type": "canon",
+          "sentence": "227(2/4), 228",
+          "start": 227,
+          "end": 228
+        },
+        {
+          "episode": 147,
+          "episode_type": "canon",
+          "sentence": "229",
+          "start": 229,
+          "end": 229
+        }
+      ],
+      "after": [
+        {
+          "episode": 149,
+          "episode_type": "canon",
+          "sentence": "234(1/3), 235",
+          "start": 234,
+          "end": 235
+        },
+        {
+          "episode": 151,
+          "episode_type": "canon",
+          "sentence": "231",
+          "start": 231,
+          "end": 231
+        }
+      ],
+      "partners": [
+        {
+          "episode": 149,
+          "episode_type": "canon",
+          "sentence": "234(1/3), 235",
+          "start": 234,
+          "end": 235,
+          "common": [
+            234
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 149,
+      "episode_title": "When Breaking A Chuubert In Half, The End With The Knob Should Be Better. It's Also Tasty To Drink From There",
+      "episode_type": "canon",
+      "sentence": "234(1/3), 235",
+      "wait": "worded_entry",
+      "why": "234(1/3)",
+      "writer": "manual",
+      "start": 234,
+      "end": 235,
+      "notes": [],
+      "before": [
+        {
+          "episode": 147,
+          "episode_type": "canon",
+          "sentence": "229",
+          "start": 229,
+          "end": 229
+        },
+        {
+          "episode": 148,
+          "episode_type": "canon",
+          "sentence": "233, 234(2/3)",
+          "start": 233,
+          "end": 234
+        }
+      ],
+      "after": [
+        {
+          "episode": 151,
+          "episode_type": "canon",
+          "sentence": "231",
+          "start": 231,
+          "end": 231
+        },
+        {
+          "episode": 152,
+          "episode_type": "canon",
+          "sentence": "232",
+          "start": 232,
+          "end": 232
+        }
+      ],
+      "partners": [
+        {
+          "episode": 148,
+          "episode_type": "canon",
+          "sentence": "233, 234(2/3)",
+          "start": 233,
+          "end": 234,
+          "common": [
+            234
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 169,
+      "episode_title": "The Chosen Idiots",
+      "episode_type": "canon",
+      "sentence": "249, 250(1/2)",
+      "wait": "worded_entry",
+      "why": "250(1/2)",
+      "writer": "manual",
+      "start": 249,
+      "end": 250,
+      "notes": [],
+      "before": [
+        {
+          "episode": 167,
+          "episode_type": "canon",
+          "sentence": "247",
+          "start": 247,
+          "end": 247
+        },
+        {
+          "episode": 168,
+          "episode_type": "canon",
+          "sentence": "248",
+          "start": 248,
+          "end": 248
+        }
+      ],
+      "after": [
+        {
+          "episode": 170,
+          "episode_type": "canon",
+          "sentence": "250(1/2), 251",
+          "start": 250,
+          "end": 251
+        },
+        {
+          "episode": 172,
+          "episode_type": "canon",
+          "sentence": "252",
+          "start": 252,
+          "end": 252
+        }
+      ],
+      "partners": [
+        {
+          "episode": 170,
+          "episode_type": "canon",
+          "sentence": "250(1/2), 251",
+          "start": 250,
+          "end": 251,
+          "common": [
+            250
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 170,
+      "episode_title": "And Into The Legend...",
+      "episode_type": "canon",
+      "sentence": "250(1/2), 251",
+      "wait": "worded_entry",
+      "why": "250(1/2)",
+      "writer": "manual",
+      "start": 250,
+      "end": 251,
+      "notes": [],
+      "before": [
+        {
+          "episode": 168,
+          "episode_type": "canon",
+          "sentence": "248",
+          "start": 248,
+          "end": 248
+        },
+        {
+          "episode": 169,
+          "episode_type": "canon",
+          "sentence": "249, 250(1/2)",
+          "start": 249,
+          "end": 250
+        }
+      ],
+      "after": [
+        {
+          "episode": 172,
+          "episode_type": "canon",
+          "sentence": "252",
+          "start": 252,
+          "end": 252
+        },
+        {
+          "episode": 175,
+          "episode_type": "canon",
+          "sentence": "263, 264",
+          "start": 263,
+          "end": 264
+        }
+      ],
+      "partners": [
+        {
+          "episode": 169,
+          "episode_type": "canon",
+          "sentence": "249, 250(1/2)",
+          "start": 249,
+          "end": 250,
+          "common": [
+            250
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 177,
+      "episode_title": "It's Bad Luck To See A Spider At Night",
+      "episode_type": "canon",
+      "sentence": "254, 255(1/2)",
+      "wait": "worded_entry",
+      "why": "255(1/2)",
+      "writer": "manual",
+      "start": 254,
+      "end": 255,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "254-255 after 264",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): reorder regime (batch 17): Gintama adapts Lessons far out of publication order across its whole run — S1 shuffles vols 1-34 (ep 25 = L100 pulled ~60 chapters forward), Gintama' opens on post-timeskip L324-326 then rewinds, Gintama° interleaves the skipped L384-465 backlog, and Porori-hen (329-341) is pure backlog slotted between Rakuyou and Silver Soul | this episode's record sits below ep 175 (ch 264) — reorder, rendered as stored"
+        }
+      ],
+      "before": [
+        {
+          "episode": 172,
+          "episode_type": "canon",
+          "sentence": "252",
+          "start": 252,
+          "end": 252
+        },
+        {
+          "episode": 175,
+          "episode_type": "canon",
+          "sentence": "263, 264",
+          "start": 263,
+          "end": 264
+        }
+      ],
+      "after": [
+        {
+          "episode": 178,
+          "episode_type": "canon",
+          "sentence": "255(1/2), 256, 257(1/2)",
+          "start": 255,
+          "end": 257
+        },
+        {
+          "episode": 179,
+          "episode_type": "canon",
+          "sentence": "257(1/2), 258",
+          "start": 257,
+          "end": 258
+        }
+      ],
+      "partners": [
+        {
+          "episode": 178,
+          "episode_type": "canon",
+          "sentence": "255(1/2), 256, 257(1/2)",
+          "start": 255,
+          "end": 257,
+          "common": [
+            255
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 178,
+      "episode_title": "Once You're Entangled In A Spiderweb, It's Hard To Get It Off",
+      "episode_type": "canon",
+      "sentence": "255(1/2), 256, 257(1/2)",
+      "wait": "worded_entry",
+      "why": "255(1/2)",
+      "writer": "manual",
+      "start": 255,
+      "end": 257,
+      "notes": [],
+      "before": [
+        {
+          "episode": 175,
+          "episode_type": "canon",
+          "sentence": "263, 264",
+          "start": 263,
+          "end": 264
+        },
+        {
+          "episode": 177,
+          "episode_type": "canon",
+          "sentence": "254, 255(1/2)",
+          "start": 254,
+          "end": 255
+        }
+      ],
+      "after": [
+        {
+          "episode": 179,
+          "episode_type": "canon",
+          "sentence": "257(1/2), 258",
+          "start": 257,
+          "end": 258
+        },
+        {
+          "episode": 180,
+          "episode_type": "canon",
+          "sentence": "259, 260, 261(3/4)",
+          "start": 259,
+          "end": 261
+        }
+      ],
+      "partners": [
+        {
+          "episode": 177,
+          "episode_type": "canon",
+          "sentence": "254, 255(1/2)",
+          "start": 254,
+          "end": 255,
+          "common": [
+            255
+          ]
+        },
+        {
+          "episode": 179,
+          "episode_type": "canon",
+          "sentence": "257(1/2), 258",
+          "start": 257,
+          "end": 258,
+          "common": [
+            257
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 179,
+      "episode_title": "It's The Irresponsible One Who's Scary When Pissed",
+      "episode_type": "canon",
+      "sentence": "257(1/2), 258",
+      "wait": "worded_entry",
+      "why": "257(1/2)",
+      "writer": "manual",
+      "start": 257,
+      "end": 258,
+      "notes": [],
+      "before": [
+        {
+          "episode": 177,
+          "episode_type": "canon",
+          "sentence": "254, 255(1/2)",
+          "start": 254,
+          "end": 255
+        },
+        {
+          "episode": 178,
+          "episode_type": "canon",
+          "sentence": "255(1/2), 256, 257(1/2)",
+          "start": 255,
+          "end": 257
+        }
+      ],
+      "after": [
+        {
+          "episode": 180,
+          "episode_type": "canon",
+          "sentence": "259, 260, 261(3/4)",
+          "start": 259,
+          "end": 261
+        },
+        {
+          "episode": 181,
+          "episode_type": "canon",
+          "sentence": "261(1/4), 262",
+          "start": 261,
+          "end": 262
+        }
+      ],
+      "partners": [
+        {
+          "episode": 178,
+          "episode_type": "canon",
+          "sentence": "255(1/2), 256, 257(1/2)",
+          "start": 255,
+          "end": 257,
+          "common": [
+            257
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 180,
+      "episode_title": "The More Precious The Burden, The Heavier And More Difficult It Is To Shoulder It",
+      "episode_type": "canon",
+      "sentence": "259, 260, 261(3/4)",
+      "wait": "worded_entry",
+      "why": "261(3/4)",
+      "writer": "manual",
+      "start": 259,
+      "end": 261,
+      "notes": [],
+      "before": [
+        {
+          "episode": 178,
+          "episode_type": "canon",
+          "sentence": "255(1/2), 256, 257(1/2)",
+          "start": 255,
+          "end": 257
+        },
+        {
+          "episode": 179,
+          "episode_type": "canon",
+          "sentence": "257(1/2), 258",
+          "start": 257,
+          "end": 258
+        }
+      ],
+      "after": [
+        {
+          "episode": 181,
+          "episode_type": "canon",
+          "sentence": "261(1/4), 262",
+          "start": 261,
+          "end": 262
+        },
+        {
+          "episode": 182,
+          "episode_type": "canon",
+          "sentence": "265",
+          "start": 265,
+          "end": 265
+        }
+      ],
+      "partners": [
+        {
+          "episode": 181,
+          "episode_type": "canon",
+          "sentence": "261(1/4), 262",
+          "start": 261,
+          "end": 262,
+          "common": [
+            261
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 181,
+      "episode_title": "Watch Out For A Set Of Women And A Drink",
+      "episode_type": "canon",
+      "sentence": "261(1/4), 262",
+      "wait": "worded_entry",
+      "why": "261(1/4)",
+      "writer": "manual",
+      "start": 261,
+      "end": 262,
+      "notes": [],
+      "before": [
+        {
+          "episode": 179,
+          "episode_type": "canon",
+          "sentence": "257(1/2), 258",
+          "start": 257,
+          "end": 258
+        },
+        {
+          "episode": 180,
+          "episode_type": "canon",
+          "sentence": "259, 260, 261(3/4)",
+          "start": 259,
+          "end": 261
+        }
+      ],
+      "after": [
+        {
+          "episode": 182,
+          "episode_type": "canon",
+          "sentence": "265",
+          "start": 265,
+          "end": 265
+        },
+        {
+          "episode": 183,
+          "episode_type": "canon",
+          "sentence": "266",
+          "start": 266,
+          "end": 266
+        }
+      ],
+      "partners": [
+        {
+          "episode": 180,
+          "episode_type": "canon",
+          "sentence": "259, 260, 261(3/4)",
+          "start": 259,
+          "end": 261,
+          "common": [
+            261
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 186,
+      "episode_title": "Beware Of Foreshadows",
+      "episode_type": "canon",
+      "sentence": "270, 271(1/2)",
+      "wait": "worded_entry",
+      "why": "271(1/2)",
+      "writer": "manual",
+      "start": 270,
+      "end": 271,
+      "notes": [],
+      "before": [
+        {
+          "episode": 183,
+          "episode_type": "canon",
+          "sentence": "266",
+          "start": 266,
+          "end": 266
+        },
+        {
+          "episode": 184,
+          "episode_type": "canon",
+          "sentence": "267, 268",
+          "start": 267,
+          "end": 268
+        }
+      ],
+      "after": [
+        {
+          "episode": 187,
+          "episode_type": "canon",
+          "sentence": "271(1/2), 272",
+          "start": 271,
+          "end": 272
+        },
+        {
+          "episode": 188,
+          "episode_type": "canon",
+          "sentence": "274",
+          "start": 274,
+          "end": 274
+        }
+      ],
+      "partners": [
+        {
+          "episode": 187,
+          "episode_type": "canon",
+          "sentence": "271(1/2), 272",
+          "start": 271,
+          "end": 272,
+          "common": [
+            271
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 187,
+      "episode_title": "It's Goodbye Once A Flag Is Set",
+      "episode_type": "canon",
+      "sentence": "271(1/2), 272",
+      "wait": "worded_entry",
+      "why": "271(1/2)",
+      "writer": "manual",
+      "start": 271,
+      "end": 272,
+      "notes": [],
+      "before": [
+        {
+          "episode": 184,
+          "episode_type": "canon",
+          "sentence": "267, 268",
+          "start": 267,
+          "end": 268
+        },
+        {
+          "episode": 186,
+          "episode_type": "canon",
+          "sentence": "270, 271(1/2)",
+          "start": 270,
+          "end": 271
+        }
+      ],
+      "after": [
+        {
+          "episode": 188,
+          "episode_type": "canon",
+          "sentence": "274",
+          "start": 274,
+          "end": 274
+        },
+        {
+          "episode": 190,
+          "episode_type": "canon",
+          "sentence": "275, 276",
+          "start": 275,
+          "end": 276
+        }
+      ],
+      "partners": [
+        {
+          "episode": 186,
+          "episode_type": "canon",
+          "sentence": "270, 271(1/2)",
+          "start": 270,
+          "end": 271,
+          "common": [
+            271
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 195,
+      "episode_title": "Not Losing To The Rain",
+      "episode_type": "canon",
+      "sentence": "282, 283(1/2)",
+      "wait": "worded_entry",
+      "why": "283(1/2)",
+      "writer": "manual",
+      "start": 282,
+      "end": 283,
+      "notes": [],
+      "before": [
+        {
+          "episode": 193,
+          "episode_type": "canon",
+          "sentence": "280",
+          "start": 280,
+          "end": 280
+        },
+        {
+          "episode": 194,
+          "episode_type": "canon",
+          "sentence": "281",
+          "start": 281,
+          "end": 281
+        }
+      ],
+      "after": [
+        {
+          "episode": 196,
+          "episode_type": "canon",
+          "sentence": "283(1/2), 284",
+          "start": 283,
+          "end": 284
+        },
+        {
+          "episode": 197,
+          "episode_type": "canon",
+          "sentence": "285, 286",
+          "start": 285,
+          "end": 286
+        }
+      ],
+      "partners": [
+        {
+          "episode": 196,
+          "episode_type": "canon",
+          "sentence": "283(1/2), 284",
+          "start": 283,
+          "end": 284,
+          "common": [
+            283
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 196,
+      "episode_title": "Not Losing To The Wind",
+      "episode_type": "canon",
+      "sentence": "283(1/2), 284",
+      "wait": "worded_entry",
+      "why": "283(1/2)",
+      "writer": "manual",
+      "start": 283,
+      "end": 284,
+      "notes": [],
+      "before": [
+        {
+          "episode": 194,
+          "episode_type": "canon",
+          "sentence": "281",
+          "start": 281,
+          "end": 281
+        },
+        {
+          "episode": 195,
+          "episode_type": "canon",
+          "sentence": "282, 283(1/2)",
+          "start": 282,
+          "end": 283
+        }
+      ],
+      "after": [
+        {
+          "episode": 197,
+          "episode_type": "canon",
+          "sentence": "285, 286",
+          "start": 285,
+          "end": 286
+        },
+        {
+          "episode": 198,
+          "episode_type": "canon",
+          "sentence": "287, 288(1/2)",
+          "start": 287,
+          "end": 288
+        }
+      ],
+      "partners": [
+        {
+          "episode": 195,
+          "episode_type": "canon",
+          "sentence": "282, 283(1/2)",
+          "start": 282,
+          "end": 283,
+          "common": [
+            283
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 198,
+      "episode_title": "Never Losing That Smile",
+      "episode_type": "canon",
+      "sentence": "287, 288(1/2)",
+      "wait": "worded_entry",
+      "why": "288(1/2)",
+      "writer": "manual",
+      "start": 287,
+      "end": 288,
+      "notes": [],
+      "before": [
+        {
+          "episode": 196,
+          "episode_type": "canon",
+          "sentence": "283(1/2), 284",
+          "start": 283,
+          "end": 284
+        },
+        {
+          "episode": 197,
+          "episode_type": "canon",
+          "sentence": "285, 286",
+          "start": 285,
+          "end": 286
+        }
+      ],
+      "after": [
+        {
+          "episode": 199,
+          "episode_type": "canon",
+          "sentence": "288(1/2), 289",
+          "start": 288,
+          "end": 289
+        },
+        {
+          "episode": 200,
+          "episode_type": "canon",
+          "sentence": "290",
+          "start": 290,
+          "end": 290
+        }
+      ],
+      "partners": [
+        {
+          "episode": 199,
+          "episode_type": "canon",
+          "sentence": "288(1/2), 289",
+          "start": 288,
+          "end": 289,
+          "common": [
+            288
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 199,
+      "episode_title": "That's How I Wish To Be, Beautiful And Strong",
+      "episode_type": "canon",
+      "sentence": "288(1/2), 289",
+      "wait": "worded_entry",
+      "why": "288(1/2)",
+      "writer": "manual",
+      "start": 288,
+      "end": 289,
+      "notes": [],
+      "before": [
+        {
+          "episode": 197,
+          "episode_type": "canon",
+          "sentence": "285, 286",
+          "start": 285,
+          "end": 286
+        },
+        {
+          "episode": 198,
+          "episode_type": "canon",
+          "sentence": "287, 288(1/2)",
+          "start": 287,
+          "end": 288
+        }
+      ],
+      "after": [
+        {
+          "episode": 200,
+          "episode_type": "canon",
+          "sentence": "290",
+          "start": 290,
+          "end": 290
+        },
+        {
+          "episode": 201,
+          "episode_type": "canon",
+          "sentence": "291, 292",
+          "start": 291,
+          "end": 292
+        }
+      ],
+      "partners": [
+        {
+          "episode": 198,
+          "episode_type": "canon",
+          "sentence": "287, 288(1/2)",
+          "start": 287,
+          "end": 288,
+          "common": [
+            288
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 202,
+      "episode_title": "Everyone Looks a Little Grown Up After Spring Break",
+      "episode_type": "canon",
+      "sentence": "324, 325(1/2)",
+      "wait": "worded_entry",
+      "why": "325(1/2)",
+      "writer": "manual",
+      "start": 324,
+      "end": 325,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "324-326",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Gintama' opens with post-timeskip gag chapters L324-325(+326), then rewinds to L293+ from ep204"
+        }
+      ],
+      "before": [
+        {
+          "episode": 200,
+          "episode_type": "canon",
+          "sentence": "290",
+          "start": 290,
+          "end": 290
+        },
+        {
+          "episode": 201,
+          "episode_type": "canon",
+          "sentence": "291, 292",
+          "start": 291,
+          "end": 292
+        }
+      ],
+      "after": [
+        {
+          "episode": 203,
+          "episode_type": "canon",
+          "sentence": "325(1/2), 326",
+          "start": 325,
+          "end": 326
+        },
+        {
+          "episode": 204,
+          "episode_type": "canon",
+          "sentence": "294",
+          "start": 294,
+          "end": 294
+        }
+      ],
+      "partners": [
+        {
+          "episode": 203,
+          "episode_type": "canon",
+          "sentence": "325(1/2), 326",
+          "start": 325,
+          "end": 326,
+          "common": [
+            325
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 203,
+      "episode_title": "Everyone Looks Pretty Grown up after Summer Break",
+      "episode_type": "canon",
+      "sentence": "325(1/2), 326",
+      "wait": "worded_entry",
+      "why": "325(1/2)",
+      "writer": "manual",
+      "start": 325,
+      "end": 326,
+      "notes": [
+        {
+          "kind": "graft",
+          "chapters": "324-326",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Gintama' opens with post-timeskip gag chapters L324-325(+326), then rewinds to L293+ from ep204"
+        }
+      ],
+      "before": [
+        {
+          "episode": 201,
+          "episode_type": "canon",
+          "sentence": "291, 292",
+          "start": 291,
+          "end": 292
+        },
+        {
+          "episode": 202,
+          "episode_type": "canon",
+          "sentence": "324, 325(1/2)",
+          "start": 324,
+          "end": 325
+        }
+      ],
+      "after": [
+        {
+          "episode": 204,
+          "episode_type": "canon",
+          "sentence": "294",
+          "start": 294,
+          "end": 294
+        },
+        {
+          "episode": 205,
+          "episode_type": "canon",
+          "sentence": "293",
+          "start": 293,
+          "end": 293
+        }
+      ],
+      "partners": [
+        {
+          "episode": 202,
+          "episode_type": "canon",
+          "sentence": "324, 325(1/2)",
+          "start": 324,
+          "end": 325,
+          "common": [
+            325
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 220,
+      "episode_title": "The Bathhouse, Where You're Naked in Body and Soul",
+      "episode_type": "canon",
+      "sentence": "334(1/2), 335",
+      "wait": "worded_entry",
+      "why": "334(1/2)",
+      "writer": "manual",
+      "start": 334,
+      "end": 335,
+      "notes": [],
+      "before": [
+        {
+          "episode": 218,
+          "episode_type": "canon",
+          "sentence": "327, 328",
+          "start": 327,
+          "end": 328
+        },
+        {
+          "episode": 219,
+          "episode_type": "canon",
+          "sentence": "333",
+          "start": 333,
+          "end": 333
+        }
+      ],
+      "after": [
+        {
+          "episode": 221,
+          "episode_type": "canon",
+          "sentence": "314",
+          "start": 314,
+          "end": 314
+        },
+        {
+          "episode": 222,
+          "episode_type": "canon",
+          "sentence": "315",
+          "start": 315,
+          "end": 315
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 225,
+      "episode_title": "So in the second season of Prison Break, they've already broken out of prison, but the name works once you realize that society is a prison",
+      "episode_type": "canon",
+      "sentence": "340, 341(3/4)",
+      "wait": "worded_entry",
+      "why": "341(3/4)",
+      "writer": "manual",
+      "start": 340,
+      "end": 341,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "340-341 after 343",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): reorder regime (batch 17): Gintama adapts Lessons far out of publication order across its whole run — S1 shuffles vols 1-34 (ep 25 = L100 pulled ~60 chapters forward), Gintama' opens on post-timeskip L324-326 then rewinds, Gintama° interleaves the skipped L384-465 backlog, and Porori-hen (329-341) is pure backlog slotted between Rakuyou and Silver Soul | this episode's record sits below ep 224 (ch 343) — reorder, rendered as stored"
+        }
+      ],
+      "before": [
+        {
+          "episode": 223,
+          "episode_type": "canon",
+          "sentence": "329, 330",
+          "start": 329,
+          "end": 330
+        },
+        {
+          "episode": 224,
+          "episode_type": "canon",
+          "sentence": "343",
+          "start": 343,
+          "end": 343
+        }
+      ],
+      "after": [
+        {
+          "episode": 226,
+          "episode_type": "canon",
+          "sentence": "341(1/4), 342",
+          "start": 341,
+          "end": 342
+        },
+        {
+          "episode": 227,
+          "episode_type": "canon",
+          "sentence": "special 360.1 (Gintama×Sket Dance crossover chapter; whole episode; no mainline Lesson adapted)",
+          "start": 360,
+          "end": 360
+        }
+      ],
+      "partners": [
+        {
+          "episode": 226,
+          "episode_type": "canon",
+          "sentence": "341(1/4), 342",
+          "start": 341,
+          "end": 342,
+          "common": [
+            341
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 226,
+      "episode_title": "Everybody Loves Pajamas",
+      "episode_type": "canon",
+      "sentence": "341(1/4), 342",
+      "wait": "worded_entry",
+      "why": "341(1/4)",
+      "writer": "manual",
+      "start": 341,
+      "end": 342,
+      "notes": [],
+      "before": [
+        {
+          "episode": 224,
+          "episode_type": "canon",
+          "sentence": "343",
+          "start": 343,
+          "end": 343
+        },
+        {
+          "episode": 225,
+          "episode_type": "canon",
+          "sentence": "340, 341(3/4)",
+          "start": 340,
+          "end": 341
+        }
+      ],
+      "after": [
+        {
+          "episode": 227,
+          "episode_type": "canon",
+          "sentence": "special 360.1 (Gintama×Sket Dance crossover chapter; whole episode; no mainline Lesson adapted)",
+          "start": 360,
+          "end": 360
+        },
+        {
+          "episode": 228,
+          "episode_type": "canon",
+          "sentence": "347, 348",
+          "start": 347,
+          "end": 348
+        }
+      ],
+      "partners": [
+        {
+          "episode": 225,
+          "episode_type": "canon",
+          "sentence": "340, 341(3/4)",
+          "start": 340,
+          "end": 341,
+          "common": [
+            341
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 227,
+      "episode_title": "Speaking of Crossovers, Don't Forget about Alien vs. Predator",
+      "episode_type": "canon",
+      "sentence": "special 360.1 (Gintama×Sket Dance crossover chapter; whole episode; no mainline Lesson adapted)",
+      "wait": "uncountable_entry",
+      "why": "special 360.1 (Gintama×Sket Dance crossover chapter; whole episode; no mainline Lesson adapted) (no chapter span)",
+      "writer": "manual",
+      "start": 360,
+      "end": 360,
+      "notes": [
+        {
+          "kind": "side_story",
+          "chapters": "special 360.1",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Sket Dance crossover special chapter (fandom “Lesson 360.1”); no mainline chapter adapted — left unanchored"
+        }
+      ],
+      "before": [
+        {
+          "episode": 225,
+          "episode_type": "canon",
+          "sentence": "340, 341(3/4)",
+          "start": 340,
+          "end": 341
+        },
+        {
+          "episode": 226,
+          "episode_type": "canon",
+          "sentence": "341(1/4), 342",
+          "start": 341,
+          "end": 342
+        }
+      ],
+      "after": [
+        {
+          "episode": 228,
+          "episode_type": "canon",
+          "sentence": "347, 348",
+          "start": 347,
+          "end": 348
+        },
+        {
+          "episode": 229,
+          "episode_type": "canon",
+          "sentence": "349, 350",
+          "start": 349,
+          "end": 350
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 232,
+      "episode_title": "The People You Tend to Forget Tend to Show up after You Forget Them",
+      "episode_type": "canon",
+      "sentence": "353, 354(3/4)",
+      "wait": "worded_entry",
+      "why": "354(3/4)",
+      "writer": "manual",
+      "start": 353,
+      "end": 354,
+      "notes": [],
+      "before": [
+        {
+          "episode": 230,
+          "episode_type": "canon",
+          "sentence": "351, 352",
+          "start": 351,
+          "end": 352
+        },
+        {
+          "episode": 231,
+          "episode_type": "canon",
+          "sentence": "316, 317",
+          "start": 316,
+          "end": 317
+        }
+      ],
+      "after": [
+        {
+          "episode": 233,
+          "episode_type": "canon",
+          "sentence": "354(1/4), 355, 356(1/4)",
+          "start": 354,
+          "end": 356
+        },
+        {
+          "episode": 234,
+          "episode_type": "canon",
+          "sentence": "356(3/4), 357(1/2)",
+          "start": 356,
+          "end": 357
+        }
+      ],
+      "partners": [
+        {
+          "episode": 233,
+          "episode_type": "canon",
+          "sentence": "354(1/4), 355, 356(1/4)",
+          "start": 354,
+          "end": 356,
+          "common": [
+            354
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 233,
+      "episode_title": "Space Ururun Homestay",
+      "episode_type": "canon",
+      "sentence": "354(1/4), 355, 356(1/4)",
+      "wait": "worded_entry",
+      "why": "354(1/4)",
+      "writer": "manual",
+      "start": 354,
+      "end": 356,
+      "notes": [],
+      "before": [
+        {
+          "episode": 231,
+          "episode_type": "canon",
+          "sentence": "316, 317",
+          "start": 316,
+          "end": 317
+        },
+        {
+          "episode": 232,
+          "episode_type": "canon",
+          "sentence": "353, 354(3/4)",
+          "start": 353,
+          "end": 354
+        }
+      ],
+      "after": [
+        {
+          "episode": 234,
+          "episode_type": "canon",
+          "sentence": "356(3/4), 357(1/2)",
+          "start": 356,
+          "end": 357
+        },
+        {
+          "episode": 235,
+          "episode_type": "canon",
+          "sentence": "357(1/2), 358, 359(1/2)",
+          "start": 357,
+          "end": 359
+        }
+      ],
+      "partners": [
+        {
+          "episode": 232,
+          "episode_type": "canon",
+          "sentence": "353, 354(3/4)",
+          "start": 353,
+          "end": 354,
+          "common": [
+            354
+          ]
+        },
+        {
+          "episode": 234,
+          "episode_type": "canon",
+          "sentence": "356(3/4), 357(1/2)",
+          "start": 356,
+          "end": 357,
+          "common": [
+            356
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 234,
+      "episode_title": "Piggy Banks and Trash Cans",
+      "episode_type": "canon",
+      "sentence": "356(3/4), 357(1/2)",
+      "wait": "worded_entry",
+      "why": "356(3/4)",
+      "writer": "manual",
+      "start": 356,
+      "end": 357,
+      "notes": [],
+      "before": [
+        {
+          "episode": 232,
+          "episode_type": "canon",
+          "sentence": "353, 354(3/4)",
+          "start": 353,
+          "end": 354
+        },
+        {
+          "episode": 233,
+          "episode_type": "canon",
+          "sentence": "354(1/4), 355, 356(1/4)",
+          "start": 354,
+          "end": 356
+        }
+      ],
+      "after": [
+        {
+          "episode": 235,
+          "episode_type": "canon",
+          "sentence": "357(1/2), 358, 359(1/2)",
+          "start": 357,
+          "end": 359
+        },
+        {
+          "episode": 236,
+          "episode_type": "canon",
+          "sentence": "359(1/2), 360",
+          "start": 359,
+          "end": 360
+        }
+      ],
+      "partners": [
+        {
+          "episode": 233,
+          "episode_type": "canon",
+          "sentence": "354(1/4), 355, 356(1/4)",
+          "start": 354,
+          "end": 356,
+          "common": [
+            356
+          ]
+        },
+        {
+          "episode": 235,
+          "episode_type": "canon",
+          "sentence": "357(1/2), 358, 359(1/2)",
+          "start": 357,
+          "end": 359,
+          "common": [
+            357
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 235,
+      "episode_title": "Empty Planet",
+      "episode_type": "canon",
+      "sentence": "357(1/2), 358, 359(1/2)",
+      "wait": "worded_entry",
+      "why": "357(1/2)",
+      "writer": "manual",
+      "start": 357,
+      "end": 359,
+      "notes": [],
+      "before": [
+        {
+          "episode": 233,
+          "episode_type": "canon",
+          "sentence": "354(1/4), 355, 356(1/4)",
+          "start": 354,
+          "end": 356
+        },
+        {
+          "episode": 234,
+          "episode_type": "canon",
+          "sentence": "356(3/4), 357(1/2)",
+          "start": 356,
+          "end": 357
+        }
+      ],
+      "after": [
+        {
+          "episode": 236,
+          "episode_type": "canon",
+          "sentence": "359(1/2), 360",
+          "start": 359,
+          "end": 360
+        },
+        {
+          "episode": 237,
+          "episode_type": "canon",
+          "sentence": "344, 345(1/2)",
+          "start": 344,
+          "end": 345
+        }
+      ],
+      "partners": [
+        {
+          "episode": 234,
+          "episode_type": "canon",
+          "sentence": "356(3/4), 357(1/2)",
+          "start": 356,
+          "end": 357,
+          "common": [
+            357
+          ]
+        },
+        {
+          "episode": 236,
+          "episode_type": "canon",
+          "sentence": "359(1/2), 360",
+          "start": 359,
+          "end": 360,
+          "common": [
+            359
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 236,
+      "episode_title": "Don't Say Goodbye Lionel",
+      "episode_type": "canon",
+      "sentence": "359(1/2), 360",
+      "wait": "worded_entry",
+      "why": "359(1/2)",
+      "writer": "manual",
+      "start": 359,
+      "end": 360,
+      "notes": [],
+      "before": [
+        {
+          "episode": 234,
+          "episode_type": "canon",
+          "sentence": "356(3/4), 357(1/2)",
+          "start": 356,
+          "end": 357
+        },
+        {
+          "episode": 235,
+          "episode_type": "canon",
+          "sentence": "357(1/2), 358, 359(1/2)",
+          "start": 357,
+          "end": 359
+        }
+      ],
+      "after": [
+        {
+          "episode": 237,
+          "episode_type": "canon",
+          "sentence": "344, 345(1/2)",
+          "start": 344,
+          "end": 345
+        },
+        {
+          "episode": 238,
+          "episode_type": "canon",
+          "sentence": "345(1/2), 346",
+          "start": 345,
+          "end": 346
+        }
+      ],
+      "partners": [
+        {
+          "episode": 235,
+          "episode_type": "canon",
+          "sentence": "357(1/2), 358, 359(1/2)",
+          "start": 357,
+          "end": 359,
+          "common": [
+            359
+          ]
+        },
+        {
+          "episode": 227,
+          "episode_type": "canon",
+          "sentence": "special 360.1 (Gintama×Sket Dance crossover chapter; whole episode; no mainline Lesson adapted)",
+          "start": 360,
+          "end": 360,
+          "common": [
+            360
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 237,
+      "episode_title": "Please Take Me Skiing",
+      "episode_type": "canon",
+      "sentence": "344, 345(1/2)",
+      "wait": "worded_entry",
+      "why": "345(1/2)",
+      "writer": "manual",
+      "start": 344,
+      "end": 345,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "344-345 after 360",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): reorder regime (batch 17): Gintama adapts Lessons far out of publication order across its whole run — S1 shuffles vols 1-34 (ep 25 = L100 pulled ~60 chapters forward), Gintama' opens on post-timeskip L324-326 then rewinds, Gintama° interleaves the skipped L384-465 backlog, and Porori-hen (329-341) is pure backlog slotted between Rakuyou and Silver Soul | this episode's record sits below ep 236 (ch 360) — reorder, rendered as stored"
+        }
+      ],
+      "before": [
+        {
+          "episode": 235,
+          "episode_type": "canon",
+          "sentence": "357(1/2), 358, 359(1/2)",
+          "start": 357,
+          "end": 359
+        },
+        {
+          "episode": 236,
+          "episode_type": "canon",
+          "sentence": "359(1/2), 360",
+          "start": 359,
+          "end": 360
+        }
+      ],
+      "after": [
+        {
+          "episode": 238,
+          "episode_type": "canon",
+          "sentence": "345(1/2), 346",
+          "start": 345,
+          "end": 346
+        },
+        {
+          "episode": 239,
+          "episode_type": "canon",
+          "sentence": "336, 337",
+          "start": 336,
+          "end": 337
+        }
+      ],
+      "partners": [
+        {
+          "episode": 238,
+          "episode_type": "canon",
+          "sentence": "345(1/2), 346",
+          "start": 345,
+          "end": 346,
+          "common": [
+            345
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 238,
+      "episode_title": "A Vacation in Disorientation",
+      "episode_type": "canon",
+      "sentence": "345(1/2), 346",
+      "wait": "worded_entry",
+      "why": "345(1/2)",
+      "writer": "manual",
+      "start": 345,
+      "end": 346,
+      "notes": [],
+      "before": [
+        {
+          "episode": 236,
+          "episode_type": "canon",
+          "sentence": "359(1/2), 360",
+          "start": 359,
+          "end": 360
+        },
+        {
+          "episode": 237,
+          "episode_type": "canon",
+          "sentence": "344, 345(1/2)",
+          "start": 344,
+          "end": 345
+        }
+      ],
+      "after": [
+        {
+          "episode": 239,
+          "episode_type": "canon",
+          "sentence": "336, 337",
+          "start": 336,
+          "end": 337
+        },
+        {
+          "episode": 240,
+          "episode_type": "canon",
+          "sentence": "338, 339",
+          "start": 338,
+          "end": 339
+        }
+      ],
+      "partners": [
+        {
+          "episode": 237,
+          "episode_type": "canon",
+          "sentence": "344, 345(1/2)",
+          "start": 344,
+          "end": 345,
+          "common": [
+            345
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 241,
+      "episode_title": "We Are All Hosts, in Capital Letters",
+      "episode_type": "canon",
+      "sentence": "362, 363(1/2)",
+      "wait": "worded_entry",
+      "why": "363(1/2)",
+      "writer": "manual",
+      "start": 362,
+      "end": 363,
+      "notes": [],
+      "before": [
+        {
+          "episode": 239,
+          "episode_type": "canon",
+          "sentence": "336, 337",
+          "start": 336,
+          "end": 337
+        },
+        {
+          "episode": 240,
+          "episode_type": "canon",
+          "sentence": "338, 339",
+          "start": 338,
+          "end": 339
+        }
+      ],
+      "after": [
+        {
+          "episode": 242,
+          "episode_type": "canon",
+          "sentence": "363(1/2), 364",
+          "start": 363,
+          "end": 364
+        },
+        {
+          "episode": 243,
+          "episode_type": "canon",
+          "sentence": "361",
+          "start": 361,
+          "end": 361
+        }
+      ],
+      "partners": [
+        {
+          "episode": 242,
+          "episode_type": "canon",
+          "sentence": "363(1/2), 364",
+          "start": 363,
+          "end": 364,
+          "common": [
+            363
+          ]
+        }
+      ],
+      "partners_more": 0
+    }
+  ]
+}

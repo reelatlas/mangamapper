@@ -1,0 +1,2048 @@
+{
+  "series_id": "sailor-moon",
+  "title": "Sailor Moon",
+  "source_type": "manga",
+  "lists": [
+    {
+      "episode": 22,
+      "episode_title": "Romance Under the Moon: Usagi's First Kiss",
+      "episode_type": "canon",
+      "sentence": "4 (loose)",
+      "wait": "worded_entry",
+      "why": "4 (loose)",
+      "writer": "manual",
+      "start": 4,
+      "end": 4,
+      "notes": [],
+      "before": [
+        {
+          "episode": 8,
+          "episode_type": "canon",
+          "sentence": "2",
+          "start": 2,
+          "end": 2
+        },
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "3",
+          "start": 3,
+          "end": 3
+        }
+      ],
+      "after": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "5 (loose)",
+          "start": 5,
+          "end": 5
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "7 (closing beat: Venus's debut), 8 (loose)",
+          "start": 7,
+          "end": 8
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 25,
+      "episode_title": "Jupiter, the Powerful Girl in Love",
+      "episode_type": "canon",
+      "sentence": "5 (loose)",
+      "wait": "worded_entry",
+      "why": "5 (loose)",
+      "writer": "manual",
+      "start": 5,
+      "end": 5,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "6-9",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Rainbow Crystals / Seven Great Youma device is anime-original; manga's mid-arc (Tuxedo Mask broadcast, blackout, Silver Crystal race, Acts 6-9) only loosely echoed"
+        }
+      ],
+      "before": [
+        {
+          "episode": 10,
+          "episode_type": "canon",
+          "sentence": "3",
+          "start": 3,
+          "end": 3
+        },
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "4 (loose)",
+          "start": 4,
+          "end": 4
+        }
+      ],
+      "after": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "7 (closing beat: Venus's debut), 8 (loose)",
+          "start": 7,
+          "end": 8
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "9 (princess reveal)",
+          "start": 9,
+          "end": 9
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 33,
+      "episode_title": "Enter Venus, the Last Guardian",
+      "episode_type": "canon",
+      "sentence": "7 (closing beat: Venus's debut), 8 (loose)",
+      "wait": "worded_entry",
+      "why": "7 (closing beat: Venus's debut)",
+      "writer": "manual",
+      "start": 7,
+      "end": 8,
+      "notes": [],
+      "before": [
+        {
+          "episode": 22,
+          "episode_type": "canon",
+          "sentence": "4 (loose)",
+          "start": 4,
+          "end": 4
+        },
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "5 (loose)",
+          "start": 5,
+          "end": 5
+        }
+      ],
+      "after": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "9 (princess reveal)",
+          "start": 9,
+          "end": 9
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "9 (end)-10 (loose: Silver Millennium exposition)",
+          "start": 9,
+          "end": 10
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 34,
+      "episode_title": "The Shining Silver Crystal: The Moon Princess Appears",
+      "episode_type": "canon",
+      "sentence": "9 (princess reveal)",
+      "wait": "worded_entry",
+      "why": "9 (princess reveal)",
+      "writer": "manual",
+      "start": 9,
+      "end": 9,
+      "notes": [],
+      "before": [
+        {
+          "episode": 25,
+          "episode_type": "canon",
+          "sentence": "5 (loose)",
+          "start": 5,
+          "end": 5
+        },
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "7 (closing beat: Venus's debut), 8 (loose)",
+          "start": 7,
+          "end": 8
+        }
+      ],
+      "after": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "9 (end)-10 (loose: Silver Millennium exposition)",
+          "start": 9,
+          "end": 10
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "10 (Moon Kingdom ruins + Queen Serenity's message; rearranged)",
+          "start": 10,
+          "end": 10
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "9 (end)-10 (loose: Silver Millennium exposition)",
+          "start": 9,
+          "end": 10,
+          "common": [
+            9
+          ]
+        },
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "34-35 (loose: Mistress 9 fully emerges)",
+          "start": 34,
+          "end": 35,
+          "common": [
+            9
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 35,
+      "episode_title": "Returning Memories: Usagi and Mamoru's Past",
+      "episode_type": "canon",
+      "sentence": "9 (end)-10 (loose: Silver Millennium exposition)",
+      "wait": "uncountable_entry",
+      "why": "9 (end)-10 (loose: Silver Millennium exposition) (no chapter span)",
+      "writer": "manual",
+      "start": 9,
+      "end": 10,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "10",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Act 10 split: past-life memories surface in ep 35, the Moon-ruins visit with Queen Serenity is deferred to ep 44"
+        }
+      ],
+      "before": [
+        {
+          "episode": 33,
+          "episode_type": "canon",
+          "sentence": "7 (closing beat: Venus's debut), 8 (loose)",
+          "start": 7,
+          "end": 8
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "9 (princess reveal)",
+          "start": 9,
+          "end": 9
+        }
+      ],
+      "after": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "10 (Moon Kingdom ruins + Queen Serenity's message; rearranged)",
+          "start": 10,
+          "end": 10
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "11-12 (loose: assault toward the Dark Kingdom)",
+          "start": 11,
+          "end": 12
+        }
+      ],
+      "partners": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "9 (princess reveal)",
+          "start": 9,
+          "end": 9,
+          "common": [
+            9
+          ]
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "10 (Moon Kingdom ruins + Queen Serenity's message; rearranged)",
+          "start": 10,
+          "end": 10,
+          "common": [
+            10
+          ]
+        },
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "34-35 (loose: Mistress 9 fully emerges)",
+          "start": 34,
+          "end": 35,
+          "common": [
+            9
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 44,
+      "episode_title": "Usagi's Awakening: A Message from the Distant Past",
+      "episode_type": "canon",
+      "sentence": "10 (Moon Kingdom ruins + Queen Serenity's message; rearranged)",
+      "wait": "worded_entry",
+      "why": "10 (Moon Kingdom ruins + Queen Serenity's message; rearranged)",
+      "writer": "manual",
+      "start": 10,
+      "end": 10,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "10",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Act 10 split: past-life memories surface in ep 35, the Moon-ruins visit with Queen Serenity is deferred to ep 44"
+        }
+      ],
+      "before": [
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "9 (princess reveal)",
+          "start": 9,
+          "end": 9
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "9 (end)-10 (loose: Silver Millennium exposition)",
+          "start": 9,
+          "end": 10
+        }
+      ],
+      "after": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "11-12 (loose: assault toward the Dark Kingdom)",
+          "start": 11,
+          "end": 12
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "12-13 (heavily altered: Beryl/Metalia destroyed, reincarnation), 14 (daily-life reset echoed)",
+          "start": 12,
+          "end": 13
+        }
+      ],
+      "partners": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "9 (end)-10 (loose: Silver Millennium exposition)",
+          "start": 9,
+          "end": 10,
+          "common": [
+            10
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 45,
+      "episode_title": "Death of the Sailor Guardians: The Tragic Final Battle",
+      "episode_type": "canon",
+      "sentence": "11-12 (loose: assault toward the Dark Kingdom)",
+      "wait": "worded_entry",
+      "why": "11-12 (loose: assault toward the Dark Kingdom)",
+      "writer": "manual",
+      "start": 11,
+      "end": 12,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "12-13",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): the Guardians' deaths (ep 45) and Usagi's solo duel staging are anime-original; manga's Usagi-kills-Mamoru-and-herself beat is absent"
+        }
+      ],
+      "before": [
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "9 (end)-10 (loose: Silver Millennium exposition)",
+          "start": 9,
+          "end": 10
+        },
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "10 (Moon Kingdom ruins + Queen Serenity's message; rearranged)",
+          "start": 10,
+          "end": 10
+        }
+      ],
+      "after": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "12-13 (heavily altered: Beryl/Metalia destroyed, reincarnation), 14 (daily-life reset echoed)",
+          "start": 12,
+          "end": 13
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "14 (closing pages: Chibiusa's arrival)-15 (opening)",
+          "start": 14,
+          "end": 15
+        }
+      ],
+      "partners": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "12-13 (heavily altered: Beryl/Metalia destroyed, reincarnation), 14 (daily-life reset echoed)",
+          "start": 12,
+          "end": 13,
+          "common": [
+            12
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 46,
+      "episode_title": "Usagi's Eternal Wish: A Brand New Life",
+      "episode_type": "canon",
+      "sentence": "12-13 (heavily altered: Beryl/Metalia destroyed, reincarnation), 14 (daily-life reset echoed)",
+      "wait": "worded_entry",
+      "why": "12-13 (heavily altered: Beryl/Metalia destroyed, reincarnation)",
+      "writer": "manual",
+      "start": 12,
+      "end": 13,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "12-13",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): the Guardians' deaths (ep 45) and Usagi's solo duel staging are anime-original; manga's Usagi-kills-Mamoru-and-herself beat is absent"
+        }
+      ],
+      "before": [
+        {
+          "episode": 44,
+          "episode_type": "canon",
+          "sentence": "10 (Moon Kingdom ruins + Queen Serenity's message; rearranged)",
+          "start": 10,
+          "end": 10
+        },
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "11-12 (loose: assault toward the Dark Kingdom)",
+          "start": 11,
+          "end": 12
+        }
+      ],
+      "after": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "14 (closing pages: Chibiusa's arrival)-15 (opening)",
+          "start": 14,
+          "end": 15
+        },
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "15 (loose: Black Moon vs Guardians over Chibiusa)",
+          "start": 15,
+          "end": 15
+        }
+      ],
+      "partners": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "11-12 (loose: assault toward the Dark Kingdom)",
+          "start": 11,
+          "end": 12,
+          "common": [
+            12
+          ]
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "14 (closing pages: Chibiusa's arrival)-15 (opening)",
+          "start": 14,
+          "end": 15,
+          "common": [
+            14
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 60,
+      "episode_title": "An Angel? A Devil? Mysterious Girl from the Sky",
+      "episode_type": "canon",
+      "sentence": "14 (closing pages: Chibiusa's arrival)-15 (opening)",
+      "wait": "uncountable_entry",
+      "why": "14 (closing pages: Chibiusa's arrival)-15 (opening) (no chapter span)",
+      "writer": "manual",
+      "start": 14,
+      "end": 15,
+      "notes": [],
+      "before": [
+        {
+          "episode": 45,
+          "episode_type": "canon",
+          "sentence": "11-12 (loose: assault toward the Dark Kingdom)",
+          "start": 11,
+          "end": 12
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "12-13 (heavily altered: Beryl/Metalia destroyed, reincarnation), 14 (daily-life reset echoed)",
+          "start": 12,
+          "end": 13
+        }
+      ],
+      "after": [
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "15 (loose: Black Moon vs Guardians over Chibiusa)",
+          "start": 15,
+          "end": 15
+        },
+        {
+          "episode": 71,
+          "episode_type": "mixed",
+          "sentence": "16 (loose: Berthier vs Mercury chess duel)",
+          "start": 16,
+          "end": 16
+        }
+      ],
+      "partners": [
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "15 (loose: Black Moon vs Guardians over Chibiusa)",
+          "start": 15,
+          "end": 15,
+          "common": [
+            15
+          ]
+        },
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "15-17 (abduction motif condensed), 18 (opening: Chibiusa steals the Crystal Star brooch with the Silver Crystal inside, fails to return to the future, and is found by Rubeus)",
+          "start": 18,
+          "end": 18,
+          "common": [
+            15
+          ]
+        },
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "12-13 (heavily altered: Beryl/Metalia destroyed, reincarnation), 14 (daily-life reset echoed)",
+          "start": 12,
+          "end": 13,
+          "common": [
+            14
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 68,
+      "episode_title": "Protect Chibiusa: The Clash of the 10 Warriors",
+      "episode_type": "canon",
+      "sentence": "15 (loose: Black Moon vs Guardians over Chibiusa)",
+      "wait": "worded_entry",
+      "why": "15 (loose: Black Moon vs Guardians over Chibiusa)",
+      "writer": "manual",
+      "start": 15,
+      "end": 15,
+      "notes": [],
+      "before": [
+        {
+          "episode": 46,
+          "episode_type": "canon",
+          "sentence": "12-13 (heavily altered: Beryl/Metalia destroyed, reincarnation), 14 (daily-life reset echoed)",
+          "start": 12,
+          "end": 13
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "14 (closing pages: Chibiusa's arrival)-15 (opening)",
+          "start": 14,
+          "end": 15
+        }
+      ],
+      "after": [
+        {
+          "episode": 71,
+          "episode_type": "mixed",
+          "sentence": "16 (loose: Berthier vs Mercury chess duel)",
+          "start": 16,
+          "end": 16
+        },
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "15-17 (abduction motif condensed), 18 (opening: Chibiusa steals the Crystal Star brooch with the Silver Crystal inside, fails to return to the future, and is found by Rubeus)",
+          "start": 18,
+          "end": 18
+        }
+      ],
+      "partners": [
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "15-17 (abduction motif condensed), 18 (opening: Chibiusa steals the Crystal Star brooch with the Silver Crystal inside, fails to return to the future, and is found by Rubeus)",
+          "start": 18,
+          "end": 18,
+          "common": [
+            15
+          ]
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "14 (closing pages: Chibiusa's arrival)-15 (opening)",
+          "start": 14,
+          "end": 15,
+          "common": [
+            15
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 71,
+      "episode_title": "For Friendship: Ami and Berthier Clash",
+      "episode_type": "mixed",
+      "sentence": "16 (loose: Berthier vs Mercury chess duel)",
+      "wait": "worded_entry",
+      "why": "16 (loose: Berthier vs Mercury chess duel)",
+      "writer": "manual",
+      "start": 16,
+      "end": 16,
+      "notes": [],
+      "before": [
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "14 (closing pages: Chibiusa's arrival)-15 (opening)",
+          "start": 14,
+          "end": 15
+        },
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "15 (loose: Black Moon vs Guardians over Chibiusa)",
+          "start": 15,
+          "end": 15
+        }
+      ],
+      "after": [
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "15-17 (abduction motif condensed), 18 (opening: Chibiusa steals the Crystal Star brooch with the Silver Crystal inside, fails to return to the future, and is found by Rubeus)",
+          "start": 18,
+          "end": 18
+        },
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "19 (time warp, Space-Time Door, Pluto in person)",
+          "start": 19,
+          "end": 19
+        }
+      ],
+      "partners": [
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "15-17 (abduction motif condensed), 18 (opening: Chibiusa steals the Crystal Star brooch with the Silver Crystal inside, fails to return to the future, and is found by Rubeus)",
+          "start": 18,
+          "end": 18,
+          "common": [
+            16
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 73,
+      "episode_title": "A UFO Appears: The Sailor Guardians are Abducted",
+      "episode_type": "canon",
+      "sentence": "15-17 (abduction motif condensed), 18 (opening: Chibiusa steals the Crystal Star brooch with the Silver Crystal inside, fails to return to the future, and is found by Rubeus)",
+      "wait": "worded_entry",
+      "why": "15-17 (abduction motif condensed)",
+      "writer": "manual",
+      "start": 18,
+      "end": 18,
+      "notes": [
+        {
+          "kind": "rearranged",
+          "chapters": "15-17",
+          "note": "UPDATE of the stored A41 rearranged{15-17} (Sean, curated batch 17, 2026-08-24) — the ask's second record, moving with the END repair. The reorder is unchanged in kind and one act wider: ep 73 first animates renewal ACT 18's opening (Chibiusa steals the Crystal Star brooch containing the Silver Crystal and fails to return to the future; Rubeus finds her), then delivers the ACTS 15-17 abduction motif as a single mass abduction — after ep 68 already reached Act 15 and ep 71 Act 16. So the row runs 18 -> 15-17 internally, which is why the START stays 15 and the END is 18. WEIGHTS (T28 sliver clause). Act 18's opening — weight: SIGNIFICANT — a scene that progresses the story, first-time, animated in no other episode; five lineages (Toei's licensor synopsis 「うさぎが部屋に置き忘れた銀水晶のブローチを見つけ、そのまま持ち去ってしまった」, Bandai Channel, ja-WP ちびうさ footnoted to 『R』27話, en-WP's summary, sailormoon.fandom's ep-74 'Chibiusa had returned Usagi her brooch'). Acts 15-17's abduction — weight: SIGNIFICANT (as ruled) — the first and only delivery of the source outcome that the inner guardians are captured, restaged (Rubeus alone, Venus added, the sisters already human: 'In the manga, Sailor Venus was never abducted by Rubeus, and the Ayakashi Sisters helped in the capture of the other Senshi'). NEW vs DUPLICATE: both segments are NEW here — eps 70/71 animate the Koan and Berthier duels but not the abductions (the stored ep-71 note says so: 'anime skips Ami's abduction'), and ep 72 is ruled filler. WHAT DOES NOT COME WITH IT: the rest of Act 18 (the Miss-Calaveras broadcast, the brainwashing, Venus at the TV station, the Shitennou stones, Calaveras's death, Chibiusa's confession) is animated nowhere. EVERY act number below is in the 60-ACT RENEWAL SPACE (新装版 2003-04 / 完全版 / 文庫版 / Kodansha USA), which is the STORED space. In the ORIGINAL 52-act tankobon space the same acts are ONE LOWER in this region: renewal 17 秘密—SAILORJUPITER = original 16 ブラック・ムーン・ペッツ, renewal 18 侵略—SAILORVENUS = original 17 ブラックムーン・カラベラス, renewal 19 タイム・ワープ—SAILORPLUTO = original 18 タイムワープ. | OPTION (b) (Sean 2026-09-07): the restaged acts are 15-17; Act 18 is first-time and in running order, so it is the row's START and END, never part of the reorder [batch 23 wave 1 — the refuted-pin wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+        }
+      ],
+      "before": [
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "15 (loose: Black Moon vs Guardians over Chibiusa)",
+          "start": 15,
+          "end": 15
+        },
+        {
+          "episode": 71,
+          "episode_type": "mixed",
+          "sentence": "16 (loose: Berthier vs Mercury chess duel)",
+          "start": 16,
+          "end": 16
+        }
+      ],
+      "after": [
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "19 (time warp, Space-Time Door, Pluto in person)",
+          "start": 19,
+          "end": 19
+        },
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "20 (Crystal Tokyo, King Endymion, Chibiusa's parentage)-21 elements",
+          "start": 20,
+          "end": 20
+        }
+      ],
+      "partners": [
+        {
+          "episode": 71,
+          "episode_type": "mixed",
+          "sentence": "16 (loose: Berthier vs Mercury chess duel)",
+          "start": 16,
+          "end": 16,
+          "common": [
+            16
+          ]
+        },
+        {
+          "episode": 68,
+          "episode_type": "canon",
+          "sentence": "15 (loose: Black Moon vs Guardians over Chibiusa)",
+          "start": 15,
+          "end": 15,
+          "common": [
+            15
+          ]
+        },
+        {
+          "episode": 60,
+          "episode_type": "canon",
+          "sentence": "14 (closing pages: Chibiusa's arrival)-15 (opening)",
+          "start": 14,
+          "end": 15,
+          "common": [
+            15
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 82,
+      "episode_title": "A Journey to the Future: Battle in the Space-Time Corridor",
+      "episode_type": "canon",
+      "sentence": "19 (time warp, Space-Time Door, Pluto in person)",
+      "wait": "worded_entry",
+      "why": "19 (time warp, Space-Time Door, Pluto in person)",
+      "writer": "manual",
+      "start": 19,
+      "end": 19,
+      "notes": [],
+      "before": [
+        {
+          "episode": 71,
+          "episode_type": "mixed",
+          "sentence": "16 (loose: Berthier vs Mercury chess duel)",
+          "start": 16,
+          "end": 16
+        },
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "15-17 (abduction motif condensed), 18 (opening: Chibiusa steals the Crystal Star brooch with the Silver Crystal inside, fails to return to the future, and is found by Rubeus)",
+          "start": 18,
+          "end": 18
+        }
+      ],
+      "after": [
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "20 (Crystal Tokyo, King Endymion, Chibiusa's parentage)-21 elements",
+          "start": 20,
+          "end": 20
+        },
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "22-23 (loose: Wiseman corrupts Chibiusa; Black Lady debuts)",
+          "start": 22,
+          "end": 23
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 83,
+      "episode_title": "The Shocking Future: Dimande's Dark Ambition",
+      "episode_type": "canon",
+      "sentence": "20 (Crystal Tokyo, King Endymion, Chibiusa's parentage)-21 elements",
+      "wait": "uncountable_entry",
+      "why": "20 (Crystal Tokyo, King Endymion, Chibiusa's parentage)-21 elements (no chapter span)",
+      "writer": "manual",
+      "start": 20,
+      "end": 20,
+      "notes": [],
+      "before": [
+        {
+          "episode": 73,
+          "episode_type": "canon",
+          "sentence": "15-17 (abduction motif condensed), 18 (opening: Chibiusa steals the Crystal Star brooch with the Silver Crystal inside, fails to return to the future, and is found by Rubeus)",
+          "start": 18,
+          "end": 18
+        },
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "19 (time warp, Space-Time Door, Pluto in person)",
+          "start": 19,
+          "end": 19
+        }
+      ],
+      "after": [
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "22-23 (loose: Wiseman corrupts Chibiusa; Black Lady debuts)",
+          "start": 22,
+          "end": 23
+        },
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "24-26 (condensed and altered)",
+          "start": 24,
+          "end": 26
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 85,
+      "episode_title": "The Birth of Black Lady, Queen of Darkness",
+      "episode_type": "canon",
+      "sentence": "22-23 (loose: Wiseman corrupts Chibiusa; Black Lady debuts)",
+      "wait": "worded_entry",
+      "why": "22-23 (loose: Wiseman corrupts Chibiusa; Black Lady debuts)",
+      "writer": "manual",
+      "start": 22,
+      "end": 23,
+      "notes": [],
+      "before": [
+        {
+          "episode": 82,
+          "episode_type": "canon",
+          "sentence": "19 (time warp, Space-Time Door, Pluto in person)",
+          "start": 19,
+          "end": 19
+        },
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "20 (Crystal Tokyo, King Endymion, Chibiusa's parentage)-21 elements",
+          "start": 20,
+          "end": 20
+        }
+      ],
+      "after": [
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "24-26 (condensed and altered)",
+          "start": 24,
+          "end": 26
+        },
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "27 (loose: omens of ruin, first Daimon fights, Uranus/Neptune glimpsed)",
+          "start": 27,
+          "end": 27
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 88,
+      "episode_title": "The Final Battle Between Love and Darkness: Love Sworn to the Future",
+      "episode_type": "canon",
+      "sentence": "24-26 (condensed and altered)",
+      "wait": "worded_entry",
+      "why": "24-26 (condensed and altered)",
+      "writer": "manual",
+      "start": 24,
+      "end": 26,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "23-26",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Saphir's defection/death subplot is largely anime-original; the finale omits Sailor Chibi Moon's manga debut and Sailor Pluto's death (Act 25)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 83,
+          "episode_type": "canon",
+          "sentence": "20 (Crystal Tokyo, King Endymion, Chibiusa's parentage)-21 elements",
+          "start": 20,
+          "end": 20
+        },
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "22-23 (loose: Wiseman corrupts Chibiusa; Black Lady debuts)",
+          "start": 22,
+          "end": 23
+        }
+      ],
+      "after": [
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "27 (loose: omens of ruin, first Daimon fights, Uranus/Neptune glimpsed)",
+          "start": 27,
+          "end": 27
+        },
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "28-29 (loose: the Haruka/Michiru enigma)",
+          "start": 28,
+          "end": 29
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 90,
+      "episode_title": "Premonition of World's End? The Appearance of Mysterious New Guardians",
+      "episode_type": "canon",
+      "sentence": "27 (loose: omens of ruin, first Daimon fights, Uranus/Neptune glimpsed)",
+      "wait": "worded_entry",
+      "why": "27 (loose: omens of ruin, first Daimon fights, Uranus/Neptune glimpsed)",
+      "writer": "manual",
+      "start": 27,
+      "end": 27,
+      "notes": [],
+      "before": [
+        {
+          "episode": 85,
+          "episode_type": "canon",
+          "sentence": "22-23 (loose: Wiseman corrupts Chibiusa; Black Lady debuts)",
+          "start": 22,
+          "end": 23
+        },
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "24-26 (condensed and altered)",
+          "start": 24,
+          "end": 26
+        }
+      ],
+      "after": [
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "28-29 (loose: the Haruka/Michiru enigma)",
+          "start": 28,
+          "end": 29
+        },
+        {
+          "episode": 111,
+          "episode_type": "canon",
+          "sentence": "33 (Holy Grail; Super Sailor Moon's first transformation)",
+          "start": 33,
+          "end": 33
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 92,
+      "episode_title": "A Beautiful Boy: The Secret of Haruka Tenou",
+      "episode_type": "canon",
+      "sentence": "28-29 (loose: the Haruka/Michiru enigma)",
+      "wait": "worded_entry",
+      "why": "28-29 (loose: the Haruka/Michiru enigma)",
+      "writer": "manual",
+      "start": 28,
+      "end": 29,
+      "notes": [],
+      "before": [
+        {
+          "episode": 88,
+          "episode_type": "canon",
+          "sentence": "24-26 (condensed and altered)",
+          "start": 24,
+          "end": 26
+        },
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "27 (loose: omens of ruin, first Daimon fights, Uranus/Neptune glimpsed)",
+          "start": 27,
+          "end": 27
+        }
+      ],
+      "after": [
+        {
+          "episode": 111,
+          "episode_type": "canon",
+          "sentence": "33 (Holy Grail; Super Sailor Moon's first transformation)",
+          "start": 33,
+          "end": 33
+        },
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "33-34 (loose: standoff over Hotaru/Saturn)",
+          "start": 33,
+          "end": 34
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 111,
+      "episode_title": "The Grail's Divine Power! Moon's Double Transformation",
+      "episode_type": "canon",
+      "sentence": "33 (Holy Grail; Super Sailor Moon's first transformation)",
+      "wait": "worded_entry",
+      "why": "33 (Holy Grail; Super Sailor Moon's first transformation)",
+      "writer": "manual",
+      "start": 33,
+      "end": 33,
+      "notes": [],
+      "before": [
+        {
+          "episode": 90,
+          "episode_type": "canon",
+          "sentence": "27 (loose: omens of ruin, first Daimon fights, Uranus/Neptune glimpsed)",
+          "start": 27,
+          "end": 27
+        },
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "28-29 (loose: the Haruka/Michiru enigma)",
+          "start": 28,
+          "end": 29
+        }
+      ],
+      "after": [
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "33-34 (loose: standoff over Hotaru/Saturn)",
+          "start": 33,
+          "end": 34
+        },
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "34-35 (loose: Mistress 9 fully emerges)",
+          "start": 34,
+          "end": 35
+        }
+      ],
+      "partners": [
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "33-34 (loose: standoff over Hotaru/Saturn)",
+          "start": 33,
+          "end": 34,
+          "common": [
+            33
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 119,
+      "episode_title": "Awakening of the Messiah of Silence? Stars of Destiny",
+      "episode_type": "canon",
+      "sentence": "33-34 (loose: standoff over Hotaru/Saturn)",
+      "wait": "worded_entry",
+      "why": "33-34 (loose: standoff over Hotaru/Saturn)",
+      "writer": "manual",
+      "start": 33,
+      "end": 34,
+      "notes": [],
+      "before": [
+        {
+          "episode": 92,
+          "episode_type": "canon",
+          "sentence": "28-29 (loose: the Haruka/Michiru enigma)",
+          "start": 28,
+          "end": 29
+        },
+        {
+          "episode": 111,
+          "episode_type": "canon",
+          "sentence": "33 (Holy Grail; Super Sailor Moon's first transformation)",
+          "start": 33,
+          "end": 33
+        }
+      ],
+      "after": [
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "34-35 (loose: Mistress 9 fully emerges)",
+          "start": 34,
+          "end": 35
+        },
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "36-37 (Saturn awakens; Pharaoh 90 destroyed - mechanism altered)",
+          "start": 36,
+          "end": 37
+        }
+      ],
+      "partners": [
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "34-35 (loose: Mistress 9 fully emerges)",
+          "start": 34,
+          "end": 35,
+          "common": [
+            34
+          ]
+        },
+        {
+          "episode": 111,
+          "episode_type": "canon",
+          "sentence": "33 (Holy Grail; Super Sailor Moon's first transformation)",
+          "start": 33,
+          "end": 33,
+          "common": [
+            33
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 123,
+      "episode_title": "Shadows of Destruction: The Awakening of the Messiah of Silence",
+      "episode_type": "canon",
+      "sentence": "34-35 (loose: Mistress 9 fully emerges)",
+      "wait": "worded_entry",
+      "why": "34-35 (loose: Mistress 9 fully emerges)",
+      "writer": "manual",
+      "start": 34,
+      "end": 35,
+      "notes": [],
+      "before": [
+        {
+          "episode": 111,
+          "episode_type": "canon",
+          "sentence": "33 (Holy Grail; Super Sailor Moon's first transformation)",
+          "start": 33,
+          "end": 33
+        },
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "33-34 (loose: standoff over Hotaru/Saturn)",
+          "start": 33,
+          "end": 34
+        }
+      ],
+      "after": [
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "36-37 (Saturn awakens; Pharaoh 90 destroyed - mechanism altered)",
+          "start": 36,
+          "end": 37
+        },
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "38 (epilogue: infant Hotaru, outers' departure)",
+          "start": 38,
+          "end": 38
+        }
+      ],
+      "partners": [
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "33-34 (loose: standoff over Hotaru/Saturn)",
+          "start": 33,
+          "end": 34,
+          "common": [
+            34
+          ]
+        },
+        {
+          "episode": 35,
+          "episode_type": "canon",
+          "sentence": "9 (end)-10 (loose: Silver Millennium exposition)",
+          "start": 9,
+          "end": 10,
+          "common": [
+            9
+          ]
+        },
+        {
+          "episode": 34,
+          "episode_type": "canon",
+          "sentence": "9 (princess reveal)",
+          "start": 9,
+          "end": 9,
+          "common": [
+            9
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 125,
+      "episode_title": "A Bright Shooting Star: Saturn, and the Messiah",
+      "episode_type": "canon",
+      "sentence": "36-37 (Saturn awakens; Pharaoh 90 destroyed - mechanism altered)",
+      "wait": "worded_entry",
+      "why": "36-37 (Saturn awakens; Pharaoh 90 destroyed - mechanism altered)",
+      "writer": "manual",
+      "start": 36,
+      "end": 37,
+      "notes": [],
+      "before": [
+        {
+          "episode": 119,
+          "episode_type": "canon",
+          "sentence": "33-34 (loose: standoff over Hotaru/Saturn)",
+          "start": 33,
+          "end": 34
+        },
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "34-35 (loose: Mistress 9 fully emerges)",
+          "start": 34,
+          "end": 35
+        }
+      ],
+      "after": [
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "38 (epilogue: infant Hotaru, outers' departure)",
+          "start": 38,
+          "end": 38
+        },
+        {
+          "episode": 128,
+          "episode_type": "canon",
+          "sentence": "39 (solar eclipse; Dead Moon Circus arrives; Pegasus meets Chibiusa in her dream)",
+          "start": 39,
+          "end": 39
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 126,
+      "episode_title": "A New Life! Time for Separation of the Destined Stars",
+      "episode_type": "canon",
+      "sentence": "38 (epilogue: infant Hotaru, outers' departure)",
+      "wait": "worded_entry",
+      "why": "38 (epilogue: infant Hotaru, outers' departure)",
+      "writer": "manual",
+      "start": 38,
+      "end": 38,
+      "notes": [],
+      "before": [
+        {
+          "episode": 123,
+          "episode_type": "canon",
+          "sentence": "34-35 (loose: Mistress 9 fully emerges)",
+          "start": 34,
+          "end": 35
+        },
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "36-37 (Saturn awakens; Pharaoh 90 destroyed - mechanism altered)",
+          "start": 36,
+          "end": 37
+        }
+      ],
+      "after": [
+        {
+          "episode": 128,
+          "episode_type": "canon",
+          "sentence": "39 (solar eclipse; Dead Moon Circus arrives; Pegasus meets Chibiusa in her dream)",
+          "start": 39,
+          "end": 39
+        },
+        {
+          "episode": 143,
+          "episode_type": "canon",
+          "sentence": "40-43 (motif condensation: the four inners' Super forms)",
+          "start": 40,
+          "end": 43
+        }
+      ],
+      "partners": [
+        {
+          "episode": 167,
+          "episode_type": "mixed",
+          "sentence": "38 (tail: high-school entry, Chibiusa's aborted departure, the Outers taking in Hotaru), 44 (opening: the Outers' household, Hotaru's growth, Uranus/Neptune/Pluto powered up)",
+          "start": 38,
+          "end": 44,
+          "common": [
+            38
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 128,
+      "episode_title": "Meeting of Fate: The Night Where a Pegasus Flies",
+      "episode_type": "canon",
+      "sentence": "39 (solar eclipse; Dead Moon Circus arrives; Pegasus meets Chibiusa in her dream)",
+      "wait": "worded_entry",
+      "why": "39 (solar eclipse; Dead Moon Circus arrives; Pegasus meets Chibiusa in her dream)",
+      "writer": "manual",
+      "start": 39,
+      "end": 39,
+      "notes": [],
+      "before": [
+        {
+          "episode": 125,
+          "episode_type": "canon",
+          "sentence": "36-37 (Saturn awakens; Pharaoh 90 destroyed - mechanism altered)",
+          "start": 36,
+          "end": 37
+        },
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "38 (epilogue: infant Hotaru, outers' departure)",
+          "start": 38,
+          "end": 38
+        }
+      ],
+      "after": [
+        {
+          "episode": 143,
+          "episode_type": "canon",
+          "sentence": "40-43 (motif condensation: the four inners' Super forms)",
+          "start": 40,
+          "end": 43
+        },
+        {
+          "episode": 158,
+          "episode_type": "canon",
+          "sentence": "43 (Helios's origins), 46 (Elysion exposition) - loose",
+          "start": 43,
+          "end": 46
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 143,
+      "episode_title": "Time to Believe in Pegasus: The Super Transformations of the Four Guardians",
+      "episode_type": "canon",
+      "sentence": "40-43 (motif condensation: the four inners' Super forms)",
+      "wait": "worded_entry",
+      "why": "40-43 (motif condensation: the four inners' Super forms)",
+      "writer": "manual",
+      "start": 40,
+      "end": 43,
+      "notes": [],
+      "before": [
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "38 (epilogue: infant Hotaru, outers' departure)",
+          "start": 38,
+          "end": 38
+        },
+        {
+          "episode": 128,
+          "episode_type": "canon",
+          "sentence": "39 (solar eclipse; Dead Moon Circus arrives; Pegasus meets Chibiusa in her dream)",
+          "start": 39,
+          "end": 39
+        }
+      ],
+      "after": [
+        {
+          "episode": 158,
+          "episode_type": "canon",
+          "sentence": "43 (Helios's origins), 46 (Elysion exposition) - loose",
+          "start": 43,
+          "end": 46
+        },
+        {
+          "episode": 166,
+          "episode_type": "canon",
+          "sentence": "48-49 (Act 49's OUTCOME — the Nehelenia defeat; the Eternal attainment of 48-49 lands at ep 168)",
+          "start": 48,
+          "end": 49
+        }
+      ],
+      "partners": [
+        {
+          "episode": 158,
+          "episode_type": "canon",
+          "sentence": "43 (Helios's origins), 46 (Elysion exposition) - loose",
+          "start": 43,
+          "end": 46,
+          "common": [
+            43
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 158,
+      "episode_title": "The Secret of Pegasus: The Handsome Guardian of the Dream World",
+      "episode_type": "canon",
+      "sentence": "43 (Helios's origins), 46 (Elysion exposition) - loose",
+      "wait": "worded_entry",
+      "why": "43 (Helios's origins)",
+      "writer": "manual",
+      "start": 43,
+      "end": 46,
+      "notes": [],
+      "before": [
+        {
+          "episode": 128,
+          "episode_type": "canon",
+          "sentence": "39 (solar eclipse; Dead Moon Circus arrives; Pegasus meets Chibiusa in her dream)",
+          "start": 39,
+          "end": 39
+        },
+        {
+          "episode": 143,
+          "episode_type": "canon",
+          "sentence": "40-43 (motif condensation: the four inners' Super forms)",
+          "start": 40,
+          "end": 43
+        }
+      ],
+      "after": [
+        {
+          "episode": 166,
+          "episode_type": "canon",
+          "sentence": "48-49 (Act 49's OUTCOME — the Nehelenia defeat; the Eternal attainment of 48-49 lands at ep 168)",
+          "start": 48,
+          "end": 49
+        },
+        {
+          "episode": 167,
+          "episode_type": "mixed",
+          "sentence": "38 (tail: high-school entry, Chibiusa's aborted departure, the Outers taking in Hotaru), 44 (opening: the Outers' household, Hotaru's growth, Uranus/Neptune/Pluto powered up)",
+          "start": 38,
+          "end": 44
+        }
+      ],
+      "partners": [
+        {
+          "episode": 143,
+          "episode_type": "canon",
+          "sentence": "40-43 (motif condensation: the four inners' Super forms)",
+          "start": 40,
+          "end": 43,
+          "common": [
+            43
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 166,
+      "episode_title": "Dreams Forever: Light Throughout the Sky",
+      "episode_type": "canon",
+      "sentence": "48-49 (Act 49's OUTCOME — the Nehelenia defeat; the Eternal attainment of 48-49 lands at ep 168)",
+      "wait": "worded_entry",
+      "why": "48-49 (Act 49's OUTCOME — the Nehelenia defeat; the Eternal attainment of 48-49 lands at ep 168)",
+      "writer": "manual",
+      "start": 48,
+      "end": 49,
+      "notes": [],
+      "before": [
+        {
+          "episode": 143,
+          "episode_type": "canon",
+          "sentence": "40-43 (motif condensation: the four inners' Super forms)",
+          "start": 40,
+          "end": 43
+        },
+        {
+          "episode": 158,
+          "episode_type": "canon",
+          "sentence": "43 (Helios's origins), 46 (Elysion exposition) - loose",
+          "start": 43,
+          "end": 46
+        }
+      ],
+      "after": [
+        {
+          "episode": 167,
+          "episode_type": "mixed",
+          "sentence": "38 (tail: high-school entry, Chibiusa's aborted departure, the Outers taking in Hotaru), 44 (opening: the Outers' household, Hotaru's growth, Uranus/Neptune/Pluto powered up)",
+          "start": 38,
+          "end": 44
+        },
+        {
+          "episode": 168,
+          "episode_type": "mixed",
+          "sentence": "44 (core: Saturn re-awakens Hotaru, Super Sailor Saturn, the ten guardians unite), 48-49 (the Eternal beat: the nine pour their power into Sailor Moon — Eternal Sailor Moon, the Eternal Tiare, Starlight Honeymoon Therapy Kiss)",
+          "start": 44,
+          "end": 49
+        }
+      ],
+      "partners": [
+        {
+          "episode": 168,
+          "episode_type": "mixed",
+          "sentence": "44 (core: Saturn re-awakens Hotaru, Super Sailor Saturn, the ten guardians unite), 48-49 (the Eternal beat: the nine pour their power into Sailor Moon — Eternal Sailor Moon, the Eternal Tiare, Starlight Honeymoon Therapy Kiss)",
+          "start": 44,
+          "end": 49,
+          "common": [
+            48,
+            49
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 167,
+      "episode_title": "Resurrection of the Queen of Darkness: When Scattered Flowers Create Nightmares",
+      "episode_type": "mixed",
+      "sentence": "38 (tail: high-school entry, Chibiusa's aborted departure, the Outers taking in Hotaru), 44 (opening: the Outers' household, Hotaru's growth, Uranus/Neptune/Pluto powered up)",
+      "wait": "worded_entry",
+      "why": "38 (tail: high-school entry, Chibiusa's aborted departure, the Outers taking in Hotaru)",
+      "writer": "manual",
+      "start": 38,
+      "end": 44,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": null,
+          "note": "A-7 studio-ending class — RULED FILLER, batch 18 wave 2 (2026-08-26, verified R24): no author / studio / community basis on any A-7 ending; filler + divergence + asterisk (T27/T28). The Nehelenia-revival arc: an anime-original continuation of SuperS's villain."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "38, 44",
+          "note": "ANCHORED 2026-08-27 (Sean, pages not numbers; A8/A44 amended 2026-09-04): first-time Dream-arc pages deferred behind ep 166's Act 49 — 167 → 44 [38]; the position is truthfully behind, the reorder is this note. Deferred manga content, first-time on screen. The tail of Act 38 (high-school entry; Chibiusa packing for the 30th century, her departure aborted by the new threat; the Outers taking in infant Hotaru) and the opening of Act 44 (the Outers' household, Hotaru's abnormal growth and her vision of the Moon devoured by darkness, her power-up of Uranus/Neptune/Pluto) land here because SuperS dropped the Outer Guardians wholesale. sailormoon.fandom's episode page states 'This episode is based on part of Act 38'; the Super-form and Sailor-Crystal bullets in the same section are Act 44 material."
+        }
+      ],
+      "before": [
+        {
+          "episode": 158,
+          "episode_type": "canon",
+          "sentence": "43 (Helios's origins), 46 (Elysion exposition) - loose",
+          "start": 43,
+          "end": 46
+        },
+        {
+          "episode": 166,
+          "episode_type": "canon",
+          "sentence": "48-49 (Act 49's OUTCOME — the Nehelenia defeat; the Eternal attainment of 48-49 lands at ep 168)",
+          "start": 48,
+          "end": 49
+        }
+      ],
+      "after": [
+        {
+          "episode": 168,
+          "episode_type": "mixed",
+          "sentence": "44 (core: Saturn re-awakens Hotaru, Super Sailor Saturn, the ten guardians unite), 48-49 (the Eternal beat: the nine pour their power into Sailor Moon — Eternal Sailor Moon, the Eternal Tiare, Starlight Honeymoon Therapy Kiss)",
+          "start": 44,
+          "end": 49
+        },
+        {
+          "episode": 173,
+          "episode_type": "canon",
+          "sentence": "50 (Mamoru's airport departure; Starlights debut)-51 elements",
+          "start": 50,
+          "end": 50
+        }
+      ],
+      "partners": [
+        {
+          "episode": 168,
+          "episode_type": "mixed",
+          "sentence": "44 (core: Saturn re-awakens Hotaru, Super Sailor Saturn, the ten guardians unite), 48-49 (the Eternal beat: the nine pour their power into Sailor Moon — Eternal Sailor Moon, the Eternal Tiare, Starlight Honeymoon Therapy Kiss)",
+          "start": 44,
+          "end": 49,
+          "common": [
+            44
+          ]
+        },
+        {
+          "episode": 126,
+          "episode_type": "canon",
+          "sentence": "38 (epilogue: infant Hotaru, outers' departure)",
+          "start": 38,
+          "end": 38,
+          "common": [
+            38
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 168,
+      "episode_title": "Saturn Awakens! The 10 Guardians Gather",
+      "episode_type": "mixed",
+      "sentence": "44 (core: Saturn re-awakens Hotaru, Super Sailor Saturn, the ten guardians unite), 48-49 (the Eternal beat: the nine pour their power into Sailor Moon — Eternal Sailor Moon, the Eternal Tiare, Starlight Honeymoon Therapy Kiss)",
+      "wait": "worded_entry",
+      "why": "44 (core: Saturn re-awakens Hotaru, Super Sailor Saturn, the ten guardians unite)",
+      "writer": "manual",
+      "start": 44,
+      "end": 49,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": null,
+          "note": "A-7 studio-ending class — RULED FILLER, batch 18 wave 2 (2026-08-26, verified R24): no author / studio / community basis on any A-7 ending; filler + divergence + asterisk (T27/T28). The Nehelenia-revival arc: an anime-original continuation of SuperS's villain."
+        },
+        {
+          "kind": "rearranged",
+          "chapters": "44, 48-49",
+          "note": "ANCHORED 2026-08-27 (see 167): 168 → 49 [44], the block exits back to Act 49's outcome. Act 44's core (Sailor Saturn's spirit re-awakens Hotaru, returns her past-life memories and ages her; Super Sailor Saturn's debut; the ten guardians uniting) plus the Act 48-49 Eternal beat (the nine pour their power into Sailor Moon; Eternal Moon Article, Eternal Tiare, Eternal Sailor Moon and Starlight Honeymoon Therapy Kiss all debut). sailormoon.fandom: 'Half of this episode is based on Act 44 of the manga'. ja.wikipedia dates each Eternal item/form to 原作第4部 (Dream) and to the anime's 『スターズ』, confirming the relocation across the SuperS/Stars seam."
+        }
+      ],
+      "before": [
+        {
+          "episode": 166,
+          "episode_type": "canon",
+          "sentence": "48-49 (Act 49's OUTCOME — the Nehelenia defeat; the Eternal attainment of 48-49 lands at ep 168)",
+          "start": 48,
+          "end": 49
+        },
+        {
+          "episode": 167,
+          "episode_type": "mixed",
+          "sentence": "38 (tail: high-school entry, Chibiusa's aborted departure, the Outers taking in Hotaru), 44 (opening: the Outers' household, Hotaru's growth, Uranus/Neptune/Pluto powered up)",
+          "start": 38,
+          "end": 44
+        }
+      ],
+      "after": [
+        {
+          "episode": 173,
+          "episode_type": "canon",
+          "sentence": "50 (Mamoru's airport departure; Starlights debut)-51 elements",
+          "start": 50,
+          "end": 50
+        },
+        {
+          "episode": 180,
+          "episode_type": "canon",
+          "sentence": "51-53 elements (loose: outers' hard line against the Starlights)",
+          "start": 51,
+          "end": 52
+        }
+      ],
+      "partners": [
+        {
+          "episode": 167,
+          "episode_type": "mixed",
+          "sentence": "38 (tail: high-school entry, Chibiusa's aborted departure, the Outers taking in Hotaru), 44 (opening: the Outers' household, Hotaru's growth, Uranus/Neptune/Pluto powered up)",
+          "start": 38,
+          "end": 44,
+          "common": [
+            44
+          ]
+        },
+        {
+          "episode": 166,
+          "episode_type": "canon",
+          "sentence": "48-49 (Act 49's OUTCOME — the Nehelenia defeat; the Eternal attainment of 48-49 lands at ep 168)",
+          "start": 48,
+          "end": 49,
+          "common": [
+            48,
+            49
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 173,
+      "episode_title": "Meetings and Farewells: The Stars of Destiny Turnover",
+      "episode_type": "canon",
+      "sentence": "50 (Mamoru's airport departure; Starlights debut)-51 elements",
+      "wait": "uncountable_entry",
+      "why": "50 (Mamoru's airport departure; Starlights debut)-51 elements (no chapter span)",
+      "writer": "manual",
+      "start": 50,
+      "end": 50,
+      "notes": [],
+      "before": [
+        {
+          "episode": 167,
+          "episode_type": "mixed",
+          "sentence": "38 (tail: high-school entry, Chibiusa's aborted departure, the Outers taking in Hotaru), 44 (opening: the Outers' household, Hotaru's growth, Uranus/Neptune/Pluto powered up)",
+          "start": 38,
+          "end": 44
+        },
+        {
+          "episode": 168,
+          "episode_type": "mixed",
+          "sentence": "44 (core: Saturn re-awakens Hotaru, Super Sailor Saturn, the ten guardians unite), 48-49 (the Eternal beat: the nine pour their power into Sailor Moon — Eternal Sailor Moon, the Eternal Tiare, Starlight Honeymoon Therapy Kiss)",
+          "start": 44,
+          "end": 49
+        }
+      ],
+      "after": [
+        {
+          "episode": 180,
+          "episode_type": "canon",
+          "sentence": "51-53 elements (loose: outers' hard line against the Starlights)",
+          "start": 51,
+          "end": 52
+        },
+        {
+          "episode": 187,
+          "episode_type": "canon",
+          "sentence": "53 (arc-span checkpoint: Galaxia/Animamates campaign)",
+          "start": 53,
+          "end": 53
+        }
+      ],
+      "partners": [
+        {
+          "episode": 180,
+          "episode_type": "canon",
+          "sentence": "51-53 elements (loose: outers' hard line against the Starlights)",
+          "start": 51,
+          "end": 52,
+          "common": [
+            51
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 180,
+      "episode_title": "The Brightness of the Calling Stars: Haruka and Company into the War",
+      "episode_type": "canon",
+      "sentence": "51-53 elements (loose: outers' hard line against the Starlights)",
+      "wait": "uncountable_entry",
+      "why": "51-53 elements (loose: outers' hard line against the Starlights) (no chapter span)",
+      "writer": "manual",
+      "start": 51,
+      "end": 52,
+      "notes": [],
+      "before": [
+        {
+          "episode": 168,
+          "episode_type": "mixed",
+          "sentence": "44 (core: Saturn re-awakens Hotaru, Super Sailor Saturn, the ten guardians unite), 48-49 (the Eternal beat: the nine pour their power into Sailor Moon — Eternal Sailor Moon, the Eternal Tiare, Starlight Honeymoon Therapy Kiss)",
+          "start": 44,
+          "end": 49
+        },
+        {
+          "episode": 173,
+          "episode_type": "canon",
+          "sentence": "50 (Mamoru's airport departure; Starlights debut)-51 elements",
+          "start": 50,
+          "end": 50
+        }
+      ],
+      "after": [
+        {
+          "episode": 187,
+          "episode_type": "canon",
+          "sentence": "53 (arc-span checkpoint: Galaxia/Animamates campaign)",
+          "start": 53,
+          "end": 53
+        },
+        {
+          "episode": 193,
+          "episode_type": "canon",
+          "sentence": "54 (Princess Kakyuu emerges from the incense burner)",
+          "start": 54,
+          "end": 54
+        }
+      ],
+      "partners": [
+        {
+          "episode": 173,
+          "episode_type": "canon",
+          "sentence": "50 (Mamoru's airport departure; Starlights debut)-51 elements",
+          "start": 50,
+          "end": 50,
+          "common": [
+            51
+          ]
+        },
+        {
+          "episode": 187,
+          "episode_type": "canon",
+          "sentence": "53 (arc-span checkpoint: Galaxia/Animamates campaign)",
+          "start": 53,
+          "end": 53,
+          "common": [
+            53
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 187,
+      "episode_title": "The Power of a Shining Star: Chibi Chibi's Transformation",
+      "episode_type": "canon",
+      "sentence": "53 (arc-span checkpoint: Galaxia/Animamates campaign)",
+      "wait": "worded_entry",
+      "why": "53 (arc-span checkpoint: Galaxia/Animamates campaign)",
+      "writer": "manual",
+      "start": 53,
+      "end": 53,
+      "notes": [],
+      "before": [
+        {
+          "episode": 173,
+          "episode_type": "canon",
+          "sentence": "50 (Mamoru's airport departure; Starlights debut)-51 elements",
+          "start": 50,
+          "end": 50
+        },
+        {
+          "episode": 180,
+          "episode_type": "canon",
+          "sentence": "51-53 elements (loose: outers' hard line against the Starlights)",
+          "start": 51,
+          "end": 52
+        }
+      ],
+      "after": [
+        {
+          "episode": 193,
+          "episode_type": "canon",
+          "sentence": "54 (Princess Kakyuu emerges from the incense burner)",
+          "start": 54,
+          "end": 54
+        },
+        {
+          "episode": 196,
+          "episode_type": "canon",
+          "sentence": "55 (loose: the Guardians fall to Galaxia)",
+          "start": 55,
+          "end": 55
+        }
+      ],
+      "partners": [
+        {
+          "episode": 180,
+          "episode_type": "canon",
+          "sentence": "51-53 elements (loose: outers' hard line against the Starlights)",
+          "start": 51,
+          "end": 52,
+          "common": [
+            53
+          ]
+        }
+      ],
+      "partners_more": 0
+    },
+    {
+      "episode": 193,
+      "episode_title": "The Silver Crystal is Stolen! The Fireball Princess Appears",
+      "episode_type": "canon",
+      "sentence": "54 (Princess Kakyuu emerges from the incense burner)",
+      "wait": "worded_entry",
+      "why": "54 (Princess Kakyuu emerges from the incense burner)",
+      "writer": "manual",
+      "start": 54,
+      "end": 54,
+      "notes": [
+        {
+          "kind": "divergence",
+          "chapters": "55-60",
+          "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): anime replaces the manga's Galaxy Cauldron journey (Sagittarius Zero Star, Lethe/Mnemosyne, Chaos, Sailor Cosmos) with an Earth-bound finale; deaths compressed and reordered; Chibi Chibi's identity changed (manga: Sailor Cosmos guise; anime: Galaxia's star seed / light of hope)"
+        }
+      ],
+      "before": [
+        {
+          "episode": 180,
+          "episode_type": "canon",
+          "sentence": "51-53 elements (loose: outers' hard line against the Starlights)",
+          "start": 51,
+          "end": 52
+        },
+        {
+          "episode": 187,
+          "episode_type": "canon",
+          "sentence": "53 (arc-span checkpoint: Galaxia/Animamates campaign)",
+          "start": 53,
+          "end": 53
+        }
+      ],
+      "after": [
+        {
+          "episode": 196,
+          "episode_type": "canon",
+          "sentence": "55 (loose: the Guardians fall to Galaxia)",
+          "start": 55,
+          "end": 55
+        },
+        {
+          "episode": 199,
+          "episode_type": "canon",
+          "sentence": "58-59 elements (very loose: endgame vs Galaxia/Chaos)",
+          "start": 58,
+          "end": 59
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 196,
+      "episode_title": "When the Galaxy Perishes: The Sailor Guardians' Final Battle",
+      "episode_type": "canon",
+      "sentence": "55 (loose: the Guardians fall to Galaxia)",
+      "wait": "worded_entry",
+      "why": "55 (loose: the Guardians fall to Galaxia)",
+      "writer": "manual",
+      "start": 55,
+      "end": 55,
+      "notes": [],
+      "before": [
+        {
+          "episode": 187,
+          "episode_type": "canon",
+          "sentence": "53 (arc-span checkpoint: Galaxia/Animamates campaign)",
+          "start": 53,
+          "end": 53
+        },
+        {
+          "episode": 193,
+          "episode_type": "canon",
+          "sentence": "54 (Princess Kakyuu emerges from the incense burner)",
+          "start": 54,
+          "end": 54
+        }
+      ],
+      "after": [
+        {
+          "episode": 199,
+          "episode_type": "canon",
+          "sentence": "58-59 elements (very loose: endgame vs Galaxia/Chaos)",
+          "start": 58,
+          "end": 59
+        }
+      ],
+      "partners": [],
+      "partners_more": 0
+    },
+    {
+      "episode": 199,
+      "episode_title": "The Light of Hope! Final Battle for the Galaxy",
+      "episode_type": "canon",
+      "sentence": "58-59 elements (very loose: endgame vs Galaxia/Chaos)",
+      "wait": "uncountable_entry",
+      "why": "58-59 elements (very loose: endgame vs Galaxia/Chaos) (no chapter span)",
+      "writer": "manual",
+      "start": 58,
+      "end": 59,
+      "notes": [],
+      "before": [
+        {
+          "episode": 193,
+          "episode_type": "canon",
+          "sentence": "54 (Princess Kakyuu emerges from the incense burner)",
+          "start": 54,
+          "end": 54
+        },
+        {
+          "episode": 196,
+          "episode_type": "canon",
+          "sentence": "55 (loose: the Guardians fall to Galaxia)",
+          "start": 55,
+          "end": 55
+        }
+      ],
+      "after": [],
+      "partners": [],
+      "partners_more": 0
+    }
+  ]
+}

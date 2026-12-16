@@ -1,0 +1,1218 @@
+{
+ "series_id": "fist-of-the-north-star",
+ "lists": [
+  {
+   "episode": 114,
+   "sentence": "145-149, all partial and all restaged: the Harn brothers freed from their concrete block (145, freed by Bat and the Hokuto Army instead of Ein and Kenshiro, at a captured county capital instead of the A-class rebel prison), Kenshiro at Mamiya's village and the elder's death (146, told in the manga as a flashback of Falco's kill, restaged here as Solia killing him in the present), and the whole Kenshiro vs Solia duel to Solia's death (147-149). Falco's own thread through 146-149 is held back for eps 115-116",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 145,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "all partial and all restaged",
+     "read_from": "145-149"
+    },
+    {
+     "chapter": 146,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "all partial and all restaged",
+     "read_from": "145-149"
+    },
+    {
+     "chapter": 147,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "all partial and all restaged",
+     "read_from": "145-149"
+    },
+    {
+     "chapter": 148,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "all partial and all restaged",
+     "read_from": "145-149"
+    },
+    {
+     "chapter": 149,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "all partial and all restaged",
+     "read_from": "145-149"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Falco's thread through 146-149 is held back for eps 115-116 (sentence's own words)."
+  },
+  {
+   "episode": 115,
+   "sentence": "145 (Falco's debut -- the fleeing governor executed with Gento Ko Ken; the manga's 市都/city is demoted to a 郡都/county), 146 (closing pages: Falco's unit reaches the captured city -- restaged as a canyon ambush) - 147 (Falco's ultimatum to the beaten Hokuto Army: Bat spared, Lin identified, the fist raised over her). Ch 146's main body -- the Mamiya's-village assassination -- is animated in ep 114 with Solia put in Falco's place; ch 151's Shoki/Yuria village flashback is lifted forward into this episode (see the graft annotation)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 145,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "145 (Falco's debut -- the fleeing governor executed with Gento Ko Ken; the manga's 市都/city is demoted to a 郡都/county)"
+    },
+    {
+     "chapter": 146,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "closing pages",
+     "read_from": "146 (closing pages: Falco's unit reaches the captured city -- restaged as a canyon ambush)"
+    },
+    {
+     "chapter": 147,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "147 (Falco's ultimatum to the beaten Hokuto Army: Bat spared, Lin identified, the fist raised over her)"
+    },
+    {
+     "chapter": 151,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "lifted forward",
+     "read_from": "ch 151's Shoki/Yuria village flashback is lifted forward into this episode"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "147 is split with ep 116: its first words are '147 (cont.: the Harn brothers blast out of their concrete...'. 151 lies outside START 145 - END 147 and the words say lifted forward. Ep 114 also shows 145-147 in full and ep 118 has 151."
+  },
+  {
+   "episode": 116,
+   "sentence": "147 (cont.: the Harn brothers blast out of their concrete, raise the Nanto banner and declare themselves the Nanto Soyoken successors -- the chapter's title event) - 148 (Buzz Harn's death) - 149 (the mortar explosion and Falco's men making a wall of their bodies; 'Lord Falco has already cried for them, until his tears dried up' = 涙枯れし猛将)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 147,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "cont.",
+     "read_from": "147 (cont.: the Harn brothers blast out of their concrete, raise the Nanto banner and declare themselves the Nanto Soyoken successors -- the chapter's title event)"
+    },
+    {
+     "chapter": 148,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "148 (Buzz Harn's death)"
+    },
+    {
+     "chapter": 149,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "149 (the mortar explosion and Falco's men making a wall of their bodies; 'Lord Falco has already cried for them, until his tears dried up' = 涙枯れし猛将)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 114 also covers 145-149 as all partial; this list is written as its own words say."
+  },
+  {
+   "episode": 117,
+   "sentence": "143 (Bat recruits Ein and the two take Beron's county -- 反逆の蒼き狼たち, 'The Revolt of the Young Wolves') - 144 (Beron's revenge: Ren kidnaps Asuka, Kenshiro kills Ren, Ein kills Beron; Asuka is revealed to be a small child). Ein's past and Joseph are anime-original (the manga only mentions the past, and Goru is the guardian)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 143,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "143 (Bat recruits Ein and the two take Beron's county -- 反逆の蒼き狼たち, 'The Revolt of the Young Wolves')"
+    },
+    {
+     "chapter": 144,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "144 (Beron's revenge: Ren kidnaps Asuka, Kenshiro kills Ren, Ein kills Beron; Asuka is revealed to be a small child)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 118,
+   "sentence": "150 (Falco lifts the collapsed slave; Rihaku tells the Raoh story -- Falco severing his own right leg to spare the Gento village; Falco summoned before Jakoh, where Sheeno and Jask make their manga debut (Boltz and Taiga in the anime); Shoki's revolt and Falco's mercy-kill; Shoki floated out down the canal and speared) - 151 (Kenshiro's group find the dying Shoki, he dies, Kenshiro hurls the spear back -- in the manga it goes through Sheeno's throat and kills him)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 150,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "150 (Falco lifts the collapsed slave; Rihaku tells the Raoh story -- Falco severing his own right leg to spare the Gento village; Falco summoned before Jakoh, where Sheeno and Jask make their manga debut (Boltz and Taiga in the anime); Shoki's revolt and Falco's mercy-kill; Shoki floated out down the canal and speared)"
+    },
+    {
+     "chapter": 151,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "151 (Kenshiro's group find the dying Shoki, he dies, Kenshiro hurls the spear back -- in the manga it goes through Sheeno's throat and kills him)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 115 lifts a flashback of ch 151 forward into itself (a part elsewhere); this list is as written."
+  },
+  {
+   "episode": 119,
+   "sentence": "152 (Jakoh's Raoh nightmare; the first gate; Myu's manga debut) - 153 (the electrified second gate, the blackout and Jakoh stabbing his own general's leg, the nunchaku at the last gate, Falco's flashback of Raoh telling him to kill Jakoh and of his mother's prayer, Saiya's debut with the detonator, Falco taking the ancestor's cape) + the opening exchange of ch 154 (Rihaku on the two stars, Falco's blast destroying the nunchaku, the heavens splitting) -- that tail is ep 120's under A47",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 152,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "152 (Jakoh's Raoh nightmare; the first gate; Myu's manga debut)"
+    },
+    {
+     "chapter": 153,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "153 (the electrified second gate, the blackout and Jakoh stabbing his own general's leg, the nunchaku at the last gate, Falco's flashback of Raoh telling him to kill Jakoh and of his mother's prayer, Saiya's debut with the detonator, Falco taking the ancestor's cape)"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 154,
+     "why": "the opening exchange of ch 154 is a tail that is ep 120's under A47"
+    },
+    {
+     "chapter": 47,
+     "why": "A47 is a rule id, not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "Ep 120 starts on 154 (cont.)."
+  },
+  {
+   "episode": 120,
+   "sentence": "154 (cont.: the Kenshiro/Falco duel -- Gento Hakuka Dan, Shou no Rin, Tenshou Bu, and Kenshiro sealing his own right leg at the Jouketsukai point) - 155 (Bat, Lin and Ein inside the capital; Myu and Saiya exposed and beaten; Jakoh's tear gas and the trapdoor) - 156 (Lui revealed at the bottom of the pit, Falco's flashback of being ordered to kill one of the twin heiresses, and the sisters reunited)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 154,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "cont.",
+     "read_from": "154 (cont.: the Kenshiro/Falco duel -- Gento Hakuka Dan, Shou no Rin, Tenshou Bu, and Kenshiro sealing his own right leg at the Jouketsukai point)"
+    },
+    {
+     "chapter": 155,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "155 (Bat, Lin and Ein inside the capital; Myu and Saiya exposed and beaten; Jakoh's tear gas and the trapdoor)"
+    },
+    {
+     "chapter": 156,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "156 (Lui revealed at the bottom of the pit, Falco's flashback of being ordered to kill one of the twin heiresses, and the sisters reunited)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 123,
+   "sentence": "161-163 (ch 163 pp 1-12 of 19: the landing, the two masked Asura, finding Falco, the Nameless Asura's appearance; the duel from p 13 is ep 124's)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 161,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "161-163"
+    },
+    {
+     "chapter": 162,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "161-163"
+    },
+    {
+     "chapter": 163,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 12,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "the duel from p 13 is ep 124's",
+     "read_from": "ch 163 pp 1-12 of 19"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 19,
+     "why": "a page count (of 19 pages), not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 124,
+   "sentence": "163 (cont., pp 13-19 — the Ken/Asura clash, compressed) - 165",
+   "outcome": "needs_research",
+   "rows": [],
+   "left_out": [],
+   "question": "Does the span 163 - 165 include chapter 164 (the sentence writes only 163 and 165)?",
+   "remark": "The check refuses a row for 164: the sentence does not name it. 163 is pp 13-19, compressed."
+  },
+  {
+   "episode": 126,
+   "sentence": "169-171 + ch 172 pp 3-6 (the Shachi/Lin exchange at the shore, played mid-episode — A47 leaves it out of the END)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 169,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "169-171"
+    },
+    {
+     "chapter": 170,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "169-171"
+    },
+    {
+     "chapter": 171,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "169-171"
+    },
+    {
+     "chapter": 172,
+     "extent": "partially_adapted",
+     "pages_from": 3,
+     "pages_to": 6,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "the Shachi/Lin exchange at the shore, played mid-episode",
+     "read_from": "ch 172 pp 3-6"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 47,
+     "why": "A47 is a rule id, not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "172 is just after END 171 (A47 leaves it out); ep 127 starts 172 whole-ish."
+  },
+  {
+   "episode": 127,
+   "sentence": "172-173 (the fight's opening exchange closes the row; the Shachi/Leia boat flashback is played early — see the rearranged annotation)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 172,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "172-173"
+    },
+    {
+     "chapter": 173,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "172-173"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 126 takes ch 172 pp 3-6 (4 pages, a scrap), so 172 stays whole. The Shachi/Leia boat flashback played early names no chapter."
+  },
+  {
+   "episode": 128,
+   "sentence": "174-176 (176 up to the Tensho Honretsu and the rag pulling the red-water lever; ch 176's closing pages open ep 129)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 174,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "174-176"
+    },
+    {
+     "chapter": 175,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "174-176"
+    },
+    {
+     "chapter": 176,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "up to the Tensho Honretsu and the rag pulling the red-water lever",
+     "read_from": "176 up to the Tensho Honretsu and the rag pulling the red-water lever"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Split with ep 129 (176 cont.), as the sentence says."
+  },
+  {
+   "episode": 129,
+   "sentence": "176 (cont.: Leia and Tao reach Jukei at the holy marsh) - 177",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 176,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "cont.",
+     "read_from": "176 (cont.: Leia and Tao reach Jukei at the holy marsh)"
+    },
+    {
+     "chapter": 177,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "- 177"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 130,
+   "sentence": "178 (Kosem's Raoh-pendant flashback, the Boro night raid on the training camp, Chain's reunion, Buron's massacre and Kenshiro killing him; ch 178's closing beat — Kosem's death at Buron's hands — is withheld and restaged in ep 131)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 178,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "closing beat withheld",
+     "read_from": "178 (Kosem's Raoh-pendant flashback"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "The closing beat of 178 (Kosem's death) is withheld and restaged in ep 131 per the words; ep 131's sentence names only ch 179, so that restaging is not read here."
+  },
+  {
+   "episode": 131,
+   "sentence": "179 (two segments only: Kenshiro killing Xie — restaged from the manga's Valley of No Return to the anime's prison camp — and Han's body reaching Hyoh's castle, Hyoh's manga debut and his vow of vengeance. Everything else in the row is anime-original.)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 179,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "two segments only",
+     "read_from": "179 (two segments only"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 133 has the pages of 179 that ep 131 left behind."
+  },
+  {
+   "episode": 133,
+   "sentence": "179 (Jūkei's revelation to Leia and Tao that Hyoh is Kenshiro's brother + the 20-odd-years-ago flashback — the pages ep 131 left behind when it took only ch 179's Xie fight and Han's-corpse-reaching-Hyoh scenes); 180 closing pages only (Kaioh's debut before the two patrol Asuras — a closing teaser; A47 holds the END back because ep 134 starts on ch 180); + a forward-grafted cold open from ch 181-182 (the two boys who mistake Kenshiro for Hyoh)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 179,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "the pages ep 131 left behind",
+     "read_from": "179 (Jūkei's revelation to Leia and Tao that Hyoh is Kenshiro's brother + the 20-odd-years-ago flashback — the pages ep 131 left behind when it took only ch 179's Xie fight and Han's-corpse-reaching-Hyoh scenes)"
+    },
+    {
+     "chapter": 180,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "closing teaser",
+     "read_from": "180 closing pages only"
+    },
+    {
+     "chapter": 181,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "forward-grafted cold open",
+     "read_from": "a forward-grafted cold open from ch 181-182"
+    },
+    {
+     "chapter": 182,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "forward-grafted cold open",
+     "read_from": "a forward-grafted cold open from ch 181-182"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 20,
+     "why": "20-odd years ago, a span of years, not a chapter"
+    },
+    {
+     "chapter": 47,
+     "why": "A47 is a rule id, not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "180 and 181-182 lie outside START 179 - END 179. Scrap words ('closing pages only', 'cold open') settle the extent before the position. Which of 181 or 182 the cold open comes from (or both) is not stated; read as the span."
+  },
+  {
+   "episode": 134,
+   "sentence": "180 (from its opening — Jūkei leaving Leia and Tao to go to Hyoh's palace, then Shachi and Lin at the razed village; its closing Kaioh-debut pages were played at the end of ep 133) - 181 (Kaioh riding off with Lin on Hayabusamaru, his declaration in the castle, Jūkei reaching Hyoh)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 180,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "from its opening; closing Kaioh-debut pages were in ep 133",
+     "read_from": "180 (from its opening — Jūkei leaving Leia and Tao to go to Hyoh's palace, then Shachi and Lin at the razed village; its closing Kaioh-debut pages were played at the end of ep 133)"
+    },
+    {
+     "chapter": 181,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "181 (Kaioh riding off with Lin on Hayabusamaru, his declaration in the castle, Jūkei reaching Hyoh)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 133 has a cold open from 181-182, a scrap elsewhere: 181 stays whole."
+  },
+  {
+   "episode": 135,
+   "sentence": "182 (Jūkei's pressure-point on Hyoh, his Hokuto Ryūken past and the Ryūken duel — ch 182 carries Ryūken {{Flash}}) - 183 (the guards at Kaioh's castle, Kenshiro reaching Kaioh and Lin, Hyoh's first memory of Raoh handing him the baby, Kaioh's blast — ch 183 carries Raoh {{Flash}} and Toki {{Flash}})",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 182,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "182 (Jūkei's pressure-point on Hyoh, his Hokuto Ryūken past and the Ryūken duel — ch 182 carries Ryūken {{Flash}})"
+    },
+    {
+     "chapter": 183,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "183 (the guards at Kaioh's castle, Kenshiro reaching Kaioh and Lin, Hyoh's first memory of Raoh handing him the baby, Kaioh's blast — ch 183 carries Raoh {{Flash}} and Toki {{Flash}})"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 133 has a cold open from 181-182, a scrap elsewhere."
+  },
+  {
+   "episode": 136,
+   "sentence": "184 (Kenshiro's Musou Tensei stopped by Kaioh, 'the North Star seal has not been lifted') - 185 (Jūkei's last strike restores a fragment of Hyoh's memory, Hyoh turns demon and kills Jūkei, Leia and Tao find him dying, Kenshiro crucified on the Big-Dipper stand)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 184,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "184 (Kenshiro's Musou Tensei stopped by Kaioh, 'the North Star seal has not been lifted')"
+    },
+    {
+     "chapter": 185,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "185 (Jūkei's last strike restores a fragment of Hyoh's memory, Hyoh turns demon and kills Jūkei, Leia and Tao find him dying, Kenshiro crucified on the Big-Dipper stand)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 137,
+   "sentence": "186 in full (Kaioh's execution of the crucified Kenshiro, Shachi's suicidal charge, Akashachi and his pirates arriving with the acid, Kaioh's arrow, Akashachi's death in his son's arms)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 186,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "186 in full"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 138,
+   "sentence": "187 in full (Kaioh returns, the pirates buy Shachi time, the flight down the channel, Kaioh cornering Shachi and Kenshiro, the fighting-god phantom rising behind the unconscious Kenshiro and Kaioh's aura turning back on him)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 187,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "187 in full"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 139,
+   "sentence": "188 (Hyoh stops Shachi in the village, the coffin is opened, Shachi tears out his left eye and offers it, Hyoh rides on and his scar flashes; the jeweller scene — ch 188's closing pages — is played FIRST, see the rearranged annotation)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 188,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "188 (Hyoh stops Shachi in the village, the coffin is opened, Shachi tears out his left eye and offers it, Hyoh rides on and his scar flashes"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "The jeweller scene (ch 188's closing pages) is played first, per the words; it is inside the entry, so 188 stays whole."
+  },
+  {
+   "episode": 140,
+   "sentence": "189 (the shelter by the falls; Kaioh enters Sayaka's room and kills her) + 190 (opening only: Kenshiro wakes, reverses the waterfall, and Shachi names Kaioh's death as his one wish) — the ch-190 opening is played BEFORE the ch-189 murder",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 189,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "189 (the shelter by the falls; Kaioh enters Sayaka's room and kills her)"
+    },
+    {
+     "chapter": 190,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "opening only",
+     "read_from": "190 (opening only: Kenshiro wakes, reverses the waterfall, and Shachi names Kaioh's death as his one wish)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 141 has 189 closing pages (a scrap elsewhere), so 189 stays whole. The ch-190 opening is played before the ch-189 murder, the list order is as written."
+  },
+  {
+   "episode": 141,
+   "sentence": "189 (closing pages, deferred from ep 140: Hyoh reaches the castle, is shown Sayaka's body and told Kenshiro killed her, and his matouki rises) - 190 (the cremation; Gyoko's hunt for Kenshiro and his death)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 189,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "closing pages, deferred from ep 140",
+     "read_from": "189 (closing pages, deferred from ep 140: Hyoh reaches the castle, is shown Sayaka's body and told Kenshiro killed her, and his matouki rises)"
+    },
+    {
+     "chapter": 190,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "190 (the cremation; Gyoko's hunt for Kenshiro and his death)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 140 has the opening of 190 (a scrap elsewhere), so 190 stays whole."
+  },
+  {
+   "episode": 142,
+   "sentence": "191 (Nagato and his four retainers renounce Hyoh; Hyoh kills all five; Hyoh's army burns Nagato's village; Shachi tells Kenshiro that Hyoh is his real brother)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 191,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "191 (Nagato and his four retainers renounce Hyoh; Hyoh kills all five; Hyoh's army burns Nagato's village; Shachi tells Kenshiro that Hyoh is his real brother)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 143,
+   "sentence": "192 (the drained river and the Raiseiden, the graves of the Hokuto Ryuken; Kuroyasha's manga debut) - 193 (Kuroyasha attacks Hyoh and loses an arm; Kenshiro intervenes and breaks the Ankyu Tenha)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 192,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "192 (the drained river and the Raiseiden, the graves of the Hokuto Ryuken; Kuroyasha's manga debut)"
+    },
+    {
+     "chapter": 193,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "193 (Kuroyasha attacks Hyoh and loses an arm; Kenshiro intervenes and breaks the Ankyu Tenha)"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 144,
+   "sentence": "194 (the duel continues, Hyoh cuts out the struck pressure point; Kaioh unmasks before Lin and names himself Raoh's elder brother) - 195 (Kaioh calls Raoh a fool, admits HE sealed Hyoh's memory; Hyoh's scar burns and the Hokuto Soke aura rises) + ch 196's opening bedroom pages (Lin thrown onto Kaioh's bed, 'the last one alive will be evil') which ep 145 continues — A47 holds the END at 195",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 194,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "194 (the duel continues, Hyoh cuts out the struck pressure point; Kaioh unmasks before Lin and names himself Raoh's elder brother)"
+    },
+    {
+     "chapter": 195,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "195 (Kaioh calls Raoh a fool, admits HE sealed Hyoh's memory; Hyoh's scar burns and the Hokuto Soke aura rises)"
+    },
+    {
+     "chapter": 196,
+     "extent": "few_pages",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "opening bedroom pages",
+     "read_from": "ch 196's opening bedroom pages"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 47,
+     "why": "A47 is a rule id, not a chapter"
+    }
+   ],
+   "question": null,
+   "remark": "196 lies outside START 194 - END 195 (A47 holds the END at 195); its words are a scrap (opening pages) which ep 145 continues. Ep 145 has 195-196 bare."
+  },
+  {
+   "episode": 145,
+   "sentence": "195-196",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 195,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "195-196"
+    },
+    {
+     "chapter": 196,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "195-196"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 144 has the opening bedroom pages of 196 (a scrap elsewhere), so 196 stays whole."
+  },
+  {
+   "episode": 146,
+   "sentence": "197-198 (198 to the statue's tears and Shachi rising)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 197,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "197-198"
+    },
+    {
+     "chapter": 198,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "to the statue's tears and Shachi rising",
+     "read_from": "198 to the statue's tears and Shachi rising"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": null
+  },
+  {
+   "episode": 148,
+   "sentence": "201 (the Mashou swamp, the grave marker, the Shikanhaku strike and Lin sent off on Kaioh's horse) + 202's Kaioh-mother flashback, played out of order — see the rearranged annotation",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 201,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "201 (the Mashou swamp, the grave marker, the Shikanhaku strike and Lin sent off on Kaioh's horse)"
+    },
+    {
+     "chapter": 202,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "Kaioh-mother flashback, played out of order",
+     "read_from": "202's Kaioh-mother flashback"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Stored note says rearranged; the flashback is read as a part of 202 inside START 201 - END 202."
+  },
+  {
+   "episode": 149,
+   "sentence": "203-205 (205 = Zebra's death, pulled forward past the descent into the cavern; ch 203's Raoh-in-Asura flashback is dropped)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 203,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "the Raoh-in-Asura flashback is dropped",
+     "read_from": "ch 203's Raoh-in-Asura flashback is dropped"
+    },
+    {
+     "chapter": 204,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "203-205"
+    },
+    {
+     "chapter": 205,
+     "extent": "moved_scene",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "Zebra's death, pulled forward",
+     "read_from": "205 = Zebra's death, pulled forward past the descent into the cavern"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "203 is read as the chapter minus its dropped flashback."
+  },
+  {
+   "episode": 150,
+   "sentence": "205 (cont.: the fall into the depths, the Ryuma-Ouen gas and the Hokuto Gyakushiso — pages the manga plays BEFORE Zebra's death, which ep 149 pulled forward) - 207",
+   "outcome": "needs_research",
+   "rows": [],
+   "left_out": [],
+   "question": "Does the span 205 - 207 include chapter 206 (the sentence writes only 205 and 207)?",
+   "remark": "The check refuses a row for 206: the sentence does not name it. 205 is cont. (split with ep 149 which pulled Zebra death forward)."
+  },
+  {
+   "episode": 151,
+   "sentence": "208-209 (209 to Kuroyasha's death and Bat's unmasking; ep 152 finishes the chapter)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 208,
+     "extent": "whole",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "208-209"
+    },
+    {
+     "chapter": 209,
+     "extent": "partially_adapted",
+     "pages_from": null,
+     "pages_to": null,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "to Kuroyasha's death and Bat's unmasking",
+     "read_from": "209 to Kuroyasha's death and Bat's unmasking"
+    }
+   ],
+   "left_out": [],
+   "question": null,
+   "remark": "Ep 152 finishes the chapter, per the sentence."
+  }
+ ]
+}

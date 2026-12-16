@@ -1,0 +1,68 @@
+{
+ "series_id": "made-in-abyss",
+ "lists": [
+  {
+   "episode": 13,
+   "sentence": "23-26 (ch 23 pp 1-18, ch 24 pp 1-16 with pp 15-16 relocated to after the credits, ch 25 pp 1-20, ch 26 pp 1-11 of 16)",
+   "outcome": "rows",
+   "rows": [
+    {
+     "chapter": 23,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 18,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "ch 23 pp 1-18"
+    },
+    {
+     "chapter": 24,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 16,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "pp 15-16 relocated to after the credits",
+     "read_from": "ch 24 pp 1-16 with pp 15-16 relocated to after the credits"
+    },
+    {
+     "chapter": 25,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 20,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": null,
+     "read_from": "ch 25 pp 1-20"
+    },
+    {
+     "chapter": 26,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 11,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "of 16",
+     "read_from": "ch 26 pp 1-11 of 16"
+    }
+   ],
+   "left_out": [
+    {
+     "chapter": 16,
+     "why": "a page count (pp 1-11 of 16 pages)"
+    }
+   ],
+   "question": null,
+   "remark": "Ch 24 pp 15-16 are moved within the episode (after the credits) but stay inside 23-26; kept as one row of pp 1-16 as the sentence writes it."
+  }
+ ]
+}
