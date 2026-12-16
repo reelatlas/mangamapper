@@ -506,3 +506,75 @@ scripts). The scratchpad's per-batch folders are not kept.
 **Cost of the sitting's step 3, in agent tokens:** the builds 1.4 M (N, W, X, Y with their fix rounds), nine blind
 reads 0.9 M, the trial 1.45 M, the wave 2.8 M, the checkers 0.37 M.
 
+
+## The third sitting (2026-12-16, from 04:1x UTC)
+
+My words at its start: "I agree with all of your calls and recommendations ... If there's a potential conflict, let's
+try to evaluate and see if there's a better way to approach it. Otherwise, just keep going forward and trying to
+create this consistent shape." Read back to me as a yes to calls 16 to 23 of the eighth pass, each as recommended.
+
+### The top-up, applied (call 20)
+
+| Step | When (UTC) | Read back |
+|---|---|---|
+| The dry run made again | 04:2x | the same 85 lists, 195 rows, plan `bb63d1f193d8`; thirteen checks ok |
+| `--top-up --apply --expect-rows 195 --expect-lists 85 --expect-plan bb63d1f193d8` | 04:2x | "wrote 85 lists, 195 rows, read back" |
+| A third dry run | after | 6,217 lists held the same, 0 not held yet, 0 held otherwise: `episode_chapters` holds 15,458 rows |
+
+### How a stored note folds into rows: by its words, never by how it was filed (mine to reverse)
+
+Read from the wave's own rows before deciding (`a1.py`, `a2.py` in the session's scratch; the counts are of the 2,056
+lists): 1,127 lists carry notes, and 1,255 bare rows sit inside the chapters some note names. The readers left 1,185
+of those whole and set 70 from the note. A fold by script (the note's kind onto every chapter its `chapters` field
+names) would be wrong often, because the kind and the field are a filing that covers a stretch of episodes:
+
+- Naruto Shippuden 391, `partial` on "656, 657": the words say 656 is picked up mid-chapter and 657 is adapted whole
+- Tokyo Ghoul:re 19, `abridged` on "121-164": the words say whole chapters were cut from the run, not that each is shortened
+- Bleach 120, `partial` on "206-209": the words say "206 stretched with padding", one chapter
+- To Love Ru Darkness 24, `partial` on "42": the words say the season ends mid-arc at 42, no chapter is split
+- Jujutsu Kaisen 30, `graft` on "64, 79-80": the words say a chapter skipped in season 1 is adapted here
+- Golden Kamuy 37, `graft` on "171-172": the words say two chapters are interleaved with the run, whole
+
+So, by principle (the row says how much of the chapter the viewer has seen; the label "Moved scene" is "a scene or a
+bonus chapter from elsewhere in the source, placed here"):
+
+12. **A note's words count as the sentence's words do; how the note was filed sizes nothing.** No script fold. The
+    kind and the `chapters` field never set an extent or `reshown` alone
+13. **A whole main-line chapter is never a moved scene.** A chapter skipped earlier and adapted here, or chapters
+    interleaved with the run, are `whole` (the viewer has seen them), and that they are out of order is told by
+    their numbers. `moved_scene` needs a word for a piece, page numbers, or a bonus chapter. A `moved_scene` row
+    never finishes a chapter (`DESIGN.md` §2), so the wave's reading of Golden Kamuy 171 and 172 would have listed
+    two adapted chapters as never adapted
+14. **A graft note that does not say piece or whole**, on a bare chapter: where another episode names the chapter in
+    its own run, this one is the piece; where none does, the list goes to research with that one question
+15. **Explicit words on the entry win over a note; a bare entry is set by a note's explicit words; two explicit
+    statements that disagree go to research.** A note never adds a row
+16. **A parenthesis that only says what happens in a chapter sizes nothing**, unless another episode names the same
+    chapter with a description of its own: then each is that episode's share
+17. **Words after a plain span:** a word about the telling covers every chapter; a word about a part sits on the
+    chapter it is said of
+18. **Order words size nothing** ("interleaved", "reordered" with no "from")
+19. **A moved word beats a scrap word on one entry** ("grafted in as cold open" is a moved scene)
+20. **A neighbor's share of five pages or fewer is a scrap** for the split rule too, as the lib's count has it
+21. **`reshown` only where the words say an earlier episode adapted this material.** A chapter adapted here of which
+    a part was shown earlier is not re-shown; an in-story recap of material never adapted is not re-shown
+22. **`first_episode` only where the words name the episode**; a script works out the rest from the rows
+23. **A chapter written twice, once with words and once bare, is two rows**
+24. **A special numbered inside the series' own numbering is the series' own row**, `work` empty
+25. **A bonus chapter named only by its title has no row** (a row needs a chapter or a volume): it is left out by
+    name, counted, and comes back when `source_chapters` gives it an identity (step 7). Before step 5 writes the
+    sentence from the rows, the count is put to me: a titled row may need a shape
+26. **A suspected typo and an approximate span go to research**, never read
+
+For step 4 (the function that reads the rows): a `whole` row far outside its list's run finishes its chapter and
+must not pull END backward; the count of such rows is read from the second reading's dry run.
+
+### The second reading (its card)
+
+- **What:** the same 2,056 lists of the kept `packets/`, read again, blind to the first reading, under `checks/READING-BRIEF-second.md` (the first brief with decisions 12 to 26 and the words it lacked)
+- **Why all of them:** the new brief can change any worded list, and two readings that agree are worth more than one
+- **Then:** the two readings compared list by list; where they agree, the rows stand; where they differ, an adjudicator on a stronger model reads both against the brief and the packet and writes the list once; the check over all of it; four blind checkers on a fresh sample; the apply's dry run and a page of every list that moved, to me
+- **Lineup:** readers on Sonnet 5.5, one a batch of at most 60 lists, six at a time (the Workflow tool, my standing yes for a wave of more than 20 pieces of one shape with a check a piece); adjudicators and checkers on Opus
+- **Before it:** builder Z's two fixes on `main` (a worded span with a spaced dash; a titled entry in `left_out`), since the readers run the check
+- **Estimate:** 2.5 million tokens for the readers, up to 0.8 for the adjudicators, 0.4 for the checkers
+- **Stops:** an error rate above 1 row in 20 in the checkers' sample; no row is written before its dry run is mine
