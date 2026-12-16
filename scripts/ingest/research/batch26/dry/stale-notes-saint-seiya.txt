@@ -1,0 +1,17 @@
+Batch 26 wave 1, Saint Seiya (dry run only): stored notes on the touched positions whose words the new sentences contradict or leave stale.
+Read-only (2026-12-16, --dry-run client). Nothing changed. For Sean. Found mechanically: a note naming, after a chapter word, a chapter of 30 or more that the stored sentence named and the new one no longer does (a Wikipedia number), or an annotation whose chapters field does; each copied exactly.
+Positions: 29 (43, 44, 62, 63, 41, 42, 45, 61, 65, 46, 47, 48, 49, 50, 51, 52, 53, 56, 57, 58, 59, 60, 66, 67, 68, 69, 70, 71, 72). episode_chapters rows standing on them today: 3 (episodes 41, 42).
+
+1. ep 43 · chapter_anchors.note
+   words: "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): The whole episode is the Taurus duel; ep title ビッグバン！金牛宮の戦闘 is exactly the stored ch 29 title 金牛宮の戦闘 ('Battle in the Golden Bull Palace'). See flags: in the tankobon this material is inside ch 29. [high] <https://ja.wikipedia.org/wiki/%E8%81%96%E9%97%98%E5%A3%AB%E6%98%9F%E7%9F%A2_(%E3%82%A2%E3%83%8B%E3%83%A1) ; https://en.wikipedia.org/wiki/List_of_Saint_Seiya_chapters_(series) ; https://saintseiya.fandom.com/es/wiki/Episodio_043> | space migration −1 (phantom ch 30 removed, Sean 2026-08-25) (marker-keyed re-migration, batch 20 wave 2 — the batch-17 rows sat in the +1 space) (prose re-spaced −1 with the values, batch 20 wave 2 deep)"
+   now untrue: names ch 30 in Wikipedia's numbering; the new sentence is "29 (part: the Taurus duel, Seiya fighting Aldebaran alone)"
+
+2. ep 43 · episode_annotations abridged note
+   words: "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): In the tankobon the Taurus duel is not a chapter of its own - it sits inside ch 29 (聖域！十二の宮殿, pp. 64-144 of vol 8). The stored numbering follows Wikipedia, which splits it out as ch 30 using this episode's own title. | space migration −1 (phantom ch 30 removed, Sean 2026-08-25)"
+   now untrue: names ch 30 in Wikipedia's numbering; the new sentence is "29 (part: the Taurus duel, Seiya fighting Aldebaran alone)"
+
+3. ep 47 · episode_annotations divergence note
+   words: "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Camus is Hyoga's own master in the manga; the anime had already given Hyoga the invented Crystal Saint as his teacher during the filler arc (eps 20-21), so ep 47 reframes the ice-coffin scene of ch 32 as a master's-master meeting. | space migration −1 (phantom ch 30 removed, Sean 2026-08-25)"
+   now untrue: names ch 32 in Wikipedia's numbering; the new sentence is "31"
+
+Also (the verdict's flag, wording only): ep 43 chapter_anchors.note: "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): The whole episode is the Taurus duel; ep title ビッグバン！金牛宮の戦闘 is exactly the stored ch 29 title 金牛宮の戦闘 ('Battle in the Golden Bull Palace'). See flags: in the tankobon this material is inside ch 29. [high] <https://ja.wikipedia.org/wiki/%E8%81%96%E9%97%98%E5%A3%AB%E6%98%9F%E7%9F%A2_(%E3%82%A2%E3%83%8B%E3%83%A1) ; https://en.wikipedia.org/wiki/List_of_Saint_Seiya_chapters_(series) ; https://saintseiya.fandom.com/es/wiki/Episodio_043> | space migration −1 (phantom ch 30 removed, Sean 2026-08-25) (marker-keyed re-migration, batch 20 wave 2 — the batch-17 rows sat in the +1 space) (prose re-spaced −1 with the values, batch 20 wave 2 deep)"; it says Wikipedia split out a ch 30 using the episode's own title, where the French wiki files 金牛宮の戦闘 as a Deluxe chapter.

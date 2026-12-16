@@ -1,0 +1,199 @@
+[batch26 apply-w1-saint-seiya] N22's shift -1 from ch 30 (the rulings); 74 positions read — DRY RUN, nothing written
+
+(a) the verdict's four lists: the sentence replaced by sentence_after
+  saint-seiya-knights-of-the-zodiac ep 43 chapters_adapted: "30" -> "29 (part: the Taurus duel, Seiya fighting Aldebaran alone)"
+    [canon] START 29 -> 29, END 29 -> 29
+    gate: A10 START 29 holds (lead-is-start)
+    gate: A47 END 29 holds (sole-segment; next START 29)
+    gate: tier manual -> manual
+    why (chapters_adapted): the stored "30" is the Deluxe / en-WP number of 金牛宮の戦闘; in the original edition (the space of START and END 29) the Taurus duel is ch 29, and ep 43 is its middle; medium; a proposal on the dry run I lifted the hold to on 2026-12-16, not yet ruled
+  saint-seiya-knights-of-the-zodiac ep 44 chapters_adapted: "30-31" -> "29 (part: Seiya breaks Aldebaran's golden horn and the Saints are let through), 30 (part: the Gemini maze, the temple turned into two)"
+    [canon] START 29 -> 29, END 30 -> 30
+    gate: A10 START 29 holds (lead-is-start)
+    gate: A47 END 30 holds (substantive; next START 30)
+    gate: tier manual -> manual
+    why (chapters_adapted): "30-31" are the Deluxe numbers of original 29 and 30 (the stored START and END); ep 44 has ch 29's broken horn and ch 30's Gemini maze, both split; medium; a proposal on the dry run I lifted the hold to on 2026-12-16, not yet ruled
+  saint-seiya-knights-of-the-zodiac ep 62 chapters_adapted: "38" -> "37 (part: Milo reveals Camus's intent, Hyoga's Seventh Sense, Milo stops the bleeding and Hyoga goes on)"
+    [canon] START 37 -> 37, END 37 -> 37
+    gate: A10 START 37 holds (lead-is-start)
+    gate: A47 END 37 holds (sole-segment; next START 37)
+    gate: tier manual -> manual
+    why (chapters_adapted): "38" is the Deluxe number of original 37 (the stored START and END); ep 62 has ch 37's Hyoga-and-Milo beats, its Gold Cloth resonance being ep 63's; medium; a proposal on the dry run I lifted the hold to on 2026-12-16, not yet ruled
+  saint-seiya-knights-of-the-zodiac ep 63 chapters_adapted: "38-39" -> "37 (part: the Sagittarius Gold Cloth appears, the Gold Cloths resonate, it flies to the Sagittarius temple), 38 (part: the Cloth aims at Seiya and fires its arrow)"
+    [canon] START 37 -> 37, END 38 -> 38
+    gate: A10 START 37 holds (lead-is-start)
+    gate: A47 END 38 holds (substantive; next START 38)
+    gate: tier manual -> manual
+    why (chapters_adapted): "38-39" are the Deluxe numbers of original 37 and 38 (the stored START and END); ep 63 has ch 37's Sagittarius Cloth beats and ch 38's arrow fired; medium; a proposal on the dry run I lifted the hold to on 2026-12-16, not yet ruled
+
+(b) the verdict's five neighbor repairs
+  saint-seiya-knights-of-the-zodiac ep 41 chapters_adapted: "28-29" -> "28, 29 (part: the arrival in Greece, Ptolemy's ambush and the arrow in Athena)"
+    [canon] START 28 -> 28, END 29 -> 29
+    gate: A10 START 28 holds (lead-is-start)
+    gate: A47 END 29 holds (substantive; next START 29)
+    gate: tier manual -> manual
+    why (chapters_adapted): ch 29 runs across eps 41-44, so a bare 29 says it was seen whole after ep 41; medium; a proposal on the dry run I lifted the hold to on 2026-12-16, not yet ruled
+  saint-seiya-knights-of-the-zodiac ep 42 chapters_adapted: "29" -> "29 (part: Mu repairs the Cloths at the Aries temple, the Saints reach the Taurus temple)"
+    [canon] START 29 -> 29, END 29 -> 29
+    gate: A10 START 29 holds (lead-is-start)
+    gate: A47 END 29 holds (sole-segment; next START 29)
+    gate: tier manual -> manual
+    why (chapters_adapted): ch 29 continues through eps 43 and 44, so the bare 29 overstates ep 42; medium; a proposal on the dry run I lifted the hold to on 2026-12-16, not yet ruled
+  saint-seiya-knights-of-the-zodiac ep 45 chapters_adapted: "31-32" -> "30 (part: Seiya and Shiryu leave the Gemini temple, Hyoga's attacks come back on him), 31 (part: Another Dimension, Hyoga lost, Shun holds on by his chain)"
+    [canon] START 30 -> 30, END 31 -> 31
+    gate: A10 START 30 holds (lead-is-start)
+    gate: A47 END 31 holds (substantive; next START 31)
+    gate: tier manual -> manual
+    why (chapters_adapted): "31-32" are the Deluxe numbers of original 30 and 31 (the stored START and END); ch 30's opening is ep 44's and ch 31's Ikki beat ep 46's; medium; a proposal on the dry run I lifted the hold to on 2026-12-16, not yet ruled
+  saint-seiya-knights-of-the-zodiac ep 61 chapters_adapted: "37" -> "36"
+    [canon] START 36 -> 36, END 36 -> 36
+    gate: A10 START 36 holds (lead-is-start)
+    gate: A47 END 36 holds (sole-segment; next START 37)
+    gate: tier manual -> manual
+    why (chapters_adapted): the same Deluxe "37" (original 36, the stored START and END) beside ep 62; a number change only; medium; a proposal on the dry run I lifted the hold to on 2026-12-16, not yet ruled
+  saint-seiya-knights-of-the-zodiac ep 65 chapters_adapted: "40" -> "38 (part: Shura confronts Shiryu at the Capricorn temple), 39 (part: Shura's sword-like strikes on Shiryu and his account of punishing Aiolos)"
+    [canon] START 38 -> 38, END 39 -> 39
+    gate: A10 START 38 holds (lead-is-start)
+    gate: A47 END 39 holds (substantive; next START 39)
+    gate: tier manual -> manual
+    why (chapters_adapted): Deluxe 40 is original 39; ep 65 opens on ch 38's Shura beat (START 38) and has ch 39's strikes and Aiolos account; medium; a proposal on the dry run I lifted the hold to on 2026-12-16, not yet ruled
+
+(c) the plain sentences still in Wikipedia's numbering: 20 positions
+  saint-seiya-knights-of-the-zodiac ep 46 chapters_adapted: "32" -> "31"
+    [canon] START 31 -> 31, END 31 -> 31
+    gate: A10 START 31 holds (lead-is-start)
+    gate: A47 END 31 holds (sole-segment; next START 31)
+    gate: tier manual -> manual
+    why (chapters_adapted): N22 made to the words: the sentence is in Wikipedia's numbering; every chapter from 30 moves by -1 (N22's entry, the rulings), which brings it inside the stored START to END; a proposal on the dry run I lifted the hold to on 2026-12-16
+  saint-seiya-knights-of-the-zodiac ep 47 chapters_adapted: "32" -> "31"
+    [canon] START 31 -> 31, END 31 -> 31
+    gate: A10 START 31 holds (lead-is-start)
+    gate: A47 END 31 holds (sole-segment; next START 32)
+    gate: tier manual -> manual
+    why (chapters_adapted): N22 made to the words: the sentence is in Wikipedia's numbering; every chapter from 30 moves by -1 (N22's entry, the rulings), which brings it inside the stored START to END; a proposal on the dry run I lifted the hold to on 2026-12-16
+  saint-seiya-knights-of-the-zodiac ep 48 chapters_adapted: "33" -> "32"
+    [canon] START 32 -> 32, END 32 -> 32
+    gate: A10 START 32 holds (lead-is-start)
+    gate: A47 END 32 holds (sole-segment; next START 32)
+    gate: tier manual -> manual
+    why (chapters_adapted): N22 made to the words: the sentence is in Wikipedia's numbering; every chapter from 30 moves by -1 (N22's entry, the rulings), which brings it inside the stored START to END; a proposal on the dry run I lifted the hold to on 2026-12-16
+  saint-seiya-knights-of-the-zodiac ep 49 chapters_adapted: "33" -> "32"
+    [canon] START 32 -> 32, END 32 -> 32
+    gate: A10 START 32 holds (lead-is-start)
+    gate: A47 END 32 holds (sole-segment; next START 32)
+    gate: tier manual -> manual
+    why (chapters_adapted): N22 made to the words: the sentence is in Wikipedia's numbering; every chapter from 30 moves by -1 (N22's entry, the rulings), which brings it inside the stored START to END; a proposal on the dry run I lifted the hold to on 2026-12-16
+  saint-seiya-knights-of-the-zodiac ep 50 chapters_adapted: "33" -> "32"
+    [canon] START 32 -> 32, END 32 -> 32
+    gate: A10 START 32 holds (lead-is-start)
+    gate: A47 END 32 holds (sole-segment; next START 33)
+    gate: tier manual -> manual
+    why (chapters_adapted): N22 made to the words: the sentence is in Wikipedia's numbering; every chapter from 30 moves by -1 (N22's entry, the rulings), which brings it inside the stored START to END; a proposal on the dry run I lifted the hold to on 2026-12-16
+  saint-seiya-knights-of-the-zodiac ep 51 chapters_adapted: "34" -> "33"
+    [mixed] START 33 -> 33, END 33 -> 33
+    gate: A10 START 33 holds (lead-is-start)
+    gate: A47 END 33 holds (sole-segment; next START 33)
+    gate: tier manual -> manual
+    why (chapters_adapted): N22 made to the words: the sentence is in Wikipedia's numbering; every chapter from 30 moves by -1 (N22's entry, the rulings), which brings it inside the stored START to END; a proposal on the dry run I lifted the hold to on 2026-12-16
+  saint-seiya-knights-of-the-zodiac ep 52 chapters_adapted: "34" -> "33"
+    [canon] START 33 -> 33, END 33 -> 33
+    gate: A10 START 33 holds (lead-is-start)
+    gate: A47 END 33 holds (sole-segment; next START 33)
+    gate: tier manual -> manual
+    why (chapters_adapted): N22 made to the words: the sentence is in Wikipedia's numbering; every chapter from 30 moves by -1 (N22's entry, the rulings), which brings it inside the stored START to END; a proposal on the dry run I lifted the hold to on 2026-12-16
+  saint-seiya-knights-of-the-zodiac ep 53 chapters_adapted: "34" -> "33"
+    [canon] START 33 -> 33, END 33 -> 33
+    gate: A10 START 33 holds (lead-is-start)
+    gate: A47 END 33 holds (sole-segment; next START none)
+    gate: tier manual -> manual
+    why (chapters_adapted): N22 made to the words: the sentence is in Wikipedia's numbering; every chapter from 30 moves by -1 (N22's entry, the rulings), which brings it inside the stored START to END; a proposal on the dry run I lifted the hold to on 2026-12-16
+  saint-seiya-knights-of-the-zodiac ep 56 chapters_adapted: "35" -> "34"
+    [canon] START 34 -> 34, END 34 -> 34
+    gate: A10 START 34 holds (lead-is-start)
+    gate: A47 END 34 holds (sole-segment; next START 34)
+    gate: tier manual -> manual
+    why (chapters_adapted): N22 made to the words: the sentence is in Wikipedia's numbering; every chapter from 30 moves by -1 (N22's entry, the rulings), which brings it inside the stored START to END; a proposal on the dry run I lifted the hold to on 2026-12-16
+  saint-seiya-knights-of-the-zodiac ep 57 chapters_adapted: "35" -> "34"
+    [canon] START 34 -> 34, END 34 -> 34
+    gate: A10 START 34 holds (lead-is-start)
+    gate: A47 END 34 holds (sole-segment; next START 34)
+    gate: tier manual -> manual
+    why (chapters_adapted): N22 made to the words: the sentence is in Wikipedia's numbering; every chapter from 30 moves by -1 (N22's entry, the rulings), which brings it inside the stored START to END; a proposal on the dry run I lifted the hold to on 2026-12-16
+  saint-seiya-knights-of-the-zodiac ep 58 chapters_adapted: "35" -> "34"
+    [canon] START 34 -> 34, END 34 -> 34
+    gate: A10 START 34 holds (lead-is-start)
+    gate: A47 END 34 holds (sole-segment; next START 35)
+    gate: tier manual -> manual
+    why (chapters_adapted): N22 made to the words: the sentence is in Wikipedia's numbering; every chapter from 30 moves by -1 (N22's entry, the rulings), which brings it inside the stored START to END; a proposal on the dry run I lifted the hold to on 2026-12-16
+  saint-seiya-knights-of-the-zodiac ep 59 chapters_adapted: "36" -> "35"
+    [canon] START 35 -> 35, END 35 -> 35
+    gate: A10 START 35 holds (lead-is-start)
+    gate: A47 END 35 holds (sole-segment; next START 35)
+    gate: tier manual -> manual
+    why (chapters_adapted): N22 made to the words: the sentence is in Wikipedia's numbering; every chapter from 30 moves by -1 (N22's entry, the rulings), which brings it inside the stored START to END; a proposal on the dry run I lifted the hold to on 2026-12-16
+  saint-seiya-knights-of-the-zodiac ep 60 chapters_adapted: "36-37" -> "35-36"
+    [canon] START 35 -> 35, END 36 -> 36
+    gate: A10 START 35 holds (lead-is-start)
+    gate: A47 END 36 holds (tail-not-end; next START 36)
+    gate: tier manual -> manual
+    why (chapters_adapted): N22 made to the words: the sentence is in Wikipedia's numbering; every chapter from 30 moves by -1 (N22's entry, the rulings), which brings it inside the stored START to END; a proposal on the dry run I lifted the hold to on 2026-12-16
+  saint-seiya-knights-of-the-zodiac ep 66 chapters_adapted: "40" -> "39"
+    [canon] START 39 -> 39, END 39 -> 39
+    gate: A10 START 39 holds (lead-is-start)
+    gate: A47 END 39 holds (sole-segment; next START 40)
+    gate: tier manual -> manual
+    why (chapters_adapted): N22 made to the words: the sentence is in Wikipedia's numbering; every chapter from 30 moves by -1 (N22's entry, the rulings), which brings it inside the stored START to END; a proposal on the dry run I lifted the hold to on 2026-12-16
+  saint-seiya-knights-of-the-zodiac ep 67 chapters_adapted: "41" -> "40"
+    [canon] START 40 -> 40, END 40 -> 40
+    gate: A10 START 40 holds (lead-is-start)
+    gate: A47 END 40 holds (sole-segment; next START 41)
+    gate: tier manual -> manual
+    why (chapters_adapted): N22 made to the words: the sentence is in Wikipedia's numbering; every chapter from 30 moves by -1 (N22's entry, the rulings), which brings it inside the stored START to END; a proposal on the dry run I lifted the hold to on 2026-12-16
+  saint-seiya-knights-of-the-zodiac ep 68 chapters_adapted: "42" -> "41"
+    [canon] START 41 -> 41, END 41 -> 41
+    gate: A10 START 41 holds (lead-is-start)
+    gate: A47 END 41 holds (sole-segment; next START 41)
+    gate: tier manual -> manual
+    why (chapters_adapted): N22 made to the words: the sentence is in Wikipedia's numbering; every chapter from 30 moves by -1 (N22's entry, the rulings), which brings it inside the stored START to END; a proposal on the dry run I lifted the hold to on 2026-12-16
+  saint-seiya-knights-of-the-zodiac ep 69 chapters_adapted: "42" -> "41"
+    [canon] START 41 -> 41, END 41 -> 41
+    gate: A10 START 41 holds (lead-is-start)
+    gate: A47 END 41 holds (sole-segment; next START 41)
+    gate: tier manual -> manual
+    why (chapters_adapted): N22 made to the words: the sentence is in Wikipedia's numbering; every chapter from 30 moves by -1 (N22's entry, the rulings), which brings it inside the stored START to END; a proposal on the dry run I lifted the hold to on 2026-12-16
+  saint-seiya-knights-of-the-zodiac ep 70 chapters_adapted: "42" -> "41"
+    [canon] START 41 -> 41, END 41 -> 41
+    gate: A10 START 41 holds (lead-is-start)
+    gate: A47 END 41 holds (sole-segment; next START 42)
+    gate: tier manual -> manual
+    why (chapters_adapted): N22 made to the words: the sentence is in Wikipedia's numbering; every chapter from 30 moves by -1 (N22's entry, the rulings), which brings it inside the stored START to END; a proposal on the dry run I lifted the hold to on 2026-12-16
+  saint-seiya-knights-of-the-zodiac ep 71 chapters_adapted: "43" -> "42"
+    [canon] START 42 -> 42, END 42 -> 42
+    gate: A10 START 42 holds (lead-is-start)
+    gate: A47 END 42 holds (sole-segment; next START 43)
+    gate: tier manual -> manual
+    why (chapters_adapted): N22 made to the words: the sentence is in Wikipedia's numbering; every chapter from 30 moves by -1 (N22's entry, the rulings), which brings it inside the stored START to END; a proposal on the dry run I lifted the hold to on 2026-12-16
+  saint-seiya-knights-of-the-zodiac ep 72 chapters_adapted: "44-45" -> "43-44"
+    [canon] START 43 -> 43, END 44 -> 44
+    gate: A10 START 43 holds (lead-is-start)
+    gate: A47 END 44 holds (tail-not-end; next START none)
+    gate: tier manual -> manual
+    why (chapters_adapted): N22 made to the words: the sentence is in Wikipedia's numbering; every chapter from 30 moves by -1 (N22's entry, the rulings), which brings it inside the stored START to END; a proposal on the dry run I lifted the hold to on 2026-12-16
+
+waiting today (the converter's second round, overlap_three_or_more / stray_unheld / outside_researched_range): 22: 45, 46, 47, 48, 49, 50, 51, 52, 53, 56, 57, 58, 59, 60, 61, 65, 66, 67, 68, 69, 70, 71
+  in (c), not waiting: 72
+  waiting, not in (c): 45 (b), 61 (b), 65 (b)
+
+new sentences outside their START to END: 0
+
+the verdict's flags for Sean, not in any part (reported, not applied): 5
+  Editions: the French wiki names both numberings — "Saint Seiya Édition Originale" (tome 08, 8 January 1988: 28, 29, 30 = the Gemini labyrinth) and "Chapitre 30 …
+  The French wiki's original-edition list totals 110 too (tome 28 = 107-110; tomes 4, 18, 22, 27 hold 5-6 chapters), while V6 rules 109 for the tankōbon. It agree…
+  Ep 43's stored note says Wikipedia split out "ch 30 using this episode's own title"; the French wiki files 金牛宮の戦闘(バトル) as a Deluxe chapter instead. Wording only…
+  Still in the Deluxe numbering beside these repairs: ep 46 "32" (START 31 / END 31), ep 60 "36-37" (START 35 / END 36), and the rest of the 22 sentences.
+  Ep 44 has a beat ch 29's summary lacks (Shiryu, Hyoga and Shun freezing Aldebaran's fists): a divergence note, no type change.
+
+[batch26 apply-w1-saint-seiya] 29 changes on 29 positions ((a) 4, (b) 5, (c) 20); 0 already standing; 0 refused; 0 positions a gate answers otherwise
+  plan 1b4eae85853e
+
+To write them, on my ruling only: npx tsx --env-file=.env.ingest scripts/ingest/research/batch26/apply-w1-saint-seiya.ts --apply --expect-changes 29 --expect-plan 1b4eae85853e

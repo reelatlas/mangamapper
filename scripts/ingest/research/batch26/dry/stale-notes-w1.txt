@@ -1,0 +1,70 @@
+Batch 26 wave 1: stored notes on the positions the ruled changes touch, whose words the new values contradict or leave stale.
+Read-only (chapter_anchors and episode_annotations as stored on 2026-12-16, --dry-run client). Nothing changed. For Sean.
+Positions read: attack-on-titan 71, 72, 89; black-lagoon 9, 10; golden-kamuy 12, 24; kamisama-kiss 10, 13; ranking-of-kings 1, 2, 3.
+No note at all on attack-on-titan 71 and 72 (afg rows, note null). Notes read and found still true: black-lagoon none; golden-kamuy none; kamisama-kiss 13 anchor note; ranking-of-kings 1 and 2 anchor notes; ranking-of-kings 3 rearranged {8-13}.
+
+1. attack-on-titan ep 89 · chapter_anchors.note
+   words: "research: AoT finale specials (2026-08-23, Sean report — GamesRadar + mangashed + doublesama/cyphype + fandom Special_2 + vol-34 extras coverage): The Final Chapters Special 2 (2023-11-05) — chs 135-139 AND the vol-34 extended-ending pages (Mikasa epilogue/flash-forward). REPAIR: replaces unverified MU pin (end-only 139). Vol-34 omake extras (our chapter space 140-141) NOT adapted — frontier stays 139 honestly."
+   now untrue: It counts the vol-34 extended-ending pages as a piece beside chs 135-139 ('chs 135-139 AND the vol-34 extended-ending pages'); the new sentence, on the finding, says they are ch 139's own pages, added inside ch 139 in its volume printing.
+
+2. attack-on-titan ep 89 · episode_annotations kind graft, chapters "139 + vol-34 extended-ending pages", origin research
+   words: "research: AoT finale specials (2026-08-23, Sean report — GamesRadar + mangashed + doublesama/cyphype + fandom Special_2 + vol-34 extras coverage): finale grafts the vol-34 extra pages (Ymir silhouette, grave visit, future flash-forward) beyond ch 139's magazine version"
+   now untrue: A graft is material taken from elsewhere; the new sentence says the extra pages are ch 139's own (its tankobon version), so the kind, its chapters words '139 + vol-34 extended-ending pages' and 'grafts ... beyond ch 139' no longer hold.
+
+3. black-lagoon ep 9 · chapter_anchors.note
+   words: "rearranged-zone promotion 2 (2026-08-23, Sean report — per-episode values from batch 10-12 verdicts): as-stored"
+   now untrue: 'as-stored' names the promoted values as they stood; the sentence and END (4 -> 3) it vouched for are replaced.
+
+4. black-lagoon ep 9 · episode_annotations kind rearranged, chapters "2-4", origin research
+   words: "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): vol-1 material moved after the Nazi and Calm Down arcs"
+   now untrue: Its chapters '2-4' name ch 2, which the new sentence (3 part, 4 a moved scene) does not hold; ch 2 is ep 8's.
+
+5. black-lagoon ep 10 · chapter_anchors.note
+   words: "rearranged pass 3 (2026-08-23, black-lagoon per-episode completion — lagooncompany.fandom infoboxes + Chapters/Volumes List + Wikipedia; replaces stale batch-10 block anchors): Rasta Blasta Parts 2-3 re-covered — arc is only chs 2-4 stretched across eps 8-10 with anime-original expansion (extended Revy-vs-Roberta duel); mostly ch-4 material. REPAIR: replaces batch-10 block '2-4'"
+   now untrue: 'Rasta Blasta Parts 2-3 re-covered' and 'mostly ch-4 material' read as ep 10 covering chs 3-4 again; the new sentence holds only the shares ep 9 leaves (ch 3's last beats, ch 4 from the crash into the container).
+
+6. black-lagoon ep 10 · episode_annotations kind rearranged, chapters "2-4", origin research
+   words: "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): vol-1 material moved after the Nazi and Calm Down arcs"
+   now untrue: Its chapters '2-4' name ch 2, which the new sentence (3 rest, 4 the rest) does not hold.
+
+7. golden-kamuy ep 12 · chapter_anchors.note
+   words: "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): S1 finale — S1 = vols 1-7 chs 1-62. Wikipedia S1 + fandom"
+   now untrue: 'S1 = vols 1-7 chs 1-62' is untrue of ep 12 now: the new sentence puts ch 70's graveyard ambush in it (after the credits).
+
+8. golden-kamuy ep 12 · episode_annotations kind graft, chapters "55-62 (+partial 56)", origin research
+   words: "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): finale stitches three arc openings; bulk offloaded to OVAs"
+   now untrue: Its chapters '55-62 (+partial 56)' name chs 56-58 and a part of 56, which the new sentence (55, 60-62, 59 scene, 70 scene) does not hold; the verdict's flag: no source puts a page of ch 56 in ep 12.
+
+9. golden-kamuy ep 24 · chapter_anchors.note
+   words: "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): REPAIR: replaces MU ch-302 (Season-5 pin). S2 = vols 8-14 chs 70-139; continue 140. Wikipedia S2 + fandom + Chapter_139"
+   now untrue: 'continue 140' says ch 139 is finished in ep 24; the new sentence holds ch 139 only up to the voyage, its arrival at Karafuto opening ep 25.
+
+10. golden-kamuy ep 24 · chapter_anchors.continue_note
+   words: "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 139 — ch 139 is left open here; the anime skips ahead: ep 25 opens at ch 140 | was 140 [parity]: "
+   now untrue: (a curated continue note, continue_source manual) 'ep 25 opens at ch 140' is untrue on the finding: ep 25 opens on ch 139's closing arrival at Karafuto. The stored continue itself (139, open) agrees with the new sentence.
+
+11. kamisama-kiss ep 10 · chapter_anchors.note
+   words: "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Event-level derivation: ch25's distinctive beats (Mizuki's waiting-for-master frame, full-moon sake wish, boys flirting with the girls + Tomoe/Mizuki intervention) are restaged as the Christmas mixer; mixer boy Kohirui Maki exists nowhere in the manga. 'Tomoe Becomes a Familiar' half (Mikage saves cursed Tomoe, erases Yukiji) grafts past-arc material. No source states the mapping outright. [medium] <https://kamisamahajimemashita.fandom.com/wiki/Tomoe_Becomes_a_Familiar_/_The_God_Goes_to_a_Mixer ; https://kamisamahajimemashita.fandom.com/wiki/Chapter_025 ; https://en.wikipedia.org/wiki/List_of_Kamisama_Kiss_episodes> | REPAIR (research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure)): Batch 15 called mixer boy Kohirui Maki anime-only; he is Kohiruimaki, a named ch-50 character, and the goukon's structure and gags are ch 50's, pulled forward from vol 9. Two independent sources list him in ch 50. | RULED (Sean 2026-08-24, batch-16 D1): END 25 → 50, volume 5 → 9 — the goukon IS ch 50 pulled forward and ja-Wikipedia lists the mixer segment second (it closes the episode), so running-order END = 50 (v9 per Wikipedia volume boundaries). start_chapter stays 25 (the episode opens on the ch-25 material). Batch-15 'Kohirui Maki exists nowhere' claim superseded by batch-16: Kohiruimaki is a named ch-50 character (UA fandom ch-50 char list + completed-manga-review)."
+   now untrue: 'Tomoe Becomes a Familiar' half ... grafts past-arc material' is untrue on the new sentence: that half's new-familiar story is the volume-thirteen omake 'Land God Mikage is worried about...?', its opening placed in no chapter.
+
+12. kamisama-kiss ep 10 · episode_annotations kind rearranged, chapters "25, 50", origin research
+   words: "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): corrected zone facts: the Christmas goukon half of S1 ep10 adapts ch 50 (vol 9) pulled forward - Kohiruimaki and the date boys (Tanaka/Sato/Yamada) are ch 50 characters and Tomoe's jealous intervention + snake-Mizuki scare are ch 50 beats - merged with ch 25's beats; batch 15's 'Kohirui Maki exists nowhere in the manga' was wrong. The flashback half still grafts ~96-101 past-arc material."
+   now untrue: 'The flashback half still grafts ~96-101 past-arc material' is untrue: chs 96-101 were printed after the episode aired, and the half is the volume-thirteen omake (the verdict's flag says the same).
+
+13. kamisama-kiss ep 13 · episode_annotations kind rearranged, chapters "1-30", origin research
+   words: "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): S1 out of manga order; boundary ch 30 clean"
+   now untrue: Its chapters '1-30' are no longer ep 13's: the new sentence holds a part of ch 30 only, and START moves 1 -> 30.
+
+14. ranking-of-kings ep 1 · episode_annotations kind graft, chapters "8-9 (partial)", origin research
+   words: "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): Bebin-catches-Kage pulled forward; Domas 3-4 cut"
+   now untrue: Its chapters '8-9 (partial)' name ch 9 and not ch 11; the new sentence pulls scenes forward from chs 8 and 11. 'Domas 3-4 cut' reads as the chapters cut; the new sentence keeps chs 3 and 4 as parts with only Domas's strand cut.
+
+15. ranking-of-kings ep 2 · episode_annotations kind rearranged, chapters "8-13", origin research
+   words: "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): deathbed/succession flashback linearized"
+   now untrue: 'deathbed/succession flashback linearized' over '8-13': ep 2's new sentence holds no ch 9 or 10 and of ch 8 only Kage's pledge of friendship; ch 8's deathbed is ep 3's (the repair to ep 3's sentence).
+
+16. ranking-of-kings ep 3 · chapter_anchors.note
+   words: "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Opens by finishing the linearized deathbed/succession block: Daida announced king (ch 9), vote reveal (ch 10, referenced when Daida orders Bebin to kill Apeas/Sorii for not voting for him), and Bebin's 'long journey' message to Bojji (ch 13's final scene); bulk is new mainline 14-17 (Apeas vs Bebin, dungeon/Mitsumata, Hilling permits the journey), so start=14 by majority rule. End=17 from MAL thread ('~17 chapters in 3 episodes'; 'scanlation only up to ch 17 and the anime is already ahead'; continue point 'chapter 18, where Bojji starts his journey'), consistent with ep2 end=13 and ep4 'His First Journey'. Ch 17 is in v2 (chs 14-27). [high] <https://myanimelist.net/forum/?topicid=1968031 ; https://myanimelist.net/forum/?topicid=1968031&show=50 ; https://ousamaranking.fandom.com/wiki/Episode_3>"
+   now untrue: It lists what ep 3 opens by finishing (chs 9, 10, 13's final scene) and leaves out ch 8 (the will and the demon), which the repaired sentence now holds.
+
+Outside the twelve positions (read in passing, not swept): golden-kamuy ep 25 chapter_anchors.note ends "Confirms the existing ep24 anchor (end 139, continue 140)", which the ep 24 finding contradicts in the same way as item 9.

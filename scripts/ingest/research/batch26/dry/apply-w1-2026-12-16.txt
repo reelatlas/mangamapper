@@ -1,0 +1,176 @@
+[batch26 apply-w1] 15 ruled entries on 12 positions (rulings-w1.ts), values from scripts/ingest/research/batch26/out — DRY RUN, nothing written
+  attack-on-titan ep 71 chapters_adapted: "110-111" -> "110 (all but its opening scene, which is in ep 72), 111 (first part, to the arrival at the restaurant)"
+    [canon] START 110 -> 110, END 111 -> 111
+    gate: A10 START 110 holds (lead-is-start)
+    gate: A47 END 111 holds (substantive; next START 111)
+    gate: tier afg -> manual (P8)
+    why (chapters_adapted): forced by ep 72's ask: ep 71 leaves out ch 110's opening scene and stops inside ch 111 at the Braus family's arrival, so "110-111" read both whole; medium; my ruling of 2026-12-16
+  attack-on-titan ep 72 chapters_adapted: "110-112" -> "110 (opening scene, relocated: Zeke and Levi at the forest camp), 111 (from the Braus family's arrival at the restaurant on), 112 (up to Eren saying he wants to talk, plus its later scene of Levi hearing of Zackly's death)"
+    [canon] START 111 -> 111, END 112 -> 112
+    gate: A10 START 111 holds (scraps)
+    gate: A47 END 112 holds (substantive; next START 112)
+    gate: tier afg -> manual (P8)
+    why (chapters_adapted): ch 110 is split: ep 72 opens with the one scene of it ep 71 left out (Zeke and Levi at the forest camp), then takes ch 111 from the Braus family's arrival and ch 112 up to Eren saying he wants to talk; medium; my ruling of 2026-12-16
+  attack-on-titan ep 89 chapters_adapted: "135-139 + vol-34 extended-ending pages" -> "135-138, 139 (complete, tankōbon version with its added pages)"
+    [canon] START 135 -> 135, END 139 -> 139
+    gate: A10 START 135 holds (lead-is-start)
+    gate: A47 END 139 holds (no-next; next START none)
+    gate: tier manual -> manual
+    why (chapters_adapted): the "vol-34 extended-ending pages" are ch 139's own pages, added inside ch 139 in its volume printing, not a separate piece; high (kept over the verifier's medium); my ruling of 2026-12-16
+  black-lagoon ep 9 chapters_adapted: "3-4 (parts 2-3 split)" -> "3 (up to Roberta's knife in the car's trunk), 4 (Balalaika's mobilization scene, pulled forward)"
+  black-lagoon ep 9 end_chapter: "4" -> "3"
+    [canon] START 3 -> 3, END 4 -> 3
+    gate: A10 START 3 holds (lead-is-start)
+    gate: A47 END 3 holds (tail-not-end; next START 3)
+    gate: volume v1 -> v1 (the boundary table's for the new END)
+    gate: tier manual -> manual
+    why (chapters_adapted): "parts 2-3" are the arc's chapter titles (ch 3 and 4): ep 9 takes ch 3 up to Roberta's knife in the trunk and from ch 4 only Balalaika's mobilization scene, pulled forward; medium; my ruling of 2026-12-16
+    why (end_chapter): forced by ep 9's ask: the furthest chapter ep 9 adapts in running order is ch 3; its ch 4 material is a moved scene, never a position (A4, A44); medium; my ruling of 2026-12-16
+  black-lagoon ep 10 chapters_adapted: "3-4" -> "3 (rest: Dutch fires, Roberta on the roof, the dead end), 4 (the rest, from the crash into the container)"
+    [canon] START 3 -> 3, END 4 -> 4
+    gate: A10 START 3 holds (lead-is-start)
+    gate: A47 END 4 holds (next-not-on-end; next START 16)
+    gate: tier manual -> manual
+    why (chapters_adapted): ep 10 takes only the shares ep 9 leaves: ch 3's last beats and ch 4 from the crash into the container; medium; my ruling of 2026-12-16
+  golden-kamuy ep 12 chapters_adapted: "55-62 rearranged (56-59 → OVA 1; 63-69 → OVA 3)" -> "55, 60-62, 59 (scene: Ogata hands Hijikata the Barato skin), 70 (scene: Tsurumi's graveyard ambush)"
+    [canon] START 55 -> 55, END 62 -> 62
+    gate: A10 START 55 holds (lead-is-start)
+    gate: A47 END 62 holds (tail-not-end; next START 70)
+    gate: tier manual -> manual
+    why (chapters_adapted): ep 12 adapts ch 55 and the derby run 60-62, ch 59's closing scene (Ogata hands Hijikata the skin) and, after the credits, ch 70's graveyard ambush; medium; my ruling of 2026-12-16
+  golden-kamuy ep 24 chapters_adapted: "~135-139 (through 138 'Loss' + 139 as cliffhanger)" -> "135 (second part: the Hijikata–Inudou duel), 136 (rest), 137-138, 139 (up to the voyage, before the arrival at Karafuto)"
+    [canon] START 135 -> 135, END 139 -> 139
+    gate: A10 START 135 holds (lead-is-start)
+    gate: A47 END 139 holds (next-not-on-end; next START 140)
+    gate: tier manual -> manual
+    why (chapters_adapted): the span is 135-139 with ch 139 not whole: ep 24 ends at sea and ch 139's arrival at Karafuto opens ep 25; medium; my ruling of 2026-12-16
+  kamisama-kiss ep 10 chapters_adapted: "25, 50 (goukon merges ch 50's group date - Kohiruimaki, Tanaka, Sato, Yamada, Tomoe's jealous kick, snake-Mizuki scare - with ch 25's beats, restaged at Christmas; flashback half grafts ~chs 96-101 past-arc material)" -> "Land God Mikage is worried about...? (the volume-thirteen omake: the new-familiar story of the flashback half; the half's opening, Mikage finding the cursed Tomoe and casting the forgetting spell, is placed in no chapter), 25 (beats merged into the mixer, as stored; no page I read places or excludes them), 50 (the group-date scene, pulled forward and restaged at Christmas)"
+    [mixed] START 25 -> 25, END 50 -> 50
+    gate: A10 START 25 holds (no-lead)
+    gate: A47 END 50 holds (next-not-on-end; next START 37)
+    gate: tier manual -> manual
+    why (chapters_adapted): no part of chs 96-101 is ep 10's source (printed after it aired): its flashback half is the volume-thirteen omake, beside ch 25's beats and ch 50's group date; medium; my ruling of 2026-12-16
+  kamisama-kiss ep 13 chapters_adapted: "1-30 (vols 1-5) reordered; finale = 26-30" -> "30 (part: the festival day's guests arriving and Nanami's kagura dance)"
+  kamisama-kiss ep 13 start_chapter: "1" -> "30"
+    [mixed] START 1 -> 30, END 30 -> 30
+    gate: A10 START 30 holds (lead-is-start)
+    gate: A47 END 30 holds (sole-segment; next START 31)
+    gate: A47 ep 12's END 28 holds against this START (tail-not-end)
+    gate: tier manual -> manual
+    why (chapters_adapted): ep 13's chapter material is ch 30's festival (the guests arriving, Nanami's kagura dance), a part of ch 30; the stored "1-30" reads as the whole season; medium; my ruling of 2026-12-16
+    why (start_chapter): forced by ep 13's ask: its first adapted chapter is 30, the stored span's chapters being placed in other episodes; medium; my ruling of 2026-12-16
+  ranking-of-kings ep 1 chapters_adapted: "1-5 (start of 5) + grafted Bebin/Kage from 8-9; Domas 3-4 cut" -> "1-2, 3 (part: Domas's past cut), 4 (part: Domas's motivations cut), 5 (start), 8 (Bebin-Kage scene pulled forward), 11 (Bebin's shadow-clan taunt pulled forward)"
+    [canon] START 1 -> 1, END 5 -> 5
+    gate: A10 START 1 holds (lead-is-start)
+    gate: A47 END 5 holds (tail-not-end; next START 5)
+    gate: tier manual -> manual
+    why (chapters_adapted): only Domas's strand of chs 3 and 4 is cut, not the chapters, and the pulled-forward scenes are from chs 8 and 11; medium; my ruling of 2026-12-16
+  ranking-of-kings ep 2 chapters_adapted: "~6-13 (Kage backstory 11-13; deathbed ch 8 rearranged)" -> "5 (rest), 6 (part: the beating and Apeas's spear), 7 (part: Bojji's attempt at the sword), 8 (part: Kage's pledge of friendship), 11 (from the Shadow clan's fall), 12 (part: the apple and the thief who takes Kage in), 13 (part: the man's death and Kage's wandering)"
+  ranking-of-kings ep 2 start_chapter: "6" -> "5"
+    [canon] START 6 -> 5, END 13 -> 13
+    gate: A10 START 5 holds (lead-is-start)
+    gate: A47 END 13 holds (next-not-on-end; next START 14)
+    gate: tier manual -> manual
+    why (chapters_adapted): ep 2 carries the rest of ch 5's duel, parts of chs 6, 7, 8, 12 and 13, and ch 11 from the Shadow clan's fall; medium; my ruling of 2026-12-16
+    why (start_chapter): forced by ep 2's ask: ep 2 carries the rest of ch 5's duel before ch 6, and no page sizes it as A10's exception; medium; my ruling of 2026-12-16
+  ranking-of-kings ep 3 chapters_adapted: "9-10, 13 (tail), 14-17" -> "8 (part: the will and the demon), 9-10, 13 (tail), 14-17"
+    [canon] START 14 -> 14, END 17 -> 17
+    gate: A10 START 14 holds (not-preceding)
+    gate: A47 END 17 holds (tail-not-end; next START none)
+    gate: tier manual -> manual
+    why (chapters_adapted): forced by ep 2's ask ("is ch 8 whole?"): ch 8's deathbed, will and demon are in ep 3, so its sentence gains them; medium; my ruling of 2026-12-16
+
+proposed by the verdicts, not ruled (reported, not applied):
+  a-certain-scientific-railgun ep 40: sentence_after not ruled
+  a-certain-scientific-railgun ep 40 start_chapter (repair of list 40): not ruled
+  a-certain-scientific-railgun flag for Sean, not ruled: A3 (ep 40, batch 12: chapters_adapted '18-39 (Sisters arc complete)', start_chapter 18): the Toaru wiki's S ep 16 page (archive 2025-12-15) …
+  a-certain-scientific-railgun flag for Sean, not ruled: A44 [41] names the ch-39 special only for ep 41; the special's own page (archive 2025-12-20) lists Adapted To 'S Episode 16' and 'S Episode …
+  a-certain-scientific-railgun flag for Sean, not ruled: A43 (eps 32-39 rearranged, chapters '27-39 + Index-side material'): the Toaru wiki's ch 38 page lists only S ep 16 (our 40) and ch 39 lists …
+  a-certain-scientific-railgun flag for Sean, not ruled: Ep 39 (stored '35 (tail...), 36, 37 (remainder...)'), no ask forces it: en-WP's ep 39 summary ends on the turbines disrupting the plasma and…
+  a-certain-scientific-railgun flag for Sean, not ruled: The vol 7 special 'The Iron Bridge is a Sign of Love' (鉄橋は恋の合図, printed between chs 39 and 40) is an unnumbered extra: a side_story fact to …
+  ajin-demi-human ep 13: sentence_after not ruled
+  ajin-demi-human flag for Sean, not ruled: ajin-demi-human eps 12-13, ruling A43 (graft, chapters '22-24 + later-manga material', 'village arc compressed into S1 end') and ep 12's bat…
+  ajin-demi-human flag for Sean, not ruled: ajin-demi-human ep 12: the stored '22 (opening beat, grafted)' does not match AllYourAnime's ep-13 walk, which gives ch 22's opening as Kei'…
+  beastars ep 40: sentence_after not ruled
+  blood-blockade-battlefront ep 12: could_not_settle, not ruled
+  blood-blockade-battlefront flag for Sean, not ruled: ep 12 is stored filler and still carries START 1 / END 14 and a continue (C1) of 14 from the A3 and C1 rulings of 2026-08-23 ('S1 soft ceili…
+  blood-blockade-battlefront flag for Sean, not ruled: ep 12's own type (filler) is consistent with every page read: no type flag.
+  blood-blockade-battlefront flag for Sean, not ruled: Process: kekkai-sensen.fandom.com served a Cloudflare challenge to the robots request itself, so the series' one per-episode chapter source …
+  btooom ep 12: could_not_settle, not ruled
+  btooom flag for Sean, not ruled: btooom ep 11 and ep 12 (and the stored notes on ep 12): the page figures are in vol 8's own pagination ('vol 8 pp ~54-60', 'ch 48 pp 99-117'…
+  btooom flag for Sean, not ruled: btooom ep 11 (our own words, not a page): the batch-20 verdict behind R21 gives ep 11's share of ch 48 two ways, 'ch 48 pp 99-117' in the re…
+  fairy-tail ep 155: sentence_after not ruled
+  fairy-tail ep 155 start_chapter (repair of list 155): not ruled
+  fairy-tail flag for Sean, not ruled: ep 156 (canon) stored '266': the fan wiki's ep 156 field reads 'Chapter 266 (from page 10)' (archived copy, 2026-12-09), so the neighbor's s…
+  fairy-tail flag for Sean, not ruled: ep 155's row was written by the afg writer, and animefillerguide's robots.txt refuses ClaudeBot, so I could not see whether that page prints…
+  fist-of-the-blue-sky-regenesis ep 9: could_not_settle, not ruled
+  fist-of-the-blue-sky-regenesis flag for Sean, not ruled: Ep 9 stored sentence (≈254, with 'the magatama's history' named as source content): a web-search summary of the anime's own episode guides f…
+  gantz ep 6: sentence_after not ruled
+  gantz ep 6 start_chapter (repair of list 6): not ruled
+  gantz flag for Sean, not ruled: ep 7's stored sentence '27-28 (...) + slivers of 29-30 (Hojo/stalker intro)': gantz.fandom's ch 30 page holds the Hojo/stalker bookstore sce…
+  gantz flag for Sean, not ruled: gantz.fandom's episode infoboxes for eps 5, 6 and 7 all read 'Adapted from Chapter 023 - Chapter 029' (archive captures 2025-01-21/22): the …
+  golden-kamuy flag for Sean, not ruled: ep 12's stored graft note reads "55-62 (+partial 56)": no source puts a page of ch 56 in ep 12 (the wiki's OVA 1 note says only the Barato o…
+  golden-kamuy flag for Sean, not ruled: ep 23 (stored sentence not in this context) should end "..., 135 (p.1-7), 136 (opening: the main gate, Sugimoto meets Noppera-bou)" per the …
+  golden-kamuy flag for Sean, not ruled: ep 13's bare "70" is not all of ch 70: its closing graveyard scene aired in ep 12, and its Eddie Dun book scene is not in ep 13 (ep 12's end…
+  golden-kamuy flag for Sean, not ruled: ch 63 p.1-14: OVA 3's field starts at p.15 and ep 12's field omits 63; the wiki's ep 12 trivia says Ienaga's story in the anime differs from…
+  golden-kamuy flag for Sean, not ruled: ep 25's stored "140-143" does not name ch 139's closing arrival at Karafuto, which opens ep 25 (a scrap at its head: no repair proposed, sin…
+  hajime-no-ippo-the-fighting ep 102: sentence_after not ruled
+  hajime-no-ippo-the-fighting flag for Sean, not ruled: ep 103 (stored note: 'Rising opener stitches recap + restart + flash-forward'; batch 15's words called 418 p.7-8 and 419 p.11-14 'recap sliv…
+  hajime-no-ippo-the-fighting flag for Sean, not ruled: Wiki Ippo disagrees with itself on ep 102's pages: Chapter_418 says p.16-19 and Chapter_419 says p.15-19 where Episode_26_(Season_2) says p.…
+  hajime-no-ippo-the-fighting flag for Sean, not ruled: held: archive. Every Wiki Ippo page cited here was read from web.archive.org copies of a host that answered a challenge, before the 12:20 UT…
+  heavens-lost-property ep 12: could_not_settle, not ruled
+  inuyasha ep 168: sentence_after not ruled
+  inuyasha flag for Sean, not ruled: ep 168: Rumic World's chapter guide prints 'Anime Adaptation: None' for ch 362 and ch 378 and credits ch 417 to Final Act ep 5 only (https:/…
+  inuyasha flag for Sean, not ruled: ep 169: ch 375 is credited to Final Act eps 1 and 2 (furinkan manga/38.html); ep 169 stores '375-377' bare with START 376, so its 375 would …
+  inuyasha flag for Sean, not ruled: ep 186 and ep 170: furinkan credits ch 392 to ep 19 (ours 186) and ch 411 to ep 3 (ours 170) as well as ep 1; ep 168 carries only a scene of…
+  kamisama-kiss flag for Sean, not ruled: kamisama-kiss ep 10: stored mixed; its flashback half adapts the volume-13 omake and its mixer ch 50's group date, with an opening scene pla…
+  kamisama-kiss flag for Sean, not ruled: kamisama-kiss ep 10: the stored rearranged note says 'The flashback half still grafts ~96-101 past-arc material'; that line is wrong (chs 96…
+  kingdom ep 16: could_not_settle, not ruled
+  kingdom ep 44: sentence_after not ruled
+  kingdom flag for Sean, not ruled: kingdom.fandom.com answers this client a Cloudflare challenge; its pages were read from the Internet Archive under the protocol's archive ca…
+  naruto-shippuden ep 206: sentence_after not ruled
+  naruto-shippuden ep 206 start_chapter (repair of list 206): not ruled
+  naruto-shippuden ep 455: sentence_after not ruled
+  naruto-shippuden flag for Sean, not ruled: ep 455 (stored mixed; T26/T6 record 'ep 455 stays mixed (disputed ch-678 frame)'): the archive's pages make its ch-678 tie a sliver of frame…
+  naruto-shippuden flag for Sean, not ruled: ep 207 (stored 471-473, not asked): ch 469's Ao/Fu trap (Fu's Mind Puppet Switch Cursed Seal Technique on Ao) is in ep 207 on the archive's …
+  naruto-shippuden flag for Sean, not ruled: ep 205 (not in this context): the archive's ch 468 page lists eps 205 and 206; ch 468's Kage talks and Sakura's arrival are ep 205's.
+  orange ep 13: could_not_settle, not ruled
+  orange flag for Sean, not ruled: Vol 4/5 boundary (no ask forces it): Futabasha's blurbs on k-manga give vol 4 = 『orange』第13話～第17話 and vol 5 = 第18話～最終話 (https://comic.k-mang…
+  project-arms ep 2: could_not_settle, not ruled
+  project-arms ep 42: could_not_settle, not ruled
+  project-arms ep 48: could_not_settle, not ruled
+  ranking-of-kings ep 11: could_not_settle, not ruled
+  ranking-of-kings ep 18: could_not_settle, not ruled
+  ranking-of-kings ep 19: could_not_settle, not ruled
+  ranking-of-kings ep 20: could_not_settle, not ruled
+  ranking-of-kings ep 23: could_not_settle, not ruled
+  ranking-of-kings flag for Sean, not ruled: ep 1: the stored graft note's chapters field reads '8-9 (partial)'; the one page that states chapters for ep 1 (the fandom's episode page) n…
+  ranking-of-kings flag for Sean, not ruled: ep 3: its stored sentence lacks parts the episode sources show (ch 7's healing and Hilling flashback, ch 11's opening; no ask forces them, s…
+  ranking-of-kings flag for Sean, not ruled: ep 11, evidence for a stretch of volumes only: the vol 6 blurb (chapters 69-80 on the same fandom page) reads 'Daida's life hangs in the bal…
+  ranking-of-kings flag for Sean, not ruled: Batch 15's ep 3 and ep 19-20 citations (MyAnimeList threads, sportskeeda) sit on sites whose robots.txt disallow Anthropic agents; those row…
+  ranking-of-kings flag for Sean, not ruled: Volume boundary: MangaDex's scanlator tags put vol 10 at 118-129 (+129.5 extra) and vol 11 from 130, while batch 15's notes say vol 10 = 118…
+  ranking-of-kings flag for Sean, not ruled: process: the animefillerguide.com page body (anime/ousama-ranking/) was fetched in the same command as its robots.txt, before I read that fi…
+  reborn ep 29: sentence_after not ruled
+  reborn flag for Sean, not ruled: size not established: reborn ep 29 / ch 41 is read whole by the brief's default (a parenthesis that only says what happens sizes nothing), n…
+  reborn flag for Sean, not ruled: reborn ep 29 type: stored mixed; Moegirl writes the episode's source as bare 目标41(5卷) where it marks other rows 原创+ (eps 27, 71), while the …
+  reborn flag for Sean, not ruled: reborn ep 29 note: the stored loose_parallel note ('Mixed episodes with only loose manga basis: ep 29 'possibly ch 41' (fandom)') reads ch 4…
+  relife ep 14: could_not_settle, not ruled
+  saint-seiya-knights-of-the-zodiac.json: apart (apply-w1-saint-seiya.ts), not read here
+  shadows-house ep 2: could_not_settle, not ruled
+  to-love-ru ep 44: could_not_settle, not ruled
+  vampire-knight ep 25: could_not_settle, not ruled
+  vampire-knight flag for Sean, not ruled: vampire-knight ep 26 (stored '44-46 (...)'): en-WP's Guilty ep 13 summary has Zero killing Rido ('Zero kills Rido with Bloody Rose'), and en…
+  vampire-knight flag for Sean, not ruled: vampire-knight ep 24 (stored '40'): en-WP's Guilty ep 11 summary carries Senri's recovery, a beat en-WP's chapter-cited draft places in ch 4…
+  vampire-knight flag for Sean, not ruled: The fandom wiki (vampireknight.fandom.com) answered a Cloudflare challenge on its robots file; its 43rd Night page is the likeliest single p…
+  we-never-learn-bokuben ep 15: could_not_settle, not ruled
+  we-never-learn-bokuben flag for Sean, not ruled: A3 ruling (batch 12) on ep 15 stores start_chapter 44, while the episode titles point to ch 44 being ep 14's chapter (en-WP chapter list vol…
+  we-never-learn-bokuben flag for Sean, not ruled: en-WP's chapter list prints ch 54's Japanese title as '時には、長老の誇りはXの状況に直接反対', which is not the episode's Japanese title (先人の誇りは時に[X]どもの事情と背反す…
+  world-trigger ep 73: sentence_after not ruled
+  world-trigger flag for Sean, not ruled: world-trigger ep 73 (graft note, not asked): the stored graft note's ch 136 (p.12, 18-19) rests on the wiki's ep 73 field alone ('Chapter 13…
+  world-trigger flag for Sean, not ruled: world-trigger ch 123 page count: the wiki's ch 123 page reads 'Pages 18' (https://worldtriggerwiki.com/wiki/Galopoula_2) while its ep 73 fie…
+  world-trigger flag for Sean, not ruled: world-trigger ep 72 (no ask): stored '119-121' reads 120 and 121 whole, while the World Trigger Wiki's ep 72 page gives 'Chapter 120 (page 1…
+
+[batch26 apply-w1] 15 changes on 12 positions; 0 already standing; 0 refused; 0 positions a gate answers otherwise
+  plan 99fce1250bb1
+
+To write them: npx tsx --env-file=.env.ingest scripts/ingest/research/batch26/apply-w1.ts --apply --expect-changes 15 --expect-plan 99fce1250bb1
