@@ -274,8 +274,11 @@ export type ReadingList = {
   outcome: ReadingOutcome;
   /** in the list's order: `seq` is made from it */
   rows: ReadingRow[];
-  /** a chapter the sentence mentions that this episode does not adapt; `work` where it is another work's chapter */
-  left_out: { chapter: number; why: string; work?: string | null }[];
+  /** a chapter the sentence mentions that this episode does not adapt; `work` where it is another work's chapter. Or a
+   * chapter of the source's extras the sentence names by its title alone (`the bonus chapter 'Kanna's Day Off'`): a
+   * titled entry, `chapter` null and `work` the title as the sentence writes it, character for character; it answers
+   * for no number (RM78 step 3, builder Z, decision 2) */
+  left_out: ({ chapter: number; why: string; work?: string | null } | { chapter: null; work: string; why: string })[];
   question: string | null;
   remark: string | null;
 };
@@ -542,7 +545,16 @@ function listFailures(answer: Record<string, unknown>, list: PacketList): string
   const rowChapters = new Set(asRows.map((r) => r.chapter).filter(isNum));
   const leftChapters = new Set<number>();
   leftOut.forEach((x, k) => {
-    if (!isObj(x) || !isNum(x.chapter)) { out.push(`left_out ${k + 1}: write it as { "chapter": <number>, "why": "<words>" }, with "work" where it is another work's chapter`); return; }
+    // a titled entry (builder Z, decision 2): a chapter named by its title alone, which no row can hold; it answers for no number
+    if (isObj(x) && x.chapter === null) {
+      const where = `left_out ${k + 1} (chapter null)`;
+      out.push(...extraFields(x, LEFT_OUT_FIELDS, where));
+      if (!text(x.work)) out.push(`${where}: a left_out entry with chapter null names a chapter by its title: write the title as the sentence writes it in "work"`);
+      else if (!list.sentence.includes(x.work)) out.push(`${where}: work ${JSON.stringify(x.work)} is not in the sentence; copy the title from the sentence character for character`);
+      if (!text(x.why)) out.push(`${where}: say why the episode leaves it out`);
+      return;
+    }
+    if (!isObj(x) || !isNum(x.chapter)) { out.push(`left_out ${k + 1}: write it as { "chapter": <number>, "why": "<words>" }, with "work" where it is another work's chapter, or as { "chapter": null, "work": "<the title as the sentence writes it>", "why": "<words>" } for a chapter the sentence names by its title alone`); return; }
     const where = `left_out chapter ${x.chapter}`;
     out.push(...extraFields(x, LEFT_OUT_FIELDS, where));
     if (!text(x.why)) out.push(`${where}: say why the episode leaves it out`);

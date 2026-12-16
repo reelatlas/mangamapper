@@ -660,6 +660,33 @@ describe('builder Z: a worded span written with a spaced dash is a span (decisio
   });
 });
 
+describe('builder Z: a chapter of the extras named by its title alone is left out by name (decision 2)', () => {
+  const only = (fs: string[], words: RegExp) => { expect(fs.length, fs.join(' | ')).toBe(1); expect(fs[0]).toMatch(words); };
+  const s = "12-13, the bonus chapter 'Kanna's Day Off'";
+  const read = (left_out: unknown[]) =>
+    failuresOf(packet([list(30, s)]), { series_id: 'wt', lists: [answer(30, s, [row(12, '12-13'), row(13, '12-13')], { left_out: left_out as ReadingList['left_out'] })] });
+  it('a titled entry passes, and answers for no number', () => {
+    expect(read([{ chapter: null, work: "Kanna's Day Off", why: 'the bonus chapter is ep 31' }])).toEqual([]);
+    expect(read([{ chapter: null, work: "the bonus chapter 'Kanna's Day Off'", why: 'held to ep 31' }])).toEqual([]);
+    // it answers for no number: a chapter the sentence names is still a row or a numbered entry
+    only(failuresOf(packet([list(30, s)]), { series_id: 'wt', lists: [answer(30, s, [row(12, '12-13')], { left_out: [{ chapter: null, work: "Kanna's Day Off", why: 'x' }] })] }), /the sentence names 13, neither a row nor left out/);
+  });
+  it('fails where work is not in the sentence character for character', () => {
+    only(read([{ chapter: null, work: "Kanna's day off", why: 'x' }]), /left_out 1 \(chapter null\): work "Kanna's day off" is not in the sentence/);
+    only(read([{ chapter: null, work: 'Kanna’s Day Off', why: 'x' }]), /is not in the sentence; copy the title/);
+  });
+  it('fails where chapter is null and work is missing, empty, or not words', () => {
+    only(read([{ chapter: null, why: 'x' }]), /left_out 1 \(chapter null\): a left_out entry with chapter null names a chapter by its title/);
+    only(read([{ chapter: null, work: '', why: 'x' }]), /names a chapter by its title/);
+    only(read([{ chapter: null, work: null, why: 'x' }]), /names a chapter by its title/);
+    only(read([{ chapter: null, work: "Kanna's Day Off" }]), /left_out 1 \(chapter null\): say why the episode leaves it out/);
+    only(read([{ chapter: null, work: "Kanna's Day Off", why: 'x', volume: 2 }]), /the field "volume" is not in the contract/);
+  });
+  it('a numbered entry is held as before', () => {
+    only(read([{ chapter: 'bonus', why: 'x' }]), /left_out 1: write it as \{ "chapter": <number>/);
+  });
+});
+
 describe('the fix round on 98fd501d: the check (decisions 1 to 3)', () => {
   const only = (fs: string[], words: RegExp) => { expect(fs.length, fs.join(' | ')).toBe(1); expect(fs[0]).toMatch(words); };
   const read = (s: string, rows: ReadingRow[], left_out: ReadingList['left_out'] = []) =>
