@@ -4,7 +4,9 @@
 // 2026-12-14-rm79, the source status Discontinued (RM79), by scripts/restructure/labels-baseline-2026-12-14-rm79.ts; then
 // 2026-12-15-continue, the continue point's words (RM58 rows L1 to L9, Sean's calls of 2026-12-13 to 2026-12-15) and
 // RM79's how line, by scripts/restructure/labels-baseline-2026-12-15-continue.ts; then 2026-12-15-rows, the stored words
-// of the new table episode_chapters (RM78, its calls 1 to 3), by scripts/restructure/labels-baseline-2026-12-15-rows.ts.
+// of the new table episode_chapters (RM78, its calls 1 to 3), by scripts/restructure/labels-baseline-2026-12-15-rows.ts;
+// then 2026-12-16-read-from, the question "Where was it read?" named Read from (RM80 row 6, Sean's yes of 2026-12-16), by
+// scripts/restructure/labels-baseline-2026-12-16-read-from.ts.
 // The words are Sean's, so a record that drifts from the baseline fails here until the baseline itself is moved on his word.
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -253,11 +255,21 @@ describe('resolveStored', () => {
     for (const w of EPISODE_CHAPTER_WRITERS) expect(resolveStored('episode_chapters', 'written_by', w), w).toEqual(resolveStored('chapter_anchors', 'source', w));
   });
 
-  it('knows scan_reader as a Source value, and an empty source_kind as left empty', () => {
-    expect(resolveStored('episode_chapters', 'source_kind', 'scan_reader')).toEqual({ kind: 'lands', targets: [{ question: 'source', value: 'scan_reader' }], who: 'rule' });
-    expect(valueOf('source', 'scan_reader')).toMatchObject({ label: 'Scan reader', means: 'A scanned copy of the source, read to check a page', agreedAt: 'RM78' });
+  it('knows scan_reader as a Read from value, and an empty source_kind as left empty', () => {
+    expect(resolveStored('episode_chapters', 'source_kind', 'scan_reader')).toEqual({ kind: 'lands', targets: [{ question: 'read_from', value: 'scan_reader' }], who: 'rule' });
+    expect(valueOf('read_from', 'scan_reader')).toMatchObject({ label: 'Scan reader', means: 'A scanned copy of the source, read to check a page', agreedAt: 'RM78' });
     expect(resolveStored('episode_chapters', 'source_kind', null)).toEqual({ kind: 'left_empty' });
     expect(OUTSIDE.find((o) => o.table === 'episode_chapters' && o.column === 'source_kind')?.how).toBe('Where the row was read is not stored yet');
+  });
+
+  // RM80 row 6 (Sean's yes of 2026-12-16): "Source" is only the work an anime adapts; where a fact was read is Read from
+  it('names the question "Where was it read?" Read from, its stored words unchanged, and Source type kept (RM80 row 6)', () => {
+    expect(question('read_from')).toMatchObject({ name: 'Read from', asks: 'Where was it read?', block: 'Any stored value' });
+    expect(question('source')).toBeUndefined();
+    expect(LABEL_QUESTIONS.filter((q) => q.name === 'Source')).toEqual([]);
+    expect(question('source_type')?.name).toBe('Source type');
+    expect(resolveStored('chapter_anchors', 'source', 'afg')).toEqual({ kind: 'lands', targets: [{ question: 'read_from', value: 'anime_filler_guide' }], who: 'rule' });
+    expect(resolveStored('episode_chapters', 'source_kind', 'anime_filler_list')).toEqual({ kind: 'lands', targets: [{ question: 'read_from', value: 'anime_filler_list' }], who: 'rule' });
   });
 
   it('reads the boolean reshown as its value: true is Re-shown, false says nothing (RM78 call 3)', () => {

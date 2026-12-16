@@ -1,5 +1,5 @@
 // RM78 step 1: the words of episode_chapters, held to the migration that made the table, check for check, and to the
-// labels registry the Source and Certainty lists are taken from (read only; the registry is not changed here).
+// labels registry the source_kind and Certainty lists are taken from (read only; the registry is not changed here).
 import { readFileSync, readdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
@@ -65,9 +65,10 @@ describe('RM78: the words of episode_chapters', () => {
     expect(newestCheck(ALL, 'chapter_anchors', 'chapter_anchors_source_check', 'source').sort()).toEqual([...EPISODE_CHAPTER_WRITERS].sort());
   });
 
-  // since the labels baseline 2026-12-15-rows the registry's Source question has Scan reader, last, as the list has it
-  it("takes the Source list from the registry's Source question, scan_reader included", () => {
-    const source = question('source')!.values.filter((v) => v.status !== 'retired').map((v) => v.key);
+  // since the labels baseline 2026-12-15-rows the registry's Read from question (named Source until RM80 row 6) has Scan
+  // reader, last, as the list has it
+  it("takes the source_kind list from the registry's Read from question, scan_reader included", () => {
+    const source = question('read_from')!.values.filter((v) => v.status !== 'retired').map((v) => v.key);
     expect([...EPISODE_CHAPTER_SOURCE_KINDS]).toEqual(source);
   });
 
@@ -76,7 +77,7 @@ describe('RM78: the words of episode_chapters', () => {
   });
 
   it('lands each writer where the registry lands chapter_anchors.source', () => {
-    const source = question('source')!.values;
+    const source = question('read_from')!.values;
     const certainty = question('certainty')!.values;
     for (const writer of EPISODE_CHAPTER_WRITERS) {
       const own = (v: (typeof source)[number]) => v.stored.some((s) => s.table === 'chapter_anchors' && s.column === 'source' && s.key === writer);

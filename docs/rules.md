@@ -109,7 +109,7 @@
 - `T31` No-instrument shape: originals enter, publish by ruling — aka `no-instrument shape`, `the no-instrument shape`, `the no-instrument family`, `originals`, `no instrument`, `newIp`, `new IP`, `the partition`, `source families`, `OTHER_SOURCES`, `other family`, `airing-other`, `popular-other`, `upcoming-other`, `isNoInstrumentSource`, `seedRelationHold`
 - `T32` Discontinued: a source that stopped without an ending — aka `Discontinued`, `discontinued`, `source status Discontinued`, `stopped without an ending`, `SOURCE_STATUS_OVERRIDES`, `ruled source status`, `mangaStatusFor`, `heal-source-status`, `the ten-year line`
 
-**N — Numbering, counts & chapter spaces** (32)
+**N — Numbering, counts & chapter spaces** (33)
 - `N1` Episode-floor invariant — aka `episode-floor invariant`, `episode floor`, `floor rule`, `EXTRAS_ADOPTED`
 - `N2` Lone-row overshoot is a typo candidate — aka `floor-rule typo lesson`, `eyeshield-21 155 lesson`
 - `N3` The community-consensus episode count is the truth — aka `community-count rulings`, `community-count rule`, `community count rule`, `numbered-vs-event rule`, `COMMUNITY_COUNT_OVERRIDES`
@@ -142,6 +142,7 @@
 - `N33` Every non-main entry carries its reasoning in data — aka `research-logged non-main entries`, `non-main entries carry the why`
 - `N34` Episode totals derive, then floor, then cap — aka `episode totals derivation`
 - `N35` Ruled chapter space: a proven numbering beats AniList totals — aka `ruled chapter space`, `chapter space override`, `CHAPTER_SPACE_OVERRIDES`, `ruledChapterSpace`, `totals re-base`, `propagated scalar`, `the 260-that-is-255 class`, `sourceShifts`, `source chapter shift`, `chapter shift`, `toRuledChapter`, `printed numbering`, `the reading edition`
+- `N36` A chapter total is the main story's last chapter number — aka `what a chapter total counts`, `last printed number`, `unnumbered final chapter`, `最終話`, `chapter 0 not counted`, `after-story volume`, `scope ruling of a total`
 
 **I — Identity, franchise & structure** (48)
 - `I1` Our slug is the identity — aka `identity`, `our slug is identity`, `canonical identity is ours`, `own-slug identity`
@@ -2004,7 +2005,21 @@ series.total_chapters / total_volumes default to AniList's values (scoped by I36
 - audit: `ruling_violation`
 - witnesses: dragon-quest-the-adventure-of-dai, fist-of-the-blue-sky-regenesis, to-the-abandoned-sacred-beasts
 - aliases: ruled chapter space, chapter space override, CHAPTER_SPACE_OVERRIDES, ruledChapterSpace, totals re-base, propagated scalar, the 260-that-is-255 class, sourceShifts, source chapter shift, chapter shift, toRuledChapter, printed numbering, the reading edition
-- see: N3, N1, I36, P8, G37
+- see: N3, N1, I36, P8, G37, N36
+
+### N36 · A chapter total is the main story's last chapter number
+
+The total is the number of the main story's last chapter: a final chapter the publisher prints without a number takes the next number; a prologue or a chapter 0 is not counted (the total is a chapter number, not a count of installments); extras printed in the volumes are not counted. An after-story, side story or sequel the publisher numbers on from the main story is outside the total and named in the ruling's reason (it is a work of its own, so a later mapping can count in it); a numbered chapter of the main story printed only in a volume counts.
+
+*Why:* RM82: of 53 totals read against the publisher in two waves, 41 differed from AniList's, and ten publishers print the final chapter unnumbered (Rave Master "RAVE:295" then 最終話; Blade of the Immortal 第二百五幕 then 最終幕, after an unnumbered 序幕), so two honest researchers gave two totals until the reading was one rule. Komi Can't Communicate: コミュ500 is printed in the last volume only and counts (500); Dr. STONE's volume 27 and Masamune-kun's Revenge's volume 11 are after-stories outside the total.
+
+- ruled Sean 2026-12-16 (docs/FINDINGS.md ▸ Eighth pass, calls 17 and 18; docs/restructure/2026-12-15-rm82/wave2/BRIEF.md)
+- layer **process**
+- enforced: [lib/rulings/chapter-spaces.ts#CHAPTER_SPACE_OVERRIDES](../scripts/ingest/lib/rulings/chapter-spaces.ts) · [.claude/agents/research-agent.md](../.claude/agents/research-agent.md)
+- audit: `anchor_beyond_display_total`
+- witnesses: rave-master, blade-of-the-immortal-ona, kimi-ni-todoke-from-me-to-you, komi-cant-communicate, dr-stone, masamune-kun-s-revenge
+- aliases: what a chapter total counts, last printed number, unnumbered final chapter, 最終話, chapter 0 not counted, after-story volume, scope ruling of a total
+- see: N35, N22
 
 ## I — Identity, franchise & structure
 
@@ -4524,6 +4539,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - AFL-range merge rule → `I32`
 - AFL/AFG advisory → `T4`
 - aflAnimeCanon → `T27`
+- after-story volume → `N36`
 - agent contract → `R8`
 - agent is read-only → `R22`
 - air date override pass → `G53`
@@ -4693,6 +4709,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - chain_source → `T26`
 - chain_source_unmapped → `T26`
 - change detection before download → `G15`
+- chapter 0 not counted → `N36`
 - chapter floor → `N26`
 - chapter overlap never proves filler → `T7`
 - chapter shift → `N35`
@@ -5124,6 +5141,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - land and checkpoint → `P13`
 - large_diff → `G10`
 - large-diff hold → `G10`
+- last printed number → `N36`
 - lastChapterNumber → `N29`
 - latest not total → `N25`
 - latest_known floor → `G38`
@@ -5492,6 +5510,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - Santen Sensou-hen lesson → `I35`
 - save point → `P28`
 - scope leakage → `I36`
+- scope ruling of a total → `N36`
 - scope-audit gate → `I24`
 - scope-consumed → `G35`
 - scope-consumed refusal → `G35`
@@ -5789,6 +5808,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - typing precedence → `T4`
 - typing vocabulary → `T2`
 - universal MU targeting → `G39`
+- unnumbered final chapter → `N36`
 - unresolved disagreement → `R17`
 - unverified_share → `T28`
 - upcoming-other → `T31`
@@ -5835,6 +5855,7 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - weight not kind → `T26`
 - weight-bearing tie → `T26`
 - weightless sliver → `T28`
+- what a chapter total counts → `N36`
 - what is this episode's job → `T28`
 - When They Cry case → `G44`
 - who mints the grid → `G59`
@@ -5860,9 +5881,10 @@ run-roster.ts runs a roster's standard entries in the listed order, and every st
 - zone-acknowledged → `A7`
 - zone-acknowledged marker → `A7`
 - zone-level only → `R13`
+- 最終話 → `N36`
 
 ## Scoreboard
 
-- rules: 297 (live 282, planned 7, superseded 8)
+- rules: 298 (live 283, planned 7, superseded 8)
 - live data rules with no audit class (the automation backlog): 80
-- by layer: writer 153 · display 23 · both 35 · process 86
+- by layer: writer 153 · display 23 · both 35 · process 87
