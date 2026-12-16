@@ -59,7 +59,9 @@ line after it. Never point Sean at the file for the baseline.**
    corrections → `EPISODE_TYPE_OVERRIDES` (`T6`); air dates →
    `AIR_DATE_OVERRIDES` (`G53`); real broadcast-order deviations →
    `AIRDATE_ORDER_ACK` (`G54`); counts → `COMMUNITY_COUNT_OVERRIDES`
-   (`N3`); numbering → `SOURCE_NUMBERING_SHIFTS` (`N11`) — all under
+   (`N3`); numbering → `SOURCE_NUMBERING_SHIFTS` (`N11`); chapter totals →
+   `CHAPTER_SPACE_OVERRIDES` (`N35`); a source status →
+   `SOURCE_STATUS_OVERRIDES` (`T22`), moved onto rows by heal-source-status — all under
    `lib/rulings/`, never a direct row write. Deletions cite `A1`/`A6`;
    curated anchors/continues cite `A24`/`C5`; a repair on a derivation-tier
    row flips the source to manual (`P8`). CONTINUES ARE DERIVED (`C2` amended
@@ -97,7 +99,7 @@ ruled), add it to `lib/rulings/index.ts`, move the script to
 
 ## Traps this pipeline has actually hit
 
-- **An EVENT roster script runs only on its trigger, after you have READ it, with `--dry-run` first where it has one — and a script with no dry-run is never assumed to have one** (INCIDENT-2026-09-05, `P40`): `audit-titles.ts` was run to apply one exclusion and deleted six series through a cascade against a stale fixture index; `afg-expansion.ts` has no dry-run and created a series when the flag was passed. Never run a script for its side effect; find the ruling map its job belongs to.
+- **An EVENT roster script runs only on its trigger, after you have READ it, with `--dry-run` first where it has one — and a script with no dry-run is never assumed to have one** (INCIDENT-2026-09-05, `P40`): `audit-titles.ts` (now `history/audit-titles-RETIRED-2026-09-05.ts`) was run to apply one exclusion and deleted six series through a cascade against a stale fixture index; `afg-expansion.ts` has no dry-run and created a series when the flag was passed. `wiki-episodes-backfill.ts` HAS one since 2026-09-07 (`--dry-run`): its first catalog run refused a wrong +14 lock on re-zero that a live run would have written — use it before every event run. Never run a script for its side effect; find the ruling map its job belongs to.
 - **A confirmed default lands as a T6 PIN, never as a no-op** (batch 24 wave 1, 2026-09-07 — the S3 verifier): `type_default_unclassified` retires only on a T6 pin or an AFL number, and `deriveVisibility` publishes on the pin, so a lane-T verdict's "CONFIRMED AS STORED" entry goes into EPISODE_TYPE_OVERRIDES with the verdict as its reason — that is the class's retirement path for a season AFL never lists.
 - **A curated note never leads with a healer prefix** (batch 23 apply + the curated conversion, 2026-09-08): `C7`'s outcome check (`curatedOverwritten`) reads the note's PREFIX — a manual row whose note starts with 'C2 walk (2026-09-07)' (or the old parity shapes) lists as a ruling violation. Lead a curated or converted note with its own marker ('CURATED (…)', 'CONVERTED to the walk (…)') and keep the walk's text behind it; the first conversion run put the walk prefix first and lit 179 violations.
 - **The healer owns continues; the apply writes facts** (`C2` amended 2026-09-07 — supersedes the T24-landing line 'a continue equal to the END is derived'): an open END (kind open) IS stored, by the healer, from the span's page split and the next row's START; a value equal to END + 1 is never stored. The apply never restates what the walk derives — dry-run the healer on the series after the anchors land and read its lines as the continue proposal.
@@ -121,7 +123,7 @@ ruled), add it to `lib/rulings/index.ts`, move the script to
 - **A missed edge deploy ships silent drift** (`P3`): any `lib/` change in
   the apply → rebuild + deploy every bundle; `npm run system:census` proves the
   bundles are current.
-- **Deploy edges OFF the cron minutes** (2026-09-07): the §12.155 deploy landed at :40, the hourly refresh-afl's minute, and killed that invocation mid-run (run_stuck; heal-stuck-runs marks it). Check `supabase/migrations/*refresh_cron*` for the schedule and deploy between runs.
+- **Deploy edges OFF the cron minutes** (2026-09-07): the §12.155 deploy landed at :40, the hourly refresh-afl's minute, and killed that invocation mid-run (run_stuck; heal-stuck-runs marks it). The minutes are in the consolidate skill ▸ "2. Lib → edges"; deploy between runs.
 - **A one-shot migration must be keyed PER ROW, never on a sentinel value** (`N22`, batch 20 wave 2): the saint-seiya −1 migration was guarded on v8's end, so rows applied afterwards in the old space (batch 17's 43-72) were never touched and nothing tripped for two days. Stamp a marker on every migrated row and select on its ABSENCE; prove the outcome with a census class (`anchor_volume_mismatch`: stored volume vs the boundary table's volume for the chapter).
 - **File-driven apply + a curated overlay beats hand-copied maps at scale** (117 anchors in wave 2): the verdict JSON is the record set, the overlay (`ANCHOR_OVERRIDE` / `CONTINUE_OVERRIDE` / `*_REJECT` / `*_DROP`) is the ruling — every deviation from the file is a keyed entry with its reason, and the dry run prints "(overlay)" beside each one.
 - **Per-episode ruling maps must MERGE entries for the same series** (`toMergedRecord`, 2026-08-27): `toRecord` was last-wins, so a batch-20 golden-kamuy title entry silently lost to batch 19's 45/46 — the tell was the healer's count ("17 ruled rows checked" where 37 were ruled). Read the assert counts as the outcome check after every map edit.
@@ -132,7 +134,10 @@ ruled), add it to `lib/rulings/index.ts`, move the script to
 - **A continue on a row whose anchor the same apply deletes lands NOTHING**
   (wave 6, regenesis): `writeCuratedContinue` UPDATEs chapter_anchors by
   (series, episode) and raises no error on a missing row. Place the continue
-  on the surviving terminal row — the verifier caught it pre-apply.
+  on the surviving terminal row — the verifier caught it pre-apply. Move it
+  by `CONTINUE_MOVE` (wave 9 erased: the verdict placed the continue on ep 12,
+  whose mu anchor was deleted under A1; the overlay moved it to the surviving
+  terminal row 11). Read every deletion against every continue before the dry run.
 - **An A45 retirement can collide with a standing T26 ruling** (wave 5, 2026-08-28):
   the gate refuses the healer's own re-insert (dragon-ball-super 78
   `rearranged`). Right fix: update the STANDING_ANNOTATIONS entry to the
@@ -150,7 +155,6 @@ ruled), add it to `lib/rulings/index.ts`, move the script to
 - **Row-less landings are legal by ruling (A42, wave 8)**: an anchor on a row AFL has not staged (orient's EMPTY page, one-piece-log 7-21) lands and is listed under `anchor_without_row`; the display synthesizes the row. Never mint the row from research in the apply — a row lineage is a G57 decision.
 
 - **A row-less entry interpolates between its anchors** (wave 9, cells-at-work-code-black): landing a finale anchor plus one frontier anchor on an entry with ZERO episode rows rendered a false back-jump (`verify-series-display` FAIL: "ep 10 starts ch 10 below ep 9's 17") because the synthesized rows in between were interpolated across a reorder. On a row-less entry land the whole verified map with `rearranged` on the jump row, or nothing — never two anchors across a reorder.
-- **A continue on a row whose anchor the same apply deletes lands NOTHING — move it** (`CONTINUE_MOVE`, wave 9 erased: the verdict placed the continue on ep 12, whose mu anchor was deleted under A1; the overlay moved it to the surviving terminal row 11). Read every deletion against every continue before the dry run.
 - **A back-jump anchor's continue is the walk's** (shippuden 112, 2026-09-03; superseded 2026-09-07 by `C2` amended): land the anchor + `rearranged` and let heal-coverage-continues derive the continue (the first chapter not finished so far, the already-adapted stretch named in the generated note); a curated continue is for page-level facts only.
 - **A retyped position-less row past the last anchor needs its A44 entry in the same apply** (erased ep 12 → mixed): `frontier_tail_null` lists a canon/mixed row past the terminal that renders null; the ruling that makes it honest is `ANCHOR_SUPPRESSED` (A44), not an anchor.
 

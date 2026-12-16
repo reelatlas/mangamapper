@@ -48,7 +48,8 @@ Two modes:
 - Every writer goes through the shared gates: episodes via
   `filterEpisodeRows` (`N13`/`T6`/`G53`), anchors via `syncAnchors` /
   `applyMuFrontier` / `applyContinua` (`A24`, `G32`, `G22`), totals via
-  `applyEpisodeFloor` (`N1`). A NEW writer found without gates is wired
+  `applyEpisodeFloor` (`N1`), source status and totals through `mangaStatusFor`
+  on every resolved path (`G61`). A NEW writer found without gates is wired
   through the lib, never inline (`P2`). Repairs on derivation-tier rows flip
   the source to manual (`P8`).
 
@@ -66,16 +67,8 @@ they are DEPLOYED is read, never assumed.
   disconnected and revoked; the push of 07:29:40 UTC was followed by no deploy). Order: the migrations
   (`supabase db push --remote --dry-run`, then `--yes`; `--include-all` for one dated before the last applied),
   the deploy command, one real run read back (`select public.invoke_edge_refresh('refresh-mu');` through
-  `supabase db query --remote --yes`, then its `ingest_runs` row), then the push. The next bullet is the record
-  of how it stood before.
-- **Until 2026-12-13, a push to `main` that carried a rebuilt bundle had deployed it** (2026-12-08: the push of `6a1f2742` at
-  12:26:41 UTC, all five functions updated at 12:26:59 UTC, no deploy command run; what does it is not
-  confirmed, `docs/architecture.md` §5 "How a bundle reaches production"). So the commit that holds a rebuilt
-  bundle is treated as the deploy: the read-before below happens BEFORE THE PUSH, the push stays off the cron
-  minutes, and a bundle that must not go live yet stays off `main`. After the push, read
-  `supabase functions list --remote=ysjnqbnbtftjdepovpkt`: the five show an updated time after the push. If
-  they do not, the command below deploys them.
-
+  `supabase db query --remote --yes`, then its `ingest_runs` row), then the push. How it stood before is the
+  record in `docs/architecture.md` §5 "How a bundle reaches production".
 - **The command** (Supabase CLI 3.5, from the repo root, the project linked; run twice on 2026-12-13):
   `supabase functions deploy --remote --yes refresh-afl refresh-afg refresh-anilist refresh-mu refresh-discovery`.
   A change to the hosted project needs `--yes`; without it the CLI answers with a consent error and does nothing.
@@ -110,11 +103,9 @@ oldest-first puller: check `changed_at` vs `fetched_at` by day when a source
 
 ## 4. Healers — `npm run heal`
 
-- **An EVENT roster script runs only on its trigger, after you have READ it, with `--dry-run` first where it has one — and a script with no dry-run is never assumed to have one** (INCIDENT-2026-09-05, `P40`): `audit-titles.ts` was run to apply one exclusion and deleted six series through a cascade against a stale fixture index; `afg-expansion.ts` has no dry-run and created a series when the flag was passed. `wiki-episodes-backfill.ts` HAS one since 2026-09-07 (`--dry-run`): its first catalog run refused a wrong +14 lock on re-zero that a live run would have written — use it before every event run. Never run a script for its side effect; find the ruling map its job belongs to.
+- **An EVENT roster script runs only on its trigger, after you have READ it, `--dry-run` first** (`P40`): the full trap is in the apply-batch skill ▸ "Traps this pipeline has actually hit".
 
-Runs the HEAL roster's standard entries in order (`P20`): scopes, continua,
-coverage (self-healing), volume boundaries, assert-overrides (`T6`/`G53`),
-the coverage walk's continues (`C2` amended 2026-09-07 — heal-coverage-continues), watch order, relations, flag cleanup. Event
+Runs the HEAL roster's standard entries in order (`P20`; `npm run heal -- --list` prints them). Event
 healers are listed by `npm run heal -- --list`; run one only on its trigger.
 If numbering/type rulings changed: re-run `resolveSeries` for the affected
 series (stale-zone healing).
@@ -158,8 +149,7 @@ series (stale-zone healing).
 
 - Episode-level display reads only the hydrated series (`P37`); incomplete
   data degrades gracefully (`P6`), never NaN.
-- `npx tsc -b --noEmit` (`scripts/` is in the graph), `npm run lint`,
-  `npm test`, `npm run build` (`P27`). Regenerate
+- The Profile's `gate:` line (`CLAUDE.md`), every step (`P27`). Regenerate
   `src/integrations/supabase/types.ts` after any migration.
 
 ## 8. Save point — write STATE last

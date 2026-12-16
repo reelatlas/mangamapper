@@ -71,6 +71,13 @@ see docs/rules.md.
   jsonb until a feature earns its promotion.
 - Anything a writer will not commit to becomes a row in `ingest_flags` — the
   confirm queue — with enough jsonb detail to rule on without re-scraping.
+- **The labels registry** (`scripts/ingest/lib/labels/`, RM58 wave 4b stage
+  1): every stored word by table and column with its label, held to a frozen
+  baseline (`LABELS_BASELINE`, moved only by a kept
+  `scripts/restructure/labels-baseline-<date>.ts`), rendered to
+  `docs/labels.md` by `gen-labels.ts`. The census's `label_outside_list`
+  class reads it, and `lib/episode-chapters.ts`'s test holds its lists to it;
+  the app does not read it yet (stage 2 switches the readers).
 - **The standing gate on side-source rows (T26, 2026-09-05).** A licence is
   not adoption: a canon / mixed row whose only source tie is an unadopted
   `side_source` is FILLER by default. One predicate
@@ -179,10 +186,13 @@ Three lanes carry airing shows, all on the crons (`docs/runbook.md`):
   commit that changes a built bundle is treated as a deploy the moment it
   is pushed to `main`: what the new code requires of
   production is read before the push, the push stays off the cron minutes,
-  and `supabase functions list` is read after it. The evidence:
+  a bundle that must not go live yet stays off `main`, and `supabase
+  functions list` is read after it (the five show an updated time after the
+  push; if they do not, the command deploys them). The evidence:
   changelog §12.161's added line.
-- **Secrets for scripts**: `SUPABASE_URL` + `SUPABASE_SECRET_KEY` from the
-  gitignored `.env.ingest`; no AniList/AFL/AFG credentials exist at all.
+- **Secrets for scripts**: `SUPABASE_URL` + `SUPABASE_SECRET_KEY` +
+  `INGEST_CONTACT` from the gitignored `.env.ingest` (and the API keys the
+  Access table names); no AniList/AFL/AFG credentials exist at all.
 - **Every request to a source** (2026-12-12, RM58 call 10 and fix 3; `G16`)
   goes through `lib/request.ts#request`, in a script and in an edge
   function alike: the User-Agent `mangaMapper/<version> (ingest; contact:
@@ -229,13 +239,13 @@ Identity:
 
 Canonical (anon `SELECT` via RLS):
 
-- `series` — one row per canonical series: its names (`title`, `title_english`, `title_native`, `title_romanized`) and origins (`origin_country`, `source_origin_country`, ISO codes; RM59, §12.165; each named for the value, never its source, not AniList's `romaji` or `countryOfOrigin`, the countries ISO 3166-1 alpha-2 held by check constraints, so the next source fills the same column: RM58, kit B56), `short_names` (the 2–6 character abbreviations among AniList's synonyms, `lib/names.ts#shortNamesOf`; RM60, §12.166), AniList tier-1/2 metadata, cover + `cover_color`, manga link + totals, `latest_known_chapters`, `mapping_mode`, `asterisk_review`, `search_text` (every name the series answers to).
+- `series` — one row per canonical series: its names (`title`, `title_english`, `title_native`, `title_romanized`) and origins (`origin_country`, `source_origin_country`, ISO codes; RM59, §12.165; each named for the value, never its source, not AniList's `romaji` or `countryOfOrigin`, the countries ISO 3166-1 alpha-2 held by check constraints, so the next source fills the same column: RM58, kit B56), `short_names` (the 2–6 character abbreviations among AniList's synonyms, `lib/names.ts#shortNamesOf`; RM60, §12.166), AniList tier-1/2 metadata, cover + `cover_color`, manga link + totals, `manga_status` (publishing / finished / hiatus / discontinued / none, `T22`; §7), `latest_known_chapters`, `mapping_mode`, `asterisk_review`, `search_text` (every name the series answers to).
 - `series_components` — every AniList entry a series is built from: season order, episode ranges in the series' continuous numbering, `kind` (season/movie/ova/special), `watch_position`, `air_date`.
 - `series_relations` — typed links between canonical series (sequel/prequel/side_story/spin_off/alternative/remake). Rewritten whole by `relations.ts` through `replace_series_relations`, one transaction (RM58 fix 5).
 - `series_scopes` — the range of the source manga an entry owns (chapter/volume start–end) when several series share one manga.
 - `episodes` — pk (series_id, number); `type` check-constrained to the three tokens (canon / mixed / filler, `three_standings`); title/air date.
-- `chapter_anchors` — per-episode ep↔chapter record with `source` provenance (afg / afg-continua / mu / wiki / manual / research): `chapter` (END), `start_chapter`, `chapters_adapted`, `volume`, `note`, and the continue-read fields `continue_chapter` / `continue_kind` / `continue_note`.
-- `episode_chapters` — RM78 (my yes of 2026-12-15, `docs/restructure/2026-12-14-rm78/DESIGN.md` §2): one row a chapter an episode (or a film, an OVA by `watch_position`) touches, in its list's order (`seq`): `chapter` (numeric; empty only on a row a `volume` names whole, which a check requires), `work` (empty means the series' own source; never an empty string), `extent` (whole / shortened / partially_adapted / few_pages / moved_scene), pages, `reshown` + `first_episode`, `note`, and who owns it (`written_by`), where it was read (`source_kind`), how sure (`certainty`), its `verdict`. Its words live in `lib/episode-chapters.ts`, held to the checks by its test. Filled by `convert-episode-chapters.ts` (step 2: a list whose every entry is plain and that no other rule holds, written whole; every other list waits for step 3); **nothing reads it yet** (step 4).
+- `chapter_anchors` — per-episode ep↔chapter record with `source` provenance (afg / afg-continua / mu / wiki / manual / research): `chapter` (END), `start_chapter`, `chapters_adapted`, `volume`, `note`, and the continue-read fields `continue_chapter` / `continue_kind` / `continue_note` / `continue_source` (who owns the continue: manual / healer / source).
+- `episode_chapters` — RM78 (my yes of 2026-12-15, `docs/restructure/2026-12-14-rm78/DESIGN.md` §2): one row a chapter an episode (or a film, an OVA by `watch_position`) touches, in its list's order (`seq`): `chapter` (numeric; empty only on a row a `volume` names whole, which a check requires), `work` (empty means the series' own source; never an empty string), `extent` (whole / shortened / partially_adapted / few_pages / moved_scene), pages, `reshown` + `first_episode`, `note`, and who owns it (`written_by`), where it was read (`source_kind`), how sure (`certainty`), its `verdict`. Its words live in `lib/episode-chapters.ts`, held to the checks by its test. Filled by `convert-episode-chapters.ts` (its rules `lib/episode-chapters-convert.ts`, its write `lib/episode-chapters-write.ts`; step 2: a list whose every entry is plain and that no other rule holds, written whole; every other list waits for step 3); **nothing reads it yet** (step 4).
 - `episode_annotations` — first-class non-linear facts per episode (rearranged, graft, partial, divergence, …) with their evidence.
 - `series.source_relation` — I40 (2026-08-28): `adaptation` | `parallel` | NULL (no source). HOW the anime stands to its linked work; derived by the resolver / heal-source-kinds from `lib/rulings/source-relations.ts` (a parallel series' manga link is part of the ruling — AniList has no ADAPTATION edge for it).
 - `series_arcs` — A46: the arc-grain correspondence (`shared` | `anime_only` | `manga_only` | `side_source`, episode + chapter ranges, note); ruled rows mirrored from `lib/rulings/arcs.ts` by assert-overrides; must partition 1..N on a parallel series.

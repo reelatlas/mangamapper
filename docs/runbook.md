@@ -6,8 +6,10 @@ what audits, and how a new source enters. Rules are cited by ledger id only
 history is in `docs/changelog.md`.
 
 All scripts run as `npx tsx --env-file=.env.ingest scripts/ingest/<script>.ts`
-from the repo root (`.env.ingest` = `SUPABASE_URL` + `SUPABASE_SECRET_KEY`,
-gitignored; regenerate via `supabase projects api-keys`).
+from the repo root (`.env.ingest` = `SUPABASE_URL` + `SUPABASE_SECRET_KEY` +
+`INGEST_CONTACT`, the contact every request carries, without which no request
+is sent (`docs/architecture.md` §5), plus the source keys the Access table
+names; gitignored; the Supabase pair regenerated via `supabase projects api-keys`).
 
 ---
 
@@ -99,6 +101,10 @@ annotated series with none, is the standard healer `heal-asterisk-review.ts`),
 (dedupe). Shared rule logic lives in `lib/` only — scripts and edge functions
 consume the same functions, so a rule fix lands everywhere at once.
 
+The classes' predicates are pure functions in `lib/census-checks.ts` and
+`lib/census-map.ts`, each with its test; `audit-ui-truth` only reads the
+database, hands the rows to them and prints.
+
 Every class `audit-ui-truth` prints carries its kind from
 `lib/census-kinds.ts` (violation, queue or listing); its closing lines total
 each kind, and a class with no kind fails the run by name (RM58 fix 6a).
@@ -130,14 +136,16 @@ and files no flag. So a write a script forgot to guard comes back as an error
 and never reaches the database. The same holds for any script run by hand
 with `--dry-run`.
 
-Healers added in the restructure phase (2026-08-26), all standard:
-`heal-source-kinds.ts` (`T25` — source_type re-derived from staging), `heal-names-origins.ts` (RM59 — the romanized title and both origins re-derived from staging),
+Healers added since the restructure phase (2026-08-26), all standard:
+`heal-source-kinds.ts` (`T25` — source_type re-derived from staging), `heal-source-status.ts` (RM79, `T22` / `G61` — the source status and the totals over standing rows, the totals left out by `--status-only`), `heal-names-origins.ts` (RM59 — the romanized title and both origins re-derived from staging),
+`heal-retired-continue-kinds.ts` (`C6` — a curated continue on a retired kind restamped `walk`; runs after `heal-coverage-continues.ts`),
 `assert-overrides.ts` (`T6` types, `T26` annotations with `origin`
 reconciliation, `A44` anchor suppression, `G53` dates, `G54` order gate,
 `T27` standings), `heal-format.ts` (`T29` — episodes.format),
 `heal-asterisk-review.ts` (`A43` — `asterisk_review = 'pending'` on an annotated
 series with none, moved out of the census by RM58 call 12), plus the event
-healer `anilist-restage.ts` (any MEDIA_FIELDS change in `lib/anilist.ts`).
+healers `anilist-restage.ts` (any MEDIA_FIELDS change in `lib/anilist.ts`) and
+`heal-continua-boundary-source.ts` (`V7`, once after the RM58 fix-2 deploy).
 
 `convert-episode-chapters.ts` (RM78 step 2) is an event entry of the HEAL
 roster: once, after the `episode_chapters` migration is applied and I have read
@@ -153,8 +161,9 @@ are refused, and so is neither.
 
 Research batches since batch 18 apply through the standing ruling maps and
 `npm run heal` — there is no `apply-research-batch-N.ts` any more
-(`scripts/ingest/research/batch18/{validate,curate}.ts` are the landing and
-curation gates).
+(each batch's own `research/batch<N>/validate.ts` is its landing gate, batch
+18's `curate.ts` the curation pattern; a wave's research tier lands by its
+`apply-w<N>.ts` where one exists).
 
 ## 6. Flag review
 
@@ -192,9 +201,9 @@ all (`G50`). Each step names the rule it satisfies:
    `G49` inline upkeep · `G47` freshness map (one scheduled path, or an
    event trigger under `G29`).
 5. **Edges** — any `lib/` change is rebuilt into every edge bundle →
-   `P3`. A rebuilt bundle pushed to `main` has gone live with the push
-   (2026-12-08; what does it is not confirmed, `docs/architecture.md` §5
-   "How a bundle reaches production"), so the push is treated as the
-   deploy.
+   `P3`, and the bundles go out by `supabase functions deploy --remote --yes`
+   for all five at ship, after the migrations and before the push
+   (`docs/architecture.md` §5 "How a bundle reaches production"); a push
+   deploys no function.
 6. **Docs** — the source is added to the roster in `docs/architecture.md` §1
    with its role, and to the freshness map above.

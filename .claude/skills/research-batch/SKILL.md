@@ -13,9 +13,8 @@ T3.4; T3.2/T3.5 landed 2026-08-26 with T4.5): rule citations by id. The
 VOCABULARY lives in ONE place — the `research-agent` definition (the three
 standings, the annotation kinds and bases, the materiality bar `T28`, the
 traps); a batch's `PROTOCOL.md` pins only the task shape, the output JSON
-and the batch-specific asks, and cites the rules by id. Batch 18's
-`scripts/ingest/research/batch18/PROTOCOL.md` is the current template;
-batch 17's is history.
+and the batch-specific asks, and cites the rules by id. The latest batch's
+`PROTOCOL.md` (batch 25 today) is the template; earlier ones are history.
 
 **The governing rule: artifacts are the handoff (`P11`).** A verdict JSON on
 disk survives model switches, account switches and hard stops. Conversation
