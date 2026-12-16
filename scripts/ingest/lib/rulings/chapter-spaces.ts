@@ -3,7 +3,10 @@
 // numbering differs (a propagated scalar nothing instantiates, a franchise
 // count), the ruled space WINS at every totals writer (resolve + the chain
 // aggregate) and the healer asserts it over standing rows — a re-derive can
-// never undo it (P8). Pure (no db import).
+// never undo it (P8). What a ruled total counts is N36 (Sean 2026-12-16): the
+// main story's last chapter number, an unnumbered final chapter taking the next
+// number, no prologue or chapter 0, no extras, an after-story outside and named
+// in the reason. Pure (no db import).
 import { toRecord, type RulingEntry } from './types';
 
 /** a per-SOURCE chapter-number shift into the ruled space (N35 sourceShifts, 2026-09-02 — the Dai case): a source that numbers

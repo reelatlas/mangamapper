@@ -727,6 +727,36 @@ export const RULES: Rule[] = [
     auditClass: ['ruling_violation'],
     witnesses: ['dragon-quest-the-adventure-of-dai', 'fist-of-the-blue-sky-regenesis', 'to-the-abandoned-sacred-beasts'],
     status: 'live',
-    see: ['N3', 'N1', 'I36', 'P8', 'G37'],
+    see: ['N3', 'N1', 'I36', 'P8', 'G37', 'N36'],
+  },
+  {
+    id: 'N36',
+    aliases: [
+      'what a chapter total counts',
+      'last printed number',
+      'unnumbered final chapter',
+      '最終話',
+      'chapter 0 not counted',
+      'after-story volume',
+      'scope ruling of a total',
+    ],
+    family: 'N',
+    title: "A chapter total is the main story's last chapter number",
+    statement:
+      "The total is the number of the main story's last chapter: a final chapter the publisher prints without a number takes the next number; a prologue or a chapter 0 is not counted (the total is a chapter number, not a count of installments); extras printed in the volumes are not counted. An after-story, side story or sequel the publisher numbers on from the main story is outside the total and named in the ruling's reason (it is a work of its own, so a later mapping can count in it); a numbered chapter of the main story printed only in a volume counts.",
+    why:
+      'RM82: of 53 totals read against the publisher in two waves, 41 differed from AniList\'s, and ten publishers print the final chapter unnumbered (Rave Master "RAVE:295" then 最終話; Blade of the Immortal 第二百五幕 then 最終幕, after an unnumbered 序幕), so two honest researchers gave two totals until the reading was one rule. Komi Can\'t Communicate: コミュ500 is printed in the last volume only and counts (500); Dr. STONE\'s volume 27 and Masamune-kun\'s Revenge\'s volume 11 are after-stories outside the total.',
+    ruledBy: 'Sean',
+    ruledOn: '2026-12-16',
+    origin: 'docs/FINDINGS.md ▸ Eighth pass, calls 17 and 18; docs/restructure/2026-12-15-rm82/wave2/BRIEF.md',
+    enforcement: [
+      { path: 'scripts/ingest/lib/rulings/chapter-spaces.ts', symbol: 'CHAPTER_SPACE_OVERRIDES' },
+      { path: '.claude/agents/research-agent.md' },
+    ],
+    layer: 'process',
+    auditClass: ['anchor_beyond_display_total'],
+    witnesses: ['rave-master', 'blade-of-the-immortal-ona', 'kimi-ni-todoke-from-me-to-you', 'komi-cant-communicate', 'dr-stone', 'masamune-kun-s-revenge'],
+    status: 'live',
+    see: ['N35', 'N22'],
   },
 ];
