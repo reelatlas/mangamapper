@@ -7,7 +7,7 @@
    "sentence": "361-362, 392, 411, 378, 359-361, 367-373, 375, 417 (p.5)",
    "question": "The sentence writes chapter 361 twice, bare, in '361-362' and in '359-361', with no word to tell the two apart: is 361 two rows (one a repeat or moved piece) or one chapter written twice by mistake?",
    "answer": "settled",
-   "finding": "Ch 361 is two rows: Rumic World's chapter guide shows ch 361 holding both the Kohaku/Taichi/Sango strand and, at its end, Goryomaru killing demons in his cell as Kagura looks on and Hakudoshi appears, and its episode guide shows ep 168 opening on that cell scene and reaching Kohaku's rescue of Taichi later, so 361 is a scene moved forward plus a part in the 359-361 run. Matching the same two guides, the episode's Shippo-as-Miroku gag is a scene of ch 392 and Kagome's make-up test a scene of ch 411 (each chapter also credited to a later episode), and ch 375 is credited to eps 1 and 2, of which ep 1 shows Kikyo in the forest. One lineage states the chapters (I matched its episode guide to its chapter guide myself); en-WP's volume and episode summaries corroborate the events without naming chapters.",
+   "finding": "Ch 361 is two rows: Rumic World's chapter guide shows ch 361 holding the Kohaku/Taichi strand and, at its end, Goryomaru killing demons in his cell as Kagura looks on and Hakudoshi appears; its episode guide opens ep 168 on that cell scene and reaches Taichi's rescue later, so 361 is a scene moved forward plus a part in the 359-361 run (matched by me, one chapter-stating lineage; en-WP shows the events only). The same matching sizes 392 and 411 as scenes and 375 as a part (credited to eps 1 and 2). No quote supports 362, 378 or 417 (p.5): the one source that states chapters prints 'Anime Adaptation: None' for 362 and 378 and credits 417 to Final Act ep 5 only, so those three are kept as stored, unproven.",
    "confidence": "medium",
    "sources": [
     {
@@ -30,14 +30,14 @@
     },
     {
      "url": "https://furinkan.com/iycompanion/manga/42.html",
-     "quote": "Chapter 411: やさしい彼 ... At the end of the school day, Kagome's teacher tells her she has some make-up work to do. Kagome's friends decide to wait for her, while she struggles through her make-up test. ... she has missed every problem on the test ... Anime Adaptation: The Final Act Episode 1: Naraku's Heart The Final Act Episode 3: Meido Zangetsuha",
-     "shows": "The school make-up test that ep 1 shows ('Kagome works on a make-up test alone in her classroom while her friends wait outside') is a scene of ch 411, which also holds the village and shrine scenes; the site credits ch 411 to ep 3 as well.",
+     "quote": "Chapter 411: やさしい彼 ... At the end of the school day, Kagome's teacher tells her she has some make-up work to do. Kagome's friends decide to wait for her, while she struggles through her make-up test. ... Out in the hall, the girls gossip about the last time they met Inuyasha, when suddenly he arrives at school after tracking Kagome's scent. ... she has missed every problem on the test ... Anime Adaptation: The Final Act Episode 1: Naraku's Heart The Final Act Episode 3: Meido Zangetsuha",
+     "shows": "The school scene that ep 1 shows ('Kagome works on a make-up test alone in her classroom while her friends wait outside. Inuyasha shows up at school looking for her and meets her friends instead') is ch 411's school scene (the make-up test and Inuyasha's arrival at the school), which also holds the village and shrine scenes; the site credits ch 411 to ep 3 as well.",
      "lineage": "Rumic World's InuYasha Companion (furinkan.com), its editors' own episode guide and chapter guide; read by a plain fetch (curl, descriptive client name) after its robots.txt (an empty file) was read alone"
     },
     {
      "url": "https://furinkan.com/iycompanion/manga/38.html",
-     "quote": "Chapter 375: 胸の穴 ... Two monks wander through the forest ... the two spy Kikyo sitting in a tree. ... Meanwhile, at the Village of Demon Exterminators Sango has brought Kohaku back to visit their father's grave. ... Anime Adaptation: The Final Act Episode 1: Naraku's Heart The Final Act Episode 2: Kagura's Wind",
-     "shows": "Ch 375 is credited to both ep 1 and ep 2, so ep 1 holds only part of it; the part ep 1 shows is the weakened Kikyo in the forest (the episode guide: 'A weakened Kikyo waits with Kocho and Asuka in a forest').",
+     "quote": "Chapter 375: 胸の穴 ... Two monks wander through the forest ... the two spy Kikyo sitting in a tree. ... Meanwhile, at the Village of Demon Exterminators Sango has brought Kohaku back to visit their father's grave. ... Anime Adaptation: The Final Act Episode 1: Naraku's Heart The Final Act Episode 2: Kagura's Wind Notes: Upon finding Kikyo resting in the forest, the Master Monk attempts to exorcise her with paper talismen.",
+     "shows": "Ch 375 is credited to both ep 1 and ep 2, so ep 1 holds only part of it. The part a chapter quote supports is the monks finding Kikyo, which opens ch 375: the episode guide's notes list 'First appearance of Hitokon , Taichi , Taichi’s Father , Master Monk , and Master’s Assistant' for ep 1. The episode's closing scene ('A weakened Kikyo waits with Kocho and Asuka in a forest') is not tied to ch 375 by any chapter quote.",
      "lineage": "Rumic World's InuYasha Companion (furinkan.com), its editors' own episode guide and chapter guide; read by a plain fetch (curl, descriptive client name) after its robots.txt (an empty file) was read alone"
     },
     {
@@ -53,10 +53,10 @@
      "lineage": "en.wikipedia.org editors; read through the MediaWiki API (action=parse, wikitext) after robots.txt was read alone"
     }
    ],
-   "sentence_after": "361 (scene moved forward: Goryomaru in his cell, Kagura and Hakudoshi), 362, 392 (scene: Shippo poses as Miroku), 411 (scene: Kagome's make-up test), 378, 359-360, 361 (part: Kohaku frees Taichi of the root), 367-373, 375 (part: Kikyo in the forest), 417 (p.5)",
+   "sentence_after": "361 (scene moved forward: Goryomaru in his cell, Kagura and Hakudoshi), 362, 392 (scene: Shippo poses as Miroku), 411 (scene: Inuyasha at Kagome's school during her make-up test), 378, 359-360, 361 (part: Taichi saved from the root demon), 367-373, 375 (part: the monks find Kikyo), 417 (p.5)",
    "reading": {
     "episode": 168,
-    "sentence": "361 (scene moved forward: Goryomaru in his cell, Kagura and Hakudoshi), 362, 392 (scene: Shippo poses as Miroku), 411 (scene: Kagome's make-up test), 378, 359-360, 361 (part: Kohaku frees Taichi of the root), 367-373, 375 (part: Kikyo in the forest), 417 (p.5)",
+    "sentence": "361 (scene moved forward: Goryomaru in his cell, Kagura and Hakudoshi), 362, 392 (scene: Shippo poses as Miroku), 411 (scene: Inuyasha at Kagome's school during her make-up test), 378, 359-360, 361 (part: Taichi saved from the root demon), 367-373, 375 (part: the monks find Kikyo), 417 (p.5)",
     "outcome": "rows",
     "rows": [
      {
@@ -104,8 +104,8 @@
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "scene: Kagome's make-up test",
-      "read_from": "411 (scene: Kagome's make-up test)"
+      "note": "scene: Inuyasha at Kagome's school during her make-up test",
+      "read_from": "411 (scene: Inuyasha at Kagome's school during her make-up test)"
      },
      {
       "chapter": 378,
@@ -152,8 +152,8 @@
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "part: Kohaku frees Taichi of the root",
-      "read_from": "361 (part: Kohaku frees Taichi of the root)"
+      "note": "part: Taichi saved from the root demon",
+      "read_from": "361 (part: Taichi saved from the root demon)"
      },
      {
       "chapter": 367,
@@ -248,8 +248,8 @@
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "part: Kikyo in the forest",
-      "read_from": "375 (part: Kikyo in the forest)"
+      "note": "part: the monks find Kikyo",
+      "read_from": "375 (part: the monks find Kikyo)"
      },
      {
       "chapter": 417,
@@ -266,7 +266,7 @@
     ],
     "left_out": [],
     "question": null,
-    "remark": "Mine: the stored sentence runs in the episode's own scene order (cold open, the Shippo gag, the school, ..., Kikyo, then 417), which is why 361 is written twice; the first 361 is the moved cell scene, the second the Kohaku strand. 362, 378 and 417 (p.5) stand as stored (the ask did not reach them; see flags). START 359 and END 375 stand."
+    "remark": "Mine: the stored sentence runs in the episode's scene order, which is why 361 is written twice; the first 361 is the moved cell scene, the second the Taichi strand. The 361 label is my own match: the episode guide has Kagura slay the demon where ch 361 has Sango's powder expel it; both pages share Taichi possessed by the root demon and saved from it. The 362, 378 and 417 (p.5) rows are STORED AND UNPROVEN: their extents (362 and 378 whole, 417 a moved scene) are only what the stored words give under the brief, not a finding; the one chapter-stating source denies 362 and 378 and puts 417 in ep 5 (see flags). START 359 and END 375 stand."
    },
    "repairs": [],
    "could_not_reach": [

@@ -1,14 +1,14 @@
 {
  "series_id": "vampire-knight",
- "summary": "Ep 25 (Guilty ep 12, 'World's End') carries a part of each of chs 41, 42 and 43, never a whole chapter on the pages read: the Artemis-scythe beat of 41, Yuki's confrontation with Rido and Zero's arrival from 42, and Takuma's confrontation with Ichio from 43. Settled at medium (one chapter-level lineage, English Wikipedia, matched by me against the episode summary); which chapter holds the Senate destruction, and whether 42 ends inside this episode, is not established, because the fandom wiki's chapter pages refused.",
+ "summary": "Ep 25's ask is not settled: English Wikipedia's characters article ties the Rido/Yuki meeting to ch 42 and Takuma's fight with Ichio to ch 43 (both beats in ep 25 at medium), but no page sizes any chapter's share, the Senate destruction is placed only in volume 9, and the scythe in ch 41 rests on an unreferenced user draft plus the chapter title. The fandom's chapter pages, which would settle it, refused.",
  "lists": [
   {
    "episode": 25,
    "sentence": "41-43 (partial/rearranged: Artemis scythe ch 41, battle ch 42, senate destruction ch 43 grafted in)",
    "question": "Entry: '41-43 (partial/rearranged: Artemis scythe ch 41, battle ch 42, senate destruction ch 43 grafted in)'; note: 'climax compresses/rearranges chs 41-46'. Are 41 and 42 each adapted whole, shortened, or only in part (the Artemis scythe, the battle), and is 43 only the senate-destruction scene grafted into the battle?",
-   "answer": "settled",
-   "finding": "English Wikipedia's chapter-cited pages place the Artemis rod turning into a scythe in ch 41 (with Shiki's recovery, a beat ep 24's summary carries), Yuki's meeting with Rido and her fighting beside Zero in ch 42, and Takuma's killing of Ichio in ch 43; ep 25's summary shows the scythe, the Rido confrontation with Zero's arrival, and Takuma confronting Ichio, so each chapter is here only in part and none is shown whole. Ch 43 is not only the Senate scene: its Takuma/Ichio confrontation is in ep 25 too, while the Senate destruction is placed by the pages only inside volume 9 (chs 39-43), during the Rido battle, never in a named chapter. No page read sizes 42's share, so 'part' names what is shown, not that the rest of 42 is elsewhere.",
-   "confidence": "medium",
+   "answer": "could_not_settle",
+   "finding": "Only mainspace English Wikipedia cites chapters here: the characters article puts Rido taking Yuki as a replacement for Juri in ch 42 and Takuma killing Ichio in ch 43, and ep 25's summary shows Yuki confronting Rido and Takuma starting that fight (ep 26 leaves his fate open), so 42 and 43 are in this episode at medium for those beats, while no page sizes either chapter's share or names the Senate destruction's chapter (volume 9 only). The scythe in ch 41 is weaker: it rests on an unreferenced 2008 user draft, the 41st Night title 'Artemis' and the volume 9 summary's scythe sentence, which names no chapter; the same draft's Shiki-recovery beat (in ep 24's summary) is the only sign of a split, and it too is a lead. Tried: English and Japanese Wikipedia via the API, chapter-review and LaLa-issue searches in English and Japanese; the fandom wiki refused and randomc.net's robots file bars Anthropic agents.",
+   "confidence": null,
    "sources": [
     {
      "url": "https://en.wikipedia.org/wiki/List_of_Vampire_Knight_episodes",
@@ -31,14 +31,14 @@
     {
      "url": "https://en.wikipedia.org/wiki/User:Hyakurei/Workpage",
      "quote": "In chapter 41, it is shown at first that the Artemis Rod (an anti-vampire weapon) is rejecting Yuki when she holds it, for she is not a human anymore, but a vampire. Later in this chapter, when Yuki is still holding the Artemis Rod (that still rejects her) it suddenly morphes into an impressive death-like scythe",
-     "shows": "the Artemis-scythe beat is in ch 41 (a 2008-08-05 user draft of the character list, page-cited from the manga)",
-     "lineage": "English Wikipedia editors reading the manga (one lineage with the character list and the volume list); read via the MediaWiki API (action=parse, wikitext)"
+     "shows": "lead only (unreferenced draft): the Artemis-scythe beat is in ch 41",
+     "lineage": "a user-space draft (namespace 2), not an article: created by Hyakurei 2008-08-05, later only a bot edit (2010) and a lint fix (2022); its ch 41 and ch 42 prose carries no <ref> and has no counterpart in the mainspace characters article; a LEAD only, never a chapter placement alone; read via the MediaWiki API"
     },
     {
      "url": "https://en.wikipedia.org/wiki/User:Hyakurei/Workpage",
      "quote": "In Chapter 41, he regained consciousness and after recalling the events that had taken place, apologizes to an unconscious Rima for letting Rido use his body and embraces her.",
-     "shows": "ch 41 also holds Shiki's recovery, a beat ep 25's summary does not carry and ep 24's does (next source)",
-     "lineage": "English Wikipedia editors reading the manga (one lineage with the character list and the volume list); read via the MediaWiki API (action=parse, wikitext)"
+     "shows": "lead only (unreferenced draft): ch 41 also holds Shiki's recovery, a beat ep 25's summary does not carry and ep 24's does (next source)",
+     "lineage": "a user-space draft (namespace 2), not an article: created by Hyakurei 2008-08-05, later only a bot edit (2010) and a lint fix (2022); its ch 41 and ch 42 prose carries no <ref> and has no counterpart in the mainspace characters article; a LEAD only, never a chapter placement alone; read via the MediaWiki API"
     },
     {
      "url": "https://en.wikipedia.org/wiki/List_of_Vampire_Knight_episodes",
@@ -49,8 +49,8 @@
     {
      "url": "https://en.wikipedia.org/wiki/User:Hyakurei/Workpage",
      "quote": "In chapter 42, Yuuki finally meets her uncle Rido. ... When they started fighting, Yuuki protected Zero with her sycthe and told him she'll be on his side even if they had become enemies.",
-     "shows": "Yuki's confrontation with Rido and her fighting beside Zero are in ch 42",
-     "lineage": "English Wikipedia editors reading the manga (one lineage with the character list and the volume list); read via the MediaWiki API (action=parse, wikitext)"
+     "shows": "lead only (unreferenced draft): Yuki's confrontation with Rido and her fighting beside Zero are in ch 42",
+     "lineage": "a user-space draft (namespace 2), not an article: created by Hyakurei 2008-08-05, later only a bot edit (2010) and a lint fix (2022); its ch 41 and ch 42 prose carries no <ref> and has no counterpart in the mainspace characters article; a LEAD only, never a chapter placement alone; read via the MediaWiki API"
     },
     {
      "url": "https://en.wikipedia.org/wiki/List_of_Vampire_Knight_characters",
@@ -72,58 +72,25 @@
     },
     {
      "url": "https://en.wikipedia.org/wiki/List_of_Vampire_Knight_chapters",
+     "quote": "Kaname approaches Yuki and tells her that it is time to flee, but she refuses. She kisses him and tells him that she will be fine, so he leaves while she grabs her Artemis rod, which transforms into a giant scythe.",
+     "shows": "VOLUME-LEVEL: volume 9 (chs 39-43) holds the Artemis rod turning into a scythe; names no chapter, so with the 41st Night title 'Artemis' it corroborates the draft's lead without placing the beat in ch 41",
+     "lineage": "English Wikipedia editors (volume summary); read via the MediaWiki API (action=parse, wikitext)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Vampire_Knight_chapters",
      "quote": "* 41st Night: \"Artemis\"\n* 42nd Night: \"Bloody Rose\"\n* 43rd Night: \"Vampire Night\"",
      "shows": "the chapter titles (Viz's English titles) of vol 9's last three chapters; the titles fit the beats above but are not content evidence by themselves",
      "lineage": "Viz Media's chapter titles as printed in English Wikipedia's volume list; read via the MediaWiki API"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Vampire_Knight_episodes",
+     "quote": "Senri and Rima find Takuma's blade in the rubble of the Vampire Council's estate with no sign of him, but they believe he is still alive",
+     "shows": "Guilty ep 13 (our ep 26) leaves Takuma's fate open; the episode summaries show the Takuma/Ichio fight begun in ep 25, not the killing the characters article cites to ch 43; events only",
+     "lineage": "English Wikipedia episode list, Guilty episode summaries; read via the MediaWiki API (action=parse, wikitext)"
     }
    ],
-   "sentence_after": "41 (part: the Artemis scythe), 42 (part: Yuki confronts Rido; Zero arrives), 43 (part: Takuma confronts Ichio)",
-   "reading": {
-    "episode": 25,
-    "sentence": "41 (part: the Artemis scythe), 42 (part: Yuki confronts Rido; Zero arrives), 43 (part: Takuma confronts Ichio)",
-    "outcome": "rows",
-    "rows": [
-     {
-      "chapter": 41,
-      "extent": "partially_adapted",
-      "pages_from": null,
-      "pages_to": null,
-      "reshown": false,
-      "first_episode": null,
-      "work": null,
-      "volume": null,
-      "note": "part: the Artemis scythe",
-      "read_from": "41 (part: the Artemis scythe)"
-     },
-     {
-      "chapter": 42,
-      "extent": "partially_adapted",
-      "pages_from": null,
-      "pages_to": null,
-      "reshown": false,
-      "first_episode": null,
-      "work": null,
-      "volume": null,
-      "note": "part: Yuki confronts Rido; Zero arrives",
-      "read_from": "42 (part: Yuki confronts Rido; Zero arrives)"
-     },
-     {
-      "chapter": 43,
-      "extent": "partially_adapted",
-      "pages_from": null,
-      "pages_to": null,
-      "reshown": false,
-      "first_episode": null,
-      "work": null,
-      "volume": null,
-      "note": "part: Takuma confronts Ichio",
-      "read_from": "43 (part: Takuma confronts Ichio)"
-     }
-    ],
-    "left_out": [],
-    "question": null,
-    "remark": "Mine: each chapter carries a part word naming the scene the pages place in it, so each row is partially_adapted inside the stored START 41 to END 43, which stand. The Senate destruction is in this episode but no page read names its chapter (volume 9 only), so it is not written onto 43. In ep 25 Ichio kills the Hunter Association president; en-WP's character list cites the president's fight with Kaien to ch 45, so that beat is the anime's own telling, not a ch 43 graft. My guess, marked as mine: the stored 'senate destruction ch 43' came from the volume summary's order of events."
-   },
+   "sentence_after": null,
+   "reading": null,
    "repairs": [],
    "could_not_reach": [
     {
@@ -137,7 +104,7 @@
      "would_show": "Random Curiosity's review of the Guilty episode, likely comparing it with the manga; its robots file names ClaudeBot, anthropic-ai and Claude-Web with 'Disallow: /', so no page of the host was fetched"
     }
    ],
-   "for_sean": null
+   "for_sean": "The 41st, 42nd and 43rd Night pages of vampireknight.fandom.com (refused here with a Cloudflare challenge) or the volume 9 tankobon itself would settle it: whether the scythe is ch 41's, where 42 ends against ep 26 (Rido's death), and which chapter holds the Senate destruction. Until then the best-supported sentence is '41 (the Artemis scythe), 42 (Rido and Yuki), 43 (the Takuma/Ichio fight)' with every share unsized."
   }
  ],
  "flags_for_sean": [
