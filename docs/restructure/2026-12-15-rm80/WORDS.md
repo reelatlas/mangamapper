@@ -1,6 +1,11 @@
 # RM80: one word an idea (the short table, 2026-12-16)
 
-Status: put to me 2026-12-16; nothing here is agreed or built. The list of every word in use today is
+Status: agreed by me 2026-12-16, each as recommended ("I agree with all of your calls and recommendations"). Built
+that day: row 4 ("feat: the card says // nothing_to_map where it said // no_manga"), row 5 ("feat: the card says
+// loosely_mapped where it said // loose_adaptation") and the label of row 6 ("feat: the labels' question Source
+becomes Read from"). Rows 1 to 3 wait for the shape (RM80 step 2); rows 7 to 12 land at the time each names.
+
+The list of every word in use today is
 `findings.md` beside this file (215 rows in `rows.jsonl`). This is the session's recommendation, one word an idea;
 the shape (which column holds what) follows only after the words are mine.
 
