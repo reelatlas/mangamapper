@@ -62,7 +62,9 @@ they are DEPLOYED is read, never assumed.
 
 - **The bundles are rebuilt last, after every edit under `scripts/ingest/lib/`, its tests included** (2026-12-13):
   the lib's hash reads the test files too, so one line fixed in a test after a build made the system census
-  fail "edge bundles: lib-hash STALE" with no bundle's code changed. The system census runs before a deploy.
+  fail "edge bundles: lib-hash STALE" with no bundle's code changed. Since 2026-12-16 the hash leaves out test files
+  (R30 call 15) and `lib/fixtures/` (call 32), which no bundle imports (`scripts/ingest/lib-hash.ts`); rebuilding last
+  still costs nothing. The system census runs before a deploy.
 - **Since 2026-12-13 a push deploys no function: the command below is the one route** (RM43 closed: Lovable
   disconnected and revoked; the push of 07:29:40 UTC was followed by no deploy). Order: the migrations
   (`supabase db push --remote --dry-run`, then `--yes`; `--include-all` for one dated before the last applied),
@@ -81,8 +83,9 @@ they are DEPLOYED is read, never assumed.
   'edge_cron_secret';` is one row). The list shows a digest, never the value, so that the two are EQUAL is proven
   only by the read-back. After the deploy, read one cron call back (or wait for the hourly call at :40 and read its row): `select public.invoke_edge_refresh('refresh-mu');`
   (a real refresh run, off its schedule: its batch is at most 20 stale rows and most runs change nothing), then
-  the newest row of `net._http_response` is 200 (401: Vault's `edge_cron_secret` is not the function's secret;
-  503: the function has none).
+  the newest row of `net._http_response` is 202, the call accepted and its run handed to the background (200 before
+  RM42 of 2026-12-16, whose handler answered only at the end; 401: Vault's `edge_cron_secret` is not the function's
+  secret; 503: the function has none), and the run's `ingest_runs` row closes when its work ends (refresh-mu's runs take 33 to 44 s).
 
 ## 3. Staging freshness
 
