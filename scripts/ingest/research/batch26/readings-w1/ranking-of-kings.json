@@ -1,0 +1,193 @@
+{
+  "series_id": "ranking-of-kings",
+  "lists": [
+    {
+      "episode": 1,
+      "sentence": "1-2, 3 (part: Domas's past cut), 4 (part: Domas's motivations cut), 5 (start), 8 (Bebin-Kage scene pulled forward), 11 (Bebin's shadow-clan taunt pulled forward)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 1,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "1-2"
+        },
+        {
+          "chapter": 2,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "1-2"
+        },
+        {
+          "chapter": 3,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "Domas's past cut",
+          "read_from": "3 (part: Domas's past cut)"
+        },
+        {
+          "chapter": 4,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "Domas's motivations cut",
+          "read_from": "4 (part: Domas's motivations cut)"
+        },
+        {
+          "chapter": 5,
+          "extent": "few_pages",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "the beginning of ch 5; the duel continues in ep 2",
+          "read_from": "5 (start)"
+        },
+        {
+          "chapter": 8,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "pulled forward",
+          "read_from": "8 (Bebin-Kage scene pulled forward)"
+        },
+        {
+          "chapter": 11,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "pulled forward",
+          "read_from": "11 (Bebin's shadow-clan taunt pulled forward)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "note: the stored graft note reads 'Bebin-catches-Kage pulled forward; Domas 3-4 cut' over '8-9 (partial)'; the one page that names chapters says 8 and 11. START 1 and END 5 stand."
+    },
+    {
+      "episode": 2,
+      "sentence": "5 (rest), 6 (part: the beating and Apeas's spear), 7 (part: Bojji's attempt at the sword), 8 (part: Kage's pledge of friendship), 11 (from the Shadow clan's fall), 12 (part: the apple and the thief who takes Kage in), 13 (part: the man's death and Kage's wandering)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 5,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "the duel's remainder; ep 1 has its beginning",
+          "read_from": "5 (rest)"
+        },
+        {
+          "chapter": 6,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "6 (part: the beating and Apeas's spear)"
+        },
+        {
+          "chapter": 7,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "7 (part: Bojji's attempt at the sword)"
+        },
+        {
+          "chapter": 8,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "the deathbed, will and demon are in ep 3",
+          "read_from": "8 (part: Kage's pledge of friendship)"
+        },
+        {
+          "chapter": 11,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "11 (from the Shadow clan's fall)"
+        },
+        {
+          "chapter": 12,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "12 (part: the apple and the thief who takes Kage in)"
+        },
+        {
+          "chapter": 13,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "13 (part: the man's death and Kage's wandering)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "The list jumps from 8 to 11. The sentence opens on 5 while the stored START is 6 (repair proposed). Ep 2 opens with a recap of ep 1 from Kage's side, not written as rows; a magic-mirror scene in Daida's room has no chapter quote and is not written as a row."
+    }
+  ]
+}

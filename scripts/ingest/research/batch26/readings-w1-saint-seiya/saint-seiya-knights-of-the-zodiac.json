@@ -1,0 +1,117 @@
+{
+  "series_id": "saint-seiya-knights-of-the-zodiac",
+  "lists": [
+    {
+      "episode": 43,
+      "sentence": "29 (part: the Taurus duel, Seiya fighting Aldebaran alone)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 29,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "the Taurus duel; ch 29 runs from ep 41 to ep 44",
+          "read_from": "29 (part: the Taurus duel, Seiya fighting Aldebaran alone)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "note: \"In the tankobon the Taurus duel is not a chapter of its own - it sits inside ch 29\". Numbering: the stored sentence is in en-WP's list numbering, which matches the French wiki's Deluxe-edition numbers (金牛宮の戦闘 = 30); the stored START and END match the original edition (French wiki tome 08 = 28-30, tome 11 = 37-40; Spanish wiki vol 8 = 3 chapters). Below 30 the two agree; from 31 the Deluxe number is one above. The partner ep 100 shares \"30\" only through its words \"the 30-day deluge\"."
+    },
+    {
+      "episode": 44,
+      "sentence": "29 (part: Seiya breaks Aldebaran's golden horn and the Saints are let through), 30 (part: the Gemini maze, the temple turned into two)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 29,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "the Taurus close",
+          "read_from": "29 (part: Seiya breaks Aldebaran's golden horn and the Saints are let through)"
+        },
+        {
+          "chapter": 30,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "the Gemini maze; continued in ep 45",
+          "read_from": "30 (part: the Gemini maze, the temple turned into two)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Numbering: the stored sentence is in en-WP's list numbering, which matches the French wiki's Deluxe-edition numbers (金牛宮の戦闘 = 30); the stored START and END match the original edition (French wiki tome 08 = 28-30, tome 11 = 37-40; Spanish wiki vol 8 = 3 chapters). Below 30 the two agree; from 31 the Deluxe number is one above. 29 is shared with eps 41-43, 30 with ep 45."
+    },
+    {
+      "episode": 62,
+      "sentence": "37 (part: Milo reveals Camus's intent, Hyoga's Seventh Sense, Milo stops the bleeding and Hyoga goes on)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 37,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "Hyoga against Milo; the Sagittarius Cloth part is in ep 63",
+          "read_from": "37 (part: Milo reveals Camus's intent, Hyoga's Seventh Sense, Milo stops the bleeding and Hyoga goes on)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Numbering: the stored sentence is in en-WP's list numbering, which matches the French wiki's Deluxe-edition numbers (金牛宮の戦闘 = 30); the stored START and END match the original edition (French wiki tome 08 = 28-30, tome 11 = 37-40; Spanish wiki vol 8 = 3 chapters). Below 30 the two agree; from 31 the Deluxe number is one above. Ep 61's \"37\" and ep 60's \"36-37\" are in the Deluxe numbering too."
+    },
+    {
+      "episode": 63,
+      "sentence": "37 (part: the Sagittarius Gold Cloth appears, the Gold Cloths resonate, it flies to the Sagittarius temple), 38 (part: the Cloth aims at Seiya and fires its arrow)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 37,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "ch 37's Milo part is in ep 62",
+          "read_from": "37 (part: the Sagittarius Gold Cloth appears, the Gold Cloths resonate, it flies to the Sagittarius temple)"
+        },
+        {
+          "chapter": 38,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "continued in ep 64",
+          "read_from": "38 (part: the Cloth aims at Seiya and fires its arrow)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Numbering: the stored sentence is in en-WP's list numbering, which matches the French wiki's Deluxe-edition numbers (金牛宮の戦闘 = 30); the stored START and END match the original edition (French wiki tome 08 = 28-30, tome 11 = 37-40; Spanish wiki vol 8 = 3 chapters). Below 30 the two agree; from 31 the Deluxe number is one above. Ch 38 is split with ep 64, whose stored sentence (already original-edition) names its own share."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "series_id": "black-lagoon",
+  "lists": [
+    {
+      "episode": 9,
+      "sentence": "3 (up to Roberta's knife in the car's trunk), 4 (Balalaika's mobilization scene, pulled forward)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 3,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "up to Roberta's knife in the car's trunk",
+          "read_from": "3 (up to Roberta's knife in the car's trunk)"
+        },
+        {
+          "chapter": 4,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "Balalaika's mobilization scene, pulled forward",
+          "read_from": "4 (Balalaika's mobilization scene, pulled forward)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Ch 3's remainder (Dutch's shots, Roberta on the roof, the dead end) is ep 10's. Ch 4 here is one scene pulled forward from it; the rest of ch 4 is ep 10's. The stored END 4 rests on that scene only (repair proposed: 3). The stored rearranged note (2-4 aired after the Nazi and Calm Down arcs) stands."
+    },
+    {
+      "episode": 10,
+      "sentence": "3 (rest: Dutch fires, Roberta on the roof, the dead end), 4 (the rest, from the crash into the container)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 3,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "rest: Dutch fires, Roberta on the roof, the dead end",
+          "read_from": "3 (rest: Dutch fires, Roberta on the roof, the dead end)"
+        },
+        {
+          "chapter": 4,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "the rest, from the crash into the container",
+          "read_from": "4 (the rest, from the crash into the container)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Ch 3's head and body are ep 9's; ch 4's Balalaika mobilization scene was pulled forward into ep 9. The size of ch 3's closing share is not stated anywhere read (no page count), so START 3 stands as stored; END 4 stands. Anime-only additions (the extended port gunfight, Revy's feather flashback, the FARC images, Benny's account of the Vysotniki) are noted on the wiki's episode page and do not change the chapters."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "series_id": "attack-on-titan",
+  "lists": [
+    {
+      "episode": 72,
+      "sentence": "110 (opening scene, relocated: Zeke and Levi at the forest camp), 111 (from the Braus family's arrival at the restaurant on), 112 (up to Eren saying he wants to talk, plus its later scene of Levi hearing of Zackly's death)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 110,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "opening scene, relocated: Zeke and Levi at the forest camp",
+          "read_from": "110 (opening scene, relocated: Zeke and Levi at the forest camp)"
+        },
+        {
+          "chapter": 111,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "from the Braus family's arrival at the restaurant on",
+          "read_from": "111 (from the Braus family's arrival at the restaurant on)"
+        },
+        {
+          "chapter": 112,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "up to Eren saying he wants to talk, plus its later scene of Levi hearing of Zackly's death",
+          "read_from": "112 (up to Eren saying he wants to talk, plus its later scene of Levi hearing of Zackly's death)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "110: 'relocated' is my word, not a source's: the sources show ch 110's opening scene in ep 72 and the rest of 110 in ep 71. The row is moved_scene because no source gives the scene's page count (Sean's size ruling, 2026-12-16); the brief's adjacency rule alone (a chapter just before START) would have read it partially_adapted; both mean not seen here. 111 overlaps ep 71's last beat (the arrival; fandom ep 72: 'Nicolo welcomes the family and leads them to their table'). 112: the opening share up to Eren's line plus the chapter's late Levi scene, which the anime moves earlier; the rest is ep 73's ('112 (half), 113'). START 111 and END 112 stand."
+    },
+    {
+      "episode": 89,
+      "sentence": "135-138, 139 (complete, tankōbon version with its added pages)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 135,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "135-138"
+        },
+        {
+          "chapter": 136,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "135-138"
+        },
+        {
+          "chapter": 137,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "135-138"
+        },
+        {
+          "chapter": 138,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "135-138"
+        },
+        {
+          "chapter": 139,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "complete, tankōbon version with its added pages",
+          "read_from": "139 (complete, tankōbon version with its added pages)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "The volume-34 pages are inside ch 139's printed form, so they need no row of their own. Confidence kept high: the chapter side has two lineages (the fandom's ch 139 trivia; en-WP's vol 34, whose only chapters are 135-139 and whose summary carries the epilogue), and the anime side has two (the fandom's Special 2 summary; comicbook.com 2023-11-08 describing the same epilogue in the finale). The stored graft note ('139 + vol-34 extended-ending pages') calls ch 139's own printed pages a graft; under N35's printed space they are ch 139, so the note reads better as a fact about the tankōbon version than as a graft. Special 2 opens by showing again ch 134's closing jump from the flying boat, which ep 88 already ends on (the fandom lists 134 for both specials); it is left out of the sentence as a reprise. Stored START 135 and END 139 stand."
+    }
+  ]
+}

@@ -141,14 +141,21 @@ Three verifiers on a second model read wave 1's seven verdicts and sent 29 point
 
 ## Where you may read when a page refuses (Sean, 2026-12-16; `docs/FINDINGS.md` call 40)
 
-**SUSPENDED in part, 2026-12-16 12:20 UTC, until Sean says so by name.** The third bullet below (an archived copy of a
-page whose live host refused) is not in force. The kit's own check on a brief refuses that route (kit:R41, his standing
-rule S57), and he was asleep when it did; his words of call 40 and that rule disagree, and the session took the rule's
-side. From this line on, a page whose live host refuses is "could not reach", with the page before it, and is not read
-from an archive. An archived copy of a site that no longer exists (its host does not resolve) is still a source like
-any other. What an agent read from an archive before the suspension stays in its verdict, named as an archive, and the
-list it rests on is marked `held: archive` in the wave's table: nothing that rests on it is ruled or applied until Sean
-has decided. The first two bullets and the last stand.
+**In force again on Sean's yes by name, 2026-12-16 16:00 UTC (call 40), once the kit's check carries it.** The third
+bullet below (the Internet Archive's copy of a page whose live host refused) was suspended at 12:20 UTC the same day,
+when the kit's check on a brief refused the route against his standing rule S57. He ruled it open: S57 now has that one
+route (kit branch `r48-archive-route`, which lands on his own merge), and a wave's brief names it only after that merge.
+What an agent read from an archive before the suspension is named as an archive in its verdict; the eight lists that
+rest on it get their second read on a different model before anything is ruled or applied.
+
+**Every source read from an archive is labeled where it is cited:** the `url` is the archive's own address (its capture
+date is in it), and `lineage` says "archive of <host>, captured <date>", so every list that rests on one is found by one
+search. The archived copy and the live page are one lineage, never two.
+
+**A source outside the usual set that settles a list a second time is put to Sean as a regular one** (his words,
+2026-12-16). The session tallies, by host, what every settled list rested on after each wave (live and archive apart);
+a host at two or more that is not yet in the agent definition's list is proposed to him with what it answered, and
+joins the list on his yes.
 
 This section replaces, for batch 26, the sentence of the agent definitions that says a refused page is never read from
 an archived copy. Everything else in their fetch rule stands.

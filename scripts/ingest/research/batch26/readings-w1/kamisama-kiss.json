@@ -1,0 +1,67 @@
+{
+  "series_id": "kamisama-kiss",
+  "lists": [
+    {
+      "episode": 10,
+      "sentence": "Land God Mikage is worried about...? (the volume-thirteen omake: the new-familiar story of the flashback half; the half's opening, Mikage finding the cursed Tomoe and casting the forgetting spell, is placed in no chapter), 25 (beats merged into the mixer, as stored; no page I read places or excludes them), 50 (the group-date scene, pulled forward and restaged at Christmas)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 25,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "beats merged into the mixer, as stored",
+          "read_from": "25 (beats merged into the mixer, as stored; no page I read places or excludes them)"
+        },
+        {
+          "chapter": 50,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "the group-date scene, pulled forward and restaged at Christmas",
+          "read_from": "50 (the group-date scene, pulled forward and restaged at Christmas)"
+        }
+      ],
+      "left_out": [
+        {
+          "chapter": null,
+          "work": "Land God Mikage is worried about...?",
+          "why": "a bonus chapter named by its title: no number to hold a row"
+        }
+      ],
+      "question": null,
+      "remark": "The omake is held as a titled entry with no number of ours: the en and es wiki pages number it 'Chapter 079.5' / 'Capítulo 079.5' (vol 13, after ch 79), while en-WP's vol 13 list reads 'Chapters 73–79 + 70.5'; which the book prints is not settled. Its title is the en wiki's English rendering. Ch 50: 'scene' and 'pulled forward', no page sizes the share, so moved_scene by the size ruling. Ch 25 is kept from the stored sentence and note ('merged with ch 25's beats'); 'beats' makes it moved_scene. START 25 and END 50 stand. Partner ep 19 names ch 50 as skipped there."
+    },
+    {
+      "episode": 13,
+      "sentence": "30 (part: the festival day's guests arriving and Nanami's kagura dance)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 30,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "the festival day's guests arriving and Nanami's kagura dance",
+          "read_from": "30 (part: the festival day's guests arriving and Nanami's kagura dance)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "'part' makes ch 30 partially_adapted. START moves 1 -> 30 (repair); END 30 stands. My reading, not a finding: the stored '1-30 (vols 1-5) reordered' looks like a summary of the whole season."
+    }
+  ]
+}

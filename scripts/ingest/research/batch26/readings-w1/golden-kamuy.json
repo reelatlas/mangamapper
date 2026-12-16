@@ -1,0 +1,157 @@
+{
+  "series_id": "golden-kamuy",
+  "lists": [
+    {
+      "episode": 12,
+      "sentence": "55, 60-62, 59 (scene: Ogata hands Hijikata the Barato skin), 70 (scene: Tsurumi's graveyard ambush)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 55,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "55"
+        },
+        {
+          "chapter": 60,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "60-62"
+        },
+        {
+          "chapter": 61,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "60-62"
+        },
+        {
+          "chapter": 62,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "60-62"
+        },
+        {
+          "chapter": 59,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "scene: Ogata hands Hijikata the Barato skin",
+          "read_from": "59 (scene: Ogata hands Hijikata the Barato skin)"
+        },
+        {
+          "chapter": 70,
+          "extent": "moved_scene",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "scene: Tsurumi's graveyard ambush",
+          "read_from": "70 (scene: Tsurumi's graveyard ambush)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Kept after the verifier's item 5. The Barato beginning shown in ep 12 is ch 55's closing beat (wiki ch 55: \"Ogata also makes his appearance in the city\"; Yamamoto debuts in ch 55), so it is inside the 55 row, not a missing 56 row. 55 stays whole: every beat of the wiki's ch 55 summary (the hotel aftermath, Ienaga's lead relayed by Shiraishi, altered in the anime, and the Barato arrival) is in ep 12's plot; OVA 1 lists 55 because its own note says it re-shows ep 12's Barato opening (\"those events are transcribed from the corresponding episode page\"). Whole rests on the wiki alone, hence medium. Running order: 55, the derby 60-62, the Barato close from ch 59, ch 70's graveyard scene after the credits. 56-58 are OVA 1's, 63-69 OVA 3's (63 from p.15). START 55 and END 62 stand: both pieces are scenes."
+    },
+    {
+      "episode": 24,
+      "sentence": "135 (second part: the Hijikata–Inudou duel), 136 (rest), 137-138, 139 (up to the voyage, before the arrival at Karafuto)",
+      "outcome": "rows",
+      "rows": [
+        {
+          "chapter": 135,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "second part: the Hijikata–Inudou duel",
+          "read_from": "135 (second part: the Hijikata–Inudou duel)"
+        },
+        {
+          "chapter": 136,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "rest",
+          "read_from": "136 (rest)"
+        },
+        {
+          "chapter": 137,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "137-138"
+        },
+        {
+          "chapter": 138,
+          "extent": "whole",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": null,
+          "read_from": "137-138"
+        },
+        {
+          "chapter": 139,
+          "extent": "partially_adapted",
+          "pages_from": null,
+          "pages_to": null,
+          "reshown": false,
+          "first_episode": null,
+          "work": null,
+          "volume": null,
+          "note": "up to the voyage, before the arrival at Karafuto",
+          "read_from": "139 (up to the voyage, before the arrival at Karafuto)"
+        }
+      ],
+      "left_out": [],
+      "question": null,
+      "remark": "Changed after the verifier's item 6: ch 139 ends on the ship arriving at Karafuto (wiki ch 139), ep 24 ends at sea (licensor: 「樺太に向かう洋上で」; the wiki's ep 24 plot has Sugimoto on deck, no arrival) and ep 25 opens on the arrival (wiki ep 25; licensor 25: 「樺太にたどり着いた」), so 139 is a part here. The wiki's ep 23 field gives 135 p.1-7 to ep 23; that figure is the wiki's alone, so the sentence words it as a part. START 135 and END 139 stand."
+    }
+  ]
+}
