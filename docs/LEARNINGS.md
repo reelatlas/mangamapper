@@ -382,7 +382,9 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 
 **Promoted:** `docs/restructure/2026-12-14-rm73-sources/READERS.md` ▸ "What the briefs got wrong" and its call 6; the table's check is `docs/restructure/2026-12-14-rm73-sources/readers/build_table.py`; the kit's `skills/orchestrate/briefs.md` ("a robots file naming an Anthropic agent ... is a refusal", kit `d45428b`).
 
-**Correction:** 2026-12-16, the tidy's audit: my call 12 in the same file, ruled the same day, sharpens this. A site is off for an agent when its robots file names a token that covers a person's own agent (`anthropic-ai`, `Claude-Web`, `Claude-User`) or bars such agents at large; where it names `ClaudeBot` alone, the site's own channel for programs (an API, a dump) is used and its pages are not crawled. The kit's bullet still says it without that case: carried to the kit's review.
+**Correction:** 2026-12-16, the tidy's audit: my call 12 in the same file, ruled the same day, sharpens this. A site is off for an agent when its robots file names a token that covers a person's own agent (`anthropic-ai`, `Claude-Web`, `Claude-User`) or bars such agents at large; where it names `ClaudeBot` alone, the site's own channel for programs (an API, a dump) is used and its pages are not crawled. The kit's bullet still says it without that case: carried to the kit's review. Still so after its review of 2026-12-16 (`dd457db`); the mark is on the entry's last line.
+
+**Promoted:** as above, and the narrowing by my call 12 waits for the kit's `skills/orchestrate/briefs.md`: kit: pending
 
 ### 2026-12-14: An event script chose a stored word by its own test and wrote one no label names
 
@@ -434,7 +436,7 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 
 **Promoted:** the kit's `practices/testing-gates-and-shipping.md` T78 ("A fix gets its own blind read before it is leaned on": the same rule, held here four times in one sitting; carried to the kit's log the same day, `docs/learnings/2026.md` ▸ 2026-12-15, with a second lesson for `skills/orchestrate/SKILL.md` §3: a builder past three fix rounds hands the piece on); `docs/restructure/2026-12-12-rm58/wave4b.md` ▸ "Stage 2c, as it ran" ("What the blind reads caught").
 
-**Correction:** 2026-12-16, the tidy's audit: T78 holds the rule; this lesson's two specifics (the second read is given the round's diff alone and the rules as a list, never the first reader's verdicts; the dry run is asked "which wrong row would pass all of these") stand in the kit's log only (`docs/learnings/2026.md` ▸ 2026-12-15): carried to the kit's review.
+**Correction:** 2026-12-16, the tidy's audit: T78 holds the rule; this lesson's two specifics (the second read is given the round's diff alone and the rules as a list, never the first reader's verdicts; the dry run is asked "which wrong row would pass all of these") stand in the kit's log only (`docs/learnings/2026.md` ▸ 2026-12-15): carried to the kit's review. Since its review of 2026-12-16, `kit:T78` holds the first (the read is given the round's diff alone and the rules as a list).
 
 ### 2026-12-15: A label was offered that reads two ways, and the kind of a source was read as the work its numbers count in
 
@@ -443,7 +445,9 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 
 **Promoted:** `scripts/ingest/lib/labels/chapter-position.ts` ("Next new chapter", the name I picked from the four); `scripts/ingest/lib/episode-chapters-convert.ts` (`WORK_NOT_STORED`: a series whose source is not counted in chapters waits whole); `docs/PLAN.md` RM80.
 
-**Correction:** 2026-12-16, the tidy's audit: the homes above hold what was picked, not the rule. The rule (a word proposed for a label is read cold for a second meaning, and offered beside two or three other names) is general and has no home yet: carried to the kit's review, for the practice that holds copy.
+**Correction:** 2026-12-16, the tidy's audit: the homes above hold what was picked, not the rule. The rule (a word proposed for a label is read cold for a second meaning, and offered beside two or three other names) is general and has no home yet: carried to the kit's review, for the practice that holds copy. Still so after its review of 2026-12-16 (`dd457db`).
+
+**Promoted:** as above, and the rule waits for the kit's practice that holds copy: kit: pending
 
 
 ### 2026-12-16: A type-level check of `| null` passes on anything in the scripts' project
@@ -452,6 +456,8 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 - What I do now: a column's kind is held by the compiler (string, number, boolean read the same with or without the flag); whether it may be empty is held to the migration by a record written beside the type and read by a test.
 
 **Promoted:** `scripts/ingest/lib/episode-chapters.test.ts` (`STORED_ROW_SHAPE` and the note above it); nothing for the kit: the flag is this repo's setting, not a fact of TypeScript every project meets.
+
+**Correction:** 2026-12-16, the check-in's audit: `STORED_ROW_SHAPE` left in `fbafc655`. The record is `EPISODE_CHAPTER_COLUMN_KINDS` in `scripts/ingest/lib/episode-chapters.ts`, held to the migration by the test's case over the table's columns and to the type by `KINDS_MATCH_THE_TYPE` in `episode-chapters.test.ts`.
 
 ### 2026-12-16: A guard that held a count let a stale write of equal size through
 
@@ -465,7 +471,9 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 - The check that holds an agent's reading to its sentence was built to the brief's words ("every whole number inside a span the sentence writes"), with its own regex for spans. Each blind read found a way through it (a page span's numbers, a decimal no sentence writes, a page list used as the place a row was read from), each fix closed that one, and the next read found its sibling, because the check and the converter did not read a sentence the same way.
 - What I do now: a check of a reading takes what a sentence names from the one reading the converter uses, with the place of each number (`P2`), and adds nothing of its own; a class of fault that comes back on a second read is taken as the design's, not the round's.
 
-**Promoted:** `docs/restructure/2026-12-16-rm78-step3/RECORD.md` ▸ "Builder Y" (decisions 1 and 3: the one reading, with places) and `scripts/ingest/lib/episode-chapter-readings.ts`; nothing for the kit beyond its T78 (a fix gets its own blind read), which this run held seven times.
+**Promoted:** `docs/restructure/2026-12-16-rm78-step3/RECORD.md` ▸ "Builder Y" (decisions 1 and 3: the one reading, with places) and `scripts/ingest/lib/episode-chapter-readings.ts`; the kit's T78 (a fix gets its own blind read), which this run held seven times. The second clause (a class of fault that comes back on a second read is the design's, not the round's) stands here only and is general: kit: pending
+
+**Since then:** 2026-12-16, builder Z, decision 1: the check reads one span itself, the worded span (`24 (2nd half)-28`), where the converter has no reading, and the places of a volume. Each is named and tested in `episode-chapter-readings.ts` ("THE WORDED SPAN, the one span this file reads itself"). The rule as it stands: the check takes the converter's reading wherever the converter reads, and a reading of its own is named in the file's header and has its cases.
 
 ### 2026-12-16: Two models read the same lists apart, and their differences were the brief's open questions
 
@@ -479,7 +487,7 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 - Step 3's card estimated the trial at 0.15 million tokens for 24 agents. It came to 1.5 million: an agent spends about 30 thousand tokens on its own instructions and tools before the first list, and a list adds well under a thousand. The wave's estimate held only once batches were sized by lists, not by series (one agent a batch of 60 lists, not one a series).
 - What I do now: an estimate for a wave of readers is the count of agents times their base cost, plus the reading; the lever on the cost is how much one agent reads, and the card says the batch size.
 
-**Promoted:** `docs/restructure/2026-12-16-rm78-step3/RECORD.md` ▸ "Builder Y" (decision 12: batches of at most 60 lists); the kit's `docs/runs/depth-log.md` ▸ "Starting budgets" (a reader's base cost).
+**Promoted:** `docs/restructure/2026-12-16-rm78-step3/RECORD.md` ▸ "Builder Y" (decision 12: batches of at most 60 lists); the kit's `docs/runs/depth-log.md` ▸ "Starting budgets" (a reader of short items: the base cost, and since its review of 2026-12-16 the estimate as agents times that base plus the reading, with the batch size as the lever).
 
 
 Tidied: 2026-12-15 at 61cac2b3, since the last (fixed 89, for Sean 2, logged 3; the docs half, by five read-only reviewers and one builder: the docs, skills and agents read against 218 commits, the state rewritten, P27 naming the whole gate, R30 call 15 done on its trigger; calls 22 and 23 of the eighth pass; RM83, RM84, RM85. The code half waits for RM78 step 3, which is in the same files, and is in the state row)
@@ -498,20 +506,22 @@ Tidied: 2026-12-15 at 61cac2b3, since the last (fixed 89, for Sean 2, logged 3; 
 
 **Promoted:** `docs/restructure/2026-12-16-rm78-step3/checks/READING-BRIEF-as-sent.md` (rule 3 as corrected) and `RECORD.md` ▸ "The wave, as it ran"; nothing for the kit: its D46 already says a claim work leans on is read at its source.
 
+**Correction:** 2026-12-16, the check-in's audit: the two homes above hold the case and the corrected rule 3, not the rule for the next brief or gate. It stands now in `.claude/skills/add-rule/SKILL.md` ▸ "1. State the predicate and its witness" (a predicate keyed on a stored value).
+
 
 ### 2026-12-16: A note's kind looked like data a script could fold, and its words said otherwise
 
 - The design note said the note kinds that say how much "are folded into the rows", and the plan was a script: the kind onto every chapter the note's `chapters` field names. Before writing it, the wave's own rows were counted against the notes (1,255 bare rows inside some note's chapters) and nine notes of each kind were read beside their lists. A `partial` note on "656, 657" said 657 is adapted whole; an `abridged` note on "121-164" said whole chapters were cut, not that each was shortened; a `graft` note on chapter 64 said a skipped chapter is adapted here. The kind and the field are how a note was filed, often over a stretch of episodes. The fold became a reading of the note's words, and a second reading under that rule brought the checkers' wrong rows from 3.0% to 0.2%.
 - What I do now: before one stored field is folded into another by script, a sample of it is read against the words beside it, by kind, and the fold is a script only where the sample holds for every kind.
 
-**Promoted:** `docs/restructure/2026-12-16-rm78-step3/RECORD.md` ▸ "How a stored note folds into rows" (decisions 12 to 15) and `checks/READING-BRIEF-second.md` ▸ "The notes on the episode"; carried to the kit's review: its backend practice has no rule for folding one stored field into another.
+**Promoted:** `docs/restructure/2026-12-16-rm78-step3/RECORD.md` ▸ "How a stored note folds into rows" (decisions 12 to 15) and `checks/READING-BRIEF-second.md` ▸ "The notes on the episode"; the kit's `practices/backend-and-data.md` ▸ "Derived data stays honest" (`kit:B57`, new at its review of 2026-12-16, beside B53). RM78's design note said the kinds "are folded into the rows" until this check-in; it says read by their words now.
 
 ### 2026-12-16: A presumption about a source was measured on rows we already hold before it became a rule
 
 - 603 plain lists share chapters with no word to say how. The first rule drafted was a presumption (every shared chapter partially adapted in each list). Two read-only workers changed it: one read the code and found that a derived row's START is computed from its neighbor's END (`A21`), so "outside its range" was no evidence at all; the other counted, on 90 series where the chart matches the stored rows, what the researched record says of the same episodes (414 instances). Adjacent lists that share a chapter split it 59% of the time; a stray chapter an earlier list holds is a moved scene 56% of the time; a stray no earlier list holds could not be read from eight instances, and stays for research.
 - What I do now: before a rule presumes what a source's shape means, the shape is counted against the researched record of the same rows, the rule cites the share and its limits, and a shape too thin to count is left waiting, not ruled.
 
-**Promoted:** `docs/restructure/2026-12-16-rm78-step3/plain/CALIBRATION.md` and `RECORD.md` ▸ "The 603 plain lists: measured, then ruled" (rules 27 to 34); `docs/PLAN.md` RM73 (the scorecard of a source against verified rows is this method); carried to the kit's review as a candidate for its backend practice beside B53.
+**Promoted:** `docs/restructure/2026-12-16-rm78-step3/plain/CALIBRATION.md` and `RECORD.md` ▸ "The 603 plain lists: measured, then ruled" (rules 27 to 34); `docs/PLAN.md` RM73 (the scorecard of a source against verified rows is this method); the kit's `practices/backend-and-data.md` ▸ "Derived data stays honest" (`kit:B58`, new at its review of 2026-12-16, beside B33 and B53).
 
 ### 2026-12-16: A test that claimed "linear" under a two-second bound could not fail on its claim
 
@@ -522,18 +532,40 @@ Tidied: 2026-12-15 at 61cac2b3, since the last (fixed 89, for Sean 2, logged 3; 
 
 **Came back, a third time (2026-12-16, the fourth sitting):** the ratio of two wall-clock times (4,000 rows against 500, under 150) failed the gate at a load of 62, five agents reading the repo: 2.9 ms against 638.8 ms, 222 times. A run of milliseconds fits between two preemptions and a run of half a second is preempted many times, so a ratio of clock times still measures the load. The case now counts the CPU time the process itself spent (`process.cpuUsage`), takes the least of several runs at each size, and sets the sizes sixteen times apart (the square 256, a cube 4,096, the bound 600). Nine runs at loads of 63 to 109 read 52 to 84 times; with the bound at 40 it fails.
 
-**Promoted:** `scripts/ingest/lib/episode-chapter-readings.test.ts` (case 8, `9b56f932`, then `6412b9b5`, then the fourth sitting's form, its comment holding each failure and the measured figures); carried to the kit's review: its testing practice has T54 (a gate that cannot fail is a bug) and T30 (a flaky test is a real fault) and no line on timing tests. The third return refines the rule the kit is writing for this (a ratio of clock times is not enough: the time counted is the process's own CPU): kit: pending
+**Promoted:** `scripts/ingest/lib/episode-chapter-readings.test.ts` (case 8, `9b56f932`, then `6412b9b5`, then `6e9d943b`, its comment holding each failure and the measured figures); the kit's `practices/testing-gates-and-shipping.md` ▸ "Proof reads the thing itself" (`kit:T109`, new at its review of 2026-12-16, written with this entry's third return: the process's own processor time, the least of several runs). The lib's comment that called the check linear left with the tidy's code half (`a12a3874`).
 
 ### 2026-12-16: A newline ended the chain, and a commit went out under a merge's message
 
 - A merge was written on one line and its gate and commit on the next. The merge was refused (the index held staged docs), the next line ran anyway, and the gate passed a tree without the merge: a commit titled as the merge of builder Z held two doc files. It was caught by `git show --stat` before any push, its message corrected, and the merge made again in one chain.
 - What I do now: a merge, its gate and its commit are one line joined by `&&`, the index is clean before a merge, and a merge commit is read with `git show --stat` before the next step.
 
-**Promoted:** nothing in this repo beyond this entry; carried to the kit's review for `practices/pitfalls.md` ▸ git.
+**Promoted:** nothing in this repo beyond this entry; the kit's `practices/pitfalls.md` ▸ git (`kit:K167`, new at its review of 2026-12-16; `kit:T52` holds the chain).
 
 ### 2026-12-16: The second reading cost 4.09 million tokens against an estimate of 2.5
 
 - The card reused the first wave's figure for the same 45 readers. The brief had grown by half and each reader now read every list's notes (a median of 200 to 400 characters, on 1,127 lists). Past the estimate by more than half, which is the kit's trigger to ask whether the shape is still right: it was (two readings and an adjudicator, 0.2% of rows wrong), and the figure to carry is about 90 thousand tokens a reader of 45 lists with notes.
 - What I do now: an estimate taken from an earlier run of the same shape is scaled by what a reader is newly given to read, and the card says the scale.
 
-**Promoted:** `docs/restructure/2026-12-16-rm78-step3/RECORD.md` ▸ "The second reading, as it ran"; the kit's `docs/runs/depth-log.md` row is owed at its review.
+**Promoted:** `docs/restructure/2026-12-16-rm78-step3/RECORD.md` ▸ "The second reading, as it ran"; the kit's `docs/runs/depth-log.md` (the sitting's row, and "Starting budgets" ▸ a reader of short items: about 90k a reader of 45 lists with notes, and an earlier run's estimate scaled by what a reader is newly given; written at its review of 2026-12-16).
+
+### 2026-12-16: A blind read that ran its own cases against the branch found six faults the diff's readers had not
+
+- The converter's second round (builder P) came back green and went to a blind reader told to run cases of its own against the branch (Opus, 11 calls, 0.11 M tokens). It found six faults, among them an edge taken by arithmetic where rank was meant (the lists `10, 12` then `10, 12-13`) and a list converted and then rejected by the run's own proof. The read of the next round held them closed with 21 new cases and 39,000 generated series, and found two gaps in the proof itself. The same sitting, the kit's hook that reads a brief for a second route round a refused page stopped a brief over "the mirror at a researched END (`A47`)", a figure of speech in a rule about chapter ranges.
+- What I do now: a blind read of code that converts or writes data is asked to run cases against the branch, never to read the diff alone; a brief the hook stops over a word in another sense is reworded, and the stop goes to the kit the same sitting.
+
+**Promoted:** `docs/restructure/2026-12-16-rm78-step3/RECORD.md` ▸ "The converter's second round, landed" (the rounds and what each read found); the kit's `practices/testing-gates-and-shipping.md` ▸ "Blind checks before reliance" (`kit:T78`, refined at its review of 2026-12-16) and `tooling/refused.py` (`the mirror` alone is no longer read as a route, `dd457db`). Held again the same day: the tidy's lib changes were read this way before their merge (18 rows, no fault, `0013ed68`).
+
+### 2026-12-15: A loop of twenty runs was reported as passed and had run no test
+
+- Builder S proved a test's fix under load with a loop of twenty runs, and its commit said so (`e9f13031`). The loop had passed two test paths to the runner as one word; the runner found no file, and the loop finished all the same. It was caught at the merge, the loop run again (20 of 20, ten under load), and the claim corrected in the merge's own message (`d426c8af`).
+- What I do now: the proof of a repeated run is the count of tests each run reports, read from its output, never that the loop finished; a run that finds no test is a failure.
+
+**Promoted:** nothing in this repo beyond this entry and `d426c8af`'s message; the kit's `practices/testing-gates-and-shipping.md` T18 already says a check fails on an empty read, and its builder role's "run 20 times in a row" does not yet say what is counted: kit: pending
+
+### 2026-12-16: Three gates at once failed two heavy cases on their clocks, and the kit's two tools for it met their edges
+
+- With five agents reading and two builders gating, this sitting's gate failed three times on load and never on a change: the growth case of the reading check (the entry above), and twice the converter's case that holds two readings of a sentence to each other (6,350 ms at a load of 74 and 6,937 ms at 145, against the runner's default five seconds; 767 ms alone). The kit's slot tool makes a gate wait its turn, and its gate-first hook refuses a commit whose gate is run through that tool, since it looks for the Profile's chain itself: a session's own gate cannot take a slot here. The kit's parts check listed `src/interfaces/field/index.tsx`, the default interface, as imported by nothing: it does not read `import.meta.glob` (`src/interfaces/registry.ts`).
+- What I do now: a case whose claim is not a time gets the runner's clock set far off, in the commit that first sees it time out; my own gate waits for the builders' gates to end; and a finding a tool reports is read at its line before it is believed.
+
+**Promoted:** `scripts/ingest/lib/episode-chapters-convert.test.ts` (the case's limit and the three readings, `9e2f1097`); `kit:T109` and `kit:T30` hold the rule for the clock. Two faults of the kit's tools wait for it (`tooling/gate-slot.py` beside the gate-first hook; `tooling/project-shape.py --parts` and `import.meta.glob`): kit: pending
+

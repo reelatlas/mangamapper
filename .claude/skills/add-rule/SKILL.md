@@ -31,6 +31,15 @@ the series that proves it (the witness) and the failure that produced it.
 If you cannot name a witness, the rule is a hunch — go research first
 (`R1`).
 
+A predicate keyed on a stored value (a range, a total, a kind): read the
+ledger rule that writes that value first
+(`python3 -I ~/Projects/claude-kit/tooling/ids.py show mm:<id>`) and say
+what the value leaves out. The stored START to END leaves out the sliver at
+each edge on purpose (`A10`, `A47`), so "outside the stored range" took an
+episode's own boundary chapter for a moved scene, and 170 lists were read
+again (`docs/LEARNINGS.md`, 2026-12-16). The same before a brief hands a
+judgment on a stored value to agents.
+
 ## 2. The gate — in `scripts/ingest/lib/`, never at a call site (`P2`)
 
 - A DECLARATIVE ruling map (if the rule needs per-series values) goes in
