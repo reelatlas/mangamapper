@@ -194,3 +194,30 @@ your tool-call count and the file paths. American spelling.
 | Hellsing | 92 | correct | 89 | APPLY | a third lineage read by the verifier |
 | Cardcaptor Sakura | 50 | keep | 50 | agrees: keep, the file to correct | the Japanese infobox says 49 + an extra; its lead says 50 |
 | Elemental Gelade | 96 | cannot be settled | none | agrees: cannot be settled | one uncited lineage |
+
+## Ruled and healed (2026-12-16, the third sitting)
+
+My words: "I agree with all of your calls and recommendations", read back to me as calls 16 to 19 of the eighth
+pass, each as recommended: 30 corrections, the reading behind every total (call 17), four scope rulings (Komi 500,
+Dr. STONE 232, Beelzebub 240, Shugo Chara! 48) and Kamisama Kiss 149.
+
+| Step | When (UTC) | Read back |
+|---|---|---|
+| Builder T (Opus, its own worktree): 35 entries in `CHAPTER_SPACE_OVERRIDES`, the reading as ledger rule `N36`, the research agent's definition | 04:3x | each of the 35 values compared by script with the ruling: 0 wrong, 0 duplicate; a test pins all 35 |
+| A blind checker (Sonnet) over the 35 written reasons against the verdict and verify files | 04:4x | 34 clean; Kamisama Kiss's "our own mapping ends at 149" rests on this brief's table, not on its verdict file |
+| No series shares a manga with one of the 35 (read from `series`) | 04:2x | 35 series, 35 manga |
+| The merge, the bundles rebuilt (`6f2232bf`), the system census | 04:44 | OK; lib hash `8ea139673586…` current in every bundle |
+| Deploy of the five functions | 04:45:43 to 04:46:01 | exit 0, clear of the hourly run at :40 |
+| One real run (`invoke_edge_refresh('refresh-mu')`) | 04:46:03 | `ingest_runs` 4215: ok |
+| Push of `main` | 04:47 | in sync with `origin/main` |
+| `assert-overrides.ts --dry-run` | 04:4x | exactly the 35, each total as ruled, volumes untouched; one more value by the healer's own rule: Hellsing's latest-known chapter 95 → 89 (`heal-dry-2026-12-16.txt` beside this file) |
+| `assert-overrides.ts` | 04:5x | "57 ruled, 35 asserted"; the dry run again: 0 asserted |
+| The audit of the live data | 04:5x | none of the 35 series in a violation class; `anchor_beyond_display_total` 2 (Soul Eater Not!, my standing sign-off), `ruling_violation` 1 (Detective Conan 1223), both as before |
+
+Found by the audit and not from this heal, for the next consolidate: `continue_offwalk_healer` 8 (Black Clover 172 to
+180), `continue_source_without_kind` 4 (To Love Ru 32, We Never Learn 26, Blood Blockade Battlefront 12, Ouran 26),
+`anchor_on_noncanon_row` 2 (My Dress-Up Darling 13, Blood Blockade Battlefront 12), `run_stuck` 2 (AFG runs 4150 and
+4181).
+
+Still held, with what would settle each: Blood Blockade Battlefront, Elemental Gelade, BTOOOM!, Girls' Last Tour.
+The volumes' turn comes after.

@@ -1,0 +1,54 @@
+[assert-overrides] standings (T27): no anime-only-canon rows stand
+  you-and-i-are-polar-opposites: totals 76/8 → 65/8 (N35)
+  relife: totals 238/15 → 222/15 (N35)
+  elfen-lied: totals 113/12 → 107/12 (N35)
+  attack-on-titan: totals 141/34 → 139/34 (N35)
+  my-dress-up-darling: totals 119/15 → 115/15 (N35)
+  soul-eater: totals 117/25 → 113/25 (N35)
+  akame-ga-kill: totals 80/15 → 78/15 (N35)
+  food-wars: totals 324/36 → 315/36 (N35)
+  vinland-saga: totals 224/29 → 220/29 (N35)
+  oshi-no-ko: totals 171/16 → 166/16 (N35)
+  demon-slayer-kimetsu-no-yaiba: totals 207/23 → 205/23 (N35)
+  a-certain-scientific-railgun: totals 180/21 → 170/21 (N35)
+  twin-star-exorcists: totals 142/35 → 134/35 (N35)
+  to-love-ru: totals 167/18 → 162/18 (N35)
+  call-of-the-night: totals 203/20 → 200/20 (N35)
+  my-hero-academia-vigilantes: totals 133/15 → 126/15 (N35)
+  jujutsu-kaisen: totals 272/30 → 271/30 (N35)
+  claymore: totals 159/27 → 155/27 (N35)
+  boruto-naruto-next-generations: totals 81/20 → 80/20 (N35)
+  fairy-tail: totals 549/63 → 545/63 (N35)
+  undead-unluck: totals 244/27 → 239/27 (N35)
+  boarding-school-juliet: totals 121/16 → 119/16 (N35)
+  chrono-crusade: totals 59/8 → 56/8 (N35)
+  prison-school: totals 279/28 → 277/28 (N35)
+  blade-of-the-immortal-ona: totals 219/30 → 206/30 (N35)
+  yu-yu-hakusho-ghostfiles: totals 176/19 → 175/19 (N35)
+  rave-master: totals 298/35 → 296/35 (N35)
+  zatch-bell: totals 324/33 → 323/33 (N35)
+  hellsing: totals 92/10 → 89/10 (latest_known 95 → 89) (N35)
+  deadman-wonderland: totals 58/13 → 57/13 (N35)
+  komi-cant-communicate: totals 537/37 → 500/37 (N35)
+  dr-stone: totals 236/27 → 232/27 (N35)
+  beelzebub: totals 252/28 → 240/28 (N35)
+  shugo-chara: totals 55/12 → 48/12 (N35)
+  kamisama-kiss: totals 154/25 → 149/25 (N35)
+[assert-overrides] chapter spaces (N35): 57 ruled, 35 asserted — DRY RUN
+[assert-overrides] parallel series (A46): 1 ruled, 0 anchors removed — DRY RUN
+[assert-overrides] arcs (A46): 8 rows asserted over 1 series, 0 stale removed, 0 maps refused — DRY RUN
+[assert-overrides] correspondence (A46): 0 ruled rows asserted, 0 stale removed — DRY RUN
+[assert-overrides] anchor suppression (A44): 42 ruled rows, 0 anchors removed — DRY RUN
+[assert-overrides] chart suppression (G26): 1 ruled series, 0 afg anchors removed — DRY RUN
+[assert-overrides] permanence (P25): 0 locked, 0 asserted — DRY RUN
+[assert-overrides] franchises (I43): 54 franchises, 142 memberships, 0 asserted, 0 stale rows removed — DRY RUN
+[assert-overrides] visibility (P39): 34 staged, 0 asserted — DRY RUN
+[assert-overrides] dispositions (I11 / P40): 5 ruled exclusions, 0 asserted — DRY RUN
+[assert-overrides] mapping modes (A40): 10 ruled loose, 0 asserted — DRY RUN
+[assert-overrides] types (T6): 902 ruled rows checked, 0 asserted — DRY RUN
+[assert-overrides] retired annotations (A45): 22 ruled keys, 0 standing rows removed — DRY RUN
+[assert-overrides] standing annotations (T26): 393 rows asserted, 0 stale ruling rows removed, over 31 series — DRY RUN
+[assert-overrides] side_source standings (T26): 0 rows → filler, 0 held by a T6 pin — DRY RUN
+[assert-overrides] air dates (G53): 199 ruled rows checked, 0 asserted — DRY RUN
+[assert-overrides] titles (G53): 58 ruled rows checked, 0 asserted — DRY RUN
+[assert-overrides] air-date order (G54): 366 series walked, 0 dates withheld — DRY RUN
