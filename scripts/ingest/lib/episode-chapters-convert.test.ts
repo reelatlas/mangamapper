@@ -1,11 +1,14 @@
 // RM78 step 2, round 2: a list is written whole, or it waits whole for step 3 with one reason. Every shape of DESIGN
 // §1's table as a literal case, each waiting reason in its order, the boundary case both ways, and the proof's
 // identities made to fail by a deliberately wrong count.
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
   WAIT_ORDER,
   boundaryChapters,
   chaptersNamedAnywhere,
+  namedAnywhereByHand,
   namedBy,
   onlyFillerBetween,
   classOf,
@@ -34,6 +37,19 @@ const conv = (ps: P[], f = facts()) => convertSeries('s', ps.map(pos), f);
 const one = (sentence: string | null, o?: P[2], f = facts()) => conv([[1, sentence, o]], f);
 const rowsOf = (c: SeriesConversion) => c.rows.map((r) => [r.episode, r.seq, r.chapter, r.extent]);
 const waits = (c: SeriesConversion) => c.lists.map((l) => [l.episode, l.wait]);
+const upTo = (a: number, b: number) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
+/** RM78 step 3 decision 1's table: a sentence, and every chapter 0 to 400 it names after the page list */
+const PAGE_LISTS: [sentence: string, after: number[]][] = [
+  ['16, 14 (p.21-24), 15 (p.10), 17 (p.1-2, 6-23, 33-37, 39-40)', [14, 15, 16, 17]],
+  ['32 (pp.1-5, 9-29, 33-38), 33 (pp.1-26), 34 (pp.28-30), 35, 36 (pp.1-14)', [32, 33, 34, 35, 36]],
+  ['91 (p1-2, 6-19), 92, 93', [91, 92, 93]],
+  ['1 (graft: p25, 36, 44-65 — bulk of ch 1 backstory as flashback), 11', [1, 11]],
+  ['169-171 + ch 172 pp 3-6 (the Shachi/Lin exchange at the shore)', upTo(169, 172)],
+  ['56 (+start of 57; ch-55 recap; ch-60 bit)', [55, 56, 57, 60]],
+  ['58 (last 5 pages), 59-60', [5, 58, 59, 60]],
+  ['212 (pp. 2-10 of 18 — first-time pages)', [18, 212]],
+  ['68, 69 (p.2, 4, 6-8, 10, 11), Kalego Gaiden 1', [1, 68, 69]],
+];
 
 describe('the shapes of DESIGN §1, one literal case each', () => {
   it('a bare chapter is one row, whole', () => {
@@ -306,7 +322,7 @@ describe('round 6: the greedy reading holds a list another sentence names anywhe
     expect(miss[0].offenders).toEqual(['s, 44: 100 → #1 100 whole | ep 17: 68 (+ ch 100 cold-open gag only)']);
   });
   it('both readings agree, number by number, on every sentence above', () => {
-    const sentences = ['65b, 66b, 67, 68a, 69b', '99 (opens on the tail of 98)', '56 (+start of 57; ch-55 recap; ch-60 bit)', '135-139 + vol-34 extended-ending pages', '52, 54, 56.5', '61(1/2)', '212 (pp. 2-10 of 18 …)', '100 (partial - selected 4-koma strips only)', '300 (the duel) is animated in ep 114', 'v1 ch 30 (from the respawn)', '30 (2nd half)', '12–13, 14—15', '20-18', '10.5-12'];
+    const sentences = ['65b, 66b, 67, 68a, 69b', '99 (opens on the tail of 98)', '56 (+start of 57; ch-55 recap; ch-60 bit)', '135-139 + vol-34 extended-ending pages', '52, 54, 56.5', '61(1/2)', '212 (pp. 2-10 of 18 …)', '100 (partial - selected 4-koma strips only)', '300 (the duel) is animated in ep 114', 'v1 ch 30 (from the respawn)', '30 (2nd half)', '12–13, 14—15', '20-18', '10.5-12', ...PAGE_LISTS.map(([sentence]) => sentence), '40 pp 1-5, 6', '7 (p.2 ~ 4, 9.5)', '157 (p.18-20, 158 p.1-3)', '157 (p.18-20, 158)', '10 (p.3-5, 11 pp. 2-4, 12 page 1)', '157 (1p 5)', '157 (_p 5)', '157 (ép 5)', '157 (1p 5, 9)'];
     for (const sentence of sentences) {
       const mine = chaptersNamedAnywhere(sentence);
       const st = [{ series_id: 's', episode: 1, chapters_adapted: sentence }];
@@ -317,6 +333,59 @@ describe('round 6: the greedy reading holds a list another sentence names anywhe
         expect(byHand, `${sentence} @ ${ch}`).toBe(mine.has(ch));
       }
     }
+  });
+});
+
+describe('RM78 step 3, decision 1: a page list inside a parenthesis names no chapters', () => {
+  const named = (has: (c: number) => boolean) => Array.from({ length: 401 }, (_, c) => c).filter(has);
+  it.each(PAGE_LISTS)('%s names %j, by both readings', (sentence, after) => {
+    expect(named((c) => chaptersNamedAnywhere(sentence).has(c))).toEqual(after);
+    expect(named(namedAnywhereByHand(sentence))).toEqual(after);
+  });
+  it.each([
+    ['40 pp 1-5, 6', [6, 40], 'a marker outside a parenthesis sets aside its own number, and no list follows'],
+    ['7 (p.2 ~ 4, 9.5)', [7], 'a tilde joins the list; a decimal in it is a page too'],
+    ['7 (p.2. 9)', [7, 9], 'a dot is not one of the list’s characters: the list has ended'],
+    ['7 (p.2, ep 4, 9)', [7, 9], 'a letter ends the list; 4 is set aside after ep, and 9 is read as before'],
+    // the blind read of 8abc272c: a number of the list followed by a page marker is a chapter and ends the list
+    ['157 (p.18-20, 158 p.1-3)', [157, 158], 'a page marker after 158 makes it a chapter; 18-20 and 1-3 stay pages'],
+    ['157 (p.18-20, 158)', [157], 'the rule’s accepted risk: a chapter in a page list with no marker after it is read as a page'],
+    ['10 (p.3-5, 11 pp. 2-4, 12 page 1)', [10, 11, 12], 'each marker after a number ends the list, and the next marker opens one'],
+    // and a marker glued to a letter of any script, a digit or an underscore is no marker (naming more holds more)
+    ['157 (1p 5)', [1, 5, 157], 'a digit before p (the 1 is a number of its own, named as before)'],
+    ['157 (_p 5)', [5, 157], 'an underscore before p'],
+    ['157 (ép 5)', [5, 157], 'a letter outside ASCII before p'],
+    ['157 (1p 5, 9)', [1, 5, 9, 157], 'no marker, so no page list'],
+  ])('%s names %j (%s)', (sentence, after) => {
+    expect(named((c) => chaptersNamedAnywhere(sentence).has(c))).toEqual(after);
+    expect(named(namedAnywhereByHand(sentence))).toEqual(after);
+  });
+  it('a list named only by a page list converts, and the proof agrees', () => {
+    const series: P[] = [[8, '6'], [26, '16, 14 (p.21-24), 15 (p.10), 17 (p.1-2, 6-23, 33-37, 39-40)']];
+    const c = conv(series);
+    expect(waits(c)).toEqual([[8, null], [26, 'worded_entry']]);
+    expect(rowsOf(c)).toEqual([[8, 1, 6, 'whole']]);
+    const st = series.map((p) => ({ series_id: 's', ...pos(p) }));
+    expect(proof(st, [c], new Map([['s', 'manga']])).checks.filter((k) => !k.ok)).toEqual([]);
+  });
+
+  // the 131 lists the greedy reading alone held on 2026-12-16 (greedy-held.jsonl), each with the partner sentences that
+  // held it; the expected answer was made by this code and then read line by line: every list that clears was held
+  // only by numbers in a page list, and the 46 still held are held by a number outside one
+  const lines = (path: string) => readFileSync(resolve(process.cwd(), path), 'utf8').trim().split('\n').map((l) => JSON.parse(l));
+  const held = lines('docs/restructure/2026-12-16-rm78-step3/greedy-held.jsonl') as { series_id: string; episode: number; sentence: string; partners: { sentence: string }[] }[];
+  const expected = lines('scripts/ingest/lib/fixtures/greedy-held-2026-12-16.expected.jsonl') as { series_id: string; episode: number; sentence: string; held_before: number[]; held: number[] }[];
+  it('reads every one of the 131 lists, in the fixture’s order; 85 clear, 46 stay held', () => {
+    expect(held).toHaveLength(131);
+    expect(expected.map((e) => [e.series_id, e.episode, e.sentence])).toEqual(held.map((h) => [h.series_id, h.episode, h.sentence]));
+    expect(expected.filter((e) => e.held.length === 0)).toHaveLength(85);
+  });
+  it.each(held.map((h, n) => [`${h.series_id} ${h.episode}`, h, expected[n]] as const))('%s: held by the chapters the fixture names, by both readings', (_name, h, e) => {
+    const chapters = plainPass(h.sentence).expanded!;
+    expect(chapters.filter((c) => h.partners.some((p) => chaptersNamedAnywhere(p.sentence).has(c)))).toEqual(e.held);
+    expect(chapters.filter((c) => h.partners.some((p) => namedAnywhereByHand(p.sentence)(c)))).toEqual(e.held);
+    expect(e.held_before.length).toBeGreaterThan(0);
+    expect(e.held.every((c) => e.held_before.includes(c))).toBe(true);
   });
 });
 
