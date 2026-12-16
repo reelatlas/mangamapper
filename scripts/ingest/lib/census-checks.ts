@@ -7,7 +7,8 @@
 
 import { isSourceClosed } from './rulings/source-kinds';
 import { repeatedSegment } from './note-text';
-import { formatNumbers, rowFacts, SAYS_WHAT_IT_ADAPTS, walkContinue, type CoverageAnchor, type CoverageAnnotation, type CoverageIndex } from './coverage';
+import { EXTENT_TOUCH, formatNumbers, rowFacts, SAYS_WHAT_IT_ADAPTS, spanReadings, strongestTouch, walkContinue, type CoverageAnchor, type CoverageAnnotation, type CoverageIndex, type Touch } from './coverage';
+import { isEpisodeChapterExtent } from './episode-chapters';
 
 export type BoundaryRow = { manga_anilist_id: number; volume: number; chapter_start: number; chapter_end: number | null; source: string; source_page: string | null };
 export type MangaSeries = { id: string; total_chapters: number | null; manga_status: string | null };
@@ -164,3 +165,41 @@ export function secondShowingsUnexplained(seriesId: string, index: CoverageIndex
  * final (T32: finished or discontinued); the reason it cannot, else null */
 export const lockSourceBlock = (row: { manga_status: string | null }, instrument: boolean): string | null =>
   instrument && !isSourceClosed(row.manga_status) ? `source ${row.manga_status}` : null;
+
+export type ReadingRow = { episode: number | null; chapter: number | null; volume: number | null; work: string | null; extent: string };
+
+/** walk_touch_offrows (C2, 2026-12-16; a listing): two readers of one sentence, side by side. For every episode whose
+ * position has a sentence (chapter_anchors.chapters_adapted) and rows in episode_chapters, each chapter either names:
+ * the walk's reading of the sentence (lib/coverage.ts#spanReadings: whole / part / never) against the rows' extent read
+ * by EXTENT_TOUCH (whole and shortened are whole; partially_adapted and few_pages are part; moved_scene is never, the
+ * walk's own reading of a moved piece). A chapter the sentence names that no row holds (a reading's left_out) is never;
+ * a chapter in rows the sentence does not name is never to the walk. Another work's rows are not the series' chapters
+ * and are left out, as the walk leaves them; a fractional chapter is read at its whole number, as the walk reads it;
+ * a row counted in volumes (no chapter) is read at its volume. A film's rows (watch_position) have no sentence here.
+ * One line a disagreement, the words the walk read quoted: what is left is the size of RM78 step 4 (the walk reading
+ * the rows), never a reason to widen the walk's words past the wording rules. */
+export function walkTouchOffRows(seriesId: string, sentences: { episode: number; chapters_adapted: string | null }[], rows: ReadingRow[]): string[] {
+  const byEp = new Map<number, ReadingRow[]>();
+  for (const r of rows) if (r.episode != null && r.work == null) byEp.set(Number(r.episode), [...(byEp.get(Number(r.episode)) ?? []), r]);
+  const out: string[] = [];
+  for (const a of [...sentences].sort((x, y) => x.episode - y.episode)) {
+    const own = byEp.get(Number(a.episode));
+    if (!own?.length || !String(a.chapters_adapted ?? '').trim()) continue;
+    const walk = spanReadings(a.chapters_adapted);
+    const fromRows = new Map<number, { touches: Touch[]; extents: string[] }>();
+    for (const r of own) {
+      const unit = r.chapter != null ? Math.floor(Number(r.chapter)) : r.volume != null ? Number(r.volume) : null;
+      if (unit == null || !isEpisodeChapterExtent(r.extent)) continue;
+      const e = fromRows.get(unit) ?? { touches: [], extents: [] };
+      e.touches.push(EXTENT_TOUCH[r.extent]); e.extents.push(r.extent);
+      fromRows.set(unit, e);
+    }
+    for (const c of [...new Set([...walk.keys(), ...fromRows.keys()])].sort((x, y) => x - y)) {
+      const w = walk.get(c), rs = fromRows.get(c);
+      const wt = w?.touch ?? 'never', rt = rs ? strongestTouch(rs.touches) : 'never';
+      if (wt === rt) continue;
+      out.push(`${seriesId}: ep ${a.episode} ch ${c} the walk reads ${wt}, the rows say ${rs ? [...new Set(rs.extents)].join(' + ') : 'nothing (left out)'} — ${w ? `"${w.segment.trim()}"` : 'not in the sentence'}`);
+    }
+  }
+  return out;
+}

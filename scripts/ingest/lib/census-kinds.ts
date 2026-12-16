@@ -84,6 +84,9 @@ export const CENSUS_CLASS_KINDS: Record<string, CensusClassKind> = {
   // C2 / A44 (amended 2026-12-13; RM58 wave 4b): rows the continue rules cannot settle from the data we hold, listed so
   // the series is mapped or the row is ruled through the data cycle (RM74); nothing moves on them: listings
   positionless_unexplained: 'listing', continue_behind_unmapped: 'listing', jump_across_unmapped: 'listing', second_showing_unexplained: 'listing',
+  // C2 (amended 2026-12-16): the walk's reading of a sentence against its readings' rows (RM78), the size of RM78 step 4
+  // (the walk reading the rows); nothing moves on it: a listing
+  walk_touch_offrows: 'listing',
 };
 
 /** the suffix printed beside a class count */

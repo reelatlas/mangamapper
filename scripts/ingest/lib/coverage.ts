@@ -13,8 +13,21 @@
 //
 // FINISHED = substantively adapted (T28): a position (START / END — A10 / A47 already judged it), a bare listing in
 // chapters_adapted, or an `abridged` annotation. A page-ranged or partial listing TOUCHES (the chapter stays open);
-// sliver / teaser / recap / flashback / graft / restaging wording and `recap` / `graft` / `partial` annotations
-// never finish. An unanchored row contributes nothing: unknown is never finished (A14). Watch order is the episode
+// partial is every share word of the reading brief, in three kinds (OPENING / MIDDLE / CLOSING, amended 2026-12-16):
+// a CLOSING share (rest, remainder, end, tail, …) finishes the chapter at its episode, so it never holds an END open;
+// sliver / teaser / recap / flashback / graft / restaging / pulled-forward wording and `recap` / `graft` / `partial`
+// annotations never finish. NOT READ, so far (RM78 step 4 reads the rows instead): words after a span ("4-5 (ch 5 =
+// Club's fight only)", "131-133 (first half)": the span is whole), words on a volume entry ("v20 ch 7 (…)" is a part,
+// never closing), a fraction, 序盤 / 終盤, "(ending)", a letter written onto the number ("65b"). Left as they are, on
+// purpose: an entry whose head is prose ("59 + 63 (…)") touches its chapters (hunter-x-hunter 44, berserk 21); a
+// scrap word outranks a share word in one entry (gangsta 12 "26 (from … flashback to the chapter's end …)" is never); a
+// description that happens to open with a share word ("rest day at the inn") would read as one: no stored entry does.
+// LEFT by the re-read of 8354fd9a (2026-12-16): a "from" share whose own description holds "to" reads as bounded (errs
+// toward open); a worded second half that airs before its first half closes the chapter early (naruto-shippuden 159 /
+// 160, no value moves today); parts in two episodes that add up to the whole are still "partly adapted" (hunter-x-hunter
+// 36 and 62, record-of-ragnarok 18, naruto-shippuden 155, oshi-no-ko 14: RM78 step 4); "half" inside a description
+// reads as a share (naruto-shippuden 302 "Mū's split half": holding it to the brief's positions also unreads
+// naruto-shippuden 142 "Taka half" and tokyo-mew-mew 41, both partial rows). An unanchored row contributes nothing: unknown is never finished (A14). Watch order is the episode
 // number. Volume-space owners (T24) walk in volumes with the same code. Pure; ONE derivation for the healer, the
 // audit and the apply (P2); unit-tested on the rows that ruled it.
 import { allSegments, volumeUnit } from './sliver';
@@ -45,7 +58,81 @@ export const SAYS_WHAT_IT_ADAPTS: ReadonlySet<string> = new Set(['adopted', 'sid
 
 const SCRAP = /sliver|teaser|cold[- ]open|fragment|panel|scrap|recap|flashback|montage|preview|replay|relocat|graft|restag|re-?staged|re-?shown|retold|clip|condens|motif|echo|allud|callback|homage|mirror|reprise|revisit|nod to|wrap-?up|wrap\b/i;
 const WHOLE_WORDS = /\b(complete|in full|whole|entire|full chapter)\b/i;
-const PARTIAL_WORDS = /\bp\.?\s*\d|\bpp\.?|pages?\b|partial|\bhalf\b|opening|closing|\bfirst\b|\blast\b|remainder|rest of|beats|\bonly\b|through|\bto p|\bfrom p|\bend of\b|\bstart of\b/i;
+// "first-time" says a first adaptation, never a share (prince-of-tennis-national-tournament 2: "245 (interlude, first-time)",
+// a whole row; 2026-12-16)
+const PARTIAL_WORDS = /\bp\.?\s*\d|\bpp\.?|pages?\b|partial|\bhalf\b|opening|closing|\bfirst\b(?![- ]time)|\blast\b|remainder|rest of|beats|\bonly\b|through|\bto p|\bfrom p|\bend of\b|\bstart of\b/i;
+// C2 (amended 2026-12-16, batch 26): the share words of the reading brief (docs/restructure/2026-12-16-rm78-step3/checks/
+// READING-BRIEF-second.md, "The extent of a row" 1 and 2) and of batch 26's protocol (a part named as a scene), read on
+// the entry's OWN words (ownWords). Before them the walk read "13 (part: the man's death …)" whole (ranking-of-kings 2
+// moved to 14) and "139 (up to the voyage, …)" whole (golden-kamuy 24). Each was held against every stored sentence
+// whose readings' rows say whole (walk_touch_offrows): a word that misread one is narrowed to where it is a share.
+// THREE KINDS (C1, 2026-12-16): an OPENING share and a MIDDLE (or unsized) share touch the chapter and leave it open; a
+// CLOSING share says the chapter's remainder is adapted here, so nothing is pending after it and it FINISHES the chapter
+// at this episode (saysClose, a contribution's `closes`; C1 opens an END only "while a later first-time remainder is pending"). The brief sorts
+// them: on a span, "cont., rest, remainder, from" sit on the FIRST chapter (the one a previous episode began) and "part,
+// first half, up to, begun" on the LAST; its edge scraps are a head, an opening, start of (the chapter's start) and a
+// tail, end of (its end); "an a or b after the number" is a chapter's first or second half.
+// A word inside a description names something else ("to start the Living Corpse Reincarnation", "the Dead End Symphony",
+// "eighth tail", "emerges from the incense burner"), so the lead words are read as the entry's first word only.
+//   - OPENING: up to (anywhere); start, head, begun, beginning, a lone `a` (first word; gintama 357 "648(beginning)" is
+//     a few_pages row). With them the walk's older opening, first, start of.
+const OPENING_ANY = /\bup to\b/i;
+const OPENING_LEAD = /^(?:ch\.?\s*\d+\s+)?(?:start|head|begun|beginning)(?![\w-])|^a$/i;
+//   - MIDDLE or unsized: a part / parts / partly / pt.N, most, the bulk, cont. (anywhere); a NAMED scene: the entry's
+//     first phrase is a scene ("one scene", "final scenes", "scene: Ogata hands Hijikata the Barato skin"), never a scene
+//     a description mentions on its way ("… the arm-severing scene is ch 345's own material"). "cont." is the brief's
+//     first-chapter word, kept unsized: it says the chapter was begun before, not that it ends here.
+const MIDDLE_ANY = /\bpart(?:s|ly)?\b|\bpt\.?\s*\d|\bmost\b|\bbulk\b|\bcont\b/i;
+const SCENE_NAMED = /^[^,;:—–()]*\bscenes?\s*(?:$|[,;:—–]|-\s)/i;
+//   - CLOSING, as the first words: rest / the rest, remainder, end (and end of), tail, the second half of a pair the
+//     walk already reads (second half, 2nd half, latter part / half, back half beside first half and front half;
+//     closing pages / closing scene beside opening; a page range that runs to the end, "p.15-end", "p.7-", beside
+//     "p.1-6"); anywhere: "finished from ep N", "remaining pages"; a lone `b`. Not "minus its closing pages"
+//     (fist-of-the-north-star 110: the first words are not the share) nor "ch 176's closing pages open ep 129".
+//     NOT READ: "(ending)" (no stored entry opens with it); a letter written onto the number ("65b"): the one stored
+//     sentence with it, beastars 18 "65b, 66b, 67, 68a, 69b", airs 66b and 69b BEFORE their first halves (ep 21:
+//     "66 (start)", "69 (part)"), so closing them would finish a chapter whose opening is still to come.
+const CLOSING = /^(?:ch\.?\s*\d+\s+)?(?:(?:the\s+)?(?:rest|remainder)|end|tail|(?:second|2nd|back)\s+half|latter\s+(?:part|half)|closing\s+(?:pages?|scenes?)|p\.?\s*\d+\s*[-–]\s*(?:end\b|$))(?![\w-])|\bfinished from\b|\bremaining pages\b|^b$/i;
+//   - "from" as the first word closes (the brief's first-chapter word: "11 (from the Shadow clan's fall)"), unless it
+//     names the chapter's start ("from its opening": fist-of-the-north-star 134) or the share is bounded at its other end
+//     too ("from the duel up to the fall", "from p.3 to p.10", "from p.3-10": a MIDDLE share; "from p.12 to the end"
+//     still closes: fairy-tail 256)
+const FROM_LEAD = /^(?:ch\.?\s*\d+\s+)?from(?!\s+(?:its|the)\s+(?:opening|start|beginning))(?![\w-])/i;
+const FROM_BOUNDED = /\bfrom\b(?!.*\bto\s+(?:the|its|the\s+chapter['’]s)\s+end\b).*?\b(?:up to|to|through|until|till)\b|\bfrom\s+p\.?\s*\d+\s*[-–]\s*\d/i;
+// A fraction ("288(1/2)", "190(2/5)") sizes an amount, never a place in the chapter: gintama 34 and 35 both store
+// "86(1/2)", the two halves of one chapter, and reading either as the chapter's opening would hold 86 open after both.
+// It stays as the walk read it before (whole), its rows listed by walk_touch_offrows.
+// a MOVED piece is read as SCRAP reads a relocated or grafted one (never): "pulled forward" ("8 (Bebin-Kage scene pulled
+// forward)"), unless the same clause names another episode or chapter as what was pulled ("… which ep 149 pulled forward"
+// on fist-of-the-north-star 150, "possibly ch 17 'Camp' pulled forward" on heavens-lost-property 5). Not "moved"
+// (naruto-shippuden 117: "350 (… plus the chapter's Konoha half, moved to the end of the episode …)" is adapted whole
+// there) and not "interlude" (prince-of-tennis-national-tournament 2: "245 (interlude, first-time)", whole)
+const MOVED = /\bpulled forward\b/i;
+const MOVED_OTHER = /\b(?:ep|ch)\.?\s*\d+[^,;:—–]*\bpulled forward\b/i;
+const movedPiece = (qualifier: string): boolean => { const own = ownWords(qualifier); return MOVED.test(own) && !MOVED_OTHER.test(own); };
+/** the words an entry says of its OWN chapter: the parenthesis less its '+ …' clauses, which name another chapter's
+ * material (the reading brief: "30 (+ Enzio scene from 29)" leaves 30 whole), and less quoted words, a title or a line
+ * ("her joining 'for part of the way'") */
+/** quoted words removed: a quote opens where no letter is before it and closes where none is after it; an apostrophe
+ * inside a word does not close it (naruto-shippuden 154: "409 (…; 'you'd have to die first')", a whole row: its "first"
+ * is a line of dialogue; 2026-12-16) */
+const QUOTED = /(?<!\w)['‘"“](?:[^'‘’"“”]|['’](?=\w))*['’"”](?!\w)/g;
+const unquoted = (qualifier: string): string => qualifier.replace(QUOTED, ' ');
+const ownWords = (qualifier: string): string =>
+  unquoted(qualifier.replace(/^\(\s*/, '').replace(/\)\s*$/, ''))
+    .replace(/\+[^;]*/g, ' ')
+    .replace(EPISODE_HALF, ' ')
+    .trim();
+/** "Part A" / "Part B" (a capital P and one capital letter) names the EPISODE's halves, not a share of the chapter: gintama
+ * 111 "172 (Part B; Part A anime-original)" and 120 "187 (…)", both typed mixed, 172 and 187 named by no other episode */
+const EPISODE_HALF = /\bPart [A-Z]\b(?:\s+anime-original)?/g;
+/** the entry's own words say a part of its chapter (C2): the walk's partial words, or an opening, middle or closing share */
+const saysPart = (qualifier: string): boolean => {
+  const own = ownWords(qualifier);
+  return PARTIAL_WORDS.test(unquoted(qualifier)) || OPENING_ANY.test(own) || OPENING_LEAD.test(own) || MIDDLE_ANY.test(own) || SCENE_NAMED.test(own) || CLOSING.test(own) || FROM_LEAD.test(own);
+};
+/** a CLOSING share (C1, 2026-12-16): the chapter's remainder is adapted here, nothing of it is pending */
+const saysClose = (qualifier: string): boolean => { const own = ownWords(qualifier); return CLOSING.test(own) || (FROM_LEAD.test(own) && !FROM_BOUNDED.test(own)); };
 /** the widest range a sentence's entry may name and still be read as chapters (one constant, shared with lib/episode-chapters-convert.ts: P2) */
 export const WIDEST_RANGE = 400;
 const rank = (t: Touch): number => (t === 'whole' ? 2 : t === 'part' ? 1 : 0);
@@ -62,12 +149,22 @@ const ints = (s: string): number[] => {
 
 /** what a chapters_adapted record says about each unit (chapter, or LN volume under T24) it names */
 export function spanContributions(chaptersAdapted: string | null | undefined): Map<number, Touch> {
-  const out = new Map<number, Touch>();
-  const put = (n: number, t: Touch) => {
+  return new Map([...spanReadings(chaptersAdapted)].map(([n, r]) => [n, r.touch]));
+}
+
+/** the same reading with the segment that set each unit's touch (the census names the words it read: walk_touch_offrows) */
+/** `share`: the part was read from the entry's own share words or pages (a single chapter's parenthesis), never from a
+ * prose head ('59 + 63 (…)') or a bare listing: the skip note's "partly adapted" names only these */
+export function spanReadings(chaptersAdapted: string | null | undefined): Map<number, { touch: Touch; segment: string; closes: boolean; share?: boolean }> {
+  const out = new Map<number, { touch: Touch; segment: string; closes: boolean; share?: boolean }>();
+  let seg = '';
+  // a unit written twice keeps the stronger touch; of two parts, a CLOSING one decides (beastars 10: "40 (part), 38, 40 (end)")
+  const put = (n: number, t: Touch, closes = false, share = false) => {
     const prev = out.get(n);
-    if (prev === undefined || rank(t) > rank(prev)) out.set(n, t);
+    if (prev === undefined || rank(t) > rank(prev.touch)) out.set(n, { touch: t, segment: seg, closes, share });
+    else if (rank(t) === rank(prev.touch) && ((closes && !prev.closes) || (share && !prev.share))) out.set(n, { touch: t, segment: seg, closes: closes || prev.closes, share: share || !!prev.share });
   };
-  for (const seg of allSegments(chaptersAdapted)) {
+  for (seg of allSegments(chaptersAdapted)) {
     const head = seg.replace(/\(.*$/, '').trim();
     const qualifier = seg.slice(head.length).trim();
     // ANOTHER WORK's unit contributes nothing and is never listed: two or more words before the first number name a
@@ -82,7 +179,7 @@ export function spanContributions(chaptersAdapted: string | null | undefined): M
       put(vol, SCRAP.test(seg) && !WHOLE_WORDS.test(seg) ? 'never' : inside ? 'part' : 'whole');
       continue;
     }
-    if (SCRAP.test(seg) && !WHOLE_WORDS.test(seg)) {
+    if ((SCRAP.test(seg) || movedPiece(qualifier)) && !WHOLE_WORDS.test(seg)) {
       for (const n of ints(head)) put(n, 'never');
       continue;
     }
@@ -96,13 +193,25 @@ export function spanContributions(chaptersAdapted: string | null | undefined): M
     const single = head.match(/^(?:[A-Za-z][\w'’.-]*\s+)?(\d+)(?:\.\d+)?$/);
     if (single) {
       const n = Number(single[1]);
-      put(n, qualifier && !WHOLE_WORDS.test(qualifier) && PARTIAL_WORDS.test(qualifier) ? 'part' : 'whole');
+      const part = !!qualifier && !WHOLE_WORDS.test(qualifier) && saysPart(qualifier);
+      put(n, part ? 'part' : 'whole', part && saysClose(qualifier), part);
       continue;
     }
     for (const n of ints(head)) put(n, 'part'); // prose, 'Scene 3', 'B5 …': touched at most
   }
   return out;
 }
+
+/** C2 (2026-12-16, walk_touch_offrows): what a reading's row (episode_chapters.extent, RM78) says the walk should read of
+ * its chapter. `whole` and `shortened` say the viewer has seen the chapter: whole. `partially_adapted` and `few_pages`
+ * say a part of it is here: part. `moved_scene` is a piece taken from elsewhere and placed here, which is what the
+ * walk's own SCRAP words (graft, relocated, pulled forward) name: never, as the walk reads a scrap or a graft. */
+export const EXTENT_TOUCH: Readonly<Record<'whole' | 'shortened' | 'partially_adapted' | 'few_pages' | 'moved_scene', Touch>> = {
+  whole: 'whole', shortened: 'whole', partially_adapted: 'part', few_pages: 'part', moved_scene: 'never',
+};
+
+/** the strongest touch among a chapter's rows (a chapter written twice is two rows: the walk keeps the stronger too) */
+export const strongestTouch = (ts: Touch[]): Touch => ts.reduce<Touch>((a, t) => (rank(t) > rank(a) ? t : a), 'never');
 
 /** the integer chapters an annotation's `chapters` names (ranges expand; page facts in parentheses are stripped; bonus units like B5 are ignored) */
 export function annotationChapters(chapters: string | null | undefined): number[] {
@@ -116,7 +225,8 @@ export function annotationChapters(chapters: string | null | undefined): number[
   return [...out].sort((x, y) => x - y);
 }
 
-type Contribution = { episode: number; touch: Touch; isStart: boolean; isEnd: boolean };
+/** closes: a CLOSING share of the chapter here (C1, 2026-12-16): it finishes the chapter at this episode */
+type Contribution = { episode: number; touch: Touch; isStart: boolean; isEnd: boolean; closes: boolean; share: boolean };
 
 export type CoverageIndex = {
   /** the anchored canon / mixed rows in watch order */
@@ -180,7 +290,8 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
   const byChapter = new Map<number, Contribution[]>();
   let prev: CoverageAnchor | null = null;
   for (const r of rows) {
-    const span = spanContributions(r.chapters_adapted);
+    const readings = spanReadings(r.chapters_adapted);
+    const span = new Map([...readings].map(([n, x]) => [n, x.touch]));
     const end = Number(r.chapter);
     let start = r.start_chapter == null ? null : Number(r.start_chapter);
     // D (RM58, Sean 2026-12-13: "a row that stores its last chapter alone — both use the one working"): a row that
@@ -205,12 +316,13 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
     // partial / graft / recap, which TOUCH the chapters they name and WIN — covered means finished, not touched, and an
     // explicit partial on the END keeps it open
     const anns = [...(annByEp.get(r.episode) ?? [])].sort((x, y) => (ANNOTATION_TOUCH[x.kind] === 'whole' ? 0 : 1) - (ANNOTATION_TOUCH[y.kind] === 'whole' ? 0 : 1));
+    const annotated = new Set<number>();
     for (const a of anns) {
       const t = ANNOTATION_TOUCH[a.kind];
       if (!t) continue;
       for (const c of annotationChapters(a.chapters)) {
         if (t === 'whole') { if (span.get(c) === 'part') span.set(c, 'whole'); }
-        else if (span.get(c) !== 'never') span.set(c, t);
+        else if (span.get(c) !== 'never') { span.set(c, t); annotated.add(c); }
       }
     }
     // A47: the END is the last chapter the episode adapted substantively — a chapter listed ABOVE it is a tail the next
@@ -218,7 +330,11 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
     for (const [c, t] of span) if (c > end && t === 'whole') span.set(c, 'part');
     listedOf.set(r.episode, span);
     for (const [c, touch] of span) {
-      byChapter.set(c, [...(byChapter.get(c) ?? []), { episode: r.episode, touch, isStart: c === start, isEnd: c === end }]);
+      // a CLOSING share finishes the chapter here, unless an annotation re-read it (partial / graft / recap win) or it sits
+      // above the END (A47: never finished here)
+      const closes = touch === 'part' && c <= end && !!readings.get(c)?.closes && readings.get(c)?.touch === 'part' && !annotated.has(c);
+      const share = touch === 'part' && !!readings.get(c)?.share;
+      byChapter.set(c, [...(byChapter.get(c) ?? []), { episode: r.episode, touch, isStart: c === start, isEnd: c === end, closes, share }]);
     }
   }
   for (const list of byChapter.values()) list.sort((x, y) => x.episode - y.episode);
@@ -231,16 +347,18 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
     if (g && g.start_chapter != null && Number(g.start_chapter) === end && g.episode > episode) return true;
     // (b) the span marks the END page-partial and no other row at or before `episode` finishes it
     const own = listedOf.get(row.episode)?.get(end);
+    // (C1, 2026-12-16) a CLOSING share of the END here, or at or before `episode` elsewhere, leaves nothing pending
     if (own === 'part') {
+      if ((byChapter.get(end) ?? []).some((k) => k.episode === row.episode && k.closes)) return false;
       const others = (byChapter.get(end) ?? []).filter((k) => k.episode !== row.episode && k.episode <= episode);
-      return !others.some((k) => k.touch === 'whole' || k.isStart);
+      return !others.some((k) => k.touch === 'whole' || k.isStart || k.closes);
     }
     return false;
   };
   const finishedBy = (chapter: number, episode: number): number[] =>
     (byChapter.get(chapter) ?? []).filter((k) => {
       if (k.episode > episode) return false;
-      if (k.touch === 'whole' || k.isStart) return true;
+      if (k.touch === 'whole' || k.isStart || k.closes) return true;
       if (k.isEnd) { const r = rowOf.get(k.episode); return !!r && !endOpenAt(r, episode); }
       return false;
     }).map((k) => k.episode);
@@ -248,7 +366,7 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
   const finishedLaterBy = (chapter: number, episode: number): number | null => {
     for (const k of byChapter.get(chapter) ?? []) {
       if (k.episode <= episode) continue;
-      if (k.touch === 'whole' || k.isStart || k.isEnd) return k.episode;
+      if (k.touch === 'whole' || k.isStart || k.isEnd || k.closes) return k.episode;
     }
     return null;
   };
@@ -257,9 +375,10 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
   return { rows, byChapter, nextRow, finishedAt, finishedBy, endOpenAt, finishedLaterBy, listed: (row) => listedOf.get(row.episode) ?? new Map(), startOf, notMapped, unmappedBetween, prevRow };
 }
 
-export type SkipOutcome = 'previous' | 'later' | 'never';
+export type SkipOutcome = 'previous' | 'later' | 'partly' | 'never';
 /** a chapter the row skipped and what became of it: finished by earlier episodes (named), first finished by a later
- * one (named), or never adapted. `acrossUnmapped` marks a skip of the jump into the row that is NOT claimed, since a
+ * one (named), touched as a part by other episodes, earlier or later, and finished by none (named; 2026-12-16), or
+ * never adapted. `acrossUnmapped` marks a skip of the jump into the row that is NOT claimed, since a
  * not-mapped episode sits between the previous mapped row and this one (RM58, 2026-12-13): jump_across_unmapped lists it */
 export type Skip = { chapter: number; outcome: SkipOutcome; episodes: number[]; acrossUnmapped?: true };
 
@@ -312,7 +431,12 @@ export function rowFacts(row: CoverageAnchor, index: CoverageIndex): RowFacts {
     const before = index.finishedBy(c, ep).filter((e) => e !== ep);
     if (before.length) return { chapter: c, outcome: 'previous', episodes: [...new Set(before)].sort((x, y) => x - y) };
     const later = index.finishedLaterBy(c, ep);
-    return later != null ? { chapter: c, outcome: 'later', episodes: [later] } : { chapter: c, outcome: 'never', episodes: [] };
+    if (later != null) return { chapter: c, outcome: 'later', episodes: [later] };
+    // a chapter other episodes hold as a part in their own words (a share word or pages), and none finishes (beastars 25:
+    // ep 27 holds "102 (part), 103 (part)"); a bare chapter listed above another row's END (A47) or a prose head is not
+    // named a part, since nothing says it is one (dagashi-kashi 3 lists 25 bare above its END)
+    const parts = (index.byChapter.get(c) ?? []).filter((k) => k.episode !== ep && k.share).map((k) => k.episode);
+    return parts.length ? { chapter: c, outcome: 'partly', episodes: [...new Set(parts)].sort((x, y) => x - y) } : { chapter: c, outcome: 'never', episodes: [] };
   };
   const skips: Skip[] = [], unclaimed: Skip[] = [];
   // (1) the gaps inside the cell
@@ -359,15 +483,20 @@ export function formatNumbers(xs: number[]): string {
   return out.join(', ');
 }
 
-const OUTCOME_ORDER: SkipOutcome[] = ['previous', 'later', 'never'];
-const outcomePhrase = (o: SkipOutcome, xs: Skip[]): string =>
-  o === 'previous' ? `previously adapted in ep ${formatNumbers(xs.flatMap((x) => x.episodes))}` : o === 'later' ? `not adapted until ep ${formatNumbers(xs.flatMap((x) => x.episodes))}` : 'not adapted in later ep';
+const OUTCOME_ORDER: SkipOutcome[] = ['previous', 'later', 'partly', 'never'];
+/** the phrase for a chapter other episodes hold only as a part (C6; its words ruled by Sean, 2026-12-16) */
+export const PARTLY_ADAPTED = 'partly adapted in ep';
+const outcomePhrase = (o: SkipOutcome, xs: Skip[]): string => {
+  const eps = formatNumbers(xs.flatMap((x) => x.episodes));
+  return o === 'previous' ? `previously adapted in ep ${eps}` : o === 'later' ? `not adapted until ep ${eps}` : o === 'partly' ? `${PARTLY_ADAPTED} ${eps}` : 'not adapted in later ep';
+};
 
 /** C6 (amended 2026-12-13): the note, worded by Sean's ruling from a row's facts, its parts ordered by the first chapter
  * each names and joined by ' · ':
  *   - a skip with one outcome: "Skips ch 592, previously adapted in ep 508, 509" / "Skips ch 37, not adapted until ep
- *     24" / "Skips ch 529, not adapted in later ep";
- *   - a skip with more than one, in the order previous, later, never: "Skips ch 80-133: 81-83 previously adapted in
+ *     24" / "Skips ch 529, not adapted in later ep" / "Skips ch 102, 103, partly adapted in ep 27" (ruled by Sean 2026-12-16: other
+ *     episodes hold it as a part and none finishes it);
+ *   - a skip with more than one, in the order previous, later, partly, never: "Skips ch 80-133: 81-83 previously adapted in
  *     ep 33, 34; 85 not adapted until ep 36; 80, 84, 86-133 not adapted in later ep";
  *   - stepped over: "Ch 40-44 previously adapted in ep 15, 16" (no "Skips");
  *   - the END open: "Ch 46 partially adapted".

@@ -1,7 +1,7 @@
 // C2 (amended 2026-09-07, then 2026-12-13: the point flows forward) — the coverage walk, proven on the rows that ruled it
 // (batch 23 wave 1 + the consolidate), and on the rows Sean ruled on by hand on 2026-12-13 (at the foot).
 import { describe, expect, it } from 'vitest';
-import { annotationChapters, buildCoverage, continueAgrees, continueNote, curatedStandsByRuling, formatNumbers, rowFacts, spanContributions, walkContinue, type CoverageAnchor, type CoverageIndex } from './coverage';
+import { annotationChapters, buildCoverage, continueAgrees, continueNote, curatedStandsByRuling, formatNumbers, rowFacts, spanContributions, spanReadings, walkContinue, type CoverageAnchor, type CoverageIndex } from './coverage';
 
 const canon = () => 'canon';
 const row = (episode: number, chapter: number, start: number | null, span: string | null, extra: Partial<CoverageAnchor> = {}): CoverageAnchor => ({ episode, chapter, start_chapter: start, chapters_adapted: span, ...extra });
@@ -43,9 +43,10 @@ describe('the walk — record-of-ragnarok (a skip inside the episode is a note; 
   it('ep 18 plays 31 then 34: the skip of 32-33 is a note and the point stays forward, on the open 34 (pp.1-27)', () => {
     const w = walkContinue(rows[1], index, { finale: false });
     expect(w.value).toBe(34); expect(w.kind).toBe('open'); expect(w.stored).toBe(true);
-    // 32 is first finished by ep 19's START; 33 is only ever touched (pages), so it is never finished
-    expect(w.facts.skips).toEqual([{ chapter: 32, outcome: 'later', episodes: [19] }, { chapter: 33, outcome: 'never', episodes: [] }]);
-    expect(w.note).toBe('Skips ch 32, 33: 32 not adapted until ep 19; 33 not adapted in later ep · Ch 34 partially adapted');
+    // 32 is first finished by ep 19's START; 33 is only ever touched (pages, eps 17 and 19), so it is never finished
+    // and the note says so (2026-12-16: "partly adapted in ep N", ruled by Sean; it read "not adapted in later ep")
+    expect(w.facts.skips).toEqual([{ chapter: 32, outcome: 'later', episodes: [19] }, { chapter: 33, outcome: 'partly', episodes: [17, 19] }]);
+    expect(w.note).toBe('Skips ch 32, 33: 32 not adapted until ep 19; 33 partly adapted in ep 17, 19 · Ch 34 partially adapted');
   });
   it('ep 22 leaves ch 43 open (pp.16-21 are ep 23\'s): continue 43 (C1)', () => {
     const w = walkContinue(rows[5], index, { finale: false });
@@ -413,5 +414,326 @@ describe('continueNote orders its parts by the first chapter each names', () => 
   });
   it('volume space says vol', () => {
     expect(continueNote({ skips: [], steppedOver: { chapters: [], episodes: [] }, partial: 3 }, 'vol')).toBe('Vol 3 partially adapted');
+  });
+});
+
+describe('batch 26 words a share in a parenthesis the walk must read as a part (C2, 2026-12-16; rows as stored)', () => {
+  it('ranking-of-kings 2 ("13 (part: the man\'s death …)", ep 3 starts 14 with "13 (tail)") leaves 13 open: continue 13', () => {
+    const rows = anchors([
+      [1, 1, 5, "1-2, 3 (part: Domas's past cut), 4 (part: Domas's motivations cut), 5 (start), 8 (Bebin-Kage scene pulled forward), 11 (Bebin's shadow-clan taunt pulled forward)"],
+      [2, 5, 13, "5 (rest), 6 (part: the beating and Apeas's spear), 7 (part: Bojji's attempt at the sword), 8 (part: Kage's pledge of friendship), 11 (from the Shadow clan's fall), 12 (part: the apple and the thief who takes Kage in), 13 (part: the man's death and Kage's wandering)"],
+      [3, 14, 17, '8 (part: the will and the demon), 9-10, 13 (tail), 14-17'],
+    ]);
+    const index = buildCoverage(rows, [{ episode: 1, kind: 'graft', chapters: '8-9 (partial)' }, { episode: 2, kind: 'rearranged', chapters: '8-13' }], typed(range(1, 4, 'canon')));
+    const { w } = at(index, 2);
+    expect(w.value).toBe(13); expect(w.kind).toBe('open');
+  });
+  it('golden-kamuy 24 ("139 (up to the voyage, …)", ep 25 starts 140) leaves 139 open: continue 139', () => {
+    const rows = anchors([
+      [24, 135, 139, '135 (second part: the Hijikata–Inudou duel), 136 (rest), 137-138, 139 (up to the voyage, before the arrival at Karafuto)'],
+      [25, 140, 143, '140-143'], [26, 144, 147, '144-147'],
+    ]);
+    const index = buildCoverage(rows, [], typed(range(24, 26, 'canon')));
+    const { w } = at(index, 24);
+    expect(w.value).toBe(139); expect(w.kind).toBe('open');
+  });
+});
+
+describe('the share words read as a part, each on a stored sentence, and where the same word is not a share (C2, 2026-12-16)', () => {
+  const touch = (sentence: string, chapter: number) => spanContributions(sentence).get(chapter);
+  const ROK1 = "1-2, 3 (part: Domas's past cut), 4 (part: Domas's motivations cut), 5 (start), 8 (Bebin-Kage scene pulled forward), 11 (Bebin's shadow-clan taunt pulled forward)";
+  const ROK2 = "5 (rest), 6 (part: the beating and Apeas's spear), 7 (part: Bojji's attempt at the sword), 8 (part: Kage's pledge of friendship), 11 (from the Shadow clan's fall), 12 (part: the apple and the thief who takes Kage in), 13 (part: the man's death and Kage's wandering)";
+  const GK24 = '135 (second part: the Hijikata–Inudou duel), 136 (rest), 137-138, 139 (up to the voyage, before the arrival at Karafuto)';
+  it('part, second part, partly, pt.N (ranking-of-kings 2, golden-kamuy 24, gintama 352, shugo-chara 43)', () => {
+    expect(touch(ROK2, 12)).toBe('part'); expect(touch(ROK2, 13)).toBe('part');
+    expect(touch(GK24, 135)).toBe('part');
+    expect(touch('627, 628, 629(Partly)', 629)).toBe('part');
+    expect(touch('26 (pt.1)', 26)).toBe('part');
+  });
+  it("…but not 'part' inside quoted words, and WHOLE_WORDS still win (naruto-shippuden 116: 348 'adapted whole … for part of the way')", () => {
+    expect(touch("347 (re-shown close only: Karin sensing their chakra as they approach the Southern Hideout — animated at the end of ep 115), 348 (adapted whole: Suigetsu's objections, the Kubikiribōchō through the door, the prisoners debating the rumour, Karin's refusal, the freshly dug graves and the informer, the prisoners released on the promise to spread word of Orochimaru's death, Karin alone with Sasuke and her change of tone, and her joining 'for part of the way')", 348)).toBe('whole');
+    expect(touch('135-138, 139 (complete, tankōbon version with its added pages)', 139)).toBe('whole'); // attack-on-titan 89
+  });
+  it('up to, most, bulk, cont.; a fraction is not a share (golden-kamuy 24, black-lagoon 9, to-love-ru-darkness 20, dragon-quest 31, fist-of-the-north-star 150, gintama 34, 35)', () => {
+    expect(touch(GK24, 139)).toBe('part');
+    expect(touch("3 (up to Roberta's knife in the car's trunk), 4 (Balalaika's mobilization scene, pulled forward)", 3)).toBe('part');
+    expect(touch('31-32, 33 (most)', 33)).toBe('part');
+    expect(touch('108 (bulk), 109, 110, 111 (partial)', 108)).toBe('part');
+    expect(touch("205 (cont.: the fall into the depths, the Ryuma-Ouen gas and the Hokuto Gyakushiso — pages the manga plays BEFORE Zebra's death, which ep 149 pulled forward) - 207", 205)).toBe('part');
+    // a fraction sizes an amount, not a place: gintama 34 and 35 both store "86(1/2)"; it stays whole (round 2)
+    expect(touch('85, 86(1/2)', 86)).toBe('whole'); expect(touch('86(1/2)', 86)).toBe('whole');
+  });
+  it('rest / the rest, from, finished from, start, end, tail, head, a / b as the entry\'s first word (ranking-of-kings 1 and 2, black-lagoon 10, kinnikuman 35, beastars 14 and 23, kingdom 51 and 60)', () => {
+    expect(touch(ROK2, 5)).toBe('part'); expect(touch(ROK2, 11)).toBe('part');
+    expect(touch('3 (rest: Dutch fires, Roberta on the roof, the dead end), 4 (the rest, from the crash into the container)', 4)).toBe('part');
+    expect(touch('100 (finished from ep 34B), 101', 100)).toBe('part');
+    expect(touch(ROK1, 5)).toBe('part');
+    expect(touch('53, 54 (end), 55, 56 (a), 50 (end)', 54)).toBe('part'); expect(touch('53, 54 (end), 55, 56 (a), 50 (end)', 56)).toBe('part');
+    expect(touch('82, 89 (b), 88, 90 (parts), 91 (b), 92 (a)', 91)).toBe('part');
+    expect(touch('191 (tail), 192-193', 191)).toBe('part');
+    expect(touch('213 (tail), 214, 215 (head)', 215)).toBe('part');
+  });
+  it('…but the same words inside a description name something else, and stay whole', () => {
+    // naruto-shippuden 114: "to start the Living Corpse Reincarnation" (and a scene it mentions on its way), read whole
+    expect(touch("345 (the dismembered snake, the paralysing evaporating blood, Orochimaru swallowing Sasuke to start the Living Corpse Reincarnation, the mental plane, Sasuke's Sharingan reversing the technique, Kabuto returning to a finished ritual; the Akatsuki/Itachi arm-severing scene is ch 345's own material, cited as such by Narutopedia)", 345)).toBe('whole');
+    // saint-seiya 110: "the Dead End Symphony"
+    expect(touch("58 (tail - the Galaxian Explosion and the removed helmet), 59 (Kanon of Gemini revealed, Ikki sent off by the Golden Triangle; Shaina finishes Thetis and is beaten by Poseidon; the Kanon/Sorrento exchange; Shun at the South Atlantic pillar, the Dead End Symphony cut off by Athena's song)", 59)).toBe('whole');
+    // naruto-shippuden 167: "six-tails", "eighth tail"; reborn 44: "the tail of 98" is another chapter's
+    const NARUTO167 = '437 (tail: the transformation), 438 (four- to six-tails; the necklace destroyed; Yamato senses it; Pain retreats), 439 (Chibaku Tensei; eighth tail; the Fourth Hokage appears)';
+    expect(touch(NARUTO167, 437)).toBe('part'); expect(touch(NARUTO167, 438)).toBe('whole'); expect(touch(NARUTO167, 439)).toBe('whole');
+    expect(touch('99 (opens on the tail of 98)', 99)).toBe('whole');
+    // sailor-moon 193: "emerges from"
+    expect(touch('54 (Princess Kakyuu emerges from the incense burner)', 54)).toBe('whole');
+    // cells-at-work-code-black 7: an 'a' that is an article
+    expect(touch('15, 12 (a back-reach — rearranged)', 12)).toBe('whole');
+  });
+  it('a named scene is a part (ajin-demi-human 5, golden-kamuy 12); another chapter\'s scene after a + is not (reborn 16)', () => {
+    expect(touch('6 (final scenes), 7, 8 (one scene), 9', 6)).toBe('part'); expect(touch('6 (final scenes), 7, 8 (one scene), 9', 8)).toBe('part');
+    expect(touch("55, 60-62, 59 (scene: Ogata hands Hijikata the Barato skin), 70 (scene: Tsurumi's graveyard ambush)", 59)).toBe('part');
+    expect(touch('30 (+ Enzio scene from 29)', 30)).toBe('whole');
+  });
+  it('a piece pulled forward is read as a relocated one: never (ranking-of-kings 1, black-lagoon 9)', () => {
+    expect(touch(ROK1, 8)).toBe('never'); expect(touch(ROK1, 11)).toBe('never');
+    expect(touch("3 (up to Roberta's knife in the car's trunk), 4 (Balalaika's mobilization scene, pulled forward)", 4)).toBe('never');
+  });
+  it('…but not what another chapter or episode pulled forward (reborn 122, fist-of-the-north-star 150, heavens-lost-property 5), nor a piece "moved" or an "interlude" (naruto-shippuden 117, prince-of-tennis 2)', () => {
+    expect(touch('198 (+ threads pulled forward from 199, 201)', 198)).toBe('whole');
+    expect(touch("205 (cont.: the fall into the depths, the Ryuma-Ouen gas and the Hokuto Gyakushiso — pages the manga plays BEFORE Zebra's death, which ep 149 pulled forward) - 207", 205)).toBe('part');
+    expect(touch("7-8 (island-survival half possibly ch 17 'Camp' pulled forward)", 7)).toBe('whole');
+    // 350 is a part by its own 'half', never a moved scrap
+    expect(touch("350 (the horde of escaped prisoners put down without killing, the descent into the hideout, Jūgo in his cell remembering Kimimaro, Karin sending Suigetsu down the wrong corridor, the cell unlocked and Jūgo attacking as the door opens; plus the chapter's Konoha half, moved to the end of the episode — Naruto and Sakura summoned to Tsunade's office and told by her and Jiraiya that Sasuke has killed Orochimaru)", 350)).toBe('part');
+    expect(touch('253-259; 245 (interlude, first-time)', 245)).toBe('whole'); // "first-time" is no share (round 3; the row says whole)
+  });
+});
+
+describe('a CLOSING share finishes its chapter at its episode (C1: an END is open only while a remainder is pending; 2026-12-16)', () => {
+  it('black-lagoon 10: ep 9 pulled a scene of 4 forward, ep 10 has "the rest" of 4; 5-10 were eps 4-7 → 11 [walk], as stored', () => {
+    const rows = anchors([
+      [4, 5, 6, '5-6'], [5, 6, 7, '6-7'], [6, 7, 8, '7-8'], [7, 9, 10, '9-10'], [8, 2, 2, '2'],
+      [9, 3, 3, "3 (up to Roberta's knife in the car's trunk), 4 (Balalaika's mobilization scene, pulled forward)"],
+      [10, 3, 4, '3 (rest: Dutch fires, Roberta on the roof, the dead end), 4 (the rest, from the crash into the container)'],
+      [11, 16, 19, '16-19'],
+    ]);
+    const index = buildCoverage(rows, [], typed(range(1, 12, 'canon')));
+    const { w } = at(index, 10);
+    expect(w.value).toBe(11); expect(w.kind).toBe('walk'); expect(w.note).toBe('Ch 5-10 previously adapted in ep 4-7');
+    expect(at(index, 9).w).toMatchObject({ value: 3, kind: 'open' }); // ep 10 starts on 3: C1 (a) wins
+  });
+  it('black-lagoon 3: ep 2 has "1 (start)", ep 3 "1 (end)" → END + 1 = 2, nothing stored', () => {
+    const rows = anchors([[1, 0, 0, '0 (part; stretched with original expansion)'], [2, 0, 1, '0 (end), 1 (start)'], [3, 1, 1, '1 (end)'], [4, 5, 6, '5-6'], [8, 2, 2, '2']]);
+    const index = buildCoverage(rows, [], typed(range(1, 8, 'canon')));
+    expect(at(index, 3).w).toMatchObject({ value: 2, stored: false });
+    expect(at(index, 2).w).toMatchObject({ value: 1, kind: 'open' }); // ep 3 starts on 1
+  });
+  it('the-ancient-magus-bride 43 and 44: "84 (part)" holds 84 open; "84 (rest)" closes it → 85, nothing stored', () => {
+    const rows = anchors([[42, 80, 80, '79 (rest), 80'], [43, 81, 84, '81-82, 83 (part), 84 (part)'], [44, 83, 84, '83, 84 (rest)'], [45, 85, 87, '85-86, 87 (part)']]);
+    const index = buildCoverage(rows, [], typed(range(42, 46, 'canon')));
+    expect(at(index, 43).w).toMatchObject({ value: 84, kind: 'open' });
+    expect(at(index, 44).w).toMatchObject({ value: 85, stored: false });
+  });
+  it('saint-seiya 112: ep 111 ends on 61 (ep 112 starts on it), ep 112 has its "tail - …" → 62, nothing stored', () => {
+    const rows = anchors([
+      [111, 60, 61, "60 (Seiya finds Shaina fallen and attacks Poseidon), 61 (opening - Shun's Nebula Stream and Nebula Storm against Sorrento's Dead End Climax)"],
+      [112, 61, 61, "61 (tail - Sorrento felled by the Nebula Storm, Kiki brings the Libra Cloth and the South Atlantic pillar falls; Ikki returns from the Golden Triangle and lands the Hoo Genma Ken), 62 (Kanon's Cape Sounion flashback)"],
+      [113, 62, 64, '62 (the first two Golden Arrow shots), 63, 64 (opening)'],
+    ]);
+    const index = buildCoverage(rows, [], typed(range(110, 114, 'canon')));
+    expect(at(index, 111).w).toMatchObject({ value: 61, kind: 'open' });
+    expect(at(index, 112).w).toMatchObject({ value: 62, stored: false });
+  });
+  it('that-time-i-got-reincarnated-as-a-slime 23: ep 22 "52 (start)", ep 23 "52 (rest: …)" → 53, nothing stored', () => {
+    const rows = anchors([[21, 47, 50, "47 (rest), 48, 49, 50 (start: Mjollmile's restaurant, dark-elf tip)"], [22, 50, 52, '50 (rest: labyrinth/golem), 51, 52 (start)'], [23, 52, 52, "52 (rest: elemental fusions, Chloe's 'hero' spirit), 54 (part: Western Holy Church epilogue tease)"], [25, 40, 40, '40']]);
+    const index = buildCoverage(rows, [], typed({ ...range(21, 25, 'canon'), 24: 'filler' }));
+    expect(at(index, 22).w).toMatchObject({ value: 52, kind: 'open' });
+    expect(at(index, 23).w).toMatchObject({ value: 53, stored: false });
+  });
+  it('beastars 10: "40 (part), 38, 40 (end)" names 40 twice; the closing share decides → 41, nothing stored', () => {
+    const rows = anchors([[9, 33, 36, '33, 34, 35, 36'], [10, 37, 40, '37, 39, 40 (part), 38, 40 (end)'], [12, 44, 48, '44 (2nd half), 45-48, + ending of 53 grafted']]);
+    const index = buildCoverage(rows, [], typed({ ...range(9, 12, 'canon') }));
+    expect(at(index, 10).w).toMatchObject({ value: 41, stored: false });
+  });
+  it('ranking-of-kings: "11 (from the Shadow clan\'s fall)" closes 11 at ep 2, "12 (part: …)" never closes 12, and ep 3\'s "13 (tail)" closes 13', () => {
+    const rows = anchors([
+      [1, 1, 5, "1-2, 3 (part: Domas's past cut), 4 (part: Domas's motivations cut), 5 (start), 8 (Bebin-Kage scene pulled forward), 11 (Bebin's shadow-clan taunt pulled forward)"],
+      [2, 5, 13, "5 (rest), 6 (part: the beating and Apeas's spear), 7 (part: Bojji's attempt at the sword), 8 (part: Kage's pledge of friendship), 11 (from the Shadow clan's fall), 12 (part: the apple and the thief who takes Kage in), 13 (part: the man's death and Kage's wandering)"],
+      [3, 14, 17, '8 (part: the will and the demon), 9-10, 13 (tail), 14-17'],
+    ]);
+    const index = buildCoverage(rows, [{ episode: 1, kind: 'graft', chapters: '8-9 (partial)' }], typed(range(1, 4, 'canon')));
+    expect(at(index, 2).w).toMatchObject({ value: 13, kind: 'open' });
+    expect(index.finishedBy(13, 2)).toEqual([]); expect(index.finishedBy(13, 3)).toContain(3); // finished after ep 3, not before
+    expect(at(index, 3).w.note).toBe('Skips ch 11, 12: 11 previously adapted in ep 2; 12 partly adapted in ep 2');
+  });
+  it('the three kinds, on stored entries: opening and middle shares hold, closing ones close', () => {
+    const closes = (sentence: string, n: number) => spanReadings(sentence).get(n)?.closes;
+    expect(closes('5 (rest), 6 (part: x)', 5)).toBe(true); expect(closes('5 (rest), 6 (part: x)', 6)).toBe(false);
+    expect(closes('100 (finished from ep 34B), 101', 100)).toBe(true); // kinnikuman 35
+    expect(closes('82, 89 (b), 88, 90 (parts), 91 (b), 92 (a)', 91)).toBe(true); expect(closes('82, 89 (b), 88, 90 (parts), 91 (b), 92 (a)', 92)).toBe(false); // beastars 23
+    expect(closes('189 (remainder; its Hyunckel scenes ran in ep 52)', 189)).toBe(true); // dragon-quest 53
+    expect(closes('213 (tail), 214, 215 (head)', 213)).toBe(true); expect(closes('213 (tail), 214, 215 (head)', 215)).toBe(false); // kingdom 60
+    expect(closes('111, 108 (p.1-9), 107 (p.15-18), 110 (p.18), 112, 113 (p.1-17), 114 (start)', 114)).toBe(false); // oshi-no-ko 33
+    // "from its opening" names the chapter's start (fist-of-the-north-star 134); "the rest of 660 opens ep …" is not a lead word
+    expect(closes("180 (from its opening — Jūkei leaving Leia and Tao to go to Hyoh's palace)", 180)).toBe(false);
+    expect(closes("660 (through Shukaku deflecting the Susanoo sword; the rest of 660 opens ep 393)", 660)).toBe(false);
+  });
+  it('"Part A" / "Part B" names the episode\'s halves, not a share (gintama 111, 120: typed mixed, the chapter in no other episode)', () => {
+    expect(spanContributions('172 (Part B; Part A anime-original)').get(172)).toBe('whole');
+    expect(spanContributions('187 (Part B; Part A anime-original)').get(187)).toBe('whole');
+    expect(spanContributions('63 (part)').get(63)).toBe('part'); // a lower-case part is a share (hunter-x-hunter 42)
+  });
+});
+
+describe('round 3 (2026-12-16): a share bounded at both ends, the closing halves of pairs, and the cases mutation found', () => {
+  // (episode, START, END, sentence), as the stored rows read
+  const r3 = (episode: number, start: number | null, chapter: number, span: string | null): CoverageAnchor => ({ episode, chapter, start_chapter: start, chapters_adapted: span });
+  const rd = (s: string, n: number) => { const r = spanReadings(s).get(n); return r ? `${r.touch}${r.closes ? '+closes' : ''}` : 'absent'; };
+  const walk = (rows: CoverageAnchor[], ep: number, anns: { episode: number; kind: string; chapters: string | null }[] = []) => {
+    const i = buildCoverage(rows, anns, canon); return walkContinue(i.rows.find((r) => r.episode === ep)!, i, { finale: false });
+  };
+  it('"from … to …" and "from p.N-M" are middle shares; "from … to the end" closes', () => {
+    expect(rd('13 (from the duel up to the fall)', 13)).toBe('part');
+    expect(rd('13 (from p.3 to p.10)', 13)).toBe('part');
+    expect(rd('13 (from p.3-10)', 13)).toBe('part');
+    expect(rd('13 (from p.3)', 13)).toBe('part+closes');
+    expect(rd('13 (from p.12 to the end)', 13)).toBe('part+closes');
+  });
+  it('the four stored "from … to" entries keep their readings', () => {
+    expect(rd('398 (from p.12 to the end; ch 398 p.6-11 replaced by the anime-original Laxus vs Tempester fight)', 398)).toBe('part+closes'); // fairy-tail 256
+    expect(rd("180 (from its opening — Jūkei leaving Leia and Tao to go to Hyoh's palace, then Shachi and Lin at the razed village; its closing Kaioh-debut pages were played at the end of ep 133) - 181", 180)).toBe('part'); // fist-of-the-north-star 134
+    expect(rd("26 (from Alex's dream/flashback to the chapter's end — the chapter's opening Yang & Delico search pages are in ep 11), 27", 26)).toBe('never'); // gangsta 12: the scrap word outranks
+    expect(rd("v20 ch 7 (from Anastasia's proposal to the chapter's end), v21 prologue, v21 ch 1, v21 interlude", 20)).toBe('part'); // re-zero 67: a volume entry's words are not read
+  });
+  it('a bounded "from" holds the END open for the rest in the next episode (constructed: a false close is the costly direction)', () => {
+    expect(walk([r3(1, 1, 2, '1, 2 (from the duel to the fall)'), r3(2, 3, 3, '2 (rest), 3')], 1).value).toBe(2);
+  });
+  it('second half after first half closes (that-time-i-got-reincarnated-as-a-slime 44, 45) → 82', () => {
+    const rows = [r3(44, 79, 81, '79-80, 81 (first half)'), r3(45, 81, 81, '81 (second half), 78 (Rimuru arrives at Walpurgis)'), r3(46, 82, 83, '78 (venue entry, part), 82, 83 (part)')];
+    expect(walk(rows, 44)).toMatchObject({ value: 81, kind: 'open' });
+    expect(walk(rows, 45)).toMatchObject({ value: 82, kind: 'default', note: 'Skips ch 79, 80, previously adapted in ep 44' }); // its 78 (description) opens the cell
+  });
+  const tmmTypes = (n: number) => (n === 5 || n === 6 ? 'filler' : n === 4 ? 'mixed' : 'canon');
+  it('constructed, tokyo-mew-mew 4 and 7 without their annotation: back half closes → 6', () => {
+    const rows = [r3(3, 3, 4, '3-4'), r3(4, 4, 5, '4-5 (front half of ch 5)'), r3(7, 5, 5, '5 (back half)')];
+    const i = buildCoverage(rows, [], tmmTypes);
+    expect(walkContinue(rows[1], i, { finale: false })).toMatchObject({ value: 5, kind: 'open' });
+    expect(walkContinue(rows[2], i, { finale: false })).toMatchObject({ value: 6, stored: false });
+  });
+  it('tokyo-mew-mew 7 as stored: its partial annotation over 1-10 cancels the close → 5 [open], as stored', () => {
+    const rows = [r3(3, 3, 4, '3-4'), r3(4, 4, 5, '4-5 (front half of ch 5)'), r3(7, 5, 5, '5 (back half)')];
+    const i = buildCoverage(rows, [{ episode: 4, kind: 'partial', chapters: '1-10' }, { episode: 7, kind: 'partial', chapters: '1-10' }], tmmTypes);
+    expect(walkContinue(rows[2], i, { finale: false })).toMatchObject({ value: 5, kind: 'open' });
+  });
+  it('constructed, zatch-bell 116 and 117 without their annotation: closing scene closes → 184', () => {
+    const rows = [r3(116, 182, 183, '182-183'), r3(117, 183, 183, '183 (closing scene only; ch 183 is otherwise adapted at ep 116)')];
+    expect(walk(rows, 116)).toMatchObject({ value: 183, kind: 'open' });
+    expect(walk(rows, 117)).toMatchObject({ value: 184, stored: false });
+  });
+  it('zatch-bell 117 as stored: the partial annotations on 183 (eps 116 and 117) cancel the close → 183 [open], as stored; "minus its closing pages" does not close (fist-of-the-north-star 110)', () => {
+    const rows = [r3(116, 182, 183, '182-183'), r3(117, 183, 183, '183 (closing scene only; ch 183 is otherwise adapted at ep 116)')];
+    expect(walk(rows, 117, [{ episode: 116, kind: 'partial', chapters: '183' }, { episode: 117, kind: 'partial', chapters: '183' }])).toMatchObject({ value: 183, kind: 'open' });
+    expect(rd("137 (minus its closing pages — Kenshiro on Kokuoh killing the Imperial Executioner in front of the doubled bounty posters — which the anime cuts entirely)", 137)).toBe('part');
+  });
+  it('the other closing halves, each on a stored entry', () => {
+    expect(rd('13 (latter part), 14, 15, 16', 13)).toBe('part+closes'); // d-gray-man 5
+    expect(rd('16 (2nd half), 18, 19', 16)).toBe('part+closes'); // we-never-learn-bokuben 6
+    expect(rd("24 (back half — Shaina arrives, the cliff jump)", 24)).toBe('part+closes'); // saint-seiya 30
+    expect(rd("43 (closing pages: Daisya's death), 44", 43)).toBe('part+closes'); // d-gray-man 39
+    expect(rd('427 (p.15-end), 428, 429, 430', 427)).toBe('part+closes'); // kingdom 125
+    expect(rd('62 (p.7-), 55 (part), 63 (part)', 62)).toBe('part+closes'); // hunter-x-hunter 42
+    expect(rd('28 (bulk: remaining pages), 29 (most; last few pages left for ep 34)', 28)).toBe('part+closes'); // railgun 33
+    expect(rd('28 (bulk: remaining pages), 29 (most; last few pages left for ep 34)', 29)).toBe('part');
+    expect(rd('62 (p.1-6)', 62)).toBe('part');
+  });
+  it('a letter written onto the number is touched, never closing (beastars 18: 66b and 69b air before their first halves)', () => {
+    expect(rd('65b, 66b, 67, 68a, 69b', 69)).toBe('part'); expect(rd('65b, 66b, 67, 68a, 69b', 65)).toBe('part');
+  });
+  it('begun and beginning are opening words (gintama 357, a few_pages row)', () => {
+    expect(rd('643(1/2), 644-647, 648(beginning)', 648)).toBe('part');
+    expect(rd('13 (begun)', 13)).toBe('part');
+  });
+  it('another row\'s closing share closes this END too (endOpenAt reads `closes` on the others)', () => {
+    const i = buildCoverage([r3(1, 1, 2, '1, 2 (part)'), r3(2, 5, 5, '2 (rest), 5')], [], canon);
+    expect(i.endOpenAt(i.rows[0], 1)).toBe(true); expect(i.endOpenAt(i.rows[0], 2)).toBe(false);
+    expect(i.finishedBy(2, 2)).toEqual([1, 2]);
+  });
+  it('a closing share on the END with the next row starting on it stays open (C1 clause a)', () => {
+    expect(walk([r3(1, 5, 6, '5, 6 (end)'), r3(2, 6, 7, '6, 7')], 1)).toMatchObject({ value: 6, kind: 'open' });
+  });
+  it('an annotation that names the chapter cancels its close (as it stands: partial / graft / recap win)', () => {
+    const rows = [r3(1, 1, 2, '1, 2 (first half)'), r3(2, 2, 2, '2 (rest)')];
+    expect(walk(rows, 2).value).toBe(3);
+    expect(walk(rows, 2, [{ episode: 2, kind: 'partial', chapters: '2' }])).toMatchObject({ value: 2, kind: 'open' });
+  });
+  it('a closing share above the END never finishes there (A47)', () => {
+    expect(walk([r3(1, 1, 1, '1, 3 (rest)'), r3(2, 2, 2, '2'), r3(3, 4, 4, '4')], 2).value).toBe(3);
+  });
+  it('quoted words are stripped before the share words are read', () => {
+    expect(rd("348 (Karin joining 'for part of the way')", 348)).toBe('whole');
+    expect(rd('348 (Karin joining for part of the way)', 348)).toBe('part');
+  });
+  it('a chapter first finished later by a closing share is "not adapted until" that episode (finishedLaterBy reads `closes`)', () => {
+    expect(walk([r3(1, 1, 3, '1, 3'), r3(2, 4, 4, '2 (rest), 4')], 1).note).toBe('Skips ch 2, not adapted until ep 2');
+  });
+  it('a scene named only further into a description is not a named scene', () => {
+    expect(rd('13 (the duel, then the farewell scene, the dawn)', 13)).toBe('whole');
+    expect(rd('13 (the farewell scene, the dawn)', 13)).toBe('part');
+  });
+  it('cont alone is a middle share (toriko 96, fist-of-the-north-star 24)', () => {
+    expect(rd('169(cont)-171', 169)).toBe('part'); expect(rd('26 (cont.)-27', 26)).toBe('part');
+  });
+  it('the skip note names a chapter other episodes hold only as a part (beastars 25 and 27; words ruled by Sean, 2026-12-16)', () => {
+    const rows = [
+      r3(25, 101, 104, '99 (part), 98 (part), 100 (part), 101, 104 (part), 119 (part), 73 (part), 156 (part)'),
+      r3(26, 110, 113, '101 (tail), 105 (part), 143 (part), 110, 138 (part), 113 (part)'),
+      r3(27, 114, 114, '114 (part), 125 (part), 102 (part), 103 (part), 104 (end), 106, 107 (start)'),
+    ];
+    expect(walk(rows, 25).facts.skips.filter((x) => x.chapter > 100)).toEqual([{ chapter: 102, outcome: 'partly', episodes: [27] }, { chapter: 103, outcome: 'partly', episodes: [27] }]);
+    expect(walk(rows, 25).note).toContain('102, 103 partly adapted in ep 27');
+  });
+});
+
+describe('round 4 (2026-12-16): the cases the re-read of 8354fd9a found uncovered', () => {
+  const r4 = (episode: number, start: number | null, chapter: number, span: string | null): CoverageAnchor => ({ episode, chapter, start_chapter: start, chapters_adapted: span });
+  const rd = (s: string, n: number) => { const r = spanReadings(s).get(n); return r ? `${r.touch}${r.closes ? '+closes' : ''}` : 'absent'; };
+  const note = (rows: CoverageAnchor[], ep: number, anns: { episode: number; kind: string; chapters: string | null }[] = []) => {
+    const i = buildCoverage(rows, anns, canon); return walkContinue(i.rows.find((r) => r.episode === ep)!, i, { finale: false }).note;
+  };
+  it('"from its opening" names the chapter\'s start and never closes, with nothing else to bound it', () => {
+    expect(rd('180 (from its opening — Jūkei leaving Leia and Tao)', 180)).toBe('part');
+    expect(rd('180 (from the opening)', 180)).toBe('part');
+  });
+  it('through, until and till bound a "from" share as "to" does', () => {
+    expect(rd('13 (from the duel through the fall)', 13)).toBe('part');
+    expect(rd('13 (from the duel until the fall)', 13)).toBe('part');
+    expect(rd('13 (from the duel till the fall)', 13)).toBe('part');
+  });
+  // "partly adapted" names only a part the other episode's own words give (three filters)
+  const skipOf2 = [r4(1, 1, 1, '1'), r4(2, 3, 4, '3, 4')];
+  it('a part a prose head reads is not named "partly adapted"', () => {
+    expect(note([...skipOf2, r4(3, 5, 5, '5 + 2 (the duel)')], 2)).toBe('Skips ch 2, not adapted in later ep');
+    expect(note([...skipOf2, r4(3, 5, 5, '5, 2 (part)')], 2)).toBe('Skips ch 2, partly adapted in ep 3');
+  });
+  it('a part an annotation sets is not named "partly adapted" (how a note was filed sizes nothing)', () => {
+    expect(note([...skipOf2, r4(3, 5, 5, '5, 2')], 2, [{ episode: 3, kind: 'partial', chapters: '2' }])).toBe('Skips ch 2, not adapted in later ep');
+  });
+  it('a bare chapter listed above another row\'s END is not named "partly adapted" (dagashi-kashi 3 lists 25 bare above its END)', () => {
+    expect(note([r4(1, 1, 5, '1-5'), r4(2, 6, 8, '6, 8'), r4(3, 5, 5, '5, 7')], 2)).toBe('Skips ch 7, not adapted in later ep');
+    expect(note([r4(1, 1, 5, '1-5'), r4(2, 6, 8, '6, 8'), r4(3, 5, 5, '5, 7 (part)')], 2)).toBe('Skips ch 7, partly adapted in ep 3');
+  });
+  it('a chapter named twice keeps the share a later mention gives it', () => {
+    expect(spanReadings('40 + 41 (the duel), 40 (part)').get(40)?.share).toBe(true);
+  });
+  it('one note with both "partly adapted" and "not adapted in later ep" puts them in that order', () => {
+    expect(continueNote({ skips: [{ chapter: 12, outcome: 'never', episodes: [] }, { chapter: 13, outcome: 'partly', episodes: [2] }], steppedOver: { chapters: [], episodes: [] }, partial: null }))
+      .toBe('Skips ch 12, 13: 13 partly adapted in ep 2; 12 not adapted in later ep');
+  });
+  it('a quote holding an apostrophe is stripped whole (naruto-shippuden 154: its 409 row is whole)', () => {
+    expect(rd("406, 409 (reverse-summoned to Mount Myoboku; 'you'd have to die first')", 409)).toBe('whole');
+    expect(rd('409 (first pages)', 409)).toBe('part');
+  });
+  it('known, left for RM78 step 4: "half" inside a description is read as a share (naruto-shippuden 302: its 557 row is whole)', () => {
+    // holding "half" to the brief's positions would also turn naruto-shippuden 142's "408 (Taka half: …)" and
+    // tokyo-mew-mew 41's "21 (the Tokyo-harbour red-tide half of the chapter …)", both partially_adapted rows, whole
+    expect(rd("557 (the Second Mizukage sealed; Mū's split half; Kabuto's trump card)", 557)).toBe('part');
+    expect(rd('408 (Taka half: the Kumo interrogation of Kiyoi Yotsuki)', 408)).toBe('part');
   });
 });
