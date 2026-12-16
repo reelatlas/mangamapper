@@ -5,16 +5,24 @@ import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
   EPISODE_CHAPTER_CERTAINTIES,
+  EPISODE_CHAPTER_COLUMNS,
+  EPISODE_CHAPTER_COLUMN_KINDS,
+  EPISODE_CHAPTER_DERIVATION_WRITERS,
   EPISODE_CHAPTER_EXTENTS,
+  EPISODE_CHAPTER_RESEARCH_WRITERS,
   EPISODE_CHAPTER_SOURCE_KINDS,
   EPISODE_CHAPTER_WRITERS,
   WRITER_PROVENANCE,
+  columnFault,
   isEpisodeChapterCertainty,
   isEpisodeChapterExtent,
   isEpisodeChapterSourceKind,
   isEpisodeChapterWriter,
+  type StoredEpisodeChapterRow,
 } from './episode-chapters';
+import type { EpisodeChapterRow } from './episode-chapters-convert';
 import { question } from './labels';
+import { RULES as P_RULES } from './ledger/p';
 
 // vitest runs from the repo root (vite.config.ts)
 const MIGRATIONS = resolve(process.cwd(), 'supabase/migrations');
@@ -144,4 +152,55 @@ describe('RM78: the words of episode_chapters', () => {
     expect(TABLE).toMatch(/revoke insert, update, delete, truncate on public\.episode_chapters from anon, authenticated/);
     expect(TABLE).not.toMatch(/for (insert|update|delete|all)\b/);
   });
+
+  // RM78 step 3: the stored row's full type, held to the table's columns, their kinds and whether each may be empty
+  it('types every column of the table but the key and the times, in its order, with the kind it holds', () => {
+    const body = TABLE.match(/create table public\.episode_chapters \(([\s\S]*?)\n\);/)![1].replace(/--.*$/gm, '');
+    // every line that is not a constraint is a column; a column of a kind this test does not know fails it, never
+    // drops out of the comparison
+    const lines = body.split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('constraint '));
+    const columns = lines.map((l) => {
+      const m = l.match(/^(\w+) (text|integer|numeric|boolean|bigint|timestamptz)\b(.*)$/);
+      if (!m) throw new Error(`a column of a kind this test does not read: ${l}`);
+      return m;
+    });
+    const read = columns.filter((m) => !['id', 'created_at', 'updated_at'].includes(m[1]));
+    expect(read.map((m) => m[1])).toEqual([...EPISODE_CHAPTER_COLUMNS]);
+    expect(Object.fromEntries(read.map((m) => [m[1], { kind: m[2], nullable: !/not null/.test(m[3]) }]))).toEqual(EPISODE_CHAPTER_COLUMN_KINDS);
+  });
+
+  it('refuses a value that is not of its column: absent, undefined, empty where not null, or of another kind', () => {
+    const row: Record<string, unknown> = { chapter: 10.5, note: null, seq: 2, reshown: false, written_by: 'afg' };
+    expect([columnFault(row, 'chapter'), columnFault(row, 'note'), columnFault(row, 'seq'), columnFault(row, 'reshown')]).toEqual([null, null, null, null]);
+    expect(columnFault({ chapter: '10.5' }, 'chapter')).toBe('"10.5" is not a finite number');
+    expect(columnFault({ chapter: Number.NaN }, 'chapter')).toBe('NaN is not a finite number');
+    expect(columnFault({ note: undefined }, 'note')).toBe('absent');
+    expect(columnFault({}, 'verdict')).toBe('absent');
+    expect(columnFault({ seq: 1.5 }, 'seq')).toBe('1.5 is not an integer');
+    expect(columnFault({ reshown: 'no' }, 'reshown')).toBe('"no" is not a boolean');
+    expect(columnFault({ written_by: null }, 'written_by')).toBe('empty in a column that is not null');
+  });
+
+  it("lets the converter's narrow row stand where the stored row is asked for", () => {
+    const narrow: EpisodeChapterRow = {
+      series_id: 's', episode: 1, watch_position: null, seq: 1, work: null, volume: null, chapter: 12, extent: 'whole', pages_from: null, pages_to: null,
+      reshown: false, first_episode: null, note: null, written_by: 'afg', source_kind: 'anime_filler_guide', certainty: 'derived', verdict: null,
+    };
+    const full: StoredEpisodeChapterRow = narrow; // a compile-time check: tsc -b fails the gate if it stops being assignable
+    expect(Object.keys(full).sort()).toEqual([...EPISODE_CHAPTER_COLUMNS].sort());
+  });
+
+  it("splits the writers into P8's two tiers, the derivation tier as the ledger record names it", () => {
+    const p8 = P_RULES.find((r) => r.id === 'P8')!;
+    const named = p8.statement.match(/Derivation-tier rows \(source ([^)]*)\)/)![1].split(', ');
+    expect([...EPISODE_CHAPTER_DERIVATION_WRITERS].sort()).toEqual(named.sort());
+    expect([...EPISODE_CHAPTER_DERIVATION_WRITERS, ...EPISODE_CHAPTER_RESEARCH_WRITERS].sort()).toEqual([...EPISODE_CHAPTER_WRITERS].sort());
+  });
 });
+
+/** the record's kinds held to StoredEpisodeChapterRow by tsc: a column whose kind the type changes fails the compile
+ * (text a string, integer and numeric a number, boolean a boolean); whether it may be empty is the record's alone (the
+ * scripts compile without strictNullChecks, tsconfig.scripts.json) and is held to the migration by the test above */
+type Kind<T> = [NonNullable<T>] extends [string] ? 'text' : [NonNullable<T>] extends [number] ? 'integer' | 'numeric' : [NonNullable<T>] extends [boolean] ? 'boolean' : never;
+type Shape = { [K in keyof Required<StoredEpisodeChapterRow>]: { kind: Kind<StoredEpisodeChapterRow[K]>; nullable: boolean } };
+export const KINDS_MATCH_THE_TYPE: Shape = EPISODE_CHAPTER_COLUMN_KINDS;

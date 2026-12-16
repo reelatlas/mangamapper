@@ -39,6 +39,94 @@ export const isEpisodeChapterWriter = (v: unknown): v is EpisodeChapterWriter =>
 export const isEpisodeChapterSourceKind = (v: unknown): v is EpisodeChapterSourceKind => has(EPISODE_CHAPTER_SOURCE_KINDS, v);
 export const isEpisodeChapterCertainty = (v: unknown): v is EpisodeChapterCertainty => has(EPISODE_CHAPTER_CERTAINTIES, v);
 
+/** `P8`'s two tiers among the writers: a derivation writer's rows are wiped and derived again by contract, so its
+ * rows never replace rows a research writer owns (the ledger record's own words name the three; its test holds them) */
+export const EPISODE_CHAPTER_DERIVATION_WRITERS = ['afg', 'afg-continua', 'mu'] as const satisfies readonly EpisodeChapterWriter[];
+export const EPISODE_CHAPTER_RESEARCH_WRITERS = ['manual', 'wiki'] as const satisfies readonly EpisodeChapterWriter[];
+export const isDerivationWriter = (v: unknown): boolean => has(EPISODE_CHAPTER_DERIVATION_WRITERS, v);
+export const isResearchWriter = (v: unknown): boolean => has(EPISODE_CHAPTER_RESEARCH_WRITERS, v);
+
+/** the columns of a stored row, in the migration's order: every column of 20261215100000 but the key (`id`) and the
+ * times (`created_at`, `updated_at`); held to the migration, name for name, by the test */
+export const EPISODE_CHAPTER_COLUMNS = [
+  'series_id',
+  'episode',
+  'watch_position',
+  'seq',
+  'work',
+  'volume',
+  'chapter',
+  'extent',
+  'pages_from',
+  'pages_to',
+  'reshown',
+  'first_episode',
+  'note',
+  'written_by',
+  'source_kind',
+  'certainty',
+  'verdict',
+] as const;
+export type EpisodeChapterColumn = (typeof EPISODE_CHAPTER_COLUMNS)[number];
+
+/** one stored row of episode_chapters, each column with the type it holds (`numeric` and `integer` are numbers; a
+ * column without `not null` may be null). The converter's narrower EpisodeChapterRow (lib/episode-chapters-convert.ts)
+ * is assignable to it; the writer (lib/episode-chapters-write.ts) takes this one */
+export type StoredEpisodeChapterRow = {
+  series_id: string;
+  episode: number | null;
+  watch_position: number | null;
+  seq: number;
+  work: string | null;
+  volume: number | null;
+  chapter: number | null;
+  extent: EpisodeChapterExtent;
+  pages_from: number | null;
+  pages_to: number | null;
+  reshown: boolean;
+  first_episode: number | null;
+  note: string | null;
+  written_by: EpisodeChapterWriter;
+  source_kind: EpisodeChapterSourceKind | null;
+  certainty: EpisodeChapterCertainty;
+  verdict: string | null;
+};
+
+/** each column's kind in the migration and whether it may be empty, held to the migration by the test (and its kind to
+ * StoredEpisodeChapterRow by tsc there). The scripts compile without strictNullChecks, so this record, not the type,
+ * is what a row is checked against before a write (lib/episode-chapters-write.ts#rowFaults) */
+export const EPISODE_CHAPTER_COLUMN_KINDS = {
+  series_id: { kind: 'text', nullable: false },
+  episode: { kind: 'integer', nullable: true },
+  watch_position: { kind: 'numeric', nullable: true },
+  seq: { kind: 'integer', nullable: false },
+  work: { kind: 'text', nullable: true },
+  volume: { kind: 'integer', nullable: true },
+  chapter: { kind: 'numeric', nullable: true },
+  extent: { kind: 'text', nullable: false },
+  pages_from: { kind: 'integer', nullable: true },
+  pages_to: { kind: 'integer', nullable: true },
+  reshown: { kind: 'boolean', nullable: false },
+  first_episode: { kind: 'integer', nullable: true },
+  note: { kind: 'text', nullable: true },
+  written_by: { kind: 'text', nullable: false },
+  source_kind: { kind: 'text', nullable: true },
+  certainty: { kind: 'text', nullable: false },
+  verdict: { kind: 'text', nullable: true },
+} as const satisfies Record<EpisodeChapterColumn, { kind: 'text' | 'integer' | 'numeric' | 'boolean'; nullable: boolean }>;
+
+/** what is wrong with one value of a row for its column, or null: absent (or undefined), empty where the column is
+ * not null, or not of the column's kind (text a string, integer a whole number, numeric a finite number, boolean a
+ * boolean: the string "10.5" is not a chapter) */
+export function columnFault(row: Record<string, unknown>, column: EpisodeChapterColumn): string | null {
+  const { kind, nullable } = EPISODE_CHAPTER_COLUMN_KINDS[column];
+  if (!(column in row) || row[column] === undefined) return 'absent';
+  const v = row[column];
+  if (v === null) return nullable ? null : 'empty in a column that is not null';
+  const ok = kind === 'text' ? typeof v === 'string' : kind === 'integer' ? Number.isInteger(v) : kind === 'numeric' ? typeof v === 'number' && Number.isFinite(v) : typeof v === 'boolean';
+  return ok ? null : `${typeof v === 'string' ? JSON.stringify(v) : String(v)} is not ${kind === 'integer' ? 'an integer' : `a ${kind === 'numeric' ? 'finite number' : kind}`}`;
+}
+
 /** a row's certainty and place of reading, by the writer of its position, as the labels registry lands
  * chapter_anchors.source: `afg` and `mu` are "Certainty: Derived" on their Source values; `afg-continua` is the same
  * guide's other table, derived the same way; `wiki` is "Certainty: Researched" from a fan wiki; `manual` lands on

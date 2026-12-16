@@ -445,3 +445,10 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 
 **Correction:** 2026-12-16, the tidy's audit: the homes above hold what was picked, not the rule. The rule (a word proposed for a label is read cold for a second meaning, and offered beside two or three other names) is general and has no home yet: carried to the kit's review, for the practice that holds copy.
 
+
+### 2026-12-16: A type-level check of `| null` passes on anything in the scripts' project
+
+- RM78 step 3's builder held the stored row's type to the migration with a mapped type (`null extends T[K] ? true : false`), and tsc said every column may be null, `seq` and `written_by` too. The scripts' project compiles with `strictNullChecks: false` (`tsconfig.scripts.json`), where `null` is assignable to every type: no type there can tell `number` from `number | null`, so a compile-time check of nullability proves nothing and a `| null` in a type is for the reader only.
+- What I do now: a column's kind is held by the compiler (string, number, boolean read the same with or without the flag); whether it may be empty is held to the migration by a record written beside the type and read by a test.
+
+**Promoted:** `scripts/ingest/lib/episode-chapters.test.ts` (`STORED_ROW_SHAPE` and the note above it); nothing for the kit: the flag is this repo's setting, not a fact of TypeScript every project meets.
