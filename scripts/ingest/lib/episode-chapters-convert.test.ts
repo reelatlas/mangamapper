@@ -18,6 +18,7 @@ import {
   plainPass,
   proof,
   readEntry,
+  researchedEdge,
   spread,
   tally,
   type ConvertPosition,
@@ -668,6 +669,31 @@ describe('the second round (rules 27 to 33)', () => {
     const c = two([[1, '10-12', { start: 10, end: 10, source: 'manual' }], [2, '12-14', { start: 12, end: 14, source: 'manual' }]]);
     expect(at(c, 1).wait).not.toBeNull();
     expect(rowsAt(c, 2)[0]).toEqual([12, 'partially_adapted', 'worked_out']);
+  });
+  it('rule 28: a researched START leaves out a few pages of the chapter the previous position ends on (seven-deadly-sins 81/82, 36/37)', () => {
+    const series: P[] = [[81, '274-277', { start: 274, end: 277, source: 'manual' }], [82, '277-280', { start: 278, end: 280, source: 'manual' }]];
+    expect(waits(conv(series))).toEqual([[81, 'shared_chapter'], [82, 'outside_start_end']]);
+    const c = two(series);
+    expect(rowsAt(c, 81)).toEqual([274, 275, 276, 277].map((ch) => [ch, 'whole', 'researched']));
+    expect(rowsAt(c, 82)).toEqual([[277, 'few_pages', 'worked_out'], [278, 'whole', 'researched'], [279, 'whole', 'researched'], [280, 'whole', 'researched']]);
+    expect(at(c, 82).second!.sized).toEqual([{ seq: 1, chapter: 277, rule: 28, partner: 81 }]);
+    expect(at(c, 81).second!.sized).toEqual([{ seq: 4, chapter: 277, rule: 28, partner: 82 }]);
+    const sins: P[] = [[36, '127-130', { start: 127, end: 130, source: 'manual' }], [37, '130-131, 138-139', { start: 131, end: 139, source: 'manual' }]];
+    expect(rowsAt(two(sins), 37)).toEqual([[130, 'few_pages', 'worked_out'], [131, 'whole', 'researched'], [138, 'whole', 'researched'], [139, 'whole', 'researched']]);
+    expect(rowsAt(two(sins), 36).map((r) => r[1])).toEqual(['whole', 'whole', 'whole', 'whole']);
+  });
+  it('rule 28 turned around: a researched END leaves out a few pages of the chapter the next position starts on (zatch-bell 121/124)', () => {
+    const series: P[] = [[121, '186-187', { start: 186, end: 186, source: 'manual' }], [122, null], [124, '187', { start: 187, end: 187, source: 'manual' }]];
+    expect(waits(conv(series))).toEqual([[121, 'outside_start_end'], [122, 'no_sentence'], [124, 'shared_chapter']]);
+    const c = two(series);
+    expect(rowsAt(c, 121)).toEqual([[186, 'whole', 'researched'], [187, 'few_pages', 'worked_out']]);
+    expect(rowsAt(c, 124)).toEqual([[187, 'whole', 'researched']]);
+  });
+  it('rule 28 asks the researched side only: a derived later row\'s START is no evidence', () => {
+    expect(researchedEdge(pos([81, '274-277', { start: 274, end: 277, source: 'manual' }]), pos([82, '277-280', { start: 278, end: 280 }]), 277)).toBeNull();
+    expect(researchedEdge(pos([81, '274-277', { start: 274, end: 277 }]), pos([82, '277-280', { start: 278, end: 280, source: 'wiki' }]), 277)).toBe('later');
+    expect(researchedEdge(pos([121, '186-187', { start: 186, end: 186, source: 'wiki' }]), pos([124, '187', { start: 187, end: 187 }]), 187)).toBe('earlier');
+    expect(researchedEdge(pos([121, '186-187', { start: 186, end: 186, source: 'manual' }]), pos([124, '187', { start: 188, end: 188 }]), 187)).toBeNull();
   });
   it('neighbors sharing three chapters or more, not identical, both wait (cardcaptor-sakura 70/71)', () => {
     const c = two([[70, '47-50', { start: 47, end: 50, source: 'manual' }], [71, '46-50', { start: 46, end: 50, source: 'manual' }]]);

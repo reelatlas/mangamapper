@@ -483,6 +483,16 @@ export function facingPair(earlier: readonly number[], later: readonly number[])
     facing: shared.length > 0 && top.every((c) => shared.includes(c)) && bottom.every((c) => shared.includes(c)),
   };
 }
+/** RULE 28, a researched range is evidence (A10, A47): of two neighbors that both list chapter c plainly, the side
+ * that has c as a few pages, or null. The later is `manual` or `wiki`, c is its stored START − 1, and the earlier's
+ * stored END is c (a researched START leaves out only scraps, A10); or, turned around, the earlier is researched, c is
+ * its stored END + 1, and the later's stored START is c (an owned tail of five pages or fewer does not advance END,
+ * A47). The other side's row is not touched by the few pages' mention */
+export function researchedEdge(earlier: ConvertPosition, later: ConvertPosition, c: number): 'earlier' | 'later' | null {
+  if (isResearchWriter(later.source) && later.start_chapter != null && earlier.chapter != null && c === Number(later.start_chapter) - 1 && Number(earlier.chapter) === c) return 'later';
+  if (isResearchWriter(earlier.source) && earlier.chapter != null && later.start_chapter != null && c === Number(earlier.chapter) + 1 && Number(later.start_chapter) === c) return 'earlier';
+  return null;
+}
 /** RULE 27, the boundary extended: a chapter both neighbors list is partially_adapted in both when they share it at
  * facing edges, one or two chapters, or when the two lists are identical (any number) */
 export const rule27 = (pair: Pair, c: number): boolean => pair.shared.includes(c) && (pair.identical || (pair.facing && pair.shared.length <= 2));
@@ -537,7 +547,24 @@ function secondRound(seriesId: string, one: RoundOne, lists: ListOutcome[], rows
     const extents: EpisodeChapterExtent[] = [];
     const sized: SizedRow[] = [];
     for (const [n, c] of chapters.entries()) {
-      const ks = namers.get(c)!;
+      let ks = namers.get(c)!;
+      // rule 28: a researched range is evidence. The side whose stored START or END leaves the chapter out has it as a
+      // few pages; the other side's row is as its own rules give it, the few pages' mention set aside
+      let few: number | null = null, untouched: number | null = null;
+      for (const k of [before, after]) {
+        if (k === null || !ks.includes(k) || !seen[k].plainAt.has(c) || !seen[i].plainAt.has(c)) continue;
+        const side = k < i ? researchedEdge(read[k].p, p, c) : researchedEdge(p, read[k].p, c);
+        if (side === null) continue;
+        if ((side === 'later') === (k < i)) few = k;
+        else { untouched = k; ks = ks.filter((x) => x !== k); }
+      }
+      if (few !== null) {
+        extents.push('few_pages');
+        sized.push({ seq: n + 1, chapter: c, rule: 28, partner: read[few].p.episode });
+        rules.add(28);
+        continue;
+      }
+      if (untouched !== null) { sized.push({ seq: n + 1, chapter: c, rule: 28, partner: read[untouched].p.episode }); rules.add(28); }
       // rule 27: neighbors at facing edges sharing one or two chapters, or identical neighbors: partially_adapted in both
       const facing = [before, after].find((k) => k !== null && ks.includes(k) && rule27(k < i ? pairOf(k, i) : pairOf(i, k), c));
       if (facing !== undefined && facing !== null) {
