@@ -192,20 +192,32 @@
     },
     {
      "chapter": 57,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 3,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ep 28 note: Ch 57's remainder (p.1-3, 5-19) is ep 31",
+     "read_from": "56-57"
+    },
+    {
+     "chapter": 57,
+     "extent": "partially_adapted",
+     "pages_from": 5,
+     "pages_to": 19,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "ep 28 note: Ch 57's remainder (p.1-3, 5-19) is ep 31",
      "read_from": "56-57"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "57: ep 28 takes 57 (p.4) only, one page, a scrap, so 57 stays whole. 56 is shared bare with ep 30."
+   "remark": "neighbor note: ep 28, \"Ch 57's remainder (p.1-3, 5-19) is ep 31\": two page stretches here. Before: 57: ep 28 takes 57 (p.4) only, one page, a scrap, so 57 stays whole. 56 is shared bare with ep 30."
   },
   {
    "episode": 34,

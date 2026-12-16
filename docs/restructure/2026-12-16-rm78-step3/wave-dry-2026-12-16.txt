@@ -16,8 +16,6 @@ a-certain-scientific-railgun, episode 38 [new] (a-certain-scientific-railgun.jso
   → #1 34 partially_adapted "second half" · #2 35 partially_adapted "most; last few pages left for ep 39" [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/a-certain-scientific-railgun.json]
 a-certain-scientific-railgun, episode 39 [new] (a-certain-scientific-railgun.json): 35 (tail: last few pages), 36, 37 (remainder: all but the Accelerator-flashback pages used in ep 37)
   → #1 35 few_pages "tail: last few pages" · #2 36 whole · #3 37 partially_adapted "remainder: all but the Accelerator-flashback pages used in ep 37" [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/a-certain-scientific-railgun.json]
-a-certain-scientific-railgun, episode 40 [new] (a-certain-scientific-railgun.json): 18-39 (Sisters arc complete)
-  → #1 18 whole "Sisters arc complete" · #2 19 whole "Sisters arc complete" · #3 20 whole "Sisters arc complete" · #4 21 whole "Sisters arc complete" · #5 22 whole "Sisters arc complete" · #6 23 whole "Sisters arc complete" · #7 24 whole "Sisters arc complete" · #8 25 whole "Sisters arc complete" · #9 26 whole "Sisters arc complete" · #10 27 whole "Sisters arc complete" · #11 28 whole "Sisters arc complete" · #12 29 whole "Sisters arc complete" · #13 30 whole "Sisters arc complete" · #14 31 whole "Sisters arc complete" · #15 32 whole "Sisters arc complete" · #16 33 whole "Sisters arc complete" · #17 34 whole "Sisters arc complete" · #18 35 whole "Sisters arc complete" · #19 36 whole "Sisters arc complete" · #20 37 whole "Sisters arc complete" · #21 38 whole "Sisters arc complete" · #22 39 whole "Sisters arc complete" [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/a-certain-scientific-railgun.json]
 a-certain-scientific-railgun, episode 50 [new] (a-certain-scientific-railgun.json): 44, 45 (first half: Misuzu arrives, Kinuho/Maaya, 10032 substitutes)
   → #1 44 whole · #2 45 partially_adapted "first half: Misuzu arrives, Kinuho/Maaya, 10032 substitutes" [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/a-certain-scientific-railgun.json]
 a-certain-scientific-railgun, episode 51 [new] (a-certain-scientific-railgun.json): 45 (Balloon Hunter half), 46, 47 (first half: Misuzu lunch, Touma drink line, Shadow Metal search)
@@ -116,8 +114,6 @@ ajin-demi-human, episode 6 [new] (ajin-demi-human.json): 10-12 + partial 14 pull
   → #1 10 whole · #2 11 whole · #3 12 whole · #4 14 moved_scene "partial, pulled forward" [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/ajin-demi-human.json]
 ajin-demi-human, episode 12 [new] (ajin-demi-human.json): 20-21, 22 (opening beat, grafted)
   → #1 20 whole · #2 21 whole · #3 22 moved_scene "opening beat, grafted" [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/ajin-demi-human.json]
-ajin-demi-human, episode 13 [new] (ajin-demi-human.json): 22, 22.5 (escape heavily altered), 23 (opening beat: the second-wave video)
-  → #1 22 whole "ep 12 takes ch 22's opening beat" · #2 22.5 whole "escape heavily altered" · #3 23 few_pages "opening beat: the second-wave video" [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/ajin-demi-human.json]
 ajin-demi-human, episode 14 [new] (ajin-demi-human.json): 23, 24
   → #1 23 whole · #2 24 whole [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/ajin-demi-human.json]
 ajin-demi-human, episode 15 [new] (ajin-demi-human.json): 25 (+ Sakurai's airliner assassination: ch 23's off-page kill dramatised with ch 19-20's hijack material)
@@ -583,7 +579,7 @@ d-gray-man, episode 95 [new] (d-gray-man.json): 135 (p16-17 tail), 136
 d-gray-man, episode 98 [new] (d-gray-man.json): 141, 142, 143 (+ a 1-page glimpse of ch 144)
   → #1 141 whole · #2 142 whole · #3 143 whole · #4 144 few_pages "a 1-page glimpse" [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/d-gray-man.json]
 d-gray-man, episode 99 [new] (d-gray-man.json): 143, 144
-  → #1 143 whole · #2 144 whole [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/d-gray-man.json]
+  → #1 143 whole reshown "ep 98 note: re-adapted properly in ep 99" · #2 144 whole [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/d-gray-man.json]
 d-gray-man, episode 102 [new] (d-gray-man.json): 152, 153, 154 (p1-14)
   → #1 152 whole · #2 153 whole · #3 154 partially_adapted pp 1-14 [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/d-gray-man.json]
 d-gray-man, episode 104 [new] (d-gray-man.json): 169 (p8-18, used as a flash-forward cold open), 165, 166, 167, 168
@@ -943,9 +939,9 @@ dragon-ball-z-kai, episode 167 [new] (dragon-ball-z-kai.part-3.json): 519 (p.3-e
 dragon-ball-z, episode 17 [new] (dragon-ball-z.json): 210 (p.1-4)
   → #1 210 few_pages pp 1-4 [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/dragon-ball-z.json]
 dragon-ball-z, episode 18 [new] (dragon-ball-z.json): 210
-  → #1 210 whole [afg · derived · anime_filler_guide · docs/restructure/2026-12-16-rm78-step3/readings/dragon-ball-z.json]
+  → #1 210 few_pages pp 5-9 "ep 17 note: reverse index p.1-4 / p.5-9 / p.10-End" [afg · derived · anime_filler_guide · docs/restructure/2026-12-16-rm78-step3/readings/dragon-ball-z.json]
 dragon-ball-z, episode 19 [new] (dragon-ball-z.json): 210-211
-  → #1 210 whole · #2 211 whole [afg · derived · anime_filler_guide · docs/restructure/2026-12-16-rm78-step3/readings/dragon-ball-z.json]
+  → #1 210 partially_adapted pp 10-? "ep 17 note: p.10-End" · #2 211 whole [afg · derived · anime_filler_guide · docs/restructure/2026-12-16-rm78-step3/readings/dragon-ball-z.json]
 dragon-ball-z, episode 43 [new] (dragon-ball-z.json): 246 (p.10-14)
   → #1 246 few_pages pp 10-14 [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/dragon-ball-z.json]
 dragon-ball-z, episode 100 [new] (dragon-ball-z.json): 323 (p.1-11, altered form)
@@ -953,7 +949,7 @@ dragon-ball-z, episode 100 [new] (dragon-ball-z.json): 323 (p.1-11, altered form
 dragon-ball-z, episode 101 [new] (dragon-ball-z.json): 323-324
   → #1 323 partially_adapted · #2 324 whole [afg · derived · anime_filler_guide · docs/restructure/2026-12-16-rm78-step3/readings/dragon-ball-z.json]
 dragon-ball-z, episode 107 [new] (dragon-ball-z.json): 329
-  → #1 329 whole [afg · derived · anime_filler_guide · docs/restructure/2026-12-16-rm78-step3/readings/dragon-ball-z.json]
+  → #1 329 partially_adapted pp 1-10 "ep 118 note: ch 329 p.1-10 (adapted in ep 107)" [afg · derived · anime_filler_guide · docs/restructure/2026-12-16-rm78-step3/readings/dragon-ball-z.json]
 dragon-ball-z, episode 118 [new] (dragon-ball-z.json): 329 (p.11-14)
   → #1 329 few_pages pp 11-14 [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/dragon-ball-z.json]
 dragon-quest-the-adventure-of-dai, episode 1 [new] (dragon-quest-the-adventure-of-dai.part-1.json): 1-3 (3: first ~6 pages); cold open grafts: 183 (partial), 99 (partial), 6 (1 panel)
@@ -1023,7 +1019,7 @@ dragon-quest-the-adventure-of-dai, episode 39 [new] (dragon-quest-the-adventure-
 dragon-quest-the-adventure-of-dai, episode 40 [new] (dragon-quest-the-adventure-of-dai.part-1.json): 140 (bulk), 141, 142, 143, 144
   → #1 140 partially_adapted "bulk" · #2 141 whole · #3 142 whole · #4 143 whole · #5 144 whole [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/dragon-quest-the-adventure-of-dai.part-1.json]
 dragon-quest-the-adventure-of-dai, episode 41 [new] (dragon-quest-the-adventure-of-dai.part-1.json): 145, 146, 147, 148, 149 (partial)
-  → #1 145 whole · #2 146 whole · #3 147 whole · #4 148 whole · #5 149 partially_adapted "partial" [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/dragon-quest-the-adventure-of-dai.part-1.json]
+  → #1 145 whole · #2 146 partially_adapted "ep 42 note: split across eps 41 and 42, '(partial)' on ep 41" · #3 147 whole · #4 148 whole · #5 149 partially_adapted "partial" [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/dragon-quest-the-adventure-of-dai.part-1.json]
 dragon-quest-the-adventure-of-dai, episode 42 [new] (dragon-quest-the-adventure-of-dai.part-1.json): 146 (partial, out of running order — the Lankarks smithy), 149 (bulk), 150, 151, 152
   → #1 146 moved_scene "partial, out of running order, the Lankarks smithy" · #2 149 partially_adapted "bulk" · #3 150 whole · #4 151 whole · #5 152 whole [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/dragon-quest-the-adventure-of-dai.part-1.json]
 dragon-quest-the-adventure-of-dai, episode 43 [new] (dragon-quest-the-adventure-of-dai.part-1.json): 153, 154, 155, 156 (partial)
@@ -2417,7 +2413,7 @@ my-hero-academia, episode 27 [new] (my-hero-academia.part-1.json): 46 (p.15-19),
 my-hero-academia, episode 28 [new] (my-hero-academia.part-1.json): 47 (p.1-2), 49-50, 57 (p.4)
   → #1 47 moved_scene pp 1-2 · #2 49 whole · #3 50 whole · #4 57 moved_scene pp 4-4 [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/my-hero-academia.part-1.json]
 my-hero-academia, episode 31 [new] (my-hero-academia.part-1.json): 56-57
-  → #1 56 whole · #2 57 whole [afg · derived · anime_filler_guide · docs/restructure/2026-12-16-rm78-step3/readings/my-hero-academia.part-1.json]
+  → #1 56 whole · #2 57 partially_adapted pp 1-3 "ep 28 note: Ch 57's remainder (p.1-3, 5-19) is ep 31" · #3 57 partially_adapted pp 5-19 "ep 28 note: Ch 57's remainder (p.1-3, 5-19) is ep 31" [afg · derived · anime_filler_guide · docs/restructure/2026-12-16-rm78-step3/readings/my-hero-academia.part-1.json]
 my-hero-academia, episode 34 [new] (my-hero-academia.part-1.json): 34.5, 60, 61 (p.1-12), 67 (p.1-2)
   → #1 34.5 moved_scene "bonus/fractional chapter woven in" · #2 60 whole · #3 61 partially_adapted pp 1-12 · #4 67 moved_scene pp 1-2 [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/my-hero-academia.part-1.json]
 my-hero-academia, episode 35 [new] (my-hero-academia.part-1.json): 61 (p.13-15), 63 (p.6-19), 64 (p.1-15), 66 (p.3-10), 67 (p.2-5)
@@ -2569,7 +2565,7 @@ naruto-shippuden, episode 54 [new] (naruto-shippuden.part-1.json): 311-312 (Sai'
 naruto-shippuden, episode 55 [new] (naruto-shippuden.part-1.json): 314-316 (nature-transformation lecture, litmus paper, shadow-clone training method; ch titles 315 'Special Drills!!' and 316 'Let the Training Begin!!' match the content)
   → #1 314 whole "nature-transformation lecture" · #2 315 whole "litmus paper" · #3 316 whole "shadow-clone training method" [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/naruto-shippuden.part-1.json]
 naruto-shippuden, episode 56 [new] (naruto-shippuden.part-1.json): 317-318 (cumulative-fatigue beat, Asuma's chakra-blade advice, waterfall stage begun; canon only to ~11:40, then filler-arc introduction per afg)
-  → #1 317 whole "cumulative-fatigue beat, Asuma's chakra-blade advice" · #2 318 partially_adapted "waterfall stage begun; canon only to ~11:40, then filler-arc introduction" [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/naruto-shippuden.part-1.json]
+  → #1 317 partially_adapted "ep 112 note: the Konoha halves are in ep 56" · #2 318 partially_adapted "waterfall stage begun; canon only to ~11:40, then filler-arc introduction" [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/naruto-shippuden.part-1.json]
 naruto-shippuden, episode 72 [new] (naruto-shippuden.part-1.json): 312-314 (re-cover pass: Asuma at Hiruzen's grave, Kakashi's report (312), Hidan and Kakuzu vs Yugito (313), start of the Akatsuki push (314)); canon ~10:20-14:25 and 18:38-end per afg
   → #1 312 whole reshown (first ep 54) "Asuma at Hiruzen's grave, Kakashi's report; re-cover pass" · #2 313 whole "Hidan and Kakuzu vs Yugito" · #3 314 few_pages reshown "start of the Akatsuki push; re-cover pass" [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/naruto-shippuden.part-1.json]
 naruto-shippuden, episode 73 [new] (naruto-shippuden.part-1.json): 314, 318 (interleaved: Zetsu collects Yugito and the Fire Temple raid / Chiriku's death (314) around the waterfall stage of the training (318); the ep closes on the temple massacre)
@@ -2809,15 +2805,15 @@ one-piece-log-fish-man-island-saga, episode 21 [new] (one-piece-log-fish-man-isl
 one-piece, episode 93 [new] (one-piece.json): 158 (p.2-3, 14-16)
   → #1 158 few_pages pp 2-3 · #2 158 few_pages pp 14-16 [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/one-piece.json]
 one-piece, episode 94 [new] (one-piece.json): 157-158
-  → #1 157 whole · #2 158 whole [afg · derived · anime_filler_guide · docs/restructure/2026-12-16-rm78-step3/readings/one-piece.json]
+  → #1 157 partially_adapted pp 12-17 "ep 93 note: ch 157 p.12-17" · #2 158 partially_adapted pp 4-13 "ep 93 note: ep 94 takes the middle (p.4-13)" [afg · derived · anime_filler_guide · docs/restructure/2026-12-16-rm78-step3/readings/one-piece.json]
 one-piece, episode 195 [new] (one-piece.json): 302, 303 (p.2-3, 10-11, 14)
   → #1 302 whole · #2 303 few_pages pp 2-3 · #3 303 few_pages pp 10-11 · #4 303 few_pages pp 14-14 [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/one-piece.json]
 one-piece, episode 203 [new] (one-piece.json): 303 (p.16-18)
   → #1 303 few_pages pp 16-18 [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/one-piece.json]
 one-piece, episode 207 [new] (one-piece.json): 303-305
-  → #1 303 whole · #2 304 whole · #3 305 whole [afg · derived · anime_filler_guide · docs/restructure/2026-12-16-rm78-step3/readings/one-piece.json]
+  → #1 303 partially_adapted pp 4-9 "ep 203 note: ep 207 (p.4-9, 13)" · #2 303 partially_adapted pp 13-13 "ep 203 note: ep 207 (p.4-9, 13)" · #3 304 whole · #4 305 whole [afg · derived · anime_filler_guide · docs/restructure/2026-12-16-rm78-step3/readings/one-piece.json]
 one-piece, episode 208 [new] (one-piece.json): 305-306
-  → #1 305 whole · #2 306 whole [afg · derived · anime_filler_guide · docs/restructure/2026-12-16-rm78-step3/readings/one-piece.json]
+  → #1 305 partially_adapted pp 6-19 "ep 209 note: Episode 208 = Kapitel 305 (S. 6-19)" · #2 306 partially_adapted pp 1-16 "ep 209 note: ep 208 adapts ch 306 p.1-16, the bulk" [afg · derived · anime_filler_guide · docs/restructure/2026-12-16-rm78-step3/readings/one-piece.json]
 one-piece, episode 209 [new] (one-piece.json): 306 (p.17-19), 307
   → #1 306 few_pages pp 17-19 · #2 307 whole [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/one-piece.json]
 one-piece, episode 210 [new] (one-piece.json): 308, 309 (p.2-17)
@@ -2833,7 +2829,7 @@ one-piece, episode 219 [new] (one-piece.json): 317 (p.2-21), 318 (p.2-17)
 one-piece, episode 226 [new] (one-piece.json): 318
   → #1 318 partially_adapted "neighbor ep 219 gives 318 (p.2-17)" [afg · derived · anime_filler_guide · docs/restructure/2026-12-16-rm78-step3/readings/one-piece.json]
 one-piece, episode 417 [new] (one-piece.json): 522-523
-  → #1 522 whole · #2 523 whole [afg · derived · anime_filler_guide · docs/restructure/2026-12-16-rm78-step3/readings/one-piece.json]
+  → #1 522 few_pages pp 15-19 "ep 418 note: ep 417 covers 522 p.15-19" · #2 523 partially_adapted pp 2-13 "ep 418 note: ep 417 covers 523 p.2-13" [afg · derived · anime_filler_guide · docs/restructure/2026-12-16-rm78-step3/readings/one-piece.json]
 one-piece, episode 418 [new] (one-piece.json): 523 (p.14-17)
   → #1 523 few_pages pp 14-17 [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/one-piece.json]
 one-piece, episode 419 [new] (one-piece.json): 523 (p.18-19), 524 (p.8-9, 13-14)
@@ -3235,7 +3231,7 @@ sailor-moon, episode 196 [new] (sailor-moon.json): 55 (loose: the Guardians fall
 sailor-moon, episode 199 [new] (sailor-moon.json): 58-59 elements (very loose: endgame vs Galaxia/Chaos)
   → #1 58 partially_adapted "elements; very loose" · #2 59 partially_adapted "elements; very loose" [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/sailor-moon.json]
 saint-seiya-knights-of-the-zodiac, episode 25 [new] (saint-seiya-knights-of-the-zodiac.json): 23-24
-  → #1 23 whole · #2 24 whole [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/saint-seiya-knights-of-the-zodiac.json]
+  → #1 23 whole · #2 24 partially_adapted "ep 29 note: back half first aired in eps 29-30" [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/saint-seiya-knights-of-the-zodiac.json]
 saint-seiya-knights-of-the-zodiac, episode 29 [new] (saint-seiya-knights-of-the-zodiac.json): 24 (back half — Jamian's crows take Saori, Seiya's pursuit; first-time pages)
   → #1 24 partially_adapted "back half; first-time pages" [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/saint-seiya-knights-of-the-zodiac.json]
 saint-seiya-knights-of-the-zodiac, episode 30 [new] (saint-seiya-knights-of-the-zodiac.json): 24 (back half — Shaina arrives, the cliff jump, Saori's cosmo turns the crows, Capella / Dante / Algol arrive; first-time pages)
@@ -3803,7 +3799,7 @@ world-trigger, episode 84 [new] (world-trigger.json): 153 (p.13-19), 154-156, 15
 world-trigger, episode 85 [new] (world-trigger.json): 157 (p.10-19), 158-159, 160 (p.1-11, 14-16)
   → #1 157 partially_adapted pp 10-19 · #2 158 whole · #3 159 whole · #4 160 partially_adapted pp 1-11 · #5 160 partially_adapted pp 14-16 [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/world-trigger.json]
 world-trigger, episode 86 [new] (world-trigger.json): 160 (p.12-19), 161-162
-  → #1 160 partially_adapted pp 12-19 reshown "S3 premiere re-covers p.12-19" · #2 161 whole · #3 162 whole [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/world-trigger.json]
+  → #1 160 partially_adapted pp 12-19 "S3 premiere re-covers p.12-19" · #2 161 whole · #3 162 whole [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/world-trigger.json]
 world-trigger, episode 87 [new] (world-trigger.json): 163-164, 165 (p.1-11)
   → #1 163 whole · #2 164 whole · #3 165 partially_adapted pp 1-11 [manual · researched · docs/restructure/2026-12-16-rm78-step3/readings/world-trigger.json]
 world-trigger, episode 88 [new] (world-trigger.json): 165 (p.12-19), 166-167, 168 (p.1)

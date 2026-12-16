@@ -1975,11 +1975,11 @@
      "extent": "whole",
      "pages_from": null,
      "pages_to": null,
-     "reshown": false,
+     "reshown": true,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ep 98 note: re-adapted properly in ep 99",
      "read_from": "143"
     },
     {
@@ -1997,7 +1997,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 98 has 143 bare and only a 1-page glimpse of 144 (a scrap there, changes nothing here). The shared_chapter wait is ep 98's 143; no word on this list calls either chapter a part or re-shown."
+   "remark": "neighbor note: ep 98, \"chs 143-144 are re-adapted properly in ep 99\": 143, which ep 98's list holds bare, is re-shown here; 144 is not, since ep 98 held only 'a 1-page glimpse of ch 144' (a chapter adapted here of which a part was shown earlier). Before: Ep 98 has 143 bare and only a 1-page glimpse of 144 (a scrap there, changes nothing here). The shared_chapter wait is ep 98's 143; no word on this list calls either chapter a part or re-shown."
   },
   {
    "episode": 102,

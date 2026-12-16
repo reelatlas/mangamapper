@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Step 3: the rows, as written</title>
+<meta name="claude:search" content="A working page for an anime-to-manga chapter catalog: 2,011 lists of chapters, read by agents into 6,720 rows of how much of each chapter an episode adapts, scannable by series, filterable to the kinds most likely to be wrong.">
+<!--PAGE-KIT-->
+<style>
+[hidden] { display: none !important; }
+.bar { position: sticky; top: 0; z-index: 2; gap: var(--spacing-gap-row); }
+.bar-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--spacing-gap-row) var(--spacing-gap-part); }
+.points { display: flex; flex-direction: column; gap: var(--spacing-gap-tight); margin: 0; padding-left: calc(var(--spacing) * 5); font: var(--text-small--font); }
+.shown { margin-left: auto; font-variant-numeric: tabular-nums; }
+.rules summary { cursor: pointer; font: var(--text-label--font); }
+.rules summary:focus-visible { outline: var(--border-ring) solid var(--ring); outline-offset: var(--spacing-gap-tight); }
+.rules-body { display: flex; flex-direction: column; gap: var(--spacing-gap-part); padding-top: var(--spacing-gap-part); }
+.series-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--spacing-gap-tight) var(--spacing-gap-row); padding-bottom: var(--spacing-gap-row); }
+.item { display: flex; flex-direction: column; gap: var(--spacing-gap-tight); min-width: 0; padding: var(--spacing-pad-row) 0; border-top: var(--border-hairline) solid var(--line); }
+.item-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--spacing-gap-tight) var(--spacing-gap-row); font: var(--text-label--font); }
+.sent { margin: 0; color: var(--soft); font: var(--text-code--font); overflow-wrap: anywhere; }
+.line { display: flex; flex-wrap: wrap; gap: var(--spacing-gap-tight) var(--spacing-gap-row); line-height: var(--size-line-room); }
+.rc { height: auto; max-width: 100%; flex-wrap: wrap; row-gap: 0; padding-block: var(--spacing-gap-tight); line-height: var(--size-line); white-space: normal; }
+.rt { white-space: nowrap; }
+.rc b { color: var(--ink); font-weight: var(--font-weight-semibold); font-variant-numeric: tabular-nums; }
+.said { margin: 0; font: var(--text-small--font); overflow-wrap: anywhere; }
+.said b { font-weight: var(--font-weight-medium); }
+.sub-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--spacing-gap-tight) var(--spacing-gap-row); font: var(--text-small--font); color: var(--soft); }
+.more { display: flex; flex-direction: column; gap: var(--spacing-gap-row); padding: var(--spacing-gap-row) 0 var(--spacing-gap-row) var(--spacing-gap-part); border-left: var(--border-hairline) solid var(--line); }
+.nt { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--spacing-gap-tight) var(--spacing-gap-row); font: var(--text-small--font); }
+.nt span { overflow-wrap: anywhere; min-width: 0; }
+.empty { color: var(--soft); font: var(--text-small--font); }
+#end { height: 1px; }
+@media (max-width: 640px) { .bar { position: static; } .shown { margin-left: 0; } }
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="head">
+    <div class="head-text">
+      <h1>Step 3: the rows, as written</h1>
+      <p class="sub" id="sub"></p>
+      <p class="note">A row says how much of one chapter one episode adapts.</p>
+    </div>
+    <div class="switch" role="radiogroup" aria-label="Theme">
+      <label><input type="radio" name="theme" value="system" checked>System</label>
+      <label><input type="radio" name="theme" value="light">Light</label>
+      <label><input type="radio" name="theme" value="dark">Dark</label>
+    </div>
+  </header>
+
+  <section class="panel" aria-labelledby="h-sum">
+    <h2 id="h-sum">What was read</h2>
+    <ul class="points" id="sum">
+      <li id="by-extent"></li>
+      <li id="n-research"></li>
+      <li>Every list was read twice, and 205 differences were settled</li>
+      <li>64 lists read a third time with a neighbor's note: 12 changed, 2 sent to research</li>
+      <li>A blind sample of 200 lists: 1 row wrong of 634</li>
+    </ul>
+    <details class="rules">
+      <summary>The rules in brief</summary>
+      <div class="rules-body">
+        <ul class="points">
+          <li><b>Whole</b>: the episode adapts the chapter start to end</li>
+          <li><b>Shortened</b>: adapted start to end, cut down</li>
+          <li><b>Partially adapted</b>: only a part of it is here; the rest is in another episode, or nowhere</li>
+          <li><b>A few pages</b>: a scrap of it at this episode's edge; the chapter belongs to the neighboring episode</li>
+          <li><b>Moved scene</b>: a piece of a chapter, or a bonus chapter, taken from elsewhere in the source and placed here</li>
+        </ul>
+        <ul class="points">
+          <li>A note's words count as the sentence's do</li>
+          <li>A whole chapter is never a moved scene</li>
+          <li>A list the words do not settle goes to research</li>
+          <li>A script sets "A few pages" itself: five pages or fewer together, at the first or last chapter of a list</li>
+        </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="panel bar" aria-label="Filter">
+    <div class="bar-row">
+      <label class="sr-only" for="q">Search by series title or id</label>
+      <input class="input" id="q" type="search" placeholder="Search a series, or &quot;naruto 120&quot;" autocomplete="off" spellcheck="false">
+      <span class="note shown" id="shown" role="status" aria-live="polite"></span>
+    </div>
+    <div class="chips" role="group" aria-label="View" id="views"></div>
+  </section>
+
+  <section class="panel" aria-label="The lists" id="lists"></section>
+  <div id="end" aria-hidden="true"></div>
+</main>
+<script>
+const DATA = /*DATA*/null;
+const $ = (id) => document.getElementById(id);
+const esc = (v) => String(v).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const n = (v) => v.toLocaleString('en-US');
+const PAGE = 60;
+const EXTENT = { shortened: ['Shortened', 'info'], partially_adapted: ['Partially adapted', 'warn'], few_pages: ['A few pages', 'accent'], moved_scene: ['Moved scene', 'miss'] };
+const NOTE = { rearranged: 'Out of order', partial: 'Partially adapted', graft: 'Moved scene', abridged: 'Shortened', recap: 'Recap', divergence: 'Differs from the source', side_story: 'Side story' };
+const noteLabel = (k) => NOTE[k] || (k.charAt(0).toUpperCase() + k.slice(1).replace(/_/g, ' '));
+const VIEWS = [
+  ['all', 'All lists', () => true],
+  ['note', 'A note set a row', (l) => l.k === 'note'],
+  ['settled', 'Settled between two readings', (l) => !!l.d],
+  ['research', 'Sent to research', (l) => !l.r],
+  ['moved', 'Has a moved scene', (l) => has(l, 'moved_scene')],
+  ['shortened', 'Has shortened', (l) => has(l, 'shortened')],
+  ['few', 'Has a few pages', (l) => has(l, 'few_pages')],
+  ['reshown', 'Has re-shown', (l) => !!l.r && l.r.some((r) => r[6])],
+  ['work', 'Another work\'s chapter', (l) => !!l.r && l.r.some((r) => r[2])],
+];
+function has(l, extent) { return !!l.r && l.r.some((r) => r[3] === extent); }
+
+// ---- one row as a chip; consecutive whole chapters collapse to a range
+const pages = (r) => (r[4] !== null && r[5] !== null ? 'p.' + r[4] + '-' + r[5] : r[4] !== null ? 'from p.' + r[4] : r[5] !== null ? 'to p.' + r[5] : '');
+const chip = (num, tags = [], tone) => '<span class="chip rc"' + (tone ? ' data-tone="' + tone + '"' : '') + '><b class="rt">' + esc(num) + '</b> ' + tags.map((t) => '<span class="rt">' + esc(t) + '</span>').join(' ') + '</span>';
+function chips(rows) {
+  const out = [];
+  for (let i = 0; i < rows.length; i++) {
+    const r = rows[i];
+    const plain = (x) => x[3] === 'whole' && x[0] !== null && Number.isInteger(x[0]) && !x[2] && !x[6] && x[4] === null && x[5] === null;
+    if (plain(r)) {
+      let j = i;
+      while (j + 1 < rows.length && plain(rows[j + 1]) && rows[j + 1][0] === rows[j][0] + 1) j++;
+      out.push(chip(j > i ? r[0] + '-' + rows[j][0] : r[0]));
+      i = j;
+      continue;
+    }
+    const e = EXTENT[r[3]];
+    const name = (r[2] ? r[2] + ' ' : '') + (r[0] !== null ? r[0] : 'vol ' + r[1]);
+    const tags = [e ? e[0] : '', pages(r), r[6] ? 'Re-shown' : '', r[6] && r[7] ? '(first in ep ' + r[7] + ')' : ''].filter(Boolean);
+    out.push(chip(name, tags, e ? e[1] : r[6] ? 'info' : ''));
+  }
+  return out.join('');
+}
+
+// a remark is the reading's own sentence; the stored keys in it are said as the labels
+const KEYS = { few_pages: 'a few pages', moved_scene: 'a moved scene', partially_adapted: 'partially adapted', reshown: 're-shown' };
+const words = (t) => t.replace(/\b(few_pages|moved_scene|partially_adapted|reshown)\b/g, (k) => KEYS[k]);
+
+// ---- one list
+function notesHtml(l) {
+  return '<div class="more" id="nt-' + l.i + '" hidden>' + l.n.map((x) => '<div class="nt"><span class="chip rc" data-tone="info">' + esc(noteLabel(x[0])) + '</span>' + (x[1] ? '<b>ch ' + esc(x[1]) + '</b>' : '') + '<span>' + esc(x[2] || '') + '</span></div>').join('') + '</div>';
+}
+function toggle(kind, l, label) {
+  return '<button type="button" class="chip" data-toggle="' + kind + '-' + l.i + '" aria-pressed="false" aria-controls="' + kind + '-' + l.i + '">' + label + '</button>';
+}
+function item(l) {
+  let h = '<article class="item"><div class="item-head"><span>ep ' + l.e + '</span>' + (l.t ? '<span>' + esc(l.t) + '</span>' : '') + '</div>';
+  h += '<p class="sent">' + esc(l.x) + '</p>';
+  if (l.r) {
+    h += '<div class="line">' + chips(l.r) + '</div>';
+    if (l.l.length) h += '<p class="said"><b>Left out:</b> ' + l.l.map((o) => esc((o[2] ? o[2] + ' ' : '') + o[0]) + ' (' + esc(o[1]) + ')').join('; ') + '</p>';
+  } else {
+    h += '<div class="line"><span class="chip rc" data-tone="warn">Sent to research</span></div><p class="said">' + esc(l.q) + '</p>';
+  }
+  if (l.m) h += '<p class="said"><b>' + (l.k === 'note' ? 'From a note:' : 'Settled:') + '</b> ' + esc(words(l.m)) + '</p>';
+  const tg = [];
+  if (l.n.length) tg.push(toggle('nt', l, 'notes (' + l.n.length + ')'));
+  if (l.d) tg.push(toggle('fr', l, 'first reading'));
+  if (tg.length) h += '<div class="line">' + tg.join('') + '</div>';
+  if (l.n.length) h += notesHtml(l);
+  if (l.d) h += '<div class="more" id="fr-' + l.i + '" hidden><span class="note">First reading</span>' + (l.f === 'research' ? '<p class="said">Sent to research</p>' : '<div class="line">' + chips(l.f) + '</div>') + '</div>';
+  return h + '</article>';
+}
+
+// ---- the view, the search, the hash
+DATA.lists.forEach((l, i) => { l.i = i; l.hay = (DATA.series[l.s].title + ' ' + DATA.series[l.s].id).toLowerCase(); });
+const counts = VIEWS.map((v) => DATA.lists.filter(v[2]).length);
+const state = { view: 'all', q: '' };
+let current = [];
+let drawn = 0;
+let lastSeries = -1;
+function readHash() {
+  const p = new URLSearchParams(location.hash.slice(1));
+  state.view = VIEWS.some((v) => v[0] === p.get('view')) ? p.get('view') : 'all';
+  state.q = p.get('q') || '';
+}
+function writeHash() {
+  const p = new URLSearchParams();
+  if (state.view !== 'all') p.set('view', state.view);
+  if (state.q.trim()) p.set('q', state.q.trim());
+  const s = p.toString();
+  history.replaceState(null, '', s ? '#' + s : location.pathname + location.search);
+}
+function filtered() {
+  const f = VIEWS.find((v) => v[0] === state.view)[2];
+  const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+  return DATA.lists.filter((l) => f(l) && words.every((w) => (/^\d+$/.test(w) ? String(l.e) === w : l.hay.indexOf(w) >= 0)));
+}
+function more() {
+  const root = $('lists');
+  const end = Math.min(current.length, drawn + PAGE);
+  for (; drawn < end; drawn++) {
+    const l = current[drawn];
+    if (l.s !== lastSeries) {
+      root.insertAdjacentHTML('beforeend', '<div class="group"><div class="series-head"><h2 class="h-series">' + esc(DATA.series[l.s].title) + '</h2><span class="note">' + counts_by_series(l.s) + '</span></div></div>');
+      lastSeries = l.s;
+    }
+    root.lastElementChild.insertAdjacentHTML('beforeend', item(l));
+  }
+}
+let bySeries = {};
+function counts_by_series(s) { const c = bySeries[s]; return c + (c === 1 ? ' list' : ' lists'); }
+function draw() {
+  current = filtered();
+  bySeries = {};
+  current.forEach((l) => { bySeries[l.s] = (bySeries[l.s] || 0) + 1; });
+  $('lists').innerHTML = current.length ? '' : '<p class="empty">No list matches.</p>';
+  drawn = 0;
+  lastSeries = -1;
+  more();
+  $('shown').textContent = n(current.length) + ' of ' + n(DATA.lists.length) + ' lists shown';
+  $('views').innerHTML = VIEWS.map((v, i) => '<button type="button" class="chip" data-view="' + v[0] + '" aria-pressed="' + (state.view === v[0]) + '">' + esc(v[1]) + '<span class="chip-n">' + n(counts[i]) + '</span></button>').join('');
+  $('q').value = state.q;
+  if (typeof watch === 'function') watch();
+}
+const observer = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting) && drawn < current.length) { more(); watch(); } }, { rootMargin: '1200px 0px' });
+function watch() { observer.unobserve($('end')); observer.observe($('end')); }
+watch();
+
+// ---- the head's numbers, counted from the data
+const tally = {};
+let rowsN = 0;
+DATA.lists.forEach((l) => (l.r || []).forEach((r) => { tally[r[3]] = (tally[r[3]] || 0) + 1; rowsN++; }));
+const listsRead = DATA.lists.filter((l) => l.r).length;
+$('sub').textContent = n(listsRead) + ' lists read into ' + n(rowsN) + ' rows; written to the database 2026-12-16';
+$('by-extent').innerHTML = 'Rows by extent: whole ' + n(tally.whole) + ' · partially adapted ' + n(tally.partially_adapted) + ' · a few pages ' + n(tally.few_pages) + ' · moved scene ' + n(tally.moved_scene) + ' · shortened ' + n(tally.shortened);
+$('n-research').textContent = counts[3] + ' lists sent to research';
+
+// ---- events
+$('views').addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-view]');
+  if (!b) return;
+  state.view = b.dataset.view;
+  writeHash();
+  draw();
+});
+let timer;
+$('q').addEventListener('input', (e) => {
+  state.q = e.target.value;
+  clearTimeout(timer);
+  timer = setTimeout(() => { writeHash(); draw(); }, 120);
+});
+$('lists').addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-toggle]');
+  if (!b) return;
+  const on = b.getAttribute('aria-pressed') !== 'true';
+  b.setAttribute('aria-pressed', on);
+  document.getElementById(b.dataset.toggle).hidden = !on;
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === '/' && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) { e.preventDefault(); $('q').focus(); }
+});
+window.addEventListener('hashchange', () => { readHash(); draw(); });
+readHash();
+draw();
+</script>
+</body>
+</html>

@@ -2126,14 +2126,14 @@
     },
     {
      "chapter": 146,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ep 42 note: split across eps 41 and 42, '(partial)' on ep 41",
      "read_from": "146"
     },
     {
@@ -2175,7 +2175,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "ep 42 gives \"146 (partial, out of running order — the Lankarks smithy)\", a far-off part, so 146 stays whole here as written; ep 42's note says the fandom marks 146 '(partial)' on ep 41."
+   "remark": "neighbor note: ep 42, \"chs 147 (ダイの剣) and 150 (暗黒の怒り) are each split across eps 41 and 42 (the fandom marks both '(partial)' on ep 41 ...)\" (list space; printed = list − 1 from 123, so printed 146 and 149): 146 is partially_adapted here. Before: ep 42 gives \"146 (partial, out of running order — the Lankarks smithy)\", a far-off part, so 146 stays whole here as written; ep 42's note says the fandom marks 146 '(partial)' on ep 41."
   },
   {
    "episode": 42,

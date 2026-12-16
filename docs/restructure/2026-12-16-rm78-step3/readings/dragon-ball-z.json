@@ -30,20 +30,20 @@
    "rows": [
     {
      "chapter": 210,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
+     "extent": "partially_adapted",
+     "pages_from": 5,
+     "pages_to": 9,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ep 17 note: reverse index p.1-4 / p.5-9 / p.10-End",
      "read_from": "210"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 17 gives '210 (p.1-4)', four pages, a scrap, so this bare 210 stays whole; ep 19 also lists 210 bare. Ep 17's note (not this list's) gives eps 18/19 as p.5-9 / p.10-End; no note on this episode, so it is not used."
+   "remark": "neighbor note: ep 17, \"Kanzenshuu's ch-210 reverse index is eps 17/18/19 with disjoint ranges p.1-4 / p.5-9 / p.10-End\": ep 18 holds 210 p.5-9. Before: Ep 17 gives '210 (p.1-4)', four pages, a scrap, so this bare 210 stays whole; ep 19 also lists 210 bare. Ep 17's note (not this list's) gives eps 18/19 as p.5-9 / p.10-End; no note on this episode, so it is not used."
   },
   {
    "episode": 19,
@@ -52,14 +52,14 @@
    "rows": [
     {
      "chapter": 210,
-     "extent": "whole",
-     "pages_from": null,
+     "extent": "partially_adapted",
+     "pages_from": 10,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ep 17 note: p.10-End",
      "read_from": "210-211"
     },
     {
@@ -77,7 +77,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 18 lists 210 bare and ep 17 gives 210 as p.1-4 (a scrap); 211 continues in ep 20 ('211'). Nothing here says a part."
+   "remark": "neighbor note: ep 17, \"Kanzenshuu's ch-210 reverse index is eps 17/18/19 with disjoint ranges p.1-4 / p.5-9 / p.10-End\": ep 19 holds 210 from p.10. Before: Ep 18 lists 210 bare and ep 17 gives 210 as p.1-4 (a scrap); 211 continues in ep 20 ('211'). Nothing here says a part."
   },
   {
    "episode": 43,
@@ -164,20 +164,20 @@
    "rows": [
     {
      "chapter": 329,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 10,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ep 118 note: ch 329 p.1-10 (adapted in ep 107)",
      "read_from": "329"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 118 gives '329 (p.11-14)', four pages, a scrap far off, so 329 stays whole here. Ep 118's note (not this list's) says ep 107 holds p.1-10; not used."
+   "remark": "neighbor note: ep 118, \"since ch 329 p.1-10 (adapted in ep 107)\" and \"ep 107's segments are p.1-4 and p.5-10\": ep 107 holds 329 p.1-10; ep 118 takes p.11-14. Before: Ep 118 gives '329 (p.11-14)', four pages, a scrap far off, so 329 stays whole here. Ep 118's note (not this list's) says ep 107 holds p.1-10; not used."
   },
   {
    "episode": 118,

@@ -20,20 +20,20 @@
     },
     {
      "chapter": 24,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ep 29 note: back half first aired in eps 29-30",
      "read_from": "23-24"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Eps 29 and 30 name ch 24's 'back half ... first-time pages' and ep 31 names 24-25; far-off parts change nothing here, so 24 is written as this entry's bare span. The note names ch 22 only (\"ep 24 uses only its Moses-attacks-Marin tail, the Babel duel starts at the end of ep 25\"): no row added."
+   "remark": "neighbor note: ep 29, \"eps 29-30 play ch 24's BACK HALF ... whose pages air here for the FIRST time although ch 24's number was already ep 25's END\": ep 25 does not hold 24's back half, so 24 is partially_adapted here. Before: Eps 29 and 30 name ch 24's 'back half ... first-time pages' and ep 31 names 24-25; far-off parts change nothing here, so 24 is written as this entry's bare span. The note names ch 22 only (\"ep 24 uses only its Moses-attacks-Marin tail, the Babel duel starts at the end of ep 25\"): no row added."
   },
   {
    "episode": 29,

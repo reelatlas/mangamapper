@@ -105,14 +105,14 @@
    "rows": [
     {
      "chapter": 317,
-     "extent": "whole",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": "cumulative-fatigue beat, Asuma's chakra-blade advice",
+     "note": "ep 112 note: the Konoha halves are in ep 56",
      "read_from": "317-318 (cumulative-fatigue beat, Asuma's chakra-blade advice, waterfall stage begun; canon only to ~11:40, then filler-arc introduction per afg)"
     },
     {
@@ -139,7 +139,7 @@
     }
    ],
    "question": null,
-   "remark": "settled: 318 partially_adapted by 'Words after a plain span': 'begun' is a part word and sits on the last chapter of the span: 'waterfall stage begun'; eps 73 and 74 carry 318 on. 'canon only to ~11:40' sizes nothing."
+   "remark": "neighbor note: ep 112, \"Chs 317-318 are thread-partitioned ... the KONOHA halves are in ep 56 (leaf training, Asuma's chakra-blade lesson, Tsunade's D-rank assignment) ... the AKATSUKI half is here [ep 112], and nowhere else\": 317 is partially_adapted here. Before: settled: 318 partially_adapted by 'Words after a plain span': 'begun' is a part word and sits on the last chapter of the span: 'waterfall stage begun'; eps 73 and 74 carry 318 on. 'canon only to ~11:40' sizes nothing."
   },
   {
    "episode": 72,
