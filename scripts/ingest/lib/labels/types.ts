@@ -18,7 +18,8 @@ export type StoredTable =
   | 'series_relations'
   | 'episode_correspondence'
   | 'series_arcs'
-  | 'volume_boundaries';
+  | 'volume_boundaries'
+  | 'episode_chapters';
 
 /** who moves a stored word onto its label: a rule, a look by a person, or a fix of a wrong value */
 export type Who = 'rule' | 'look' | 'fix';

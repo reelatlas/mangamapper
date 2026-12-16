@@ -3,12 +3,14 @@
 // W4, W5, W6, W7, W8, W9, W13, W14, W15 and W19, by scripts/restructure/labels-baseline-2026-12-14.ts; then
 // 2026-12-14-rm79, the source status Discontinued (RM79), by scripts/restructure/labels-baseline-2026-12-14-rm79.ts; then
 // 2026-12-15-continue, the continue point's words (RM58 rows L1 to L9, Sean's calls of 2026-12-13 to 2026-12-15) and
-// RM79's how line, by scripts/restructure/labels-baseline-2026-12-15-continue.ts. The words are Sean's, so a record that drifts from the
-// baseline fails here until the baseline itself is moved on his word.
+// RM79's how line, by scripts/restructure/labels-baseline-2026-12-15-continue.ts; then 2026-12-15-rows, the stored words
+// of the new table episode_chapters (RM78, its calls 1 to 3), by scripts/restructure/labels-baseline-2026-12-15-rows.ts.
+// The words are Sean's, so a record that drifts from the baseline fails here until the baseline itself is moved on his word.
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { LABELS_BASELINE, LABEL_QUESTIONS, OUTSIDE, columns, isKnown, question, resolveStored, strongestWho, valueOf } from './index';
+import { EPISODE_CHAPTER_CERTAINTIES, EPISODE_CHAPTER_EXTENTS, EPISODE_CHAPTER_SOURCE_KINDS, EPISODE_CHAPTER_WRITERS } from '../episode-chapters';
 
 // vitest runs from the repo root (vite.config.ts); the test environment's import.meta.url is not a file URL
 const BASE = resolve(process.cwd(), 'scripts/ingest/lib/labels/baseline', LABELS_BASELINE);
@@ -19,7 +21,7 @@ type MapLine = { word: string; stored: string | null; n: number; targets: MapTar
 const SEED: Seed = JSON.parse(readFileSync(resolve(BASE, 'structure.json'), 'utf8'));
 const MAP: MapLine[] = readFileSync(resolve(BASE, 'map.jsonl'), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l));
 
-const TABLES: Record<string, string> = { episodes: 'episodes', annotations: 'episode_annotations', anchors: 'chapter_anchors', series: 'series', components: 'series_components', works: 'watch_order_entries', relations: 'series_relations', correspondence: 'episode_correspondence', arcs: 'series_arcs', boundaries: 'volume_boundaries' };
+const TABLES: Record<string, string> = { episodes: 'episodes', annotations: 'episode_annotations', anchors: 'chapter_anchors', series: 'series', components: 'series_components', works: 'watch_order_entries', relations: 'series_relations', correspondence: 'episode_correspondence', arcs: 'series_arcs', boundaries: 'volume_boundaries', episode_chapters: 'episode_chapters' };
 const snake = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '');
 const SAMPLE_JOINED = 'SIDE_STORY/SEQUEL';
 const where = (line: MapLine) => {
@@ -231,6 +233,49 @@ describe('resolveStored', () => {
     expect(isKnown('episodes', 'type', 'canon')).toBe(true);
     expect(isKnown('series_arcs', 'kind', 'side_source')).toBe(true);
     expect(isKnown('series_arcs', 'kind', 'divergent')).toBe(false);
+  });
+
+  // RM78 (2026-12-15): the stored words of episode_chapters, one move of the baseline to 2026-12-15-rows
+  it("reads episode_chapters' extent as Treated's own values, whole as Whole chapter (RM78 call 1)", () => {
+    expect(resolveStored('episode_chapters', 'extent', 'whole')).toEqual({ kind: 'lands', targets: [{ question: 'treated', value: 'whole_chapter' }], who: 'rule' });
+    expect(valueOf('treated', 'whole_chapter')).toMatchObject({ label: 'Whole chapter', means: 'The episode adapts the whole chapter: shown as the bare number, never as a tag', status: 'in_use', agreedAt: 'RM78' });
+    expect(resolveStored('episode_chapters', 'extent', 'few_pages')).toEqual({ kind: 'lands', targets: [{ question: 'treated', value: 'a_few_pages' }], who: 'rule' });
+  });
+
+  it('lands partially_adapted where the note partial lands: one idea, one name', () => {
+    expect(resolveStored('episode_chapters', 'extent', 'partially_adapted')).toEqual(resolveStored('episode_annotations', 'kind', 'partial'));
+    expect(resolveStored('episode_chapters', 'extent', 'shortened')).toEqual(resolveStored('episode_annotations', 'kind', 'abridged'));
+    expect(resolveStored('episode_chapters', 'extent', 'moved_scene')).toEqual(resolveStored('episode_annotations', 'kind', 'graft'));
+  });
+
+  it('lands each writer where chapter_anchors.source lands the same word', () => {
+    expect(resolveStored('episode_chapters', 'written_by', 'afg')).toEqual(resolveStored('chapter_anchors', 'source', 'afg'));
+    for (const w of EPISODE_CHAPTER_WRITERS) expect(resolveStored('episode_chapters', 'written_by', w), w).toEqual(resolveStored('chapter_anchors', 'source', w));
+  });
+
+  it('knows scan_reader as a Source value, and an empty source_kind as left empty', () => {
+    expect(resolveStored('episode_chapters', 'source_kind', 'scan_reader')).toEqual({ kind: 'lands', targets: [{ question: 'source', value: 'scan_reader' }], who: 'rule' });
+    expect(valueOf('source', 'scan_reader')).toMatchObject({ label: 'Scan reader', means: 'A scanned copy of the source, read to check a page', agreedAt: 'RM78' });
+    expect(resolveStored('episode_chapters', 'source_kind', null)).toEqual({ kind: 'left_empty' });
+    expect(OUTSIDE.find((o) => o.table === 'episode_chapters' && o.column === 'source_kind')?.how).toBe('Where the row was read is not stored yet');
+  });
+
+  it('reads the boolean reshown as its value: true is Re-shown, false says nothing (RM78 call 3)', () => {
+    expect(resolveStored('episode_chapters', 'reshown', true)).toEqual({ kind: 'lands', targets: [{ question: 'treated', value: 're_shown' }], who: 'rule' });
+    expect(resolveStored('episode_chapters', 'reshown', 'true')).toEqual(resolveStored('episode_chapters', 'reshown', true));
+    expect(resolveStored('episode_chapters', 'reshown', false)).toEqual({ kind: 'left_empty' });
+    expect(valueOf('treated', 're_shown')).toMatchObject({ label: 'Re-shown', means: 'Shown before, and shown again here: first adapted in an earlier episode', agreedAt: 'RM78' });
+    expect(resolveStored('episode_chapters', 'reshown', null)).toEqual({ kind: 'unknown' }); // not null in the table
+  });
+
+  it("knows every word lib/episode-chapters.ts allows, for its column: a word added without a label fails here", () => {
+    const lists = { extent: EPISODE_CHAPTER_EXTENTS, written_by: EPISODE_CHAPTER_WRITERS, source_kind: EPISODE_CHAPTER_SOURCE_KINDS, certainty: EPISODE_CHAPTER_CERTAINTIES };
+    for (const [column, words] of Object.entries(lists)) {
+      for (const w of words) expect(resolveStored('episode_chapters', column, w).kind, `${column}=${w}`).toBe('lands');
+    }
+    expect(resolveStored('episode_chapters', 'certainty', 'derived')).toEqual({ kind: 'lands', targets: [{ question: 'certainty', value: 'derived' }], who: 'rule' });
+    expect(isKnown('episode_chapters', 'extent', 'sliver')).toBe(false);
+    expect(isKnown('episode_chapters', 'certainty', null)).toBe(false);
   });
 
   it('question and valueOf return nothing for a name no record has', () => {

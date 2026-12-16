@@ -19,4 +19,7 @@ export const OUTSIDE: StoredOutside[] = [
   { table: 'watch_order_entries', column: 'relation', key: null, kind: 'left_empty', who: 'rule' },
   { table: 'watch_order_entries', column: 'relation', joinedBy: '/', kind: 'kept', who: 'rule', how: 'Split on the slash into a list' },
   { table: 'chapter_anchors', column: 'continue_source', key: null, kind: 'left_empty', who: 'rule' },
+  // RM78: a boolean column's false says nothing, left empty as a null is; its true lands on Treated: Re-shown
+  { table: 'episode_chapters', column: 'reshown', key: 'false', kind: 'left_empty', who: 'rule' },
+  { table: 'episode_chapters', column: 'source_kind', key: null, kind: 'left_empty', who: 'rule', how: 'Where the row was read is not stored yet' },
 ];
