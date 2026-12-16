@@ -36,6 +36,33 @@ Each is a line for the roadmap or for the design note, mine to place:
 - Rule T1 still says "four stored tokens"; the table's check holds three
 - `numbering-shifts.ts:129` says mashle's recap is a watch-order entry at 6.5; no such row exists
 
+## The page of one real franchise (2026-12-16, the sixth sitting; my call 7 of the design note)
+
+A builder drew Naruto from today's rows in the model's shape: `page/build-page.ts` (read-only, re-runnable, any
+franchise by `--franchise`), `page/naruto.html` (one self-contained file), `page/naruto-gaps.md` (generated; the 19
+things today's rows cannot say). Merged at `9e48ac3e`. The session read it rendered at 1440 and 390 px before it came
+to me.
+
+- Counts read from the rows: 29 works (3 manga, 3 anime series, 12 films, 2 OVAs, 8 specials, 1 recap); 35 links
+  (adapts 5, continues 7, side story of 18, retells 3, compiles 2); standings main story 4, side story 3, another
+  telling 2, outside the story 16, none 4; 3 parts; 1,013 episodes; 683 episode-to-chapter rows; 92 volumes; 5 arcs
+  (all Boruto chart labels)
+- Dark palette only: the design system has no light palette (`DESIGN_SYSTEM/foundations.md` §1.1), and a light one
+  would be new tokens, my call
+- The note's "eleven novels" is seven in the rows, each only a name inside a note; "two anime series" is three (Boruto)
+
+Mine to judge by eye, as the builder listed them:
+
+1. Works grouped by kind in the note's order, standing as a tag; the alternative is grouping by standing
+2. "Film" (the note's word) where the labels registry says "Movie": one of them everywhere (S29)
+3. Episodes in runs of 50, a colored bar a run, opening to numbered cells; canon or mixed with no chapters drawn faint
+4. Section labels in sentence case, not the app's code style
+5. Where two stored facts give a work two standings, the stored standing wins, then the note's opening, then
+   AniList's word: 15 films read "outside the story", not "side story"
+6. A part with no name is called "Part N"; a manga range with no end reads "to the end"
+7. An extent's label reads "Whole chapter" on a row that is a novel's volume (episode 451): the label list has no word
+   for a unit that is not a chapter
+
 ## What briefs got wrong
 
 - A worker wrote a scratch file by a relative path and it landed in the repo's root (moved out at once). The checkers'
