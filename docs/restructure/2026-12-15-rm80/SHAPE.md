@@ -1,6 +1,6 @@
 # RM80 step 2: the shape of "Mapped in" (put to me 2026-12-16)
 
-Status: a proposal; nothing here is built. The words are mine since 2026-12-16 (`WORDS.md`). What exists today is
+Status: agreed by me 2026-12-16, each call as recommended ("yes for the small ones yes to all yoru recommendations"); not built yet (RM80 step 2). With it my ruling of the same day: The Apothecary Diaries is mapped in its manga adaptation, the Square Enix manga (`apothecary-mapped-work.json`). When RM86's model of works lands, these two values become a series' first mapping. The words are mine since 2026-12-16 (`WORDS.md`). What exists today is
 `findings.md` beside this file; the lines below are its short form.
 
 ## What exists today
