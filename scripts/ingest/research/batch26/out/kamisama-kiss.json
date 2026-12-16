@@ -1,0 +1,264 @@
+{
+ "series_id": "kamisama-kiss",
+ "summary": "Both asks settled at medium. Ep 10 holds no part of chs 96-101 (printed after it aired): its flashback half is the volume-13 omake 'Land God Mikage is worried about...?' and its mixer is ch 50, with ch 25 not in it. Ep 13 adapts only ch 30 (the festival dance), not chs 1-30.",
+ "lists": [
+  {
+   "episode": 10,
+   "sentence": "25, 50 (goukon merges ch 50's group date - Kohiruimaki, Tanaka, Sato, Yamada, Tomoe's jealous kick, snake-Mizuki scare - with ch 25's beats, restaged at Christmas; flashback half grafts ~chs 96-101 past-arc material)",
+   "question": "The sentence names an approximate span '~chs 96-101' for the flashback half, and says ch 50's group date is merged with ch 25's beats: which chapters of 96-101 appear, and is ch 50 adapted whole, shortened or only its group-date part?",
+   "answer": "settled",
+   "finding": "None of chs 96-101 is in ep 10: they were printed in 2013 and collected in January 2014, after the episode aired, and none of their scenes is in the episode's summaries. The flashback half adapts the volume-13 omake 'Land God Mikage is worried about...?' (printed 2012-09-20): the hand-wiping, Otohiko's visit and the sake are its beats; only the opening meeting with the forgetting spell matches no chapter I read. The mixer half is ch 50's group date, restaged at Christmas; ch 50's cast is the mixer's cast, but no page sizes the rest of ch 50, and none of ch 25's events (the summer festival) is in the episode.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.b-ch.com/titles/3451/010",
+     "quote": "今より数百年前――。神堕ちと契約し、その契約が果たせなかったため呪を受け瀕死状態にあった巴衛は、土地神・ミカゲと出会う。ミカゲはその呪いの進行を止めるため、巴衛に忘却の暗示をかけ過去を忘れさせた。その後、回復した巴衛はミカゲの神使となったが、社の外では傍若無人な振る舞いでミカゲを困らせていた。神使であることに迷いを感じていた巴衛であったが、次第にミカゲを慕うようになっていく。",
+     "shows": "The licensor's synopsis of the first half: Mikage takes in the cursed Tomoe, Tomoe misbehaves outside the shrine as a new familiar and comes to admire Mikage. Nothing of chs 96-101 (Yukiji's pregnancy, Akura-ou's farewell, the Kuromaro contract, the hairpin, the lifting of the curse).",
+     "lineage": "Bandai Channel (licensor storefront)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Kamisama_Kiss_episodes",
+     "quote": "After Tomoe becomes Mikage's familiar, Mikage lectures Tomoe for letting a demon get away because he was rescuing a human girl in the process. Even so, Tomoe pledges to serve Mikage as his familiar for several hundred years. ... Back in the present, Nanami agrees to go a mixer with Ami and Kei, who wants to hook up with a guy since she was recently dumped by her boyfriend. During the mixer, Nanami finds Mizuki in his  white snake form inside Ami's purse ... A boy she meets in the mixer brings her outside for some fresh air and starts flirting with her, but Tomoe arrives and kicks the boy to the curb.",
+     "shows": "The episode's two halves: the new-familiar story (a demon let go over a human girl) and the mixer (Kei just dumped, Mizuki as a snake, the flirting boy kicked by Tomoe). No ch 25 event (summer festival, yukata, apple candy, hand-binding).",
+     "lineage": "English Wikipedia episode list"
+    },
+    {
+     "url": "https://kamisamahajimemashita.fandom.com/wiki/Tomoe_Becomes_a_Familiar_/_The_God_Goes_to_a_Mixer",
+     "quote": "Tomoe wipes his hands on Mikage's kimono top, after a human had touch him. ... When [[Otohiko]] visits Mikage, he was gloomy, thinking he may have scolded Tomoe a bit too much. ... the will-o-wisps tell him Mikage wanted Tomoe to pour some sake for him, which was the job of only a familiar.",
+     "shows": "The episode's first-half beats, matched one by one to the ch 79.5 omake's summary.",
+     "lineage": "kamisamahajimemashita.fandom (en), episode page; its Manga Chapter(s) field reads TBA"
+    },
+    {
+     "url": "https://kamisamahajimemashita.fandom.com/wiki/Chapter_079.5",
+     "quote": "|kanji = Land God Mikage is worried about...?}} ... Tomoe wipes his hands on Mikage, saying that a human touched him. Mikage yells that he was not a hand towel ... Finally, Otohiko visits Mikage who wonders if he'd treated Tomoe too harshly. ... When Otohiko leaves, the shrine spirits tells Tomoe to pour sake for Mikage because it was a familiar's duty to do so.",
+     "shows": "The volume-13 omake holds the first half's story: the girl, the yokai let go, the hand-wiping, Onikiri's question, Otohiko's visit, the sake. Volume 13 went on sale 2012-09-20, before the episode aired (2012-12-03).",
+     "lineage": "kamisamahajimemashita.fandom (en), chapter page"
+    },
+    {
+     "url": "https://kamisamahajimemashita.fandom.com/es/wiki/Capítulo_079.5",
+     "quote": "|Publicación = 20 / 09 / 2012}} ... es el ''' capítulo especial ''' ... *Este capítulo es un omake, por lo que no pertenece a la línea principal de la historia.",
+     "shows": "79.5 is an omake of volume 13 outside the numbered main line, printed 2012-09-20 (structure and date only; the es page has no summary).",
+     "lineage": "kamisamahajimemashita.fandom (es), separately edited"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Kamisama_Kiss",
+     "quote": "| VolumeNumber    = 17 ... | OriginalRelDate = January 20, 2014 ... | ChapterList     = * Chapters 96–101",
+     "shows": "Chs 96-101 were collected in January 2014; volume 15 (chs 86-89) only came out in February 2013, so chs 96-101 were printed after the episode aired on 2012-12-03 and cannot be its source.",
+     "lineage": "English Wikipedia volume list (Hakusensha dates cited)"
+    },
+    {
+     "url": "https://kamisamahajimemashita.fandom.com/wiki/Chapter_099",
+     "quote": "Kuromaro jumps up and kisses him, sealing the contract. He promises that on the night of the full moon next month, he will turn into a human on the condition that he stay by the woman's side forever.",
+     "shows": "Chs 96-101 (read 96 to 101) tell Yukiji's pregnancy and death, Akura-ou's farewell, the Kuromaro contract, the hairpin and the curse lifted in the present; none of these scenes is in the episode's summaries.",
+     "lineage": "kamisamahajimemashita.fandom (en), chapter pages"
+    },
+    {
+     "url": "https://kamisamahajimemashita.fandom.com/es/wiki/Kohirui_Maki",
+     "quote": "|Manga           =[[Capítulo 050]] (Vol. 9) ... |Anime           =[[Episodio 10]] (Temp. 1) ... fueron arrastradas a una cita de grupo a ciegas (''goukon'') por su amiga Kei, quien hace poco había sufrido una ruptura amorosa ... En esa fiesta habían cuatro chicos ... Kohirui Maki, los otros tres jóvenes ([[Yamada]], [[Satou]] y [[Tanaka]]) ... Maki pone manos a la obra y comienza a cortejar a la chica, pero Tomoe lo detiene",
+     "shows": "The group date with Kohiruimaki, Yamada, Sato and Tanaka is ch 50's story, and it is the one ep 10 tells.",
+     "lineage": "kamisamahajimemashita.fandom (es), character page"
+    },
+    {
+     "url": "https://kamisamahajimemashita.fandom.com/uk/wiki/Глава_050",
+     "quote": "*[[Нанамі Момодзоно]] ... *[[Томое]] ... *[[Курама Шінджіро]] ... *[[Амі Некота]] ... *[[Кеї Уешіма]] ... *[[Мідзукі]] ... *[[Онікірі]] ... *[[Котецу]] ... *Хлопці на побаченні ... **[[Танака]] ... **[[Сато]] ... **[[Ямада]] ... **[[Кохірумакі]]",
+     "shows": "Ch 50's cast is the mixer's cast (the girls, Tomoe, Kurama, Mizuki, the four date boys), plus the shrine spirits.",
+     "lineage": "kamisamahajimemashita.fandom (uk), chapter page from its own translation project"
+    },
+    {
+     "url": "https://kamisamahajimemashita.fandom.com/wiki/Volume_9",
+     "quote": "Either way, getting dragged into a group date isn’t going to help matters at all!",
+     "shows": "The publisher's volume-9 copy (chs 49-54) has the group date as its event.",
+     "lineage": "Viz Media's back-cover copy, as quoted on the en fandom"
+    },
+    {
+     "url": "https://kamisamahajimemashita.fandom.com/wiki/Chapter_025",
+     "quote": "The owners told the girls that they are renting yukatas for free for those who want to go to the festival. And that’s how they end up being in the Summer Festival. ... Nanami being pissed bind them to hold hands till they get along with each other",
+     "shows": "Ch 25 is the summer festival (yukata, apple candy, Tomoe and Mizuki bound hand in hand, sake in the tree). None of its events appears in the episode texts above.",
+     "lineage": "kamisamahajimemashita.fandom (en), chapter page"
+    }
+   ],
+   "sentence_after": "Land God Mikage is worried about...? (the volume-thirteen omake; the flashback half), 50 (the group date - Kohiruimaki, Tanaka, Sato, Yamada, the snake-Mizuki scare, Tomoe's kick - restaged at Christmas)",
+   "reading": {
+    "episode": 10,
+    "sentence": "Land God Mikage is worried about...? (the volume-thirteen omake; the flashback half), 50 (the group date - Kohiruimaki, Tanaka, Sato, Yamada, the snake-Mizuki scare, Tomoe's kick - restaged at Christmas)",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 50,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "the group date, restaged at Christmas",
+      "read_from": "50 (the group date - Kohiruimaki, Tanaka, Sato, Yamada, the snake-Mizuki scare, Tomoe's kick - restaged at Christmas)"
+     }
+    ],
+    "left_out": [
+     {
+      "chapter": null,
+      "work": "Land God Mikage is worried about...?",
+      "why": "a bonus chapter named by its title: no number to hold a row"
+     }
+    ],
+    "question": null,
+    "remark": "The omake is the flashback half (a side story printed in volume 13 between chs 79 and 80; the en fandom files it as 'Chapter 079.5'), held as a titled entry, no row. The parenthesis on 50 only says what happens: whole. Ch 25 dropped: its events are not in the episode. START moves 25 -> 50 (repair); END 50 stands. The stored rearranged note's '~96-101' line is wrong and is flagged."
+   },
+   "repairs": [
+    {
+     "episode": 10,
+     "field": "start_chapter",
+     "old": "25",
+     "new": "50",
+     "why": "Ch 25 (the summer festival) is not in ep 10: its events (yukata, apple candy, Tomoe and Mizuki bound hand in hand, sake in the tree, Nanami's nosebleed) appear in none of the episode's three texts, and the mixer's date boys are ch 50's. The episode's only numbered chapter is 50.",
+     "sources": [
+      {
+       "url": "https://kamisamahajimemashita.fandom.com/wiki/Chapter_025",
+       "quote": "The owners told the girls that they are renting yukatas for free for those who want to go to the festival. And that’s how they end up being in the Summer Festival. ... Nanami being pissed bind them to hold hands till they get along with each other",
+       "shows": "Ch 25 is the summer festival (yukata, apple candy, Tomoe and Mizuki bound hand in hand, sake in the tree). None of its events appears in the episode texts above.",
+       "lineage": "kamisamahajimemashita.fandom (en), chapter page"
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/List_of_Kamisama_Kiss_episodes",
+       "quote": "After Tomoe becomes Mikage's familiar, Mikage lectures Tomoe for letting a demon get away because he was rescuing a human girl in the process. Even so, Tomoe pledges to serve Mikage as his familiar for several hundred years. ... Back in the present, Nanami agrees to go a mixer with Ami and Kei, who wants to hook up with a guy since she was recently dumped by her boyfriend. During the mixer, Nanami finds Mizuki in his  white snake form inside Ami's purse ... A boy she meets in the mixer brings her outside for some fresh air and starts flirting with her, but Tomoe arrives and kicks the boy to the curb.",
+       "shows": "The episode's two halves: the new-familiar story (a demon let go over a human girl) and the mixer (Kei just dumped, Mizuki as a snake, the flirting boy kicked by Tomoe). No ch 25 event (summer festival, yukata, apple candy, hand-binding).",
+       "lineage": "English Wikipedia episode list"
+      },
+      {
+       "url": "https://kamisamahajimemashita.fandom.com/wiki/Tomoe_Becomes_a_Familiar_/_The_God_Goes_to_a_Mixer",
+       "quote": "Tomoe wipes his hands on Mikage's kimono top, after a human had touch him. ... When [[Otohiko]] visits Mikage, he was gloomy, thinking he may have scolded Tomoe a bit too much. ... the will-o-wisps tell him Mikage wanted Tomoe to pour some sake for him, which was the job of only a familiar.",
+       "shows": "The episode's first-half beats, matched one by one to the ch 79.5 omake's summary.",
+       "lineage": "kamisamahajimemashita.fandom (en), episode page; its Manga Chapter(s) field reads TBA"
+      },
+      {
+       "url": "https://kamisamahajimemashita.fandom.com/es/wiki/Kohirui_Maki",
+       "quote": "|Manga           =[[Capítulo 050]] (Vol. 9) ... |Anime           =[[Episodio 10]] (Temp. 1) ... fueron arrastradas a una cita de grupo a ciegas (''goukon'') por su amiga Kei, quien hace poco había sufrido una ruptura amorosa ... En esa fiesta habían cuatro chicos ... Kohirui Maki, los otros tres jóvenes ([[Yamada]], [[Satou]] y [[Tanaka]]) ... Maki pone manos a la obra y comienza a cortejar a la chica, pero Tomoe lo detiene",
+       "shows": "The group date with Kohiruimaki, Yamada, Sato and Tanaka is ch 50's story, and it is the one ep 10 tells.",
+       "lineage": "kamisamahajimemashita.fandom (es), character page"
+      }
+     ]
+    }
+   ],
+   "could_not_reach": [
+    {
+     "before": "https://www.b-ch.com/titles/3451/010",
+     "refused": "https://www.tv-tokyo.co.jp/robots.txt",
+     "would_show": "TV Tokyo's official ep-10 synopsis (both halves): its robots file names anthropic-ai with Disallow: /, so the site was not read."
+    },
+    {
+     "before": "https://kamisamahajimemashita.fandom.com/wiki/Volume_9",
+     "refused": "https://www.fandompost.com/2012/08/03/kamisama-kiss-vol-09-manga-review/",
+     "would_show": "A review of volume 9 that describes the group date: HTTP 403."
+    }
+   ],
+   "for_sean": null
+  },
+  {
+   "episode": 13,
+   "sentence": "1-30 (vols 1-5) reordered; finale = 26-30",
+   "question": "Does ep 13 adapt all of chapters 1-30 (the sentence's span, 'reordered') or only the finale 26-30, given eps 1-12 each adapt their own part of 1-30?",
+   "answer": "settled",
+   "finding": "Ep 13 adapts only ch 30, the festival day, not chs 1-30: the licensor's synopsis and the episode summaries show an anime-original miasma and tsuchigumo plot, then the festival where the guests arrive and Nanami dances, which is ch 30's story. Chs 26-29 (the festival's planning, the lessons, Otohiko's test) are ep 12's, and chs 1-25 belong to eps 1-11. The stored '1-30 (vols 1-5) reordered' is a whole-season summary that was filed as this episode's sentence.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.b-ch.com/titles/3451/013",
+     "quote": "ミカゲ社に蔓延る瘴気を払うことができず、土地神としての自信をなくした奈々生は、ミカゲ社を出ていってしまう。巴衛と瑞希が街中を必死に捜すも見つからない。そのころ奈々生はもう一度、瘴気を払うことを決心しミカゲ社へ。しかし、どんどん瘴気が濃くなっており、木々は枯れ、まるで廃神社のようになってしまったミカゲ社。奈々生は土地を清めるため、巴衛から教わった神楽の舞を踊る。",
+     "shows": "The licensor's synopsis: ep 13 is the miasma plot and the kagura dance; nothing of chs 1-29.",
+     "lineage": "Bandai Channel (licensor storefront)"
+    },
+    {
+     "url": "https://www.b-ch.com/titles/3451/012",
+     "quote": "今日も参拝者ゼロのミカゲ社。実は近くの住人から「お化け神社」「廃神社」と呼ばれ、敬遠されていた。そのことを知った奈々生は、なんとか人に来てもらおうと、ミカゲ社で祭を企画する。",
+     "shows": "The festival's planning (ch 26's story) is ep 12's, not ep 13's.",
+     "lineage": "Bandai Channel (licensor storefront)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Kamisama_Kiss_episodes",
+     "quote": "A [[tsuchigumo]], which Mikage had sealed and stored long ago in the shed, breaks out of the box. Nanami saves Onikiri and Kotetsu from the tsuchigumo, and she manages to defeat it with the kagura dance, with some help from Tomoe and Mizuki. On the day of the festival, some familiar faces show up, much to Nanami's surprise, and she later performs the kagura dance in front of everyone there.",
+     "shows": "Ep 13's plot: the tsuchigumo fight, then the festival day where guests show up and Nanami dances.",
+     "lineage": "English Wikipedia episode list"
+    },
+    {
+     "url": "https://kamisamahajimemashita.fandom.com/wiki/I_Became_a_God",
+     "quote": "Then the next day they have their festival and she does her Kagura dance in front of everyone.",
+     "shows": "The festival dance is the episode's closing stretch; its Manga Chapter(s) field reads TBA.",
+     "lineage": "kamisamahajimemashita.fandom (en), episode page"
+    },
+    {
+     "url": "https://kamisamahajimemashita.fandom.com/wiki/Chapter_030",
+     "quote": "It took place during the festival of Mikage Shrine. ... arrived with her servants wearing human clothes ... then arrived loudly ... Nanami started dancing as countless blue butterflies flew around the audience.",
+     "shows": "Ch 30 is the festival day: the guests arrive and Nanami dances. It is the only chapter whose events ep 13 tells.",
+     "lineage": "kamisamahajimemashita.fandom (en), chapter page"
+    },
+    {
+     "url": "https://kamisamahajimemashita.fandom.com/wiki/Chapter_029",
+     "quote": "Nanami had called the two for their help to prepare for the festival.",
+     "shows": "Chs 26-29 (read 26 to 29) are the planning, the dance lessons, Otohiko's test and the preparations: the material of ep 12, not of ep 13.",
+     "lineage": "kamisamahajimemashita.fandom (en), chapter pages"
+    }
+   ],
+   "sentence_after": "30 (the festival day: the guests arrive and Nanami performs the kagura dance)",
+   "reading": {
+    "episode": 13,
+    "sentence": "30 (the festival day: the guests arrive and Nanami performs the kagura dance)",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 30,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "the festival day: the guests arrive and Nanami performs the kagura dance",
+      "read_from": "30 (the festival day: the guests arrive and Nanami performs the kagura dance)"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "The parenthesis only says what happens: whole. Nanami's recollection of first meeting Tomoe (en-WP) is a flashback to ep 1's material, not a row. START moves 1 -> 30 (repair); END 30 stands."
+   },
+   "repairs": [
+    {
+     "episode": 13,
+     "field": "start_chapter",
+     "old": "1",
+     "new": "30",
+     "why": "Ep 13's only chapter is 30; chs 1-29 are adapted by eps 1-12 (ep 12 holds 26-29), and the '1-30' span was a whole-season summary.",
+     "sources": [
+      {
+       "url": "https://www.b-ch.com/titles/3451/013",
+       "quote": "ミカゲ社に蔓延る瘴気を払うことができず、土地神としての自信をなくした奈々生は、ミカゲ社を出ていってしまう。巴衛と瑞希が街中を必死に捜すも見つからない。そのころ奈々生はもう一度、瘴気を払うことを決心しミカゲ社へ。しかし、どんどん瘴気が濃くなっており、木々は枯れ、まるで廃神社のようになってしまったミカゲ社。奈々生は土地を清めるため、巴衛から教わった神楽の舞を踊る。",
+       "shows": "The licensor's synopsis: ep 13 is the miasma plot and the kagura dance; nothing of chs 1-29.",
+       "lineage": "Bandai Channel (licensor storefront)"
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/List_of_Kamisama_Kiss_episodes",
+       "quote": "A [[tsuchigumo]], which Mikage had sealed and stored long ago in the shed, breaks out of the box. Nanami saves Onikiri and Kotetsu from the tsuchigumo, and she manages to defeat it with the kagura dance, with some help from Tomoe and Mizuki. On the day of the festival, some familiar faces show up, much to Nanami's surprise, and she later performs the kagura dance in front of everyone there.",
+       "shows": "Ep 13's plot: the tsuchigumo fight, then the festival day where guests show up and Nanami dances.",
+       "lineage": "English Wikipedia episode list"
+      },
+      {
+       "url": "https://kamisamahajimemashita.fandom.com/wiki/Chapter_030",
+       "quote": "It took place during the festival of Mikage Shrine. ... arrived with her servants wearing human clothes ... then arrived loudly ... Nanami started dancing as countless blue butterflies flew around the audience.",
+       "shows": "Ch 30 is the festival day: the guests arrive and Nanami dances. It is the only chapter whose events ep 13 tells.",
+       "lineage": "kamisamahajimemashita.fandom (en), chapter page"
+      }
+     ]
+    }
+   ],
+   "could_not_reach": [],
+   "for_sean": null
+  }
+ ],
+ "flags_for_sean": [
+  "kamisama-kiss ep 10: stored mixed; both halves adapt the source (the volume-13 omake and ch 50, restaged), with only an anime-added opening scene, so canon may be the right type (T28 faithfulness clause)",
+  "kamisama-kiss ep 10: the stored rearranged note says 'The flashback half still grafts ~96-101 past-arc material'; that line is wrong (chs 96-101 were printed after the episode) and should be reworded with the omake",
+  "kamisama-kiss ch 25 (the summer festival) is then adapted by no TV episode: eps 8-13 hold 21-24, 50, 37-38, 26-29 and 30"
+ ]
+}

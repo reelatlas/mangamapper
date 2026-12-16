@@ -1,0 +1,397 @@
+{
+ "series_id": "golden-kamuy",
+ "summary": "Both asks settled at medium. Ep 12 adapts 55 and 60-62 plus two scenes (the Barato close from ch 59, Tsurumi's graveyard ambush from ch 70); its Barato opening is ch 55's, and no page read puts a ch 56 beat in it. Ep 24 is 135-139 with 135 and 136 split with ep 23 and 139 a part: its closing arrival at Karafuto opens ep 25.",
+ "lists": [
+  {
+   "episode": 12,
+   "sentence": "55-62 rearranged (56-59 → OVA 1; 63-69 → OVA 3)",
+   "question": "What does ep 12 adapt of 55-62 given \"56-59 -> OVA 1; 63-69 -> OVA 3\" in the sentence but a graft note saying \"(+partial 56)\" and \"bulk offloaded to the OVAs\": are 56-59 all out of this episode, is 56 a partial here, and are 55, 60, 61, 62 whole?",
+   "answer": "settled",
+   "finding": "Ep 12 adapts ch 55 and the derby run 60-62 (whole on the fan wiki's field alone), the closing scene of ch 59 (Ogata hands Hijikata the skin) and, after the credits, ch 70's graveyard ambush. The Barato beginning OVA 1's note says ep 12 showed (Hijikata's arrival, the barbershop, Ogata) is ch 55's last beat by the wiki's ch 55 summary and the barber's debut there; the licensor's 「争いに介入」 clause sums up the feud without a scene. No page I read places a ch 56 beat (the Hidoro hiring, the police chief threatened) in ep 12, both are in OVA 1's plot, so the stored \"+partial 56\" is not supported by these pages, though a ch 56 sliver cannot be excluded without the episode or the pages.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://goldenkamuy.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Episode_12&format=json&formatversion=2",
+     "quote": "*[[Chapter 62]]",
+     "shows": "the episode page's Adapted Chapters section lists Chapter 55, 60, 61 and 62 and no other chapter",
+     "lineage": "goldenkamuy.fandom alone: this wiki's editors are the only lineage for the chapter it names and for any whole or page figure. Read by me through the MediaWiki API with a plain client name (HTTP 200, 2026-12-16; bytes kept in my scratch folder); the verifier's fetch was refused, so it could not re-read it."
+    },
+    {
+     "url": "https://goldenkamuy.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Episode_12&format=json&formatversion=2",
+     "quote": "Hijikata and Nagakura walk into a building to acquire a tattooed skin, but instead they meet Ogata who has already found it. Ogata offers his service as a bodyguard to Hijikata and hands him the tattooed skin.",
+     "shows": "the Barato close is in ep 12",
+     "lineage": "goldenkamuy.fandom alone: this wiki's editors are the only lineage for the chapter it names and for any whole or page figure. Read by me through the MediaWiki API with a plain client name (HTTP 200, 2026-12-16; bytes kept in my scratch folder); the verifier's fetch was refused, so it could not re-read it."
+    },
+    {
+     "url": "https://goldenkamuy.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Episode_12&format=json&formatversion=2",
+     "quote": "Tsurumi puts on the glove that looks like it's made out of human skin and smiles excitedly, planning to visit the escapee soon.",
+     "shows": "ep 12 ends on Tsurumi's graveyard ambush",
+     "lineage": "goldenkamuy.fandom alone: this wiki's editors are the only lineage for the chapter it names and for any whole or page figure. Read by me through the MediaWiki API with a plain client name (HTTP 200, 2026-12-16; bytes kept in my scratch folder); the verifier's fetch was refused, so it could not re-read it."
+    },
+    {
+     "url": "https://goldenkamuy.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=OVA_1&format=json&formatversion=2",
+     "quote": "The beginning and ending of The Barato Bodyguards were shown in [[Episode 12]]; those events are transcribed from the corresponding episode page.",
+     "shows": "only the Barato opening and ending are in ep 12; the middle (56-58) is OVA 1's, whose field lists Chapter 55-59",
+     "lineage": "goldenkamuy.fandom alone: this wiki's editors are the only lineage for the chapter it names and for any whole or page figure. Read by me through the MediaWiki API with a plain client name (HTTP 200, 2026-12-16; bytes kept in my scratch folder); the verifier's fetch was refused, so it could not re-read it."
+    },
+    {
+     "url": "https://goldenkamuy.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Chapter_59&format=json&formatversion=2",
+     "quote": "Ogata hands over the skin to Hijikata and Nagakura and asks them if they would like to hire him as their bodyguard.",
+     "shows": "the handover scene is ch 59's",
+     "lineage": "goldenkamuy.fandom alone: this wiki's editors are the only lineage for the chapter it names and for any whole or page figure. Read by me through the MediaWiki API with a plain client name (HTTP 200, 2026-12-16; bytes kept in my scratch folder); the verifier's fetch was refused, so it could not re-read it."
+    },
+    {
+     "url": "https://goldenkamuy.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Chapter_70&format=json&formatversion=2",
+     "quote": "Nikaidou accidently steps on a branch which alerts the man of their presence and he attempts to flee, dropping a glove.",
+     "shows": "the graveyard ambush is ch 70's closing scene",
+     "lineage": "goldenkamuy.fandom alone: this wiki's editors are the only lineage for the chapter it names and for any whole or page figure. Read by me through the MediaWiki API with a plain client name (HTTP 200, 2026-12-16; bytes kept in my scratch folder); the verifier's fetch was refused, so it could not re-read it."
+    },
+    {
+     "url": "https://goldenkamuy.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Chapter_55&format=json&formatversion=2",
+     "quote": "Shiraishi meets Ushiyama and Ienaga who have also survived the hotel explosion.",
+     "shows": "ch 55's opening, which ep 12 carries",
+     "lineage": "goldenkamuy.fandom alone: this wiki's editors are the only lineage for the chapter it names and for any whole or page figure. Read by me through the MediaWiki API with a plain client name (HTTP 200, 2026-12-16; bytes kept in my scratch folder); the verifier's fetch was refused, so it could not re-read it."
+    },
+    {
+     "url": "https://kamuy-anime.com/story/12.html",
+     "quote": "八百長レースの騎手を依頼されたキロランケは、馬主の指示を無視して見事な手綱さばきでレースに勝利する",
+     "shows": "events and their order in the episode only (no chapter named): the derby (60-62) is this episode's story",
+     "lineage": "Golden Kamuy anime official site (kamuy-anime.com), the licensor's synopsis"
+    },
+    {
+     "url": "https://kamuy-anime.com/story/12.html",
+     "quote": "先にこれを入手した尾形から刺青を差し出す代わりに自分を仲間に加えることを持ちかけられる",
+     "shows": "events and their order in the episode only (no chapter named): the Barato content of ep 12 is Ogata's handover (ch 59's close)",
+     "lineage": "Golden Kamuy anime official site (kamuy-anime.com), the licensor's synopsis"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Golden_Kamuy_season_1&prop=wikitext&format=json&formatversion=2",
+     "quote": "In Barato, Ogata meets with Hijikata and joins his group.",
+     "shows": "events and their order in the episode only (no chapter named): the Barato share of ep 12 is the close, Ogata joining",
+     "lineage": "en.wikipedia, Golden Kamuy season pages (its own editors' short summaries)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Golden_Kamuy_season_1&prop=wikitext&format=json&formatversion=2",
+     "quote": "Shiraishi meets Ushiyama and Ienaga, who survived the explosion",
+     "shows": "events and their order in the episode only (no chapter named): ch 55's opening is in ep 12",
+     "lineage": "en.wikipedia, Golden Kamuy season pages (its own editors' short summaries)"
+    },
+    {
+     "url": "https://www.animenewsnetwork.com/review/golden-kamuy/episode-12/.133416",
+     "quote": "Tsurumi is already in Yuubari, and he's hot on the trail of a suspicious character who wears fingerprinted gloves.",
+     "shows": "events in the episode only (no chapter named): the post-credits scene is the graveyard glove scene (ch 70's close)",
+     "lineage": "Anime News Network episode review (independent of the wiki)"
+    },
+    {
+     "url": "https://www.animenewsnetwork.com/review/golden-kamuy/episode-12/.133416",
+     "quote": "he gains Private Ogata as a bodyguard!",
+     "shows": "events in the episode only (no chapter named): the Barato close (ch 59) is in ep 12",
+     "lineage": "Anime News Network episode review (independent of the wiki)"
+    },
+    {
+     "url": "https://goldenkamuy.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Chapter_55&format=json&formatversion=2",
+     "quote": "Meanwhile In the city of Barato, Hijikata and Nagakura delve into the world of gangster, while Ogata also makes his appearance in the city.",
+     "shows": "the Barato opening (Hijikata's arrival, Ogata's appearance) is ch 55's last beat",
+     "lineage": "goldenkamuy.fandom alone: this wiki's editors are the only lineage for the chapter it names and for any whole or page figure. Read by me through the MediaWiki API with a plain client name (HTTP 200, 2026-12-16; bytes kept in my scratch folder); the verifier's fetch was refused, so it could not re-read it."
+    },
+    {
+     "url": "https://goldenkamuy.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Chapter_55&format=json&formatversion=2",
+     "quote": "*[[Yamamoto]] {{d}}",
+     "shows": "the barber Yamamoto, whose shop is the setting of ep 12's Barato opening, debuts in ch 55",
+     "lineage": "goldenkamuy.fandom alone: this wiki's editors are the only lineage for the chapter it names and for any whole or page figure. Read by me through the MediaWiki API with a plain client name (HTTP 200, 2026-12-16; bytes kept in my scratch folder); the verifier's fetch was refused, so it could not re-read it."
+    },
+    {
+     "url": "https://goldenkamuy.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Chapter_56&format=json&formatversion=2",
+     "quote": "Hijikata and Nagakura sides with Hidoro and get information about  in the the tattooed convicts in the city. On the other hand Ogata joins Kusuda Umakichi and threatens the police chief to join his cause.",
+     "shows": "ch 56's beats: neither is in ep 12's plot on the same wiki; both are in OVA 1's",
+     "lineage": "goldenkamuy.fandom alone: this wiki's editors are the only lineage for the chapter it names and for any whole or page figure. Read by me through the MediaWiki API with a plain client name (HTTP 200, 2026-12-16; bytes kept in my scratch folder); the verifier's fetch was refused, so it could not re-read it."
+    },
+    {
+     "url": "https://goldenkamuy.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=OVA_1&format=json&formatversion=2",
+     "quote": "Ogata smiles and nods, then stabs the police chief with a pair of scissors in his chin.",
+     "shows": "ch 56's police-chief beat is OVA 1's",
+     "lineage": "goldenkamuy.fandom alone: this wiki's editors are the only lineage for the chapter it names and for any whole or page figure. Read by me through the MediaWiki API with a plain client name (HTTP 200, 2026-12-16; bytes kept in my scratch folder); the verifier's fetch was refused, so it could not re-read it."
+    },
+    {
+     "url": "https://kamuy-anime.com/story/12.html",
+     "quote": "茨戸の町に姿を現した土方は、町を二分する日泥一味と馬吉一味の争いに介入",
+     "shows": "events only: the synopsis sums up Hijikata's part in the Barato feud in one clause; it names no scene that could be placed in ch 56 rather than in ep 12's arrival fight (ch 55) and close (ch 59)",
+     "lineage": "Golden Kamuy anime official site (kamuy-anime.com), the licensor's synopsis"
+    }
+   ],
+   "sentence_after": "55, 60-62, 59 (scene: Ogata hands Hijikata the Barato skin), 70 (scene: Tsurumi's graveyard ambush)",
+   "reading": {
+    "episode": 12,
+    "sentence": "55, 60-62, 59 (scene: Ogata hands Hijikata the Barato skin), 70 (scene: Tsurumi's graveyard ambush)",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 55,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "55"
+     },
+     {
+      "chapter": 60,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "60-62"
+     },
+     {
+      "chapter": 61,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "60-62"
+     },
+     {
+      "chapter": 62,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "60-62"
+     },
+     {
+      "chapter": 59,
+      "extent": "moved_scene",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "scene: Ogata hands Hijikata the Barato skin",
+      "read_from": "59 (scene: Ogata hands Hijikata the Barato skin)"
+     },
+     {
+      "chapter": 70,
+      "extent": "moved_scene",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "scene: Tsurumi's graveyard ambush",
+      "read_from": "70 (scene: Tsurumi's graveyard ambush)"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "Kept after the verifier's item 5. The Barato beginning shown in ep 12 is ch 55's closing beat (wiki ch 55: \"Ogata also makes his appearance in the city\"; Yamamoto debuts in ch 55), so it is inside the 55 row, not a missing 56 row. 55 stays whole: every beat of the wiki's ch 55 summary (the hotel aftermath, Ienaga's lead relayed by Shiraishi, altered in the anime, and the Barato arrival) is in ep 12's plot; OVA 1 lists 55 because its own note says it re-shows ep 12's Barato opening (\"those events are transcribed from the corresponding episode page\"). Whole rests on the wiki alone, hence medium. Running order: 55, the derby 60-62, the Barato close from ch 59, ch 70's graveyard scene after the credits. 56-58 are OVA 1's, 63-69 OVA 3's (63 from p.15). START 55 and END 62 stand: both pieces are scenes."
+   },
+   "repairs": [],
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "episode": 24,
+   "sentence": "~135-139 (through 138 'Loss' + 139 as cliffhanger)",
+   "question": "What is the exact span of ep 24: is it 135-139 or ~135-139, is 138 the last chapter adapted whole, and is 139 adapted whole or only a cliffhanger piece?",
+   "answer": "settled",
+   "finding": "The span is 135-139, and ch 139 is not whole here: ep 24 carries its cellar, port, hospital and voyage scenes but ends at sea, while ch 139's closing arrival at Karafuto opens ep 25 (Tsukishima tells Sugimoto the ship has reached Odomari). 137 and 138 are whole on the fan wiki's field alone; 135 and 136 are split with ep 23, which ends on the Nikaidou fight (the wiki: 135 p.1-7) and on Sugimoto's first sight of Noppera-bou (ch 136). The licensor and en-WP show the order of events at both seams, not chapter sizes, so the whole and page values are medium.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://goldenkamuy.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Episode_24&format=json&formatversion=2",
+     "quote": "*[[Chapter 139]] ",
+     "shows": "the episode page's Adapted Chapters section lists Chapter 135 to 139",
+     "lineage": "goldenkamuy.fandom alone: this wiki's editors are the only lineage for the chapter it names and for any whole or page figure. Read by me through the MediaWiki API with a plain client name (HTTP 200, 2026-12-16; bytes kept in my scratch folder); the verifier's fetch was refused, so it could not re-read it."
+    },
+    {
+     "url": "https://goldenkamuy.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Episode_24&format=json&formatversion=2",
+     "quote": "Sugimoto is seen standing on the deck of the Ikazuchi-class destroyer.",
+     "shows": "ep 24 reaches ch 139's voyage",
+     "lineage": "goldenkamuy.fandom alone: this wiki's editors are the only lineage for the chapter it names and for any whole or page figure. Read by me through the MediaWiki API with a plain client name (HTTP 200, 2026-12-16; bytes kept in my scratch folder); the verifier's fetch was refused, so it could not re-read it."
+    },
+    {
+     "url": "https://goldenkamuy.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Episode_23&format=json&formatversion=2",
+     "quote": "*[[Chapter 135]] (p. 1-7)",
+     "shows": "ep 23 holds the first part of ch 135",
+     "lineage": "goldenkamuy.fandom alone: this wiki's editors are the only lineage for the chapter it names and for any whole or page figure. Read by me through the MediaWiki API with a plain client name (HTTP 200, 2026-12-16; bytes kept in my scratch folder); the verifier's fetch was refused, so it could not re-read it."
+    },
+    {
+     "url": "https://goldenkamuy.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Episode_23&format=json&formatversion=2",
+     "quote": "Sugimoto recognizes the same blue eyes that Asirpa has and realizes that the real Noppera-Bou is standing before him.",
+     "shows": "ep 23 ends inside ch 136",
+     "lineage": "goldenkamuy.fandom alone: this wiki's editors are the only lineage for the chapter it names and for any whole or page figure. Read by me through the MediaWiki API with a plain client name (HTTP 200, 2026-12-16; bytes kept in my scratch folder); the verifier's fetch was refused, so it could not re-read it."
+    },
+    {
+     "url": "https://goldenkamuy.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Chapter_136&format=json&formatversion=2",
+     "quote": "Sugimoto crawls out from beneath the building and meets Nopperabou.",
+     "shows": "that meeting is ch 136's",
+     "lineage": "goldenkamuy.fandom alone: this wiki's editors are the only lineage for the chapter it names and for any whole or page figure. Read by me through the MediaWiki API with a plain client name (HTTP 200, 2026-12-16; bytes kept in my scratch folder); the verifier's fetch was refused, so it could not re-read it."
+    },
+    {
+     "url": "https://goldenkamuy.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Chapter_135&format=json&formatversion=2",
+     "quote": "While Inudou is blinded, Hijikata cuts him down.",
+     "shows": "the duel is ch 135's second part",
+     "lineage": "goldenkamuy.fandom alone: this wiki's editors are the only lineage for the chapter it names and for any whole or page figure. Read by me through the MediaWiki API with a plain client name (HTTP 200, 2026-12-16; bytes kept in my scratch folder); the verifier's fetch was refused, so it could not re-read it."
+    },
+    {
+     "url": "https://goldenkamuy.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Chapter_139&format=json&formatversion=2",
+     "quote": "Because he must continue overseeing the matter of Abashiri Prison, Tsurumi sends [[Tsukishima]] and [[Otonoshin Koito|Koito]] in his stead.",
+     "shows": "ch 139's main beat, which ep 24 carries",
+     "lineage": "goldenkamuy.fandom alone: this wiki's editors are the only lineage for the chapter it names and for any whole or page figure. Read by me through the MediaWiki API with a plain client name (HTTP 200, 2026-12-16; bytes kept in my scratch folder); the verifier's fetch was refused, so it could not re-read it."
+    },
+    {
+     "url": "https://goldenkamuy.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Chapter_139&format=json&formatversion=2",
+     "quote": "The chapter ends with the ship arriving at Karafuto.",
+     "shows": "ch 139 ends on the voyage, where ep 24 ends",
+     "lineage": "goldenkamuy.fandom alone: this wiki's editors are the only lineage for the chapter it names and for any whole or page figure. Read by me through the MediaWiki API with a plain client name (HTTP 200, 2026-12-16; bytes kept in my scratch folder); the verifier's fetch was refused, so it could not re-read it."
+    },
+    {
+     "url": "https://goldenkamuy.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Chapter_140&format=json&formatversion=2",
+     "quote": "arrive at Oodomari, where it is likely [[Kiroranke]] and his group have disembarked.",
+     "shows": "ch 140 opens on the arrival, which is ep 25's opening",
+     "lineage": "goldenkamuy.fandom alone: this wiki's editors are the only lineage for the chapter it names and for any whole or page figure. Read by me through the MediaWiki API with a plain client name (HTTP 200, 2026-12-16; bytes kept in my scratch folder); the verifier's fetch was refused, so it could not re-read it."
+    },
+    {
+     "url": "https://kamuy-anime.com/story/24.html",
+     "quote": "土方が犬童典獄との決闘を制し",
+     "shows": "events and their order in the episode only (no chapter named): the duel's outcome (ch 135-136) is ep 24's",
+     "lineage": "Golden Kamuy anime official site (kamuy-anime.com), the licensor's synopsis"
+    },
+    {
+     "url": "https://kamuy-anime.com/story/24.html",
+     "quote": "月島軍曹と鯉登少尉を加えた先遣隊として樺太に向かう洋上で",
+     "shows": "events and their order in the episode only (no chapter named): ep 24 ends on the voyage to Karafuto (ch 139)",
+     "lineage": "Golden Kamuy anime official site (kamuy-anime.com), the licensor's synopsis"
+    },
+    {
+     "url": "https://kamuy-anime.com/story/23.html",
+     "quote": "二階堂の急襲を深手を負いながらも退けた杉元の前に、ついに本物ののっぺら坊が姿を現す",
+     "shows": "events and their order in the episode only (no chapter named): ep 23 ends after the Nikaidou fight, on Noppera-bou's appearance",
+     "lineage": "Golden Kamuy anime official site (kamuy-anime.com), the licensor's synopsis"
+    },
+    {
+     "url": "https://kamuy-anime.com/story/25.html",
+     "quote": "樺太にたどり着いた杉元ら先遣隊一行。荷物に隠れていたチカパシとアイヌ犬のリュウが一行に加わる",
+     "shows": "events and their order in the episode only (no chapter named): ep 25 opens on ch 140's arrival and stowaways",
+     "lineage": "Golden Kamuy anime official site (kamuy-anime.com), the licensor's synopsis"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Golden_Kamuy_season_2&prop=wikitext&format=json&formatversion=2",
+     "quote": "As Sugimoto drags himself away, he encounters a crippled man with blue eyes.",
+     "shows": "events and their order in the episode only (no chapter named): ep 23 ends on the first sight of Noppera-bou",
+     "lineage": "en.wikipedia, Golden Kamuy season pages (its own editors' short summaries)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Golden_Kamuy_season_2&prop=wikitext&format=json&formatversion=2",
+     "quote": "Tsurumi sends Tsukishima and Koito with Sugimoto and Tanigaki to intercept them.",
+     "shows": "events and their order in the episode only (no chapter named): ep 24 carries ch 139's decision",
+     "lineage": "en.wikipedia, Golden Kamuy season pages (its own editors' short summaries)"
+    },
+    {
+     "url": "https://goldenkamuy.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Episode_25&format=json&formatversion=2",
+     "quote": "[[Hajime Tsukishima]] notifies him that their ship has reached its destination — [[Odomari]].",
+     "shows": "ep 25 opens on the ship's arrival, the beat ch 139 closes on",
+     "lineage": "goldenkamuy.fandom alone: this wiki's editors are the only lineage for the chapter it names and for any whole or page figure. Read by me through the MediaWiki API with a plain client name (HTTP 200, 2026-12-16; bytes kept in my scratch folder); the verifier's fetch was refused, so it could not re-read it."
+    }
+   ],
+   "sentence_after": "135 (second part: the Hijikata–Inudou duel), 136 (rest), 137-138, 139 (up to the voyage, before the arrival at Karafuto)",
+   "reading": {
+    "episode": 24,
+    "sentence": "135 (second part: the Hijikata–Inudou duel), 136 (rest), 137-138, 139 (up to the voyage, before the arrival at Karafuto)",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 135,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "second part: the Hijikata–Inudou duel",
+      "read_from": "135 (second part: the Hijikata–Inudou duel)"
+     },
+     {
+      "chapter": 136,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "rest",
+      "read_from": "136 (rest)"
+     },
+     {
+      "chapter": 137,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "137-138"
+     },
+     {
+      "chapter": 138,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "137-138"
+     },
+     {
+      "chapter": 139,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "up to the voyage, before the arrival at Karafuto",
+      "read_from": "139 (up to the voyage, before the arrival at Karafuto)"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "Changed after the verifier's item 6: ch 139 ends on the ship arriving at Karafuto (wiki ch 139), ep 24 ends at sea (licensor: 「樺太に向かう洋上で」; the wiki's ep 24 plot has Sugimoto on deck, no arrival) and ep 25 opens on the arrival (wiki ep 25; licensor 25: 「樺太にたどり着いた」), so 139 is a part here. The wiki's ep 23 field gives 135 p.1-7 to ep 23; that figure is the wiki's alone, so the sentence words it as a part. START 135 and END 139 stand."
+   },
+   "repairs": [],
+   "could_not_reach": [],
+   "for_sean": null
+  }
+ ],
+ "flags_for_sean": [
+  "ep 12's stored graft note reads \"55-62 (+partial 56)\": no source puts a page of ch 56 in ep 12 (the wiki's OVA 1 note says only the Barato opening and ending were shown there); the note's chapters want rewording to the new sentence.",
+  "ep 23 (stored sentence not in this context) should end \"..., 135 (p.1-7), 136 (opening: the main gate, Sugimoto meets Noppera-bou)\" per the wiki's field, the licensor's synopsis and en-WP; check it against what is stored.",
+  "ep 13's bare \"70\" is not all of ch 70: its closing graveyard scene aired in ep 12, and its Eddie Dun book scene is not in ep 13 (ep 12's ending retells the Yubari lead through Ienaga instead); ep 13 still carries the chapter's middle (Hijikata's group on Noppera-bou).",
+  "ch 63 p.1-14: OVA 3's field starts at p.15 and ep 12's field omits 63; the wiki's ep 12 trivia says Ienaga's story in the anime differs from the manga's (ch 63). Where those pages went is not settled.",
+  "ep 25's stored \"140-143\" does not name ch 139's closing arrival at Karafuto, which opens ep 25 (a scrap at its head: no repair proposed, since its size is not shown)."
+ ]
+}

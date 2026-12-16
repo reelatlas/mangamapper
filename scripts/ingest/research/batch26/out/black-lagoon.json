@@ -1,0 +1,209 @@
+{
+ "series_id": "black-lagoon",
+ "summary": "Both asks settled at medium: 'parts 2-3' are Rasta Blasta Parts 2-3 (ch 3-4). Ep 9 adapts ch 3 up to Roberta's knife in the trunk plus one pulled-forward ch 4 scene (Balalaika mobilizing); ep 10 adapts the rest of ch 3 (Dutch's shots, the roof, the dead end) and the rest of ch 4 from the crash on. One chapter-content lineage exists (lagooncompany.fandom); the match was made against en-WP's and the licensor's episode synopses, so ep 9's END 4 is proposed back to 3.",
+ "lists": [
+  {
+   "episode": 9,
+   "sentence": "3-4 (parts 2-3 split)",
+   "question": "In '3-4 (parts 2-3 split)', what do 'parts 2-3 split' mean: are chapters 3 and 4 each partly shown here with the rest in ep 10 (which writes '3-4' bare), or is something else split, and how much of 3 and 4 does each episode show?",
+   "answer": "settled",
+   "finding": "'Parts 2-3' are the arc's chapter titles: ch 3 = Rasta Blasta Part 2, ch 4 = Part 3. Ep 9 adapts ch 3 from the Yellow Flag shootout up to Roberta's knife in the car's trunk (its last beats, Dutch's shots, the roof and the dead end, open ep 10), and from ch 4 only Balalaika's mobilization scene, placed before the chase ends: the wiki's ep 9 page lists Part 3 in its 'manga chapters' field (its Part 3 chapter page lists only ep 10), and its plot, en-WP and the licensor all put that scene in ep 9. Chapter content rests on one wiki's chapter pages, matched by me against en-WP's and the official site's episode synopses (medium).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://lagooncompany.fandom.com/api.php?action=parse&page=Rasta_Blasta_Part_2&prop=wikitext&format=json&formatversion=2&redirects=1",
+     "quote": "Stepping out of the debris, Roberta pulls out a trench knife and runs toward the [[Benny's car|car]], plunging her knife into the trunk. Dutch shoots several shots at her, which she evades as she flips onto the car's roof, pulling out two pistols and firing them below. Speeding into the [[Roanapur]] port, Benny yells that the area ahead is a dead end.",
+     "shows": "Chapter 3 (Rasta Blasta Part 2) runs from the Yellow Flag shootout to Roberta knifing the trunk, then Dutch's shots, her flip onto the roof and the dead end: it closes before the crash",
+     "lineage": "lagooncompany.fandom.com (Black Lagoon Wiki), chapter page"
+    },
+    {
+     "url": "https://lagooncompany.fandom.com/api.php?action=parse&page=Rasta_Blasta_Part_3&prop=wikitext&format=json&formatversion=2&redirects=1",
+     "quote": "|anime episodes = [[The Unstoppable Chambermaid]] ... in a panic and crashes into a container, dazing the Lagoon pirates. ... Balalaika remarks that she owes Dutch big time and orders her men to prepare their guns.",
+     "shows": "Chapter 4 (Rasta Blasta Part 3) opens on the crash into the container, then Balalaika learns the Yellow Flag is destroyed and heads out with her men, then the port standoff, Roberta's past and the fistfight; the wiki's chapter page lists ep 10 alone for it, while the same wiki's two episode pages (Maid to Kill, The Unstoppable Chambermaid) both list Part 3 in their 'manga chapters' field ([[Rasta Blasta Part 2]]<br>[[Rasta Blasta Part 3]]); that ep 9 field, read against the scene on ep 9's page, is the evidence for ep 9 touching ch 4",
+     "lineage": "lagooncompany.fandom.com (Black Lagoon Wiki), chapter page"
+    },
+    {
+     "url": "https://lagooncompany.fandom.com/api.php?action=parse&page=Maid_to_Kill&prop=wikitext&format=json&formatversion=2&redirects=1",
+     "quote": "Roberta latches onto Benny's car with her trench knife as soon she leaves the bar in the manga.",
+     "shows": "ep 9 ends on the knife-latch, the point in ch 3 just before Dutch's shots; the episode page also carries Menshov's call to Balalaika about the destroyed Yellow Flag and her leaving with her men, the ch 4 scene, before the chase ends",
+     "lineage": "lagooncompany.fandom.com (Black Lagoon Wiki), episode page (same lineage as its chapter pages)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Black_Lagoon_episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "Having determined Roberta's identity, Balalaika mobilizes soldiers to aid the Lagoon Company.",
+     "shows": "independent episode summary: ep 9 holds Balalaika's mobilization, which the chapter pages put in ch 4; it ends with Roberta latching onto the car with a trench knife",
+     "lineage": "en.wikipedia List of Black Lagoon episodes"
+    },
+    {
+     "url": "https://www.blacklagoon.jp/story1-9.html",
+     "quote": "一方、ロベルタの正体を知ったバラライカは、遊撃隊を出動させる。",
+     "shows": "the licensor's synopsis puts Balalaika sending out the Vysotniki in ep 9",
+     "lineage": "official site blacklagoon.jp (licensor synopsis)"
+    }
+   ],
+   "sentence_after": "3 (up to Roberta's knife in the car's trunk), 4 (Balalaika's mobilization scene, pulled forward)",
+   "reading": {
+    "episode": 9,
+    "sentence": "3 (up to Roberta's knife in the car's trunk), 4 (Balalaika's mobilization scene, pulled forward)",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 3,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "up to Roberta's knife in the car's trunk",
+      "read_from": "3 (up to Roberta's knife in the car's trunk)"
+     },
+     {
+      "chapter": 4,
+      "extent": "moved_scene",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "Balalaika's mobilization scene, pulled forward",
+      "read_from": "4 (Balalaika's mobilization scene, pulled forward)"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "Ch 3's remainder (Dutch's shots, Roberta on the roof, the dead end) is ep 10's. Ch 4 here is one scene pulled forward from it; the rest of ch 4 is ep 10's. The stored END 4 rests on that scene only (repair proposed: 3). The stored rearranged note (2-4 aired after the Nazi and Calm Down arcs) stands."
+   },
+   "repairs": [
+    {
+     "episode": 9,
+     "field": "end_chapter",
+     "old": "4",
+     "new": "3",
+     "why": "The furthest chapter ep 9 adapts in running order is ch 3 (it stops at the knife-latch, before ch 3's last beats); its only ch 4 material is Balalaika's mobilization scene pulled forward, a moved scene that finishes nothing and is not a position (A4, A44).",
+     "sources": [
+      {
+       "url": "https://lagooncompany.fandom.com/api.php?action=parse&page=Rasta_Blasta_Part_3&prop=wikitext&format=json&formatversion=2&redirects=1",
+       "quote": "|anime episodes = [[The Unstoppable Chambermaid]] ... in a panic and crashes into a container, dazing the Lagoon pirates. ... Balalaika remarks that she owes Dutch big time and orders her men to prepare their guns.",
+       "shows": "Chapter 4 (Rasta Blasta Part 3) opens on the crash into the container, then Balalaika learns the Yellow Flag is destroyed and heads out with her men, then the port standoff, Roberta's past and the fistfight; the wiki's chapter page lists ep 10 alone for it, while the same wiki's two episode pages (Maid to Kill, The Unstoppable Chambermaid) both list Part 3 in their 'manga chapters' field ([[Rasta Blasta Part 2]]<br>[[Rasta Blasta Part 3]]); that ep 9 field, read against the scene on ep 9's page, is the evidence for ep 9 touching ch 4",
+       "lineage": "lagooncompany.fandom.com (Black Lagoon Wiki), chapter page"
+      },
+      {
+       "url": "https://lagooncompany.fandom.com/api.php?action=parse&page=Maid_to_Kill&prop=wikitext&format=json&formatversion=2&redirects=1",
+       "quote": "Roberta latches onto Benny's car with her trench knife as soon she leaves the bar in the manga.",
+       "shows": "ep 9 ends on the knife-latch, the point in ch 3 just before Dutch's shots; the episode page also carries Menshov's call to Balalaika about the destroyed Yellow Flag and her leaving with her men, the ch 4 scene, before the chase ends",
+       "lineage": "lagooncompany.fandom.com (Black Lagoon Wiki), episode page (same lineage as its chapter pages)"
+      },
+      {
+       "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Black_Lagoon_episodes&prop=wikitext&format=json&formatversion=2",
+       "quote": "Having determined Roberta's identity, Balalaika mobilizes soldiers to aid the Lagoon Company.",
+       "shows": "independent episode summary: ep 9 holds Balalaika's mobilization, which the chapter pages put in ch 4; it ends with Roberta latching onto the car with a trench knife",
+       "lineage": "en.wikipedia List of Black Lagoon episodes"
+      },
+      {
+       "url": "https://www.blacklagoon.jp/story1-9.html",
+       "quote": "一方、ロベルタの正体を知ったバラライカは、遊撃隊を出動させる。",
+       "shows": "the licensor's synopsis puts Balalaika sending out the Vysotniki in ep 9",
+       "lineage": "official site blacklagoon.jp (licensor synopsis)"
+      }
+     ]
+    }
+   ],
+   "could_not_reach": [
+    {
+     "before": "(first request of the run; the task's context file)",
+     "refused": "https://blacklagoon.fandom.com/robots.txt",
+     "would_show": "the older Black Lagoon fandom wiki's episode and chapter pages (a Cloudflare 'Just a moment' challenge page was served); not tried another way"
+    }
+   ],
+   "for_sean": null
+  },
+  {
+   "episode": 10,
+   "sentence": "3-4",
+   "question": "Ep 9 writes '3-4 (parts 2-3 split)' for the same chapters 3-4 that this episode writes bare: is each of 3 and 4 adapted whole here, or only the share that ep 9 leaves?",
+   "answer": "settled",
+   "finding": "Only the shares ep 9 leaves. Ep 10 opens on ch 3's last beats (Dutch fires at Roberta clinging to the car, she flips onto the roof and shoots down, Benny hits the dead end) and then adapts ch 4 from the crash into the container through the standoff, Roberta's past and the fistfight; ch 4's Balalaika mobilization scene aired in ep 9. Chapter content rests on one wiki's chapter pages, matched by me against en-WP's and the official site's episode synopses (medium).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://lagooncompany.fandom.com/api.php?action=parse&page=Rasta_Blasta_Part_2&prop=wikitext&format=json&formatversion=2&redirects=1",
+     "quote": "Stepping out of the debris, Roberta pulls out a trench knife and runs toward the [[Benny's car|car]], plunging her knife into the trunk. Dutch shoots several shots at her, which she evades as she flips onto the car's roof, pulling out two pistols and firing them below. Speeding into the [[Roanapur]] port, Benny yells that the area ahead is a dead end.",
+     "shows": "Chapter 3 (Rasta Blasta Part 2) runs from the Yellow Flag shootout to Roberta knifing the trunk, then Dutch's shots, her flip onto the roof and the dead end: it closes before the crash",
+     "lineage": "lagooncompany.fandom.com (Black Lagoon Wiki), chapter page"
+    },
+    {
+     "url": "https://lagooncompany.fandom.com/api.php?action=parse&page=Rasta_Blasta_Part_3&prop=wikitext&format=json&formatversion=2&redirects=1",
+     "quote": "|anime episodes = [[The Unstoppable Chambermaid]] ... in a panic and crashes into a container, dazing the Lagoon pirates. ... Balalaika remarks that she owes Dutch big time and orders her men to prepare their guns.",
+     "shows": "Chapter 4 (Rasta Blasta Part 3) opens on the crash into the container, then Balalaika learns the Yellow Flag is destroyed and heads out with her men, then the port standoff, Roberta's past and the fistfight; the wiki's chapter page lists ep 10 alone for it, while the same wiki's two episode pages (Maid to Kill, The Unstoppable Chambermaid) both list Part 3 in their 'manga chapters' field ([[Rasta Blasta Part 2]]<br>[[Rasta Blasta Part 3]]); that ep 9 field, read against the scene on ep 9's page, is the evidence for ep 9 touching ch 4",
+     "lineage": "lagooncompany.fandom.com (Black Lagoon Wiki), chapter page"
+    },
+    {
+     "url": "https://lagooncompany.fandom.com/api.php?action=parse&page=The_Unstoppable_Chambermaid&prop=wikitext&format=json&formatversion=2&redirects=1",
+     "quote": "Dodging his initial shots, Roberta flips herself onto the car roof and shoots downward into the vehicle.",
+     "shows": "ep 10 opens on the last beats of ch 3 (Dutch's shots, the roof, the dead end) before the crash that opens ch 4",
+     "lineage": "lagooncompany.fandom.com (Black Lagoon Wiki), episode page"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Black_Lagoon_episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "Roberta forces Benny to crash the car in the port, but awakens Revy in the process.",
+     "shows": "independent episode summary: ep 10 opens on the chase's end and the port crash (end of ch 3, start of ch 4) and runs through the fistfight (ch 4's close)",
+     "lineage": "en.wikipedia List of Black Lagoon episodes"
+    },
+    {
+     "url": "https://www.blacklagoon.jp/story1-10.html",
+     "quote": "ついにロベルタに捉えられたロックたちの車は、埠頭に積まれたコンテナの山に突っ込んでしまう。",
+     "shows": "the licensor's synopsis puts the crash into the containers at the wharf (the opening of ch 4) in ep 10",
+     "lineage": "official site blacklagoon.jp (licensor synopsis)"
+    }
+   ],
+   "sentence_after": "3 (rest: Dutch fires, Roberta on the roof, the dead end), 4 (the rest, from the crash into the container)",
+   "reading": {
+    "episode": 10,
+    "sentence": "3 (rest: Dutch fires, Roberta on the roof, the dead end), 4 (the rest, from the crash into the container)",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 3,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "rest: Dutch fires, Roberta on the roof, the dead end",
+      "read_from": "3 (rest: Dutch fires, Roberta on the roof, the dead end)"
+     },
+     {
+      "chapter": 4,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "the rest, from the crash into the container",
+      "read_from": "4 (the rest, from the crash into the container)"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "Ch 3's head and body are ep 9's; ch 4's Balalaika mobilization scene was pulled forward into ep 9. The size of ch 3's closing share is not stated anywhere read (no page count), so START 3 stands as stored; END 4 stands. Anime-only additions (the extended port gunfight, Revy's feather flashback, the FARC images, Benny's account of the Vysotniki) are noted on the wiki's episode page and do not change the chapters."
+   },
+   "repairs": [],
+   "could_not_reach": [
+    {
+     "before": "(first request of the run; the task's context file)",
+     "refused": "https://blacklagoon.fandom.com/robots.txt",
+     "would_show": "the older Black Lagoon fandom wiki's episode and chapter pages (a Cloudflare 'Just a moment' challenge page was served); not tried another way"
+    }
+   ],
+   "for_sean": null
+  }
+ ],
+ "flags_for_sean": []
+}

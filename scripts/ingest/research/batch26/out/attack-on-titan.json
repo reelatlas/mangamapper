@@ -1,0 +1,257 @@
+{
+ "series_id": "attack-on-titan",
+ "summary": "Both asks settled. Ep 72's 110 is real: ch 110 is split, and ep 72 opens with its one opening scene (Zeke and Levi at the camp) that ep 71 left out; ep 71's stored '110-111' overstates both chapters (repair proposed). Ep 89's 'vol-34 extended-ending pages' are ch 139's own pages in its volume-34 printing, so ep 89 is 135-139 with 139 complete and no extra row.",
+ "lists": [
+  {
+   "episode": 72,
+   "sentence": "110-112",
+   "question": "Ep 72's sentence names 110-112 but its stored START is 111, and ep 71 ('110-111') already holds 110: is ch 110 adapted again in ep 72, or is the 110 a typo or a leftover? (112 would be partially_adapted either way: ep 73 writes '112 (half)'.)",
+   "answer": "settled",
+   "finding": "Neither a typo nor a re-adaptation: ch 110 is split, and ep 72 opens with the one scene of it ep 71 left out (ch 110's opening, Zeke telling Levi at the forest camp how he turned Ragako into Titans), while ep 71 adapts the rest of 110 and only ch 111 up to the Braus family's arrival at the restaurant. Ep 72 then adapts 111 from the restaurant arrival on, and 112 up to Eren saying he wants to talk plus 112's later scene of Levi hearing of Zackly's death (the chapter's last scene before Zeke's scream); ep 73 takes the rest of 112. The chapter side rests on one lineage (the fandom's chapter summaries); I matched it myself against a second, independently edited episode summary (en-WP), so confidence is medium.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://attackontitan.fandom.com/wiki/Counterfeit",
+     "quote": "At their camp in the Titan Forest, Zeke Yeager tells Levi Ackerman about the method he had used to turn the citizens of Ragako into Titans.",
+     "shows": "The Zeke-Levi Ragako talk is the opening scene of ch 110 (Counterfeit, ch 110, vol 27); the page's 'Anime episode' field lists both Guides (ep 71) and Children of the Forest (ep 72).",
+     "lineage": "attackontitan.fandom.com (Attack on Titan Wiki editors)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Attack_on_Titan_season_4",
+     "quote": "In the forest, Zeke recounts to Levi that four years earlier, on Marley's orders, his spinal fluid was released in a gaseous form on the Ragako villagers on Paradis",
+     "shows": "Ep 72 (Children of the Forest) opens on that scene; the same page's ep 71 (Guides) summary begins 'Armin is with Annie's crystal again' and has no Zeke-Levi scene, ending 'The Braus family, along with Gabi and Falco, arrive at Nicolo's restaurant while Pieck is shown to have infiltrated Paradis.'",
+     "lineage": "en.wikipedia.org (Wikipedia editors; separate editorship from the fandom wiki)"
+    },
+    {
+     "url": "https://attackontitan.fandom.com/wiki/Children_of_the_Forest_(Episode)",
+     "quote": "Zeke Jaeger explains the circumstances of how he used his spinal fluid to transform the villagers of Ragako into Titans four years ago to Levi Ackermann.",
+     "shows": "The episode page's own summary opens on the ch 110 scene; its 'Manga chapters' field lists Counterfeit, Children of the Forest and Ignorance (110, 111, 112). Same lineage as the chapter page.",
+     "lineage": "attackontitan.fandom.com (Attack on Titan Wiki editors)"
+    },
+    {
+     "url": "https://attackontitan.fandom.com/wiki/Guides_(Episode)",
+     "quote": "Meanwhile, the Braus family along with Falco Grice and Gabi Braun arrive at the restaurant where Nicolo works.",
+     "shows": "Ep 71 opens on Hitch finding Armin (mid-ch 110) and ends at the restaurant arrival, a point inside ch 111 (the chapter page: 'Mr. Blouse arrives with his family along with Falco Grice and Gabi Braun'); so ep 71 holds 110 without its opening scene and only the first part of 111.",
+     "lineage": "attackontitan.fandom.com (Attack on Titan Wiki editors)"
+    },
+    {
+     "url": "https://attackontitan.fandom.com/wiki/Ignorance",
+     "quote": "Inside, Eren tells Armin and Mikasa that he wants to talk in a quiet setting",
+     "shows": "Ch 112 runs on past ep 72's last beat (Eren says he wants to talk) into the Ackerman conversation and Zeke's scream, which en-WP's ep 73 summary places in ep 73 ('At their round-table discussion, Eren claims he is acting on his own free will'): 112 is split, its opening share here.",
+     "lineage": "attackontitan.fandom.com (Attack on Titan Wiki editors)"
+    },
+    {
+     "url": "https://attackontitan.fandom.com/wiki/Ignorance",
+     "quote": "In the Titan forest, Levi meets with several members of the Survey Corps up in the trees and learns about both the death of Zackly and of Pixis's plan.",
+     "shows": "Levi hearing of Zackly's death is ch 112's late scene (after Eren's conversation); ep 72 carries it: fandom ep 72 'A soldier then interrupts to provide news of Zachary's death.', en-WP ep 72 'Meanwhile, Levi receives word of Zachary's death'.",
+     "lineage": "attackontitan.fandom.com (Attack on Titan Wiki editors)"
+    }
+   ],
+   "sentence_after": "110 (opening scene, relocated: Zeke and Levi at the forest camp), 111 (from the Braus family's arrival at the restaurant on), 112 (up to Eren saying he wants to talk, plus its later scene of Levi hearing of Zackly's death)",
+   "reading": {
+    "episode": 72,
+    "sentence": "110 (opening scene, relocated: Zeke and Levi at the forest camp), 111 (from the Braus family's arrival at the restaurant on), 112 (up to Eren saying he wants to talk, plus its later scene of Levi hearing of Zackly's death)",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 110,
+      "extent": "moved_scene",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "opening scene, relocated: Zeke and Levi at the forest camp",
+      "read_from": "110 (opening scene, relocated: Zeke and Levi at the forest camp)"
+     },
+     {
+      "chapter": 111,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "from the Braus family's arrival at the restaurant on",
+      "read_from": "111 (from the Braus family's arrival at the restaurant on)"
+     },
+     {
+      "chapter": 112,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "up to Eren saying he wants to talk, plus its later scene of Levi hearing of Zackly's death",
+      "read_from": "112 (up to Eren saying he wants to talk, plus its later scene of Levi hearing of Zackly's death)"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "110: 'relocated' is my word, not a source's: the sources show ch 110's opening scene in ep 72 and the rest of 110 in ep 71. The row is moved_scene because no source gives the scene's page count (Sean's size ruling, 2026-12-16); the brief's adjacency rule alone (a chapter just before START) would have read it partially_adapted; both mean not seen here. 111 overlaps ep 71's last beat (the arrival; fandom ep 72: 'Nicolo welcomes the family and leads them to their table'). 112: the opening share up to Eren's line plus the chapter's late Levi scene, which the anime moves earlier; the rest is ep 73's ('112 (half), 113'). START 111 and END 112 stand."
+   },
+   "repairs": [
+    {
+     "episode": 71,
+     "field": "chapters_adapted",
+     "old": "110-111",
+     "new": "110 (all but its opening scene, which is in ep 72), 111 (first part, to the arrival at the restaurant)",
+     "why": "Ep 71 leaves out ch 110's opening scene (Zeke and Levi at the camp, shown at the start of ep 72) and stops inside ch 111 at the Braus family's arrival at Niccolo's restaurant; ep 72 adapts the rest of 111. As stored, '110-111' reads both chapters whole after ep 71.",
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Attack_on_Titan_season_4",
+       "quote": "The Braus family, along with Gabi and Falco, arrive at Nicolo's restaurant while Pieck is shown to have infiltrated Paradis.",
+       "shows": "Ep 71's summary ends at the restaurant arrival, with no Zeke-Levi scene.",
+       "lineage": "en.wikipedia.org (Wikipedia editors; separate editorship from the fandom wiki)"
+      },
+      {
+       "url": "https://attackontitan.fandom.com/wiki/Guides_(Episode)",
+       "quote": "Meanwhile, the Braus family along with Falco Grice and Gabi Braun arrive at the restaurant where Nicolo works.",
+       "shows": "The fandom's own ep 71 summary opens on Hitch finding Armin (mid-ch 110), names Levi only in Hange's list of who knows Zeke's location, has no camp scene, and ends at the arrival.",
+       "lineage": "attackontitan.fandom.com (Attack on Titan Wiki editors)"
+      },
+      {
+       "url": "https://attackontitan.fandom.com/wiki/Children_of_the_Forest_(Chapter)",
+       "quote": "Mr. Blouse arrives with his family along with Falco Grice and Gabi Braun.",
+       "shows": "The arrival is mid-ch 111; the dinner, Niccolo's attack and Mr. Blouse's forest speech follow in the same chapter (ep 72).",
+       "lineage": "attackontitan.fandom.com (Attack on Titan Wiki editors)"
+      }
+     ]
+    }
+   ],
+   "could_not_reach": [],
+   "for_sean": null
+  },
+  {
+   "episode": 89,
+   "sentence": "135-139 + vol-34 extended-ending pages",
+   "question": "What are the 'vol-34 extended-ending pages' as a row: a volume-34 piece (with which pages) placed in ep 89 beyond chapters 135-139, which read as five whole rows?",
+   "answer": "settled",
+   "finding": "They are not a separate piece: they are chapter 139's own pages, added inside ch 139 when it was printed in volume 34 (about eight pages: the mid-chapter Mikasa-Ymir scene and the closing future of Paradis, Mikasa's later grave visits and burial, Shiganshina's destruction, the boy and his dog at the tree). Volume 34's contents are 135-139 with no unnumbered extra, so in the printed chapter space ch 139 includes them. The Final Chapters Special 2 animates that closing epilogue, so ep 89 adapts 139 complete in its tankōbon form: no row beyond 135-139.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://attackontitan.fandom.com/wiki/Toward_the_Tree_on_That_Hill_(Chapter)",
+     "quote": "The final scene of this chapter, showing various points in the future of Paradis Island, as well as the scene in the middle of the chapter featuring Mikasa's final words to Ymir before the latter's vanishing, were not present in the original publication on Bessatsu Shōnen Magazine. They were later added with the release of Volume 34.",
+     "shows": "The added pages sit inside ch 139 (the final scene and one mid-chapter scene), not after it.",
+     "lineage": "attackontitan.fandom.com (Attack on Titan Wiki editors)"
+    },
+    {
+     "url": "https://comicbook.com/anime/news/attack-on-titan-manga-final-chapter-extra-pages-details",
+     "quote": "Now, we know a total of eight pages are being added, and Isayama hopes they will provide better closure to readers.",
+     "shows": "Published 2021-05-11: about eight pages, drawn into the last volume for the final chapter ('So he intends to fill up to 8 more pages in the last volume to draw what he couldn't for the magazine.').",
+     "lineage": "comicbook.com news (relays Isayama interview via a fan account)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Attack_on_Titan_chapters",
+     "quote": "Mikasa buries Eren's head under a tree that he would frequently rest under as a child and continues to visit his grave throughout the rest of her life. Many generations later, a modernized Shiganshina is bombed from above and destroyed in a war.",
+     "shows": "Volume 34's entry lists chapters 135-139 only (no unnumbered extra), and its summary carries the epilogue (the grave visits, Shiganshina's destruction, the child and dog at the tree) among the volume's events, after Eren's death; it does not say which pages were added.",
+     "lineage": "en.wikipedia.org (Wikipedia editors; separate editorship from the fandom wiki)"
+    },
+    {
+     "url": "https://attackontitan.fandom.com/wiki/THE_FINAL_CHAPTERS_Special_2",
+     "quote": "Over the years, Mikasa visits the grave with her friends and family until she, too, is laid to rest.",
+     "shows": "Special 2 (our ep 89) animates the added epilogue (it goes on: 'The structures of humanity are now ruins, when a boy and his dog discover a hole at the base of the tree'); its Manga chapters field ends on Toward the Tree on That Hill.",
+     "lineage": "attackontitan.fandom.com (Attack on Titan Wiki editors)"
+    },
+    {
+     "url": "https://comicbook.com/anime/news/attack-on-titan-anime-finale-ending-new-scenes-manga-changes",
+     "quote": "Civilization progresses only to be annihilated, only to return to a naturalistic state and regrow. At the end of the show, a young boy and his dog are wandering through the thick forest that used to be Paradis Island",
+     "shows": "Published 2023-11-08: the anime finale shows the added epilogue (the article credits it to the anime and does not mention the volume-34 pages; the manga side rests on the sources above).",
+     "lineage": "comicbook.com news (separate article and author)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=Attack_on_Titan_season_4&action=raw",
+     "quote": "Do not add the concurrent / post-credits epilogue; it is not included in the episodic version of TFC.",
+     "shows": "An editor's comment in the wikitext: the epilogue is in the broadcast special (our row) and was cut from the later per-episode version (eps 90-94 on en-WP's numbering).",
+     "lineage": "en.wikipedia.org (Wikipedia editors; separate editorship from the fandom wiki)"
+    },
+    {
+     "url": "https://attackontitan.fandom.com/wiki/THE_FINAL_CHAPTERS_Special_1",
+     "quote": "Moments later, the flying boat emerges through the clouds, though its flight is uneven and jerky, since it is on the last of its fuel.",
+     "shows": "Special 1 (ep 88) already ends on ch 134's flying-boat jump; Special 2's summary opens on the same beat ('Onyankopon warns the Scouts and Warriors to jump from the flying boat'), so ch 134 in Special 2 is a reprise, left out of the sentence.",
+     "lineage": "attackontitan.fandom.com (Attack on Titan Wiki editors)"
+    }
+   ],
+   "sentence_after": "135-138, 139 (complete, tankōbon version with its added pages)",
+   "reading": {
+    "episode": 89,
+    "sentence": "135-138, 139 (complete, tankōbon version with its added pages)",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 135,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "135-138"
+     },
+     {
+      "chapter": 136,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "135-138"
+     },
+     {
+      "chapter": 137,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "135-138"
+     },
+     {
+      "chapter": 138,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": null,
+      "read_from": "135-138"
+     },
+     {
+      "chapter": 139,
+      "extent": "whole",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "complete, tankōbon version with its added pages",
+      "read_from": "139 (complete, tankōbon version with its added pages)"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "The volume-34 pages are inside ch 139's printed form, so they need no row of their own. Confidence kept high: the chapter side has two lineages (the fandom's ch 139 trivia; en-WP's vol 34, whose only chapters are 135-139 and whose summary carries the epilogue), and the anime side has two (the fandom's Special 2 summary; comicbook.com 2023-11-08 describing the same epilogue in the finale). The stored graft note ('139 + vol-34 extended-ending pages') calls ch 139's own printed pages a graft; under N35's printed space they are ch 139, so the note reads better as a fact about the tankōbon version than as a graft. Special 2 opens by showing again ch 134's closing jump from the flying boat, which ep 88 already ends on (the fandom lists 134 for both specials); it is left out of the sentence as a reprise. Stored START 135 and END 139 stand."
+   },
+   "repairs": [],
+   "could_not_reach": [],
+   "for_sean": null
+  }
+ ],
+ "flags_for_sean": []
+}

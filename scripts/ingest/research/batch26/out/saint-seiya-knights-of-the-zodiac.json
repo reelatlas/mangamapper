@@ -1,0 +1,742 @@
+{
+ "series_id": "saint-seiya-knights-of-the-zodiac",
+ "summary": "All four asks settled at MEDIUM: the stored sentences use en-WP's chapter numbers, which are the Deluxe edition's on the French wiki (金牛宮の戦闘 = 30), while the stored START and END match the original edition (French wiki tome 08 = 28-30, tome 11 = 37-40; Spanish wiki vol 8 = 3 chapters), so from 31 each sentence is one above its START and END. Ch 29 spans eps 41-44, ch 30 eps 44-45, ch 37 eps 62-63, ch 38 eps 63-65. Five neighbour repairs (41, 42, 45, 61, 65) are new rulings no ask forces; eps 46 and 60 and the rest of the 22 stay in the Deluxe numbering, flagged.",
+ "lists": [
+  {
+   "episode": 43,
+   "sentence": "30",
+   "question": "The sentence writes '30' but the stored START and END is 29 to 29; the note says the Taurus duel sits inside ch 29 and the numbering moved by -1 (phantom ch 30 removed). Is this episode's row a part of ch 29 (the Taurus duel, pp. 64-144 of vol 8), and can the sentence be rewritten in the current numbering?",
+   "answer": "settled",
+   "finding": "The stored \"30\" is the Deluxe-edition / en-WP number of 金牛宮の戦闘; the original edition has no such chapter (tome 08 = 28, 29, 30 = the Gemini labyrinth), and its ch 29 carries the whole Taurus duel, which is the space the stored START and END 29 use. Ep 43 is the middle of that duel: ch 29's ambush is in ep 41, Mu's repairs in ep 42 and the broken horn in ep 44. The edition naming rests on the French wiki alone, with the Spanish wiki's three-chapter count beside it, so medium.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://saintseiya.fandom.com/fr/api.php?action=parse&page=Mod%C3%A8le%3ASaint+Seiya+%C3%89dition+Originale&prop=wikitext&format=json&formatversion=2",
+     "quote": "Titre=Saint Seiya: Tome 08|Date japonaise=08 janvier 1988",
+     "shows": "French wiki, template named \"Saint Seiya Édition Originale\": tome 08 of the original edition, 8 January 1988; its list (the next lines) is 28, 29, 30 = \"Le labyrinthe de la Maison des Gémeaux\". Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/fr (the French Saint Seiya wiki, Kana edition titles; a separate editorship from the Spanish wiki)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/fr/api.php?action=parse&page=Mod%C3%A8le%3ASaint+Seiya+%C3%89dition+Originale&prop=wikitext&format=json&formatversion=2",
+     "quote": "*Chapitre 30: [[Saint Seiya: Chapitre 30|Le labyrinthe de la Maison des Gémeaux]]}}",
+     "shows": "French wiki, original edition: tome 08 ends on ch 30 = the Gemini labyrinth; three chapters, none for Taurus. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/fr (the French Saint Seiya wiki, Kana edition titles; a separate editorship from the Spanish wiki)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Volumen+8&prop=wikitext&format=json&formatversion=2",
+     "quote": "|Número de Capítulos = 3",
+     "shows": "Spanish wiki, volume 8 (its infobox: Fecha de Estreno = 15 de enero de 1988, the original volume's date): three chapters. It names no edition. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/fr/api.php?action=parse&page=Saint+Seiya%3A+Chapitre+30+%28%C3%89dition+Deluxe%29&prop=wikitext&format=json&formatversion=2",
+     "quote": "|Kanji = 金牛宮の戦闘(バトル)",
+     "shows": "French wiki, page \"Saint Seiya: Chapitre 30 (Édition Deluxe)\": the Deluxe edition numbers 金牛宮の戦闘(バトル) as ch 30. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/fr (the French Saint Seiya wiki, Kana edition titles; a separate editorship from the Spanish wiki)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/fr/api.php?action=parse&page=Saint+Seiya%3A+Chapitre+38+%28%C3%89dition+Deluxe%29&prop=wikitext&format=json&formatversion=2",
+     "quote": "Kanji = 死すとも進む！",
+     "shows": "French wiki, page \"Saint Seiya: Chapitre 38 (Édition Deluxe)\" (\"le 38ème chapitre de l'édition deluxe\"): the Deluxe numbers 死すとも進む！ 38, where the original edition numbers it 37. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/fr (the French Saint Seiya wiki, Kana edition titles; a separate editorship from the Spanish wiki)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+chapters+%28series%29&prop=wikitext&format=json&formatversion=2",
+     "quote": "* 030. {{Nihongo|\"Battle in the Golden Bull Palace\"|金牛宮の戦闘|Kingyūkyū no Batoru}}\n* 031. {{Nihongo|\"Gemini's Labyrinth\"|双子座の迷宮|Jemini no Meikyū}}",
+     "shows": "en-WP numbers 金牛宮の戦闘 030 and 双子座の迷宮 031, the same numbers the French wiki gives the Deluxe edition; the stored sentences are written in this numbering",
+     "lineage": "en.wikipedia List of Saint Seiya chapters (series) (the list the stored sentences were written against)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+chapters+%28series%29&prop=wikitext&format=json&formatversion=2",
+     "quote": "OriginalRelDate = January 8, 1988<ref>{{cite web |script-title=ja:聖闘士星矢 8|url=http://books.shueisha.co.jp/CGI/search/syousai_put.cgi?isbn_cd=4-08-851761-X&mode=1",
+     "shows": "en-WP volume 8: its Shueisha citation sits on the release-date field. The four-chapter grouping (028-031) under it carries no citation of its own",
+     "lineage": "en.wikipedia List of Saint Seiya chapters (series) (the list the stored sentences were written against)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Cap%C3%ADtulo+29+%22%C2%A1Santuario%21+Los+doce+templos%22&prop=wikitext&format=json&formatversion=2",
+     "quote": "sin embargo cuando se enfrentan a Aldebarán de Tauro en la casa de éste, con un solo ataque desmaya a todos, menos a Seiya que se enfrenta a él, pero el poder del Santo de Oro es muy grande, pero Tauro accede a dejarlos pasar si es que Seiya rompe su cuerno dorado, cosa que logra con mucho esfuerzo el Santo de Bronce cuando empieza a despertar su Séptimo Sentido.",
+     "shows": "ch 29 (original edition): Aldebaran fells all but Seiya, who fights him alone; the horn is broken and they are let through — events only: the chapter's own summary on the Spanish wiki. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Episodio+043&prop=wikitext&format=json&formatversion=2",
+     "quote": "Una vez logrado esto, puede ver todos los movimientos del ataque de Tauro, hasta que finalmente detiene uno de ellos.",
+     "shows": "ES ep 43: Seiya alone against Aldebaran, the stance broken — events only: the episode's summary. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "As Aldebaran attacks him again, Seiya is able to see through the light speed attack, make a huge counterattack and break his posture.",
+     "shows": "en-WP ep 43: Seiya fights Aldebaran and breaks his posture — events only: the episode's summary.",
+     "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "However, one of the arrows was real and strikes Saori in the heart, much to the Bronze Saints' horror.",
+     "shows": "en-WP ep 41 ends on the arrow in Saori (ch 29's ambush beat) — events only: the episode's summary.",
+     "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "Mu offers to repair their Cloths.",
+     "shows": "en-WP ep 42: Mu repairs the Cloths (a ch 29 beat) — events only: the episode's summary.",
+     "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "He then surprises Aldebaran and breaks one of the horns. Seiya is named the victor as promised and is allowed passage to the next House.",
+     "shows": "en-WP ep 44: the horn is broken and Seiya let through (ch 29's Taurus close is here) — events only: the episode's summary.",
+     "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+    }
+   ],
+   "sentence_after": "29 (part: the Taurus duel, Seiya fighting Aldebaran alone)",
+   "reading": {
+    "episode": 43,
+    "sentence": "29 (part: the Taurus duel, Seiya fighting Aldebaran alone)",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 29,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "the Taurus duel; ch 29 runs from ep 41 to ep 44",
+      "read_from": "29 (part: the Taurus duel, Seiya fighting Aldebaran alone)"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "note: \"In the tankobon the Taurus duel is not a chapter of its own - it sits inside ch 29\". Numbering: the stored sentence is in en-WP's list numbering, which matches the French wiki's Deluxe-edition numbers (金牛宮の戦闘 = 30); the stored START and END match the original edition (French wiki tome 08 = 28-30, tome 11 = 37-40; Spanish wiki vol 8 = 3 chapters). Below 30 the two agree; from 31 the Deluxe number is one above. The partner ep 100 shares \"30\" only through its words \"the 30-day deluge\"."
+   },
+   "repairs": [
+    {
+     "episode": 41,
+     "field": "chapters_adapted",
+     "old": "28-29",
+     "new": "28, 29 (part: the arrival in Greece, Ptolemy's ambush and the arrow in Athena)",
+     "why": "Not forced by any of the four asks: a new ruling on a neighbour, proposed because the ep 43 finding puts ch 29 across eps 41-44, so a bare 29 here says it was seen whole after ep 41. Ch 28 is left as stored (not researched).",
+     "sources": [
+      {
+       "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Cap%C3%ADtulo+29+%22%C2%A1Santuario%21+Los+doce+templos%22&prop=wikitext&format=json&formatversion=2",
+       "quote": "pero ese guía se revela como el Santo de Plata de flecha quien ataca a todos con su Flecha Fantasma, distrayendo a los Santos mientras clava una flecha en el corazón de Atenea",
+       "shows": "ch 29: Ptolemy's ambush and the arrow in Athena — events only: the chapter's own summary on the Spanish wiki. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+       "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+      },
+      {
+       "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Cap%C3%ADtulo+29+%22%C2%A1Santuario%21+Los+doce+templos%22&prop=wikitext&format=json&formatversion=2",
+       "quote": "sin embargo cuando se enfrentan a Aldebarán de Tauro en la casa de éste, con un solo ataque desmaya a todos, menos a Seiya que se enfrenta a él, pero el poder del Santo de Oro es muy grande, pero Tauro accede a dejarlos pasar si es que Seiya rompe su cuerno dorado, cosa que logra con mucho esfuerzo el Santo de Bronce cuando empieza a despertar su Séptimo Sentido.",
+       "shows": "ch 29 (original edition): Aldebaran fells all but Seiya, who fights him alone; the horn is broken and they are let through — events only: the chapter's own summary on the Spanish wiki. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+       "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+      },
+      {
+       "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Episodio+041&prop=wikitext&format=json&formatversion=2",
+       "quote": "Una vez en [[Grecia]], los [[Santos de Bronce]] se encuentran con un encapuchado que ofrece ser su guía.",
+       "shows": "ES ep 41: the arrival in Greece and the guide (Ptolemy) — events only: the episode's summary. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+       "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+      },
+      {
+       "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+       "quote": "However, one of the arrows was real and strikes Saori in the heart, much to the Bronze Saints' horror.",
+       "shows": "en-WP ep 41 ends on the arrow in Saori (ch 29's ambush beat) — events only: the episode's summary.",
+       "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+      },
+      {
+       "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+       "quote": "He then surprises Aldebaran and breaks one of the horns. Seiya is named the victor as promised and is allowed passage to the next House.",
+       "shows": "en-WP ep 44: the horn is broken and Seiya let through (ch 29's Taurus close is here) — events only: the episode's summary.",
+       "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+      }
+     ]
+    },
+    {
+     "episode": 42,
+     "field": "chapters_adapted",
+     "old": "29",
+     "new": "29 (part: Mu repairs the Cloths at the Aries temple, the Saints reach the Taurus temple)",
+     "why": "Not forced by any of the four asks: a new ruling on a neighbour, proposed because ch 29 continues through eps 43 and 44 (the broken horn is ep 44's), so the bare 29 overstates ep 42.",
+     "sources": [
+      {
+       "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Cap%C3%ADtulo+29+%22%C2%A1Santuario%21+Los+doce+templos%22&prop=wikitext&format=json&formatversion=2",
+       "quote": "En la Casa de Aries, Mu arregla sus armaduras y tarda una hora en ello, pero los deja pasar sabiendo su misión",
+       "shows": "ch 29: Mu repairs the Cloths at Aries — events only: the chapter's own summary on the Spanish wiki. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+       "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+      },
+      {
+       "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Cap%C3%ADtulo+29+%22%C2%A1Santuario%21+Los+doce+templos%22&prop=wikitext&format=json&formatversion=2",
+       "quote": "sin embargo cuando se enfrentan a Aldebarán de Tauro en la casa de éste, con un solo ataque desmaya a todos, menos a Seiya que se enfrenta a él, pero el poder del Santo de Oro es muy grande, pero Tauro accede a dejarlos pasar si es que Seiya rompe su cuerno dorado, cosa que logra con mucho esfuerzo el Santo de Bronce cuando empieza a despertar su Séptimo Sentido.",
+       "shows": "ch 29 (original edition): Aldebaran fells all but Seiya, who fights him alone; the horn is broken and they are let through — events only: the chapter's own summary on the Spanish wiki. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+       "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+      },
+      {
+       "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+       "quote": "Mu offers to repair their Cloths.",
+       "shows": "en-WP ep 42: Mu repairs the Cloths (a ch 29 beat) — events only: the episode's summary.",
+       "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+      },
+      {
+       "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Episodio+042&prop=wikitext&format=json&formatversion=2",
+       "quote": "Se trata de [[Aldebaran de Taurus|Aldebaran]], Santo de Oro de Tauro.",
+       "shows": "ES ep 42 ends on meeting Aldebaran at the Taurus temple — events only: the episode's summary. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+       "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+      },
+      {
+       "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+       "quote": "He then surprises Aldebaran and breaks one of the horns. Seiya is named the victor as promised and is allowed passage to the next House.",
+       "shows": "en-WP ep 44: the horn is broken and Seiya let through (ch 29's Taurus close is here) — events only: the episode's summary.",
+       "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+      }
+     ]
+    }
+   ],
+   "could_not_reach": [
+    {
+     "before": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint_Seiya_-_Volumen_8&prop=wikitext&format=json&formatversion=2",
+     "refused": "https://books.shueisha.co.jp/items/contents.html?jdcn=08851761851754315501",
+     "would_show": "Shueisha's own contents of the original vol 8 (three chapters or four); HTTP 403"
+    }
+   ]
+  },
+  {
+   "episode": 44,
+   "sentence": "30-31",
+   "question": "The sentence writes '30-31' but the stored START and END is 29 to 30, with no word on this list to explain it: are the chapters 29 and 30 in the current numbering (the -1 move ep 43's note names), or 30 and 31 as written?",
+   "answer": "settled",
+   "finding": "\"30-31\" are the Deluxe / en-WP numbers of 金牛宮の戦闘 and 双子座の迷宮, original-edition 29 and 30, the stored START and END. Ep 44 has ch 29's broken horn and ch 30's Gemini maze; ch 30's Hyoga-turned-back beat is in ep 45, so both chapters are split. Ep 44's three-on-Aldebaran freeze is not in ch 29's summary; one wiki names the editions, so medium.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://saintseiya.fandom.com/fr/api.php?action=parse&page=Mod%C3%A8le%3ASaint+Seiya+%C3%89dition+Originale&prop=wikitext&format=json&formatversion=2",
+     "quote": "Titre=Saint Seiya: Tome 08|Date japonaise=08 janvier 1988",
+     "shows": "French wiki, template named \"Saint Seiya Édition Originale\": tome 08 of the original edition, 8 January 1988; its list (the next lines) is 28, 29, 30 = \"Le labyrinthe de la Maison des Gémeaux\". Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/fr (the French Saint Seiya wiki, Kana edition titles; a separate editorship from the Spanish wiki)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/fr/api.php?action=parse&page=Mod%C3%A8le%3ASaint+Seiya+%C3%89dition+Originale&prop=wikitext&format=json&formatversion=2",
+     "quote": "*Chapitre 30: [[Saint Seiya: Chapitre 30|Le labyrinthe de la Maison des Gémeaux]]}}",
+     "shows": "French wiki, original edition: tome 08 ends on ch 30 = the Gemini labyrinth; three chapters, none for Taurus. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/fr (the French Saint Seiya wiki, Kana edition titles; a separate editorship from the Spanish wiki)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Volumen+8&prop=wikitext&format=json&formatversion=2",
+     "quote": "|Número de Capítulos = 3",
+     "shows": "Spanish wiki, volume 8 (its infobox: Fecha de Estreno = 15 de enero de 1988, the original volume's date): three chapters. It names no edition. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/fr/api.php?action=parse&page=Saint+Seiya%3A+Chapitre+30+%28%C3%89dition+Deluxe%29&prop=wikitext&format=json&formatversion=2",
+     "quote": "|Kanji = 金牛宮の戦闘(バトル)",
+     "shows": "French wiki, page \"Saint Seiya: Chapitre 30 (Édition Deluxe)\": the Deluxe edition numbers 金牛宮の戦闘(バトル) as ch 30. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/fr (the French Saint Seiya wiki, Kana edition titles; a separate editorship from the Spanish wiki)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/fr/api.php?action=parse&page=Saint+Seiya%3A+Chapitre+38+%28%C3%89dition+Deluxe%29&prop=wikitext&format=json&formatversion=2",
+     "quote": "Kanji = 死すとも進む！",
+     "shows": "French wiki, page \"Saint Seiya: Chapitre 38 (Édition Deluxe)\" (\"le 38ème chapitre de l'édition deluxe\"): the Deluxe numbers 死すとも進む！ 38, where the original edition numbers it 37. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/fr (the French Saint Seiya wiki, Kana edition titles; a separate editorship from the Spanish wiki)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+chapters+%28series%29&prop=wikitext&format=json&formatversion=2",
+     "quote": "* 030. {{Nihongo|\"Battle in the Golden Bull Palace\"|金牛宮の戦闘|Kingyūkyū no Batoru}}\n* 031. {{Nihongo|\"Gemini's Labyrinth\"|双子座の迷宮|Jemini no Meikyū}}",
+     "shows": "en-WP numbers 金牛宮の戦闘 030 and 双子座の迷宮 031, the same numbers the French wiki gives the Deluxe edition; the stored sentences are written in this numbering",
+     "lineage": "en.wikipedia List of Saint Seiya chapters (series) (the list the stored sentences were written against)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+chapters+%28series%29&prop=wikitext&format=json&formatversion=2",
+     "quote": "OriginalRelDate = January 8, 1988<ref>{{cite web |script-title=ja:聖闘士星矢 8|url=http://books.shueisha.co.jp/CGI/search/syousai_put.cgi?isbn_cd=4-08-851761-X&mode=1",
+     "shows": "en-WP volume 8: its Shueisha citation sits on the release-date field. The four-chapter grouping (028-031) under it carries no citation of its own",
+     "lineage": "en.wikipedia List of Saint Seiya chapters (series) (the list the stored sentences were written against)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Cap%C3%ADtulo+29+%22%C2%A1Santuario%21+Los+doce+templos%22&prop=wikitext&format=json&formatversion=2",
+     "quote": "sin embargo cuando se enfrentan a Aldebarán de Tauro en la casa de éste, con un solo ataque desmaya a todos, menos a Seiya que se enfrenta a él, pero el poder del Santo de Oro es muy grande, pero Tauro accede a dejarlos pasar si es que Seiya rompe su cuerno dorado, cosa que logra con mucho esfuerzo el Santo de Bronce cuando empieza a despertar su Séptimo Sentido.",
+     "shows": "ch 29 (original edition): Aldebaran fells all but Seiya, who fights him alone; the horn is broken and they are let through — events only: the chapter's own summary on the Spanish wiki. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Cap%C3%ADtulo+30+%22El+laberinto+de+G%C3%A9minis%22&prop=wikitext&format=json&formatversion=2",
+     "quote": "Los cuatro Santos de Bronce llegan a la Casa de Géminis, pero al intentar cruzarla se pierden en un juego de luces y sombras que los lleva al principio de nuevo donde la casa se transformó en dos.",
+     "shows": "ch 30: the Gemini maze and the temple turned into two — events only: the chapter's own summary on the Spanish wiki. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Cap%C3%ADtulo+30+%22El+laberinto+de+G%C3%A9minis%22&prop=wikitext&format=json&formatversion=2",
+     "quote": "Shiryu gracias a su ceguera nota el engaño y junto a Seiya sale de la casa, pero en otro lado Hyoga ataca a la Armadura y recibe las técnicas de vuelta como un espejo",
+     "shows": "ch 30: Seiya and Shiryu leave the temple; Hyoga's attacks come back on him — events only: the chapter's own summary on the Spanish wiki. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Episodio+044&prop=wikitext&format=json&formatversion=2",
+     "quote": "Atacando en conjunto logran congelar los puños de Tauro, por lo cual éste los deja pasar.",
+     "shows": "ES ep 44: after Seiya cuts the horn, the other three freeze Aldebaran's fists — events only: the episode's summary. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "He then surprises Aldebaran and breaks one of the horns. Seiya is named the victor as promised and is allowed passage to the next House.",
+     "shows": "en-WP ep 44: the horn is broken and Seiya let through (ch 29's Taurus close is here) — events only: the episode's summary.",
+     "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "Hyoga and Shun try to find the exit, but they encounter the Gemini Gold Saint instead.",
+     "shows": "en-WP ep 44: Hyoga and Shun meet the Gemini Saint — events only: the episode's summary.",
+     "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "Hyoga attacks with his Diamond Dust and Aurora Thunder Attack, but both techniques come back to them.",
+     "shows": "en-WP ep 45: Hyoga's attacks come back on him (a ch 30 beat) — events only: the episode's summary.",
+     "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+    }
+   ],
+   "sentence_after": "29 (part: Seiya breaks Aldebaran's golden horn and the Saints are let through), 30 (part: the Gemini maze, the temple turned into two)",
+   "reading": {
+    "episode": 44,
+    "sentence": "29 (part: Seiya breaks Aldebaran's golden horn and the Saints are let through), 30 (part: the Gemini maze, the temple turned into two)",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 29,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "the Taurus close",
+      "read_from": "29 (part: Seiya breaks Aldebaran's golden horn and the Saints are let through)"
+     },
+     {
+      "chapter": 30,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "the Gemini maze; continued in ep 45",
+      "read_from": "30 (part: the Gemini maze, the temple turned into two)"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "Numbering: the stored sentence is in en-WP's list numbering, which matches the French wiki's Deluxe-edition numbers (金牛宮の戦闘 = 30); the stored START and END match the original edition (French wiki tome 08 = 28-30, tome 11 = 37-40; Spanish wiki vol 8 = 3 chapters). Below 30 the two agree; from 31 the Deluxe number is one above. 29 is shared with eps 41-43, 30 with ep 45."
+   },
+   "repairs": [
+    {
+     "episode": 45,
+     "field": "chapters_adapted",
+     "old": "31-32",
+     "new": "30 (part: Seiya and Shiryu leave the Gemini temple, Hyoga's attacks come back on him), 31 (part: Another Dimension, Hyoga lost, Shun holds on by his chain)",
+     "why": "Not forced by any of the four asks: a new ruling on a neighbour, proposed because the stored \"31-32\" are the Deluxe / en-WP numbers of 双子座の迷宮 and 双子座の幻影 = original 30 and 31 (stored START 30, END 31). Ch 30's Gemini-maze opening is ep 44's; ch 31's Ikki beat is ep 46's.",
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+chapters+%28series%29&prop=wikitext&format=json&formatversion=2",
+       "quote": "* 030. {{Nihongo|\"Battle in the Golden Bull Palace\"|金牛宮の戦闘|Kingyūkyū no Batoru}}\n* 031. {{Nihongo|\"Gemini's Labyrinth\"|双子座の迷宮|Jemini no Meikyū}}",
+       "shows": "en-WP numbers 金牛宮の戦闘 030 and 双子座の迷宮 031, the same numbers the French wiki gives the Deluxe edition; the stored sentences are written in this numbering",
+       "lineage": "en.wikipedia List of Saint Seiya chapters (series) (the list the stored sentences were written against)"
+      },
+      {
+       "url": "https://saintseiya.fandom.com/fr/api.php?action=parse&page=Mod%C3%A8le%3ASaint+Seiya+%C3%89dition+Originale&prop=wikitext&format=json&formatversion=2",
+       "quote": "*Chapitre 30: [[Saint Seiya: Chapitre 30|Le labyrinthe de la Maison des Gémeaux]]}}",
+       "shows": "French wiki, original edition: tome 08 ends on ch 30 = the Gemini labyrinth; three chapters, none for Taurus. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+       "lineage": "saintseiya.fandom.com/fr (the French Saint Seiya wiki, Kana edition titles; a separate editorship from the Spanish wiki)"
+      },
+      {
+       "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Cap%C3%ADtulo+30+%22El+laberinto+de+G%C3%A9minis%22&prop=wikitext&format=json&formatversion=2",
+       "quote": "Shiryu gracias a su ceguera nota el engaño y junto a Seiya sale de la casa, pero en otro lado Hyoga ataca a la Armadura y recibe las técnicas de vuelta como un espejo",
+       "shows": "ch 30: Seiya and Shiryu leave the temple; Hyoga's attacks come back on him — events only: the chapter's own summary on the Spanish wiki. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+       "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+      },
+      {
+       "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Cap%C3%ADtulo+31+%22La+ilusi%C3%B3n+de+G%C3%A9minis%22&prop=wikitext&format=json&formatversion=2",
+       "quote": "Gracias a las cadenas de Andrómeda, Shun puede sujetarse de un pilar de la casa de Géminis, pero Hyoga se pierde en la dimensión que abrió el Caballero de Géminis.",
+       "shows": "ch 31: Another Dimension, Hyoga lost, Shun holds on by his chain — events only: the chapter's own summary on the Spanish wiki. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+       "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+      },
+      {
+       "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Cap%C3%ADtulo+31+%22La+ilusi%C3%B3n+de+G%C3%A9minis%22&prop=wikitext&format=json&formatversion=2",
+       "quote": "la cosmo energía del Caballero Fénix llega para salvar a su hermano",
+       "shows": "ch 31 also carries Ikki's cosmos saving Shun — events only: the chapter's own summary on the Spanish wiki. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+       "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+      },
+      {
+       "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+       "quote": "Hyoga attacks with his Diamond Dust and Aurora Thunder Attack, but both techniques come back to them.",
+       "shows": "en-WP ep 45: Hyoga's attacks come back on him (a ch 30 beat) — events only: the episode's summary.",
+       "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+      },
+      {
+       "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Episodio+045&prop=wikitext&format=json&formatversion=2",
+       "quote": "De esta manera logran salir de la [[Casa de Géminis]].",
+       "shows": "ES ep 45: Seiya and Shiryu leave the Gemini temple (ch 30), then Hyoga is lost to another dimension (ch 31) — events only: the episode's summary. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+       "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+      },
+      {
+       "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+       "quote": "Hyoga and Shun try to find the exit, but they encounter the Gemini Gold Saint instead.",
+       "shows": "en-WP ep 44: Hyoga and Shun meet the Gemini Saint — events only: the episode's summary.",
+       "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+      },
+      {
+       "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+       "quote": "While restoring his power, Phoenix Ikki sent his Cosmos to save Shun",
+       "shows": "en-WP ep 46: Ikki's cosmos saves Shun (a ch 31 beat) — events only: the episode's summary.",
+       "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+      }
+     ]
+    }
+   ],
+   "could_not_reach": [
+    {
+     "before": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint_Seiya_-_Volumen_8&prop=wikitext&format=json&formatversion=2",
+     "refused": "https://books.shueisha.co.jp/items/contents.html?jdcn=08851761851754315501",
+     "would_show": "Shueisha's own contents of the original vol 8 (three chapters or four); HTTP 403"
+    }
+   ]
+  },
+  {
+   "episode": 62,
+   "sentence": "38",
+   "question": "The sentence writes '38' but the stored START and END is 37 to 37, with no word on this list to explain it: is the chapter 37 or 38?",
+   "answer": "settled",
+   "finding": "\"38\" is the Deluxe / en-WP number of 死すとも進む！, which the original edition numbers 37 (tome 11's first chapter), the stored START and END. Ep 62 has ch 37's Hyoga-and-Milo beats (Camus's intent, the bleeding stopped); ch 37's Gold Cloth resonance is in ep 63, so it is split. One wiki names the editions, so medium.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://saintseiya.fandom.com/fr/api.php?action=parse&page=Mod%C3%A8le%3ASaint+Seiya+%C3%89dition+Originale&prop=wikitext&format=json&formatversion=2",
+     "quote": "Liste des Chapitres=*Chapitre 37: [[Saint Seiya: Chapitre 37|Même mort, je continuerai le combat !]]\n*Chapitre 38: [[Saint Seiya: Chapitre 38|Chevaliers, nous vous confions Athéna !]]",
+     "shows": "French wiki, original edition: tome 11 opens on ch 37 = \"Même mort, je continuerai le combat !\" (死すとも進む！); ch 38 is the Athena-entrusted chapter. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/fr (the French Saint Seiya wiki, Kana edition titles; a separate editorship from the Spanish wiki)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/fr/api.php?action=parse&page=Saint+Seiya%3A+Chapitre+38+%28%C3%89dition+Deluxe%29&prop=wikitext&format=json&formatversion=2",
+     "quote": "Kanji = 死すとも進む！",
+     "shows": "French wiki, page \"Saint Seiya: Chapitre 38 (Édition Deluxe)\" (\"le 38ème chapitre de l'édition deluxe\"): the Deluxe numbers 死すとも進む！ 38, where the original edition numbers it 37. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/fr (the French Saint Seiya wiki, Kana edition titles; a separate editorship from the Spanish wiki)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+chapters+%28series%29&prop=wikitext&format=json&formatversion=2",
+     "quote": "* 038. {{Nihongo|\"Only Death Can Stop Us!\"|死すとも進む！|Shisutomo Susumu!}}\n* 039. {{Nihongo|\"Young men! To You I Entrust Athena!\"|少年たちよ！女神を託す|Shōnen Tachi yo! Atena o Takusu}}",
+     "shows": "en-WP numbers 死すとも進む！ 038 and 少年たちよ！女神を託す 039, the Deluxe numbers on the French wiki (original edition 37 and 38)",
+     "lineage": "en.wikipedia List of Saint Seiya chapters (series) (the list the stored sentences were written against)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Cap%C3%ADtulo+37+%22%C2%A1Seguir%C3%A9+adelante+hasta+la+muerte%21%22&prop=wikitext&format=json&formatversion=2",
+     "quote": "Gota a gota de sangre, Hyoga empieza a perder sus sentidos. Milo le dice a Hyoga que Camus, el Caballero Dorado de Acuario que lo encerró en hielo, quería salvarlo de morir en manos de los Caballeros Dorados.",
+     "shows": "ch 37: Hyoga bleeding, Milo revealing Camus's intent — events only: the chapter's own summary on the Spanish wiki. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Cap%C3%ADtulo+37+%22%C2%A1Seguir%C3%A9+adelante+hasta+la+muerte%21%22&prop=wikitext&format=json&formatversion=2",
+     "quote": "en el último momento, Hyoga despertó su Séptimo Sentido y con su Polvo de Diamantes golpeó los puntos estelares de su enemigo.",
+     "shows": "ch 37: Hyoga's Seventh Sense — events only: the chapter's own summary on the Spanish wiki. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Cap%C3%ADtulo+37+%22%C2%A1Seguir%C3%A9+adelante+hasta+la+muerte%21%22&prop=wikitext&format=json&formatversion=2",
+     "quote": "golpea el centro sanguíneo de Hyoga para detener el sangrado. Así Hyoga sale a la siguiente casa zodiacal.",
+     "shows": "ch 37: Milo stops the bleeding and Hyoga goes on — events only: the chapter's own summary on the Spanish wiki. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Cap%C3%ADtulo+37+%22%C2%A1Seguir%C3%A9+adelante+hasta+la+muerte%21%22&prop=wikitext&format=json&formatversion=2",
+     "quote": "De pronto aparece la armadura dorada de Sagitario. Con la presencia de la armadura dorada de Sagitario, todas las armaduras doradas del Santuario brillan y empiezan a sintonizar armónicamente con intensidad al estar las doce juntas.",
+     "shows": "ch 37: the Sagittarius Cloth appears and the Gold Cloths resonate — events only: the chapter's own summary on the Spanish wiki. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Episodio+062&prop=wikitext&format=json&formatversion=2",
+     "quote": "reconoce su derrota. En el último momento aplica un golpe en el pecho de",
+     "shows": "ES ep 62: Milo concedes and stops Hyoga's bleeding — events only: the episode's summary. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "Milo then reveals what Camus' true intentions were back at the House of Libra.",
+     "shows": "en-WP ep 62: Milo reveals Camus's intent (a ch 37 beat) — events only: the episode's summary.",
+     "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "Milo suddenly realizes that Saori Kido is the true Athena and saves Hyoga's life, stopping the bleeding and his senses slowly returning.",
+     "shows": "en-WP ep 62: Milo stops the bleeding (a ch 37 beat) — events only: the episode's summary.",
+     "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "All 12 Gold Cloths resonate, since they are all now in the Sanctuary after 13 years.",
+     "shows": "en-WP ep 63: the twelve Gold Cloths resonate (a ch 37 beat) — events only: the episode's summary.",
+     "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+    }
+   ],
+   "sentence_after": "37 (part: Milo reveals Camus's intent, Hyoga's Seventh Sense, Milo stops the bleeding and Hyoga goes on)",
+   "reading": {
+    "episode": 62,
+    "sentence": "37 (part: Milo reveals Camus's intent, Hyoga's Seventh Sense, Milo stops the bleeding and Hyoga goes on)",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 37,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "Hyoga against Milo; the Sagittarius Cloth part is in ep 63",
+      "read_from": "37 (part: Milo reveals Camus's intent, Hyoga's Seventh Sense, Milo stops the bleeding and Hyoga goes on)"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "Numbering: the stored sentence is in en-WP's list numbering, which matches the French wiki's Deluxe-edition numbers (金牛宮の戦闘 = 30); the stored START and END match the original edition (French wiki tome 08 = 28-30, tome 11 = 37-40; Spanish wiki vol 8 = 3 chapters). Below 30 the two agree; from 31 the Deluxe number is one above. Ep 61's \"37\" and ep 60's \"36-37\" are in the Deluxe numbering too."
+   },
+   "repairs": [
+    {
+     "episode": 61,
+     "field": "chapters_adapted",
+     "old": "37",
+     "new": "36",
+     "why": "Not forced by any of the four asks: a new ruling on a neighbour, proposed because it is the same Deluxe-numbering \"37\" (= original 36, stored START and END 36) beside ep 62. A number change only: ep 61 has ch 36's rescue beat; ep 60 (\"36-37\", START 35, END 36, also Deluxe numbering) may share ch 36, not settled here, so the entry stays bare as stored.",
+     "sources": [
+      {
+       "url": "https://saintseiya.fandom.com/fr/api.php?action=parse&page=Saint+Seiya%3A+Chapitre+38+%28%C3%89dition+Deluxe%29&prop=wikitext&format=json&formatversion=2",
+       "quote": "Kanji = 死すとも進む！",
+       "shows": "French wiki, page \"Saint Seiya: Chapitre 38 (Édition Deluxe)\" (\"le 38ème chapitre de l'édition deluxe\"): the Deluxe numbers 死すとも進む！ 38, where the original edition numbers it 37. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+       "lineage": "saintseiya.fandom.com/fr (the French Saint Seiya wiki, Kana edition titles; a separate editorship from the Spanish wiki)"
+      },
+      {
+       "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+chapters+%28series%29&prop=wikitext&format=json&formatversion=2",
+       "quote": "* 038. {{Nihongo|\"Only Death Can Stop Us!\"|死すとも進む！|Shisutomo Susumu!}}\n* 039. {{Nihongo|\"Young men! To You I Entrust Athena!\"|少年たちよ！女神を託す|Shōnen Tachi yo! Atena o Takusu}}",
+       "shows": "en-WP numbers 死すとも進む！ 038 and 少年たちよ！女神を託す 039, the Deluxe numbers on the French wiki (original edition 37 and 38)",
+       "lineage": "en.wikipedia List of Saint Seiya chapters (series) (the list the stored sentences were written against)"
+      },
+      {
+       "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Cap%C3%ADtulo+36+%22El+escorpi%C3%B3n+contra+el+cisne%22&prop=wikitext&format=json&formatversion=2",
+       "quote": "Mientras esto sucede, afuera los Soldados del Santuario atacan a la moribunda Atenea, pero Jabu, Ban, Ichi, Nachi y Geki aparecen para salvarla.",
+       "shows": "ch 36: the Bronze Saints save Athena from the Sanctuary soldiers — events only: the chapter's own summary on the Spanish wiki. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+       "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+      },
+      {
+       "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Episodio+061&prop=wikitext&format=json&formatversion=2",
+       "quote": "protegen a [[Saori]] cuando esta iba a ser asesinada por un grupo de soldados.",
+       "shows": "ES ep 61: the Bronze Saints save Saori and Hyoga strikes Milo with the Aurora — events only: the episode's summary. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+       "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+      },
+      {
+       "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+       "quote": "Unicorn Jabu, Lionet Ban, Hydra Ichi, Bear Geki, and Wolf Nachi appear to defeat the soldiers.",
+       "shows": "en-WP ep 61: the Bronze Saints defeat the soldiers (a ch 36 beat) — events only: the episode's summary.",
+       "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+      }
+     ]
+    }
+   ],
+   "could_not_reach": [
+    {
+     "before": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint_Seiya_-_Volumen_8&prop=wikitext&format=json&formatversion=2",
+     "refused": "https://books.shueisha.co.jp/items/contents.html?jdcn=08851761851754315501",
+     "would_show": "Shueisha's own contents of the original vol 8 (three chapters or four); HTTP 403"
+    }
+   ]
+  },
+  {
+   "episode": 63,
+   "sentence": "38-39",
+   "question": "The sentence writes '38-39' but the stored START and END is 37 to 38, with no word on this list to explain it: are the chapters 37 and 38, or 38 and 39?",
+   "answer": "settled",
+   "finding": "\"38-39\" are the Deluxe / en-WP numbers of 死すとも進む！ and 少年たちよ！女神を託す, original-edition 37 and 38, the stored START and END. Ep 63 has ch 37's Sagittarius Cloth and resonance beats and ch 38's arrow being fired; ep 62 has ch 37's Milo beats and ep 64 the arrow striking the wall. One wiki names the editions, so medium.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://saintseiya.fandom.com/fr/api.php?action=parse&page=Mod%C3%A8le%3ASaint+Seiya+%C3%89dition+Originale&prop=wikitext&format=json&formatversion=2",
+     "quote": "Liste des Chapitres=*Chapitre 37: [[Saint Seiya: Chapitre 37|Même mort, je continuerai le combat !]]\n*Chapitre 38: [[Saint Seiya: Chapitre 38|Chevaliers, nous vous confions Athéna !]]",
+     "shows": "French wiki, original edition: tome 11 opens on ch 37 = \"Même mort, je continuerai le combat !\" (死すとも進む！); ch 38 is the Athena-entrusted chapter. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/fr (the French Saint Seiya wiki, Kana edition titles; a separate editorship from the Spanish wiki)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/fr/api.php?action=parse&page=Saint+Seiya%3A+Chapitre+38+%28%C3%89dition+Deluxe%29&prop=wikitext&format=json&formatversion=2",
+     "quote": "Kanji = 死すとも進む！",
+     "shows": "French wiki, page \"Saint Seiya: Chapitre 38 (Édition Deluxe)\" (\"le 38ème chapitre de l'édition deluxe\"): the Deluxe numbers 死すとも進む！ 38, where the original edition numbers it 37. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/fr (the French Saint Seiya wiki, Kana edition titles; a separate editorship from the Spanish wiki)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+chapters+%28series%29&prop=wikitext&format=json&formatversion=2",
+     "quote": "* 038. {{Nihongo|\"Only Death Can Stop Us!\"|死すとも進む！|Shisutomo Susumu!}}\n* 039. {{Nihongo|\"Young men! To You I Entrust Athena!\"|少年たちよ！女神を託す|Shōnen Tachi yo! Atena o Takusu}}",
+     "shows": "en-WP numbers 死すとも進む！ 038 and 少年たちよ！女神を託す 039, the Deluxe numbers on the French wiki (original edition 37 and 38)",
+     "lineage": "en.wikipedia List of Saint Seiya chapters (series) (the list the stored sentences were written against)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Cap%C3%ADtulo+37+%22%C2%A1Seguir%C3%A9+adelante+hasta+la+muerte%21%22&prop=wikitext&format=json&formatversion=2",
+     "quote": "De pronto aparece la armadura dorada de Sagitario. Con la presencia de la armadura dorada de Sagitario, todas las armaduras doradas del Santuario brillan y empiezan a sintonizar armónicamente con intensidad al estar las doce juntas.",
+     "shows": "ch 37: the Sagittarius Cloth appears and the Gold Cloths resonate — events only: the chapter's own summary on the Spanish wiki. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Cap%C3%ADtulo+37+%22%C2%A1Seguir%C3%A9+adelante+hasta+la+muerte%21%22&prop=wikitext&format=json&formatversion=2",
+     "quote": "se eleva y como una estrella fugaz se dirige a la casa de Sagitario.",
+     "shows": "ch 37: the Cloth flies to the Sagittarius temple — events only: the chapter's own summary on the Spanish wiki. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Cap%C3%ADtulo+38+%22%C2%A1J%C3%B3venes%21+Les+encomiendo+a+Athena%22&prop=wikitext&format=json&formatversion=2",
+     "quote": "En ese momento, la armadura dorada de Sagitario aparece frente a ellos y apunta su flecha al corazón de Seiya. Seiya se mueve, pero la flecha sigue apuntando a su cuerpo, hasta que la armadura lanza la flecha, pero pega en la pared atrás de Seiya.",
+     "shows": "ch 38: the Cloth aims at Seiya and fires; the arrow strikes the wall — events only: the chapter's own summary on the Spanish wiki. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+    },
+    {
+     "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Episodio+063&prop=wikitext&format=json&formatversion=2",
+     "quote": "En la [[Casa de Sagitario]] la armadura lanza la [[Flecha del Sagittarius Dorado|Flecha Dorada]] a [[Seiya]].",
+     "shows": "ES ep 63 ends on the arrow fired at Seiya — events only: the episode's summary. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+     "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "All 12 Gold Cloths resonate, since they are all now in the Sanctuary after 13 years.",
+     "shows": "en-WP ep 63: the twelve Gold Cloths resonate (a ch 37 beat) — events only: the episode's summary.",
+     "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "The Sagittarius Gold Cloth goes into the House of Sagittarius, just as Seiya and his friends go into the House. The Sagittarius Gold Cloth suddenly shoots an arrow at Seiya.",
+     "shows": "en-WP ep 63: the Cloth enters the temple and fires at Seiya (ch 37's close and ch 38's opening beats) — events only: the episode's summary.",
+     "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "The arrow barely miss Seiya's heart and hits the wall.",
+     "shows": "en-WP ep 64: the arrow hits the wall (a ch 38 beat) — events only: the episode's summary.",
+     "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+     "quote": "Milo suddenly realizes that Saori Kido is the true Athena and saves Hyoga's life, stopping the bleeding and his senses slowly returning.",
+     "shows": "en-WP ep 62: Milo stops the bleeding (a ch 37 beat) — events only: the episode's summary.",
+     "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+    }
+   ],
+   "sentence_after": "37 (part: the Sagittarius Gold Cloth appears, the Gold Cloths resonate, it flies to the Sagittarius temple), 38 (part: the Cloth aims at Seiya and fires its arrow)",
+   "reading": {
+    "episode": 63,
+    "sentence": "37 (part: the Sagittarius Gold Cloth appears, the Gold Cloths resonate, it flies to the Sagittarius temple), 38 (part: the Cloth aims at Seiya and fires its arrow)",
+    "outcome": "rows",
+    "rows": [
+     {
+      "chapter": 37,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "ch 37's Milo part is in ep 62",
+      "read_from": "37 (part: the Sagittarius Gold Cloth appears, the Gold Cloths resonate, it flies to the Sagittarius temple)"
+     },
+     {
+      "chapter": 38,
+      "extent": "partially_adapted",
+      "pages_from": null,
+      "pages_to": null,
+      "reshown": false,
+      "first_episode": null,
+      "work": null,
+      "volume": null,
+      "note": "continued in ep 64",
+      "read_from": "38 (part: the Cloth aims at Seiya and fires its arrow)"
+     }
+    ],
+    "left_out": [],
+    "question": null,
+    "remark": "Numbering: the stored sentence is in en-WP's list numbering, which matches the French wiki's Deluxe-edition numbers (金牛宮の戦闘 = 30); the stored START and END match the original edition (French wiki tome 08 = 28-30, tome 11 = 37-40; Spanish wiki vol 8 = 3 chapters). Below 30 the two agree; from 31 the Deluxe number is one above. Ch 38 is split with ep 64, whose stored sentence (already original-edition) names its own share."
+   },
+   "repairs": [
+    {
+     "episode": 65,
+     "field": "chapters_adapted",
+     "old": "40",
+     "new": "38 (part: Shura confronts Shiryu at the Capricorn temple), 39 (part: Shura's sword-like strikes on Shiryu and his account of punishing Aiolos)",
+     "why": "Not forced by any of the four asks: a new ruling on a neighbour, proposed because en-WP / Deluxe 40 is シュラ！聖剣をもつ男 = original 39; ep 65 opens on ch 38's Shura beat (stored START 38, A10 ruling 2026-09-04) and has ch 39's strikes and Aiolos account, while ch 39's supreme-technique and Aquarius beats are shown in ep 66.",
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+chapters+%28series%29&prop=wikitext&format=json&formatversion=2",
+       "quote": "* 038. {{Nihongo|\"Only Death Can Stop Us!\"|死すとも進む！|Shisutomo Susumu!}}\n* 039. {{Nihongo|\"Young men! To You I Entrust Athena!\"|少年たちよ！女神を託す|Shōnen Tachi yo! Atena o Takusu}}",
+       "shows": "en-WP numbers 死すとも進む！ 038 and 少年たちよ！女神を託す 039, the Deluxe numbers on the French wiki (original edition 37 and 38)",
+       "lineage": "en.wikipedia List of Saint Seiya chapters (series) (the list the stored sentences were written against)"
+      },
+      {
+       "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Cap%C3%ADtulo+38+%22%C2%A1J%C3%B3venes%21+Les+encomiendo+a+Athena%22&prop=wikitext&format=json&formatversion=2",
+       "quote": "De pronto, aparece Shura, Caballero Dorado de Capricornio y le pregunta a Shiryu el por qué no saltó con sus compañeros.",
+       "shows": "ch 38: Shura appears at the Capricorn temple and confronts Shiryu — events only: the chapter's own summary on the Spanish wiki. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+       "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+      },
+      {
+       "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Cap%C3%ADtulo+39+%22%C2%A1Shura%21+El+hombre+que+blande+Excalibur%22&prop=wikitext&format=json&formatversion=2",
+       "quote": "Shura ataca a Shiryu y corta su brazo y su pierna. Shiryu entiende que el poder de Shura es como una filosa espada.",
+       "shows": "ch 39: Shura's sword-like strikes on Shiryu — events only: the chapter's own summary on the Spanish wiki. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+       "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+      },
+      {
+       "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Cap%C3%ADtulo+39+%22%C2%A1Shura%21+El+hombre+que+blande+Excalibur%22&prop=wikitext&format=json&formatversion=2",
+       "quote": "Shura le explica que él es el Santo más fiel a Athena porque fue él quien castigó al traidor",
+       "shows": "ch 39: Shura's account of punishing Aiolos — events only: the chapter's own summary on the Spanish wiki. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+       "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+      },
+      {
+       "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint+Seiya+-+Cap%C3%ADtulo+39+%22%C2%A1Shura%21+El+hombre+que+blande+Excalibur%22&prop=wikitext&format=json&formatversion=2",
+       "quote": "Shiryu entonces atrapa a Shura para hacer su técnica suprema",
+       "shows": "ch 39 also carries Shiryu seizing Shura for his supreme technique — events only: the chapter's own summary on the Spanish wiki. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+       "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+      },
+      {
+       "url": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Episodio+065&prop=wikitext&format=json&formatversion=2",
+       "quote": "Además el Santo de Oro confiesa al Dragón, que fue él quien castigó a [[Aiolos de Sagittarius|Aiolos]] por haberse levantado en contra del [[Papa]].",
+       "shows": "ES ep 65: the Capricorn temple, Shura appears, his account of Aiolos — events only: the episode's summary. Read through the wiki's MediaWiki API (action=parse, prop=wikitext) with a plain client name, \"mangamapper-research/1.0 (catalog research)\", robots.txt checked first; the fetched bytes are saved in the author's scratch folder.",
+       "lineage": "saintseiya.fandom.com/es (the Spanish Saint Seiya wiki; its chapter and episode pages are one lineage)"
+      },
+      {
+       "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+       "quote": "Shura then tells Shiryu that 13 years ago, he was the one who killed Aiolos, who was branded a traitor.",
+       "shows": "en-WP ep 65: Shura's account of killing Aiolos (a ch 39 beat) — events only: the episode's summary.",
+       "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+      },
+      {
+       "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+       "quote": "prepares to use a technique forbidden by his master, Roshi.",
+       "shows": "en-WP ep 66: Shiryu readies the forbidden technique (a ch 39 beat) — events only: the episode's summary.",
+       "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+      },
+      {
+       "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List+of+Saint+Seiya+episodes&prop=wikitext&format=json&formatversion=2",
+       "quote": "Meanwhile, Seiya, Hyoga and Shun reach the House of Aquarius",
+       "shows": "en-WP ep 66: the arrival at Aquarius (a ch 39 beat) — events only: the episode's summary.",
+       "lineage": "en.wikipedia List of Saint Seiya episodes (per-episode summaries; a separate editorship from both fandom wikis)"
+      }
+     ]
+    }
+   ],
+   "could_not_reach": [
+    {
+     "before": "https://saintseiya.fandom.com/es/api.php?action=parse&page=Saint_Seiya_-_Volumen_8&prop=wikitext&format=json&formatversion=2",
+     "refused": "https://books.shueisha.co.jp/items/contents.html?jdcn=08851761851754315501",
+     "would_show": "Shueisha's own contents of the original vol 8 (three chapters or four); HTTP 403"
+    }
+   ]
+  }
+ ],
+ "flags_for_sean": [
+  "Editions: the French wiki names both numberings — \"Saint Seiya Édition Originale\" (tome 08, 8 January 1988: 28, 29, 30 = the Gemini labyrinth) and \"Chapitre 30 (Édition Deluxe)\" = 金牛宮の戦闘(バトル). en-WP's 030/031/038/039 match the Deluxe numbers, grouped under the original volume 8, whose Shueisha citation sits on the release date, not on the chapter list. The stored START and END match the original edition at every value in these asks. One wiki names the editions (the Spanish wiki gives only the count): medium.",
+  "The French wiki's original-edition list totals 110 too (tome 28 = 107-110; tomes 4, 18, 22, 27 hold 5-6 chapters), while V6 rules 109 for the tankōbon. It agrees with the stored numbering through tome 11 (ch 40); where its extra slot falls was not checked and bears on chapters above 40.",
+  "Ep 43's stored note says Wikipedia split out \"ch 30 using this episode's own title\"; the French wiki files 金牛宮の戦闘(バトル) as a Deluxe chapter instead. Wording only, single source.",
+  "Still in the Deluxe numbering beside these repairs: ep 46 \"32\" (START 31 / END 31), ep 60 \"36-37\" (START 35 / END 36), and the rest of the 22 sentences.",
+  "Ep 44 has a beat ch 29's summary lacks (Shiryu, Hyoga and Shun freezing Aldebaran's fists): a divergence note, no type change."
+ ]
+}

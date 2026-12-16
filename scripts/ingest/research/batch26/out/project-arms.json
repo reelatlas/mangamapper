@@ -1,0 +1,175 @@
+{
+ "series_id": "project-arms",
+ "summary": "None of the three asks settles at chapter level: no fan wiki exists for this manga, and the publisher's blurbs size only each volume's first chapter, so ch 3's share in ep 2, ep 42's span, and the chapters inside ep 48's '~178-185' rest on pages no reachable source describes. Two facts are proven and recorded: ep 42 reaches at least ch 144 while the flashback's Keith-origin close lands in ep 43 (so the stored 154/155 seam is doubtful), and ep 48 does not take 178-185 whole, since the Silver fight (ch 180-183) is not in it, while its 191-192 stand.",
+ "lists": [
+  {
+   "episode": 2,
+   "sentence": "3-4 (bulk = 4)",
+   "question": "In '3-4 (bulk = 4)', is 'bulk' said of ch 4 (only the bulk of 4 is here, 4 partially_adapted) or of the episode (most of the episode is ch 4, so ch 3 here is a small share, a scrap or a part of the chapter ep 1's '1-3' also holds)?",
+   "answer": "could_not_settle",
+   "finding": "Shogakukan's vol-1 contents name ch 3 共振 and ch 4 発動, the exact titles of eps 1 and 2, and en-WP's synopses run ep 1 to Claw taking Katsumi hostage and ep 2 from Claw through the Jabberwock's first activation (ja-WP: Claw is half-killed by the awakened Jabberwock arm) to a next-day talk about Hayato's past. No page I could read says where ch 3 ends or whether ep 2's closing talk is the end of ch 4 or the opening of ch 5 暴走, so neither ch 3's share in ep 2 nor whether ch 4 is whole can be sized. The stored sentence's author (batch 17) meant 'opens on the tail of ch 3', but that is our note, not a source.",
+   "confidence": null,
+   "sources": [
+    {
+     "url": "https://www.shogakukan.co.jp/books/09124881",
+     "quote": "▼第３話／共振▼第４話／発動▼第５話／暴走",
+     "shows": "ch 3 is 共振 (ep 1's title) and ch 4 is 発動 (ep 2's title); ch 5 is 暴走 (Takeshi, ep 3)",
+     "lineage": "Shogakukan (publisher), vol 1 contents"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+     "quote": "Katsumi is soon taken hostage by a member of the Egrigori named Claw.",
+     "shows": "ep 1's synopsis ends on Claw seizing Katsumi",
+     "lineage": "en.wikipedia episode table"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+     "quote": "which autonomously flings Claw into the ground ... The next day, Ryo and Katsumi learn that Hayato's village friends and family were killed by the Egrigori ten years ago",
+     "shows": "ep 2 holds the Claw fight, the Jabberwock's activation and a next-day exposition scene whose chapter (4 or 5) no source names",
+     "lineage": "en.wikipedia episode table"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/ARMSの登場人物",
+     "quote": "エグリゴリの人間を狩っていた隼人を狙うが、覚醒したジャバウォックの腕に半殺しにされる。",
+     "shows": "the manga's Claw fight ends with the Jabberwock's awakening (chapter not given)",
+     "lineage": "ja.wikipedia character article"
+    }
+   ],
+   "sentence_after": null,
+   "reading": null,
+   "repairs": [],
+   "could_not_reach": [
+    {
+     "before": "web search results for ARMS vol 1 chapter summaries",
+     "refused": "https://honto.jp/ebook/pd_10210292_094.html (and https://honto.jp/robots.txt): 'Access Denied'",
+     "would_show": "honto's per-chapter (話売り) ARMS listings, which may carry a per-chapter description of ch 3 and ch 4"
+    },
+    {
+     "before": "web search results for ARMS vol 1 chapter summaries",
+     "refused": "https://www.cmoa.jp/robots.txt: an access-restriction notice (アクセス制限のお知らせ)",
+     "would_show": "cmoa's ARMS volume pages"
+    },
+    {
+     "before": "web search results for the Viz Project Arms issues",
+     "refused": "https://www.mycomicshop.com/robots.txt: an Incapsula bot challenge",
+     "would_show": "per-issue blurbs of Viz's monthly Project Arms Part 1 comics, which split vol 1 into a few chapters an issue"
+    },
+    {
+     "before": "https://www.mycomicshop.com/robots.txt",
+     "refused": "https://www.comics.org/robots.txt: a Cloudflare 'Just a moment' challenge",
+     "would_show": "Grand Comics Database story records for the Viz issues (chapter titles and synopses)"
+    }
+   ],
+   "for_sean": "Reading the vol-1 pages settles it: where ch 3 共振 ends (at Claw's hostage-taking, or later in the fight) and whether ch 4 発動 closes on the Jabberwock's activation or runs on to the next-day talk about Hayato's past that ends ep 2. A person with the tankōbon (or Shogakukan's サンデーうぇぶり free read) can check pp. of ch 3-5 in a few minutes. MangaDex's page images sit under api.mangadex.org/at-home/, which that host's robots.txt disallows for every agent, so I did not read them."
+  },
+  {
+   "episode": 42,
+   "sentence": "139-154",
+   "question": "Is 139-154 ep 42's own run? The abridged note on 121-154 says the chapters 'are compressed into three episodes and partly re-ordered' and 'Interior chapter boundaries in this stretch are not individually attestable', so START 139 is an approximate sub-bound; if it holds, each chapter is shortened.",
+   "answer": "could_not_settle",
+   "finding": "Ep 42 is the Alice-backstory episode, and Shogakukan's vol-14 blurb puts Alice's escape attempt and the shooting in vol 14's 第1話 (ch 144), the beat en-WP's ep-42 synopsis carries, so ep 42 reaches at least ch 144; its opening (the blue roses, Alice's growing up) matches vol 13's closing titles 誕生/成長/青花 (ch 141-143) by title only. But the stored END 154 looks too far: the backstory's close, Black becoming the first successful ARMS and razing the lab, opens ep 43 by en-WP, and Samuel handing the four cores to Blue (Edwau; vol 14's ch 151 is titled 少年～エドワウ～) is recalled only in ep 48. No source gives chapter-by-chapter content for ch 139-140 or ch 145-154, so neither the START nor where vol 14 splits between eps 42, 43 and 48 can be pinned, nor whether each chapter is shortened.",
+   "confidence": null,
+   "sources": [
+    {
+     "url": "https://www.shogakukan.co.jp/books/09124894",
+     "quote": "アリスはアザゼルに施設から抜け出すベストポイントを聞き、実験体の少年たちを連れて脱走を試みる。…そしてその直後、アリスや少年たちは射殺されてしまう…（第１話）。 / ▼第８話／少年～エドワウ～▼第９話／金枝～ゴールデン・バウ～▼第10話／肖像～イコン～▼第11話／超絶～トランセンデンス～ (Shogakukan's book pages carry the blurb inside the page's data-page JSON, \\u-escaped; the 'promo_contents' field of props.book)",
+     "shows": "Alice's escape attempt and the shooting are vol 14's first chapter = ch 144 (vol 14 = ch 144-154); ch 151 is about the boy Edwau",
+     "lineage": "Shogakukan (publisher), vol 14 blurb and contents"
+    },
+    {
+     "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784091248947",
+     "quote": "アリスはアザゼルに施設から抜け出すベストポイントを聞き、実験体の少年たちを連れて脱走を試みる。だが、その教えられた場所にはキースたちがいた。",
+     "shows": "the same publisher text (one lineage with Shogakukan's page), readable as plain text",
+     "lineage": "Shogakukan (publisher) via Kinokuniya's 出版社内容情報"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+     "quote": "Alice ran into the gunfire and was left unconscious, then Azazel angrily broke out of the chamber and wreaked havoc. Azazel fused with Alice, becoming the four parts of the original ARMS technology",
+     "shows": "ep 42 carries ch 144's shooting and runs on into Azazel's fusion with Alice",
+     "lineage": "en.wikipedia episode table"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+     "quote": "When Black became the first successful clone to be implanted with ARMS technology, he set out to destroy the research laboratory and carry out Alice's will",
+     "shows": "the Keith-series origin that closes the manga's flashback opens ep 43, not ep 42",
+     "lineage": "en.wikipedia episode table"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+     "quote": "Samuel recalls when he first entrusted the four parts of the ARMS technology to Blue long ago.",
+     "shows": "the hand-over of the cores to Blue is told in ep 48",
+     "lineage": "en.wikipedia episode table"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/ARMSの登場人物",
+     "quote": "高槻巌がエグリゴリの研究所に侵入した際、ティリングハーストの裏切りにより4つのオリジナルARMSコアとコアへの適合者の情報と共に巌に託された",
+     "shows": "in the manga the boy Edwau (Keith Blue) is the one given the cores, the subject of ch 151's title",
+     "lineage": "ja.wikipedia character article"
+    }
+   ],
+   "sentence_after": null,
+   "reading": null,
+   "repairs": [],
+   "could_not_reach": [],
+   "for_sean": "Ep 42's span cannot be pinned without chapter-level content for ch 139-140 and 145-154, which no page I could read gives (no fan wiki exists for this manga; the publisher's blurbs size only each volume's first chapter). The pages of vol 13-14 settle it: where Alice's story hands over to the Keith-series origin (ch ~149-154), which then belongs to ep 43 (whose stored '155-161' would also change) and, for the Blue hand-over, to ep 48. Until then, ep 42's END 154 is likely too far and ep 43's START 155 too late, but I propose no repair because no source names the chapter."
+  },
+  {
+   "episode": 48,
+   "sentence": "~178-185, 191-192 (186-190 relocated to ep 44)",
+   "question": "What are the chapters of \"~178-185\" (approximate span), and does ep 48 take 178-185 whole before 191-192?",
+   "answer": "could_not_settle",
+   "finding": "No: ep 48 does not take 178-185 whole. Shogakukan's vol-17 contents and blurb put the Keith Silver fight (ch 180 銀光～シルバー～ and ch 181 戦鬼～マッドハッター～ through 183) inside the Karion Tower, but the anime killed Silver at Gallows Bell (en-WP eps 34-35), and ep 48 has no Silver. 191-192 stand: vol 18's titles 神卵～ハンプティ・ダンプティ～ and 転移～テレポーテーション～ and its blurb (Green falls to Humpty Dumpty, then teleports Ryo to Black and Katsumi) match en-WP's close of ep 48. What remains of 177-185 in ep 48 is the tower's collapse (Huey's death, Samuel's fatal wound shielding Al, his end before Iwao), and no source gives the chapter of any of those beats, so the approximate span cannot be turned into chapters.",
+   "confidence": null,
+   "sources": [
+    {
+     "url": "https://www.shogakukan.co.jp/books/09124897",
+     "quote": "▼第４話／銀光～シルバー～▼第５話／戦鬼～マッドハッター～▼第６話／溶融～メルトダウン～▼第７話／炎熱～バーニング～▼第８話／予言～プロフェシー～▼第９話／宿命～ディスティニー～ … ●本巻の特徴／涼と隼人は、キース・シルバーと対決。戦えば戦うほど、無限にその力を進化させるシルバーを、涼は死闘の末に倒す。カリヨンタワーは崩壊するが、 (Shogakukan's book pages carry the blurb inside the page's data-page JSON, \\u-escaped; the 'promo_contents' field of props.book)",
+     "shows": "ch 180-183 (vol 17 = ch 177-187) are the Silver fight; the tower collapses after it",
+     "lineage": "Shogakukan (publisher), vol 17 contents and blurb"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+     "quote": "Violet takes over command of Epsilon after the death of Silver.",
+     "shows": "the anime's Silver dies at Gallows Bell (ep 34; stated in ep 35), so the Karion Silver fight is not in ep 48",
+     "lineage": "en.wikipedia episode table"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/ARMSの登場人物",
+     "quote": "カリヨンタワー内での戦闘において部下を皆殺しにした後に涼との最終決戦に挑む",
+     "shows": "in the manga Silver's last fight is inside the Karion Tower",
+     "lineage": "ja.wikipedia character article"
+    },
+    {
+     "url": "https://www.shogakukan.co.jp/books/09124898",
+     "quote": "一方、グリーンはブラックに反発。プログラム・ジャバウォックを止めようとするが、ブラックのARMS「ハンプティ・ダンプティ」の餌食となってしまった。涼の前に現れたグリーンは最後の力をふりしぼって、涼をブラックと、捕らわれているカツミの元へ空間転移させる。 (Shogakukan's book pages carry the blurb inside the page's data-page JSON, \\u-escaped; the 'promo_contents' field of props.book)",
+     "shows": "Green's fall to Humpty Dumpty and his teleport of Ryo are vol 18 material (ch 191 神卵～ハンプティ・ダンプティ～, ch 192 転移～テレポーテーション～ by the vol-18 contents on Kinokuniya)",
+     "lineage": "Shogakukan (publisher), vol 18 blurb"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+     "quote": "Green is stabbed by Black right in front of Katsumi",
+     "shows": "ep 48 closes on ch 191-192's beats",
+     "lineage": "en.wikipedia episode table"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Project_ARMS",
+     "quote": "Huey is crushed under the rubble",
+     "shows": "ep 48 carries Huey's end in the collapse; ja-WP has the manga's Huey die with the tower's collapse (最後まで戦うことを選択してカリヨンタワーの崩壊と共に死亡), chapter not given",
+     "lineage": "en.wikipedia episode table"
+    },
+    {
+     "url": "https://ja.wikipedia.org/wiki/ARMSの登場人物",
+     "quote": "建物の爆発からアルを庇って致命傷を負い",
+     "shows": "Samuel's fatal wound shielding Al is manga material ep 48 carries; no source names its chapter",
+     "lineage": "ja.wikipedia character article"
+    }
+   ],
+   "sentence_after": null,
+   "reading": null,
+   "repairs": [],
+   "could_not_reach": [],
+   "for_sean": "What is proven: 191-192 stand and 186-190 stay relocated to ep 44; 180-183 (the Silver fight) are not in ep 48. What is not: which of 177-179 and 184-185 hold the collapse beats ep 48 carries (Huey's death, Samuel's fatal wound and death before Iwao, Black's Pandora's-box line). The vol-17 pages settle it; a person with the tankōbon can check ch 178 死生 and ch 184-185 予言/宿命. Ep 48 also tells Samuel's hand-over of the cores to Blue, a vol-14 flashback (see ep 42), whose chapter is equally unpinned."
+  }
+ ],
+ "flags_for_sean": []
+}
