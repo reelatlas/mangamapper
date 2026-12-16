@@ -10,7 +10,13 @@ import {
   checkReading,
   couldName,
   extentsByPages,
+  hasWords,
+  manifestOf,
   namesOf,
+  packetFiles,
+  readPacketFolder,
+  readReadingFolder,
+  seriesOfFile,
   stretchOf,
   volumesWritten,
   readPacketSource,
@@ -32,23 +38,24 @@ const positions = (series: string, ps: Pos[]): PacketSource['positions'] =>
 const episodes = (series: string, n: number): PacketSource['episodes'] =>
   Array.from({ length: n }, (_, i) => ({ series_id: series, number: i + 1, title: `Episode ${i + 1}`, type: 'canon' }));
 
-/** s1: ep 1 plain (converts), ep 2 worded (waits), ep 3 no sentence, ep 4 shares 5 with ep 5 (waits, partner 5),
- * ep 5 lists 5 below its START (waits), ep 6 plain; s2: ep 1 worded (waits), ep 2 a writer outside the table's words
- * (no packet entry, counted), ep 3 plain; nov: a novel, so every list waits for RM80 and has no packet */
+/** s1: ep 1 plain (converts), ep 2 worded (waits), ep 3 no sentence, ep 4 plain and shares 5 with ep 5 (waits; its
+ * partner's words send it to an agent), ep 5 worded (waits), ep 6 plain, ep 7 plain outside its START with no partner
+ * (waits, but no agent reads it: plain.json); s2: ep 1 worded (waits), ep 2 a writer outside the table's words (no
+ * packet entry, counted), ep 3 plain; nov: a novel, so every list waits for RM80 and has no packet */
 const SOURCE: PacketSource = {
   positions: [
-    ...positions('s1', [[1, '1-2', 1, 2], [2, '3 (most)', 3, 3, 'manual'], [3, null, null, null], [4, '4-5', 4, 5], [5, '5-6', 6, 6], [6, '7', 7, 7]]),
+    ...positions('s1', [[1, '1-2', 1, 2], [2, '3 (most)', 3, 3, 'manual'], [3, null, null, null], [4, '4-5', 4, 5], [5, '5-6 (start of 6)', 6, 6], [6, '7', 7, 7], [7, '9', 8, 8]]),
     ...positions('s2', [[1, '9 (half)', 9, 9, 'manual'], [2, '10', 10, 10, 'scraper'], [3, '11', 11, 11]]),
     ...positions('nov', [[1, '1', 1, 1]]),
   ],
   series: [{ id: 's1', title: 'Series One', source_type: 'manga' }, { id: 's2', title: 'Series Two', source_type: 'manga' }, { id: 'nov', title: 'A Novel', source_type: 'light_novel' }],
-  episodes: [...episodes('s1', 6), ...episodes('s2', 3), ...episodes('nov', 1)],
+  episodes: [...episodes('s1', 7), ...episodes('s2', 3), ...episodes('nov', 1)],
   notes: [{ series_id: 's1', episode: 2, kind: 'partial', chapters: '3', note: 'most of 3' }, { series_id: 's1', episode: 1, kind: 'divergence', chapters: null, note: 'x' }],
 };
 
 const list = (episode: number, sentence: string, o: Partial<PacketList> = {}): PacketList => ({
   episode, episode_title: null, episode_type: 'canon', sentence, wait: 'worded_entry', why: null, writer: 'manual', start: null, end: null,
-  notes: [], before: [], after: [], partners: [], ...o,
+  notes: [], before: [], after: [], partners: [], partners_more: 0, ...o,
 });
 const packet = (lists: PacketList[], series_id = 'wt'): Packet => ({ series_id, title: null, source_type: 'manga', lists });
 const row = (chapter: number | null, read_from: string, o: Partial<ReadingRow> = {}): ReadingRow => ({
@@ -102,7 +109,7 @@ describe('the packet', () => {
     expect(PACKET_REASONS).not.toContain('unknown_writer');
     const { packets } = buildPackets(SOURCE);
     expect(packets.map((p) => p.series_id)).toEqual(['s1', 's2']);
-    expect(packets[0].lists.map((l) => [l.episode, l.wait])).toEqual([[2, 'worded_entry'], [4, 'shared_chapter'], [5, 'outside_start_end']]);
+    expect(packets[0].lists.map((l) => [l.episode, l.wait])).toEqual([[2, 'worded_entry'], [4, 'shared_chapter'], [5, 'worded_entry']]); // ep 7 is plain, with no worded partner
     expect(packets[1].lists.map((l) => [l.episode, l.wait])).toEqual([[1, 'worded_entry']]); // ep 2's writer is outside the table's words
   });
 
@@ -119,9 +126,10 @@ describe('the packet', () => {
       { episode: 3, episode_type: 'canon', sentence: null, start: null, end: null },
     ]);
     expect(ep4.after.map((x) => x.episode)).toEqual([5, 6]);
-    expect(ep4.partners).toEqual([{ episode: 5, episode_type: 'canon', sentence: '5-6', start: 6, end: 6 }]);
+    expect(ep4.partners).toEqual([{ episode: 5, episode_type: 'canon', sentence: '5-6 (start of 6)', start: 6, end: 6, common: [5] }]);
+    expect(ep4.partners_more).toBe(0);
     expect(ep4.why).toBe('5, also ep 5');
-    expect(ep5).toMatchObject({ why: '5 outside 6 to 6', partners: [], notes: [] });
+    expect(ep5).toMatchObject({ why: '5-6 (start of 6)', partners: [{ episode: 4, common: [5] }], notes: [] });
   });
 
   it('writes the index: every series with its lists by reason', () => {
@@ -130,14 +138,16 @@ describe('the packet', () => {
     expect(buildPackets(SOURCE).index).toEqual({
       series: 2,
       lists: 4,
-      by_reason: { ...none, worded_entry: 2, shared_chapter: 1, outside_start_end: 1 },
+      by_reason: { ...none, worded_entry: 3, shared_chapter: 1 },
       every_series: [
-        { series_id: 's1', title: 'Series One', lists: 3, by_reason: { ...none, worded_entry: 1, shared_chapter: 1, outside_start_end: 1 } },
+        { series_id: 's1', title: 'Series One', lists: 3, by_reason: { ...none, worded_entry: 2, shared_chapter: 1 } },
         { series_id: 's2', title: 'Series Two', lists: 1, by_reason: { ...none, worded_entry: 1 } },
       ],
       left_out_work_not_stored: [{ series_id: 'nov', lists: 1 }],
       left_out_unknown_writer: 1,
+      left_out_plain: { ...none, outside_start_end: 1 },
     });
+    expect(buildPackets(SOURCE).plain).toEqual([{ series_id: 's1', episode: 7, sentence: '9', wait: 'outside_start_end', start: 8, end: 8, partners: [], partners_more: 0 }]);
   });
 
   it('gives a series not counted in chapters no packet, whatever its lists wait for, and names it in the index', () => {
@@ -162,6 +172,73 @@ describe('the packet', () => {
     expect(narrowed.packets.map((p) => p.series_id)).toEqual(['s1']);
     expect(narrowed.packets).toEqual(buildPackets(SOURCE).packets.filter((p) => p.series_id === 's1'));
     expect(narrowed.index).toMatchObject({ series: 1, lists: 3, left_out_unknown_writer: 0 });
+  });
+});
+
+describe('builder Y: the packets (decisions 10 to 12)', () => {
+  /** one series: ep 20 worded and waiting; 15 other positions name 50 at distances 1 to 15 (alternating sides), one
+   * names it only as a page (no partner), and one far off names it after words */
+  const big = (): PacketSource => {
+    const ps: Pos[] = [[20, '49, 50 (start)', 49, 50]];
+    for (let d = 1; d <= 15; d++) ps.push([d % 2 ? 20 - (d + 1) / 2 : 20 + d / 2, d === 2 ? '50-51' : `${50 + d}, 50`, null, null]);
+    ps.push([60, '10 (p.50)', 10, 10], [61, '90 (+ a ch 50 flashback)', 90, 90]);
+    return { positions: positions('b', ps), series: [{ id: 'b', title: 'B', source_type: 'manga' }], episodes: episodes('b', 61), notes: [] };
+  };
+  it('10: partners by the places, nearest episode first, at most twelve, each with the chapters in common', () => {
+    const l = buildPackets(big()).packets[0].lists.find((x) => x.episode === 20)!;
+    expect(l.partners.map((x) => x.episode)).toEqual([19, 21, 18, 22, 17, 23, 16, 24, 15, 25, 14, 26]);
+    expect(l.partners_more).toBe(4); // 13, 27, 12 and 61; never 60, whose 50 is a page
+    expect(l.partners[1]).toEqual({ episode: 21, episode_type: 'canon', sentence: '50-51', start: null, end: null, common: [50] });
+    expect(l.partners.every((x) => x.common.includes(50))).toBe(true);
+  });
+  it('10: a neighbor that names the same chapter is a partner, whatever reason the converter gave the list first', () => {
+    const src: PacketSource = { positions: positions('n', [[1, '5 (most)', 5, 5], [2, '5-6', 7, 7]]), series: [{ id: 'n', title: null, source_type: 'manga' }], episodes: episodes('n', 2), notes: [] };
+    const [p] = buildPackets(src).packets;
+    expect(p.lists.map((l) => [l.episode, l.wait, l.partners.map((x) => [x.episode, x.common])])).toEqual([[1, 'worded_entry', [[2, [5]]]], [2, 'outside_start_end', [[1, [5]]]]]);
+  });
+  it('11: words are anything but digits, spaces, commas, dots, hyphens and en dashes', () => {
+    expect(['12-13, 14', '12–13', '12.5', ' 7 ,8'].map(hasWords)).toEqual([false, false, false, false]);
+    expect(['12—13', '12 (p.3)', '12a', '12~13', '12/13', null].map(hasWords)).toEqual([true, true, true, true, true, false]);
+  });
+  it('11: a plain list goes to an agent only with a worded partner; the rest wait in plain.json, counted by reason', () => {
+    const src: PacketSource = { positions: positions('q', [[1, '3-5', 3, 5], [2, '4-6', 4, 6], [3, '8 (half)', 8, 8], [4, '8, 9', 8, 9]]), series: [{ id: 'q', title: null, source_type: 'manga' }], episodes: episodes('q', 4), notes: [] };
+    const { packets, plain, index } = buildPackets(src);
+    expect(packets[0].lists.map((l) => l.episode)).toEqual([3, 4]);
+    expect(plain.map((x) => [x.episode, x.wait, x.partners.map((y) => y.episode)])).toEqual([[1, 'shared_chapter', [2]], [2, 'shared_chapter', [1]]]);
+    expect(index.left_out_plain.shared_chapter).toBe(2);
+    expect(index.lists).toBe(2);
+  });
+  it('12: a series with more lists than the most is written as parts, each a packet of its own', () => {
+    const lists = Array.from({ length: 130 }, (_, i) => list(i + 1, String(i + 1)));
+    const files = packetFiles([packet(lists.slice(0, 10), 'a'), packet(lists, 'big'), packet(lists.slice(0, 60), 'c')], 60);
+    expect(files.map((f) => [f.name, f.packet.series_id, f.packet.lists.length])).toEqual([['a', 'a', 10], ['big.part-1', 'big', 44], ['big.part-2', 'big', 44], ['big.part-3', 'big', 42], ['c', 'c', 60]]);
+    expect(files.slice(1, 4).flatMap((f) => f.packet.lists.map((l) => l.episode))).toEqual(lists.map((l) => l.episode));
+    expect(seriesOfFile('big.part-3')).toBe('big');
+    expect(seriesOfFile('a.part')).toBe('a.part');
+    expect(() => packetFiles([], 0)).toThrow(/--max-lists/);
+  });
+  it('12: the manifest packs the files into batches of at most N lists, in series order', () => {
+    const lists = (n: number) => Array.from({ length: n }, (_, i) => list(i + 1, String(i + 1)));
+    const files = packetFiles([packet(lists(10), 'a'), packet(lists(130), 'big'), packet(lists(5), 'c'), packet(lists(60), 'd')], 60);
+    expect(manifestOf(files, 60)).toEqual({
+      max_lists: 60, files: 6, lists: 205,
+      batches: [['a.json', 'big.part-1.json'], ['big.part-2.json'], ['big.part-3.json', 'c.json'], ['d.json']],
+    });
+  });
+  it('12: a reading is named as its packet file is, and --series covers every part', () => {
+    const parts = packetFiles([packet([list(1, '7'), list(2, '8')], 'big')], 1);
+    const r = (ep: number, c: number): Reading => ({ series_id: 'big', lists: [answer(ep, String(c), [row(c, String(c))])] });
+    const ok = checkFolders(parts, [{ name: 'big.part-1', path: 'r/big.part-1.json', json: r(1, 7) }, { name: 'big.part-2', path: 'r/big.part-2.json', json: r(2, 8) }], new Set(['big']));
+    expect(ok).toEqual({ ok: true, lines: ['ok   big.part-1 ep 1', 'ok   big.part-2 ep 2', '2 lists: 2 ok, 0 failed'] });
+    const wrong = checkFolders(parts, [{ name: 'big', path: 'r/big.json', json: r(1, 7) }]);
+    expect(wrong.lines).toEqual(['FAIL big.part-1: no reading (1 lists)', 'FAIL big.part-2: no reading (1 lists)', 'FAIL big: r/big.json has no packet', '2 lists: 0 ok, 2 failed']);
+  });
+  it('the folders are read by name, the index, the manifest and plain.json set aside', () => {
+    const disk: Record<string, string> = { 'p/a.json': JSON.stringify(packet([], 'a')), 'p/index.json': '{}', 'p/manifest.json': '{}', 'p/plain.json': '[]', 'p/notes.txt': 'x', 'r/a.json': '{"series_id":"a"', 'r/b.part-1.json': '{}' };
+    const io = { files: (dir: string) => Object.keys(disk).filter((k) => k.startsWith(`${dir}/`)).map((k) => k.slice(dir.length + 1)), text: (path: string) => disk[path] };
+    expect(readPacketFolder(io, 'p').map((f) => f.name)).toEqual(['a']);
+    const rs = readReadingFolder(io, 'r');
+    expect(rs.map((x) => [x.name, x.error === undefined])).toEqual([['a', false], ['b.part-1', true]]);
   });
 });
 
@@ -536,24 +613,25 @@ describe('builder Y: five pages or fewer is the lib\'s (decision 9)', () => {
 });
 
 describe('the check over two folders', () => {
-  const p2 = packet([list(1, '7')], 'two');
+  const p2 = { name: 'two', packet: packet([list(1, '7')], 'two') };
+  const wtFile = () => ({ name: 'wt', packet: wtPacket() });
   const r2: Reading = { series_id: 'two', lists: [answer(1, '7', [row(7, '7')])] };
   it('prints a line a list, and the count', () => {
-    const { lines, ok } = checkFolders([wtPacket(), p2], [{ series_id: 'wt', path: 'r/wt.json', json: wtReading() }, { series_id: 'two', path: 'r/two.json', json: r2 }]);
+    const { lines, ok } = checkFolders([wtFile(), p2], [{ name: 'wt', path: 'r/wt.json', json: wtReading() }, { name: 'two', path: 'r/two.json', json: r2 }]);
     expect(ok).toBe(true);
     expect(lines).toEqual(['ok   wt ep 85', 'ok   two ep 1', '2 lists: 2 ok, 0 failed']);
   });
   it('fails a list, a packet with no reading, a reading with no packet, and a file that cannot be read', () => {
     const bad = wtReading(); bad.lists[0].sentence = 'x';
-    const { lines, ok } = checkFolders([wtPacket(), p2], [{ series_id: 'wt', path: 'r/wt.json', json: bad }, { series_id: 'ghost', path: 'r/ghost.json', json: {} }]);
+    const { lines, ok } = checkFolders([wtFile(), p2], [{ name: 'wt', path: 'r/wt.json', json: bad }, { name: 'ghost', path: 'r/ghost.json', json: {} }]);
     expect(ok).toBe(false);
     expect(lines[0]).toMatch(/^FAIL wt ep 85: sentence differs/);
     expect(lines.slice(1)).toEqual(['FAIL two: no reading (1 lists)', 'FAIL ghost: r/ghost.json has no packet', '2 lists: 0 ok, 2 failed']);
-    const unreadable = checkFolders([p2], [{ series_id: 'two', path: 'r/two.json', error: 'Unexpected token' }]);
+    const unreadable = checkFolders([p2], [{ name: 'two', path: 'r/two.json', error: 'Unexpected token' }]);
     expect(unreadable).toEqual({ ok: false, lines: ['FAIL two: r/two.json cannot be read: Unexpected token', '1 lists: 0 ok, 1 failed'] });
   });
   it('narrows to the named series', () => {
-    const { lines, ok } = checkFolders([wtPacket(), p2], [{ series_id: 'two', path: 'r/two.json', json: r2 }], new Set(['two']));
+    const { lines, ok } = checkFolders([wtFile(), p2], [{ name: 'two', path: 'r/two.json', json: r2 }], new Set(['two']));
     expect(ok).toBe(true);
     expect(lines).toEqual(['ok   two ep 1', '1 lists: 1 ok, 0 failed']);
   });

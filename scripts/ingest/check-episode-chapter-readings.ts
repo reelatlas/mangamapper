@@ -3,14 +3,14 @@
 // `FAIL` with the rule it broke, in words the agent can act on) and exits nonzero on any failure. Reads two folders
 // and nothing else: no database, no network. An EVENT entry: run by the session on each wave of readings, before any
 // reading is turned into rows.
-//   --packets <folder>   episode-chapter-packets.ts's output (index.json is skipped)
-//   --readings <folder>  one <series_id>.json a series, the reading of its packet
+//   --packets <folder>   episode-chapter-packets.ts's output (index.json, manifest.json and plain.json are skipped)
+//   --readings <folder>  one file a packet file, named as it is (<series_id>.json, or <series_id>.part-<n>.json for a
+//                        series written in parts), the reading of that packet
 //   --series a,b         only these series (else every packet needs a reading, and every reading a packet)
 //   npx tsx scripts/ingest/check-episode-chapter-readings.ts --packets <folder> --readings <folder>
 
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
-import { basename, join } from 'node:path';
-import { checkFolders, type Packet, type ReadingFile } from './lib/episode-chapter-readings';
+import { checkFolders, readPacketFolder, readReadingFolder, type FolderReader } from './lib/episode-chapter-readings';
 
 const NAME = '[check-episode-chapter-readings]';
 
@@ -21,7 +21,7 @@ function flag(name: string): string | null {
   return v && !v.startsWith('--') ? v : '';
 }
 
-const jsonFiles = (dir: string) => readdirSync(dir).filter((f) => f.endsWith('.json') && f !== 'index.json').sort();
+const io: FolderReader = { files: (dir) => readdirSync(dir), text: (path) => readFileSync(path, 'utf8') };
 
 function main() {
   const packetsDir = flag('--packets'), readingsDir = flag('--readings'), series = flag('--series');
@@ -30,12 +30,7 @@ function main() {
   }
   if (series === '') { console.error(`${NAME} refused: --series needs a comma-separated list of series ids`); process.exitCode = 2; return; }
   const only = series ? new Set(series.split(',').map((s) => s.trim()).filter(Boolean)) : undefined;
-  const packets: Packet[] = jsonFiles(packetsDir).map((f) => JSON.parse(readFileSync(join(packetsDir, f), 'utf8')) as Packet);
-  const readings: ReadingFile[] = jsonFiles(readingsDir).map((f) => {
-    const path = join(readingsDir, f), series_id = basename(f, '.json');
-    try { return { series_id, path, json: JSON.parse(readFileSync(path, 'utf8')) as unknown }; } catch (e) { return { series_id, path, error: (e as Error).message }; }
-  });
-  const { lines, ok } = checkFolders(packets, readings, only);
+  const { lines, ok } = checkFolders(readPacketFolder(io, packetsDir!), readReadingFolder(io, readingsDir!), only);
   for (const l of lines) console.log(l);
   if (!ok) process.exitCode = 1;
 }

@@ -192,7 +192,12 @@ file a series for every list the converter leaves waiting for a reading (every
 wait reason but `no_sentence` and `unknown_writer`, which `index.json` counts),
 and `index.json` with each series' lists by reason. A series whose source is not counted in chapters gets no packet, whatever
 its lists wait for: `index.json` names it in `left_out_work_not_stored` with its
-count of waiting lists, and the last line printed gives the total, until RM80. It reads the database and writes files only, and is
+count of waiting lists, and the last line printed gives the total, until RM80. A plain list (digits,
+spaces, commas, dots, hyphens and en dashes only) whose partners are plain too gets no packet entry:
+`index.json` counts them in `left_out_plain` and `plain.json` lists each, for the session's own ruling.
+`--max-lists N` (60) writes a longer series as parts (`<series>.part-1.json` and on) and
+`manifest.json` packs the files into batches of at most N lists, one agent a batch; a reading is named
+as its packet file is. It reads the database and writes files only, and is
 refused when the folder already holds a file. `check-episode-chapter-readings.ts
 --packets <folder> --readings <folder>` holds every reading to its packet,
 prints a line a list, and exits nonzero on any failure; it runs before any

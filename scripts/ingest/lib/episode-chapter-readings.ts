@@ -65,9 +65,17 @@ export type PacketList = {
   /** the two positions before it and the two after, nearest last and nearest first */
   before: PacketPosition[];
   after: PacketPosition[];
-  partners: PacketPosition[];
+  /** every other position of the series whose sentence names a chapter this sentence names, by the places (namesOf;
+   * builder Y, decision 10), nearest episode first, at most PARTNERS_SHOWN, each with the chapters in common */
+  partners: PacketPartner[];
+  /** how many more partners there are than are shown */
+  partners_more: number;
 };
+/** a partner: the position, and the chapters its sentence and the list's both name */
+export type PacketPartner = PacketPosition & { common: number[] };
 export type Packet = { series_id: string; title: string | null; source_type: string | null; lists: PacketList[] };
+/** a plain list with no worded partner (decision 11): no agent reads it; plain.json lists each for the session */
+export type PlainList = { series_id: string; episode: number; sentence: string; wait: WaitReason; start: number | null; end: number | null; partners: PacketPartner[]; partners_more: number };
 export type PacketIndexSeries = { series_id: string; title: string | null; lists: number; by_reason: Record<string, number> };
 /** `left_out_work_not_stored`: every series whose source is not counted in chapters (workNotStored), with its count of
  * waiting lists: none gets a packet, whatever reason the converter gave a list first, until my ruling on RM80 (which
@@ -81,7 +89,14 @@ export type PacketIndex = {
   /** lists whose position's writer is outside the table's words (unknown_writer): no packet entry, since no row can be
    * written for them; counted here so none is dropped silently */
   left_out_unknown_writer: number;
+  /** the plain lists with no worded partner, by reason (decision 11): no packet entry; plain.json lists each */
+  left_out_plain: Record<string, number>;
 };
+
+/** the most partners a list shows (decision 10); partners_more counts the rest */
+export const PARTNERS_SHOWN = 12;
+/** a sentence with words of its own: any character but digits, spaces, commas, dots, hyphens and en dashes (decision 11) */
+export const hasWords = (sentence: string | null): boolean => /[^0-9 ,.\-–]/.test(sentence ?? '');
 
 /** what the packets are made from: the four tables, as read */
 export type PacketSource = {
@@ -112,7 +127,8 @@ export async function readPacketSource(read: TableReader): Promise<PacketSource>
  * first reason, and is still left out): it is named in the index's left_out_work_not_stored with its waiting lists.
  * `only` narrows to the named series (the converter still sees every position of each, so a list waits exactly as it
  * does in the full run) */
-export function buildPackets(src: PacketSource, only?: ReadonlySet<string>): { packets: Packet[]; index: PacketIndex } {
+export function buildPackets(src: PacketSource, only?: ReadonlySet<string>): { packets: Packet[]; index: PacketIndex; plain: PlainList[] } {
+  const plain: PlainList[] = [];
   const seriesOf = new Map(src.series.map((s) => [s.id, s]));
   const episodesOf = new Map<string, Map<number, { title: string | null; type: string }>>();
   for (const e of src.episodes) episodesOf.set(e.series_id, (episodesOf.get(e.series_id) ?? new Map()).set(e.number, { title: e.title, type: e.type }));
@@ -142,11 +158,29 @@ export function buildPackets(src: PacketSource, only?: ReadonlySet<string>): { p
     const ordered = [...bySeries.get(id)!].sort((a, b) => a.episode - b.episode);
     const at = new Map(ordered.map((p, i) => [p.episode, i]));
     const position = (p: ConvertPosition): PacketPosition => ({ episode: p.episode, episode_type: eps.get(p.episode)?.type ?? null, sentence: p.chapters_adapted, start: p.start_chapter, end: p.chapter });
+    // decision 10: the partners by the places, one index of chapter → positions a series
+    const named = ordered.map((p) => (p.chapters_adapted === null ? [] : namesOf(p.chapters_adapted).named));
+    const holders = new Map<number, number[]>();
+    named.forEach((cs, i) => { for (const c of cs) holders.set(c, [...(holders.get(c) ?? []), i]); });
+    const partnersOf = (i: number): { all: { i: number; common: number[] }[]; shown: PacketPartner[]; more: number } => {
+      const common = new Map<number, number[]>();
+      for (const c of named[i]) for (const k of holders.get(c) ?? []) if (k !== i) common.set(k, [...(common.get(k) ?? []), c]);
+      const ep = ordered[i].episode;
+      const all = [...common].map(([k, cs]) => ({ i: k, common: cs })).sort((a, b) => Math.abs(ordered[a.i].episode - ep) - Math.abs(ordered[b.i].episode - ep) || ordered[a.i].episode - ordered[b.i].episode);
+      const shown = all.slice(0, PARTNERS_SHOWN).map((x) => ({ ...position(ordered[x.i]), common: x.common }));
+      return { all, shown, more: all.length - shown.length };
+    };
     const lists: PacketList[] = [];
     for (const l of conv.lists) {
       if (l.wait === UNKNOWN_WRITER && l.sentence !== null) unknownWriter++;
       if (!l.wait || !PACKET_REASONS.includes(l.wait) || l.sentence === null) continue;
       const i = at.get(l.episode)!, p = ordered[i];
+      const partners = partnersOf(i);
+      // decision 11: a plain list goes to an agent only where a partner's sentence has words
+      if (!hasWords(l.sentence) && !partners.all.some((x) => hasWords(ordered[x.i].chapters_adapted))) {
+        plain.push({ series_id: id, episode: l.episode, sentence: l.sentence, wait: l.wait, start: p.start_chapter, end: p.chapter, partners: partners.shown, partners_more: partners.more });
+        continue;
+      }
       lists.push({
         episode: l.episode,
         episode_title: eps.get(l.episode)?.title ?? null,
@@ -160,20 +194,51 @@ export function buildPackets(src: PacketSource, only?: ReadonlySet<string>): { p
         notes: notesOf.get(`${id}:${l.episode}`) ?? [],
         before: ordered.slice(Math.max(0, i - 2), i).map(position),
         after: ordered.slice(i + 1, i + 3).map(position),
-        partners: l.partners.map((e) => ordered[at.get(e)!]).filter(Boolean).map(position),
+        partners: partners.shown,
+        partners_more: partners.more,
       });
     }
     if (lists.length) packets.push({ series_id: id, title: seriesOf.get(id)?.title ?? null, source_type: seriesOf.get(id)?.source_type ?? null, lists });
   }
   const zero = () => Object.fromEntries(PACKET_REASONS.map((r) => [r, 0])) as Record<string, number>;
-  const index: PacketIndex = { series: packets.length, lists: 0, by_reason: zero(), every_series: [], left_out_work_not_stored: leftOut, left_out_unknown_writer: unknownWriter };
+  const index: PacketIndex = { series: packets.length, lists: 0, by_reason: zero(), every_series: [], left_out_work_not_stored: leftOut, left_out_unknown_writer: unknownWriter, left_out_plain: zero() };
+  for (const x of plain) index.left_out_plain[x.wait]++;
   for (const pk of packets) {
     const by = zero();
     for (const l of pk.lists) { by[l.wait]++; index.by_reason[l.wait]++; }
     index.lists += pk.lists.length;
     index.every_series.push({ series_id: pk.series_id, title: pk.title, lists: pk.lists.length, by_reason: by });
   }
-  return { packets, index };
+  return { packets, index, plain };
+}
+
+/** a packet as a file: its name (no `.json`) and what it holds */
+export type PacketFile = { name: string; packet: Packet };
+/** the files of the packet folder that are not packets */
+export const FOLDER_FILES = ['index.json', 'manifest.json', 'plain.json'] as const;
+/** the series a packet or a reading file is of, from its name: `<series>` or `<series>.part-<n>` */
+export const seriesOfFile = (name: string): string => name.replace(/\.part-\d+$/, '');
+/** decision 12: each packet as its files. A series with more than `maxLists` lists is written as parts, each a packet
+ * of its own, `<series>.part-1` and on, its lists in order and split as evenly as the count allows */
+export function packetFiles(packets: readonly Packet[], maxLists: number): PacketFile[] {
+  if (!Number.isInteger(maxLists) || maxLists < 1) throw new Error(`--max-lists must be a whole number from 1 up, not ${maxLists}`);
+  return packets.flatMap((p) => {
+    if (p.lists.length <= maxLists) return [{ name: p.series_id, packet: p }];
+    const parts = Math.ceil(p.lists.length / maxLists), size = Math.ceil(p.lists.length / parts);
+    return Array.from({ length: parts }, (_, k) => ({ name: `${p.series_id}.part-${k + 1}`, packet: { ...p, lists: p.lists.slice(k * size, (k + 1) * size) } }));
+  });
+}
+/** manifest.json: the packet files packed into batches of at most `maxLists` lists, in series order, each batch a list
+ * of file names (one agent a batch) */
+export type Manifest = { max_lists: number; files: number; lists: number; batches: string[][] };
+export function manifestOf(files: readonly PacketFile[], maxLists: number): Manifest {
+  const batches: string[][] = [];
+  let held = 0;
+  for (const f of files) {
+    const n = f.packet.lists.length;
+    if (batches.length && held + n <= maxLists) { batches[batches.length - 1].push(`${f.name}.json`); held += n; } else { batches.push([`${f.name}.json`]); held = n; }
+  }
+  return { max_lists: maxLists, files: files.length, lists: files.reduce((n, f) => n + f.packet.lists.length, 0), batches };
 }
 
 // ————————————————————————————————— the reading (the contract: RECORD.md ▸ "The shape of a reading")
@@ -463,29 +528,47 @@ export function checkReading(packet: Packet, reading: unknown): ReadingCheck {
   return done();
 }
 
-/** a reading's file as the script found it: its JSON, or why it could not be read */
-export type ReadingFile = { series_id: string; path: string; json?: unknown; error?: string };
+/** what the scripts read the two folders with (node:fs in a script, a fixture in a test) */
+export type FolderReader = { files(dir: string): string[]; text(path: string): string };
+const jsonNames = (io: FolderReader, dir: string) =>
+  io.files(dir).filter((f) => f.endsWith('.json') && !(FOLDER_FILES as readonly string[]).includes(f)).sort().map((f) => f.slice(0, -'.json'.length));
+/** the packet files of a folder (every `.json` but index, manifest and plain), each by its name */
+export function readPacketFolder(io: FolderReader, dir: string): PacketFile[] {
+  return jsonNames(io, dir).map((name) => ({ name, packet: JSON.parse(io.text(`${dir}/${name}.json`)) as Packet }));
+}
+/** the reading files of a folder, each by its name: its JSON, or why it could not be read */
+export function readReadingFolder(io: FolderReader, dir: string): ReadingFile[] {
+  return jsonNames(io, dir).map((name) => {
+    const path = `${dir}/${name}.json`;
+    try { return { name, path, json: JSON.parse(io.text(path)) as unknown }; } catch (e) { return { name, path, error: (e as Error).message }; }
+  });
+}
+
+/** a reading's file as the script found it, by its name (the packet file's: decision 12): its JSON, or why it could
+ * not be read */
+export type ReadingFile = { name: string; path: string; json?: unknown; error?: string };
 
 /** the script's lines: one a list (`ok` or `FAIL`), one a reading-wide failure, then the count; ok only when nothing
- * failed. Every packet needs a reading and every reading a packet, within `only` when it is given */
-export function checkFolders(packets: Packet[], readings: ReadingFile[], only?: ReadonlySet<string>): { lines: string[]; ok: boolean } {
+ * failed. A reading is matched to the packet file of its name (`<series>` or `<series>.part-<n>`); every packet needs a
+ * reading and every reading a packet, within `only` (series ids) when it is given */
+export function checkFolders(packets: readonly PacketFile[], readings: readonly ReadingFile[], only?: ReadonlySet<string>): { lines: string[]; ok: boolean } {
   const lines: string[] = [];
   let ok = true, good = 0, bad = 0;
-  const inScope = (id: string) => !only || only.has(id);
-  const byId = new Map(readings.filter((r) => inScope(r.series_id)).map((r) => [r.series_id, r]));
-  const packetIds = new Set(packets.map((p) => p.series_id));
-  for (const p of packets.filter((x) => inScope(x.series_id))) {
-    const r = byId.get(p.series_id);
-    if (!r) { ok = false; bad += p.lists.length; lines.push(`FAIL ${p.series_id}: no reading (${p.lists.length} lists)`); continue; }
-    if (r.error !== undefined) { ok = false; bad += p.lists.length; lines.push(`FAIL ${p.series_id}: ${r.path} cannot be read: ${r.error}`); continue; }
+  const inScope = (name: string) => !only || only.has(seriesOfFile(name));
+  const byName = new Map(readings.filter((r) => inScope(r.name)).map((r) => [r.name, r]));
+  const packetNames = new Set(packets.map((p) => p.name));
+  for (const { name, packet: p } of packets.filter((x) => inScope(x.name))) {
+    const r = byName.get(name);
+    if (!r) { ok = false; bad += p.lists.length; lines.push(`FAIL ${name}: no reading (${p.lists.length} lists)`); continue; }
+    if (r.error !== undefined) { ok = false; bad += p.lists.length; lines.push(`FAIL ${name}: ${r.path} cannot be read: ${r.error}`); continue; }
     const c = checkReading(p, r.json);
-    for (const f of c.failures) { ok = false; lines.push(`FAIL ${p.series_id}: ${f}`); }
+    for (const f of c.failures) { ok = false; lines.push(`FAIL ${name}: ${f}`); }
     for (const l of c.lists) {
-      const where = `${p.series_id} ep ${l.episode ?? '?'}`;
+      const where = `${name} ep ${l.episode ?? '?'}`;
       if (l.failures.length) { ok = false; bad++; lines.push(`FAIL ${where}: ${l.failures.join('; ')}`); } else { good++; lines.push(`ok   ${where}`); }
     }
   }
-  for (const r of byId.values()) if (!packetIds.has(r.series_id)) { ok = false; lines.push(`FAIL ${r.series_id}: ${r.path} has no packet`); }
+  for (const r of byName.values()) if (!packetNames.has(r.name)) { ok = false; lines.push(`FAIL ${r.name}: ${r.path} has no packet`); }
   lines.push(`${good + bad} lists: ${good} ok, ${bad} failed`);
   return { lines, ok };
 }
