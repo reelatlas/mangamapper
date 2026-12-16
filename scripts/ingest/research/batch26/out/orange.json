@@ -1,13 +1,13 @@
 {
  "series_id": "orange",
- "summary": "Not settled. The episode-level pages agree that ep 12 ends with Naho telling Kakeru to wait until Valentine's Day and that ep 13 opens on Valentine's Day and goes on to the 'last day' (Feb 15) and the time-capsule burial. No page I could read as a source describes chapter 21 (LETTER 21) from its first page to its last, so whether ep 13 has all of it, or only part, rests on forum posts (leads only). The chapter-level pages that would settle it refused: the fandom wiki answered a Cloudflare challenge, a vol-5 chapter-by-chapter review blog's robots file disallows all agents, and Random Curiosity's robots file disallows ClaudeBot. Under N35, the chapter numbering is LETTER 1-21 plus LAST LETTER (22).",
+ "summary": "Not settled. The episode-level pages (the licensor's synopses, en-WP) place all of Valentine's Day in ep 13, but no source I may use describes LETTER 21 itself. The fan wiki, read from the archive this pass, has no LETTER 21 page, and the only chapter-level words are a reading-club forum's (a lead). A read of chapter pages from MangaDex this pass went against its robots file and is withdrawn; nothing from it is used.",
  "lists": [
   {
    "episode": 13,
    "sentence": "21-22 (ch 21 = the Valentine's Day chapter, from its opening letter page; ch 22 = LAST LETTER, complete, through the time capsule burial)",
    "question": "Does ep 13 adapt ch 21 whole (its opening letter page being the chapter's first page), or only from that page on (a part)? The entry says 'ch 21 = the Valentine's Day chapter, from its opening letter page' and, by contrast, 'ch 22 = LAST LETTER, complete'.",
    "answer": "could_not_settle",
-   "finding": "The official site's synopsis and en-WP show the episodes only: ep 12 ends with Naho urging Kakeru to wait until Valentine's Day, and ep 13 opens on Valentine's Day and runs through Feb 15 to the time capsule. A WaniKani reading-club forum (a lead, not a source) gives LETTER 21 as vol 5 pp. 120-157, with Naho and Kakeru starting to go out, Ueda interfering and Suwa's 'another dream' line on p. 156, and puts the Bermuda Triangle future scene and Naho's outburst (ep 12's close) in LETTER 20. I tried fandom chapter pages, chapter-by-chapter volume reviews, e-book stores' per-chapter listings, Futabasha's pages and MangaDex, and no non-forum page I could read describes LETTER 21 from start to end.",
+   "finding": "The official site's synopses and en-WP show episodes only: ep 12 ends with Naho urging Kakeru to wait until Valentine's Day, and ep 13 opens on Valentine's Day and runs through the next day to the time-capsule burial. The fan wiki, read from the Internet Archive this pass, has a chapter page for Letter 1 only; its ep 13 page has no chapter field and its plot text is en-WP's. The only chapter-level words are the WaniKani reading club's (a forum, a lead only): LETTER 21 is vol 5 pp. 120-157, with Suwa's 'another dream' line on p. 156. No source I may use states what the chapter's first page is or that ep 13 has all of the chapter. Kinds tried: the licensor, en-WP, the fan wiki (archive), e-book stores, Futabasha's pages, review blogs (robots-refused), and the reading-club forum.",
    "confidence": null,
    "sources": [
     {
@@ -30,21 +30,27 @@
     },
     {
      "url": "https://community.wanikani.com/t/orange-chapter-21/59837",
-     "quote": "Letter 21 ... Page Numbers Page Count ... Letter 21 120 - 157 38 ... This chapter turned things around. Naho and Kakeru are going out together. Ueda-senpai tried to ruin things again. ... on page 156 (if I counted correctly) someone says それに俺には 叶えなきゃいけない 夢がもう１つ あるから！ ... This is Suwa saying he's fine with not pursuing Naho because he has another dream to pursue (soccer) .",
-     "shows": "LEAD ONLY (a forum): what readers say is in LETTER 21 and its page range in vol 5. It does not describe the chapter from start to end, and it is not a source under R3.",
-     "lineage": "WaniKani community book club (forum posts), read through Discourse's topic JSON (/t/59837.json)"
+     "quote": "Letter 21 120 - 157 38 ... This chapter turned things around. Naho and Kakeru are going out together. Ueda-senpai tried to ruin things again. ... We know what happens tomorrow. Kakeru will find his mother’s phone and the text/email she never sent. ... on page 156 (if I counted correctly) someone says それに俺には 叶えなきゃいけない 夢がもう１つ あるから！ ... This is Suwa saying he’s fine with not pursuing Naho because he has another dream to pursue (soccer) .",
+     "shows": "LEAD ONLY (a forum, not a source under R3): readers give LETTER 21 as vol 5 pp. 120-157 (38 pages), with Naho and Kakeru going out, Ueda's interference, and Suwa's 'another dream' line on p. 156, the day before 'tomorrow'. It says nothing about the chapter's first page and does not describe the chapter from start to end.",
+     "lineage": "WaniKani community book club (forum posts), read live through Discourse's topic JSON (/t/59837.json?print=true); the forum's robots file (User-agent: *) disallows /t/*/*.rss but not /t/<id>.json and names no Anthropic agent"
     },
     {
      "url": "https://community.wanikani.com/t/orange-chapter-20/59741",
      "quote": "Letter 20 87 - 119 33 ... So they gonna use the Bermuda Triangle. ... This is probably the loudest Naho has been in her entire life hahaha ... Also the boldest, you go girl!",
      "shows": "LEAD ONLY (a forum): the Bermuda Triangle future scene and Naho's outburst, both in ep 12 per en-WP, sit in LETTER 20, so LETTER 20 would close where ep 12 closes. Not a source under R3.",
-     "lineage": "WaniKani community book club (forum posts), read through Discourse's topic JSON (/t/59741.json)"
+     "lineage": "WaniKani community book club (forum posts), read live through Discourse's topic JSON (/t/59741.json); robots allows the path (see the chapter-21 entry)"
     },
     {
-     "url": "https://comic.k-manga.jp/title/73990/pv",
-     "quote": "ついに完結！『orange』第５巻発売！！収録作品『orange』第18話～最終話『春色アストロノート』最終話",
-     "shows": "Volume level only: vol 5 collects chapters 18 to the final chapter, so 21 and 22 are both in vol 5. It says nothing about the shares of a chapter.",
-     "lineage": "Futabasha's volume blurb as carried on the k-manga e-book store, plain fetch"
+     "url": "https://web.archive.org/web/20241102203458/https://orangetakanoichigo.fandom.com/wiki/Episode_13",
+     "quote": "LETTER 13 ... Plot Summary [ ] On Valentine's Day, Naho bakes a box of chocolates, but she struggles to deliver them to Kakeru. ... After they embrace, Kakeru asks Naho to give him the box of chocolates that was behind her back, while Suwa, Takako, Hagita and Azusa cheer from the sidelines. The next day, Naho offers to walk home with Kakeru ...",
+     "shows": "Events only, no chapter field: the wiki's ep 13 page carries no chapter, and its plot summary is en-WP's text (the same lineage as en-WP, not a second one).",
+     "lineage": "archive of orangetakanoichigo.fandom.com, captured 2024-11-02 (plain fetch of the capture's id_ address)"
+    },
+    {
+     "url": "https://web.archive.org/web/20211016075759/https://orangetakanoichigo.fandom.com/wiki/Category:Chapters",
+     "quote": "category-page__member-link\" title=\"Letter 1\">Letter 1 ... title=\"Volumes\">Volumes",
+     "shows": "The wiki's chapter category holds only Letter 1 and Volumes: it has no LETTER 21 page to read. Its Volumes page (captured 2021-05-10) lists 'Letter 17 ... Letter 22' under the fifth volume as bare names.",
+     "lineage": "archive of orangetakanoichigo.fandom.com, captured 2021-10-16 (plain fetch of the capture's id_ address)"
     }
    ],
    "sentence_after": null,
@@ -52,30 +58,32 @@
    "repairs": [],
    "could_not_reach": [
     {
-     "before": "none (my first fetch of the task; the series' fandom wiki was cited as a chapter table in the batch-20 verdict)",
+     "before": "https://web.archive.org/robots.txt (404, restricts nothing; my first request of this pass)",
      "refused": "https://orangetakanoichigo.fandom.com/robots.txt",
-     "would_show": "The wiki's chapter pages (e.g. LETTER 21), if it has them: a chapter summary to read against ep 13's summary. The host answered a Cloudflare 'Just a moment...' challenge to the robots file itself, so I read no page of it, live or archived. Batch 20 judged this wiki low quality, so it would be one lineage at most."
+     "would_show": "The live wiki's robots file. It answered 403 with a Cloudflare 'Just a moment...' challenge page, as in the first pass. I read the archive's capture of it instead (https://web.archive.org/web/20240729233537/https://orangetakanoichigo.fandom.com/robots.txt: no Anthropic agent named; GPTBot, PerplexityBot and others Disallow: /) and then the wiki's pages from the archive. They hold no LETTER 21 page."
     },
     {
-     "before": "WebSearch results for 'orange 高野苺 LETTER21 バレンタイン 感想' (the last page I had fetched was https://mechacomic.jp/books/77695, which shows unit labels only)",
+     "before": "WebSearch results for 'orange 高野苺 LETTER21 バレンタイン 感想' (first pass; not retried this pass)",
      "refused": "https://oshirukomoe.jugem.jp/robots.txt",
-     "would_show": "The vol-5 review the batch-20 verdict cited (https://oshirukomoe.jugem.jp/?eid=1661). It reads the volume's chapters in order, including バレンタイン opening on the letter page '2月14日'. Its robots file says 'User-agent: * Disallow: /', so I did not fetch the page."
+     "would_show": "A vol-5 review that reads the chapters in order. Its robots file says 'User-agent: * Disallow: /'. A robots refusal is not one of the archive's cases, so I did not read its capture."
     },
     {
-     "before": "WebSearch results for 'orange 5巻 感想 LETTER21', which listed https://randomc.net/?p=15629 ('LETTER 05')",
+     "before": "WebSearch results for 'orange 5巻 感想 LETTER21' (first pass; not retried)",
      "refused": "https://randomc.net/robots.txt",
-     "would_show": "Random Curiosity's per-episode reviews of orange, which may compare eps 12-13 with the manga. Its robots file names 'User-agent: ClaudeBot Disallow: /' and 'User-agent: anthropic-ai Disallow: /', a stop for that site."
+     "would_show": "Random Curiosity's per-episode reviews. Its robots file names 'User-agent: ClaudeBot Disallow: /' and 'User-agent: anthropic-ai Disallow: /', a stop for that site, live or archived."
     },
     {
-     "before": "https://comic-action.com/robots.txt",
+     "before": "https://comic-action.com/robots.txt (first pass)",
      "refused": "https://comic-action.com/episode/2550912965407070141",
-     "would_show": "Futabasha's webアクション chapter pages: the LAST LETTER page reads '公開終了しました' (no longer published), and buying it needs sign-in. Not a refusal of this agent, but no chapter text can be read there."
+     "would_show": "Futabasha's webアクション chapter page: '公開終了しました' and a sign-in to buy. Not a challenge, so not an archive case; no chapter text there."
     }
    ],
-   "for_sean": "One read of vol 5 settles it: LETTER 21 (WaniKani's reading group gives pp. 120-157 of the Futabasha tankobon; Seven Seas' Orange: The Complete Collection 2 in English), checked against ep 13. Does the chapter open on the 2/14 letter page and close on Valentine's Day with Suwa's 'another dream' line, and does ep 13 animate all of it? If so the sentence can read '21-22' with 21 whole; the parts of the stored wording are the sizing doubt. You could also open the fandom wiki's LETTER 21 page in your browser (it challenged the fetch) or the oshirukomoe vol-5 review (robots-disallowed to agents)."
+   "for_sean": "One read settles it: the printed volume 5, LETTER 21, pp. 120-157 (Futabasha tankobon; in English, Seven Seas' Orange: The Complete Collection 2). Does the chapter open and close on Valentine's Day (Feb 14), with nothing of it in ep 12? Then check it against ep 13. If so, the sentence reads '21-22' with 21 whole; if the chapter's first pages carry ep 12 material, 21 is a part from the 2/14 letter page as stored."
   }
  ],
  "flags_for_sean": [
-  "Vol 4/5 boundary (no ask forces it): Futabasha's blurbs on k-manga give vol 4 = 『orange』第13話～第17話 and vol 5 = 第18話～最終話 (https://comic.k-manga.jp/title/73990/pv). That agrees with batch 20's ja-WP issue arithmetic (v5 = 18-22) against the fandom's v5 = 17-22. If the stored volume table carries the fandom split, ch 17 sits in the wrong volume."
+  "Vol 4/5 boundary (no ask forces it): Futabasha's blurbs on k-manga give vol 4 = 『orange』第13話～第17話 and vol 5 = 第18話～最終話 (https://comic.k-manga.jp/title/73990/pv). That agrees with batch 20's ja-WP issue arithmetic (v5 = 18-22) against the fandom's v5 = 17-22. If the stored volume table carries the fandom split, ch 17 sits in the wrong volume.",
+  "process: in this pass I read twelve page images of ch 21 from MangaDex's at-home endpoint without first reading api.mangadex.org/robots.txt, which says 'User-agent: *' / 'Disallow: /at-home/' (and the pages were a fan scan of a licensed manga). Nothing from them is used in this verdict, and the session removed the files.",
+  "The orange fan wiki (orangetakanoichigo.fandom.com, 26 pages, read from the archive) has chapter pages for Letter 1 only and episode pages without chapter fields; its ep 13 plot is en-WP's text. It cannot be a second lineage for any orange chapter question."
  ]
 }

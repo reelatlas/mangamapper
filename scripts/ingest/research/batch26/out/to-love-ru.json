@@ -1,77 +1,176 @@
 {
   "series_id": "to-love-ru",
-  "summary": "Not settled. The pages I could read show the episode's events and the chapter titles, but no page that sizes chapter 119 or 122 inside ep 44. Every source that would state chapters or summarize ch 119 and 122 refused or was down: the To Love Ru fandom wiki (Cloudflare challenge on its robots file), namu.wiki (captcha), randomc.net (robots names ClaudeBot), Seven Seas (403), and Shueisha's volume pages (maintenance). The stored sentence stands until a chapter-level source is read.",
+  "summary": "Settled at medium on the fan wiki's chapter pages, read from the Internet Archive: ep 44 opens on one scene of ch 119 and one of ch 122 (the school conversation, merged), not the two chapters, then adapts 159-162, each chapter page saying it is adapted in Motto ep 12. en-WP's episode summary (events only) matches those beats; no second lineage naming chapters was found, so not high.",
   "lists": [
     {
       "episode": 44,
       "sentence": "119+122 (merged opening); 159-162",
       "question": "Is \"119+122 (merged opening)\" two chapters merged and adapted end to end (shortened), or only a merged opening scrap of 119 and 122 at the episode edge (few_pages)?",
-      "answer": "could_not_settle",
-      "finding": "en-WP's Motto list opens its summary of Motto ep 12 (our ep 44, 大スキ♡) 'Starting from where the last segment of episode 11 left off, Lala accepts Haruna's feelings and vows to help her', with no chapter named, and en-WP's chapter list gives only titles (119 恋する一歩, 122 恋友♡, 159-162 ending on 大スキ♡) while ja-WP's Motto table has no chapter column. No page I could read summarizes ch 119 or ch 122, so whether the opening covers both chapters end to end or is a piece of each is not established; ruling A3 (batch 12) is where the stored sentence comes from and does not size them. Kinds tried: English and Japanese Wikipedia (episode list, chapter list, character pages), the series' fandom wiki, namu.wiki, an episode-review blog, two Japanese weekly-review blogs, both publishers' pages, and web searches in English, Japanese and Korean.",
-      "confidence": null,
+      "answer": "settled",
+      "finding": "The To Love Ru fandom wiki's chapter pages (read from the Internet Archive) say of ch 119 and of ch 122 alike that the first minutes of Motto ep 12 (our ep 44) 'adapt only the conversation scene at school' and merge it with the other chapter's talk, so each is one scene, not the chapter; of ch 159, 160, 161 and 162 each says 'The chapter is adapted in the Episode 12 of Motto To LOVE-Ru'. en-WP's episode summary (events only, no chapter named) opens on Lala accepting Haruna's feelings and vowing to help her, then runs the water park, Run and Kyouko's concert and the amoeba, Rito's rescue and flashbacks, and the confession that ends on 'marry all the girls'; I matched those beats myself to the wiki's plots of ch 119/122 (the school talk), 159 (the pool trip), 160 (the Mineralun at the concert), 161 (the rescue, Rito realizing he loves Lala) and 162 (the confession, the marry-everyone line). One lineage states the chapters (the wiki, every capture one lineage), so medium; kinds tried beyond it: en-WP and ja-WP, Japanese and English web searches for a review or guide naming chapters, the publishers' pages (refused in the first pass), and nothing else stated chapters.",
+      "confidence": "medium",
       "sources": [
         {
+          "url": "https://web.archive.org/web/20251206195635/https://toloveru.fandom.com/wiki/The_First_Step_In_Falling_In_Love",
+          "quote": "Chapter Trouble 119 Volume 14 ... Picking up where the last chapter left off, Haruna tells Lala that she loves Rito too. ... Anime [ ] The first minutes of Episode 12 of Motto To LOVE-Ru adapt only the conversation scene at school and merge it with Lala's answer to Haruna in chapter 122 .",
+          "shows": "ch 119 (恋する一歩): only its conversation scene at school is in Motto ep 12 (our ep 44), at the episode's opening, merged with ch 122's scene; the rest of the chapter (Oshizu's call, the bath, Rito dropped in front of Yami) is not placed here",
+          "lineage": "archive of toloveru.fandom.com, captured 2025-12-06 (the wiki's editors); read as plain HTML from the archive's copy, plain descriptive client name"
+        },
+        {
+          "url": "https://web.archive.org/web/20251213064327/https://toloveru.fandom.com/wiki/Friends_Of_Love",
+          "quote": "Chapter Trouble 122 Volume 14 ... The next day, Lala takes Haruna up on the school roof to tell her her true feelings. ... Anime [ ] The first minutes of Episode 12 of Motto To LOVE-Ru adapt only the conversation scene at school and merge it with Lala and Haruna's talk in chapter 119 .",
+          "shows": "ch 122 (恋友♡): only its conversation scene at school (Lala's answer to Haruna on the roof) is in Motto ep 12, merged with ch 119's; the move to the new rooms on the Yuuki roof is not placed here",
+          "lineage": "archive of toloveru.fandom.com, captured 2025-12-13 (the wiki's editors); read as plain HTML from the archive's copy, plain descriptive client name"
+        },
+        {
+          "url": "https://web.archive.org/web/20251128023950/https://toloveru.fandom.com/wiki/Summer_Memories",
+          "quote": "Chapter Trouble 159 ... Anime [ ] The chapter is adapted in the Episode 12 of Motto To LOVE-Ru .",
+          "shows": "ch 159 (the pool trip) is adapted in Motto ep 12, said of the chapter as a whole",
+          "lineage": "archive of toloveru.fandom.com, captured 2025-11-28 (the wiki's editors); read as plain HTML from the archive's copy, plain descriptive client name"
+        },
+        {
+          "url": "https://web.archive.org/web/20251222062404/https://toloveru.fandom.com/wiki/That_Love..._Those_Feelings...",
+          "quote": "Chapter Trouble 160 ... Anime [ ] The chapter is adapted in the Episode 12 of Motto To LOVE-Ru .",
+          "shows": "ch 160 (the Mineralun at Run and Kyouko's concert) is adapted in Motto ep 12, said of the chapter as a whole",
+          "lineage": "archive of toloveru.fandom.com, captured 2025-12-22 (the wiki's editors); read as plain HTML from the archive's copy, plain descriptive client name"
+        },
+        {
+          "url": "https://web.archive.org/web/20251209042928/https://toloveru.fandom.com/wiki/That_Important_Person",
+          "quote": "Chapter Trouble 161 ... Anime [ ] The chapter is adapted in the Episode 12 of Motto To LOVE-Ru .",
+          "shows": "ch 161 (the rescue; Rito realizes he loves Lala) is adapted in Motto ep 12, said of the chapter as a whole",
+          "lineage": "archive of toloveru.fandom.com, captured 2025-12-09 (the wiki's editors); read as plain HTML from the archive's copy, plain descriptive client name"
+        },
+        {
+          "url": "https://web.archive.org/web/20251209160513/https://toloveru.fandom.com/wiki/I_Love_You",
+          "quote": "I Love You is the one hundred and sixty-second chapter of To LOVE-Ru . It is also the last chapter of the manga. ... Anime [ ] The chapter is adapted in the Episode 12 of Motto To LOVE-Ru .",
+          "shows": "ch 162 (the confession, the last chapter) is adapted in Motto ep 12, said of the chapter as a whole",
+          "lineage": "archive of toloveru.fandom.com, captured 2025-12-09 (the wiki's editors); read as plain HTML from the archive's copy, plain descriptive client name"
+        },
+        {
           "url": "https://en.wikipedia.org/wiki/Motto_To_Love_Ru",
-          "quote": "| EpisodeNumber       = 38 | EpisodeNumber2      = 12 | Title               = I Love You♡ | TranslitTitle       = Daisuki♡ | NativeTitle         = 大スキ♡ ... | ShortSummary        = Starting from where the last segment of episode 11 left off, Lala accepts Haruna's feelings and vows to help her have her own relationship with Rito. At the [[water park]], Yami is less violent towards Rito than normal and Haruna and Lala are noticeably closer.",
-          "shows": "the events of the episode's opening (Lala accepting Haruna's feelings) and that it continues from ep 43's last segment; names no chapter and does not size the opening",
+          "quote": "| EpisodeNumber2      = 12 | Title               = I Love You♡ ... | ShortSummary        = Starting from where the last segment of episode 11 left off, Lala accepts Haruna's feelings and vows to help her have her own relationship with Rito. At the [[water park]], Yami is less violent towards Rito than normal and Haruna and Lala are noticeably closer. ... Nearby, Run and Kyouko perform a concert when an alien [[amoeba]] attacks and suffocates everyone. ... Rito sees flashbacks and realizes that he loves Lala too. ... His confession is instead accidentally directed to Nana, Yui, Ryouko, and Run, inspiring Lala to happily suggest that Rito should marry all the girls and then they can all stay together.",
+          "shows": "events only, no chapter named: the episode opens on Lala's answer to Haruna, then runs the pool, the amoeba, the rescue and the confession; matched by me to the wiki's plots of ch 119/122, 159, 160, 161 and 162",
           "lineage": "English Wikipedia editors; read through the MediaWiki API (action=parse, wikitext), plain client name"
         },
         {
           "url": "https://en.wikipedia.org/wiki/List_of_To_Love_Ru_chapters",
           "quote": "{{Numbered list|start=116 |{{nihongo|\"Dandy Dogman\"|ダンディ·マン·ドッグ|Dandi Man Doggu}} |{{nihongo|\"Love Prediction\"|恋愛予報|Ren'ai Yohō}} |{{nihongo|\"The Power of Love\"|恋の力|Koi no Chikara}} |{{nihongo|\"One Step in Romance\"|恋する一歩|Koi Suru Ippo}} ... {{Numbered list|start=121 |{{nihongo|\"Metamorphose\"|メタモルフォーゼ|Metamorufōze}} |{{nihongo|\"Beloved Friend♡\"|恋友♡|Koi Tomo♡}}",
-          "shows": "ch 119 is titled 恋する一歩 and ch 122 恋友♡ (vol 14; the chapter list's Summary fields are empty); titles only, no content",
-          "lineage": "English Wikipedia editors; read through the MediaWiki API (action=parse, wikitext), plain client name"
-        },
-        {
-          "url": "https://en.wikipedia.org/wiki/List_of_To_Love_Ru_chapters",
-          "quote": "{{Numbered list|start=158 |{{nihongo|\"A Love Most False?\"|偽りの恋?|Itsuwari no Koi?}} |{{nihongo|\"Summer Memories\"|夏の思い出|Natsu no Omoide}} |{{nihongo|\"That Love... Those Feelings...\"|その想い...その気持ち...|Sono Omoi, Sono Kimochi}} |{{nihongo|\"Someone Special\"|大切な人|Taisetsu na Hito}} |{{nihongo|\"Love You!♡\"|大スキ♡|Daisuki♡}}",
-          "shows": "ch 162's title 大スキ♡ is the episode's title; ch 159-162 are the last four chapters; titles only",
-          "lineage": "English Wikipedia editors; read through the MediaWiki API (action=parse, wikitext), plain client name"
-        },
-        {
-          "url": "https://ja.wikipedia.org/wiki/To_LOVE%E3%82%8B_-%E3%81%A8%E3%82%89%E3%81%B6%E3%82%8B-",
-          "quote": "|rowspan=\"3\"|#12||もっとトラブル34||大スキ♥1||rowspan=\"3\"|山田靖智 ... |もっとトラブル35||大スキ♥2 ... |もっとトラブル36||大スキ♥3",
-          "shows": "the episode is three segments all titled after ch 162; the table has no chapter column, so it sizes nothing",
-          "lineage": "Japanese Wikipedia editors; read through the MediaWiki API (action=parse, wikitext), plain client name"
-        },
-        {
-          "url": "https://en.wikipedia.org/wiki/Haruna_Sairenji",
-          "quote": "Haruna eventually tells Lala of her ordeal, to which she accepts, claiming Haruna as her rival for Rito's heart, while still remaining friends.<ref>''Motto To Love Ru'' Episode 11",
-          "shows": "the anime places Haruna telling Lala in Motto ep 11 (our ep 43); the citation is to the episode, not to a chapter",
+          "shows": "the numbering check: en-WP's 119 恋する一歩 and 122 恋友♡ are the wiki's 'Chapter Trouble 119' (恋する一歩) and 'Chapter Trouble 122' (恋友♡), so both number the chapters the same (the printed Jump numbering, N35's 162)",
           "lineage": "English Wikipedia editors; read through the MediaWiki API (action=parse, wikitext), plain client name"
         }
       ],
-      "sentence_after": null,
-      "reading": null,
+      "sentence_after": "119 (conversation scene at school, merged with 122's), 122 (conversation scene at school, merged with 119's), 159-162",
+      "reading": {
+        "episode": 44,
+        "sentence": "119 (conversation scene at school, merged with 122's), 122 (conversation scene at school, merged with 119's), 159-162",
+        "outcome": "rows",
+        "rows": [
+          {
+            "chapter": 119,
+            "extent": "moved_scene",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "work": null,
+            "volume": null,
+            "note": "the conversation scene at school only, merged with 122's; scene-sized, far from the run 159-162",
+            "read_from": "119 (conversation scene at school, merged with 122's)"
+          },
+          {
+            "chapter": 122,
+            "extent": "moved_scene",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "work": null,
+            "volume": null,
+            "note": "the conversation scene at school only (Lala's answer on the roof), merged with 119's",
+            "read_from": "122 (conversation scene at school, merged with 119's)"
+          },
+          {
+            "chapter": 159,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "work": null,
+            "volume": null,
+            "note": null,
+            "read_from": "159-162"
+          },
+          {
+            "chapter": 160,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "work": null,
+            "volume": null,
+            "note": null,
+            "read_from": "159-162"
+          },
+          {
+            "chapter": 161,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "work": null,
+            "volume": null,
+            "note": null,
+            "read_from": "159-162"
+          },
+          {
+            "chapter": 162,
+            "extent": "whole",
+            "pages_from": null,
+            "pages_to": null,
+            "reshown": false,
+            "first_episode": null,
+            "work": null,
+            "volume": null,
+            "note": null,
+            "read_from": "159-162"
+          }
+        ],
+        "left_out": [],
+        "question": null,
+        "remark": "Mine: the stored '119+122 (merged opening)' is the episode's opening scene built from one scene of each chapter, not the two chapters end to end; the wiki says 'only the conversation scene' of each, so they are moved scenes (the size ruling: a scene, size untold), and the viewer has not seen ch 119 or 122 after this episode. START 159 and END 162 stand; ep 43's '118 (last part)' ends where ch 119 picks up ('Picking up where the last chapter left off')."
+      },
       "repairs": [],
       "could_not_reach": [
         {
           "before": "https://en.wikipedia.org/wiki/Motto_To_Love_Ru",
           "refused": "https://toloveru.fandom.com/robots.txt",
-          "would_show": "the robots file answered a Cloudflare 'Just a moment...' challenge, so no page of the wiki was read: its 'I Love You' episode page (adaptation field) and its Chapter 119 and Chapter 122 pages (summaries)"
+          "would_show": "first pass: the live robots file answered a Cloudflare 'Just a moment...' challenge, so no live page of the wiki was read. This pass read the archive's copy of that robots file (https://web.archive.org/web/20250109123301/https://toloveru.fandom.com/robots.txt, captured 2025-01-09: no ClaudeBot, anthropic-ai or Claude-Web line) and then the archive's copies of the chapter pages cited here"
         },
         {
           "before": "https://namu.wiki/robots.txt",
           "refused": "https://namu.wiki/w/To%20LOVE%20%ED%8A%B8%EB%9F%AC%EB%B8%94",
-          "would_show": "HTTP 403 with a captcha challenge; the Korean wiki's work article and any episode-to-chapter table it carries"
+          "would_show": "first pass: HTTP 403 with a captcha challenge; the Korean wiki's work article and any episode-to-chapter table it carries (not tried again: a captcha is still a stop)"
         },
         {
           "before": "web search results (randomc.net posts on To Love Ru)",
           "refused": "https://randomc.net/robots.txt",
-          "would_show": "the robots file names ClaudeBot, anthropic-ai and Claude-Web with Disallow: /; no page of the host read. Its Motto episode reviews might say which chapters the finale draws on"
+          "would_show": "first pass: the robots file names ClaudeBot, anthropic-ai and Claude-Web with Disallow: /; no page of the host read, live or archived. Its Motto episode reviews might name chapters (a second lineage)"
         },
         {
           "before": "https://www.shueisha.co.jp/robots.txt",
           "refused": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-874676-0",
-          "would_show": "HTTP 503, 'メンテナンスのお知らせ' (maintenance), also for vol 18 (isbn 978-4-08-870022-9); the publisher's vol 14 and vol 18 blurbs"
+          "would_show": "first pass: HTTP 503, 'メンテナンスのお知らせ' (maintenance), also for vol 18 (isbn 978-4-08-870022-9); the publisher's vol 14 and vol 18 blurbs (volume-level only)"
         },
         {
           "before": "web search results (Seven Seas To Love Ru Vols. 13-14)",
           "refused": "https://sevenseasentertainment.com/robots.txt",
-          "would_show": "HTTP 403 '403 - Forbidden | Access to this page is forbidden.' on the robots file; no page of the host read. The vols 13-14 omnibus blurb (volume-level only)"
+          "would_show": "first pass: HTTP 403 '403 - Forbidden | Access to this page is forbidden.' on the robots file; no page of the host read. The vols 13-14 omnibus blurb (volume-level only)"
         }
       ],
-      "for_sean": "What would settle it: a summary of ch 119 (恋する一歩) and ch 122 (恋友♡), read against the first minutes of Motto ep 12 (大スキ♥1). Where a person could look: the To Love Ru fandom wiki's Chapter 119, Chapter 122 and 'I Love You' episode pages (it refused this agent with a Cloudflare challenge; a browser may open it), namu.wiki's To LOVE 트러블 article (captcha), or the tankōbon itself (vol 14, Seven Seas omnibus Vols. 13-14), read against the episode. If both chapters' events are in the opening from start to end, it is two shortened rows; if only a closing beat of each (Lala accepting Haruna's feelings) opens the episode, it is a moved scene of each, since both chapters sit far from START 159."
+      "for_sean": null
     }
   ],
   "flags_for_sean": []

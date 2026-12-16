@@ -1,6 +1,6 @@
 {
  "series_id": "kingdom",
- "summary": "Ep 44 settled at medium: it carries one scene of ch 74 (Kou attending the king at night), not the chapter, on the archived wiki's episode and chapter pages; 184-185 stand. Ep 16 stays open: the archived wiki puts ep 16's Ryo Fui scenes in ch 96's close and ch 97, but no episode page shows the scenes of chs 98-100, so their share is not established.",
+ "summary": "Ep 44 settled at medium: it carries one scene of ch 74 (Ei Sei spending time with Kou), not the chapter, on the archived wiki's episode and chapter pages; 184-185 stand as its chapters, but no page shows either whole here: the wiki also names 184 for ep 43 and 185 for ep 48, whose synopsis has ch 185's closing scenes, and no page sizes ep 44's shares, so both read partially_adapted. Ep 16 stays open: the archived wiki puts ep 16's Ryo Fui scenes in ch 96's close and ch 97, but no episode page shows the scenes of chs 98-100, so their share is not established.",
  "lists": [
   {
    "episode": 16,
@@ -78,39 +78,63 @@
      "would_show": "Comic Vine's per-volume pages; its robots file has 'User-agent: ClaudeBot / Disallow: /' (and anthropic-ai, Claude-Web)"
     }
    ],
-   "for_sean": "What is settled: ep 16 carries ch 96's closing Ryo Fui scene (not the chapter's Kyou Kai opening, which the pages give no sign of) and ch 97's entrance. What would settle the rest is a scene-level account of ep 16 (the episode itself, or a full recap) showing whether it carries ch 98's admission and Mou Bu's hearing, ch 99's Six Great Generals speech and ch 100's balcony talk; in the anime no assassination attempt preceded this episode, so ch 98's admission at least cannot be adapted as printed."
+   "for_sean": "What is settled: ep 16 carries ch 96's closing Ryo Fui scene (not the chapter's Kyou Kai opening, which the pages give no sign of) and ch 97's entrance. What would settle the rest is a scene-level account of ep 16 (the episode itself, or a full recap) showing whether it carries ch 98's admission and Mou Bu's hearing, ch 99's Six Great Generals speech and ch 100's balcony talk. My inference, shown by no page: in the anime no assassination attempt preceded this episode, so ch 98's admission at least may not be adapted as printed."
   },
   {
    "episode": 44,
    "sentence": "74, 184-185",
    "question": "Is chapter 74 adapted whole in ep 44, or only its intro? The graft note says both 'skipped by S1, is grafted into the Third Faction arc' (a skipped chapter adapted late: whole) and '74 in ep44 (intro)' (a piece word), and no other episode names 74.",
    "answer": "settled",
-   "finding": "The wiki's Episode 44 page names chs 74, 184 and 185 and its synopsis has 'Ei Sei spends time with Kou'; its Chapter 74 page puts Kou's summons as the king's night attendant, and the nights Ei Sei spends with her, in ch 74, so ep 44 carries that scene of ch 74, its size given by no page. programming-cafe names no episode for ch 74, so the placement rests on one lineage, matched by me from its episode and chapter pages (medium); the ep 44 synopsis's Kou asked about her mother is not in the ch 74 summary. Kinds tried: the broadcaster's synopses (NHK, archived), a fan correspondence table (programming-cafe), the wiki's chapter and episode pages (kingdom.fandom, archived), Wikipedia (ja, en) and the publisher's chapter titles through en-WP; MyAnimeList and Comic Vine bar Anthropic agents.",
+   "finding": "The wiki's Episode 44 page names chs 74, 184 and 185, and its synopsis has 'Ei Sei spends time with Kou' before his visit to the harem; its Chapter 74 page has Kou summoned to the king's chambers and the nights Ei Sei spends with her, so ep 44 carries that scene of ch 74 (the ep 44 synopsis's question about his mother is not in the ch 74 summary; ch 75's page opens on Ei Sei telling Kou his history), its size given by no page; programming-cafe names no episode for ch 74, so this rests on one lineage, matched by me from episode and chapter pages (medium). For 184-185 no page sizes ep 44's share: the wiki's Episode 43 page says it 'covers the 182nd to 184th chapters' and its Episode 48 page names 'Chapter 185 to Chapter 187', with a synopsis (the Royal Harem joining Ei Sei's camp, Kou seeing Ryo Fui with the Queen Mother) that ch 185's page places at that chapter's close, while ep 44's synopsis has the king's decision to go to the harem (ch 184's close) and the meeting with his mother (ch 185), so neither chapter is shown whole in ep 44. Kinds tried: the broadcaster's synopses (NHK, archived), a fan correspondence table (programming-cafe), the wiki's chapter and episode pages (kingdom.fandom, archived), Wikipedia (ja, en) and the publisher's chapter titles through en-WP; MyAnimeList and Comic Vine bar Anthropic agents.",
    "confidence": "medium",
    "sources": [
     {
      "url": "https://web.archive.org/web/20251210154307/https://kingdom.fandom.com/wiki/Episode_44",
      "quote": "Adapted From Chapter 74 , Chapter 184 , and Chapter 185 … Ei Sei spends time with Kou and asks him to tell her about his mother. The next day, he decides to go to the harem and meets his mother who proposes an alliance.",
-     "shows": "The wiki names ch 74 for ep 44 and the episode's synopsis has Ei Sei spending time with Kou the night before his visit to the harem.",
-     "lineage": "archive of kingdom.fandom.com, captured 2025-12-10 (Kingdom Wiki editors; read by a plain fetch of the Wayback Machine's raw copy, because the live host answers a Cloudflare challenge)"
+     "shows": "The wiki names ch 74 for ep 44 and the episode's synopsis has Ei Sei spending time with Kou, then, the next day, going to the harem and meeting his mother (the matter of ch 184's close and of ch 185).",
+     "lineage": "archive of kingdom.fandom.com, captured 2025-12-10 (Kingdom Wiki editors; read by a plain fetch of the Wayback Machine's raw copy, because the live host answers a Cloudflare challenge: HTTP 403 'Just a moment...' on its robots file, read again alone 2026-12-16; read again by me 2026-12-16)"
     },
     {
      "url": "https://web.archive.org/web/20251213030255/https://kingdom.fandom.com/wiki/Chapter_74",
      "quote": "The blindfolded girl is an “attendant” for the king, and she is being brought to his personal chambers for the night. … The night falls and Kou is being summoned by the king for the fourth time. She tries to talk to the king, but she is too shy to be able to. Ei Sei has only been reading those nights he spends with Kou.",
-     "shows": "Ch 74 is Kou's summons as the king's night attendant and the nights Ei Sei spends with her (the chapter also has You's talk with Kou, the court's rumors and Kou asking why he calls her, naming Shi Ka).",
-     "lineage": "archive of kingdom.fandom.com, captured 2025-12-13 (Kingdom Wiki editors; read by a plain fetch of the Wayback Machine's raw copy, because the live host answers a Cloudflare challenge)"
+     "shows": "Ch 74 is Kou's summons as the king's night attendant and the nights Ei Sei spends with her (the chapter also has You's talk with Kou, the court's rumors and Kou asking why he calls her, naming Shi Ka); what it shares with the ep 44 synopsis is Ei Sei and Kou together, not the question about his mother.",
+     "lineage": "archive of kingdom.fandom.com, captured 2025-12-13 (Kingdom Wiki editors; read by a plain fetch of the Wayback Machine's raw copy, because the live host answers a Cloudflare challenge: HTTP 403 'Just a moment...' on its robots file, read again alone 2026-12-16; read again by me 2026-12-16)"
     },
     {
      "url": "https://web.archive.org/web/20260226004820/https://kingdom.fandom.com/wiki/Chapter_184",
-     "quote": "Sei's mother reveals her face to the palace girls as they swallow their breaths. … Kou, who is there , also realizes this is the king's mother.",
-     "shows": "Kou also appears in ch 184, so not every Kou appearance in ep 44 is ch 74's; the Ei Sei-Kou night is not in this chapter's summary.",
-     "lineage": "archive of kingdom.fandom.com, captured 2026-02-26 (Kingdom Wiki editors; read by a plain fetch of the Wayback Machine's raw copy, because the live host answers a Cloudflare challenge)"
+     "quote": "Sei's mother reveals her face to the palace girls as they swallow their breaths. … Kou, who is there , also realizes this is the king's mother. … The next day. Shou Bun Kun is being informed that the king is going to the Harem.",
+     "shows": "Kou also appears in ch 184, so not every Kou appearance in ep 44 is ch 74's; the chapter closes on the king going to the harem, the beat ep 44's synopsis gives ('The next day, he decides to go to the harem'); the page gives no episode and no size.",
+     "lineage": "archive of kingdom.fandom.com, captured 2026-02-26 (Kingdom Wiki editors; read by a plain fetch of the Wayback Machine's raw copy, because the live host answers a Cloudflare challenge: HTTP 403 'Just a moment...' on its robots file, read again alone 2026-12-16; read again by me 2026-12-16)"
     },
     {
      "url": "https://web.archive.org/web/20260208052053/https://kingdom.fandom.com/wiki/Episode_45",
      "quote": "Adapted From Chapter 75 to Chapter 76",
-     "shows": "The flashback proper (ch 75, 'Ei Sei tells Kou his history') is ep 45's, so ep 44's ch 74 share is the setup only.",
+     "shows": "The wiki names chs 75-76 for ep 45, as our stored ep 45 sentence does; the quote says nothing about ch 74.",
      "lineage": "archive of kingdom.fandom.com, captured 2026-02-08 (Kingdom Wiki editors; read by a plain fetch of the Wayback Machine's raw copy, because the live host answers a Cloudflare challenge)"
+    },
+    {
+     "url": "https://web.archive.org/web/20251219000213/https://kingdom.fandom.com/wiki/Chapter_75",
+     "quote": "Ei Sei tells Kou his history and who Shi Ka really was, he once lived in the state of Zhao , a powerful enemy of Qin for centuries.",
+     "shows": "Ch 75 opens on Ei Sei telling Kou his history, the flashback the wiki gives to ep 45 (chs 75-76); with ch 74's page, it places Kou's question that leads into the flashback at the seam of chs 74 and 75.",
+     "lineage": "archive of kingdom.fandom.com, captured 2025-12-19 (Kingdom Wiki editors; read by a plain fetch of the Wayback Machine's raw copy, because the live host answers a Cloudflare challenge: HTTP 403 'Just a moment...' on its robots file, read again alone 2026-12-16; read again by me 2026-12-16)"
+    },
+    {
+     "url": "https://web.archive.org/web/20261209134811/https://kingdom.fandom.com/wiki/Episode_43",
+     "quote": "In the royal palace, the strategies against Ryo Fui are being discussed, while Shi Shi tells them about the existence of a third faction: The Royal Harem . … This episode covers the 182 nd to 184 th chapters of the Manga.",
+     "shows": "The wiki names ch 184 for ep 43 as well as ep 44 (a chapters-touched line, no size); its synopsis names no scene that ch 184's page places in that chapter.",
+     "lineage": "archive of kingdom.fandom.com, captured 2026-12-09 (Kingdom Wiki editors; read by a plain fetch of the Wayback Machine's raw copy, because the live host answers a Cloudflare challenge: HTTP 403 'Just a moment...' on its robots file, read again alone 2026-12-16; read again by me 2026-12-16)"
+    },
+    {
+     "url": "https://web.archive.org/web/20251206114028/https://kingdom.fandom.com/wiki/Episode_48",
+     "quote": "Adapted From Chapter 82 , Chapter 185 to Chapter 187 … At the Royal Palace , the Royal Harem joins the camp of Ei Sei, but the king seems perplexed. Ryo Fui is invited to the harem to become a secret ally. Unfortunately, Kou sees the whole scene and tries to warn someone.",
+     "shows": "The wiki names ch 185 for ep 48 as well as ep 44, and ep 48's synopsis has the harem's answer and Kou seeing Ryo Fui at the harem, which ch 185's page places at that chapter's close; no page counts.",
+     "lineage": "archive of kingdom.fandom.com, captured 2025-12-06 (Kingdom Wiki editors; read by a plain fetch of the Wayback Machine's raw copy, because the live host answers a Cloudflare challenge: HTTP 403 'Just a moment...' on its robots file, read again alone 2026-12-16; read again by me 2026-12-16)"
+    },
+    {
+     "url": "https://web.archive.org/web/20251225101435/https://kingdom.fandom.com/wiki/Chapter_185",
+     "quote": "He bows down and asks her for assistance. She tells she understands and tells him to leave and wait for her response. A few days later a messenger of the Royal Harem arrives at one of Ei Sei estates. The answer was given yes. … At the Harem, Kou is putting away some scrolls. Suddenly she sees the Queen Mother with someone else. He is being revealed to be Ryo Fui .",
+     "shows": "Ch 185 runs from Ei Sei's meeting with his mother (ep 44's synopsis) to the harem's yes and Kou seeing Ryo Fui with the Queen Mother (ep 48's synopsis); the page gives no episode and no page counts, so the split is shown by scene, not sized.",
+     "lineage": "archive of kingdom.fandom.com, captured 2025-12-25 (Kingdom Wiki editors; read by a plain fetch of the Wayback Machine's raw copy, because the live host answers a Cloudflare challenge: HTTP 403 'Just a moment...' on its robots file, read again alone 2026-12-16; read again by me 2026-12-16)"
     },
     {
      "url": "https://web.archive.org/web/20150310014556/http://www9.nhk.or.jp/anime/kingdom2/archive/06.html",
@@ -125,10 +149,10 @@
      "lineage": "programming-cafe.com (the site owner's own anime-to-manga correspondence table; read by a plain fetch of the live page)"
     }
    ],
-   "sentence_after": "74 (Kou attending the king at night), 184-185",
+   "sentence_after": "74 (Ei Sei spending time with Kou), 184-185",
    "reading": {
     "episode": 44,
-    "sentence": "74 (Kou attending the king at night), 184-185",
+    "sentence": "74 (Ei Sei spending time with Kou), 184-185",
     "outcome": "rows",
     "rows": [
      {
@@ -140,12 +164,12 @@
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "Kou attending the king at night",
-      "read_from": "74 (Kou attending the king at night)"
+      "note": "Ei Sei spending time with Kou",
+      "read_from": "74 (Ei Sei spending time with Kou)"
      },
      {
       "chapter": 184,
-      "extent": "whole",
+      "extent": "partially_adapted",
       "pages_from": null,
       "pages_to": null,
       "reshown": false,
@@ -157,7 +181,7 @@
      },
      {
       "chapter": 185,
-      "extent": "whole",
+      "extent": "partially_adapted",
       "pages_from": null,
       "pages_to": null,
       "reshown": false,
@@ -170,14 +194,14 @@
     ],
     "left_out": [],
     "question": null,
-    "remark": "note: 'Sei's Kantan-childhood / Escape-from-Zhao flashback (vol 7-8), skipped by S1, is grafted into the Third Faction arc: 74 in ep44 (intro)'. Ch 74 is a scene taken from vol 7, far from the 184-185 run, with no page giving its size: moved_scene under the size ruling. 184-185 stand as stored (the ask does not question them; the wiki and programming-cafe both name them for this episode); ep 43's '184 (head)' and ep 48's '185 (tail)' are scraps there and change nothing here. Mine: our note's subculview quote ('7巻74話〜8巻81話 -> S2 eps 7-9') would put 74 in eps 45-47; subculview could not be reached to check it."
+    "remark": "note: 'Sei's Kantan-childhood / Escape-from-Zhao flashback (vol 7-8), skipped by S1, is grafted into the Third Faction arc: 74 in ep44 (intro)'. Ch 74 is a scene taken from vol 7, far from the 184-185 run, with no page giving its size: moved_scene under the size ruling. Its label takes the words the two pages share (the Episode 44 synopsis 'Ei Sei spends time with Kou', the Chapter 74 page 'those nights he spends with Kou'): the match is on Ei Sei and Kou together only; 'at night' and 'attendant' are on the chapter page alone, and the episode's question about his mother is in neither ch 74's summary nor said to be. 184 and 185: the share is unsized, and both neighbors name pieces of the same chapters: ep 43 '182-183, 184 (head)' (the wiki's Episode 43 page: 'covers the 182nd to 184th chapters') and ep 48 '82 (wrap), 185 (tail), 186-187' (the wiki's Episode 48 page names 185, and its synopsis has the scenes ch 185's page puts at its close); so neither is whole here, and by the brief's rule for a chapter another episode names with a share of its own, each is partially_adapted, the sentence keeping the bare span because no page sizes it. Mine: our note's subculview quote ('7巻74話〜8巻81話 -> S2 eps 7-9') would put 74 in eps 45-47; subculview could not be reached to check it."
    },
    "repairs": [],
    "could_not_reach": [
     {
      "before": "(the first request of this run; no page before it)",
      "refused": "https://kingdom.fandom.com/robots.txt",
-     "would_show": "the live Kingdom Wiki; it answered a Cloudflare 'Just a moment...' challenge, so its pages were read only from the Internet Archive's copies (after web.archive.org/robots.txt answered 404 and the archived kingdom.fandom robots file, captured 2024-04-03, named no Anthropic agent)"
+     "would_show": "the live Kingdom Wiki; it answered a Cloudflare 'Just a moment...' challenge, so its pages were read only from the Internet Archive's copies (after web.archive.org/robots.txt answered 404 and the archived kingdom.fandom robots file, captured 2024-04-03, named no Anthropic agent) Read again alone 2026-12-16 in the revision: HTTP 403 'Just a moment...'; the archived robots file read again (captured 2024-04-03: 'Disallow: /' for SemrushBot, serpstatbot, GPTBot, Google-Extended and ImagesiftBot only)."
     },
     {
      "before": "https://web.archive.org/robots.txt",
@@ -198,6 +222,9 @@
   }
  ],
  "flags_for_sean": [
-  "kingdom.fandom.com answers this client a Cloudflare challenge; its pages were read from the Internet Archive under the protocol's archive case (one lineage with the live wiki). Our stored ep 23 sentence credits 96 '(per fandom)', while programming-cafe gives ch 96 to S1 ep 16 and names no episode for 94-95; ep 23's page was not read, so this is unchecked."
+  "kingdom.fandom.com answers this client a Cloudflare challenge; its pages were read from the Internet Archive under the protocol's archive case (one lineage with the live wiki). Our stored ep 23 sentence credits 96 '(per fandom)', while programming-cafe gives ch 96 to S1 ep 16 and names no episode for 94-95; ep 23's page was not read, so this is unchecked.",
+  "kingdom ep 44 (184-185): the wiki's Episode 43 page says it 'covers the 182nd to 184th chapters' and its Episode 48 page names 'Chapter 185 to Chapter 187' (its synopsis has ch 185's closing scenes), so 184 and 185 are shared with eps 43 and 48; whether ep 44 holds either whole is not shown, and no page sizes the shares, so the reading writes both partially_adapted on the stored span.",
+  "kingdom ep 44 (74): the stored batch-14 graft note quotes subculview 'Sei's Past 7巻74話〜8巻81話 -> S2 eps 7-9' (our 45-47), which would not put ch 74 in ep 44, while the same note says '74 in ep44 (intro)'; the wiki's Episode 44 page names ch 74 for ep 44, programming-cafe names no episode for ch 74 and gives ch 75 to S2 ep 7 (our 45); subculview could not be reached.",
+  "kingdom ruling A18 ('ep 22 skips 74-81 (adapted later in S2)'): a scene of ch 74 in ep 44 (S2 ep 6) fits 'adapted later in S2'; what the pages show of ch 74 in S2 is that scene, so whether the whole chapter is ever adapted is not established. For the rest, the wiki's Episode 45 page names 75-76; 77-81 sit in eps 46-47 in our stored sentences (those pages not read in this list)."
  ]
 }

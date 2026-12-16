@@ -1,62 +1,62 @@
 {
  "series_id": "hajime-no-ippo-the-fighting",
- "summary": "Ep 102 settled at medium: the wiki's episode page gives page ranges for all five chapters (416 p.1-19, 417 p.1-15, 418 p.1-5 and 16-17, 419 p.16-19, 420 p.1-15 and 19), its chapter pages share 418 and 419 with ep 103 at other pages, and NTV's own synopsis places events from each chapter in the episode. The wiki pages were read from Internet Archive copies before the archive route was suspended, so the list is held: archive; no repair is forced.",
+ "summary": "Ep 102 settled at medium: the wiki's episode page gives page ranges for all five chapters (416 p.1-19, 417 p.1-15, 418 p.1-5 and 16-17, 419 p.16-19, 420 p.1-15 and 19), its chapter pages share 418 and 419 with ep 103 at other pages, and NTV's own synopsis places events from 416, 417 and 420 (and the Dempsey Roll training of 418) in the episode; 419 rests on the wiki field only, and the pages of 416 and 417 on the episode page's field alone. The wiki pages are Internet Archive copies (the live wiki answers a challenge) and the NTV page is an archive of a page now gone (404); no repair is forced.",
  "lists": [
   {
    "episode": 102,
    "sentence": "416-420 (page-split)",
    "question": "The sentence 416-420 carries the word (page-split) with no chapter or page given: which chapters of 416-420 are split by pages with another episode (ep 103 shows 418 p.7-8 and 419 p.11-14), and are the others whole?",
    "answer": "settled",
-   "finding": "The wiki's episode page gives ep 102 a page range in every chapter: 416 (p.1-19), 417 (p.1-15), 418 (p.1-5, 16-17), 419 (p.16-19), 420 (p.1-15, 19); its chapter pages split 418 and 419 with Rising ep 1 (our ep 103: 418 p.7-8, 419 p.11-14, pages other than ep 102's) and name ep 102 alone for 416, 417 and 420, so none of the five is shown whole and only 418 and 419 are shared with another episode. The chapter pages disagree with the episode page by a few pages (418: p.16-19 against p.16-17; 419: p.15-19 against p.16-19); the sentence keeps the pages both fields give ep 102. Only one lineage states chapters (Wiki Ippo, read from archived copies before the archive route was suspended); NTV's own synopsis, matched by me against the wiki's chapter summaries, places events from each of 416-420 in the episode; animefillerguide (robots: ClaudeBot Disallow) and en-WP (no summary for ep 102) gave nothing more.",
+   "finding": "The wiki's episode page gives ep 102 a page range in every chapter: 416 (p.1-19), 417 (p.1-15), 418 (p.1-5, 16-17), 419 (p.16-19), 420 (p.1-15, 19); its chapter pages split 418 and 419 with Rising ep 1 (our ep 103: 418 p.7-8, 419 p.11-14, pages other than ep 102's) and name ep 102 alone for 416, 417 and 420, giving pages for 418, 419 and 420 but none for 416 and 417, so the pages of 416 and 417 rest on the episode page's field alone; the wiki writes none of the five whole, and only 418 and 419 are shared with another episode. The chapter pages disagree with the episode page by a few pages (418: p.16-19 against p.16-17; 419: p.15-19 against p.16-19); the sentence keeps the pages both fields give ep 102. Only one lineage states chapters (Wiki Ippo, read from the Internet Archive's copies because the live wiki answers a challenge); NTV's own synopsis (an archived copy of a page now gone), matched by me against the wiki's chapter summaries, places events from 416, 417 and 420 (and the Dempsey Roll training of 418) in the episode, and 419 rests on the wiki field only; animefillerguide (robots: ClaudeBot Disallow) and en-WP (no summary for ep 102) gave nothing more.",
    "confidence": "medium",
    "sources": [
     {
      "url": "https://web.archive.org/web/20260207185733/https://ippo.fandom.com/wiki/Episode_26_(Season_2)",
      "quote": "NEW CHALLENGER ... Episode Season 2 #26 ... Manga Round 416 (p.1-19) Round 417 (p.1-15) Round 418 (p.1-5, 16-17) Round 419 (p.16-19) Round 420 (p.1-15, 19) ... Air dates Japanese June 30, 2009",
      "shows": "the wiki's episode page gives ep 102 (New Challenger #26, aired 2009-06-30) a page range in every one of 416-420; none is written whole",
-     "lineage": "archive of ippo.fandom.com (Wiki Ippo editors), plain fetch of the web.archive.org copy; the live host answered a Cloudflare challenge / 403. Read BEFORE the 2026-12-16 12:20 UTC suspension of the archive route: held: archive; captured 2026-02-07"
+     "lineage": "archive of ippo.fandom.com (Wiki Ippo editors), plain fetch of the web.archive.org copy; the live host answers a Cloudflare challenge (HTTP 403 'Just a moment...' on its robots file, read again alone 2026-12-16), the archive case of call 40; first read before the 12:20 UTC suspension, second-read by the verifier; captured 2026-02-07; archived ippo.fandom.com robots file read first and alone (https://web.archive.org/web/20240830132546/https://ippo.fandom.com/robots.txt, captured 2024-08-30): 'Disallow: /' only for SemrushBot, serpstatbot, GPTBot, Google-Extended, ImagesiftBot and PerplexityBot, and for 'User-agent: *' only Special:, User:, User_talk:, Template:, Help: and UserProfile: paths; it names no Anthropic agent"
     },
     {
      "url": "https://web.archive.org/web/20251012180832/https://ippo.fandom.com/wiki/Chapter_418",
-     "quote": "Pages 19 ... Episode Round 26 ( Season 2 ) (p. 1-5, 16-19) Round 1 ( Season 3 ) (p. 7-8)",
-     "shows": "418 is split between ep 102 and Rising ep 1 (our ep 103); this chapter page gives ep 102 p.16-19 where the episode page gives p.16-17",
-     "lineage": "archive of ippo.fandom.com (Wiki Ippo editors), plain fetch of the web.archive.org copy; the live host answered a Cloudflare challenge / 403. Read BEFORE the 2026-12-16 12:20 UTC suspension of the archive route: held: archive; captured 2025-10-12 (same wiki as the episode page: one lineage)"
+     "quote": "Pages 19 ... Episode Round 26 ( Season 2 ) (p. 1-5, 16-19) Round 1 ( Season 3 ) (p. 7-8) ... As Ippo is training his Dempsey Roll to be faster, Umezawa tells him dinner is ready. ... Elsewhere, Ippo wishes to make the Dempsey Roll stronger and faster to make it undefeatable.",
+     "shows": "418 is split between ep 102 and Rising ep 1 (our ep 103); this chapter page gives ep 102 p.16-19 where the episode page gives p.16-17; its summary opens and closes on Ippo training the Dempsey Roll to be faster, the beat NTV's synopsis gives as Ippo's plan",
+     "lineage": "archive of ippo.fandom.com (Wiki Ippo editors), plain fetch of the web.archive.org copy; the live host answers a Cloudflare challenge (HTTP 403 'Just a moment...' on its robots file, read again alone 2026-12-16), the archive case of call 40; read again by me 2026-12-16 (the archive route open); first read before the 12:20 UTC suspension, second-read by the verifier; captured 2025-10-12 (same wiki as the episode page: one lineage)"
     },
     {
      "url": "https://web.archive.org/web/20250614163152/https://ippo.fandom.com/wiki/Chapter_419",
-     "quote": "Pages 20 ... Episode Round 26 ( Season 2 ) (p. 15-19) Round 1 ( Season 3 ) (p.11-14)",
-     "shows": "419 is split between ep 102 and our ep 103; this chapter page gives ep 102 p.15-19 where the episode page gives p.16-19",
-     "lineage": "archive of ippo.fandom.com (Wiki Ippo editors), plain fetch of the web.archive.org copy; the live host answered a Cloudflare challenge / 403. Read BEFORE the 2026-12-16 12:20 UTC suspension of the archive route: held: archive; captured 2025-06-14 (one lineage with the episode page)"
+     "quote": "Pages 20 ... Episode Round 26 ( Season 2 ) (p. 15-19) Round 1 ( Season 3 ) (p.11-14) ... Kamogawa shows Ippo a video of Shimabukuro 's match against Okita ... Ippo performs the faster Dempsey Roll, however Kamogawa orders him to stop, and orders him to forget about the Dempsey Roll.",
+     "shows": "419 is split between ep 102 and our ep 103; this chapter page gives ep 102 p.15-19 where the episode page gives p.16-19; its summary's scenes (the Shimabukuro video, the 'similar fighter' talk, the mitt practice where Kamogawa orders Ippo to forget the Dempsey Roll) are not among the events NTV's synopsis gives, so ep 102's 419 share rests on the wiki's fields alone",
+     "lineage": "archive of ippo.fandom.com (Wiki Ippo editors), plain fetch of the web.archive.org copy; the live host answers a Cloudflare challenge (HTTP 403 'Just a moment...' on its robots file, read again alone 2026-12-16), the archive case of call 40; read again by me 2026-12-16 (the archive route open); first read before the 12:20 UTC suspension, second-read by the verifier; captured 2025-06-14 (one lineage with the episode page)"
     },
     {
      "url": "https://web.archive.org/web/20250717131953/https://ippo.fandom.com/wiki/Chapter_420",
-     "quote": "Pages 20 ... Episode Round 26 ( Season 2 ) (p. 1-15, 19)",
-     "shows": "420 is in ep 102 as p.1-15 and 19 of 20, the same range the episode page gives; no other episode is named",
-     "lineage": "archive of ippo.fandom.com (Wiki Ippo editors), plain fetch of the web.archive.org copy; the live host answered a Cloudflare challenge / 403. Read BEFORE the 2026-12-16 12:20 UTC suspension of the archive route: held: archive; captured 2025-07-17 (one lineage with the episode page)"
+     "quote": "Pages 20 ... Episode Round 26 ( Season 2 ) (p. 1-15, 19) ... Later that night, Kamogawa talks to Yagi and tries to hide the fact that he is happy about Ippo thinking of improving the Dempsey Roll himself, something he wanted to do also. ... Kamogawa believes Ippo is going against the currents of the modern boxing world, and that they are sending a challenge to the modern boxing world.",
+     "shows": "420 is in ep 102 as p.1-15 and 19 of 20, the same range the episode page gives; no other episode is named; its summary has Kamogawa glad Ippo is improving the Dempsey Roll and the challenge to modern boxing, the beat NTV's synopsis closes on",
+     "lineage": "archive of ippo.fandom.com (Wiki Ippo editors), plain fetch of the web.archive.org copy; the live host answers a Cloudflare challenge (HTTP 403 'Just a moment...' on its robots file, read again alone 2026-12-16), the archive case of call 40; read again by me 2026-12-16 (the archive route open); first read before the 12:20 UTC suspension, second-read by the verifier; captured 2025-07-17 (one lineage with the episode page)"
     },
     {
      "url": "https://web.archive.org/web/20250717114751/https://ippo.fandom.com/wiki/Chapter_416",
      "quote": "Pages 20 ... Episode Round 26 ( Season 2 ) ... After Ippo 's interview, Yagi announces in early spring, Ippo's next defence will be at the Champion Carnival , Aoki has a title challenge ... Miyata then appears before him ... Ippo runs to the gym and asks Kamogawa why he turned down all of Miyata's requests",
      "shows": "416 (20 pages) is named for ep 102 only, with no pages given; its summary's events are the ones the NTV synopsis gives for the episode's first half",
-     "lineage": "archive of ippo.fandom.com (Wiki Ippo editors), plain fetch of the web.archive.org copy; the live host answered a Cloudflare challenge / 403. Read BEFORE the 2026-12-16 12:20 UTC suspension of the archive route: held: archive; captured 2025-07-17 (one lineage with the episode page)"
+     "lineage": "archive of ippo.fandom.com (Wiki Ippo editors), plain fetch of the web.archive.org copy; the live host answers a Cloudflare challenge (HTTP 403 'Just a moment...' on its robots file, read again alone 2026-12-16), the archive case of call 40; first read before the 12:20 UTC suspension, second-read by the verifier; captured 2025-07-17 (one lineage with the episode page)"
     },
     {
      "url": "https://web.archive.org/web/20230601162245/https://ippo.fandom.com/wiki/Chapter_417",
      "quote": "Pages 16 ... Episode Round 26 ( New Challenger ) ... Kamogawa realises that, against Miyata's counter , Ippo's Dempsey Roll is his own greatest weakness.",
      "shows": "417 (16 pages) is named for ep 102 only, with no pages given; the episode page gives p.1-15",
-     "lineage": "archive of ippo.fandom.com (Wiki Ippo editors), plain fetch of the web.archive.org copy; the live host answered a Cloudflare challenge / 403. Read BEFORE the 2026-12-16 12:20 UTC suspension of the archive route: held: archive; captured 2023-06-01 (one lineage with the episode page)"
+     "lineage": "archive of ippo.fandom.com (Wiki Ippo editors), plain fetch of the web.archive.org copy; the live host answers a Cloudflare challenge (HTTP 403 'Just a moment...' on its robots file, read again alone 2026-12-16), the archive case of call 40; first read before the 12:20 UTC suspension, second-read by the verifier; captured 2023-06-01 (one lineage with the episode page)"
     },
     {
      "url": "https://web.archive.org/web/20251012182856/https://ippo.fandom.com/wiki/Episode_1_(Season_3)",
      "quote": "Season 3 #1 ... Manga Round 418 (p.7-8) Round 419 (p.11-14) Round 425 (p.5-11) Round 426 (p.3, 10-19)",
      "shows": "the pages of 418 and 419 the wiki gives to our ep 103 (Rising #1) are other pages than those it gives to ep 102",
-     "lineage": "archive of ippo.fandom.com (Wiki Ippo editors), plain fetch of the web.archive.org copy; the live host answered a Cloudflare challenge / 403. Read BEFORE the 2026-12-16 12:20 UTC suspension of the archive route: held: archive; captured 2025-10-12 (one lineage with the episode page)"
+     "lineage": "archive of ippo.fandom.com (Wiki Ippo editors), plain fetch of the web.archive.org copy; the live host answers a Cloudflare challenge (HTTP 403 'Just a moment...' on its robots file, read again alone 2026-12-16), the archive case of call 40; first read before the 12:20 UTC suspension, second-read by the verifier; captured 2025-10-12 (one lineage with the episode page)"
     },
     {
      "url": "https://web.archive.org/web/20140308063708/http://www.ntv.co.jp:80/ippo/newchallenger/story/26.html",
      "quote": "★最終回 「New Challenger」 2009.06.30 O.A. ... 春先には、一歩の４度目のタイトル防衛戦、青木の日本タイトル挑戦、板垣の新人王戦などイベントが目白押し。... 練習帰りの一歩が、突然現れた宮田に、いきなり胸倉をつかまれて、文句を言われた。... 鴨川は、一歩のデンプシーロールこそが宮田戦においての致命的な弱点になると考えたのだ。... 一歩の計画は、連打の回数とスピードのアップ。そのヤル気を評価した鴨川は、一歩と一緒に、近代ボクシングに通用するデンプシーロールを作り上げようと、決意した。",
-     "shows": "events only, no chapter numbers: the spring schedule and Miyata's confrontation (416), Kamogawa's view that the Dempsey Roll is Ippo's fatal weakness against Miyata (417), the faster Dempsey Roll (418/419), Kamogawa resolving to build a modern Dempsey Roll with Ippo (420), matched by me to the wiki's chapter summaries",
-     "lineage": "Nippon TV, the broadcaster's own story page (licensor synopsis); live URL now answers 404 (page gone, host up, not a refusal); archive of ntv.co.jp, captured 2014-03-08, plain fetch, Shift_JIS"
+     "shows": "events only, no chapter numbers: the spring schedule and Miyata's grab (416), Kamogawa's view that the Dempsey Roll is Ippo's fatal weakness against Miyata (417), Ippo's plan to raise the Dempsey Roll's number of blows and its speed (the training of 418, as ch 418's page gives it), Kamogawa resolving to build a Dempsey Roll for modern boxing with Ippo (420); matched by me to the wiki's chapter summaries. It names none of the scenes ch 419's page gives (the Shimabukuro video, the 'similar fighter' talk, Kamogawa ordering Ippo to forget the Dempsey Roll), so it does not back the 419 share",
+     "lineage": "Nippon TV, the broadcaster's own story page (licensor synopsis); archive of ntv.co.jp, captured 2014-03-08; page gone: the live URL https://www.ntv.co.jp/ippo/newchallenger/story/26.html answers 404 (read again 2026-12-16), not a refusal, so the protocol's 'a page that is gone' case; the live host's robots file (https://www.ntv.co.jp/robots.txt) was read first and alone: 'User-agent: * / Allow: /', with only /3min/search/ and /search/ disallowed for Google-CloudVertexBot and Googlebot, no Anthropic agent named; plain fetch of the Wayback Machine's raw copy, Shift_JIS, read again by me 2026-12-16"
     }
    ],
    "sentence_after": "416 (p.1-19), 417 (p.1-15), 418 (p.1-5, 16-17), 419 (p.16-19), 420 (p.1-15, 19)",
@@ -152,7 +152,7 @@
     ],
     "left_out": [],
     "question": null,
-    "remark": "Mine: every row carries pages, so all seven are partially_adapted; 419 (p.16-19) is four pages and the script will size it. The wiki's own page counts are 20 for 416, 16 for 417 and 20 for 420, so p.1-19, p.1-15 and p.1-15, 19 leave pages unadapted anywhere the wiki names (416 p.20, 417 p.16, 420 p.16-18 and 20), as do 418 p.6, 9-15 and 419 p.1-10; ep 103's 418 (p.7-8) and 419 (p.11-14) are not the same pages as ep 102's. START 416 and END 420 stand. My guess, nothing more: the stored word '(page-split)' recorded that 418 and 419 are shared with ep 103."
+    "remark": "Mine: every row carries pages, so all seven are partially_adapted; 419 (p.16-19) is four pages and the script will size it. The wiki's own page counts are 20 for 416, 16 for 417 and 20 for 420, so p.1-19, p.1-15 and p.1-15, 19 leave pages unadapted anywhere the wiki names (416 p.20, 417 p.16, 420 p.16-18 and 20), as do 418 p.6, 9-15 and 419 p.1-10; ep 103's 418 (p.7-8) and 419 (p.11-14) are not the same pages as ep 102's. The pages of 416 and 417 and the whole 419 share rest on the wiki's fields alone (NTV's synopsis backs 416, 417, 418's training and 420 by events, not 419). START 416 and END 420 stand. My guess, nothing more: the stored word '(page-split)' recorded that 418 and 419 are shared with ep 103."
    },
    "repairs": [],
    "could_not_reach": [
@@ -164,7 +164,7 @@
     {
      "before": "https://hajimenoippo.fandom.com/robots.txt",
      "refused": "https://ippo.fandom.com/robots.txt",
-     "would_show": "the live Wiki Ippo episode and chapter pages (Episode_26_(Season_2), Chapter_416 to Chapter_420) with their adaptation fields; HTTP 403 Cloudflare challenge. Their archived copies were read before the suspension and are named as archives"
+     "would_show": "the live Wiki Ippo episode and chapter pages (Episode_26_(Season_2), Chapter_416 to Chapter_420) with their adaptation fields; HTTP 403 Cloudflare 'Just a moment...' challenge (again 2026-12-16). Their Internet Archive copies were read under the archive case (call 40), after web.archive.org/robots.txt (404) and the archived ippo.fandom.com robots file (captured 2024-08-30; no Anthropic agent named)"
     },
     {
      "before": "https://www.animefillerguide.com/robots.txt",
@@ -177,7 +177,6 @@
  ],
  "flags_for_sean": [
   "ep 103 (stored note: 'Rising opener stitches recap + restart + flash-forward'; batch 15's words called 418 p.7-8 and 419 p.11-14 'recap slivers ... already adapted in ep 102'): Wiki Ippo's fields give ep 103 those pages and ep 102 other pages of 418/419, so whether ep 103's share is a recap of ep 102 is not established; worth a look when ep 103 is read.",
-  "Wiki Ippo disagrees with itself on ep 102's pages: Chapter_418 says p.16-19 and Chapter_419 says p.15-19 where Episode_26_(Season_2) says p.16-17 and p.16-19; the sentence keeps the shared pages.",
-  "held: archive. Every Wiki Ippo page cited here was read from web.archive.org copies of a host that answered a challenge, before the 12:20 UTC suspension; the NTV synopsis was read from an archive of a page that now answers 404 on a live host (gone, not refused)."
+  "Wiki Ippo disagrees with itself on ep 102's pages: Chapter_418 says p.16-19 and Chapter_419 says p.15-19 where Episode_26_(Season_2) says p.16-17 and p.16-19; the sentence keeps the shared pages."
  ]
 }

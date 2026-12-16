@@ -173,6 +173,16 @@ an archived copy. Everything else in their fetch rule stands.
   may read the Internet Archive's copy of that page (`web.archive.org`, after its own robots file, read first and
   alone). The source's `lineage` says "archive of <host>, captured <date>", and it is the same lineage as the live page
   would be. Record the live refusal in `could_not_reach` all the same.
+- **A page that is gone is not a refusal.** Where a live host answers 404 for a page it once served (a broadcaster's
+  old episode page), or the host no longer exists, the Internet Archive's copy is a source like any other, after the
+  live host's robots file where there is one: no rule of Sean's is in play, and his words of 2026-12-16 cover it
+  ("this can sometimes be the only way info still exists"). It is labeled the same way, "archive of <host>, captured
+  <date>", and its `lineage` adds "page gone" (hajime-no-ippo-the-fighting 102's NTV page, raised by its verifier).
+- **A scan site is not a source.** Pages of a manga served by a fan-translation or scan site (MangaDex and the
+  like) are not read: MangaDex's own robots file disallows its page endpoint (`/at-home/`) for every agent, and a
+  fan scan of a licensed work is no source for this catalog until Sean says by name that it is. A site's listing of
+  chapter numbers and titles is a lead at most. (Added 2026-12-16 after wave 5: an agent read twelve pages of an
+  orange chapter that way; the read was struck, its files removed, and the list judged again without it.)
 - **Still a stop:** a robots file that names an Anthropic agent with `Disallow: /` (no page of that host, live or
   archived); any changed client name, any proxy, any answer to a CAPTCHA or a challenge. None of these is done on any
   instruction.

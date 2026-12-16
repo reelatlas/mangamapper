@@ -1,15 +1,39 @@
 {
  "series_id": "we-never-learn-bokuben",
- "summary": "Not settled. The episode's two stories are shown by the licensor and en-WP, its title is the title en-WP lists for ch 54, and ch 44's title belongs to ep 14, but no chapter summary of 54-56 could be read (the fandom wiki, Comic Vine, TV Tropes, MyAnimeList and Shueisha refused; Viz's chapters need sign-in), so neither the extent of 56 nor the START can be proved.",
+ "summary": "Not settled on its main question, but half answered: the We Never Learn fandom wiki, read from the Internet Archive, lists ch 54 and 56 for ep 15 and ch 44 for ep 14, so the stored START 44 is ep 14's chapter and a repair to 54 is proposed (medium, one lineage plus en-WP title ties). How much of ch 56 the episode shows is still unproved: the wiki's ch 56 page is an empty stub in its only capture and the chapter itself on Viz needs sign-in.",
  "lists": [
   {
    "episode": 15,
    "sentence": "54, 56 (heavy skipping)",
    "question": "Does '56 (heavy skipping)' mean 56 is covered start to end and cut down (shortened) or only part of it is shown (partially_adapted)? And the stored START is 44 while the sentence starts at 54 with no word to explain it: is 44 or 54 a typo?",
    "answer": "could_not_settle",
-   "finding": "The licensor's synopsis and en-WP show ep 15 tells two stories, Asumi's maid housekeeping round and Mafuyu's sleepless test day with her lost key; the episode's title is the title en-WP lists for ch 54, Viz places the housekeeping story in volume 7, and ch 44's title is ep 14's title (en-WP's chapter list and ja-WP's episode list, character for character), so nothing read ties ep 15 to ch 44. No page read places the Mafuyu story in ch 56 (or 55), or says how much of that chapter is shown; ch 56's title only names a 'Predecessor', so the extent of 56 is not established. Tried: the fandom wiki (Cloudflare challenge), the publisher (Shueisha 403; Viz chapter pages need sign-in, the Viz volume blurb read), MangaDex (only ch 1-4 uploaded), Comic Vine, TV Tropes and MyAnimeList (robots refuse Anthropic agents), Japanese chapter-review and episode-guide searches (ABEMA Times' ep-2 article names no chapter).",
+   "finding": "The We Never Learn fandom wiki, read from the Internet Archive, lists ch 54 and ch 56 (not 55) as what ep 15 adapts and ch 44, 47 and 50 as what ep 14 adapts, and its ch 44 page names Episode 14; en-WP's chapter titles agree (ch 44's title is ep 14's, ch 54's is ep 15's). The wiki's ch 56 page, in its only capture, is a stub with no synopsis and no ch 54 or 55 page was captured, so no page says which scenes ch 56 holds or whether the episode shows all of it, and 'heavy skipping' stays unproved either way. Tried for a second lineage that names chapters: Kinokuniya's vol 7 page (the publisher's blurb only, volume-level), ANN (no review of this episode found), Japanese chapter-review and title searches (nothing), plus the first pass's list.",
    "confidence": null,
    "sources": [
+    {
+     "url": "https://web.archive.org/web/20260212101301/https://weneverlearn.fandom.com/wiki/Episode_15",
+     "quote": "Adapted From Question 54 Question 56 ... Because the High Stage is offering housekeeping services to customers, Nariyuki is hired to help oversee Asumi 's work. ... Late that afternoon at her house, Kirisu realizes she's lost the keys to her apartment.",
+     "shows": "the wiki's episode page lists ch 54 and ch 56 as what our ep 15 (aired October 13, 2019) adapts, and not ch 55; its synopsis shows the episode's events (the housekeeping round, then Kirisu's all-nighter, the seminar sneeze and the lost key). It does not say how much of either chapter is shown",
+     "lineage": "archive of weneverlearn.fandom.com, captured 2026-02-12 (the We Never Learn fandom wiki; robots file read from the archive's capture of 2026-01-10, no Anthropic agent named)"
+    },
+    {
+     "url": "https://web.archive.org/web/20260214165941/https://weneverlearn.fandom.com/wiki/Episode_14",
+     "quote": "Adapted From Question 44 Question 47 Question 50 ... He and a Genius Each Consider a Decision Pertaining to [X] (天才と彼はその［ｘ］なる判定に銘々慮る ...) is the fourteenth episode of the We Never Learn anime series.",
+     "shows": "ch 44 is listed as adapted by our ep 14 (the wiki's Episode 14, aired October 6, 2019), the episode before ep 15",
+     "lineage": "archive of weneverlearn.fandom.com, captured 2026-02-14 (the We Never Learn fandom wiki: one lineage with the Episode 15 page)"
+    },
+    {
+     "url": "https://web.archive.org/web/20200813015117/https://weneverlearn.fandom.com/wiki/Question_44",
+     "quote": "Question 44 The genius and him each contemplate the evaluation of [X] Japanese 天才と彼はその[x]なる判定に銘々慮る ... Volume 6 Story Arc Summer Vacation Arc Anime Episode Episode 14",
+     "shows": "the CHAPTER page for ch 44 names Episode 14 as its anime episode; its synopsis section is empty",
+     "lineage": "archive of weneverlearn.fandom.com, captured 2020-08-13 (the We Never Learn fandom wiki: same lineage as the episode pages)"
+    },
+    {
+     "url": "https://web.archive.org/web/20221023121812/https://weneverlearn.fandom.com/wiki/Question_56",
+     "quote": "Question 56: Sometimes, Fate Tempts The Predecessor Toward An Unopposable [X] is the 56th chapter of the We Never Learn manga.",
+     "shows": "the chapter page for ch 56 holds only its title and volume (7); its Synopsis, Major Events and Characters sections are empty, so it says nothing of what ch 56 holds or how much of it the episode shows. It is the only capture of the page",
+     "lineage": "archive of weneverlearn.fandom.com, captured 2022-10-23 (the We Never Learn fandom wiki: same lineage)"
+    },
     {
      "url": "https://bokuben-anime.com/story/2nd/02.html",
      "quote": "#02 At Times, an Elder's Pride Is in Direct Opposition to X's Circumstances The maid café where Asumi works is starting a housekeeping service. Nariyuki and Asumi go together to their first clients, who turn out to be people they know, like Mafuyu and Uruka. ... On the day of a test, Mafuyu seems to have a more daunting presence than ever. It's because she stayed up all night creating the test and managed to power through her sleepiness. But then after school, Nariyuki spots Mafuyu suspiciously hunting for something under a vending machine.",
@@ -49,17 +73,61 @@
    ],
    "sentence_after": null,
    "reading": null,
-   "repairs": [],
+   "repairs": [
+    {
+     "episode": 15,
+     "field": "start_chapter",
+     "old": "44",
+     "new": "54",
+     "why": "Forced by this list's ask (its second half: 'is 44 or 54 a typo?'). The wiki's episode page for ep 15 lists 'Adapted From Question 54 Question 56'; its episode page for ep 14 lists 'Adapted From Question 44 Question 47 Question 50' and its ch 44 page reads 'Anime Episode Episode 14'; en-WP's chapter list gives ch 44 the title ep 14 aired under (天才と彼はその[x]なる判定に銘々慮る, matching ja-WP's S2 ep 1 title) and ch 54 the English title ep 15 aired under. Ep 15's first chapter is 54; 44 is ep 14's. This contradicts the A3 ruling of batch 12 (start_chapter 44), which Sean has said rests on older data. Confidence medium: only the wiki states the chapters; en-WP's ties are titles, and its ch 54 Japanese string is the same as the wiki's Episode 15 Japanese field, so that entry is not independent.",
+     "sources": [
+      {
+       "url": "https://web.archive.org/web/20260212101301/https://weneverlearn.fandom.com/wiki/Episode_15",
+       "quote": "Adapted From Question 54 Question 56 ... Because the High Stage is offering housekeeping services to customers, Nariyuki is hired to help oversee Asumi 's work. ... Late that afternoon at her house, Kirisu realizes she's lost the keys to her apartment.",
+       "shows": "the wiki's episode page lists ch 54 and ch 56 as what our ep 15 (aired October 13, 2019) adapts, and not ch 55; its synopsis shows the episode's events (the housekeeping round, then Kirisu's all-nighter, the seminar sneeze and the lost key). It does not say how much of either chapter is shown",
+       "lineage": "archive of weneverlearn.fandom.com, captured 2026-02-12 (the We Never Learn fandom wiki; robots file read from the archive's capture of 2026-01-10, no Anthropic agent named)"
+      },
+      {
+       "url": "https://web.archive.org/web/20260214165941/https://weneverlearn.fandom.com/wiki/Episode_14",
+       "quote": "Adapted From Question 44 Question 47 Question 50 ... He and a Genius Each Consider a Decision Pertaining to [X] (天才と彼はその［ｘ］なる判定に銘々慮る ...) is the fourteenth episode of the We Never Learn anime series.",
+       "shows": "ch 44 is listed as adapted by our ep 14 (the wiki's Episode 14, aired October 6, 2019), the episode before ep 15",
+       "lineage": "archive of weneverlearn.fandom.com, captured 2026-02-14 (the We Never Learn fandom wiki: one lineage with the Episode 15 page)"
+      },
+      {
+       "url": "https://web.archive.org/web/20200813015117/https://weneverlearn.fandom.com/wiki/Question_44",
+       "quote": "Question 44 The genius and him each contemplate the evaluation of [X] Japanese 天才と彼はその[x]なる判定に銘々慮る ... Volume 6 Story Arc Summer Vacation Arc Anime Episode Episode 14",
+       "shows": "the CHAPTER page for ch 44 names Episode 14 as its anime episode; its synopsis section is empty",
+       "lineage": "archive of weneverlearn.fandom.com, captured 2020-08-13 (the We Never Learn fandom wiki: same lineage as the episode pages)"
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/List_of_We_Never_Learn_chapters",
+       "quote": "Volume 6: {{Numbered list|start=43 |{{nihongo|\"Sometimes a Genius Travels Down Memory Lane with [X]\"|天才は時に[x]をともに分かち追懐する|...}} |{{nihongo|\"He and a Genius Each Consider a Decision Pertaining to [X]\"|天才と彼はその[x]なる判定に銘々慮る|...}}",
+       "shows": "ch 44's title is the title of our ep 14 (a title tie, not an adaptation claim)",
+       "lineage": "en-WP editors, read through the MediaWiki API (action=parse, wikitext), first pass"
+      }
+     ]
+    }
+   ],
    "could_not_reach": [
+    {
+     "before": "a web search (the session's search tool) for \"We Never Learn Wiki\" fandom Nariyuki Yuiga, which named the wiki's host as weneverlearn.fandom.com; the first pass had tried bokuben.fandom.com",
+     "refused": "https://weneverlearn.fandom.com/robots.txt",
+     "would_show": "the live wiki. The robots file came back 403 with a Cloudflare 'Just a moment...' challenge, so no live page of the host was read; the archive's captures were read instead (robots capture 2026-01-10, Episode 14, Episode 15, Question 44, Question 56). The archive holds no capture of Question 54 or Question 55, and its one capture of Question 56 (2022-10-23) is an empty stub"
+    },
     {
      "before": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_We_Never_Learn_episodes&prop=wikitext&format=json",
      "refused": "https://bokuben.fandom.com/robots.txt",
-     "would_show": "the We Never Learn fandom wiki (the stored row's own lineage, 'fandom + Wikipedia'): its per-episode chapter field and per-chapter summaries of ch 54-56. The robots file itself came back as a Cloudflare 'Just a moment...' challenge, so no page of the host was read"
+     "would_show": "first pass: a Cloudflare 'Just a moment...' challenge on the robots file of bokuben.fandom.com, a host the archive holds no capture of (availability endpoint: no snapshots); the wiki is at weneverlearn.fandom.com"
+    },
+    {
+     "before": "https://archive.org/wayback/available?url=bokuben.fandom.com/robots.txt",
+     "refused": "https://web.archive.org/cdx/search/cdx?url=bokuben.fandom.com&matchType=domain&limit=5",
+     "would_show": "the list of captures for bokuben.fandom.com; the archive answered 503 'Internet Archive: Temporarily Offline' twice (a minute apart). The availability endpoint reported no capture of that host at all, and the wiki turned out to be weneverlearn.fandom.com, whose capture list the CDX then served (200)"
     },
     {
      "before": "https://www.viz.com/shonenjump/chapters/we-never-learn",
      "refused": "https://www.viz.com/shonenjump/we-never-learn-chapter-56/chapter/16847?action=read",
-     "would_show": "needs sign-in: the chapter list marks Ch. 54, 55 and 56 'Join to read' (Viz Shonen Jump subscription); the pages of ch 54 (chapter/16828), 55 (16881) and 56 (16847) would show what each chapter holds and whether ep 15 takes all of ch 56. Not fetched"
+     "would_show": "needs sign-in (first pass; not fetched this time): the chapter list marks Ch. 54, 55 and 56 'Join to read'; the pages of ch 54 (chapter/16828), 55 (16881) and 56 (16847) would show what each chapter holds and whether ep 15 shows all of ch 56"
     },
     {
      "before": "a web search for We Never Learn chapter 56",
@@ -87,11 +155,11 @@
      "would_show": "AIPT's volume reviews (volume-level events); the host answered 403 on the robots file"
     }
    ],
-   "for_sean": "A chapter summary of ch 54, 55 and 56 settles both halves: the We Never Learn fandom wiki's chapter pages (bokuben.fandom.com, refused here by a Cloudflare challenge) or the chapters themselves on Viz Shonen Jump (needs sign-in; ch 54 = chapter/16828, 55 = 16881, 56 = 16847), or the Japanese volume 7. Read whether the Kirisu test-day and lost-key story is all of ch 56 (then 56 is whole or shortened) or only part of it, and whether ch 55 is in the episode. On START: the titles say ch 44 is ep 14's chapter and the episode's title is ch 54's, which points to 54, but START 44 is in your A3 ruling (batch 12) and no chapter summary was read, so it stays as ruled until one is."
+   "for_sean": "The chapter set and the START are now shown (ep 15 = ch 54 + 56, START 54, repair proposed), but not the extent of ch 56. One thing settles it: read ch 56 (Viz Shonen Jump, needs sign-in: chapter/16847; or the Japanese volume 7) and see whether all of it is Kirisu's all-nighter, the seminar where Nariyuki sneezes and the lost key she finds in her USB case, ending with him putting her to bed (then 56 is whole, or shortened if scenes are cut), or whether the chapter holds more than the episode shows (then 56 is partially_adapted). The wiki's Question 56 page has no synopsis in any capture."
   }
  ],
  "flags_for_sean": [
-  "A3 ruling (batch 12) on ep 15 stores start_chapter 44, while the episode titles point to ch 44 being ep 14's chapter (en-WP chapter list vol 6 + ja-WP S2 ep 1 title) and ep 15's title to ch 54; not re-decided here, since no chapter summary was readable.",
-  "en-WP's chapter list prints ch 54's Japanese title as '時には、長老の誇りはXの状況に直接反対', which is not the episode's Japanese title (先人の誇りは時に[X]どもの事情と背反す) and reads like a back-translation of the English; that entry is weak as a chapter-title witness."
+  "The START repair on ep 15 (44 -> 54) contradicts the A3 ruling of batch 12; it is proposed under your 2026-12-16 word that early rulings on older data are re-evaluated, and rests on the fandom wiki (archive) with en-WP title ties.",
+  "en-WP's chapter list prints ch 54's Japanese title as '時には、長老の誇りは［ｘ］の状況に直接反対' (back-translated from the English); the fandom wiki's Episode 15 page carries the same string as the episode's Japanese title, while the official title (ja-WP) is 先人の誇りは時に[X]どもの事情と背反す: one copied the other, so that entry is not an independent witness."
  ]
 }

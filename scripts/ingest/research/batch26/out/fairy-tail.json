@@ -1,44 +1,56 @@
 {
  "series_id": "fairy-tail",
- "summary": "Settled at medium: ep 155 adapts ch 265 and the first ten pages of ch 266, so the stored 165 should be 265. Ch 165 is a volume-20 chapter whose episodes are 69 and 76. The chapter numbers come from one lineage (the fan wiki, read through the Internet Archive). I matched its chapter summaries to English Wikipedia's episode summary and chapter titles myself. One repair: ep 155's START goes from 266 to 265.",
+ "summary": "Settled at medium: ep 155 adapts ch 265 whole and the first ten pages of ch 266, so the stored 165 is 265 (ch 165 is a volume-20 chapter whose episodes are 69 and 76). The chapter numbers rest on one lineage, the fan wiki read through the Internet Archive; I matched its ch 265 summary to its ep 155 summary scene by scene, and English Wikipedia's chapter titles and episode summary tie the episode to the Crocus chapter. One repair: ep 155's START goes from 266 to 265, held only once the row is at the manual tier (P8).",
  "lists": [
   {
    "episode": 155,
    "sentence": "165, 266",
    "question": "Is the first number 165 a typo for 265? Neighbors run 261-262, 263-264, then 266 and 267-268, and 165 is already ep 69 and ep 76's chapter.",
    "answer": "settled",
-   "finding": "The fan wiki's adaptation field for ep 155 reads 'Chapter 265 Chapter 266 (to page 10)'. Its ch 265 page names Episode 155 as the chapter's only episode, and its ch 266 page names Episodes 155 and 156; ep 156's field reads 'Chapter 266 (from page 10)'. English Wikipedia (a different editorship) gives ch 265 the title 花咲く都・クロッカス, which is ep 155's Japanese title, and its ep 155 summary has the Sting and Rogue encounter and the midnight preliminary. Those are ch 265's and ch 266's opening events in the wiki's chapter summaries, a match I made myself from an episode page and chapter pages. Ch 165 (妖精少女のウェンディ, vol 20) is the wiki's chapter for eps 69 and 76.",
+   "finding": "The fan wiki's adaptation field for ep 155 reads 'Chapter 265 Chapter 266 (to page 10)', and every scene of its ch 265 summary, from the arrival in Crocus to Erza waiting alone at Honeybone Lodge, is in its ep 155 summary (a match I made from an episode page and a chapter page). Ep 156's field takes ch 266 'from page 10', and ep 155 ends on the midnight preliminary that opens ch 266. English Wikipedia, a different editorship, gives ch 265 the title 花咲く都・クロッカス, which is ep 155's Japanese title, and its ep 155 summary holds the Sting and Rogue encounter and the midnight labyrinth.",
    "confidence": "medium",
    "sources": [
     {
      "url": "https://web.archive.org/web/20261206071552/https://fairytail.fandom.com/wiki/Episode_155",
      "quote": "Adapted from Chapter 265 Chapter 266 (to page 10)",
      "shows": "the wiki's adaptation field for ep 155: ch 265 unsplit, then ch 266 up to page 10",
-     "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2026-12-06; read as the Wayback id_ copy by a plain fetch. Live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
+     "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2026-12-06; read by a plain fetch of the Wayback id_ copy. The live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
     },
     {
      "url": "https://web.archive.org/web/20251207023147/https://fairytail.fandom.com/wiki/Chapter_265",
-     "quote": "Japanese Title 花咲く都・クロッカス ... Anime Episode Episode 155 ... Natsu, Lucy and Happy notice a fight going on in the middle of a street and they realize it's the two Dragon Slayers from Sabertooth , Sting Eucliffe and Rogue Cheney . ... they killed their Dragon parents. Elsewhere, Erza sits alone in Honeybone Lodge, angry the rest of the group is late.",
+     "quote": "Japanese Title 花咲く都・クロッカス ... Anime Episode Episode 155 ... Natsu, Lucy and Happy notice a fight going on in the middle of a street and they realize it's the two Dragon Slayers from Sabertooth, Sting Eucliffe and Rogue Cheney. ... they killed their Dragon parents. Elsewhere, Erza sits alone in Honeybone Lodge, angry the rest of the group is late.",
      "shows": "ch 265 is the Crocus chapter; its only episode is ep 155; its last beat (Erza waiting at the lodge) is the beat ep 155 moves on from",
-     "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2025-12-07; read as the Wayback id_ copy by a plain fetch. Live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
+     "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2025-12-07; read by a plain fetch of the Wayback id_ copy. The live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
+    },
+    {
+     "url": "https://web.archive.org/web/20251207023147/https://fairytail.fandom.com/wiki/Chapter_265",
+     "quote": "In the capital of Fiore, Crocus, Natsu, Gray, Lucy, Wendy, Happy and Carla are sitting in the middle of the city complaining about the after effects of Ultear's spell's effect ... Makarov, Bisca, Alzack, Asuka, Jet, Droy and Levy find the group. ... Makarov says that whoever wants to laugh, can laugh. ... Lucy recalls how only five members of the guild were selected to enter the tournament and that the Makarov chose Erza, Gray, Natsu, Wendy and Lucy. ... Levy says that she brought her Gale-Force Reading Glasses and already read the book. ... the rule that all members must be in their sleeping quarters at 12:00. ... Lucy, Natsu and Happy then run off to explore Crocus. Erza goes to their sleeping quarters, Honeybone Lodge, and inspects the place for anything suspicious. ... Lyon forcefully makes a bet with Gray ... Wendy and Carla visit the King of Fiore's Castle, Mercurius. While they talk, a mysterious devil-like creature looks down on them from the balcony, smiling. ... Lector explains about First and Second Generation Dragon Slayers, then announces that the Sabertooth Dragon Slayers are Third Generation ... Elsewhere, Erza sits alone in Honeybone Lodge, angry the rest of the group is late.",
+     "shows": "ch 265's summary, its first scene to its last, scene by scene: the arrival in Crocus with the Second Origin aches, Makarov and the guild, the five chosen, Levy's rules with the midnight rule, the walk around the city and Erza inspecting the lodge, Lyon's bet, Wendy and Carla at Mercurius with the small creature, Sting and Rogue, Erza alone at the lodge. Read with the next source: every one of these scenes is in ep 155's summary (a match I made from a chapter page and an episode page)",
+     "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2025-12-07; read by a plain fetch of the Wayback id_ copy. The live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
+    },
+    {
+     "url": "https://web.archive.org/web/20261206071552/https://fairytail.fandom.com/wiki/Episode_155",
+     "quote": "he announces the five members who will take part of the Grand Magic Games: Natsu, Gray, Lucy, Wendy and Erza. ... Upon arriving, Natsu and co. lie on the ground in the streets, still feeling exhausted from their Second Origin being opened. ... Makarov and the rest of the guild then appear ... Makarov says that anybody who wants to laugh can laugh ... Levy takes out her Gale-Force Reading Glasses and skims the text. ... Levy then reads a warning that says that the members must be back at their inn by midnight ... Natsu, Lucy and Happy then run off to tour the city ... heading straight to the inn to check things out. ... Lyon then makes a bet that if Lamia Scale wins, Juvia will join their guild. ... Night falls in Crocus and Wendy and Carla head to Mercurius to tour around. Behind them, a little black creature watches from afar. ... Lector explains the idea of a Third Generation Dragon Slayer ... they reply that they slew their own Dragon parents to become true Dragon Slayers ... Back at the inn, Erza is playing cards, wondering where the rest are.",
+     "shows": "ep 155's summary holds each scene of ch 265's summary, in the chapter's order, through Erza waiting at the inn; then it goes on into ch 266's opening (the others' return, midnight). Events only on this page: the chapters come from the pair with the chapter page above",
+     "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2026-12-06; read by a plain fetch of the Wayback id_ copy. The live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
     },
     {
      "url": "https://web.archive.org/web/20251106024643/https://fairytail.fandom.com/wiki/Chapter_266",
      "quote": "Anime Episode Episode 155 Episode 156 ... The clock finally hits midnight. The announcer for the tournament, which is a giant pumpkin-man, greets all the guilds as he floats above the city. He declares the Preliminary Event will begin to reduce to total number of teams down from one-hundred thirteen to eight.",
      "shows": "ch 266 is split between eps 155 and 156; the lodge scene and the midnight announcement open the chapter",
-     "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2025-11-06; read as the Wayback id_ copy by a plain fetch. Live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
+     "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2025-11-06; read by a plain fetch of the Wayback id_ copy. The live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
     },
     {
      "url": "https://web.archive.org/web/20261209084408/https://fairytail.fandom.com/wiki/Episode_156",
      "quote": "Adapted from Chapter 266 (from page 10)",
      "shows": "ep 156 takes ch 266 from page 10 on, the other side of ep 155's 'to page 10'",
-     "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2026-12-09; read as the Wayback id_ copy by a plain fetch. Live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
+     "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2026-12-09; read by a plain fetch of the Wayback id_ copy. The live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
     },
     {
      "url": "https://web.archive.org/web/20261206071552/https://fairytail.fandom.com/wiki/Episode_155",
      "quote": "Erza asks Lisanna for a favor, but before she can continue, the clock strikes midnight. ... A huge, spherical Labyrinth then appears behind Mato and he announce the Sky Labyrinth to begin.",
      "shows": "the episode's closing beats (events only): the midnight announcement and the labyrinth forming",
-     "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2026-12-06; read as the Wayback id_ copy by a plain fetch. Live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
+     "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2026-12-06; read by a plain fetch of the Wayback id_ copy. The live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
     },
     {
      "url": "https://en.wikipedia.org/wiki/Fairy_Tail_season_1",
@@ -55,8 +67,8 @@
     {
      "url": "https://web.archive.org/web/20250821143113/https://fairytail.fandom.com/wiki/Chapter_165",
      "quote": "Japanese Title 妖精少女のウェンディ ... Volume #20 Arc Oración Seis arc Edolas arc Anime Episode Episode 69 Episode 76",
-     "shows": "ch 165 is a volume-20 Oración Seis / Edolas chapter whose episodes are 69 and 76, not a Grand Magic Games chapter",
-     "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2025-08-21; read as the Wayback id_ copy by a plain fetch. Live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
+     "shows": "ch 165 is a volume-20 Oración Seis / Edolas chapter whose episodes are 69 and 76, not a Grand Magic Games chapter: the stored 165 is not this episode's chapter",
+     "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2025-08-21; read by a plain fetch of the Wayback id_ copy. The live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
     }
    ],
    "sentence_after": "265, 266 (p.1-10)",
@@ -92,7 +104,7 @@
     ],
     "left_out": [],
     "question": null,
-    "remark": "265 is whole: the wiki writes it unsplit in ep 155's field while splitting 266 by page, and the ch 265 page names ep 155 alone. 266 p.1-10 is this episode's END share. Ep 156's field takes 266 'from page 10', so page 10 is shared at the seam. Ten pages is more than five, so the share is not a scrap. The stored START 266 becomes 265 (repair). END stays 266. My reading, not a finding: the stored 165 is a one-digit slip for 265. The context's rulings (A6, T6, N35, T26 on eps 69, 246 and 256 and the total) do not touch this row."
+    "remark": "265 is whole on a match I made from a chapter page and an episode page, not on the wiki's field: every scene of the ch 265 summary, from the arrival in Crocus to Erza alone at Honeybone Lodge, is in the ep 155 summary in the chapter's order (the two quoted sources). Two lines of dialogue inside the chapter's Makarov scene (his 'aim for number one ... Mavis' line and his whispered wish for Laxus, Gildarts or Mirajane) are not on the episode summary; that is the summary's silence, not a page showing them cut, and the scene they sit in is shown. The chapter tells the choice of the five as Lucy's recollection where the episode summary shows it as a scene at the guild; whole says the viewer has seen ch 265, and does not deny that part of the episode's opening may be the anime's own. 266 p.1-10 is this episode's END share; ep 156's field takes 266 'from page 10', so page 10 is shared at the seam; ten pages is more than five, so it is not a scrap. START 266 becomes 265 (repair); END stays 266. Mine, not a finding: the stored 165 is a one-digit slip for 265. The context's rulings (A6, T6, N35, T26 on eps 69, 246 and 256 and the total) do not touch this row."
    },
    "repairs": [
     {
@@ -106,13 +118,25 @@
        "url": "https://web.archive.org/web/20261206071552/https://fairytail.fandom.com/wiki/Episode_155",
        "quote": "Adapted from Chapter 265 Chapter 266 (to page 10)",
        "shows": "the wiki's adaptation field for ep 155: ch 265 unsplit, then ch 266 up to page 10",
-       "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2026-12-06; read as the Wayback id_ copy by a plain fetch. Live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
+       "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2026-12-06; read by a plain fetch of the Wayback id_ copy. The live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
       },
       {
        "url": "https://web.archive.org/web/20251207023147/https://fairytail.fandom.com/wiki/Chapter_265",
-       "quote": "Japanese Title 花咲く都・クロッカス ... Anime Episode Episode 155 ... Natsu, Lucy and Happy notice a fight going on in the middle of a street and they realize it's the two Dragon Slayers from Sabertooth , Sting Eucliffe and Rogue Cheney . ... they killed their Dragon parents. Elsewhere, Erza sits alone in Honeybone Lodge, angry the rest of the group is late.",
+       "quote": "Japanese Title 花咲く都・クロッカス ... Anime Episode Episode 155 ... Natsu, Lucy and Happy notice a fight going on in the middle of a street and they realize it's the two Dragon Slayers from Sabertooth, Sting Eucliffe and Rogue Cheney. ... they killed their Dragon parents. Elsewhere, Erza sits alone in Honeybone Lodge, angry the rest of the group is late.",
        "shows": "ch 265 is the Crocus chapter; its only episode is ep 155; its last beat (Erza waiting at the lodge) is the beat ep 155 moves on from",
-       "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2025-12-07; read as the Wayback id_ copy by a plain fetch. Live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
+       "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2025-12-07; read by a plain fetch of the Wayback id_ copy. The live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
+      },
+      {
+       "url": "https://web.archive.org/web/20251207023147/https://fairytail.fandom.com/wiki/Chapter_265",
+       "quote": "In the capital of Fiore, Crocus, Natsu, Gray, Lucy, Wendy, Happy and Carla are sitting in the middle of the city complaining about the after effects of Ultear's spell's effect ... Makarov, Bisca, Alzack, Asuka, Jet, Droy and Levy find the group. ... Makarov says that whoever wants to laugh, can laugh. ... Lucy recalls how only five members of the guild were selected to enter the tournament and that the Makarov chose Erza, Gray, Natsu, Wendy and Lucy. ... Levy says that she brought her Gale-Force Reading Glasses and already read the book. ... the rule that all members must be in their sleeping quarters at 12:00. ... Lucy, Natsu and Happy then run off to explore Crocus. Erza goes to their sleeping quarters, Honeybone Lodge, and inspects the place for anything suspicious. ... Lyon forcefully makes a bet with Gray ... Wendy and Carla visit the King of Fiore's Castle, Mercurius. While they talk, a mysterious devil-like creature looks down on them from the balcony, smiling. ... Lector explains about First and Second Generation Dragon Slayers, then announces that the Sabertooth Dragon Slayers are Third Generation ... Elsewhere, Erza sits alone in Honeybone Lodge, angry the rest of the group is late.",
+       "shows": "ch 265's summary, its first scene to its last, scene by scene: the arrival in Crocus with the Second Origin aches, Makarov and the guild, the five chosen, Levy's rules with the midnight rule, the walk around the city and Erza inspecting the lodge, Lyon's bet, Wendy and Carla at Mercurius with the small creature, Sting and Rogue, Erza alone at the lodge. Read with the next source: every one of these scenes is in ep 155's summary (a match I made from a chapter page and an episode page)",
+       "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2025-12-07; read by a plain fetch of the Wayback id_ copy. The live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
+      },
+      {
+       "url": "https://web.archive.org/web/20261206071552/https://fairytail.fandom.com/wiki/Episode_155",
+       "quote": "he announces the five members who will take part of the Grand Magic Games: Natsu, Gray, Lucy, Wendy and Erza. ... Upon arriving, Natsu and co. lie on the ground in the streets, still feeling exhausted from their Second Origin being opened. ... Makarov and the rest of the guild then appear ... Makarov says that anybody who wants to laugh can laugh ... Levy takes out her Gale-Force Reading Glasses and skims the text. ... Levy then reads a warning that says that the members must be back at their inn by midnight ... Natsu, Lucy and Happy then run off to tour the city ... heading straight to the inn to check things out. ... Lyon then makes a bet that if Lamia Scale wins, Juvia will join their guild. ... Night falls in Crocus and Wendy and Carla head to Mercurius to tour around. Behind them, a little black creature watches from afar. ... Lector explains the idea of a Third Generation Dragon Slayer ... they reply that they slew their own Dragon parents to become true Dragon Slayers ... Back at the inn, Erza is playing cards, wondering where the rest are.",
+       "shows": "ep 155's summary holds each scene of ch 265's summary, in the chapter's order, through Erza waiting at the inn; then it goes on into ch 266's opening (the others' return, midnight). Events only on this page: the chapters come from the pair with the chapter page above",
+       "lineage": "archive of fairytail.fandom.com (the series' fan wiki), captured 2026-12-06; read by a plain fetch of the Wayback id_ copy. The live host answered a Cloudflare challenge. One lineage with every other fairytail.fandom page cited here"
       },
       {
        "url": "https://en.wikipedia.org/wiki/List_of_Fairy_Tail_chapters_(volumes_31%E2%80%9345)",
@@ -127,7 +151,7 @@
     {
      "before": "none (the first request of this task; the context file only)",
      "refused": "https://fairytail.fandom.com/robots.txt",
-     "would_show": "The live fan wiki answered with a Cloudflare 'Just a moment...' challenge. Its pages were read only through the Internet Archive's copies (Episode_155, Episode_156, Chapter_165, Chapter_265, Chapter_266), as 'Where you may read when a page refuses' allows. web.archive.org/robots.txt returned 404. No live page of the host was fetched. These archive reads were all made before the coordinator suspended the archive allowance mid-run. Nothing more was read after the suspension, and the copies stay cited here as archives with their capture dates."
+     "would_show": "The live host's robots file: it answered a Cloudflare 'Just a moment...' challenge (403), so the live file was never read and no live page of the host was fetched. Read instead from the Internet Archive (web.archive.org/robots.txt answered 404, read first and alone): the capture https://web.archive.org/web/20260124002745/https://fairytail.fandom.com/robots.txt (captured 2026-01-24) holds 'User-agent: SemrushBot', 'serpstatbot', 'GPTBot' and 'ImagesiftBot', each with 'Disallow: /', then a 'User-agent: *' group of Allow and Disallow lines on api.php and special pages, and 'User-agent: ias_crawler' with 'Crawl-delay: 1'; it names no Anthropic agent, so the host's pages stand as sources. Its pages (Episode_155, Episode_156, Chapter_165, Chapter_265, Chapter_266) were read as archive copies; the first reads came before the archive route was suspended at 12:20 UTC, and Episode_155 and Chapter_265 were read again for this revision after it was reopened (call 40)."
     },
     {
      "before": "https://web.archive.org/web/20261206071552/https://fairytail.fandom.com/wiki/Episode_155",
@@ -140,6 +164,6 @@
  ],
  "flags_for_sean": [
   "ep 156 (canon) stored '266': the fan wiki's ep 156 field reads 'Chapter 266 (from page 10)' (archived copy, 2026-12-09), so the neighbor's sentence could carry the part, e.g. '266 (p.10-end)'. No ask forces it, so this is a flag, not a repair.",
-  "ep 155's row was written by the afg writer, and animefillerguide's robots.txt refuses ClaudeBot, so I could not see whether that page prints 165 itself. If it does, P8 applies: a re-derive would bring 165 back over a corrected sentence unless the fix sits at the manual tier."
+  "Ep 155's repaired START 265 (and its sentence) hold only once the row is at the manual tier (P8), which the apply does: the row's writer today is afg, whose page I could not read (its robots file refuses ClaudeBot), and a re-derive on that tier would write its own values back over the repair."
  ]
 }
