@@ -481,3 +481,5 @@ Audited: 2026-12-13 at e108a601, through "2026-12-13: What RM58's briefs got wro
 
 **Promoted:** `docs/restructure/2026-12-16-rm78-step3/RECORD.md` ▸ "Builder Y" (decision 12: batches of at most 60 lists); the kit's `docs/runs/depth-log.md` ▸ "Starting budgets" (a reader's base cost).
 
+
+Tidied: 2026-12-15 at 61cac2b3, since the last (fixed 89, for Sean 2, logged 3; the docs half, by five read-only reviewers and one builder: the docs, skills and agents read against 218 commits, the state rewritten, P27 naming the whole gate, R30 call 15 done on its trigger; calls 22 and 23 of the eighth pass; RM83, RM84, RM85. The code half waits for RM78 step 3, which is in the same files, and is in the state row)
