@@ -1,13 +1,5 @@
-// The labels registry held to the frozen baseline of 2026-12-14 (RM58 wave 4b stage 2a): the baseline of
-// 2026-12-13 (stage 1) moved on Sean's word of 2026-12-14, his answers to the label calls, with edits under W2, W3,
-// W4, W5, W6, W7, W8, W9, W13, W14, W15 and W19, by scripts/restructure/labels-baseline-2026-12-14.ts; then
-// 2026-12-14-rm79, the source status Discontinued (RM79), by scripts/restructure/labels-baseline-2026-12-14-rm79.ts; then
-// 2026-12-15-continue, the continue point's words (RM58 rows L1 to L9, Sean's calls of 2026-12-13 to 2026-12-15) and
-// RM79's how line, by scripts/restructure/labels-baseline-2026-12-15-continue.ts; then 2026-12-15-rows, the stored words
-// of the new table episode_chapters (RM78, its calls 1 to 3), by scripts/restructure/labels-baseline-2026-12-15-rows.ts;
-// then 2026-12-16-read-from, the question "Where was it read?" named Read from (RM80 row 6, Sean's yes of 2026-12-16), by
-// scripts/restructure/labels-baseline-2026-12-16-read-from.ts; then 2026-12-16-best-estimate, the Certainty value Worked out
-// named Best estimate, its registry key best_estimate, the stored word worked_out kept (Sean's yes of 2026-12-16), by scripts/restructure/labels-baseline-2026-12-16-best-estimate.ts.
+// The labels registry held to the frozen baseline LABELS_BASELINE names (labels/index.ts). Each move of the baseline
+// is a script of its own (scripts/restructure/labels-baseline-*.ts).
 // The words are Sean's, so a record that drifts from the baseline fails here until the baseline itself is moved on his word.
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';

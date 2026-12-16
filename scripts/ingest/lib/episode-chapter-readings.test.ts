@@ -1,7 +1,8 @@
 // RM78 step 3, builder W: the packets over a fake reader, the reading's check rule by rule (each a broken copy of a
 // passing reading that must fail, with words an agent can act on), and the rows a checked reading gives. Real
-// sentences from docs/restructure/2026-12-16-rm78-step3/greedy-held.jsonl where a rule needs one. No case here rests
-// on what chaptersNamedAnywhere names inside a page list with a comma (builder N narrows that while this is built).
+// sentences from docs/restructure/2026-12-16-rm78-step3/greedy-held.jsonl where a rule needs one. Cases here
+// (`157 (p.18-20, 158 p.1-3)` among them) rest on what chaptersNamedAnywhere names inside a page list with a comma,
+// as builder N narrowed it (8abc272c).
 import { describe, expect, it } from 'vitest';
 import type { StoredEpisodeChapterRow } from './episode-chapters';
 import {

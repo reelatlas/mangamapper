@@ -970,7 +970,7 @@ describe('decision H: each check fires on the fault it guards', () => {
     expect(names(skip, r.two, r.one, ff)).toEqual([]);
   });
 
-  // the blind read's fuzz (fuzz.ts), two seeds: every list the lib converts passes every check of the proof, and every
+  // the blind read's fuzz, two seeds: every list the lib converts passes every check of the proof, and every
   // first-round list keeps its rows
   const fuzz = (seed0: number, n: number) => {
     let seed = seed0;
