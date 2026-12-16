@@ -7,6 +7,7 @@ import type { StoredEpisodeChapterRow } from './episode-chapters';
 import type { HeldRow, PositionClient } from './episode-chapters-write';
 import {
   PACKET_REASONS,
+  SPAN_LIMIT,
   applyLines,
   applyReadings,
   readingLists,
@@ -517,6 +518,12 @@ describe('the check, third round: one reading of spans, the converter\'s', () =>
     expect(r([vrow(2, 'Volumes 2-3'), vrow(3, 'Volumes 2-3')])).toEqual([]);
     only(r([vrow(2, 'Volumes 2-3'), vrow(3, 'novel')]), /row 3 \(volume 3\): read_from "novel" does not hold volume 3 after a volume word/);
     expect(r([vrow(2, 'Volumes 2-3'), vrow(3, 'Volumes 2-3'), vrow(4, 'Volumes 2-3')])[0]).toMatch(/row 4 \(volume 4\): the sentence writes no volume 4/);
+  });
+  it('4: a span of volumes counts its whole numbers as namesOf does: SPAN_LIMIT of them is read, one more names its two ends', () => {
+    const atLimit = volumesWritten(`vol 1-${SPAN_LIMIT}`);
+    expect(atLimit.size).toBe(SPAN_LIMIT);
+    expect(atLimit.has(1) && atLimit.has(SPAN_LIMIT)).toBe(true);
+    expect([...volumesWritten(`vol 1-${SPAN_LIMIT + 1}`)]).toEqual([1, SPAN_LIMIT + 1]);
   });
 });
 

@@ -77,7 +77,10 @@ async function main() {
           // definition once no page qualifies — clear them (ratio fallback
           // is honest; a stranger's volumes are not)
           const { count: stale } = await db.from('volume_boundaries').select('*', { count: 'exact', head: true }).eq('manga_anilist_id', mangaId).eq('source', 'wikipedia');
-          if (stale) await db.from('volume_boundaries').delete().eq('manga_anilist_id', mangaId).eq('source', 'wikipedia');
+          if (stale) {
+            const { error } = await db.from('volume_boundaries').delete().eq('manga_anilist_id', mangaId).eq('source', 'wikipedia');
+            if (error) throw new Error(error.message);
+          }
           await fileFlagOnce(runId, `manga:${mangaId}`, 'wikipedia', 'match_ambiguous', {
             title: t.title,
             note: 'no "List of X chapters" page family found',
@@ -184,7 +187,10 @@ async function main() {
         // the last Wikipedia volume closes nothing and is flagged with the disagreements below (RM58 round 3, item 5)
         const closed = closeLastWikiVolume(lastWiki, laterRows);
         lastWiki.chapterEnd = closed.chapterEnd;
-        await db.from('volume_boundaries').delete().eq('manga_anilist_id', mangaId).eq('source', 'wikipedia');
+        {
+          const { error } = await db.from('volume_boundaries').delete().eq('manga_anilist_id', mangaId).eq('source', 'wikipedia');
+          if (error) throw new Error(error.message);
+        }
         // N35 sourceShifts (2026-09-02): en-WP's list numbering converted into the ruled (printed) space before the rows land
         const parsedRows = bounds.map((b) => ({
           manga_anilist_id: mangaId,

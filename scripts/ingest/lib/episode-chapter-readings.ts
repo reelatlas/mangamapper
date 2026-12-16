@@ -306,7 +306,7 @@ export function volumesWritten(s: string): Set<number> {
   const out = new Set<number>();
   for (const m of s.matchAll(VOLUME)) {
     const a = Number(m[1]), b = m[2] === undefined ? a : Number(m[2]);
-    if (b < a || b - a > SPAN_LIMIT) { out.add(a); out.add(b); continue; }
+    if (b < a || b - a + 1 > SPAN_LIMIT) { out.add(a); out.add(b); continue; }
     for (let n = a; n <= b; n++) out.add(n);
   }
   return out;
