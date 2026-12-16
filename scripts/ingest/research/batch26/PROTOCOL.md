@@ -114,6 +114,9 @@ Three verifiers on a second model read wave 1's seven verdicts and sent 29 point
 - **`whole` needs a quote about the whole chapter.** Where no page sizes a chapter's share, `sentence_after` gives
   the part the pages show (a scene, named) and the reading follows the size ruling. A wiki's "chapters adapted"
   field lists chapters touched; it does not say each is adapted whole.
+- **Except an episode's only chapter (2026-12-16, my call 45).** Where an episode adapts one chapter and no page
+  sizes its share, the reading is `whole`, the reading brief's default, and its row says it is unsized;
+  `sentence_after` still names only what the pages show.
 - **A scene is placed in a chapter only on a quote about the CHAPTER.** An episode summary shows the episode. A
   part word in `sentence_after`, or in a repair's `new`, that rests only on an episode summary is struck.
 - **A quote shows what is in it, never what is absent.** "No page places chapter N here" is not a finding and no

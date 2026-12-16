@@ -1,8 +1,10 @@
-// Batch 26 wave 1 (RM89): what the wave's two apply scripts share. The verdict values of a curated map's entries (P10:
-// `old` and `new` from the verdict file, never retyped), the dry run's lines, the modes. The gates and the write are the
-// lib's (lib/anchor-research-write.ts); nothing here decides a value.
-import { readFileSync } from 'node:fs';
-import type { ResearchChange, ResearchPlan } from '../../lib/anchor-research-write';
+// Batch 26 (RM89): what the batch's apply scripts share. The verdict values of a curated map's entries (P10: `old` and
+// `new` from the verdict file, never retyped), the dry run's lines, the modes, what the verdicts propose that a map does
+// not rule, and the dry run / apply of a plain map (applyMap: apply-w1.ts's, apply-w2.ts's). The gates and the write are
+// the lib's (lib/anchor-research-write.ts); nothing here decides a value. The database is the caller's to hand in
+// (MapDeps), so this file loads with no env.
+import { readFileSync, readdirSync } from 'node:fs';
+import { applyResearchedPlan, planResearchedChanges, readResearchInput, researchApplyFlags, type AnchorClient, type ResearchChange, type ResearchPlan } from '../../lib/anchor-research-write';
 import { OUT, type Ruling, type RuledField } from './rulings-w1';
 
 type Repair = { episode: number; field: RuledField; old: string; new: string };
@@ -58,4 +60,78 @@ export function readMode(argv: readonly string[]): { mode: 'dry' } | { mode: 'ap
   const n = at('--expect-changes'), h = at('--expect-plan');
   if (!/^\d+$/.test(n) || !/^[0-9a-f]{12}$/.test(h)) return { refused: '--apply needs --expect-changes N and --expect-plan H, the dry run\'s' };
   return { mode: 'apply', expectChanges: Number(n), expectPlan: h };
+}
+
+/** a map whose entries a dry run names as ruled there, not in the map being run */
+export type OtherMap = { file: string; rulings: readonly Ruling[] };
+
+/** what the verdicts propose that no entry of `rulings` rules: reported, never applied (P10). A held file is one line
+ * (`apart`); a proposal another map rules is named with that map, never as not ruled */
+export function unruledLines(rulings: readonly Ruling[], held: readonly string[], apart: string, others: readonly OtherMap[] = []): string[] {
+  const out: string[] = [];
+  const has = (rs: readonly Ruling[], sid: string, ep: number, field: string, kind: string) => rs.some((r) => r.series === sid && r.episode === ep && r.field === field && r.kind === kind);
+  const elsewhere = (sid: string, ep: number, field: string, kind: string) => others.find((m) => has(m.rulings, sid, ep, field, kind))?.file;
+  // `  <head>: <what>not ruled`, or `ruled in <map>, not this map` where another map rules it
+  const said = (head: string, what: string, sid: string, ep: number, field: string, kind: string) => {
+    const at = elsewhere(sid, ep, field, kind);
+    return `  ${head}: ${what}${at ? `ruled in ${at}, not this map` : 'not ruled'}`;
+  };
+  for (const file of readdirSync(OUT).filter((f) => f.endsWith('.json')).sort()) {
+    if (held.includes(file)) { out.push(`  ${file}: ${apart}`); continue; }
+    const v = readVerdict(file);
+    for (const l of v.lists) {
+      if (l.answer !== 'settled') { out.push(`  ${v.series_id} ep ${l.episode}: ${l.answer}, not ruled`); continue; }
+      if (l.sentence_after !== l.sentence && !has(rulings, v.series_id, l.episode, 'chapters_adapted', 'sentence')) out.push(said(`${v.series_id} ep ${l.episode}`, 'sentence_after ', v.series_id, l.episode, 'chapters_adapted', 'sentence'));
+      for (const x of l.repairs ?? []) if (!has(rulings, v.series_id, x.episode, x.field, 'repair')) out.push(said(`${v.series_id} ep ${x.episode} ${x.field} (repair of list ${l.episode})`, '', v.series_id, x.episode, x.field, 'repair'));
+    }
+    for (const f of v.flags_for_sean ?? []) out.push(`  ${v.series_id} flag for Sean, not ruled: ${f.slice(0, 140)}${f.length > 140 ? '…' : ''}`);
+  }
+  return out;
+}
+
+/** a plain map's run: its entries, the files it never reads, and the words its lines carry */
+export type ApplyMap = {
+  /** the lines' prefix, `[batch26 apply-w1]` */
+  name: string;
+  /** the map's file, named in the first line (`rulings-w1.ts`) */
+  mapFile: string;
+  /** the script, named in the apply line (`apply-w1.ts`) */
+  script: string;
+  rulings: readonly Ruling[];
+  /** files apart (their own map and apply), and the one line each prints */
+  held: readonly string[];
+  apart: string;
+  /** maps whose entries this map's dry run names as ruled there */
+  others?: readonly OtherMap[];
+};
+/** the database, handed in by the script (lib/db.ts needs the env file) */
+export type MapDeps = { selectAll: Parameters<typeof readResearchInput>[0]; boundsFor: Parameters<typeof readResearchInput>[2]; client: AnchorClient };
+
+/** the dry run or the apply of a plain map through the one writer: every change, every gate's answer, what is not ruled,
+ * the plan hash and the exact apply line; the apply writes only the plan the dry run printed. Nothing goes to the note or
+ * to asterisk_review (apply-w1.ts's header says why) */
+export async function applyMap(m: ApplyMap, deps: MapDeps, argv: readonly string[]): Promise<void> {
+  const mode = readMode(argv);
+  if ('refused' in mode) { console.error(`${m.name} refused: ${mode.refused}`); process.exitCode = 2; return; }
+  const changes = changesOf(m.rulings, m.held);
+  const input = await readResearchInput(deps.selectAll, changes.map((c) => c.series_id), deps.boundsFor);
+  const plan = planResearchedChanges(input, changes, { note: null });
+  const positions = new Set(m.rulings.map((r) => `${r.series}#${r.episode}`)).size;
+  console.log(`${m.name} ${m.rulings.length} ruled entries on ${positions} positions (${m.mapFile}), values from ${OUT}${mode.mode === 'dry' ? ' — DRY RUN, nothing written' : ''}`);
+  for (const l of planLines(plan)) console.log(l);
+  console.log(`\nproposed by the verdicts, not ruled (reported, not applied):`);
+  for (const l of unruledLines(m.rulings, m.held, m.apart, m.others)) console.log(l);
+  const held = plan.positions.filter((p) => p.held.length);
+  console.log(`\n${m.name} ${plan.changes} changes on ${plan.positions.length} positions; ${plan.standing.length} already standing; ${plan.refused.length} refused; ${held.length} positions a gate answers otherwise`);
+  for (const s of plan.standing) console.log(`  STANDS ${s}`);
+  for (const r of plan.refused) console.log(`  REFUSED ${r}`);
+  for (const p of held) console.log(`  GATE ${p.series_id} ep ${p.episode}: ${p.held.join('; ')}`);
+  console.log(`  plan ${plan.hash}`);
+  if (mode.mode === 'dry') {
+    const flags = researchApplyFlags(plan);
+    console.log(flags ? `\nTo write them: npx tsx --env-file=.env.ingest scripts/ingest/research/batch26/${m.script} ${flags}` : '\nNo apply line: every refusal and every gate answer is curated first (P10), then the dry run is read again.');
+    return;
+  }
+  const got = await applyResearchedPlan({ client: deps.client, plan, expectChanges: mode.expectChanges, expectPlan: mode.expectPlan, review: false, log: (s) => console.log(s) });
+  console.log(`${m.name} wrote ${got.changes} changes on ${got.positions} positions`);
 }
