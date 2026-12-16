@@ -260,7 +260,7 @@ one list you were least sure of and why; your tool-call count.
 
 ## As it ran
 
-### The builds and their blind reads (2026-12-16, 01:5x to 04:xx UTC)
+### The builds and their blind reads (2026-12-16, 01:26 to 02:10 UTC)
 
 | piece | calls | tokens | what came back | then |
 |---|---|---|---|---|
@@ -271,3 +271,117 @@ one list you were least sure of and why; your tool-call count.
 **The rule's accepted risk (decision 1), mine to reverse:** `157 (p.18-20, 158)` names 157 alone: a bare number after a page list, inside the same parenthesis, with no page marker of its own, is read as a page. None of the 131 lists or their partners has that shape.
 
 **What the briefs got wrong.** W's brief worded "could name" as every whole number inside any span the sentence writes, which let a page span's numbers through: the check was built to the brief, and the blind read found it. X's brief asked for a guard held to "a dry run's counts" and did not say what a stale plan is: the builder added a count of rows read, which is the same weakness one level down. A brief for a guard names the thing guarded against, with the case that defeats a weaker guard.
+
+### Landed: the writer's function, the bundles, `main` (2026-12-16)
+
+| Step | When (UTC) | Read back |
+|---|---|---|
+| N merged | 01:5x | `62664a3b`; the converter's dry run from `main`: 6,217 lists to 15,458 rows (85 lists and 195 rows more), 3,200 waiting, thirteen checks ok |
+| W merged, after three fix rounds and three blind reads | 02:0x | `8190fb75`; the third read's faults go to builder Y (W had its three rounds) |
+| X merged, after a fix round and a second blind read (Fable: merge, apply the migration) | 02:1x | `cc23fc6f`; 26 of 26 cases on a throwaway Postgres, 6 fail with the guard removed |
+| The bundles rebuilt; test files out of the lib hash (R30 call 15) | 02:11 | `2723ae8d`; lib hash `feaf983e7594…` current in every bundle; the system census green |
+| `supabase db push --remote` | 02:12:40 | one migration, `20261216100000_replace_episode_chapters.sql`; the function read back: security invoker, `search_path=""`, execute for `postgres` and `service_role` only |
+| Deploy of the five functions | 02:12:47 | exit 0, 22 minutes after the hourly run of 01:40 |
+| One real run (`refresh-mu`) | 02:13:03 | `ingest_runs` 4209: ok |
+| Push of `main` | 02:14 | `2723ae8d` on `origin/main`; `episode_chapters` still 15,263 rows |
+
+**No stored value changed.**
+
+### The top-up's dry run, for my eye (2026-12-16 02:15 UTC; nothing written)
+
+`top-up-dry-2026-12-16.txt` beside this file: 6,217 lists the converter converts; 6,132 held the same; **85 not held yet, 195 rows** (whole 154, partially adapted on a true boundary 41), on 16 series (Rave Master 11, My Hero Academia 11, Hajime no Ippo 9, Iruma-kun 8, Record of Ragnarok 7, Blue Exorcist 7, Sket Dance 6, Rurouni Kenshin 2023 6, Jujutsu Kaisen 4, Hunter x Hunter 2011 4, Yu Yu Hakusho 3, World Trigger 3, Oshi no Ko 2, Edens Zero 2, One Piece 1, Golden Kamuy 1); held otherwise 0; held but no longer converted 0. The apply, on my yes, after a dry run made the same minute says the same: `--top-up --apply --expect-rows 195 --expect-lists 85 --expect-plan bb63d1f193d8`.
+
+### The trial: 12 series, two models, 278 lists (2026-12-16, 02:0x UTC)
+
+| | Sonnet | Haiku |
+|---|---|---|
+| lists that passed the check | 278 of 278 | 278 of 278 |
+| rows written | 683 | 581 |
+| lists sent to research | 104 | 119 |
+| tokens a series (12 agents) | 36 to 69 k, about 44 k | 45 to 113 k, about 80 k |
+| time a series | 16 to 85 s | 43 to 214 s |
+
+- **Agreement:** 204 of 278 lists the same (117 the same rows, 87 both to research); 49 where one wrote rows and the other asked for research; 25 with different rows. Read by the session, list by list for the 25 and a sample of 16 of the 49
+- **Misreads found:** one (Sonnet, Record of Ragnarok 29: the pages of chapter 54 copied onto chapter 55). Every other difference traces to the brief
+- **What the brief left open, and each model filled its own way:** whether a part of a chapter far outside the episode's run is a moved scene (Sonnet) or partially adapted (Haiku), nine lists of Beastars alone; whether five pages or fewer is judged a stretch or a chapter; another work's chapter (`Kanna ch 12`) as whole or as a moved scene; a bare chapter whose neighbor takes a scrap of it; a hedge on the episode ("loosely", "mostly anime-original"); two adjacent lists that both name a chapter bare
+- **A rule of the session's that was wrong:** "a row with pages is never whole" (`6 (complete — pp.106-146)` says a whole chapter and where it sits in its volume). Taken out
+- **The model for the wave: Sonnet.** Half the tokens, a third of the time, and where the brief was silent it read by the label's meaning; Haiku sent a list to research wherever a neighbor's words touched it (13 of 35 on Beastars against 6)
+- **The pile is two piles** (counted over all 2,659 lists of the packets): 1,797 lists have words of their own; 862 are plain numbers that wait because of another position (a chapter shared 495, outside START to END 298, a neighbor that cannot be counted 66, listed twice 3). Of the 862, 226 have a partner whose sentence carries words that may settle them, and 636 have no word anywhere to read. The wave reads 1,797 + 226; the 636 are a decision of their own, a rule or research, put to me with examples
+- **Found by the agents:** the packet's `partners` leaves out a neighbor that names the same chapter where the converter gave the list another reason first; the check reads `OVA 1`, `Section 6` and `2030` as chapters (the agents put them in `left_out`, which holds); a sentence that writes one chapter twice with words (`40 (part) … 40 (end)`) is refused
+
+### Decided by the session after the trial (mine to reverse)
+
+5. **Five pages or fewer is a rule, not a reading.** An agent writes pages as it reads them and never picks `few_pages` from numbers. The lib sets it: a chapter whose rows in a list all carry both page ends, together five pages or fewer, and that is the first or the last chapter of its list. Words (a tail, an opening, a closing teaser, a cold open, a snippet, a gag, "start of", "end of", first or last pages) are still the agent's
+6. **A part of a chapter outside the episode's stored START to END is a moved scene**; inside it, partially adapted. The label's own meaning ("from elsewhere in the source, placed here")
+7. **Another work's chapter keeps the extent its words give**, whole when bare, with `work` set; it is not a moved scene for being another work's
+8. **A bare chapter stays whole where a neighbor takes only a scrap of it** (a few pages, a scene, "opens on the tail of 98"): the scrap is the neighbor's row
+9. **A hedge on the episode sizes nothing** ("loosely", "mostly anime-original"): the row is what the entry says without it, the hedge in `note`
+10. **Two lists that both name a chapter bare, with no word on either side, are never an agent's to settle**: they are not sent
+11. **A row with pages may be whole** (the rule of the first fix round, taken back)
+
+## Builder Y: the check's fourth round, what the trial taught, and the readings' apply
+
+A fresh builder, since W had its three rounds (the kit's rule). "Every builder" above binds it. From the commit this
+section is pushed in. Budget: 170 calls. Its folder: `…/scratchpad/step3/Y/`.
+
+**Files it owns:** `scripts/ingest/lib/episode-chapter-readings.ts` and its test; `scripts/ingest/episode-chapter-packets.ts`;
+`scripts/ingest/check-episode-chapter-readings.ts`; a new `scripts/ingest/apply-episode-chapter-readings.ts`;
+`scripts/ingest/lib/episode-chapters-write.ts` and its test; `scripts/ingest/lib/episode-chapters-convert.ts` and its test
+(decisions 1 and 2 only); `supabase/tests/replace-episode-chapters.sh` and `.sql`; the lines for its scripts in
+`scripts/ingest/rosters.ts`, `docs/runbook.md`, `docs/architecture.md`. After any change under `scripts/ingest/lib/` that is
+not a test, it runs `npx tsx scripts/ingest/build-functions.ts` last and commits the five rebuilt bundles with it (`P3`; the
+session deploys).
+
+**The one reading, with places.**
+1. `chaptersNamedAnywhere` gains a second answer beside `has`: the list of what it names, each with its place in the
+   sentence (a number, or a span with both ends, and the index where it starts and ends). `has` is unchanged, and so is
+   every existing test and the fixture of the 131 lists. The hand-written second reading stays apart and untouched.
+2. The set-aside words gain `vols` and `volumes` (with or without a dot), in both readings: `10, Volumes 2-3` names 10 only.
+   If a line of the fixture or an old expectation moves, stop and say which.
+
+**The check, on that list of places** (each with a test that fails before and passes after; `157 (p.10-19), 158` style
+sentences from the blind reads are in the three checkers' replies, summarized under "The builds and their blind reads"):
+3. "Could name", "must answer" and `read_from` all come from the places: the lib's own scan of numbers between numbers is
+   removed. A row's chapter must be named at a place inside its `read_from` stretch, taken where the stretch sits in the
+   sentence (so a stretch that is a page list names nothing: `14 (p.10-19), 15` with row 15 read from `10-19` fails).
+4. Every whole number of a named span must be answered, a worded span too: `24 (2nd half)-28` needs 24, 25, 26, 27 and 28
+   each as a row or left out. A decimal removes no whole number a span names: `10-20, 15.5` must answer 15 and 15.5.
+   A span that starts on a decimal (`10.5-12`) names 10.5, 11 and 12, never 10.
+5. A row counted in volumes answers for its volume only, never for a chapter: `12, vol 12` with one volume-12 row fails.
+6. Two rows of one list with the same chapter pass where they differ in pages, extent, `reshown`, `first_episode`, `work`,
+   or in where their `read_from` stretches sit in the sentence (`40 (part), 38, 40 (end)`: two rows for 40).
+7. A row with pages may be `whole` (decision 11).
+8. The check of one list is linear in its rows: a list of 9,999 rows passes in under two seconds (a test with a generous bound).
+
+**Rules that move from the agent to the lib** (`rowsFromReading`, pure, each with tests):
+9. Decision 5: the extent `few_pages` by page count, as worded there. The reading itself must not use `few_pages` on a row
+   that carries pages: the check fails it with words that say the lib decides.
+
+**The packets.**
+10. `partners` is every other position of the series whose sentence names a chapter this list's sentence names (by the
+    places), nearest episode first, at most twelve with the count of the rest, each with the chapters in common.
+11. What goes to an agent: a list whose own sentence has words (anything but digits, spaces, commas, dots, hyphens and en
+    dashes), or a plain list with a partner whose sentence has words. A plain list with no worded partner gets no packet
+    entry; `index.json` counts those by reason (`left_out_plain`), and `plain.json` lists each (series, episode, sentence,
+    reason, START, END, partners) for the session.
+12. `--max-lists N` (default 60): a series with more lists is written as parts, `<series>.part-1.json` and on, each a
+    packet of its own. `manifest.json` packs the packet files into batches of at most N lists, in series order, each batch
+    a list of file names: one agent a batch. A reading file is named as its packet file is.
+
+**The readings' apply** (`apply-episode-chapter-readings.ts`, the one path a reading takes to the table):
+13. `--packets <folder> --readings <folder> [--series a,b] --verdict <repo path of the readings' kept folder>`, with
+    `--dry-run` or `--apply --expect-rows N --expect-lists M --expect-plan H` (and `--replace` where a position holds rows).
+    Every reading is checked first, and one failing list stops the run. Lists with `outcome: rows` become rows through
+    `rowsFromReading` (the row's `verdict` is the kept folder's path and the file's name) and go through `planWrite` and
+    `applyPlan`, nothing else. The dry run prints the counts (lists, rows, by extent, by writer, by series, new against
+    replacement), the lists sent to research by series, and writes to `--out <file>` every list as sentence and rows, and
+    to `--research-out <file>` every list sent to research with its question. No default folders.
+
+**The writer** (from its second blind read; none blocked the merge):
+14. A row is refused before any read unless each word column holds a word of its vocabulary (`written_by`, `extent`,
+    `certainty`, `source_kind` or null) and the row meets the table's own checks (a chapter or a volume; `first_episode`
+    only with `reshown`; pages in order; whole numbers below 2,147,483,648; `work`, `note` and `verdict` null or not
+    empty; a series id; an episode of 0 or more), so nothing the table would refuse reaches the function after earlier
+    chunks have been written. The kept Postgres script gains a case that deletes through the watch-position branch.
+
+**Ruled out.** The agents' brief (the session's); any write to the database; `main`; a push.

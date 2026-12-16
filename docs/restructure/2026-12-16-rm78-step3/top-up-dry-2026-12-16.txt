@@ -1,0 +1,112 @@
+[convert-episode-chapters --top-up] 9417 positions of 223 series read — DRY RUN, nothing written
+  the converter converts 6217 of 9417 lists (15458 rows); 3200 wait, never read or written here
+
+The checks (the plain pass and the stored values; any MISS stops the run)
+  ok   positions read = lists read: 9417 = 9417
+  ok   lists with a sentence (plain pass) = lists read − no sentence: 9093 = 9093
+  ok   entries agree, over the lists both passes split into as many entries: 12477 = 12477
+  ok   converted lists the two passes split differently = 0: 0 = 0
+  ok   converted lists the plain pass does not read as plain = 0: 0 = 0
+  ok   rows = the converted lists’ chapters (plain pass): 15458 = 15458
+  ok   converted lists whose rows are not the plain pass’s chapters in seq order, seq 1..n = 0: 0 = 0
+  ok   rows on a waiting list = 0: 0 = 0
+  ok   whole rows whose chapter another position of the series names = 0: 0 = 0
+  ok   whole rows whose chapter any other position’s sentence names anywhere = 0: 0 = 0
+  ok   partially_adapted rows not at an edge shared with the neighboring position = 0: 0 = 0
+  ok   converted lists of a series not counted in chapters = 0: 0 = 0
+  ok   converted lists with a chapter outside their stored START to END = 0: 0 = 0
+
+The top-up: every list the converter converts, beside episode_chapters
+  lists 6217: held the same 6132 · not held yet 85 (195 rows) · held otherwise 0
+
+Not held yet (each written whole by --apply)
+  blue-exorcist, episode 8: 6 → #1 6 whole [afg · derived · anime_filler_guide]
+  blue-exorcist, episode 9: 7 → #1 7 whole [afg · derived · anime_filler_guide]
+  blue-exorcist, episode 10: 8 → #1 8 whole [afg · derived · anime_filler_guide]
+  blue-exorcist, episode 12: 9 → #1 9 whole [afg · derived · anime_filler_guide]
+  blue-exorcist, episode 13: 10-11 → #1 10 whole [afg · derived · anime_filler_guide] · #2 11 partially_adapted [afg · worked_out · anime_filler_guide]
+  blue-exorcist, episode 14: 11-12 → #1 11 partially_adapted · #2 12 partially_adapted [afg · worked_out · anime_filler_guide]
+  blue-exorcist, episode 36: 32-33 → #1 32 partially_adapted [afg · worked_out · anime_filler_guide] · #2 33 whole [afg · derived · anime_filler_guide]
+  edens-zero, episode 10: 21-23 → #1 21 whole · #2 22 whole · #3 23 whole [manual · researched]
+  edens-zero, episode 11: 24-26 → #1 24 whole · #2 25 whole · #3 26 whole [manual · researched]
+  golden-kamuy, episode 5: 18-21 → #1 18 whole · #2 19 whole · #3 20 whole · #4 21 whole [manual · researched]
+  hajime-no-ippo-the-fighting, episode 3: 2-4 → #1 2 partially_adapted [afg · worked_out · anime_filler_guide] · #2 3 whole [afg · derived · anime_filler_guide] · #3 4 whole [afg · derived · anime_filler_guide]
+  hajime-no-ippo-the-fighting, episode 4: 5-6 → #1 5 whole · #2 6 whole [afg · derived · anime_filler_guide]
+  hajime-no-ippo-the-fighting, episode 5: 7-8 → #1 7 whole · #2 8 whole [afg · derived · anime_filler_guide]
+  hajime-no-ippo-the-fighting, episode 6: 9-11 → #1 9 whole [afg · derived · anime_filler_guide] · #2 10 whole [afg · derived · anime_filler_guide] · #3 11 partially_adapted [afg · worked_out · anime_filler_guide]
+  hajime-no-ippo-the-fighting, episode 7: 11-13 → #1 11 partially_adapted [afg · worked_out · anime_filler_guide] · #2 12 whole [afg · derived · anime_filler_guide] · #3 13 partially_adapted [afg · worked_out · anime_filler_guide]
+  hajime-no-ippo-the-fighting, episode 8: 13-15 → #1 13 partially_adapted [afg · worked_out · anime_filler_guide] · #2 14 whole [afg · derived · anime_filler_guide] · #3 15 partially_adapted [afg · worked_out · anime_filler_guide]
+  hajime-no-ippo-the-fighting, episode 9: 15-16 → #1 15 partially_adapted [afg · worked_out · anime_filler_guide] · #2 16 whole [afg · derived · anime_filler_guide]
+  hajime-no-ippo-the-fighting, episode 10: 17-19 → #1 17 whole [afg · derived · anime_filler_guide] · #2 18 whole [afg · derived · anime_filler_guide] · #3 19 partially_adapted [afg · worked_out · anime_filler_guide]
+  hajime-no-ippo-the-fighting, episode 11: 19-23 → #1 19 partially_adapted [afg · worked_out · anime_filler_guide] · #2 20 whole [afg · derived · anime_filler_guide] · #3 21 whole [afg · derived · anime_filler_guide] · #4 22 whole [afg · derived · anime_filler_guide] · #5 23 whole [afg · derived · anime_filler_guide]
+  hunter-x-hunter-2011, episode 5: 8-10 → #1 8 partially_adapted [afg · worked_out · anime_filler_guide] · #2 9 whole [afg · derived · anime_filler_guide] · #3 10 partially_adapted [afg · worked_out · anime_filler_guide]
+  hunter-x-hunter-2011, episode 6: 10-12 → #1 10 partially_adapted [afg · worked_out · anime_filler_guide] · #2 11 whole [afg · derived · anime_filler_guide] · #3 12 whole [afg · derived · anime_filler_guide]
+  hunter-x-hunter-2011, episode 7: 13-14 → #1 13 whole [afg · derived · anime_filler_guide] · #2 14 partially_adapted [afg · worked_out · anime_filler_guide]
+  hunter-x-hunter-2011, episode 8: 14-17 → #1 14 partially_adapted [afg · worked_out · anime_filler_guide] · #2 15 whole [afg · derived · anime_filler_guide] · #3 16 whole [afg · derived · anime_filler_guide] · #4 17 partially_adapted [afg · worked_out · anime_filler_guide]
+  jujutsu-kaisen, episode 7: 13-16 → #1 13 partially_adapted [afg · worked_out · anime_filler_guide] · #2 14 whole [afg · derived · anime_filler_guide] · #3 15 whole [afg · derived · anime_filler_guide] · #4 16 partially_adapted [afg · worked_out · anime_filler_guide]
+  jujutsu-kaisen, episode 8: 16-18 → #1 16 partially_adapted [afg · worked_out · anime_filler_guide] · #2 17 whole [afg · derived · anime_filler_guide] · #3 18 whole [afg · derived · anime_filler_guide]
+  jujutsu-kaisen, episode 9: 19-21 → #1 19 whole [afg · derived · anime_filler_guide] · #2 20 whole [afg · derived · anime_filler_guide] · #3 21 partially_adapted [afg · worked_out · anime_filler_guide]
+  jujutsu-kaisen, episode 10: 21-23 → #1 21 partially_adapted [afg · worked_out · anime_filler_guide] · #2 22 whole [afg · derived · anime_filler_guide] · #3 23 partially_adapted [afg · worked_out · anime_filler_guide]
+  my-hero-academia, episode 4: 3-4 → #1 3 partially_adapted [afg · worked_out · anime_filler_guide] · #2 4 whole [afg · derived · anime_filler_guide]
+  my-hero-academia, episode 5: 5-7 → #1 5 whole [afg · derived · anime_filler_guide] · #2 6 whole [afg · derived · anime_filler_guide] · #3 7 partially_adapted [afg · worked_out · anime_filler_guide]
+  my-hero-academia, episode 6: 7-8 → #1 7 partially_adapted [afg · worked_out · anime_filler_guide] · #2 8 whole [afg · derived · anime_filler_guide]
+  my-hero-academia, episode 7: 9-10 → #1 9 whole · #2 10 whole [afg · derived · anime_filler_guide]
+  my-hero-academia, episode 8: 11 → #1 11 whole [afg · derived · anime_filler_guide]
+  my-hero-academia, episode 9: 12-13 → #1 12 whole [afg · derived · anime_filler_guide] · #2 13 partially_adapted [afg · worked_out · anime_filler_guide]
+  my-hero-academia, episode 10: 13-15 → #1 13 partially_adapted [afg · worked_out · anime_filler_guide] · #2 14 whole [afg · derived · anime_filler_guide] · #3 15 whole [afg · derived · anime_filler_guide]
+  my-hero-academia, episode 11: 16-17 → #1 16 whole · #2 17 whole [afg · derived · anime_filler_guide]
+  my-hero-academia, episode 12: 18-19 → #1 18 whole · #2 19 whole [afg · derived · anime_filler_guide]
+  my-hero-academia, episode 13: 20-21 → #1 20 whole [afg · derived · anime_filler_guide] · #2 21 partially_adapted [afg · worked_out · anime_filler_guide]
+  my-hero-academia, episode 14: 21-22 → #1 21 partially_adapted [afg · worked_out · anime_filler_guide] · #2 22 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 5: 8-11 → #1 8 partially_adapted [afg · worked_out · anime_filler_guide] · #2 9 whole [afg · derived · anime_filler_guide] · #3 10 whole [afg · derived · anime_filler_guide] · #4 11 partially_adapted [afg · worked_out · anime_filler_guide]
+  oshi-no-ko, episode 2: 11-13 → #1 11 whole · #2 12 whole · #3 13 whole [afg · derived · anime_filler_guide]
+  oshi-no-ko, episode 3: 14-16 → #1 14 whole · #2 15 whole · #3 16 whole [afg · derived · anime_filler_guide]
+  rave-master, episode 18: 36-37 → #1 36 whole · #2 37 whole [manual · researched]
+  rave-master, episode 23: 45-46 → #1 45 whole · #2 46 whole [manual · researched]
+  rave-master, episode 24: 47 → #1 47 whole [manual · researched]
+  rave-master, episode 25: 48 → #1 48 whole [manual · researched]
+  rave-master, episode 26: 49 → #1 49 whole [manual · researched]
+  rave-master, episode 27: 50-51 → #1 50 whole · #2 51 whole [manual · researched]
+  rave-master, episode 28: 52-53 → #1 52 whole · #2 53 whole [manual · researched]
+  rave-master, episode 29: 54-55 → #1 54 whole · #2 55 whole [manual · researched]
+  rave-master, episode 30: 56-57 → #1 56 whole · #2 57 whole [manual · researched]
+  rave-master, episode 31: 58-59 → #1 58 whole · #2 59 whole [manual · researched]
+  rave-master, episode 32: 60-61 → #1 60 whole · #2 61 whole [manual · researched]
+  record-of-ragnarok, episode 6: 8-9 → #1 8 partially_adapted [afg · worked_out · anime_filler_guide] · #2 9 whole [afg · derived · anime_filler_guide]
+  record-of-ragnarok, episode 7: 10-11 → #1 10 whole [afg · derived · anime_filler_guide] · #2 11 partially_adapted [afg · worked_out · anime_filler_guide]
+  record-of-ragnarok, episode 8: 11-13 → #1 11 partially_adapted [afg · worked_out · anime_filler_guide] · #2 12 whole [afg · derived · anime_filler_guide] · #3 13 whole [afg · derived · anime_filler_guide]
+  record-of-ragnarok, episode 9: 14-15 → #1 14 whole · #2 15 whole [afg · derived · anime_filler_guide]
+  record-of-ragnarok, episode 10: 16-17 → #1 16 whole · #2 17 whole [afg · derived · anime_filler_guide]
+  record-of-ragnarok, episode 21: 39, 40 → #1 39 whole · #2 40 whole [manual · researched]
+  record-of-ragnarok, episode 26: 50, 51 → #1 50 whole · #2 51 whole [manual · researched]
+  rurouni-kenshin-2023, episode 4: 5-6 → #1 5 whole · #2 6 whole [afg · derived · anime_filler_guide]
+  rurouni-kenshin-2023, episode 5: 7-8 → #1 7 whole · #2 8 whole [afg · derived · anime_filler_guide]
+  rurouni-kenshin-2023, episode 6: 9-11 → #1 9 whole · #2 10 whole · #3 11 whole [afg · derived · anime_filler_guide]
+  rurouni-kenshin-2023, episode 7: 12-14 → #1 12 whole · #2 13 whole · #3 14 whole [afg · derived · anime_filler_guide]
+  rurouni-kenshin-2023, episode 8: 15-17 → #1 15 whole [afg · derived · anime_filler_guide] · #2 16 whole [afg · derived · anime_filler_guide] · #3 17 partially_adapted [afg · worked_out · anime_filler_guide]
+  rurouni-kenshin-2023, episode 9: 17-19 → #1 17 partially_adapted [afg · worked_out · anime_filler_guide] · #2 18 whole [afg · derived · anime_filler_guide] · #3 19 whole [afg · derived · anime_filler_guide]
+  sket-dance, episode 3: 5-6 → #1 5 whole · #2 6 whole [manual · researched]
+  sket-dance, episode 4: 7, 13 → #1 7 whole · #2 13 whole [manual · researched]
+  sket-dance, episode 7: 8-9 → #1 8 whole · #2 9 whole [manual · researched]
+  sket-dance, episode 8: 19-20 → #1 19 whole · #2 20 whole [manual · researched]
+  sket-dance, episode 9: 14, 24 → #1 14 whole · #2 24 whole [manual · researched]
+  sket-dance, episode 10: 15-17 → #1 15 whole · #2 16 whole · #3 17 whole [manual · researched]
+  welcome-to-demon-school-iruma-kun, episode 3: 3-4 → #1 3 partially_adapted [afg · worked_out · anime_filler_guide] · #2 4 whole [afg · derived · anime_filler_guide]
+  welcome-to-demon-school-iruma-kun, episode 4: 5-6 → #1 5 whole · #2 6 whole [afg · derived · anime_filler_guide]
+  welcome-to-demon-school-iruma-kun, episode 5: 7-8 → #1 7 whole · #2 8 whole [afg · derived · anime_filler_guide]
+  welcome-to-demon-school-iruma-kun, episode 6: 9-10 → #1 9 whole · #2 10 whole [afg · derived · anime_filler_guide]
+  welcome-to-demon-school-iruma-kun, episode 7: 11-12 → #1 11 whole · #2 12 whole [afg · derived · anime_filler_guide]
+  welcome-to-demon-school-iruma-kun, episode 9: 13-14 → #1 13 whole · #2 14 whole [afg · derived · anime_filler_guide]
+  welcome-to-demon-school-iruma-kun, episode 10: 15-16 → #1 15 whole · #2 16 whole [afg · derived · anime_filler_guide]
+  welcome-to-demon-school-iruma-kun, episode 11: 18, 22 → #1 18 whole · #2 22 whole [afg · derived · anime_filler_guide]
+  world-trigger, episode 7: 13-14 → #1 13 whole · #2 14 whole [afg · derived · anime_filler_guide]
+  world-trigger, episode 8: 15-16 → #1 15 whole · #2 16 whole [afg · derived · anime_filler_guide]
+  world-trigger, episode 10: 19-20 → #1 19 whole [afg · derived · anime_filler_guide] · #2 20 partially_adapted [afg · worked_out · anime_filler_guide]
+  yu-yu-hakusho-ghostfiles, episode 6: 19-20 → #1 19 whole · #2 20 whole [manual · researched]
+  yu-yu-hakusho-ghostfiles, episode 7: 21-22 → #1 21 whole · #2 22 whole [manual · researched]
+  yu-yu-hakusho-ghostfiles, episode 8: 23-24 → #1 23 whole · #2 24 whole [manual · researched]
+
+Held, but the converter now leaves it waiting or no longer sees it: 0 (nothing written there; their reading is step 3's)
+  0 positions hold rows written from a reading: not the converter's
+
+To write them: --top-up --apply --expect-rows 195 --expect-lists 85 --expect-plan bb63d1f193d8
