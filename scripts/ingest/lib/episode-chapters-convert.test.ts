@@ -629,12 +629,13 @@ describe('the second round (rules 27 to 33)', () => {
   it('rule 30: on a researched row a decimal is inside when its whole part is; an integer outside still waits', () => {
     expect(waits(conv([[47, '61-64, 64.5', { start: 61, end: 64, source: 'manual' }]]))).toEqual([[47, 'outside_start_end']]);
     expect(rowsAt(two([[47, '61-64, 64.5', { start: 61, end: 64, source: 'manual' }]]), 47).map((r) => r[0])).toEqual([61, 62, 63, 64, 64.5]);
-    expect(at(two([[47, '61-65', { start: 61, end: 64, source: 'manual' }]]), 47).wait).not.toBeNull();
-    expect(at(two([[47, '61-64', { start: 62, end: 64, source: 'wiki' }]]), 47).wait).not.toBeNull();
+    expect(at(two([[47, '61-65', { start: 61, end: 64, source: 'manual' }]]), 47)).toEqual(expect.objectContaining({ wait: 'outside_researched_range', why: '65 outside 61 to 64' }));
+    expect(at(two([[47, '61-64', { start: 62, end: 64, source: 'wiki' }]]), 47).wait).toBe('outside_researched_range');
   });
-  it('a derived chapter below the previous position\'s highest that no earlier position names stays held (rurouni-kenshin 3)', () => {
+  it('rule 33: a derived chapter below the previous position\'s highest that no earlier position names waits, stray_unheld (rurouni-kenshin 3)', () => {
     const series: P[] = [[2, '3', { start: 3, end: 3 }], [3, '2, 4', { start: 4, end: 4 }]];
-    expect(at(two(series), 3).wait).not.toBeNull();
+    expect(at(conv(series), 3).wait).toBe('outside_start_end');
+    expect(at(two(series), 3)).toEqual(expect.objectContaining({ wait: 'stray_unheld', why: '2 below ep 2\'s 3, named by no earlier position', partners: [2] }));
   });
   it('rule 27: neighbors at facing edges sharing two chapters, partially_adapted in both, worked out (a-couple-of-cuckoos 34/35)', () => {
     const series: P[] = [[34, '100-105', { start: 100, end: 105 }], [35, '104-109', { start: 105, end: 109 }]];
@@ -667,7 +668,7 @@ describe('the second round (rules 27 to 33)', () => {
   });
   it('rule 27 on a researched row asks its stored START to END: a shared chapter outside it is not partially_adapted', () => {
     const c = two([[1, '10-12', { start: 10, end: 10, source: 'manual' }], [2, '12-14', { start: 12, end: 14, source: 'manual' }]]);
-    expect(at(c, 1).wait).not.toBeNull();
+    expect(at(c, 1)).toEqual(expect.objectContaining({ wait: 'outside_researched_range', why: '11 outside 10 to 10' }));
     expect(rowsAt(c, 2)[0]).toEqual([12, 'partially_adapted', 'worked_out']);
   });
   it('rule 28: a researched START leaves out a few pages of the chapter the previous position ends on (seven-deadly-sins 81/82, 36/37)', () => {
@@ -697,12 +698,49 @@ describe('the second round (rules 27 to 33)', () => {
   });
   it('neighbors sharing three chapters or more, not identical, both wait (cardcaptor-sakura 70/71)', () => {
     const c = two([[70, '47-50', { start: 47, end: 50, source: 'manual' }], [71, '46-50', { start: 46, end: 50, source: 'manual' }]]);
-    expect(c.lists.map((l) => l.wait === null)).toEqual([false, false]);
+    expect(c.lists.map((l) => [l.episode, l.wait, l.why])).toEqual([[70, 'overlap_three_or_more', '4 with ep 71: 47, 48, 49, 50'], [71, 'overlap_three_or_more', '4 with ep 70: 47, 48, 49, 50']]);
     expect(c.rows).toEqual([]);
   });
   it('a shared chapter a sentence with words names stays held as the first round held it', () => {
     const c = two([[11, '11-12', { start: 11, end: 11 }], [12, '12-13, 14 (first half)', { start: 12 }]]);
-    expect(at(c, 11)).toEqual(expect.objectContaining({ wait: 'outside_start_end', second: expect.objectContaining({ read: false }) }));
+    expect(at(c, 11)).toEqual(expect.objectContaining({ wait: 'shared_chapter', why: '12, named with words in ep 12', partners: [12] }));
+    const held = conv([[11, '11-12', { start: 11 }], [13, '12-13, 14 (first half)']]);
+    expect(at(two([[11, '11-12', { start: 11 }], [13, '12-13, 14 (first half)']]), 11)).toEqual({ ...at(held, 11), second: { first: 'shared_chapter', read: true, rules: [], sized: [] } });
+  });
+  it('rule 29: a stray chapter an earlier list holds is a moved scene in the later; the earlier keeps it as its own rules give it (a-couple-of-cuckoos 35/36)', () => {
+    const series: P[] = [[35, '104-109', { start: 105, end: 109 }], [36, '108, 110-112', { start: 110, end: 112 }]];
+    expect(waits(conv(series))).toEqual([[35, 'outside_start_end'], [36, 'outside_start_end']]);
+    const c = two(series);
+    expect(rowsAt(c, 36)).toEqual([[108, 'moved_scene', 'worked_out'], [110, 'whole', 'derived'], [111, 'whole', 'derived'], [112, 'whole', 'derived']]);
+    expect(rowsAt(c, 35).map((r) => r[1])).toEqual(['whole', 'whole', 'whole', 'whole', 'whole', 'whole']);
+    expect(at(c, 35).second!.sized).toEqual([{ seq: 1, chapter: 104, rule: 30, partner: null }, { seq: 5, chapter: 108, rule: 29, partner: 36 }]);
+  });
+  it('rule 29: shared but not at the facing edges (haikyu 11/12), and a stray far back with its END (one-piece 316/320)', () => {
+    const haikyu = two([[11, '25-27', { start: 25, end: 27 }], [12, '25, 27-30', { start: 27, end: 30 }]]);
+    expect(rowsAt(haikyu, 12).map((r) => [r[0], r[1]])).toEqual([[25, 'moved_scene'], [27, 'moved_scene'], [28, 'whole'], [29, 'whole'], [30, 'whole']]);
+    expect(rowsAt(haikyu, 11).map((r) => r[1])).toEqual(['whole', 'whole', 'whole']);
+    const op: P[] = [[256, '358, 366', { start: 366, end: 366 }], [316, '433-435', { start: 433, end: 435 }], [320, '358, 435', { start: 435, end: 435 }]];
+    expect(at(conv(op), 320).wait).toBe('outside_start_end');
+    expect(at(two(op), 320).second!.sized).toEqual([{ seq: 1, chapter: 358, rule: 29, partner: 256 }, { seq: 2, chapter: 435, rule: 29, partner: 316 }]);
+    expect(rowsAt(two(op), 320).map((r) => r[1])).toEqual(['moved_scene', 'moved_scene']);
+  });
+  it('rule 29 and rule 33: the shared chapter is a moved scene, and the chapter below it no earlier list names waits (black-clover 38/39, hells-paradise 23/24)', () => {
+    const bc = two([[38, '54, 56', { start: 54, end: 56 }], [39, '55-56', { start: 56, end: 56 }]]);
+    expect(waits(conv([[38, '54, 56', { start: 54, end: 56 }], [39, '55-56', { start: 56, end: 56 }]]))).toEqual([[38, 'shared_chapter'], [39, 'outside_start_end']]);
+    expect(waits(bc)).toEqual([[38, null], [39, 'stray_unheld']]);
+    expect(rowsAt(bc, 38).map((r) => r[1])).toEqual(['whole', 'whole']);
+    expect(at(two([[23, '82-85', { start: 82, end: 85 }], [24, '68-70, 85', { start: 85, end: 85 }]]), 24)).toEqual(expect.objectContaining({ wait: 'stray_unheld', why: '68 below ep 23\'s 85, named by no earlier position' }));
+  });
+  it('rule 30: the decimal after its integer is a row; the shared chapter before it is not at the facing edge (blue-exorcist 47/48)', () => {
+    const series: P[] = [[47, '61-64, 64.5', { start: 61, end: 64 }], [48, '64-66', { start: 64, end: 66 }]];
+    expect(waits(conv(series))).toEqual([[47, 'outside_start_end'], [48, 'shared_chapter']]);
+    const c = two(series);
+    expect(rowsAt(c, 47).map((r) => [r[0], r[1]])).toEqual([[61, 'whole'], [62, 'whole'], [63, 'whole'], [64, 'whole'], [64.5, 'whole']]);
+    expect(at(c, 47).second!.rules).toEqual([29, 30]);
+    expect(rowsAt(c, 48).map((r) => [r[0], r[1]])).toEqual([[64, 'moved_scene'], [65, 'whole'], [66, 'whole']]);
+  });
+  it('a later position\'s stray mention never holds the earlier list, and an earlier stray never waits as stray_unheld', () => {
+    expect(waits(two([[1, '10-12', { start: 10, end: 12 }], [2, '13-15', { start: 13, end: 15 }], [3, '11, 16', { start: 16, end: 16 }]]))).toEqual([[1, null], [2, null], [3, null]]);
   });
   it('reads only the first round\'s three reasons; every other list, and every converted one, is as the first round left it', () => {
     const series: P[] = [[1, '1-2', { end: 2 }], [2, '2-3', { start: 2 }], [3, '5 (first half)'], [4, 'NOT adapted'], [5, '9-10'], [7, '30, 30', { start: 30, end: 30 }]];
@@ -714,7 +752,8 @@ describe('the second round (rules 27 to 33)', () => {
   it('keeps the first round\'s outcome for a list whose own sentence is not plain, and beside a neighbor that cannot be counted', () => {
     const kept = two([[1, '7 · 8; 8', { start: 7, end: 8 }]]);
     expect(at(kept, 1)).toEqual(expect.objectContaining({ wait: 'listed_twice', second: { first: 'listed_twice', read: false, rules: [], sized: [] } }));
-    const beside = two([[1, '10, 12-14', { start: 12, end: 14 }], [2, '4 (most) + minor ch-5 pulls']]);
-    expect(at(beside, 1)).toEqual(expect.objectContaining({ wait: 'outside_start_end' }));
+    const beside = two([[1, '10, 12-14', { start: 12, end: 14 }], [5, '4 (most) + minor ch-5 pulls']]);
+    expect(at(conv([[1, '10, 12-14', { start: 12, end: 14 }], [5, '4 (most) + minor ch-5 pulls']]), 1).wait).toBe('outside_start_end');
+    expect(at(beside, 1)).toEqual(expect.objectContaining({ wait: 'neighbor_uncountable', why: 'ep 5: 4 (most) + minor ch-5 pulls' }));
   });
 });

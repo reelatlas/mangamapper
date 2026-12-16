@@ -95,7 +95,10 @@ export const SHARED_CHAPTER = 'shared_chapter'; // 1f
 export const NEIGHBOR_UNCOUNTABLE = 'neighbor_uncountable'; // round 3
 export const WAIT_ORDER = [NO_SENTENCE, UNKNOWN_WRITER, WORDED_ENTRY, UNCOUNTABLE_ENTRY, ODD_NUMBER, WORK_NOT_STORED, OUTSIDE_START_END, LISTED_TWICE, SHARED_CHAPTER, NEIGHBOR_UNCOUNTABLE] as const;
 /** the reasons only the second round gives (RM78 step 3, RECORD.md rule 33: kept waiting for research) */
-export const SECOND_ROUND_WAITS = [] as const;
+export const OVERLAP_THREE_OR_MORE = 'overlap_three_or_more';
+export const STRAY_UNHELD = 'stray_unheld';
+export const OUTSIDE_RESEARCHED_RANGE = 'outside_researched_range';
+export const SECOND_ROUND_WAITS = [OVERLAP_THREE_OR_MORE, STRAY_UNHELD, OUTSIDE_RESEARCHED_RANGE] as const;
 /** every reason a list can wait for, the first round's in their order, then the second round's */
 export const WAIT_REASONS = [...WAIT_ORDER, ...SECOND_ROUND_WAITS] as const;
 export type WaitReason = (typeof WAIT_REASONS)[number];
@@ -112,6 +115,9 @@ export const WAIT_WORDS: Record<WaitReason, string> = {
   listed_twice: 'a chapter listed twice',
   shared_chapter: 'a chapter another position also lists',
   neighbor_uncountable: 'its neighbor cannot be counted',
+  overlap_three_or_more: 'two neighbors share three chapters or more',
+  stray_unheld: 'a chapter below the previous position’s highest that no earlier position names',
+  outside_researched_range: 'a chapter outside its researched START to END',
 };
 
 // ————————————————————————————————— one entry
@@ -525,14 +531,21 @@ function secondRound(seriesId: string, one: RoundOne, lists: ListOutcome[], rows
     const first = lists[i];
     if (!first.wait || !SECOND_ROUND_FROM.includes(first.wait)) return;
     const keep = () => { out[i] = { ...first, second: { first: first.wait!, read: false, rules: [], sized: [] } }; };
+    const wait = (reason: WaitReason, why: string, partners: number[] = []) => {
+      out[i] = { ...first, wait: reason, why, partners, greedy: undefined, second: { first: first.wait!, read: true, rules: [], sized: [] } };
+    };
     if (!plainSentence(p.chapters_adapted, entries)) return keep();
     const before = prevOf(i), after = nextOf(i);
-    // a neighbor whose entries cannot all be read could hide a chapter it shares with this list
-    if ([before, after].some((k) => k !== null && one.hides(k))) return keep();
+    const ep = (k: number) => read[k].p.episode;
+    // a neighbor whose entries cannot all be read could hide a chapter it shares with this list (the first round asks
+    // this of a neighbor with only filler between; here of the neighbor, whatever stands between)
+    const hidden = [before, after].find((k) => k !== null && one.hides(k));
+    if (hidden != null) return wait(NEIGHBOR_UNCOUNTABLE, `ep ${ep(hidden)}: ${one.hiddenBy(hidden)}`);
     const researched = isResearchWriter(p.source);
     const all = seen[i].chapters;
     // rule 31: a number a derived list names twice is one row, at the first place it stands; a researched list waits
-    if (researched && all.some((c, k) => all.indexOf(c) !== k)) return keep();
+    const twice = all.find((c, k) => all.indexOf(c) !== k);
+    if (researched && twice !== undefined) return wait(LISTED_TWICE, String(twice));
     const chapters = all.filter((c, k) => all.indexOf(c) === k);
     const rules = new Set<SizingRule>();
     if (chapters.length !== all.length) rules.add(31);
@@ -540,14 +553,23 @@ function secondRound(seriesId: string, one: RoundOne, lists: ListOutcome[], rows
     const namersOf = (c: number) => read.flatMap((_, k) => (k !== i && (one.greedy[k].has(c) || seen[k].names.has(c)) ? [k] : []));
     const namers = new Map(chapters.map((c) => [c, namersOf(c)]));
     // a chapter a sentence with words names stays held as the first round held it: those lists went to the readers
-    if ([...namers.values()].some((ks) => ks.some((k) => !plainSentence(read[k].p.chapters_adapted, read[k].entries)))) return keep();
-    // two neighbors sharing three chapters or more, not identical, wait (rule 33: research)
-    const pairs = [before, after].flatMap((k) => (k === null ? [] : [k < i ? pairOf(k, i) : pairOf(i, k)]));
-    if (pairs.some((x) => x.shared.length >= 3 && !x.identical)) return keep();
+    for (const [c, ks] of namers) {
+      const worded = ks.filter((k) => !plainSentence(read[k].p.chapters_adapted, read[k].entries));
+      if (!worded.length) continue;
+      if (first.wait === SHARED_CHAPTER) { out[i] = { ...first, second: { first: first.wait, read: true, rules: [], sized: [] } }; return; }
+      return wait(SHARED_CHAPTER, `${c}, named with words in ep ${worded.map(ep).join(', ')}`, worded.map(ep));
+    }
+    // rule 33: two neighbors sharing three chapters or more, not identical, both wait for research
+    for (const k of [before, after]) {
+      if (k === null) continue;
+      const x = k < i ? pairOf(k, i) : pairOf(i, k);
+      if (x.shared.length >= 3 && !x.identical) return wait(OVERLAP_THREE_OR_MORE, `${x.shared.length} with ep ${ep(k)}: ${x.shared.join(', ')}`, [ep(k)]);
+    }
     const extents: EpisodeChapterExtent[] = [];
     const sized: SizedRow[] = [];
     for (const [n, c] of chapters.entries()) {
       let ks = namers.get(c)!;
+      const size = (extent: EpisodeChapterExtent, rule: SizingRule, partner: number) => { extents.push(extent); sized.push({ seq: n + 1, chapter: c, rule, partner: ep(partner) }); rules.add(rule); };
       // rule 28: a researched range is evidence. The side whose stored START or END leaves the chapter out has it as a
       // few pages; the other side's row is as its own rules give it, the few pages' mention set aside
       let few: number | null = null, untouched: number | null = null;
@@ -558,35 +580,34 @@ function secondRound(seriesId: string, one: RoundOne, lists: ListOutcome[], rows
         if ((side === 'later') === (k < i)) few = k;
         else { untouched = k; ks = ks.filter((x) => x !== k); }
       }
-      if (few !== null) {
-        extents.push('few_pages');
-        sized.push({ seq: n + 1, chapter: c, rule: 28, partner: read[few].p.episode });
-        rules.add(28);
-        continue;
-      }
-      if (untouched !== null) { sized.push({ seq: n + 1, chapter: c, rule: 28, partner: read[untouched].p.episode }); rules.add(28); }
+      if (few !== null) { size('few_pages', 28, few); continue; }
       // rule 27: neighbors at facing edges sharing one or two chapters, or identical neighbors: partially_adapted in both
       const facing = [before, after].find((k) => k !== null && ks.includes(k) && rule27(k < i ? pairOf(k, i) : pairOf(i, k), c));
-      if (facing !== undefined && facing !== null) {
+      if (facing != null) {
         // a list the first round converted is never read again: its row of the chapter must already say so
-        if (!lists[facing].wait && !lists[facing].second && !(rowsOf.get(read[facing].p.episode) ?? []).some((r) => r.chapter === c && r.extent === 'partially_adapted')) return keep();
-        if (researched && !insideRange(c, p.start_chapter, p.chapter)) return keep();
-        extents.push('partially_adapted');
-        sized.push({ seq: n + 1, chapter: c, rule: 27, partner: read[facing].p.episode });
-        rules.add(27);
+        if (!lists[facing].wait && !lists[facing].second && !(rowsOf.get(ep(facing)) ?? []).some((r) => r.chapter === c && r.extent === 'partially_adapted')) return wait(SHARED_CHAPTER, `${c}, ep ${ep(facing)} converted otherwise`, [ep(facing)]);
+        if (researched && !insideRange(c, p.start_chapter, p.chapter)) return wait(OUTSIDE_RESEARCHED_RANGE, `${c} outside ${p.start_chapter ?? '…'} to ${p.chapter ?? '…'}`);
+        size('partially_adapted', 27, facing);
         continue;
       }
-      if (ks.length) return keep(); // a shared chapter no rule yet settles
+      // rule 29: a chapter an earlier position names, that no rule above sized here, is a moved scene here; a later
+      // position's mention never changes or holds this list
+      const earlier = ks.filter((k) => k < i);
+      if (earlier.length) { size('moved_scene', 29, earlier[earlier.length - 1]); continue; }
       if (researched) {
-        if (!insideRange(c, p.start_chapter, p.chapter)) return keep();
+        if (!insideRange(c, p.start_chapter, p.chapter)) return wait(OUTSIDE_RESEARCHED_RANGE, `${c} outside ${p.start_chapter ?? '…'} to ${p.chapter ?? '…'}`);
       } else {
         // rule 30: a derived row's START is computed from its neighbor (lib/afg.ts:231-238), so it holds nothing back,
-        // and a decimal never fails a range test there; an integer above END cannot be on a chart row, and stays held
-        if (Number.isInteger(c) && p.chapter != null && c > Number(p.chapter)) return keep();
+        // and a decimal never fails a range test there; an integer above END cannot be on a chart row, and waits
+        if (Number.isInteger(c) && p.chapter != null && c > Number(p.chapter)) return wait(OUTSIDE_START_END, `${c} outside ${p.start_chapter ?? '…'} to ${p.chapter}`);
         // rule 33: a chapter below the previous position's highest that no earlier position names waits for research
-        if (before !== null && seen[before].chapters.length && c < Math.max(...seen[before].chapters)) return keep();
+        const top = before !== null && seen[before].chapters.length ? Math.max(...seen[before].chapters) : null;
+        if (top !== null && c < top) return wait(STRAY_UNHELD, `${c} below ep ${ep(before!)}'s ${top}, named by no earlier position`, [ep(before!)]);
         if ((p.start_chapter != null && c < Number(p.start_chapter)) || (p.chapter != null && c > Number(p.chapter))) { rules.add(30); sized.push({ seq: n + 1, chapter: c, rule: 30, partner: null }); }
       }
+      // a whole row a rule frees: the earlier side of a rule 28 pair, or the earlier list of a later stray (rule 29)
+      if (untouched !== null) { sized.push({ seq: n + 1, chapter: c, rule: 28, partner: ep(untouched) }); rules.add(28); }
+      else if (ks.length) { sized.push({ seq: n + 1, chapter: c, rule: 29, partner: ep(ks[0]) }); rules.add(29); }
       extents.push('whole');
     }
     const own = WRITER_PROVENANCE[p.source as EpisodeChapterWriter];
