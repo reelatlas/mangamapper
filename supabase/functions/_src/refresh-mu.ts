@@ -3,7 +3,8 @@
 // anchors for ~140 series and the latest_known denominator for every
 // publishing manga — both go stale as chapters release weekly. Daily tick,
 // ≤20 stalest staged rows older than 7 days → each manga cycles ~weekly at
-// ~1.5s API spacing (well within MU's AUP; responses hash-gated). Inline
+// ~1.5s API spacing (well within MU's AUP; responses hash-gated), under the
+// shared G58 time budget (lib/edge-budget.ts). Inline
 // upkeep on change: latest_known (publishing only), frontier re-derivation
 // via the shared lib, and the manga-status cross-check.
 
@@ -13,6 +14,7 @@ import { contentHash } from '../../../scripts/ingest/lib/hash';
 import { applyMuFrontier, bestLatestKnown, crossCheckMangaStatus } from '../../../scripts/ingest/lib/mu-frontier';
 import { cronHandler } from '../../../scripts/ingest/lib/cron-auth';
 import { isRefusal } from '../../../scripts/ingest/lib/request';
+import { budgetSpent, deferredNote, errorsNote } from '../../../scripts/ingest/lib/edge-budget';
 
 declare const Deno: {
   env: { get(k: string): string | undefined };
@@ -23,6 +25,7 @@ const STALE_MS = 7 * 24 * 60 * 60 * 1000;
 const BATCH = 20;
 
 async function run() {
+  const t0 = Date.now();
   const runId = await startRun('mu'); // its own name in ingest_runs (RM58 fix 7, d-7)
   const counters = { fetched: 0, unchanged: 0, changed: 0, flagged: 0 };
   const notes: string[] = [];
@@ -35,8 +38,11 @@ async function run() {
     const cutoff = Date.now() - STALE_MS;
     const batch = (staged ?? []).filter((r) => new Date(r.fetched_at).getTime() < cutoff).slice(0, BATCH);
 
+    let deferred = 0;
     let refused = false;
     for (const row of batch) {
+      // G58: a row the budget defers is never started; it keeps its old fetched_at, so it leads the next daily run
+      if (budgetSpent(t0, Date.now())) { deferred++; continue; }
       try {
         const mu = await fetchMuSeries(row.mu_series_id);
         counters.fetched++;
@@ -86,8 +92,8 @@ async function run() {
     }
 
     const notReached = refused ? batch.length - counters.fetched : 0;
-    await finishRun(runId, 'ok', counters, `edge mu refresh: batch of ${batch.length}${refused ? `; REFUSED by MangaUpdates, ${notReached} row${notReached === 1 ? '' : 's'} left for the next run (G16)` : ''}`);
-    return { ok: true, batch: batch.length, refused, ...counters, errors: notes };
+    await finishRun(runId, 'ok', counters, `edge mu refresh: batch of ${batch.length}${deferredNote(deferred)}${errorsNote(notes, 'row')}${refused ? `; REFUSED by MangaUpdates, ${notReached} row${notReached === 1 ? '' : 's'} left for the next run (G16)` : ''}`);
+    return { ok: true, batch: batch.length, deferred, refused, ms: Date.now() - t0, ...counters, errors: notes };
   } catch (err) {
     await finishRun(runId, 'error', counters, String(err).slice(0, 300));
     return { ok: false, error: String(err).slice(0, 300), ...counters };

@@ -1,6 +1,7 @@
 // AFL refresh (edge runner, bundled — see build-functions.ts). Edge wall-time
 // limits forbid the full 57-min sweep, so this processes a SMALL BATCH of the
-// stalest pages per invocation (crawl-delay 10s × ≤20 pages ≈ 200s) and the
+// stalest pages per invocation (crawl-delay 10s × ≤20 pages ≈ 200s, under the
+// shared G58 time budget, lib/edge-budget.ts) and the
 // hourly cron makes the whole catalog cycle inside the weekly cadence.
 // Alias-corruption defenses run inline via stageAfl's expected-title check.
 
@@ -10,6 +11,7 @@ import { politeFetch } from '../../../scripts/ingest/lib/http';
 import { isRefusal } from '../../../scripts/ingest/lib/request';
 import { stageAfl, resolveSeries } from '../../../scripts/ingest/lib/resolve';
 import { cronHandler } from '../../../scripts/ingest/lib/cron-auth';
+import { budgetSpent, deferredNote, errorsNote } from '../../../scripts/ingest/lib/edge-budget';
 
 declare const Deno: {
   env: { get(k: string): string | undefined };
@@ -18,9 +20,6 @@ declare const Deno: {
 
 const STALE_MS = 6 * 24 * 60 * 60 * 1000;
 const BATCH = 20;
-// G58 (2026-09-03): the wall-clock budget — four runs in ten days were killed past the platform limit (20 pages × 10 s crawl
-// delay + slow origins); a page not reached keeps its old fetched_at, so it leads the next hourly run (deferred, never skipped)
-const TIME_BUDGET_MS = 230_000;
 
 async function run() {
   const t0 = Date.now();
@@ -43,7 +42,8 @@ async function run() {
     let deferred = 0;
     let refused = false;
     for (const s of batch) {
-      if (Date.now() - t0 > TIME_BUDGET_MS) { deferred++; continue; }
+      // G58: a page the budget defers is never started; it keeps its old fetched_at, so it leads the next hourly run
+      if (budgetSpent(t0, Date.now())) { deferred++; continue; }
       try {
         const res = await politeFetch(`${AFL_BASE}/shows/${s.slug}`, {
           etag: s.etag,
@@ -80,7 +80,7 @@ async function run() {
     }
 
     const notReached = refused ? batch.length - counters.fetched : 0;
-    await finishRun(runId, 'ok', counters, `edge afl refresh: batch of ${batch.length}${deferred ? `; ${deferred} DEFERRED to the next run (G58 time budget ${TIME_BUDGET_MS} ms)` : ''}${refused ? `; REFUSED by the host, ${notReached} page${notReached === 1 ? '' : 's'} left for the next run (G16)` : ''}`);
+    await finishRun(runId, 'ok', counters, `edge afl refresh: batch of ${batch.length}${deferredNote(deferred)}${errorsNote(notes)}${refused ? `; REFUSED by the host, ${notReached} page${notReached === 1 ? '' : 's'} left for the next run (G16)` : ''}`);
     return { ok: true, batch: batch.length, deferred, refused, ms: Date.now() - t0, ...counters, errors: notes };
   } catch (err) {
     await finishRun(runId, 'error', counters, String(err).slice(0, 300));

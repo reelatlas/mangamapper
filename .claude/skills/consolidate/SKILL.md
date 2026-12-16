@@ -81,8 +81,9 @@ they are DEPLOYED is read, never assumed.
   'edge_cron_secret';` is one row). The list shows a digest, never the value, so that the two are EQUAL is proven
   only by the read-back. After the deploy, read one cron call back (or wait for the hourly call at :40 and read its row): `select public.invoke_edge_refresh('refresh-mu');`
   (a real refresh run, off its schedule: its batch is at most 20 stale rows and most runs change nothing), then
-  the newest row of `net._http_response` is 200 (401: Vault's `edge_cron_secret` is not the function's secret;
-  503: the function has none).
+  the newest row of `net._http_response` is 202, the call accepted and its run handed to the background (200 before
+  RM42 of 2026-12-16, whose handler answered only at the end; 401: Vault's `edge_cron_secret` is not the function's
+  secret; 503: the function has none), and the run's `ingest_runs` row closes when its work ends (refresh-mu's runs take 33 to 44 s).
 
 ## 3. Staging freshness
 

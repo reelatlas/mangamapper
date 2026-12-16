@@ -12,6 +12,15 @@
 // The one caller is pg_cron → public.invoke_edge_refresh(fn), which sends the
 // Vault secret `edge_cron_secret` as the `x-cron-secret` header
 // (supabase/migrations/20260823150000_refresh_cron.sql; architecture §5).
+// Nothing reads the response body: pg_net stores it in net._http_response and
+// the deploy's read-back reads only the status (consolidate skill).
+//
+// G58 (RM42, 2026-12-16): an authorized call is answered 202 at once and the
+// work runs as the platform's background task, EdgeRuntime.waitUntil (Supabase
+// docs, "Background Tasks"). A handler that answered only when the work ended
+// was answered 504 by the gateway and then retired early, before its run could
+// close; the ledger record G58 has the measurements. The run's outcome is read
+// from its ingest_runs row and its note, never from the response.
 
 /** The header the caller sends, and the function-side env name it must equal. */
 export const CRON_SECRET_HEADER = 'x-cron-secret';
@@ -46,23 +55,56 @@ export function checkCronSecret(secret: string | null | undefined, header: strin
   return { ok: true };
 }
 
+/** The platform's hand-over of a background task: `EdgeRuntime.waitUntil` on Supabase's edge runtime. */
+export type WaitUntil = (task: Promise<unknown>) => void;
+
+declare const EdgeRuntime: { waitUntil(task: Promise<unknown>): void } | undefined;
+
+/** The edge runtime's waitUntil, read when a call arrives; null where there is none (a unit test, a local run). */
+export function edgeWaitUntil(): WaitUntil | null {
+  return typeof EdgeRuntime !== 'undefined' && typeof EdgeRuntime?.waitUntil === 'function'
+    ? (task) => EdgeRuntime!.waitUntil(task)
+    : null;
+}
+
+const json = (status: number, body: unknown) =>
+  new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json' } });
+
 /**
  * Wrap an edge handler in the gate. `getEnv` is the runtime's env reader
  * (`(k) => Deno.env.get(k)`); `work` runs only for an authorized caller.
+ *
+ * Where the platform has a background task (`waitUntil`, by default the edge
+ * runtime's own), an authorized call is answered 202 `{ accepted: true }` at
+ * once and `work` is handed over to it, exactly once; a work that throws is
+ * caught and logged, never left unhandled. The request's body is read before
+ * the answer, so the work can still read it (refresh-anilist's manual
+ * `{ "resolveBudget": N }`). Where there is none, the work is awaited and its
+ * response returned, as before. A refused call (401, 503) hands over nothing.
  */
 export function cronHandler(
   getEnv: (key: string) => string | undefined,
   work: (req: Request) => Promise<Response>,
+  waitUntil?: WaitUntil | null,
 ): (req: Request) => Promise<Response> {
   return async (req: Request) => {
     const auth = checkCronSecret(getEnv(CRON_SECRET_ENV), req.headers.get(CRON_SECRET_HEADER));
     if (auth.ok === false) {
       if (auth.status === 503) console.error(`[cron-auth] ${auth.error}`);
-      return new Response(JSON.stringify({ error: auth.error }), {
-        status: auth.status,
-        headers: { 'Content-Type': 'application/json' },
-      });
+      return json(auth.status, { error: auth.error });
     }
-    return work(req);
+    const handOver = waitUntil === undefined ? edgeWaitUntil() : waitUntil;
+    if (!handOver) return work(req);
+
+    const body = req.method === 'GET' || req.method === 'HEAD' ? null : await req.arrayBuffer();
+    const held = new Request(req.url, { method: req.method, headers: req.headers, body });
+    const task = Promise.resolve()
+      .then(() => work(held))
+      .then(
+        () => undefined,
+        (err) => { console.error(`[cron-auth] the background work failed: ${String(err).slice(0, 300)}`); },
+      );
+    handOver(task);
+    return json(202, { accepted: true });
   };
 }
