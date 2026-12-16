@@ -1,56 +1,68 @@
 {
  "series_id": "shadows-house",
- "summary": "Settled at medium: ch 9 'The Desooting Room' is in ep 2 in part, not omitted. The fan wiki, now read from the Internet Archive, puts ch 9 in ep 2, and its Episode 2 plot shows ch 9's opening (Emilico's own desooting); whether Kate's trip into the room and the torn capelet are in the episode is not established, so the sentence names only the opening and the row is partially_adapted. One lineage holds both sides, matched by me.",
+ "summary": "Settled at medium, the stored sentence standing: the fan wiki (read from the Internet Archive) assigns ch 9 'The Desooting Room' to ep 2, so it is not omitted, and an Episode 2 scene matches ch 9's opening in my reading. No page sizes ch 9's share or says a part was cut, so ch 9 reads whole only by the brief's default for a bare chapter, unsized; the two episode accounts' different Rolly origins decide nothing about it.",
  "lists": [
   {
    "episode": 2,
    "sentence": "7 (tail)-12",
    "question": "Is ch 9 ('The Desooting Room') adapted in ep 2 condensed (shortened), or omitted from it? The entry 7 (tail)-12 is bare on 9; the note says shadowscans finds it 'omitted/condensed' though the wiki assigns it to ep 2.",
    "answer": "settled",
-   "finding": "Ch 9 is not omitted: the fan wiki's Chapter 9 page says it is adapted into ep 2, and its summary opens with Emilico, still covered in soot, being cleaned in the desooting room and telling Kate about it, which the wiki's Episode 2 plot shows (she goes 'to the place where the dolls are being cleaned to be clean herself', then tells Kate what she saw). The rest of ch 9 (Kate trying the desooting room, vanishing, and her torn capelet given to Emilico, from which ch 10 says Rolly is made) is not established either way: no episode account I read shows it, and none says it was cut. One lineage (the wiki, read from the Internet Archive) holds both sides; I matched the Episode 2 plot to the chapter 8, 9 and 10 summaries myself, so the confidence is medium, and the sentence names only the part of ch 9 the pages show.",
+   "finding": "The wiki's Chapter 9 page says ch 9 'is adapted into Episode 2' and its Episode 2 page lists 'Chapter 7 - Chapter 12', so ch 9 is not omitted by the one lineage that states chapters; that phrase sizes nothing on this wiki, and no page read sizes ch 9's share or says a part of it was cut, so the stored sentence stands and ch 9 reads whole only by the reading brief's default for a bare chapter, unsized. One lineage (the wiki, read from the Internet Archive) states the chapters; I matched an Episode 2 scene (Emilico going to be cleaned herself) to ch 9's opening from the episode page and the chapter page (reading.remark), so medium. The two episode accounts differ on Rolly (the wiki's Episode 2: 'Kate gave the doll she made for Emilico'; en-WP: 'Emilico also sews a bird plushie'), while the wiki's ch 10 says Rolly is made 'from the capelet from the previous chapter'; this decides nothing about ch 9's extent.",
    "confidence": "medium",
    "sources": [
     {
      "url": "https://web.archive.org/web/20260215070556/https://shadows-house.fandom.com/wiki/Chapter_9",
-     "quote": "As she is still covered in soot, Emilico gets herself cleaned in a desooting room that blows high powered air, blowing off all the soot in the process but leaves the Doll rather dizzy. When she mentions this experience, Kate shows interest, putting on a capelet.",
-     "shows": "a chapter quote: ch 9 opens with Emilico's own desooting and her telling Kate about it; the same summary goes on to Kate's visit to the room and the torn capelet.",
-     "lineage": "archive of shadows-house.fandom.com, captured 2026-02-15 (fan wiki editors; a plain fetch of the archive's copy; the live host answered a Cloudflare challenge)"
+     "quote": "is the ninth chapter of the Shadows House manga series. It is adapted into Episode 2 of the anime series.",
+     "shows": "a chapter quote: the wiki assigns ch 9 to ep 2 (its infobox also reads 'Adaptation Episode 2'), so the chapter is not omitted by this wiki's account. The phrase sizes nothing: on the pages read (Chapter 8, 9, 10, Episode 2) this wiki never words a partial adaptation, so there is nothing to contrast it with (unlike the To Love Ru wiki, whose ch 118 page says 'The last part of the chapter ... is adapted').",
+     "lineage": "archive of shadows-house.fandom.com, captured 2026-02-15 (fan wiki editors; a plain fetch of the archive's copy, re-fetched 2026-12-16; the live host answered a Cloudflare challenge)"
     },
     {
      "url": "https://web.archive.org/web/20260215070556/https://shadows-house.fandom.com/wiki/Chapter_9",
-     "quote": "is the ninth chapter of the Shadows House manga series. It is adapted into Episode 2 of the anime series.",
-     "shows": "the wiki assigns ch 9 to ep 2 (touched, not sized). The same lineage as every other wiki row here.",
-     "lineage": "archive of shadows-house.fandom.com, captured 2026-02-15 (fan wiki editors; a plain fetch of the archive's copy)"
+     "quote": "As she is still covered in soot, Emilico gets herself cleaned in a desooting room that blows high powered air, blowing off all the soot in the process but leaves the Doll rather dizzy. When she mentions this experience, Kate shows interest, putting on a capelet.",
+     "shows": "a chapter quote: what ch 9 holds, from its opening (Emilico's own desooting) to Kate's interest in the room.",
+     "lineage": "archive of shadows-house.fandom.com, captured 2026-02-15 (fan wiki editors; a plain fetch of the archive's copy, re-fetched 2026-12-16)"
     },
     {
-     "url": "https://web.archive.org/web/20260108195908/https://shadows-house.fandom.com/wiki/Episode_2",
-     "quote": "Emilico went home but she left again to go to the place where the dolls are being cleaned to be clean herself. Emilico came home again and she told everything she had experienced and seen outside to Kate.",
-     "shows": "an episode quote: ep 2 shows Emilico going to be cleaned herself and then telling Kate, which I matched to ch 9's opening (ch 8 ends before it). It names no chapter for this scene and says nothing of Kate entering the room.",
-     "lineage": "archive of shadows-house.fandom.com, captured 2026-01-08 (fan wiki editors; a plain fetch of the archive's copy); the same lineage as the chapter pages"
+     "url": "https://web.archive.org/web/20260215070556/https://shadows-house.fandom.com/wiki/Chapter_9",
+     "quote": "Noticing that Kate's capelet is torn, Emilico requests to keep it which Kate allows.",
+     "shows": "a chapter quote: ch 9's summary ends on the torn capelet, which Emilico keeps.",
+     "lineage": "archive of shadows-house.fandom.com, captured 2026-02-15 (fan wiki editors; a plain fetch of the archive's copy, re-fetched 2026-12-16)"
     },
     {
      "url": "https://web.archive.org/web/20260108195908/https://shadows-house.fandom.com/wiki/Episode_2",
      "quote": "Chapter 7 - Chapter 12",
      "shows": "the wiki's 'Adapted From' field for ep 2: chapters touched, not sized.",
-     "lineage": "archive of shadows-house.fandom.com, captured 2026-01-08 (fan wiki editors; a plain fetch of the archive's copy)"
+     "lineage": "archive of shadows-house.fandom.com, captured 2026-01-08 (fan wiki editors; a plain fetch of the archive's copy, re-fetched 2026-12-16; one lineage with the chapter pages)"
     },
     {
-     "url": "https://web.archive.org/web/20260219124419/https://shadows-house.fandom.com/wiki/Chapter_8",
-     "quote": "As she returns to her room, she shows Kate that her socks has kept her feet completely clean.",
-     "shows": "ch 8 ends with Emilico back in the room still sooty, so the desooting scene is ch 9's, not ch 8's.",
-     "lineage": "archive of shadows-house.fandom.com, captured 2026-02-19 (fan wiki editors; a plain fetch of the archive's copy)"
+     "url": "https://web.archive.org/web/20260108195908/https://shadows-house.fandom.com/wiki/Episode_2",
+     "quote": "Emilico went home but she left again to go to the place where the dolls are being cleaned to be clean herself. Emilico came home again and she told everything she had experienced and seen outside to Kate.",
+     "shows": "an episode quote: ep 2 shows Emilico going to be cleaned herself and then telling Kate what she experienced. It names no chapter; the match of this scene to a chapter is mine (reading.remark).",
+     "lineage": "archive of shadows-house.fandom.com, captured 2026-01-08 (fan wiki editors; a plain fetch of the archive's copy, re-fetched 2026-12-16)"
+    },
+    {
+     "url": "https://web.archive.org/web/20260108195908/https://shadows-house.fandom.com/wiki/Episode_2",
+     "quote": "Kate apologized because she cried and Kate gave the doll she made for Emilico. Emilico named her doll Rolly.",
+     "shows": "an episode quote: in this account of ep 2, Rolly is a doll Kate made and gave to Emilico. The two episode accounts differ on the doll's origin (en-WP has Emilico sew it; the wiki's ch 10 has it made from ch 9's capelet). This decides nothing about ch 9's extent either way.",
+     "lineage": "archive of shadows-house.fandom.com, captured 2026-01-08 (fan wiki editors; a plain fetch of the archive's copy, re-fetched 2026-12-16)"
     },
     {
      "url": "https://web.archive.org/web/20260113203915/https://shadows-house.fandom.com/wiki/Chapter_10",
      "quote": "a small bird made from the capelet from the previous chapter which Emilico has named Rolly",
-     "shows": "in the manga Rolly is made from ch 9's capelet; it places the capelet beat in ch 9 and says nothing of the anime.",
-     "lineage": "archive of shadows-house.fandom.com, captured 2026-01-13 (fan wiki editors; a plain fetch of the archive's copy)"
+     "shows": "a chapter quote: in the manga Rolly is made from ch 9's capelet (the summary of the same page: 'a small plush that Emilico has made for herself - named Rolly - from pieces of the capelet Kate gave her'). It says nothing of the anime.",
+     "lineage": "archive of shadows-house.fandom.com, captured 2026-01-13 (fan wiki editors; a plain fetch of the archive's copy, re-fetched 2026-12-16)"
     },
     {
      "url": "https://en.wikipedia.org/wiki/List_of_Shadows_House_episodes",
      "quote": "Emilico also sews a bird plushie that she names Rolly, paying homage for her fascination of bread.",
-     "shows": "ep 2's events only (no chapter named): Rolly is in ep 2; it does not say what Rolly is made from.",
-     "lineage": "en.wikipedia editors; read through the MediaWiki API (action=parse, wikitext)"
+     "shows": "ep 2's events only (no chapter named): Rolly is in ep 2 and Emilico sews it, which fits the wiki's ch 10 account and differs from the wiki's Episode 2 account ('Kate gave the doll she made'). It does not say what Rolly is made from, and decides nothing about ch 9's extent.",
+     "lineage": "en.wikipedia editors; a plain fetch of the /wiki/ page, 2026-12-16 (robots file read first: /wiki/ allowed, no Anthropic agent named)"
+    },
+    {
+     "url": "https://web.archive.org/web/20260219124419/https://shadows-house.fandom.com/wiki/Chapter_8",
+     "quote": "As she returns to her room, she shows Kate that her socks has kept her feet completely clean.",
+     "shows": "a chapter quote: ch 8 ends with Emilico back in the room showing Kate her socks kept her feet clean. Used only in the scene match of reading.remark (not re-fetched in this pass; the verifier fetched it and found it word for word).",
+     "lineage": "archive of shadows-house.fandom.com, captured 2026-02-19 (fan wiki editors; a plain fetch of the archive's copy)"
     },
     {
      "url": "https://www.b-ch.com/titles/7289/002",
@@ -59,10 +71,10 @@
      "lineage": "Bandai Channel (licensor's distribution page); a plain fetch, synopsis in the served HTML"
     }
    ],
-   "sentence_after": "7 (tail), 8, 9 (Emilico's own desooting), 10-12",
+   "sentence_after": "7 (tail)-12",
    "reading": {
     "episode": 2,
-    "sentence": "7 (tail), 8, 9 (Emilico's own desooting), 10-12",
+    "sentence": "7 (tail)-12",
     "outcome": "rows",
     "rows": [
      {
@@ -74,8 +86,8 @@
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "tail: ep 1's sentence says ch 7 is concluded in ep 2",
-      "read_from": "7 (tail)"
+      "note": "tail: a scrap word at the list's first edge; ep 1's sentence says ch 7 is concluded in ep 2",
+      "read_from": "7 (tail)-12"
      },
      {
       "chapter": 8,
@@ -87,19 +99,19 @@
       "work": null,
       "volume": null,
       "note": null,
-      "read_from": "8"
+      "read_from": "7 (tail)-12"
      },
      {
       "chapter": 9,
-      "extent": "partially_adapted",
+      "extent": "whole",
       "pages_from": null,
       "pages_to": null,
       "reshown": false,
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "Emilico's own desooting (ch 9's opening); Kate's visit to the room and the torn capelet are unsized, neither shown in ep 2 nor shown cut",
-      "read_from": "9 (Emilico's own desooting)"
+      "note": "unsized: the reading brief's default for a bare chapter inside a plain span; the wiki's Chapter 9 page says 'It is adapted into Episode 2' (a chapter-level assignment that sizes nothing on this wiki), and no page read sizes ch 9's share or says a part was cut",
+      "read_from": "7 (tail)-12"
      },
      {
       "chapter": 10,
@@ -111,7 +123,7 @@
       "work": null,
       "volume": null,
       "note": null,
-      "read_from": "10-12"
+      "read_from": "7 (tail)-12"
      },
      {
       "chapter": 11,
@@ -123,7 +135,7 @@
       "work": null,
       "volume": null,
       "note": null,
-      "read_from": "10-12"
+      "read_from": "7 (tail)-12"
      },
      {
       "chapter": 12,
@@ -135,12 +147,12 @@
       "work": null,
       "volume": null,
       "note": null,
-      "read_from": "10-12"
+      "read_from": "7 (tail)-12"
      }
     ],
     "left_out": [],
     "question": null,
-    "remark": "Mine: only ch 9 was researched (the ask); 7 (tail), 8 and 10-12 are kept as stored. Ch 9 is partially_adapted because the pages show only its opening scene in ep 2 and no page sizes the rest (the size rule after wave 1). The graft note on ch 20-21 adds no row. Forum posts (MAL, WaniKani, an ANN forum post) say the soot-room chapter with Kate was skipped; they are leads only and nothing here rests on them."
+    "remark": "Mine throughout. Only ch 9 was researched (the ask); 7 (tail), 8 and 10-12 are kept as stored. Ch 9 is whole by the brief's default for a bare chapter, not on a page that sizes it: the wiki's 'It is adapted into Episode 2' is a field-style assignment, and on the pages read (Chapter 8, 9, 10, Episode 2) this wiki has no partial wording to contrast it with, so it is unsized (the To Love Ru wiki, by contrast, words a part as 'The last part of the chapter ... is adapted in Episode 11', which is what lets its plain phrase read as whole there). My scene match: the Episode 2 plot's 'left again to go to the place where the dolls are being cleaned to be clean herself' fits ch 9's opening (the wiki's ch 9 plot: Emilico lying on the floor as the gust blows off her soot); the next line, 'she told everything she had experienced and seen outside to Kate', could as well be ch 8's ending (Emilico back in the room, showing Kate her socks) or the anime's own; the wiki's ch 9 detail that the wind makes it hard to breathe is not in the Episode 2 plot. Kate's visit to the room and the torn capelet (the rest of ch 9) are neither shown in ep 2 by a page I read nor shown cut. The stored partial note quotes shadowscans' 'omitted/condensed'; the wiki answers only 'not omitted' and nothing sizes 'condensed', so the note's two outcomes stay unsized and the row follows the bare entry. The graft note on ch 20-21 adds no row. Forum posts (MAL, WaniKani, an ANN forum post) say the soot-room chapter with Kate was skipped; they are leads only and nothing here rests on them."
    },
    "repairs": [],
    "could_not_reach": [
@@ -179,6 +191,6 @@
   }
  ],
  "flags_for_sean": [
-  "shadows-house ep 2: medium only. Settling ch 9 fully takes one look at ep 2 (Outside the Room) for Kate lying in the desooting room and her torn capelet; if both are there, ch 9 reads whole (or shortened) and the sentence goes back to a bare 9."
+  "shadows-house ep 2: medium only, and ch 9 is whole by the reading brief's default, not by a page. One look at ep 2 (Outside the Room) settles it: if Kate lies in the desooting room, vanishes and her torn capelet goes to Emilico, ch 9 is whole (or shortened); if only Emilico's own desooting is there, ch 9 is partially_adapted and the sentence should name that part."
  ]
 }
