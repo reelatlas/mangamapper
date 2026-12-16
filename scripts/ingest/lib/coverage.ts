@@ -554,13 +554,14 @@ export const continueValueAgrees = (row: CoverageAnchor, w: WalkResult): boolean
  * recorded in lib/rulings/curated-continues.ts (a ruled page-level fact, eyeshield 57 → 115). The audit lists a curated
  * disagreement only outside these; the conversion script keeps (a) and (b). */
 export const NAMED_C1 = /\bC1\b|mid-?chapter|straddl/i;
-export const curatedStandsByRuling = (row: CoverageAnchor, w: WalkResult, index: CoverageIndex, ruled?: { chapter: number } | undefined): 'named-c1' | 'finale-above-unknown' | 'ruled' | null => {
+export const curatedStandsByRuling = (row: CoverageAnchor, w: WalkResult, index: CoverageIndex | null, ruled?: { chapter: number } | undefined): 'named-c1' | 'finale-above-unknown' | 'ruled' | null => {
   if (row.continue_chapter == null) return null;
   const stored = Number(row.continue_chapter), end = Number(row.chapter);
   // (c) a curated continue recorded in lib/rulings/curated-continues.ts with this value — a page-level fact ruled in
   if (ruled && Number(ruled.chapter) === stored) return 'ruled';
   if (stored === end && w.value === end + 1 && NAMED_C1.test(String(row.continue_note ?? ''))) return 'named-c1';
-  if ((row.continue_kind === 'post_series' || w.kind === 'post_series') && stored > w.value && walkStoppedAtUnknown(w, index)) return 'finale-above-unknown';
+  // (b) needs the series' index to show the stop is an unknown; with none (a caller that walked one row) it is not shown
+  if (index && (row.continue_kind === 'post_series' || w.kind === 'post_series') && stored > w.value && walkStoppedAtUnknown(w, index)) return 'finale-above-unknown';
   return null;
 };
 
@@ -574,3 +575,17 @@ export const kindFor = (w: WalkResult): Exclude<ContinueKind, 'default'> => (w.k
 /** the stored continue agrees with the walk in value AND kind (the healer's own test; a curated row is judged on value by the audit) */
 export const continueAgrees = (row: CoverageAnchor, w: WalkResult): boolean =>
   continueValueAgrees(row, w) && (row.continue_chapter == null || row.continue_kind === kindFor(w));
+
+/** C2 / C7 (batch 26 wave 5, 2026-12-16): a HEALER row (not curated) the coverage healer has nothing to do on, the one test
+ * the healer and the audit's continue_offwalk_healer read. Where the walk stores a value: value, kind and note agree. Where
+ * it stores nothing (END + 1, nothing to note): NO value stands. C2: a value equal to END + 1 "is derived by the display
+ * and stored only where the row carries a note"; C7: "a healer value stands only where the walk derives it today". Before
+ * this, a healer row holding END + 1 [walk] with a stale note passed (continueAgrees reads a stored END + 1 as agreeing
+ * with an unstored walk, which is right for a curated row, C6, and wrong for the healer's own). */
+export const healerRowSettled = (row: CoverageAnchor, w: WalkResult): boolean =>
+  w.stored ? continueAgrees(row, w) && (row.continue_note ?? '') === w.note : row.continue_chapter == null;
+
+/** C2 / C7: a CURATED row (continue_source manual or source) continue_offwalk_curated lists: its value is not the walk's,
+ * and no ruling holds it (curatedStandsByRuling) — the one test the audit and an apply's plan read */
+export const curatedListedOffWalk = (row: CoverageAnchor, w: WalkResult, index: CoverageIndex | null, ruled?: { chapter: number } | undefined): boolean =>
+  !continueValueAgrees(row, w) && !curatedStandsByRuling(row, w, index, ruled);

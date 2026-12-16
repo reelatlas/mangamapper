@@ -2,7 +2,7 @@
 
 > GENERATED from `scripts/ingest/lib/rulings/**` by `scripts/restructure/gen-rulings.ts` — do not edit by hand. A ruling is an INSTANCE of a rule (`docs/rules.md`); the map is the record, this is the index.
 
-- rulings: 2882 across 395 series/keys · by Sean: 1381 · UNRECORDED reasons: 9 · with a retire condition: 130
+- rulings: 2883 across 395 series/keys · by Sean: 1382 · UNRECORDED reasons: 9 · with a retire condition: 131
 
 ## Retire conditions (re-evaluate when…)
 
@@ -53,6 +53,7 @@
 - **RETIRED 2026-09-07 — batch 23 wave 1 APPLIED (batch23/apply-w1.ts): the exact STARTs landed on the pages — 22 = 43 [41], 27 = 54 [52], 33 = 66 [64], 38 = 77 [76] (verified R24, verify/w1-rok.md)** — record-of-ragnarok (A14)
 - **RETIRED — stitched 2026-08-23 (§12.34: Kingdom S5/S6 → 155); the record is history** — kingdom (I33)
 - **RETIRED — stitched 2026-08-23 (§12.34: Rent-a-Girlfriend S4/S5 → 60); the record is history** — rent-a-girlfriend (I33)
+- **RM78 step 4 reads the words after a span and the walk says 410 here: then the row is released to the walk (lib/continues.ts#planContinueRulings) and this entry retired** — naruto-shippuden (C2)
 - **S3 Part 2 (anilist 200927) is dated to the day / airs — add it to ids; or an AFL page appears (I44 adoption)** — the-apothecary-diaries (I27)
 - **S5 (anilist 199185) is dated — add it to ids** — rising-shield-hero (I27)
 - **Sean re-rules the JoJo chain (the D2 per-part split) — then the works are re-labelled to his split** — jojos-bizarre-adventure (I41)
@@ -3098,7 +3099,7 @@
 | `I45` | {"anilistId":761,"standing":"filler","note":"original (triage): A 13-minute Jump Festa short under the same ja-WP == ジャンプフェスタ == heading whose lead sentence … | Owner triage (triage__naruto.json): NARUTO: Akaki Yotsuba no Clover wo Sagase adapts no chapters of the instrument — A 13-minute Jump Festa short under the same ja-WP == ジャンプフェスタ == heading whose lead sentence is 「…オリジナルアニメが公開された」; staff 監督 伊達勇登 / 脚本 隅沢克之; ja-WP's plot (Konohamaru hunting the crimson four-leaf clover in Akagahara for Kaede) matches Narutopedia's. | Sean 2026-09-05 · scripts/ingest/research/discovery/out/triage__naruto.json, https://naruto.fandom.com/api.php?action=parse&page=Find%20the%20Four-Leaf%20Red%20Clover!&prop=wikitext&format=json, https://ja.wikipedia.org/w/api.php?action=parse&pageid=684529&prop=wikitext&format=json, https://naruto.fandom.com/api.php?action=parse&page=Kaede%20Yoshino&prop=text&format=json |  |
 | `I45` | {"anilistId":1074,"standing":"filler","note":"original (triage): A game bonus video, not an adaptation of anything."} | Owner triage (triage__naruto.json): NARUTO: Narutimate Hero 3: Tsui ni Gekitotsu! Jounin VS Genin!! Musabetsu Dairansen Taikai Kaisai!! adapts no chapters of the instrument — A game bonus video, not an adaptation of anything. | Sean 2026-09-05 · scripts/ingest/research/discovery/out/triage__naruto.json, https://naruto.fandom.com/api.php?action=parse&pageid=19701&prop=wikitext&format=json, https://en.wikipedia.org/w/api.php?action=parse&pageid=74871410&prop=wikitext&format=json, https://ja.wikipedia.org/w/api.php?action=parse&pageid=688144&prop=wikitext&format=json |  |
 
-### naruto-shippuden (116)
+### naruto-shippuden (117)
 
 | rule | value | reason | ruled | retires when |
 |---|---|---|---|---|
@@ -3218,6 +3219,7 @@
 | `T6` | {"pointer":"lib/rulings/episode-types.ts"} | waves 1-3: every type_correction (confirmations included) is a T6 entry — this batch pinned 84 rows across 17 series; the values live in the map | Sean 2026-09-04 · scripts/ingest/lib/rulings/episode-types.ts |  |
 | `I41` | {"episodes":[484,485,486,487,488,489,490,491,492,493,494,495,496,497,498,499,500],"labelled":["Sasuke Shinden: Book of Sunrise","Shikamaru Hiden","Konoha Hid… | the sitting (Line B — a licence is not adoption): the research-origin side_source rows keep their origin (P8) and gain the work label (I41) and a note that no longer states Line A (the 'canon relative to …' wording → 'FILLER + side_source') | Sean 2026-09-05 · scripts/ingest/history/batch22-apply-t26.ts, scripts/ingest/research/batch22/T26-SITTING.md |  |
 | `I43` | {"franchise":"naruto"} | Naruto → Shippuden → Boruto: the baseline separate-series chain (I16) under one IP; the scopes split one manga between Naruto and Shippuden, Boruto has its own. | Sean 2026-09-05 · signed by Sean 2026-09-05 ("Sign the 39 / 97 franchise table"), the 2026-09-05 franchise bootstrap (connected components of series_relations ∪ AniList story / PARENT / SAME_UNIVERSE edges between owned entries; scripts/ingest/research/discovery/PROPOSAL.md §2), docs/franchise-rulings.md intro (the Naruto→Shippuden pattern) |  |
+| `C2` | {"episode":154,"chapter":410,"kind":"walk"} | Batch 26 wave 5 (my ruling of 2026-12-16, call 57): ch 409 is whole in ep 154, and ch 410 is not finished before ep 155: ep 142's '410-411' is the Taka half, and ep 155 holds 410's Naruto half (its sentence: the Taka halves were adapted in eps 142-143). After ep 154 the reader opens at 410. The walk says 416: it reads the worded spans of eps 142 and 143 as whole and steps over 410-415, a known gap left for RM78 step 4. | Sean 2026-12-16 · scripts/ingest/research/batch26/rulings-w5-continues.ts, scripts/ingest/research/batch26/dry/apply-w5-continues-2026-12-16.txt | RM78 step 4 reads the words after a span and the walk says 410 here: then the row is released to the walk (lib/continues.ts#planContinueRulings) and this entry retired |
 
 ### negima (1)
 
