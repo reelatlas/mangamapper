@@ -635,6 +635,49 @@ describe('the second round (rules 27 to 33)', () => {
     const series: P[] = [[2, '3', { start: 3, end: 3 }], [3, '2, 4', { start: 4, end: 4 }]];
     expect(at(two(series), 3).wait).not.toBeNull();
   });
+  it('rule 27: neighbors at facing edges sharing two chapters, partially_adapted in both, worked out (a-couple-of-cuckoos 34/35)', () => {
+    const series: P[] = [[34, '100-105', { start: 100, end: 105 }], [35, '104-109', { start: 105, end: 109 }]];
+    expect(waits(conv(series))).toEqual([[34, 'shared_chapter'], [35, 'outside_start_end']]);
+    const c = two(series);
+    expect(rowsAt(c, 34)).toEqual([[100, 'whole', 'derived'], [101, 'whole', 'derived'], [102, 'whole', 'derived'], [103, 'whole', 'derived'], [104, 'partially_adapted', 'worked_out'], [105, 'partially_adapted', 'worked_out']]);
+    expect(rowsAt(c, 35).slice(0, 3)).toEqual([[104, 'partially_adapted', 'worked_out'], [105, 'partially_adapted', 'worked_out'], [106, 'whole', 'derived']]);
+    expect(at(c, 34).second).toEqual({ first: 'shared_chapter', read: true, rules: [27], sized: [{ seq: 5, chapter: 104, rule: 27, partner: 35 }, { seq: 6, chapter: 105, rule: 27, partner: 35 }] });
+    expect(at(c, 35).partners).toEqual([34]);
+  });
+  it('rule 27: identical neighbors, every chapter partially_adapted in both (detective-conan 1178/1179, researched)', () => {
+    const series: P[] = [[1178, '1116-1118', { start: 1116, end: 1118, source: 'manual' }], [1179, '1116-1118', { start: 1116, end: 1118, source: 'manual' }]];
+    expect(waits(conv(series))).toEqual([[1178, 'shared_chapter'], [1179, 'shared_chapter']]);
+    expect(two(series).rows.map((r) => [r.episode, r.chapter, r.extent, r.certainty])).toEqual([1178, 1179].flatMap((e) => [1116, 1117, 1118].map((ch) => [e, ch, 'partially_adapted', 'worked_out'])));
+  });
+  it('rule 27: a chain of three, identical then facing (one-piece 685/686/687)', () => {
+    const series: P[] = [[685, '749-750', { start: 749, end: 750 }], [686, '749-750', { start: 750, end: 750 }], [687, '750-751', { start: 750, end: 751 }]];
+    expect(waits(conv(series))).toEqual([[685, 'shared_chapter'], [686, 'outside_start_end'], [687, 'shared_chapter']]);
+    expect(two(series).rows.map((r) => [r.episode, r.chapter, r.extent])).toEqual([
+      [685, 749, 'partially_adapted'], [685, 750, 'partially_adapted'], [686, 749, 'partially_adapted'], [686, 750, 'partially_adapted'], [687, 750, 'partially_adapted'], [687, 751, 'whole'],
+    ]);
+  });
+  it('rule 27 and rule 30: the old boundary case on a derived row no longer asks for its START; with no only-filler test', () => {
+    const disagree: P[] = [[47, '136-138', { start: 136, end: 138 }], [48, '138-141', { start: 139, end: 141 }]];
+    expect(waits(conv(disagree))).toEqual([[47, 'shared_chapter'], [48, 'outside_start_end']]);
+    expect(two(disagree).rows.filter((r) => r.chapter === 138).map((r) => [r.episode, r.extent])).toEqual([[47, 'partially_adapted'], [48, 'partially_adapted']]);
+    const canonBetween: P[] = [[1, '10-12'], [2, '12'], [3, null], [4, '12-14']];
+    expect(waits(conv(canonBetween))).toEqual([[1, 'shared_chapter'], [2, 'shared_chapter'], [3, 'no_sentence'], [4, 'shared_chapter']]);
+    expect(two(canonBetween).rows.filter((r) => r.chapter === 12).map((r) => [r.episode, r.extent])).toEqual([[1, 'partially_adapted'], [2, 'partially_adapted'], [4, 'partially_adapted']]);
+  });
+  it('rule 27 on a researched row asks its stored START to END: a shared chapter outside it is not partially_adapted', () => {
+    const c = two([[1, '10-12', { start: 10, end: 10, source: 'manual' }], [2, '12-14', { start: 12, end: 14, source: 'manual' }]]);
+    expect(at(c, 1).wait).not.toBeNull();
+    expect(rowsAt(c, 2)[0]).toEqual([12, 'partially_adapted', 'worked_out']);
+  });
+  it('neighbors sharing three chapters or more, not identical, both wait (cardcaptor-sakura 70/71)', () => {
+    const c = two([[70, '47-50', { start: 47, end: 50, source: 'manual' }], [71, '46-50', { start: 46, end: 50, source: 'manual' }]]);
+    expect(c.lists.map((l) => l.wait === null)).toEqual([false, false]);
+    expect(c.rows).toEqual([]);
+  });
+  it('a shared chapter a sentence with words names stays held as the first round held it', () => {
+    const c = two([[11, '11-12', { start: 11, end: 11 }], [12, '12-13, 14 (first half)', { start: 12 }]]);
+    expect(at(c, 11)).toEqual(expect.objectContaining({ wait: 'outside_start_end', second: expect.objectContaining({ read: false }) }));
+  });
   it('reads only the first round\'s three reasons; every other list, and every converted one, is as the first round left it', () => {
     const series: P[] = [[1, '1-2', { end: 2 }], [2, '2-3', { start: 2 }], [3, '5 (first half)'], [4, 'NOT adapted'], [5, '9-10'], [7, '30, 30', { start: 30, end: 30 }]];
     const [a, b] = [conv(series), two(series)];

@@ -470,6 +470,23 @@ export function convertSeries(seriesId: string, positions: ConvertPosition[], fa
   return { seriesId, ...secondRound(seriesId, { read, seen, greedy, hides, hiddenBy }, lists, rows) };
 }
 
+/** two neighbors' lists, the earlier first: the chapters both list (each once), whether the two lists are the same
+ * chapters, and whether the shared ones are the earlier's |S| highest and the later's |S| lowest (facing edges) */
+export type Pair = { shared: number[]; identical: boolean; facing: boolean };
+export function facingPair(earlier: readonly number[], later: readonly number[]): Pair {
+  const a = [...new Set(earlier)], b = [...new Set(later)];
+  const shared = a.filter((c) => b.includes(c));
+  const top = [...a].sort((x, y) => y - x).slice(0, shared.length), bottom = [...b].sort((x, y) => x - y).slice(0, shared.length);
+  return {
+    shared,
+    identical: shared.length > 0 && shared.length === a.length && shared.length === b.length,
+    facing: shared.length > 0 && top.every((c) => shared.includes(c)) && bottom.every((c) => shared.includes(c)),
+  };
+}
+/** RULE 27, the boundary extended: a chapter both neighbors list is partially_adapted in both when they share it at
+ * facing edges, one or two chapters, or when the two lists are identical (any number) */
+export const rule27 = (pair: Pair, c: number): boolean => pair.shared.includes(c) && (pair.identical || (pair.facing && pair.shared.length <= 2));
+
 type RoundOne = {
   read: { p: ConvertPosition; entries: { entry: string; read: EntryRead }[] }[];
   seen: Seen[];
@@ -491,6 +508,7 @@ function secondRound(seriesId: string, one: RoundOne, lists: ListOutcome[], rows
   const place = new Map(order.map((k, n) => [k, n]));
   const prevOf = (i: number): number | null => { const n = place.get(i)!; return n > 0 ? order[n - 1] : null; };
   const nextOf = (i: number): number | null => { const n = place.get(i)!; return n < order.length - 1 ? order[n + 1] : null; };
+  const pairOf = (a: number, b: number) => facingPair(seen[a].chapters, seen[b].chapters);
   const rowsOf = new Map<number, EpisodeChapterRow[]>();
   for (const r of rows) rowsOf.set(r.episode, [...(rowsOf.get(r.episode) ?? []), r]);
   read.forEach(({ p, entries }, i) => {
@@ -508,10 +526,30 @@ function secondRound(seriesId: string, one: RoundOne, lists: ListOutcome[], rows
     const chapters = all.filter((c, k) => all.indexOf(c) === k);
     const rules = new Set<SizingRule>();
     if (chapters.length !== all.length) rules.add(31);
+    // every position naming a chapter of this list, by the first round's two readings (namedBy and the greedy one)
+    const namersOf = (c: number) => read.flatMap((_, k) => (k !== i && (one.greedy[k].has(c) || seen[k].names.has(c)) ? [k] : []));
+    const namers = new Map(chapters.map((c) => [c, namersOf(c)]));
+    // a chapter a sentence with words names stays held as the first round held it: those lists went to the readers
+    if ([...namers.values()].some((ks) => ks.some((k) => !plainSentence(read[k].p.chapters_adapted, read[k].entries)))) return keep();
+    // two neighbors sharing three chapters or more, not identical, wait (rule 33: research)
+    const pairs = [before, after].flatMap((k) => (k === null ? [] : [k < i ? pairOf(k, i) : pairOf(i, k)]));
+    if (pairs.some((x) => x.shared.length >= 3 && !x.identical)) return keep();
     const extents: EpisodeChapterExtent[] = [];
-    for (const c of chapters) {
-      const named = read.some((_, k) => k !== i && (one.greedy[k].has(c) || seen[k].names.has(c)));
-      if (named) return keep(); // a shared chapter: its rules come in the commits after this one
+    const sized: SizedRow[] = [];
+    for (const [n, c] of chapters.entries()) {
+      const ks = namers.get(c)!;
+      // rule 27: neighbors at facing edges sharing one or two chapters, or identical neighbors: partially_adapted in both
+      const facing = [before, after].find((k) => k !== null && ks.includes(k) && rule27(k < i ? pairOf(k, i) : pairOf(i, k), c));
+      if (facing !== undefined && facing !== null) {
+        // a list the first round converted is never read again: its row of the chapter must already say so
+        if (!lists[facing].wait && !lists[facing].second && !(rowsOf.get(read[facing].p.episode) ?? []).some((r) => r.chapter === c && r.extent === 'partially_adapted')) return keep();
+        if (researched && !insideRange(c, p.start_chapter, p.chapter)) return keep();
+        extents.push('partially_adapted');
+        sized.push({ seq: n + 1, chapter: c, rule: 27, partner: read[facing].p.episode });
+        rules.add(27);
+        continue;
+      }
+      if (ks.length) return keep(); // a shared chapter no rule yet settles
       if (researched) {
         if (!insideRange(c, p.start_chapter, p.chapter)) return keep();
       } else {
@@ -520,7 +558,7 @@ function secondRound(seriesId: string, one: RoundOne, lists: ListOutcome[], rows
         if (Number.isInteger(c) && p.chapter != null && c > Number(p.chapter)) return keep();
         // rule 33: a chapter below the previous position's highest that no earlier position names waits for research
         if (before !== null && seen[before].chapters.length && c < Math.max(...seen[before].chapters)) return keep();
-        if ((p.start_chapter != null && c < Number(p.start_chapter)) || (p.chapter != null && c > Number(p.chapter))) rules.add(30);
+        if ((p.start_chapter != null && c < Number(p.start_chapter)) || (p.chapter != null && c > Number(p.chapter))) { rules.add(30); sized.push({ seq: n + 1, chapter: c, rule: 30, partner: null }); }
       }
       extents.push('whole');
     }
@@ -531,7 +569,7 @@ function secondRound(seriesId: string, one: RoundOne, lists: ListOutcome[], rows
       note: null, written_by: p.source as EpisodeChapterWriter, source_kind: own.sourceKind, certainty: extents[k] === 'whole' ? own.certainty : 'worked_out', verdict: null,
     }));
     rowsOf.set(p.episode, mine);
-    out[i] = { ...first, wait: null, why: null, partners: [], greedy: undefined, second: { first: first.wait, read: true, rules: [...rules].sort((a, b) => a - b), sized: [] } };
+    out[i] = { ...first, wait: null, why: null, partners: [...new Set(sized.flatMap((z) => (z.partner === null ? [] : [z.partner])))].sort((a, b) => a - b), greedy: undefined, second: { first: first.wait, read: true, rules: [...rules].sort((a, b) => a - b), sized } };
   });
   return { lists: out, rows: read.flatMap(({ p }) => rowsOf.get(p.episode) ?? []) };
 }
