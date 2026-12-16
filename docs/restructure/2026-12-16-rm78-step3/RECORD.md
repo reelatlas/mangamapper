@@ -693,3 +693,30 @@ packets carry it as `partner_notes`.
 **Decided by the session, mine to reverse.** A list is written though its partner at a rule 27 or 28 edge waits (42 lists: the partner holds a stray for research, or a neighbor with words): the row says only that this episode shows part of the chapter, which stays true whatever research finds of the partner. For step 4: a chapter a waiting list names is never counted finished by one partial row.
 
 **The dry run against the live rows** (`top-up-round2-dry-2026-12-16.txt` beside this file; 28 checks ok): of 6,608 lists the converter now converts, 6,217 held the same, **391 not held yet, 1,286 rows** (whole 605, partially adapted 603, moved scene 74, a few pages 4), held otherwise 0. By rule: 27, the boundary, 333 lists; 29, a stray an earlier list holds, 134; 28, a researched range, 8; 30, 8; 31, 2. Waiting for research by the second round's own reasons: a stray no earlier list holds 68, outside a researched range 54, three or more shared 20. The apply, on my yes to call 26, after a dry run of the same minute says the same: `--top-up --apply --expect-rows 1286 --expect-lists 391 --expect-plan f6a5090ae57f`.
+
+### My answers on the nine cases, and what they wrote (2026-12-16, 06:30 to 06:50 UTC)
+
+Cases 1 to 9 stand as recommended (`docs/FINDINGS.md` ▸ Ninth pass has my words). Two things came of them:
+
+36. **Size decides, wherever the piece comes from** (my rule: "a large piece from elsewhere -- it'd be classified as
+    partially adapted or whole depending on how much is adapted basically, and because we just show the ch number a
+    user can infer from context that something is out of place or moved"; the session had said a large piece from
+    elsewhere stays a moved scene, and mine replaces it). A piece from elsewhere that is more than a scene (over five
+    pages on that chapter in the list, or the words say a half, most, the bulk, the remainder) is `partially_adapted`
+    and counts; a scene-sized piece, or one whose size nothing tells, stays a `moved_scene`; the whole chapter is
+    `whole`. The next brief's rule 3 says so.
+
+| Step | Read back |
+|---|---|
+| Call 26, my yes ("i think we can write that on them"): the second round's dry run made again, the same 391 lists, 1,286 rows, plan `f6a5090ae57f`; then `--top-up --apply --expect-rows 1286 --expect-lists 391 --expect-plan f6a5090ae57f` | "wrote 391 lists, 1286 rows, read back"; a dry run after: 6,608 held the same, 0 not held yet, 0 held otherwise |
+| Decision 36 on the rows as written: 26 lists held a moved scene bigger than a scene (17 chapters by pages, about 10 by words: `checks/fourth-size.json`). An adjudicator (Opus, 10 calls, 0.11 M) read them under the rule | 24 lists changed, 32 rows from moved scene to partially adapted (Record of Ragnarok 13's chapter 24, pp.1-26, split with episode 14 by its note; Attack on Titan 87's "first half" of 123; Rave Master 4's "bulk of ch 1"); none became whole; 2 left as they were (Naruto Shippuden 127 and 128: "flashback panels"); `26 lists: 26 ok, 0 failed` |
+| The check over all the readings; the apply's dry run; `--apply --replace --expect-rows 117 --expect-lists 24 --expect-plan de05937ec92f` | `2056 ok, 0 failed`; 24 positions replaced, 117 rows for 117; a dry run after: 0 to write |
+| The table, read by query | 23,464 rows on 8,619 lists: whole 17,205, partially adapted 5,352, a few pages 497, moved scene 333, shortened 77; 3,420 rows a best estimate |
+
+**The label.** "Worked out" was not clear to me ("what does worked out mean? that is not clear to me"); it becomes
+"Best estimate": inferred by our own rule from what is stored, no source says it, replaced when research reaches
+it. The stored word `worked_out` keeps its name. The look-again pass over these rows is `docs/PLAN.md` RM89.
+
+**Still waiting, counted from the live rows:** 45 worded lists in research; of the plain lists, a stray chapter no
+earlier list holds 68, outside a researched range 54, three or more shared chapters 20; and the lists a neighbor's
+reading unlocks (rule 32, not built): `shared_chapter` 223 and `neighbor_uncountable` 40 in the second round's dry run.

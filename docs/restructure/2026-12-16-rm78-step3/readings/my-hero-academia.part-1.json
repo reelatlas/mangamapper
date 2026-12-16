@@ -320,7 +320,7 @@
     },
     {
      "chapter": 66,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 3,
      "pages_to": 10,
      "reshown": false,
@@ -345,7 +345,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "settled: 61 and 66 are moved_scene, as the first reading has them, by rule 3 'where the chapter sits' (pages of chapters away from the run: the chapters just before START 63 and just after END 64 are 62 and 65, and the list writes neither, so 61 and 66 continue no run at that edge); note: 'ep 35 = 61 (p.13-15), 63 (p.6-19), 64 (p.1-15), 66 (p.3-10), 67 (p.2-5)'."
+   "remark": "size: 66 moved_scene -> partially_adapted, p.3-10 = 8 pages; 61 (3 pages) and 67 (4) stay moved_scene. Before: settled: 61 and 66 are moved_scene, as the first reading has them, by rule 3 'where the chapter sits' (pages of chapters away from the run: the chapters just before START 63 and just after END 64 are 62 and 65, and the list writes neither, so 61 and 66 continue no run at that edge); note: 'ep 35 = 61 (p.13-15), 63 (p.6-19), 64 (p.1-15), 66 (p.3-10), 67 (p.2-5)'."
   },
   {
    "episode": 36,

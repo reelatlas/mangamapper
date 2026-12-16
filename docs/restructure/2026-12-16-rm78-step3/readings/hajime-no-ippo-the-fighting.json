@@ -1171,7 +1171,7 @@
     },
     {
      "chapter": 504,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 2,
      "pages_to": 16,
      "reshown": false,
@@ -1184,7 +1184,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "418, 419, 503, 504 sit away from stored 425-430 and carry pages: moved pieces. note: graft \"Rising opener stitches recap + restart + flash-forward\" does not say which chapters are recap, so no reshown is set; ep 102 also holds 418-419. Abridged note on 421-424: \"Not Adapted into the Anime\"; not a row."
+   "remark": "size: 504 moved_scene -> partially_adapted, p.2-16 = 15 pages; 418 (2 pages), 419 (4), 503 (4) stay moved_scene. Before: 418, 419, 503, 504 sit away from stored 425-430 and carry pages: moved pieces. note: graft \"Rising opener stitches recap + restart + flash-forward\" does not say which chapters are recap, so no reshown is set; ep 102 also holds 418-419. Abridged note on 421-424: \"Not Adapted into the Anime\"; not a row."
   },
   {
    "episode": 115,

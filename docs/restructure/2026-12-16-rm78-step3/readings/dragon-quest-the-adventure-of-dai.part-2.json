@@ -1815,7 +1815,7 @@
     },
     {
      "chapter": 299,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -1840,7 +1840,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "note: \"the White Garden half of ch 299 ... and the opening of ch 300 (Him's rescue) are pulled FORWARD into ep 85 ... the rest of both chapters runs in ep 86\"; pulled forward is a moved word and both chapters are far from END 296."
+   "remark": "size: 299 moved_scene -> partially_adapted, the entry's 'the White Garden half'; 300 stays moved_scene ('partial' with no named half, 'Him's arrival' a scene; note: 'the opening of ch 300'). Before: note: \"the White Garden half of ch 299 ... and the opening of ch 300 (Him's rescue) are pulled FORWARD into ep 85 ... the rest of both chapters runs in ep 86\"; pulled forward is a moved word and both chapters are far from END 296."
   },
   {
    "episode": 86,
@@ -1943,7 +1943,7 @@
     },
     {
      "chapter": 299,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -1980,7 +1980,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "settled: 301 partially_adapted (second): a split at the boundary, ep 86's last entry '301 (partial)'; 304 few_pages (second): the entry's 'the closing Douloura impact; ep 88 owns 304' is a scrap at the last entry of the chapter the next episode owns, and a scrap word still makes a boundary chapter few_pages; note: 'shows at most the impact flash of ch 304'"
+   "remark": "size: 299 moved_scene -> partially_adapted, the entry's 'remainder'. Before: settled: 301 partially_adapted (second): a split at the boundary, ep 86's last entry '301 (partial)'; 304 few_pages (second): the entry's 'the closing Douloura impact; ep 88 owns 304' is a scrap at the last entry of the chapter the next episode owns, and a scrap word still makes a boundary chapter few_pages; note: 'shows at most the impact flash of ch 304'"
   },
   {
    "episode": 88,

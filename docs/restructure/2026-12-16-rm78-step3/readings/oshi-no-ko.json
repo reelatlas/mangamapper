@@ -805,7 +805,7 @@
     },
     {
      "chapter": 108,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 1,
      "pages_to": 9,
      "reshown": false,
@@ -878,7 +878,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "108 and 107 are pages of chapters away from the run 111-114 (ep 32 holds their other pages), so moved_scene; 110 (p.18) sits just before START 111; 114 (start) is a scrap word at the last edge. Rearranged note sizes nothing."
+   "remark": "size: 108 moved_scene -> partially_adapted, p.1-9 = 9 pages; 107 (p.15-18, 4 pages) stays moved_scene. Before: 108 and 107 are pages of chapters away from the run 111-114 (ep 32 holds their other pages), so moved_scene; 110 (p.18) sits just before START 111; 114 (start) is a scrap word at the last edge. Rearranged note sizes nothing."
   },
   {
    "episode": 34,

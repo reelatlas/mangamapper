@@ -100,7 +100,7 @@
     },
     {
      "chapter": 17,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -113,7 +113,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "The hedge 'possibly' sizes nothing, so ch 17 is read as the words say: pulled forward, a half of the episode. No note."
+   "remark": "size: 17 moved_scene -> partially_adapted, the entry's 'island-survival half' (half the episode, a real size; whole or part of ch 17 not told, so partially_adapted; 'possibly' a hedge, in note). Before: The hedge 'possibly' sizes nothing, so ch 17 is read as the words say: pulled forward, a half of the episode. No note."
   },
   {
    "episode": 10,

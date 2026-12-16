@@ -442,7 +442,7 @@
     },
     {
      "chapter": 212,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 11,
      "pages_to": 18,
      "reshown": false,
@@ -491,7 +491,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "note: 'S5 premiere opens on relocated pages from 210 and 212 (both < S4's end 214)'"
+   "remark": "size: 212 moved_scene -> partially_adapted, p.11-18 = 8 pages; 210 (p.15-18, 4 pages) stays moved_scene. Before: note: 'S5 premiere opens on relocated pages from 210 and 212 (both < S4's end 214)'"
   },
   {
    "episode": 55,

@@ -732,7 +732,7 @@
    "rows": [
     {
      "chapter": 647,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 7,
      "pages_to": 14,
      "reshown": false,
@@ -829,7 +829,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "note: 'zone-closing fragments 647 pp.7-14 (completing ep35's deferral) and 654 pp.16-17 (ep37's cliffhanger tail)'; 654 sits just before START 655. The note also names 'a 1-page 615 flashback sliver (not a chapter credit)', not a row."
+   "remark": "size: 647 moved_scene -> partially_adapted, pp.7-14 = 8 pages. Before: note: 'zone-closing fragments 647 pp.7-14 (completing ep35's deferral) and 654 pp.16-17 (ep37's cliffhanger tail)'; 654 sits just before START 655. The note also names 'a 1-page 615 flashback sliver (not a chapter credit)', not a row."
   }
  ]
 }

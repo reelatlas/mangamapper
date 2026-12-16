@@ -1710,7 +1710,7 @@
    "rows": [
     {
      "chapter": 470,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -1771,7 +1771,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "settled: 470 is moved_scene by the note rule with step 3 (a bare entry set by a note's explicit words, a part of a chapter away from the run), note: 'ch 470 is SPLIT ... ep 365 goes back for the Ginjo-backstory bulk (p.6-16) out of order'; the note's words make it a part, so the whole-main-line-chapter rule does not hold it; the pages are the note's, not the sentence's, so none are written. Ep 364 holds 470 (p.1-5, 17-19)."
+   "remark": "size: 470 moved_scene -> partially_adapted, the note's 'the Ginjo-backstory bulk (p.6-16)' (bulk; 11 pages, the note's, not written as pages). Before: settled: 470 is moved_scene by the note rule with step 3 (a bare entry set by a note's explicit words, a part of a chapter away from the run), note: 'ch 470 is SPLIT ... ep 365 goes back for the Ginjo-backstory bulk (p.6-16) out of order'; the note's words make it a part, so the whole-main-line-chapter rule does not hold it; the pages are the note's, not the sentence's, so none are written. Ep 364 holds 470 (p.1-5, 17-19)."
   }
  ]
 }

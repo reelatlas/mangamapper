@@ -20,7 +20,7 @@ out = subprocess.run(['npx', 'tsx', str(HERE / 'rows.ts')], cwd=REPO, capture_ou
 if out.returncode:
     sys.exit('rows.ts failed: ' + out.stderr[-600:])
 got = json.loads(out.stdout.strip().splitlines()[-1])
-DRY = {'lists': 2011, 'rows': 6720, 'research': 45, 'tally': {'whole': 3881, 'partially_adapted': 1978, 'few_pages': 493, 'moved_scene': 291, 'shortened': 77}}
+DRY = {'lists': 2011, 'rows': 6720, 'research': 45, 'tally': {'whole': 3881, 'partially_adapted': 2010, 'few_pages': 493, 'moved_scene': 259, 'shortened': 77}}
 if got != DRY:
     sys.exit(f'the totals differ from the dry run: {got} against {DRY}')
 

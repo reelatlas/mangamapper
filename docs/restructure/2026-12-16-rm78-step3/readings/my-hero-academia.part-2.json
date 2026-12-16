@@ -496,7 +496,7 @@
    "rows": [
     {
      "chapter": 220,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 1,
      "pages_to": 11,
      "reshown": false,
@@ -533,7 +533,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "note: \"ch 220 p.1-11 (Twice backstory) grafted into the war climax\" and \"ch 294 split: ep 125 p.1-8; ep 126 p.8-17 (after the ch 220 graft)\"; partner ep 108 also holds 220 (p.8, 12-15), an overlap that changes nothing here"
+   "remark": "size: 220 moved_scene -> partially_adapted, p.1-11 = 11 pages. Before: note: \"ch 220 p.1-11 (Twice backstory) grafted into the war climax\" and \"ch 294 split: ep 125 p.1-8; ep 126 p.8-17 (after the ch 220 graft)\"; partner ep 108 also holds 220 (p.8, 12-15), an overlap that changes nothing here"
   },
   {
    "episode": 127,

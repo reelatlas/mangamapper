@@ -1974,7 +1974,7 @@
    "rows": [
     {
      "chapter": 134,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -2035,7 +2035,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "note: rearranged note \"ep 39 returns to ch 135's remainder (list-space number) alongside 138-141\"; 134 is a part of a chapter away from the run (START 137), so moved_scene; ep 38 holds its opening."
+   "remark": "size: 134 moved_scene -> partially_adapted, the entry's 'remainder'. Before: note: rearranged note \"ep 39 returns to ch 135's remainder (list-space number) alongside 138-141\"; 134 is a part of a chapter away from the run (START 137), so moved_scene; ep 38 holds its opening."
   },
   {
    "episode": 40,

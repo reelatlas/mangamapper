@@ -1,9 +1,9 @@
 {
   "title": "Nine patterns in the rows",
-  "sub": "How a stored list becomes rows, on real episodes. The rows are written: 2,011 lists, 6,720 rows",
+  "sub": "How a stored list becomes rows, on real episodes. The rows are written: 2,011 lists read from words, 391 chart-only lists",
   "line": "Each case shows what is stored, how each row is tagged, what decided it, and how it would read in the app.",
   "head_bullets": [
-    "Three cases end in a call for me (1, 6 and 9)",
+    "My answers of 2026-12-16 are in: cases 1 to 9 stand as recommended, with one rule of mine added (size decides)",
     "One shows a gap found while picking these, now fixed (5)",
     "The rest show a rule doing its job",
     "The row's chapter cell lists what the episode adapts for the first time, in full or in part; scraps, moved scenes and re-shown chapters show when the row is opened",
@@ -28,7 +28,7 @@
     ],
     [
       "Moved scene",
-      "a piece of a chapter, or a bonus chapter, from elsewhere in the source"
+      "a scene-sized piece of a chapter, or a bonus chapter, from elsewhere in the source; a bigger piece from elsewhere is partially adapted"
     ],
     [
       "Re-shown",
@@ -536,23 +536,23 @@
         "The chart gives numbers only: two episodes touch 104 and 105, and it never says how",
         "Measured on 90 series where we also hold a researched record of the same episodes: neighbors that share a chapter split it 59% of the time (168 cases); the next outcome is 14%",
         "A stray chapter an earlier list holds (108 in episode 36) is a moved scene 56% of the time (34 cases)",
-        "Each such row is stored \"worked out\", never \"researched\""
+        "Each such row is stored as a best estimate, never as researched"
       ],
       "app": [
         "#34  …                                      ch:100-105",
-        "     ch 104-105        partially adapted · worked out",
-        "     continue: ch 104  // partway through · worked out",
+        "     ch 104-105        partially adapted · best estimate",
+        "     continue: ch 104  // partway through · best estimate",
         "#35  …                                      ch:104-109",
-        "     ch 104-105        partially adapted · worked out",
+        "     ch 104-105        partially adapted · best estimate",
         "     continue: ch 110",
         "#36  …                                      ch:110-112",
-        "     ch 108   moved scene · worked out",
+        "     ch 108   moved scene · best estimate",
         "     continue: ch 113"
       ],
-      "then": "603 lists have this shape. Not yet built; the converter's second round is with a builder. A stray chapter no earlier list holds (about 90 lists) is not ruled: eight cases cannot say whether it is a flashback or a skipped chapter adapted late, so those wait for research.",
+      "then": "603 lists have this shape. On my yes of 2026-12-16, 391 are written as best estimates (1,286 rows). The rest wait for research: a stray chapter no earlier list holds (68 lists; eight measured cases cannot say whether it is a flashback or a skipped chapter adapted late), a chapter outside a researched range (54), three or more shared chapters (20).",
       "ask": {
         "q": "Chart-only lists: write the measured presumption, or wait?",
-        "rec": "Write them as \"worked out\" and show that word; research replaces them series by series",
+        "rec": "Write them as best estimates and show that word; research replaces them series by series",
         "or": "Hold all 603 for research: nothing presumed, and the old reading (both episodes finish a shared chapter) stays in the app meanwhile"
       },
       "app_or": [

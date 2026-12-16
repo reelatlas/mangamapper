@@ -362,7 +362,7 @@
     },
     {
      "chapter": 47.5,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -375,7 +375,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "47.5 is a bonus chapter away from the run, half of it. Ep 8 holds 47 bare; 47.5 is a separate chapter."
+   "remark": "size: 47.5 moved_scene -> partially_adapted, the entry's 'pool omake half'. Before: 47.5 is a bonus chapter away from the run, half of it. Ep 8 holds 47 bare; 47.5 is a separate chapter."
   },
   {
    "episode": 8,

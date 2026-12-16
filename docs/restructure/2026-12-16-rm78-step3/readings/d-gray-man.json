@@ -2052,7 +2052,7 @@
    "rows": [
     {
      "chapter": 169,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 8,
      "pages_to": 18,
      "reshown": false,
@@ -2113,7 +2113,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "settled: 169 moved_scene (second): the entry carries a moved word ('flash-forward', material pulled forward) and a scrap word ('cold open'), which is a moved_scene (rule 3); note: 'opens with ch 169 p8-18 ... as a flash-forward before adapting chs 165-168 in order'; read_from each entry as written (second)"
+   "remark": "size: 169 moved_scene -> partially_adapted, p8-18 = 11 pages (the entry also says 'cold open'; the pages give the size; ep 105 holds 169 p1-7). Before: settled: 169 moved_scene (second): the entry carries a moved word ('flash-forward', material pulled forward) and a scrap word ('cold open'), which is a moved_scene (rule 3); note: 'opens with ch 169 p8-18 ... as a flash-forward before adapting chs 165-168 in order'; read_from each entry as written (second)"
   },
   {
    "episode": 105,

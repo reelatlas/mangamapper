@@ -487,7 +487,7 @@
    "rows": [
     {
      "chapter": 123,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -512,7 +512,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "note: 'finale opens with ch 123's relocated first half before finishing 130'; ep 80 holds 123's second half."
+   "remark": "size: 123 moved_scene -> partially_adapted, the entry's 'first half' (note: 'ch 123's relocated first half'). Before: note: 'finale opens with ch 123's relocated first half before finishing 130'; ep 80 holds 123's second half."
   },
   {
    "episode": 89,

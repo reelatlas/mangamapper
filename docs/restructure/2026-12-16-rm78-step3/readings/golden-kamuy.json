@@ -487,7 +487,7 @@
     },
     {
      "chapter": 75,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -499,7 +499,7 @@
     },
     {
      "chapter": 76,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -512,7 +512,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "settled: 75-76 moved_scene by rule 3, \"flashback bulk\" a part of chapters away from the run (START 102 to END 102), placed here; not rule 1's parenthesis exception, which is for words that only say what happens: note: \"the Tanigaki Matagi flashback bulk in ep18 behind a ch 102 (p.2-5) frame\"; ep 13 has \"75-76 (present-day frames)\""
+   "remark": "size: 75 and 76 moved_scene -> partially_adapted, the entry's 'flashback bulk'. Before: settled: 75-76 moved_scene by rule 3, \"flashback bulk\" a part of chapters away from the run (START 102 to END 102), placed here; not rule 1's parenthesis exception, which is for words that only say what happens: note: \"the Tanigaki Matagi flashback bulk in ep18 behind a ch 102 (p.2-5) frame\"; ep 13 has \"75-76 (present-day frames)\""
   },
   {
    "episode": 19,
@@ -557,7 +557,7 @@
     },
     {
      "chapter": 101,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 10,
      "pages_to": 18,
      "reshown": false,
@@ -569,7 +569,7 @@
     },
     {
      "chapter": 103,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 5,
      "pages_to": 15,
      "reshown": false,
@@ -582,7 +582,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "note: \"non-monotonic backfill of 101/103 ... Everything page-level; nothing adapted in full.\" 108, 101 and 103 are pages away from the run 113-114, so moved scenes."
+   "remark": "size: 101 moved_scene -> partially_adapted, p.10-18 = 9 pages; 103 moved_scene -> partially_adapted, p.5-15 = 11 pages; 108 (p.11-12, 2 pages) stays moved_scene. Before: note: \"non-monotonic backfill of 101/103 ... Everything page-level; nothing adapted in full.\" 108, 101 and 103 are pages away from the run 113-114, so moved scenes."
   },
   {
    "episode": 21,

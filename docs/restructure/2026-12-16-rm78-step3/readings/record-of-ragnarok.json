@@ -124,7 +124,7 @@
     },
     {
      "chapter": 24,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 1,
      "pages_to": 26,
      "reshown": false,
@@ -137,7 +137,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "note: 'William Shakespeare's debut (ch-24 material) was pulled into ep13' and ch 24 is 'split pp.1-26 (ep13) / pp.27-54 (ep14)'; 24 sits past END 22 with 23 skipped, so a moved piece"
+   "remark": "size: 24 moved_scene -> partially_adapted, pp.1-26 = 26 pages of a chapter the note splits 'pp.1-26 (ep13) / pp.27-54 (ep14)', so not whole. Before: note: 'William Shakespeare's debut (ch-24 material) was pulled into ep13' and ch 24 is 'split pp.1-26 (ep13) / pp.27-54 (ep14)'; 24 sits past END 22 with 23 skipped, so a moved piece"
   },
   {
    "episode": 14,
@@ -308,7 +308,7 @@
     },
     {
      "chapter": 32,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 6,
      "pages_to": 8,
      "reshown": false,
@@ -320,7 +320,7 @@
     },
     {
      "chapter": 32,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 30,
      "pages_to": 32,
      "reshown": false,
@@ -332,7 +332,7 @@
     },
     {
      "chapter": 33,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 27,
      "pages_to": 60,
      "reshown": false,
@@ -345,7 +345,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "note: ch 32 pp.6-8, 30-32 and ch 33 pp.27-60 are 'pulled forward' (Loki/Buddha confrontation) from chs 32-33, past END 30 with ch 31 skipped"
+   "remark": "size: 32 (both rows) moved_scene -> partially_adapted, pp.6-8 + 30-32 = 6 pages; 33 moved_scene -> partially_adapted, pp.27-60 = 34 pages (note: 'the rest of both chapters is played in ep 19'). Before: note: ch 32 pp.6-8, 30-32 and ch 33 pp.27-60 are 'pulled forward' (Loki/Buddha confrontation) from chs 32-33, past END 30 with ch 31 skipped"
   },
   {
    "episode": 18,

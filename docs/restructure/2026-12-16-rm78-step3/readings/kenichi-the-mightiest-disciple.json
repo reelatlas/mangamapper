@@ -635,7 +635,7 @@
     },
     {
      "chapter": 196,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": null,
      "pages_to": null,
      "reshown": false,
@@ -648,7 +648,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "note: graft note 'finale epilogue grafts the first half of Battle 196 (DofD invitation)'"
+   "remark": "size: 196 moved_scene -> partially_adapted, the entry's 'first half'. Before: note: graft note 'finale epilogue grafts the first half of Battle 196 (DofD invitation)'"
   }
  ]
 }

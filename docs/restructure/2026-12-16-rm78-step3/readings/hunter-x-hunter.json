@@ -1363,7 +1363,7 @@
    "rows": [
     {
      "chapter": 83,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 4,
      "pages_to": 11,
      "reshown": false,
@@ -1375,7 +1375,7 @@
     },
     {
      "chapter": 83,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 16,
      "pages_to": 18,
      "reshown": false,
@@ -1388,7 +1388,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "settled: both rows moved_scene, as the second reading has them, by 'a note's words count as the entry's words do' and rule 3 (a piece the words call a graft is a moved_scene wherever it sits); note: 'ch 83 p.4-11, 16-18 grafted into ep 45 with original training and the anime-original Melody train meeting'. Ep 56 adapts 83 in its main-line place."
+   "remark": "size: 83 (both rows) moved_scene -> partially_adapted, p.4-11 + 16-18 = 11 pages. Before: settled: both rows moved_scene, as the second reading has them, by 'a note's words count as the entry's words do' and rule 3 (a piece the words call a graft is a moved_scene wherever it sits); note: 'ch 83 p.4-11, 16-18 grafted into ep 45 with original training and the anime-original Melody train meeting'. Ep 56 adapts 83 in its main-line place."
   },
   {
    "episode": 47,

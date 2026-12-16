@@ -8,7 +8,7 @@
    "rows": [
     {
      "chapter": 1,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 6,
      "pages_to": 6,
      "reshown": false,
@@ -20,7 +20,7 @@
     },
     {
      "chapter": 1,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 40,
      "pages_to": 44,
      "reshown": false,
@@ -81,7 +81,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "note: \"ch 1 pieces in eps 1/2/3/4/35\" agrees. Ch 8 p20 sliver is ep 2 row, changes nothing here."
+   "remark": "size: 1 (both rows) moved_scene -> partially_adapted, p6 + 40-44 = 6 pages. Before: note: \"ch 1 pieces in eps 1/2/3/4/35\" agrees. Ch 8 p20 sliver is ep 2 row, changes nothing here."
   },
   {
    "episode": 2,
@@ -90,7 +90,7 @@
    "rows": [
     {
      "chapter": 1,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 66,
      "pages_to": 73,
      "reshown": false,
@@ -127,7 +127,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "8 lies away from the run (3) and the entry carries a page number, so a piece placed here (moved_scene) rather than a scrap at an edge."
+   "remark": "size: 1 moved_scene -> partially_adapted, p66-73 = 8 pages; 8 (p20 sliver, 1 page) stays moved_scene. Before: 8 lies away from the run (3) and the entry carries a page number, so a piece placed here (moved_scene) rather than a scrap at an edge."
   },
   {
    "episode": 3,
@@ -182,7 +182,7 @@
    "rows": [
     {
      "chapter": 1,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 25,
      "pages_to": 25,
      "reshown": false,
@@ -194,7 +194,7 @@
     },
     {
      "chapter": 1,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 36,
      "pages_to": 36,
      "reshown": false,
@@ -206,7 +206,7 @@
     },
     {
      "chapter": 1,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 44,
      "pages_to": 65,
      "reshown": false,
@@ -231,7 +231,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": null
+   "remark": "size: 1 (three rows) moved_scene -> partially_adapted, p25 + 36 + 44-65 = 24 pages and the entry's 'bulk of ch 1'. Before: (no remark)"
   },
   {
    "episode": 5,

@@ -32,7 +32,7 @@
     },
     {
      "chapter": 5,
-     "extent": "moved_scene",
+     "extent": "partially_adapted",
      "pages_from": 13,
      "pages_to": 19,
      "reshown": false,
@@ -45,7 +45,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "note: \"ch 5 p.13-19 (Sei Kyou intro) pulled forward into ep1\"; ep3 shows 5 p.1-11 (same chapter, other pages)"
+   "remark": "size: 5 moved_scene -> partially_adapted, p.13-19 = 7 pages. Before: note: \"ch 5 p.13-19 (Sei Kyou intro) pulled forward into ep1\"; ep3 shows 5 p.1-11 (same chapter, other pages)"
   },
   {
    "episode": 2,
