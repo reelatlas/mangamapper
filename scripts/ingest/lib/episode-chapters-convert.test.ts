@@ -423,11 +423,12 @@ describe('RM78 step 3, decision 1: a page list inside a parenthesis names no cha
     expect(proof(st, [c], new Map([['s', 'manga']])).checks.filter((k) => !k.ok)).toEqual([]);
   });
 
-  // the 131 lists the greedy reading alone held on 2026-12-16 (greedy-held.jsonl), each with the partner sentences that
+  // the 131 lists the greedy reading alone held on 2026-12-16 (fixtures/greedy-held-2026-12-16.jsonl, a byte copy of
+  // docs/restructure/2026-12-16-rm78-step3/greedy-held.jsonl), each with the partner sentences that
   // held it; the expected answer was made by this code and then read line by line: every list that clears was held
   // only by numbers in a page list, and the 46 still held are held by a number outside one
   const lines = (path: string) => readFileSync(resolve(process.cwd(), path), 'utf8').trim().split('\n').map((l) => JSON.parse(l));
-  const held = lines('docs/restructure/2026-12-16-rm78-step3/greedy-held.jsonl') as { series_id: string; episode: number; sentence: string; partners: { sentence: string }[] }[];
+  const held = lines('scripts/ingest/lib/fixtures/greedy-held-2026-12-16.jsonl') as { series_id: string; episode: number; sentence: string; partners: { sentence: string }[] }[];
   const expected = lines('scripts/ingest/lib/fixtures/greedy-held-2026-12-16.expected.jsonl') as { series_id: string; episode: number; sentence: string; held_before: number[]; held: number[] }[];
   it('reads every one of the 131 lists, in the fixture’s order; 85 clear, 46 stay held', () => {
     expect(held).toHaveLength(131);
