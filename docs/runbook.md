@@ -151,6 +151,19 @@ its `ingest_runs` row and nothing else. It is refused unless it computes exactly
 N rows, while the table holds a row, or on any failed check. Both flags together
 are refused, and so is neither.
 
+Its top-up (RM78 step 3), `convert-episode-chapters.ts --top-up`, runs once the
+`replace_episode_chapters` migration (20261216100000) is applied, whenever the
+converter learns lists the table does not hold yet: a narrowed rule, or a
+sentence the cron rewrote. `--top-up --dry-run` holds the same checks, reads
+`episode_chapters` for every list the converter converts, and prints the counts
+(held the same, not held yet, held otherwise), every list not held yet with its
+sentence and rows, and every list held otherwise with its stored rows beside the
+computed ones. `--top-up --apply --expect-rows N --expect-lists M` writes only
+the lists not held yet, each whole, through the one writer of a position's rows
+(`lib/episode-chapters-write.ts#applyPlan`), under one `ingest_runs` row. It
+never replaces: a list held otherwise stops the run, dry or not, and `--replace`
+is refused. A list the converter leaves waiting is never read or written by it.
+
 Research batches since batch 18 apply through the standing ruling maps and
 `npm run heal` — there is no `apply-research-batch-N.ts` any more
 (`scripts/ingest/research/batch18/{validate,curate}.ts` are the landing and
