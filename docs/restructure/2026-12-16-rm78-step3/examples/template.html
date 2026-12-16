@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title><!--TITLE--></title>
+<meta name="claude:search" content="A working page for an anime-to-manga chapter catalog: nine real episodes showing how a stored list of chapters becomes tagged rows, what decided each tag, and how it would read in the app, with three open calls.">
+<!--PAGE-KIT-->
+<style>
+.points { display: flex; flex-direction: column; gap: var(--spacing-gap-tight); margin: 0; padding-left: calc(var(--spacing) * 5); font: var(--text-small--font); }
+.rules summary { cursor: pointer; font: var(--text-label--font); }
+.rules summary:focus-visible { outline: var(--border-ring) solid var(--ring); outline-offset: var(--spacing-gap-tight); }
+.legend { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: var(--spacing-gap-tight) var(--spacing-gap-part); margin: 0; padding-top: var(--spacing-gap-part); font: var(--text-small--font); }
+.legend dt { font-weight: var(--font-weight-medium); }
+.legend dd { margin: 0; }
+.jump { display: flex; flex-wrap: wrap; gap: var(--spacing-gap-row); font: var(--text-small--font); }
+.jump a { white-space: nowrap; }
+.case-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--spacing-gap-tight) var(--spacing-gap-row); }
+.case-head h2 { min-width: 0; }
+.where { margin: 0; color: var(--soft); font: var(--text-small--font); overflow-wrap: anywhere; }
+.part { display: grid; grid-template-columns: calc(var(--spacing) * 24) minmax(0, 1fr); gap: var(--spacing-gap-row) var(--spacing-gap-part); padding-top: var(--spacing-pad-row); border-top: var(--border-hairline) solid var(--line); }
+.lab { color: var(--soft); font: var(--text-small--font); }
+.body { display: flex; flex-direction: column; gap: var(--spacing-gap-row); min-width: 0; }
+.sent { margin: 0; color: var(--soft); font: var(--text-code--font); overflow-wrap: anywhere; }
+.nt { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--spacing-gap-tight) var(--spacing-gap-row); font: var(--text-small--font); }
+.nt span { overflow-wrap: anywhere; min-width: 0; }
+.line { display: flex; flex-wrap: wrap; align-items: center; gap: var(--spacing-gap-tight) var(--spacing-gap-row); line-height: var(--size-line-room); }
+.rc { height: auto; max-width: 100%; flex-wrap: wrap; row-gap: 0; padding-block: var(--spacing-gap-tight); line-height: var(--size-line); white-space: normal; }
+.rt { white-space: nowrap; }
+.rc b { color: var(--ink); font-weight: var(--font-weight-semibold); font-variant-numeric: tabular-nums; }
+.pg { color: var(--soft); }
+.plain { flex-basis: 100%; color: var(--soft); font: var(--text-small--font); }
+.plain:first-child { margin-top: 0; }
+.app { margin: 0; padding: var(--spacing-pad-row); border: var(--border-hairline) solid var(--line); overflow-x: auto; white-space: pre; font: var(--text-code--font); }
+.q { margin: 0; font-weight: var(--font-weight-semibold); }
+.said { margin: 0; font: var(--text-small--font); }
+@media (max-width: 640px) { .part { grid-template-columns: minmax(0, 1fr); } }
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="head">
+    <div class="head-text">
+      <h1><!--TITLE--></h1>
+      <p class="sub"><!--SUB--></p>
+      <p class="note"><!--LINE--></p>
+    </div>
+    <div class="switch" role="radiogroup" aria-label="Theme">
+      <label><input type="radio" name="theme" value="system" checked>System</label>
+      <label><input type="radio" name="theme" value="light">Light</label>
+      <label><input type="radio" name="theme" value="dark">Dark</label>
+    </div>
+  </header>
+  <section class="panel" aria-label="About this page">
+    <ul class="points"><!--BULLETS--></ul>
+    <details class="rules">
+      <summary>The six words</summary>
+      <dl class="legend"><!--LEGEND--></dl>
+    </details>
+  </section>
+  <nav class="jump" aria-label="Cases"><!--JUMP--></nav>
+<!--CASES-->
+</main>
+</body>
+</html>

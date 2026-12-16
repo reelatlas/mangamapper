@@ -42,32 +42,32 @@
    "rows": [
     {
      "chapter": 157,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
+     "extent": "partially_adapted",
+     "pages_from": 12,
+     "pages_to": 17,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ep 93 note: ch 157 p.12-17",
      "read_from": "157-158"
     },
     {
      "chapter": 158,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
+     "extent": "partially_adapted",
+     "pages_from": 4,
+     "pages_to": 13,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ep 93 note: ep 94 takes the middle (p.4-13)",
      "read_from": "157-158"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "157 sits outside the stored 158 to 158, a bare main-line chapter, so the list jumps and it stays whole. Ep 93 gives 158 as (p.2-3, 14-16), five pages in all, a scrap, so 158 stays whole here. Ep 93's note says ep 94 takes 158 p.4-13 with ch 157 p.12-17; that is another episode's words and changes nothing here."
+   "remark": "neighbor note: ep 93, \"ep 94 takes the middle (p.4-13) together with ch 157 p.12-17\" and \"ep 94 plays p.4-13\"; 157 sits just before START 158, the episode's own boundary. Before: 157 sits outside the stored 158 to 158, a bare main-line chapter, so the list jumps and it stays whole. Ep 93 gives 158 as (p.2-3, 14-16), five pages in all, a scrap, so 158 stays whole here. Ep 93's note says ep 94 takes 158 p.4-13 with ch 157 p.12-17; that is another episode's words and changes nothing here."
   },
   {
    "episode": 195,
@@ -156,14 +156,26 @@
    "rows": [
     {
      "chapter": 303,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
+     "extent": "partially_adapted",
+     "pages_from": 4,
+     "pages_to": 9,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ep 203 note: ep 207 (p.4-9, 13)",
+     "read_from": "303-305"
+    },
+    {
+     "chapter": 303,
+     "extent": "partially_adapted",
+     "pages_from": 13,
+     "pages_to": 13,
+     "reshown": false,
+     "first_episode": null,
+     "work": null,
+     "volume": null,
+     "note": "ep 203 note: ep 207 (p.4-9, 13)",
      "read_from": "303-305"
     },
     {
@@ -193,7 +205,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 195 (303 p.2-3, 10-11, 14; five pages) and ep 203 (303 p.16-18; three pages) each take a scrap of 303, so 303 stays whole here. The ep 203 note (rearranged: 303 split across four episodes, ep 207 p.4-9, 13) is another list's note and changes nothing here."
+   "remark": "neighbor note: ep 203, \"Ch 303 is split across four episodes out of page order: ep 195 (p.2-3, 10-11, 14), ep 203 (p.16-18), ep 207 (p.4-9, 13), ep 225 (p.19)\" (ep 195's note agrees: 'p.4-9, 13 (Doflamingo punishing Bellamy) go to ep 207'). Before: Ep 195 (303 p.2-3, 10-11, 14; five pages) and ep 203 (303 p.16-18; three pages) each take a scrap of 303, so 303 stays whole here. The ep 203 note (rearranged: 303 split across four episodes, ep 207 p.4-9, 13) is another list's note and changes nothing here."
   },
   {
    "episode": 208,
@@ -202,32 +214,32 @@
    "rows": [
     {
      "chapter": 305,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
+     "extent": "partially_adapted",
+     "pages_from": 6,
+     "pages_to": 19,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ep 209 note: Episode 208 = Kapitel 305 (S. 6-19)",
      "read_from": "305-306"
     },
     {
      "chapter": 306,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
+     "extent": "partially_adapted",
+     "pages_from": 1,
+     "pages_to": 16,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ep 209 note: ep 208 adapts ch 306 p.1-16, the bulk",
      "read_from": "305-306"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 209 takes 306 (p.17-19), three pages, a scrap, so 306 stays whole. Ep 207 also has 305 bare."
+   "remark": "neighbor note: ep 209, \"ep 208 adapts ch 306 p.1-16, the bulk\" and \"OPwiki ... 'Episode 208 = Kapitel 305 (S. 6-19), Kapitel 306 (S. 1-16)'\". Before: Ep 209 takes 306 (p.17-19), three pages, a scrap, so 306 stays whole. Ep 207 also has 305 bare."
   },
   {
    "episode": 209,
@@ -462,32 +474,32 @@
    "rows": [
     {
      "chapter": 522,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
+     "extent": "partially_adapted",
+     "pages_from": 15,
+     "pages_to": 19,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ep 418 note: ep 417 covers 522 p.15-19",
      "read_from": "522-523"
     },
     {
      "chapter": 523,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
+     "extent": "partially_adapted",
+     "pages_from": 2,
+     "pages_to": 13,
      "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
-     "note": null,
+     "note": "ep 418 note: ep 417 covers 523 p.2-13",
      "read_from": "522-523"
     }
    ],
    "left_out": [],
    "question": null,
-   "remark": "Ep 418 takes 523 (p.14-17), four pages, and ep 419 523 (p.18-19), two pages: scraps, so 523 stays whole. Ep 418's note says ep 417 covers 522 p.15-19 and 523 p.2-13; that is another list's note and changes nothing here. Ep 416 also has 522 bare."
+   "remark": "neighbor note: ep 418, \"ep 417 covers 522 p.15-19 + 523 p.2-13\". Before: Ep 418 takes 523 (p.14-17), four pages, and ep 419 523 (p.18-19), two pages: scraps, so 523 stays whole. Ep 418's note says ep 417 covers 522 p.15-19 and 523 p.2-13; that is another list's note and changes nothing here. Ep 416 also has 522 bare."
   },
   {
    "episode": 418,

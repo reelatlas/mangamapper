@@ -1,0 +1,882 @@
+[
+ {
+  "file": "a-certain-scientific-railgun.json",
+  "episode": 40,
+  "partner_notes": [
+   {
+    "from_episode": 39,
+    "kind": "rearranged",
+    "chapters": "25-37",
+    "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Corrected zone facts: the Sisters retell zone for eps 32-39 spans ch 25 (tail) through ch 37 — NOT 27-39 as stored. Chs 38-39 belong to ep 40 (S16; fandom ch-38/39 reverse maps list E16 only for the mainline content, and ANB S16: 'This episode adapts original manga chapters 38 & 39 from volume 7'). Ch 37 ('August 21, Part 5', the Touma/Mikoto bridge chapter) is interleaved as fragments across eps 35, 36, 37 and 39 rather than adapted in one place. The Index-side material is Index light novel vol 3 (Touma/Ac"
+   }
+  ],
+  "changed": true
+ },
+ {
+  "file": "a-certain-scientific-railgun.json",
+  "episode": 58,
+  "partner_notes": [
+   {
+    "from_episode": 57,
+    "kind": "graft",
+    "chapters": "61",
+    "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 61's opening (Keitz with 10032, facility alarm) is pulled forward as the episode's cold close; the rest of 61 is in ep 58."
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "a-certain-scientific-railgun.json",
+  "episode": 59,
+  "partner_notes": [
+   {
+    "from_episode": 60,
+    "kind": "rearranged",
+    "chapters": "63",
+    "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch 63's explanation of Exterior's boost/limiter/self-destruct codes appears here (codes referenced, not shown), after ch 63 proper was adapted in ep 59."
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "ajin-demi-human.json",
+  "episode": 13,
+  "partner_notes": [
+   {
+    "from_episode": 12,
+    "kind": "graft",
+    "chapters": "22 (opening beat)",
+    "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): narrowed from '22-24 + later-manga material': ep 12's only manga graft is ch 22's opening beat (Kita recognizing Kei via the news; Kita's bankruptcy motivation also pulled forward from its later manga reveal). The village-arc 22-24 compression belongs to ep 13; the early Ko Nakano scenes in eps 10-12 (captivity, mini-TV) are anime-original, not adapted chapters - manga Nakano is still a stranger watching the news in ch 20 and only joins Kei around chs 22.5-23"
+   }
+  ],
+  "changed": true
+ },
+ {
+  "file": "beastars.json",
+  "episode": 48,
+  "partner_notes": [
+   {
+    "from_episode": 47,
+    "kind": "rearranged",
+    "chapters": "chs 172-176 abridged + 156/181 grafts",
+    "note": "zone-acknowledged (batch 15): Stored batch-14 medium anchor stands: 181 (part, Melon's spots), 156 (part, Day-of-Depravity pyres with Agata substituted for Dolph), 172-176 (Rexmas turf-war fight, abridged). No source raises it to high; the exact 47/48 boundary inside the Savon fight (176 vs 178) remains scene-correlated only — MAL's finale thread places the Komodo tail-bomb (ch 178) in ep 48, consistent with the stored split. | tried: fandom Episode_47 'adapted_from = TBA'; es page absent; chapt"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "black-butler.json",
+  "episode": 58,
+  "partner_notes": [
+   {
+    "from_episode": 57,
+    "kind": "partial",
+    "chapters": "85, 86 (opening pages)",
+    "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ch85 standalone epilogue (shopping day in London) plus the ch86 werewolf-forest prologue as a season-ending teaser; ep58 restarts ch86 in full"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "claymore.json",
+  "episode": 18,
+  "partner_notes": [
+   {
+    "from_episode": 17,
+    "kind": "graft",
+    "chapters": "50",
+    "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): ep 17 closes with ch 50's cold open (Eva's Pieta hunt routed in the Alfons blizzard) as a teaser; ep 18 replays it before continuing ch 50."
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "d-gray-man.json",
+  "episode": 39,
+  "partner_notes": [
+   {
+    "from_episode": 51,
+    "kind": "rearranged",
+    "chapters": "44",
+    "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): Ep 51 opens on ch 44's last page (the eyes watching Allen from the tree — Suman, per the Gray Log fanbook) before running chs 45-46; that page belongs to ep 39's coverage, so it does not move the position."
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "d-gray-man.json",
+  "episode": 99,
+  "partner_notes": [
+   {
+    "from_episode": 98,
+    "kind": "partial",
+    "chapters": "141-144",
+    "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): episode infobox omits ch 141; the ch 141 page assigns itself here, and chs 143-144 are re-adapted properly in ep 99"
+   }
+  ],
+  "changed": true
+ },
+ {
+  "file": "detective-conan.json",
+  "episode": 511,
+  "partner_notes": [
+   {
+    "from_episode": 510,
+    "kind": "graft",
+    "chapters": "624, 638",
+    "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Two-block episode: A-part concludes the 622-624 Red/White/Yellow arson case begun in ep 509; B-part opens the 638-640 paper-airplane case finished in ep 511. DCW and ja-WP AGREE (the batch-17 'sources disagree' note was a rowspan misreading: ep 509's 'File.622 - 624' cell has rowspan=2 over ep 510's first physical row; ep 510's second row opens 'File.638 - 640' rowspan=2 over 511; DCW Volume 60/61 label the cases First Half / Latter Half). The title コナンvsW暗号ミステリー names the two codes, one per half."
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "detective-conan.json",
+  "episode": 584,
+  "partner_notes": [
+   {
+    "from_episode": 585,
+    "kind": "graft",
+    "chapters": "708, 712",
+    "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): Two halves: first = file 708 (the purse-snatcher case's conclusion, straddled with ep 584), latter = file 712 (the Kirin's Horn opening, straddled with ep 586 — DCW: 'the latter half of 585 being dedicated to The Kirin's Horn'). File 712 is pulled forward past 709-711, which eps 589-590 adapt a month later."
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "dragon-ball-z.json",
+  "episode": 18,
+  "partner_notes": [
+   {
+    "from_episode": 17,
+    "kind": "partial",
+    "chapters": "210 (p.1-4)",
+    "note": "weight: SIGNIFICANT — because it is a scene that carries the story forward, not a fragment quoted inside someone else's plot: the six-month survival is over and Piccolo starts Gohan's real training, blasting him with eye lasers and telling him there is time for nothing but eating, sleeping and fighting, and that if he thinks he will die then he had better get stronger than Piccolo and the Saiyans. It opens the episode (Kanzenshuu lists the chapter segment FIRST), it is the source's own next scene in running order, and it is NEW and SOLE — Kanzenshuu's ch-210 reverse index is eps 17/18/19 with disjoint ranges p.1-4 / p.5-9 / p.10-End, and eps 12-16 are all filler, so nothing of ch 210 has been shown before. Size is four of the chapter's fourteen pages; size is not the test. The remainder of the episode — Mr. Popo taking Krillin, Tien, Yamcha and Chaozu into the Pendulum Room to fight Shorty and Scarface — is anime-original: dragonball.fandom's Differences from the manga says 'Krillin and the others entering the Pendulum Room where they are transported to an alien city and battle two Saiyans is exclusive to the anime.' [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG par"
+   }
+  ],
+  "changed": true
+ },
+ {
+  "file": "dragon-ball-z.json",
+  "episode": 19,
+  "partner_notes": [
+   {
+    "from_episode": 17,
+    "kind": "partial",
+    "chapters": "210 (p.1-4)",
+    "note": "weight: SIGNIFICANT — because it is a scene that carries the story forward, not a fragment quoted inside someone else's plot: the six-month survival is over and Piccolo starts Gohan's real training, blasting him with eye lasers and telling him there is time for nothing but eating, sleeping and fighting, and that if he thinks he will die then he had better get stronger than Piccolo and the Saiyans. It opens the episode (Kanzenshuu lists the chapter segment FIRST), it is the source's own next scene in running order, and it is NEW and SOLE — Kanzenshuu's ch-210 reverse index is eps 17/18/19 with disjoint ranges p.1-4 / p.5-9 / p.10-End, and eps 12-16 are all filler, so nothing of ch 210 has been shown before. Size is four of the chapter's fourteen pages; size is not the test. The remainder of the episode — Mr. Popo taking Krillin, Tien, Yamcha and Chaozu into the Pendulum Room to fight Shorty and Scarface — is anime-original: dragonball.fandom's Differences from the manga says 'Krillin and the others entering the Pendulum Room where they are transported to an alien city and battle two Saiyans is exclusive to the anime.' [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG par"
+   }
+  ],
+  "changed": true
+ },
+ {
+  "file": "dragon-ball-z.json",
+  "episode": 107,
+  "partner_notes": [
+   {
+    "from_episode": 118,
+    "kind": "divergence",
+    "chapters": "329",
+    "note": "The anime-original share of ep 118, named so the mixed typing is auditable: roughly the first eighteen minutes have no chapter behind them — Chi-Chi hiring the private tutor Shuu Sai'aku, who whips Gohan for wrong answers and blames Goku, until Chi-Chi throws him out; Gohan's dream of Goku returning; Vegeta coming back from space and being annoyed Goku is not there; Bulma inviting him to stay; Yamcha's cat-food song. dragonball.fandom names the whole of it: 'All events prior to Gohan and the others sensing Frieza's presence are exclusive to the anime.' In the manga, Vegeta has been living at Capsule Corporation since ch 329 p.1-10 (adapted in ep 107), so even 'Vegeta returns to Earth' is a studio invention needed to undo the Garlic Jr. filler arc. [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)]"
+   },
+   {
+    "from_episode": 118,
+    "kind": "partial",
+    "chapters": "329 (p.11-14)",
+    "note": "weight: SIGNIFICANT — because it is the source's own arc-opening reveal, adapted in order and first time: a year has passed with Goku still missing when Gohan and Kuririn each feel a huge, evil ki approaching; Kaio, Piccolo, Vegeta, Tenshinhan and Chaozu feel it too, and two of them; a ship exactly like Freeza's comes in and Freeza, rebuilt with robotic parts, tells his father that this is Earth and that they have beaten the Super Saiyan to it; Gohan suits up and flies off. Four of the chapter's fourteen pages, roughly 18:37 to the end by AFG's own window (~3 minutes). NEW and SOLE: Kanzenshuu's ch-329 page lists its corresponding DBZ episodes as exactly 107 and 118, and ep 107's segments are p.1-4 and p.5-10, disjoint from these. The rest of ep 118 is anime-original — dragonball.fandom's Differences section: 'All events prior to Gohan and the others sensing Frieza's presence are exclusive to the anime.' [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)]"
+   }
+  ],
+  "changed": true
+ },
+ {
+  "file": "dragon-quest-the-adventure-of-dai.part-1.json",
+  "episode": 28,
+  "partner_notes": [
+   {
+    "from_episode": 27,
+    "kind": "partial",
+    "chapters": "98 (opening)",
+    "note": "A47 tail: the ch-98 fragment does not advance ep 27's END; ep 28 starts on ch 98 and carries its bulk. [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "dragon-quest-the-adventure-of-dai.part-1.json",
+  "episode": 29,
+  "partner_notes": [
+   {
+    "from_episode": 28,
+    "kind": "partial",
+    "chapters": "101 (opening)",
+    "note": "A47 tail: ep 28 plays only ch 101's first beat (Borahorn rising behind Hyunckel); ep 29 starts on ch 101. [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "dragon-quest-the-adventure-of-dai.part-1.json",
+  "episode": 41,
+  "partner_notes": [
+   {
+    "from_episode": 42,
+    "kind": "rearranged",
+    "chapters": "146, 149",
+    "note": "The anime un-cross-cuts the manga's two parallel threads: chs 147 (ダイの剣) and 150 (暗黒の怒り) are each split across eps 41 and 42 (the fandom marks both '(partial)' on ep 41 and credits both episodes on each chapter page). Ep 42 OPENS on ch 147's remaining Lankarks-smithy pages — a non-adjacent relocated opener, so the START stays 150 (A10/A12). [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+   }
+  ],
+  "changed": true
+ },
+ {
+  "file": "dragon-quest-the-adventure-of-dai.part-1.json",
+  "episode": 44,
+  "partner_notes": [
+   {
+    "from_episode": 45,
+    "kind": "rearranged",
+    "chapters": "158, 165",
+    "note": "Two fragments air out of running order in ep 45: Chiu's nose boast, cut from ep 44's ch-159 coverage, and the Zaboera-imprisonment pages of ch 166 pulled forward from ep 46's block (ep 46's own Manga-differences list records the move). Neither inflates the END (A4). [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "dragon-quest-the-adventure-of-dai.part-1.json",
+  "episode": 46,
+  "partner_notes": [
+   {
+    "from_episode": 45,
+    "kind": "rearranged",
+    "chapters": "158, 165",
+    "note": "Two fragments air out of running order in ep 45: Chiu's nose boast, cut from ep 44's ch-159 coverage, and the Zaboera-imprisonment pages of ch 166 pulled forward from ep 46's block (ep 46's own Manga-differences list records the move). Neither inflates the END (A4). [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "dragon-quest-the-adventure-of-dai.part-1.json",
+  "episode": 47,
+  "partner_notes": [
+   {
+    "from_episode": 46,
+    "kind": "partial",
+    "chapters": "166",
+    "note": "A47 — a single page (p. 15) of ch 167 closes the episode as its last shot; ep 47 STARTS on 167 and owns the chapter, so the END stays 166. The fandom's ch-167 page credits ep 47 only. [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "dragon-quest-the-adventure-of-dai.part-2.json",
+  "episode": 53,
+  "partner_notes": [
+   {
+    "from_episode": 51,
+    "kind": "rearranged",
+    "chapters": "188",
+    "note": "ch 189 開かれし扉!!! is split across two episodes out of order: ep 51 cold-opens with Hadlar coughing blood and Hym's pledge (the manga carries them as a flashback inside 189) played straight, and ep 53 adapts 189 in running order. The ch-189 page credits both episodes ('51 (partial), 53'); the graft never advances ep 51's END (A4). [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "dragon-quest-the-adventure-of-dai.part-2.json",
+  "episode": 54,
+  "partner_notes": [
+   {
+    "from_episode": 52,
+    "kind": "graft",
+    "chapters": "193 (1 panel)",
+    "note": "a single panel of ch 194 攻撃不能...!? appears in ep 52; ch 194 itself is adapted in ep 54. The chapter page credits ep 54 only — the panel is recorded on the episode page's forward field. [chapter numbers in this note are the 349-slot LIST space; printed = list − 1 from 123 (N35)] [batch 20 wave 13 (2026-09-02; Sean ruled)]"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "dragon-quest-the-adventure-of-dai.part-2.json",
+  "episode": 58,
+  "partner_notes": [
+   {
+    "from_episode": 57,
+    "kind": "partial",
+    "chapters": "209 (1 panel)",
+    "note": "A47: the closing panel is ch 209 恐怖の切り札's first panel, which ep 58 opens on — END stays 208 (re-keyed from {208}: the phantom fandom shift). [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "dragon-quest-the-adventure-of-dai.part-2.json",
+  "episode": 75,
+  "partner_notes": [
+   {
+    "from_episode": 74,
+    "kind": "partial",
+    "chapters": "262",
+    "note": "A47 - only ch 262 反逆児ヒュンケル!!!'s opening hook (Hyunckel's unexpected words, Toei's '……' closing line) ends ep 74; ep 75 STARTS on 262 and owns it, so ep 74's END stays 261. coco13 does not count 262 in ep 74 at all. [printed space] [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "dragon-quest-the-adventure-of-dai.part-2.json",
+  "episode": 76,
+  "partner_notes": [
+   {
+    "from_episode": 75,
+    "kind": "rearranged",
+    "chapters": "265 (partial)",
+    "note": "The Vearn -> Mistvearn 'Avan is alive' exchange from ch 265 ゆれる大魔宮...!!! is played EARLIER than its manga position (coco13's ep-75 difference list: 'バーンがミストバーンにアバンが生きていると伝える場面が、原作より早い段階で描かれている'; the fandom lists '265 (partial)' on both eps 75 and 76). A relocated fragment - the END is not advanced (A4/A12); ep 76 carries 265 in running order. [printed space] [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "dragon-quest-the-adventure-of-dai.part-2.json",
+  "episode": 81,
+  "partner_notes": [
+   {
+    "from_episode": 80,
+    "kind": "partial",
+    "chapters": "281",
+    "note": "Printed ch 281 さらば!闘いの日々よ is marked partial on the fandom's ep-80 AND ep-81 pages (its straddle convention); coco13 assigns the chapter wholly to ep 81. The END on ep 80 rests on A47's unproven-tail convention. SINGLE-SOURCE (Sean ruled HOLD 2026-09-03, R3 before A47): only the fandom's straddle mark credits a share of ch 281; coco13 and Toei stop at 280 — END held at 280 (delivered 281), the continue is 281 either way. [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "dragon-quest-the-adventure-of-dai.part-2.json",
+  "episode": 97,
+  "partner_notes": [
+   {
+    "from_episode": 96,
+    "kind": "partial",
+    "chapters": "332",
+    "note": "Two tie chapters on this row. Printed 332 響く闇からの声 straddles eps 95/96 — ep 95 stops in its opening pages (coco13 marks both sides 序盤; the fandom marks '332 (partial)' on both), ep 96 carries the bulk, so ep 96's START is inside 332. Printed 335 瞳の中の奇蹟 is an A47 TAIL: the fandom credits ep 96 with a closing sliver of it, coco13 does not see it at all, and ep 97 STARTS on 335 and owns the chapter — so ep 96's END stays 334 and the sliver is recorded here. [PRINTED space, N35] [batch 20 wave 14 (2026-09-03; Sean ruled)]"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "edens-zero.json",
+  "episode": 13,
+  "partner_notes": [
+   {
+    "from_episode": 12,
+    "kind": "graft",
+    "chapters": "31 (p.1-3)",
+    "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): Xiaomei's narrator interlude that opens ch 31 is moved earlier into ep 12 (fandom ep 12 'Manga & Anime Differences'); mainline ends at ch 29 and ep 13 resumes at ch 30"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "eyeshield-21.json",
+  "episode": 43,
+  "partner_notes": [
+   {
+    "from_episode": 23,
+    "kind": "abridged",
+    "chapters": "53, 58-60",
+    "note": "research-tier batch 20 wave 2 (2026-08-27, the gap blocks; verified R24, Sean ruled): The NASA Aliens arc is entered by skipping four chapters: ep 23 takes ch 53 (Apollo cancels then stakes the game) and jumps straight to ch 58-60 (Panther, the Shuttle Pass, the party at Kurita's temple), leaving chs 54-57 - Musashi's introduction - unanimated until ep 43."
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "fist-of-the-north-star.part-1.json",
+  "episode": 31,
+  "partner_notes": [
+   {
+    "from_episode": 30,
+    "kind": "graft",
+    "chapters": "41",
+    "note": "The Ken/Jagi sparring flashback and Ryuken's warning about Ken's mercy are ch 41 in the manga, told while Ken faces Mako; the anime lifts them forward into ep 30 and re-shows them as a soft-focus recap in ep 31. Not counted in ep 30's END (A4). [batch 20 wave 6 (2026-08-28; verified R24, Sean ruled)]"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "fist-of-the-north-star.part-1.json",
+  "episode": 44,
+  "partner_notes": [
+   {
+    "from_episode": 43,
+    "kind": "graft",
+    "chapters": "61",
+    "note": "Raoh's answer to Ryuken — that he desires the heavens — closes ep 43; in the manga it belongs to the tiger-test scene of ch 61, which ep 44 animates in full. [batch 20 wave 6 (2026-08-28; verified R24, Sean ruled)]"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "fist-of-the-north-star.part-2.json",
+  "episode": 118,
+  "partner_notes": [
+   {
+    "from_episode": 115,
+    "kind": "graft",
+    "chapters": "151",
+    "note": "The flashback in which Kenshiro and Yuria are given a home by Shoki after the Raoh fight belongs to ch 151, where the manga plays it over the dying Shoki in the canal. The anime lifts it forward to Kenshiro unmasking the Red Light general here and does NOT replay it in ep 118 -- RQ87: 'The flashback where Kenshiro and Yuria enter Shoki's village is shown when Kenshiro and the rest of the North Star army find the fatally wounded Shoki in the manga. In the anime, it was shown earlier, in the episode where Shoki and Kenshiro fight each other.' Not counted toward the END (the series' ep 30 / ep 43 / ep 102 graft precedent). [batch 20 wave 10b] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "fist-of-the-north-star.part-2.json",
+  "episode": 134,
+  "partner_notes": [
+   {
+    "from_episode": 133,
+    "kind": "graft",
+    "chapters": "181-182 (the scene the manga plays just after Kaioh abducts Lin)",
+    "note": "The cold open — two boys mistaking Kenshiro for Hyoh and fleeing — sits much later in the manga. rq87 (ep 134): 'In the manga, after Kaioh gets Lin, there is a scene where two boys mistake Kenshiro for Hyo and run away from him. This was used earlier in the anime, in the previous episode.' A fragment lifted forward, not a position. [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+   },
+   {
+    "from_episode": 133,
+    "kind": "partial",
+    "chapters": "180",
+    "note": "Only ch 180's closing pages are here: Kaioh appearing before two patrolling Asuras as an episode-closing teaser, with two of the scene's beats cut (hokutosite: '見回り修羅がリン達の姿を発見するシーン削除', 'カイオウが見回り修羅達を飛び越えていくシーン削除') and Kaioh's line to them dropped (rq87). A47: the END stays at 179 because ep 134 starts on ch 180. [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+   },
+   {
+    "from_episode": 133,
+    "kind": "rearranged",
+    "chapters": "179-180",
+    "note": "Two reorders in one episode. Ch 179's Jūkei pages (the Hyoh-is-your-brother revelation and the flashback of the three boys sent across the sea, with young Hyoh swimming after the ship to ask Raoh to protect the baby) are held back two episodes — ep 131 animated only ch 179's Xie fight and Han's corpse reaching Hyoh — and are staged here with Rock's anime-original band listening in place of Leia and Tao alone. In the other direction ch 180's closing Kaioh debut is pulled forward ahead of ch 180's opening, which ep 134 plays. [batch 20 wave 10, sub-block E] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "fist-of-the-north-star.part-2.json",
+  "episode": 145,
+  "partner_notes": [
+   {
+    "from_episode": 144,
+    "kind": "partial",
+    "chapters": "196",
+    "note": "A47: the episode's closing bedroom scene (Lin thrown onto the bed, Kaioh's 'the last one alive will be evil', the new-century child) is ch 196's opening, which ep 145 continues without re-showing; the END stays at 195 and the tail is recorded here. Kaioh's line is cited to HnK Chapter 196 on hokuto.fandom's Kaioh page. [batch 20 wave 10f] [batch 20 wave 10 (2026-09-02; Sean ruled)]"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "golden-kamuy.json",
+  "episode": 37,
+  "partner_notes": [
+   {
+    "from_episode": 36,
+    "kind": "partial",
+    "chapters": "191 (p.1-12), 192 (p.8-18), 196 (p.1-8, 14-18), 197 (p.1-9), 200 (p.16-20), 201 (p.1-2)",
+    "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): S3-finale epilogue montage skims vol 20; S4 eps 39-40 adapt 191-200 in full and ep37 opens with 201."
+   },
+   {
+    "from_episode": 36,
+    "kind": "rearranged",
+    "chapters": "171-175, 176 (p.1-7)",
+    "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): S3 skips the Hokkaido-side Sekiya ('Pet Monster') arc, vol 18; S4 eps 37-38 adapt it as a B-plot/backfill."
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "golden-kamuy.json",
+  "episode": 39,
+  "partner_notes": [
+   {
+    "from_episode": 36,
+    "kind": "partial",
+    "chapters": "191 (p.1-12), 192 (p.8-18), 196 (p.1-8, 14-18), 197 (p.1-9), 200 (p.16-20), 201 (p.1-2)",
+    "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): S3-finale epilogue montage skims vol 20; S4 eps 39-40 adapt 191-200 in full and ep37 opens with 201."
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "golden-kamuy.json",
+  "episode": 40,
+  "partner_notes": [
+   {
+    "from_episode": 36,
+    "kind": "partial",
+    "chapters": "191 (p.1-12), 192 (p.8-18), 196 (p.1-8, 14-18), 197 (p.1-9), 200 (p.16-20), 201 (p.1-2)",
+    "note": "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): S3-finale epilogue montage skims vol 20; S4 eps 39-40 adapt 191-200 in full and ep37 opens with 201."
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "hayate-the-combat-butler.json",
+  "episode": 2,
+  "partner_notes": [
+   {
+    "from_episode": 3,
+    "kind": "partial",
+    "chapters": "4",
+    "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch 4's Klaus/Maria 'fire him' material is split across eps 2 and 3; ep 3's first NEW chapter is 6."
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "hunter-x-hunter-2011.json",
+  "episode": 121,
+  "partner_notes": [
+   {
+    "from_episode": 83,
+    "kind": "graft",
+    "chapters": "288 (p.9-10)",
+    "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): page-level refinement of the stored {288} graft annotation: exactly ch 288 p.9-10 (Netero's phone call with the world leaders), a flash-forward of material whose linear adaptation is eps 121-122; ch 288's reverse map accordingly lists only eps 121-122"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "hunter-x-hunter-2011.json",
+  "episode": 122,
+  "partner_notes": [
+   {
+    "from_episode": 83,
+    "kind": "graft",
+    "chapters": "288 (p.9-10)",
+    "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): page-level refinement of the stored {288} graft annotation: exactly ch 288 p.9-10 (Netero's phone call with the world leaders), a flash-forward of material whose linear adaptation is eps 121-122; ch 288's reverse map accordingly lists only eps 121-122"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "jujutsu-kaisen.json",
+  "episode": 34,
+  "partner_notes": [
+   {
+    "from_episode": 33,
+    "kind": "partial",
+    "chapters": "80-91",
+    "note": "research-tier batch 8 (2026-08-23, agent-verified 2+ sources): Shibuya onset boundaries page-split; nearest safe anchor = ep 34"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "kamisama-kiss.json",
+  "episode": 11,
+  "partner_notes": [
+   {
+    "from_episode": 15,
+    "kind": "rearranged",
+    "chapters": "31-64",
+    "note": "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): S2 zone statement superseding the ep25 season envelope: near-linear run 31-63 with chs 37-38 and 50 pre-consumed by S1 (eps 11 and 10), chs 35-36 dropped entirely (Kayako resolution), and ch 64 grafted forward into ep 24 ahead of 61-63; chs 65-66 (New Year demon market) adapted nowhere."
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "my-hero-academia.part-1.json",
+  "episode": 31,
+  "partner_notes": [
+   {
+    "from_episode": 28,
+    "kind": "rearranged",
+    "chapters": "46-50 (+57 p.4)",
+    "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): exact interleave now known (supersedes 'interpolation fine to ~1 chapter'): ep 27 = 46 (p.15-19), 47 (p.3-19), 48; ep 28 = 47 (p.1-2), 49-50, 57 (p.4). Ch 57's remainder (p.1-3, 5-19) is ep 31. Anchors 27->48, 28->50 are safe."
+   }
+  ],
+  "changed": true
+ },
+ {
+  "file": "naruto-shippuden.part-1.json",
+  "episode": 54,
+  "partner_notes": [
+   {
+    "from_episode": 72,
+    "kind": "recap",
+    "chapters": "312 (the Sai material and the new-technique setup, first animated in ep 54 and re-told here re-staged from Team 10's lunch into Naruto's hospital room)",
+    "note": "weight: NONE (T28 recap clause — re-told material of a chapter already covered progresses nothing and counts for nothing in the standing; the remainder decides, and this episode's remainder is source). This is the segment AFG's Mixed class is actually reacting to: its 'we only watch 10:20-14:25 and 18:38-end' keeps exactly ch 313's two first-time scenes and discards the re-cover — a viewing instruction, not a claim of anime-original content. Stored ep 54 = 311-312 ('Sai's nickname study (311) and the Akatsuki talk / new-training setup (312)'), and the stored eps 72/73/74 `rearranged` note already records this block as a re-cover pass. [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)]"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "naruto-shippuden.part-1.json",
+  "episode": 55,
+  "partner_notes": [
+   {
+    "from_episode": 72,
+    "kind": "rearranged",
+    "chapters": "312-314 / 314+318 / 318-319",
+    "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): the re-cover pass is partial: it re-runs 312-314 and finishes 318-319; the training-detail chapters 315-317 exist on screen only inside the filler-framed eps 55-56. Ep 75 (= 320-321) confirmed as first clean point"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "naruto-shippuden.part-1.json",
+  "episode": 56,
+  "partner_notes": [
+   {
+    "from_episode": 112,
+    "kind": "partial",
+    "chapters": "317-318 (Akatsuki thread only: Deidara summons the Three-Tails with detonating clay, Tobi fails the assignment, C1 flips and knocks the turtle out, and it is towed to the Akatsuki base on two clay birds)",
+    "note": "weight: SIGNIFICANT — because it is a complete scene with a resolution that progresses the source's own story (a tailed beast is captured and delivered to Akatsuki), it is NEW material animated in no other episode, and it is this episode's climax and the anime-original arc's actual conclusion; AFG times it at 13:38-17:16 plus 17:46-19:39, ~5.5 of ~21 minutes, and TV Tokyo's 332話 synopsis names it as the episode's closing beat. Chs 317-318 are thread-partitioned, not fragmented: the KONOHA halves are in ep 56 (leaf training, Asuma's chakra-blade lesson, Tsunade's D-rank assignment), ep 73 (the waterfall stage) and ep 74 (the Nijū Shōtai deployed, the waterfall severed); the AKATSUKI half is here, and nowhere else. This is the segment that carries the row's mixed standing and its anchor. [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)]"
+   }
+  ],
+  "changed": true
+ },
+ {
+  "file": "naruto-shippuden.part-1.json",
+  "episode": 72,
+  "partner_notes": [
+   {
+    "from_episode": 54,
+    "kind": "rearranged",
+    "chapters": "311-312 / 314-316 / 317-318",
+    "note": "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): refined per-episode split of the early wind-training pass; ch 313 is NOT in this zone — it is skipped entirely and first adapted in ep 72"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "naruto-shippuden.part-1.json",
+  "episode": 118,
+  "partner_notes": [
+   {
+    "from_episode": 117,
+    "kind": "partial",
+    "chapters": "351 (opening pages only: Sasuke's own partial cursed-seal transformation blocking Jūgo's first strike, and his line that he did not come to fight but to talk — ep 118 starts here and carries the rest)",
+    "note": "weight: SLIVER — because it is a trailing fragment that the NEXT episode owns and adapts properly: ep 118 ('Formation!') has a stored START of 351 and carries the chapter's substance (Jūgo's delight at Sasuke's seal control, Suigetsu joining the fight, Sasuke stopping both with killing intent, Jūgo retreating into his cell and asking them to leave). It earns no anchor and does not move the END — A47, and R3 before A47: the credit rests on ONE lineage (Narutopedia's episode infobox, which AFG's chapter cell copies token for token), while TV Tokyo's 337話 synopsis stops short of the encounter with teaser wording (「アジト深奥では見たものとは——」) and its 338話 synopsis takes the confrontation and the fight as the NEXT episode's content. Recorded as single-source, per the existence clause. [batch 21 wave 3 (2026-09-04; the ep-112 holes + the last STRONG type rows; Sean ruled)]"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "naruto-shippuden.part-2.json",
+  "episode": 382,
+  "partner_notes": [
+   {
+    "from_episode": 383,
+    "kind": "rearranged",
+    "chapters": "648, 650",
+    "note": "The episode opens by re-showing ch 648's closing image (the five Kage arriving as a united front — already animated at the end of ep 382) before starting its own coverage at ch 649, and it moves ch 650's Kamui-dimension beat (Kakashi recognising that Obito still carries the Will of Fire, and preparing to return) from mid-chapter to the episode's final scene. Neither move changes coverage: START 649, END 650. [batch 20 wave 11 (2026-09-02; Sean ruled)]"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "one-piece.json",
+  "episode": 94,
+  "partner_notes": [
+   {
+    "from_episode": 93,
+    "kind": "partial",
+    "chapters": "158 (p.2-3, 14-16)",
+    "note": "weight: significant — because these pages are a story-carrying scene and this episode is their SOLE adaptation: the crew waiting at Nanohana and spotting Mr. 3's ship (p.2-3) and the perfume-shop scene in which Vivi sets the arc's destination — reach Yuba, talk Koza out of the rebellion — followed by Usopp noticing the captain has vanished (p.14-16). NEW material, not a duplicate: ep 94 plays p.4-13 (Ace, Smoker, Luffy's rocket) and never restages the crew's Yuba decision. Roughly a third of the episode; the remainder (Luffy burning the Dance Powder with Kamonegi, Chopper's truck ride, the early introduction of Koza and Matsuge — Matsuge debuts in ch 162 in the manga) is anime-original, hence mixed under T28. [batch 21 wave 1 (2026-09-04; T4 contradictions by chapter accounting; Sean ruled)]"
+   },
+   {
+    "from_episode": 93,
+    "kind": "rearranged",
+    "chapters": "158",
+    "note": "Ch 158 is un-cross-cut across two episodes: ep 93 takes the chapter's opening (p.2-3) and its late crew scene (p.14-16), ep 94 takes the middle (p.4-13) together with ch 157 p.12-17. The page partition is exact and comes from OPwiki's per-episode 'Umgesetzte Kapitel' fields, which partition each shared chapter exactly once across rows (the bleach 152-159 shape). [batch 21 wave 1 (2026-09-04; T4 contradictions by chapter accounting; Sean ruled)]"
+   }
+  ],
+  "changed": true
+ },
+ {
+  "file": "one-piece.json",
+  "episode": 207,
+  "partner_notes": [
+   {
+    "from_episode": 203,
+    "kind": "rearranged",
+    "chapters": "303",
+    "note": "Ch 303 is split across four episodes out of page order: ep 195 (p.2-3, 10-11, 14), ep 203 (p.16-18), ep 207 (p.4-9, 13), ep 225 (p.19). p.1, 12 and 15 are unaccounted for in any source's map. The anchor on 203 is therefore a first-time-pages position on a chapter number already used as an END, per the catalog's 'pages, not numbers' line. [batch 21 wave 1 (2026-09-04; T4 contradictions by chapter accounting; Sean ruled)]"
+   },
+   {
+    "from_episode": 195,
+    "kind": "divergence",
+    "chapters": "303",
+    "note": "The studio replaces the source's own landing beat and hooks the next (anime-original) arc: in ch 303 the Merry lands in the Blue Sea and is met by a tsunami of sea monkeys; in ep 195 it lands inside the fortified waters of a Marine base, which starts the 11-episode G-8 arc (196-206). AFG states the substitution ('In the manga, the Going Merry falls directly into the middle of the Blue Sea, but in the anime, the Going Merry gets trapped in the closed and heavily fortified waters of a marine base') and sizes it: the manga runs 1:50-15:58, so the studio material is the closing ~5 minutes (plus the padded octopus-balloon descent). T28 faithfulness clause: a studio-made closing scene inside an otherwise faithful adaptation is a divergence, NEVER weighed toward mixed (the FotNS-130 Buron shape). Also note the omissions inside ch 303 — p.4-9, 13 (Doflamingo punishing Bellamy) go to ep 207 and p.16-19 to eps 203 and 225. [batch 21 wave 1 (2026-09-04; T4 contradictions by chapter accounting; Sean ruled)]"
+   }
+  ],
+  "changed": true
+ },
+ {
+  "file": "one-piece.json",
+  "episode": 208,
+  "partner_notes": [
+   {
+    "from_episode": 209,
+    "kind": "partial",
+    "chapters": "306 (p.17-19)",
+    "note": "weight: sliver — because it is a THREE-page leading tail of ch 306 (the Davy Back Fight's first-event rules: three members per crew, a boat built from three barrels and two oars, one lap of the island, an Eternal Pose each) used as the episode's opening; ep 208 adapts ch 306 p.1-16, the bulk. The material is NEW here (ep 208 stops before it), not a duplicate, but at 3 pages it is under A10's <=5-page bar, which is why this verdict proposes moving ep 209's START to 307 and keeping these pages in chapters_adapted. Sources: OPwiki 'Episode 209 = Kapitel 306 (S. 17-19), Kapitel 307' against 'Episode 208 = Kapitel 305 (S. 6-19), Kapitel 306 (S. 1-16)'; the fandom arc page's {{Qref|name=c306|chap=306|ep=208|ep2=209}}. [batch 21 wave 2 (2026-09-04; T4 contradictions after the AFG parser fix; Sean ruled)]"
+   }
+  ],
+  "changed": true
+ },
+ {
+  "file": "one-piece.json",
+  "episode": 417,
+  "partner_notes": [
+   {
+    "from_episode": 418,
+    "kind": "partial",
+    "chapters": "523 (p.14-17)",
+    "note": "weight: significant — because these four pages ARE the episode's plot: the source's own reveal of where Nami and Franky landed after Kuma scattered the crew (Weatheria; Karakuri Island, Vegapunk's birthplace), both load-bearing for the two-year timeskip. NEW and SOLE — ep 417 covers 522 p.15-19 + 523 p.2-13 and no other episode touches 523 p.14-17. Supersedes the batch-17 blanket partial{523-524} on 418/419/420 with the per-episode page split. [batch 21 wave 1 (2026-09-04; T4 contradictions by chapter accounting; Sean ruled)]"
+   }
+  ],
+  "changed": true
+ },
+ {
+  "file": "oshi-no-ko.json",
+  "episode": 32,
+  "partner_notes": [
+   {
+    "from_episode": 24,
+    "kind": "graft",
+    "chapters": "109 p.13-18",
+    "note": "research-tier batch 9 (2026-08-23, agent-verified 2+ sources): S2 finale grafts a ch-109 flash-forward; 109 proper re-adapted in ep 32"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "record-of-ragnarok.json",
+  "episode": 27,
+  "partner_notes": [
+   {
+    "from_episode": 29,
+    "kind": "recap",
+    "chapters": "54 (pp.17-24), 55 (pp.1-18 — only the door / disguise / prophecy beat is re-staged)",
+    "note": "weight: RECAP for the bulk, SLIVER for one first-time beat inside it. Ep 29 opens by restaging ch 54's hand-over (Hermes and Zeus on Buddha's empty slot, Hades taking the round to avenge Poseidon) which ep 27 animated, and then re-shows ch 55's Nostradamus scene which ep 28 animated, before its own first-time material begins at ch 55 p.19. The ONE new thing in the re-shown block is Ares' 0.25-second internal monologue about volunteering, which ep 27 dropped and this episode restores — the fandom records both halves ('Ares' internal monologue about wanting to fight in the seventh round is omitted' on ep 27; 'The ommited scenes from Episode 27 (Ares' monologue) are included in this episode' on ep 29). A single restored page is a sliver: it earns no position, which is why ep 29's START is 55 and not 54. | NARROWED (the verifier): the anchor's own citation says the anime skips Michel Nostradamus — only the door / disguise / prophecy beat of ch 55 pp.1-18 is re-staged [batch 23 wave 1 — the refuted-pin wave, verified R24, Sean ruled 2026-09-07 with Cursor — WAVE1-RECOVERY.md]"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "saint-seiya-knights-of-the-zodiac.json",
+  "episode": 25,
+  "partner_notes": [
+   {
+    "from_episode": 29,
+    "kind": "rearranged",
+    "chapters": "24-25",
+    "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): The anime swaps the manga order inside chs 24-25 (the batch-17 regime over eps 27-31): eps 27-28 play ch 25 (Shiryu / the forced landing) before eps 29-30 play ch 24's BACK HALF — the Jamian abduction, Shaina, the cliff, Saori's cosmo, Capella / Dante / Algol arriving (ES wiki Capítulo 24; en-WP vol 6) — whose pages air here for the FIRST time although ch 24's number was already ep 25's END. Anchored at 24 under 'pages, not numbers' (Sean 2026-08-27), not hostile; ep 31 then opens on ch 24's closing beat (its stored START 24)."
+   },
+   {
+    "from_episode": 31,
+    "kind": "rearranged",
+    "chapters": "24-25",
+    "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): The anime swaps the manga order. Manga: Jamian abducts Saori (ch 24 tail) -> Ikki destroys Capella and Dante (ch 25) -> Perseus Algol (ch 25). Anime: Algol (eps 27-28) -> Jamian (eps 29-30) -> Capella/Dante (ep 31). Eps 29-30 therefore revisit ch 24 material after eps 27-28 already reached ch 25 and are deliberately left unanchored so position never runs backwards."
+   }
+  ],
+  "changed": true
+ },
+ {
+  "file": "shadows-house.json",
+  "episode": 14,
+  "partner_notes": [
+   {
+    "from_episode": 11,
+    "kind": "divergence",
+    "chapters": "48-51",
+    "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ep 11 slivers ch 48, skips 49-50, condenses 51, then ends on anime-original scenes; S2 ep 14 rewinds to ch 48 and readapts 48-50 (ch 51 fully in ep 15)"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "shadows-house.json",
+  "episode": 15,
+  "partner_notes": [
+   {
+    "from_episode": 11,
+    "kind": "divergence",
+    "chapters": "48-51",
+    "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ep 11 slivers ch 48, skips 49-50, condenses 51, then ends on anime-original scenes; S2 ep 14 rewinds to ch 48 and readapts 48-50 (ch 51 fully in ep 15)"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "shadows-house.json",
+  "episode": 24,
+  "partner_notes": [
+   {
+    "from_episode": 16,
+    "kind": "rearranged",
+    "chapters": "76",
+    "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch 76 'Unfading Scars' shown early as ep 16 flashbacks; properly adapted in ep 24"
+   },
+   {
+    "from_episode": 15,
+    "kind": "rearranged",
+    "chapters": "75",
+    "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): ch 75 'The Promise' shown early as ep 14 post-credits and ep 15 flashbacks; properly adapted in ep 24"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "the-seven-deadly-sins-four-knights-of-the-apocalypse.json",
+  "episode": 7,
+  "partner_notes": [
+   {
+    "from_episode": 8,
+    "kind": "partial",
+    "chapters": "20 (p.20), 21 (p.3-20)",
+    "note": "A single leading page of ch 20 (p.20) opens the episode — an A10 sliver, so the START is 21, not 20; ch 21 is shared with ep 7 (p.1-2 there). programming-cafe assigns ch 20 wholly to ep 7 and ch 21 wholly to ep 8, which is the same boundary read at chapter granularity. [batch 20 wave 12 (2026-09-02; Sean ruled)]"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "tokyo-mew-mew.json",
+  "episode": 28,
+  "partner_notes": [
+   {
+    "from_episode": 25,
+    "kind": "graft",
+    "chapters": "12-13",
+    "note": "research-tier batch 19 wave 2 (2026-08-27, verified R24, Sean ruled): The anime shows Quiche planting the cocoon at the top of Tokyo Tower and states its one-month timer; in the manga the cocoon is never seen being planted — it exists off-page while the other Mews 'investigate a strange cocoon near the town's radio tower' in chs 12-13, a scene the anime deletes from ep 28's cat arc and converts into this set-up. The archaeological-site rod that becomes the Mew Aqua Rod is anime-original."
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "welcome-to-demon-school-iruma-kun.json",
+  "episode": 64,
+  "partner_notes": [
+   {
+    "from_episode": 63,
+    "kind": "rearranged",
+    "chapters": "145",
+    "note": "Sean 2026-08-27: ch 145 (the teachers' bar party) is animated at ep 63, ahead of chs 143-144 (ep 64) — first-time pages, so it carries the END (A41 settled reorder); ep 64 then steps back to 143-144."
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "yowamushi-pedal.json",
+  "episode": 37,
+  "partner_notes": [
+   {
+    "from_episode": 13,
+    "kind": "graft",
+    "chapters": "135",
+    "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Flashback to previous Inter-High (ch135 'Transfer of the Crown') grafted into the 1000km-ride episode; ch135 adapted properly in ep37"
+   }
+  ],
+  "changed": false
+ },
+ {
+  "file": "yu-yu-hakusho-ghostfiles.json",
+  "episode": 51,
+  "partner_notes": [
+   {
+    "from_episode": 52,
+    "kind": "partial",
+    "chapters": "89 (end only)",
+    "note": "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): cold-open re-covers only the ending of ch 89 (already anchored to ep 51); start counted at 90 per majority rule"
+   }
+  ],
+  "changed": false
+ }
+]

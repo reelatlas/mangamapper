@@ -234,48 +234,11 @@
   {
    "episode": 13,
    "sentence": "22, 22.5 (escape heavily altered), 23 (opening beat: the second-wave video)",
-   "outcome": "rows",
-   "rows": [
-    {
-     "chapter": 22,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "ep 12 takes ch 22's opening beat",
-     "read_from": "22"
-    },
-    {
-     "chapter": 22.5,
-     "extent": "whole",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "escape heavily altered",
-     "read_from": "22.5 (escape heavily altered)"
-    },
-    {
-     "chapter": 23,
-     "extent": "few_pages",
-     "pages_from": null,
-     "pages_to": null,
-     "reshown": false,
-     "first_episode": null,
-     "work": null,
-     "volume": null,
-     "note": "opening beat: the second-wave video",
-     "read_from": "23 (opening beat: the second-wave video)"
-    }
-   ],
+   "outcome": "needs_research",
+   "rows": [],
    "left_out": [],
-   "question": null,
-   "remark": "ep 12 grafts only ch 22's opening beat, a scrap, so 22 stays whole. The note's 'village arc compressed' does not name a chapter, so it sizes nothing. 'heavily altered' is about the telling, not a cut. ep 14 has 23 bare."
+   "question": "is ep 13's share a compression of the village arc 22-24 (ep 12's note: 'The village-arc 22-24 compression belongs to ep 13'; this episode's note: 'village arc compressed into S1 end'), or 22, 22.5 and only ch 23's opening beat (the sentence: '23 (opening beat: the second-wave video)'), with 23-24 in ep 14 ('23, 24')?",
+   "remark": "neighbor note: ep 12, \"The village-arc 22-24 compression belongs to ep 13\"; it contradicts the entry '23 (opening beat: the second-wave video)' and ep 14's '23, 24', so both are quoted and the list goes to research. Before: ep 12 grafts only ch 22's opening beat, a scrap, so 22 stays whole. The note's 'village arc compressed' does not name a chapter, so it sizes nothing. 'heavily altered' is about the telling, not a cut. ep 14 has 23 bare."
   },
   {
    "episode": 14,

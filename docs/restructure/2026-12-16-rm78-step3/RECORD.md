@@ -627,7 +627,7 @@ random sample.
 34. **Found, a repair of its own:** on 22 Saint Seiya rows the sentence reads one chapter above its START and END
     (a shift of batch 20 moved the numbers and not the sentence): put to me with each before and after
 
-### The second reading, as it ran (2026-12-16, 04:5x to 05:4x UTC; nothing written to the database)
+### The second reading, as it ran (2026-12-16, 04:35 to 05:10 UTC; nothing written to the database)
 
 | piece | agents | tokens | what came back |
 |---|---|---|---|
@@ -637,8 +637,46 @@ random sample.
 | the adjudicators (`checks/ADJUDICATE-BRIEF.md`) | 8 on Opus, at most 28 lists each | 0.95 M | 205 settled, each passing the check: 158 as the second reading had them, 32 as the first, 15 as neither; 23 of them sent to research |
 | the final reading, the second with the 205 laid over (`readings/`; the first is at `d8c28c58`) | | | `2056 lists: 2056 ok, 0 failed`; 2,013 with rows, 43 to research |
 | the apply's dry run, read-only | | | 2,013 lists to 6,743 rows, every position new, none replaced: whole 3,919, partially adapted 1,964, a few pages 492 (256 by the words, 236 by the lib's count of pages), moved scene 291, shortened 77; `manual` 6,560, `afg` 183; plan `b280578987b9`. `wave-dry-2026-12-16.txt` and `wave-research-2026-12-16.txt` beside this file, replacing the first reading's |
-| the blind check (`checks/CHECK-BRIEF.md`) | 5 on Opus, a fresh sample of 200 lists, 634 rows, drawn across every extent, re-shown rows, other works' rows, lists a note set, lists a note did not set, settled lists and the lists sent to research | | below, when it is back |
+| the blind check (`checks/CHECK-BRIEF.md`) | 5 on Opus, a fresh sample of 200 lists, 634 rows, drawn across every extent, re-shown rows, other works' rows, lists a note set, lists a note did not set, settled lists and the lists sent to research | 0.56 M | 168 right, 31 arguable, 1 wrong; 1 row wrong of 634 (0.2%; the first reading's sample read 3.0%), and none where the reading and the brief differ on whether the viewer has seen the chapter (`checks/verdicts-second-1.jsonl` to `-5.jsonl`). The one wrong: World Trigger 86, chapter 160's pages marked re-shown where the note says the earlier episode skipped them |
 
 **What the adjudicators found in the brief itself** (two places where it says two things): "interlude" is listed
 as a moved word while a moved scene "needs a word for a piece" (The Prince of Tennis 8, kept whole); "beginning"
 is not said to be a scrap word or a part word (Gintama 357, 363).
+
+**Under the stop line, and put to me.** The page: https://claude.ai/artifact/GsV8VBzJ1mUbnof8jpUdMu (its source in
+`page/`; built from the page kit by a worker on Sonnet, 23 assertions passing, seen at 1280 and 390 px in both
+themes before it was published). The apply waits for my yes: `--apply --expect-rows 6743 --expect-lists 2013
+--expect-plan b280578987b9`, after a dry run of the same minute says the same.
+
+**What the checkers' arguable rows share:** two of the brief's rules meeting on one entry with no word on which
+wins (a scrap word on a chapter away from the run; "interlude"; "beginning"; "merged" against a graft note; a
+graft note whose words are about something else). None crosses "seen". They are the next brief's work, not this
+apply's.
+
+### Written, on my word (2026-12-16, 05:36 UTC)
+
+My words on the page: "there's no way I'm going to be able to figure out if all these rows are good or not, so I guess
+I'm kind of leaving it to you to make sure that we have a solid logic in place ... keep all these results, but maybe
+surface like 5 to 10 examples if it can help us inform our results better." Taken as: the judgment of the rows is the
+session's, by the rule and the checks; what comes to me is the handful of patterns where the rule itself is a choice.
+
+| Step | Read back |
+|---|---|
+| A gap found while picking the examples: a note is stored on one episode and often describes its neighbors (One Piece 303, cut across episodes 195, 203, 207 and 225, the note on 203 only; episode 207 had read 303 whole). 64 lists hold a chapter whole or shortened that a neighbor's note names this episode's share of (`checks/third-neighbor-notes.json`) | by script over the packets and the final reading |
+| An adjudicator (Opus, 10 calls, 0.12 M) read the 64 with the neighbor's note, under one added rule: a note stored on another episode that says, of this episode by its number, what it holds of a chapter counts as this list's own note for that chapter | 12 lists changed rows (One Piece 94, 207, 208, 417; Dragon Ball Z 18, 19, 107; Naruto Shippuden 56; Saint Seiya 25; Dai 41; My Hero Academia 31; D.Gray-man 99), 2 sent to research where the neighbor's note contradicts the list's own words (A Certain Scientific Railgun 40, Ajin 13); `64 lists: 64 ok, 0 failed` |
+| The one row the blind check called wrong, corrected: World Trigger 86, chapter 160's pages not re-shown | 1 row |
+| The check over all of it; the dry run made again | `2056 lists: 2056 ok, 0 failed`; 2,011 lists to 6,720 rows, 45 sent to research; whole 3,881, partially adapted 1,978, a few pages 493, moved scene 291, shortened 77; `manual` 6,535, `afg` 185; plan `14a31c349da4` |
+| `apply-episode-chapter-readings.ts --apply --expect-rows 6720 --expect-lists 2011 --expect-plan 14a31c349da4` | "wrote 2011 lists, 6720 rows, read back"; a dry run after: 0 to write, 2,011 held the same |
+| The table, read by query | 22,178 rows on 8,228 lists (15,458 and 6,217 before). By certainty: researched 11,961; derived 7,478; worked out 2,739 |
+
+Nothing reads the table yet (step 4). A list is replaced whole by the same script with `--replace`.
+
+**The two pages.** Every list as written, filterable: https://claude.ai/artifact/GsV8VBzJ1mUbnof8jpUdMu (`page/`).
+Nine real cases, each with what is stored, its rows, what decided them and how it would read in the app, three of
+them ending in a call for me: https://claude.ai/artifact/JsbMeYEexqQi3uiQfZFctS (`examples/`, every word in
+`spec.json`). The three calls: a chapter skipped at its place and adapted whole later is Whole (case 1); a chapter
+described in words with no part word is whole unless another episode describes it too (case 6); chart-only lists
+are written as a measured presumption, stored and shown as worked out (case 9).
+
+**For the next brief** (decision 35): a note stored on another episode that names this episode counts here; the
+packets carry it as `partner_notes`.

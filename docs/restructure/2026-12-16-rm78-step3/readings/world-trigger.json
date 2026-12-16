@@ -728,7 +728,7 @@
      "extent": "partially_adapted",
      "pages_from": 12,
      "pages_to": 19,
-     "reshown": true,
+     "reshown": false,
      "first_episode": null,
      "work": null,
      "volume": null,
@@ -762,7 +762,7 @@
    ],
    "left_out": [],
    "question": null,
-   "remark": "note: 'S2 finale adapts ch 160 p.1-11 and 14-16 (skipping p.12-13, 17-19); S3 premiere re-covers p.12-19'; read as reshown from the word 're-covers' though p.12-13 and 17-19 were skipped by ep 85. The note names no episode, so first_episode null."
+   "remark": "settled (the blind check, 2026-12-16): 160 p.12-19 is not re-shown: the note says ep 85 skipped p.12-13 and 17-19, so this is the chapter's own adaptation of pages of which a part was shown earlier. note: 'S2 finale adapts ch 160 p.1-11 and 14-16 (skipping p.12-13, 17-19); S3 premiere re-covers p.12-19'; read as reshown from the word 're-covers' though p.12-13 and 17-19 were skipped by ep 85. The note names no episode, so first_episode null."
   },
   {
    "episode": 87,

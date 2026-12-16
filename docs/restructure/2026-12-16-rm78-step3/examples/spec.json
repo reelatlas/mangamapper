@@ -1,0 +1,538 @@
+{
+  "title": "Nine patterns in the rows",
+  "sub": "How a stored list becomes rows, on real episodes. The rows are written: 2,011 lists, 6,720 rows",
+  "line": "Each case shows what is stored, how each row is tagged, what decided it, and how it would read in the app.",
+  "head_bullets": [
+    "Three cases end in a call for me (1, 6 and 9)",
+    "One shows a gap found while picking these, now fixed (5)",
+    "The rest show a rule doing its job",
+    "The app lines are a sketch in words, in the list's own voice; not a design"
+  ],
+  "legend": [
+    [
+      "Whole",
+      "the episode adapts the chapter start to end; shown as the bare number"
+    ],
+    [
+      "Shortened",
+      "start to end, cut down"
+    ],
+    [
+      "Partially adapted",
+      "only part of it is here"
+    ],
+    [
+      "A few pages",
+      "five pages or fewer at the episode's edge; the chapter belongs to the neighbor"
+    ],
+    [
+      "Moved scene",
+      "a piece of a chapter, or a bonus chapter, from elsewhere in the source"
+    ],
+    [
+      "Re-shown",
+      "adapted by an earlier episode, shown again"
+    ]
+  ],
+  "cases": [
+    {
+      "n": 1,
+      "call": true,
+      "name": "A skipped chapter, adapted later and whole",
+      "where": "Jujutsu Kaisen · episode 30 \"It's Like That\"",
+      "stored": {
+        "sentence": "64, 79 (p.8-21), 80 (p.1-13)",
+        "notes": [
+          {
+            "kind": "Moved scene",
+            "chapters": "64, 79-80",
+            "words": "grafts the skipped S1-era ch 64 before the return-to-present; ends mid-80"
+          }
+        ]
+      },
+      "rows": [
+        {
+          "ch": "64",
+          "tag": null
+        },
+        {
+          "ch": "79",
+          "tag": "Partially adapted",
+          "pages": "p.8-21"
+        },
+        {
+          "ch": "80",
+          "tag": "Partially adapted",
+          "pages": "p.1-13"
+        }
+      ],
+      "why": [
+        "The note is filed as a moved scene, but its words say the chapter itself is adapted here",
+        "A whole chapter is never a moved scene: the viewer has seen it",
+        "The first reading called 64 a moved scene; the second and the adjudicator made it whole"
+      ],
+      "app": [
+        "#30  It's Like That                      ch:79-80",
+        "     ch 64    whole chapter · out of its place (skipped in season 1)",
+        "     ch 79    p.8-21   partially adapted",
+        "     ch 80    p.1-13   partially adapted",
+        "     continue: ch 80  // partway through"
+      ],
+      "then": "Chapter 64 counts as adapted from episode 30 on. As a moved scene it would be listed as never adapted.",
+      "ask": {
+        "q": "A chapter skipped at its place and adapted whole later: what is it?",
+        "rec": "Whole, as built. Its number already shows it is out of its place, and the app can say so",
+        "or": "Moved scene: never counted as adapted, the reader is sent to read it"
+      }
+    },
+    {
+      "n": 2,
+      "call": false,
+      "name": "A skipped chapter that comes back only as a flashback",
+      "where": "Welcome to Demon School! Iruma-kun · episode 50 \"Devilishly Pure\"",
+      "stored": {
+        "sentence": "106 (p.18-19), 107, 90, 108",
+        "notes": [
+          {
+            "kind": "Moved scene",
+            "chapters": "90",
+            "words": "ch 90 (skipped in S2) is woven in as a MID-EPISODE flashback during the Iruma/Lied eating scene"
+          }
+        ]
+      },
+      "rows": [
+        {
+          "ch": "106",
+          "tag": "A few pages",
+          "pages": "p.18-19"
+        },
+        {
+          "ch": "107",
+          "tag": null
+        },
+        {
+          "ch": "90",
+          "tag": "Moved scene"
+        },
+        {
+          "ch": "108",
+          "tag": null
+        }
+      ],
+      "why": [
+        "The same kind of note as case 1, and its words say the opposite: a flashback, a piece",
+        "Chapter 106's two pages are a scrap at the episode's edge, by the page count (five or fewer)"
+      ],
+      "app": [
+        "#50  Devilishly Pure                        ch:107-108",
+        "     ch 106   p.18-19  a few pages",
+        "     ch 107   whole chapter",
+        "     ch 90    moved scene · a flashback",
+        "     ch 108   whole chapter",
+        "     continue: ch 109"
+      ],
+      "then": "Chapter 90 stays \"not adapted\", with a line that episode 50 shows a scene of it. That is my answer of 2026-12-15 to the design note's call 4 (a chapter only ever shown as a piece is never finished), here on a real row."
+    },
+    {
+      "n": 3,
+      "call": false,
+      "name": "A split that only the note tells",
+      "where": "Claymore · episodes 3 and 4",
+      "stored": {
+        "sentence": "ep 3: 5-6, 7 (opening cathedral fight only)   ·   ep 4: 7-11",
+        "notes": [
+          {
+            "kind": "Partially adapted",
+            "chapters": "7",
+            "words": "ch 7 is split: its opening fight (Clare pierced saving Galk) ends ep 3; ep 4's cold open replays it and continues"
+          }
+        ]
+      },
+      "rows": [
+        {
+          "ch": "ep 3:",
+          "tag": null,
+          "plain": true
+        },
+        {
+          "ch": "5-6",
+          "tag": null
+        },
+        {
+          "ch": "7",
+          "tag": "Partially adapted"
+        },
+        {
+          "ch": "ep 4:",
+          "tag": null,
+          "plain": true
+        },
+        {
+          "ch": "7",
+          "tag": "Partially adapted"
+        },
+        {
+          "ch": "8-11",
+          "tag": null
+        }
+      ],
+      "why": [
+        "Episode 4's sentence writes 7 bare; alone it would read whole, and chapter 7 would be finished twice",
+        "The note's words set it: split, partially adapted in both",
+        "Not re-shown: episode 4 is the chapter's own adaptation of its rest"
+      ],
+      "app": [
+        "#3   The Darkness in Paradise               ch:5-7",
+        "     continue: ch 7  // partway through",
+        "#4   Clare's Awakening                      ch:7-11",
+        "     ch 7     partially adapted · finished here",
+        "     continue: ch 12"
+      ],
+      "then": "Chapter 7 is finished by episode 4, the last episode to show a first-time part of it."
+    },
+    {
+      "n": 4,
+      "call": false,
+      "name": "One kind of note, two meanings: why no script folds notes",
+      "where": "Tokyo Ghoul:re · episode 19, beside My Hero Academia · episode 160",
+      "stored": {
+        "sentence": "TG:re 19: 121 (p.7-11, 18), 122-125, 126 (p.1-5, 17-19), 128 (p.16-19) …   ·   MHA 160: 377 (p.1), 399-400",
+        "notes": [
+          {
+            "kind": "Shortened",
+            "chapters": "121-164",
+            "words": "whole chapters cut inside linear runs (127, 140-142, 145, 147, 154, 161)"
+          },
+          {
+            "kind": "Shortened",
+            "chapters": "399-400",
+            "words": "the abridged note stays for 399-400 (condensed adaptation)"
+          }
+        ]
+      },
+      "rows": [
+        {
+          "ch": "TG:re:",
+          "tag": null,
+          "plain": true
+        },
+        {
+          "ch": "121",
+          "tag": "Partially adapted",
+          "pages": "p.7-11, 18"
+        },
+        {
+          "ch": "122-125",
+          "tag": null
+        },
+        {
+          "ch": "126",
+          "tag": "Partially adapted",
+          "pages": "p.1-5, 17-19"
+        },
+        {
+          "ch": "MHA:",
+          "tag": null,
+          "plain": true
+        },
+        {
+          "ch": "377",
+          "tag": "Moved scene",
+          "pages": "p.1"
+        },
+        {
+          "ch": "399",
+          "tag": "Shortened"
+        },
+        {
+          "ch": "400",
+          "tag": "Shortened"
+        }
+      ],
+      "why": [
+        "Both notes are filed \"Shortened\". The first says chapters were dropped from the run, so 122 to 125 stay whole and 127 is simply not adapted",
+        "The second says these two chapters are condensed, so they are shortened",
+        "A script that folded the filing onto every chapter it names would have shortened 44 chapters of Tokyo Ghoul:re"
+      ],
+      "app": [
+        "#19  proof: Bonds                           ch:121-132",
+        "     ch 127   not adapted",
+        "#160 Toshinori Yagi: Rising/Origin          ch:399-400",
+        "     ch 377   p.1      moved scene · the cold open",
+        "     ch 399-400        shortened",
+        "     continue: ch 401"
+      ],
+      "then": "Shortened still counts as adapted. 1,255 bare rows sit inside some note's chapters; the note's words set 70 of them in the first reading and 487 lists quote a note in the final one."
+    },
+    {
+      "n": 5,
+      "call": false,
+      "name": "A chapter cut across four episodes (a gap found, and fixed)",
+      "where": "One Piece · chapter 303, episodes 195, 203, 207 and 225",
+      "stored": {
+        "sentence": "ep 203: 303 (p.16-18)   ·   ep 207: 303-305",
+        "notes": [
+          {
+            "kind": "Out of order",
+            "chapters": "303",
+            "words": "Ch 303 is split across four episodes out of page order: ep 195 (p.2-3, 10-11, 14), ep 203 (p.16-18), ep 207 (p.4-9, 13), ep 225 (p.19)"
+          }
+        ]
+      },
+      "rows": [
+        {
+          "ch": "ep 203:",
+          "tag": null,
+          "plain": true
+        },
+        {
+          "ch": "303",
+          "tag": "A few pages",
+          "pages": "p.16-18"
+        },
+        {
+          "ch": "ep 207, as first read:",
+          "tag": null,
+          "plain": true
+        },
+        {
+          "ch": "303-305",
+          "tag": null
+        },
+        {
+          "ch": "ep 207, with the note:",
+          "tag": null,
+          "plain": true
+        },
+        {
+          "ch": "303",
+          "tag": "Partially adapted",
+          "pages": "p.4-9, 13"
+        },
+        {
+          "ch": "304-305",
+          "tag": null
+        }
+      ],
+      "why": [
+        "The note is stored on episode 203 only, and it describes episode 207 too",
+        "The reader of 207 never saw it and wrote 303 whole",
+        "Added rule: a note on another episode that names this episode by number counts here. 64 lists had that shape; an adjudicator read them with the neighbor's note"
+      ],
+      "app": [
+        "#207 Great Adventure in Long Ring Long Land ch:303-305",
+        "     ch 303   p.4-9, 13  partially adapted",
+        "     ch 304-305          whole chapters",
+        "     continue: ch 306"
+      ],
+      "then": "Of the 64 lists, 12 changed rows (One Piece 94, 207, 208 and 417, Dragon Ball Z 18, 19 and 107, My Hero Academia 31 among them) and 2 went to research, where the neighbor's note contradicts the list's own words. Episode 207 is written as the last line shows."
+    },
+    {
+      "n": 6,
+      "call": true,
+      "name": "Words in a parenthesis: a description, or this episode's share?",
+      "where": "Fist of the North Star · episode 54, beside Naruto Shippuden · episode 73",
+      "stored": {
+        "sentence": "FotNS 54: 78 (Komaku's report to Yuda) - 79 (Toki's Shinreidai and Rei's white-haired revival)   ·   Naruto 73: 314, 318 (interleaved: Zetsu collects Yugito and the Fire Temple raid (314) around the waterfall stage of the training (318))",
+        "notes": []
+      },
+      "rows": [
+        {
+          "ch": "FotNS 54:",
+          "tag": null,
+          "plain": true
+        },
+        {
+          "ch": "78-79",
+          "tag": null
+        },
+        {
+          "ch": "Naruto 73:",
+          "tag": null,
+          "plain": true
+        },
+        {
+          "ch": "314",
+          "tag": "Partially adapted"
+        },
+        {
+          "ch": "318",
+          "tag": "Partially adapted"
+        }
+      ],
+      "why": [
+        "Neither sentence has a part word (\"half\", \"only\", \"up to\")",
+        "Fist of the North Star: no other episode names 78 or 79, so the words only say what happens: whole",
+        "Naruto: episodes 55 and 56 each describe their own events of 314 and 318, so each description is a share: partially adapted in each"
+      ],
+      "app": [
+        "#54  Beloved Mamiya! …                      ch:78-79",
+        "     continue: ch 80",
+        "#73  Akatsuki's Invasion                    ch:314, 318",
+        "     ch 314   partially adapted",
+        "     ch 318   partially adapted",
+        "     continue: ch 318  // partway through"
+      ],
+      "then": "This is the least certain rule in the brief: it reads intent from whether another episode also describes the chapter.",
+      "ask": {
+        "q": "A chapter described in words, with no part word: how is it read?",
+        "rec": "As built: whole, unless another episode describes the same chapter, then a share in each. The blind check passed it",
+        "or": "Send every list where two episodes describe one chapter to research"
+      }
+    },
+    {
+      "n": 7,
+      "call": false,
+      "name": "Adapted before, shown again",
+      "where": "Reborn! · episode 155 \"The Real Six Funeral Wreaths\"",
+      "stored": {
+        "sentence": "227-229",
+        "notes": [
+          {
+            "kind": "Partially adapted",
+            "chapters": "227-229",
+            "words": "The Real Six Funeral Wreaths reveal (227-228) is shown in ep 140, padded in ep 141, and re-adapted in ep 155 after the anime-only Arcobaleno Trials before the story continues at 229"
+          }
+        ]
+      },
+      "rows": [
+        {
+          "ch": "227",
+          "tag": "Re-shown",
+          "pages": "first in ep 140"
+        },
+        {
+          "ch": "228",
+          "tag": "Re-shown",
+          "pages": "first in ep 140"
+        },
+        {
+          "ch": "229",
+          "tag": null
+        }
+      ],
+      "why": [
+        "The sentence is three bare numbers; the note is filed \"Partially adapted\"",
+        "Its words say re-adapted, and name the first episode",
+        "A re-shown row never moves the reading position"
+      ],
+      "app": [
+        "#155 The Real Six Funeral Wreaths           ch:227-229",
+        "     ch 227-228        re-shown · first adapted in ep 140",
+        "     ch 229            whole chapter",
+        "     continue: ch 230"
+      ],
+      "then": "Without the note's words, chapters 227 and 228 would have looked like a fresh adaptation 15 episodes late."
+    },
+    {
+      "n": 8,
+      "call": false,
+      "name": "The words do not settle it: sent to research",
+      "where": "Kingdom · episode 44 \"Beautiful Venom\"",
+      "stored": {
+        "sentence": "74, 184-185",
+        "notes": [
+          {
+            "kind": "Moved scene",
+            "chapters": "74-82",
+            "words": "Sei's Kantan-childhood / Escape-from-Zhao flashback (vol 7-8), skipped by S1, is grafted into the Third Faction arc: 74 in ep44 (intro), 75-76 ep45, 77-79 ep46"
+          }
+        ]
+      },
+      "rows": [
+        {
+          "ch": "sent to research",
+          "tag": null,
+          "plain": true
+        }
+      ],
+      "why": [
+        "\"Skipped by S1, is grafted\" reads as case 1: a skipped chapter adapted late, whole",
+        "\"74 in ep44 (intro)\" reads as case 2: a piece",
+        "The first reading took one, the second took the other; the adjudicator sent it to research with one question"
+      ],
+      "app": [
+        "#44  Beautiful Venom                        ch:184-185",
+        "     ch 74    being researched"
+      ],
+      "then": "43 lists are in this state. The question for each is written down: \"Is chapter 74 adapted whole in ep 44, or only its intro?\""
+    },
+    {
+      "n": 9,
+      "call": true,
+      "name": "Lists with no words at all: a measured presumption",
+      "where": "A Couple of Cuckoos · episodes 34, 35 and 36 (from the filler guide's chart)",
+      "stored": {
+        "sentence": "ep 34: 100-105   ·   ep 35: 104-109   ·   ep 36: 108, 110-112",
+        "notes": []
+      },
+      "rows": [
+        {
+          "ch": "ep 34:",
+          "tag": null,
+          "plain": true
+        },
+        {
+          "ch": "100-103",
+          "tag": null
+        },
+        {
+          "ch": "104",
+          "tag": "Partially adapted"
+        },
+        {
+          "ch": "105",
+          "tag": "Partially adapted"
+        },
+        {
+          "ch": "ep 35:",
+          "tag": null,
+          "plain": true
+        },
+        {
+          "ch": "104",
+          "tag": "Partially adapted"
+        },
+        {
+          "ch": "105",
+          "tag": "Partially adapted"
+        },
+        {
+          "ch": "106-109",
+          "tag": null
+        },
+        {
+          "ch": "ep 36:",
+          "tag": null,
+          "plain": true
+        },
+        {
+          "ch": "108",
+          "tag": "Moved scene"
+        },
+        {
+          "ch": "110-112",
+          "tag": null
+        }
+      ],
+      "why": [
+        "The chart gives numbers only: two episodes touch 104 and 105, and it never says how",
+        "Measured on 90 series where we also hold a researched record of the same episodes: neighbors that share a chapter split it 59% of the time (168 cases); the next outcome is 14%",
+        "A stray chapter an earlier list holds (108 in episode 36) is a moved scene 56% of the time (34 cases)",
+        "Each such row is stored \"worked out\", never \"researched\""
+      ],
+      "app": [
+        "#34  …                                      ch:100-105",
+        "     continue: ch 104  // partway through · worked out",
+        "#36  …                                      ch:110-112",
+        "     ch 108   moved scene · worked out"
+      ],
+      "then": "603 lists have this shape. Not yet built; the converter's second round is with a builder. A stray chapter no earlier list holds (about 90 lists) is not ruled: eight cases cannot say whether it is a flashback or a skipped chapter adapted late, so those wait for research.",
+      "ask": {
+        "q": "Chart-only lists: write the measured presumption, or wait?",
+        "rec": "Write them as \"worked out\" and show that word; research replaces them series by series",
+        "or": "Hold all 603 for research: nothing presumed, and the old reading (both episodes finish a shared chapter) stays in the app meanwhile"
+      }
+    }
+  ]
+}
