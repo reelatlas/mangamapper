@@ -9,7 +9,6 @@ date: `python3 -I ~/Projects/claude-kit/tooling/inventory.py --write`.
 | Card | atom | | new | src/components/ui/card.tsx |
 | Collapsible | atom | | new | src/components/ui/collapsible.tsx |
 | Command | atom | | new | src/components/ui/command.tsx |
-| DropdownMenu | atom | | new | src/components/ui/dropdown-menu.tsx |
 | EmptyState | atom | | new | src/components/ErrorState.tsx |
 | ErrorState | atom | | new | src/components/ErrorState.tsx |
 | GoogleIcon | atom | | new | src/components/GoogleIcon.tsx |
@@ -56,7 +55,7 @@ date: `python3 -I ~/Projects/claude-kit/tooling/inventory.py --write`.
 | Library | page | Button, Header, LibraryFlatView, LibraryGroupedView, NewReaderForm, NewSeriesForm, SiteFooter | new | src/pages/Library.tsx |
 | NotFound | page | ErrorPage | new | src/pages/NotFound.tsx |
 
-50 parts: 25 atoms, 7 molecules, 12 organisms, 0 templates, 6 pages, 0 unsure.
+49 parts: 24 atoms, 7 molecules, 12 organisms, 0 templates, 6 pages, 0 unsure.
 Tokens: src/index.css (98 named values).
 
 ## Foundations
@@ -77,8 +76,8 @@ Tokens: src/index.css (98 named values).
 | .text-2xl | Tailwind's default `--text-2xl`; worn 1 time in 1 file | Tailwind's default theme |
 | .text-base | Tailwind's default `--text-base`; worn 4 times in 3 files | Tailwind's default theme |
 | .text-lg | Tailwind's default `--text-lg`; worn 1 time in 1 file | Tailwind's default theme |
-| .text-sm | Tailwind's default `--text-sm`; worn 93 times in 28 files | Tailwind's default theme |
+| .text-sm | Tailwind's default `--text-sm`; worn 88 times in 27 files | Tailwind's default theme |
 | .text-xl | Tailwind's default `--text-xl`; worn 3 times in 1 file | Tailwind's default theme |
-| .text-xs | Tailwind's default `--text-xs`; worn 131 times in 23 files | Tailwind's default theme |
+| .text-xs | Tailwind's default `--text-xs`; worn 130 times in 22 files | Tailwind's default theme |
 
 9 named text styles.
