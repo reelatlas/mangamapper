@@ -1,4 +1,4 @@
-[batch26 apply-w1-followups] 22 items (rulings-w1-followups.ts) on 8 series — DRY RUN, nothing written
+[batch26 apply-w1-followups] 23 items (rulings-w1-followups.ts) on 7 series — DRY RUN, nothing written
 
 [A] ajin-demi-human ep 13 · episode_annotations graft (origin research) [stored type mixed]
   stored chapters:   "22-24 + later-manga material"
@@ -16,19 +16,11 @@
   option 2: set the chapters to '22-23 + later-manga material' as the ruling's words read (widens ep 12's narrowed graft back over ep 13's chapters)
   why it is not settled: the ruling names eps 12 and 13, but ep 12's graft is no longer the batch-12 words: batch 15 narrowed it to '22 (opening beat)', and its note says 'The village-arc 22-24 compression belongs to ep 13' (source: out/ajin-demi-human.json flags_for_sean[0], flags_for_sean[1])
 
-[B] blood-blockade-battlefront ep 12 · chapter_anchors (the whole row) [stored type filler]
-  stored:   START 1, END 14, volume 6, source manual, chapters_adapted "S1 out of order: 1 (+2-3 elem.), 4, 5, 6, 8, 11, 9, 12, 13, 14; 11-12 anime-original", continue 14 [kind none, source manual], continue_note null, note "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): S1 soft ceiling. WDTALO + Wikipedia title matches"
-  proposed: no anchor on ep 12 (A6's deletion; A1); no continue written (C2)
-  why: A1: a filler row carries no chapter anchor; ep 12 is the anime-original climax (filler, as every page reads), and its START 1 / END 14 / continue 14 was the season's soft ceiling (batch 11, 'S1 soft ceiling'), not a position. The continue is the walk's (C2) (source: out/blood-blockade-battlefront.json flags_for_sean[0])
-  plan: DELETE
-  the walk (C2) on the series' canon and mixed rows (mapping_mode loose: heal-coverage-continues skips a loose series (A40), so the walk is read here, not stored):
-    as stored: ep 22 END 25 → 26 [walk, derived, not stored] (stored ·); ep 23 END 28 → 29 [walk, derived, not stored] (stored ·); ep 24 END 30 → 31 [post_series] (stored ·)
-    ep 12's anchor taken out: ep 22 END 25 → 26 [walk, derived, not stored] (stored ·); ep 23 END 28 → 29 [walk, derived, not stored] (stored ·); ep 24 END 30 → 31 [post_series] (stored ·)
-
-[w1 #1] attack-on-titan ep 89 · chapter_anchors.note [stored type canon]
+[w1 #1] attack-on-titan ep 89 · chapter_anchors.note (source manual) [stored type canon]
   stored:   "research: AoT finale specials (2026-08-23, Sean report — GamesRadar + mangashed + doublesama/cyphype + fandom Special_2 + vol-34 extras coverage): The Final Chapters Special 2 (2023-11-05) — chs 135-139 AND the vol-34 extended-ending pages (Mikasa epilogue/flash-forward). REPAIR: replaces unverified MU pin (end-only 139). Vol-34 omake extras (our chapter space 140-141) NOT adapted — frontier stays 139 honestly."
   proposed: "research: AoT finale specials (2026-08-23, Sean report — GamesRadar + mangashed + doublesama/cyphype + fandom Special_2 + vol-34 extras coverage): The Final Chapters Special 2 (2023-11-05) — chs 135-139 AND the vol-34 extended-ending pages (Mikasa epilogue/flash-forward). REPAIR: replaces unverified MU pin (end-only 139). Vol-34 omake extras (our chapter space 140-141) NOT adapted — frontier stays 139 honestly. | batch 26 follow-up (2026-12-16, Sean ruled, call 47): the vol-34 extended-ending pages are ch 139's own pages, added inside ch 139 in its volume printing, not a piece beside chs 135-139; ep 89 adapts 139 complete in that form"
   corrects: "chs 135-139 AND the vol-34 extended-ending pages"
+  rests on: chapters_adapted "135-138, 139 (complete, tankōbon version with its added pages)" (held as read)
   why: dry/stale-notes-w1.txt #1 (source: out/attack-on-titan.json lists[89].finding)
   plan: APPEND
 
@@ -39,12 +31,13 @@
   why: dry/stale-notes-w1.txt #2: a graft is material from elsewhere woven in; the finding: "not a separate piece: they are chapter 139's own pages", and ep 89 adapts 139 complete, so nothing is grafted and no chapters words can stand (source: out/attack-on-titan.json lists[89].finding)
   the A45 entry, into lib/rulings/retired-annotations.ts on my ruling (NOT in the lib today):
     { seriesId: 'attack-on-titan', ruleId: 'A45', value: { episodes: [89], kind: 'graft' }, reason: "batch 26 follow-up (2026-12-16, Sean ruled, call 47): dry/stale-notes-w1.txt #2: a graft is material from elsewhere woven in; the finding: \"not a separate piece: they are chapter 139's own pages\", and ep 89 adapts 139 complete, so nothing is grafted and no chapters words can stand", ruledBy: 'Sean', ruledOn: '2026-12-16', cite: ['scripts/ingest/research/batch26/out/attack-on-titan.json', 'scripts/ingest/research/batch26/dry/stale-notes-w1.txt'] },
-  plan: RETIRE (the healer removes the row once the entry is in the lib)
+  plan: RETIRE (the heal removes the row once the entry is in the lib)
 
-[w1 #3] black-lagoon ep 9 · chapter_anchors.note [stored type canon]
+[w1 #3] black-lagoon ep 9 · chapter_anchors.note (source manual) [stored type canon]
   stored:   "rearranged-zone promotion 2 (2026-08-23, Sean report — per-episode values from batch 10-12 verdicts): as-stored"
   proposed: "rearranged-zone promotion 2 (2026-08-23, Sean report — per-episode values from batch 10-12 verdicts): as-stored | batch 26 follow-up (2026-12-16, Sean ruled, call 47): 'as-stored' no longer holds: batch 26 replaced the sentence and END 4 → 3 (ch 3 up to Roberta's knife; of ch 4 only Balalaika's mobilization scene, pulled forward)"
   corrects: "as-stored"
+  rests on: chapters_adapted "3 (up to Roberta's knife in the car's trunk), 4 (Balalaika's mobilization scene, pulled forward)", chapter "3" (held as read)
   why: dry/stale-notes-w1.txt #3 (source: out/black-lagoon.json lists[9].finding, lists[9].repairs[0])
   plan: APPEND
 
@@ -57,10 +50,11 @@
   why: dry/stale-notes-w1.txt #4; the kind stands: ch 4's scene is placed before the chase ends (source: out/black-lagoon.json lists[9].finding)
   plan: CORRECT (same kind)
 
-[w1 #5] black-lagoon ep 10 · chapter_anchors.note [stored type canon]
+[w1 #5] black-lagoon ep 10 · chapter_anchors.note (source manual) [stored type canon]
   stored:   "rearranged pass 3 (2026-08-23, black-lagoon per-episode completion — lagooncompany.fandom infoboxes + Chapters/Volumes List + Wikipedia; replaces stale batch-10 block anchors): Rasta Blasta Parts 2-3 re-covered — arc is only chs 2-4 stretched across eps 8-10 with anime-original expansion (extended Revy-vs-Roberta duel); mostly ch-4 material. REPAIR: replaces batch-10 block '2-4'"
   proposed: "rearranged pass 3 (2026-08-23, black-lagoon per-episode completion — lagooncompany.fandom infoboxes + Chapters/Volumes List + Wikipedia; replaces stale batch-10 block anchors): Rasta Blasta Parts 2-3 re-covered — arc is only chs 2-4 stretched across eps 8-10 with anime-original expansion (extended Revy-vs-Roberta duel); mostly ch-4 material. REPAIR: replaces batch-10 block '2-4' | batch 26 follow-up (2026-12-16, Sean ruled, call 47): ep 10 does not re-cover Parts 2-3: it has only the shares ep 9 leaves, ch 3's last beats and ch 4 from the crash into the container; ch 4's Balalaika mobilization scene aired in ep 9"
-  corrects: "mostly ch-4 material"
+  corrects: "Rasta Blasta Parts 2-3 re-covered"
+  rests on: chapters_adapted "3 (rest: Dutch fires, Roberta on the roof, the dead end), 4 (the rest, from the crash into the container)" (held as read)
   why: dry/stale-notes-w1.txt #5 (source: out/black-lagoon.json lists[10].finding)
   plan: APPEND
 
@@ -73,10 +67,11 @@
   why: dry/stale-notes-w1.txt #6; the kind stands on the stored note's own fact (the vol-1 arc aired after the Nazi and Calm Down arcs), which the finding does not touch (source: out/black-lagoon.json lists[10].finding)
   plan: CORRECT (same kind)
 
-[w1 #7] golden-kamuy ep 12 · chapter_anchors.note [stored type canon]
+[w1 #7] golden-kamuy ep 12 · chapter_anchors.note (source manual) [stored type canon]
   stored:   "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): S1 finale — S1 = vols 1-7 chs 1-62. Wikipedia S1 + fandom"
   proposed: "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): S1 finale — S1 = vols 1-7 chs 1-62. Wikipedia S1 + fandom | batch 26 follow-up (2026-12-16, Sean ruled, call 47): ep 12 is not bounded by ch 62: after the credits it has ch 70's graveyard ambush"
   corrects: "S1 = vols 1-7 chs 1-62"
+  rests on: chapters_adapted "55, 60-62, 59 (scene: Ogata hands Hijikata the Barato skin), 70 (scene: Tsurumi's graveyard ambush)" (held as read)
   why: dry/stale-notes-w1.txt #7 (source: out/golden-kamuy.json lists[12].finding)
   plan: APPEND
 
@@ -89,24 +84,27 @@
   why: dry/stale-notes-w1.txt #8; the verdict's flag: "the note's chapters want rewording to the new sentence" (source: out/golden-kamuy.json lists[12].finding, flags_for_sean[0])
   plan: CORRECT (same kind)
 
-[w1 #9] golden-kamuy ep 24 · chapter_anchors.note [stored type canon]
+[w1 #9] golden-kamuy ep 24 · chapter_anchors.note (source manual) [stored type canon]
   stored:   "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): REPAIR: replaces MU ch-302 (Season-5 pin). S2 = vols 8-14 chs 70-139; continue 140. Wikipedia S2 + fandom + Chapter_139"
   proposed: "research-tier batch 12 (2026-08-23, agent-verified 2+ sources, full-record): REPAIR: replaces MU ch-302 (Season-5 pin). S2 = vols 8-14 chs 70-139; continue 140. Wikipedia S2 + fandom + Chapter_139 | batch 26 follow-up (2026-12-16, Sean ruled, call 47): 'continue 140' no longer holds: ep 24 ends at sea inside ch 139, and ch 139's arrival at Karafuto opens ep 25"
   corrects: "continue 140"
+  rests on: chapters_adapted "135 (second part: the Hijikata–Inudou duel), 136 (rest), 137-138, 139 (up to the voyage, before the arrival at Karafuto)", chapter "139" (held as read)
   why: dry/stale-notes-w1.txt #9 (source: out/golden-kamuy.json lists[24].finding)
   plan: APPEND
 
-[w1 #10] golden-kamuy ep 24 · chapter_anchors.continue_note [stored type canon]
+[w1 #10] golden-kamuy ep 24 · chapter_anchors.continue_note (source manual) [stored type canon]
   stored:   "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 139 — ch 139 is left open here; the anime skips ahead: ep 25 opens at ch 140 | was 140 [parity]: "
-  proposed: "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 139 — ch 139 is left open here; the anime skips ahead: ep 25 opens at ch 140 | was 140 [parity]:  | batch 26 follow-up (2026-12-16, Sean ruled, call 47): ep 25 opens on ch 139's closing arrival at Karafuto, not at ch 140; the continue 139 stands"
+  proposed: "CONVERTED to the walk (C2 amended 2026-09-07; Sean with Cursor): open the book at ch 139 — ch 139 is left open here; the anime skips ahead: ep 25 opens at ch 140 | was 140 [parity]: | batch 26 follow-up (2026-12-16, Sean ruled, call 47): ep 25 opens on ch 139's closing arrival at Karafuto, not at ch 140, though ep 25's own stored row still starts at 140 (the verdict flags it; no repair); the continue 139 stands"
   corrects: "ep 25 opens at ch 140"
+  rests on: chapters_adapted "135 (second part: the Hijikata–Inudou duel), 136 (rest), 137-138, 139 (up to the voyage, before the arrival at Karafuto)", chapter "139", continue_chapter "139" (held as read)
   why: dry/stale-notes-w1.txt #10; the curated continue (139, open) agrees with the sentence and is not touched (source: out/golden-kamuy.json lists[24].finding)
   plan: APPEND
 
-[w1 #11] kamisama-kiss ep 10 · chapter_anchors.note [stored type mixed]
+[w1 #11] kamisama-kiss ep 10 · chapter_anchors.note (source manual) [stored type mixed]
   stored:   "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Event-level derivation: ch25's distinctive beats (Mizuki's waiting-for-master frame, full-moon sake wish, boys flirting with the girls + Tomoe/Mizuki intervention) are restaged as the Christmas mixer; mixer boy Kohirui Maki exists nowhere in the manga. 'Tomoe Becomes a Familiar' half (Mikage saves cursed Tomoe, erases Yukiji) grafts past-arc material. No source states the mapping outright. [medium] <https://kamisamahajimemashita.fandom.com/wiki/Tomoe_Becomes_a_Familiar_/_The_God_Goes_to_a_Mixer ; https://kamisamahajimemashita.fandom.com/wiki/Chapter_025 ; https://en.wikipedia.org/wiki/List_of_Kamisama_Kiss_episodes> | REPAIR (research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure)): Batch 15 called mixer boy Kohirui Maki anime-only; he is Kohiruimaki, a named ch-50 character, and the goukon's structure and gags are ch 50's, pulled forward from vol 9. Two independent sources list him in ch 50. | RULED (Sean 2026-08-24, batch-16 D1): END 25 → 50, volume 5 → 9 — the goukon IS ch 50 pulled forward and ja-Wikipedia lists the mixer segment second (it closes the episode), so running-order END = 50 (v9 per Wikipedia volume boundaries). start_chapter stays 25 (the episode opens on the ch-25 material). Batch-15 'Kohirui Maki exists nowhere' claim superseded by batch-16: Kohiruimaki is a named ch-50 character (UA fandom ch-50 char list + completed-manga-review)."
   proposed: "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Event-level derivation: ch25's distinctive beats (Mizuki's waiting-for-master frame, full-moon sake wish, boys flirting with the girls + Tomoe/Mizuki intervention) are restaged as the Christmas mixer; mixer boy Kohirui Maki exists nowhere in the manga. 'Tomoe Becomes a Familiar' half (Mikage saves cursed Tomoe, erases Yukiji) grafts past-arc material. No source states the mapping outright. [medium] <https://kamisamahajimemashita.fandom.com/wiki/Tomoe_Becomes_a_Familiar_/_The_God_Goes_to_a_Mixer ; https://kamisamahajimemashita.fandom.com/wiki/Chapter_025 ; https://en.wikipedia.org/wiki/List_of_Kamisama_Kiss_episodes> | REPAIR (research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure)): Batch 15 called mixer boy Kohirui Maki anime-only; he is Kohiruimaki, a named ch-50 character, and the goukon's structure and gags are ch 50's, pulled forward from vol 9. Two independent sources list him in ch 50. | RULED (Sean 2026-08-24, batch-16 D1): END 25 → 50, volume 5 → 9 — the goukon IS ch 50 pulled forward and ja-Wikipedia lists the mixer segment second (it closes the episode), so running-order END = 50 (v9 per Wikipedia volume boundaries). start_chapter stays 25 (the episode opens on the ch-25 material). Batch-15 'Kohirui Maki exists nowhere' claim superseded by batch-16: Kohiruimaki is a named ch-50 character (UA fandom ch-50 char list + completed-manga-review). | batch 26 follow-up (2026-12-16, Sean ruled, call 47): the 'Tomoe Becomes a Familiar' half grafts no past-arc material: its new-familiar story is the volume-thirteen omake 'Land God Mikage is worried about...?', and its opening (the cursed Tomoe, the forgetting spell) is placed in no chapter"
   corrects: "grafts past-arc material"
+  rests on: chapters_adapted "Land God Mikage is worried about...? (the volume-thirteen omake: the new-familiar story of the flashback half; the half's opening, Mikage finding the cursed Tomoe and casting the forgetting spell, is placed in no chapter), 25 (beats merged into the mixer, as stored; no page I read places or excludes them), 50 (the group-date scene, pulled forward and restaged at Christmas)" (held as read)
   why: dry/stale-notes-w1.txt #11 (source: out/kamisama-kiss.json lists[10].finding)
   plan: APPEND
 
@@ -114,7 +112,7 @@
   stored chapters:   "25, 50"
   stored note:       "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): corrected zone facts: the Christmas goukon half of S1 ep10 adapts ch 50 (vol 9) pulled forward - Kohiruimaki and the date boys (Tanaka/Sato/Yamada) are ch 50 characters and Tomoe's jealous intervention + snake-Mizuki scare are ch 50 beats - merged with ch 25's beats; batch 15's 'Kohirui Maki exists nowhere in the manga' was wrong. The flashback half still grafts ~96-101 past-arc material."
   proposed chapters: "25, 50" (as stored)
-  proposed note:     "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): corrected zone facts: the Christmas goukon half of S1 ep10 adapts ch 50 (vol 9) pulled forward - Kohiruimaki and the date boys (Tanaka/Sato/Yamada) are ch 50 characters and Tomoe's jealous intervention + snake-Mizuki scare are ch 50 beats - merged with ch 25's beats; batch 15's 'Kohirui Maki exists nowhere in the manga' was wrong. The flashback half still grafts ~96-101 past-arc material. | batch 26 follow-up (2026-12-16, Sean ruled, call 47): the flashback half is no part of chs 96-101 (printed after the episode aired): it is the volume-thirteen omake 'Land God Mikage is worried about...?'"
+  proposed note:     "research-tier batch 16 (2026-08-24, agent-verified 2+ sources, reorder-hole closure): corrected zone facts: the Christmas goukon half of S1 ep10 adapts ch 50 (vol 9) pulled forward - Kohiruimaki and the date boys (Tanaka/Sato/Yamada) are ch 50 characters and Tomoe's jealous intervention + snake-Mizuki scare are ch 50 beats - merged with ch 25's beats; batch 15's 'Kohirui Maki exists nowhere in the manga' was wrong. The flashback half still grafts ~96-101 past-arc material. | batch 26 follow-up (2026-12-16, Sean ruled, call 47): the flashback half grafts no part of chs 96-101 (printed after the episode aired): its new-familiar story is the volume-thirteen omake 'Land God Mikage is worried about...?', and its opening (the cursed Tomoe, the forgetting spell) is placed in no chapter"
   corrects: "The flashback half still grafts ~96-101 past-arc material"
   why: dry/stale-notes-w1.txt #12; the chapters 25, 50 and the kind stand (ch 50's group date pulled forward) (source: out/kamisama-kiss.json lists[10].finding, flags_for_sean[1])
   plan: CORRECT (same kind)
@@ -139,46 +137,65 @@
   stored chapters:   "8-13"
   stored note:       "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): deathbed/succession flashback linearized"
   proposed chapters: "8, 11-13"
-  proposed note:     "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): deathbed/succession flashback linearized | batch 26 follow-up (2026-12-16, Sean ruled, call 47): chapters 8-13 → 8, 11-13: ep 2 has no ch 9 or 10 and of ch 8 only Kage's pledge; ch 8's deathbed, will and demon are ep 3's"
+  proposed note:     "research-tier batch 11 (2026-08-23, agent-verified 2+ sources, full-record): deathbed/succession flashback linearized | batch 26 follow-up (2026-12-16, Sean ruled, call 47): chapters 8-13 → 8, 11-13: of ch 8 ep 2 has only Kage's pledge, its deathbed, will and demon being ep 3's, and no page places ch 9 here"
   corrects: "deathbed/succession flashback linearized"
-  why: dry/stale-notes-w1.txt #15; the kind stands: ep 2 takes chs 11-13 before chs 9-10, which ep 3 carries (its sentence '8 (part: the will and the demon), 9-10, 13 (tail), 14-17') (source: out/ranking-of-kings.json lists[2].finding, lists[2].repairs[1])
+  why: dry/stale-notes-w1.txt #15; the kind stands: ep 2's chs 11-13 come before ep 3's ch 8 deathbed and chs 9-10 (ep 3's stored sentence '8 (part: the will and the demon), 9-10, 13 (tail), 14-17') (source: out/ranking-of-kings.json lists[2].finding, lists[2].repairs[1])
   plan: CORRECT (same kind)
 
-[w1 #16] ranking-of-kings ep 3 · chapter_anchors.note [stored type canon]
+[w1 #16] ranking-of-kings ep 3 · chapter_anchors.note (source manual) [stored type canon]
   stored:   "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Opens by finishing the linearized deathbed/succession block: Daida announced king (ch 9), vote reveal (ch 10, referenced when Daida orders Bebin to kill Apeas/Sorii for not voting for him), and Bebin's 'long journey' message to Bojji (ch 13's final scene); bulk is new mainline 14-17 (Apeas vs Bebin, dungeon/Mitsumata, Hilling permits the journey), so start=14 by majority rule. End=17 from MAL thread ('~17 chapters in 3 episodes'; 'scanlation only up to ch 17 and the anime is already ahead'; continue point 'chapter 18, where Bojji starts his journey'), consistent with ep2 end=13 and ep4 'His First Journey'. Ch 17 is in v2 (chs 14-27). [high] <https://myanimelist.net/forum/?topicid=1968031 ; https://myanimelist.net/forum/?topicid=1968031&show=50 ; https://ousamaranking.fandom.com/wiki/Episode_3>"
   proposed: "research-tier batch 15 (2026-08-24, agent-verified 2+ sources, exact-record promotion): Opens by finishing the linearized deathbed/succession block: Daida announced king (ch 9), vote reveal (ch 10, referenced when Daida orders Bebin to kill Apeas/Sorii for not voting for him), and Bebin's 'long journey' message to Bojji (ch 13's final scene); bulk is new mainline 14-17 (Apeas vs Bebin, dungeon/Mitsumata, Hilling permits the journey), so start=14 by majority rule. End=17 from MAL thread ('~17 chapters in 3 episodes'; 'scanlation only up to ch 17 and the anime is already ahead'; continue point 'chapter 18, where Bojji starts his journey'), consistent with ep2 end=13 and ep4 'His First Journey'. Ch 17 is in v2 (chs 14-27). [high] <https://myanimelist.net/forum/?topicid=1968031 ; https://myanimelist.net/forum/?topicid=1968031&show=50 ; https://ousamaranking.fandom.com/wiki/Episode_3> | batch 26 follow-up (2026-12-16, Sean ruled, call 47): ep 3 also has ch 8's will and demon, the deathbed's own scenes (its sentence gained '8 (part: the will and the demon)')"
   corrects: "Opens by finishing the linearized deathbed/succession block"
+  rests on: chapters_adapted "8 (part: the will and the demon), 9-10, 13 (tail), 14-17" (held as read)
   why: dry/stale-notes-w1.txt #16 (source: out/ranking-of-kings.json lists[2].finding, lists[2].repairs[1])
   plan: APPEND
 
-[ss #1] saint-seiya-knights-of-the-zodiac ep 43 · chapter_anchors.note [stored type canon]
+[r2 #10] golden-kamuy ep 25 · chapter_anchors.note (source manual) [stored type canon]
+  stored:   "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): S3 opener (Karafuto arrival, Stenka = ch 143). Confirms the existing ep24 anchor (end 139, continue 140). [high] <https://goldenkamuy.fandom.com/wiki/Episode_25 ; https://programming-cafe.com/amazon/primevideo/anime/anicomi-goldenkamuy-list/ ; https://en.wikipedia.org/wiki/Golden_Kamuy_season_3>"
+  proposed: "research-tier batch 14 (2026-08-23 s2, agent-verified 2+ sources, full-record): S3 opener (Karafuto arrival, Stenka = ch 143). Confirms the existing ep24 anchor (end 139, continue 140). [high] <https://goldenkamuy.fandom.com/wiki/Episode_25 ; https://programming-cafe.com/amazon/primevideo/anime/anicomi-goldenkamuy-list/ ; https://en.wikipedia.org/wiki/Golden_Kamuy_season_3> | batch 26 follow-up (2026-12-16, Sean ruled, call 47): ep 24's continue is 139, not 140: ep 24 ends at sea inside ch 139, and ch 139's arrival at Karafuto opens this episode"
+  corrects: "continue 140"
+  rests on: none of this row's values
+  why: the same contradiction as w1 #9 (stale-notes-w1.txt's 'Outside the twelve positions'); the words speak of ep 24's values, which an append on ep 25 does not hold (source: out/golden-kamuy.json lists[24].finding)
+  plan: APPEND
+
+[r2 #12] black-lagoon ep 8 · episode_annotations rearranged (origin research) [stored type canon]
+  stored chapters:   "2-4"
+  stored note:       "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): vol-1 material moved after the Nazi and Calm Down arcs"
+  proposed chapters: "2"
+  proposed note:     "research-tier batch 10 (2026-08-23, agent-verified 2+ sources, full-record): vol-1 material moved after the Nazi and Calm Down arcs | batch 26 follow-up (2026-12-16, Sean ruled, call 47): chapters 2-4 → 2: ep 8's sentence is ch 2, chs 3 and 4 being eps 9 and 10's"
+  corrects: "2-4"
+  why: w1 #4 and #6 tell eps 9 and 10 'ch 2 is ep 8's'; the kind stands on the note's own fact (the vol-1 arc moved after the Nazi and Calm Down arcs). Ep 8's sentence '2' carries batch 10-12's 'as-stored' mark (black-lagoon 8's note) (source: the stored sentences: ep 8 '2'; ep 9 '3 (up to Roberta's knife in the car's trunk), 4 (Balalaika's mobilization scene, pulled forward)'; ep 10 '3 (rest: Dutch fires, Roberta on the roof, the dead end), 4 (the rest, from the crash into the container)'; the verdict says nothing of ep 8)
+  plan: CORRECT (same kind)
+
+[ss #1] saint-seiya-knights-of-the-zodiac ep 43 · chapter_anchors.note (source manual) [stored type canon]
   stored:   "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): The whole episode is the Taurus duel; ep title ビッグバン！金牛宮の戦闘 is exactly the stored ch 29 title 金牛宮の戦闘 ('Battle in the Golden Bull Palace'). See flags: in the tankobon this material is inside ch 29. [high] <https://ja.wikipedia.org/wiki/%E8%81%96%E9%97%98%E5%A3%AB%E6%98%9F%E7%9F%A2_(%E3%82%A2%E3%83%8B%E3%83%A1) ; https://en.wikipedia.org/wiki/List_of_Saint_Seiya_chapters_(series) ; https://saintseiya.fandom.com/es/wiki/Episodio_043> | space migration −1 (phantom ch 30 removed, Sean 2026-08-25) (marker-keyed re-migration, batch 20 wave 2 — the batch-17 rows sat in the +1 space) (prose re-spaced −1 with the values, batch 20 wave 2 deep)"
-  proposed: "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): The whole episode is the Taurus duel; ep title ビッグバン！金牛宮の戦闘 is exactly the stored ch 29 title 金牛宮の戦闘 ('Battle in the Golden Bull Palace'). See flags: in the tankobon this material is inside ch 29. [high] <https://ja.wikipedia.org/wiki/%E8%81%96%E9%97%98%E5%A3%AB%E6%98%9F%E7%9F%A2_(%E3%82%A2%E3%83%8B%E3%83%A1) ; https://en.wikipedia.org/wiki/List_of_Saint_Seiya_chapters_(series) ; https://saintseiya.fandom.com/es/wiki/Episodio_043> | space migration −1 (phantom ch 30 removed, Sean 2026-08-25) (marker-keyed re-migration, batch 20 wave 2 — the batch-17 rows sat in the +1 space) (prose re-spaced −1 with the values, batch 20 wave 2 deep) | batch 26 follow-up (2026-12-16, Sean ruled, call 47): 金牛宮の戦闘 is ch 30's title in the Deluxe edition (en-WP's numbering), not ch 29's; the original edition, the stored numbering, has no such chapter, and its ch 29 carries the whole Taurus duel, ep 43 its middle"
+  proposed: "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): The whole episode is the Taurus duel; ep title ビッグバン！金牛宮の戦闘 is exactly the stored ch 29 title 金牛宮の戦闘 ('Battle in the Golden Bull Palace'). See flags: in the tankobon this material is inside ch 29. [high] <https://ja.wikipedia.org/wiki/%E8%81%96%E9%97%98%E5%A3%AB%E6%98%9F%E7%9F%A2_(%E3%82%A2%E3%83%8B%E3%83%A1) ; https://en.wikipedia.org/wiki/List_of_Saint_Seiya_chapters_(series) ; https://saintseiya.fandom.com/es/wiki/Episodio_043> | space migration −1 (phantom ch 30 removed, Sean 2026-08-25) (marker-keyed re-migration, batch 20 wave 2 — the batch-17 rows sat in the +1 space) (prose re-spaced −1 with the values, batch 20 wave 2 deep) | batch 26 follow-up (2026-12-16, Sean ruled, call 47): 金牛宮の戦闘 is not the stored ch 29's title: it is Wikipedia's \"ch 30\", the one phantom chapter of V6 (Sean, 2026-08-25), episode 43's own title; the Taurus duel sits in the chapter N22 numbers 29"
   corrects: "is exactly the stored ch 29 title 金牛宮の戦闘"
-  why: dry/stale-notes-saint-seiya.txt #1 and its 'Also' (source: out/saint-seiya-knights-of-the-zodiac.json lists[43].finding, flags_for_sean[2])
+  rests on: chapters_adapted "29 (part: the Taurus duel, Seiya fighting Aldebaran alone)", chapter "29" (held as read)
+  why: dry/stale-notes-saint-seiya.txt #1 and its 'Also'; V6: the stored space held ONE phantom chapter, "ch 30" 金牛宮の戦闘, which is anime episode 43's title (source: V6 and N22 (docs/rulings.md ▸ saint-seiya-knights-of-the-zodiac); out/saint-seiya-knights-of-the-zodiac.json flags_for_sean[2])
   plan: APPEND
 
 [ss #2] saint-seiya-knights-of-the-zodiac ep 43 · episode_annotations abridged (origin research) [stored type canon]
   stored chapters:   "29"
   stored note:       "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): In the tankobon the Taurus duel is not a chapter of its own - it sits inside ch 29 (聖域！十二の宮殿, pp. 64-144 of vol 8). The stored numbering follows Wikipedia, which splits it out as ch 30 using this episode's own title. | space migration −1 (phantom ch 30 removed, Sean 2026-08-25)"
   proposed chapters: "29" (as stored)
-  proposed note:     "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): In the tankobon the Taurus duel is not a chapter of its own - it sits inside ch 29 (聖域！十二の宮殿, pp. 64-144 of vol 8). The stored numbering follows Wikipedia, which splits it out as ch 30 using this episode's own title. | space migration −1 (phantom ch 30 removed, Sean 2026-08-25) | batch 26 follow-up (2026-12-16, Sean ruled, call 47): the stored numbering is the original edition's since N22 (2026-08-25); Wikipedia's separate ch 30 is the Deluxe edition's chapter 金牛宮の戦闘"
+  proposed note:     "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): In the tankobon the Taurus duel is not a chapter of its own - it sits inside ch 29 (聖域！十二の宮殿, pp. 64-144 of vol 8). The stored numbering follows Wikipedia, which splits it out as ch 30 using this episode's own title. | space migration −1 (phantom ch 30 removed, Sean 2026-08-25) | batch 26 follow-up (2026-12-16, Sean ruled, call 47): the stored numbering no longer follows Wikipedia: by N22 (Sean, 2026-08-25) every chapter from 30 up is one lower, Wikipedia's \"ch 30\" 金牛宮の戦闘, episode 43's own title, being V6's one phantom chapter"
   corrects: "The stored numbering follows Wikipedia"
-  why: dry/stale-notes-saint-seiya.txt #2; the chapters 29 and the kind stand (source: out/saint-seiya-knights-of-the-zodiac.json lists[43].finding, flags_for_sean[0])
+  why: dry/stale-notes-saint-seiya.txt #2; the chapters 29 and the kind stand (source: V6 and N22 (docs/rulings.md ▸ saint-seiya-knights-of-the-zodiac))
   plan: CORRECT (same kind)
 
 [ss #3] saint-seiya-knights-of-the-zodiac ep 47 · episode_annotations divergence (origin research) [stored type canon]
   stored chapters:   "31"
   stored note:       "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Camus is Hyoga's own master in the manga; the anime had already given Hyoga the invented Crystal Saint as his teacher during the filler arc (eps 20-21), so ep 47 reframes the ice-coffin scene of ch 32 as a master's-master meeting. | space migration −1 (phantom ch 30 removed, Sean 2026-08-25)"
   proposed chapters: "31" (as stored)
-  proposed note:     "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Camus is Hyoga's own master in the manga; the anime had already given Hyoga the invented Crystal Saint as his teacher during the filler arc (eps 20-21), so ep 47 reframes the ice-coffin scene of ch 32 as a master's-master meeting. | space migration −1 (phantom ch 30 removed, Sean 2026-08-25) | batch 26 follow-up (2026-12-16, Sean ruled, call 47): 'ch 32' is Wikipedia's (Deluxe) number; the ice-coffin scene is ch 31 in the stored numbering"
+  proposed note:     "research-tier batch 17 (2026-08-24, agent-verified 2+ sources, gap tier): Camus is Hyoga's own master in the manga; the anime had already given Hyoga the invented Crystal Saint as his teacher during the filler arc (eps 20-21), so ep 47 reframes the ice-coffin scene of ch 32 as a master's-master meeting. | space migration −1 (phantom ch 30 removed, Sean 2026-08-25) | batch 26 follow-up (2026-12-16, Sean ruled, call 47): \"ch 32\" is Wikipedia's number; by N22 (Sean, 2026-08-25) it is one lower, the stored 31"
   corrects: "the ice-coffin scene of ch 32"
-  why: dry/stale-notes-saint-seiya.txt #3; the chapters 31 and the kind stand (source: N22's shift (apply-w1-saint-seiya.ts part c: ep 47's sentence '32' → '31'))
+  why: dry/stale-notes-saint-seiya.txt #3; the chapters 31 and the kind stand (source: N22 (docs/rulings.md ▸ saint-seiya-knights-of-the-zodiac; its ep-47 entry: divergence 32 → 31))
   plan: CORRECT (same kind)
 
-[batch26 apply-w1-followups] 20 changes: deletions 1, note appends 9, annotation corrections 9, retirements (A45) 1; 0 already standing; 0 refused; 2 for Sean, not in the plan
+[batch26 apply-w1-followups] 21 changes: deletions 0, note appends 10, annotation corrections 10, retirements (A45) 1; 0 already standing; 0 refused; 2 for Sean, not in the plan
   FOR SEAN [A] ajin-demi-human ep 12
   FOR SEAN [w1 #13] kamisama-kiss ep 13
-  plan d87f6912a146
+  plan 53bd067806f8
 
-To write them, on my ruling only (after the A45 entries above, 1, are in lib/rulings/retired-annotations.ts): npx tsx --env-file=.env.ingest scripts/ingest/research/batch26/apply-w1-followups.ts --apply --expect-changes 20 --expect-plan d87f6912a146
+To write them, on my ruling only (after the A45 entries above, 1, are in lib/rulings/retired-annotations.ts): npx tsx --env-file=.env.ingest scripts/ingest/research/batch26/apply-w1-followups.ts --apply --expect-changes 21 --expect-plan 53bd067806f8

@@ -232,23 +232,42 @@ export async function applyResearchedPlan(o: { client: AnchorClient; plan: Resea
 // writer above has no path for, split the same way (a pure plan, a compare-and-set apply):
 // - A NOTE APPEND (planNoteAppends): a batch's words on a position's `note` or `continue_note` when nothing else of the
 //   row changes. The words go after ' | ', never over the stored words (apply-batch's trap: a whole-note write would drop
-//   earlier rulings' words and per-row markers). Each append names the words of the stored note it corrects (`untrue`):
-//   a stored note that no longer holds them refuses it (the words were reworded since they were read), as does a
-//   position with no row, an empty append, a second append to one field of one position, and a position whose anchor
-//   the same apply deletes (apply-batch's regenesis trap: a write to a deleted row lands nothing). A note that already
-//   holds the words stands, so a second run plans nothing.
-// - A CURATED DELETION (planAnchorDeletions): A6's deletion map, the answer to an A1 hit. It deletes only a row A1
-//   forbids (a filler row, by anchorsOnNoncanonRows, the census's own reading); a canon or mixed row is refused, since a
-//   deletion there is not A1's. An absent row stands. The apply deletes the row only while every column is as read.
+//   earlier rulings' words and per-row markers); a note that ends in a bare separator gains no second one. Each append
+//   names the words of the stored note it corrects (`untrue`): a stored note that no longer holds them refuses it (the
+//   words were reworded since they were read), as does a position with no row, an empty append, a second append to one
+//   field of one position, and a position whose anchor the same apply deletes (apply-batch's regenesis trap: a write to
+//   a deleted row lands nothing). A note that already holds the words as one of its ' | ' clauses stands, so a second
+//   run plans nothing; words found only inside another clause ("ch 3" in "ch 30") are not carried. An append whose words
+//   speak of the position's sentence, START, END or continue names them (`restsOn`): their values as read are held in the WHERE
+//   and the hash, so a row whose values moved since the dry run is not written. P8, as the header's table promises for
+//   a researched value: a derivation-tier row (afg, mu, afg-continua) moves to the manual tier with the append, its
+//   source held as read, or that source's next re-derive would drop the words.
+// - A CURATED DELETION (planAnchorDeletions): A6's deletion map, the answer to an A1 hit. It deletes only a row typed
+//   filler (a canon or mixed row, an untyped one and any other word are refused: a deletion there is not A1's). An absent
+//   row stands. A curated continue on the row (C7) is named in the plan, since it goes with the row. The apply deletes
+//   the row only while every column is as read. A6's other half, the honest terminal recorded on the last canon or mixed
+//   episode, is not this writer's: an anchor where no row stands is minted by no writer here.
 // Both applies match one row each by every column they hold to (a NULL by IS) and stop on the first that matches none.
 
 /** the note column a batch's words are appended to */
 export type NoteField = 'note' | 'continue_note';
-/** one append: `untrue` the stored words it corrects, `words` what it appends */
-export type NoteAppend = { series_id: string; episode: number; field: NoteField; untrue: string; words: string; why: string };
-export type StoredNotes = { series_id: string; episode: number; note: string | null; continue_note: string | null };
-export type NoteAppendPosition = { series_id: string; episode: number; field: NoteField; why: string; set: Record<string, string>; expect: Record<string, string | null> };
+/** the values an append's words may rest on */
+export type RestsOn = 'chapters_adapted' | 'start_chapter' | 'chapter' | 'continue_chapter';
+/** one append: `untrue` the stored words it corrects, `words` what it appends, `restsOn` the values its words speak of */
+export type NoteAppend = { series_id: string; episode: number; field: NoteField; untrue: string; words: string; why: string; restsOn?: readonly RestsOn[] };
+export type StoredNotes = { series_id: string; episode: number; note: string | null; continue_note: string | null; source: string; chapter: number; start_chapter: number | null; chapters_adapted: string | null; continue_chapter: number | null };
+export type NoteAppendPosition = { series_id: string; episode: number; field: NoteField; why: string; set: Record<string, string>; expect: Record<string, unknown> };
 export type NoteAppendPlan = { positions: NoteAppendPosition[]; standing: string[]; refused: string[]; hash: string };
+
+const SEPARATOR = ' | ';
+/** the note's ' | ' clauses, trimmed */
+export const noteClauses = (note: string | null): string[] => (note ?? '').split('|').map((c) => c.trim()).filter(Boolean);
+/** `words` appended after ' | ' (a trailing bare separator kept as the one) */
+export const appendClause = (note: string | null, words: string): string => {
+  if (!note || !note.trim()) return words;
+  const base = note.replace(/\s*(\|\s*)?$/, '');
+  return `${base}${SEPARATOR}${words}`;
+};
 
 /** the appends' plan: pure. `deleting` names the positions (`series#episode`) the same apply deletes */
 export function planNoteAppends(stored: readonly StoredNotes[], appends: readonly NoteAppend[], deleting: ReadonlySet<string> = new Set()): NoteAppendPlan {
@@ -266,9 +285,13 @@ export function planNoteAppends(stored: readonly StoredNotes[], appends: readonl
     const r = rows.get(k);
     if (!r) { refused.push(`${at}: no chapter_anchors position today`); continue; }
     const now = r[n.field];
-    if (now != null && now.includes(n.words)) { standing.push(`${at}: already carries the words`); continue; }
+    if (noteClauses(now).includes(n.words.trim())) { standing.push(`${at}: already carries the words`); continue; }
     if (now == null || !now.includes(n.untrue)) { refused.push(`${at}: the stored words do not hold ${q(n.untrue)} today; read the note again`); continue; }
-    positions.push({ series_id: n.series_id, episode: n.episode, field: n.field, why: n.why, set: { [n.field]: `${now} | ${n.words}` }, expect: { [n.field]: now } });
+    const set: Record<string, string> = { [n.field]: appendClause(now, n.words) };
+    const expect: Record<string, unknown> = { [n.field]: now };
+    for (const c of n.restsOn ?? []) expect[c] = r[c] ?? null;
+    if ((EPISODE_CHAPTER_DERIVATION_WRITERS as readonly string[]).includes(r.source)) { set.source = 'manual'; expect.source = r.source; } // P8
+    positions.push({ series_id: n.series_id, episode: n.episode, field: n.field, why: n.why, set, expect });
   }
   return { positions, standing, refused, hash: researchPlanHash(positions) };
 }
@@ -278,22 +301,27 @@ export type AnchorDeletion = { series_id: string; episode: number; rule: 'A1'; w
 /** the row as a deletion reads it: every column the apply holds it to */
 export type DeletableAnchor = StoredAnchor & { continue_chapter: number | null; continue_kind: string | null; continue_note: string | null; continue_source: string | null };
 export const DELETION_COLUMNS = ['chapter', 'start_chapter', 'chapters_adapted', 'volume', 'source', 'note', 'continue_chapter', 'continue_kind', 'continue_note', 'continue_source'] as const;
-export type DeletionPosition = { series_id: string; episode: number; type: string; why: string; expect: Record<string, unknown> };
+export type DeletionPosition = { series_id: string; episode: number; type: string; why: string; said: string[]; expect: Record<string, unknown> };
 export type DeletionPlan = { positions: DeletionPosition[]; standing: string[]; refused: string[]; hash: string };
 
 /** the deletions' plan: pure */
 export function planAnchorDeletions(input: { anchors: readonly DeletableAnchor[]; types: ResearchInput['types'] }, deletions: readonly AnchorDeletion[]): DeletionPlan {
   const rows = new Map(input.anchors.map((a) => [key(a.series_id, a.episode), a]));
+  const typeOf = new Map(input.types.map((t) => [key(t.series_id, t.number), t.type]));
   const positions: DeletionPosition[] = [], standing: string[] = [], refused: string[] = [];
+  const seen = new Set<string>();
   for (const d of [...deletions].sort((a, b) => a.series_id.localeCompare(b.series_id) || a.episode - b.episode)) {
     const at = `${d.series_id} ep ${d.episode}`;
-    if (positions.some((p) => p.series_id === d.series_id && p.episode === d.episode)) { refused.push(`${at}: deleted twice`); continue; }
-    const a = rows.get(key(d.series_id, d.episode));
+    const k = key(d.series_id, d.episode);
+    if (seen.has(k)) { refused.push(`${at}: deleted twice`); continue; }
+    seen.add(k);
+    const a = rows.get(k);
     if (!a) { standing.push(`${at}: no anchor stands; nothing to delete`); continue; }
-    const hit = anchorsOnNoncanonRows([{ series_id: a.series_id, episode: a.episode, chapter: a.chapter, source: a.source }], input.types);
-    if (!hit.length) { refused.push(`${at}: the row is not typed filler; A1 does not forbid its anchor, so this is not A1's deletion`); continue; }
+    const type = typeOf.get(k) ?? null;
+    if (type !== 'filler') { refused.push(`${at}: the row is ${type ? `typed ${type}` : 'untyped'}, not filler; A1 does not forbid its anchor, so this is not A1's deletion`); continue; }
+    const said = a.continue_source === 'manual' && a.continue_chapter != null ? [`its curated continue ${a.continue_chapter} (C7) goes with the row; the walk's continue stands on the canon and mixed rows (C2)`] : [];
     const expect = Object.fromEntries(DELETION_COLUMNS.map((c) => [c, a[c] ?? null]));
-    positions.push({ series_id: a.series_id, episode: a.episode, type: hit[0].rowType, why: d.why, expect });
+    positions.push({ series_id: a.series_id, episode: a.episode, type, why: d.why, said, expect });
   }
   return { positions, standing, refused, hash: researchPlanHash(positions.map((p) => ({ ...p, set: { deleted: true } }))) };
 }
@@ -315,7 +343,7 @@ export async function applyNoteAppends(o: { client: AnchorWriteClient; plan: Not
   for (const p of o.plan.positions) {
     await oneRow(`${p.series_id} ep ${p.episode} ${p.field}`, casFilters(o.client.from('chapter_anchors').update(p.set), p).select('series_id, episode'), p.expect, done);
     done++;
-    o.log(`  appended ${p.series_id} ep ${p.episode} ${p.field}`);
+    o.log(`  appended ${p.series_id} ep ${p.episode} ${p.field}${p.set.source ? ' (P8: to manual)' : ''}`);
   }
   return done;
 }

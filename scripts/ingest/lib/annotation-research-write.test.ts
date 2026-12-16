@@ -28,7 +28,7 @@ describe('planAnnotationCorrections', () => {
     const plan = planAnnotationCorrections([stored()], [fix()]);
     expect(plan.refused).toEqual([]);
     expect(plan.positions[0].set).toEqual({ chapters: '3-4', note: "batch 10: vol-1 material moved | batch 26: ch 2 is ep 8's" });
-    expect(plan.positions[0].expect).toEqual({ chapters: '2-4', note: 'batch 10: vol-1 material moved' });
+    expect(plan.positions[0].expect).toEqual({ chapters: '2-4', note: 'batch 10: vol-1 material moved', origin: 'research' });
     expect(plan.positions[0].row).toMatchObject({ kind: 'rearranged', origin: 'research', basis: null });
   });
   it('reads `untrue` in the note as well as the chapters', () => {
