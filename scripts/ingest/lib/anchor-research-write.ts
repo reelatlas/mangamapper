@@ -7,7 +7,8 @@
 //   digits, and "" is never NULL); one already at its `new` stands; one whose `old` is its `new` is no change; a second
 //   change of one field of one position is refused, both named; a START or END is a chapter number written as digits,
 //   or digits with a decimal part as the numeric columns hold (545.5), and anything else ("", "1e1", "0x10", "7 ", "-1")
-//   is refused by name. Each changed position is then answered by the gates, here and nowhere else: START never above
+//   is refused by name (a leading "+" too). Left as it is: a stored NULL START or END cannot be filled through this
+//   writer, since NULL matches no `old`. Each changed position is then answered by the gates, here and nowhere else: START never above
 //   END; A44 (isAnchorSuppressed); A1 (anchorsOnNoncanonRows); A10 (sliverStart); A47 (sliverEnd) against the TRUE next
 //   START (the planned ep + 1, else the stored ep + 1, else none) and, when START changes, on the stored ep - 1 against
 //   the new START; the volume, derived only when END changes, by the boundary table's volume for the new END
@@ -15,6 +16,20 @@
 //   as stored otherwise; and P8 (a derivation-tier row moves to the manual tier). A gate that answers otherwise holds the
 //   position: it is reported, never forced, and --apply refuses until it is curated (P10). The plan hashes every
 //   position's columns as set and as read.
+//   THE NEIGHBOR TABLE (A47 across two positions; ep + 1 for the next, ep - 1 for the previous, never the nearest).
+//   "Planned" is a position with changes of its own in this plan; one only LISTED (its change already stands, or its
+//   old is its new) is read as stored, exactly as one not listed:
+//     neighbor   its state                               what is read
+//     next       absent (no row)                         no next START: this END is read against none (the tail stands, C1)
+//     next       present, not planned (any type,         this END against its STORED START
+//                with or without a sentence)
+//     next       planned                                 this END against its PLANNED START
+//     previous   this START unchanged                    nothing: the previous END was read against this START already
+//     previous   absent (no row)                         nothing
+//     previous   present, not planned (any type; no      its STORED sentence and END against this PLANNED START
+//                sentence: sliverEnd answers no-tail)
+//     previous   planned                                 nothing here: its own row reads this PLANNED START as its next
+//   A filler neighbor is read as any row: A1 on that row is not this writer's (it writes only the rows it plans).
 // - THE APPLY (applyResearchedPlan) is a compare-and-set: one UPDATE a position whose WHERE holds every column it
 //   writes to the value the plan read (a NULL by IS), so a row changed since the dry run (a cron's re-derive of an afg
 //   row, another session's repair) matches nothing and the run stops, naming the plan's values and the stored ones. A
@@ -85,20 +100,25 @@ export function planResearchedChanges(input: ResearchInput, changes: readonly Re
       if (c.old === c.new) { standing.push(`${at} ${c.field}: its old and new are both ${q(c.new)}; no change`); continue; }
       const raw = a[RESEARCH_COLUMN[c.field]];
       const now = raw == null ? null : String(raw);
-      if (now !== null && now === c.new) { standing.push(`${at} ${c.field}: already ${q(c.new)}`); continue; }
-      if (now !== c.old) { refused.push(`${at} ${c.field}: stored ${q(now)}, the verdict was written against ${q(c.old)}`); continue; }
       let next: string | number = c.new;
       if (c.field !== 'chapters_adapted') {
         const v = chapterValue(c.new);
         if (v === null) { refused.push(`${at} ${c.field}: ${JSON.stringify(c.new)} is not a chapter number (digits, or digits with a decimal part)`); continue; }
         next = v;
       }
+      // a START or END is compared as a number: `new` equal to the stored number, however written ("5.0" on 5), is no
+      // change; `old` is held to the stored value as written, since it says what the verdict read
+      const same = now !== null && (typeof next === 'number' ? Number(raw) === next : now === next);
+      if (same && now === c.old) { standing.push(`${at} ${c.field}: ${q(c.new)} is the stored ${q(now)}; no change`); continue; }
+      if (same) { standing.push(`${at} ${c.field}: already ${q(c.new)}`); continue; }
+      if (now !== c.old) { refused.push(`${at} ${c.field}: stored ${q(now)}, the verdict was written against ${q(c.old)}`); continue; }
       if (c.field === 'chapters_adapted') p.sentence = next as string; else if (c.field === 'start_chapter') p.start = next as number; else p.end = next as number;
       p.changes.push({ field: c.field, old: raw, new: next, why: c.why });
     }
-    plannedStart.set(k, p.start);
-    if (p.changes.length) proposed.push(p);
+    if (p.changes.length) { proposed.push(p); plannedStart.set(k, p.start); } // planned: a position with changes of its own
   }
+  /** a neighbor's START as this plan leaves it: its planned START when it is planned, else its stored one, else none */
+  const startOf = (k: string): number | null => (plannedStart.has(k) ? plannedStart.get(k)! : (stored.get(k)?.start_chapter ?? null));
   const positions: PositionPlan[] = proposed.map((p) => {
     const { a } = p, sid = a.series_id, ep = a.episode, type = typeOf.get(key(sid, ep)) ?? null;
     const gates: string[] = [], held: string[] = [];
@@ -112,14 +132,13 @@ export function planResearchedChanges(input: ResearchInput, changes: readonly Re
       else gates.push(`A10 START ${p.start} holds (${s.reason})`);
     }
     const nk = key(sid, ep + 1);
-    const nextStart = plannedStart.has(nk) ? plannedStart.get(nk)! : (stored.get(nk)?.start_chapter ?? null);
+    const nextStart = startOf(nk);
     const e = sliverEnd(p.sentence, p.end, nextStart);
     if (e.end !== p.end) held.push(`A47 would move END ${p.end} -> ${e.end} (tail ${q(e.tail.slice(0, 60))}, ${e.pages} pp, ${e.reason})`);
     else gates.push(`A47 END ${p.end} holds (${e.reason}; next START ${nextStart ?? 'none'})`);
-    // a changed START is the previous position's next START: its END is read again when that position is not planned
-    // (a planned one reads this START above, through plannedStart)
+    // the NEIGHBOR TABLE (the header): a changed START is the previous position's next START
     const prev = stored.get(key(sid, ep - 1));
-    if (p.start !== a.start_chapter && prev && !plannedStart.has(key(sid, ep - 1))) {
+    if (p.start !== a.start_chapter && prev && !plannedStart.has(key(sid, ep - 1))) { // not planned: read as stored
       const pe = sliverEnd(prev.chapters_adapted, prev.chapter, p.start);
       if (pe.end !== prev.chapter) held.push(`A47 would move END ${prev.chapter} -> ${pe.end} on ep ${ep - 1}, against this START ${p.start} (tail ${q(pe.tail.slice(0, 60))}, ${pe.reason})`);
       else gates.push(`A47 ep ${ep - 1}'s END ${prev.chapter} holds against this START (${pe.reason})`);

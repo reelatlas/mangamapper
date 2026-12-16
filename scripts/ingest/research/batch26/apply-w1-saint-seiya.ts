@@ -41,6 +41,7 @@ async function main() {
   const chosen = shiftedSentences(mine, shift, new Set([...partA, ...partB]));
   const partC: ResearchChange[] = chosen.moved.map((m) => ({ series_id: SS, episode: m.episode, field: 'chapters_adapted', old: m.old, new: m.new, why }));
   const notMoved = chosen.worded.map((w) => `ep ${w.episode} ${JSON.stringify(w.sentence.slice(0, 90))}…: worded, named and not moved (the shift would give ${JSON.stringify(w.would.slice(0, 50))}…)`);
+  for (const u of chosen.unread) notMoved.push(`ep ${u.episode} ${JSON.stringify(u.sentence.slice(0, 90))}: not read whole (a count outside every parenthesis), not moved`);
   const C = new Set(partC.map((c) => c.episode));
   const plan = planResearchedChanges(input, [...ruled, ...partC]);
   const inPart = (set: Set<number>) => (sid: string, ep: number) => sid === SS && set.has(ep);

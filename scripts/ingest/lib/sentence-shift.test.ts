@@ -46,6 +46,19 @@ describe('shiftSentence', () => {
     expect(shiftSentence('29, 30', N, { start: 29, end: 29 }).sentence).toBe('29');
     expect(shiftSentence('28-29, 30', N, { start: 28, end: 29 }).sentence).toBe('28-29');
   });
+  it('only a duplicate the move makes collapses: against a span too; one that stood before is left as written', () => {
+    expect(shiftSentence('29, 30-31', N, { start: 29, end: 30 }).sentence).toBe('29-30');
+    expect(shiftSentence('29, 30, 31', N, { start: 29, end: 30 }).sentence).toBe('29, 30');
+    expect(shiftSentence('12, 12, 31', N, { start: 12, end: 30 }).sentence).toBe('12, 12, 30');
+  });
+  it('a sentence it cannot read whole is never half-moved: unmoved, and it says so', () => {
+    expect(shiftSentence('31 pages 1-5, 32', N, { start: 30, end: 31 })).toEqual({ sentence: '31 pages 1-5, 32', moved: false, why: 'not read whole' });
+    expect(shiftSentence('31-A, 32', N, { start: 30, end: 31 })).toEqual({ sentence: '31-A, 32', moved: false, why: 'not read whole' });
+    expect(shiftedSentences([{ episode: 1, chapters_adapted: '31-A, 32', start_chapter: 30, chapter: 31 }], N).unread).toEqual([{ episode: 1, sentence: '31-A, 32' }]);
+  });
+  it('with a NULL START the inside test reads END alone (left as it is)', () => {
+    expect(shiftSentence('36, 37', N, { start: null, end: 36 }).sentence).toBe('35, 36');
+  });
   it('a count is not a chapter: a number joined to a word by a hyphen, or followed by a unit word', () => {
     expect(shiftSentence('47 (the 30-day deluge), 49', N, { start: 46, end: 48 }).sentence).toBe('46 (the 30-day deluge), 48');
     expect(shiftSentence('47 (after 30 days), 49', N, { start: 46, end: 48 }).sentence).toBe('46 (after 30 days), 48');
@@ -68,6 +81,7 @@ describe('shiftedSentences', () => {
     ], N, new Set([3]));
     expect(got.moved).toEqual([{ episode: 1, old: '32', new: '31' }]);
     expect(got.worded).toEqual([{ episode: 2, sentence: '32 (the duel)', would: '31 (the duel)' }]);
+    expect(got.unread).toEqual([]);
   });
 });
 
