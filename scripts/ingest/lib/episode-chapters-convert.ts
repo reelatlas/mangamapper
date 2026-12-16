@@ -199,7 +199,7 @@ export type ListOutcome = {
 /** the rules of RECORD.md's "The 603 plain lists" that size a chapter or free a list (27 to 31) */
 export type SizingRule = 27 | 28 | 29 | 30 | 31;
 /** one row the second round sized by a rule: its place, its chapter, the rule, and the position the rule paired it with */
-export type SizedRow = { seq: number; chapter: number; rule: SizingRule; partner: number | null };
+export type SizedRow = { seq: number; chapter: number; rule: SizingRule; partner: number | null; gap?: true };
 export type SecondRound = {
   /** the reason the first round gave */
   first: WaitReason;
@@ -473,7 +473,7 @@ export function convertSeries(seriesId: string, positions: ConvertPosition[], fa
     });
   });
   if (rounds === 1) return { seriesId, lists, rows };
-  return { seriesId, ...secondRound(seriesId, { read, seen, greedy, hides, hiddenBy }, lists, rows) };
+  return { seriesId, ...secondRound(seriesId, { read, seen, greedy, hides, hiddenBy }, lists, rows, facts.episodeTypes) };
 }
 
 /** two neighbors' lists, the earlier first: the chapters both list (each once), whether the two lists are the same
@@ -516,7 +516,7 @@ type RoundOne = {
  * written whole or waits whole. Positions are the rows with a sentence, in episode order; two are neighbors when no
  * other position sits between them, whatever stands between that holds no sentence. A list is read only when its
  * sentence is plain (plainSentence); everything else keeps the first round's outcome */
-function secondRound(seriesId: string, one: RoundOne, lists: ListOutcome[], rows: EpisodeChapterRow[]): { lists: ListOutcome[]; rows: EpisodeChapterRow[] } {
+function secondRound(seriesId: string, one: RoundOne, lists: ListOutcome[], rows: EpisodeChapterRow[], episodeTypes: ReadonlyMap<number, string>): { lists: ListOutcome[]; rows: EpisodeChapterRow[] } {
   const { read, seen } = one;
   const out = [...lists];
   /** the positions, those with a sentence, in episode order (read is in episode order) */
@@ -569,7 +569,13 @@ function secondRound(seriesId: string, one: RoundOne, lists: ListOutcome[], rows
     const sized: SizedRow[] = [];
     for (const [n, c] of chapters.entries()) {
       let ks = namers.get(c)!;
-      const size = (extent: EpisodeChapterExtent, rule: SizingRule, partner: number) => { extents.push(extent); sized.push({ seq: n + 1, chapter: c, rule, partner: ep(partner) }); rules.add(rule); };
+      const size = (extent: EpisodeChapterExtent, rule: SizingRule, partner: number) => {
+        extents.push(extent);
+        // a pair of neighbors a rule 27 or 28 row is written across with a canon, mixed or unknown episode between
+        const gap = rule !== 29 && !onlyFillerBetween(ep(partner), p.episode, episodeTypes);
+        sized.push({ seq: n + 1, chapter: c, rule, partner: ep(partner), ...(gap ? { gap: true as const } : {}) });
+        rules.add(rule);
+      };
       // rule 28: a researched range is evidence. The side whose stored START or END leaves the chapter out has it as a
       // few pages; the other side's row is as its own rules give it, the few pages' mention set aside
       let few: number | null = null, untouched: number | null = null;
@@ -606,7 +612,7 @@ function secondRound(seriesId: string, one: RoundOne, lists: ListOutcome[], rows
         if ((p.start_chapter != null && c < Number(p.start_chapter)) || (p.chapter != null && c > Number(p.chapter))) { rules.add(30); sized.push({ seq: n + 1, chapter: c, rule: 30, partner: null }); }
       }
       // a whole row a rule frees: the earlier side of a rule 28 pair, or the earlier list of a later stray (rule 29)
-      if (untouched !== null) { sized.push({ seq: n + 1, chapter: c, rule: 28, partner: ep(untouched) }); rules.add(28); }
+      if (untouched !== null) { sized.push({ seq: n + 1, chapter: c, rule: 28, partner: ep(untouched), ...(!onlyFillerBetween(ep(untouched), p.episode, episodeTypes) ? { gap: true as const } : {}) }); rules.add(28); }
       else if (ks.length) { sized.push({ seq: n + 1, chapter: c, rule: 29, partner: ep(ks[0]) }); rules.add(29); }
       extents.push('whole');
     }
@@ -628,36 +634,68 @@ export type Tally = {
   lists: { read: number; converted: number; waiting: Record<WaitReason, number>; waitingByWriter: Record<string, number> };
   entries: { read: number; plain: number; worded: number; uncountable: number; odd: number };
   rows: { total: number; byExtent: Record<string, number>; byWriter: Record<string, number>; byCertainty: Record<string, number> };
-  /** converted lists that hold a boundary chapter, and the rows written partially_adapted */
+  /** first-round lists that hold a boundary chapter, and the rows written partially_adapted */
   boundary: { lists: number; rows: number };
   /** shared_chapter lists the greedy reading alone holds */
   greedyOnly: number;
+  /** the second round (rounds 2): the lists it read again, those it converted (by each rule that sized or freed a row
+   * of them, a list under every rule it used) with their rows by extent, and those still waiting by reason */
+  second: {
+    read: number;
+    kept: number;
+    converted: number;
+    rows: Record<string, number>;
+    byRule: Record<string, { lists: number; rows: Record<string, number> }>;
+    waiting: Record<WaitReason, number>;
+    /** neighbor pairs a rule 27 or 28 row was written across that have a canon, mixed or unknown episode without a
+     * sentence between them (the first round's boundary case asked for only filler there) */
+    gapPairs: number;
+  };
 };
 
 const bump = (m: Record<string, number>, k: string) => { m[k] = (m[k] ?? 0) + 1; };
 const sum = (m: Record<string, number>) => Object.values(m).reduce((a, b) => a + b, 0);
 
 export function tally(all: SeriesConversion[]): Tally {
+  const zero = () => Object.fromEntries(WAIT_REASONS.map((k) => [k, 0])) as Record<WaitReason, number>;
   const t: Tally = {
-    lists: { read: 0, converted: 0, waiting: Object.fromEntries(WAIT_REASONS.map((k) => [k, 0])) as Record<WaitReason, number>, waitingByWriter: {} },
+    lists: { read: 0, converted: 0, waiting: zero(), waitingByWriter: {} },
     entries: { read: 0, plain: 0, worded: 0, uncountable: 0, odd: 0 },
     rows: { total: 0, byExtent: {}, byWriter: {}, byCertainty: {} },
     boundary: { lists: 0, rows: 0 },
     greedyOnly: 0,
+    second: { read: 0, kept: 0, converted: 0, rows: {}, byRule: {}, waiting: zero(), gapPairs: 0 },
   };
   for (const s of all) {
+    const secondRows = new Set<number>();
+    const gaps = new Set<string>();
     for (const l of s.lists) {
       t.lists.read++;
       if (l.wait) { t.lists.waiting[l.wait]++; bump(t.lists.waitingByWriter, l.writer); if (l.greedy) t.greedyOnly++; } else t.lists.converted++;
       for (const e of l.entries) { t.entries.read++; t.entries[e.read.kind]++; }
+      if (!l.second) continue;
+      t.second.read++;
+      if (!l.second.read) t.second.kept++;
+      if (l.wait) { t.second.waiting[l.wait]++; continue; }
+      t.second.converted++;
+      secondRows.add(l.episode);
+      const mine = s.rows.filter((r) => r.episode === l.episode);
+      for (const r of mine) bump(t.second.rows, r.extent);
+      for (const rule of l.second.rules) {
+        const b = (t.second.byRule[rule] ??= { lists: 0, rows: {} });
+        b.lists++;
+        for (const r of mine) bump(b.rows, r.extent);
+      }
+      for (const z of l.second.sized) if (z.gap) gaps.add([z.partner, l.episode].sort((a, b) => a! - b!).join(':'));
     }
+    t.second.gapPairs += gaps.size;
     const partLists = new Set<number>();
     for (const r of s.rows) {
       t.rows.total++;
       bump(t.rows.byExtent, r.extent);
       bump(t.rows.byWriter, r.written_by);
       bump(t.rows.byCertainty, r.certainty);
-      if (r.extent === 'partially_adapted') { t.boundary.rows++; partLists.add(r.episode); }
+      if (r.extent === 'partially_adapted' && !secondRows.has(r.episode)) { t.boundary.rows++; partLists.add(r.episode); }
     }
     t.boundary.lists += partLists.size;
   }
@@ -784,7 +822,7 @@ export type Check = { name: string; left: number; right: number; ok: boolean; of
 /** a list the two passes split differently: its sentence, and each pass's count of entries */
 export type SplitDiffers = { seriesId: string; episode: number; sentence: string | null; plainPass: number; converter: number; converted: boolean };
 export type Proof = { figures: { listsWithSentence: number; entries: number; plainEntries: number }; checks: Check[]; splitDiffers: SplitDiffers[] };
-export type StoredPosition = { series_id: string; episode: number; chapters_adapted: string | null; start_chapter?: number | null; chapter?: number | null };
+export type StoredPosition = { series_id: string; episode: number; chapters_adapted: string | null; start_chapter?: number | null; chapter?: number | null; source?: string };
 
 /** the totals a second way, made by the plain pass and the stored values, never by the converter's own reading: every
  * check can fail, and a false one stops the script before it writes. (Lists read = converted + waiting and the rows by
@@ -820,6 +858,56 @@ export function proof(stored: StoredPosition[], all: SeriesConversion[], sourceT
   const rowsAt = new Map<string, EpisodeChapterRow[]>();
   for (const s of all) for (const r of s.rows) rowsAt.set(key(s.seriesId, r.episode), [...(rowsAt.get(key(s.seriesId, r.episode)) ?? []), r]);
 
+  // THE SECOND ROUND'S RULES BY HAND, from the plain pass and the stored values (never the converter's Seen, pairs or
+  // researchedEdge): the positions with a sentence in episode order, each one's chapters (its spans), who names a
+  // chapter (the plain pass's spans, and the reading by hand where the namer's sentence is plain characters: `56.5`
+  // names 56), and what each rule gives a row
+  const plainChars = (q: StoredPosition) => /^[0-9 ,.-]*$/.test(q.chapters_adapted ?? '') && (raw.get(key(q.series_id, q.episode))?.expanded ?? null) !== null;
+  const researchedBy = (q: StoredPosition | undefined) => q?.source === 'manual' || q?.source === 'wiki';
+  const sentenced = new Map<string, StoredPosition[]>();
+  for (const [sid, ps] of bySeries) sentenced.set(sid, ps.filter((q) => (raw.get(key(sid, q.episode))?.entries.length ?? 0) > 0).sort((a, b) => a.episode - b.episode));
+  const chaptersOf = (q: StoredPosition) => [...new Set(raw.get(key(q.series_id, q.episode))?.spans.flat() ?? [])];
+  const neighborsOf = (q: StoredPosition): [StoredPosition | null, StoredPosition | null] => {
+    const xs = sentenced.get(q.series_id) ?? [], n = xs.findIndex((x) => x.episode === q.episode);
+    return n < 0 ? [null, null] : [xs[n - 1] ?? null, xs[n + 1] ?? null];
+  };
+  const handNamers = (q: StoredPosition, c: number) => (bySeries.get(q.series_id) ?? []).filter((o) => o.episode !== q.episode && ((named.get(q.series_id)?.get(c)?.has(o.episode) ?? false) || (plainChars(o) && anywhere.get(key(o.series_id, o.episode))!(c))));
+  /** two neighbors by hand: what they share, and whether every other chapter of the earlier is below the shared ones
+   * and every other chapter of the later above them (the facing edges), or the two are the same chapters */
+  const handPair = (a: StoredPosition, b: StoredPosition) => {
+    const A = chaptersOf(a), B = chaptersOf(b), shared = A.filter((c) => B.includes(c));
+    const restA = A.filter((c) => !shared.includes(c)), restB = B.filter((c) => !shared.includes(c));
+    const facing = shared.length > 0 && restA.every((x) => shared.every((c) => x < c)) && restB.every((x) => shared.every((c) => x > c));
+    return { shared, facing, identical: shared.length > 0 && !restA.length && !restB.length };
+  };
+  const expandedHas = (q: StoredPosition, c: number) => raw.get(key(q.series_id, q.episode))?.expanded?.includes(c) ?? false;
+  /** rule 28 by hand: which of the two neighbors (a the earlier) has c as a few pages */
+  const handFew = (a: StoredPosition, b: StoredPosition, c: number): StoredPosition | null => {
+    if (!expandedHas(a, c) || !expandedHas(b, c)) return null;
+    if (researchedBy(b) && b.start_chapter != null && a.chapter != null && Number(b.start_chapter) - 1 === c && Number(a.chapter) === c) return b;
+    if (researchedBy(a) && a.chapter != null && b.start_chapter != null && Number(a.chapter) + 1 === c && Number(b.start_chapter) === c) return a;
+    return null;
+  };
+  /** the extent the rules give chapter c of position q, by hand, and the namers a whole row of it is excused for */
+  const handExtent = (q: StoredPosition, c: number): { extent: EpisodeChapterExtent; excused: number[] } => {
+    let others = handNamers(q, c);
+    const near = neighborsOf(q).filter((x): x is StoredPosition => x !== null && others.some((o) => o.episode === x.episode));
+    const excused: number[] = [];
+    for (const x of near) {
+      const few = x.episode < q.episode ? handFew(x, q, c) : handFew(q, x, c);
+      if (few?.episode === q.episode) return { extent: 'few_pages', excused };
+      if (few) { excused.push(x.episode); others = others.filter((o) => o.episode !== x.episode); }
+    }
+    for (const x of near) {
+      if (excused.includes(x.episode)) continue;
+      const pr = x.episode < q.episode ? handPair(x, q) : handPair(q, x);
+      if (pr.shared.includes(c) && (pr.identical || (pr.facing && pr.shared.length <= 2))) return { extent: 'partially_adapted', excused };
+    }
+    if (others.some((o) => o.episode < q.episode)) return { extent: 'moved_scene', excused };
+    return { extent: 'whole', excused: [...excused, ...others.map((o) => o.episode)] };
+  };
+  let rule27Disagree = 0, rule28Disagree = 0, rule29Disagree = 0, twiceRows = 0, strayWhole = 0, overlapConverted = 0, wordedSecond = 0;
+
   let sameCountEntries = 0, sameCountAgree = 0, convertedSplitDiffers = 0;
   const splitDiffers: SplitDiffers[] = [];
   let greedyShared = 0, notPlain = 0, notInOrder = 0, onWaiting = 0, expected = 0, wholeShared = 0, partNotEdge = 0, notChapters = 0, outside = 0;
@@ -838,26 +926,57 @@ export function proof(stored: StoredPosition[], all: SeriesConversion[], sourceT
     }
     if (l.wait) { onWaiting += rows.length; if (rows.length) offend('waiting', `${here()} → ${rows.map(rowText).join(' · ')} (waits: ${WAIT_WORDS[l.wait]})`); continue; }
     if (!r || !r.expanded || r.plain !== r.entries.length) { notPlain++; offend('notPlain', here()); continue; }
-    expected += r.expanded.length;
+    // rule 31: a number the list names twice is one row, at the first place it stands
+    const once = r.expanded.filter((c, n) => r.expanded!.indexOf(c) === n);
+    expected += once.length;
     // (1) the rows are the plain pass's chapters, in seq order, element by element, seq running 1..n
-    if (rows.length !== r.expanded.length || rows.some((row, n) => row.seq !== n + 1 || row.chapter !== r.expanded![n])) { notInOrder++; offend('order', `${here()} → ${rows.map(rowText).join(' · ')} (plain pass ${r.expanded.join(', ')})`); }
+    if (rows.length !== once.length || rows.some((row, n) => row.seq !== n + 1 || row.chapter !== once[n])) { notInOrder++; offend('order', `${here()} → ${rows.map(rowText).join(' · ')} (plain pass ${r.expanded.join(', ')})`); }
     if (sourceKindOf(sourceTypes.get(s.seriesId))?.unit !== 'chapter') { notChapters++; offend('kind', `${here()} (source ${sourceTypes.get(s.seriesId) ?? 'none'})`); } // (4)
     const p = at.get(k);
-    if (r.expanded.some((c) => (p?.start_chapter != null && c < p.start_chapter) || (p?.chapter != null && c > p.chapter))) { outside++; offend('outside', `${here()} (START ${p?.start_chapter ?? '…'}, END ${p?.chapter ?? '…'})`); } // (5)
+    const research = researchedBy(p);
+    // rule 31: a researched list that names a number twice, or two rows of one chapter
+    if ((research && once.length !== r.expanded.length) || new Set(rows.map((row) => row.chapter)).size !== rows.length) { twiceRows++; offend('twice', here()); }
+    // (5) rule 30: a researched row's whole part inside its START to END unless a few pages or a moved scene; on a
+    // derived row only an integer above END is outside
+    const outOf = (row: EpisodeChapterRow) => research
+      ? row.extent !== 'few_pages' && row.extent !== 'moved_scene' && ((p?.start_chapter != null && Math.floor(row.chapter) < Number(p.start_chapter)) || (p?.chapter != null && Math.floor(row.chapter) > Number(p.chapter)))
+      : Number.isInteger(row.chapter) && p?.chapter != null && row.chapter > Number(p.chapter);
+    if (rows.some(outOf)) { outside++; offend('outside', `${here()} (START ${p?.start_chapter ?? '…'}, END ${p?.chapter ?? '…'})`); }
+    const [prev, next] = p ? neighborsOf(p) : [null, null];
+    // rule 33: no converted list shares three chapters or more with a neighbor, unless the two are the same chapters
+    if (p && [prev, next].some((x) => x && (() => { const pr = x.episode < p.episode ? handPair(x, p) : handPair(p, x); return pr.shared.length >= 3 && !pr.identical; })())) { overlapConverted++; offend('overlap', here()); }
+    // the second round never converts a list a sentence with words names a chapter of
+    if (l.second && rows.some((row) => (bySeries.get(s.seriesId) ?? []).some((o) => o.episode !== l.episode && !plainChars(o) && anywhere.get(key(o.series_id, o.episode))!(row.chapter)))) { wordedSecond++; offend('worded', here()); }
     for (const row of rows) {
       const others = [...(named.get(s.seriesId)?.get(row.chapter) ?? [])].filter((e) => e !== l.episode);
+      const hand = p ? handExtent(p, row.chapter) : { extent: 'whole' as EpisodeChapterExtent, excused: [] };
+      const show = (es: number[]) => es.map((e) => ` | ep ${e}: ${at.get(key(s.seriesId, e))?.chapters_adapted ?? 'null'}`).join('');
+      // rules 27, 28 and 29, each its own way round: the row has the rule's extent exactly where the rule by hand gives it
+      for (const [extent, tag] of [['partially_adapted', 'r27'], ['few_pages', 'r28'], ['moved_scene', 'r29']] as const) {
+        if ((row.extent === extent) === (hand.extent === extent)) continue;
+        if (tag === 'r27') rule27Disagree++; else if (tag === 'r28') rule28Disagree++; else rule29Disagree++;
+        offend(tag, `${here()} → ${rowText(row)} (by hand ${hand.extent})${show(others)}`);
+      }
+      // rule 33: a derived whole row below the previous position's highest that no earlier position names (a
+      // second-round list: the first round's lists are never read again)
+      if (l.second && !research && row.extent === 'whole' && prev && p && chaptersOf(prev).length && row.chapter < Math.max(...chaptersOf(prev)) && !handNamers(p, row.chapter).some((o) => o.episode < p.episode)) { strayWhole++; offend('stray', `${here()} → ${rowText(row)} | ep ${prev.episode}: ${prev.chapters_adapted ?? 'null'}`); }
       if (row.extent === 'whole') {
-        const anyOther = (bySeries.get(s.seriesId) ?? []).filter((q) => q.episode !== l.episode && anywhere.get(key(s.seriesId, q.episode))!(row.chapter));
+        // the earlier list of a later stray (rule 29) and the untouched side of a rule 28 pair are excused, and nothing
+        // else: a namer whose sentence has words never is
+        const anyOther = (bySeries.get(s.seriesId) ?? []).filter((q) => q.episode !== l.episode && anywhere.get(key(s.seriesId, q.episode))!(row.chapter) && !(plainChars(q) && hand.excused.includes(q.episode)));
         if (anyOther.length) { greedyShared++; offend('anywhere', `${here()} → ${rowText(row)}${anyOther.map((q) => ` | ep ${q.episode}: ${q.chapters_adapted ?? 'null'}`).join('')}`); }
       }
-      if (row.extent === 'whole' && others.length) { wholeShared++; offend('whole', `${here()} → ${rowText(row)}${others.map((e) => ` | ep ${e}: ${at.get(key(s.seriesId, e))?.chapters_adapted ?? 'null'}`).join('')}`); } // (2)
+      const unexcused = others.filter((e) => !hand.excused.includes(e));
+      if (row.extent === 'whole' && unexcused.length) { wholeShared++; offend('whole', `${here()} → ${rowText(row)}${show(unexcused)}`); } // (2)
       if (row.extent === 'partially_adapted') {
         // (3) at an edge of its list, and the edge chapter of the neighboring position(s) the rule names
         const isLast = row.seq === rows.length, isFirst = row.seq === 1, c = row.chapter;
         const before = others.filter((e) => e < l.episode), after = others.filter((e) => e > l.episode);
         const neighborsOk = before.every((e) => edge(s.seriesId, e, 'last') === c) && after.every((e) => edge(s.seriesId, e, 'first') === c);
         const sideOk = rows.length === 1 ? true : isLast && !isFirst ? after.length > 0 && before.length === 0 : isFirst && !isLast ? before.length > 0 && after.length === 0 : false;
-        const edgesOk = others.length > 0 && neighborsOk && sideOk;
+        // or rule 27 by hand: a neighbor at facing edges sharing one or two chapters, or an identical neighbor
+        const facingOk = !!p && [prev, next].some((x) => { if (!x) return false; const pr = x.episode < p.episode ? handPair(x, p) : handPair(p, x); return pr.shared.includes(c) && (pr.identical || (pr.facing && pr.shared.length <= 2)); });
+        const edgesOk = (others.length > 0 && neighborsOk && sideOk) || facingOk;
         if (!edgesOk) { partNotEdge++; offend('edge', `${here()} → ${rowText(row)}${others.map((e) => ` | ep ${e}: ${at.get(key(s.seriesId, e))?.chapters_adapted ?? 'null'}`).join('')}`); }
       }
     }
@@ -868,14 +987,21 @@ export function proof(stored: StoredPosition[], all: SeriesConversion[], sourceT
     { name: 'entries agree, over the lists both passes split into as many entries', left: sameCountEntries, right: sameCountAgree },
     { name: 'converted lists the two passes split differently = 0', tag: 'split', left: convertedSplitDiffers, right: 0 },
     { name: 'converted lists the plain pass does not read as plain = 0', tag: 'notPlain', left: notPlain, right: 0 },
-    { name: 'rows = the converted lists’ chapters (plain pass)', left: t.rows.total, right: expected },
-    { name: 'converted lists whose rows are not the plain pass’s chapters in seq order, seq 1..n = 0', tag: 'order', left: notInOrder, right: 0 },
+    { name: 'rows = the converted lists’ chapters (plain pass, a number a list names twice counted once)', left: t.rows.total, right: expected },
+    { name: 'converted lists whose rows are not the plain pass’s chapters in seq order, a repeat at its first place, seq 1..n = 0', tag: 'order', left: notInOrder, right: 0 },
     { name: 'rows on a waiting list = 0', tag: 'waiting', left: onWaiting, right: 0 },
-    { name: 'whole rows whose chapter another position of the series names = 0', tag: 'whole', left: wholeShared, right: 0 },
-    { name: 'whole rows whose chapter any other position’s sentence names anywhere = 0', left: greedyShared, right: 0, tag: 'anywhere' },
-    { name: 'partially_adapted rows not at an edge shared with the neighboring position = 0', tag: 'edge', left: partNotEdge, right: 0 },
+    { name: 'whole rows whose chapter another position of the series names, but the earlier list of a later stray (rule 29) or the untouched side of a rule 28 pair = 0', tag: 'whole', left: wholeShared, right: 0 },
+    { name: 'whole rows whose chapter any other position’s sentence names anywhere, but those same two (a namer with words never) = 0', left: greedyShared, right: 0, tag: 'anywhere' },
+    { name: 'partially_adapted rows neither at an edge shared with the neighboring position nor at a facing edge of one or two chapters or on identical neighbors = 0', tag: 'edge', left: partNotEdge, right: 0 },
     { name: 'converted lists of a series not counted in chapters = 0', tag: 'kind', left: notChapters, right: 0 },
-    { name: 'converted lists with a chapter outside their stored START to END = 0', tag: 'outside', left: outside, right: 0 },
+    { name: 'converted lists with a chapter outside their stored START to END (rule 30: a derived row only by an integer above END; a researched row by its whole part, but a few pages or a moved scene) = 0', tag: 'outside', left: outside, right: 0 },
+    { name: 'rule 27 by hand: rows partially_adapted where neighbors face on one or two chapters or are identical, and nowhere else = 0', tag: 'r27', left: rule27Disagree, right: 0 },
+    { name: 'rule 28 by hand: rows few_pages where a researched START or END leaves out the chapter its neighbor ends or starts on, and nowhere else = 0', tag: 'r28', left: rule28Disagree, right: 0 },
+    { name: 'rule 29 by hand: rows moved_scene where an earlier position names the chapter and no rule above sizes it, and nowhere else = 0', tag: 'r29', left: rule29Disagree, right: 0 },
+    { name: 'rule 31: converted lists with two rows of one chapter, or researched lists naming a number twice = 0', tag: 'twice', left: twiceRows, right: 0 },
+    { name: 'rule 33: second-round derived whole rows below the previous position’s highest that no earlier position names = 0', tag: 'stray', left: strayWhole, right: 0 },
+    { name: 'rule 33: converted lists sharing three chapters or more with a neighbor, not identical = 0', tag: 'overlap', left: overlapConverted, right: 0 },
+    { name: 'second-round lists converted with a chapter a sentence with words names = 0', tag: 'worded', left: wordedSecond, right: 0 },
   ];
   return { figures, checks: checks.map(({ tag, ...c }) => ({ ...c, ok: c.left === c.right, offenders: tag ? offenders.get(tag) ?? [] : [] })), splitDiffers };
 }
@@ -890,11 +1016,21 @@ export function spread<T>(items: T[], n = 10): T[] {
 /** the class a list is shown under in the dry run */
 export function classOf(list: ListOutcome, rows: EpisodeChapterRow[]): string {
   if (list.wait) return `waiting: ${WAIT_WORDS[list.wait]}`;
+  if (list.second) return `converted in the second round: rule ${list.second.rules.join(' + ')}`;
   return rows.some((r) => r.extent === 'partially_adapted') ? 'converted: a boundary chapter, partially_adapted' : 'converted: every row whole';
 }
 
 /** a row as the dry run prints it: `#2 12 whole` or `#2 12 partially_adapted (worked_out)` */
 export const rowText = (r: EpisodeChapterRow): string => `#${r.seq} ${r.chapter} ${r.extent}${r.certainty === 'worked_out' ? ' (worked_out)' : ''}`;
+
+/** a second-round list's rows as the dry run prints them, each row a rule sized or freed marked with the rule and the
+ * position it paired it with: `#1 104 partially_adapted (worked_out) [rule 27, ep 35]`, `#2 62.1 whole [rule 30]` */
+export function sizedRowsText(list: ListOutcome, rows: EpisodeChapterRow[]): string {
+  return rows.map((r) => {
+    const z = list.second?.sized.filter((x) => x.seq === r.seq) ?? [];
+    return `${rowText(r)}${z.map((x) => ` [rule ${x.rule}${x.partner === null ? '' : `, ep ${x.partner}`}]`).join('')}`;
+  }).join(' · ');
+}
 
 /** one example as the dry run prints it: "series, episode: the sentence → the rows", and each partner position's
  * sentence beside it where the list has partners (a shared chapter, a boundary) */
