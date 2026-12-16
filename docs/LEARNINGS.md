@@ -638,3 +638,12 @@ Tidied: 2026-12-16 at c478d348, since the last (fixed 36, for Sean 4, logged 2; 
 - What I do now: a ruling's stored words are read from the rows themselves before a dry run proposes them, never from the generated record alone; and a note or an annotation's words are corrected through the lib's writers, appended after ' | ' and held to the words they correct (`lib/anchor-research-write.ts#planNoteAppends`, `lib/annotation-research-write.ts`).
 
 **Promoted:** `.claude/skills/apply-batch/SKILL.md` ▸ "Traps" (read the rows, not the record); `docs/architecture.md` ▸ `chapter_anchors` and `episode_annotations` (the two writers).
+
+### 2026-12-16: A converted continue stayed curated, so the corrected walk found it wrong and no writer could hand it back
+
+- The conversion of 2026-09-07 (`convert-curated-continues.ts`) moved 47 curated continues to that day's walk and kept them `manual`, so their research words stayed. When the walk was corrected today (a closing share such as "p.6-end" finishes its chapter, `C2`), five of them disagreed with it and were listed in `continue_offwalk_curated`, though the value I ruled for each is the walk's own. `C5` decides it: "the healer derives the value; the apply writes a curated continue only where the verdict carries page-level facts the walk cannot see". So the five are released to the walk, not curated again at the new value.
+- The lib had only `writeCuratedContinue`, which writes a curated row and holds nothing as read, and no way to release one. `lib/continues.ts#planContinueRulings` now does both: a release changes `continue_source` alone and leaves the value to the healer's next run (`continue_offwalk_healer` lists the row until then), and a curated continue is refused where it restates the walk.
+- A release where the walk stores nothing (END + 1 with no note: dragon-ball-z-kai 118, 136, 156) is cleared by the healer, all four columns, and the display derives the value.
+- What I do now: a curated continue ruled to the walk's value is released through `planContinueRulings`; one ruled off the walk stays curated with a note that says what the walk cannot see (naruto-shippuden 154, listed until RM78 step 4).
+
+**Promoted:** `.claude/skills/apply-batch/SKILL.md` ▸ "Sequence" step 2 (a curated continue ruled wrong); `docs/architecture.md` ▸ `chapter_anchors` (the writer); ledger `C7` (enforcement).

@@ -180,6 +180,8 @@ export const RULES: Rule[] = [
       { path: 'scripts/ingest/heal-coverage-continues.ts' },
       { path: 'scripts/ingest/lib/continues.ts', symbol: 'isCuratedContinue' },
       { path: 'scripts/ingest/lib/continues.ts', symbol: 'writeCuratedContinue' },
+      { path: 'scripts/ingest/lib/continues.ts', symbol: 'planContinueRulings' },
+      { path: 'scripts/ingest/lib/continues.ts', symbol: 'applyContinueRulings' },
       { path: 'scripts/ingest/audit-ui-truth.ts', symbol: 'classes.continue_provenance_missing' },
       { path: 'scripts/ingest/audit-ui-truth.ts', symbol: 'classes.continue_offwalk_curated' },
     ],

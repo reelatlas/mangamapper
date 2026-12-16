@@ -194,8 +194,9 @@ export interface AnchorClient {
 }
 /** a read: filters, then awaited */
 export type Query<T> = { eq(column: string, value: unknown): Query<T> } & Answer<T[]>;
-/** one position's compare-and-set: the UPDATE matches the row only while every written column holds the planned-against value */
-const casFilters = <T>(f: Filtered<T>, p: Pick<PositionPlan, 'series_id' | 'episode' | 'expect'>): Filtered<T> => {
+/** one position's compare-and-set: the UPDATE matches the row only while every written column holds the planned-against value
+ * (lib/continues.ts#applyContinueRulings holds its rows the same way) */
+export const casFilters = <T>(f: Filtered<T>, p: Pick<PositionPlan, 'series_id' | 'episode' | 'expect'>): Filtered<T> => {
   let out = f.eq('series_id', p.series_id).eq('episode', p.episode);
   for (const [c, v] of Object.entries(p.expect)) out = v === null ? out.is(c, null) : out.eq(c, v);
   return out;
