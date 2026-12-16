@@ -139,10 +139,21 @@ export function listsOf(rows: readonly StoredEpisodeChapterRow[]): PositionList[
 /** the integer column's bounds: a whole number from -2,147,483,648 up, below 2,147,483,648 */
 const INT_MIN = -(2 ** 31), INT_MAX = 2 ** 31;
 const WORDS = { written_by: EPISODE_CHAPTER_WRITERS, extent: EPISODE_CHAPTER_EXTENTS, certainty: EPISODE_CHAPTER_CERTAINTIES, source_kind: EPISODE_CHAPTER_SOURCE_KINDS } as const;
+/** what a text column cannot hold (the fix round on 98fd501d, decision 8): a NUL character, which Postgres text
+ * refuses, or a lone surrogate, which is not well-formed Unicode */
+const LONE_SURROGATE = /[\uD800-\uDBFF](?![\uDC00-\uDFFF])|(?<![\uD800-\uDBFF])[\uDC00-\uDFFF]/;
+export function textFault(v: unknown): string | null {
+  if (typeof v !== 'string') return null;
+  if (v.includes('\u0000')) return 'holds a NUL character';
+  if (LONE_SURROGATE.test(v)) return 'is not well-formed Unicode (a lone surrogate)';
+  return null;
+}
+
 /** what the table itself would refuse in a row whose every column is of its kind (builder Y, decision 14, from the
  * second blind read of the writer): each word column a word of its vocabulary (source_kind may be null), the table's
  * own checks (a chapter or a volume; first_episode only with reshown; pages in order; work not empty), every integer
- * column inside the integer's bounds, note and verdict null or not empty, a series id, an episode of 0 or more. So
+ * column inside the integer's bounds, note and verdict null or not empty, a series id, an episode of 0 or more, and no
+ * text column (series_id, work, note, verdict) holding a NUL or a lone surrogate (textFault). So
  * nothing the function would refuse reaches it after earlier chunks were written */
 export function tableFaults(r: Record<string, unknown>): string[] {
   const out: string[] = [];
@@ -159,6 +170,10 @@ export function tableFaults(r: Record<string, unknown>): string[] {
   if (typeof r.pages_from === 'number' && typeof r.pages_to === 'number' && r.pages_from > r.pages_to) out.push(`pages_from ${r.pages_from} is after pages_to ${r.pages_to}`);
   for (const c of ['work', 'note', 'verdict'] as const) if (typeof r[c] === 'string' && (r[c] as string).trim() === '') out.push(`${c}: empty words (null, or words)`);
   if (typeof r.series_id === 'string' && r.series_id.trim() === '') out.push('series_id: empty');
+  for (const c of ['series_id', 'work', 'note', 'verdict'] as const) {
+    const f = textFault(r[c]);
+    if (f) out.push(`${c}: ${f}`);
+  }
   if (typeof r.episode === 'number' && r.episode < 0) out.push(`episode: ${r.episode} is below 0`);
   return out;
 }
@@ -177,6 +192,8 @@ export function listFaults(lists: readonly PositionList[]): string[] {
     }
     const key = l as unknown as Record<string, unknown>;
     if (typeof key.series_id === 'string' && key.series_id.trim() === '') faults.push(`${here}: the list's series_id: empty`);
+    const idFault = textFault(key.series_id);
+    if (idFault) faults.push(`${here}: the list's series_id: ${idFault}`);
     if (typeof key.episode === 'number' && (key.episode < 0 || key.episode >= INT_MAX)) faults.push(`${here}: the list's episode: ${key.episode} is not from 0 up, below 2,147,483,648`);
     if ((l.episode === null) === (l.watch_position === null)) faults.push(`${here}: exactly one of episode and watch_position is set`);
     if (seen.has(positionKey(l))) faults.push(`${here}: the position is given twice`);

@@ -266,6 +266,20 @@ describe("step 3, builder Y (decision 14): a row the table would refuse is refus
     await expect(planWrite(store.client, listsOf(rows))).rejects.toThrow(`the lists are refused, nothing read or written: s, episode 1: row 2, ${words}`);
     expect(store.reads).toEqual([]);
   });
+  it.each([
+    ['work', 'Gai\u0000den', 'holds a NUL character'],
+    ['note', 'the duel \uD800', 'is not well-formed Unicode (a lone surrogate)'],
+    ['verdict', '\uDC00docs/r.json', 'is not well-formed Unicode (a lone surrogate)'],
+    ['series_id', 's\u0000', 'holds a NUL character'],
+  ] as const)('a text column %s that %j %s is refused by its list, row and column (the fix round, decision 8)', (column, value, words) => {
+    const rows = at('s', 1, [1, 2]).map((r, i) => (i === 1 ? { ...r, [column]: value } : r));
+    const faults = listFaults([{ series_id: 's', episode: 1, watch_position: null, rows }]);
+    expect(faults).toContain(`s, episode 1: row 2, ${column}: ${words}`);
+    expect(listFaults(listsOf(at('s', 1, [1], { note: 'a pair 😀 and accents é' })))).toEqual([]);
+  });
+  it('the list\'s own series id is held to it too', () => {
+    expect(listFaults(listsOf(at('s\uD83D', 1, [1])))).toEqual(['s\uD83D, episode 1: the list\'s series_id: is not well-formed Unicode (a lone surrogate)', 's\uD83D, episode 1: row 1, series_id: is not well-formed Unicode (a lone surrogate)']);
+  });
   it('a series id and an episode of 0 or more, below the integer bound, on the list and its rows', () => {
     const empty = at('', 1, [1]);
     expect(listFaults(listsOf(empty))).toEqual([', episode 1: the list\'s series_id: empty', ', episode 1: row 1, series_id: empty']);
