@@ -2,15 +2,11 @@
 // asterisk healer's targets), fix 6b (the class that could never fire), fix 6c (three checks read what their names
 // say) and call 8 (the open flags by source and kind). Pure; every date is the
 // case's own, the clock is never read.
-import { readFileSync } from 'node:fs';
-import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
+import { AUDIT } from './fixtures/audit-source';
 import { anchorNotesRepeated, asteriskPendingTargets, boundariesBeyondTotal, lockSourceBlock, continueBehindUnmapped, jumpsAcrossUnmapped, openFlagGroups, openFlagLine, positionlessUnexplained, secondShowingsUnexplained, tableVolumeMismatch, unmappedStretches, type BoundaryRow, type MangaSeries } from './census-checks';
 import { buildCoverage, type CoverageAnchor } from './coverage';
 import { CENSUS_CLASS_KINDS } from './census-kinds';
-
-// vitest runs from the repo root (vite.config.ts); the test environment's import.meta.url is not a file URL
-const AUDIT = readFileSync(resolve(process.cwd(), 'scripts/ingest/audit-ui-truth.ts'), 'utf8');
 
 const finished = new Map<number, MangaSeries[]>([[7, [{ id: 'dragon-ball', total_chapters: 194, manga_status: 'finished' }]]]);
 const row = (b: Partial<BoundaryRow>): BoundaryRow => ({ manga_anilist_id: 7, volume: 1, chapter_start: 1, chapter_end: 10, source: 'wikipedia', source_page: 'List of Dragon Ball chapters', ...b });

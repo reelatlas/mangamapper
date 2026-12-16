@@ -121,9 +121,10 @@ A new table, `episode_chapters`. The range `12-13` is two rows. A chapter shown 
 
 - `chapter_anchors` stays: one row a position, with END, START and the continue point
 - `episode_correspondence` stays as it is: it holds a loose series' episode beside a span, a different fact
-- The four note kinds that say how much (Shortened, Partially adapted, Moved scene, Recap) are folded into the
-  rows when the lists are converted; the notes themselves stay until stage 3, and a census check lists a note that
-  disagrees with its rows
+- The four note kinds that say how much (Shortened, Partially adapted, Moved scene, Recap) are read into the
+  rows by their words when the lists are converted, never by their kind (a note's kind and its chapters say how
+  it was filed: `docs/restructure/2026-12-16-rm78-step3/RECORD.md` ▸ "How a stored note folds into rows",
+  decision 12); the notes themselves stay until stage 3, and a census check lists a note that disagrees with its rows
 - Stage 3's parts (what an episode is made of) group these rows by adding one column; no rename
 
 ### A second table, after the first: the source's own chapter list

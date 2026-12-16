@@ -190,7 +190,6 @@ describe('RM58 fix 2: an AFG continua boundary is stored as AFG\'s, and volumes-
   ];
   it('the continua writes under its own name, never the column default', () => {
     expect(CONTINUA_BOUNDARY_SOURCE).toBe('afg-continua');
-    expect(CONTINUA_BOUNDARY_SOURCE).not.toBe('wikipedia');
   });
   it('a volume the continua holds is not overwritten: an agreeing Wikipedia row is skipped, a disagreeing one is returned to flag', () => {
     const agree = boundariesBesideHeld(wiki, [{ volume: 2, chapter_start: 9, chapter_end: 17, source: 'afg-continua' }]);

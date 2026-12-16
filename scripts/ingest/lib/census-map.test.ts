@@ -1,15 +1,11 @@
 // RM58 wave 4b, stage 1 (2026-12-13): the census classes the mapping of stored labels found, held without a database.
 // Pure; every row is the case's own, the clock is never read.
-import { readFileSync } from 'node:fs';
-import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
+import { AUDIT } from './fixtures/audit-source';
 import { anchorsOnNoncanonRows, continueSourceWithoutKind, originalWithSourceStatus, seriesWithoutSourceStatus, type AnchorRow, type ContinueRow, type StatusSeries, type TypedRow } from './census-map';
 import { CENSUS_CLASS_KINDS } from './census-kinds';
 import { MAPPING_MODES } from './rulings/mapping-modes';
 import { SIBLING_STATUS_ENTRIES, keepsSiblingStatus } from './rulings/source-kinds';
-
-// vitest runs from the repo root (vite.config.ts); the test environment's import.meta.url is not a file URL
-const AUDIT = readFileSync(resolve(process.cwd(), 'scripts/ingest/audit-ui-truth.ts'), 'utf8');
 
 const anchor = (a: Partial<AnchorRow>): AnchorRow => ({ series_id: 's', episode: 1, chapter: 1, source: 'manual', ...a });
 const ep = (e: Partial<TypedRow>): TypedRow => ({ series_id: 's', number: 1, type: 'canon', ...e });

@@ -1,10 +1,10 @@
 // RM78 step 3, builder W: the packets over a fake reader, the reading's check rule by rule (each a broken copy of a
 // passing reading that must fail, with words an agent can act on), and the rows a checked reading gives. Real
-// sentences from docs/restructure/2026-12-16-rm78-step3/greedy-held.jsonl where a rule needs one. No case here rests
-// on what chaptersNamedAnywhere names inside a page list with a comma (builder N narrows that while this is built).
+// sentences from docs/restructure/2026-12-16-rm78-step3/greedy-held.jsonl where a rule needs one. Cases here
+// (`157 (p.18-20, 158 p.1-3)` among them) rest on what chaptersNamedAnywhere names inside a page list with a comma,
+// as builder N narrowed it (8abc272c).
 import { describe, expect, it } from 'vitest';
 import type { StoredEpisodeChapterRow } from './episode-chapters';
-import type { HeldRow, PositionClient } from './episode-chapters-write';
 import {
   PACKET_REASONS,
   SPAN_LIMIT,
@@ -40,6 +40,7 @@ import {
   type ReadingRow,
   type TableReader,
 } from './episode-chapter-readings';
+import { fakeStore } from './fixtures/fake-episode-store';
 
 // ————————————————————————————————— fixtures
 
@@ -877,44 +878,7 @@ describe('rows from a reading', () => {
 
 // ————————————————————————————————— the apply (builder Y, decision 13)
 
-/** a fake episode_chapters behind the writer's client, as the writer's own tests have it: reads paged by range with an
- * exact count; rpc replaces each list whole when the rows it deletes are exactly its `replaces` */
-function fakeStore(rows: StoredEpisodeChapterRow[] = []) {
-  let id = 100;
-  let table: HeldRow[] = rows.map((r) => ({ ...r, id: ++id }));
-  const reads: string[][] = [], calls: unknown[][] = [];
-  type Sent = { series_id: string; episode: number | null; watch_position: number | null; replaces: number[]; rows: object[] };
-  const client: PositionClient = {
-    from: () => ({
-      select: (columns: string) => {
-        let ids: string[] = [];
-        const q = {
-          in: (_c: 'series_id', v: string[]) => { ids = v; return q; },
-          order: () => q,
-          range: (from: number, to: number) => {
-            if (from === 0) reads.push(ids);
-            const all = table.filter((r) => ids.includes(r.series_id)).sort((a, b) => a.series_id.localeCompare(b.series_id) || (a.episode ?? 0) - (b.episode ?? 0) || a.seq - b.seq);
-            const cols = columns.split(', ');
-            return Promise.resolve({ data: all.slice(from, to + 1).map((r) => Object.fromEntries(cols.map((c) => [c, r[c as keyof HeldRow]])) as HeldRow), count: all.length, error: null });
-          },
-        };
-        return q;
-      },
-    }),
-    rpc: (_fn, args) => {
-      const lists = args.lists as Sent[];
-      calls.push(lists);
-      const answer = lists.map((l) => {
-        const here = (r: HeldRow) => r.series_id === l.series_id && r.episode === l.episode && r.watch_position === l.watch_position;
-        const gone = table.filter(here);
-        table = [...table.filter((r) => !here(r)), ...l.rows.map((r, i) => ({ ...(r as object), series_id: l.series_id, episode: l.episode, watch_position: l.watch_position, seq: i + 1, id: ++id }) as HeldRow)];
-        return { series_id: l.series_id, episode: l.episode, watch_position: l.watch_position, deleted: gone.length, inserted: l.rows.length };
-      });
-      return Promise.resolve({ data: answer, error: null });
-    },
-  };
-  return { client, reads, calls, table: () => table };
-}
+// the fake episode_chapters is the writer's own (fixtures/fake-episode-store.ts)
 
 describe('builder Y: the readings\' apply (decision 13)', () => {
   const KEPT = 'docs/restructure/2026-12-16-rm78-step3/readings';

@@ -102,6 +102,11 @@ describe('the gate: mangaStatusFor (RM79, P2)', () => {
     expect(callers.map(rel)).toEqual([]);
   });
 
+  /** the scan's two patterns, held once so the case that breaks a write runs the scan's own: a key in an object
+   * literal (`manga_status: x`, `manga_status?: x`) and an assignment (`.manga_status = x`, never `==`) */
+  const STATUS_LITERAL = /\bmanga_status\??:\s*([^,;}\n]+)/g;
+  const STATUS_ASSIGNED = /\.manga_status\s*=(?!=)\s*([^;\n]+)/g;
+
   it('is what every manga_status written in code is: mangaStatusFor(, the shared lookup (G61), a type, or a ruling record', () => {
     const TYPE = /^(string|null)(\s*\|\s*(string|null))*\s*$/;
     const off: string[] = [];
@@ -115,11 +120,11 @@ describe('the gate: mangaStatusFor (RM79, P2)', () => {
       const src = readFileSync(f, 'utf8');
       // `told` is a write only where the file took it from the shared lookup
       const fromLookup = (v: string) => v.trim() === 'told' && /const told = stagedSourceStatus\(/.test(src);
-      for (const m of src.matchAll(/\bmanga_status\??:\s*([^,;}\n]+)/g)) {
+      for (const m of src.matchAll(STATUS_LITERAL)) {
         if (m[1].startsWith('mangaStatusFor(') || fromLookup(m[1])) literal.push(r);
         else if (!TYPE.test(m[1])) off.push(`${r}: manga_status: ${m[1].trim()}`);
       }
-      for (const m of src.matchAll(/\.manga_status\s*=(?!=)\s*([^;\n]+)/g)) {
+      for (const m of src.matchAll(STATUS_ASSIGNED)) {
         if (m[1].startsWith('mangaStatusFor(') || fromLookup(m[1])) assigned.push(r);
         else off.push(`${r}: .manga_status = ${m[1].trim()}`);
       }
@@ -141,8 +146,8 @@ describe('the gate: mangaStatusFor (RM79, P2)', () => {
 
   it('sees a write that bypasses the gate: the scan flags a bare literal and a bare assignment', () => {
     const probe = "row.manga_status = 'finished'; const x = { manga_status: d.staged };";
-    expect([...probe.matchAll(/\.manga_status\s*=(?!=)\s*([^;\n]+)/g)].map((m) => m[1])).toEqual(["'finished'"]);
-    expect([...probe.matchAll(/\bmanga_status\??:\s*([^,;}\n]+)/g)].map((m) => m[1].trim())).toEqual(['d.staged']);
+    expect([...probe.matchAll(STATUS_ASSIGNED)].map((m) => m[1])).toEqual(["'finished'"]);
+    expect([...probe.matchAll(STATUS_LITERAL)].map((m) => m[1].trim())).toEqual(['d.staged']);
   });
 
   it('is registered with the other rulings: index.ts spreads SOURCE_STATUS_ENTRIES into ALL_RULINGS, whatever its length', () => {

@@ -1,12 +1,8 @@
 // RM58 fix 6a / 6b (2026-12-12): the UI-truth census reads its kinds map. Every class it declares has a kind; the
 // closing totals count each kind. Pure; reads the census's source text, never runs it (it reads the database).
-import { readFileSync } from 'node:fs';
-import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
+import { AUDIT } from './fixtures/audit-source';
 import { CENSUS_CLASS_KINDS, censusKindLines, censusKindMark, censusKindSummary } from './census-kinds';
-
-// vitest runs from the repo root (vite.config.ts); the test environment's import.meta.url is not a file URL
-const AUDIT = readFileSync(resolve(process.cwd(), 'scripts/ingest/audit-ui-truth.ts'), 'utf8');
 
 /** every class name the census declares in its `classes` record or pushes to */
 const auditClasses = (): string[] => {
