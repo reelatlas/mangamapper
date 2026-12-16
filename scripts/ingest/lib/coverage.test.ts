@@ -1,7 +1,7 @@
 // C2 (amended 2026-09-07, then 2026-12-13: the point flows forward) — the coverage walk, proven on the rows that ruled it
 // (batch 23 wave 1 + the consolidate), and on the rows Sean ruled on by hand on 2026-12-13 (at the foot).
 import { describe, expect, it } from 'vitest';
-import { annotationChapters, buildCoverage, continueAgrees, continueNote, curatedStandsByRuling, formatNumbers, rowFacts, spanContributions, walkContinue, type CoverageAnchor, type CoverageIndex } from './coverage';
+import { annotationChapters, buildCoverage, continueAgrees, continueNote, curatedStandsByRuling, formatNumbers, rowFacts, spanContributions, spanReadings, walkContinue, type CoverageAnchor, type CoverageIndex } from './coverage';
 
 const canon = () => 'canon';
 const row = (episode: number, chapter: number, start: number | null, span: string | null, extra: Partial<CoverageAnchor> = {}): CoverageAnchor => ({ episode, chapter, start_chapter: start, chapters_adapted: span, ...extra });
@@ -453,13 +453,14 @@ describe('the share words read as a part, each on a stored sentence, and where t
     expect(touch("347 (re-shown close only: Karin sensing their chakra as they approach the Southern Hideout — animated at the end of ep 115), 348 (adapted whole: Suigetsu's objections, the Kubikiribōchō through the door, the prisoners debating the rumour, Karin's refusal, the freshly dug graves and the informer, the prisoners released on the promise to spread word of Orochimaru's death, Karin alone with Sasuke and her change of tone, and her joining 'for part of the way')", 348)).toBe('whole');
     expect(touch('135-138, 139 (complete, tankōbon version with its added pages)', 139)).toBe('whole'); // attack-on-titan 89
   });
-  it('up to, most, bulk, cont., a fraction (golden-kamuy 24, black-lagoon 9, to-love-ru-darkness 20, dragon-quest 31, fist-of-the-north-star 150, gintama 199)', () => {
+  it('up to, most, bulk, cont.; a fraction is not a share (golden-kamuy 24, black-lagoon 9, to-love-ru-darkness 20, dragon-quest 31, fist-of-the-north-star 150, gintama 34, 35)', () => {
     expect(touch(GK24, 139)).toBe('part');
     expect(touch("3 (up to Roberta's knife in the car's trunk), 4 (Balalaika's mobilization scene, pulled forward)", 3)).toBe('part');
     expect(touch('31-32, 33 (most)', 33)).toBe('part');
     expect(touch('108 (bulk), 109, 110, 111 (partial)', 108)).toBe('part');
     expect(touch("205 (cont.: the fall into the depths, the Ryuma-Ouen gas and the Hokuto Gyakushiso — pages the manga plays BEFORE Zebra's death, which ep 149 pulled forward) - 207", 205)).toBe('part');
-    expect(touch('288(1/2), 289', 288)).toBe('part'); expect(touch('288(1/2), 289', 289)).toBe('whole');
+    // a fraction sizes an amount, not a place: gintama 34 and 35 both store "86(1/2)"; it stays whole (round 2)
+    expect(touch('85, 86(1/2)', 86)).toBe('whole'); expect(touch('86(1/2)', 86)).toBe('whole');
   });
   it('rest / the rest, from, finished from, start, end, tail, head, a / b as the entry\'s first word (ranking-of-kings 1 and 2, black-lagoon 10, kinnikuman 35, beastars 14 and 23, kingdom 51 and 60)', () => {
     expect(touch(ROK2, 5)).toBe('part'); expect(touch(ROK2, 11)).toBe('part');
@@ -501,5 +502,81 @@ describe('the share words read as a part, each on a stored sentence, and where t
     // 350 is a part by its own 'half', never a moved scrap
     expect(touch("350 (the horde of escaped prisoners put down without killing, the descent into the hideout, Jūgo in his cell remembering Kimimaro, Karin sending Suigetsu down the wrong corridor, the cell unlocked and Jūgo attacking as the door opens; plus the chapter's Konoha half, moved to the end of the episode — Naruto and Sakura summoned to Tsunade's office and told by her and Jiraiya that Sasuke has killed Orochimaru)", 350)).toBe('part');
     expect(touch('253-259; 245 (interlude, first-time)', 245)).toBe('part');
+  });
+});
+
+describe('a CLOSING share finishes its chapter at its episode (C1: an END is open only while a remainder is pending; 2026-12-16)', () => {
+  it('black-lagoon 10: ep 9 pulled a scene of 4 forward, ep 10 has "the rest" of 4; 5-10 were eps 4-7 → 11 [walk], as stored', () => {
+    const rows = anchors([
+      [4, 5, 6, '5-6'], [5, 6, 7, '6-7'], [6, 7, 8, '7-8'], [7, 9, 10, '9-10'], [8, 2, 2, '2'],
+      [9, 3, 3, "3 (up to Roberta's knife in the car's trunk), 4 (Balalaika's mobilization scene, pulled forward)"],
+      [10, 3, 4, '3 (rest: Dutch fires, Roberta on the roof, the dead end), 4 (the rest, from the crash into the container)'],
+      [11, 16, 19, '16-19'],
+    ]);
+    const index = buildCoverage(rows, [], typed(range(1, 12, 'canon')));
+    const { w } = at(index, 10);
+    expect(w.value).toBe(11); expect(w.kind).toBe('walk'); expect(w.note).toBe('Ch 5-10 previously adapted in ep 4-7');
+    expect(at(index, 9).w).toMatchObject({ value: 3, kind: 'open' }); // ep 10 starts on 3: C1 (a) wins
+  });
+  it('black-lagoon 3: ep 2 has "1 (start)", ep 3 "1 (end)" → END + 1 = 2, nothing stored', () => {
+    const rows = anchors([[1, 0, 0, '0 (part; stretched with original expansion)'], [2, 0, 1, '0 (end), 1 (start)'], [3, 1, 1, '1 (end)'], [4, 5, 6, '5-6'], [8, 2, 2, '2']]);
+    const index = buildCoverage(rows, [], typed(range(1, 8, 'canon')));
+    expect(at(index, 3).w).toMatchObject({ value: 2, stored: false });
+    expect(at(index, 2).w).toMatchObject({ value: 1, kind: 'open' }); // ep 3 starts on 1
+  });
+  it('the-ancient-magus-bride 43 and 44: "84 (part)" holds 84 open; "84 (rest)" closes it → 85, nothing stored', () => {
+    const rows = anchors([[42, 80, 80, '79 (rest), 80'], [43, 81, 84, '81-82, 83 (part), 84 (part)'], [44, 83, 84, '83, 84 (rest)'], [45, 85, 87, '85-86, 87 (part)']]);
+    const index = buildCoverage(rows, [], typed(range(42, 46, 'canon')));
+    expect(at(index, 43).w).toMatchObject({ value: 84, kind: 'open' });
+    expect(at(index, 44).w).toMatchObject({ value: 85, stored: false });
+  });
+  it('saint-seiya 112: ep 111 ends on 61 (ep 112 starts on it), ep 112 has its "tail - …" → 62, nothing stored', () => {
+    const rows = anchors([
+      [111, 60, 61, "60 (Seiya finds Shaina fallen and attacks Poseidon), 61 (opening - Shun's Nebula Stream and Nebula Storm against Sorrento's Dead End Climax)"],
+      [112, 61, 61, "61 (tail - Sorrento felled by the Nebula Storm, Kiki brings the Libra Cloth and the South Atlantic pillar falls; Ikki returns from the Golden Triangle and lands the Hoo Genma Ken), 62 (Kanon's Cape Sounion flashback)"],
+      [113, 62, 64, '62 (the first two Golden Arrow shots), 63, 64 (opening)'],
+    ]);
+    const index = buildCoverage(rows, [], typed(range(110, 114, 'canon')));
+    expect(at(index, 111).w).toMatchObject({ value: 61, kind: 'open' });
+    expect(at(index, 112).w).toMatchObject({ value: 62, stored: false });
+  });
+  it('that-time-i-got-reincarnated-as-a-slime 23: ep 22 "52 (start)", ep 23 "52 (rest: …)" → 53, nothing stored', () => {
+    const rows = anchors([[21, 47, 50, "47 (rest), 48, 49, 50 (start: Mjollmile's restaurant, dark-elf tip)"], [22, 50, 52, '50 (rest: labyrinth/golem), 51, 52 (start)'], [23, 52, 52, "52 (rest: elemental fusions, Chloe's 'hero' spirit), 54 (part: Western Holy Church epilogue tease)"], [25, 40, 40, '40']]);
+    const index = buildCoverage(rows, [], typed({ ...range(21, 25, 'canon'), 24: 'filler' }));
+    expect(at(index, 22).w).toMatchObject({ value: 52, kind: 'open' });
+    expect(at(index, 23).w).toMatchObject({ value: 53, stored: false });
+  });
+  it('beastars 10: "40 (part), 38, 40 (end)" names 40 twice; the closing share decides → 41, nothing stored', () => {
+    const rows = anchors([[9, 33, 36, '33, 34, 35, 36'], [10, 37, 40, '37, 39, 40 (part), 38, 40 (end)'], [12, 44, 48, '44 (2nd half), 45-48, + ending of 53 grafted']]);
+    const index = buildCoverage(rows, [], typed({ ...range(9, 12, 'canon') }));
+    expect(at(index, 10).w).toMatchObject({ value: 41, stored: false });
+  });
+  it('ranking-of-kings: "11 (from the Shadow clan\'s fall)" closes 11 at ep 2, "12 (part: …)" never closes 12, and ep 3\'s "13 (tail)" closes 13', () => {
+    const rows = anchors([
+      [1, 1, 5, "1-2, 3 (part: Domas's past cut), 4 (part: Domas's motivations cut), 5 (start), 8 (Bebin-Kage scene pulled forward), 11 (Bebin's shadow-clan taunt pulled forward)"],
+      [2, 5, 13, "5 (rest), 6 (part: the beating and Apeas's spear), 7 (part: Bojji's attempt at the sword), 8 (part: Kage's pledge of friendship), 11 (from the Shadow clan's fall), 12 (part: the apple and the thief who takes Kage in), 13 (part: the man's death and Kage's wandering)"],
+      [3, 14, 17, '8 (part: the will and the demon), 9-10, 13 (tail), 14-17'],
+    ]);
+    const index = buildCoverage(rows, [{ episode: 1, kind: 'graft', chapters: '8-9 (partial)' }], typed(range(1, 4, 'canon')));
+    expect(at(index, 2).w).toMatchObject({ value: 13, kind: 'open' });
+    expect(index.finishedBy(13, 2)).toEqual([]); expect(index.finishedBy(13, 3)).toContain(3); // finished after ep 3, not before
+    expect(at(index, 3).w.note).toBe('Skips ch 11, 12: 11 previously adapted in ep 2; 12 not adapted in later ep');
+  });
+  it('the three kinds, on stored entries: opening and middle shares hold, closing ones close', () => {
+    const closes = (sentence: string, n: number) => spanReadings(sentence).get(n)?.closes;
+    expect(closes('5 (rest), 6 (part: x)', 5)).toBe(true); expect(closes('5 (rest), 6 (part: x)', 6)).toBe(false);
+    expect(closes('100 (finished from ep 34B), 101', 100)).toBe(true); // kinnikuman 35
+    expect(closes('82, 89 (b), 88, 90 (parts), 91 (b), 92 (a)', 91)).toBe(true); expect(closes('82, 89 (b), 88, 90 (parts), 91 (b), 92 (a)', 92)).toBe(false); // beastars 23
+    expect(closes('189 (remainder; its Hyunckel scenes ran in ep 52)', 189)).toBe(true); // dragon-quest 53
+    expect(closes('213 (tail), 214, 215 (head)', 213)).toBe(true); expect(closes('213 (tail), 214, 215 (head)', 215)).toBe(false); // kingdom 60
+    expect(closes('111, 108 (p.1-9), 107 (p.15-18), 110 (p.18), 112, 113 (p.1-17), 114 (start)', 114)).toBe(false); // oshi-no-ko 33
+    // "from its opening" names the chapter's start (fist-of-the-north-star 134); "the rest of 660 opens ep …" is not a lead word
+    expect(closes("180 (from its opening — Jūkei leaving Leia and Tao to go to Hyoh's palace)", 180)).toBe(false);
+    expect(closes("660 (through Shukaku deflecting the Susanoo sword; the rest of 660 opens ep 393)", 660)).toBe(false);
+  });
+  it('"Part A" / "Part B" names the episode\'s halves, not a share (gintama 111, 120: typed mixed, the chapter in no other episode)', () => {
+    expect(spanContributions('172 (Part B; Part A anime-original)').get(172)).toBe('whole');
+    expect(spanContributions('187 (Part B; Part A anime-original)').get(187)).toBe('whole');
+    expect(spanContributions('63 (part)').get(63)).toBe('part'); // a lower-case part is a share (hunter-x-hunter 42)
   });
 });

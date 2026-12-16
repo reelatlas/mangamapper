@@ -13,7 +13,8 @@
 //
 // FINISHED = substantively adapted (T28): a position (START / END — A10 / A47 already judged it), a bare listing in
 // chapters_adapted, or an `abridged` annotation. A page-ranged or partial listing TOUCHES (the chapter stays open);
-// partial is every share word of the reading brief (SHARE_WORDS / SHARE_LEAD / SCENE_NAMED, amended 2026-12-16);
+// partial is every share word of the reading brief, in three kinds (OPENING / MIDDLE / CLOSING, amended 2026-12-16):
+// a CLOSING share (rest, remainder, end, tail, …) finishes the chapter at its episode, so it never holds an END open;
 // sliver / teaser / recap / flashback / graft / restaging / pulled-forward wording and `recap` / `graft` / `partial`
 // annotations never finish. An unanchored row contributes nothing: unknown is never finished (A14). Watch order is the episode
 // number. Volume-space owners (T24) walk in volumes with the same code. Pure; ONE derivation for the healer, the
@@ -52,16 +53,30 @@ const PARTIAL_WORDS = /\bp\.?\s*\d|\bpp\.?|pages?\b|partial|\bhalf\b|opening|clo
 // the entry's OWN words (ownWords). Before them the walk read "13 (part: the man's death …)" whole (ranking-of-kings 2
 // moved to 14) and "139 (up to the voyage, …)" whole (golden-kamuy 24). Each was held against every stored sentence
 // whose readings' rows say whole (walk_touch_offrows): a word that misread one is narrowed to where it is a share.
-//   - anywhere: a part / parts / partly / pt.N, up to, most, the bulk, cont., a fraction (1/2, 2/3)
-const SHARE_WORDS = /\bpart(?:s|ly)?\b|\bpt\.?\s*\d|\bup to\b|\bmost\b|\bbulk\b|\bcont\b|(?<![\d/])[1-9]\/[1-9](?![\d/])/i;
-//   - as the entry's first word only, since inside a description they name something else ("to start the Living Corpse
-//     Reincarnation", "the Dead End Symphony", "eighth tail", "emerges from the incense burner"): rest / the rest, from
-//     (the brief's "from" on a first chapter, also after "ch N"), start, end, head, tail (the scrap words of an edge),
-//     "finished from ep N" anywhere, and an `a` or `b` standing alone (a chapter's half)
-const SHARE_LEAD = /^(?:ch\.?\s*\d+\s+)?(?:(?:the\s+)?rest|from|start|end|head|tail)(?![\w-])|\bfinished from\b|^[ab]$/i;
-//   - a NAMED scene: the entry's first phrase is a scene ("one scene", "final scenes", "scene: Ogata hands Hijikata the
-//     Barato skin"); a scene a description mentions on its way ("… the arm-severing scene is ch 345's own material") is not
+// THREE KINDS (C1, 2026-12-16): an OPENING share and a MIDDLE (or unsized) share touch the chapter and leave it open; a
+// CLOSING share says the chapter's remainder is adapted here, so nothing is pending after it and it FINISHES the chapter
+// at this episode (closesChapter; C1 opens an END only "while a later first-time remainder is pending"). The brief sorts
+// them: on a span, "cont., rest, remainder, from" sit on the FIRST chapter (the one a previous episode began) and "part,
+// first half, up to, begun" on the LAST; its edge scraps are a head, an opening, start of (the chapter's start) and a
+// tail, end of (its end); "an a or b after the number" is a chapter's first or second half.
+// A word inside a description names something else ("to start the Living Corpse Reincarnation", "the Dead End Symphony",
+// "eighth tail", "emerges from the incense burner"), so the lead words are read as the entry's first word only.
+//   - OPENING: up to (anywhere); start, head, a lone `a` (first word). With them the walk's older opening, first, start of.
+const OPENING_ANY = /\bup to\b/i;
+const OPENING_LEAD = /^(?:ch\.?\s*\d+\s+)?(?:start|head)(?![\w-])|^a$/i;
+//   - MIDDLE or unsized: a part / parts / partly / pt.N, most, the bulk, cont. (anywhere); a NAMED scene: the entry's
+//     first phrase is a scene ("one scene", "final scenes", "scene: Ogata hands Hijikata the Barato skin"), never a scene
+//     a description mentions on its way ("… the arm-severing scene is ch 345's own material"). "cont." is the brief's
+//     first-chapter word, kept unsized: it says the chapter was begun before, not that it ends here.
+const MIDDLE_ANY = /\bpart(?:s|ly)?\b|\bpt\.?\s*\d|\bmost\b|\bbulk\b|\bcont\b/i;
 const SCENE_NAMED = /^[^,;:—–()]*\bscenes?\s*(?:$|[,;:—–]|-\s)/i;
+//   - CLOSING: rest / the rest, remainder, end (and end of), tail, from (first word; not "from its opening", which names
+//     the chapter's start: fist-of-the-north-star 134, "180 (from its opening — …; its closing Kaioh-debut p…"),
+//     "finished from ep N" (anywhere), a lone `b`.
+const CLOSING = /^(?:ch\.?\s*\d+\s+)?(?:(?:the\s+)?(?:rest|remainder)|end|tail|from(?!\s+(?:its|the)\s+(?:opening|start|beginning)))(?![\w-])|\bfinished from\b|^b$/i;
+// A fraction ("288(1/2)", "190(2/5)") sizes an amount, never a place in the chapter: gintama 34 and 35 both store
+// "86(1/2)", the two halves of one chapter, and reading either as the chapter's opening would hold 86 open after both.
+// It stays as the walk read it before (whole), its rows listed by walk_touch_offrows.
 // a MOVED piece is read as SCRAP reads a relocated or grafted one (never): "pulled forward" ("8 (Bebin-Kage scene pulled
 // forward)"), unless the same clause names another episode or chapter as what was pulled ("… which ep 149 pulled forward"
 // on fist-of-the-north-star 150, "possibly ch 17 'Camp' pulled forward" on heavens-lost-property 5). Not "moved"
@@ -77,12 +92,18 @@ const ownWords = (qualifier: string): string =>
   qualifier.replace(/^\(\s*/, '').replace(/\)\s*$/, '')
     .replace(/(?<!\w)['‘"“][^'’"”]*['’"”](?!\w)/g, ' ')
     .replace(/\+[^;]*/g, ' ')
+    .replace(EPISODE_HALF, ' ')
     .trim();
-/** the entry's own words say a part of its chapter (C2): the walk's partial words, or the share words above */
+/** "Part A" / "Part B" (a capital P and one capital letter) names the EPISODE's halves, not a share of the chapter: gintama
+ * 111 "172 (Part B; Part A anime-original)" and 120 "187 (…)", both typed mixed, 172 and 187 named by no other episode */
+const EPISODE_HALF = /\bPart [A-Z]\b(?:\s+anime-original)?/g;
+/** the entry's own words say a part of its chapter (C2): the walk's partial words, or an opening, middle or closing share */
 const saysPart = (qualifier: string): boolean => {
   const own = ownWords(qualifier);
-  return PARTIAL_WORDS.test(qualifier) || SHARE_WORDS.test(own) || SHARE_LEAD.test(own) || SCENE_NAMED.test(own);
+  return PARTIAL_WORDS.test(qualifier) || OPENING_ANY.test(own) || OPENING_LEAD.test(own) || MIDDLE_ANY.test(own) || SCENE_NAMED.test(own) || CLOSING.test(own);
 };
+/** a CLOSING share (C1, 2026-12-16): the chapter's remainder is adapted here, nothing of it is pending */
+const saysClose = (qualifier: string): boolean => CLOSING.test(ownWords(qualifier));
 /** the widest range a sentence's entry may name and still be read as chapters (one constant, shared with lib/episode-chapters-convert.ts: P2) */
 export const WIDEST_RANGE = 400;
 const rank = (t: Touch): number => (t === 'whole' ? 2 : t === 'part' ? 1 : 0);
@@ -103,12 +124,14 @@ export function spanContributions(chaptersAdapted: string | null | undefined): M
 }
 
 /** the same reading with the segment that set each unit's touch (the census names the words it read: walk_touch_offrows) */
-export function spanReadings(chaptersAdapted: string | null | undefined): Map<number, { touch: Touch; segment: string }> {
-  const out = new Map<number, { touch: Touch; segment: string }>();
+export function spanReadings(chaptersAdapted: string | null | undefined): Map<number, { touch: Touch; segment: string; closes: boolean }> {
+  const out = new Map<number, { touch: Touch; segment: string; closes: boolean }>();
   let seg = '';
-  const put = (n: number, t: Touch) => {
+  // a unit written twice keeps the stronger touch; of two parts, a CLOSING one decides (beastars 10: "40 (part), 38, 40 (end)")
+  const put = (n: number, t: Touch, closes = false) => {
     const prev = out.get(n);
-    if (prev === undefined || rank(t) > rank(prev.touch)) out.set(n, { touch: t, segment: seg });
+    if (prev === undefined || rank(t) > rank(prev.touch)) out.set(n, { touch: t, segment: seg, closes });
+    else if (rank(t) === rank(prev.touch) && closes && !prev.closes) out.set(n, { touch: t, segment: seg, closes });
   };
   for (seg of allSegments(chaptersAdapted)) {
     const head = seg.replace(/\(.*$/, '').trim();
@@ -139,7 +162,8 @@ export function spanReadings(chaptersAdapted: string | null | undefined): Map<nu
     const single = head.match(/^(?:[A-Za-z][\w'’.-]*\s+)?(\d+)(?:\.\d+)?$/);
     if (single) {
       const n = Number(single[1]);
-      put(n, qualifier && !WHOLE_WORDS.test(qualifier) && saysPart(qualifier) ? 'part' : 'whole');
+      const part = !!qualifier && !WHOLE_WORDS.test(qualifier) && saysPart(qualifier);
+      put(n, part ? 'part' : 'whole', part && saysClose(qualifier));
       continue;
     }
     for (const n of ints(head)) put(n, 'part'); // prose, 'Scene 3', 'B5 …': touched at most
@@ -170,7 +194,8 @@ export function annotationChapters(chapters: string | null | undefined): number[
   return [...out].sort((x, y) => x - y);
 }
 
-type Contribution = { episode: number; touch: Touch; isStart: boolean; isEnd: boolean };
+/** closes: a CLOSING share of the chapter here (C1, 2026-12-16): it finishes the chapter at this episode */
+type Contribution = { episode: number; touch: Touch; isStart: boolean; isEnd: boolean; closes: boolean };
 
 export type CoverageIndex = {
   /** the anchored canon / mixed rows in watch order */
@@ -234,7 +259,8 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
   const byChapter = new Map<number, Contribution[]>();
   let prev: CoverageAnchor | null = null;
   for (const r of rows) {
-    const span = spanContributions(r.chapters_adapted);
+    const readings = spanReadings(r.chapters_adapted);
+    const span = new Map([...readings].map(([n, x]) => [n, x.touch]));
     const end = Number(r.chapter);
     let start = r.start_chapter == null ? null : Number(r.start_chapter);
     // D (RM58, Sean 2026-12-13: "a row that stores its last chapter alone — both use the one working"): a row that
@@ -259,12 +285,13 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
     // partial / graft / recap, which TOUCH the chapters they name and WIN — covered means finished, not touched, and an
     // explicit partial on the END keeps it open
     const anns = [...(annByEp.get(r.episode) ?? [])].sort((x, y) => (ANNOTATION_TOUCH[x.kind] === 'whole' ? 0 : 1) - (ANNOTATION_TOUCH[y.kind] === 'whole' ? 0 : 1));
+    const annotated = new Set<number>();
     for (const a of anns) {
       const t = ANNOTATION_TOUCH[a.kind];
       if (!t) continue;
       for (const c of annotationChapters(a.chapters)) {
         if (t === 'whole') { if (span.get(c) === 'part') span.set(c, 'whole'); }
-        else if (span.get(c) !== 'never') span.set(c, t);
+        else if (span.get(c) !== 'never') { span.set(c, t); annotated.add(c); }
       }
     }
     // A47: the END is the last chapter the episode adapted substantively — a chapter listed ABOVE it is a tail the next
@@ -272,7 +299,10 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
     for (const [c, t] of span) if (c > end && t === 'whole') span.set(c, 'part');
     listedOf.set(r.episode, span);
     for (const [c, touch] of span) {
-      byChapter.set(c, [...(byChapter.get(c) ?? []), { episode: r.episode, touch, isStart: c === start, isEnd: c === end }]);
+      // a CLOSING share finishes the chapter here, unless an annotation re-read it (partial / graft / recap win) or it sits
+      // above the END (A47: never finished here)
+      const closes = touch === 'part' && c <= end && !!readings.get(c)?.closes && readings.get(c)?.touch === 'part' && !annotated.has(c);
+      byChapter.set(c, [...(byChapter.get(c) ?? []), { episode: r.episode, touch, isStart: c === start, isEnd: c === end, closes }]);
     }
   }
   for (const list of byChapter.values()) list.sort((x, y) => x.episode - y.episode);
@@ -285,16 +315,18 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
     if (g && g.start_chapter != null && Number(g.start_chapter) === end && g.episode > episode) return true;
     // (b) the span marks the END page-partial and no other row at or before `episode` finishes it
     const own = listedOf.get(row.episode)?.get(end);
+    // (C1, 2026-12-16) a CLOSING share of the END here, or at or before `episode` elsewhere, leaves nothing pending
     if (own === 'part') {
+      if ((byChapter.get(end) ?? []).some((k) => k.episode === row.episode && k.closes)) return false;
       const others = (byChapter.get(end) ?? []).filter((k) => k.episode !== row.episode && k.episode <= episode);
-      return !others.some((k) => k.touch === 'whole' || k.isStart);
+      return !others.some((k) => k.touch === 'whole' || k.isStart || k.closes);
     }
     return false;
   };
   const finishedBy = (chapter: number, episode: number): number[] =>
     (byChapter.get(chapter) ?? []).filter((k) => {
       if (k.episode > episode) return false;
-      if (k.touch === 'whole' || k.isStart) return true;
+      if (k.touch === 'whole' || k.isStart || k.closes) return true;
       if (k.isEnd) { const r = rowOf.get(k.episode); return !!r && !endOpenAt(r, episode); }
       return false;
     }).map((k) => k.episode);
@@ -302,7 +334,7 @@ export function buildCoverage(anchors: CoverageAnchor[], annotations: CoverageAn
   const finishedLaterBy = (chapter: number, episode: number): number | null => {
     for (const k of byChapter.get(chapter) ?? []) {
       if (k.episode <= episode) continue;
-      if (k.touch === 'whole' || k.isStart || k.isEnd) return k.episode;
+      if (k.touch === 'whole' || k.isStart || k.isEnd || k.closes) return k.episode;
     }
     return null;
   };
