@@ -15,6 +15,7 @@
 // the check over two folders. Nothing here writes the table: lib/episode-chapters-write.ts does.
 import {
   NO_SENTENCE,
+  UNKNOWN_WRITER,
   WAIT_ORDER,
   WORK_NOT_STORED,
   chaptersNamedAnywhere,
@@ -36,10 +37,11 @@ import {
 
 // ————————————————————————————————— the packet
 
-/** the reasons a list is read for: every wait reason of the converter but a list with no sentence (nothing to read)
- * and one whose source is not counted in chapters (it waits for RM80, my ruling on which work its numbers count in;
+/** the reasons a list is read for: every wait reason of the converter but a list with no sentence (nothing to read),
+ * one whose writer is outside the table's words (it cannot be turned into rows; the index counts it), and one whose
+ * source is not counted in chapters (it waits for RM80, my ruling on which work its numbers count in;
  * buildPackets leaves out every other list of such a series too) */
-export const PACKET_REASONS: readonly WaitReason[] = WAIT_ORDER.filter((r) => r !== NO_SENTENCE && r !== WORK_NOT_STORED);
+export const PACKET_REASONS: readonly WaitReason[] = WAIT_ORDER.filter((r) => r !== NO_SENTENCE && r !== UNKNOWN_WRITER && r !== WORK_NOT_STORED);
 
 /** a position beside the list (one of the two before or after it), or one that holds it (a partner) */
 export type PacketPosition = { episode: number; episode_type: string | null; sentence: string | null; start: number | null; end: number | null };
@@ -76,6 +78,9 @@ export type PacketIndex = {
   by_reason: Record<string, number>;
   every_series: PacketIndexSeries[];
   left_out_work_not_stored: { series_id: string; lists: number }[];
+  /** lists whose position's writer is outside the table's words (unknown_writer): no packet entry, since no row can be
+   * written for them; counted here so none is dropped silently */
+  left_out_unknown_writer: number;
 };
 
 /** what the packets are made from: the four tables, as read */
@@ -121,6 +126,7 @@ export function buildPackets(src: PacketSource, only?: ReadonlySet<string>): { p
 
   const packets: Packet[] = [];
   const leftOut: PacketIndex['left_out_work_not_stored'] = [];
+  let unknownWriter = 0;
   for (const id of [...bySeries.keys()].sort()) {
     if (only && !only.has(id)) continue;
     const eps = episodesOf.get(id) ?? new Map<number, { title: string | null; type: string }>();
@@ -138,6 +144,7 @@ export function buildPackets(src: PacketSource, only?: ReadonlySet<string>): { p
     const position = (p: ConvertPosition): PacketPosition => ({ episode: p.episode, episode_type: eps.get(p.episode)?.type ?? null, sentence: p.chapters_adapted, start: p.start_chapter, end: p.chapter });
     const lists: PacketList[] = [];
     for (const l of conv.lists) {
+      if (l.wait === UNKNOWN_WRITER && l.sentence !== null) unknownWriter++;
       if (!l.wait || !PACKET_REASONS.includes(l.wait) || l.sentence === null) continue;
       const i = at.get(l.episode)!, p = ordered[i];
       lists.push({
@@ -159,7 +166,7 @@ export function buildPackets(src: PacketSource, only?: ReadonlySet<string>): { p
     if (lists.length) packets.push({ series_id: id, title: seriesOf.get(id)?.title ?? null, source_type: seriesOf.get(id)?.source_type ?? null, lists });
   }
   const zero = () => Object.fromEntries(PACKET_REASONS.map((r) => [r, 0])) as Record<string, number>;
-  const index: PacketIndex = { series: packets.length, lists: 0, by_reason: zero(), every_series: [], left_out_work_not_stored: leftOut };
+  const index: PacketIndex = { series: packets.length, lists: 0, by_reason: zero(), every_series: [], left_out_work_not_stored: leftOut, left_out_unknown_writer: unknownWriter };
   for (const pk of packets) {
     const by = zero();
     for (const l of pk.lists) { by[l.wait]++; index.by_reason[l.wait]++; }
@@ -174,7 +181,8 @@ export function buildPackets(src: PacketSource, only?: ReadonlySet<string>): { p
 export const READING_OUTCOMES = ['rows', 'needs_research'] as const;
 export type ReadingOutcome = (typeof READING_OUTCOMES)[number];
 export type ReadingRow = {
-  chapter: number;
+  /** null only on a row counted in volumes: `volume` set, and the sentence writes it after a volume word */
+  chapter: number | null;
   extent: EpisodeChapterExtent;
   pages_from: number | null;
   pages_to: number | null;
@@ -183,7 +191,7 @@ export type ReadingRow = {
   work: string | null;
   volume: number | null;
   note: string | null;
-  /** the exact stretch of the sentence the row was read from */
+  /** the exact stretch of the sentence the row was read from: it holds the row's chapter (or its volume) as written */
   read_from: string;
 };
 export type ReadingList = {
@@ -193,34 +201,56 @@ export type ReadingList = {
   outcome: ReadingOutcome;
   /** in the list's order: `seq` is made from it */
   rows: ReadingRow[];
-  /** a chapter the sentence mentions that this episode does not adapt */
-  left_out: { chapter: number; why: string }[];
+  /** a chapter the sentence mentions that this episode does not adapt; `work` where it is another work's chapter */
+  left_out: { chapter: number; why: string; work?: string | null }[];
   question: string | null;
   remark: string | null;
 };
 export type Reading = { series_id: string; lists: ReadingList[] };
 
+/** the fields of the contract, at each level: any other field fails the reading, by name */
+const READING_FIELDS = ['series_id', 'lists'];
+const LIST_FIELDS = ['episode', 'sentence', 'outcome', 'rows', 'left_out', 'question', 'remark'];
+const ROW_FIELDS = ['chapter', 'extent', 'pages_from', 'pages_to', 'reshown', 'first_episode', 'work', 'volume', 'note', 'read_from'];
+const LEFT_OUT_FIELDS = ['chapter', 'why', 'work'];
+
 // ————————————————————————————————— what a sentence could name
 
-/** the chapters a sentence could name, the check's two sides. `could(c)`: chaptersNamedAnywhere of the sentence (the
- * converter's greedy reading, imported, never copied), together with every whole number inside a span the sentence
- * writes (`12-15`, with a hyphen, an en or an em dash: 12, 13, 14, 15) and every number with a decimal it writes out
- * (`34.5`). `named`: the numbers the sentence writes, and the whole numbers inside its spans, that the greedy reading
- * names: each must be a row or be left out with a why. So a page list the greedy reading sets aside (`p.10-19`) may be
- * read but need not be answered, and a number it names that is not a chapter (`last 5 pages`, `S1`) must be */
+const NUMBER = String.raw`\d+(?:\.\d+)?`;
+/** every number written, whole: `34.5` is one number, `p.10` writes 10 */
+const WRITTEN = new RegExp(NUMBER, 'g');
+/** a span written: two numbers joined by a hyphen, an en or an em dash, at most one parenthesis between the first and
+ * the dash (`12-15`, `24 (2nd half)-28`); never starting inside a number */
+const SPAN = new RegExp(String.raw`(?<!\d)(?<!\d\.)(${NUMBER})(?:\s*\([^()]*\))?\s*[-–—]\s*(${NUMBER})`, 'g');
+/** a volume number written after a volume word: `vol 2`, `vol.2`, `volume 2`, or a `v` touching it (`v1`) */
+const VOLUME = /(?:\b(?:vol\.?|volume)\s*|\bv)(\d+)(?!\d)/gi;
+
+const spansOf = (s: string) => [...s.matchAll(SPAN)].map((m) => [Number(m[1]), Number(m[2])] as const);
+const numbersOf = (s: string) => (s.match(WRITTEN) ?? []).map(Number);
+/** the volume numbers a sentence writes after a volume word */
+export const volumesWritten = (s: string): Set<number> => new Set([...s.matchAll(VOLUME)].map((m) => Number(m[1])));
+/** a stretch holds a chapter as the sentence writes it: the number itself, or a span whose ends enclose it */
+export const holdsNumber = (stretch: string, n: number): boolean =>
+  numbersOf(stretch).includes(n) || spansOf(stretch).some(([a, b]) => a <= n && n <= b);
+
+/** the chapters a sentence could name, the check's two sides (the session's decisions of 2026-12-16 on the blind read).
+ * `could(c)`: a whole number is one chaptersNamedAnywhere names (the converter's greedy reading, imported, never
+ * copied) or one inside a span both of whose ends it names, so a span of pages counts for nothing and
+ * `24 (2nd half)-28` could name 25 to 27; a number that is not whole only where the sentence writes it out (`34.5`).
+ * `named`: the numbers the sentence writes, and the whole numbers inside such spans, that the greedy reading names:
+ * each must be a row or be left out with a why. So a number it names that is not a chapter (`last 5 pages`, `S1`)
+ * must be answered */
 export function couldName(sentence: string): { could: (chapter: number) => boolean; named: number[] } {
   const greedy = chaptersNamedAnywhere(sentence);
-  const written = new Set<number>(), inSpans = new Set<number>(), decimals = new Set<number>();
-  for (const m of sentence.matchAll(/(\d+(?:\.\d+)?)(?:\s*[-–—]\s*(\d+(?:\.\d+)?))?/g)) {
-    const ends = m[2] === undefined ? [m[1]] : [m[1], m[2]];
-    for (const t of ends) { written.add(Number(t)); if (t.includes('.')) decimals.add(Number(t)); }
-    if (m[2] !== undefined) {
-      const a = Number(m[1]), b = Number(m[2]);
-      for (let n = Math.ceil(a); n <= Math.floor(b); n++) inSpans.add(n);
-    }
+  const written = numbersOf(sentence);
+  const decimals = new Set(written.filter((n) => !Number.isInteger(n)));
+  const inSpans = new Set<number>();
+  for (const [a, b] of spansOf(sentence)) {
+    if (!greedy.has(a) || !greedy.has(b)) continue;
+    for (let n = Math.ceil(a); n <= Math.floor(b); n++) inSpans.add(n);
   }
   const named = [...new Set([...written, ...inSpans])].filter((c) => greedy.has(c)).sort((x, y) => x - y);
-  return { could: (c) => greedy.has(c) || inSpans.has(c) || decimals.has(c), named };
+  return { could: (c) => (Number.isInteger(c) ? greedy.has(c) || inSpans.has(c) : decimals.has(c)), named };
 }
 
 // ————————————————————————————————— the check
@@ -230,41 +260,58 @@ export type ListCheck = { episode: number | null; failures: string[] };
  * packet does not hold */
 export type ReadingCheck = { series_id: string; failures: string[]; lists: ListCheck[]; ok: boolean };
 
+/** the integer column's bound: every whole-number field is below it */
+const INT_LIMIT = 2 ** 31;
 const isObj = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v);
 const isInt = (v: unknown): v is number => typeof v === 'number' && Number.isInteger(v);
 const isNum = (v: unknown): v is number => typeof v === 'number' && Number.isFinite(v);
+/** a whole number from `min` up, below the integer column's bound */
+const isWhole = (v: unknown, min: number): v is number => isInt(v) && v >= min && v < INT_LIMIT;
 const nullOr = (v: unknown, ok: (x: unknown) => boolean) => v === null || ok(v);
 const text = (v: unknown): v is string => typeof v === 'string' && v.trim() !== '';
+const BELOW = '2,147,483,648';
+const extraFields = (o: Record<string, unknown>, fields: string[], where: string) =>
+  Object.keys(o).filter((k) => !fields.includes(k)).map((k) => `${where}: the field ${JSON.stringify(k)} is not in the contract; remove it (anything to say goes in remark)`);
 
 /** one row of a list: every field of the contract, each held to the column it lands in */
 function rowFailures(row: unknown, n: number, list: PacketList): string[] {
   const at = `row ${n}`;
   if (!isObj(row)) return [`${at} is not an object: write each row as { chapter, extent, pages_from, pages_to, reshown, first_episode, work, volume, note, read_from }`];
-  const out: string[] = [];
-  const c = row.chapter;
-  const me = isNum(c) ? `${at} (chapter ${c})` : at;
-  if (!isNum(c)) out.push(`${at}: chapter must be a number (10.5 is allowed), not ${JSON.stringify(c)}`);
+  const c = row.chapter, v = row.volume;
+  const me = isNum(c) ? `${at} (chapter ${c})` : c === null && isInt(v) ? `${at} (volume ${v})` : at;
+  const out: string[] = extraFields(row, ROW_FIELDS, me);
+  if (c === null) {
+    if (!isWhole(v, 0)) out.push(`${at}: chapter is null, so the row is counted in volumes and needs its volume number`);
+    else if (!volumesWritten(list.sentence).has(v)) out.push(`${me}: the sentence writes no volume ${v} after a volume word (vol, vol., volume, v); a row counted in volumes holds only a volume its words name`);
+  } else if (!isNum(c)) out.push(`${at}: chapter must be a number (10.5 is allowed), or null on a row counted in volumes, not ${JSON.stringify(c)}`);
   if (!isEpisodeChapterExtent(row.extent)) out.push(`${me}: extent ${JSON.stringify(row.extent)} is not one of ${EPISODE_CHAPTER_EXTENTS.join(', ')}`);
   for (const k of ['pages_from', 'pages_to'] as const) {
-    if (!nullOr(row[k], (x) => isInt(x) && x >= 1)) out.push(`${me}: ${k} must be a whole page number of 1 or more, or null, not ${JSON.stringify(row[k])}`);
+    if (!nullOr(row[k], (x) => isWhole(x, 1))) out.push(`${me}: ${k} must be a whole page number from 1 up, below ${BELOW}, or null, not ${JSON.stringify(row[k])}`);
   }
-  if (isInt(row.pages_from) && isInt(row.pages_to) && row.pages_from >= 1 && row.pages_to >= 1 && row.pages_from > row.pages_to) out.push(`${me}: pages_from ${row.pages_from} is after pages_to ${row.pages_to}; write the pages in order`);
+  if (isWhole(row.pages_from, 1) && isWhole(row.pages_to, 1) && row.pages_from > row.pages_to) out.push(`${me}: pages_from ${row.pages_from} is after pages_to ${row.pages_to}; write the pages in order`);
+  if (row.extent === 'whole' && (row.pages_from != null || row.pages_to != null)) out.push(`${me}: a row with pages is not whole; give the extent that says how much (partially_adapted, few_pages, shortened, moved_scene)`);
   if (typeof row.reshown !== 'boolean') out.push(`${me}: reshown must be true or false`);
-  if (!nullOr(row.first_episode, isInt)) out.push(`${me}: first_episode must be a whole episode number or null`);
+  if (!nullOr(row.first_episode, (x) => isWhole(x, 1))) out.push(`${me}: first_episode must be a whole episode number from 1 up, below ${BELOW}, or null`);
   else if (row.first_episode !== null && row.reshown !== true) out.push(`${me}: first_episode is set but reshown is not true; a first episode is named only for a chapter shown again`);
-  else if (isInt(row.first_episode) && row.first_episode >= list.episode) out.push(`${me}: first_episode ${row.first_episode} is not before this episode (${list.episode}); it names the earlier episode that first showed the chapter`);
+  else if (isInt(row.first_episode) && row.first_episode >= list.episode) out.push(`${me}: first_episode ${row.first_episode} is not before this episode (${list.episode}); it names an earlier episode, 1 to ${list.episode - 1}`);
   if (!nullOr(row.work, text)) out.push(`${me}: work must be the other work's name, or null for the series' own source (never an empty string)`);
-  if (!nullOr(row.volume, isInt)) out.push(`${me}: volume must be a whole number or null`);
+  if (c !== null && !nullOr(v, (x) => isWhole(x, 0))) out.push(`${me}: volume must be a whole number below ${BELOW}, or null`);
   if (!nullOr(row.note, text)) out.push(`${me}: note must be words or null (never an empty string)`);
   if (!text(row.read_from)) out.push(`${me}: read_from must be the stretch of the sentence the row was read from`);
   else if (!list.sentence.includes(row.read_from)) out.push(`${me}: read_from ${JSON.stringify(row.read_from)} is not a stretch of the sentence; copy it from the sentence exactly`);
-  if (isNum(c) && !couldName(list.sentence).could(c)) out.push(`${me}: the sentence does not write chapter ${c}; a row holds only a chapter its words name`);
+  else if (isNum(c) && !holdsNumber(row.read_from, c)) out.push(`${me}: read_from ${JSON.stringify(row.read_from)} does not hold chapter ${c}; it is the stretch that writes the chapter, the number itself or a span that encloses it`);
+  else if (c === null && isInt(v) && !numbersOf(row.read_from).includes(v)) out.push(`${me}: read_from ${JSON.stringify(row.read_from)} does not hold volume ${v}; it is the stretch that writes the volume`);
+  if (isNum(c) && !couldName(list.sentence).could(c)) {
+    out.push(Number.isInteger(c)
+      ? `${me}: the sentence does not name chapter ${c}; a row holds only a chapter its words name (a page span names no chapter)`
+      : `${me}: the sentence does not write ${c} out; a chapter that is not a whole number is only one the sentence writes`);
+  }
   return out;
 }
 
 /** one list of the reading, against the packet's list */
 function listFailures(answer: Record<string, unknown>, list: PacketList): string[] {
-  const out: string[] = [];
+  const out: string[] = extraFields(answer, LIST_FIELDS, 'the list');
   if (answer.sentence !== list.sentence) out.push(`sentence differs from the packet's; copy it character for character: ${JSON.stringify(list.sentence)}`);
   const outcome = answer.outcome;
   if (!(READING_OUTCOMES as readonly unknown[]).includes(outcome)) out.push(`outcome ${JSON.stringify(outcome)} is not one of ${READING_OUTCOMES.join(', ')}`);
@@ -283,24 +330,30 @@ function listFailures(answer: Record<string, unknown>, list: PacketList): string
   if (answer.question !== null && answer.question !== undefined) out.push('a list answered with rows has no question (null); if a question remains, answer needs_research instead');
   rows.forEach((r, k) => out.push(...rowFailures(r, k + 1, list)));
   const { could, named } = couldName(list.sentence);
-  const rowChapters = new Set(rows.filter(isObj).map((r) => r.chapter).filter(isNum));
+  const asRows = rows.filter(isObj);
+  const rowChapters = new Set(asRows.map((r) => r.chapter).filter(isNum));
   const leftChapters = new Set<number>();
   leftOut.forEach((x, k) => {
-    if (!isObj(x) || !isNum(x.chapter)) { out.push(`left_out ${k + 1}: write it as { "chapter": <number>, "why": "<words>" }`); return; }
-    if (!text(x.why)) out.push(`left_out chapter ${x.chapter}: say why the episode leaves it out`);
-    if (!could(x.chapter)) out.push(`left_out chapter ${x.chapter}: the sentence does not write it; left_out holds only a chapter the sentence mentions`);
-    if (rowChapters.has(x.chapter)) out.push(`chapter ${x.chapter} is both a row and left out; it is one or the other`);
+    if (!isObj(x) || !isNum(x.chapter)) { out.push(`left_out ${k + 1}: write it as { "chapter": <number>, "why": "<words>" }, with "work" where it is another work's chapter`); return; }
+    const where = `left_out chapter ${x.chapter}`;
+    out.push(...extraFields(x, LEFT_OUT_FIELDS, where));
+    if (!text(x.why)) out.push(`${where}: say why the episode leaves it out`);
+    if (x.work !== undefined && !nullOr(x.work, text)) out.push(`${where}: work must be the other work's name, or left out for the series' own source`);
+    if (!could(x.chapter)) out.push(`${where}: the sentence does not name it; left_out holds only a chapter the sentence mentions`);
+    const work = x.work ?? null;
+    if (asRows.some((r) => r.chapter === x.chapter && (r.work ?? null) === work)) out.push(`chapter ${x.chapter}${work === null ? '' : ` of ${work}`} is both a row and left out; it is one or the other`);
     leftChapters.add(x.chapter);
   });
   const missing = named.filter((c) => !rowChapters.has(c) && !leftChapters.has(c));
   if (missing.length) out.push(`the sentence names ${missing.join(', ')}, neither a row nor left out; make each a row, or put it in left_out with a why (a page count, a season, an episode: say so)`);
-  // the same chapter twice: only where the two rows differ in pages, extent or reshown
+  // the same chapter twice: only where the two rows differ in pages, extent, reshown, first_episode or work
   const seen = new Map<string, number>();
   rows.forEach((r, k) => {
-    if (!isObj(r) || !isNum(r.chapter)) return;
-    const key = JSON.stringify([r.work ?? null, r.chapter, r.pages_from ?? null, r.pages_to ?? null, r.extent, r.reshown]);
+    if (!isObj(r) || !(isNum(r.chapter) || r.chapter === null)) return;
+    const unit = r.chapter === null ? ['volume', r.volume ?? null] : ['chapter', r.chapter];
+    const key = JSON.stringify([r.work ?? null, ...unit, r.pages_from ?? null, r.pages_to ?? null, r.extent, r.reshown, r.first_episode ?? null]);
     const first = seen.get(key);
-    if (first !== undefined) out.push(`rows ${first} and ${k + 1} are chapter ${r.chapter} twice with the same pages, extent and reshown; merge them, or write the pages that tell them apart`);
+    if (first !== undefined) out.push(`rows ${first} and ${k + 1} are ${unit.join(' ')} twice with the same pages, extent, reshown, first_episode and work; merge them, or write what tells them apart`);
     else seen.set(key, k + 1);
   });
   return out;
@@ -313,13 +366,15 @@ export function checkReading(packet: Packet, reading: unknown): ReadingCheck {
   const of = new Map(packet.lists.map((l, k) => [l.episode, k]));
   const done = (): ReadingCheck => ({ series_id: packet.series_id, failures, lists, ok: !failures.length && lists.every((l) => !l.failures.length) });
   if (!isObj(reading)) { failures.push('the reading is not an object { series_id, lists }'); return done(); }
+  failures.push(...extraFields(reading, READING_FIELDS, 'the reading'));
   if (reading.series_id !== packet.series_id) failures.push(`series_id ${JSON.stringify(reading.series_id)} is not the packet's ${JSON.stringify(packet.series_id)}`);
   if (!Array.isArray(reading.lists)) { failures.push('lists must be a list, one answer a list of the packet'); return done(); }
   const answered = new Set<number>();
   reading.lists.forEach((a: unknown, k: number) => {
     const ep = isObj(a) ? a.episode : undefined;
-    const i = isInt(ep) ? of.get(ep) : undefined;
     if (!isObj(a) || !isInt(ep)) { lists.push({ episode: null, failures: [`answer ${k + 1} has no episode number; each answer names the episode of a list in the packet`] }); return; }
+    if (!isWhole(ep, 0)) { lists.push({ episode: ep, failures: [`answer ${k + 1}: episode ${ep} is not a whole number from 0 up, below ${BELOW}`] }); return; }
+    const i = of.get(ep);
     if (i === undefined) { lists.push({ episode: ep, failures: [`episode ${ep} is not a list of the packet; answer only the packet's lists`] }); return; }
     if (answered.has(ep)) { lists[i].failures.push(`episode ${ep} is answered twice; answer each list once`); return; }
     answered.add(ep);
@@ -367,7 +422,8 @@ export type ReadingStoredRow = {
   seq: number;
   work: string | null;
   volume: number | null;
-  chapter: number;
+  /** null only on a row counted in volumes */
+  chapter: number | null;
   extent: EpisodeChapterExtent;
   pages_from: number | null;
   pages_to: number | null;
