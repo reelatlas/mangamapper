@@ -680,3 +680,16 @@ are written as a measured presumption, stored and shown as worked out (case 9).
 
 **For the next brief** (decision 35): a note stored on another episode that names this episode counts here; the
 packets carry it as `partner_notes`.
+
+### The converter's second round, landed; its dry run for my call 26 (2026-12-16, 06:26 UTC; nothing written)
+
+| piece | calls | tokens | what came back | then |
+|---|---|---|---|---|
+| builder P, rules 27 to 31 and 33 | 64 | 0.28 M | six commits; on the dumps 396 of the 603 convert | two faults it raised itself in the rules as briefed: a stray chapter hid a real boundary (30 lists); a later list's real adaptation was a moved scene because an earlier list's flash-forward named the chapter first (6) |
+| fix round 1, decisions A and B | 23 | | `bba0718f`, `4360977e`: 391 convert; seams 30 to 2, moved scenes on an earlier stray 6 to 0 | a blind read (Opus, 11 calls, 0.11 M), cases run against the branch: merge after a fix. The edge was taken by arithmetic and not by rank (`10, 12` then `10, 12-13`); a derived list above its stored END was converted and then rejected by the proof; a researched range was ignored on one side of a pair; the new checks judged first-round rows; no check compared the rounds |
+| fix round 2, decisions C to H | 23 | | `df405de5`: the edge by rank; a derived list above its END waits; rule 28 with a derived neighbor; rule 27 only inside a researched range; adjacency skips filler rows; the first round held row for row | a second blind read (Opus, 13 calls, 0.12 M): all six faults closed, 21 new cases hold, 39,000 fuzzed series with 0 first-round lists changed and 0 check failures; two gaps in the proof (no check on certainty or the writer; three checks that cannot fire alone) |
+| fix round 3, decisions I and J | 6 | 0.41 M in all | `effcf614`: a check on who wrote each row and how sure; the three redundant checks labeled with the checks that also hold them | merged `4dee1f1a`; bundles `2c4b8f59` (lib hash `ad71b21b4eca…`); the system census OK; deployed 06:25:45 to 06:26:01, run 4231 ok; `main` pushed |
+
+**Decided by the session, mine to reverse.** A list is written though its partner at a rule 27 or 28 edge waits (42 lists: the partner holds a stray for research, or a neighbor with words): the row says only that this episode shows part of the chapter, which stays true whatever research finds of the partner. For step 4: a chapter a waiting list names is never counted finished by one partial row.
+
+**The dry run against the live rows** (`top-up-round2-dry-2026-12-16.txt` beside this file; 28 checks ok): of 6,608 lists the converter now converts, 6,217 held the same, **391 not held yet, 1,286 rows** (whole 605, partially adapted 603, moved scene 74, a few pages 4), held otherwise 0. By rule: 27, the boundary, 333 lists; 29, a stray an earlier list holds, 134; 28, a researched range, 8; 30, 8; 31, 2. Waiting for research by the second round's own reasons: a stray no earlier list holds 68, outside a researched range 54, three or more shared 20. The apply, on my yes to call 26, after a dry run of the same minute says the same: `--top-up --apply --expect-rows 1286 --expect-lists 391 --expect-plan f6a5090ae57f`.

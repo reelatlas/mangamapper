@@ -1,0 +1,845 @@
+[convert-episode-chapters --top-up] 9416 positions of 223 series read — DRY RUN, nothing written
+  the converter converts 6608 of 9416 lists (16744 rows); 2808 wait, never read or written here
+
+The second round (RM78 step 3, rules 27 to 33): the lists the first round left waiting for outside_start_end, listed_twice, shared_chapter, read again
+  read again 796 (0 kept as the first round left them: a sentence that is not plain)
+  newly converted 391 lists, 1286 rows: whole 605 · partially_adapted 603 · moved_scene 74 · few_pages 4
+    rule 27: 333 lists, rows partially_adapted 603 · whole 450 · moved_scene 47
+    rule 28: 8 lists, rows whole 24 · few_pages 4 · moved_scene 2
+    rule 29: 134 lists, rows whole 278 · partially_adapted 111 · moved_scene 74 · few_pages 2
+    rule 30: 8 lists, rows whole 24 · partially_adapted 8
+    rule 31: 2 lists, rows whole 6 · partially_adapted 1
+    (a list is counted under every rule that sized or freed a row of it)
+  still waiting 405: shared_chapter 223 · neighbor_uncountable 40
+    the second round's own (RECORD.md rule 33, for research): overlap_three_or_more 20 · stray_unheld 68 · outside_researched_range 54
+  neighbor pairs a rule 27 or 28 row is written across with a canon, mixed or unknown episode and no sentence between: 23
+  one-sided: 42 written lists hold a rule 27 or 28 row whose partner list waits (counted, never held: the session's call)
+    attack-on-titan, 43: 54, 62-65 → 62 by rule 27 | ep 42: 53, 62, 62 (waits: stray_unheld, 53 below ep 41's 61, held by no earlier position)
+    chained-soldier, 10: 30-33, 35 → 35 by rule 27 | ep 11: 34-40 (waits: stray_unheld, 34 below ep 10's 35, held by no earlier position)
+    hunter-x-hunter-2011, 41: 70-72 → 70 by rule 27 | ep 40: 68-70 (waits: stray_unheld, 68 below ep 38's 69, held by no earlier position)
+    jujutsu-kaisen, 57: 167-170 → 167 by rule 27 | ep 56: 164-167 (waits: stray_unheld, 165 below ep 55's 167, held by no earlier position)
+    the-seven-deadly-sins, 37: 130-131, 138-139 → 130 by rule 28 | ep 36: 127-130 (waits: neighbor_uncountable, ep 35: Side Story 3)
+
+  Every list the second round converts (each written whole by --top-up --apply)
+    a-couple-of-cuckoos, 34: 100-105 → #1 100 whole · #2 101 whole · #3 102 whole · #4 103 whole · #5 104 partially_adapted (worked_out) [rule 27, ep 35] · #6 105 partially_adapted (worked_out) [rule 27, ep 35] | ep 35: 104-109
+    a-couple-of-cuckoos, 35: 104-109 → #1 104 partially_adapted (worked_out) [rule 27, ep 34] · #2 105 partially_adapted (worked_out) [rule 27, ep 34] · #3 106 whole · #4 107 whole · #5 108 whole [rule 29, ep 36] · #6 109 whole | ep 34: 100-105 | ep 36: 108, 110-112
+    a-couple-of-cuckoos, 36: 108, 110-112 → #1 108 moved_scene (worked_out) [rule 29, ep 35] · #2 110 whole · #3 111 whole · #4 112 whole | ep 35: 104-109
+    akame-ga-kill, 9: 15, 17-18 → #1 15 whole · #2 17 partially_adapted (worked_out) [rule 27, ep 10] · #3 18 partially_adapted (worked_out) [rule 27, ep 10] | ep 10: 17-19
+    akame-ga-kill, 10: 17-19 → #1 17 partially_adapted (worked_out) [rule 27, ep 9] · #2 18 partially_adapted (worked_out) [rule 27, ep 9] · #3 19 whole | ep 9: 15, 17-18
+    attack-on-titan, 39: 54-59 → #1 54 whole [rule 29, ep 43] · #2 55 whole · #3 56 whole · #4 57 whole [rule 29, ep 41] · #5 58 whole · #6 59 partially_adapted (worked_out) [rule 27, ep 41] | ep 41: 57, 59-61 | ep 43: 54, 62-65
+    attack-on-titan, 41: 57, 59-61 → #1 57 moved_scene (worked_out) [rule 29, ep 39] · #2 59 partially_adapted (worked_out) [rule 27, ep 39] · #3 60 whole · #4 61 whole | ep 39: 54-59
+    attack-on-titan, 43: 54, 62-65 → #1 54 moved_scene (worked_out) [rule 29, ep 39] · #2 62 partially_adapted (worked_out) [rule 27, ep 42] · #3 63 whole · #4 64 partially_adapted (worked_out) [rule 27, ep 44] · #5 65 partially_adapted (worked_out) [rule 27, ep 44] | ep 39: 54-59 | ep 42: 53, 62, 62 | ep 44: 64-66
+    attack-on-titan, 44: 64-66 → #1 64 partially_adapted (worked_out) [rule 27, ep 43] · #2 65 partially_adapted (worked_out) [rule 27, ep 43] · #3 66 partially_adapted (worked_out) [rule 27, ep 45] | ep 43: 54, 62-65 | ep 45: 66-67
+    attack-on-titan, 69: 107-108 → #1 107 partially_adapted (worked_out) [rule 27, ep 70] · #2 108 partially_adapted (worked_out) [rule 27, ep 70] | ep 70: 107-109
+    attack-on-titan, 70: 107-109 → #1 107 partially_adapted (worked_out) [rule 27, ep 69] · #2 108 partially_adapted (worked_out) [rule 27, ep 69] · #3 109 whole | ep 69: 107-108
+    attack-on-titan, 71: 110-111 → #1 110 partially_adapted (worked_out) [rule 27, ep 72] · #2 111 partially_adapted (worked_out) [rule 27, ep 72] | ep 72: 110-112
+    ayakashi-triangle, 1: 1-2 → #1 1 partially_adapted (worked_out) [rule 27, ep 2] · #2 2 partially_adapted (worked_out) [rule 27, ep 2] | ep 2: 1-3
+    ayakashi-triangle, 2: 1-3 → #1 1 partially_adapted (worked_out) [rule 27, ep 1] · #2 2 partially_adapted (worked_out) [rule 27, ep 1] · #3 3 whole | ep 1: 1-2
+    beelzebub, 26: 50-51 → #1 50 partially_adapted (worked_out) [rule 27, ep 29] · #2 51 partially_adapted (worked_out) [rule 27, ep 29] | ep 29: 50-53
+    beelzebub, 29: 50-53 → #1 50 partially_adapted (worked_out) [rule 27, ep 26] · #2 51 partially_adapted (worked_out) [rule 27, ep 26] · #3 52 whole · #4 53 partially_adapted (worked_out) [rule 27, ep 30] | ep 26: 50-51 | ep 30: 53-57
+    beelzebub, 37: 77-80 → #1 77 whole · #2 78 whole · #3 79 partially_adapted (worked_out) [rule 27, ep 38] · #4 80 partially_adapted (worked_out) [rule 27, ep 38] | ep 38: 79-82
+    beelzebub, 38: 79-82 → #1 79 partially_adapted (worked_out) [rule 27, ep 37] · #2 80 partially_adapted (worked_out) [rule 27, ep 37] · #3 81 whole · #4 82 partially_adapted (worked_out) [rule 27, ep 40] | ep 37: 77-80 | ep 40: 82-84
+    beelzebub, 40: 82-84 → #1 82 partially_adapted (worked_out) [rule 27, ep 38] · #2 83 whole · #3 84 whole | ep 38: 79-82
+    beelzebub, 41: 82, 85-87 → #1 82 moved_scene (worked_out) [rule 29, ep 40] · #2 85 whole · #3 86 whole · #4 87 whole | ep 40: 82-84
+    beelzebub, 42: 88-90 → #1 88 whole · #2 89 partially_adapted (worked_out) [rule 27, ep 43] · #3 90 partially_adapted (worked_out) [rule 27, ep 43] | ep 43: 89-93
+    beelzebub, 48: 106-110 → #1 106 whole · #2 107 whole · #3 108 whole · #4 109 whole · #5 110 partially_adapted (worked_out) [rule 27, ep 50] | ep 50: 110-113
+    beelzebub, 50: 110-113 → #1 110 partially_adapted (worked_out) [rule 27, ep 48] · #2 111 whole · #3 112 whole · #4 113 whole | ep 48: 106-110
+    black-clover, 18: 18-20 → #1 18 whole · #2 19 partially_adapted (worked_out) [rule 27, ep 19] · #3 20 partially_adapted (worked_out) [rule 27, ep 19] | ep 19: 19-21
+    black-clover, 19: 19-21 → #1 19 partially_adapted (worked_out) [rule 27, ep 18] · #2 20 partially_adapted (worked_out) [rule 27, ep 18] · #3 21 whole | ep 18: 18-20
+    black-clover, 23: 28-31 → #1 28 whole [rule 29, ep 24] · #2 29 whole [rule 29, ep 24] · #3 30 whole [rule 29, ep 25] · #4 31 whole | ep 24: 28-29, 32 | ep 25: 30, 32-33
+    black-clover, 24: 28-29, 32 → #1 28 moved_scene (worked_out) [rule 29, ep 23] · #2 29 moved_scene (worked_out) [rule 29, ep 23] · #3 32 partially_adapted (worked_out) [rule 27, ep 25] | ep 23: 28-31 | ep 25: 30, 32-33
+    black-clover, 25: 30, 32-33 → #1 30 moved_scene (worked_out) [rule 29, ep 23] · #2 32 partially_adapted (worked_out) [rule 27, ep 24] · #3 33 whole | ep 23: 28-31 | ep 24: 28-29, 32
+    black-clover, 38: 54, 56 → #1 54 whole · #2 56 partially_adapted (worked_out) [rule 27, ep 39] | ep 39: 55-56
+    black-clover, 90: 140-142 → #1 140 whole · #2 141 whole · #3 142 partially_adapted (worked_out) [rule 27, ep 92] | ep 92: 142-143
+    black-clover, 92: 142-143 → #1 142 partially_adapted (worked_out) [rule 27, ep 90] · #2 143 whole | ep 90: 140-142
+    black-clover, 110: 182-183, 186 → #1 182 whole · #2 183 whole [rule 29, ep 111] · #3 186 partially_adapted (worked_out) [rule 27, ep 111] | ep 111: 183-184, 186-188
+    black-clover, 166: 254-258 → #1 254 whole · #2 255 whole [rule 29, ep 167] · #3 256 whole · #4 257 whole · #5 258 partially_adapted (worked_out) [rule 27, ep 167] | ep 167: 255, 258-260
+    black-clover, 167: 255, 258-260 → #1 255 moved_scene (worked_out) [rule 29, ep 166] · #2 258 partially_adapted (worked_out) [rule 27, ep 166] · #3 259 whole · #4 260 whole | ep 166: 254-258
+    black-clover, 171: 270-275 → #1 270 whole [rule 30] · #2 271 whole [rule 30] · #3 272 whole · #4 273 whole · #5 274 whole · #6 275 partially_adapted (worked_out) [rule 27, ep 172] | ep 172: 275-279
+    black-lagoon, 25: 44-52 → #1 44 whole · #2 45 whole · #3 46 whole · #4 47 whole · #5 48 whole · #6 49 whole · #7 50 whole · #8 51 partially_adapted (worked_out) [rule 27, ep 26] · #9 52 partially_adapted (worked_out) [rule 27, ep 26] | ep 26: 51-56
+    black-lagoon, 26: 51-56 → #1 51 partially_adapted (worked_out) [rule 27, ep 25] · #2 52 partially_adapted (worked_out) [rule 27, ep 25] · #3 53 whole · #4 54 whole · #5 55 whole · #6 56 partially_adapted (worked_out) [rule 27, ep 27] | ep 25: 44-52 | ep 27: 56-63
+    blue-exorcist, 28: 18, 20 → #1 18 moved_scene (worked_out) [rule 29, ep 27] · #2 20 whole | ep 27: 17-19
+    blue-exorcist, 38: 38-39, 41, 43 → #1 38 whole · #2 39 whole [rule 29, ep 39] · #3 41 whole [rule 29, ep 39] · #4 43 whole | ep 39: 39-42, 44
+    blue-exorcist, 47: 61-64, 64.5 → #1 61 partially_adapted (worked_out) [rule 27, ep 46] · #2 62 whole · #3 63 whole · #4 64 partially_adapted (worked_out) [rule 27, ep 48] · #5 64.5 whole [rule 30] [rule 29, ep 48] | ep 46: 59-61 | ep 48: 64-66
+    blue-exorcist, 48: 64-66 → #1 64 partially_adapted (worked_out) [rule 27, ep 47] · #2 65 whole · #3 66 whole | ep 47: 61-64, 64.5
+    blue-exorcist, 62: 100-101 → #1 100 whole [rule 29, ep 68] · #2 101 partially_adapted (worked_out) [rule 27, ep 63] | ep 63: 101-102 | ep 68: 97, 99-100, 114
+    blue-exorcist, 69: 115-116, 116.1 → #1 115 whole · #2 116 whole [rule 29, ep 70] · #3 116.1 partially_adapted (worked_out) [rule 27, ep 70] | ep 70: 116.1, 117
+    blue-exorcist, 70: 116.1, 117 → #1 116.1 partially_adapted (worked_out) [rule 27, ep 69] · #2 117 whole | ep 69: 115-116, 116.1
+    boruto-naruto-next-generations, 188: 24 → #1 24 whole [rule 29, ep 192] | ep 192: 24, 26
+    boruto-naruto-next-generations, 192: 24, 26 → #1 24 moved_scene (worked_out) [rule 29, ep 188] · #2 26 partially_adapted (worked_out) [rule 27, ep 193] | ep 188: 24 | ep 193: 26
+    boruto-naruto-next-generations, 208: 43-44 → #1 43 partially_adapted (worked_out) [rule 27, ep 207] · #2 44 whole [rule 29, ep 212] | ep 207: 41-43 | ep 212: 44-45
+    boruto-naruto-next-generations, 210: 45 → #1 45 partially_adapted (worked_out) [rule 27, ep 212] | ep 212: 44-45
+    boruto-naruto-next-generations, 212: 44-45 → #1 44 moved_scene (worked_out) [rule 29, ep 208] · #2 45 partially_adapted (worked_out) [rule 27, ep 210] | ep 208: 43-44 | ep 210: 45
+    boruto-naruto-next-generations, 213: 45-46 → #1 45 partially_adapted (worked_out) [rule 27, ep 212] · #2 46 whole | ep 212: 44-45
+    call-of-the-night, 2: 3-6 → #1 3 partially_adapted (worked_out) [rule 27, ep 1] · #2 4 whole · #3 5 partially_adapted (worked_out) [rule 27, ep 3] · #4 6 partially_adapted (worked_out) [rule 27, ep 3] | ep 1: 1-3 | ep 3: 5-8
+    call-of-the-night, 3: 5-8 → #1 5 partially_adapted (worked_out) [rule 27, ep 2] · #2 6 partially_adapted (worked_out) [rule 27, ep 2] · #3 7 whole · #4 8 whole | ep 2: 3-6
+    call-of-the-night, 5: 12-13, 15-16 → #1 12 whole · #2 13 whole · #3 15 whole · #4 16 partially_adapted (worked_out) [rule 27, ep 6] | ep 6: 14, 16-18
+    call-of-the-night, 14: 47, 51-53 → #1 47 whole · #2 51 whole [rule 29, ep 15] · #3 52 whole · #4 53 whole | ep 15: 48-51, 54
+    call-of-the-night, 20: 68-71, 73-77 → #1 68 whole · #2 69 whole · #3 70 whole · #4 71 whole · #5 73 whole · #6 74 whole · #7 75 whole · #8 76 partially_adapted (worked_out) [rule 27, ep 21] · #9 77 partially_adapted (worked_out) [rule 27, ep 21] | ep 21: 76-82
+    call-of-the-night, 21: 76-82 → #1 76 partially_adapted (worked_out) [rule 27, ep 20] · #2 77 partially_adapted (worked_out) [rule 27, ep 20] · #3 78 whole · #4 79 whole · #5 80 whole · #6 81 whole · #7 82 partially_adapted (worked_out) [rule 27, ep 22] | ep 20: 68-71, 73-77 | ep 22: 82-86
+    cardcaptor-sakura, 1: 1-2 → #1 1 whole [rule 29, ep 5] · #2 2 partially_adapted (worked_out) [rule 27, ep 2] | ep 2: 2, 10 | ep 5: 1
+    cardcaptor-sakura, 5: 1 → #1 1 moved_scene (worked_out) [rule 29, ep 1] | ep 1: 1-2
+    cardcaptor-sakura, 9: 8-9 → #1 8 moved_scene (worked_out) [rule 29, ep 8] · #2 9 whole | ep 8: 8, 10
+    cardcaptor-sakura, 69: 44-46 → #1 44 whole · #2 45 whole · #3 46 whole [rule 29, ep 71] | ep 71: 46-50
+    chained-soldier, 10: 30-33, 35 → #1 30 partially_adapted (worked_out) [rule 27, ep 9] · #2 31 whole · #3 32 whole · #4 33 whole · #5 35 partially_adapted (worked_out) [rule 27, ep 11] | ep 9: 27-30 | ep 11: 34-40
+    chained-soldier, 15: 52, 54, 56.5 → #1 52 partially_adapted (worked_out) [rule 27, ep 14] · #2 54 whole [rule 29, ep 18] · #3 56.5 whole [rule 30] [rule 29, ep 16] | ep 14: 49-52 | ep 16: 55-59 | ep 18: 54, 60, 63-65
+    chained-soldier, 17: 59-62 → #1 59 partially_adapted (worked_out) [rule 27, ep 16] · #2 60 whole [rule 29, ep 18] · #3 61 whole · #4 62 whole | ep 16: 55-59 | ep 18: 54, 60, 63-65
+    chained-soldier, 18: 54, 60, 63-65 → #1 54 moved_scene (worked_out) [rule 29, ep 15] · #2 60 moved_scene (worked_out) [rule 29, ep 17] · #3 63 whole · #4 64 whole · #5 65 whole | ep 15: 52, 54, 56.5 | ep 17: 59-62
+    delicious-in-dungeon, 7: 14-16 → #1 14 whole · #2 15 whole [rule 29, ep 14] · #3 16 whole | ep 14: 15, 31-33
+    delicious-in-dungeon, 14: 15, 31-33 → #1 15 moved_scene (worked_out) [rule 29, ep 7] · #2 31 whole · #3 32 whole · #4 33 partially_adapted (worked_out) [rule 27, ep 15] | ep 7: 14-16 | ep 15: 33-34
+    demon-slayer-kimetsu-no-yaiba, 25: 50-51, 53 → #1 50 partially_adapted (worked_out) [rule 27, ep 24] · #2 51 whole [rule 29, ep 26] · #3 53 partially_adapted (worked_out) [rule 27, ep 26] | ep 24: 48-50 | ep 26: 51-54
+    demon-slayer-kimetsu-no-yaiba, 56: 128-131 → #1 128 whole · #2 129 whole · #3 130 partially_adapted (worked_out) [rule 27, ep 57] · #4 131 partially_adapted (worked_out) [rule 27, ep 57] | ep 57: 130-131
+    demon-slayer-kimetsu-no-yaiba, 57: 130-131 → #1 130 partially_adapted (worked_out) [rule 27, ep 56] · #2 131 partially_adapted (worked_out) [rule 27, ep 56] | ep 56: 128-131
+    detective-conan, 1178: 1116-1118 → #1 1116 partially_adapted (worked_out) [rule 27, ep 1179] · #2 1117 partially_adapted (worked_out) [rule 27, ep 1179] · #3 1118 partially_adapted (worked_out) [rule 27, ep 1179] | ep 1179: 1116-1118
+    detective-conan, 1179: 1116-1118 → #1 1116 partially_adapted (worked_out) [rule 27, ep 1178] · #2 1117 partially_adapted (worked_out) [rule 27, ep 1178] · #3 1118 partially_adapted (worked_out) [rule 27, ep 1178] | ep 1178: 1116-1118
+    dorohedoro, 9: 27-31 → #1 27 whole · #2 28 whole · #3 29 whole · #4 30 partially_adapted (worked_out) [rule 27, ep 10] · #5 31 partially_adapted (worked_out) [rule 27, ep 10] | ep 10: 30-31, 33-35
+    dorohedoro, 10: 30-31, 33-35 → #1 30 partially_adapted (worked_out) [rule 27, ep 9] · #2 31 partially_adapted (worked_out) [rule 27, ep 9] · #3 33 whole · #4 34 whole · #5 35 partially_adapted (worked_out) [rule 27, ep 11] | ep 9: 27-31 | ep 11: 35-38
+    dragon-ball-z, 59: 270 → #1 270 partially_adapted (worked_out) [rule 27, ep 60] | ep 60: 270-271
+    dragon-ball-z, 60: 270-271 → #1 270 partially_adapted (worked_out) [rule 27, ep 59] · #2 271 partially_adapted (worked_out) [rule 27, ep 61] | ep 59: 270 | ep 61: 270-272
+    dragon-ball-z, 61: 270-272 → #1 270 partially_adapted (worked_out) [rule 27, ep 60] · #2 271 partially_adapted (worked_out) [rule 27, ep 60] · #3 272 partially_adapted (worked_out) [rule 27, ep 62] | ep 60: 270-271 | ep 62: 272-273
+    dragon-ball-z, 162: 384-386 → #1 384 whole · #2 385 partially_adapted (worked_out) [rule 27, ep 163] · #3 386 partially_adapted (worked_out) [rule 27, ep 163] | ep 163: 385-386
+    dragon-ball-z, 163: 385-386 → #1 385 partially_adapted (worked_out) [rule 27, ep 162] · #2 386 partially_adapted (worked_out) [rule 27, ep 162] | ep 162: 384-386
+    dragon-ball-z, 224: 451-452 → #1 451 partially_adapted (worked_out) [rule 27, ep 223] · #2 452 partially_adapted (worked_out) [rule 27, ep 225] | ep 223: 450-451 | ep 225: 452-453
+    dragon-ball-z, 225: 452-453 → #1 452 partially_adapted (worked_out) [rule 27, ep 224] · #2 453 whole | ep 224: 451-452
+    dragon-ball-z, 226: 452, 454 → #1 452 moved_scene (worked_out) [rule 29, ep 225] · #2 454 whole | ep 225: 452-453
+    fairy-tail, 18: 45-46 → #1 45 whole · #2 46 partially_adapted (worked_out) [rule 27, ep 21] | ep 21: 46-48
+    fairy-tail, 21: 46-48 → #1 46 partially_adapted (worked_out) [rule 27, ep 18] · #2 47 whole · #3 48 whole | ep 18: 45-46
+    fire-force, 19: 66-70 → #1 66 partially_adapted (worked_out) [rule 27, ep 18] · #2 67 whole · #3 68 whole · #4 69 partially_adapted (worked_out) [rule 27, ep 20] · #5 70 partially_adapted (worked_out) [rule 27, ep 20] | ep 18: 64-66 | ep 20: 69-74
+    fire-force, 20: 69-74 → #1 69 partially_adapted (worked_out) [rule 27, ep 19] · #2 70 partially_adapted (worked_out) [rule 27, ep 19] · #3 71 whole · #4 72 whole · #5 73 whole · #6 74 whole | ep 19: 66-70
+    fire-force, 27: 99-102 → #1 99 whole · #2 100 whole · #3 101 partially_adapted (worked_out) [rule 27, ep 28] · #4 102 partially_adapted (worked_out) [rule 27, ep 28] | ep 28: 101-105
+    fire-force, 28: 101-105 → #1 101 partially_adapted (worked_out) [rule 27, ep 27] · #2 102 partially_adapted (worked_out) [rule 27, ep 27] · #3 103 whole · #4 104 whole · #5 105 whole | ep 27: 99-102
+    gto-great-teacher-onizuka, 13: 41-43, 46-47 → #1 41 partially_adapted (worked_out) [rule 27, ep 12] · #2 42 whole · #3 43 whole · #4 46 partially_adapted (worked_out) [rule 27, ep 14] · #5 47 partially_adapted (worked_out) [rule 27, ep 14] | ep 12: 39-41 | ep 14: 44-47
+    gto-great-teacher-onizuka, 14: 44-47 → #1 44 whole · #2 45 whole · #3 46 partially_adapted (worked_out) [rule 27, ep 13] · #4 47 partially_adapted (worked_out) [rule 27, ep 13] | ep 13: 41-43, 46-47
+    gto-great-teacher-onizuka, 15: 47-52 → #1 47 partially_adapted (worked_out) [rule 27, ep 14] · #2 48 whole · #3 49 whole · #4 50 whole · #5 51 partially_adapted (worked_out) [rule 27, ep 16] · #6 52 partially_adapted (worked_out) [rule 27, ep 16] | ep 14: 44-47 | ep 16: 51-55
+    gto-great-teacher-onizuka, 16: 51-55 → #1 51 partially_adapted (worked_out) [rule 27, ep 15] · #2 52 partially_adapted (worked_out) [rule 27, ep 15] · #3 53 whole · #4 54 whole · #5 55 whole | ep 15: 47-52
+    haikyu, 11: 25-27 → #1 25 whole [rule 29, ep 12] · #2 26 whole · #3 27 partially_adapted (worked_out) [rule 27, ep 12] | ep 12: 25, 27-30
+    haikyu, 12: 25, 27-30 → #1 25 moved_scene (worked_out) [rule 29, ep 11] · #2 27 partially_adapted (worked_out) [rule 27, ep 11] · #3 28 whole · #4 29 whole · #5 30 whole | ep 11: 25-27
+    haikyu, 14: 35-37 → #1 35 whole · #2 36 partially_adapted (worked_out) [rule 27, ep 15] · #3 37 partially_adapted (worked_out) [rule 27, ep 15] | ep 15: 36-39
+    haikyu, 15: 36-39 → #1 36 partially_adapted (worked_out) [rule 27, ep 14] · #2 37 partially_adapted (worked_out) [rule 27, ep 14] · #3 38 whole · #4 39 whole | ep 14: 35-37
+    haikyu, 27: 72-74 → #1 72 moved_scene (worked_out) [rule 29, ep 26] · #2 73 whole · #3 74 whole | ep 26: 71-72, 76-77
+    haikyu, 28: 75-76 → #1 75 whole · #2 76 whole [rule 29, ep 26] | ep 26: 71-72, 76-77
+    haikyu, 29: 78-79, 81 → #1 78 whole · #2 79 whole · #3 81 partially_adapted (worked_out) [rule 27, ep 30] | ep 30: 80-82
+    haikyu, 30: 80-82 → #1 80 whole · #2 81 partially_adapted (worked_out) [rule 27, ep 29] · #3 82 partially_adapted (worked_out) [rule 27, ep 31] | ep 29: 78-79, 81 | ep 31: 82-84
+    haikyu, 55: 164-171 → #1 164 partially_adapted (worked_out) [rule 27, ep 54] · #2 165 whole · #3 166 whole · #4 167 whole · #5 168 whole · #6 169 whole · #7 170 whole · #8 171 partially_adapted (worked_out) [rule 27, ep 56] | ep 54: 160-164 | ep 56: 149, 171-174
+    haikyu, 61: 207-210 → #1 207 whole · #2 208 whole · #3 209 whole · #4 210 partially_adapted (worked_out) [rule 27, ep 62] | ep 62: 210-212
+    haikyu, 62: 210-212 → #1 210 partially_adapted (worked_out) [rule 27, ep 61] · #2 211 partially_adapted (worked_out) [rule 27, ep 64] · #3 212 partially_adapted (worked_out) [rule 27, ep 64] | ep 61: 207-210 | ep 64: 210-212
+    haikyu, 64: 210-212 → #1 210 partially_adapted (worked_out) [rule 27, ep 62] · #2 211 partially_adapted (worked_out) [rule 27, ep 62] · #3 212 partially_adapted (worked_out) [rule 27, ep 62] | ep 62: 210-212
+    haikyu, 65: 212-215 → #1 212 partially_adapted (worked_out) [rule 27, ep 64] · #2 213 whole · #3 214 whole · #4 215 partially_adapted (worked_out) [rule 27, ep 66] | ep 64: 210-212 | ep 66: 215-217
+    haikyu, 66: 215-217 → #1 215 partially_adapted (worked_out) [rule 27, ep 65] · #2 216 whole [rule 29, ep 67] · #3 217 whole | ep 65: 212-215 | ep 67: 216, 218-220
+    haikyu, 67: 216, 218-220 → #1 216 moved_scene (worked_out) [rule 29, ep 66] · #2 218 whole · #3 219 whole · #4 220 partially_adapted (worked_out) [rule 27, ep 68] | ep 66: 215-217 | ep 68: 220-222
+    hajime-no-ippo-the-fighting, 73: 256-260 → #1 256 partially_adapted (worked_out) [rule 27, ep 72] · #2 257 whole · #3 258 whole · #4 259 partially_adapted (worked_out) [rule 27, ep 74] · #5 260 partially_adapted (worked_out) [rule 27, ep 74] | ep 72: 252-256 | ep 74: 259-263
+    hajime-no-ippo-the-fighting, 74: 259-263 → #1 259 partially_adapted (worked_out) [rule 27, ep 73] · #2 260 partially_adapted (worked_out) [rule 27, ep 73] · #3 261 whole · #4 262 whole · #5 263 partially_adapted (worked_out) [rule 27, ep 75] | ep 73: 256-260 | ep 75: 263-269
+    hells-paradise, 7: 16-19, 21-22 → #1 16 partially_adapted (worked_out) [rule 27, ep 6] · #2 17 whole · #3 18 whole · #4 19 whole · #5 21 whole · #6 22 partially_adapted (worked_out) [rule 27, ep 9] | ep 6: 13-16 | ep 9: 22-26, 28
+    hells-paradise, 9: 22-26, 28 → #1 22 partially_adapted (worked_out) [rule 27, ep 7] · #2 23 whole · #3 24 whole · #4 25 whole · #5 26 whole · #6 28 partially_adapted (worked_out) [rule 27, ep 10] | ep 7: 16-19, 21-22 | ep 10: 27-30
+    hells-paradise, 11: 31-35 → #1 31 whole · #2 32 whole · #3 33 whole · #4 34 whole · #5 35 partially_adapted (worked_out) [rule 27, ep 12] | ep 12: 35, 37-40
+    hells-paradise, 12: 35, 37-40 → #1 35 partially_adapted (worked_out) [rule 27, ep 11] · #2 37 whole · #3 38 whole · #4 39 whole · #5 40 whole | ep 11: 31-35
+    hells-paradise, 19: 63-67 → #1 63 partially_adapted (worked_out) [rule 27, ep 18] · #2 64 whole · #3 65 whole · #4 66 partially_adapted (worked_out) [rule 27, ep 20] · #5 67 partially_adapted (worked_out) [rule 27, ep 20] | ep 18: 59-63 | ep 20: 66-67, 71-74
+    hells-paradise, 21: 66, 75-77 → #1 66 moved_scene (worked_out) [rule 29, ep 19] · #2 75 whole · #3 76 whole · #4 77 whole | ep 19: 63-67
+    hells-paradise, 23: 82-85 → #1 82 whole · #2 83 whole · #3 84 whole · #4 85 partially_adapted (worked_out) [rule 27, ep 24] | ep 24: 68-70, 85
+    hunter-x-hunter-2011, 1: 1-2 → #1 1 whole [rule 29, ep 76] · #2 2 whole | ep 76: 1, 185-186
+    hunter-x-hunter-2011, 38: 66, 69 → #1 66 whole · #2 69 partially_adapted (worked_out) [rule 27, ep 40] | ep 40: 68-70
+    hunter-x-hunter-2011, 41: 70-72 → #1 70 partially_adapted (worked_out) [rule 27, ep 40] · #2 71 partially_adapted (worked_out) [rule 27, ep 42] · #3 72 partially_adapted (worked_out) [rule 27, ep 42] | ep 40: 68-70 | ep 42: 71-73
+    hunter-x-hunter-2011, 42: 71-73 → #1 71 partially_adapted (worked_out) [rule 27, ep 41] · #2 72 partially_adapted (worked_out) [rule 27, ep 41] · #3 73 partially_adapted (worked_out) [rule 27, ep 43] | ep 41: 70-72 | ep 43: 73-75
+    hunter-x-hunter-2011, 44: 75-77 → #1 75 partially_adapted (worked_out) [rule 27, ep 43] · #2 76 partially_adapted (worked_out) [rule 27, ep 45] · #3 77 partially_adapted (worked_out) [rule 27, ep 45] | ep 43: 73-75 | ep 45: 76-79
+    hunter-x-hunter-2011, 45: 76-79 → #1 76 partially_adapted (worked_out) [rule 27, ep 44] · #2 77 partially_adapted (worked_out) [rule 27, ep 44] · #3 78 whole · #4 79 partially_adapted (worked_out) [rule 27, ep 46] | ep 44: 75-77 | ep 46: 79-80
+    hunter-x-hunter-2011, 46: 79-80 → #1 79 partially_adapted (worked_out) [rule 27, ep 45] · #2 80 whole [rule 29, ep 49] | ep 45: 76-79 | ep 49: 80, 89-91
+    hunter-x-hunter-2011, 49: 80, 89-91 → #1 80 moved_scene (worked_out) [rule 29, ep 46] · #2 89 whole · #3 90 whole · #4 91 partially_adapted (worked_out) [rule 27, ep 50] | ep 46: 79-80 | ep 50: 91-94
+    hunter-x-hunter-2011, 64: 141-145 → #1 141 whole · #2 142 whole · #3 143 whole · #4 144 partially_adapted (worked_out) [rule 27, ep 65] · #5 145 partially_adapted (worked_out) [rule 27, ep 65] | ep 65: 144-148
+    hunter-x-hunter-2011, 65: 144-148 → #1 144 partially_adapted (worked_out) [rule 27, ep 64] · #2 145 partially_adapted (worked_out) [rule 27, ep 64] · #3 146 whole · #4 147 whole · #5 148 partially_adapted (worked_out) [rule 27, ep 66] | ep 64: 141-145 | ep 66: 148-150, 152
+    hunter-x-hunter-2011, 66: 148-150, 152 → #1 148 partially_adapted (worked_out) [rule 27, ep 65] · #2 149 whole · #3 150 whole · #4 152 partially_adapted (worked_out) [rule 27, ep 67] | ep 65: 144-148 | ep 67: 151-155
+    hunter-x-hunter-2011, 75: 183-185 → #1 183 whole · #2 184 whole · #3 185 partially_adapted (worked_out) [rule 27, ep 76] | ep 76: 1, 185-186
+    hunter-x-hunter-2011, 76: 1, 185-186 → #1 1 moved_scene (worked_out) [rule 29, ep 1] · #2 185 partially_adapted (worked_out) [rule 27, ep 75] · #3 186 partially_adapted (worked_out) [rule 27, ep 77] | ep 1: 1-2 | ep 75: 183-185 | ep 77: 186-187
+    hunter-x-hunter-2011, 100: 235-238, 241 → #1 235 whole · #2 236 whole · #3 237 whole · #4 238 whole [rule 29, ep 101] · #5 241 partially_adapted (worked_out) [rule 27, ep 101] | ep 101: 238-242
+    hunter-x-hunter-2011, 111: 262-265 → #1 262 whole · #2 263 whole · #3 264 partially_adapted (worked_out) [rule 27, ep 112] · #4 265 partially_adapted (worked_out) [rule 27, ep 112] | ep 112: 264-268
+    hunter-x-hunter-2011, 112: 264-268 → #1 264 partially_adapted (worked_out) [rule 27, ep 111] · #2 265 partially_adapted (worked_out) [rule 27, ep 111] · #3 266 whole · #4 267 whole · #5 268 partially_adapted (worked_out) [rule 27, ep 113] | ep 111: 262-265 | ep 113: 268-271
+    hunter-x-hunter-2011, 124: 293-294 → #1 293 partially_adapted (worked_out) [rule 27, ep 125] · #2 294 partially_adapted (worked_out) [rule 27, ep 125] | ep 125: 290-291, 293-295
+    hunter-x-hunter-2011, 127: 289, 299-300 → #1 289 moved_scene (worked_out) [rule 29, ep 121] · #2 299 whole [rule 29, ep 128] · #3 300 whole | ep 121: 286-290 | ep 128: 299, 301
+    hunter-x-hunter-2011, 128: 299, 301 → #1 299 moved_scene (worked_out) [rule 29, ep 127] · #2 301 whole | ep 127: 289, 299-300
+    hunter-x-hunter-2011, 144: 331-333 → #1 331 whole · #2 332 partially_adapted (worked_out) [rule 27, ep 145] · #3 333 partially_adapted (worked_out) [rule 27, ep 145] | ep 145: 332-334
+    hunter-x-hunter-2011, 145: 332-334 → #1 332 partially_adapted (worked_out) [rule 27, ep 144] · #2 333 partially_adapted (worked_out) [rule 27, ep 144] · #3 334 whole | ep 144: 331-333
+    inuyasha, 54: 190-192 → #1 190 whole · #2 191 whole · #3 192 partially_adapted (worked_out) [rule 27, ep 60] | ep 60: 192-194
+    inuyasha, 60: 192-194 → #1 192 partially_adapted (worked_out) [rule 27, ep 54] · #2 193 whole · #3 194 whole | ep 54: 190-192
+    inuyasha, 149: 303-306 → #1 303 partially_adapted (worked_out) [rule 27, ep 146] · #2 304 whole [rule 29, ep 152] · #3 305 whole · #4 306 whole | ep 146: 301-303 | ep 152: 304, 311-313
+    inuyasha, 152: 304, 311-313 → #1 304 moved_scene (worked_out) [rule 29, ep 149] · #2 311 whole · #3 312 partially_adapted (worked_out) [rule 27, ep 153] · #4 313 partially_adapted (worked_out) [rule 27, ep 153] | ep 149: 303-306 | ep 153: 312-315
+    inuyasha, 153: 312-315 → #1 312 partially_adapted (worked_out) [rule 27, ep 152] · #2 313 partially_adapted (worked_out) [rule 27, ep 152] · #3 314 whole · #4 315 partially_adapted (worked_out) [rule 27, ep 154] | ep 152: 304, 311-313 | ep 154: 315-317
+    inuyasha, 179: 482-489 → #1 482 whole · #2 483 whole · #3 484 whole · #4 485 whole · #5 486 whole · #6 487 whole · #7 488 partially_adapted (worked_out) [rule 27, ep 180] · #8 489 partially_adapted (worked_out) [rule 27, ep 180] | ep 180: 488-493
+    inuyasha, 180: 488-493 → #1 488 partially_adapted (worked_out) [rule 27, ep 179] · #2 489 partially_adapted (worked_out) [rule 27, ep 179] · #3 490 whole · #4 491 whole · #5 492 whole · #6 493 whole | ep 179: 482-489
+    jujutsu-kaisen, 25: 76, 65-66 → #1 76 partially_adapted (worked_out) [rule 27, ep 28] · #2 65 whole · #3 66 whole | ep 28: 73-76
+    jujutsu-kaisen, 32: 83-88 → #1 83 partially_adapted (worked_out) [rule 27, ep 31] · #2 84 whole · #3 85 whole [rule 29, ep 33] · #4 86 whole · #5 87 whole · #6 88 partially_adapted (worked_out) [rule 27, ep 33] | ep 31: 80-83 | ep 33: 85, 88-91
+    jujutsu-kaisen, 48: 138-141 → #1 138 whole [rule 30] · #2 139 whole · #3 140 whole · #4 141 partially_adapted (worked_out) [rule 27, ep 49] | ep 49: 141-144
+    jujutsu-kaisen, 53: 154-158 → #1 154 partially_adapted (worked_out) [rule 27, ep 52] · #2 155 partially_adapted (worked_out) [rule 27, ep 52] · #3 156 whole · #4 157 whole · #5 158 partially_adapted (worked_out) [rule 27, ep 54] | ep 52: 147, 153-155 | ep 54: 158, 160-162
+    jujutsu-kaisen, 54: 158, 160-162 → #1 158 partially_adapted (worked_out) [rule 27, ep 53] · #2 160 whole · #3 161 whole · #4 162 partially_adapted (worked_out) [rule 27, ep 55] | ep 53: 154-158 | ep 55: 159, 162-164, 167
+    jujutsu-kaisen, 57: 167-170 → #1 167 partially_adapted (worked_out) [rule 27, ep 56] · #2 168 whole · #3 169 whole · #4 170 whole | ep 56: 164-167
+    kenichi-the-mightiest-disciple, 1: 1-2, 6-7 → #1 1 whole · #2 2 whole · #3 6 whole [rule 29, ep 3] · #4 7 whole | ep 3: 3, 6, 8-10
+    kenichi-the-mightiest-disciple, 8: 20-22 → #1 20 whole · #2 21 whole [rule 29, ep 12] · #3 22 whole | ep 12: 21, 30, 32-34
+    kenichi-the-mightiest-disciple, 12: 21, 30, 32-34 → #1 21 moved_scene (worked_out) [rule 29, ep 8] · #2 30 whole · #3 32 whole · #4 33 whole · #5 34 partially_adapted (worked_out) [rule 27, ep 13] | ep 8: 20-22 | ep 13: 34-36
+    my-dress-up-darling, 4: 8-11 → #1 8 whole · #2 9 whole · #3 10 whole · #4 11 partially_adapted (worked_out) [rule 27, ep 5] | ep 5: 11-14
+    my-dress-up-darling, 5: 11-14 → #1 11 partially_adapted (worked_out) [rule 27, ep 4] · #2 12 whole · #3 13 whole · #4 14 whole | ep 4: 8-11
+    my-dress-up-darling, 6: 11, 15-17 → #1 11 moved_scene (worked_out) [rule 29, ep 5] · #2 15 whole · #3 16 whole · #4 17 whole | ep 5: 11-14
+    my-dress-up-darling, 14: 40-41, 48-49 → #1 40 whole [rule 30] · #2 41 whole [rule 30] [rule 29, ep 15] · #3 48 whole · #4 49 whole | ep 15: 41-43, 50
+    naruto, 98: 172, 173, 174 → #1 172 whole · #2 173 partially_adapted (worked_out) [rule 27, ep 107] · #3 174 partially_adapted (worked_out) [rule 27, ep 107] | ep 107: 173-175, 184
+    naruto-shippuden, 198: 453-455 → #1 453 partially_adapted (worked_out) [rule 27, ep 197] · #2 454 partially_adapted (worked_out) [rule 27, ep 199] · #3 455 partially_adapted (worked_out) [rule 27, ep 199] | ep 197: 451-453 | ep 199: 454, 455, 456, 457
+    naruto-shippuden, 199: 454, 455, 456, 457 → #1 454 partially_adapted (worked_out) [rule 27, ep 198] · #2 455 partially_adapted (worked_out) [rule 27, ep 198] · #3 456 whole · #4 457 partially_adapted (worked_out) [rule 27, ep 200] | ep 198: 453-455 | ep 200: 457-459
+    naruto-shippuden, 200: 457-459 → #1 457 partially_adapted (worked_out) [rule 27, ep 199] · #2 458 partially_adapted (worked_out) [rule 27, ep 201] · #3 459 partially_adapted (worked_out) [rule 27, ep 201] | ep 199: 454, 455, 456, 457 | ep 201: 458-460
+    naruto-shippuden, 201: 458-460 → #1 458 partially_adapted (worked_out) [rule 27, ep 200] · #2 459 partially_adapted (worked_out) [rule 27, ep 200] · #3 460 partially_adapted (worked_out) [rule 27, ep 202] | ep 200: 457-459 | ep 202: 460-462
+    naruto-shippuden, 264: 519-521 → #1 519 partially_adapted (worked_out) [rule 27, ep 263] · #2 520 partially_adapted (worked_out) [rule 27, ep 265] · #3 521 partially_adapted (worked_out) [rule 27, ep 265] | ep 263: 518-519 | ep 265: 520-522
+    naruto-shippuden, 265: 520-522 → #1 520 partially_adapted (worked_out) [rule 27, ep 264] · #2 521 partially_adapted (worked_out) [rule 27, ep 264] · #3 522 partially_adapted (worked_out) [rule 27, ep 266] | ep 264: 519-521 | ep 266: 521-524
+    naruto-shippuden, 266: 521-524 → #1 521 partially_adapted (worked_out) [rule 27, ep 265] · #2 522 partially_adapted (worked_out) [rule 27, ep 265] · #3 523 whole · #4 524 whole | ep 265: 520-522
+    naruto-shippuden, 340: 589-592 → #1 589 whole [rule 30] · #2 590 whole · #3 591 whole · #4 592 partially_adapted (worked_out) [rule 27, ep 341] | ep 341: 592-594
+    naruto-shippuden, 369: 625-627 → #1 625 partially_adapted (worked_out) [rule 27, ep 368] · #2 626 partially_adapted (worked_out) [rule 27, ep 370] · #3 627 partially_adapted (worked_out) [rule 27, ep 370] | ep 368: 623-625 | ep 370: 626-627
+    naruto-shippuden, 370: 626-627 → #1 626 partially_adapted (worked_out) [rule 27, ep 369] · #2 627 partially_adapted (worked_out) [rule 27, ep 369] | ep 369: 625-627
+    one-piece, 2: 3-5 → #1 3 whole · #2 4 whole · #3 5 partially_adapted (worked_out) [rule 27, ep 3] | ep 3: 5-7
+    one-piece, 3: 5-7 → #1 5 partially_adapted (worked_out) [rule 27, ep 2] · #2 6 whole · #3 7 whole | ep 2: 3-5
+    one-piece, 6: 11-15 → #1 11 partially_adapted (worked_out) [rule 27, ep 5] · #2 12 whole · #3 13 whole · #4 14 whole · #5 15 partially_adapted (worked_out) [rule 27, ep 7] | ep 5: 8-11 | ep 7: 15-18
+    one-piece, 7: 15-18 → #1 15 partially_adapted (worked_out) [rule 27, ep 6] · #2 16 whole · #3 17 whole · #4 18 whole | ep 6: 11-15
+    one-piece, 19: 5, 42 → #1 5 moved_scene (worked_out) [rule 29, ep 3] · #2 42 partially_adapted (worked_out) [rule 27, ep 18] | ep 3: 5-7 | ep 18: 22, 42
+    one-piece, 20: 42-43 → #1 42 partially_adapted (worked_out) [rule 27, ep 19] · #2 43 whole | ep 19: 5, 42
+    one-piece, 31: 69-71 → #1 69 whole · #2 70 partially_adapted (worked_out) [rule 27, ep 32] · #3 71 partially_adapted (worked_out) [rule 27, ep 32] | ep 32: 70-73
+    one-piece, 32: 70-73 → #1 70 partially_adapted (worked_out) [rule 27, ep 31] · #2 71 partially_adapted (worked_out) [rule 27, ep 31] · #3 72 whole · #4 73 partially_adapted (worked_out) [rule 27, ep 33] | ep 31: 69-71 | ep 33: 73-75
+    one-piece, 45: 96 → #1 96 partially_adapted (worked_out) [rule 27, ep 48] | ep 48: 96-98
+    one-piece, 48: 96-98 → #1 96 partially_adapted (worked_out) [rule 27, ep 45] · #2 97 whole · #3 98 partially_adapted (worked_out) [rule 27, ep 52] | ep 45: 96 | ep 52: 98-99
+    one-piece, 52: 98-99 → #1 98 partially_adapted (worked_out) [rule 27, ep 48] · #2 99 whole | ep 48: 96-98
+    one-piece, 70: 115-117 → #1 115 whole · #2 116 whole [rule 29, ep 71] · #3 117 whole [rule 29, ep 72] | ep 71: 116, 118 | ep 72: 117-119
+    one-piece, 71: 116, 118 → #1 116 moved_scene (worked_out) [rule 29, ep 70] · #2 118 partially_adapted (worked_out) [rule 27, ep 72] | ep 70: 115-117 | ep 72: 117-119
+    one-piece, 72: 117-119 → #1 117 moved_scene (worked_out) [rule 29, ep 70] · #2 118 partially_adapted (worked_out) [rule 27, ep 71] · #3 119 partially_adapted (worked_out) [rule 27, ep 73] | ep 70: 115-117 | ep 71: 116, 118 | ep 73: 119-120
+    one-piece, 77: 127-129 → #1 127 whole · #2 128 whole [rule 29, ep 79] · #3 129 partially_adapted (worked_out) [rule 27, ep 78] | ep 78: 129-131 | ep 79: 128, 131-132
+    one-piece, 78: 129-131 → #1 129 partially_adapted (worked_out) [rule 27, ep 77] · #2 130 whole · #3 131 partially_adapted (worked_out) [rule 27, ep 79] | ep 77: 127-129 | ep 79: 128, 131-132
+    one-piece, 79: 128, 131-132 → #1 128 moved_scene (worked_out) [rule 29, ep 77] · #2 131 partially_adapted (worked_out) [rule 27, ep 78] · #3 132 partially_adapted (worked_out) [rule 27, ep 80] | ep 77: 127-129 | ep 78: 129-131 | ep 80: 132-134
+    one-piece, 85: 140-143 → #1 140 partially_adapted (worked_out) [rule 27, ep 84] · #2 141 whole [rule 29, ep 86] · #3 142 whole [rule 29, ep 91] · #4 143 partially_adapted (worked_out) [rule 27, ep 86] | ep 84: 139-140 | ep 86: 141, 143-145 | ep 91: 142, 154-155
+    one-piece, 86: 141, 143-145 → #1 141 moved_scene (worked_out) [rule 29, ep 85] · #2 143 partially_adapted (worked_out) [rule 27, ep 85] · #3 144 whole · #4 145 partially_adapted (worked_out) [rule 27, ep 87] | ep 85: 140-143 | ep 87: 145-148
+    one-piece, 87: 145-148 → #1 145 partially_adapted (worked_out) [rule 27, ep 86] · #2 146 whole · #3 147 partially_adapted (worked_out) [rule 27, ep 88] · #4 148 partially_adapted (worked_out) [rule 27, ep 88] | ep 86: 141, 143-145 | ep 88: 147-150
+    one-piece, 88: 147-150 → #1 147 partially_adapted (worked_out) [rule 27, ep 87] · #2 148 partially_adapted (worked_out) [rule 27, ep 87] · #3 149 whole · #4 150 partially_adapted (worked_out) [rule 27, ep 89] | ep 87: 145-148 | ep 89: 150-152
+    one-piece, 91: 142, 154-155 → #1 142 moved_scene (worked_out) [rule 29, ep 85] · #2 154 whole · #3 155 partially_adapted (worked_out) [rule 27, ep 92] | ep 85: 140-143 | ep 92: 155-157
+    one-piece, 92: 155-157 → #1 155 partially_adapted (worked_out) [rule 27, ep 91] · #2 156 whole · #3 157 whole [rule 29, ep 94] | ep 91: 142, 154-155 | ep 94: 157-158
+    one-piece, 96: 159-161 → #1 159 partially_adapted (worked_out) [rule 27, ep 95] · #2 160 whole [rule 29, ep 103] · #3 161 whole [rule 29, ep 103] | ep 95: 159 | ep 103: 160-165
+    one-piece, 97: 162 → #1 162 whole [rule 29, ep 103] | ep 103: 160-165
+    one-piece, 100: 163-164 → #1 163 partially_adapted (worked_out) [rule 27, ep 103] · #2 164 partially_adapted (worked_out) [rule 27, ep 103] | ep 103: 160-165
+    one-piece, 103: 160-165 → #1 160 moved_scene (worked_out) [rule 29, ep 96] · #2 161 moved_scene (worked_out) [rule 29, ep 96] · #3 162 moved_scene (worked_out) [rule 29, ep 97] · #4 163 partially_adapted (worked_out) [rule 27, ep 100] · #5 164 partially_adapted (worked_out) [rule 27, ep 100] · #6 165 partially_adapted (worked_out) [rule 27, ep 104] | ep 96: 159-161 | ep 97: 162 | ep 100: 163-164 | ep 104: 165-166
+    one-piece, 112: 180-183 → #1 180 partially_adapted (worked_out) [rule 27, ep 111] · #2 181 whole · #3 182 partially_adapted (worked_out) [rule 27, ep 113] · #4 183 partially_adapted (worked_out) [rule 27, ep 113] | ep 111: 179-180 | ep 113: 182-184
+    one-piece, 113: 182-184 → #1 182 partially_adapted (worked_out) [rule 27, ep 112] · #2 183 partially_adapted (worked_out) [rule 27, ep 112] · #3 184 partially_adapted (worked_out) [rule 27, ep 114] | ep 112: 180-183 | ep 114: 184-186
+    one-piece, 176: 268, 15, 269 → #1 268 whole · #2 15 moved_scene (worked_out) [rule 29, ep 7] · #3 269 whole | ep 7: 15-18
+    one-piece, 181: 275-277 → #1 275 partially_adapted (worked_out) [rule 27, ep 180] · #2 276 partially_adapted (worked_out) [rule 27, ep 182] · #3 277 partially_adapted (worked_out) [rule 27, ep 182] | ep 180: 274-275 | ep 182: 276-279
+    one-piece, 182: 276-279 → #1 276 partially_adapted (worked_out) [rule 27, ep 181] · #2 277 partially_adapted (worked_out) [rule 27, ep 181] · #3 278 whole · #4 279 whole | ep 181: 275-277
+    one-piece, 229: 322-324 → #1 322 partially_adapted (worked_out) [rule 27, ep 228] · #2 323 partially_adapted (worked_out) [rule 27, ep 230] · #3 324 partially_adapted (worked_out) [rule 27, ep 230] | ep 228: 320-322 | ep 230: 323-325
+    one-piece, 230: 323-325 → #1 323 partially_adapted (worked_out) [rule 27, ep 229] · #2 324 partially_adapted (worked_out) [rule 27, ep 229] · #3 325 partially_adapted (worked_out) [rule 27, ep 231] | ep 229: 322-324 | ep 231: 325-326
+    one-piece, 240: 339-340 → #1 339 partially_adapted (worked_out) [rule 27, ep 239] · #2 340 partially_adapted (worked_out) [rule 27, ep 241] | ep 239: 337-339 | ep 241: 340-342
+    one-piece, 241: 340-342 → #1 340 partially_adapted (worked_out) [rule 27, ep 240] · #2 341 partially_adapted (worked_out) [rule 27, ep 242] · #3 342 partially_adapted (worked_out) [rule 27, ep 242] | ep 240: 339-340 | ep 242: 340-342
+    one-piece, 242: 340-342 → #1 340 partially_adapted (worked_out) [rule 27, ep 241] · #2 341 partially_adapted (worked_out) [rule 27, ep 241] · #3 342 partially_adapted (worked_out) [rule 27, ep 241] | ep 241: 340-342
+    one-piece, 248: 352-354 → #1 352 partially_adapted (worked_out) [rule 27, ep 247] · #2 353 whole [rule 29, ep 249] · #3 354 whole | ep 247: 350-352 | ep 249: 353, 355-356
+    one-piece, 249: 353, 355-356 → #1 353 moved_scene (worked_out) [rule 29, ep 248] · #2 355 whole · #3 356 partially_adapted (worked_out) [rule 27, ep 250] | ep 248: 352-354 | ep 250: 356-358
+    one-piece, 250: 356-358 → #1 356 partially_adapted (worked_out) [rule 27, ep 249] · #2 357 whole · #3 358 partially_adapted (worked_out) [rule 27, ep 251] | ep 249: 353, 355-356 | ep 251: 358-359
+    one-piece, 251: 358-359 → #1 358 partially_adapted (worked_out) [rule 27, ep 250] · #2 359 whole | ep 250: 356-358
+    one-piece, 254: 363-365 → #1 363 whole · #2 364 partially_adapted (worked_out) [rule 27, ep 255] · #3 365 partially_adapted (worked_out) [rule 27, ep 255] | ep 255: 364-365
+    one-piece, 255: 364-365 → #1 364 partially_adapted (worked_out) [rule 27, ep 254] · #2 365 partially_adapted (worked_out) [rule 27, ep 254] | ep 254: 363-365
+    one-piece, 256: 358, 366 → #1 358 moved_scene (worked_out) [rule 29, ep 251] · #2 366 partially_adapted (worked_out) [rule 27, ep 257] | ep 251: 358-359 | ep 257: 366-367
+    one-piece, 260: 370-372 → #1 370 partially_adapted (worked_out) [rule 27, ep 259] · #2 371 partially_adapted (worked_out) [rule 27, ep 261] · #3 372 partially_adapted (worked_out) [rule 27, ep 261] | ep 259: 369-370 | ep 261: 371-373
+    one-piece, 261: 371-373 → #1 371 partially_adapted (worked_out) [rule 27, ep 260] · #2 372 partially_adapted (worked_out) [rule 27, ep 260] · #3 373 partially_adapted (worked_out) [rule 27, ep 262] | ep 260: 370-372 | ep 262: 373-374
+    one-piece, 316: 433-435 → #1 433 partially_adapted (worked_out) [rule 27, ep 315] · #2 434 whole [rule 29, ep 325] · #3 435 partially_adapted (worked_out) [rule 27, ep 320] | ep 315: 433 | ep 320: 358, 435 | ep 325: 434, 440-441
+    one-piece, 320: 358, 435 → #1 358 moved_scene (worked_out) [rule 29, ep 251] · #2 435 partially_adapted (worked_out) [rule 27, ep 316] | ep 251: 358-359 | ep 316: 433-435
+    one-piece, 324: 439-440 → #1 439 whole · #2 440 partially_adapted (worked_out) [rule 27, ep 325] | ep 325: 434, 440-441
+    one-piece, 325: 434, 440-441 → #1 434 moved_scene (worked_out) [rule 29, ep 316] · #2 440 partially_adapted (worked_out) [rule 27, ep 324] · #3 441 whole | ep 316: 433-435 | ep 324: 439-440
+    one-piece, 342: 447-449 → #1 447 partially_adapted (worked_out) [rule 27, ep 341] · #2 448 partially_adapted (worked_out) [rule 27, ep 343] · #3 449 partially_adapted (worked_out) [rule 27, ep 343] | ep 341: 446-447 | ep 343: 448-449
+    one-piece, 343: 448-449 → #1 448 partially_adapted (worked_out) [rule 27, ep 342] · #2 449 partially_adapted (worked_out) [rule 27, ep 342] | ep 342: 447-449
+    one-piece, 344: 449-450 → #1 449 partially_adapted (worked_out) [rule 27, ep 343] · #2 450 whole | ep 343: 448-449
+    one-piece, 358: 463-464 → #1 463 partially_adapted (worked_out) [rule 27, ep 359] · #2 464 partially_adapted (worked_out) [rule 27, ep 359] | ep 359: 463-464
+    one-piece, 359: 463-464 → #1 463 partially_adapted (worked_out) [rule 27, ep 358] · #2 464 partially_adapted (worked_out) [rule 27, ep 358] | ep 358: 463-464
+    one-piece, 425: 528, 530 → #1 528 whole · #2 530 partially_adapted (worked_out) [rule 27, ep 431] | ep 431: 530
+    one-piece, 431: 530 → #1 530 partially_adapted (worked_out) [rule 27, ep 425] | ep 425: 528, 530
+    one-piece, 432: 530-531 → #1 530 partially_adapted (worked_out) [rule 27, ep 431] · #2 531 whole | ep 431: 530
+    one-piece, 452: 549 → #1 549 partially_adapted (worked_out) [rule 27, ep 459] | ep 459: 549-551
+    one-piece, 459: 549-551 → #1 549 partially_adapted (worked_out) [rule 27, ep 452] · #2 550 whole [rule 30] · #3 551 partially_adapted (worked_out) [rule 27, ep 460] | ep 452: 549 | ep 460: 551
+    one-piece, 503: 588-589 → #1 588 partially_adapted (worked_out) [rule 27, ep 502] · #2 589 partially_adapted (worked_out) [rule 27, ep 504] | ep 502: 587-588 | ep 504: 1, 589
+    one-piece, 507: 591 → #1 591 whole [rule 29, ep 510] | ep 510: 591, 593
+    one-piece, 510: 591, 593 → #1 591 moved_scene (worked_out) [rule 29, ep 507] · #2 593 whole [rule 29, ep 512] | ep 507: 591 | ep 512: 593-594
+    one-piece, 511: 594 → #1 594 partially_adapted (worked_out) [rule 27, ep 512] | ep 512: 593-594
+    one-piece, 512: 593-594 → #1 593 moved_scene (worked_out) [rule 29, ep 510] · #2 594 partially_adapted (worked_out) [rule 27, ep 511] | ep 510: 591, 593 | ep 511: 594
+    one-piece, 539: 620 → #1 620 whole [rule 29, ep 541] | ep 541: 620-622
+    one-piece, 540: 621-622 → #1 621 partially_adapted (worked_out) [rule 27, ep 541] · #2 622 partially_adapted (worked_out) [rule 27, ep 541] | ep 541: 620-622
+    one-piece, 541: 620-622 → #1 620 moved_scene (worked_out) [rule 29, ep 539] · #2 621 partially_adapted (worked_out) [rule 27, ep 540] · #3 622 partially_adapted (worked_out) [rule 27, ep 540] | ep 539: 620 | ep 540: 621-622
+    one-piece, 554: 634 → #1 634 partially_adapted (worked_out) [rule 27, ep 555] | ep 555: 634-635
+    one-piece, 555: 634-635 → #1 634 partially_adapted (worked_out) [rule 27, ep 554] · #2 635 partially_adapted (worked_out) [rule 27, ep 556] | ep 554: 634 | ep 556: 634-636
+    one-piece, 556: 634-636 → #1 634 partially_adapted (worked_out) [rule 27, ep 555] · #2 635 partially_adapted (worked_out) [rule 27, ep 555] · #3 636 partially_adapted (worked_out) [rule 27, ep 557] | ep 555: 634-635 | ep 557: 636
+    one-piece, 563: 642-644 → #1 642 whole [rule 29, ep 564] · #2 643 whole [rule 29, ep 565] · #3 644 partially_adapted (worked_out) [rule 27, ep 564] | ep 564: 642, 644 | ep 565: 643-645
+    one-piece, 564: 642, 644 → #1 642 moved_scene (worked_out) [rule 29, ep 563] · #2 644 partially_adapted (worked_out) [rule 27, ep 563] | ep 563: 642-644
+    one-piece, 565: 643-645 → #1 643 moved_scene (worked_out) [rule 29, ep 563] · #2 644 partially_adapted (worked_out) [rule 27, ep 564] · #3 645 partially_adapted (worked_out) [rule 27, ep 566] | ep 563: 642-644 | ep 564: 642, 644 | ep 566: 645-646
+    one-piece, 566: 645-646 → #1 645 partially_adapted (worked_out) [rule 27, ep 565] · #2 646 whole | ep 565: 643-645
+    one-piece, 567: 645, 647 → #1 645 moved_scene (worked_out) [rule 29, ep 566] · #2 647 whole | ep 566: 645-646
+    one-piece, 581: 656-658 → #1 656 partially_adapted (worked_out) [rule 27, ep 580] · #2 657 partially_adapted (worked_out) [rule 27, ep 582] · #3 658 partially_adapted (worked_out) [rule 27, ep 582] | ep 580: 655-656 | ep 582: 657-658
+    one-piece, 582: 657-658 → #1 657 partially_adapted (worked_out) [rule 27, ep 581] · #2 658 partially_adapted (worked_out) [rule 27, ep 581] | ep 581: 656-658
+    one-piece, 583: 658-659 → #1 658 partially_adapted (worked_out) [rule 27, ep 582] · #2 659 partially_adapted (worked_out) [rule 27, ep 584] | ep 582: 657-658 | ep 584: 659
+    one-piece, 587: 662-663 → #1 662 partially_adapted (worked_out) [rule 27, ep 588] · #2 663 partially_adapted (worked_out) [rule 27, ep 588] | ep 588: 662-663
+    one-piece, 588: 662-663 → #1 662 partially_adapted (worked_out) [rule 27, ep 587] · #2 663 partially_adapted (worked_out) [rule 27, ep 587] | ep 587: 662-663
+    one-piece, 634: 704-706 → #1 704 partially_adapted (worked_out) [rule 27, ep 633] · #2 705 partially_adapted (worked_out) [rule 27, ep 635] · #3 706 partially_adapted (worked_out) [rule 27, ep 635] | ep 633: 703-704 | ep 635: 705-706
+    one-piece, 635: 705-706 → #1 705 partially_adapted (worked_out) [rule 27, ep 634] · #2 706 partially_adapted (worked_out) [rule 27, ep 634] | ep 634: 704-706
+    one-piece, 636: 706-707 → #1 706 partially_adapted (worked_out) [rule 27, ep 635] · #2 707 partially_adapted (worked_out) [rule 27, ep 637] | ep 635: 705-706 | ep 637: 707-708
+    one-piece, 640: 710-712 → #1 710 partially_adapted (worked_out) [rule 27, ep 639] · #2 711 partially_adapted (worked_out) [rule 27, ep 641] · #3 712 partially_adapted (worked_out) [rule 27, ep 641] | ep 639: 710 | ep 641: 711-712
+    one-piece, 641: 711-712 → #1 711 partially_adapted (worked_out) [rule 27, ep 640] · #2 712 partially_adapted (worked_out) [rule 27, ep 640] | ep 640: 710-712
+    one-piece, 642: 706, 711-712 → #1 706 moved_scene (worked_out) [rule 29, ep 636] · #2 711 partially_adapted (worked_out) [rule 27, ep 641] · #3 712 partially_adapted (worked_out) [rule 27, ep 641] | ep 636: 706-707 | ep 641: 711-712
+    one-piece, 653: 722-723 → #1 722 partially_adapted (worked_out) [rule 27, ep 652] · #2 723 partially_adapted (worked_out) [rule 27, ep 654] | ep 652: 722 | ep 654: 706, 723
+    one-piece, 654: 706, 723 → #1 706 moved_scene (worked_out) [rule 29, ep 636] · #2 723 partially_adapted (worked_out) [rule 27, ep 653] | ep 636: 706-707 | ep 653: 722-723
+    one-piece, 668: 736 → #1 736 partially_adapted (worked_out) [rule 27, ep 669] | ep 669: 736-737
+    one-piece, 669: 736-737 → #1 736 partially_adapted (worked_out) [rule 27, ep 668] · #2 737 partially_adapted (worked_out) [rule 27, ep 670] | ep 668: 736 | ep 670: 736-738
+    one-piece, 670: 736-738 → #1 736 partially_adapted (worked_out) [rule 27, ep 669] · #2 737 partially_adapted (worked_out) [rule 27, ep 669] · #3 738 partially_adapted (worked_out) [rule 27, ep 671] | ep 669: 736-737 | ep 671: 738-739
+    one-piece, 685: 749-750 → #1 749 partially_adapted (worked_out) [rule 27, ep 686] · #2 750 partially_adapted (worked_out) [rule 27, ep 686] | ep 686: 749-750
+    one-piece, 686: 749-750 → #1 749 partially_adapted (worked_out) [rule 27, ep 685] · #2 750 partially_adapted (worked_out) [rule 27, ep 685] | ep 685: 749-750
+    one-piece, 687: 750-751 → #1 750 partially_adapted (worked_out) [rule 27, ep 686] · #2 751 partially_adapted (worked_out) [rule 27, ep 688] | ep 686: 749-750 | ep 688: 751-752
+    one-piece, 691: 753-755 → #1 753 partially_adapted (worked_out) [rule 27, ep 690] · #2 754 partially_adapted (worked_out) [rule 27, ep 692] · #3 755 partially_adapted (worked_out) [rule 27, ep 692] | ep 690: 752-753 | ep 692: 754-755
+    one-piece, 692: 754-755 → #1 754 partially_adapted (worked_out) [rule 27, ep 691] · #2 755 partially_adapted (worked_out) [rule 27, ep 691] | ep 691: 753-755
+    one-piece, 693: 755 → #1 755 partially_adapted (worked_out) [rule 27, ep 692] | ep 692: 754-755
+    one-piece, 708: 769-770 → #1 769 partially_adapted (worked_out) [rule 27, ep 709] · #2 770 partially_adapted (worked_out) [rule 27, ep 709] | ep 709: 769-770
+    one-piece, 709: 769-770 → #1 769 partially_adapted (worked_out) [rule 27, ep 708] · #2 770 partially_adapted (worked_out) [rule 27, ep 708] | ep 708: 769-770
+    one-piece, 710: 769, 771 → #1 769 moved_scene (worked_out) [rule 29, ep 708] · #2 771 whole | ep 708: 769-770
+    one-piece, 757: 807-808 → #1 807 partially_adapted (worked_out) [rule 27, ep 756] · #2 808 partially_adapted (worked_out) [rule 27, ep 758] | ep 756: 807 | ep 758: 808-809
+    one-piece, 758: 808-809 → #1 808 partially_adapted (worked_out) [rule 27, ep 757] · #2 809 partially_adapted (worked_out) [rule 27, ep 759] | ep 757: 807-808 | ep 759: 809-810
+    one-piece, 759: 809-810 → #1 809 partially_adapted (worked_out) [rule 27, ep 758] · #2 810 partially_adapted (worked_out) [rule 27, ep 760] | ep 758: 808-809 | ep 760: 808-810
+    one-piece, 760: 808-810 → #1 808 moved_scene (worked_out) [rule 29, ep 758] · #2 809 partially_adapted (worked_out) [rule 27, ep 759] · #3 810 partially_adapted (worked_out) [rule 27, ep 759] | ep 758: 808-809 | ep 759: 809-810
+    one-piece, 761: 810 → #1 810 partially_adapted (worked_out) [rule 27, ep 760] | ep 760: 808-810
+    one-piece, 813: 847-848 → #1 847 partially_adapted (worked_out) [rule 27, ep 812] · #2 848 partially_adapted (worked_out) [rule 27, ep 814] | ep 812: 846-847 | ep 814: 848-849
+    one-piece, 814: 848-849 → #1 848 partially_adapted (worked_out) [rule 27, ep 813] · #2 849 partially_adapted (worked_out) [rule 27, ep 815] | ep 813: 847-848 | ep 815: 848-849
+    one-piece, 815: 848-849 → #1 848 partially_adapted (worked_out) [rule 27, ep 814] · #2 849 partially_adapted (worked_out) [rule 27, ep 814] | ep 814: 848-849
+    one-piece, 890: 909 → #1 909 whole [rule 29, ep 892] | ep 892: 909-910
+    one-piece, 891: 910 → #1 910 partially_adapted (worked_out) [rule 27, ep 892] | ep 892: 909-910
+    one-piece, 892: 909-910 → #1 909 moved_scene (worked_out) [rule 29, ep 890] · #2 910 partially_adapted (worked_out) [rule 27, ep 891] | ep 890: 909 | ep 891: 910
+    one-piece, 893: 910-911 → #1 910 partially_adapted (worked_out) [rule 27, ep 892] · #2 911 partially_adapted (worked_out) [rule 27, ep 894] | ep 892: 909-910 | ep 894: 911-912
+    one-piece, 899: 913, 915 → #1 913 partially_adapted (worked_out) [rule 27, ep 898] · #2 915 partially_adapted (worked_out) [rule 27, ep 901] | ep 898: 913 | ep 901: 914-915
+    one-piece, 902: 915-916 → #1 915 partially_adapted (worked_out) [rule 27, ep 901] · #2 916 partially_adapted (worked_out) [rule 27, ep 903] | ep 901: 914-915 | ep 903: 916
+    one-piece, 920: 927-928 → #1 927 partially_adapted (worked_out) [rule 27, ep 921] · #2 928 partially_adapted (worked_out) [rule 27, ep 921] | ep 921: 927-928
+    one-piece, 921: 927-928 → #1 927 partially_adapted (worked_out) [rule 27, ep 920] · #2 928 partially_adapted (worked_out) [rule 27, ep 920] | ep 920: 927-928
+    one-piece, 922: 928-929 → #1 928 partially_adapted (worked_out) [rule 27, ep 921] · #2 929 partially_adapted (worked_out) [rule 27, ep 923] | ep 921: 927-928 | ep 923: 928-930
+    one-piece, 923: 928-930 → #1 928 partially_adapted (worked_out) [rule 27, ep 922] · #2 929 partially_adapted (worked_out) [rule 27, ep 922] · #3 930 partially_adapted (worked_out) [rule 27, ep 924] | ep 922: 928-929 | ep 924: 930
+    one-piece, 981: 977 → #1 977 partially_adapted (worked_out) [rule 27, ep 982] | ep 982: 977-978
+    one-piece, 982: 977-978 → #1 977 partially_adapted (worked_out) [rule 27, ep 981] · #2 978 partially_adapted (worked_out) [rule 27, ep 983] | ep 981: 977 | ep 983: 977-978
+    one-piece, 983: 977-978 → #1 977 partially_adapted (worked_out) [rule 27, ep 982] · #2 978 partially_adapted (worked_out) [rule 27, ep 982] | ep 982: 977-978
+    one-piece, 1086: 1058 → #1 1058 whole [rule 29, ep 1088] | ep 1088: 1058-1060
+    one-piece, 1087: 1059 → #1 1059 partially_adapted (worked_out) [rule 27, ep 1088] | ep 1088: 1058-1060
+    one-piece, 1088: 1058-1060 → #1 1058 moved_scene (worked_out) [rule 29, ep 1086] · #2 1059 partially_adapted (worked_out) [rule 27, ep 1087] · #3 1060 partially_adapted (worked_out) [rule 27, ep 1089] | ep 1086: 1058 | ep 1087: 1059 | ep 1089: 1060-1061
+    one-piece, 1091: 1062 → #1 1062 partially_adapted (worked_out) [rule 27, ep 1092] | ep 1092: 1062-1063
+    one-piece, 1092: 1062-1063 → #1 1062 partially_adapted (worked_out) [rule 27, ep 1091] · #2 1063 partially_adapted (worked_out) [rule 27, ep 1093] | ep 1091: 1062 | ep 1093: 1062-1064
+    one-piece, 1093: 1062-1064 → #1 1062 partially_adapted (worked_out) [rule 27, ep 1092] · #2 1063 partially_adapted (worked_out) [rule 27, ep 1092] · #3 1064 partially_adapted (worked_out) [rule 27, ep 1094] | ep 1092: 1062-1063 | ep 1094: 1064-1065
+    one-piece, 1108: 1075-1077 → #1 1075 partially_adapted (worked_out) [rule 27, ep 1107] · #2 1076 whole · #3 1077 partially_adapted (worked_out) [rule 27, ep 1110] | ep 1107: 1074-1075 | ep 1110: 1077
+    one-piece, 1110: 1077 → #1 1077 partially_adapted (worked_out) [rule 27, ep 1108] | ep 1108: 1075-1077
+    one-punch-man, 13: 38-42 → #1 38 whole · #2 39 whole · #3 40 whole · #4 41 partially_adapted (worked_out) [rule 27, ep 14] · #5 42 partially_adapted (worked_out) [rule 27, ep 14] | ep 14: 41-45
+    one-punch-man, 14: 41-45 → #1 41 partially_adapted (worked_out) [rule 27, ep 13] · #2 42 partially_adapted (worked_out) [rule 27, ep 13] · #3 43 whole · #4 44 whole · #5 45 whole | ep 13: 38-42
+    one-punch-man, 16: 41, 52-57 → #1 41 moved_scene (worked_out) [rule 29, ep 13] · #2 52 whole · #3 53 whole · #4 54 whole · #5 55 whole · #6 56 whole · #7 57 whole | ep 13: 38-42
+    one-punch-man, 17: 58-61 → #1 58 whole · #2 59 whole · #3 60 partially_adapted (worked_out) [rule 27, ep 18] · #4 61 partially_adapted (worked_out) [rule 27, ep 18] | ep 18: 60-66
+    one-punch-man, 18: 60-66 → #1 60 partially_adapted (worked_out) [rule 27, ep 17] · #2 61 partially_adapted (worked_out) [rule 27, ep 17] · #3 62 whole · #4 63 whole · #5 64 whole · #6 65 whole · #7 66 whole [rule 29, ep 20] | ep 17: 58-61 | ep 20: 66-67, 69-74
+    oshi-no-ko, 1: 1-10 → #1 1 whole · #2 2 whole · #3 3 whole · #4 4 whole · #5 5 whole · #6 6 whole · #7 7 whole · #8 8 whole · #9 9 whole · #10 10 whole [rule 29, ep 4] | ep 4: 10, 17-19
+    oshi-no-ko, 4: 10, 17-19 → #1 10 moved_scene (worked_out) [rule 29, ep 1] · #2 17 whole · #3 18 whole · #4 19 whole | ep 1: 1-10
+    ragna-crimson, 9: 18-20 → #1 18 whole · #2 19 partially_adapted (worked_out) [rule 27, ep 10] · #3 20 partially_adapted (worked_out) [rule 27, ep 10] | ep 10: 19-21
+    ragna-crimson, 10: 19-21 → #1 19 partially_adapted (worked_out) [rule 27, ep 9] · #2 20 partially_adapted (worked_out) [rule 27, ep 9] · #3 21 whole | ep 9: 18-20
+    ragna-crimson, 11: 22-24 → #1 22 partially_adapted (worked_out) [rule 27, ep 12] · #2 23 partially_adapted (worked_out) [rule 27, ep 12] · #3 24 partially_adapted (worked_out) [rule 27, ep 12] | ep 12: 22-24
+    ragna-crimson, 12: 22-24 → #1 22 partially_adapted (worked_out) [rule 27, ep 11] · #2 23 partially_adapted (worked_out) [rule 27, ep 11] · #3 24 partially_adapted (worked_out) [rule 27, ep 11] | ep 11: 22-24
+    ragna-crimson, 13: 23, 25-29 → #1 23 moved_scene (worked_out) [rule 29, ep 11] · #2 25 whole · #3 26 whole · #4 27 whole · #5 28 whole · #6 29 partially_adapted (worked_out) [rule 27, ep 14] | ep 11: 22-24 | ep 14: 29-33
+    ragna-crimson, 20: 46-47 → #1 46 whole [rule 29, ep 23] · #2 47 whole | ep 23: 46, 52-54
+    ragna-crimson, 21: 48-51 → #1 48 whole · #2 49 whole · #3 50 partially_adapted (worked_out) [rule 27, ep 22] · #4 51 partially_adapted (worked_out) [rule 27, ep 22] | ep 22: 50-52
+    ragna-crimson, 22: 50-52 → #1 50 partially_adapted (worked_out) [rule 27, ep 21] · #2 51 partially_adapted (worked_out) [rule 27, ep 21] · #3 52 partially_adapted (worked_out) [rule 27, ep 23] | ep 21: 48-51 | ep 23: 46, 52-54
+    ragna-crimson, 23: 46, 52-54 → #1 46 moved_scene (worked_out) [rule 29, ep 20] · #2 52 partially_adapted (worked_out) [rule 27, ep 22] · #3 53 whole · #4 54 whole | ep 20: 46-47 | ep 22: 50-52
+    saint-seiya-knights-of-the-zodiac, 27: 25 → #1 25 partially_adapted (worked_out) [rule 27, ep 28] | ep 28: 25
+    saint-seiya-knights-of-the-zodiac, 28: 25 → #1 25 partially_adapted (worked_out) [rule 27, ep 27] | ep 27: 25
+    sakamoto-days, 7: 19-22, 24 → #1 19 whole · #2 20 whole [rule 29, ep 8] · #3 21 whole · #4 22 whole · #5 24 partially_adapted (worked_out) [rule 27, ep 8] | ep 8: 20, 23-27
+    seraph-of-the-end-vampire-reign, 14: 19-20, 22, 21 → #1 19 whole · #2 20 whole · #3 22 whole [rule 28, ep 15] · #4 21 whole [rule 29, ep 6] | ep 6: 6, 21, 7 | ep 15: 23, 22, 18, 37
+    shangri-la-frontier, 9: 17-19 → #1 17 partially_adapted (worked_out) [rule 27, ep 8] · #2 18 partially_adapted (worked_out) [rule 27, ep 10] · #3 19 partially_adapted (worked_out) [rule 27, ep 10] | ep 8: 15-17 | ep 10: 18-21
+    shangri-la-frontier, 10: 18-21 → #1 18 partially_adapted (worked_out) [rule 27, ep 9] · #2 19 partially_adapted (worked_out) [rule 27, ep 9] · #3 20 whole · #4 21 whole | ep 9: 17-19
+    shugo-chara, 65: 27-28 → #1 27 partially_adapted (worked_out) [rule 27, ep 64] · #2 28 partially_adapted (worked_out) [rule 27, ep 74] | ep 64: 27 | ep 74: 28
+    shugo-chara, 74: 28 → #1 28 partially_adapted (worked_out) [rule 27, ep 65] | ep 65: 27-28
+    soul-eater, 29: 29-30 → #1 29 whole · #2 30 partially_adapted (worked_out) [rule 27, ep 30] | ep 30: 30-31
+    soul-eater, 30: 30-31 → #1 30 partially_adapted (worked_out) [rule 27, ep 29] · #2 31 partially_adapted (worked_out) [rule 27, ep 31] | ep 29: 29-30 | ep 31: 30-32
+    soul-eater, 31: 30-32 → #1 30 partially_adapted (worked_out) [rule 27, ep 30] · #2 31 partially_adapted (worked_out) [rule 27, ep 30] · #3 32 whole | ep 30: 30-31
+    spy-x-family, 1: 1 → #1 1 whole [rule 29, ep 3] | ep 3: 1, 3
+    spy-x-family, 3: 1, 3 → #1 1 moved_scene (worked_out) [rule 29, ep 1] · #2 3 whole | ep 1: 1
+    spy-x-family, 39: 61, 62.1, 62.2 → #1 61 whole · #2 62.1 whole [rule 30] · #3 62.2 whole [rule 30]
+    the-case-study-of-vanitas, 11: 19-21 → #1 19 whole [rule 29, ep 12] · #2 20 whole · #3 21 whole | ep 12: 19, 22-23
+    the-case-study-of-vanitas, 12: 19, 22-23 → #1 19 moved_scene (worked_out) [rule 29, ep 11] · #2 22 whole · #3 23 partially_adapted (worked_out) [rule 27, ep 13] | ep 11: 19-21 | ep 13: 23-26
+    the-case-study-of-vanitas, 17: 37-38, 38.5, 39 → #1 37 partially_adapted (worked_out) [rule 27, ep 16] · #2 38 whole · #3 38.5 whole · #4 39 partially_adapted (worked_out) [rule 27, ep 18] | ep 16: 33-34, 34.5, 36-37 | ep 18: 35, 39-40
+    the-case-study-of-vanitas, 18: 35, 39-40 → #1 35 partially_adapted (worked_out) [rule 27, ep 19] · #2 39 partially_adapted (worked_out) [rule 27, ep 17] · #3 40 partially_adapted (worked_out) [rule 27, ep 19] | ep 17: 37-38, 38.5, 39 | ep 19: 35, 39-40
+    the-case-study-of-vanitas, 19: 35, 39-40 → #1 35 partially_adapted (worked_out) [rule 27, ep 18] · #2 39 partially_adapted (worked_out) [rule 27, ep 18] · #3 40 partially_adapted (worked_out) [rule 27, ep 18] | ep 18: 35, 39-40
+    the-prince-of-tennis-national-tournament, 25: 370-375 → #1 370 partially_adapted (worked_out) [rule 27, ep 24] · #2 371 whole · #3 372 whole · #4 373 whole · #5 374 partially_adapted (worked_out) [rule 27, ep 26] · #6 375 partially_adapted (worked_out) [rule 27, ep 26] | ep 24: 365-370 | ep 26: 374-379
+    the-prince-of-tennis-national-tournament, 26: 374-379 → #1 374 partially_adapted (worked_out) [rule 27, ep 25] · #2 375 partially_adapted (worked_out) [rule 27, ep 25] · #3 376 whole · #4 377 whole · #5 378 whole · #6 379 whole | ep 25: 370-375
+    the-seven-deadly-sins, 5: 9-13 → #1 9 partially_adapted (worked_out) [rule 27, ep 4] · #2 10 whole · #3 11 whole · #4 12 partially_adapted (worked_out) [rule 27, ep 6] · #5 13 partially_adapted (worked_out) [rule 27, ep 6] | ep 4: 7-9 | ep 6: 12-17
+    the-seven-deadly-sins, 6: 12-17 → #1 12 partially_adapted (worked_out) [rule 27, ep 5] · #2 13 partially_adapted (worked_out) [rule 27, ep 5] · #3 14 whole · #4 15 whole · #5 16 whole · #6 17 whole | ep 5: 9-13
+    the-seven-deadly-sins, 18: 68-73, 76 → #1 68 whole · #2 69 whole · #3 70 whole · #4 71 whole · #5 72 whole · #6 73 whole · #7 76 partially_adapted (worked_out) [rule 27, ep 20] | ep 20: 76-83
+    the-seven-deadly-sins, 20: 76-83 → #1 76 partially_adapted (worked_out) [rule 27, ep 18] · #2 77 whole · #3 78 whole [rule 29, ep 21] · #4 79 whole · #5 80 whole · #6 81 whole · #7 82 whole · #8 83 whole | ep 18: 68-73, 76 | ep 21: 78, 84-87
+    the-seven-deadly-sins, 21: 78, 84-87 → #1 78 moved_scene (worked_out) [rule 29, ep 20] · #2 84 whole · #3 85 whole · #4 86 whole · #5 87 whole | ep 20: 76-83
+    the-seven-deadly-sins, 33: 120-122, 139 → #1 120 whole · #2 121 whole · #3 122 whole · #4 139 whole [rule 29, ep 37] | ep 37: 130-131, 138-139
+    the-seven-deadly-sins, 37: 130-131, 138-139 → #1 130 few_pages (worked_out) [rule 28, ep 36] · #2 131 whole · #3 138 whole [rule 29, ep 41] · #4 139 moved_scene (worked_out) [rule 29, ep 33] | ep 33: 120-122, 139 | ep 36: 127-130 | ep 41: 138, 143-146
+    the-seven-deadly-sins, 38: 132-133, 140 → #1 132 whole · #2 133 whole · #3 140 partially_adapted (worked_out) [rule 27, ep 39] | ep 39: 134-135, 140-141
+    the-seven-deadly-sins, 39: 134-135, 140-141 → #1 134 whole · #2 135 whole · #3 140 partially_adapted (worked_out) [rule 27, ep 38] · #4 141 partially_adapted (worked_out) [rule 27, ep 40] | ep 38: 132-133, 140 | ep 40: 136-137, 141-143
+    the-seven-deadly-sins, 40: 136-137, 141-143 → #1 136 whole · #2 137 whole · #3 141 partially_adapted (worked_out) [rule 27, ep 39] · #4 142 whole · #5 143 partially_adapted (worked_out) [rule 27, ep 41] | ep 39: 134-135, 140-141 | ep 41: 138, 143-146
+    the-seven-deadly-sins, 41: 138, 143-146 → #1 138 moved_scene (worked_out) [rule 29, ep 37] · #2 143 partially_adapted (worked_out) [rule 27, ep 40] · #3 144 whole · #4 145 whole · #5 146 whole | ep 37: 130-131, 138-139 | ep 40: 136-137, 141-143
+    the-seven-deadly-sins, 61: 219-223 → #1 219 whole [rule 29, ep 53] · #2 220 whole · #3 221 whole · #4 222 whole · #5 223 partially_adapted (worked_out) [rule 27, ep 62] | ep 53: 197, 219, 225 | ep 62: 223-225
+    the-seven-deadly-sins, 62: 223-225 → #1 223 partially_adapted (worked_out) [rule 27, ep 61] · #2 224 whole · #3 225 whole [rule 29, ep 53] | ep 53: 197, 219, 225 | ep 61: 219-223
+    the-seven-deadly-sins, 77: 268, 273, 285-286 → #1 268 whole · #2 273 whole [rule 29, ep 80] · #3 285 whole · #4 286 partially_adapted (worked_out) [rule 27, ep 78] | ep 78: 269-271, 286-287 | ep 80: 271-273, 289-292
+    the-seven-deadly-sins, 78: 269-271, 286-287 → #1 269 whole · #2 270 whole · #3 271 whole [rule 29, ep 79] · #4 286 partially_adapted (worked_out) [rule 27, ep 77] · #5 287 partially_adapted (worked_out) [rule 27, ep 79] | ep 77: 268, 273, 285-286 | ep 79: 271, 287-289
+    the-seven-deadly-sins, 79: 271, 287-289 → #1 271 moved_scene (worked_out) [rule 29, ep 78] · #2 287 partially_adapted (worked_out) [rule 27, ep 78] · #3 288 whole · #4 289 partially_adapted (worked_out) [rule 27, ep 80] | ep 78: 269-271, 286-287 | ep 80: 271-273, 289-292
+    the-seven-deadly-sins, 81: 274-277 → #1 274 whole · #2 275 whole · #3 276 whole · #4 277 whole [rule 28, ep 82] | ep 82: 277-280
+    the-seven-deadly-sins, 82: 277-280 → #1 277 few_pages (worked_out) [rule 28, ep 81] · #2 278 whole · #3 279 whole · #4 280 whole | ep 81: 274-277
+    the-seven-deadly-sins, 89: 306-307, 309 → #1 306 whole · #2 307 whole · #3 309 partially_adapted (worked_out) [rule 27, ep 90] | ep 90: 308, 309, 310
+    the-seven-deadly-sins, 90: 308, 309, 310 → #1 308 whole · #2 309 partially_adapted (worked_out) [rule 27, ep 89] · #3 310 whole | ep 89: 306-307, 309
+    the-summer-hikaru-died, 6: 13-16 → #1 13 moved_scene (worked_out) [rule 29, ep 2] · #2 14 partially_adapted (worked_out) [rule 27, ep 5] · #3 15 whole · #4 16 partially_adapted (worked_out) [rule 27, ep 7] | ep 2: 3-5, 12-13 | ep 5: 10-12, 14 | ep 7: 16
+    the-summer-hikaru-died, 9: 20-22 → #1 20 whole [rule 29, ep 10] · #2 21 whole · #3 22 partially_adapted (worked_out) [rule 27, ep 10] | ep 10: 20, 22-24
+    the-summer-hikaru-died, 10: 20, 22-24 → #1 20 moved_scene (worked_out) [rule 29, ep 9] · #2 22 partially_adapted (worked_out) [rule 27, ep 9] · #3 23 partially_adapted (worked_out) [rule 27, ep 11] · #4 24 partially_adapted (worked_out) [rule 27, ep 11] | ep 9: 20-22 | ep 11: 23-26
+    the-summer-hikaru-died, 11: 23-26 → #1 23 partially_adapted (worked_out) [rule 27, ep 10] · #2 24 partially_adapted (worked_out) [rule 27, ep 10] · #3 25 whole · #4 26 whole | ep 10: 20, 22-24
+    to-your-eternity, 12: 28, 28, 30-31 → #1 28 whole · #2 30 whole · #3 31 whole
+    to-your-eternity, 14: 34-38 → #1 34 partially_adapted (worked_out) [rule 27, ep 13] · #2 35 whole [rule 29, ep 16] · #3 36 whole · #4 37 whole · #5 38 partially_adapted (worked_out) [rule 27, ep 15] | ep 13: 32-34 | ep 15: 38-41 | ep 16: 35, 42-43
+    to-your-eternity, 16: 35, 42-43 → #1 35 moved_scene (worked_out) [rule 29, ep 14] · #2 42 whole · #3 43 whole | ep 14: 34-38
+    tokyo-ghoul-re, 15: 63, 73, 77, 80-81, 87-93 → #1 63 whole · #2 73 moved_scene (worked_out) [rule 29, ep 14] · #3 77 whole · #4 80 whole · #5 81 moved_scene (worked_out) [rule 29, ep 14] · #6 87 whole · #7 88 whole · #8 89 whole · #9 90 whole · #10 91 whole · #11 92 whole · #12 93 whole | ep 14: 69-76, 81-82
+    tougen-anki, 3: 6-7, 6, 9-10 → #1 6 whole · #2 7 whole · #3 9 whole · #4 10 partially_adapted (worked_out) [rule 27, ep 4] | ep 4: 10-14
+    tougen-anki, 18: 49, 51-53 → #1 49 moved_scene (worked_out) [rule 29, ep 17] · #2 51 partially_adapted (worked_out) [rule 27, ep 17] · #3 52 whole · #4 53 partially_adapted (worked_out) [rule 27, ep 19] | ep 17: 46-51 | ep 19: 53-55
+    tougen-anki, 30: 95-97, 99-100 → #1 95 partially_adapted (worked_out) [rule 27, ep 29] · #2 96 whole · #3 97 whole [rule 29, ep 31] · #4 99 whole · #5 100 whole | ep 29: 93-95 | ep 31: 97, 101, 103, 102, 104
+    tougen-anki, 31: 97, 101, 103, 102, 104 → #1 97 moved_scene (worked_out) [rule 29, ep 30] · #2 101 whole · #3 103 whole · #4 102 whole · #5 104 partially_adapted (worked_out) [rule 27, ep 32] | ep 30: 95-97, 99-100 | ep 32: 104, 98, 105-106
+    tougen-anki, 33: 106-110 → #1 106 partially_adapted (worked_out) [rule 27, ep 32] · #2 107 whole · #3 108 whole · #4 109 whole · #5 110 partially_adapted (worked_out) [rule 27, ep 34] | ep 32: 104, 98, 105-106 | ep 34: 111-113, 110, 114-115
+    tougen-anki, 34: 111-113, 110, 114-115 → #1 111 whole · #2 112 whole · #3 113 whole · #4 110 partially_adapted (worked_out) [rule 27, ep 33] · #5 114 whole · #6 115 whole | ep 33: 106-110
+    twin-star-exorcists, 6: 6 → #1 6 partially_adapted (worked_out) [rule 27, ep 8] | ep 8: 6-7
+    twin-star-exorcists, 8: 6-7 → #1 6 partially_adapted (worked_out) [rule 27, ep 6] · #2 7 whole | ep 6: 6
+    twin-star-exorcists, 9: 8-10 → #1 8 whole · #2 9 whole · #3 10 partially_adapted (worked_out) [rule 27, ep 17] | ep 17: 10-11
+    twin-star-exorcists, 17: 10-11 → #1 10 partially_adapted (worked_out) [rule 27, ep 9] · #2 11 whole | ep 9: 8-10
+    vinland-saga, 2: 5-7, 9 → #1 5 whole · #2 6 whole · #3 7 whole · #4 9 partially_adapted (worked_out) [rule 27, ep 3] | ep 3: 8-11
+    vinland-saga, 20: 43-45 → #1 43 whole [rule 29, ep 21] · #2 44 whole · #3 45 partially_adapted (worked_out) [rule 27, ep 21] | ep 21: 48-49, 43, 50, 45
+    vinland-saga, 21: 48-49, 43, 50, 45 → #1 48 whole · #2 49 whole · #3 43 moved_scene (worked_out) [rule 29, ep 20] · #4 50 whole · #5 45 partially_adapted (worked_out) [rule 27, ep 20] | ep 20: 43-45
+    vinland-saga, 34: 72-73 → #1 72 whole · #2 73 whole [rule 29, ep 37] | ep 37: 73-74, 79
+    vinland-saga, 39: 82-84 → #1 82 whole · #2 83 partially_adapted (worked_out) [rule 27, ep 40] · #3 84 partially_adapted (worked_out) [rule 27, ep 40] | ep 40: 83-85
+    vinland-saga, 40: 83-85 → #1 83 partially_adapted (worked_out) [rule 27, ep 39] · #2 84 partially_adapted (worked_out) [rule 27, ep 39] · #3 85 whole | ep 39: 82-84
+    vinland-saga, 44: 92-93 → #1 92 whole · #2 93 whole [rule 29, ep 47] | ep 47: 93, 98-99
+    vinland-saga, 47: 93, 98-99 → #1 93 moved_scene (worked_out) [rule 29, ep 44] · #2 98 whole · #3 99 whole | ep 44: 92-93
+    welcome-to-demon-school-iruma-kun, 76: 178, 181 → #1 178 whole [rule 29, ep 77] · #2 181 partially_adapted (worked_out) [rule 27, ep 77] | ep 77: 178-181
+    welcome-to-demon-school-iruma-kun, 85: 187-189, 191 → #1 187 whole · #2 188 whole · #3 189 whole [rule 29, ep 86] · #4 191 partially_adapted (worked_out) [rule 27, ep 86] | ep 86: 189-193
+    witch-watch, 5: 13, 15-16 → #1 13 whole · #2 15 whole · #3 16 partially_adapted (worked_out) [rule 27, ep 6] | ep 6: 16, 12, 17
+    world-trigger, 32: 71-74 → #1 71 whole · #2 72 whole · #3 73 partially_adapted (worked_out) [rule 27, ep 33] · #4 74 partially_adapted (worked_out) [rule 27, ep 33] | ep 33: 73-76
+    world-trigger, 33: 73-76 → #1 73 partially_adapted (worked_out) [rule 27, ep 32] · #2 74 partially_adapted (worked_out) [rule 27, ep 32] · #3 75 whole · #4 76 partially_adapted (worked_out) [rule 27, ep 34] | ep 32: 71-74 | ep 34: 76-79
+    x, 3: 8-10 → #1 8 partially_adapted (worked_out) [rule 27, ep 2] · #2 9 whole · #3 10 whole [rule 29, ep 8] | ep 2: 1-8 | ep 8: 10, 21, 22-23
+    x, 6: 15-21 → #1 15 whole · #2 16 whole · #3 17 whole · #4 18 whole · #5 19 whole · #6 20 whole · #7 21 whole [rule 28, ep 8] | ep 8: 10, 21, 22-23
+    x, 8: 10, 21, 22-23 → #1 10 moved_scene (worked_out) [rule 29, ep 3] · #2 21 few_pages (worked_out) [rule 28, ep 6] · #3 22 whole · #4 23 whole | ep 3: 8-10 | ep 6: 15-21
+    zatch-bell, 18: 40, 52-53 → #1 40 whole [rule 29, ep 19] · #2 52 whole · #3 53 whole | ep 19: 40-43
+    zatch-bell, 121: 186-187 → #1 186 whole · #2 187 few_pages (worked_out) [rule 28, ep 124] | ep 124: 187
+    zatch-bell, 124: 187 → #1 187 whole [rule 28, ep 121] | ep 121: 186-187
+
+The checks (the plain pass and the stored values; any MISS stops the run)
+  ok   positions read = lists read: 9416 = 9416
+  ok   lists with a sentence (plain pass) = lists read − no sentence: 9093 = 9093
+  ok   entries agree, over the lists both passes split into as many entries: 12477 = 12477
+  ok   converted lists the two passes split differently = 0: 0 = 0
+  ok   converted lists the plain pass does not read as plain = 0: 0 = 0
+  ok   rows = the converted lists’ chapters (plain pass): 15458 = 15458
+  ok   converted lists whose rows are not the plain pass’s chapters in seq order, seq 1..n = 0: 0 = 0
+  ok   rows on a waiting list = 0: 0 = 0
+  ok   whole rows whose chapter another position of the series names = 0: 0 = 0
+  ok   whole rows whose chapter any other position’s sentence names anywhere = 0: 0 = 0
+  ok   partially_adapted rows not at an edge shared with the neighboring position = 0: 0 = 0
+  ok   converted lists of a series not counted in chapters = 0: 0 = 0
+  ok   converted lists with a chapter outside their stored START to END = 0: 0 = 0
+  ok   second round: rows = its lists’ chapters (plain pass), a number named twice counted once (held also by the order check below: any count that differs differs on a list): 1286 = 1286
+  ok   second round: lists whose rows are not the plain pass’s chapters in seq order, a repeat at its first place, seq 1..n = 0: 0 = 0
+  ok   second round: whole rows another position names plainly with no excuse found by hand (the earlier holder of a later stray, the untouched side of a rule 28 pair, the other list’s own stray; held also by rule 27, 28 and 29 by hand, the stray, outside and words-or-filler checks) = 0: 0 = 0
+  ok   second round: whole rows any other sentence names anywhere, but with that excuse from a plain sentence (held also by rule 27, 28 and 29 by hand, the stray, outside and words-or-filler checks) = 0: 0 = 0
+  ok   converted lists with a chapter outside their stored START to END (rule 30: second-round lists; a derived list by any whole number above END, decision D; a researched row by its whole part, but a few pages or a moved scene) = 0: 0 = 0
+  ok   rule 27 by hand: second-round rows partially_adapted on the edge by rank (decision C) of neighbors sharing one or two, or on identical neighbors, and nowhere else = 0: 0 = 0
+  ok   rule 28 by hand: second-round rows few_pages where a researched START or END leaves out the chapter its neighbor agrees on (decision E), and nowhere else = 0: 0 = 0
+  ok   rule 29 by hand: second-round rows moved_scene where an earlier position holds the chapter inside its own run and no rule above sizes it, and nowhere else = 0: 0 = 0
+  ok   rule 27 and decision F: second-round lists in a pair whose sized edge leaves a researched START to END = 0: 0 = 0
+  ok   rule 31: second-round lists with two rows of one chapter, or researched lists naming a number twice = 0: 0 = 0
+  ok   rule 33: second-round derived whole rows below the previous position’s highest that no earlier position holds inside its run = 0: 0 = 0
+  ok   rule 33: second-round lists sharing three chapters or more with a neighbor, not identical = 0: 0 = 0
+  ok   second-round lists converted with a chapter a sentence with words or a filler row names = 0: 0 = 0
+  ok   decision I: rows whose written_by, source_kind or certainty is not the position’s own by hand (worked_out exactly on a rule’s partially_adapted, few_pages or moved_scene row; on a first-round list on its partially_adapted row) = 0: 0 = 0
+  ok   first-round lists whose rows the second round changed, row for row (of 6217) = 0: 0 = 0
+
+The top-up: every list the converter converts, beside episode_chapters
+  lists 6608: held the same 6217 · not held yet 391 (1286 rows) · held otherwise 0
+
+Not held yet (each written whole by --apply)
+  a-couple-of-cuckoos, episode 34: 100-105 → #1 100 whole [afg · derived · anime_filler_guide] · #2 101 whole [afg · derived · anime_filler_guide] · #3 102 whole [afg · derived · anime_filler_guide] · #4 103 whole [afg · derived · anime_filler_guide] · #5 104 partially_adapted [afg · worked_out · anime_filler_guide] · #6 105 partially_adapted [afg · worked_out · anime_filler_guide]
+  a-couple-of-cuckoos, episode 35: 104-109 → #1 104 partially_adapted [afg · worked_out · anime_filler_guide] · #2 105 partially_adapted [afg · worked_out · anime_filler_guide] · #3 106 whole [afg · derived · anime_filler_guide] · #4 107 whole [afg · derived · anime_filler_guide] · #5 108 whole [afg · derived · anime_filler_guide] · #6 109 whole [afg · derived · anime_filler_guide]
+  a-couple-of-cuckoos, episode 36: 108, 110-112 → #1 108 moved_scene [afg · worked_out · anime_filler_guide] · #2 110 whole [afg · derived · anime_filler_guide] · #3 111 whole [afg · derived · anime_filler_guide] · #4 112 whole [afg · derived · anime_filler_guide]
+  akame-ga-kill, episode 9: 15, 17-18 → #1 15 whole [afg · derived · anime_filler_guide] · #2 17 partially_adapted [afg · worked_out · anime_filler_guide] · #3 18 partially_adapted [afg · worked_out · anime_filler_guide]
+  akame-ga-kill, episode 10: 17-19 → #1 17 partially_adapted [afg · worked_out · anime_filler_guide] · #2 18 partially_adapted [afg · worked_out · anime_filler_guide] · #3 19 whole [afg · derived · anime_filler_guide]
+  attack-on-titan, episode 39: 54-59 → #1 54 whole [afg · derived · anime_filler_guide] · #2 55 whole [afg · derived · anime_filler_guide] · #3 56 whole [afg · derived · anime_filler_guide] · #4 57 whole [afg · derived · anime_filler_guide] · #5 58 whole [afg · derived · anime_filler_guide] · #6 59 partially_adapted [afg · worked_out · anime_filler_guide]
+  attack-on-titan, episode 41: 57, 59-61 → #1 57 moved_scene [afg · worked_out · anime_filler_guide] · #2 59 partially_adapted [afg · worked_out · anime_filler_guide] · #3 60 whole [afg · derived · anime_filler_guide] · #4 61 whole [afg · derived · anime_filler_guide]
+  attack-on-titan, episode 43: 54, 62-65 → #1 54 moved_scene [afg · worked_out · anime_filler_guide] · #2 62 partially_adapted [afg · worked_out · anime_filler_guide] · #3 63 whole [afg · derived · anime_filler_guide] · #4 64 partially_adapted [afg · worked_out · anime_filler_guide] · #5 65 partially_adapted [afg · worked_out · anime_filler_guide]
+  attack-on-titan, episode 44: 64-66 → #1 64 partially_adapted · #2 65 partially_adapted · #3 66 partially_adapted [afg · worked_out · anime_filler_guide]
+  attack-on-titan, episode 69: 107-108 → #1 107 partially_adapted · #2 108 partially_adapted [afg · worked_out · anime_filler_guide]
+  attack-on-titan, episode 70: 107-109 → #1 107 partially_adapted [afg · worked_out · anime_filler_guide] · #2 108 partially_adapted [afg · worked_out · anime_filler_guide] · #3 109 whole [afg · derived · anime_filler_guide]
+  attack-on-titan, episode 71: 110-111 → #1 110 partially_adapted · #2 111 partially_adapted [afg · worked_out · anime_filler_guide]
+  ayakashi-triangle, episode 1: 1-2 → #1 1 partially_adapted · #2 2 partially_adapted [afg · worked_out · anime_filler_guide]
+  ayakashi-triangle, episode 2: 1-3 → #1 1 partially_adapted [afg · worked_out · anime_filler_guide] · #2 2 partially_adapted [afg · worked_out · anime_filler_guide] · #3 3 whole [afg · derived · anime_filler_guide]
+  beelzebub, episode 26: 50-51 → #1 50 partially_adapted · #2 51 partially_adapted [afg · worked_out · anime_filler_guide]
+  beelzebub, episode 29: 50-53 → #1 50 partially_adapted [afg · worked_out · anime_filler_guide] · #2 51 partially_adapted [afg · worked_out · anime_filler_guide] · #3 52 whole [afg · derived · anime_filler_guide] · #4 53 partially_adapted [afg · worked_out · anime_filler_guide]
+  beelzebub, episode 37: 77-80 → #1 77 whole [afg · derived · anime_filler_guide] · #2 78 whole [afg · derived · anime_filler_guide] · #3 79 partially_adapted [afg · worked_out · anime_filler_guide] · #4 80 partially_adapted [afg · worked_out · anime_filler_guide]
+  beelzebub, episode 38: 79-82 → #1 79 partially_adapted [afg · worked_out · anime_filler_guide] · #2 80 partially_adapted [afg · worked_out · anime_filler_guide] · #3 81 whole [afg · derived · anime_filler_guide] · #4 82 partially_adapted [afg · worked_out · anime_filler_guide]
+  beelzebub, episode 40: 82-84 → #1 82 partially_adapted [afg · worked_out · anime_filler_guide] · #2 83 whole [afg · derived · anime_filler_guide] · #3 84 whole [afg · derived · anime_filler_guide]
+  beelzebub, episode 41: 82, 85-87 → #1 82 moved_scene [afg · worked_out · anime_filler_guide] · #2 85 whole [afg · derived · anime_filler_guide] · #3 86 whole [afg · derived · anime_filler_guide] · #4 87 whole [afg · derived · anime_filler_guide]
+  beelzebub, episode 42: 88-90 → #1 88 whole [afg · derived · anime_filler_guide] · #2 89 partially_adapted [afg · worked_out · anime_filler_guide] · #3 90 partially_adapted [afg · worked_out · anime_filler_guide]
+  beelzebub, episode 48: 106-110 → #1 106 whole [manual · researched] · #2 107 whole [manual · researched] · #3 108 whole [manual · researched] · #4 109 whole [manual · researched] · #5 110 partially_adapted [manual · worked_out]
+  beelzebub, episode 50: 110-113 → #1 110 partially_adapted [manual · worked_out] · #2 111 whole [manual · researched] · #3 112 whole [manual · researched] · #4 113 whole [manual · researched]
+  black-clover, episode 18: 18-20 → #1 18 whole [afg · derived · anime_filler_guide] · #2 19 partially_adapted [afg · worked_out · anime_filler_guide] · #3 20 partially_adapted [afg · worked_out · anime_filler_guide]
+  black-clover, episode 19: 19-21 → #1 19 partially_adapted [afg · worked_out · anime_filler_guide] · #2 20 partially_adapted [afg · worked_out · anime_filler_guide] · #3 21 whole [afg · derived · anime_filler_guide]
+  black-clover, episode 23: 28-31 → #1 28 whole · #2 29 whole · #3 30 whole · #4 31 whole [afg · derived · anime_filler_guide]
+  black-clover, episode 24: 28-29, 32 → #1 28 moved_scene · #2 29 moved_scene · #3 32 partially_adapted [afg · worked_out · anime_filler_guide]
+  black-clover, episode 25: 30, 32-33 → #1 30 moved_scene [afg · worked_out · anime_filler_guide] · #2 32 partially_adapted [afg · worked_out · anime_filler_guide] · #3 33 whole [afg · derived · anime_filler_guide]
+  black-clover, episode 38: 54, 56 → #1 54 whole [afg · derived · anime_filler_guide] · #2 56 partially_adapted [afg · worked_out · anime_filler_guide]
+  black-clover, episode 90: 140-142 → #1 140 whole [afg · derived · anime_filler_guide] · #2 141 whole [afg · derived · anime_filler_guide] · #3 142 partially_adapted [afg · worked_out · anime_filler_guide]
+  black-clover, episode 92: 142-143 → #1 142 partially_adapted [afg · worked_out · anime_filler_guide] · #2 143 whole [afg · derived · anime_filler_guide]
+  black-clover, episode 110: 182-183, 186 → #1 182 whole [afg · derived · anime_filler_guide] · #2 183 whole [afg · derived · anime_filler_guide] · #3 186 partially_adapted [afg · worked_out · anime_filler_guide]
+  black-clover, episode 166: 254-258 → #1 254 whole [afg · derived · anime_filler_guide] · #2 255 whole [afg · derived · anime_filler_guide] · #3 256 whole [afg · derived · anime_filler_guide] · #4 257 whole [afg · derived · anime_filler_guide] · #5 258 partially_adapted [afg · worked_out · anime_filler_guide]
+  black-clover, episode 167: 255, 258-260 → #1 255 moved_scene [afg · worked_out · anime_filler_guide] · #2 258 partially_adapted [afg · worked_out · anime_filler_guide] · #3 259 whole [afg · derived · anime_filler_guide] · #4 260 whole [afg · derived · anime_filler_guide]
+  black-clover, episode 171: 270-275 → #1 270 whole [afg · derived · anime_filler_guide] · #2 271 whole [afg · derived · anime_filler_guide] · #3 272 whole [afg · derived · anime_filler_guide] · #4 273 whole [afg · derived · anime_filler_guide] · #5 274 whole [afg · derived · anime_filler_guide] · #6 275 partially_adapted [afg · worked_out · anime_filler_guide]
+  black-lagoon, episode 25: 44-52 → #1 44 whole [manual · researched] · #2 45 whole [manual · researched] · #3 46 whole [manual · researched] · #4 47 whole [manual · researched] · #5 48 whole [manual · researched] · #6 49 whole [manual · researched] · #7 50 whole [manual · researched] · #8 51 partially_adapted [manual · worked_out] · #9 52 partially_adapted [manual · worked_out]
+  black-lagoon, episode 26: 51-56 → #1 51 partially_adapted [manual · worked_out] · #2 52 partially_adapted [manual · worked_out] · #3 53 whole [manual · researched] · #4 54 whole [manual · researched] · #5 55 whole [manual · researched] · #6 56 partially_adapted [manual · worked_out]
+  blue-exorcist, episode 28: 18, 20 → #1 18 moved_scene [afg · worked_out · anime_filler_guide] · #2 20 whole [afg · derived · anime_filler_guide]
+  blue-exorcist, episode 38: 38-39, 41, 43 → #1 38 whole · #2 39 whole · #3 41 whole · #4 43 whole [afg · derived · anime_filler_guide]
+  blue-exorcist, episode 47: 61-64, 64.5 → #1 61 partially_adapted [afg · worked_out · anime_filler_guide] · #2 62 whole [afg · derived · anime_filler_guide] · #3 63 whole [afg · derived · anime_filler_guide] · #4 64 partially_adapted [afg · worked_out · anime_filler_guide] · #5 64.5 whole [afg · derived · anime_filler_guide]
+  blue-exorcist, episode 48: 64-66 → #1 64 partially_adapted [afg · worked_out · anime_filler_guide] · #2 65 whole [afg · derived · anime_filler_guide] · #3 66 whole [afg · derived · anime_filler_guide]
+  blue-exorcist, episode 62: 100-101 → #1 100 whole [afg · derived · anime_filler_guide] · #2 101 partially_adapted [afg · worked_out · anime_filler_guide]
+  blue-exorcist, episode 69: 115-116, 116.1 → #1 115 whole [afg · derived · anime_filler_guide] · #2 116 whole [afg · derived · anime_filler_guide] · #3 116.1 partially_adapted [afg · worked_out · anime_filler_guide]
+  blue-exorcist, episode 70: 116.1, 117 → #1 116.1 partially_adapted [afg · worked_out · anime_filler_guide] · #2 117 whole [afg · derived · anime_filler_guide]
+  boruto-naruto-next-generations, episode 188: 24 → #1 24 whole [afg · derived · anime_filler_guide]
+  boruto-naruto-next-generations, episode 192: 24, 26 → #1 24 moved_scene · #2 26 partially_adapted [afg · worked_out · anime_filler_guide]
+  boruto-naruto-next-generations, episode 208: 43-44 → #1 43 partially_adapted [afg · worked_out · anime_filler_guide] · #2 44 whole [afg · derived · anime_filler_guide]
+  boruto-naruto-next-generations, episode 210: 45 → #1 45 partially_adapted [afg · worked_out · anime_filler_guide]
+  boruto-naruto-next-generations, episode 212: 44-45 → #1 44 moved_scene · #2 45 partially_adapted [afg · worked_out · anime_filler_guide]
+  boruto-naruto-next-generations, episode 213: 45-46 → #1 45 partially_adapted [afg · worked_out · anime_filler_guide] · #2 46 whole [afg · derived · anime_filler_guide]
+  call-of-the-night, episode 2: 3-6 → #1 3 partially_adapted [afg · worked_out · anime_filler_guide] · #2 4 whole [afg · derived · anime_filler_guide] · #3 5 partially_adapted [afg · worked_out · anime_filler_guide] · #4 6 partially_adapted [afg · worked_out · anime_filler_guide]
+  call-of-the-night, episode 3: 5-8 → #1 5 partially_adapted [afg · worked_out · anime_filler_guide] · #2 6 partially_adapted [afg · worked_out · anime_filler_guide] · #3 7 whole [afg · derived · anime_filler_guide] · #4 8 whole [afg · derived · anime_filler_guide]
+  call-of-the-night, episode 5: 12-13, 15-16 → #1 12 whole [afg · derived · anime_filler_guide] · #2 13 whole [afg · derived · anime_filler_guide] · #3 15 whole [afg · derived · anime_filler_guide] · #4 16 partially_adapted [afg · worked_out · anime_filler_guide]
+  call-of-the-night, episode 14: 47, 51-53 → #1 47 whole · #2 51 whole · #3 52 whole · #4 53 whole [afg · derived · anime_filler_guide]
+  call-of-the-night, episode 20: 68-71, 73-77 → #1 68 whole [afg · derived · anime_filler_guide] · #2 69 whole [afg · derived · anime_filler_guide] · #3 70 whole [afg · derived · anime_filler_guide] · #4 71 whole [afg · derived · anime_filler_guide] · #5 73 whole [afg · derived · anime_filler_guide] · #6 74 whole [afg · derived · anime_filler_guide] · #7 75 whole [afg · derived · anime_filler_guide] · #8 76 partially_adapted [afg · worked_out · anime_filler_guide] · #9 77 partially_adapted [afg · worked_out · anime_filler_guide]
+  call-of-the-night, episode 21: 76-82 → #1 76 partially_adapted [afg · worked_out · anime_filler_guide] · #2 77 partially_adapted [afg · worked_out · anime_filler_guide] · #3 78 whole [afg · derived · anime_filler_guide] · #4 79 whole [afg · derived · anime_filler_guide] · #5 80 whole [afg · derived · anime_filler_guide] · #6 81 whole [afg · derived · anime_filler_guide] · #7 82 partially_adapted [afg · worked_out · anime_filler_guide]
+  cardcaptor-sakura, episode 1: 1-2 → #1 1 whole [manual · researched] · #2 2 partially_adapted [manual · worked_out]
+  cardcaptor-sakura, episode 5: 1 → #1 1 moved_scene [manual · worked_out]
+  cardcaptor-sakura, episode 9: 8-9 → #1 8 moved_scene [manual · worked_out] · #2 9 whole [manual · researched]
+  cardcaptor-sakura, episode 69: 44-46 → #1 44 whole · #2 45 whole · #3 46 whole [manual · researched]
+  chained-soldier, episode 10: 30-33, 35 → #1 30 partially_adapted [afg · worked_out · anime_filler_guide] · #2 31 whole [afg · derived · anime_filler_guide] · #3 32 whole [afg · derived · anime_filler_guide] · #4 33 whole [afg · derived · anime_filler_guide] · #5 35 partially_adapted [afg · worked_out · anime_filler_guide]
+  chained-soldier, episode 15: 52, 54, 56.5 → #1 52 partially_adapted [afg · worked_out · anime_filler_guide] · #2 54 whole [afg · derived · anime_filler_guide] · #3 56.5 whole [afg · derived · anime_filler_guide]
+  chained-soldier, episode 17: 59-62 → #1 59 partially_adapted [afg · worked_out · anime_filler_guide] · #2 60 whole [afg · derived · anime_filler_guide] · #3 61 whole [afg · derived · anime_filler_guide] · #4 62 whole [afg · derived · anime_filler_guide]
+  chained-soldier, episode 18: 54, 60, 63-65 → #1 54 moved_scene [afg · worked_out · anime_filler_guide] · #2 60 moved_scene [afg · worked_out · anime_filler_guide] · #3 63 whole [afg · derived · anime_filler_guide] · #4 64 whole [afg · derived · anime_filler_guide] · #5 65 whole [afg · derived · anime_filler_guide]
+  delicious-in-dungeon, episode 7: 14-16 → #1 14 whole · #2 15 whole · #3 16 whole [afg · derived · anime_filler_guide]
+  delicious-in-dungeon, episode 14: 15, 31-33 → #1 15 moved_scene [afg · worked_out · anime_filler_guide] · #2 31 whole [afg · derived · anime_filler_guide] · #3 32 whole [afg · derived · anime_filler_guide] · #4 33 partially_adapted [afg · worked_out · anime_filler_guide]
+  demon-slayer-kimetsu-no-yaiba, episode 25: 50-51, 53 → #1 50 partially_adapted [afg · worked_out · anime_filler_guide] · #2 51 whole [afg · derived · anime_filler_guide] · #3 53 partially_adapted [afg · worked_out · anime_filler_guide]
+  demon-slayer-kimetsu-no-yaiba, episode 56: 128-131 → #1 128 whole [afg · derived · anime_filler_guide] · #2 129 whole [afg · derived · anime_filler_guide] · #3 130 partially_adapted [afg · worked_out · anime_filler_guide] · #4 131 partially_adapted [afg · worked_out · anime_filler_guide]
+  demon-slayer-kimetsu-no-yaiba, episode 57: 130-131 → #1 130 partially_adapted · #2 131 partially_adapted [afg · worked_out · anime_filler_guide]
+  detective-conan, episode 1178: 1116-1118 → #1 1116 partially_adapted · #2 1117 partially_adapted · #3 1118 partially_adapted [manual · worked_out]
+  detective-conan, episode 1179: 1116-1118 → #1 1116 partially_adapted · #2 1117 partially_adapted · #3 1118 partially_adapted [manual · worked_out]
+  dorohedoro, episode 9: 27-31 → #1 27 whole [afg · derived · anime_filler_guide] · #2 28 whole [afg · derived · anime_filler_guide] · #3 29 whole [afg · derived · anime_filler_guide] · #4 30 partially_adapted [afg · worked_out · anime_filler_guide] · #5 31 partially_adapted [afg · worked_out · anime_filler_guide]
+  dorohedoro, episode 10: 30-31, 33-35 → #1 30 partially_adapted [afg · worked_out · anime_filler_guide] · #2 31 partially_adapted [afg · worked_out · anime_filler_guide] · #3 33 whole [afg · derived · anime_filler_guide] · #4 34 whole [afg · derived · anime_filler_guide] · #5 35 partially_adapted [afg · worked_out · anime_filler_guide]
+  dragon-ball-z, episode 59: 270 → #1 270 partially_adapted [afg · worked_out · anime_filler_guide]
+  dragon-ball-z, episode 60: 270-271 → #1 270 partially_adapted · #2 271 partially_adapted [afg · worked_out · anime_filler_guide]
+  dragon-ball-z, episode 61: 270-272 → #1 270 partially_adapted · #2 271 partially_adapted · #3 272 partially_adapted [afg · worked_out · anime_filler_guide]
+  dragon-ball-z, episode 162: 384-386 → #1 384 whole [afg · derived · anime_filler_guide] · #2 385 partially_adapted [afg · worked_out · anime_filler_guide] · #3 386 partially_adapted [afg · worked_out · anime_filler_guide]
+  dragon-ball-z, episode 163: 385-386 → #1 385 partially_adapted · #2 386 partially_adapted [afg · worked_out · anime_filler_guide]
+  dragon-ball-z, episode 224: 451-452 → #1 451 partially_adapted · #2 452 partially_adapted [afg · worked_out · anime_filler_guide]
+  dragon-ball-z, episode 225: 452-453 → #1 452 partially_adapted [afg · worked_out · anime_filler_guide] · #2 453 whole [afg · derived · anime_filler_guide]
+  dragon-ball-z, episode 226: 452, 454 → #1 452 moved_scene [afg · worked_out · anime_filler_guide] · #2 454 whole [afg · derived · anime_filler_guide]
+  fairy-tail, episode 18: 45-46 → #1 45 whole [afg · derived · anime_filler_guide] · #2 46 partially_adapted [afg · worked_out · anime_filler_guide]
+  fairy-tail, episode 21: 46-48 → #1 46 partially_adapted [afg · worked_out · anime_filler_guide] · #2 47 whole [afg · derived · anime_filler_guide] · #3 48 whole [afg · derived · anime_filler_guide]
+  fire-force, episode 19: 66-70 → #1 66 partially_adapted [afg · worked_out · anime_filler_guide] · #2 67 whole [afg · derived · anime_filler_guide] · #3 68 whole [afg · derived · anime_filler_guide] · #4 69 partially_adapted [afg · worked_out · anime_filler_guide] · #5 70 partially_adapted [afg · worked_out · anime_filler_guide]
+  fire-force, episode 20: 69-74 → #1 69 partially_adapted [afg · worked_out · anime_filler_guide] · #2 70 partially_adapted [afg · worked_out · anime_filler_guide] · #3 71 whole [afg · derived · anime_filler_guide] · #4 72 whole [afg · derived · anime_filler_guide] · #5 73 whole [afg · derived · anime_filler_guide] · #6 74 whole [afg · derived · anime_filler_guide]
+  fire-force, episode 27: 99-102 → #1 99 whole [afg · derived · anime_filler_guide] · #2 100 whole [afg · derived · anime_filler_guide] · #3 101 partially_adapted [afg · worked_out · anime_filler_guide] · #4 102 partially_adapted [afg · worked_out · anime_filler_guide]
+  fire-force, episode 28: 101-105 → #1 101 partially_adapted [afg · worked_out · anime_filler_guide] · #2 102 partially_adapted [afg · worked_out · anime_filler_guide] · #3 103 whole [afg · derived · anime_filler_guide] · #4 104 whole [afg · derived · anime_filler_guide] · #5 105 whole [afg · derived · anime_filler_guide]
+  gto-great-teacher-onizuka, episode 13: 41-43, 46-47 → #1 41 partially_adapted [manual · worked_out] · #2 42 whole [manual · researched] · #3 43 whole [manual · researched] · #4 46 partially_adapted [manual · worked_out] · #5 47 partially_adapted [manual · worked_out]
+  gto-great-teacher-onizuka, episode 14: 44-47 → #1 44 whole [manual · researched] · #2 45 whole [manual · researched] · #3 46 partially_adapted [manual · worked_out] · #4 47 partially_adapted [manual · worked_out]
+  gto-great-teacher-onizuka, episode 15: 47-52 → #1 47 partially_adapted [manual · worked_out] · #2 48 whole [manual · researched] · #3 49 whole [manual · researched] · #4 50 whole [manual · researched] · #5 51 partially_adapted [manual · worked_out] · #6 52 partially_adapted [manual · worked_out]
+  gto-great-teacher-onizuka, episode 16: 51-55 → #1 51 partially_adapted [manual · worked_out] · #2 52 partially_adapted [manual · worked_out] · #3 53 whole [manual · researched] · #4 54 whole [manual · researched] · #5 55 whole [manual · researched]
+  haikyu, episode 11: 25-27 → #1 25 whole [afg · derived · anime_filler_guide] · #2 26 whole [afg · derived · anime_filler_guide] · #3 27 partially_adapted [afg · worked_out · anime_filler_guide]
+  haikyu, episode 12: 25, 27-30 → #1 25 moved_scene [afg · worked_out · anime_filler_guide] · #2 27 partially_adapted [afg · worked_out · anime_filler_guide] · #3 28 whole [afg · derived · anime_filler_guide] · #4 29 whole [afg · derived · anime_filler_guide] · #5 30 whole [afg · derived · anime_filler_guide]
+  haikyu, episode 14: 35-37 → #1 35 whole [afg · derived · anime_filler_guide] · #2 36 partially_adapted [afg · worked_out · anime_filler_guide] · #3 37 partially_adapted [afg · worked_out · anime_filler_guide]
+  haikyu, episode 15: 36-39 → #1 36 partially_adapted [afg · worked_out · anime_filler_guide] · #2 37 partially_adapted [afg · worked_out · anime_filler_guide] · #3 38 whole [afg · derived · anime_filler_guide] · #4 39 whole [afg · derived · anime_filler_guide]
+  haikyu, episode 27: 72-74 → #1 72 moved_scene [manual · worked_out] · #2 73 whole [manual · researched] · #3 74 whole [manual · researched]
+  haikyu, episode 28: 75-76 → #1 75 whole · #2 76 whole [manual · researched]
+  haikyu, episode 29: 78-79, 81 → #1 78 whole [manual · researched] · #2 79 whole [manual · researched] · #3 81 partially_adapted [manual · worked_out]
+  haikyu, episode 30: 80-82 → #1 80 whole [manual · researched] · #2 81 partially_adapted [manual · worked_out] · #3 82 partially_adapted [manual · worked_out]
+  haikyu, episode 55: 164-171 → #1 164 partially_adapted [afg · worked_out · anime_filler_guide] · #2 165 whole [afg · derived · anime_filler_guide] · #3 166 whole [afg · derived · anime_filler_guide] · #4 167 whole [afg · derived · anime_filler_guide] · #5 168 whole [afg · derived · anime_filler_guide] · #6 169 whole [afg · derived · anime_filler_guide] · #7 170 whole [afg · derived · anime_filler_guide] · #8 171 partially_adapted [afg · worked_out · anime_filler_guide]
+  haikyu, episode 61: 207-210 → #1 207 whole [afg · derived · anime_filler_guide] · #2 208 whole [afg · derived · anime_filler_guide] · #3 209 whole [afg · derived · anime_filler_guide] · #4 210 partially_adapted [afg · worked_out · anime_filler_guide]
+  haikyu, episode 62: 210-212 → #1 210 partially_adapted · #2 211 partially_adapted · #3 212 partially_adapted [afg · worked_out · anime_filler_guide]
+  haikyu, episode 64: 210-212 → #1 210 partially_adapted · #2 211 partially_adapted · #3 212 partially_adapted [manual · worked_out]
+  haikyu, episode 65: 212-215 → #1 212 partially_adapted [manual · worked_out] · #2 213 whole [manual · researched] · #3 214 whole [manual · researched] · #4 215 partially_adapted [manual · worked_out]
+  haikyu, episode 66: 215-217 → #1 215 partially_adapted [manual · worked_out] · #2 216 whole [manual · researched] · #3 217 whole [manual · researched]
+  haikyu, episode 67: 216, 218-220 → #1 216 moved_scene [manual · worked_out] · #2 218 whole [manual · researched] · #3 219 whole [manual · researched] · #4 220 partially_adapted [manual · worked_out]
+  hajime-no-ippo-the-fighting, episode 73: 256-260 → #1 256 partially_adapted [afg · worked_out · anime_filler_guide] · #2 257 whole [afg · derived · anime_filler_guide] · #3 258 whole [afg · derived · anime_filler_guide] · #4 259 partially_adapted [afg · worked_out · anime_filler_guide] · #5 260 partially_adapted [afg · worked_out · anime_filler_guide]
+  hajime-no-ippo-the-fighting, episode 74: 259-263 → #1 259 partially_adapted [afg · worked_out · anime_filler_guide] · #2 260 partially_adapted [afg · worked_out · anime_filler_guide] · #3 261 whole [afg · derived · anime_filler_guide] · #4 262 whole [afg · derived · anime_filler_guide] · #5 263 partially_adapted [afg · worked_out · anime_filler_guide]
+  hells-paradise, episode 7: 16-19, 21-22 → #1 16 partially_adapted [afg · worked_out · anime_filler_guide] · #2 17 whole [afg · derived · anime_filler_guide] · #3 18 whole [afg · derived · anime_filler_guide] · #4 19 whole [afg · derived · anime_filler_guide] · #5 21 whole [afg · derived · anime_filler_guide] · #6 22 partially_adapted [afg · worked_out · anime_filler_guide]
+  hells-paradise, episode 9: 22-26, 28 → #1 22 partially_adapted [afg · worked_out · anime_filler_guide] · #2 23 whole [afg · derived · anime_filler_guide] · #3 24 whole [afg · derived · anime_filler_guide] · #4 25 whole [afg · derived · anime_filler_guide] · #5 26 whole [afg · derived · anime_filler_guide] · #6 28 partially_adapted [afg · worked_out · anime_filler_guide]
+  hells-paradise, episode 11: 31-35 → #1 31 whole [afg · derived · anime_filler_guide] · #2 32 whole [afg · derived · anime_filler_guide] · #3 33 whole [afg · derived · anime_filler_guide] · #4 34 whole [afg · derived · anime_filler_guide] · #5 35 partially_adapted [afg · worked_out · anime_filler_guide]
+  hells-paradise, episode 12: 35, 37-40 → #1 35 partially_adapted [afg · worked_out · anime_filler_guide] · #2 37 whole [afg · derived · anime_filler_guide] · #3 38 whole [afg · derived · anime_filler_guide] · #4 39 whole [afg · derived · anime_filler_guide] · #5 40 whole [afg · derived · anime_filler_guide]
+  hells-paradise, episode 19: 63-67 → #1 63 partially_adapted [afg · worked_out · anime_filler_guide] · #2 64 whole [afg · derived · anime_filler_guide] · #3 65 whole [afg · derived · anime_filler_guide] · #4 66 partially_adapted [afg · worked_out · anime_filler_guide] · #5 67 partially_adapted [afg · worked_out · anime_filler_guide]
+  hells-paradise, episode 21: 66, 75-77 → #1 66 moved_scene [afg · worked_out · anime_filler_guide] · #2 75 whole [afg · derived · anime_filler_guide] · #3 76 whole [afg · derived · anime_filler_guide] · #4 77 whole [afg · derived · anime_filler_guide]
+  hells-paradise, episode 23: 82-85 → #1 82 whole [afg · derived · anime_filler_guide] · #2 83 whole [afg · derived · anime_filler_guide] · #3 84 whole [afg · derived · anime_filler_guide] · #4 85 partially_adapted [afg · worked_out · anime_filler_guide]
+  hunter-x-hunter-2011, episode 1: 1-2 → #1 1 whole · #2 2 whole [afg · derived · anime_filler_guide]
+  hunter-x-hunter-2011, episode 38: 66, 69 → #1 66 whole [afg · derived · anime_filler_guide] · #2 69 partially_adapted [afg · worked_out · anime_filler_guide]
+  hunter-x-hunter-2011, episode 41: 70-72 → #1 70 partially_adapted · #2 71 partially_adapted · #3 72 partially_adapted [afg · worked_out · anime_filler_guide]
+  hunter-x-hunter-2011, episode 42: 71-73 → #1 71 partially_adapted · #2 72 partially_adapted · #3 73 partially_adapted [afg · worked_out · anime_filler_guide]
+  hunter-x-hunter-2011, episode 44: 75-77 → #1 75 partially_adapted · #2 76 partially_adapted · #3 77 partially_adapted [afg · worked_out · anime_filler_guide]
+  hunter-x-hunter-2011, episode 45: 76-79 → #1 76 partially_adapted [afg · worked_out · anime_filler_guide] · #2 77 partially_adapted [afg · worked_out · anime_filler_guide] · #3 78 whole [afg · derived · anime_filler_guide] · #4 79 partially_adapted [afg · worked_out · anime_filler_guide]
+  hunter-x-hunter-2011, episode 46: 79-80 → #1 79 partially_adapted [afg · worked_out · anime_filler_guide] · #2 80 whole [afg · derived · anime_filler_guide]
+  hunter-x-hunter-2011, episode 49: 80, 89-91 → #1 80 moved_scene [afg · worked_out · anime_filler_guide] · #2 89 whole [afg · derived · anime_filler_guide] · #3 90 whole [afg · derived · anime_filler_guide] · #4 91 partially_adapted [afg · worked_out · anime_filler_guide]
+  hunter-x-hunter-2011, episode 64: 141-145 → #1 141 whole [afg · derived · anime_filler_guide] · #2 142 whole [afg · derived · anime_filler_guide] · #3 143 whole [afg · derived · anime_filler_guide] · #4 144 partially_adapted [afg · worked_out · anime_filler_guide] · #5 145 partially_adapted [afg · worked_out · anime_filler_guide]
+  hunter-x-hunter-2011, episode 65: 144-148 → #1 144 partially_adapted [afg · worked_out · anime_filler_guide] · #2 145 partially_adapted [afg · worked_out · anime_filler_guide] · #3 146 whole [afg · derived · anime_filler_guide] · #4 147 whole [afg · derived · anime_filler_guide] · #5 148 partially_adapted [afg · worked_out · anime_filler_guide]
+  hunter-x-hunter-2011, episode 66: 148-150, 152 → #1 148 partially_adapted [afg · worked_out · anime_filler_guide] · #2 149 whole [afg · derived · anime_filler_guide] · #3 150 whole [afg · derived · anime_filler_guide] · #4 152 partially_adapted [afg · worked_out · anime_filler_guide]
+  hunter-x-hunter-2011, episode 75: 183-185 → #1 183 whole [afg · derived · anime_filler_guide] · #2 184 whole [afg · derived · anime_filler_guide] · #3 185 partially_adapted [afg · worked_out · anime_filler_guide]
+  hunter-x-hunter-2011, episode 76: 1, 185-186 → #1 1 moved_scene · #2 185 partially_adapted · #3 186 partially_adapted [afg · worked_out · anime_filler_guide]
+  hunter-x-hunter-2011, episode 100: 235-238, 241 → #1 235 whole [afg · derived · anime_filler_guide] · #2 236 whole [afg · derived · anime_filler_guide] · #3 237 whole [afg · derived · anime_filler_guide] · #4 238 whole [afg · derived · anime_filler_guide] · #5 241 partially_adapted [afg · worked_out · anime_filler_guide]
+  hunter-x-hunter-2011, episode 111: 262-265 → #1 262 whole [afg · derived · anime_filler_guide] · #2 263 whole [afg · derived · anime_filler_guide] · #3 264 partially_adapted [afg · worked_out · anime_filler_guide] · #4 265 partially_adapted [afg · worked_out · anime_filler_guide]
+  hunter-x-hunter-2011, episode 112: 264-268 → #1 264 partially_adapted [afg · worked_out · anime_filler_guide] · #2 265 partially_adapted [afg · worked_out · anime_filler_guide] · #3 266 whole [afg · derived · anime_filler_guide] · #4 267 whole [afg · derived · anime_filler_guide] · #5 268 partially_adapted [afg · worked_out · anime_filler_guide]
+  hunter-x-hunter-2011, episode 124: 293-294 → #1 293 partially_adapted · #2 294 partially_adapted [afg · worked_out · anime_filler_guide]
+  hunter-x-hunter-2011, episode 127: 289, 299-300 → #1 289 moved_scene [afg · worked_out · anime_filler_guide] · #2 299 whole [afg · derived · anime_filler_guide] · #3 300 whole [afg · derived · anime_filler_guide]
+  hunter-x-hunter-2011, episode 128: 299, 301 → #1 299 moved_scene [afg · worked_out · anime_filler_guide] · #2 301 whole [afg · derived · anime_filler_guide]
+  hunter-x-hunter-2011, episode 144: 331-333 → #1 331 whole [afg · derived · anime_filler_guide] · #2 332 partially_adapted [afg · worked_out · anime_filler_guide] · #3 333 partially_adapted [afg · worked_out · anime_filler_guide]
+  hunter-x-hunter-2011, episode 145: 332-334 → #1 332 partially_adapted [afg · worked_out · anime_filler_guide] · #2 333 partially_adapted [afg · worked_out · anime_filler_guide] · #3 334 whole [afg · derived · anime_filler_guide]
+  inuyasha, episode 54: 190-192 → #1 190 whole [afg · derived · anime_filler_guide] · #2 191 whole [afg · derived · anime_filler_guide] · #3 192 partially_adapted [afg · worked_out · anime_filler_guide]
+  inuyasha, episode 60: 192-194 → #1 192 partially_adapted [afg · worked_out · anime_filler_guide] · #2 193 whole [afg · derived · anime_filler_guide] · #3 194 whole [afg · derived · anime_filler_guide]
+  inuyasha, episode 149: 303-306 → #1 303 partially_adapted [afg · worked_out · anime_filler_guide] · #2 304 whole [afg · derived · anime_filler_guide] · #3 305 whole [afg · derived · anime_filler_guide] · #4 306 whole [afg · derived · anime_filler_guide]
+  inuyasha, episode 152: 304, 311-313 → #1 304 moved_scene [afg · worked_out · anime_filler_guide] · #2 311 whole [afg · derived · anime_filler_guide] · #3 312 partially_adapted [afg · worked_out · anime_filler_guide] · #4 313 partially_adapted [afg · worked_out · anime_filler_guide]
+  inuyasha, episode 153: 312-315 → #1 312 partially_adapted [afg · worked_out · anime_filler_guide] · #2 313 partially_adapted [afg · worked_out · anime_filler_guide] · #3 314 whole [afg · derived · anime_filler_guide] · #4 315 partially_adapted [afg · worked_out · anime_filler_guide]
+  inuyasha, episode 179: 482-489 → #1 482 whole [afg · derived · anime_filler_guide] · #2 483 whole [afg · derived · anime_filler_guide] · #3 484 whole [afg · derived · anime_filler_guide] · #4 485 whole [afg · derived · anime_filler_guide] · #5 486 whole [afg · derived · anime_filler_guide] · #6 487 whole [afg · derived · anime_filler_guide] · #7 488 partially_adapted [afg · worked_out · anime_filler_guide] · #8 489 partially_adapted [afg · worked_out · anime_filler_guide]
+  inuyasha, episode 180: 488-493 → #1 488 partially_adapted [manual · worked_out] · #2 489 partially_adapted [manual · worked_out] · #3 490 whole [manual · researched] · #4 491 whole [manual · researched] · #5 492 whole [manual · researched] · #6 493 whole [manual · researched]
+  jujutsu-kaisen, episode 25: 76, 65-66 → #1 76 partially_adapted [afg · worked_out · anime_filler_guide] · #2 65 whole [afg · derived · anime_filler_guide] · #3 66 whole [afg · derived · anime_filler_guide]
+  jujutsu-kaisen, episode 32: 83-88 → #1 83 partially_adapted [afg · worked_out · anime_filler_guide] · #2 84 whole [afg · derived · anime_filler_guide] · #3 85 whole [afg · derived · anime_filler_guide] · #4 86 whole [afg · derived · anime_filler_guide] · #5 87 whole [afg · derived · anime_filler_guide] · #6 88 partially_adapted [afg · worked_out · anime_filler_guide]
+  jujutsu-kaisen, episode 48: 138-141 → #1 138 whole [afg · derived · anime_filler_guide] · #2 139 whole [afg · derived · anime_filler_guide] · #3 140 whole [afg · derived · anime_filler_guide] · #4 141 partially_adapted [afg · worked_out · anime_filler_guide]
+  jujutsu-kaisen, episode 53: 154-158 → #1 154 partially_adapted [afg · worked_out · anime_filler_guide] · #2 155 partially_adapted [afg · worked_out · anime_filler_guide] · #3 156 whole [afg · derived · anime_filler_guide] · #4 157 whole [afg · derived · anime_filler_guide] · #5 158 partially_adapted [afg · worked_out · anime_filler_guide]
+  jujutsu-kaisen, episode 54: 158, 160-162 → #1 158 partially_adapted [afg · worked_out · anime_filler_guide] · #2 160 whole [afg · derived · anime_filler_guide] · #3 161 whole [afg · derived · anime_filler_guide] · #4 162 partially_adapted [afg · worked_out · anime_filler_guide]
+  jujutsu-kaisen, episode 57: 167-170 → #1 167 partially_adapted [afg · worked_out · anime_filler_guide] · #2 168 whole [afg · derived · anime_filler_guide] · #3 169 whole [afg · derived · anime_filler_guide] · #4 170 whole [afg · derived · anime_filler_guide]
+  kenichi-the-mightiest-disciple, episode 1: 1-2, 6-7 → #1 1 whole · #2 2 whole · #3 6 whole · #4 7 whole [afg · derived · anime_filler_guide]
+  kenichi-the-mightiest-disciple, episode 8: 20-22 → #1 20 whole · #2 21 whole · #3 22 whole [afg · derived · anime_filler_guide]
+  kenichi-the-mightiest-disciple, episode 12: 21, 30, 32-34 → #1 21 moved_scene [afg · worked_out · anime_filler_guide] · #2 30 whole [afg · derived · anime_filler_guide] · #3 32 whole [afg · derived · anime_filler_guide] · #4 33 whole [afg · derived · anime_filler_guide] · #5 34 partially_adapted [afg · worked_out · anime_filler_guide]
+  my-dress-up-darling, episode 4: 8-11 → #1 8 whole [afg · derived · anime_filler_guide] · #2 9 whole [afg · derived · anime_filler_guide] · #3 10 whole [afg · derived · anime_filler_guide] · #4 11 partially_adapted [afg · worked_out · anime_filler_guide]
+  my-dress-up-darling, episode 5: 11-14 → #1 11 partially_adapted [afg · worked_out · anime_filler_guide] · #2 12 whole [afg · derived · anime_filler_guide] · #3 13 whole [afg · derived · anime_filler_guide] · #4 14 whole [afg · derived · anime_filler_guide]
+  my-dress-up-darling, episode 6: 11, 15-17 → #1 11 moved_scene [afg · worked_out · anime_filler_guide] · #2 15 whole [afg · derived · anime_filler_guide] · #3 16 whole [afg · derived · anime_filler_guide] · #4 17 whole [afg · derived · anime_filler_guide]
+  my-dress-up-darling, episode 14: 40-41, 48-49 → #1 40 whole · #2 41 whole · #3 48 whole · #4 49 whole [afg · derived · anime_filler_guide]
+  naruto, episode 98: 172, 173, 174 → #1 172 whole [manual · researched] · #2 173 partially_adapted [manual · worked_out] · #3 174 partially_adapted [manual · worked_out]
+  naruto-shippuden, episode 198: 453-455 → #1 453 partially_adapted · #2 454 partially_adapted · #3 455 partially_adapted [afg · worked_out · anime_filler_guide]
+  naruto-shippuden, episode 199: 454, 455, 456, 457 → #1 454 partially_adapted [manual · worked_out] · #2 455 partially_adapted [manual · worked_out] · #3 456 whole [manual · researched] · #4 457 partially_adapted [manual · worked_out]
+  naruto-shippuden, episode 200: 457-459 → #1 457 partially_adapted · #2 458 partially_adapted · #3 459 partially_adapted [afg · worked_out · anime_filler_guide]
+  naruto-shippuden, episode 201: 458-460 → #1 458 partially_adapted · #2 459 partially_adapted · #3 460 partially_adapted [afg · worked_out · anime_filler_guide]
+  naruto-shippuden, episode 264: 519-521 → #1 519 partially_adapted · #2 520 partially_adapted · #3 521 partially_adapted [manual · worked_out]
+  naruto-shippuden, episode 265: 520-522 → #1 520 partially_adapted · #2 521 partially_adapted · #3 522 partially_adapted [manual · worked_out]
+  naruto-shippuden, episode 266: 521-524 → #1 521 partially_adapted [manual · worked_out] · #2 522 partially_adapted [manual · worked_out] · #3 523 whole [manual · researched] · #4 524 whole [manual · researched]
+  naruto-shippuden, episode 340: 589-592 → #1 589 whole [afg · derived · anime_filler_guide] · #2 590 whole [afg · derived · anime_filler_guide] · #3 591 whole [afg · derived · anime_filler_guide] · #4 592 partially_adapted [afg · worked_out · anime_filler_guide]
+  naruto-shippuden, episode 369: 625-627 → #1 625 partially_adapted · #2 626 partially_adapted · #3 627 partially_adapted [afg · worked_out · anime_filler_guide]
+  naruto-shippuden, episode 370: 626-627 → #1 626 partially_adapted · #2 627 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 2: 3-5 → #1 3 whole [afg · derived · anime_filler_guide] · #2 4 whole [afg · derived · anime_filler_guide] · #3 5 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 3: 5-7 → #1 5 partially_adapted [afg · worked_out · anime_filler_guide] · #2 6 whole [afg · derived · anime_filler_guide] · #3 7 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 6: 11-15 → #1 11 partially_adapted [afg · worked_out · anime_filler_guide] · #2 12 whole [afg · derived · anime_filler_guide] · #3 13 whole [afg · derived · anime_filler_guide] · #4 14 whole [afg · derived · anime_filler_guide] · #5 15 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 7: 15-18 → #1 15 partially_adapted [afg · worked_out · anime_filler_guide] · #2 16 whole [afg · derived · anime_filler_guide] · #3 17 whole [afg · derived · anime_filler_guide] · #4 18 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 19: 5, 42 → #1 5 moved_scene · #2 42 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 20: 42-43 → #1 42 partially_adapted [afg · worked_out · anime_filler_guide] · #2 43 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 31: 69-71 → #1 69 whole [afg · derived · anime_filler_guide] · #2 70 partially_adapted [afg · worked_out · anime_filler_guide] · #3 71 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 32: 70-73 → #1 70 partially_adapted [afg · worked_out · anime_filler_guide] · #2 71 partially_adapted [afg · worked_out · anime_filler_guide] · #3 72 whole [afg · derived · anime_filler_guide] · #4 73 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 45: 96 → #1 96 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 48: 96-98 → #1 96 partially_adapted [afg · worked_out · anime_filler_guide] · #2 97 whole [afg · derived · anime_filler_guide] · #3 98 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 52: 98-99 → #1 98 partially_adapted [afg · worked_out · anime_filler_guide] · #2 99 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 70: 115-117 → #1 115 whole · #2 116 whole · #3 117 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 71: 116, 118 → #1 116 moved_scene · #2 118 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 72: 117-119 → #1 117 moved_scene · #2 118 partially_adapted · #3 119 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 77: 127-129 → #1 127 whole [afg · derived · anime_filler_guide] · #2 128 whole [afg · derived · anime_filler_guide] · #3 129 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 78: 129-131 → #1 129 partially_adapted [afg · worked_out · anime_filler_guide] · #2 130 whole [afg · derived · anime_filler_guide] · #3 131 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 79: 128, 131-132 → #1 128 moved_scene · #2 131 partially_adapted · #3 132 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 85: 140-143 → #1 140 partially_adapted [afg · worked_out · anime_filler_guide] · #2 141 whole [afg · derived · anime_filler_guide] · #3 142 whole [afg · derived · anime_filler_guide] · #4 143 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 86: 141, 143-145 → #1 141 moved_scene [afg · worked_out · anime_filler_guide] · #2 143 partially_adapted [afg · worked_out · anime_filler_guide] · #3 144 whole [afg · derived · anime_filler_guide] · #4 145 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 87: 145-148 → #1 145 partially_adapted [afg · worked_out · anime_filler_guide] · #2 146 whole [afg · derived · anime_filler_guide] · #3 147 partially_adapted [afg · worked_out · anime_filler_guide] · #4 148 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 88: 147-150 → #1 147 partially_adapted [afg · worked_out · anime_filler_guide] · #2 148 partially_adapted [afg · worked_out · anime_filler_guide] · #3 149 whole [afg · derived · anime_filler_guide] · #4 150 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 91: 142, 154-155 → #1 142 moved_scene [afg · worked_out · anime_filler_guide] · #2 154 whole [afg · derived · anime_filler_guide] · #3 155 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 92: 155-157 → #1 155 partially_adapted [afg · worked_out · anime_filler_guide] · #2 156 whole [afg · derived · anime_filler_guide] · #3 157 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 96: 159-161 → #1 159 partially_adapted [afg · worked_out · anime_filler_guide] · #2 160 whole [afg · derived · anime_filler_guide] · #3 161 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 97: 162 → #1 162 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 100: 163-164 → #1 163 partially_adapted · #2 164 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 103: 160-165 → #1 160 moved_scene · #2 161 moved_scene · #3 162 moved_scene · #4 163 partially_adapted · #5 164 partially_adapted · #6 165 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 112: 180-183 → #1 180 partially_adapted [afg · worked_out · anime_filler_guide] · #2 181 whole [afg · derived · anime_filler_guide] · #3 182 partially_adapted [afg · worked_out · anime_filler_guide] · #4 183 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 113: 182-184 → #1 182 partially_adapted · #2 183 partially_adapted · #3 184 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 176: 268, 15, 269 → #1 268 whole [afg · derived · anime_filler_guide] · #2 15 moved_scene [afg · worked_out · anime_filler_guide] · #3 269 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 181: 275-277 → #1 275 partially_adapted · #2 276 partially_adapted · #3 277 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 182: 276-279 → #1 276 partially_adapted [afg · worked_out · anime_filler_guide] · #2 277 partially_adapted [afg · worked_out · anime_filler_guide] · #3 278 whole [afg · derived · anime_filler_guide] · #4 279 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 229: 322-324 → #1 322 partially_adapted · #2 323 partially_adapted · #3 324 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 230: 323-325 → #1 323 partially_adapted · #2 324 partially_adapted · #3 325 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 240: 339-340 → #1 339 partially_adapted · #2 340 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 241: 340-342 → #1 340 partially_adapted · #2 341 partially_adapted · #3 342 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 242: 340-342 → #1 340 partially_adapted · #2 341 partially_adapted · #3 342 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 248: 352-354 → #1 352 partially_adapted [afg · worked_out · anime_filler_guide] · #2 353 whole [afg · derived · anime_filler_guide] · #3 354 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 249: 353, 355-356 → #1 353 moved_scene [afg · worked_out · anime_filler_guide] · #2 355 whole [afg · derived · anime_filler_guide] · #3 356 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 250: 356-358 → #1 356 partially_adapted [afg · worked_out · anime_filler_guide] · #2 357 whole [afg · derived · anime_filler_guide] · #3 358 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 251: 358-359 → #1 358 partially_adapted [afg · worked_out · anime_filler_guide] · #2 359 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 254: 363-365 → #1 363 whole [afg · derived · anime_filler_guide] · #2 364 partially_adapted [afg · worked_out · anime_filler_guide] · #3 365 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 255: 364-365 → #1 364 partially_adapted · #2 365 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 256: 358, 366 → #1 358 moved_scene · #2 366 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 260: 370-372 → #1 370 partially_adapted · #2 371 partially_adapted · #3 372 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 261: 371-373 → #1 371 partially_adapted · #2 372 partially_adapted · #3 373 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 316: 433-435 → #1 433 partially_adapted [afg · worked_out · anime_filler_guide] · #2 434 whole [afg · derived · anime_filler_guide] · #3 435 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 320: 358, 435 → #1 358 moved_scene · #2 435 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 324: 439-440 → #1 439 whole [afg · derived · anime_filler_guide] · #2 440 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 325: 434, 440-441 → #1 434 moved_scene [afg · worked_out · anime_filler_guide] · #2 440 partially_adapted [afg · worked_out · anime_filler_guide] · #3 441 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 342: 447-449 → #1 447 partially_adapted · #2 448 partially_adapted · #3 449 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 343: 448-449 → #1 448 partially_adapted · #2 449 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 344: 449-450 → #1 449 partially_adapted [afg · worked_out · anime_filler_guide] · #2 450 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 358: 463-464 → #1 463 partially_adapted · #2 464 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 359: 463-464 → #1 463 partially_adapted · #2 464 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 425: 528, 530 → #1 528 whole [afg · derived · anime_filler_guide] · #2 530 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 431: 530 → #1 530 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 432: 530-531 → #1 530 partially_adapted [afg · worked_out · anime_filler_guide] · #2 531 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 452: 549 → #1 549 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 459: 549-551 → #1 549 partially_adapted [afg · worked_out · anime_filler_guide] · #2 550 whole [afg · derived · anime_filler_guide] · #3 551 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 503: 588-589 → #1 588 partially_adapted · #2 589 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 507: 591 → #1 591 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 510: 591, 593 → #1 591 moved_scene [afg · worked_out · anime_filler_guide] · #2 593 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 511: 594 → #1 594 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 512: 593-594 → #1 593 moved_scene · #2 594 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 539: 620 → #1 620 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 540: 621-622 → #1 621 partially_adapted · #2 622 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 541: 620-622 → #1 620 moved_scene · #2 621 partially_adapted · #3 622 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 554: 634 → #1 634 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 555: 634-635 → #1 634 partially_adapted · #2 635 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 556: 634-636 → #1 634 partially_adapted · #2 635 partially_adapted · #3 636 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 563: 642-644 → #1 642 whole [afg · derived · anime_filler_guide] · #2 643 whole [afg · derived · anime_filler_guide] · #3 644 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 564: 642, 644 → #1 642 moved_scene · #2 644 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 565: 643-645 → #1 643 moved_scene · #2 644 partially_adapted · #3 645 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 566: 645-646 → #1 645 partially_adapted [afg · worked_out · anime_filler_guide] · #2 646 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 567: 645, 647 → #1 645 moved_scene [afg · worked_out · anime_filler_guide] · #2 647 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 581: 656-658 → #1 656 partially_adapted · #2 657 partially_adapted · #3 658 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 582: 657-658 → #1 657 partially_adapted · #2 658 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 583: 658-659 → #1 658 partially_adapted · #2 659 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 587: 662-663 → #1 662 partially_adapted · #2 663 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 588: 662-663 → #1 662 partially_adapted · #2 663 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 634: 704-706 → #1 704 partially_adapted · #2 705 partially_adapted · #3 706 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 635: 705-706 → #1 705 partially_adapted · #2 706 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 636: 706-707 → #1 706 partially_adapted · #2 707 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 640: 710-712 → #1 710 partially_adapted · #2 711 partially_adapted · #3 712 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 641: 711-712 → #1 711 partially_adapted · #2 712 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 642: 706, 711-712 → #1 706 moved_scene · #2 711 partially_adapted · #3 712 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 653: 722-723 → #1 722 partially_adapted · #2 723 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 654: 706, 723 → #1 706 moved_scene · #2 723 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 668: 736 → #1 736 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 669: 736-737 → #1 736 partially_adapted · #2 737 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 670: 736-738 → #1 736 partially_adapted · #2 737 partially_adapted · #3 738 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 685: 749-750 → #1 749 partially_adapted · #2 750 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 686: 749-750 → #1 749 partially_adapted · #2 750 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 687: 750-751 → #1 750 partially_adapted · #2 751 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 691: 753-755 → #1 753 partially_adapted · #2 754 partially_adapted · #3 755 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 692: 754-755 → #1 754 partially_adapted · #2 755 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 693: 755 → #1 755 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 708: 769-770 → #1 769 partially_adapted · #2 770 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 709: 769-770 → #1 769 partially_adapted · #2 770 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 710: 769, 771 → #1 769 moved_scene [afg · worked_out · anime_filler_guide] · #2 771 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 757: 807-808 → #1 807 partially_adapted · #2 808 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 758: 808-809 → #1 808 partially_adapted · #2 809 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 759: 809-810 → #1 809 partially_adapted · #2 810 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 760: 808-810 → #1 808 moved_scene · #2 809 partially_adapted · #3 810 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 761: 810 → #1 810 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 813: 847-848 → #1 847 partially_adapted · #2 848 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 814: 848-849 → #1 848 partially_adapted · #2 849 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 815: 848-849 → #1 848 partially_adapted · #2 849 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 890: 909 → #1 909 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 891: 910 → #1 910 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 892: 909-910 → #1 909 moved_scene · #2 910 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 893: 910-911 → #1 910 partially_adapted · #2 911 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 899: 913, 915 → #1 913 partially_adapted · #2 915 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 902: 915-916 → #1 915 partially_adapted · #2 916 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 920: 927-928 → #1 927 partially_adapted · #2 928 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 921: 927-928 → #1 927 partially_adapted · #2 928 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 922: 928-929 → #1 928 partially_adapted · #2 929 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 923: 928-930 → #1 928 partially_adapted · #2 929 partially_adapted · #3 930 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 981: 977 → #1 977 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 982: 977-978 → #1 977 partially_adapted · #2 978 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 983: 977-978 → #1 977 partially_adapted · #2 978 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 1086: 1058 → #1 1058 whole [afg · derived · anime_filler_guide]
+  one-piece, episode 1087: 1059 → #1 1059 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 1088: 1058-1060 → #1 1058 moved_scene · #2 1059 partially_adapted · #3 1060 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 1091: 1062 → #1 1062 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 1092: 1062-1063 → #1 1062 partially_adapted · #2 1063 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 1093: 1062-1064 → #1 1062 partially_adapted · #2 1063 partially_adapted · #3 1064 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 1108: 1075-1077 → #1 1075 partially_adapted [afg · worked_out · anime_filler_guide] · #2 1076 whole [afg · derived · anime_filler_guide] · #3 1077 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-piece, episode 1110: 1077 → #1 1077 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-punch-man, episode 13: 38-42 → #1 38 whole [afg · derived · anime_filler_guide] · #2 39 whole [afg · derived · anime_filler_guide] · #3 40 whole [afg · derived · anime_filler_guide] · #4 41 partially_adapted [afg · worked_out · anime_filler_guide] · #5 42 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-punch-man, episode 14: 41-45 → #1 41 partially_adapted [afg · worked_out · anime_filler_guide] · #2 42 partially_adapted [afg · worked_out · anime_filler_guide] · #3 43 whole [afg · derived · anime_filler_guide] · #4 44 whole [afg · derived · anime_filler_guide] · #5 45 whole [afg · derived · anime_filler_guide]
+  one-punch-man, episode 16: 41, 52-57 → #1 41 moved_scene [afg · worked_out · anime_filler_guide] · #2 52 whole [afg · derived · anime_filler_guide] · #3 53 whole [afg · derived · anime_filler_guide] · #4 54 whole [afg · derived · anime_filler_guide] · #5 55 whole [afg · derived · anime_filler_guide] · #6 56 whole [afg · derived · anime_filler_guide] · #7 57 whole [afg · derived · anime_filler_guide]
+  one-punch-man, episode 17: 58-61 → #1 58 whole [afg · derived · anime_filler_guide] · #2 59 whole [afg · derived · anime_filler_guide] · #3 60 partially_adapted [afg · worked_out · anime_filler_guide] · #4 61 partially_adapted [afg · worked_out · anime_filler_guide]
+  one-punch-man, episode 18: 60-66 → #1 60 partially_adapted [afg · worked_out · anime_filler_guide] · #2 61 partially_adapted [afg · worked_out · anime_filler_guide] · #3 62 whole [afg · derived · anime_filler_guide] · #4 63 whole [afg · derived · anime_filler_guide] · #5 64 whole [afg · derived · anime_filler_guide] · #6 65 whole [afg · derived · anime_filler_guide] · #7 66 whole [afg · derived · anime_filler_guide]
+  oshi-no-ko, episode 1: 1-10 → #1 1 whole · #2 2 whole · #3 3 whole · #4 4 whole · #5 5 whole · #6 6 whole · #7 7 whole · #8 8 whole · #9 9 whole · #10 10 whole [afg · derived · anime_filler_guide]
+  oshi-no-ko, episode 4: 10, 17-19 → #1 10 moved_scene [afg · worked_out · anime_filler_guide] · #2 17 whole [afg · derived · anime_filler_guide] · #3 18 whole [afg · derived · anime_filler_guide] · #4 19 whole [afg · derived · anime_filler_guide]
+  ragna-crimson, episode 9: 18-20 → #1 18 whole [afg · derived · anime_filler_guide] · #2 19 partially_adapted [afg · worked_out · anime_filler_guide] · #3 20 partially_adapted [afg · worked_out · anime_filler_guide]
+  ragna-crimson, episode 10: 19-21 → #1 19 partially_adapted [afg · worked_out · anime_filler_guide] · #2 20 partially_adapted [afg · worked_out · anime_filler_guide] · #3 21 whole [afg · derived · anime_filler_guide]
+  ragna-crimson, episode 11: 22-24 → #1 22 partially_adapted · #2 23 partially_adapted · #3 24 partially_adapted [afg · worked_out · anime_filler_guide]
+  ragna-crimson, episode 12: 22-24 → #1 22 partially_adapted · #2 23 partially_adapted · #3 24 partially_adapted [afg · worked_out · anime_filler_guide]
+  ragna-crimson, episode 13: 23, 25-29 → #1 23 moved_scene [afg · worked_out · anime_filler_guide] · #2 25 whole [afg · derived · anime_filler_guide] · #3 26 whole [afg · derived · anime_filler_guide] · #4 27 whole [afg · derived · anime_filler_guide] · #5 28 whole [afg · derived · anime_filler_guide] · #6 29 partially_adapted [afg · worked_out · anime_filler_guide]
+  ragna-crimson, episode 20: 46-47 → #1 46 whole · #2 47 whole [afg · derived · anime_filler_guide]
+  ragna-crimson, episode 21: 48-51 → #1 48 whole [afg · derived · anime_filler_guide] · #2 49 whole [afg · derived · anime_filler_guide] · #3 50 partially_adapted [afg · worked_out · anime_filler_guide] · #4 51 partially_adapted [afg · worked_out · anime_filler_guide]
+  ragna-crimson, episode 22: 50-52 → #1 50 partially_adapted · #2 51 partially_adapted · #3 52 partially_adapted [afg · worked_out · anime_filler_guide]
+  ragna-crimson, episode 23: 46, 52-54 → #1 46 moved_scene [afg · worked_out · anime_filler_guide] · #2 52 partially_adapted [afg · worked_out · anime_filler_guide] · #3 53 whole [afg · derived · anime_filler_guide] · #4 54 whole [afg · derived · anime_filler_guide]
+  saint-seiya-knights-of-the-zodiac, episode 27: 25 → #1 25 partially_adapted [manual · worked_out]
+  saint-seiya-knights-of-the-zodiac, episode 28: 25 → #1 25 partially_adapted [manual · worked_out]
+  sakamoto-days, episode 7: 19-22, 24 → #1 19 whole [afg · derived · anime_filler_guide] · #2 20 whole [afg · derived · anime_filler_guide] · #3 21 whole [afg · derived · anime_filler_guide] · #4 22 whole [afg · derived · anime_filler_guide] · #5 24 partially_adapted [afg · worked_out · anime_filler_guide]
+  seraph-of-the-end-vampire-reign, episode 14: 19-20, 22, 21 → #1 19 whole · #2 20 whole · #3 22 whole · #4 21 whole [manual · researched]
+  shangri-la-frontier, episode 9: 17-19 → #1 17 partially_adapted · #2 18 partially_adapted · #3 19 partially_adapted [afg · worked_out · anime_filler_guide]
+  shangri-la-frontier, episode 10: 18-21 → #1 18 partially_adapted [afg · worked_out · anime_filler_guide] · #2 19 partially_adapted [afg · worked_out · anime_filler_guide] · #3 20 whole [afg · derived · anime_filler_guide] · #4 21 whole [afg · derived · anime_filler_guide]
+  shugo-chara, episode 65: 27-28 → #1 27 partially_adapted · #2 28 partially_adapted [manual · worked_out]
+  shugo-chara, episode 74: 28 → #1 28 partially_adapted [manual · worked_out]
+  soul-eater, episode 29: 29-30 → #1 29 whole [afg · derived · anime_filler_guide] · #2 30 partially_adapted [afg · worked_out · anime_filler_guide]
+  soul-eater, episode 30: 30-31 → #1 30 partially_adapted · #2 31 partially_adapted [afg · worked_out · anime_filler_guide]
+  soul-eater, episode 31: 30-32 → #1 30 partially_adapted [afg · worked_out · anime_filler_guide] · #2 31 partially_adapted [afg · worked_out · anime_filler_guide] · #3 32 whole [afg · derived · anime_filler_guide]
+  spy-x-family, episode 1: 1 → #1 1 whole [afg · derived · anime_filler_guide]
+  spy-x-family, episode 3: 1, 3 → #1 1 moved_scene [afg · worked_out · anime_filler_guide] · #2 3 whole [afg · derived · anime_filler_guide]
+  spy-x-family, episode 39: 61, 62.1, 62.2 → #1 61 whole · #2 62.1 whole · #3 62.2 whole [afg · derived · anime_filler_guide]
+  the-case-study-of-vanitas, episode 11: 19-21 → #1 19 whole · #2 20 whole · #3 21 whole [afg · derived · anime_filler_guide]
+  the-case-study-of-vanitas, episode 12: 19, 22-23 → #1 19 moved_scene [afg · worked_out · anime_filler_guide] · #2 22 whole [afg · derived · anime_filler_guide] · #3 23 partially_adapted [afg · worked_out · anime_filler_guide]
+  the-case-study-of-vanitas, episode 17: 37-38, 38.5, 39 → #1 37 partially_adapted [afg · worked_out · anime_filler_guide] · #2 38 whole [afg · derived · anime_filler_guide] · #3 38.5 whole [afg · derived · anime_filler_guide] · #4 39 partially_adapted [afg · worked_out · anime_filler_guide]
+  the-case-study-of-vanitas, episode 18: 35, 39-40 → #1 35 partially_adapted · #2 39 partially_adapted · #3 40 partially_adapted [afg · worked_out · anime_filler_guide]
+  the-case-study-of-vanitas, episode 19: 35, 39-40 → #1 35 partially_adapted · #2 39 partially_adapted · #3 40 partially_adapted [afg · worked_out · anime_filler_guide]
+  the-prince-of-tennis-national-tournament, episode 25: 370-375 → #1 370 partially_adapted [manual · worked_out] · #2 371 whole [manual · researched] · #3 372 whole [manual · researched] · #4 373 whole [manual · researched] · #5 374 partially_adapted [manual · worked_out] · #6 375 partially_adapted [manual · worked_out]
+  the-prince-of-tennis-national-tournament, episode 26: 374-379 → #1 374 partially_adapted [manual · worked_out] · #2 375 partially_adapted [manual · worked_out] · #3 376 whole [manual · researched] · #4 377 whole [manual · researched] · #5 378 whole [manual · researched] · #6 379 whole [manual · researched]
+  the-seven-deadly-sins, episode 5: 9-13 → #1 9 partially_adapted [afg · worked_out · anime_filler_guide] · #2 10 whole [afg · derived · anime_filler_guide] · #3 11 whole [afg · derived · anime_filler_guide] · #4 12 partially_adapted [afg · worked_out · anime_filler_guide] · #5 13 partially_adapted [afg · worked_out · anime_filler_guide]
+  the-seven-deadly-sins, episode 6: 12-17 → #1 12 partially_adapted [afg · worked_out · anime_filler_guide] · #2 13 partially_adapted [afg · worked_out · anime_filler_guide] · #3 14 whole [afg · derived · anime_filler_guide] · #4 15 whole [afg · derived · anime_filler_guide] · #5 16 whole [afg · derived · anime_filler_guide] · #6 17 whole [afg · derived · anime_filler_guide]
+  the-seven-deadly-sins, episode 18: 68-73, 76 → #1 68 whole [afg · derived · anime_filler_guide] · #2 69 whole [afg · derived · anime_filler_guide] · #3 70 whole [afg · derived · anime_filler_guide] · #4 71 whole [afg · derived · anime_filler_guide] · #5 72 whole [afg · derived · anime_filler_guide] · #6 73 whole [afg · derived · anime_filler_guide] · #7 76 partially_adapted [afg · worked_out · anime_filler_guide]
+  the-seven-deadly-sins, episode 20: 76-83 → #1 76 partially_adapted [afg · worked_out · anime_filler_guide] · #2 77 whole [afg · derived · anime_filler_guide] · #3 78 whole [afg · derived · anime_filler_guide] · #4 79 whole [afg · derived · anime_filler_guide] · #5 80 whole [afg · derived · anime_filler_guide] · #6 81 whole [afg · derived · anime_filler_guide] · #7 82 whole [afg · derived · anime_filler_guide] · #8 83 whole [afg · derived · anime_filler_guide]
+  the-seven-deadly-sins, episode 21: 78, 84-87 → #1 78 moved_scene [afg · worked_out · anime_filler_guide] · #2 84 whole [afg · derived · anime_filler_guide] · #3 85 whole [afg · derived · anime_filler_guide] · #4 86 whole [afg · derived · anime_filler_guide] · #5 87 whole [afg · derived · anime_filler_guide]
+  the-seven-deadly-sins, episode 33: 120-122, 139 → #1 120 whole · #2 121 whole · #3 122 whole · #4 139 whole [manual · researched]
+  the-seven-deadly-sins, episode 37: 130-131, 138-139 → #1 130 few_pages [manual · worked_out] · #2 131 whole [manual · researched] · #3 138 whole [manual · researched] · #4 139 moved_scene [manual · worked_out]
+  the-seven-deadly-sins, episode 38: 132-133, 140 → #1 132 whole [manual · researched] · #2 133 whole [manual · researched] · #3 140 partially_adapted [manual · worked_out]
+  the-seven-deadly-sins, episode 39: 134-135, 140-141 → #1 134 whole [manual · researched] · #2 135 whole [manual · researched] · #3 140 partially_adapted [manual · worked_out] · #4 141 partially_adapted [manual · worked_out]
+  the-seven-deadly-sins, episode 40: 136-137, 141-143 → #1 136 whole [manual · researched] · #2 137 whole [manual · researched] · #3 141 partially_adapted [manual · worked_out] · #4 142 whole [manual · researched] · #5 143 partially_adapted [manual · worked_out]
+  the-seven-deadly-sins, episode 41: 138, 143-146 → #1 138 moved_scene [manual · worked_out] · #2 143 partially_adapted [manual · worked_out] · #3 144 whole [manual · researched] · #4 145 whole [manual · researched] · #5 146 whole [manual · researched]
+  the-seven-deadly-sins, episode 61: 219-223 → #1 219 whole [afg · derived · anime_filler_guide] · #2 220 whole [afg · derived · anime_filler_guide] · #3 221 whole [afg · derived · anime_filler_guide] · #4 222 whole [afg · derived · anime_filler_guide] · #5 223 partially_adapted [afg · worked_out · anime_filler_guide]
+  the-seven-deadly-sins, episode 62: 223-225 → #1 223 partially_adapted [afg · worked_out · anime_filler_guide] · #2 224 whole [afg · derived · anime_filler_guide] · #3 225 whole [afg · derived · anime_filler_guide]
+  the-seven-deadly-sins, episode 77: 268, 273, 285-286 → #1 268 whole [manual · researched] · #2 273 whole [manual · researched] · #3 285 whole [manual · researched] · #4 286 partially_adapted [manual · worked_out]
+  the-seven-deadly-sins, episode 78: 269-271, 286-287 → #1 269 whole [manual · researched] · #2 270 whole [manual · researched] · #3 271 whole [manual · researched] · #4 286 partially_adapted [manual · worked_out] · #5 287 partially_adapted [manual · worked_out]
+  the-seven-deadly-sins, episode 79: 271, 287-289 → #1 271 moved_scene [manual · worked_out] · #2 287 partially_adapted [manual · worked_out] · #3 288 whole [manual · researched] · #4 289 partially_adapted [manual · worked_out]
+  the-seven-deadly-sins, episode 81: 274-277 → #1 274 whole · #2 275 whole · #3 276 whole · #4 277 whole [manual · researched]
+  the-seven-deadly-sins, episode 82: 277-280 → #1 277 few_pages [manual · worked_out] · #2 278 whole [manual · researched] · #3 279 whole [manual · researched] · #4 280 whole [manual · researched]
+  the-seven-deadly-sins, episode 89: 306-307, 309 → #1 306 whole [afg · derived · anime_filler_guide] · #2 307 whole [afg · derived · anime_filler_guide] · #3 309 partially_adapted [afg · worked_out · anime_filler_guide]
+  the-seven-deadly-sins, episode 90: 308, 309, 310 → #1 308 whole [manual · researched] · #2 309 partially_adapted [manual · worked_out] · #3 310 whole [manual · researched]
+  the-summer-hikaru-died, episode 6: 13-16 → #1 13 moved_scene [afg · worked_out · anime_filler_guide] · #2 14 partially_adapted [afg · worked_out · anime_filler_guide] · #3 15 whole [afg · derived · anime_filler_guide] · #4 16 partially_adapted [afg · worked_out · anime_filler_guide]
+  the-summer-hikaru-died, episode 9: 20-22 → #1 20 whole [afg · derived · anime_filler_guide] · #2 21 whole [afg · derived · anime_filler_guide] · #3 22 partially_adapted [afg · worked_out · anime_filler_guide]
+  the-summer-hikaru-died, episode 10: 20, 22-24 → #1 20 moved_scene · #2 22 partially_adapted · #3 23 partially_adapted · #4 24 partially_adapted [afg · worked_out · anime_filler_guide]
+  the-summer-hikaru-died, episode 11: 23-26 → #1 23 partially_adapted [afg · worked_out · anime_filler_guide] · #2 24 partially_adapted [afg · worked_out · anime_filler_guide] · #3 25 whole [afg · derived · anime_filler_guide] · #4 26 whole [afg · derived · anime_filler_guide]
+  to-your-eternity, episode 12: 28, 28, 30-31 → #1 28 whole · #2 30 whole · #3 31 whole [afg · derived · anime_filler_guide]
+  to-your-eternity, episode 14: 34-38 → #1 34 partially_adapted [afg · worked_out · anime_filler_guide] · #2 35 whole [afg · derived · anime_filler_guide] · #3 36 whole [afg · derived · anime_filler_guide] · #4 37 whole [afg · derived · anime_filler_guide] · #5 38 partially_adapted [afg · worked_out · anime_filler_guide]
+  to-your-eternity, episode 16: 35, 42-43 → #1 35 moved_scene [afg · worked_out · anime_filler_guide] · #2 42 whole [afg · derived · anime_filler_guide] · #3 43 whole [afg · derived · anime_filler_guide]
+  tokyo-ghoul-re, episode 15: 63, 73, 77, 80-81, 87-93 → #1 63 whole [manual · researched] · #2 73 moved_scene [manual · worked_out] · #3 77 whole [manual · researched] · #4 80 whole [manual · researched] · #5 81 moved_scene [manual · worked_out] · #6 87 whole [manual · researched] · #7 88 whole [manual · researched] · #8 89 whole [manual · researched] · #9 90 whole [manual · researched] · #10 91 whole [manual · researched] · #11 92 whole [manual · researched] · #12 93 whole [manual · researched]
+  tougen-anki, episode 3: 6-7, 6, 9-10 → #1 6 whole [afg · derived · anime_filler_guide] · #2 7 whole [afg · derived · anime_filler_guide] · #3 9 whole [afg · derived · anime_filler_guide] · #4 10 partially_adapted [afg · worked_out · anime_filler_guide]
+  tougen-anki, episode 18: 49, 51-53 → #1 49 moved_scene [afg · worked_out · anime_filler_guide] · #2 51 partially_adapted [afg · worked_out · anime_filler_guide] · #3 52 whole [afg · derived · anime_filler_guide] · #4 53 partially_adapted [afg · worked_out · anime_filler_guide]
+  tougen-anki, episode 30: 95-97, 99-100 → #1 95 partially_adapted [afg · worked_out · anime_filler_guide] · #2 96 whole [afg · derived · anime_filler_guide] · #3 97 whole [afg · derived · anime_filler_guide] · #4 99 whole [afg · derived · anime_filler_guide] · #5 100 whole [afg · derived · anime_filler_guide]
+  tougen-anki, episode 31: 97, 101, 103, 102, 104 → #1 97 moved_scene [afg · worked_out · anime_filler_guide] · #2 101 whole [afg · derived · anime_filler_guide] · #3 103 whole [afg · derived · anime_filler_guide] · #4 102 whole [afg · derived · anime_filler_guide] · #5 104 partially_adapted [afg · worked_out · anime_filler_guide]
+  tougen-anki, episode 33: 106-110 → #1 106 partially_adapted [afg · worked_out · anime_filler_guide] · #2 107 whole [afg · derived · anime_filler_guide] · #3 108 whole [afg · derived · anime_filler_guide] · #4 109 whole [afg · derived · anime_filler_guide] · #5 110 partially_adapted [afg · worked_out · anime_filler_guide]
+  tougen-anki, episode 34: 111-113, 110, 114-115 → #1 111 whole [afg · derived · anime_filler_guide] · #2 112 whole [afg · derived · anime_filler_guide] · #3 113 whole [afg · derived · anime_filler_guide] · #4 110 partially_adapted [afg · worked_out · anime_filler_guide] · #5 114 whole [afg · derived · anime_filler_guide] · #6 115 whole [afg · derived · anime_filler_guide]
+  twin-star-exorcists, episode 6: 6 → #1 6 partially_adapted [afg · worked_out · anime_filler_guide]
+  twin-star-exorcists, episode 8: 6-7 → #1 6 partially_adapted [afg · worked_out · anime_filler_guide] · #2 7 whole [afg · derived · anime_filler_guide]
+  twin-star-exorcists, episode 9: 8-10 → #1 8 whole [afg · derived · anime_filler_guide] · #2 9 whole [afg · derived · anime_filler_guide] · #3 10 partially_adapted [afg · worked_out · anime_filler_guide]
+  twin-star-exorcists, episode 17: 10-11 → #1 10 partially_adapted [afg · worked_out · anime_filler_guide] · #2 11 whole [afg · derived · anime_filler_guide]
+  vinland-saga, episode 2: 5-7, 9 → #1 5 whole [afg · derived · anime_filler_guide] · #2 6 whole [afg · derived · anime_filler_guide] · #3 7 whole [afg · derived · anime_filler_guide] · #4 9 partially_adapted [afg · worked_out · anime_filler_guide]
+  vinland-saga, episode 20: 43-45 → #1 43 whole [afg · derived · anime_filler_guide] · #2 44 whole [afg · derived · anime_filler_guide] · #3 45 partially_adapted [afg · worked_out · anime_filler_guide]
+  vinland-saga, episode 21: 48-49, 43, 50, 45 → #1 48 whole [afg · derived · anime_filler_guide] · #2 49 whole [afg · derived · anime_filler_guide] · #3 43 moved_scene [afg · worked_out · anime_filler_guide] · #4 50 whole [afg · derived · anime_filler_guide] · #5 45 partially_adapted [afg · worked_out · anime_filler_guide]
+  vinland-saga, episode 34: 72-73 → #1 72 whole · #2 73 whole [afg · derived · anime_filler_guide]
+  vinland-saga, episode 39: 82-84 → #1 82 whole [afg · derived · anime_filler_guide] · #2 83 partially_adapted [afg · worked_out · anime_filler_guide] · #3 84 partially_adapted [afg · worked_out · anime_filler_guide]
+  vinland-saga, episode 40: 83-85 → #1 83 partially_adapted [afg · worked_out · anime_filler_guide] · #2 84 partially_adapted [afg · worked_out · anime_filler_guide] · #3 85 whole [afg · derived · anime_filler_guide]
+  vinland-saga, episode 44: 92-93 → #1 92 whole · #2 93 whole [afg · derived · anime_filler_guide]
+  vinland-saga, episode 47: 93, 98-99 → #1 93 moved_scene [afg · worked_out · anime_filler_guide] · #2 98 whole [afg · derived · anime_filler_guide] · #3 99 whole [afg · derived · anime_filler_guide]
+  welcome-to-demon-school-iruma-kun, episode 76: 178, 181 → #1 178 whole [afg · derived · anime_filler_guide] · #2 181 partially_adapted [afg · worked_out · anime_filler_guide]
+  welcome-to-demon-school-iruma-kun, episode 85: 187-189, 191 → #1 187 whole [afg · derived · anime_filler_guide] · #2 188 whole [afg · derived · anime_filler_guide] · #3 189 whole [afg · derived · anime_filler_guide] · #4 191 partially_adapted [afg · worked_out · anime_filler_guide]
+  witch-watch, episode 5: 13, 15-16 → #1 13 whole [afg · derived · anime_filler_guide] · #2 15 whole [afg · derived · anime_filler_guide] · #3 16 partially_adapted [afg · worked_out · anime_filler_guide]
+  world-trigger, episode 32: 71-74 → #1 71 whole [afg · derived · anime_filler_guide] · #2 72 whole [afg · derived · anime_filler_guide] · #3 73 partially_adapted [afg · worked_out · anime_filler_guide] · #4 74 partially_adapted [afg · worked_out · anime_filler_guide]
+  world-trigger, episode 33: 73-76 → #1 73 partially_adapted [afg · worked_out · anime_filler_guide] · #2 74 partially_adapted [afg · worked_out · anime_filler_guide] · #3 75 whole [afg · derived · anime_filler_guide] · #4 76 partially_adapted [afg · worked_out · anime_filler_guide]
+  x, episode 3: 8-10 → #1 8 partially_adapted [manual · worked_out] · #2 9 whole [manual · researched] · #3 10 whole [manual · researched]
+  x, episode 6: 15-21 → #1 15 whole · #2 16 whole · #3 17 whole · #4 18 whole · #5 19 whole · #6 20 whole · #7 21 whole [manual · researched]
+  x, episode 8: 10, 21, 22-23 → #1 10 moved_scene [manual · worked_out] · #2 21 few_pages [manual · worked_out] · #3 22 whole [manual · researched] · #4 23 whole [manual · researched]
+  zatch-bell, episode 18: 40, 52-53 → #1 40 whole · #2 52 whole · #3 53 whole [manual · researched]
+  zatch-bell, episode 121: 186-187 → #1 186 whole [manual · researched] · #2 187 few_pages [manual · worked_out]
+  zatch-bell, episode 124: 187 → #1 187 whole [manual · researched]
+
+Held, but the converter now leaves it waiting or no longer sees it: 0 (nothing written there; their reading is step 3's)
+  2011 positions hold rows written from a reading: not the converter's
+
+To write them: --top-up --apply --expect-rows 1286 --expect-lists 391 --expect-plan f6a5090ae57f
