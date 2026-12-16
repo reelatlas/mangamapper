@@ -6,7 +6,7 @@
 //      the work never starts. Put the old check back in one runner
 //      (`if (secret && header !== secret)`) and that runner's case fails here.
 import { readdirSync } from 'node:fs';
-import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import { checkCronSecret, cronHandler, CRON_SECRET_HEADER } from './cron-auth';
 
 // ── the work every runner would start, mocked: a call that reaches any of
@@ -121,6 +121,13 @@ describe('cronHandler (P41 — the wrapper the runners use)', () => {
 });
 
 describe('every edge runner is behind the gate (P41)', () => {
+  // the first import of a runner pays for the transform of everything it pulls in: on a loaded machine that took
+  // 6.4 s against the 5 s a case is allowed (R30 call 15, 2026-12-08). It is paid here, once, with its own allowance,
+  // so no case's time measures the import
+  beforeAll(async () => {
+    await loadRunner(RUNNERS[0], {});
+    vi.unstubAllGlobals();
+  }, 60_000);
   it('the roster: each runner under _src has a case here', () => {
     expect(RUNNERS.length).toBeGreaterThan(0);
     expect(RUNNERS).toEqual(Object.keys(STARTS).sort());

@@ -153,6 +153,7 @@ export const RULES: Rule[] = [
       { path: 'scripts/ingest/history/apply-research-batch-17.ts', symbol: 'REPAIRS_APPROVED' },
       { path: '.claude/skills/apply-batch/SKILL.md', symbol: 'Repairs on derivation-tier rows get wiped' },
       { path: '.claude/skills/consolidate/SKILL.md', symbol: 'derivation-tier rows' },
+      { path: 'scripts/ingest/lib/episode-chapters-write.ts', symbol: 'refusedByP8' },
     ],
     layer: 'writer',
     auditClass: ['repair_on_derivation_tier'],

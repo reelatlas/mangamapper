@@ -1,0 +1,34 @@
+{
+  "call": "keep",
+  "proposed_total": 50,
+  "series": "cardcaptor-sakura",
+  "date_read": "2026-12-15",
+  "question": "50 numbered chapters, or 49 + one 番外編 (ja-WP infobox), and which chapter is the extra",
+  "stored": 50,
+  "finding": "Kodansha's 初出 lines account for exactly 50 installments, all regular monthly Nakayoshi issues from June 1996 to August 2000 with the March 2000 issue absent; no supplement, special issue or other magazine appears in any 初出 line, and no product page carries 番外/特別編/描きおろし wording. The per-volume counts equal en-WP's chapter ranges (1-5, 6-10, 11-14, 15-18, 19-22, 23-26, 27-30, 31-34, 35-38, 39-42, 43-45, 46-50) and ja-WP's lead (第26話 ends vol 6, 第27話 opens vol 7). The infobox's 「全49話 + 番外編」 has no support in the publisher's data or in ja-WP's own body (no 番外編 is named anywhere in the article); which installment it means, if any, could not be identified. Whether one of the 50 regular-issue installments is styled a 番外編 in print was not read (no page prints chapter numbers).",
+  "issue_count_by_volume": [
+    {"vol": 1, "kodansha_shoshutsu": "『なかよし』’９６年６月号～１０月号の掲載分を収録", "issues": 5},
+    {"vol": 2, "kodansha_shoshutsu": "『なかよし』’９６年１１月号～’９７年３月号の掲載分を収録", "issues": 5},
+    {"vol": 3, "kodansha_shoshutsu": "『なかよし』’９７年４月号～７月号の掲載分を収録", "issues": 4},
+    {"vol": 4, "kodansha_shoshutsu": "『なかよし』’９７年８月号～１１月号の掲載分を収録", "issues": 4},
+    {"vol": 5, "kodansha_shoshutsu": "『なかよし』’９７年１２月号～’９８年３月号の掲載分を収録", "issues": 4},
+    {"vol": 6, "kodansha_shoshutsu": "『なかよし』’９８年４月号～７月号の掲載分を収録", "issues": 4},
+    {"vol": 7, "kodansha_shoshutsu": "『なかよし』’９８年８月号～１１月号", "issues": 4},
+    {"vol": 8, "kodansha_shoshutsu": "『なかよし』’９８年１２月号～’９９年３月号の掲載分を収録", "issues": 4},
+    {"vol": 9, "kodansha_shoshutsu": "『なかよし』’９９年４月号～７月号の掲載分を収録", "issues": 4},
+    {"vol": 10, "kodansha_shoshutsu": "(no 初出 line on the page)", "issues": "4, inferred: the gap between vol 9 (ends July 1999) and vol 11 (starts Dec 1999) is Aug-Nov 1999; the 60th-anniversary vol 8 page confirms those issues ran: 『なかよし』１９９９年８月号～１２月号"},
+    {"vol": 11, "kodansha_shoshutsu": "『なかよし』’９９年１２月号～’００年２月号", "issues": 3},
+    {"vol": 12, "kodansha_shoshutsu": "『なかよし』’００年４月号～８月号", "issues": 5}
+  ],
+  "sum_check": "5+5+4+4+4+4+4+4+4+4+3+5 = 50 (vol 10 inferred). June 1996 to August 2000 is 51 issues; March 2000 is absent from both the original and the 60th-anniversary 初出 lines (60th vol 9: 『なかよし』２０００年１月号、２月号、４月号～８月号), so 51 - 1 = 50 (found).",
+  "sources": [
+    {"name": "Kodansha product pages, カードキャプターさくら (1)-(12) original KC Deluxe edition (publisher)", "urls": ["https://www.kodansha.co.jp/comic/products/0000031602", "https://www.kodansha.co.jp/comic/products/0000031639", "https://www.kodansha.co.jp/comic/products/0000031672", "https://www.kodansha.co.jp/comic/products/0000031698", "https://www.kodansha.co.jp/comic/products/0000031729", "https://www.kodansha.co.jp/comic/products/0000033995", "https://www.kodansha.co.jp/comic/products/0000034022", "https://www.kodansha.co.jp/comic/products/0000034054", "https://www.kodansha.co.jp/comic/products/0000034086", "https://www.kodansha.co.jp/comic/products/0000035226", "https://www.kodansha.co.jp/comic/products/0000035240", "https://www.kodansha.co.jp/comic/products/0000035264"], "quoted": "the 初出 lines above, verbatim; vol 12 title 『カードキャプターさくら（１２）＜完＞』", "date_read": "2026-12-15"},
+    {"name": "Kodansha product pages, 新装版 (12) and なかよし60周年記念版 (1)-(9) (publisher, same lineage)", "urls": ["https://www.kodansha.co.jp/comic/products/0000041034", "https://www.kodansha.co.jp/comic/products/0000045436", "https://www.kodansha.co.jp/comic/products/0000045437", "https://www.kodansha.co.jp/comic/products/0000045457", "https://www.kodansha.co.jp/comic/products/0000045458", "https://www.kodansha.co.jp/comic/products/0000045466", "https://www.kodansha.co.jp/comic/products/0000045467", "https://www.kodansha.co.jp/comic/products/0000045478", "https://www.kodansha.co.jp/comic/products/0000045487", "https://www.kodansha.co.jp/comic/products/0000045553"], "quoted": "新装版(12): 「初出 『なかよし』’００年４月号～８月号」; 60th: (1) 「１９９６年６月号～１２月号」, (2) 「１９９７年１月号～８月号」, (3) 「１９９７年７月号～１１月号」, (4) 「１９９７年１２月号～１９９８年４月号」, (5) 「１９９８年５月号～９月号」, (6) 「１９９８年１０月号～１９９９年２月号」, (7) 「１９９９年３月号～７月号」, (8) 「１９９９年８月号～１２月号」, (9) 「２０００年１月号、２月号、４月号～８月号」", "supports": "the same 50 regular issues and the March 2000 gap. Note: the 60th (2) line overlaps (3) by July-August 1997, a data slip on the publisher's page (probably 1月号～６月号); it does not change the count", "date_read": "2026-12-15"},
+    {"name": "ja.wikipedia カードキャプターさくら (parse API, wikitext)", "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=カードキャプターさくら&prop=wikitext&format=json&formatversion=2", "quoted": "lead 「単行本は全12巻あり、全50話で構成され、第6巻収録の第26話までが「クロウカード編」、第7巻収録の第27話以降が「さくらカード編」となる。」 (uncited); infobox 「話数 = 全49話 + 番外編」 (uncited; the body names no 番外編)", "supports": "50 in the lead; the infobox figure is unsupported in the article itself", "date_read": "2026-12-15"},
+    {"name": "en.wikipedia List of Cardcaptor Sakura chapters (read by the first researcher, not re-read)", "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_Cardcaptor_Sakura_chapters&prop=wikitext&format=json&formatversion=2", "quoted": "'The 50 unnamed chapters were collected and published in 12 tankōbon volumes'", "supports": "per-volume ranges equal Kodansha's per-volume issue counts", "date_read": "2026-12-15 (first researcher)"}
+  ],
+  "tried_without_result": ["ja-WP revision comments (500 newest, back to 2017-01-25): none mentions the 話数 field or a 番外編; older history not paged"],
+  "could_not_reach": [],
+  "not_requested": ["natalie.mu", "shueisha.co.jp", "s-manga.net", "kodansha.us (per the task)"],
+  "still_open": ["what ja-WP's infobox 番外編 refers to; the printed chapter numbers (no page prints them)", "MangaUpdates' 51 (a release record, counted nowhere)"]
+}

@@ -4008,7 +4008,7 @@ A repaired value is a RESEARCHED value. Derivation-tier rows (source mu, afg, af
 
 - ruled Sean 2026-08-24 (data-pipeline §10 "Curated repairs live at the MANUAL tier (2026-08-24, the hikaru ep-75 wipe)"; §12.43. Also stood in the kit as backend B54 ("an approved repair moves to the manual tier") from 2026-10-28 until 2026-12-08, when Sean ruled the kit's one-project principles back to their repos (claude-kit R30); this record is its one home now)
 - layer **writer**
-- enforced: [history/apply-research-batch-17.ts#REPAIRS_APPROVED](../scripts/ingest/history/apply-research-batch-17.ts) · [.claude/skills/apply-batch/SKILL.md#Repairs on derivation-tier rows get wiped](../.claude/skills/apply-batch/SKILL.md) · [.claude/skills/consolidate/SKILL.md#derivation-tier rows](../.claude/skills/consolidate/SKILL.md)
+- enforced: [history/apply-research-batch-17.ts#REPAIRS_APPROVED](../scripts/ingest/history/apply-research-batch-17.ts) · [.claude/skills/apply-batch/SKILL.md#Repairs on derivation-tier rows get wiped](../.claude/skills/apply-batch/SKILL.md) · [.claude/skills/consolidate/SKILL.md#derivation-tier rows](../.claude/skills/consolidate/SKILL.md) · [lib/episode-chapters-write.ts#refusedByP8](../scripts/ingest/lib/episode-chapters-write.ts)
 - audit: `repair_on_derivation_tier`
 - witnesses: hikaru-no-go, mashle-magic-and-muscles
 - aliases: invariant 7, hard invariant 7, repairs live at the manual tier, hikaru ep-75 wipe, hikaru lesson, kit backend B54

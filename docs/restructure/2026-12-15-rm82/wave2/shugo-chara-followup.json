@@ -1,0 +1,38 @@
+{
+  "call": "scope_call",
+  "proposed_total": null,
+  "series": "shugo-chara",
+  "date_read": "2026-12-15",
+  "question": "a publisher-side witness for the main story's end at chapter 48 (vol 11), against the Encore! volume 12",
+  "stored": 55,
+  "figures": {
+    "main_story_vols_1_11": 48,
+    "with_encore_vol_12": 52,
+    "basis": "Kodansha's own 初出 (first-publication) lines on the 11 regular-edition product pages list 48 regular Nakayoshi monthly issues (Feb 2006 to Feb 2010, the Feb 2009 issue absent) plus one Nakayoshi Lovely supplement (vol 4). One chapter per monthly issue is inferred, not printed. Per-volume issue counts match the fandom's per-volume chapter lists exactly (vol 3-11 checked; vol 1-2 by arithmetic 5+5 = chapters 1-10). Vol 12 (Encore!) 初出 lists 4 issues, so 48 + 4 = 52.",
+    "printed_chapter_number": "NOT READ. No Kodansha page prints chapter numbers; ja-WP's infobox 話数 is empty for both the main series and Encore!. The 48 is now a publisher-sourced INSTALLMENT COUNT (found, from 初出) plus a fandom chapter numbering that agrees with it volume by volume; the printed number on the last chapter remains unread.",
+    "scope": "Kodansha numbers Encore! on as しゅごキャラ！（１２）＜完＞, its 「最終巻」. 48 vs 52 is Sean's scope call (the Masamune-kun vol 11 shape); not picked."
+  },
+  "issue_count_by_volume": [
+    {"vol": 1, "kodansha_shoshutsu": "『なかよし』２００６年２月号～６月号", "issues": 5, "fandom_chapters": "1-5 (inferred, list parse partial)"},
+    {"vol": 2, "kodansha_shoshutsu": "『なかよし』２００６年７月号～１１月号", "issues": 5, "fandom_chapters": "6-10 (inferred, list parse partial)"},
+    {"vol": 3, "kodansha_shoshutsu": "『なかよし』２００６年１２月号～２００７年３月号", "issues": 4, "fandom_chapters": "11-14"},
+    {"vol": 4, "kodansha_shoshutsu": "『なかよし』２００７年４月号～７月号、『なかよし２月号増刊 なかよしラブリー冬の号』", "issues": "4 + 1 supplement", "fandom_chapters": "15-18 + 18.5"},
+    {"vol": 5, "kodansha_shoshutsu": "『なかよし』２００７年８月号～１１月号", "issues": 4, "fandom_chapters": "19-22"},
+    {"vol": 6, "kodansha_shoshutsu": "『なかよし』２００７年１２月号～２００８年３月号", "issues": 4, "fandom_chapters": "23-26"},
+    {"vol": 7, "kodansha_shoshutsu": "『なかよし』２００８年４月号～７月号", "issues": 4, "fandom_chapters": "27-30 + 27.5 (27.5 has no 初出 line of its own: likely a short drawn for the volume, inferred)"},
+    {"vol": 8, "kodansha_shoshutsu": "『なかよし』２００８年８月号～１１月号", "issues": 4, "fandom_chapters": "31-34"},
+    {"vol": 9, "kodansha_shoshutsu": "『なかよし』２００８年１２月号、２００９年１月号、３月号～５月号", "issues": 5, "fandom_chapters": "35-39"},
+    {"vol": 10, "kodansha_shoshutsu": "『なかよし』２００９年６月号～１０月号", "issues": 5, "fandom_chapters": "40-44"},
+    {"vol": 11, "kodansha_shoshutsu": "『なかよし』２００９年１１月号～２０１０年２月号", "issues": 4, "fandom_chapters": "45-48"},
+    {"vol": 12, "kodansha_shoshutsu": "『なかよし』２０１０年４月号～６月号、９月号", "issues": 4, "fandom_chapters": "49-52 (Encore! 01-04)"}
+  ],
+  "sum_check": "5+5+4+4+4+4+4+4+5+5+4 = 48 regular issues in vols 1-11 (found). AniList 55 = 48 + 4 Encore + 18.5 + 27.5 = 54, plus 1 unidentified (inferred; does not close).",
+  "sources": [
+    {"name": "Kodansha product pages, しゅごキャラ！(1)-(12) regular editions (publisher)", "urls": ["https://www.kodansha.co.jp/comic/products/0000040602", "https://www.kodansha.co.jp/comic/products/0000040618", "https://www.kodansha.co.jp/comic/products/0000040628", "https://www.kodansha.co.jp/comic/products/0000040645", "https://www.kodansha.co.jp/comic/products/0000040656", "https://www.kodansha.co.jp/comic/products/0000040671", "https://www.kodansha.co.jp/comic/products/0000040681", "https://www.kodansha.co.jp/comic/products/0000040692", "https://www.kodansha.co.jp/comic/products/0000040709", "https://www.kodansha.co.jp/comic/products/0000040724", "https://www.kodansha.co.jp/comic/products/0000040738", "https://www.kodansha.co.jp/comic/products/0000040766"], "quoted": "the 初出 lines in issue_count_by_volume, verbatim; vol 12 title 「しゅごキャラ！（１２）　＜完＞」 and description 「ついに感動の最終巻！！」", "date_read": "2026-12-15"},
+    {"name": "ja.wikipedia しゅごキャラ! (parse API, wikitext)", "url": "https://ja.wikipedia.org/w/api.php?action=parse&page=しゅごキャラ!&prop=wikitext&format=json&formatversion=2", "quoted": "infobox 「開始号 = 2006年2月号」「終了号 = 2010年2月号」「巻数 = 全12巻」「話数 = 」 (empty); Encore box 「開始号 = 2010年4月号」「終了号 = 2010年9月号」「話数 = 」「単行本は第12巻に収録」; 概要 「『なかよし』増刊枠『なかよしラブリー』に番外編が掲載されたことがある。なお、2009年2月号については、『なかよしラブリー』2007年冬の号に掲載された番外編に差し替えられた。」", "supports": "the Feb 2009 gap in vol 9's 初出 is the issue that reprinted the Lovely 番外編 (the vol 4 extra) instead of a new chapter; no chapter count", "date_read": "2026-12-15"},
+    {"name": "shugochara.fandom.com 'Shugo Chara!' volume lists, 'Chapter 18.5', 'Chapter 27.5' (MediaWiki API)", "url": "https://shugochara.fandom.com/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=Shugo%20Chara!|Chapter%2027.5|Chapter%2018.5&format=json&formatversion=2", "quoted": "Volume 11: Chapter 45, 46, 47, 48; Volume 04: 15-18, 18.5; Volume 07: 27, 27.5, 28, 29, 30; 18.5 plot 'Amu is going to a love shrine ... a boy who claims to be Nagihiko, Nadeshiko's twin brother'", "supports": "per-volume chapter counts equal Kodansha's per-volume issue counts; 18.5 = the Lovely 番外編", "date_read": "2026-12-15"}
+  ],
+  "could_not_reach": [],
+  "not_requested": ["natalie.mu", "shueisha.co.jp", "s-manga.net", "kodansha.us (per the task)"],
+  "still_open": ["the printed chapter number on vol 11's last chapter (a scan or a contents page)", "AniList's 55th unit"]
+}
