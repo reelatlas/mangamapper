@@ -1,0 +1,229 @@
+// The one writer of a researched change to a position's stored sentence (chapters_adapted), START or END (P2; batch 26
+// wave 1, RM89, 2026-12-16). Batch scripts wrote these rows themselves until now (research/batch24/apply-w1.ts:87), the
+// drift P2 names; a batch script now states its ruled changes and calls this. Split as episode-chapters-write.ts splits
+// planWrite and applyPlan:
+// - THE PLAN (planResearchedChanges) is pure. Each change is held to the value its verdict read: a stored value that is
+//   not the change's `old` refuses it, both named (a stored NULL matches no `old`: a verdict's `old` is always words or
+//   digits, and "" is never NULL); one already at its `new` stands; one whose `old` is its `new` is no change; a second
+//   change of one field of one position is refused, both named; a START or END is a chapter number written as digits,
+//   or digits with a decimal part as the numeric columns hold (545.5), and anything else ("", "1e1", "0x10", "7 ", "-1")
+//   is refused by name (a leading "+" too). Left as it is: a stored NULL START or END cannot be filled through this
+//   writer, since NULL matches no `old`. Each changed position is then answered by the gates, here and nowhere else: START never above
+//   END; A44 (isAnchorSuppressed); A1 (anchorsOnNoncanonRows); A10 (sliverStart); A47 (sliverEnd) against the TRUE next
+//   START (the planned ep + 1, else the stored ep + 1, else none) and, when START changes, on the stored ep - 1 against
+//   the new START; the volume, derived only when END changes, by the boundary table's volume for the new END
+//   (volumeForChapter, the derivation anchors.ts#volumeAtWrite runs; no table or no row: null, as it answers), and kept
+//   as stored otherwise; and P8 (a derivation-tier row moves to the manual tier). A gate that answers otherwise holds the
+//   position: it is reported, never forced, and --apply refuses until it is curated (P10). The plan hashes every
+//   position's columns as set and as read.
+//   THE NEIGHBOR TABLE (A47 across two positions; ep + 1 for the next, ep - 1 for the previous, never the nearest).
+//   "Planned" is a position with changes of its own in this plan; one only LISTED (its change already stands, or its
+//   old is its new) is read as stored, exactly as one not listed:
+//     neighbor   its state                               what is read
+//     next       absent (no row)                         no next START: this END is read against none (the tail stands, C1)
+//     next       present, not planned (any type,         this END against its STORED START
+//                with or without a sentence)
+//     next       planned                                 this END against its PLANNED START
+//     previous   this START unchanged                    nothing: the previous END was read against this START already
+//     previous   absent (no row)                         nothing
+//     previous   present, not planned (any type; no      its STORED sentence and END against this PLANNED START
+//                sentence: sliverEnd answers no-tail)
+//     previous   planned                                 nothing here: its own row reads this PLANNED START as its next
+//   A filler neighbor is read as any row: A1 on that row is not this writer's (it writes only the rows it plans).
+// - THE APPLY (applyResearchedPlan) is a compare-and-set: one UPDATE a position whose WHERE holds every column it
+//   writes to the value the plan read (a NULL by IS), so a row changed since the dry run (a cron's re-derive of an afg
+//   row, another session's repair) matches nothing and the run stops, naming the plan's values and the stored ones. A
+//   guard that compared counts, or read the row and then wrote it in a second statement, would write over that change.
+//   Positions are written in plan order; a stop leaves the ones before it written, each at its planned value. A dry run
+//   made again names a map's entries that landed as standing; a change a script chose by rule from the stored value
+//   (apply-w1-saint-seiya.ts's part c) is simply not chosen again.
+// What a batch adds to a row it writes (the note's words, asterisk_review) is the batch's call, passed in once: `note`
+// appends its words to the stored note after ' | ', never replacing it (a stored note carries earlier rulings' words,
+// and on 71 of saint-seiya's 74 rows N22's 'space migration −1' marker, read 2026-12-16), and `review` sets
+// series.asterisk_review 'pending' where it is null, as batch 24 did.
+import { createHash } from 'node:crypto';
+import { anchorsOnNoncanonRows } from './census-map';
+import { EPISODE_CHAPTER_DERIVATION_WRITERS } from './episode-chapters';
+import { isAnchorSuppressed } from './rulings/anchor-suppressed';
+import { sliverEnd, sliverStart } from './sliver';
+import { volumeForChapter, type VolumeBound } from './volumes';
+
+/** the stored field a researched change replaces */
+export type ResearchField = 'chapters_adapted' | 'start_chapter' | 'end_chapter';
+/** the column it is stored in */
+export const RESEARCH_COLUMN: Record<ResearchField, 'chapters_adapted' | 'start_chapter' | 'chapter'> = { chapters_adapted: 'chapters_adapted', start_chapter: 'start_chapter', end_chapter: 'chapter' };
+/** one ruled change: `old` the value the verdict read, `new` the value it proposes, both as the verdict writes them */
+export type ResearchChange = { series_id: string; episode: number; field: ResearchField; old: string; new: string; why: string };
+export type StoredAnchor = { series_id: string; episode: number; chapter: number; start_chapter: number | null; chapters_adapted: string | null; volume: number | null; source: string; note: string | null };
+/** what the plan reads: the stored positions of the changes' series, their episode types, each series' boundary table */
+export type ResearchInput = { anchors: StoredAnchor[]; types: { series_id: string; number: number; type: string | null }[]; bounds: Map<string, VolumeBound[]> };
+export type ResearchOptions = { note?: string | null };
+
+/** a START or END as a verdict may write it: digits, or digits with a decimal part (the numeric columns hold 545.5), no
+ * sign, space, exponent or radix, no leading zero; the lib's chapter reading (chaptersNamedAnywhere) reads the same form */
+export const CHAPTER_VALUE = /^(?:0|[1-9]\d*)(?:\.\d+)?$/;
+export const chapterValue = (text: string): number | null => (CHAPTER_VALUE.test(text) ? Number(text) : null);
+
+export type PlannedChange = { field: ResearchField; old: unknown; new: string | number; why: string };
+export type PositionPlan = {
+  series_id: string; episode: number; type: string | null; changes: PlannedChange[];
+  /** every gate's answer, in words */
+  gates: string[];
+  /** the answers that hold the position (a refusal, or a value a gate moves) */
+  held: string[];
+  set: Record<string, unknown>; expect: Record<string, unknown>;
+};
+export type ResearchPlan = { positions: PositionPlan[]; standing: string[]; refused: string[]; changes: number; hash: string };
+
+const key = (sid: string, ep: number) => `${sid}#${ep}`;
+const q = (v: unknown) => (v == null ? 'null' : JSON.stringify(String(v)));
+
+/** the plan: pure. `changes` in any order; positions come out by series, then episode */
+export function planResearchedChanges(input: ResearchInput, changes: readonly ResearchChange[], opts: ResearchOptions = {}): ResearchPlan {
+  const stored = new Map(input.anchors.map((a) => [key(a.series_id, a.episode), a]));
+  const typeOf = new Map(input.types.map((t) => [key(t.series_id, t.number), t.type]));
+  const byPosition = new Map<string, ResearchChange[]>();
+  for (const c of [...changes].sort((a, b) => a.series_id.localeCompare(b.series_id) || a.episode - b.episode)) byPosition.set(key(c.series_id, c.episode), [...(byPosition.get(key(c.series_id, c.episode)) ?? []), c]);
+  const refused: string[] = [], standing: string[] = [];
+  const proposed: { a: StoredAnchor; start: number | null; end: number; sentence: string | null; changes: PlannedChange[] }[] = [];
+  const plannedStart = new Map<string, number | null>();
+  for (const [k, cs] of byPosition) {
+    const at = `${cs[0].series_id} ep ${cs[0].episode}`;
+    const a = stored.get(k);
+    if (!a) { refused.push(`${at}: no chapter_anchors position today; a researched change never mints one`); continue; }
+    const p = { a, start: a.start_chapter, end: a.chapter, sentence: a.chapters_adapted, changes: [] as PlannedChange[] };
+    const seen = new Map<ResearchField, ResearchChange>();
+    for (const c of cs) {
+      const first = seen.get(c.field);
+      if (first) { refused.push(`${at} ${c.field}: changed twice (${q(first.new)} and ${q(c.new)}); one change a field`); continue; }
+      seen.set(c.field, c);
+      if (c.old === c.new) { standing.push(`${at} ${c.field}: its old and new are both ${q(c.new)}; no change`); continue; }
+      const raw = a[RESEARCH_COLUMN[c.field]];
+      const now = raw == null ? null : String(raw);
+      let next: string | number = c.new;
+      if (c.field !== 'chapters_adapted') {
+        const v = chapterValue(c.new);
+        if (v === null) { refused.push(`${at} ${c.field}: ${JSON.stringify(c.new)} is not a chapter number (digits, or digits with a decimal part)`); continue; }
+        next = v;
+      }
+      // a START or END is compared as a number: `new` equal to the stored number, however written ("5.0" on 5), is no
+      // change; `old` is held to the stored value as written, since it says what the verdict read
+      const same = now !== null && (typeof next === 'number' ? Number(raw) === next : now === next);
+      if (same && now === c.old) { standing.push(`${at} ${c.field}: ${q(c.new)} is the stored ${q(now)}; no change`); continue; }
+      if (same) { standing.push(`${at} ${c.field}: already ${q(c.new)}`); continue; }
+      if (now !== c.old) { refused.push(`${at} ${c.field}: stored ${q(now)}, the verdict was written against ${q(c.old)}`); continue; }
+      if (c.field === 'chapters_adapted') p.sentence = next as string; else if (c.field === 'start_chapter') p.start = next as number; else p.end = next as number;
+      p.changes.push({ field: c.field, old: raw, new: next, why: c.why });
+    }
+    if (p.changes.length) { proposed.push(p); plannedStart.set(k, p.start); } // planned: a position with changes of its own
+  }
+  /** a neighbor's START as this plan leaves it: its planned START when it is planned, else its stored one, else none */
+  const startOf = (k: string): number | null => (plannedStart.has(k) ? plannedStart.get(k)! : (stored.get(k)?.start_chapter ?? null));
+  const positions: PositionPlan[] = proposed.map((p) => {
+    const { a } = p, sid = a.series_id, ep = a.episode, type = typeOf.get(key(sid, ep)) ?? null;
+    const gates: string[] = [], held: string[] = [];
+    if (p.start != null && p.start > p.end) held.push(`START ${p.start} is above END ${p.end}`);
+    if (isAnchorSuppressed(sid, ep)) held.push('A44: ruled position-less; refused');
+    const noncanon = anchorsOnNoncanonRows([{ series_id: sid, episode: ep, chapter: p.end, source: 'manual' }], [{ series_id: sid, number: ep, type }]);
+    if (noncanon.length) held.push(`A1: a ${noncanon[0].rowType} row carries no anchor; refused`);
+    if (p.start != null) {
+      const s = sliverStart(p.sentence, p.start);
+      if (s.start !== p.start) held.push(`A10 would move START ${p.start} -> ${s.start} (lead ${q(s.lead.slice(0, 60))}, ${s.reason})`);
+      else gates.push(`A10 START ${p.start} holds (${s.reason})`);
+    }
+    const nk = key(sid, ep + 1);
+    const nextStart = startOf(nk);
+    const e = sliverEnd(p.sentence, p.end, nextStart);
+    if (e.end !== p.end) held.push(`A47 would move END ${p.end} -> ${e.end} (tail ${q(e.tail.slice(0, 60))}, ${e.pages} pp, ${e.reason})`);
+    else gates.push(`A47 END ${p.end} holds (${e.reason}; next START ${nextStart ?? 'none'})`);
+    // the NEIGHBOR TABLE (the header): a changed START is the previous position's next START
+    const prev = stored.get(key(sid, ep - 1));
+    if (p.start !== a.start_chapter && prev && !plannedStart.has(key(sid, ep - 1))) { // not planned: read as stored
+      const pe = sliverEnd(prev.chapters_adapted, prev.chapter, p.start);
+      if (pe.end !== prev.chapter) held.push(`A47 would move END ${prev.chapter} -> ${pe.end} on ep ${ep - 1}, against this START ${p.start} (tail ${q(pe.tail.slice(0, 60))}, ${pe.reason})`);
+      else gates.push(`A47 ep ${ep - 1}'s END ${prev.chapter} holds against this START (${pe.reason})`);
+    }
+    let volume = a.volume;
+    if (p.end !== a.chapter) {
+      volume = volumeForChapter(input.bounds.get(sid) ?? [], p.end);
+      gates.push(`volume v${a.volume ?? '·'} -> v${volume ?? '·'} (${volume != null ? 'the boundary table\'s for the new END' : 'no boundary row for the new END'})`);
+    }
+    const tier = (EPISODE_CHAPTER_DERIVATION_WRITERS as readonly string[]).includes(a.source) ? 'manual' : a.source;
+    gates.push(`tier ${a.source} -> ${tier}${tier !== a.source ? ' (P8)' : ''}`);
+    const set: Record<string, unknown> = { chapters_adapted: p.sentence, start_chapter: p.start, chapter: p.end, volume, source: tier };
+    const expect: Record<string, unknown> = { chapters_adapted: a.chapters_adapted, start_chapter: a.start_chapter, chapter: a.chapter, volume: a.volume, source: a.source };
+    if (opts.note) {
+      // appended once: a note that already carries the words keeps them as they are
+      const words = opts.note;
+      set.note = a.note && a.note.includes(words) ? a.note : a.note ? `${a.note} | ${words}` : words;
+      expect.note = a.note;
+    }
+    return { series_id: sid, episode: ep, type, changes: p.changes, gates: [...held, ...gates], held, set, expect };
+  });
+  const changesCount = positions.reduce((n, p) => n + p.changes.length, 0);
+  return { positions, standing, refused, changes: changesCount, hash: researchPlanHash(positions) };
+}
+
+/** what --expect-plan holds: every position's columns as set and as read */
+export const researchPlanHash = (positions: readonly Pick<PositionPlan, 'series_id' | 'episode' | 'set' | 'expect'>[]): string =>
+  createHash('sha256').update(JSON.stringify(positions.map((p) => ({ series_id: p.series_id, episode: p.episode, set: p.set, expect: p.expect })))).digest('hex').slice(0, 12);
+
+/** the flags a dry run prints for its apply line; null while anything is refused or held (curate first) */
+export const researchApplyFlags = (plan: ResearchPlan): string | null =>
+  plan.refused.length || plan.positions.some((p) => p.held.length) ? null : `--apply --expect-changes ${plan.changes} --expect-plan ${plan.hash}`;
+
+/** the reads the plan needs, through the caller's reader (lib/db.ts#selectAll in a script) and its boundary reader
+ * (lib/anchors.ts#boundsFor, which this pure file does not import: anchors.ts opens the database client) */
+export type Reader = <T>(table: string, select: string, filter: (q: any) => any) => Promise<T[]>; // eslint-disable-line @typescript-eslint/no-explicit-any
+export async function readResearchInput(read: Reader, seriesIds: readonly string[], boundsOf: (mangaAnilistId: number | null) => Promise<VolumeBound[]>): Promise<ResearchInput> {
+  const ids = [...new Set(seriesIds)];
+  const anchors = await read<StoredAnchor>('chapter_anchors', 'series_id, episode, chapter, start_chapter, chapters_adapted, volume, source, note', (x) => x.in('series_id', ids).order('series_id').order('episode'));
+  const types = await read<ResearchInput['types'][number]>('episodes', 'series_id, number, type', (x) => x.in('series_id', ids).order('series_id').order('number'));
+  const series = await read<{ id: string; manga_anilist_id: number | null }>('series', 'id, manga_anilist_id', (x) => x.in('id', ids).order('id'));
+  const bounds = new Map<string, VolumeBound[]>();
+  for (const s of series) bounds.set(s.id, await boundsOf(s.manga_anilist_id)); // the script passes lib/anchors.ts#boundsFor
+  return { anchors, types, bounds };
+}
+
+type Answer<T> = PromiseLike<{ data: T | null; error: { message: string } | null }>;
+/** a filtered statement of the client: each filter narrows the one statement it builds */
+export interface Filtered<T> { eq(column: string, value: unknown): Filtered<T>; is(column: string, value: null): Filtered<T>; in(column: string, values: readonly unknown[]): Filtered<T>; select(columns: string): Answer<T[]> }
+/** the part of a Supabase client the apply uses */
+export interface AnchorClient {
+  from(table: 'chapter_anchors' | 'series'): { update(set: Record<string, unknown>): Filtered<Record<string, unknown>>; select(columns: string): Query<Record<string, unknown>> };
+}
+/** a read: filters, then awaited */
+export type Query<T> = { eq(column: string, value: unknown): Query<T> } & Answer<T[]>;
+/** one position's compare-and-set: the UPDATE matches the row only while every written column holds the planned-against value */
+const casFilters = <T>(f: Filtered<T>, p: Pick<PositionPlan, 'series_id' | 'episode' | 'expect'>): Filtered<T> => {
+  let out = f.eq('series_id', p.series_id).eq('episode', p.episode);
+  for (const [c, v] of Object.entries(p.expect)) out = v === null ? out.is(c, null) : out.eq(c, v);
+  return out;
+};
+
+/** the apply: held to the dry run's count and hash, then one compare-and-set UPDATE a position, in plan order; `review`
+ * sets asterisk_review 'pending' on the touched series where it is null. Throws on any refusal, held position,
+ * mismatch or failed compare */
+export async function applyResearchedPlan(o: { client: AnchorClient; plan: ResearchPlan; expectChanges: number; expectPlan: string; review?: boolean; log: (s: string) => void }): Promise<{ positions: number; changes: number }> {
+  const { plan } = o;
+  if (plan.refused.length || plan.positions.some((p) => p.held.length)) throw new Error(`${plan.refused.length} refused and ${plan.positions.filter((p) => p.held.length).length} held by a gate: curate them and dry-run again. Nothing written`);
+  if (plan.changes !== o.expectChanges || plan.hash !== o.expectPlan) throw new Error(`the plan is ${plan.changes} changes, ${plan.hash}; the run expected ${o.expectChanges}, ${o.expectPlan}. Dry-run again. Nothing written`);
+  let written = 0;
+  for (const p of plan.positions) {
+    const { data, error } = await casFilters(o.client.from('chapter_anchors').update(p.set), p).select('series_id, episode');
+    if (error) throw new Error(`${p.series_id} ep ${p.episode}: ${error.message}; ${written} positions written before it`);
+    if (!data || data.length !== 1) {
+      const cols = Object.keys(p.expect).join(', ');
+      const { data: now } = await o.client.from('chapter_anchors').select(cols).eq('series_id', p.series_id).eq('episode', p.episode);
+      throw new Error(`${p.series_id} ep ${p.episode}: the row is not what the plan read. Planned against ${JSON.stringify(p.expect)}; stored now ${JSON.stringify(now?.[0] ?? null)}. Nothing written there; ${written} positions written before it`);
+    }
+    written++;
+    o.log(`  wrote ${p.series_id} ep ${p.episode}: ${p.changes.map((c) => c.field).join(', ')}`);
+  }
+  if (o.review && plan.positions.length) {
+    const ids = [...new Set(plan.positions.map((p) => p.series_id))];
+    const { error } = await o.client.from('series').update({ asterisk_review: 'pending' }).in('id', ids).is('asterisk_review', null).select('id');
+    if (error) throw new Error(`asterisk_review: ${error.message}`);
+  }
+  return { positions: written, changes: plan.changes };
+}
