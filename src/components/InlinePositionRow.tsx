@@ -135,7 +135,8 @@ export const InlinePositionRow = ({ anime, mapping, lookup, hasSource }: InlineP
           </span>
         ) : hasSource && anime.mappingMode === 'loose' ? (
           // parallel telling — an honest verdict, not a data gap
-          <span className="text-muted-foreground">// loose_adaptation</span>
+          // the labels registry's "Loosely mapped" (RM80 row 5)
+          <span className="text-muted-foreground">// loosely_mapped</span>
         ) : hasSource ? (
           <span className="text-muted-foreground">// mapping_pending</span>
         ) : (
