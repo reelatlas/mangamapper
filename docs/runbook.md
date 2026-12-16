@@ -180,6 +180,17 @@ refused when a count or the hash differs (a sentence or a stored row changed
 since the dry run). It never replaces: a list held otherwise stops the run, dry
 or not, and `--replace` is refused.
 
+Since RM78 step 3's rules 27 to 33 (builder P), both modes convert with the
+converter's second round, so the top-up's "not held yet" holds the lists it
+settles (396 of the 603 plain lists, read offline on the dumps of 2026-12-16;
+the 6,217 lists held before are never read again and stay "held the same").
+Both dry runs print a section of their own for it: the lists read again, those
+it converts by rule with their rows by extent, those still waiting by reason
+(`overlap_three_or_more`, `stray_unheld` and `outside_researched_range` apart),
+the neighbor pairs a rule wrote across a canon, mixed or unknown episode with no
+sentence between, and every list it converts with its rows, each row a rule
+sized marked `[rule 27, ep 35]`. The checks hold each rule a second way.
+
 The writer's database function has cases of its own that the gate never runs:
 `sh supabase/tests/replace-episode-chapters.sh`, by hand, against a throwaway
 local Postgres it makes and removes (never a remote; `PG_BIN` names Homebrew's
