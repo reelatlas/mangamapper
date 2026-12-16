@@ -1,13 +1,13 @@
 {
  "series_id": "vampire-knight",
- "summary": "Ep 25 is settled at medium: the wiki's 41st-43rd Night pages, read from the Internet Archive, put the Artemis scythe in ch 41, Yuki meeting Rido and Zero's arrival in ch 42, and the Senate's destruction and Takuma's challenge to Ichio in ch 43, each only in part. Ch 41's opening (Shiki's awakening) is ep 24's, and ch 43's Rido death and ch 42's vine attack are ep 26's; the Senate scene is ch 43's opening, not a graft. Neighbor consequences for eps 24 and 26 are flagged, not repaired.",
+ "summary": "Ep 25 is settled at medium: the wiki's 41st-43rd Night pages, read from the Internet Archive, put the Artemis scythe in ch 41, Yuki meeting Rido and Zero's arrival in ch 42, and the Senate's destruction and Takuma confronting Ichio in ch 43, each only in part; the Senate scene is ch 43's opening, not a graft. Where the chapters' remainders go (eps 24 and 26) is matched at episode level only and flagged, not repaired; two ep 25 beats and ch 41's body are left open as flags.",
  "lists": [
   {
    "episode": 25,
    "sentence": "41-43 (partial/rearranged: Artemis scythe ch 41, battle ch 42, senate destruction ch 43 grafted in)",
    "question": "Entry: '41-43 (partial/rearranged: Artemis scythe ch 41, battle ch 42, senate destruction ch 43 grafted in)'; note: 'climax compresses/rearranges chs 41-46'. Are 41 and 42 each adapted whole, shortened, or only in part (the Artemis scythe, the battle), and is 43 only the senate-destruction scene grafted into the battle?",
    "answer": "settled",
-   "finding": "The wiki's 41st, 42nd and 43rd Night pages (now read from the archive) place the beats: ch 41 holds the Artemis Rod rejecting Yuki and turning into a scythe (and opens on Shiki's awakening, which ep 24 carries); ch 42 holds Yuki meeting Rido, who takes her for Juri, and Zero's arrival with his vines (ep 25 shows a gunshot, ep 26 the vines); ch 43 opens on Kaname making the Council kill themselves and holds Takuma's challenge to Ichio, both in ep 25, and Rido's death, which ep 26 carries. So each of 41, 42 and 43 is here only in part, and 43 is not a grafted Senate scene but ch 43's own opening and Takuma strand, the rest of the chapter going to ep 26. Medium: the chapter placements for the scythe and the Senate rest on the one wiki lineage, matched by me against the wiki's and en-WP's episode summaries (two kinds of page), and en-WP's characters article independently cites ch 42 (Rido/Juri) and ch 43 (Takuma and Ichio); tried also the publisher and review route (ANN's volume 9 review names no chapter).",
+   "finding": "The wiki's 41st, 42nd and 43rd Night pages (read from the archive) place the beats episode 25 shows: ch 41 holds the Artemis Rod rejecting Yuki and turning into a scythe; ch 42 holds Yuki meeting Rido, who takes her for Juri, and Zero's arrival; ch 43 opens on Kaname making the Council kill themselves and holds Takuma's arrival to confront his grandfather. Each chapter holds more than episode 25 shows (ch 41 opens on Shiki's awakening; ch 42 has Zero's vines crushing Rido; ch 43 has Rido's death), so each is here only in part, and the Senate scene is ch 43's own opening intercut with the battle, not a graft; where those remainders go (eps 24 and 26) is matched at episode level only and is in the remark and the flags. Medium: the scythe and Senate placements rest on the one wiki lineage, matched by me against the wiki's and en-WP's episode summaries (two kinds of page); en-WP's characters article independently cites ch 42 (Rido/Juri) and ch 43 (Takuma and Ichio); ANN's volume 9 review names no chapter.",
    "confidence": "medium",
    "sources": [
     {
@@ -143,10 +143,10 @@
      "lineage": "archive of vampireknight.fandom.com, captured 2023-11-15; read first, after web.archive.org/robots.txt (404, restricts nothing)"
     }
    ],
-   "sentence_after": "41 (part: the Artemis scythe), 42 (part: Yuki meets Rido; Zero arrives), 43 (part: the Senate's destruction; Takuma's challenge to Ichio)",
+   "sentence_after": "41 (part: the Artemis scythe), 42 (part: Yuki meets Rido; Zero arrives), 43 (part: the Senate's destruction; Takuma confronts Ichio)",
    "reading": {
     "episode": 25,
-    "sentence": "41 (part: the Artemis scythe), 42 (part: Yuki meets Rido; Zero arrives), 43 (part: the Senate's destruction; Takuma's challenge to Ichio)",
+    "sentence": "41 (part: the Artemis scythe), 42 (part: Yuki meets Rido; Zero arrives), 43 (part: the Senate's destruction; Takuma confronts Ichio)",
     "outcome": "rows",
     "rows": [
      {
@@ -158,7 +158,7 @@
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "the Artemis scythe; ch 41's opening (Shiki's awakening) is ep 24's",
+      "note": "the Artemis scythe, restaged inside the Rido fight",
       "read_from": "41 (part: the Artemis scythe)"
      },
      {
@@ -170,7 +170,7 @@
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "Yuki meets Rido; Zero arrives; ch 42's vine attack shows in ep 26",
+      "note": "Yuki meets Rido, who takes her for Juri; Zero arrives (a Bloody Rose gunshot)",
       "read_from": "42 (part: Yuki meets Rido; Zero arrives)"
      },
      {
@@ -182,13 +182,13 @@
       "first_episode": null,
       "work": null,
       "volume": null,
-      "note": "the Senate's destruction; Takuma's challenge to Ichio; ch 43's Rido death is ep 26's",
-      "read_from": "43 (part: the Senate's destruction; Takuma's challenge to Ichio)"
+      "note": "the Senate's destruction, intercut with the battle; Takuma confronts Ichio",
+      "read_from": "43 (part: the Senate's destruction; Takuma confronts Ichio)"
      }
     ],
     "left_out": [],
     "question": null,
-    "remark": "Mine: three named parts inside START-END 41-43, each partially_adapted; the stored 'grafted in' does not stand, since the Senate scene is ch 43's own opening adapted with its Takuma strand, intercut with the battle (a reorder, not a graft). The scythe beat is rearranged (ch 41's close, restaged in the Rido fight). START 41 and END 43 stand. Ep 25's Hunter president killed by Ichio is anime-only (en-WP characters: 'however, in the anime, he later killed him'). My guess at the stored wording: 'grafted in' read the intercutting as a graft."
+    "remark": "Mine: three named parts inside START-END 41-43, each partially_adapted; START 41 and END 43 stand. The stored 'grafted in' does not stand: the Senate scene is ch 43's own opening adapted with its Takuma strand, intercut with the battle (a reorder, not a graft); my guess is that the stored wording read the intercutting as a graft. Wording of 43: I kept 'confronts' (not 'challenge') because it is what both pages show: ch 43 'Takuma arrives and interrupting the conversation. Takuma tells his grandfather he disagrees with his methods'; ep 25 'Takuma arrives at the exit of the passage, ready to kill his grandfather'. Ep 25 reaches Takuma's arrival and confrontation; the chapter's scene with Kaname (Kaname grants Takuma's request; 'end the Ichijo line together') is not shown on the ep 25 page. EPISODE-LEVEL MATCHES OF MINE, not chapter quotes about those episodes: ch 41's opening (Shiki's awakening) may be ep 24's ('Senri and Rima finally wake up'), but ch 43's own Rima-awakens-in-Shiki's-arms beat competes for that line; ch 42's vine attack may be ep 26's (ep 26: 'the beams of light are vines that have come out of Bloody Rose'); ch 43's Rido death may be ep 26's, restaged (ep 26: Kaname fights Rido and Zero's shot kills him; ch 43: Yuki stabs him, then Zero finishes him). Ep 25's Hunter president killed by Ichio is anime-only (en-WP characters: 'however, in the anime, he later killed him')."
    },
    "repairs": [],
    "could_not_reach": [
@@ -207,8 +207,10 @@
   }
  ],
  "flags_for_sean": [
-  "vampire-knight ep 26 (stored '44-46 (...)', START 44): it carries ch 43's Rido death (43rd Night 'Main plot points': 'Zero and Yuki fight and kill Rido'; the wiki's and en-WP's ep 26 summaries have Zero killing Rido) and ch 42's vine attack (42nd Night: 'massive attack of vines ... crushes Rido'; ep 26: 'the beams of light are vines'), so its sentence would open '42 (part: Zero's vines), 43 (part: Rido's death), ...' and START 43 (or 42); one chapter lineage (the wiki) at medium. Not a repair: the ep 25 ask is answered without it.",
-  "vampire-knight ep 24 (stored '40'): it carries ch 41's opening (41st Night: 'Shiki awakens from his possession'; ep 24 pages: 'Senri and Rima finally wake up', 'Senri, now recovered'), so it would read '40, 41 (part: Shiki's awakening)'; one chapter lineage at medium. Not a repair: no ask forces it.",
+  "vampire-knight ep 24 (stored '40'): may carry ch 41's opening (41st Night: 'Shiki awakens from his possession'); one event matched, at episode level ('Senri and Rima finally wake up'; en-WP 'Senri, now recovered'), and ch 43's own synopsis ('She awakens in his arms, hungry') is a competing match for the same line. Not a repair: no ask forces it.",
+  "vampire-knight ep 26 (stored '44-46 (...)', START 44): may carry ch 42's vine attack (42nd Night: 'massive attack of vines ... crushes Rido'; ep 26: 'the beams of light are vines') and ch 43's Rido death (43rd Night: 'Zero and Yuki fight and kill Rido'); one event matched each, at episode level, and the death is restaged: ep 26's is Kaname's fight and Zero's shot, ch 43's is Yuki's stab and then Zero. Not a repair: the ep 25 ask is answered without it.",
+  "vampire-knight ch 41: the 41st Night page holds a large body (the Kaname and Yuki farewell with the resin rose and the kiss; the Headmaster and Yagari facing the Hunters' president; Kain and Ruka with the Day Class) that no stored sentence of eps 24 to 26 names; nothing is claimed about where, or whether, it is adapted.",
+  "vampire-knight ep 25: its beat of Zero convulsing and begging Yuki to cut him with Artemis is not placed against ch 43's 'her Artemis Scythe cuts Zero's face', and whether ep 25 touches ch 44 (the stored note names chs 41-46) was not read.",
   "Archive route (call 40): every chapter placement in ep 25's list rests on web.archive.org captures of vampireknight.fandom.com (2020-10-09, 2024-01-21, 2024-10-04, 2024-10-05, 2025-12-13); en-WP's characters article (live, API) is the independent lineage for ch 42 and ch 43 only."
  ]
 }

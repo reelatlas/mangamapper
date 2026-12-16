@@ -7,7 +7,7 @@
       "sentence": "119+122 (merged opening); 159-162",
       "question": "Is \"119+122 (merged opening)\" two chapters merged and adapted end to end (shortened), or only a merged opening scrap of 119 and 122 at the episode edge (few_pages)?",
       "answer": "settled",
-      "finding": "The To Love Ru fandom wiki's chapter pages (read from the Internet Archive) say of ch 119 and of ch 122 alike that the first minutes of Motto ep 12 (our ep 44) 'adapt only the conversation scene at school' and merge it with the other chapter's talk, so each is one scene, not the chapter; of ch 159, 160, 161 and 162 each says 'The chapter is adapted in the Episode 12 of Motto To LOVE-Ru'. en-WP's episode summary (events only, no chapter named) opens on Lala accepting Haruna's feelings and vowing to help her, then runs the water park, Run and Kyouko's concert and the amoeba, Rito's rescue and flashbacks, and the confession that ends on 'marry all the girls'; I matched those beats myself to the wiki's plots of ch 119/122 (the school talk), 159 (the pool trip), 160 (the Mineralun at the concert), 161 (the rescue, Rito realizing he loves Lala) and 162 (the confession, the marry-everyone line). One lineage states the chapters (the wiki, every capture one lineage), so medium; kinds tried beyond it: en-WP and ja-WP, Japanese and English web searches for a review or guide naming chapters, the publishers' pages (refused in the first pass), and nothing else stated chapters.",
+      "finding": "The To Love Ru fandom wiki's chapter pages (read from the Internet Archive) say of ch 119 and of ch 122 alike that the first minutes of Motto ep 12 (our ep 44) 'adapt only the conversation scene at school' and merge it with the other chapter's talk, so each is one scene, not the chapter; of ch 159, 160, 161 and 162 each says 'The chapter is adapted in the Episode 12 of Motto To LOVE-Ru', which on this wiki reads as the whole chapter because it words a part as a part (ch 118: 'The last part of the chapter (with Lala and Haruna) is adapted in Episode 11'). en-WP's episode summary (events only, no chapter named) opens on Lala accepting Haruna's feelings and vowing to help her, then runs the water park, Run and Kyouko's concert and the amoeba, Rito's rescue and flashbacks, and the confession that ends on 'marry all the girls'; I matched those beats myself to the wiki's plots of ch 119/122 (the school talk), 159 (the pool trip), 160 (the Mineralun at the concert), 161 (the rescue, Rito realizing he loves Lala) and 162 (the confession, the marry-everyone line). One lineage states the chapters (the wiki, every capture one lineage), so medium; kinds tried beyond it: en-WP and ja-WP, Japanese and English web searches for a review or guide naming chapters, the publishers' pages (refused in the first pass), and nothing else stated chapters.",
       "confidence": "medium",
       "sources": [
         {
@@ -23,27 +23,33 @@
           "lineage": "archive of toloveru.fandom.com, captured 2025-12-13 (the wiki's editors); read as plain HTML from the archive's copy, plain descriptive client name"
         },
         {
+          "url": "https://web.archive.org/web/20251203211203/https://toloveru.fandom.com/wiki/The_Power_Of_Love",
+          "quote": "The Power Of Love is the one hundred and eighteenth chapter of To LOVE-Ru . ... Anime [ ] The last part of the chapter (with Lala and Haruna) is adapted in Episode 11 of Motto To LOVE-Ru .",
+          "shows": "this wiki words a partial adaptation differently from a whole one: here 'The last part of the chapter ... is adapted in Episode 11', and on ch 119 and 122 'adapt only the conversation scene'. That contrast is what lets the plain 'The chapter is adapted in the Episode 12' on ch 159-162 read as the whole chapter on this wiki. (The Shadows House wiki's like phrase has no such contrast on the pages read there, so it is read as unsized in that verdict.)",
+          "lineage": "archive of toloveru.fandom.com, captured 2025-12-03 (the wiki's editors); read as plain HTML from the archive's copy, plain descriptive client name, 2026-12-16 (robots file read first from the archive's capture of 2025-01-09: no Anthropic agent named); one lineage with the other chapter pages"
+        },
+        {
           "url": "https://web.archive.org/web/20251128023950/https://toloveru.fandom.com/wiki/Summer_Memories",
           "quote": "Chapter Trouble 159 ... Anime [ ] The chapter is adapted in the Episode 12 of Motto To LOVE-Ru .",
-          "shows": "ch 159 (the pool trip) is adapted in Motto ep 12, said of the chapter as a whole",
+          "shows": "ch 159 (the pool trip) is adapted in Motto ep 12, said of the chapter as a whole: on this wiki a part is worded as a part (ch 118: 'The last part of the chapter'; ch 119/122: 'adapt only the conversation scene'), so the plain phrase reads as the whole chapter",
           "lineage": "archive of toloveru.fandom.com, captured 2025-11-28 (the wiki's editors); read as plain HTML from the archive's copy, plain descriptive client name"
         },
         {
           "url": "https://web.archive.org/web/20251222062404/https://toloveru.fandom.com/wiki/That_Love..._Those_Feelings...",
           "quote": "Chapter Trouble 160 ... Anime [ ] The chapter is adapted in the Episode 12 of Motto To LOVE-Ru .",
-          "shows": "ch 160 (the Mineralun at Run and Kyouko's concert) is adapted in Motto ep 12, said of the chapter as a whole",
+          "shows": "ch 160 (the Mineralun at Run and Kyouko's concert) is adapted in Motto ep 12, said of the chapter as a whole: on this wiki a part is worded as a part (ch 118: 'The last part of the chapter'; ch 119/122: 'adapt only the conversation scene'), so the plain phrase reads as the whole chapter",
           "lineage": "archive of toloveru.fandom.com, captured 2025-12-22 (the wiki's editors); read as plain HTML from the archive's copy, plain descriptive client name"
         },
         {
           "url": "https://web.archive.org/web/20251209042928/https://toloveru.fandom.com/wiki/That_Important_Person",
           "quote": "Chapter Trouble 161 ... Anime [ ] The chapter is adapted in the Episode 12 of Motto To LOVE-Ru .",
-          "shows": "ch 161 (the rescue; Rito realizes he loves Lala) is adapted in Motto ep 12, said of the chapter as a whole",
+          "shows": "ch 161 (the rescue; Rito realizes he loves Lala) is adapted in Motto ep 12, said of the chapter as a whole: on this wiki a part is worded as a part (ch 118: 'The last part of the chapter'; ch 119/122: 'adapt only the conversation scene'), so the plain phrase reads as the whole chapter",
           "lineage": "archive of toloveru.fandom.com, captured 2025-12-09 (the wiki's editors); read as plain HTML from the archive's copy, plain descriptive client name"
         },
         {
           "url": "https://web.archive.org/web/20251209160513/https://toloveru.fandom.com/wiki/I_Love_You",
           "quote": "I Love You is the one hundred and sixty-second chapter of To LOVE-Ru . It is also the last chapter of the manga. ... Anime [ ] The chapter is adapted in the Episode 12 of Motto To LOVE-Ru .",
-          "shows": "ch 162 (the confession, the last chapter) is adapted in Motto ep 12, said of the chapter as a whole",
+          "shows": "ch 162 (the confession, the last chapter) is adapted in Motto ep 12, said of the chapter as a whole: on this wiki a part is worded as a part (ch 118: 'The last part of the chapter'; ch 119/122: 'adapt only the conversation scene'), so the plain phrase reads as the whole chapter",
           "lineage": "archive of toloveru.fandom.com, captured 2025-12-09 (the wiki's editors); read as plain HTML from the archive's copy, plain descriptive client name"
         },
         {
@@ -140,7 +146,7 @@
         ],
         "left_out": [],
         "question": null,
-        "remark": "Mine: the stored '119+122 (merged opening)' is the episode's opening scene built from one scene of each chapter, not the two chapters end to end; the wiki says 'only the conversation scene' of each, so they are moved scenes (the size ruling: a scene, size untold), and the viewer has not seen ch 119 or 122 after this episode. START 159 and END 162 stand; ep 43's '118 (last part)' ends where ch 119 picks up ('Picking up where the last chapter left off')."
+        "remark": "Mine: the stored '119+122 (merged opening)' is the episode's opening scene built from one scene of each chapter, not the two chapters end to end; the wiki says 'only the conversation scene' of each, so they are moved scenes (the size ruling: a scene, size untold), and the viewer has not seen ch 119 or 122 after this episode. START 159 and END 162 stand; ep 43's '118 (last part)' ends where ch 119 picks up ('Picking up where the last chapter left off'). START 159 and END 162 stand though the sentence names 119 and 122 below START: the series is ruled loose (the context's rulings: A40 'loose', Sean 2026-08-23, 'anchors are borrow-maps (anchor = max touched)'), and A3 pins ep 44 at start_chapter 159, chapter 162 ('VERIFIED pin promoted: Motto finale = ch 162'); the 119 and 122 pieces are a relocated far-earlier opener of one scene each, which never sets a START (A12, A44), unlike ep 43's START 116, where 116-117 are whole chapters. The label 'moved' is open (ch 119's scene may simply continue ep 43's 118 tail), but a scene of untold size is moved_scene under the size ruling either way."
       },
       "repairs": [],
       "could_not_reach": [
